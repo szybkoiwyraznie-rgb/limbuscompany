@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=DerivativeHugeIrritation].desc": {
-      "pl": "- Na początek tury: zyskuje 1 Wzrostu Obrażeń i 1 Wzrostu Mocy za każde 15% brakującego HP (każde maks. 5)\n- Wartość Siły Wstrząsu nadawanej Umiejętnościami wrogom +3, wartość nadawanego Licznika Wstrząsu +1\n- Jeśli Szybkość tej jednostki przewyższa Szybkość celu o 3 lub więcej, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 40%)\n- Ostatnie monety umiejętności 'Podwójne Cięcie - Wybuch' i 'Potrójne Cięcie - Seria' zmieniają się w Niezniszczalne Monety",
+      "pl": "- Na początek tury: zyskuje 1 Wzrostu Obrażeń i 1 Wzrostu Mocy za każde 15% brakującego HP (każde maks. 5)\n- Wartość Siły Drżenia nadawanej Umiejętnościami wrogom +3, wartość nadawanego Licznika Drżenia +1\n- Jeśli Szybkość tej jednostki przewyższa Szybkość celu o 3 lub więcej, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 40%)\n- Ostatnie monety umiejętności 'Podwójne cięcie - Wybuch' i 'Potrójny cios - Seria' zmieniają się w Niezniszczalne Monety",
       "kr_sha256": "41590d545f67ef8ea4c7e4c62f4a27e01e3e050be3408b5604ccdb522fb0fc48",
       "en_sha256": "b395df445a42649d338ce34af243d0924050afba498e02208c3f7745ff0340b1",
       "origin": "ai"
@@ -565,7 +565,7 @@
       "origin": "ai"
     },
     "dataList[id=MD6Limit104].desc": {
-      "pl": "Podwaja ceny wszystkich funkcji Sklepu, z wyjątkiem sprzedaży Darów E.G.O",
+      "pl": "Podwaja ceny wszystkich funkcji Sklepu, z wyjątkiem sprzedaży E.G.O Gift",
       "kr_sha256": "3ec09367b605507271f99119cc6433a5edcc9608ecf756e2dae43baa5fd56a46",
       "en_sha256": "bbc81dedce86435624f88dd4eadf5332e9001284d0e46837f843ac13cf218fda",
       "origin": "ai"
@@ -577,7 +577,7 @@
       "origin": "ai"
     },
     "dataList[id=MD6Limit105].desc": {
-      "pl": "Podwaja ilość zasobów E.G.O zużywanych przy użyciu Umiejętności E.G.O\n(Nie wpływa na efekty Darów E.G.O)",
+      "pl": "Podwaja ilość zasobów E.G.O zużywanych przy użyciu Umiejętności E.G.O\n(Nie wpływa na efekty E.G.O Gift)",
       "kr_sha256": "de62b1e18f3d69b306c81e7b9eddf18f462e100ff1438ba7159e19d9a089531b",
       "en_sha256": "85d4cf4f7f2beb26769595f89f174534b8de5e9ef1f1b09a07d4628852bff524",
       "origin": "ai"
@@ -673,19 +673,19 @@
       "origin": "ai"
     },
     "dataList[id=MD6Limit123].desc": {
-      "pl": "Usuwa pierwszy Próg Oszołomienia u wszystkich przeciwników",
+      "pl": "Usuwa pierwszy Próg Przełamania u wszystkich przeciwników",
       "kr_sha256": "8b6564968fddc506330d778adc152aeff603dc4c1818e258ec18e3242aa04900",
       "en_sha256": "763a2d6821522e17f3d2d30ffa6073f335f985ab88e37164d10b6e8b30c780db",
       "origin": "ai"
     },
     "dataList[id=MD6Limit123].name": {
-      "pl": "Bariera Wstrząsu",
+      "pl": "Bariera Drżenia",
       "kr_sha256": "31910c666668e450eb1eaf582770e87a853e2e3df27a17cce03e677eac45e35c",
       "en_sha256": "5bbcff6e13a323c487512d4bbac19554d4af3bef93f10c742237ff60d1cecba5",
       "origin": "ai"
     },
     "dataList[id=MD6Limit124].desc": {
-      "pl": "Potroja ceny wszystkich funkcji Sklepu, z wyjątkiem sprzedaży Darów E.G.O",
+      "pl": "Potroja ceny wszystkich funkcji Sklepu, z wyjątkiem sprzedaży E.G.O Gift",
       "kr_sha256": "97a651559d97e175143ae8ae977a4ca16c3d1b717b4e3b42e680c838c759d33a",
       "en_sha256": "3b1f6fafa8537108b88646c011d817fee41fe03dbf93ed63cd07eb2ee3fc37db",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[id=MD6Limit125].desc": {
-      "pl": "Potroja ilość zasobów E.G.O zużywanych przy użyciu Umiejętności E.G.O\n(Nie wpływa na efekty Darów E.G.O)",
+      "pl": "Potroja ilość zasobów E.G.O zużywanych przy użyciu Umiejętności E.G.O\n(Nie wpływa na efekty E.G.O Gift)",
       "kr_sha256": "cb165151be1bc66e854c6874faf4b6b9fa1cf510201909c153e95fbafc124771",
       "en_sha256": "3572838d7f41fc51890a3f85efac19e9465d3792a4fe91e12fbaf079d88f2f9d",
       "origin": "ai"

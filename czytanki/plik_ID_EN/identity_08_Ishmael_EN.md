@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -45,21 +45,19 @@
 
 ### 0 LCB Sinner — Ishmael
 
-> Ishmael’s 1st Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 78 (+2,69 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60% / 30%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | 0                                                         |
+| HP                        | 78 (+2,69 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Limbus Company, LCB                                       |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Loggerhead
 
@@ -144,21 +142,19 @@ At less than 25% HP, gain +1 clash Power in a clash.
 
 ### 000 R Corp. 4th Pack Reindeer — Ishmael
 
-> Ishmael’s 2nd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 79 (+2,69 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | R_Corp                                                     |
-| Słowa kluczowe            | Charge, Sinking                                            |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 79 (+2,69 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | R Corp.                                                   |
+| Słowa kluczowe            | Charge, Sinking                                           |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Mind Strike
 
@@ -285,21 +281,19 @@ If this unit fails to deal damage this turn, lose 15 SP at the end of the turn.
 
 ### 00 Shi Assoc. South Section 5 — Ishmael
 
-> Ishmael’s 3rd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 80% / 60%                                                  |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Shi                                                        |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 80% / 60%                                                 |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Shi Association                                           |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Flying Sword
 
@@ -399,21 +393,19 @@ At less than 50% HP, gain 1 additional Poise from skills.
 
 ### 00 LCCB Assistant Manager — Ishmael
 
-> Ishmael’s 4th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 1                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                         |
-| Słowa kluczowe            | Tremor, Rupture                                            |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 1                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | Limbus Company, LCC                                       |
+| Słowa kluczowe            | Tremor, Rupture                                           |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Shove
 
@@ -523,21 +515,19 @@ Attacks inflict 1 Tremor in a won clash.
 
 ### 00 Lobotomy E.G.O::Sloshing — Ishmael
 
-> Ishmael’s 5th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 2                                                          |
-| HP                        | 90 (+3,1 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 50% / 20%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Atl                                                        |
-| Słowa kluczowe            | Tremor, Rupture                                            |
-| Data aktualizacji         | 20230615                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 2                                                         |
+| HP                        | 90 (+3,1 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 50% / 20%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | Technology Liberation Alliance                            |
+| Słowa kluczowe            | Tremor, Rupture                                           |
+| Data aktualizacji         | 20230615                                                  |
 
 #### Umiejętność 1 (×3): It's Heavy...!
 
@@ -644,21 +634,19 @@ When 1 ally with the fastest Speed triggers Tremor Burst, they inflict 2 Rupture
 
 ### 000 Liu Assoc. South Section 4 — Ishmael
 
-> Ishmael’s 6th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 79 (+2,73 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Liu                                                        |
-| Słowa kluczowe            | Burn                                                       |
-| Data aktualizacji         | 20230706                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 79 (+2,73 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Liu Association                                           |
+| Słowa kluczowe            | Burn                                                      |
+| Data aktualizacji         | 20230706                                                  |
 
 #### Umiejętność 1 (×3): Red Kick
 
@@ -766,21 +754,19 @@ Deal +10% Blunt damage for every 3 Burn Count on target. (Max 30%)
 
 ### 000 Molar Boatworks Fixer — Ishmael
 
-> Ishmael’s 7th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 2                                                          |
-| HP                        | 70 (+2,4 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Molar                                                      |
-| Słowa kluczowe            | Sinking, Tremor                                            |
-| Data aktualizacji         | 20230727                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 2                                                         |
+| HP                        | 70 (+2,4 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Molar Office                                              |
+| Słowa kluczowe            | Sinking, Tremor                                           |
+| Data aktualizacji         | 20230727                                                  |
 
 #### Umiejętność 1 (×3): Ready to Crush
 
@@ -895,21 +881,19 @@ When an ally that has the lowest Max HP hits with Heads Coins, they inflict +1 S
 
 ### 000 The Pequod Captain — Ishmael
 
-> Ishmael’s 8th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 3                                                          |
-| HP                        | 68 (+2,3 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom −3                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Pequod_Crew                                                |
-| Słowa kluczowe            | Bleed, Burn, Poise                                         |
-| Data aktualizacji         | 20240208                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 3                                                         |
+| HP                        | 68 (+2,3 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom −3                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | The Pequod                                                |
+| Słowa kluczowe            | Bleed, Burn, Poise                                        |
+| Data aktualizacji         | 20240208                                                  |
 
 #### Umiejętność 1 (×3): To Me!
 
@@ -1061,21 +1045,19 @@ Attack End: 1 ally with the highest SP gains 2 Poise and +2 Poise Count when the
 
 ### 00 Edgar Family Butler — Ishmael
 
-> Ishmael’s 9th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 4                                                          |
-| HP                        | 73 (+2,51 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Linton                                                     |
-| Słowa kluczowe            | Poise, Sinking                                             |
-| Data aktualizacji         | 20240418                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 4                                                         |
+| HP                        | 73 (+2,51 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | Edgar Family                                              |
+| Słowa kluczowe            | Poise, Sinking                                            |
+| Data aktualizacji         | 20240418                                                  |
 
 #### Umiejętność 1 (×3): Sweeping Redirection
 
@@ -1200,21 +1182,19 @@ When 1 ally with the fastest Speed attacks a target that has [Sinking], deal +1%
 
 ### 000 Zwei Assoc. West Section 3 — Ishmael
 
-> Ishmael's 10th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 93 (+3,21 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55%                                                        |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Zwei                                                       |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20241003                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 93 (+3,21 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 55%                                                       |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | Zwei Association                                          |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20241003                                                  |
 
 #### Umiejętność 1 (×3): Zwei Knight's Greatsword Form
 
@@ -1377,21 +1357,19 @@ At Combat Start, compare each Identity's current HP to their HP at the start of 
 
 ### 000 Kurokumo Clan Captain — Ishmael
 
-> Ishmael's 11th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 5                                                          |
-| HP                        | 93 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Black_Cloud                                                |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20250206                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 5                                                         |
+| HP                        | 93 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Kurokumo Clan                                             |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20250206                                                  |
 
 #### Umiejętność 1 (×3): Clean Up
 
@@ -1552,21 +1530,19 @@ Combat Start: apply 1 [Dark Cloud] to Kurokumo Clan Identities adjacent to this 
 
 ### 000 Family Hierarch Candidate — Ishmael
 
-> Ishmael's 12th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 70 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 15%                                            |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Family_Ga, H_Corp                                          |
-| Słowa kluczowe            | Rupture, Poise                                             |
-| Data aktualizacji         | 20250605                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 6                                                         |
+| HP                        | 70 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 40% / 15%                                           |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | Jia Family, H Corp.                                       |
+| Słowa kluczowe            | Rupture, Poise                                            |
+| Data aktualizacji         | 20250605                                                  |
 
 #### Umiejętność 1 (×3): Crimson Strike
 
@@ -1773,21 +1749,19 @@ In Chain Battles, if this unit is a Backup unit or has Retreated, activate the f
 
 ### 000 Jeong's Office Rep — Ishmael
 
-> Ishmael's 13th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9107                                            |
-| HP                        | 88 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Jeong_Office, Oufi_Coop                                    |
-| Słowa kluczowe            | Tremor, Sinking                                            |
-| Data aktualizacji         | 20251106                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | wydarzenie 9107                                           |
+| HP                        | 88 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Jeong's Office, Associate Office - Öufi                   |
+| Słowa kluczowe            | Tremor, Sinking                                           |
+| Data aktualizacji         | 20251106                                                  |
 
 #### Umiejętność 1 (×3): Tsuru-giri [鶴斬り]
 
@@ -2008,21 +1982,19 @@ Combat Start: when 1 ally that has the least SP uses a Base Attack Skill to Head
 
 ### 000 The House of Spiders: The Middle Apprentice — Ishmael
 
-> Ishmael's 14th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 92 (+3,05 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 30%                                                  |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Middle_Finger, Spider_House                                |
-| Słowa kluczowe            | Bleed, Burn                                                |
-| Data aktualizacji         | 20260122                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 92 (+3,05 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 50% / 30%                                                 |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | The Middle, The House of Spiders                          |
+| Słowa kluczowe            | Bleed, Burn                                               |
+| Data aktualizacji         | 20260122                                                  |
 
 #### Umiejętność 1 (×3): Totally Badass Ass-kicking
 
@@ -2205,21 +2177,19 @@ If the Dashboard has Envy A-Reson., #1 Deployed Identity deals +10% damage with 
 
 ### 000 LCD OSIR Team — Ishmael
 
-> Ishmael's 15th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 85 (+2,96 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +3                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 40%                                                        |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcd, Blade_Lineage          |
-| Słowa kluczowe            | Bleed, Poise                                               |
-| Data aktualizacji         | 20260611                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 85 (+2,96 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +3                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 40%                                                       |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Limbus Company, LCD, Blade Lineage                        |
+| Słowa kluczowe            | Bleed, Poise                                              |
+| Data aktualizacji         | 20260611                                                  |
 
 #### Umiejętność 1 (×3): Rending Arts
 
@@ -2543,21 +2513,19 @@ Skill End: Gain 1 [Mook Workshop - Ye [銳] Type II Bladedraw / Thrust Force: Do
 
 ### 000 Haute Couture:: Boutique du Rouge — Ishmael
 
-> Ishmael's 16th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 8                                                          |
-| HP                        | 85 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Wrath                                                      |
-| Przynależność             | Le_Rouge, Sisyphe                                          |
-| Słowa kluczowe            | Bleed, Charge                                              |
-| Data aktualizacji         | 20260917                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 8                                                         |
+| HP                        | 85 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 50%                                                       |
+| Grzech wyróżniony         | Wrath                                                     |
+| Przynależność             | Le Rouge, Sisyphe                                         |
+| Słowa kluczowe            | Bleed, Charge                                             |
+| Data aktualizacji         | 20260917                                                  |
 
 #### Umiejętność 1 (×3): Ahh... You Can't Hear It, Can You?
 

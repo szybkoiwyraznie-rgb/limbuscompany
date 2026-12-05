@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBb].name": {
-      "pl": "Znak Kamerdynera",
+      "pl": "Znak Butlera",
       "kr_sha256": "b1f63eeba1a1815b9cc006bffc99b58921f4e1aa06d252b836ce1c1da6fe0b80",
       "en_sha256": "84c6345ea9da541aeaed931a17cd056416f4aca77397e159eaa07de7f85f2bbd",
       "origin": "ai"
     },
     "dataList[id=AaCfPcBc].desc": {
-      "pl": "- Maks. 3\n- Na koniec tury rośnie o 1\n- Na koniec tury zyskuje w następnej turze Spętań w liczbie wartości efektu.\n- Na koniec tury przy wartości 3 przechodzi w stan Oszołomienia na resztę walki.\n Nie znika.",
+      "pl": "- Maks. 3\n- Na koniec tury rośnie o 1\n- Na koniec tury zyskuje w następnej turze Spętań w liczbie wartości efektu.\n- Na koniec tury przy wartości 3 przechodzi w stan Przełamania na resztę walki.\n Nie znika.",
       "kr_sha256": "87d000127901ef027a2d74d06091c1c79e15536d4e5db4772cd1b89df52556f3",
       "en_sha256": "987d5497c9308162817eb0b07d3cad320274d3323bb2504b069c5118f1519a85",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBc].summary": {
-      "pl": "W następnej turze zyskuje Spętań w liczbie wartości.\nPrzy wartości 3 przechodzi w stan Oszołomienia na resztę walki.",
+      "pl": "W następnej turze zyskuje Spętań w liczbie wartości.\nPrzy wartości 3 przechodzi w stan Przełamania na resztę walki.",
       "kr_sha256": "31bdca313d7026ddac8d2424614b460e1f075f37a02932e619a1d1e6951d3756",
       "en_sha256": "3e728bf7ab2842216abad61a62f8bcc70085d05bbcbf6590297281fbcea8d17d",
       "origin": "ai"
@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBe].name": {
-      "pl": "Głęboka Żałoba",
+      "pl": "Głęboka strata",
       "kr_sha256": "5d01c7b3a6a699b97db0c2406461d95aa7f130a5b7c3a94e29d89bd6340fc746",
       "en_sha256": "24e5f72da90993c03641f240a1873c7e62e1fc9f51c7e4789bcb214433bce4e2",
       "origin": "ai"
     },
     "dataList[id=AaCfPcBf].desc": {
-      "pl": "- Przy określonym warunku, przy wartości 3+ na koniec tury, wszystkie części przechodzą w Oszołomienie w następnej turze.\nNakłada 3 Wrażliwości na część Łańcucha i znika",
+      "pl": "- Przy określonym warunku, przy wartości 3+ na koniec tury, wszystkie części przechodzą w Przełamanie w następnej turze.\nNakłada 3 Wrażliwości na część Łańcucha i znika",
       "kr_sha256": "9e451cec804288fb81f35787461f748f88b787c11bf8232f6d079fdbb7af3c6b",
       "en_sha256": "780ff3a14b529bd74506d98211cb554d2bcce702f6548f2e5101201ae10a6110",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBh].desc": {
-      "pl": "Jeżeli atakujący posiada Wybuchowy Gniew, otrzymuje +100% obrażeń",
+      "pl": "Jeżeli atakujący posiada Wybuchowy gniew, otrzymuje +100% obrażeń",
       "kr_sha256": "6cbdab491d3e6dcb0c14715dbf4b2cbe2ed6d0e9377d8a5d640e19b23f8cde40",
       "en_sha256": "33561bc31b9216adb1d406af90d5a9051b3fe1b962181fb5182788b37fdf54cf",
       "origin": "ai"
@@ -103,13 +103,13 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBn].desc": {
-      "pl": "- Zwiększa odporność na wszystkie Grzechy o (wartość x 0,2)\n- Przy wartości 3 przechodzi w stan Oszołomienia.",
+      "pl": "- Zwiększa odporność na wszystkie Grzechy o (wartość x 0,2)\n- Przy wartości 3 przechodzi w stan Przełamania.",
       "kr_sha256": "2a3b95ae65deab79b1bb13cf5410fd0ea16e5018a0fabdcc6a601d4428c1ca82",
       "en_sha256": "3b45651dc33ef5ee0d96a632ac0c1b5885dc62bbc9c0f152e509ca695c8a8435",
       "origin": "ai"
     },
     "dataList[id=AaCfPcBn].name": {
-      "pl": "Rwające Serce",
+      "pl": "Pękające serce",
       "kr_sha256": "25204303c8063320b5426173fbf5d714ee3a2e08272b80fd3b4ece764eb0e027",
       "en_sha256": "904a1d658e57fefa131a66e68e42edbfac46854308cb8b40771e40288516d1ff",
       "origin": "ai"
@@ -121,7 +121,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBo].name": {
-      "pl": "Postanowienie",
+      "pl": "Determinacja",
       "kr_sha256": "cca36bb53d51212b9d1da928c188652cee834214844908f768dd8e2252a61e75",
       "en_sha256": "c07513328104b15e2b3be00a018a690231b1fdf8fa441b5103182b3d8199aa55",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBq].name": {
-      "pl": "Złamane Serce",
+      "pl": "Rozdarte serce",
       "kr_sha256": "1db37e9ee08d706acd31a614792cd8415c087db18a86010ec810e8a80ebe7485",
       "en_sha256": "fbca576fc6411ca56ab453fc7eb408197a01356004d109b1b6c6d3bc6a40790f",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCfPcBs].name": {
-      "pl": "Nie Przeszkadzaj",
+      "pl": "Nie przeszkadzaj",
       "kr_sha256": "d815fa060e7a59894bb3a34bd342c388e2b684566d20aa4e9a1eeb01794bfa55",
       "en_sha256": "dfcf5b8aa63481abbd8c8aad4eed368a289c84e209c9eb7ce5c91c4305f624a5",
       "origin": "ai"

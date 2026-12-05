@@ -1,0 +1,49 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Zda się, że każdy pragnął ocalić inną chwilę.",
+      "kr_sha256": "a67df9e1aeec5a6d141fe74904f030a142c22787d7f35e790c4cfeb6ba7fd939",
+      "en_sha256": "1b277c825cc73ffd69cb8992e32bc2f3d2a36f6809787c5924e8ec976b97dfa1"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jedni chcieli, by wszystko zatrzymało się tak, jak jest,",
+      "kr_sha256": "94d8d7cf659a9eb2fb59716f50071ed878f045916ed5190c32de09a7b849bd81",
+      "en_sha256": "c2eefd56ebd29c64813bd3befc77f63c6c2a458216cb811676d29bc60e487682"
+    },
+    "dataList[id=2].content": {
+      "pl": "inni chcieli iść naprzód.",
+      "kr_sha256": "5d080a92559f3947156e1f02a91715b4316e6857142ecfc276bf8f966aa01d8d",
+      "en_sha256": "3e1416a433a2985a7d1129458c5b38e1511e4ff45bea2afad1a726a45056c3f6"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ja…",
+      "kr_sha256": "9a12b830c2e7b71fae9e96f902689bd6a3c133128e36f8b9c867f88a50a2a7cd",
+      "en_sha256": "1a4db574a9aee899c13b1ddf9f0f83feea512eb44c37020fac7021171b830fb3"
+    },
+    "dataList[id=4].content": {
+      "pl": "Łup! Łup! Łup!",
+      "kr_sha256": "8ee061101c4fd453e4b1c52d8503ffac230151db8d69e3f9db423a7c8f3604fd",
+      "en_sha256": "8bc39f70ea607374f62b2c53de95a0053491074e5dec2eafcaaca614fece8334"
+    },
+    "dataList[id=5].content": {
+      "pl": "Otrzymaliśmy zgłoszenie, że posiadacie technikę bez zezwolenia.",
+      "kr_sha256": "cb9d1a2b16e6f7d2c50f77555f6fabd58e5ae03560c87f4dcc54f8c57591cb88",
+      "en_sha256": "c9276425ba8fa5ad987c6114ca039950dd2c7499a2da8c165c871f6f573d2a92"
+    },
+    "dataList[id=6].content": {
+      "pl": "Do Young-jiego wysłałam już list, żeby się ukrył.",
+      "kr_sha256": "354dc65e76db8cc9a9bc6b34ddc0bddf8a6b9116a6b70d4c3d801fa89a0d40b7",
+      "en_sha256": "948ec50f549684627892f62488b82db8cbf301e0a5657fb34e33ccccbad485f3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zanim oni to zabiorą, musimy schować szkło i Lustro w piwnicy.",
+      "kr_sha256": "26b973a777caccbc72c1aef44a90d98e09d372efc6adee04b79ef345a79dd0ab",
+      "en_sha256": "3d2f34c1bd29d8344d4d57b5d41f6744321585ed2093d93b29f3aca55dd0000f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ja i Dongrang to przeniesiemy… a wy trzymajcie drzwi.",
+      "kr_sha256": "ebad8f5cace0c9c351681ebeaffcdd2bdb1f49c704475842cf470ab04b29e753",
+      "en_sha256": "d3571c8d1e513687def8151222765e512e733d8d2985d3272e383071b0adde5f"
+    }
+  }
+}

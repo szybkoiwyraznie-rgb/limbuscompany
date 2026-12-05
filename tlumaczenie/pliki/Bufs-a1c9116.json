@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=BurstAgility].desc": {
-      "pl": "- Wartość bazowa: 3\n- Gdy Rozdarcie zostanie wywołane przez trafienie Umiejętnością ataku celu o Szybkości 10 lub więcej, maleje o 1, a Licznik Rozdarcia rośnie o 1\n- Przy wartości 0 otrzymuje obrażenia Obżarstwa równe Mocy Rozdarcia i znika\n※ Ten efekt nie odświeża się",
+      "pl": "- Wartość bazowa: 3\n- Gdy Rozerwanie zostanie wywołane przez trafienie Umiejętnością ataku celu o Szybkości 10 lub więcej, maleje o 1, a Licznik Rozerwania rośnie o 1\n- Przy wartości 0 otrzymuje obrażenia Obżarstwa równe Mocy Rozerwania i znika\n※ Ten efekt nie odświeża się",
       "kr_sha256": "5cffddf06911b7d9cda332f5eda774062b9db1617dd47ac4e332153b672ea504",
       "en_sha256": "f31e613f399f415316883d75a35022c694fb4c278e93f12191f39f71d487e471",
       "origin": "ai"
@@ -97,13 +97,13 @@
       "origin": "ai"
     },
     "dataList[id=Persistent].desc": {
-      "pl": "Maks. stosów: 4\nGdy otrzymuje obrażenia redukujące HP do 0, z 80% szansą nie otrzymuje ich, leczy 60 HP, wychodzi z Oszołomienia i traci ten buff\n\nPoniższe efekty nie działają w następujących sytuacjach:\n- Gdy obrażenia Monety przy trafieniu przekraczają Maks. HP\n- Gdy posiada efekt obniżenia Leczenia HP\nNa koniec tury traci 1 stos",
+      "pl": "Maks. stosów: 4\nGdy otrzymuje obrażenia redukujące HP do 0, z 80% szansą nie otrzymuje ich, leczy 60 HP, wychodzi z Przełamania i traci ten buff\n\nPoniższe efekty nie działają w następujących sytuacjach:\n- Gdy obrażenia Monety przy trafieniu przekraczają Maks. HP\n- Gdy posiada efekt obniżenia Leczenia HP\nNa koniec tury traci 1 stos",
       "kr_sha256": "abdd0c1ed3498d065ce311c666bfbf5433fd19a1bd01519ec730869870a68b26",
       "en_sha256": "81dd4f724f7050a8ae3fba4ba6892104f127c8ba4009262bbb15e50e698401a8",
       "origin": "ai"
     },
     "dataList[id=Persistent].name": {
-      "pl": "Wytrwałość",
+      "pl": "Nieustępliwość",
       "kr_sha256": "071431c5f6cfca485d46d8e76fa2d3ef91648024ad500f49f71944911c800dae",
       "en_sha256": "d8e68f610a342f2574480e29f0916f9f7f08314557f557b19defe1bd32a8818d",
       "origin": "ai"

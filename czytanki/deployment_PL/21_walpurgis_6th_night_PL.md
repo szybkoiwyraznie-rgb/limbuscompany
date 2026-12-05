@@ -1,837 +1,436 @@
 # Limbus Company — 6. Noc Walpurgii — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `wp6`
 
 ### Etap 5-66
 
-- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Sword of a Forgotten Knight ×1 (poz. 55) (wsparcie); Sword of a Forgotten Knight ×1 (poz. 55) (wsparcie); Sword of a Forgotten Knight ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Miecz Zapomnianego Rycerza ×1 (poz. 55) (wsparcie); Miecz Zapomnianego Rycerza ×1 (poz. 55) (wsparcie); Miecz Zapomnianego Rycerza ×1 (poz. 55) (wsparcie)
 
 #### Rycerz Rozpaczy
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | —                     |
 | HP          | 783 (+27 za poziom)   |
 | Sloty akcji | start: 3 · maks. 4    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                               |
-| ------------------ | ------------------------------------- |
-| Poziom             | —                                     |
-| HP                 | 783 (+27 za poziom)                   |
-| Szybkość           | 2–4                                   |
-| Progi oszołomienia | 90% / 10%                             |
-| Odporności         | Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                     |
+| ----------------- | ------------------------------------------- |
+| Poziom            | —                                           |
+| HP                | 783 (+27 za poziom)                         |
+| Szybkość          | 2–4                                         |
+| Progi przełamania | 90% / 10%                                   |
+| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Part
+*Opis:* Część Rycerza Rozpaczy
 
-##### Umiejętność: Kaskada Rozpaczy
+##### Umiejętność: Nawałnica rozpaczy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostre Łzy
+##### Umiejętność: Ostre łzy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Płynące Łzy Rozpaczy
+##### Umiejętność: Rzeka łez rozpaczy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      5 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +3 |      5 |    1 |
 
-##### Umiejętność: Dzielony Smutek, Stępiały
+##### Umiejętność: Dzielony smutek tępieje
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |        +11 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          5 |        +11 |      1 |    1 |
 
-##### Umiejętność: Gwałtowna Kaskada Pustej Rozpaczy
+##### Umiejętność: Gwałtowna nawałnica pustej rozpaczy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          6 |        +10 |      1 |   10 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          6 |        +10 |      1 |   10 |
 
-##### Umiejętność: Arkan: Łza i Przebicie
+##### Umiejętność: Arcana: Tear and Pierce
 
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      5 |   10 |
+| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      5 |   10 |
 
 **Pasywki:**
 
-- **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglone w dół)
+- **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] (zaokrąglone w dół)
 jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
-- **River of Helpless Tears** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
-- **Shared Sorrow** — przy pierwszym Oszołamieniu dochodzi do siebie z Oszołamienia w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
-w następnej turze przyzywa Sword of a Forgotten Knight
-- **Weathered Knight** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
-przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Oszołamiona w następnej turze i zyskuje [Zwietczały Rycerz]
-- **Hollow Pride** — na koniec tury po pierwszym Oszołamieniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
-na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
-- **One Last Justice** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz]: nie traci HP poniżej 5%, a na koniec tury unicestwia się
+- **Rzeka bezradnych łez** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
+- **Dzielony smutek** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
+w następnej turze przyzywa Miecz Zapomnianego Rycerza
+- **Wysłużony rycerz** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
+przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [Wysłużony rycerz]
+- **Marna duma** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
+na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
+- **Ostatnia sprawiedliwość** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Wysłużony rycerz]: nie traci HP poniżej 5%, a na koniec tury unicestwia się
 
-#### Sword of a Forgotten Knight
+#### Miecz Zapomnianego Rycerza
 
-*Wystąpienia: ×3 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×6 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | —                     |
 | HP          | 42 (+1,45 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr   | Wartość                                                                                                                                          |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                |
-| HP         | 42 (+1,45 za poziom)                                                                                                                             |
-| Szybkość   | 1–3                                                                                                                                              |
-| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                        |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                              |
+| HP         | 42 (+1,45 za poziom)                                                                                                                                           |
+| Szybkość   | 1–3                                                                                                                                                            |
+| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
-##### Umiejętność: Wyblakła Wiara
+##### Umiejętność: Wyblakła wiara
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zwietrzała Duma
+##### Umiejętność: Wytarta duma
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Nieskończona Rozpacz
+##### Umiejętność: Niekończąca się rozpacz
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          5 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miecz Zaostrzony Łzami
+##### Umiejętność: Miecz Hartowany Łzami
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          5 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Klinga Przesiąknięta Żałobą
+##### Umiejętność: Miecz spowity żalem
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          8 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy
+- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
 ### Etap 5-67
 
-- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Heart-breaking Sword ×1 (poz. 55) (wsparcie); Heart-tearing Sword ×1 (poz. 55) (wsparcie); Heart-piercing Sword ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Rycerz Rozpaczy (wariant 2) ×1 (poz. 55); Miecz Kruszący Serca ×1 (poz. 55) (wsparcie); Miecz Rozdzierający Serca ×1 (poz. 55) (wsparcie); Miecz Przeszywający Serca ×1 (poz. 55) (wsparcie)
 
-#### Rycerz Rozpaczy
+#### Rycerz Rozpaczy (wariant 2)
 
-*Wystąpienia: ×1 (poz. 55).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | —                     |
 | HP          | 783 (+27 za poziom)   |
 | Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                               |
-| ------------------ | ------------------------------------- |
-| Poziom             | —                                     |
-| HP                 | 783 (+27 za poziom)                   |
-| Szybkość           | 2–4                                   |
-| Progi oszołomienia | 90% / 10%                             |
-| Odporności         | Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                     |
+| ----------------- | ------------------------------------------- |
+| Poziom            | —                                           |
+| HP                | 783 (+27 za poziom)                         |
+| Szybkość          | 2–4                                         |
+| Progi przełamania | 90% / 10%                                   |
+| Odporności        | Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
-*Opis:* KoD Part
+*Opis:* Część Rycerza Rozpaczy
 
-##### Umiejętność: Kaskada Rozpaczy
+##### Umiejętność: Nawałnica rozpaczy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      3 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +3 |      3 |    1 |
 
-##### Umiejętność: Ostre Łzy
+##### Umiejętność: Ostre łzy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      3 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +4 |      3 |    1 |
 
-##### Umiejętność: Płynące Łzy Rozpaczy
+##### Umiejętność: Rzeka łez rozpaczy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      5 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +3 |      5 |    1 |
 
-##### Umiejętność: Dzielony Smutek, Stępiały
+##### Umiejętność: Dzielony smutek tępieje
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |        +11 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          5 |        +11 |      1 |    1 |
 
-##### Umiejętność: Gwałtowna Kaskada Pustej Rozpaczy
+##### Umiejętność: Gwałtowna nawałnica pustej rozpaczy
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          6 |        +10 |      1 |   10 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          6 |        +10 |      1 |   10 |
 
-##### Umiejętność: Arkan: Łza i Przebicie
+##### Umiejętność: Arcana: Tear and Pierce
 
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      5 |   10 |
+| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      5 |   10 |
 
 **Pasywki:**
 
-- **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglone w dół)
+- **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] (zaokrąglone w dół)
 jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
-- **River of Helpless Tears** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
-- **Shared Sorrow** — przy pierwszym Oszołamieniu dochodzi do siebie z Oszołamienia w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
-w następnej turze przyzywa Heart-breaking Sword, Heart-tearing Sword i Heart-piercing Sword
-- **Weathered Knight** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
-przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Oszołamiona w następnej turze i zyskuje [Zwietczały Rycerz]
-- **Hollow Pride** — na koniec tury po pierwszym Oszołamieniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
-na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
-- **One Last Justice** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
+- **Rzeka bezradnych łez** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
+- **Dzielony smutek** — przy pierwszym Przełamaniu dochodzi do siebie z Przełamania w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
+w następnej turze przyzywa Miecz Kruszący Serca, Miecz Rozdzierający Serca i Miecz Przeszywający Serca
+- **Wysłużony rycerz** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
+przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Przełamana w następnej turze i zyskuje [Wysłużony rycerz]
+- **Marna duma** — na koniec tury po pierwszym Przełamaniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
+na koniec tury po pierwszym Przełamaniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
+- **Ostatnia sprawiedliwość** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Wysłużony rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
 
-#### Heart-breaking Sword
+#### Miecz Kruszący Serca
 
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                        |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                              |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                           |
+| Szybkość   | 1–3                                                                                                                                                                                            |
+| Odporności | Cięcie ×0,1; Przebicie ×0,1; Uderzenie ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|            |   (Zabójcza)                                                                                                                                                                                   |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
-##### Umiejętność: Wyblakła Wiara
+##### Umiejętność: Wyblakła wiara
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zwietrzała Duma
+##### Umiejętność: Wytarta duma
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nieskończona Rozpacz
+##### Umiejętność: Niekończąca się rozpacz
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          5 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miecz Zaostrzony Łzami
+##### Umiejętność: Miecz Hartowany Łzami
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          5 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Klinga Przesiąknięta Żałobą
+##### Umiejętność: Miecz spowity żalem
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          8 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
+- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Heart-tearing Sword
+#### Miecz Rozdzierający Serca
 
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                        |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                              |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                           |
+| Szybkość   | 1–3                                                                                                                                                                                            |
+| Odporności | Cięcie ×2; Przebicie ×0,1; Uderzenie ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|            |   (Zabójcza)                                                                                                                                                                                   |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
-##### Umiejętność: Wyblakła Wiara
+##### Umiejętność: Wyblakła wiara
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zwietrzała Duma
+##### Umiejętność: Wytarta duma
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nieskończona Rozpacz
+##### Umiejętność: Niekończąca się rozpacz
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          5 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miecz Zaostrzony Łzami
+##### Umiejętność: Miecz Hartowany Łzami
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          5 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Klinga Przesiąknięta Żałobą
+##### Umiejętność: Miecz spowity żalem
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          8 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
+- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
-#### Heart-piercing Sword
+#### Miecz Przeszywający Serca
 
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 55) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | —                     |
 | HP          | 63 (+2,17 za poziom)  |
 | Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr   | Wartość                                                                                                                                                                                        |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom     | —                                                                                                                                                                                              |
+| HP         | 63 (+2,17 za poziom)                                                                                                                                                                           |
+| Szybkość   | 1–3                                                                                                                                                                                            |
+| Odporności | Cięcie ×0,1; Przebicie ×2; Uderzenie ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Przygnębienie ×1,1; Pycha ×1,5 (Słaba); Zazdrość ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 |
+|            |   (Zabójcza)                                                                                                                                                                                   |
 
-*Opis:* KoD Sword Part
+*Opis:* Część Miecza Rycerza Rozpaczy
 
-##### Umiejętność: Wyblakła Wiara
+##### Umiejętność: Wyblakła wiara
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Zwietrzała Duma
+##### Umiejętność: Wytarta duma
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          4 |         +5 |      2 |    1 |
 
-##### Umiejętność: Nieskończona Rozpacz
+##### Umiejętność: Niekończąca się rozpacz
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |         +5 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          5 |         +5 |      2 |    1 |
 
-##### Umiejętność: Miecz Zaostrzony Łzami
+##### Umiejętność: Miecz Hartowany Łzami
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Klinga Przesiąknięta Żałobą
+##### Umiejętność: Miecz spowity żalem
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          8 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          8 |         +8 |      1 |    1 |
 
 **Pasywki:**
 
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
+- **Miecz przebijający rozpacz** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Zabójcza" na 1 inny losowy Miecz
+- **Miecz Zapomnianego Rycerza** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
+- **Ostrze wskazuje wszystkich, których nie zdołałam ochronić** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
+- **Odpoczynek** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
 na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
 
 ### Etap 5-68
 
-- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Sword of a Forgotten Knight ×1 (poz. 55) (wsparcie); Sword of a Forgotten Knight ×1 (poz. 55) (wsparcie); Sword of a Forgotten Knight ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Miecz Zapomnianego Rycerza ×1 (poz. 55) (wsparcie); Miecz Zapomnianego Rycerza ×1 (poz. 55) (wsparcie); Miecz Zapomnianego Rycerza ×1 (poz. 55) (wsparcie)
 
-#### Rycerz Rozpaczy
-
-*Wystąpienia: ×1 (poz. 55).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 783 (+27 za poziom)   |
-| Sloty akcji | start: 3 · maks. 4    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                               |
-| ------------------ | ------------------------------------- |
-| Poziom             | —                                     |
-| HP                 | 783 (+27 za poziom)                   |
-| Szybkość           | 2–4                                   |
-| Progi oszołomienia | 90% / 10%                             |
-| Odporności         | Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* KoD Part
-
-##### Umiejętność: Kaskada Rozpaczy
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ostre Łzy
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Płynące Łzy Rozpaczy
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      5 |    1 |
-
-##### Umiejętność: Dzielony Smutek, Stępiały
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |        +11 |      1 |    1 |
-
-##### Umiejętność: Gwałtowna Kaskada Pustej Rozpaczy
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          6 |        +10 |      1 |   10 |
-
-##### Umiejętność: Arkan: Łza i Przebicie
-
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      5 |   10 |
-
-**Pasywki:**
-
-- **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglone w dół)
-jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
-- **River of Helpless Tears** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
-- **Shared Sorrow** — przy pierwszym Oszołamieniu dochodzi do siebie z Oszołamienia w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
-w następnej turze przyzywa Sword of a Forgotten Knight
-- **Weathered Knight** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
-przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Oszołamiona w następnej turze i zyskuje [Zwietczały Rycerz]
-- **Hollow Pride** — na koniec tury po pierwszym Oszołamieniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
-na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
-- **One Last Justice** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz]: nie traci HP poniżej 5%, a na koniec tury unicestwia się
-
-#### Sword of a Forgotten Knight
-
-*Wystąpienia: ×3 (poz. 55) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 42 (+1,45 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość                                                                                                                                          |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                |
-| HP         | 42 (+1,45 za poziom)                                                                                                                             |
-| Szybkość   | 1–3                                                                                                                                              |
-| Odporności | Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* KoD Sword Part
-
-##### Umiejętność: Wyblakła Wiara
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          3 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zwietrzała Duma
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Nieskończona Rozpacz
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Miecz Zaostrzony Łzami
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          5 |        +10 |      1 |    1 |
-
-##### Umiejętność: Klinga Przesiąknięta Żałobą
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
-na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
+*Opis przy wcześniejszym spotkaniu: Rycerz Rozpaczy, Miecz Zapomnianego Rycerza.*
 
 ### Etap 5-69
 
-- **Fala 1:** Rycerz Rozpaczy ×1 (poz. 55); Heart-breaking Sword ×1 (poz. 55) (wsparcie); Heart-tearing Sword ×1 (poz. 55) (wsparcie); Heart-piercing Sword ×1 (poz. 55) (wsparcie)
+- **Fala 1:** Rycerz Rozpaczy (wariant 2) ×1 (poz. 55); Miecz Kruszący Serca ×1 (poz. 55) (wsparcie); Miecz Rozdzierający Serca ×1 (poz. 55) (wsparcie); Miecz Przeszywający Serca ×1 (poz. 55) (wsparcie)
 
-#### Rycerz Rozpaczy
-
-*Wystąpienia: ×1 (poz. 55).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 783 (+27 za poziom)   |
-| Sloty akcji | start: 4 · maks. 4    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                               |
-| ------------------ | ------------------------------------- |
-| Poziom             | —                                     |
-| HP                 | 783 (+27 za poziom)                   |
-| Szybkość           | 2–4                                   |
-| Progi oszołomienia | 90% / 10%                             |
-| Odporności         | Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* KoD Part
-
-##### Umiejętność: Kaskada Rozpaczy
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      3 |    1 |
-
-##### Umiejętność: Ostre Łzy
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      3 |    1 |
-
-##### Umiejętność: Płynące Łzy Rozpaczy
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +3 |      5 |    1 |
-
-##### Umiejętność: Dzielony Smutek, Stępiały
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |        +11 |      1 |    1 |
-
-##### Umiejętność: Gwałtowna Kaskada Pustej Rozpaczy
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          6 |        +10 |      1 |   10 |
-
-##### Umiejętność: Arkan: Łza i Przebicie
-
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      5 |   10 |
-
-**Pasywki:**
-
-- **Rycerz Rozpaczy** — otrzymuje -50% obrażeń z [Podpalenie], [Krwawienie], [Wstrząs], [Rozdarcie] i [Zatonięcie] (zaokrąglone w dół)
-jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu (nie zużywa też Licznika)
-- **River of Helpless Tears** — na początku tury, jeżeli żaden z mieczy na polu nie ma [Bezsilne Łzy], nakłada [Bezsilne Łzy] na 1 losowy miecz (1 raz na turę; nie aktywuje się, jeżeli jakiś miecz ma [Bezsilne Łzy])
-- **Shared Sorrow** — przy pierwszym Oszołamieniu dochodzi do siebie z Oszołamienia w następnej turze, po czym co turę zyskuje 10 [Ochrona] i 500 Tarczy
-w następnej turze przyzywa Heart-breaking Sword, Heart-tearing Sword i Heart-piercing Sword
-- **Weathered Knight** — za każdym razem, gdy miecz wbije się w tę jednostkę, zyskuje 1 [Pokruszona Duma], a zyskiwane co turę [Ochrona] maleje o 3, a zyskiwane co turę HP Tarczy maleje o 100
-przy 3 [Pokruszona Duma] jednostka przestaje zyskiwać [Ochrona] i Tarczę co turę, a zamiast tego zostaje Oszołamiona w następnej turze i zyskuje [Zwietczały Rycerz]
-- **Hollow Pride** — na koniec tury po pierwszym Oszołamieniu, jeżeli jakiś Grzesznik ma 5+ [Zimne, Czarne Łzy], używa w następnej turze Umiejętności obszarowej
-na koniec tury po pierwszym Oszołamieniu, jeżeli wszyscy Grzesznicy mają [Zimne, Czarne Łzy], zyskuje w następnej turze [Błogosławieństwo Rozpaczy]
-- **One Last Justice** — gdy ta jednostka zostanie trafiona ARCANA SLAVE mając [Zwietczały Rycerz] i mniej niż 600 HP: nie traci HP poniżej 5%, a na koniec tury unicestwia się
-
-#### Heart-breaking Sword
-
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 63 (+2,17 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×0,1; Kłucie ×0,1; Obuch ×2; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* KoD Sword Part
-
-##### Umiejętność: Wyblakła Wiara
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zwietrzała Duma
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Nieskończona Rozpacz
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Miecz Zaostrzony Łzami
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          5 |        +10 |      1 |    1 |
-
-##### Umiejętność: Klinga Przesiąknięta Żałobą
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
-na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
-
-#### Heart-tearing Sword
-
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 63 (+2,17 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×2; Kłucie ×0,1; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* KoD Sword Part
-
-##### Umiejętność: Wyblakła Wiara
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zwietrzała Duma
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Nieskończona Rozpacz
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Miecz Zaostrzony Łzami
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          5 |        +10 |      1 |    1 |
-
-##### Umiejętność: Klinga Przesiąknięta Żałobą
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
-na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
-
-#### Heart-piercing Sword
-
-*Wystąpienia: ×1 (poz. 55) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 63 (+2,17 za poziom)  |
-| Sloty akcji | start: 1 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr   | Wartość                                                                                                                                                                              |
-| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom     | —                                                                                                                                                                                    |
-| HP         | 63 (+2,17 za poziom)                                                                                                                                                                 |
-| Szybkość   | 1–3                                                                                                                                                                                  |
-| Odporności | Cięcie ×0,1; Kłucie ×2; Obuch ×0,1; Gniew ×0,8; Żądza ×0,8; Lenistwo ×0,8; Obżar. ×0,8; Posępność ×1,1; Pycha ×1,5 (Weak); Zawiść ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* KoD Sword Part
-
-##### Umiejętność: Wyblakła Wiara
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Zwietrzała Duma
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          4 |         +5 |      2 |    1 |
-
-##### Umiejętność: Nieskończona Rozpacz
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |         +5 |      2 |    1 |
-
-##### Umiejętność: Miecz Zaostrzony Łzami
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |        +10 |      1 |    1 |
-
-##### Umiejętność: Klinga Przesiąknięta Żałobą
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          8 |         +8 |      1 |    1 |
-
-**Pasywki:**
-
-- **Despair-piercing Sword** — jeżeli miecz z [Bezsilne Łzy] osiągnie 0 HP, wbija się w Rycerza Rozpaczy, po czym w następnej turze przenosi swoją odporność „Fatal" na 1 inny losowy Miecz
-- **Sword of a Forgotten Knight** — jeżeli trafi zniszczonym [Moneta Niezniszczalna], nie aktywuje efektu [Zatonięcie] celu
-- **The Sword Points Toward Those Who Could Not be Protected** — jeżeli jest wróg z [Inkantacja - Arcana Slave], priorytet: ta jednostka
-- **Respite** — HP tej jednostki nie spada poniżej 1, gdy nie ma [Bezsilne Łzy]
-na koniec tury, jeżeli HP tej jednostki spadnie do 1, gdy nie ma [Bezsilne Łzy], przywraca HP do maksimum
+*Opis przy wcześniejszym spotkaniu: Rycerz Rozpaczy (wariant 2), Miecz Kruszący Serca, Miecz Rozdzierający Serca, Miecz Przeszywający Serca.*

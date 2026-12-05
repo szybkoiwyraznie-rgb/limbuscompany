@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=136501].name": {
-      "pl": "Dignity of the B.E.",
+      "pl": "Majestat B.I.",
       "kr_sha256": "6db8bd1a73a0d8f598ec148884071aa2a2a97cf2c8a626faebae914a219cf484",
-      "en_sha256": "812d573dc30254c4b25a1bbd9314677e531fd1613cc09c1d051f34509ac8ed48",
-      "origin": "ai"
+      "en_sha256": "812d573dc30254c4b25a1bbd9314677e531fd1613cc09c1d051f34509ac8ed48"
     },
     "dataList[id=136502].desc": {
       "pl": "przy otrzymaniu trafienia: zyskuje 1 [LeakedOutSauce]",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=136502].name": {
-      "pl": "Bulging Chicken",
+      "pl": "Wylewający się kurczak",
       "kr_sha256": "523e75eafd134dfa8e8f28d2014d44c58566b6f0057110b95b177a1b7abc63e9",
-      "en_sha256": "c02600bae25c51dbc4b2f3129180c74d77768f62de2ef02059a27f2322555dda",
-      "origin": "ai"
+      "en_sha256": "c02600bae25c51dbc4b2f3129180c74d77768f62de2ef02059a27f2322555dda"
     },
     "dataList[id=136503].desc": {
       "pl": "jeżeli Szybkość tej jednostki jest wyższa niż Szybkość celu, Moc Starcia +(Szybkość / 3)",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=136503].name": {
-      "pl": "Marynata Tango",
+      "pl": "Kurza marynata tango",
       "kr_sha256": "e423015d96dd653e13be59745de96f2933a2044078b4613f0c20c34f3f8594c2",
-      "en_sha256": "7e19be6b5a7626ab90881928f29d3e8f6fd16c45af15e0d76a7db96b3313e173",
-      "origin": "ai"
+      "en_sha256": "7e19be6b5a7626ab90881928f29d3e8f6fd16c45af15e0d76a7db96b3313e173"
     },
     "dataList[id=138701].desc": {
       "pl": "na koniec tury nakłada w następnej turze 1 [DeliciousSauce] wszystkim wrogom",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=138701].name": {
-      "pl": "I'll Just Have to Force-feed You!",
+      "pl": "Wepchnę ci to prosto do gęby!",
       "kr_sha256": "d4b305938f20d8bae69973e7a6ce96a0e8a1f5f3bd4ea8afe8d642577e08ccfc",
-      "en_sha256": "0bd5fb6effa82aa44976f7720e7f3411822c17fc137c69ad37bf533fa7e12472",
-      "origin": "ai"
+      "en_sha256": "0bd5fb6effa82aa44976f7720e7f3411822c17fc137c69ad37bf533fa7e12472"
     },
     "dataList[id=138702].desc": {
       "pl": "na koniec tury przywraca 10 Poczytalności wszystkim wrogom i sojusznikom biorącym udział w walce (z wyłączeniem tej jednostki).",
@@ -55,10 +51,9 @@
       "origin": "ai"
     },
     "dataList[id=138702].name": {
-      "pl": "Let's All Cook Together!",
+      "pl": "Gotujmy wszyscy razem!",
       "kr_sha256": "a1ac66fba02587478aeb29adb57e162ea1415ba9b207c7d8e81900ae23d69784",
-      "en_sha256": "bbd71b4894d1bb0bd4b6711a6e9a9595532e64979384db60aa7f159e4edbf864",
-      "origin": "ai"
+      "en_sha256": "bbd71b4894d1bb0bd4b6711a6e9a9595532e64979384db60aa7f159e4edbf864"
     },
     "dataList[id=138703].desc": {
       "pl": "przy trafieniu atakiem tej jednostki zadaje -1% obrażeń za każdy 1% brakującego HP celu",
@@ -67,10 +62,9 @@
       "origin": "ai"
     },
     "dataList[id=138703].name": {
-      "pl": "It was All... for the Kids.",
+      "pl": "To wszystko… dla dzieci",
       "kr_sha256": "06166cb49c31860a4176d841c7c474f904418b1036b68dbe71d8bfabbe94da9c",
-      "en_sha256": "36216ef76315aa972efd583db2e1bbc10b573e48799f9ddb0a5472fc89690b40",
-      "origin": "ai"
+      "en_sha256": "36216ef76315aa972efd583db2e1bbc10b573e48799f9ddb0a5472fc89690b40"
     }
   }
 }

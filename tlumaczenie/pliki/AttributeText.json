@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=AZURE].name": {
-      "pl": "Posępność",
+      "pl": "Przygnębienie",
       "kr_sha256": "f524b0c43df5387c3c69dd533faca2b96c02421d1d928b2ba9a6fa80c5bd26ec",
       "en_sha256": "70c970f3ebda575285c1ae235975918d2c5dd74a2e870275e3af92a590569178",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=VIOLET].name": {
-      "pl": "Zawiść",
+      "pl": "Zazdrość",
       "kr_sha256": "0d2e004c2fa7b771791e4b247fae4269a04349856d7856ab1802fab46ee95c3c",
       "en_sha256": "65535c95e4b6c6021bf14a1749513d885fbb3b524855b2f0cba22d85d8aa6046",
       "origin": "ai"

@@ -1,76 +1,64 @@
 {
   "entries": {
     "dataList[id=8630_BUFF].content": {
-      "pl": "<color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1}/%",
+      "pl": "<color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{1} {2}/%",
       "kr_sha256": "6ab662da399250a75c887635059d1e1d24a146edab78e40a2fa685017bacad4a",
-      "en_sha256": "040980e9fe09d689239993cc356bb3345263c82c6ca0f8477a9ae6433e4c8bd9",
-      "origin": "ai"
+      "en_sha256": "040980e9fe09d689239993cc356bb3345263c82c6ca0f8477a9ae6433e4c8bd9"
     },
     "dataList[id=8630_SHIELD].content": {
       "pl": "<color=#ebcaa2>{0} zyskuje {1} Tarczy</color>",
       "kr_sha256": "8e382e214590a90cdcf421f1361365c872bc9f00b655b60ccf1648fd67beed3d",
-      "en_sha256": "bf4e78e314ba98ac10947413e9887a80dce29370ca362fac32c6fcacee365f67",
-      "origin": "ai"
+      "en_sha256": "bf4e78e314ba98ac10947413e9887a80dce29370ca362fac32c6fcacee365f67"
     },
     "dataList[id=863201_1_1].content": {
-      "pl": "<color=#ebcaa2>Oporności fizyczne {0} osłabione\\n- Oporność Cięcia, Kłucia i Uderzenia +0.3</color>",
+      "pl": "<color=#ebcaa2>{0}: odporności fizyczne słabną\n- odporność na Cięcie, Przebicie i Uderzenie +0,3</color>",
       "kr_sha256": "c59a8b92194ca7ea0c1dc04f67a52a4336dc27bf52528883c7b7d0fa2e64a74c",
-      "en_sha256": "af21c889a25a2b21a12e3ce279742c374e138fe3a66a30ad6fe6d5c9ae3c256e",
-      "origin": "ai"
+      "en_sha256": "af21c889a25a2b21a12e3ce279742c374e138fe3a66a30ad6fe6d5c9ae3c256e"
     },
     "dataList[id=863201_1_2].content": {
-      "pl": "<color=#ebcaa2>W tej turze {0} zadaje obrażenia +100% przy trafieniu krytycznym</color>",
+      "pl": "<color=#ebcaa2>W tej turze obrażenia krytyczne {0} rosną o 100%</color>",
       "kr_sha256": "86c2095e19b89a415246ff5023b34c9ad60444a6484a61267124d5395555ae79",
-      "en_sha256": "62048629e5e85065ba6bc2ac6d919a22dbd19943c9bba1c75700c417a7bfe3dd",
-      "origin": "ai"
+      "en_sha256": "62048629e5e85065ba6bc2ac6d919a22dbd19943c9bba1c75700c417a7bfe3dd"
     },
     "dataList[id=863201_2_1].content": {
-      "pl": "W tej turze <color=#ebcaa2>wszyscy sojusznicy</color> zyskują %{1} {0}/%",
+      "pl": "W tej turze <color=#ebcaa2>wszyscy sojusznicy</color> zyskują %{0} {1}/%",
       "kr_sha256": "a90a3753c7ac8056caabc17d90a4691e90df94df3cc5d9970a9bfeb3d61b36a6",
-      "en_sha256": "6f003d85a7ad6a8751924e04da91c1336f00899d3c1058ff52f593d909c5b6e9",
-      "origin": "ai"
+      "en_sha256": "6f003d85a7ad6a8751924e04da91c1336f00899d3c1058ff52f593d909c5b6e9"
     },
     "dataList[id=863301_1_1].content": {
-      "pl": "Przez 3 tury <color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1} i {4} {3}/%",
+      "pl": "<color=#ebcaa2>{0}</color> przez 3 tury zyskuje %{1} {2}, {3} {4}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "0a5f0970b58cae1e47b73315726a9de7c13c63a05c677c7a353ff30f8e93ac7c",
-      "en_sha256": "ecfd00f6f1269381dccdab951885e767fa5cb8366f0025f6bafe6ad769da3af7",
-      "origin": "ai"
+      "en_sha256": "ecfd00f6f1269381dccdab951885e767fa5cb8366f0025f6bafe6ad769da3af7"
     },
     "dataList[id=863301_2_1].content": {
-      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> <color=#fe4b48>tracą 10% PŻ.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy:</color> <color=#fe4b48>HP -10%</color>",
       "kr_sha256": "695ff2949789d3e4c39dc4bfbd007d8ba3c8f9793ca921e31edd2bc0fbbf3c4f",
-      "en_sha256": "0b7d2659d38c69c3bad643422dc0c278b9babd3263e3f3715116b55f88dee7b6",
-      "origin": "ai"
+      "en_sha256": "0b7d2659d38c69c3bad643422dc0c278b9babd3263e3f3715116b55f88dee7b6"
     },
     "dataList[id=863301_2_2].content": {
-      "pl": "Przez 3 tury <color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1} i {4} {3}/%",
+      "pl": "<color=#ebcaa2>{0}</color> przez 3 tury zyskuje %{1} {2}, {3} {4}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "0a5f0970b58cae1e47b73315726a9de7c13c63a05c677c7a353ff30f8e93ac7c",
-      "en_sha256": "ecfd00f6f1269381dccdab951885e767fa5cb8366f0025f6bafe6ad769da3af7",
-      "origin": "ai"
+      "en_sha256": "ecfd00f6f1269381dccdab951885e767fa5cb8366f0025f6bafe6ad769da3af7"
     },
     "dataList[id=863301_3_1].content": {
-      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy</color> <color=#fe4b48>tracą 15% PŻ.</color>",
+      "pl": "<color=#ebcaa2>Wszyscy Grzesznicy:</color> <color=#fe4b48>HP -15%</color>",
       "kr_sha256": "2f54b31906401d02c29a47aa6ba5854e338e9f47f5de2153d7125fd7046ada05",
-      "en_sha256": "7d9051f5a01772b2f9b62244d7cde5d3876ef47c835e3478d1683448a664f84d",
-      "origin": "ai"
+      "en_sha256": "7d9051f5a01772b2f9b62244d7cde5d3876ef47c835e3478d1683448a664f84d"
     },
     "dataList[id=863301_3_2].content": {
-      "pl": "Przez 3 tury <color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1} i {4} {3}/%",
+      "pl": "<color=#ebcaa2>{0}</color> przez 3 tury zyskuje %{1} {2}, {3} {4}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "0a5f0970b58cae1e47b73315726a9de7c13c63a05c677c7a353ff30f8e93ac7c",
-      "en_sha256": "ecfd00f6f1269381dccdab951885e767fa5cb8366f0025f6bafe6ad769da3af7",
-      "origin": "ai"
+      "en_sha256": "ecfd00f6f1269381dccdab951885e767fa5cb8366f0025f6bafe6ad769da3af7"
     },
     "dataList[id=863301_4_1].content": {
-      "pl": "<color=#fe4b48>Krwawa Uczta obecna</color> <color=#ebcaa2>w tym Spotkaniu</color> zostaje zmniejszona o połowę",
+      "pl": "<color=#ebcaa2>W tym etapie</color> <color=#fe4b48>krwawa uczta spada o połowę</color>",
       "kr_sha256": "c261bb307048e31ef2cb263ccd2ad2094bef76b9cea35c7c6a70435b79ce6778",
-      "en_sha256": "13059f77ad1293758e3ebe9ca25116525c269ffcd5b86acf80b5e9da38592244",
-      "origin": "ai"
+      "en_sha256": "13059f77ad1293758e3ebe9ca25116525c269ffcd5b86acf80b5e9da38592244"
     },
     "dataList[id=863301_4_2].content": {
-      "pl": "Przez 3 tury <color=#ebcaa2>{0}</color> <color=#ebcaa2>zyskuje</color> %{2} {1} i {4} {3}/%",
+      "pl": "<color=#ebcaa2>{0}</color> przez 3 tury zyskuje %{1} {2}, {3} {4}/%<color=#ebcaa2>.</color>",
       "kr_sha256": "0a5f0970b58cae1e47b73315726a9de7c13c63a05c677c7a353ff30f8e93ac7c",
-      "en_sha256": "ecfd00f6f1269381dccdab951885e767fa5cb8366f0025f6bafe6ad769da3af7",
-      "origin": "ai"
+      "en_sha256": "ecfd00f6f1269381dccdab951885e767fa5cb8366f0025f6bafe6ad769da3af7"
     }
   }
 }

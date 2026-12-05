@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_5_banned_personality_exist].content": {
-      "pl": "W składzie znajduje się niedostępna Tożsamość.\n\n※ Na Odcinkach 3 i 4 Linii 6 Kolei Załamania nie można używać Tożsamości wybranych na bezpośrednio poprzedzającym odcinku.",
+      "pl": "W składzie znajduje się niedostępna Tożsamość.\n\n※ Na Odcinkach 3 i 4 Linii 6 Lustrzanej Kolei Refrakcyjnej nie można używać Tożsamości wybranych na bezpośrednio poprzedzającym odcinku.",
       "kr_sha256": "194b22516a0186d63304e400c43e2d42ef37fafe36526a31a2ed6ca3d50056c5",
       "en_sha256": "578c1263e4e8e644c0b8476f5c07cafe2a7d25d3767f4c79846e6d9c5054f359",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_5_must_participate_all].content": {
-      "pl": "Nie wszyscy Grzesznicy zostali wystawieni.\n\n※ Aby wejść na Linię 5 Kolei Załamania, w składzie muszą znaleźć się wszyscy Grzesznicy.",
+      "pl": "Nie wszyscy Grzesznicy zostali wystawieni.\n\n※ Aby wejść na Linię 5 Lustrzanej Kolei Refrakcyjnej, w składzie muszą znaleźć się wszyscy Grzesznicy.",
       "kr_sha256": "033010f92e3ecd93b8919c64607a1e032a47236dc7a4ea210e1d3eb28f428e95",
       "en_sha256": "a7f26ee1e54dc6de91779e26a5fd50d8ff31658e2246081e6f0d488439c3cf1e",
       "origin": "ai"
@@ -85,19 +85,19 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_5_banner_reward_condition_1].content": {
-      "pl": "Zdobywane za ukończenie Kolei Załamania — Linii 5",
+      "pl": "Zdobywane za ukończenie Lustrzanej Kolei Refrakcyjnej — Linii 5",
       "kr_sha256": "44f35a380ed49b5dc974d18fb85e0290c785c0f957e3345bfd148b3065e15f99",
       "en_sha256": "47e7c2ed6e525e806819cf637745a4fa99055a7cd226936f00dc3754b6a79ed0",
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_5_banner_reward_condition_2].content": {
-      "pl": "Zdobywane za ukończenie Kolei Załamania — Linii 5 w maks. {0} łącznych turach przed końcem <color=#9a0634>Sezonu 5: Oblivion</color>",
+      "pl": "Zdobywane za ukończenie Lustrzanej Kolei Refrakcyjnej — Linii 5 w maks. {0} łącznych turach przed końcem <color=#9a0634>Sezonu 5: Oblivion</color>",
       "kr_sha256": "28089356acaf9a50fe845ff4eeeb22556a52a4af16053b4d7f8b8879df892946",
       "en_sha256": "ed5a3ab81b063e2a7cdc17c97e9042535daf798c2b76d745b2fdb9460097efce",
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_5_entrance_recommended_gacksung].content": {
-      "pl": "- E.G.O: Splot Nici poz. 4",
+      "pl": "- E.G.O: Interpretacja Anomalii poz. 4",
       "kr_sha256": "acfd64c6e48791b5a62b177fb6e3560f6656f7e77d2abc2abf3ce0fbbbf7cb90",
       "en_sha256": "edf27e92e93875c4aa75d21044fc254a127586109162950adc269a407029f1b3",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_advice_5_level_desc].content": {
-      "pl": "- Tożsamości: Synchronizacja poz. 4, poziom 50\n- E.G.O: Splot Nici poz. 4",
+      "pl": "- Tożsamości: Synchronizacja poz. 4, poziom 50\n- E.G.O: Interpretacja Anomalii poz. 4",
       "kr_sha256": "8304b31cd70a152be2edeef0e59809655db357732cf0d7a5c246f86f3832cb0b",
       "en_sha256": "12a40c0326e0a738979d80452abf36362c38818bd3628f16cd2ecbf9f0f5f364",
       "origin": "ai"

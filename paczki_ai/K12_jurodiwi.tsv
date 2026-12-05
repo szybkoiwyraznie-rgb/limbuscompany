@@ -1,0 +1,14 @@
+# K12 — 유로지비 = Jurodiwi (organizacja, l.mn.) / Jurodiwy (członek, l.poj.) według kanonu Tłumacza (2D306A/B, S203B, S216B, S217B, DanteNoteDetail_118). Zastępuje angielskie Yurodiviye/Yurodivy w tekstach AI (E-101).
+# Kolumny: zakres (* / =KR / fragment KR / @plik) / wzorzec regex / zamiana / uwaga.
+*	Y-Yurodiviye Miasta	J-Jurodiwi Miasta	도, 도시의 유로지비여, 단결하라!
+*	„Yurodiviye nie ma do stracenia nic prócz naszych łańcuchów	„Jurodiwi nie mają do stracenia nic prócz łańcuchów	유로지비가 끝에 잃을 것이라고는 사슬뿐이요
+*	Dystrykt 20 Yurodivy	Jurodiwi z Dystryktu 20	20구 유로지비 (przynależność)
+*	Yurodiviye Captain	Kapitan Jurodiwych	유로지비 대장 (jak Enemies 91017)
+*	Członek Yurodiviye	Członek Jurodiwych	유로지비 멤버
+*	kryjówka Yurodiviye	kryjówka Jurodiwych	유로지비 아지트 (jak nazwa wydarzenia)
+*	ludzie Yurodiviye	ludzie z Jurodiwych	유로지비 사람들
+*	\b(w|od|do) Yurodiviye\b	\1 Jurodiwych	dopełniacz/miejscownik l.mn.
+*	Yurodiviye rekrutują	Jurodiwi rekrutują	mianownik l.mn.
+*	Tożsamości (?:Yurodivy|Jurodiwi)\b	Tożsamości Jurodiwych	dopełniacz l.mn. (유로지비 인격)
+*	należy do Jurodiwi\b	należy do Jurodiwych	dopełniacz l.mn.
+*	\bYurodivy\b	Jurodiwy	członek, mianownik l.poj.

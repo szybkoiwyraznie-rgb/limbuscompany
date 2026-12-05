@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[key=D1003_B].texts[#13].text": {
-      "pl": "Hmm. Zdaje się, że nie da się tego przebić środkami fizycznymi, Kierowniku Wykonawczy.",
+      "pl": "Hmm. Zdaje się, że nie da się tego przebić środkami fizycznymi, Kierowniku.",
       "kr_sha256": "2230d27f34f3b0887658de6b7afc929f103caa086b0dbb6add4c1dea10457f92",
       "en_sha256": "b01b852048c9901d65bb3ffe4986b55f11874918879e72acf31a87cc88bc7ed5",
       "origin": "ai"
@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[key=D1003_B].texts[#7].text": {
-      "pl": "Teren poza tymi drzwiami nie został jeszcze skontrolowany, Kierowniku Wykonawczy. Proszę wycofać się na dystans obronny. Heathcliff wybije drzwi i rozpozna przód.",
+      "pl": "Teren poza tymi drzwiami nie został jeszcze skontrolowany, Kierowniku. Proszę wycofać się na dystans obronny. Heathcliff wybije drzwi i rozpozna przód.",
       "kr_sha256": "2248a77c9006f16c78b5ebd3c9772aab5ce89dca6514804bbd35c024c237059b",
       "en_sha256": "ebf6ee3dc1eea1d689a0b6cbcc15f858035428cd7628ffa9fc3db5230e92625b",
       "origin": "ai"
@@ -319,7 +319,7 @@
       "origin": "ai"
     },
     "dataList[key=D91003_B].texts[#3].text": {
-      "pl": "Bierzemy zwykłe drgania dźwiękowe, pozbawione znaczenia, i zamykamy je w formie języka — i przez to się komunikujemy.\\n",
+      "pl": "Bierzemy zwykłe drgania dźwiękowe, pozbawione znaczenia, i zamykamy je w formie języka — i przez to się komunikujemy.\n",
       "kr_sha256": "086c9be73983f7884ee9dd7236295402517de27788443509d0fdeb80001c6878",
       "en_sha256": "2d581a94e318fef968e8a00056ed8c0136a00622e4eddc7a4795b9d38658ea1d",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[key=D91005_B].texts[#13].text": {
-      "pl": "Dla mojej ukochanej młodszej,\\n- Carmen.",
+      "pl": "Dla mojej ukochanej młodszej,\n- Carmen.",
       "kr_sha256": "ed75c7869d2a6bd8c212ba4510995f208fd7b3ee1d7bcf019946120896d69371",
       "en_sha256": "3905d39d57080c7e4fccad2dc96c11eafea52be3f85b57869f14e0714f3e698f",
       "origin": "ai"

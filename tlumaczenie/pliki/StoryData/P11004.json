@@ -11,7 +11,7 @@
       "en_sha256": "d74611a5c36e53e5cdb24a4d55b94bdd3ff80f1460e5c0a78f82c3684f264de9"
     },
     "dataList[id=11].content": {
-      "pl": "No właśnie! - mówi dziecko niemal ze złością, ale pozostałe kręcą głowami i mówią zgodnym chórem:",
+      "pl": "No właśnie! - mówi nowy niemal ze złością, ale pozostali kręcą głowami i mówią zgodnym chórem:",
       "kr_sha256": "6019b87043a6f09c0479fa9dc4b71321e41703e53b5435eb689c46d48247f9e3",
       "en_sha256": "20f12c4e5f81429f7c4a4f6cde059f60ef7db990734cfffebab6bd1d2f64f74c"
     },
@@ -21,17 +21,17 @@
       "en_sha256": "4c393f482e97494f3919a7fbd3c768e25172a96f0273e5164020a26eccf33352"
     },
     "dataList[id=13].content": {
-      "pl": "Słysząc to, dziecko westchnęło.",
+      "pl": "Słysząc to, nowy westchnął.",
       "kr_sha256": "0afd30d1ae7d14aa2e181df92275a904d184a9012297a5c8323273eeca6783a2",
       "en_sha256": "01ebfb5fde4524b375fd0eb06b05b248a884f509b40c069e6e3c3ab700c5d384"
     },
     "dataList[id=14].content": {
-      "pl": "I… zrozumiało, że nie ma wyjścia.",
+      "pl": "I… zrozumiał, że nie ma wyjścia.",
       "kr_sha256": "2af510baf841efb3efa4957495bff1a8984451cb83c4879011c40d27dcc27db3",
       "en_sha256": "6f8d4ea6e6695ee0156d012343f6ee0d67cfd8914dbd3123b9aff8d9bff346d6"
     },
     "dataList[id=15].content": {
-      "pl": "Dziecko ostrożnie zwróciło się do tego, którego nazywano szefem:",
+      "pl": "Nowy ostrożnie zwrócił się do tego, którego nazywano szefem:",
       "kr_sha256": "78c8e353a9f8ff7eca1816f8ebffac32476e867d2e63148573085deb7072c1fa",
       "en_sha256": "5228bc00703eedb65189378fabade39336be821eddc85c25786a26055ef0e404"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "d737979cb54167931cc5f5af027e3bafdaecb8170beb638ea19c4d91347ff3a5"
     },
     "dataList[id=17].content": {
-      "pl": "Nie zdążyło dokończyć.",
+      "pl": "Nie zdążył dokończyć.",
       "kr_sha256": "825d38f0cfa1b2e3f082ca335a1c1003045d4589f161d34b1412f2ae2c83f160",
       "en_sha256": "8ad17ba539f2c62b9aba46e2d36d185a1a72e68abf622252d23aa5c0a73182b7"
     },
@@ -51,12 +51,12 @@
       "en_sha256": "2af9742dfb555b30ccc89804c59276bc57117fe644520912ca595e1eee9c4039"
     },
     "dataList[id=19].content": {
-      "pl": "Z głowy dziecka, które wypowiedziało słowo “piniata”, trysnęła fontanna krwi.",
+      "pl": "Z głowy nowego, który wypowiedział słowo “piniata”, trysnęła fontanna krwi.",
       "kr_sha256": "74191e01e989088e7f7d0da1ca2d2e291328550c374a5ab2841563018cbe5fdd",
       "en_sha256": "c7a94925b6d3f567403bac3633d069c50f3b4ed8402a6f2ddf9b8d1ff4129dab"
     },
     "dataList[id=1].content": {
-      "pl": "Źrenice dziecka zadrżały gwałtownie. Skóra pobladła, a elegancko wypielęgnowany wąsik zafalował.",
+      "pl": "Źrenice nowego zadrżały gwałtownie. Skóra pobladła, a elegancko wypielęgnowany wąsik zafalował.",
       "kr_sha256": "17899d8e3af0573a785d5b76647deca4e48ee4f12bdbd74c982e5c72f90bf2df",
       "en_sha256": "6626f7ffda0abd3ac5c6a184f5cd10f45bf5656543408b83d5e7fefb3ab075fa"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "521d3fdef57528eceb05361146f9399763ffb68f52a209914f137b9e40cdd4fb"
     },
     "dataList[id=22].content": {
-      "pl": "Szepczące między sobą dzieci z zadowoleniem patrzyły na leżącego i drapały się po głowach.",
+      "pl": "Szepczący między sobą członkowie bandy z zadowoleniem patrzyli na leżącego i drapali się po głowach.",
       "kr_sha256": "01be2eff591478db89122ecf4bfa9139093c7cb21064600538b2b32150a94d7d",
       "en_sha256": "888cd70277b49287be0338c0ef74c6a4c8df5662eca8b200292fd9120f907199"
     },
@@ -86,12 +86,12 @@
       "en_sha256": "0896f3daa461949327ea96b657fab6e4d831d01e378a678f190732c70a0af91b"
     },
     "dataList[id=3].content": {
-      "pl": "Inne dziecko łagodnym głosem uspokajało tamto.",
+      "pl": "Ktoś inny łagodnym głosem uspokajał nowego.",
       "kr_sha256": "2fca3f03ade3a1b8c7eb38cd1da09c0eb9474bc8d105b1de131f3ceed563f0fd",
       "en_sha256": "ab2081b49db8f529d543cd8377e8cf103e9826961bf5f55720fbd03d707c5f1f"
     },
     "dataList[id=4].content": {
-      "pl": "Wszystkie pozostałe dzieci patrzyły na to, które nazywano szefem, a które trzymało w dłoniach marakasy i trzęsło się jak osika.",
+      "pl": "Wszyscy pozostali patrzyli na tego, którego nazywano szefem, a który trzymał w dłoniach marakasy i trząsł się jak osika.",
       "kr_sha256": "7324d12e3647840ff76c8dc7dd9c60670b64ab13d5b66d44a426b685cc622642",
       "en_sha256": "21a79f5c9ff87ad5c9308cc9868a3b27faeba975dc3874b202107eaf27794f6d"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "ca5fcb73078bd26f0682e9e25889ea9246dd5648e91c16ae8a42bbe2251eeafa"
     },
     "dataList[id=7].content": {
-      "pl": "Twarz wskazanego dziecka zrobiła się już nie blada, ale niemal ołowiana.",
+      "pl": "Twarz nowego, na którego padło, zrobiła się już nie blada, ale niemal ołowiana.",
       "kr_sha256": "6ee867cd3cd6a892a14a91cc1ceb10ce17a0b144bd2d2fd1d2e47f7206856d6c",
       "en_sha256": "463bda24dcc5f96656c5808436c2cf8beea3e0346d688fff70d6b0a58a0e8af1"
     },

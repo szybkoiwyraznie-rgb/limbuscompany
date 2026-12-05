@@ -471,12 +471,12 @@
       "en_sha256": "7f4fae7fba8b38398fe79f788e6a407f58e093c0c73e6c17d4abf1d32220c501"
     },
     "dataList[id=92].content": {
-      "pl": "Kod purpurowy, kod purpurowy. Naruszenie Tabu K185 na miejscu.",
+      "pl": "Code Purple, Code Purple. Naruszenie Tabu K185 na miejscu.",
       "kr_sha256": "3cc3da4c9f90398bc1da2ce28c74a8cde20967bc165ac7664bc8adde62571ddc",
       "en_sha256": "38f3bcbdd8ab7ac5dd7ee43e1427ae333e3e69ffd7f57e62be3a76dfbe19700b"
     },
     "dataList[id=93].content": {
-      "pl": "Wzywam wsparcie Trombocytów. Powtarzam, Trombocyty…",
+      "pl": "Wzywam wsparcia Thrombocyte. Powtarzam, Thrombocyte…",
       "kr_sha256": "58e7b83993cf2248acfc4dd50446a29a7ecfb788a45e90ab019e9d13800bec0d",
       "en_sha256": "8dfe845ca496f47e0090000659bb0644db83d1767618f47cdc608b9facfb75d2"
     },
@@ -486,7 +486,7 @@
       "en_sha256": "c8ce38a07104aa511b4fc018b372170c516ea27edc3c2c41048e50085fd1179b"
     },
     "dataList[id=95].content": {
-      "pl": "Komunikat. Kod purpurowy, kod purpurowy. Hala Obiegu 2, stanowisko kontrolne 14. Trombocyty, Leukocyty.",
+      "pl": "Komunikat. Code Purple, Code Purple. Hala Obiegu 2, stanowisko kontrolne 14. Thrombocyte, Leukocyte.",
       "kr_sha256": "d3676c2a8dc7e3f54ca64e3d142da5781a0b44968bdd315a4c755d9a4c75457c",
       "en_sha256": "a5e6c17ceba879efbf5218669207116eb1ef539501e5d9c346196b52049295d0"
     },
@@ -506,7 +506,7 @@
       "en_sha256": "748192a5b5e7e4e4ba8dbb8e1736f086f2e420c76cd008acc2b5814af79fea97"
     },
     "dataList[id=99].content": {
-      "pl": "Trombo-, leuko-… Zda się, że chodzi o płytki krwi i białe krwinki.",
+      "pl": "Thrombo-, leuko-… Zda się, że chodzi o płytki krwi i białe krwinki.",
       "kr_sha256": "bea05459b6e16d1eb2fa4fd0a0d6fde6cbdcc91fe9877e59afe55ba5f7393e70",
       "en_sha256": "1330e536057d7612cbc97786f60abfe06272a6b1881e9b58993d4323ce190043"
     },

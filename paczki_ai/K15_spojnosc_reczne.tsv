@@ -1,0 +1,54 @@
+# K15 — reguły ręczne (E-107), dołączane przez tools/spojnosc_tlumacza.py --reczne po sekcji A, przed B.
+# Kolumny: zakres (fragment KR / ^plik :: adres) / wzorzec regex / zamiana / uwaga.
+# Dom Pająków: Tłumacz (LC_PL5) nazywa jednostki 아비/제자 „Ojciec Kciuka”, „Uczeń Kciuka”, „Uczennica Serdecznego Palca / Wskaziciela”,
+# a tytuły Tożsamości „Dom Pająków: Piastun z Kciuka” — tytułów Tożsamości (po „Pająków: ”) reguły nie ruszają.
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastun (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojciec \1	아비 = Ojciec (Enemies, LC_PL5)
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastuna (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojca \1	아비 = Ojciec (Enemies, LC_PL5)
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastunowi (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojcu \1	아비 = Ojciec (Enemies, LC_PL5)
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastunem (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojcem \1	아비 = Ojciec (Enemies, LC_PL5)
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastunie (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojcu \1	아비 = Ojciec (Enemies, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczeń (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Uczeń \1	제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Ucznia (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Ucznia \1	제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniowi (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Uczniowi \1	제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniem (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Uczniem \1	제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniu (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Uczniu \1	제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczeń (?:ze?) (Wskaziciela|Serdecznego Palca)(?![\w])	Uczennica \1	제자 = Uczennica (검지/약지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniowi (?:ze?) (Wskaziciela|Serdecznego Palca)(?![\w])	Uczennicy \1	제자 = Uczennica (검지/약지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniem (?:ze?) (Wskaziciela|Serdecznego Palca)(?![\w])	Uczennicą \1	제자 = Uczennica (검지/약지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniu (?:ze?) (Wskaziciela|Serdecznego Palca)(?![\w])	Uczennicy \1	제자 = Uczennica (검지/약지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczennica (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Uczennica \1	제자 = Uczennica (LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczennicy (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Uczennicy \1	제자 = Uczennica (LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczennicę (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Uczennicę \1	제자 = Uczennica (LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczennicą (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Uczennicą \1	제자 = Uczennica (LC_PL5)
+# 시테러: Tłumacz — „Morski Postrach” (mówca ScenarioModelCodes, LC_PL5); dotąd Sea Terror (K11, zasada b). Tłumacz decyduje.
+시테러	\ASea Terror\Z	Morski Postrach	시테러 — cały tekst
+시테러	(?<![\w])Sea Terrorów(?![\w])	Morskich Postrachów	시테러
+시테러	(?<![\w])Sea Terrorach(?![\w])	Morskich Postrachach	시테러
+시테러	(?<![\w])Sea Terrorami(?![\w])	Morskimi Postrachami	시테러
+시테러	(?<![\w])Sea Terrory(?![\w])	Morskie Postrachy	시테러
+시테러	(?<![\w])Sea Terror(?![\w])	Morskiego Postrachu	시테러 — w tekstach AI zawsze po rzeczowniku (Próbka, Okaz, Asymilacja, jednostka): dopełniacz
+# 수셰프: Tłumacz — „Zastępca szefa kuchni” (Enemies, LC_PL5); w opisach AI zawsze w mianowniku (podmiot).
+수셰프	(?<![\w])Sous-chef(?= (?:użyje|ma|jest|zdobywa|traktuje|nie pokona))	Zastępca szefa kuchni	수셰프
+# 신체파: Tłumacz — „Korporyzm” (dotąd „Szkoła Korporyzmu”); odmiana ręczna.
+신체파	(?<![\w])Szkoła Korporyzmu(?![\w])	Korporyzm	신체파
+신체파	(?<![\w])Szkoły Korporyzmu(?![\w])	Korporyzmu	신체파
+신체파	(?<![\w])Szkołę Korporyzmu(?![\w])	Korporyzm	신체파
+신체파	(?<![\w])Szkołą Korporyzmu(?![\w])	Korporyzmem	신체파
+신체파	(?<![\w])Szkole Korporyzmu(?![\w])	Korporyzmie	신체파
+# 크랲게: Tłumacz — „Śmieciokrab”.
+크랲게	(?<![\w])Kraba(?![\w])	Śmieciokraba	크랲게
+크랲게	(?<![\w])Krabem(?![\w])	Śmieciokrabem	크랲게
+크랲게	(?<![\w])Krabowi(?![\w])	Śmieciokrabowi	크랲게
+# Nazwy Tłumacza nieznane Morfeuszowi — odmiana ręczna (bez cudzysłowu zastępczego).
+여왕 요정	(?<![\w])Królowej Wróżek(?![\w])	Wróżkowej Królowej	여왕 요정 — Wróżkowa Królowa
+여왕 요정	(?<![\w])Królową Wróżek(?![\w])	Wróżkową Królową	여왕 요정
+키다리 요정	(?<![\w])Długonogą Wróżkę(?![\w])	Wróżkę-Długonóżkę	키다리 요정 — Wróżka-Długonóżka
+키다리 요정	(?<![\w])Długonogiej Wróżki(?![\w])	Wróżki-Długonóżki	키다리 요정
+키다리 요정	(?<![\w])Długonogą Wróżką(?![\w])	Wróżką-Długonóżką	키다리 요정
+원레그	(?<![\w])Surowej Nodze(?![\w])	Jednonogowi	원레그 — Jednonóg (celownik: „przekażmy … Jednonogowi”)
+원레그	(?<![\w])Surową Nogę(?![\w])	Jednonoga	원레그
+원레그	(?<![\w])Surową Nogą(?![\w])	Jednonogiem	원레그
+원레그	(?<![\w])Surowej Nogi(?![\w])	Jednonoga	원레그
+미끼 요정	(?<![\w])Wabiku Wróżek(?![\w])	Wróżkowej przynęcie	미끼 요정 — Wróżkowa przynęta (miejscownik)
+미끼 요정	(?<![\w])Wabika Wróżek(?![\w])	Wróżkowej przynęty	미끼 요정
+미끼 요정	(?<![\w])Wabikiem Wróżek(?![\w])	Wróżkową przynętą	미끼 요정

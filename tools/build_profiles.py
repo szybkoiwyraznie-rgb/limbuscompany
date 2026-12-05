@@ -36,7 +36,9 @@ from tools.static_data import StaticData
 ROOT = Path(__file__).resolve().parent.parent
 GAME = "Limbus Company"
 RANK = {1: "0", 2: "00", 3: "000"}
-RESIST = [(2.0, "Fatal"), (1.5, "Weak"), (1.0, "Normal"), (0.5, "Endured"), (0.25, "Ineff."), (0.0, "Immune")]
+# (threshold, ResistText id, EN fallback) — labels come from the game's ResistText in the reading language
+RESIST = [(2.0, "resist_weak", "Fatal"), (1.5, "resist_vulnerable", "Weak"), (1.0, "resist_normal", "Normal"),
+          (0.5, "resist_endure", "Endured"), (0.25, "resist_resist", "Ineff."), (0.0, "resist_immune", "Immune")]
 DEFENSE = {"GUARD": "obrona: blok", "EVADE": "obrona: unik", "COUNTER": "obrona: kontra"}
 ATTACK_UI = {"SLASH": "slash", "PENETRATE": "penetrate", "HIT": "hit"}
 ATTACK_FALLBACK = {"SLASH": "Slash", "PENETRATE": "Pierce", "HIT": "Blunt"}
@@ -61,11 +63,14 @@ def season(value: object) -> str:
     return "—" if value is None else str(value)
 
 
-def resist_label(value: object) -> str:
+def resist_name(value: float, names: dict[str, str] | None = None) -> str:
+    return next(((names or {}).get(key) or name for threshold, key, name in RESIST if value >= threshold), "?")
+
+
+def resist_label(value: object, names: dict[str, str] | None = None) -> str:
     if not isinstance(value, (int, float)):
         return "—"
-    label = next((name for threshold, name in RESIST if value >= threshold), "?")
-    return f"×{number(float(value))} ({label})"
+    return f"×{number(float(value))} ({resist_name(value, names)})"
 
 
 def merged_levels(entries: list[dict], key: str = "gaksungLevel") -> list[tuple[int, dict]]:
@@ -103,6 +108,9 @@ class Library:
         self.intro = {one_line(to_markdown(r.get("name"))): r for r in texts.table("IntroduceCharacter.json")}
         self.sins = {k: one_line(to_markdown(v.get("name"))) for k, v in texts.by_id("AttributeText").items()}
         self.ui = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("BattleUIText").items()}
+        self.resists = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("ResistText").items()}
+        # przynależność: kod ``associationList`` → nazwa z ``UnitKeyword_<KOD>`` (E-101)
+        self.associations = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("UnitKeyword").items()}
         self.voices: dict[int, list[dict]] = {}
         for logical in texts.names():
             path = PurePosixPath(logical)
@@ -119,6 +127,16 @@ class Library:
 
     def attack(self, key: object) -> str:
         return self.ui.get(ATTACK_UI.get(str(key), ""), "") or ATTACK_FALLBACK.get(str(key), str(key).title())
+
+    def association(self, code: object) -> str:
+        """Kod przynależności → nazwa z ``UnitKeyword``; bez wpisu: ``X_CORP`` → „Korp. X” (EN/KR: „X Corp.”)."""
+        name = self.associations.get(f"UnitKeyword_{code}")
+        if name:
+            return name
+        match = re.fullmatch(r"([A-Z])_CORP", str(code))
+        if match:
+            return f"Korp. {match[1]}" if self.texts.lang == "pl" else f"{match[1]} Corp."
+        return str(code).replace("_", " ").title()
 
     def identity_name(self, pid: int) -> tuple[str, str]:
         row = self.names.get(str(pid), {})
@@ -171,12 +189,11 @@ class Library:
         row = self.personalities[pid]
         title, name = self.identity_name(pid)
         out += [f"### {RANK.get(row.get('rank'), '?')} {title} — {name}", ""]
-        desc = one_line(self.kw(self.names.get(str(pid), {}).get("desc")))
-        if desc:
-            out += [f"> {desc}", ""]
+        # Pole `desc` w Personalities to tylko licznik („Druga Tożsamość Ryōshū”);
+        # pomijane na prośbę Właściciela (E-115).
         hp = row.get("hp", {}) or {}
         speeds = " / ".join(f"{a}–{b}" for a, b in zip(row.get("minSpeedList", []), row.get("maxSpeedList", [])))
-        resist = ", ".join(f"{self.attack(r.get('type'))} {resist_label(r.get('value'))}"
+        resist = ", ".join(f"{self.attack(r.get('type'))} {resist_label(r.get('value'), self.resists)}"
                            for r in (row.get("resistInfo", {}) or {}).get("atkResistList", []))
         stagger = " / ".join(f"{v}%" for v in (row.get("breakSection", {}) or {}).get("sectionList", []))
         params = [
@@ -186,9 +203,9 @@ class Library:
             ("Szybkość (ulepszenia 1–4)", speeds or "—"),
             ("Poziom obrony", f"poziom {signed(row.get('defCorrection'))}"),
             ("Odporności", resist or "—"),
-            ("Progi Stagger (HP)", stagger or "—"),
+            ("Progi Przełamania (HP)", stagger or "—"),
             ("Grzech wyróżniony", self.sin(row.get("uniqueAttribute"))),
-            ("Przynależność", ", ".join(str(a).title() for a in row.get("associationList", [])) or "—"),
+            ("Przynależność", ", ".join(self.association(a) for a in row.get("associationList", [])) or "—"),
             ("Słowa kluczowe", ", ".join(self.texts.keywords.get(k, k) for k in row.get("skillKeywordList", []))
              or "—"),
             ("Data aktualizacji", str(row.get("updatedDate", "—"))),
@@ -228,7 +245,8 @@ class Library:
                "- **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których "
                "coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.",
                "- **Poziom ataku/obrony** to korekta względem poziomu postaci.",
-               "- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).",
+               f"- **Odporności**: mnożnik obrażeń danego typu (×2 = {resist_name(2.0, self.resists)}, "
+               f"×0,5 = {resist_name(0.5, self.resists)}).",
                "- Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.", ""]
         intro = self.intro.get(name, {})
         if intro.get("description"):

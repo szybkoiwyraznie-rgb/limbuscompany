@@ -1,96 +1,96 @@
 # Limbus Company — Canto II: Niekochająca — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Canto II (`1-2`)
 
 ### Etap 2-2 · Lombard
 
-- **Fala 1:** Chuligan Liczący Liczby ×3 (poz. 6); Ostry Chuligan ×1 (poz. 6) (wsparcie); Chuligan z Wielkim Łbem ×1 (poz. 6) (wsparcie); Ostry Chuligan ×1 (poz. 6) (wsparcie); Chuligan z Wielkim Łbem ×1 (poz. 6) (wsparcie)
+- **Fala 1:** Zbir-rachmistrz ×3 (poz. 6); Bystry zbir ×1 (poz. 6) (wsparcie); Herszt zbirów ×1 (poz. 6) (wsparcie); Bystry zbir ×1 (poz. 6) (wsparcie); Herszt zbirów ×1 (poz. 6) (wsparcie)
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
-*Wystąpienia: ×3 (poz. 6).*
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 6).*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 1                                                |
-| HP                 | 20 (+0,69 za poziom)                             |
-| Szybkość           | 1–4                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                         |
-| Progi oszołomienia | 60%                                              |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45   |
-| Typ paniki         | Przytłoczenie                                    |
-| Odporności         | Cięcie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                |
+| ----------------- | ------------------------------------------------------ |
+| Poziom            | 1                                                      |
+| HP                | 20 (+0,69 za poziom)                                   |
+| Szybkość          | 1–4                                                    |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                               |
+| Progi przełamania | 60%                                                    |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45         |
+| Typ paniki        | Przytłoczenie                                          |
+| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +3 |      1 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
-*Wystąpienia: ×2 (poz. 6) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 6) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 1                                                |
-| HP                 | 20 (+0,69 za poziom)                             |
-| Szybkość           | 1–4                                              |
-| Sloty akcji        | start: 1/2/2/2 · maks. 2                         |
-| Progi oszołomienia | 60%                                              |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45   |
-| Typ paniki         | Przytłoczenie                                    |
-| Odporności         | Cięcie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                |
+| ----------------- | ------------------------------------------------------ |
+| Poziom            | 1                                                      |
+| HP                | 20 (+0,69 za poziom)                                   |
+| Szybkość          | 1–4                                                    |
+| Sloty akcji       | start: 1/2/2/2 · maks. 2                               |
+| Progi przełamania | 60%                                                    |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45         |
+| Typ paniki        | Przytłoczenie                                          |
+| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Niezgrabne dźgnięcie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          2 |         +5 |      1 |    1 |
 
-#### Chuligan z Wielkim Łbem
+#### Herszt zbirów
 
-*Wystąpienia: ×2 (poz. 6) · też jako wsparcie.*
+*Wystąpienia w tej części: ×2 w 1 spotkaniu (poz. 6) · też jako wsparcie.*
 
-| Parametr           | Wartość                                          |
-| ------------------ | ------------------------------------------------ |
-| Poziom             | 2                                                |
-| HP                 | 35 (+1,21 za poziom)                             |
-| Szybkość           | 1–2                                              |
-| Sloty akcji        | start: 1/2/2 · maks. 2                           |
-| Progi oszołomienia | 40%                                              |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45   |
-| Typ paniki         | Skurczenie                                       |
-| Odporności         | Cięcie ×2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                |
+| ----------------- | ------------------------------------------------------ |
+| Poziom            | 2                                                      |
+| HP                | 35 (+1,21 za poziom)                                   |
+| Szybkość          | 1–2                                                    |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                 |
+| Progi przełamania | 40%                                                    |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45         |
+| Typ paniki        | Skurczenie                                             |
+| Odporności        | Cięcie ×2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Obuch (×3)
+##### Umiejętność: Okładanie (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Ciężki Cios
+##### Umiejętność: Ciężkie uderzenie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          4 |         +6 |      1 |    1 |
 
 ##### Umiejętność: Blok
 
@@ -100,22 +100,22 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 2-4 · Wszy
 
-- **Fala 1:** Przechwalający Się Tingtangczyk ×2 (poz. 7); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 7); Przechwalający Się Tingtangczyk ×1 (poz. 7) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 7) (wsparcie); Przechwalający Się Tingtangczyk ×1 (poz. 7) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 7) (wsparcie)
+- **Fala 1:** Tingtangowiec, który chciał być groźny ×2 (poz. 7); Tingtangowiec nielubiący fasoli ×1 (poz. 7); Tingtangowiec, który chciał być groźny ×1 (poz. 7) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 7) (wsparcie); Tingtangowiec, który chciał być groźny ×1 (poz. 7) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 7) (wsparcie)
 
-#### Przechwalający Się Tingtangczyk
+#### Tingtangowiec, który chciał być groźny
 
-*Wystąpienia: ×4 (poz. 7) · też jako wsparcie.*
+*Wystąpienia w tej części: ×14 w 4 spotkaniach (poz. 7, 8, 9, 11) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 60%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 2                                                                       |
+| HP                | 46 (+1,59 za poziom)                                                    |
+| Szybkość          | 1–4                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 60%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Skurczenie                                                              |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -124,173 +124,99 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Zamach (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Paskudne Uderzenie (×2)
+##### Umiejętność: Podłe uderzenie (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +3 |      2 |    1 |
 
-##### Umiejętność: Malutkie Marzenie
+##### Umiejętność: Małe życzenie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +2 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +2 |      1 |    1 |
 
-#### Nienawidzący Fasoli Tingtangczyk
+#### Tingtangowiec nielubiący fasoli
 
-*Wystąpienia: ×3 (poz. 7) · też jako wsparcie.*
+*Wystąpienia w tej części: ×14 w 4 spotkaniach (poz. 7, 8, 9, 11) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 60%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 2                                                                       |
+| HP                | 46 (+1,59 za poziom)                                                    |
+| Szybkość          | 1–4                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 60%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Skurczenie                                                              |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Cięcie w Dół (×3)
+##### Umiejętność: Cięcie w dół (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Masywne Cięcie (×2)
+##### Umiejętność: Ciężkie cięcie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +1 |      3 |    1 |
 
-##### Umiejętność: Malutkie Marzenie
+##### Umiejętność: Małe życzenie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +2 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          4 |         +2 |      1 |    1 |
 
 ### Etap 2-5 · Jesteśmy z Limbu…
 
-- **Fala 1:** Przechwalający Się Tingtangczyk ×4 (poz. 8); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 8) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 8) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 8) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 8) (wsparcie)
+- **Fala 1:** Tingtangowiec, który chciał być groźny ×4 (poz. 8); Tingtangowiec nielubiący fasoli ×1 (poz. 8) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 8) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 8) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 8) (wsparcie)
 
-#### Przechwalający Się Tingtangczyk
+*Opis przy wcześniejszym spotkaniu: Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli.*
 
-*Wystąpienia: ×4 (poz. 8).*
+#### Tingtangowiec z wiejskim akcentem
 
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 60%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×9 w 3 spotkaniach (poz. 8, 9, 11) · też jako wsparcie.*
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zamach (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Paskudne Uderzenie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Malutkie Marzenie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +2 |      1 |    1 |
-
-#### Nienawidzący Fasoli Tingtangczyk
-
-*Wystąpienia: ×3 (poz. 8) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 60%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 2                                                                       |
+| HP                | 46 (+1,59 za poziom)                                                    |
+| Szybkość          | 1–4                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 30%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Skurczenie                                                              |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Cięcie w Dół (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +6 |      1 |    1 |
-
-##### Umiejętność: Masywne Cięcie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +1 |      3 |    1 |
-
-##### Umiejętność: Malutkie Marzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +2 |      1 |    1 |
-
-#### Prowincjonalny Tingtangczyk
-
-*Wystąpienia: ×1 (poz. 8) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 30%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Kłucie (×3)
+##### Umiejętność: Dłubnięcie (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Podłe Pchnięcie (×2)
+##### Umiejętność: Niecne pchnięcie (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Malutkie Marzenie
+##### Umiejętność: Małe życzenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -298,261 +224,37 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ### Etap 2-6 · Wieża z aut
 
-- **Fala 1:** Przechwalający Się Tingtangczyk ×2 (poz. 9); Nienawidzący Fasoli Tingtangczyk ×2 (poz. 9); Prowincjonalny Tingtangczyk ×1 (poz. 9); Przechwalający Się Tingtangczyk ×1 (poz. 9) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 9) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 9) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 9) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 9) (wsparcie)
+- **Fala 1:** Tingtangowiec, który chciał być groźny ×2 (poz. 9); Tingtangowiec nielubiący fasoli ×2 (poz. 9); Tingtangowiec z wiejskim akcentem ×1 (poz. 9); Tingtangowiec, który chciał być groźny ×1 (poz. 9) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 9) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 9) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 9) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 9) (wsparcie)
 
-#### Przechwalający Się Tingtangczyk
-
-*Wystąpienia: ×3 (poz. 9) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 60%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zamach (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Paskudne Uderzenie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Malutkie Marzenie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +2 |      1 |    1 |
-
-#### Nienawidzący Fasoli Tingtangczyk
-
-*Wystąpienia: ×4 (poz. 9) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 60%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Cięcie w Dół (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +6 |      1 |    1 |
-
-##### Umiejętność: Masywne Cięcie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +1 |      3 |    1 |
-
-##### Umiejętność: Malutkie Marzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +2 |      1 |    1 |
-
-#### Prowincjonalny Tingtangczyk
-
-*Wystąpienia: ×3 (poz. 9) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 30%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Kłucie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Podłe Pchnięcie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
-
-##### Umiejętność: Malutkie Marzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +2 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli, Tingtangowiec z wiejskim akcentem.*
 
 ### Etap 2-7 · Kanister życzeń
 
-- **Fala 1:** Prowincjonalny Tingtangczyk ×2 (poz. 11); Przechwalający Się Tingtangczyk ×1 (poz. 11); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 11); Prowincjonalny Tingtangczyk ×1 (poz. 11) (wsparcie); Przechwalający Się Tingtangczyk ×1 (poz. 11) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 11) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 11) (wsparcie); Przechwalający Się Tingtangczyk ×1 (poz. 11) (wsparcie); Nienawidzący Fasoli Tingtangczyk ×1 (poz. 11) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 11) (wsparcie); Prowincjonalny Tingtangczyk ×1 (poz. 11) (wsparcie); Boss Gangu Tingtang ×1 (poz. 11) (wsparcie)
+- **Fala 1:** Tingtangowiec z wiejskim akcentem ×2 (poz. 11); Tingtangowiec, który chciał być groźny ×1 (poz. 11); Tingtangowiec nielubiący fasoli ×1 (poz. 11); Tingtangowiec z wiejskim akcentem ×1 (poz. 11) (wsparcie); Tingtangowiec, który chciał być groźny ×1 (poz. 11) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 11) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 11) (wsparcie); Tingtangowiec, który chciał być groźny ×1 (poz. 11) (wsparcie); Tingtangowiec nielubiący fasoli ×1 (poz. 11) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 11) (wsparcie); Tingtangowiec z wiejskim akcentem ×1 (poz. 11) (wsparcie); Szef gangu Tingtang ×1 (poz. 11) (wsparcie)
 
-#### Prowincjonalny Tingtangczyk
+*Opis przy wcześniejszym spotkaniu: Tingtangowiec z wiejskim akcentem, Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli.*
 
-*Wystąpienia: ×5 (poz. 11) · też jako wsparcie.*
+#### Szef gangu Tingtang
 
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 30%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 11) · też jako wsparcie.*
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Kłucie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Podłe Pchnięcie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
-
-##### Umiejętność: Malutkie Marzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          4 |         +2 |      1 |    1 |
-
-#### Przechwalający Się Tingtangczyk
-
-*Wystąpienia: ×3 (poz. 11) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 60%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zamach (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Paskudne Uderzenie (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +3 |      2 |    1 |
-
-##### Umiejętność: Malutkie Marzenie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +2 |      1 |    1 |
-
-#### Nienawidzący Fasoli Tingtangczyk
-
-*Wystąpienia: ×4 (poz. 11) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                        |
-| ------------------ | -------------------------------------------------------------- |
-| Poziom             | 2                                                              |
-| HP                 | 46 (+1,59 za poziom)                                           |
-| Szybkość           | 1–4                                                            |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                         |
-| Progi oszołomienia | 60%                                                            |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                 |
-| Typ paniki         | Skurczenie                                                     |
-| Odporności         | Cięcie ×2; Kłucie ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Cięcie w Dół (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +6 |      1 |    1 |
-
-##### Umiejętność: Masywne Cięcie (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +1 |      3 |    1 |
-
-##### Umiejętność: Malutkie Marzenie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          4 |         +2 |      1 |    1 |
-
-#### Boss Gangu Tingtang
-
-*Wystąpienia: ×1 (poz. 11) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 2                                                             |
-| HP                 | 167 (+5,76 za poziom)                                         |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/3 · maks. 5                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -30 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Cięcie ×2; Kłucie ×0,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 2                                                                      |
+| HP                | 167 (+5,76 za poziom)                                                  |
+| Szybkość          | 3–5                                                                    |
+| Sloty akcji       | start: 1/2/3 · maks. 5                                                 |
+| Progi przełamania | 60% / 30%                                                              |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                         |
+| Typ paniki        | Wzburzenie                                                             |
+| Odporności        | Cięcie ×2; Przebicie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Podcięcie Gardła (×3)
+##### Umiejętność: Podcięcie gardła (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
@@ -564,328 +266,218 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +4 |      2 |    1 |
 
-##### Umiejętność: Spadaj! (×3)
+##### Umiejętność: Spierdalaj! (×3)
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: kontra |          3 |         +8 |      1 |    1 |
 
-##### Umiejętność: Okaleczenie
+##### Umiejętność: Masakra
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          1 |         +3 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          1 |         +3 |      3 |    1 |
 
-##### Umiejętność: Iskrzące Marzenie
+##### Umiejętność: Błyskające życzenie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          4 |         +3 |      1 |    1 |
 
-##### Umiejętność: Pokażę Ci, Co To Znaczy…!
+##### Umiejętność: Ja wam pokażę…!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Kłucie |          3 |         +3 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Przebicie |          3 |         +3 |      1 |    1 |
 
 **Pasywki:**
 
-- **Big Boss** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
-- **Not Me Boys!** — ta jednostka traci 15 Poczytalności za każdym razem, gdy zostaje pokonany sojusznik.
+- **Wielki Szef** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
+- **Chłopaki!** — ta jednostka traci 15 Poczytalności za każdym razem, gdy zostaje pokonany sojusznik.
 
 ### Etap 2-8 · Automaty do gry
 
-- **Fala 1:** Sztywny Ochroniarz Kasyna ×3 (poz. 10); Sztywny Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Sztywny Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie)
+- **Fala 1:** Wyprężony ochroniarz kasyna ×3 (poz. 10); Wyprężony ochroniarz kasyna ×1 (poz. 10) (wsparcie); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie); Wyprężony ochroniarz kasyna ×1 (poz. 10) (wsparcie); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie)
 
-#### Sztywny Ochroniarz Kasyna
+#### Wyprężony ochroniarz kasyna
 
-*Wystąpienia: ×5 (poz. 10) · też jako wsparcie.*
+*Wystąpienia w tej części: ×14 w 6 spotkaniach (poz. 10, 11, 12) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -30 · Panika przy SP -45                |
-| Typ paniki         | Przytłoczenie                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wykryto Intruza! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Ni z ruszenia! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +7 |      1 |    1 |
-
-##### Umiejętność: Będzie Boleć!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
-
-#### Pewny Siebie Ochroniarz Kasyna
-
-*Wystąpienia: ×2 (poz. 10) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Przytłoczenie                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 4                                                                       |
+| HP                | 47 (+1,62 za poziom)                                                    |
+| Szybkość          | 3–5                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 60% / 30%                                                               |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                          |
+| Typ paniki        | Przytłoczenie                                                           |
+| Odporności        | Cięcie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Intruza! (×3)
+##### Umiejętność: Wykryto intruza! (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ani kroku! (×2)
+##### Umiejętność: Ani drgnij! (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Będzie Boleć!
+##### Umiejętność: Zaboli!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          2 |         +2 |      3 |    1 |
+
+#### Pewny siebie ochroniarz kasyna
+
+*Wystąpienia w tej części: ×12 w 6 spotkaniach (poz. 10, 11, 12) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 4                                                                       |
+| HP                | 47 (+1,62 za poziom)                                                    |
+| Szybkość          | 3–5                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 60% / 30%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Przytłoczenie                                                           |
+| Odporności        | Cięcie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Nie wykonuje działań w tej turze.
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Wykryto intruza! (×3)
+
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +3 |      2 |    1 |
+
+##### Umiejętność: Stój, gdzie stoisz! (×2)
+
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +2 |      2 |    1 |
+
+##### Umiejętność: Zaboli!
+
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          2 |         +2 |      3 |    1 |
 
 ### Etap 2-9 · Performans
 
-- **Fala 1:** Sztywny Ochroniarz Kasyna ×2 (poz. 10); Pewny Siebie Ochroniarz Kasyna ×2 (poz. 10); Sztywny Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Skupiony Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Skupiony Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Szef Ochroniarzy Kasyna ×1 (poz. 10) (wsparcie)
+- **Fala 1:** Wyprężony ochroniarz kasyna ×2 (poz. 10); Pewny siebie ochroniarz kasyna ×2 (poz. 10); Wyprężony ochroniarz kasyna ×1 (poz. 10) (wsparcie); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie); Opanowany ochroniarz kasyna ×1 (poz. 10) (wsparcie); Opanowany ochroniarz kasyna ×1 (poz. 10) (wsparcie); Szef ochrony kasyna ×1 (poz. 10) (wsparcie)
 
-#### Sztywny Ochroniarz Kasyna
+*Opis przy wcześniejszym spotkaniu: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna.*
 
-*Wystąpienia: ×3 (poz. 10) · też jako wsparcie.*
+#### Opanowany ochroniarz kasyna
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -30 · Panika przy SP -45                |
-| Typ paniki         | Przytłoczenie                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×3 w 2 spotkaniach (poz. 10, 12) · też jako wsparcie.*
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wykryto Intruza! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Ni z ruszenia! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +7 |      1 |    1 |
-
-##### Umiejętność: Będzie Boleć!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
-
-#### Pewny Siebie Ochroniarz Kasyna
-
-*Wystąpienia: ×3 (poz. 10) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Przytłoczenie                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 4                                                                       |
+| HP                | 47 (+1,62 za poziom)                                                    |
+| Szybkość          | 3–5                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 60% / 30%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Przytłoczenie                                                           |
+| Odporności        | Cięcie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Wykryto Intruza! (×3)
+##### Umiejętność: Wykryto intruza! (×3)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Ani kroku! (×2)
+##### Umiejętność: Zaboli! (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Będzie Boleć!
+#### Szef ochrony kasyna
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
+*Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 10, 12) · też jako wsparcie.*
 
-#### Skupiony Ochroniarz Kasyna
-
-*Wystąpienia: ×2 (poz. 10) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Przytłoczenie                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wykryto Intruza! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Będzie Boleć! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
-
-#### Szef Ochroniarzy Kasyna
-
-*Wystąpienia: ×1 (poz. 10) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 78 (+2,69 za poziom)                                          |
-| Szybkość           | 1–4                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 40% / 20%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 4                                                                       |
+| HP                | 78 (+2,69 za poziom)                                                    |
+| Szybkość          | 1–4                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 40% / 20%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Wzburzenie                                                              |
+| Odporności        | Cięcie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Intruz Namierzony (×2)
+##### Umiejętność: Namierzono intruza (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Wykluczone (×2)
+##### Umiejętność: Nie ma mowy (×2)
 
 | Poz. | Grzech   | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: kontra |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Uważne Powstrzymywanie
+##### Umiejętność: Ostrożne powstrzymanie
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +4 |      2 |    1 |
 
-##### Umiejętność: Aresztowanie na Oślep
+##### Umiejętność: Bezwzględne obezwładnienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Uderzenie |          3 |         +2 |      3 |    1 |
 
 ### Etap 2-10 · U.K.
 
-- **Fala 1:** Sztywny Ochroniarz Kasyna ×2 (poz. 11); Wesoły Członek Gangu Mariachi ×2 (poz. 11)
-- **Fala 2:** Sztywny Ochroniarz Kasyna ×1 (poz. 11); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 11); Wesoły Członek Gangu Mariachi ×2 (poz. 11)
+- **Fala 1:** Wyprężony ochroniarz kasyna ×2 (poz. 11); Wesoły mariachi ×2 (poz. 11)
+- **Fala 2:** Wyprężony ochroniarz kasyna ×1 (poz. 11); Pewny siebie ochroniarz kasyna ×1 (poz. 11); Wesoły mariachi ×2 (poz. 11)
 
-#### Sztywny Ochroniarz Kasyna
+*Opis przy wcześniejszym spotkaniu: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna.*
 
-*Wystąpienia: ×3 (poz. 11).*
+#### Wesoły mariachi
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -30 · Panika przy SP -45                |
-| Typ paniki         | Przytłoczenie                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×15 w 4 spotkaniach (poz. 11, 12, 13) · też jako wsparcie.*
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wykryto Intruza! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Ni z ruszenia! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +7 |      1 |    1 |
-
-##### Umiejętność: Będzie Boleć!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
-
-#### Wesoły Członek Gangu Mariachi
-
-*Wystąpienia: ×4 (poz. 11).*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 70% / 40%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Skurczenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 5                                                                       |
+| HP                | 47 (+1,62 za poziom)                                                    |
+| Szybkość          | 2–5                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 70% / 40%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Skurczenie                                                              |
+| Odporności        | Cięcie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -894,15 +486,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Zatańczmy~ (×2)
 
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
+
+##### Umiejętność: Taniec pokoju (×2)
+
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Taniec Pokoju (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      2 |    1 |
+|    1 | Zazdrość | Cięcie |          3 |         +2 |      2 |    1 |
 
 ##### Umiejętność: ¡Olé! (×2)
 
@@ -910,113 +502,33 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pojedynek Taneczny
+##### Umiejętność: Pojedynek taneczny
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          2 |         +2 |      3 |    1 |
-
-#### Pewny Siebie Ochroniarz Kasyna
-
-*Wystąpienia: ×1 (poz. 11).*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Przytłoczenie                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wykryto Intruza! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Ani kroku! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Będzie Boleć!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          2 |         +2 |      3 |    1 |
 
 ### Etap 2-11 · U.K. 2
 
-- **Fala 1:** Wesoły Członek Gangu Mariachi ×4 (poz. 11)
-- **Fala 2:** Ożywiony Członek Gangu Mariachi ×4 (poz. 11)
+- **Fala 1:** Wesoły mariachi ×4 (poz. 11)
+- **Fala 2:** Żwawy mariachi ×4 (poz. 11)
 
-#### Wesoły Członek Gangu Mariachi
+*Opis przy wcześniejszym spotkaniu: Wesoły mariachi.*
 
-*Wystąpienia: ×4 (poz. 11).*
+#### Żwawy mariachi
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 70% / 40%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Skurczenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×14 w 3 spotkaniach (poz. 11, 12, 13) · też jako wsparcie.*
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zatańczmy~ (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Taniec Pokoju (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: ¡Olé! (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
-
-##### Umiejętność: Pojedynek Taneczny
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          2 |         +2 |      3 |    1 |
-
-#### Ożywiony Członek Gangu Mariachi
-
-*Wystąpienia: ×4 (poz. 11).*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 70% / 40%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Skurczenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 5                                                                       |
+| HP                | 47 (+1,62 za poziom)                                                    |
+| Szybkość          | 2–5                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 70% / 40%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Skurczenie                                                              |
+| Odporności        | Cięcie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -1025,47 +537,49 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Zatańczmy~ (×2)
 
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
+
+##### Umiejętność: Taniec namiętności (×2)
+
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
+|    1 | Zazdrość | Cięcie |          3 |         +2 |      2 |    1 |
 
-##### Umiejętność: Taniec Namiętności (×2)
+##### Umiejętność: Pojedynek taneczny (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pojedynek Taneczny (×2)
+##### Umiejętność: Wesołe dźgnięcia
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Wesołe Pchnięcia
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      4 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          2 |         +1 |      4 |    1 |
 
 ### Etap 2-12 · Porywający taniec
 
-- **Fala 1:** Wesoły Członek Gangu Mariachi ×3 (poz. 12); Ożywiony Członek Gangu Mariachi ×2 (poz. 12)
-- **Fala 2:** Wesoły Członek Gangu Mariachi ×2 (poz. 12); Ożywiony Członek Gangu Mariachi ×3 (poz. 12)
+- **Fala 1:** Wesoły mariachi (wariant 2) ×3 (poz. 12); Żwawy mariachi ×2 (poz. 12)
+- **Fala 2:** Wesoły mariachi ×2 (poz. 12); Żwawy mariachi ×3 (poz. 12)
 
-#### Wesoły Członek Gangu Mariachi
+*Opis przy wcześniejszym spotkaniu: Żwawy mariachi, Wesoły mariachi.*
 
-*Wystąpienia: ×3 (poz. 12).*
+#### Wesoły mariachi (wariant 2)
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | —                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 70% / 40%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Skurczenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×3 w 1 spotkaniu (poz. 12).*
+
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | —                                                                       |
+| HP                | 47 (+1,62 za poziom)                                                    |
+| Szybkość          | 2–5                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 70% / 40%                                                               |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                          |
+| Typ paniki        | Skurczenie                                                              |
+| Odporności        | Cięcie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
@@ -1074,15 +588,15 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Zatańczmy~ (×2)
 
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |         +1 |      3 |    1 |
+
+##### Umiejętność: Taniec pokoju (×2)
+
 | Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Taniec Pokoju (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      2 |    1 |
+|    1 | Zazdrość | Cięcie |          3 |         +2 |      2 |    1 |
 
 ##### Umiejętność: ¡Olé! (×2)
 
@@ -1090,575 +604,155 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pojedynek Taneczny
+##### Umiejętność: Pojedynek taneczny
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          2 |         +2 |      3 |    1 |
-
-#### Ożywiony Członek Gangu Mariachi
-
-*Wystąpienia: ×2 (poz. 12).*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 70% / 40%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Skurczenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zatańczmy~ (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Taniec Namiętności (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pojedynek Taneczny (×2)
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Wesołe Pchnięcia
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      4 |    1 |
-
-#### Wesoły Członek Gangu Mariachi
-
-*Wystąpienia: ×2 (poz. 12).*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 70% / 40%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Skurczenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zatańczmy~ (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Taniec Pokoju (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: ¡Olé! (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
-
-##### Umiejętność: Pojedynek Taneczny
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          2 |         +2 |      3 |    1 |
-
-#### Ożywiony Członek Gangu Mariachi
-
-*Wystąpienia: ×3 (poz. 12).*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 70% / 40%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Skurczenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zatańczmy~ (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Taniec Namiętności (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pojedynek Taneczny (×2)
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Wesołe Pchnięcia
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      4 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          2 |         +2 |      3 |    1 |
 
 ### Etap 2-13 · Powitanie
 
-- **Fala 1:** Sztywny Ochroniarz Kasyna ×1 (poz. 10); Pewny Siebie Ochroniarz Kasyna ×2 (poz. 10); Rozgrzewający Się Członek Gangu Tieqiu ×1 (poz. 10); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Rozgrzewający Się Członek Gangu Tieqiu ×1 (poz. 10) (wsparcie); Pewny Siebie Ochroniarz Kasyna ×1 (poz. 10) (wsparcie); Rozgrzewający Się Członek Gangu Tieqiu ×1 (poz. 10) (wsparcie)
+- **Fala 1:** Wyprężony ochroniarz kasyna ×1 (poz. 10); Pewny siebie ochroniarz kasyna ×2 (poz. 10); Rozgrzewający się członek Tieqiu ×1 (poz. 10); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 10) (wsparcie); Pewny siebie ochroniarz kasyna ×1 (poz. 10) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 10) (wsparcie)
 
-#### Sztywny Ochroniarz Kasyna
+*Opis przy wcześniejszym spotkaniu: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna.*
 
-*Wystąpienia: ×1 (poz. 10).*
+#### Rozgrzewający się członek Tieqiu
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -30 · Panika przy SP -45                |
-| Typ paniki         | Przytłoczenie                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×14 w 3 spotkaniach (poz. 10, 11, 12) · też jako wsparcie.*
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wykryto Intruza! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Ni z ruszenia! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +7 |      1 |    1 |
-
-##### Umiejętność: Będzie Boleć!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
-
-#### Pewny Siebie Ochroniarz Kasyna
-
-*Wystąpienia: ×4 (poz. 10) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 4                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 3–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Przytłoczenie                                                 |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Wykryto Intruza! (×3)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Ani kroku! (×2)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Będzie Boleć!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Obuch |          2 |         +2 |      3 |    1 |
-
-#### Rozgrzewający Się Członek Gangu Tieqiu
-
-*Wystąpienia: ×3 (poz. 10) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 55 (+1,9 za poziom)                                           |
-| Szybkość           | 1–4                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                    |
+| ----------------- | -------------------------------------------------------------------------- |
+| Poziom            | 5                                                                          |
+| HP                | 55 (+1,9 za poziom)                                                        |
+| Szybkość          | 1–4                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
+| Progi przełamania | 60% / 30%                                                                  |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
+| Typ paniki        | Wzburzenie                                                                 |
+| Odporności        | Przebicie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Deszcz Obelg (×2)
+##### Umiejętność: Grad wyzwisk (×2)
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |         −1 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          5 |         −1 |      2 |    1 |
 
-##### Umiejętność: Rozłupię Ci Ten Łeb (×3)
+##### Umiejętność: Łeb ci rozwalę, ino patrz (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
 
-##### Umiejętność: Na Co Patrzysz, Gało? (×2)
+##### Umiejętność: Czego się gapisz, ha? (×2)
 
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: No!
+##### Umiejętność: Ej!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         13 |        −10 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         13 |        −10 |      1 |    1 |
 
 ### Etap 2-14 · Powitanie 2
 
-- **Fala 1:** Zagrażający Członek Gangu Tieqiu ×2 (poz. 11); Rozgrzewający Się Członek Gangu Tieqiu ×2 (poz. 11); Zagrażający Członek Gangu Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający Się Członek Gangu Tieqiu ×1 (poz. 11) (wsparcie); Zagrażający Członek Gangu Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający Się Członek Gangu Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający Się Członek Gangu Tieqiu ×1 (poz. 11) (wsparcie)
+- **Fala 1:** Groźny członek Tieqiu ×2 (poz. 11); Rozgrzewający się członek Tieqiu ×2 (poz. 11); Groźny członek Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 11) (wsparcie); Groźny członek Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 11) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 11) (wsparcie)
 
-#### Zagrażający Członek Gangu Tieqiu
+*Opis przy wcześniejszym spotkaniu: Rozgrzewający się członek Tieqiu.*
 
-*Wystąpienia: ×4 (poz. 11) · też jako wsparcie.*
+#### Groźny członek Tieqiu
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 55 (+1,9 za poziom)                                           |
-| Szybkość           | 1–4                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 50%                                                           |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 11, 12) · też jako wsparcie.*
+
+| Parametr          | Wartość                                                                    |
+| ----------------- | -------------------------------------------------------------------------- |
+| Poziom            | 5                                                                          |
+| HP                | 55 (+1,9 za poziom)                                                        |
+| Szybkość          | 1–4                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                     |
+| Progi przełamania | 50%                                                                        |
+| Poczytalność      | Niskie Morale przy SP -20 · Panika przy SP -45                             |
+| Typ paniki        | Wzburzenie                                                                 |
+| Odporności        | Przebicie ×2; Uderzenie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
 **Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Krwawe Powitanie (×2)
+##### Umiejętność: Krwawe powitanie (×2)
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          9 |         −4 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          9 |         −4 |      1 |    1 |
 
-##### Umiejętność: Porozrywam Cię na Strzępy (×3)
+##### Umiejętność: Rozedrę cię, ino patrz (×3)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
 
-##### Umiejętność: Na Co Patrzysz, Gało? (×2)
+##### Umiejętność: Czego się gapisz, ha? (×2)
 
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      1 |    1 |
+| Poz. | Grzech        | Typ            | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | -------------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | obrona: kontra |          4 |         +4 |      1 |    1 |
 
-##### Umiejętność: No!
+##### Umiejętność: Ej!
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         13 |        −10 |      1 |    1 |
-
-#### Rozgrzewający Się Członek Gangu Tieqiu
-
-*Wystąpienia: ×5 (poz. 11) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 55 (+1,9 za poziom)                                           |
-| Szybkość           | 1–4                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Deszcz Obelg (×2)
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |         −1 |      2 |    1 |
-
-##### Umiejętność: Rozłupię Ci Ten Łeb (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
-
-##### Umiejętność: Na Co Patrzysz, Gało? (×2)
-
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-##### Umiejętność: No!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         13 |        −10 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |         13 |        −10 |      1 |    1 |
 
 ### Etap 2-15 · Ozór
 
-- **Fala 1:** Zagrażający Członek Gangu Tieqiu ×2 (poz. 12); Rozgrzewający Się Członek Gangu Tieqiu ×3 (poz. 12); Zagrażający Członek Gangu Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający Się Członek Gangu Tieqiu ×1 (poz. 12) (wsparcie); Zagrażający Członek Gangu Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający Się Członek Gangu Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający Się Członek Gangu Tieqiu ×1 (poz. 12) (wsparcie)
+- **Fala 1:** Groźny członek Tieqiu ×2 (poz. 12); Rozgrzewający się członek Tieqiu ×3 (poz. 12); Groźny członek Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 12) (wsparcie); Groźny członek Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 12) (wsparcie); Rozgrzewający się członek Tieqiu ×1 (poz. 12) (wsparcie)
 
-#### Zagrażający Członek Gangu Tieqiu
-
-*Wystąpienia: ×4 (poz. 12) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 55 (+1,9 za poziom)                                           |
-| Szybkość           | 1–4                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 50%                                                           |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Krwawe Powitanie (×2)
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          9 |         −4 |      1 |    1 |
-
-##### Umiejętność: Porozrywam Cię na Strzępy (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          2 |         +3 |      2 |    1 |
-
-##### Umiejętność: Na Co Patrzysz, Gało? (×2)
-
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-##### Umiejętność: No!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         13 |        −10 |      1 |    1 |
-
-#### Rozgrzewający Się Członek Gangu Tieqiu
-
-*Wystąpienia: ×6 (poz. 12) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 55 (+1,9 za poziom)                                           |
-| Szybkość           | 1–4                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 60% / 30%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Wzburzenie                                                    |
-| Odporności         | Kłucie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 1 Wzrost Obrażeń oraz 2 Wrażliwość
-**Efekt Paniki:** Początek Tury: zyskaj 2 Wzrost Obrażeń oraz 5 Wrażliwość
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Deszcz Obelg (×2)
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          5 |         −1 |      2 |    1 |
-
-##### Umiejętność: Rozłupię Ci Ten Łeb (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Cięcie |          3 |         +7 |      1 |    1 |
-
-##### Umiejętność: Na Co Patrzysz, Gało? (×2)
-
-| Poz. | Grzech    | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | obrona: kontra |          4 |         +4 |      1 |    1 |
-
-##### Umiejętność: No!
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |         13 |        −10 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Groźny członek Tieqiu, Rozgrzewający się członek Tieqiu.*
 
 ### Etap 2-18 · Zwycięzca
 
-- **Fala 1:** Wesoły Członek Gangu Mariachi ×2 (poz. 13); Ożywiony Członek Gangu Mariachi ×2 (poz. 13); Wesoły Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Ożywiony Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Wesoły Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Ożywiony Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Wesoły Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Ożywiony Członek Gangu Mariachi ×1 (poz. 13) (wsparcie); Ayed ×1 (poz. 13) (wsparcie)
+- **Fala 1:** Wesoły mariachi ×2 (poz. 13); Żwawy mariachi ×2 (poz. 13); Wesoły mariachi ×1 (poz. 13) (wsparcie); Żwawy mariachi ×1 (poz. 13) (wsparcie); Wesoły mariachi ×1 (poz. 13) (wsparcie); Żwawy mariachi ×1 (poz. 13) (wsparcie); Wesoły mariachi ×1 (poz. 13) (wsparcie); Żwawy mariachi ×1 (poz. 13) (wsparcie); Aida ×1 (poz. 13) (wsparcie)
 
-#### Wesoły Członek Gangu Mariachi
+*Opis przy wcześniejszym spotkaniu: Wesoły mariachi, Żwawy mariachi.*
 
-*Wystąpienia: ×5 (poz. 13) · też jako wsparcie.*
+#### Aida
 
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 70% / 40%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Skurczenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 13) · też jako wsparcie.*
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zatańczmy~ (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Taniec Pokoju (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: ¡Olé! (×2)
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: unik |          2 |         +6 |      1 |    1 |
-
-##### Umiejętność: Pojedynek Taneczny
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          2 |         +2 |      3 |    1 |
-
-#### Ożywiony Członek Gangu Mariachi
-
-*Wystąpienia: ×5 (poz. 13) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                       |
-| ------------------ | ------------------------------------------------------------- |
-| Poziom             | 5                                                             |
-| HP                 | 47 (+1,62 za poziom)                                          |
-| Szybkość           | 2–5                                                           |
-| Sloty akcji        | start: 1/2/2 · maks. 2                                        |
-| Progi oszołomienia | 70% / 40%                                                     |
-| Poczytalność       | Niskie Morale przy SP -20 · Panika przy SP -45                |
-| Typ paniki         | Skurczenie                                                    |
-| Odporności         | Cięcie ×2; Obuch ×0,75; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Zatańczmy~ (×2)
-
-| Poz. | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Kłucie |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Taniec Namiętności (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Cięcie |          3 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pojedynek Taneczny (×2)
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Wesołe Pchnięcia
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      4 |    1 |
-
-#### Ayed
-
-*Wystąpienia: ×1 (poz. 13) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                      |
-| ------------------ | ------------------------------------------------------------ |
-| Poziom             | 6                                                            |
-| HP                 | 184 (+6,35 za poziom)                                        |
-| Szybkość           | 3–6                                                          |
-| Sloty akcji        | start: 1/2/3 · maks. 5                                       |
-| Progi oszołomienia | 50% / 25%                                                    |
-| Poczytalność       | Niskie Morale przy SP -30 · Panika przy SP -45               |
-| Typ paniki         | Skurczenie                                                   |
-| Odporności         | Cięcie ×2; Obuch ×0,5; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                |
+| ----------------- | ---------------------------------------------------------------------- |
+| Poziom            | 6                                                                      |
+| HP                | 184 (+6,35 za poziom)                                                  |
+| Szybkość          | 3–6                                                                    |
+| Sloty akcji       | start: 1/2/3 · maks. 5                                                 |
+| Progi przełamania | 50% / 25%                                                              |
+| Poczytalność      | Niskie Morale przy SP -30 · Panika przy SP -45                         |
+| Typ paniki        | Skurczenie                                                             |
+| Odporności        | Cięcie ×2; Uderzenie ×0,5; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
 
 *Opis:* Wróg-Boss
 
-##### Umiejętność: Żarliwy Krok Taneczny (×2)
+##### Umiejętność: Porywający taniec namiętności (×2)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          2 |         +1 |      4 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          2 |         +1 |      4 |    1 |
 
-##### Umiejętność: To Wszystko, Co Masz? (×2)
+##### Umiejętność: Tylko na tyle cię stać? (×2)
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          4 |         +8 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          4 |         +8 |      1 |    1 |
 
 ##### Umiejętność: ¡Excelente! (×2)
 
@@ -1668,46 +762,48 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 ##### Umiejętność: Ostro!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          3 |         +3 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          3 |         +3 |      2 |    1 |
 
 ##### Umiejętność: Zwinnie~
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +2 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pañata Party~!
+##### Umiejętność: Impreza z piniatą~!
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +2 |      4 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +2 |      4 |    1 |
 
 **Pasywki:**
 
-- **Hora de Fiesta** — na początku tury wszyscy sojusznicy przywracają 10 Poczytalności
+- **Czas na imprezę** — na początku tury wszyscy sojusznicy przywracają 10 Poczytalności
 przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na początku tury.
-- **Se Acabó la Fiesta** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
+- **Koniec imprezy** — gdy ta jednostka zostaje pokonana, wszyscy jej sojusznicy tracą 45 Poczytalności.
 
-## Spotkania z Anomalią — Canto II
+### Etap 2-19 · Filia J-03
 
-Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
+**Loch — walki i wydarzenia**
 
-### Spotkanie 1
+*Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-- **Fala 1:** Peccatulum Gniewu ×3 (poz. 12)
+**Spotkanie 1 · Walka z Anomalią** (piętro 1, sektor 1) — *Wejście do wyrobiska*
 
-#### Peccatulum Gniewu
+- **Fala 1:** Peccatulum Irae ×3 (poz. 12)
 
-*Wystąpienia: ×3 (poz. 12).*
+#### Peccatulum Irae
+
+*Wystąpienia w tej części: ×8 w 4 spotkaniach (poz. 12, 13).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1715,42 +811,107 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                      |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                            |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                         |
+| Szybkość          | 2–5                                                                                                                                                          |
+| Progi przełamania | 60%                                                                                                                                                          |
+| Odporności        | Uderzenie ×2; Gniew ×0,75 (Odporna); Żądza ×2 (Zabójcza); Lenistwo ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Wypalanie (×3)
+##### Umiejętność: Przypalanie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          1 |         +3 |      2 |    1 |
 
-##### Umiejętność: Wybuchowy Gniew
+##### Umiejętność: Wybuchowy gniew
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Gniew  | Przebicie |          1 |        +10 |      1 |    1 |
 
-### Spotkanie 7
+**Spotkanie 2 · Walka** (piętro 1, sektor 2; ścieżka 1 z 3) — *Wyrobisko 1*
 
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 13); Peccatulum Gniewu ×2 (poz. 13)
+- **Fala 1:** Niewolnik ×2 (poz. 12); Wyprężony ochroniarz kasyna ×1 (poz. 12)
 
-#### Peccatulum Lenistwa
+*Opis przy wcześniejszym spotkaniu: Wyprężony ochroniarz kasyna.*
 
-*Wystąpienia: ×2 (poz. 13).*
+#### Niewolnik
+
+*Wystąpienia w tej części: ×13 w 5 spotkaniach (poz. 12, 13).*
+
+| Parametr          | Wartość                                                                 |
+| ----------------- | ----------------------------------------------------------------------- |
+| Poziom            | 2                                                                       |
+| HP                | 40 (+1,38 za poziom)                                                    |
+| Szybkość          | 2–6                                                                     |
+| Sloty akcji       | start: 1/2/2 · maks. 2                                                  |
+| Progi przełamania | 50%                                                                     |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45                          |
+| Typ paniki        | Skurczenie                                                              |
+| Odporności        | Cięcie ×2; Przebicie ×0,75; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Początek Tury: zyskaj 4 Spadek Mocy Ataku
+
+*Opis:* Zwykły Wróg
+
+##### Umiejętność: Rąbnięcie z góry (×4)
+
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          3 |         +5 |      1 |    1 |
+
+##### Umiejętność: Ukośna linia śmierci (×2)
+
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Przebicie |          2 |        +10 |      1 |    1 |
+
+**Spotkanie 3 · Walka** (piętro 1, sektor 2; ścieżka 2 z 3) — *Wyrobisko 2*
+
+- **Fala 1:** Niewolnik ×2 (poz. 12); Pewny siebie ochroniarz kasyna ×1 (poz. 12)
+
+*Opis przy wcześniejszym spotkaniu: Niewolnik, Pewny siebie ochroniarz kasyna.*
+
+**Spotkanie 4 · Walka** (piętro 1, sektor 2; ścieżka 3 z 3) — *Wyrobisko 3*
+
+- **Fala 1:** Niewolnik ×2 (poz. 12); Opanowany ochroniarz kasyna ×1 (poz. 12)
+
+*Opis przy wcześniejszym spotkaniu: Niewolnik, Opanowany ochroniarz kasyna.*
+
+**Spotkanie 5 · Trudna walka** (piętro 1, sektor 3; ścieżka 1 z 2) — *Wyrobisko 4*
+
+- **Fala 1:** Szef ochrony kasyna ×3 (poz. 12)
+
+*Opis przy wcześniejszym spotkaniu: Szef ochrony kasyna.*
+
+**Spotkanie 6 · Trudna walka** (piętro 1, sektor 3; ścieżka 2 z 2) — *Skład materiałów wybuchowych*
+
+- **Fala 1:** Niewolnik ×3 (poz. 12)
+- **Fala 2:** Wyprężony ochroniarz kasyna ×1 (poz. 12); Pewny siebie ochroniarz kasyna ×1 (poz. 12); Szef ochrony kasyna ×1 (poz. 12)
+
+*Opis przy wcześniejszym spotkaniu: Niewolnik, Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna, Szef ochrony kasyna.*
+
+**Spotkanie 7 · Walka z Anomalią** (piętro 1, sektor 5) — *Brama podziemnej fabryki*
+
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 13); Peccatulum Irae ×2 (poz. 13)
+
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae.*
+
+#### Peccatulum Pigritiae
+
+*Wystąpienia w tej części: ×9 w 5 spotkaniach (poz. 13, 14).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 5                     |
 | HP          | 33 (+0,79 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1758,120 +919,44 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                       |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Obuch ×2; Lenistwo ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                |
+| HP                | 33 (+0,79 za poziom)                                                                                                                                             |
+| Szybkość          | 1–2                                                                                                                                                              |
+| Progi przełamania | 30%                                                                                                                                                              |
+| Odporności        | Uderzenie ×2; Lenistwo ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Przetaczanie (×3)
+##### Umiejętność: Toczenie się (×3)
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          4 |         −1 |      1 |    1 |
 
-##### Umiejętność: Leniwy Uścisk
+##### Umiejętność: Gnuśny uścisk
 
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Lenistwo | Uderzenie |          5 |         +1 |      1 |    1 |
 
-#### Peccatulum Gniewu
+**Spotkanie 8 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 1 z 3) — *Linia produkcyjna 1*
 
-*Wystąpienia: ×2 (poz. 13).*
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 13); Silniejszy? Serio? ×2 (poz. 13)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae.*
 
-*Opis:* Główne Ciało
+#### Silniejszy? Serio?
 
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-### Spotkanie 9
-
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 13); Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13)
-
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                       |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Obuch ×2; Lenistwo ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×2 (poz. 13).*
+*Wystąpienia w tej części: ×15 w 8 spotkaniach (poz. 13, 15).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
 | Poziom      | 10                     |
 | HP          | 39 (+0,9375 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1879,97 +964,60 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                |
+| HP                | 40 (+0,96 za poziom)                                                                                                                                                             |
+| Szybkość          | 2–5                                                                                                                                                                              |
+| Progi przełamania | 50%                                                                                                                                                                              |
+| Odporności        | Uderzenie ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Mocno Pracuj! (×2)
+##### Umiejętność: Pilnie! (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          2 |         +9 |      1 |    1 |
 
-##### Umiejętność: Do Pracy…
+##### Umiejętność: Do roboty…
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         −1 |      2 |    1 |
 
-##### Umiejętność: Zajęty...
+##### Umiejętność: Zajęty…
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
 
-##### Umiejętność: A-L-A-R-M!!!
+##### Umiejętność: A-LARM!!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          1 |         +1 |      3 |    1 |
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz stać się silny** — na początku tury zyskuje 1 Ochrony.
 
-### Spotkanie 10
+**Spotkanie 9 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 2 z 3) — *Linia produkcyjna 2*
 
-- **Fala 1:** Peccatulum Gniewu ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
+- **Fala 1:** Peccatulum Irae ×2 (poz. 13); Jestem mocarny! Naprawdę? ×2 (poz. 13)
 
-#### Peccatulum Gniewu
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae.*
 
-*Wystąpienia: ×2 (poz. 13).*
+#### Jestem mocarny! Naprawdę?
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Zrobiłem Się Mocny! Serio?
-
-*Wystąpienia: ×2 (poz. 13).*
+*Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 13, 15).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
 | Poziom      | 10                     |
 | HP          | 39 (+0,9375 za poziom) |
 | Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
 
@@ -1977,389 +1025,385 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                          |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                                |
+| HP                | 40 (+0,96 za poziom)                                                                                                                                                             |
+| Szybkość          | 2–5                                                                                                                                                                              |
+| Progi przełamania | 50%                                                                                                                                                                              |
+| Odporności        | Uderzenie ×2; Gniew ×2 (Zabójcza); Żądza ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Pycha ×2 (Zabójcza); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
+##### Umiejętność: Miejmy to z głowy… (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
 
-##### Umiejętność: Sumiennie!
+##### Umiejętność: Pracowicie!
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Zajęty...
+##### Umiejętność: Zajęty…
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
 
-##### Umiejętność: A-L-A-R-M!!!
+##### Umiejętność: A-LARM!!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
-
-### Spotkanie 11
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×4 (poz. 13)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×4 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          1 |         +1 |      3 |    1 |
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Musisz stać się silny** — na początku tury zyskuje 1 Ochrony.
 
-### Spotkanie 12
+**Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1; ścieżka 3 z 3) — *Linia produkcyjna 3*
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×4 (poz. 13)
 
-#### Czy Zostałem Silniejszy? Naprawdę?
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?.*
 
-*Wystąpienia: ×2 (poz. 13).*
+**Spotkanie 11 · Walka z Anomalią** (piętro 2, sektor 2; ścieżka 1 z 2) — *Hala wtryskarek*
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+- **Fala 1:** Silniejszy? Serio? ×2 (poz. 13); Jestem mocarny! Naprawdę? ×2 (poz. 13)
 
-*Opis:* Główne Ciało
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-**Części (anatomia):**
+**Wydarzenie · Podejrzanie błyszczący automat** (piętro 2, sektor 2; ścieżka 2 z 2) — *Sala pstrokatych automatów*
 
-##### Tułów
+*Zapowiedź:* Czym jest subDesc?
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+Pośrodku fabryki stoi automat z wielkimi przyciskami.
 
-*Opis:* Część
+Kolorowe, uroczo wyglądające przyciski…  
+Mam wrażenie, że po prostu muszę je wcisnąć.
 
-##### Umiejętność: Mocno Pracuj! (×2)
+Który przycisk nacisnąć?
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
+**Wybór 1:** Nacisnąć czerwony przycisk z pięścią.
 
-##### Umiejętność: Do Pracy…
+“Gratulacje! Gratulacje!”
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
+Coś z grzechotem spadło do podajnika.
 
-##### Umiejętność: Zajęty...
+To chyba zabawkowa pięść.
 
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
+**Wybór 2:** Nacisnąć żółty przycisk ze stopą.
 
-##### Umiejętność: A-L-A-R-M!!!
+“Gratulacje! Gratulacje!”
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
+Coś z grzechotem spadło do podajnika.
 
-**Pasywki:**
+To chyba zabawkowa stopa.
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+**Wybór 3:** Nacisnąć zielony przycisk z serduszkiem.
 
-#### Zrobiłem Się Mocny! Serio?
+“Gratulacje! Gratulacje!”
 
-*Wystąpienia: ×2 (poz. 13).*
+Coś z grzechotem spadło do podajnika.
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+To chyba zabawkowa śruba.
 
-*Opis:* Główne Ciało
+**Wybór 4:** Nacisnąć po kolei każdy przycisk.
 
-**Części (anatomia):**
+“Błąd! Błąd!”
 
-##### Tułów
+Automat nagle zaczął się głośno trząść.
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+“C-co mu się stało?”
 
-*Opis:* Część
+“Haa, przecież mówiłam, żeby nie być takim chci…”
 
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
+Nim te słowa wybrzmiały do końca, maszyna wybuchła, wypluwając chmarę zabawkowych części.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
+**Wybór 5:** Nie naciskać żadnego przycisku.
 
-##### Umiejętność: Sumiennie!
+Trzeba się oprzeć tej dziwnej aurze.  
+Majstrowanie przy czymś nieznanym nie wyjdzie nam na dobre.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
+Odszedłem od automatu, niczego nie dotykając.
 
-##### Umiejętność: Zajęty...
+**Spotkanie 12 · Walka z bossem** (piętro 2, sektor 3) — *Montownia podzespołów*
 
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
+- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Chcesz oberwać? Boleśnie? ×1 (poz. 13)
 
-##### Umiejętność: A-L-A-R-M!!!
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
+#### Chcesz oberwać? Boleśnie?
 
-**Pasywki:**
-
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
-
-### Spotkanie 13
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Chcesz oberwać? Mocno? ×1 (poz. 13)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
-
-#### Zrobiłem Się Mocny! Serio?
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Sumiennie!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
-
-#### Chcesz oberwać? Mocno?
-
-*Wystąpienia: ×1 (poz. 13).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 13).*
 
 | Parametr    | Wartość                |
 | ----------- | ---------------------- |
 | Poziom      | 10                     |
 | HP          | 104 (+3,575 za poziom) |
 | Sloty akcji | start: 1 · maks. 4     |
-| Odporności  | wszystkie ×1 (Normal)  |
+| Odporności  | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Wzmocniony człowiek: wybór 1
+
+*Zapowiedź:* Powaliliśmy drania, a on znów wstał. Jak to możliwe?
+
+Dlaczego wzmocnieni ludzie wciąż wstają z martwych?  
+Grzesznicy szeptali między sobą.
+
+“Być może nie są oni żywi.  
+A skoro tak, nie mogą też umrzeć.”
+
+“Nie, przecież nie chodzi o rozważania filozoficzne.”
+
+“Hmm~ Mnie to wygląda, jakby rozwalony mur sam się z powrotem układał z cegieł.”
+
+“…Chyba coś słychać z fabryki z tyłu.”
+
+Na słowa ostatniego Grzesznika wszyscy spojrzeli ponad wzmocnionych ludzi.  
+Z fabryki, z której przed chwilą nie dochodził żaden dźwięk, dobiegał szczęk żelaza.
+
+Może zbadać tę podejrzaną fabrykę?
+
+**Wybór 1:** Zbadać fabrykę.
+
+Postanowiliśmy zbadać fabrykę.  
+Ale przejść obok wzmocnionych ludzi, ot tak ich ignorując, to chyba zbyt niebezpieczne.
+
+Może jeśli unieszkodliwimy największego z nich, zrobi się luka, przez którą się prześlizgniemy?
+
+**Wybór 2:** Nie pójdziemy w niebezpieczne miejsce. Walczymy dalej.
+
+“Naprawdę musimy się pchać w takie miejsce?”
+
+burknął jeden z Grzeszników.  
+Ma rację. Nie ma potrzeby ryzykować.
+
+Skoro ciągle wstają z martwych, wystarczy ich bić, aż już nie wstaną.
+
+**Punkt wyboru 2** — Wzmocniony człowiek: wybór 2
+
+*Zapowiedź:* Celujcie w największego!
+
+Zgodnie z planem unieszkodliwiliśmy największego wzmocnionego człowieka i zrobiła się luka.
+
+“C-co to za miejsce…”
+
+“Wygląda na fabrykę zabawek.”
+
+Patrząc na olbrzymią maszynę, Grzesznicy rzucają po kilka słów.
+
+“Ach! Spójrzcie jeno na to!”
+
+Grzesznik wskazał pulpit sterowniczy z kilkoma przyciskami.
+
+\<Czy kochasz Miasto, w którym stoisz?>
+
+Co nacisnąć?
+
+**Wybór 1:** Tak.
+
+Nietypowe dane wejściowe.
+
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
+
+Rozpoczynam zasypywanie obiektu. 3, 2…
+
+“Do tyłu, biegiem!!”
+
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
+
+Najpierw trzeba się chyba stąd wydostać, prawda?
+
+**Wybór 2:** Nie.
+
+*Wynik 1:* Nietypowe dane wejściowe.
+
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
+
+Rozpoczynam zasypywanie obiektu. 3, 2…
+
+“Do tyłu, biegiem!!”
+
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
+
+Najpierw trzeba się chyba stąd wydostać, prawda?
+
+*Wynik 2:* Potwierdzono 3 wprowadzenia.  
+Procedura awaryjna nr 3: wstrzymanie pracy obiektu.
+
+“Chyba stanęło.”
+
+Maszyny zazgrzytały przeciągle, po czym zamarły.  
+Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.  
+Wyjdziemy z powrotem z fabryki?
+
+**Punkt wyboru 3** — Wzmocniony człowiek: wybór 2 (tak)
+
+*Zapowiedź:* Tekst nieużywany
+
+Kontynuuję wzmocnienie.
+
+Musisz  
+nabrać  
+siły.
+
+Proszę kontynuować wprowadzanie.
+
+\<Czy kochasz Miasto, w którym stoisz?>
+
+Co nacisnąć?
+
+**Wybór 1:** Tak.
+
+Nietypowe dane wejściowe.
+
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
+
+Rozpoczynam zasypywanie obiektu. 3, 2…
+
+“Do tyłu, biegiem!!”
+
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
+
+Najpierw trzeba się chyba stąd wydostać, prawda?
+
+**Wybór 2:** Nie.
+
+*Wynik 1:* Nietypowe dane wejściowe.
+
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
+
+Rozpoczynam zasypywanie obiektu. 3, 2…
+
+“Do tyłu, biegiem!!”
+
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
+
+Najpierw trzeba się chyba stąd wydostać, prawda?
+
+*Wynik 2:* Potwierdzono 3 wprowadzenia.  
+Procedura awaryjna nr 3: wstrzymanie pracy obiektu.
+
+“Chyba stanęło.”
+
+Maszyny zazgrzytały przeciągle, po czym zamarły.  
+Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.  
+Wyjdziemy z powrotem z fabryki?
+
+**Punkt wyboru 4** — Wzmocniony człowiek: wybór 2 (nie)
+
+*Zapowiedź:* Tekst nieużywany
+
+Błędne dane wejściowe.
+
+Musisz  
+nabrać  
+siły.
+
+Proszę ponowić wprowadzanie.
+
+Uwaga! Trzykrotne naciśnięcie tego przycisku spowoduje wstrzymanie pracy obiektu.
+
+\<Czy kochasz Miasto, w którym stoisz?>
+
+Co nacisnąć?
+
+**Wybór 1:** Tak.
+
+Nietypowe dane wejściowe.
+
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
+
+Rozpoczynam zasypywanie obiektu. 3, 2…
+
+“Do tyłu, biegiem!!”
+
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem.  
+Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
+
+Najpierw trzeba się chyba stąd wydostać, prawda?
+
+**Wybór 2:** Nie.
+
+*Wynik 1:* Nietypowe dane wejściowe.
+
+“Co jest? Żaden przycisk nie daje się wcisnąć…”
+
+Rozpoczynam zasypywanie obiektu. 3, 2…
+
+“Do tyłu, biegiem!!”
+
+Maszyny ledwie zdążyły zawyć alarmem, a obiekt wyleciał w powietrze z potężnym hukiem. Tak jak chcieliśmy, urządzenie stanęło, ale wybuch mocno poturbował Grzeszników.
+
+Najpierw trzeba się chyba stąd wydostać, prawda?
+
+*Wynik 2:* Potwierdzono 3 wprowadzenia.  
+Procedura awaryjna nr 3: wstrzymanie pracy obiektu.
+
+“Chyba stanęło.”
+
+Maszyny zazgrzytały przeciągle, po czym zamarły.  
+Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.  
+Wyjdziemy z powrotem z fabryki?
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                            |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                  |
-| HP                 | 44 (+1,53 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                                |
-| Progi oszołomienia | 40%                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Gniew ×2 (Fatal); Żądza ×0,5 (Ineff.); Pycha ×1,5 (Weak); Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                               |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                     |
+| HP                | 44 (+1,53 za poziom)                                                                                                                                  |
+| Szybkość          | 1–2                                                                                                                                                   |
+| Progi przełamania | 40%                                                                                                                                                   |
+| Odporności        | Przebicie ×1,5; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Czas Na Robotę!
+##### Umiejętność: Czas do pracy!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          9 |         −7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          9 |         −7 |      1 |    1 |
 
-##### Umiejętność: Do Roboty!
+##### Umiejętność: Do pracy!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         13 |        −10 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |         13 |        −10 |      1 |    1 |
 
-##### Umiejętność: Ale Radość!!
+##### Umiejętność: Ale frajda!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          5 |         −2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          5 |         −2 |      2 |    1 |
 
-##### Umiejętność: UKA☆RANIE
+##### Umiejętność: Ka☆ra
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          3 |         +6 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          3 |         +6 |      2 |    1 |
 
-##### Umiejętność: A-L-A-R-M!!!
+##### Umiejętność: A-LARM!!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          1 |         +1 |      3 |    1 |
 
-##### Umiejętność: Nie Zawracaj Mi?!
+##### Umiejętność: Nie przeszkadzaj?!
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -2367,246 +1411,148 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 2 Ochrony.
+- **Musisz stać się silny** — na początku tury zyskuje 2 Ochrony.
 
-### Spotkanie 14
+**Wydarzenie · Wesoła gierka, w której uczysz się przez bęcki!** (piętro 2, sektor 5) — *Sala wesołej ruletki*
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 13); Zrobiłem Się Mocny! Serio? ×2 (poz. 13)
+*Zapowiedź:* Czym jest subDesc?
 
-#### Czy Zostałem Silniejszy? Naprawdę?
+Gdy wyszliśmy z korytarza, przed nami stała ogromna ruletka i gromada wzmocnionych ludzi.
 
-*Wystąpienia: ×2 (poz. 13).*
+“Ach. Jak. Wesoło. Jak. Radośnie.  
+The Game of Dea. th!”
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+Bez ustanku recytując słowa w niepojętym rytmie, zbliżają się do nas.  
+Chyba chcą zagrać w ruletkę. Co robić?
 
-*Opis:* Główne Ciało
+**Wybór 1:** Podjąć wyzwanie.
 
-**Części (anatomia):**
+“Gry to moja specjalność!”
 
-##### Tułów
+Rodion triumfalnie wysunęła się naprzód.  
+Na jej twarzy malowało się dziwne wyczekiwanie i podniecenie.
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Dalej: Wesoła gierka, w której uczysz się przez bęcki! (ciąg dalszy poniżej).*
 
-*Opis:* Część
+**Wybór 2:** Jaka tam gra! Rozprawić się z nimi od razu.
 
-##### Umiejętność: Mocno Pracuj! (×2)
+Nie czas na jakieś gry.  
+Rozprawmy się z tą bandą stukniętych wzmocnionych ludzi i idźmy dalej.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
+“…Ech.”
 
-##### Umiejętność: Do Pracy…
+Słyszałem, jak Rodion z żalem cmoka, ale nie ma czasu, żeby każdego niańczyć.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
+*Walka po tym wyborze:*
 
-##### Umiejętność: Zajęty...
+- **Fala 1:** Silniejszy? Serio? ×2 (poz. 15); Jestem mocarny! Naprawdę? ×2 (poz. 15)
 
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-##### Umiejętność: A-L-A-R-M!!!
+**Wesoła gierka, w której uczysz się przez bęcki! — ciąg dalszy** *(po wyborze „Podjąć wyzwanie.”)*
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
+“Czerwony lubię! Czerwony lubię! Lubię! Lubię!”
 
-**Pasywki:**
+Gromada wzmocnionych ludzi wrzeszczy w dziwacznym rytmie.
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+“Czerwone 4!!!”
 
-#### Zrobiłem Się Mocny! Serio?
+Ledwie wykrzyczeli liczbę, z rozmachem zakręcili ruletką.  
+A potem wcisnęli jednemu z Grzeszników kulkę do ręki.
 
-*Wystąpienia: ×2 (poz. 13).*
+*Wybór:* Kulka musi chyba wpaść na czerwone pole z liczbą wyższą niż 4.  
+Kto ma ją puścić?
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+*Sukces:* “Przegrana! Przegrana!! Aaagh!”
 
-*Opis:* Główne Ciało
+Wzmocniony krupier pada, sypiąc iskrami.  
+Nawet jego agonia zdaje się trzymać rytm.
 
-**Części (anatomia):**
+*Dalej: Wesoła gierka, w której uczysz się przez bęcki! (ciąg dalszy poniżej).*
 
-##### Tułów
+*Porażka:* “Bęcki! Bęcki, bęcki!”
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+Gdy tylko widać, że kulka wpadła gdzie indziej, krupier wali Grzesznika potężnym ramieniem.
 
-*Opis:* Część
+Śmiałek pada jak długi i gry nie da się dalej prowadzić…
 
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
+**Wesoła gierka, w której uczysz się przez bęcki! — ciąg dalszy** *(po sukcesie)*
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
+“Na bo~lenie~ nie. ma. czasu!”
 
-##### Umiejętność: Sumiennie!
+Wzmocnieni ludzie, rechocząc, znów kręcą ruletką.
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
+“Żółty lubię! Żółty lubię! Żółty! Żółty! Żółty!”
 
-##### Umiejętność: Zajęty...
+“Żółte 6!!!”
 
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
+*Wybór:* Tym razem kulka musi wpaść na żółte pole z liczbą wyższą niż 6.  
+Kto ma ją puścić?
 
-##### Umiejętność: A-L-A-R-M!!!
+*Sukces:* “Przegrana! Znowu przegrana!! Aaaagh!”
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
+Wzmocniony krupier pada, sypiąc iskrami.
 
-**Pasywki:**
+*Dalej: Wesoła gierka, w której uczysz się przez bęcki! (ciąg dalszy poniżej).*
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+*Porażka:* “Kuksaniec leci~ Szuu. Szu-szu-szu!”
 
-### Spotkanie 15
+Krupier wali Grzesznika potężnym ramieniem.
 
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Urzekające Różowe Buciki ×2 (poz. 13)
+Śmiałek pada jak długi i gry nie da się dalej prowadzić…
 
-#### Czy Zostałem Silniejszy? Naprawdę?
+**Wesoła gierka, w której uczysz się przez bęcki! — ciąg dalszy** *(po sukcesie)*
 
-*Wystąpienia: ×1 (poz. 13).*
+“Na zabawę nie. ma. mocnych!”
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
+Wzmocnieni ludzie śpiewają i kręcą ruletką.
 
-*Opis:* Główne Ciało
+“Niebieski lubię! Niebieski lubię! Niebieski! Niebieski! Niebieski!”
 
-**Części (anatomia):**
+“Niebieskie 8!!!”
 
-##### Tułów
+*Wybór:* Tym razem kulka musi wpaść na niebieskie pole z liczbą wyższą niż 8.  
+Kto ma ją puścić?
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Sukces:* “Wszystko przegrane! Wszystko!! Cholera!”
 
-*Opis:* Część
+Wzmocniony krupier pada, sypiąc iskrami.
 
-##### Umiejętność: Mocno Pracuj! (×2)
+Razem z nim rozsypuje się cała gromada wzmocnionych ludzi.  
+Czyżby wygrana…?
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
+Nagle dostrzegam wśród szczątków coś błyszczącego.  
+Ostrożnie to podnoszę.
 
-##### Umiejętność: Do Pracy…
+*Porażka:* “Bęc!”
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
+Krupier wali Grzesznika potężnym ramieniem.
 
-##### Umiejętność: Zajęty...
+“Koniec gry! Masz prezent!”  
+Gromada wzmocnionych ludzi rzuca nam coś i znika nie wiadomo dokąd.
 
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
+**Spotkanie 13 · Walka** (piętro 2, sektor 5) — *Agregaty awaryjne*
 
-##### Umiejętność: A-L-A-R-M!!!
+- **Fala 1:** Niewolnik ×4 (poz. 13)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
+*Opis przy wcześniejszym spotkaniu: Niewolnik.*
 
-**Pasywki:**
+**Spotkanie 14 · Walka z Anomalią** (piętro 2, sektor 6; ścieżka 1 z 2) — *Testy bezpieczeństwa*
 
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Czarujące Różowe Trzewiki ×2 (poz. 13)
 
-#### Zrobiłem Się Mocny! Serio?
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-*Wystąpienia: ×1 (poz. 13).*
+#### Czarujące Różowe Trzewiki
 
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Sumiennie!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 13).*
+*Wystąpienia w tej części: ×12 w 7 spotkaniach (poz. 13, 14, 15).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 10                    |
 | HP          | 68 (+1,88 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2614,53 +1560,55 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
+| Szybkość          | 2–5                                                                                                                                                                    |
+| Progi przełamania | 50%                                                                                                                                                                    |
+| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Stłumiony Gest
+##### Umiejętność: Stłamszony gest
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          2 |         +1 |      3 |    1 |
 
-##### Umiejętność: Ściskające Pożądania
+##### Umiejętność: Zaciskające się pragnienia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          2 |        +10 |      1 |    1 |
 
-##### Umiejętność: Różowy Taniec
+##### Umiejętność: Różany taniec
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |         +2 |      2 |    1 |
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Pętające pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
-### Spotkanie 16
+**Spotkanie 15 · Walka z Anomalią** (piętro 2, sektor 6; ścieżka 2 z 2) — *Kontrola jakości*
 
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 13); Opętane Różowe Buciki ×2 (poz. 13)
+- **Fala 1:** Silniejszy? Serio? ×1 (poz. 13); Jestem mocarny! Naprawdę? ×1 (poz. 13); Czarujące Różowe Trzewiki ×1 (poz. 13); Opętane Różowe Trzewiki ×1 (poz. 13)
 
-#### Urzekające Różowe Buciki
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?, Czarujące Różowe Trzewiki.*
 
-*Wystąpienia: ×2 (poz. 13).*
+#### Opętane Różowe Trzewiki
+
+*Wystąpienia w tej części: ×11 w 7 spotkaniach (poz. 13, 14, 15).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 10                    |
 | HP          | 68 (+1,88 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2668,142 +1616,55 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                      |
+| HP                | 68 (+1,88 za poziom)                                                                                                                                                   |
+| Szybkość          | 2–5                                                                                                                                                                    |
+| Progi przełamania | 50%                                                                                                                                                                    |
+| Odporności        | Cięcie ×2; Gniew ×1,5 (Słaba); Żądza ×0,75 (Odporna); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Stłumiony Gest
+##### Umiejętność: Stłamszony gest
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Ściskające Pożądania
+##### Umiejętność: Zaciskające się pragnienia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          2 |        +10 |      1 |    1 |
 
-##### Umiejętność: Różowy Taniec
+##### Umiejętność: Różany taniec
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          3 |        +12 |      1 |    1 |
 
 **Pasywki:**
 
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Chwiejne pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Pętające pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
-#### Opętane Różowe Buciki
+**Spotkanie 16 · Walka z Anomalią** (piętro 2, sektor 7; ścieżka 1 z 2) — *Obróbka końcowa*
 
-*Wystąpienia: ×2 (poz. 13).*
+- **Fala 1:** Peccatulum Morositatis ×1 (poz. 13); Peccatulum Irae ×1 (poz. 13); Czarujące Różowe Trzewiki ×1 (poz. 13); Opętane Różowe Trzewiki ×1 (poz. 13)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Irae, Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*
 
-*Opis:* Główne Ciało
+#### Peccatulum Morositatis
 
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 17
-
-- **Fala 1:** Peccatulum Lenistwa ×1 (poz. 13); Peccatulum Posępności ×1 (poz. 13); Opętane Różowe Buciki ×2 (poz. 13)
-
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                       |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Obuch ×2; Lenistwo ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatulum Posępności
-
-*Wystąpienia: ×1 (poz. 13).*
+*Wystąpienia w tej części: ×10 w 5 spotkaniach (poz. 13, 14).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 10                    |
 | HP          | 33 (+0,67 za poziom)  |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -2811,917 +1672,187 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×0,75 (Endured); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 33 (+0,67 za poziom)                                                                                                                                          |
+| Szybkość          | 4–6                                                                                                                                                           |
+| Progi przełamania | 60%                                                                                                                                                           |
+| Odporności        | Przebicie ×2; Gniew ×0,75 (Odporna); Obżar. ×2 (Zabójcza); Przygnębienie ×0,75 (Odporna); Zazdrość ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Strzelanie Serią
+##### Umiejętność: Wystrzał
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          2 |         +1 |      2 |    1 |
 
-##### Umiejętność: Wybuchająca Posępność
+##### Umiejętność: Wybuch przygnębienia
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          3 |         +6 |      1 |    1 |
 
-#### Opętane Różowe Buciki
+**Spotkanie 17 · Walka z Anomalią** (piętro 2, sektor 7; ścieżka 2 z 2) — *Składowisko Odpadów*
 
-*Wystąpienia: ×2 (poz. 13).*
+- **Fala 1:** Czarujące Różowe Trzewiki ×2 (poz. 13); Opętane Różowe Trzewiki ×2 (poz. 13)
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+*Opis przy wcześniejszym spotkaniu: Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*
 
-*Opis:* Główne Ciało
+**Spotkanie 18 · Walka z bossem** (piętro 2, sektor 9) — *Wysunięta baza*
 
-**Części (anatomia):**
+- **Fala 1:** Czarujące Różowe Trzewiki ×2 (poz. 14); Opętane Różowe Trzewiki ×1 (poz. 14); Stuk-puk? Tańcz! ×1 (poz. 14)
 
-##### Tułów
+*Opis przy wcześniejszym spotkaniu: Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+#### Stuk-puk? Tańcz!
 
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 18
-
-- **Fala 1:** Peccatulum Posępności ×1 (poz. 13); Peccatulum Gniewu ×1 (poz. 13); Urzekające Różowe Buciki ×1 (poz. 13); Opętane Różowe Buciki ×1 (poz. 13)
-
-#### Peccatulum Posępności
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×0,75 (Endured); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Posępność
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Peccatulum Gniewu
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                     |
-| Szybkość           | 2–5                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Obuch ×2; Gniew ×0,75 (Endured); Żądza ×2 (Fatal); Lenistwo ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Wypalanie (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |         +3 |      2 |    1 |
-
-##### Umiejętność: Wybuchowy Gniew
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Gniew  | Kłucie |          1 |        +10 |      1 |    1 |
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Opętane Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 19
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×1 (poz. 13); Zrobiłem Się Mocny! Serio? ×1 (poz. 13); Urzekające Różowe Buciki ×1 (poz. 13); Opętane Różowe Buciki ×1 (poz. 13)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
-
-#### Zrobiłem Się Mocny! Serio?
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Sumiennie!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Opętane Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 20
-
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 13); Opętane Różowe Buciki ×2 (poz. 13)
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Opętane Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 13).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-### Spotkanie 21
-
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 14); Opętane Różowe Buciki ×1 (poz. 14); Stuk-stuk? Marsz! ×1 (poz. 14)
-
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Opętane Różowe Buciki
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Stuk-stuk? Marsz!
-
-*Wystąpienia: ×1 (poz. 14).*
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 14).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 10                    |
 | HP          | 129 (+5,33 za poziom) |
 | Sloty akcji | start: 1 · maks. 4    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1** — Różowe Trzewiki: wybór 1
+
+*Zapowiedź:* Różowe wstążki unoszą się i płyną w naszą stronę.
+
+Między powiewającymi wstążkami przemyka głos.
+
+“Czego pragniesz?”
+
+“Włóż mnie.”
+
+“Zaniosę cię, dokąd zechcesz.”
+
+Jak tego nie słuchać, brzmi to podejrzanie, ale Grzesznicy z jakiegoś powodu nie potrafią się zdecydować.
+
+Co zatem zrobić?
+
+**Wybór 1:** Włożyć różowe trzewiki.
+
+“Ach… Jak dobrze.”
+
+“Takie gładziutkie.”
+
+Grzesznicy jeden po drugim wzdychali z zachwytem.  
+Wstążki w mgnieniu oka zmieniły się w lśniące różowe trzewiki.
+
+Teraz wszyscy będą mogli pójść, dokąd zapragną.
+
+Prawdopodobnie.
+
+**Wybór 2:** Odmówić.
+
+*Dalej: Różowe Trzewiki: wybór 2 (ciąg dalszy poniżej).*
+
+**Różowe Trzewiki: wybór 2 — ciąg dalszy** *(po wyborze „Odmówić.”)*
+
+Trzeba rozsupłać węzeł splątany z żądz.
+
+*Wybór:* Kto zdoła rozsupłać węzeł?
+
+*Sukces:* ‘Aaach…’
+
+‘Głowa mi pęka.’
+
+‘Uch… a było tak przyjemnie.’
+
+Wstążki, które oplatały wszystkich, rozpierzchły się i zniknęły, jakby się rozpuściły.
+
+‘Wolność! Wolność!’
+
+Skądś chyba dobiega nieznajomy głos, ale najpierw trzeba zająć się Grzesznikami.
+
+*Porażka:* Różowe wstążki w końcu oplotły wszystkich.  
+Chyba nie da się już ani myśleć, ani stawiać oporu.
+
+Pewnie…
+
+nie uda się z nich wyrwać już nigdy.
 
 **Części (anatomia):**
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                            |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                  |
-| HP                 | 64 (+2,67 za poziom)                                                                                                               |
-| Szybkość           | 1–2                                                                                                                                |
-| Progi oszołomienia | 40%                                                                                                                                |
-| Odporności         | Kłucie ×1,5; Gniew ×2 (Fatal); Żądza ×0,5 (Ineff.); Pycha ×1,5 (Weak); Zawiść ×0,5 (Ineff.); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                               |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                     |
+| HP                | 64 (+2,67 za poziom)                                                                                                                                  |
+| Szybkość          | 1–2                                                                                                                                                   |
+| Progi przełamania | 40%                                                                                                                                                   |
+| Odporności        | Przebicie ×1,5; Gniew ×2 (Zabójcza); Żądza ×0,5 (Nieskut.); Pycha ×1,5 (Słaba); Zazdrość ×0,5 (Nieskut.); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Czas Zarobić!
+##### Umiejętność: Czas zarabiać!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          9 |         −7 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          9 |         −7 |      1 |    1 |
 
-##### Umiejętność: Zarobić!
+##### Umiejętność: Zarabiajmy!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |         13 |        −10 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |         13 |        −10 |      1 |    1 |
 
-##### Umiejętność: Cóż za Rozrywka!!
+##### Umiejętność: Ale zabawa!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          6 |         −2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |          6 |         −2 |      2 |    1 |
 
-##### Umiejętność: Błysk☆Błysk Obrot!?
+##### Umiejętność: Błysk☆błysk, kręć się?!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |         13 |         −5 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Uderzenie |         13 |         −5 |      2 |    1 |
 
 **Pasywki:**
 
-- **You Must Become Strong** — na początku tury zyskuje 2 Ochrony.
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+- **Musisz stać się silny** — na początku tury zyskuje 2 Ochrony.
+- **Chwiejne pragnienia** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
+- **Pętające pragnienia** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
 
-### Spotkanie 22
+**Spotkanie 19 · Walka z Anomalią** (piętro 3, sektor 1; ścieżka 1 z 2) — *Pola zamieci*
 
-- **Fala 1:** Peccatulum Posępności ×4 (poz. 14)
+- **Fala 1:** Peccatulum Morositatis ×4 (poz. 14)
 
-#### Peccatulum Posępności
+*Opis przy wcześniejszym spotkaniu: Peccatulum Morositatis.*
 
-*Wystąpienia: ×4 (poz. 14).*
+**Spotkanie 20 · Walka z Anomalią** (piętro 3, sektor 1; ścieżka 2 z 2) — *Pola zamieci*
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 14); Peccatulum Morositatis ×2 (poz. 14)
 
-*Opis:* Główne Ciało
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis.*
 
-**Części (anatomia):**
+**Spotkanie 21 · Walka z Anomalią** (piętro 3, sektor 2; ścieżka 1 z 2) — *Zamarznięte ruiny*
 
-##### Tułów
+- **Fala 1:** Peccatulum Morositatis ×2 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14)
 
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×0,75 (Endured); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Opis przy wcześniejszym spotkaniu: Peccatulum Morositatis.*
 
-*Opis:* Część
+#### Zamarzający niewolnik z kopalni
 
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Posępność
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
-
-### Spotkanie 23
-
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 14); Peccatulum Posępności ×2 (poz. 14)
-
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                       |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Obuch ×2; Lenistwo ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Peccatulum Posępności
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×0,75 (Endured); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Posępność
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
-
-### Spotkanie 24
-
-- **Fala 1:** Peccatulum Posępności ×2 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Dygotający Niewolnik Kopalni ×1 (poz. 14)
-
-#### Peccatulum Posępności
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 33 (+0,67 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                  |
-| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                        |
-| HP                 | 33 (+0,67 za poziom)                                                                                                                     |
-| Szybkość           | 4–6                                                                                                                                      |
-| Progi oszołomienia | 60%                                                                                                                                      |
-| Odporności         | Kłucie ×2; Gniew ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×0,75 (Endured); Zawiść ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Strzelanie Serią
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Wybuchająca Posępność
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          3 |         +6 |      1 |    1 |
-
-#### Zamierający z Zimna Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
+*Wystąpienia w tej części: ×17 w 5 spotkaniach (poz. 14, 15).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 10                    |
 | HP          | 29 (+0,81 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3729,48 +1860,75 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Poziom            | —                                                                                                                                                                        |
+| HP                | 29 (+0,81 za poziom)                                                                                                                                                     |
+| Szybkość          | 2–5                                                                                                                                                                      |
+| Progi przełamania | 50%                                                                                                                                                                      |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Gniew ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Dziobanie
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Przebicie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Plucie Lodem
+##### Umiejętność: Plucie lodem
 
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
+| Poz. | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Uderzenie |          2 |        +10 |      1 |    1 |
 
-##### Umiejętność: Rozbicie Dzioba
+##### Umiejętność: Miażdżący dziób
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
+| Poz. | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------------- | ------ | ---------: | ---------: | -----: | ---: |
+|    1 | Przygnębienie | Cięcie |          4 |         −1 |      2 |    1 |
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Strach przenikający do kości** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
-#### Dygotający Niewolnik Kopalni
+**Spotkanie 22 · Walka z Anomalią** (piętro 3, sektor 2; ścieżka 2 z 2) — *Zasypana kryjówka*
 
-*Wystąpienia: ×1 (poz. 14).*
+- **Fala 1:** Peccatulum Pigritiae ×2 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14)
+
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Zamarzający niewolnik z kopalni.*
+
+**Spotkanie 23 · Walka z Anomalią** (piętro 3, sektor 3; ścieżka 1 z 2) — *Pola zamieci*
+
+- **Fala 1:** Zamarzający niewolnik z kopalni ×2 (poz. 14); Zamarzający niewolnik z kopalni ×1 (poz. 14)
+
+*Opis przy wcześniejszym spotkaniu: Zamarzający niewolnik z kopalni.*
+
+**Spotkanie 24 · Walka z Anomalią** (piętro 3, sektor 3; ścieżka 2 z 2) — *Pola zamieci*
+
+- **Fala 1:** Zamarzający niewolnik z kopalni ×1 (poz. 14); Zamarzający niewolnik z kopalni ×2 (poz. 14)
+
+*Opis przy wcześniejszym spotkaniu: Zamarzający niewolnik z kopalni.*
+
+**Spotkanie 25 · Walka z bossem** (piętro 3, sektor 5) — *Lodowy zamek, w którym śpią sąsiedzi*
+
+- **Fala 1:** Wybudzony sąsiad ×2 (poz. 15); Wybudzony sąsiad ×1 (poz. 15)
+- **Fala 2:** Wybudzony sąsiad ×2 (poz. 15); Wybudzony sąsiad ×2 (poz. 15)
+- **Fala 3:** Wybudzony sąsiad ×2 (poz. 15); Wybudzony sąsiad ×1 (poz. 15); Zamarzający niewolnik z kopalni ×2 (poz. 15)
+- **Fala 4:** Zamarzający niewolnik z kopalni ×2 (poz. 15); Zamarzający niewolnik z kopalni ×3 (poz. 15)
+
+*Opis przy wcześniejszym spotkaniu: Zamarzający niewolnik z kopalni.*
+
+#### Wybudzony sąsiad
+
+*Wystąpienia w tej części: ×10 w 1 spotkaniu (poz. 15).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 10                    |
 | HP          | 29 (+0,81 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -3778,800 +1936,62 @@ Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkani
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                               |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                     |
+| HP                | 29 (+0,81 za poziom)                                                                                                                                                  |
+| Szybkość          | 1–4                                                                                                                                                                   |
+| Progi przełamania | 50%                                                                                                                                                                   |
+| Odporności        | Przebicie ×0,75; Uderzenie ×2; Gniew ×2 (Zabójcza); Obżar. ×0,75 (Odporna); Pycha ×1,5 (Słaba); Zazdrość ×0,75 (Odporna); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-### Spotkanie 25
-
-- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 14); Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Dygotający Niewolnik Kopalni ×1 (poz. 14)
-
-#### Peccatulum Lenistwa
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 33 (+0,79 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 33 (+0,79 za poziom)                                                                                                                       |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Obuch ×2; Lenistwo ×0,75 (Endured); Obżar. ×2 (Fatal); Posępność ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Przetaczanie (×3)
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          4 |         −1 |      1 |    1 |
-
-##### Umiejętność: Leniwy Uścisk
-
-| Poz. | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | -------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Lenistwo | Obuch |          5 |         +1 |      1 |    1 |
-
-#### Zamierający z Zimna Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Dygotający Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-### Spotkanie 26
-
-- **Fala 1:** Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 14); Dygotający Niewolnik Kopalni ×1 (poz. 14)
-
-#### Zamierający z Zimna Niewolnik Kopalni
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Dygotający Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-### Spotkanie 27
-
-- **Fala 1:** Zamierający z Zimna Niewolnik Kopalni ×1 (poz. 14); Dygotający Niewolnik Kopalni ×2 (poz. 14)
-
-#### Zamierający z Zimna Niewolnik Kopalni
-
-*Wystąpienia: ×1 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Dygotający Niewolnik Kopalni
-
-*Wystąpienia: ×2 (poz. 14).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-### Spotkanie 28
-
-- **Fala 1:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Powstały Ponownie ×1 (poz. 15)
-- **Fala 2:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Powstały Ponownie ×2 (poz. 15)
-- **Fala 3:** Sąsiad Zbudzony ze Snu ×2 (poz. 15); Sąsiad Powstały Ponownie ×1 (poz. 15); Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 15)
-- **Fala 4:** Zamierający z Zimna Niewolnik Kopalni ×2 (poz. 15); Dygotający Niewolnik Kopalni ×3 (poz. 15)
-
-#### Sąsiad Zbudzony ze Snu
-
-*Wystąpienia: ×6 (poz. 15).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                  |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                               |
-| Szybkość           | 1–4                                                                                                                                                |
-| Progi oszołomienia | 50%                                                                                                                                                |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Klucie Dziobem
+##### Umiejętność: Dziobnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Cięcie Klapsm
+##### Umiejętność: Tnące smagnięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Kopniak
+##### Umiejętność: Kopniaki
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         11 |         −9 |      1 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Sąsiad Powstały Ponownie
-
-*Wystąpienia: ×4 (poz. 15).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                  |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                               |
-| Szybkość           | 1–4                                                                                                                                                |
-| Progi oszołomienia | 50%                                                                                                                                                |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×1,5 (Weak); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Klucie Dziobem
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Cięcie Klapsm
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Kopniak
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |         11 |         −9 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |         11 |         −9 |      1 |    1 |
 
 **Pasywki:**
 
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
+- **Strach przenikający do kości** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
 
-#### Zamierający z Zimna Niewolnik Kopalni
+## Spotkania z Anomalią — Canto II
 
-*Wystąpienia: ×4 (poz. 15).*
+Walki z Anomaliami tego rozdziału wg danych gry — numer to porządek spotkania; dane nie wskazują, przy której misji lub na którym piętrze lochu każde występuje.
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+### Spotkanie 14
 
-*Opis:* Główne Ciało
+- **Fala 1:** Silniejszy? Serio? ×2 (poz. 13); Jestem mocarny! Naprawdę? ×2 (poz. 13)
 
-**Części (anatomia):**
+*Opis przy wcześniejszym spotkaniu: Silniejszy? Serio?, Jestem mocarny! Naprawdę?.*
 
-##### Tułów
+### Spotkanie 16
 
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+- **Fala 1:** Czarujące Różowe Trzewiki ×2 (poz. 13); Opętane Różowe Trzewiki ×2 (poz. 13)
 
-*Opis:* Część
+*Opis przy wcześniejszym spotkaniu: Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*
 
-##### Umiejętność: Dziobanie
+### Spotkanie 17
 
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
+- **Fala 1:** Peccatulum Pigritiae ×1 (poz. 13); Peccatulum Morositatis ×1 (poz. 13); Opętane Różowe Trzewiki ×2 (poz. 13)
 
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-#### Dygotający Niewolnik Kopalni
-
-*Wystąpienia: ×3 (poz. 15).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 29 (+0,81 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                               |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                     |
-| HP                 | 29 (+0,81 za poziom)                                                                                                                                  |
-| Szybkość           | 2–5                                                                                                                                                   |
-| Progi oszołomienia | 50%                                                                                                                                                   |
-| Odporności         | Kłucie ×0,75; Obuch ×2; Gniew ×1,5 (Weak); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Dziobanie
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Plucie Lodem
-
-| Poz. | Grzech    | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Rozbicie Dzioba
-
-| Poz. | Grzech    | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | --------- | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Posępność | Cięcie |          4 |         −1 |      2 |    1 |
-
-**Pasywki:**
-
-- **Shuddering Terror** — zyskuje 1 Ochrony za każdego sojusznika, który zginął w tej fali. (Maks. 5.)
-
-### Spotkanie 29
-
-- **Fala 1:** Czy Zostałem Silniejszy? Naprawdę? ×2 (poz. 15); Zrobiłem Się Mocny! Serio? ×2 (poz. 15)
-
-#### Czy Zostałem Silniejszy? Naprawdę?
-
-*Wystąpienia: ×2 (poz. 15).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Mocno Pracuj! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          2 |         +9 |      1 |    1 |
-
-##### Umiejętność: Do Pracy…
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
-
-#### Zrobiłem Się Mocny! Serio?
-
-*Wystąpienia: ×2 (poz. 15).*
-
-| Parametr    | Wartość                |
-| ----------- | ---------------------- |
-| Poziom      | 10                     |
-| HP          | 39 (+0,9375 za poziom) |
-| Sloty akcji | start: 1 · maks. 1     |
-| Odporności  | wszystkie ×1 (Normal)  |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+0,96 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Obuch ×2; Gniew ×2 (Fatal); Żądza ×0,75 (Endured); Posępność ×1,5 (Weak); Pycha ×2 (Fatal); Zawiść ×0,75 (Endured); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Najlepiej Skończyć z Tym… (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          3 |         −1 |      2 |    1 |
-
-##### Umiejętność: Sumiennie!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Zajęty...
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          6 |         −2 |      1 |    1 |
-
-##### Umiejętność: A-L-A-R-M!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          1 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **You Must Become Strong** — na początku tury zyskuje 1 Ochrony.
+*Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae, Peccatulum Morositatis, Opętane Różowe Trzewiki.*
 
 ### Spotkanie 30
 
-- **Fala 1:** Urzekające Różowe Buciki ×2 (poz. 15); Opętane Różowe Buciki ×2 (poz. 15)
+- **Fala 1:** Czarujące Różowe Trzewiki ×2 (poz. 15); Opętane Różowe Trzewiki ×2 (poz. 15)
 
-#### Urzekające Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 15).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      3 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |         +2 |      2 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
-
-#### Opętane Różowe Buciki
-
-*Wystąpienia: ×2 (poz. 15).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 10                    |
-| HP          | 68 (+1,88 za poziom)  |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 68 (+1,88 za poziom)                                                                                                                                      |
-| Szybkość           | 2–5                                                                                                                                                       |
-| Progi oszołomienia | 50%                                                                                                                                                       |
-| Odporności         | Cięcie ×2; Gniew ×1,5 (Weak); Żądza ×0,75 (Endured); Lenistwo ×2 (Fatal); Obżar. ×0,75 (Endured); Pycha ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Stłumiony Gest
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |         +1 |      2 |    1 |
-
-##### Umiejętność: Ściskające Pożądania
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          2 |        +10 |      1 |    1 |
-
-##### Umiejętność: Różowy Taniec
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Obuch |          3 |        +12 |      1 |    1 |
-
-**Pasywki:**
-
-- **Wavering Desires** — w stanie Desirous jednostka zyskuje 2 Wrażliwości i 10 Spętania, zyskuje 1 slot Umiejętności i zmienia wzór zachowania.
-- **Ensnaring Desires** — jednostka wchodzi w stan Desirous za każdym razem, gdy traci 30% swojego HP.
+*Opis przy wcześniejszym spotkaniu: Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki.*

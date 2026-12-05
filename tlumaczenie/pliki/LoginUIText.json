@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=push_notification_message_full_stamina_12_text].content": {
-      "pl": "Melduję, Kierowniku Wykonawczy. Enkefalina osiągnęła pełny stan. Zalecam jej zużycie bądź konwersję.",
+      "pl": "Melduję, Kierowniku. Enkefalina osiągnęła pełny stan. Zalecam jej zużycie bądź konwersję.",
       "kr_sha256": "9227564d184fb0f48921efa14b6f9cfeef73a2419dd2b4ee818eb7d42556aec1",
       "en_sha256": "7b828095fa67631bfbb0c663b3c24f0be6c207cd35fef44d119673a2b183a6ea",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=push_notification_message_full_stamina_5_text].content": {
-      "pl": "Ładowanie Enkefaliny zostało zakończone, Kierowniku.",
+      "pl": "Ładunek Enkefaliny zostało zakończone, Kierowniku.",
       "kr_sha256": "9ccf8836436be955af24dc063ba7e869883f271eebcfb3f803246f34c054935d",
       "en_sha256": "bce1d2f7c4be0608e82da75a3c919bda2a009a990df84832cfb552c573c877b3",
       "origin": "ai"

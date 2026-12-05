@@ -49,13 +49,13 @@
       "origin": "ai"
     },
     "dataList[id=mirror_refraction_railway].content": {
-      "pl": "Kolej Załamania",
+      "pl": "Lustrzana Kolej Refrakcyjna",
       "kr_sha256": "2a2f9172b7795d19e6445d1822ee181791ea22687d5d8974d79521aa2c7577ff",
       "en_sha256": "0df76f43cdb9a2602865257e2458cb5f412812bb7c110074163b5f0dea11e2f3",
       "origin": "ai"
     },
     "dataList[id=mirror_refraction_railway_with_dungeon_name].content": {
-      "pl": "Kolej Załamania — {0}",
+      "pl": "Lustrzana Kolej Refrakcyjna — {0}",
       "kr_sha256": "0d82c705860ef227d4c1b4383a4a02f3112038293c5c41a59c222808fee40ec1",
       "en_sha256": "c77bb137f21af9fc5f87ad37b61981b57dd558178cb80216ff8b33ae63eb8a39",
       "origin": "ai"
@@ -103,13 +103,13 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_1_banner_reward_condition_1].content": {
-      "pl": "Kolej Załamania — ukończ stację {0}",
+      "pl": "Lustrzana Kolej Refrakcyjna — ukończ stację {0}",
       "kr_sha256": "87f3787f8d2a4dfcaff8cd441dbfe3808d0565d453e8caa4353426f9a51e49c6",
       "en_sha256": "17d068c864ff138de56b944b7df90c9795ff4be172ba1364ac740077e09e28d1",
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_1_banner_reward_condition_2].content": {
-      "pl": "Kolej Załamania — ukończ stację {0} w maks. {1} łącznych turach",
+      "pl": "Lustrzana Kolej Refrakcyjna — ukończ stację {0} w maks. {1} łącznych turach",
       "kr_sha256": "0eba61b56a9baa71b659ac050a943b4eabfa21abb6bdd40c677a126ddc720b06",
       "en_sha256": "db692969ef17c9d572e8478a43cb2700e56b0e1e683e3ef713c32683e00a92e1",
       "origin": "ai"
@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_ask_stop_desc].content": {
-      "pl": "Przerwać wyprawę Koleją Załamania?",
+      "pl": "Przerwać wyprawę Lustrzaną Koleją Refrakcyjną?",
       "kr_sha256": "6a5f919b17a05a0e726d03fa84265ba26f653c525efe8e03136b723d838fbcb8",
       "en_sha256": "77f82fc62f0346fe5a6132a2db8132b74cd65b74d77f54677322c874cd2b4079",
       "origin": "ai"

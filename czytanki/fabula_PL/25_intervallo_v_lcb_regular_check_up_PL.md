@@ -1247,9 +1247,9 @@ I'd say he was being 'too hard on himself'... but that felt like too simple an e
 **Hohenheim:** I am confident that I, even as a Distortion, will be quite the exceptional specimen.
 **Heathcliff:** Hang on, just like that?
 **Hong Lu:** You’re not a Peccatulum.
-**Wypaczony Hohenheim:** Indeed… and I…
-**Wypaczony Hohenheim:** … I can still hear them…
-**Wypaczony Hohenheim:** Yes, I… remember. I still do.
+**Zniekształcony Hohenheim:** Indeed… and I…
+**Zniekształcony Hohenheim:** … I can still hear them…
+**Zniekształcony Hohenheim:** Yes, I… remember. I still do.
 **Marton:** I know he’ll be back, but… Gosh, this is pretty unnerving.
 **Dante:** …Don’t worry. We’ll bring him back, no matter what.
 **Faust:** The manager says that ‘we will bring him back, no matter what’.
@@ -1263,30 +1263,30 @@ The moment Meursault uttered them...
 The all-too-familiar portal began to appear around Hohenheim's Distortion, as though they were a key to a door.
 Scattering shards of familiar yet alien sights appeared intermittently beyond the shimmering veil.
 Hohenheim had already entered the portal as we stood there gawking. But we could still hear his voice echoing through the laboratory.
-**Wypaczony Hohenheim:** I suppose I’ll be forced to share my past here. The past I never wanted to share, the past no one cares to learn about.
-**Wypaczony Hohenheim:** It is something I must endure for the sake of this experiment. However…
-**Wypaczony Hohenheim:** … I needn’t expose every little detail of it.
+**Zniekształcony Hohenheim:** I suppose I’ll be forced to share my past here. The past I never wanted to share, the past no one cares to learn about.
+**Zniekształcony Hohenheim:** It is something I must endure for the sake of this experiment. However…
+**Zniekształcony Hohenheim:** … I needn’t expose every little detail of it.
 
 #### Lobotomy Corp. Branch, Past?
 
-**Wypaczony Hohenheim:** It’s… all in the past now anyway, isn’t it?
+**Zniekształcony Hohenheim:** It’s… all in the past now anyway, isn’t it?
 
 *— Po walce —*
 
 **???:** …….
 **Dante:** What’s going on with them…?
-**Wypaczony Hohenheim:** Good. It appears that I can censor these with my own will, at least to a degree.
-**Wypaczony Hohenheim:** Your mission here is to classify my Distortion, reach the end of this Dungeon of the Fathoms, and bring me back.
-**Wypaczony Hohenheim:** Your mission, however, does *not* involve digging into my past.
+**Zniekształcony Hohenheim:** Good. It appears that I can censor these with my own will, at least to a degree.
+**Zniekształcony Hohenheim:** Your mission here is to classify my Distortion, reach the end of this Dungeon of the Fathoms, and bring me back.
+**Zniekształcony Hohenheim:** Your mission, however, does *not* involve digging into my past.
 **Gregor:** This is…?
 **Yi Sang:** It appears that we… have a passing familiarity with this place…
 **???:** You… us…
 **Yi Sang:** What is it that they seek to convey?
-**Wypaczony Hohenheim:** I don’t believe any level of proper communication will be feasible, given that you are in a Dungeon of the Fathoms.
+**Zniekształcony Hohenheim:** I don’t believe any level of proper communication will be feasible, given that you are in a Dungeon of the Fathoms.
 **Heathcliff:** Well, then do somethin’ about it!
-**Wypaczony Hohenheim:** I regret to tell you that the setting of this Dungeon is out of my hands. Had it been up to me, I would have manifested a place that was much more fascinating than this. Like that Library, fabled to have every book in existence…
+**Zniekształcony Hohenheim:** I regret to tell you that the setting of this Dungeon is out of my hands. Had it been up to me, I would have manifested a place that was much more fascinating than this. Like that Library, fabled to have every book in existence…
 **Ishmael:** You… used to work for the Lobotomy Corporation…?
-**Wypaczony Hohenheim:** One of my past careers, yes.
+**Zniekształcony Hohenheim:** One of my past careers, yes.
 **???:** … Us… us…
 Diplomacy did not seem to be an option here—the censored people brandished their weapons threateningly and stood in our path.
 Looks like... we're going to have to take them down if we want to make any progress here.
@@ -1300,20 +1300,20 @@ Looks like... we're going to have to take them down if we want to make any progr
 **Gregor:** I mean, yeah, but… censoring his own Fathoms…?
 **Hong Lu:** But... Hohenheim, you’re in a Dungeon of the Fathoms.
 **Hong Lu:** We will see through it with Dante’s powers, whether you want to show us or not.
-**Wypaczony Hohenheim:** You make a fair assessment.
-**Wypaczony Hohenheim:** How about this, then?
-**Wypaczony Hohenheim:** If you are to see them anyway, allow me to save you the trouble and give you a quick run-down instead. Come visit me as soon as you finish watching my tale.
-**Wypaczony Hohenheim:** This tale began when that man walked into my laboratory.
-**Wypaczony Hohenheim:** Yes, I had a personal laboratory all to myself. One of the few perks of being an elite researcher.
+**Zniekształcony Hohenheim:** You make a fair assessment.
+**Zniekształcony Hohenheim:** How about this, then?
+**Zniekształcony Hohenheim:** If you are to see them anyway, allow me to save you the trouble and give you a quick run-down instead. Come visit me as soon as you finish watching my tale.
+**Zniekształcony Hohenheim:** This tale began when that man walked into my laboratory.
+**Zniekształcony Hohenheim:** Yes, I had a personal laboratory all to myself. One of the few perks of being an elite researcher.
 **Ishmael:** ... This guy’s just telling the story however he wants to, isn’t he?
 
 #### Hohenheim's Laboratory, Past
 
 **???:** …eim.
 **???:** Mr. Hohenheim.
-**Wypaczony Hohenheim:** Let me think… I don’t quite remember what he looked like.
-**Wypaczony Hohenheim:** Something like this, perhaps?
-**Wypaczony Hohenheim:** Ah, whichever is the case—I was planning to censor his appearance anyway.
+**Zniekształcony Hohenheim:** Let me think… I don’t quite remember what he looked like.
+**Zniekształcony Hohenheim:** Something like this, perhaps?
+**Zniekształcony Hohenheim:** Ah, whichever is the case—I was planning to censor his appearance anyway.
 **???:** Ey, I wanted to talk to you about something.
 **Hohenheim:** Stop. Are you here to express your displeasure with me?
 **???:** The what now?
@@ -1323,11 +1323,11 @@ Looks like... we're going to have to take them down if we want to make any progr
 **???:** I’m just here to thank ya.
 **???:** For picking me, some dude from the Backstreets, to work here. I heard it was you who made the hiring decision.
 **???:** I dunno how to put this, but—you’re the only one who saw my, what's the word… yeah, my potentiality. You saw something that no one’s cared to look into before, know what I mean?
-**Wypaczony Hohenheim:** Ah, but it had nothing to do with something so grandiose like his ‘potentiality’.
-**Wypaczony Hohenheim:** A Wing does not hire people from the Backstreets for something so insignificant.
-**Wypaczony Hohenheim:** While this information has never been publicly available, Lobotomy Corporation's primary criterion was ‘trauma’.
-**Wypaczony Hohenheim:** Candidates with horrible, insurmountable trauma were often favored by the company.
-**Wypaczony Hohenheim:** And, in an indirect way, it was only natural that they would begin to favor candidates who originate from the Backstreets.
+**Zniekształcony Hohenheim:** Ah, but it had nothing to do with something so grandiose like his ‘potentiality’.
+**Zniekształcony Hohenheim:** A Wing does not hire people from the Backstreets for something so insignificant.
+**Zniekształcony Hohenheim:** While this information has never been publicly available, Lobotomy Corporation's primary criterion was ‘trauma’.
+**Zniekształcony Hohenheim:** Candidates with horrible, insurmountable trauma were often favored by the company.
+**Zniekształcony Hohenheim:** And, in an indirect way, it was only natural that they would begin to favor candidates who originate from the Backstreets.
 **Hohenheim:** … Your greetings are acknowledged, Jimmy. Now, feel free to leave my office.
 **???:** I ain't Jimmy.
 **???:** Anyways, I’ve been meaning to ask, Mr. Hohenheim… why do ya always enjoy being alone?
@@ -1335,7 +1335,7 @@ Looks like... we're going to have to take them down if we want to make any progr
 **???:** Say, don’tcha need someone to be like, your loyal right-hand man?
 **Hohenheim:** My right hand is doing just fine, thank you very much.
 **???:** Do you believe in potentialities, Hohenheim?
-**Wypaczony Hohenheim:** Hm. What an unrelentingly stubborn employee he was, even in hindsight.
+**Zniekształcony Hohenheim:** Hm. What an unrelentingly stubborn employee he was, even in hindsight.
 **???:** Thanks to you, I do. And I’ve been thinkin’... if I keep at it, one day I might even find myself living it large in a Nest. Changing’ my world little by little.
 **???:** Kinda like how a thing like me managed to snag a position here at Lobotomy Corporation.
 **???:** So, I’m thinkin’ here… that I wanna stick around in your circle.
@@ -1352,15 +1352,15 @@ Looks like... we're going to have to take them down if we want to make any progr
 **???:** Wanna shoot for the Department of the Year award… together?
 **Hohenheim:** … You seem to be rather skilled in the art of transactions.
 **???:** One of the few merits found in those who originate from the Backstreets.
-**Wypaczony Hohenheim:** I will admit, I suppose I was overcome by a certain ennui back then.
+**Zniekształcony Hohenheim:** I will admit, I suppose I was overcome by a certain ennui back then.
 
 #### Lobotomy Corp. Branch, Past?
 
-**Wypaczony Hohenheim:** And in hindsight, it was foolish of me to engage in such inane conversations.
+**Zniekształcony Hohenheim:** And in hindsight, it was foolish of me to engage in such inane conversations.
 **???:** … You… …le…
 **???:** … us…
-**Wypaczony Hohenheim:** Ah, the remnants of my past come to haunt us.
-**Wypaczony Hohenheim:** Perhaps it is I whom they truly wish to hurt.
+**Zniekształcony Hohenheim:** Ah, the remnants of my past come to haunt us.
+**Zniekształcony Hohenheim:** Perhaps it is I whom they truly wish to hurt.
 
 *— Po walce —*
 
@@ -1374,18 +1374,18 @@ Looks like... we're going to have to take them down if we want to make any progr
 **Hohenheim:** I… will admit that your intuitive and spontaneous eye was of… some assistance when it came to identifying certain observations among Abnormalities.
 **???:** *This* is the ‘potentiality’ I was talking about, man!
 **???:** The same thing you saw in me when you decided to get me on board.
-**Wypaczony Hohenheim:** Apologies for ruining the moment, but…
-**Wypaczony Hohenheim:** The next few years quickly and busily flew by without much trouble.
-**Wypaczony Hohenheim:** Of course, we picked up ourselves a few more ‘Department of the Year’ awards, some promotions, and some collaborative researches.
+**Zniekształcony Hohenheim:** Apologies for ruining the moment, but…
+**Zniekształcony Hohenheim:** The next few years quickly and busily flew by without much trouble.
+**Zniekształcony Hohenheim:** Of course, we picked up ourselves a few more ‘Department of the Year’ awards, some promotions, and some collaborative researches.
 
 #### Lobotomy Corp. Branch, Past?
 
-**Wypaczony Hohenheim:** Yet all things must come to an end.
-**Wypaczony Hohenheim:** The infamous fall of Lobotomy Corporation, for one.
+**Zniekształcony Hohenheim:** Yet all things must come to an end.
+**Zniekształcony Hohenheim:** The infamous fall of Lobotomy Corporation, for one.
 **???:** You… …ft us…
-**Wypaczony Hohenheim:** So, I don’t suppose you have any trouble hazarding what they're all telling me, even as the words come out fragmented.
+**Zniekształcony Hohenheim:** So, I don’t suppose you have any trouble hazarding what they're all telling me, even as the words come out fragmented.
 **???:** You… …left… us…
-**Wypaczony Hohenheim:** Nothing but words of endless resentment.
+**Zniekształcony Hohenheim:** Nothing but words of endless resentment.
 **???:** You… left us… behind…
 **Dante:** …!
 **Yi Sang:** The fall of the former L Corp…
@@ -1407,15 +1407,15 @@ Looks like... we're going to have to take them down if we want to make any progr
 **Hohenheim:** Compare yourselves, whose sole, final purpose in life is clinging to your mediocre office jobs and making good on your debt payments…
 **Hohenheim:** ... and me, who has produced several groundbreaking, epochal theses and research results at such an early age.
 **Hohenheim:** Whose life, in your eyes, is of greater worth?
-**Wypaczony Hohenheim:** Yes, and that is how this tale ends.
-**Wypaczony Hohenheim:** The compound collapsed ninety seconds later. I left the employees of my department behind and boarded the escape pod elevator, and survived.
+**Zniekształcony Hohenheim:** Yes, and that is how this tale ends.
+**Zniekształcony Hohenheim:** The compound collapsed ninety seconds later. I left the employees of my department behind and boarded the escape pod elevator, and survived.
 **Ishmael:** How… how could you…? Without even a hint of remorse…?
-**Wypaczony Hohenheim:** Wrath is a hideous emotion.
-**Wypaczony Hohenheim:** I am here today only because I have always maintained a cold, rational head.
+**Zniekształcony Hohenheim:** Wrath is a hideous emotion.
+**Zniekształcony Hohenheim:** I am here today only because I have always maintained a cold, rational head.
 The L Corp. Branch within Hohenheim’s Dungeon of the Fathoms begins to crumble.
 It almost appeared as though his heart was crumbling as well.
-**Wypaczony Hohenheim:** Well, now that's over with... I invite you to come face me, the Distortion.
-**Wypaczony Hohenheim:** And the experiment will come to an end.
+**Zniekształcony Hohenheim:** Well, now that's over with... I invite you to come face me, the Distortion.
+**Zniekształcony Hohenheim:** And the experiment will come to an end.
 **Dante:** But… just finding and defeating his Distortion in a fight…
 **Dante:** ... I don’t think that’ll bring him back. I just know it.
 **Ishmael:** I… agree.
@@ -1426,18 +1426,18 @@ It almost appeared as though his heart was crumbling as well.
 #### Hohenheim's Laboratory, Past
 
 We arrived at the entrance to Hohenheim's laboratory.
-**Wypaczony Hohenheim:** This may be my final order to you.
-**Wypaczony Hohenheim:** Either suppress me and return safe and sound to where you came from, or... fail the suppression, place me in a containment unit, and perhaps we can observe what happens next.
+**Zniekształcony Hohenheim:** This may be my final order to you.
+**Zniekształcony Hohenheim:** Either suppress me and return safe and sound to where you came from, or... fail the suppression, place me in a containment unit, and perhaps we can observe what happens next.
 **Dante:** …….
 That's when Heathcliff suddenly strode forward.
 **Heathcliff:** Hohenheim, you…
 **Heathcliff:** Do you still believe in that potentiality?
-**Wypaczony Hohenheim:** …….
+**Zniekształcony Hohenheim:** …….
 **Heathcliff:** I do.
 **Heathcliff:** It’s what keeps me going.
 **Heathcliff:** You only hire researchers from the Backstreets, don’t you? I heard from ‘em earlier.
 **Heathcliff:** They told me that you’re a right pompous bloke, but… thanks to you, they can continue to research and believe that there might be things in the world that's worth working toward.
-**Wypaczony Hohenheim:** …….
+**Zniekształcony Hohenheim:** …….
 
 *— Po walce —*
 
@@ -1456,11 +1456,11 @@ That's when Heathcliff suddenly strode forward.
 
 #### Hohenheim's Laboratory, Past
 
-**Wypaczony Hohenheim:** Wrath… is a hideous emotion.
-**Wypaczony Hohenheim:** That is why I did nothing at the entrance of that branch.
-**Wypaczony Hohenheim:** Only…
-**Wypaczony Hohenheim:** … remembering, nothing more.
-**Wypaczony Hohenheim:** Remembering the ones I’ve left behind.
+**Zniekształcony Hohenheim:** Wrath… is a hideous emotion.
+**Zniekształcony Hohenheim:** That is why I did nothing at the entrance of that branch.
+**Zniekształcony Hohenheim:** Only…
+**Zniekształcony Hohenheim:** … remembering, nothing more.
+**Zniekształcony Hohenheim:** Remembering the ones I’ve left behind.
 ... I can sense the Dungeon of the Fathoms slowly beginning to close.
 Some time later...
 

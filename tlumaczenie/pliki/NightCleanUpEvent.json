@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=night_clean_up_scrap_guide_desc].content": {
-      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lustrzane Lochy, zdobywasz <color=#625aff>[Kanister Płynnego Paliwa Sprzątacza]</color>, a z pewnym prawdopodobieństwem dodatkowo <color=#625aff>[Wielki Zbiornik Płynnego Paliwa]</color>.\n\n<color=#625aff>[Wielki Zbiornik Płynnego Paliwa]</color> od razu zamienia się na 20 <color=#625aff>[Kanistrów Płynnego Paliwa Sprzątacza]</color>.",
+      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lochy Lustra, zdobywasz <color=#625aff>[Kanister Płynnego Paliwa Sprzątacza]</color>, a z pewnym prawdopodobieństwem dodatkowo <color=#625aff>[Wielki Zbiornik Płynnego Paliwa]</color>.\n\n<color=#625aff>[Wielki Zbiornik Płynnego Paliwa]</color> od razu zamienia się na 20 <color=#625aff>[Kanistrów Płynnego Paliwa Sprzątacza]</color>.",
       "kr_sha256": "fbedeab762947e0e42ab55ab4748cdbfc7a28d2081dff4a97ddd98a8835c7bf6",
       "en_sha256": "a1cfa3989fdcd0459edea45e64fc5e419ba5d02e5e18fb861d1af8ebca8ff65b",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=nightcleanup_reward_popup_desc].content": {
-      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lustrzane Lochy, zdobywasz <color=#e50000>[Kanister Płynnego Paliwa Sprzątacza]</color>.\n\nW oknie <color=#e50000>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#e50000>[Kanistry Płynnego Paliwa Sprzątacza]</color>.",
+      "pl": "Ukończoną pierwsze etapy wydarzenia i Głównej Opowieści albo Lochy Lustra, zdobywasz <color=#e50000>[Kanister Płynnego Paliwa Sprzątacza]</color>.\n\nW oknie <color=#e50000>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#e50000>[Kanistry Płynnego Paliwa Sprzątacza]</color>.",
       "kr_sha256": "3ce8433b04d07d05a72d849a61d4a64be8ad6f1517f520406d7fe05d6a8dca19",
       "en_sha256": "5def6ffd330925030ebc79275cb8a138f1962c52e73d4b8a9f3cfd60c09eedab",
       "origin": "ai"

@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9009801].name": {
-      "pl": "Suppressed Pallidification",
+      "pl": "Stłumione zblaknięcie",
       "kr_sha256": "3e57bed9078dc6f46c1c39dbe72aef44d9e47adaf1bfa7f733fb901648381436",
-      "en_sha256": "ec269a88e8e20282746414d27aee199a834f1405e11168a76504c062d268f3a2",
-      "origin": "ai"
+      "en_sha256": "ec269a88e8e20282746414d27aee199a834f1405e11168a76504c062d268f3a2"
     },
     "dataList[id=9009802].desc": {
       "pl": "Początek tury: przywraca (liczba innych żyjących sojuszników x 3) SP.",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=9009802].name": {
-      "pl": "Captain's Orders",
+      "pl": "Rozkazy pani kapitan",
       "kr_sha256": "87778e502f07950d40da854e34e1b40cefe5770d846a7e5a286f3e36f6782036",
-      "en_sha256": "5ce0a08d3450c334dbec5f830cdf4aac21924c0c1158976442e10ed9ec94d5bf",
-      "origin": "ai"
+      "en_sha256": "5ce0a08d3450c334dbec5f830cdf4aac21924c0c1158976442e10ed9ec94d5bf"
     },
     "dataList[id=9009803].desc": {
       "pl": "Koniec tury: przy 50% HP lub mniej zyskuje 1 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=9009803].name": {
-      "pl": "Wstrzyknięta Nienawiść i Wrogość",
+      "pl": "Wstrzyknięta nienawiść i wrogość",
       "kr_sha256": "b03987c3aaf46c7f952932f17ecd78cb25db52fe93ccc5df81261e843793c26e",
-      "en_sha256": "1f00596ee7634f00cf86c70c969bb0c0acaf949da4a7e7d7ab84cdced8f798db",
-      "origin": "ai"
+      "en_sha256": "1f00596ee7634f00cf86c70c969bb0c0acaf949da4a7e7d7ab84cdced8f798db"
     },
     "dataList[id=9009804].desc": {
       "pl": "Koniec tury: przy SP poniżej 0, 50% szans na zmianę wzorca Umiejętności.",
@@ -43,10 +40,9 @@
       "origin": "ai"
     },
     "dataList[id=9009804].name": {
-      "pl": "Crashing Pallidification",
+      "pl": "Nadciągające zblaknięcie",
       "kr_sha256": "bc9ad7a9c4027b508551d7c60f924e04dceb28b4db37eadb46c1a53fd8a60c96",
-      "en_sha256": "155df301278c548de0d434dc8049daaa8ee0bd91fb9aed5e3052c88be79552cd",
-      "origin": "ai"
+      "en_sha256": "155df301278c548de0d434dc8049daaa8ee0bd91fb9aed5e3052c88be79552cd"
     }
   }
 }

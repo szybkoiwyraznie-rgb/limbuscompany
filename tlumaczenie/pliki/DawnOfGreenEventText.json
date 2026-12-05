@@ -91,13 +91,13 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10007].content": {
-      "pl": "Pokonaj w jednej walce istoty Zielonego Świtu Umiejętnością ataku Kapitana Zespołu Dowodzenia",
+      "pl": "Pokonaj w jednej walce istoty Zielonego Świtu Umiejętnością ataku Szefa Zespołu Kontroli",
       "kr_sha256": "11a149aed754f51a6c675cd6280cf4f207547a07dc8036e708688eb0b5b5773c",
       "en_sha256": "7abbb4050c1ba29d043ca4d69bea1b1e9d274fca71cf166d5eafadb14480749c",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_10008].content": {
-      "pl": "Zakończ Tłumienie, w którym Kapitan Zespołu Dowodzenia przeżyje, otrzymawszy mniej niż 10 trafień Umiejętnościami ataku wroga",
+      "pl": "Zakończ Tłumienie, w którym Szef Zespołu Kontroli przeżyje, otrzymawszy mniej niż 10 trafień Umiejętnościami ataku wroga",
       "kr_sha256": "05465a7e770bf1c21cea32eb9687b8e6cb69f4d03bf9a594fcb147347a2bc427",
       "en_sha256": "e46c48dba6b2c8eb6662ed81c8913e6291897295e695c4f84cc19612f2aae847",
       "origin": "ai"
@@ -139,13 +139,13 @@
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20007].content": {
-      "pl": "Pokonaj w jednej walce istoty Zielonego Świtu Umiejętnością ataku Kapitana Zespołu Dowodzenia",
+      "pl": "Pokonaj w jednej walce istoty Zielonego Świtu Umiejętnością ataku Szefa Zespołu Kontroli",
       "kr_sha256": "11a149aed754f51a6c675cd6280cf4f207547a07dc8036e708688eb0b5b5773c",
       "en_sha256": "7abbb4050c1ba29d043ca4d69bea1b1e9d274fca71cf166d5eafadb14480749c",
       "origin": "ai"
     },
     "dataList[id=missionConditionTitle_20008].content": {
-      "pl": "Zakończ Tłumienie, w którym Kapitan Zespołu Dowodzenia przeżyje, otrzymawszy mniej niż 5 trafień Umiejętnościami ataku wroga",
+      "pl": "Zakończ Tłumienie, w którym Szef Zespołu Kontroli przeżyje, otrzymawszy mniej niż 5 trafień Umiejętnościami ataku wroga",
       "kr_sha256": "0af1eb62c604e21815c205ef055ee0dc038c45af0631fe1b8f64430121e79c3d",
       "en_sha256": "cb785ac758ba7d44b0f537557b5c884b72deda3bd65edf0ebd0686dc05c8d8bf",
       "origin": "ai"

@@ -1,0 +1,284 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Na sali treningowej panował rozgardiasz.",
+      "kr_sha256": "e82aa5b022e09ed45111debec89cff1ebb612eabe406f3f3b216679c6cb98b1c",
+      "en_sha256": "6810bc199265edf7a861c7ab44eec9b2d1e16f8ad4b0428f610570413d8fb69e"
+    },
+    "dataList[id=10].content": {
+      "pl": "Nie wiedzieć czemu, stojący naprzeciw członek Stowarzyszenia był wyraźnie spięty, jakby miał przed sobą potężnego przeciwnika.",
+      "kr_sha256": "fa87dd9654114efe7ace70fac3106870a4bd9652714940d2864f856e96ddfa04",
+      "en_sha256": "c0eef6169465901adc4df93296bced93548ade9b97fe66595c8b780737d592e9"
+    },
+    "dataList[id=11].content": {
+      "pl": "W akcji numer trzy najważniejsze jest… ugh, zepchnąć na bok impet przeciwnika, który atakuje po prostej…",
+      "kr_sha256": "544a1f835170d5e4388086bda4a4d24da36b1e9163635eb0faaf64f8df4b6ecf",
+      "en_sha256": "f4ad96cb3e8246bf550b517a76b3f9c1dc06893e9445128e7ce6dd048c004178"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tak jest, panie dyrektorze…!",
+      "kr_sha256": "e953c434714115f3ad9ad9d0154292e3a51df9e882fa95098d3cd1920f24e857",
+      "en_sha256": "15190f742a2d285d24d25e61afde9f17b86ab3725a521aed0a0d826fdaa376ee"
+    },
+    "dataList[id=13].content": {
+      "pl": "A już naprawdę zdumiewało, że tym niepewnym, drżącym głosem uczył on szermierki podwładnego.",
+      "kr_sha256": "ad8205c99ae970020c921f783a76eab6a73487ef0e5fe2ee657822cefbbf47de",
+      "en_sha256": "aa3e7f7d0c64ddb3611216e9c5d091542aeb865d6b3523bb7784ef95ed8be129"
+    },
+    "dataList[id=14].content": {
+      "pl": "Do tego nosił tytuł dyrektora Sekcji 4 Stowarzyszenia Cinq, który zdawał się do niego zupełnie nie pasować.",
+      "kr_sha256": "66a1959810e728f2a7b8b5c817fbcb19076cc990dc18b7e75cc7e296ebed09b4",
+      "en_sha256": "2c85a4ee6e6e0ce86a03a37ff3aa5353af2d49b137c34a3fbc8041e61a598a69"
+    },
+    "dataList[id=15].content": {
+      "pl": "To teraz ja atakuję…",
+      "kr_sha256": "62f9f4bfcf0fe5ea539329a193abe8512d91bce68f9b9cbe4bf223cfe1738e61",
+      "en_sha256": "68e5215cfcba5f650b8fc73f0f739c7d9b2ff7d1b8c4ad4321120537dd42ab4c"
+    },
+    "dataList[id=16].content": {
+      "pl": "O.",
+      "kr_sha256": "b27045dc03b825266d991682e293005a0802174c22d621afbc5a86025d89cb1e",
+      "en_sha256": "b356a126e4318643dbf54db33635cfdeb6f432960fe14752ab6caeec04b5dbfe"
+    },
+    "dataList[id=17].content": {
+      "pl": "Świst.",
+      "kr_sha256": "c4327aa651cd488362668ae0bc160d1af4c1cde9d0c982a3a002e6c8579a2a96",
+      "en_sha256": "3c61ef8c198e53c7d0765da53ebf15f58a931c8e9e7dd88a0069e9c06b78e91b"
+    },
+    "dataList[id=18].content": {
+      "pl": "Zanim tamten zdążył pomyśleć, miecz Sinclaira przemknął o włos od jego podbródka.",
+      "kr_sha256": "ab04da5f19dd54896d33f6203b3800a5e593b7042475804f56cd6488dffea1dd",
+      "en_sha256": "7cd1296c29d0070d58a4c68ce087786cfab6d6f9b82b19f41207b87d7620ceb3"
+    },
+    "dataList[id=19].content": {
+      "pl": "O, oj?! Przepraszam. Ch-chciałem tylko pokazać, jak po sparowaniu ataku płynnie przejść do własnego…",
+      "kr_sha256": "c44357c929ea9fb7c31b6db8a0f749aa67c04d48cc793acffd48a120fccb5680",
+      "en_sha256": "8794ab46dc698824c6ed353c518967aae221a0ec572700773d1d93f1eef1bf68"
+    },
+    "dataList[id=1].content": {
+      "pl": "Zewsząd rozlegał się szczęk ćwiczebnych mieczy i dudnienie kroków, które gorączkowo szurały i tupały po parkiecie.",
+      "kr_sha256": "b1be3224e7d8f891e10445546e4bd5e588a90b01411bdfd19735451633bc5a19",
+      "en_sha256": "1b12fb147916f37d6d36936a35a74c7f1aabf6b8d843151e2345d7b313cbf769"
+    },
+    "dataList[id=20].content": {
+      "pl": "Hhh… hhh… N-nic mi nie jest.",
+      "kr_sha256": "59635efcb59145b1f66cafb1035158929ab5eafd84ed387d0f7c03a394f52332",
+      "en_sha256": "a5e8499a0375ce453705b105f211f1b796266b0c0873c78d11cc39e6984215b1"
+    },
+    "dataList[id=21].content": {
+      "pl": "Więc to jest ta słynna… technika pana dyrektora…",
+      "kr_sha256": "7d7c9b3a1997894284597b235521ed9aecdcac841b5ea3c645734af72bc4ef38",
+      "en_sha256": "7e4b59f30fcf98a3f261b2a4475523095fba64ad6aabddb223c1c5629ac9a0c4"
+    },
+    "dataList[id=22].content": {
+      "pl": "Nie… To nic wielkiego… Jeśli ktoś porusza się, jakby opętał go miecz, to w gruncie rzeczy znaczy, że to miecz nim kieruje, a nie on mieczem.",
+      "kr_sha256": "064fc0cde992fc01cd4818a203bb8e01d59f5685cda3897d52ba61c64ba2d5aa",
+      "en_sha256": "a98ccf87deb846f8420b8df810b5a507dea6e2204f12282bcfe541fc7ddd6930"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wokół wybuchają okrzyki podziwu, a Sinclair wciąż ma markotną minę.",
+      "kr_sha256": "35553785fa1ab019ed7a51c6c64d3f83b6af32e74201f5290e3f476e1b86e48d",
+      "en_sha256": "d0e2d1a00c847e0736d89e9c8070f7c5ddb22ab1ac85dbeee433091e994399ca"
+    },
+    "dataList[id=24].content": {
+      "pl": "To dzięki tym atakom, w których skupiał się do granic możliwości, jakby na świecie istnieli tylko on i miecz, zdołał objąć stanowisko dyrektora Sekcji 4, ale…",
+      "kr_sha256": "05ba3790580f134aeb436e329e90ece99af2b1e6c0bf2eb24f1a8dfd6a730ea2",
+      "en_sha256": "111b10347513a22ef776725dfa7feb9e9470760de7717d8eb3806fef33db87de"
+    },
+    "dataList[id=25].content": {
+      "pl": "Myśl, że nic z tego nie było owocem jego własnego wysiłku, sprawiała, że to stanowisko ciążyło mu i wydawało się nie dla niego.",
+      "kr_sha256": "352603a0ea48a47e206df1c54d75d6fd93057a084dafc0a0ddc3e8cbd119a50a",
+      "en_sha256": "bc1fe5042023bb1346f8618661a6317b9035150b79cfcdbf71ffeb7459126ff9"
+    },
+    "dataList[id=26].content": {
+      "pl": "… Ach!",
+      "kr_sha256": "b6b0b654140e566c2e33d792993afb537362bc9d3aee13a739abeb95fe9f915e",
+      "en_sha256": "003e49438981a7adbcf36a3ae7e9ae475194e32f88e634b68ec18145e3e5e929"
+    },
+    "dataList[id=27].content": {
+      "pl": "Gdy odsunął się od partnera ćwiczeń, żeby zebrać myśli, nagle coś w niego uderzyło. Rzucona rękawica.",
+      "kr_sha256": "e9e60e67e06fa8eb04e714b820e75287ea206c08e7e7c5324cd92d255ce5e220",
+      "en_sha256": "38922b51e4829d1217668b2e5e4982c6f3f47683dd9780a0667c5f8d8ed4a51e"
+    },
+    "dataList[id=28].content": {
+      "pl": "… W Cinq rzucenie rękawicy to oficjalne wyzwanie na pojedynek.",
+      "kr_sha256": "6de4d8eba0d95475c740c29be246c0d46fac8ef7d1dc3df02493788c03595676",
+      "en_sha256": "9ef2084961818e825142f04a2e148227726f2be14d650c6bb33f065332460213"
+    },
+    "dataList[id=29].content": {
+      "pl": "I rzecz jasna, takie wyzwania zdarzają się także wewnątrz Cinq.",
+      "kr_sha256": "6a9f566cdee234ca512c29f54f7fd5647afe30e4479d6752c673e77daca01266",
+      "en_sha256": "b0e14c3b24dd3fa51bea3a5e4028a515b41e1da64104d5ebd82b2e4945215c20"
+    },
+    "dataList[id=2].content": {
+      "pl": "No więc… akcja numer trzy…",
+      "kr_sha256": "1a9061901fcea54db06921c4d6238fbff8d06d161734923571c8d4cd65bf8d14",
+      "en_sha256": "b93c3119630fd17815b9df8b20e1d6975c2f14ec4ab913f03421f48e8a7bde7f"
+    },
+    "dataList[id=30].content": {
+      "pl": "Przykro mi, panie dyrektorze.",
+      "kr_sha256": "fe7a4d26945844282032e3383d91976314224e8147a6657ce3f10919f6df05d5",
+      "en_sha256": "a1588c131459a19afe5d3f47e579ad75f153a82d031685f85c98377109dd831a"
+    },
+    "dataList[id=31].content": {
+      "pl": "Wpłynęło zlecenie na pojedynek z panem…",
+      "kr_sha256": "14b527e032128b3ac8f766624dea0d27fccf96fe124985df9e37fe6d2b86353d",
+      "en_sha256": "e7cbffbd83f2d33184927d903cf0baa8aab6f06338e0ab433e5c778dd7e0d180"
+    },
+    "dataList[id=32].content": {
+      "pl": "… Rozumiem.",
+      "kr_sha256": "8a8ab3e67575afc5e8c806d7c07e67b44489be4a8a95382e5608ceb9292d610b",
+      "en_sha256": "168ce2e17ce799638e9c2a5c996c7e4c8041e7c07fa31750f4d4bb21b8727749"
+    },
+    "dataList[id=33].content": {
+      "pl": "Główną działalnością Stowarzyszenia Cinq są pojedynki w zastępstwie. Wyzywają na pojedynek osobę wskazaną przez zleceniodawcę i doprowadzają do wyniku zgodnego z treścią zlecenia.",
+      "kr_sha256": "72c16459f66751d55251dfaa88698bc3bd17d3043259ca6558783d61f7c44b2f",
+      "en_sha256": "1ba2eea3d646aa657c89f7c3838b056259afc46939b4be021c04c1794e331a4e"
+    },
+    "dataList[id=34].content": {
+      "pl": "A to, że wskazana osoba należy do samego Cinq, zdarza się częściej, niż mogłoby się wydawać.",
+      "kr_sha256": "e124faff06c882f30ec54538eab116aa69fe2d199ea042806919e66bfded8eac",
+      "en_sha256": "ed44920d1cc36ccfb098e4b3279c48d02259096f9d101cebc255b57b7ba74a43"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ileż to ludzi w Mieście ucierpiało przez nich?",
+      "kr_sha256": "9a1d106809531fe9bb3c4839e3e2e504cf98d7b2cdfb9e4ac28a6fd565bf1a2b",
+      "en_sha256": "028fc68d42a2fc769a2bf88eb0c2223af67c6eadca75db3f81a488c1a9e2e12d"
+    },
+    "dataList[id=36].content": {
+      "pl": "Do tego krążą słuchy, że dyrektor Sekcji 4 Południa to słabeusz, więc takie rzeczy zdarzają się nie raz i nie dwa.",
+      "kr_sha256": "9e80cf923ddb7332f0f92770650760b4878b731f26dcdb1774b8077f6178c805",
+      "en_sha256": "90591fcab3f6581fbd856a8995069686cc0d518a4663166cd92dc31df53fdbf6"
+    },
+    "dataList[id=37].content": {
+      "pl": "… Zasady?",
+      "kr_sha256": "ff913be182ff5721e363385916e02513372d20ebbdd30654cb365974ca48c8f4",
+      "en_sha256": "bace7c49809a05d65c8305eb5deb51f82c939282d6f2ebd709ef8fd3cf5ba239"
+    },
+    "dataList[id=38].content": {
+      "pl": "Długo próbowałem go przekonać, ale… ech, to wyjątkowo zawzięty człowiek.",
+      "kr_sha256": "89f6ffd9b58a7b864d79835ef9c72769d61f9f83d67ddbf2044c206102a4807f",
+      "en_sha256": "940a307c6d9484c858153e10ae52ed83f0930d05c6ff74124f5a10d07dfaf66a"
+    },
+    "dataList[id=39].content": {
+      "pl": "Duel 3. stopnia, czyli sąd pojedynkowy… Innymi słowy, do śmierci jednej ze stron.",
+      "kr_sha256": "e92c91d6d07269e56f550be6c0cae75b475a32afd9633f2d3da5b7cba56aaa29",
+      "en_sha256": "c0bacff6e46a84f4ba6885352962240e579c0ccb35d52cec0b29e191636cf4e2"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tak jest!",
+      "kr_sha256": "4f39c31654af5168a5b633a208dd2fd352baf0a6fec14e50b5224d96134c981b",
+      "en_sha256": "fbae9564b9001833c007657638452548fb205c12d9cea0a901f2bf191dd507ce"
+    },
+    "dataList[id=40].content": {
+      "pl": "Przyjmuję…",
+      "kr_sha256": "fb76885d5ff7ab912e7f185d75abc085b72d6327e528eb30809b2ce95db69d81",
+      "en_sha256": "ad64316c8b8da552bb5ab631637e9c05c0d0063ce5a2d909b88d5cde3e642b98"
+    },
+    "dataList[id=41].content": {
+      "pl": "Sinclair ciężko westchnął.",
+      "kr_sha256": "ad4faf9ce9dff8533e0305e9505667973e9bad694cbe0e7cd52d2c5241a22348",
+      "en_sha256": "aaded597760b2a356c08225aed573e326c6d8b0709beb312fb6d4c553c8c2037"
+    },
+    "dataList[id=42].content": {
+      "pl": "W tym westchnieniu było lekkie drżenie i podwładny, który rzucił rękawicę, wyczuł to i uśmiechnął się pod nosem.",
+      "kr_sha256": "af76f292e174066d1d97e90a075cfeb03d8899873cf253e2114a555119b0be4a",
+      "en_sha256": "f6177689ab6a5e3c2651b0d03cfcf6834bc92d282645f59f87a734ffe55d4977"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ale… Sinclair wcale nie westchnął ze strachu przed pojedynkiem.",
+      "kr_sha256": "4ed2e4a7b04536bc79e327194b0692af149ad28cfd3827bc4a4525b33c3355d6",
+      "en_sha256": "c997cc1d58914b272ebe71ab61d40f517b099b472271d4c04fa6928f3ddcea3a"
+    },
+    "dataList[id=44].content": {
+      "pl": "Pan… niedawno został przeniesiony do Sekcji 4, prawda?",
+      "kr_sha256": "0dbcde6d0bf54407619b3ee7783d76b5501b97b84effc944dd98721d5e243d63",
+      "en_sha256": "cf9b2bc4de0fdb196461dc7044dc764fba4cefd9309deddba2e6ea713e695feb"
+    },
+    "dataList[id=45].content": {
+      "pl": "… Owszem.",
+      "kr_sha256": "a7e78f9409a01e8dd6fd42481e687754a4b44e28b513e29414c009632439c2a6",
+      "en_sha256": "a0a2a8fb250413d35c0c9d9f488c88c32bcabe3a7af4651567eb709f97bca669"
+    },
+    "dataList[id=46].content": {
+      "pl": "Chyba nikt panu nie opowiedział, co się zdarzyło wcześniej…",
+      "kr_sha256": "255bdde82972fdb4522339617f527c07ef8948955fc0d03a167364d0ff9783d0",
+      "en_sha256": "e53c5781035ee3650258481f9b337c6e19277ae8186a8e6cc701ad9cb2a8d061"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ojej, szkoda go… Biedaczysko. Takie szepty rozchodzą się po sali.",
+      "kr_sha256": "556a4b3d8b23d86e09d9eaea5b421e85e723b1eeafbaae622bfcc765c02f7df2",
+      "en_sha256": "3cfa4172ed6187a62ccd7940bbe9d9482024552445db8ef61a5dc3a031a693f9"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ale wycofanie rzuconej rękawicy byłoby hańbą.",
+      "kr_sha256": "c51d9679c893b8b899be07c9d9e2e99b6f3c80061ad4cdcfdc2cf12c0c602c38",
+      "en_sha256": "898dfc400a550d3cfc79b18895cb97c135d752a993b7dfc8db8c22ad19c1b2c3"
+    },
+    "dataList[id=49].content": {
+      "pl": "Es-tu prêt? (Gotów?)",
+      "kr_sha256": "9b4a3120b55b9fcac138b6bf535eee3bc221a375da2b1b2af9d04d0125901abe",
+      "en_sha256": "8c6fca5acf598f9336db8cc1c23433dcf47b38c72a08eab02097c0a808f3d441"
+    },
+    "dataList[id=4].content": {
+      "pl": "Sinclair bez trudu wtapiał się w ten zgiełk.",
+      "kr_sha256": "cc2985748f5c470a634e9214596a510e62ae5aa8eb688b4a68307d5998383952",
+      "en_sha256": "a540bdacfd403e0238acd138525cdcfd3e1cd1cb8eb48bdacf6daa099a2e5cd4"
+    },
+    "dataList[id=50].content": {
+      "pl": "A-allez!",
+      "kr_sha256": "83110b4bd144ccf57058286de55d5470b3f57bcd922611b1740664a5523f524d",
+      "en_sha256": "3b427df1e0f71233a838b5b0f1b3fd21b15372d91a7246ba5de1e2ebf8e0add1"
+    },
+    "dataList[id=51].content": {
+      "pl": "Z atmosfery wokół wyczuł, że coś jest nie tak. Ale było już za późno.",
+      "kr_sha256": "0cfbbffd897f9b252abb7be06413a83754d8fcc33a260a9a1ae37cba32edd9ed",
+      "en_sha256": "afa8b979c87e0ade4a27d4094a534f9a8f52da2fc6187eaa7f3d08391d36ace9"
+    },
+    "dataList[id=52].content": {
+      "pl": "Wielki plan nowego, który chciał zgarnąć gigantyczne honorarium, a do tego zająć zwolnione stanowisko dyrektora…",
+      "kr_sha256": "38236d1d38300db9bbd9d0ef355fedfe7a51d1160de45337daa9130429b2c6eb",
+      "en_sha256": "2da19d87de77bbdaae0354776a5b169a435d351de4d536793953f9a9128aa46c"
+    },
+    "dataList[id=53].content": {
+      "pl": "Patrzę… na czubek miecza…",
+      "kr_sha256": "12ca23ddc12fb3d973e2da1611c644f5628c1ea58302d696ca603feb1300d4a1",
+      "en_sha256": "4af4c1018282ebef0298219d5a3efca3dc2456dca1e4328cbe5fe7edddd1191e"
+    },
+    "dataList[id=54].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=55].content": {
+      "pl": "Przepadł w jednej chwili razem z przebitą na wylot głową.",
+      "kr_sha256": "f92294e445d77e2f86af0fd4bb8937d2405e23a8cced93905dce2f502f3b5c15",
+      "en_sha256": "ed50f3203e00b538702374381398a88fe9567ad21b9c2bb8b25cf56a28383dbf"
+    },
+    "dataList[id=5].content": {
+      "pl": "A ściślej mówiąc, jego cichutki głos po prostu w nim tonął.",
+      "kr_sha256": "a522e935d911da3ff591795bea94e5c4a6579c0d8b97c3e158d2626395aec4ea",
+      "en_sha256": "d8145b072652701e4bce02d3dbf7f6be0b0e3c6b4ad636acb69f0553066d42af"
+    },
+    "dataList[id=6].content": {
+      "pl": "Zacznijmy od tego, że ja się bronię…",
+      "kr_sha256": "2720a405ed737426eb3a5690b3dec5d950a76d5f36792eab647003f7f36a94b8",
+      "en_sha256": "36e9e246aa049ff375b6b6e86104fe06d19cf0f07544c1022df73089c37536c3"
+    },
+    "dataList[id=7].content": {
+      "pl": "Z niepewną miną wysunął miecz.",
+      "kr_sha256": "b1b870c5b1a71f33aca9fa83385cb62575d5a78b61c52d185449c62edb33350d",
+      "en_sha256": "e43ed071c7b8fb7fb2d71e6bd8d98e969e241f1aa8baeebc095095aef7e879f1"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ktoś mógłby wziąć go za nieśmiałego chłopaka bez krzty talentu do pojedynków, ale…",
+      "kr_sha256": "ae0d8cb4d6d8b88c47aa68bcbf1a5d12d3f95b8abbaba1700e8a1b7eecc2dfed",
+      "en_sha256": "a37f036ef9699b0d82042b2037b3c727124720cf667307478e18c95799bc52bf"
+    },
+    "dataList[id=9].content": {
+      "pl": "Glup…",
+      "kr_sha256": "2d96e78d48a523cad3e2c2669f4628cd3079eff2eecf3a1416645e40492a2e40",
+      "en_sha256": "b435a7d9ef6d68be1f13d23285968fe2ccf85c59858542587c8ef9a8129f1157"
+    }
+  }
+}

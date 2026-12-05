@@ -1,0 +1,79 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Kwiaty przekwitły, a wszelkie stworzenie zaczęło spieszyć kroku.",
+      "kr_sha256": "23614b64f8bf5c8e65819b3d4f9caea951b74ff4aab1b443d18adb627ced6b29",
+      "en_sha256": "f0cd5917c0b9311c814ad3f2be2390a6912481af7d61ccef59c0df7c9f00dd4e"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jedni brali rozgardiasz za wzrost. // Inni przyjmowali go jako krok ku nowej przemianie.",
+      "kr_sha256": "4cfa82809d7f33e5943b6fbac407a9359f1e7fa8c636ef1bbafc7e26f84ac1c9",
+      "en_sha256": "536d7eef37b6a1db6d4d55bec3829b4046d2753618cd1ba886d467a634b62458"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ja… jak zawsze patrzyłem z ukosa.",
+      "kr_sha256": "4752483a4bb7df3e11917666e86c9f0f3199558f592342523621bf7a335ea9c3",
+      "en_sha256": "3523b15a3e1c19ce4388278c72b12fa6dc510a581b696fcc2940c8447ddb8315"
+    },
+    "dataList[id=12].content": {
+      "pl": "Bo jak po dniach pełnych słońca przychodzą niekiedy dni samej ulewy…",
+      "kr_sha256": "9a83c3954cb23f4dfe32aac83d7f7cb19d6c6002f166d7145e9d4d0239fb4e7f",
+      "en_sha256": "6f4f39b0758325122485f45d01fb24e9e45a29ca31f3a9c058762208a0c1842b"
+    },
+    "dataList[id=13].content": {
+      "pl": "tak uważałem, że nie ma sensu dociekać kaprysów pogody.",
+      "kr_sha256": "c7de0598719abe1efce04d25f1f6b720690e1e954bb185fd5082759a76e1b9af",
+      "en_sha256": "6a57f3d4e3a96b1102b14d12426ab296721005b3a68cc1b167a5395da441af2d"
+    },
+    "dataList[id=14].content": {
+      "pl": "Czekałem tylko, aż się uspokoi, i wyglądałem tego dnia.",
+      "kr_sha256": "ce95f69e4302d343220b8f44d873584ac41119708999b3b5f52edb4d35bddfe1",
+      "en_sha256": "5827c4f27adcadd8175d65ee0e3ea2f6b5aa12686dc4150c03e86cea0ce1a02d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Z dnia na dzień przybywało tych, którzy tu zachodzili, a zgiełku przybywało dwakroć szybciej.",
+      "kr_sha256": "c84500fa93d167748d8a441e363996d4e618275a600a35d706c55139d8c9c5f8",
+      "en_sha256": "c8d2ee909ceeda909ed56283d42d2b0b38676d733059b8d4d5de449ec65e23d5"
+    },
+    "dataList[id=2].content": {
+      "pl": "To nie jest jakiś wiejski jarmark, do licha. Za głośno tu.",
+      "kr_sha256": "a21f12c55c0a7de670338d42ade4f6902ccc9b0ac663d6e033c9dc6be3879e8c",
+      "en_sha256": "fd328942aad3b93dfdbba5ef6210eed28de5358e56f6e626780f12fe27ad1d54"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Kiedy było nas dziewięcioro, było w sam raz.",
+      "kr_sha256": "7ad81e2d848ec92da246570e5e854046452572462cf6fa600d7ce114cacc798c",
+      "en_sha256": "60489d00e9991c9adf238128674cfe90af04c181c98848abbec79b4d2d2c10ce"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ooo… iluż to dziwów tu przybyło! Czy mogę owych wynalazków choć dotknąć?",
+      "kr_sha256": "654191eabcca61f8427d21a2593ecc0153e9e256e575960fad585ec175f296a4",
+      "en_sha256": "40b025b5c204d9f14b92a8293abe59d9309374da755ca6a7a95b22e67a76eefd"
+    },
+    "dataList[id=5].content": {
+      "pl": "…Zamkniesz wreszcie buzię?",
+      "kr_sha256": "45b3915762ae0aa107d22f25504d17eabbf15ed48da62ef04c1c7e0131426ff0",
+      "en_sha256": "e86ee7e57b40b61d9b569d79d498993a932e4d6fab7f94415ec47372a7e70684"
+    },
+    "dataList[id=6].content": {
+      "pl": "Khmmm…",
+      "kr_sha256": "a87226b97a84a828603f24fa9116a9d22a609c9ffff03d264bc1a0885df72e7e",
+      "en_sha256": "26d429773e474c8ad446e669803855498aaf052e34d92f9a652d8d53843abff1"
+    },
+    "dataList[id=7].content": {
+      "pl": "<Straszna jest…>",
+      "kr_sha256": "bb7f06508f21eeee289980f37676323168deebceea8c9b27ac588c726d8aae0b",
+      "en_sha256": "4dba44b5aa906178f40d3d65edb2313133e1af39ec9da8372e2de2bac1ba8206"
+    },
+    "dataList[id=8].content": {
+      "pl": "Dongbaek, nie bądź taka. Przecież tu po prostu tętni życie.",
+      "kr_sha256": "7fadff90c4d589535e83c99bf9f9d28db717e8ba16bc54ee474a4a075600726f",
+      "en_sha256": "dffc990f70397a238fa32cbe8b6a1f5e289aabd472a85798a2d74d05d3f39046"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jedni brali gwar za hałas… // Inni nie witali go z radością…",
+      "kr_sha256": "139da00c96a1c27314007982c49fffe360054afcaa29fb2e8c67f56ddfaab2ae",
+      "en_sha256": "a1381bb3e7ae7429284c3578b619291616ad958fbfbb7c5af31a58fda97d2594"
+    }
+  }
+}

@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_7_1].dlg": {
-      "pl": "„- Zwycięstwo taktyki.\\n„- O, niezły manewr. Kim ty w ogóle jesteś — Kierownikiem czy Dowódcą?",
+      "pl": "- Zwycięstwo taktyki.\n- Oho? Niezłe dowodzenie. Ty jesteś Kierownik czy dowódca?",
       "kr_sha256": "81ca7e5b49c8e6e88585fe8a9e7324eca4719028544f2e9c4edb76225ec3c8a9",
-      "en_sha256": "ff156f128a55ff1d6e4ac74d74404f51f93012c6dc4e5ab5305c50fddfb954e4",
-      "origin": "ai"
+      "en_sha256": "ff156f128a55ff1d6e4ac74d74404f51f93012c6dc4e5ab5305c50fddfb954e4"
     },
     "dataList[id=announcer_advatk_physical_7_1].dlg": {
-      "pl": "„- Ocena skuteczności ataku... Pozytywna!\\n„- Psyche, prosto w cel!",
+      "pl": "- Ocena skuteczności ataku… pozytywna!\n- No, no~ Ale weszło!",
       "kr_sha256": "fce571920fb3f06b5e8b35488b3d2eaee22d49ce320b58fb739d53417cc23896",
-      "en_sha256": "7b70282556cfaa101f39aca88e858b7d975b7d4d6e1cd103f9dae7ef7d6c9c6b",
-      "origin": "ai"
+      "en_sha256": "7b70282556cfaa101f39aca88e858b7d975b7d4d6e1cd103f9dae7ef7d6c9c6b"
     },
     "dataList[id=announcer_ally_advex_7_1].dlg": {
-      "pl": "„- Znów przejęliśmy inicjatywę.\\n„- Widocznie presja naprawdę dobrze motywuje.",
+      "pl": "- Znów przejęliście inicjatywę.\n- No… Najlepiej wam idzie pod ścianą, co?",
       "kr_sha256": "fe09f87f7e92b9c8e4a1aa7cc3219353b042dde195fdd545b0a12dafcffb7e69",
-      "en_sha256": "31d9ba8456edd607b56f56fa48ceba210b62aa3394b510334efbac7922b63090",
-      "origin": "ai"
+      "en_sha256": "31d9ba8456edd607b56f56fa48ceba210b62aa3394b510334efbac7922b63090"
     },
     "dataList[id=announcer_ally_break_7_1].dlg": {
-      "pl": "„- Ktoś u Was wygląda na rannego.\\n„- Spróbujmy odciąć uwagę wrogów i skierować ją gdzie indziej.",
+      "pl": "- Macie chyba rannego?\n- Spróbujmy rozproszyć uwagę wroga, żeby mógł wyjść spod ostrzału.",
       "kr_sha256": "2179ae873a2d62caa4c4b17fbb8c1fbb079e076f0f50b62087dd81248f53e41f",
-      "en_sha256": "63eba503d95c5425b876fe96ad38ea28c13334f4b7a348ee15fe6256829a1968",
-      "origin": "ai"
+      "en_sha256": "63eba503d95c5425b876fe96ad38ea28c13334f4b7a348ee15fe6256829a1968"
     },
     "dataList[id=announcer_ally_dead_7_1].dlg": {
-      "pl": "„- Zbyt wiele strat wśród naszych. Nic dobrego...\\n„- Nie umierajcie sobie tylko dlatego, że można wrócić do życia, dobrze?",
+      "pl": "- Rosnące straty własne to zły znak…\n- Mówiłem, nie rozleniwiajcie się tylko dlatego, że wracacie do życia.",
       "kr_sha256": "99ad26e900dac67cfbe89c7e2a52e0b89e90e0006653104659c8c5a0ada2d3f2",
-      "en_sha256": "82fa3aa7a02f405537b80c1a4ea4fd02ee47876b541224f8091e1c3f4c9df8d6",
-      "origin": "ai"
+      "en_sha256": "82fa3aa7a02f405537b80c1a4ea4fd02ee47876b541224f8091e1c3f4c9df8d6"
     },
     "dataList[id=announcer_ally_specialbuff_7_1].dlg": {
-      "pl": "„- Oho, rozkręciliście się nieźle. Czuję to nawet przez mikrofon.\\n„- Tak. Ten atak będzie skuteczny, o ile trafi.",
+      "pl": "- Oho, ale macie świetną atmosferę. Czuć ją nawet przez radio.\n- Tak, ten atak powinien być całkiem skuteczny.",
       "kr_sha256": "634bcad7681dd6a9fa938cb0f330d4092b70a715a6afb7abcd877b620043e401",
-      "en_sha256": "9d7f1a3bcbc53207cc1ee63e6d87eada391a8b036878dc8f7733962a243f537a",
-      "origin": "ai"
+      "en_sha256": "9d7f1a3bcbc53207cc1ee63e6d87eada391a8b036878dc8f7733962a243f537a"
     },
     "dataList[id=announcer_ally_specialdebuff_7_1].dlg": {
-      "pl": "„- Zrobili naszym sojusznikom... <i>coś</i>.\\n„- Hm... Kierowniku, lepiej zróbcie coś, by to rozładować.",
+      "pl": "- Wróg coś nam zrobił.\n- Hm… Kierowniku, może byś podniósł ich na duchu?",
       "kr_sha256": "a22bd225eb04b6adfdcc6c96ee0cca99cec7f7fbd64355c36c9cedb2c8421d81",
-      "en_sha256": "1c071f6368736b7097730d8bf3ed57508649ceb3cb95e3f28643047359b479db",
-      "origin": "ai"
+      "en_sha256": "1c071f6368736b7097730d8bf3ed57508649ceb3cb95e3f28643047359b479db"
     },
     "dataList[id=announcer_cheer_7_1].dlg": {
-      "pl": "„- Okej, są w strefie operacyjnej.\\n„- Transmisja przyjęta.",
+      "pl": "- Dobra, potwierdzam wejście w strefę operacji.\n- Tak, odbiór czysty.",
       "kr_sha256": "2d723ba24d0ee8e5a3a50c80efed836796dd345001620b5ecf891c7bf601b92b",
-      "en_sha256": "9c4a7fb17c60f2f8f98d6f0bb060347b0d516285d947944aaf5c44ed106efab8",
-      "origin": "ai"
+      "en_sha256": "9c4a7fb17c60f2f8f98d6f0bb060347b0d516285d947944aaf5c44ed106efab8"
     },
     "dataList[id=announcer_cheer_7_2].dlg": {
-      "pl": "„- Najlepsza operacja to ta bez urazów, dobrze?\\n„- Ach, dla nich może to być i tak przesądzone.",
+      "pl": "- Najlepiej wyjść bez obrażeń, wiecie?\n- Ach, państwu to chyba bez różnicy.",
       "kr_sha256": "ecaf99a8a171d54d5ac98bc48885c67ae28a9a2d74e6c3b526f12cef082985cf",
-      "en_sha256": "49551bdc9d45ae87a68eb973ada0e6ee0524530e64d632baa48979c6a7d8372a",
-      "origin": "ai"
+      "en_sha256": "49551bdc9d45ae87a68eb973ada0e6ee0524530e64d632baa48979c6a7d8372a"
     },
     "dataList[id=announcer_danger_7_1].dlg": {
-      "pl": "„- Ta ofensywa będzie naszą największą i zarazem ostatnią szansą.\\n„- Skupienie. Widziało się zbyt wielu, którzy ginęli, bo zbyt prędko się rozluźnili.",
+      "pl": "- Ten atak to największa szansa i zarazem ostatni ruch.\n- Skupcie się. Widziałem wielu, co zginęli, bo na koniec się rozluźnili.",
       "kr_sha256": "33966110afd99629fba8442ed5748580e0b74a899715b47d44256ce9bfc56d0f",
-      "en_sha256": "0f721afd19d1c4eef8211b4ee896312f81cd1556565801a45e868d3e2de96df1",
-      "origin": "ai"
+      "en_sha256": "0f721afd19d1c4eef8211b4ee896312f81cd1556565801a45e868d3e2de96df1"
     },
     "dataList[id=announcer_disadvatk_attr_7_1].dlg": {
-      "pl": "„- Wygląda to... na taktycznie niekorzystne.\\n„- Cóż... nie zawsze trafia się wszystko, prawda? W przeciwieństwie do nas, którzy trafiają zawsze.",
+      "pl": "- To chyba taktycznie niekorzystna decyzja…\n- No… nie da się mieć zawsze racji, nie? Nie każdy jest doskonały jak my.",
       "kr_sha256": "6f39354798b4888ea8a984769834db5d0134d6c86aabeaa6fd22f4a5865bf706",
-      "en_sha256": "5316641c9eb53e26ea9918b7afef46ed6aec6cae0987e4900ad650c0da1572aa",
-      "origin": "ai"
+      "en_sha256": "5316641c9eb53e26ea9918b7afef46ed6aec6cae0987e4900ad650c0da1572aa"
     },
     "dataList[id=announcer_disadvatk_physical_7_1].dlg": {
-      "pl": "„- Ocena skuteczności ataku... Negatywna.\\n„- Hm... trzeba będzie dla tego kontrahenta opracować inną metodę.",
+      "pl": "- Ocena skuteczności ataku… niezadowal… hm…\n- Na tego trzeba będzie wymyślić inny sposób.",
       "kr_sha256": "ece6d9fcb84729c88426e7de56bf918d8dd6dff13736bccfb52090624607db73",
-      "en_sha256": "d4358a1c1ad610368e63d453b0dbd6670096f2f71eee482d0959942ca01e66ec",
-      "origin": "ai"
+      "en_sha256": "d4358a1c1ad610368e63d453b0dbd6670096f2f71eee482d0959942ca01e66ec"
     },
     "dataList[id=announcer_enemy_adv_7_1].dlg": {
-      "pl": "„- Może po prostu marnujecie na nich czas...\\n„- Wymagana będzie im nowa ocena zagrożenia.",
+      "pl": "- Może tylko na darmo tracicie siły…\n- Trzeba będzie ponownie ocenić zagrożenie ze strony wroga.",
       "kr_sha256": "53ccd9ccc39c3a265173fddae5c5ea54a9bc156f97a2dcd3b2052cb1b278834a",
-      "en_sha256": "73d42398e29d4f48c0405f632469a7fbb3441cb39c4f3832e058eabc44cb33a0",
-      "origin": "ai"
+      "en_sha256": "73d42398e29d4f48c0405f632469a7fbb3441cb39c4f3832e058eabc44cb33a0"
     },
     "dataList[id=announcer_enemy_break_7_1].dlg": {
-      "pl": "„- Patrzcie, jakiś zachwiany wróg~\\n„- Zajmijmy się nim. Metody humanitarne... nie będą potrzebne.",
+      "pl": "- Jeden wróg tam się słania~\n- Zajmiemy się nim? Środki humanitarne… raczej zbędne.",
       "kr_sha256": "06b2574393be6f1a42beabacfc1c8b2f6aa0dc6f9bde48f7f2a82b198e029c1a",
-      "en_sha256": "28d2abcdc6719e30c0018510e0131db3c1c3435e1d29e201caa060f2ce3b2385",
-      "origin": "ai"
+      "en_sha256": "28d2abcdc6719e30c0018510e0131db3c1c3435e1d29e201caa060f2ce3b2385"
     },
     "dataList[id=announcer_enemy_destroy_7_1].dlg": {
-      "pl": "„- Ła, kompletnie rozbite!\\n„- Część odpadła w całości. Ładne trafienie.",
+      "pl": "- Ło, ale to rozwalone! Cała część odpadła!\n- Good hit.",
       "kr_sha256": "477d0bd0775caf04b8234186fd830851693bea31cf389ae5ff98dc4afff39138",
-      "en_sha256": "d485d35a1d10d10792a178015d5d1d15a846c6b9d64c187ffeb63a40716b4fd3",
-      "origin": "ai"
+      "en_sha256": "d485d35a1d10d10792a178015d5d1d15a846c6b9d64c187ffeb63a40716b4fd3"
     },
     "dataList[id=announcer_enemy_destroy_7_2].dlg": {
-      "pl": "„- Raport powykonawczy. Zaobserwowano ubytek jednej części.\\n„- I to, dodam, jakże gruntowny.",
+      "pl": "- Raport po fakcie. Odnotowuje się brak jednej części.\n- I to porządnie odpadła.",
       "kr_sha256": "ab326f84aceef48d099a38f09dffaead8e06eceb602e85d87a653ce0987dd71d",
-      "en_sha256": "634931f731b460e0e460717f72bf8456f01c5f6ccae592086d7c6c19476fac52",
-      "origin": "ai"
+      "en_sha256": "634931f731b460e0e460717f72bf8456f01c5f6ccae592086d7c6c19476fac52"
     },
     "dataList[id=announcer_enemy_specialbuff_7_1].dlg": {
-      "pl": "„- Czekaj, coś im sił przybywa...\\n„- Wygląda, że coś podniosło ich morale. Trzeba rozpoznać ich zdolności, nim ruszycie do ataku.",
+      "pl": "- Nagle tamci nabrali sił…\n- Wygląda na to, że coś podniosło im morale. Najpierw rozpoznanie, potem atak, o tak.",
       "kr_sha256": "a5b3689da7b3a2de5d1a71e28265d15b398329e1e57e7c082ca6139210a5b9f1",
-      "en_sha256": "b8f2b18d783594a75b33e4b68d4c1948f45b303db7a91044d4513515670d7989",
-      "origin": "ai"
+      "en_sha256": "b8f2b18d783594a75b33e4b68d4c1948f45b303db7a91044d4513515670d7989"
     },
     "dataList[id=announcer_enemy_specialdebuff_7_1].dlg": {
-      "pl": "„- Coś im nie wyszło.\\n„- Wygląda, że nasz podstęp zadziałał. Teraz tylko rozdzielić i pokonać?",
+      "pl": "- Coś im nie wyszło.\n- Podstęp chyba zadziałał. Zostaje tylko rozbić ich po kolei, prawda?",
       "kr_sha256": "0e78d09450f769c5fe0977414ba5f8abf53d3e7ea8463542958cea38f87bb358",
-      "en_sha256": "c43ac49d7f1118ab6924acc8bde85510858f1c92dce2c9f18a553e6678955c1f",
-      "origin": "ai"
+      "en_sha256": "c43ac49d7f1118ab6924acc8bde85510858f1c92dce2c9f18a553e6678955c1f"
     },
     "dataList[id=announcer_enemy_specialgimmick_7_1].dlg": {
-      "pl": "„- Czekaj... Coś łapie się na radarze.\\n„- Tak, atmosfera osobliwa... Jednostki na miejscu, obserwujcie bacznie rozwój sytuacji.",
+      "pl": "- Co jest… Coś mamy na radarze?\n- Tak, atmosfera jest dziwna. Proszę uważnie obserwować sytuację na miejscu.",
       "kr_sha256": "18e9a1b3d0c8d24ed677c0810a28261e672ef58ccf059020fefe003ad690fa5f",
-      "en_sha256": "5353a2cb97fd8b9415179ebdefc4babea352c0bec648392ac8d7fb8d42c3d777",
-      "origin": "ai"
+      "en_sha256": "5353a2cb97fd8b9415179ebdefc4babea352c0bec648392ac8d7fb8d42c3d777"
     },
     "dataList[id=announcer_enemy_specialskill_7_1].dlg": {
-      "pl": "„- Zagrożenie w drodze! Powtarzam, zagrożenie w drodze!\\n„- Pamiętasz, Saude? To jak wtedy, gdy snajper miał celownik osadzony tuż na moim czole.",
+      "pl": "- Alarm, alarm! Zagrożenie!\n- Saude, pamiętasz? Dokładnie tak było, kiedy snajper brał mnie na muszkę.",
       "kr_sha256": "e6002cc0e33101d954fe7341d084f7cb4bce735b6511dc2b13ea92a635500e6d",
-      "en_sha256": "49c0678ef87fd12c116c0bc8608d393b3d0b73addba195e2de22d4031435ea31",
-      "origin": "ai"
+      "en_sha256": "49c0678ef87fd12c116c0bc8608d393b3d0b73addba195e2de22d4031435ea31"
     },
     "dataList[id=announcer_equip_7_1].dlg": {
-      "pl": "„- Przyjęte. Tu Saude.\\n„- I Effie.\\n„- To my poprowadzimy dowodzenie misji.",
+      "pl": "- Halo, halo~ tu Saude,\n- i Effie.\n- Meldunki z tej operacji przekazujemy my, o tak.",
       "kr_sha256": "b4206024f714c495173d9be08d130d7f68737f89678322aae4a09c76f135ddb3",
-      "en_sha256": "3bf8505374c9f0163621c0bd76cba3acf4b73815959c661fa69b1099e01c68ff",
-      "origin": "ai"
+      "en_sha256": "3bf8505374c9f0163621c0bd76cba3acf4b73815959c661fa69b1099e01c68ff"
     },
     "dataList[id=announcer_killenemy_7_1].dlg": {
-      "pl": "„- Cel unieszkodliwiony.\\n„- Zgłosimy ten występ do działu kadr.",
+      "pl": "- Cel zneutralizowany.\n- Zasługi zgłosimy do działu kadr.",
       "kr_sha256": "5948b834e14e5de522c49ddb8393181f8f7d1f3d49927847b24f82e7ab53ef98",
-      "en_sha256": "20e373bb662333a0549ef411d7e2a2ca1f6f2fa40221b5504a47a42097d1a879",
-      "origin": "ai"
+      "en_sha256": "20e373bb662333a0549ef411d7e2a2ca1f6f2fa40221b5504a47a42097d1a879"
     },
     "dataList[id=announcer_multikillenemy_7_1].dlg": {
-      "pl": "„- Potwierdzono liczne straty wroga.\\n„- To było totalne zmiażdżenie~",
+      "pl": "- Liczne straty wroga potwierdzone.\n- Jak dywanowy nalot~",
       "kr_sha256": "1dbbc6c9217a203c3cad98396d11721695cf3df818d5eb9788895aea4e30e98f",
-      "en_sha256": "2850c1c99cd4de3d71239715008bc9e3598c65803be6b58c07492b3d73521fd6",
-      "origin": "ai"
+      "en_sha256": "2850c1c99cd4de3d71239715008bc9e3598c65803be6b58c07492b3d73521fd6"
     },
     "dataList[id=announcer_round_givebigdmg_7_1].dlg": {
-      "pl": "„- Trafienie krytyczne!\\n„- Ta bitwa prawie nasza, co?\\n„- Tak, słychać ją było aż u nas.",
+      "pl": "- Zabójczy cios!\n- Wróg prawie stłumiony, prawda?\n- No, nawet tu było słychać!",
       "kr_sha256": "c51b4c9dbd9c2167faf8429c7675042a64c5f51043f6d4672adfb6007c06b590",
-      "en_sha256": "8fa3da4e643e7e52cf1aa4e74dac3ad01a1ccbfb4841d9e5fc6da59495745c50",
-      "origin": "ai"
+      "en_sha256": "8fa3da4e643e7e52cf1aa4e74dac3ad01a1ccbfb4841d9e5fc6da59495745c50"
     },
     "dataList[id=announcer_round_givebigdmg_7_2].dlg": {
-      "pl": "„- Uff~ Ziemia dygota nawet u mnie.\\n„- Tak, wdzarcie bez zarzutu.",
+      "pl": "- Uff~ Aż u mnie zatrzęsło!\n- Tak, idealne wejście.",
       "kr_sha256": "d13cb1a78639103f6d6673817c91dbc94939ba5070f812a1e145c9ad1fafc5e9",
-      "en_sha256": "e5b08c959d43d882bc4a5e4f3f7aee34aef3a85a1597b8e6ec2b456ca70944b6",
-      "origin": "ai"
+      "en_sha256": "e5b08c959d43d882bc4a5e4f3f7aee34aef3a85a1597b8e6ec2b456ca70944b6"
     },
     "dataList[id=announcer_round_takebigdmg_7_1].dlg": {
-      "pl": "„- Łe, ktoś bombardowanie urządził?\\n„- Nasze poniosły miażdżący cios! W ukrycie, natychmiast!",
+      "pl": "- Uu, był nalot czy co?\n- Straty na całej linii! Najpierw do ukrycia!",
       "kr_sha256": "592ec61bbf8e4775bb3b959ddf86cb48588b80c6e4611f625f155050a3fa9dad",
-      "en_sha256": "ae1946c503dba443885feff168e38fc9417bb4fb8fd6c2cb83b7b0afb562220a",
-      "origin": "ai"
+      "en_sha256": "ae1946c503dba443885feff168e38fc9417bb4fb8fd6c2cb83b7b0afb562220a"
     },
     "dataList[id=announcer_round_takebigdmg_7_2].dlg": {
-      "pl": "„- Tamten atak wyrządził u nas niemałe szkody...\\n„- Radziłbym się wycofać i na razie przegrupować.",
+      "pl": "- Ten atak narobił nam niemałych strat…\n- Lepiej przegrupować siły.",
       "kr_sha256": "857562e635d5b667a42843990d461e7ab41ec5b2663f9bba92ee441bee4e9e79",
-      "en_sha256": "d3e6c16d4bba0074de20c68d30d0e3c513d40da94716ff3cfa13991e19085c77",
-      "origin": "ai"
+      "en_sha256": "d3e6c16d4bba0074de20c68d30d0e3c513d40da94716ff3cfa13991e19085c77"
     },
     "dataList[id=announcer_specialcheer_7_1].dlg": {
-      "pl": "„- Wasze straty są zbyt wielkie. Powinniście rozważyć opatrzenie rannych.\\n„- Oni... nie walczą aż na śmierć, prawda?",
+      "pl": "- Straty są zbyt duże. Należałoby przynajmniej opatrzyć rannych.\n- Słuchajcie… chyba nie walczycie po to, żeby wszyscy zginęli?",
       "kr_sha256": "447dcf0d22098572b7a3c36b84e261f8eaed55b64114be0ec4a00c013c7a9bf1",
-      "en_sha256": "d351fa87852a01b7ac23bfecb12435c28c6f150913da6cacd989460149832df7",
-      "origin": "ai"
+      "en_sha256": "d351fa87852a01b7ac23bfecb12435c28c6f150913da6cacd989460149832df7"
     },
     "dataList[id=announcer_specialcheer_7_2].dlg": {
-      "pl": "„- Ah, proszę o potwierdzenie. Za dużo rannych w waszej drużynie...\\n„- Tak. W tym tempie nie utrzymają pełnej zdolności operacyjnej.",
+      "pl": "- Ej, słyszycie? Chyba macie za dużo rannych…\n- No właśnie. Wątpliwe, czy państwo utrzymają zdolność bojową.",
       "kr_sha256": "3b7f8fff53ed538cf8013703080b4d7560b3e5286728dc25fb6cd6462a1e267e",
-      "en_sha256": "422d91cf9083da7a9037ec86049fd8079e21d1d45c608fbaad961c57e66feaf0",
-      "origin": "ai"
+      "en_sha256": "422d91cf9083da7a9037ec86049fd8079e21d1d45c608fbaad961c57e66feaf0"
     }
   }
 }

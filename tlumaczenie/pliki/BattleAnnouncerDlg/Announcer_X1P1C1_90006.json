@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=announcer_x1p1c1_90006_1].dlg": {
-      "pl": "Wielki Tysz Dante... Radosne Kurczaczki tzeż się połaczą...!",
+      "pl": "Panie dylektorze Dante… Kurczaczki też się przyłączą… ploszę.",
       "kr_sha256": "16014653b7aa8cdccc3aba63c2db3d5e40dd4b0984b78bcc5021d768fbe9230a",
-      "en_sha256": "33b0909dc543c4d291ae9017c61a75aee0c5caae3bd2a686db54dc7ffd25bc40",
-      "origin": "ai"
+      "en_sha256": "33b0909dc543c4d291ae9017c61a75aee0c5caae3bd2a686db54dc7ffd25bc40"
     }
   }
 }

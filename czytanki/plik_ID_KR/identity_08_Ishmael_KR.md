@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -45,21 +45,19 @@
 
 ### 0 LCB 수감자 — 이스마엘
 
-> 이스마엘의 첫번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 0                                                      |
-| Sezon                     | 0                                                      |
-| HP                        | 78 (+2,69 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                     |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 0                                                |
+| Sezon                     | 0                                                |
+| HP                        | 78 (+2,69 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 강타
 
@@ -144,21 +142,19 @@ Moneta 1: [적중시] 진동 폭발. 타격 취약 1 부여
 
 ### 000 R사 제 4무리 순록팀 — 이스마엘
 
-> 이스마엘의 두번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 79 (+2,69 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 30%                                              |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | R_Corp                                                 |
-| Słowa kluczowe            | 충전, 침잠                                             |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 79 (+2,69 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | R사                                              |
+| Słowa kluczowe            | 충전, 침잠                                       |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 정신 가격
 
@@ -285,21 +281,19 @@ Moneta 4: [적중시] 피해량의 10%만큼 흐트러짐 손상을 입힘
 
 ### 00 남부 시 협회 5과 — 이스마엘
 
-> 이스마엘의 세번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                  |
-| Poziom obrony             | poziom +1                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 80% / 60%                                              |
-| Grzech wyróżniony         | 질투                                                   |
-| Przynależność             | Shi                                                    |
-| Słowa kluczowe            | 호흡                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
+| Poziom obrony             | poziom +1                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 80% / 60%                                        |
+| Grzech wyróżniony         | 질투                                             |
+| Przynależność             | 시 협회                                          |
+| Słowa kluczowe            | 호흡                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 비검
 
@@ -399,21 +393,19 @@ Moneta 1: [적중시] 호흡 횟수 1 증가
 
 ### 00 LCCB 대리 — 이스마엘
 
-> 이스마엘의 네번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 1                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55% / 20%                                              |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                     |
-| Słowa kluczowe            | 진동, 파열                                             |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 1                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 55% / 20%                                        |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | 림버스 컴퍼니, LCC                               |
+| Słowa kluczowe            | 진동, 파열                                       |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 밀쳐내기
 
@@ -513,21 +505,19 @@ Moneta 4: 탄환 1 소모. [적중시] 취약 5 부여.
 
 ### 00 로보토미 E.G.O:: 출렁임 — 이스마엘
 
-> 이스마엘의 다섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 2                                                      |
-| HP                        | 90 (+3,1 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                                  |
-| Poziom obrony             | poziom +5                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 50% / 20%                                              |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Atl                                                    |
-| Słowa kluczowe            | 진동, 파열                                             |
-| Data aktualizacji         | 20230615                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 2                                                |
+| HP                        | 90 (+3,1 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                            |
+| Poziom obrony             | poziom +5                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 50% / 20%                                        |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | 기술해방연합                                     |
+| Słowa kluczowe            | 진동, 파열                                       |
+| Data aktualizacji         | 20230615                                         |
 
 #### Umiejętność 1 (×3): 무거워...!
 
@@ -634,21 +624,19 @@ Moneta 1: [적중시] 진동 폭발
 
 ### 000 남부 리우 협회 4과 — 이스마엘
 
-> 이스마엘의 여섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 79 (+2,73 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Liu                                                    |
-| Słowa kluczowe            | 화상                                                   |
-| Data aktualizacji         | 20230706                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 79 (+2,73 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | 리우 협회                                        |
+| Słowa kluczowe            | 화상                                             |
+| Data aktualizacji         | 20230706                                         |
 
 #### Umiejętność 1 (×3): 단각
 
@@ -756,21 +744,19 @@ Moneta 1: [적중시] 화상 횟수 1 증가
 
 ### 000 어금니 보트 센터 해결사 — 이스마엘
 
-> 이스마엘의 일곱번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 2                                                      |
-| HP                        | 70 (+2,4 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Molar                                                  |
-| Słowa kluczowe            | 침잠, 진동                                             |
-| Data aktualizacji         | 20230727                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 2                                                |
+| HP                        | 70 (+2,4 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | 어금니 사무소                                    |
+| Słowa kluczowe            | 침잠, 진동                                       |
+| Data aktualizacji         | 20230727                                         |
 
 #### Umiejętność 1 (×3): 파쇄 준비
 
@@ -885,21 +871,19 @@ Moneta 3: [적중시] 자신의 진동 횟수 5를 소모하여 다음 턴에 �
 
 ### 000 피쿼드호 선장 — 이스마엘
 
-> 이스마엘의 여덟번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 3                                                      |
-| HP                        | 68 (+2,3 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom −3                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Pequod_Crew                                            |
-| Słowa kluczowe            | 출혈, 화상, 호흡                                       |
-| Data aktualizacji         | 20240208                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 3                                                |
+| HP                        | 68 (+2,3 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom −3                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | 피쿼드호                                         |
+| Słowa kluczowe            | 출혈, 화상, 호흡                                 |
+| Data aktualizacji         | 20240208                                         |
 
 #### Umiejętność 1 (×3): 내 주위에 서라!
 
@@ -1051,21 +1035,19 @@ Moneta 4: [적중시] 화상 횟수 1 증가
 
 ### 00 에드가 가문 버틀러 — 이스마엘
 
-> 이스마엘의 아홉번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 4                                                      |
-| HP                        | 73 (+2,51 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom −1                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Linton                                                 |
-| Słowa kluczowe            | 호흡, 침잠                                             |
-| Data aktualizacji         | 20240418                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 4                                                |
+| HP                        | 73 (+2,51 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom −1                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | 에드가 가문                                      |
+| Słowa kluczowe            | 호흡, 침잠                                       |
+| Data aktualizacji         | 20240418                                         |
 
 #### Umiejętność 1 (×3): 빗겨쳐내기
 
@@ -1190,21 +1172,19 @@ Moneta 3: [적중시] 다음 턴에 [참격 취약] 1 부여
 
 ### 000 서부 츠바이 협회 3과 — 이스마엘
 
-> 이스마엘의 열번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 93 (+3,21 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +5                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 55%                                                    |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Zwei                                                   |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20241003                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 93 (+3,21 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +5                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 55%                                              |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | 츠바이 협회                                      |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20241003                                         |
 
 #### Umiejętność 1 (×3): 츠바이 기사단 대검술
 
@@ -1367,21 +1347,19 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 흑운회 부조장 — 이스마엘
 
-> 이스마엘의 열한번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 5                                                      |
-| HP                        | 93 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 질투                                                   |
-| Przynależność             | Black_Cloud                                            |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20250206                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 5                                                |
+| HP                        | 93 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 질투                                             |
+| Przynależność             | 흑운회                                           |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20250206                                         |
 
 #### Umiejętność 1 (×3): 뒷처리
 
@@ -1542,21 +1520,19 @@ Moneta 3: [적중시] 대상의 [출혈] 3회 발동. 대상의 출혈 횟수 3 
 
 ### 000 가주 후보 — 이스마엘
 
-> 이스마엘의 열두번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 70 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 15%                                        |
-| Grzech wyróżniony         | 우울                                                   |
-| Przynależność             | Family_Ga, H_Corp                                      |
-| Słowa kluczowe            | 파열, 호흡                                             |
-| Data aktualizacji         | 20250605                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 70 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 70% / 40% / 15%                                  |
+| Grzech wyróżniony         | 우울                                             |
+| Przynależność             | 가씨 가문, H사                                   |
+| Słowa kluczowe            | 파열, 호흡                                       |
+| Data aktualizacji         | 20250605                                         |
 
 #### Umiejętność 1 (×3): 적격
 
@@ -1763,21 +1739,19 @@ Moneta 2: [적중시] [파열] 1 부여
 
 ### 000 정사무소 대표 — 이스마엘
 
-> 이스마엘의 열세번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9107                                        |
-| HP                        | 88 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | Jeong_Office, Oufi_Coop                                |
-| Słowa kluczowe            | 진동, 침잠                                             |
-| Data aktualizacji         | 20251106                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9107                                  |
+| HP                        | 88 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | 정사무소, 협력 사무소 - 외우피                   |
+| Słowa kluczowe            | 진동, 침잠                                       |
+| Data aktualizacji         | 20251106                                         |
 
 #### Umiejętność 1 (×3): 츠루기리[鶴斬り]
 
@@ -1998,21 +1972,19 @@ Moneta 2: [적중시] [진동] 2 부여
 
 ### 000 거미집 중지 제자 — 이스마엘
 
-> 이스마엘의 열네번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 92 (+3,05 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +4                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 30%                                              |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Middle_Finger, Spider_House                            |
-| Słowa kluczowe            | 출혈, 화상                                             |
-| Data aktualizacji         | 20260122                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 92 (+3,05 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +4                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 50% / 30%                                        |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | 중지, 거미집                                     |
+| Słowa kluczowe            | 출혈, 화상                                       |
+| Data aktualizacji         | 20260122                                         |
 
 #### Umiejętność 1 (×3): 욜라 패기
 
@@ -2195,21 +2167,19 @@ Moneta 2: [적중시] [출혈] 1 부여
 
 ### 000 LCD 현장추리팀 — 이스마엘
 
-> 이스마엘의 열다섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 85 (+2,96 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 40%                                                    |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcd, Blade_Lineage      |
-| Słowa kluczowe            | 출혈, 호흡                                             |
-| Data aktualizacji         | 20260611                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 85 (+2,96 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 40%                                              |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | 림버스 컴퍼니, LCD, 검계                         |
+| Słowa kluczowe            | 출혈, 호흡                                       |
+| Data aktualizacji         | 20260611                                         |
 
 #### Umiejętność 1 (×3): 세법
 
@@ -2533,21 +2503,19 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 오트쿠튀르:: 르루주 부티크 — 이스마엘
 
-> 이스마엘의 열여섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 8                                                      |
-| HP                        | 85 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                    |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | Le_Rouge, Sisyphe                                      |
-| Słowa kluczowe            | 출혈, 충전                                             |
-| Data aktualizacji         | 20260917                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 8                                                |
+| HP                        | 85 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 50%                                              |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | 르루주, 시지프                                   |
+| Słowa kluczowe            | 출혈, 충전                                       |
+| Data aktualizacji         | 20260917                                         |
 
 #### Umiejętność 1 (×3): 아아 당신한테는 들리지 않나보죠?
 

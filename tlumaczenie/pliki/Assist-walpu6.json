@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=400003].name": {
-      "pl": "Czarodziejka",
+      "pl": "Magiczna Dziewczyna",
       "kr_sha256": "a33855e39ac0ab5e77fbcab0afcf5047562a924c8b1d66d131f2c1e8924ab464",
-      "en_sha256": "7a637b1aff315a0c274f1b7e7efd27455285b7083eb134acf7195d1aac8a77a6",
-      "origin": "ai"
+      "en_sha256": "7a637b1aff315a0c274f1b7e7efd27455285b7083eb134acf7195d1aac8a77a6"
     }
   }
 }

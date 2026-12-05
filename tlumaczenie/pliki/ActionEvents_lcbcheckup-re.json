@@ -1,388 +1,324 @@
 {
   "entries": {
     "dataList[id=10711].desc": {
-      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\\nArdor Blossom Moth dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\\n\\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\\n\\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
+      "pl": "Czyżby nadzór nad izolatkami się rozluźnił?\nĆma Szkarłatnego Płomienia powoli dryfuje nad korytarzem w roju rozkwitłych na czerwono płomieni.\n\nWkrótce z głośników na korytarzu rozległ się komunikat o ucieczce i w pośpiechu nadbiegli badacze.\n\nPomóc im w tłumieniu? Czy zostawić to im i ruszyć dalej?",
       "kr_sha256": "15299f629356a18af1ad83683e8ca8c5d7b15ce3c75efa44eb2ab4461467c9e9",
-      "en_sha256": "41758babefcdb4fd1025e3e6176c79d9e66b33ea6bac5b4fcc15e88a9a284a83",
-      "origin": "ai"
+      "en_sha256": "41758babefcdb4fd1025e3e6176c79d9e66b33ea6bac5b4fcc15e88a9a284a83"
     },
     "dataList[id=10711].name": {
-      "pl": "Ardor Blossom Moth — Naruszenie Izolacji",
+      "pl": "Ucieczka Ćmy Szkarłatnego Płomienia",
       "kr_sha256": "7524652750a21964d924088351dcc644cec05c19ebcd8efca71d4821171548cb",
-      "en_sha256": "b6f1cd23b1995bc410d3ce470eac22d2f2dfa32511a51f041317cd1582a89027",
-      "origin": "ai"
+      "en_sha256": "b6f1cd23b1995bc410d3ce470eac22d2f2dfa32511a51f041317cd1582a89027"
     },
     "dataList[id=10711].options[#0].message": {
-      "pl": "Przyłączamy się do tłumienia.",
+      "pl": "Pomóc w tłumieniu.",
       "kr_sha256": "e412faa6298638437f6b12a2513439660c8e26eaaf3a447e3283703b5c25fb90",
-      "en_sha256": "e932750fdd59516d83dbe60c52ab10a9367edb4976526452ad5704c9f07f78c0",
-      "origin": "ai"
+      "en_sha256": "e932750fdd59516d83dbe60c52ab10a9367edb4976526452ad5704c9f07f78c0"
     },
     "dataList[id=10711].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu. Sukces daje podarunek E.G.O Poparzenia.",
+      "pl": "Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "b962010cfa28ccdde6142fb4707971ab64d3b6cb9f8982cfe48fec546fd685c8",
-      "en_sha256": "04c9bc59c646e7e8acbf06a18809b331507f9ad209253dc089b020bd78ba5765",
-      "origin": "ai"
+      "en_sha256": "04c9bc59c646e7e8acbf06a18809b331507f9ad209253dc089b020bd78ba5765"
     },
     "dataList[id=10711].options[#1].message": {
-      "pl": "Zostawiamy tłumienie badaczom.",
+      "pl": "Zostawić to im.",
       "kr_sha256": "c2a422a22df5af81ab33f37dab4b950bfff836761d9239b17454e7be1e21af38",
-      "en_sha256": "793996f055841a75b57e47499399e50c5eae8ac80f973959246bb1e0f8b210dd",
-      "origin": "ai"
+      "en_sha256": "793996f055841a75b57e47499399e50c5eae8ac80f973959246bb1e0f8b210dd"
     },
     "dataList[id=10711].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=10711].options[#1].result[#0]": {
-      "pl": "Uzbrojeni są po zęby w sprzęty E.G.O. Stłumienie Anomalii nie powinno stanowić dla nich większego zagrożenia.\\n\\nNaglimy kroku i ruszajmy w dalszą drogę.",
+      "pl": "Przyszli w porządnie założonym sprzęcie E.G.O, więc pewnie sami dadzą radę ją stłumić.\n\nNa razie pospieszmy się w swoją drogę.",
       "kr_sha256": "fe85009c54139346bb43eb41e6a7cb199fe352d616cfdb7799a96822feb844fa",
-      "en_sha256": "5f2324a538bce4e47972af8ef1345735a04edfe3731b4e72fd622750d6e959fd",
-      "origin": "ai"
+      "en_sha256": "5f2324a538bce4e47972af8ef1345735a04edfe3731b4e72fd622750d6e959fd"
     },
     "dataList[id=10712].desc": {
-      "pl": "Fluorescencyjny, bijący odcień turkusowej barwy tańczy i faluje gdzieś w dół korytarza.\\n\\nNiewytłumaczalny impuls, by iść ku światłu, pogrąża nas.\\n\\nLecz patrząc na badaczy rwących się ku niemu, jakby pociągnęła ich nieodparta przynęta, staje się jasne, że to dzieło Anomalii.\\n\\nCzy powstrzymamy badaczy i pomożemy stłumić Anomalię, czy ominiemy, co może być pułapką przed nami, i ruszymy dalej?",
+      "pl": "Gdzieś migocze falujący, fluorescencyjny blask.\n\nNagle czuję, że coś mnie przyciąga, jakbym koniecznie musiał iść w stronę tego światła.\n\nDopiero gdy zobaczyłem badaczy, którzy biegli tam jak zahipnotyzowani, z trudem zrozumiałem, że to przynęta Anomalii.\n\nZatrzymać ich i pomóc w tłumieniu? Czy obejść pułapkę, która może czaić się nie wiadomo gdzie?",
       "kr_sha256": "81704f88241e3a79464cfabe0e7cf301cbe39850f8fa00ef120a92a5272fe882",
-      "en_sha256": "fffefe629d81887f23d36af08128908e89ecc9ca331c6570658a068bf9ad9fa9",
-      "origin": "ai"
+      "en_sha256": "fffefe629d81887f23d36af08128908e89ecc9ca331c6570658a068bf9ad9fa9"
     },
     "dataList[id=10712].name": {
-      "pl": "Faelantern — Naruszenie Izolacji",
+      "pl": "Ucieczka Wróżkowej Latarni",
       "kr_sha256": "a151899c803b45447750770996a2e7357558c52ca80b1285f744e691449b4c22",
-      "en_sha256": "90d462fca30a45bdc005ea7a6eebc6e70bb1639de4287ba10ff1ab288cf54c22",
-      "origin": "ai"
+      "en_sha256": "90d462fca30a45bdc005ea7a6eebc6e70bb1639de4287ba10ff1ab288cf54c22"
     },
     "dataList[id=10712].options[#0].message": {
-      "pl": "Przyłączamy się do tłumienia.",
+      "pl": "Pomóc w tłumieniu.",
       "kr_sha256": "e412faa6298638437f6b12a2513439660c8e26eaaf3a447e3283703b5c25fb90",
-      "en_sha256": "e932750fdd59516d83dbe60c52ab10a9367edb4976526452ad5704c9f07f78c0",
-      "origin": "ai"
+      "en_sha256": "e932750fdd59516d83dbe60c52ab10a9367edb4976526452ad5704c9f07f78c0"
     },
     "dataList[id=10712].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty. Sukces daje podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "8bde5d828ff57c3583f03a5b1aff7422a69cca9b30fee96d9c27efa0fda3a596",
-      "en_sha256": "da7922d9eaa06f93f3fa1dc07515320a0a5f9a1c19464053a38016914dbb740a",
-      "origin": "ai"
+      "en_sha256": "da7922d9eaa06f93f3fa1dc07515320a0a5f9a1c19464053a38016914dbb740a"
     },
     "dataList[id=10712].options[#1].message": {
-      "pl": "Unikamy pułapki.",
+      "pl": "Ominąć.",
       "kr_sha256": "aea781fdd1e4d5bcb916a087672261e2bce06f110f258f2c8b0250e0d62f07e3",
-      "en_sha256": "5009f514d41b515ab74ccaba9849debee095ddd0101b1cf75c0f89e0c89f4092",
-      "origin": "ai"
+      "en_sha256": "5009f514d41b515ab74ccaba9849debee095ddd0101b1cf75c0f89e0c89f4092"
     },
     "dataList[id=10712].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=10712].options[#1].result[#0]": {
-      "pl": "Anomalia, która wabi swą ofiarę światłem... może to oznaczać tylko Faelantern.\\n\\nPróbowanie skonfrontowania z nią bez jasnego poczucia, gdzie się czai, byłoby niebezpiecznym zakładem.\\n\\nLepiej ominąć to miejsce i zachować naszą siłę bojową nienaruszoną.\\n\\n... Naglimy kroku i ruszajmy dalej.",
+      "pl": "Skoro wabi światłem, to musi być Anomalia zwana Wróżkową Latarnią.\n\nJeśli nie ustalimy, gdzie dokładnie jest, będzie groźna także dla nas.\n\nMoże lepiej omijać to miejsce i oszczędzić siły.\n\n…Pospieszmy się w swoją drogę.",
       "kr_sha256": "3cdc0da273910a3f92bd138d8ba2436a79e84c23972c33b67bef0c87b70fd22e",
-      "en_sha256": "5a52a190800471b0a860b340e11f0181adfa9314971812e772060b6306df8b9d",
-      "origin": "ai"
+      "en_sha256": "5a52a190800471b0a860b340e11f0181adfa9314971812e772060b6306df8b9d"
     },
     "dataList[id=10713].desc": {
-      "pl": "Po szkle jednostki izolacyjnej widzimy Shock Centipede.\\n\\n„Ah, pośrodku badania jest, jak Shock Centipede staje się efektywnie „nieśmiertelny” na krótką chwilę tuż przed stłumieniem.”\\n\\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\\n\\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\\n\\n... Co to było znowu?",
+      "pl": "Za szybą izolatki widać Skolopendrę Porażającą.\n“Ach, akurat trwa eksperyment dotyczący zjawiska nieśmiertelności, które pojawia się u Skolopendry Porażającej tuż przed stłumieniem.”\n\n“Tematem artykułu naszego zespołu jest poszukiwanie źródła, z którego da się pozyskać wydajny sprzęt do ładowania.”\n\n“Na pewno ją znacie, prawda? Nazwę E.G.O Gift pozyskiwanego z tej Anomalii.”\n\n…Jak to było?",
       "kr_sha256": "db909c04a44cdfed059fc2312302bb2452a0c767f7b204002ffb26c0a9f1114a",
-      "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111",
-      "origin": "ai"
+      "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111"
     },
     "dataList[id=10713].name": {
-      "pl": "Shock Centipede",
+      "pl": "Skolopendra Porażająca",
       "kr_sha256": "7da0f622536e8ea677e7fb98547199ad0aaf1d7d5133b8c63203de47569a6d90",
-      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13",
-      "origin": "ai"
+      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13"
     },
     "dataList[id=10713].options[#0].message": {
-      "pl": "— nazwa] Bezlimitowy Defibrylator",
+      "pl": "Defibrylator bez Ograniczników",
       "kr_sha256": "cf35d238a884296038d37cf03e53439648951cafa5f70dfbd1c7c118284da751",
-      "en_sha256": "cab5f4468aafc268a095115a1a8747c665ddb9558c70a27e6637a8bc52642e21",
-      "origin": "ai"
+      "en_sha256": "cab5f4468aafc268a095115a1a8747c665ddb9558c70a27e6637a8bc52642e21"
     },
     "dataList[id=10713].options[#0].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Charge",
+      "pl": "Za poprawną odpowiedź otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "a350517593836570401898189f662a5fc92231a3bae7d028efda4a645376d7f3",
-      "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c",
-      "origin": "ai"
+      "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c"
     },
     "dataList[id=10713].options[#0].result[#0]": {
-      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\\n\\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\\n\\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę podarunku E.G.O.”\\n\\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
+      "pl": "“Zgadza się! Nawet chwilowe przeładowanie zostaje bezpiecznie zachowane, a moc prawie nic nie traci! Prawda, że niezwykłe…”\n\nBadacz, trajkocząc z wyraźną radością, wyjął coś z szafki za plecami.\n\n“Akurat ostatnio zmieniliśmy parametry ekstrakcji w nowy sposób. Wyszedł E.G.O Gift o nietypowej formie.”\n\n“Może wypróbujecie? Jeśli to nie kłopot, chętnie posłuchamy też, jak się go używa…”",
       "kr_sha256": "f075d07f9b5436e80dba5b55be22505b111883fb974315994aeb863f6b4f4f3f",
-      "en_sha256": "1c1357922b92539613c1f120c510d56a89bd6fe8f38bf1c45cfb3eca13c63a9e",
-      "origin": "ai"
+      "en_sha256": "1c1357922b92539613c1f120c510d56a89bd6fe8f38bf1c45cfb3eca13c63a9e"
     },
     "dataList[id=10713].options[#1].message": {
-      "pl": "Bateria Niestandardowego Użytku",
+      "pl": "Służbowa Bateria Awaryjna",
       "kr_sha256": "066c81cbeeff96eaf62ae5de74ca73c7c804afc4b074e3dc8d132a4ee696833c",
-      "en_sha256": "4683abf115de5c715e01718ccf5bd2079735f43a5b25ee7597efd5ad8c20d89b",
-      "origin": "ai"
+      "en_sha256": "4683abf115de5c715e01718ccf5bd2079735f43a5b25ee7597efd5ad8c20d89b"
     },
     "dataList[id=10713].options[#1].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Charge",
+      "pl": "Za poprawną odpowiedź otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "a350517593836570401898189f662a5fc92231a3bae7d028efda4a645376d7f3",
-      "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c",
-      "origin": "ai"
+      "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c"
     },
     "dataList[id=10713].options[#1].result[#0]": {
-      "pl": "„.......”\\n\\n„Sądziłem, że będziecie je pamiętać. Znaczy, korzystaliście z niego całkiem często...”\\n\\n„Chyba potrzebujecie więcej sesji obserwacyjnych.”\\n\\nZ długim, rozczarowanym westchnieniem badacz oddalił się od nas.",
+      "pl": "“…”\n\n“Myślałem, że korzystacie z niej tak często, że będziecie pamiętać.”\n\n“Chyba przydałoby się wam trochę więcej obserwacji.”\n\nBadacz westchnął ciężko, jakby się rozczarował, i odszedł.",
       "kr_sha256": "f954cadae9f5080b3774152c8d1886e94a8bd8b60c684c924b416378c9b5092d",
-      "en_sha256": "09d6cf7ee46734b96fffc4d9a3456d099c6f7989896a1396ca9e1b04cecb4a81",
-      "origin": "ai"
+      "en_sha256": "09d6cf7ee46734b96fffc4d9a3456d099c6f7989896a1396ca9e1b04cecb4a81"
     },
     "dataList[id=10714].desc": {
-      "pl": "„Zobaczmy, co to powiada... „Wstęp Zabroniony”...?”\\n\\nWłaśnie minęliśmy ścianę wykrojoną nieuporządkowanymi, rozpaczliwymi literami, gdy kolejne drzwi ukazały się nam.\\n\\nDrzwi były pokryte wgnieceniami, jakby coś masywnego wielokrotnie taranowało je brutalną siłą.\\n\\n„Nadal... sądzicie, że moglibyśmy po prostu sforsować je siłą?”\\n\\n„Nie, prąd wciąż płynie przez nie. Byłoby roztropniej otworzyć je właściwym środkiem i ustrzec się konsekwencji nieczułego obchodzenia.”\\n\\nPanel czytnika kart przylega obok zdewastowanych drzwi.\\n\\nCo robimy?",
+      "pl": "“Tu jest… napisane ‘Wstęp wzbroniony’?”\n\nMinęliśmy ścianę z chaotycznie wyrytymi napisami, a teraz trafiliśmy na kolejne drzwi.\n\nByły powyginane na wszystkie strony, jakby coś ciężkiego z impetem w nie uderzyło.\n\n“W takim stanie… chyba damy radę siłą?”\n\n“Nie, wciąż płynie przez nie prąd. Jeśli się da, lepiej otworzyć je jak należy, by nie ściągnąć na siebie przykrych następstw.”\n\nObok powyginanych drzwi chyba wisi czytnik kart.\n\nCo robimy?",
       "kr_sha256": "50077568eaa95ad33f983ed1677f41b2b988bea1fbc35a908f1803a43c60f6c0",
-      "en_sha256": "4ea57d7dbff74e137e99df82b49fd679a4ab81dd34f094a6353734770cc78bc0",
-      "origin": "ai"
+      "en_sha256": "4ea57d7dbff74e137e99df82b49fd679a4ab81dd34f094a6353734770cc78bc0"
     },
     "dataList[id=10714].name": {
-      "pl": "Rozwinięcie po wyborze",
+      "pl": "Po wyborze przy napisach",
       "kr_sha256": "fd9e3939a0a6f5ce28d5b83c54597437b41a2a8b41b1f071b9ce1124c47a89be",
-      "en_sha256": "f0b23937805c49ed56a89d9aa3cadae454859c895180274b37e273f10277a949",
-      "origin": "ai"
+      "en_sha256": "f0b23937805c49ed56a89d9aa3cadae454859c895180274b37e273f10277a949"
     },
     "dataList[id=10714].options[#0].message": {
-      "pl": "Otwieramy drzwi Kartą Autoryzacji Operacji.\\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Kartą Autoryzacji Operacji'</color></size>",
+      "pl": "Otworzyć drzwi Kartą Zatwierdzenia Operacji.\n<size=75%><color=#a16a3b>Dostępne, gdy masz E.G.O Gift “Karta Zatwierdzenia Operacji”</color></size>",
       "kr_sha256": "8984c37bf78b29581be5920e115456a813b76b9209803f830221ee52832b1972",
-      "en_sha256": "40d92c4d49f8cf83773f9a8d1f054273be13eba689eb48815ec7d0ed6ce508fe",
-      "origin": "ai"
+      "en_sha256": "40d92c4d49f8cf83773f9a8d1f054273be13eba689eb48815ec7d0ed6ce508fe"
     },
     "dataList[id=10714].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
-      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
-      "origin": "ai"
+      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802"
     },
     "dataList[id=10714].options[#0].result[#0]": {
-      "pl": "Metaliczny zgrzyt forsowania pokruszonych drzwi drapał nasze uszy, lecz ostatecznie wysiłek się opłacił.\\n\\nCo nas przywitało, to widok pokoju pokrytego warstwami krwi, obsypanego kawałkami i śladami rozpaczliwej walki.\\n\\n„... To zdaje się być karta pracownika.”\\n\\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\\n\\nKrew obeschła na karcie w takich grubych warstwach, że nie mogłem odczytać ani twarzy, ani imienia na niej wyrysowanego.\\n\\n... Może najlepiej będzie przytrzymać ją sobie na razie.",
+      "pl": "Drzwi były powyginane, więc otwierały się z dość głośnym zgrzytem, ale w końcu ustąpiły.\nW środku wszędzie widniały zaschnięte plamy krwi i ślady rozpaczliwej walki.\n\n“…Zda się, że to identyfikator pracowniczy.”\n\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł mi Grzesznik.\n\nKrew zaschła na niej tak grubą warstwą, że nie dało się jej zetrzeć; nie sposób było rozpoznać ani twarzy, ani nazwiska.\n\n…Na razie lepiej ją zatrzymać.",
       "kr_sha256": "07d7f323df68e06b03f029d9702945dfbf8a51c63e5102d80c81c158f47035df",
-      "en_sha256": "45d3add448bccfa604d4c88ee0a8b21452289b833be1e6f4d4a05c34ba119105",
-      "origin": "ai"
+      "en_sha256": "45d3add448bccfa604d4c88ee0a8b21452289b833be1e6f4d4a05c34ba119105"
     },
     "dataList[id=10714].options[#1].message": {
-      "pl": "Forsujemy drzwi siłą.",
+      "pl": "Wyważyć drzwi.",
       "kr_sha256": "86e46b26db05a68d8ff3361275c7267edc64e6fcb5f254bd151336ff26183fa0",
-      "en_sha256": "2d3f8a8443570cb80e816a6756bb03bff4bd0608aeb01e38ee4ceba26e40e5d6",
-      "origin": "ai"
+      "en_sha256": "2d3f8a8443570cb80e816a6756bb03bff4bd0608aeb01e38ee4ceba26e40e5d6"
     },
     "dataList[id=10714].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Gniew · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "36c0b20e4745fa421b3f6ed895f1fafe6e5254e2d9387814bc3d3b60e1bb0169",
-      "en_sha256": "9412d6dc861082fdae0416152c2cfaa05452ce8aeaac64a05ad915c150657509",
-      "origin": "ai"
+      "en_sha256": "9412d6dc861082fdae0416152c2cfaa05452ce8aeaac64a05ad915c150657509"
     },
     "dataList[id=10714].options[#2].message": {
-      "pl": "Omijamy.",
+      "pl": "Przejść obok.",
       "kr_sha256": "2a37ff8b65f5006b1deb3be506677177a1c113fc68ae975065061af7539aaed7",
-      "en_sha256": "5bd87b0e14d9eebf01f6882ec3cfab0cc1aa6704944aee691abfda059fe97526",
-      "origin": "ai"
+      "en_sha256": "5bd87b0e14d9eebf01f6882ec3cfab0cc1aa6704944aee691abfda059fe97526"
     },
     "dataList[id=10714].options[#2].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=10714].options[#2].result[#0]": {
-      "pl": "Są ślady kogoś—lub <i>czegoś</i>—forsującego wejście do miejsca, które wyraźnie ostrzegało „Wstęp Zabroniony”.\\n\\nSzczelina jest dalece za mała dla człowieka, by mógł się przez nią przeczołgać, lecz mały pies czy ptak zdołałby wślizgnąć się w nią z łatwością.\\n\\nA jeśli to, co weszło przez tę szczelinę, jest Anomalią...\\n\\nWtedy to, co czeka w środku, jest prawdopodobnie widokiem, którego nie życzylibyśmy sobie zobaczyć ani choć wyobrazić w głowie.\\n\\nIdąc dalej jest teraz najbezpieczniejszym wyborem.",
+      "pl": "Ślady czyjejś próby wdarcia się siłą tam, gdzie napisano, żeby nie wchodzić.\n\nSzczelina jest za mała, by przecisnął się przez nią człowiek, ale zwierzę wielkości małego psa czy ptaka spokojnie by się zmieściło.\n\nA jeśli to była Anomalia…\n\nW środku najpewniej jest coś, czego wolę sobie nie wyobrażać.\n\nNajlepszym sposobem, by ograniczyć straty, będzie teraz przejść obok.",
       "kr_sha256": "ffc2164c2e10dfd18dcb56d2d0e0679e7a22904b8bdfc18235b4aa2920e9508b",
-      "en_sha256": "bc682fb3576f1d9efb3d6f1c61dfd078bbab40a5cb4bb93461b125a2db0d4399",
-      "origin": "ai"
+      "en_sha256": "bc682fb3576f1d9efb3d6f1c61dfd078bbab40a5cb4bb93461b125a2db0d4399"
     },
     "dataList[id=971100].desc": {
-      "pl": "Chyba zarządzanie bezpieczeństwem jednostki izolacyjnej rozluźniało się.\\nArdor Blossom Moth dryfuje leniwie wzdłuż korytarza, ciągnąc za sobą klaster jaskrawoczerwonych żarów i płomieni.\\n\\nWkrótce system ogłoszeń obiektu wybucha ostrzeżeniami o naruszeniu izolacji. Badacze wbiegają korytarzem, rwąc się, by zareagować.\\n\\nCzy przyłaczymy się do tłumienia i pomożemy badaczom stłumić Anomalię, czy zostawimy im to i ruszymy w drogę?",
+      "pl": "Czyżby nadzór nad izolatkami się rozluźnił?\nĆma Szkarłatnego Płomienia powoli dryfuje nad korytarzem w roju rozkwitłych na czerwono płomieni.\n\nWkrótce z głośników na korytarzu rozległ się komunikat o ucieczce i w pośpiechu nadbiegli badacze.\n\nPomóc im w tłumieniu? Czy zostawić to im i ruszyć dalej?",
       "kr_sha256": "15299f629356a18af1ad83683e8ca8c5d7b15ce3c75efa44eb2ab4461467c9e9",
-      "en_sha256": "41758babefcdb4fd1025e3e6176c79d9e66b33ea6bac5b4fcc15e88a9a284a83",
-      "origin": "ai"
+      "en_sha256": "41758babefcdb4fd1025e3e6176c79d9e66b33ea6bac5b4fcc15e88a9a284a83"
     },
     "dataList[id=971100].name": {
-      "pl": "Ardor Blossom Moth — Naruszenie Izolacji",
+      "pl": "Ucieczka Ćmy Szkarłatnego Płomienia",
       "kr_sha256": "7524652750a21964d924088351dcc644cec05c19ebcd8efca71d4821171548cb",
-      "en_sha256": "b6f1cd23b1995bc410d3ce470eac22d2f2dfa32511a51f041317cd1582a89027",
-      "origin": "ai"
+      "en_sha256": "b6f1cd23b1995bc410d3ce470eac22d2f2dfa32511a51f041317cd1582a89027"
     },
     "dataList[id=971100].options[#0].message": {
-      "pl": "Przyłączamy się do tłumienia.",
+      "pl": "Pomóc w tłumieniu.",
       "kr_sha256": "e412faa6298638437f6b12a2513439660c8e26eaaf3a447e3283703b5c25fb90",
-      "en_sha256": "e932750fdd59516d83dbe60c52ab10a9367edb4976526452ad5704c9f07f78c0",
-      "origin": "ai"
+      "en_sha256": "e932750fdd59516d83dbe60c52ab10a9367edb4976526452ad5704c9f07f78c0"
     },
     "dataList[id=971100].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu. Sukces daje podarunek E.G.O Poparzenia.",
+      "pl": "Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Oparzenie)",
       "kr_sha256": "b962010cfa28ccdde6142fb4707971ab64d3b6cb9f8982cfe48fec546fd685c8",
-      "en_sha256": "04c9bc59c646e7e8acbf06a18809b331507f9ad209253dc089b020bd78ba5765",
-      "origin": "ai"
+      "en_sha256": "04c9bc59c646e7e8acbf06a18809b331507f9ad209253dc089b020bd78ba5765"
     },
     "dataList[id=971100].options[#1].message": {
-      "pl": "Zostawiamy tłumienie badaczom.",
+      "pl": "Zostawić to im.",
       "kr_sha256": "c2a422a22df5af81ab33f37dab4b950bfff836761d9239b17454e7be1e21af38",
-      "en_sha256": "793996f055841a75b57e47499399e50c5eae8ac80f973959246bb1e0f8b210dd",
-      "origin": "ai"
+      "en_sha256": "793996f055841a75b57e47499399e50c5eae8ac80f973959246bb1e0f8b210dd"
     },
     "dataList[id=971100].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971100].options[#1].result[#0]": {
-      "pl": "Uzbrojeni są po zęby w sprzęty E.G.O. Stłumienie Anomalii nie powinno stanowić dla nich większego zagrożenia.\\n\\nNaglimy kroku i ruszajmy w dalszą drogę.",
+      "pl": "Przyszli w porządnie założonym sprzęcie E.G.O, więc pewnie sami dadzą radę ją stłumić.\n\nNa razie pospieszmy się w swoją drogę.",
       "kr_sha256": "fe85009c54139346bb43eb41e6a7cb199fe352d616cfdb7799a96822feb844fa",
-      "en_sha256": "5f2324a538bce4e47972af8ef1345735a04edfe3731b4e72fd622750d6e959fd",
-      "origin": "ai"
+      "en_sha256": "5f2324a538bce4e47972af8ef1345735a04edfe3731b4e72fd622750d6e959fd"
     },
     "dataList[id=971101].desc": {
-      "pl": "Fluorescencyjny, bijący odcień turkusowej barwy tańczy i faluje gdzieś w dół korytarza.\\n\\nNiewytłumaczalny impuls, by iść ku światłu, pogrąża nas.\\n\\nLecz patrząc na badaczy rwących się ku niemu, jakby pociągnęła ich nieodparta przynęta, staje się jasne, że to dzieło Anomalii.\\n\\nCzy powstrzymamy badaczy i pomożemy stłumić Anomalię, czy ominiemy, co może być pułapką przed nami, i ruszymy dalej?",
+      "pl": "Gdzieś migocze falujący, fluorescencyjny blask.\n\nNagle czuję, że coś mnie przyciąga, jakbym koniecznie musiał iść w stronę tego światła.\n\nDopiero gdy zobaczyłem badaczy, którzy biegli tam jak zahipnotyzowani, z trudem zrozumiałem, że to przynęta Anomalii.\n\nZatrzymać ich i pomóc w tłumieniu? Czy obejść pułapkę, która może czaić się nie wiadomo gdzie?",
       "kr_sha256": "81704f88241e3a79464cfabe0e7cf301cbe39850f8fa00ef120a92a5272fe882",
-      "en_sha256": "fffefe629d81887f23d36af08128908e89ecc9ca331c6570658a068bf9ad9fa9",
-      "origin": "ai"
+      "en_sha256": "fffefe629d81887f23d36af08128908e89ecc9ca331c6570658a068bf9ad9fa9"
     },
     "dataList[id=971101].name": {
-      "pl": "Faelantern — Naruszenie Izolacji",
+      "pl": "Ucieczka Wróżkowej Latarni",
       "kr_sha256": "a151899c803b45447750770996a2e7357558c52ca80b1285f744e691449b4c22",
-      "en_sha256": "90d462fca30a45bdc005ea7a6eebc6e70bb1639de4287ba10ff1ab288cf54c22",
-      "origin": "ai"
+      "en_sha256": "90d462fca30a45bdc005ea7a6eebc6e70bb1639de4287ba10ff1ab288cf54c22"
     },
     "dataList[id=971101].options[#0].message": {
-      "pl": "Przyłączamy się do tłumienia.",
+      "pl": "Pomóc w tłumieniu.",
       "kr_sha256": "e412faa6298638437f6b12a2513439660c8e26eaaf3a447e3283703b5c25fb90",
-      "en_sha256": "e932750fdd59516d83dbe60c52ab10a9367edb4976526452ad5704c9f07f78c0",
-      "origin": "ai"
+      "en_sha256": "e932750fdd59516d83dbe60c52ab10a9367edb4976526452ad5704c9f07f78c0"
     },
     "dataList[id=971101].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty. Sukces daje podarunek E.G.O Rupture.",
+      "pl": "Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)",
       "kr_sha256": "8bde5d828ff57c3583f03a5b1aff7422a69cca9b30fee96d9c27efa0fda3a596",
-      "en_sha256": "da7922d9eaa06f93f3fa1dc07515320a0a5f9a1c19464053a38016914dbb740a",
-      "origin": "ai"
+      "en_sha256": "da7922d9eaa06f93f3fa1dc07515320a0a5f9a1c19464053a38016914dbb740a"
     },
     "dataList[id=971101].options[#1].message": {
-      "pl": "Unikamy pułapki.",
+      "pl": "Ominąć.",
       "kr_sha256": "aea781fdd1e4d5bcb916a087672261e2bce06f110f258f2c8b0250e0d62f07e3",
-      "en_sha256": "5009f514d41b515ab74ccaba9849debee095ddd0101b1cf75c0f89e0c89f4092",
-      "origin": "ai"
+      "en_sha256": "5009f514d41b515ab74ccaba9849debee095ddd0101b1cf75c0f89e0c89f4092"
     },
     "dataList[id=971101].options[#1].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971101].options[#1].result[#0]": {
-      "pl": "Anomalia, która wabi swą ofiarę światłem... może to oznaczać tylko Faelantern.\\n\\nPróbowanie skonfrontowania z nią bez jasnego poczucia, gdzie się czai, byłoby niebezpiecznym zakładem.\\n\\nLepiej ominąć to miejsce i zachować naszą siłę bojową nienaruszoną.\\n\\n... Naglimy kroku i ruszajmy dalej.",
+      "pl": "Skoro wabi światłem, to musi być Anomalia zwana Wróżkową Latarnią.\n\nJeśli nie ustalimy, gdzie dokładnie jest, będzie groźna także dla nas.\n\nMoże lepiej omijać to miejsce i oszczędzić siły.\n\n…Pospieszmy się w swoją drogę.",
       "kr_sha256": "3cdc0da273910a3f92bd138d8ba2436a79e84c23972c33b67bef0c87b70fd22e",
-      "en_sha256": "5a52a190800471b0a860b340e11f0181adfa9314971812e772060b6306df8b9d",
-      "origin": "ai"
+      "en_sha256": "5a52a190800471b0a860b340e11f0181adfa9314971812e772060b6306df8b9d"
     },
     "dataList[id=971102].desc": {
-      "pl": "Po szkle jednostki izolacyjnej widzimy Shock Centipede.\\n\\n„Ah, pośrodku badania jest, jak Shock Centipede staje się efektywnie „nieśmiertelny” na krótką chwilę tuż przed stłumieniem.”\\n\\n„Zobaczcie, praca naukowa naszego zespołu skupia się na odkrywaniu potencjalnych źródeł energii, pozwalających na wysoce wydajne sprzęty ładujące.”\\n\\n„Wierzę, że wszyscy jesteście świadomi nazwy podarunku E.G.O wydobywanego z tej Anomalii?”\\n\\n... Co to było znowu?",
+      "pl": "Za szybą izolatki widać Skolopendrę Porażającą.\n“Ach, akurat trwa eksperyment dotyczący zjawiska nieśmiertelności, które pojawia się u Skolopendry Porażającej tuż przed stłumieniem.”\n\n“Tematem artykułu naszego zespołu jest poszukiwanie źródła, z którego da się pozyskać wydajny sprzęt do ładowania.”\n\n“Na pewno ją znacie, prawda? Nazwę E.G.O Gift pozyskiwanego z tej Anomalii.”\n\n…Jak to było?",
       "kr_sha256": "db909c04a44cdfed059fc2312302bb2452a0c767f7b204002ffb26c0a9f1114a",
-      "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111",
-      "origin": "ai"
+      "en_sha256": "31ce238bf545b7095b8cbfc5260c097d46a1c294fda07177143982d0c7aac111"
     },
     "dataList[id=971102].name": {
-      "pl": "Shock Centipede",
+      "pl": "Skolopendra Porażająca",
       "kr_sha256": "7da0f622536e8ea677e7fb98547199ad0aaf1d7d5133b8c63203de47569a6d90",
-      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13",
-      "origin": "ai"
+      "en_sha256": "118a965f744e7283ea63e1b048a7d62778dcebd1d6db9b6d7be7653125fa6c13"
     },
     "dataList[id=971102].options[#0].message": {
-      "pl": "— nazwa] Bezlimitowy Defibrylator",
+      "pl": "Defibrylator bez Ograniczników",
       "kr_sha256": "cf35d238a884296038d37cf03e53439648951cafa5f70dfbd1c7c118284da751",
-      "en_sha256": "cab5f4468aafc268a095115a1a8747c665ddb9558c70a27e6637a8bc52642e21",
-      "origin": "ai"
+      "en_sha256": "cab5f4468aafc268a095115a1a8747c665ddb9558c70a27e6637a8bc52642e21"
     },
     "dataList[id=971102].options[#0].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Charge",
+      "pl": "Za poprawną odpowiedź otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "a350517593836570401898189f662a5fc92231a3bae7d028efda4a645376d7f3",
-      "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c",
-      "origin": "ai"
+      "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c"
     },
     "dataList[id=971102].options[#0].result[#0]": {
-      "pl": "„Zgadza się! Ponadto bezpiecznie zatrzymują tymczasowe przeładowania, jest też praktycznie żadnej straty w wyjściu! To rzeczywiście najbardziej niezwykłe zjawisko...”\\n\\nBadacz gawędził z radością szybkim tempem, po czym wyciągnął coś z szafki za nim.\\n\\n„Niedawno wdrożyliśmy nowy mechanizm kalibrowania Ekstrakcji—wyprodukował całkiem niezwykłą formę podarunku E.G.O.”\\n\\n„Może bylibyście gotowi wypróbować go? Och, docenilibyśmy też jakiekolwiek uwagi o jego działaniu...”",
+      "pl": "“Zgadza się! Nawet chwilowe przeładowanie zostaje bezpiecznie zachowane, a moc prawie nic nie traci! Prawda, że niezwykłe…”\n\nBadacz, trajkocząc z wyraźną radością, wyjął coś z szafki za plecami.\n\n“Akurat ostatnio zmieniliśmy parametry ekstrakcji w nowy sposób. Wyszedł E.G.O Gift o nietypowej formie.”\n\n“Może wypróbujecie? Jeśli to nie kłopot, chętnie posłuchamy też, jak się go używa…”",
       "kr_sha256": "f075d07f9b5436e80dba5b55be22505b111883fb974315994aeb863f6b4f4f3f",
-      "en_sha256": "1c1357922b92539613c1f120c510d56a89bd6fe8f38bf1c45cfb3eca13c63a9e",
-      "origin": "ai"
+      "en_sha256": "1c1357922b92539613c1f120c510d56a89bd6fe8f38bf1c45cfb3eca13c63a9e"
     },
     "dataList[id=971102].options[#1].message": {
-      "pl": "Bateria Niestandardowego Użytku",
+      "pl": "Służbowa Bateria Awaryjna",
       "kr_sha256": "066c81cbeeff96eaf62ae5de74ca73c7c804afc4b074e3dc8d132a4ee696833c",
-      "en_sha256": "4683abf115de5c715e01718ccf5bd2079735f43a5b25ee7597efd5ad8c20d89b",
-      "origin": "ai"
+      "en_sha256": "4683abf115de5c715e01718ccf5bd2079735f43a5b25ee7597efd5ad8c20d89b"
     },
     "dataList[id=971102].options[#1].messageDesc": {
-      "pl": "Wybierz poprawną odpowiedź, by zdobyć podarunek E.G.O Charge",
+      "pl": "Za poprawną odpowiedź otrzymujesz E.G.O Gift (Ładunek)",
       "kr_sha256": "a350517593836570401898189f662a5fc92231a3bae7d028efda4a645376d7f3",
-      "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c",
-      "origin": "ai"
+      "en_sha256": "a43c222df4c0f379ed5936a3323000995280a836dca070c2e710a829656f604c"
     },
     "dataList[id=971102].options[#1].result[#0]": {
-      "pl": "„.......”\\n\\n„Sądziłem, że będziecie je pamiętać. Znaczy, korzystaliście z niego całkiem często...”\\n\\n„Chyba potrzebujecie więcej sesji obserwacyjnych.”\\n\\nZ długim, rozczarowanym westchnieniem badacz oddalił się od nas.",
+      "pl": "“…”\n\n“Myślałem, że korzystacie z niej tak często, że będziecie pamiętać.”\n\n“Chyba przydałoby się wam trochę więcej obserwacji.”\n\nBadacz westchnął ciężko, jakby się rozczarował, i odszedł.",
       "kr_sha256": "f954cadae9f5080b3774152c8d1886e94a8bd8b60c684c924b416378c9b5092d",
-      "en_sha256": "09d6cf7ee46734b96fffc4d9a3456d099c6f7989896a1396ca9e1b04cecb4a81",
-      "origin": "ai"
+      "en_sha256": "09d6cf7ee46734b96fffc4d9a3456d099c6f7989896a1396ca9e1b04cecb4a81"
     },
     "dataList[id=971103].desc": {
-      "pl": "„Zobaczmy, co to powiada... „Wstęp Zabroniony”...?”\\n\\nWłaśnie minęliśmy ścianę wykrojoną nieuporządkowanymi, rozpaczliwymi literami, gdy kolejne drzwi ukazały się nam.\\n\\nDrzwi były pokryte wgnieceniami, jakby coś masywnego wielokrotnie taranowało je brutalną siłą.\\n\\n„Nadal... sądzicie, że moglibyśmy po prostu sforsować je siłą?”\\n\\n„Nie, prąd wciąż płynie przez nie. Byłoby roztropniej otworzyć je właściwym środkiem i ustrzec się konsekwencji nieczułego obchodzenia.”\\n\\nPanel czytnika kart przylega obok zdewastowanych drzwi.\\n\\nCo robimy?",
+      "pl": "“Tu jest… napisane ‘Wstęp wzbroniony’?”\n\nMinęliśmy ścianę z chaotycznie wyrytymi napisami, a teraz trafiliśmy na kolejne drzwi.\n\nByły powyginane na wszystkie strony, jakby coś ciężkiego z impetem w nie uderzyło.\n\n“W takim stanie… chyba damy radę siłą?”\n\n“Nie, wciąż płynie przez nie prąd. Jeśli się da, lepiej otworzyć je jak należy, by nie ściągnąć na siebie przykrych następstw.”\n\nObok powyginanych drzwi chyba wisi czytnik kart.\n\nCo robimy?",
       "kr_sha256": "50077568eaa95ad33f983ed1677f41b2b988bea1fbc35a908f1803a43c60f6c0",
-      "en_sha256": "4ea57d7dbff74e137e99df82b49fd679a4ab81dd34f094a6353734770cc78bc0",
-      "origin": "ai"
+      "en_sha256": "4ea57d7dbff74e137e99df82b49fd679a4ab81dd34f094a6353734770cc78bc0"
     },
     "dataList[id=971103].name": {
-      "pl": "Rozwinięcie po wyborze",
+      "pl": "Po wyborze przy napisach",
       "kr_sha256": "fd9e3939a0a6f5ce28d5b83c54597437b41a2a8b41b1f071b9ce1124c47a89be",
-      "en_sha256": "f0b23937805c49ed56a89d9aa3cadae454859c895180274b37e273f10277a949",
-      "origin": "ai"
+      "en_sha256": "f0b23937805c49ed56a89d9aa3cadae454859c895180274b37e273f10277a949"
     },
     "dataList[id=971103].options[#0].message": {
-      "pl": "Otwieramy drzwi Kartą Autoryzacji Operacji.\\n<size=75%><color=#a16a3b>Wybór odblokowany z 'Kartą Autoryzacji Operacji'</color></size>",
+      "pl": "Otworzyć drzwi Kartą Zatwierdzenia Operacji.\n<size=75%><color=#a16a3b>Dostępne, gdy masz E.G.O Gift “Karta Zatwierdzenia Operacji”</color></size>",
       "kr_sha256": "8984c37bf78b29581be5920e115456a813b76b9209803f830221ee52832b1972",
-      "en_sha256": "40d92c4d49f8cf83773f9a8d1f054273be13eba689eb48815ec7d0ed6ce508fe",
-      "origin": "ai"
+      "en_sha256": "40d92c4d49f8cf83773f9a8d1f054273be13eba689eb48815ec7d0ed6ce508fe"
     },
     "dataList[id=971103].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
-      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
-      "origin": "ai"
+      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802"
     },
     "dataList[id=971103].options[#0].result[#0]": {
-      "pl": "Metaliczny zgrzyt forsowania pokruszonych drzwi drapał nasze uszy, lecz ostatecznie wysiłek się opłacił.\\n\\nCo nas przywitało, to widok pokoju pokrytego warstwami krwi, obsypanego kawałkami i śladami rozpaczliwej walki.\\n\\n„... To zdaje się być karta pracownika.”\\n\\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł Grzesznik.\\n\\nKrew obeschła na karcie w takich grubych warstwach, że nie mogłem odczytać ani twarzy, ani imienia na niej wyrysowanego.\\n\\n... Może najlepiej będzie przytrzymać ją sobie na razie.",
+      "pl": "Drzwi były powyginane, więc otwierały się z dość głośnym zgrzytem, ale w końcu ustąpiły.\nW środku wszędzie widniały zaschnięte plamy krwi i ślady rozpaczliwej walki.\n\n“…Zda się, że to identyfikator pracowniczy.”\n\nPrzyjrzałem się małej plastikowej karcie, którą przyniósł mi Grzesznik.\n\nKrew zaschła na niej tak grubą warstwą, że nie dało się jej zetrzeć; nie sposób było rozpoznać ani twarzy, ani nazwiska.\n\n…Na razie lepiej ją zatrzymać.",
       "kr_sha256": "07d7f323df68e06b03f029d9702945dfbf8a51c63e5102d80c81c158f47035df",
-      "en_sha256": "45d3add448bccfa604d4c88ee0a8b21452289b833be1e6f4d4a05c34ba119105",
-      "origin": "ai"
+      "en_sha256": "45d3add448bccfa604d4c88ee0a8b21452289b833be1e6f4d4a05c34ba119105"
     },
     "dataList[id=971103].options[#1].message": {
-      "pl": "Forsujemy drzwi siłą.",
+      "pl": "Wyważyć drzwi.",
       "kr_sha256": "86e46b26db05a68d8ff3361275c7267edc64e6fcb5f254bd151336ff26183fa0",
-      "en_sha256": "2d3f8a8443570cb80e816a6756bb03bff4bd0608aeb01e38ee4ceba26e40e5d6",
-      "origin": "ai"
+      "en_sha256": "2d3f8a8443570cb80e816a6756bb03bff4bd0608aeb01e38ee4ceba26e40e5d6"
     },
     "dataList[id=971103].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Zazdrości. Sukces daje podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Gniew · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "36c0b20e4745fa421b3f6ed895f1fafe6e5254e2d9387814bc3d3b60e1bb0169",
-      "en_sha256": "9412d6dc861082fdae0416152c2cfaa05452ce8aeaac64a05ad915c150657509",
-      "origin": "ai"
+      "en_sha256": "9412d6dc861082fdae0416152c2cfaa05452ce8aeaac64a05ad915c150657509"
     },
     "dataList[id=971103].options[#2].message": {
-      "pl": "Omijamy.",
+      "pl": "Przejść obok.",
       "kr_sha256": "2a37ff8b65f5006b1deb3be506677177a1c113fc68ae975065061af7539aaed7",
-      "en_sha256": "5bd87b0e14d9eebf01f6882ec3cfab0cc1aa6704944aee691abfda059fe97526",
-      "origin": "ai"
+      "en_sha256": "5bd87b0e14d9eebf01f6882ec3cfab0cc1aa6704944aee691abfda059fe97526"
     },
     "dataList[id=971103].options[#2].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=971103].options[#2].result[#0]": {
-      "pl": "Są ślady kogoś—lub <i>czegoś</i>—forsującego wejście do miejsca, które wyraźnie ostrzegało „Wstęp Zabroniony”.\\n\\nSzczelina jest dalece za mała dla człowieka, by mógł się przez nią przeczołgać, lecz mały pies czy ptak zdołałby wślizgnąć się w nią z łatwością.\\n\\nA jeśli to, co weszło przez tę szczelinę, jest Anomalią...\\n\\nWtedy to, co czeka w środku, jest prawdopodobnie widokiem, którego nie życzylibyśmy sobie zobaczyć ani choć wyobrazić w głowie.\\n\\nIdąc dalej jest teraz najbezpieczniejszym wyborem.",
+      "pl": "Ślady czyjejś próby wdarcia się siłą tam, gdzie napisano, żeby nie wchodzić.\n\nSzczelina jest za mała, by przecisnął się przez nią człowiek, ale zwierzę wielkości małego psa czy ptaka spokojnie by się zmieściło.\n\nA jeśli to była Anomalia…\n\nW środku najpewniej jest coś, czego wolę sobie nie wyobrażać.\n\nNajlepszym sposobem, by ograniczyć straty, będzie teraz przejść obok.",
       "kr_sha256": "ffc2164c2e10dfd18dcb56d2d0e0679e7a22904b8bdfc18235b4aa2920e9508b",
-      "en_sha256": "bc682fb3576f1d9efb3d6f1c61dfd078bbab40a5cb4bb93461b125a2db0d4399",
-      "origin": "ai"
+      "en_sha256": "bc682fb3576f1d9efb3d6f1c61dfd078bbab40a5cb4bb93461b125a2db0d4399"
     }
   }
 }

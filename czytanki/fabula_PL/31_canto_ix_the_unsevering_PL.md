@@ -8,7 +8,7 @@
 > w milczeniu patrzę na to, co zawisło nad nami:
 > pajęczą sieć utkaną z czerwonej nici.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 59 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 54 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -53,7 +53,7 @@
 **Hohenheim:** A successful outcome of that research should also be able to boost the efficiency of our electrical systems. I'm sure the need for more power is a mutual concern—we already have precious little to spare with how much energy our present research consumes.
 **Alyssa:** Yeah, we know. We even had to conduct our experiments in the freezing cold because we rerouted power from the heating system to save electricity. Well, I stayed toasty thanks to my E.G.O gear, but still...
 **Alyssa:** Anyways, I'll go grab the proposal. You two should focus on the presentation prep.
-**Przerażony Badacz:** Re... Requesting support. This is LCE Department, Co... Corridor YS-4. Requesting immediate support. The situation's... a Code... Code... Gah...
+**Przerażony badacz:** Re... Requesting support. This is LCE Department, Co... Corridor YS-4. Requesting immediate support. The situation's... a Code... Code... Gah...
 **???:** Apologies. I didn't wish to so unnecessarily cut him off, but... as it seems he passed out... let me be the messenger instead. Though I won't bother with the fancy code-speak...
 **???:** "The situation here is... entirely hopeless."... was probably what he wished to say.
 A few hours later...
@@ -102,7 +102,7 @@ Saude stumbled into the truck, short of breath. She was bleeding and covered in 
 A broken pistol hung from her waist. It was impossible not to notice the still-fresh gashes and wounds on her.
 The first thing that caught my attention, however, was the stump right where her left arm used to be.
 
-### Etap 9-2 · Pajęcza Nić
+### Etap 9-2 · Pajęczyny
 
 *— Przed walką —*
 
@@ -431,7 +431,7 @@ With Vergilius's words hanging heavily over us, we made our way into the Backdoo
 
 *— Przed walką —*
 
-**Announcer** (*LCE Department*): Arriving at the LCE Department.
+**Spiker** (*LCE Department*): Arriving at the LCE Department.
 
 #### LCE Research Team Lab. Sector
 
@@ -588,10 +588,10 @@ Alyssa blamed herself to no avail, her voice growing faint.
 **Alyssa:** Then... a terrible, dying scream followed...
 **Alyssa:** ... before the massacre began. Like... a hellish nightmare that just... wouldn't end.
 **Alyssa:** No one... knew what was going on...
-**Przerażony Badacz:** Help...
-**Uciekający Badacz:** W-who's there?!
-**Przerażony Badacz:** AAAAAGH!
-**Uciekający Badacz:** AHH!
+**Przerażony badacz:** Help...
+**Uciekający badacz:** W-who's there?!
+**Przerażony badacz:** AAAAAGH!
+**Uciekający badacz:** AHH!
 **Alyssa:** All I knew was that... I had to run...
 **Alyssa:** And... something... whistled through... the wind, and...
 **Alyssa:** ... felt something hot... across my chest... I looked down and saw... this thing had pierced me...
@@ -1595,27 +1595,27 @@ Some time ago, at the Laboratory...
 
 #### Somewhere in the House of Spiders, Past
 
-**Dihui Star:** Yoshihide.
-**Dihui Star:** How does it feel to be a living fetter?
+**Gwiazda Mądrości Ziemi:** Yoshihide.
+**Gwiazda Mądrości Ziemi:** How does it feel to be a living fetter?
 **Yoshihide:** ... Fet... ter?
-**Dihui Star:** I am... barred from enjoying the fresh air of the world outside,
-**Dihui Star:** no longer free to travel the mountains and cliffs as my feet would carry me... as the other members of the Pinky are.
-**Dihui Star:** I wish to no avail that I should be allowed to weave the delineations of Wings and Backstreets.
+**Gwiazda Mądrości Ziemi:** I am... barred from enjoying the fresh air of the world outside,
+**Gwiazda Mądrości Ziemi:** no longer free to travel the mountains and cliffs as my feet would carry me... as the other members of the Pinky are.
+**Gwiazda Mądrości Ziemi:** I wish to no avail that I should be allowed to weave the delineations of Wings and Backstreets.
 **Yoshihide:** I don't understand... what you mean.
-**Dihui Star:** You don't? I'm saying I did not endure my grueling life only to be trapped here as your *Nursefather*.
-**Dihui Star:** Well? What do you make of it, Yoshihide?
+**Gwiazda Mądrości Ziemi:** You don't? I'm saying I did not endure my grueling life only to be trapped here as your *Nursefather*.
+**Gwiazda Mądrości Ziemi:** Well? What do you make of it, Yoshihide?
 **Yoshihide:** *sniffle*
-**Dihui Star:** Stifle your crying. What makes you think you have the right to shed tears?
-**Dihui Star:** If anyone has a reason to cry, it is me.
-**Dihui Star:** Ever since you were pushed into my care, not a day has passed without me wanting to cry.
+**Gwiazda Mądrości Ziemi:** Stifle your crying. What makes you think you have the right to shed tears?
+**Gwiazda Mądrości Ziemi:** If anyone has a reason to cry, it is me.
+**Gwiazda Mądrości Ziemi:** Ever since you were pushed into my care, not a day has passed without me wanting to cry.
 **Yoshihide:** My knees...
 **Yoshihide:** Momm—Mother, I scraped... my knees...
-**Dihui Star:** Keep your bawling out of my sight.
-**Dihui Star:** Snotty, sniveling little brat... Disgusting. You wouldn't have gotten hurt if you weren't such a slow dullard.
-**Dihui Star:** Next time, keep your eyes open and dodge before it hits.
-**Dihui Star:** Maybe... maybe if you had a leg ripped away from you...
+**Gwiazda Mądrości Ziemi:** Keep your bawling out of my sight.
+**Gwiazda Mądrości Ziemi:** Snotty, sniveling little brat... Disgusting. You wouldn't have gotten hurt if you weren't such a slow dullard.
+**Gwiazda Mądrości Ziemi:** Next time, keep your eyes open and dodge before it hits.
+**Gwiazda Mądrości Ziemi:** Maybe... maybe if you had a leg ripped away from you...
 **Yoshihide:** …….
-**Dihui Star:** Then you'd also taste a drop of this crippling agony of imprisonment.
+**Gwiazda Mądrości Ziemi:** Then you'd also taste a drop of this crippling agony of imprisonment.
 
 #### LCE Research Team Laboratory, Some time ago
 
@@ -1699,7 +1699,7 @@ The man in a suit stopped playing dead and slowly opened his eyes.
 With the Sinners' help, the two employees who'd been trapped under the rubble managed to break themselves free.
 **Ravi:** Hn. Just my left leg. I'm good besides that.
 **???:** Ouchie! I... I think I b-broke my right arm, um, but give it a few days with lots of almonds and fish, a-and it should be good as new.
-**Sora:** Oh. Th-thank you for getting us out of there. I'm Sora.
+**Muszla:** Oh. Th-thank you for getting us out of there. I'm Sora.
 **Ravi:** We got to live another day thanks to you. You can call me Ravi.
 **Ravi:** By the way... May I ask which department you're from?
 **Gregor:** Uh... haven't you seen us before? We were here for a check-up last time.
@@ -1707,21 +1707,21 @@ With the Sinners' help, the two employees who'd been trapped under the rubble ma
 **Gregor:** N-new hires...?
 **Ravi:** Yes. There were new job postings for LCE's Enkephalin Refining Department. Today's Day 1 for us new hires.
 **Ravi:** We were on our way to see the researcher who was supposed to handle our onboarding... and then *this* happened.
-**Sora:** Th-this gear... It's my first time wearing it. The more I look at it, the more it intrigues me.
+**Muszla:** Th-this gear... It's my first time wearing it. The more I look at it, the more it intrigues me.
 **Dante:** ... How did you get trapped under the debris?
 **Yi Sang:** Pray tell, how did you get trapped under the debris?
-**Sora:** W-well... I was just walking through the corridor and stopped for a bit...
-**Sora:** I... I'm always a total klutz. Once I have s-something on my mind, I can't multitask... at all.
+**Muszla:** W-well... I was just walking through the corridor and stopped for a bit...
+**Muszla:** I... I'm always a total klutz. Once I have s-something on my mind, I can't multitask... at all.
 **Yi Sang:** I can relate. Researchers oft sink into the fathoms of their mind when the spark of inspiration strikes.
-**Sora:** I had this idea f-for an E.G.O gear experiment... a-and I couldn't move on without first getting it sorted out in my head.
+**Muszla:** I had this idea f-for an E.G.O gear experiment... a-and I couldn't move on without first getting it sorted out in my head.
 **Yi Sang:** E.G.O gear, you say... Might you be referring to that shackle around your wrists?
-**Sora:** Th-that's right. It's not the wieldiest... but it's my one and only E.G.O.
+**Muszla:** Th-that's right. It's not the wieldiest... but it's my one and only E.G.O.
 **Gregor:** …….
 **Ryōshū:** Cut the fluff and get to what happened next.
-**Sora:** S-sorry. It happened... o-out of nowhere... We heard a loud noise coming from the other end of the corridor and people started running... That's when... th-the ceilings collapsed.
-**Sora:** *sigh* I-if only I hadn't zoned out... I wouldn't have gotten caught under the rubble.
+**Muszla:** S-sorry. It happened... o-out of nowhere... We heard a loud noise coming from the other end of the corridor and people started running... That's when... th-the ceilings collapsed.
+**Muszla:** *sigh* I-if only I hadn't zoned out... I wouldn't have gotten caught under the rubble.
 **Gregor:** ... I wouldn't go so far as to call you lucky, but getting trapped under the rubble might've been exactly what saved you from the intruders who are attacking the facility. They've already killed a lot of people.
-**Sora:** What? W-while we were trapped...?
+**Muszla:** What? W-while we were trapped...?
 **Yi Sang:** ... My condolences. I regret I have no further words to give.
 **Ravi:** Were you able to find... any other survivors?
 **Yi Sang:** An approximation of 20 remains. As fortune should have it, the team leader and the rest managed to regroup.
@@ -1731,13 +1731,13 @@ With the Sinners' help, the two employees who'd been trapped under the rubble ma
 **Gregor:** ... Still, that's pretty impressive for a new guy.
 **Ravi:** In any case, where were you headed?
 **Gregor:** Oh, right. We're looking for the elevator. I think it's somewhere in this direction... but I'm not sure.
-**Sora:** Oh, th-the elevator...! I... I know where it is. Could I come with you?
+**Muszla:** Oh, th-the elevator...! I... I know where it is. Could I come with you?
 **Ryōshū:** ... Lead the way.
 **Radio:** *bzzt*... these components... *bzzt*...
-**Sora:** I... I hear voices from the other end of the radio... Is it your team?
+**Muszla:** I... I hear voices from the other end of the radio... Is it your team?
 **Dante:** The call's breaking up...
 **Gregor:** Hmm, it seems we've gone past the transmission radius... I wonder how the others are faring.
-**Sora:** I... I hope I can get an update about my colleagues as well...
+**Muszla:** I... I hope I can get an update about my colleagues as well...
 **Ravi:** I'm with you on that...
 The two LCE researchers sighed anxiously as we hurried in the elevator's direction.
 
@@ -1931,7 +1931,7 @@ A few hours ago...
 **Moses:** ... Thanks to you, yes. Let me help you walk. Keep the pressure on the wound to staunch the bleeding.
 **Aeng-du:** Mm...! Let us fall back posthaste.
 **Kira:** Hey!! Where d'you think you're going?!!!
-**The Human Thunderbolt** (*Distortion*): …….
+**The Human Thunderbolt** (*Zniekształcenie*): …….
 **Matthias:** Ugh... clingy bastards... Looks like they'll keep comin' till I kill that sparkly bastard.
 **Matthias:** Tch... Princess! Go on ahead and chase 'em down!
 **Kira:** Rad! For real? Can I really finish them off?
@@ -1954,13 +1954,13 @@ Back to the present...
 **Moses:** Yes. The Abnormality whose vines never release their hold until its pure-white body of cotton is stained blood-red.
 **Moses:** We'll make them face the Drenched Gossypium.
 
-### Etap 9-25 · Wstrząsowa Stonoga
+### Etap 9-25 · Skolopendra Porażająca
 
 *— Przed walką —*
 
 #### LCE Research Team Hallway
 
-**Sora:** Huh? That's...!
+**Muszla:** Huh? That's...!
 **Dante:** An Abnormality... "Shock Centipede," was it?
 **Meursault:** It is the same entity we repeatedly encountered during our passages through Dungeons and Refraction Railways, Manager.
 **Dante:** Which means we already know how to defeat it.
@@ -1978,14 +1978,14 @@ Back to the present...
 **Gregor:** ... None. We've got no way to tell how everyone else is faring...
 **Gregor:** Well, I won't assume the worst... No news is good news, right?
 **Yi Sang:** Miss Alyssa... weighs on my mind. Would that we could find a solution before that spiral burrows any deeper...
-**Sora:** Spiral...?
-**Sora:** Oh, that Workshop-made weapon, right? The one that needs a password to unlock!
+**Muszla:** Spiral...?
+**Muszla:** Oh, that Workshop-made weapon, right? The one that needs a password to unlock!
 **Yi Sang:** Indeed... A troublesome thing.
-**Sora:** Uhm... I... I know the basic principles behind it, but the only person who would know the password is the one who used it to stab the victim in the first place... B-but I'll do my best to look into it!
+**Muszla:** Uhm... I... I know the basic principles behind it, but the only person who would know the password is the one who used it to stab the victim in the first place... B-but I'll do my best to look into it!
 **Yi Sang:** …….
 **Ryōshū:** …….
 **Gregor:** Oh, that'd be a big help. So, Sora... you're into Workshop gears, huh?
-**Sora:** Yes! It's been my thing for ages. Probably the only reason I was hired.
+**Muszla:** Yes! It's been my thing for ages. Probably the only reason I was hired.
 **Ravi:** Hmm...? Then what are you doing in the LCE? Shouldn't you be in L—
 **Ryōshū:** Hey. Rookie.
 **Ravi:** Yes?
@@ -1996,7 +1996,7 @@ At Ryōshū's brusque order, Ravi shrank back awkwardly, his expression turning 
 Normally, Gregor and Yi Sang would've given Ryōshū a verbal nudge or two for being so rude to someone we'd just met, but as things were...
 They simply watched on as Ravi stepped back and casually moved forward to fill his spot.
 **Gregor:** Alright, Sora, why don't you come walk with me and talk shop? We're not nearly as well-versed in Workshop gear as you'd think.
-**Sora:** R-really? Sure, I like talking to people.
+**Muszla:** R-really? Sure, I like talking to people.
 **Ravi:** *I* do as well...
 **Yi Sang:** Ravi, was it? You, too, seem most eager to acquaint yourself with novel technologies, as befits a researcher of scholarly disposition.
 **Yi Sang:** You and I, together with Dante, ought to exchange views regarding this.
@@ -2004,23 +2004,23 @@ They simply watched on as Ravi stepped back and casually moved forward to fill h
 **Ravi:** But why...?
 **Yi Sang:** Ahh, I am pleased that you share our enthusiasm, Dante! Come—between the three of us, I am quite hopeful that we should be able to engage in an academic discussion of unfathomable depths.
 I found myself suddenly swept into Yi Sang's somewhat awkward and hastily improvised academic symposium, trailing a pace behind Gregor and Sora.
-**Sora:** You're all so kind... Th-thank you for being so nice to me.
-**Sora:** I like n-nice people. My coworkers aren't like that, s-so I tend to feel left out a lot. I'm p-pretty sure they'll chew me out again for spacing out and falling behind.
+**Muszla:** You're all so kind... Th-thank you for being so nice to me.
+**Muszla:** I like n-nice people. My coworkers aren't like that, s-so I tend to feel left out a lot. I'm p-pretty sure they'll chew me out again for spacing out and falling behind.
 **Gregor:** C'mon. There's no way they'd treat a surviving researcher that badly after what you went through. It's not like you botched an important mission or anything, right? I'd say you're in the clear.
 **Dante:** That's true enough...
 Gregor's words brought me back to all the plans we'd messed up—*Saude's* plans, more precisely—and left a tinge of regret in my mind.
-**Sora:** Ah, th-they must be your leader.
+**Muszla:** Ah, th-they must be your leader.
 **Ryōshū:** You're bad at reading people.
 **Dante:** ... Are you saying I'm not leader material?
 **Ryōshū:** Heh. I'm saying you're more than just a "leader."
 ... I couldn't really imagine Ryōshū meant what she said, but I nodded anyway.
 **Yi Sang:** Mm. I concur.
-**Sora:** I thought so. Th-they really are your leader.
-**Sora:** A-a leader... should be someone you can't quite read, yes...
-**Sora:** It's cooler when a leader's got that m-mysterious aura.
+**Muszla:** I thought so. Th-they really are your leader.
+**Muszla:** A-a leader... should be someone you can't quite read, yes...
+**Muszla:** It's cooler when a leader's got that m-mysterious aura.
 **Dante:** I-is it?
 **Gregor:** What are you getting all shy for?
-**Sora:** Th-that's actually why I decided to join up here. I was previously in a F-Fixer Office, but I guess you could say I got scouted.
+**Muszla:** Th-that's actually why I decided to join up here. I was previously in a F-Fixer Office, but I guess you could say I got scouted.
 **Yi Sang:** Scouted? Come to think of it, the 12 of us were also "scouted" by Miss Faust.
 **Yi Sang:** Miss Ryōshū, did you also receive... a promise from Miss Faust?
 **Ryōshū:** Yeah.
@@ -2078,7 +2078,7 @@ Contract or not... I doubt she'd come this far with Vergilius and me if she'd on
 
 #### LCE Research Team Hallway
 
-**Sora:** Oh! Th-the elevator's just around that corner.
+**Muszla:** Oh! Th-the elevator's just around that corner.
 **Dante:** Right, I can feel the Golden Bough's presence getting closer...
 **Dante:** Huh...?
 Unlike before, however, the energy from the Golden Bough wasn't coming through clearly.
@@ -2088,7 +2088,7 @@ As though layers of thin walls were blocking it...
 
 **Ryōshū:** .......
 **Ryōshū:** You...
-**Dihui Star:** .......
+**Gwiazda Mądrości Ziemi:** .......
 The Pinky Nursefather stood in front of the elevator, holding the container full of Golden Boughs.
 And just like before, she stood there without so much as a twitch, almost like she'd been expecting us.
 **Radio:** *tzzt* Ah—can you hear me? I would rather this not serve as my eleventh monologue broadcast. I've even activated the signal amplifier for this.
@@ -2120,16 +2120,16 @@ But that doesn't mean we're just going to be twiddling our thumbs while the enem
 **Ravi:** ... but it doesn't look like there's anything I can do here. I'm sorry.
 **Gregor:** Right. Smart call.
 **Ravi:** Sora...? You have that shackle-shaped E.G.O. You'll be helping them, I assume?
-**Sora:** H-huh...? I... I thought we were all going to take the elevator and escape together...
+**Muszla:** H-huh...? I... I thought we were all going to take the elevator and escape together...
 **Gregor:** Well, as you can see, one of the assailants got the Golden Boughs.
-**Sora:** B-but she's got to be really, really strong... A-all my colleagues together wouldn't stand a chance against her. She'd snuff us out like candles in the wind.
+**Muszla:** B-but she's got to be really, really strong... A-all my colleagues together wouldn't stand a chance against her. She'd snuff us out like candles in the wind.
 **Ravi:** How do you know that...?
 **Gregor:** We get it. You and Ravi just stay as far back as you can. You'll want to stay behind cover unless you wanna get caught in the middle of it.
-**Sora:** N-no, I'll probably get scolded if I did that...
-**Sora:** I don't want that. I've been doing a g-good job so far... I just want to be told I did okay...
+**Muszla:** N-no, I'll probably get scolded if I did that...
+**Muszla:** I don't want that. I've been doing a g-good job so far... I just want to be told I did okay...
 **Ravi:** Sora...?
 **Ravi:** Kergh...
-**Sora:** I'm-I'm so sorry. Mister Rien said... if I ever met the f-family... I should help them.
+**Muszla:** I'm-I'm so sorry. Mister Rien said... if I ever met the f-family... I should help them.
 Just as Sora turned and rushed toward me, Yi Sang and Meursault moved to block her...
 ... and Ryōshū shoved me out of the way.
 **Gregor:** Yeah, figured that's how this'd go down.
@@ -2140,23 +2140,23 @@ But no sooner had I heard the metallic rattle of chains behind me than a sharp p
 **Dante:** Gah...!
 **Ryōshū:** That movement... You must be the Index Nursefather's N.C.
 Losing my balance, I crumpled to the floor. When I looked up... Sora was already braced for combat, slipping into a battle stance.
-**Sora:** I-I didn't want to hurt any of you, really. I just wanted to take the elevator and leave with all of you...
-**Sora:** B-but the Prescript told me otherwise. B-besides, I do prefer to d-do what Mister Rien wants...
+**Muszla:** I-I didn't want to hurt any of you, really. I just wanted to take the elevator and leave with all of you...
+**Muszla:** B-but the Prescript told me otherwise. B-besides, I do prefer to d-do what Mister Rien wants...
 **Yi Sang:** ... As expected. You are of the House of Spiders.
-**Sora:** I-I wish Ravi and I could've had that vanilla ice cream together...
-**Sora:** Th-the other children... they were never that nice to me.
+**Muszla:** I-I wish Ravi and I could've had that vanilla ice cream together...
+**Muszla:** Th-the other children... they were never that nice to me.
 **Gregor:** ... Ravi was nice to you because he believed you were a colleague.
-**Sora:** Oh, r-right. That gear I had on, I'd borrowed it from a corpse... Then I guess Ravi... wouldn't have wanted to share vanilla ice cream with me after all...
+**Muszla:** Oh, r-right. That gear I had on, I'd borrowed it from a corpse... Then I guess Ravi... wouldn't have wanted to share vanilla ice cream with me after all...
 **Yi Sang:** And Ravi...
 **Ryōshū:** O.O.F. He's gone.
 **Meursault:** Our mutual, tacit recognition of the threat allowed us to quickly distance the manager and the new hire away from the assailant. However, the circumstances of the attack forced us to choose one over the other.
 ... Ravi lay in the corner of the corridor, half his body torn apart.
 **Ryōshū:** Clock. Can you stand?
 **Dante:** Hrrk... Don't think so.
-**Sora:** Y-you're the leader, so I thought I should take you out first... S-sorry.
-**Sora:** I-I really liked listening... to the tick-tock. What a shame... It sounded a bit like Mister Rien's p-pager.
+**Muszla:** Y-you're the leader, so I thought I should take you out first... S-sorry.
+**Muszla:** I-I really liked listening... to the tick-tock. What a shame... It sounded a bit like Mister Rien's p-pager.
 Sora gazed down at me, face drawn into a tearful pout as though she were genuinely apologetic.
-**Sora:** T-too bad, no one here can fix your wounds...
+**Muszla:** T-too bad, no one here can fix your wounds...
 ... It was hard to deny that.
 If only I'd had more power... maybe Ravi could've been saved. At the very least, I wouldn't be this badly hurt.
 I probably should've done something too while Sinclair was going through his training.
@@ -2171,17 +2171,17 @@ First... I have to do what I must. What I can do now.
 **Yi Sang:** Are you certain?
 **Dante:** Yeah... I can feel it.
 **Yi Sang:** She has Effloresced an E.G.O of her own afore our paths crossed...
-**Sora:** M-Mister Rien said manifesting E.G.O isn't something just anyone can do.
-**Sora:** He said h-he's jealous of me. H-having such an unshakable conviction about what's good and evil is nothing short of amazing, he said...
-**Sora:** H-hearing that, I couldn't help thinking—e-even if the day the whole family's been waiting for comes, even when my big sis Y-Yoshihide finally comes home...
-**Sora:** M-maybe, just maybe... they'll make an exception and let me stay.
-**Sora:** So p-put in a good word for me with Mister Rien, please? T-tell him I've always done my best.
+**Muszla:** M-Mister Rien said manifesting E.G.O isn't something just anyone can do.
+**Muszla:** He said h-he's jealous of me. H-having such an unshakable conviction about what's good and evil is nothing short of amazing, he said...
+**Muszla:** H-hearing that, I couldn't help thinking—e-even if the day the whole family's been waiting for comes, even when my big sis Y-Yoshihide finally comes home...
+**Muszla:** M-maybe, just maybe... they'll make an exception and let me stay.
+**Muszla:** So p-put in a good word for me with Mister Rien, please? T-tell him I've always done my best.
 
 *— W trakcie etapu —*
 
 **???:** I'd hoped to offer you a more proper greeting, should we ever meet.
 **???:** First impressions matter a great deal, after all.
-**Sora:** Nngh...! Aah...
+**Muszla:** Nngh...! Aah...
 A figure appeared from the direction the weapon had flown in.
 The man brushed the dust from his coat as he walked in with unbothered ease, looking for all the world like this situation had nothing to do with him whatsoever...
 Yet his harpoon had already blasted Sora a good distance out of my sight even before the explosive sound could reach me.
@@ -2196,13 +2196,13 @@ Hearing my ticking, Vespa briefly furrowed his brow in puzzlement before checkin
 **Vespa:** It'll be fine. She's not the sort to go down easily against someone on the level of an officer of the Fingers.
 **Vespa:** There are two of them... Which one should I take on?
 **Ryōshū:** Go for Glasses. Her E.G.O's a nuisance.
-**Sora:** Uh... C-could you please call me by my name, not "Glasses?"
+**Muszla:** Uh... C-could you please call me by my name, not "Glasses?"
 **Vespa:** ... Are most of the assailants at about their level?
 **Ryōshū:** Yeah. That, or stronger.
 **Vespa:** In that case, I must regrettably go back on what I said earlier. I'm starting to suspect our Team Leader might not be able to last as long as I thought.
 **Vespa:** This is clearly an extraordinary circumstance, though that isn't anything new. I will wrap things up here ASAP... and return to the LCD team.
 **Gregor:** Heh. We'll owe you big time if you can do that.
-**Dihui Star:** …….
+**Gwiazda Mądrości Ziemi:** …….
 The Pinky Nursefather remained perfectly still as she continued to fixate on us with her stare.
 She made no attempt to help Sora, nor did she look for another way out.
 She simply stood there, watching in silence... with the bundle of Golden Boughs in her grasp.
@@ -2223,9 +2223,9 @@ After a brief but fierce joint battle... the Index Apprentice fell to the ground
 **Ryōshū:** .......
 **Ryōshū:** The quickest, deadliest form of attack may come in the form of a straight line...
 **Ryōshū:** But it can be redirected by a curve.
-**Sora:** Whoa... Did Mister Rien... tell you that...?
-**Sora:** That's so cool...
-**Sora:** Um... C-could you... tell me some more? Anything that he used... to say...
+**Muszla:** Whoa... Did Mister Rien... tell you that...?
+**Muszla:** That's so cool...
+**Muszla:** Um... C-could you... tell me some more? Anything that he used... to say...
 **Ryōshū:** .......
 **Ryōshū:** You'd rather waste the last moments of your life... on his ramblings?
 **Gregor:** Hey, the fight's not over yet. We can't waste time chatting with an enemy we already put down.
@@ -2267,7 +2267,7 @@ It appeared for some reason that her purpose here wasn't to kill us by any means
 **Ryōshū:** .......
 Ryōshū never once turned an ear toward us throughout the entire conversation.
 Or perhaps it's more accurate to say that she couldn't.
-**Dihui Star:** .......
+**Gwiazda Mądrości Ziemi:** .......
 She was, after all, glowering at the Pinky Nursefather with an unblinking gaze that seemed ready to bore a hole into her.
 **Ryōshū:** ... How nauseatingly self-assured.
 Just as Ryōshū said, the woman showed no signs of hostility, either—she was simply watching us, waiting for our next move.
@@ -2337,7 +2337,7 @@ The heat dissipates, and my head cools once again...
 **Kira:** Doesn't look like it can talk either, so... Oh, are ya like, waving at me to come over?
 **Kira:** Ooh~ I know what's going on here! You're trying to buy time—
 **Kira:** Huh?
-**Nasiąknięta Gosypium:** …!
+**Nasiąknięta Bawełna:** …!
 **Kira:** Nngh... What the hell are you doing? Tryna jab me and suck my blood dry, huh?!
 **Kira:** In your dreams, dumbass! Hah, piece of cake!
 
@@ -2359,11 +2359,11 @@ The heat dissipates, and my head cools once again...
 #### LCE Research Team Security Unit
 
 **Ishmael:** It'll have built up too much power.
-**Nasiąknięta Gosypium:** …!
+**Nasiąknięta Bawełna:** …!
 **Kira:** Is this like an invincibility phase? You're jabbing stalks into the adds to give yourself some kinda HoT buff, aren'tcha?
 **Kira:** Then I gotta take out the adds first—!
 **Kira:** Agh, dangit...!
-**Nasiąknięta Gosypium:** …!
+**Nasiąknięta Bawełna:** …!
 **Kira:** W-what's going on?! My sword's not— When'd that monster turn red...!?
 
 #### LCE Research Team Hallway
@@ -2619,29 +2619,29 @@ The Identities were incomplete, perhaps due to the abruptness with which they we
 **Dante:** ... Am I not even a threat to her?
 She did not cast even a sideways glance toward me, as though to say that so long as I didn't stand in her way, she wouldn't bother attacking me.
 **Ryōshū:** *sigh* Let's go again, C.H....
-**Dihui Star:** ...
+**Gwiazda Mądrości Ziemi:** ...
 Her quiet gaze was fixed intently on Ryōshū's wounded form.
-**Announcer** (*LCD Research Team*): Facility power restoration complete.
+**Spiker** (*LCD Research Team*): Facility power restoration complete.
 The PA system buzzes, and the whirring sounds I assume to be coming from the reactivated elevators begin filling the hallways.
-**Dihui Star:** .......
+**Gwiazda Mądrości Ziemi:** .......
 **Ryōshū:** ... Crawling back to the House of Spiders... with that, huh?
-**Dihui Star:** .......
+**Gwiazda Mądrości Ziemi:** .......
 **Ryōshū:** *sigh*... You're much more tolerable mute. Glad I S.Y.T.C.
 That was when the woman began to speak from behind the veil...
 ... even though I was certain her tongue had been cut off, as I'd seen in that memory.
-**Dihui Star:** ... What an unbearable sight it is...
-**Dihui Star:** ... to see you still holding on...
-**Dihui Star:** Holding onto that single, frayed thread of memory.
+**Gwiazda Mądrości Ziemi:** ... What an unbearable sight it is...
+**Gwiazda Mądrości Ziemi:** ... to see you still holding on...
+**Gwiazda Mądrości Ziemi:** Holding onto that single, frayed thread of memory.
 **Ryōshū:** ...!
 **Ryōshū:** ... How... how are you speaking...?
 **Ryōshū:** I remember chopping off your foul tongue... with this sword.
-**Dihui Star:** There should be nothing left of your mind but shattered bits of memory...
-**Dihui Star:** Why even go through all this trouble to save that *thing*?
+**Gwiazda Mądrości Ziemi:** There should be nothing left of your mind but shattered bits of memory...
+**Gwiazda Mądrości Ziemi:** Why even go through all this trouble to save that *thing*?
 **Ryōshū:** ... I'm still holding on to that single thread.
 **Ryōshū:** And it led me here. I'm going through all this trouble because I can still see that single thread, still connected through where everything has been severed and sheared.
-**Dihui Star:** Wrong. You've got it backwards.
-**Dihui Star:** It is precisely because everything else has been severed and sheared that your feelings are mere illusions.
-**Dihui Star:** Do you even remember her face? Her voice? Her height? Do you even remember how you used to spend time with her?
+**Gwiazda Mądrości Ziemi:** Wrong. You've got it backwards.
+**Gwiazda Mądrości Ziemi:** It is precisely because everything else has been severed and sheared that your feelings are mere illusions.
+**Gwiazda Mądrości Ziemi:** Do you even remember her face? Her voice? Her height? Do you even remember how you used to spend time with her?
 **Ryōshū:** .......
 **???:** Mommy.
 **???:** ... Can I call you mommy?
@@ -2649,59 +2649,59 @@ That was when the woman began to speak from behind the veil...
 **???:** But it does.
 **???:** There's a biiiiig difference, mommy.
 **???:** It's got a different *echo*, don'tcha think?
-**Dihui Star:** Admit it already.
-**Dihui Star:** You're holding onto that thread because without it, you'd have nothing left.
-**Dihui Star:** That's why you're hugging so tightly onto that illusion... like it's your everything.
+**Gwiazda Mądrości Ziemi:** Admit it already.
+**Gwiazda Mądrości Ziemi:** You're holding onto that thread because without it, you'd have nothing left.
+**Gwiazda Mądrości Ziemi:** That's why you're hugging so tightly onto that illusion... like it's your everything.
 **Ryōshū:** .......
 **Ryōshū:** ... Hilarious.
 **Ryōshū:** Had it been all those years ago... Your words would've cut through my heart like a knife.
 **Yoshihide:** Why do you... why do you always talk to me like that, Mother?
 **Yoshihide:** Whenever you do that, it hurts... it hurts right here even though I don't bleed. Like you're stabbing me.
-**Dihui Star:** So...
-**Dihui Star:** ... does that make you feel miserable?
+**Gwiazda Mądrości Ziemi:** So...
+**Gwiazda Mądrości Ziemi:** ... does that make you feel miserable?
 **Yoshihide:** ... Huh?
-**Dihui Star:** My life has been nothing but an unending stream of misery ever since you happened. Did you know that?
+**Gwiazda Mądrości Ziemi:** My life has been nothing but an unending stream of misery ever since you happened. Did you know that?
 **Yoshihide:** .......
-**Dihui Star:** Go ahead, answer me.
+**Gwiazda Mądrości Ziemi:** Go ahead, answer me.
 **Yoshihide:** I kno— I know.
-**Dihui Star:** Good. Don't you ever forget that.
-**Dihui Star:** Don't forget that you're the weight tied to my ankle. *You* dragged me down here.
-**Dihui Star:** And you have the nerve to whine about some... mean *words*?
+**Gwiazda Mądrości Ziemi:** Good. Don't you ever forget that.
+**Gwiazda Mądrości Ziemi:** Don't forget that you're the weight tied to my ankle. *You* dragged me down here.
+**Gwiazda Mądrości Ziemi:** And you have the nerve to whine about some... mean *words*?
 **Yoshihide:** Ah...
-**Dihui Star:** ... When did I permit you to look at my face? Look away!
+**Gwiazda Mądrości Ziemi:** ... When did I permit you to look at my face? Look away!
 **Yoshihide:** Sorry.
 **Yoshihide:** I won't look at your face without your permission, Mother. I won't complain about hurting, either. I'm sorry...
 **Yoshihide:** I'm sorry...
 **Ryōshū:** None of you has changed one bit since the last time I saw you. And that is so... satisfying to watch.
 **Ryōshū:** All you ever know to do is blame everyone else for your miseries while never trying to change yourselves.
 **Ryōshū:** No wonder none of you ever managed to leave the House of Spiders, that quagmire of a place.
-**Dihui Star:** Quagmire...
-**Dihui Star:** I don't disagree.
-**Dihui Star:** The only way to be free... is never to have been caught in it to begin with.
-**Dihui Star:** For you and me both.
+**Gwiazda Mądrości Ziemi:** Quagmire...
+**Gwiazda Mądrości Ziemi:** I don't disagree.
+**Gwiazda Mądrości Ziemi:** The only way to be free... is never to have been caught in it to begin with.
+**Gwiazda Mądrości Ziemi:** For you and me both.
 The Pinky Nursefather let out a wry laughter as she muttered.
-**Dihui Star:** Besides, we are no strangers, you and I. We've lived under the same roof for years, haven't we?
-**Dihui Star:** I don't know about the other Nursefathers, but... I can see right through your mind.
-**Dihui Star:** Perhaps... for you, hiding that child inside that safe may have seemed like the best plan at the time.
+**Gwiazda Mądrości Ziemi:** Besides, we are no strangers, you and I. We've lived under the same roof for years, haven't we?
+**Gwiazda Mądrości Ziemi:** I don't know about the other Nursefathers, but... I can see right through your mind.
+**Gwiazda Mądrości Ziemi:** Perhaps... for you, hiding that child inside that safe may have seemed like the best plan at the time.
 **Ryōshū:** ...!
-**Dihui Star:** What a tight space you've squeezed her into. A hole so small that only a child could have ever hoped to fit inside.
+**Gwiazda Mądrości Ziemi:** What a tight space you've squeezed her into. A hole so small that only a child could have ever hoped to fit inside.
 **Ryōshū:** .......
 **Ryōshū:** What... did you say?
 The Pinky Nursefather smote down upon Ryōshū's sword, holding it in place.
-**Dihui Star:** You dare swing that thing at me, presumptuous fool?
-**Dihui Star:** If you're serious about this, do unsheathe the sword as you did then.
-**Dihui Star:** You're nothing if you've no heart to do even that.
+**Gwiazda Mądrości Ziemi:** You dare swing that thing at me, presumptuous fool?
+**Gwiazda Mądrości Ziemi:** If you're serious about this, do unsheathe the sword as you did then.
+**Gwiazda Mądrości Ziemi:** You're nothing if you've no heart to do even that.
 **Ryōshū:** Aagh...
-**Dihui Star:** You always make that same face whenever I hurt you.
+**Gwiazda Mądrości Ziemi:** You always make that same face whenever I hurt you.
 **Ryōshū:** Why do you... Why do you always...
 **Ryōshū:** ... lk to... me like...
-**Dihui Star:** On the day you swung that sword with such abandon...
-**Dihui Star:** ... you left a rather nasty wound on me.
+**Gwiazda Mądrości Ziemi:** On the day you swung that sword with such abandon...
+**Gwiazda Mądrości Ziemi:** ... you left a rather nasty wound on me.
 **Ryōshū:** "Whatever this blade cut once... will become cut again in its presence."
 **Ryōshū:** "A wound that once healed shall reopen... and the prosthetics that replaced the limbs shall fall away and reveal the old amputations as their mechanical joints come apart."
-**Dihui Star:** ......
+**Gwiazda Mądrości Ziemi:** ......
 **Ryōshū:** That was supposed to be the absolute rule of this blade. A rule without exceptions. You told me that this power demands the sacrifice of memories—the truest proof that it is real.
-**Dihui Star:** Well... when has the discussion of truths and lies ever meant anything?
+**Gwiazda Mądrości Ziemi:** Well... when has the discussion of truths and lies ever meant anything?
 
 ### Etap 9-34 · Do Domu
 
@@ -2785,8 +2785,8 @@ The Pinky Nursefather smote down upon Ryōshū's sword, holding it in place.
 **Rien:** I understand why they might have placed you in third place, but I hope you won't lose heart over it.
 **Rien:** Because when it comes to killing, Yoshihide... you're in a class beyond the first and second ranks.
 **Ryōshū:** I don't... give a shit...
-**Sora:** Mister... Rien...
-**Sora:** Can you share the code... to Zenon's Tortoise Spiral with them...? They're... they're good, kind people. They saved me... when the ceiling caved in on... me...
+**Muszla:** Mister... Rien...
+**Muszla:** Can you share the code... to Zenon's Tortoise Spiral with them...? They're... they're good, kind people. They saved me... when the ceiling caved in on... me...
 **Rien:** Is that so? All right.
 **Rien:** The Spirals all share the same password. Which is...
 **Rien:** ... obviously, your birthday, sweetheart. Even on that day, I'd bought a cake as the Prescript ordered me to, because I couldn't think of any gift that'd make you happy...
@@ -3097,7 +3097,7 @@ Sinclair paused for a moment, then...
 **Yi Sang:** Toys are imbued with meaning only when they are played with.
 **Yi Sang:** Thus, one must come to wonder—why have they kept these untouched in their packaging, in a way that seems to hamper even the purpose of detached admiration?
 **Moses:** ... An object's purpose is often determined by its owner. As it stands now, it seems that the "purpose" is to display the goods, nothing more.
-**Old-model TV** (*The House of Spiders*): ♬Leaping across rooftops of the City♬
+**Old-model TV** (*Dom Pająków*): ♬Leaping across rooftops of the City♬
 **Old-model TV:** ♬To protect its peace and safety♬
 **Vespa:** Do you hear that?
 **Ezra:** Eh? What, the song?
@@ -3209,7 +3209,7 @@ Some time prior to the group's entry into the Backdoor portal...
 **Moses:** Well, I'm sure you've been monitoring the situation here, Manager Dante. So...
 **Moses:** ... please proceed according to plan.
 
-### Etap 9-39 · Wskazujący
+### Etap 9-39 · Wskaziciel
 
 *— Przed walką —*
 
@@ -3402,15 +3402,15 @@ The visions slowly lift from us like dissipating mist...
 **Ren:** I present before you, Yoshihide... and your companions... a choice.
 **Ren:** The Golden Boughs... and the child. If you could return with only one of the two...
 **Ren:** ... which would you choose?
-**Dihui Star:** You're becoming more and more like me.
+**Gwiazda Mądrości Ziemi:** You're becoming more and more like me.
 **Yoshihide:** ... Do I have a choice? I am your blood, after all.
 **???:** .......
 **???:** ... Bya!
-**Dihui Star:** .......
-**Dihui Star:** So, she's the child.
+**Gwiazda Mądrości Ziemi:** .......
+**Gwiazda Mądrości Ziemi:** So, she's the child.
 **Rien:** Yes, indeed. A child of your blood... a very precious child.
 **Rien:** Her aptitude, her ability to "sense" the flow of time is... impossibly precise. She makes you look downright dull in comparison, Dihui Star.
-**Dihui Star:** .......
+**Gwiazda Mądrości Ziemi:** .......
 **Rien:** For now, we're going to give her enough room to perceive and experience "time" as she interacts with the world in her own way.
 **Valencina:** Ugh... It's gonna take forever before she's even remotely useful, then.
 **Callisto:** Fuhu... the more care we put into hammering and chiseling this material, the worthier shall it become.
@@ -3425,44 +3425,44 @@ The visions slowly lift from us like dissipating mist...
 **Callisto:** I would appreciate it if you would keep your comments on my naming sense to yourself, Valencina.
 **???:** ... Mya!
 **Matthias:** Look at 'er... Looks to me she's a fan of the name Yoshihide. Then it is decided! You're gonna be Yoshihide from now on, Yoshihide!
-**Dihui Star:** .......
+**Gwiazda Mądrości Ziemi:** .......
 **Rien:** You take care of her for a while, Dihui Star.
-**Dihui Star:** Why does it have to be... me?
+**Gwiazda Mądrości Ziemi:** Why does it have to be... me?
 **Rien:** Well, because she is of your blood. She's a near-carbon copy of you... save for her eyes.
-**Dihui Star:** You know that's not what I'm asking. I'm asking why it had to be—!
+**Gwiazda Mądrości Ziemi:** You know that's not what I'm asking. I'm asking why it had to be—!
 **Rien:** ... To us, who are discarded here, nothing has less meaning than the question of "why."
 **Matthias:** Yoooo, are you guys seeing this? See how she picked up that little rattle?
 **Valencina:** Hah... Is she still on about that? Never tired of bitching, are you?
-**Dihui Star:** ... Says the reprobate mongrel who's fallen out of favor with her own Famiglia. Another word out of your mouth, and I'll...
+**Gwiazda Mądrości Ziemi:** ... Says the reprobate mongrel who's fallen out of favor with her own Famiglia. Another word out of your mouth, and I'll...
 **Matthias:** Guys, guys! Don't fight! Not before we place our bets! And you—aren't you gonna stop 'em?
 **Rien:** Hm...
 **Rien:** This is how we will be entangled. Every blow, every bickering a pull that brings us closer and closer... The intertwining of our bond and karma completes the web that is the House of Spiders.
 **Rien:** It is now time for us each to do our best for this precious child that has finally been given to us.
-**Dihui Star:** .......
+**Gwiazda Mądrości Ziemi:** .......
 **???:** ... Ma!
-**Dihui Star:** You...
+**Gwiazda Mądrości Ziemi:** You...
 **???:** ... Bya!
-**Dihui Star:** ... This is my first and final request to you: don't become like me.
-**Dihui Star:** Before you came to me, I... knew nothing but freedom and comfort in a world that belonged only to me.
-**Dihui Star:** Until they broke into my world, dragged me out of there, and cast me into this gutter.
-**Dihui Star:** And then you happened.
-**Dihui Star:** Wrinkles covered my skin like a crumpled blanket, and I realized I had become irreversibly damaged.
-**Dihui Star:** As you grow up, so will my misery...
-**Dihui Star:** ... until I am nothing but a wrinkled, shriveled-up husk.
-**Dihui Star:** A husk that existed only to birth you into this world...
-**Dihui Star:** That is why you must never become like me.
-**Dihui Star:** The more our likeness grows, the clearer it will become that I am but a source of nourishment for you to feed upon. I will be sucked dry to wither and shrink into insignificance...
-**Dihui Star:** So don't you dare become like me.
-**Dihui Star:** Okay?
+**Gwiazda Mądrości Ziemi:** ... This is my first and final request to you: don't become like me.
+**Gwiazda Mądrości Ziemi:** Before you came to me, I... knew nothing but freedom and comfort in a world that belonged only to me.
+**Gwiazda Mądrości Ziemi:** Until they broke into my world, dragged me out of there, and cast me into this gutter.
+**Gwiazda Mądrości Ziemi:** And then you happened.
+**Gwiazda Mądrości Ziemi:** Wrinkles covered my skin like a crumpled blanket, and I realized I had become irreversibly damaged.
+**Gwiazda Mądrości Ziemi:** As you grow up, so will my misery...
+**Gwiazda Mądrości Ziemi:** ... until I am nothing but a wrinkled, shriveled-up husk.
+**Gwiazda Mądrości Ziemi:** A husk that existed only to birth you into this world...
+**Gwiazda Mądrości Ziemi:** That is why you must never become like me.
+**Gwiazda Mądrości Ziemi:** The more our likeness grows, the clearer it will become that I am but a source of nourishment for you to feed upon. I will be sucked dry to wither and shrink into insignificance...
+**Gwiazda Mądrości Ziemi:** So don't you dare become like me.
+**Gwiazda Mądrości Ziemi:** Okay?
 **Yoshihide:** ... *puff*
-**Dihui Star:** .......
-**Dihui Star:** Have you started smoking?
+**Gwiazda Mądrości Ziemi:** .......
+**Gwiazda Mądrości Ziemi:** Have you started smoking?
 **Yoshihide:** Yeah.
-**Dihui Star:** ... Give me a light.
-**Dihui Star:** The day you returned home after receiving those combat ocular augmentations...
-**Dihui Star:** ... and stared at me with red eyes that are just like my own, I came to realize, with horror...
-**Dihui Star:** You're becoming like me.
-**Dihui Star:** You revolting thing.
+**Gwiazda Mądrości Ziemi:** ... Give me a light.
+**Gwiazda Mądrości Ziemi:** The day you returned home after receiving those combat ocular augmentations...
+**Gwiazda Mądrości Ziemi:** ... and stared at me with red eyes that are just like my own, I came to realize, with horror...
+**Gwiazda Mądrości Ziemi:** You're becoming like me.
+**Gwiazda Mądrości Ziemi:** You revolting thing.
 **Yoshihide:** ... Can't really help it.
 **Yoshihide:** I'm your kid, after all.
 **Ryōshū:** I'm not in the mood to play along with your riddles.
@@ -3471,43 +3471,43 @@ The visions slowly lift from us like dissipating mist...
 **Ryōshū:** Bring her to me.
 **Ryōshū:** I'll talk to her, and if she wouldn't listen, I'll split her vertically from her throat.
 **Ryōshū:** And if that still doesn't do the trick, I will crush the Nursefathers' heads one by one until someone breaks and talks. Believe me, I will.
-**Dihui Star:** Heads can be decapitated, tongues can be sliced off, faces can be ground to mulch, and limbs can be amputated, but...
-**Dihui Star:** ... this, you cannot sever.
-**Dihui Star:** It really is stubborn, isn't it? This thread.
-**Dihui Star:** I agree.
+**Gwiazda Mądrości Ziemi:** Heads can be decapitated, tongues can be sliced off, faces can be ground to mulch, and limbs can be amputated, but...
+**Gwiazda Mądrości Ziemi:** ... this, you cannot sever.
+**Gwiazda Mądrości Ziemi:** It really is stubborn, isn't it? This thread.
+**Gwiazda Mądrości Ziemi:** I agree.
 **Ryōshū:** .......
-**Dihui Star:** Invisible, intangible, yet doggedly existent...
-**Dihui Star:** ... and utterly inseverable.
+**Gwiazda Mądrości Ziemi:** Invisible, intangible, yet doggedly existent...
+**Gwiazda Mądrości Ziemi:** ... and utterly inseverable.
 The Nursefather raises her hand, lifting the red thread tethering her and Ryōshū together.
 When her hand touches it, the thread becomes clearly visible, as though it has always been there.
-**Dihui Star:** But if that's the only thing you're hanging onto...
-**Dihui Star:** If the only thing tying you to this place...
-**Dihui Star:** ... is that single thread...
-**Dihui Star:** Wouldn't it be better for you to sever it away?
-**Dihui Star:** I'm telling you this, because unlike the other Nursefathers, we are related by blood.
-**Dihui Star:** In other words, I'm giving you a chance to be free.
-**Dihui Star:** Because I know the inescapable end you will meet now that you've returned here.
-**Dihui Star:** ... Unless you were to sever that thread before delving deeper into the House, that is.
-**Dihui Star:** This is your way out, a way to save yourself from a terrible fate.
-**Dihui Star:** Or...
-**Dihui Star:** ... are the Golden Boughs really that important to you?
-**Dihui Star:** ... What was their answer to my question, Ren?
+**Gwiazda Mądrości Ziemi:** But if that's the only thing you're hanging onto...
+**Gwiazda Mądrości Ziemi:** If the only thing tying you to this place...
+**Gwiazda Mądrości Ziemi:** ... is that single thread...
+**Gwiazda Mądrości Ziemi:** Wouldn't it be better for you to sever it away?
+**Gwiazda Mądrości Ziemi:** I'm telling you this, because unlike the other Nursefathers, we are related by blood.
+**Gwiazda Mądrości Ziemi:** In other words, I'm giving you a chance to be free.
+**Gwiazda Mądrości Ziemi:** Because I know the inescapable end you will meet now that you've returned here.
+**Gwiazda Mądrości Ziemi:** ... Unless you were to sever that thread before delving deeper into the House, that is.
+**Gwiazda Mądrości Ziemi:** This is your way out, a way to save yourself from a terrible fate.
+**Gwiazda Mądrości Ziemi:** Or...
+**Gwiazda Mądrości Ziemi:** ... are the Golden Boughs really that important to you?
+**Gwiazda Mądrości Ziemi:** ... What was their answer to my question, Ren?
 **Ren:** ... They gave none, Master. It may be that they wish to claim both—
-**Dihui Star:** No.
-**Dihui Star:** Vengeance has narrowed her vision to all other matters... it's as simple as that.
-**Dihui Star:** She knew returning to this den of Spiders would bind her in its webs, yet she was foolish enough to do so...
-**Dihui Star:** What other explanation could there be?
+**Gwiazda Mądrości Ziemi:** No.
+**Gwiazda Mądrości Ziemi:** Vengeance has narrowed her vision to all other matters... it's as simple as that.
+**Gwiazda Mądrości Ziemi:** She knew returning to this den of Spiders would bind her in its webs, yet she was foolish enough to do so...
+**Gwiazda Mądrości Ziemi:** What other explanation could there be?
 **Ryōshū:** You... won't understand.
 **Ryōshū:** Someone like you who has done nothing but blame me for your miseries...
 **Ryōshū:** ... and trembled with resentment whenever I called upon you.
 **Ryōshū:** So, I've kept that word buried all my life. The word that I would've used to call upon you.
-**Dihui Star:** .......
+**Gwiazda Mądrości Ziemi:** .......
 **Ryōshū:** You couldn't even handle me—or anyone, really—calling you that. So much so that you'd—
-**Dihui Star:** ... No.
-**Dihui Star:** Because the echoes of that word carry...
-**Dihui Star:** ... nothing but misery for me.
+**Gwiazda Mądrości Ziemi:** ... No.
+**Gwiazda Mądrości Ziemi:** Because the echoes of that word carry...
+**Gwiazda Mądrości Ziemi:** ... nothing but misery for me.
 **Ryōshū:** .......
-**Dihui Star:** Is that why you brought that child here?
+**Gwiazda Mądrości Ziemi:** Is that why you brought that child here?
 **???:** ... mmy!
 **???:** It's Mommy!
 
@@ -3588,11 +3588,11 @@ When her hand touches it, the thread becomes clearly visible, as though it has a
 
 #### Corridor of the Pinky
 
-**Dihui Star:** The first encounter with that child...
-**Dihui Star:** ... has revealed so much to you, so suddenly.
-**Dihui Star:** You found all the things you'd missed out on.
-**Dihui Star:** All the things you've longed for in the fathoms of your heart.
-**Dihui Star:** Your first rebellion was over that child, wasn't it?
+**Gwiazda Mądrości Ziemi:** The first encounter with that child...
+**Gwiazda Mądrości Ziemi:** ... has revealed so much to you, so suddenly.
+**Gwiazda Mądrości Ziemi:** You found all the things you'd missed out on.
+**Gwiazda Mądrości Ziemi:** All the things you've longed for in the fathoms of your heart.
+**Gwiazda Mądrości Ziemi:** Your first rebellion was over that child, wasn't it?
 **Ryōshū:** That's why you were all so content with just letting it happen.
 **Ryōshū:** Because I was your sword, and a sword needs a scabbard—no, a fetter to keep it bound.
 **Araya:** Mommy...
@@ -3600,73 +3600,73 @@ When her hand touches it, the thread becomes clearly visible, as though it has a
 #### Ryōshū and Araya's Room, Past
 
 **Yoshihide:** Not this kid. Don't you dare mess with her.
-**Dihui Star:** Why... are you trying to make another thing... like yourself?
+**Gwiazda Mądrości Ziemi:** Why... are you trying to make another thing... like yourself?
 **Yoshihide:** I'm not.
 **Yoshihide:** I'm gonna make sure that this kid gets all the things I didn't get to experience... and more.
-**Dihui Star:** One day, you'll come to understand, too.
-**Dihui Star:** You will realize that you are inviting ruin into your own life by taking that *thing* under your wing.
-**Dihui Star:** Then you'll know too... what it's like to be bound by a fetter.
-**Dihui Star:** And when you feel it locking around your feet, dragging you down... I'll have a good laugh at your expense until I am gasping for air.
-**Dihui Star:** We'll be like two shriveling carcasses, laughing it all away.
+**Gwiazda Mądrości Ziemi:** One day, you'll come to understand, too.
+**Gwiazda Mądrości Ziemi:** You will realize that you are inviting ruin into your own life by taking that *thing* under your wing.
+**Gwiazda Mądrości Ziemi:** Then you'll know too... what it's like to be bound by a fetter.
+**Gwiazda Mądrości Ziemi:** And when you feel it locking around your feet, dragging you down... I'll have a good laugh at your expense until I am gasping for air.
+**Gwiazda Mądrości Ziemi:** We'll be like two shriveling carcasses, laughing it all away.
 
 #### Corridor of the Pinky
 
-**Dihui Star:** You now understand the meaning of those words, don't you?
-**Dihui Star:** The chains of the fetter that bind you here remain unbroken, whether you remember it or not.
-**Dihui Star:** The inability to exist in the present because of the past that binds... Why, it is indeed an ineffable agony.
+**Gwiazda Mądrości Ziemi:** You now understand the meaning of those words, don't you?
+**Gwiazda Mądrości Ziemi:** The chains of the fetter that bind you here remain unbroken, whether you remember it or not.
+**Gwiazda Mądrości Ziemi:** The inability to exist in the present because of the past that binds... Why, it is indeed an ineffable agony.
 **Ryōshū:** All that you people wanted was nothing more than a docile, obedient beast.
 **Ryōshū:** And when you realized that all the beatings were no longer enough to break the animal into obedience, you sought to put her on a leash.
 **Ryōshū:** You couldn't risk her embracing her beasthood, lest she abandon her home for the wilderness.
 **Ryōshū:** After all, you needed that animal to return at a tug of its leash and cut down anyone the House wanted dead.
-**Dihui Star:** But it worked... didn't it?
-**Dihui Star:** That's how fetters work.
+**Gwiazda Mądrości Ziemi:** But it worked... didn't it?
+**Gwiazda Mądrości Ziemi:** That's how fetters work.
 **Ryōshū:** Don't you dare put this on the kid.
 **Ryōshū:** You were the one who egged me on to begin with.
 
 #### Ryōshū and Araya's Room, Past
 
-**Dihui Star:** You've already picked up on it, haven't you? That the child is not long for this world.
+**Gwiazda Mądrości Ziemi:** You've already picked up on it, haven't you? That the child is not long for this world.
 **Yoshihide:** .......
-**Dihui Star:** So, about the extermination mission you are to embark on in a few days.
-**Dihui Star:** Rien will call for a consensus,
-**Dihui Star:** and every Nursefather, myself included, will vote unanimously in favor of...
-**Dihui Star:** ... letting you unsheathe that sword.
-**Dihui Star:** Here's something for you to consider: you couldn't possibly hope to escape this place without using that sword.
+**Gwiazda Mądrości Ziemi:** So, about the extermination mission you are to embark on in a few days.
+**Gwiazda Mądrości Ziemi:** Rien will call for a consensus,
+**Gwiazda Mądrości Ziemi:** and every Nursefather, myself included, will vote unanimously in favor of...
+**Gwiazda Mądrości Ziemi:** ... letting you unsheathe that sword.
+**Gwiazda Mądrości Ziemi:** Here's something for you to consider: you couldn't possibly hope to escape this place without using that sword.
 **Yoshihide:** Why... are you telling me any of this?
-**Dihui Star:** Because I'm tired of being around you.
-**Dihui Star:** I'm sure the feeling is mutual.
+**Gwiazda Mądrości Ziemi:** Because I'm tired of being around you.
+**Gwiazda Mądrości Ziemi:** I'm sure the feeling is mutual.
 **Yoshihide:** Dihui Star, you...
 **Yoshihide:** All along, you've wanted to make me suffer to the bitter end, haven't you?
-**Dihui Star:** Yoshihide, it...
-**Dihui Star:** It never stops.
-**Dihui Star:** The sound of the fetter around my feet, rusted and heavy... How it clinks and rattles...
-**Dihui Star:** And the sickening sound of a butterfly tearing itself apart as it thrashes to escape the entangling webs... It's wings ripping, its body and limbs contorting and bending back...
-**Dihui Star:** It never stops... Oh, this noise... this horrible, cracking noise...
-**Dihui Star:** Rien? Where are you?
-**Dihui Star:** Why can't you let me be free?
+**Gwiazda Mądrości Ziemi:** Yoshihide, it...
+**Gwiazda Mądrości Ziemi:** It never stops.
+**Gwiazda Mądrości Ziemi:** The sound of the fetter around my feet, rusted and heavy... How it clinks and rattles...
+**Gwiazda Mądrości Ziemi:** And the sickening sound of a butterfly tearing itself apart as it thrashes to escape the entangling webs... It's wings ripping, its body and limbs contorting and bending back...
+**Gwiazda Mądrości Ziemi:** It never stops... Oh, this noise... this horrible, cracking noise...
+**Gwiazda Mądrości Ziemi:** Rien? Where are you?
+**Gwiazda Mądrości Ziemi:** Why can't you let me be free?
 **Yoshihide:** ... Stop...
-**Dihui Star:** I caught her. I caught the thing none of you could stop, so—
+**Gwiazda Mądrości Ziemi:** I caught her. I caught the thing none of you could stop, so—
 **Yoshihide:** Shut up!
 
 #### Corridor of the Pinky
 
-**Dihui Star:** Once you've spent enough time snared by the web...
-**Dihui Star:** ... you end up surrendering yourself to the fate of a mere observer.
-**Dihui Star:** Just as how...
-**Dihui Star:** ... when you tried to take a step forward, the inseverable, innumerable clew of spider silk...
-**Dihui Star:** ... bound your feet.
-**Dihui Star:** ... -ou...
-**Dihui Star:** ... -ou...
-**Dihui Star:** ... Canno- be f-ee -rom -ere... wi-hou-...
-**Dihui Star:** ... wi-hou- -evering... -he spi-er's --read...
+**Gwiazda Mądrości Ziemi:** Once you've spent enough time snared by the web...
+**Gwiazda Mądrości Ziemi:** ... you end up surrendering yourself to the fate of a mere observer.
+**Gwiazda Mądrości Ziemi:** Just as how...
+**Gwiazda Mądrości Ziemi:** ... when you tried to take a step forward, the inseverable, innumerable clew of spider silk...
+**Gwiazda Mądrości Ziemi:** ... bound your feet.
+**Gwiazda Mądrości Ziemi:** ... -ou...
+**Gwiazda Mądrości Ziemi:** ... -ou...
+**Gwiazda Mądrości Ziemi:** ... Canno- be f-ee -rom -ere... wi-hou-...
+**Gwiazda Mądrości Ziemi:** ... wi-hou- -evering... -he spi-er's --read...
 **Yoshihide:** .......
-**Dihui Star:** That is how you've finally come to accept the truth in your heart.
-**Dihui Star:** The truth that you wanted to tear everything away and begin anew...
-**Dihui Star:** That ember of an idea is what started the conflagration that consumed you.
+**Gwiazda Mądrości Ziemi:** That is how you've finally come to accept the truth in your heart.
+**Gwiazda Mądrości Ziemi:** The truth that you wanted to tear everything away and begin anew...
+**Gwiazda Mądrości Ziemi:** That ember of an idea is what started the conflagration that consumed you.
 **Ryōshū:** No.
-**Dihui Star:** Such adamant denial... coming from someone who went on for quite a while without ever remembering this place.
+**Gwiazda Mądrości Ziemi:** Such adamant denial... coming from someone who went on for quite a while without ever remembering this place.
 **Ryōshū:** I never stopped thinking about it.
-**Dihui Star:** How about this, then? In return for the child, would you snap those Golden Boughs with your own hands?
+**Gwiazda Mądrości Ziemi:** How about this, then? In return for the child, would you snap those Golden Boughs with your own hands?
 **Ryōshū:** I don't know what you did to stitch that hateful tongue back in your mouth,
 **Ryōshū:** but if you won't tell me where Araya is right now,
 **Ryōshū:** this time, I'll cut everything up...
@@ -3675,7 +3675,7 @@ When her hand touches it, the thread becomes clearly visible, as though it has a
 *— Po walce —*
 
 **Ryōshū:** .......
-**Dihui Star:** What's the matter, hmm?
+**Gwiazda Mądrości Ziemi:** What's the matter, hmm?
 **Ryōshū:** You sheathed your sword in anticipation of my next attack.
 **Ryōshū:** What is this?
 **Ryōshū:** You've never been particularly keen on Iaidō.
@@ -3683,40 +3683,40 @@ When her hand touches it, the thread becomes clearly visible, as though it has a
 **Ryōshū:** that to put yourself at such a risk in the middle of a fight is tantamount to suicide.
 The Nursefather's blade bursts out of its sheath, drawing an erratic arc in the air.
 **Ryōshū:** ...!
-**Dihui Star:** Yes, it's...
-**Dihui Star:** ... a new habit of mine. After every flurry, I'm compelled to sheathe my sword.
-**Dihui Star:** Because sometimes, there are flashes when I lose all sense of where I am.
-**Dihui Star:** It happens like an unpredictable, uncontrollable calamity.
-**Dihui Star:** When it does, I simply... wait it out.
-**Dihui Star:** I wait, and I wait... and then it's over.
-**Dihui Star:** A bad habit formed in anticipation of these flashes.
+**Gwiazda Mądrości Ziemi:** Yes, it's...
+**Gwiazda Mądrości Ziemi:** ... a new habit of mine. After every flurry, I'm compelled to sheathe my sword.
+**Gwiazda Mądrości Ziemi:** Because sometimes, there are flashes when I lose all sense of where I am.
+**Gwiazda Mądrości Ziemi:** It happens like an unpredictable, uncontrollable calamity.
+**Gwiazda Mądrości Ziemi:** When it does, I simply... wait it out.
+**Gwiazda Mądrości Ziemi:** I wait, and I wait... and then it's over.
+**Gwiazda Mądrości Ziemi:** A bad habit formed in anticipation of these flashes.
 **Ryōshū:** I don't give a shit about what new little habits you've been picking up.
 **Ryōshū:** Why would you use a technique like that now...?
-**Dihui Star:** To teach you anew upon your return. It is us Nursefathers' duties to educate you in the way of the blade.
-**Dihui Star:** Because unlike you, I remember *everything*.
+**Gwiazda Mądrości Ziemi:** To teach you anew upon your return. It is us Nursefathers' duties to educate you in the way of the blade.
+**Gwiazda Mądrości Ziemi:** Because unlike you, I remember *everything*.
 **Ryōshū:** ... I've already made myself clear,
 **Ryōshū:** that I've neither let go nor forgotten it.
 **Ryōshū:** Give me my daughter back.
 **Ryōshū:** Araya, she...
 **Ryōshū:** ... she's good at hiding, but...
 **Ryōshū:** I know she doesn't like being in the dark...
-**Dihui Star:** ... Hah.
+**Gwiazda Mądrości Ziemi:** ... Hah.
 The Pinky Nursefather hesitated, and a cry of pain escaped from her lips.
-**Dihui Star:** .......
-**Dihui Star:** It's happening again. I can't see a thing...
-**Dihui Star:** Nothing at all...
+**Gwiazda Mądrości Ziemi:** .......
+**Gwiazda Mądrości Ziemi:** It's happening again. I can't see a thing...
+**Gwiazda Mądrości Ziemi:** Nothing at all...
 She stumbles as though an invisible, intangible force has taken over her.
 **Ryōshū:** ...!
-**Dihui Star:** ...!
-**Dihui Star:** Gah...
+**Gwiazda Mądrości Ziemi:** ...!
+**Gwiazda Mądrości Ziemi:** Gah...
 Her veil flutters to the ground with the gentle rustling of soft fabric.
 And I see a face that much resembles Ryōshū's, only wrinkled and older.
 **Ryōshū:** Hah... at last, I finally get to see it.
 **Ryōshū:** You've never once allowed me to see your face.
 **Ryōshū:** Because you wanted to hide that face from the world—the face that shriveled because of me.
-**Dihui Star:** No...
-**Dihui Star:** I wear this veil because...
-**Dihui Star:** ... I want to see the world through a haze.
+**Gwiazda Mądrości Ziemi:** No...
+**Gwiazda Mądrości Ziemi:** I wear this veil because...
+**Gwiazda Mądrości Ziemi:** ... I want to see the world through a haze.
 
 ### Etap 9-42 · Bilet
 
@@ -4313,7 +4313,7 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 **Rodion:** They oughta be doing fine, right? I mean, things were pretty peachy for us too... right up until what happened to Greg.
 **Vergilius:** Hmm...
 
-### Etap 9-46 · Oczekiwanie
+### Etap 9-46 · Czekanie
 
 *— Przed walką —*
 
@@ -4355,8 +4355,8 @@ The blade then unravels into a single thread in her hand.
 **Ryōshū:** Each with a different measure of affection,
 **Callisto:** Now, please take this lesson to your heart: Upon the rock of knowledge are beauty and strength built—your study of aesthetics begins now, Yoshihide, so you may one day create a gallery of your own.
 **Ryōshū:** Each with their own portion of care.
-**Dihui Star:** Don't you dare smile.
-**Dihui Star:** I suffer in such misery—it's only fair that you suffer too.
+**Gwiazda Mądrości Ziemi:** Don't you dare smile.
+**Gwiazda Mądrości Ziemi:** I suffer in such misery—it's only fair that you suffer too.
 **Ryōshū:** In spite of it all, they were my parents.
 **Ryōshū:** A tiny life jerks and twists in my hands.
 **Ryōshū:** It relies on me, it welcomes me—its eyes follow every movement I make.
@@ -4401,26 +4401,26 @@ The blade then unravels into a single thread in her hand.
 #### Ryōshū's Room, Past
 
 **Yoshihide:** ... No.
-**Dihui Star:** "No?" Do you believe you can back out of this with a simple "no?"
-**Dihui Star:** I recall you bragging rather confidently that you had beaten that attitude out of her, Valencina. What happened?
+**Gwiazda Mądrości Ziemi:** "No?" Do you believe you can back out of this with a simple "no?"
+**Gwiazda Mądrości Ziemi:** I recall you bragging rather confidently that you had beaten that attitude out of her, Valencina. What happened?
 **Valencina:** Hah! Hello, the brat's practically *cut* from your cloth, you know.
 **Valencina:** Must've gotten that nasty bit from you.
 **Matthias:** C'mon, guys. The kid's right here, you know?
-**Dihui Star:** ... Rien, give me that.
+**Gwiazda Mądrości Ziemi:** ... Rien, give me that.
 **Rien:** …….
 **Valencina:** Still don't know your way around Rien?
 **Valencina:** That crazy bitch won't even lift a finger unless you name exactly what you need.
-**Dihui Star:** ... Give me Zenon's Tortoise Spiral.
+**Gwiazda Mądrości Ziemi:** ... Give me Zenon's Tortoise Spiral.
 **Rien:** Mm. Here you go.
-**Dihui Star:** …….
+**Gwiazda Mądrości Ziemi:** …….
 **Yoshihide:** …!
 **Yoshihide:** Saru!!
-**Dihui Star:** You know how to unlock it, yes?
-**Dihui Star:** You will get the password once you return with the job done.
-**Dihui Star:** Delay, and Saru will die.
+**Gwiazda Mądrości Ziemi:** You know how to unlock it, yes?
+**Gwiazda Mądrości Ziemi:** You will get the password once you return with the job done.
+**Gwiazda Mądrości Ziemi:** Delay, and Saru will die.
 **Yoshihide:** …….
-**Dihui Star:** Do you understand what it means to die?
-**Dihui Star:** What it means to cut deep enough to kill?
+**Gwiazda Mądrości Ziemi:** Do you understand what it means to die?
+**Gwiazda Mądrości Ziemi:** What it means to cut deep enough to kill?
 **Ryōshū:** I know precisely how and where to stab to snuff out a life with a single thrust.
 **Ryōshū:** All thanks to the innumerable hours I've spent practicing on targets, dummies, manikins, and chunks of flesh.
 **Target of the House of Spiders** (*???*): Hrrk...!
@@ -4433,12 +4433,12 @@ The blade then unravels into a single thread in her hand.
 #### Corridor of the Pinky, Past
 
 **Yoshihide:** ... The password. Now.
-**Dihui Star:** ... Did you cut the target down?
-**Dihui Star:** It's only been... 2 hours.
+**Gwiazda Mądrości Ziemi:** ... Did you cut the target down?
+**Gwiazda Mądrości Ziemi:** It's only been... 2 hours.
 **Yoshihide:** ... The password.
-**Dihui Star:** How did you get past the Fixers who were guarding the target?
+**Gwiazda Mądrości Ziemi:** How did you get past the Fixers who were guarding the target?
 **Yoshihide:** Cut them all dead. Doesn't matter how.
-**Dihui Star:** …….
+**Gwiazda Mądrości Ziemi:** …….
 **Ryōshū:** She was staring me down with a peculiar look in her eyes, and her mouth...
 **Ryōshū:** Her mouth opened with an equally inexplicable expression. Perhaps it was a laugh—or the opposite. I had no way of knowing it.
 **Ryōshū:** Saru was spared, as promised.
@@ -4716,10 +4716,10 @@ The blade then unravels into a single thread in her hand.
 
 #### Corridor of the Pinky, Past
 
-**Dihui Star:** ... Canno- be f-ee -rom -ere... wi-hou-...
-**Dihui Star:** ... wi-hou- -evering... -he spi-er's --read...
+**Gwiazda Mądrości Ziemi:** ... Canno- be f-ee -rom -ere... wi-hou-...
+**Gwiazda Mądrości Ziemi:** ... wi-hou- -evering... -he spi-er's --read...
 **Yoshihide:** ... No...
-**Dihui Star:** Guh...!
+**Gwiazda Mądrości Ziemi:** Guh...!
 **Yoshihide:** Araya...
 **Ryōshū:** It was supposed to be her head.
 **Ryōshū:** Perhaps it was out of some last dreg of pity still left in me that I didn't cut through her brain.
@@ -4764,28 +4764,28 @@ Soon, we realized she was trying to draw us in after her.
 
 **Ryōshū:** Wait...!
 **Ryōshū:** I... I know for certain, I'd sta—
-**Dihui Star:** I...
-**Dihui Star:** I had grown so sick... of this place.
+**Gwiazda Mądrości Ziemi:** I...
+**Gwiazda Mądrości Ziemi:** I had grown so sick... of this place.
 **Ryōshū:** I know.
 **Ryōshū:** You always said it was my fault that you were fettered to the House of Spiders.
-**Dihui Star:** What, are you saying it's not?
+**Gwiazda Mądrości Ziemi:** What, are you saying it's not?
 **Ryōshū:** *I* was the one who was being raised in this suffocating house. If anyone has the right to be resentful, it's me.
-**Dihui Star:** But you left! You freed yourself anyway!
-**Dihui Star:** You stepped out to the ground outside... and traveled to see the sky. The real sky.
+**Gwiazda Mądrości Ziemi:** But you left! You freed yourself anyway!
+**Gwiazda Mądrości Ziemi:** You stepped out to the ground outside... and traveled to see the sky. The real sky.
 **Ryōshū:** …….
 **Ryōshū:** I already cut you down with this sword back then.
 **Ryōshū:** So how come... you're still alive?
-**Dihui Star:** Are you sure? Did you make sure to pierce the sword clean through the heart?
-**Dihui Star:** Do you even have a single clear memory you can recall for certain?
-**Dihui Star:** If the memories themselves are gone, and all that's left is the *feeling* that you once had something to cherish...
-**Dihui Star:** How true could that feeling be?
-**Dihui Star:** Once something cannot be remembered anymore, its time is as good as lost.
-**Dihui Star:** Both the City and this house have become places where not a single soul has the heart to remember the child.
-**Dihui Star:** And that's how our story ends.
+**Gwiazda Mądrości Ziemi:** Are you sure? Did you make sure to pierce the sword clean through the heart?
+**Gwiazda Mądrości Ziemi:** Do you even have a single clear memory you can recall for certain?
+**Gwiazda Mądrości Ziemi:** If the memories themselves are gone, and all that's left is the *feeling* that you once had something to cherish...
+**Gwiazda Mądrości Ziemi:** How true could that feeling be?
+**Gwiazda Mądrości Ziemi:** Once something cannot be remembered anymore, its time is as good as lost.
+**Gwiazda Mądrości Ziemi:** Both the City and this house have become places where not a single soul has the heart to remember the child.
+**Gwiazda Mądrości Ziemi:** And that's how our story ends.
 **Ryōshū:** Maybe for me—but not for Araya.
 **Ryōshū:** She's still...
 **Ryōshū:** ... waiting for me.
-**Dihui Star:** Araya is waiting for no one!
+**Gwiazda Mądrości Ziemi:** Araya is waiting for no one!
 
 *— Po walce —*
 
@@ -4798,8 +4798,8 @@ A soft singing echoes in Ryōshū's ears.
 **???:** *Did Mommy leave because I couldn't wait out that one fleeting moment?*
 **Ryōshū:** Stop talking...
 Words mingle and tangle together, making it impossible to tell who is speaking to whom.
-**Dihui Star:** Your daughter has left you forever!
-**Dihui Star:** Just as you did!
+**Gwiazda Mądrości Ziemi:** Your daughter has left you forever!
+**Gwiazda Mądrości Ziemi:** Just as you did!
 **Ryōshū:** No doubt Araya will hide again.
 **Ryōshū:** And I'll be wandering again, searching for her.
 **Ryōshū:** We won't be able to meet for a very long time.
@@ -4811,9 +4811,9 @@ Words mingle and tangle together, making it impossible to tell who is speaking t
 **Ryōshū:** The tiny, cramped little space to which I never returned.
 **Ryōshū:** Left...? Never!
 Ryōshū lets out an anguished cry as she swings her sword once more.
-**Dihui Star:** …….
+**Gwiazda Mądrości Ziemi:** …….
 The Nursefather makes no move to avoid it, as though she's entrusting Ryōshū with the right to end her.
-**Dihui Star:** Which memory... did you carve away this time?
+**Gwiazda Mądrości Ziemi:** Which memory... did you carve away this time?
 **Ryōshū:** …….
 And finally, the Pinky Nursefather falls where she stands.
 The floor of the House of Spiders was cold and unyielding.
@@ -4892,11 +4892,11 @@ The floor of the House of Spiders was cold and unyielding.
 **Rien:** Hmm...
 **Rien:** The side effects must've kicked in.
 **Rien:** With all this unstable superposition of time, you're bound to experience them for life.
-**Dihui Star:** These threads hold nothing but pain, and they all lead back to you.
+**Gwiazda Mądrości Ziemi:** These threads hold nothing but pain, and they all lead back to you.
 **Rien:** Closing your eyes...
 **Rien:** ... won't stop the visions from flooding in.
 **Rien:** That's the nature of "time." It is inevitable.
-**Dihui Star:** Does that mean, if I follow these threads to where you are...
+**Gwiazda Mądrości Ziemi:** Does that mean, if I follow these threads to where you are...
 **Araya:** If I become a Nursefather... will I see her again?
 **Araya:** Even now, the wait has not stopped.
 **Rien:** Of course. My sweet daughter *will* come home.
@@ -4925,14 +4925,14 @@ The floor of the House of Spiders was cold and unyielding.
 **Araya:** Where did you go?!
 **Yoshihide:** …….
 **Yoshihide:** …….
-**Dihui Star:** And...
+**Gwiazda Mądrości Ziemi:** And...
 
 #### LCE Research Team Laboratory
 
 **Ryōshū:** You...
 **Ryōshū:** ... Crawling back to the House of Spiders... with that, huh?
-**Dihui Star:** And once it became painfully clear that there wasn't even an ounce of recognition in her eyes, not even a brief spark of it,
-**Dihui Star:** the myriad moments inside me, bound and constricted by tangled threads, began trembling and thrashing aloud.
+**Gwiazda Mądrości Ziemi:** And once it became painfully clear that there wasn't even an ounce of recognition in her eyes, not even a brief spark of it,
+**Gwiazda Mądrości Ziemi:** the myriad moments inside me, bound and constricted by tangled threads, began trembling and thrashing aloud.
 
 #### The House of Spiders Rooftop
 
@@ -4979,15 +4979,15 @@ hacked into pieces, mutilated; time itself howls with a piercing cry.
 **Rien:** The first stroke of the House of Spiders' masterpiece, its long-awaited pièce de résistance, has finally been painted.
 **Rien:** Do you see it, Sora?
 **Rien:** It's so very close to perfection.
-**Sora:** Mister Rien, th-then... is this my final test?
+**Muszla:** Mister Rien, th-then... is this my final test?
 **Rien:** That's right.
-**Sora:** Ah...
-**Sora:** Mister Rien, i-if I can make it through this one too...
-**Sora:** I might finally be given the honor of being y-your daughter, the Prescript said.
+**Muszla:** Ah...
+**Muszla:** Mister Rien, i-if I can make it through this one too...
+**Muszla:** I might finally be given the honor of being y-your daughter, the Prescript said.
 **Rien:** ... Of course, Sora.
 **Rien:** You've been working so very hard, after all.
-**Sora:** I... I...!
-**Sora:** I loved every s-single day I spent with you, Mister Rien.
+**Muszla:** I... I...!
+**Muszla:** I loved every s-single day I spent with you, Mister Rien.
 **Rien:** I feel the same.
 **Rien:** …….
 **Rien:** I know this is a once-in-a-lifetime spectacle, but I can't imagine you have any reason to stay and watch.
@@ -5145,7 +5145,7 @@ Araya has entered the fathoms of Ryōshū, and at the same time, she exists outs
 **Araya:** *I'll teach you one last time, okay?*
 **Ryōshū:** And so, little by little, I forget the smile I can never afford to lose...
 
-### Etap 9-50 · Pajęcza Nić
+### Etap 9-50 · Pajęczyny
 
 *— Przed walką —*
 
@@ -5317,10 +5317,10 @@ Every time I revive the Sinners, Ryōshū, too, will exist in that moment...
 #### Somewhere in the City
 
 **Rien:** …….
-**Proxy:** Rien...
-**Proxy:** Killing me won't be the end of it...
-**Proxy:** The Proxies... will never stop hunting you down.
-**Proxy:** Lurking in the muck of this reeking cesspit... won't keep you hidden forever...
+**Pełnomocnik:** Rien...
+**Pełnomocnik:** Killing me won't be the end of it...
+**Pełnomocnik:** The Proxies... will never stop hunting you down.
+**Pełnomocnik:** Lurking in the muck of this reeking cesspit... won't keep you hidden forever...
 **Rien:** Haah... *cough* *cough*
 **Rien:** Oh, dear... I'll need to... dye my hair again.
 **Rien:** ... I'm supposed to recite this?
@@ -5379,24 +5379,24 @@ Every time I revive the Sinners, Ryōshū, too, will exist in that moment...
 
 #### N Corp.
 
-**Nelly** (*N Corp. New League of Nine Littérateurs*): Madam Director. I have some updates to report on Limbus Company.
+**Nelly** (*Nowe Koło Dziewięciu N Corp.*): Madam Director. I have some updates to report on Limbus Company.
 **Hermann** (*N Corp.*): Do tell.
 **Nelly:** First, Limbus Company's Golden Bough grafting experiments have finally succeeded. Only five more Boughs left to be retrieved, and...
 **Hermann:** And the sapling will be planted. It won't be long now.
 **Nelly:** Next, the LCB's 11th Sinner—Sinclair's "Sign"... has completely awakened, though only for a moment.
-**Sonya** (*N Corp. New League of Nine Littérateurs*): That's interesting indeed. I thought it'd take a few more years.
+**Sonya** (*Nowe Koło Dziewięciu N Corp.*): That's interesting indeed. I thought it'd take a few more years.
 **Sonya:** Did all three strokes manifest?
 **Nelly:** The Signs aren't visible to me, so I cannot say with much certainty... But I don't believe he has. It was most likely just a... short-lived awakening.
 **Hermann:** They say an accomplished butler's resourcefulness rivals that of a Fixer in Seven Association's Section 1... The speed and accuracy of your information-gathering is indeed commendable. Anything else I should be aware of?
 **Nelly:** Yes. Lastly... Your son's royal-blood gene factor has also awakened.
-**Gubo** (*N Corp. New League of Nine Littérateurs*): The "factor," huh... Does that mean your son has finally unwrapped what you gave him?
+**Gubo** (*Nowe Koło Dziewięciu N Corp.*): The "factor," huh... Does that mean your son has finally unwrapped what you gave him?
 **Hermann:** No.
 **Hermann:** The Roach Emperor is but another layer of wrappings, if a bit fancier than the others.
 **Hermann:** He has yet to unwrap the valuable, precious gift I've given him.
 **Hermann:** But it may not be long now. The real surprise gift will begin from the mistletoe that will bud from the sapling.
-**Aseah** (*N Corp. New League of Nine Littérateurs*): By the way, where's the captain? I haven't seen her around since H Corp.
+**Aseah** (*Nowe Koło Dziewięciu N Corp.*): By the way, where's the captain? I haven't seen her around since H Corp.
 **Nelly:** Ah, she should be whetting her harpoon for the Whale-hunting. She asked to call her and her crew only once the hunt begins.
-**Jia Huan** (*N Corp. New League of Nine Littérateurs*): Hah... How long will we be stuck in this pure-white building?
+**Jia Huan** (*Nowe Koło Dziewięciu N Corp.*): Hah... How long will we be stuck in this pure-white building?
 **Hermann:** ... For now, we will focus on restoring the Xianhuang Worm and interpreting its interactions in this place. Although circumstances might change fast once the upcoming N Corp. board meeting concludes.
 **Hermann:** Speaking of, Sonya... Have you looked into what I asked?
 **Sonya:** Yes, the infiltrator agents reported back just yesterday. Heinrich Kromer and Jacob—both are confirmed to attend the board meeting.

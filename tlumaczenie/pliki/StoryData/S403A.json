@@ -1,0 +1,154 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ledwo się z nimi uporaliśmy… Chyba nie każą nam płacić za te drony, co?",
+      "kr_sha256": "30adb335091569af8308c1fa17459ad19f369d925237b7fb11577d72a1b2864d",
+      "en_sha256": "89cea269ee9b779a29ad2f19a4a3cbf04f9d6480854f8467c66159625990ef35"
+    },
+    "dataList[id=10].content": {
+      "pl": "To, co tam widzieliśmy, to obraz duszy i legowisko Anomalii, podejrzane przez szczeliny w Lochach Lustra.",
+      "kr_sha256": "9a7c7a94fb7e37e0df717e84734f505e7a0b4c953e20d150840e5fb518f705f2",
+      "en_sha256": "240116fe75f492e4b35488a344c4967a0f0f02b5dec2d72d34a4f076deb8bf75"
+    },
+    "dataList[id=11].content": {
+      "pl": "To szczelina niezmiernie wąska i chwiejna.",
+      "kr_sha256": "3134bc173933a6eb5a0a3c2183f8105e49074f315b41fcac31d3123801de707f",
+      "en_sha256": "571b2a8c4cf21d30a3a7e9d7f0ad6a2c76ab3c6c638daa31a8998aa12a9a1bff"
+    },
+    "dataList[id=12].content": {
+      "pl": "Właśnie. Dlatego możliwa była tylko ograniczona interakcja.",
+      "kr_sha256": "fdc7b4bd05f3bd99c114cdb7d992b5040963e496f05be6965ac665ce451aef49",
+      "en_sha256": "7542b5943721f3a3b9bd155ce8081ba593430d811584d93d7128e182bbe861de"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie obchodzi mnie to… Czemu te są takie uparte? Wredne jak te, co je biliśmy na kolei.",
+      "kr_sha256": "88a86868a1421e9fd71a7521e9712680f73a7265810a661821cdc4298ab56cc7",
+      "en_sha256": "c01beb04ab8f0643420f8022ce91ff35e4b6f4eab373ee0521bc5e825c928e17"
+    },
+    "dataList[id=14].content": {
+      "pl": "Istotnie.",
+      "kr_sha256": "4ee52c42135337c7cbe9ebf7594826a06a9b42c95b5ba2866aca5da20141a032",
+      "en_sha256": "c43226d07e1e2c2f4f9b8eadce74d2b949c73f1360c4d9fb98554d724967757e"
+    },
+    "dataList[id=15].content": {
+      "pl": "A poza tym co to za… obrzydliwa ciecz kapie z tych Anomalii?",
+      "kr_sha256": "b14944b89edcc5359286ce58382cfb4cfe3729cdee72cc223157f8f764eeb4ed",
+      "en_sha256": "dd4e4a5415acee4d856a7e542252e56aa5486e34ee58a8b61532b3d9ee0f555b"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak jak mówili Grzesznicy, Anomalie, z którymi walczyliśmy, wyraźnie różniły się od wszystkich dotychczasowych.",
+      "kr_sha256": "b30130d6fa69886283cb4a31aaefaca44c33585b60a683cc725217d1efba8abf",
+      "en_sha256": "9f97b02f84196aad61acd44f79fe316646dc0abaf31f7f3e5e0449b382a8eb42"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ta…",
+      "kr_sha256": "a03211fc3f6395fcb74d1c525d31573864e41e1b35f8e2110d97d642c84eb942",
+      "en_sha256": "50f8a00e89ebcdc4a650d9254f972a37d745d0a3e8bc108f971bb4d31feaeab0"
+    },
+    "dataList[id=18].content": {
+      "pl": "sączyła jakąś niezidentyfikowaną, niebieskawą ciecz.",
+      "kr_sha256": "91a841763abf13064977cd715bf0a7ae02ab2ed79788ad9cc65a6181f0264e16",
+      "en_sha256": "5f5aece53c7f048dfd0dfaf8aab798c729a4c2cd3b0a316b1f9761e1f015379d"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nie ma czasu na badanie jej składu, więc trzeba jak najbardziej unikać kontaktu ze skórą.",
+      "kr_sha256": "16b53363f79e559a59688cad0348bf0ba37c8ace955b97e740f96d82818d973c",
+      "en_sha256": "71a6de88995ca13656ab3126b0f33b01471a8a5d36d305f88cbd233e46ee6870"
+    },
+    "dataList[id=1].content": {
+      "pl": "Spróbuję ująć to w raporcie jako uzasadnioną obronę.",
+      "kr_sha256": "5bc7731d71dcf41ae30d9a8bb1e4d3b302c7e37e991b27b62e0d69d89f32b81d",
+      "en_sha256": "6b076b09d48fd84c1eb4d3867387f82c598513220dacdad19e4176209e0991ba"
+    },
+    "dataList[id=20].content": {
+      "pl": "Bleee~ Wiem. Nie mam zamiaru się tym upaćkać.",
+      "kr_sha256": "312813839878e8854308a82dde57b43e2022902c68f69f9167d3bf8cc8bc70c3",
+      "en_sha256": "9d569a6cfd94b22fc98814905a34148225db36d041d7946ede6ed5f5e182042e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ej! Te bydlaki się czymś zatruły, czy co? Jakby złapały wściekliznę…",
+      "kr_sha256": "3fec5a40f1694a86fc0be845689793d192a8d9d946ca3c7127814d1526e2e5e7",
+      "en_sha256": "e5fb42073044e66719bf0e8c4325c6b6086435297570618385181658190accee"
+    },
+    "dataList[id=22].content": {
+      "pl": "Co? Panie Heathcliffie, nad panem!",
+      "kr_sha256": "970647c044008d65c66eb98f11b0600827d9d0ae101b5060e8470dfe214def4e",
+      "en_sha256": "92ba52d7333c33feec899f7ff68ee7b2e420eb1c5d577d50a977e984d8420f3c"
+    },
+    "dataList[id=23].content": {
+      "pl": "Heathcliff bezwładnie runął na ziemię.",
+      "kr_sha256": "d2653b80613d950ca03d195b79f3da619562364b16774c3a76b0790801de9fce",
+      "en_sha256": "1736a088e7d108be4c8f3a7830f3b7f410394fe97f08258303d4cb586382d582"
+    },
+    "dataList[id=24].content": {
+      "pl": "Kierowniku… Zdaje się, że czeka pana sporo roboty.",
+      "kr_sha256": "17e8b01b5404b0eac6b1de545ee41663743f34dd0acc22c3db7bc64448017e72",
+      "en_sha256": "89ba347e9698f6eabb648160c636faa728b9f76f482af63c58f694622df7710d"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Proszę koniecznie zapamiętać, że ostrzegałam, Kierowniku.",
+      "kr_sha256": "d926db868eb828e44ce7bb33823418ddd77b34586a53c3e38f3b59d7973290b5",
+      "en_sha256": "3ab9cf13e3b2f791ba231c6375548a64c56d3e9cf40cf70648e4e496ecd259ef"
+    },
+    "dataList[id=26].content": {
+      "pl": "Wszyscy, gotowość bojowa!",
+      "kr_sha256": "0988bf45cdbe7ce16b9d89965fe09ecab0fa803fe8d479bac7850112964de996",
+      "en_sha256": "6616e1fead8cb6c426dbf40861da397bc63604bf7eaecbb2786f0d58eeab20ab"
+    },
+    "dataList[id=27].content": {
+      "pl": "<Liczyłem się z tym…>",
+      "kr_sha256": "898138aac2ac9298b03f3e28335376e404d1d69d597196cfc51501afcfafd35d",
+      "en_sha256": "f44df3bcd970837d850d642c836d622358987b4e7789a3bdc26f070c6f69d735"
+    },
+    "dataList[id=28].content": {
+      "pl": "Teraz nie ma już co się bać wyciągania martwych Grzeszników z powrotem.",
+      "kr_sha256": "fafc02e7bdca72bef51e34756cb90b09fa681c7a30f246c038c233882d27e2eb",
+      "en_sha256": "8be0ffad1b408d6e74ceb3f201ad2d53ffe985b03050179ee23fe096f3170f88"
+    },
+    "dataList[id=29].content": {
+      "pl": "<Wygrajmy i wracajmy.>",
+      "kr_sha256": "9afd8ff098d4a2d3fd222803dc3a3b941eb49f9b38b72c5b4590ea5fa973d65d",
+      "en_sha256": "9cda73269d5d23dd5aa36afab5f44a149dd9b0880f68531874cd618f8bfbd6ff"
+    },
+    "dataList[id=2].content": {
+      "pl": "Fau… Mówiłam ci już? Ty to jesteś naprawdę, jak by to powiedzieć… no, po prostu najlepsza!",
+      "kr_sha256": "669987e6fc98c00054d8e87358b80a2eed1b220c56175fad4d4f8c7fbb15102b",
+      "en_sha256": "7067ed90039649a1f9c79d55143e456263fe28b2cae853c516ce0783f8ad3e1a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Późno pani do tego doszła.",
+      "kr_sha256": "f467b2bb72947b211248f07bf190650cda0abbf22790db7c308b8ab88f5287eb",
+      "en_sha256": "c387efc1405baa05fd507c510106da29462030294d2106ae85fb383f720ed7cd"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Coś tu jest nie tak. Ta Anomalia… jest jakaś inna niż zwykle.",
+      "kr_sha256": "89c733a14713e019367f930887a7023d4e2b14266f6a7e41dbb037b339bb5c6b",
+      "en_sha256": "84c1cc4a3ab015073cbce31ded3f32e59a5eec2b7f29c1229cc52d6c13466c16"
+    },
+    "dataList[id=5].content": {
+      "pl": "Hm, nie wiem, czy mamy z nimi tyle do czynienia, żeby mówić “zwykle”, ale…",
+      "kr_sha256": "472b67b3dd3dc95b76f7b1b2029862379b1520560e32cb087c405a3eb40c0e8b",
+      "en_sha256": "6aee25adb347619cabdb074a05a77b684c41ab7c2ba09109950e5121ae8193d4"
+    },
+    "dataList[id=6].content": {
+      "pl": "No, różnica jest taka, że dookoła wrzeszczą gapie…?",
+      "kr_sha256": "56510e0fdc7a0192fbf9a51f84f1967a15dfad15e8121f1cf206ee9f97e057b3",
+      "en_sha256": "2a18128cd274a842287ba3a3539d4b9b405292e612e85201c45b247c11e2c6cd"
+    },
+    "dataList[id=7].content": {
+      "pl": "Co jest z tymi Anomaliami? Mało, że wyskoczyły w samym środku Gniazda, to jeszcze czemu są… straszniejsze niż wszystkie dotąd?",
+      "kr_sha256": "1ae9d7368cc32df4135b8c192e4783ceda9dee27a1eb736441357418e9cf2720",
+      "en_sha256": "e646bba789073f24319a89365297ec47a032d7c19b33fe7812b7ee744221e224"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Poza tym tę Anomalię widziałem już parę razy w Lochach Lustra. Tylko nigdy z nią nie walczyłem.>",
+      "kr_sha256": "04ef55cf746270bed9ba45df5bb8329d656c0d64de8c10210382c483012dec60",
+      "en_sha256": "b4441184424a46b80ea04eafc1fef3d0aadf876c47915841f8715d376d766395"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Właśnie… co to w ogóle były za Anomalie w Lochach Lustra, które z nami nie walczyły?>",
+      "kr_sha256": "8a34e2668f63b993882b146752161cffb3bc0209171c3c8ea54ce64050e2f8a2",
+      "en_sha256": "e18c31a9104633e199ba216a1abc662be679cbab62ff641e9e9a94fd30b0bd81"
+    }
+  }
+}

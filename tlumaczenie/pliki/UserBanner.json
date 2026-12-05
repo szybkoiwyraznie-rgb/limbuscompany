@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=13].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 2 I",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 2 I",
       "kr_sha256": "b721450da8a92934014215b4944537d4df1ae834800997a320391395e7681aa1",
       "en_sha256": "d93fe64851f71da91c66eca4d701315aedf58293aea9acead3ad1698f067bd10",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=14].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 2 II",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 2 II",
       "kr_sha256": "7e3b818d4f043d5fb4a7c1c463109309fc2f567f488b0a9ecc9f1b8a11e83b51",
       "en_sha256": "1e97e5d7807bc1becfe74e321ed3b812c92295d0bc53f38cfbdbe4ca3257e512",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=15].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 2 III",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 2 III",
       "kr_sha256": "90728de4422fb91a72df38a24a6b074a850cb9ebc2b8478c5287f6fc7e3e742d",
       "en_sha256": "4150afd2f7470423d4d5abaf271e71dbd54d4e044ba685f04a710cbe1eae19e6",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=16].name": {
-      "pl": "Specjalny Banner Pamiątkowy Kolei Załamania — Linia 2 I",
+      "pl": "Specjalny Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 2 I",
       "kr_sha256": "b7729a3510b7a30545920eb2275601bd44662491d87287a8e8620fe8efa21740",
       "en_sha256": "6c75cc6dad61a1c5e3c6824dd44e8693e3b3d5feff05f4ffc8b920d5cd9b8a83",
       "origin": "ai"
@@ -91,7 +91,7 @@
       "origin": "ai"
     },
     "dataList[id=17].name": {
-      "pl": "Specjalny Banner Pamiątkowy Kolei Załamania — Linia 2 II",
+      "pl": "Specjalny Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 2 II",
       "kr_sha256": "4165c883bfeb9b00db8521d2ac2bd11d78a014c4589d098afb487520674a7f6a",
       "en_sha256": "2e311d01e737f3fbc5717ae85f2ec608d68a05cb331944e56c1b35a707ab0c24",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=18].name": {
-      "pl": "Specjalny Banner Pamiątkowy Kolei Załamania — Linia 2 III",
+      "pl": "Specjalny Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 2 III",
       "kr_sha256": "71c1a8977ffc255f39bb1baa58b30d688a718b09c8d47193d097989106bec7b7",
       "en_sha256": "f33e9d58f319670361ce436a637c91ceb19939aab56ad046c8d075dd716597d8",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=19].name": {
-      "pl": "Specjalny Banner Pamiątkowy Kolei Załamania — Linia 2 IV",
+      "pl": "Specjalny Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 2 IV",
       "kr_sha256": "1c4773a4466823ed49ba301d13b0b7cc6d21d36bb748927e5641dde1bc7ff842",
       "en_sha256": "ad4cbbdaca6edc148811bf0bde09df6feca2488438a1ba5b6ec01549fc1c7727",
       "origin": "ai"
@@ -199,19 +199,19 @@
       "origin": "ai"
     },
     "dataList[id=25].name": {
-      "pl": "2024 — Świt Zieleni",
+      "pl": "2024 — Zielony Świt",
       "kr_sha256": "fd074cb0ca2ac49172c519fdc8a0aa1c83aa31d29094d0f8433b45c02a74fc9f",
       "en_sha256": "47af47a969df091127d5acf1aa4ecb0cb411fe0e961b3b88f81a5c9105a973f9",
       "origin": "ai"
     },
     "dataList[id=26].desc": {
-      "pl": "Zdobyto za ukończenie stacji końcowej Kolei Załamania — Linia 3.",
+      "pl": "Zdobyto za ukończenie stacji końcowej Lustrzanej Kolei Refrakcyjnej — Linia 3.",
       "kr_sha256": "333e756123f6f7234720488abd30cec7ae0de0e3693eaf0af23fd4db9bcb6946",
       "en_sha256": "4d8154c6c31da32d46b2f56b230fa781fba07ce6deefac1a806ea7041a96eb31",
       "origin": "ai"
     },
     "dataList[id=26].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 3 I",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 3 I",
       "kr_sha256": "46594624d2747731b04562332f5afb46e7215c0fe03f3d5818857220e3108a16",
       "en_sha256": "618c1e1e6f449fb5a93f6dd2aa21dd2d68715e90df3d4b78cea73a7513fc2849",
       "origin": "ai"
@@ -223,31 +223,31 @@
       "origin": "ai"
     },
     "dataList[id=27].name": {
-      "pl": "Specjalny Banner Pamiątkowy Kolei Załamania — Linia 3 I",
+      "pl": "Specjalny Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 3 I",
       "kr_sha256": "0f7aa2258773011c9cc6b925de27541e4fdbecbf1e73401774ad01cec587fba9",
       "en_sha256": "f737ced47482315042e5ebd5548400fb04bed604b4998c8b8b6727b82774a24d",
       "origin": "ai"
     },
     "dataList[id=28].desc": {
-      "pl": "Zdobyto z wydarzenia „Oddam Ciało, by Złamać Ich Kości”",
+      "pl": "Zdobyto z wydarzenia „Poświęcić ciało, by zmiażdżyć kości”",
       "kr_sha256": "602069e079d813e3aaf730b9c9db6bd58631482f342b7285dea9a0a9b8f48c06",
       "en_sha256": "a9159748acd8c345ad9955b90560f3d74b411e015e3a9507e6ffd09e1ba6db57",
       "origin": "ai"
     },
     "dataList[id=28].name": {
-      "pl": "Oddam Ciało, by Złamać Ich Kości",
+      "pl": "Poświęcić ciało, by zmiażdżyć kości",
       "kr_sha256": "9509ec09eb2b43783f11239f2ca90599d3658ab19069fb09a3ca4b93231cb723",
       "en_sha256": "c720dfea4335cbf0876933d387d947209aeb83862fd66e0f451e965431a88374",
       "origin": "ai"
     },
     "dataList[id=29].desc": {
-      "pl": "Zdobyto z wydarzenia „Oddam Ciało, by Złamać Ich Kości”",
+      "pl": "Zdobyto z wydarzenia „Poświęcić ciało, by zmiażdżyć kości”",
       "kr_sha256": "602069e079d813e3aaf730b9c9db6bd58631482f342b7285dea9a0a9b8f48c06",
       "en_sha256": "a9159748acd8c345ad9955b90560f3d74b411e015e3a9507e6ffd09e1ba6db57",
       "origin": "ai"
     },
     "dataList[id=29].name": {
-      "pl": "Oddam Ciało, by Złamać Ich Kości — Specjalny Banner",
+      "pl": "Poświęcić ciało, by zmiażdżyć kości — Specjalny Banner",
       "kr_sha256": "91797de2b9e5491e05e7df328d0534b6dffc90d1c0711805a7005ef08c46d744",
       "en_sha256": "ad85f29fdb2c3b83d7155715fa6874278b7e8f41a5ff226a8f8db82b0a07f3ce",
       "origin": "ai"
@@ -343,43 +343,43 @@
       "origin": "ai"
     },
     "dataList[id=36].name": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
     },
     "dataList[id=37].desc": {
-      "pl": "Zdobyto z wydarzenia Czas Zabijania Czasu",
+      "pl": "Zdobyto z wydarzenia Czas zabijania czasu",
       "kr_sha256": "d1e30ba194078e40b5b5692cd77f097e792d7e8ef36102f8865c29de8f9a7126",
       "en_sha256": "75d6b4936612f2a63ff6ecf16f0ee19f7a089986274704fc8629a59f76e83c8f",
       "origin": "ai"
     },
     "dataList[id=37].name": {
-      "pl": "Czas Zabijania Czasu",
+      "pl": "Czas zabijania czasu",
       "kr_sha256": "c69542103a65b1ae48bbc11729f9d1fe743394e73df134c756cca95aeb4e4ed0",
       "en_sha256": "4f6bb38b5d15b5696ef94bc157228a44c4e1f9b13f394949b1eeab46e961ae3a",
       "origin": "ai"
     },
     "dataList[id=38].desc": {
-      "pl": "Zdobyto z wydarzenia Czas Zabijania Czasu",
+      "pl": "Zdobyto z wydarzenia Czas zabijania czasu",
       "kr_sha256": "d1e30ba194078e40b5b5692cd77f097e792d7e8ef36102f8865c29de8f9a7126",
       "en_sha256": "75d6b4936612f2a63ff6ecf16f0ee19f7a089986274704fc8629a59f76e83c8f",
       "origin": "ai"
     },
     "dataList[id=38].name": {
-      "pl": "Czas Zabijania Czasu — Specjalny Banner",
+      "pl": "Czas zabijania czasu — Specjalny Banner",
       "kr_sha256": "a4f0d91387a295ddbba1d5c5a9057244230d33fc8527722f82e0a65480efce9d",
       "en_sha256": "5c30a46ed714bf5a19fe43874b14fb04b772ae06a6356991fcb64a51dbc3e8f3",
       "origin": "ai"
     },
     "dataList[id=39].desc": {
-      "pl": "Zdobyto za ukończenie Odcinka 4 Kolei Załamania — Linia 4",
+      "pl": "Zdobyto za ukończenie Odcinka 4 Lustrzanej Kolei Refrakcyjnej — Linia 4",
       "kr_sha256": "010e5b713fa5dfe5bd0385f690bfc4d7f511ec14c717132843a992fa2bb07fc9",
       "en_sha256": "8de7a703687fa9bc769d0564bce9bb0f751b0962edd6dd94823580a3a3a63038",
       "origin": "ai"
     },
     "dataList[id=39].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 4",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 4",
       "kr_sha256": "b15a2c9861b8327868bbf107ff64523e44217c7fef2bfe0f381183d104d112f6",
       "en_sha256": "1c1655ea68e48f2bdcf32ca403b506d2ebbd2a47a34d0fdc5c1b7c0a8a1d9866",
       "origin": "ai"
@@ -403,31 +403,31 @@
       "origin": "ai"
     },
     "dataList[id=40].name": {
-      "pl": "Specjalny Banner Pamiątkowy Kolei Załamania — Linia 4",
+      "pl": "Specjalny Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 4",
       "kr_sha256": "1186c20d5b8504e2e6e28197edbd7be93ef41106372341ffc410a8b27689e4c6",
       "en_sha256": "08f027c45ed425f0709d38f6258da2c34a786d038f7f0814ff0011505249e6f7",
       "origin": "ai"
     },
     "dataList[id=41].desc": {
-      "pl": "Zdobyto z wydarzenia Morderstwo w Ekspresie WARP",
+      "pl": "Zdobyto z wydarzenia Morderstwo w Warp Expressie",
       "kr_sha256": "5270e569935df54494d3f58b8e06a6246c7c9d6f3a376b0f5ca2f27ad4503f4a",
       "en_sha256": "22deb80cc5f9ca461050c1c762e361bc8acfd96e2035ba7f4b57668f2b3d44e7",
       "origin": "ai"
     },
     "dataList[id=41].name": {
-      "pl": "Morderstwo w Ekspresie WARP",
+      "pl": "Morderstwo w Warp Expressie",
       "kr_sha256": "318990182fc982c44a6bba37ac09862e88c03d83d0e7cbf3fcc7c238e20814ca",
       "en_sha256": "3b0ffebe3a4479ed6d080e22cfdd588937949981eebddfef7079bf342adf51a4",
       "origin": "ai"
     },
     "dataList[id=42].desc": {
-      "pl": "Zdobyto z wydarzenia Morderstwo w Ekspresie WARP",
+      "pl": "Zdobyto z wydarzenia Morderstwo w Warp Expressie",
       "kr_sha256": "5270e569935df54494d3f58b8e06a6246c7c9d6f3a376b0f5ca2f27ad4503f4a",
       "en_sha256": "22deb80cc5f9ca461050c1c762e361bc8acfd96e2035ba7f4b57668f2b3d44e7",
       "origin": "ai"
     },
     "dataList[id=42].name": {
-      "pl": "Morderstwo w Ekspresie WARP — Specjalny Banner",
+      "pl": "Morderstwo w Warp Expressie — Specjalny Banner",
       "kr_sha256": "6623170920c99058d84581d8fb6b36cfad71aa30810f9aee6ffe893fcb400ce1",
       "en_sha256": "a0a80c408f12d06c19840b3df1d9067765c8610ca3d5f7506e481284f17ce384",
       "origin": "ai"
@@ -499,19 +499,19 @@
       "origin": "ai"
     },
     "dataList[id=48].name": {
-      "pl": "Biuro Kropki",
+      "pl": "Biuro Kropka",
       "kr_sha256": "5050ca5ee8c12ed176ec53af225a67bb9d19191622b48deedb910818c7190b41",
       "en_sha256": "a214a1f3b673875e22bec77b00f3642b48a2be4249a1d1525231491968cb358c",
       "origin": "ai"
     },
     "dataList[id=49].desc": {
-      "pl": "Zdobyto z wydarzenia Okresowe Badania LCB",
+      "pl": "Zdobyto z wydarzenia Okresowe badania LCB",
       "kr_sha256": "b98fe7c9ebbd7d1a9c7d5b8595942e56e90036790f8695dd642d8e00d24c4536",
       "en_sha256": "86eefe91d24d2145aead122effc7ca4d287e8ce3452fbfa074381f9e877a0599",
       "origin": "ai"
     },
     "dataList[id=49].name": {
-      "pl": "Okresowe Badania LCB",
+      "pl": "Okresowe badania LCB",
       "kr_sha256": "65c5e58a8bd7a86fe398040bee99a7add09898b4b1b363a24746832ccc2c98d6",
       "en_sha256": "5a1f00b1efc7ac94c8e8c40a3ba4610ee90675355389d7025457fdcaf18b741a",
       "origin": "ai"
@@ -529,25 +529,25 @@
       "origin": "ai"
     },
     "dataList[id=50].desc": {
-      "pl": "Zdobyto z wydarzenia Okresowe Badania LCB",
+      "pl": "Zdobyto z wydarzenia Okresowe badania LCB",
       "kr_sha256": "b98fe7c9ebbd7d1a9c7d5b8595942e56e90036790f8695dd642d8e00d24c4536",
       "en_sha256": "86eefe91d24d2145aead122effc7ca4d287e8ce3452fbfa074381f9e877a0599",
       "origin": "ai"
     },
     "dataList[id=50].name": {
-      "pl": "Okresowe Badania LCB — Specjalny Banner",
+      "pl": "Okresowe badania LCB — Specjalny Banner",
       "kr_sha256": "244bcce039742b0ed48df5ee0d497f7ebaa90e128c8db9430adcba321e21fbde",
       "en_sha256": "95df1abce2fdd20600225421874f11d76b0bead0f6ede24c5258ad4c31877cf4",
       "origin": "ai"
     },
     "dataList[id=51].desc": {
-      "pl": "Zdobyto za ukończenie Kolei Załamania — Linia 5",
+      "pl": "Zdobyto za ukończenie Lustrzanej Kolei Refrakcyjnej — Linia 5",
       "kr_sha256": "44f35a380ed49b5dc974d18fb85e0290c785c0f957e3345bfd148b3065e15f99",
       "en_sha256": "47e7c2ed6e525e806819cf637745a4fa99055a7cd226936f00dc3754b6a79ed0",
       "origin": "ai"
     },
     "dataList[id=51].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 5",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 5",
       "kr_sha256": "33763b2801105a85117f8005064c7ec575a5e07e25367597a3bf5caceb5035ce",
       "en_sha256": "9243a1663f864efd336a2ebd5471b4230b66670342d5fa1ca5a976655f0004de",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=52].name": {
-      "pl": "Specjalny Banner Pamiątkowy Kolei Załamania — Linia 5",
+      "pl": "Specjalny Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 5",
       "kr_sha256": "30a7423b892a975007cf1e52d9368ec6009653b61f09f46927396339c247acba",
       "en_sha256": "c3bd9de54f9bf70d607f42a489824562c4a9c00b36e25bb0ed992ed695ba80d5",
       "origin": "ai"
@@ -589,7 +589,7 @@
       "origin": "ai"
     },
     "dataList[id=55].desc": {
-      "pl": "Zdobyto jako nagroda osiągnięć Lustra Snu\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 5 — Lustro Snu”.",
+      "pl": "Zdobyto jako nagroda osiągnięć Lustra Snu\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 5 — Lustro Snu”.",
       "kr_sha256": "22e65f4bbecbbfc0fae5af0e8ca0162b928b356c04ef3477406dacb1bd13a3ce",
       "en_sha256": "53a29e1ad6054960f634ffb244477f64dab346e81685a1d6db5a1a33a9d459e8",
       "origin": "ai"
@@ -601,7 +601,7 @@
       "origin": "ai"
     },
     "dataList[id=56].desc": {
-      "pl": "Zdobyto jako nagroda osiągnięć Lustra Snu\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 5 — Lustro Snu”.",
+      "pl": "Zdobyto jako nagroda osiągnięć Lustra Snu\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 5 — Lustro Snu”.",
       "kr_sha256": "22e65f4bbecbbfc0fae5af0e8ca0162b928b356c04ef3477406dacb1bd13a3ce",
       "en_sha256": "53a29e1ad6054960f634ffb244477f64dab346e81685a1d6db5a1a33a9d459e8",
       "origin": "ai"
@@ -613,31 +613,31 @@
       "origin": "ai"
     },
     "dataList[id=57].desc": {
-      "pl": "Zdobyto z wydarzenia Nocne Sprzątanie",
+      "pl": "Zdobyto z wydarzenia Nocne zamiatanie",
       "kr_sha256": "9dba66ee5eb4e65e86b0155d05cf53e78a1555a3a84d75d0fb0fa5bb0c16b684",
       "en_sha256": "0eba506c0b3dcf955299938c3c3604a803ab1ff37947485891d5759eb10cd5b0",
       "origin": "ai"
     },
     "dataList[id=57].name": {
-      "pl": "Nocne Sprzątanie",
+      "pl": "Nocne zamiatanie",
       "kr_sha256": "0e5d3b316cc6023f3e65d07f618dd0b16950d03736e7c5c88382863bde671114",
       "en_sha256": "0f36a2f9ac9610687d75510e61862a902fab0ae6e8260394e567b107a7d7b9d9",
       "origin": "ai"
     },
     "dataList[id=58].desc": {
-      "pl": "Zdobyto z wydarzenia Nocne Sprzątanie",
+      "pl": "Zdobyto z wydarzenia Nocne zamiatanie",
       "kr_sha256": "9dba66ee5eb4e65e86b0155d05cf53e78a1555a3a84d75d0fb0fa5bb0c16b684",
       "en_sha256": "0eba506c0b3dcf955299938c3c3604a803ab1ff37947485891d5759eb10cd5b0",
       "origin": "ai"
     },
     "dataList[id=58].name": {
-      "pl": "Nocne Sprzątanie — Specjalny Banner",
+      "pl": "Nocne zamiatanie — Specjalny Banner",
       "kr_sha256": "c91a914813727b28aaeda695889426b5f3382107323dc47b19f1335de0d809c9",
       "en_sha256": "411eeed4826f70cd2153c5a551d423a42e8632f2c4030b6a826571a92c96ad6c",
       "origin": "ai"
     },
     "dataList[id=59].desc": {
-      "pl": "Zdobyto za osiągnięcie wszystkich Osiągnięć Lustra Snu\n\nPo otrzymaniu tego przedmiotu Banner Pamiątkowy Sezonu 5: Lustro Snu oraz Specjalny Banner Pamiątkowy zmienią wygląd na Specjalny Banner Osiągnięć.\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 5 — Lustro Snu”.",
+      "pl": "Zdobyto za osiągnięcie wszystkich Osiągnięć Lustra Snu\n\nPo otrzymaniu tego przedmiotu Banner Pamiątkowy Sezonu 5: Lustro Snu oraz Specjalny Banner Pamiątkowy zmienią wygląd na Specjalny Banner Osiągnięć.\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 5 — Lustro Snu”.",
       "kr_sha256": "a79c169ac85fd7cbd6e27d9a1a008cec5b5ebd7b1726cb4c7b06ca891d5832a3",
       "en_sha256": "b51431f1466c4414b622fec86c80efa75522ba9b7f3ef669c01248a17fa66d4d",
       "origin": "ai"
@@ -649,13 +649,13 @@
       "origin": "ai"
     },
     "dataList[id=5].desc": {
-      "pl": "Zdobyto za ukończenie 13. Stacji Kolei Załamania — Linia 1.",
+      "pl": "Zdobyto za ukończenie 13. Stacji Lustrzanej Kolei Refrakcyjnej — Linia 1.",
       "kr_sha256": "bad711804205199a3c89105696047d2c34ac29b7b774b383c5716706e8a8a6c4",
       "en_sha256": "57188246d760a041f3d76d05bc9d4e8566dd66e996aa5326ac84b090c0d862c8",
       "origin": "ai"
     },
     "dataList[id=5].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 1 I",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 1 I",
       "kr_sha256": "df26cfec4c0cc1bd901ec2910561b0709469962993ba2b619c60a0b41aa32922",
       "en_sha256": "5655dc20a1c68d981407f32d402940dfd48af31fd02f7c101a8ca874f30c758c",
       "origin": "ai"
@@ -703,37 +703,37 @@
       "origin": "ai"
     },
     "dataList[id=63].name": {
-      "pl": "Czarodziejska Panienka",
+      "pl": "Magiczna Dziewczyna",
       "kr_sha256": "a33855e39ac0ab5e77fbcab0afcf5047562a924c8b1d66d131f2c1e8924ab464",
       "en_sha256": "7a637b1aff315a0c274f1b7e7efd27455285b7083eb134acf7195d1aac8a77a6",
       "origin": "ai"
     },
     "dataList[id=64].desc": {
-      "pl": "Zdobyto z wydarzenia Wiosenny Szlif",
+      "pl": "Zdobyto z wydarzenia Wiosenne szlify",
       "kr_sha256": "470bbd429f0efd1e0d6ceb727136f3f17f2d47c0bbd80c08fee5d8f15a4cd0d2",
       "en_sha256": "4d3014405be9b549be200c657543a6e078d7a9ed99775d0f27bf119d90f2e37b",
       "origin": "ai"
     },
     "dataList[id=64].name": {
-      "pl": "Wiosenny Szlif",
+      "pl": "Wiosenne szlify",
       "kr_sha256": "6752961b28158e5ae4597a751f56155788f1bbb4bbc35d15401c371d23dd20f0",
       "en_sha256": "f67d2577b913960a2f6a63f1557db66fc048cea270a266f4d964a9f0c39cb129",
       "origin": "ai"
     },
     "dataList[id=65].desc": {
-      "pl": "Zdobyto z wydarzenia Wiosenny Szlif",
+      "pl": "Zdobyto z wydarzenia Wiosenne szlify",
       "kr_sha256": "470bbd429f0efd1e0d6ceb727136f3f17f2d47c0bbd80c08fee5d8f15a4cd0d2",
       "en_sha256": "4d3014405be9b549be200c657543a6e078d7a9ed99775d0f27bf119d90f2e37b",
       "origin": "ai"
     },
     "dataList[id=65].name": {
-      "pl": "Wiosenny Szlif — Specjalny Banner",
+      "pl": "Wiosenne szlify — Specjalny Banner",
       "kr_sha256": "48d7718dea6f60338d4614cd9df6256c0eaa5191dad31036ae125edceeaac73c",
       "en_sha256": "be0ce8ab246503af2a217de67ddbbe4d2c6ec50e6160c4fb61eafb8a92fe94fe",
       "origin": "ai"
     },
     "dataList[id=66].desc": {
-      "pl": "Zdobyto jako nagroda osiągnięć Lustra Nieśmiertelności\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 6 — Lustro Nieśmiertelności” oraz najwyższe osiągnięte piętro.",
+      "pl": "Zdobyto jako nagroda osiągnięć Lustra Nieśmiertelności\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 6 — Lustro Nieśmiertelności” oraz najwyższe osiągnięte piętro.",
       "kr_sha256": "8a86259748d7862b10772de551f8fb97619ab312e3972253d29c902db3b44804",
       "en_sha256": "5013ef08097e1efd1c4d44f6ccd32ce6424fa9372e7713f229dd1e1dd98615b3",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[id=67].desc": {
-      "pl": "Zdobyto jako nagroda osiągnięć Lustra Nieśmiertelności\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 6 — Lustro Nieśmiertelności” oraz najwyższe osiągnięte piętro.",
+      "pl": "Zdobyto jako nagroda osiągnięć Lustra Nieśmiertelności\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 6 — Lustro Nieśmiertelności” oraz najwyższe osiągnięte piętro.",
       "kr_sha256": "8a86259748d7862b10772de551f8fb97619ab312e3972253d29c902db3b44804",
       "en_sha256": "5013ef08097e1efd1c4d44f6ccd32ce6424fa9372e7713f229dd1e1dd98615b3",
       "origin": "ai"
@@ -757,7 +757,7 @@
       "origin": "ai"
     },
     "dataList[id=68].desc": {
-      "pl": "Zdobyto za osiągnięcie wszystkich Osiągnięć Lustra Nieśmiertelności\n\nPo otrzymaniu tego przedmiotu Banner Pamiątkowy Sezonu 6: Lustro Nieśmiertelności oraz Specjalny Banner Pamiątkowy zmienią wygląd na Specjalny Banner Osiągnięć.\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 6 — Lustro Nieśmiertelności” oraz najwyższe osiągnięte piętro.",
+      "pl": "Zdobyto za osiągnięcie wszystkich Osiągnięć Lustra Nieśmiertelności\n\nPo otrzymaniu tego przedmiotu Banner Pamiątkowy Sezonu 6: Lustro Nieśmiertelności oraz Specjalny Banner Pamiątkowy zmienią wygląd na Specjalny Banner Osiągnięć.\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 6 — Lustro Nieśmiertelności” oraz najwyższe osiągnięte piętro.",
       "kr_sha256": "31d1c631f093f97d785225fcc76601796acb2fa6db3f8e13f054eae646a59fc3",
       "en_sha256": "d0af7dc454be5ffa674f03ca7462c8649d8f12129388e65d5a4a7d5dd6514b71",
       "origin": "ai"
@@ -769,37 +769,37 @@
       "origin": "ai"
     },
     "dataList[id=69].desc": {
-      "pl": "Zdobyto z wydarzenia Pielgrzymka Współczucia",
+      "pl": "Zdobyto z wydarzenia Pielgrzymka dobrej woli",
       "kr_sha256": "96cb24610f6375c5b9322d50606d1084fa2b80b2f0e9b34797a6229f3e691cf8",
       "en_sha256": "626b9d57ab9a9084df72befbc97532ea0ccb70e941d1d8656f04f8af13850fba",
       "origin": "ai"
     },
     "dataList[id=69].name": {
-      "pl": "Pielgrzymka Współczucia",
+      "pl": "Pielgrzymka dobrej woli",
       "kr_sha256": "263eaa64c692918a03c19ea0e799baa8140fc83a9cc391374af2db249f56dd05",
       "en_sha256": "50f5016d85c6ff8d894bd5a6f1c6cc72c3b8a6d9fa36df52b16f97745eedbadd",
       "origin": "ai"
     },
     "dataList[id=6].desc": {
-      "pl": "Zdobyto za ukończenie 13. Stacji Kolei Załamania — Linia 1 w limicie 120 tur łącznych.",
+      "pl": "Zdobyto za ukończenie 13. Stacji Lustrzanej Kolei Refrakcyjnej — Linia 1 w limicie 120 tur łącznych.",
       "kr_sha256": "c8a267175bb1e37e891831ede00938f92b3061008fd13175f2f360cadd4ea14c",
       "en_sha256": "29eb9813a6ac65840913fc88807efb5525bc387cdc095a2250ad3ae3316de847",
       "origin": "ai"
     },
     "dataList[id=6].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 1 II",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 1 II",
       "kr_sha256": "7507cd68237eadd0d1aefc0485b277511d1132c1986122b1b974008f405728fd",
       "en_sha256": "ec6c1a6336bd1e8b45e4b571ca68a2c302f1c070195ecf18da4c7e321ea184c9",
       "origin": "ai"
     },
     "dataList[id=70].desc": {
-      "pl": "Zdobyto z wydarzenia Pielgrzymka Współczucia",
+      "pl": "Zdobyto z wydarzenia Pielgrzymka dobrej woli",
       "kr_sha256": "96cb24610f6375c5b9322d50606d1084fa2b80b2f0e9b34797a6229f3e691cf8",
       "en_sha256": "626b9d57ab9a9084df72befbc97532ea0ccb70e941d1d8656f04f8af13850fba",
       "origin": "ai"
     },
     "dataList[id=70].name": {
-      "pl": "Pielgrzymka Współczucia — Specjalny Banner",
+      "pl": "Pielgrzymka dobrej woli — Specjalny Banner",
       "kr_sha256": "b31e83e57cc215d1ff4d0c94f97a9eb872f7c46c3366843303bddc8ae9e5f755",
       "en_sha256": "cafcd2d0b608d7b6a4793d56ec3609562f4dc4f24051699af58e9e52b96ed035",
       "origin": "ai"
@@ -817,13 +817,13 @@
       "origin": "ai"
     },
     "dataList[id=72].desc": {
-      "pl": "Zdobyto za ukończenie Kolei Załamania — Linia 1 BokGak w limicie 120 tur łącznych",
+      "pl": "Zdobyto za ukończenie Lustrzanej Kolei Refrakcyjnej — Linia 1 BokGak w limicie 120 tur łącznych",
       "kr_sha256": "2ffbdce35251e1d764d418599a39f251a69c4a623993a344883bfb1c3107850c",
       "en_sha256": "d8b106e2ce507b2b4b92e19e086d7c5da3c1e926e428557c45acf60de2077ed0",
       "origin": "ai"
     },
     "dataList[id=72].name": {
-      "pl": "Specjalny Banner BokGak Kolei Załamania — Linia 1",
+      "pl": "Specjalny Banner BokGak Lustrzanej Kolei Refrakcyjnej — Linia 1",
       "kr_sha256": "657fac5b6e309e598f2ebe65756deb68ce9039db38962e9d77057ad494b6d062",
       "en_sha256": "6e1f05aefb0d639bd4e638f0d0ebb214c03aaed04f527754e00b1d42e5429e0a",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=79].desc": {
-      "pl": "Zdobyto jako nagroda osiągnięć Lustra Imion i Pająków\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 7 — Lustro Imion i Pająków” oraz najwyższe osiągnięte piętro.",
+      "pl": "Zdobyto jako nagroda osiągnięć Lustra Imion i Pająków\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 7 — Lustro Imion i Pająków” oraz najwyższe osiągnięte piętro.",
       "kr_sha256": "1943e3b2784fd675512ff3e8bd9135578539b408048be94778e7527bdf15b0a2",
       "en_sha256": "ab566f6e3cd5a424cd35f2cd189e7545d500220e38d3e0e37ad0d8a2bb4c57bd",
       "origin": "ai"
@@ -913,19 +913,19 @@
       "origin": "ai"
     },
     "dataList[id=7].desc": {
-      "pl": "Zdobyto za ukończenie 13. Stacji Kolei Załamania — Linia 1 w limicie 120 tur łącznych w pierwszych dwóch tygodniach wydarzenia.",
+      "pl": "Zdobyto za ukończenie 13. Stacji Lustrzanej Kolei Refrakcyjnej — Linia 1 w limicie 120 tur łącznych w pierwszych dwóch tygodniach wydarzenia.",
       "kr_sha256": "3944b0a0e6f3eefa20bf3ece70456605716c1be54fe10c62c60bc0f4747a170c",
       "en_sha256": "10ee875e3a64d90c4ee48d02d73e40aaf33556de0095b6dcf1520d14ff45dba8",
       "origin": "ai"
     },
     "dataList[id=7].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 1 III",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 1 III",
       "kr_sha256": "9e662d6a37378f844e03e3dbc0ea0cb6f8bf83813d5012662ef76e2c78982559",
       "en_sha256": "9dc62427efe93e8d130ca7c46f67bf7525c8a4c9ed69e619a9bf30263d3d34dc",
       "origin": "ai"
     },
     "dataList[id=80].desc": {
-      "pl": "Zdobyto jako nagroda osiągnięć Lustra Imion i Pająków\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 7 — Lustro Imion i Pająków” oraz najwyższe osiągnięte piętro.",
+      "pl": "Zdobyto jako nagroda osiągnięć Lustra Imion i Pająków\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 7 — Lustro Imion i Pająków” oraz najwyższe osiągnięte piętro.",
       "kr_sha256": "1943e3b2784fd675512ff3e8bd9135578539b408048be94778e7527bdf15b0a2",
       "en_sha256": "ab566f6e3cd5a424cd35f2cd189e7545d500220e38d3e0e37ad0d8a2bb4c57bd",
       "origin": "ai"
@@ -937,7 +937,7 @@
       "origin": "ai"
     },
     "dataList[id=81].desc": {
-      "pl": "Zdobyto za osiągnięcie wszystkich Osiągnięć Lustra Imion i Pająków\n\nPo otrzymaniu tego przedmiotu Banner Pamiątkowy Sezonu 7: Lustro Imion i Pająków oraz Specjalny Banner Pamiątkowy zmienią wygląd na Specjalny Banner Osiągnięć.\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 7 — Lustro Imion i Pająków” oraz najwyższe osiągnięte piętro.",
+      "pl": "Zdobyto za osiągnięcie wszystkich Osiągnięć Lustra Imion i Pająków\n\nPo otrzymaniu tego przedmiotu Banner Pamiątkowy Sezonu 7: Lustro Imion i Pająków oraz Specjalny Banner Pamiątkowy zmienią wygląd na Specjalny Banner Osiągnięć.\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 7 — Lustro Imion i Pająków” oraz najwyższe osiągnięte piętro.",
       "kr_sha256": "6791f7f94ce071cd52164ff638fe22bd92046577d4c0c1858601439ca85a7052",
       "en_sha256": "9afece56f68bd7020fdd4dc3ceda7505767939de1e8029588bddee4f0c1b8bef",
       "origin": "ai"
@@ -949,37 +949,37 @@
       "origin": "ai"
     },
     "dataList[id=82].desc": {
-      "pl": "Zdobyto z wydarzenia Splatanie Pasm",
+      "pl": "Zdobyto z wydarzenia Splatanie nici",
       "kr_sha256": "e1cf3fa61b0312fe58441d90acb27b1bde7c38f773376212a71ea73e233d25a9",
       "en_sha256": "c359d5da040f8b35be765962b4a519d69ec8886bd484a9615bea41872b0a862f",
       "origin": "ai"
     },
     "dataList[id=82].name": {
-      "pl": "Splatanie Pasm",
+      "pl": "Splatanie nici",
       "kr_sha256": "3833f728fb44196fc3a13162c0d6fd08614bf7c7a193876fad0340a66795992b",
       "en_sha256": "262b8fedec51286669b3f159f0ca7f508059b66280e63eb1a496384f38050b36",
       "origin": "ai"
     },
     "dataList[id=83].desc": {
-      "pl": "Zdobyto z wydarzenia Splatanie Pasm",
+      "pl": "Zdobyto z wydarzenia Splatanie nici",
       "kr_sha256": "e1cf3fa61b0312fe58441d90acb27b1bde7c38f773376212a71ea73e233d25a9",
       "en_sha256": "c359d5da040f8b35be765962b4a519d69ec8886bd484a9615bea41872b0a862f",
       "origin": "ai"
     },
     "dataList[id=83].name": {
-      "pl": "Splatanie Pasm — Specjalny Banner",
+      "pl": "Splatanie nici — Specjalny Banner",
       "kr_sha256": "198cc2ba13c794b057a9661d923a524b571b1291f11dbfb6328e2e30ebdd99ca",
       "en_sha256": "8899baffaff95c12cc71a0e1cf804c6935028589704e6d77f5a3afd0c1778089",
       "origin": "ai"
     },
     "dataList[id=84].desc": {
-      "pl": "Zdobyto za ukończenie Kolei Załamania — Linia 6",
+      "pl": "Zdobyto za ukończenie Lustrzanej Kolei Refrakcyjnej — Linia 6",
       "kr_sha256": "764871a68edfc18d0354d59c2b66c76b948fa326c10a60efc1525cdbbe1e0178",
       "en_sha256": "3e887f60bcea473b2e0b9829cfa4152da41c1c44c97f131101caecb9352c9523",
       "origin": "ai"
     },
     "dataList[id=84].name": {
-      "pl": "Banner Pamiątkowy Kolei Załamania — Linia 6",
+      "pl": "Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 6",
       "kr_sha256": "da5f070cbfecce0c46f753c8ac5ba32df383ad77b9a47ce1412121abac5267b9",
       "en_sha256": "780d020a9898eff3b7a3d7c0ec660854050744db6eed568f766ad3b904149204",
       "origin": "ai"
@@ -991,31 +991,31 @@
       "origin": "ai"
     },
     "dataList[id=85].name": {
-      "pl": "Specjalny Banner Pamiątkowy Kolei Załamania — Linia 6",
+      "pl": "Specjalny Banner Pamiątkowy Lustrzanej Kolei Refrakcyjnej — Linia 6",
       "kr_sha256": "ce5cfc87847109be95b20c88a88489bcf57c35996765d0c2cfb209804787b7de",
       "en_sha256": "a2fad468188870a27aef48540c46973c16ec73f5aa5313f061df06c85dad24d1",
       "origin": "ai"
     },
     "dataList[id=86].desc": {
-      "pl": "Zdobyto z wydarzenia Pamięć Doświadczenia",
+      "pl": "Zdobyto z wydarzenia Pamięć doświadczeń",
       "kr_sha256": "e69988285f4cb230e46f43010d5faa4929f34a9a92c08d7edba4f75c22d8a5a4",
       "en_sha256": "0b0017748fd00e5c7e40eba25275431ebfcecf04050d2f65d3b588d6a5c87015",
       "origin": "ai"
     },
     "dataList[id=86].name": {
-      "pl": "Pamięć Doświadczenia",
+      "pl": "Pamięć doświadczeń",
       "kr_sha256": "f9eb86699cc3a3ef89e3845d4f72b1be96dcd5b68ad7cad3f55e08ab7a938439",
       "en_sha256": "9c7cf3d4194cada8e7293e15fea03daca222d9e843c9e158aaf19e1e0dd44db4",
       "origin": "ai"
     },
     "dataList[id=87].desc": {
-      "pl": "Zdobyto z wydarzenia Pamięć Doświadczenia",
+      "pl": "Zdobyto z wydarzenia Pamięć doświadczeń",
       "kr_sha256": "e69988285f4cb230e46f43010d5faa4929f34a9a92c08d7edba4f75c22d8a5a4",
       "en_sha256": "0b0017748fd00e5c7e40eba25275431ebfcecf04050d2f65d3b588d6a5c87015",
       "origin": "ai"
     },
     "dataList[id=87].name": {
-      "pl": "Pamięć Doświadczenia — Specjalny Banner",
+      "pl": "Pamięć doświadczeń — Specjalny Banner",
       "kr_sha256": "bff2152ff70365148e58c1ceea3d7473baf5e8944c30b2c7ea01286f86871c2e",
       "en_sha256": "619729326bd48c392f5be24b08e65c4907a48b4462594deed652a0061595f447",
       "origin": "ai"
@@ -1027,31 +1027,31 @@
       "origin": "ai"
     },
     "dataList[id=88].name": {
-      "pl": "Fikser o Świcie",
+      "pl": "Fikser o brzasku",
       "kr_sha256": "9acb7d0c46c0560bab54a7544efd0d6f870ca5edca2be5ccc8d90d5e130394c9",
       "en_sha256": "50adf92df3203e210a5c6202c62388d87aaf102c72d03c8ce0b850196f54a965",
       "origin": "ai"
     },
     "dataList[id=89].desc": {
-      "pl": "Zdobyto za ukończenie Kolei Załamania — Linia 2 BokGak z liczbą Cykli 5 lub więcej i limitem 150 tur łącznych",
+      "pl": "Zdobyto za ukończenie Lustrzanej Kolei Refrakcyjnej — Linia 2 BokGak z liczbą Cykli 5 lub więcej i limitem 150 tur łącznych",
       "kr_sha256": "2289b71df280b5b22e0f480abd8977c01f5f59f982fa6a9acf6c2115cb8eeb5a",
       "en_sha256": "64d245d503d92da44db322689864c243840ab8d161b8621edfed8d2cd8417e4a",
       "origin": "ai"
     },
     "dataList[id=89].name": {
-      "pl": "Specjalny Banner BokGak Kolei Załamania — Linia 2",
+      "pl": "Specjalny Banner BokGak Lustrzanej Kolei Refrakcyjnej — Linia 2",
       "kr_sha256": "8a1bfab3540c14669f903f4eb58c60d292abc4c8769eff61f233b6867b1401e9",
       "en_sha256": "d0a87233e2200a73398443836a36d60a4cb8eb22aacfcceea5ebb3dae6474a16",
       "origin": "ai"
     },
     "dataList[id=8].desc": {
-      "pl": "Zdobyto z wydarzenia Piekielnego Kurczaka.",
+      "pl": "Zdobyto z wydarzenia Hell’s Chicken.",
       "kr_sha256": "c962097b7ee3d3ec5e62cce7d9867da3a801ef0c9cdb34f92b63a2599d2986e3",
       "en_sha256": "acea4c0bf28234c93873e155a689bdc180b8bb7db0aabded549d7bbda66266dc",
       "origin": "ai"
     },
     "dataList[id=8].name": {
-      "pl": "Piekielny Kurczak",
+      "pl": "Hell’s Chicken",
       "kr_sha256": "524f9d3406b7fc30ae0b30ab471fec49a64e31eecf39212d299e9c563aa8adf1",
       "en_sha256": "ed8443d8d315e84ce9175aa488434ac45b1d3fdf0348536827dbedcc9b01d33b",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[id=94].desc": {
-      "pl": "Zdobyto jako nagroda osiągnięć Lustra Sisyphe\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 8 — Lustro Sisyphe” oraz najwyższe osiągnięte piętro.",
+      "pl": "Zdobyto jako nagroda osiągnięć Lustra Sisyphe\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 8 — Lustro Sisyphe” oraz najwyższe osiągnięte piętro.",
       "kr_sha256": "2280ca1ba2a1f98fc22d591228db19864f4669cf2d4191830e069f9e287eaa2d",
       "en_sha256": "bc639e02907204f1bb80fa95d8fad74a2dddaf77915da0715fda040fddce9746",
       "origin": "ai"
@@ -1117,7 +1117,7 @@
       "origin": "ai"
     },
     "dataList[id=95].desc": {
-      "pl": "Zdobyto jako nagroda osiągnięć Lustra Sisyphe\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 8 — Lustro Sisyphe” oraz najwyższe osiągnięte piętro.",
+      "pl": "Zdobyto jako nagroda osiągnięć Lustra Sisyphe\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 8 — Lustro Sisyphe” oraz najwyższe osiągnięte piętro.",
       "kr_sha256": "2280ca1ba2a1f98fc22d591228db19864f4669cf2d4191830e069f9e287eaa2d",
       "en_sha256": "bc639e02907204f1bb80fa95d8fad74a2dddaf77915da0715fda040fddce9746",
       "origin": "ai"
@@ -1129,7 +1129,7 @@
       "origin": "ai"
     },
     "dataList[id=96].desc": {
-      "pl": "Zdobyto za osiągnięcie wszystkich Osiągnięć Lustra Sisyphe\n\nPo otrzymaniu tego przedmiotu Banner Pamiątkowy Sezonu 8: Lustro Sisyphe oraz Specjalny Banner Pamiątkowy zmienią wygląd na Specjalny Banner Osiągnięć.\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lustrzanym Lochu Sezonu 8 — Lustro Sisyphe” oraz najwyższe osiągnięte piętro.",
+      "pl": "Zdobyto za osiągnięcie wszystkich Osiągnięć Lustra Sisyphe\n\nPo otrzymaniu tego przedmiotu Banner Pamiątkowy Sezonu 8: Lustro Sisyphe oraz Specjalny Banner Pamiątkowy zmienią wygląd na Specjalny Banner Osiągnięć.\n\n※ Banner wyświetla liczbę ukończeń od 5. Piętra wzwyż w „Lochu Lustra Sezonu 8 — Lustro Sisyphe” oraz najwyższe osiągnięte piętro.",
       "kr_sha256": "c04ff34c5e933e1b87a5b272ef0f793bc0b3c91b13a25c2d1445a296318be9a4",
       "en_sha256": "a6a2ac5e80560524c36f7bf1259136d8ef5ec2e866233232521d4295d3f1f8e8",
       "origin": "ai"
@@ -1147,7 +1147,7 @@
       "origin": "ai"
     },
     "dataList[id=97].name": {
-      "pl": "Biuro Klinów",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"
@@ -1177,7 +1177,7 @@
       "origin": "ai"
     },
     "dataList[id=9].desc": {
-      "pl": "Zdobyto z wydarzenia Piekielnego Kurczaka.",
+      "pl": "Zdobyto z wydarzenia Hell’s Chicken.",
       "kr_sha256": "c962097b7ee3d3ec5e62cce7d9867da3a801ef0c9cdb34f92b63a2599d2986e3",
       "en_sha256": "acea4c0bf28234c93873e155a689bdc180b8bb7db0aabded549d7bbda66266dc",
       "origin": "ai"

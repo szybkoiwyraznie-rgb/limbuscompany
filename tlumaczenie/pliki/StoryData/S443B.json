@@ -1,0 +1,189 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Możliwe, że państwo go wcześniej widzieli… To niejaki Marile. Prawdę mówiąc, spotkałem go kiedyś na rozmowie kwalifikacyjnej w B Corp.",
+      "kr_sha256": "faa1ae272e88ea78c29370d2cd2263d891187a14343cb9b87336c3800d3a539b",
+      "en_sha256": "7dbade8bfc947bc3b6114735d8081c11a316ea4f4525455d6b21da7a698b0a57"
+    },
+    "dataList[id=10].content": {
+      "pl": "Mnie ciekawi raczej, jakim cudem wy jeszcze żyjecie.",
+      "kr_sha256": "17c3fd716d336250a88f2621a23661e38d857d70156f83a19d72c98e8e5e596e",
+      "en_sha256": "d834f5c8422871ef0c7473ed57744ca5731fa25e749bd4e0925ba7931da55c14"
+    },
+    "dataList[id=11].content": {
+      "pl": "A, te parszywe maszyny do zabijania? Nie takie znowu, żeby ich nie rozwalić. Bomba trochę… bolała, fakt.",
+      "kr_sha256": "ff88703b2f36f5a4435faf4ef471f86608738a639b33572086330d3afebd87c0",
+      "en_sha256": "1024874246249ce980a7d9e209ed47e83de06c7321cf5a23071aaa7b7fb5de5c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie. Bomba nie miała wybić wszystkich. Była środkiem do celu.",
+      "kr_sha256": "8de7345842dd92d91d72ee9fd83cbe8cefbd7eb2b587cd40a4b18494ba521d02",
+      "en_sha256": "d48916345b98c9e9d2434947baf5de7e9196f1f0866777d96c23bedc7428905f"
+    },
+    "dataList[id=13].content": {
+      "pl": "Czyli w planie Ran i Shrenne pojawiła się niewiadoma. Kim wy właściwie jesteście?",
+      "kr_sha256": "26545ca3d5feac3de0f887af4308961d6856acd5293b979946c55deb3177932e",
+      "en_sha256": "1717b3898b1150a061cd15a8125f262485b5565ff9dbded5ffc50bdd1d6df2f5"
+    },
+    "dataList[id=14].content": {
+      "pl": "Milcząca dotąd Faust zabrała głos.",
+      "kr_sha256": "4e19ee14e7f4af1b50dce48471497e512e505062e2ea328ce885b976f8f6e509",
+      "en_sha256": "9e30fd71c716871ad7bb71d7e63a39d1c3a07dd3f65816db562479ca086c4cc6"
+    },
+    "dataList[id=15].content": {
+      "pl": "Nawet gdyby państwo wrócili do wieku bez techniki, spokoju by państwo nie zaznali.",
+      "kr_sha256": "3610139ea25d9954714490c358ec3f463ff84b988ae93c797eea5fd4ac51c7a6",
+      "en_sha256": "ef319f7696679d8299d347e58718ce07ea2bc0b64c10f3416e95a56b1b3b1a55"
+    },
+    "dataList[id=16].content": {
+      "pl": "Kto raz zakosztował dobrobytu, jaki daje technika, nie zniesie epoki sprzed niej. Z tego samego powodu wśród bogaczy była swego czasu moda na wycieczki do Zaułków.",
+      "kr_sha256": "058b5960a223091021c4b0adc59f61c3dd11f612d2f9a554bbc9c0844cdc5884",
+      "en_sha256": "3ff52ea7559d83ba6c350ce6702a297f8fd49d99db64948a563fe0df287cfee8"
+    },
+    "dataList[id=17].content": {
+      "pl": "Taka wyprawa to tylko okazja, by spojrzeć na własne życie i nacieszyć się tym, co się ma. Mało kto zdecydowałby się cofnąć do tamtych czasów i w nich żyć.",
+      "kr_sha256": "f1caa298f0b493ab7c44e4116dcf51db9649d91827e9d45fed6b23f2b532cde0",
+      "en_sha256": "bbbac6f172acab425b37d998e781181811c0bcddb2f9380235f4bd1870664d9e"
+    },
+    "dataList[id=18].content": {
+      "pl": "…I co z tego? Nie znoszę gadatliwych. A tłumaczenia komuś czegokolwiek tym bardziej.",
+      "kr_sha256": "1c1448a7c0b52df560753a0bb5100e9415d8804a7f8f5313db2dbb9a5ef4b99e",
+      "en_sha256": "ebba87b91111a77784425e6cdd8aeab461a20478bd892ab6d73cfeabd9a96782"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nie należę do gadatliwych. Nie ma też dziedziny, w której potrzebowałabym czyichś tłumaczeń. Ciekawi mnie jedynie różnica poglądów.",
+      "kr_sha256": "246f33cb0483a229869fcaff5e1aef6aab56399c8158c1fb2a9562c9da034300",
+      "en_sha256": "984e43eef94548c05418fc539d8f2c1c9b8b94335944c26f377cb9c17d55dc93"
+    },
+    "dataList[id=1].content": {
+      "pl": "Co? Samjo… startowałeś też do B Corp.?",
+      "kr_sha256": "30a2ebd07ef02d42cba211f1bb96782b98742cadc697a5de7b99be676faa5ec0",
+      "en_sha256": "5b72312f06c3de7cc97c9c422564dd405c4a9740916346b8adcfc7db5fa6fe7e"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Nikt z nas nie jeździ pociągami Warp.",
+      "kr_sha256": "0ddd81afb8fee6fc1e96160716af8bdfd5bff15c7f9a0fb86845d15452734b1e",
+      "en_sha256": "bcdaa479b5f72eb97dfda80edb6d97edae71d63470be56132ad132de08f715c7"
+    },
+    "dataList[id=21].content": {
+      "pl": "I nie jemy już mięsa z Miasta.",
+      "kr_sha256": "9f153d5589787db2aaaa6454ee53751a5264da00f49f6101c179415088630713",
+      "en_sha256": "7c0a02159228f148b27811010c6b5a349cf641d951e5671b52ab0c2f84a6f2d9"
+    },
+    "dataList[id=22].content": {
+      "pl": "Kiedy zna się prawdę, nie można sobie pozwolić na coś tak płytkiego jak wycieczki do Zaułków.",
+      "kr_sha256": "115e735d560ac72b30887b8c168a4d3f0e4811337da72e56411202d9bd2b7a69",
+      "en_sha256": "87a0cd96022c13a3bb5863bd427f06fba106178993f2792ed817cd62c04652c0"
+    },
+    "dataList[id=23].content": {
+      "pl": "Hm… A starsi w mojej rodzinie, którzy na pewno wiedzą o wiele więcej niż ja, bardzo chętnie z nich korzystali?",
+      "kr_sha256": "cdc3d855bd8b0b60878352854c2c62d1e44d40d8cf5d636eb10204dc620c3519",
+      "en_sha256": "926f142ce68cc6a20f245d097f168f2f0cd7f45f2e0bafb7bd66eb063406bd31"
+    },
+    "dataList[id=24].content": {
+      "pl": "Bo masy są ciemne. Większość nie uwierzy, nawet jak się jej pokaże prawdę przed samym nosem.",
+      "kr_sha256": "775af61e5599b8d5d23449c5a7ad2eacf98452d8150ccfbccbe99cc82b5bfc34",
+      "en_sha256": "0158bd88c17804298b08c68e914a15bced13e107fb4703c8ec4bf4275cdaa04c"
+    },
+    "dataList[id=25].content": {
+      "pl": "I to jest wasz wniosek?",
+      "kr_sha256": "bd4f4e3952fb713c0d72e633b284b25802b164e35df4159a2a2378d68d89c9f0",
+      "en_sha256": "4a80b8faaaef237d8a41f2f349f5c2932f2db0f00110b2e6033affcc185ea53e"
+    },
+    "dataList[id=26].content": {
+      "pl": "Rozwalić wszystko i kazać ludziom żyć w świecie, w którym nic nie zostało.",
+      "kr_sha256": "0b50141d07317a62575d42cf89de5e5382d270f0c043f9660a68ab898d5c0ce0",
+      "en_sha256": "05b6f97f1446ef6a1c0cd896dd5753df304e47f5363f2ccad09f55386cda87f7"
+    },
+    "dataList[id=27].content": {
+      "pl": "Tacy jak ty nie zrozumie-",
+      "kr_sha256": "6be333fff469059b9b7006497b2db003b8c647e80d14d3e58d69b4173a3014c6",
+      "en_sha256": "acf7b30f2ba1d8f9b008830c5994e6f2b66995845901fdbec5a00299f3bee795"
+    },
+    "dataList[id=28].content": {
+      "pl": "Nie, chyba akurat rozumiem.",
+      "kr_sha256": "81c85c3c73e63dae117147d249604b7022e4f4476544eabb6ed07d507fb5df6f",
+      "en_sha256": "6b6c515acf505a2f43d68310f5119d29e0089d7cfc77bff961ca76cf5fc462ed"
+    },
+    "dataList[id=29].content": {
+      "pl": "Większość gnojów nie załapie, choćby im to tłumaczyć po dobroci.",
+      "kr_sha256": "009de8d9f9e871f2ce52c704aa1da1d707a309cdd1df32369dc88004f190d6c5",
+      "en_sha256": "79f279bf2a4db538bcbe2b93edcc41247bfc47f1ddfdeac0292df46798a4d13e"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Oczywiście pierwszym wyborem była K Corp.… Ale tacy przeciętniacy jak ja, którym daleko nawet do zdolnych, składają papiery do każdego Skrzydła, jakie tylko istnieje.",
+      "kr_sha256": "47b822e4a569bd0d8894a045caee394040f360696bb120923266ca31db9265f2",
+      "en_sha256": "f7f927ee2a42bbde1960f99252569214391af3319991f4a7d0be9534d0ba2f41"
+    },
+    "dataList[id=30].content": {
+      "pl": "Dopiero jak ich trochę poobijać i obić im gęby, zaczynają czuć coś jak współczucie, nawet do takich jak ja.",
+      "kr_sha256": "90febe4cea27a245f5da482d07c36b9b89765c6512c5b155c59620a07670b124",
+      "en_sha256": "76a25df01bb0d7c887343ff54768b53a491c5614869963a0001972c2a4df53eb"
+    },
+    "dataList[id=31].content": {
+      "pl": "W takich chwilach myślę sobie: a może by tak rozwalić wszystko w drobny mak?",
+      "kr_sha256": "98626274c8b4b734d07547c44c23d95a254c7c415fe48fc5f089e2ce3afd9ba3",
+      "en_sha256": "99e5dc38923281cadb78c3e3e0dd95a1f368fa2e375ffe9d7db859bbac54d8a7"
+    },
+    "dataList[id=32].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=33].content": {
+      "pl": "Jeśli kiedyś przyjdzie nam przyjmować nowych członków…",
+      "kr_sha256": "a17d9775d05dac40d014bbfc99744bf0462884196434012ca589f09a1c2974f4",
+      "en_sha256": "d00ee0156fbb2bf7177fafd4073c1826840867ad5f9030019645342a0f56526b"
+    },
+    "dataList[id=34].content": {
+      "pl": "przymknę oko na wykształcenie.",
+      "kr_sha256": "cfb64d2de86f9965d84bddf4ac0e0a59d3e2e0cabc770de4b51ff60110033f12",
+      "en_sha256": "43278822f85e0194ab1160a342579af5a0f4b69ca30803625a1593b01e6d0384"
+    },
+    "dataList[id=35].content": {
+      "pl": "Heathcliff nigdy nie wspominał o swoim wykształceniu, ale… trudno się dziwić takiemu wnioskowi.",
+      "kr_sha256": "5220dd9e3116a473d6790f6db0cf5eb4485206bc64070638be4322cc5e86d390",
+      "en_sha256": "62258ceb4ed9ffb37aca825b861e49f09036841b007e34c16b4e78afe5e2b56f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Mimo wszystko takie metody to przekroczenie granicy.",
+      "kr_sha256": "9160857dbe666e505f381397df387d1a125993f255635e50f828a6ba7f91c33f",
+      "en_sha256": "4926ef1560da4f90ef615646247fb6c73805ed4b2aad2a3b12392e72bb392766"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wokół Marile’a leżały ciała w stanie, na który “makabryczny” to za słabe słowo.",
+      "kr_sha256": "60261df86d6f4a25a1d10a12851cb64a12cde9d80d83593f95b9dbc1b0412057",
+      "en_sha256": "7da19467c3c4c8ed58499e4a921621dfca7dc490e96fb15444ac60438c363d56"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ojej, przepraszam na chwilę, muszę do toalety…",
+      "kr_sha256": "412cc61059e1a0bee4979b9f27bff334ea00f23e8edd080b726e353823279fad",
+      "en_sha256": "f3fb22331935663d82ad3e4c3b2a349d97184da5d5760fd2bf95e5c259d8527d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Samjo pobladł, zatkał usta dłonią i wybiegł.",
+      "kr_sha256": "8713ec2c2627d3a44e2f8e835343c478bcdaf60227c89bc8f886a97b64deb544",
+      "en_sha256": "925cb3f20b7213d3373718b1a42b7caa7549718486a121b1162861e2305e3fee"
+    },
+    "dataList[id=7].content": {
+      "pl": "Nasi badacze… nie mogli nawet stawić oporu.",
+      "kr_sha256": "c0f1313554e2b4a713dedc1fa80306a95476435d854c9fc019ced43bb8002d3f",
+      "en_sha256": "044dbdfbca6a7dac5f7738ff60dbecc8a1c93798f4db3014c29158126170a68d"
+    },
+    "dataList[id=8].content": {
+      "pl": "Pracownicy K Corp. też miażdżyli pałkami moich towarzyszy, którzy nawet pięści nie podnieśli.",
+      "kr_sha256": "a1442d662d1cf0bb4d42d421509ced4505fca89acd066ff85d7aaea46e83aca5",
+      "en_sha256": "16cf6e3a8b9adaa20e6752f13a0f6cc88d103536b8ee3c43eb8eb60f42bd45c0"
+    },
+    "dataList[id=9].content": {
+      "pl": "Szukamy waszego herszta. Gdzie się podziewa?",
+      "kr_sha256": "091fdd23b435c893fd450dd1ff4f909e5efbc80bb4b67b233476b0cc98fc3a88",
+      "en_sha256": "0c748f88ab2f9ea04ef1b5b9d0702683ce3b48fa693b09f6d364d2326860f8ac"
+    }
+  }
+}

@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=IndexPrescriptTargetToEnemy].desc": {
-      "pl": "- Otrzymuje +10% obrażeń od jednostek Wskazującego\n- Niezależnie od liczby Tożsamości Wskazującego efekt nakładany jest co turę tylko na jeden cel",
+      "pl": "- Otrzymuje +10% obrażeń od jednostek Wskaziciela\n- Niezależnie od liczby Tożsamości Wskaziciela efekt nakładany jest co turę tylko na jeden cel",
       "kr_sha256": "d4e06b0f4b2bcb4ff9cb1be3d148f655052fe9c5d99239589e355c712670d590",
       "en_sha256": "ad03d8cf63e1dee14ccfbe5e2b0f7f8821517d39c83ed3a9555b87c771457b70",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuSlotPlusA1C9].desc": {
-      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Po Oszołomieniu wychodzi z Oszołomienia na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)\n- Wycofanie niemożliwe",
+      "pl": "- Liczba Slotów Umiejętności +1\n- Zadaje +10% obrażeń wrogom z Domu Pająków\n- Po Przełamaniu wychodzi z Przełamania na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)\n- Wycofanie niemożliwe",
       "kr_sha256": "524de0917a240a9d37636f384564aa2e486537b90c5acaa2d61d98c5d124b051",
       "en_sha256": "e18f28d65948327036ce18678e6e17cea2aa35bfbfae1e19d8a7af21f5018266",
       "origin": "ai"
@@ -337,13 +337,13 @@
       "origin": "ai"
     },
     "dataList[id=RyoshuSlotPlusA1C9].summary": {
-      "pl": "Zadaje więcej obrażeń wrogom z Domu Pajęczyn",
+      "pl": "Zadaje więcej obrażeń wrogom z Domu Pająków",
       "kr_sha256": "d71763e3227de0b4fadb20508cddf0188ebbe2ec1d95b71d835b45fd09fcc769",
       "en_sha256": "2cf53588510ec7327e485ea642b286f94a12c434aa29405ffe96e27f7cd2fc53",
       "origin": "ai"
     },
     "dataList[id=RyoshuStartA1C9].desc": {
-      "pl": "- Zadaje +10% obrażeń wrogom z Domu Pajęczyn\n- Po Oszołomieniu wychodzi z Oszołomienia na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)",
+      "pl": "- Zadaje +10% obrażeń wrogom z Domu Pająków\n- Po Przełamaniu wychodzi z Przełamania na początku następnej tury i zyskuje 1 Wzrost Mocy Ataku (1 raz na walkę)",
       "kr_sha256": "e4109b2087d2443984de132642f2eb8e4c0805dfcd1bf577e1b78c8934e22423",
       "en_sha256": "bc0bf24744663f407b7c87dadbdf1ae6557b86ce158c5c1dcbe14c92f8cef1c1",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=UnsteadyTheRings].desc": {
-      "pl": "- Maks. stosów: 3\n- Przy użyciu „Uciskanego Ciała” traci 10 Mocy Końcowej za każdy stos\n- Jeżeli po zakończeniu ataku „Uciskanego Ciała” wartość wynosi 3, efekt znika, a jednostka pozostaje w stanie Oszołomienia do następnej tury",
+      "pl": "- Maks. stosów: 3\n- Przy użyciu „Uciskanego Ciała” traci 10 Mocy Końcowej za każdy stos\n- Jeżeli po zakończeniu ataku „Uciskanego Ciała” wartość wynosi 3, efekt znika, a jednostka pozostaje w stanie Przełamania do następnej tury",
       "kr_sha256": "3371a99d311a06f77e3e373d3a80ee8091ce9cecc16861c4fc6c6f7a06cfddf5",
       "en_sha256": "37d57c8fc06eed104a9d1e3843a3ed0b216363d7211fa8a2f8cb8e21b361f7ed",
       "origin": "ai"

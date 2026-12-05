@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -46,21 +46,19 @@
 
 ### 0 LCB Sinner — Hong Lu
 
-> Hong Lu’s 1st Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 0                                                          |
-| Sezon                     | 0                                                          |
-| HP                        | 66 (+2,28 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                         |
-| Słowa kluczowe            | Sinking, Rupture                                           |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 0                                                         |
+| Sezon                     | 0                                                         |
+| HP                        | 66 (+2,28 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | Limbus Company, LCB                                       |
+| Słowa kluczowe            | Sinking, Rupture                                          |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Downward Cleave
 
@@ -152,21 +150,19 @@ At the start of the combat phase, the ally with the least SP heals 6 SP.
 
 ### 00 Kurokumo Clan Wakashu — Hong Lu
 
-> Hong Lu’s 2nd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 76 (+2,6 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Black_Cloud                                                |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 76 (+2,6 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Kurokumo Clan                                             |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Cleave
 
@@ -260,21 +256,19 @@ The last Coin on the last skill in the chain inflicts 3 Bleed.
 
 ### 000 Tingtang Gang Gangleader — Hong Lu
 
-> Hong Lu’s 3rd Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 1                                                          |
-| HP                        | 76 (+2,6 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Envy                                                       |
-| Przynależność             | Kong_Kong                                                  |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20230227                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 1                                                         |
+| HP                        | 76 (+2,6 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Envy                                                      |
+| Przynależność             | Tingtang Gang                                             |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20230227                                                  |
 
 #### Umiejętność 1 (×3): Throat Slit
 
@@ -377,21 +371,19 @@ Heal (2x Gluttony Reson.) SP next turn.
 
 ### 00 Liu Assoc. South Section 5 — Hong Lu
 
-> Hong Lu’s 4th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 76 (+2,6 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom +1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Liu                                                        |
-| Słowa kluczowe            | Burn                                                       |
-| Data aktualizacji         | 20230406                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 76 (+2,6 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom +1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | Liu Association                                           |
+| Słowa kluczowe            | Burn                                                      |
+| Data aktualizacji         | 20230406                                                  |
 
 #### Umiejętność 1 (×3): Warm Up
 
@@ -485,21 +477,19 @@ At 30+ SP, inflict +1 Burn Count with the effects of attack skills/coins.
 
 ### 000 K Corp. Class 3 Excision Staff — Hong Lu
 
-> Hong Lu’s 5th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 2                                                          |
-| HP                        | 99 (+3,41 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 1–5 / 2–5 / 2–6 / 2–6                                      |
-| Poziom obrony             | poziom +5                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | K_Corp                                                     |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20230629                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 2                                                         |
+| HP                        | 99 (+3,41 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 1–5 / 2–5 / 2–6 / 2–6                                     |
+| Poziom obrony             | poziom +5                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 50%                                                       |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | K Corp.                                                   |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20230629                                                  |
 
 #### Umiejętność 1 (×3): Impede the Intruder
 
@@ -607,21 +597,19 @@ At the start of the combat phase, give 2 K Corp Ampule to 1 ally with the lowest
 
 ### 00 W Corp. L2 Cleanup Agent — Hong Lu
 
-> Hong Lu’s 6th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 0                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 55% / 20%                                                  |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | W_Corp                                                     |
-| Słowa kluczowe            | Rupture, Charge                                            |
-| Data aktualizacji         | 20230824                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 0                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | W Corp.                                                   |
+| Słowa kluczowe            | Rupture, Charge                                           |
+| Data aktualizacji         | 20230824                                                  |
 
 #### Umiejętność 1 (×3): Energy Cycle
 
@@ -737,21 +725,19 @@ An ally with the slowest Speed gains 2 [Haste] next turn if at 5+ Charge Count a
 
 ### 00 Hook Office Fixer — Hong Lu
 
-> Hong Lu's 7th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | wydarzenie 9101                                            |
-| HP                        | 69 (+2,36 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −3                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Lust                                                       |
-| Przynależność             | Hook_Office                                                |
-| Słowa kluczowe            | Bleed                                                      |
-| Data aktualizacji         | 20231026                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | wydarzenie 9101                                           |
+| HP                        | 69 (+2,36 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −3                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Lust                                                      |
+| Przynależność             | Hook Office                                               |
+| Słowa kluczowe            | Bleed                                                     |
+| Data aktualizacji         | 20231026                                                  |
 
 #### Umiejętność 1 (×3): Track
 
@@ -864,21 +850,19 @@ When 1 ally with the fastest Speed defeats an enemy that has Bleed, gain 1 Attac
 
 ### 000 Dieci Assoc. South Section 4 — Hong Lu
 
-> Hong Lu's 8th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 79 (+2,51 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Dieci                                                      |
-| Słowa kluczowe            | Sinking                                                    |
-| Data aktualizacji         | 20240125                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 79 (+2,51 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Dieci Association                                         |
+| Słowa kluczowe            | Sinking                                                   |
+| Data aktualizacji         | 20240125                                                  |
 
 #### Umiejętność 1 (×3): Expend Knowledge
 
@@ -993,21 +977,19 @@ Attack End: If the target is in a staggered or defeated state by an attack from 
 
 ### 000 District 20 Yurodivy — Hong Lu
 
-> Hong Lu's 9th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 4                                                          |
-| HP                        | 70 (+2,4 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Yurodivy                                                   |
-| Słowa kluczowe            | Tremor                                                     |
-| Data aktualizacji         | 20240613                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 4                                                         |
+| HP                        | 70 (+2,4 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | Yurodiviye                                                |
+| Słowa kluczowe            | Tremor                                                    |
+| Data aktualizacji         | 20240613                                                  |
 
 #### Umiejętność 1 (×3): Deduction Start
 
@@ -1129,21 +1111,19 @@ When #1 Deployed Identity triggers Tremor Burst with Skill or Coin effects, 25% 
 
 ### 00 Fanghunt Office Fixer — Hong Lu
 
-> Hong Lu’s 10th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 00                                                         |
-| Sezon                     | 5                                                          |
-| HP                        | 73 (+2,51 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endured), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | Fang_Hunt                                                  |
-| Słowa kluczowe            | Rupture                                                    |
-| Data aktualizacji         | 20241017                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 00                                                        |
+| Sezon                     | 5                                                         |
+| HP                        | 73 (+2,51 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | Fanghunt Office                                           |
+| Słowa kluczowe            | Rupture                                                   |
+| Data aktualizacji         | 20241017                                                  |
 
 #### Umiejętność 1 (×3): Slam
 
@@ -1267,21 +1247,19 @@ When 1 ally with the fastest Speed hits an enemy that has [Rupture], inflict 1 [
 
 ### 000 Full-Stop Office Rep — Hong Lu
 
-> Hong Lu’s 11th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | wydarzenie 9105                                            |
-| HP                        | 70 (+2,4 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                      |
-| Poziom obrony             | poziom +0                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 30%                                                  |
-| Grzech wyróżniony         | Sloth                                                      |
-| Przynależność             | Full_Stop                                                  |
-| Słowa kluczowe            | Poise                                                      |
-| Data aktualizacji         | 20250109                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | wydarzenie 9105                                           |
+| HP                        | 70 (+2,4 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
+| Poziom obrony             | poziom +0                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
+| Grzech wyróżniony         | Sloth                                                     |
+| Przynależność             | Full-Stop Office                                          |
+| Słowa kluczowe            | Poise                                                     |
+| Data aktualizacji         | 20250109                                                  |
 
 #### Umiejętność 1 (×3): Take the Shot
 
@@ -1565,21 +1543,19 @@ Ally Identity that has the most [Ammo] deals +10% damage using Skills that spend
 
 ### 000 R Corp. 4th Pack Reindeer — Hong Lu
 
-> Hong Lu’s 12th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 65 (+2,39 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                      |
-| Poziom obrony             | poziom −1                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | R_Corp                                                     |
-| Słowa kluczowe            | Charge, Sinking                                            |
-| Data aktualizacji         | 20250430                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 65 (+2,39 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
+| Poziom obrony             | poziom −1                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | R Corp.                                                   |
+| Słowa kluczowe            | Charge, Sinking                                           |
+| Data aktualizacji         | 20250430                                                  |
 
 #### Umiejętność 1 (×3): Energy Strike
 
@@ -1747,21 +1723,19 @@ At 2+ [Charge]:
 
 ### 000 The Lord of Hongyuan — Hong Lu
 
-> Hong Lu's 13th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 6                                                          |
-| HP                        | 60 (+2,2 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                      |
-| Poziom obrony             | poziom −2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                                  |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | H_Corp, Family_Ga_Canceled                                 |
-| Słowa kluczowe            | Rupture, Poise                                             |
-| Data aktualizacji         | 20250814                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 6                                                         |
+| HP                        | 60 (+2,2 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
+| Poziom obrony             | poziom −2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | H Corp., Jia Family                                       |
+| Słowa kluczowe            | Rupture, Poise                                            |
+| Data aktualizacji         | 20250814                                                  |
 
 #### Umiejętność 1 (×3): I Wish to Open the Path
 
@@ -2023,21 +1997,19 @@ Identity that has the least current HP percentage: Deal +(types of Deathrites on
 
 ### 000 The House of Spiders: The Ring Nursefather — Hong Lu
 
-> Hong Lu's 14th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 66 (+3,03 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                        |
-| Grzech wyróżniony         | Pride                                                      |
-| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House            |
-| Słowa kluczowe            | Bleed, Charge                                              |
-| Data aktualizacji         | 20260402                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 66 (+3,03 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 50%                                                       |
+| Grzech wyróżniony         | Pride                                                     |
+| Przynależność             | School of Corporism, The Ring, The House of Spiders       |
+| Słowa kluczowe            | Bleed, Charge                                             |
+| Data aktualizacji         | 20260402                                                  |
 
 #### Umiejętność 1 (×3): Anatomize
 
@@ -2450,21 +2422,19 @@ Turn End: Inflict 2 [Offense Level Down] and +1 [Bleed] Count next turn on 1 ene
 
 ### 000 S Corp. Ch'unokkun — Hong Lu
 
-> Hong Lu's 15th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 7                                                          |
-| HP                        | 84 (+2,9 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×0,5 (Endured), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Stagger (HP)        | 55% / 20%                                                  |
-| Grzech wyróżniony         | Glut.                                                      |
-| Przynależność             | S_Corp                                                     |
-| Słowa kluczowe            | Bleed, Poise                                               |
-| Data aktualizacji         | 20260611                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 7                                                         |
+| HP                        | 84 (+2,9 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
+| Grzech wyróżniony         | Glut.                                                     |
+| Przynależność             | S Corp.                                                   |
+| Słowa kluczowe            | Bleed, Poise                                              |
+| Data aktualizacji         | 20260611                                                  |
 
 #### Umiejętność 1 (×3): Constricting Ohra Bonds
 
@@ -2649,21 +2619,19 @@ When 1 ally with the earliest Deployment order attacks an enemy that has [Bind],
 
 ### 000 Cinq Assoc. East Section 3 — Hong Lu
 
-> Hong Lu's 16th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 0                                                          |
-| HP                        | 82 (+2,82 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                      |
-| Poziom obrony             | poziom +2                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endured), Blunt ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                            |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Cinq                                                       |
-| Słowa kluczowe            | Poise, Burn                                                |
-| Data aktualizacji         | 20260820                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 0                                                         |
+| HP                        | 82 (+2,82 za poziom)                                      |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
+| Poziom obrony             | poziom +2                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | Cinq Association                                          |
+| Słowa kluczowe            | Poise, Burn                                               |
+| Data aktualizacji         | 20260820                                                  |
 
 #### Umiejętność 1 (×3): Fa Jin
 
@@ -2868,21 +2836,19 @@ Deal +([Burn] Potency on target)% damage on Critical Hit (max 15%)
 
 ### 000 Haute Couture:: Le Noir 3F Public Address Room — Hong Lu
 
-> Hong Lu's 17th Identity
-
-| Parametr                  | Wartość bazowa                                             |
-| ------------------------- | ---------------------------------------------------------- |
-| Rzadkość                  | 000                                                        |
-| Sezon                     | 8                                                          |
-| HP                        | 95 (+3,4 za poziom)                                        |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
-| Poziom obrony             | poziom +4                                                  |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endured) |
-| Progi Stagger (HP)        | 45%                                                        |
-| Grzech wyróżniony         | Gloom                                                      |
-| Przynależność             | Le_Noir, Sisyphe                                           |
-| Słowa kluczowe            | Charge, Tremor                                             |
-| Data aktualizacji         | 20261029                                                   |
+| Parametr                  | Wartość bazowa                                            |
+| ------------------------- | --------------------------------------------------------- |
+| Rzadkość                  | 000                                                       |
+| Sezon                     | 8                                                         |
+| HP                        | 95 (+3,4 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
+| Poziom obrony             | poziom +4                                                 |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
+| Progi Przełamania (HP)    | 45%                                                       |
+| Grzech wyróżniony         | Gloom                                                     |
+| Przynależność             | Le Noir, Sisyphe                                          |
+| Słowa kluczowe            | Charge, Tremor                                            |
+| Data aktualizacji         | 20261029                                                  |
 
 #### Umiejętność 1 (×3): Please Listen to Me
 

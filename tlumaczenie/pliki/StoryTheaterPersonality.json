@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=23GuCooker_ryoshu_analysis].content": {
-      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika Wykonawczego jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
+      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
       "kr_sha256": "33519b2938f6cab93f38cc435f7c54d087fe8134dd7ba65db85174fa7526497c",
       "en_sha256": "bbfc5c88bb4c784c4af3b990089f12dccd8c02b13abdf7a80aae4371a68d74df",
       "origin": "ai"
@@ -24,18 +24,18 @@
       "en_sha256": "802e0d6bd8a65970bb192b87b118cdb3927d21937c30b0bf9a6c41d2f1cb4883"
     },
     "dataList[id=P10103].content": {
-      "pl": "Salsu Rodu Ostrza: historia Yi Sanga",
+      "pl": "Zabójca Rodu Ostrza: historia Yi Sanga",
       "kr_sha256": "6c941e31225320d0bd933df49d398a548c7d3528fb46395638185815c65daef5",
       "en_sha256": "46c5b3a67c20ba4ee18c7284fef4d882c827e9d4485e91ed1eaa51ee66345d76"
     },
     "dataList[id=P10104].content": {
-      "pl": "Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga",
+      "pl": "Rozkwitłe E.G.O::Kamelia: historia Yi Sanga",
       "kr_sha256": "16e9788172d44d5dd3906861682f1aa28586e206ba231982d89304168d1fed0d",
       "en_sha256": "3416903cf1da5d242d16dc50c5852c486172793563045daec0abb44851e0ea9b",
       "origin": "ai"
     },
     "dataList[id=P10105].content": {
-      "pl": "Fikser Biura Trzonowca: historia Yi Sanga",
+      "pl": "Fikser Biura Trzonowiec: historia Yi Sanga",
       "kr_sha256": "e5f4c266cfd9395ab675835d46715c7f1378028d10c8078ea9a9903f2d6684a9",
       "en_sha256": "c5a82f473eb983ff0cd33eba2d6196c2ed8c1101529b56c0dff46338f73d4aa4",
       "origin": "ai"
@@ -59,7 +59,7 @@
       "origin": "ai"
     },
     "dataList[id=P10109].content": {
-      "pl": "Student Pointylizmu Serdecznego: historia Yi Sanga",
+      "pl": "Student Pointylizmu Serdecznego Palca: historia Yi Sanga",
       "kr_sha256": "d89463a98a273be8ee464431c39a576fa7974e940409bb6b05d2361a69f4beac",
       "en_sha256": "d9c12acb4c21fa359c304abca6082f1868a7023a7b6b3b38a2a28f6cd5e01c0d",
       "origin": "ai"
@@ -98,13 +98,13 @@
       "origin": "ai"
     },
     "dataList[id=P10208].content": {
-      "pl": "Salsu Rodu Ostrza: historia Faust",
+      "pl": "Zabójca Rodu Ostrza: historia Faust",
       "kr_sha256": "1640a85233806c0efebfde52ff13d5397e071f1d9be09b2d3124dc5f9f322f0b",
       "en_sha256": "3550ea8b6949e4235c965bfea62edbce2521b264bb17704d8e40f155acafdf2c",
       "origin": "ai"
     },
     "dataList[id=P10209].content": {
-      "pl": "Kamerdynerka Wichrowych Wzgórz: historia Faust",
+      "pl": "Butler Wuthering Heights: historia Faust",
       "kr_sha256": "3dbb904b70d25be8d3eb1522a216b30fd85ed287fe50840c9dfca984abfa7973",
       "en_sha256": "99cea6df57cfacc60de8d3edee2eb3dd8ea44daf9bc206aa990542a36f1f13b2",
       "origin": "ai"
@@ -131,7 +131,7 @@
       "origin": "ai"
     },
     "dataList[id=P10306].content": {
-      "pl": "Młodsza Siostra Środkowego: historia Don Quixote",
+      "pl": "Młodsza Siostra Środkowego Palca: historia Don Quixote",
       "kr_sha256": "bb837c0060460a105e43e793af45015b9e5c0f68b3888dcaaa030ff4bc93d027",
       "en_sha256": "6073ea5cea1582580229101766a38759216db4d3e78c8bc0904244a81a8f68f6",
       "origin": "ai"
@@ -143,7 +143,7 @@
       "origin": "ai"
     },
     "dataList[id=P10308].content": {
-      "pl": "Salsu Rodu Ostrza: historia Don Quixote",
+      "pl": "Zabójca Rodu Ostrza: historia Don Quixote",
       "kr_sha256": "6682bff940a268881cb97a5b0d6c3f288c0f45a08afd8392e6001487312f073f",
       "en_sha256": "f430e8d55809c61dbc33653c4cb08522460eb64affe70e4bfebceca446c1a765",
       "origin": "ai"
@@ -182,7 +182,7 @@
       "origin": "ai"
     },
     "dataList[id=P10408].content": {
-      "pl": "Główna Kamerdynerka Rodu Edgarów: historia Ryōshū",
+      "pl": "Chief Butler Rodu Edgarów: historia Ryōshū",
       "kr_sha256": "e67c42ad82a2b51c13036dd731b2ec71480516f82201981be12a001dc692f5ce",
       "en_sha256": "a6dbf425e41c5e74612117f51dd2a86e7ecd23a622a104b38fa9ecadbf3136f9",
       "origin": "ai"
@@ -209,7 +209,7 @@
       "en_sha256": "3ef9034d8beefa349cb6f15ef51dbe8407fe13dda2eaa5a5988336217a249ade"
     },
     "dataList[id=P10505].content": {
-      "pl": "Fikser Warsztatu Różanego Klucza: historia Meursaulta",
+      "pl": "Fikser Warsztatu Różany Klucz: historia Meursaulta",
       "kr_sha256": "4b68b0c033cec2d6c9dcbf0e25bf6f60d03673543680e5e42d20410902a4edd4",
       "en_sha256": "f9fd6212297f047e75c318d3fa9f708ae7e216ab243b4a2bbc3c49420d1b08c0",
       "origin": "ai"
@@ -221,19 +221,19 @@
       "origin": "ai"
     },
     "dataList[id=P10507].content": {
-      "pl": "Młodszy Brat Środkowego: historia Meursaulta",
+      "pl": "Młodszy Brat Środkowego Palca: historia Meursaulta",
       "kr_sha256": "b417b96e857c779bf54e444c025809c5ccf1d4263bb2a3f3fcb0c50b741297f1",
       "en_sha256": "f26cdb1233be214edb57353f5a9496f1ca5001280c5e313ffffd9c145c14dc80",
       "origin": "ai"
     },
     "dataList[id=P10508].content": {
-      "pl": "Mentor Rodu Ostrza: historia Meursaulta",
+      "pl": "Przywódca Rodu Ostrza: historia Meursaulta",
       "kr_sha256": "ce3efcde6c7d4074b0ff8b13ad77e2fa45968b88b7fd585c2c718480dd04d78b",
       "en_sha256": "26fac6e93bd8d9b62b2306504b9eaac1352d02c491a9a5ccfd916747bafb8b7c",
       "origin": "ai"
     },
     "dataList[id=P10509].content": {
-      "pl": "Szef Martwych Królików: historia Meursaulta",
+      "pl": "Szef Dead Rabbits: historia Meursaulta",
       "kr_sha256": "260127909badc73ea25701adc64ea0f19642e6d02d655344dfcfa83784ad8af9",
       "en_sha256": "c059f9c7095ca146f6ec2fac35b16dad48bb2774d5e3cca9097b5084293ddf49",
       "origin": "ai"
@@ -254,7 +254,7 @@
       "en_sha256": "970725341d76b7ed9a4950dea8d532911e7c02842a7c05ebc258a0d652c8e653"
     },
     "dataList[id=P10605].content": {
-      "pl": "Pracownik wycinania 3. klasy K Corp.: historia Hong Lu",
+      "pl": "Pracownik ekscyzji 3. klasy K Corp.: historia Hong Lu",
       "kr_sha256": "8e349deeaa13c24ccde5406fe2347f1fbf975fa9b27372fa6aad7589f778a006",
       "en_sha256": "373eca20fc38550c7123ccf5e7fa8e0e325c6a301c64cd5aae941ed0cf5a399f",
       "origin": "ai"
@@ -299,7 +299,7 @@
       "en_sha256": "4eb03e98c4ef5339b5327c2980d116511da8f1b697962153776a49a11bc0d9a9"
     },
     "dataList[id=P10705].content": {
-      "pl": "Lobotomy E.G.O::Lisi Deszcz: historia Heathcliffa",
+      "pl": "Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa",
       "kr_sha256": "bdf8edc6635f0a4897836d5f0d5c19b806ce6265a3a3ad37938a200a4c94a890",
       "en_sha256": "5411abf274968590d0e20e83eb037cdfee2b42cb6befb4a0bad89b69b67b26a3",
       "origin": "ai"
@@ -350,7 +350,7 @@
       "origin": "ai"
     },
     "dataList[id=P10807].content": {
-      "pl": "Fikserka Stoczni Trzonowca: historia Ishmael",
+      "pl": "Fikserka Stoczni Trzonowiec: historia Ishmael",
       "kr_sha256": "6b1ab0a898bed519bf7cc13a718b2cc1faef9214b4384ddebc26cefa05774da5",
       "en_sha256": "30f715ef97ede75cd0812e55f2854c63095a1daba22e88a89ab3367085b62632",
       "origin": "ai"
@@ -362,7 +362,7 @@
       "origin": "ai"
     },
     "dataList[id=P10809].content": {
-      "pl": "Kamerdynerka Rodu Edgarów: historia Ishmael",
+      "pl": "Butler Rodu Edgarów: historia Ishmael",
       "kr_sha256": "773474410f53d2f24f193278782d12e841279deedc08426d3e4ea26930848a94",
       "en_sha256": "68e7a363bb94f4b1bc5423a207d52a6e857467860c611e6a9252aedbab8b8a5e",
       "origin": "ai"
@@ -383,7 +383,7 @@
       "en_sha256": "819daeb11258043250ae89ac8a727663e0fde0ac0dd3c0de293f04845938fe69"
     },
     "dataList[id=P10905].content": {
-      "pl": "Szefowa Warsztatu Różanego Klucza: historia Rodion",
+      "pl": "Szefowa Warsztatu Różany Klucz: historia Rodion",
       "kr_sha256": "a91df0815113f3407145c7fa88ea3878a17e8d598a9a57c09b9347d7523e2143",
       "en_sha256": "cf43d34a07c1a342e2e0d54e31a74d8c1f2750f2d06f800a25b34c208cd71d0a",
       "origin": "ai"
@@ -407,7 +407,7 @@
       "origin": "ai"
     },
     "dataList[id=P11002].content": {
-      "pl": "Salsu Rodu Ostrza: historia Sinclaira",
+      "pl": "Zabójca Rodu Ostrza: historia Sinclaira",
       "kr_sha256": "58b614ffb58416fe5d56aa26af9962c0552cbf96d321287d03b6edc71befa348",
       "en_sha256": "7dac61d877e59d38550427e6182dd277392375c5a7e6738dee2c0d7940401ef9"
     },
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=P11007].content": {
-      "pl": "Fikser Stoczni Trzonowca: historia Sinclaira",
+      "pl": "Fikser Stoczni Trzonowiec: historia Sinclaira",
       "kr_sha256": "136c7d7822668e6f1bbc2d8029ecd7abe36e3b6f88b37b4b1026a81088763a60",
       "en_sha256": "3f0a19f9c2d7f34de6b42f5ddeda92759a3a32e250d12eb9e42942706485202e",
       "origin": "ai"
@@ -445,13 +445,13 @@
       "origin": "ai"
     },
     "dataList[id=P11009].content": {
-      "pl": "Fikser Biura Świtu: historia Sinclaira",
+      "pl": "Fikser Biura Jutrzenka: historia Sinclaira",
       "kr_sha256": "4b8338e773c464858075355ab58a6b126bca9c8277dc8552b17c8a71d7df1df4",
       "en_sha256": "77e59144025b91864623c4d2abd44bad7e36dc296ba340a2d3e367950e94ed91",
       "origin": "ai"
     },
     "dataList[id=P11102].content": {
-      "pl": "Salsu Rodu Ostrza: historia Outis",
+      "pl": "Zabójca Rodu Ostrza: historia Outis",
       "kr_sha256": "e5be672f44097afa55322c91f0e197f81931f919bb89c07ddcd02ff1425e6bc3",
       "en_sha256": "9a4317d6c275b5dedfb7453d2d72bd0713bfe3438653b576ed9d8a8ef459c5d6"
     },
@@ -466,7 +466,7 @@
       "en_sha256": "549e9cdb761b26b08e0c138c3b6dd7e716f8395c28710dfe0dabc684d2e0147c"
     },
     "dataList[id=P11105].content": {
-      "pl": "Fikserka Biura Trzonowca: historia Outis",
+      "pl": "Fikserka Biura Trzonowiec: historia Outis",
       "kr_sha256": "3d0ef8a1be9956546ea18e33ded049b7d17ce7be0b601adbab083d5156b2eb43",
       "en_sha256": "b01b4da0d50f04863063efe06fbf3a46607d29d0ded6edf89eaf83dd0ff2538b",
       "origin": "ai"
@@ -478,19 +478,19 @@
       "origin": "ai"
     },
     "dataList[id=P11107].content": {
-      "pl": "Lobotomy E.G.O::Magiczny Pocisk: historia Outis",
+      "pl": "Lobotomy E.G.O::Zaczarowana Kula: historia Outis",
       "kr_sha256": "bfc859faceef1965360f95b5986470ca16cf101c40b0d34703f37bd6a3d8551c",
       "en_sha256": "7d81dee4ab3db9db48c46d08625231930c2bd3fed9b6e5df67a50d752f1942cb",
       "origin": "ai"
     },
     "dataList[id=P11108].content": {
-      "pl": "Główna Kamerdynerka Wichrowych Wzgórz: historia Outis",
+      "pl": "Chief Butler Wuthering Heights: historia Outis",
       "kr_sha256": "1c7195846a081b71450216c351cd6f907682f0c312b503f42fa39d4de4cfe4c3",
       "en_sha256": "4ca766cf914604bed87facec55effc00129cff9e51dc8d0ea9a4d31b6bfa73f3",
       "origin": "ai"
     },
     "dataList[id=P11109].content": {
-      "pl": "Studentka Pointylizmu Serdecznego: historia Outis",
+      "pl": "Studentka Pointylizmu Serdecznego Palca: historia Outis",
       "kr_sha256": "7d362c2123f617a5ccc1050b967bd7cc8ee6a5a32a8c9af5b173557267498871",
       "en_sha256": "999a5e910d62d3b6f07772ab9abbb378ef6c56e0c9cbc5b2d1e86af54fec4605",
       "origin": "ai"
@@ -511,7 +511,7 @@
       "en_sha256": "447bbdd3feaf9265d936fda5b4e1b9dba7e08665ee13d60ed1ad9ed1b6eb1096"
     },
     "dataList[id=P11205].content": {
-      "pl": "Fikser Warsztatu Różanego Klucza: historia Gregora",
+      "pl": "Fikser Warsztatu Różany Klucz: historia Gregora",
       "kr_sha256": "054e43ac3ce84c37e94f1ec9959e2edb2a5f82150fe8676abd28046ae17d75ef",
       "en_sha256": "0ec1c319871dc10ff87a04525d103163d8b0f1528b583b64c894b1a9e498857a",
       "origin": "ai"
@@ -523,13 +523,13 @@
       "origin": "ai"
     },
     "dataList[id=P11207].content": {
-      "pl": "Pierwszy oficer Piratów Podwójnego Haka: historia Gregora",
+      "pl": "Zastępca kapitana Piratów Dwóch Haków: historia Gregora",
       "kr_sha256": "381c46a64ca4d2cac8827ecb6082a8e9b001d95ff730b01850549241ab74de6b",
       "en_sha256": "ea5418b58b5711fb6857ee1e9614d8f3d4064894dd832390a3216eeb36386776",
       "origin": "ai"
     },
     "dataList[id=P11208].content": {
-      "pl": "Kapitan Klanu Kurokumo: historia Gregora",
+      "pl": "Wicedowódca Klanu Kurokumo: historia Gregora",
       "kr_sha256": "b7a809a487392839334eeb44b7d4ee9ef075032b8769a4fcc76808feb05e0816",
       "en_sha256": "3f075b66fe824889eef2439630e1e674b12f7e7da000a1bdc56726688242f992",
       "origin": "ai"
@@ -559,7 +559,7 @@
       "origin": "ai"
     },
     "dataList[id=Wcorp_ryoshu_analysis].content": {
-      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika Wykonawczego jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
+      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
       "kr_sha256": "33519b2938f6cab93f38cc435f7c54d087fe8134dd7ba65db85174fa7526497c",
       "en_sha256": "bbfc5c88bb4c784c4af3b990089f12dccd8c02b13abdf7a80aae4371a68d74df",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=blade_faust_analysis].content": {
-      "pl": "Grzeszniczka, która skonstruowała silnik Mefistofelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
+      "pl": "Grzeszniczka, która skonstruowała silnik Mephistophelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
       "kr_sha256": "dbb7516d0bb25d9ddbf37587e5cdb47a5447aef0a656368fa641e8e2729f290f",
       "en_sha256": "87604e09d3ee70485e76255e9df4ed7a550d776fcd6f73919220cc6ff2ccb598",
       "origin": "ai"
@@ -619,7 +619,7 @@
       "origin": "ai"
     },
     "dataList[id=blade_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -673,7 +673,7 @@
       "origin": "ai"
     },
     "dataList[id=butler_ryoshu_analysis].content": {
-      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika Wykonawczego jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
+      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
       "kr_sha256": "33519b2938f6cab93f38cc435f7c54d087fe8134dd7ba65db85174fa7526497c",
       "en_sha256": "bbfc5c88bb4c784c4af3b990089f12dccd8c02b13abdf7a80aae4371a68d74df",
       "origin": "ai"
@@ -739,7 +739,7 @@
       "origin": "ai"
     },
     "dataList[id=deadrabbit_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -751,19 +751,19 @@
       "origin": "ai"
     },
     "dataList[id=dialog01].content": {
-      "pl": "Rozmowa #1",
+      "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1",
       "origin": "ai"
     },
     "dataList[id=dialog02].content": {
-      "pl": "Rozmowa #2",
+      "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d",
       "origin": "ai"
     },
     "dataList[id=dialog03].content": {
-      "pl": "Rozmowa #3",
+      "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647",
       "origin": "ai"
@@ -817,7 +817,7 @@
       "origin": "ai"
     },
     "dataList[id=failure].content": {
-      "pl": "Porażka w walce",
+      "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528",
       "origin": "ai"
@@ -871,7 +871,7 @@
       "origin": "ai"
     },
     "dataList[id=kcorp_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=kurokumo_ryoshu_analysis].content": {
-      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika Wykonawczego jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
+      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
       "kr_sha256": "33519b2938f6cab93f38cc435f7c54d087fe8134dd7ba65db85174fa7526497c",
       "en_sha256": "bbfc5c88bb4c784c4af3b990089f12dccd8c02b13abdf7a80aae4371a68d74df",
       "origin": "ai"
@@ -919,7 +919,7 @@
       "origin": "ai"
     },
     "dataList[id=lccb_ryoshu_analysis].content": {
-      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika Wykonawczego jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
+      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
       "kr_sha256": "33519b2938f6cab93f38cc435f7c54d087fe8134dd7ba65db85174fa7526497c",
       "en_sha256": "bbfc5c88bb4c784c4af3b990089f12dccd8c02b13abdf7a80aae4371a68d74df",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=lcorp_faust_analysis].content": {
-      "pl": "Grzeszniczka, która skonstruowała silnik Mefistofelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
+      "pl": "Grzeszniczka, która skonstruowała silnik Mephistophelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
       "kr_sha256": "dbb7516d0bb25d9ddbf37587e5cdb47a5447aef0a656368fa641e8e2729f290f",
       "en_sha256": "87604e09d3ee70485e76255e9df4ed7a550d776fcd6f73919220cc6ff2ccb598",
       "origin": "ai"
@@ -949,7 +949,7 @@
       "origin": "ai"
     },
     "dataList[id=lego_faust_analysis].content": {
-      "pl": "Grzeszniczka, która skonstruowała silnik Mefistofelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
+      "pl": "Grzeszniczka, która skonstruowała silnik Mephistophelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
       "kr_sha256": "dbb7516d0bb25d9ddbf37587e5cdb47a5447aef0a656368fa641e8e2729f290f",
       "en_sha256": "87604e09d3ee70485e76255e9df4ed7a550d776fcd6f73919220cc6ff2ccb598",
       "origin": "ai"
@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=liu_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1027,7 +1027,7 @@
       "origin": "ai"
     },
     "dataList[id=liu_ryoshu_analysis].content": {
-      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika Wykonawczego jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
+      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
       "kr_sha256": "33519b2938f6cab93f38cc435f7c54d087fe8134dd7ba65db85174fa7526497c",
       "en_sha256": "bbfc5c88bb4c784c4af3b990089f12dccd8c02b13abdf7a80aae4371a68d74df",
       "origin": "ai"
@@ -1063,7 +1063,7 @@
       "origin": "ai"
     },
     "dataList[id=middlefinger_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[id=ncorp_faust_analysis].content": {
-      "pl": "Grzeszniczka, która skonstruowała silnik Mefistofelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
+      "pl": "Grzeszniczka, która skonstruowała silnik Mephistophelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
       "kr_sha256": "dbb7516d0bb25d9ddbf37587e5cdb47a5447aef0a656368fa641e8e2729f290f",
       "en_sha256": "87604e09d3ee70485e76255e9df4ed7a550d776fcd6f73919220cc6ff2ccb598",
       "origin": "ai"
@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=ncorp_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=organization].content": {
-      "pl": "Wystawienie do składu",
+      "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186",
       "origin": "ai"
@@ -1183,7 +1183,7 @@
       "origin": "ai"
     },
     "dataList[id=rcorp_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[id=seven_faust_analysis].content": {
-      "pl": "Grzeszniczka, która skonstruowała silnik Mefistofelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
+      "pl": "Grzeszniczka, która skonstruowała silnik Mephistophelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
       "kr_sha256": "dbb7516d0bb25d9ddbf37587e5cdb47a5447aef0a656368fa641e8e2729f290f",
       "en_sha256": "87604e09d3ee70485e76255e9df4ed7a550d776fcd6f73919220cc6ff2ccb598",
       "origin": "ai"
@@ -1243,7 +1243,7 @@
       "origin": "ai"
     },
     "dataList[id=seven_ryoshu_analysis].content": {
-      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika Wykonawczego jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
+      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
       "kr_sha256": "33519b2938f6cab93f38cc435f7c54d087fe8134dd7ba65db85174fa7526497c",
       "en_sha256": "bbfc5c88bb4c784c4af3b990089f12dccd8c02b13abdf7a80aae4371a68d74df",
       "origin": "ai"
@@ -1285,19 +1285,19 @@
       "origin": "ai"
     },
     "dataList[id=success].content": {
-      "pl": "Zwycięstwo w walce",
+      "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895",
       "origin": "ai"
     },
     "dataList[id=sync_dialog01].content": {
-      "pl": "Rozmowa po Synchronizacji #1",
+      "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252",
       "origin": "ai"
     },
     "dataList[id=sync_dialog02].content": {
-      "pl": "Rozmowa po Synchronizacji #2",
+      "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6",
       "origin": "ai"
@@ -1339,13 +1339,13 @@
       "origin": "ai"
     },
     "dataList[id=wcorp_faust_analysis].content": {
-      "pl": "Grzeszniczka, która skonstruowała silnik Mefistofelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
+      "pl": "Grzeszniczka, która skonstruowała silnik Mephistophelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
       "kr_sha256": "dbb7516d0bb25d9ddbf37587e5cdb47a5447aef0a656368fa641e8e2729f290f",
       "en_sha256": "87604e09d3ee70485e76255e9df4ed7a550d776fcd6f73919220cc6ff2ccb598",
       "origin": "ai"
     },
     "dataList[id=wcorp_meursault_analysis].content": {
-      "pl": "Wymaga jasnych i krótkich rozkazów — niewymagających żadnego własnego osądu.",
+      "pl": "Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.",
       "kr_sha256": "7534f8b2d3e52edb72f40fc617b72b720f1de0cc6479f3bd78eff0c6391e2f2f",
       "en_sha256": "0764ab27b49c72bef6b3420967e7c4c3729b7094396899cac4e8c95ab17f959e",
       "origin": "ai"
@@ -1363,7 +1363,7 @@
       "origin": "ai"
     },
     "dataList[id=wuthering_faust_analysis].content": {
-      "pl": "Grzeszniczka, która skonstruowała silnik Mefistofelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
+      "pl": "Grzeszniczka, która skonstruowała silnik Mephistophelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
       "kr_sha256": "dbb7516d0bb25d9ddbf37587e5cdb47a5447aef0a656368fa641e8e2729f290f",
       "en_sha256": "87604e09d3ee70485e76255e9df4ed7a550d776fcd6f73919220cc6ff2ccb598",
       "origin": "ai"
@@ -1399,7 +1399,7 @@
       "origin": "ai"
     },
     "dataList[id=yuro_ryoshu_analysis].content": {
-      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika Wykonawczego jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
+      "pl": "Każdy Grzesznik ma własne credo i obowiązkiem Kierownika jest je szanować — lecz w niektórych przypadkach trudno będzie nawet udawać zrozumienie. Z pewnością zauważyłeś już, że ta Grzeszniczka na co dzień milczy, paląc papierosa za papierosem, a jej oczy rozbłyskują euforią wyłącznie w trakcie walki. Uważa, że bezmyślne roztrzaskiwanie głów wrogów to prostacki akt cofający sztukę w rozwoju. [OSTRZEŻENIE] — za tą Grzeszniczką stoją wpływy, z którymi nawet nasza firma miałaby problem; stanowczo odradzamy ściąganie na siebie jej osobistej urazy.",
       "kr_sha256": "33519b2938f6cab93f38cc435f7c54d087fe8134dd7ba65db85174fa7526497c",
       "en_sha256": "bbfc5c88bb4c784c4af3b990089f12dccd8c02b13abdf7a80aae4371a68d74df",
       "origin": "ai"
@@ -1411,7 +1411,7 @@
       "origin": "ai"
     },
     "dataList[id=zwei_faust_analysis].content": {
-      "pl": "Grzeszniczka, która skonstruowała silnik Mefistofelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
+      "pl": "Grzeszniczka, która skonstruowała silnik Mephistophelesa — autobusu Limbus Company. Sama utrzymuje, że w całym Mieście nie ma nikogo dorównującego jej wiedzą i mądrością, i nie sposób odmówić jej racji. Jej wyniosła postawa podczas rozmów z Kierownikiem może budzić irytację, lecz wobec faktu, iż traktuje z subtelną wyższością absolutnie każdego, nie ma najmniejszych szans na zmianę. Zalecamy po prostu przytaknąć i puścić to mimo uszu. Choć jej geniusz nie ma sobie równych, sami nie wiemy jeszcze, jak z niego właściwie korzystać. Być może odkryje to właśnie Kierownik?",
       "kr_sha256": "dbb7516d0bb25d9ddbf37587e5cdb47a5447aef0a656368fa641e8e2729f290f",
       "en_sha256": "87604e09d3ee70485e76255e9df4ed7a550d776fcd6f73919220cc6ff2ccb598",
       "origin": "ai"

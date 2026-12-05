@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=mowe_reward_popup_desc].content": {
-      "pl": "Zdobywaj <color=#ff99e6>[Pakiet Rekonstrukcyjny Pasażera]</color> przez:\nukończenia etapów wydarzenia i lochów oraz pierwsze ukończenia etapów i lochów Głównej Fabuły, a także Lustrzane Lochy.\n\nW oknie <color=#ff99e6>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#ff99e6>[Pakiety Rekonstrukcyjne Pasażera]</color>.",
+      "pl": "Zdobywaj <color=#ff99e6>[Pakiet Rekonstrukcyjny Pasażera]</color> przez:\nukończenia etapów wydarzenia i lochów oraz pierwsze ukończenia etapów i lochów Głównej Fabuły, a także Lochy Lustra.\n\nW oknie <color=#ff99e6>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#ff99e6>[Pakiety Rekonstrukcyjne Pasażera]</color>.",
       "kr_sha256": "53f228fefd70d6521c0f33918c0145d94620d28b8636f7f48447b1e87a20e590",
       "en_sha256": "7f3eeb895bd9d869317bf2ad574c3a425e0b8e122f428b73b2bcfe56cdffd822",
       "origin": "ai"
@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[id=mowe_rewardpage_desc].content": {
-      "pl": "Ukończoną każdą etap wydarzenia, zdobywasz <color=#ff99e6>[Pakiet Rekonstrukcyjny Pasażera]</color>. Możesz go także zdobyć za pierwsze ukończenia etapów Głównej Fabuły lub Lustrzane Lochy.\n\nUkończywszy etapy wydarzenia lub Głównej Fabuły albo Lustrzane Lochy, z pewnym prawdopodobieństwem zdobędziesz <color=#ff99e6>[Pakiet Rekonstrukcyjny Fiksera]</color>, który od razu zamienia się na 20 <color=#ff99e6>[Pakietów Rekonstrukcyjnych Pasażera]</color>.\n\nW oknie <color=#ff99e6>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#ff99e6>[Pakiety Rekonstrukcyjne Pasażera]</color>.",
+      "pl": "Ukończoną każdą etap wydarzenia, zdobywasz <color=#ff99e6>[Pakiet Rekonstrukcyjny Pasażera]</color>. Możesz go także zdobyć za pierwsze ukończenia etapów Głównej Fabuły lub Lochy Lustra.\n\nUkończywszy etapy wydarzenia lub Głównej Fabuły albo Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz <color=#ff99e6>[Pakiet Rekonstrukcyjny Fiksera]</color>, który od razu zamienia się na 20 <color=#ff99e6>[Pakietów Rekonstrukcyjnych Pasażera]</color>.\n\nW oknie <color=#ff99e6>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#ff99e6>[Pakiety Rekonstrukcyjne Pasażera]</color>.",
       "kr_sha256": "5319b96c3769ee76283aeb2d7edb001a3ffff341ee2a133627bfe2a2057579ec",
       "en_sha256": "964b11a961efd18f44e28bd98bceb4dd04bd7f5ebf3caaba3b5a8ab17921f43b",
       "origin": "ai"
     },
     "dataList[id=mowe_scrap_guide_desc].content": {
-      "pl": "Ukończywszy etapy wydarzenia lub Głównej Fabuły albo Lustrzane Lochy, z pewnym prawdopodobieństwem zdobędziesz <color=#ff99e6>[Pakiet Rekonstrukcyjny Fiksera]</color>.\n\n<color=#ff99e6>[Pakiet Rekonstrukcyjny Fiksera]</color> od razu zamienia się na 20 <color=#ff99e6>[Pakietów Rekonstrukcyjnych Pasażera]</color>.",
+      "pl": "Ukończywszy etapy wydarzenia lub Głównej Fabuły albo Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz <color=#ff99e6>[Pakiet Rekonstrukcyjny Fiksera]</color>.\n\n<color=#ff99e6>[Pakiet Rekonstrukcyjny Fiksera]</color> od razu zamienia się na 20 <color=#ff99e6>[Pakietów Rekonstrukcyjnych Pasażera]</color>.",
       "kr_sha256": "e6346ec7028e923fee173b83eddc18bc484d593fff2ca50676e3f9ce20983a9a",
       "en_sha256": "41b81b9c4e3063bf6bf7d27ea73c7357902fce60c4260a21a9166d4276496f66",
       "origin": "ai"

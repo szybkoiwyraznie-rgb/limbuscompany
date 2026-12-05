@@ -2,7 +2,7 @@
 
 *rok 985-01 · H Corp. · Dystrykt 8*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 46 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 44 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -566,7 +566,7 @@ For some reason, Xichun appeared to hesitate before the mirror.
 #### Daguanyuan - Nuanxiangwu Interior
 
 **Wei** (*Xichun's Clan*): My lady, do you recall Sunzhen, of the Shi family who contacted you for a meeting?
-**Jia Xichun** (*Jia Family*): Yeah, the guy who said he was gonna show me a precious flower that blooms only at night? I remember that you were vehemently against me going out there, so I stayed inside. I wonder what kind of flower it was...
+**Jia Xichun** (*Ród Jia*): Yeah, the guy who said he was gonna show me a precious flower that blooms only at night? I remember that you were vehemently against me going out there, so I stayed inside. I wonder what kind of flower it was...
 **Wei:** ... Don't tell me you were actually looking forward to meeting him, my lady?
 **Jia Xichun:** ... Oh, of course not.
 **Wei:** You were wise to stay inside.
@@ -1174,7 +1174,7 @@ The mention of Hongyuan seemed to put Xichun in a thoughtful mood, as she stoppe
 **Jia Xichun:** No, I mean just what do you mean you brought that kid on my orders?!
 Ryōshū snuffed out her cigarette, opened the window to clear out the smoke, dusted off her clothing a few times, and only then brought the child to the elevated platform in front of the class.
 The kid's kinda... trembling and anxious-looking... Hmm...
-**Dziecko Rodziny Wang:** I... I extend my greetings to the... the venerable Hierarch...
+**Dziecko Rodu Wang:** I... I extend my greetings to the... the venerable Hierarch...
 **Dante:** That kid's scared out of his mind.
 **Ryōshū:** Memories of childhood are... important. They're the experiences that shape your future.
 **Ryōshū:** ... Observe and learn.
@@ -1193,7 +1193,7 @@ The kid's kinda... trembling and anxious-looking... Hmm...
 Ryōshū was practically giving him no time for any other distractions, or even a moment to cry—she was taking care of that kid almost effortlessly.
 She was employing all kinds of tactics, including but not limited to ventriloquism... kongzhu, a traditional Hongyuan toy...
 ... fan tricks... sugared fruits... and eventually...
-**Dziecko Rodziny Wang:** Hee hee~
+**Dziecko Rodu Wang:** Hee hee~
 **Ryōshū:** Don't pull too hard.
 The child ended up piggybacking on Ryōshū, the fear he showed earlier gone without a trace.
 **Sinclair:** Never would've imagined Ryōshū would be good at this... neat.
@@ -1202,17 +1202,17 @@ And with the exact same expression as her usual one, Ryōshū was gently caressi
 **Jia Xichun:** Showering kids with tasty stuff and gifts isn't the best way to go about it—what's important is helping them understand just what kind of person I am.
 **Sinclair:** Yeah, the kid's really on edge for his age. I'd start to make some progress, but whenever he suspected that I was lying or something, he'd immediately go back to being on guard.
 **Jia Xichun:** ... That's also because he's a Daguanyuan kid. Kids... don't survive this place for long if they're not quick on the uptake.
-**Dziecko Rodziny Wang:** Venerable Hierarch... m-may I ask you something...?
+**Dziecko Rodu Wang:** Venerable Hierarch... m-may I ask you something...?
 **Jia Xichun:** Well, asking's free, but I gotta tell you, it's going to depend on what you're about to ask whether I can help you or not.
-**Dziecko Rodziny Wang:** Huh...?
+**Dziecko Rodu Wang:** Huh...?
 **Ryōshū:** Wrong move, rookie Hierarch. Why say all that when T.W.D.T? You don't get the immaculacy of succinct abbreviations.
 Ryōshū grabbed the child's shoulders, brought him before Jia Xichun, then, in her usual curtness, spoke precisely *two words* to the confused child, and that seemed to *do* the *trick*.
 **Ryōshū:** Speak, kid.
-**Dziecko Rodziny Wang:** Ah! I-it's, uhm, my big sis said that when the Family Hierarch war's over, I can finally play tons with friends...
-**Dziecko Rodziny Wang:** ... but their parents told em to stay inside 'cuz it's too dangerous outside...
+**Dziecko Rodu Wang:** Ah! I-it's, uhm, my big sis said that when the Family Hierarch war's over, I can finally play tons with friends...
+**Dziecko Rodu Wang:** ... but their parents told em to stay inside 'cuz it's too dangerous outside...
 **Jia Xichun:** …….
-**Dziecko Rodziny Wang:** My cousin says you're the biggest and the baddest of Hongyuan, venerable Hierarch...
-**Dziecko Rodziny Wang:** ... so I wanted to ask if... you can make Daguanyuan safe? I wanna play with my friends...
+**Dziecko Rodu Wang:** My cousin says you're the biggest and the baddest of Hongyuan, venerable Hierarch...
+**Dziecko Rodu Wang:** ... so I wanted to ask if... you can make Daguanyuan safe? I wanna play with my friends...
 **Jia Xichun:** ... Gotcha. I'll review your suggestion positively.
 **Sinclair:** She says she'll totally make that happen.
 Sometime later, after Xiren guided the child out of the classroom, I found Jia Xichun whispering something to herself.
@@ -1386,15 +1386,15 @@ After an uncharacteristic pause, Zilu continued.
 **???:** Phoo-ie... There any truth to that, folks?
 **Dante:** …!
 **Sinclair:** That guy...
-**Pijanica Nocny Wędrowiec:** Heh heh... Just stopping by to see if I can leech some liquor at this party. Hongyuan's an awfully miserly place, but you'd spare a shot of liquor for this poor, old drifter, won't you?
+**Nocny Wędrowiec Pijanej Dłoni:** Heh heh... Just stopping by to see if I can leech some liquor at this party. Hongyuan's an awfully miserly place, but you'd spare a shot of liquor for this poor, old drifter, won't you?
 **Jia Xichun:** …….
 **Jia Xichun:** W-well, you're clearly not just any poor, old drifter. Are you guys acquainted?
 **Sinclair:** He ambushed us in our room after the first round of the Family Hierarch war was over.
 **Jia Xichun:** He what?
 **Jia Xichun:** ... The Family Hierarch war's been over for a while, and everyone in Hongyuan knows who the winner is. How dare a mongrel like you who only knows how to mooch off other families set foot in here?
 **Jia Xichun:** Looks like I'm going to have to give my clan a stern talking-to. How could they let slip a drunk assassin like—
-**Pijanica Nocny Wędrowiec:** Ha ha, I see that our youthful Hierarch is plenty suspicious. I have been a guest in many places, but please, I am no moocher; put your worries to rest.
-**Pijanica Nocny Wędrowiec:** I'm only a drunkard who enjoys a cool swig of liquor with scenic landscapes as my bar, the sky as my ceiling, and the dirt as my bed.
+**Nocny Wędrowiec Pijanej Dłoni:** Ha ha, I see that our youthful Hierarch is plenty suspicious. I have been a guest in many places, but please, I am no moocher; put your worries to rest.
+**Nocny Wędrowiec Pijanej Dłoni:** I'm only a drunkard who enjoys a cool swig of liquor with scenic landscapes as my bar, the sky as my ceiling, and the dirt as my bed.
 The man who had introduced himself as the Night Drifter of the Drunken Palm leaped down, landing with dexterity that betrayed the rags he wore as clothing and the terrible stench of liquor emanating from him.
 **Jia Xichun:** Is he seriously—!
 **Saude:** Bad news, Miss Xichun. Apparently Jia Yuanchun's bestowed upon you a new master.
@@ -1402,37 +1402,37 @@ The man who had introduced himself as the Night Drifter of the Drunken Palm leap
 **Saude:** She also wanted us to deliver the message that she was sending a master because—and I quote—"I feel a deep sense of trepidation and pity for my dearest little sister, the neophyte Hierarch, who must be struggling left and right without a proper master".
 **Jia Xichun:** Wow. I am beside myself with gratitude.
 **Jia Xichun:** So that's the supposed teacher? This mysterious guy with a mysterious allegiance who might stab us in the back at any time?
-**Pijanica Nocny Wędrowiec:** As you said, the Family Hierarch war is over, and even mongrels of Hongyuan know who has the legitimacy here.
-**Pijanica Nocny Wędrowiec:** The incident during the contest was nothing more than business, a job to take care of in return for what compensation they gave me. I hope you don't carry that grudge in your heart.
-**Pijanica Nocny Wędrowiec:** I'm sure you didn't harm your rivals in the Family Hierarch war out of personal vendetta, did you? Sometimes business is just business.
-**Pijanica Nocny Wędrowiec:** I killed young master Baoyu, for they promised to pay off my bar tab, and I'm here to give the Hierarch a lesson, for they promised to pay off my future tabs.
-**Pijanica Nocny Wędrowiec:** There's nothing to be gained by taking your anger out on a gig worker living hand to mouth like myself, don't you think? Hah hah.
+**Nocny Wędrowiec Pijanej Dłoni:** As you said, the Family Hierarch war is over, and even mongrels of Hongyuan know who has the legitimacy here.
+**Nocny Wędrowiec Pijanej Dłoni:** The incident during the contest was nothing more than business, a job to take care of in return for what compensation they gave me. I hope you don't carry that grudge in your heart.
+**Nocny Wędrowiec Pijanej Dłoni:** I'm sure you didn't harm your rivals in the Family Hierarch war out of personal vendetta, did you? Sometimes business is just business.
+**Nocny Wędrowiec Pijanej Dłoni:** I killed young master Baoyu, for they promised to pay off my bar tab, and I'm here to give the Hierarch a lesson, for they promised to pay off my future tabs.
+**Nocny Wędrowiec Pijanej Dłoni:** There's nothing to be gained by taking your anger out on a gig worker living hand to mouth like myself, don't you think? Hah hah.
 **Jia Xichun:** …….
 **Saude:** I'll advise that the optics... and the consequences of rejecting a master sent to us by Jia Yuanchun herself is not going to look too good.
 **Jia Xichun:** I know, it's only gonna make me look worse, and I'd rather not give big sister Yuanchun more ammunition to take me down.
 **Saude:** And you there... we'll have eyes tracking your every move, so don't do anything that might rouse unnecessary suspicion.
-**Pijanica Nocny Wędrowiec:** Phooie... ain't that a threat. I can hardly taste the wine before such hostility!
+**Nocny Wędrowiec Pijanej Dłoni:** Phooie... ain't that a threat. I can hardly taste the wine before such hostility!
 Despite Saude's dead serious warning, the Night Drifter's response was only a hearty chortle.
-**Pijanica Nocny Wędrowiec:** Before I begin the lesson, I'd like to get an idea of where my to-be pupils are. Now, give me a demonstration, if you will. Swing away.
-**Pijanica Nocny Wędrowiec:** Aha, that's enough.
+**Nocny Wędrowiec Pijanej Dłoni:** Before I begin the lesson, I'd like to get an idea of where my to-be pupils are. Now, give me a demonstration, if you will. Swing away.
+**Nocny Wędrowiec Pijanej Dłoni:** Aha, that's enough.
 **Jia Xichun:** …….
 **Jia Xichun:** But I didn't... I was just getting started?
-**Pijanica Nocny Wędrowiec:** Your form is flawed and your breathing is hollow. Need I see more?
-**Pijanica Nocny Wędrowiec:** Tsk tsk... flawed forms oft invite flawed hearts. In other words, your martial arts prowess is...
-**Pijanica Nocny Wędrowiec:** ... amateurish.
+**Nocny Wędrowiec Pijanej Dłoni:** Your form is flawed and your breathing is hollow. Need I see more?
+**Nocny Wędrowiec Pijanej Dłoni:** Tsk tsk... flawed forms oft invite flawed hearts. In other words, your martial arts prowess is...
+**Nocny Wędrowiec Pijanej Dłoni:** ... amateurish.
 **Jia Xichun:** What the heck, is this guy serious? I have never had a single master who had anything bad to say about my form.
-**Pijanica Nocny Wędrowiec:** Your arms are straight, and the legs supporting your stance are solid and sturdy; indeed, most masters would not bother themselves to find fault there.
-**Pijanica Nocny Wędrowiec:** But let me pose this question: are you, my venerable pupil, satisfied with martial arts that are made to dispatch unskilled peasants and no more?
+**Nocny Wędrowiec Pijanej Dłoni:** Your arms are straight, and the legs supporting your stance are solid and sturdy; indeed, most masters would not bother themselves to find fault there.
+**Nocny Wędrowiec Pijanej Dłoni:** But let me pose this question: are you, my venerable pupil, satisfied with martial arts that are made to dispatch unskilled peasants and no more?
 **Jia Xichun:** Huh...?
-**Pijanica Nocny Wędrowiec:** There is more to this than raw strength. Now, take a swing at me instead.
+**Nocny Wędrowiec Pijanej Dłoni:** There is more to this than raw strength. Now, take a swing at me instead.
 **Jia Xichun:** ... Alright, you asked for it!
 Jia Xichun takes a powerful swing at the Night Drifter...
-**Pijanica Nocny Wędrowiec:** Your mind outpaces your body, your intent more transparent than a glass globe...
-**Pijanica Nocny Wędrowiec:** ... and your edge is dull, for it has very little heart for feints.
+**Nocny Wędrowiec Pijanej Dłoni:** Your mind outpaces your body, your intent more transparent than a glass globe...
+**Nocny Wędrowiec Pijanej Dłoni:** ... and your edge is dull, for it has very little heart for feints.
 ... but he deftly weaves his way between her strikes, which fail to even touch the tip of his ragged cloak.
 **Jia Xichun:** Agh...
-**Pijanica Nocny Wędrowiec:** You are far too eager to strike, focused singularly on your opponent, with force distributed unevenly across your body...
-**Pijanica Nocny Wędrowiec:** ... so, you will fail to cut, and gain a little hole as comeuppance.
+**Nocny Wędrowiec Pijanej Dłoni:** You are far too eager to strike, focused singularly on your opponent, with force distributed unevenly across your body...
+**Nocny Wędrowiec Pijanej Dłoni:** ... so, you will fail to cut, and gain a little hole as comeuppance.
 Then the Night Drifter pokes Jia Xichun's back with the twig.
 
 #### Daguanyuan - Nuanxiangwu, Past
@@ -1447,14 +1447,14 @@ Then the Night Drifter pokes Jia Xichun's back with the twig.
 
 #### Daguanyuan Training Grounds
 
-**Pijanica Nocny Wędrowiec:** Try to relax your body, won't you?
-**Pijanica Nocny Wędrowiec:** You have a weapon, yes—but one mustn't singularly focus on the opponent.
-**Pijanica Nocny Wędrowiec:** Do try to reflect upon yourself, and... relax. Let the unnecessary strength go, let it flow out of your body.
-**Pijanica Nocny Wędrowiec:** Tensing up as you do will naturally shrink your mind and narrow your vision.
+**Nocny Wędrowiec Pijanej Dłoni:** Try to relax your body, won't you?
+**Nocny Wędrowiec Pijanej Dłoni:** You have a weapon, yes—but one mustn't singularly focus on the opponent.
+**Nocny Wędrowiec Pijanej Dłoni:** Do try to reflect upon yourself, and... relax. Let the unnecessary strength go, let it flow out of your body.
+**Nocny Wędrowiec Pijanej Dłoni:** Tensing up as you do will naturally shrink your mind and narrow your vision.
 
 #### Daguanyuan - Nuanxiangwu, Past
 
-**Jia Xichun** (*Jia Family*): … Hey, Wei. Should I send big bro a silver spoon or something?
+**Jia Xichun** (*Ród Jia*): … Hey, Wei. Should I send big bro a silver spoon or something?
 **Jia Xichun:** It wasn’t that bad this time, but what if they give him a way worse poison next time?
 **Wei** (*Xichun's Clan*): You know young master Baoyu won’t accept your gift, my lady. I doubt he’s even seeking the culprit now.
 **Jia Xichun:** So stupid.
@@ -1463,36 +1463,36 @@ Then the Night Drifter pokes Jia Xichun's back with the twig.
 **Wei:** But, my lady…
 **Wei:** It wasn’t practicality that guided you when...
 **Wei:** … you chose to save my life over maintaining your control over the Wu branch.
-**Pijanica Nocny Wędrowiec:** Some seek the state of Anattā, the non-self, but what they seek is the path of Asura, reserved for the likes of blade fiends.
-**Pijanica Nocny Wędrowiec:** You must learn to let go of everything… *except* for the self.
+**Nocny Wędrowiec Pijanej Dłoni:** Some seek the state of Anattā, the non-self, but what they seek is the path of Asura, reserved for the likes of blade fiends.
+**Nocny Wędrowiec Pijanej Dłoni:** You must learn to let go of everything… *except* for the self.
 **Jia Xichun:** What kind of life is it to live without stepping over others?
-**Pijanica Nocny Wędrowiec:** Let it all go. The gazes, the pressures, all of it—instead, face yourself, and only yourself...
+**Nocny Wędrowiec Pijanej Dłoni:** Let it all go. The gazes, the pressures, all of it—instead, face yourself, and only yourself...
 
 #### Daguanyuan Training Grounds
 
-**Pijanica Nocny Wędrowiec:** ... and feel how light it all becomes.
+**Nocny Wędrowiec Pijanej Dłoni:** ... and feel how light it all becomes.
 After some thought, Xichun's form visibly relaxes.
 It wasn't just her form that relaxed;
 her pursed lips seemed to have found peace as well.
-**Pijanica Nocny Wędrowiec:** Heh heh... she's got it. Well, then what should we do about you, my overconfident, proud pupil? Will you maintain your grave and cocky silence?
+**Nocny Wędrowiec Pijanej Dłoni:** Heh heh... she's got it. Well, then what should we do about you, my overconfident, proud pupil? Will you maintain your grave and cocky silence?
 **Sinclair:** ... I-I wasn't being cocky...
-**Pijanica Nocny Wędrowiec:** If my memories haven't failed me yet, you were... one of young master Jia Baoyu's underlings, correct?
+**Nocny Wędrowiec Pijanej Dłoni:** If my memories haven't failed me yet, you were... one of young master Jia Baoyu's underlings, correct?
 **Sinclair:** Underling... yeah, however you want to call it, I guess...
 Sinclair replied with a resigned sigh.
-**Pijanica Nocny Wędrowiec:** Just why do you think it was that you, specifically you, among his twelve underlings, were chosen to take this class alongside the young Hierarch?
+**Nocny Wędrowiec Pijanej Dłoni:** Just why do you think it was that you, specifically you, among his twelve underlings, were chosen to take this class alongside the young Hierarch?
 Sinclair momentarily flashed a flustered expression, taken off-guard by the stranger's sudden, pointed question, but he soon regained his composure and replied.
 **Sinclair:** W-well, who else besides me would ever go along with these lesson plans? Don Quixote's going to ditch the classes out of boredom, same goes for Rodya, and... Outis'll try to take over the classes... not to mention what it'd be like to have Heathcliff here, and...
-**Pijanica Nocny Wędrowiec:** Hah hah, such a loquacious list of excuses! Struck a nerve, did I?
-**Pijanica Nocny Wędrowiec:** How come you know so little about yourself, even less than what I have already learned about you?
+**Nocny Wędrowiec Pijanej Dłoni:** Hah hah, such a loquacious list of excuses! Struck a nerve, did I?
+**Nocny Wędrowiec Pijanej Dłoni:** How come you know so little about yourself, even less than what I have already learned about you?
 **Sinclair:** ... What are you talking about?
-**Pijanica Nocny Wędrowiec:** A bird that has failed to break its shell in time will rot within its confines.
+**Nocny Wędrowiec Pijanej Dłoni:** A bird that has failed to break its shell in time will rot within its confines.
 **Sinclair:** I still don't... understand what you're talking about...
 Even as he said so, Sinclair’s expression seemed more like anxiety than confusion to me.
-**Pijanica Nocny Wędrowiec:** Prepare yourself to flit away before the rain. You won’t get another chance should you miss the opportunity.
+**Nocny Wędrowiec Pijanej Dłoni:** Prepare yourself to flit away before the rain. You won’t get another chance should you miss the opportunity.
 **Sinclair:** …….
 Then the Night Drifter giggled flippantly, the suddenly serious attitude nowhere to be seen.
-**Pijanica Nocny Wędrowiec:** Heh heh... been a while since I let myself babble on for this long. I suppose I can credit my foolish pupils for that.
-**Pijanica Nocny Wędrowiec:** Prepare to swing away.
+**Nocny Wędrowiec Pijanej Dłoni:** Heh heh... been a while since I let myself babble on for this long. I suppose I can credit my foolish pupils for that.
+**Nocny Wędrowiec Pijanej Dłoni:** Prepare to swing away.
 
 *— Przed walką —*
 
@@ -1685,46 +1685,46 @@ It's not like anything bad happened when that mark manifested back in La Manchal
 *— Po walce —*
 
 **Sinclair:** So... are you going to teach us any techniques?
-**Pijanica Nocny Wędrowiec:** Hah hah... it's only been a few days since your training began, yet...
+**Nocny Wędrowiec Pijanej Dłoni:** Hah hah... it's only been a few days since your training began, yet...
 **Jia Xichun** (*The Hierarch of Hongyuan*): Tsk... my other martial arts masters would teach me their secret techniques.
-**Pijanica Nocny Wędrowiec:** So that's what got you two pouting all lesson.
-**Pijanica Nocny Wędrowiec:** Hoo-ie... now, that's some good wine. Very well, I'm in the mood! Let me teach you a useful trick.
+**Nocny Wędrowiec Pijanej Dłoni:** So that's what got you two pouting all lesson.
+**Nocny Wędrowiec Pijanej Dłoni:** Hoo-ie... now, that's some good wine. Very well, I'm in the mood! Let me teach you a useful trick.
 **Sinclair:** R-really?!
-**Pijanica Nocny Wędrowiec:** Tell me. What did I teach you to do as you swung your sticks?
+**Nocny Wędrowiec Pijanej Dłoni:** Tell me. What did I teach you to do as you swung your sticks?
 **Jia Xichun:** Forget all those things that put pressure on me, and face nothing but myself and my movements.
-**Pijanica Nocny Wędrowiec:** And that's only the start of it.
-**Pijanica Nocny Wędrowiec:** First: emptiness of sound.
-**Pijanica Nocny Wędrowiec:** The slight friction from the tips of your toes, the ruffle of your clothes, your breaths... erase them all, erase every ripple and echo you leave upon this world.
+**Nocny Wędrowiec Pijanej Dłoni:** And that's only the start of it.
+**Nocny Wędrowiec Pijanej Dłoni:** First: emptiness of sound.
+**Nocny Wędrowiec Pijanej Dłoni:** The slight friction from the tips of your toes, the ruffle of your clothes, your breaths... erase them all, erase every ripple and echo you leave upon this world.
 The Night Drifter stands before us, but his presence becomes as hazy as mist.
 Despite the wild movements, we hear... nothing.
-**Pijanica Nocny Wędrowiec:** Second: emptiness of form.
-**Pijanica Nocny Wędrowiec:** To have a form is to provide your foes with clues to predict your next move. Forget the weapons in your hands. Forget your structured forms. Break the mold, become the flow, let only your will remain.
+**Nocny Wędrowiec Pijanej Dłoni:** Second: emptiness of form.
+**Nocny Wędrowiec Pijanej Dłoni:** To have a form is to provide your foes with clues to predict your next move. Forget the weapons in your hands. Forget your structured forms. Break the mold, become the flow, let only your will remain.
 Randomness seeps into his movements, until all semblance of pattern becomes lost.
 There was something clownish about his unpredictable movements, but they were also so hypnotic and floaty that Jia Xichun and Sinclair couldn't look away.
-**Pijanica Nocny Wędrowiec:** Last: emptiness of mind.
-**Pijanica Nocny Wędrowiec:** Try not to force the direction of your heart; empty your desires and intentions both. Stab without thinking; penetrate without gazing.
+**Nocny Wędrowiec Pijanej Dłoni:** Last: emptiness of mind.
+**Nocny Wędrowiec Pijanej Dłoni:** Try not to force the direction of your heart; empty your desires and intentions both. Stab without thinking; penetrate without gazing.
 Both Jia Xichun and Sinclair's necks were marked by small imprints of the twig that pressed their skin...
 and Zilu, who had been standing next to me all along, had leaped a small distance away, seemingly deep in thought.
 And my neck hurts, too... Guess I wasn't spared from the lesson. I wonder if this fits that saying Yi Sang utters from time to time—"to lose one's nose with eyes open."
-**Pijanica Nocny Wędrowiec:** Immerse yourselves; make sure your descent is slow and gradual. We've been focusing entirely on the self with your swings thus far, so you should find it quite easy to reach the state of emptiness of mind—
+**Nocny Wędrowiec Pijanej Dłoni:** Immerse yourselves; make sure your descent is slow and gradual. We've been focusing entirely on the self with your swings thus far, so you should find it quite easy to reach the state of emptiness of mind—
 **Sinclair:** …….
-**Pijanica Nocny Wędrowiec:** Tsk tsk, didn't I just say that one must take it slowly and gradually? To empty your mind already... Ah, I'd have taught you my everything had you entered under my tutelage long ago.
+**Nocny Wędrowiec Pijanej Dłoni:** Tsk tsk, didn't I just say that one must take it slowly and gradually? To empty your mind already... Ah, I'd have taught you my everything had you entered under my tutelage long ago.
 **Jia Xichun:** A-am I doing this right...? No, wait. I need to relax more...
-**Pijanica Nocny Wędrowiec:** So, our new Hierarch has found herself the clue to the emptiness of form.
+**Nocny Wędrowiec Pijanej Dłoni:** So, our new Hierarch has found herself the clue to the emptiness of form.
 **Jia Xichun:** What technique... is this?
-**Pijanica Nocny Wędrowiec:** Tsk tsk, it's all just movements at the end of the day. I find it entirely unnecessary to give them those flashy names; a truly secret technique should come without one.
+**Nocny Wędrowiec Pijanej Dłoni:** Tsk tsk, it's all just movements at the end of the day. I find it entirely unnecessary to give them those flashy names; a truly secret technique should come without one.
 **Sinclair:** Phew...
 **Sinclair:** W-well, it's still supposed to be our ultimate move, right? Wouldn't it be more... official, to give it a name?
-**Pijanica Nocny Wędrowiec:** Hmmh... well, in that case... whewie, that's some good wine indeed! I guess I'll go with something like... "Plastered Sleep, Unrestrained Ripples(醉睡浪浪)"?
+**Nocny Wędrowiec Pijanej Dłoni:** Hmmh... well, in that case... whewie, that's some good wine indeed! I guess I'll go with something like... "Plastered Sleep, Unrestrained Ripples(醉睡浪浪)"?
 **Jia Xichun:** That name sucks...
 The class comes to an end with an ultimate move that was probably named in haste.
 Zilu, who'd been observing the class from a distance, approaches the Night Drifter.
 **Zilu:** ... Been a while since I saw someone give a lesson like this starting from its very fundamentals.
-**Pijanica Nocny Wędrowiec:** Heh heh, hardly can one find a pupil willing to slowly learn from the very fundamentals in a world of infinite technological advancements like the 'veil'. I am only fortunate enough to have found two pupils who are indeed willing.
+**Nocny Wędrowiec Pijanej Dłoni:** Heh heh, hardly can one find a pupil willing to slowly learn from the very fundamentals in a world of infinite technological advancements like the 'veil'. I am only fortunate enough to have found two pupils who are indeed willing.
 **Zilu** (*The Pinky*): ... Your gait... your tone...
 **Zilu:** Were you, among the Ten Blades of the East—
-**Pijanica Nocny Wędrowiec:** Now, now! It seems entirely unnecessary for you to dig, as I don't quite recall putting anything on your tab. Put your futile questions to rest, for I have no answers to give.
-**Pijanica Nocny Wędrowiec:** The past is like smoke; I've long emptied any history worth delving into.
+**Nocny Wędrowiec Pijanej Dłoni:** Now, now! It seems entirely unnecessary for you to dig, as I don't quite recall putting anything on your tab. Put your futile questions to rest, for I have no answers to give.
+**Nocny Wędrowiec Pijanej Dłoni:** The past is like smoke; I've long emptied any history worth delving into.
 
 *— Przed walką —*
 
@@ -2082,29 +2082,29 @@ Wei's eyes shook restlessly, lost in the streams of past.
 **Jia Xichun** (*The Hierarch of Hongyuan*): …….
 **Jia Xichun:** It was you? You're big sister Yuanchun's final exam?
 **Jia Xichun:** If you were going to kill me anyway, why didn't you just... take me out from the get-go instead of wasting all that time teaching me, pretending to be my master?
-**Pijanica Nocny Wędrowiec:** I would hardly deem the hours spent in joy as wastes. Would you?
+**Nocny Wędrowiec Pijanej Dłoni:** I would hardly deem the hours spent in joy as wastes. Would you?
 **Jia Xichun:** Well, I'm not even surprised. Daguanyuan's full of backstabbers anyway.
-**Pijanica Nocny Wędrowiec:** "Do not ever trust anyone who approaches you first". It is a saying that has saved a lot of lives in Hongyuan—and the City.
+**Nocny Wędrowiec Pijanej Dłoni:** "Do not ever trust anyone who approaches you first". It is a saying that has saved a lot of lives in Hongyuan—and the City.
 **Jia Xichun:** Normally, those type of people wait until my guard is down to strike.
 **Jia Xichun:** You had plenty of opportunities to kill me during those classes. I gotta say, I forgot a bit of my edge when I was swinging those sticks.
-**Pijanica Nocny Wędrowiec:** Heh heh, the one who hired me handed me, along with my payment, a silken bag of dried wolfsbane powder.
+**Nocny Wędrowiec Pijanej Dłoni:** Heh heh, the one who hired me handed me, along with my payment, a silken bag of dried wolfsbane powder.
 **Jia Xichun:** ... So you were hired to poison me. Why didn't you?
-**Pijanica Nocny Wędrowiec:** Hah! Why would I use that to claim my pupil's life, when I could use it to pay off my tab and buy me a few bottles of quality wine at a local kezhan, which I did? They're precious enough to sustain three generations of family, eh?
+**Nocny Wędrowiec Pijanej Dłoni:** Hah! Why would I use that to claim my pupil's life, when I could use it to pay off my tab and buy me a few bottles of quality wine at a local kezhan, which I did? They're precious enough to sustain three generations of family, eh?
 **Jia Xichun:** What...?
-**Pijanica Nocny Wędrowiec:** My life... has thus far been one of rivers and footpaths, drifting hither and thither as the currents took me. A meaningless life of having gained nor left behind nothing.
-**Pijanica Nocny Wędrowiec:** And wouldn't you know it, this kid who'd just become the next Hierarch...
-**Pijanica Nocny Wędrowiec:** ... for the first time in the history of Family Hierarchs I'd seen... refused the true master of Hongyuan.
+**Nocny Wędrowiec Pijanej Dłoni:** My life... has thus far been one of rivers and footpaths, drifting hither and thither as the currents took me. A meaningless life of having gained nor left behind nothing.
+**Nocny Wędrowiec Pijanej Dłoni:** And wouldn't you know it, this kid who'd just become the next Hierarch...
+**Nocny Wędrowiec Pijanej Dłoni:** ... for the first time in the history of Family Hierarchs I'd seen... refused the true master of Hongyuan.
 **Jia Xichun:** …….
-**Pijanica Nocny Wędrowiec:** Those with vision for the future of Hongyuan would grip the land as though it belonged to them...
-**Pijanica Nocny Wędrowiec:** ... and Hongyuan, trapped in the grasp of a series of intrepid individuals... grew dark and suffocating.
-**Pijanica Nocny Wędrowiec:** The other pupil, who initially seemed to have been included in the lessons as nothing more than an extra, may as well have forced the lessons out of me.
-**Pijanica Nocny Wędrowiec:** And after a while of frolicking with the bumbling Hierarch and a particularly nasty pupil...
-**Pijanica Nocny Wędrowiec:** ... it seems that I shared all that I know with the both of you.
+**Nocny Wędrowiec Pijanej Dłoni:** Those with vision for the future of Hongyuan would grip the land as though it belonged to them...
+**Nocny Wędrowiec Pijanej Dłoni:** ... and Hongyuan, trapped in the grasp of a series of intrepid individuals... grew dark and suffocating.
+**Nocny Wędrowiec Pijanej Dłoni:** The other pupil, who initially seemed to have been included in the lessons as nothing more than an extra, may as well have forced the lessons out of me.
+**Nocny Wędrowiec Pijanej Dłoni:** And after a while of frolicking with the bumbling Hierarch and a particularly nasty pupil...
+**Nocny Wędrowiec Pijanej Dłoni:** ... it seems that I shared all that I know with the both of you.
 **Jia Xichun:** … Hey…
-**Pijanica Nocny Wędrowiec:** Despite the present circumstance...
-**Pijanica Nocny Wędrowiec:** ... my lessons have all been without a speck of falsehood.
-**Pijanica Nocny Wędrowiec:** Come, then. Never once have I taught a pupil who would fall at such a place.
-**Pijanica Nocny Wędrowiec:** And if you do... I don't suppose you were a pupil of mine anyway.
+**Nocny Wędrowiec Pijanej Dłoni:** Despite the present circumstance...
+**Nocny Wędrowiec Pijanej Dłoni:** ... my lessons have all been without a speck of falsehood.
+**Nocny Wędrowiec Pijanej Dłoni:** Come, then. Never once have I taught a pupil who would fall at such a place.
+**Nocny Wędrowiec Pijanej Dłoni:** And if you do... I don't suppose you were a pupil of mine anyway.
 
 ### Etap 11 · Gdy Uczeń Przerasta Mistrza
 
@@ -2113,33 +2113,33 @@ Wei's eyes shook restlessly, lost in the streams of past.
 #### Pingan Residential Support Zone
 
 **Dante:** Xichun!!!
-**Pijanica Nocny Wędrowiec:** Now that's impressively sneaky.
-**Pijanica Nocny Wędrowiec:** So they're not beasts of Hongyuan for nothing, eh... They just had to get between me and my pupil's spar. Mmmh.
-**Heishou Pack - Gałąź Si:** …….
+**Nocny Wędrowiec Pijanej Dłoni:** Now that's impressively sneaky.
+**Nocny Wędrowiec Pijanej Dłoni:** So they're not beasts of Hongyuan for nothing, eh... They just had to get between me and my pupil's spar. Mmmh.
+**Wataha Heishou - Gałąź Si:** …….
 **Sinclair:** …!
 **Sinclair:** Master...! Wait, you've been working for Jia Yuanchun the whole time?
-**Pijanica Nocny Wędrowiec:** Haven't you known me long enough by now to tell, brief as our acquaintance has been? My service is to no one but the bottle.
-**Pijanica Nocny Wędrowiec:** To have all twelve masters squeeze into battle when things were just starting to get interesting is quite discourteous, don't you think?
+**Nocny Wędrowiec Pijanej Dłoni:** Haven't you known me long enough by now to tell, brief as our acquaintance has been? My service is to no one but the bottle.
+**Nocny Wędrowiec Pijanej Dłoni:** To have all twelve masters squeeze into battle when things were just starting to get interesting is quite discourteous, don't you think?
 **Sinclair:** Yeah, and a master stabbing his pupil in her back isn't?!
 Just as Sinclair and the Night Drifter were locked in an argument...
 **Jia Xichun** (*The Hierarch of Hongyuan*): …!
 The Heishou beasts who followed us into the room swung their purple arms at Jia Xichun without hesitation.
 The slithering serpent arm, which suddenly extended into a considerable length...
-**Pijanica Nocny Wędrowiec:** Haven't I already given you due complaint, my friends?
+**Nocny Wędrowiec Pijanej Dłoni:** Haven't I already given you due complaint, my friends?
 ... were stopped inches from Jia Xichun's neck by the Night Drifter's arm, biting him instead.
-**Pijanica Nocny Wędrowiec:** Heheh... Now that's one potent venom! I can feel it spreading through my veins.
-**Pijanica Nocny Wędrowiec:** Listen here, snakes. Haven't I done you courtesy enough? Go back to your holes.
-**Pijanica Nocny Wędrowiec:** I'll even give you an excuse you could give to your lord... Say that you had to withdraw, as the Night Drifter of the Drunken Palm got in your way.
-**Pijanica Nocny Wędrowiec:** We serve the same "client"... Might as well let me take all the blame for your failure, hm?
-**Heishou Pack - Gałąź Si:** …….
+**Nocny Wędrowiec Pijanej Dłoni:** Heheh... Now that's one potent venom! I can feel it spreading through my veins.
+**Nocny Wędrowiec Pijanej Dłoni:** Listen here, snakes. Haven't I done you courtesy enough? Go back to your holes.
+**Nocny Wędrowiec Pijanej Dłoni:** I'll even give you an excuse you could give to your lord... Say that you had to withdraw, as the Night Drifter of the Drunken Palm got in your way.
+**Nocny Wędrowiec Pijanej Dłoni:** We serve the same "client"... Might as well let me take all the blame for your failure, hm?
+**Wataha Heishou - Gałąź Si:** …….
 But the Heishou wordlessly stood their ground.
-**Pijanica Nocny Wędrowiec:** Fine... I didn't think you'd listen to someone who doesn't even hold your leash.
-**Pijanica Nocny Wędrowiec:** Phoo-ie...! Too bad, too bad. Well, I suppose this should at least make for a fairer fight, with all of her teachers being here and all.
+**Nocny Wędrowiec Pijanej Dłoni:** Fine... I didn't think you'd listen to someone who doesn't even hold your leash.
+**Nocny Wędrowiec Pijanej Dłoni:** Phoo-ie...! Too bad, too bad. Well, I suppose this should at least make for a fairer fight, with all of her teachers being here and all.
 **Sinclair:** You...
-**Pijanica Nocny Wędrowiec:** Heh heh, I don't recall ever teaching you to make a face like that in front of an enemy...
+**Nocny Wędrowiec Pijanej Dłoni:** Heh heh, I don't recall ever teaching you to make a face like that in front of an enemy...
 **Jia Xichun:** ... Fine. It's not like stopping one attack makes you our ally.
-**Pijanica Nocny Wędrowiec:** At least one of my pupils knows what she's talking about.
-**Pijanica Nocny Wędrowiec:** Perhaps I shall open myself a humble wuguan here in Hongyuan once this contract is over.
+**Nocny Wędrowiec Pijanej Dłoni:** At least one of my pupils knows what she's talking about.
+**Nocny Wędrowiec Pijanej Dłoni:** Perhaps I shall open myself a humble wuguan here in Hongyuan once this contract is over.
 
 *— W trakcie etapu —*
 
@@ -2151,46 +2151,46 @@ We'd already experienced a hint of his strength then, when he invaded our room d
 We can't fight him and the Si branch off at the same time...
 But if we were to try to create a distance between us and where the Si branch are waiting to strike us, the Night Drifter'll definitely try to exploit that opening.
 Considering that we had to keep Xichun safe... I wasn't sure how much longer we could hold out here.
-**Pijanica Nocny Wędrowiec:** Hah hah, is it hard to recall your training outside our lessons?
-**Pijanica Nocny Wędrowiec:** Remember that your gaze is form as well; your enemies will take notice if you don't stop constantly eyeing at the door like a novice.
-**Pijanica Nocny Wędrowiec:** See? The snakes have already mobilized to close off that exit.
+**Nocny Wędrowiec Pijanej Dłoni:** Hah hah, is it hard to recall your training outside our lessons?
+**Nocny Wędrowiec Pijanej Dłoni:** Remember that your gaze is form as well; your enemies will take notice if you don't stop constantly eyeing at the door like a novice.
+**Nocny Wędrowiec Pijanej Dłoni:** See? The snakes have already mobilized to close off that exit.
 **Jia Xichun** (*The Hierarch of Hongyuan*): …….
-**Pijanica Nocny Wędrowiec:** Ah... you're stalling until the Heishou Packs of the Family Hierarch arrive... Your strategies and thoughts are plain as day.
-**Pijanica Nocny Wędrowiec:** I see, that's why...
+**Nocny Wędrowiec Pijanej Dłoni:** Ah... you're stalling until the Heishou Packs of the Family Hierarch arrive... Your strategies and thoughts are plain as day.
+**Nocny Wędrowiec Pijanej Dłoni:** I see, that's why...
 **Jia Xichun:** …!
-**Pijanica Nocny Wędrowiec:** ... these snakes are so impatient to complete the deed and slink back into their holes.
+**Nocny Wędrowiec Pijanej Dłoni:** ... these snakes are so impatient to complete the deed and slink back into their holes.
 The Night Drifter produced another tree branch from his clothes, and quickly cast it toward the doorway behind which the Heishou were gathered.
 ... And with a thwack, the heavy roof atop the large door instantly crumbled, burying it and blocking off the snakes from entering. It was as though he hit an invisible weakness of the brickwork.
-**Pijanica Nocny Wędrowiec:** I thought I'd given you snakes enough warning to head back.
+**Nocny Wędrowiec Pijanej Dłoni:** I thought I'd given you snakes enough warning to head back.
 **Jia Xichun:** What are you doing? Why...
-**Pijanica Nocny Wędrowiec:** Tsk tsk, the bumbling Hierarch's promise to bring real change to Hongyuan has given rise to a certain intrusive thought that was put to sleep long ago.
-**Pijanica Nocny Wędrowiec:** Once upon a time... a blade fiend of an infamous Syndicate earned himself the hollow honor of joining the Ten Blades of the East.
-**Pijanica Nocny Wędrowiec:** Yet what use is all that, if he could not stop his little girl from passing on before her old man on a Restructuring Day?
-**Pijanica Nocny Wędrowiec:** The world averted its gaze from me, so I looked away in return. Leaving behind my rooms, my steel, I picked up a simple tree branch to be my sole companion as I drifted about the City.
-**Pijanica Nocny Wędrowiec:** When I abandoned both my honor and name, all that remained was a life of living for the sake of living, nothing more.
-**Pijanica Nocny Wędrowiec:** And... I believed the same fate would doubtless come for the rotten land of Hongyuan as well, just as it had for this useless drunk, devouring it in the surging darkness as the sun falls yonder.
-**Pijanica Nocny Wędrowiec:** Yet...
-**Pijanica Nocny Wędrowiec:** ... doubt reared its head, for the first time.
-**Pijanica Nocny Wędrowiec:** It is the rooster's cry that signals the night's end.
-**Pijanica Nocny Wędrowiec:** Do you see? The sun rises, even in Hongyuan.
-**Pijanica Nocny Wędrowiec:** Listen well, for your final lesson begins.
-**Pijanica Nocny Wędrowiec:** Emptiness of sound. Keep the venom within, and let it not leave your tongue.
-**Pijanica Nocny Wędrowiec:** Emptiness of form. One who aims to bring change to these lands must do so without the knowledge of curmudgeons too logged in wicked traditions to see a better path.
-**Pijanica Nocny Wędrowiec:** Emptiness of mind. In Hongyuan, a land where even the sky lies out of sight... do not let your mind be too transparent.
-**Pijanica Nocny Wędrowiec:** ... Do not let the Heishou stray from your presence again, not even for a moment. Rule of fear is a detestable thing indeed, yet you will gain nothing by appearing like an easy mark.
+**Nocny Wędrowiec Pijanej Dłoni:** Tsk tsk, the bumbling Hierarch's promise to bring real change to Hongyuan has given rise to a certain intrusive thought that was put to sleep long ago.
+**Nocny Wędrowiec Pijanej Dłoni:** Once upon a time... a blade fiend of an infamous Syndicate earned himself the hollow honor of joining the Ten Blades of the East.
+**Nocny Wędrowiec Pijanej Dłoni:** Yet what use is all that, if he could not stop his little girl from passing on before her old man on a Restructuring Day?
+**Nocny Wędrowiec Pijanej Dłoni:** The world averted its gaze from me, so I looked away in return. Leaving behind my rooms, my steel, I picked up a simple tree branch to be my sole companion as I drifted about the City.
+**Nocny Wędrowiec Pijanej Dłoni:** When I abandoned both my honor and name, all that remained was a life of living for the sake of living, nothing more.
+**Nocny Wędrowiec Pijanej Dłoni:** And... I believed the same fate would doubtless come for the rotten land of Hongyuan as well, just as it had for this useless drunk, devouring it in the surging darkness as the sun falls yonder.
+**Nocny Wędrowiec Pijanej Dłoni:** Yet...
+**Nocny Wędrowiec Pijanej Dłoni:** ... doubt reared its head, for the first time.
+**Nocny Wędrowiec Pijanej Dłoni:** It is the rooster's cry that signals the night's end.
+**Nocny Wędrowiec Pijanej Dłoni:** Do you see? The sun rises, even in Hongyuan.
+**Nocny Wędrowiec Pijanej Dłoni:** Listen well, for your final lesson begins.
+**Nocny Wędrowiec Pijanej Dłoni:** Emptiness of sound. Keep the venom within, and let it not leave your tongue.
+**Nocny Wędrowiec Pijanej Dłoni:** Emptiness of form. One who aims to bring change to these lands must do so without the knowledge of curmudgeons too logged in wicked traditions to see a better path.
+**Nocny Wędrowiec Pijanej Dłoni:** Emptiness of mind. In Hongyuan, a land where even the sky lies out of sight... do not let your mind be too transparent.
+**Nocny Wędrowiec Pijanej Dłoni:** ... Do not let the Heishou stray from your presence again, not even for a moment. Rule of fear is a detestable thing indeed, yet you will gain nothing by appearing like an easy mark.
 **Jia Xichun:** …….
 **Jia Xichun:** Yes, master.
-**Pijanica Nocny Wędrowiec:** Then, do what you must.
-**Pijanica Nocny Wędrowiec:** It won't be very becoming of the Hierarch of Hongyuan to let live a fell assassin who dared to make an attempt at her life.
+**Nocny Wędrowiec Pijanej Dłoni:** Then, do what you must.
+**Nocny Wędrowiec Pijanej Dłoni:** It won't be very becoming of the Hierarch of Hongyuan to let live a fell assassin who dared to make an attempt at her life.
 Jia Xichun wordlessly tightened the grip around her weapon.
-**Pijanica Nocny Wędrowiec:** Very good. Emptiness makes for such a pleasant sight, doesn't it?
+**Nocny Wędrowiec Pijanej Dłoni:** Very good. Emptiness makes for such a pleasant sight, doesn't it?
 The Night Drifter grinned, having caught the encroaching scent of death.
 
 *— Po walce —*
 
 The Night Drifter stumbled. He smelled of pungent, bitter wine.
-**Pijanica Nocny Wędrowiec:** When the unsieved dregs of old, cloudy wine settle and the bitter life is left behind...
-**Pijanica Nocny Wędrowiec:** ... the clear, crisp waters shall spring forth, twinkling under the sun's apricity.
+**Nocny Wędrowiec Pijanej Dłoni:** When the unsieved dregs of old, cloudy wine settle and the bitter life is left behind...
+**Nocny Wędrowiec Pijanej Dłoni:** ... the clear, crisp waters shall spring forth, twinkling under the sun's apricity.
 
 ### Etap 12 · Dowód
 

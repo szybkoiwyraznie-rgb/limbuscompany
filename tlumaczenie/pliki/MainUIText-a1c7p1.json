@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=stage_recommend_uptie_popup_dungeon_entrance_desc].content": {
-      "pl": "<color=#f8c200>Zalecana Synchronizacja Tożsamości i Splot Nici E.G.O: <color=#990000>Poziom {0}</color></color>",
+      "pl": "<color=#f8c200>Zalecana Synchronizacja Tożsamości i Interpretacja Anomalii E.G.O: <color=#990000>Poziom {0}</color></color>",
       "kr_sha256": "679014960b1cb45292dff2d7daffc8827fdbea5fb2e68b284bf2376cefdba3e6",
       "en_sha256": "318cd88ca8892fd033d570b9ea9aa9843ec191b48fc43b31b980f9d5ccc916d3",
       "origin": "ai"

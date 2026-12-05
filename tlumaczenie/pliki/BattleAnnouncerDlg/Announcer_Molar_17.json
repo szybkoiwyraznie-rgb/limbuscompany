@@ -1,178 +1,149 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_17_1].dlg": {
-      "pl": "„- Oho, więc tak się ogarnia coś takiego. Zanotuję to...\\n„- Co ty tam bazgrolicze, Mika? Odpuść to sobie, bo tu chodzi o nastawienie, dzieweczko~",
+      "pl": "- Oho, w takiej sytuacji odpowiada się takim atakiem? Muszę zapamiętać…\n- Co ty tam tak bazgrzesz, Mika? W praktyce liczy się werwa~",
       "kr_sha256": "3b25036514a6bf71433b15ac8346ac49a6794304d8a0243ae2066e922197df3d",
-      "en_sha256": "c592c78e03cf0445d45f313c1b9379cde002b5b7092a4982732b884607c5a0cb",
-      "origin": "ai"
+      "en_sha256": "c592c78e03cf0445d45f313c1b9379cde002b5b7092a4982732b884607c5a0cb"
     },
     "dataList[id=announcer_advatk_physical_17_1].dlg": {
-      "pl": "„- Kaaah~ To właśnie lubię zobaczyć! Toast za to, ludzie!\\n„- Nieźle, trafiliście ich prosto w bolesne miejsce.",
+      "pl": "- Ha~ Aż miło! Taki atak to dopiero zakąska do kieliszka!\n- Chyba dobrze trafili w słaby punkt.",
       "kr_sha256": "0813ade2b483d756c3fcf8f6c5fd1c14080479a4e89aeed728037a551e48184d",
-      "en_sha256": "c820145447fbd91a2ba72befad8857d8de2f87e9301bf7940b2f3953c0ad9155",
-      "origin": "ai"
+      "en_sha256": "c820145447fbd91a2ba72befad8857d8de2f87e9301bf7940b2f3953c0ad9155"
     },
     "dataList[id=announcer_ally_advex_17_1].dlg": {
-      "pl": "„- Początkowo niewiele obiecywali, ale...\\n„- Tak, naprawdę odwrócili losy tej bitwy.",
+      "pl": "- Na pierwszy rzut oka to wyglądało kiepsko, ale…\n- Mhm, w końcu chyba wypracowali sobie przewagę.",
       "kr_sha256": "426dba0aa50c8a385589b9caad9273aebde305e304b97c4b99852f5669d4420a",
-      "en_sha256": "5fb6afef1ec23c6989a21831e50a361c0cf616e8a69d61d15ca968df1b4ccfd0",
-      "origin": "ai"
+      "en_sha256": "5fb6afef1ec23c6989a21831e50a361c0cf616e8a69d61d15ca968df1b4ccfd0"
     },
     "dataList[id=announcer_ally_break_17_1].dlg": {
-      "pl": "„- Jeden z waszych sojuszników nie ma się najlepiej.\\n„- Trzymajcie na nich oko, na wszelki wypadek.\\n„- Odczekajcie chwilę, ludzie. Mam dokładnie to, czego potrzebujecie, gdzieś... tutaj...",
+      "pl": "- Jeden z waszych jest w kiepskim stanie.\n- Lepiej walczyć, mając go na oku.\n- Czekaj, gdzieś tu miałam odpowiedni produkt do leczenia…",
       "kr_sha256": "a35dd7d3a248f2db75f82dfce3486f4756151c39f018847bb7b69c2d659287b4",
-      "en_sha256": "d6835e9a90ffac7cc243879c711cbe105283579c6150348333da7c91f5b561f9",
-      "origin": "ai"
+      "en_sha256": "d6835e9a90ffac7cc243879c711cbe105283579c6150348333da7c91f5b561f9"
     },
     "dataList[id=announcer_ally_dead_17_1].dlg": {
-      "pl": "Mm... Chyba niektórych strat nie da się uniknąć.",
+      "pl": "Hm… Bez ofiar się nie obejdzie.",
       "kr_sha256": "3ddd62f0a31b53b4cd6ac8ce15497077436f6ae2752ebb0c33286564b0950d00",
-      "en_sha256": "2ced1d49cc97468ac57e3f02f81e6eff5681cf14f6bb1b720b43e27950095e5c",
-      "origin": "ai"
+      "en_sha256": "2ced1d49cc97468ac57e3f02f81e6eff5681cf14f6bb1b720b43e27950095e5c"
     },
     "dataList[id=announcer_ally_specialbuff_17_1].dlg": {
-      "pl": "„- Hej, chyba to urządzenie wskazuje, że sprawy idą dobrze.\\n„- Nie potrzebuję tego maszynowego bajeru, by mi mówić! Jestecie w wielkim rytmie, ludzie!",
+      "pl": "- Urządzenie pokazuje pozytywny sygnał.\n- Bez maszynki też widać! Ale was rozpiera, co?",
       "kr_sha256": "35946260de9463ab06b60aa5cb47572b4ff9584a3ee43f618bd7b2d60ab40b52",
-      "en_sha256": "18c81e74e9fae14299e1d7bbb27168d33853d5846fc65f3ec9668672bacb8862",
-      "origin": "ai"
+      "en_sha256": "18c81e74e9fae14299e1d7bbb27168d33853d5846fc65f3ec9668672bacb8862"
     },
     "dataList[id=announcer_ally_specialdebuff_17_1].dlg": {
-      "pl": "„- Czy, uh... stało się coś złego?\\n„- Kłótnie w robocie zdarzają się cały czas, co? Cóż... Całkowicie rozumiem!",
+      "pl": "- Czy… coś złego się stało…\n- W pracy człowiek czasem pokłóci się z kolegami… Rozumiem!",
       "kr_sha256": "7fd2dde997b7e1b9e2dcc0d8271e01a4111dcf68e029bdb17fa0fc9292640fd6",
-      "en_sha256": "3136f89fa24a07579f8c041b3a74aceaae754d48aa185b6df68971b7b8c9ff44",
-      "origin": "ai"
+      "en_sha256": "3136f89fa24a07579f8c041b3a74aceaae754d48aa185b6df68971b7b8c9ff44"
     },
     "dataList[id=announcer_cheer_17_1].dlg": {
-      "pl": "„- Ok! Ruszajmy, dobrze?\\n„- Ugh, tu ciasno jak diabli! Nie mogę po prostu dołączyć do nich w polu?\\n„- Może się trzymajmy kontraktu, Siostro...?",
+      "pl": "- No to ruszamy.\n- Uch, ale tu ciasno~ Nie mogę wyjść i też się pobić?\n- Trzymajmy się umowy, szefowo…",
       "kr_sha256": "71b1f1a2470ebeb57ff582bbb77e60ed6645fcc0cee5311efe6f680160859a94",
-      "en_sha256": "bc28efa700e9ee1ee9f98f6d8c6a64de684a982cb5bb43429cebda9c1bc66c95",
-      "origin": "ai"
+      "en_sha256": "bc28efa700e9ee1ee9f98f6d8c6a64de684a982cb5bb43429cebda9c1bc66c95"
     },
     "dataList[id=announcer_cheer_17_2].dlg": {
-      "pl": "„- Spokojnie! Ci łobuziaki to nie problem, ok? Zetrzeć ich z podłogi~!\\n„- Czyż nie robicie tego zbyt lekkomyślnie...? Nie znaczy, że to nie wy jesteście w polu, ale jednak...",
+      "pl": "- Takich to szur-szur i po krzyku~ Na luzie!\n- Jak można tak mówić tylko dlatego, że to nie pani robota…",
       "kr_sha256": "5fdd93e99592d1ea0452b744debc5ca43c13caac61d200640618b148784a1d52",
-      "en_sha256": "efdac94a352762e779d0ecfff66b725fdba95065e924a64f9a09a7d37a66985f",
-      "origin": "ai"
+      "en_sha256": "efdac94a352762e779d0ecfff66b725fdba95065e924a64f9a09a7d37a66985f"
     },
     "dataList[id=announcer_danger_17_1].dlg": {
-      "pl": "„- Woah, daj mi odłożyć kubek na sekundę. To mocna jazda!\\n„- Serio...? Ich życie wisi na włosach! Przestańcie zachowywać się, jakbyście przybyli oglądać mecz.",
+      "pl": "- No, odstawię na chwilę kieliszek… Teraz jest najlepsza zabawa, nie?\n- Proszę nie mówić, jakby pani oglądała mecz… Oni stoją nad przepaścią.",
       "kr_sha256": "ad2e459990572902d19120271df8790c00298d51832eb8fcbd7a1faaba258c0f",
-      "en_sha256": "75b0857abbefeda3ae1973216dd410712592867b46ba010a7fbf0f4253237bf8",
-      "origin": "ai"
+      "en_sha256": "75b0857abbefeda3ae1973216dd410712592867b46ba010a7fbf0f4253237bf8"
     },
     "dataList[id=announcer_disadvatk_attr_17_1].dlg": {
-      "pl": "„- Czyż to naprawdę był najlepszy ruch, jaki przychodził wam do głowy...?\\n„- Nie zrobi się omletu bez rozbicia jajek, Rain. Myślcie o dużym obrazie.",
+      "pl": "- Czy to był najlepszy wybór…\n- Rain, żeby namalować wielki obraz, czasem najpierw trzeba trochę szkicu, wiesz?",
       "kr_sha256": "a539cceb9db04d869e6e0a173b5bb41cb51f3a6d6e585a2afaa3dcbbfee03822",
-      "en_sha256": "caf7718d3587e6064b1763a405abc6bbee750706d450fb771be1f8ffecedb78a",
-      "origin": "ai"
+      "en_sha256": "caf7718d3587e6064b1763a405abc6bbee750706d450fb771be1f8ffecedb78a"
     },
     "dataList[id=announcer_disadvatk_physical_17_1].dlg": {
-      "pl": "„- Mm... To było dość nieefektywne, ale chyba nie zawsze można być w 100% sprawnym.\\n„- Czyż nie—\\n„- Siostro... proszę, zamknij za zamkiem.",
+      "pl": "- Hm… Efekt mizerny, ale nie każde działanie może być wysoce wydajne.\n- E tam…\n- Szefowo… resztę proszę przełknąć.",
       "kr_sha256": "22ef9dd60b959cf3c21c501bdde00218e266ba36cf229b3ede66007080bf2b30",
-      "en_sha256": "6a60653bf5639b8a581af1581b0db231681e05ae2b90ca791a0e4a763f375b96",
-      "origin": "ai"
+      "en_sha256": "6a60653bf5639b8a581af1581b0db231681e05ae2b90ca791a0e4a763f375b96"
     },
     "dataList[id=announcer_enemy_adv_17_1].dlg": {
-      "pl": "„- No, wszystko poszło na łajno, co nie? To okej! Wciąż możecie się podrapać z powrotem!\\n„- Siostro, proszę... Co pomyślą nasi klienci, gdy to usłyszą?\\n„- O boże...",
+      "pl": "- No~ Można wszystko spaprać! Ale jak się zawali, to zawsze jest jakieś wyjście.\n- Szefowo, błagam… Co sobie pomyśli zleceniodawca?\n- Ojej…",
       "kr_sha256": "69d6bc5f1d585d2d7e16306adf10680417592e863b18542d06837512608d8db4",
-      "en_sha256": "f9fa7c5aed0eed3fdf897e4c17a570d39de8cfd9ac3b5e4321f54469e78fa855",
-      "origin": "ai"
+      "en_sha256": "f9fa7c5aed0eed3fdf897e4c17a570d39de8cfd9ac3b5e4321f54469e78fa855"
     },
     "dataList[id=announcer_enemy_break_17_1].dlg": {
-      "pl": "„- Ooh~ Wszyscy wyglądają pijani jak diabli! Popatrzcie na nich, chwiejących się z boku na bok...\\n„- ... Wątpię, by naprawdę byli *pijani*, ale... to dobra okazja.",
+      "pl": "- Oho~ Tamci też się słaniają jak po kielichu!\n- Raczej nie z tego powodu, ale… warto wykorzystać okazję.",
       "kr_sha256": "dc01c556d88bc4121e77329fcf8b16bd87723548a9e2c7efad99e3b7b2cf31c7",
-      "en_sha256": "f1db1ad9f3d6be0947432938238b00186cf8d24f7ddfd56cdfdca5d66605d8d9",
-      "origin": "ai"
+      "en_sha256": "f1db1ad9f3d6be0947432938238b00186cf8d24f7ddfd56cdfdca5d66605d8d9"
     },
     "dataList[id=announcer_enemy_destroy_17_1].dlg": {
-      "pl": "„- Naprawdę zniszczyli tę część!\\n„- Kaah~ To trafiło w punkt~!",
+      "pl": "- Jedna część całkiem odpadła!\n- Ha~ Aż miło, jak się rozsypało~",
       "kr_sha256": "1363a56c2275cbe7d5b2ad1de5842178bab556a10487cacdb02d65e95e8da77e",
-      "en_sha256": "4669a3c44c68a44fc173394d64175559b3e2d548665a404c3bff09d987ba1e3d",
-      "origin": "ai"
+      "en_sha256": "4669a3c44c68a44fc173394d64175559b3e2d548665a404c3bff09d987ba1e3d"
     },
     "dataList[id=announcer_enemy_destroy_17_2].dlg": {
-      "pl": "„- Chyba rozbicie tej części załatwiło sprawę. Teraz mogą oddychać swobodnie.\\n„- Yep. Nie trzeba się martwić o żadne niebezpieczeństwo z tej rozbitej części.",
+      "pl": "- Dzięki tej rozbitej części walka pójdzie łatwiej.\n- Mhm. Niebezpieczeństwa z tamtej strony można już olać.",
       "kr_sha256": "09adc2a082f3e476e075b17baf1f2c94ef3864195b4ccb5c733fdbd32888f191",
-      "en_sha256": "68b6e673b2ad2751caaad4091b9deb5b1a556c654d7695d310d2d18e031721ce",
-      "origin": "ai"
+      "en_sha256": "68b6e673b2ad2751caaad4091b9deb5b1a556c654d7695d310d2d18e031721ce"
     },
     "dataList[id=announcer_enemy_specialbuff_17_1].dlg": {
-      "pl": "„- Ooh, podoba mi się ich energia~ Myślicie, że wpuszczą mnie na imprezę?\\n„- Siostro. Oni są naszymi wrogami.",
+      "pl": "- Ale tam fajna atmosfera~ Może się przyłączę?\n- Szefowo, to są wrogowie…",
       "kr_sha256": "6a2b145bde8e58eaf3cdd36f54d4639ec037a8bea79ac94b5bb39889a3a7ba78",
-      "en_sha256": "7738566abd20b8f2b1a3376805f6d7dfe46932dcad116123b896bf1ac4c9a34d",
-      "origin": "ai"
+      "en_sha256": "7738566abd20b8f2b1a3376805f6d7dfe46932dcad116123b896bf1ac4c9a34d"
     },
     "dataList[id=announcer_enemy_specialdebuff_17_1].dlg": {
-      "pl": "„- Wszyscy wyglądają dość przyduszono... To wasza szansa.\\n„- Tak, jakby ktoś tam umarł!",
+      "pl": "- Wyglądają na przygnębionych… To chyba okazja.\n- No, istna stypa~",
       "kr_sha256": "b217242c6201030d21c27685ed741ec304620ecb28fecb5ea2fa629381a5af63",
-      "en_sha256": "b1dad009fc12d933ea93ad309e708da3eeacdb956405819178968977a6e2ea65",
-      "origin": "ai"
+      "en_sha256": "b1dad009fc12d933ea93ad309e708da3eeacdb956405819178968977a6e2ea65"
     },
     "dataList[id=announcer_enemy_specialgimmick_17_1].dlg": {
-      "pl": "„- Mika. Czy tylko mnie, czy oni chyba szykują się, by wypalić skomplikowany ruch?\\n„- Tak. Lepiej by przejrzeli informacje zebrane w trakcie walki i wywnioskowali, co wróg szykuje.",
+      "pl": "- Mika. Tamci chyba szykują coś skomplikowanego, nie?\n- Mhm. Lepiej przeanalizować wszystko, co już wiadomo, i się przygotować…",
       "kr_sha256": "ce9c23d1d6db28bdfd829e415113635eef7b22f52eda26a11659fd861573e380",
-      "en_sha256": "ac2127f95a9c227bd3ed2dafb8f6663e583e1c9d1c43a06e9a2411f9792d8dbb",
-      "origin": "ai"
+      "en_sha256": "ac2127f95a9c227bd3ed2dafb8f6663e583e1c9d1c43a06e9a2411f9792d8dbb"
     },
     "dataList[id=announcer_enemy_specialskill_17_1].dlg": {
-      "pl": "„- Oh, słyszę dzwonki alarmowe. Coś wielkiego nadchodzi.\\n„- Tak... Czuję, że coś się w nich zmieniło.\\n„- No nie? Jest strasznie cicho... Jakby miało zaraz padać, czy coś.",
+      "pl": "- Och, alarm wyje… Coś dużego nadchodzi?\n- Mhm… Atmosfera się zmieniła.\n- No, tak jakoś ciężko… Jakby miało padać~",
       "kr_sha256": "f764666a8bf35746d7e3cdd74b99c63735c4348b3471c50c116d9e2274aff521",
-      "en_sha256": "56f38ff4dfc7c0bf3ac872e0703f55b0da8c06ea123702fd54c4644b1dece202",
-      "origin": "ai"
+      "en_sha256": "56f38ff4dfc7c0bf3ac872e0703f55b0da8c06ea123702fd54c4644b1dece202"
     },
     "dataList[id=announcer_equip_17_1].dlg": {
-      "pl": "„- Uh... więc, by wyjaśnić ten kontrakt...\\n„- Mika, chyba nagrywarka już kręci.\\n„- Hę?! N-nie, ona wciąż jest pijana jak świnia—\\n„- Tu chodzi o nastawienie, ludzie! Ruszamy!",
+      "pl": "- Ee… Więc to zlecenie polega na tym, że…\n- Mika, to chyba już się nagrywa?\n- Co?! A-ale ona jeszcze pije…\n- Takie rzeczy robi się z werwą~ Jazda!",
       "kr_sha256": "3b794c51c2fc02d16d2a13855411e0b9222b5430fd79663c94c15e7e003f4355",
-      "en_sha256": "66de203bb93f155fd2387e53503048f4e2293ee2a2db511408d336a5df0ffcd7",
-      "origin": "ai"
+      "en_sha256": "66de203bb93f155fd2387e53503048f4e2293ee2a2db511408d336a5df0ffcd7"
     },
     "dataList[id=announcer_killenemy_17_1].dlg": {
-      "pl": "„- Po jednej rzeczy naraz, co? I nim się obejrzyicie, wszystko się skończy~\\n„- Czy nie byłoby miło, gdybyś chlapała tylko jedną butelkę naraz...",
+      "pl": "- Wszystko się zaczyna od odhaczania po jednym~\n- Gdyby szefowa też opróżniała butelki po jednej, byłoby cudownie…",
       "kr_sha256": "3dd5e55606c1010af3dca98b99004c1f5015f9c5335f4a94d6e05fb372e70c11",
-      "en_sha256": "6f8f1b0e18bd50d6293db0e23435701237d2ac14b9f8d5457c7c4b7d5a858adf",
-      "origin": "ai"
+      "en_sha256": "6f8f1b0e18bd50d6293db0e23435701237d2ac14b9f8d5457c7c4b7d5a858adf"
     },
     "dataList[id=announcer_multikillenemy_17_1].dlg": {
-      "pl": "„- Hyah, to dopiero sprytna technologia, co?\\n„- Gdybyśmy mieli dostęp do takiej techniki... moglibyśmy brać o wiele więcej kontraktów dziennie.\\n„- I ona opustoszałaby dokładnie tyle samo więcej butelek wina...",
+      "pl": "- Ha… Taką technikę to bym chciała umieć!\n- Moglibyśmy wtedy wykonywać kilka zleceń więcej dziennie.\n- I w tej samej proporcji rosłyby wydatki na alkohol…",
       "kr_sha256": "cc6d2a07a1d8fe1241ffa56a8303a4db9cac2d5877b859d1b36866e69cea7489",
-      "en_sha256": "6a2ca5cae0211326440614c4eb63b3f94822aa39d3d8b32a19db8fde5712c821",
-      "origin": "ai"
+      "en_sha256": "6a2ca5cae0211326440614c4eb63b3f94822aa39d3d8b32a19db8fde5712c821"
     },
     "dataList[id=announcer_round_givebigdmg_17_1].dlg": {
-      "pl": "„- To dopiero «śmiała decyzja», jakbym nigdy nie widział, panie i panowie!\\n„- Kim ty jesteś, komentatorem sportowym...?\\n„- Ok, ale to *była* dobra decyzja.",
+      "pl": "- Och~ Co za odważna decyzja, proszę państwa~!\n- Proszę nie mówić jak sprawozdawca sportowy…\n- Ale fakt, decyzja była świetna.",
       "kr_sha256": "6c3abdbc5b354733fb9260a91a06090035bf66d76c26511292dfe35a310a36a3",
-      "en_sha256": "3c5eeabf2ae16e069b6eddf8948276787ee782eff8d75663e9f25e8a6406d471",
-      "origin": "ai"
+      "en_sha256": "3c5eeabf2ae16e069b6eddf8948276787ee782eff8d75663e9f25e8a6406d471"
     },
     "dataList[id=announcer_round_givebigdmg_17_2].dlg": {
-      "pl": "„- To było świetne! Ja sama jestem rozpędzona.\\n„- Jeszcze kilka potyczek takich jak ta, a to kwestia czasu, zanim złapią wygraną.",
+      "pl": "- Przed chwilą było super~ Ha… Aż mi serce wali!\n- Jak dalej będą tak grać, zwycięstwo mają w kieszeni.",
       "kr_sha256": "d7e86476182b9c90730e8950b9e2d233d67bcc67b9c1cd3a97c13a3d0d5e6d7c",
-      "en_sha256": "8dfb6838abf9b7354870d48df9bbf24f8b5053c3d24d3266f075b20b86531dd9",
-      "origin": "ai"
+      "en_sha256": "8dfb6838abf9b7354870d48df9bbf24f8b5053c3d24d3266f075b20b86531dd9"
     },
     "dataList[id=announcer_round_takebigdmg_17_1].dlg": {
-      "pl": "„- Whewie, chyba słyszałem, jak ziemia pękła, czy coś...\\n„- Czujnik wyjścia chwilowo się przeciążył... Czy będzie z nimi okej?",
+      "pl": "- Uu, jakby się ziemia zapadła…\n- Czujnik mocy na moment się przeciążył… Czy wszystko będzie dobrze?",
       "kr_sha256": "39239165ca0f23e7a9d70ba521342e3d02df1d0fe58b65658ab3c8ec4854ee5f",
-      "en_sha256": "4e081c5bf4d405d349c18c02ac9be8e0224db0fff0f60e005f2a10e479c02a47",
-      "origin": "ai"
+      "en_sha256": "4e081c5bf4d405d349c18c02ac9be8e0224db0fff0f60e005f2a10e479c02a47"
     },
     "dataList[id=announcer_round_takebigdmg_17_2].dlg": {
-      "pl": "„- To było dość dewastujące uderzenie...\\n„- Zastanawiam się, czy w ogóle mają narzędzia, by odnowić tyle obrażeń.\\n„- No cóż, niczego nie naprawi odrobina śliny i odrobina zaparcia się przy—\\n„- Siostro, cii...",
+      "pl": "- Ten atak był chyba za mocny…\n- Nie wiem, czy mają sprzęt, żeby naprawić takie szkody.\n- Na to wystarczy splunąć i rozetrzeć~\n- Szefowo, ciii…",
       "kr_sha256": "26f5c56bccb104cf1cacc871000c5aab9459cbd239572b31fa6c3372b523d19f",
-      "en_sha256": "fa8aff57f4077deb60cc3d55304415a2bd445e5737bd91417045ca5e9c1242ef",
-      "origin": "ai"
+      "en_sha256": "fa8aff57f4077deb60cc3d55304415a2bd445e5737bd91417045ca5e9c1242ef"
     },
     "dataList[id=announcer_specialcheer_17_1].dlg": {
-      "pl": "„- Au, to wyglądało...\\n„- Tak, to wyglądało dość śmiertelnie.",
+      "pl": "- Uu, ojej…\n- Ten atak przed chwilą chyba był śmiertelny.",
       "kr_sha256": "204c2095d423852ef9f8e8a66fb86331ee0cef3c25f0054b508ac5bc917de68d",
-      "en_sha256": "27c697d10a44cfb3bdf71f6723e320a20a9508bd00d149426b2694f23dae7a9b",
-      "origin": "ai"
+      "en_sha256": "27c697d10a44cfb3bdf71f6723e320a20a9508bd00d149426b2694f23dae7a9b"
     },
     "dataList[id=announcer_specialcheer_17_2].dlg": {
-      "pl": "„- Wszyscy wyglądają mocno poturbowani... może rozważyć odwrót?\\n„- ... Wszystko poszło na łajno, co nie?\\n„- Siostro, proszę...",
+      "pl": "- Wszystkim chyba brakuje już sił… Może lepiej na razie się wycofać?\n- …No to po ptakach?\n- Szefowo, trochę ostrożniej ze słowami…",
       "kr_sha256": "4c69fae0e38a65ff0053ffee91b64d870a4c35ab63f0c388ae85c2ad3779f5c8",
-      "en_sha256": "0e61f7610b376c094380a691ecfb893c87bf1b72943bef1dbc9bf365ca1d0a0a",
-      "origin": "ai"
+      "en_sha256": "0e61f7610b376c094380a691ecfb893c87bf1b72943bef1dbc9bf365ca1d0a0a"
     }
   }
 }

@@ -22,10 +22,9 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_dead_10111_1].desc": {
-      "pl": "MARTWY",
+      "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
-      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3",
-      "origin": "ai"
+      "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_defeat_10111_1].desc": {
       "pl": "Porażka",
@@ -48,7 +47,7 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10111_1].dlg": {
-      "pl": "Stłumienie kompletne.",
+      "pl": "Obezwładnienie zakończone.",
       "kr_sha256": "316df963aaec8da0c7797720555d5b0fe513e985351976845901f57ae0b27b25",
       "en_sha256": "bde106263050e849ef6a5013135b4b54cb4ec7f65430d23d8f44070f22f967b3",
       "origin": "ai"

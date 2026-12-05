@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=tuto_exp_mining_01].content": {
-      "pl": "Dante, przygotowano nową funkcję Mefistofelesa.\nMożesz sprawdzić ją tutaj.",
+      "pl": "Dante, przygotowano nową funkcję Mephistophelesa.\nMożesz sprawdzić ją tutaj.",
       "kr_sha256": "9137ce33b3eb7420d2a3579fba855c7a9bc289e898b37a63d40b2bd07963a04a",
       "en_sha256": "6cf338a8b518480944d512f00b96ca954245304be4ce15c3842d4e434ffe3d35",
       "origin": "ai"
@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=tuto_exp_mining_04].content": {
-      "pl": "W odblokowywanych później Lochach Wydobywczych Nici zdobędziesz Nici\nsłużące do Synchronizacji Tożsamości oraz Splotu Nici E.G.O.",
+      "pl": "W odblokowywanych później Lochach Wydobywczych nici zdobędziesz Nici\nsłużące do Synchronizacji Tożsamości oraz Interpretacji Anomalii E.G.O.",
       "kr_sha256": "2d35fa1d2abeb48804d7953c50babf4dfb0c991ba2d95dcbaf32af8d06522a43",
       "en_sha256": "f6e8c2fd500103285424f77978313493c8fc2f83dbb162629a85a29d9f38c668",
       "origin": "ai"
@@ -115,13 +115,13 @@
       "origin": "ai"
     },
     "dataList[id=tuto_mirror_dungeon_01].content": {
-      "pl": "Nabierasz wprawy w dowodzeniu, Dante.\nTeraz możesz już skorzystać z kluczowej funkcji Mefistofelesa.",
+      "pl": "Nabierasz wprawy w dowodzeniu, Dante.\nTeraz możesz już skorzystać z kluczowej funkcji Mephistophelesa.",
       "kr_sha256": "3f07f1573ad754ea9598e6dd7af3cd79d0504c2ea8ec060180eb79a01172d204",
       "en_sha256": "76fe03067e0baacb7318e02410aae83bf61294c716f992a11e78b98f60d3e12b",
       "origin": "ai"
     },
     "dataList[id=tuto_mirror_dungeon_02].content": {
-      "pl": "Kliknij tutaj, aby wejść do Lustrzanych Lochów.\nTo miejsce badania rozmaitych możliwości, a jego ukończenie zapewnia PD Przepustki Bojowej oraz pewną ilość Szaleństwa.",
+      "pl": "Kliknij tutaj, aby wejść do Lochów Lustra.\nTo miejsce badania rozmaitych możliwości, a jego ukończenie zapewnia PD Przepustki Bojowej oraz pewną ilość Szaleństwa.",
       "kr_sha256": "ab24c0001901e6b355551734d69e7c8b5a0e6a27d5b0c8239a458979aea22bf5",
       "en_sha256": "8bc8d45f5350fb1826ed45de1534e4a96359b7ea737dc8cc4ebf20cad70fa50b",
       "origin": "ai"
@@ -205,19 +205,19 @@
       "origin": "ai"
     },
     "dataList[id=tuto_personality_ego_info_14].content": {
-      "pl": "Ten przycisk służy do przeprowadzania Splotu Nici E.G.O.",
+      "pl": "Ten przycisk służy do przeprowadzania Interpretacji Anomalii E.G.O.",
       "kr_sha256": "eafcc443bcf7f67bb267e06081208e70ba19b4ccf69c9a7832c06d024536a282",
       "en_sha256": "dd3fab1fcb11daa044c882d64107a0374daa71d2eecd420122bcd86829db8295",
       "origin": "ai"
     },
     "dataList[id=tuto_personality_ego_info_15].content": {
-      "pl": "Splot Nici wzmacnia E.G.O,\nwięc zalecamy podnoszenie jego stopnia.",
+      "pl": "Interpretacja Anomalii wzmacnia E.G.O,\nwięc zalecamy podnoszenie jego stopnia.",
       "kr_sha256": "6cb382bbcfb0d701e2d2cdb98b6faa4497bdcd7e74345f3c4d854560e158dd34",
       "en_sha256": "a5f3e99ace3721570b89ea40b045d34a57044f0a9135ad29a2cb69aafb78c409",
       "origin": "ai"
     },
     "dataList[id=tuto_personality_ego_info_16].content": {
-      "pl": "W przypadku podstawowych E.G.O stopień Splotu Nici\nrośnie automatycznie wraz z postępami w fabule.",
+      "pl": "W przypadku podstawowych E.G.O stopień Interpretacji Anomalii\nrośnie automatycznie wraz z postępami w fabule.",
       "kr_sha256": "c4113f17cd1b49e21bcde9f494c236c0cac9448fabf9580ae1e28d7b441ba53b",
       "en_sha256": "63ad05c897ad98be990da04def3c9f9104343ba9ce2f1e676552b1821113b7e3",
       "origin": "ai"

@@ -1321,7 +1321,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2009-1].texts[#11].text": {
-      "pl": "Zostawcie sobie gałki. Czego ode was potrzebuję... to pójść przebić niektóre bulgot-bąble w łzy. ",
+      "pl": "Zostawcie sobie gałki. Czego ode was potrzebuję... to pójść przebić niektóre bulgot-bąble w łzy.",
       "kr_sha256": "cf84e2ccd577d5a2347ee684b73c9e89b20d0e2a74b8109262b176924dc7d7bf",
       "en_sha256": "c2938e60103acd09376ded1e924fe20ce6c98fb6161e55446ba0885e2cda16af",
       "origin": "ai"
@@ -1705,7 +1705,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2010-1].texts[#2].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -1765,7 +1765,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2010-1].texts[#34].text": {
-      "pl": "Pochwa Arayi kołysała się z boku na bok, wyraźnie się nie zgadzając. Niemniej, Ryōshū miała rację w jednej rzeczy—nie dowiemy się, dopóki nie zapytamy samego Nakeda. ",
+      "pl": "Pochwa Arayi kołysała się z boku na bok, wyraźnie się nie zgadzając. Niemniej, Ryōshū miała rację w jednej rzeczy—nie dowiemy się, dopóki nie zapytamy samego Nakeda.",
       "kr_sha256": "8b76aebae29d57ad67c17695abbd6d76e9d4b04b1ecace2891ec142e70f37eab",
       "en_sha256": "b23ef83a7724d72d5209102fa7ca46adb5febcb074c04e699cbe0f695403b85f",
       "origin": "ai"
@@ -2599,7 +2599,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2042].texts[#0].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -2611,7 +2611,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2042].texts[#1].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -2623,7 +2623,7 @@
       "origin": "ai"
     },
     "dataList[key=D-2042].texts[#2].speaker": {
-      "pl": "King of Needleworks",
+      "pl": "Król Szycia",
       "kr_sha256": "36813d01500ae7954abcef8e0a4493e7e62b3baa76e25eb30f5395f4f2e5ae9b",
       "en_sha256": "76a23e18584ea3c10bdc756cc38364b869f49cabf3749ddc090471f474e24211",
       "origin": "ai"
@@ -3391,7 +3391,7 @@
       "origin": "ai"
     },
     "dataList[key=D20201560].texts[#1].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3415,7 +3415,7 @@
       "origin": "ai"
     },
     "dataList[key=D20202250].texts[#0].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -3427,7 +3427,7 @@
       "origin": "ai"
     },
     "dataList[key=D20202260].texts[#0].speaker": {
-      "pl": "Putty",
+      "pl": "Kit",
       "kr_sha256": "4ff97d99c8605be8f3de3ca9fbee9eeae2f35397dd1436167f7aa7fcd01e55d6",
       "en_sha256": "9b5fdd443bbeeaa19405d20abfd7866b4a65cd4e82b82f50e68f6a4a53c40a76",
       "origin": "ai"
@@ -4081,7 +4081,7 @@
       "origin": "ai"
     },
     "dataList[key=D20221803].texts[#0].text": {
-      "pl": "Niebieska farba. Ryōshū odwraca głowę, wyglądając niezadowolona. Może lazurowy odcień przypomniał jej błękitną poświatę Korytarza Pinky Nursefather.",
+      "pl": "Niebieska farba. Ryōshū odwraca głowę, wyglądając niezadowolona. Może lazurowy odcień przypomniał jej błękitną poświatę Korytarza Ojca Małego Palca.",
       "kr_sha256": "0db7dbf610e63cf320a3247470b46845f0e084ee1f40abf72d8f4f95def3a0f1",
       "en_sha256": "8b4dd0d8a0a93e11b2ed9a457e7884afcbfb50574be818b0a95a8b757a7710df",
       "origin": "ai"

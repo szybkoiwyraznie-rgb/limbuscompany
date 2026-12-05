@@ -1,40 +1,39 @@
 {
   "entries": {
     "dataList[id=10].teller": {
-      "pl": "Blade Lineage Outis",
+      "pl": "Outis z Rodu Ostrza",
       "kr_sha256": "529e2434293fe034643ba0c4953669b691de44267d1b0f15b5bba0e02d968b88",
       "en_sha256": "c93b4b81e4fc2c26b3c6ed5ff753017b8c35f02476a3c0df91cabdc29fa012f2",
       "origin": "ai"
     },
     "dataList[id=11].teller": {
-      "pl": "Blade Lineage Outis",
+      "pl": "Outis z Rodu Ostrza",
       "kr_sha256": "529e2434293fe034643ba0c4953669b691de44267d1b0f15b5bba0e02d968b88",
       "en_sha256": "c93b4b81e4fc2c26b3c6ed5ff753017b8c35f02476a3c0df91cabdc29fa012f2",
       "origin": "ai"
     },
     "dataList[id=12].teller": {
-      "pl": "Blade Lineage Outis",
+      "pl": "Outis z Rodu Ostrza",
       "kr_sha256": "529e2434293fe034643ba0c4953669b691de44267d1b0f15b5bba0e02d968b88",
       "en_sha256": "c93b4b81e4fc2c26b3c6ed5ff753017b8c35f02476a3c0df91cabdc29fa012f2",
       "origin": "ai"
     },
     "dataList[id=13].teller": {
-      "pl": "Blade Lineage Outis",
+      "pl": "Outis z Rodu Ostrza",
       "kr_sha256": "529e2434293fe034643ba0c4953669b691de44267d1b0f15b5bba0e02d968b88",
       "en_sha256": "c93b4b81e4fc2c26b3c6ed5ff753017b8c35f02476a3c0df91cabdc29fa012f2",
       "origin": "ai"
     },
     "dataList[id=14].teller": {
-      "pl": "Blade Lineage Outis",
+      "pl": "Outis z Rodu Ostrza",
       "kr_sha256": "529e2434293fe034643ba0c4953669b691de44267d1b0f15b5bba0e02d968b88",
       "en_sha256": "c93b4b81e4fc2c26b3c6ed5ff753017b8c35f02476a3c0df91cabdc29fa012f2",
       "origin": "ai"
     },
     "dataList[id=1].dialog": {
-      "pl": "Zwycięstwo jest w gruncie rzeczy zagwarantowane. Twoja strategia jest rzeczywiście godna pochwały.",
+      "pl": "Zwycięstwo murowane. Znakomita strategia, Kierowniku.",
       "kr_sha256": "ae15548d1f3f29f85b8a00be06aa8ec610bdc88035df579914cfd7495d53397d",
-      "en_sha256": "804e8e491bd2ae8552c551e277b5726a7f1a927f9bfac9e165e61e871285738e",
-      "origin": "ai"
+      "en_sha256": "804e8e491bd2ae8552c551e277b5726a7f1a927f9bfac9e165e61e871285738e"
     },
     "dataList[id=1].teller": {
       "pl": "Outis",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=2].dialog": {
-      "pl": "Los sprzyja nam. Proszę, zostaw to mnie.",
+      "pl": "Szanse są wysokie. Proszę mnie posłać.",
       "kr_sha256": "ecdcdcd05881c0f056db6672bad2870a859d4fe3dfc86ddc1d4ad7d6792e1d7d",
-      "en_sha256": "ec6aba80fe21d61b0f0aeaa1eaad0f1306f703c3fe866be6aae985383b2f64ea",
-      "origin": "ai"
+      "en_sha256": "ec6aba80fe21d61b0f0aeaa1eaad0f1306f703c3fe866be6aae985383b2f64ea"
     },
     "dataList[id=2].teller": {
       "pl": "Outis",
@@ -55,10 +53,9 @@
       "origin": "ai"
     },
     "dataList[id=3].dialog": {
-      "pl": "Nie zawiodę Pana, jeśli zdecyduje się mnie wysłać.",
+      "pl": "Jeśli Kierownik mnie pośle, nie zawiodę.",
       "kr_sha256": "807aea09daab32421c6044f31b9df23f280a2550d8d98d937a7269e141807d8a",
-      "en_sha256": "c0867532539c01490aee07074f6e5d771f31f33f730d875e36a2ddd47c320861",
-      "origin": "ai"
+      "en_sha256": "c0867532539c01490aee07074f6e5d771f31f33f730d875e36a2ddd47c320861"
     },
     "dataList[id=3].teller": {
       "pl": "Outis",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=4].dialog": {
-      "pl": "Choć plan jest zdrowy, obawiam się, że moje zdolności mogą być na niego niewystarczające.",
+      "pl": "Plan znakomity, ale obawiam się, że moje możliwości mogą nie wystarczyć.",
       "kr_sha256": "b27427b7f878251181437d421ab9df8f5e7142c7b253580af7d60d54618f4003",
-      "en_sha256": "66b38da6bd14cf095c72cfd5d962f4af7c49bf427da9c9ce9fa69845c0d152c2",
-      "origin": "ai"
+      "en_sha256": "66b38da6bd14cf095c72cfd5d962f4af7c49bf427da9c9ce9fa69845c0d152c2"
     },
     "dataList[id=4].teller": {
       "pl": "Outis",
@@ -79,10 +75,9 @@
       "origin": "ai"
     },
     "dataList[id=5].dialog": {
-      "pl": "Kto wymyśla takie gówno— Ah, to był żart, prawda?",
+      "pl": "Kto wymyśla taki chłam… Ach, Kierownik raczy żartować, prawda?",
       "kr_sha256": "ec14efa22e6a493dda32c328a72d3334879a2664dffef3194cba87ddd246af90",
-      "en_sha256": "4d7a7ce4e429cc5a483b038850b9fbd1fe5ec6fc942511d064f79fc340f17473",
-      "origin": "ai"
+      "en_sha256": "4d7a7ce4e429cc5a483b038850b9fbd1fe5ec6fc942511d064f79fc340f17473"
     },
     "dataList[id=5].teller": {
       "pl": "Outis",
@@ -91,10 +86,9 @@
       "origin": "ai"
     },
     "dataList[id=6].dialog": {
-      "pl": "To zwycięstwo można przypisać wyłącznie waszemu doskonałemu planowaniu.",
+      "pl": "Zwycięstwo zawdzięczamy wyłącznie znakomitemu planowi.",
       "kr_sha256": "16bf17d2ad0091f3655353206983bcf4997dae1694f213aa8c5a785b5d93282b",
-      "en_sha256": "225056d75cc6b0bf8ea19e2a55fb7345a7bb1877ffae6141dca1d9962d67cc21",
-      "origin": "ai"
+      "en_sha256": "225056d75cc6b0bf8ea19e2a55fb7345a7bb1877ffae6141dca1d9962d67cc21"
     },
     "dataList[id=6].teller": {
       "pl": "Outis",
@@ -103,10 +97,9 @@
       "origin": "ai"
     },
     "dataList[id=7].dialog": {
-      "pl": "Wina leży po mojej stronie…",
+      "pl": "To mój błąd…",
       "kr_sha256": "d0dc0f341674f58c3d26ea2e2efc340d14d03b695f3cdeaf3ec2cc478bddd5dc",
-      "en_sha256": "22de0a3d864b1f343b794609886d896b9e59ff7b0be7ff2e236ea8addc2feee5",
-      "origin": "ai"
+      "en_sha256": "22de0a3d864b1f343b794609886d896b9e59ff7b0be7ff2e236ea8addc2feee5"
     },
     "dataList[id=7].teller": {
       "pl": "Outis",
@@ -115,13 +108,13 @@
       "origin": "ai"
     },
     "dataList[id=8].teller": {
-      "pl": "Blade Lineage Outis",
+      "pl": "Outis z Rodu Ostrza",
       "kr_sha256": "529e2434293fe034643ba0c4953669b691de44267d1b0f15b5bba0e02d968b88",
       "en_sha256": "c93b4b81e4fc2c26b3c6ed5ff753017b8c35f02476a3c0df91cabdc29fa012f2",
       "origin": "ai"
     },
     "dataList[id=9].teller": {
-      "pl": "Blade Lineage Outis",
+      "pl": "Outis z Rodu Ostrza",
       "kr_sha256": "529e2434293fe034643ba0c4953669b691de44267d1b0f15b5bba0e02d968b88",
       "en_sha256": "c93b4b81e4fc2c26b3c6ed5ff753017b8c35f02476a3c0df91cabdc29fa012f2",
       "origin": "ai"

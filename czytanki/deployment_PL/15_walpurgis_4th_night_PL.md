@@ -1,820 +1,346 @@
 # Limbus Company — 4. Noc Walpurgii — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `wp4`
 
 ### Etap 5-58
 
-- **Fala 1:** Fruit of Understanding ×2 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 2:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 3:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×2 (poz. 45)
+- **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia (wariant 2) ×1 (poz. 45)
+- **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia (wariant 2) ×1 (poz. 45); Owoc Zrozumienia (wariant 3) ×1 (poz. 45)
+- **Fala 3:** Owoc Zrozumienia (wariant 2) ×1 (poz. 45); Owoc Zrozumienia (wariant 3) ×2 (poz. 45)
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
-*Wystąpienia: ×3 (poz. 45).*
+*Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 45).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | —                     |
 | HP          | 89 (+3,08 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,08 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,08 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Percepcja (×2)
+##### Umiejętność: Postrzeganie (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia (wariant 2)
 
-*Wystąpienia: ×3 (poz. 45).*
+*Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 45).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | —                     |
 | HP          | 89 (+3,39 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,39 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,39 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Zbawienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +3 |      2 |    3 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia (wariant 3)
 
-*Wystąpienia: ×3 (poz. 45).*
+*Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 45).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | —                     |
 | HP          | 89 (+3,71 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,71 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,71 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
 ### Etap 5-59
 
-- **Fala 1:** Fruit of Understanding ×2 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 2:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 3:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×2 (poz. 45)
-- **Fala 4:** Grant Us Love ×1 (poz. 45)
+- **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia (wariant 2) ×1 (poz. 45)
+- **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia (wariant 2) ×1 (poz. 45); Owoc Zrozumienia (wariant 3) ×1 (poz. 45)
+- **Fala 3:** Owoc Zrozumienia (wariant 2) ×1 (poz. 45); Owoc Zrozumienia (wariant 3) ×2 (poz. 45)
+- **Fala 4:** Obdarz Nas Miłością ×1 (poz. 45)
 
-#### Fruit of Understanding
+*Opis przy wcześniejszym spotkaniu: Owoc Zrozumienia, Owoc Zrozumienia (wariant 2), Owoc Zrozumienia (wariant 3).*
 
-*Wystąpienia: ×3 (poz. 45).*
+#### Obdarz Nas Miłością
 
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,08 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,08 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrozumienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Percepcja (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozkład
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
-
-**Pasywki:**
-
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
-
-#### Fruit of Understanding
-
-*Wystąpienia: ×3 (poz. 45).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,39 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,39 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrozumienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Zbawienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
-
-##### Umiejętność: To, Czego Nie Zrozumieć
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozkład
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
-
-**Pasywki:**
-
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
-
-#### Fruit of Understanding
-
-*Wystąpienia: ×3 (poz. 45).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,71 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,71 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrozumienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: To, Czego Nie Zrozumieć
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozkład
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
-
-**Pasywki:**
-
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
-
-#### Grant Us Love
-
-*Wystąpienia: ×1 (poz. 45).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 45).*
 
 | Parametr   | Wartość                |
 | ---------- | ---------------------- |
 | Poziom     | —                      |
 | HP         | 442 (+30,49 za poziom) |
-| Odporności | wszystkie ×1 (Normal)  |
+| Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Wróg zwykły
+
+##### Punkty wyboru (wydarzenia wyboru)
+
+*Zapowiedź pojawia się w walce, zanim wydarzenie się zacznie.*
+
+**Punkt wyboru 1**
+
+Znów dotarliśmy do korytarza Zespołu Szkoleniowego.
+
+Żeby przetrwać falę uderzeniową Fioletowego Południa, potrzebujemy Osłony przed Ingerencją Fizyczną, opisanej w podręczniku szkolenia zawodowego.
+
+Gdy zebraliśmy się w korytarzu, pamiętając słowa Hod, Sephirah Zespołu Szkoleniowego, znikąd, tak jak poprzednio, nadleciały pociski.
+
+Wokół trafionych Grzeszników zamigotało czerwone pole siłowe.
+
+“Według harmonogramu mamy jeszcze trochę czasu do następnego Południa.”
+
+Zanim weszliśmy do holu, jeden z Grzeszników, rozglądając się po korytarzu, wypatrzył na ścianie instrukcję postępowania w sytuacjach awaryjnych.
+
+Opisano w niej, jak przez konsolę w korytarzu uruchomić system regeneratorów połączony z Zespołem Bezpieczeństwa.
+
+“Chyba warto spróbować.”
+
+Jeśli się pospieszymy, może zdążymy uruchomić regenerator przed nadejściem Południa.
+
+*Wybór:* Który Grzesznik uruchomi regenerator?
+
+*Sukces:* Grzesznik pilnie studiuje instrukcję, aż w końcu się rozpromienia.
+
+Wkrótce komunikat oznajmia, że zmodyfikowano algorytm rozpoznawania regeneratora, i większość jego funkcji wraca do działania.
+
+*Dalej: ciąg dalszy poniżej.*
+
+*Porażka:* Grzesznik pilnie studiuje instrukcję, ale minę ma nietęgą.
+
+Coś najwyraźniej nie wychodzi. Ślęczy nad tym dość długo, aż w końcu…
+
+Grzesznikowi udaje się uruchomić podstawowe funkcje regeneratora.
+
+Do następnej Próby zostało niewiele czasu.
+
+Nie mamy już chwili na mocowanie się z konsolą, więc razem z Grzesznikami wchodzę do holu.
+
+**Ciąg dalszy wydarzenia** *(po sukcesie)*
+
+Oprócz podstawowych funkcji regeneratora chyba da się włączyć jeden z wyłączonych systemów Zespołu Bezpieczeństwa.
+
+Który system włączyć?
+
+**Wybór 1:** Regenerator Mk2
+
+Regenerator Mk2 został włączony.
+
+Czuję, jak ciała Grzeszników szybko się regenerują.
+
+Zmęczenie i rany wkrótce znikają bez śladu.
+
+**Wybór 2:** Gaz neutralizujący skażenie umysłu
+
+Gaz neutralizujący skażenie umysłu został włączony.
+
+Grzesznicy wyglądają na znacznie spokojniejszych, jakby rozjaśniło im się w głowach.
+
+Są w wyraźnie lepszej formie, na tyle, że kolejna walka nie będzie problemem.
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 309 (+21,34 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Fatal); Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 309 (+21,34 za poziom)                                                                                                                                        |
+| Szybkość          | 1–2                                                                                                                                                           |
+| Progi przełamania | 30%                                                                                                                                                           |
+| Odporności        | Cięcie ×0,5; Uderzenie ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Lewe Ramię
+##### Lewe ramię
 
-| Parametr           | Wartość                                                                                                                        |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                              |
-| HP                 | 62 (+4,27 za poziom)                                                                                                           |
-| Szybkość           | 1–5                                                                                                                            |
-| Progi oszołomienia | 60% / 30%                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Fatal); Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Wróg zwykły
-
-##### Prawe Ramię
-
-| Parametr           | Wartość                                                                                                                        |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                              |
-| HP                 | 62 (+4,27 za poziom)                                                                                                           |
-| Szybkość           | 1–5                                                                                                                            |
-| Progi oszołomienia | 60% / 30%                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Fatal); Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Łaska
+##### Prawe ramię
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +4 |      2 |    1 |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Wróg zwykły
+
+##### Umiejętność: Miłosierdzie
+
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Miłość
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +5 |      2 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +5 |      2 |    3 |
 
-##### Umiejętność: Migoczące Glify Zrozumienia
+##### Umiejętność: Migoczące znaki zrozumienia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      2 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +6 |      2 |    6 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |         10 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Pędzące Ramiona Odpoczynku
+##### Umiejętność: Nacierające ramiona spoczynku
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |         20 |         +0 |      2 |   10 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |         20 |         +0 |      2 |   10 |
 
 **Pasywki:**
 
-- **Corrosion** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Passive for the Arm Part** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Korozja** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
+- **Pasywka części Ramię** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
 
 ### Etap 5-60
 
-- **Fala 1:** Fruit of Understanding ×2 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 2:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 3:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×2 (poz. 45)
+- **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia (wariant 2) ×1 (poz. 45)
+- **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia (wariant 2) ×1 (poz. 45); Owoc Zrozumienia (wariant 3) ×1 (poz. 45)
+- **Fala 3:** Owoc Zrozumienia (wariant 2) ×1 (poz. 45); Owoc Zrozumienia (wariant 3) ×2 (poz. 45)
 
-#### Fruit of Understanding
-
-*Wystąpienia: ×3 (poz. 45).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,08 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,08 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrozumienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Percepcja (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozkład
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
-
-**Pasywki:**
-
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
-
-#### Fruit of Understanding
-
-*Wystąpienia: ×3 (poz. 45).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,39 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,39 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrozumienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Zbawienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
-
-##### Umiejętność: To, Czego Nie Zrozumieć
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozkład
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
-
-**Pasywki:**
-
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
-
-#### Fruit of Understanding
-
-*Wystąpienia: ×3 (poz. 45).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,71 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,71 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrozumienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: To, Czego Nie Zrozumieć
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozkład
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
-
-**Pasywki:**
-
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+*Opis przy wcześniejszym spotkaniu: Owoc Zrozumienia, Owoc Zrozumienia (wariant 2), Owoc Zrozumienia (wariant 3).*
 
 ### Etap 5-61
 
-- **Fala 1:** Fruit of Understanding ×2 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 2:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×1 (poz. 45)
-- **Fala 3:** Fruit of Understanding ×1 (poz. 45); Fruit of Understanding ×2 (poz. 45)
-- **Fala 4:** Grant Us Love ×1 (poz. 45)
-
-#### Fruit of Understanding
-
-*Wystąpienia: ×3 (poz. 45).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,08 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,08 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrozumienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Percepcja (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
-
-##### Umiejętność: Rozkład
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
-
-**Pasywki:**
-
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
-
-#### Fruit of Understanding
-
-*Wystąpienia: ×3 (poz. 45).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,39 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,39 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrozumienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: Zbawienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
-
-##### Umiejętność: To, Czego Nie Zrozumieć
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozkład
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
-
-**Pasywki:**
-
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
-
-#### Fruit of Understanding
-
-*Wystąpienia: ×3 (poz. 45).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | —                     |
-| HP          | 89 (+3,71 za poziom)  |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,71 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Zrozumienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
-
-##### Umiejętność: To, Czego Nie Zrozumieć
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
-
-##### Umiejętność: Rozkład
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
-
-**Pasywki:**
-
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
-
-#### Grant Us Love
-
-*Wystąpienia: ×1 (poz. 45).*
-
-| Parametr   | Wartość                |
-| ---------- | ---------------------- |
-| Poziom     | —                      |
-| HP         | 442 (+30,49 za poziom) |
-| Odporności | wszystkie ×1 (Normal)  |
-
-*Opis:* Wróg zwykły
-
-**Części (anatomia):**
-
-##### Korpus
-
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 309 (+21,34 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Fatal); Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Lewe Ramię
-
-| Parametr           | Wartość                                                                                                                        |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                              |
-| HP                 | 62 (+4,27 za poziom)                                                                                                           |
-| Szybkość           | 1–5                                                                                                                            |
-| Progi oszołomienia | 60% / 30%                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Fatal); Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Wróg zwykły
-
-##### Prawe Ramię
-
-| Parametr           | Wartość                                                                                                                        |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                              |
-| HP                 | 62 (+4,27 za poziom)                                                                                                           |
-| Szybkość           | 1–5                                                                                                                            |
-| Progi oszołomienia | 60% / 30%                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Fatal); Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Wróg zwykły
-
-##### Umiejętność: Łaska
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +4 |      2 |    1 |
-
-##### Umiejętność: Miłość
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +5 |      2 |    3 |
-
-##### Umiejętność: Migoczące Glify Zrozumienia
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      2 |    6 |
-
-##### Umiejętność: To, Czego Nie Zrozumieć
-
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |         10 |         +5 |      1 |    1 |
-
-##### Umiejętność: Pędzące Ramiona Odpoczynku
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |         20 |         +0 |      2 |   10 |
-
-**Pasywki:**
-
-- **Corrosion** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Passive for the Arm Part** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Fala 1:** Owoc Zrozumienia ×2 (poz. 45); Owoc Zrozumienia (wariant 2) ×1 (poz. 45)
+- **Fala 2:** Owoc Zrozumienia ×1 (poz. 45); Owoc Zrozumienia (wariant 2) ×1 (poz. 45); Owoc Zrozumienia (wariant 3) ×1 (poz. 45)
+- **Fala 3:** Owoc Zrozumienia (wariant 2) ×1 (poz. 45); Owoc Zrozumienia (wariant 3) ×2 (poz. 45)
+- **Fala 4:** Obdarz Nas Miłością ×1 (poz. 45)
+
+*Opis przy wcześniejszym spotkaniu: Owoc Zrozumienia, Owoc Zrozumienia (wariant 2), Owoc Zrozumienia (wariant 3), Obdarz Nas Miłością.*
 
 ## Pula Część `wp4` — jednostki bez przypisanego etapu
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -823,47 +349,47 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | —                     |
 | HP          | 89 (+3,08 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,08 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,08 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: Percepcja (×2)
+##### Umiejętność: Postrzeganie (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +4 |      2 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +4 |      2 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -872,53 +398,53 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | —                     |
 | HP          | 89 (+3,39 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,39 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,39 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
 ##### Umiejętność: Zbawienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +3 |      2 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +3 |      2 |    3 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Fruit of Understanding
+#### Owoc Zrozumienia
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -927,47 +453,47 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | Poziom      | —                     |
 | HP          | 89 (+3,71 za poziom)  |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                       |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                             |
-| HP                 | 89 (+3,71 za poziom)                                                                                                          |
-| Szybkość           | 1–2                                                                                                                           |
-| Progi oszołomienia | 20%                                                                                                                           |
-| Odporności         | Kłucie ×1,2; Obuch ×1,2; Żądza ×1,5 (Weak); Lenistwo ×2 (Fatal); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                             |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                   |
+| HP                | 89 (+3,71 za poziom)                                                                                                                                |
+| Szybkość          | 1–2                                                                                                                                                 |
+| Progi przełamania | 20%                                                                                                                                                 |
+| Odporności        | Przebicie ×1,2; Uderzenie ×1,2; Żądza ×1,5 (Słaba); Lenistwo ×2 (Zabójcza); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Umiejętność: Zrozumienie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          4 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          4 |         +5 |      1 |    1 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |          8 |         +4 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |          8 |         +4 |      1 |    1 |
 
-##### Umiejętność: Rozkład
+##### Umiejętność: Rozpad
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +5 |      1 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +5 |      1 |    6 |
 
 **Pasywki:**
 
-- **Imminent Decay** — ta jednostka unicestwia się po upływie określonej liczby tur
+- **Nieuchronny rozpad** — ta jednostka unicestwia się po upływie określonej liczby tur
 
-#### Grant Us Love
+#### Obdarz Nas Miłością
 
 *Wystąpienia: ×0 (poz. —).*
 
@@ -975,79 +501,79 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 | ---------- | ---------------------- |
 | Poziom     | —                      |
 | HP         | 442 (+30,49 za poziom) |
-| Odporności | wszystkie ×1 (Normal)  |
+| Odporności | wszystkie ×1 (Zwykła)  |
 
 *Opis:* Wróg zwykły
 
 **Części (anatomia):**
 
-##### Korpus
+##### Tułów
 
-| Parametr           | Wartość                                                                                                                                    |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                                          |
-| HP                 | 309 (+21,34 za poziom)                                                                                                                     |
-| Szybkość           | 1–2                                                                                                                                        |
-| Progi oszołomienia | 30%                                                                                                                                        |
-| Odporności         | Cięcie ×0,5; Obuch ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Fatal); Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                       |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                             |
+| HP                | 309 (+21,34 za poziom)                                                                                                                                        |
+| Szybkość          | 1–2                                                                                                                                                           |
+| Progi przełamania | 30%                                                                                                                                                           |
+| Odporności        | Cięcie ×0,5; Uderzenie ×1,2; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Lewe Ramię
+##### Lewe ramię
 
-| Parametr           | Wartość                                                                                                                        |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                              |
-| HP                 | 62 (+4,27 za poziom)                                                                                                           |
-| Szybkość           | 1–5                                                                                                                            |
-| Progi oszołomienia | 60% / 30%                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Fatal); Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Wróg zwykły
-
-##### Prawe Ramię
-
-| Parametr           | Wartość                                                                                                                        |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Poziom             | —                                                                                                                              |
-| HP                 | 62 (+4,27 za poziom)                                                                                                           |
-| Szybkość           | 1–5                                                                                                                            |
-| Progi oszołomienia | 60% / 30%                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Posępność ×2 (Fatal); Zawiść ×0,8; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Wróg zwykły
 
-##### Umiejętność: Łaska
+##### Prawe ramię
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +4 |      2 |    1 |
+| Parametr          | Wartość                                                                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                             |
+| HP                | 62 (+4,27 za poziom)                                                                                                                          |
+| Szybkość          | 1–5                                                                                                                                           |
+| Progi przełamania | 60% / 30%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Gniew ×0,8; Żądza ×1,25; Lenistwo ×1,25; Przygnębienie ×2 (Zabójcza); Zazdrość ×0,8; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
+
+*Opis:* Wróg zwykły
+
+##### Umiejętność: Miłosierdzie
+
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +4 |      2 |    1 |
 
 ##### Umiejętność: Miłość
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          6 |         +5 |      2 |    3 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          6 |         +5 |      2 |    3 |
 
-##### Umiejętność: Migoczące Glify Zrozumienia
+##### Umiejętność: Migoczące znaki zrozumienia
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |          5 |         +6 |      2 |    6 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |          5 |         +6 |      2 |    6 |
 
-##### Umiejętność: To, Czego Nie Zrozumieć
+##### Umiejętność: Niepojęte
 
-| Poz. | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | obrona: blok |         10 |         +5 |      1 |    1 |
+| Poz. | Grzech   | Typ          | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | obrona: blok |         10 |         +5 |      1 |    1 |
 
-##### Umiejętność: Pędzące Ramiona Odpoczynku
+##### Umiejętność: Nacierające ramiona spoczynku
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Zawiść | Obuch |         20 |         +0 |      2 |   10 |
+| Poz. | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | -------- | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Zazdrość | Uderzenie |         20 |         +0 |      2 |   10 |
 
 **Pasywki:**
 
-- **Corrosion** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
-- **Passive for the Arm Part** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności
+- **Korozja** — na koniec tury zadaje 3 obrażeń wszystkim wrogom
+- **Pasywka części Ramię** — zniszcz Ramię, aby uniemożliwić użycie określonych Umiejętności

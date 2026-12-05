@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10903_2].content": {
-      "pl": "Nie zaleca się wielokrotnego prowadzenia Starć z Uczniem Kciuka tym samym Skazańcem.",
+      "pl": "Nie zaleca się wielokrotnego prowadzenia Starć z Uczniem Kciuka tym samym Grzesznikiem.",
       "kr_sha256": "6e832e1fa202fe6212e08f0bc46d75f2fe3ec6d51bf8351cfc29634b92b33653",
       "en_sha256": "1f06ac14099284fa72834c109accb01af28d7d56ed60aac710b65ab43ce3b6ab",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10910_2].content": {
-      "pl": "Ważne jest śledzenie, którą część celuje każdy Skazaniec.",
+      "pl": "Ważne jest śledzenie, którą część celuje każdy Grzesznik.",
       "kr_sha256": "ddc7946f805669569b354b1514ce061b2019d49a0f44ff720c44c79eb06f9c32",
       "en_sha256": "d200d6dc8fc229e105421e4d252d9dd51d485526b5681186f422393ab2578569",
       "origin": "ai"
@@ -49,13 +49,13 @@
       "origin": "ai"
     },
     "dataList[id=battleTip_10918_phase2_1].content": {
-      "pl": "Najgroźniejszą Umiejętność Uczennicy Serdecznego można osłabić także inaczej niż Starciem.",
+      "pl": "Najgroźniejszą Umiejętność Uczennicy Serdecznego Palca można osłabić także inaczej niż Starciem.",
       "kr_sha256": "313a4f1898898b8d16f2b136d39a677f826fcdfbf03b194fda88cc06ce507053",
       "en_sha256": "c87e9462e7e0a4af141c184e0822a70b04c3c4306d1fb4e85aaa3fc9801ad5ff",
       "origin": "ai"
     },
     "dataList[id=battleTip_10918_phase2_2].content": {
-      "pl": "Obrona Uczennicy Serdecznego nakłada Krwawienie — prowadź z nią Starcia ostrożnie.",
+      "pl": "Obrona Uczennicy Serdecznego Palca nakłada Krwawienie — prowadź z nią Starcia ostrożnie.",
       "kr_sha256": "b9599a6d7a13029c072dbce6b779892c2ee025e3b6096511a85970b1f9391469",
       "en_sha256": "38e287c2d6e5847575b301c33d2a61113a166143a8fcf6b4d0c9878bbe0e425e",
       "origin": "ai"

@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=miracle_rewardpage_desc].content": {
-      "pl": "Zdobywaj <color=#008d0d>[Worek Ozdób]</color> przez:\npierwsze ukończenia etapów wydarzenia i Głównej Fabuły oraz Lustrzane Lochy.\n\nW oknie <color=#008d0d>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#008d0d>[Worki Ozdób]</color>.",
+      "pl": "Zdobywaj <color=#008d0d>[Worek Ozdób]</color> przez:\npierwsze ukończenia etapów wydarzenia i Głównej Fabuły oraz Lochy Lustra.\n\nW oknie <color=#008d0d>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#008d0d>[Worki Ozdób]</color>.",
       "kr_sha256": "2ff20e41c19d9950040fd69ca3a338698f812b5b62d81a62cc9e0a3fe6c84b39",
       "en_sha256": "985df58663a6fd544de604ddfe93713ccf3666c576dcd785207dc6bb509d1dae",
       "origin": "ai"
@@ -55,7 +55,7 @@
       "origin": "ai"
     },
     "dataList[id=miracle_scrap_guide_desc].content": {
-      "pl": "Ukończywszy etapy wydarzenia lub Głównej Fabuły albo Lustrzane Lochy, zdobędziesz <color=#008d0d>[Worek Ozdób]</color>, a z pewnym prawdopodobieństwem dodatkowo <color=#008d0d>[Wielki Worek Ozdób]</color>.\n\n<color=#008d0d>[Wielki Worek Ozdób]</color> od razu zamienia się na 20 <color=#008d0d>[Worków Ozdób]</color>.",
+      "pl": "Ukończywszy etapy wydarzenia lub Głównej Fabuły albo Lochy Lustra, zdobędziesz <color=#008d0d>[Worek Ozdób]</color>, a z pewnym prawdopodobieństwem dodatkowo <color=#008d0d>[Wielki Worek Ozdób]</color>.\n\n<color=#008d0d>[Wielki Worek Ozdób]</color> od razu zamienia się na 20 <color=#008d0d>[Worków Ozdób]</color>.",
       "kr_sha256": "1d615a811d997805654c9abd1026abdf5a14c2f14d58a0db4df92fe1447d4a2d",
       "en_sha256": "019e8ebb7aeb310e4d26b4da8d3ee6a42782347d640afb5d740c94cda63a8db5",
       "origin": "ai"

@@ -27,8 +27,7 @@
     "dataList[id=7104701].levelList[level=1].name": {
       "pl": "Szturm",
       "kr_sha256": "7bfcad71ec5cdb5d2aa8e49accec9733cf7a59ac013ee8259bd7d63ef17b34b9",
-      "en_sha256": "7dabeb6342b33d863483f6c40284dd16b780f9a7f41bebbeed9e61e9c6f76497",
-      "origin": "ai"
+      "en_sha256": "7dabeb6342b33d863483f6c40284dd16b780f9a7f41bebbeed9e61e9c6f76497"
     },
     "dataList[id=7104702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Vibration]",
@@ -49,10 +48,9 @@
       "origin": "ai"
     },
     "dataList[id=7104702].levelList[level=1].name": {
-      "pl": "Unieszkodliwienie Celu",
+      "pl": "Obezwładnienie celu",
       "kr_sha256": "1a9c411c06aae5c3b3f66d651a3aed042915fdebeddf6ce115eb2c42c1b904f2",
-      "en_sha256": "73fb327166af80738dfec0140cddde0a6039ec5724aeeb445c3b28ade33bca19",
-      "origin": "ai"
+      "en_sha256": "73fb327166af80738dfec0140cddde0a6039ec5724aeeb445c3b28ade33bca19"
     },
     "dataList[id=7104703].levelList[level=1].desc": {
       "pl": "[WhenUse] przywraca 20 HP",
@@ -61,10 +59,9 @@
       "origin": "ai"
     },
     "dataList[id=7104703].levelList[level=1].name": {
-      "pl": "Aktywacja Pocisków HP",
+      "pl": "Aktywacja pocisków HP",
       "kr_sha256": "8e558e9d37439c562574a07fee365c86e9b5943348e523812b8aebc424e1847c",
-      "en_sha256": "8be74878ef2b3db5eeda9d6ed6605d3a2933248a2432411e7b0c4ce4ae02fe71",
-      "origin": "ai"
+      "en_sha256": "8be74878ef2b3db5eeda9d6ed6605d3a2933248a2432411e7b0c4ce4ae02fe71"
     },
     "dataList[id=7104704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada +2 Licznika [Vibration]",
@@ -79,10 +76,9 @@
       "origin": "ai"
     },
     "dataList[id=7104704].levelList[level=1].name": {
-      "pl": "Stłumienie",
+      "pl": "Pacyfikacja",
       "kr_sha256": "25719563dd7545c67e65d145e11ba77ad4153dd45a4f9f58e95a3a5273c1cecc",
-      "en_sha256": "d4e3275abcae6ce4a31f3797b2940aef3ee8c7b78c712d601ad51a94918c5191",
-      "origin": "ai"
+      "en_sha256": "d4e3275abcae6ce4a31f3797b2940aef3ee8c7b78c712d601ad51a94918c5191"
     },
     "dataList[id=7104801].levelList[level=1].desc": {
       "pl": "[WhenUse] przywraca 20 HP",
@@ -91,10 +87,9 @@
       "origin": "ai"
     },
     "dataList[id=7104801].levelList[level=1].name": {
-      "pl": "Aktywacja Pocisków HP",
+      "pl": "Aktywacja pocisków HP",
       "kr_sha256": "8e558e9d37439c562574a07fee365c86e9b5943348e523812b8aebc424e1847c",
-      "en_sha256": "8be74878ef2b3db5eeda9d6ed6605d3a2933248a2432411e7b0c4ce4ae02fe71",
-      "origin": "ai"
+      "en_sha256": "8be74878ef2b3db5eeda9d6ed6605d3a2933248a2432411e7b0c4ce4ae02fe71"
     },
     "dataList[id=7104802].levelList[level=1].desc": {
       "pl": "[WinDuel] nakłada 1 [ResultEnhancement] na 2 losowych sojuszników w następnej turze",
@@ -103,10 +98,9 @@
       "origin": "ai"
     },
     "dataList[id=7104802].levelList[level=1].name": {
-      "pl": "Defend",
+      "pl": "Osłona",
       "kr_sha256": "81562a17b7bef395856cf8dba471544c8235ca99eb330d0bc929e2164664d94f",
-      "en_sha256": "cfcd1f3d6aeb187475efdb655ac5b948fcc05c97fac3cef2f07c8563d96da28c",
-      "origin": "ai"
+      "en_sha256": "cfcd1f3d6aeb187475efdb655ac5b948fcc05c97fac3cef2f07c8563d96da28c"
     },
     "dataList[id=7104803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable]",
@@ -123,8 +117,7 @@
     "dataList[id=7104803].levelList[level=1].name": {
       "pl": "Osłona",
       "kr_sha256": "a0380760d1510904caf185b81cb3081769a552cc7518c77521721e70ed7f4daa",
-      "en_sha256": "fa8d84566676ee2ee6627116304e7eef7c9b06875d230435a4b23264fcc34f98",
-      "origin": "ai"
+      "en_sha256": "fa8d84566676ee2ee6627116304e7eef7c9b06875d230435a4b23264fcc34f98"
     },
     "dataList[id=7104901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Burst]",
@@ -139,10 +132,9 @@
       "origin": "ai"
     },
     "dataList[id=7104901].levelList[level=1].name": {
-      "pl": "No Entry",
+      "pl": "Wstęp wzbroniony",
       "kr_sha256": "f8849d58f6aa475a22daa3eaf195bb0eac3688f79b97255adc1060d4df578d76",
-      "en_sha256": "9349619170d1fc6ac19acf4486d7c073825d2e8f595d33803c8dc6b1f8a98c3b",
-      "origin": "ai"
+      "en_sha256": "9349619170d1fc6ac19acf4486d7c073825d2e8f595d33803c8dc6b1f8a98c3b"
     },
     "dataList[id=7104902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
@@ -163,10 +155,9 @@
       "origin": "ai"
     },
     "dataList[id=7104902].levelList[level=1].name": {
-      "pl": "Stłumienie",
+      "pl": "Pacyfikacja",
       "kr_sha256": "25719563dd7545c67e65d145e11ba77ad4153dd45a4f9f58e95a3a5273c1cecc",
-      "en_sha256": "eef3fc174cdfbdd2502346af0b9a203c0e068832776d43befc815752f6735fbf",
-      "origin": "ai"
+      "en_sha256": "eef3fc174cdfbdd2502346af0b9a203c0e068832776d43befc815752f6735fbf"
     },
     "dataList[id=7104903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
@@ -187,10 +178,9 @@
       "origin": "ai"
     },
     "dataList[id=7104903].levelList[level=1].name": {
-      "pl": "Blokada Wejścia",
+      "pl": "Odcięcie wejścia",
       "kr_sha256": "9a1c17324ae7647bfbdd42f43186bc7be2ade1edf9132efe48188f2f790280ec",
-      "en_sha256": "208528a9841f9f658ea55928edbcf921ea71461600e19a9caefa172e73faab88",
-      "origin": "ai"
+      "en_sha256": "208528a9841f9f658ea55928edbcf921ea71461600e19a9caefa172e73faab88"
     },
     "dataList[id=7105001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
@@ -205,10 +195,9 @@
       "origin": "ai"
     },
     "dataList[id=7105001].levelList[level=1].name": {
-      "pl": "Wykryto Podejrzanych",
+      "pl": "Wykryto OPZ",
       "kr_sha256": "16da4af6f96cafdbfb3df03f6cd7af16542d9cbd757f54e02a2c1a1c07728c2f",
-      "en_sha256": "5cdd9c9c80c760252e31137125045d478bbd4ffc82b89c6448d5d967c79df0b8",
-      "origin": "ai"
+      "en_sha256": "5cdd9c9c80c760252e31137125045d478bbd4ffc82b89c6448d5d967c79df0b8"
     },
     "dataList[id=7105002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
@@ -229,10 +218,9 @@
       "origin": "ai"
     },
     "dataList[id=7105002].levelList[level=1].name": {
-      "pl": "Powstrzymanie",
+      "pl": "Obezwładnienie",
       "kr_sha256": "80032b543c1e845c00b5bffce2964a5bf6137477a5d62088e9cb8a7c4e28a642",
-      "en_sha256": "ed48b3479d20b4e8ed6c4df1380096a0deb5025c0c79d7608560da3bed3ae9a3",
-      "origin": "ai"
+      "en_sha256": "ed48b3479d20b4e8ed6c4df1380096a0deb5025c0c79d7608560da3bed3ae9a3"
     },
     "dataList[id=7105003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Burst]",
@@ -283,10 +271,9 @@
       "origin": "ai"
     },
     "dataList[id=7105003].levelList[level=1].name": {
-      "pl": "Blokada Podejrzanych",
+      "pl": "Blokada OPZ",
       "kr_sha256": "032a3cfe31e9cac85788f34441e0c2b817437d7d0de990330dc4e1572aa4eb35",
-      "en_sha256": "fc4938e6fd5fcfc8857c223da07f7b611bb335264266bf4639cbfaedf662fb20",
-      "origin": "ai"
+      "en_sha256": "fc4938e6fd5fcfc8857c223da07f7b611bb335264266bf4639cbfaedf662fb20"
     },
     "dataList[id=7105101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 5",
@@ -301,10 +288,9 @@
       "origin": "ai"
     },
     "dataList[id=7105101].levelList[level=1].name": {
-      "pl": "Skrii",
+      "pl": "Kii",
       "kr_sha256": "f2461ede022f5aa0f4ab6088a53bb773890b557a7568b87a55b3efd27a6b5be1",
-      "en_sha256": "fd4244f74325a2f7b8a6ea79e5fd1344be5097de4f33bd1e168c1dec842304ff",
-      "origin": "ai"
+      "en_sha256": "fd4244f74325a2f7b8a6ea79e5fd1344be5097de4f33bd1e168c1dec842304ff"
     },
     "dataList[id=7105102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Licznika [Burst]",
@@ -325,10 +311,9 @@
       "origin": "ai"
     },
     "dataList[id=7105102].levelList[level=1].name": {
-      "pl": "Skriik",
+      "pl": "Kiiik",
       "kr_sha256": "e640900e7577c4275350ed6cd04f057d292e7f6fab3e2a50553a2d4d0a8b992d",
-      "en_sha256": "155a8cab79abb1debcd0c34cdd3f2e4d364ffcf3745e6de7a3a2e9b466f2b88e",
-      "origin": "ai"
+      "en_sha256": "155a8cab79abb1debcd0c34cdd3f2e4d364ffcf3745e6de7a3a2e9b466f2b88e"
     },
     "dataList[id=7105103].levelList[level=1].desc": {
       "pl": "[StartBattle] w tej turze zyskuje Tarczę o wartości (brakujące HP / 10)",
@@ -337,10 +322,9 @@
       "origin": "ai"
     },
     "dataList[id=7105103].levelList[level=1].name": {
-      "pl": "Garda",
+      "pl": "Obrona",
       "kr_sha256": "1ca3cf82813fd6b9f9a7b7c9549e62ae51b20a03e733709bd4172ddcef314d9d",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=7105201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 6 [Burst]",
@@ -355,10 +339,9 @@
       "origin": "ai"
     },
     "dataList[id=7105201].levelList[level=1].name": {
-      "pl": "Skriik",
+      "pl": "Kiiik",
       "kr_sha256": "e640900e7577c4275350ed6cd04f057d292e7f6fab3e2a50553a2d4d0a8b992d",
-      "en_sha256": "155a8cab79abb1debcd0c34cdd3f2e4d364ffcf3745e6de7a3a2e9b466f2b88e",
-      "origin": "ai"
+      "en_sha256": "155a8cab79abb1debcd0c34cdd3f2e4d364ffcf3745e6de7a3a2e9b466f2b88e"
     },
     "dataList[id=7105202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Burst]",
@@ -379,10 +362,9 @@
       "origin": "ai"
     },
     "dataList[id=7105202].levelList[level=1].name": {
-      "pl": "Skriiiek",
+      "pl": "Kiiiik",
       "kr_sha256": "fc7e33f255049abedef70242e47b7f335b0f1c8905d86cf6268547984fd2c25a",
-      "en_sha256": "424e18032644d14ec5cc4efb1aa81d6623bbff7d1b5fa4ee173397954ce954a3",
-      "origin": "ai"
+      "en_sha256": "424e18032644d14ec5cc4efb1aa81d6623bbff7d1b5fa4ee173397954ce954a3"
     },
     "dataList[id=7105203].levelList[level=1].desc": {
       "pl": "[StartBattle] w tej turze zyskuje Tarczę o wartości (brakujące HP / 10)",
@@ -391,10 +373,9 @@
       "origin": "ai"
     },
     "dataList[id=7105203].levelList[level=1].name": {
-      "pl": "Garda",
+      "pl": "Obrona",
       "kr_sha256": "1ca3cf82813fd6b9f9a7b7c9549e62ae51b20a03e733709bd4172ddcef314d9d",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=7105301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
@@ -409,10 +390,9 @@
       "origin": "ai"
     },
     "dataList[id=7105301].levelList[level=1].name": {
-      "pl": "Skrik!",
+      "pl": "Kigik!",
       "kr_sha256": "3559065530cdbdedd69e837c61bd99c7e2f0d0ad693ff63774729efe5027a3aa",
-      "en_sha256": "2621f31083c1ae768373507f25db3a6ead02c16fc6ad3612bb690c9678973d76",
-      "origin": "ai"
+      "en_sha256": "2621f31083c1ae768373507f25db3a6ead02c16fc6ad3612bb690c9678973d76"
     },
     "dataList[id=7105302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -433,10 +413,9 @@
       "origin": "ai"
     },
     "dataList[id=7105302].levelList[level=1].name": {
-      "pl": "Skiek!",
+      "pl": "Kiik!",
       "kr_sha256": "102178556ed08d1f16faa0b60cee66fcfc94c66daac4dd6b4c20ac8b11f304d4",
-      "en_sha256": "76655642c345539cad6ecbc1392b217605c5535c960467b64aac50ed688ced0c",
-      "origin": "ai"
+      "en_sha256": "76655642c345539cad6ecbc1392b217605c5535c960467b64aac50ed688ced0c"
     },
     "dataList[id=7105303].levelList[level=1].desc": {
       "pl": "[StartBattle] w tej turze zyskuje Tarczę o wartości (brakujące HP / 10)",
@@ -445,10 +424,9 @@
       "origin": "ai"
     },
     "dataList[id=7105303].levelList[level=1].name": {
-      "pl": "Garda",
+      "pl": "Obrona",
       "kr_sha256": "1ca3cf82813fd6b9f9a7b7c9549e62ae51b20a03e733709bd4172ddcef314d9d",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=7105401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Vibration]",
@@ -469,10 +447,9 @@
       "origin": "ai"
     },
     "dataList[id=7105401].levelList[level=1].name": {
-      "pl": "Skrikiik",
+      "pl": "Kigigiik",
       "kr_sha256": "39efc2bb5eaf67edf082dc725a6096bd80c1b1c5d7dbcbf87e9ea17d726f38b3",
-      "en_sha256": "18f884f541a6d4f3b24b0342d69fd3536d96ab377358f9c0e0b13a9d529620dd",
-      "origin": "ai"
+      "en_sha256": "18f884f541a6d4f3b24b0342d69fd3536d96ab377358f9c0e0b13a9d529620dd"
     },
     "dataList[id=7105402].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Vibration]",
@@ -493,10 +470,9 @@
       "origin": "ai"
     },
     "dataList[id=7105402].levelList[level=1].name": {
-      "pl": "Skrikiik",
+      "pl": "Kigigiik",
       "kr_sha256": "39efc2bb5eaf67edf082dc725a6096bd80c1b1c5d7dbcbf87e9ea17d726f38b3",
-      "en_sha256": "18f884f541a6d4f3b24b0342d69fd3536d96ab377358f9c0e0b13a9d529620dd",
-      "origin": "ai"
+      "en_sha256": "18f884f541a6d4f3b24b0342d69fd3536d96ab377358f9c0e0b13a9d529620dd"
     },
     "dataList[id=7105403].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] wywołuje [VibrationExplosion], po czym zmniejsza Licznik [Vibration] o 1",
@@ -517,10 +493,9 @@
       "origin": "ai"
     },
     "dataList[id=7105403].levelList[level=1].name": {
-      "pl": "Skriikki",
+      "pl": "Kiigigik",
       "kr_sha256": "9ae6237f20675679c02a6cf4a55ed3f7b6e6af6574c545daab1c05734f99ba1e",
-      "en_sha256": "5e31266fd016525baa4b4208f8fad6b73e17d771b25c249ee26994764b9d5b43",
-      "origin": "ai"
+      "en_sha256": "5e31266fd016525baa4b4208f8fad6b73e17d771b25c249ee26994764b9d5b43"
     },
     "dataList[id=7105404].levelList[level=1].desc": {
       "pl": "[StartBattle] w tej turze zyskuje Tarczę o wartości (brakujące HP / 10)",
@@ -529,10 +504,9 @@
       "origin": "ai"
     },
     "dataList[id=7105404].levelList[level=1].name": {
-      "pl": "Garda",
+      "pl": "Obrona",
       "kr_sha256": "1ca3cf82813fd6b9f9a7b7c9549e62ae51b20a03e733709bd4172ddcef314d9d",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=7105501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Sinking]",
@@ -561,8 +535,7 @@
     "dataList[id=7105501].levelList[level=1].name": {
       "pl": "Szturm",
       "kr_sha256": "7bfcad71ec5cdb5d2aa8e49accec9733cf7a59ac013ee8259bd7d63ef17b34b9",
-      "en_sha256": "7dabeb6342b33d863483f6c40284dd16b780f9a7f41bebbeed9e61e9c6f76497",
-      "origin": "ai"
+      "en_sha256": "7dabeb6342b33d863483f6c40284dd16b780f9a7f41bebbeed9e61e9c6f76497"
     },
     "dataList[id=7105502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Sinking]",
@@ -589,10 +562,9 @@
       "origin": "ai"
     },
     "dataList[id=7105502].levelList[level=1].name": {
-      "pl": "Unieszkodliwienie Celu",
+      "pl": "Obezwładnienie celu",
       "kr_sha256": "1a9c411c06aae5c3b3f66d651a3aed042915fdebeddf6ce115eb2c42c1b904f2",
-      "en_sha256": "73fb327166af80738dfec0140cddde0a6039ec5724aeeb445c3b28ade33bca19",
-      "origin": "ai"
+      "en_sha256": "73fb327166af80738dfec0140cddde0a6039ec5724aeeb445c3b28ade33bca19"
     },
     "dataList[id=7105503].levelList[level=1].desc": {
       "pl": "[WhenUse] przywraca 5% brakującego HP (1 raz na turę; maks. 150)",
@@ -601,10 +573,9 @@
       "origin": "ai"
     },
     "dataList[id=7105503].levelList[level=1].name": {
-      "pl": "Aktywacja Pocisków HP",
+      "pl": "Aktywacja pocisków HP",
       "kr_sha256": "8e558e9d37439c562574a07fee365c86e9b5943348e523812b8aebc424e1847c",
-      "en_sha256": "8be74878ef2b3db5eeda9d6ed6605d3a2933248a2432411e7b0c4ce4ae02fe71",
-      "origin": "ai"
+      "en_sha256": "8be74878ef2b3db5eeda9d6ed6605d3a2933248a2432411e7b0c4ce4ae02fe71"
     },
     "dataList[id=7105601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Sinking] o 5",
@@ -619,10 +590,9 @@
       "origin": "ai"
     },
     "dataList[id=7105601].levelList[level=1].name": {
-      "pl": "Defend",
+      "pl": "Osłona",
       "kr_sha256": "81562a17b7bef395856cf8dba471544c8235ca99eb330d0bc929e2164664d94f",
-      "en_sha256": "cfcd1f3d6aeb187475efdb655ac5b948fcc05c97fac3cef2f07c8563d96da28c",
-      "origin": "ai"
+      "en_sha256": "cfcd1f3d6aeb187475efdb655ac5b948fcc05c97fac3cef2f07c8563d96da28c"
     },
     "dataList[id=7105602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Sinking]",
@@ -643,10 +613,9 @@
       "origin": "ai"
     },
     "dataList[id=7105602].levelList[level=1].name": {
-      "pl": "Powstrzymanie",
+      "pl": "Zapora",
       "kr_sha256": "a3df5b29809c0bef64ffdcbb5bdef46612083cef89998dc9d0641c4038d57a05",
-      "en_sha256": "54b3013a168c4991f99accd2a9405ed9ca2f7f313b4158b6dc47a5f4187cc474",
-      "origin": "ai"
+      "en_sha256": "54b3013a168c4991f99accd2a9405ed9ca2f7f313b4158b6dc47a5f4187cc474"
     },
     "dataList[id=7105603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Sinking]",
@@ -663,8 +632,7 @@
     "dataList[id=7105603].levelList[level=1].name": {
       "pl": "Osłona",
       "kr_sha256": "a0380760d1510904caf185b81cb3081769a552cc7518c77521721e70ed7f4daa",
-      "en_sha256": "fa8d84566676ee2ee6627116304e7eef7c9b06875d230435a4b23264fcc34f98",
-      "origin": "ai"
+      "en_sha256": "fa8d84566676ee2ee6627116304e7eef7c9b06875d230435a4b23264fcc34f98"
     },
     "dataList[id=7105701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Sinking]",
@@ -679,10 +647,9 @@
       "origin": "ai"
     },
     "dataList[id=7105701].levelList[level=1].name": {
-      "pl": "No Entry",
+      "pl": "Wstęp wzbroniony",
       "kr_sha256": "f8849d58f6aa475a22daa3eaf195bb0eac3688f79b97255adc1060d4df578d76",
-      "en_sha256": "9349619170d1fc6ac19acf4486d7c073825d2e8f595d33803c8dc6b1f8a98c3b",
-      "origin": "ai"
+      "en_sha256": "9349619170d1fc6ac19acf4486d7c073825d2e8f595d33803c8dc6b1f8a98c3b"
     },
     "dataList[id=7105702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Sinking]",
@@ -703,10 +670,9 @@
       "origin": "ai"
     },
     "dataList[id=7105702].levelList[level=1].name": {
-      "pl": "Stłumienie",
+      "pl": "Pacyfikacja",
       "kr_sha256": "25719563dd7545c67e65d145e11ba77ad4153dd45a4f9f58e95a3a5273c1cecc",
-      "en_sha256": "eef3fc174cdfbdd2502346af0b9a203c0e068832776d43befc815752f6735fbf",
-      "origin": "ai"
+      "en_sha256": "eef3fc174cdfbdd2502346af0b9a203c0e068832776d43befc815752f6735fbf"
     },
     "dataList[id=7105703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Sinking] o 5",
@@ -715,7 +681,7 @@
       "origin": "ai"
     },
     "dataList[id=7105703].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zadaje obrażenia Posępności równe Sile [Sinking] celu i zmniejsza Licznik [Sinking] celu o 1",
+      "pl": "[OnSucceedAttack] zadaje obrażenia Przygnębienia równe Sile [Sinking] celu i zmniejsza Licznik [Sinking] celu o 1",
       "kr_sha256": "310d28e6823949e8ebb65b2d3712e8a2c140a8afcfbf2d48194a5a54951f573a",
       "en_sha256": "4585e92c0f42a10b038cf02b50844398394167568c3438779866f4df8a32bea5",
       "origin": "ai"
@@ -727,10 +693,9 @@
       "origin": "ai"
     },
     "dataList[id=7105703].levelList[level=1].name": {
-      "pl": "Blokada Wejścia",
+      "pl": "Odcięcie wejścia",
       "kr_sha256": "9a1c17324ae7647bfbdd42f43186bc7be2ade1edf9132efe48188f2f790280ec",
-      "en_sha256": "208528a9841f9f658ea55928edbcf921ea71461600e19a9caefa172e73faab88",
-      "origin": "ai"
+      "en_sha256": "208528a9841f9f658ea55928edbcf921ea71461600e19a9caefa172e73faab88"
     },
     "dataList[id=7105801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Sinking] o 5",
@@ -745,10 +710,9 @@
       "origin": "ai"
     },
     "dataList[id=7105801].levelList[level=1].name": {
-      "pl": "Wykryto Podejrzanych",
+      "pl": "Wykryto OPZ",
       "kr_sha256": "16da4af6f96cafdbfb3df03f6cd7af16542d9cbd757f54e02a2c1a1c07728c2f",
-      "en_sha256": "5cdd9c9c80c760252e31137125045d478bbd4ffc82b89c6448d5d967c79df0b8",
-      "origin": "ai"
+      "en_sha256": "5cdd9c9c80c760252e31137125045d478bbd4ffc82b89c6448d5d967c79df0b8"
     },
     "dataList[id=7105802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Sinking] o 5",
@@ -769,10 +733,9 @@
       "origin": "ai"
     },
     "dataList[id=7105802].levelList[level=1].name": {
-      "pl": "Powstrzymanie",
+      "pl": "Obezwładnienie",
       "kr_sha256": "80032b543c1e845c00b5bffce2964a5bf6137477a5d62088e9cb8a7c4e28a642",
-      "en_sha256": "ed48b3479d20b4e8ed6c4df1380096a0deb5025c0c79d7608560da3bed3ae9a3",
-      "origin": "ai"
+      "en_sha256": "ed48b3479d20b4e8ed6c4df1380096a0deb5025c0c79d7608560da3bed3ae9a3"
     },
     "dataList[id=7105803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Sinking]",
@@ -811,7 +774,7 @@
       "origin": "ai"
     },
     "dataList[id=7105803].levelList[level=1].coinlist[#3].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zadaje obrażenia Posępności równe (Siła [Sinking] x Licznik [Sinking]) celu i zmniejsza Licznik [Sinking] celu o 1",
+      "pl": "[OnSucceedAttack] zadaje obrażenia Przygnębienia równe (Siła [Sinking] x Licznik [Sinking]) celu i zmniejsza Licznik [Sinking] celu o 1",
       "kr_sha256": "254800530cdb881c0ab7013c4dad7777a240ef3ddee3c20b2f0f0bd01792b80a",
       "en_sha256": "e72a31e854f89396ffa5ff6c948492996d21dade96129b2f65288cd89fdd3542",
       "origin": "ai"
@@ -823,10 +786,9 @@
       "origin": "ai"
     },
     "dataList[id=7105803].levelList[level=1].name": {
-      "pl": "Blokada Podejrzanych",
+      "pl": "Blokada OPZ",
       "kr_sha256": "032a3cfe31e9cac85788f34441e0c2b817437d7d0de990330dc4e1572aa4eb35",
-      "en_sha256": "fc4938e6fd5fcfc8857c223da07f7b611bb335264266bf4639cbfaedf662fb20",
-      "origin": "ai"
+      "en_sha256": "fc4938e6fd5fcfc8857c223da07f7b611bb335264266bf4639cbfaedf662fb20"
     }
   }
 }

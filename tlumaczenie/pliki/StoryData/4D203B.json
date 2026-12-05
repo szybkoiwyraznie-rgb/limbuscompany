@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Piękna opowieść, a jednak jakoś smutna, prawda?",
+      "kr_sha256": "74213e2150dceb8ebe21e6163322f19f7cc302ef6c477084235cf89a3e5b3fa6",
+      "en_sha256": "8a062764449706d0ba7180df9aa38cdf9e6007a6b0743b368a7eefbddc6a2453"
+    },
+    "dataList[id=1].content": {
+      "pl": "Gdyby wszystkie opowieści były tylko szczęśliwe, może niebo nie potrzebowałoby już gwiazd.",
+      "kr_sha256": "45222893cffb9ca4bb1a09b1dded37ac0092470928614650935d5f298090a7f4",
+      "en_sha256": "7dc0cf7f2d03dff2e3b24fc007e5f64711fc2785575c86613f646d8ea46ee804"
+    },
+    "dataList[id=2].content": {
+      "pl": "Bo gwiazdy rodzą się z samotności i ciemności.",
+      "kr_sha256": "5595da37ff4ab648ce33eb7e871833dec81ecd1af09c6a941bc778c3fd4a7e86",
+      "en_sha256": "4b6c6169a670f268e128fda6e5e50210bbdce0b874a68a39bf0377e0745e75c8"
+    },
+    "dataList[id=3].content": {
+      "pl": "I właśnie dlatego kochałeś moje opowieści.",
+      "kr_sha256": "fd8142c7d3f109b107f4e848dd8f86b721d2f6468ed1a91c35d803e3f94448d4",
+      "en_sha256": "4b0b8b74354674dde3801d838e982a8e555590601002c70f84d43a2ae5ae9e6a"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ja będę ci opowiadać o kolejnych światach.",
+      "kr_sha256": "8cf23b9c6979da207221fbfcf4a91160c3b2c19c361def7c509a35b6e2f73978",
+      "en_sha256": "a6314d253f3b33fe0d730055701a6c86ebc66c73a2823542082e4867e03e2c30"
+    },
+    "dataList[id=6].content": {
+      "pl": "A ty płacz za mnie. Za mnie i za całą resztę.",
+      "kr_sha256": "8fcd20103e87a166b1ab89c3ac5f82b8c42cfe455401ed2647915fdbb4c62016",
+      "en_sha256": "1c3cd3a6c4b031793e57818755266686929d0cfa59f03765ca65b3b0fb267d4e"
+    }
+  }
+}

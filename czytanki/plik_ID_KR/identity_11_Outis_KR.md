@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -45,21 +45,19 @@
 
 ### 0 LCB 수감자 — 오티스
 
-> 오티스의 첫번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 0                                                      |
-| Sezon                     | 0                                                      |
-| HP                        | 60 (+2,07 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                     |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 0                                                |
+| Sezon                     | 0                                                |
+| HP                        | 60 (+2,07 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 칼날 빼기
 
@@ -146,21 +144,19 @@ Moneta 1: [적중시] 파열 횟수 1 증가
 
 ### 00 검계 살수 — 오티스
 
-> 오티스의 두번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | Blade_Lineage                                          |
-| Słowa kluczowe            | 호흡                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | 검계                                             |
+| Słowa kluczowe            | 호흡                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 발검
 
@@ -253,21 +249,19 @@ Moneta 2: [크리티컬 적중 시] 피해량의 20%만큼 첫번째 흐트러�
 
 ### 00 G사 부장 — 오티스
 
-> 오티스의 세번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 1                                                      |
-| HP                        | 76 (+2,6 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | G_Corp                                                 |
-| Słowa kluczowe            | 침잠                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 1                                                |
+| HP                        | 76 (+2,6 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | G사                                              |
+| Słowa kluczowe            | 침잠                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 지휘
 
@@ -360,21 +354,19 @@ Moneta 1: [앞면 적중시] 침잠 4 부여
 
 ### 000 남부 세븐 협회 6과 부장 — 오티스
 
-> 오티스의 네번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 86 (+2,96 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 60%                                                    |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Seven                                                  |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20230406                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 86 (+2,96 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 60%                                              |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | 세븐 협회                                        |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20230406                                         |
 
 #### Umiejętność 1 (×3): 예측 분석
 
@@ -485,21 +477,19 @@ Moneta 3: [적중시] 다음 턴에 약점 분석 부여
 
 ### 000 어금니 사무소 해결사 — 오티스
 
-> 오티스의 다섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 2                                                      |
-| HP                        | 68 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −3                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Molar                                                  |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20231004                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 2                                                |
+| HP                        | 68 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −3                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | 어금니 사무소                                    |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20231004                                         |
 
 #### Umiejętność 1 (×3): 잠깐!
 
@@ -619,21 +609,19 @@ Moneta 4: [적중시] 진동 폭발. 대상의 진동 횟수 1 감소
 
 ### 00 남부 섕크 협회 4과 — 오티스
 
-> 오티스의 여섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 50%                                                    |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Cinq                                                   |
-| Słowa kluczowe            | 호흡                                                   |
-| Data aktualizacji         | 20231221                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 50%                                              |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | 섕크 협회                                        |
+| Słowa kluczowe            | 호흡                                             |
+| Data aktualizacji         | 20231221                                         |
 
 #### Umiejętność 1 (×3): 마르쉬
 
@@ -764,21 +752,19 @@ Moneta 1: [크리티컬 적중 시] 크리티컬 피해량 +70%
 
 ### 000 로보토미 E.G.O:: 마탄 — 오티스
 
-> 오티스의 일곱번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9102                                        |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −3                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | L_Corp                                                 |
-| Słowa kluczowe            | 화상                                                   |
-| Data aktualizacji         | 20240111                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9102                                  |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −3                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | L Corp.                                          |
+| Słowa kluczowe            | 화상                                             |
+| Data aktualizacji         | 20240111                                         |
 
 #### Umiejętność 1 (×3): 착화
 
@@ -911,21 +897,19 @@ E.G.O 자원을 7개 이상 소모하는 E.G.O 스킬이면, 추가로 피해량
 
 ### 000 워더링하이츠 치프 버틀러 — 오티스
 
-> 오티스의 여덟번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 4                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom −3                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Wuthering_Heights                                      |
-| Słowa kluczowe            | 침잠                                                   |
-| Data aktualizacji         | 20240328                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 4                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom −3                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | 워더링하이츠                                     |
+| Słowa kluczowe            | 침잠                                             |
+| Data aktualizacji         | 20240328                                         |
 
 #### Umiejętność 1 (×3): 노크
 
@@ -1039,21 +1023,19 @@ Moneta 4: [적중시] 대상에게 [저택의 메아리]가 있으면, 대상의
 
 ### 00 약지 점묘파 스튜던트 — 오티스
 
-> 오티스의 아홉번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 69 (+2,26 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                   |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20240516                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 69 (+2,26 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | 점묘파, 약지                                     |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20240516                                         |
 
 #### Umiejętność 1 (×3): 점찍기
 
@@ -1199,21 +1181,19 @@ Moneta 2: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 
 ### 000 W사 3등급 정리 요원 팀장 — 오티스
 
-> 오티스의 열번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 70 (+2,32 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | W_Corp                                                 |
-| Słowa kluczowe            | 충전, 파열                                             |
-| Data aktualizacji         | 20240725                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 70 (+2,32 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | W사                                              |
+| Słowa kluczowe            | 충전, 파열                                       |
+| Data aktualizacji         | 20240725                                         |
 
 #### Umiejętność 1 (×3): 파동
 
@@ -1346,21 +1326,19 @@ Moneta 4: [적중시] (5 - [충전])만큼 자신의 [충전] 횟수 증가 (최
 
 ### 000 라만차랜드 이발사 — 오티스
 
-> 오티스의 열한번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 5                                                      |
-| HP                        | 73 (+2,23 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35% / 15%                                        |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | La_Mancha_Land                                         |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20241017                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 5                                                |
+| HP                        | 73 (+2,23 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | 라만차랜드                                       |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20241017                                         |
 
 #### Umiejętność 1 (×3): 재봉
 
@@ -1548,21 +1526,19 @@ Moneta 1: [적중시] [출혈] 횟수 1 부여
 
 ### 000 흑수 - 묘 — 오티스
 
-> 오티스의 열두번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 5                                                      |
-| HP                        | 69 (+2,34 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom −3                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                             |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20250320                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 5                                                |
+| HP                        | 69 (+2,34 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom −3                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | 흑수 - 묘, H사                                   |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20250320                                         |
 
 #### Umiejętność 1 (×3): 순보
 
@@ -1697,21 +1673,19 @@ Moneta 1: [적중시] [파열] 횟수 1 증가
 
 ### 000 T사 3등급 강력징수직 직원 — 오티스
 
-> 오티스의 열세번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 73 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | T_Corp                                                 |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20250731                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 73 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | T사                                              |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20250731                                         |
 
 #### Umiejętność 1 (×3): 징수 준비
 
@@ -1866,21 +1840,19 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 LCA 우제트 선봉 3팀 팀장 — 오티스
 
-> 오티스의 열네번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 73 (+2,85 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 50%                                                    |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lca                     |
-| Słowa kluczowe            | 진동, 침잠                                             |
-| Data aktualizacji         | 20251231                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 73 (+2,85 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 50%                                              |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | 림버스 컴퍼니, LCA                               |
+| Słowa kluczowe            | 진동, 침잠                                       |
+| Data aktualizacji         | 20251231                                         |
 
 #### Umiejętność 1 (×3): 코페쉬 검술
 
@@ -2072,21 +2044,19 @@ Moneta 3: [적중시] 정신력이 있는 대상이면, [진동 폭발]. [진동
 
 ### 000 거미집 중지 아비 — 오티스
 
-> 오티스의 열다섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 91 (+3,24 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +5                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 75%                                                    |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Spider_House, Middle_Finger                            |
-| Słowa kluczowe            | 화상, 출혈                                             |
-| Data aktualizacji         | 20260528                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 91 (+3,24 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +5                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 75%                                              |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | 거미집, 중지                                     |
+| Słowa kluczowe            | 화상, 출혈                                       |
+| Data aktualizacji         | 20260528                                         |
 
 #### Umiejętność 1 (×3): 짓밟기
 
@@ -2630,21 +2600,19 @@ Moneta 2: [적중시] 흐트러짐 회복 10
 
 ### 000 쐐기 사무소 대표 — 오티스
 
-> 오티스의 열여섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9110                                        |
-| HP                        | 85 (+3,1 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 55%                                                    |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Wedge                                                  |
-| Słowa kluczowe            | 진동, 호흡                                             |
-| Data aktualizacji         | 20261112                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9110                                  |
+| HP                        | 85 (+3,1 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 55%                                              |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | 쐐기 사무소                                      |
+| Słowa kluczowe            | 진동, 호흡                                       |
+| Data aktualizacji         | 20261112                                         |
 
 #### Umiejętność 1 (×3): 쾌속 찌르기
 

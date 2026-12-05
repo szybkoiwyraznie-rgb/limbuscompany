@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[key=D3115].texts[#2].text": {
-      "pl": "Nie, nie byłem tu wcześniej. Powiedział mi o tym miejscu ktoś na stanowisku kierowniczym w Grand Magasin Sisyphe.",
+      "pl": "Nie, nie byłem tu wcześniej. Powiedział mi o tym miejscu ktoś na stanowisku kierowniczym w Domu Towarowym Sisyphe.",
       "kr_sha256": "1a5aa2d0b5fcff70fb4b00edde1fad78b7dc860987582243ba3d9e7496192815",
       "en_sha256": "08242d7dd18d7510160eceece3adb8136ea1b8aa0d162aa79d489113f61b325b",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[key=D3181].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[key=D3181].texts[#1].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[key=D3182].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -697,7 +697,7 @@
       "origin": "ai"
     },
     "dataList[key=D3200C].texts[#31].text": {
-      "pl": "Wasza decyzja, Kierowniku Wykonawczy?",
+      "pl": "Wasza decyzja, Kierowniku?",
       "kr_sha256": "5066cc3bc19e6b0b2a5e1da0b07ce37ad4fb22a4a0fad08e9674196699b27139",
       "en_sha256": "770970e4004dd90ba1c5212b21b311f8be7d685dca61fdf3e68bd89368eb59f1",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[key=D3203C].texts[#25].text": {
-      "pl": "... Z mojego doświadczenia, rozpoznanie ręki losu niekoniecznie znaczy, że można się wyzwolić z jej uchwytu, Kierowniku Wykonawczy.",
+      "pl": "... Z mojego doświadczenia, rozpoznanie ręki losu niekoniecznie znaczy, że można się wyzwolić z jej uchwytu, Kierowniku.",
       "kr_sha256": "9d27eec2195727df17d1748295c87f4844adf49369768843eed70fbfcc5902d1",
       "en_sha256": "e7564f425168a99cf09ea71ff2a667b209e3e3f70c3a14b60fc3ade5f0b73d21",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[key=D3203C].texts[#28].text": {
-      "pl": "Cś. O wiele wolałabym służyć ci u twego boku w każdym momencie, Kierowniku Wykonawczy... Przykre, że nie zdołam.",
+      "pl": "Cś. O wiele wolałabym służyć ci u twego boku w każdym momencie, Kierowniku... Przykre, że nie zdołam.",
       "kr_sha256": "339c46be3611d5dafd70ce06481177febacab46ce45db83b565c6c7ac0395e83",
       "en_sha256": "7aac83092913d0accbbcd33bf18f538bf3f599e9693ce92ded4d71d077fd8c2d",
       "origin": "ai"
@@ -1279,7 +1279,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1291,7 +1291,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#10].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1399,7 +1399,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#1].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#22].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1447,7 +1447,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#23].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1471,7 +1471,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#2].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1507,7 +1507,7 @@
       "origin": "ai"
     },
     "dataList[key=D32051].texts[#5].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -1747,7 +1747,7 @@
       "origin": "ai"
     },
     "dataList[key=D32052D].texts[#5].text": {
-      "pl": "<color=#ebcaa2>W zamian Grand Magasin Sisyphe zdecydował się po prostu... wyczyścić wspomnienia każdego klienta uwięzionego w środku. To względnie prosty proces, nie wspominając, że o wiele, wiele tańszy. Całkowity restart systemu, jeśli tak wolisz.</color>",
+      "pl": "<color=#ebcaa2>W zamian Dom Towarowy Sisyphe zdecydował się po prostu... wyczyścić wspomnienia każdego klienta uwięzionego w środku. To względnie prosty proces, nie wspominając, że o wiele, wiele tańszy. Całkowity restart systemu, jeśli tak wolisz.</color>",
       "kr_sha256": "9c75f819fcdd452d3661d4cc60bbc5780c4d61e357a1d39c37e8eba2b8af90c0",
       "en_sha256": "9b5e65ac3e229ab020937efe9298f737515528b986654e896838992fecc8ba9d",
       "origin": "ai"
@@ -1849,7 +1849,7 @@
       "origin": "ai"
     },
     "dataList[key=D32052G].texts[#0].text": {
-      "pl": "Wszystko w porządku, Kierowniku Wykonawczy? Chwilę już bąble sobie pod nosem.",
+      "pl": "Wszystko w porządku, Kierowniku? Chwilę już bąble sobie pod nosem.",
       "kr_sha256": "08d5a67cf37a90bdc65c4143ba2e857d62b7121e45f5c0e99d8e824a309eb3de",
       "en_sha256": "28e41d53df830c5d3d73ab320c79251f60d2ec57d6b6e2da950ca8c33b73f1bb",
       "origin": "ai"
@@ -1885,7 +1885,7 @@
       "origin": "ai"
     },
     "dataList[key=D32052H].texts[#2].text": {
-      "pl": "Heh. Wyborny wybór, Kierowniku Wykonawczy.",
+      "pl": "Heh. Wyborny wybór, Kierowniku.",
       "kr_sha256": "ff12e9bc7bc69cc527245c30d89129aa8faecd802871099d42b000ac7ed08375",
       "en_sha256": "6676cb892b84609350c1c8aefefc9297d1ad83161804ba3206265228f9d9ee0c",
       "origin": "ai"
@@ -2233,13 +2233,13 @@
       "origin": "ai"
     },
     "dataList[key=D32052].texts[#9].text": {
-      "pl": "Kierownik Wykonawczy już zdecydował, co robić.",
+      "pl": "Kierownik już zdecydował, co robić.",
       "kr_sha256": "01de5959c9fff3fb12f84f25c22cf3232c41bf84a52040213d4873d693fcc7e7",
       "en_sha256": "83bce1fe0b608e8db136d7f09eb5e80dfe538a2e5728054b95963f995a0c84c9",
       "origin": "ai"
     },
     "dataList[key=D3205].texts[#0].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2263,7 +2263,7 @@
       "origin": "ai"
     },
     "dataList[key=D3205].texts[#2].speaker": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
@@ -2287,7 +2287,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#0].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2299,7 +2299,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#10].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2311,7 +2311,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#11].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2323,7 +2323,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#1].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2347,7 +2347,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#3].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2359,7 +2359,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#4].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2383,7 +2383,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#6].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2395,7 +2395,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#7].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2407,7 +2407,7 @@
       "origin": "ai"
     },
     "dataList[key=D3206].texts[#8].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2479,7 +2479,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#0].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2497,7 +2497,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#1].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2521,7 +2521,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#3].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2533,7 +2533,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#4].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2545,7 +2545,7 @@
       "origin": "ai"
     },
     "dataList[key=D3212].texts[#5].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2659,7 +2659,7 @@
       "origin": "ai"
     },
     "dataList[key=D3217].texts[#0].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2671,7 +2671,7 @@
       "origin": "ai"
     },
     "dataList[key=D3217].texts[#1].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2689,7 +2689,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#10].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2755,7 +2755,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#15].text": {
-      "pl": "Nożyczki, gdy doprowadzone do perfekcji, tworzą znakomite bronie. Czy do tej pory nie pojąłeś, że każda akcja, którą podejmuje Kierownik Wykonawczy, podparta jest doskonale rozsądnymi wyjaśnieniami?",
+      "pl": "Nożyczki, gdy doprowadzone do perfekcji, tworzą znakomite bronie. Czy do tej pory nie pojąłeś, że każda akcja, którą podejmuje Kierownik, podparta jest doskonale rozsądnymi wyjaśnieniami?",
       "kr_sha256": "7c4b8c8e1f3c775e6c42a2f6154050e142783eb4cbdc23087412d8f016e93e04",
       "en_sha256": "ca311b2f35e6a5b5681d99ee2b0b7026a074732fc13ad1aae6b60c818341aab2",
       "origin": "ai"
@@ -2773,7 +2773,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#2].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2809,7 +2809,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#5].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2821,7 +2821,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#6].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2845,7 +2845,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#8].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2857,7 +2857,7 @@
       "origin": "ai"
     },
     "dataList[key=D3218].texts[#9].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -2869,7 +2869,7 @@
       "origin": "ai"
     },
     "dataList[key=D3220].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -2881,7 +2881,7 @@
       "origin": "ai"
     },
     "dataList[key=D3220].texts[#1].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -2899,7 +2899,7 @@
       "origin": "ai"
     },
     "dataList[key=D3222].texts[#0].text": {
-      "pl": "Kierowniku Wykonawczy, wygląda na to, że ich jedyną odpowiedzią będzie powtarzanie „jesteśmy na naradzie” ad nauseam.",
+      "pl": "Kierowniku, wygląda na to, że ich jedyną odpowiedzią będzie powtarzanie „jesteśmy na naradzie” ad nauseam.",
       "kr_sha256": "b009891b0cfd1263d67115a7f11e1ff2c928e677b518048037868637a6485f08",
       "en_sha256": "555105f0e16deee8807e36c69e3ebdf33ab1d9aba2b3d7c5e82765dba63a8497",
       "origin": "ai"
@@ -3217,7 +3217,7 @@
       "origin": "ai"
     },
     "dataList[key=D3302].texts[#9].text": {
-      "pl": "Cś... Będziemy musieli opłynąć dookoła tego monstra, by dotrzeć na drugą stronę, Kierowniku Wykonawczy.",
+      "pl": "Cś... Będziemy musieli opłynąć dookoła tego monstra, by dotrzeć na drugą stronę, Kierowniku.",
       "kr_sha256": "2401814c5385c2fe197e58fd148213b49beaff7030691048720bebf25a125459",
       "en_sha256": "85e5abd4ba354aff7764716a622a12bf8c30c8f1783acdf8fcee9416390c16bf",
       "origin": "ai"
@@ -3253,7 +3253,7 @@
       "origin": "ai"
     },
     "dataList[key=D3303].texts[#1].text": {
-      "pl": "Sprawne jak zawsze, Kierowniku Wykonawczy—hm?",
+      "pl": "Sprawne jak zawsze, Kierowniku—hm?",
       "kr_sha256": "1c8dac73bf06011e5b67010d4ce63e0451587e32d66021f45a2014d69732cdd4",
       "en_sha256": "27c2dfc993ec49e458cfa97efdea7824b1bc40d0fd8b9e038804c76d5a49cc1e",
       "origin": "ai"
@@ -3337,7 +3337,7 @@
       "origin": "ai"
     },
     "dataList[key=D3303].texts[#8].text": {
-      "pl": "... ale nie chcecie mieć bytów o podważalnych intencjach idących z tyłu, Kierowniku Wykonawczy—błagam cię, pozostań czujny. W przeciwieństwie do twojej zawsze-wiarygodnej i godnej zaufania Outis, zawsze grozi podstęp od takich nieznanych czynników.",
+      "pl": "... ale nie chcecie mieć bytów o podważalnych intencjach idących z tyłu, Kierowniku—błagam cię, pozostań czujny. W przeciwieństwie do twojej zawsze-wiarygodnej i godnej zaufania Outis, zawsze grozi podstęp od takich nieznanych czynników.",
       "kr_sha256": "6075d06e886df06960162c1f3e279fdfe9791cdaa88866a4e6b4120da59637bd",
       "en_sha256": "163fadff2b15b1bd946e260735ab0adcc5640afed3e263e5c07d39bd13a22985",
       "origin": "ai"
@@ -3361,7 +3361,7 @@
       "origin": "ai"
     },
     "dataList[key=D3304].texts[#0].text": {
-      "pl": "Co się dziej— ...! Szukajcie osłony, Kierowniku Wykonawczy!",
+      "pl": "Co się dziej— ...! Szukajcie osłony, Kierowniku!",
       "kr_sha256": "125887f2cfb68eaf1e479e12d2fe5c0d0cc52e60b7ba71cb16ff2f9212be34f4",
       "en_sha256": "c54079ee77d4effde2c4e5962e3a537b5e8b842ccc13f210fa8e1194f0d67c59",
       "origin": "ai"
@@ -3679,7 +3679,7 @@
       "origin": "ai"
     },
     "dataList[key=D3501].texts[#5].text": {
-      "pl": "Pierścień o pojedynczym zwoju... Musiał należeć do Studenta Ringu.",
+      "pl": "Pierścień o pojedynczym zwoju... Musiał należeć do Studenta Serdecznego Palca.",
       "kr_sha256": "80c128e0e7a37c7fc44749659a0ae15780b519dc39d07117132f6fde44c6a1c8",
       "en_sha256": "82fd678be12f1cd90d52f62ad9a301c63dbda0e6e478d15dc57131cb6756a94b",
       "origin": "ai"
@@ -3709,7 +3709,7 @@
       "origin": "ai"
     },
     "dataList[key=D3502].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 3: „Stockmann”\\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.\\nWyrzeźbiona w mniejszym rozmiarze w stosunku do instalacji Serii 1.]",
+      "pl": "[Differential of Falling Seria 3: „Stockmann”\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.\nWyrzeźbiona w mniejszym rozmiarze w stosunku do instalacji Serii 1.]",
       "kr_sha256": "21a5b1d6717bd0896a2ad4ccb2a7e24ee9b80048ae7f2c43134938c4a25b1395",
       "en_sha256": "a4dd410b6507c8a12ba88397e5b7a53c5e3baa8e95a65951611418083b1839f0",
       "origin": "ai"
@@ -3853,7 +3853,7 @@
       "origin": "ai"
     },
     "dataList[key=D3807].texts[#0].text": {
-      "pl": "To urządzenie wygląda jak wentylator. \\nW środku tak zakurzone... Musiał być zepsuty od jakiegoś czasu.",
+      "pl": "To urządzenie wygląda jak wentylator. \nW środku tak zakurzone... Musiał być zepsuty od jakiegoś czasu.",
       "kr_sha256": "f55efa7274a306228963681910887147a72f3deb7ea2777788d8608f1c3e48b1",
       "en_sha256": "6480d2424ecc40491d56064932a24b20b11f302e2199a1b3b2a74624c5de5cfb",
       "origin": "ai"
@@ -3937,7 +3937,7 @@
       "origin": "ai"
     },
     "dataList[key=D3817].texts[#3].text": {
-      "pl": "... Czy mieliście kiedyś dostęp do jednego z tych urządzeń, Kierowniku Wykonawczy?",
+      "pl": "... Czy mieliście kiedyś dostęp do jednego z tych urządzeń, Kierowniku?",
       "kr_sha256": "7800f5a97d1c5428efb25cc79ffde23689ad29467ecc5dac926ebdf29ebceddd",
       "en_sha256": "6ca50846143d30fd7dcde434bb1e1b2004c5ce09682bd5e401c0180c1fe110f7",
       "origin": "ai"
@@ -3961,7 +3961,7 @@
       "origin": "ai"
     },
     "dataList[key=D3817].texts[#5].text": {
-      "pl": "... Jak przystało na naszego Kierownika Wykonawczego! Wasza rosnąca namiętność do nauki jest najprawdę godna podziwu.",
+      "pl": "... Jak przystało na naszego Kierownika! Wasza rosnąca namiętność do nauki jest najprawdę godna podziwu.",
       "kr_sha256": "f45fe7d35686ca414c4a73b4df2abbc8e959e18fe9bddb0b415731581d9fc2a8",
       "en_sha256": "037ebb62e2b697b0fa3a25603e9affb61802a0e1e647d12d6a7a6cb636c2ed88",
       "origin": "ai"
@@ -4087,7 +4087,7 @@
       "origin": "ai"
     },
     "dataList[key=D3821].texts[#4].text": {
-      "pl": "Hm, fascynujące. Czemu by tego nie zabrać ze sobą, Kierowniku Wykonawczy? To już nie należy do nikogo.",
+      "pl": "Hm, fascynujące. Czemu by tego nie zabrać ze sobą, Kierowniku? To już nie należy do nikogo.",
       "kr_sha256": "1b9747e16c1c907bed39fc7dbca2122cae3a8894ed120eb7805110e7d74301b9",
       "en_sha256": "084d6b76dc184ced98d6e69aa2e9c869080773f5d9093eb3a25c99fbe3a5f9fa",
       "origin": "ai"
@@ -4177,19 +4177,19 @@
       "origin": "ai"
     },
     "dataList[key=D3833].texts[#5].text": {
-      "pl": "Większość niepoznaczającej hołoty przeszłaby obok bez drugiej myśli... Jak nienaganny masz percepcję! Mniej też nie oczekiwałem od naszego Kierownika Wykonawczego!",
+      "pl": "Większość niepoznaczającej hołoty przeszłaby obok bez drugiej myśli... Jak nienaganny masz percepcję! Mniej też nie oczekiwałem od naszego Kierownika!",
       "kr_sha256": "0cf0b96fd1bca45fe8233abfee3935a4dc98b9242b508ef7f7b8286df56e10f2",
       "en_sha256": "3e05967c27abea8c051cc1c45d8c552b1c84fadd4beb1180a08fe09ac2819092",
       "origin": "ai"
     },
     "dataList[key=D3834].texts[#0].text": {
-      "pl": "Napis: [Off-Season / Prêt-à-porter].\\nWciąż na wyprzedaży.",
+      "pl": "Napis: [Off-Season / Prêt-à-porter].\nWciąż na wyprzedaży.",
       "kr_sha256": "0e92cf1338ffbbe93a7bf17ebcea14521aab027d721606967bc1c3dfa85168f5",
       "en_sha256": "72d3bc00a30c6b3eff78e4ce75d7ec2360f36a0008a321c7f500228505c8fd28",
       "origin": "ai"
     },
     "dataList[key=D3835].texts[#0].text": {
-      "pl": "Napis: [Off-Season / Prêt-à-porter].\\nWciąż na wyprzedaży.",
+      "pl": "Napis: [Off-Season / Prêt-à-porter].\nWciąż na wyprzedaży.",
       "kr_sha256": "0e92cf1338ffbbe93a7bf17ebcea14521aab027d721606967bc1c3dfa85168f5",
       "en_sha256": "72d3bc00a30c6b3eff78e4ce75d7ec2360f36a0008a321c7f500228505c8fd28",
       "origin": "ai"
@@ -4339,7 +4339,7 @@
       "origin": "ai"
     },
     "dataList[key=D3844].texts[#0].text": {
-      "pl": "Może wyglądać jak kaftan bezpieczeństwa, ale nim nie jest.\\nTo formalny garnitur.",
+      "pl": "Może wyglądać jak kaftan bezpieczeństwa, ale nim nie jest.\nTo formalny garnitur.",
       "kr_sha256": "06143a1ca3d75baddc040cd6d40aa75408aaadc300e6da54215f09abe2e52189",
       "en_sha256": "3076b9bca929a9f945456422a416433aafef0c2c0ab9484c3838ff6f4b22e225",
       "origin": "ai"
@@ -4363,7 +4363,7 @@
       "origin": "ai"
     },
     "dataList[key=D3848].texts[#0].text": {
-      "pl": "Ten strój zowie się [La Première Superposition].\\nChyba całkiem popularny wśród Noirów.",
+      "pl": "Ten strój zowie się [La Première Superposition].\nChyba całkiem popularny wśród Noirów.",
       "kr_sha256": "3ce1fb85864e548deb8ee981dcfdd91435b726a4c81447bcd8e0258e00127a2a",
       "en_sha256": "3ee23bad7e20442676c6467c1e4a491ba01fb107663de522e59d13c8684e73f2",
       "origin": "ai"
@@ -4381,7 +4381,7 @@
       "origin": "ai"
     },
     "dataList[key=D3850].texts[#1].text": {
-      "pl": "[La Troisieme Superposition. \\nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
+      "pl": "[La Troisieme Superposition. \nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
       "kr_sha256": "853d9c2ba905b4e4470e1fde6ba9eab6e5b95d2f65625d800fc06431cd0ef63e",
       "en_sha256": "a9fca555779efff31f058b311a0ea00c4bf77a91aa39a9246837a9bfd5e2cfc3",
       "origin": "ai"
@@ -4393,7 +4393,7 @@
       "origin": "ai"
     },
     "dataList[key=D3851].texts[#0].text": {
-      "pl": "[La Troisieme Superposition. \\nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
+      "pl": "[La Troisieme Superposition. \nFascynujące zespolenie peleryny, surduta i kurtki w integrację typu all-in-one. Najwyższy prestiż w kolekcji tego Sezonu.\nProsimy udać się do recepcji po wycenę i rezerwacje.]",
       "kr_sha256": "853d9c2ba905b4e4470e1fde6ba9eab6e5b95d2f65625d800fc06431cd0ef63e",
       "en_sha256": "a9fca555779efff31f058b311a0ea00c4bf77a91aa39a9246837a9bfd5e2cfc3",
       "origin": "ai"
@@ -4483,7 +4483,7 @@
       "origin": "ai"
     },
     "dataList[key=D3861].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 1: „Cynthia”\\nTa instalacja przedstawia upadek Cynthii, pierwszego Mannequina, który upadł w Grand Magasin. Jedyna wielkoskalowa instalacja w serii, wyróżnia się spośród reszty serii tym, że jest jedynym dziełem przedstawiającym dokładny moment, w którym jej upadek się zaczął, w bolesnej pieczołowitości.]",
+      "pl": "[Differential of Falling Seria 1: „Cynthia”\nTa instalacja przedstawia upadek Cynthii, pierwszego Mannequina, który upadł w Grand Magasin. Jedyna wielkoskalowa instalacja w serii, wyróżnia się spośród reszty serii tym, że jest jedynym dziełem przedstawiającym dokładny moment, w którym jej upadek się zaczął, w bolesnej pieczołowitości.]",
       "kr_sha256": "9ee379112b9145740aa6b4ceb51c71809d3fd70945f05c3945aabd128938b281",
       "en_sha256": "87407bdd5b7f6ee0a30f6e69c6d68b2d4f8d44cfedf8d21eaea40f6bd66955e0",
       "origin": "ai"
@@ -4573,7 +4573,7 @@
       "origin": "ai"
     },
     "dataList[key=D3908].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 2: „Siegel”\\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.]",
+      "pl": "[Differential of Falling Seria 2: „Siegel”\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.]",
       "kr_sha256": "e57a8f934593d496e32e1a3d72101ab63dac22520e5fba17bfa6daabedee7189",
       "en_sha256": "4bcfb5f14589ec14ad56494af8b13b1864849b7c8d108f588be91757f14e9882",
       "origin": "ai"
@@ -4585,7 +4585,7 @@
       "origin": "ai"
     },
     "dataList[key=D3909].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 3: „Stockmann”\\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.\\nWyrzeźbiona w mniejszym rozmiarze w stosunku do instalacji Serii 1.]",
+      "pl": "[Differential of Falling Seria 3: „Stockmann”\nTa instalacja została zainspirowana upadkiem Mannequina przez Grand Magasin. Obrazowanie przywołuje upadającą ciągłość czasu.\nWyrzeźbiona w mniejszym rozmiarze w stosunku do instalacji Serii 1.]",
       "kr_sha256": "21a5b1d6717bd0896a2ad4ccb2a7e24ee9b80048ae7f2c43134938c4a25b1395",
       "en_sha256": "a4dd410b6507c8a12ba88397e5b7a53c5e3baa8e95a65951611418083b1839f0",
       "origin": "ai"
@@ -4615,7 +4615,7 @@
       "origin": "ai"
     },
     "dataList[key=D3914].texts[#0].text": {
-      "pl": "[Le Président 67' Signature Collection.\\nUcieleśnienie unikatowego wyboru materiału Le Rouge i minionych dziedzictw, to wyjatkowe zespolenie ustaliło sobie unikatową, a jednak pasującą tożsamość w epoce zmian. - Prosimy zasięgnąć przedstawiciela klienta po więcej informacji o jego cenie.]",
+      "pl": "[Le Président 67' Signature Collection.\nUcieleśnienie unikatowego wyboru materiału Le Rouge i minionych dziedzictw, to wyjatkowe zespolenie ustaliło sobie unikatową, a jednak pasującą tożsamość w epoce zmian. - Prosimy zasięgnąć przedstawiciela klienta po więcej informacji o jego cenie.]",
       "kr_sha256": "0fe84ece1b340152983aa560efada48261595e05ccd41b3081d17d3ffb6834fc",
       "en_sha256": "6d6c15558aec9e675c739c2715653661256b56d08cf0aebc01750a40f3a4bfe3",
       "origin": "ai"
@@ -4735,7 +4735,7 @@
       "origin": "ai"
     },
     "dataList[key=D3916].texts[#1].text": {
-      "pl": "Niezłe zdobycie, Kierowniku Wykonawczy. Weź—to powinno nam wyjść na dobre znaleźć i trzymać tyle z tych, ile zdołamy.",
+      "pl": "Niezłe zdobycie, Kierowniku. Weź—to powinno nam wyjść na dobre znaleźć i trzymać tyle z tych, ile zdołamy.",
       "kr_sha256": "8c8855dfc1d3b37c1c59561e9fefaed2ee48f15bae300e15b98471dddbd6540e",
       "en_sha256": "e25be8dba4577fcf18447389ae1e6bf86f2ed36979460de34f68f8e745566450",
       "origin": "ai"
@@ -4783,7 +4783,7 @@
       "origin": "ai"
     },
     "dataList[key=D3922].texts[#0].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -4795,7 +4795,7 @@
       "origin": "ai"
     },
     "dataList[key=D3922].texts[#1].speaker": {
-      "pl": "3F Floor Manager",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
@@ -4831,7 +4831,7 @@
       "origin": "ai"
     },
     "dataList[key=D3940].texts[#0].text": {
-      "pl": "[Differential of Falling Seria 1: „Cynthia”\\nTa instalacja przedstawia upadek Cynthii, pierwszego Mannequina, który upadł w Grand Magasin. Jedyna wielkoskalowa instalacja w serii, wyróżnia się spośród reszty serii tym, że jest jedynym dziełem przedstawiającym dokładny moment, w którym jej upadek się zaczął, w bolesnej pieczołowitości.]",
+      "pl": "[Differential of Falling Seria 1: „Cynthia”\nTa instalacja przedstawia upadek Cynthii, pierwszego Mannequina, który upadł w Grand Magasin. Jedyna wielkoskalowa instalacja w serii, wyróżnia się spośród reszty serii tym, że jest jedynym dziełem przedstawiającym dokładny moment, w którym jej upadek się zaczął, w bolesnej pieczołowitości.]",
       "kr_sha256": "9ee379112b9145740aa6b4ceb51c71809d3fd70945f05c3945aabd128938b281",
       "en_sha256": "87407bdd5b7f6ee0a30f6e69c6d68b2d4f8d44cfedf8d21eaea40f6bd66955e0",
       "origin": "ai"
@@ -4855,7 +4855,7 @@
       "origin": "ai"
     },
     "dataList[key=D3940].texts[#2].text": {
-      "pl": "<Myślisz, że Ring... ma tu jakąś obecność?>",
+      "pl": "<Myślisz, że Serdeczny Palec... ma tu jakąś obecność?>",
       "kr_sha256": "abe4980af8abea0cc08bae692ce228fc7ae7996635e7de89539af76e3c75629e",
       "en_sha256": "977ca3ff7836f2fee05706dc1a430dd45110e81fb36a39acc958695d5be9a5de",
       "origin": "ai"
@@ -4867,7 +4867,7 @@
       "origin": "ai"
     },
     "dataList[key=D3940].texts[#3].text": {
-      "pl": "Nie wszystkie przedsięwzięcia artystyczne związane są z działalnością Ringu.",
+      "pl": "Nie wszystkie przedsięwzięcia artystyczne związane są z działalnością Serdecznego Palca.",
       "kr_sha256": "c2c27a36ad420a4ded239a762cc5233cdb1da8ea8a52d0c80e5c9fdaf4dfbacb",
       "en_sha256": "c93383986c32e72b82b84d135d732dcf13cc71290e4cdfe5e22cf3e060ef7a38",
       "origin": "ai"
@@ -4891,7 +4891,7 @@
       "origin": "ai"
     },
     "dataList[key=D3940].texts[#5].text": {
-      "pl": "Mimo to przypominają mi rzeczy, które widzieliśmy kiedyś w galerii Nursefathera Ringu.",
+      "pl": "Mimo to przypominają mi rzeczy, które widzieliśmy kiedyś w galerii Ojca Serdecznego Palca.",
       "kr_sha256": "1ccd79f84a13e5e4a9edd90462c9e7b18dd076fa6de53e73c1c1e64f5c608a3d",
       "en_sha256": "319dcef3480339a4746d3ee9734cb6b117aa78dd00e22a79502d436ded5b483e",
       "origin": "ai"
@@ -4957,7 +4957,7 @@
       "origin": "ai"
     },
     "dataList[key=D3960].texts[#0].text": {
-      "pl": "[„Les Oiseaux” Kolekcja Eksperymentalna.]\\nPodpis pod nią głosi, że zainspirował ją ptak. Pokryta od góry do dołu grubą powłoką piór—skąd w ogóle wzięli pióra?",
+      "pl": "[„Les Oiseaux” Kolekcja Eksperymentalna.]\nPodpis pod nią głosi, że zainspirował ją ptak. Pokryta od góry do dołu grubą powłoką piór—skąd w ogóle wzięli pióra?",
       "kr_sha256": "c308c8828f1c48e53de9cef3fbf0e29caa587b88ee6a55aabeaed51a4bf284af",
       "en_sha256": "0695cade0c8cc2966ca6c8e3b11445700513971283329afe83b38f2f33c4543d",
       "origin": "ai"
@@ -5053,7 +5053,7 @@
       "origin": "ai"
     },
     "dataList[key=D41420].texts[#0].speaker": {
-      "pl": "Annette the Alterationist",
+      "pl": "Krawcowa Annette",
       "kr_sha256": "eebddf8db1b7edba8ddff68fb62e96a456cd33acffaa862791553bdf1bc07b66",
       "en_sha256": "96de05204474e17f2376c82a1c6a5ff8fba30037202918671ab87d5338d6d74a",
       "origin": "ai"
@@ -5221,7 +5221,7 @@
       "origin": "ai"
     },
     "dataList[key=DDS303].texts[#4].text": {
-      "pl": "Co do reszty strategii bitwy... Bardziej rozmyślne podejście okaże się skuteczne, Kierowniku Wykonawczy. Bierz swój czas na odpieranie natarcia Mobiles i powoli ścieraj głównego wroga.",
+      "pl": "Co do reszty strategii bitwy... Bardziej rozmyślne podejście okaże się skuteczne, Kierowniku. Bierz swój czas na odpieranie natarcia Mobiles i powoli ścieraj głównego wroga.",
       "kr_sha256": "89141028d8bbc2a9b04130bd9fa2775b56d06d55b4839bbdcbfef93112d67cc4",
       "en_sha256": "e801adaaf729197a3204c752e0b73d3b412e248fe5d0f23ffe4995c3c436bb21",
       "origin": "ai"
@@ -5305,7 +5305,7 @@
       "origin": "ai"
     },
     "dataList[key=DDS304].texts[#1].text": {
-      "pl": "Może trzeba będzie poczekać, aż ich „narada” zostanie odroczona, Kierowniku Wykonawczy.",
+      "pl": "Może trzeba będzie poczekać, aż ich „narada” zostanie odroczona, Kierowniku.",
       "kr_sha256": "01bdd4e8cb0dd64418a59caaab50c1b6112a7de832241f1a3d3fe06a457d2c55",
       "en_sha256": "e0b043f22429a1a1c11b9c1438c3a3a9388a16f0cc0a503f21629757becf9604",
       "origin": "ai"
@@ -5395,7 +5395,7 @@
       "origin": "ai"
     },
     "dataList[key=SO303908_C1].texts[#5].text": {
-      "pl": "Pierścień o pojedynczym zwoju... Musiał należeć do Studenta Ringu.",
+      "pl": "Pierścień o pojedynczym zwoju... Musiał należeć do Studenta Serdecznego Palca.",
       "kr_sha256": "80c128e0e7a37c7fc44749659a0ae15780b519dc39d07117132f6fde44c6a1c8",
       "en_sha256": "82fd678be12f1cd90d52f62ad9a301c63dbda0e6e478d15dc57131cb6756a94b",
       "origin": "ai"

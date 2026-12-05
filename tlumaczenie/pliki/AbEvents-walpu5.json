@@ -1,118 +1,99 @@
 {
   "entries": {
     "dataList[id=97103801].behaveDesc": {
-      "pl": "Kto podejdzie?",
+      "pl": "Kto to sprawdzi?",
       "kr_sha256": "e05c4e1da3660f2b1dc888907bbc579e4508824ac8495b15355b5dee5234a1f9",
-      "en_sha256": "3a84fb59761043a9929bb3568abf6eb1f8d5cd9ec3b80c32b999b880757e1402",
-      "origin": "ai"
+      "en_sha256": "3a84fb59761043a9929bb3568abf6eb1f8d5cd9ec3b80c32b999b880757e1402"
     },
     "dataList[id=97103801].failureDesc[#0]": {
-      "pl": "Milczał przez chwilę, jakby ta sugestia była dlań spora obelga, po czym wymierzył lufę prosto w {0}.\\n\\nI pociągnął za spust.\\n\\n{0} błyskawicznie się zasłonił, lecz pocisk i tak go przebił.\\n\\n'Mówiłem przecież.'\\n\\n'To magiczny pocisk, który nie zna chybi, niezależnie od celu.",
+      "pl": "To coś, jakby urażone, przez chwilę milczało, po czym wymierzyło lufę w Grzesznika {0}.\n\nI bez wahania pociągnęło za spust.\n\nGrzesznik {0} błyskawicznie się ukrył, ale kula, nie wiadomo kiedy, i tak przeszyła Grzesznika {0} na wylot.\n\n“Czyż nie mówiłem?”\n\n“To zaczarowana kula, która trafi każdego.”",
       "kr_sha256": "2409ae8f910e1fc9b310eb5efa658fc9571eeee2b0f8bca1e077d7b982c1bf60",
-      "en_sha256": "71ecf29916074a794e4d907cae75345acda4b0e0100f727f1b98fcd26666de49",
-      "origin": "ai"
+      "en_sha256": "71ecf29916074a794e4d907cae75345acda4b0e0100f727f1b98fcd26666de49"
     },
     "dataList[id=97103801].successDesc[#0]": {
-      "pl": "'Hm. Nieufny, co? Jak odświeżające.'\\n'Dobrze. W takim razie zmodyfikuję moją ofertę. Dodam jeden strzał bez dopłaty.",
+      "pl": "“Czasem taka podejrzliwość nie zaszkodzi.”\n“Niech będzie. Dopiszę do kontraktu jeden strzał, za który nie zażądam zapłaty.”",
       "kr_sha256": "0f1277a847d0bbd5006e118381269eeb0ddeeab4c55b008cb7d204a69fb34811",
-      "en_sha256": "5a9ff7624ef898ad9ea6a7321e254f9aa162dfd8075d06ebcbdba19ebfffc859",
-      "origin": "ai"
+      "en_sha256": "5a9ff7624ef898ad9ea6a7321e254f9aa162dfd8075d06ebcbdba19ebfffc859"
     },
     "dataList[id=97103802].behaveDesc": {
-      "pl": "Kto z niego skorzysta?",
+      "pl": "Kto spróbuje użyć tej broni?",
       "kr_sha256": "785baf3129bb71d7e76f69869634ed90d43392bc3d59c348f2d1ed4abba097ce",
-      "en_sha256": "5731b500c637abb9b81f20286f6cca2aec46f88ee8f2b78ca96277dd7efe266b",
-      "origin": "ai"
+      "en_sha256": "5731b500c637abb9b81f20286f6cca2aec46f88ee8f2b78ca96277dd7efe266b"
     },
     "dataList[id=97103802].failureDesc[#0]": {
-      "pl": "'Znasz, co uczyni ostatni pocisk, a mimo to chcesz strzelić samemu.'\\n\\n'Dobrze, być może następnym będziesz ty.'\\n\\n'Jeśli naprawdę chcesz użyć tej broni... lepiej byłoby pozbyć się tych uciążliwych towarzyszy.'\\n\\nPo tym natychmiast pociągnął za spust, przebijając pociskami wszystkich Grzeszników poza {0}.",
+      "pl": "“Chcesz strzelać sam, choć wiesz, co stanie się na samym końcu?”\n\n“Cóż, może następny będziesz ty.”\n\n“Jeśli chcesz strzelać z tej broni… lepiej zostaw gdzieś ten zawadzający ci balast.”\n\nTo coś natychmiast pociągnęło za spust i przeszyło kulami wszystkich Grzeszników poza Grzesznikiem {0}.",
       "kr_sha256": "1c2a50ffca9520b340f21ee27a4b210d49d10cb7d91b8770abf0e2d73fc4b98d",
-      "en_sha256": "02de1a5cae4cb0dceb327d80419bbeb6ee927cee74355db8d26480052c7ec581",
-      "origin": "ai"
+      "en_sha256": "02de1a5cae4cb0dceb327d80419bbeb6ee927cee74355db8d26480052c7ec581"
     },
     "dataList[id=97103802].successDesc[#0]": {
-      "pl": "'Znasz, co uczyni ostatni pocisk, a mimo to chcesz strzelić samemu.'\\n\\n'Postawa godna uznania, lecz jeszcze za wczesna.'\\n\\n'W zamian... pożyczę ci to.",
+      "pl": "“Chcesz strzelać sam, choć wiesz, co stanie się na samym końcu?”\n\n“Chwalebny zapał, lecz chyba jeszcze za wcześnie.”\n\n“W zamian… pożyczę ci to.”",
       "kr_sha256": "b0113abaa8ec537d8294ad0f8bd69b745c9c0077c76794c22a0162c246c6263e",
-      "en_sha256": "1fc7fb699adf6c2d61e54d3dfa475ded3c28a32d04a81ed73766b9866f509f90",
-      "origin": "ai"
+      "en_sha256": "1fc7fb699adf6c2d61e54d3dfa475ded3c28a32d04a81ed73766b9866f509f90"
     },
     "dataList[id=97103901].behaveDesc": {
-      "pl": "Kto usiądzie?",
+      "pl": "Który Grzesznik usiądzie?",
       "kr_sha256": "0c227f8971db5c39ab0d5eb5b8a1521a15cb19f143b866f6295c17f0344e95a4",
-      "en_sha256": "0effbdfec94c4b2d5fb9a789155a9c0f0ae91f13cebe6f038a2ae5ec0563f942",
-      "origin": "ai"
+      "en_sha256": "0effbdfec94c4b2d5fb9a789155a9c0f0ae91f13cebe6f038a2ae5ec0563f942"
     },
     "dataList[id=97103901].failureDesc[#0]": {
-      "pl": "{0} spostrzega przymocowaną do krzesła zębatkę, wciąż się obracającą.\\n\\nMimo podejrzeń {0} siada...\\n\\nI zębatka natychmiast zaczyna mielić jego mózg.\\n\\nPozostali Grzesznicy pędem wyplenili {0} z krzesła, ale chyba było już za późno.",
+      "pl": "Gdy podeszliśmy, by usiąść, zauważyliśmy obracającą się w krześle zębatkę.\n\nGrzesznik {0}, choć pełen podejrzeń, usiadł…\n\ni zębatka zaczęła się obracać, rozgrzebując mózg Grzesznika {0}.\n\nPozostali Grzesznicy w pośpiechu wyciągnęli Grzesznika {0} z krzesła, ale chyba było już za późno.",
       "kr_sha256": "bf61e409621c2d2015930213c5d716bd6067552ab64607d9b7d41cab6b051c48",
-      "en_sha256": "7f8c76aac069efe3882a0dcded34da55b0a0ea55b08572be2c4be695498f78e9",
-      "origin": "ai"
+      "en_sha256": "7f8c76aac069efe3882a0dcded34da55b0a0ea55b08572be2c4be695498f78e9"
     },
     "dataList[id=97103901].successDesc[#0]": {
-      "pl": "{0} spostrzega przymocowaną do krzesła zębatkę, wciąż się obracającą.\\n\\n{0} sięga po zębatkę i wyciąga ją, a krześle nagle zaczyna drżeć.\\n\\nWnet krzesło rozpada się na kawałki, tracąc swój kształt.",
+      "pl": "Gdy podeszliśmy, by usiąść, zauważyliśmy obracającą się w krześle zębatkę.\n\nGdy tylko Grzesznik {0} sięgnął i ją wyjął, krzesło zadygotało.\n\nNim drgania ucichły, rozpadło się, jakby straciło własny kształt.",
       "kr_sha256": "e2d01003760559a00bde3a8121ab45b7dca1f42b8067480dafb968abf545fbe5",
-      "en_sha256": "9f223d95845dff20989aa79846958942302f4e81436f4711788cb80a67aa64d0",
-      "origin": "ai"
+      "en_sha256": "9f223d95845dff20989aa79846958942302f4e81436f4711788cb80a67aa64d0"
     },
     "dataList[id=97104001].behaveDesc": {
-      "pl": "Kto się przyjrzy?",
+      "pl": "Który Grzesznik je przejrzy?",
       "kr_sha256": "df657bde59adf6abb3649b4297073b5aa96d0b3ac706adb4e257ad96dd005591",
-      "en_sha256": "b92c555980d0b94ccdef014a56ead4b651da184badb19b941ba6cab097333d0f",
-      "origin": "ai"
+      "en_sha256": "b92c555980d0b94ccdef014a56ead4b651da184badb19b941ba6cab097333d0f"
     },
     "dataList[id=97104001].eventDesc": {
-      "pl": "Na stole leżą jakieś pozostałe rzeczy.",
+      "pl": "Na stole zostały jakieś rzeczy.",
       "kr_sha256": "fd1b8b73794f27e82242c529bd28f1e58b5e0572f0298aae58988cdf9f1adcd9",
-      "en_sha256": "c62c77814cfe47553f3f5b5128df46c45b694af98db15d9050db0a5bd1da0a8e",
-      "origin": "ai"
+      "en_sha256": "c62c77814cfe47553f3f5b5128df46c45b694af98db15d9050db0a5bd1da0a8e"
     },
     "dataList[id=97104001].failureDesc[#0]": {
-      "pl": "Na stole raczej nie ma nic użytecznego.\\n\\nGrzesznik {0} pokazał nam kilka znalezionych przedmiotów, lecz wszystkie wyglądały zbyt skomplikowanie, by móc z nich skorzystać.",
+      "pl": "Na stole nie zostało chyba nic przydatnego.\n\nGrzesznik {0} znalazł kilka przedmiotów, ale wszystkie są dla nas zbyt skomplikowane w obsłudze.",
       "kr_sha256": "c6f43ac9288ef1f0243310473355c64de3b670461d0cefe8b1bc0bfa5d087198",
-      "en_sha256": "73e108444f98556adc009ec18010df3d86e7fe8e553a4a6ad33a9bc947f4ee89",
-      "origin": "ai"
+      "en_sha256": "73e108444f98556adc009ec18010df3d86e7fe8e553a4a6ad33a9bc947f4ee89"
     },
     "dataList[id=97104001].successDesc[#0]": {
-      "pl": "Grzesznik {0} znalazł na stole coś, co wyglądało na broń palną.\\n\\nSkoro nawet jako zapasowa mu niepotrzebna, może lepiej posłuży w naszych rękach.",
+      "pl": "Grzesznik {0} znalazł na stole coś, co wygląda na broń palną.\n\nSkoro nie zabrano jej nawet na zapas, chyba możemy z niej skorzystać.",
       "kr_sha256": "47c855ee0d2b32357d476c4ad1b16f2a285e62ab589fbc5ca3c59b5d13faefcd",
-      "en_sha256": "715658e163981aef58087da2a0e1c94e91b8706666a7becd03e8ccc9a3017b89",
-      "origin": "ai"
+      "en_sha256": "715658e163981aef58087da2a0e1c94e91b8706666a7becd03e8ccc9a3017b89"
     },
     "dataList[id=97104101].behaveDesc": {
-      "pl": "Kto spróbuje poznać podstawy CQB?",
+      "pl": "Kto przejdzie szkolenie z CQB?",
       "kr_sha256": "2c6ccf6c108130e9bb1994284f29a00ec833eabcfe9e85d60ff55dc7cdc3e537",
-      "en_sha256": "2c814ec96c63b3f356d35a3a3679be2c411fa9188103f0cf057fa4191a6d9769",
-      "origin": "ai"
+      "en_sha256": "2c814ec96c63b3f356d35a3a3679be2c411fa9188103f0cf057fa4191a6d9769"
     },
     "dataList[id=97104101].failureDesc[#0]": {
-      "pl": "Materiał chyba okazał się trudniejszy, niż się spodziewano.\\n\\nGrzesznik {0} już sobie uśnie pośrodku zajęć.",
+      "pl": "Może materiał okazał się trudniejszy, niż się wydawało.\n\nGrzesznik {0} niepostrzeżenie zapadł w głęboki sen.",
       "kr_sha256": "36f4c148759e0f9ca786ff63130cfff9a45268a67075164a2b320d2aaa96e4e2",
-      "en_sha256": "ea61b3522bcd8691baddb218350155dfddaa96650a807d7f762d55b776d87af2",
-      "origin": "ai"
+      "en_sha256": "ea61b3522bcd8691baddb218350155dfddaa96650a807d7f762d55b776d87af2"
     },
     "dataList[id=97104101].successDesc[#0]": {
-      "pl": "Grzesznik {0} uważnie słuchał zajęć.\\n\\nOczywiście większość już znaliśmy, lecz niektóre techniki były nam nieznane.\\n\\nMoże zaważanie {0} ujęło instruktorów.\\n\\nKtoś wyglądający na dowódcę szkolenia podeszł do {0} i wręczył mu pewien podręcznik.",
+      "pl": "Grzesznik {0} uważnie słuchał wykładu.\n\nWiększość treści znał, ale trafiło się też chyba kilka nowych pojęć.\n\nMoże ucieszyło go, że tak dobrze nadąża.\n\nKtoś, kto wyglądał na instruktora, wręczył Grzesznikowi {0} podręcznik.",
       "kr_sha256": "80e312f4d55ee3a2d83e0bc5bcfeaa02dc3fdc859d2983daef58688ebf7df34f",
-      "en_sha256": "4b79bcfb0a2fcea28c0b6a5b9ed5152410817724ecbbb86ea17772e68832face",
-      "origin": "ai"
+      "en_sha256": "4b79bcfb0a2fcea28c0b6a5b9ed5152410817724ecbbb86ea17772e68832face"
     },
     "dataList[id=97104102].behaveDesc": {
-      "pl": "Kto pozna sztukę wojny?",
+      "pl": "Kto nauczy się sztuki dowodzenia?",
       "kr_sha256": "fefb14d6e823b21edacb2fbbffde981eba46416e71fe96ba6095c38539dc8789",
-      "en_sha256": "ebf95f12457bbb4f2f0350e01018a11ac2ac72a32cc868191381c16cd7968a19",
-      "origin": "ai"
+      "en_sha256": "ebf95f12457bbb4f2f0350e01018a11ac2ac72a32cc868191381c16cd7968a19"
     },
     "dataList[id=97104102].failureDesc[#0]": {
-      "pl": "Zajęcia okazały się całkiem elementarne.\\n\\nLecz chyba wydały się {0} przygnebiające.\\n\\nKtoś wyglądający na dowódcę szkolenia podszedł do {0}, zauważając brak skupienia.\\n\\nInstruktor wręczył {0} pewne urządzenie łączności, sugerując, że warto zacząć od podstaw.",
+      "pl": "Materiał okazał się bardziej podstawowy, niż sądziłem.\n\nAle Grzesznika {0} chyba po prostu nudził.\n\nWidząc, że nie potrafi skupić się na nauce, podszedł do niego ktoś, kto wyglądał na instruktora.\n\nZaproponował, by zacząć od nowa od prostego dowodzenia, i wręczył Grzesznikowi {0} radiostację.",
       "kr_sha256": "c6df40787ffd5710701a41bca4df5ef3098d54843d26f823931f14c370e04fa9",
-      "en_sha256": "9f3c161ae2d6c0aa4fa131142d5cb1f4bb788935fab9e3aab009b82bdbdf54b4",
-      "origin": "ai"
+      "en_sha256": "9f3c161ae2d6c0aa4fa131142d5cb1f4bb788935fab9e3aab009b82bdbdf54b4"
     },
     "dataList[id=97104102].successDesc[#0]": {
-      "pl": "Zajęcia okazały się całkiem elementarne.\\n\\n{0} chyba był tego samego zdania, skoro na zajęciach ledwie się koncentrował.",
+      "pl": "Materiał okazał się bardziej podstawowy, niż sądziłem.\n\nGrzesznik {0} chyba uważał tak samo, bo słuchał jednym uchem.",
       "kr_sha256": "c51443db52c7e9e50f98682fdd31eefab0a37d7487b9d77268ebc1e28e02aad3",
-      "en_sha256": "928c65e8664ac24b26246ef11f44e92f7fb4293adf9e5f974db6e65a48e37e1f",
-      "origin": "ai"
+      "en_sha256": "928c65e8664ac24b26246ef11f44e92f7fb4293adf9e5f974db6e65a48e37e1f"
     }
   }
 }

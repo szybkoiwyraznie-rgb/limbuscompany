@@ -11,7 +11,7 @@
       "en_sha256": "13b2298f9d4ee2f73110c44e761f47f674c2f8c32d7ffe38ca1cd6419062d35b"
     },
     "dataList[id=11].content": {
-      "pl": "Ach, po prostu zatkało je od dziecinnego toku myślenia przeciwnika.",
+      "pl": "Ach, po prostu zatkało ją od dziecinnego toku myślenia przeciwnika.",
       "kr_sha256": "4fa5100a8d198ad6462350d2bea45c1562b44ca0a4f66e1430d2d83a7d6a083a",
       "en_sha256": "793e3b3365aaafd4a90b36365a225e49da5214d8e281691e1149fef01b75cb35"
     },
@@ -26,12 +26,12 @@
       "en_sha256": "f26a20152b4f46b4622a30544c9e469d7820d2b5d3ce71be795c97515b69384c"
     },
     "dataList[id=14].content": {
-      "pl": "Wyrośnięte dziecko już szykowało się do pogoni, ale zaraz stanęło jak wryte, jakby machnęło na to ręką. Uznało pewnie, że i tak nic to nie da.",
+      "pl": "Wyrośnięty Heathcliff już szykował się do pogoni, ale zaraz stanął jak wryty, jakby machnął na to ręką. Uznał pewnie, że i tak nic to nie da.",
       "kr_sha256": "e4f834c135335bcf38105863ab0839b70281d68989ec49ce70a922e9c1253cd6",
       "en_sha256": "78a562e9604d2ab691a4929b40ee8162096bf51992d01f7b0421969a388d0495"
     },
     "dataList[id=15].content": {
-      "pl": "Zamiast tego spojrzało w niebo, ciężko westchnęło i cicho wyrzuciło z siebie to, o czym myślało od zawsze.",
+      "pl": "Zamiast tego spojrzał w niebo, ciężko westchnął i cicho wyrzucił z siebie to, o czym myślał od zawsze.",
       "kr_sha256": "aea62e8af804d2395c554cac0527727fa07a284aab15636430995ac78adb9e7a",
       "en_sha256": "16a2d5a1a29fb5bafe31f1f3779b1cab5369f6484ee9dd5133c9d24e93b86483"
     },
@@ -41,12 +41,12 @@
       "en_sha256": "dcc6dc1036f5b91b07082aed716555af5bd25fd22ce3df4b12296891234255f5"
     },
     "dataList[id=17].content": {
-      "pl": "Widać to dziecko też nosi w sercu niejedno.",
+      "pl": "Widać on też nosi w sercu niejedno.",
       "kr_sha256": "5d9f7e63335998d8fc7f54b12fe59d15d1729ae844cc02c88e080288a5a31acb",
       "en_sha256": "09f0ec20c87d5acccb071e87a314cefa6bb682d8f1b0b48556d757e9fe232bb6"
     },
     "dataList[id=1].content": {
-      "pl": "Rude dziecko - świst, świst - uchylało się przed ciosami dziecka z długim ostrzem.",
+      "pl": "Rudowłosa Ishmael - świst, świst - uchylała się przed ciosami Heathcliffa z długim ostrzem.",
       "kr_sha256": "adf1241b0e298f8ba7a979a8bbf67169dfb89b8c53cdf6c03fdadc5f97bdc873",
       "en_sha256": "b019495bb1b9768d42f68ed0552470378395ff9e12dcf4eeea92144c3a69ed7c"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "32e442472c4946e7c6c6700b68ef31eade31da0892494c2698ba6c675f5f61c4"
     },
     "dataList[id=3].content": {
-      "pl": "Te dzieci zawsze się tak biły, więc nikt nie widział powodu, żeby je rozdzielać.",
+      "pl": "Tych dwoje zawsze się tak biło, więc nikt nie widział powodu, żeby ich rozdzielać.",
       "kr_sha256": "f2338420d8f08785f74c2020b77c393bf74cc08521da4223417d5aed44074c17",
       "en_sha256": "9190b553f35b72ef25d41a053b3843f8e4329767b4272e23b8ce49679a2b4517"
     },
@@ -81,12 +81,12 @@
       "en_sha256": "9de2c4079e83097fc2e26d0f37e3d99ff90ba261c59d6e82e39bc445229de026"
     },
     "dataList[id=8].content": {
-      "pl": "Oczy mniejszego dziecka zrobiły się wielkie jak spodki.",
+      "pl": "Oczy mniejszej z dwojga zrobiły się wielkie jak spodki.",
       "kr_sha256": "2f0c1634f52637620a8eda017fd1b376b49c6ba09c410415a5d2e00d253f924f",
       "en_sha256": "f585184e18b5d01ca6c8885e6a89afa48c67e5c720cda51fa5829e327732cfc7"
     },
     "dataList[id=9].content": {
-      "pl": "Czy to głos, w którym brzmiało więcej żalu, niż się spodziewało, tak je zaskoczył, czy może…",
+      "pl": "Czy to głos, w którym brzmiało więcej żalu, niż się spodziewała, tak ją zaskoczył, czy może…",
       "kr_sha256": "d72f9fc35869662f533c8f26a85fb2542033bed5bfaf533a3f70d648d776bb8d",
       "en_sha256": "e2888b20e2f6418ac0040dbf0d9eaec27c69873b2168b5551f295db44a7065e2"
     }

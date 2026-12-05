@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=ConcussionWei].desc": {
-      "pl": "- Maks. stosów: 3\n- Przy trafieniu otrzymuje +30% obrażeń za każdy stos (maks. 90%)\n- Podczas tego efektu otrzymuje x1,5 podniesienia Progu Oszołomienia od Wyładowania Wstrząsu i obrażeń Rozdarcia (zaokrąglone w dół)\n- Przy Maks. stosów zużywa je wszystkie na koniec tury i przechodzi w wymuszone Oszołomienie w następnej turze",
+      "pl": "- Maks. stosów: 3\n- Przy trafieniu otrzymuje +30% obrażeń za każdy stos (maks. 90%)\n- Podczas tego efektu otrzymuje x1,5 podniesienia Progu Przełamania od Wyładowania Drżenia i obrażeń Rozerwania (zaokrąglone w dół)\n- Przy Maks. stosów zużywa je wszystkie na koniec tury i przechodzi w wymuszone Przełamanie w następnej turze",
       "kr_sha256": "165000a15e0e7c8a27fa00bbbbed7d92700de8775793134013c0f140cb811ec4",
       "en_sha256": "b87731afaf51c3e4aeae1d2a7cb4467cac0ebebdc8ed36e03b52fbf1bb1b2be0",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=DrunkDrifter_LowMorale].name": {
-      "pl": "Pijanica Nocny Wędrowiec",
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
       "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
       "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca",
       "origin": "ai"
@@ -97,13 +97,13 @@
       "origin": "ai"
     },
     "dataList[id=DrunkDrifter_Panic].name": {
-      "pl": "Pijanica Nocny Wędrowiec",
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
       "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
       "en_sha256": "2a9e406febc668cfa051473c0c56387ca78fdd46cbd4a402574a47e7024a78ca",
       "origin": "ai"
     },
     "dataList[id=LegStrengthHorse].desc": {
-      "pl": "- Maks. stosów: 3\n- Na koniec tury zyskuje 2 Pośpiechu i (stosy x 2) Wzrost Poziomu Obrony w następnej turze\n- Umiejętności nakładają dodatkowo Siłę Wstrząsu równą stosom przy trafieniu (maks. 6 na turę)",
+      "pl": "- Maks. stosów: 3\n- Na koniec tury zyskuje 2 Pośpiechu i (stosy x 2) Wzrost Poziomu Obrony w następnej turze\n- Umiejętności nakładają dodatkowo Siłę Drżenia równą stosom przy trafieniu (maks. 6 na turę)",
       "kr_sha256": "80b80aaf6980c97e3005cba9b19a3dd0a4c83a9ca07bbf1bebcad56ca51089dd",
       "en_sha256": "43ba80deb6cf579d88e083a6374bceaea0591c2f9468d0a74fa38e31bc94272e",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=ReboundWei].flavor": {
-      "pl": "To odrzut po wywołaniu Wyładowania Wstrząsu na niewłaściwym celu. Każde działanie ma równą i przeciwną reakcję.",
+      "pl": "To odrzut po wywołaniu Wyładowania Drżenia na niewłaściwym celu. Każde działanie ma równą i przeciwną reakcję.",
       "kr_sha256": "ed32a2ee87fa88e713d4b697504bdcca9bd2658dc64cb5b4d1aec169f83e61fb",
       "en_sha256": "a904c51d3846794f5f0d2208ce9998902e5d2bec60e530b25efbfbd2cdc17fcf",
       "origin": "ai"
@@ -295,7 +295,7 @@
       "origin": "ai"
     },
     "dataList[id=SweptAwayWei].desc": {
-      "pl": "- Maks. stosów: 10\n- Podwaja podniesienie Progu Oszołomienia od Wyładowania Wstrząsu\n- Na koniec tury maleje o 1",
+      "pl": "- Maks. stosów: 10\n- Podwaja podniesienie Progu Przełamania od Wyładowania Drżenia\n- Na koniec tury maleje o 1",
       "kr_sha256": "fece6bbab39b5fdeb67616328ec812b5df9af788331c4706aea283bbabdbacf5",
       "en_sha256": "09229c107bc1b660fd993b3972d1f2c75daff835f385ead9d583cec97b009d89",
       "origin": "ai"

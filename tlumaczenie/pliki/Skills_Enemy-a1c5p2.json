@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=9008801].levelList[level=1].name": {
-      "pl": "Sianie Strachu",
+      "pl": "Zasianie strachu",
       "kr_sha256": "864b1079f644759261ceac128c1120a287fb3c2c3be776962c9469c04a3348ad",
-      "en_sha256": "3fca92ce74bb32b0615cc5ecc30490abe4710420cd0b30dd736d7084c1c32e10",
-      "origin": "ai"
+      "en_sha256": "3fca92ce74bb32b0615cc5ecc30490abe4710420cd0b30dd736d7084c1c32e10"
     },
     "dataList[id=9008802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 Wiązania w następnej turze",
@@ -31,10 +30,9 @@
       "origin": "ai"
     },
     "dataList[id=9008802].levelList[level=1].name": {
-      "pl": "Wyrycie Grozy",
+      "pl": "Wyrycie grozy",
       "kr_sha256": "7fde5208ba9f3fe5d44993975379f3fcc30578643255c995e37ab8ae53ff0b26",
-      "en_sha256": "07b22349949b90ab37c2cfbc3447646ae2e2b2f1f066c32f93dcae9032f20f05",
-      "origin": "ai"
+      "en_sha256": "07b22349949b90ab37c2cfbc3447646ae2e2b2f1f066c32f93dcae9032f20f05"
     },
     "dataList[id=9008803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackTail] zadaje 3 obrażeń SP",
@@ -67,10 +65,9 @@
       "origin": "ai"
     },
     "dataList[id=9008803].levelList[level=1].name": {
-      "pl": "Żniwa Grozy",
+      "pl": "Żniwa grozy",
       "kr_sha256": "402d7bd6fa78e31616e1c35c5bb848d0d61d16c22f2b4df786a549762bfa8926",
-      "en_sha256": "883f170d58c63553c733e15b22485396b83eb1b4e98c6920166e042d61c5e2c1",
-      "origin": "ai"
+      "en_sha256": "883f170d58c63553c733e15b22485396b83eb1b4e98c6920166e042d61c5e2c1"
     },
     "dataList[id=9008804].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Paraliżu w następnej turze",
@@ -91,10 +88,9 @@
       "origin": "ai"
     },
     "dataList[id=9008804].levelList[level=1].name": {
-      "pl": "Paraliż Umysłu",
+      "pl": "Paraliż umysłu",
       "kr_sha256": "fa56db4cbb4748dca13ae2ecd05dc42344fd0c058aad79b471e994d54192bb08",
-      "en_sha256": "d13f663d6f4a911b8ab178973dc4494a10571b48dc0a629632a6139fc49729cd",
-      "origin": "ai"
+      "en_sha256": "d13f663d6f4a911b8ab178973dc4494a10571b48dc0a629632a6139fc49729cd"
     },
     "dataList[id=9008901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Zatonięcia",
@@ -111,8 +107,7 @@
     "dataList[id=9008901].levelList[level=1].name": {
       "pl": "-... - ..-",
       "kr_sha256": "bcf2114baa0cd78d7bde096f7e015aeea2876cf7fd8d3aa9dcf028f569df3f6e",
-      "en_sha256": "bcf2114baa0cd78d7bde096f7e015aeea2876cf7fd8d3aa9dcf028f569df3f6e",
-      "origin": "ai"
+      "en_sha256": "bcf2114baa0cd78d7bde096f7e015aeea2876cf7fd8d3aa9dcf028f569df3f6e"
     },
     "dataList[id=9008902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Zatonięcia",
@@ -135,8 +130,7 @@
     "dataList[id=9008902].levelList[level=1].name": {
       "pl": "-- ... -.-",
       "kr_sha256": "ee35a5b3feda400bd342445f455b10b2f5473c1057e41b1b4c3183b97d62ddbb",
-      "en_sha256": "ee35a5b3feda400bd342445f455b10b2f5473c1057e41b1b4c3183b97d62ddbb",
-      "origin": "ai"
+      "en_sha256": "ee35a5b3feda400bd342445f455b10b2f5473c1057e41b1b4c3183b97d62ddbb"
     },
     "dataList[id=9008903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przywraca HP równe 40% zadanych obrażeń",
@@ -165,8 +159,7 @@
     "dataList[id=9008903].levelList[level=1].name": {
       "pl": "...- .",
       "kr_sha256": "98eb78e52be9862b74d30557b00d444d6022b90aa8b8e483720b195b53fa2ea2",
-      "en_sha256": "98eb78e52be9862b74d30557b00d444d6022b90aa8b8e483720b195b53fa2ea2",
-      "origin": "ai"
+      "en_sha256": "98eb78e52be9862b74d30557b00d444d6022b90aa8b8e483720b195b53fa2ea2"
     },
     "dataList[id=9009001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika Zatonięcia",
@@ -183,8 +176,7 @@
     "dataList[id=9009001].levelList[level=1].name": {
       "pl": "..-. .",
       "kr_sha256": "1709476a8e634237801571a6dd02fa3bc51b50727c4afd56ebfc494e9fd9e870",
-      "en_sha256": "1709476a8e634237801571a6dd02fa3bc51b50727c4afd56ebfc494e9fd9e870",
-      "origin": "ai"
+      "en_sha256": "1709476a8e634237801571a6dd02fa3bc51b50727c4afd56ebfc494e9fd9e870"
     },
     "dataList[id=9009002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika Zatonięcia",
@@ -207,8 +199,7 @@
     "dataList[id=9009002].levelList[level=1].name": {
       "pl": "..-. . --",
       "kr_sha256": "64d62df339fc42869356fe52db5c292dcffb33d27e9995ce16b29893d6de9f92",
-      "en_sha256": "64d62df339fc42869356fe52db5c292dcffb33d27e9995ce16b29893d6de9f92",
-      "origin": "ai"
+      "en_sha256": "64d62df339fc42869356fe52db5c292dcffb33d27e9995ce16b29893d6de9f92"
     },
     "dataList[id=9009003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przywraca HP równe 40% zadanych obrażeń",
@@ -237,8 +228,7 @@
     "dataList[id=9009003].levelList[level=1].name": {
       "pl": ".-.. -",
       "kr_sha256": "06124cfcc278a1a6448ba9b32a93a3ab324eddc47349d943279850d749387ca6",
-      "en_sha256": "06124cfcc278a1a6448ba9b32a93a3ab324eddc47349d943279850d749387ca6",
-      "origin": "ai"
+      "en_sha256": "06124cfcc278a1a6448ba9b32a93a3ab324eddc47349d943279850d749387ca6"
     },
     "dataList[id=9009101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przywraca HP równe 30% zadanych obrażeń",
@@ -273,8 +263,7 @@
     "dataList[id=9009101].levelList[level=1].name": {
       "pl": "-... .…",
       "kr_sha256": "522e5551e0ba7a199d9ea4e5a0e85601d7382562d122040098686f6e5ebc69df",
-      "en_sha256": "522e5551e0ba7a199d9ea4e5a0e85601d7382562d122040098686f6e5ebc69df",
-      "origin": "ai"
+      "en_sha256": "522e5551e0ba7a199d9ea4e5a0e85601d7382562d122040098686f6e5ebc69df"
     },
     "dataList[id=9009102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] przywraca HP równe 50% zadanych obrażeń",
@@ -297,8 +286,7 @@
     "dataList[id=9009102].levelList[level=1].name": {
       "pl": ".--- .",
       "kr_sha256": "92b6fc15dd1516c0d10e91e0374a286b7ddc767d2fe6b4d34527179a7bbbbe1c",
-      "en_sha256": "92b6fc15dd1516c0d10e91e0374a286b7ddc767d2fe6b4d34527179a7bbbbe1c",
-      "origin": "ai"
+      "en_sha256": "92b6fc15dd1516c0d10e91e0374a286b7ddc767d2fe6b4d34527179a7bbbbe1c"
     },
     "dataList[id=9009103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "kopiuje 1 z Efektów należących obecnie do celu; zyskuje skopiowany Efekt w następnej turze.\n(ograniczone do: Wzrost Mocy Ataku, Haste, Wzrost Obrażeń i <sprite name=\"Protection\"><color=#f8c200><u><link=\"Protection\">Ochrony</link></u></color>)",
@@ -321,17 +309,16 @@
     "dataList[id=9009103].levelList[level=1].name": {
       "pl": "-. .…",
       "kr_sha256": "8b12f2e27abdb18419d47a3ec9f050f9b95731c821e143afbb158f800fe339c4",
-      "en_sha256": "8b12f2e27abdb18419d47a3ec9f050f9b95731c821e143afbb158f800fe339c4",
-      "origin": "ai"
+      "en_sha256": "8b12f2e27abdb18419d47a3ec9f050f9b95731c821e143afbb158f800fe339c4"
     },
     "dataList[id=9009201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Wstrząsu",
+      "pl": "[OnSucceedAttack] nakłada 3 Drżenia",
       "kr_sha256": "f48cd5745a914acfda84ab4ab6806b56323e5b4aaa220c01aa26a1c329540dfa",
       "en_sha256": "d0f33de244fb95e0ae4a13e4e68a6a0d3fc8b6af766c2e66a5f4559115a247f7",
       "origin": "ai"
     },
     "dataList[id=9009201].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 Wstrząsu",
+      "pl": "[OnSucceedAttack] nakłada 3 Drżenia",
       "kr_sha256": "f48cd5745a914acfda84ab4ab6806b56323e5b4aaa220c01aa26a1c329540dfa",
       "en_sha256": "d0f33de244fb95e0ae4a13e4e68a6a0d3fc8b6af766c2e66a5f4559115a247f7",
       "origin": "ai"
@@ -339,11 +326,10 @@
     "dataList[id=9009201].levelList[level=1].name": {
       "pl": "-- . -.-",
       "kr_sha256": "537642ded33bfb31713665a00dd87c73558e29a640d62021e84d719b8107dca8",
-      "en_sha256": "537642ded33bfb31713665a00dd87c73558e29a640d62021e84d719b8107dca8",
-      "origin": "ai"
+      "en_sha256": "537642ded33bfb31713665a00dd87c73558e29a640d62021e84d719b8107dca8"
     },
     "dataList[id=9009202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Licznika Wstrząsu",
+      "pl": "[OnSucceedAttack] nakłada 4 Licznika Drżenia",
       "kr_sha256": "2575b9c31a0ab1a55ca32abb3a2a967bc2239316b51d8fa284d3051871ba84ea",
       "en_sha256": "2ca0e11a6a12d0d15c06bc71669932e48681830e088bef84815e2cdf98881e37",
       "origin": "ai"
@@ -357,17 +343,16 @@
     "dataList[id=9009202].levelList[level=1].name": {
       "pl": "-... .-",
       "kr_sha256": "44afd78ede8f445c4c80a8c1fd21fde22e0e574bf25ce019e432d75927bceff5",
-      "en_sha256": "44afd78ede8f445c4c80a8c1fd21fde22e0e574bf25ce019e432d75927bceff5",
-      "origin": "ai"
+      "en_sha256": "44afd78ede8f445c4c80a8c1fd21fde22e0e574bf25ce019e432d75927bceff5"
     },
     "dataList[id=9009203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] uruchamia Wyładowanie Wstrząsu",
+      "pl": "[OnSucceedAttack] uruchamia Wyładowanie Drżenia",
       "kr_sha256": "64cc48995e3107d11c01affb3271d248bdd3430bfb0ab32211c14e0c24f24d6a",
       "en_sha256": "f928f0ea310391d44d724554aeca288101e1d4cf8df9d6a09b51d3f45017c2f3",
       "origin": "ai"
     },
     "dataList[id=9009203].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zmniejsza Licznik Wstrząsu o 2",
+      "pl": "[OnSucceedAttack] zmniejsza Licznik Drżenia o 2",
       "kr_sha256": "bbb6d76f2a6891aed83b753907e551af1cc67af8bfc28530d9be051974453d2c",
       "en_sha256": "e4981ca800660fe607e0ab8451ad99fcfe985ce6af45cb5746fe8e1382efc05b",
       "origin": "ai"
@@ -379,7 +364,7 @@
       "origin": "ai"
     },
     "dataList[id=9009203].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada 10 Rozdarcia i 4 Licznika Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada 10 Rozerwania i 4 Licznika Rozerwania",
       "kr_sha256": "56fc3cafa046cc5b9ac9b414dea1cc4c01ba8dcfa23006596ce979314cf3a5fb",
       "en_sha256": "e99d62b383c1715642a41cd7c2d670769ebd1808a132ec041091eca391d43932",
       "origin": "ai"
@@ -387,11 +372,10 @@
     "dataList[id=9009203].levelList[level=1].name": {
       "pl": "-.-. ..-",
       "kr_sha256": "60ccee69031c754129b82e2c8c73f5ababce00c82f33a189d367807417c2263e",
-      "en_sha256": "60ccee69031c754129b82e2c8c73f5ababce00c82f33a189d367807417c2263e",
-      "origin": "ai"
+      "en_sha256": "60ccee69031c754129b82e2c8c73f5ababce00c82f33a189d367807417c2263e"
     },
     "dataList[id=9009204].levelList[level=1].desc": {
-      "pl": "[StartBattle] zyskuje 1 Ochrony za każde 2 Zbielałych sojuszników (nie licząc tej jednostki)\nprzy trafieniu, gdy ta jednostka ma Tarczę, nakłada 1 Wstrząsu na atakującego",
+      "pl": "[StartBattle] zyskuje 1 Ochrony za każde 2 Zbielałych sojuszników (nie licząc tej jednostki)\nprzy trafieniu, gdy ta jednostka ma Tarczę, nakłada 1 Drżenia na atakującego",
       "kr_sha256": "a99f011083feb9fb850254cf1297d1e9a734fb16047fe0b3e6366d971de948ef",
       "en_sha256": "37bab0741e42af689d436e779611d1d288ab63011494d2e6a68fc36278260334",
       "origin": "ai"
@@ -399,8 +383,7 @@
     "dataList[id=9009204].levelList[level=1].name": {
       "pl": ".--. .",
       "kr_sha256": "09b49665deb555f94931d1bf53b43af5bf282ae04847febe8701799cfa319e45",
-      "en_sha256": "09b49665deb555f94931d1bf53b43af5bf282ae04847febe8701799cfa319e45",
-      "origin": "ai"
+      "en_sha256": "09b49665deb555f94931d1bf53b43af5bf282ae04847febe8701799cfa319e45"
     },
     "dataList[id=9009301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Spadek Poziomu Obrony",
@@ -411,8 +394,7 @@
     "dataList[id=9009301].levelList[level=1].name": {
       "pl": "..-. .",
       "kr_sha256": "1709476a8e634237801571a6dd02fa3bc51b50727c4afd56ebfc494e9fd9e870",
-      "en_sha256": "1709476a8e634237801571a6dd02fa3bc51b50727c4afd56ebfc494e9fd9e870",
-      "origin": "ai"
+      "en_sha256": "1709476a8e634237801571a6dd02fa3bc51b50727c4afd56ebfc494e9fd9e870"
     },
     "dataList[id=9009302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Paraliżu",
@@ -435,8 +417,7 @@
     "dataList[id=9009302].levelList[level=1].name": {
       "pl": ".-.. .",
       "kr_sha256": "67a0252d4ee622400eea7f900382f4a2d29d7b5b2735d77a6a64f34d81bf8b51",
-      "en_sha256": "67a0252d4ee622400eea7f900382f4a2d29d7b5b2735d77a6a64f34d81bf8b51",
-      "origin": "ai"
+      "en_sha256": "67a0252d4ee622400eea7f900382f4a2d29d7b5b2735d77a6a64f34d81bf8b51"
     },
     "dataList[id=9009303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Spadek Poziomu Obrony",
@@ -465,8 +446,7 @@
     "dataList[id=9009303].levelList[level=1].name": {
       "pl": ".-.. .-",
       "kr_sha256": "954f9488f1c872fb5e7bf9381050bdf726cedebdd1c81b4a4eb3ed6bdd21d82e",
-      "en_sha256": "954f9488f1c872fb5e7bf9381050bdf726cedebdd1c81b4a4eb3ed6bdd21d82e",
-      "origin": "ai"
+      "en_sha256": "954f9488f1c872fb5e7bf9381050bdf726cedebdd1c81b4a4eb3ed6bdd21d82e"
     },
     "dataList[id=9009401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika Krwawienia",
@@ -489,8 +469,7 @@
     "dataList[id=9009401].levelList[level=1].name": {
       "pl": "--. . ...-",
       "kr_sha256": "333fc89c751b63d3b64f86afe7e7586b939902893b69efbaafc0ae578e5ce854",
-      "en_sha256": "333fc89c751b63d3b64f86afe7e7586b939902893b69efbaafc0ae578e5ce854",
-      "origin": "ai"
+      "en_sha256": "333fc89c751b63d3b64f86afe7e7586b939902893b69efbaafc0ae578e5ce854"
     },
     "dataList[id=9009402].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 Bladego Szumu",
@@ -513,8 +492,7 @@
     "dataList[id=9009402].levelList[level=1].name": {
       "pl": "...- …",
       "kr_sha256": "79fd7307ba20e3398b48012cac54f50707e737f0008ec4d59c28a67cda3c0e81",
-      "en_sha256": "79fd7307ba20e3398b48012cac54f50707e737f0008ec4d59c28a67cda3c0e81",
-      "origin": "ai"
+      "en_sha256": "79fd7307ba20e3398b48012cac54f50707e737f0008ec4d59c28a67cda3c0e81"
     },
     "dataList[id=9009403].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 Krwawienia w następnej turze",
@@ -537,8 +515,7 @@
     "dataList[id=9009403].levelList[level=1].name": {
       "pl": ".--. .... -",
       "kr_sha256": "2187d725c2d55fcad8812f41402f4ad45eaf80400e571570ede8567838f9c60a",
-      "en_sha256": "2187d725c2d55fcad8812f41402f4ad45eaf80400e571570ede8567838f9c60a",
-      "origin": "ai"
+      "en_sha256": "2187d725c2d55fcad8812f41402f4ad45eaf80400e571570ede8567838f9c60a"
     },
     "dataList[id=9009404].levelList[level=1].desc": {
       "pl": "przy trafieniu, gdy ta jednostka ma Tarczę, nakłada 1 Bladego Szumu na cel\n[EndBattle] jeżeli ta jednostka ma Tarczę, zyskuje 3 Oddechu w następnej turze",
@@ -549,8 +526,7 @@
     "dataList[id=9009404].levelList[level=1].name": {
       "pl": "-.- -",
       "kr_sha256": "3f7273b10a0ea7486e31b0df1434775b701756939633d519515ae4b1e45d49d2",
-      "en_sha256": "3f7273b10a0ea7486e31b0df1434775b701756939633d519515ae4b1e45d49d2",
-      "origin": "ai"
+      "en_sha256": "3f7273b10a0ea7486e31b0df1434775b701756939633d519515ae4b1e45d49d2"
     },
     "dataList[id=9009501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Wiązania w następnej turze",
@@ -567,8 +543,7 @@
     "dataList[id=9009501].levelList[level=1].name": {
       "pl": ".--. -",
       "kr_sha256": "f1d4efe77d6eea74e036918a9e9ce58455862ed48bc9bd423a62e3b4886c87b0",
-      "en_sha256": "f1d4efe77d6eea74e036918a9e9ce58455862ed48bc9bd423a62e3b4886c87b0",
-      "origin": "ai"
+      "en_sha256": "f1d4efe77d6eea74e036918a9e9ce58455862ed48bc9bd423a62e3b4886c87b0"
     },
     "dataList[id=9009502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 Paraliżu w następnej turze",
@@ -597,8 +572,7 @@
     "dataList[id=9009502].levelList[level=1].name": {
       "pl": ".-.. - ..-",
       "kr_sha256": "0ede1a42954c8c93f977b1efd6a8ec67bf05b755f24fdcdfb35c02c02ed9e9a1",
-      "en_sha256": "0ede1a42954c8c93f977b1efd6a8ec67bf05b755f24fdcdfb35c02c02ed9e9a1",
-      "origin": "ai"
+      "en_sha256": "0ede1a42954c8c93f977b1efd6a8ec67bf05b755f24fdcdfb35c02c02ed9e9a1"
     },
     "dataList[id=9009503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 2 Ochrony",
@@ -633,8 +607,7 @@
     "dataList[id=9009503].levelList[level=1].name": {
       "pl": "-- .... -",
       "kr_sha256": "6747776cf5008f3945c0177ad4418cc98af5f871b705ace20f6d21e5ddbee2ee",
-      "en_sha256": "6747776cf5008f3945c0177ad4418cc98af5f871b705ace20f6d21e5ddbee2ee",
-      "origin": "ai"
+      "en_sha256": "6747776cf5008f3945c0177ad4418cc98af5f871b705ace20f6d21e5ddbee2ee"
     },
     "dataList[id=9009504].levelList[level=1].desc": {
       "pl": "[WhenUse] zyskuje 2 Ochrony\nprzy trafieniu, gdy ta jednostka ma Tarczę, nakłada 1 Bladego Szumu na cel\n[EndBattle] przywraca HP równe (pozostałe HP Tarczy x 2).",
@@ -645,8 +618,7 @@
     "dataList[id=9009504].levelList[level=1].name": {
       "pl": "-.- ..",
       "kr_sha256": "d8663c78f0fd7ad95583b5d0ffebd943539e7b2bd30d242d9e3d7040c8c83be0",
-      "en_sha256": "d8663c78f0fd7ad95583b5d0ffebd943539e7b2bd30d242d9e3d7040c8c83be0",
-      "origin": "ai"
+      "en_sha256": "d8663c78f0fd7ad95583b5d0ffebd943539e7b2bd30d242d9e3d7040c8c83be0"
     },
     "dataList[id=9009601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] nakłada 1 Paraliżu w następnej turze",
@@ -655,10 +627,9 @@
       "origin": "ai"
     },
     "dataList[id=9009601].levelList[level=1].name": {
-      "pl": "Prosto w Solarny Splot",
+      "pl": "Prosto w splot słoneczny",
       "kr_sha256": "2ae4a27b4748b77f365e4b8715c4307126179c48382aafe412e38a2dc9cabcb7",
-      "en_sha256": "e0da64f9a66e2673e3945ad9a5d1047ab1bf2ce357303f962909400a0e320450",
-      "origin": "ai"
+      "en_sha256": "e0da64f9a66e2673e3945ad9a5d1047ab1bf2ce357303f962909400a0e320450"
     },
     "dataList[id=9009602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Wiązania w następnej turze",
@@ -681,8 +652,7 @@
     "dataList[id=9009602].levelList[level=1].name": {
       "pl": "Pamiętamy!",
       "kr_sha256": "b430ecccc16b04df5e020fcf015ef32ea262353e9125313c8ff5b76d712e3b91",
-      "en_sha256": "5876317022874c76f748e8c9016bf590dd1fe655c7c395f78e0698f485665b9c",
-      "origin": "ai"
+      "en_sha256": "5876317022874c76f748e8c9016bf590dd1fe655c7c395f78e0698f485665b9c"
     },
     "dataList[id=9009603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] nakłada 1 Spadek Mocy Ataku w następnej turze",
@@ -697,10 +667,9 @@
       "origin": "ai"
     },
     "dataList[id=9009603].levelList[level=1].name": {
-      "pl": "Rozbicie Czaszki",
+      "pl": "Miażdżenie czaszki",
       "kr_sha256": "0f6d000fabc0ece068a96afaf54f67831b47e0765b7d28ea1bf42030838b3169",
-      "en_sha256": "8efedbd30460ccc826ca29fc65ac146da1cea9f58ab0ca50a6bd93582740515d",
-      "origin": "ai"
+      "en_sha256": "8efedbd30460ccc826ca29fc65ac146da1cea9f58ab0ca50a6bd93582740515d"
     },
     "dataList[id=9009604].levelList[level=1].desc": {
       "pl": "[EndBattle] jeżeli ta jednostka ma Tarczę, zyskuje 1 Wzrost Mocy Ataku w następnej turze",
@@ -709,10 +678,9 @@
       "origin": "ai"
     },
     "dataList[id=9009604].levelList[level=1].name": {
-      "pl": "Gotów do Zapisu",
+      "pl": "Gotowi do wyrycia",
       "kr_sha256": "7a1045f3316997bb52d0dfba742783cff02b969ecf3e7cc3640ceaa8309bcaf3",
-      "en_sha256": "fd532da5ad674be42a959c47c0165ed5497d1b3439f9a380e5f64c78052845c1",
-      "origin": "ai"
+      "en_sha256": "fd532da5ad674be42a959c47c0165ed5497d1b3439f9a380e5f64c78052845c1"
     },
     "dataList[id=9009605].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Paraliżu w następnej turze",
@@ -721,7 +689,7 @@
       "origin": "ai"
     },
     "dataList[id=9009605].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackTail] podnosi Próg Oszołomienia o 8",
+      "pl": "[OnSucceedAttackTail] podnosi Próg Przełamania o 8",
       "kr_sha256": "168dfea1ec3aa950fc06947ed1f0ac853d7cc5a1a1ee1b04e869218651f517f0",
       "en_sha256": "dc276a8a5afe2f27e8996708b083bc750c983898564bf2eaec25bcae1152e33f",
       "origin": "ai"
@@ -733,13 +701,12 @@
       "origin": "ai"
     },
     "dataList[id=9009605].levelList[level=1].name": {
-      "pl": "Zemsta",
+      "pl": "Odwet",
       "kr_sha256": "808288a75656d34867bdc260e5f3b8bfc53074f46dd0cfaea6ed5c01481ebc55",
-      "en_sha256": "f67321dac096b3ad1e49b55231663e26f3f9d96efafe79d75719a6eb72fc5caa",
-      "origin": "ai"
+      "en_sha256": "f67321dac096b3ad1e49b55231663e26f3f9d96efafe79d75719a6eb72fc5caa"
     },
     "dataList[id=9009606].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 30",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 30",
       "kr_sha256": "06585a6576c2e18d9043b2c7d3147f6b9ab49f41334991c3280c06cf2757d412",
       "en_sha256": "f5f51e61f73b8ab005884a4846c435c368cf5f39e7a773b77aeb2c6cbb7b3f4b",
       "origin": "ai"
@@ -757,10 +724,9 @@
       "origin": "ai"
     },
     "dataList[id=9009606].levelList[level=1].name": {
-      "pl": "Wielokrotna Zemsta",
+      "pl": "Oddać z nawiązką",
       "kr_sha256": "7403d4a9fc1db23096cf3091775d3c8e9c32f22decc803933cc8bae01c1ddcb6",
-      "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de",
-      "origin": "ai"
+      "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de"
     },
     "dataList[id=9009701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] nakłada 1 Paraliżu w następnej turze",
@@ -769,10 +735,9 @@
       "origin": "ai"
     },
     "dataList[id=9009701].levelList[level=1].name": {
-      "pl": "Prosto w Solarny Splot",
+      "pl": "Prosto w splot słoneczny",
       "kr_sha256": "2ae4a27b4748b77f365e4b8715c4307126179c48382aafe412e38a2dc9cabcb7",
-      "en_sha256": "e0da64f9a66e2673e3945ad9a5d1047ab1bf2ce357303f962909400a0e320450",
-      "origin": "ai"
+      "en_sha256": "e0da64f9a66e2673e3945ad9a5d1047ab1bf2ce357303f962909400a0e320450"
     },
     "dataList[id=9009702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Spadek Obrażeń w następnej turze",
@@ -793,10 +758,9 @@
       "origin": "ai"
     },
     "dataList[id=9009702].levelList[level=1].name": {
-      "pl": "Wyryj Ich Grzechy!",
+      "pl": "Wyryjcie to!",
       "kr_sha256": "11d30b87ad1f19c0e6a2a480e6030cf40c8892c18a7b6aa2658087d4fc35f002",
-      "en_sha256": "ef374579269252a9f58e8c63abcf2bf874bf6b9a10b3f63997fa60cdceb123dd",
-      "origin": "ai"
+      "en_sha256": "ef374579269252a9f58e8c63abcf2bf874bf6b9a10b3f63997fa60cdceb123dd"
     },
     "dataList[id=9009703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] nakłada 1 Osłabienia Monet Plus w następnej turze",
@@ -811,10 +775,9 @@
       "origin": "ai"
     },
     "dataList[id=9009703].levelList[level=1].name": {
-      "pl": "Rozbijanie Czaszki",
+      "pl": "Rozsadzenie czaszki",
       "kr_sha256": "776a8ebc2179f1fcffcf344b73031d81ab5e248d85e8c983ab389211f982907a",
-      "en_sha256": "b7e9521ae8bb3dfefc96d295faa7429cad221629185a83726d2f9f52cb4e3420",
-      "origin": "ai"
+      "en_sha256": "b7e9521ae8bb3dfefc96d295faa7429cad221629185a83726d2f9f52cb4e3420"
     },
     "dataList[id=9009704].levelList[level=1].desc": {
       "pl": "jeżeli Tarcza tej jednostki została całkowicie wyczerpana, zyskuje 1 Wzrost Mocy Ataku w następnej turze",
@@ -823,10 +786,9 @@
       "origin": "ai"
     },
     "dataList[id=9009704].levelList[level=1].name": {
-      "pl": "Gotów do Zapisu",
+      "pl": "Gotowi do wyrycia",
       "kr_sha256": "7a1045f3316997bb52d0dfba742783cff02b969ecf3e7cc3640ceaa8309bcaf3",
-      "en_sha256": "fd532da5ad674be42a959c47c0165ed5497d1b3439f9a380e5f64c78052845c1",
-      "origin": "ai"
+      "en_sha256": "fd532da5ad674be42a959c47c0165ed5497d1b3439f9a380e5f64c78052845c1"
     },
     "dataList[id=9009705].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Paraliżu w następnej turze",
@@ -835,7 +797,7 @@
       "origin": "ai"
     },
     "dataList[id=9009705].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttackTail] podnosi Próg Oszołomienia o 8",
+      "pl": "[OnSucceedAttackTail] podnosi Próg Przełamania o 8",
       "kr_sha256": "168dfea1ec3aa950fc06947ed1f0ac853d7cc5a1a1ee1b04e869218651f517f0",
       "en_sha256": "dc276a8a5afe2f27e8996708b083bc750c983898564bf2eaec25bcae1152e33f",
       "origin": "ai"
@@ -847,13 +809,12 @@
       "origin": "ai"
     },
     "dataList[id=9009705].levelList[level=1].name": {
-      "pl": "Zemsta",
+      "pl": "Odwet",
       "kr_sha256": "808288a75656d34867bdc260e5f3b8bfc53074f46dd0cfaea6ed5c01481ebc55",
-      "en_sha256": "f67321dac096b3ad1e49b55231663e26f3f9d96efafe79d75719a6eb72fc5caa",
-      "origin": "ai"
+      "en_sha256": "f67321dac096b3ad1e49b55231663e26f3f9d96efafe79d75719a6eb72fc5caa"
     },
     "dataList[id=9009706].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] podnosi Próg Oszołomienia o 30",
+      "pl": "[OnSucceedAttack] podnosi Próg Przełamania o 30",
       "kr_sha256": "06585a6576c2e18d9043b2c7d3147f6b9ab49f41334991c3280c06cf2757d412",
       "en_sha256": "f5f51e61f73b8ab005884a4846c435c368cf5f39e7a773b77aeb2c6cbb7b3f4b",
       "origin": "ai"
@@ -871,10 +832,9 @@
       "origin": "ai"
     },
     "dataList[id=9009706].levelList[level=1].name": {
-      "pl": "Wielokrotna Zemsta",
+      "pl": "Oddać z nawiązką",
       "kr_sha256": "7403d4a9fc1db23096cf3091775d3c8e9c32f22decc803933cc8bae01c1ddcb6",
-      "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de",
-      "origin": "ai"
+      "en_sha256": "cb25a2398d7d56e0cc3329858a2ce3722244d21b7037eb94f437a9c1f666a6de"
     }
   }
 }

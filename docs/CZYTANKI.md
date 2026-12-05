@@ -13,6 +13,8 @@ Decyzja o układzie: [DECYZJE.md](DECYZJE.md) D-07.
 | **Plik ID (Identity)** | `tools/build_profiles.py` | jeden plik na Grzesznika: akta, katalog Identity, profile z liczbami, umiejętnościami, pasywkami i kwestiami | **prototyp** — `czytanki/plik_ID_EN`, `czytanki/plik_ID_KR`, `czytanki/plik_ID_PL` (PL + fallback EN) |
 | **E.G.O** | `tools/build_ego.py` | jeden plik na Grzesznika: karty E.G.O (Przebudzenie/Erozja/warianty sezonowe, statystyki per Uptie, opisy monet), pasywki z wymaganiami, kwestie E.G.O | **prototyp** — `czytanki/plik_EGO_PL` (PL + fallback EN, 12 plików) |
 | **Historie Grzeszników (ID Stories)** | `tools/build_idstories.py` | jeden plik na Grzesznika: wszystkie Historie Tożsamości (`StoryData/P*`, Teatr Opowieści) jako dialog w układzie fabuły | **prototyp** — `czytanki/historie_ID_PL` (PL + fallback EN, 12 plików + spis) |
+| **Plik META** | `tools/build_meta.py` | elementy spoza głównych grup: Dary E.G.O, Notatki Dantego, piosenki, samouczki… (E-020) | `czytanki/plik_META_PL` (6 plików) |
+| **Deploymenty** | `tools/build_deployments.py` | przeciwnicy etapów: fale i karty jednostek (E-021) | `czytanki/deployment_PL` (32 pliki) |
 | **Miasto (lore)** | planowane | słowniczek pojęć: Skrzydła, Dystrykty, Palce… | planowane |
 
 Każda Czytanka ma wersję **EN** lub **KR** od razu, a później **PL** (z
@@ -75,6 +77,9 @@ Liczby pochodzą z tabel `StaticData` (lustro OpenLethe, tylko lokalnie — D-06
 opisy z `Localize`. Kolejne ulepszenia nadpisują tylko zmienione pola, więc
 narzędzie składa je kumulatywnie i pokazuje tylko wiersze, w których coś się
 zmienia.
+„Przynależność” to nazwy z `UnitKeyword_<KOD>` (np. Jurodiwi, Stowarzyszenie
+Seven) zamiast surowych kodów `associationList`; kod bez wpisu `X_CORP` →
+„Korp. X” (E-101).
 
 ## Układ pliku E.G.O
 
@@ -224,7 +229,11 @@ zbiera teksty spoza fabuły, kart Tożsamości i kart E.G.O:
 
 * `01_teksty_z_misji_PL` — teksty tutoriali bojowych pogrupowane po etapach
   (`Etap 0-1 · …` z tytułami z `StageNode`; źródła `TutorialRenewalDesc`
-  i `TutorialRenewalMainUIDesc` [fragment `tuto_10108`]), poradniki poza
+  i `TutorialRenewalMainUIDesc` [fragment `tuto_10108`]; kolejność z danych
+  gry, tytuły paneli `*_title` pogrubione, okienka `*_popup_*`; loch 1-11
+  z podtytułami „Spotkanie N · Anomalia” wg skryptu walki
+  `stageScriptList: TutorialRenewal_1_11_<Skrypt>` w `battle-ab` — E-095),
+  poradniki poza
   misjami (Lochy Wydobywcze, lobby, Lustrzane Lochy, przegląd Tożsamości
   i E.G.O), wskazówki w walce (`BattleHint*`) i okna pop-up tutoriali
   (`TutorialPopUpDesc`);
@@ -249,9 +258,16 @@ tutoriali).
 ## „Deploymenty” — przeciwnicy etapów (E-021)
 
 Piąta seria (`tools/build_deployments.py` → `czytanki/deployment_PL`,
-31 plików + spis; wzór SRW `srwy_mission_deployments.md`) — dla **każdego
-etapu** lista fal przeciwników i pełne karty tych jednostek (dane celowo się
-powtarzają między etapami):
+31 plików + spis; wzór SRW `srwy_mission_deployments.md`) — **chronologicznie**
+(E-105, polecenie właściciela): każde spotkanie (etap fabularny, walka lochu,
+walka po wyborze w wydarzeniu, spotkanie z Anomalią) — lista fal, a zaraz pod
+nią pełne karty jednostek, które **w tym pliku (Canto/części) pojawiają się po
+raz pierwszy**; przy kolejnych spotkaniach tylko odsyłacz „*Opis przy
+wcześniejszym spotkaniu: …*”. Wydarzenia wplecione w miejscu wystąpienia. Na
+karcie „Wystąpienia w tej części: ×N w M spotkaniach (poz. …)” — suma z całego
+pliku. Jednostka o innym id, ale z identyczną kartą jak już opisana, liczy się
+jako ta sama; ta sama nazwa z innymi danymi (statystyki, umiejętności) ma
+własną kartę „Nazwa (wariant N)”, tak też w liniach fal:
 
 * pliki grupują etapy według kolejności fabuły, jak seria `fabula_PL`
   (Prolog → Canto I–X → Intervallo → Noce Walpurgii → inne wydarzenia →
@@ -261,9 +277,34 @@ powtarzają między etapami):
   `TutorialRenewal_C_N` z E-025; etapy czysto fabularne jak 1-1 nie mają
   wiersza i nie renderują się wcale), uzupełniająco `battle-ab` — jego id NIE
   są id misji (podrozdział + porządkowy numer spotkania): pliki wydarzeń
-  przypisywane po id etapu jak dotąd, rozdziały główne tylko zakotwiczone
-  skryptem (Loch D-02 = etap 1-11 jako „Spotkanie N”), reszta → sekcja
-  „Spotkania z Anomalią — Canto N” na końcu pliku rozdziału (E-025);
+  przypisywane po id etapu jak dotąd (poza wierszami będącymi wyłącznie
+  węzłami map lochów);
+* lochy (E-099): mapy `dungeonMap` (piętra → sektory → węzły) z walkami
+  `battle-dungeon` (węzły `battle`/`hard_battle` — zwykli przeciwnicy) i
+  `battle-ab` (`ab_battle`/`hard_ab_battle`/`boss`). Etap lochu:
+  `entranceStory` `S<rozdział><nr>B` z tabeli `dungeon` (1-11, 2-19, 3-22,
+  4-54, 5-39, 8-20), jedyny etap części pliku mapy (7-36) albo etap
+  wydarzenia z miejscem „…던전” (5.5-12, 6.5-15); lochy wydarzeń bez etapu
+  → osobny blok „### <nazwa z `DungeonName_Event`>” w części. W etapie:
+  „Loch — walki” — „Spotkanie N · Walka / Trudna walka / Walka z Anomalią /
+  Walka z bossem (piętro, sektor; ścieżka i z n)” z nazwą pomieszczenia
+  (`DungeonNode*`) i falami, pod każdą walką karty nowych przeciwników.
+  Sektor, którego węzły łączą się ze sobą, to łańcuch (bez „ścieżki”).
+  Wydarzenia fabularne lochu (E-100): węzły `event` w kolejności mapy jako
+  „Wydarzenie · <nazwa> (piętro, sektor; ścieżka)” — struktura z
+  `abnormality-event` (`EVENT`: `actionEvent.eachOptionList`, `COIN_EVENT`:
+  `personalityEvent.eventResults`), tekst `EVENT` z `ActionEvents*` (`name`,
+  zapowiedź `subDesc`, `desc`, „Wybór N: `message`”, wyniki `result[]` — kilka
+  = „Wynik 1/2…” wariantów losowych), `COIN_EVENT` z `AbEvents*` jak punkty
+  wyboru (z Sukces/Porażka). Bez `messageDesc` (opis efektu), bez id;
+  robocze notatki z Hangul pomijane. Dalsze wydarzenia (`nextEventID`) —
+  „<nazwa> — ciąg dalszy (po wyborze „…” / po sukcesie / po porażce)”, każde
+  raz; walki uruchamiane wyborem (`nextBattleID` w `battle-dungeon`,
+  `battle-ab` lub `battle-story`) — „Walka po tym wyborze:” z falami i
+  kartami nowych przeciwników, a wiersze `battle-ab` znikają z pul
+  „Spotkania z Anomalią”.
+  Spotkania z Anomaliami rozdziałów głównych spoza map → sekcja „Spotkania
+  z Anomalią — Canto N” na końcu pliku rozdziału (E-025);
 * karty bez technicznych identyfikatorów (E-023): nagłówki „Nazwa” zamiast
   „Nazwa — id NNN”; statystyki (poziom, HP z przyrostem, szybkość, sloty
   akcji, progi oszołomienia, poczytalność z progami Niskiego
@@ -271,8 +312,34 @@ powtarzają między etapami):
   Morale i Paniki, opis, umiejętności (grzech/typ/moc bazowa/moc
   monety/monety/cele per poziom; nazwy PL po E-022, także z
   `Skills_Tutorial`; „(bez nazwy)” gdy danych brak), pasywki wymieniane
-  tylko gdy istnieją (bez pustych sekcji); Anomalie z częściami
+  tylko gdy istnieją (bez pustych sekcji; E-101: bez pasywek z roboczymi
+  notatkami KR „나오면 안되는 텍스트 (번역 x)”/„(미사용 패시브)”, których gra nie
+  pokazuje); Anomalie z częściami
   (per część HP/odporności/opis/umiejętności);
+* punkty wyboru (E-096, E-099): pod opisem Anomalii sekcja „Punkty wyboru
+  (wydarzenia wyboru)” — fabularne wydarzenia `AbEvents*`, **tylko
+  narracja** (decyzja właściciela E-099): zapowiedź `prevDesc`, tekst
+  `eventDesc` zwykłymi akapitami (bez cytatu „>”), `behaveDesc`,
+  sukces/porażka; bez id technicznych i bez komunikatów efektów
+  (`AbEventsResultLog*` nie trafia do Czytanki). `{0}` (Grzesznik wybrany do
+  testu) → „Grzesznik” bez imienia: „Grzesznik {0}”/„Grzesznika {0}” → samo
+  słowo, samodzielne `{0}` odmieniane heurystycznie (mianownik po granicy
+  zdania/spójniku, celownik/miejscownik po przyimkach i czasownikach z
+  listy, inaczej dopełniacz = biernik). Indeks: `abnormalityEventList`
+  wiersza walki (`battle-ab`,
+  `battle-story`), wydarzenie → jednostka `id // 100` (lub `// 10000`),
+  inaczej pierwsza Anomalia walki; wydarzenia bez wiersza walki (wycięte,
+  np. 800102 z zapowiedzią „백설 선택지 2 뜰 예정”) się nie renderują.
+  E-102: lista walki miesza dwa rodzaje wydarzeń — typ z `abnormality-event`
+  (`eventType`; wiersze `personalityEvent` bez typu = `COIN_EVENT`):
+  `COIN_EVENT` z `AbEvents*` jak wyżej, `EVENT` z `ActionEvents*` (`desc`,
+  „Wybór N: `message`”, wyniki `result[]`) z zapowiedzią `prevDesc` z
+  `AbEvents*` (np. Canto I, Kalendarz Zagłady: „Jest wiele sposobów, by
+  kogoś uspokoić”). Ciągi dalsze (`nextEventID`, także 2 → 3 …) wplecione
+  pod wydarzeniem jak w lochach (wspólne `_chain_lines`), nie jako osobne
+  punkty wyboru; nazwa z pierwszego ogniwa z sensowną nazwą (bez Hangul,
+  CamelCase, „-” i nazwy jednostki), notatki „UNUSED TEXT”/„NIEUŻYWANY
+  TEKST” pomijane;
 * pule jednostek: tabele StaticData `enemy` i `abnormality-unit` poza
   proceduralnymi Lustrzanymi Lochami (`mirrordungeon*`, `schema-craft`,
   `shadowenemy`); jednostki nieoczekujące w żadnym etapie lądują w puli na
@@ -292,34 +359,24 @@ powtarzają między etapami):
 
 ```sh
 python tools/story_index.py                       # index/ → wiedza/indeks_fabuly.json
-python tools/build_reading.py --lang en           # → czytanki/fabula_EN/
-python tools/build_reading.py --lang kr           # → czytanki/fabula_KR/
-python tools/build_profiles.py --lang en          # → czytanki/plik_ID_EN/
-python tools/build_profiles.py --lang kr          # → czytanki/plik_ID_KR/
-python tools/build_meta.py --lang en              # → czytanki/plik_META_EN/
-python tools/build_meta.py --lang kr              # → czytanki/plik_META_KR/
+python tools/build_czytanki.py --jezyki en kr     # → czytanki/{fabula,plik_ID}_{EN,KR}/
 ```
 
-Domyślnym wejściem jest `index/` ([INDEX_FORMAT.md](INDEX_FORMAT.md)); można
-podać inny katalog lub ZIP zbieracza jako argument.
+W Gicie są wersje EN/KR tylko fabuły i pliku ID; pozostałe serie istnieją
+wyłącznie po polsku. Wejściem EN/KR jest `index/` ([INDEX_FORMAT.md](INDEX_FORMAT.md)).
 
-Wersje PL buduje się ze snapshotu `Lang/Polski` (paczka produkcyjna,
-fallback EN wbudowany per wpis) podanego jako katalog z podkatalogami
-`pl/`, `en/`, `kr/`:
+Wszystkie serie PL (sześć: fabuła, plik ID, E.G.O, META, Historie
+Grzeszników, deploymenty) buduje **jedno polecenie** (E-088):
 
 ```sh
-# 1) rozpakuj paczkę produkcyjną do podkatalogu pl/ snapshotu:
-python tools/build_lang.py --unpack-to local/lang_pl_v3
-#    (LimbusCompany_Data/Lang/Polski → local/cz_snapshot/pl)
-# 2) uzupełnij brakujące tabele kopiami z index/localize/en (fallback EN),
-#    zachowując podkatalogi (np. EGOVoiceDig/);
-# 3) zbuduj wszystkie trzy serie PL:
-python tools/build_reading.py  local/cz_snapshot --lang pl   # → czytanki/fabula_PL/
-python tools/build_profiles.py index/static-data local/cz_snapshot --lang pl  # → czytanki/plik_ID_PL/
-python tools/build_ego.py      index/static-data local/cz_snapshot --lang pl  # → czytanki/plik_EGO_PL/
-python tools/build_meta.py     local/cz_snapshot --lang pl   # → czytanki/plik_META_PL/ + deployment_PL/
+python tools/build_czytanki.py                                        # 6 serii PL
+python tools/build_czytanki.py --zip dist/LCB_Czytanki_PL_<data>_vN.zip  # + archiwum do wydania
+python tools/build_czytanki.py --jezyki en kr                         # fabuła i plik ID EN/KR
 ```
 
-Snapshot (`local/cz_snapshot/`) i rozpakowana paczka
-(`local/lang_pl_v3/`) są w pełni regenerowalne i nie trafiają do Git
-(zignorowane w `.gitignore`).
+Narzędzie buduje paczkę `Lang/Polski` z repozytorium (`build_lang.py
+--unpack-to`, fallback EN wbudowany per wpis), składa z niej snapshot
+`build/czytanki/snapshot/{pl,en,kr}` (ignorowany, w pełni regenerowalny;
+`en`/`kr` = kopie `index/localize`) i uruchamia buildery serii zawsze z
+jawnymi argumentami (wywołanie buildera bez argumentów pisze serię EN).
+Dawny ręczny snapshot `local/cz_snapshot/` nie jest już potrzebny.

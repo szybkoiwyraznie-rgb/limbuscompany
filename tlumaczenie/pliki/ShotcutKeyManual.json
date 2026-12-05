@@ -37,19 +37,19 @@
       "origin": "ai"
     },
     "dataList[id=shotcutKeyManual_mirror_dungeon_cancel_select_node].content": {
-      "pl": "[Lustrzane Lochy] Odwołaj wybór Węzła",
+      "pl": "[Lochy Lustra] Odwołaj wybór Węzła",
       "kr_sha256": "01ba1158a13ca38572d2d74c913c629ee428d8275b22b9d8f4d50fa4a4a334ad",
       "en_sha256": "9f4fa139b3fc25c124b12b06f6d7aa94d11ceca45b6568eb7a79b08cd4d86b70",
       "origin": "ai"
     },
     "dataList[id=shotcutKeyManual_mirror_dungeon_move_node].content": {
-      "pl": "[Lustrzane Lochy] Wybierz kolejny Węzeł",
+      "pl": "[Lochy Lustra] Wybierz kolejny Węzeł",
       "kr_sha256": "eeeb31ea725e2edcc20f8354ac4eeb0112a3a3b031ec1aae67520be15ad8a2fa",
       "en_sha256": "4ab2603483efca3dc8ecf1eade4c65aa6727c6fd2446a606b9835f946b676b1b",
       "origin": "ai"
     },
     "dataList[id=shotcutKeyManual_mirror_dungeon_side_move].content": {
-      "pl": "[Lustrzane Lochy] Przesuń kamerę w lewo i prawo",
+      "pl": "[Lochy Lustra] Przesuń kamerę w lewo i prawo",
       "kr_sha256": "85eb1d494115ce6da8be89af449501197d483abde6f39ab11630e43dda86b38b",
       "en_sha256": "77b8ab992bef4c0a876ab797fdf1d934b821f23ea1f4b751b498161ac79daccb",
       "origin": "ai"

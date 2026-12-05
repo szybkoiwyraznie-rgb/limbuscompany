@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endured).
+- **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
 ## Akta więźnia
@@ -45,21 +45,19 @@
 
 ### 0 LCB 수감자 — 돈키호테
 
-> 돈키호테의 첫번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 0                                                      |
-| Sezon                     | 0                                                      |
-| HP                        | 66 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                     |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 0                                                |
+| Sezon                     | 0                                                |
+| HP                        | 66 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 찌르기
 
@@ -146,21 +144,19 @@ Moneta 3: [적중시] 출혈 횟수 2 부여
 
 ### 000 W사 3등급 정리 요원 — 돈키호테
 
-> 돈키호테의 두번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 73 (+2,51 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom −1                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | W_Corp                                                 |
-| Słowa kluczowe            | 충전, 파열                                             |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 73 (+2,51 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom −1                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | W사                                              |
+| Słowa kluczowe            | 충전, 파열                                       |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 절단
 
@@ -254,21 +250,19 @@ Moneta 5: [앞면 적중시] 파열 5 부여
 
 ### 00 남부 시 협회 5과 부장 — 돈키호테
 
-> 돈키호테의 세번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 0                                                      |
-| HP                        | 69 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom −4                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 80% / 60%                                              |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | Shi                                                    |
-| Słowa kluczowe            | 호흡                                                   |
-| Data aktualizacji         | 20230227                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 0                                                |
+| HP                        | 69 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom −4                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 80% / 60%                                        |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | 시 협회                                          |
+| Słowa kluczowe            | 호흡                                             |
+| Data aktualizacji         | 20230227                                         |
 
 #### Umiejętność 1 (×3): 숨고르기
 
@@ -361,21 +355,19 @@ Moneta 2: [적중시] 다음 턴에 신속 3 얻음
 
 ### 00 N사 중간 망치 — 돈키호테
 
-> 돈키호테의 네번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 1                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                  |
-| Poziom obrony             | poziom +1                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                  |
-| Słowa kluczowe            | 진동, 출혈                                             |
-| Data aktualizacji         | 20230504                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 1                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
+| Poziom obrony             | poziom +1                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | N사, N사 광신도                                  |
+| Słowa kluczowe            | 진동, 출혈                                       |
+| Data aktualizacji         | 20230504                                         |
 
 #### Umiejętność 1 (×3): 올곧은 정화
 
@@ -481,21 +473,19 @@ Moneta 3: [적중시] 진동 횟수 1 증가
 
 ### 000 남부 섕크 협회 5과 부장 — 돈키호테
 
-> 돈키호테의 다섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 72 (+2,28 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Cinq                                                   |
-| Słowa kluczowe            | —                                                      |
-| Data aktualizacji         | 20230720                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 72 (+2,28 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | 섕크 협회                                        |
+| Słowa kluczowe            | —                                                |
+| Data aktualizacji         | 20230720                                         |
 
 #### Umiejętność 1 (×3): 르미즈
 
@@ -599,21 +589,19 @@ Moneta 2: [적 처치 시] 자신의 정신력 15 회복
 
 ### 000 중지 작은 아우 — 돈키호테
 
-> 돈키호테의 여섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 3                                                      |
-| HP                        | 86 (+2,96 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +5                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×1 (Normal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50% / 20%                                              |
-| Grzech wyróżniony         | 질투                                                   |
-| Przynależność             | Middle_Finger                                          |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20231123                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 3                                                |
+| HP                        | 86 (+2,96 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +5                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 50% / 20%                                        |
+| Grzech wyróżniony         | 질투                                             |
+| Przynależność             | 중지                                             |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20231123                                         |
 
 #### Umiejętność 1 (×3): 장부 확인
 
@@ -764,21 +752,19 @@ Moneta 4: [공격 종료시] 대상이 사망하면 정신력이 가장 낮은 �
 
 ### 00 로보토미 E.G.O:: 초롱 — 돈키호테
 
-> 돈키호테의 일곱번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | wydarzenie 9102                                        |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +4                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 50% / 20%                                              |
-| Grzech wyróżniony         | 질투                                                   |
-| Przynależność             | L_Corp                                                 |
-| Słowa kluczowe            | 파열                                                   |
-| Data aktualizacji         | 20240111                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | wydarzenie 9102                                  |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +4                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 50% / 20%                                        |
+| Grzech wyróżniony         | 질투                                             |
+| Przynależność             | L Corp.                                          |
+| Słowa kluczowe            | 파열                                             |
+| Data aktualizacji         | 20240111                                         |
 
 #### Umiejętność 1 (×3): 씹어주겠네!
 
@@ -906,21 +892,19 @@ Moneta 3: 자신의 체력이 최대 체력의 50% 미만이면 코인 1회 재�
 
 ### 00 검계 살수 — 돈키호테
 
-> 돈키호테의 여덟번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 00                                                     |
-| Sezon                     | 3                                                      |
-| HP                        | 73 (+2,4 za poziom)                                    |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                  |
-| Poziom obrony             | poziom −2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×1 (Normal), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Blade_Lineage                                          |
-| Słowa kluczowe            | 호흡                                                   |
-| Data aktualizacji         | 20240222                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 00                                               |
+| Sezon                     | 3                                                |
+| HP                        | 73 (+2,4 za poziom)                              |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
+| Poziom obrony             | poziom −2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | 검계                                             |
+| Słowa kluczowe            | 호흡                                             |
+| Data aktualizacji         | 20240222                                         |
 
 #### Umiejętność 1 (×3): 발검
 
@@ -1044,21 +1028,19 @@ Moneta 3: [공격 종료시] 대상이 사망했으면, 자신과 무작위 아�
 
 ### 000 T사 3등급 징수직 직원 — 돈키호테
 
-> 돈키호테의 아홉번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 0                                                      |
-| HP                        | 95 (+3,26 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +4                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 50%                                                    |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | T_Corp                                                 |
-| Słowa kluczowe            | 진동                                                   |
-| Data aktualizacji         | 20240627                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 0                                                |
+| HP                        | 95 (+3,26 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +4                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 50%                                              |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | T사                                              |
+| Słowa kluczowe            | 진동                                             |
+| Data aktualizacji         | 20240627                                         |
 
 #### Umiejętność 1 (×3): 징수 준비를 하지
 
@@ -1188,21 +1170,19 @@ Moneta 4: [적중시] 대상의 속도가 자신보다 낮다면, [진동 - 사�
 
 ### 000 라만차랜드 실장 — 돈키호테
 
-> 돈키호테의 열번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 5                                                      |
-| HP                        | 63 (+2,17 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 40% / 20%                                        |
-| Grzech wyróżniony         | 분노                                                   |
-| Przynależność             | La_Mancha_Land                                         |
-| Słowa kluczowe            | 출혈                                                   |
-| Data aktualizacji         | 20241212                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 5                                                |
+| HP                        | 63 (+2,17 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 65% / 40% / 20%                                  |
+| Grzech wyróżniony         | 분노                                             |
+| Przynależność             | 라만차랜드                                       |
+| Słowa kluczowe            | 출혈                                             |
+| Data aktualizacji         | 20241212                                         |
 
 #### Umiejętność 1 (×3): 참는 것은 끝이다
 
@@ -1539,21 +1519,19 @@ Moneta 2: [적중시] [출혈] 횟수 3 증가
 
 ### 000 동부 섕크 협회 3과 — 돈키호테
 
-> 돈키호테의 열한번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | —                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 20%                                        |
-| Grzech wyróżniony         | 탐식                                                   |
-| Przynależność             | Cinq                                                   |
-| Słowa kluczowe            | 호흡, 화상                                             |
-| Data aktualizacji         | 20250306                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | —                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
+| Grzech wyróżniony         | 탐식                                             |
+| Przynależność             | 섕크 협회                                        |
+| Słowa kluczowe            | 호흡, 화상                                       |
+| Data aktualizacji         | 20250306                                         |
 
 #### Umiejętność 1 (×3): 발경
 
@@ -1718,21 +1696,19 @@ Moneta 4: [적중시] 대상에게 [점혈 - 돈키호테]가 있으면 [방어 
 
 ### 000 로보토미 E.G.O:: 사랑과 증오의 이름으로 — 돈키호테
 
-> 돈키호테의 열두번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9106                                        |
-| HP                        | 69 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×2 (Fatal), 관통 ×0,5 (Endured), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 70% / 40% / 15%                                        |
-| Grzech wyróżniony         | 질투                                                   |
-| Przynależność             | L_Corp                                                 |
-| Słowa kluczowe            | 충전, 파열, 침잠                                       |
-| Data aktualizacji         | 20250717                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9106                                  |
+| HP                        | 69 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 70% / 40% / 15%                                  |
+| Grzech wyróżniony         | 질투                                             |
+| Przynależność             | L Corp.                                          |
+| Słowa kluczowe            | 충전, 파열, 침잠                                 |
+| Data aktualizacji         | 20250717                                         |
 
 #### Umiejętność 1 (×3): 관리자 나리의 명에 따라 등장!
 
@@ -2036,21 +2012,19 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 흑수 - 미 — 돈키호테
 
-> 돈키호테의 열세번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 6                                                      |
-| HP                        | 82 (+2,82 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +3                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Black_Beast_Sheep, H_Corp                              |
-| Słowa kluczowe            | 파열, 침잠                                             |
-| Data aktualizacji         | 20251120                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 6                                                |
+| HP                        | 82 (+2,82 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +3                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | 흑수 - 미, H사                                   |
+| Słowa kluczowe            | 파열, 침잠                                       |
+| Data aktualizacji         | 20251120                                         |
 
 #### Umiejętność 1 (×3): 돌파
 
@@ -2240,21 +2214,19 @@ Moneta 2: [적중시] [침잠] 1 부여
 
 ### 000 검지 대행자 - 개화 E.G.O:: 대행 — 돈키호테
 
-> 돈키호테의 열네번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 7                                                      |
-| HP                        | 76 (+2,39 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                  |
-| Poziom obrony             | poziom +2                                              |
-| Odporności                | 참격 ×0,5 (Endured), 관통 ×2 (Fatal), 타격 ×1 (Normal) |
-| Progi Stagger (HP)        | 65% / 35%                                              |
-| Grzech wyróżniony         | 색욕                                                   |
-| Przynależność             | Index_Finger, Spider_House                             |
-| Słowa kluczowe            | 호흡, 침잠                                             |
-| Data aktualizacji         | 20260108                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 76 (+2,39 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
+| Poziom obrony             | poziom +2                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
+| Grzech wyróżniony         | 색욕                                             |
+| Przynależność             | 검지, 거미집                                     |
+| Słowa kluczowe            | 호흡, 침잠                                       |
+| Data aktualizacji         | 20260108                                         |
 
 #### Umiejętność 1 (×3): 머리 으깨기
 
@@ -2623,21 +2595,19 @@ Moneta 3: [적중시] [침잠] 1 부여
 
 ### 000 오트쿠튀르:: 르누아르 브랜드 매니저 — 돈키호테
 
-> 돈키호테의 열다섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | 8                                                      |
-| HP                        | 88 (+3,05 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                  |
-| Poziom obrony             | poziom +4                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×2 (Fatal), 타격 ×0,5 (Endured) |
-| Progi Stagger (HP)        | 40%                                                    |
-| Grzech wyróżniony         | 오만                                                   |
-| Przynależność             | Le_Noir, Sisyphe                                       |
-| Słowa kluczowe            | 충전, 진동                                             |
-| Data aktualizacji         | 20261001                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 8                                                |
+| HP                        | 88 (+3,05 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +4                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
+| Progi Przełamania (HP)    | 40%                                              |
+| Grzech wyróżniony         | 오만                                             |
+| Przynależność             | 르누아르, 시지프                                 |
+| Słowa kluczowe            | 충전, 진동                                       |
+| Data aktualizacji         | 20261001                                         |
 
 #### Umiejętność 1 (×3): 못 박히라
 
@@ -3003,21 +2973,19 @@ Moneta 2: [적중시] 자신의 [보존] 횟수 4 증가
 
 ### 000 쐐기 사무소 해결사 — 돈키호테
 
-> 돈키호테의 열여섯번째 인격
-
-| Parametr                  | Wartość bazowa                                         |
-| ------------------------- | ------------------------------------------------------ |
-| Rzadkość                  | 000                                                    |
-| Sezon                     | wydarzenie 9110                                        |
-| HP                        | 72 (+2,52 za poziom)                                   |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                  |
-| Poziom obrony             | poziom +0                                              |
-| Odporności                | 참격 ×1 (Normal), 관통 ×0,5 (Endured), 타격 ×2 (Fatal) |
-| Progi Stagger (HP)        | 60% / 30%                                              |
-| Grzech wyróżniony         | 나태                                                   |
-| Przynależność             | Wedge                                                  |
-| Słowa kluczowe            | 호흡, 진동                                             |
-| Data aktualizacji         | 20261112                                               |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | wydarzenie 9110                                  |
+| HP                        | 72 (+2,52 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | 쐐기 사무소                                      |
+| Słowa kluczowe            | 호흡, 진동                                       |
+| Data aktualizacji         | 20261112                                         |
 
 #### Umiejętność 1 (×3): 격돌
 

@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[id=ATK_PENETRATE_RESIST_UPGRADE].add": {
-      "pl": "Odporność na Kłucie {0}: {1}",
+      "pl": "Odporność na Przebicie {0}: {1}",
       "kr_sha256": "0c79036567701252fde29c9e387d40f5b3610d2e12e5fc7af4271272279cbf61",
       "en_sha256": "00a6cd22e74e561404933915b568b9af5a3d2435e87dca330450b77fa77fd226",
       "origin": "ai"
     },
     "dataList[id=ATK_PENETRATE_RESIST_UPGRADE].min": {
-      "pl": "Odporność na Kłucie {0}: +{1}",
+      "pl": "Odporność na Przebicie {0}: +{1}",
       "kr_sha256": "fd974cb0cce0b1709b6893ab28c2d99c5b7ba6e19af37f8bbb9ccf822eb071aa",
       "en_sha256": "b836de7b49103c9f05df8a7f977ffed3c0924e1a415c0eb189bd27c88d01a4c9",
       "origin": "ai"
@@ -85,13 +85,13 @@
       "origin": "ai"
     },
     "dataList[id=ATTRIBUTE_AZURE_RESIST_UPGRADE].add": {
-      "pl": "Odporność na Smutek {0}: {1}",
+      "pl": "Odporność na Przygnębienie {0}: {1}",
       "kr_sha256": "5b4632aee7b98f6b763c262c2ffc58458e4c5de6d670fc60ec73c8fbf01069a0",
       "en_sha256": "fb3c95bd387c270041369ccef3a2894744810f86e3c911413d170d4a7e03847a",
       "origin": "ai"
     },
     "dataList[id=ATTRIBUTE_AZURE_RESIST_UPGRADE].min": {
-      "pl": "Odporność na Smutek {0}: +{1}",
+      "pl": "Odporność na Przygnębienie {0}: +{1}",
       "kr_sha256": "edc72075befdf00c5637ab453771074f9aeb41c1cc9414ded4284015e5e29180",
       "en_sha256": "0f087552e0153a96a0250598a25ce98c42359730775910007950f9e122e6d199",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=60101].desc": {
-      "pl": "- Nakładane efekty:\n • Monety umiejętności ataku podstawowego oraz kontrataku zmieniają się w Monety Niezniszczalne oraz zyskują premię do Mocy i obrażeń\n • Jednostka nie wpada w Oszołomienie przy trafieniu, a jej minimalne PŻ zostają ustalone na 10\n • Leczy PŻ o część obrażeń zadanych umiejętnościami podstawowymi\n- Nie można wybrać jednostek poległych, niekontrolowalnych ani niezdolnych do działania.",
+      "pl": "- Nakładane efekty:\n • Monety umiejętności ataku podstawowego oraz kontrataku zmieniają się w Monety Niezniszczalne oraz zyskują premię do Mocy i obrażeń\n • Jednostka nie wpada w Przełamanie przy trafieniu, a jej minimalne PŻ zostają ustalone na 10\n • Leczy PŻ o część obrażeń zadanych umiejętnościami podstawowymi\n- Nie można wybrać jednostek poległych, niekontrolowalnych ani niezdolnych do działania.",
       "kr_sha256": "fa091e9e0211251526fd6317a186d403421f87c470743f827a379a21b73c8bc8",
       "en_sha256": "8a8489fcbca3ee5134c0cf971b460991624c76f2059f1db417379231d68b27d8",
       "origin": "ai"

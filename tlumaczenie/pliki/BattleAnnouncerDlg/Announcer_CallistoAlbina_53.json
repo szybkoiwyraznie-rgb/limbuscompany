@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_53_1].dlg": {
-      "pl": "„Zastosowanie środka zmiękczającego na surowiec — inspirujące i skuteczne zarazem. Każdego dnia uczę się czegoś nowego.",
+      "pl": "Imponujący sposób zmiękczania dobrany do materiału. Nauczyłam się czegoś.",
       "kr_sha256": "56b1f6f39aa05c4008f3d9d801ea214f576b96c399f368a321e1d3e82e296fe6",
-      "en_sha256": "303af4f05b794367b373c00e51b5d7e1221af5f35de069a115c4cbbc01119c44",
-      "origin": "ai"
+      "en_sha256": "303af4f05b794367b373c00e51b5d7e1221af5f35de069a115c4cbbc01119c44"
     },
     "dataList[id=announcer_advatk_physical_53_1].dlg": {
-      "pl": "„Podejście z podręcznika. Wzdłuż prostownika grzbietu, tam gdzie trzyma się kręgów piersiowych. Tu wymagana jest precyzja chirurgiczna.",
+      "pl": "Podręcznikowo. Wzdłuż prostownika grzbietu przyczepionego do kręgów piersiowych, precyzyjnie.",
       "kr_sha256": "59cac2488e137579f68577da97fa4bc093f0955feaf83d95f89246c5e2ce306e",
-      "en_sha256": "cec9f56320d12dc6800c4a15a7b99d5dbcb1b0e588cc7b26dd633a0d649ed19d",
-      "origin": "ai"
+      "en_sha256": "cec9f56320d12dc6800c4a15a7b99d5dbcb1b0e588cc7b26dd633a0d649ed19d"
     },
     "dataList[id=announcer_ally_adv_53_1].dlg": {
-      "pl": "„- To dzieło jest zbyt konwencjonalne. Nie sposób liczyć na zanurzenie widowni w nim.\\n„- Albina, prawdziwie dopracowana krytyka wywodzi się z szczerego odbioru sztuki.\\n„- To głupota z mojej strony, Maestro. Obejrzę jeszcze raz, nie pomijając niczego.",
+      "pl": "- Przy tak poprawnym dziele nie da się wciągnąć.\n- Albino, dobra krytyka zaczyna się od pełnego odbioru, tak się składa.\n- …To było głupie z mojej strony. Obejrzę jeszcze raz, niczego nie przeskakując.",
       "kr_sha256": "fbca7d97f8c91fc23f718914a88c28cb9ab42ab72de13db3977522cc94bf0c9b",
-      "en_sha256": "f2a12ab722251edb517d95ff0a93722f8e961133b63ef77cc8351bc18a696f60",
-      "origin": "ai"
+      "en_sha256": "f2a12ab722251edb517d95ff0a93722f8e961133b63ef77cc8351bc18a696f60"
     },
     "dataList[id=announcer_ally_advex_53_1].dlg": {
-      "pl": "„Od wymuszonej asymetrii po odwrócenie osi centralnej... Nie twierdzę, że łatwo omamić mnie tak zwanym „odwróceniem losu” tkwiącym w opowieściach o nieudacznikach. Katharsis, jaki ta wersja ofiarowuje widowni, jest jednak... więcej niż dostateczny.",
+      "pl": "Od wymuszonej asymetrii po odwrócenie osi… Nie ulegam łatwo gatunkowemu urokowi opowieści o słabszych, ale katharsis, jakie to daje widzom… wystarcza.",
       "kr_sha256": "76c5f3c8ac90cc577370a90be2232051064410e2816e61abbe31ccf450d532ea",
-      "en_sha256": "f2ef21695c0a3f324c1c4ec41cdd253ff6e76691251db84de1357e14fc0cf1d2",
-      "origin": "ai"
+      "en_sha256": "f2ef21695c0a3f324c1c4ec41cdd253ff6e76691251db84de1357e14fc0cf1d2"
     },
     "dataList[id=announcer_ally_break_53_1].dlg": {
-      "pl": "„- Abstrakcja? Próbujecie wystawić dramat kryzysu na tym nurcie bitwy?\\n„- W ogóle bez odwagi — zaledwie surowa próba dramaturgii. Zobaczymy, jakim finiszem zdołacie odratować to dzieło.",
+      "pl": "- Zawiłe. W tym przebiegu nagle chciałeś przedstawić kryzys?\n- To raczej tandetna niż śmiała narracja. Ciekawe, jak zamierza pan to wykończyć.",
       "kr_sha256": "7f5e71a8b11eab5b45f4280dbc4dfb686a6f69b7ec705168e0a9d0a25e6d160e",
-      "en_sha256": "eb58631968851ecbf65929b8a0c2253762ae65e15fe632e05621f689f83c514e",
-      "origin": "ai"
+      "en_sha256": "eb58631968851ecbf65929b8a0c2253762ae65e15fe632e05621f689f83c514e"
     },
     "dataList[id=announcer_ally_dead_53_1].dlg": {
-      "pl": "„Hah. Zapewne nie uciekacie się do banału, jakoby śmierć dodawała dziełu pośmiertną premię?",
+      "pl": "Ha, chyba nie zamierza pan podnosić wartości dzieła śmiercią? To banalny pomysł.",
       "kr_sha256": "553f7388f91765fa73dbc9d4039ffc37abf90987babdd687371309273d6bc1e0",
-      "en_sha256": "5c104d257e5ccade1a9b5432b681727cf398f4de98101deae25ed4ed91a0800b",
-      "origin": "ai"
+      "en_sha256": "5c104d257e5ccade1a9b5432b681727cf398f4de98101deae25ed4ed91a0800b"
     },
     "dataList[id=announcer_ally_specialbuff_53_1].dlg": {
-      "pl": "„Wydaje się, że muszę zrezygnować z obiektywnej krytyki w waszym przypadku. To szyderstwo — obelga dla sztuki pod sztafażem „troski” o materiał.",
+      "pl": "Obiektywną krytykę trzeba porzucić. Wobec drwiny opakowanej w troskę.",
       "kr_sha256": "602d6aca44f23dcc310ac3652a9c800d8fdbc5885884a88207231eebea169d04",
-      "en_sha256": "f2333dbf7763c7916f0e6743e67af4991d4a045c5154fe39cbbdb931ba1e72e0",
-      "origin": "ai"
+      "en_sha256": "f2333dbf7763c7916f0e6743e67af4991d4a045c5154fe39cbbdb931ba1e72e0"
     },
     "dataList[id=announcer_ally_specialdebuff_53_1].dlg": {
-      "pl": "„- Chyba kawałek ciała wpadł wam w oko. Szczypie nielitościwie, co?\\n„- Nieprzyjemne odczucie, niewątpliwie. Trzeba jednak zaakceptować, że sztuka nie zawsze jest bezbłędnie zdyscyplinowanym procesem — bywa, że farba i krew pryskają wszędzie. Niektórzy lubią określać ten dylemat niepotrzebnym żargonem, jak „impasto”, jeśli się nie mylę... Może słyszeliście już.",
+      "pl": "- Chyba kawałek mięsa trafił cię w oko. Nieźle piecze.\n- Nieprzyjemne uczucie, ale przy tworzeniu sztuki pryska i farba, i krew. Na coś takiego mówi się… impasto? Czy jakoś tak?",
       "kr_sha256": "b955bb6f5b7a41e2d7a8591e1692c83a154ce05204a994dbc5002b5022bd6c87",
-      "en_sha256": "cebfbd955021fd4edef31d5987b9d8245d9cabf984a78e1253b4acdb64f624e5",
-      "origin": "ai"
+      "en_sha256": "cebfbd955021fd4edef31d5987b9d8245d9cabf984a78e1253b4acdb64f624e5"
     },
     "dataList[id=announcer_battle_defeat_53_1].dlg": {
-      "pl": "„- Do przyjęcia do oceny dzieło potrzebuje jeszcze czasu. Albo przeliczcie od nowa swoje poczucie talentu.\\n„- Szczerze: dziś się zawiedliśmy. Ja i Fascia. Oby następnym razem nadaliście się na przyjaciół.",
+      "pl": "- Wygląda na to, że do zaliczenia potrzeba jeszcze czasu. Albo proszę ponownie rozważyć swój talent.\n- Szczerze mówiąc, zawiodłam się dziś. I ja, i Fascia. Oby następnym razem warto było się z tobą zaprzyjaźnić.",
       "kr_sha256": "61524360b36291d0fa91e38f33928b34ed8b48f80c354635c6c8add63990c717",
-      "en_sha256": "4e51f14683926e85b2be36b548ea1c58005522d1196dc8ae609b40692806d4ff",
-      "origin": "ai"
+      "en_sha256": "4e51f14683926e85b2be36b548ea1c58005522d1196dc8ae609b40692806d4ff"
     },
     "dataList[id=announcer_battle_win_53_1].dlg": {
-      "pl": "„- Eccellente. Na dziś krytyka wystarczy.\\n„- Następnym razem twórzmy sztukę wspólnie. Fascia nieco zadęsa, że nie dane nam było patrzeć dalej.\\n„- Szczęśliwej drogi.\\n„- Szczęśliwej drogi.",
+      "pl": "- Eccellente. Na tym kończymy dzisiejszą krytykę.\n- Następnym razem stwórzmy coś razem. Fascii też żal.\n- A zatem do widzenia.",
       "kr_sha256": "7a9849091b791106a5c08bf2fc7391069fa6c295ca94c18a7507e9ab312eb34b",
-      "en_sha256": "245a4f4e67de84c8b3c4a1034603d26acbd5908645daeeed7ff99ced0818d4ae",
-      "origin": "ai"
+      "en_sha256": "245a4f4e67de84c8b3c4a1034603d26acbd5908645daeeed7ff99ced0818d4ae"
     },
     "dataList[id=announcer_cheer_53_1].dlg": {
-      "pl": "„- Oglądać będziemy głębię waszego zmysłu estetycznego.\\n„- Pokażesz mi? Swoją własną, zewnętrzną odmianę sztuki.",
+      "pl": "- Przyjrzę się pańskiemu zmysłowi estetycznemu.\n- Pokażesz? Sztukę powierzchni, którą ulepiłeś?",
       "kr_sha256": "cd421c1e21b49f2d4cd13396a60059b7bfa3d08c921bd844381f00816401e3a3",
-      "en_sha256": "02ed35884a35668dd289e2ada053286e799e7c67b7f83cc3eb41221a06f8aacb",
-      "origin": "ai"
+      "en_sha256": "02ed35884a35668dd289e2ada053286e799e7c67b7f83cc3eb41221a06f8aacb"
     },
     "dataList[id=announcer_cheer_53_2].dlg": {
-      "pl": "„- Prawdziwy mistrz fachu wie, kiedy zrewidować narzędzia. Czy ostrze jest należycie ostre? Czy rdza nie stępiła dźwięku klingi? Oglądajcie narzędzia okiem wymagającym.\\n„- Bo drogocenny surowiec nie powinien przepadać od lichego obchodzenia się.",
+      "pl": "- Wybitny rzemieślnik dobiera narzędzia. Czy ostrze jest dobrze naostrzone, czy nie zardzewiało. Proszę to dokładnie sprawdzić.\n- Żeby nie zmarnować cennego materiału.",
       "kr_sha256": "7681cc5d27659332cb6ec2802bade4af99089c3b4f9fe345403e874fc2619de8",
-      "en_sha256": "95e07e71479c052ab485812c0df76548ddfc345f556739401652a6bb453f389a",
-      "origin": "ai"
+      "en_sha256": "95e07e71479c052ab485812c0df76548ddfc345f556739401652a6bb453f389a"
     },
     "dataList[id=announcer_danger_53_1].dlg": {
-      "pl": "„- Termin nadsyłania prac tuż-tuż. Skierujcie uwagę na ostatni akcent przed odsłonięciem dzieła. Rozwaga, delikatność.\\n„- Punktowiści — podobno najdłużej głowią, gdzie i jak położyć ostatnią kropkę.",
+      "pl": "- Termin zgłoszeń tuż-tuż. Ostatni dotyk przed odsłonięciem jest najważniejszy. Rozważnie, subtelnie.\n- Pointyliści podobno najdłużej się zastanawiają, kiedy stawiają ostatnią kropkę.",
       "kr_sha256": "681640a97f4d6e375232917a8a8c0518717b954f80ca00832d2e395aaba7ab98",
-      "en_sha256": "5023ff60128b1978b5f0e30e3b9449de663bcc2ee4a447429869d13fda6cef59",
-      "origin": "ai"
+      "en_sha256": "5023ff60128b1978b5f0e30e3b9449de663bcc2ee4a447429869d13fda6cef59"
     },
     "dataList[id=announcer_disadvatk_attr_53_1].dlg": {
-      "pl": "„Mogę zasugerować odmiennego rozpuszczalnika? Spróbujcie szlifować ciało odpowiedniejszą techniką.",
+      "pl": "Może zmienić rozpuszczalnik i wykończyć to inną techniką?",
       "kr_sha256": "3717d738f28154dad93877903c1e8f236ac5974cf1a5fd015b380ac6d0e342ed",
-      "en_sha256": "70530bd56533c9a60b9ffc0e6cd67aecfe44f3b73ee9bb870c57f2d52872de69",
-      "origin": "ai"
+      "en_sha256": "70530bd56533c9a60b9ffc0e6cd67aecfe44f3b73ee9bb870c57f2d52872de69"
     },
     "dataList[id=announcer_disadvatk_physical_53_1].dlg": {
-      "pl": "„...? Czemu szukacie kręgów ogonowych, skoro w czystym ludzkim ciele są one jedynie szczątkowe? O, Fascia pyta o to samo.",
+      "pl": "…? Czemu szukasz w ludzkim ciele ogona, którego w czystym ludzkim ciele nie ma? Fascia też jest ciekawa.",
       "kr_sha256": "a4cc8f413d8af3a742316ea3e0d69689151971580f755f558fdc5e6c1baf7136",
-      "en_sha256": "1efaa101e4f845f89692a22286089194e4bb05d3e800bfc91fc40d1ac656cff1",
-      "origin": "ai"
+      "en_sha256": "1efaa101e4f845f89692a22286089194e4bb05d3e800bfc91fc40d1ac656cff1"
     },
     "dataList[id=announcer_enemy_adv_53_1].dlg": {
-      "pl": "„- Spróbujcie odzyskać obiektywizm przez dystans i defamiliaryzację, dobrze?\\n„- Niektóre odsłony sztuki giną, gdy zakopie się w szczegółach. Odsuńcie się na chwilę i spójrzcie znowu.",
+      "pl": "- Nabierzmy dystansu i przez udziwnienie odzyskajmy obiektywizm.\n- Są rzeczy, których nie widać, gdy się w czymś zakopiesz. Popatrz na chwilę z daleka.",
       "kr_sha256": "b8eadd677e602180197fabd97ffc9970e26b6cdf8729a5331f8f0b1e461c471a",
-      "en_sha256": "e496a7ebf04009778fc04fc7e7b7e1edf98fb5caf721c611b77b1748d5083e04",
-      "origin": "ai"
+      "en_sha256": "e496a7ebf04009778fc04fc7e7b7e1edf98fb5caf721c611b77b1748d5083e04"
     },
     "dataList[id=announcer_enemy_break_53_1].dlg": {
-      "pl": "„- Jak widzi to twoje oczy, Albino? Obraz skręconego ciała, rozkwitającego bukietem ścięgien.\\n„- Samopodobieństwo w aleatoryzmie. Doskonale uchwycone, Maestro.",
+      "pl": "- Albino, widzisz? Pejzaż, w którym rozkwitają skręcone, wyrwane ścięgna.\n- Samopodobieństwo pośród przypadkowości, uchwycone bez zarzutu.",
       "kr_sha256": "3f03610523c933985d34b84b730d5dfa5409937cad5cc63ef5d41c874ec1f7cf",
-      "en_sha256": "107878a7cf72002963f8993c3cbcaaa96003b7fc508b98b46f3c4d3722a92bd8",
-      "origin": "ai"
+      "en_sha256": "107878a7cf72002963f8993c3cbcaaa96003b7fc508b98b46f3c4d3722a92bd8"
     },
     "dataList[id=announcer_enemy_destroy_53_1].dlg": {
-      "pl": "„Oryginalność na granicy rzeźni i anatomii, z trudem utrzymywana w równowadze. Widok zdumiewający, istotnie.",
+      "pl": "Oryginalność balansująca na granicy rzeźnictwa i anatomii. Zdumiewające.",
       "kr_sha256": "e079ab189608003e589712654a43c31020b00669cae0f3c08d815816049d0ade",
-      "en_sha256": "cf6f80c9853cfb029fdda215321b26bbfe814ee9ea4c8c5c5f1dd3ecd4e5ab29",
-      "origin": "ai"
+      "en_sha256": "cf6f80c9853cfb029fdda215321b26bbfe814ee9ea4c8c5c5f1dd3ecd4e5ab29"
     },
     "dataList[id=announcer_enemy_destroy_53_2].dlg": {
-      "pl": "„Dobrze. Zacznijcie od żniwa surowca, który się nie nadaje. Z czasem dostaniecie i wspanialsze.",
+      "pl": "Właśnie. Najpierw bierze się na materiał byle jakie części. Potem można zdobyć i wspanialszy materiał.",
       "kr_sha256": "9d0cc1539579a331ebc690433e1bc57beb9330c4e8c7d525847e88213038d3a7",
-      "en_sha256": "66e0f842870b5e86d2cb10e5e218826678b36ebce62ffe03418799c7a03bf870",
-      "origin": "ai"
+      "en_sha256": "66e0f842870b5e86d2cb10e5e218826678b36ebce62ffe03418799c7a03bf870"
     },
     "dataList[id=announcer_enemy_specialbuff_53_1].dlg": {
-      "pl": "„- Oczekuję, że dostrzegliście subtelną przemianę medium. Oby wasz zmysł estetyczny był doszlifowany dostatecznie, by wychwycić drobne odmiany.\\n„- Czy mogę wyjaśnić, co dokładnie się zmieniło, Maestro? Przyjaciele powinni sobie pomagać.",
+      "pl": "- Zauważył pan pewnie subtelną zmianę w tworzywie? Mam nadzieję, że ma pan zmysł estetyczny, który wychwytuje drobne różnice.\n- Mogę im podpowiedzieć, Maestro? Żeby się zaprzyjaźnić, trzeba sobie pomagać.",
       "kr_sha256": "c34d21789f5b6812a62bc4e31371705549ab89f11a34faa85d2fd8bb6c9529a0",
-      "en_sha256": "3c1cf94fd633c64a89ddddb34ad0c9275e0590d5e7c8bf7d32a41b6c620cea71",
-      "origin": "ai"
+      "en_sha256": "3c1cf94fd633c64a89ddddb34ad0c9275e0590d5e7c8bf7d32a41b6c620cea71"
     },
     "dataList[id=announcer_enemy_specialdebuff_53_1].dlg": {
-      "pl": "„- Rozumiecie już, Albino, po co wkraczają relaksanty?\\n„- Ah. Rozluźnione mięśnie zmniejszają opór skalpela, co pozwala artyście gładsze wyrażenie faktury.",
+      "pl": "- Albino, rozumiesz już, czemu używa się środka rozluźniającego?\n- Ach. Rozluźnione mięśnie stawiają skalpelowi mniejszy opór, więc da się gładko oddać fakturę.",
       "kr_sha256": "7824794c22d6502619ebcde24e581730fd796753afaa20569443d92c7a4a115f",
-      "en_sha256": "5cd48c8e904f15f6db4ce5d614ac054ec311e74c09eb4bd47cc429c37580b4dd",
-      "origin": "ai"
+      "en_sha256": "5cd48c8e904f15f6db4ce5d614ac054ec311e74c09eb4bd47cc429c37580b4dd"
     },
     "dataList[id=announcer_enemy_specialgimmick_53_1].dlg": {
-      "pl": "„- To dla mnie zupełna nowość, Maestro. Czy to aplikacja techniki fauistów?\\n„- Hm... Klasyczna struktura, choć owinięta w krzykliwą, przesadnie belletrystyczną okładzinę. Skoncentrujmy się raczej na badaniu jej kostnego szkielecie.",
+      "pl": "- Nie znam tej techniki, Maestro. To zastosowanie techniki fowizmu?\n- Hm… Klasyczna struktura, tylko obłożona efektownym opakowaniem. W takim razie skupmy się na szkielecie.",
       "kr_sha256": "fa9065290c73078e44a61fba6f38838a74730340afa18512871d9ad6858a1168",
-      "en_sha256": "06e0579829f9f63c2fa5332e819b1d83ace98edf070a1a754254ba466955fda8",
-      "origin": "ai"
+      "en_sha256": "06e0579829f9f63c2fa5332e819b1d83ace98edf070a1a754254ba466955fda8"
     },
     "dataList[id=announcer_enemy_specialskill_53_1].dlg": {
-      "pl": "„- Intensywny bodziec bywa czasem oświecającą muzą.\\n„- Wtedy i nadchodzący ból da się sublimować we właściwą sztukę.",
+      "pl": "- Silny bodziec bywa nieraz dobrą inspiracją.\n- Nawet nadchodzący ból da się wznieść do rangi sztuki.",
       "kr_sha256": "a2c447d3bd8ba313ab6d540bca22a926e91a896bdfa42708b0ec036dc16e05dd",
-      "en_sha256": "77423a521e84522a1510108bf5be524002bd9491bc9b255f186ceda59a8df0af",
-      "origin": "ai"
+      "en_sha256": "77423a521e84522a1510108bf5be524002bd9491bc9b255f186ceda59a8df0af"
     },
     "dataList[id=announcer_equip_53_1].dlg": {
-      "pl": "„- Witamy, witamy — Maestro Callisto, do usług. Z przyjemnością skrytykuję dziś estetykę waszego performansu.\\n„- Cześć. Jestem Albina, a to Fascia. Poznajmy się, by po sesji krytyki móc się zaprzyjaźnić.",
+      "pl": "- Witam. Jestem Maestro Callisto i dziś poddam krytyce pański performans.\n- Cześć. Jestem Albina. A to Fascia. Jak skończy się krytyka, chciałabym, żebyśmy się zaprzyjaźnili.",
       "kr_sha256": "330548365b4c833ea2112aec9857a2c90aaf2a3e7f0ac5b09d4be90a3895301d",
-      "en_sha256": "dc851e2b7c9dc30a8cc29fe830a9eac8fd47bd5594f960618af568af0f3f06d0",
-      "origin": "ai"
+      "en_sha256": "dc851e2b7c9dc30a8cc29fe830a9eac8fd47bd5594f960618af568af0f3f06d0"
     },
     "dataList[id=announcer_killenemy_53_1].dlg": {
-      "pl": "„- Widzę, że kompozycja strukturalna została obrana.\\n„- Czas zacząć wypełniać szczegóły.",
+      "pl": "- Kompozycja ustalona.\n- Teraz wypełnijmy ją.",
       "kr_sha256": "6865cf5c4d517df692f0dc893d8b308e97a0692caee8a9fd28c40e413aaa6d00",
-      "en_sha256": "97b7a96013f4cfc1389d002de02befa6e1e9bcf65c87931e26a9ced6352620ae",
-      "origin": "ai"
+      "en_sha256": "97b7a96013f4cfc1389d002de02befa6e1e9bcf65c87931e26a9ced6352620ae"
     },
     "dataList[id=announcer_multikillenemy_53_1].dlg": {
-      "pl": "„- Incredibile! Małżeństwo materii, alegoryczny rozwód indywiduum! Ach... dzieło naprawdę monumentalne!\\n„- Na aukcji VIP wywołałoby dziesiątki licytacji. Słyszycie, jak przyspiesza tętno Fascii? Ona też się wzrusza.",
+      "pl": "- Incredibile! Połączenie sprzecznych materii, a nawet alegoria zerwania więzi! Aaach… monumentalne dzieło!\n- Na aukcji VIP każdy by się o nie bił. Fascia też jest podekscytowana.",
       "kr_sha256": "6f8d399d486acda30320ace89afea0013ae62c273f9ff0549e73fd4be809e112",
-      "en_sha256": "5df8c06fdf8e1d853b42fe3c42fa71040be000d46ff35acc6c9600e2db7ed728",
-      "origin": "ai"
+      "en_sha256": "5df8c06fdf8e1d853b42fe3c42fa71040be000d46ff35acc6c9600e2db7ed728"
     },
     "dataList[id=announcer_round_givebigdmg_53_1].dlg": {
-      "pl": "„Che bello. Łopatka tak czysto oddzielona, z chrząstką trwającą przy niej bez utraty sprężystości... Iskra natchnienia.",
+      "pl": "Che bello. Precyzyjnie oddzielona łopatka i chrząstka, która trzyma się, nie tracąc sprężystości… Natchnienie się obudziło.",
       "kr_sha256": "a097b28eaa161323d18fade447e38a3a599a49da5ff5a96aacad7c3caa9fe147",
-      "en_sha256": "b6ff289c64bfdbea384d2cd678f1bc63f9a08fcbe980fec9c534f8e1e4bede34",
-      "origin": "ai"
+      "en_sha256": "b6ff289c64bfdbea384d2cd678f1bc63f9a08fcbe980fec9c534f8e1e4bede34"
     },
     "dataList[id=announcer_round_givebigdmg_53_2].dlg": {
-      "pl": "„- No właśnie <i>to</i> jest przenikliwa obserwacja — uchwyciliście sedno tematu. Szlifujcie kąt krzywych stawów i prostujcie skręcone organy, a być może jeszcze zagracie do moich upodobań.\\n„- Wreszcie widzę artystyczny zamysł waszego dzieła. Choć zajęło to dłużej, niż trzeba.",
+      "pl": "- Przenikliwe spojrzenie, które przeszywa temat. Gdyby jeszcze poprawić kąt wykręconych stawów i nieład narządów, może zbliżyłoby się to do mojego gustu.\n- Teraz wyraźnie widać zamysł. Choć trochę to trwało.",
       "kr_sha256": "753b3c3efe9bbff33d3cfadabbad3c5bc4f9556cadbe495d15c526c96b596d0a",
-      "en_sha256": "d5de3355712ff52abd21a9904b832ae6b4bc4e6476ff9c3adaae3af1a4916535",
-      "origin": "ai"
+      "en_sha256": "d5de3355712ff52abd21a9904b832ae6b4bc4e6476ff9c3adaae3af1a4916535"
     },
     "dataList[id=announcer_round_takebigdmg_53_1].dlg": {
-      "pl": "„Ach, droga. Zaniedbaliście podstawy struktury i równowagi na rzecz obsesyjnego akcentowania widowiskowości. Gdzie konsekwencja struktury? Gdzie równowaga?",
+      "pl": "Ojej. Skupienie na technice kazało zapomnieć o podstawach, czyli o strukturze i równowadze?",
       "kr_sha256": "4d932156cf9015631b60e289c0635c64322f68333eeac872cb7dba7cc2ad5251",
-      "en_sha256": "9de0297fba614cb259b5334b21601efd12b851c201e0a7e7448cfe59fd5ca88d",
-      "origin": "ai"
+      "en_sha256": "9de0297fba614cb259b5334b21601efd12b851c201e0a7e7448cfe59fd5ca88d"
     },
     "dataList[id=announcer_round_takebigdmg_53_2].dlg": {
-      "pl": "„- To wrażenie... *westchnienie* Niby moje ciało migdałowate drży. To, co było przed chwilą, nie miało już nic wspólnego z różnicą upodobań — to po prostu kompletny brak estetycznej piśmienności.\\n„- To nie mogło być zamierzone. Ręce musiały wam się ślizgnąć, co...?",
+      "pl": "- To uczucie… haa… jakby drżało ciało migdałowate. To przed chwilą wykracza poza różnicę gustów, to już poziom zupełnego braku obycia z estetyką.\n- Ręka ci się omsknęła, tak? To chyba nie było celowe.",
       "kr_sha256": "682708782e2ceb9bae20970f1887b7ba59da97b6d5d8f4783058f041863cc766",
-      "en_sha256": "8416d2075f67679afc6a0e5bc81980c41d250f14dbe5c707dc719c46faa4f170",
-      "origin": "ai"
+      "en_sha256": "8416d2075f67679afc6a0e5bc81980c41d250f14dbe5c707dc719c46faa4f170"
     },
     "dataList[id=announcer_specialcheer_53_1].dlg": {
-      "pl": "„Czyżby po podłodze toczył się bulbus oculi? Chyba zbyt niestosowne byłoby teraz mówić „trzymajcie oczy otwarte”.",
+      "pl": "To, co się właśnie potoczyło… to była gałka oczna? Nawet nie wypada już mówić “proszę mieć oczy szeroko otwarte”.",
       "kr_sha256": "bfa3cbb90df6052c478ad69ea239d0581568325c7ecd67cc84afa1432809e018",
-      "en_sha256": "2a21574f8ab888cd25ff8d0ba34d318e87ea957acb0edbbadd35db2286b7f97c",
-      "origin": "ai"
+      "en_sha256": "2a21574f8ab888cd25ff8d0ba34d318e87ea957acb0edbbadd35db2286b7f97c"
     },
     "dataList[id=announcer_specialcheer_53_2].dlg": {
-      "pl": "„- To ostatnie pociągnięcie kompletnie rozregulowało proporcje.\\n„- Weszliśmy w etap, w którym coraz trudniej odróżnić materiał od artysty.",
+      "pl": "- Ten dotyk całkiem zniszczył proporcje.\n- Na tym etapie trudno już odróżnić, kto jest tworzywem.",
       "kr_sha256": "e4a0ea6060ab80a6f9db36773997a406fa96d7b892ef65f04ec964e0de972de4",
-      "en_sha256": "9929a7276e47311164f0b064f9833ff8cac22b0989d5f1e8a256c1a68c7ea2a2",
-      "origin": "ai"
+      "en_sha256": "9929a7276e47311164f0b064f9833ff8cac22b0989d5f1e8a256c1a68c7ea2a2"
     }
   }
 }

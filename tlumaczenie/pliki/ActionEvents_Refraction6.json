@@ -1,382 +1,319 @@
 {
   "entries": {
     "dataList[id=955101].desc": {
-      "pl": "Coś bijące żółtym blaskiem czeka na nas.\\n\\n„Cześć. Dawno nie widzieliśmy się.”\\n\\n„Ponadto tam czeka dziecko, pozostawione same sobie, niezdolne dotknąć końca opowieści.”\\n\\n„Czekam tutaj, by podać pomocną dłoń każdemu, kto pokaże dziecku, czym jest koniec.”\\n\\n„Powiedz mi, jakiej pomocy pragniesz?”<size=0%>",
+      "pl": "Czeka na nas coś jarzącego się żółtym blaskiem.\n\n“Dawno się nie widzieliśmy.”\n\n“Dalej czeka w samotności dziecko, które nie dotarło do zakończenia.”\n\n“Żeby pokazać mu koniec, przyda się chyba moja pomoc, więc czekałam.”\n\n“Jakiej pomocy chcecie?”<size=0%>",
       "kr_sha256": "f10ed2d76048566eec67f2cf8a9ef446af5ceaa996e706162f25250065f248e3",
-      "en_sha256": "18f401fa6353a026ff20b2d2388440c072d1ef26b7991251ba293f23e853cc4b",
-      "origin": "ai"
+      "en_sha256": "18f401fa6353a026ff20b2d2388440c072d1ef26b7991251ba293f23e853cc4b"
     },
     "dataList[id=955101].options[#0].message": {
-      "pl": "Pijemy zamarznięty sok.",
+      "pl": "Zjeść zamarznięty sok.",
       "kr_sha256": "e8cff849bfdfc37207c0e02a5fe100f4b81818f5cd4a62db3268e3c827949935",
-      "en_sha256": "051b33d80dd44ec5d7545b8eb173f4144b841e67ac0a62a846db0e2b507a9b41",
-      "origin": "ai"
+      "en_sha256": "051b33d80dd44ec5d7545b8eb173f4144b841e67ac0a62a846db0e2b507a9b41"
     },
     "dataList[id=955101].options[#0].messageDesc": {
-      "pl": "Wybierz, by nałożyć efekt wzmacniający przeżywalność na wszystkie jednostki sojusznicze i wrogie przez całą tę Sekcję",
+      "pl": "Po wyborze: na tym odcinku wszyscy wrogowie i sojusznicy zyskują efekt zwiększający przeżywalność",
       "kr_sha256": "7e744d9cbf8a996b137138d666f3706603b60dc2443cdd696d3f58803b0e3b87",
-      "en_sha256": "6d25735f6b434b19eab3b13c987c21bcad7d8478e43ba7562fcd8efeaad1551f",
-      "origin": "ai"
+      "en_sha256": "6d25735f6b434b19eab3b13c987c21bcad7d8478e43ba7562fcd8efeaad1551f"
     },
     "dataList[id=955101].options[#0].result[#0]": {
-      "pl": "Grzesznicy rozmrozili zamarznięty sok i wypili go. Wydaje się, że poczuli się wyraźnie lepiej.<size=0%>",
+      "pl": "Gdy roztopili zamarznięty sok i go zjedli, Grzesznicy wyraźnie poczuli się lepiej.<size=0%>",
       "kr_sha256": "b710cb659acb31ea78d039ff750306c07aa75c79a98052fb2f11ee59efd9f797",
-      "en_sha256": "fd1f5aafa4d1ae8a105109744588a63fcdcf79c37c15b39cb8a18d01c96d1217",
-      "origin": "ai"
+      "en_sha256": "fd1f5aafa4d1ae8a105109744588a63fcdcf79c37c15b39cb8a18d01c96d1217"
     },
     "dataList[id=955101].options[#1].message": {
-      "pl": "Bierzemy lśniącą łuskę skrzydła.",
+      "pl": "Przyjąć lśniącą łuskę ze skrzydła.",
       "kr_sha256": "48470048bc39b79fd3dfc5be44f8c6a7aaaa50bc7f0f86c14a5fc87998647d56",
-      "en_sha256": "d139d113748b1a70adbe125317b805b61243c8d8ef43075769ea5f3d2792bdbc",
-      "origin": "ai"
+      "en_sha256": "d139d113748b1a70adbe125317b805b61243c8d8ef43075769ea5f3d2792bdbc"
     },
     "dataList[id=955101].options[#1].messageDesc": {
-      "pl": "Wybierz, by nałożyć efekt wzmacniający obrażenia na wszystkie jednostki sojusznicze i wrogie przez całą tę Sekcję",
+      "pl": "Po wyborze: na tym odcinku wszyscy wrogowie i sojusznicy zyskują efekt zwiększający obrażenia",
       "kr_sha256": "e40f66926a15fd1f4fdb8772a7f5b75737c864eec8c01cf05164887b9171ff2e",
-      "en_sha256": "ed2a27005886c42e8d19b939eee761d921f8ee20b2c96a410ac3ed0b876da26b",
-      "origin": "ai"
+      "en_sha256": "ed2a27005886c42e8d19b939eee761d921f8ee20b2c96a410ac3ed0b876da26b"
     },
     "dataList[id=955101].options[#1].result[#0]": {
-      "pl": "Schowaliśmy lśniącą łuskę skrzydła i ruszyliśmy naprzód.<size=0%>",
+      "pl": "Postanowiliśmy schować lśniącą łuskę ze skrzydła za pazuchę i ruszyć naprzód.<size=0%>",
       "kr_sha256": "721f8432bb2ce10830097b77cd8f07676e9fae4f191434ca9e93bc74a383fd73",
-      "en_sha256": "67531ef76422fc388f1a055b59befaf3c9fc794c4fc1234dabbfef53cbe98af4",
-      "origin": "ai"
+      "en_sha256": "67531ef76422fc388f1a055b59befaf3c9fc794c4fc1234dabbfef53cbe98af4"
     },
     "dataList[id=955101].options[#2].message": {
-      "pl": "Odmawiamy pomocy.",
+      "pl": "Nie przyjmować pomocy.",
       "kr_sha256": "1de325dcd99e7496bd55d1a7b98b18de737b5cc1cf54c106ac8a305301e997a9",
-      "en_sha256": "f7666cb1b6869da6c0826a684d50c37b82a339710a3099ca2f1bbc6282685067",
-      "origin": "ai"
+      "en_sha256": "f7666cb1b6869da6c0826a684d50c37b82a339710a3099ca2f1bbc6282685067"
     },
     "dataList[id=955101].options[#2].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=955101].options[#2].result[#0]": {
-      "pl": "Postanowiliśmy stawić czoła walce bez żadnej pomocy.<size=0%>",
+      "pl": "Postanawiamy walczyć bez żadnej pomocy.<size=0%>",
       "kr_sha256": "70b3cd3068c3af35b42c4821db72da3101097a8e5f496c14d36d34d88e07c55b",
-      "en_sha256": "eb034beea8a4ba2a1af81bb7d837e53751c2cf2102b582f5df76fded61739bdc",
-      "origin": "ai"
+      "en_sha256": "eb034beea8a4ba2a1af81bb7d837e53751c2cf2102b582f5df76fded61739bdc"
     },
     "dataList[id=955601].desc": {
-      "pl": "Coś bijące żółtym blaskiem nagle zagradza nam drogę.\\n\\n„Czy zechciałbyś na chwilę przystanąć?”\\n\\n„Szczerze mówiąc... tam bawi się ze swoimi przyjaciółmi dziecko, wyjątkowo marudne.”\\n\\n„Utrzymanie dziecka w zabawie tak długo, jak ona chce, to trudna sztuka, więc czekałem tutaj, by podać pomocną dłoń.”\\n\\n„Powiedz mi, jakiej pomocy pragniesz?”<size=0%>",
+      "pl": "Coś jarzącego się żółtym blaskiem w pośpiechu zagradza nam drogę.\n\n“Może zatrzymacie się na chwilę?”\n\n“Bo widzicie… dalej bawi się z przyjaciółmi pewne kapryśne dziecko.”\n\n“Bawić się z nim tyle, ile zechce, to ogromny trud, więc czekałam tu, żeby pomóc.”\n\n“Jakiej pomocy chcecie?”<size=0%>",
       "kr_sha256": "4113ab4c040e859dcc0dd1db9ed1ed4daa29e168c54a6e5d7eb9cf555aa7274b",
-      "en_sha256": "bd1e0bb8670cede7ddcc2f9c11db4d8044ad51222a88ec6d4dd0687e633a9ae8",
-      "origin": "ai"
+      "en_sha256": "bd1e0bb8670cede7ddcc2f9c11db4d8044ad51222a88ec6d4dd0687e633a9ae8"
     },
     "dataList[id=955601].options[#0].message": {
-      "pl": "Pijemy falujący sok.",
+      "pl": "Napić się falującego soku.",
       "kr_sha256": "7a9c1ee72e36df12073be859adff5a1c9e1efb55d64a49f71930e0efa2868dd1",
-      "en_sha256": "d4c849854095606eecde181c314cfaf8173cddf2fd2f1cd2b9d11ed9c1198adf",
-      "origin": "ai"
+      "en_sha256": "d4c849854095606eecde181c314cfaf8173cddf2fd2f1cd2b9d11ed9c1198adf"
     },
     "dataList[id=955601].options[#0].messageDesc": {
-      "pl": "Wybierz, by nałożyć efekt wzmacniający przeżywalność na wszystkie jednostki sojusznicze i wrogie przez całą tę Sekcję",
+      "pl": "Po wyborze: na tym odcinku wszyscy wrogowie i sojusznicy zyskują efekt zwiększający przeżywalność",
       "kr_sha256": "7e744d9cbf8a996b137138d666f3706603b60dc2443cdd696d3f58803b0e3b87",
-      "en_sha256": "6d25735f6b434b19eab3b13c987c21bcad7d8478e43ba7562fcd8efeaad1551f",
-      "origin": "ai"
+      "en_sha256": "6d25735f6b434b19eab3b13c987c21bcad7d8478e43ba7562fcd8efeaad1551f"
     },
     "dataList[id=955601].options[#0].result[#0]": {
-      "pl": "Po wypiciu falującego soku Grzesznicy wydają się czuć wyraźnie lepiej.<size=0%>",
+      "pl": "Gdy napili się falującego soku, Grzesznicy wyraźnie poczuli się lepiej.<size=0%>",
       "kr_sha256": "397312ebc9d82351f50a0f809bf13e57c99f65eefec071f8a72ef2c8bb760faa",
-      "en_sha256": "c2aa2c7229511796288f1b421d82a142a904ace0ec2bf81701f69ed1eee05f18",
-      "origin": "ai"
+      "en_sha256": "c2aa2c7229511796288f1b421d82a142a904ace0ec2bf81701f69ed1eee05f18"
     },
     "dataList[id=955601].options[#1].message": {
-      "pl": "Zabieramy ze sobą motyla w barwie zachodu słońca.",
+      "pl": "Zabrać motyla w barwach zachodu.",
       "kr_sha256": "e8b157a1546a8124de50e96f0a95d0bd7b782cfd9ef0c79f788bd55fe4f09889",
-      "en_sha256": "c13d06fe39d152fa9d33ecd5b6fea61e9207e715318755ebbce081c751c232f8",
-      "origin": "ai"
+      "en_sha256": "c13d06fe39d152fa9d33ecd5b6fea61e9207e715318755ebbce081c751c232f8"
     },
     "dataList[id=955601].options[#1].messageDesc": {
-      "pl": "Wybierz, by nałożyć efekt wzmacniający obrażenia na wszystkie jednostki sojusznicze i wrogie przez całą tę Sekcję",
+      "pl": "Po wyborze: na tym odcinku wszyscy wrogowie i sojusznicy zyskują efekt zwiększający obrażenia",
       "kr_sha256": "e40f66926a15fd1f4fdb8772a7f5b75737c864eec8c01cf05164887b9171ff2e",
-      "en_sha256": "ed2a27005886c42e8d19b939eee761d921f8ee20b2c96a410ac3ed0b876da26b",
-      "origin": "ai"
+      "en_sha256": "ed2a27005886c42e8d19b939eee761d921f8ee20b2c96a410ac3ed0b876da26b"
     },
     "dataList[id=955601].options[#1].result[#0]": {
-      "pl": "Postanowiliśmy ruszać dalej razem z motylami.<size=0%>",
+      "pl": "Postanowiliśmy ruszyć naprzód razem z motylami.<size=0%>",
       "kr_sha256": "3a5880af8db17a80b875ee15049b47b0b0d5fe7922ffe49b0e632afd82182053",
-      "en_sha256": "97cd707bc55cb9ccbf674f3b44c2162064bf36dfde827262daa2769c04393129",
-      "origin": "ai"
+      "en_sha256": "97cd707bc55cb9ccbf674f3b44c2162064bf36dfde827262daa2769c04393129"
     },
     "dataList[id=955601].options[#2].message": {
-      "pl": "Odmawiamy pomocy.",
+      "pl": "Nie przyjmować pomocy.",
       "kr_sha256": "1de325dcd99e7496bd55d1a7b98b18de737b5cc1cf54c106ac8a305301e997a9",
-      "en_sha256": "f7666cb1b6869da6c0826a684d50c37b82a339710a3099ca2f1bbc6282685067",
-      "origin": "ai"
+      "en_sha256": "f7666cb1b6869da6c0826a684d50c37b82a339710a3099ca2f1bbc6282685067"
     },
     "dataList[id=955601].options[#2].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=955601].options[#2].result[#0]": {
-      "pl": "Postanowiliśmy stawić czoła walce bez żadnej pomocy.<size=0%>",
+      "pl": "Postanawiamy walczyć bez żadnej pomocy.<size=0%>",
       "kr_sha256": "70b3cd3068c3af35b42c4821db72da3101097a8e5f496c14d36d34d88e07c55b",
-      "en_sha256": "eb034beea8a4ba2a1af81bb7d837e53751c2cf2102b582f5df76fded61739bdc",
-      "origin": "ai"
+      "en_sha256": "eb034beea8a4ba2a1af81bb7d837e53751c2cf2102b582f5df76fded61739bdc"
     },
     "dataList[id=956401].desc": {
-      "pl": "Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.\\n\\nCo robimy dalej?<size=0%>",
+      "pl": "Udało się zerwać czerwone nitki oplatające Anomalię.\n\nCo robimy?<size=0%>",
       "kr_sha256": "e07d906b0898ea08a41c109a8d6986d72be5c7ed7be5a443d833ab8f37bebcaa",
-      "en_sha256": "35fb2cbb0aabe86bc122405ff1b553b55bd54316004feb8a6654bee44ef69bef",
-      "origin": "ai"
+      "en_sha256": "35fb2cbb0aabe86bc122405ff1b553b55bd54316004feb8a6654bee44ef69bef"
     },
     "dataList[id=956401].name": {
-      "pl": "Iluzoryczny Motyl Splątanego Żywotu::Wydarzenie Wyboru — Przeszłość",
+      "pl": "Iluzoryczny Motyl Splątanych Żywotów::Wybór Przeszłości",
       "kr_sha256": "904dd0045d9d4c10ab812cef1f24773d278536008477b68a3ec8dd5d93198c79",
-      "en_sha256": "94e6c5ff576a68e79828ccce1a5f90709d6d00806a1e43ea3e894b5370500eef",
-      "origin": "ai"
+      "en_sha256": "94e6c5ff576a68e79828ccce1a5f90709d6d00806a1e43ea3e894b5370500eef"
     },
     "dataList[id=956401].options[#0].message": {
-      "pl": "Odcinamy sadzę.",
+      "pl": "Odciąć sadzę.",
       "kr_sha256": "7f8fc123df56a5e74602051b76c22d467d8ef4b371ab058a32fcf9d8029c0455",
-      "en_sha256": "792e5a9e711e7aef1709257178f619f73ba07fd1acc2ff465c3dd221631ffa75",
-      "origin": "ai"
+      "en_sha256": "792e5a9e711e7aef1709257178f619f73ba07fd1acc2ff465c3dd221631ffa75"
     },
     "dataList[id=956401].options[#0].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Past\":\\n\"Gdy zostaje trafiona przez Grzesznika, Butterfly of Entangled Lives nakłada na tego Grzesznika Poparzenie i Licznik Poparzenia\"",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 1. efekt pasywki ‘Przeszłość’\n“Przy każdym ataku na Motyla Splątanych Żywotów rośnie moc i liczba Oparzenia Grzesznika”",
       "kr_sha256": "de5a6976814a30289cfb0fb6e775ad2862a6c10c9464fb99d68d975bc91d4f85",
-      "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705",
-      "origin": "ai"
+      "en_sha256": "469c3c8881dd35e7246d10cc3fc7e116956c29cbc1a46a733ec7289af4f96705"
     },
     "dataList[id=956401].options[#0].result[#0]": {
-      "pl": "Iluzja rozprasza się, znikając w przeszłości.<size=0%>",
+      "pl": "Iluzja rozprasza się i znika w przeszłości.<size=0%>",
       "kr_sha256": "64aedb396ab6fe53a8e7b16a08c204df1769ce16087f0f04a0cd31cc20749a15",
-      "en_sha256": "ee74758f4b22a49a22b85c539c6ed23de8541e62a993bf9327bbd0454b5eca43",
-      "origin": "ai"
+      "en_sha256": "ee74758f4b22a49a22b85c539c6ed23de8541e62a993bf9327bbd0454b5eca43"
     },
     "dataList[id=956401].options[#1].message": {
-      "pl": "Odcinamy żar.",
+      "pl": "Odciąć żar.",
       "kr_sha256": "dce3b3012cb1e9d7ab6861c6cdbf532a251962bb9df896be0738bc42e6a4ff4d",
-      "en_sha256": "bf0fcc1263c7bf266fa76bba47131d46c4a51bc4c99997834f04a6af65debec5",
-      "origin": "ai"
+      "en_sha256": "bf0fcc1263c7bf266fa76bba47131d46c4a51bc4c99997834f04a6af65debec5"
     },
     "dataList[id=956401].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Past\":\\n\"Umiejętność 'Kalpāgni', ekskluzywna dla stanu 'In the Past' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta zadaje obrażenia Poczytalności przy trafieniu\"",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 2. efekt pasywki ‘Przeszłość’\n“Rośnie moc końcowa umiejętności ‘Ogień kalpy’ (tylko w stanie Przeszłości Motyla Splątanych Żywotów); ostatnia moneta przy trafieniu zadaje obrażenia Poczytalności”",
       "kr_sha256": "37fe570987fdc4e0bca829707f13428e85ce6cb62a4f5b85d322291dcb78d8ea",
-      "en_sha256": "7af72cfdf162b9efdb08d2e8664433dc5fdeb7acefff4ccb0d9cd3113350e8b6",
-      "origin": "ai"
+      "en_sha256": "7af72cfdf162b9efdb08d2e8664433dc5fdeb7acefff4ccb0d9cd3113350e8b6"
     },
     "dataList[id=956401].options[#1].result[#0]": {
-      "pl": "Iluzja rozprasza się, znikając w przeszłości.<size=0%>",
+      "pl": "Iluzja rozprasza się i znika w przeszłości.<size=0%>",
       "kr_sha256": "64aedb396ab6fe53a8e7b16a08c204df1769ce16087f0f04a0cd31cc20749a15",
-      "en_sha256": "ee74758f4b22a49a22b85c539c6ed23de8541e62a993bf9327bbd0454b5eca43",
-      "origin": "ai"
+      "en_sha256": "ee74758f4b22a49a22b85c539c6ed23de8541e62a993bf9327bbd0454b5eca43"
     },
     "dataList[id=956401].options[#2].message": {
-      "pl": "Odcinamy pozostałości.",
+      "pl": "Odciąć szczątki.",
       "kr_sha256": "cddb06c9b534ebde965e88ca29d5911d2f62b9beeab2ac85412b12f3dd000cdf",
-      "en_sha256": "5224b4af2f451a2feeaa5e26951a8a92b1680a959ec44b923e4809ddc45531d1",
-      "origin": "ai"
+      "en_sha256": "5224b4af2f451a2feeaa5e26951a8a92b1680a959ec44b923e4809ddc45531d1"
     },
     "dataList[id=956401].options[#2].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Past\":\\n\"Butterfly of Entangled Lives nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników posiadających dostateczną ilość Poparzenia\"",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 3. efekt pasywki ‘Przeszłość’\n“Grzesznicy z Oparzeniem powyżej określonej wartości otrzymują słabsze leczenie HP i Podatność na Gniew”",
       "kr_sha256": "f931f6c3b51b78840af8d182ceb26ab7422c6c168c8aeac9826d625fd401d567",
-      "en_sha256": "16f2721084e8a18133010dad9237e586a6e6d8e88a56c8a3c0f7cbb35fc9a5a0",
-      "origin": "ai"
+      "en_sha256": "16f2721084e8a18133010dad9237e586a6e6d8e88a56c8a3c0f7cbb35fc9a5a0"
     },
     "dataList[id=956401].options[#2].result[#0]": {
-      "pl": "Iluzja rozprasza się, znikając w przeszłości.<size=0%>",
+      "pl": "Iluzja rozprasza się i znika w przeszłości.<size=0%>",
       "kr_sha256": "64aedb396ab6fe53a8e7b16a08c204df1769ce16087f0f04a0cd31cc20749a15",
-      "en_sha256": "ee74758f4b22a49a22b85c539c6ed23de8541e62a993bf9327bbd0454b5eca43",
-      "origin": "ai"
+      "en_sha256": "ee74758f4b22a49a22b85c539c6ed23de8541e62a993bf9327bbd0454b5eca43"
     },
     "dataList[id=956501].desc": {
-      "pl": "Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.\\n\\nCo robimy dalej?<size=0%>",
+      "pl": "Udało się zerwać czerwone nitki oplatające Anomalię.\n\nCo robimy?<size=0%>",
       "kr_sha256": "e07d906b0898ea08a41c109a8d6986d72be5c7ed7be5a443d833ab8f37bebcaa",
-      "en_sha256": "35fb2cbb0aabe86bc122405ff1b553b55bd54316004feb8a6654bee44ef69bef",
-      "origin": "ai"
+      "en_sha256": "35fb2cbb0aabe86bc122405ff1b553b55bd54316004feb8a6654bee44ef69bef"
     },
     "dataList[id=956501].name": {
-      "pl": "Iluzoryczny Motyl Splątanego Żywotu::Wydarzenie Wyboru — Teraźniejszość",
+      "pl": "Iluzoryczny Motyl Splątanych Żywotów::Wybór Teraźniejszości",
       "kr_sha256": "221b41f0f4cea6ef1129c87a48d7bca50392f4547be53f85647519808ffa4f70",
-      "en_sha256": "f35bfbe5dc2977c9c3c8bf2c2c3f9fa1b86a083a7e1403aef54c2994881af530",
-      "origin": "ai"
+      "en_sha256": "f35bfbe5dc2977c9c3c8bf2c2c3f9fa1b86a083a7e1403aef54c2994881af530"
     },
     "dataList[id=956501].options[#0].message": {
-      "pl": "Odcinamy nić.",
+      "pl": "Odciąć nić.",
       "kr_sha256": "c3f287985de2f9debec5c0def8070a54a131c178feb41923284c3de52005e095",
-      "en_sha256": "1dcb2b69d214f46036a7b13557ee8604bc69c242dd81ea2c830a30855a1e8fbb",
-      "origin": "ai"
+      "en_sha256": "1dcb2b69d214f46036a7b13557ee8604bc69c242dd81ea2c830a30855a1e8fbb"
     },
     "dataList[id=956501].options[#0].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Present\":\\n\"Gdy Butterfly of Entangled Lives trafia krytycznie, nie traci Licznika Oddechu; na początku tury zyskuje dużą ilość Mocy i Licznika Oddechu\"",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 1. efekt pasywki ‘Teraźniejszość’\n“Gdy Motyl Splątanych Żywotów zada trafienie krytyczne, liczba Oddechu nie spada; na początku tury moc i liczba Oddechu mocno rosną”",
       "kr_sha256": "a934fc25f1ec47073221af36072af52fee8403cbf1e72b4155de15c561a38bcb",
-      "en_sha256": "7b43d49fb7f5d2cbba35c89f6721402b44e389dd87c0f37c1d195b954874647a",
-      "origin": "ai"
+      "en_sha256": "7b43d49fb7f5d2cbba35c89f6721402b44e389dd87c0f37c1d195b954874647a"
     },
     "dataList[id=956501].options[#0].result[#0]": {
-      "pl": "Iluzja rozprasza się, blednąc w teraźniejszości.<size=0%>",
+      "pl": "Iluzja rozprasza się i blednie w teraźniejszości.<size=0%>",
       "kr_sha256": "bd68ecee767b013cbed690b870edb84f6342e42ae93f344a230e95e9d6b69452",
-      "en_sha256": "fb674930ed40d3a59a795fefdc59e605c4626f1bdb68bcd4db2be35797c4d513",
-      "origin": "ai"
+      "en_sha256": "fb674930ed40d3a59a795fefdc59e605c4626f1bdb68bcd4db2be35797c4d513"
     },
     "dataList[id=956501].options[#1].message": {
-      "pl": "Odcinamy chwilę.",
+      "pl": "Odciąć chwilę.",
       "kr_sha256": "a821580de4b2bddc7cbff80aa4f8818976ead6a88491b8d7270eeb9942ca75f4",
-      "en_sha256": "2ed1d1b09bd2cf2998bcd523308be68c35999b181ff115761efafa9b5dea7f44",
-      "origin": "ai"
+      "en_sha256": "2ed1d1b09bd2cf2998bcd523308be68c35999b181ff115761efafa9b5dea7f44"
     },
     "dataList[id=956501].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Present\":\\n\"Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives, zyskuje Moc Końcową, a jej ostatnia Moneta podnosi próg Oszołomienia przy trafieniu\"",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 2. efekt pasywki ‘Teraźniejszość’\n“Rośnie moc końcowa umiejętności ‘Pogromienie zła’ (tylko w stanie Teraźniejszości Motyla Splątanych Żywotów); ostatnia moneta przy trafieniu zadaje obrażenia przełamania”",
       "kr_sha256": "01b4c2bb52ff369368c840e48b58a297042673c94e658e85832ba86a5c147e58",
-      "en_sha256": "4010d08fd2edaa4009f8371469379f309eb5a8cdddc66f851da54ccd74bdc37b",
-      "origin": "ai"
+      "en_sha256": "4010d08fd2edaa4009f8371469379f309eb5a8cdddc66f851da54ccd74bdc37b"
     },
     "dataList[id=956501].options[#1].result[#0]": {
-      "pl": "Iluzja rozprasza się, blednąc w teraźniejszości.<size=0%>",
+      "pl": "Iluzja rozprasza się i blednie w teraźniejszości.<size=0%>",
       "kr_sha256": "bd68ecee767b013cbed690b870edb84f6342e42ae93f344a230e95e9d6b69452",
-      "en_sha256": "fb674930ed40d3a59a795fefdc59e605c4626f1bdb68bcd4db2be35797c4d513",
-      "origin": "ai"
+      "en_sha256": "fb674930ed40d3a59a795fefdc59e605c4626f1bdb68bcd4db2be35797c4d513"
     },
     "dataList[id=956501].options[#2].message": {
-      "pl": "Odcinamy skrzydło.",
+      "pl": "Odciąć skrzydło.",
       "kr_sha256": "8a9fd9c1f9d634eac8f036ffbc6d912e82b7b4be9cbad32de8d81b319fb9b9ee",
-      "en_sha256": "15b3f5322eecc92d295ec0f59b40daf01165a097c1ae0c62b0131dd4cb9d13c7",
-      "origin": "ai"
+      "en_sha256": "15b3f5322eecc92d295ec0f59b40daf01165a097c1ae0c62b0131dd4cb9d13c7"
     },
     "dataList[id=956501].options[#2].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Present\":\\n\"Butterfly of Entangled Lives zadaje większe obrażenia przy trafieniu krytycznym w zależności od swojej Mocy i Licznika Oddechu\"",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 3. efekt pasywki ‘Teraźniejszość’\n“Obrażenia krytyczne Motyla Splątanych Żywotów mocno rosną proporcjonalnie do mocy i liczby jego Oddechu”",
       "kr_sha256": "988721d54a1a4a792ad550246cf4b04d08f8630bbb98e22925fb526874072172",
-      "en_sha256": "59712913e85fd90255c880b14143df9b3ce8b7ca326450b688c2f727f5cbb6c7",
-      "origin": "ai"
+      "en_sha256": "59712913e85fd90255c880b14143df9b3ce8b7ca326450b688c2f727f5cbb6c7"
     },
     "dataList[id=956501].options[#2].result[#0]": {
-      "pl": "Iluzja rozprasza się, blednąc w teraźniejszości.<size=0%>",
+      "pl": "Iluzja rozprasza się i blednie w teraźniejszości.<size=0%>",
       "kr_sha256": "bd68ecee767b013cbed690b870edb84f6342e42ae93f344a230e95e9d6b69452",
-      "en_sha256": "fb674930ed40d3a59a795fefdc59e605c4626f1bdb68bcd4db2be35797c4d513",
-      "origin": "ai"
+      "en_sha256": "fb674930ed40d3a59a795fefdc59e605c4626f1bdb68bcd4db2be35797c4d513"
     },
     "dataList[id=956601].desc": {
-      "pl": "Udało nam się zdjąć pasma czerwonej nici owinięte wokół Anomalii.\\n\\nCo robimy dalej?<size=0%>",
+      "pl": "Udało się zerwać czerwone nitki oplatające Anomalię.\n\nCo robimy?<size=0%>",
       "kr_sha256": "e07d906b0898ea08a41c109a8d6986d72be5c7ed7be5a443d833ab8f37bebcaa",
-      "en_sha256": "35fb2cbb0aabe86bc122405ff1b553b55bd54316004feb8a6654bee44ef69bef",
-      "origin": "ai"
+      "en_sha256": "35fb2cbb0aabe86bc122405ff1b553b55bd54316004feb8a6654bee44ef69bef"
     },
     "dataList[id=956601].name": {
-      "pl": "Iluzoryczny Motyl Splątanego Żywotu::Wydarzenie Wyboru — Przyszłość",
+      "pl": "Iluzoryczny Motyl Splątanych Żywotów::Wybór Przyszłości",
       "kr_sha256": "c1932708f674f2be5ff55a245b7928b1889595446c0009676a683a9288c84087",
-      "en_sha256": "dac53fa2878ff726ba904b843c2504a57a215d948c531a15ff5d3dde7d1cfc5d",
-      "origin": "ai"
+      "en_sha256": "dac53fa2878ff726ba904b843c2504a57a215d948c531a15ff5d3dde7d1cfc5d"
     },
     "dataList[id=956601].options[#0].message": {
-      "pl": "Odcinamy zapowiedź.",
+      "pl": "Odciąć omen.",
       "kr_sha256": "e65c28bbce9e491858b536f855e36cfed1327adae580c5e16ff1ac5911f60af0",
-      "en_sha256": "0716c3de9832412866c3e1217e0d84a2b755bb882d791da1550dd51345165902",
-      "origin": "ai"
+      "en_sha256": "0716c3de9832412866c3e1217e0d84a2b755bb882d791da1550dd51345165902"
     },
     "dataList[id=956601].options[#0].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje pierwszy efekt Pasywnego \"Future\":\\n\"Początek tury: Grzesznicy zyskują Licznik Krwawienia\"",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 1. efekt pasywki ‘Przyszłość’\n“Na początku tury liczba Krwawienia Grzeszników rośnie”",
       "kr_sha256": "de630d013dab652332effb4667ce49a344a30ead08aad3cb2625b8a47bef479f",
-      "en_sha256": "1ce2e223f58d7a07c3b13330224d784e4ab6a0740c713a4d44433297dc41b99c",
-      "origin": "ai"
+      "en_sha256": "1ce2e223f58d7a07c3b13330224d784e4ab6a0740c713a4d44433297dc41b99c"
     },
     "dataList[id=956601].options[#0].result[#0]": {
-      "pl": "Iluzja rozprasza się, rozpadając w przyszłości.<size=0%>",
+      "pl": "Iluzja rozprasza się i kruszy w przyszłość.<size=0%>",
       "kr_sha256": "c62d9c7381526f0e747aba49ed25fb180df7527941506b77de15d0d62c302c09",
-      "en_sha256": "10d8adb14c21279c193fef65ca9ba7903c36f0a009d89a01dffb48cd446d7e47",
-      "origin": "ai"
+      "en_sha256": "10d8adb14c21279c193fef65ca9ba7903c36f0a009d89a01dffb48cd446d7e47"
     },
     "dataList[id=956601].options[#1].message": {
-      "pl": "Odcinamy możliwość.",
+      "pl": "Odciąć możliwość.",
       "kr_sha256": "e65949b116ce8279d0ec7eff406a496b20fd20c6d7e3e224b8e440d6e433676e",
-      "en_sha256": "07fdba4c41941428512e21e5aa7ee2095caf3c4ecb0da3f97b411876b129ac1e",
-      "origin": "ai"
+      "en_sha256": "07fdba4c41941428512e21e5aa7ee2095caf3c4ecb0da3f97b411876b129ac1e"
     },
     "dataList[id=956601].options[#1].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje drugi efekt Pasywnego \"Future\":\\n\"Umiejętność 'Bloodflower', ekskluzywna dla stanu 'In the Future' Butterfly of Entangled Lives, zyskuje Moc Końcową; przy trafieniu jej ostatnia Moneta przywraca jej PŻ\"",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 2. efekt pasywki ‘Przyszłość’\n“Rośnie moc końcowa umiejętności ‘Krwawy kwiat’ (tylko w stanie Przyszłości Motyla Splątanych Żywotów); ostatnia moneta przy trafieniu przywraca HP”",
       "kr_sha256": "49f30a8bc37a8fa8302860b31f49bfc3420be48e92ec219a002e402ddcf55c3f",
-      "en_sha256": "e22d1be3efc90293e54f5c994806f71b376c52449eda6119de2c436df57a66dc",
-      "origin": "ai"
+      "en_sha256": "e22d1be3efc90293e54f5c994806f71b376c52449eda6119de2c436df57a66dc"
     },
     "dataList[id=956601].options[#1].result[#0]": {
-      "pl": "Iluzja rozprasza się, rozpadając w przyszłości.<size=0%>",
+      "pl": "Iluzja rozprasza się i kruszy w przyszłość.<size=0%>",
       "kr_sha256": "c62d9c7381526f0e747aba49ed25fb180df7527941506b77de15d0d62c302c09",
-      "en_sha256": "10d8adb14c21279c193fef65ca9ba7903c36f0a009d89a01dffb48cd446d7e47",
-      "origin": "ai"
+      "en_sha256": "10d8adb14c21279c193fef65ca9ba7903c36f0a009d89a01dffb48cd446d7e47"
     },
     "dataList[id=956601].options[#2].message": {
-      "pl": "Odcinamy drogę ucieczki.",
+      "pl": "Odciąć drogę odwrotu.",
       "kr_sha256": "9a8415dde32eb9c36550d0c511512ae7173caa6a8554e4405eabd1f1a5d01823",
-      "en_sha256": "e4c130853514121c6d192c381f5082df462aa5b3ee68710a613a50e63dd351a2",
-      "origin": "ai"
+      "en_sha256": "e4c130853514121c6d192c381f5082df462aa5b3ee68710a613a50e63dd351a2"
     },
     "dataList[id=956601].options[#2].messageDesc": {
-      "pl": "W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago w Sekcji 5 wyłączony zostaje trzeci efekt Pasywnego \"Future\":\\n\"Butterfly of Entangled Lives przywraca PŻ za każdym razem, gdy Krwawienie zostaje aktywowane na niej lub Grzesznikach\"",
+      "pl": "Odcinek 5, Motyl Splątanych Żywotów::Motyl: neutralizuje 3. efekt pasywki ‘Przyszłość’\n“Motyl Splątanych Żywotów odzyskuje HP za każdym razem, gdy na nim lub na Grzeszniku aktywuje się Krwawienie”",
       "kr_sha256": "5746df171912ac992d258ffb154d138a5b1401898af29f0b71fbf3683907914b",
-      "en_sha256": "10d3b6aeff249a9dd6b1492a89eb78a5967dcd135985a8738c05b21dd05d964a",
-      "origin": "ai"
+      "en_sha256": "10d3b6aeff249a9dd6b1492a89eb78a5967dcd135985a8738c05b21dd05d964a"
     },
     "dataList[id=956601].options[#2].result[#0]": {
-      "pl": "Iluzja rozprasza się, rozpadając w przyszłości.<size=0%>",
+      "pl": "Iluzja rozprasza się i kruszy w przyszłość.<size=0%>",
       "kr_sha256": "c62d9c7381526f0e747aba49ed25fb180df7527941506b77de15d0d62c302c09",
-      "en_sha256": "10d8adb14c21279c193fef65ca9ba7903c36f0a009d89a01dffb48cd446d7e47",
-      "origin": "ai"
+      "en_sha256": "10d8adb14c21279c193fef65ca9ba7903c36f0a009d89a01dffb48cd446d7e47"
     },
     "dataList[id=956701].desc": {
-      "pl": "Stacja końcowa.\\n\\nPodróżnik przesiąknięty blaskiem zachodu słońca podchodzi do nas.\\n\\n„Zdaje się, że wiele słów nie jest potrzebnych!”\\n\\n„Poczytajcie sobie i odpocznijcie. Jeśli się spieszycie, możecie wyruszyć wcześniej.”<size=0%>",
+      "pl": "Stacja końcowa.\n\nPodchodzi do nas wędrowiec skąpany w blasku zachodu.\n\n“Wielu słów chyba nie trzeba!”\n\n“Odpocznijcie spokojnie. A jeśli się spieszycie, możecie ruszać od razu.”<size=0%>",
       "kr_sha256": "86e2ca3e91762cf7315e90a20ec7aded6db438cb461e2c9eb56ca5d4cf89e49f",
-      "en_sha256": "95529e3cc24fbc670a31325c37b9a186ef4c5650ac54fc0320a424af96ab615f",
-      "origin": "ai"
+      "en_sha256": "95529e3cc24fbc670a31325c37b9a186ef4c5650ac54fc0320a424af96ab615f"
     },
     "dataList[id=956701].options[#0].message": {
-      "pl": "Pijemy sok i odpoczywamy porządnie.",
+      "pl": "Napić się soku, spokojnie odpocząć i ruszyć dalej.",
       "kr_sha256": "732e32952ae982203a20837989f5792ec2b28a60e2e0c0c3ea53705c45958ba8",
-      "en_sha256": "fdc5626585adf6d9bf8e4b228a73fa9f4f7d4ec0fb93e6c955d6edeb030579e7",
-      "origin": "ai"
+      "en_sha256": "fdc5626585adf6d9bf8e4b228a73fa9f4f7d4ec0fb93e6c955d6edeb030579e7"
     },
     "dataList[id=956701].options[#0].messageDesc": {
-      "pl": "Wybierz, by nałożyć efekt wzmacniający przeżywalność na wszystkie jednostki sojusznicze przez całą tę Sekcję",
+      "pl": "Po wyborze: na tym odcinku wszyscy sojusznicy zyskują efekt zwiększający przeżywalność",
       "kr_sha256": "aa33a0968f70bb939006d6e7571e26c82458e3589acebc44447dbbb457f52af5",
-      "en_sha256": "01a71c6006ccae62c657163822345546a7d3aab56b80ffc1b6cc44cbef6a01ef",
-      "origin": "ai"
+      "en_sha256": "01a71c6006ccae62c657163822345546a7d3aab56b80ffc1b6cc44cbef6a01ef"
     },
     "dataList[id=956701].options[#0].result[#0]": {
-      "pl": "Grzesznicy ukoiwszy pragnienie sokiem i porządnie odpoczywszy, wydają się czuć wyraźnie lepiej.<size=0%>",
+      "pl": "Może dzięki temu, że ugasili pragnienie sokiem i spokojnie odpoczęli, Grzesznicy wyraźnie poczuli się lepiej.<size=0%>",
       "kr_sha256": "3cf2ee10442a7553cdd5d2c4eb1e3ba9806e2d52cb1eb3962f677de501072069",
-      "en_sha256": "d87117727bd66abebf01c7ba4377459d6b4f0252f3a5cd9c8f42642099343054",
-      "origin": "ai"
+      "en_sha256": "d87117727bd66abebf01c7ba4377459d6b4f0252f3a5cd9c8f42642099343054"
     },
     "dataList[id=956701].options[#1].message": {
-      "pl": "Odpoczywamy chwilę i wyruszamy z motylami.",
+      "pl": "Chwilę odpocząć i ruszyć z motylami.",
       "kr_sha256": "32ceadac17defeefc76e1b9b77c3aac4988a248566eb231411e4a2093da373ad",
-      "en_sha256": "c105c1d479b35d63f6ab3bb37a64f730b760edc1154a1d8a8c65c8ab524376af",
-      "origin": "ai"
+      "en_sha256": "c105c1d479b35d63f6ab3bb37a64f730b760edc1154a1d8a8c65c8ab524376af"
     },
     "dataList[id=956701].options[#1].messageDesc": {
-      "pl": "Wybierz, by nałożyć efekt wzmacniający obrażenia na wszystkie jednostki sojusznicze przez całą tę Sekcję",
+      "pl": "Po wyborze: na tym odcinku wszyscy sojusznicy zyskują efekt zwiększający zadawane obrażenia",
       "kr_sha256": "5e1e597b3a4215e8887254176528b356a9791431e7b4dacd1d440ceece6dd58d",
-      "en_sha256": "0076ea743ead877faa1de15ea7677631525112c2a6a42b79bb11a87ec76ab323",
-      "origin": "ai"
+      "en_sha256": "0076ea743ead877faa1de15ea7677631525112c2a6a42b79bb11a87ec76ab323"
     },
     "dataList[id=956701].options[#1].result[#0]": {
-      "pl": "Podążyliśmy za motylami, opuszczając miejsce, nim nasze instynkty bojowe jeszcze wygasły.<size=0%>",
+      "pl": "Nim zatarło się wyczucie walki, w porę odeszliśmy za motylami.<size=0%>",
       "kr_sha256": "4e9662f5a38e789eded579de0712c0cd53b19538e7ae7b01692555faafbb84fd",
-      "en_sha256": "056e2276e6d5eefee0861c691ae0c6d41ba4de752fde61056988f8b5686a4989",
-      "origin": "ai"
+      "en_sha256": "056e2276e6d5eefee0861c691ae0c6d41ba4de752fde61056988f8b5686a4989"
     },
     "dataList[id=956701].options[#2].message": {
-      "pl": "Pośpiesznie ruszamy dalej.",
+      "pl": "Ruszyć w pośpiechu.",
       "kr_sha256": "4737ae0fa58cd7c4403a7b4e18a5a5e00fb04f121214c2354788bbb602bc04c9",
-      "en_sha256": "9fca31c8c12870ea46d5c71a1cdc6624dfcc2bcb116fa55a12c6e15a7dd6b159",
-      "origin": "ai"
+      "en_sha256": "9fca31c8c12870ea46d5c71a1cdc6624dfcc2bcb116fa55a12c6e15a7dd6b159"
     },
     "dataList[id=956701].options[#2].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=956701].options[#2].result[#0]": {
-      "pl": "Postanowiliśmy stawić czoło walce bez żadnego odpoczynku.<size=0%>",
+      "pl": "Postanowiliśmy walczyć bez odpoczynku.<size=0%>",
       "kr_sha256": "821023531b72ac1b2fe9113373c8309c7ca9fde72fabd56a610ae23760ef7284",
-      "en_sha256": "f42603f4c7d609f1f366cd74aa5f74b76c7cb7554bec481e40a007e10b448af6",
-      "origin": "ai"
+      "en_sha256": "f42603f4c7d609f1f366cd74aa5f74b76c7cb7554bec481e40a007e10b448af6"
     }
   }
 }

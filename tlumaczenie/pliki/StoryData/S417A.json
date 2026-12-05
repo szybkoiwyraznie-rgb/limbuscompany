@@ -1,0 +1,174 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czy ta maszyna też… nie wybuchnie, kiedy przestanie działać, tak jak tamta?",
+      "kr_sha256": "0120a3422ab1f839597008430d02fb4bf2c74ceb1c3dad2d3edcfe3d9b92015e",
+      "en_sha256": "726fc217e6e70e60ed381cb757882fed42c1ecc0ff6ac7dbdd1dffcb8457d993"
+    },
+    "dataList[id=10].content": {
+      "pl": "Cel konstrukcji nieznany, jednak wszystkie maszyny działają według tego samego mechanizmu.",
+      "kr_sha256": "cf7ffceed150aa4f1d35062aaadcad494810f7db8fe385b62d3616c464d6ffa8",
+      "en_sha256": "5b56cd0a312d5cb109cd830b6da61d187a26462de5478713c570b19ceeb5e542"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nagrane… wcześniej? Tego się nie spodziewałem…",
+      "kr_sha256": "8f718619fd7e942b47818063c5d2eff66b4f62a0b1b25c27eb86eabac8da1e10",
+      "en_sha256": "7c1184a5ffee701225547d231d4afc88c6865e1d7931440895de97f5edddbee8"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ha, cała okolica się z ciebie nabija, robaczy jegomościu.",
+      "kr_sha256": "8a8082c13e43d73f9aa8cd23d9e6af310b033fd8031f73530e4a6cc261661c2e",
+      "en_sha256": "815c4123beac9026c973ef9396abb78a3bae3706a93338977d269f3fcc5ceb48"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Cały świat na siłę się na mnie uwziął, że aż mnie zatkało…",
+      "kr_sha256": "896f7bc9403fe4ef26914c3e8b5f860d05b7128070201185c6fb2519e49063cf",
+      "en_sha256": "01765693ab429e6d734226712ea6c3d3a895ad206a77c534488dbded6115fd37"
+    },
+    "dataList[id=14].content": {
+      "pl": "Co jest, nawet się nie wkurzysz? Nuda… Hę? C-co jest? Co ci?",
+      "kr_sha256": "53fbfb41f617fa9369daf9625ef25648ec25989ff3b06853595204fd756bdac5",
+      "en_sha256": "122c9163ed8be3739c381d41c06da3a8c9cea47d6f2d529f63c53667dc5585bb"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ugh…",
+      "kr_sha256": "62d05e8692bf61b19efaf753065e271e5c3ebdded4c2bdaead67fa7adf5c490c",
+      "en_sha256": "33241735cc23fe5b823a804889859856353548ab4bd205acb78ec7a71ad16aa1"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Co się dzieje, Ishmael? Wszystko w porządku?>",
+      "kr_sha256": "95cc450bb70ca9a5eb924a59d7f67ce070422e61a5c2fef09b108e2af79111fd",
+      "en_sha256": "0c9a3151242b63a3ba9a75a66ed705e35ceef0eb5a4e26aa167401d2cdbc61ed"
+    },
+    "dataList[id=17].content": {
+      "pl": "Tak… Tylko trochę mnie zemdliło…",
+      "kr_sha256": "6daa285a14a27a3ccb8c7c897af50226f4bc48c351af3cb3651357461f9784d8",
+      "en_sha256": "edeadf43d085ccce5e88a01fe49e115694ffd9dd8d79f0b98f790f3342a414e1"
+    },
+    "dataList[id=18].content": {
+      "pl": "Proszę się mną nie przejmować. Już mi lepiej.",
+      "kr_sha256": "08f5b8fb7905c025b2875fdf065f8544a469a94375a890d674a0ca4635ae7d6a",
+      "en_sha256": "7a45d4c32ce42cf4490710ba4a3944fd40f6f7c87d5e339a09fbff8dbbf6050a"
+    },
+    "dataList[id=19].content": {
+      "pl": "Przepraszam, a ten Sojusz Wyzwolenia Techniki… to właściwie jaka organizacja?",
+      "kr_sha256": "dc54ff36fb158d3209550dc248682e738a66a2eb401c6ff1495fc9f3338447e2",
+      "en_sha256": "26d5f3f5212644c65bd1073a641fdf4812f349f53a3b8913cddb32690c340968"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jak można się było spodziewać, z unieruchomionej maszyny dobiegł złowrogi szum.",
+      "kr_sha256": "b2aa08648bf6642aaa859d06366d15fbf1964011ea12bb3428534bad98f27152",
+      "en_sha256": "5c1acce8fa2b6cf78a488c5f4fd0a3fbfacbfaa495bd2d9781b8240a0c960c8d"
+    },
+    "dataList[id=20].content": {
+      "pl": "A po co ci to wiedzieć? To organizacja terrorystyczna z szumną nazwą i tyle. Nie musimy znać jeszcze ich wartości.",
+      "kr_sha256": "518e957d5a0c3172a0d2c4048a5161c8aa2fb2e260de60dcc5bc0f8b5fb96327",
+      "en_sha256": "126833b76b3bb534b4a11f6566cbda4f731d452a6e283beb26f17f50be43bd04"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ha, ha. A może się przydać, Outis.",
+      "kr_sha256": "06074b817a3477d7ac7c81f86789ab3f0090810dfc5d4bc3f65b88641fd8f2c5",
+      "en_sha256": "52057fd72e06f685c7cf3bca1969b2f332e487ff0681c0d0fb31dfea98e9fdb9"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ja również niewiele wiem. Słyszałem jedynie, że do ich ścisłego grona należy ktoś, kto pracował kiedyś w laboratorium K Corp. Było to przed moim zatrudnieniem, więc nie znam szczegółów.",
+      "kr_sha256": "6c06f352b100693dde9c23d2199fde6e7b2e28a1b3f167fb7a02af1a2b2c6346",
+      "en_sha256": "e3d4c6a97243488cb2ea6a4c60777950dd4a52b35aaa638fa634d33051f8d691"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ta osoba również była badaczką nagrodzoną tytułem Najlepszego Pracownika, tak jak dziś pan dyrektor.",
+      "kr_sha256": "5ea4f6b4c29372d6a3689991845ac6db41f61c729852dfe024102562695cf54e",
+      "en_sha256": "b322a71bdbee89fc0fb0ea88e4ff5afb388f96b0ec58d9333affe734156380d1"
+    },
+    "dataList[id=24].content": {
+      "pl": "Co? A ty skąd to wiesz?",
+      "kr_sha256": "6addad6f971971b90991e3931410f7d51e3e48e2a270f9d6246b28b631973d65",
+      "en_sha256": "adfebd3d78e020811159e603854c7a02d079ce4f8de69551333361519096ab90"
+    },
+    "dataList[id=25].content": {
+      "pl": "Widziałem nazwisko w sali trofeów wyróżnionych pracowników. Czyż nazwisk, które tam widnieją, nie należy znać na pamięć?",
+      "kr_sha256": "fe06659fc428db4467f6dc4295fa68ffa4a62735712144582f7111460caa1226",
+      "en_sha256": "b92ee04b1e7bd7e5bf7c2f4d8275cf3fa94e35159624a5d046fa4f042c3a82d3"
+    },
+    "dataList[id=26].content": {
+      "pl": "Po co ty tam ciągle zaglądasz…?",
+      "kr_sha256": "39541729495e45d6a3891e190eea15952468308cf9a24109d14d9b4964cde74e",
+      "en_sha256": "8dc85caab325e2404ec1be313b491207517a328162cac2c5d0145ed52a04cc1f"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Czemu ktoś, kto był aż Najlepszym Pracownikiem, przyłączył się do terrorystów…",
+      "kr_sha256": "8d7e5eaaee576ac0bca886a2cee2bf8c53dcaf0997c1db8a694de4dd14f5e216",
+      "en_sha256": "08b0836cf63a2822e11b998cd35904f3b30695de26e3de5bcc878e9620d10944"
+    },
+    "dataList[id=28].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=29].content": {
+      "pl": "Czy nie widzieli jej państwo przed chwilą? Tej pani, która z takim zapałem demolowała nasze laboratorium.",
+      "kr_sha256": "9a8bdd9041325a143f1988274439b4aadb8bc77e6b1bc139546ce34a6cb94f49",
+      "en_sha256": "a2db00e80badd8ce49fc5ad447538b2613a2dbdb84625dc85c87090c993fa1c4"
+    },
+    "dataList[id=2].content": {
+      "pl": "Czyli to już drugi raz, jak zabijacie moją maszynę. Tak?",
+      "kr_sha256": "fac2eab7c561665de19f910016e67a1d2f05fd471b0e35a0a31b421b378eb678",
+      "en_sha256": "f62a81e61b8e0f564c592082183c8ecab6cd17222d0efb1f325082fb84648790"
+    },
+    "dataList[id=30].content": {
+      "pl": "Akurat kiedy razem z Shrenne zaczynaliśmy pracę, była, jak by to ująć… dość sławną osobą w firmie.",
+      "kr_sha256": "816df37c6d6a6f16690e1b0650d506fe76ae5fc450968441dd96cf5ec155f6b2",
+      "en_sha256": "58c03af7b39f9131ff1a012479201ada3a5ebf361106eeb90856fc403536f851"
+    },
+    "dataList[id=31].content": {
+      "pl": "Z tego, co słyszałem, mówiła, że chce sprawdzić, gdzie leżą granice techniki K Corp.",
+      "kr_sha256": "3a0f4a7d4db96c32b9cbddfd51f5401cbb02307a26f07da746a42f1a925be824",
+      "en_sha256": "ed419f4e63961a83801703e9dd098a6d63ad04afdc9e4cfcd90a26782994d029"
+    },
+    "dataList[id=32].content": {
+      "pl": "Aż pewnego dnia nagle… rozeszła się plotka, że odeszła z laboratorium.",
+      "kr_sha256": "2d238609a0cf6ed13044dc3d770ec2c7244fdcf3f9018266ea184b749e8b3109",
+      "en_sha256": "28c2cd4d591db680dac0d43536338c7b921d5afd6bb25eb12b899a3fda69aa60"
+    },
+    "dataList[id=33].content": {
+      "pl": "I że wylądowała właśnie tutaj.",
+      "kr_sha256": "1edd9b295db957756b3e7456a266e54a7f3d8dbd7b25d55e5792f9cd1821453f",
+      "en_sha256": "2eb02e24abdb074da4d4b0ce3cdb19e6469eeed04ecec2200d9a01896c4f97cf"
+    },
+    "dataList[id=3].content": {
+      "pl": "Niech pomyślę…",
+      "kr_sha256": "e955503f0302e847eda8b784e8f5487e79b65a441118e28b6ce3c4b289039fb7",
+      "en_sha256": "c289a7d88d475df9dbb73028a14fbb54091b675eae46f7fb51ff44f673e72609"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jesteście karaluchami, które umieją tylko pełzać po ziemi.",
+      "kr_sha256": "621cf4c21ed1725cc34e7140ab57ed3958ac65738d0470be5157578dce029a15",
+      "en_sha256": "4da832278642b36b4f314c5261d21e3c51f3ab0613f486f16a73cd1a046796c6"
+    },
+    "dataList[id=5].content": {
+      "pl": "Już dobrze, już dobrze. Nie bierz tego do siebie, Greg…",
+      "kr_sha256": "efdd6d3055a026e51162c4b42bca506aea7989f3396ac27954a91d728d03d0c3",
+      "en_sha256": "5c4322eaa6e566f357cf14f8271844fb3db5d4567a1b95c0829616f35b1d8760"
+    },
+    "dataList[id=6].content": {
+      "pl": "…Nic sobie nie pomyślałem.",
+      "kr_sha256": "aeb65501ab38bec2c7dc64ca2c9257fa54004000170af5c3e612783d3c096ac0",
+      "en_sha256": "79d0bda3667b302b756cfa4806866c7ba2f30a0e391419b52a2b9fd84c2bc874"
+    },
+    "dataList[id=7].content": {
+      "pl": "Więc… pełzajcie sobie dalej, przebierając nóżkami.",
+      "kr_sha256": "d03c6eb418d77591365e727dc7fe2e747cb726f09da3e60a14997db269a111c4",
+      "en_sha256": "83fc3e40a5aefecf8a5a03768a58c48c33b08ba8ac27b8c4f5e5ed42205780fa"
+    },
+    "dataList[id=8].content": {
+      "pl": "Kto wygodnie pełza po płaskiej ziemi, ten nie musi nawet zadzierać głowy ku niebu, nie?",
+      "kr_sha256": "46e8b0c0f8c88c8c447d4a2c891fb6c8745dc13a6c03c870c7edb5f4f92c154e",
+      "en_sha256": "b8624f2a2c6e4a80bfe5f13ecde9779c503e441f92e177f3c38f6f6a7b2029e0"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ustalone. Po zatrzymaniu maszyna automatycznie odtwarza nagrany głos, a w ciągu kilku sekund wybucha.",
+      "kr_sha256": "b82df4c0c410ba15248d9a1d8cc32f3a14b86191e43aa48446c2f91489a1f2db",
+      "en_sha256": "cf166d6f8d38d8b2bf2d839bfbe21586bca4d4964f25d37983bfc9a4596eb881"
+    }
+  }
+}

@@ -6,3118 +6,3124 @@
 > Radosny nastrój prysł w mgnieniu oka, gdy w samym sercu Gniazda K Corp. rozpętało się piekło.
 > Czas jak zwykle zostaje cofnięty, a mój wzrok przykuwają czyjeś spuszczone oczy.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 18 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
-### Etap 4-1 · Wszyscy Wysiadają
+### Etap 4-1 · Wszyscy wysiadać
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Na pokładzie Mephistophelesa*
 
-> Gdy oprzytomniałem, pośrodku rzekomo spokojnego Gniazda ujrzałem konających Grzeszników. A tuż przede mną… Zacząłem po kolei odtwarzać w pamięci, jak do tego doszło.
+> Gdy oprzytomniałem, zobaczyłem umierających Grzeszników w samym sercu Gniazda, gdzie powinien panować spokój. Przede mną było… Zacząłem powoli odtwarzać w pamięci, co się wydarzyło.
 
 *— Przed walką —*
 
-We were neither highfliers nor greedy vultures; we were merely children who loved technology.
-Do you remember the day when we first felt that we were breathing?
-Back then…
-That breath alone would suffice.
-Or perhaps…
-It was the air that was exceptionally clear that day.
+Nie byliśmy ani ludźmi wielkich ambicji, ani chciwcami; byliśmy ledwie dziatwą, która kochała technikę.
+Pamiętasz ów dzień, gdy pierwszy raz poczuliśmy, że oddychamy?
+Wówczas, widzisz,
+wystarczał nam sam ten oddech.
+A może tylko…
+tylko tamtego dnia powietrze było tak czyste.
 
-#### Nest K’s Ruined Streets
+#### Spustoszone ulice K Corp.
 
-The view is obscured by smoke and dust.
-Terrified screams, hopeless outcries, pained moans, and the sounds of hard objects breaking create a cacophony.
-**Yi Sang:** It is time… to turn the clock.
-I can hear Yi Sang, the only conscious Sinner at the moment, muster up his remaining strength to speak.
-The others are on the floor among dismembered corpses like powerless puppets.
-Fatal injuries were left by an Abnormality.
-Yet, we are in the middle of a Nest.
-Weren’t Abnormalities… supposed to be confined within Lobotomy Corp’s branch facilities or dungeons?
-Meanwhile, the Abnormality pierced Yi Sang’s abdomen as I wondered.
-I had no one else to share this question with.
+Przed oczami mam szarą mgłę dymu i pyłu.
+Zewsząd naraz dobiegają krzyki strachu, wrzaski rozpaczy, trzask pękającego czegoś twardego i jęki bólu.
+**Yi Sang:** Pora… obrócić zegar.
+Usłyszałem, jak Yi Sang, jedyny Grzesznik, który jeszcze był przytomny, z wysiłkiem dobywa z siebie słowa.
+Pozostali Grzesznicy leżą jak bezwładne kukły pośród poszarpanych szczątków.
+Śmiertelne rany zadane przez Anomalię.
+A przecież to samo serce Gniazda.
+Czy Anomalie nie były z natury czymś… co spotyka się tylko w filiach L Corp. albo w lochach?
+Ale właśnie przebito brzuch nawet Yi Sangowi, ostatniemu Grzesznikowi, który się trzymał.
+Więc to pytanie mogłem już zadać tylko sam sobie.
 
 #### Na pokładzie Mephistophelesa
 
-**Hong Lu:** Where are we going this time?
-The Sinners seemed to grow quite accustomed to this work.
-As if we were on a roadtrip, some were far less hesitant to ask about our next destination.
-**Faust:** That’s not quite the right question. This mission begins with a person, rather than a place.
-**Yi Sang:** A person, you say?
-**Faust:** We happen to have a client.
-**Ishmael:** You mean… We take requests from outside like we’re a Fixer Office or something?
-**Don Quixote:** Oho, hath our carriage begun to be frequented by requests already? ¡Excelente! It may take little time at all to become a renowned Fixer!
-**Vergilius:** Quiet. I’ll be answering questions.
-**Vergilius:** As you all know, the Golden Boughs are a relatively recent discovery.
-**Vergilius:** Fortunately, J Corp. and D Corp. didn’t have much interest when we visited their districts.
-**Vergilius:** That is why those facilities were populated by no more than Backstreets miscreants or ragtag Syndicates.
-**Vergilius:** However…There are Wings that have caught wind of their existence and value early, like K Corp, whose turf we’re in right now.
-**Gregor:** Hmm? But I thought we’d already taken the Golden Bough here in K Corp’s Nest?
-**Vergilius:** I never said that there were any rules that say only one Bough may exist in a District.
-**Vergilius:** The distribution of Lobotomy Corp’s branch facilities is more complicated than you’d expect. They can be found everywhere… spread quite literally like tree branches.
-**Sinclair:** Like how one was connected to our estate’s basement…
-**Vergilius:** There also haven’t been any clear definitions about who owns the Boughs.
-**Vergilius:** Which is why everyone’s been playing by the primitive rule that “the first finders of a Bough are its keepers”.
-**Rodion:** Well, that’s how it usually goes with slumbering treasures~
-**Gregor:** In that case… Are you telling us that we’ve accepted the request to earn ownership of a Golden Bough?
-**Vergilius:** To be exact, they made the offer first.
-**Vergilius:** Since a Golden Bough is on the line, we have…
-**Ishmael:** No choice… I get it now.
-**Vergilius:** Thus… Haaa, I don’t know how many times I have to remind you of this, but do not do anything to aggravate the client.
-**Dante:** By the way…
-**Vergilius:** Now then, keep your mouths shut until you’re there. All as usual.
-**Dante:** ……
-**Faust:** Dante seemed to have something to say.
-**Dante:** …Thank you, Faust.
-**Vergilius:** Ah, sorry about that, Dante. I do hope you understand that it’s quite cumbersome to grow used to the concept that the ticking of a clock can be something to respond to.
-**Dante:** …So what are Golden Boughs used for, anyway?
-**Dante:** When I think about it, all we were told was a vague order to collect them… And nothing about what the company plans to do with them.
-**Faust:** ……
-**Faust:** They’re asking about the purpose of the Golden Boughs.
-**Vergilius:** …Uh-huh.
-**Vergilius:** I see you’ve finally begun to ruminate on subjects, Manager Dante. Here you are, growing curious about the company’s plans.
-**Vergilius:** Then I ought to aid your management as a guide by providing kind explanation.
-**Vergilius:** The Golden Boughs…
-**Vergilius:** They are branches, as their name suggests. That’s what we call stems growing from the trunk of a tree. These ones happen to have a golden glow.
-**Don Quixote:** Ohoooo… Forsooth…
-Don Quixote was the only one responding passionately to this information.
-Thanks to this exchange, he painted me as an ignorant bloke who doesn’t even know what a branch is.
-Rodya shrugs at me as if to chaff me for expecting a real answer.
-**Charon:** Verg, the road is blocked. Should I go around it?
-**Vergilius:** ……
-**Ishmael:** It’s blocked?
-**Ishmael:** Strange that there’s a blocked road. This is in the middle of K Corp’s Nest, too; it’s unlikely that there’s a scene—
-Before Ishmael could finish her sentence, a dull thud at the window interrupted her.
-**Rodion:** …Something just got flung at the bus and boinked off… That was a person, wasn’t it?
-**Meursault:** A male individual who appears to be in his early 40s. There seems to be a serious injury in his occipital region. He had already died before the impact.
-**Vergilius:** Yeah, sure doesn’t seem like the average scuffle.
-**Vergilius:** Pitstop. If it’s a problem you can handle, come back after you’re done.
-**Rodion:** …And what about if it isn’t?
-**Vergilius:** The clock’ll have to spin until it’s been dealt with.
-**Dante:** That’s one elegant way to tell us to go die a thousand deaths…
-**Rodion:** Hm, now then…
-**Rodion:** Off the bus.
-**Vergilius:** ……
-**Rodion:** What? Weren’t you about to say the same thing anyway? Saved you the trouble~
-**Hong Lu:** I just can’t wait, what adventures are in store for us this time?
+**Hong Lu:** Dokąd tym razem jedziemy?
+Może dlatego, że zdążyli już trochę przywyknąć do tej pracy,
+niektórzy Grzesznicy dopytywali teraz o kolejny cel podróży, jakbyśmy jechali na wycieczkę.
+**Faust:** Nie tędy droga. Tym razem punktem wyjścia nie jest miejsce, tylko człowiek.
+**Yi Sang:** Człowiek, powiada pani?
+**Faust:** Mamy bowiem klienta.
+**Ishmael:** To znaczy… że przyjmujemy zlecenia z zewnątrz, jak jakieś biuro Fikserów?
+**Don Quixote:** Oho, już się zlecenia na nas sypią? Wyśmienicie! Ani się obejrzym, a będziemy słynnymi Fikserami!
+**Vergilius:** Cisza. Na pytania odpowiadam ja.
+**Vergilius:** Jak wiecie, Złote Gałęzie odkryto stosunkowo niedawno.
+**Vergilius:** Na szczęście ani J Corp., ani D Corp., przez które przejeżdżaliśmy, nie interesowały się nimi specjalnie.
+**Vergilius:** Dlatego kręciły się przy nich tylko męty z Zaułków albo jakieś podrzędne Syndykaty, które zajmowały teren.
+**Vergilius:** Ale… są też Skrzydła, które wcześnie zwęszyły, czym są Złote Gałęzie. Na przykład K Corp., na której terenie właśnie jesteśmy.
+**Gregor:** Hmm? Przecież Złotą Gałąź z K Corp. już zdobyliśmy, nie?
+**Vergilius:** Nie przypominam sobie, żebym mówił, że na jedno Skrzydło przypada tylko jedna Złota Gałąź.
+**Vergilius:** Filie L Corp. są bardziej zawiłe, niż wam się wydaje. Rozrastają się na wszystkie strony… dosłownie jak gałęzie.
+**Sinclair:** Tak jak ta, która łączyła się z piwnicą mojego domu…
+**Vergilius:** Kwestia własności Złotych Gałęzi wciąż nie jest jasno uregulowana.
+**Vergilius:** Dlatego obowiązuje po prostu prymitywna zasada: “Złota Gałąź należy do tego, kto pierwszy ją znajdzie”.
+**Rodion:** No, uśpiony skarb zawsze bierze ten, kto pierwszy zaklepie!~
+**Gregor:** Czyli… przyjęliśmy zlecenie, a zapłatą ma być prawo do Złotej Gałęzi?
+**Vergilius:** Ściśle mówiąc, to oni zaproponowali nam układ.
+**Vergilius:** A skoro stawką jest Złota Gałąź, nie mieliśmy wielkiego…
+**Ishmael:** Wyboru… No tak, jasne.
+**Vergilius:** Zatem… ech, nie wiem, ile razy jeszcze będę to powtarzał, ale nie róbcie niczego, co mogłoby zrazić klienta.
+**Dante:** Słuchaj…
+**Vergilius:** A teraz siedzieć cicho, dopóki nie dojedziemy na miejsce. Jak zwykle.
+**Dante:** …
+**Faust:** Zdaje się, że Dante chciał coś powiedzieć.
+**Dante:** …Dzięki, Faust.
+**Vergilius:** Ach, najmocniej przepraszam, Dante. Niełatwo przywyknąć do tego, że na każde tykanie trzeba odpowiadać.
+**Dante:** …Do czego właściwie służą Złote Gałęzie?
+**Dante:** Jak się zastanowić, to słyszałem tylko, że mamy je zbierać… a nikt nie powiedział, co konkretnie się z nimi zrobi.
+**Faust:** …
+**Faust:** Pyta, do czego służą Złote Gałęzie.
+**Vergilius:** …Proszę, proszę.
+**Vergilius:** Czyżby zaczął pan wreszcie coś rozważać, Kierowniku Dante? Ciekawość wobec poczynań firmy, no proszę.
+**Vergilius:** W takim razie i ja, jako przewodnik, powinienem wesprzeć pana w kierowaniu uprzejmym wyjaśnieniem.
+**Vergilius:** Złota Gałąź to…
+**Vergilius:** Dosłownie gałąź. Część, która chce wyrosnąć z pnia, nazywamy gałęzią. A ta gałąź lśni złotem.
+**Don Quixote:** Ooooch… Zaiste…
+Tylko Don Quixote kiwa głową i żywo reaguje.
+Przez co nagle wyszedłem na ignoranta, który nie zna nawet słowa “gałąź”.
+Jedynie Rodion wzrusza ramionami, jakby pytała, na jaką odpowiedź liczyłem.
+**Charon:** Werg, droga zatkana. Zawracać?
+**Vergilius:** …
+**Ishmael:** Zatkana?
+**Ishmael:** Dziwne, że ślepa uliczka. I to w samym sercu Gniazda K Corp., gdzie nie powinno być żadnych zamieszek…
+Zanim Ishmael skończyła, coś głucho uderzyło o szybę autobusu.
+**Rodion:** …To, co przed chwilą odbiło się od autobusu… to był człowiek, nie?
+**Meursault:** Mężczyzna, na oko po czterdziestce. Rozległe obrażenia potylicy. Nie żył już przed uderzeniem.
+**Vergilius:** Tak, to raczej nie zwykła rozróba.
+**Vergilius:** Wysiadać. Jeśli problem da się rozwiązać, rozwiążcie go i wracajcie.
+**Rodion:** …A jeśli się nie da?
+**Vergilius:** Wtedy zegar będzie się obracał tak długo, aż się da.
+**Dante:** Ależ elegancko powiedziane “idźcie umierać”…
+**Rodion:** Hm, no to…
+**Rodion:** Wszyscy wysiadać.
+**Vergilius:** …
+**Rodion:** Co? Przecież i tak chciałeś to powiedzieć. Wyręczyłam cię~
+**Hong Lu:** Już nie mogę się doczekać. Jaka przygoda czeka nas tym razem?
 
-### Etap 4-2 · Talent i Geniusz
+### Etap 4-2 · Talent i geniusz
 
-*Miejsce: Środek Gniazda K Corp.*
+*Miejsce: Serce Gniazda K Corp.*
 
-> Skąd w samym sercu Gniazda K Corp. wzięła się Anomalia? Spojrzenie Vergiliusa nie pozostawiało wątpliwości: nie mamy wracać do autobusu, dopóki nie opanujemy sytuacji. Mijając uciekający w popłochu tłum, ruszyliśmy w samo centrum piekła.
+> Skąd Anomalie w Gnieździe K Corp.? Sądząc po spojrzeniu, Vergilius mówił poważnie, że mamy nie wracać, dopóki wszystkiego nie załatwimy. Mijając tłumy uciekające w popłochu, zmierzamy do samego środka tego piekła.
 
 *— Przed walką —*
 
-#### Nest K’s Streets
+#### Gdzieś na ulicach K Corp.
 
-**Faust:** As you saw through the bus… we are in the middle of a Nest. A place that should be the furthest from unexpected trouble.
-**Hong Lu:** Hmm… Would that mean this is a precious commotion?
-Everyone except drowsy Hong Lu was tensed up, carefully observing what was going on…
-**Dante:** Hm? Is that…
-Someone was running our way in a hurry from the other side.
-The civilian was too hurried to look ahead; they bumped into the Sinners and fell to the ground.
-**Running Civilian** (*Nest K*): Huff, huff… D-Don’t go that way!
-**Don Quixote:** Come now, you may rest easy! We have galloped hither to save innocent lives such as yours for we are—
-**Ishmael:** We are no such things as heroes, so please don’t say anything unnecessary.
-**Heathcliff:** Oi, we need to cross here. If you’re here to stop us for nothing, then I’ll give you a taste of this bat.
-Looking at Heathcliff’s intimidating face and Ishmael’s frowned expression in turn, the civilian seemed to take a moment to consider which would be more of a threat.
-**Running Civilian:** There’s… something ahead… something that shouldn’t be real…
-**Running Civilian:** I dunno what it was, I’ve never seen anything like it… Everyone was screaming and running, and then… people rolling on the floor… set on fire…
-**Meursault:** Did the entity you witnessed have a form that does not resemble a human?
-**Running Civilian:** …Yeah, you’re right. That’s right…!
-**Ishmael:** Then, if it isn’t a person…
-Keeping the suspected possibilities in our minds, we headed for the center of the disturbance…
+**Faust:** Jak widzieli państwo z autobusu… jesteśmy w samym sercu Gniazda. W miejscu, które powinno być najdalej od nieprzewidzianych zamieszek.
+**Hong Lu:** Hmm… Czyli to rzadka okazja, takie zamieszki?
+Wszyscy oprócz rozleniwionego Hong Lu z napięciem rozglądali się po okolicy, gdy…
+**Dante:** Hm? Co to…
+Z naprzeciwka ktoś biegł w pośpiechu.
+Nie patrzył chyba nawet przed siebie, bo wpadł na Grzeszników i potoczył się po ziemi.
+**Uciekający obywatel** (*Gniazdo K Corp.*): Hhh, hhh… Nie, nie idźcie tam!
+**Don Quixote:** Nuże, uspokójcie się! Przybyliśmy tu, by was ochronić, my…
+**Ishmael:** …nie jesteśmy żadnymi bohaterami, więc proszę nie gadać głupot.
+**Heathcliff:** Ej, my musimy iść tam dalej. Jak nas zatrzymałeś dla byle czego, to oberwiesz pałą.
+Mężczyzna przenosił wzrok z groźnej gęby Heathcliffa na skrzywioną minę Ishmael, jakby przez chwilę rozważał, co jest bardziej przerażające.
+**Uciekający obywatel:** Tam… tam jest… coś, czego nie powinno być…
+**Uciekający obywatel:** Nie wiem, co to, nigdy czegoś takiego nie widziałem… wszyscy wrzeszczeli i uciekali… ludzie tarzali się po ziemi… palili się…
+**Meursault:** To, co tam było, nie miało ludzkiego kształtu?
+**Uciekający obywatel:** …Tak, właśnie. Właśnie tak…!
+**Ishmael:** Jeśli to nie człowiek…
+Każdy w duchu odłożył na bok kilka podejrzeń, które przyszły mu do głowy, i ruszyliśmy w sam środek zamieszania…
 
-#### Nest K’s Ruined Streets
+#### Spustoszone ulice K Corp.
 
-**Sinclair:** W—What’s going on here?
-**Heathcliff:** It could, er… be a Distortion or whatever, no? Like that chicken place?
-**Dante:** No… That’s different… That one is an Abnormality, not a Distortion. I’m sure of this… somehow.
-**Faust:** As Dante suggested, that entity is likely to be an Abnormality. Our manager is able to “sense” it.
-**Dante:** But then, why…
-**Dante:** Why is an Abnormality in the middle of a Nest?
-**Faust:** It’s a phenomenon of which Faust has never been notified. Most Lobotomy Corp. facilities were shut down as soon as the Wing was dissolved.
-I was reminded of the site burial Yuri told us about, but I quickly shook off those gloomy memories.
-**Faust:** Even if an Abnormality did break out in the meantime, there should have been a report informing us of such a fact before this mission.
-**Faust:** It’s hard to imagine that the LCC would have been unable to notice if such an event actually occurred.
-**Sinclair:** …Could they be the security staff that gets sent by K Corp?
-**Ishmael:** Rather than suppressing the Abnormality… they’re just getting completely wrecked.
-**Gregor:** Mmh… It sorta takes me back to the time when we got beat bad in D Corp’s District…
-**Rodion:** Aw, c’mon~ First, that chicken restaurant guy goes cuckoo, and now this? I’m really over this kinda Nest K welcome…
-Right as they complained…
-**Heathcliff:** Gah! Bloody…
-Debris created by the rampaging Abnormality narrowly grazed past us.
-**Heathcliff:** Hah, the hell are you doing? Just watching from here won’t do any of us any good!
-**Heathcliff:** …It’ll crush us all to a pulp.
-**Outis:** ……
-**Outis:** You’re gravely mistaken. Have that insane brat’s daily ramblings finally managed to brainwash you?
-**Don Quixote:** Ho, hark? I prithee, who dost thou mean by this “insane brat”?
-**Outis:** The guide only instructed us to return once the commotion has been dealt with. He never ordered us to deal with it ourselves.
-**Heathcliff:** For goodness’ sake, what’s there to be so damn obtuse about?
-**Heathcliff:** Didn’t you see what just happened? It almost blew my head off! Who knows what else will happen if it keeps up!
-**Heathcliff:** This’ll be over if we just beat that damn thing down… What else do we got? Parking a seat to keep watching, gobbling some chicken? Huh?!
-**Outis:** There’s no need to waste our lives on fights unrelated to our missions.
-**Outis:** I’m sure you filth didn’t even realize, but here’s the thing…
-**Outis:** The more you die, the less efficient you become in battle.
-**Outis:** Experiencing a certain pain will make you learn to fear and avoid it.
-**Meursault:** ……
-**Sinclair:** …People are dying over there as we speak, though?
-**Outis:** Although it will cost much time and many lives… they will eventually suppress it. Just as we do.
-**Outis:** And I must say… I didn’t expect a whining amateur who’d cry out for his parents whenever he died to willingly suggest self-sacrifice.
-**Outis:** Death has become a triviality to you, has it?
-**Sinclair:** ……
-**Meursault:** If we must make the best decision between the Sinners, it’s right to listen to her.
-**Dante:** I…
-We’re not Fixers, and we certainly cannot be heroes.
-Turning the clock obviously hurts whenever I do it, and the pain is something I can never get used to.
-And yet…
-**Dante:** We should suppress it. I can’t logically explain why, but… I feel like we should.
-**Outis:** ……
-**Heathcliff:** I’d have crushed that clock and run out there if you gabbled the same rubbish, clockface.
-**Meursault:** If that is your decision, I will abide by it.
-**Gregor:** Yeah, aight… I’m sure you made the right call.
-**Sinclair:** Hey, um… Thank you for making that decision.
-**Ryōshū:** You worry too much over little things, clock. You won’t be an artist.
-**Outis:** …This judgement was made for none other than you, Executive Manager.
-The Sinners walk ahead after leaving me comments.
-While all the others moved forward, Faust remained and gave me a peculiar stare.
-**Dante:** What is it? You think my judgement was inefficient?
-**Faust:** No, I just thought it would be interesting to see how you react once you’ve reclaimed your memory.
-Faust’s strange statement held me in place for a moment, but I decided I want to deal with the questions that are immediately ahead of me first.
-**Dante:** Faust, I’ve been wondering for a while… Are you really okay with being treated like this, considering your talent and everything?
-Someone of her caliber should have no problem enjoying a luxurious life in the City.
-**Faust:** Faust doesn’t mind. Additionally, “talent” feels like the incorrect word to describe Faust.
-**Faust:** Many can possess talent, but Faust does not want to be included in the many.
-**Faust:** Among the Sinners, if we were looking for a talented individual of the most commonly agreed definition, that would be… Yi Sang. For your information, I am a genius.
-Yi Sang stops walking behind the other Sinners and turns around to face me.
-Looking again, his eyes actually stare into the emptiness behind me.
-**Yi Sang:** …I am no such individual.
-**Yi Sang:** I have long stopped fluttering my wings.
-**Yi Sang:** Thus, it would be of no use to discuss my talent, Manager.
-**Dante:** ……
-Curiously enough, I find that some Sinners feel more distant as we spend more time together.
-**Ryōshū:** What’s that flying machine? It’s been irking me. Got the urge to S.I.D. for the three-thousandth time.
-**Yi Sang:** That… is a device called a drone.
-**Ishmael:** Oh, they might be combat drones K Corp. sent to help us. The Wing seems to be above average in terms of technology.
-**Faust:** No, viewing its design, it doesn’t appear to be equipped with combat functionalities. It also has a camera at the center.
-**Ishmael:** Well… I guess it makes sense to get a close look at the mess happening in a well-off Nest.
-Abashed, Ishmael mumbled.
-**Don Quixote:** Ohh! Will we be featured on the thing called the “news”?
-**Sinclair:** Wait, something’s off… Why’re…
-**Sinclair:** Why are they only filming corpses and dying people?
-**Gregor:** Well, it’s the provocative stuff that draws more attention, doesn’t it?
-**Rodion:** “Look at this terrible incident! See how morbid it is!” or something like that.
-**Sinclair:** But…
-**Rodion:** Hold up, kiddo! In front of you!
-**Sinclair:** Kngh… This is… definitely weird…
+**Sinclair:** C-co tu się stało?
+**Heathcliff:** To… nie może być to całe Zniekształcenie czy jak mu tam? Jak w tej knajpie z kurczakami?
+**Dante:** Nie… to co innego… To nie Zniekształcenie, tylko Anomalia. Jestem… pewien.
+**Faust:** Jak powiedział Dante, to najpewniej Anomalia. Kierownik potrafi to wyczuć.
+**Dante:** Ale dlaczego…
+**Dante:** Dlaczego w samym sercu Gniazda jest Anomalia?
+**Faust:** Faust nigdy nie otrzymała raportu o takim zjawisku. Większość filii L Corp. zamknięto zaraz po upadku firmy.
+Przypomniało mi się, co Yuri mówiła o zasypywaniu terenu, ale zaraz potrząsnąłem głową, żeby odegnać tę myśl.
+**Faust:** Nawet jeśli w międzyczasie jakaś Anomalia uciekła, należałoby się spodziewać raportu przynajmniej tuż przed tą operacją.
+**Faust:** Trudno bowiem przypuszczać, żeby LCC przeoczyło coś takiego.
+**Sinclair:** …Czy ci ludzie tam to pracownicy przysłani przez K Corp.?
+**Ishmael:** Raczej nie poskramiają Anomalii… tylko dają się bezlitośnie rozdeptywać.
+**Gregor:** Mhm… Przypomina mi to, jak nam porządnie spuszczono łomot w filii D Corp.…
+**Rodion:** No weź~ Najpierw ta kurczakownia, teraz to. W K Corp. tak zawsze? Wolałabym już podziękować za takie powitania…
+Ledwie skończyła narzekać…
+**Heathcliff:** Aaa! Cho…
+Odłamki wyrzucone przez szalejącą Anomalię przeleciały tuż obok nas.
+**Heathcliff:** Ha, co tak stoicie? Jak będziemy się tylko gapić jak barany, to i my, i te gnoje…
+**Heathcliff:** …wszyscy pójdziemy na miazgę.
+**Outis:** …
+**Outis:** Chyba się grubo mylisz. Czyżby ta stuknięta smarkula wyprała ci mózg swoim codziennym bełkotem?
+**Don Quixote:** Hę? Gdzież tu jest jakaś stuknięta smarkula?
+**Outis:** Przewodnik kazał nam wrócić, kiedy zamieszanie się skończy. Nigdy nie kazał nam się w nie wtrącać.
+**Heathcliff:** A ty co tak kręcisz jak pies ogonem?
+**Heathcliff:** Nie widziałaś przed chwilą? O mało mi łba nie rozwaliło! Kto wie, co jeszcze na nas spadnie!
+**Heathcliff:** Wystarczy wszystko stłuc i po sprawie… A co, mamy sobie rozłożyć poduszki i patrzeć? Wcinając kurczaka? Co?!
+**Outis:** Chodzi o to, że nie ma potrzeby zastawiać życia w walce, która nie ma związku z misją.
+**Outis:** Wy, szumowiny, pewnie tego nie zauważyliście, ale…
+**Outis:** im częściej się ginie, tym bardziej spada skuteczność w walce.
+**Outis:** Bo najbardziej boimy się bólu, który już znamy.
+**Meursault:** …
+**Sinclair:** …Ale tam cały czas giną ludzie?
+**Outis:** Zajmie to czas i będzie wiele ofiar… ale w końcu ją poskromią. Tak samo jak my.
+**Outis:** A poza tym… nie sądziłam, że chłopaczek, który przy każdej śmierci płakał i wołał rodziców, sam zgłosi się do poświęcenia.
+**Outis:** Śmierć już cię tylko śmieszy, co?
+**Sinclair:** …
+**Meursault:** Jeśli Grzesznicy mają podjąć optymalną decyzję, to ona ma rację.
+**Dante:** Ja…
+Nie jesteśmy Fikserami. Bohaterami też nie możemy być.
+Obracanie zegara zawsze, rzecz jasna, boli, a do bólu nie da się przywyknąć.
+A jednak…
+**Dante:** Poskromimy ją. Nie umiem tego logicznie wyjaśnić… ale czuję, że tak trzeba.
+**Outis:** …
+**Heathcliff:** Zegarowy Łbie, gdybyś i ty gadał te same bzdury, rozgniótłbym cię razem z tym zegarem i sam tam poleciał.
+**Meursault:** Skoro taka decyzja, wykonam.
+**Gregor:** No, dobra… pewnie dobrze wybrałeś.
+**Sinclair:** Eee… dziękuję, że pan tak postanowił.
+**Ryōshū:** Za dużo myślisz o byle czym, zegarze. Artystą to ty nie zostaniesz.
+**Outis:** …To była decyzja z myślą o panu i o nikim innym, Kierowniku.
+Każdy rzuca jakąś uwagę i rusza przed siebie.
+Kiedy wszyscy Grzesznicy już poszli, została tylko Faust i patrzyła na mnie znacząco.
+**Dante:** Co? Też uważasz, że to nieefektywna decyzja?
+**Faust:** Nie. Po prostu ciekawi mnie, jak zareaguje pan, kiedy odzyska wszystkie wspomnienia.
+Jej znaczące słowa na chwilę mnie zatrzymały, ale wolałem zająć się najpierw pytaniami, które miałem tu i teraz, niż przyszłością, nie wiadomo jak odległą.
+**Dante:** Faust, od dawna mnie to ciekawi… Ktoś tak utalentowany jak ty naprawdę godzi się na takie traktowanie?
+Ktoś pokroju Faust mógłby przecież żyć w Mieście jak pączek w maśle.
+**Faust:** Faust nic to nie przeszkadza. A “utalentowana” to chyba nie jest słowo odpowiednie dla Faust.
+**Faust:** Talent może mieć wielu, a Faust nie chce się zaliczać do wielu.
+**Faust:** Gdyby wśród Grzeszników szukać talentu w najzwyklejszym sensie tego słowa, byłby to… pan Yi Sang. Ja natomiast, dla porządku, jestem geniuszem.
+Yi Sang, który niespiesznie szedł za biegnącymi przodem Grzesznikami, staje jak wryty i odwraca się ku mnie.
+Nie, jego spojrzenie mija mnie i trafia w pustkę.
+**Yi Sang:** …Nie jestem nim, nie.
+**Yi Sang:** Dawno przestałem trzepotać skrzydłami.
+**Yi Sang:** Rozprawiać zatem o talencie byłoby rzeczą jałową, Kierowniku.
+**Dante:** …
+Dziwne, ale niektórzy Grzesznicy stają mi się tym bardziej obcy, im dłużej jesteśmy razem.
+**Ryōshū:** Co to za latająca maszyna? Od dawna mnie wkurza. Naszła mnie Ch.P. już trzytysięczny raz.
+**Yi Sang:** To… jest urządzenie zwane dronem.
+**Ishmael:** Ach, może to drony bojowe, które K Corp. przysłała nam do pomocy. Zdaje się, że K Corp. ma technikę lepszą od przeciętnej.
+**Faust:** Nie, sądząc po konstrukcji, nie mają funkcji bojowych. A pośrodku mają zamontowaną kamerę.
+**Ishmael:** No… w zamożnym Gnieździe wybuchła taka zadyma, to chyba nic dziwnego, że zleciały się kamery.
+Wymamrotała zmieszana Ishmael.
+**Don Quixote:** Ooo! Czyżbyśmy więc i my trafili do tak zwanych niuuusów?
+**Sinclair:** Ale te drony… czemu…
+**Sinclair:** Czemu filmują tylko trupy i umierających?
+**Gregor:** No, najwięcej oczu przyciągają mocne obrazki, nie?
+**Rodion:** Taaaki straszny wypadek się wydarzył, coś w tym stylu, co?
+**Sinclair:** Ale…
+**Rodion:** Uwaga, Młody! Przed tobą!
+**Sinclair:** Kh… Jak by nie patrzeć… to dziwne…
 **Dante:** Sinclair!
-**Sinclair:** Look at this thing. Why does it have its camera glued to me…?
-**Ryōshū:** …I don’t appreciate a soulless audience.
-**Meursault:** There is a considerable number of them. And these drones…
-**Meursault:** They appear to be deliberately preventing us from entering the area where the Abnormality is.
-**Gregor:** Can’t be. We’re here to help, so they’d have no reason to get in…
-**Gregor:** Our way… right…?
-Now the drones have started lining up, and formed a wall as if to stop us from proceeding any farther.
-**Mysterious Drone** (*K Corp.*): Greetings, citizens. Please keep ten meters of distance for your own safety.
-**Mysterious Drone:** K Corp’s staff has been dispatched. Your safety is assured. Please keep ten meters of distance.
-**Heathcliff:** No, look, your staff is being slaughtered over there, can’t you see?
-**Mysterious Drone:** Greetings, citizens, your safety is assured. Please keep ten meters of distance.
-**Ishmael:** Hah, the instructions make no sense. What difference is ten meters going to make in this mess?
-**Gregor:** Tsk, not gonna do us any favors, huh…
-**Gregor:** Dunno if they’re malfunctioning or just badly designed, but we’ll have to get rid of all these before we can get to the Abnormality.
+**Sinclair:** Proszę spojrzeć. Czemu on ciągle mnie filmuje…?
+**Ryōshū:** …Nie lubię widowni bez duszy.
+**Meursault:** Jest ich niemało. A te drony…
+**Meursault:** Wygląda na to, że celowo blokują dostęp do obszaru, gdzie szaleje Anomalia.
+**Gregor:** Niemożliwe. Po co by przeszkadzały komuś, kto przyszedł pomóc…
+**Gregor:** …nie?
+Drony ustawiły się teraz w szyku i utworzyły coś w rodzaju muru, jakby nie chciały nas przepuścić.
+**Niezidentyfikowany dron** (*K Corp.*): Dzień dobry. Dla bezpieczeństwa obywateli uprzejmie prosimy o odsunięcie się na co najmniej 10 m.
+**Niezidentyfikowany dron:** Na miejsce skierowano pracowników K Corp. Obywatele są bezpieczni. Uprzejmie prosimy o odsunięcie się na co najmniej 10 m.
+**Heathcliff:** Ale przecież ci wasi wspaniali pracownicy tam zdychają, mówię ci!
+**Niezidentyfikowany dron:** Dzień dobry. Obywatele są bezpieczni. Uprzejmie prosimy o odsunięcie się na co najmniej 10 m.
+**Ishmael:** Ha, ten komunikat od początku nie ma sensu. W takim pobojowisku 10 m różnicy ma nas niby uratować?
+**Gregor:** Tsk, durnoty jakieś…
+**Gregor:** Zepsute czy źle zaprojektowane, wszystko jedno. Trzeba będzie zestrzelić całe to tałatajstwo, żeby bez przeszkód dobrać się do Anomalii.
 
-### Etap 4-3 · Drony i Anomalia
+### Etap 4-3 · Drony i Anomalie
 
-*Miejsce: Środek Gniazda K Corp.*
+*Miejsce: Serce Gniazda K Corp.*
 
-> Torując sobie drogę wśród podejrzanych dronów, próbujemy opanować zamieszanie. Na pierwszy rzut oka widać, że są piekielnie drogie, a widniejące na nich logo K Corp. tylko potęguje moje opory przed ich niszczeniem.
+> Opanowujemy zamieszanie, usuwając po drodze podejrzane drony. Wyglądają na bardzo drogie, a do tego mają wybite logo K Corp., więc niszczenie ich jest wyjątkowo nieprzyjemne.
 
 *— Po walce —*
 
-#### Nest K’s Ruined Streets
+#### Spustoszone ulice K Corp.
 
-**Rodion:** That’s the last of ‘em… They aren’t gonna make us pay for the damages, are they?
-**Faust:** I‘ll try to report that it was an act of self-defense.
-**Rodion:** Fau, darling… Did I ever tell you this? You’re really just so… how do I put it… You rock!
-**Faust:** You were rather late to realize it.
-**Ishmael:** …Something feels strange about this Abnormality. Doesn’t quite feel like the others we’ve fought.
-**Gregor:** Hmm, not sure if we even have that much experience in that department, but…
-**Gregor:** Well, I guess there’s the crowd around us shouting and yelling…?
-**Rodion:** What’s up with these Abnormalities… How’d they show up in the middle of a Nest, and how did they get… more horrifying?
-**Dante:** And I’ve seen that one in the Mirror Dungeons a few times, too. Never in a fight, though.
-**Dante:** Come to think of it… What was the deal with those Abnormalities in the Mirror Dungeons that didn’t fight us?
-**Faust:** Those were glimpses into the Abnormalities’ mental spaces and habitats viewed through cracks in the mirrored world.
-**Yi Sang:** It is a chasm, incredibly narrow and unstable.
-**Faust:** Indeed. Which only allowed for limited interaction.
-**Heathcliff:** Forget that, all I wanna know is… why are these so tough? They’re as nasty as what we faced on the railway.
-**Meursault:** That is certainly true.
-**Sinclair:** Besides, what is this… sickening fluid dripping from them?
-As the Sinners pointed out, the Abnormalities here were clearly different from what we’ve encountered before.
-This is…
-It oozes a mysterious liquid with a blue glint.
-**Faust:** We have no time to analyze its constituents, so we should be careful not to come in contact with it.
-**Rodion:** Yeesh~ No need to tell me. I’m not about to smudge myself with that.
-**Heathcliff:** Oi! Did these things eat bad food off the floor or what? It’s like they’ve got rabies—
-**Sinclair:** Huh? Above you, Mr. Heathcliff!
-Heathcliff was knocked to the ground, unable to resist.
-**Ishmael:** Manager… It looks like you have your work cut out for you.
-**Outis:** …Please remember that I gave you my expostulation, Executive Manager.
-**Outis:** All men, prepare for battle!
-**Dante:** Figured it would come to this…
-I’ve come too far to be afraid of pulling dead Sinners back to life.
-**Dante:** Let’s beat ‘em and head back.
+**Rodion:** Ledwo się z nimi uporaliśmy… Chyba nie każą nam płacić za te drony, co?
+**Faust:** Spróbuję ująć to w raporcie jako uzasadnioną obronę.
+**Rodion:** Fau… Mówiłam ci już? Ty to jesteś naprawdę, jak by to powiedzieć… no, po prostu najlepsza!
+**Faust:** Późno pani do tego doszła.
+**Ishmael:** …Coś tu jest nie tak. Ta Anomalia… jest jakaś inna niż zwykle.
+**Gregor:** Hm, nie wiem, czy mamy z nimi tyle do czynienia, żeby mówić “zwykle”, ale…
+**Gregor:** No, różnica jest taka, że dookoła wrzeszczą gapie…?
+**Rodion:** Co jest z tymi Anomaliami? Mało, że wyskoczyły w samym środku Gniazda, to jeszcze czemu są… straszniejsze niż wszystkie dotąd?
+**Dante:** Poza tym tę Anomalię widziałem już parę razy w Lochach Lustra. Tylko nigdy z nią nie walczyłem.
+**Dante:** Właśnie… co to w ogóle były za Anomalie w Lochach Lustra, które z nami nie walczyły?
+**Faust:** To, co tam widzieliśmy, to obraz duszy i legowisko Anomalii, podejrzane przez szczeliny w Lochach Lustra.
+**Yi Sang:** To szczelina niezmiernie wąska i chwiejna.
+**Faust:** Właśnie. Dlatego możliwa była tylko ograniczona interakcja.
+**Heathcliff:** Nie obchodzi mnie to… Czemu te są takie uparte? Wredne jak te, co je biliśmy na kolei.
+**Meursault:** Istotnie.
+**Sinclair:** A poza tym co to za… obrzydliwa ciecz kapie z tych Anomalii?
+Tak jak mówili Grzesznicy, Anomalie, z którymi walczyliśmy, wyraźnie różniły się od wszystkich dotychczasowych.
+Ta…
+sączyła jakąś niezidentyfikowaną, niebieskawą ciecz.
+**Faust:** Nie ma czasu na badanie jej składu, więc trzeba jak najbardziej unikać kontaktu ze skórą.
+**Rodion:** Bleee~ Wiem. Nie mam zamiaru się tym upaćkać.
+**Heathcliff:** Ej! Te bydlaki się czymś zatruły, czy co? Jakby złapały wściekliznę…
+**Sinclair:** Co? Panie Heathcliffie, nad panem!
+Heathcliff bezwładnie runął na ziemię.
+**Ishmael:** Kierowniku… Zdaje się, że czeka pana sporo roboty.
+**Outis:** …Proszę koniecznie zapamiętać, że ostrzegałam, Kierowniku.
+**Outis:** Wszyscy, gotowość bojowa!
+**Dante:** Liczyłem się z tym…
+Teraz nie ma już co się bać wyciągania martwych Grzeszników z powrotem.
+**Dante:** Wygrajmy i wracajmy.
 
 ### Etap 4-6 · Powrót
 
-*Miejsce: Środek Gniazda K Corp.*
+*Miejsce: Serce Gniazda K Corp.*
 
-> Natrętne drony wreszcie zniknęły z pola widzenia. Pora zebrać myśli i rozprawić się z prawdziwym zagrożeniem — Anomalią.
+> Tych natrętnych dronów wreszcie nie widać. Teraz trzeba się pozbierać i zająć wrogiem, którego naprawdę mamy pokonać: Anomaliami.
 
 *— Po walce —*
 
-As the prolonged cycles of pain came to an end…
+Pętla bólu, która zdawała się nie mieć końca, w końcu jednak minęła…
 
-#### Nest K’s Ruined Streets
+#### Spustoszone ulice K Corp.
 
-**Faust:** The Abnormality has been successfully suppressed. We can return to the bus now.
-It was a “success” that accompanied many deaths and revivals on our side, but I nodded anyway.
-We got back on the bus, harboring a few unanswered questions.
+**Faust:** Anomalia została szczęśliwie poskromiona. Możemy wracać do autobusu.
+Słowo “szczęśliwie” pomijało chyba sporo śmierci i wskrzeszeń, ale na razie skinąłem głową.
+Z kilkoma niewygodnymi pytaniami w zanadrzu wróciliśmy do autobusu.
 
 #### Na pokładzie Mephistophelesa
 
-**Vergilius:** You came back later than expected. I was just about to take my first nap in a while.
-I explained the oddities we ran into earlier to Vergilius. (To be more precise, Faust did the heavy speaking.)
-I was expecting him to coldly tell me to do my job as the middle manager and follow whatever orders I’m given, but his answer was surprisingly earnest.
-**Vergilius:** …The existence of Abnormalities has been almost completely unknown to the public, and we don’t possess all the details on them, either, Dante.
-**Dante:** Didn’t think you’d admit it right away.
-Faust flinched a little, but she didn’t relay what I just said.
-**Vergilius:** Enigmatic as they are… let’s leave Ms. Faust and other departments of our proud Limbus Company to uncover all the details in the future, as we likely ought to.
-**Faust:** …Will do.
-Was Faust given any time at all to do some sort of research on this job?
-The mysteries were left unsolved, but… if Faust accepted the suggestion without a hitch, that probably means she’s thought of a way.
-**Outis:** You, why do you have your shoulders hunched over like that?
-**Outis:** You’re short enough as you are, and this shrunken posture makes you practically imperceptible.
-**Don Quixote:** …I hoped to meet Lord Siegfried again…
-**Gregor:** (Who was Lord Sieg…fried, again?)
-**Ishmael:** Wasn’t that the man who took photos of himself while cutting us down with one hand?
-**Gregor:** (Right… That Zack Friture guy…?)
-Ishmael was breathing audibly through her nose. The incident at the checkpoint must’ve left some deep grudges for her.
-**Don Quixote:** Eager was I to show him… my valiant acts of rescuing imperiled civilians…
-**Don Quixote:** I vowed that I shall meet him again as a Fixer of noble cause…
-**Gregor:** Reunions are more touching if it’s after a long time, Don Quixote. Try thinking that it’s a good thing he didn’t show up today.
-**Vergilius:** It really is strange, though.
-**Vergilius:** He’s not one to miss spectacles with this many spectators around.
-**Hong Lu:** Oho… Is he kind of like a celebrity, then?
-**Vergilius:** You could say that. He has a flair for showmanship, so it’s usual for K Corp. to take advantage of these kinds of commotions by sending him.
-**Vergilius:** But… if he hasn’t shown up for this perfect opportunity to draw the public’s full attention…
-**Dante:** That means this isn’t something they want people to notice…
-**Don Quixote:** I shan’t… take such vicious slander of Lord Siegfried!
-**Don Quixote:** On the fifth row of Page 42 of his autobiography “A Hero Should Keep Smiling Until His Last”, he writes that he shall be there to aid the weak no matter when and where!
-**Vergilius:** …Hah. Alright, you’d best hold that belief of yours dearly.
-**Vergilius:** That way, you’ll have something to cling to when you face the extreme in the future.
+**Vergilius:** Później, niż się spodziewałem. Już myślałem, czy nie uciąć sobie po raz pierwszy od dawna drzemki.
+Opowiedziałem Vergiliusowi o dziwnych rzeczach, które nas spotkały. (Ściśle mówiąc, przekazała to Faust).
+Spodziewałem się chłodnej odpowiedzi w rodzaju “Proszę po prostu robić, co panu każą, Kierowniku Dante”, ale ku mojemu zdziwieniu z jego ust padła rzeczowa odpowiedź.
+**Vergilius:** …Skoro o istnieniu Anomalii niemal nikt w Mieście nie wiedział, to i my nie mamy o nich szczegółowych informacji, Dante.
+**Dante:** Proszę, przyznajesz to bez oporów?
+Faust drgnęła, ale tych słów już nie przekazała.
+**Vergilius:** Takie rzeczy… może z czasem wyjaśni do końca pani Faust razem z innymi działami naszej wspaniałej Limbus Company. Pozwólmy sobie na tę nadzieję.
+**Faust:** …Owszem.
+Czy Faust w ogóle ma tu czas na jakiekolwiek badania?
+Zagadki ostatecznie nie zostały rozwiązane… ale skoro Faust tak chętnie się zgodziła, to pewnie wpadła na jakiś pomysł.
+**Outis:** Ty tam, czemu od dłuższego czasu chodzisz tak zgarbiona?
+**Outis:** I tak jesteś mała, a jak jeszcze kulisz ramiona, to w ogóle cię nie widać.
+**Don Quixote:** …Myślałam, że znowu spotkam pana Siegfrieda…
+**Gregor:** (Pan Zyg… fried, a kto to był?)
+**Ishmael:** A to nie ten typ, który jedną ręką nas ciął, a drugą robił sobie pamiątkowe zdjęcia?
+**Gregor:** (Ach… Zyg… Frytek…?)
+Ishmael wciąż chyba miała tamto zdarzenie żywo w pamięci, bo słyszałem, jak gniewnie sapie przez nos.
+**Don Quixote:** Chciałam… pokazać panu Siegfriedowi, jak ratuję ludzi…
+**Don Quixote:** Wszak przyrzekliśmy sobie, że spotkamy się, gdy zostanę wspaniałą Fikserką…
+**Gregor:** Takie spotkania najbardziej wzruszają po długim czasie, Don Quixote. Pomyśl, że to nawet lepiej.
+**Vergilius:** Rzeczywiście, to dziwne.
+**Vergilius:** On nie przepuściłby zdarzenia, przy którym jest tylu gapiów.
+**Hong Lu:** Oho… Czyli to ktoś w rodzaju gwiazdy?
+**Vergilius:** Coś w tym stylu. Ma talent do widowiskowości, więc K Corp. zwykle wysyła go w takich sytuacjach.
+**Vergilius:** Ale… skoro nie pojawił się przy zdarzeniu, które mogło przyciągnąć wszystkie spojrzenia…
+**Dante:** To znaczy, że nikt nie miał tego zauważyć…
+**Don Quixote:** Nie waż się… tak oczerniać pana Siegfrieda!
+**Don Quixote:** W jego autobiografii, “Bohater winien śmiać się do końca”, na stronie 42, w wierszu piątym, stoi czarno na białym, że pospieszy na ratunek słabym zawsze i wszędzie!
+**Vergilius:** …Ha. No to pielęgnuj to przekonanie.
+**Vergilius:** Przyda się w coś wierzyć, kiedy kiedyś przyjdzie ci przetrwać najgorsze.
 
 ### Etap 4-7 · Zleceniodawca
 
 *Miejsce: Laboratorium K Corp.*
 
-> Po wielu trudach pokonaliśmy Anomalię i wróciliśmy do autobusu. Kto właściwie powierzył nam to zlecenie? Udając, że nie słyszę cichego nucenia Ishmael, wyglądałem przez okno.
+> Po wielu perypetiach pokonaliśmy Anomalie i wróciliśmy do autobusu. Kim jest ktoś, kto chce nam powierzyć zlecenie? Udając, że nie słyszę cichego nucenia Ishmael, podziwiałem widoki za oknem.
 
 *— Przed walką —*
 
-As the futile conversations reached an end, the bus lazily pulled to a stop.
-We’d arrived… in front of a building so tall that it would take a while to count the floors.
-A few shrank down as if intimidated. (I understood Sinclair being one, but Heathcliff and Ishmael also seemed to be pressured.)
-A few looked around with curious eyes…
-And some others walked and carried themselves as if they knew they deserved royal treatment.
+Bezowocne rozmowy dobiegały końca, gdy autobus z leniwym zgrzytem hamulców się zatrzymał.
+Wysiedliśmy… przed wysokim budynkiem, którego pięter nie dałoby się szybko policzyć.
+Niektórzy skulili się onieśmieleni. (Po Sinclairze można się było tego spodziewać, ale ku mojemu zdziwieniu speszeni wydawali się też Heathcliff i Ishmael).
+Niektórzy rozglądali się z ciekawością, wytrzeszczając oczy…
+A niektórzy weszli swobodnym krokiem, jakby takie przyjęcie im się po prostu należało.
 
-#### K Corp. Laboratory Lobby
+#### Hol Laboratorium K Corp.
 
-**Hong Lu:** Fuhu, I guess we’ve earned some renown. We’re finally being invited to places regular people would live.
-**Heathcliff:** Lemme make one thing clear… If the request and the reward’s a load of tosh like the last time, I’m out.
-Heathcliff ground his teeth, whether by Hong Lu’s words or due to memories of what we got into last time we were here.
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ah, you’re a little late as expected.
-**Dante:** As expected?
-**Outis:** That man is…
-**Samjo:** It’s a pleasure to meet you again. I want you to know that this is my heartfelt sentiment and not a formality.
-A familiar face I never expected to see again greeted us.
-**Heathcliff:** …I’m out. Already told ya.
-**Dante:** Give it a moment! Let’s at least hear what he has to say, okay?
-**Heathcliff:** Let go! Do you even get how it feels to have nightmares about doing the tango with raw chickens? Huh?
-**Samjo:** To tell you the truth, my last request was a test to measure your competence.
-**Samjo:** And you passed with flying colors. Congratulations. I mean this one as well.
-**Heathcliff:** Who are you to test and grade us?! You—
-**Samjo:** That’s of course—
-**???:** That’s of course at the discretion of Mr. Samjo, my shrewd secretary. So you must be… from Limbus Company.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): A pleasure to meet you, I’m Dongrang. I heard a lot about you from Samjo—it almost made me a fan.
-**Don Quixote:** Fan??? Didst thou say just now that we have earned thine adoration?
-**Rodion:** It’s just flattery, Don Quixote…
-**Dongrang:** If I’m being quite honest… the test wasn’t my idea. I mean, you aren’t lab hens or anything, and you deserve better than involuntary tests.
-**Samjo:** Indeed, it was my suggestion.
-**Samjo:** I had reason to do so as your “Limbus Company” is a little-known firm that… could or could not be newly established.
-**Samjo:** We couldn’t take the risk of entrusting an unknown organization with a request on Mr. Dongrang’s word alone.
-**Ishmael:** Ahem… So, that means you’re requesting us…
-Ishmael asked for confirmation that this was indeed a direct request, her face seeming rather proud.
-**Dongrang:** Why, of course. Because, you all are…
-**Dongrang:** …….
-**Dongrang:** Ah, why don’t I show you to my lab? There are many fun things to see.
-**Dante:** Changing the subject so shamelessly is only gonna bother us more…
-**Samjo:** Sorry? Are you really going to take these people to your laboratory?
-**Dongrang:** Why not? They passed your test, didn’t they, Mr. Samjo.
-**Dongrang:** And if they’ve got the skills to take down what they called an “Abnormality” as we saw today…
-**Don Quixote:** Aha~ Thou hast heard? My, traces of heroic deeds indeed make themselves known to the masses in no time! Fufu…
-**Dongrang:** Haha, that’s a fun way to put it.
-**Dongrang:** Ah, and you must be the manager… it was Dante, yes? May we speak for a moment?
-Faust tried to say something to Dongrang, but he and Samjo pulled me far away by the time she stepped forward.
+**Hong Lu:** Hi, hi, chyba zrobiliśmy się sławni. Nareszcie zapraszają nas do miejsc, gdzie mieszkają zwyczajni ludzie.
+**Heathcliff:** Mówię od razu… jak zlecenie i zapłata znowu będą od czapy jak ostatnio, to ja się z tego wypisuję. Zapamiętajcie.
+Może przez słowa Hong Lu… a może dlatego, że przypomniał sobie tamten raz, Heathcliff zazgrzytał zębami.
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ach, spóźnili się państwo trochę, zgodnie z przewidywaniami.
+**Dante:** Zgodnie z przewidywaniami?
+**Outis:** Ten człowiek to…
+**Samjo:** Miło znów państwa widzieć. Dla jasności: to nie formułka biznesowa, tylko szczera prawda.
+Przywitała nas znajoma twarz, której nie spodziewałem się już więcej zobaczyć.
+**Heathcliff:** …Idę stąd. Mówiłem?
+**Dante:** Czekaj! Nie powinniśmy chociaż posłuchać, co ma do powiedzenia?
+**Heathcliff:** Puszczaj! Wiesz, jak to jest śnić koszmary, w których tańczysz tango z surowymi kurami? Co?
+**Samjo:** Prawdę mówiąc, poprzednie zlecenie było zleceniem wstępnym, które miało sprawdzić państwa możliwości.
+**Samjo:** Zdali je państwo na znakomitą ocenę. Gratuluję. To również szczera prawda.
+**Heathcliff:** A kto ci pozwolił nas sprawdzać i dawać oceny?! Ty…
+**Samjo:** To oczywiście…
+**???:** To oczywiście wedle uznania mojego bystrego sekretarza, Samjo. A państwo… to Limbus Company, jak rozumiem.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Miło mi, jestem Dongrang. Samjo tyle mi o państwu opowiadał, że omal nie zostałem waszym wielbicielem.
+**Don Quixote:** Wielbicielem??? Rzekłeś przed chwilą “wielbicielem”?
+**Rodion:** To tylko takie gadanie, Don Quixote…
+**Dongrang:** Szczerze mówiąc… ten wstępny sprawdzian to nie był mój pomysł. Przecież nie są państwo kurami doświadczalnymi, to by była przesada.
+**Samjo:** Tak, to ja go zaproponowałem.
+**Samjo:** Bo przecież o “Limbus Company” prawie nic nie wiadomo. Nowa firma… a może i nie nowa. Nie wiadomo, co to w ogóle jest.
+**Samjo:** Nie mogliśmy przecież zawierzyć na słowo panu dyrektorowi i powierzyć zlecenia na własne ryzyko.
+**Ishmael:** Ekhm… Czyli zlecenie…
+Ishmael zapytała z wyraźną dumą na twarzy, czy zlecenie złożono bezpośrednio im.
+**Dongrang:** Oczywiście. Ponieważ państwo…
+**Dongrang:** …
+**Dongrang:** Ach, zamiast tak tu stać, może pokażę państwu moją pracownię? Mam tam mnóstwo ciekawych rzeczy.
+**Dante:** Tak ostentacyjnie połknął resztę zdania, że teraz jeszcze bardziej mnie to gryzie…
+**Samjo:** Słucham? Chce pan ich zabrać do swojej pracowni, panie dyrektorze? Tych ludzi?
+**Dongrang:** A czemu nie? Sam mówiłeś, że zdali sprawdzian, Samjo.
+**Dongrang:** Poza tym skoro tak sprawnie poradzili sobie nawet z tą… jak jej tam, Anomalią…
+**Don Quixote:** Aha~ A więc doszły cię już słuchy? Zaiste, ślady bohaterskich czynów rozchodzą się w mig! Hi, hi…
+**Dongrang:** Ha, ha, zabawnie pani mówi.
+**Dongrang:** Ach, a pan jest Kierownikiem… Dante, tak? Możemy zamienić słówko?
+Faust wystąpiła, żeby coś powiedzieć Dongrangowi, ale on i Samjo zdążyli już odciągnąć mnie na bok.
 
-### Etap 4-8 · Przyjęcie do Pracy
+### Etap 4-8 · Rekrutacja
 
 *Miejsce: Laboratorium K Corp.*
 
-> Natknęliśmy się na twarz, której nie spodziewaliśmy się już więcej oglądać — i żaden z Grzeszników nie wyglądał na ucieszonego tym spotkaniem. Zleceniodawca przedstawiający się jako Dongrang zagaił do mnie przyjaźnie, choć przecież nikt poza Grzesznikami nie rozumie moich słów…
+> Znów stanęliśmy twarzą w twarz z kimś, kogo nie spodziewaliśmy się już zobaczyć. Grzesznicy nie wyglądali na uradowanych tym spotkaniem. Człowiek, który przedstawił się jako zleceniodawca, niejaki “Dongrang”, zagadnął mnie przyjaźnie. Ale przecież moich słów nie słyszy nikt poza Grzesznikami…
 
 *— Przed walką —*
 
-#### K Corp. Laboratory Lobby
+#### Hol Laboratorium K Corp.
 
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): I was too embarrassed to bring it up in front of the whole group, but actually, one of your… employees was an old friend of mine.
-**Dante:** Oh, who is it?
-**Dongrang:** And he wouldn’t give me a nod, either. Perhaps he was embarrassed like me. It was a struggle to hide how disheartened I was.
-**Dante:** Maybe you weren’t as close as you thought, then? …Wait, can you hear my voice?
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Mr. Dongrang, this individual is unable to communicate normally.
-**Dongrang:** That’s why I’m speaking, Mr. Samjo. It’s like I’m back to being a child, muttering my woes to a wind-up toy, don’t you think?
-…That all was a monologue?
-**Dante:** What are you two even doing?
-**Dongrang:** It was mostly because of him that I decided to send my request to you. I can trust a familiar person better than a stranger.
-**Samjo:** See, this is why I can’t let my guard down for even a second. You’re too easily influenced by human attachment…
-**Dongrang:** So, let me ask you a favor; use your tact and consideration to… pretend that you know nothing about the relationship between him and me, okay?
-**Dante:** You haven’t even told me who that friend is…
-I could only let out a deep sigh and shake my head…
-The conversation that never got through ended as arbitrarily as it began.
-**Dante:** This isn’t asking a favor. You’re giving me a notice.
+**Dante:** No… mnie tam wszystko jedno, ale przecież i tak nie rozumiesz, co mówię.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Właściwie wstydziłem się o tym wspomnieć, ale wśród pańskich… pracowników jest mój dawny przyjaciel.
+**Dante:** O, kto taki?
+**Dongrang:** Tylko że on też chyba się wstydził, bo udawał, że mnie nie zna. Strasznie mi było przykro, a jak się namęczyłem, żeby tego nie okazać.
+**Dante:** To może wcale nie byliście przyjaciółmi? …Zaraz, ty mnie słyszysz?
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Panie dyrektorze, z tym panem nie da się normalnie porozumieć.
+**Dongrang:** Właśnie dlatego mówię, Samjo. Czuję się, jakbym znowu był dzieciakiem, który mamrocze swoje zmartwienia nakręcanej lalce, nie?
+…To on mówił do siebie?
+**Dante:** Co wy dwaj właściwie wyprawiacie?
+**Dongrang:** Złożyłem państwu to zlecenie w dużej mierze przez niego. Znajomemu ufa się bardziej niż obcemu, prawda?
+**Samjo:** Widzi pan? Właśnie dlatego nie mogę ani na chwilę stracić czujności. Ulega pan sentymentom…
+**Dongrang:** Więc niech pan, panie Dante, zgrabnie, elegancko i z wyczuciem… uda, że nic nie wie o mnie i tym przyjacielu. Dobrze?
+**Dante:** Przecież ja nawet nie wiem, kto to jest…
+Mogłem tylko westchnąć ciężko i pokręcić głową…
+Rozmowa, która od początku nie miała szans się udać, skończyła się tak samo samowolnie, jak się zaczęła.
+**Dante:** To ma być prośba? To jest polecenie.
 
-#### K Corp. Laboratory Hallway
+#### Korytarz Laboratorium K Corp.
 
-**Samjo:** We’re at the laboratory aisle. Ordinary visitors would not be permitted to go any further…
-**Samjo:** But since you’ve been invited by Mr. Dongrang… I will show you to the interior.
-**Sinclair:** Wow… I hoped… I could work at a company as big as this.
-**Rodion:** Then, maybe you could’ve applied to one~ Why didn’t you give it a shot?
-**Ishmael:** You’re joking, right, Rodion? Not everyone can join these companies. This kind of firm only accepts the very best of the elite.
-**Ishmael:** Like Faust or Yi Sang, for example…
-Ishmael’s remark gave me a good opportunity to bring up my earlier question.
-**Dante:** Yeah, why did you choose to join Limbus Company out of all the options you had? There must’ve been better places to shoot for.
-**Faust:** Because I am Faust.
-**Dante:** ……
-There was a certain energy in her confidently clarifying tone that discouraged me from asking another question.
-**Dante:** What about you, Yi Sang?
-**Yi Sang:** Let me take the trouble of asking in return. Manager, why did you join the company you work for?
-**Yi Sang:** …That should sufficiently answer your question.
-**Dante:** ……
-It looks like Ishmael wasn’t exaggerating about the qualifications it takes to join this firm.
+**Samjo:** To korytarz pracowni. Zwykłego gościa nie wpuszcza się dalej niż tutaj…
+**Samjo:** ale skoro są państwo specjalnymi gośćmi pana dyrektora… zaprowadzę państwa do środka.
+**Sinclair:** Ojej… Ja też… chciałbym kiedyś pracować w takiej wielkiej firmie.
+**Rodion:** To czemu nie złożyłeś papierów gdzieś takim, zamiast do Limbus?~
+**Ishmael:** Żartujesz, Rodion? Tu nie przyjmują byle kogo. To miejsce tylko dla samego szczytu elity.
+**Ishmael:** Takich jak Faust albo Yi Sang…
+Ishmael akurat zgrabnie podsunęła temat, więc pomyślałem, że dokończę pytanie, na które wcześniej nie dostałem odpowiedzi.
+**Dante:** No właśnie, czemu wy dwoje spośród tylu firm wybraliście akurat Limbus? Musieliście mieć mnóstwo możliwości.
+**Faust:** Bo jestem Faust.
+**Dante:** …
+Powiedziała to tonem, jakby dała jasną i wyczerpującą odpowiedź, i ten ton odbierał ochotę na dalsze pytania.
+**Dante:** A ty, Yi Sang?
+**Yi Sang:** Pozwolę sobie odpowiedzieć pytaniem. Czemuż pan, Kierowniku, wstąpił do tej firmy?
+**Dante:** No bo ja nie miałem wyboru.
+**Yi Sang:** …Sam pan sobie zatem odpowiedział.
+**Dante:** …
+Ishmael chyba nie przesadzała, mówiąc, że przyjmują tu tylko szczyt elity,
 
-#### K Corp. Laboratory Room
+#### Pracownia K Corp.
 
-The laboratory was dominated by a stillness that could only be achieved with everyone in total focus.
-**Rodion:** Dante, Dante, Dante, look, there… You see that? The fridge is full of snacks… We could take one… or ten, and they wouldn’t notice!
-And we would break that stillness with nonchalance.
-**Dongrang:** Take as many as you’d like. Mr. Samjo, pack some snacks from the break room into small bundles to give them later.
-**Samjo:** Understood.
-**Rodion:** That’s awesome, Ishy, maybe we should quit our job and join up here?
-**Ishmael:** Everyone can hear you, Rodya…
-**Faust:** Rodion, the work contract says…
-**Rodion:** Joking, Faust. Joking. See?
-**Dante:** ……
-**Dongrang:** Let’s move on to the request—
-**Szurenne** (*K Corp. Laboratory*): You’re bringing outsiders into the building now… What are you, a field trip guide, Dongrang?
-**Dongrang:** Ah. Pardon me for a moment. This is Shrenne. She’s the manager of the department next to mine and a colleague who joined the company at the same time as I did. Visiting me to hurl hurtful words takes up much of her daily routine.
-**Shrenne** (*K Corp. Laboratory*): I figured someone’s got to point out the massive drain on our company's welfare budget that is your team.
-**Dongrang:** Ah, if you’re wondering about how we spend our welfare budget… You’ll see when the Department of the Year trophy is awarded. Right, Samjo?
-**Samjo:** It would take a full day to list the benefits the department chosen as the best receives.
-**Shrenne:** Eugh, you’re snobs, the both of you.
-**Gregor:** Hm. Is that a rival? I do suppose excellence is followed by envy wherever it is.
-**Dongrang:** Envy fuels advancement, as they say, so it’s only right for us to show a little generosity for those following behind. Should we give some of the pies we bought from that store to Shrenne’s department, Mr. Samjo?
-**Samjo:** I was planning to do so. The pepper, chili, lettuce, and curry-flavored ones, specifically.
-**Rodion:** Gasp… That… also sounds tasty?
-**Dongrang:** Haha… Now then, let’s get back to the main topic.
-**Dongrang:** I heard the rumors. They were about a newly formed company collecting organic objects called “Golden Boughs”.
-**Dongrang:** And those Golden Boughs are found exclusively inside the closed-down branch facilities of Lobotomy Corp.
-**Outis:** How did you learn about the existence of Golden Boughs?
-**Dongrang:** It was a recent discovery. We’d been using a Lobotomy Corp. branch near our research facility as a lab until a few months ago.
-**Heathcliff:** You… set up a lab in that horrible place?
-**Sinclair:** But, I thought they were all buried underground…
-**Gregor:** Well… I guess there were rare resources and documents they could use…
-**Faust:** …Did the scope of your research include Abnormalities?
-**Dongrang:** Why, certainly. No researcher could overlook such intriguing subjects.
-**Heathcliff:** Researchers must be all soft in the head if that’s what they’re interested in…
-**Heathcliff:** …Hold on.
-**Heathcliff:** When you were mumbling rubbish and tossing a rock at one of them chickenheads, did you…
-**Samjo:** Ahrmhrm…
-**Faust:** I will say, Heathcliff’s unexpected fits of insight surprise me sometimes.
-**Faust:** You led us into dealing with a Distortion in a “coincidental” encounter so that you could gather data for your research on Abnormalities.
-**Dongrang:** Mr. Samjo here is no good at acting. I suppose it’s due to his upright way of life.
-**Dongrang:** Please understand. We had no means to clearly distinguish a Distortion from an Abnormality.
-**Dongrang:** A person distorts “when the mind crumbles to figurative pieces…” was it? That was a stellar figure of speech. Did you restore his crumbled mind back to health, then?
-**Faust:** There is no way to piece together someone else’s broken mind.
-**Faust:** We merely showed him the way. It was the choice of the restaurant owner whether to stay there or take that path.
-**Dongrang:** Wow, you know so much. If I were just a bit younger, I’d have jumped and hopped trying to high-five you.
-**Faust:** You’re always unwelcome to try.
-**Samjo:** Mr. Dongrang, you’re becoming sidetracked again.
-**Dongrang:** Ah, you’re right. Alright… Then, one day, while we happily indulged in research in that laboratory of the Lobotomy Corp. branch facility, armed terrorists attacked the place. It was all too sudden.
-**Dongrang:** Have you ever seen a bomb set off before your eyes? It’s quite the spectacle. It all starts and ends in a split second. Just like the universe, isn’t it?
-**Outis:** Where are the terrorists now?
-**Samjo:** The members have almost nothing in common, and their motive is unknown. They only showed up recently.
-**Samjo:** In the end, the terrorist organization took over the laboratory Mr. Dongrang’s team had stayed in.
-**Outis:** Mm. That must be when the lab was moved.
-**Yi Sang:** …How severe was the damage?
-Dongrang turned his gaze from Yi Sang to the sporadically unoccupied seats.
-**Dongrang:** You see, those empty seats…
-**Dongrang:** They’ll stay that way for a while. Their owners died—in that act of terror.
-Looking closely, I saw snacks and flowers placed on their cushions, probably as a way to mourn the dead.
-**Dongrang:** Ah, this fellow we only managed to recover a finger from. We couldn’t find the right place to put it, so we’ve been keeping it in storage. It should be over at the display on the second floor.
-A solemn silence filled the office, but Dongrang continued, brushing the empty desk with his hand.
-**Dongrang:** There is so much we had to leave behind.
+bo w pracowni panowała cisza, jaką czuje się tylko wtedy, gdy wszyscy są całkowicie skupieni.
+**Rodion:** Dante, Dante, Dante, patrz… widziałeś? Lodówka jest pełna przekąsek! Jedną… nie, dziesięć można podwędzić i nikt się nie zorientuje!
+A tę ciszę rozbijać przypadło nam.
+**Dongrang:** Proszę brać, ile dusza zapragnie. Samjo, potem zapakuj im przekąski z pokoju socjalnego w porcje i rozdaj.
+**Samjo:** Tak jest.
+**Rodion:** Ale czad, Isia, może razem poszukamy tu nowej pracy, co?
+**Ishmael:** Wszystko słychać, Rodion…
+**Faust:** Pani Rodion, w umowie o pracę…
+**Rodion:** Żart, pani Faust. Żart. Dobrze?
+**Dante:** …
+**Dongrang:** No to teraz treść zlecenia…
+**Shrenne** (*Laboratorium K Corp.*): No proszę, już nawet obcych tu wprowadzasz… Wycieczki po firmie urządzasz, Dongrang?
+**Dongrang:** Ach. Przepraszam na moment, to jest Shrenne. Kierowniczka zespołu w sąsiednim dziale i mój rocznik w firmie. Jej główne zajęcie to przychodzić do mnie i mówić mi przykre rzeczy.
+**Shrenne:** Bo pomyślałam, że ktoś wreszcie powinien powiedzieć, że firmowe pieniądze na świadczenia dla twojego zespołu idą w błoto.
+**Dongrang:** Ach, jeśli ciekawią cię nasze świadczenia… dowiesz się, kiedy dostaniesz puchar za Najlepszy Dział roku. Prawda, Samjo?
+**Samjo:** Gdybym miał wymienić wszystkie przywileje Najlepszego Działu, zeszłaby mi cała noc.
+**Shrenne:** Ech, obaj jesteście tak samo nieznośni.
+**Gregor:** Hm. Rywalka? Wszędzie tak jest: im kto lepszy, tym więcej mu zazdroszczą.
+**Dongrang:** Zazdrość napędza rozwój, więc ten lepszy musi być wyrozumiały. Może poczęstujemy dział Shrenne tymi wczorajszymi z cukierni, co je kupiliśmy z budżetu na firmowe spotkanie, Samjo?
+**Samjo:** Właśnie miałem taki zamiar. Pieprzowymi, paprykowymi, sałatowymi i z curry.
+**Rodion:** Och… To też… brzmi pysznie?
+**Dongrang:** Ha, ha… No to wróćmy do rozmowy.
+**Dongrang:** Słyszałem plotki. Że jest taka nowa firma, która zbiera materię organiczną zwaną “Złotymi Gałęziami”.
+**Dongrang:** A te “Złote Gałęzie” znajduje się tylko w zamkniętych filiach L Corp.
+**Outis:** Skąd wiesz o istnieniu Złotych Gałęzi?
+**Dongrang:** Od niedawna. Do kilku miesięcy temu używaliśmy jako pracowni filii L Corp. w pobliżu laboratorium.
+**Heathcliff:** W tym okropnym miejscu… założyliście laboratorium?
+**Sinclair:** A-ale przecież mówiono, że wszystkie zasypano…
+**Gregor:** No… pewnie zostały tam różne rzadkie surowce i dokumenty…
+**Faust:** …Czy przedmiotem badań były także Anomalie?
+**Dongrang:** Widzę, że pani się zna. Żaden badacz nie przeszedłby obok nich obojętnie.
+**Heathcliff:** To znaczy, że badacze to same świry…
+**Heathcliff:** …Chwila.
+**Heathcliff:** Ty, czy to nie ty wtedy gadałeś jakieś bzdury i rzuciłeś kamieniem w tego z kurzym łbem…
+**Samjo:** Ekhm, ekhm…
+**Faust:** Pan Heathcliff miewa czasem przebłyski zaskakującej przenikliwości.
+**Faust:** Postawili nas państwo przed koniecznością rozprawienia się ze Zniekształceniem, upozorowawszy przypadek, żeby zdobyć dane do badań nad Anomaliami.
+**Dongrang:** Nasz Samjo kompletnie nie umie grać. Pewnie dlatego, że całe życie żył uczciwie.
+**Dongrang:** Proszę nas zrozumieć. Nie mieliśmy jak wyraźnie odróżnić Zniekształcenia od Anomalii.
+**Dongrang:** “Gdy serce rozpada się w gruzy…” wtedy się człowiek zniekształca, tak to szło? Piękna przenośnia. To znaczy, że poskładali mu państwo to rozsypane serce z powrotem?
+**Faust:** Nie da się odbudować cudzego serca, które runęło.
+**Faust:** Wskazaliśmy mu drogę. Czy zostać, czy nią pójść - to już był wybór właściciela Baru u Eunbong.
+**Dongrang:** Ojej, ale pani dużo wie. Gdybym był trochę młodszy, podskoczyłbym i spróbował przybić z panią piątkę.
+**Faust:** Zawsze może pan sobie darować.
+**Samjo:** Panie dyrektorze, znowu zbaczamy z tematu.
+**Dongrang:** Ach, prawda. Więc… pewnego dnia, gdy szczęśliwie prowadziliśmy badania w filii L Corp., doszło tam do zbrojnego ataku terrorystycznego. Zupełnie znienacka.
+**Dongrang:** Widzieli państwo kiedyś, jak bomba wybucha tuż przed oczami? Wspaniały widok. Wszystko zaczyna się i kończy w jednej chwili. Jak wszechświat, prawda?
+**Outis:** Kto przeprowadził ten atak?
+**Samjo:** Tożsamości członków nie da się ustalić, tak są różnorodni, a ich cel również pozostaje nieznany. Zaczęli się pokazywać dopiero niedawno.
+**Samjo:** W rezultacie pracownię, w której przebywał zespół pana Dongranga, zajęła ta grupa terrorystów.
+**Outis:** Hm. Czyli wtedy przenieśliście pracownię.
+**Yi Sang:** …Jak duże są straty?
+Dongrang przez chwilę przyglądał się Yi Sangowi, a potem odwrócił głowę ku tu i ówdzie zionącym pustką stanowiskom.
+**Dongrang:** Te puste miejsca…
+**Dongrang:** jeszcze jakiś czas zostaną nieobsadzone. Ich właściciele nie żyją. Zginęli w tamtym zamachu.
+Przyjrzawszy się, zauważyłem, że na pustych miejscach gdzieniegdzie leżą słodycze i kwiaty, jakby ku pamięci.
+**Dongrang:** Ach, z tego kolegi udało się uratować tylko palec, ale nie było go gdzie położyć, więc trzymamy go osobno. Powinien być w gablocie na pierwszym piętrze.
+Biuro wypełniła uroczysta cisza, ale Dongrang przesuwał dłonią po pustym biurku i mówił dalej, jak gdyby nigdy nic.
+**Dongrang:** Musieliśmy tam zostawić tyle rzeczy.
 **Gregor:** …Dongrang…
-**Dongrang:** I especially miss the plaque modeled after the face of my character, that was a favorite souvenir of mine.
-**Gregor:** I’ll be stumped, I can’t tell how much of what he says is a joke and how much of it is serious.
-**Outis:** What about that seat, then?
-Our attention was brought to a white desk that was completely empty.
-**Dongrang:** Ah, that one is reserved.
-**Dongrang:** We’re waiting for a new employee to take that seat.
-**Ishmael:** Oh… Is there an application guideline for the position, then? Where can I see it?
-**Samjo:** Ahem.
-Ishmael’s bright-eyed inquisition was interrupted by Samjo’s displeased utterance.
-**Dongrang:** Oh dear, our Mr. Samjo is feeling all uncomfortable now. Shall we actually get to the point then, Samjo?
-**Samjo:** Let me be blunt; I suggest an accord that will benefit both parties.
-**Samjo:** If you help us retake the laboratory, we’ll yield the ownership of the Golden Bough we found to you.
-**Faust:** I have a question. Is this a fixed contract, or a post-fulfillment review contract? Will it be represented by delegate bodies or co-executive members?
-**Samjo:** Allow me to answer that. This will be an immediate delegate-body-represented contract with no warranty liability. A contractual signing overseen by an observer from a Grade 1 Contract Office will take place following due process.
-**Dante:** A Contract Office…? I-I dunno what’s going on… Does it really have to be so complicated?
-**Ishmael:** In J Corp’s District, we couldn’t get the Golden Bough right away despite winning because we didn’t have anyone overseeing the deal.
-**Gregor:** Oh… That Ayuda from the Merry Archils? She started a fight even after Rodya won the game.
-**Sinclair:** It’s Aida from Los Mariachis…
-**Ishmael:** That’s right. Instead of playing the role of the observer, she left us with no choice but to take the Bough with force.
-**Ishmael:** Which is why it is safer to use the service of an Association or a Contract Office to stand as an observer or to notarize the contract even if it can be costly. That’s what Faust probably considered most carefully, I think.
-Ishmael explained like it was common knowledge. I guess it’s something well-known among City folks…
-**Faust:** This contract certainly favors our side.
-**Faust & Samjo** (*Both*): As long as the goal is achieved.
-…We watched with our mouths agape as the two declared the conclusion at once.
-**Dongrang:** This is a secret, but, I frankly don’t get more than half of what Samjo says. I just nod like “Oh I see~” and move on.
-**Gregor:** Isn’t that a coincidence? It’s the same for us, too.
-**Ishmael:** Aren’t you supposed to be the last person to be ignorant of your secretary’s words…?
-**Hong Lu:** Aha, still, I guess making a contract with K Corp’s laboratory means we won’t be fighting against the Wing’s staff for a while.
-**Hong Lu:** You know, those people who would keep healing their wounds.
-The team fell into a somber silence. All the memories related to them were filled with misery and suffering.
-**Dongrang:** Ah, so you’ve seen K Corp’s regenerative technology already.
-**Rodion:** Ugh, we’ve more than seen it!
-**Gregor:** Had to deal with it over and over, I get sick of the thought…
-**Dongrang:** Ah… Why don’t I show you around my lab instead, then? It’s not here, though… You’ll have to take the elevator once more.
-**Samjo:** Geh? You would show them that much, Mr. Dongrang? That place is off-limits for unauthorized personnel…
-**Dongrang:** Hah, you just made a really funny noise, Mr. Samjo. Well, it shouldn’t hurt. We’re hanging out a bit to celebrate the provisional contract being signed.
-I wasn’t sure if that was an appropriate way to celebrate things… but since no one on the team objected, I decided to follow him.
+**Dongrang:** Zwłaszcza plakietkę z nagrodą, z moją twarzą w wersji rysunkowej. To była moja ulubiona pamiątka.
+**Gregor:** No i masz, nigdy nie wiadomo, co ten jegomość mówi na żarty, a co serio.
+**Outis:** A tamto miejsce?
+Spojrzałem na śnieżnobiałe biurko, zupełnie puste, bez niczego.
+**Dongrang:** Ach, to miejsce jest zarezerwowane.
+**Dongrang:** Czekamy, aż przyjdzie nowy pracownik.
+**Ishmael:** Och… To jest jakieś ogłoszenie o naborze? Gdzie można je zobaczyć?
+**Samjo:** Ekhm.
+Ishmael z błyskiem w oczach próbowała wyciągnąć coś więcej, ale przerwało jej niezadowolone chrząknięcie Samjo.
+**Dongrang:** Ojej, nasz Samjo się nachmurzył. To może przejdźmy wreszcie do rzeczy? Samjo.
+**Samjo:** Powiem wprost. Proponuję układ korzystny dla obu stron.
+**Samjo:** Jeśli odbiją państwo dla nas przejętą pracownię, przekażemy państwu prawo własności do znalezionej przez nas Złotej Gałęzi.
+**Faust:** Mam pytanie. Czy to umowa ostateczna, czy z weryfikacją po wykonaniu? Wykonanie przez organ przedstawicielski czy wspólne?
+**Samjo:** Odpowiadam. Umowa zawierana od ręki, bez rękojmi za wady, wykonywana przez organ przedstawicielski. Zgodnie z procedurą odbędzie się też podpisanie w obecności świadka z biura kontraktowego 1. stopnia.
+**Dante:** Biura kontraktowego…? N-nie wiem, o co tu chodzi… ale czy to musi być aż tak skomplikowane?
+**Ishmael:** W J Corp. nie mieliśmy porządnego świadka i dlatego nie dostaliśmy od razu Złotej Gałęzi, pamięta pan?
+**Gregor:** Ach… ta cała Ajda od Mariaczków? Rodion wygrała grę, a ta zamiast dotrzymać słowa, rzuciła się na nas z pięściami.
+**Sinclair:** Aida z Los Mariachis…
+**Ishmael:** Tak, właśnie. Aida, która miała być świadkiem, w mgnieniu oka zmieniła front, więc musieliśmy wziąć Gałąź siłą.
+**Ishmael:** Dlatego najbezpieczniej jest wziąć Stowarzyszenie albo biuro kontraktowe, żeby było świadkiem albo poświadczyło umowę, nawet jeśli to kosztuje. Pewnie właśnie na to Faust zwróciła największą uwagę.
+Ishmael wyrecytowała to jednym tchem, jakby to była oczywistość. W Mieście to chyba powszechnie znany sposób…
+**Faust:** Ten sposób zawarcia umowy jest dla nas zdecydowanie korzystny.
+**Faust i Samjo** (*Jednym głosem*): Pod warunkiem, że cel zostanie osiągnięty.
+…Wszyscy z otwartymi ustami patrzyliśmy, jak tych dwoje mówi chórem.
+**Dongrang:** Zdradzę państwu sekret: tak naprawdę nie rozumiem ponad połowy tego, co mówi Samjo. Mówię tylko “Aha~” i jedziemy dalej.
+**Gregor:** Co za zbieg okoliczności. My też…
+**Ishmael:** Pan chyba akurat powinien to rozumieć…?
+**Hong Lu:** Aha, ale jeśli zawrzemy umowę z laboratorium K Corp., to przez jakiś czas nie będziemy musieli walczyć z ich ludźmi.
+**Hong Lu:** Z tymi, którzy leczyli się bez końca, choćby nie wiem jak ich ranić.
+Na chwilę wszyscy spoważnieli. Wspomnienia z tamtego czasu były jednym pasmem udręki i grozy.
+**Dongrang:** Ach, czyli widzieli już państwo naszą technikę regeneracji, chlubę K Corp.
+**Rodion:** Uch, czy tylko widzieliśmy?!
+**Gregor:** Przerabialiśmy to w kółko, aż się rzygać chce…
+**Dongrang:** Och… To może zamiast tego, na pamiątkę, pokażę państwu moją pracownię doświadczalną? Nie tutaj… trzeba jeszcze raz pojechać windą.
+**Samjo:** Gek? Chce im pan pokazać nawet to, panie dyrektorze? Tam wstęp mają tylko upoważnieni…
+**Dongrang:** Ha, ale śmiesznie zabrzmiałeś przed chwilą, Samjo. E tam. Pójdziemy się trochę rozerwać z okazji zawarcia umowy.
+Nie wiem, czy to akurat stosowny sposób na uczczenie umowy… ale nikt specjalnie nie protestował, więc postanowiłem pójść za nim.
 
-### Etap 4-9 · Ampułki Regeneracyjne
-
-*Miejsce: Laboratorium K Corp.*
-
-> Nachwaliwszy się technologią regeneracji K Corp., Dongrang poszedł o krok dalej i zaprosił nas do swojego laboratorium. Nie zważając na zszokowaną minę Samja, ruszyliśmy za nim.
-
-*— Przed walką —*
-
-#### K Corp. Laboratory - Modification Lab
-
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): This is where regenerative ampules are made.
-**Dongrang:** They’re publicly called “HP bullets”… but the underlying principle is a nanobot-based medical treatment.
-**Dongrang:** There have been struggles here and there, but at the moment, the ampule I sliiightly modified recently is the most commonly used version.
-**Heathcliff:** So let me get this straight… You’re the one who supplied that? Dammit, do you have any idea how much that made us suffer—
-**Ishmael:** We barely managed to crawl over that adversary…
-**Dongrang:** I’m relieved that none of you seem to have passed away or suffered severe wounds, at the very least.
-**Dongrang:** Ah! That reminds me, I was told companies have different definitions of “death on the job” and the processes of dealing with them. I’m sure Mr. Samjo gave me an explanation on it…
-**Gregor:** So, Dongrang, are you… continuing your research on improving those cure-all nanobots?
-**Dongrang:** Haha, of course not. HP bullets have long been commercialized. My project right now is the improvement of livestock using them.
-**Ishmael:** Improving… livestock?
-**Dongrang:** If “cutting” as a concept is reduced to irrelevance… if it becomes limited to a fleeting moment…
-**Dongrang:** Think about it. We can get an endless supply of high-quality meat.
-**Dongrang:** And it’s not just any meat; the flesh will come from livestock researched and improved with the combined efforts of countless minds… That’s the quality and rarity we’re talking about.
-**Hong Lu:** It seems…
-**Hong Lu:** Dongrang has a love for meat as deep as Rodya’s!
-**Dongrang:** Hmm… Love, you say? You might be right, if endlessly devoting time and care could be called love.
-**Heathcliff:** Hah. I guess snobby bunches get along well, eh?
-**Dante:** Don’t beat up our client, okay, Heathcliff?
-**Heathcliff:** Depends on how they behave.
-We see live chickens whose wings and legs are being sliced endlessly. They don’t even struggle, as if they feel no pain.
-**Gregor:** Hmmm… Is this how nanobots look? All I see is liquid…
-**Dongrang:** When infinitesimal particles have fluidity, they will look pretty much the same as fluid.
-**Sinclair:** Ugh… Is it really necessary to go this far for food?
-**Heathcliff:** This sight is too disgusting to handle for a rich boy who grew up on juicy meat, eh?
-**Rodion:** …Kiddo, there are lots of people in the world who’d go any length for a meal.
-**Sinclair:** No, I mean… This isn’t the same. And my family wouldn’t eat any meat… I, I was an exception, though…
-**Sinclair:** Why does it have to be like this? What I’m trying to say is…
-**Ishmael:** Ah, I think I know what you’re getting at.
-**Ishmael:** It does feel rather unnatural, doesn't it? If it was simply for the sake of improving food... there could've been more efficient ways to do it.
-**Rodion:** Ahh~ There's one thing I can say for sure. If this technology had been made available in the Backstreets...
-**Rodion:** My friends and I wouldn't have had to rummage through trash cans.
-**Yi Sang:** ...Technology.
-**Yi Sang:** No, this is no more than breeding.
-**Yi Sang:** They will never realize they have the ability to fly for their entire lives.
-Yi Sang spoke, staring directly into Dongrang. It was unusual of him to take this much interest in matters.
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): I must object. Chickens cannot fly in the first place, and this technology is providing quality welfare to many...
-**Dongrang:** It's okay, Samjo.
-**Dongrang:** For someone who usually wouldn't look others in the eye to glare directly at a person...
-**Dongrang:** That's a sign of desperation, isn't it?
-**Yi Sang:** ……
-**Dongrang:** The husbandry...
-**Samjo:** ...Something seems to have happened to the lab.
-**Samjo:** Will it be a good choice to head there now?
-**Dongrang:** It'll be fine, Samjo. They're skilled enough that they got out of a scuffle with K Corp. security staff armed with our regenerative ampules without a scratch.
-
-### Etap 4-10 · Organizacja Terrorystyczna
+### Etap 4-9 · Ampułki regeneracyjne
 
 *Miejsce: Laboratorium K Corp.*
 
-> Do laboratorium wtargnęli intruzi. Samjo nazwał ich terrorystami, lecz napastnicy z oburzeniem odrzucili to miano, przedstawiając się jako „Sojusz Wyzwolenia Technologii”. Nazwa nie miała znaczenia — aby ujść cało z wybuchu i wykonać zlecenie, musieliśmy stawić im czoła.
+> Dongrang rozwodził się nad techniką regeneracji K Corp., a potem poszedł o krok dalej i zaproponował, że pokaże nam laboratorium. Nie zważając na przerażoną minę Samjo, ruszyliśmy do pracowni Dongranga.
 
 *— Przed walką —*
 
-#### Invaded K Corp. Laboratory
+#### Laboratorium K Corp. - pracownia ulepszania
 
-**Komunikat** (*K Corp. Laboratory*): An explosion has been detected. Please protect yourselves from danger by swiftly moving under your desks.
-**Intimidating Machine** (*???*): ……
-**???:** Whoops... That was a misfire.
-**Komunikat:** A second explosion has been detected. Please activate the regeneration ampule in your possession, and...
-**Komunikat:** Please wait for K Corp's security staff that will arrive within 18 seconds of, of, of...
-**???:** Same old announcement. I wonder, why are broadcasts like that told in such calm voices?
-**???:** Won't a little gasping and panicking be more effective in getting people to evacuate?
-**???:** See, getting so preoccupied with all that technology and science nonsense dulls your empathy with feelings.
-**???:** ...You talk too much. Be quiet.
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Is everyone alright? If you aren't, take a regeneration sample. A cross-compatibility test is normally needed, but we're in an emergency...
-**Gregor:** ...You look unfazed. Doesn't a terrorist attack usually throw everyone into chaos?
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): The first attack did have everyone panicking. The explosive detection broadcasts didn't exist, either. Mister Samjo hid under his desk for quite some time...
-**Samjo:** As I keep saying, the attack occurred in the lobby, and I was merely attempting to pick up a notebook that fell under the desk.
-**Samjo:** You must take this situation seriously, Mr. Dongrang. An attack on a K Corp. laboratory in the middle of the Nest is not a matter of course.
-**Dongrang:** For sure, they managed to arrive at the floor where the researchers are. Oh, I think I sprained my left ankle, Samjo.
-I watched as Samjo injected a regeneration ampule into Dongrang's body.
-**Outis:** Are they the terrorists that are occupying the Lobotomy Corp. branch?
-**Dongrang:** Indeed. Speak of the devil.
-**Sinclair:** They're part of the terrorist organization? They don't really look like well-trained combatants...
-**Heathcliff:** Would you look at that, you got an eye for that now, kid?
-**Samjo:** It's natural. They aren't the ones directly engaging in combat.
-**Samjo:** It should take a single glance to notice that they appear lean and frail just like Mr. Dongrang.
-**Heathcliff:** I've seen rich sods that don't get into fights still get body-enhancing augments just in case. You sure they aren't just acting weak?
-**Faust:** It's not necessarily the case. As varied as ways to augment the body are, some may be repulsed by it, physically or mentally.
-**Faust:** Some Nests even forbid their residents from getting procedures above a certain level of power if they aren't qualified.
-**Rodion:** They don't want the lowly to rise up and topple the ruling class over, huh?
-**Faust:** I couldn't deny those possibilities. Each Nest must have its own reasons.
-**Faust:** But, fundamentally speaking, augmenting procedures are like high-performing vehicles. If an unqualified driver were to try and handle a vehicle with a power output above what they can handle...
-**Faust:** Layers of order in the Nest would fall apart in no time, so they'd like to prevent that from happening.
-**Dongrang:** Sorry to interrupt your passionate exposition, the pain was genuine for me, just so you know.
-Soon enough, people wearing familiar outfits appeared, along with the unforgettable beats of footsteps.
-**Don Quixote:** Eek!
-**Sinclair:** T-The ones from the checkpoint...
-**Ishmael:** And now they're our reliable allies.
-**Dante:** Those robots... They look seriously hostile...
-**???** (*Terrorist Organization?*): Hemorrhage within five seconds. Spinal damage of at least 12 centimeters in length. Direct impact on coronary artery. Destruction of the cranium.
-**???:** These steps will ensure that the enemy meets immediate death without unnecessary suffering.
-**???:** It can do that, but wasn't it mainly to fully destroy the brain so that they can't regenerate themselves?
-**???:** Hey, if you don't mind, could you pretend to be dead if this doesn't kill you right away? My buddy stayed up all night upgrading the instakill function.
-**???:** Quiet.
-**???:** See~ I told you. With that recoil distance, it only reaches as deep as the occipital lobe. Did you really have to learn it through trial?
-**???:** Damn it... It should have gone all the way through the temporal lobe.
-**Dongrang:** We can't lose to them, we have robots of our own. They should be here any minute now...
-**Dongrang:** Aha, there it is! The regeneration ampule administration drone.
-**Ishmael:** It must be pretty handy to have them. Do they inject the ampules right as the staff is injured?
-**Samjo:** Yes, as long as their heads aren't lost... and the ampule is injected before the golden time passes and their brain stops functioning... They're practically undying.
-**K Corp. Security** (*K Corp.*): ...Kgh.
-**Samjo:** Injuries like holes in internal organs...
-**K Corp. Security:** ...Kurgh!
-**Samjo:** Or broken bones can be healed in seconds.
-**Ishmael:** Even still... They wouldn't be immune to pain. How can they be so calm about it...
-**Ishmael:** They won't even bat an eye at a colleague right next to them being cut down.
-**Meursault:** Natural behavior.
-**Meursault:** If all wounds can be healed up in seconds, all judgement regarding it will be secondary.
-**Hong Lu:** If that's the case... Will we become like that eventually?
-**Meursault:** I don't see a reason to think about such things.
-**Hong Lu:** I was just curious.
-**???:** By the way... Who are these new faces with unfamiliar outfits? Anyone wanna introduce yourself?
-**???:** None of our business.
-**???:** True. But it's kinda awkward to be just facing them. Someone's gotta talk, no?
-**Ishmael:** ...Why should we introduce ourselves to a terrorist organization?
-**???:** We're no mere terrorist organization. Watch your words.
-**???:** I don't hate the sound of it. It lines up with my beliefs when I was four. I had to answer the call of a grad school because the paper I wrote on atoms won a prize at the age of eleven...
-**???** (*Technology Liberation Alliance*): Shut it. We are the technology liberation alliance.
-**Hong Lu:** Liberate what technologies exactly? Does technology yearn for freedom?
-**Sinclair:** Maybe... they're talking about the animals in the lab... I think?
-**???:** You hear that? He thinks we're animal protectors or something?
-**???:** Sorry, but that went out of fashion long ago. You think we're working day and night assembling machines just to fight for happily raised chickens fried in healthy oil?
-**???:** Type X-32 bolts are so hard to get these days, we have to order them from other Nests. Do you have any idea how much tax is added?
-**Faust:** You can substitute type X-32 bolts by casting a c-9 bolt and tempering it at an interval of two hours.
-**???:** You aren't gonna win over us by acting all smart...
-**???:** Oh... Huh... No, she might be right... It could work.
-**Gregor:** Could you tell us why you're offering advice to enemies, Ms. Faust?
-**Faust:** You wouldn't understand. Researchers have a creed more valuable than life.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): To właśnie tutaj produkujemy ampułki regeneracyjne.
+**Dongrang:** Oficjalnie nazywa się je pociskami HP… ale u podstaw leży technika leczenia nanorobotami.
+**Dongrang:** Bywało różnie, ale obecnie najpowszechniej używa się ampułki, którą niedawno ciuteńkę ulepszyłem.
+**Heathcliff:** To ty je… rozprowadzasz? Cholera, wiesz, ile razy przez to otarliśmy się o śmierć…
+**Ishmael:** Ledwo się z tego wygrzebaliśmy, prawie na czworakach…
+**Dongrang:** Ale dobrze, że chyba nikt z państwa nie poległ ani nie odniósł śmiertelnych ran.
+**Dongrang:** Ach! Słyszałem, że każda firma inaczej definiuje śmierć w pracy, a procedury są bardzo skomplikowane. Samjo mi coś tłumaczył…
+**Gregor:** Czyli dalej… badasz te nanoroboty, co leczą wszystko, Dongrang?
+**Dongrang:** Ha, ha, skądże. Pociski HP to technika od dawna stosowana komercyjnie. Teraz prowadzę badania nad ulepszaniem zwierząt hodowlanych przy użyciu pocisków HP.
+**Ishmael:** Nad ulepszaniem… zwierząt hodowlanych?
+**Dongrang:** Gdyby “ucięcie” przestało cokolwiek znaczyć… gdyby trwało tylko chwilę…
+**Dongrang:** Proszę pomyśleć. Moglibyśmy jeść dobre mięso bez końca.
+**Dongrang:** I to nie byle jakie dobre mięso, tylko mięso rzadkich, wyśmienitych zwierząt, nad którymi badania i ulepszanie pochłonęły mnóstwo ludzi.
+**Hong Lu:** Zdaje się…
+**Hong Lu:** że pan Dongrang kocha mięso z całego serca, tak samo jak Rodion!
+**Dongrang:** Hm… Kocha… Jeśli miłość to bezustanne poświęcanie czasu i uwagi, to może i tak.
+**Heathcliff:** Ha. Obaj dziwnie wkurzający i od początku świetnie się dogadujecie, co? Swój do swego.
+**Dante:** Nie wolno bić klienta, Heathcliff. Zrozumiano?
+**Heathcliff:** Zobaczymy, jak się będzie sprawował.
+Widzimy kury, którym bez końca odcina się skrzydła i nogi. Nawet się nie szarpią, jakby nie czuły bólu.
+**Gregor:** Hmm… To tak wyglądają nanoroboty? Jak dla mnie nie różni się to niczym od zwykłej cieczy…
+**Dongrang:** Kiedy maleńkie cząstki są płynne, wyglądają zupełnie jak ciecz.
+**Sinclair:** Ugh… Naprawdę trzeba się aż tak posuwać dla jedzenia?
+**Heathcliff:** Paniczykowi, co od dziecka zajadał się soczystym mięsem, zbiera się na wymioty od takiego widoku?
+**Rodion:** …Młody, na świecie jest mnóstwo ludzi, którzy dla jedzenia zrobią wszystko.
+**Sinclair:** Nie… to co innego. Poza tym moja rodzina nie jadła mięsa… T-to znaczy ja jadłem, ale…
+**Sinclair:** Czemu to musi wyglądać akurat tak? Chodzi mi o to…
+**Ishmael:** Ach, chyba wiem, co chcesz powiedzieć.
+**Ishmael:** To jednak trochę nienaturalne, prawda? Gdyby chodziło tylko o poprawę wyżywienia… znalazłyby się dużo wydajniejsze metody.
+**Rodion:** Ech~ Jedno jest pewne. Gdyby ta technika już dawno trafiła do całych Zaułków…
+**Rodion:** moi przyjaciele i ja nie musielibyśmy grzebać po śmietnikach.
+**Yi Sang:** …Technika.
+**Yi Sang:** Nie, to zwykła hodowla.
+**Yi Sang:** One do końca życia nie dowiedzą się, że umieją latać.
+Yi Sang, który zwykle niczym się nie interesował, powiedział to, patrząc prosto na Dongranga.
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Pozwolę sobie zaoponować. Kury z natury nie latają, a ta technika zapewnia obecnie licznym obywatelom jakościowy dobrobyt…
+**Dongrang:** Nic nie szkodzi, Samjo.
+**Dongrang:** Kiedy ktoś, kto zwykle nawet nie patrzy ludziom w oczy, wpatruje się w kogoś tak uporczywie…
+**Dongrang:** to znaczy, że to dla niego bardzo ważne, prawda?
+**Yi Sang:** …
+**Dongrang:** Hodowla…
+**Samjo:** …W pracowni coś się chyba stało.
+**Samjo:** Czy na pewno dobrym pomysłem jest iść tam teraz?
+**Dongrang:** Nic się nie stanie, Samjo. Przecież oni walczyli nawet z ochroną K Corp. wyposażoną w nasze ampułki regeneracyjne i nie mają ani zadrapania.
 
-### Etap 4-12 · Ampułki Rozkładu
+### Etap 4-10 · Organizacja terrorystyczna
 
 *Miejsce: Laboratorium K Corp.*
 
-> Do laboratorium wtargnęli intruzi. Samjo nazwał ich terrorystami, lecz napastnicy z oburzeniem odrzucili to miano, przedstawiając się jako „Sojusz Wyzwolenia Technologii”. Nazwa nie miała znaczenia — aby ujść cało z wybuchu i wykonać zlecenie, musieliśmy stawić im czoła.
+> Do laboratorium wtargnęli intruzi. Samjo nazwał ich organizacją terrorystyczną, ale oni, urażeni tym mianem, przedstawili się jako “Sojusz Wyzwolenia Techniki”. Nazwa nie miała znaczenia. Jeśli chcemy cało wyjść z tej eksplozji i wykonać zlecenie, musimy z nimi walczyć.
 
 *— Przed walką —*
 
-#### Invaded K Corp. Laboratory
+#### Wnętrze napadniętej pracowni K Corp.
 
-**Gregor:** That... certainly looks convenient. Broken bones heal up in a matter of moments.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): K Corp. provided us with an astronomical sum of research grants to support our research on improving this ampule. Do keep this a secret from Shrenne, please; she might get mad at me about it for three months.
-**Ryōshū:** Hmph... Clock would only wind the thing after we've died, scared of a little hurting.
-**Dante:** ……
-**Rodion:** I think I cracked a bone in my right hand~ Can I get an ampule? It's kinda harder to grip my axe.
-Rodya stood in front of a K Corp. drone and extended her right arm.
-**Ampule Helper** (*K Corp.*): Welcome. K Corp. drones are always there for your health. Administering regeneration ampule...
-**Ampule Helper:** ...Cannot administer.
-**Ampule Helper:** Friendly entities of type 3j-54 are eligible for serum injection, but regeneration ampules may only be administered to patients hemorrhaging 1Lr or more of blood. Also, since you have not taken a cross-compatibility test for the ampules, we do not take any responsibility for possible side effects. Thank you.
-**Rodion:** Wha~? What are you talking about, you want me to cut off an arm or a leg or something?
-**Sinclair:** They're...
-**Sinclair:** They're already doing that. Look at the K Corp. staff...
-**Sinclair:** They're cutting up their own limbs... to get the ampule...
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): It's a necessary requirement. It would be a tremendous financial waste to use regeneration ampules for every little scratch.
-**Samjo:** I hate to make comparisons, but its value is far above the caliber of small firms like yours.
-**Sinclair:** ……
-**Dante:** Yeesh...
-**Dante:** It looks a bit dangerous here. Those machines are too rough... They might get me killed if I'm not careful.
-Just then, something grazed past my head... I mean, my head with a threatening shrill.
-**Dante:** Ah...
-**Ishmael:** Grrr…
-Right as another projectile flew at me, Ishmael swiftly stretched her arm to take the hit.
-Turning to the direction the projectiles came from, I didn't find enemy robots.
-Instead, there was a K Corp. drone glaring with red.
-**Outis:** Executive Manager! Are you alright?
-**Ishmael:** I'm the one who got hit, Outis...
-**Outis:** I should have taken the projectile for you. Curses!
-**Ishmael:** Excuse me...
-**Outis:** Hah, see what your robots that cost a bomb to make are doing. It fired at an ally!
-**Samjo:** I must object. That was not friendly fire.
-Samjo yelled from behind, raising his hand high.
-**Samjo:** However... It does appear that exceptions couldn't be fully configured. I apologize for that particular shortcoming.
-**Outis:** What rubbish are you...
-**Samjo:** As you are aware, you could come into this place purely thanks to Mr. Dongrang's whim.
-**Samjo:** Having visitors in this place is an extremely rare occurrence, and as such, a factor that wasn't put into consideration.
-**Ishmael:** What, ngh... are you talking about?
-**Samjo:** That K Corp's regenerator drones do more than just heal people.
-**Ishmael:** Why... does it look like my body is melting? Can anyone make it... make sense...
+**Komunikat** (*Laboratorium K Corp.*): Wykryto wybuch. Pracowników prosimy o niezwłoczne schronienie się pod biurkami.
+**Groźnie wyglądająca maszyna** (*???*): …
+**???:** Ups… niechcący wystrzeliło.
+**Komunikat:** Wykryto drugi wybuch. Pracowników prosimy o aktywowanie posiadanych ampułek regeneracyjnych i…
+**Komunikat:** oczekiwanie na ochronę K Corp., która przybędzie w ciągu 18 sekund, sekund, sekund…
+**???:** Ten komunikat ani trochę się nie zmienił. Czemu takie rzeczy zawsze mówi się tak spokojnym głosem?
+**???:** Gdyby tak trochę podyszeć, ludzi łatwiej by się ewakuowało, nie?
+**???:** No właśnie, jak ktoś zaślepi się techniką i nauką, to przestaje mu się chcieć wczuwać w cudze uczucia.
+**???:** …Za dużo gadasz. Cicho bądź.
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Wszyscy cali? Kto nie jest cały, może dostać ampułkę regeneracyjną. Normalnie trzeba by zrobić próbę zgodności krzyżowej, ale skoro sprawa pilna…
+**Gregor:** …Ależ jesteś spokojny. Przy zamachu wszyscy chyba zwykle wpadają w panikę?
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Przy pierwszym zamachu wszyscy biegali w kółko. Wtedy nie było jeszcze komunikatów o wykryciu wybuchu. Samjo długo siedział schowany pod biurkiem i nie chciał wyjść…
+**Samjo:** Jak zawsze powtarzam, tamten zamach miał miejsce w holu, a ja próbowałem jedynie podnieść notes, który wpadł głęboko pod biurko.
+**Samjo:** Musi pan potraktować to poważnie, panie dyrektorze. Atak na laboratorium K Corp. w samym sercu Gniazda to nie byle co.
+**Dongrang:** No właśnie, tym razem jakimś cudem dotarli aż na piętro badaczy. Och, chyba skręciłem sobie lewą nogę, Samjo.
+W milczeniu patrzyłem, jak Samjo wprawnym ruchem wstrzykuje Dongrangowi ampułkę regeneracyjną.
+**Outis:** To ci terroryści, którzy zajęli filię L Corp.?
+**Dongrang:** Owszem. O wilku mowa, a wilk… auuu.
+**Sinclair:** To są ci terroryści? Nie wyglądają na wyszkolonych do walki…
+**Heathcliff:** Oho, smarkacz dorobił się bystrego oka?
+**Samjo:** Oczywiście. Bo to nie oni stają bezpośrednio do walki.
+**Samjo:** Wystarczy rzut oka, żeby zobaczyć, że są równie cherlawi jak pan dyrektor.
+**Heathcliff:** Bogacze, nawet jak sami się nie biją, robią sobie wzmocnienia ciała, tak na wszelki wypadek. To nie jest przypadkiem udawanie?
+**Faust:** Niekoniecznie. Metod wzmacniania ciała jest wiele, a w zależności od rodzaju jedni odczuwają do nich wstręt, inni cierpią.
+**Faust:** Są nawet Gniazda, w których Piórom bez odpowiednich kwalifikacji zakazuje się zabiegów powyżej pewnej mocy.
+**Rodion:** Żeby czasem ci na dole nie zdobyli siły i się nie zbuntowali, co? Nie?
+**Faust:** Nie można wykluczyć i tej możliwości. Każde Gniazdo ma pewnie własne powody.
+**Faust:** W gruncie rzeczy jednak wzmocnienia przypominają pojazdy o dużej mocy. Gdyby ktoś niesprawdzony prowadził pojazd o mocy, nad którą nie zapanuje…
+**Faust:** rozmaite porządki w Gnieździe szybko by się posypały, więc chodzi tu w dużej mierze o zapobieganie temu.
+**Dongrang:** Przepraszam, że przerywam ten żarliwy wykład, ale dla jasności: ja nie udawałem, naprawdę bolało.
+Wkrótce pojawili się znajomi. Razem z tym rytmicznym odgłosem kroków, którego nie sposób zapomnieć.
+**Don Quixote:** Iii!
+**Sinclair:** T-to ci z punktu kontrolnego…
+**Ishmael:** Teraz to nasi niezawodni sprzymierzeńcy.
+**Dante:** Te roboty… wyglądają naprawdę groźnie…
+**???** (*Organizacja terrorystyczna?*): Wykrwawienie w ciągu 5 sekund. Uszkodzenie kręgosłupa na długości co najmniej 12 cm. Trafienie w tętnicę wieńcową. Zmiażdżenie czaszki.
+**???:** Dzięki temu każdy wróg ginie na miejscu bez zbędnego cierpienia.
+**???:** Niby zbędne cierpienie, ale chodziło chyba raczej o to, że jak zostanie kawałek mózgu, to gość wraca do życia, i to jest kłopot, nie?
+**???:** Słuchajcie, jeśli to nie kłopot, to może chociaż udacie trupa, nawet jak nie zginiecie od razu? Ktoś tu całą noc nie spał, bo ulepszał funkcję natychmiastowego zabijania.
+**???:** Cicho bądź.
+**???:** No widzisz~ Mam rację, jak zawsze. Przy takim odrzucie przebija się tylko do płata potylicznego. Musisz się zawsze przekonać w praktyce, żeby ci ulżyło?
+**???:** Cholera… powinno przebić aż do płata skroniowego.
+**Dongrang:** Nie damy się. Roboty to i my mamy. Zaraz się pojawią…
+**Dongrang:** Aha, i proszę! Dron podający ampułki regeneracyjne.
+**Ishmael:** To musi być niezła pomoc. Podaje ampułkę od razu, kiedy ktoś zostanie ranny?
+**Samjo:** Tak. O ile nie odpadnie im głowa… i ampułka zostanie wstrzyknięta przed upływem złotej godziny, zanim mózg przestanie pracować… są nieśmiertelni.
+**Ochroniarz K Corp.** (*K Corp.*): …Kh.
+**Samjo:** Przebite narządy…
+**Ochroniarz K Corp.:** …Khaa!
+**Samjo:** czy złamane kości da się przywrócić do stanu sprzed urazu w kilka sekund.
+**Ishmael:** Mimo to… nie mogą przecież nie czuć bólu. Czemu oni tak spokojnie…
+**Ishmael:** Nawet nie spojrzą, kiedy obok tnie się na kawałki ich kolegę.
+**Meursault:** To naturalne.
+**Meursault:** Jeśli w kilka sekund wszystko wraca do normy, każda ocena staje się sprawą drugorzędną.
+**Hong Lu:** Skoro tak… to czy i my kiedyś się tacy staniemy?
+**Meursault:** Nie rozumiem, po co o tym myśleć.
+**Hong Lu:** Bo to ciekawe.
+**???:** A tak w ogóle… kim są te nowe twarze w nieznanych strojach? Ktoś się przedstawi?
+**???:** Nie nasza sprawa.
+**???:** No tak. Ale jak się tak na siebie gapimy, to trochę głupio. Ktoś chyba musi zacząć rozmowę, nie?
+**Ishmael:** …Czemu mielibyśmy się przedstawiać jakiejś bandzie terrorystów?
+**???:** Nie jesteśmy żadną bandą terrorystów. Uważaj, co mówisz.
+**???:** Mnie się to brzmienie nawet podoba. Pasuje do moich wartości z czasów, gdy miało się cztery lata. Co prawda w wieku jedenastu lat praca o atomach wygrała konkurs i nie było wyjścia, trzeba było odpowiedzieć na wezwanie studiów doktoranckich…
+**???** (*Sojusz Wyzwolenia Techniki*): Cicho bądź. Jesteśmy Sojusz Wyzwolenia Techniki.
+**Hong Lu:** Jaką technikę wyzwalacie? Technika też pragnie wolności?
+**Sinclair:** Chodzi chyba… o zwierzęta w tej pracowni?
+**???:** Słyszałeś? On chyba myśli, że jesteśmy jakimiś obrońcami zwierząt.
+**???:** Przykro mi, ale ta staroświecka moda dawno minęła, kochanieńki. Myślisz, że zarywamy noce przy składaniu maszyn po to, żeby jeść kurczaki szczęśliwie wychowane i zdrowo usmażone?
+**???:** Zwłaszcza śruby typu X-32 trudno teraz zdobyć, trzeba je zamawiać przez inne Gniazda. Wiesz, ile się za to płaci podatku?
+**Faust:** Śrubę typu X-32 można zastąpić, odlewając śrubę c-9 i hartując ją w odstępach dwugodzinnych.
+**???:** Też mi mądrala, jaka…
+**???:** O… o… nie, czekaj… to ma sens.
+**Gregor:** Czemu ty dajesz rady nawet wrogom, Faust?
+**Faust:** Pan tego nie zrozumie. Badacze mają coś w rodzaju przekonań, które są ważniejsze od śmierci.
+
+### Etap 4-12 · Ampułki rozpadu
+
+*Miejsce: Laboratorium K Corp.*
+
+> Do laboratorium wtargnęli intruzi. Samjo nazwał ich organizacją terrorystyczną, ale oni, urażeni tym mianem, przedstawili się jako “Sojusz Wyzwolenia Techniki”. Nazwa nie miała znaczenia. Jeśli chcemy cało wyjść z tej eksplozji i wykonać zlecenie, musimy z nimi walczyć.
+
+*— Przed walką —*
+
+#### Wnętrze napadniętej pracowni K Corp.
+
+**Gregor:** No… rzeczywiście wygląda to wygodnie. Złamane kości zrastają się w mgnieniu oka.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): K Corp. przyznała nam astronomiczne fundusze na ulepszanie tych ampułek regeneracyjnych. Tylko ani słowa Shrenne, bo będzie się złościć ze trzy miesiące.
+**Ryōshū:** Hm… Zegar tak się bał tego marnego bólu, że obracał zegar dopiero, jak już poginęliśmy.
+**Dante:** …
+**Rodion:** Chyba trochę pękła mi kość w prawej ręce~ Mogę dostać ampułkę? Trudno mi trzymać siekierę.
+Rodion stanęła przed dronem K Corp. i wyciągnęła prawą rękę.
+**Ampułkowy pomocnik** (*K Corp.*): Witamy. Dron K Corp. zawsze na straży zdrowia. Rozpoczynam podawanie ampułki regeneracyjnej.
+**Ampułkowy pomocnik:** …Podanie niemożliwe.
+**Ampułkowy pomocnik:** Informujemy, że obiekt przyjazny typu 3j-54 może otrzymać surowicę, ale ampułkę regeneracyjną podaje się tylko przy utracie ponad 1 l krwi, zatem w obecnej sytuacji podanie jest niemożliwe. Ponadto z uwagi na brak próby zgodności krzyżowej ampułek HP nie odpowiadamy za skutki uboczne. Dziękujemy.
+**Rodion:** Co~? Co ty gadasz, mam sobie uciąć rękę albo nogę czy jak?
+**Sinclair:** Przecież…
+**Sinclair:** Przecież oni już to robią, ci ochroniarze K Corp.…
+**Sinclair:** Żeby dostać ampułkę regeneracyjną… sami sobie odcinają kończyny…
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Nie ma innego wyjścia. Używanie ampułki regeneracyjnej przy każdym zadrapaniu byłoby poważnym marnotrawstwem.
+**Samjo:** Nie chcę porównywać, ale to wartość, na którą taka mała firma jak państwa nie mogłaby sobie lekką ręką pozwolić.
+**Sinclair:** …
+**Dante:** Ojej…
+**Dante:** Tu chyba jest trochę niebezpiecznie? Te maszyny są strasznie agresywne… jeszcze trochę, a i mnie zabiją.
+**Dante:** Chyba bezpieczniej będzie odsunąć się trochę dalej…
+Wtem coś z groźnym świstem przeleciało z tyłu tuż obok mojego zegara… nie, głowy.
+**Dante:** Ach…
+**Ishmael:** Khh…
+W ostatniej chwili Ishmael błyskawicznie wyciągnęła rękę i przyjęła to na siebie.
+Tam, skąd to nadleciało… nie było maszyny wroga.
+Krążył tam dron regeneracyjny K Corp., który nie wiadomo kiedy zrobił się czerwony, i jakby świdrował nas wzrokiem.
+**Outis:** Kierowniku! Nic panu nie jest?
+**Ishmael:** To ja dostałam, Outis…
+**Outis:** To ja, Outis, powinnam była przyjąć ten cios, cholera!
+**Ishmael:** Halo…
+**Outis:** Ha, ten robot, zbudowany za wasze drogie fundusze badawcze, jednak się zepsuł. Ostrzelał sojusznika!
+**Samjo:** Pozwolę sobie zaoponować. To nie był ostrzał własnych sił.
+Samjo krzyknął z tyłu, podnosząc wysoko rękę.
+**Samjo:** Natomiast… najwyraźniej nie zdążono skonfigurować wyjątków. Za to przepraszam.
+**Outis:** Co za bzdury…
+**Samjo:** Jak państwo wiedzą, dostali się państwo tutaj wyłącznie dzięki kaprysowi pana dyrektora.
+**Samjo:** Goście bywają tu niezmiernie rzadko, w związku z czym ta okoliczność nie została uwzględniona.
+**Ishmael:** Ale… ugh… o czym pan w ogóle mówi?
+**Samjo:** O tym, że drony regeneracyjne K Corp. służą nie tylko do leczenia.
+**Ishmael:** Czemu… moje ciało wygląda, jakby się topiło? Niech mi ktoś… wreszcie wytłumaczy… po ludzku…
 **Dante:** Ishmael!
-**Samjo:** Normally, K Corp's drones administer regeneration ampules to injured personnel...
-**Samjo:** However, it injects a decay ampule to deserters.
-**Dante:** ...It shot the decay ampule at me because I was trying to escape the combat zone?
-**Gregor:** Ain't that just revolting... Think you can pull off summary executions when there isn't even a war going on?
-**Gregor:** Yeah, why not just make the drones fight instead?
-**Samjo:** The Nest you're from must have valued human life, am I right?
-**Samjo:** The value of each drone we have far surpasses that of ten class 2 staff members combined. Do you understand?
-**Gregor:** ..."You should understand," "you accept it"...
-**Gregor:** I've had crappy coercion shoved in my face too many times, I don't feel like complying anymore.
-**Faust:** I do understand where it's coming from. There was research that revealed deploying K Corp's drones in simulated battles increased the odds of victory by 23.5 percent.
-**Faust:** It was a pretty famous paper among scholars.
-**Outis:** Since the old times, deserters who try to flee from battle have been pointed out as greater detractors of morale than the threat of overwhelming oppression or weakness of the leader.
-**Outis:** Public punishments of deserters are a historically proven tactic supported by many examples.
-**Gregor:** Tch. Understand it all you like, then.
-**Dante:** Wait, what are you all talking about?
-**Dante:** Look at Ishmael, she's... melting down...!
-**Outis:** Ah, apologies for my negligence, Executive Manager.
-**Outis:** I failed to consider the suffering you must endure when you turn the clock.
-**Dante:** Wha, that's not what I'm...
-**Faust:** You might want to hurry if that's your concern. Her heart should still be intact in her current state.
-**Ishmael:** Manager... What'll... happen to me...
-……
-The clock's hands turn with agony.
-Meanwhile, Yi Sang was staring at empty ampules rolling on the floor.
-**Yi Sang:** ……
+**Samjo:** Na co dzień drony K Corp. podają rannym ampułki regeneracyjne…
+**Samjo:** ale tym, którzy uciekają z pola walki, wstrzykują ampułkę rozpadu.
+**Dante:** …Czyli wystrzeliło we mnie ampułką rozpadu, bo chciałem uciec z pola walki?
+**Gregor:** Obrzydliwe… Nawet wojny nie ma, a doraźne egzekucje są w porządku?
+**Gregor:** No, to czemu nie puścić tych dronów przodem, niech one walczą?
+**Samjo:** W Gnieździe, z którego pan pochodzi, ludzkie życie musiało być w cenie, prawda?
+**Samjo:** Każda z tych maszyn kosztuje tyle, że nie dorównałoby jej nawet dziesięciu pracowników 2. klasy razem wziętych. Czy pan rozumie?
+**Gregor:** …Zrozum. Pogódź się…
+**Gregor:** Tyle razy mi takie rzeczy wciskano, że jakoś już mi się nie chce. Co poradzisz.
+**Faust:** Rozumiem to. Były nawet badania, z których wynikało, że wprowadzenie dronów K Corp. na symulowane pole walki zwiększyło szanse zwycięstwa własnych sił o 23,5%.
+**Faust:** Ta praca była dość znana wśród badaczy.
+**Outis:** Od wieków największą zgubą dla morale na polu walki nie była ani siła wroga, ani słabość dowódcy, tylko dezerterzy.
+**Outis:** Publiczne karanie dezerterów to skuteczna taktyka, potwierdzona mnóstwem przykładów z historii.
+**Gregor:** Tsk. To sobie rozumiejcie, ile wlezie.
+**Dante:** Chwila, o czym wy wszyscy mówicie?
+**Dante:** Ishmael przecież… się rozpuszcza…!
+**Outis:** Ach, wybaczy pan, Kierowniku.
+**Outis:** Nie wzięłam pod uwagę bólu, jaki sprawia panu obracanie zegara.
+**Dante:** Co? Nie o to mi…
+**Faust:** Trzeba szybko obrócić zegar. W tym stanie serce powinno być jeszcze nietknięte.
+**Ishmael:** Kierowniku… co… co się ze mną stanie…
+…
+Wskazówki zegara się obracają. Boleśnie.
+Tylko Yi Sang w milczeniu przyglądał się fiolkom po ampułkach, toczącym się po podłodze.
+**Yi Sang:** …
 
-### Etap 4-15 · Odbicie
-
-*Miejsce: Laboratorium K Corp.*
-
-> Gdy kolejne starcia z maszynami dawały nam się coraz bardziej we znaki, rozległ się czyjś pewny siebie głos.
-
-*— Przed walką —*
-
-#### K Corp. Laboratory
-
-**Shrenne** (*K Corp. Laboratory*): Attention, everyone! Reinforcements have arrived!!
-**Rodion:** W-Who are those people?
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): For sure, who could these be, Shrenne~? Made new friends other than me?
-**Shrenne:** They're Fixers from Rosespanner Workshop, the ones we're working with for the current project. They've visited here several times already, you really should be familiar by now.
-**Niko** (*Rosespanner Workshop*): Pleasure to meet you. I'm Niko, representative of Rosespanner Workshop.
-The enemies' faces clouded over at the unexpected arrival of reinforcements.
-**???** (*Terrorist Organization?*): Boring. Let's head back.
-**???:** What?
-**???:** Sure... We'll leave.
-**Niko:** Would you look at that, our "aura" has made them flee out of terror... Huhu...
-**Dongrang:** Thanks, Shrenne. This made me seriously consider the possibility that your department might be picked as the best next year for the first time.
-**Shrenne:** Shame about your precious trophies being destroyed, huh?
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ms. Shrenne, pardon me for suspecting, but you did not perchance wait until the trophies were broken before bringing reinforcements, did you?
-**Dongrang:** I don't mind losing them.
-**Dongrang:** As long as the photo is fine.
-**Gregor:** The damage they left is pretty severe now that I'm seeing it firsthand...
-**Gregor:** It could've gotten all the researchers killed if things went wrong.
-**Samjo:** Indeed, which is why we must eliminate them and reclaim the facility they've occupied as soon as possible.
-**Yi Sang:** Why, then, does K Corp... not provide assistance?
-**Dongrang:** Mmm... Clearly, it's because they don't want the general public to know that such a thing happened in the Nest, don't you think?
-**Yi Sang:** While I may concede on that matter as innocent feathers were involved, this concerns researchers and a laboratory directly affiliated with the Wing...
-**Dongrang:** It's evidence that they want it to remain discrete that much, don't you think?
-**Yi Sang:** ……
-**Dongrang:** Anyway, I ought to bring a generous supply of regeneration ampules for you all to use. Now should be a good time to depart, right?
-**Gregor:** We aren't going on a picnic, Dongrang... You gonna be okay?
-**Dongrang:** No problem, seeing you in battle made me all the more reassured about accompanying you.
-**Faust:** Just so you know... the technology our manager Dante uses is on a different level compared to K Corp's ampules; rather than regenerate, it restores.
-**Faust:** Therefore, observing it won't provide much insight that can be applied to K Corp's Singularity or regeneration ampules.
-**Dongrang:** Restoration, not healing, huh...
-**Rodion:** No way~ Is he trying to copy Dante's ability like what that shady Bodhisattva Chicken guy tried with his rival?!
-**Dongrang:** I wouldn't do such a thing. I'm not the kind of person to cram down food that I know I can't digest.
-**Outis:** It has to be common practice for someone like you to send capable underlings to do the fighting for you, and yet you insist on being on the front. Are you that hungry for a medal?
-**Dongrang:** No, it's that I left...
-**Dongrang:** A number of things I couldn't take with me in time.
-**Dongrang:** Like the photo commemorating my third consecutive year of winning the excellence award, the plaque of appreciation from K Corp, the photo taken to celebrate my lab's expansion, and... what else was there, Samjo?
-**Samjo:** ...Classified documents concerning the research, sir...
-**Outis:** ...So it's more that you wanted to gain back the medals you had.
-**Dongrang:** Oh right, that too.
-**Gregor:** You really did just barely manage to escape there, huh...
-**Shrenne:** I guarantee you, that nerd Dongrang has never swung a fist in his life. He's too carefree. At least bring some Fixers like me.
-**Samjo:** Is your department going as well, Ms. Shrenne?
-**Samjo:** I don't see how you could benefit from the success of this operation.
-**Shrenne:** ...Three of my coworkers died in their last attack.
-**Shrenne:** I've lost too much to care about interests and benefits.
-**Samjo:** Ms. Shrenne...
-**Samjo:** In that case, will I be correct to assume that the payment for the Fixers will be handled by your department--
-**Shrenne:** Ugh... You just can't stop being such an irritating bunch...
-**Samjo:** The Lobotomy Corp. branch we must reclaim isn't too far from here.
-**Samjo:** Let's head there together.
-**Dongrang** (*K Corp. Laboratory*): I was hoping I could get a ride on your bus... What a shame.
-**Samjo:** I'll secure you an opportunity next time. Let's get moving for now.
-**Rodion:** Huh? Who do you think you are to decide that...?!
-
-#### Way to Lobotomy Corp. Branch in Nest K
-
-This mission felt particularly tumultuous.
-**Rodion:** And then, you see~ I bet the chips and declared like this:
-**Rodion:** "All~ in."
-**Gregor:** Haah... I wanna stop hearing it... It's giving me nausea.
-**Niko:** There's nothing like headshake poker at J Corp's casinos. Those people who sit at the slot machines all day long, they're all morons.
-**Heathcliff:** What, you mean there's something up with the machines?
-**Niko:** This is something I haven't told anyone else. You see...
-**Heathcliff:** Hold on, you gotta explain in more detail...
-**Dante:** Things are lively this time around.
-**Ryōshū:** D.L.I.
-"She says she doesn't like it," whispered Sinclair.
-I whispered back to him saying "I know".
-
-### Etap 4-16 · Era Ludzkości
+### Etap 4-15 · Odzyskanie
 
 *Miejsce: Laboratorium K Corp.*
 
-> Wraz ze Shrenne oraz Fikserami z Warsztatu Różanego Klucza ruszyliśmy do filii Lobotomy Corp. Tym razem w operacji bierze udział wyjątkowo liczna grupa. Podobno obiekt zajęli terroryści — czy na pewno nic nam nie grozi?
+> Po kilku starciach z maszynami opadaliśmy już z sił, kiedy usłyszałem czyjś triumfalny głos.
 
 *— Przed walką —*
 
-#### Nest K - LC Branch Interior
+#### Wnętrze pracowni K Corp.
 
-...The group remained consistently noisy until the moment we arrived.
-**Ryōshū:** Only in tranquility can art bloom in its full grace...
-**Shrenne** (*K Corp. Laboratory*): There's always gonna be a snobby jerk on any team.
-**Outis:** I must agree. I can't tell if they're here to handle a request or hang out... They loosen up too easily...
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): If there's one fortunate thing, however, it's that we won't encounter any Abnormalities here.
-**Dante:** Why does this person keep talking to me?
-**Dongrang:** To tell you the truth, the first encounter with Abnormalities was a series of shocking revelations.
-**Dongrang:** It was hybrid, so to speak. I wouldn't have been able to conceive such a concept as developing a new source of energy from the human subconscious.
-**Dante:** Hmm…
-**Dongrang:** I believe that the so widespread and standard, hm, what was it again... right, the age of humanity is coming to an end. Now is the age of the superior minds. Not too many have realized this with their hearts yet.
-**Dante:** What's an "age of humanity"?
-**Dongrang:** You have no idea how glad I was to have you on board.
-**Dante:** ...Some one-sided conversation that was... Much worse than the ones I have with Vergilius.
-Was it even a conversation if one of us never communicated their thoughts to the other?
-**Dongrang:** Shh. I hear some movement.
-I think you're the only one here who has to keep his mouth shut.
+**Shrenne** (*Laboratorium K Corp.*): Uwaga, wszyscy! Przybyły posiłki!!
+**Rodion:** A t-to kto?
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): No właśnie, kto to taki~, Shrenne? Znalazłaś sobie nowych przyjaciół oprócz mnie?
+**Shrenne:** To Fikserzy z Warsztatu Różany Klucz, z którymi nasz zespół współpracuje przy obecnym projekcie. Byli tu już ileś razy, mógłbyś wreszcie zapamiętać ich twarze.
+**Niko** (*Warsztat Różany Klucz*): Dzień dobry. Nazywam się Niko, jestem szefem Warsztatu Różany Klucz.
+Może nikt się nie spodziewał, że nadciągną kolejne posiłki, bo wrogom zrzedły miny.
+**???** (*Organizacja terrorystyczna?*): Nuda. Wracamy.
+**???:** Co?
+**???:** No… dobra. Wracamy.
+**Niko:** No proszę, wszyscy przestraszyli się naszej “aury” i uciekli… Hu, hu…
+**Dongrang:** Dzięki, Shrenne. Pierwszy raz pomyślałem, że w przyszłym roku nagroda dla Najlepszego Działu naprawdę może przypaść tobie.
+**Shrenne:** Szkoda, co, że wszystkie twoje cenne tabliczki poszły w drzazgi?
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Pani Shrenne, wybaczy pani, ale ufam, że nie czekała pani z posiłkami, aż wszystko pójdzie w drzazgi.
+**Dongrang:** Takie rzeczy to nic.
+**Dongrang:** Byle zdjęcie ocalało.
+**Gregor:** Kiedy widzi się to na własne oczy, zniszczenia są gorsze, niż mówili…
+**Gregor:** Niewiele brakowało, a zginęliby wszyscy badacze.
+**Samjo:** Owszem, i właśnie dlatego należy jak najszybciej ich zlikwidować i odbić zajęte laboratorium.
+**Yi Sang:** Czemuż to K Corp… nie śle wsparcia?
+**Dongrang:** Hm… Bo przecież trzeba ukryć, że w samym sercu Gniazda doszło do czegoś takiego, nie?
+**Yi Sang:** Tamtą sprawę, skoro wplątano w nią niewinne Pióra, mogę pominąć; lecz tym razem chodzi o pracowników powiązanych z K Corp. i o powiązaną z nią pracownię…
+**Dongrang:** Powiązana, a jednak przemilczana, przykryta parawanem, pogrzebana… To chyba o czymś świadczy, prawda?
+**Yi Sang:** …
+**Dongrang:** W każdym razie, specjalnie dla państwa wezmę też zapas ampułek regeneracyjnych. Chyba w sam raz pora ruszać, nie?
+**Gregor:** Dongrang, to nie wycieczka… Dasz radę?
+**Dongrang:** Tak. Jak zobaczyłem państwa w walce, to tym spokojniej mogę z wami iść.
+**Faust:** Gwoli ścisłości… nawet jeśli będzie nas pan obserwował, technika, której używa Kierownik Dante, to zupełnie inna dziedzina niż regeneracja ampułek K Corp. To przywracanie.
+**Faust:** W związku z tym nie przyda się panu na wiele przy Osobliwości K Corp. ani przy ulepszaniu ampułek regeneracyjnych.
+**Dongrang:** Nie leczenie, tylko przywracanie…
+**Rodion:** Nie no~ Chcesz podpatrzeć zdolność Dantego i bawić się w szpiega przemysłowego jak ten sknera od Bodhisattwa Chicken?!
+**Dongrang:** Nic z tych rzeczy. Nie jestem typem, który na siłę pcha w siebie coś, czego nie strawi.
+**Outis:** Ktoś taki jak ty zwykle wysyła wprawionych w boju podwładnych. A ty się pchasz na pierwszą linię. Liczysz na order?
+**Dongrang:** Nie, po prostu tam…
+**Dongrang:** zostało sporo rzeczy, których nie zdążyłem zabrać.
+**Dongrang:** Pamiątkowe zdjęcie z wyróżnieniem trzy lata z rzędu, trofeum z podziękowaniem od K Corp., zdjęcie z okazji rozbudowy laboratorium… Co tam jeszcze było, Samjo?
+**Samjo:** …Tajne dokumenty dotyczące badań, panie dyrektorze…
+**Outis:** …Czyli nie tyle chcesz zdobyć order, ile odzyskać te, które już masz.
+**Dongrang:** A, no tak, o tym też zapomniałem.
+**Gregor:** Czyli uciekłeś, ratując tylko własną skórę…
+**Shrenne:** Dongrang? Ten gość w życiu nikomu nie przyłożył, daję głowę. Beztroski typ. Mógłby chociaż wziąć Fikserów, tak jak ja.
+**Samjo:** Pani Shrenne, pani dział również się wybiera?
+**Samjo:** Przecież powodzenie tej operacji nie przyniesie pani działowi żadnych korzyści.
+**Shrenne:** …Zginęło trzech moich kolegów. W tamtym zamachu.
+**Shrenne:** Straciłam za dużo, żeby liczyć tylko zyski i straty.
+**Samjo:** Pani Shrenne…
+**Samjo:** Zatem koszty delegacji tych Fikserów pokryje dział pani Shrenne…
+**Shrenne:** Ech… Wy to zawsze jesteście nieznośni, słowo daję…
+**Samjo:** Filia L Corp., którą mamy odbić, znajduje się niedaleko stąd.
+**Samjo:** Chodźmy wszyscy razem.
+**Dongrang** (*Laboratorium K Corp.*): Tak bardzo chciałem przejechać się autobusem, którym państwo przyjechali… Szkoda.
+**Samjo:** Następnym razem to załatwię. A teraz prędko w drogę.
+**Rodion:** Hę? A kto pytał nas o zdanie…?!
 
-*— Po walce —*
+#### K Corp. - droga do filii L Corp.
 
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): I don't see any terrorists.
-**Shrenne** (*K Corp. Laboratory*): Relax. I've brought plenty of regeneration ampules, so those murder machines can rampage all they want.
-An ominous noise buzzed from the stopped machines.
-**Melted Machine** (*Technology Liberation Alliance*): Alright, all... You hear me?
-**Melted Machine:** I got pretty mad thinking you might have thought we ran off, so I'm sending you a message verbally.
-**Melted Machine:** I'm about to tell you something real important, so listen up.
-**Melted Machine:** ……
-**Melted Machine:** A pause to rouse tension... Good.
-**Dante:** ……
-**Melted Machine:** It's that you are...
-**Melted Machine:** You are a bunch of worthless worms.
-**Melted Machine:** Yeah, that's right. You're just worms!
-**Gregor:** Gimme a break. I was all ears for this load of nonsense.
-Gregor approached the speaker with a grumble, scratching the back of his head.
-**Dante:** Wait, Gregor!
-After playing the voice, the machine suddenly starts to heat up and inflate.
-**Faust:** The machine is heating to unnatural degrees, its components expanding.
-**Niko** (*Rosespanner Workshop*): Oh my, it really is. That's a telltale sign of an imminent explosion.
-**Dongrang:** Indeed, and that means...
-**Heathcliff:** Wait a moment! Get away from that damned machine!
-Heathcliff kicked Gregor away from the machine.
-**Dongrang:** Hmm... They must've used what little time they had to place traps like this.
-**Dongrang:** Their dedication is admirable. I'm raring to see the mastermind behind this.
-**Dante:** Are all researchers like that? This really doesn't feel like the time for admirations.
-**Faust:** Such is our fate.
+Ta operacja była wyjątkowo hałaśliwa.
+**Rodion:** I wtedy, słuchajcie~ stawiam żetony i mówię tak:
+**Rodion:** Va~ banque.
+**Gregor:** Ech… już nie chcę tego słuchać… Przez ciebie dostałem choroby lokomocyjnej.
+**Niko:** W kasynach J Corp. nie ma to jak poker z kiwaniem głową. Ci, co całymi dniami przesiadują przy automatach, to same matoły.
+**Heathcliff:** Co jest, z automatami jest coś nie tak?
+**Niko:** To akurat informacja, której nikomu jeszcze nie zdradziłem…
+**Heathcliff:** Czekaj, gadaj dokładniej…
+**Dante:** Ta operacja jest wyjątkowo gwarna.
+**Ryōshū:** N.P.M.
+“Nie podoba jej się”, szepnął mi Sinclair.
+Odpowiedziałem więc cicho: “Wiem”.
 
-### Etap 4-17 · Sojusz Wyzwolenia Technologii
+### Etap 4-16 · Wiek człowieka
 
-*Miejsce: Filia Lobotomy Corp. w K Corp.*
+*Miejsce: Laboratorium K Corp.*
 
-> Zamiast terrorystów filię Lobotomy Corp. zajmowały maszyny znane nam już z K Corp. Z jakiegoś powodu po zniszczeniu odtwarzają jednak nieznany głos wyzywający nas od robaków.
-
-*— Po walce —*
-
-#### Nest K - LC Branch Interior
-
-**Sinclair:** Will this... blow up once it stops working like the last one?
-As we suspected, the halted machine began to play an ominous noise.
-**Melted Machine** (*Technology Liberation Alliance*): Alright, so, this is the second time you killed my machines, right?
-**Melted Machine:** Let's see...
-**Melted Machine:** You're a bunch of roaches that do nothing other than just crawl on the floor.
-**Rodion:** It's okay, it's okay. Don't let it let you down, Greg...
-**Gregor:** ...I wasn't feeling anything.
-**Melted Machine:** So... go on and keep crawling like the bugs you are.
-**Melted Machine:** Why bother looking up when you'll be spending all your lives on that flat dimension of the surface, am I right?
-**Meursault:** I understand now. Once the machines stop functioning, they play a prerecorded voice clip, then explode seconds after.
-**Meursault:** It is unclear what purpose they are meant to serve, but all the machines are equipped with the same mechanisms.
-**Gregor:** Pre...recorded? I didn't see that one coming...
-**Heathcliff:** Hah, everyone's making fun of you, eh, buggy bloke.
-**Gregor:** ...It sure is baffling how the whole world is bending over backward to mock me...
-**Heathcliff:** Pah, that's a tame reaction... Hm? O-Oi, what's wrong with you now?
-**Ishmael:** Hrk...
-**Dante:** What's the matter, Ishmael? Are you alright?
-**Ishmael:** Yes... I'm just feeling a little queasy...
-**Ishmael:** You don't have to mind me. I'm fine now.
-**Hong Lu:** There's something I've been meaning to ask, what kind of organization is this... technology liberation alliance?
-**Outis:** Why do you bother asking such questions? All we need to know about them is that it's a terrorist organization with a hollow name; their values are irrelevant to us.
-**Hong Lu:** Haha, you never know what use the information might have, Outis.
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): I know little about them myself. I did hear that someone who used to work in a K Corp. laboratory is now one of the organization's core members. Though, I don't have the details as this took place before I joined the firm.
-**Samjo:** She was an outstanding researcher who was once awarded the best employee award, much like Mr. Dongrang is now.
-**Shrenne** (*K Corp. Laboratory*): What? How do you know that?
-**Samjo:** I saw her name on one of the plaques in the trophy room. Wouldn't you say it's mandatory for someone of my occupation to remember all the names there?
-**Shrenne:** Why do you keep peeking in there, anyway...?
-**Ishmael:** ...What could be the reason a highly praised employee decided to join terrorists...
-**Shrenne:** ……
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): I believe you saw her once earlier. She was enthusiastically destroying my lab.
-**Dongrang:** Right around when Shrenne and I joined the company, she was... well, rather famous within the firm.
-**Dongrang:** I heard rumors that she had wanted to test the limits of K Corp's technologies.
-**Dongrang:** Then one day... rumors about her leaving the laboratory spread.
-**Dongrang:** Saying that this is where she ended up.
-
-### Etap 4-18 · Wzorowy Pracownik
-
-*Miejsce: Filia Lobotomy Corp. w K Corp.*
-
-> Według Samja wśród członków Sojuszu Wyzwolenia Technologii jest dawna pracownica laboratorium K Corp. Jaki cel przyświeca tej organizacji, skoro buduje takie maszyny i posuwa się do zamachów na laboratoria Skrzydła?
+> Dołączyli do nas Shrenne i Fikserzy z Warsztatu Różany Klucz, a my ruszyliśmy do filii L Corp. Przy tej misji jest wyjątkowo dużo ludzi. Podobno zajęli ją terroryści… czy na pewno wszystko będzie dobrze?
 
 *— Przed walką —*
 
-#### Nest K - LC Branch Interior
+#### K Corp. - gdzieś w filii L Corp.
 
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ah, this corridor must be the last. Once we're past here, we'll reach the edge of the facility.
-**Dongrang:** After I retrieve my precious items from there, I'll give you the ownership of the Golden Bough as promised.
-**Rodion:** Feels like this is gonna end on a rotten note, you gonna be okay with that? Those terrorists really must've run off, seeing how none of 'em showed up...
-**Dongrang:** It was part of the contract to reclaim the laboratory.
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): That's why I kept telling you, Mr. Dongrang. When you draft a contract, you have to be meticulous and calculating, and write it in a way that favors us.
-**Dante:** ...Let's get going.
-Fortunately, I didn't see any killing machines here.
-However, a couple of unwelcome figures appeared in front of us.
-**Outis:** Be on guard, Executive Manager! Someone is ahead of us.
-**Dante:** Yeah, but they aren't holding any weapons...
-**Outis:** They may be unarmed, but you are an incredibly weak and fragile civilian, Executive Manager!
-**Dante:** ...Um, thanks? Outis?
-**???** (*Technology Liberation Alliance*): Can't you count? You clearly outnumber us by a huge margin. Don't be a baby...
-**???:** Here at last, worms?
-**Sinclair:** It's the same voice that played from the machines. And... it's the same face we saw earlier.
-**Dongrang:** Where are your other members, Senior Researcher Ran?
-**Ran** (*Technology Liberation Alliance*): ...You managed to bring more help in that mess, I see.
-**Ran:** And put away that "senior" crap, we haven't even known each other for long. Don't you see what's going on?
-**Ran:** They've all evacuated. And here I am... buying time for them.
-**Dongrang:** That's interesting... We thought we stormed in unexpectedly, yet you knew it in advance and escaped?
-**Ran:** 'Cause you're worms. Look at you, getting all cocky after receiving the best employee award...
-**Ran:** Raiding here, dare trying to catch us.
-**Heathcliff:** You've got a big mouth. You think you're better than us?
-**Heathcliff:** You're outnumbered like you said. That noggin of yours probably knows you'd better surrender, eh?
-**Ran:** ...Let's say I do. It's clear what you'll do with me.
-**Ran:** You'll neutralize me and keep me barely alive...
-**Ran:** "Curing" me with your flaunted regeneration ampules...
-**Ran:** Rinse and repeat, until you get the answers you want.
-**Dongrang:** Sounds like a problem that can be prevented by giving us the answers right away. Am I asking too much?
-**Ran:** 'Course you are. Unlike you...
-**Ran:** We aren't planning to live like roaches that feed on whatever is provided from above.
-**Gregor:** ...This is really getting on my nerves.
-**Ran:** Ah, whatever~ I've had enough of toying with you.
-**Samjo:** What are you trying to...
-**Ran:** That's right, show your curiosity only to what's happening immediately before your eyes. That's how a researcher should be.
-**Shrenne** (*K Corp. Laboratory*): Ran...
-With an ear-piercing noise, the building was engulfed in an explosion.
-All that remains is a charred stain.
-**Dante:** Ngh... That hurt a lot.
-**Samjo:** Are you alright, Mr. Dongrang?
-**Dongrang:** I'm fine... Someone in Dante's party pushed me away as soon as the blast was heard. You know, the quiet fellow with intimidating eyes.
-**Samjo:** I was going to do the same, but I was standing too far away.
-**Niko** (*Rosespanner Workshop*): Whew, that was close.
-After taking the impact for others, Don Quixote and Meursault had been flung all the way to columns supporting the building, their backbones fully exposed.
-...Don Quixote in particular was impaled on a pillar.
-**Dongrang:** It must be the faith that they will come back to life at any time that prompted them to jump into danger without hesitation.
-**Dongrang:** Not out of any sort of friendship or affinity... Isn't that right?
-Don Quixote couldn't give any answers, whether due to death or the pointed edge stabbing through her mouth.
-**Meursault:** ...Cough.
-**Dante:** Meursault? You were alive...?
-**Meursault:** ...It was my directive to protect the manager and see that the company's mission is accomplished.
-**Dongrang:** That... must be it, yes.
-**Dongrang:** How convenient. You can recover your body without using regeneration ampules.
-**Dante:** …….
-**Samjo:** Right, is Ms. Shrenne alright? And the other Fixers?
-**Niko:** We're perfectly sound.
-**Shrenne:** Your group blocked the blast for us, so we turned out fine.
-**Shrenne:** That's... why you haven't been taking the ampules. That clock had special powers.
-**Samjo:** Indeed. After all, I recruited them after thorough screening and testing.
-**Shrenne:** I see... Well, darn... All the ampules I brought... are useless now.
-For some reason, Shrenne lets out a defeated laugh and drops the ampules in her bag to the floor.
-It's true... For them—looking at it from a perspective that excludes me—this is certainly a convenient power.
-Fatal consequences can be reversed, and the only price is me having to bear the pain.
-No, wait.
-Is this really fine?
-And where does all this time to rewind come from?
-**Heathcliff:** Clock...face... Stop...dawdling about... That yellow-haired lass is dying...
-Thoroughly ravaged by the blast, Heathcliff pointed at Don Quixote.
-**Heathcliff:** Hurry up and turn it... This... hurts an awful lot...
-**Dante:** ...On it.
+…Aż do samego celu gwar ani na chwilę nie ucichł.
+**Ryōshū:** Sztuka powinna rozkwitać z wdziękiem, w ciszy…
+**Shrenne** (*Laboratorium K Corp.*): W każdym zespole zawsze panoszą się jacyś nieznośni typowie.
+**Outis:** Zgadzam się. Nie wiadomo, czy przyszli wykonać zlecenie, czy się zabawić… Byle co, a już tracą czujność…
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ale przynajmniej Anomalii tu nie będzie. Zawsze to jakieś szczęście w nieszczęściu.
+**Dante:** Czemu ten człowiek ciągle do mnie mówi?
+**Dongrang:** Prawdę mówiąc, kiedy pierwszy raz zobaczyłem te całe Anomalie, przeżywałem szok za szokiem.
+**Dongrang:** Takie to było… hybrydowe, że tak powiem. Nowe źródło energii z ludzkiej podświadomości! Sam w życiu bym na to nie wpadł.
+**Dante:** Hm…
+**Dongrang:** Uważam, że ta zwyczajna, pospolita, jak jej tam… a, era człowieka dobiega końca. Teraz nastaje era najlepszych umysłów. Choć niewielu jeszcze zrozumiało to sercem.
+**Dante:** Jaka znowu era człowieka?
+**Dongrang:** Dlatego nawet pan nie wie, jak się ucieszyłem, że państwo do nas dołączyli.
+**Dante:** …Strasznie jednostronna ta rozmowa… Gorzej niż z Vergiliusem.
+Skoro w ogóle nie doszła do skutku, to czy to jeszcze rozmowa?
+**Dongrang:** Ćśś. Ktoś tu jest.
+Wydaje mi się, że wystarczy, żebyś ty zamknął usta.
+
+*— Po walce —*
+
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Terrorystów nie widać.
+**Shrenne** (*Laboratorium K Corp.*): Spokojnie. Wzięłam dość ampułek regeneracyjnych, więc nawet jak te maszyny do zabijania zaczną szaleć, nic się nie stanie.
+Spośród unieruchomionych maszyn dobiegł złowrogi, trzeszczący szum.
+**Stopiona maszyna** (*Sojusz Wyzwolenia Techniki*): No, wszyscy… słychać mnie?
+**Stopiona maszyna:** Wkurzyło mnie, że pewnie myślicie, że stchórzyliśmy i daliśmy nogę, więc mówię wam to chociaż przez głośnik.
+**Stopiona maszyna:** Teraz powiem coś ważnego, więc słuchajcie uważnie.
+**Stopiona maszyna:** …
+**Stopiona maszyna:** Cisza, żeby podkręcić napięcie… Dobrze.
+**Dante:** …
+**Stopiona maszyna:** Otóż wy…
+**Stopiona maszyna:** Wy jesteście bezwartościowymi dżdżownicami.
+**Stopiona maszyna:** Tak, właśnie tak. Jesteście zwykłymi dżdżownicami!
+**Gregor:** Ale klapa. A ja się tak skupiłem.
+Gregor coś pomamrotał, po czym, drapiąc się w potylicę, podszedł do głośnika.
+**Dante:** Czekaj, Gregor!
+Maszyna, która skończyła odtwarzać głos, nagle zaczyna się rozgrzewać i puchnąć.
+**Faust:** Temperatura maszyny rośnie w nienaturalnym tempie, a podzespoły się rozszerzają.
+**Niko** (*Warsztat Różany Klucz*): Ojej, rzeczywiście. Typowy objaw zapowiadający wybuch ciśnieniowy.
+**Dongrang:** Właśnie, a to znaczy, że…
+**Heathcliff:** Szlag! Złaź od tego porąbanego złomu, ale już!
+Heathcliff kopniakiem odepchnął Gregora.
+**Dongrang:** Hmm… Mieli mało czasu, a jednak starannie zastawili pułapkę.
+**Dongrang:** Godne podziwu. Teraz aż chciałbym zobaczyć twarz projektanta.
+**Dante:** Wszyscy badacze są tacy? To chyba nie pora na zachwyty.
+**Faust:** Taki już nasz los.
+
+### Etap 4-17 · Sojusz Wyzwolenia Techniki
+
+*Miejsce: K Corp. - filia L Corp.*
+
+> Filię L Corp. zajęli nie terroryści, lecz maszyny, które widzieliśmy już w K Corp. Tyle że te maszyny, nie wiedzieć czemu, gdy je niszczymy, odtwarzają głos nieznanego pochodzenia, który wyzywa nas od robaków.
+
+*— Po walce —*
+
+#### K Corp. - gdzieś w filii L Corp.
+
+**Sinclair:** Czy ta maszyna też… nie wybuchnie, kiedy przestanie działać, tak jak tamta?
+Jak można się było spodziewać, z unieruchomionej maszyny dobiegł złowrogi szum.
+**Stopiona maszyna** (*Sojusz Wyzwolenia Techniki*): Czyli to już drugi raz, jak zabijacie moją maszynę. Tak?
+**Stopiona maszyna:** Niech pomyślę…
+**Stopiona maszyna:** Jesteście karaluchami, które umieją tylko pełzać po ziemi.
+**Rodion:** Już dobrze, już dobrze. Nie bierz tego do siebie, Greg…
+**Gregor:** …Nic sobie nie pomyślałem.
+**Stopiona maszyna:** Więc… pełzajcie sobie dalej, przebierając nóżkami.
+**Stopiona maszyna:** Kto wygodnie pełza po płaskiej ziemi, ten nie musi nawet zadzierać głowy ku niebu, nie?
+**Meursault:** Ustalone. Po zatrzymaniu maszyna automatycznie odtwarza nagrany głos, a w ciągu kilku sekund wybucha.
+**Meursault:** Cel konstrukcji nieznany, jednak wszystkie maszyny działają według tego samego mechanizmu.
+**Gregor:** Nagrane… wcześniej? Tego się nie spodziewałem…
+**Heathcliff:** Ha, cała okolica się z ciebie nabija, robaczy jegomościu.
+**Gregor:** …Cały świat na siłę się na mnie uwziął, że aż mnie zatkało…
+**Heathcliff:** Co jest, nawet się nie wkurzysz? Nuda… Hę? C-co jest? Co ci?
+**Ishmael:** Ugh…
+**Dante:** Co się dzieje, Ishmael? Wszystko w porządku?
+**Ishmael:** Tak… Tylko trochę mnie zemdliło…
+**Ishmael:** Proszę się mną nie przejmować. Już mi lepiej.
+**Hong Lu:** Przepraszam, a ten Sojusz Wyzwolenia Techniki… to właściwie jaka organizacja?
+**Outis:** A po co ci to wiedzieć? To organizacja terrorystyczna z szumną nazwą i tyle. Nie musimy znać jeszcze ich wartości.
+**Hong Lu:** Ha, ha. A może się przydać, Outis.
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ja również niewiele wiem. Słyszałem jedynie, że do ich ścisłego grona należy ktoś, kto pracował kiedyś w laboratorium K Corp. Było to przed moim zatrudnieniem, więc nie znam szczegółów.
+**Samjo:** Ta osoba również była badaczką nagrodzoną tytułem Najlepszego Pracownika, tak jak dziś pan dyrektor.
+**Shrenne** (*Laboratorium K Corp.*): Co? A ty skąd to wiesz?
+**Samjo:** Widziałem nazwisko w sali trofeów wyróżnionych pracowników. Czyż nazwisk, które tam widnieją, nie należy znać na pamięć?
+**Shrenne:** Po co ty tam ciągle zaglądasz…?
+**Ishmael:** …Czemu ktoś, kto był aż Najlepszym Pracownikiem, przyłączył się do terrorystów…
+**Shrenne:** …
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Czy nie widzieli jej państwo przed chwilą? Tej pani, która z takim zapałem demolowała nasze laboratorium.
+**Dongrang:** Akurat kiedy razem z Shrenne zaczynaliśmy pracę, była, jak by to ująć… dość sławną osobą w firmie.
+**Dongrang:** Z tego, co słyszałem, mówiła, że chce sprawdzić, gdzie leżą granice techniki K Corp.
+**Dongrang:** Aż pewnego dnia nagle… rozeszła się plotka, że odeszła z laboratorium.
+**Dongrang:** I że wylądowała właśnie tutaj.
+
+### Etap 4-18 · Najlepszy Pracownik
+
+*Miejsce: K Corp. - filia L Corp.*
+
+> Według pana Samjo jeden z członków tak zwanego Sojuszu Wyzwolenia Techniki pochodzi z Laboratorium K Corp. Jaki cel ma ta organizacja, że buduje takie maszyny i ucieka się nawet do terroru, by napadać na Laboratorium K Corp.?
+
+*— Przed walką —*
+
+#### K Corp. - gdzieś w filii L Corp.
+
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): A, wystarczy przejść przez ten korytarz. Wtedy dotrzemy na sam koniec filii.
+**Dongrang:** Kiedy już szczęśliwie tam dotrzemy, a ja zabiorę zostawione rzeczy, przekażę państwu prawo własności do obiecanej Złotej Gałęzi.
+**Rodion:** Jakoś tak niesmacznie się to kończy, nie przeszkadza ci to? Ci terroryści chyba nawet nosa nie pokazali, tylko dali nogę…
+**Dongrang:** Przedmiotem umowy było odbicie laboratorium.
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Czyż nie powtarzałem tego do znudzenia, panie dyrektorze? Umowy należy sporządzać skrupulatnie i z zimną głową, tak by były dla nas korzystniejsze.
+**Dante:** …Chodźmy już.
+Na szczęście nie było tu widać maszyn do zabijania.
+Za to przed nami zamajaczyły niemile widziane cienie.
+**Outis:** Ostrożnie, Kierowniku! Ktoś jest przed nami.
+**Dante:** Eee, ale nie mają nawet broni w rękach…
+**Outis:** Może i nie są uzbrojeni, ale pan, Kierowniku, jest przecież nad wyraz kruchym cywilem!
+**Dante:** …Eee, dzięki? Outis?
+**???** (*Sojusz Wyzwolenia Techniki*): Liczyć nie umiecie? Przecież widać, że macie miażdżącą przewagę. Co za panika…
+**???:** No, jesteście wreszcie, dżdżownice?
+**Sinclair:** To głos z tamtych maszyn. I… to ta osoba, którą widzieliśmy wcześniej.
+**Dongrang:** Gdzie są pozostali członkowie, pani Ran?
+**Ran** (*Sojusz Wyzwolenia Techniki*): …W tym całym zamieszaniu jeszcze posiłki ściągnąłeś, co?
+**Ran:** I co to za “pani”? Ile my się niby znamy? Nie widać, co się dzieje?
+**Ran:** Wszyscy się ewakuowali. A ja… pilnie gram na zwłokę.
+**Dongrang:** Ciekawe… Myślałem, że to był nalot z zaskoczenia. Skąd wiedzieliście, żeby się wynieść?
+**Ran:** Stąd, że jesteście dżdżownicami. No popatrz. Raz dostał nagrodę Najlepszego Pracownika i już mu woda sodowa uderzyła do głowy…
+**Ran:** I jeszcze śmiecie wpadać tu z taką pompą, żeby nas złapać.
+**Heathcliff:** Długi masz ozór. Jakie tam “śmiecie”?
+**Heathcliff:** Sama mówisz, popatrz, ilu nas jest. Chyba kapujesz bez patrzenia, że lepiej się grzecznie poddać?
+**Ran:** …Powiedzmy, że się poddam. Wasz plan widzę bez patrzenia.
+**Ran:** Najpierw obezwładnicie mnie tak, żebym ledwie zipała…
+**Ran:** potem “wyleczycie” mnie tą swoją wspaniałą ampułką regeneracyjną.
+**Ran:** I będziecie to powtarzać, aż dostaniecie odpowiedź, jakiej chcecie.
+**Dongrang:** W takim razie wystarczy od razu dać nam odpowiedź, której chcemy. Nie da się?
+**Ran:** Jasne, że nie. Bo my, w przeciwieństwie do was…
+**Ran:** nie marzymy o tym, żeby być karaluchami, które przeżyją, jedząc to, co im rzucą.
+**Gregor:** …Coraz bardziej mnie wkurza.
+**Ran:** Ach~ znudziła mi się już ta zabawa.
+**Samjo:** Co pani zamierza…
+**Ran:** Tak jest, żyjcie sobie, ciekawi tylko tego, co się dzieje wam przed nosem. Oto właściwa postawa badacza.
+**Shrenne** (*Laboratorium K Corp.*): Pani Ran…
+Z ogłuszającym hukiem budynek wyleciał w powietrze.
+Jedyny ślad, jaki zostaje, to sadza.
+**Dante:** Ugh… boli jak diabli.
+**Samjo:** Panie dyrektorze, nic panu nie jest?
+**Dongrang:** Nic… Ktoś z ludzi pana Dante odepchnął mnie, gdy tylko huknęło. No, ten małomówny, z groźnym spojrzeniem.
+**Samjo:** Ja również zamierzałem pana ratować. Zabrakło mi tylko odrobiny dystansu.
+**Niko** (*Warsztat Różany Klucz*): Uff, było blisko.
+Don Quixote i Meursault, którzy zamiast innych przyjęli impet wybuchu na siebie, zostali odrzuceni aż pod filary budynku, z ranami tak głębokimi, że widać było kręgosłupy.
+…Don Quixote wręcz nadziała się na filar.
+**Dongrang:** Rzucili się bez wahania pewnie dlatego, że wierzą, że zawsze wrócą do życia.
+**Dongrang:** Nie z jakiejś tam sympatii czy przywiązania… Prawda?
+Don Quixote nie odpowiada ani słowem: czy to dlatego, że nie żyje, czy dlatego, że na domiar złego nadziała się ustami.
+**Meursault:** …Khe.
+**Dante:** Meursault? Ty żyjesz…?
+**Meursault:** …Moim zadaniem była ochrona Kierownika i zapewnienie pomyślnego wykonania zadania firmy.
+**Dongrang:** No tak… pewnie o to chodzi.
+**Dongrang:** Wygodne. Można naprawić ciało nawet bez ampułek regeneracyjnych.
+**Dante:** …
+**Dante:** Mnie się wydaje, że ampułki są wygodniejsze…
+**Samjo:** A, właśnie, pani Shrenne, nic pani nie jest? A pozostałym Fikserom?
+**Niko:** Nam nic a nic.
+**Shrenne:** Wy przyjęliście cały impet wybuchu, więc nam nic poważnego się nie stało.
+**Shrenne:** Więc… dlatego ani razu nie braliście ampułek. Ten zegar ma jakąś specjalną zdolność.
+**Samjo:** Zgadza się. W końcu sprowadziliśmy ich po mojej gruntownej weryfikacji i rozpoznaniu.
+**Shrenne:** No tak… ech… Wszystkie ampułki, które przytaszczyłam… na nic.
+Shrenne z jakiegoś powodu śmieje się bezsilnie i upuszcza na podłogę ampułki z torby.
+No tak… Dla nich… nie, inaczej. Patrząc z góry okiem, które pomija mnie, to wygodna zdolność.
+Bo ceną za odwrócenie przyczyny i skutku jest tylko mój ból.
+Nie.
+Czy to naprawdę w porządku?
+I skąd bierze się cały ten czas?
+**Heathcliff:** Zegarowy… Łbie… co się… guzdrzesz… ten żółtodziób… zaraz zdechnie…
+Heathcliff, cały poharatany wybuchem, wskazuje na Don Quixote.
+**Heathcliff:** Kręć szybciej… to naprawdę… boli jak cholera…
+**Dante:** …Dobra.
 
 ### Etap 4-21 · Zdrajca
 
-*Miejsce: Filia Lobotomy Corp. w K Corp.*
+*Miejsce: K Corp. - filia L Corp.*
 
-> Outis, od dłuższego czasu łypiąca podejrzliwie na Shrenne, zatrzymała się nagle, jakby doszła do jakiegoś wniosku. Nie mając pojęcia, co wydedukowała, postanowiłem w milczeniu jej wysłuchać.
+> Outis, raz po raz łypiąc na Shrenne, zatrzymała się, jakby doszła do jakiegoś wniosku. Nie mając pojęcia, do czego doszła, postanowiłem w milczeniu jej wysłuchać.
 
 *— Przed walką —*
 
-#### Nest K - LC Branch Interior
+#### K Corp. - gdzieś w filii L Corp.
 
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Shrenne, you've got shrapnel wounds, are you sure you don't want to use an ampule?
-**Shrenne** (*K Corp. Laboratory*): I'm fine...
-**Gregor:** That Shrenne fella... She's looking kinda blank-faced, is she okay?
-**Gregor:** Blank-faced... Hah, of course not. She couldn't be so carefree.
-**Outis:** ……
-**Outis:** This makes it evident.
-**Outis:** The terrorists long since made their leave. All that's left were bloodthirsty murderers hellbent on killing us.
-**Outis:** I've made my judgement. Hey, what do you think?
-Outis nudged her head at Meursault.
-**Meursault:** I agree with it.
-**Sinclair:** Wha, what are you two talking about?
-**Meursault:** There's a traitor in our ranks. No doubt remains in the matter.
-**Meursault:** It's thanks to this spy that our course and plans were leaked from the moment we departed.
-**Meursault:** To prevent further damage, it is right to dispose of them here and now.
-Traitor.
-I blankly watched as he brought up a concept foreign to me.
-**Outis:** As it's unlikely to be one of us, the rational course of action is to suspect your institute's lackeys.
-**Outis:** This mission must be abandoned, Executive Manager. To allow ourselves to be involved in this nonsense is...
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): I am repulsed by your accusation. Are you seriously suspecting us? I can assure you that we trust each other better than you people who haven't even been in the same firm for a year...
-Samjo argued, flashes of light furiously bouncing off his glasses.
-**Dongrang:** No, Samjo. Their hypothesis sounds plausible. I would've said the same.
-**Samjo:** ……
-**Dongrang:** You have something to say, don't you?
-**Samjo:** Mr. Dongrang...
-**Outis:** That group of Fixers haven't used regeneration ampules a single time since they came in here.
-**Outis:** Any sane combatant would kill to have those.
-**Meursault:** There is one more thing.
-**Meursault:** When we encountered Ran...
-**Meursault:** They were distancing themselves from her in advance. The only explanation is that they knew there would be an explosion.
-**Niko** (*Rosespanner Workshop*): Oh, bother... Why not consider the possibility that my intuition is just that keen?
-**Niko:** What if we weren't using the ampules because these buddies and I are built healthy?
-**Dongrang:** Hm... I've brought a truth tablet just in case. I'll believe you if you testify the same after taking it.
-**Niko:** Truth tablet? That red thing? How can I take that suspicious-looking drug...?
-**Dongrang:** Sorry, did you have a choice here? How strange, if I were you, I would take the tablet... or make more desperate excuses.
-**Dongrang:** You're so gladly squandering your chances to clear yourselves of suspicion, it's almost like you're asking to be killed.
-**Dongrang:** ...Or did you decide to kill us all and get away with it?
-**Niko:** I thought a researcher's job was writing papers... and you're out here writing fiction, you deranged maniac.
-Niko raised his weapon and pointed it at us.
-**Heathcliff:** Showing your true selves now that you're cornered, eh?
-**Niko:** I even taught you my secret to winning at the slot machines, and this is how you return the favor?
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Shrenne, odłamki cię poraniły. Nie lepiej szybko coś sobie wstrzyknąć?
+**Shrenne** (*Laboratorium K Corp.*): Nic mi nie jest…
+**Gregor:** Ta cała Shrenne… od dłuższej chwili wygląda, jakby odpłynęła. Wszystko z nią w porządku?
+**Gregor:** Odpłynęła… Ha, nie. Raczej nie buja w obłokach.
+**Outis:** …
+**Outis:** To przesądza sprawę.
+**Outis:** Terroryści ewakuowali się dużo wcześniej. Czekali tu na nas tylko mordercy, którzy za wszelką cenę chcieli nas zabić na miejscu.
+**Outis:** Ja swoją ocenę już wydałam. Hej, a ty co sądzisz?
+Outis wskazała Meursaulta ruchem głowy.
+**Meursault:** Zgadzam się z tą oceną.
+**Sinclair:** O c-czym państwo mówią?
+**Meursault:** O tym, że jest tu zdrajca. Nie ma co do tego wątpliwości.
+**Meursault:** Informacje wyciekły już w chwili, gdy wyruszyliśmy.
+**Meursault:** Aby zapobiec dalszym stratom, należy go zlikwidować natychmiast. Tu i teraz.
+Zdrajca.
+Patrzyłem tępo, jak z jego ust pada to obce słowo.
+**Outis:** Wśród nas to mało prawdopodobne, więc rozsądnie jest podejrzewać laboratorium. Waszych pachołków.
+**Outis:** Należy odwołać operację, Kierowniku. Dać się wciągnąć w tę niedorzeczną grę…
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): To obraźliwe. Chyyyba nie podejrzewają państwo nas? Mogę z całą pewnością stwierdzić, że łączy nas więcej zaufania niż państwa, którzy nie przepracowali razem nawet pełnego roku…
+Samjo zaoponował, a jego okulary błyskały jak szalone.
+**Dongrang:** Nie, Samjo. To całkiem przekonująca hipoteza. Na ich miejscu powiedziałbym to samo.
+**Samjo:** …
+**Dongrang:** Mają państwo coś do powiedzenia, prawda?
+**Samjo:** Panie dyrektorze…
+**Outis:** Ta banda Fikserów od wejścia tutaj ani razu nie użyła ampułki regeneracyjnej.
+**Outis:** Każdy żołnierz przy zdrowych zmysłach próbowałby je zdobyć choćby siłą.
+**Meursault:** Jest jeszcze jedno.
+**Meursault:** Kiedy natknęliśmy się na tę Ran…
+**Meursault:** tylko oni starali się trzymać od niej na dystans. Jedyny wniosek: wiedzieli wcześniej o wybuchu.
+**Niko** (*Warsztat Różany Klucz*): O rety… A czemu nikt nie pomyśli, że mam po prostu wyjątkowo dobrą intuicję?
+**Niko:** A co, jeśli ja i moi chłopcy jesteśmy po prostu nadzwyczaj zdrowi i dlatego nie braliśmy ampułek?
+**Dongrang:** Hm… Mam przy sobie pigułkę prawdy, wziąłem ją na wszelki wypadek. Jeśli ją pan połknie i wtedy odpowie, uwierzę.
+**Niko:** Pigułka prawdy? Ta czerwona? Jak można łykać coś tak podejrzanego…?
+**Dongrang:** Czy wy przypadkiem nie macie wyboru? Dziwne. Ja bym ją połknął… albo przynajmniej plątał się w wymówkach.
+**Dongrang:** Wszystko wam nie w smak i odrzucacie szansę na oczyszczenie się z podejrzeń. Wygląda to jak “zabijcie mnie, proszę~”.
+**Dongrang:** …Albo postanowiliście nas wszystkich wybić?
+**Niko:** Myślałem, że badacz pisze prace naukowe… a ty tu powieści zmyślasz, pieprznięty sukinsynu.
+Ten cały Niko wyciągnął broń i wycelował w nas.
+**Heathcliff:** Jak kogoś przyprzeć do muru, pierwszy szczerzy kły ten, kto ma pietra, co?
+**Niko:** A ja wam zdradziłem nawet sekret, jak rozbić bank na automatach. Tak się odwdzięczacie?
 
 ### Etap 4-22 · Zdrajca 2
 
-*Miejsce: Filia Lobotomy Corp. w K Corp.*
+*Miejsce: K Corp. - filia L Corp.*
 
-> Zdaniem Outis i Meursaulta wśród nas kryje się zdrajca. Niko z Warsztatu Różanego Klucza wypiera się wszystkiego, lecz podejrzenia mają solidne podstawy. Patrzyłem, jak Grzesznicy krzyżują broń z ludźmi, z którymi jeszcze przed chwilą swobodnie rozmawiali. Tym razem zdradził ktoś z zewnątrz, ale… jak długo przetrwa „nasza” więź?
+> Według Outis i Meursaulta jest wśród nas zdrajca. Niejaki Niko, który podobno przyszedł z Warsztatu Różany Klucz, udaje niewiniątko, ale podejrzenia były całkiem uzasadnione. Patrzyłem, jak Grzesznicy krzyżują broń z kimś, z kim jeszcze przed chwilą swobodnie rozmawiali. Tym razem zdradzili nas obcy, ale… jak długo przetrwa więź między “nami”? Nagle przyszło mi to do głowy.
 
 *— Przed walką —*
 
-#### Nest K - LC Branch Interior
+#### K Corp. - gdzieś w filii L Corp.
 
-**Niko** (*Rosespanner Workshop*): Ah... Give me a second. I think we need to call a timeout.
-**Niko:** Might be the sardine I ate this morning... My stomach is aching.
-**Assistant Fixer** (*Rosespanner Workshop*): Boss!
-**Ryōshū:** No such thing. SYNC is up next.
-**Assistant Fixer:** Shrenne...!
-**Ryōshū:** She what?
-**Assistant Fixer:** Shrenne told us something. While we're in here... don't ever use regeneration ampules no matter what...
-**Shrenne** (*K Corp. Laboratory*): ……
-**Niko:** Haah... Saying that out loud... is breaching the contract, you dolt...
-**Rodion:** That so... Shrenne told you that? Why?
-**Assistant Fixer:** I don't know... She said we'll see in due time...
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Well, we have the simplest way to find out, don't we?
-After fiddling with a regeneration ampule in his hand, Dongrang made a sudden move...
-He quickly jabbed the ampule into the unguarded Fixer's body like a dagger.
-**Assistant Fixer:** Ah...
-The Fixer tried to remove the ampule, but its content had already entered the system...
+**Niko** (*Warsztat Różany Klucz*): Ach… chwila, chwila. Chyba potrzebny mi time-out.
+**Niko:** Ta sardynka na śniadanie chyba była nieświeża… Coś mnie brzuch boli.
+**Pomocnik Fiksera** (*Warsztat Różany Klucz*): Szefie!
+**Ryōshū:** Nie ma czegoś takiego. Następne jest U.K.
+**Pomocnik Fiksera:** Pani Shrenne…!
+**Ryōshū:** Shre… co?
+**Pomocnik Fiksera:** Pani Shrenne nam powiedziała. Że jak tu wejdziemy, to pod żadnym… pod żadnym pozorem nie wolno nam używać ampułek regeneracyjnych…
+**Shrenne** (*Laboratorium K Corp.*): …
+**Niko:** Ech… jak to tak wypaplesz… to złamanie umowy, głąbie…
+**Rodion:** O… Shrenne wam tak powiedziała? Czemu?
+**Pomocnik Fiksera:** Nie wiem… Powiedziała, że w swoim czasie się dowiemy…
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): No to chyba jest najprostszy sposób, prawda?
+Dongrang obracał w palcach ampułkę regeneracyjną, aż nagle…
+jak gdyby rzucał sztyletem, wbił ją w ciało nieczujnego Fiksera.
+**Pomocnik Fiksera:** Ach…
+Fikser w popłochu próbował wyrwać ampułkę, ale cała zawartość już weszła mu do organizmu…
 **Niko:** …!
-**Assistant Fixer:** ...Why do you look so surprised, boss? What happens if the ampule is injected...?
-**Assistant Fixer:** ...Huh, this is weird...
-The Fixer's limbs began to twist in strange angles...
-**Assistant Fixer:** Uwaah. Uagh.
-Then some things started protruding through the flesh.
-Collapsed on the floor, the Fixer tried to yell something, but failed to make any sound.
-**Gregor:** ...Is it just me, or is this awfully familiar?
-**Rodion:** Please. You don't really think you're the only one who remembers that bug den, do you, Greg babe?
-Resembling larvas or snails...
-**Niko:** ...Oh dear.
-**Shrenne:** Let's stop here. I dragged too many people into this.
-**Niko:** Well... It was my decision to take the deal for the money.
-**Niko:** Dearie me... Should've gone on a bigger spree yesterday if I knew it would come to this.
+**Pomocnik Fiksera:** …Czemu pan się tak dziwi, szefie? Co się dzieje, jak się wstrzyknie ampułkę…?
+**Pomocnik Fiksera:** …E, coś tu jest nie tak…
+Ręce i nogi wygięły mu się pod dziwnymi kątami,
+**Pomocnik Fiksera:** Uaaa. Uaa.
+aż wreszcie coś zaczęło przebijać się przez ciało na zewnątrz.
+Osunął się na podłogę i próbował jeszcze coś wykrzyczeć, ale mu się nie udało.
+**Gregor:** …Tylko mnie to coś przypomina?
+**Rodion:** Chyba żartujesz. Myślisz, że tylko ty pamiętasz tamto robacze gniazdo, Greg, złotko?
+Niczym larwy albo ślimaki…
+**Niko:** …No pięknie.
+**Shrenne:** Dość. Chyba wciągnęłam w to za dużo ludzi.
+**Niko:** E tam… To ja się połasiłem na pieniądze.
+**Niko:** Ech… gdybym wiedział, że tak będzie, wczoraj zagrałbym porządnie na całość.
 
-### Etap 4-26 · Czerwona Linia
+### Etap 4-26 · Czerwona linia
 
-*Miejsce: Filia Lobotomy Corp. w K Corp.*
+*Miejsce: K Corp. - filia L Corp.*
 
-> Pokonawszy wszystkich Fikserów z Warsztatu Różanego Klucza, musimy wziąć Shrenne w krzyżowy ogień pytań. Ona sama stoi nieruchomo i przygląda się wszystkiemu bez cienia paniki.
+> Pokonaliśmy wszystkich Fikserów z Warsztatu Różany Klucz; teraz trzeba przycisnąć Shrenne. Ona zaś bez cienia zmieszania spokojnie przygląda się temu wszystkiemu.
 
 *— Przed walką —*
 
-#### Nest K - LC Branch Interior
+#### K Corp. - gdzieś w filii L Corp.
 
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Alright, then... Care to give us an explanation, Shrenne?
-Shrenne blankly looks at Dongrang, her face wooden as if she's forgotten how to make expressions.
-**Dongrang:** Since when did you join their side?
-**Shrenne** (*K Corp. Laboratory*): ...You really are something. You don't even act surprised.
-**Shrenne:** Hah, employees that can be brought back to life without the ampules, huh... This wasn't in the plans... It's not fair.
-**Dongrang:** When I asked why you volunteered to follow me at the laboratory, you told me this:
-**Dongrang:** "Three of my coworkers died."
-**Dongrang:** Five of us died in that attack. Three is the number of casualties the technology liberation alliance suffered.
-**Dongrang:** Oh, and I checked your network history, too.
-**Shrenne:** You did what... You're allowed to do that?
-**Dongrang:** So they keep telling you, it takes a full day and the night after to name all the benefits of the best employee.
-**Shrenne:** That stupid "best" tripe again...
-**Dongrang:** I saw that you exchanged tons of mail with Ran even after she left. What was it about? You wouldn't reply to a single one I sent asking to go grab coffee together.
-**Dongrang:** I do suppose... you've respected Ran a lot ever since you joined. Even your password was set as "missyouran", how about that?
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Wait, is this... all true?
-**Samjo:** I don't understand. K Corp's research institutes are the best workplace you could ask for as a scientist; it's a stable job, cares about employee well-being, and has the limelight of the academy.
-**Samjo:** But, why would you turn your back on it and collude with those terrorists...
-**Samjo:** I saw you as a researcher with a promising future... You had a long way to go compared to Mr. Dongrang, but still...
-**Dongrang:** Yeah, Shrenne. Why don't you say it yourself?
-**Dongrang:** Why did you decide to collude with them?
-**Shrenne:** ……
-**Shrenne:** The tears wouldn't stop.
-**Dongrang:** You...
-**Shrenne:** You know what that means, right? I...
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): No to teraz… może ty wszystko wyjaśnisz, Shrenne?
+Shrenne patrzy nieruchomo na Dongranga, jakby zapomniała, jak się robi miny.
+**Dongrang:** Od kiedy jesteś po ich stronie?
+**Shrenne** (*Laboratorium K Corp.*): …Niesamowite. Nawet nie udajesz zaskoczenia.
+**Shrenne:** Ha, pracownicy, którzy wstają cali i zdrowi bez żadnych ampułek… Tego nie było w planie… To nie fair.
+**Dongrang:** W laboratorium, kiedy zapytałem, czemu chcesz iść z nami, odpowiedziałaś tak:
+**Dongrang:** “Zginęło trzech moich kolegów”.
+**Dongrang:** U nas zginęło nie trzech, tylko pięciu. Trzech to zginęło w Sojuszu.
+**Dongrang:** A, i przejrzałem też twoje osobiste logi w systemie.
+**Shrenne:** Co… Tak można?
+**Dongrang:** Mówiłem ci, że przywilejów Najlepszego Pracownika nie da się wyliczyć nawet przez całą noc.
+**Shrenne:** To przeklęte “najlepsze, najlepsze, najlepsze”…
+**Dongrang:** Strasznie zażyle korespondowałaś z panią Ran, odkąd odeszła z firmy. O czym? A na mojego maila z zaproszeniem na kawę nie odpisałaś ani słowem.
+**Dongrang:** Zresztą… od początku pracy podziwiałaś panią Ran. Nawet hasło miałaś “tesknieZaPaniaRan”, co?
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Chwileczkę… to prawda?
+**Samjo:** Nie rozumiem. Nie ma stabilniejszej, lepiej uposażonej i bardziej prestiżowej posady badacza niż w laboratorium K Corp.
+**Samjo:** Więc czemuż spiskować z taką grupą terrorystyczną…
+**Samjo:** Uważałem panią za badaczkę z całkiem obiecującą przyszłością… Oczywiście sporo jej brakowało do pana dyrektora, ale…
+**Dongrang:** Właśnie, Shrenne. Powiedz to sama.
+**Dongrang:** Czemu do nich przystałaś?
+**Shrenne:** …
+**Shrenne:** Bo łzy się nie zatrzymują.
+**Dongrang:** Ty…
+**Shrenne:** Ty chyba wiesz, co to znaczy, prawda? Ja…
 **Dongrang:** …!
-We couldn't hear the rest of what Shrenne tried to say.
-At first, it looked like a thin red line was drawn on her body...
-Then we realized that it wasn't just a line.
-**Gregor:** Hey... Shrenne...
-Cut clean in half, fluid splashed from the severed hemispheres of her brain as if to convey that regeneration ampules won't heal this.
-**Ryōshū:** Hah, haha... Shut your mouths and keep still. Don't even breathe.
-The people who slew Shrenne along with the wall behind her without letting even their footsteps be heard were...
+Dalszych słów Shrenne nie było nam dane usłyszeć.
+Z początku wydawało się, że ktoś kreśli na ciele Shrenne długą, cienką czerwoną linię…
+ale wkrótce wszyscy zrozumieli, że to nie zwykła linia.
+**Gregor:** Hej… Shrenne…
+Z czysto przepołowionej głowy chlupotało coś jakby płyn mózgowy, jak gdyby oznajmiając, że żadna ampułka regeneracyjna tu nie pomoże.
+**Ryōshū:** Ha, ha, ha… Zamknąć się i ani drgnąć. Nawet nie oddychać.
+Ci, którzy bez jednego odgłosu kroków przecięli Shrenne razem ze ścianą…
 **Ishmael:** …!
-**Ryōshū:** Fixers inanely treading shadows... I'll give you the honor of being called F.I.T.S. Heh.
-**Ishmael:** Fixers who work like that... would belong to... Shi Association.
-**Ishmael:** An Association of Fixers that exclusively take assassination requests.
-**Ishmael:** They most likely aren't ones we could easily fight and defeat. It depends on how much they were paid and what Section are they from, but in this case...
-**Ishmael:** Seeing that only Ryōshū was able to pick up hints of their presence... They most certainly won't be amateurs from Sections 5 or 6.
-**Assassin** (*Shi Association*): ……
-**Samjo:** Ms. Shrenne... Why...
-**Ryōshū:** Tsk, gone already.
-Ryōshū clicked her tongue and complained about the assassins' retreat, even though I couldn't hear or see them at all.
-**Heathcliff:** How ridiculous. Torn by inner conflict.
-**Dongrang:** Senior Researcher Ran was Shrenne's mentor when she first joined the firm. It looks like their bond lasted much longer than I thought.
-**Dongrang:** You see, Dante? We were peers working for the same firm, and there's still collusion and fraternity.
-**Dongrang:** Betrayal, division, connivance. It happens in any group of people... I guess it's an inescapable cycle.
-**Dante:** Not sure there's any point in telling me this...
-**Dongrang:** Say... How much do you trust your Sinners?
-**Dante:** I’m… sorry, what?
-**Dongrang:** You know virtually nothing about them, do you? Much like how I couldn't know everything about Shrenne. Am I wrong?
-**Dongrang:** You... don't even know which is the one that has a history with me.
+**Ryōshū:** Fikserskie półgłówki, co snują się w cieniu… Specjalnie dla was: F.P.S.C. Hm.
+**Ishmael:** Tacy Fikserzy… to chyba Stowarzyszenie Shi.
+**Ishmael:** Stowarzyszenie Fikserów, które w Mieście przyjmuje wyłącznie zlecenia na zabójstwa.
+**Ishmael:** To raczej nie ktoś, z kim możemy ot tak się mierzyć. Oczywiście wiele zależy od tego, za ile i z której Sekcji ich przysłano…
+**Ishmael:** Skoro wyczuła ich tylko Ryōshū… to na pewno nie są żadne płotki z 5. czy 6. Sekcji.
+**Zabójca** (*Stowarzyszenie Shi*): …
+**Samjo:** Pani Shrenne… ale czemu…
+**Ryōshū:** Tsk, już poszli.
+Ja nie słyszałem nawet kroków zabójców; tylko Ryōshū cmoknęła z niezadowoleniem i to powiedziała.
+**Heathcliff:** Bez jaj. Rozłam od środka.
+**Dongrang:** Pani Ran była opiekunką Shrenne, kiedy ta zaczynała pracę. Najwyraźniej ich znajomość trwała dłużej, niż myślałem.
+**Dongrang:** Widział pan, panie Dante? Nawet koledzy z jednego rocznika w tej samej firmie potrafią spiskować za plecami.
+**Dongrang:** Zdrada, rozłam, współudział. Pewnie to nieunikniony krąg, który powtarza się w każdej grupie…
+**Dante:** Mówisz mi to, ale i tak…
+**Dongrang:** A pan… na ile ufa pan swoim Grzesznikom?
+**Dante:** C… co?
+**Dongrang:** Tak naprawdę nic pan o nich nie wie. Tak jak ja nie znałem do końca Shrenne. Czyż nie?
+**Dongrang:** Nie wiesz nawet… z kim z nich coś mnie łączyło.
 
-### Etap 4-27 · Ponowne Spotkanie
+### Etap 4-27 · Ponowne spotkanie
 
-*Miejsce: Filia Lobotomy Corp. w K Corp.*
+*Miejsce: K Corp. - filia L Corp.*
 
-> Nasłani przez kogoś skrytobójcy odebrali życie także Shrenne. Dongrang, który zaczynał pracę w Skrzydle w tym samym czasie co ona, nie wydawał się szczególnie wstrząśnięty jej śmiercią — stwierdził jedynie, że wewnętrzne rozłamy są jak błędne koło. Jak bardzo ufam Grzesznikom i jak bardzo oni ufają mnie? Pozostawiając te pytania bez odpowiedzi, ruszyliśmy w stronę rezonującej Złotej Gałęzi.
+> Przez zabójcę, którego ktoś nasłał, nawet Shrenne bezsilnie wyzionęła ducha. Dongrang, który mówił, że zaczynali w firmie razem, nie wyglądał na wstrząśniętego. Wewnętrzne rozłamy to dla niego podobno coś w rodzaju kajdan, których nie da się zrzucić. Na ile ja ufam Grzesznikom, a na ile oni ufają mnie? Z pytaniami, na które nie ma odpowiedzi, ruszyliśmy tam, gdzie rezonowała Złota Gałąź.
 
 *— Przed walką —*
 
-#### Nest K - LC Branch Interior
+#### K Corp. - gdzieś w filii L Corp.
 
-**Dante:** Looks like we're almost there.
-**Faust:** ...It appears we're nearing the target location.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): That's good. The photos and awards I left should be still there.
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Classified research documents as well, Mr. Dongrang.
-**Yi Sang:** ……
-Yi Sang picks up an ampule Shrenne dropped from the floor and carefully examines it.
-**Dongrang:** How kind of you. You didn't have to pick it up.
-**Yi Sang:** ...It's the same.
-**Yi Sang:** This regeneration ampule...
-**Yi Sang:** Its number abides by the same rule as the 'decay ampules' that was forcibly administered to Miss Ishmael in the earlier scuffle between K Corp's brawlers and invading machines.
-**Samjo:** That's what's called a serial code. It's a unique string of numbers to categorize ampules. Ones that start with an "O" are original- Wait, why am I explaining this, again?
-**Yi Sang:** Original... Identical to the 'decay ampule' injected to Miss Ishmael... So it suggests that its essence was no different from that of the regeneration ampule.
-**Dongrang:** This series of regeneration ampule is, well, how do I say it... It's an undiluted solution. It's not exactly like the commercially available ones.
-**Yi Sang:** ……
-**Dongrang:** What are you thinking right now?
-**Yi Sang:** Nothing.
-**Dongrang:** When did you first recognize me?
-**Yi Sang:** Since you showed us the chickens in captivity.
-**Yi Sang:** It would have sufficed to give your visitors a cursory tour, yet you insisted on showing your personal laboratory...
-**Dongrang:** You're right. I don't know about the others, but I wanted you to see the demonstrable proof of my success.
-**Dongrang:** I'm still sad, though. You probably had plenty of time to express your joy of reuniting with this old friend of yours.
-**Yi Sang:** It is my thought that I no longer have companions by my side.
-**Dongrang:** You haven't changed.
-**Dongrang:** You've always enjoyed keeping precious things in bottles and watching them.
-**Yi Sang:** And you were intent on releasing and showing them.
-**Don Quixote:** Didst thou say "companions"? I must say, Yi Sang, many reunions with thy companions do await thee in this journey!
-**Don Quixote:** In an expedition past, the, err...one wearing a tinted eyewear did confront thee!
-**Dongrang:** ……
-**Dongrang:** Aha. So you already had a reunion to celebrate. No wonder you're being so detached with me.
-**Dongrang:** How troubling for you, though.
-**Dongrang:** Looks like there'll be another you have to face.
-**Dante:** What do you mean?
-**Dongrang:** I thought everyone had made their escape thanks to Shrenne's snitching...
-**Dongrang:** But I suppose that wasn't the case.
-Someone walks in, exuding a suffocatingly thick scent of flowers.
-Holding a bright golden branch in her hand, an object now familiar to me.
-She had a worn monochrome photograph in her other hand.
-**???:** It's a fine photograph. Only one of this shot remains in this world now.
-**Dongrang:** So many old friends, and not one to greet me with delight.
-**Dongrang:** Won't you give that picture back to me? It may not look like it, but it's a cherished treasure of mine.
-**Samjo:** Mr. Dongrang, you shouldn't get close to her! It's dangerous!
-**Outis:** All troops, do not carelessly approach her! The Golden Bough may be destroyed...
-**Meursault:** I agree with it.
-**Faust:** Faust will come up with a way to retrieve it in no time.
-**Heathcliff:** Tch, why do we keep running into problems that a good pummeling can't solve! This is right infuriating...
-Everyone yells and shouts with their own goal in mind.
-Regardless of the noise, the person with the Golden Bough steadily walks this way.
-However, instead of going for Dongrang...
-**???:** That piquant and fragrant smell made me feel as though the ground was sinking.
+**Dante:** Chyba jesteśmy prawie na miejscu.
+**Dante:** Czuję, że gdzieś blisko rezonuje Złota Gałąź.
+**Faust:** …Najwyraźniej jesteśmy już blisko.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Świetnie. Pewnie tam leżą zdjęcia i dyplomy, które zostawiłem.
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Oraz tajne dokumenty badawcze, panie dyrektorze.
+**Yi Sang:** …
+Yi Sang podnosi jedną z ampułek, które Shrenne upuściła na podłogę, i w milczeniu przygląda się jej wnętrzu.
+**Dongrang:** Jaki pan uprzejmy. Nie trzeba było podnosić.
+**Yi Sang:** …Zda się, ta sama.
+**Yi Sang:** Ta ampułka regeneracyjna…
+**Yi Sang:** ma numer według tej samej reguły co “ampułka rozpadu”, którą siłą wstrzyknięto pannie Ishmael, gdy siepacze K Corp. ścierali się z maszynami.
+**Samjo:** To się nazywa numer seryjny. Unikatowy system numeracji służący do klasyfikacji ampułek. Jeśli zaczyna się od O, to oryginał… Chwileczkę, czemu ja to w ogóle tłumaczę?
+**Yi Sang:** Oryginał… Czyż zatem “ampułka rozpadu” wstrzyknięta pannie Ishmael i w swej istocie nie różniła się od ampułki regeneracyjnej?
+**Dongrang:** Ta ampułka regeneracyjna to, jak by to powiedzieć… nierozcieńczony koncentrat. Trochę różni się od tych powszechnie dostępnych.
+**Yi Sang:** …
+**Dongrang:** O czym pan teraz myśli?
+**Yi Sang:** O niczym.
+**Dongrang:** Od kiedy wiedziałeś, że to ja?
+**Yi Sang:** Odkąd pokazałeś nam, jak hodujesz kury.
+**Yi Sang:** Wystarczyło oprowadzić nas po laboratorium, a ty z rozmysłem pokazałeś nawet ukrytą pracownię…
+**Dongrang:** Zgadza się. Mniejsza o innych, ale tobie chciałem z dumą pokazać moje osiągnięcia i mój sukces.
+**Dongrang:** A jednak przykro mi. Stary przyjaciel po tylu latach, a ty miałeś mnóstwo czasu, żeby powiedzieć, że się cieszysz.
+**Yi Sang:** Sądziłem, że przy moim boku nie pozostał już żaden przyjaciel.
+**Dongrang:** Nie zmieniłeś się.
+**Dongrang:** Zawsze lubiłeś trzymać to, co cenne, zamknięte w słoju, i tylko się temu przyglądać.
+**Yi Sang:** A ty nie mogłeś wytrzymać, by nie wystawić tego na widok.
+**Don Quixote:** Rzekłeś: przyjaciel? Yi Sangu, zaiste, wielu dawnych przyjaciół spotykasz w tej wędrówce!
+**Don Quixote:** Wszak niedawno stanąłeś też oko w oko z tym… podstępnym jegomościem w ciemnych okularach!
+**Dongrang:** …
+**Dongrang:** Aha. Czyli radość ze spotkania już była. Stąd ta jego oziębłość wobec mnie.
+**Dongrang:** Tylko co z tym zrobić.
+**Dongrang:** Wygląda na to, że został jeszcze jeden.
+**Dante:** O czym on mówi?
+**Dongrang:** Myślałem, że dzięki donosowi Shrenne członkowie organizacji dawno opuścili budynek…
+**Dongrang:** A jednak chyba nie.
+Ktoś się zjawia, roztaczając duszącą woń kwiatów.
+Z oślepiającą złotą gałęzią, którą zdążyłem już dobrze poznać.
+I z wytartą, czarno-białą fotografią w dłoni.
+**???:** Ładne zdjęcie. Na całym świecie zostało już tylko to jedno.
+**Dongrang:** Tu czy tam, żaden przyjaciel nie powie mi, że się cieszy na mój widok.
+**Dongrang:** Oddasz mi zdjęcie? Choć może na to nie wygląda, bardzo je sobie ceniłem.
+**Samjo:** Panie dyrektorze, proszę nie podchodzić, to niebezpieczne!
+**Outis:** Wszyscy! Bez pochopnych ruchów! Złota Gałąź może zostać zniszczona…
+**Meursault:** Zgadzam się z tą oceną.
+**Faust:** Faust zaraz wymyśli, jak ją odzyskać.
+**Heathcliff:** Tsk, czemu ciągle trafiamy na coś, czego nie da się załatwić porządnym laniem! Krew mnie zalewa…
+Każdy wykrzykuje coś o własnym celu.
+Nie zważając na to, osoba ze Złotą Gałęzią powoli idzie w naszą stronę.
+Lecz nie zmierza ku Dongrangowi, tylko…
+**???:** Na tę ostrą, a zarazem słodką woń ziemia jakby zapadła mi się pod stopami.
 **Yi Sang:** …!
-She plunged the Golden Bough in her hand into Yi Sang's chest...
-And Yi Sang collapses on the ground.
-**???:** I...didn't think you would end up choosing him before my eyes.
+Wbiła trzymaną w dłoni Złotą Gałąź w pierś Yi Sanga…
+Ciało Yi Sanga bezwładnie osuwa się na ziemię.
+**???:** Nie sądziłam, że… na moich oczach jednak wybierzesz jego.
 **Dante:** Yi Sang!
-**???:** You can have this back.
-**Dongbaek** (*???*): A photograph is nothing more than a taxidermied moment.
-Even while drenched in blood, the Golden Bough still glows.
-Contrasting the golden dazzle...
-The faded monochrome photograph slowly falls to the floor.
+**???:** To ci oddam.
+**Dongbaek** (*???*): Fotografia to tylko wypchana chwila.
+Choć zbroczona krwią, Złota Gałąź wciąż lśni.
+Jakby na przekór temu blaskowi…
+spłowiała czarno-biała fotografia powoli, bardzo powoli opadła na podłogę.
 
 ### Etap 4-28 · Dziura
 
-*Miejsce: Filia Lobotomy Corp. w K Corp.*
+*Miejsce: K Corp. - filia L Corp.*
 
-> Niespodziewany atak Dongbaek przebił pierś Yi Sanga. Cofnięcie wskazówek zasklepi ranę w ciele, ale czy wystarczy, by wypełnić pustkę w sercu? Nie mogłem wiedzieć, o czym śni pogrążony w ciszy Yi Sang.
-
-*— Przed walką —*
-
-**Yi Sang:** Thinking back to those days, I felt as though I had been afloat all the time then.
-**Yi Sang:** Yes, I was enduring life with the feeling of flying in the sky.
-**Yi Sang:** Thus, I had been living without knowing for certain if I truly had wings or if I was a mere half-wit.
-**Dongrang** (*???*): Yi Sang, did you stay up all night working on your research again? I keep telling you, skipping sleep will get you killed.
-**Dongbaek** (*???*): He's something else. Remember how he'd forget to eat or sleep when he got into something?
-**Dongrang:** He can't be helped, Dongbaek. So... what do you plan to show us at this illuminators' conference?
-**Dongrang:** I can't help but look forward to something you've been working on tirelessly in your room.
-**Yi Sang** (*???*): This time... I have made something I call the 'mirror'.
-Thus, it has always remained unclear.
-Unsure if I regret that day, or reminisce it fondly.
-
-#### Nest K - LC Branch Manager's Office
-
-**Dante:** ...Sang... Yi Sang! You alright?
-**Yi Sang:** ……
-Yi Sang's eyes slowly opened.
-Their lives are so easily light, so easily recoverable.
-**Yi Sang:** I see... You have reversed my death as you always do.
-**Dante:** ……
-A flash of light burst out of the Golden Bough right as it pierced his chest, blinding everyone for a moment...
-And Dongbaek had disappeared in the meantime.
-The smiles the people in the photograph made at each other were nowhere to be seen now.
-And Dongrang cast his eyes into emptiness, reviewing the situation we got into.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): ...I'm sure Dongbaek's plan was to stab me.
-**Dongrang:** Shrenne and Ran probably told her that I brought help from the outside...
-**Dongrang:** But she couldn't have known that Yi Sang would be one of them.
-**Hong Lu:** Ah~ So you've brought Yi Sang here on purpose?
-**Dongrang:** Mm... Are you asking if I invited him as a meat shield knowing that I'd be ambushed? As excellent as my ability to predict courses of events is, I am no prophet.
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Either way, things went in our favor. The assault was clearly made with intent to kill.
-**Gregor:** What did you just...? You can't be serious... A colleague of ours got stabbed to death for your boss, and you're talking like everything went well...
-**Samjo:** It's not our responsibility to compensate for any injuries, is it? If this has left psychological scars, you are free to demand compensation, but please know that the procedures will be rather complex...
-**Gregor:** No, my problem is with how you're describing this whole--
-**Yi Sang:** Leave the matter there.
-**Yi Sang:** I do not feel an ounce of pain. So you have no need to pursue this matter further.
-When I turn the clock, every consequence is reversed.
-Torn clothing, bloodied stains, even the smallest scars are undone.
-But that doesn't make the cause of those damages something that never happened.
-Which is why I have to ask.
-**Dante:** Are you sure you're okay, Yi Sang?
-Yi Sang shut down my last attempt to inquire with a simple "Yes", so I couldn't try again until now...
-But that man named Gubo had no problem raising his weapon against Yi Sang while claiming to be his compatriot.
-**Yi Sang:** I see, you must have been rather curious.
-This time, he didn't seem to have any intent to dodge my question.
-**Yi Sang:** I was once part of an organization named the League of Nine. Gubo, Dongrang, and Dongbaek, the one who stabbed my chest. Those faces you have seen were members of it as well, manager.
-**Yi Sang:** However, it disbanded and scattered one day. Each of us was flown away into our own path.
-**Yi Sang:** That was all there was to it.
-**Rodion:** Aw, what~ Feels like your story's missing a ton of details, y'know?
-**Rodion:** You broke up 'cause things happened and now you're pointing knives at each other~ Like, is that it?
-**Sinclair:** Or maybe they were never friends after all.
-**Yi Sang:** It was no more than a moment. I believe my testimony to be apt for a time as transient as that.
-He started talking a lot. He hasn't turned into a chatterbox just yet, but I had the feeling that he'd soon become more talkative.
-I was reminded of Faust mentioning once that he was never really the quiet sort.
-**Dante:** Are you really sure you're okay, Yi Sang?
-**Yi Sang:** I have always been okay.
-If that was his true nature, then this might not be a bad thing.
-Still, my feelings say that I should care for his well-being.
-**Dante:** From your recent memory, umm... Have you had any particularly happy or painful moments or something like that?
-**Yi Sang:** ...You are devoting an unusual degree of attention to me today. While it does not please me... I will give you an answer since your demeanor is quite unlike the usual.
-**Yi Sang:** If I were to choose one, the happiest occasion in recent memory would be... when we held an illuminators' conference.
-**Yi Sang:** And the most hopeless one would be...
-**Yi Sang:** At the forest where I first met you.
-**Yi Sang:** The very moment my life resumed when I was certain that it had ended there.
-**Yi Sang:** Another such moment is now. I am once again realizing that this regeneration is ever so flawless, unchanging.
-**Yi Sang:** I hope that sates your curiosity.
-**Dante:** ……
-**Yi Sang:** Now, should we not be on our way? I see a long road ahead of us.
-As he walked ahead...
-I could almost see it.
-Although the wound was perfectly erased, there was still...
-A hole in his chest, wide open with no signs of mending.
-
-### Etap 4-29 · Napaść
-
-*Miejsce: Filia Lobotomy Corp. w K Corp.*
-
-> Yi Sang otworzył oczy, jakby nic się nie stało, a telefon Samja zaczął raz po raz wibrować od połączeń.
+> Niespodziewany atak Dongbaek przebił pierś Yi Sanga. Tę dziurę zasklepi cofnięcie czasu, ale czy to wystarczy? Nie sposób było odgadnąć, co śni Yi Sang, który spał z zamkniętymi oczami.
 
 *— Przed walką —*
 
-#### Nest K - LC Branch Manager's Office
+**Yi Sang:** Kiedy myślę o tamtych dniach, zda mi się, że wciąż unosiłem się w powietrzu.
+**Yi Sang:** Tak, znosiłem życie, jakbym szybował po niebie.
+**Yi Sang:** Dlatego żyłem, nie wiedząc nawet, czy miałem skrzydła, czy byłem tylko półgłówkiem.
+**Dongrang** (*???*): Yi Sang, znowu nie spałeś, tylko siedziałeś nad badaniami? Ile razy ci mówiłem, że w ten sposób skończysz gdzieś pod płotem.
+**Dongbaek** (*???*): On jest inny niż my. Jak się w coś wgryzie, rzuca w kąt i sen, i jedzenie. Nie pamiętasz?
+**Dongrang:** Dobra już, Dongbaek. No więc… co nam pokażesz na tym Wieczorze Romantechniki?
+**Dongrang:** Jak się tak zaszywasz w pokoju dniami i nocami, to nie da się niczego nie oczekiwać.
+**Yi Sang** (*???*): Tym razem… zbudowałem coś, co nazywam “Lustrem”.
+Dlatego nigdy nie jest to jasne.
+Nawet to, czy tamtego dnia żałuję, czy wspominam go ze wzruszeniem.
 
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Oh dear...
-**Samjo:** It seems a radio communication device was installed in this branch.
-His phone was intensely vibrating as though the calls set it on fire.
-**Samjo:** Yes, I understand. I'll return right away.
-**Samjo:** It seems the laboratory has been raided again.
-**Samjo:** There are apparently more terrorists this time, on a fiercer offense than before.
-**Outis:** So the commotion earlier was a distraction to keep us here.
-**Outis:** Kgh... This could have easily been prevented if it weren't for your collusion.
-Outis lashed out in frustration.
-**Sinclair:** It does feel rather strange... I think this is the first time we're going through a Lobotomy Corp. branch without facing a single Abnormality.
-**Hong Lu:** That's true indeed. Those we did see were resting still in their eggs.
-**Heathcliff:** The bounders from tech liberation whatever must have got some way to put Abnormalities in their eggs without lifting a hand, eh?
-**Faust:** Though we will have to see the details with our own eyes... If they really do have the technology to revert Abnormalities into their inactive forms...
-**Faust:** It's certain that they possess the technologies to achieve more.
-**Gregor:** Well well, sounds like you've gotta look out, Dongrang, bud... Ms. Faust isn't one to say ominous stuff for nothing, you know.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): It'll work out somehow. In our group is K Corp's most successful researcher... and better yet, two of the greatest geniuses in the City.
+#### K Corp. - gabinet Kierownika filii L Corp.
+
+**Dante:** …Yi Sang… Yi Sang! Wszystko w porządku?
+**Yi Sang:** …
+Yi Sang powoli otworzył oczy.
+Ich życie wraca tak lekko i tak łatwo.
+**Yi Sang:** Tak… i tym razem niezawodnie cofnął pan czas.
+**Dante:** …
+Gdy tylko Złota Gałąź przeszyła Yi Sanga, buchnęło z niej światło i na chwilę wszystkich oślepiło,
+a w tym czasie Dongbaek zniknęła.
+Bez śladu zniknęli też ci, którzy na zdjęciu uśmiechali się do siebie nawzajem,
+i tylko Dongrang wpatruje się w pustkę, jakby odtwarzał w myślach to, co się właśnie stało.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): …Dongbaek z pewnością czekała tu, żeby dźgnąć mnie.
+**Dongrang:** O tym, że poza pracownikami K Corp. mam pomocników, pewnie dowiedziała się od Shrenne i pani Ran…
+**Dongrang:** ale nie mogła wiedzieć, że jest wśród nich Yi Sang.
+**Hong Lu:** Aha~ Czyli celowo przyprowadził pan tu Yi Sanga?
+**Dongrang:** Hm… Pyta pan, czy wiedząc, że zostanę zaatakowany, przyprowadziłem sobie żywą tarczę? Przewidywać umiem jak mało kto, ale jasnowidzem nie jestem.
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): W ostatecznym rozrachunku dobrze się stało. Cios wymierzono z zamiarem zabójstwa.
+**Gregor:** Co…? Jak to… Naszego kolegę dźgnięto zamiast niego, umarł i wrócił do życia, a ty mówisz, że dobrze się stało…
+**Samjo:** Przecież nie ciąży na nas obowiązek odszkodowania za uszczerbek na zdrowiu. Jeśli chodzi o szkody psychiczne, mogą państwo złożyć roszczenie, ale procedura jest dość skomplikowana, więc proszę to dobrze rozważyć…
+**Gregor:** Nie, mnie chodzi o to, co ty tu w ogóle…
+**Yi Sang:** Dosyć.
+**Yi Sang:** Nie czuję ani krzty bólu. Proszę zatem przestać.
+Kiedy obracam zegar, wszystko wraca do poprzedniego stanu.
+Nie zostaje ślad ani po rozdarciu ubrania, ani po zaschniętej krwi, ani nawet najmniejsza blizna.
+A jednak to nie znaczyło, że nic się nie stało.
+Właśnie dlatego pytam.
+**Dante:** Yi Sang, na pewno wszystko w porządku?
+Wcześniej Yi Sang zbył mnie krótkim “Owszem”, więc nie pytałem dalej…
+Przecież ten cały Gubo, choć nazywał go przyjacielem, ciął go razem z Grzesznikami.
+**Yi Sang:** Tak, zapewne długo to pana nurtowało.
+I tym razem najwyraźniej nie zamierzał mnie zbywać.
+**Yi Sang:** Niegdyś należałem do grupy zwanej Kołem Dziewięciu. Gubo, Dongrang, Dongbaek, która przebiła mi pierś. Twarze, które pan widział, Kierowniku, były tam wraz ze mną.
+**Yi Sang:** Lecz pewnego dnia Koło się rozpadło i rozproszyło. Każdy pofrunął własną drogą.
+**Yi Sang:** Ot, i wszystko.
+**Rodion:** Co ty~ Jak na “i wszystko”, to chyba sporo pominąłeś?
+**Rodion:** Coś tam się stało, rozstaliście się, a potem jakoś tak wyszło, że wymachujecie na siebie nożami~ Tak to było?
+**Sinclair:** Albo od początku wcale nie byli przyjaciółmi.
+**Yi Sang:** To była ledwie chwila. A skoro chwila, to “i wszystko” pasuje doskonale.
+Zrobił się rozmowny. Nie, jeszcze nie aż tak gadatliwy, ale czułem, że lada moment się rozgada.
+Przemknęło mi przez myśl to, co powiedziała kiedyś Faust: że z natury wcale nie był małomówny.
+**Dante:** Yi Sang, naprawdę wszystko w porządku?
+**Yi Sang:** Zawsze było w porządku.
+Skoro mówiła, że taki był z natury, może teraz naprawdę wszystko jest w porządku.
+A jednak przeczucie wciąż mi mówi, że słusznie się o niego martwię.
+**Dante:** Ostatnio, no wiesz… Nie było takiej chwili, kiedy byłeś najszczęśliwszy albo kiedy najbardziej cierpiałeś?
+**Yi Sang:** …Szczególnie dziś interesuje się pan moją osobą. Niezbyt mi to w smak… lecz skoro jest pan inny niż zwykle, odpowiem.
+**Yi Sang:** Gdybym miał wybrać, najszczęśliwsza była ostatnio… chwila, gdy urządziliśmy Wieczór Romantechniki.
+**Yi Sang:** Najbardziej beznadziejna zaś…
+**Yi Sang:** ten las, w którym spotkałem pana po raz pierwszy.
+**Yi Sang:** Chwila, gdy życie, które, byłem pewien, tam się urwało, zostało zregenerowane.
+**Yi Sang:** I teraz. Teraz, gdy pojmuję, że regeneracja jest zawsze doskonała. Niezmiennie.
+**Yi Sang:** Czy to wystarczy za odpowiedź?
+**Dante:** …
+**Yi Sang:** A teraz, czyż nie pora ruszać? Droga przed nami zda się daleka.
+Nagle…
+wydało mi się, że widzę to tylko ja.
+Doskonale zasklepioną, a zarazem doskonale otwartą…
+dziurę w jego piersi, w której, choćby przetrzeć oczy, nie sposób dostrzec śladu zasklepienia.
+
+### Etap 4-29 · Napad
+
+*Miejsce: K Corp. - filia L Corp.*
+
+> Yi Sang otworzył oczy, jakby nic się nie stało, a telefon Samjo zaczął raz po raz wibrować.
+
+*— Przed walką —*
+
+#### K Corp. - gabinet Kierownika filii L Corp.
+
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Niedobrze…
+**Samjo:** Najwyraźniej w tej filii było urządzenie do łączności radiowej.
+Jego telefon wibrował raz po raz, jakby się palił.
+**Samjo:** Tak, tak. Zaraz wracam.
+**Samjo:** Wygląda na to, że laboratorium znów zostało zaatakowane.
+**Samjo:** Podobno terrorystów jest więcej niż poprzednio i atakują z jeszcze większą siłą.
+**Outis:** Czyli tamto zamieszanie było przynętą, żeby zatrzymać nas tutaj.
+**Outis:** Kh… Gdyby nie wasze konszachty, można było temu bez trudu zapobiec.
+Outis wybuchła, nie kryjąc złości.
+**Sinclair:** Trochę to dziwne… Chyba pierwszy raz przechodzimy przez filię L Corp. i nie spotykamy ani jednej Anomalii.
+**Hong Lu:** Rzeczywiście. I ciekawe, że Anomalie grzecznie siedziały w jajach.
+**Heathcliff:** Te całe Wyzwolenie… jak im tam, umieją zapakować Anomalie z powrotem do jaj, nawet nie kiwnąwszy palcem?
+**Faust:** Szczegóły trzeba zobaczyć na własne oczy, ale… jeśli to ludzie dysponujący techniką zamieniania Anomalii z powrotem w jaja…
+**Faust:** z pewnością mają też technikę sięgającą jeszcze dalej.
+**Gregor:** Oho, chyba trzeba uważać, Dongrang… Faust nie rzuca złowróżbnych słów na wiatr.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Jakoś to będzie. Mamy ze sobą najlepszego badacza K Corp.… i, co więcej, dwoje największych geniuszy Miasta.
 
 ### Etap 4-30 · Gwiazdozbiory
 
 *Miejsce: Laboratorium K Corp.*
 
-> Laboratorium K Corp. padło ofiarą nagłego ataku. Wygląda na to, że Sojusz Wyzwolenia Technologii opanował nawet sposób cofania Anomalii do postaci jaj. Czym prędzej ruszyliśmy z powrotem do budynku.
+> Na laboratorium nagle napadnięto. Wygląda na to, że członkowie Sojuszu Wyzwolenia Techniki opanowali nawet technikę cofania Anomalii do postaci jaj. Pospiesznie ruszyliśmy do Laboratorium K Corp.
 
 *— Przed walką —*
 
-#### K Corp. Laboratory Lobby
+#### Hol Laboratorium K Corp.
 
-As soon as we got back to the lobby, we could see panic-struck employees run before Dongrang and Samjo.
-**Hurrying Researcher** (*K Corp. Laboratory*): Mr. Dongrang... A moment, please...!
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Haha, you've all turned pale. Ah, pardon me for a moment.
-**Dante:** The situation looks pretty tense. It's kinda awkward to stand still like this...
-As I meandered in the lobby murmuring meaningless things to myself, Don Quixote scuttled to a shelf.
-**Don Quixote:** Oho, what manner of books are these? The pictures glitter brightly!
-Sounding a merry hum, she picked up a storybook.
-I peeked at the book she opened.
-Yi Sang also turned his gaze toward the book, possibly bothered by something about it...
-Soon, a golden haze unfolded.
-*Once upon a time, when everyone had their heads down and eyes fixed on the ground, there was a person who looked up into the sky.*
-*In their eyes were twinkling stars.*
-*Connecting the nameless stars no one else would look at,*
-*The person gave them names, and made up stories for them as they liked.*
-*Stories are like skeins of thread without an end;*
-*They're drawn and woven together in an effort to find meaning from meaninglessness.*
-*All kinds of stories in the world, happy and sad, circled in the night sky.*
-*Then one day, the person's family fell deeply sick, their life nearing its end.*
-*Like any other day, the person spoke into the sky about the grief they felt.*
-*And then...*
-*A droplet of water fell onto the person's head.*
-*Looking up, the person found the constellation talking to them.*
-*'Dear person who named me and gave me a story, thanks to you, I was cast onto the land and pushed by the flow of time, feeling the world in full.'*
-*'Did you know that stars can grant wishes?'*
-*'The tears I shed will clear you of your pain.'*
-*Afterwards, a rain fell onto the world for a day and a half.*
-*Everyone caught in the rain was all healed up.*
-*The person's ill family recovered to health, too.*
-*Since then, the person and their family, as well as all the residents of the city, have looked up at the sky and talked about happiness every night.*
-**Ishmael:** That explains it. I read that Nest K has a custom of walking outside without an umbrella to stand in the rain on the night of a certain month every year...
-**Ishmael:** ...Don't tell me, am I alone in this again? Have none of you checked out the pamphlet guide to K Corp's Nest and Backstreets until now? No one?
-**Rodion:** Oh, that thing... I used mine to whack some bugs... So I gotta get a... new one...
-**Ishmael:** Does this look like the time to be joking around, Rodya?!
-Rodya didn't look like she was joking at all, but Ishmael seemed unaware of it.
-**Sinclair:** By the way, that story... It feels similar to what the regeneration ampule does, doesn't it?
-**Sinclair:** That rain that restores you to health...
-**Gregor:** Yeah, so... You trying to say it was made from rains dropped by stars?
-**Rodion:** Wait, wasn't it nanobots and not watery stuff in the first place?
-**Dante:** What do you think, Faust?
-**Faust:** I am a woman of science. I prefer judgement based on facts over metaphors.
-**Faust:** This... so-called analysis and interpretation of stars and clouds might be an area Yi Sang is more familiar with.
-**Faust:** He's a researcher like me, but we're not quite the same.
-**Yi Sang:** ……
-**Dongrang:** We'd better hurry. The situation seems pretty serious.
-**Dongrang:** I hear they managed to storm all the way into rooms where experiments are conducted this time.
-**Don Quixote:** Hmm? Does this place not seem too peaceful for such a dire predicament? I see nary a man running away!
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): It does appear that there's been an evacuation order. However, as you witnessed last time, this is not the first emergency that occurred this week. They might be worried that evacuating again could disrupt the 70-hour workweek policy.
-**Dante:** Working in this kind of place is not easy, huh...
-**Outis:** I don't get it. How was this attack possible? It didn't seem like a structure that allowed intruders to sneak into the room undetected.
-**Dongrang:** We're running short of time, so I'll explain as we go up.
-**Ryōshū:** Object.
-**Ryōshū:** Give one reason we should go with you.
-**Meursault:** Indeed. The contract has been fulfilled.
-**Dongrang:** That's true. But, as much as I want to give the Bough to you, it's been taken before our eyes.
-**Ryōshū:** Hmgh... TRASHES...
-**Rodion:** Is this... really right? Hey... What does the contract exactly say?
-**Samjo:** Hm... I couldn't say, I'm not all too knowledgeable when it comes to legal matters...
-Instead of arguing back as usual, Samjo suddenly got busy wiping his glasses.
-**Ryōshū:** S.A.
-**Sinclair:** Mister Samjo... She wants answers...
-**Samjo:** Mm?
-**Ryōshū:** S.A...!
-**Sinclair:** S-Samjo... She says she'll assail you this time...!
-**Ryōshū:** Wrong. I said I'll assail him right now.
-**Samjo:** T-This is an emergency, an emergency!!! You should go upstairs, quickly!
-**Dante:** L-Let's hurry along for now, Ryōshū...
-**Ryōshū:** I'll show SANGRIA... I swear it.
-Samjo urgently sent us upstairs.
+Gdy tylko dotarliśmy do holu, zobaczyliśmy pracowników, bladych jak ściana, biegnących do Dongranga i Samjo.
+**Spanikowany badacz** (*Laboratorium K Corp.*): Panie dyrektorze… chwileczkę…!
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ha, ha, wszyscy jesteście sini na twarzy. A, przepraszam państwa na chwilę.
+**Dante:** Sytuacja wygląda na poważną, a my tak stoimy jak kołki… głupio mi…
+Kiedy tak kręciłem się po holu, mamrocząc coś bez sensu, Don Quixote podreptała drobnym kroczkiem gdzieś w bok.
+**Don Quixote:** Oho, cóż to za księgi tu stoją? Obrazki aż się skrzą!
+Nucąc pod nosem, Don Quixote beztrosko wzięła do ręki książkę z bajkami.
+Zerknąłem do bajki, którą otworzyła.
+Yi Sang też zdawał się czymś zaniepokojony, bo zwrócił wzrok ku książce…
+Wkrótce rozpostarła się złota mgła.
+*W czasach, gdy wszyscy żyli ze spuszczonymi głowami, wpatrzeni w ziemię, żył ktoś, kto patrzył w niebo.*
+*Jego oczy widziały gwiazdy migoczące na niebie.*
+*Łączył ze sobą gwiazdy bez imion, na które nikt nie patrzył,*
+*nadawał im imiona i wymyślał o nich opowieści, jak mu się podobało.*
+*Bo opowieść jest jak motek nici bez końca:*
+*splata się ją i rysuje, by w bezsensie odnaleźć sens.*
+*Wszystkie radosne i smutne opowieści świata krążyły zawsze po nocnym niebie.*
+*Aż pewnego dnia ktoś z jego rodziny ciężko zachorował i stanął u progu śmierci.*
+*Jak każdego dnia, opowiedział niebu o swoim smutku.*
+*I wtedy…*
+*I wtedy na jego głowę spadła kropla wody.*
+*Podniósł wzrok, a tu, proszę, gwiazdozbiór do niego przemawia.*
+*“Ty, który dałeś mi imię i opowieść: dzięki tobie zostałem rzucony na ziemię, poniesiony przez czas i mogłem poczuć świat.”*
+*“Czy wiesz, że gwiazdy od zawsze potrafią spełniać życzenia?”*
+*“Łzy, które wyleję, zmyją twój ból.”*
+*A potem przez półtora dnia padał na świat deszcz.*
+*Wszyscy, na których spadł, wyzdrowieli, jakby ręką odjął.*
+*Jego chory krewny również odzyskał zdrowie.*
+*Odtąd on, jego rodzina i wszyscy ludzie z miasta co noc razem patrzą w niebo i wciąż opowiadają o szczęściu.*
+**Ishmael:** To dlatego. Jednym z obyczajów K Corp. jest to, że co roku, kiedy pewnego miesiąca nocą pada deszcz, ludzie wychodzą bez parasoli, żeby zmoknąć…
+**Ishmael:** …Chyba nie znowu tylko ja o tym wiem? Nikt jeszcze nie przeczytał broszury z przewodnikiem po Gnieździe K Corp. i Zaułkach? Nikt?
+**Rodion:** A, ta… ostatnio zatłukłam nią robaka… więc muszę… dostać nową…
+**Ishmael:** Rodion, w takiej chwili na żarty ci się zbiera?!
+Rodion wcale nie wyglądała, jakby żartowała, ale chyba tylko Ishmael tego nie zauważyła.
+**Sinclair:** Ale ta opowieść… czy nie przypomina trochę ampułek regeneracyjnych?
+**Sinclair:** Że deszcz przywraca zdrowie, jakby ręką odjął…
+**Gregor:** Że co… że niby zrobili je z deszczu, co spadł z gwiazd?
+**Rodion:** Nie, chwila, przecież tam w ogóle nie ma wody, tylko… nanoroboty, nie?
+**Dante:** A ty co o tym sądzisz, Faust?
+**Faust:** Jestem badaczką. To znaczy, że wolę opierać sądy na faktach niż na metaforach.
+**Faust:** W tej… tak zwanej dziedzinie obserwacji i interpretacji gwiazd i obłoków pan Yi Sang może być lepiej obeznany niż ja.
+**Faust:** On również jest badaczem, ale innym niż ja.
+**Yi Sang:** …
+**Dongrang:** Musimy szybko iść na górę. Wygląda na to, że sytuacja jest bardzo poważna.
+**Dongrang:** Tym razem podobno wdarli się nie tylko do laboratorium, ale aż do sal doświadczalnych.
+**Don Quixote:** Hmm? Lecz czyż nie jest tu nazbyt spokojnie? Nikt nie ucieka!
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Zarządzono chyba ewakuację. Jednak, jak państwo widzieli ostatnio, raz już się ewakuowano, więc pewnie obawiają się, że to zakłóci system 70-godzinnego tygodnia pracy.
+**Dante:** Ciężko się pracuje w takim miejscu…
+**Outis:** Nie rozumiem. Jak w ogóle mogło dojść do ataku? Z tego, co widziałam, budowa nie pozwala dostać się prosto do sal doświadczalnych tak, by nikt nie zauważył.
+**Dongrang:** Nie ma czasu, wyjaśnię po drodze na górę.
+**Ryōshū:** Sprzeciw.
+**Ryōshū:** Podaj choć jeden powód, czemu mamy iść z tobą.
+**Meursault:** Hm. Warunki umowy zostały spełnione.
+**Dongrang:** Zgadza się, tylko że chciałbym państwu dać Złotą Gałąź, ale zabrano nam ją sprzed nosa.
+**Ryōshū:** Hhh… U.K.B.Ż.…
+**Rodion:** To… tak może być? Słuchaj… co właściwie jest napisane w umowie?
+**Samjo:** Hm… trudno powiedzieć, nie jestem mocny w sprawach prawnych…
+Samjo, który dotąd nie dał sobie powiedzieć ani słowa, nagle zaczął gorliwie przecierać okulary.
+**Ryōshū:** S.G.
+**Sinclair:** Panie Samjo… ona mówi, że ma pan gadać…
+**Samjo:** Hm?
+**Ryōshū:** S.G…!
+**Sinclair:** P-panie Samjo… tym razem mówi, że skręci panu głowę…!
+**Ryōshū:** Źle. Powiedziałam: skręcę głowę. Teraz.
+**Samjo:** S-sytuacja kryzysowa, kryzysowa!!! Proszę prędko na górę!
+**Dante:** C-chodźmy na razie szybko na górę. Ryōshū…
+**Ryōshū:** Jeszcze wam pokażę R.Z.E.Ź.
+Samjo pospiesznie wyprawił nas na górę.
 
-#### Ruined K Corp. Laboratory Hallway
+#### Zdemolowany korytarz Laboratorium K Corp.
 
-The hallway that was clean and calm hours ago...
-Has now turned into complete mayhem, filled with screams and fleeing people.
-A researcher was crying and clinging to someone who appeared to be a liberation alliance member.
-**Dying Researcher** (*Dział Ulepszania Zasobów Żywności K Corp.*): Help me... Mr. Dongrang... Please, save me...
-**Dongrang:** My staff member... is begging for help, wouldn't you consider letting them go?
-**Dongrang:** If it's intelligence you want, I'll give it to you. We were planning to go out for a staff dinner tomorrow, and the restaurant we booked serves such delicious meat.
-**Dongrang:** It'd be rather unfortunate if the smell awaiting us tomorrow came from incense sticks at a funeral instead of meat on a grill. Wouldn't you agree?
-**Alliance Member** (*Technology Liberation Alliance*): Intelligence? We have no need for it.
-**Heathcliff:** Huh, you're walking in unarmed now? What happened to your robots that did the fighting for you wimps?
-**Alliance Member:** We have no need to bring our robots, either.
-**Alliance Member:** I see plenty of useful-looking ones here.
-**Outis:** ...Are you trying to...?
-**Class 2 Excision Staff** (*K Corp.*): We were ordered to excise terrorists. Target: all parts.
-**Ishmael:** Huff. We outnumber them by a wide margin. It might be a little unfair, but... it seems like we won't have any trouble beating them.
-**Alliance Member:** Ms. Ran's expertise was hijacking machines.
-**Alliance Member:** She was more experienced in hacking than fighting.
-**Ampule Helper** (*K Corp.*): Welcome. Here at K Corp, we value your safety above all else.
-**Class 2 Excision Staff:** Huh, wait... What's...
-**Ampule Helper:** For everyone's safety, deserters attempting to flee from battle will be injected with a decay ampule according to regulatory rules. The ampule will be launched if you leave the 120-meter radius of the combat area; you are 49 meters away from the perimeter.
-**Class 2 Excision Staff:** ...Shoot...
-**Ampule Helper:** If you do not attack the enemy within the next 5 seconds, the decay ampule will be administered according to regulatory rules. You have 4 seconds remaining.
-**Dante:** Wait, are we... the "enemy" now?
-**Class 2 Excision Staff:** Damn it... I've got no choice...
+Korytarz, w którym jeszcze kilka godzin temu panowały ład i spokój…
+zamienił się teraz w istne piekło, pełne krzyków i uciekających ludzi.
+Przed kimś, kto wyglądał na członka Sojuszu, klęczał uczepiony go, szlochający badacz.
+**Umierający badacz** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ratunku… panie dyrektorze… niech pan mnie ratuje…
+**Dongrang:** Mój pracownik… błaga o życie. Nie zechce go pan puścić?
+**Dongrang:** Jeśli chodzi panu o informacje, to je dam. Jutro mieliśmy firmową kolację, obiecałem im dobrą knajpę z mięsem.
+**Dongrang:** Szkoda by było, gdyby zamiast mięsa z grilla wąchali kadzidło na pogrzebie, prawda?
+**Członek Sojuszu** (*Sojusz Wyzwolenia Techniki*): Informacje. Niepotrzebne.
+**Heathcliff:** Ha, tym razem z pustymi rękami? Przedtem nie mieliście nawet tyle ikry, żeby walczyć, tylko przyprowadziliście maszyny, co się biły za was.
+**Członek Sojuszu:** Naszych robotów też już nie potrzebujemy.
+**Członek Sojuszu:** Tutaj, widzę, jest mnóstwo dobrych rzeczy.
+**Outis:** …Chyba nie…?
+**Pracownik ekscyzji 2. klasy** (*K Corp.*): Otrzymaliśmy rozkaz ekscyzji organizacji terrorystycznej. Cel: ekscyzja wszystkich części.
+**Ishmael:** Uff. Jest nas dużo więcej. Trochę to nie fair, ale… chyba wygramy bez trudu?
+**Członek Sojuszu:** Specjalnością pani Ran było przejmowanie maszyn.
+**Członek Sojuszu:** Specjalizowała się bardziej w “hakowaniu” niż w walce.
+**Ampułkowy pomocnik** (*K Corp.*): Witamy. K Corp. zawsze dba o Twoje bezpieczeństwo.
+**Pracownik ekscyzji 2. klasy:** Ej… co to…
+**Ampułkowy pomocnik:** Dla bezpieczeństwa, w razie samowolnego opuszczenia walki, zgodnie z przepisami zostanie wstrzyknięta ampułka rozpadu. Strzał nastąpi po oddaleniu się na ponad 120 m; pozostały dystans: około 49 m.
+**Pracownik ekscyzji 2. klasy:** …Ugh…
+**Ampułkowy pomocnik:** Jeśli w ciągu 5 sekund nie zostanie przeprowadzony atak na wroga, zgodnie z przepisami zostanie wstrzyknięta ampułka rozpadu. Pozostały 4 sekundy.
+**Dante:** Chwila, to… my jesteśmy wrogiem?
+**Pracownik ekscyzji 2. klasy:** Cholera… nie mam wyboru…
 **Meursault:** …!
-**Don Quixote:** Why...!
-**Class 2 Excision Staff:** I... don't wanna get hit by the decay ampule. I want to live...
-**Ampule Helper:** Current status: no deserters detected, all status green. Please stand in line for regeneration ampules.
-**Meursault:** …I see.
-**Outis:** They're weighing their lives with ours, not unlike what we do. Please permit us to engage.
-**Dante:** ...Got it.
+**Don Quixote:** Czemuż…!
+**Pracownik ekscyzji 2. klasy:** Bo… nie chcę dostać ampułki rozpadu. Chcę żyć…
+**Ampułkowy pomocnik:** Stan obecny: brak dezerterów, warunki optymalne. Osoby oczekujące na ampułkę regeneracyjną proszone są o ustawienie się w kolejce.
+**Meursault:** …Rozumiem.
+**Outis:** Ten człowiek również położył na szali własne życie i nasze. Proszę o zgodę na walkę.
+**Dante:** …Dobra.
 
-### Etap 4-33 · Bystrzy Złoczyńcy
+### Etap 4-33 · Sprytny złoczyńca
 
 *Miejsce: Laboratorium K Corp.*
 
-> Członkowie Sojuszu Wyzwolenia Technologii ani myśleli się wycofywać — czekali na nas, jakby mieli w zanadrzu tajną broń…
+> Członek Sojuszu Wyzwolenia Techniki nawet się nie wycofał, tylko na nas czekał. Jakby miał w zanadrzu jakąś tajną broń…
 
 *— Przed walką —*
 
-#### Ruined K Corp. Laboratory Hallway
+#### Zdemolowany korytarz Laboratorium K Corp.
 
-**Heathcliff:** I take back what I said about you being spineless wimps. I'm surprised you didn't run away while we were scrapping.
-**Alliance Member** (*Technology Liberation Alliance*): ……
-**Heathcliff:** You're so dead now. Bunch of book-smart sods who think using things others made is a talent...
-**Alliance Member:** Fair point.
-**Alliance Member:** Which is why we brought something new from the Lobotomy Corp. branch.
+**Heathcliff:** Cofam to o braku ikry. Kiedy myśmy się tak fajnie bawili z tamtymi, wyście jakoś nie zwiali, co?
+**Członek Sojuszu** (*Sojusz Wyzwolenia Techniki*): …
+**Heathcliff:** Już po was. Banda nędznych przemądrzalców, co umieją tylko podbierać cudze…
+**Członek Sojuszu:** Słuszna uwaga.
+**Członek Sojuszu:** Dlatego tym razem przynieśliśmy z filii L Corp. coś zupełnie nowego.
 
 *— Po walce —*
 
-**Gregor:** Hey, isn't something off about this?
-**Gregor:** Was E.G.O something you could keep on all the time and use whenever like that? 'Cause I didn't know you could do that.
-**Gregor:** We all know E.G.O isn't some kind of magic tool. It's a lot of work... just keeping my sanity from tumbling over.
-**Rodion:** Besides, didn't someone say that those people all... used to be lab workers...! How is it possible for them to use E.G.O better than we do?
-**Outis:** This is not a matter of proficiency in battle.
-**Outis:** They must have employed some other trick.
-**Faust:** There is one possibility in mind.
-**Faust:** If they reduced Abnormalities to an ovate form and figured out a way to materialize their E.G.O the way Lobotomy Corporation did...
-**Faust:** In other words, repeatedly researched the conditions of corrosion and trained themselves to repress it utilizing the Qliphoth Deterrence emitted by the Golden Bough...
-**Faust:** It could be possible to use E.G.O well without being affected by corrosion even after a short period.
-**Faust:** What they're using are tools, compressed and repressed into general utility.
-**Gregor:** Does that mean... Lobotomy Corporation did the same...
-**Faust:** Yes, rather than Fixers, regular employees were given the E.G.O to work with.
-**Faust:** Of course, what we have right now isn't as refined as what the Wing used to have.
-**Ishmael:** Wait, hold on. If you're saying they can do that with the help of the Golden Bough's deterrence power, that means it's nearby...
-**Gregor:** ...Must be. Along with Dongbaek, who has it in her hands...
-**Outis:** I cannot help but question the security of this facility. The leader of the terrorists is freely roaming in your building, and not once has her presence been reported.
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): As much as I'd like to object... I don't have much I can say. I didn't expect them to break in so easily...
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): The technology liberation alliance is formed by former researchers of renowned firms, after all.
-**Don Quixote:** I see... So they were villains of bright minds. But I must wonder, can individuals of bright minds turn to villainy? Hmm... What a bewildering conundrum...
-**Samjo:** Don't let them fascinate you. If they were so wise, they wouldn't have quit their enviable jobs at large firms for a terrorist organization in the first place.
-**Ishmael:** Maybe it wasn't the life they wanted.
+**Gregor:** Ej, nie wydaje się wam to dziwne?
+**Gregor:** Że to całe E.G.O można tak bez przerwy trzymać i używać na prawo i lewo? Ja nie wiedziałem.
+**Gregor:** Przecież wszyscy wiemy, że E.G.O to nie żadne cudowne narzędzie. Człowiek się cholernie namęczy, żeby utrzymać rozum… w ryzach.
+**Rodion:** I czy ktoś nie mówił? Że oni… wszyscy byli kiedyś badaczami…! Jakim cudem radzą sobie z E.G.O lepiej niż my?
+**Outis:** Tu nie chodzi o to, kto jest wprawniejszy w walce.
+**Outis:** Musieli zastosować jakiś… fortel. Tyle chcę powiedzieć.
+**Faust:** Przychodzi mi do głowy jedna możliwość.
+**Faust:** Jeśli przywrócili Anomalie do postaci jaj, a potem odkryli, jak wydobywać z nich E.G.O tak, jak robiła to Lobotomy Corporation…
+**Faust:** innymi słowy, jeśli z pomocą Tłumienia Qliphoth Złotej Gałęzi raz po raz ćwiczyli powstrzymywanie korozji i badali jej warunki…
+**Faust:** to mogliby, nawet w krótkim czasie, sprawnie używać E.G.O, nie ulegając korozji.
+**Faust:** Bo to, czego używają, jest zarazem E.G.O i narzędziem: skompresowanym, stłumionym i przerobionym tak, by było uniwersalne.
+**Gregor:** Czyli… w Lobotomy Corporation też…
+**Faust:** Tak, tam E.G.O używali przeważnie zwykli pracownicy, a nie Fikserzy.
+**Faust:** Oczywiście E.G.O, którego używamy my, nie jest tak oczyszczone jak to, którego używano w Lobotomy.
+**Ishmael:** Chwila, moment. Skoro używają Tłumienia Qliphoth Złotej Gałęzi, to znaczy, że gdzieś tu blisko…
+**Gregor:** …jest. Razem z tą całą Dongbaek, co ją trzyma…
+**Outis:** W tej sytuacji trudno nie powątpiewać w poziom zabezpieczeń. Przywódczyni terrorystów bezczelnie paraduje gdzieś po budynku, a nikt jej nie wykrył.
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Pozwolę sobie zaoponować… chciałbym powiedzieć, ale nie mam nic na swoją obronę. Sam nie przypuszczałem, że tak łatwo się przebiją…
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Sojusz Wyzwolenia Techniki składa się w końcu z badaczy, którzy odeszli z całkiem renomowanych firm.
+**Don Quixote:** Ach tak… Toż to byli mądrzy złoczyńcy. Lecz czy można być mądrym, a zarazem złoczyńcą? Hmm… Zagadka… Zaiste, zagadka…
+**Samjo:** Proszę się nimi tak nie zachwycać. Gdyby byli tacy mądrzy, nie rzuciliby dobrej posady w wielkiej korporacji dla takiej grupy terrorystycznej.
+**Ishmael:** Może to nie było życie, jakiego chcieli.
 
-### Etap 4-35 · Pilne Wezwanie
-
-*Miejsce: Laboratorium K Corp.*
-
-> Telefon Samja znów urywa się od połączeń. Może pod nieobecność Dongranga i Samja zdołamy zdobyć przydatne informacje, których od nich samych nie usłyszymy…
-
-*— Przed walką —*
-
-#### Ruined K Corp. Laboratory Hallway
-
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): This is troubling. I don't mind other locations, but if that place were to be attacked, it'll cause a major setback...
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Mr. Dongrang, you have an urgent call from Director Alfonso.
-**Dongrang:** Oh boy... She's about to give me a talking-to. Can't you take the call for me, Samjo?
-**Samjo:** I already have been, but her patience is nearing its limit.
-**Dongrang:** Oh well... I'm not getting away from this. Pardon me for a second.
-While Dongrang was away, we spotted an employee who hadn't evacuated across the hallway, nervously wandering.
-**Outis:** Watch closely, Executive Manager. If you see a lackey snooping around like that in the middle of danger...
-**Outis:** It most likely means you've found someone with useful information. It would be wise to make good use of them.
-**Outis:** Hey, we're agents from a subcontracting firm here to deal with this commotion. What's going on?
-**Nervous Employee** (*K Corp. Laboratory*): I-I've been looking for Ms. Shrenne, but I can't find her anywhere. I need to tell her to evacuate...
-**Nervous Employee:** She's left her computer on... Where could she be...
-**Sinclair:** Ah... Actually, she-
-**Outis:** Alright, we'll find her. You evacuate first.
-**Nervous Employee:** Thank you.
-**Outis:** Now, while the terrorists' informant has been removed, the staff is still in a muddle, and her computer is left on.
-**Outis:** We're in a complete tactical advantage. It didn't even cost us any strength.
-Probably thanks to the pride in this achievement, Outis sounded much more excited than usual... But no one else seemed to care.
-**Ishmael:** The computer Shrenne used... Its password was "missyouran", right...
-**Dante:** We were told she was in close relations with Ran, exchanging lots of messages...
-**Dante:** If we're lucky, we might find a pending email or some other clue on her computer.
-**Dante:** It should hopefully give us some insight into the technology liberation alliance, too.
-**Outis:** You're quick to understand. That was unexpe- I mean... very much expected of my executive manager.
-**Gregor:** Alright, good. The problem is how we're gonna sneak into the office... Who on our team is gonna walk in there bold-faced and get it done without rousing suspicion...
-**Dante:** If I had to choose a Sinner who can keep a still face and avoid suspicion...
-**Don Quixote:** Give this humble knight one more chance, and I shall succeed...!
-**Dante:** Meursault! Think you can handle it?
-**Meursault:** ...As long as you command.
-**Dante:** Yeah, I'm counting on you.
-
-### Etap 4-38 · Świetlana Przeszłość
+### Etap 4-35 · Pilne wezwanie
 
 *Miejsce: Laboratorium K Corp.*
 
-> Meursault wrócił. Zobaczmy, jakie informacje udało mu się zdobyć.
+> Telefon Samjo znowu się urywa. Może kiedy Dongrang i Samjo wyjdą, uda nam się znaleźć przydatne informacje, których od nich nie dostaliśmy…
 
 *— Przed walką —*
 
-#### Ruined K Corp. Laboratory Hallway
+#### Zdemolowany korytarz Laboratorium K Corp.
 
-**Meursault:** I've returned.
-**Meursault:** There was one message in Shrenne's mailbox that was deemed worth reading.
-**Meursault:** The environment did not permit me to print it out, so I memorized the mail's content.
-**Meursault:** 'I hope you're doing well, Miss Ran. Open parenthesis, star, tear, tear, swung dash, caret, caret... closed parenthesis.'
-**Dante:** Y-You can skip those parts...
-**Meursault:** Understood. I will then dispense with punctuation marks that do not appear important.
-**Meursault:** 'I've been trying to figure out if what you said was really true, but that sucker is making it hard.'
-**Shrenne** (*K Corp. Laboratory*): 'I've been promoted to team manager too, but I wasn't let in... just because I didn't win that silly "best" award.'
-**Shrenne:** 'And he's now recruited collaborators from the outside, probably to help with whatever he's plotting.'
-**Shrenne:** 'I heard they're from a newly-found company, and I haven't checked what kind of people they are yet. I bet they're all haughty and arrogant just like their client.'
-**Shrenne:** 'Still... Still, the plan will proceed as intended.'
-**Shrenne:** 'We'll succeed... and return to a glorious past.'
-**Shrenne:** 'To tell you the truth, my most dazzling memory was when I first met you after joining the company.'
-**Shrenne:** 'But our goal is more ambitious than that.'
-**Shrenne:** 'So, let's promise to meet again there.'
-**Shrenne:** 'In a past where no technologies existed, allowing everything that existed to shine brighter.'
-**Shrenne:** 'There, chickens will freely fly over the meadows, their wings uncut.'
-**Shrenne:** 'When a person loses their arm, we'll comfort them...'
-**Shrenne:** 'And learn how to live together even if an arm is missing.'
-**Shrenne:** 'We may not be able to enjoy sumptuous feasts or conveniences of modern civilization, and we won't have nearly as many resources at our disposal...'
-**Shrenne:** 'In that vastness... We'll be free to walk all day.'
-**Shrenne:** 'Oh, I'm planning to bring Fixers from the outside for the plan. My juniors have gotten too used to the ampules.'
-**Shrenne:** 'If rapid development can only be achieved by means that cause pain and suffering to people...'
-**Meursault:** 'Then I'm willing to give up on all the prosperity it brings'.
-**Meursault:** 'That's all I have to say for now. Yours in haste...'
-**Meursault:** Star, star, heart heart heart.
-**Heathcliff:** You don't have to read all that!
-**Meursault:** There's a possibility that it may have been a sequence or cipher, so I deemed it reasonable to read it out and let the manager determine its significance rather than mull over whether I should dispense with it and discount the possibility that it may be necessary information.
-**Dante:** Good work...
-**Ishmael:** How ironic.
-**Ishmael:** I guess it's fortunate for her that she didn't get to see liberation alliance members murdering researchers without mercy...
-**Rodion:** She probably believed she was working for a noble cause to end violence until the end of her life...
-**Rodion:** But I agree, it was probably best for her that she died holding onto that belief.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Kłopot. Inne miejsca mniejsza z tym, ale jeśli zaatakują tamto, będziemy mieli spore problemy…
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Panie dyrektorze, pilne wezwanie od członka zarządu, pana Alfonsa.
+**Dongrang:** Ach… oberwie mi się. Samjo, nie mógłbyś odebrać za mnie?
+**Samjo:** Już to robię, ale cierpliwość pana Alfonsa wisi na włosku.
+**Dongrang:** Uff… nie ma rady. Przepraszam państwa na moment.
+Gdy Dongrang się oddalił, po drugiej stronie korytarza dostrzegliśmy pracownika, który zamiast się ewakuować, kręcił się nerwowo w miejscu.
+**Outis:** Proszę się dobrze przyjrzeć, Kierowniku. Jeśli w kryzysowej sytuacji widzi pan płotkę, która tak węszy dookoła…
+**Outis:** to z dużym prawdopodobieństwem jest to ktoś, kto dostarczy przydatnych informacji. Mądrze jest to wykorzystać.
+**Outis:** Hej, jesteśmy z firmy zewnętrznej, która przyszła opanować zamieszanie. Co się dzieje?
+**Roztrzęsiony pracownik** (*Laboratorium K Corp.*): T-tylko że od dłuższego czasu nie widzę pani kierowniczki zespołu Shrenne. Muszę jej powiedzieć, żeby się szybko ewakuowała…
+**Roztrzęsiony pracownik:** Zostawiła nawet włączony komputer… Gdzie ona poszła…
+**Sinclair:** Ach… właściwie pani Shrenne…
+**Outis:** Dobrze, poszukamy jej. A ty się ewakuuj.
+**Roztrzęsiony pracownik:** Dziękuję.
+**Outis:** No więc. Wtyczka terrorystów, ta cała Shrenne, została wyeliminowana, ale w środku panuje zamęt, a jej komputer jest włączony.
+**Outis:** Pełna przewaga taktyczna. I to bez żadnych strat sił.
+Może z dumy Outis mówiła z dużo większym niż zwykle przejęciem… ale chyba nikt nie zwrócił na to uwagi.
+**Ishmael:** Komputer tej Shrenne… hasło brzmiało “tesknieZaPaniaRan”, tak?
+**Dante:** Mówili też, że zażyle korespondowała z tą Ran…
+**Dante:** Jak dobrze pójdzie, znajdziemy w komputerze choćby jakiś niewysłany mail.
+**Dante:** Może dowiemy się, do czego dąży ten cały Sojusz Wyzwolenia Techniki.
+**Outis:** W lot pan pojmuje. Zaskakująco… nie, jak zawsze… oto mój Kierownik.
+**Gregor:** Dobra, dobra, problem w tym, jak się tam po cichu wśliznąć i wrócić… Kto z nas zrobi to z kamienną twarzą, nie budząc podejrzeń…
+**Dante:** Grzesznik, który nie budzi podejrzeń i zawsze ma pokerową twarz…
+**Don Quixote:** Jeśli powierzysz to mojej skromnej osobie, tym razem z pewnością…!
+**Dante:** Meursault! Dasz radę?
+**Meursault:** …Jeśli jest takie polecenie.
+**Dante:** Tak, proszę cię.
 
-### Etap 4-41 · Klasa 1.
+### Etap 4-38 · Chwalebna przeszłość
 
 *Miejsce: Laboratorium K Corp.*
 
-> Naprzeciwko wyłonili się groźnie wyglądający zbrojni K Corp. Wrócili też Dongrang i Samjo — najwyraźniej ich rozmowa przebiegła pomyślnie.
+> Meursault wrócił. Zobaczmy, co zawierają informacje, które przyniósł.
 
 *— Przed walką —*
 
-#### Ruined K Corp. Laboratory Hallway
+#### Zdemolowany korytarz Laboratorium K Corp.
 
-I did my best to ignore the fierce glare at my clock from below.
-I noticed a group of staff walking this way, carrying an imposing aura, unlike any other K Corp. employee we've met.
-**Gregor:** Ah, you must be K Corp. staff. Hey! I saw some researchers that haven't evacuated over there...
-**Class 3 Excision Staff** (*K Corp.*): ……
-They ignored our–or Gregor's, rather–words and proceeded upstairs.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): They aren't here to rescue anyone. Their role is eliminating intruders and keeping classified technologies secure.
-Dongrang interjected like he's always been here. I suppose he's got done with the call.
-**Dongrang:** Rescuing is left to Class 1 staff.
-**Don Quixote:** Gasp! Is Class 1 not the highest level an employee can reach, precisely like Grade 1 is for Fixers?! Verily, 'tis no wonder that they are the noblest...!
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Sorry? In this Nest, Class 1 is the lowest level, and higher numbers indicate better ranks...
-**Don Quixote:** Wha, wuh, wah, wha, wai... Whaat?!!!
-**Don Quixote:** ...Even still, none can be too lordly or lowly to save lives, so how can the roles be divided?
-**Dongrang:** Haha, bigger is better for numbers and riches alike, isn't that right?
-**Dongrang:** Ah, the conversation dragged on for a bit... But there's nothing to worry about, I've acquired the permission.
+**Meursault:** Wróciłem.
+**Meursault:** W skrzynce pocztowej Shrenne była jedna wiadomość warta przeczytania.
+**Meursault:** Warunki nie pozwalały jej wydrukować, więc nauczyłem się jej na pamięć.
+**Meursault:** Jak się pani miewa? Otwórz nawias, gwiazdka, łezka, łezka, tylda, daszek, daszek… zamknij nawias.
+**Dante:** T-to możesz pominąć…
+**Meursault:** Zrozumiałem. Znaki, które wydają się nieistotne, będę pomijał.
+**Meursault:** Próbowałam sprawdzić, czy to, co pani mówiła, to prawda, ale przez tego cholernego gnoja nie mam dostępu.
+**Shrenne** (*Laboratorium K Corp.*): Też przecież awansowałam na kierowniczkę zespołu, ale że nie dostałam tego ich przeklętego “najlepszego” czegoś tam… to mnie nie dopuszczają.
+**Shrenne:** A do tego, nie wiem, co knuje, ale chyba znalazł sobie pomocników z zewnątrz.
+**Shrenne:** Podobno przychodzą z jakiejś nowej firmy, nie sprawdziłam jeszcze, co to za ludzie. Pewnie tak samo nieznośni i aroganccy jak on.
+**Shrenne:** Ale… mimo to plan pójdzie zgodnie z założeniami.
+**Shrenne:** I tak… wrócimy do świetlanej przeszłości.
+**Shrenne:** Choć prawdę mówiąc, najjaśniejszą chwilą mojej przeszłości było to, gdy zaczęłam pracę i pierwszy raz panią spotkałam.
+**Shrenne:** Ale nasz cel jest przecież wspanialszy.
+**Shrenne:** Więc umówmy się, że spotkamy się znowu tam.
+**Shrenne:** W przeszłości, w której nie istniała żadna technika i dlatego wszystko zdawało się lśnić jaśniej.
+**Shrenne:** Tam kurczaki z nieobciętymi skrzydłami będą latać nad łąkami.
+**Shrenne:** Kiedy ktoś straci rękę, wszyscy go pocieszą…
+**Shrenne:** i będziemy się uczyć, jak żyć razem, nawet bez ręki.
+**Shrenne:** Obfitego jedzenia i cywilizacji… wszystkich bogactw, z których korzystaliśmy, już nie będzie, ale…
+**Shrenne:** tam, gdzie nie ma niczego… będzie można iść przed siebie cały dzień.
+**Shrenne:** A, na operację zamierzam wziąć Fikserów z zewnątrz. Moi podwładni za bardzo przywykli do ampułek.
+**Shrenne:** Jeśli za ogromnym postępem zawsze musi stać czyjś ból i cierpienie…
+**Meursault:** to ja wyrzekam się całego tego dobrobytu.
+**Meursault:** Proszę na siebie uważać. Kończę w pośpiechu…
+**Meursault:** Gwiazdka, gwiazdka, serduszko, serduszko, serduszko.
+**Heathcliff:** Przecież mówili, że to można pominąć!
+**Meursault:** Mógł to być ciąg liczbowy albo szyfr więc nie byłem pewien czy to pominąć i wstrzymałem się z oceną a ponieważ zamiast wykluczać możliwość że to potrzebna informacja rozsądniej jest zostawić selekcję Kierownikowi po prostu wyrecytowałem wszystko tak jak było.
+**Dante:** Dobra robota…
+**Ishmael:** Jakie to ironiczne.
+**Ishmael:** Może to i szczęście w nieszczęściu, że Shrenne nie zobaczyła, jak członkowie Sojuszu bez litości wyrzynają badaczy, tak jak przed chwilą…
+**Rodion:** Pewnie do ostatniej chwili wierzyła. Że to, co robi… to szlachetna sprawa, która położy kres przemocy…
+**Rodion:** Ale może rzeczywiście lepiej było umrzeć, wierząc w to.
+
+### Etap 4-41 · Pierwsza klasa
+
+*Miejsce: Laboratorium K Corp.*
+
+> Naprzeciwko widać bojowników K Corp. o niezwykłym wyglądzie. Dongrang i Samjo, najwyraźniej po udanej rozmowie, znów do nas dołączyli.
+
+*— Przed walką —*
+
+#### Zdemolowany korytarz Laboratorium K Corp.
+
+Czułem, jak od dołu wbija się w mój zegar palące spojrzenie, ale uparcie udawałem, że go nie widzę.
+Dostrzegłem ludzi, którzy szli w naszą stronę; biła od nich groza zupełnie inna niż od pracowników K Corp., których dotąd spotykaliśmy.
+**Gregor:** O, wy pewnie z K Corp. Hej! Tam dalej widziałem badaczy, którzy nie zdążyli się ewakuować…
+**Pracownik ekscyzji 3. klasy** (*K Corp.*): …
+Zbyli nasze (a ściśle mówiąc: Gregora) słowa i ruszyli na wyższe piętro.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Oni nie są od ratowania. Ich zadaniem jest eliminacja intruzów i ochrona tajnych technologii.
+Dongrang najwyraźniej skończył już rozmowę, bo nie wiadomo kiedy znalazł się przy nas i wtrącił, jakby nigdy nic.
+**Dongrang:** Ratowanie to przecież działka pierwszej klasy.
+**Don Quixote:** Ach! Pierwsza klasa? Toż to zapewne najwyżsi rangą pracownicy, jako i Fikserzy 1. stopnia?! Nic dziwnego, iż tak szlachetni…!
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Słucham? W Gnieździe pierwsza klasa jest najniższa, a im wyższy numer, tym lepszy pracownik…
+**Don Quixote:** C-c-c-cóż… cóż takiego?!!!
+**Don Quixote:** …Choćby i tak, w ratowaniu życia nie masz zadań pośledniejszych i szlachetniejszych, jakże więc można dzielić tę powinność?
+**Dongrang:** Ha, ha, z numerami jest jak z pieniędzmi: im więcej, tym przyjemniej, prawda?
+**Dongrang:** A, rozmowa trochę się przeciągnęła… Ale nie ma się czym martwić, zgodę już mam.
 **Dante:** …?
-**Heathcliff:** What? Permission? For what?
-**Dongrang:** Normally, it seems to require a bunch of paperwork as well, but since we're in an emergency, let's skip the procedures that we can. Should be fine, right, Samjo?
-**Samjo:** Well... I believe it could be managed with three days and a half of working on the report overtime.
-**Samjo:** And strictly speaking, the problem already began when you brought them to your lab without any report.
-**Heathcliff:** Just tell us what that permission is about first!
-**Dongrang:** It would seem that Dongbaek has headed that way.
-**Dongrang:** The screening room.
-**Dongrang:** The security procedures for entering that place can be... extremely convoluted.
-**Rodion:** Screening room? The name doesn't give a very clear idea of what it's about~
-**Hong Lu:** Wonder why the security is so tight about it~
-**Dongrang:** It's at the very top of the building.
-**Dongrang:** There are two ways to make something inaccessible: put it underground, or at the highest point.
+**Heathcliff:** Co? Zgodę? Na co?
+**Dongrang:** Normalnie trzeba by chyba wypełnić to i owo, ale skoro mamy sytuację kryzysową, procedury pominiemy, ile się da. Może tak być, prawda, Samjo?
+**Samjo:** Cóż… trzy i pół dnia nadgodzin nad raportem i jakoś się to załatwi.
+**Samjo:** A ściśle rzecz biorąc, problem zaczął się już wtedy, gdy przyprowadził pan tych państwa do laboratorium bez żadnego zgłoszenia.
+**Heathcliff:** No to na co ta zgoda, pytam!
+**Dongrang:** Bo wygląda na to, że Dongbaek ruszyła właśnie tam.
+**Dongrang:** Do sali projekcyjnej.
+**Dongrang:** A tam są naprawdę, ale to naprawdę… zawiłe procedury bezpieczeństwa.
+**Rodion:** Sala projekcyjna? Z samej nazwy nie mam pojęcia, co się tam robi~
+**Hong Lu:** Ani czemu miałaby być tak pilnie strzeżona~
+**Dongrang:** Jest na samym szczycie laboratorium.
+**Dongrang:** Jeśli coś ma być trudno dostępne, to są dwa wyjścia, prawda? Schować to pod ziemią albo umieścić na samej górze.
 
-### Etap 4-43 · Epoka bez Technologii
-
-*Miejsce: Laboratorium K Corp.*
-
-> Natknęliśmy się na znajomego członka Sojuszu Wyzwolenia Technologii — tego samego, który wcześniej wtargnął do laboratorium razem z Ran.
-
-*— Przed walką —*
-
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): As you might have seen earlier... that's Marile. In fact, I met him once at a job interview for B Corp. once.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Really? Samjo... You applied for B Corp, too?
-**Samjo:** ...Of course, K Corp. was my primary choice... A man of mediocrity like me has to send an application to every Wing in hopes that one will accept it.
-There were corpses around Marile... "Appalling" couldn't begin to describe their state.
-**Samjo:** ……
-**Samjo:** Oh dear, pardon me, I need to use the restroom...
-Samjo turned pale and ran, covering his mouth with a hand.
-**Dongrang:** Our researchers... couldn't have been able to fight back at all.
-**Marile** (*Technology Liberation Alliance*): K Corp's employees didn't seem to have a problem with bludgeoning my colleagues who didn't so much as swing a fist, either.
-**Outis:** We're looking for your boss. Where is she?
-**Marile:** What I want to know is how you're still alive.
-**Heathcliff:** Oh, you mean those galling murder machines? They weren't anything we couldn't deal with. The bomb... did hurt a bit, though.
-**Marile:** No. That bomb wasn't meant for annihilation. It was a means.
-**Marile:** There's been an unexpected variable to Ran and Shrenne's plan. What are you?
-Faust broke her silence.
-**Faust:** Even if you were to return to an age without technology, you won't find the peace you seek.
-**Faust:** Once accustomed to the luxury brought by technology, people won't be able to withstand life in the past. Think of the time when trips to the Backstreets were trending among the rich.
-**Faust:** They only use the experience to take another look at their own lives and be thankful for everything they have. Hardly any would live in a less opulent era given the opportunity.
-**Marile:** ...And? I don't like talkative people. Not fond of explaining things to you, either.
-**Faust:** I'm not the talkative sort. And I don't require explanations in any field. I was simply curious to know the difference in perspectives.
-**Marile:** ...None of us take WARP trains.
-**Marile:** We don't eat the meat the City has to offer, either.
-**Marile:** When you know the truth, you wouldn't even consider something as shallow as Backstreets trips.
-**Hong Lu:** Hm... The elders in my family, who must know even greater things than I do, didn't have any problem using them though?
-**Marile:** The masses are ignorant. They won't believe it even if you show it before their eyes.
-**Heathcliff:** And this is your conclusion?
-**Heathcliff:** Get rid of everything and make 'em live in that empty world?
-**Marile:** You wouldn't get—
-**Heathcliff:** No, I think I get it just fine.
-**Heathcliff:** There are plenty of blighters out there who just don't get it if you talk nicely.
-**Heathcliff:** They'd only start empathizing with the likes of me after they get a couple bruises and scars on their faces.
-**Heathcliff:** It gives me the urge to just wreck it all.
-**Marile:** ……
-**Marile:** If we ever recruit new members...
-**Marile:** I'll try excluding the educational background from the requisites.
-**Ishmael:** Although Heathcliff has never told us about what schools he went to... I can see where it's coming from.
-**Ishmael:** Still, you're going way over the line.
-
-### Etap 4-45 · Propozycja Pracy
+### Etap 4-43 · Wiek bez techniki
 
 *Miejsce: Laboratorium K Corp.*
 
-> Niezadowolona Ryōshū zaczepia Yi Sanga, a między nami wywiązuje się rozmowa o powodach wstąpienia do firmy.
+> Natknęliśmy się na członka Sojuszu Wyzwolenia Techniki o znajomej twarzy. To ten, który wcześniej wtargnął z Ran do laboratorium.
 
 *— Przed walką —*
 
-**Ryōshū:** E. Y.
-**Yi Sang:** ...Did you call?
-**Ryōshū:** That man who keeps clinging to us claiming to be your friend. What's the relationship?
-**Yi Sang:** As can be seen, the tie has long been severed.
-**Ryōshū:** I don't like butting in, and I hate speaking for long even more...
-**Ryōshū:** But I'm telling you this since the smile of that ignorance-feigning scoundrel Dongrang is detestable.
-**Ryōshū:** That one desk, one that was even more disgusting than the others because it was clean and empty.
-**Ryōshū:** The nametag below it had your name.
-**Yi Sang:** ……
-**Dante:** He was planning to give Yi Sang that position all along?
-**Ishmael:** Do you think he's trying to headhunt him? That's supposedly a violation of moral principles between firms or something like that, isn't it?
-**Ryōshū:** BAFFLED.
-**Ishmael:** ...What's that supposed to be an acronym for?
-**Ryōshū:** It's not. I'm just baffled.
-**Ryōshū:** Orange hair, you say you used to work on a ship for a long while? As a Fixer?
-**Ryōshū:** You have serious delusions about Wings and firms. Did you dump your common sense into the great lake as chum?
-**Ryōshū:** Bringing up morality in the world we live in... Pretty amusing for a joke.
-**Meursault:** Headhunting and changing jobs between firms are done based on interests and efficiency.
-**Heathcliff:** Heh, so you're a hillbilly in your own language, eh. Or should I say boatbilly?
-**Ishmael:** Erggh...
-**Dante:** Even if that was the case... This really is strange.
-**Dante:** He's not taking Yi Sang's thoughts into account at all...
-**Yi Sang:** Pay it no heed. Thoughts are rather meager things.
-**Yi Sang:** I am quite used to the life of being taxidermied.
-**Sinclair:** Are you sure you don't mind? Yi Sang, when you joined the company...
-**Sinclair:** No, actually... Didn't all of us receive the same offer?
-The job offer.
-In my case, I was promised I'd get my aspect carved.
-I could barely remember a thing, but as soon as I heard that word, I nodded as if I was possessed.
-They acted like they knew my only choice would be to accept it...
-**Sinclair:** If I joined this company...
-**Yi Sang:** When I do...
-**Yi Sang:** The thing I wished for dearly...
-**Ishmael:** The thing I recited to myself every night...
-**Outis:** Yes, the thing I thought would be impossible...
-**Faust:** They promised to make it a possibility. Most certainly.
-**Don Quixote:** ……
-**Gregor:** How thoroughly did they look into our backgrounds?
-**Heathcliff:** Hah... Guess we had our version of wish-granting tales just like that storybook we read earlier.
-**Yi Sang:** In truth, even that wish was no more than a futile dream.
-**Heathcliff:** What, you weren't that desperate for it? Why did you join, then?
-**Yi Sang:** Simply...
-**Yi Sang:** I walked for so long that my feet hurt. A shower of rain was pouring down as well.
-**Yi Sang:** The bus I saw then appeared rather inviting.
-**Ryōshū:** Hah. That can't be it, can it?
-**Ryōshū:** We all...
-**Faust:** That's enough of it.
-**Faust:** Our company rules forbid disclosing the contents of the job contract in detail.
-**Ryōshū:** Acting all high and mighty when you're in the same boat with the rest. Foul.
-**Faust:** ……
-**Faust:** Let's proceed.
-That's when a thought struck me.
-Unlike most other Sinners, Yi Sang wouldn't vocalize his pain.
-Because of that, I would often discover his injuries late.
-Where has he been holding all that pain?
-I was reminded of the void in his chest I caught a glimpse of.
-Was he keeping it in... or was it spilling out?
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Możliwe, że państwo go wcześniej widzieli… To niejaki Marile. Prawdę mówiąc, spotkałem go kiedyś na rozmowie kwalifikacyjnej w B Corp.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Co? Samjo… startowałeś też do B Corp.?
+**Samjo:** …Oczywiście pierwszym wyborem była K Corp.… Ale tacy przeciętniacy jak ja, którym daleko nawet do zdolnych, składają papiery do każdego Skrzydła, jakie tylko istnieje.
+Wokół Marile’a leżały ciała w stanie, na który “makabryczny” to za słabe słowo.
+**Samjo:** …
+**Samjo:** Ojej, przepraszam na chwilę, muszę do toalety…
+Samjo pobladł, zatkał usta dłonią i wybiegł.
+**Dongrang:** Nasi badacze… nie mogli nawet stawić oporu.
+**Marile** (*Sojusz Wyzwolenia Techniki*): Pracownicy K Corp. też miażdżyli pałkami moich towarzyszy, którzy nawet pięści nie podnieśli.
+**Outis:** Szukamy waszego herszta. Gdzie się podziewa?
+**Marile:** Mnie ciekawi raczej, jakim cudem wy jeszcze żyjecie.
+**Heathcliff:** A, te parszywe maszyny do zabijania? Nie takie znowu, żeby ich nie rozwalić. Bomba trochę… bolała, fakt.
+**Marile:** Nie. Bomba nie miała wybić wszystkich. Była środkiem do celu.
+**Marile:** Czyli w planie Ran i Shrenne pojawiła się niewiadoma. Kim wy właściwie jesteście?
+Milcząca dotąd Faust zabrała głos.
+**Faust:** Nawet gdyby państwo wrócili do wieku bez techniki, spokoju by państwo nie zaznali.
+**Faust:** Kto raz zakosztował dobrobytu, jaki daje technika, nie zniesie epoki sprzed niej. Z tego samego powodu wśród bogaczy była swego czasu moda na wycieczki do Zaułków.
+**Faust:** Taka wyprawa to tylko okazja, by spojrzeć na własne życie i nacieszyć się tym, co się ma. Mało kto zdecydowałby się cofnąć do tamtych czasów i w nich żyć.
+**Marile:** …I co z tego? Nie znoszę gadatliwych. A tłumaczenia komuś czegokolwiek tym bardziej.
+**Faust:** Nie należę do gadatliwych. Nie ma też dziedziny, w której potrzebowałabym czyichś tłumaczeń. Ciekawi mnie jedynie różnica poglądów.
+**Marile:** …Nikt z nas nie jeździ pociągami Warp.
+**Marile:** I nie jemy już mięsa z Miasta.
+**Marile:** Kiedy zna się prawdę, nie można sobie pozwolić na coś tak płytkiego jak wycieczki do Zaułków.
+**Hong Lu:** Hm… A starsi w mojej rodzinie, którzy na pewno wiedzą o wiele więcej niż ja, bardzo chętnie z nich korzystali?
+**Marile:** Bo masy są ciemne. Większość nie uwierzy, nawet jak się jej pokaże prawdę przed samym nosem.
+**Heathcliff:** I to jest wasz wniosek?
+**Heathcliff:** Rozwalić wszystko i kazać ludziom żyć w świecie, w którym nic nie zostało.
+**Marile:** Tacy jak ty nie zrozumie-
+**Heathcliff:** Nie, chyba akurat rozumiem.
+**Heathcliff:** Większość gnojów nie załapie, choćby im to tłumaczyć po dobroci.
+**Heathcliff:** Dopiero jak ich trochę poobijać i obić im gęby, zaczynają czuć coś jak współczucie, nawet do takich jak ja.
+**Heathcliff:** W takich chwilach myślę sobie: a może by tak rozwalić wszystko w drobny mak?
+**Marile:** …
+**Marile:** Jeśli kiedyś przyjdzie nam przyjmować nowych członków…
+**Marile:** przymknę oko na wykształcenie.
+**Ishmael:** Heathcliff nigdy nie wspominał o swoim wykształceniu, ale… trudno się dziwić takiemu wnioskowi.
+**Ishmael:** Mimo wszystko takie metody to przekroczenie granicy.
 
-### Etap 4-47 · Sala Projekcyjna
+### Etap 4-45 · Propozycja pracy
 
 *Miejsce: Laboratorium K Corp.*
 
-> Dotarliśmy wreszcie do „sali projekcyjnej”. W półmroku trudno cokolwiek dostrzec, lecz pośrodku pomieszczenia wisi u góry coś, co zdaje się spoglądać na nas z wysoka.
+> Ryōshū z niezadowoloną miną woła Yi Sanga. A my zaczęliśmy rozmawiać o tym, dlaczego każde z nas wstąpiło do firmy.
 
 *— Przed walką —*
 
-#### Screening Room
+**Ryōshū:** E.J.
+**Yi Sang:** …Czy to mnie panna wołała?
+**Ryōshū:** Ten typ, co się do nas klei, bo niby jest twoim przyjacielem. Co was łączy.
+**Yi Sang:** Jak widać, więź dawno zerwana.
+**Ryōshū:** Nie lubię się wtrącać, a długich gadek jeszcze bardziej, ale…
+**Ryōshū:** mówię ci, bo mdli mnie od uśmiechu tego gnoja Dongranga, który udaje, że o niczym nie wie.
+**Ryōshū:** To biurko, które rzucało się w oczy. Czyste i puste, przez to jeszcze ohydniejsze.
+**Ryōshū:** Była na nim plakietka z twoim imieniem.
+**Yi Sang:** …
+**Dante:** Czyli od początku zamierzał posadzić Yi Sanga na tym miejscu?
+**Ishmael:** Może szykuje coś w rodzaju tego headhuntingu, o którym tyle się słyszy? Czy to nie jest wbrew etyce między firmami albo czemuś takiemu?
+**Ryōshū:** Ś.W.I.R.
+**Ishmael:** …A co tym razem skracasz?
+**Ryōshū:** Nic nie skracam. Mówię, bo przy was można ześwirować.
+**Ryōshū:** Ruda, podobno długo pływałaś na statku? Jako Fikserka?
+**Ryōshū:** Masz o Skrzydłach i firmach za dużo złudzeń. Tak długo dryfowałaś po Wielkim Jeziorze, że zdrowy rozsądek wyrzuciłaś rybom na zanętę?
+**Ryōshū:** W tym świecie rozprawiać o etyce i przyzwoitości… Jak na żart, całkiem zabawne.
+**Meursault:** Firmy podkupują talenty, a ludzie zmieniają pracę zgodnie z zyskiem i efektywnością.
+**Heathcliff:** Heh, ty to też wieśniaczka jak się patrzy. A nie, wodniaczka?
+**Ishmael:** Grr…
+**Dante:** Nawet jeśli taki miał zamiar… to jest po prostu dziwne.
+**Dante:** Jakby to, co czuje Yi Sang, w ogóle się nie liczyło…
+**Yi Sang:** Proszę się tym nie frasować. Uczucia to rzecz dość licha.
+**Yi Sang:** Do życia wypchanego okazu przywykłem aż nadto.
+**Sinclair:** Nie frasować się? Panie Yi Sangu, przecież powód, dla którego pan tu wstąpił…
+**Sinclair:** Czy my wszyscy… nie dostaliśmy tej samej propozycji?
+Propozycja pracy.
+Mnie obiecano, że wyryją mi Aspekt. Taki był warunek.
+Choć nie pamiętałem nawet własnej przeszłości, ledwie usłyszałem to słowo, pokiwałem głową jak urzeczony.
+A ta ich postawa, jakby wiedzieli, że nie mogę odmówić…
+**Sinclair:** Jeśli tu wstąpię…
+**Yi Sang:** Jeżeli tak uczynię…
+**Yi Sang:** to, czego gorąco pragnę…
+**Ishmael:** to, co co wieczór przed snem powtarzałam sobie w myślach…
+**Outis:** Tak, to, co uważałam za niemożliwe…
+**Faust:** może się spełnić. Tak powiedziano. Wyraźnie.
+**Don Quixote:** …
+**Gregor:** Jak dokładnie oni nas wszystkich prześwietlili, co?
+**Heathcliff:** Ha… Ta bajeczka o spełnianiu życzeń, którą czytaliśmy? Proszę, nie trzeba było szukać daleko.
+**Yi Sang:** W istocie nawet owo życzenie było ledwie płonną mrzonką.
+**Heathcliff:** Czyli tak naprawdę wcale ci nie zależało? To czemu się tu zaciągnąłeś?
+**Yi Sang:** Po prostu…
+**Yi Sang:** Szedłem tak długo, że rozbolały mnie stopy. A jeszcze zaczęła się ulewa.
+**Yi Sang:** A autobus przede mną wyglądał nader wygodnie.
+**Ryōshū:** Ha. To chyba nie wszystko?
+**Ryōshū:** Wszyscy przecież…
+**Faust:** Wystarczy.
+**Faust:** Regulamin pracy zabrania między innymi ujawniania szczegółów umowy o pracę.
+**Ryōshū:** Jedziesz na tym samym wózku, a zgrywasz wyższą. Obrzydliwe.
+**Faust:** …
+**Faust:** Idźmy dalej.
+Dopiero wtedy sobie przypomniałem.
+W przeciwieństwie do większości Grzeszników Yi Sang, nawet gdy cierpi, nie wydaje z siebie żadnego dźwięku.
+Dlatego tak często dostrzegałem to dopiero po fakcie.
+Gdzie on to wszystko połykał, cały ten ból?
+Przypomniała mi się dziura w jego piersi, której nic nie wypełniało, a którą dostrzegłem tylko przelotnie.
+Może wcale go nie połykał… tylko ból po prostu z niego wyciekał?
 
-**Sinclair:** It's too dark to see... What is that?
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): It's been stopped for a moment because of the commotion, right?
-**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Yes, as intruders might come up... so Director Alfonso has ordered to halt the operation for the moment...
-**Dongrang:** No, no, that just won't do. The losses caused in that brief moment will be tremendous, Samjo.
-**Rodion:** Scratch that... What IS that thing?!
-**Dongrang:** Ah, you see... This thing cries in our stead.
-**Dongrang:** So I always look at it with gratitude and pity.
-**???:** I see now... That's what Ran told me about.
-The voice of a person we've been desperately looking for was heard.
-Its source was right in front of us.
-Some kind of translucent veil seemed to drop as she rose...
-And Dongbaek was looking at us.
-**Dongrang:** Ahh~ I've been wondering how, and now I know the answer.
-**Dongrang:** How our security was so easily breached, how we kept losing track of you, and how you kept vanishing...
-**Dongrang:** You had the 'veil'. Ah, it was so simple, why couldn't I think of it sooner?
-**Heathcliff:** 'Veil'? What's that supposed to be... Gah, you buggers started talking about things only you know again, eh?
-**Ishmael:** You might be able to live in the City alright, but you clearly aren't cut out to be a Fixer.
-**Faust:** Most people will struggle to figure out or understand the source of each technology in their lives, so they give up the endeavor and simply nod along.
-**Faust:** Pretending to know. It's an essential skill for making your life in the City bearable.
-**Ishmael:** …Ahem.
-**Dongbaek** (*Technology Liberation Alliance*): ……
-**Dongrang:** It's an expensive Singularity-based item only famous Fixers, Wing executives, or the richest classes could afford... Even if I asked how you got it, you won't answer me, will you?
-**Dongbaek:** Is what I'm seeing the truth behind regeneration ampules?
-**Dongrang:** ...Yes, that's right. The source of the ampules you're hellbent on destroying.
-**Samjo:** What do you... Destroy?
-**Samjo:** Let me ask you a question: Don't you know how many lives these ampules can save?
-**Dongbaek:** These regeneration ampules don't simply regenerate the body.
-**Dongbaek:** These tears can kill as easily as they can save.
-**Samjo:** Hah... Are you trying to suggest that these tears kill people?
-**Dongbaek:** I have nothing more to say to you if you won't believe me even after seeing it happen several times already.
-**Samjo:** Fine then, will you concede if I prove their safety by walking into this pool?
-**Dongbaek:** What?
-**Samjo:** Don't slander Mr. Dongrang with your baseless claims. Countless people have recovered from life-threatening conditions thanks to this technology.
-**Samjo:** I've been injected with it once myself.
-**Samjo:** My neck broke while diving, but the regeneration ampule helped me recover from the brink of death. It was one of the reasons I applied for K Corp. as soon as I became an adult, but that's not the point here.
-**Rodion:** W-What are you doing, Mr. Samjo?
-**Samjo:** My childhood dream was to be a competitive swimmer in the Nest. I can dive from this height no problem.
-**Rodion:** I thought it was being a baseball star...
-**Dongrang:** Haha, you're overdoing it again, Samjo. You don't have to go through the trouble. It's okay, so just stay here.
-**Samjo:** It's no trouble at all. You worked on the ampule yourself.
-**Samjo:** Mr. Dongrang, Director Alfonso... and countless other researchers worked for years to perfect K Corp's regeneration ampules.
-**Samjo:** I could only be here because I trust this technology. I'm proud of it.
-**Samjo:** I'll be back in a minute.
-**Dongrang:** ...Wait, Samjo?
-Samjo took his glasses off and jumped into the vat containing the tears.
-Small bubbles rose from where he dove, but a few seconds later, no sound could be heard from the vat.
-**Dongrang:** Ah...
-**Dongrang:** Oh dear, what a bother. Samjo never knew about the unrefined tears.
-**Dongrang:** We won't be able to salvage his body. Still... It's fortunate that he remained proud of us until the end.
-**Sinclair:** ...What did you just say?
-**Dongrang:** Mr. Samjo's was a case of success from a humble upbringing. I like that sort of person.
-**Dongrang:** Fellows who are hired by Wings even though their qualifications are far below the Wings' requirements tend to be loyal to their employers.
-**Heathcliff:** What? Wasn't he a Nest-born...
-**Dongrang:** Right, you do know that being from the Nest doesn't grant you a free pass to the Wings, right?
-**Yi Sang:** ……
-**Sinclair:** What's happening? Why isn't Mr. Samjo coming back?
-**Yi Sang:** What does the unprocessed liquid do, Dongrang?
-**Dongrang:** The tears' function is to revert things to how they were originally.
-**Dongrang:** The regeneration ampules available now are a product of numerous refining processes.
-**Dongrang:** When a person who has lost an arm takes the ampule, they'll remember having the arm as its original state.
-**Dongrang:** When someone with a dent in the head takes the ampule, their head will be restored to the shape they remember to be how it originally was.
-**Gregor:** What about those people in the Lobotomy branch... who died like bugs...
-**Yi Sang:** They were all under a trance, so to speak.
-**Yi Sang:** By repeatedly playing the voice that says 'you are a bug' in a sealed, otherwise silent room... the image of bugs will be instilled in the subconscious.
-**Dongrang:** Indeed. It becomes more effective with the step of refining and diluting it with ideas of human concepts.
-**Dongrang:** But, when a drop of tear that lacks any kind of interpretation touches someone...
-**Dongrang:** They'd be reverted all the way back... to the original form of humanity.
-**Gregor:** The... original form?
-**Dongrang:** Or should I say it helps you go back to that state?
-**Dongrang:** Although it tries... it doesn't seem to be capable of making a person fully reach that state.
-**Dongrang:** It consequently removes pain, but, well...
-**Dongrang:** So, are you satisfied, Dongbaek? You were right, and Samjo probably turned into the original form of humanity or something like that in the vat of tears. Congratulations. Now, what do you really want?
-**Dongbaek:** ……
-**Dongbaek:** The Singularity. Permanently destroying it and everything related by using the concept incinerator.
-**Dongrang:** Concept incinerator, huh. You'll use it again?
-**Dongrang:** So, Dongbaek... Let's say that you do successfully return to an age of nothingness... What comes next?
-**Dongrang:** Chop trees, build huts, make clothes out of leather... Is that the kind of life you want?
-**Dongrang:** Mourning the lost lives of trees and animals you've killed?
-**Dongrang:** Look, Dongbaek... With an attitude like that... you'll be nothing more than a primitive amateur. Are you really sure that's what you want?
-**Dongbaek:** You... always ask stupid questions, then and now.
-**Dongbaek:** We decided to use vile technology as tools to get rid of their vile creators.
-**Dongbaek:** Thus, no one can remain in the future we envision.
-**Dongbaek:** That's why we could be free. From the obsession with survival.
-**Dongrang:** Haha, what are you talking about? So you weren't envisioning a future; you just can't let go of the past.
-**Yi Sang:** Both of you... Stop this.
-**Yi Sang:** I don't want old feuds repeating before my eyes.
-**Dongbaek:** Yi Sang, you look fine.
-**Gregor:** You say it like you're relieved. Didn't you want him...
-**Dongbaek:** You're right. I wanted him to die.
-**Dongbaek:** But I'm sure he wished for the same.
-**Dongbaek:** He wouldn't resist while it dug into his heart.
-**Dongbaek:** It was unpleasant. It felt like I was granting your wish.
-**Yi Sang:** ……
-**Gregor:** Seems to me both of you got a few screws loose. You think pushing someone off a cliff can be justified because that person was hesitating?
-**Dongbaek:** Hesi— Haah, why don't we hear it from the person himself, then?
-**Yi Sang:** ...I have no words to say.
-**Dongbaek:** This conversation is over, then.
-**Dongbaek:** I'm frankly glad it is.
-**Dongbaek:** I'll take this opportunity to kill two of my old companions with my own hands.
-**Dongbaek:** Then I'll seize and burn the Singularity.
+### Etap 4-47 · Sala projekcyjna
+
+*Miejsce: Laboratorium K Corp.*
+
+> Wreszcie dotarliśmy do “sali projekcyjnej”. Było ciemno i niewiele widzieliśmy, ale w środku tego pomieszczenia wisiało coś, co zdawało się patrzeć na nas z góry.
+
+*— Przed walką —*
+
+#### Sala projekcyjna
+
+**Sinclair:** Za ciemno, nic nie widać… Co to jest?
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Pewnie przez to zamieszanie na chwilę to wyłączyli, tak?
+**Samjo** (*Dział Ulepszania Zasobów Żywności K Corp.*): Tak, skoro mogą tu być intruzi… członek zarządu, pan Alfonso, polecił tymczasowo wstrzymać…
+**Dongrang:** Nie, nie, tak nie można. Nawet przez tę chwilę straty są olbrzymie, Samjo.
+**Rodion:** Dobra, ale… co to w ogóle jest?!
+**Dongrang:** A, to jest… coś, co płacze za nas.
+**Dongrang:** Dlatego zawsze patrzę na to z wdzięcznością i współczuciem.
+**???:** Rozumiem… Więc to o tym mówiła mi Ran.
+Nagle rozległ się głos osoby, której tak długo i na próżno szukaliśmy.
+Jego źródło było tuż przed nami.
+Gdy wstała, coś na kształt przezroczystej zasłony zsunęło się z niej bezszelestnie…
+Dongbaek patrzyła na nas.
+**Dongrang:** Aaa~ Długo się zastanawiałem, a teraz już wiem.
+**Dongrang:** Czemu naszą ochronę tak łatwo przełamano, czemu ciągle wymykałaś się nam sprzed nosa i znikałaś…
+**Dongrang:** Miałaś “Zasłonę”. Ach~ Takie proste, a ja na to nie wpadłem?
+**Heathcliff:** “Zasłonę”? A to co znowu… Ha, te gnoje znowu zaczynają gadać o czymś, co tylko oni wiedzą?
+**Ishmael:** Heathcliff, w Mieście może i dasz radę żyć, ale Fikser by z ciebie był żaden, to pewne.
+**Faust:** Większość ludzi, gdy próbuje dociec, skąd się wzięła każda technika z osobna, nie widzi końca, a że to i trudne, macha ręką i kiwa głową.
+**Faust:** Udawanie, że się wie. Bez tego trudno przetrwać w Mieście.
+**Ishmael:** …Ekhm.
+**Dongbaek** (*Sojusz Wyzwolenia Techniki*): …
+**Dongrang:** Kosztowna technika Osobliwości, którą mają tylko sławni Fikserzy, członkowie zarządów Skrzydeł albo najlepsi z najbogatszych… Jak ją zdobyłaś, i tak mi nie powiesz, nawet jak zapytam, co?
+**Dongbaek:** To, co tu widzę, to prawda o ampułkach regeneracyjnych?
+**Dongrang:** …Tak, tak. Źródło ampułek regeneracyjnych, które tak się uparliście zniszczyć.
+**Samjo:** Jak to… zniszczyć?
+**Samjo:** Mam pytanie. Czy pani nie wie, ile istnień mogą ocalić te ampułki?
+**Dongbaek:** Te ampułki nie tylko regenerują ciało.
+**Dongbaek:** Te łzy potrafią zabijać tak samo, jak ratują.
+**Samjo:** Ha… Czyli twierdzi pani, że te łzy zabijają ludzi?
+**Dongbaek:** Takim jak ty, którzy widzieli to już parę razy i dalej nie wierzą, nie mam nic więcej do powiedzenia.
+**Samjo:** Wobec tego, jeśli tam wejdę i wyjdę, będzie to dowód?
+**Dongbaek:** Co?
+**Samjo:** Proszę nie obrażać pana dyrektora bezpodstawnymi zarzutami. Mnóstwo umierających ludzi ta technika już całkowicie wyleczyła.
+**Samjo:** Ja sam też kiedyś dostałem zastrzyk.
+**Samjo:** Złamałem kiedyś kark przy skoku do wody i tuż przed śmiercią ampułka regeneracyjna wyleczyła mnie bez śladu. To był zresztą jeden z powodów, dla których zaraz po osiągnięciu pełnoletności złożyłem podanie do K Corp., ale nie o to tu chodzi.
+**Rodion:** C-co ty robisz, Samjo?
+**Samjo:** W dzieciństwie marzyłem, żeby zostać pływakiem w Gnieździe. Taka wysokość to dla mnie nic.
+**Rodion:** Ostatnio mówiłeś, że baseballistą w Mieście…
+**Dongrang:** Ha, ha, Samjo, znowu przesadzasz. Po co się tak męczyć? Nic nie trzeba, po prostu stój spokojnie.
+**Samjo:** Męczyć? Przecież to ampułka regeneracyjna ulepszona przez pana dyrektora.
+**Samjo:** Ampułka regeneracyjna K Corp., nad którą latami pracowali pan dyrektor, pan Alfonso… i niezliczeni badacze.
+**Samjo:** Jestem tu, bo wierzę w tę technikę i jestem z niej dumny.
+**Samjo:** Zaraz będę z powrotem.
+**Dongrang:** …Chwileczkę, Samjo?
+Samjo zdjął nawet okulary i skoczył do kadzi pełnej łez.
+Na powierzchnię wypłynęło kilka drobnych pęcherzyków, a po paru sekundach nie było już słychać nic.
+**Dongrang:** Ach…
+**Dongrang:** No, mamy kłopot. Samjo nic nie wiedział o łzach w stanie nierozcieńczonym.
+**Dongrang:** Ciała nie wyłowimy. Ale… dobrze, że do końca był z nas dumny.
+**Sinclair:** …Co pan powiedział?
+**Dongrang:** Samjo był, jak to się mówi, człowiekiem, który wybił się z samych nizin. Lubię ten typ ludzi.
+**Dongrang:** Ci, których Skrzydło przyjęło, choć daleko im było do jego wymagań, są zwykle bardzo lojalni.
+**Heathcliff:** Co? Przecież on z Gniazda…
+**Dongrang:** Ach, chyba wiedzą państwo, że nie każdy, kto urodził się w Gnieździe, łatwo dostaje się do Skrzydła?
+**Yi Sang:** …
+**Sinclair:** Co się stało? Czemu pan Samjo nie wychodzi?
+**Yi Sang:** Cóż czyni ów nierozcieńczony płyn, Dongrangu?
+**Dongrang:** Łzy przywracają rzeczom ich pierwotny kształt.
+**Dongrang:** Dzisiejsze ampułki regeneracyjne powstają z tych łez, oczyszczanych raz po raz.
+**Dongrang:** Kiedy człowiek bez ręki dostaje “ampułkę regeneracyjną”, zapamiętuje postać z ręką jako swoją prawdziwą,
+**Dongrang:** a kiedy dostaje ją ktoś z wgniecioną czaszką, za pierwowzór uznaje głowę w nienaruszonym stanie.
+**Gregor:** A ci w filii Lobotomy… co umierali jak robactwo…
+**Yi Sang:** Wszyscy, by tak rzec, znajdowali się w transie.
+**Yi Sang:** Kto w zamkniętym, cichym miejscu słyszy raz po raz głos powtarzający “jesteś robakiem”… temu w podświadomości zagnieżdża się obraz robaka.
+**Dongrang:** Właśnie. Działa dobrze dopiero wtedy, gdy przejdzie proces oczyszczenia i rozcieńczenia ludzkimi wyobrażeniami.
+**Dongrang:** Ale gdy dotknie cię sama łza, bez żadnej interpretacji…
+**Dongrang:** cofa człowieka aż do… jego źródłowej postaci.
+**Gregor:** Źró… dłowej postaci?
+**Dongrang:** A ściślej: pomaga do niej wrócić, tak to chyba należy ująć?
+**Dongrang:** Ale… mimo wszystko chyba nie da się dotrzeć aż do tej źródłowej postaci.
+**Dongrang:** W efekcie, owszem, uśmierza ból, ale cóż…
+**Dongrang:** No więc, zadowolona, Dongbaek? Miałaś rację, a Samjo w tych łzach stał się pewnie czymś na kształt pierwowzoru człowieka. Gratuluję. A teraz: czego tak naprawdę chcesz?
+**Dongbaek:** …
+**Dongbaek:** Osobliwości. I tego, żeby ją i wszystko, co z nią związane, na zawsze unicestwić w spalarce pojęć.
+**Dongrang:** Spalarka pojęć, powiadasz. I tym razem chcesz palić w spalarce pojęć?
+**Dongrang:** No dobrze… Dongbaek, wrócisz do tej epoki, w której nic nie ma… i co dalej?
+**Dongrang:** Będziesz łamać drzewa, stawiać chaty, obdzierać zwierzęta ze skóry na ubrania… Tak chcesz żyć?
+**Dongrang:** A potem opłakiwać połamane drzewa i martwe zwierzęta?
+**Dongrang:** Słuchaj, Dongbaek… z takim nastawieniem… możesz żyć tylko jak nagi dzikus, który nic nie rozumie. Naprawdę tego chcesz?
+**Dongbaek:** Ty… zawsze zadajesz głupie pytania. Teraz i wtedy.
+**Dongbaek:** Postanowiliśmy stawić czoła wam, plugawcom, wymachując waszą plugawą techniką jak bronią.
+**Dongbaek:** Dlatego w przyszłości, którą sobie wyobrażamy, nikt nie może pozostać.
+**Dongbaek:** Dlatego mogliśmy być wolni. Od obsesji przetrwania.
+**Dongrang:** Ha, ha, co ty wygadujesz. Ty wcale nie wyobrażasz sobie przyszłości, tylko nie umiesz puścić przeszłości.
+**Yi Sang:** Oboje… przestańcie.
+**Yi Sang:** Nie chcę patrzeć, jak dawne swary odżywają mi przed oczami.
+**Dongbaek:** Yi Sang, widzę, że nic ci nie jest.
+**Gregor:** Mówisz, jakby ci ulżyło. A przecież chciałaś, żeby Yi Sang…
+**Dongbaek:** Tak. Chciałam, żeby umarł.
+**Dongbaek:** Ale on sam chciał chyba tego samego.
+**Dongbaek:** Nawet gdy przebijałam mu serce, ani razu się nie opierał.
+**Dongbaek:** Było to wręcz odrażające. Czułam się, jakbym spełniała jego życzenie.
+**Yi Sang:** …
+**Gregor:** Coś mi się zdaje, że wszystkim wam się trochę w głowach poprzestawiało. Jak ktoś waha się na krawędzi urwiska, to zepchnąć go własnoręcznie jest w porządku?
+**Dongbaek:** Waha… Ha, może niech powie on sam, a nie ty?
+**Yi Sang:** …Nie mam nic do powiedzenia.
+**Dongbaek:** No to koniec rozmowy.
+**Dongbaek:** Tym lepiej.
+**Dongbaek:** Dla uczczenia tej chwili własnoręcznie zabiję was dwóch, moich dawnych przyjaciół.
+**Dongbaek:** A potem przejmę Osobliwość i ją spalę.
 
 ### Etap 4-48 · Pąk
 
 *Miejsce: Laboratorium K Corp.*
 
-> Dawne więzi, z pozoru bezpowrotnie zerwane, splotły się na nowo, a Dongbaek ujawniła obsesyjną determinację, by odebrać Osobliwość.
+> Znów spotkali się ludzie, których więzi wydawały się dawno zerwane, a Dongbaek okazała zaciekłą determinację, by przejąć Osobliwość.
 
 *— Przed walką —*
 
-#### Screening Room
+#### Sala projekcyjna
 
-**Dongbaek** (*Technology Liberation Alliance*): Kaff... Koff...
-**Outis:** Hemoptysis. An optimistic sign.
-**Faust:** Even with the repeated training with Qliphoth deterrence, abuse of E.G.O will still push the user's body to the limit.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Will you return the Golden Bough now, Dongbaek?
-**Dongrang:** I was supposed to hand it over to my guests over here, signed in some complicated contract with several stamps... So I can't go back on my words here.
-**Dongbaek:** Proudly... boasting your... ignorance... still...
-**Dongrang:** And you are weak. Still.
-**Dongrang:** Even with the E.G.O from Lobotomy Corp, this was below my expectations, Dongbaek.
-**Dongrang:** Besides... I haven't even introduced you to the technology I developed. I know, why don't we hold our first conference in a while?
-**Announcer** (*K Corp.*): The daily audiovisual feed has been sent.
-**Dongrang:** So, tell me, Dongbaek...
-**Dongrang:** How much bigger can your despair grow?
-**Running Civilian** (*Nest K*): Ahhhhh!! Help me!!!
-**Ishmael:** What's up with this sound?
-**Gregor:** Is that the footage those drones filmed while we were fighting the Abnormality on the street...
-**Dongrang:** I read the threat you sent, Dongbaek. Said you'll release an Abnormality on the streets if I don't speak about the Singularity.
-**Dongrang:** I know you were always fond of radical events... But I didn't think you'd actually do it.
-**Dongrang:** Of course... It produced a lot more tears. All thanks to you.
-**Dongbaek:** No... I wasn't planning to release it. It escaped. You ignored my warning...
-**Dongrang:** If I responded there, that'd mean admitting that our lab had been experimenting on Abnormalities arbitrarily.
-**Dongrang:** Thank goodness our contractors happened to be near the Nest when it happened.
-**Ishmael:** So it was all part of your plan to have us run into the breached Abnormality?
-**Dongrang:** It was closer to an experiment than a plan. The possibility of failure was kept in mind, but I had evidence to trust that you'd make it through.
-**Dongrang:** I've been keeping an eye on you for longer than you might think.
-**Dongrang:** I told you, didn't I?
-**Dongrang:** I'm a fan of yours.
-**Kromer** (*Nagel und Hammer*): No, Sinclair! It's always been the other way around... I am the one who grips...!
-**Sinclair:** How is this... I don't think I want to watch...
-**Dongrang:** We generated record tears that time as well. It played a significant part in securing the award, I might add.
-**Dongrang:** The employees of a certain department in N Corp. weren't the best people to talk with, but I was able to procure fresh audiovisual feed thanks to them.
-**Rodion:** That means... the reason N Corp. could get away with such cruelties in a residential area in Nest K was...
-**Meursault:** This is what the deal entailed.
-**Dongrang:** I think I remember a certain fellow saying this: while Brother Young-ji's 'glass window' was innovative, it was simply too vast to freely wield, especially for a coarse man like me.
-**Dongbaek:** …….
-**Dongrang:** Ah, Dongbaek. Was it you?
-**Dongbaek:** What is... Are you...
-**Dongrang:** There just were never enough tears.
-**Dongrang:** I mean, look around you, and see how many people are suffering here.
-**Dongrang:** So they'll be doing the crying for us.
-**Dongrang:** With no time to shut their eyes.
-**Yi Sang** (*League of Nine Littérateurs*): I only made minor modifications to Brother Young-ji's work.
-**Yi Sang:** I wanted to show a reflection of any possibility in its unvarnished image.
-**Yi Sang:** That is why I am considering the name for it:
-**Yi Sang:** 'Mirror'.
-**Yi Sang:** I wish that this will serve as a tool of entertainment... giving us more joy.
-**Dongbaek** (*League of Nine Littérateurs*): Is this why I haven't been able to see you lately? To discover this?
-**Dongbaek:** Dongrang, why are you laughing like that?
-**Dongrang** (*League of Nine Littérateurs*): It's just funny that you're talking so ferociously when your eyes are full of curious twinkles.
-**Dongbaek:** Yi Sang, will you tell him to shut it?
-**Dongrang:** Why don't you hide your astonishment of a child who's tried ice cream for the first time on your face first?
-Mouths unable to hold laughter.
-Exclamations of amazeness.
-Smiles at each other.
-Eyes glowing brighter than stars.
-Everyone there felt... pure joy.
-I only wished that all this...
-Would remain a simple recreation.
-**???:** Be quiet.
-**???:** You will simply... live on as you are. As if you know nothing.
-**Dongbaek:** The glass window... wasn't made for this kind of wicked degeneracy...
-**Dongrang:** We're having an important moment. Please mind your language.
-**Dongrang:** And I know what you're saying. Brother Young-ji would have scolded me for this.
-**Dongrang:** Ah, but did you know, though? We're no longer in the time when we used to cheer over toy-like inventions. The applause won't be as loud with how few of us that remain now.
-**Dongbaek:** …….
-**Dongrang:** You're just struggling to let go. Isn't that right?
-**Dongrang:** You give your grand speeches about the evil of technology... But that's no more than a pretext you made up on the way as a means to garner support. To reach your true goal.
-**Dongrang:** You claim to fight the vile technology, but you yourself are being plenty vile.
-**Dongrang:** When your group took over the Lobotomy branch facility where I just happened to be conducting my research...
-**Dongrang:** You probably told your followers that it was to investigate the Singularity, but in reality, you figured out that you could find pieces of technology you could use as weapons, didn't you? Like E.G.O.
-**Dongrang:** I wonder who gave you all that precious information. Shrenne couldn't have known that. How about a game of twenty questions, will you tell me that way?
-**Dongbaek:** Don't talk like you know everything. That attitude of yours...always annoyed me...
-**Dongrang:** Haha, then let me act like I know about just one more thing.
-**Dongrang:** When we peeked through Brother Young-ji's glass window... and when we got a glimpse of worlds reflected in Yi Sang's mirror...
-**Dongrang:** We felt the euphoria and schism we would never be able to recover from.
-**Dongbaek:** …….
-**Dongbaek:** Since the moment the glass window was made...
-**Dongbaek:** All sorts of interest groups came knocking on the door.
-**Dongbaek:** Right... While we may think... that we left the League of our own volition...
-**Dongbaek:** We all know what actually happened... We were actually just torn apart and scattered away...
-**Dongbaek:** And that the reason for it came from the inside...
-**Dongrang:** Dongbaek, even if you put my work in the concept incinerator, we won't be able to go back to those innocent times. You know that, right?
-**Dongrang:** Hmm... Even though you are aware... you still can't give up your obsession...
-**Dongbaek:** …….
-**Dongrang:** Ah, now I get it.
-**Dongrang:** If someone were to discover the incinerated technologies again...
-**Dongrang:** Other nameless fellows with other dreams... would feel the same euphoria we once felt. That's what you wanted to happen.
-**Dongrang:** Since we can't return to the past ourselves...
-**Dongrang:** You were going to recreate the past for coming generations.
-**Dongrang:** Wow, what a cute and unique idea, Dongbaek.
-**Sinclair:** M-Miss Dongbaek... Your body...
-Dongbaek muttered into emptiness. It was as though she was talking to someone.
-**Dongbaek:** Yes... I'll bury it... deep in the sand... hide them...
-**Dongbaek:** For someone to find... some day...
-**Dongbaek:** We... didn't discover the technologies because we were better or had exclusive rights to...
-**Dongbaek:** You may be right, I fooled everyone including myself into working for my own goals... It was... the land we tilled... that was fertile...
-**Dongrang:** That's disheartening to hear. Are you going to discredit all our efforts that went into plowing the soil, missing out on sights of flowers?
-**Dongrang:** Back then, we were naive amateurs, and the past you refuse to forget is just a fleeting moment seen through rose-tinted glasses.
-**Dongrang:** Did your colleagues who gave their lives to the cause know this, though?
-**Dongrang:** That the cause you exclaimed was only a specious banner to lure people with. That it was as vain as a cloud on the sky.
-**Dongbaek:** No... And yet... I'm finally seeing myself better now. Which is why I should plant the sprout and cover it with dirt with my own hands, isn't that right?
-**Dongbaek:** The bud has fallen... and our fruit has long since withered...
-**Dongbaek:** It must be covered with dirt again... let other fruits be borne...
-**Rodion:** Hey... Is it really okay to let her be?
-**Rodion:** You know... Your mind doesn't work right when you're using E.G.O...
-**Heathcliff:** Now hold on... Are you doing this on purpose...? Taunt her as much as you can...
-**Outis:** And wait for her to tire herself out...
-**Dongbaek:** ...Back to the innocent times, now without us.
-**Dongrang:** Ah, innocence...
-**Dongrang:** No words are as embarrassing as that.
-**Heathcliff:** Oi, keep it together!
-**Dongrang:** No one can shake your mind like I do, then and now. Isn't that right?
-**Dongbaek:** No, I feel like my mind is blooming wider than ever.
-**Dongbaek:** I've always wished to be a bud, soon to burst into bloom.
-**Dongbaek:** Shrouded in scent all over the body...
-**Dongbaek:** Even if this is my own heart-wrenching path, understood by no one...
-**Dongbaek** (*Effloresced E.G.O::Spicebush*): I'll still leave behind a morrow, strong and fertile like fallen petals.
+**Dongbaek** (*Sojusz Wyzwolenia Techniki*): Khe… khe…
+**Outis:** Krwioplucie. Pomyślny znak.
+**Faust:** Choćby raz po raz ćwiczyli z pomocą Tłumienia Qliphoth, nadużywanie E.G.O i tak doprowadzi ciało użytkownika do granic wytrzymałości.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Oddasz już Złotą Gałąź, Dongbaek?
+**Dongrang:** Obiecałem ją tutejszym gościom w jakiejś, jak jej tam, strasznie zawiłej umowie, z kilkoma pieczątkami i w ogóle… więc nie mogę się wycofać.
+**Dongbaek:** Chełpisz się… własną ignorancją… nadal…
+**Dongrang:** A ty jesteś słaba. Nadal.
+**Dongrang:** Nawet z E.G.O Lobotomy Corporation to poniżej moich oczekiwań, Dongbaek.
+**Dongrang:** A poza tym… nie zdążyłem ci nawet przedstawić techniki, którą sam stworzyłem. Wiesz co? Dawno tego nie robiliśmy, może urządzimy znowu wieczorek recytacji techniki?
+**Spiker** (*K Corp.*): Przesłano dzisiejszą paszę audiowizualną.
+**Dongrang:** No to powiedz mi, Dongbaek…
+**Dongrang:** jak bardzo jeszcze może urosnąć twoja rozpacz?
+**Uciekający obywatel** (*Gniazdo K Corp.*): Aaaaaa!! Ratunku!!!
+**Ishmael:** Co to za dźwięki?
+**Gregor:** To nagranie, które drony zrobiły, kiedy na środku ulicy walczyliśmy z Anomalią…
+**Dongrang:** Dostałem twojego maila z pogróżkami, Dongbaek. Że jeśli nie powiem nic o Osobliwości, wypuścisz Anomalię na środek ulicy.
+**Dongrang:** Wiedziałem, że od dawna lubisz ostre akcje… ale nie sądziłem, że naprawdę to zrobisz.
+**Dongrang:** Oczywiście… łez popłynęło przez to znacznie więcej. Dzięki tobie.
+**Dongbaek:** Nie… wcale nie zamierzałam jej wypuszczać. Sama w końcu uciekła. Bo ty zignorowałeś moje ostrzeżenie…
+**Dongrang:** Gdybym wtedy zareagował, przyznałbym, że nasze laboratorium na własną rękę eksperymentowało na Anomaliach.
+**Dongrang:** Całe szczęście, że nasi kontrahenci akurat zatrzymali się w pobliżu Gniazda.
+**Ishmael:** Czyli nawet to, że trafimy na zbiegłą Anomalię, było częścią pana planu?
+**Dongrang:** To był raczej eksperyment niż plan. Brałem pod uwagę możliwość porażki, ale miałem podstawy sądzić, że państwo sobie poradzą.
+**Dongrang:** Obserwuję państwa dłużej, niż mogłoby się wydawać.
+**Dongrang:** Mówiłem przecież, prawda?
+**Dongrang:** Że jestem… waszym wielbicielem.
+**Kromer** (*Nagel und Hammer*): Nie, Sinclair! Zawsze tak było… to ja tu dzierżę…!
+**Sinclair:** Czemu to… Nie chcę na to patrzeć…
+**Dongrang:** Wtedy też mieliśmy rekordowy poziom łez. Można powiedzieć, że walnie przyczyniło się to do zdobycia tytułu Najlepszego.
+**Dongrang:** Pracownicy pewnego działu N Corp. może nie błyszczeli w rozmowie, ale to dzięki nim zdobyliśmy świeżą paszę audiowizualną.
+**Rodion:** Czyli… to, że N Corp. mogła zrobić coś tak okrutnego w dzielnicy mieszkalnej Gniazda K Corp.…
+**Meursault:** Na tym polegał układ.
+**Dongrang:** Ktoś chyba kiedyś powiedział, że Szyba brata Young-jiego jest nowatorska, ale zbyt ogromna, by nią swobodnie władać, i że byle prostaki jak ja nie powinni jej nawet tykać.
+**Dongbaek:** …
+**Dongrang:** A, Dongbaek. To byłaś ty?
+**Dongbaek:** Co… to…
+**Dongrang:** Łez, choćby lały się i lały, zawsze było za mało.
+**Dongrang:** Nic dziwnego: wystarczy się rozejrzeć, tylu tu ludzi cierpi.
+**Dongrang:** Więc oni płaczą za nas.
+**Dongrang:** Nie mając nawet kiedy zamknąć oczu.
+**Yi Sang** (*Koło Dziewięciu*): Wprowadziłem jedynie drobną zmianę do techniki brata Young-jiego.
+**Yi Sang:** Chciałem, by odbijała każdą możliwość taką, jaka jest.
+**Yi Sang:** Dlatego zastanawiam się, czy nie nazwać tego…
+**Yi Sang:** “Lustrem”.
+**Yi Sang:** Pragnę, by stało się… zabawą, przy której będziemy się śmiać jeszcze więcej.
+**Dongbaek** (*Koło Dziewięciu*): To przez to nie było cię ostatnio widać? Szukałeś tego?
+**Dongbaek:** Dongrang, czemu się tak śmiejesz?
+**Dongrang** (*Koło Dziewięciu*): Oczy ci błyszczą jak nie wiem co, a mówisz tak zjadliwie. No zabawne.
+**Dongbaek:** Yi Sang, przekażesz temu tu, żeby był cicho?
+**Dongrang:** A ty schowasz tę minę dziecka, które pierwszy raz w życiu jadło lody?
+Usta, które nie mogą powstrzymać śmiechu.
+Okrzyki, które wyrywa zdumienie.
+Uśmiechy posyłane sobie nawzajem.
+Źrenice lśniące jaśniej niż gwiazdy.
+Czysta radość… którą czuli wszyscy.
+I pragnienie, by to wszystko…
+było po prostu zabawą.
+**???:** Bądź cicho.
+**???:** Ty po prostu… żyj dalej tak jak dotąd. Jakby nic się nie stało.
+**Dongbaek:** Szyba… nie powstała… do takich obrzydliwych rzeczy…
+**Dongrang:** To ważna chwila. Bez brzydkich słów, proszę.
+**Dongrang:** I sam wiem. Brat Young-ji na pewno by mnie za to zbeształ.
+**Dongrang:** Ach, ale wiesz co? Minęły czasy, kiedy bawiliśmy się technicznymi zabawkami i co chwila wiwatowaliśmy. Teraz i ludzi brakuje, więc oklaski nie będą już tak głośne jak kiedyś.
+**Dongbaek:** …
+**Dongrang:** Ty po prostu nie umiesz zapomnieć. Prawda?
+**Dongrang:** Na zewnątrz wielkie słowa, ohyda techniki i tak dalej… ale to przecież pretekst doklejony później, żeby podburzyć ludzi. Żeby osiągnąć swój cel.
+**Dongrang:** Skoro ty, która chcesz zgładzić ohydę techniki, sama robisz się równie ohydna.
+**Dongrang:** To, że przejęliście akurat filię Lobotomy, w której prowadziłem badania…
+**Dongrang:** Podwładnym powiedziałaś, że chodzi o zbadanie Osobliwości, ale wywęszyłaś, że są tam ukryte techniki, których można użyć jako broni, jak E.G.O, prawda?
+**Dongrang:** Ciekawe, kto dostarczył ci tak cennych informacji. Shrenne raczej o tym nie wiedziała. Zagramy w dwadzieścia pytań, to powiesz?
+**Dongbaek:** Nie gadaj, jakbyś wszystko wiedział. Ta twoja maniera… od zawsze mnie wkurzała…
+**Dongrang:** Ha, ha, to poudaję, że wiem, jeszcze w jednej sprawie.
+**Dongrang:** Kiedy zajrzeliśmy przez Szybę brata Young-jiego… i kiedy podejrzeliśmy światy odbite w Lustrze Yi Sanga…
+**Dongrang:** poczuliśmy uniesienie i rozłam, po których nie było już powrotu do tego, co było.
+**Dongbaek:** …
+**Dongbaek:** Odkąd powstała Szyba…
+**Dongbaek:** zaczęły się zlatywać, jedna przez drugą, najróżniejsze grupy interesów.
+**Dongbaek:** Tak… myślimy, że sami… odeszliśmy z Koła Dziewięciu… ale…
+**Dongbaek:** wszyscy przecież wiemy… że tak naprawdę rozszarpano nas na strzępy i rozrzucono…
+**Dongbaek:** I że przyczyna tkwiła wśród nas…
+**Dongrang:** Dongbaek, nawet jeśli wrzucisz moją technikę do spalarki pojęć, do tamtych niewinnych czasów nie wrócimy. Wiesz o tym, prawda?
+**Dongrang:** Hmm… Wiesz, a mimo to… nie potrafisz porzucić obsesji…
+**Dongbaek:** …
+**Dongrang:** Aha, rozumiem.
+**Dongrang:** Jeśli ktoś kiedyś na nowo odkryje spalone techniki…
+**Dongrang:** chciałaś, żeby jacyś bezimienni ludzie z innymi marzeniami… poczuli to samo uniesienie.
+**Dongrang:** Skoro my nie możemy wrócić do przeszłości…
+**Dongrang:** to stworzyć przeszłość na nowo i przekazać ją dalej.
+**Dongrang:** Ojej, jaki świeży i uroczy pomysł, Dongbaek.
+**Sinclair:** P-pani Dongbaek… pani ciało…
+Dongbaek mamrotała, patrząc w pustkę. Jakby z kimś rozmawiała.
+**Dongbaek:** Tak… znowu… głęboko… zakopać to w piasku…
+**Dongbaek:** dla kogoś… kto kiedyś to znajdzie…
+**Dongbaek:** Bo nie odkryliśmy… tej techniki dlatego, że zasługiwaliśmy na nią bardziej niż inni…
+**Dongbaek:** Masz rację, pewnie oszukiwałam siebie i wszystkich, i forsowałam to, czego sama chciałam… Po prostu… ziemia, którą kopaliśmy… była żyzna…
+**Dongrang:** Przykro mi to słyszeć. Udajesz, że nie widzisz naszego trudu? Że żeby uprawić tę ziemię, przegapiliśmy kwitnienie kwiatów i tylko machaliśmy motyką?
+**Dongrang:** Byliśmy wtedy żółtodziobami, którzy nie znali świata, a ta chwila, której nie umiesz zapomnieć, to tylko upiększone mgnienie.
+**Dongrang:** Ale czy wiedzieli o tym twoi towarzysze, którzy oddali życie?
+**Dongrang:** Że wykrzykiwałaś szczytne hasła tylko po to, żeby ich zwerbować. Że to były obłoki wiszące w próżni.
+**Dongbaek:** Nie… ale… dopiero teraz naprawdę rozumiem siebie. Więc czy to nie ja sama, własnymi rękami, powinnam przykryć wszystko ziemią i zasadzić kiełek?
+**Dongbaek:** Pąk zwiądł… a nasze owoce dawno już uschły…
+**Dongbaek:** Trzeba znowu przysypać je ziemią… by zawiązały się inne owoce…
+**Rodion:** Ej… można ją tak zostawić?
+**Rodion:** Przecież wiecie… jak się używa E.G.O, głowa nie działa normalnie…
+**Heathcliff:** Ej… robisz to specjalnie…? Prowokujesz ją, ile wlezie…
+**Outis:** aż w końcu sama się złamie…
+**Dongbaek:** …tym razem do niewinnych czasów, już bez nas.
+**Dongrang:** Ach, niewinność…
+**Dongrang:** Nie ma słowa bardziej wstydliwego niż niewinność.
+**Heathcliff:** Ej, ogarnij się!
+**Dongrang:** Wtedy i teraz tylko ja umiem tak namieszać ci w głowie, prawda?
+**Dongbaek:** Nie, czuję, że mój umysł jeszcze nigdy tak nie rozkwitł.
+**Dongbaek:** Zawsze chciałam być pąkiem, który zaraz pęknie i rozkwitnie.
+**Dongbaek:** Spowita wonią od stóp do głów…
+**Dongbaek:** Nawet jeśli to bolesna droga, tylko moja, której nikt nie zrozumie…
+**Dongbaek** (*Rozkwitłe E.G.O::Kamelia*): zostawię po sobie jutro, gęste i żyzne jak opadłe płatki.
 
 *— Po walce —*
 
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Why don't we look at it this way?
-**Dongrang:** Did you know that a new League of Nine has been formed in N Corp?
-**Dongbaek** (*Technology Liberation Alliance*): ……
-**Dongrang:** They seem to be recruiting the old members and their technologies, similar to what you tried to do.
-**Dongrang:** Though, it looks like they're trying to erase that past, rather.
-**Dongrang:** This is purely conjecture, but we're all doomed to die at the hands of our dear fellow Gubo and be taxidermied, one after another.
-**Dongrang:** All I did was bring that predetermined death a bit earlier.
-**Dongrang:** Besides... You've gone too far for our past friendship to forgive, Dongbaek.
-**Dongrang:** Ahh~ I was looking forward to the staff dinner tomorrow, I really was.
-**Dongrang:** Come on, then... It's time you ceased the bloom, Dongbaek.
-With the Golden Bough in hand, Dongrang stabs Dongbaek without hesitation.
-**Yi Sang:** But why…
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): A gdyby tak spojrzeć na to inaczej?
+**Dongrang:** Wiesz, że w N Corp. powstało nowe Koło Dziewięciu?
+**Dongbaek** (*Rozkwitłe E.G.O::Kamelia*): …
+**Dongrang:** Podobno zbierają tam dawne techniki i ludzi, trochę tak, jak ty próbowałaś.
+**Dongrang:** Choć może raczej chcą wymazać tamte czasy.
+**Dongrang:** Więc, to tylko moje zdanie, ale i tak jesteśmy skazani na to, że Gubo, nasz drogi przyjaciel, zabije nas po kolei i wypcha.
+**Dongrang:** Ja tylko przyspieszyłem tę chwilę.
+**Dongrang:** A poza tym… posunęłaś się za daleko, Dongbaek, żeby dawna przyjaźń mogła wszystko przykryć.
+**Dongrang:** Ach~ A tak się cieszyłem na jutrzejszą firmową kolację.
+**Dongrang:** No… dość już tego kwitnienia, Dongbaek.
+Dongrang chwyta Złotą Gałąź i bez wahania przebija nią Dongbaek.
+**Yi Sang:** Czemu…
 **Dongrang:** … … …
-**Dongbaek:** ……
-**Dongrang:** I could state many reasons, but... right, let's say this is my parting act of compassion.
-**Dongbaek:** ...I knew I'd have to wilt when the time came, but...
-**Dongbaek:** I... always...
-**Dongbaek:** Wished to be a bud... soon to bloom, bearing the scent within...
-**Dongbaek:** Like you, Yi Sang... How you dreamed... of flying...
-**Dongbaek:** Like that... I just... wanted to be buried... under a piquant scent of flowers... with you all...
-**Announcer** (*K Corp.*): New feed has been added.
-Soon, the screen is filled with yellow petals.
-**Yi Sang:** ……
-**Dongbaek** (*League of Nine Littérateurs*): Thank you, Yi Sang. For showing me such a moment.
-**Dongbaek:** I would dedicate my entire life to repay you for this favor...
-**Dongrang** (*League of Nine Littérateurs*): Hey, Yi Sang, what say you to setting up a lab with me? I get the feeling every day spent with you will be a fun one.
-**Young-ji** (*League of Nine Littérateurs*): Amazing, Yi Sang. Unlike me, you attempted to reflect the true image in all its uprightness.
-**Young-ji:** The images don't overlap... They aren't blurry or shaky.
-**Gubo** (*League of Nine Littérateurs*): Yi Sang, you're too lax.
-**Gubo:** Why on earth would you leave it as a plaything when it can be so much more?
-**???:** Be still.
-**???:** Just be still, and do nothing more than breathe.
-**???:** For now, that's how you must live.
-**???:** You cannot fly.
-**Gubo** (*???*): The League has fallen apart! We have to leave this place.
-**Gubo:** Yi Sang, you will come with me.
-**Gubo:** You can close your eyes if you so wish. Since you're too faint-hearted, I'll see ahead in your stead.
-**Dongrang:** What are you thinking?
-**Yi Sang:** ……
-**Yi Sang:** Nothing.
-And the scent of the grave was in full bloom.
+**Dongbaek:** …
+**Dongrang:** Mógłbym podać wiele powodów, ale… tak, to mój ostatni akt miłosierdzia.
+**Dongbaek:** …Wiedziałam, że kiedy przyjdzie czas, będę musiała zwiędnąć, ale…
+**Dongbaek:** ja… zawsze…
+**Dongbaek:** chciałam być… pąkiem, który zaraz rozkwitnie… z wonią zamkniętą w środku…
+**Dongbaek:** Tak jak ty, Yi Sang… śniłeś… o lataniu…
+**Dongbaek:** tak i ja… chciałam tylko… razem z wami… zapaść się bez śladu… w ostrą woń kwiatów…
+**Spiker** (*K Corp.*): Dodano nową paszę.
+Wkrótce ekran wypełniają żółte płatki.
+**Yi Sang:** …
+**Dongbaek** (*Koło Dziewięciu*): Dziękuję, Yi Sang. Że pokazałeś mi taką chwilę.
+**Dongbaek:** Chciałabym ci się odwdzięczyć choćby wszystkim, co mam…
+**Dongrang** (*Koło Dziewięciu*): Yi Sang, nie myślałeś, żeby kiedyś założyć ze mną własne laboratorium? Coś mi mówi, że każdy dzień byłby zabawny.
+**Young-ji** (*Koło Dziewięciu*): Wspaniałe, Yi Sang. W przeciwieństwie do mnie chciałeś odbić prawdziwy obraz, prosto i wiernie.
+**Young-ji:** Nic się nie nakłada… ani nie rozmywa, ani nie drży.
+**Gubo** (*Koło Dziewięciu*): Yi Sang, jesteś zbyt miękki.
+**Gubo:** Czemuż, u licha, trzymasz to tylko dla zabawy?
+**???:** Spokojnie.
+**???:** Po prostu leż spokojnie i tylko oddychaj.
+**???:** Na razie tak musisz żyć.
+**???:** Nie umiesz latać.
+**Gubo** (*???*): Koło Dziewięciu rozpadło się w drobny mak! Musimy stąd odejść.
+**Gubo:** Yi Sang, ty idziesz ze mną.
+**Gubo:** Jeśli chcesz, możesz zamknąć oczy. Jesteś zbyt miękki, więc to ja będę patrzył za ciebie na krok do przodu.
+**Dongrang:** O czym myślisz?
+**Yi Sang:** …
+**Yi Sang:** O niczym.
+I rozkwitła woń mogiły.
 
 ### Etap 4-49 · Nic
 
-*Miejsce: Przebudowane Laboratorium K Corp.*
+*Miejsce: Przestawione Laboratorium K Corp.*
 
-> Złota Gałąź, która przebiła Dongbaek, rozbłysła oślepiającym światłem i zgasła. Chwilę później przestrzeń budynku K Corp. wokół nas zaczęła się wykrzywiać i przeobrażać. Co się dzieje?
+> Ze Złotej Gałęzi, którą przebito Dongbaek, rozbłysło intensywne złote światło i zgasło. Wkrótce budynek K Corp., w którym byliśmy, zaczął się gnieść i wykrzywiać. Co się dzieje?
 
 *— Przed walką —*
 
-Ah, and so...
-Am I still a 'nothing'?
+Ach, a zatem…
+czyżbym wciąż był “niczym”?
 
-#### Reconstructing K Corp. Laboratory
+#### Przebudowujące się Laboratorium K Corp.
 
-As the intense golden glow fades, the space begins to twist and morph.
-**Ishmael:** Did the Golden Bough have the power to do this? I don't think we've even entered the fathoms of ego yet... Was it capable of warping the real world?
-**Faust:** Excitement or questions over matters related to the Golden Boughs have little meaning.
-**Faust:** To you, and to Faust... All of us would be the very first witnesses to what is happening before our eyes.
-**Faust:** It would be statistically sound to assume that we will continue to witness previously unseen events in the future.
-**Ishmael:** I suppose you're right... I mean, look at that...
-Unable to properly articulate her words any further, Ishmael pointed a finger instead.
-**Ishmael:** Even the dead... are coming back...
-Bodies that have been devoid of life for a while begin to rise.
-Their organs or body parts were severely damaged; this could only be described as 'resurrection'.
-**Gregor:** Huh, I've seen some stuff, but bringing people back from the dead... sounds too implausible. Even K Corp's HP ampules couldn't do this much, right?
-**Outis:** It's unlikely that there was absolutely no technology or Singularity capable of complete revival at some point.
-**Outis:** However, if such technology did exist... I, for one, haven't heard of it once even during war.
-**Outis:** That can only mean... it's not a kind of technology allowed to prosper in the City. ...If I had to guess, the Head might...
-**Faust:** Indeed. It may well be an act of taboo as established by the Head.
-**Faust:** It's completely different from Limbus Company's case, where we can experience revival by synchronizing with Dante.
-**Meursault:** It's different, and wrong.
-**Meursault:** Theirs is not a complete restoration, unlike our case. They're merely...
-**Meursault:** Animated. That is all. They appear to lack consciousness and reason.
-**Gregor:** Seems that way... In other words, I guess it would only count as a taboo if both the mind and body are recovered.
-**Faust:** ……
+Ostry złoty blask gaśnie, a przestrzeń zaczyna się marszczyć i wykrzywiać.
+**Ishmael:** Złota Gałąź ma nawet taką moc? Chyba jeszcze nie weszliśmy do Głębi Jaźni… a ona potrafi przekształcić nawet istniejącą przestrzeń?
+**Faust:** Okazywanie zdumienia i zadawanie pytań przy każdym zjawisku związanym ze Złotymi Gałęziami nie ma sensu.
+**Faust:** Zarówno dla państwa, jak i dla Faust… to, co dzieje się teraz na naszych oczach, jest czymś, czego wszyscy jesteśmy pierwszymi świadkami.
+**Faust:** Rachunek prawdopodobieństwa podpowiada, że i dalej będą się działy rzeczy, których nikt nie zna.
+**Ishmael:** No właśnie… przecież tam…
+Ishmael nie zdołała wydobyć z siebie słowa, więc tylko wskazała palcem gdzieś w dal.
+**Ishmael:** Że aż wskrzesza umarłych…
+Ciała martwe od dłuższego czasu chwiejnie dźwigają się z ziemi.
+Większość z nich miała zniszczone narządy i ciała, więc zjawisko to można nazwać tylko “powrotem do życia”.
+**Gregor:** Ha, ale żeby wskrzeszać umarłych… to już przecież brednie. Podobno nawet ampułki HP K Corp. tego nie potrafią?
+**Outis:** Trudno przypuszczać, by nigdy nie istniała technika czy Osobliwość zdolna w pełni wskrzesić zmarłego.
+**Outis:** Ale o takiej technice… nie słyszałam nawet w czasie wojny.
+**Outis:** A zatem… to technika, która nie może się szerzyć w Mieście. …Ta sytuacja zapewne… Głowa…
+**Faust:** Tak. Możliwe, że narusza nawet Tabu ustanowione przez Głowę.
+**Faust:** To zupełnie co innego niż w Limbus Company… niż w przypadku nas, którzy doświadczamy wskrzeszenia dzięki synchronizacji z Dantem.
+**Meursault:** Inne. I niewłaściwe.
+**Meursault:** W odróżnieniu od nas to nie jest pełna regeneracja. Oni po prostu…
+**Meursault:** Po prostu żyją i nic ponadto. Nie widać u nich świadomości ani rozumu.
+**Gregor:** Czyli… na odwrót, dopiero wskrzeszenie i jaźni, i ciała… mogłoby naruszać Tabu Głowy, co?
+**Faust:** …
 
 ### Etap 4-51 · Więź
 
-*Miejsce: Przebudowane Laboratorium K Corp.*
+*Miejsce: Przestawione Laboratorium K Corp.*
 
-> Członkowie Sojuszu Wyzwolenia Technologii, których mieliśmy za martwych, ruszyli na nas do ataku. W nieustannie przebudowującej się przestrzeni idziemy dalej śladem pobliskiej Złotej Gałęzi.
+> Atakują nas członkowie Sojuszu, którzy z całą pewnością nie żyli. W przestawiającej się przestrzeni wciąż idziemy naprzód, szukając Złotej Gałęzi, która jest gdzieś niedaleko.
 
 *— Przed walką —*
 
-#### Reconstructing K Corp. Laboratory
+#### Przebudowujące się Laboratorium K Corp.
 
-When I took a closer look at the revived foes after the battle, I could see a liquid of a familiar hue flowing from their eyes.
-**Revived? Liberation Alliance Member** (*Technology Liberation Alliance*): Unh... Ahheahii...
-**Faust:** Dante, do you feel the Golden Bough's presence nearby?
-**Faust:** Last time I saw, the Golden Bough was lodged into Dongbaek's body...
-**Dante:** But it can't be too far away, I'm sure of it. I can feel it...
-**Sinclair:** Ah, I don't see Dongrang, either.
-**Faust:** He's likely to be in the same location as the deceased Dongbaek.
-**Sinclair:** Until now... we've experienced the fathoms of ego at the same time. I guess it's thanks to Dante's particular... affinity, if that makes sense...?
-**Heathcliff:** The hell are you talking about. Affinity?
-**Faust:** Do you mean the chains binding us?
-**Sinclair:** Yeah... This is one of their influences, right?
-**Sinclair:** Then, what will happen if someone like Dongrang gets to the fathoms?
-**Don Quixote:** Fret not, for we shall find out from now on!
-**Don Quixote:** Let us vanquish the foes ahead for now!
+Po walce przyjrzałem im się dokładniej i zobaczyłem, że z oczu sączy im się płyn znajomej barwy.
+**Ożywiony? Członek Sojuszu Wyzwolenia** (*Sojusz Wyzwolenia Techniki*): Uuu… aaa-yyy…
+**Faust:** Dante, czuje pan w pobliżu Złotą Gałąź?
+**Faust:** Złota Gałąź tkwiła w ciele owej Dongbaek, ale…
+**Dante:** Pewnie przez to, że przestrzeń się zmieniła… nigdzie nie widać zwłok.
+**Dante:** Ale na pewno są niedaleko. Czuję to…
+**Sinclair:** A, pana Dongranga też nie widać.
+**Faust:** Najpewniej jest tam, gdzie martwa Dongbaek.
+**Sinclair:** Do tej pory my… doświadczaliśmy Głębi Jaźni wszyscy naraz. Pewnie dzięki tej… zażyłości z panem Dantem, czy jak to nazwać…?
+**Heathcliff:** Co ty za bzdury gadasz. Zażyłość?
+**Faust:** Ma pan na myśli więź?
+**Sinclair:** Tak… to był jeden z jej skutków, prawda?
+**Sinclair:** To co się stanie, jeśli ktoś taki jak pan Dongrang dotrze do Głębi Jaźni?
+**Don Quixote:** Ależ to właśnie pójdziemy sprawdzić!
+**Don Quixote:** Wpierw rozprawmyż się z tamtymi!
 
-### Etap 4-54 · Krąg Dziewięciu we Wspomnieniach
+### Etap 4-54 · Koło Dziewięciu we wspomnieniach
 
 *Miejsce: Laboratorium K Corp.*
 
-> Członkowie Sojuszu Wyzwolenia Technologii, których mieliśmy za martwych, ruszyli na nas do ataku. W nieustannie przebudowującej się przestrzeni idziemy dalej śladem pobliskiej Złotej Gałęzi.
+> Atakują nas członkowie Sojuszu, którzy z całą pewnością nie żyli. W przestawiającej się przestrzeni wciąż idziemy naprzód, szukając Złotej Gałęzi, która jest gdzieś niedaleko.
 
 *— Przed walką —*
 
-#### Reconstructing K Corp. Laboratory
+#### Przebudowujące się Laboratorium K Corp.
 
-As we approached the center of the Golden Bough's resonance, I noticed scattering piles of yellow.
-With the twisting space, petals were wavering.
-**Sinclair:** So the fathoms of Yi Sang's ego are over there...
-**Dante:** Come on, let's get in.
-**Yi Sang:** ……
+Im bliżej podchodziliśmy do miejsca, w którym rezonowała Złota Gałąź, tym wyraźniej widziałem wirujące żółte kłęby.
+Przestrzeń, płatki, wszystko falowało.
+**Sinclair:** Tam dalej jest Głębia Jaźni pana Yi Sanga…
+**Dante:** No, wchodzimy.
+**Yi Sang:** …
 
 #### ???
 
-**???:** Wow, I sure didn't expect I'd be back here. Is this thanks to the Golden Bough? Or is it you, Yi Sang?
-When we got there, Dongrang greeted us merrily.
-**Rodion:** How cozy... What place was this, Yi Sang?
-**Yi Sang:** The only place where I may breathe... That's what this was.
-**Dante:** ...There are stacks of paper on the desk.
-**Rodion:** Aha... Yes, you see, usually...
-**Rodion:** These are placed for visitors like us to read.
-**Yi Sang:** ……
-Yi Sang quietly picks up a stack. I couldn't begin to imagine what thoughts his face may have suggested as he silently read the letters on them.
-**Yi Sang:** A letter, I had written once... And its structure... follows that of a play's script.
-**Meursault:** It's then reasonable to assume that each actor in the play was provided with one.
-**Yi Sang:** If so... This may well have been a stage awaiting our arrival, rather than a simple emptiness.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): From the looks of it... We'll have to read out this script, right?
-**Dongrang:** Maybe Dongbaek might just come, Yi Sang.
-**Dongrang:** If Dongbaek got to this... space before she died... Haha, I'm not sure what I should call this.
-**Dongrang:** Anyway, if the entrance opened while she was alive... Her consciousness might have been wrapped up in this, as ours were.
-**Yi Sang:** ...For what reason did you stab Dongbaek?
-**Dongrang:** She hesitated a little too much... What, did you want this kind of eulogy from me?
-**Yi Sang:** ...The reason, I'll hear it.
-**Dongrang:** No, it's really... You knew as well, Yi Sang. In that state, Dongbaek's death was imminent... Her life would've painfully scattered away if I let her be.
-**Dongrang:** That's why you can't lash out at me, despite the anger boiling inside you. It wouldn't have made much of a difference.
-**Faust:** This time, the fathoms of ego... might present themselves differently from the previous ones.
-**Faust:** The fathoms of ego are places or images of someone's mind made manifest.
-**Faust:** It releases a powerful and complex energy... It might draw in people other than the Sinners, like those deeply related to Yi Sang in this case.
-**Heathcliff:** ...That so? To put it bluntly... It dragged in a bunch of clowns to act on stage, is that right?
-**Faust:** Although this is merely a guess... Yes, I suppose that's about right. We'll have to do our best with our given roles.
-**Ryōshū:** ...And if we don't?
-**Faust:** The image displayed by the fathoms of ego will go awry... ultimately preventing our access to the Golden Bough. We must reenact the original's—in other words, Yi Sang's—actual memories as closely as possible.
-**Heathcliff:** Alright, I got that clear enough. So...
-**Heathcliff:** What the-?! I almost jumped out of my skin!
-**Yi Sang:** I had people who accompanied me, either by caprice, coincidence... or fate.
-**Dongrang:** What a fascinating line.
-**Dongbaek** (*League of Nine Littérateurs*): ...Why did you stand in front of the door like a dork?
-**Heathcliff:** ...What did you call me? Wait... Aren't you the one that just...
-**Dongbaek:** What are you staring at my face for, like you were looking at a dead person? Why, do I look cool?
-**Sinclair:** S-She's right, Gap-ryong, don't act like such a country bumpkin. Do you want your mannerisms to match your name?
-**Heathcliff:** ...? The hell are you saying now... What is it?
-**Sinclair:** (Eep, I'm just reading from the script, Mr. Heathcliff. The script...! That's just what mine says.)
-**Dongbaek:** What are you whispering like that?
-**Dongrang:** You know, Dongbaek. Gap-ryong was thinking back to how we all managed to gather here at T Corp.
-**Heathcliff:** That really bugs me... Oi, don't call me by that name.
-**Dongrang:** Good acting. The real Gap-ryong always used to ask us not to call him by his name, too.
-**Outis:** ……
-**Yi Sang:** It is now your turn to speak, Sang-heo.
-**Outis:** Ahem.
-**Outis:** Ah... So...
-**Outis:** As one might know, our hometown, S Corp's district, was going through a turbulent time, many things breaking and changing.
-**Outis:** Because of daydreaming higher-ups who tell sweet-sounding words with no substance and corrupt officials squeezing the people, the public's lives and economy teetered and twisted more and more each day...
-**Outis:** With no guarantees of arrangements between Wings or positions to apply for, researchers like us who pursued the studies of knowledge struggle to find even a simple bolt to help ourselves.
-**Outis:** That was when Brother Young-ji brought us together.
-**Dongrang:** Ah... I was the one who called Yi Sang and Dongbaek. We grew up in the same town.
-**Outis:** ...Right, Brother Young-ji and Dongrang brought us together.
-**Hong Lu:** There, I suggested:
-**Hong Lu:** The Wing called T Corp. is seeing remarkable technological growth nowadays, generously backing inventions of machines and technology.
-**Hong Lu:** So it should be no problem at all to get any part we need; there, all the people invent for a living.
-**Hong Lu:** So, the like-minded ones defected to the district empty-handed, risking everything.
-**Meursault:** As everyone wished... We were free to continue our research here.
-**Meursault:** Even though we had to yield the colors in them, making it so they didn't outwardly shine.
-As Meursault, or the League of Nine Littérateurs member he played, pointed out... I couldn't see any color in this place.
-Even the flower just outside the window was devoid of color, waving like a turbid blur.
-**Faust:** In T Corp's district, having colors is a kind of privilege.
-**Sinclair:** They take away colors?
-**Ishmael:** Colors establish identity. There are few better ways to rob one of uniqueness than this. Isn't that right?
-**Faust:** For sure.
-**Heathcliff:** ...And colors are some of the few little things the poor could normally have.
-**Sinclair:** ……
-**Dongbaek:** Hey, Aneung, are you gonna keep chatting away?
-**Dongbaek:** The conference is today. Watch, I've made a vibrant amusement.
-**Dongbaek:** Look. It blows up better than before, doesn't it?
-**Ishmael:** I have to wonder what is up with your obsession with explosives... I mean, fireworks, Dongbaek...
-**Dongbaek:** Here, you can't see stars in the night sky thanks to blinding lights and smokestacks filling the air. The stars were so pretty in my hometown, it was fun watching them together.
-**Dongbaek:** What's more, there's no color here. Where we were, we could at least see the colors of flowers.
-**Dongbaek:** So... I wanted to bring it back in some way.
-**Dongbaek:** Look. Even if it's all black and white, you can still see it, right?
-**Dongbaek:** Fire makes such a warm color.
-**Dongrang:** I'm a bit embarrassed. I don't have anything to show off for now.
-**Dongbaek:** Is that really something to admit so merrily?
-**Dongrang:** Haha, treating injured animals on the streets took much of my time.
-**Dongrang:** I couldn't leave them be. They reminded me of the yellow calf I left behind in my hometown.
-**Dongbaek:** It used to like you so much. I don't get what it saw in you.
-**Dongrang:** It was abandoned by its mother. Seeking warmth to lean on is an instinct all living beings have.
-**Dongbaek:** Well, by now, I guess it... has offspring?
-**Dongrang:** Hm, probably not. That calf was male.
-**Dongbaek:** ……
-**Revived? Liberation Alliance Member** (*Technology Liberation Alliance*): Agh... Urrgiahh...
+**???:** Ojej, naprawdę nie sądziłem, że jeszcze tu wrócę. To przez tę całą Złotą Gałąź? A może dzięki tobie, Yi Sang?
+Tam czekał już Dongrang i radośnie nas witał.
+**Rodion:** Przytulnie tu… Co to było za miejsce, Yi Sang?
+**Yi Sang:** Jedyne miejsce, w którym mogłem oddychać… ot, co.
+**Dante:** …Na biurku leżą kartki.
+**Rodion:** Aha… No, zwykle takie rzeczy
+**Rodion:** zostawia się, żeby goście tacy jak my je przeczytali.
+**Yi Sang:** …
+Yi Sang bez słowa podnosi plik. Nie sposób odgadnąć, co myśli, gdy w milczeniu przebiega wzrokiem litery.
+**Yi Sang:** List, który kiedyś napisałem… A forma… scenariusz sztuki, jak widzę.
+**Meursault:** W takim razie należy przyjąć, że rozdano tyle egzemplarzy, ilu jest aktorów.
+**Yi Sang:** Jeśli tak… to nie pustka tu panuje, lecz oczekiwanie.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Sądząc po atmosferze… chyba będziemy musieli to odczytać na głos, co?
+**Dongrang:** Może przyjdzie Dongbaek, Yi Sang.
+**Dongrang:** Jeśli Dongbaek tuż przed śmiercią tę przestrzeń… ha, ha, sam nie wiem, jak to nazwać.
+**Dongrang:** W każdym razie, jeśli otworzyło się wejście do tej przestrzeni… świadomość Dongbaek też mogła zostać w nią wciągnięta, tak jak my.
+**Yi Sang:** …Z jakiej przyczyny przebiłeś Dongbaek?
+**Dongrang:** Za bardzo się guzdrała… No co, potrzebujesz ode mnie słów na pożegnanie?
+**Yi Sang:** …Przyczynę. Mów.
+**Dongrang:** No… przecież też wiedziałeś, Yi Sang. Że w takim stanie Dongbaek zaraz by umarła… i to w męczarniach, rozsypując się jak przekwitłe kwiecie.
+**Dongrang:** Dlatego dusisz w sobie gniew i nie możesz go na mnie wylać. I tak wyszłoby na to samo.
+**Faust:** Tym razem Głębia Jaźni… najwyraźniej objawi się inaczej niż dotąd.
+**Faust:** Głębia Jaźni to miejsce albo kształt, w którym urzeczywistnia się czyjś umysł.
+**Faust:** Bije z niej energia tak potężna i złożona, że… może przyciągnąć nie tylko Grzeszników, lecz także osoby głęboko związane z panem Yi Sangiem.
+**Heathcliff:** …Tak? Czyli… ściągnęło tu jakichś błaznów do odgrywania tej marnej szopki. Zgadza się?
+**Faust:** To tylko przypuszczenie… ale tak, chyba tak. Pozostaje nam dać z siebie wszystko, każdy w swojej roli.
+**Ryōshū:** …A jak nie damy rady?
+**Faust:** Kształt, który Głębia Jaźni chce wyrazić, się rozpadnie… i w rezultacie nie dotrzemy do Złotej Gałęzi. To znaczy, że wszystko musi przebiegać możliwie wiernie wobec oryginału, czyli prawdziwych wspomnień pana Yi Sanga.
+**Heathcliff:** Dobra, kapuję w stu procentach. Czyli…
+**Heathcliff:** Co jest?! Mało mi serce nie wyskoczyło!
+**Yi Sang:** Byli tacy, z którymi złączył mnie nagły kaprys, przypadek… albo przeznaczenie.
+**Dongrang:** Ładnie powiedziane.
+**Dongbaek** (*Koło Dziewięciu*): …No właśnie, czemu sterczysz w drzwiach jak cymbał?
+**Heathcliff:** …Co, cymbał? Chwila… przecież ty przed chwilą…
+**Dongbaek:** Czemu się tak gapisz komuś w twarz, jakbyś trupa zobaczył? Co, nagle robię na tobie wrażenie?
+**Sinclair:** T-tak, Gap-ryong, nie zachowuj się jak wieśniak. Chcesz koniecznie dorównać swojemu imieniu?
+**Heathcliff:** …? Co ten gnojek… co jest?
+**Sinclair:** (Ojej, nie, panie Heathcliffie, to scenariusz, scenariusz…! Na mojej kartce tak jest napisane.)
+**Dongbaek:** Co tak szepczecie między sobą?
+**Dongrang:** Widzisz, Dongbaek, Gap-ryong ni stąd, ni zowąd wspomina, jak to się wszyscy zebraliśmy tu, w T Corp.
+**Heathcliff:** Coś mnie to wkurza… Ej, nie mów do mnie tym imieniem.
+**Dongrang:** Świetnie. Gap-ryong też zawsze tak mówił. Żeby nie zwracać się do niego prawdziwym imieniem.
+**Outis:** …
+**Yi Sang:** Teraz twoja kolej, Sang-heo.
+**Outis:** Ekhm.
+**Outis:** Ach… otóż…
+**Outis:** Nasze strony rodzinne. Jak wiadomo, w S Corp. panował zamęt: wiele rzeczy się psuło i zmieniało.
+**Outis:** Przez marzycieli na górze, którzy sypali pięknymi frazesami, i przez skorumpowanych urzędników-zdzierców życie ludzi i gospodarka z dnia na dzień chwiały się i wykrzywiały…
+**Outis:** Nie było żadnych gwarancji, ani umów między Skrzydłami, ani posad, więc badacze tacy jak my, którzy chcieli zgłębiać wiedzę i się uczyć, z trudem zdobywali choćby zwykłą śrubkę.
+**Outis:** Wtedy brat Young-ji zebrał nas razem.
+**Dongrang:** Ach… Yi Sanga i Dongbaek to przecież ja zawołałem. Dorastaliśmy w jednej wsi.
+**Outis:** …Tak, brat Young-ji i Dongrang zebrali nas razem.
+**Hong Lu:** Powiedziałem wtedy,
+**Hong Lu:** że T Corp. to Skrzydło, w którym technika rozwija się teraz w olśniewającym tempie i które hojnie wspiera wynalazców maszyn i technologii.
+**Hong Lu:** Że zdobycie części to tam żaden problem, a wszyscy ludzie żyją tam z wynalazków.
+**Hong Lu:** Dlatego ci, którzy myśleli podobnie, na przekór wszystkim zagrożeniom uciekli tam z gołymi rękami.
+**Meursault:** Zgodnie z życzeniem wszystkich… mogliśmy tu kontynuować badania.
+**Meursault:** Choć musieliśmy oddać barwy, które w sobie nosiły, więc nie widać było żadnego blasku.
+Tak jak mówił Meursault, albo któryś z członków Koła Dziewięciu jego ustami… nie widać tu było żadnych barw.
+Nawet kwiat za oknem, pozbawiony koloru, kołysał się mętnie.
+**Faust:** W T Corp. posiadanie barw to swego rodzaju przywilej.
+**Sinclair:** Odbierają ludziom kolory?
+**Ishmael:** Bo kolor to tożsamość. Nie ma lepszego sposobu, by odebrać komuś wyjątkowość. Prawda?
+**Faust:** Owszem.
+**Heathcliff:** …I do tego to było coś, co miał nawet ten, co nie miał nic.
+**Sinclair:** …
+**Dongbaek:** Ej, Aneung, będziesz tak gadał w nieskończoność?
+**Dongbaek:** Dziś jest Wieczór Romantechniki. Patrzcie, przyniosłam odjazdową zabawkę.
+**Dongbaek:** Zobacz no. Czy nie wybucha ładniej niż poprzednio?
+**Ishmael:** Czemu ty właściwie od zawsze miałaś obsesję na punkcie wybuchów… to znaczy fajerwerków, Dongbaek…
+**Dongbaek:** Tutaj przez światła, przy których noc jest jasna jak dzień, i przez kłęby pary nie widać gwiazd. W naszych stronach gwiazdy były przepiękne i fajnie było razem patrzeć w niebo.
+**Dongbaek:** A do tego nie ma tu kolorów. Tam, skąd przyszliśmy, widziało się przynajmniej kolory kwiatów.
+**Dongbaek:** Dlatego… chcę je zobaczyć choćby tak.
+**Dongbaek:** Popatrz. Nawet bez kolorów to widać, prawda?
+**Dongbaek:** Że ogień ma naprawdę ciepłą barwę.
+**Dongrang:** Głupio mi. Ja jeszcze nie mam żadnej porządnej techniki.
+**Dongbaek:** I mówisz to z takim pogodnym uśmiechem?
+**Dongrang:** Ha, ha, samo leczenie rannych zwierząt z ulicy zajmuje mi cały czas.
+**Dongrang:** Przypomina mi się Płowy, którego zostawiłem w domu, i nie umiem przejść obojętnie.
+**Dongbaek:** Strasznie się do ciebie lepił. Nie wiem, co on w tobie widział.
+**Dongrang:** Bo porzuciła go matka. Szukać kogoś, do kogo można się przytulić i ogrzać, to instynkt każdego stworzenia.
+**Dongbaek:** No, a teraz… pewnie jest już cielna?
+**Dongrang:** Hm, raczej nie. To był byczek.
+**Dongbaek:** …
+**Ożywiony? Członek Sojuszu Wyzwolenia** (*Sojusz Wyzwolenia Techniki*): Ach… uuu-yaaa…
 **Dante:** …!
-**Dongbaek:** Oh, bother... Here we go again.
-**Dongbaek:** Gap-ryong, looks like the bar owner is here to take the tab you owe again. Why don't you go outside and greet them?
-**Heathcliff:** What the, those crooks... How'd they get here?
-**Faust:** The strong resonance of the Golden Bough with Yi Sang is affecting the entire laboratory building.
-**Faust:** They were caught up in it as well, but they have no ties to Yi Sang.
-**Faust:** Since they weren't given any roles in the play... they'll instead try to ruin the stage. It'll only get worse as the fathoms grow unstable.
-**Ishmael:** In other words, we have to be quick with moving the play's plot along.
-**Ishmael:** The more time we spend fooling around like a certain complete oaf instead of reading what the script says, the more enemies will attack us.
-Ishmael began to lightly limber up, cracking her joints.
-**Ishmael:** So let's focus on the foes on deck for now.
+**Dongbaek:** Ech… znowu się zaczyna.
+**Dongbaek:** Gap-ryong, chyba znowu przyszedł karczmarz po twój dług. Może byś wyszedł?
+**Heathcliff:** Co jest, te gnoje… czemu tu za nami przyleźli?
+**Faust:** Przez silny rezonans Złotej Gałęzi z panem Yi Sangiem całe laboratorium K Corp. jest pod wpływem Gałęzi.
+**Faust:** Dlatego tamci też zostali wciągnięci, choć z panem Yi Sangiem nic ich nie łączy.
+**Faust:** Nie dostali żadnej roli… więc będą próbowali to miejsce zniszczyć. Im bardziej niestabilna Głębia Jaźni, tym będzie gorzej.
+**Ishmael:** Czyli musimy szybko popchnąć tu fabułę do przodu.
+**Ishmael:** Im dłużej będziemy się guzdrać jak niektórzy, zamiast czytać, co napisano w scenariuszu, i odstawiać głupie numery, tym więcej wrogów się na nas rzuci.
+Ishmael zaczęła się lekko rozgrzewać, aż strzeliło jej w stawach.
+**Ishmael:** Więc na razie skupmy się na wrogach przed nami.
 
 *— Po walce —*
 
-#### Blossoming League of Nine Littérateurs
+#### Koło Dziewięciu w rozkwicie
 
-**Yi Sang:** I hope you have been well since we conversed last.
-**Yi Sang:** I see flowers bloom outside, and the birds chirp every now and then.
-**Yi Sang:** Though the scents of flowers spread as they like, they create a rather sweet smell once mingled in one place.
-**Yi Sang:** I wonder if you have taken in such a smell.
-**Hong Lu:** I was always worried about the gloom on Dongbaek's face...
-**Hong Lu:** But the things she presents at the illuminators' conferences are relieving to see; they carry a certain joy with them.
-**Hong Lu:** Can I take that as her way of indirectly expressing the smiles she couldn't make at us?
-**Dongbaek** (*League of Nine Littérateurs*): ...Well, take it however you want.
+**Yi Sang:** Czy dobrze ci się wiodło przez ten czas?
+**Yi Sang:** Na dworze kwitną kwiaty i z rzadka słychać świergot ptaków.
+**Yi Sang:** Kwiaty pachną każdy po swojemu, lecz gdy ich wonie się zmieszają, powstaje zapach na swój sposób nader słodki.
+**Yi Sang:** Ciekawym, czy i tobie zdarzyło się go poczuć.
+**Hong Lu:** Zawsze martwiłem się, że na twarzy Dongbaek kładzie się cień…
+**Hong Lu:** ale w tym, co pokazuje na Wieczorach Romantechniki, zawsze kryje się uśmiech i miło na to patrzeć.
+**Hong Lu:** Czy mogę to rozumieć tak, że w technice pokazuje nam uśmiech, którego nie umie nam okazać?
+**Dongbaek** (*Koło Dziewięciu*): …No, myśl sobie, co chcesz.
 **Hong Lu:** Yi Sang.
-**Hong Lu:** What are you thinking?
-**Hong Lu:** I just can't figure out what your face might mean. It makes me curious to know what's in your mind.
-**Yi Sang:** Those who I have brushed past until now asked that same question.
-**Yi Sang:** However, as I did not possess the eloquence to utter a concise answer in words and the matter itself was too wearisome and perplexing to clearly summarize...
-**Yi Sang:** I would substitute my answer with a figurative blank sheet of paper.
-**Yi Sang:** ...You know what that is:
-**Yi Sang:** Nothing.
-**Yi Sang:** In truth, it may not have been nothing, after all.
-**Yi Sang:** I would feel a desire to scatter into the winds in lush blue, sensing the sway of seeds plunging into my scrawling mind.
-**Hong Lu:** Well, how was my acting?
-**Yi Sang:** ……
-**Yi Sang:** Brother Young-ji was a man of kindness. He was not one to rashly harbor spite or reproach for others.
-**Yi Sang:** You resemble him in that sense.
+**Hong Lu:** O czym myślisz?
+**Hong Lu:** Z twojej twarzy nigdy nic nie da się wyczytać. Dlatego zawsze ciekawi mnie, co masz na myśli.
+**Yi Sang:** Ci, którzy dotąd przewinęli się przez moje życie, zadawali to samo pytanie.
+**Yi Sang:** Lecz nie miałem daru, by wyłożyć to jasno w słowach, a rzecz była zbyt ciężka i zawikłana, by ją gładko ująć…
+**Yi Sang:** toteż zawsze kończyło się na tym, że wręczałem czystą kartkę. Taka była moja odpowiedź.
+**Yi Sang:** …Wiesz przecież.
+**Yi Sang:** O niczym.
+**Yi Sang:** Prawdę rzekłszy, chyba jednak nie było to nic.
+**Yi Sang:** Pragnąłem rozwiać się świeżą zielenią i nieraz czułem drżenie, jakby w moje szeleszczące serce zapadało ziarno.
+**Hong Lu:** No i jak, dało się oglądać moją grę?
+**Yi Sang:** …
+**Yi Sang:** Brat Young-ji zawsze był pełen serdeczności. Nie przychodziło mu łatwo kogoś nienawidzić ani ganić.
+**Yi Sang:** Pod tym względem jest pan do niego podobny.
 
 *— Po walce —*
 
-**Hong Lu:** You see, I called you this time, because...
-**Hong Lu:** I've made something interesting that I'd like to show.
-**Dongbaek** (*League of Nine Littérateurs*): Ahem...
-**Dongbaek:** Young-ji... What is this?
-**Hong Lu:** ……
-**Hong Lu:** There are simply too many transient things that wilt all too soon, don't you think?
-**Hong Lu:** The butterfly only wanted to lightly flutter, but to be punished with death for that crime... That felt too unfortunate.
-**Dongbaek:** Did you... bring it back... from the dead? I thought that kind of technology was forbidden by the Head's treaty...
-**Yi Sang:** It is no such case. Although the carcass remains inanimate, something has overridden it.
-**Hong Lu:** That's right. To be exact... it's the glass window.
-**Hong Lu:** The butterfly can now be free within it.
-**Hong Lu:** Even if its wings dampen while trying to cross a pond, are gripped in somebody's hands and crumble to dust, or dry out due to the lack of flowers...
-**Hong Lu:** The butterfly won't stop. And eventually... in the distant future...
-**Faust:** It'll make it across a sea.
-**Faust:** If that happens, will the butterfly no longer be afraid of the sea?
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Splendid, Young-ji. This level of technology could have numerous applications.
-**Dongbaek:** Young-ji... Are you sure... you really made this just for the conference?
-**Hong Lu:** What do you mean by that?
-**Dongbaek:** A gathering where we show technology we've created as a hobby in our free time after returning from a day's work, sharing our thoughts...
-**Dongbaek:** Wasn't that the significance and appeal of the illuminators' conference our League had?
-**Dongbaek:** But this... It doesn't look like a simple hobbyhorse to me.
-**Dongbaek:** Are you still... not over what happened then...
-**Hong Lu:** ...That's... how you see it, Dongbaek...
-**Hong Lu:** I'd like to know what you think as well, Yi Sang.
-**Yi Sang:** ……
-**Yi Sang:** As Dongrang rightfully assessed, this is nothing short of a great first discovery.
-**Yi Sang:** Alas...
-**Yi Sang:** If frost were to form on the glass window...
-**Yi Sang:** It will blur the reflected image all the same.
-**Yi Sang:** As such, the frame of this glass window... will need to be made firmer and straighter.
-**Hong Lu:** ……
-**Hong Lu:** Yi Sang, you managed to see through its essence from just a single glance.
-**Hong Lu:** But personally... I can't seem to think of a way, so how about this instead?
-**Hong Lu:** Yi Sang, try recreating it in your own way.
-**Yi Sang:** My own way...
-**Hong Lu:** That's right. By the next conference.
-**Yi Sang:** Is it... truly okay for me... to handle a technology as valuable as the glass window?
-**Hong Lu:** You got it wrong. I'm making this suggestion because it's valuable.
+**Hong Lu:** Zawołałem was, bo tym razem…
+**Hong Lu:** chciałem wam pokazać coś ciekawego, co zrobiłem.
+**Dongbaek** (*Koło Dziewięciu*): Hm, hm…
+**Dongbaek:** Young-ji… co to jest?
+**Hong Lu:** …
+**Hong Lu:** Czy nie za dużo jest na świecie rzeczy, które marnie przemijają?
+**Hong Lu:** Motyl chciał tylko lekko wzlecieć, a za tę winę musi na zawsze rozstać się z życiem… Pomyślałem, że to zbyt smutne.
+**Dongbaek:** Czyżbyś… wskrzesił… coś martwego? Przecież taką technikę Głowa traktatowo uznała za Tabu…
+**Yi Sang:** Nie. Truchło pozostało martwe, ale coś je przesłoniło.
+**Hong Lu:** Tak, a ściśle mówiąc… to Szyba.
+**Hong Lu:** W szybie motyl może być teraz wolny.
+**Hong Lu:** Choćby zmoczył skrzydła, próbując przelecieć nad stawem, choćby ktoś zgniótł go w garści na proch, choćby usechł, nie znalazłszy kwiatów…
+**Hong Lu:** motyl nie przestanie. Aż w końcu… w dalekiej przyszłości…
+**Faust:** przeleci nawet przez morze.
+**Faust:** Czy wtedy motyl przestanie się bać nawet morza?
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Niesamowite, Young-ji. Technika na takim poziomie ma nieograniczone zastosowania.
+**Dongbaek:** Young-ji… czy ty naprawdę… zrobiłeś to tylko na Wieczór Romantechniki?
+**Hong Lu:** Co masz na myśli?
+**Dongbaek:** Każdy po pracy we własnym fachu wykraja trochę czasu, robi coś z techniki dla przyjemności, a potem pokazujemy to sobie nawzajem i dzielimy się wrażeniami…
+**Dongbaek:** Czy nie na tym polegał sens i cały romantyzm Wieczoru Romantechniki naszego Koła Dziewięciu?
+**Dongbaek:** A ta technika… nie wygląda mi na coś zrobionego zwyczajnie dla przyjemności.
+**Dongbaek:** Czyżbyś ty… wciąż przez to, co się wtedy stało…
+**Hong Lu:** …Więc tak… to widzisz, Dongbaek…
+**Hong Lu:** Ciekaw jestem też twojego zdania, Yi Sang.
+**Yi Sang:** …
+**Yi Sang:** Jak rzekł Dongrang, nie będzie przesadą nazwać to wielkim, pierwszym odkryciem.
+**Yi Sang:** Lecz…
+**Yi Sang:** jeśli szybę pokryje szron…
+**Yi Sang:** to i odbity w niej przedmiot będzie równie zamglony.
+**Yi Sang:** Toteż ramy Szyby… trzeba by uczynić mocniejszymi i prostszymi.
+**Hong Lu:** …
+**Hong Lu:** Yi Sang, ledwie raz na to spojrzałeś, a już przejrzałeś samą istotę rzeczy.
+**Hong Lu:** Ale mnie… nic nie przychodzi do głowy, więc może zrobimy tak?
+**Hong Lu:** Yi Sang, spróbuj zbudować to na nowo, po swojemu.
+**Yi Sang:** Po swojemu…
+**Hong Lu:** Tak. Na następny Wieczór Romantechniki.
+**Yi Sang:** Czy to… nic, że ja… będę się zajmował techniką tak cenną jak Szyba?
+**Hong Lu:** Nie o to chodzi. Proponuję ci to właśnie dlatego, że jest cenna.
 
 *— Po walce —*
 
-**Ishmael:** It looks like the group was at peace.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Things were good for a short while. It was as though we were on a trip. We thought everything would be fine after leaving our hometown for this new place, but alas...
-**Dongrang:** At the end of the day, human societies weren't so different from each other.
-**Outis:** Today... I saw something suspicious at the market.
-**Dongrang:** Now that intrigues me. What is it, Sang-heo?
-**Outis:** This invention. Wasn't this your work for the League of Nine, Gap-ryong?
-**Heathcliff:** It... is. But, I mean... there's no need to scour markets and all that, right? It, it's trust and faith that binds us together, isn't it?
-**Outis:** You must have forgotten the League's nine laws.
-**Ryōshū:** (L.N.L. Pft. Fascinating.)
-**Sinclair:** (Ryōshū! You aren't supposed to say things that aren't in the script!)
-**Heathcliff:** Tsk… I know. They made me memorize every word of it, you think I'll forget?
-**Heathcliff:** No technology made within the League shall be distributed outside. Be particularly careful not to be tainted with the smell of money.
-**Heathcliff:** But... we've been told that all our property will be seized if we don't pay the rent for the laboratory within the next six days. What are we supposed to do?
-**Heathcliff:** We've got to do something about it. The money we earn at the factory can only barely keep us fed.
-**Heathcliff:** We got here from S Corp's district, taking nothing but passion for research with us! Tell me how else we're gonna pay the rent.
-**Meursault:** That's a valid point. Taxes are heavier on us because we migrated from another district.
-**Meursault:** They are demanding a fee we cannot afford to pay regularly.
-**Yi Sang:** ...I can pay that. So I suggest we put this matter to rest.
-**Dongbaek** (*League of Nine Littérateurs*): Wait, why haven't I been told about this before? Seized? Did you know all along, Young-ji? I want to hear it from you directly.
-**Outis:** I understand that you're upset, but be mindful of what you say to Brother Young-ji, Dongbaek.
-**Hong Lu:** I'm fine, Sang-heo.
-**Hong Lu:** Dongbaek, I was planning to tell you once it had been dealt with. I figured you'd be the first to get furious about matters concerning the League.
-**Hong Lu:** And Yi Sang, while I sincerely appreciate your offer, I couldn't possibly take it.
-**Yi Sang:** It bothers me not, for accumulating wealth has no meaning to me. I urge you to spend it for the League's sake.
-**Ishmael:** Whaaat? Wait, Yi Sang! Were you that rich?
-**Dongrang:** Haha, you might want to do a better job at remembering your part, yes?
-**Dongrang:** The enemies will start attacking again, you know.
-**Heathcliff:** Look who's fooling around like an oaf, failing what's as easy as reading words on paper.
-**Ishmael:** Haah...
+**Ishmael:** Panowała tu serdeczna atmosfera.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Przez krótką chwilę było dobrze. Zupełnie jak na wycieczce. Myśleliśmy, że jeśli porzucimy rodzinne strony i ruszymy w nowe miejsce, wszystko się ułoży, ale…
+**Dongrang:** koniec końców wszędzie, gdzie żyją ludzie, jest tak samo.
+**Outis:** Dziś… na targu było coś podejrzanego.
+**Dongrang:** Aż jestem ciekaw. Co takiego, Sang-heo?
+**Outis:** Ten wynalazek. Gap-ryong, czy nie zrobiłeś go przypadkiem w Kole Dziewięciu?
+**Heathcliff:** Ta… tak. Ale co… po targach się szwendasz? T-to my, Koło Dziewięciu, nie trzymaliśmy się razem dzięki zaufaniu i wierze?
+**Outis:** Widzę, że zapomniałeś dziewięciu zasad Koła Dziewięciu.
+**Ryōshū:** (D.Z.K.D. Pfft. Ładnie.)
+**Sinclair:** (Pani Ryōshū! Jak pani powie coś, czego nie ma w scenariuszu, będzie katastrofa!)
+**Heathcliff:** Tsk… wiem. Kazali mi to wykuć na blachę, to myślisz, że zapomnę?
+**Heathcliff:** Żadna technika stworzona w Kole Dziewięciu nie trafi na zewnątrz. Zwłaszcza tak, by przesiąkła zapachem pieniędzy.
+**Heathcliff:** Tylko że… jak w ciągu sześciu dni nie zapłacimy czynszu za pracownię, zajmą nam wszystko. No to co mamy zrobić?
+**Heathcliff:** Trzeba coś zrobić, nie? Z tego, co zarabiamy w fabryce, ledwo starcza na chleb.
+**Heathcliff:** My, którzy dla samych badań przyszliśmy z S Corp. z gołymi rękami! Skąd niby mamy wziąć na czynsz?
+**Meursault:** To prawda. Nakładają na nas wyższe podatki również przez łatkę przybyszów z S Corp.
+**Meursault:** W praktyce żądają kwoty, której nie jesteśmy w stanie regularnie płacić.
+**Yi Sang:** …Pieniądze mogę wyłożyć ja. Czy nie lepiej po prostu puścić tę sprawę w niepamięć?
+**Dongbaek** (*Koło Dziewięciu*): Chwila, czemu ja pierwsze słyszę? Zajęcie? Ty też wiedziałeś, Young-ji? Powiedz mi to sam.
+**Outis:** Rozumiem, że jesteś wzburzona, ale do brata Young-jiego odzywaj się z rozwagą, Dongbaek.
+**Hong Lu:** Nic mi nie jest, Sang-heo.
+**Hong Lu:** Dongbaek, chciałem ci powiedzieć, jak tylko sprawa się rozwiąże. Pomyślałem, że jeśli chodzi o Koło Dziewięciu, to ty pierwsza wpadniesz w szał.
+**Hong Lu:** A ty, Yi Sang… jestem ci ogromnie wdzięczny, ale jak mógłbym to przyjąć.
+**Yi Sang:** Nic to, gromadzić je to rzecz próżna. Wydaj je, proszę, na Koło Dziewięciu.
+**Ishmael:** Eee? Chwila, Yi Sang! Byłeś aż tak bogaty?
+**Dongrang:** Ha, ha, swoje kwestie trzeba by chyba porządnie wykuć, nie?
+**Dongrang:** Wrogowie zaraz znowu zaatakują.
+**Heathcliff:** No proszę, a tu jest głąb, który nie umie przeczytać nawet tego, co czarno na białym stoi na kartce.
+**Ishmael:** Haa…
 
 *— Po walce —*
 
-**Yi Sang:** On that spring day, I made a small mirror. I named it 'Yeonsim'.
-**Yi Sang:** And, I happened to catch a signal while tuning out numerous noises and shatterings.
-**Yi Sang:** In Yeonsim, I met you at last.
-**Yi Sang:** My left-handed self... beautiful and serene.
-**Yi Sang:** It's a pleasure to meet you. I am...
-**Sang Yi** (*Yeonsim*): Yi Sang, isn't it. What a peculiar experience this is.
-**Sang Yi:** And that mirror you're holding...
-**Yi Sang:** It's what I call Yeonsim.
-**Sang Yi:** Yeonsim, huh... (硏, to grind or study; 尋, to seek)
-**Yi Sang:** This is a product of grinding something... scraping even the mind to polish it.
-**Sang Yi:** I see. I suppose all versions of Yi Sang were dedicated to research.
-**Yi Sang:** You have wings on your back, if my eyes aren't being deceitful.
-**Sang Yi:** ...What do you think of them?
-**Yi Sang:** ...Resplendent.
-**Yi Sang:** They look quite warm... and free.
-**Yi Sang:** We looked into and ahead of each other.
-**Yi Sang:** I only made minor modifications to Brother Young-ji's work.
-**Yi Sang:** I wanted to show a reflection of any possibility in its unvarnished image, without a blur.
-**Hong Lu:** The stars I saw while lying on the ground here seemed so far away...
-**Hong Lu:** Yet it was possible to see them up close.
-**Dongbaek** (*League of Nine Littérateurs*): Is this why I haven't been able to see you lately? To discover this? I thought you caved to your yearning for rice and went back to S Corp's district...
-**Dongbaek:** I'll say, though... This isn't half bad.
-**Dongbaek:** Dongrang, why are you laughing like that?
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): It's just funny that you're talking so ferociously when your eyes are full of curious twinkles.
-**Dongbaek:** Yi Sang, will you tell him to shut it?
-**Dongrang:** Why don't you first hide your facial recreation of a child who's tried ice cream for the first time?
-**Dongrang:** Gubo, why don't you say something? You've been part of the League for fairly long now, so stop standing around like a guest.
-**Don Quixote:** ...What more do I have to add? Everyone already seems to be of one mind.
-**Dongbaek:** ...If you're trying to be an odd one out, at least have some audacity. Some cold fish you are.
-**Hong Lu:** I see... So this... is how you view the world.
-**Yi Sang:** ...The world I view, is it.
-**Hong Lu:** Did you know? They say every invention carries hints of the hopes and dreams of its inventor.
-**Hong Lu:** Discovering them is one of the spectators' joys. It's a tidbit that's good to know.
-**Dongrang:** So, Yi Sang, what do you plan to do with this technology?
-**Yi Sang:** Do... what exactly?
-**Dongrang:** Brother Young-ji's glass window is already making the rounds. Researchers from other Nests have taken an interest, or so I've heard.
-**Dongrang:** Really... We rarely saw visitors in the past, but now we might have to start punching tickets so all those people will stand in line.
-**Dongrang:** So if you announce your work here...
-**Yi Sang:** Dongrang, I have absolutely no intention of announcing this.
-**Dongrang:** ...None? At all?
-**Yi Sang:** All that I ask...
-**Yi Sang:** Is to keep this as a moment of laughter, solely between us.
-**Dongrang:** ……
-**Dongrang:** Look, just what is your idea of...
-**Dongbaek:** Pft... Yi Sang. That was the second funniest moment I've seen out of you.
-**Dongbaek:** The first is... y'know, when the yellow calf was being fed milk, and it suddenly licked his hair... Pfh...
-**Dongrang:** True, I've never seen Dongbaek laugh as loudly as then.
-**Yi Sang:** T-That... I think we'd best forget...
-**Yi Sang:** Human eyes are such glistening and scalding things. Fearing that they would burn me, I tended to watch them from the side.
-**Yi Sang:** However, not seeing the subject straightly does not mean I think lowly of them.
-**Yi Sang:** Even without looking, it is possible to seep in.
-**Rodion:** By the way, is that... the same as the mirror we use?
-**Faust:** Similar, to be exact. Limbus Company uses a mirror with special modifications.
-**Rodion:** You invented something incredible, Yi Sang...
-**Yi Sang:** What Young-ji and I did... wasn't invention; we discovered, rather.
-**Meursault:** T Corp... wouldn't have been pleased with the idea of a technology capable of peeping into other worlds without permission.
-**Meursault:** I do believe you know well enough that their problem lies with the lack of permission, not the capability of the technology.
-**Yi Sang:** Although we had figured that...
-**Yi Sang:** We thought it would be fine since it was only used as a pastime between us.
-**Yi Sang:** The decision couldn't have been more glib.
+**Yi Sang:** Owej wiosny zrobiłem małe lusterko. Nazwałem je “Dociekaniem”.
+**Yi Sang:** A potem, gdy odsiewałem niezliczone szumy i zakłócenia, przypadkiem złapałem sygnał.
+**Yi Sang:** W Dociekaniu wreszcie cię spotkałem.
+**Yi Sang:** Pięknego i spokojnego… mojego leworęcznego.
+**Yi Sang:** Miło mi. Jestem…
+**Sang Yi** (*Dociekanie*): Yi Sang, prawda? Co za osobliwe doświadczenie.
+**Sang Yi:** A to lustro, które trzymasz…
+**Yi Sang:** Zowie się Dociekanie.
+**Sang Yi:** Dociekanie, czyli badać i szukać…
+**Yi Sang:** Bo jest to coś, co się szlifuje… szlifując nawet własne serce, aż nabierze połysku.
+**Sang Yi:** Rozumiem. Widać każdy Yi Sang brał badania na serio.
+**Yi Sang:** Wyrosły ci skrzydła, zda się.
+**Sang Yi:** …A jak ci się podobają moje skrzydła?
+**Yi Sang:** …Są olśniewające.
+**Yi Sang:** Takie ciepłe… i wolne.
+**Yi Sang:** Wpatrywaliśmy się jeden w drugiego i wyglądaliśmy jeden przez drugiego.
+**Yi Sang:** Wprowadziłem jedynie drobną zmianę do techniki brata Young-jiego.
+**Yi Sang:** Chciałem, by odbijało każdą możliwość taką, jaka jest.
+**Hong Lu:** Gwiazdy, które oglądałem, leżąc tutaj, były naprawdę daleko…
+**Hong Lu:** a jednak można je było zobaczyć tak z bliska.
+**Dongbaek** (*Koło Dziewięciu*): To przez to nie było cię ostatnio widać? Szukałeś tego? A ja myślałam, że tak tęskniłeś za ryżem zamiast chleba, że wróciłeś do S Corp.…
+**Dongbaek:** Ale co tam… nieźle.
+**Dongbaek:** Dongrang, czemu się tak śmiejesz?
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Oczy ci błyszczą jak nie wiem co, a mówisz tak zjadliwie. No zabawne.
+**Dongbaek:** Yi Sang, przekażesz temu tu, żeby był cicho?
+**Dongrang:** A ty schowasz tę minę dziecka, które pierwszy raz w życiu jadło lody?
+**Dongrang:** Gubo, ty też coś powiedz. Ile już jesteś w Kole Dziewięciu, a dalej stoisz jak kołek, niczym gość?
+**Don Quixote:** …Skoro wszyscy rzekli już jednym głosem, cóż więcej mam dodać?
+**Dongbaek:** …Jak już jesteś piątym kołem u wozu, to bądź chociaż na luzie, a nie zadzieraj nosa.
+**Hong Lu:** Rozumiem… Więc tak… ty widzisz świat.
+**Yi Sang:** …Świat, jaki widzę, powiadasz.
+**Hong Lu:** Wiesz co? Podobno w każdej technice kryje się romantyzm i marzenia jej twórcy.
+**Hong Lu:** Odnajdywanie ich to cała frajda dla oglądających. Dobrze o tym pamiętać.
+**Dongrang:** Yi Sang, to co zamierzasz zrobić z tą techniką?
+**Yi Sang:** Co… zamierzam?
+**Dongrang:** O Szybie brata Young-jiego już krążą pogłoski. Podobno interesują się nią badacze z innych Gniazd.
+**Dongrang:** Słuchaj… kiedyś mało kto tu zaglądał, a teraz chyba trzeba będzie rozdawać numerki, żeby ustawiali się w kolejce.
+**Dongrang:** Więc gdybyś tu jeszcze ogłosił swoją technikę…
+**Yi Sang:** Dongrangu, nie mam najmniejszego zamiaru tego ogłaszać.
+**Dongrang:** …Nie masz? Wcale?
+**Yi Sang:** Pomyślałem tylko…
+**Yi Sang:** że moglibyśmy zachować to jako chwilę, gdy śmialiśmy się we własnym gronie.
+**Dongrang:** …
+**Dongrang:** Ej, co ty sobie w ogóle…
+**Dongbaek:** Pfff… Yi Sang. To była druga najzabawniejsza rzecz, jaką u ciebie widziałam.
+**Dongbaek:** Pierwsza… no wiesz, jak poił Płowego mlekiem, a ten nagle zaczął mu lizać głowę… pff…
+**Dongrang:** No właśnie, ja też pierwszy raz widziałem, żeby Dongbaek tak się zaśmiewała.
+**Yi Sang:** T-to… o tym lepiej już nie wspominać…
+**Yi Sang:** Ludzkie źrenice tak bardzo lśnią i są tak gorące. Bałem się, że mnie sparzą, więc umyślnie patrzyłem na nie z ukosa.
+**Yi Sang:** Lecz to, że nie patrzę na coś wprost, nie znaczy, że mam to w pogardzie.
+**Yi Sang:** Wszak można w coś wsiąknąć, nie patrząc.
+**Rodion:** A to… to samo, co lustro, którego używamy?
+**Faust:** Ściśle biorąc, coś podobnego. Limbus Company używa lustra specjalnie ulepszonego.
+**Rodion:** Ale niesamowitą rzecz wynalazłeś, Yi Sang…
+**Yi Sang:** To, czego dokonaliśmy z bratem Young-jim… to nie wynalazek, lecz odkrycie.
+**Meursault:** T Corp.… nie mogła być zadowolona, że powstała technika pozwalająca bez zezwolenia podglądać inne światy.
+**Meursault:** Wiesz chyba, że liczyło się nie samo podglądanie innych światów, tylko brak zezwolenia.
+**Yi Sang:** Przeczuwaliśmy to, lecz…
+**Yi Sang:** uznaliśmy, że to tylko zabawa w naszym gronie, więc nic się nie stanie.
+**Yi Sang:** Była to decyzja doprawdy lekkomyślna.
 
 *— Po walce —*
 
-#### Outreaches of the Outskirts
+#### Zaperyferia
 
-**Unknown Boy** (*???*): It's quiet.
-**Unknown Boy:** Nothing like the Outskirts...
-**Stephanette** (*???*): You're right. Was the world beyond the Outskirts one filled with such beautiful and tranquil beings?
-**Unknown Boy:** Yeah, I guess that must be the reason everyone tried to keep quiet about it.
-**Stephanette:** Right, do you, by any chance... know a story about the things beyond the Outskirts? It's said there's a thing that lives here... granting wishes to those who are earnest. Wanna hear it?
-**Unknown Boy:** Sure. I always look forward to your stories.
-**Stephanette:** Can it wait just a moment? I saw something nice over there.
-**Unknown Boy:** ……
-**Unknown Boy:** When we look up at our sky... all we see is a pinch of muddled light.
-**Unknown Boy:** But here...
-**Unknown Boy:** I can see lone stars looking down at us.
-**Unknown Boy:** Since the city I can see from here is filled with cries of pain and despair...
-**Unknown Boy:** I'd rather... gaze down at people from the loneliness up in the sky and shed tears with them...
-**Stephanette:** Sorry, I was a bit late. There were flowers I'd never seen before, maybe we could smell them as I tell my story...
-**Stephanette:** ……
-**Stephanette:** I see, have you... finally fulfilled your wish?
-**Stephanette:** Starting today, even if the handful of stars doesn't rise in a corner of the night sky...
-**Stephanette:** Those stars will light the dark of the lands below instead...
-**Stephanette:** So it'll all be okay.
+**Bezimienny chłopiec** (*???*): Ojej, jak cicho.
+**Bezimienny chłopiec:** Zupełnie inaczej niż na Peryferiach…
+**Stephanette** (*???*): Prawda? Czy to możliwe, że w Zaperyferii istnieją tylko takie piękne, spokojne rzeczy?
+**Bezimienny chłopiec:** Mhm, pewnie dlatego. Dlatego wszyscy o tym szeptali i nikt nie chciał mówić na głos.
+**Stephanette:** Ach, a może ty… znasz opowieść o Zaperyferii? Podobno coś, co tu mieszka… spełnia życzenia tym, którzy pragną z całego serca. Opowiedzieć ci?
+**Bezimienny chłopiec:** Chętnie. Na twoje opowieści zawsze czekam.
+**Stephanette:** Poczekasz chwilkę? Widziałam tam przed chwilą coś pięknego.
+**Bezimienny chłopiec:** …
+**Bezimienny chłopiec:** Kiedy patrzymy w nasze niebo… widzimy tylko garstkę zmętniałego światła.
+**Bezimienny chłopiec:** Ale tutejsze niebo…
+**Bezimienny chłopiec:** Widać na nim gwiazdeczki, które samotnie spoglądają na nas z góry.
+**Bezimienny chłopiec:** Z tego miasta, które stąd widać, słychać tylko płacz bólu i rozpaczy…
+**Bezimienny chłopiec:** Wolałbym już… patrzeć na ludzi z wysoka, z samotnego miejsca, i płakać razem z nimi…
+**Stephanette:** Przepraszam, trochę to trwało. Zakwitł kwiat, jakiego nigdy nie widziałam, więc gdybyśmy tak słuchali, wdychając jego woń…
+**Stephanette:** …
+**Stephanette:** Ach, więc… w końcu spełniło się twoje życzenie?
+**Stephanette:** Od dziś, choćby w kącie nocnego nieba nie wzeszła już garstka gwiazd…
+**Stephanette:** te gwiazdeczki rozjaśniają mrok na ziemi, w ich zastępstwie…
+**Stephanette:** więc wszystko będzie dobrze.
 
-#### Blossoming League of Nine Littérateurs
+#### Koło Dziewięciu w rozkwicie
 
-**Sinclair:** What was that just now? It felt like a story from long ago.
-**Faust:** As the Golden Bough generated the fathoms of ego in a frenzy... foreign matters were mixed into them.
-**Faust:** K Corp's Singularity: Tears of the so-called 'Tearful Thing'.
-**Gregor:** Can sure see that... It's bringing back dead people to fight us.
-**Faust:** Yes, they seem to be relevant to the experiences... of melting down.
-**Hong Lu:** Did the mind of that Tearful Thing melt into this resonance as well, then?
-**Sinclair:** That means... the Tearful Thing is... no different from people...
-**Faust:** Dante, in this world... there are many who seek after stars.
-
-*— Po walce —*
-
-#### Nest T’s Roads
-
-**Sinclair:** The space has changed. Where... was this place?
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): What are you talking about, Aneung. This is the road we would traverse all the time.
-**Sinclair:** Oh... Um... Right.
-**Yi Sang:** This... was the place of my day's profession... or the avenue nearby.
-**Rodion:** Hm, you researched by night... and during the day?
-**Yi Sang:** I was an architect.
-**Gregor:** Ooh~ An architect, huh... That's a neat occupation you had, Yi Sang.
-**Yi Sang:** Neat, you say...
-**Yi Sang:** Originally, children used to run in these streets.
-**Yi Sang:** Although there weren't many... they came into my view on occasion.
-**Yi Sang:** Even a single abandoned ball could keep a smile on their faces.
-**Don Quixote:** I am vastly fond of youths as well! Are they not the most innocent beings?
-**Dongrang:** But they're nowhere to be seen now. Where could they have gone?
-**Yi Sang:** Once children are old enough to learn language, they are taken to factories.
-**Yi Sang:** Among them are those I made... those factories whose architecture I designed with my hands.
-**Hong Lu:** Yi Sang...
-**Yi Sang:** They were optimized for efficiently monitoring people. It made pressing laborers more convenient than ever.
-**Yi Sang:** Perhaps the reason my income has been rather high is that the owners of those buildings run a profitable business.
-**Heathcliff:** ……
-**Heathcliff:** Well, even so... It's not like you spent that money to show off.
-**Heathcliff:** You gave it all for the League.
-**Ishmael:** ...Do you remember? The first thing I invented... after getting a job at T Corp.
-**Hong Lu:** The identification tags, right?
-**Ishmael:** Yeah, I made them to help lost kids.
-**Ishmael:** It's absurd, I know. Maybe I expected it to help more children reunite with their parents.
-**Ishmael:** But now... they're being used to monitor the workers' time spent on the job in every factory.
-**Ishmael:** Heck, I made those things, and even I'm not free from the obligation to wear one while working.
-**Yi Sang:** Those were the kinds of achievements we accomplished in T Corp's district.
-**Yi Sang:** Which is why... I became more engrossed in the mirror.
-**Yi Sang:** Untainted, unadulterated... I wished to immerse myself in the pure exploration of knowledge.
-**Yi Sang:** So that... I wouldn't have to take anything from anyone.
-**Sang Yi** (*Yeonsim*): You knew you'd face those predicaments since the moment you made your way to T Corp's territory avoiding exploitation and abuse, haven't you, Yi Sang?
-**Sang Yi:** That you'd have to exploit others if you don't want to be.
-**Sang Yi:** So don't feel guilty about it.
+**Sinclair:** Co to była za scena? Brzmiała jak bardzo, bardzo dawna opowieść.
+**Faust:** Kiedy Złota Gałąź w szale tworzyła Głębię Jaźni… przedostały się do niej domieszki.
+**Faust:** Osobliwość K Corp. Łzy tak zwanego “Płaczącego Czegoś”.
+**Gregor:** No tak… przez to rzucają się na nas nawet ci, co już umarli.
+**Faust:** Tak, to chyba… wspomnienia, które się w nich rozpuściły.
+**Hong Lu:** Czy serce tego Płaczącego Czegoś też rozpuściło się w tym rezonansie?
+**Sinclair:** To znaczy… że Płaczące Coś także… niczym nie różni się od człowieka…
+**Faust:** Dante, na świecie… wielu jest takich, którzy szukają gwiazd.
 
 *— Po walce —*
 
-#### Rowdy League of Nine Littérateurs
+#### Gdzieś na drogach T Corp.
 
-**Yi Sang:** Flowers fell, and all things began to make busy steps.
-**Yi Sang:** More people are visiting us each day, and twice the noise fills the air.
-**Dongbaek** (*League of Nine Littérateurs*): This isn't supposed to be a downtown marketplace or anything. It's gotten way too noisy here.
-**Dongbaek:** ...Nine was the right amount of people.
-**Don Quixote:** Oho... Many new curiosities have taken up the space! May I be permitted to touch the inventions here?
-**Dongbaek:** ...Will you shut that mouth?
-**Don Quixote:** Khmgh...
-**Dante:** How scary...
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Don't be so sour, Dongbaek. Liveliness is good to have.
-**Yi Sang:** Some considered the assemblage to be mere noise... // Some did not welcome it...
-**Yi Sang:** While some considered the commotion to be growth. // And some saw it as a step in a new direction.
-**Yi Sang:** As for me... I saw it slantwise as always.
-**Yi Sang:** As heavy rain might pour for days after a spell of clear skies...
-**Yi Sang:** I saw no meaning in attempting to fathom the caprices of the weather.
-**Yi Sang:** I would simply wait for things to calm, looking out for the day's arrival.
-
-*— Po walce —*
-
-**Dongbaek** (*League of Nine Littérateurs*): ……
-**Dongbaek:** Young-ji hasn't shown up for this conference as well.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): I heard he's been officially invited by a Wing. This is probably the second time.
-**Faust:** You don't happen to know which Wing it was, do you?
-**Gregor:** No one seems to know.
-**Dongrang:** Why are you displeased about it? You're the one who turned down Brother Young-ji's offer to go with him, Dongbaek.
-**Dongbaek:** ……
-**Dongrang:** There's no need to be so fixated on the number nine. What if there are eight or five of us?
-**Rodion:** Say, Dongrang... How long are you gonna stick to your vet routine?
-**Rodion:** I made precious time in my packed schedule to check out what Young-ji's group was like... and all I see are children's playthings.
-**Dongrang:** Oh, it's been a while, Nul-in. It's a pleasure to see a fellow from my hometown here.
-**Dongrang:** You arrived here later than we did, but it looks like you adapted much faster.
-**Dongrang:** But I must say... It's a bit disheartening to hear you call them children's playthings.
-**Dongrang:** You won't be saying that once you learn that animals feel pain exactly like we do.
-**Rodion:** Well, I'll take my words back if those animals start repaying the kindness by bringing money or something~
-**Dongbaek:** Nul-in, do you take this for a gaudy auction where technology is sold for cash?
-**Dongbaek:** You didn't even care to cast a glance at us mere months ago, calling illuminators' conferences out of fashion... Have you come now to rake off a piece of the profit you're smelling?
-**Dongrang:** Dongbaek...
-**Dongbaek:** Don't mistake it for covering for you. I just don't want to see her face, that's all.
-**Dongbaek:** By the way... What made you so passionate about curing animals? They can't pay the bills or anything. How are you gonna make a living?
-**Dongrang:** You like to nag a lot. Well, I suppose I could run a chicken restaurant?
-**Dongbaek:** What?
-**Dongrang:** Hear me out for a second. I could make chickens grow tons of wings... and cut them off without inflicting any pain.
-**Dongrang:** They only need a single pair to fly. That way, humans get more meat to eat, while chickens lose nothing for it.
-**Dongbaek:** Pshaw...
-**Yi Sang:** What name do you plan to give to the chicken?
-**Dongrang:** Let's see, how about Plumpy Chicken?
-**Dongbaek:** Dongrang, never try naming things again. Got it?
-**Yi Sang:** I may have heard a faint sound at that moment.
-**Yi Sang:** It was the sound of a crack.
-**Yi Sang:** Knowing well what consequences a minuscule crack could bring about, I chose to look past it...
-**Yi Sang:** Perhaps I wanted to pretend that I did not hear it...
-**Yi Sang:** Alas, I was careless in my assumption that I could simply observe slantwise as it comes to pass until it has seeped...
-**Yi Sang:** Realization comes too late.
-**Dongrang:** You know, Dongbaek?
-**Dongrang:** Your words weren't particularly reassuring, either.
-**Dongrang:** It was actually what Nul-in said that gave me an important lesson.
-**Dongrang:** That no matter how hard I try, if technology doesn't have an immediate use... no one will give it a passing glance...
+**Sinclair:** Przestrzeń się zmieniła. Gdzie… to było?
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Co ty wygadujesz, Aneung? Przecież to droga, którą ciągle chodziliśmy.
+**Sinclair:** Ach… no… tak.
+**Yi Sang:** To… okolica miejsca, gdzie zarabiałem na chleb.
+**Rodion:** Hm, nocami badania… a za dnia co robiłeś?
+**Yi Sang:** Byłem architektem.
+**Gregor:** Ooo, architekt… Ładny zawód, Yi Sang.
+**Yi Sang:** Ładny, powiadasz…
+**Yi Sang:** Niegdyś po tych ulicach biegały dzieci.
+**Yi Sang:** Niewiele… ot, tu i ówdzie jakieś wpadało w oko i zostawało w pamięci.
+**Yi Sang:** Choćby i jedną porzuconą piłką, a nie traciły uśmiechu.
+**Don Quixote:** I ja wielce miłuję dziatki! Azaliż nie są to stworzenia najczystsze pod słońcem?
+**Dongrang:** Ale teraz ich nie widać. Gdzie się podziały?
+**Yi Sang:** Dzieci, które dorosną do nauki pisma, zabiera się do rozmaitych fabryk.
+**Yi Sang:** Jest wśród nich i taka, którą ja zbudowałem… którą własnoręcznie zaprojektowałem.
+**Hong Lu:** Yi Sang…
+**Yi Sang:** Było to wnętrze stworzone, by możliwie sprawnie nadzorować ludzi. Nie sposób wymarzyć sobie wygodniejszego narzędzia do poganiania robotników.
+**Yi Sang:** Ich interes szedł wyśmienicie, a i mój zarobek był nader sowity, i zapewne właśnie dlatego.
+**Heathcliff:** …
+**Heathcliff:** No, ale… nie szastałeś tą kasą, żeby się popisać.
+**Heathcliff:** Wszystko oddałeś na Koło.
+**Ishmael:** …Pamiętasz? Pierwsza technika, jaka wyszła spod mojej ręki, kiedy znalazła się dla mnie posada w T Corp.
+**Hong Lu:** Identyfikatory, tak?
+**Ishmael:** Tak, miały pomagać dzieciom, które się zgubiły.
+**Ishmael:** Śmieszne, co? Marzyło mi się, że dzięki nim więcej dzieci wzruszająco odnajdzie rodziców.
+**Ishmael:** A teraz… we wszystkich fabrykach mierzy się nimi czas pracy.
+**Ishmael:** Nawet ja, ich twórca, muszę przy robocie nosić taki identyfikator.
+**Yi Sang:** Takie to były nasze osiągnięcia w T Corp.
+**Yi Sang:** Dlatego właśnie… jeszcze mocniej uczepiłem się techniki Lustra.
+**Yi Sang:** Albowiem pragnąłem czysto, czysto… oddać się samemu zgłębianiu.
+**Yi Sang:** Tak, by nikomu… niczego nie odbierać.
+**Sang Yi** (*Dociekanie*): Czy już wtedy, gdy przenosiłeś się do T Corp., uciekając przed grabieżą i wyzyskiem… nie domyślałeś się tego, Yi Sang?
+**Sang Yi:** Że jeśli sam nie chcesz być wyzyskiwany, ktoś inny musi być wyzyskiwany za ciebie.
+**Sang Yi:** Więc nie miej wyrzutów sumienia.
 
 *— Po walce —*
 
-**Stephanette** (*???*): It's a beautiful yet poignant story, isn't it?
-**Stephanette:** If all the stories in the world were happy ones, the skies might not have needed stars anymore.
-**Stephanette:** In solitude and darkness are stars born.
-**Stephanette:** You loved my stories for the same reason.
-**Stephanette:** ……
-**Stephanette:** I'll tell you tales of more worlds.
-**Stephanette:** So cry for me. In my stead, and in everyone else's.
+#### Coraz gwarniejsze Koło Dziewięciu
+
+**Yi Sang:** Kwiaty przekwitły, a wszelkie stworzenie zaczęło spieszyć kroku.
+**Yi Sang:** Z dnia na dzień przybywało tych, którzy tu zachodzili, a zgiełku przybywało dwakroć szybciej.
+**Dongbaek** (*Koło Dziewięciu*): To nie jest jakiś wiejski jarmark, do licha. Za głośno tu.
+**Dongbaek:** …Kiedy było nas dziewięcioro, było w sam raz.
+**Don Quixote:** Ooo… iluż to dziwów tu przybyło! Czy mogę owych wynalazków choć dotknąć?
+**Dongbaek:** …Zamkniesz wreszcie buzię?
+**Don Quixote:** Khmmm…
+**Dante:** Straszna jest…
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Dongbaek, nie bądź taka. Przecież tu po prostu tętni życie.
+**Yi Sang:** Jedni brali gwar za hałas… // Inni nie witali go z radością…
+**Yi Sang:** Jedni brali rozgardiasz za wzrost. // Inni przyjmowali go jako krok ku nowej przemianie.
+**Yi Sang:** Ja… jak zawsze patrzyłem z ukosa.
+**Yi Sang:** Bo jak po dniach pełnych słońca przychodzą niekiedy dni samej ulewy…
+**Yi Sang:** tak uważałem, że nie ma sensu dociekać kaprysów pogody.
+**Yi Sang:** Czekałem tylko, aż się uspokoi, i wyglądałem tego dnia.
 
 *— Po walce —*
 
-#### Withering League of Nine Littérateurs
-
-**Ishmael:** Isn't this a concept incinerator?
-**Ishmael:** What is it doing here...
-**Outis:** We've received an official notice that private technological invention groups of five or more people not registered as a business require a permit from T Corp.
-**Outis:** The same goes for technology. Everything that hasn't been authorized by the Wing's tech agency will be confiscated.
-**Outis:** Whether they're registered or taken by force... they'll be used in ways none of us wanted.
-**Outis:** That is why we will rid the world of them before that happens.
-**Ishmael:** But, why now of all times? Is it because of the League's gatherings... No, is this about the window...?
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Wait, wait. This idea that we have to make technology in secret could be a pitfall, you know? Who knows, T Corp. might just give us the approval.
-**Outis:** A foolish question. Did you forget the reason the League of Nine was established? We gathered together for the pure pursuit of knowledge. Not to serve Wings like pathetic mules.
-**Outis:** We deserted our hometowns for this cause, and now you suggest that we yield our knowledge? After all we've been through?
-**Dongrang:** Let's see the bigger picture. Rather than just T Corp, wouldn't the City as a whole be benefiting from them?
-**Dongrang:** Technology only has value when it's used for others. Until then, they're mere toys.
-**Dongrang:** With this healing technology I've developed, I could save at least hundreds of lives in the City.
-**Dongrang:** Should we really squander that chance... on protecting this make-believe organization?
-**Dongbaek** (*League of Nine Littérateurs*): Dongrang, don't make clumsy attempts unless you're planning to save everyone in the City.
-**Dongbaek:** If I thought this measly technology had what it takes to give every single person the help they needed, I would've given my all for it.
-**Dongbaek:** But... you think that'll change anything? The world will still be a terrible mess.
-**Dongrang:** ……
-**Dongrang:** You're right, I thought wrong. What's the point in all this.
-**Dongrang:** Wow... Look at that... It really does a good job at burning things. You think its creator was a researcher who had an ardor for genuine study like us?
-**Yi Sang:** Dongrang... Are you certain you're alright?
-**Dongrang:** Hey, check this out, Yi Sang.
-**Dongrang:** I chanced upon this curious thing in the Backstreets.
-**Dongrang:** It's apparently an item a Wing called K Corp. is producing these days. It's a swarm of nanobots that look like liquid to the naked eye, and when you inject it...
-**Dongrang:** No matter how badly you're crushed, hurt, fractured, ripped, torn, or chopped away...
-**Dongrang:** It all heals up in seconds. Amazing, isn't it? It only takes a short while for the pain to be gone. Hahaha.
-**Dongrang:** It was perfectly fine to be hurt. I didn't have to strain my body and heart trying to cure things. I was so stupid, wasn't I?
-**Yi Sang:** ...Dongrang.
-
-*— Po walce —*
-
-**Yi Sang:** There was wilting among the nine.
-**Yi Sang:** Those who indulged in research with purity and astonishment on their faces as they did in the old days have already withdrawn their buds.
-**Yi Sang:** In exchange, unfamiliar sounds began to fill the air.
-**Yi Sang:** Orderly footsteps, sounds of wind-up keys that signify their position, and heavy, low voices.
-**Outis:** Why... Why did you tell them the League's location, Aneung?
-**Sinclair:** ...Anyone would have done the same.
-**Sinclair:** They said if I don't reveal the source of the technology... I'll be forcefully repatriated to S Corp.
-**Dongbaek** (*League of Nine Littérateurs*): Then you should've braced for it! Have the guts to bite your tongue and die if you couldn't stand to survive alone in the hometown!
-**Ishmael:** W-Why are these people dragging me away?
-**Ishmael:** Why is it a crime that I couldn't yield my technology?
-**Ishmael:** My technology was worthless! You said it yourself, Young-ji! Help! I don't want to go!
-**Hong Lu:** ……
-**Hong Lu:** No matter how hard we think... There's really only one way.
-**Hong Lu:** It'll all be over once I go back. If I give away the glass...
-**Dongbaek:** If you're caught, the League will be done for. Who knows what might they do with your technology once it falls into their hands?
-**Yi Sang:** The voices of desperation ringing in the air did not change a thing.
-**Yi Sang:** And so, there were those who rejected the notion of yielding their creations...
-**Meursault:** I knew my turn would come.
-**Meursault:** And... I don't believe we'll ever see each other again.
-**Yi Sang:** Those who calmly let themselves be taken away...
-**Gregor:** I'm bored of living in hiding.
-**Gregor:** I've decided to go my own way. Let's hope we never meet again.
-**Yi Sang:** Those who left on their own...
-**Faust:** I saw a child who resembled the ocean.
-**Faust:** It's not like the glass... or the mirror, but I like the things reflected on the waves and tides of the ocean.
-**Faust:** Since I couldn't fathom the depth of the waters, I decided to follow along.
-**Yi Sang:** And those who forever disappeared, leaving unknowable parting remarks.
-**Yi Sang:** Like that... winter approached.
-**Ishmael:** ……
-**Ishmael:** That was a painful experience. It was like I was actually in the shoes of a League of Nine member...
-**Faust:** We're synchronizing with their memories. It's only natural that their traces will influence us.
+**Dongbaek** (*Koło Dziewięciu*): …
+**Dongbaek:** Na ten Wieczór Romantechniki Young-ji też nie przyszedł.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Podobno dostał oficjalne zaproszenie od Skrzydła. To już chyba drugie.
+**Faust:** Nie wiadomo, od którego Skrzydła?
+**Gregor:** Tego nikt nie wie.
+**Dongrang:** Czemu się krzywisz? To ty uparcie odrzucałaś propozycję brata Young-jiego, żebyście pojechali razem, Dongbaek.
+**Dongbaek:** …
+**Dongrang:** Nie trzeba się tak kurczowo trzymać liczby dziewięć. Co z tego, jeśli będzie nas ośmioro albo pięcioro?
+**Rodion:** Słuchaj, Dongrang… długo jeszcze będziesz się bawić w tę lecznicę dla zwierzaków?
+**Rodion:** Podobno pan Young-ji należy do tej grupy, więc człowiek specjalnie wyczyścił cały napięty grafik, żeby tu wpaść… a tu same dziecinne zabawki.
+**Dongrang:** O, Nul-in. Kopę lat. Miło znów zobaczyć tu krajana.
+**Dongrang:** Jesteś w T Corp. krócej niż my, a aklimatyzacja poszła ci chyba szybciej.
+**Dongrang:** Ale… że niby dziecinne zabawki? Trochę mi przykro.
+**Dongrang:** Kto wie, że zwierzęta czują ból tak samo jak ludzie, ten nie rzuca takich słów na wiatr.
+**Rodion:** No, jak te twoje zwierzaki zaczną ci się odwdzięczać i znosić pieniądze~ to wtedy odwołam.
+**Dongbaek:** Nul-in, masz to miejsce za tandetny dom aukcyjny, gdzie się handluje techniką?
+**Dongbaek:** Jeszcze parę miesięcy temu szkoda ci było na nas spojrzenia, bo “komu dziś potrzebne Wieczory Romantechniki”… a teraz węszysz, czy nie skapną ci jakieś okruchy, co?
+**Dongrang:** Dongbaek…
+**Dongbaek:** Nie myśl, że cię bronię. Po prostu nie mogę patrzeć na tę gębę.
+**Dongbaek:** Ale… czemu ty się tak zawziąłeś na leczenie zwierząt? To nawet nie ludzie. Z czego ty będziesz żył?
+**Dongrang:** Ale zrzędzisz. No to może otworzę budkę z kurczakami?
+**Dongbaek:** Co?
+**Dongrang:** Słuchaj. Najpierw sprawiam, że kurczakom wyrasta mnóstwo skrzydeł… a potem odcinam je tak, żeby nic nie poczuły.
+**Dongrang:** Do latania wystarczy jedna para skrzydeł. Ludzie się cieszą, bo mają mięso, a kurczaki się cieszą, bo nic nie tracą.
+**Dongbaek:** No wiesz…
+**Yi Sang:** A jakąż nazwę nadasz tym kurczakom?
+**Dongrang:** Hm, może “Pulchny Kurczak”?
+**Dongbaek:** Dongrang, nigdy, przenigdy nie wymyślaj nazw. Zrozumiano?
+**Yi Sang:** Zdało mi się wtedy, że słyszę dźwięk, choć nikły.
+**Yi Sang:** Był to dźwięk pęknięcia.
+**Yi Sang:** Dlaczego puściłem go mimo uszu, choć wiedziałem, do czego może doprowadzić jedno małe pęknięcie…
+**Yi Sang:** Może chciałem udać, że go nie słyszę… Ta myśl…
+**Yi Sang:** Że wystarczy patrzeć z ukosa, aż samo wsiąknie… że to była lekkomyślność… ta myśl…
+**Yi Sang:** przychodzi mi dopiero teraz.
+**Dongrang:** Wiesz co, Dongbaek?
+**Dongrang:** Twoje słowa wcale mnie nie pocieszyły.
+**Dongrang:** Za to słowa Nul-ina dużo mi uświadomiły.
+**Dongrang:** Że choćbym nie wiem jak się starał, technika, która nie przyda się od razu… koniec końców nikogo nie obejdzie…
 
 *— Po walce —*
 
-**Yi Sang:** As it turned out, each of us wanted to protect a different point in time.
-**Yi Sang:** Some wished it to stop where it was,
-**Yi Sang:** While some wished it to advance.
-**Yi Sang:** In my case...
-*Wham! Wham! Wham!*
-**Class 2 Collector** (*T Corp.*): We have received a report that you are in possession of unauthorized technology.
-**Dongbaek** (*League of Nine Littérateurs*): I sent Young-ji a letter in advance telling him to seek refuge.
-**Dongbaek:** We must hide the glass window and the mirror in the basement before they can take them.
-**Dongbaek:** Dongrang and I will carry them to safety... I want the rest of you to hold the door while we do.
+**Stephanette** (*???*): Piękna opowieść, a jednak jakoś smutna, prawda?
+**Stephanette:** Gdyby wszystkie opowieści były tylko szczęśliwe, może niebo nie potrzebowałoby już gwiazd.
+**Stephanette:** Bo gwiazdy rodzą się z samotności i ciemności.
+**Stephanette:** I właśnie dlatego kochałeś moje opowieści.
+**Stephanette:** …
+**Stephanette:** Ja będę ci opowiadać o kolejnych światach.
+**Stephanette:** A ty płacz za mnie. Za mnie i za całą resztę.
 
 *— Po walce —*
 
-**Class 4 Collector** (*T Corp.*): Where is Young-ji, the League of Nine Littérateurs' leader, and his glass technology?
-**Dongbaek** (*League of Nine Littérateurs*): ……
-**Class 4 Collector:** This is the price you pay for the time you've spent wrongly.
-**Class 4 Collector:** Open the door to the basement.
-**Dongbaek:** How do they know about the basement...
-**Dongbaek:** One of us betrayed the league.
-**Dongbaek:** Gap-ryong is nowhere to be seen since yesterday... It must've been him.
-**Outis:** That matters no longer, Dongbaek. We must run, now.
-**Dongbaek:** ...Say, how about I treat you to a stunning fireworks display for the last time? Fire can be a rather pretty flower when seen from a distance.
-**Outis:** Dongbaek, are you planning to...
-**Dongbaek:** Let me ask for the last time. None of you here are traitors, right?
-**Yi Sang:** There's no doubt about it.
-**Outis:** You're asking a ridiculous question.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): ……
-**Dongrang:** ...It was me, Dongbaek. I sold the League out.
-**Dongbaek:** ……
-The last things that entered my sight with the sound of the explosion were Dongbaek's half-scorched face...
-And...
-Our League... burning down in a colorless fire.
+#### Więdnące Koło Dziewięciu
 
-#### Emptied League of Nine Littérateurs
-
-**Yi Sang:** ……
-**Yi Sang:** That isn't quite right, Dongrang. You never confessed the truth to Dongbaek.
-**Yi Sang:** Dongbaek... has remained oblivious to it. Thusly, she constantly harbored suspicion against us, knowing that it must have been one of us.
-
-#### Screening Room
-
-**Dongrang:** It was me, Dongbaek. I ratted out the group.
-**Dongbaek:** I knew it... It had to be...!!! You... you... fucking traitor!!!!
-
-#### Emptied League of Nine Littérateurs
-
-**Yi Sang:** The revelation is what colored Dongbaek's dying eyes with wrath...
-**Yi Sang:** And caused the frail E.G.O to break and fall, snapping, scattering into petals.
-**Dongrang:** ...You know, Yi Sang?
-**Dongrang:** Loud ticks of clocks at your front door are a sign that T Corp's tech agency employees have come to your house.
-**Dongrang:** I'm sure most of them were visited by the agency. It's an unforgettable experience. Yet it's one you couldn't have known since you must've been under T Corp's grace as a skilled architect.
-**Dongrang:** The first visit tends to be sudden and quiet. Most are flustered by the unexpected arrival... but they still keep their pride and faith as a member of the League.
-**Dongrang:** The agency knows that as well. They also know that their visit instilled the fear that they might come again whenever they'd like.
-**Dongrang:** The second visit is when things start to change. They now know where my time flows from and where it's headed.
-**Dongrang:** They have my past, present, and future. The shapes of all my weaknesses and desires are in their hands.
-**Dongrang:** What would have been your choice? Under the same circumstances, would you have chosen differently?
-**Dongrang:** And if so... can you say for sure that you would have?
-**Class 2 Collector** (*T Corp.*): Organics.
-**Dongrang:** ……
-
-#### Nest T’s Roads
-
-**Class 2 Collector:** In particular, the regeneration and treatment of animals are your interests, right?
-**Class 2 Collector:** Do you know about K Corp, a Wing we've been working with recently? It's an emerging one, whose Nest is filled with an emerald glow.
-**Class 2 Collector:** That Wing might be interested in your technology.
-**Dongrang:** ……
-**Class 2 Collector:** ...I'm sure you know that this is not a common opportunity.
-
-#### Emptied League of Nine Littérateurs
-
-**Yi Sang:** So, did you accomplish your wish there at last, Dongrang?
-**Dongrang:** ……
+**Ishmael:** Czy to nie jest spalarka pojęć?
+**Ishmael:** Skąd tu spalarka…
+**Outis:** Przyszło pismo urzędowe: każde prywatne zgromadzenie pięciu lub więcej osób, niezarejestrowane jako działalność gospodarcza, a służące wynalazkom technicznym, wymaga oficjalnego zezwolenia T Corp.
+**Outis:** Z techniką tak samo. Wszystko, na co Agencja Techniki T Corp. nie wyda zezwolenia, zostanie skonfiskowane.
+**Outis:** A czy Agencja to zarejestruje, czy nam odbierze… koniec końców tak czy inaczej zostanie to użyte w sposób, jakiego nikt z nas nie chciał.
+**Outis:** Dlatego zniszczymy to własnymi rękami, zanim do tego dojdzie.
+**Ishmael:** Ale czemu akurat teraz? Czy to przez spotkania naszego Koła… nie, przez tę Szybę…?
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Chwila, chwila. Czy to nie pułapka, ten pomysł, że technikę trzeba tworzyć w ukryciu? Kto wie, może T Corp. da nam zezwolenie.
+**Outis:** Niedorzeczne pytanie. Zapomniałeś, po co powstało Koło Dziewięciu? Zebraliśmy się dla czystego zgłębiania wiedzy. Nie po to, by zostać jucznymi mułami jakiegoś Skrzydła.
+**Outis:** Porzuciliśmy nawet rodzinne strony, a teraz mamy oddać wiedzę T Corp.? Teraz?
+**Dongrang:** Spójrzmy szerzej. Nie wydaje ci się, że przejmie ją nie T Corp., tylko Miasto?
+**Dongrang:** Technika nabiera wartości dopiero wtedy, gdy służy innym. Do tego czasu to tylko zabawka.
+**Dongrang:** Sama ta jedna technika leczenia, którą stworzyłem, mogłaby uratować w tym Mieście co najmniej kilkaset osób.
+**Dongrang:** A ja mam to wyrzucić, żeby bronić tego bezcielesnego… złudzenia zwanego Kołem Dziewięciu?
+**Dongbaek** (*Koło Dziewięciu*): Dongrang, jeśli nie zamierzasz zbawić wszystkich ludzi w Mieście, daruj sobie te nieporadne próby.
+**Dongbaek:** Gdybym myślała, że taka marna technika może uratować wszystkich, dawno oddałabym jej wszystko.
+**Dongbaek:** Ale… myślisz, że to coś zmieni? Dalej będzie syf i bałagan.
+**Dongrang:** …
+**Dongrang:** No tak, źle myślałem. Co to wszystko w ogóle jest warte.
+**Dongrang:** Ojej… ta spalarka… ale ładnie się pali. Ciekawe, czy ten, kto ją zbudował, też był badaczem, któremu chodziło tylko o czyste zgłębianie wiedzy, jak nam?
+**Yi Sang:** Dongrangu… czy aby na pewno nic ci nie jest?
+**Dongrang:** Ach, zobacz, Yi Sang.
+**Dongrang:** Przypadkiem trafiłem w Zaułkach na ciekawą rzecz.
+**Dongrang:** Podobno produkuje to teraz inne Skrzydło, K Corp. Rój nanorobotów tak drobnych, że wyglądają jak płyn. Jak się to wstrzyknie…
+**Dongrang:** to choćbyś był zmiażdżony, ranny, połamany, rozpruty, porąbany, poćwiartowany…
+**Dongrang:** zaraz się regenerujesz. Niesamowite, nie? A od pewnego momentu w ogóle przestaje się czuć ból. Ha, ha, ha.
+**Dongrang:** Czyli można było spokojnie dać się zranić. Wcale nie musiałem się sam męczyć z leczeniem i przeżywać tego w sercu. Ale byłem głupi, prawda?
+**Yi Sang:** …Dongrangu.
 
 *— Po walce —*
 
-**Yi Sang:** The explosion of the League of Nine shattered everything there was, and everything came to a halt for me as well.
-**Yi Sang:** To stop means to cease caring... It is a state of indifference.
-**Yi Sang:** In other words...
-**Yi Sang:** It no longer mattered if I was weathered and stomped.
-**Yi Sang:** But that was when someone held me by the arm.
-**Gubo** (*???*): Are you going to stand still and let T Corp's tech agency take you away? Someone like you? Have you finally gone mad, Yi Sang?
-**Gubo:** You must come with me.
-**Yi Sang:** What could I have done other than nod?
-**Yi Sang:** If he told me to be apprehended by the tech agency employees, I would have nodded all the same.
-**Yi Sang:** If he told me to put all of the mirror technology into a concept incinerator, I would have done so.
-**Yi Sang:** If he told me to hide on the spot and pretend I know nothing, I would have followed it.
-**Yi Sang:** How many of the nine survived and ran away...
-**Yi Sang:** I do not know.
+**Yi Sang:** W dziewiątce zagościło więdnięcie.
+**Yi Sang:** Ci, którzy jak za dawnych dni badali z twarzami pełnymi czystości i zachwytu, zwinęli już swoje pąki.
+**Yi Sang:** W zamian zaczęły napływać obce dźwięki.
+**Yi Sang:** Miarowe kroki, terkot nakręcanych mechanizmów sprawdzających tożsamość, ciężkie, niskie głosy.
+**Outis:** Czemu… zdradziłeś im, gdzie jest Koło, Aneung?
+**Sinclair:** …Każdy by tak zrobił.
+**Sinclair:** Powiedzieli, że jeśli nie wyjawię, skąd pochodzi technika… odeślą mnie siłą do S Corp.!
+**Dongbaek** (*Koło Dziewięciu*): To trzeba było wrócić w rodzinne strony i sam sobie odgryźć język!
+**Ishmael:** C-czemu ci ludzie mnie zabierają?
+**Ishmael:** Od kiedy to zbrodnia, że nie oddało się techniki?
+**Ishmael:** Mówiłeś, że moja technika nic nie jest warta! Sam to powiedziałeś, Young-ji! Pomóż! Nie chcę, żeby mnie zabrali!
+**Hong Lu:** …
+**Hong Lu:** Jak by na to nie patrzeć… wyjście jest tylko jedno.
+**Hong Lu:** Wystarczy, że wrócę, i wszystko się skończy. Jeśli oddam szkło…
+**Dongbaek:** Jeśli cię zgarną, to koniec Koła. Wiesz, co oni zrobią z techniką szkła, kiedy wpadnie im w ręce?
+**Yi Sang:** Choć krzyk rozpaczy krążył po izbie, nic się nie zmieniało.
+**Yi Sang:** I tak byli ci, którzy upierali się, że nie oddadzą techniki…
+**Meursault:** Wiedziałem, że przyjdzie i moja kolej.
+**Meursault:** I… sądzę, że już się nie zobaczymy.
+**Yi Sang:** ci, którzy dali się zabrać ze spokojem…
+**Gregor:** Nudzi mi się już to ciągłe ukrywanie.
+**Gregor:** Postanowiłem pójść własną drogą. Najlepiej, żebyśmy się więcej nie widzieli.
+**Yi Sang:** byli i tacy, którzy odeszli o własnych siłach…
+**Faust:** Jest takie dziecko, podobne do morza.
+**Faust:** Nie jest jak szkło… ani jak Lustro, ale lubię to, co odbija się w falach i grzywach morza.
+**Faust:** Głębi nie sposób zmierzyć, więc pójdę za nim.
+**Yi Sang:** byli wreszcie i tacy, którzy zostawili po sobie niezrozumiałe słowa i przepadli na zawsze.
+**Yi Sang:** Tak oto… nadchodziła zima.
+**Ishmael:** …
+**Ishmael:** To było bolesne. Jakbym naprawdę stała się członkinią Koła Dziewięciu…
+**Faust:** Bo stapiamy się ze wspomnieniami. Nic dziwnego, że ślady przeszłości na nas wpływają.
 
 *— Po walce —*
 
-**Stephanette** (*???*): Don't be so sad...
-**Stephanette:** I don't want to use your tears to fight the flow of time...
-**Stephanette:** Those tears are better reserved for those who need them more dearly.
-**Stephanette:** Don't forget... You're a nameless star, hanging in the sky for everyone who is in suffering...
-
-#### K Corp. Laboratory
-
-**Prudish K Corp. Executive** (*K Corp.*): With the passing of Ms. Stephanette... We at K Corp. would like to take a moment to express our condolences, honoring her noble will...
-**Alfonso** (*K Corp.*): What's the need to be so roundabout?
-**Alfonso:** You know there's something you really want to say: which one of us will be the next chief executive...
-**Prudish K Corp. Executive:** ...Mm.
-**Impulsive K Corp. Executive** (*K Corp.*): Kehm…
-**Alfonso:** Well... The nomination should be simple, right? What did each of us do, and how much did it help to contribute to the growth of this Wing and its Nest...
-**Impulsive K Corp. Executive:** Ever since Ms. Stephanette began struggling to even speak due to her age... I started extracting the tears in her stead.
-**Prudish K Corp. Executive:** What... Having your men buy and read those 'gut-wrenching and heartwarming stories' out loud? I saw the tear production going down, too.
-**Impulsive K Corp. Executive:** ...Are you serious?
-**Prudish K Corp. Executive:** Kah... W-Wait.
-**Impulsive K Corp. Executive:** This is what happens when you run your mouth rashly. You knew my temper and still decided to play with fire?
-**Prudish K Corp. Executive:** Hngh... The board of directors won't... let you get away with this...
-**Impulsive K Corp. Executive:** I'll make sure that you're finished before that happens.
-**Alfonso:** ……
-**Alfonso:** Ah, our dear Ms. Stephanette... You were so kind even after you've gone.
-**Alfonso:** The tears don't have to be by noble means after all.
-**Alfonso:** Everyone, I believe I've found the answer.
-**Alfonso:** To take the seat of the chief executive, there's only one simple thing to do: ensure the prosperity of K Corp.
-**Alfonso:** All that's left now is for the board of directors to cast their votes.
-**Don Quixote:** Stop them this instant...! It appalls me greatly to think that one must suffer everlasting sights of despair in captivity for the many...
-**Faust:** Your pleas won't reach them. This one didn't come from Yi Sang... It's a fragmented scene concerning the tears.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ah, in case you aren't familiar, that one Singularity has saved countless lives.
-**Dongrang:** It was like someone fulfilled my old dream I couldn't make true.
-**Rodion:** ……
-**Dongrang:** If, say, I were in that vat... I would have gladly given up everything I had. Every single thing, with no exception.
-**Dongrang:** So all we can do is just... look at it with gratitude and respect.
-**Dongrang:** Like looking up at the stars in my hometown.
+**Yi Sang:** Zda się, że każdy pragnął ocalić inną chwilę.
+**Yi Sang:** Jedni chcieli, by wszystko zatrzymało się tak, jak jest,
+**Yi Sang:** inni chcieli iść naprzód.
+**Yi Sang:** Ja…
+Łup! Łup! Łup!
+**Poborca 2. klasy** (*T Corp.*): Otrzymaliśmy zgłoszenie, że posiadacie technikę bez zezwolenia.
+**Dongbaek** (*Koło Dziewięciu*): Do Young-jiego wysłałam już list, żeby się ukrył.
+**Dongbaek:** Zanim oni to zabiorą, musimy schować szkło i Lustro w piwnicy.
+**Dongbaek:** Ja i Dongrang to przeniesiemy… a wy trzymajcie drzwi.
 
 *— Po walce —*
 
-**Yi Sang:** An overlong silence shrouded the passage of time.
-**Yi Sang:** All my time during it was a mere adjunct.
-**Yi Sang:** In the square wholly painted white, only two visitors came to see me.
+**Poborca 4. klasy** (*T Corp.*): Gdzie przywódca Koła Dziewięciu, Young-ji, i technika szkła?
+**Dongbaek** (*Koło Dziewięciu*): …
+**Poborca 4. klasy:** Oto zapłata za czas, który źle spożytkowaliście.
+**Poborca 4. klasy:** Otworzyć piwnicę.
+**Dongbaek:** Wiedzą nawet o piwnicy…
+**Dongbaek:** Ktoś z nas zdradził.
+**Dongbaek:** Gap-ryong, który wczoraj przepadł… to jego sprawka?
+**Outis:** To już nieważne, Dongbaek. Trzeba uciekać.
+**Dongbaek:** …Hej, nie chcecie na koniec zobaczyć odjazdowych fajerwerków? Ogień z daleka też jest całkiem ładnym kwiatem.
+**Outis:** Dongbaek. Chyba nie chcesz tego miejsca…
+**Dongbaek:** Zapytam ostatni raz. Naprawdę nie ma wśród was zdrajcy?
+**Yi Sang:** Czyż może być inaczej?
+**Outis:** Niedorzeczne pytanie.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): …
+**Dongrang:** …To ja, Dongbaek. To ja sprzedałem Koło.
+**Dongbaek:** …
+Ostatnie, co zobaczyłem, to wśród huku eksplozji na wpół spalona twarz Dongbaek…
+I…
+nasze… Koło Dziewięciu, płonące bez żadnej barwy.
 
-#### N Corp. Cubic Room
+#### Koło Dziewięciu, z którego nic nie zostało
 
-**Yi Sang:** To supplement... One visited in the square within the square, and the other visited in the square within the square within the square.
-**Gubo** (*N Corp.*): You're free to do your research here.
-**Gubo:** The mirror you seemed to love so dearly.
-**Gubo:** Don't forget to eat your meals and supplements every day.
-**Yi Sang:** There was no one left to gaze at the mirror and enjoy its sight, and it ceased to be a tool of amusement...
-**Yi Sang:** Yet I still held on to it, for a reason...
-**Sang Yi** (*Yeonsim*): You wouldn't talk to even Gubo these days. You've been grasping at the mirror all day long.
-**Sang Yi:** He just stared at your back before leaving. The expression on his face wasn't so good.
-**Yi Sang:** It concerns me not. I would much rather face you and talk to you.
-**Yi Sang:** When I turn away, I would like you to do the same.
-**Sang Yi:** Yi Sang, Gubo genuinely cares about you. You know that, right?
-**Sang Yi:** I'm pretty sure you're the biggest reason he decided to join the League before it fell apart.
-**Yi Sang:** That is untrue. The one Gubo cares for the most... would be himself.
-**Yi Sang:** He simply happened to chance upon me while looking for things to make him stand out.
-**Sang Yi:** Then... let him do that. You can be under the limelight as long as you're standing next to him.
-**Sang Yi:** Right now, N Corp's director has been trying to form a new League of Nine with you, Gubo, and Aseah.
-**Yi Sang:** I cannot bring myself to call that organization the League when its roots are entirely different. It has simply borrowed the name that will have to be returned one day.
-**Yi Sang:** ...How go the affairs in the world outside? With your wings, you can be anywhere you'd like.
-**Sang Yi:** The outside... Haah. It's the same, tiring stuff. The world always flows along the same current.
-**Sang Yi:** Isn't that the truth? The League used to be bound with such strong solidarity, but now it has disbanded...
-**Sang Yi:** There's no point in feeling joy or despair over every passing moment.
-**Sang Yi:** So I want you to stay here with me. Be someone I can talk with.
+**Yi Sang:** …
+**Yi Sang:** Nie, Dongrangu. Nie powiedziałeś Dongbaek prawdy.
+**Yi Sang:** Dongbaek… nigdy się nie dowiedziała. Dlatego całe życie podejrzewała któregoś z nas.
 
-*— Po walce —*
+#### Sala projekcyjna
 
-**Hong Lu:** What did that fellow named Gubo want to do with the mirror, I wonder?
-**Yi Sang:** What exactly N Corp. wished to do... I do not know in detail. I did not bother to ask.
-**Yi Sang:** However...
-**Hermann** (*N Corp.*): How do you like it here, is it comfortable enough? Are you keeping yourself fed?
-**Yi Sang:** ……
-**Gubo** (*N Corp.*): Like I said, ma'am, he is a reticent man.
-**Hermann:** Do you know of a way... to destroy all the worlds and the myriad possibilities they represent in the mirror and the glass window?
-**Yi Sang:** I...
-**Hermann:** Of course you'd say no. I am telling you what to study.
-**Hermann:** Even if you say you don't want to, I have plenty of other ways.
-**Hermann:** But I thought I should have the courtesy to politely ask you first, for your friend's sake.
-**Hermann:** Ah, let's keep this as a little secret between the three of us, shall we?
-**Hermann:** ...Are the two still reluctant to rejoin the League? Aseah didn't seem to care either way, but these two are being tricky.
-**Gubo:** There is no need for concern. They'll make up their minds soon.
-**Gubo:** The new League formed here will be more powerful than ever. It's backed by none other than Miss Hermann.
-**Gubo:** What is the problem? Are you hesitant to take the offer without Dongrang and Dongbaek to accompany you?
-**Gubo:** ...Do you really not see that I can only set my mind at ease once you make your stance clear?
-**Yi Sang:** My mind has not changed from before.
-**Gubo:** ……
-**Sang Yi** (*Yeonsim*): ...Destruction of the mirror worlds, huh. Gubo and Hermann seemed pretty serious about it.
-**Yi Sang:** You would be right. Once they have set their mind on it, it will undoubtedly be done.
-**Yi Sang:** And I... would end up aiding him in his purpose...
-**Yi Sang:** However...
-**Yi Sang:** I do not wish for you to perish as a result.
-**Yi Sang:** You must fly away and leave before Gubo destroys you as well.
-**Sang Yi:** ...What about you?
-**Yi Sang:** Is it not abundantly clear? There is nothing I am capable of. Unlike you, I have no wings to fly with.
-**Yi Sang:** I have no complaints. If I mutely follow whatever they demand, they will at least let me be.
-**Yi Sang:** As I have said, all that I have left... is you outside the mirror.
-**Sang Yi:** ...When you've suffered a loss, shouldn't you consider filling the void back up with new things?
-**Yi Sang:** What a peculiar question. This is all that is of my world, so how will I be able to fill it anew?
-**Yi Sang:** After that, you wouldn't show up before me for a time.
-**Yi Sang:** A question occurs to me at times.
-**Yi Sang:** I was the one who said this was all that I had, so why did you make such a devastated expression as though you lost everything?
-**Ishmael:** It sounds like the Yi Sang in the mirror...
-**Ishmael:** Wanted to keep him in this place. Telling him that it's not safe outside, so he should stay inside...
-**Sinclair:** But, why would he do such a...
-**Class 3 Collector** (*T Corp.*): We're here to seize the technology created by the League of Nine, an unauthorized organization with illicit activities.
-**Class 3 Collector:** Present your clocks and identify yourselves in detail.
-**Dante:** Did the tech agency staff follow him all the way there?
-**Meursault:** It's implausible for employees of T Corp's tech agency to chase him into N Corp.
-**Meursault:** Which suggests this is a foreign substance attempting to breach into the fathoms of ego.
+**Dongrang:** Tak naprawdę to byłem ja, Dongbaek. Ten, kto wtedy doniósł.
+**Dongbaek:** Wiedziałam… wiedziałam…!!!! Ty… ty… zdradziecki sukinsynu!!!!
+
+#### Koło Dziewięciu, z którego nic nie zostało
+
+**Yi Sang:** Dlatego oczy konającej Dongbaek zabarwił gniew…
+**Yi Sang:** a kruche E.G.O pękło, załamało się i rozsypało w płatki, zda się.
+**Dongrang:** …Wiesz co, Yi Sang?
+**Dongrang:** Jeśli przed drzwiami wyraźnie słychać tykanie, to znaczy, że w domu są już ludzie z Agencji Techniki T Corp.
+**Dongrang:** Większość z nas pewnie miała tę wizytę. Niezapomniane przeżycie. Ale ty o tym nie wiedziałeś. Wielce szanowny pan architekt korzystał przecież z łask T Corp.
+**Dongrang:** Zwykle pierwsza wizyta jest nagła i cicha. Zjawiają się niespodziewanie i większość się gubi, ale… w sercu wciąż jest jeszcze duma z Koła i wiara.
+**Dongrang:** Oni też o tym wiedzą. Ale wiedzą też, że wyryli w tobie strach, że w każdej chwili mogą wrócić.
+**Dongrang:** Od drugiej wizyty jest już inaczej. Bo oni wiedzą, skąd przypłynął mój czas i dokąd popłynie.
+**Dongrang:** Trzymają w garści moją przeszłość, teraźniejszość i przyszłość. Kształt moich słabości i pragnień jest cały w ich rękach.
+**Dongrang:** A ty co byś zrobił? Wybrałbyś inaczej niż ja?
+**Dongrang:** I… naprawdę możesz to powiedzieć z całą pewnością?
+**Poborca 2. klasy** (*T Corp.*): Organizmy.
+**Dongrang:** …
+
+#### Gdzieś na drogach T Corp.
+
+**Poborca 2. klasy:** A zwłaszcza, jak słyszę, interesuje cię regeneracyjne leczenie zwierząt.
+**Poborca 2. klasy:** Słyszałeś o K Corp., z którą ostatnio współpracujemy? To jedno z rosnących w siłę Skrzydeł, miasto pełne szmaragdowego blasku.
+**Poborca 2. klasy:** Zdaje się, że tam mogą się zainteresować twoją techniką.
+**Dongrang:** …
+**Poborca 2. klasy:** …Jak wiesz, taka okazja nie trafia się każdemu.
+
+#### Koło Dziewięciu, z którego nic nie zostało
+
+**Yi Sang:** I tak, Dongrangu, spełniłeś wreszcie swoje życzenie?
+**Dongrang:** …
 
 *— Po walce —*
 
-**Yi Sang:** You returned to me after some time... and spoke strange things.
-**Sang Yi** (*Yeonsim*): Yi Sang. When Gubo comes back with that blue supplement... keep it stored instead of swallowing it right away.
-**Sang Yi:** After around three days of doing so... you'll start seeing things you couldn't before.
-**Sang Yi:** When that day comes, you will have two options.
-**Sang Yi:** The first is to chew up all the supplements you've gathered.
-**Sang Yi:** It will put you into a deep sleep. But when you wake, everything will return to normalcy. You'll spend your days wholly dedicated to the mirror technology like this, chatting with me from time to time. The status quo will be preserved.
-**Sang Yi:** The second... is to leave this place.
-**Yi Sang:** I lack the wings to do so. How will I accomplish that?
-**Sang Yi:** A chicken may not be able to fly, but that doesn't stop it from flapping its wings.
-**Sang Yi:** It struggles... endlessly.
-**Yi Sang:** You perplex me. At this point in time... where must I even go? I have neither a hometown nor an awaiter to return to.
-**Sang Yi:** Be straightforward. If there is no hometown, you can walk ceaselessly until your feet decide to stop, and make that your new home.
-**Yi Sang:** I followed your words and avoided taking the blue supplements.
-
-#### A Hallway in N Corp.
-
-**Yi Sang:** Once I stopped taking the supplements, what had only been a blur carved a clear image onto my retina for the first time.
-**Yi Sang:** The room I was in was not closed. It has always been open, and I had the freedom to go anywhere.
-**Yi Sang:** Walking through the long and narrow hallway, I saw how my mirror was being used.
-**Yi Sang:** Then, a sudden wave of lassitude began to surge.
-**Yi Sang:** If I took the supplements and fell asleep, everything would have stayed alright.
-**Yi Sang:** And I wished to believe that there must have been a misunderstanding between Gubo and me.
-**Yi Sang:** Alas...
-**Yi Sang:** I stepped outside the white square and kept walking.
+**Yi Sang:** Wybuch Koła Dziewięciu rozbił wszystko w drobny mak i sprawił, że i we mnie wszystko stanęło.
+**Yi Sang:** Stanąć znaczy przestać się czymkolwiek przejmować… znaczy obojętność.
+**Yi Sang:** Czyli…
+**Yi Sang:** że było mi już wszystko jedno, czy zwietrzeję i zostanę zdeptany.
+**Yi Sang:** Lecz wtedy ktoś chwycił mnie za ramię.
+**Gubo** (*???*): Chcesz tak stać i dać się zabrać ludziom z Agencji Techniki T Corp.? Taki ktoś jak ty? Wreszcie postradałeś zmysły, Yi Sang?
+**Gubo:** Pójdziesz ze mną.
+**Yi Sang:** Cóż innego mogłem uczynić, prócz skinięcia głową?
+**Yi Sang:** Gdyby kazał mi dać się pojmać ludziom z Agencji Techniki T Corp., też bym skinął.
+**Yi Sang:** Gdyby kazał wrzucić całą technikę Lustra do spalarki pojęć, uczyniłbym i to.
+**Yi Sang:** Gdyby kazał mi ukryć się w miejscu i udawać, że o niczym nie wiem, postąpiłbym wedle jego woli.
+**Yi Sang:** Ilu z dziewięciorga przeżyło i zbiegło…
+**Yi Sang:** nie wiem.
 
 *— Po walce —*
 
-**Gubo** (*N Corp.*): Have you decided to leave, my foolish companion?
-**Yi Sang:** They were words not meant to persuade me, but merely to pounce at me...
-**Yi Sang:** Although they did not hurt, they may have left a mark.
-**Gubo:** You have nowhere to return to, and you're dragging that tottering body along?
-**Gubo:** Do you truly believe you will find a place to call home, wherever you might go?
-**Gubo:** Enjoy your rest, then.
-**Gubo:** I'll return once twilight arrives.
-**Yi Sang:** With that, I parted from Gubo, who was my last remaining compatriot.
-**Yi Sang:** I was thoroughly isolated.
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): That's right. With this, we all ended up alone.
-**Dongrang:** Only then...
-**Dongrang:** At long last.
+**Stephanette** (*???*): Nie smuć się tak bardzo…
+**Stephanette:** Nie chcę, by twoje łzy chroniły mnie nawet przed latami, które nadejdą…
+**Stephanette:** Te łzy powinny służyć ludziom, którzy potrzebują ich bardziej.
+**Stephanette:** Nie zapominaj, że jesteś… bezimienną gwiazdą wszystkich, którzy cierpią…
 
-#### K Corp. Laboratory
+#### Pracownia doświadczalna gdzieś w K Corp.
 
-**Dongrang:** My turn had come.
-**Sinclair:** ...This is the part where Mr. Dongrang hands the glass technology over to K Corp.
-**Sinclair:** We were in the League's shoes if only for a short while, so we know what's been going on.
+**Napuszony członek zarządu K Corp.** (*K Corp.*): Pani Stephanette odeszła… a my w K Corp., czcząc jej wzniosłą wolę, pragniemy wyrazić żal…
+**Alfonso** (*K Corp.*): Po co znowu te okrężne słowa?
+**Alfonso:** Przecież najbardziej chce pan powiedzieć coś innego. Kto z nas zasiądzie po niej w fotelu prezesa…
+**Napuszony członek zarządu K Corp.:** …Hm.
+**Porywczy członek zarządu K Corp.** (*K Corp.*): Ekhm…
+**Alfonso:** No cóż… czy sposób na fotel prezesa nie jest prosty? Kto i jak bardzo przysłużył się temu Skrzydłu i Gniazdu, kto je odrodził…
+**Porywczy członek zarządu K Corp.:** Ja, odkąd pani Stephanette ze starości z trudem mówiła… wyciskałem łzy w jej zastępstwie.
+**Napuszony członek zarządu K Corp.:** Co… te “ściskające za serce, ciepłe historyjki”? Pańska rola to kupić bajki i kazać podwładnym czytać je na głos, nie? A łez, jak widzę, coraz mniej.
+**Porywczy członek zarządu K Corp.:** …Skończył pan?
+**Napuszony członek zarządu K Corp.:** Kh… z-zaraz.
+**Porywczy członek zarządu K Corp.:** No właśnie, tak to się kończy, jak się mówi bez zastanowienia. Znał pan mój charakter, a mimo to tak pan sobie paplał?
+**Napuszony członek zarządu K Corp.:** Ugh… jeśli zarząd się dowie… nie puści panu… tego płazem…
+**Porywczy członek zarządu K Corp.:** Zanim to nastąpi, najpierw z panem skończę.
+**Alfonso:** …
+**Alfonso:** Ach, nasza droga pani Stephanette… Do samego końca była bezgranicznie łaskawa.
+**Alfonso:** Nigdzie przecież nie napisano, że łzy trzeba wylewać szlachetnie.
+**Alfonso:** Szanowni państwo, chyba znalazłem rozwiązanie.
+**Alfonso:** Sposób na fotel prezesa jest naprawdę prosty. Odrodzenie K Corp.
+**Alfonso:** Teraz zostało już tylko głosowanie zarządu.
+**Don Quixote:** Przestańcie…! Żeby dla dobra wszystkich ktoś musiał żyć w niewoli, oglądając tylko rozpacz…
+**Faust:** To do nich nie dotrze. To nie wspomnienie pana Yi Sanga… tylko odprysk sceny związanej z łzami.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Ach, może państwo nie wiedzą, ale ta jedna Osobliwość uratowała życie niezliczonym ludziom.
+**Dongrang:** Jakby ktoś spełnił za mnie moje dawne marzenie, którego nie zdołałem spełnić.
+**Rodion:** …
+**Dongrang:** Gdybym to ja był w tej kadzi… oddałbym wszystko z wdzięcznością. Do ostatka, wszystko.
+**Dongrang:** Więc jedyne, co możemy zrobić… to patrzeć na nie z wdzięcznością i szacunkiem.
+**Dongrang:** Jak na gwiazdy w rodzinnych stronach.
 
-#### Rowdy League of Nine Littérateurs
+*— Po walce —*
 
-**Dongrang:** ...But I must say it's a bit disheartening to hear you call them children's playthings.
-**Dongrang:** You won't be saying that once you learn that animals feel pain exactly like we do.
+**Yi Sang:** Bardzo długie milczenie okryło lata.
+**Yi Sang:** Cały mój czas był wtedy ledwie naddatkiem.
+**Yi Sang:** W kwadracie pobielonym ze wszystkich stron odwiedzało mnie tylko dwóch gości.
 
-#### Withering League of Nine Littérateurs
+#### N Corp. - kwadratowy pokój
 
-**Dongbaek** (*League of Nine Littérateurs*): Dongrang, don't make clumsy attempts unless you're planning to save everyone in the City.
-**Dongbaek:** If I thought this measly technology had what it takes to give every single person the help they needed, I would've given my all for it.
-**Dongbaek:** But... you think that'll change anything? The world will still be a terrible mess.
-**Dongrang:** It was perfectly fine to be hurt. I didn't have to strain my body and heart trying to cure things. I was so stupid, wasn't I?
-**Dongbaek:** Then you should've braced for it! Have the guts to bite your tongue and die if you couldn't stand to survive alone in the hometown!
+**Yi Sang:** Dodam… jeden odwiedzał kwadrat wewnątrz kwadratu, drugi zaś kwadrat wewnątrz kwadratu wewnątrz kwadratu.
+**Gubo** (*N Corp.*): Tutaj możesz badać, ile dusza zapragnie.
+**Gubo:** Tę technikę Lustra, którą tak kochałeś.
+**Gubo:** I nie zapominaj codziennie jeść posiłków i brać suplementów.
+**Yi Sang:** Nie było już nikogo, kto cieszyłby się, patrząc w Lustro, i nie była to już zabawa, lecz…
+**Yi Sang:** jeśli mimo to trzymałem się Lustra, to dlatego, że…
+**Sang Yi** (*Dociekanie*): Ostatnio nie rozmawiasz nawet z Gubem. Całymi dniami tylko ślęczysz nad Lustrem.
+**Sang Yi:** Popatrzył w milczeniu na twoje plecy i wyszedł. Nie miał zbyt dobrej miny.
+**Yi Sang:** Mniejsza z tym. Wolę rozmawiać z tobą twarzą w twarz.
+**Yi Sang:** Czyż i ty nie odwracasz się plecami, gdy ja się odwracam?
+**Sang Yi:** Yi Sang, Gubo naprawdę się o ciebie troszczy. Wiesz o tym, prawda?
+**Sang Yi:** To, że Gubo przyłączył się do Koła, choćby pod sam koniec, to chyba przede wszystkim twoja zasługa.
+**Yi Sang:** Bynajmniej. O kogo Gubo troszczy się najbardziej… to o samego siebie.
+**Yi Sang:** Szukał czegoś, dzięki czemu mógłby zabłysnąć, i akurat w oko wpadłem mu ja.
+**Sang Yi:** No to… pozwól mu zabłysnąć. Wystarczy, że będziesz przy nim, a i ty możesz lśnić.
+**Sang Yi:** Teraz dyrektorka N Corp. tworzy nowe Koło Dziewięciu z tobą, Gubem i Aseah.
+**Yi Sang:** Grupy, która od korzeni stała się czymś innym, nie mogę nazwać Kołem Dziewięciu. Ledwie pożyczyła imię, a przyjdzie dzień, gdy trzeba je będzie oddać.
+**Yi Sang:** …Jak tam na zewnątrz? Ty masz skrzydła, możesz się udać, dokąd zechcesz.
+**Sang Yi:** Na zewnątrz… ha. Ciągle to samo, aż nudno. Świat zawsze płynie tym samym nurtem.
+**Sang Yi:** Nie? Nawet Koło Dziewięciu, które spajała taka mocna więź, rozpierzchło się na wszystkie strony…
+**Sang Yi:** Nie ma żadnego sensu cieszyć się i rozpaczać nad każdą chwilą z osobna.
+**Sang Yi:** Więc chociaż ty zostań tu ze mną. I bądź moim rozmówcą.
 
-#### K Corp. Laboratory
+*— Po walce —*
 
-**Gregor:** Yup, looks like Dongrang's...
-**Alfonso** (*K Corp.*): Why the surprise? You must have heard stories about our Wing's Singularity.
-**Dongrang:** ...Looking at it in person felt different is all. I didn't think I would come all the way here...
-**Alfonso:** Yeah, most have similar reactions. So... can you remind me of what you can do?
-**Dongrang:** Ah, to start with an explanation of the technology I invented...
-**Alfonso:** My expectations are particularly high since I heard you were a member of the League of Nine. That... Young-ji person is still missing, is that right?
-**Dongrang:** ...Yes, he is.
-**Alfonso:** Well, it's a shame about the League disbanding... But it's fortunate we managed to recruit one of them.
-**Dongrang:** The League of Nine... always serves as a plentiful shade, doesn't it. Then and now...
-**Dongrang:** By the way, this reminds me of a thing that would cry at me like this in the past...
+**Hong Lu:** Co ten przyjaciel, Gubo, chciał zrobić z pomocą Lustra?
+**Yi Sang:** Co dokładnie zamierzano w N Corp.… tego i ja w szczegółach nie wiem. Nie dopytywałem.
+**Yi Sang:** Tyle tylko…
+**Hermann** (*N Corp.*): Jak ci tu, da się żyć? Jesz porządnie?
+**Yi Sang:** …
+**Gubo** (*N Corp.*): Czyż nie mówiłem, pani, że to człowiek wyjątkowo małomówny?
+**Hermann:** A czy wiesz również, jak zniszczyć świat w lustrze i w szybie… wszystkie te światy możliwości?
+**Yi Sang:** Ja…
+**Hermann:** Powiesz, że nie wiesz. To znaczy, że masz się tego dowiedzieć.
+**Hermann:** Nawet jeśli nie masz ochoty, zostaje mi jeszcze wiele sposobów.
+**Hermann:** Ale uznałam, że najpierw grzecznie zapytać to kwestia szacunku wobec twojego przyjaciela.
+**Hermann:** Ach, niech to zostanie naszym małym sekretem. Tylko we troje.
+**Hermann:** …Ci dwaj wciąż zwlekają z powrotem do Koła? Aseah, zdaje się, nie robi to żadnej różnicy. Za to ci dwaj są nieco kłopotliwi.
+**Gubo:** Proszę się nie obawiać. Wkrótce się zdecydują.
+**Gubo:** Koło Dziewięciu, które tu powstanie na nowo, będzie o wiele potężniejsze niż dawniej. Wspiera je przecież nie kto inny, jak pani Hermann.
+**Gubo:** Cóż, bez Dongranga i Dongbaek nie umiesz się zdecydować?
+**Gubo:** …Naprawdę nie rozumiesz, że dopiero gdy ty jasno wyrazisz swoją wolę, ja też będę mógł spokojnie wstąpić?
+**Yi Sang:** Moja wola nie zmieniła się od tamtej pory.
+**Gubo:** …
+**Sang Yi** (*Dociekanie*): …Zniszczenie lustrzanych światów, co? Ten Gubo i ta cała Hermann wyglądali na całkiem zdeterminowanych.
+**Yi Sang:** W rzeczy samej. Jeśli on postanowił obrać tę drogę, dopnie swego.
+**Yi Sang:** A i ja… w końcu pomogę mu osiągnąć to, czego pragnie…
+**Yi Sang:** Lecz…
+**Yi Sang:** chciałbym, byś przynajmniej ty nie zniknął.
+**Yi Sang:** Odleć stąd, nim Gubo zniszczy i ciebie.
+**Sang Yi:** …A ty?
+**Yi Sang:** Czyż nie wiesz? Nic nie mogę uczynić. Nie mam skrzydeł, by odlecieć, jak ty.
+**Yi Sang:** Nie skarżę się. Jeśli będę potulnie robił, co każą, nie tkną mnie.
+**Yi Sang:** Czyż nie mówiłem, że zostałeś mi już tylko… ty, poza Lustrem?
+**Sang Yi:** …A kiedy coś tracisz, nie myślisz, żeby wypełnić to czymś nowym?
+**Yi Sang:** Osobliwe słowa. Mój świat to całe to miejsce; czymże miałbym je wypełnić na nowo?
+**Yi Sang:** A potem przez jakiś czas się przede mną nie zjawiałeś.
+**Yi Sang:** Czasem się zastanawiam,
+**Yi Sang:** czemu, choć to ja rzekłem, że to wszystko, co mam, to ty miałeś minę, jakbyś stracił wszystko.
+**Ishmael:** Ten Yi Sang w lustrze…
+**Ishmael:** chyba chciał zatrzymać Yi Sanga tutaj na dobre. Świat na zewnątrz jest niebezpieczny, więc zostań w środku…
+**Sinclair:** Ale po co miałby…
+**Poborca 3. klasy** (*T Corp.*): Przybyliśmy przejąć technikę stworzoną przez Koło Dziewięciu, nielegalną organizację wywrotową.
+**Poborca 3. klasy:** Wszyscy wyjąć zegary i podać dokładną tożsamość.
+**Dante:** Ludzie z Agencji Techniki T Corp. dotarli za nim aż tutaj?
+**Meursault:** Ludzie z Agencji Techniki T Corp. nie mogliby dotrzeć aż do N Corp.
+**Meursault:** Zatem to jedno z ciał obcych, które próbują wtargnąć do Głębi Jaźni.
+
+*— Po walce —*
+
+**Yi Sang:** Gdy w pewnej chwili wróciłeś… zacząłeś mówić rzeczy, których nie pojmowałem.
+**Sang Yi** (*Dociekanie*): Yi Sang. Kiedy Gubo wróci z tymi niebieskimi suplementami… tym razem ich nie połykaj, tylko odkładaj po jednej tabletce.
+**Sang Yi:** Po jakichś trzech dniach… zaczniesz widzieć to, czego wcześniej nie widziałeś.
+**Sang Yi:** Kiedy ten dzień nadejdzie, będziesz miał dwa wyjścia.
+**Sang Yi:** Pierwsze: rozgryźć naraz wszystkie odłożone tabletki.
+**Sang Yi:** Wtedy zapadniesz w głęboki sen. Ale kiedy się obudzisz, wszystko będzie w porządku. Będziesz dzień w dzień żył dla samej techniki Lustra, tak jak teraz, a czasem pogawędzisz ze mną. Wszystko zostanie po staremu.
+**Sang Yi:** Drugie… odejść stąd.
+**Yi Sang:** Nie mam skrzydeł. Jakże mam odejść?
+**Sang Yi:** Kura nie umie latać, ale przecież nie przestaje trzepotać skrzydłami.
+**Sang Yi:** Szarpie się… bez końca.
+**Yi Sang:** Mącisz mi w głowie. Dokądże miałbym teraz iść? Nie mam ani rodzinnych stron, ani nikogo, kto by na mnie czekał.
+**Sang Yi:** Nie komplikuj. Jeśli nie masz rodzinnych stron, idź i idź przed siebie, a gdzie zatrzymają się twoje kroki, tam niech będzie twój dom.
+**Yi Sang:** Za twoją radą nie zażywałem modrych suplementów.
+
+#### Korytarz gdzieś w N Corp.
+
+**Yi Sang:** Gdy przestałem je brać, to, co dotąd widziałem jak przez mgłę, po raz pierwszy wyryło się wyraźnie na mojej siatkówce.
+**Yi Sang:** Pokój, w którym przebywałem, wcale nie był zamknięty. Zawsze stał otworem i mogłem chodzić, dokąd chciałem.
+**Yi Sang:** Przemierzając długi, wąski korytarz, zobaczyłem, do czego używa się mojego Lustra.
+**Yi Sang:** Wtem ogarnęło mnie nagłe zmęczenie.
+**Yi Sang:** Wystarczyło połknąć suplementy i zasnąć, a wszystko byłoby w porządku.
+**Yi Sang:** I chciałem wierzyć, że między mną a Gubem musiało zajść jakieś nieporozumienie.
+**Yi Sang:** Lecz…
+**Yi Sang:** wyszedłem poza biały kwadrat i szedłem dalej.
+
+*— Po walce —*
+
+**Gubo** (*N Corp.*): Mój niemądry przyjacielu, postanowiłeś odejść?
+**Yi Sang:** Słowa, które nie miały mnie zatrzymać, a jedynie zadrapać…
+**Yi Sang:** nie bolały, lecz chyba zostawiły ślad.
+**Gubo:** Nie masz dokąd wrócić, a chcesz iść z tym chwiejnym cielskiem?
+**Gubo:** Myślisz, że gdziekolwiek dotrzesz, to miejsce naprawdę stanie się twoim domem?
+**Gubo:** Wyszalej się zatem do woli.
+**Gubo:** Wrócę o zmierzchu.
+**Yi Sang:** Tak oto pożegnałem nawet Guba, który pozostał mi jako ostatni przyjaciel.
+**Yi Sang:** Zostałem zupełnie sam.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): No właśnie, i tak wszyscy zostaliśmy sami.
+**Dongrang:** I dopiero wtedy…
+**Dongrang:** wreszcie…
+
+#### Pracownia doświadczalna gdzieś w K Corp.
+
+**Dongrang:** nadeszła moja kolej.
+**Sinclair:** …Teraz przyszła kolej, żeby pan Dongrang przekazał technikę szkła K Corp.
+**Sinclair:** My, którzy choć przez chwilę byliśmy Kołem Dziewięciu, przecież to wiemy.
+
+#### Coraz gwarniejsze Koło Dziewięciu
+
+**Dongrang:** …Ale że niby dziecinne zabawki? Trochę mi przykro.
+**Dongrang:** Kto wie, że zwierzęta czują ból tak samo jak ludzie, ten nie rzuca takich słów na wiatr.
+
+#### Więdnące Koło Dziewięciu
+
+**Dongbaek** (*Koło Dziewięciu*): Dongrang, jeśli nie zamierzasz zbawić wszystkich ludzi w Mieście, daruj sobie te nieporadne próby.
+**Dongbaek:** Gdybym myślała, że taka marna technika może uratować wszystkich, dawno oddałabym jej wszystko.
+**Dongbaek:** Ale… myślisz, że to coś zmieni? Dalej będzie syf i bałagan.
+**Dongrang:** Czyli można było spokojnie dać się zranić. Wcale nie musiałem się sam męczyć z leczeniem i przeżywać tego w sercu. Ale byłem głupi, prawda?
+**Dongbaek:** To trzeba było wrócić w rodzinne strony i sam sobie odgryźć język!
+
+#### Pracownia doświadczalna gdzieś w K Corp.
+
+**Gregor:** No tak, Dongrang…
+**Alfonso** (*K Corp.*): Czemu taki zdziwiony? Musiałeś słyszeć plotki. O Osobliwości naszego Skrzydła.
+**Dongrang:** …Kiedy widzi się to na własne oczy, to jednak co innego. Nie sądziłem, że kiedyś tu trafię…
+**Alfonso:** No tak, wszyscy reagują podobnie. No więc… co takiego, mówiłeś, potrafisz?
+**Dongrang:** Ach, jeśli mogę zacząć od objaśnienia techniki, którą wynalazłem…
+**Alfonso:** Słyszałem, że jesteś talentem z Koła Dziewięciu, więc wiele się po tobie spodziewam. Ten… cały Young-ji wciąż przepadł bez wieści?
+**Dongrang:** …Tak, zgadza się.
+**Alfonso:** No, szkoda, że się rozpadło… ale dobrze, że udało się wyłowić choć jednego z członków.
+**Dongrang:** Koło Dziewięciu… zawsze daje człowiekowi hojny cień. I wtedy, i teraz…
+**Dongrang:** Swoją drogą, kiedyś też coś tak patrzyło na mnie i płakało…
 **Alfonso:** Dongrang?
-**Dongrang:** Oh... I mean, the reason I've come here is...
-**Ishmael:** The thing that used to cry at Dongrang...
-**Ishmael:** He must mean the yellow calf...
-**Dongrang:** Haha. What are you doing now?
-**Dongrang:** The League of Nine has disbanded, and the play is over. You're not Yurang anymore.
-**Ishmael:** You're right, I guess I got too immersed and felt like I was one of your "companions" for a second.
-**Ishmael:** You said you fulfilled your wish, but it didn't seem that way to me no matter which way I looked at it.
-**Ishmael:** Did you feel the same when you saved that calf?
-**Dongrang:** Will you watch your words? I didn't save the calf expecting a reward.
-**Heathcliff:** You think we don't know that? You saved the poor creature right before it got crushed to death 'cause you felt like it. I remember when we took turns feeding it milk.
-**Dongrang:** I believed that it would be okay to save lives without a price back then.
-**Dongrang:** I guess it wasn't just my work… that burned away in the incinerator that day.
-**Dongrang:** My mind's garden I had been tending to burned down with it.
-**Yi Sang:** Taking a backward glance at our trails... all of us have been suffering great losses.
-**Yi Sang:** Failing to see... what needed to be seen.
-**Yi Sang:** Allow me to apologize. For casting only slantwise glances.
-**Yi Sang:** We were all falling into ruin all the same, and you were no different... I did not realize it then.
-**Dongrang:** ……
-**Dongrang:** ...I wonder, do you think the cow is peacefully grazing grass somewhere right now?
-**Outis:** I'm sure of it. He'll be waiting for you, even if you won't go back.
-**Dongrang:** I don't think... it'll recognize me...
-**Dongrang:** I've changed too much from who I was in the past.
-**Dongrang:** Yeah, you're right. All the trophies and awards on my desk praising my excellence are empty husks.
-**Dongrang, Who Denies All** (*Dział Ulepszania Zasobów Żywności K Corp.*): Although they dazzle gloriously... they're empty inside. They're husks I couldn't have ever gotten if I weren't a member of the League.
-**Dongrang, Who Denies All:** That's why I liked photographs. They... contain my image in all its honesty.
-**Dongrang, Who Denies All:** For however long, when I look up at the sky... I can't see a thing. It's like I'm under a giant shadow...
-**Sinclair:** Who is... Mr. Dongrang talking to...?
-**Dante:** This time... It doesn't seem to be me.
-**Don Quixote:** I... might know what is about to transpire.
-**Don Quixote:** That man is heading toward distortion...
-**Faust:** Certainly, and the distortion... might not be the terminus, but rather a step in a process.
-**Sinclair:** Then... I-Is there any way we can help...
-**Faust:** To stop him from going astray in this space where mental images take physical form.
-**Faust:** As we do, he will naturally come to accept that what lies ahead is his path.
-**Faust:** That is how we can help him.
+**Dongrang:** Ach… to znaczy, przyszedłem tu dlatego, że…
+**Ishmael:** To coś, co płakało na widok Dongranga…
+**Ishmael:** Chodzi o Płowego…
+**Dongrang:** Ha, ha. Co pani wyprawia?
+**Dongrang:** Koło Dziewięciu się rozpadło, a przedstawienie się skończyło. Pani nie jest już “Yurang”.
+**Ishmael:** No właśnie. Pewnie tak się wczułam, że przez chwilę poczułam się kimś w rodzaju pańskiego “przyjaciela”.
+**Ishmael:** Mówi pan, że osiągnął to, czego pragnął, ale jak by na to nie patrzeć, wcale mi to tak nie wygląda.
+**Ishmael:** Czy kiedy ratował pan Płowego, też tak pan czuł?
+**Dongrang:** Mogłaby pani nie mówić, co popadnie? Nie ratowałem Płowego, bo czegoś oczekiwałem.
+**Heathcliff:** A kto tego nie wie? Zobaczyłeś, jak beczy, zanim go zadepczą na śmierć, i po prostu go uratowałeś, bo tak ci serce podpowiedziało. Na zmianę poiliśmy go mlekiem.
+**Dongrang:** Wtedy wierzyłem, że to świat, w którym wolno coś uratować bez zapłaty.
+**Dongrang:** Widać tamtego dnia w spalarce spłonęła… nie tylko moja technika.
+**Dongrang:** Razem z nią spłonął ogródek, który pielęgnowałem w sercu.
+**Yi Sang:** Gdy spoglądam wstecz na nasze ślady… wszyscyśmy wiele tracili.
+**Yi Sang:** Nie widząc… tego, co należało zobaczyć.
+**Yi Sang:** Wybacz. Że patrzyłem tylko z ukosa.
+**Yi Sang:** Że wszyscy jednako się rozpadaliśmy i ty nie byłeś inny… tego wtedy nie wiedziałem.
+**Dongrang:** …
+**Dongrang:** …Ciekawe, czy Płowy gdzieś sobie spokojnie skubie trawę?
+**Outis:** Tak. I czeka na ciebie, choć nie wracasz.
+**Dongrang:** Chyba… by mnie nie poznał…
+**Dongrang:** Za bardzo się zmieniłem od tamtych czasów.
+**Dongrang:** Tak, ma pani rację. Wszystkie plakietki “Najlepszego” na mojej półce to puste skorupy.
+**Dongrang, który wszystkiemu przeczy** (*Dział Ulepszania Zasobów Żywności K Corp.*): Lśnią olśniewająco… a w środku nie ma nic. Skorupy. Skorupy, których nigdy bym nie zdobył, gdybym nie był z Koła Dziewięciu.
+**Dongrang, który wszystkiemu przeczy:** Dlatego lubiłem zdjęcia. Na zdjęciu… jestem uczciwie sobą.
+**Dongrang, który wszystkiemu przeczy:** Od pewnego dnia, kiedy patrzę w niebo… nic nie widzę. Jakby wszystko skrył ogromny cień…
+**Sinclair:** Z kim… pan Dongrang rozmawia…?
+**Dante:** Tym razem… chyba nie ze mną.
+**Don Quixote:** Ja… chyba już pojmuję.
+**Don Quixote:** Ów człek zmierza ku Zniekształceniu…
+**Faust:** Tak, a Zniekształcenie… może być nie etapem końcowym, lecz procesem.
+**Sinclair:** To… c-czy możemy mu jakoś pomóc…
+**Faust:** Zagrodzić mu drogę, by w tej przestrzeni, gdzie obrazy umysłu przybierają fizyczną postać, nie zboczył ze swojej ścieżki.
+**Faust:** Wtedy sama przyjdzie chwila, w której uzna, że to jego droga.
+**Faust:** Tak możemy mu pomóc.
 
 *— Po walce —*
 
-**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): So it comes down to this. I'll probably die soon.
-**Dongrang:** In such a peaceful place...
-**Dongrang:** ...What.
-**Dongrang:** Ha, haha...
-**Dongrang:** You're right, it doesn't recognize me.
-**Dongrang:** I may be filled with husks right now, but I know...
-**Dongrang:** I'm almost there. Soon... I'll make my own technology to fill myself up.
-**Dongrang:** I'll gather a team again... hire another secretary... There'll be a lot to do.
-**Dongrang:** So... I don't think I'll need you anymore.
-**Alfonso** (*K Corp.*): ...Dongrang? I wonder how long will you keep me waiting.
-**Dongrang:** Ah, sorry for the delay. I was reminded of something I left in my hometown...
-**Dongrang:** But I've realized that now is the time to be thinking about what I'll gain from now on instead of what I left behind.
-**Alfonso:** Anyone can have a moment of foolishness.
-**Alfonso:** Right, so... You know about a way to generate an endless stream of tears, do you?
-**Dongrang:** To reach a certain quota, people are tortured... then cured using the tears... then tortured again...
-**Dongrang:** It's such a waste to keep spending a portion of tears on that.
-**Alfonso:** True, so we're importing footage from a variety of Wings and Backstreets Syndicates as a substitute.
-**Dongrang:** They're asking higher and higher prices for the audiovisual feed, aren't they?
-**Dongrang:** Other factions are starting to notice that we're in evident need of it, albeit faintly. Even if they don't know what exactly it's used for in K Corp.
-**Deranged Employee** (*K Corp.*): Hee... huhee... huhnh...
-**Deranged Employee:** Could you please... break a finger now?
-**Dongrang:** See. Your subordinate tied to this chair seems to have lost it, too.
-**Dongrang:** …….
-**Dongrang, Who Denies All** (*Dział Ulepszania Zasobów Żywności K Corp.*): I shouldn't close my eyes.
-**Dongrang, Who Denies All:** Miss Carmen... I believe that's not exactly the case. The path hasn't ended, and I finally see clearly where I should go.
-**Yi Sang:** Dongrang... after coming such a long way 'round... have you at last returned to this path?
-**Dongrang, Who Denies All:** When I look into the eye... I don't feel the sympathy I used to feel anymore.
-**Dongrang, Who Denies All:** Instead... Do you see that? A pale imitation of the League's renowned glass window, made by leeching off it... It's now become the flag that raised the esteem of K Corp's Singularity high.
-**Yi Sang:** ...Yes, I can see it well.
-**Dongrang, Who Denies All:** Brother Young-ji has left, Dongbaek has returned to the bed of flowers...
-**Dongrang, Who Denies All:** All that's left is a parasitic mutation of Young-ji's glass...
-**Dongrang, Who Denies All:** My shoddy copy of the glass, which didn't manage to be anything.
-**Dongrang, Who Denies All:** What use is technology that can't change the world?
-**Dongrang, Who Denies All** (*Effloresced E.G.O::Farmwatch*): So I want you to stop caring like I have. Let it cry for our agony and sorrow in our stead.
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Rozumiem. Pewnie zaraz umrę.
+**Dongrang:** W tak spokojnym miejscu…
+**Dongrang:** …No co?
+**Dongrang:** Ha, ha, ha…
+**Dongrang:** Rzeczywiście, nie poznaje mnie.
+**Dongrang:** Choć teraz wypełniają mnie same skorupy, wiem…
+**Dongrang:** Już prawie. Niedługo… stworzę własną technikę i wypełnię te skorupy ziarnem.
+**Dongrang:** Znowu zbiorę zespół… zatrudnię sekretarza… będzie mnóstwo roboty.
+**Dongrang:** Więc… chyba nie będziesz mi już potrzebny.
+**Alfonso** (*K Corp.*): …Dongrang? Jak długo mam jeszcze czekać?
+**Dongrang:** Ach, przepraszam. Przypomniało mi się na chwilę coś, co zostawiłem w rodzinnych stronach…
+**Dongrang:** Ale zrozumiałem, że teraz trzeba myśleć nie o tym, co zostawiłem, tylko o tym, co dopiero zdobędę.
+**Alfonso:** Każdemu zdarza się na chwilę zgłupieć.
+**Alfonso:** No więc… podobno znasz sposób, żeby łzy płynęły bez końca?
+**Dongrang:** Torturować ludzi, żeby zebrać ustaloną ilość… leczyć ich łzami… i znowu torturować…
+**Dongrang:** Szkoda na to łez, prawda?
+**Alfonso:** Dlatego sprowadzamy też nagrania od różnych Skrzydeł i Syndykatów z Zaułków.
+**Dongrang:** A czy za tę paszę audiowizualną nie żądają coraz więcej?
+**Dongrang:** Inni też to wyczuwają, mgliście, ale wyraźnie. Choć nie wiedzą, do czego K Corp. tego używa.
+**Obłąkany podwładny** (*K Corp.*): Hy… hy, hy… hyhy…
+**Obłąkany podwładny:** Tym razem… złamie mi pan palec?
+**Dongrang:** Widzisz? Twój podwładny, ten tu przywiązany, też chyba postradał zmysły.
+**Dongrang:** …
+**Dongrang, który wszystkiemu przeczy** (*Dział Ulepszania Zasobów Żywności K Corp.*): Nie wolno mi zamykać oczu.
+**Dongrang, który wszystkiemu przeczy:** Pani Carmen… to chyba jednak nie tak. Droga się nie skończyła, a ja wreszcie wyraźnie widzę, którędy mam iść.
+**Yi Sang:** Dongrangu… czyżbyś, krążąc i krążąc… wrócił na tę drogę?
+**Dongrang, który wszystkiemu przeczy:** Choćbym patrzył w źrenice… nie budzi się już we mnie dawne współczucie.
+**Dongrang, który wszystkiemu przeczy:** Za to… widzisz? Technika, którą stworzyłem, przyssawszy się jak pijawka do tego wspaniałego cienia, do szkła Koła Dziewięciu… stała się sztandarem, który wywindował Osobliwość K Corp. jeszcze wyżej.
+**Yi Sang:** …Tak, widzę ją wyraźnie.
+**Dongrang, który wszystkiemu przeczy:** Brat Young-ji odszedł, Dongbaek wróciła do kwiatów…
+**Dongrang, który wszystkiemu przeczy:** Zostało tylko to, co wyrosło jak mutacja, pasożytując na szkle Young-jiego…
+**Dongrang, który wszystkiemu przeczy:** moje szkło, skopiowane ni tak, ni siak.
+**Dongrang, który wszystkiemu przeczy:** Na co komu technika, która nie potrafi zmienić świata?
+**Dongrang, który wszystkiemu przeczy** (*Rozkwitłe E.G.O::Rządca*): Więc i ty przestań czuć. Płakać za zbolałe i smutne serca - to jego zadanie.
 
-### Etap 4-33 · Bystrzy Złoczyńcy
-
-*Miejsce: Laboratorium K Corp.*
-
-> Członkowie Sojuszu Wyzwolenia Technologii ani myśleli się wycofywać — czekali na nas, jakby mieli w zanadrzu tajną broń…
-
-*— W trakcie walki —*
-
-#### K Corp. Laboratory
-
-**Yi Sang:** Though I was certain that I had left.
-**Yi Sang:** ...It would appear that I am still inside that white square.
-**Yi Sang:** At this point, all things have been reduced to mere dots to me, utterly incapable of stimulation or inspiration.
-**Yi Sang:** Will I follow this meaningless walk, wandering my whole life?
-**Yi Sang:** We're only chickens whose wings are clipped perpetually...
-**Sinclair:** Mr. Yi Sang seems to be in a bad spot...
-**Hong Lu:** Dante.
-**Hong Lu:** Even though I only delivered Young-ji's words with my tongue... it does give me a thought.
-**Hong Lu:** Maybe, these letters that Yi Sang wrote... weren't just meant for the Yi Sang in the mirror alone.
-**Hong Lu:** To all people he had ties with in the past, those he knows in the present, and those he might meet in the future.
-**Dante:** You mean, including us...
-**Hong Lu:** I'm thinking that he might have been calling for help all along.
-**Dante:** Yi Sang...
-**Dante:** What was on your mind just before you left N Corp?
-**Yi Sang:** When I parted with Gubo...
-**Yi Sang:** The stars lost their shine and let darkness fill the air, and I felt as though I were crippled.
-**Yi Sang:** Yet...
-**Yi Sang:** I thought that there may be a place that would allow me to live on, even if I had no wings and my legs limped.
-**Yi Sang:** The thread of hope couldn't be thinner, but I held onto the faint possibility.
-**Dongbaek** (*???*): When we... or at least I saw your mirror, I thought I was seeing what we didn't have.
-**Dongbaek:** That's why they seemed so far, and that's why I could only look.
-**Dongbaek:** It's why I had to settle for this reality.
-**Dongbaek:** Like how I dreamed of stars as I watched fireworks.
-**Dongbaek:** But the mirror...
-**Dongbaek:** What it shows are possibilities. So... do you see what I'm getting at? You don't have to envy the mirrored images.
-**Dongbaek:** What you saw... were the possibilities you held.
-**Dongbaek:** You've had them all along.
-**Dongbaek:** The wings to make your possibility a reality.
-**Dongbaek:** ...That's what I wanted to tell you.
-**Yi Sang:** ……
-**???:** Yi Sang, the first Sinner. I have been waiting for you.
-**???:** If you join Limbus Company...
-**???:** I promise that we'll help you recover your torn and broken wings.
-**???:** And...
-**Yi Sang:** ……
-**Sang Yi** (*Yeonsim*): Well?
-**Yi Sang:** I...
-**Yi Sang:** I do not possess the talent to pick up shattered pieces.
-**Yi Sang:** However, those sparkling eyes... they were not feigned.
-**Sang Yi:** Our tortuous path will circle around misery.
-**Sang Yi:** What we thought were bonds will inevitably be lost, and precious things will shatter into shards that stab your soft heart.
-**Yi Sang:** ...I am well aware.
-**Yi Sang:** It is for that reason all things would have no more worth than futile ephemerality.
-**Dante:** Yi Sang, why did you make the mirror?
-**Yi Sang:** ……
-**Yi Sang:** I...
-**Yi Sang:** Never made technology to hold any value in them.
-**Yi Sang:** I know well enough that I have no way to return to the past.
-**Yi Sang:** Simply...
-**Sang Yi:** That mirror you're holding...
-**Yi Sang:** It's what I call Yeonsim.
-**Sang Yi:** Yeonsim, huh... (硏, to grind or study; 尋, to seek)
-**Yi Sang:** This is a product of grinding something... scraping even the mind to polish it.
-**Sang Yi:** I see. I suppose all versions of Yi Sang were dedicated to research.
-**Yi Sang:** I thought that I had lost my wings, that I couldn't have them.
-**Yi Sang:** I thought I had been clinging to research, pathetically stroking the joints where wings used to be...
-**Yi Sang:** But I believe I now know the mirror's true name.
-**Yi Sang:** Yeonsim. (連心, "to connect the heart")
-**Yi Sang:** It's a bridge that joins hearts together.
-**Yi Sang:** I made the mirror because I wished to continue living and flapping and fluttering.
-**Yi Sang:** I wished to soar into the air once more, even if I fell afterward.
-**Yi Sang:** One day, despair will arrive for certain... It's for that reason... life must go on... as far as it can.
-**Yi Sang:** Whether or not I had wings... mattered not.
-**Sang Yi:** ……
-**Sang Yi:** All Yi Sangs have outstanding talent. At the same time, all Yi Sangs are ignorant.
-**Sang Yi:** All Yi Sangs can see wings, but only one Yi Sang can fly.
-**Yi Sang:** If such is the case...
-**Sang Yi:** The Yi Sang in the mirror must be the opposite of the Yi Sang outside... but they're quite alike, too.
-**Sang Yi:** I mean the wings you say you saw... those radiant and magnificent wings.
-**Sang Yi:** They're my wings, and they're yours in the reflection.
-**Sang Yi:** Why do I think that? ...It's obvious. The mirror is a reflection of the self.
-**Sang Yi:** If you saw wings on me, then they were on you as well... They would obviously belong to you.
-**Sang Yi:** Now, kick off the ground and flutter your wings.
-**Yi Sang:** All I wished for...
-**Yi Sang:** Just once more...
-**Yi Sang:** I wished to fly.
-
-*— W trakcie walki —*
-
-**Dongrang** (*Effloresced E.G.O::Farmwatch*): Yi... Sang...
-**Yi Sang:** …….
-**Yi Sang:** I remember that spring day.
-**Yi Sang:** Stars rose in our eyes.
-**Yi Sang:** …….
-**Dongrang:** …….
-**Dongrang:** They sparkled.
-**Dongrang:** As brightly... as your wings.
-**Dongrang:** I've... always yearned to...
-**Dongrang:** Escape the shadows of the League...
-**Dongrang:** In the end... it is that same shadow... that embraces me after everything.
-
-### Etap 4-54 · Krąg Dziewięciu we Wspomnieniach
+### Etap 4-33 · Sprytny złoczyńca
 
 *Miejsce: Laboratorium K Corp.*
 
-> Członkowie Sojuszu Wyzwolenia Technologii, których mieliśmy za martwych, ruszyli na nas do ataku. W nieustannie przebudowującej się przestrzeni idziemy dalej śladem pobliskiej Złotej Gałęzi.
+> Członek Sojuszu Wyzwolenia Techniki nawet się nie wycofał, tylko na nas czekał. Jakby miał w zanadrzu jakąś tajną broń…
+
+*— W trakcie walki —*
+
+#### Pracownia doświadczalna gdzieś w K Corp.
+
+**Yi Sang:** Byłem pewien, że odszedłem.
+**Yi Sang:** …a zda się, że wciąż tkwię wewnątrz tamtego białego kwadratu.
+**Yi Sang:** Teraz wszelkie stworzenie stało się dla mnie ledwie punktami, które nie budzą we mnie ni podniety, ni wzruszenia.
+**Yi Sang:** Czyż całe życie mam się tułać, powtarzając te bezsensowne kroki?
+**Yi Sang:** Jesteśmy przecież tylko kurczętami, którym bez końca obcina się skrzydła…
+**Sinclair:** Z panem Yi Sangiem jest coraz…
+**Hong Lu:** Panie Dante.
+**Hong Lu:** Choć ten cały Young-ji tylko mówił moimi ustami… przychodzi mi do głowy pewna myśl.
+**Hong Lu:** Może te listy, które pisał Yi Sang… nie były przeznaczone tylko dla Yi Sanga w lustrze.
+**Hong Lu:** Ale dla wszystkich, z którymi złączył go los: tych z przeszłości, z teraźniejszości i tych, których być może dopiero spotka.
+**Dante:** Czyli także dla nas…
+**Hong Lu:** Myślę, że może Yi Sang przez cały czas prosił o pomoc.
+**Dante:** Yi Sang…
+**Dante:** O czym myślałeś tuż przed odejściem z N Corp.?
+**Yi Sang:** Kiedy pożegnałem nawet Guba,
+**Yi Sang:** gwiazdy straciły blask i pogasły, ogarnęła mnie ciemność, a ja poczułem się, jakbym okulał.
+**Yi Sang:** Lecz…
+**Yi Sang:** przyszło mi na myśl, że może gdzieś istnieje miejsce, gdzie da się żyć i bez skrzydeł, i kulejąc.
+**Yi Sang:** Nadzieja cienka jak nitka, lecz z myślą: a nuż.
+**Dongbaek** (*???*): My… a przynajmniej ja, patrząc w twoje Lustro, myślałam, że widzę to, czego my nie mamy.
+**Dongbaek:** Dlatego wydawało się dalekie i dlatego mogłam tylko na nie patrzeć.
+**Dongbaek:** I dlatego nie pozostawało mi nic innego, jak zadowolić się rzeczywistością.
+**Dongbaek:** Tak jak ja, patrząc na fajerwerki, marzyłam o gwiazdach.
+**Dongbaek:** Ale Lustro…
+**Dongbaek:** pokazuje przecież możliwości. Więc… rozumiesz? Nie musisz zazdrościć Lustru.
+**Dongbaek:** To, na co patrzyłeś… to możliwości, które nosisz w sobie.
+**Dongbaek:** Miałeś je od samego początku.
+**Dongbaek:** Skrzydła, dzięki którym twoje możliwości staną się rzeczywistością.
+**Dongbaek:** …To chciałam ci powiedzieć.
+**Yi Sang:** …
+**???:** Pierwszy Grzesznik, Yi Sang. Czekaliśmy na pana.
+**???:** Jeśli wstąpi pan do Limbus Company…
+**???:** pomożemy panu odzyskać połamane i podarte skrzydła.
+**???:** I…
+**Yi Sang:** …
+**Sang Yi** (*Dociekanie*): I jak?
+**Yi Sang:** Ja…
+**Yi Sang:** Nie mam daru, by na nowo pozbierać potłuczone okruchy.
+**Yi Sang:** Lecz te lśniące spojrzenia… nie były fałszem.
+**Sang Yi:** Nasze drogi będą krążyć wokół nieszczęścia.
+**Sang Yi:** To, co uważałeś za więzy losu, kiedyś na pewno się rozpierzchnie, a im coś cenniejsze, tym drobniej się roztrzaska i tym boleśniej ugodzi twoje i tak kruche serce.
+**Yi Sang:** …Wiem.
+**Yi Sang:** Toteż wszystko okaże się ledwie mgnieniem, pustym jak nicość.
+**Dante:** Yi Sang, po co zbudowałeś Lustro?
+**Yi Sang:** …
+**Yi Sang:** Ja…
+**Yi Sang:** Nigdy nie tworzyłem techniki po to, by zamknąć w niej wartość.
+**Yi Sang:** Wiem też, że nie mam sposobu, by wrócić do przeszłości.
+**Yi Sang:** Po prostu…
+**Sang Yi:** To Lustro, które trzymasz…
+**Yi Sang:** Zowie się Dociekanie.
+**Sang Yi:** Dociekanie, czyli badać i szukać…
+**Yi Sang:** Bo jest to coś, co się szlifuje… szlifując nawet własne serce, aż nabierze połysku.
+**Sang Yi:** Rozumiem. Widać każdy Yi Sang brał badania na serio.
+**Yi Sang:** Myślałem, że straciłem skrzydła, że nie dane mi ich mieć.
+**Yi Sang:** Myślałem, że rzewnie poruszając samą nasadą skrzydeł, kurczowo trzymam się badań, lecz…
+**Yi Sang:** w istocie prawdziwe imię Lustra brzmi chyba tak:
+**Yi Sang:** Docieranie.
+**Yi Sang:** Albowiem ono, zda się, sprawia, że serce dociera do serca.
+**Yi Sang:** Zbudowałem Lustro, bo pragnąłem wytrwale żyć, szamotać się i trzepotać skrzydłami.
+**Yi Sang:** Choćbym miał potem spaść, pragnąłem jeszcze raz wzlecieć w przestworza.
+**Yi Sang:** Pewnego dnia E.G.O z pewnością popadnie w rozpacz… i właśnie dlatego… trzeba żyć… choćby nie wiem jak daleko.
+**Yi Sang:** Czy mam skrzydła, czy nie… to nie było ważne.
+**Sang Yi:** …
+**Sang Yi:** Każdy Yi Sang ma niezwykły talent. A zarazem każdy Yi Sang jest nieświadomy.
+**Sang Yi:** Każdy Yi Sang widzi skrzydła, ale latać umie tylko jeden.
+**Yi Sang:** Jeśli tak…
+**Sang Yi:** Yi Sang w lustrze jest pewnie przeciwieństwem Yi Sanga poza lustrem… a jednak są do siebie całkiem podobni.
+**Sang Yi:** Mówię o tych skrzydłach, które podobno widziałeś… tych lśniących, olśniewających.
+**Sang Yi:** To moje skrzydła, a zarazem twoje, odbite w lustrze.
+**Sang Yi:** Czemu tak myślę? …To chyba oczywiste. Lustro odbija przecież ciebie samego.
+**Sang Yi:** Skoro widziałeś skrzydła u mnie, to te skrzydła wyrastają z ciebie… i oczywiście są twoje.
+**Sang Yi:** No to teraz odbij się od ziemi i zatrzepocz skrzydłami.
+**Yi Sang:** Ja tylko…
+**Yi Sang:** jeszcze raz…
+**Yi Sang:** Chciałem latać.
+
+*— W trakcie walki —*
+
+**Dongrang** (*Rozkwitłe E.G.O::Rządca*): Yi… Sang…
+**Yi Sang:** …
+**Yi Sang:** Pamiętam tamtą wiosnę.
+**Yi Sang:** W naszych oczach wschodziły gwiazdy.
+**Yi Sang:** …
+**Dongrang:** …
+**Dongrang:** Lśniły.
+**Dongrang:** Lśniły… jak twoje skrzydła.
+**Dongrang:** Ja… z cienia Koła Dziewięciu…
+**Dongrang:** zawsze chciałem się wyrwać, ale…
+**Dongrang:** w końcu… na samym końcu tym, co mnie przygarnia… jest właśnie ten cień.
+
+### Etap 4-54 · Koło Dziewięciu we wspomnieniach
+
+*Miejsce: Laboratorium K Corp.*
+
+> Atakują nas członkowie Sojuszu, którzy z całą pewnością nie żyli. W przestawiającej się przestrzeni wciąż idziemy naprzód, szukając Złotej Gałęzi, która jest gdzieś niedaleko.
 
 *— Po walce —*
 
-After some time has passed...
+Po jakimś czasie…
 
-#### K Corp. Laboratory
+#### Laboratorium K Corp.
 
-With Dongrang's death, our contract with him was rendered null and void.
-Meaning, the only way for us to be handed the Golden Bough was...
-**Alfonso** (*K Corp.*): Well, consequently... it wasn't all bad. But it's not good, either.
-**Alfonso:** Since the leader of the terrorists—Dongbaek, was it?—has died, their organization should collapse in no time. As for the remaining problems...
-**Alfonso:** I have a suggestion on how to handle them.
-**Alfonso:** Everything that happened in K Corp. today was single-handedly caused by a mentally unstable, rebellious employee named Dongrang...
-**Alfonso:** In his scheme to unfairly claim personal gains and power within the firm. Do you agree?
-**Ishmael:** ...Are you sure you're okay with that cover-up story? He may have opposed us... but he was your employee, wasn't he?
-**Alfonso:** Well... I did say my goodbyes with a phone call earlier. Some cheeky man he was.
-**Alfonso:** And you're a manager at Limbus Company... Dante, right? You seemed somewhat unassertive for a manager.
-**Alfonso:** If you want to be a leader, you'd best remember to nip any rising problem in its bud.
-**Alfonso:** The faster, the better.
-**Dante:** Screw yourself.
-**Dante:** You also hired Shi Association's assassins to silence Shrenne, didn't you?
-**Faust:** ...They are telling you that they got the message.
-**Alfonso:** ...Hmph, I thought you were something of a half-wit, but I suppose you weren't put in charge for nothing.
-**Alfonso:** Ah, and one more thing.
-**Alfonso:** I don't know how things got complicated enough for you to get involved with our Wing's Singularity, but...
-**Alfonso:** The tearful thing...
-**Alfonso:** Was K Corp's Singularity itself and a confidential detail we could in no way allow to be known.
-**Faust:** Limbus Company does not give away confidential information gained during investigation. If you'd like, we could arrange a contract to...
-**Alfonso:** Ha. Ha. Are you seriously offering that just after seeing a contract you signed turn into worthless paper stacks?
-**Alfonso:** I couldn't let a piece of paper bind me down.
-**Alfonso:** I'll get your memories erased.
-**Ryōshū:** SYNC. Tamper with my memories, and I'll cut you down to bits.
-**Vergilius:** ...We'll follow your method, ma'am.
-**Ryōshū:** You piece of...
-**Alfonso:** Well, since you're about to forget it all, let me correct one thing...
-**Alfonso:** What you saw wasn't the actual tearful thing; it's a child entity.
-**Alfonso:** We couldn't leave such a precious asset in the hands of some researcher with no real credentials, now could we?
-**Alfonso:** It would sadden me if you believed that fiddling thing was the pride of our Wing.
-**Alfonso:** ...Ah, not that you'd have a chance to think that.
-In spite of Ryōshū's menacing intimidation...
-Following the unfriendly instructions of people who appeared to be K Corp's high-rank staff and Fixers, we were put through a memory wipe procedure, erasing every recollection of the tearful thing from the Sinners' heads.
-As we left, Alfonso told us to look forward to how the tears will be used in the future...
-The Sinners had memories of seeing something in the laboratory, but none of them could recall what it was, how the tears were collected, or how HP bullets were made.
+Wraz ze śmiercią Dongranga wszystkie umowy straciły moc.
+A to znaczyło, że jedynym warunkiem, pod którym mogliśmy otrzymać Złotą Gałąź, było…
+**Alfonso** (*K Corp.*): No cóż, koniec końców… nie jest źle. Choć i dobrze nie jest.
+**Alfonso:** Dongbaek, tak? Skoro przywódczyni nie żyje, organizacja terrorystyczna rozpadnie się w mgnieniu oka. A teraz, co do pozostałych kwestii…
+**Alfonso:** Proponowałbym, żebyśmy zrobili tak.
+**Alfonso:** Wszystko, co wydarzyło się dziś w K Corp., to samowolne działanie niejakiego Dongranga, chorego psychicznie pracownika o skłonnościach aspołecznych…
+**Alfonso:** który chciał bezprawnie zagarnąć osobiste korzyści i władzę. Zgadza się?
+**Ishmael:** …I to wystarczy? Dla nas był może wrogiem… ale dla pana był przecież pracownikiem?
+**Alfonso:** Cóż… pożegnałem się z nim przed chwilą przez telefon. Bezczelny był z niego łobuziak.
+**Alfonso:** Kierownik Limbus Company… Dante, tak? Jak na Kierownika, dajesz się raczej ciągać za nos.
+**Alfonso:** Jeśli kiedyś zechcesz kimś przewodzić, zapamiętaj: problem trzeba zdusić w zarodku.
+**Alfonso:** Im szybciej, tym lepiej.
+**Dante:** Wal się.
+**Dante:** To też twoja sprawka, że wynająłeś zabójców ze Stowarzyszenia Shi, żeby zamknąć usta Shrenne?
+**Faust:** …Mówi, że przyjął to do wiadomości.
+**Alfonso:** …Hmf, miałem cię za skończonego półgłówka. A jednak Kierownik to Kierownik.
+**Alfonso:** Ach, jeszcze jedno.
+**Alfonso:** Nie wiem, jak to się tak poplątało, że dobraliście się nawet do Osobliwości naszej K Corp., ale…
+**Alfonso:** Płaczące Coś…
+**Alfonso:** to sama Osobliwość K Corp. i ściśle tajna informacja, która w żadnym razie nie może wyjść na zewnątrz.
+**Faust:** Limbus Company nie ujawnia poufnych informacji uzyskanych podczas poszukiwań. Jeśli pan sobie życzy, odpowiednią umowę…
+**Alfonso:** Ha. Ha. Przed chwilą widzieliście, jak wasza umowa zamienia się w czystą kartkę, i jeszcze mówicie takie rzeczy?
+**Alfonso:** Nie dam się zastawić za jakiś świstek.
+**Alfonso:** Przeprowadzimy procedurę wymazania pamięci.
+**Ryōshū:** U.K. Tknij moich wspomnień, a pokroję cię na drobne kawałki.
+**Vergilius:** …Niech tak będzie.
+**Ryōshū:** Ty gnoju…
+**Alfonso:** No, skoro i tak zapomnicie, to sprostuję jedną rzecz…
+**Alfonso:** To, co widzieliście, to nie samo Płaczące Coś, tylko jego potomek.
+**Alfonso:** Tak cennego oryginału… nie można przecież powierzyć jakiemuś badaczowi bez korzeni, nie?
+**Alfonso:** Bądź co bądź to duma naszego Skrzydła, więc byłoby mi trochę smutno, gdybyście myśleli, że jest takie marne.
+**Alfonso:** …Ach, zresztą i tak nie będziecie mogli tak pomyśleć.
+Mimo mrożących krew w żyłach gróźb Ryōshū…
+pod nieuprzejmym przewodnictwem ludzi, którzy wyglądali na wysokich rangą pracowników K Corp. i Fikserów, przeszliśmy procedurę wymazania pamięci, a wszystkie wspomnienia Grzeszników o Płaczącym Czymś zostały usunięte.
+Na pożegnanie Alfonso rzucił jeszcze, byśmy z niecierpliwością czekali, do czego posłużą łzy…
+Wszyscy pamiętali, że widzieli w laboratorium coś, ale nikt nie potrafił sobie przypomnieć, co to dokładnie było, jak pozyskuje się łzy ani jak produkuje się pociski HP.
 
 #### Na pokładzie Mephistophelesa
 
-**Dante:** By the way, Yi Sang...
-**Dante:** Where did you want to fly?
-**Yi Sang:** I would have been content with the feelings it would give.
-**Dante:** What about now?
-**Yi Sang:** ...Hm. I will leave no comments on that.
-What they didn't notice, however...
-Is that the memory wipe didn't work on me for some mysterious reason.
-Could I recover the Sinners' wiped memories somehow, like how I rewind their injuries using the clock?
-The thought occurred to me, but alas...
-I don't know how I would do that, and I'm not sure if it'd be possible at all.
-I was sure about one thing.
-The fact that I am retaining the memories they tried to erase must be valuable... So I decided to stay quiet about it.
-**Yi Sang:** However, manager, I will say this much.
-**Yi Sang:** From now on... I plan to face what I have left.
-**Yi Sang:** Those being the mistakes the League of Nine has left, and the tasks left for me.
-**Yi Sang:** Thus, I would like to resist as much as I can if needed.
-**Yi Sang:** No longer will I bend as the wind blows... I won't let it sway me or strike me down.
-**Yi Sang:** Rather than be slantwise and seep...
-**Yi Sang:** I intend to walk where I plan to go.
-**Yi Sang:** Will you aid me in my endeavors, Dante?
-**Dante:** ……
-**Dante:** Of course.
-That's right. Even if their memories are taken, it won't gnaw away at the determination that has firmly taken root in their hearts.
-Then, what is the determination that I have left?
-How much must I remember and witness?
-Thinking such thoughts, I looked at Vergilius who was on the other side.
-**Vergilius:** ...Because it would be one of the manager's duties to remember and witness all this.
-**Dante:** You heard what I said?
-**Faust:** Dante asks if you heard what they said.
-**Vergilius:** ...I couldn't hear the usual ticks, so I have no way to know if you even said something.
-**Vergilius:** Of course, I can't hear your words, Manager Dante. It was just idle talk. The look on your face seemed to warrant it.
-Did I have facial expressions...?
+**Dante:** Tak w ogóle, Yi Sang…
+**Dante:** Dokąd chciałeś odlecieć?
+**Yi Sang:** Wystarczyłoby mi samo to uczucie.
+**Dante:** A teraz?
+**Yi Sang:** …Hm. No comment, rzekłbym.
+Lecz nie wiedzieli o jednym…
+Z nieznanego powodu wymazanie pamięci na mnie nie podziałało.
+Skoro obracając zegar, cofam ich rany… może zdołałbym jakoś przywrócić też wymazane wspomnienia Grzeszników?
+Taka myśl przemknęła mi przez głowę, ale…
+na razie nie wiem jak, ani nawet czy to w ogóle możliwe.
+Wiem tylko jedno.
+Skoro mam w sobie wspomnienia, które za wszelką cenę chciano wymazać, muszą być cenne… Postanowiłem więc milczeć.
+**Yi Sang:** Lecz tyle mogę rzec, Kierowniku.
+**Yi Sang:** Odtąd… zamierzam spojrzeć w twarz temu, co mi pozostało.
+**Yi Sang:** A pozostały mi błędy, które zostawiło po sobie Koło Dziewięciu, i brzemię, które przypadło mnie.
+**Yi Sang:** Toteż, jeśli zajdzie potrzeba, zamierzam stawiać opór, ile tylko zdołam.
+**Yi Sang:** Nie dam się już kołysać i łamać, gdy zawieje wiatr.
+**Yi Sang:** Zamiast patrzeć z ukosa i wsiąkać…
+**Yi Sang:** pójdę, dokąd zamierzam.
+**Yi Sang:** Czy zechce mi pan pomóc, Dante?
+**Dante:** …
+**Dante:** Oczywiście.
+Tak. Choćby wycięto wspomnienia, nie da się stoczyć woli, która zapuściła korzenie w sercu.
+Jaka zatem wola pozostała mnie?
+Ile mam zapamiętać i czego mam być świadkiem?
+Myśląc o tym, spojrzałem na Vergiliusa, który siedział naprzeciwko.
+**Vergilius:** …Pamiętać to wszystko i być tego świadkiem to zapewne także jedna z powinności Kierownika.
+**Dante:** Usłyszałeś mnie?
+**Faust:** Dante pyta, czy go pan usłyszał.
+**Vergilius:** …Nie słyszałem nawet tykania. Czyżby coś pan mówił?
+**Vergilius:** Nie mogłem nic usłyszeć, Kierowniku Dante. Tak sobie tylko rzuciłem, bez sensu. Miał pan po prostu taką minę.
+Czy ja w ogóle mam jakąś minę…?
 
-#### K Corp. Laboratory
+#### Pracownia doświadczalna gdzieś w K Corp.
 
-**Alfonso:** May the meaning of those ceaseless tears be effervescence.
-**Alfonso:** Your wish, as well as ours...
-**Alfonso:** Are being realized to the best of our abilities as always.
-**Yi Sang:** Have you been well?
-**Yi Sang:** Whenever I look at a mirror, I find myself greeting it.
-**Yi Sang:** It is said that a greeting is only natural when it is mutually exchanged...
-**Yi Sang:** But I do not mind the one-sidedness, as I believe it will be conveyed someday.
-**Yi Sang:** I have decided that from now on, I will no longer be stopped in place.
-**Yi Sang:** Even if all will ultimately remain unchanging...
-**Yi Sang:** I, too, shan't change, either.
-**Yi Sang:** You have no need to be overly concerned for me. I now have new companions by my side.
-**Yi Sang:** Though I cannot be sure what they will think of this... I intend to consider them as such.
-**Yi Sang:** To close off...
-**Yi Sang:** Allow me one final remark.
-**Yi Sang:** May you all keep company with peace throughout your lives.
-**Yi Sang:** Yours sincerely, Yi Sang.
+**Alfonso:** Niech pierwotnym sensem tych nieustających łez będzie wzruszenie.
+**Alfonso:** Twoje życzenie i nasze…
+**Alfonso:** jak zawsze spełniamy, dając z siebie wszystko.
+**Yi Sang:** Dobrze ci się wiedzie?
+**Yi Sang:** Ilekroć patrzę w lustro, mimowolnie się witam.
+**Yi Sang:** Powiadają, że powitanie jest naturalne dopiero wtedy, gdy się je odwzajemnia…
+**Yi Sang:** lecz to nic, bo wierzę, że kiedyś dotrze.
+**Yi Sang:** Odtąd bowiem nie będę już stał w miejscu.
+**Yi Sang:** Wszystko koniec końców pozostanie niezmienne…
+**Yi Sang:** Bo i ja już się nie zmienię.
+**Yi Sang:** Nie martwcie się zbytnio. U mego boku pojawili się nowi przyjaciele.
+**Yi Sang:** Nie wiem, co oni o tym pomyślą… lecz chcę ich zwać przyjaciółmi.
+**Yi Sang:** A zatem…
+**Yi Sang:** słowo na koniec.
+**Yi Sang:** Obyście wszyscy przez całe życie zaznali spokoju.
+**Yi Sang:** Tyle. Yi Sang.
 
-#### Nest K’s Alleyways
+#### Gdzieś w Gnieździe K Corp.
 
-**Dante:** They sure are serious about eating.
-**Dante:** It amazes me how they can look so happy while eating out.
-I stepped out of the restaurant to briefly catch some fresh air.
-**Demian** (*???*): ……
-**Dante:** You're... I didn't even notice you arrive... How long have you been there?
-**Demian:** I told you that I would come to see you again.
-**Demian:** Why can't people settle for just looking?
-**Demian:** It should be enough to simply admire it, smell the scent, and enjoy the moment; but they nurture greed and obsession as they contain it in their sight, eating themselves away.
-**Demian:** The mirror, too—it was first created for simple enjoyment.
-**Demian:** You could compare it to a bag of chips with hundreds of flavors, for example.
-**Demian:** But then someone came up with an idea.
-**Demian:** 'What if there was a way to reach into that possibly infinite bag of chips and take what I don't have...? What if all of us could have all the flavors that way...?'
-**Demian:** It wouldn't be considered theft. According to the rules made by adults, anyway.
-**Demian:** That, in fact, is stealing from me.
-**Dante:** ……
-**Demian:** Countless stars are in the sky. But they aren't all the same. If someone else saw them, they might have been nothing more than dim lumps of light.
-**Demian:** But someone who found the twinkle staggeringly charming took one of the stars...
-**Demian:** And hung it on a high enough place for everyone to see, expelling the dark.
-**Demian:** All the people would rejoice.
-**Demian:** Now, here's a question.
-**Demian:** What will become of me who has been robbed by me, and the star that's now forced to illuminate the dark forevermore?
-**Dante:** I…
-**Demian:** The mirror your friends use isn't any different. That is such a cruel piece of technology.
-**Demian:** Take your time with the answer. Just draw me a sheep later.
-**Demian:** You may not remember it right now... but you promised to.
-Just as I tried to say something, he vanished, leaving only a hint of loneliness.
-He was nowhere to be seen, as if he returned to where he belonged. I couldn't even remember what I was trying to answer.
+**Dante:** Do jedzenia to wszyscy podchodzą na serio.
+**Dante:** Jak to jest, że na każdej firmowej kolacji mają taki dobry humor?
+Wyszedłem na chwilę z restauracji, żeby zaczerpnąć powietrza.
+**Demian** (*???*): …
+**Dante:** Ty… Nawet nie słyszałem, jak przyszedłeś… Od kiedy tu jesteś?
+**Demian:** Mówiłem przecież. Że znowu przyjdę cię zobaczyć.
+**Demian:** Dlaczego ludzie nie umieją się zadowolić samym patrzeniem?
+**Demian:** Wystarczyłoby patrzeć, wąchać zapach i cieszyć się chwilą, a oni, zamykając coś w oczach, zaczynają pożądać, chowają w sobie obsesję i sami się zżerają.
+**Demian:** Przecież Lustro też na początku zbudowano tylko dla zabawy.
+**Demian:** Coś jak torebka chipsów o setkach smaków.
+**Demian:** Ale ktoś wpadł na taki pomysł:
+**Demian:** Gdyby tak istniał sposób, żeby sięgnąć do tej może nieskończonej torebki i wyjąć stamtąd moje, którego nie mam… Gdyby w ten sposób wszyscy mogli sprawiedliwie jeść chipsy o każdym smaku…
+**Demian:** To nie byłaby kradzież. Przynajmniej według zasad, które ustalili dorośli.
+**Demian:** Bo przecież zabierasz to samemu sobie.
+**Dante:** …
+**Demian:** Na niebie też świeci mnóstwo gwiazd. Ale nie wszystkie są takie same. Ktoś inny może uznałby je za mętne grudki światła.
+**Demian:** Ale ktoś, komu ich migotanie wydało się przepiękne, przyniósł sobie gwiazdę…
+**Demian:** i zawiesił ją wysoko, żeby wszyscy ją widzieli, i rozjaśnił ciemność.
+**Demian:** Wszyscy ludzie się cieszą.
+**Demian:** No to teraz zagadka.
+**Demian:** Co się stanie ze mną, okradzionym przez samego siebie, i z gwiazdą, która musi już zawsze rozświetlać ciemność?
+**Dante:** Ja…
+**Demian:** Lustro, którego używają twoi przyjaciele, niczym się od tego nie różni. To naprawdę okrutna technika.
+**Demian:** Z odpowiedzią możesz się nie spieszyć. Tylko narysuj mi kiedyś baranka.
+**Demian:** Teraz tego nie pamiętasz… ale obiecałeś, że narysujesz.
+Kiedy chciałem coś powiedzieć, już go nie było; zostawił po sobie tylko jakąś samotność.
+Zniknął bez śladu, jakby wrócił tam, skąd przyszedł, a ja zapomniałem nawet, co chciałem mu odpowiedzieć.

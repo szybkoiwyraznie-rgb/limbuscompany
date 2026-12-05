@@ -1,0 +1,324 @@
+# K16 — terminy statusów i słów kluczowych według Tłumacza (E-107, decyzja Właściciela 30.11.2026).
+# Wygenerowano: tools/terminy_tlumacza.py; stosowanie: tools/korekta_ai.py podmiany --id K16.
+# Kolumny: zakres (^plik :: adres / KR | token & !@ścieżka) / wzorzec regex / zamiana / uwaga.
+# 1. Opisy wyborów (messageDesc) według wzoru Tłumacza.
+^ActionEvents-a1c7p3.json :: dataList[id=1070101].options[#2].messageDesc	\AZdobyto\ Dar\ E\.G\.O\Z	Otrzymujesz E.G.O Gift	opis wyboru — wzór Tłumacza
+^ActionEvents-cultivation.json :: dataList[id=971068].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poparzenia\.\Z	Test z ułatwieniem (Gniew · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Oparzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents-cultivation.json :: dataList[id=971069].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Pycha · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-cultivation.json :: dataList[id=971073].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Lenistwo · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents-pilgrimage.json :: dataList[id=97107401].options[#0].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Przygnębienie · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-pilgrimage.json :: dataList[id=971074].options[#1].messageDesc	\APodarunek\ E\.G\.O\ bez\ atrybutu\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-pilgrimage.json :: dataList[id=971075].options[#1].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Obżarstwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-pilgrimage.json :: dataList[id=97107601].options[#1].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Lenistwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-pilgrimage.json :: dataList[id=971076].options[#0].messageDesc	\APodarunek\ E\.G\.O\ bez\ atrybutu\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-tktRe.json :: dataList[id=10814].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Lenistwa\ —\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Żądza · Lenistwo): otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents-tktRe.json :: dataList[id=10815].options[#1].messageDesc	\ARozpoczyna\ Spotkanie\ bojowe\.\ Zwycięstwo\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-tktRe.json :: dataList[id=10815].options[#2].messageDesc	\ARozpoczyna\ Spotkanie\ bojowe\.\ Zwycięstwo\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-tktRe.json :: dataList[id=10816].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy,\ Lenistwa\ i\ Ochłoty\ —\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Żądza · Lenistwo · Obżarstwo): otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu10.json :: dataList[id=971121].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu10.json :: dataList[id=971122].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Kłucia\.\Z	Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Przebicie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu10.json :: dataList[id=97112302].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu10.json :: dataList[id=971123].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu10.json :: dataList[id=971123].options[#2].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu10.json :: dataList[id=971124].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Kłucia\Z	Po wyborze otrzymujesz E.G.O Gift (Przebicie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu10.json :: dataList[id=971125].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Kłucia\Z	Po wyborze otrzymujesz E.G.O Gift (Przebicie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu4.json :: dataList[id=971032].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu4.json :: dataList[id=971033].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu4.json :: dataList[id=971033].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu4.json :: dataList[id=971034].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Lenistwo · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu4.json :: dataList[id=971034].options[#1].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Lenistwo · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu4.json :: dataList[id=971035].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu4.json :: dataList[id=971036].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Ochłoty\ —\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Lenistwo · Obżarstwo): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu4.json :: dataList[id=971037].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Ochłoty\ —\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Lenistwo · Obżarstwo): otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu5.json :: dataList[id=971038].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Zazdrości\ —\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Pycha · Zazdrość): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu5.json :: dataList[id=971038].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Dumy\ —\ podarunek\ E\.G\.O\ Kłucia\.\Z	Test z ułatwieniem (Gniew · Pycha): otrzymujesz E.G.O Gift (Przebicie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu5.json :: dataList[id=971039].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Zazdrości\ —\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Pycha · Zazdrość): otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu5.json :: dataList[id=971040].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Zazdrości\ —\ podarunek\ E\.G\.O\ Kłucia\.\Z	Test z ułatwieniem (Pycha · Zazdrość): otrzymujesz E.G.O Gift (Przebicie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu5.json :: dataList[id=971041].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\ —\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Gniew · Żądza): otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu5.json :: dataList[id=971041].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Zazdrości\ —\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Gniew · Zazdrość): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu6.json :: dataList[id=971060].options[#0].messageDesc	\ATest\ z\ Przewagą\ Smutku,\ Dumy\ i\ Zazdrości\ —\ podarunek\ E\.G\.O\ Tonienia\.\Z	Test z ułatwieniem (Przygnębienie · Pycha · Zazdrość): otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu6.json :: dataList[id=971060].options[#1].messageDesc	\ATest\ z\ Przewagą\ Smutku,\ Dumy\ i\ Zazdrości\ —\ podarunek\ E\.G\.O\.\Z	Test z ułatwieniem (Przygnębienie · Pycha · Zazdrość): otrzymujesz E.G.O Gift	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu6.json :: dataList[id=971061].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu,\ Dumy\ i\ Zazdrości\ —\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Gniew · Pycha · Zazdrość): otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu6.json :: dataList[id=971061].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971090].options[#1].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Gniewu\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Lenistwo · Gniew). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971091].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971091].options[#1].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Tonienia\.\Z	Test z ułatwieniem (Żądza · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971093].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Tonienia\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971094].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Tonienia\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971094].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971095].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971095].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971096].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poparzenia\.\Z	Test z ułatwieniem (Gniew · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Oparzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971097].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971097].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971098].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents-walpu8.json :: dataList[id=971099].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents.json :: dataList[id=910302].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\Z	Po wyborze otrzymujesz E.G.O Gift	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901039].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ bez\ atrybutu\ zależnie\ od\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901041].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Ochłoty\ —\ podarunek\ E\.G\.O\ Tonienia\.\Z	Test z ułatwieniem (Gniew · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901042].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Gniew · Pycha). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901043].options[#0].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Zazdrości\ —\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Przygnębienie · Zazdrość): otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901047].options[#1].messageDesc	\AWygraj\ walkę,\ by\ zdobyć\ 2\ podarki\ E\.G\.O\ Rupture\Z	Po wygranej walce otrzymujesz 2 różne E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901047].options[#2].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901049].options[#2].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Tonienia\.\Z	Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901051].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Lenistwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901056].options[#0].messageDesc	\AWygraj\ walkę,\ by\ zdobyć\ 2\ podarki\ E\.G\.O\ Poise\Z	Po wygranej walce otrzymujesz 2 różne E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901056].options[#1].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Obżarstwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=90105701].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901057].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Charge\ zależnie\ od\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=90105901].options[#0].messageDesc	\AWygraj\ walkę,\ by\ zdobyć\ 2\ podarki\ E\.G\.O\ Tonienia\Z	Po wygranej walce otrzymujesz 2 różne E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901059].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Tonienia\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901059].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901059].options[#2].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901062].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901062].options[#2].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Tonienia\.\Z	Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901063].options[#1].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Kłucia\.\Z	Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Przebicie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901063].options[#2].messageDesc	\AWygraj\ walkę,\ by\ zdobyć\ podarunek\ E\.G\.O\ Poise\ i\ podarunek\ E\.G\.O\ Kłucia\Z	Po wygranej walce otrzymujesz E.G.O Gift (Oddech) i E.G.O Gift (Przebicie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901076].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901077].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Smutku\ —\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Lenistwo · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901078].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Smutku\ —\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Żądza · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901079].options[#1].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901100].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901101].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901101].options[#1].messageDesc	\AWygraj\ walkę,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wygranej walce otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901102].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901102].options[#2].messageDesc	\AWygraj\ walkę,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\ i\ podarunek\ E\.G\.O\ Drgania\Z	Po wygranej walce otrzymujesz E.G.O Gift (Ładunek) i E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901103].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\ —\ podarunek\ E\.G\.O\ Poparzenia\.\Z	Test z ułatwieniem (Gniew · Żądza): otrzymujesz E.G.O Gift (Oparzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=901104].options[#1].messageDesc	\AWygraj\ walkę,\ by\ zdobyć\ podarunek\ E\.G\.O\ Krwawienia\Z	Po wygranej walce otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=902003].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\ —\ podarunek\ E\.G\.O\.\Z	Test z ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=902005].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Ochłoty\ —\ podarunek\ E\.G\.O\.\Z	Test z ułatwieniem (Gniew · Obżarstwo). Sukces: otrzymujesz E.G.O Gift	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror.json :: dataList[id=902006].options[#1].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Lenistwa\ —\ podarunek\ E\.G\.O\.\Z	Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901054].options[#1].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Tonienia\.\Z	Test z ułatwieniem (Lenistwo · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901058].options[#1].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Obżarstwo · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901061].options[#0].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Tonienia\.\Z	Test z ułatwieniem (Przygnębienie · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901066].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Pycha · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901068].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Gniewu\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Pycha · Gniew). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901069].options[#1].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901073].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Lenistwo · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901073].options[#1].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Lenistwo · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901074].options[#0].messageDesc	\ATest\ z\ Przewagą\ Zazdrości\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Tonienia\.\Z	Test z ułatwieniem (Zazdrość · Pycha). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901074].options[#2].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Przygnębienie · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901084].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Obżarstwo · Żądza). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901084].options[#1].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Gniewu\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Obżarstwo · Gniew). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901085].options[#0].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Przygnębienie · Żądza). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901085].options[#1].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Obuchowych\.\Z	Test z ułatwieniem (Przygnębienie · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Uderzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901091].options[#1].messageDesc	\ATest\ z\ Przewagą\ Zazdrości\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Zazdrość · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=90109506].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Tonienia\Z	Po wyborze otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901095].options[#1].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Tonienia\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=90109904].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror3.json :: dataList[id=901099].options[#1].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Charge\ zależnie\ od\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971003].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Krwawienia\ zależnie\ od\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=97101202].options[#1].messageDesc	\ATest\ z\ Przewagą\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971012].options[#0].messageDesc	\APodarunek\ E\.G\.O\ bez\ atrybutu\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971013].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971014].options[#1].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Gniewu\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Pycha · Gniew). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971016].options[#0].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971017].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971017].options[#1].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971021].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971021].options[#1].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Przygnębienie · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971023].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Pycha · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971023].options[#1].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Lenistwo · Żądza). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971024].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu,\ Zazdrości\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Gniew · Zazdrość · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror4.json :: dataList[id=971025].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa,\ Ochłoty\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Lenistwo · Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror6.json :: dataList[id=971056].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror6.json :: dataList[id=971058].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Pycha · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror6.json :: dataList[id=971059].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Żądza · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror6.json :: dataList[id=971064].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Lenistwa\ —\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Żądza · Lenistwo): otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror6.json :: dataList[id=971065].options[#1].messageDesc	\ARozpoczyna\ Spotkanie\ bojowe\.\ Zwycięstwo\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror6.json :: dataList[id=971065].options[#2].messageDesc	\ARozpoczyna\ Spotkanie\ bojowe\.\ Zwycięstwo\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror6.json :: dataList[id=971066].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy,\ Lenistwa\ i\ Ochłoty\ —\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Żądza · Lenistwo · Obżarstwo): otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror7.json :: dataList[id=97108801].options[#2].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\Z	Po wyborze otrzymujesz E.G.O Gift	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror7.json :: dataList[id=971111].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Cięcia\Z	Po wyborze otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror7.json :: dataList[id=97111201].options[#1].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Dumy\ —\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Żądza · Pycha): otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror7.json :: dataList[id=971112].options[#1].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Cięcia\ zależnie\ od\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror8.json :: dataList[id=971116].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Test z ułatwieniem (Żądza · Obżarstwo): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror8.json :: dataList[id=971117].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\Z	Test z ułatwieniem (Lenistwo · Zazdrość): otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror8.json :: dataList[id=971117].options[#2].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\Z	Test z ułatwieniem (Żądza · Obżarstwo): otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror8.json :: dataList[id=971118].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Test z ułatwieniem (Lenistwo · Zazdrość): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Mirror8.json :: dataList[id=971120].options[#0].messageDesc	\ATest\ z\ Przewagą\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Zazdrość): otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=1050602].options[#1].messageDesc	\ATest\ z\ Przewagą\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=10506].options[#0].messageDesc	\APodarunek\ E\.G\.O\ bez\ atrybutu\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=10507].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=10508].options[#1].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Gniewu\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Pycha · Gniew). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=10509].options[#0].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=10510].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poise\.\Z	Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=10510].options[#1].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=910701].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Poise\Z	Otrzymujesz E.G.O Gift (Oddech)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=910701].options[#1].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Cięcia\Z	Otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=911502].options[#1].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_Ycgd.json :: dataList[id=971049].options[#1].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_exme.json :: dataList[id=10903].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Cięcia\Z	Po wyborze otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_exme.json :: dataList[id=1090401].options[#1].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Dumy\ —\ podarunek\ E\.G\.O\ Cięcia\.\Z	Test z ułatwieniem (Żądza · Pycha): otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_exme.json :: dataList[id=10904].options[#1].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Cięcia\ zależnie\ od\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (Cięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=10711].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poparzenia\.\Z	Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Oparzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=10712].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=10713].options[#0].messageDesc	\AWybierz\ poprawną\ odpowiedź,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=10713].options[#1].messageDesc	\AWybierz\ poprawną\ odpowiedź,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=10714].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Gniew · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=971100].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Poparzenia\.\Z	Test z ułatwieniem (Gniew). Sukces: otrzymujesz E.G.O Gift (Oparzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=971101].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=971102].options[#0].messageDesc	\AWybierz\ poprawną\ odpowiedź,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=971102].options[#1].messageDesc	\AWybierz\ poprawną\ odpowiedź,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup-re.json :: dataList[id=971103].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Gniew · Zazdrość). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup.json :: dataList[id=971043].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Żądzy\ —\ podarunek\ E\.G\.O\ Poparzenia\.\Z	Test z ułatwieniem (Gniew · Żądza): otrzymujesz E.G.O Gift (Oparzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup.json :: dataList[id=971044].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Obżarstwo · Przygnębienie): otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup.json :: dataList[id=971045].options[#0].messageDesc	\AWybierz\ poprawną\ odpowiedź,\ by\ zdobyć\ podarunek\ E\.G\.O\ Poparzenia\Z	Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Oparzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup.json :: dataList[id=971045].options[#1].messageDesc	\AWybierz\ poprawną\ odpowiedź,\ by\ zdobyć\ podarunek\ E\.G\.O\ Poparzenia\Z	Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Oparzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup.json :: dataList[id=971046].options[#0].messageDesc	\AWybierz\ poprawną\ odpowiedź,\ by\ zdobyć\ podarunek\ E\.G\.O\ Rupture\Z	Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup.json :: dataList[id=971046].options[#1].messageDesc	\AWybierz\ poprawną\ odpowiedź,\ by\ zdobyć\ podarunek\ E\.G\.O\ Rupture\Z	Po wyborze poprawnej odpowiedzi otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_lcbcheckup.json :: dataList[id=971048].options[#1].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Gniew · Przygnębienie): otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe-re.json :: dataList[id=971081].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Gniew · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe-re.json :: dataList[id=971082].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Żądza · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe-re.json :: dataList[id=971084].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=97102701].options[#0].messageDesc	\ATest\ z\ Przewagą\ Zazdrości\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Zazdrość · Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=971028].options[#0].messageDesc	\APodarunek\ E\.G\.O\ bez\ atrybutu\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=971028].options[#1].messageDesc	\APodarunek\ E\.G\.O\ bez\ atrybutu\ zależnie\ od\ wyniku\ następnego\ wyboru\Z	Zależnie od kolejnego wyboru otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=97102902].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=97102902].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=971029].options[#1].messageDesc	\ATest\ z\ Przewagą\ Zazdrości\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Zazdrość · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=971029].options[#2].messageDesc	\ARozpoczyna\ się\ Spotkanie\ bojowe\.\ Zwycięstwo\ daje\ podarunek\ E\.G\.O\ Charge\Z	Rozpoczyna się walka. Po zwycięstwie otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=971030].options[#0].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Przygnębienie · Pycha). Sukces: otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=971030].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Charge\Z	Po wyborze otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_mowe.json :: dataList[id=971031].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy,\ Zazdrości\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Pycha · Zazdrość · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_night-clean-up-re.json :: dataList[id=971108].options[#1].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Dumy\ —\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_night-clean-up-re.json :: dataList[id=971109].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Obuchowych\.\Z	Test z ułatwieniem (Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Uderzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_night-clean-up.json :: dataList[id=971051].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Dumy\ —\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_night-clean-up.json :: dataList[id=971052].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty,\ Dumy\ i\ Żądzy\ —\ podarunek\ E\.G\.O\ Obuchowych\.\Z	Test z ułatwieniem (Obżarstwo · Pycha · Zazdrość): otrzymujesz E.G.O Gift (Uderzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_night-clean-up.json :: dataList[id=971053].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Dumy\ —\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_night-clean-up.json :: dataList[id=971053].options[#1].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Dumy\ —\ podarunek\ E\.G\.O\ Rupture\.\Z	Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (Rozerwanie)	opis wyboru — wzór Tłumacza
+^ActionEvents_tkt.json :: dataList[id=10511].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_tkt.json :: dataList[id=10511].options[#1].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Przygnębienie · Lenistwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_tkt.json :: dataList[id=10513].options[#0].messageDesc	\ATest\ z\ Przewagą\ Dumy\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Pycha · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_tkt.json :: dataList[id=10513].options[#1].messageDesc	\ATest\ z\ Przewagą\ Lenistwa\ i\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Lenistwo · Żądza). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_tkt.json :: dataList[id=10514].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu,\ Zazdrości\ i\ Ochłoty\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Drgania\.\Z	Test z ułatwieniem (Gniew · Zazdrość · Obżarstwo). Sukces: otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_tkt.json :: dataList[id=10515].options[#0].messageDesc	\ATest\ z\ Przewagą\ Lenistwa,\ Ochłoty\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Lenistwo · Obżarstwo · Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	opis wyboru — wzór Tłumacza
+^ActionEvents_tkt.json :: dataList[id=910901].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Drgania\Z	Otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_tkt.json :: dataList[id=910901].options[#1].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ Drgania\Z	Otrzymujesz E.G.O Gift (Drżenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_twth.json :: dataList[id=971104].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Żądza · Zazdrość). Sukces: otrzymujesz E.G.O Gift (Ładunek)	opis wyboru — wzór Tłumacza
+^ActionEvents_twth.json :: dataList[id=971104].options[#1].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Tonienia\.\Z	Test z ułatwieniem (Żądza · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Zatonięcie)	opis wyboru — wzór Tłumacza
+^ActionEvents_twth.json :: dataList[id=971105].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+^ActionEvents_twth.json :: dataList[id=971106].options[#0].messageDesc	\ATest\ z\ Przewagą\ Zazdrości\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Obuchowych\.\Z	Test z ułatwieniem (Zazdrość). Sukces: otrzymujesz E.G.O Gift (Uderzenie)	opis wyboru — wzór Tłumacza
+^ActionEvents_twth.json :: dataList[id=971107].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Żądza). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	opis wyboru — wzór Tłumacza
+# 2. E.G.O Gift, X Corp.
+*	(?<!\w)[Pp]odar(?:unek|unku|unki|unków|unkiem|unkami|unkach|unkom|ki|ku|ków|kiem|kami|ek) E\.G\.O(?!\w)(?!\.\w)	E.G.O Gift	podarunek E.G.O → E.G.O Gift (Tłumacz, nieodmienne)
+*	(?<!\w)[Dd]ar(?:y|u|em|ów|ami|ach|om|ze)? E\.G\.O(?!\w)(?!\.\w)	E.G.O Gift	Dar E.G.O → E.G.O Gift (Tłumacz)
+*	(?<!\w)E\.G\.O Gift Krwawienia(?![\w])	E.G.O Gift (Krwawienie)	E.G.O Gift (Krwawienie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Podpalenia(?![\w])	E.G.O Gift (Oparzenie)	E.G.O Gift (Oparzenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Poparzenia(?![\w])	E.G.O Gift (Oparzenie)	E.G.O Gift (Oparzenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Oparzenia(?![\w])	E.G.O Gift (Oparzenie)	E.G.O Gift (Oparzenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Wstrząsu(?![\w])	E.G.O Gift (Drżenie)	E.G.O Gift (Drżenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Drgania(?![\w])	E.G.O Gift (Drżenie)	E.G.O Gift (Drżenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Drżenia(?![\w])	E.G.O Gift (Drżenie)	E.G.O Gift (Drżenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Rozdarcia(?![\w])	E.G.O Gift (Rozerwanie)	E.G.O Gift (Rozerwanie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Rozerwania(?![\w])	E.G.O Gift (Rozerwanie)	E.G.O Gift (Rozerwanie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Zatonięcia(?![\w])	E.G.O Gift (Zatonięcie)	E.G.O Gift (Zatonięcie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Tonienia(?![\w])	E.G.O Gift (Zatonięcie)	E.G.O Gift (Zatonięcie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Oddechu(?![\w])	E.G.O Gift (Oddech)	E.G.O Gift (Oddech) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Równowagi(?![\w])	E.G.O Gift (Oddech)	E.G.O Gift (Oddech) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Ładowania(?![\w])	E.G.O Gift (Ładunek)	E.G.O Gift (Ładunek) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Ładunku(?![\w])	E.G.O Gift (Ładunek)	E.G.O Gift (Ładunek) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Cięcia(?![\w])	E.G.O Gift (Cięcie)	E.G.O Gift (Cięcie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Kłucia(?![\w])	E.G.O Gift (Przebicie)	E.G.O Gift (Przebicie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Przebicia(?![\w])	E.G.O Gift (Przebicie)	E.G.O Gift (Przebicie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Obuchu(?![\w])	E.G.O Gift (Uderzenie)	E.G.O Gift (Uderzenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Uderzenia(?![\w])	E.G.O Gift (Uderzenie)	E.G.O Gift (Uderzenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Burn(?![\w])	E.G.O Gift (Oparzenie)	E.G.O Gift (Oparzenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Bleed(?![\w])	E.G.O Gift (Krwawienie)	E.G.O Gift (Krwawienie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Tremor(?![\w])	E.G.O Gift (Drżenie)	E.G.O Gift (Drżenie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Rupture(?![\w])	E.G.O Gift (Rozerwanie)	E.G.O Gift (Rozerwanie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Sinking(?![\w])	E.G.O Gift (Zatonięcie)	E.G.O Gift (Zatonięcie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Poise(?![\w])	E.G.O Gift (Oddech)	E.G.O Gift (Oddech) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Charge(?![\w])	E.G.O Gift (Ładunek)	E.G.O Gift (Ładunek) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Slash(?![\w])	E.G.O Gift (Cięcie)	E.G.O Gift (Cięcie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Pierce(?![\w])	E.G.O Gift (Przebicie)	E.G.O Gift (Przebicie) — wzór Tłumacza
+*	(?<!\w)E\.G\.O Gift Blunt(?![\w])	E.G.O Gift (Uderzenie)	E.G.O Gift (Uderzenie) — wzór Tłumacza
+*	(?<!\w)Korp\. ?([A-Z])(?![\w-])\.?	\1 Corp.	X사 → X Corp. (Tłumacz)
+*	(?<!\w)Korporacj[aiąę] ([A-Z])(?![\w-])\.?	\1 Corp.	X사 → X Corp. (Tłumacz)
+# 3. Terminy statusów (tylko teksty z terminem KR / tokenem statusu, bez StoryData/).
+화상 | Combustion & !@StoryData/	(?<!\w)Podpalenie(?!\w)	Oparzenie	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)podpalenie(?!\w)	oparzenie	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)Podpalenia(?!\w)	Oparzenia	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)podpalenia(?!\w)	oparzenia	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)Podpaleniem(?!\w)	Oparzeniem	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)podpaleniem(?!\w)	oparzeniem	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)Podpaleniu(?!\w)	Oparzeniu	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)podpaleniu(?!\w)	oparzeniu	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)Podpaleń(?!\w)	Oparzeń	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)podpaleń(?!\w)	oparzeń	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)Podpaleniami(?!\w)	Oparzeniami	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)podpaleniami(?!\w)	oparzeniami	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)Podpaleniach(?!\w)	Oparzeniach	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)podpaleniach(?!\w)	oparzeniach	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)Podpaleniom(?!\w)	Oparzeniom	화상 → Oparzenie
+화상 | Combustion & !@StoryData/	(?<!\w)podpaleniom(?!\w)	oparzeniom	화상 → Oparzenie
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząsowa Tożsamość(?!\w)	Tożsamość Drżenia	진동 인격
+진동 | Vibration & !@StoryData/	(?<!\w)([Ss]zczególn|[Ss]pecjaln|[Dd]odatkow|[Zz]wykł|[Pp]rzekształcon|[Zz]ałaman|[Nn]owy?)y Wstrząs(?!\w)	\1e Drżenie	진동 — przymiotnik r. nijaki
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząs równy(?!\w)	Drżenie równe	진동
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząsu(?!\w)	Drżenia	진동 → Drżenie
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząsem(?!\w)	Drżeniem	진동 → Drżenie
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząsowi(?!\w)	Drżeniu	진동 → Drżenie
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząsie(?!\w)	Drżeniu	진동 → Drżenie
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząsy(?!\w)	Drżenia	진동 → Drżenie
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząsów(?!\w)	Drżeń	진동 → Drżenie
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząsami(?!\w)	Drżeniami	진동 → Drżenie
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząsach(?!\w)	Drżeniach	진동 → Drżenie
+진동 | Vibration & !@StoryData/	(?<!\w)Wstrząs(?!\w)	Drżenie	진동 → Drżenie
+파열 | Burst & !@StoryData/	(?<!\w)Rozdarcie(?!\w)(?! przestrzeni)	Rozerwanie	파열 → Rozerwanie
+파열 | Burst & !@StoryData/	(?<!\w)Rozdarcia(?!\w)(?! przestrzeni)	Rozerwania	파열 → Rozerwanie
+파열 | Burst & !@StoryData/	(?<!\w)Rozdarciem(?!\w)(?! przestrzeni)	Rozerwaniem	파열 → Rozerwanie
+파열 | Burst & !@StoryData/	(?<!\w)Rozdarciu(?!\w)(?! przestrzeni)	Rozerwaniu	파열 → Rozerwanie
+파열 | Burst & !@StoryData/	(?<!\w)Rozdarć(?!\w)(?! przestrzeni)	Rozerwań	파열 → Rozerwanie
+파열 | Burst & !@StoryData/	(?<!\w)Rozdarciami(?!\w)(?! przestrzeni)	Rozerwaniami	파열 → Rozerwanie
+파열 | Burst & !@StoryData/	(?<!\w)Rozdarciach(?!\w)(?! przestrzeni)	Rozerwaniach	파열 → Rozerwanie
+파열 | Burst & !@StoryData/	(?<!\w)Rozdarciom(?!\w)(?! przestrzeni)	Rozerwaniom	파열 → Rozerwanie
+충전 | Charge & !@StoryData/	(?<!\w)([Ss]zczególn|[Ss]pecjaln|[Uu]nikaln|[Dd]odatkow|[Zz]ałaman|[Zz]wykł|[Cc]ał|[Pp]osiadan|[Zz]użyt)e Ładowanie(?!\w)	\1y Ładunek	충전 — przymiotnik r. męski
+충전 | Charge & !@StoryData/	(?<!\w)Ładowanie (zużyt|kompletn|posiadan)e(?!\w)	Ładunek \1y	충전
+충전 | Charge & !@StoryData/	(?<!\w)Ładowania(?!\w)	Ładunku	충전 → Ładunek
+충전 | Charge & !@StoryData/	(?<!\w)Ładowaniem(?!\w)	Ładunkiem	충전 → Ładunek
+충전 | Charge & !@StoryData/	(?<!\w)Ładowaniu(?!\w)	Ładunku	충전 → Ładunek
+충전 | Charge & !@StoryData/	(?<!\w)Ładowań(?!\w)	Ładunków	충전 → Ładunek
+충전 | Charge & !@StoryData/	(?<!\w)Ładowanie(?!\w)	Ładunek	충전 → Ładunek
+관통 | Penetrate & !@StoryData/	(?<!\w)(Umiejętnoś\w+|umiejętnoś\w+|[Oo]brażeni\w*|[Oo]brażeń) [Kk]łut\w+	\1 Przebicia	관통
+관통 | Penetrate & !@StoryData/	(?<!\w)Kłucie(?!\w)	Przebicie	관통 → Przebicie
+관통 | Penetrate & !@StoryData/	(?<!\w)kłucie(?!\w)	przebicie	관통 → Przebicie
+관통 | Penetrate & !@StoryData/	(?<!\w)Kłucia(?!\w)	Przebicia	관통 → Przebicie
+관통 | Penetrate & !@StoryData/	(?<!\w)kłucia(?!\w)	przebicia	관통 → Przebicie
+관통 | Penetrate & !@StoryData/	(?<!\w)Kłuciem(?!\w)	Przebiciem	관통 → Przebicie
+관통 | Penetrate & !@StoryData/	(?<!\w)kłuciem(?!\w)	przebiciem	관통 → Przebicie
+관통 | Penetrate & !@StoryData/	(?<!\w)Kłuciu(?!\w)	Przebiciu	관통 → Przebicie
+관통 | Penetrate & !@StoryData/	(?<!\w)kłuciu(?!\w)	przebiciu	관통 → Przebicie
+관통 | Penetrate & !@StoryData/	(?<!\w)([Kk])łute(?!\w)	przebijające	관통 — obrażenia przebijające
+관통 | Penetrate & !@StoryData/	(?<!\w)([Kk])łutej(?!\w)	przebijającej	관통 — obrażenia przebijające
+관통 | Penetrate & !@StoryData/	(?<!\w)([Kk])łutych(?!\w)	przebijających	관통 — obrażenia przebijające
+관통 | Penetrate & !@StoryData/	(?<!\w)([Kk])łutą(?!\w)	przebijającą	관통 — obrażenia przebijające
+관통 | Penetrate & !@StoryData/	(?<!\w)([Kk])łuta(?!\w)	przebijająca	관통 — obrażenia przebijające
+관통 | Penetrate & !@StoryData/	(?<!\w)([Kk])łuty(?!\w)	przebijający	관통 — obrażenia przebijające
+관통 | Penetrate & !@StoryData/	(?<!\w)([Kk])łutym(?!\w)	przebijającym	관통 — obrażenia przebijające
+관통 | Penetrate & !@StoryData/	(?<!\w)([Kk])łutymi(?!\w)	przebijającymi	관통 — obrażenia przebijające
+타격 & !@StoryData/	(?<!\w)(Umiejętnoś\w+|umiejętnoś\w+|[Oo]brażeni\w*|[Oo]brażeń) Obuchow\w+	\1 Uderzenia	타격
+타격 & !@StoryData/	(?<!\w)(Przebicia|Cięcia) i Obuchowych(?!\w)	\1 i Uderzenia	타격
+타격 & !@StoryData/	(?<!\w)(Przebicie|Cięcie) i Obuchowe(?!\w)	\1 i Uderzenie	타격
+타격 & !@StoryData/	(?<!\w)Obuchow(\w+)	obuchow\1	타격 — przymiotnik małą literą (Tłumacz: „Klątwa obuchowa”)
+타격 & !@StoryData/	(?<!\w)Obuchu(?!\w)	Uderzenia	타격 → Uderzenie
+타격 & !@StoryData/	(?<!\w)Obuchem(?!\w)	Uderzeniem	타격 → Uderzenie
+타격 & !@StoryData/	(?<!\w)Obuchowi(?!\w)	Uderzeniu	타격 → Uderzenie
+타격 & !@StoryData/	(?<!\w)Obuch(?!\w)	Uderzenie	타격 → Uderzenie
+오만 & !긍지 & !품격 & !@StoryData/	(?<!\w)Duma(?!\w)	Pycha	오만 → Pycha
+오만 & !긍지 & !품격 & !@StoryData/	(?<!\w)Dumy(?!\w)	Pychy	오만 → Pycha
+오만 & !긍지 & !품격 & !@StoryData/	(?<!\w)Dumę(?!\w)	Pychę	오만 → Pycha
+오만 & !긍지 & !품격 & !@StoryData/	(?<!\w)Dumą(?!\w)	Pychą	오만 → Pycha
+오만 & !긍지 & !품격 & !@StoryData/	(?<!\w)Dumie(?!\w)	Pysze	오만 → Pycha
+우울 & !슬픔 & !애 & !@StoryData/	(?<!\w)Smutek(?!\w)	Przygnębienie	우울 → Przygnębienie
+우울 & !슬픔 & !애 & !@StoryData/	(?<!\w)Smutku(?!\w)	Przygnębienia	우울 → Przygnębienie
+우울 & !슬픔 & !애 & !@StoryData/	(?<!\w)Smutkiem(?!\w)	Przygnębieniem	우울 → Przygnębienie
+탐식 & !@StoryData/	(?<!\w)Ochłota(?!\w)	Obżarstwo	탐식 → Obżarstwo
+탐식 & !@StoryData/	(?<!\w)Ochłoty(?!\w)	Obżarstwa	탐식 → Obżarstwo
+탐식 & !@StoryData/	(?<!\w)Ochłotę(?!\w)	Obżarstwo	탐식 → Obżarstwo
+탐식 & !@StoryData/	(?<!\w)Ochłotą(?!\w)	Obżarstwem	탐식 → Obżarstwo
+탐식 & !@StoryData/	(?<!\w)Ochłocie(?!\w)	Obżarstwu	탐식 → Obżarstwo
+출혈 & !파열 & !Burst & !@StoryData/	(?<!\w)(\d+) Rozdarcia(?!\w)	\1 Krwawienia	출혈 = Krwawienie (błąd AI)
+색욕 & !욕망 & !@StoryData/	(?<!\w)Pożądanie(?!\w)	Żądza	색욕 → Żądza
+색욕 & !욕망 & !@StoryData/	(?<!\w)Pożądania(?!\w)	Żądzy	색욕 → Żądza
+색욕 & !욕망 & !@StoryData/	(?<!\w)Pożądaniem(?!\w)	Żądzą	색욕 → Żądza
+색욕 & !욕망 & !@StoryData/	(?<!\w)Pożądaniu(?!\w)	Żądzy	색욕 → Żądza

@@ -15,14 +15,12 @@
     "dataList[id=124302].desc": {
       "pl": "Kkomi",
       "kr_sha256": "605843208d1f47b277cad0926038a0fddd410988f9d3cbfdda0d6d65c628924e",
-      "en_sha256": "2b1c551d502f9e7acecb3ccecf4e491a8970e96cb6f93ec3e957fa83fae24bfd",
-      "origin": "ai"
+      "en_sha256": "2b1c551d502f9e7acecb3ccecf4e491a8970e96cb6f93ec3e957fa83fae24bfd"
     },
     "dataList[id=124302].name": {
       "pl": "Kkomi",
       "kr_sha256": "605843208d1f47b277cad0926038a0fddd410988f9d3cbfdda0d6d65c628924e",
-      "en_sha256": "2b1c551d502f9e7acecb3ccecf4e491a8970e96cb6f93ec3e957fa83fae24bfd",
-      "origin": "ai"
+      "en_sha256": "2b1c551d502f9e7acecb3ccecf4e491a8970e96cb6f93ec3e957fa83fae24bfd"
     }
   }
 }

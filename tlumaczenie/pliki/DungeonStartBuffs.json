@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=ACQUIRE_3_TIER_RANDOM_KEYWORD_EGO_GIFT_ON_ENTER_1ST_FLOOR].description": {
-      "pl": "Przy wejściu <color=#5bffde>wybierasz {0} spośród losowych Darów E.G.O rangi 3</color> wybranego słowa kluczowego",
+      "pl": "Przy wejściu <color=#5bffde>wybierasz {0} spośród losowych E.G.O Gift rangi 3</color> wybranego słowa kluczowego",
       "kr_sha256": "6c9fefcf653666d5e86177dc994f27ccfb812e512d8697818ebb1c25e3209d31",
       "en_sha256": "216035c911a65758ad07526802e60867541a0e578499f0820b7a5f232741ae40",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=ACQUIRE_LOWER_TIER_RANDOM_EGO_GIFT_ON_COMBINE].description": {
-      "pl": "Przy Syntezowaniu otrzymujesz losowy <color=#5bffde>Dar E.G.O</color> o 2 rangi niższy od wyniku Syntezy (min. ranga 3; 1 raz na Sklep)",
+      "pl": "Przy Syntezowaniu otrzymujesz losowy <color=#5bffde>E.G.O Gift</color> o 2 rangi niższy od wyniku Syntezy (min. ranga 3; 1 raz na Sklep)",
       "kr_sha256": "174ed2d89ff873fa41f38ef3484656dc5f2e827332d8c5bc4beca1759348adaf",
       "en_sha256": "f72ba10fccdad37e8fcc782fbde3045afa6ac2ecbeed10b6760fac2c72e3507b",
       "origin": "ai"
@@ -79,19 +79,19 @@
       "origin": "ai"
     },
     "dataList[id=ADDITIONAL_SHOP_EGO_GIFT_SLOT].description": {
-      "pl": "<color=#5bffde>Oferta Darów E.G.O w Sklepie</color> +{0}",
+      "pl": "<color=#5bffde>Oferta E.G.O Gift w Sklepie</color> +{0}",
       "kr_sha256": "c5e4bda5678eead71f2d9c54a844525009d1a1d467fb08dc999099f25a38af9e",
       "en_sha256": "b479ee492c5c3c4c81cbbdc927febe41cf1da4acbd29125b69951b3ba940012b",
       "origin": "ai"
     },
     "dataList[id=ADDITIONAL_SHOP_HIGH_TIER_EGO_GIFT_CHANCE].description": {
-      "pl": "Większa szansa na pojawienie się <color=#5bffde>Darów E.G.O wysokiej rangi</color> w Sklepie",
+      "pl": "Większa szansa na pojawienie się <color=#5bffde>E.G.O Gift wysokiej rangi</color> w Sklepie",
       "kr_sha256": "64e1594106c9314c645d84956ff8162cfb810192c8c7ca6b5f7c438da050889e",
       "en_sha256": "a9b60b18810e612bedc911d7632e0a8e9b16252137f21be608bcda3dc5e04f99",
       "origin": "ai"
     },
     "dataList[id=ADDITIONAL_SHOP_SELL_EGO_GIFT_COST_RATE_ONCE].description": {
-      "pl": "<color=#5bffde>Cena sprzedaży Darów E.G.O</color> +{0}% (1 raz na Sklep)",
+      "pl": "<color=#5bffde>Cena sprzedaży E.G.O Gift</color> +{0}% (1 raz na Sklep)",
       "kr_sha256": "b52f176636918982c4b832ff41f7fe4804efdc86f00c9d79495e4d86676e58c8",
       "en_sha256": "d2516fed721ff526351169d2c4230db7d28e781529510e26bb72204730695ade",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=ADDITIONAL_START_EGO_GIFT_SELECT].description": {
-      "pl": "Liczba <color=#5bffde>początkowych Darów E.G.O</color> +{0}",
+      "pl": "Liczba <color=#5bffde>początkowych E.G.O Gift</color> +{0}",
       "kr_sha256": "356002fbd62c45c50ead3eeb9acd32e67c32fe78baf2f852da7c72c5cb4098e3",
       "en_sha256": "a58c37b8b8929c833d5226ffe05d911e22cf9e5a2828a7a56688790d9bee9916",
       "origin": "ai"

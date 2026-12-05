@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=0].content": {
-      "pl": "Dziecko otaczało wielu ludzi w grubych, ciężkich zbrojach.",
+      "pl": "Meursaulta otaczało wielu ludzi w grubych, ciężkich zbrojach.",
       "kr_sha256": "0eaa7222d00706c85363f52e0af8e521c179e8a1a93b77b58db1a84704e6c94f",
       "en_sha256": "d0f420182ad62a8add65e95394185dabc8470c221861fe8037d6fe2e9cadabc9"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "b51bb90b98b846f842286e241b2b1ba0a08f0e83c247d820db08828a571f733f"
     },
     "dataList[id=14].content": {
-      "pl": "Pozostali odeszli i na korytarzu, który zmienił się w grządkę trupów, zostało tylko dziecko.",
+      "pl": "Pozostali odeszli i na korytarzu, który zmienił się w grządkę trupów, został tylko Meursault.",
       "kr_sha256": "865bb5fafaee3dd135c02ad14f4d9e6d675c2fedb5cdb77e72639de220429c8c",
       "en_sha256": "5c682e201b3f3d86cbb75c5da1ed5863834c579bad71ebcae8a281295241a1f9"
     },
@@ -36,12 +36,12 @@
       "en_sha256": "4c2e786f4279ccbf992f49c751beadee425e6722655d1b0ec0dedb0838b73f2f"
     },
     "dataList[id=16].content": {
-      "pl": "Dziecko z grzechotem zdejmuje maskę.",
+      "pl": "Meursault z grzechotem zdejmuje maskę.",
       "kr_sha256": "2180aa754ede1b15ecd8c3316546a69dd2db63d895a74d90dc71d14e345448c4",
       "en_sha256": "6789b060dc2c68929a48d80bb4c17eac6d8d5061f766622e447e4fa045943da0"
     },
     "dataList[id=17].content": {
-      "pl": "Wtedy ukazało się to, co dotąd skrywało.",
+      "pl": "Wtedy ukazało się to, co dotąd skrywał.",
       "kr_sha256": "5e928bc50ad617d4bb2f29ef5425e700ca5bb9b9e2b9539148c0daa503ecb9c5",
       "en_sha256": "a8f075d5b076d486059599a37783578407f71d98964b5a275a2ca0534dad2baf"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "4a3a89c81bd59c1586abe65c473b976cfc871971a8aba65980e07c5526c7d44c"
     },
     "dataList[id=21].content": {
-      "pl": "Głos dziecka drży teraz znacznie mocniej. Ale nie ze strachu ani z przerażenia.",
+      "pl": "Jego głos drży teraz znacznie mocniej. Ale nie ze strachu ani z przerażenia.",
       "kr_sha256": "a736c336714915a64b1659607335ac409fdf167b7f87af2cb1d6961922cc1686",
       "en_sha256": "6c8a0feab5f53fe5316f932bc61e131a5e02d06aac5950eb3c440f5fe347fa2a"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "faa994597ac1a7f882b1fd1116508862817cae73d5ed2ab26f890a096939dce7"
     },
     "dataList[id=25].content": {
-      "pl": "Pewnie dlatego, że dziecko pomajstrowało przy urządzeniu na ustach. Płyn z rurek w jednej chwili został wessany.",
+      "pl": "Pewnie dlatego, że Meursault pomajstrował przy urządzeniu na ustach. Płyn z rurek w jednej chwili został wessany.",
       "kr_sha256": "96142f4544927dc908e2bd867dae3c443b2be85a9e664d9e6d035ebf1573d630",
       "en_sha256": "4a08d1919a81930207305f29c2e3f1e34f98071ee936734bcb002fdcf6c2ae32"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "4c49a3e3a415e1b3e394cb2d027c4a5c070d1ea8c6981f1c28948794b07eab15"
     },
     "dataList[id=29].content": {
-      "pl": "Dziecko znów założyło maskę.",
+      "pl": "Meursault znów założył maskę.",
       "kr_sha256": "379175da35c09fc6244730f3283d781b6ae1e06cbbffc4e270aee0a8e829b928",
       "en_sha256": "2c996ad3565a0d64fc2a2b3329a8a109f0bf7852f55ad39acbc7ec626ec4ad9b"
     },
@@ -116,12 +116,12 @@
       "en_sha256": "0662470bd243790181e65a45d75f0b7c267ada09c028ed339e85c81917111960"
     },
     "dataList[id=30].content": {
-      "pl": "I mamrocząc tak, odeszło gdzieś przed siebie.",
+      "pl": "I mamrocząc tak, odszedł gdzieś przed siebie.",
       "kr_sha256": "664ae6413b5688c2d815685ecf44af44ceb75b08592b8a99ad0f1f406d92bed9",
       "en_sha256": "e472cf5de8f4aaeacbc414843d4b4783834d08cd30c81baa750aa5d535f51c7c"
     },
     "dataList[id=3].content": {
-      "pl": "Jeden z nich wystąpił naprzód i zwrócił się do dziecka.",
+      "pl": "Jeden z nich wystąpił naprzód i zwrócił się do Meursaulta.",
       "kr_sha256": "851bd51c72e9d8be8d4a126f5228a48435d6d2b3c66ccf42dc44e5c28e93287f",
       "en_sha256": "9ddd41b1145a936858fbe22ce9ba1878563a30fcc393078849cdb2c9c48a56f3"
     },
@@ -136,7 +136,7 @@
       "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
     },
     "dataList[id=6].content": {
-      "pl": "Dziecko, które nazwano Wielkim Młotem, cicho wypuściło powietrze. W tym oddechu było jakieś drżenie.",
+      "pl": "Meursault, którego nazwano Wielkim Młotem, cicho wypuścił powietrze. W tym oddechu było jakieś drżenie.",
       "kr_sha256": "0289cd8ec0b1a29cab9cf9fe5d822b924efc22d7d16310e8769d25cc1f373722",
       "en_sha256": "57bf2ed1d2730aeb3b7f87aff1f518c41da6916cf8b98a1237e84189b39a2b13"
     },
@@ -146,12 +146,12 @@
       "en_sha256": "31c92d88cc9e32fb2095c6b3ad890e3c0723e33cb4f77adc5787c4f76fe87a09"
     },
     "dataList[id=8].content": {
-      "pl": "Głos dziecka zawsze brzmi nisko i wyniośle.",
+      "pl": "Jego głos zawsze brzmi nisko i wyniośle.",
       "kr_sha256": "5bed0efc60142d58d8537887e135d7ba8313878bb50df59a25c971f6f57969db",
       "en_sha256": "183b5495ada8e89633ceca84fab2eb8de1878ce1032dde3e07ae524fb5da1230"
     },
     "dataList[id=9].content": {
-      "pl": "A gdy odbił się od maski, którą zawsze nosiło na twarzy, rozbrzmiewał jeszcze bardziej świątobliwie.",
+      "pl": "A gdy odbił się od maski, którą zawsze nosił na twarzy, rozbrzmiewał jeszcze bardziej świątobliwie.",
       "kr_sha256": "6e3d6afce49331923548645a0048e0c8968f72f0594fa8776a411734203d1774",
       "en_sha256": "a3f6ee0e50c730fda708c3f5df847547acf964fdb06bc6286b17f8140a7b6c74"
     }

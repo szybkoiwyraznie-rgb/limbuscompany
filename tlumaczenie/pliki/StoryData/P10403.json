@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=0].content": {
-      "pl": "Dziecko rzuciło spojrzenie mówiące “patrz uważnie” i wypuściło kłąb dymu, którym miało wypełnione usta.",
+      "pl": "Ryōshū rzuciła spojrzenie mówiące “patrz uważnie” i wypuściła kłąb dymu, którym miała wypełnione usta.",
       "kr_sha256": "05a8a154c7f81c9bf927efd4c82ad9fb4749564ac86e3351cc42f0e207d64867",
       "en_sha256": "835d935d4c76311d8246a9e989c69dcc2343e39d7a0b908c3e585a6797d69934"
     },
@@ -16,12 +16,12 @@
       "en_sha256": "1cb210bee6644de05f5cf750389b929761a354aaa858493b429c61be7373932e"
     },
     "dataList[id=12].content": {
-      "pl": "Oczy dziecka się zwęziły. Kąciki ust już się uniosły, a palce zaczęły niecierpliwie drgać.",
+      "pl": "Oczy Ryōshū się zwęziły. Kąciki ust już się uniosły, a palce zaczęły niecierpliwie drgać.",
       "kr_sha256": "120325e391c1fcc3a847ac1aef56c16630e599110398276a41308dff0bbd79f4",
       "en_sha256": "523532b020d96836b9d29b8051aa7817f01cd22bd2488842e29c234a2bd4d6a8"
     },
     "dataList[id=1].content": {
-      "pl": "I co, hosa? To już prawie sztuka, nie?",
+      "pl": "I co, zastępco? To już prawie sztuka, nie?",
       "kr_sha256": "4fc0a7769dad098687d6939eca1a4b31dfe349920d7211cbd2c6ba51acae2491",
       "en_sha256": "90d33e801657a7e27fc5e5cf854f3e1a5467e48d3945eea2e1ac9755c5d4c216"
     },
@@ -46,12 +46,12 @@
       "en_sha256": "f31b85847a1e0283300756724c10fe922d32d361813f406b32f413894fccff45"
     },
     "dataList[id=6].content": {
-      "pl": "Hosa uśmiechnął się gorzko.",
+      "pl": "Zastępca uśmiechnął się gorzko.",
       "kr_sha256": "953d1c24c460d4eeb1bf4526c5d9706706fda15a966ab2da4b12570ee88c1809",
       "en_sha256": "42a02f64897426bec29509c624db6971c04afda42c0fa1acd97668f96687cfb9"
     },
     "dataList[id=7].content": {
-      "pl": "Może to dziecko nie tyle było wyrozumiałe, ile po prostu nie umiało sobie poradzić z dzieckiem, które z czystego usposobienia tnie dym papierosowy.",
+      "pl": "Może zastępca nie tyle był wyrozumiały, ile po prostu nie umiał sobie poradzić z kimś, kto z czystego usposobienia tnie dym papierosowy.",
       "kr_sha256": "207caf29d2d19caba2594b1646282619ac83493d2be4740c25ff7180e778bede",
       "en_sha256": "7cf77f8073afedf7b4bd7935558bf4b1f26e6300b7f82d792080c7f3603e002d"
     },

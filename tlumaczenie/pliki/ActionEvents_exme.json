@@ -1,346 +1,289 @@
 {
   "entries": {
     "dataList[id=10901].desc": {
-      "pl": "Wylądowaliśmy w ciemnej i parnej grocie, wypełnionej powietrzem tak stęchłym, że prawie przytłaczało.\\n\\nNaprzód przez ciemność przebijał cienki promień światła, zdawał się prowadzić naszą drogę. Podążenie za nim doprowadziło nas do czterodrogowego rozwidlenia.\\n\\nStały, potężny podmuch wył przez jedną ze ścieżek. Inna była napełniona metalicznym posmakiem—zapachem krwi. Potem była ścieżka całkowicie cicha, a ostatnia rozbrzmiewała ostrym dźwiękiem miecza o miecz.\\n\\nKtórą ścieżkę wybrać?",
+      "pl": "Gdy weszliśmy do środka, ukazała się ciemna jaskinia pełna gryzącego, dusznego powietrza.\n\nW głębi widać było wąską smugę światła, a gdy poszliśmy za nią, zobaczyliśmy korytarz rozwidlający się na cztery odnogi.\n\nKorytarz, przez który hula silny wiatr, korytarz, z którego bije woń krwi, korytarz po prostu cichy i korytarz, z którego dobiega szczęk ostrzy.\n\nKtórą drogą najlepiej pójść?",
       "kr_sha256": "b016d0b75b59b7dfb6c27ee8b50beb05c51d5fa83056253fb07b812b17ae109f",
-      "en_sha256": "01e97121b53373e459e3cb4f4dd382da4b4eaf001b03bc5f8e8525baca13ea0f",
-      "origin": "ai"
+      "en_sha256": "01e97121b53373e459e3cb4f4dd382da4b4eaf001b03bc5f8e8525baca13ea0f"
     },
     "dataList[id=10901].name": {
-      "pl": "Wydarzenie Wyboru na Start Dungeonu Fabularnego",
+      "pl": "Wybór na start lochu fabularnego",
       "kr_sha256": "838b3af5e91ad6bb2ecee957d9419846851b48c10860ee983cafbc84547d604f",
-      "en_sha256": "f71b209570f678ce8c1e6093eb91bfaecb343d997107416fc49340bbc8d2231b",
-      "origin": "ai"
+      "en_sha256": "f71b209570f678ce8c1e6093eb91bfaecb343d997107416fc49340bbc8d2231b"
     },
     "dataList[id=10901].options[#0].message": {
-      "pl": "Ścieżka wyjąca wiatrem.",
+      "pl": "Iść korytarzem, przez który hula silny wiatr.",
       "kr_sha256": "5ea6b07ec0beb481a52a539232aea38b17a8f85b034279b57a6557d0b854b38d",
-      "en_sha256": "96411f1d22fe586b0eb1b1f5b30527a9ea0db3afa1f1453c2426009c3ed38626",
-      "origin": "ai"
+      "en_sha256": "96411f1d22fe586b0eb1b1f5b30527a9ea0db3afa1f1453c2426009c3ed38626"
     },
     "dataList[id=10901].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Poise",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Oddech)",
       "kr_sha256": "f23c0d268fd5e958e9d78a80a41d15b29429290d772c10fec9c7406659108915",
-      "en_sha256": "c0a7fdd1159936f02684d62d812ce1b331e4eeaf8a77b1e8bfe951126fb82132",
-      "origin": "ai"
+      "en_sha256": "c0a7fdd1159936f02684d62d812ce1b331e4eeaf8a77b1e8bfe951126fb82132"
     },
     "dataList[id=10901].options[#0].result[#0]": {
-      "pl": "„W-wao, wiatr jest tu... dość... silny...!”\\n\\nWiatr im dalej kroczyliśmy, tym bardziej dzikie robił się wir; gdy zbliżaliśmy się do końca przejścia, Grzesznicy z ledwością mogli otworzyć oczy i musieli osłaniać twarze ramionami.\\n\\nPotem, znienacka... spokój zjawił się, wiatr osiadł, jakby przed chwilą nie bił nas prosto w twarz.\\n\\nKurz, który wiatr podrzucił, osiadł, odsłaniając szkarłatną linę byle jak rzuconą na podest układany z ułożonych kamieni.",
+      "pl": "“Wieje… mocniej, niż myślałem…!”\n\nIm dalej szliśmy, tym gwałtowniej szalał wiatr, aż w końcu Grzesznicy musieli iść z mocno zaciśniętymi oczami, zasłaniając twarze ramionami.\n\nAż w pewnej chwili… wiatr ustał, jakby ktoś go uciął.\n\nNa kamiennym postumencie, który odsłonił się, gdy wiatr przycichł, leżało niedbale rzucone coś jakby ciemnoczerwony sznur.",
       "kr_sha256": "863ab2db77da069bba85f142edc5edeb36fb6346dd923524ad375206541ee26e",
-      "en_sha256": "09e7200e9f35ee927c9a0e69bbaa523d0bf78632ecd94768bd93c6a89bb328ef",
-      "origin": "ai"
+      "en_sha256": "09e7200e9f35ee927c9a0e69bbaa523d0bf78632ecd94768bd93c6a89bb328ef"
     },
     "dataList[id=10901].options[#1].message": {
-      "pl": "Ścieżka pachnąca krwią.",
+      "pl": "Iść korytarzem, z którego bije woń krwi.",
       "kr_sha256": "5956e6456efb817fc53f115325210977031f7b130ce01a349eace497285d94d4",
-      "en_sha256": "ad40ffeb39c2df26a31422c2098fcbc490d1d63348c8fa069f91e94e26adb996",
-      "origin": "ai"
+      "en_sha256": "ad40ffeb39c2df26a31422c2098fcbc490d1d63348c8fa069f91e94e26adb996"
     },
     "dataList[id=10901].options[#1].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Krwawienia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Krwawienie)",
       "kr_sha256": "7f4c2560457b7dd838cde4219379ad3b472ca133b5a2882ed4fe2b2d780df571",
-      "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8",
-      "origin": "ai"
+      "en_sha256": "c03a40e23bd73db3c45fadb266504367d45a9569fcaa18df181f6f00a01eb7a8"
     },
     "dataList[id=10901].options[#1].result[#0]": {
-      "pl": "„Zapach krwi... nasyca samo powietrze...”\\n„Ej, dziewczyno! Opanuj się, okej? Nie czekaj zbyt długo, żeby wziąć następną paczkę krwi, jeśli jej potrzebujesz.”\\n„... Ledwie to zdoła wstrząsnąć moją postawą.”\\n\\nLecz gdy kroczyliśmy przez przejście, zapach krwi robił się coraz bardziej przytłaczający, zaczynaliśmy się potykać od samej jego gęstości... Aż znienacka powietrze oddychało świeżą czystością.\\n\\nGdy odzyskiwaliśmy orientację, spostrzegłem podest z ułożonych kamieni przed nami.\\n\\nNa nim leżała schludna walizka, wyglądająca na dobrze pielęgnowaną.",
+      "pl": "“Woń krwi… zaiste gęsta…”\n“Ej, weź się w garść. Jak nie dajesz rady, łyknij jeszcze jedną torebkę krwi.”\n“…Takie byle co mną nie zachwieje.”\n\nGdy mdląca woń krwi wypełniła całą przestrzeń i zaczęło nam się już kręcić w głowach, powietrze nagle zrobiło się czyste, jakby nigdy nic.\n\nGdy oprzytomniałem, miałem przed oczami postument.\n\nNa kamiennym postumencie leżała schludna aktówka.",
       "kr_sha256": "a3246a226b6d478f2d76aee669fcc707f28f207766671a3f68f21216c39052a9",
-      "en_sha256": "a3dba2670a55d75197857ab2c212ec0bd8105d55817387312df2f0d4b438af13",
-      "origin": "ai"
+      "en_sha256": "a3dba2670a55d75197857ab2c212ec0bd8105d55817387312df2f0d4b438af13"
     },
     "dataList[id=10901].options[#2].message": {
-      "pl": "Cicha ścieżka.",
+      "pl": "Iść cichym korytarzem.",
       "kr_sha256": "9e4066fac2565d6ffbb3e8c809906366616b29c221a39b0100552619dc499446",
-      "en_sha256": "4ba6d2114202f458b8899668356752aa038446964413444275ead8df86eed690",
-      "origin": "ai"
+      "en_sha256": "4ba6d2114202f458b8899668356752aa038446964413444275ead8df86eed690"
     },
     "dataList[id=10901].options[#2].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O bez atrybutu",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "370bd929df0443b477c27b42f610ab1d35178d747569adc2c6b27ee653b03fac",
-      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802",
-      "origin": "ai"
+      "en_sha256": "08c043cbd10017d118d2a839cbb59bf13ac60964893a2b0ee93f66c1e8b4c802"
     },
     "dataList[id=10901].options[#2].result[#0]": {
-      "pl": "Przejście było ciche, lecz to tylko potęgowało zadającą dreszcze grozę przenikającą jego ciszę.\\n\\nNerwowo Grzesznicy kroczyli przez przejście, w towarzystwie całkowitego braku dźwięku poza głębokim echem ich własnych kroków... aż dotarliśmy do tego, co wyglądało na podest ułożony z kamieni.\\n\\nNa podestze leżało coś, z czym zdążyliśmy się już oswoić—puszka przeznaczona do inhalacji.",
+      "pl": "Korytarz był tak cichy, że aż ciarki przechodziły, więc wszyscy, mocno spięci, posuwali się powoli naprzód.\n\nWłaśnie gdy pomyślałem, że rozbrzmiewają tu pusto tylko kroki Grzeszników, przed nami nagle ukazał się postument.\n\nNa tym kamiennym postumencie stała dobrze nam znana puszka do inhalacji.",
       "kr_sha256": "30abc6f8d8ed4789a18a959a95f3425bea0a1a87496e21ca92ce3fa5504eab63",
-      "en_sha256": "baf3bf794a7329e3aaa6a72596922665c8c7c45c8955ad41d33522b229be7323",
-      "origin": "ai"
+      "en_sha256": "baf3bf794a7329e3aaa6a72596922665c8c7c45c8955ad41d33522b229be7323"
     },
     "dataList[id=10901].options[#3].message": {
-      "pl": "Ścieżka głośna od dźwięku zderzających się mieczy.",
+      "pl": "Iść korytarzem, z którego dobiega szczęk ostrzy.",
       "kr_sha256": "0ee3d3c730d5d483556ba6ac34ee44464d26d8e4cfe3ab8ffdac73079a1311f9",
-      "en_sha256": "21493a71bb297e7dd30de6548aa8037d8729b44b1db9d981d217084713ee091f",
-      "origin": "ai"
+      "en_sha256": "21493a71bb297e7dd30de6548aa8037d8729b44b1db9d981d217084713ee091f"
     },
     "dataList[id=10901].options[#3].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Cięcia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "9db0c2aa4420e2ccdbd4e77e8a6354c86abe02ccb86ed652be615f62d45527aa",
-      "en_sha256": "b7fbdb0e4fe7c6d08575cd6a080a4f15c4d9c0a524cf8e22d80dfdd12169f920",
-      "origin": "ai"
+      "en_sha256": "b7fbdb0e4fe7c6d08575cd6a080a4f15c4d9c0a524cf8e22d80dfdd12169f920"
     },
     "dataList[id=10901].options[#3].result[#0]": {
-      "pl": "„Ilu ludzi w ogóle walczy tam przed nami...?”\\n„Musimy kroczyć ostrożnie, Wykonawczy Kierowniku. Może toczyć się walka.”\\n\\nGrzesznicy wszyscy wyglądali na zaniepokojonych strasznym dźwiękiem metalu o metal; to był nieomylny dźwięk bitwy.\\n\\nStaliśmy gotowi w zmartwionej ciszy, gdy dźwięki wojny robiły się głośniejsze i głośniejsze... aż nagle ucichły w ciszę.\\n\\nPodest ułożony z kamieni zjawił się przed nami, choć nikt z nas nie wiedział, jak długo tam stał.\\n\\nNa nim leżał czerwony dodatek, taki, jaki zawiesza się na dole rękojeści.",
+      "pl": "“Ilu ludzi tam się, u licha, bije…?”\n“Kierowniku, możemy zostać wciągnięci w walkę, więc trzeba chyba iść naprzód z ostrożnością.”\n\nNic dziwnego, że Grzesznicy byli spięci: z końca korytarza dobiegał złowrogi szczęk ścierających się ostrzy.\n\nGdy wydało mi się, że uderzeń jest coraz więcej, dźwięk urwał się nagle, jakby ktoś go uciął.\n\nNie wiadomo kiedy przed nami pojawił się kamienny postument.\n\nLeżało na nim coś jakby czerwona ozdoba, chyba do zawieszania u dołu rękojeści.",
       "kr_sha256": "1adce51d50ae68bf003862fbac89ef6ce224d5ef6006d5080bb8e99dada85dc0",
-      "en_sha256": "b90f9e25f9c7736a8264988e3c4f9d1fec54ff3e18bfe9fc9a25384b1e1e55c2",
-      "origin": "ai"
+      "en_sha256": "b90f9e25f9c7736a8264988e3c4f9d1fec54ff3e18bfe9fc9a25384b1e1e55c2"
     },
     "dataList[id=10902].desc": {
-      "pl": "„Uhm, wybaczcie...”\\n\\nGdy leniwie rozglądaliśmy się po ulicach S Corp., młody człowiek, po chwili krępującej się i wahania, podszedł do nas i poprosił o pomoc.\\n\\nMłodzieniec wyjaśnił, że pragnąc podnieść własny stan, zdawał Egzamin Królewski—odpowiednik państwowej polityki zatrudnienia w S Corp.—i zdobył sobie wysoką ocenę.\\n\\nI tam zaczęły się jego kłopoty; o ile wiedział, ludzie, którzy zdali egzamin z rozmachem jak on, mieli pokryte koszty podróży do domu i mieli mieć przydzielonego przewodnika. Lecz chyba coś poszło nie tak, bo gdy opuszczał teren egzaminu, nikt nie był tam, by go odprowadzić.\\n\\nZdezorientowany nieoczekiwanym obrotem spraw, błądził od terenu egzaminu w poszukiwaniu przewodnika, stracił orientację i znalazł się w tych zaułkach.\\n\\nPyta, czy moglibyśmy pomóc mu z drogą... Co zrobimy?",
+      "pl": "“Przepraszam, czy mogę…”\n\nGdy rozglądaliśmy się po zaułkach S Corp., pewien młodzieniec z trudem zebrał się na odwagę i zapytał, czy moglibyśmy mu pomóc.\n\nZ jego opowieści wynikało, że pragnąc zrobić karierę i okryć się sławą, przystąpił do egzaminu urzędniczego, czyli publicznego naboru S Corp., i uzyskał dobry wynik.\n\nSłyszał jednak, że ci, którzy zdadzą z dobrym wynikiem, dostają pieniądze na drogę do domu i przewodnika, ale chyba coś poszło nie tak, bo nikt po niego nie wyszedł, więc zabłądził i tak dotarł aż tutaj.\n\nPyta, czy możemy wskazać mu drogę w okolicy. Co robić?",
       "kr_sha256": "908375d8b9c778c3b1d512d1f33e13d4cfe1c8fa130dfa96e8fc9898a221e07e",
-      "en_sha256": "ef06fdd9fb743f681de1f8c24b2f01e3b443ec50dca422576ee3362a646351fa",
-      "origin": "ai"
+      "en_sha256": "ef06fdd9fb743f681de1f8c24b2f01e3b443ec50dca422576ee3362a646351fa"
     },
     "dataList[id=10902].name": {
-      "pl": "Przeszłość Kima w bambusowym kapeluszu 1",
+      "pl": "Przeszłość Kima w Kapeluszu 1",
       "kr_sha256": "35761338348875f33c1c7c897ffe622ea13ab56758f7ba6fabb86fc52e511179",
-      "en_sha256": "362ff5651f0449824e93ae8d34590dc2eb9a9fe31b5d9e00221f1ca7b4346f0b",
-      "origin": "ai"
+      "en_sha256": "362ff5651f0449824e93ae8d34590dc2eb9a9fe31b5d9e00221f1ca7b4346f0b"
     },
     "dataList[id=10902].options[#0].message": {
-      "pl": "„Przykro mi, my też tu po raz pierwszy.”",
+      "pl": "Niestety, my też jesteśmy tu pierwszy raz i nie możemy pomóc.",
       "kr_sha256": "4ca3a36fca9ddd6f42cfdc083de25fbfcc63895a26c1591787d93ae7ed6f2f23",
-      "en_sha256": "0bc9ffda5b416ab4e1a9971c4b926dfab595829c504bcb87b753960f07eb05bf",
-      "origin": "ai"
+      "en_sha256": "0bc9ffda5b416ab4e1a9971c4b926dfab595829c504bcb87b753960f07eb05bf"
     },
     "dataList[id=10902].options[#0].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=10902].options[#0].result[#0]": {
-      "pl": "„Ach, wy również nie znacie tych ulic?”\\n\\nMłodzieniec odszedł, cmokając językiem z rozczarowania.\\n\\n„... Hmm.”\\n\\nLedwie młodzieniec zniknął nam z oczu, Bamboo-hatted Kim, który przemykał z tyłu grupy, nagle westchnął głęboko.\\n\\n„Maście coś do powiedzenia, Mentorze?”\\n„Uh, to... ja. To ja jestem tamtym młodzieńcem.”\\n\\n... To nagłe wyznanie na chwilę zbiło Grzeszników z tropu.\\n\\n„Byłem wtedy zarozumiałym głupcem, który z dumą wąchał własne gazy, nie wiedząc, jak absurdalnie wygląda.”\\n„Egzamin polegał na napisaniu rozprawy o pewnym człowieku, który dopuścił się zdrady wobec S Corp. Pełen jak zwykle głupiej pewności siebie, napisałem im długi paszkwil poniżający zdrajcę, by taka hańba już nigdy nie splamiła naszej historii...”\\n„... i dopiero po powrocie do domu pojąłem, kim on był. Któżby się spodziewał, że «zdrajca», którego okrutnie obnażyłem w egzaminie, to był mój własny przodek?”\\n\\n„T-to dlatego nie staraliście się o urząd, nawet po zdaniu egzaminu, bo...”\\n\\n„Jak miałem się odważyć, Aeng-du? Czemu myślisz, że żaden przewodnik nie ochoczył się prowadzić mojego głupiego dawnego ja?”\\n„Bo wszyscy w S Corp. poza mną już wiedzieli, co zrobiłem, kim jestem—łopatą, która sprzedała imię własnego przodka, by zdać egzamin.”\\n\\nKim szemrał spokojnie, jakby dzielił się lekko śmiesznym żartem, po czym szedł przed nami...\\n\\n„Lecz nie musieli mnie sromić do złamania pędzla, bo sam zrobiłem to wcześniej.”\\n\\n... szybko ukrywając drżącą dłoń pod drugą.",
+      "pl": "“Ach, waszmościowie też są tu pierwszy raz?”\n\nSkoro tak, trudno, rzekł młodzieniec, cmoknął z niezadowoleniem i gdzieś zniknął.\n\n“…Hmm.”\n\nGdy odszedł, Kim w Kapeluszu, który do tej pory stał z tyłu z rękami założonymi za plecami, jakby nic go to nie obchodziło, cicho westchnął.\n\n“Czy Przywódca chce coś powiedzieć?”\n“Nie, to… to byłem ja.”\n\n…Na tę niespodziewaną uwagę Grzesznicy na chwilę podnieśli wrzawę.\n\n“Z czasów, kiedy jeszcze nie bałem się ani nieba, ani ziemi i włóczyłem się zachwycony samym sobą.”\n“Akurat tematem egzaminu był zdrajca, więc w uniesieniu rozpisałem się, jak sprawić, żeby taki łotr nigdy więcej się nie pojawił…”\n“A dopiero w domu się dowie, że ten zdrajca to jego własny przodek.”\n\n“T-to znaczy… że Przywódca, choć zdał egzamin, nie objął urzędu, bo…”\n\n“A choćbym chciał, to czy mógłbym, Aeng-du? Jak myślisz, czemu temu durniowi nikt nie dał przewodnika?”\n“Wszyscy oprócz mnie znali całą sprawę. Po świecie poszła plotka, że jestem sukinsynem, który sprzedał własnego przodka, żeby zdać egzamin.”\n\nKim w Kapeluszu wyrzucił to z siebie, jakby nic go to nie obchodziło, jakby żartował, i ruszył przodem.\n\n“Zresztą nawet gdyby nie to, i tak sam złamałbym pędzel ze wstydu.”\n\n…szybko chowając za plecami lekko drżące dłonie.",
       "kr_sha256": "2a21801b15673f90311109709837bb2bd6ff5d0d20c6abc01a6ad8aa453ad159",
-      "en_sha256": "549e0a6caa320289212b12ca4ae7466e7cd2e9e034287fb3d2c6c921848960df",
-      "origin": "ai"
+      "en_sha256": "549e0a6caa320289212b12ca4ae7466e7cd2e9e034287fb3d2c6c921848960df"
     },
     "dataList[id=10902].options[#1].message": {
-      "pl": "„Zapytam grupę, czy może nam pomóc.”",
+      "pl": "Zapytam towarzyszy, czy mogą jakoś pomóc.",
       "kr_sha256": "91084848d77ba1c196e6308ac94baaf6452ea37099534a6c09c5eb6525f0b364",
-      "en_sha256": "388dfe15dd73afb9d28ef39d4b0f1cf739efbb0ce2e3071d537de2146d428d25",
-      "origin": "ai"
+      "en_sha256": "388dfe15dd73afb9d28ef39d4b0f1cf739efbb0ce2e3071d537de2146d428d25"
     },
     "dataList[id=10902].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Ochłoty i Dumy — podarunek E.G.O bez atrybutu.",
+      "pl": "Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (uniwersalny)",
       "kr_sha256": "8193bcb8258f770a925a2b18f35852476ed050e4ac0151f21c923a48efc52a58",
-      "en_sha256": "6dff7f5968bc4b21b335e6c8ff28cedfef8d2d87d32e247ad47621b8bd4b2540",
-      "origin": "ai"
+      "en_sha256": "6dff7f5968bc4b21b335e6c8ff28cedfef8d2d87d32e247ad47621b8bd4b2540"
     },
     "dataList[id=10903].desc": {
-      "pl": "Zmierzając ulicami S Corp., natrafiamy na młodego człowieka tulącego klingę, z pustym wzrokiem błądzącym po niebie.\\n\\n„... Ach.”\\n\\nNajwyraźniej nas wychwycił—odwrócił głowę w naszą stronę, przymierzył nas wzrokiem, po czym opadł z powrotem tam, gdzie siedział.\\n\\n„Przechodźcie obok. Nie zamierzam wam krzywdzić.”\\n\\nJego głos brzmi znajomo... lecz nie mogę przywołać, skąd go znam.\\n\\n„Nie szukaj objawienia w przepływających chmurach, bo nie mają odpowiedzi.”\\n\\nKim wystrzelił nieoczekiwanie, gdy mieliśmy mijać mężczyznę tulącego klingę.\\nA, więc tamten człowiek musi być...\\n\\n„... Czy mnie pan zna?”\\n„Czy trzeba cię znać, by dzielić się nieproszonymi radami? Ten nadgorliwy we mnie po prostu nie umie przejść obojętnie obok przegrywającej partii baduk.”\\n\\nMężczyzna rozszerzył oczy w krótkim zdziwieniu, po czym zaczął kontemplacyjnym głosem.\\n\\n„Jest pan graczem wyższego <i>danu</i> niż ja—to widać; więc jeśli pozwolicie, prosiłbym o radę.”\\n„Wstyd mi moich dawnych posunięć, bo były niehonorowe i zasługuje je wyśmianie; toteż zacząłem się zastanawiać, czy nie byłbym bardziej użyteczny jako klinga do wynajęcia...”\\n„Aż pewnego dnia człowiek o nieskalanej uczciwości, sprawiedliwa dusza, odnalazł mnie i poprosił, bym służył za jego klingę. Lecz obawiam się, że my brud może splamić i jego dłonie.”\\n„Co pan powie? Czy pan doradzi, bym skusił się na tę okazję i zagrał tę figurę? Albo...”",
+      "pl": "Przy drodze siedzi niedbale ktoś z mieczem przy piersi i bezmyślnie patrzy w niebo.\n\n“…Ach.”\n\nChyba nas zauważył, bo zmierzył nas wzrokiem od stóp do głów, po czym znów rozwalił się na swoim miejscu.\n\n“Idźcie swoją drogą. Nie zamierzam waszmościom grozić.”\n\nTen głos jest trochę inny, ale wydaje mi się, że gdzieś już go słyszałem…\n\n“Od patrzenia, jak płyną chmury, odpowiedź się nie znajdzie.”\n\nWtedy Kim w Kapeluszu nagle się wtrącił.\n…Ach, to znaczy, że ten człowiek to…\n\n“…Waść mnie znasz?”\n“A trzeba kogoś znać, żeby mu podpowiadać? Jak się przechodzi obok czyjejś partii go, zawsze się coś podpowie.”\n\nUdał zaskoczenie i szeroko otworzył oczy, po czym zaczął mówić.\n\n“Skoro waść gra chyba lepiej ode mnie, pozwól, że zapytam.”\n“Gdy oglądam się za siebie, ruchy, które wykonałem, są brudne i haniebne, więc chciałem już tylko żyć z miecza, w błocie.”\n“A teraz pewien prawy i sprawiedliwy człowiek chce mnie przygarnąć i użyć jako swojego miecza, tylko boję się, że przeze mnie i jego ręce się ubrudzą.”\n“Jak sądzisz, waść wykonałbyś ten ruch? Czy może…”",
       "kr_sha256": "6aa5b45bc501e55104655d6ccb39b2d079bc4da989e433b29e3ecf8e22af5493",
-      "en_sha256": "2edd6aaa8be98e7c3b42ec8d8a2f1ce36a70eda13b9abe60ff9f0c1ba0bcbb87",
-      "origin": "ai"
+      "en_sha256": "2edd6aaa8be98e7c3b42ec8d8a2f1ce36a70eda13b9abe60ff9f0c1ba0bcbb87"
     },
     "dataList[id=10903].name": {
-      "pl": "Przeszłość Kima w bambusowym kapeluszu 2",
+      "pl": "Przeszłość Kima w Kapeluszu 2",
       "kr_sha256": "01ceba7c1cb6dffecff6b52d690da54883de3cd79e7a81aff430c230b650a1c1",
-      "en_sha256": "4a339fdc438f8f3b4749b09c1cb642b2bc416f46c2f6024a115f3e43d9f247c8",
-      "origin": "ai"
+      "en_sha256": "4a339fdc438f8f3b4749b09c1cb642b2bc416f46c2f6024a115f3e43d9f247c8"
     },
     "dataList[id=10903].options[#0].message": {
-      "pl": "Oddajemy odpowiedź Bamboo-hatted Kim.",
+      "pl": "Pozwolić odpowiedzieć Kimowi w Kapeluszu.",
       "kr_sha256": "8a0e50c33fd84e9d3fa6a72311b485febb04adea0f2557f2a2ba7b52f7e90659",
-      "en_sha256": "cad57432d9c21ff5e2d146965fd69ce33d9445661414bafab8800b734c40d2c1",
-      "origin": "ai"
+      "en_sha256": "cad57432d9c21ff5e2d146965fd69ce33d9445661414bafab8800b734c40d2c1"
     },
     "dataList[id=10903].options[#0].messageDesc": {
-      "pl": "Wybierz, by zdobyć podarunek E.G.O Cięcia",
+      "pl": "Po wyborze otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "96b8814530b3a52bb8b63a3ea43bd7c2f247e84f0dd32b35bc819cf40008f4bb",
-      "en_sha256": "b7fbdb0e4fe7c6d08575cd6a080a4f15c4d9c0a524cf8e22d80dfdd12169f920",
-      "origin": "ai"
+      "en_sha256": "b7fbdb0e4fe7c6d08575cd6a080a4f15c4d9c0a524cf8e22d80dfdd12169f920"
     },
     "dataList[id=10903].options[#0].result[#0]": {
-      "pl": "„Wstyd ci może być dawnych posunięć, no i co z tego?”\\n\\n„Jaki masz wybór, jeśli nie dalej układać kamienie, skoro partia nie ma litości cofnąć posunięcia?”\\n\\n„A jeśli prowadzenie tej partii sprawi, że stracę wszystkie moje terytoria?”\\n\\n„To wycofaj się z gry.”\\n„Dałeś z siebie wszystko do końca, a jeśli i tak gorzko kończy, cóż poradzisz? Najmniej, co możesz, to grać, aż partia zostanie przerwana.”\\n„I tak grasz, płynąc z nurtem, prawda?”\\n\\n„…….”\\n„Choć dopiero się poznaliśmy, zdaje się, że twój wzrok wnika aż w moje kości, nieznajomy.”\\n„Przyjmij to na znak podziękowania za twoje «mieszać».”\\n\\nŻarówka jakby zaświeciła mu w głowie; światło błysnęło w oczach mężczyzny, czyli Bamboo-hatted Kim z przeszłości, i zerwał się na nogi i pędem ruszył, lecz nie wcześniej, nie wręczywszy nam czegoś.\\n\\n„... Nie tak, byś i tak mógł cokolwiek zmienić w biegu tej przegranej partii.”\\nChyba słyszałem, jak szemrał Kim.",
+      "pl": "“Choćby ruch był haniebny, cóż z tego?”\n\n“I tak nie widzę przy tej planszy nikogo, kto pozwoliłby ci cofnąć ruch, więc co ci zostaje? Graj dalej.”\n\n“A jeśli tak zagram, a w końcu wszystko mi wybiją i stracę całe terytorium?”\n\n“To wtedy poddasz partię.”\n“Skoro dojdziesz do końca, a dalej będzie tak źle, to nic się nie poradzi. Najpierw dograj do końca.”\n“I tak przecież grasz, idąc z biegiem partii, nie?”\n\n“…”\n“Dopiero co się spotkaliśmy, a jakby waść przejrzał mnie do szpiku kości.”\n“To za podpowiedź.”\n\nMłodzieniec… nie, dawny Kim w Kapeluszu chyba coś zrozumiał, bo wcisnął nam do rąk coś jakby laskę i gdzieś pobiegł.\n\n“…Choć ciągnięcie źle zagranej partii niczego nie zmieni.”\nZdawało mi się, że słyszę ciche mamrotanie Kima w Kapeluszu.",
       "kr_sha256": "d89f112fdb8bca5b265d4525e012232de8e3c7f3c7f9ae5da14e4bc2a3a372aa",
-      "en_sha256": "3a914411e34c09687b1389258ab23e1f6cd337d61fa010ba09a09c1e43e0ba79",
-      "origin": "ai"
+      "en_sha256": "3a914411e34c09687b1389258ab23e1f6cd337d61fa010ba09a09c1e43e0ba79"
     },
     "dataList[id=10903].options[#1].message": {
-      "pl": "Oddajemy odpowiedź Grzesznikowi.",
+      "pl": "Pozwolić odpowiedzieć Grzesznikowi.",
       "kr_sha256": "abe1600c3dee52015d5bf00e7e70da015d62a14408bd59cc5c8ec7f41abfcb81",
-      "en_sha256": "49653a6902f78a042267cf8ecda1a6547695a69bcce3aa442c5856107ea47e72",
-      "origin": "ai"
+      "en_sha256": "49653a6902f78a042267cf8ecda1a6547695a69bcce3aa442c5856107ea47e72"
     },
     "dataList[id=10903].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Lenistwa i Dumy — uzdrawia wybraną Tożsamość.",
+      "pl": "Test z ułatwieniem (Lenistwo · Pycha): wybrana Tożsamość odzyskuje HP",
       "kr_sha256": "4abb08d42b28b0d8e50a8dbba83881650b0c9ea8bcb7c4d1756f9b3c85a5bed3",
-      "en_sha256": "216cf9650a820429f2210f8a7fdca004f416567f14b75aa59ac18cff42c342b6",
-      "origin": "ai"
+      "en_sha256": "216cf9650a820429f2210f8a7fdca004f416567f14b75aa59ac18cff42c342b6"
     },
     "dataList[id=1090401].desc": {
-      "pl": "„Czyż nie przybyliście i wy odwiedzić go? Czyż nie jesteście tymi, którzy łączą się z nim w celu?”",
+      "pl": "“Czyż i waszmościowie nie przyszli zobaczyć się z tamtym? Czy dzielicie z nim cel?”",
       "kr_sha256": "7b59f7e3daadd5fa15ee89ba941de206a2c10e2620b9b569f6da6e69ddf4f3ef",
-      "en_sha256": "0fb329f87f75a078f7dca22898e30a64f7cc962929153c3851952f6ef08de1f0",
-      "origin": "ai"
+      "en_sha256": "0fb329f87f75a078f7dca22898e30a64f7cc962929153c3851952f6ef08de1f0"
     },
     "dataList[id=1090401].name": {
-      "pl": "Przeszłość Kima w bambusowym kapeluszu 3",
+      "pl": "Przeszłość Kima w Kapeluszu 3",
       "kr_sha256": "561da61a3cbfb1b9efd40b5247754749a918101d757a9faf8495dd96d42f2684",
-      "en_sha256": "30d02916aa63929a2f3f44103a395afa82de8a74a22b11802caf1963c186bd19",
-      "origin": "ai"
+      "en_sha256": "30d02916aa63929a2f3f44103a395afa82de8a74a22b11802caf1963c186bd19"
     },
     "dataList[id=1090401].options[#0].message": {
-      "pl": "Mówimy, że nie.",
+      "pl": "Zaprzeczyć.",
       "kr_sha256": "4dc8e51b9c6176ef53023b6aa177ac0585c9df8ad6a3c67c2ff14c19b705fe43",
-      "en_sha256": "df6afaf72d561aedbe07733c0e25f142fb70ddf4ae48620d724db145ca6e37c5",
-      "origin": "ai"
+      "en_sha256": "df6afaf72d561aedbe07733c0e25f142fb70ddf4ae48620d724db145ca6e37c5"
     },
     "dataList[id=1090401].options[#0].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=1090401].options[#0].result[#0]": {
-      "pl": "„... Nie jesteście?”\\n„W takim razie mogę... uznać was za nic innego jak szpiegów, którzy przeciekli do więzienia Królewskiego Dworu?”\\n\\nPędem zbywamy ucieczką, gdy kobieta, nie dawszy nam nawet sekundy na wyjaśnienie, rzuca się na nas z dobytą bronią.",
+      "pl": "“…Co?”\n“Czy to znaczy… że mogę uznać, iż do więzienia dworu zakradły się szumowiny?”\n\nNie dając nam czasu na żadne wyjaśnienia, rzuciła się na nas, a my w pośpiechu musieliśmy uciekać gdzie indziej.",
       "kr_sha256": "1b417ee9dbccef96b3898a356e1c5257c6c0300254118ef467f70d2a8696f60c",
-      "en_sha256": "36e7c778c260356a4df71f67e4cc4c6db42ae85740e59c32d1ae928d1e1c8997",
-      "origin": "ai"
+      "en_sha256": "36e7c778c260356a4df71f67e4cc4c6db42ae85740e59c32d1ae928d1e1c8997"
     },
     "dataList[id=1090401].options[#1].message": {
-      "pl": "Mówimy, że tak, i wyjaśniamy sytuację.",
+      "pl": "Potwierdzić i wyjaśnić całą sprawę od początku.",
       "kr_sha256": "4d53eddce3932f2f1e6d3a3cb8630ec68a0863f734dddf75cfd604b2e595391b",
-      "en_sha256": "e6dad57345ef25df817c30e6c989ef706392e8ad6c9cc632175907e791b04716",
-      "origin": "ai"
+      "en_sha256": "e6dad57345ef25df817c30e6c989ef706392e8ad6c9cc632175907e791b04716"
     },
     "dataList[id=1090401].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Żądzy i Dumy — podarunek E.G.O Cięcia.",
+      "pl": "Test z ułatwieniem (Żądza · Pycha): otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "766c9f2e4a4e210818e3bb915eb454fdd8b02784ffcbeb9c680c399dd5713f00",
-      "en_sha256": "32866a0ea430c65282871c60a2c8690b7fdc18b0112bf061ceb4f78754ed2d4c",
-      "origin": "ai"
+      "en_sha256": "32866a0ea430c65282871c60a2c8690b7fdc18b0112bf061ceb4f78754ed2d4c"
     },
     "dataList[id=10904].desc": {
-      "pl": "Zauważam zarys figury, wpatrującej się bezmyślnie w ciemność nieoświetlonego więzienia.\\n\\n„Hah...”\\n\\nBamboo-hatted Kim wypuszcza westchnienie, lecz nim zdąży je w pełni wydychać...\\n\\n„Kto tam?!”\\n\\nOstry krzyk przecina stęchłe powietrze. Ktoś tu chyba nas wychwycił.\\n\\nCo zrobimy?",
+      "pl": "W mrocznym więzieniu ktoś siedzi z nieobecnym spojrzeniem.\n\n“Ech…”\n\nZanim zdążył się rozwiać bezradny oddech Kima w Kapeluszu…\n\n“Kto tam?!”\n\nPrzestrzeń przeszył ostry głos. Chyba nakryli nas strażnicy więzienia.\n\nCo robić?",
       "kr_sha256": "548968ceaa8787fabbce0dd1559fbb9a5e5fc5642a958034b1c77c4836176438",
-      "en_sha256": "ad70cf4dde86b46c2084ba83dc088ca1bb537234134c87ebb15589826fd39b89",
-      "origin": "ai"
+      "en_sha256": "ad70cf4dde86b46c2084ba83dc088ca1bb537234134c87ebb15589826fd39b89"
     },
     "dataList[id=10904].name": {
-      "pl": "Przeszłość Kima w bambusowym kapeluszu 3",
+      "pl": "Przeszłość Kima w Kapeluszu 3",
       "kr_sha256": "561da61a3cbfb1b9efd40b5247754749a918101d757a9faf8495dd96d42f2684",
-      "en_sha256": "30d02916aa63929a2f3f44103a395afa82de8a74a22b11802caf1963c186bd19",
-      "origin": "ai"
+      "en_sha256": "30d02916aa63929a2f3f44103a395afa82de8a74a22b11802caf1963c186bd19"
     },
     "dataList[id=10904].options[#0].message": {
-      "pl": "Twierdzimy, że jesteśmy strażnikami więzienia, śledzącymi więźnia.",
+      "pl": "Powiedzieć, że pilnujemy tego miejsca.",
       "kr_sha256": "5f7dfaeee9203e7ff45ff239743242eadc98683680673d2a5ca9b05a5514d903",
-      "en_sha256": "6eaba941260107d2fb6d8c1b85be1c9b7a163e9a5a81b01e8a646ad7a1387d3a",
-      "origin": "ai"
+      "en_sha256": "6eaba941260107d2fb6d8c1b85be1c9b7a163e9a5a81b01e8a646ad7a1387d3a"
     },
     "dataList[id=10904].options[#0].messageDesc": {
-      "pl": "Brak specjalnego efektu",
+      "pl": "Brak dodatkowych efektów",
       "kr_sha256": "fc5fef8c0af43a89352b821c8a3984969506af4bd7bf50ace187d2ef5b100c6c",
-      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63",
-      "origin": "ai"
+      "en_sha256": "98a29013d5ae2adb9b2b20bb6bcbb3c547d0130cbd8baf5cec3b391eccd39c63"
     },
     "dataList[id=10904].options[#0].result[#0]": {
-      "pl": "„Chociaż trochę włożyć pracy w wasze kłamstwa, co?!”\\n\\nWidać, że udawanie więziennych strażników tak jak my było kłamstwem zbyt łatwym do obalenia...\\n\\nPędem zbywamy ucieczką, gdy kobieta czerwona z gniewu goni nas z dobraną klingą.",
+      "pl": "“Moglibyście chociaż łgać wiarygodniej!”\n\nBezczelne twierdzenie, że pilnujemy więzienia, jednak nie chwyciło…\n\nUciekając przed tą, która w gniewie dobyła miecza, jak zwierzyna przed pościgiem przenieśliśmy się w inną część.",
       "kr_sha256": "67f5e1bcb04ef4da66696ae4e62c468e1f1bdbe7094ea50223239f09b0ab1d52",
-      "en_sha256": "468d4d2d1b2298ef2555fde05f62eab7a581cea20c5a6282525b4f0b303494c0",
-      "origin": "ai"
+      "en_sha256": "468d4d2d1b2298ef2555fde05f62eab7a581cea20c5a6282525b4f0b303494c0"
     },
     "dataList[id=10904].options[#1].message": {
-      "pl": "Dobieramy broń i stajemy w gotowości do walki.",
+      "pl": "Dobyć broni i mieć się na baczności.",
       "kr_sha256": "8292a016b329446b1ca41f036e079015a5e753c970b159978aca83a5a48698bc",
-      "en_sha256": "e4df98ccacb37f56f95a42c2ebe39c43b17ad74476e94efe9ff11e8732b4e684",
-      "origin": "ai"
+      "en_sha256": "e4df98ccacb37f56f95a42c2ebe39c43b17ad74476e94efe9ff11e8732b4e684"
     },
     "dataList[id=10904].options[#1].messageDesc": {
-      "pl": "Zdobądź podarunek E.G.O Cięcia zależnie od następnego wyboru",
+      "pl": "Po wyborze: w zależności od kolejnego wyboru otrzymujesz E.G.O Gift (Cięcie)",
       "kr_sha256": "cb09160b6373f49b326fd250a442d9d1fd787bcd663c3ab0ca64da6f4cb2be3b",
-      "en_sha256": "f77397e31a859ad61d9c84a55aa17f027a6f50c67ef1eb1dd4e51162424b8477",
-      "origin": "ai"
+      "en_sha256": "f77397e31a859ad61d9c84a55aa17f027a6f50c67ef1eb1dd4e51162424b8477"
     },
     "dataList[id=10904].options[#1].result[#0]": {
-      "pl": "„... Nie jesteście więziennymi strażnikami.”\\n\\nKobieta, która nas zawołała, stała chwilę, niedbalo próbując nas wymierzyć, choć staliśmy z dobytą bronią. Potem szła ku nam krokiem, którego nie można nazwać agresywnym.\\n\\nLecz zamiast z nami gadać, zawołała figurę siedzącą w więzieniu.\\n\\n„Radzisz wyjaśnić? Kim oni są? I... co się wydarzyło?”\\n\\nJednostronna rozmowa trwała chwilę, gdy próbowała różnych kolejów pytań, by zagadać figurę w celi, lecz nie przyniosło to nic.\\n\\n„... Hah. Jakby gadać ze zwłoką dawno umarłą.”\\n\\nWypuściła zirytowane westchnienie, po czym odwróciła się do nas.",
+      "pl": "“…To nie strażnicy.”\n\nWłaścicielka głosu, która przyglądała się nam, gdy wbrew oczekiwaniom dobyliśmy broni, podeszła ciężkim krokiem, jakby się tym nie przejmowała… ale też bez wrogości.\n\nA potem zamiast do nas zwróciła się do kogoś w celi.\n\n“Niechże waść wyjaśni. Kim oni są i co się stało…”\n\nUsilnie próbowała coś z niego wydobyć, ale z celi nie padła żadna odpowiedź.\n\n“…Ha. Siły z niego uszły jak z trupa.”\n\nWestchnęła lekko i tym razem znów zwróciła się do nas.",
       "kr_sha256": "4f0d2ffa376ae9a551f426928c0a7f50042822aad26abc4af931cb38433c39f2",
-      "en_sha256": "57e2bbcb4cabe0c7785b795233caef7b068280b21fe3ae0ec1451b54ae3fce39",
-      "origin": "ai"
+      "en_sha256": "57e2bbcb4cabe0c7785b795233caef7b068280b21fe3ae0ec1451b54ae3fce39"
     },
     "dataList[id=10905].desc": {
-      "pl": "Ktoś z mieczem u pasa i workiem na ramieniu skoczył do snopka siana nieopodal nas.\\n\\nKilka chwil później mała grupa Ch'unokkunów, z pochodniami w dłoniach, wbiegła z tej samej strony, z której przybył mężczyzna.\\n\\n„Ujrzeliśmy złoczyńcę, który pożądał skarbów Królestwa, uciekać w tę stronę. Oznajmijcie, jeśli ujrzeliście łacha!”\\n\\nCh'unokkunowie zaczęli podchodzić do cywilów i wypytywać ich o los złoczyńcy. Mimo że wszyscy widzieli, jak mężczyzna wskoczył w snop siana, wszyscy kręcą głowami i odmawiają wydania złoczyńcy.\\n\\nCzy ukrywają go z jakiegoś powodu?\\n\\nWkrótce Ch'unokkunowie, przebyszy przez tłum, podeszli również do nas.\\n\\nCo robimy?",
+      "pl": "Przez zatłoczone targowisko przybiega ktoś z mieczem u pasa i workiem na plecach i w pośpiechu chowa się w kopie siana.\n\nChwilę później drogą, którą przybiegł, nadciąga gromada łowców zbiegów z pochodniami.\n\n“Uciekł tędy ktoś, kto połakomił się na majątek państwa. Czy nikt go nie widział?!”\n\nZaczepiają tak każdego przechodnia, ale choć wszyscy widzieli, jak tamten chował się w sianie, nikt nic nie mówi.\n\nCzyżby celowo go ukrywali?\n\nW końcu łowcy zbiegów podchodzą i do nas.\n\nCo zrobić?",
       "kr_sha256": "d4023f9454d3360c99e079de2a8a0a646e395288dc771682a41693f690617d1f",
-      "en_sha256": "d1929c4a47913e954b62c11d137ee715fee8d9fb40decac5f365f74e42061f59",
-      "origin": "ai"
+      "en_sha256": "d1929c4a47913e954b62c11d137ee715fee8d9fb40decac5f365f74e42061f59"
     },
     "dataList[id=10905].name": {
-      "pl": "Przeszłość Kima w bambusowym kapeluszu 4",
+      "pl": "Przeszłość Kima w Kapeluszu 4",
       "kr_sha256": "cba7b7e3fd9c0b345501407fe1f4802dbffcb5e4deff4f5b1ab628329bacc5c4",
-      "en_sha256": "cfcc3f73e981d8657e72e6a2a839f736bbf687a55e28ad311795057758fc12ea",
-      "origin": "ai"
+      "en_sha256": "cfcc3f73e981d8657e72e6a2a839f736bbf687a55e28ad311795057758fc12ea"
     },
     "dataList[id=10905].options[#0].message": {
-      "pl": "Mówimy, że nie wiemy, powoli odwracając wzrok w stronę snopka siana.",
+      "pl": "Powiedzieć, że nic nie wiemy, i zerknąć w stronę kopy siana.",
       "kr_sha256": "e1a3e4fac38591aedc1d6ff6e527e768f1dfccac109898c896511baf91dbd4d4",
-      "en_sha256": "0cb7ab6b8476c00598bd3181cd751f20cf31a3dac041f1719188c31eb8118f04",
-      "origin": "ai"
+      "en_sha256": "0cb7ab6b8476c00598bd3181cd751f20cf31a3dac041f1719188c31eb8118f04"
     },
     "dataList[id=10905].options[#0].messageDesc": {
-      "pl": "Wszystkie Persony tracą Poczytalność",
+      "pl": "Po wyborze Poczytalność wszystkich Tożsamości spada",
       "kr_sha256": "2ef95c4c209783b547ac2ffb24d271591da120ab8dbdedf566656a5d51e607b3",
-      "en_sha256": "aead76d0012087778e1b0b0332c8e93da065539a205eacfc3c664ae414721124",
-      "origin": "ai"
+      "en_sha256": "aead76d0012087778e1b0b0332c8e93da065539a205eacfc3c664ae414721124"
     },
     "dataList[id=10905].options[#0].result[#0]": {
-      "pl": "„Hmmmmm...”\\n\\nGdy Ch'unokkunowie zaczęli otaczać snop siana, mężczyzna, który ukrywał się w nim, nagle wyskoczył z niego i pędem rzucił się w przeciwną stronę.\\n\\n„T-to on!”\\n\\nCh'unokkunowie przez chwilę zamarli osłupiali, po czym ruszyli biegiem w stronę, w którą uciekł mężczyzna.\\n\\n... Coś w tym, jak cywile obrzucali nas wzrokiem, dawało jasno do zrozumienia, że się im to nie spodobało.",
+      "pl": "“Hmm…”\n\nGdy łowcy zbiegów podeszli tuż pod kopę siana, ukryty w niej człowiek nagle z szelestem wyskoczył i w mgnieniu oka uciekł gdzie indziej.\n\n“T-to on!”\n\nŁowcy zbiegów przez chwilę stali osłupiali, ale zaraz się otrząsnęli i rzucili się w tamtą stronę.\n\n…Spojrzenia okolicznych przechodniów jakoś nieprzyjemnie kłują.",
       "kr_sha256": "710c5b5a34720115bed44523c6e493c3a7fa7f51655841f84b6ecdae50942249",
-      "en_sha256": "af0df79569fbb98df9d4c3d4e0810ac4f4102da6dae26c57f3cd2771725ac3ae",
-      "origin": "ai"
+      "en_sha256": "af0df79569fbb98df9d4c3d4e0810ac4f4102da6dae26c57f3cd2771725ac3ae"
     },
     "dataList[id=10905].options[#1].message": {
-      "pl": "Wskazujemy im całkowicie inną stronę, twierdząc, że tam poszedł.",
+      "pl": "Wskazać zupełnie inny kierunek i powiedzieć, że uciekł tam.",
       "kr_sha256": "e69c152cf4b0f93f4c84ab917fb43c8d9039d17d55374b79f49ef564d5aaadef",
-      "en_sha256": "2fc3795d62715ba84dd69528dffb18febe36a2fe004506aa063e5efeea37c1c1",
-      "origin": "ai"
+      "en_sha256": "2fc3795d62715ba84dd69528dffb18febe36a2fe004506aa063e5efeea37c1c1"
     },
     "dataList[id=10905].options[#1].messageDesc": {
-      "pl": "Test z Przewagą Dumy i Zazdrości — uzdrawia PŻ i Poczytalność wszystkich Tożsamości.",
+      "pl": "Test z ułatwieniem (Pycha · Zazdrość): wszystkie Tożsamości odzyskują HP i Poczytalność",
       "kr_sha256": "a812cce5eda593cbb765826c5a4e6ca3acee960beafc0a8f09822aedf5073792",
-      "en_sha256": "d8fb0367f20aff3b24d9a6b9adbab35cf931c8abab687f7a7db35a0b0d381328",
-      "origin": "ai"
+      "en_sha256": "d8fb0367f20aff3b24d9a6b9adbab35cf931c8abab687f7a7db35a0b0d381328"
     },
     "dataList[id=10906].desc": {
-      "pl": "Mężczyzna z mieczem zwisającym z pasa zmagał się ze starą kobietą, próbując odebrać noszone przez nią torby.\\n\\nWkrótce stało się jasne z ich sporu, że stara kobieta jest matką tego mężczyzny.\\n\\nChoć wydawało się, że stara kobieta próbuje zganić syna, on odpowiedział szarpaniem się z nią i odmawiał puścić jej torby.\\n\\n„Jeżeli nic nie zrobimy i będziemy patrzeć, ów mężczyzna na pewno skrzywdzi staruszkę...!”\\n\\nCzy wtrącić się w tę sprawę?",
+      "pl": "Mężczyzna z mieczem u pasa brutalnie próbuje wyrwać starej kobiecie tobołek.\n\nZ odgłosów szarpaniny wynika… że ta kobieta to chyba matka tego z mieczem.\n\nPróbuje zbesztać syna, ale on nawet nie słucha, tylko z całej siły szarpie.\n\n“Jeśli tak dalej pójdzie, czcigodna niewiasta upadnie…!”\n\nCzy powinniśmy się wtrącić?",
       "kr_sha256": "d942a63219e90492937fa3b13e8335f16bd96930aa6d5546091df77eab326bd8",
-      "en_sha256": "f1381c9cd0bd85b66426afa79cf3d5c9951842c56d09feda20abf0d7359ba065",
-      "origin": "ai"
+      "en_sha256": "f1381c9cd0bd85b66426afa79cf3d5c9951842c56d09feda20abf0d7359ba065"
     },
     "dataList[id=10906].name": {
       "pl": "Ród Ostrza",
       "kr_sha256": "129303ae9e75ea3c4a4d1d6ac563bb142a05e76e72ef193136ad9e45bf5b19f2",
-      "en_sha256": "c20ef31147430fd5b44cb715e99b697595af95f35650a0b11fb6f3fcfa120fa5",
-      "origin": "ai"
+      "en_sha256": "c20ef31147430fd5b44cb715e99b697595af95f35650a0b11fb6f3fcfa120fa5"
     },
     "dataList[id=10906].options[#0].message": {
-      "pl": "Zastraszamy mężczyznę z klingą i przeganiamy go.",
+      "pl": "Zastraszyć tego z mieczem i przegnać go.",
       "kr_sha256": "c7c4ea46430c1cbdc24468b012fb85bebf6c9c8c90ae8e78beb6bf7762e8003c",
-      "en_sha256": "cb51630acc7625d064c4530f8889f427eb3f84233c2ab6d0e94a61020b7e0ece",
-      "origin": "ai"
+      "en_sha256": "cb51630acc7625d064c4530f8889f427eb3f84233c2ab6d0e94a61020b7e0ece"
     },
     "dataList[id=10906].options[#0].messageDesc": {
-      "pl": "Test z Przewagą Gniewu i Dumy — uzdrawia PŻ wszystkich Tożsamości.",
+      "pl": "Test z ułatwieniem (Gniew · Pycha): wszystkie Tożsamości odzyskują HP",
       "kr_sha256": "e1a4c59bc464b25ebb36ac0b44ec0f1fbfcf6a91a7689dc1b01bd7286c7b68e4",
-      "en_sha256": "2a2ae75f03354fa1135950f9e6a21ed3b5a70d37cc6be4664a995de75c4c1e60",
-      "origin": "ai"
+      "en_sha256": "2a2ae75f03354fa1135950f9e6a21ed3b5a70d37cc6be4664a995de75c4c1e60"
     },
     "dataList[id=10906].options[#1].message": {
-      "pl": "Atakujemy mężczyznę z klingą i odrywamy go od matki.",
+      "pl": "Zaskoczyć tego z mieczem i odciągnąć go od starej matki.",
       "kr_sha256": "856e7b23064b233b516cc52cd11433d4517e638a4fb899cf6d9ddc1498e3a118",
-      "en_sha256": "ded0488f7e9d0146a69d276e587789ff16cfb45c264e548057c915b7ed3fefa9",
-      "origin": "ai"
+      "en_sha256": "ded0488f7e9d0146a69d276e587789ff16cfb45c264e548057c915b7ed3fefa9"
     },
     "dataList[id=10906].options[#1].messageDesc": {
-      "pl": "Wszystkie Persony tracą Poczytalność",
+      "pl": "Po wyborze Poczytalność wszystkich Tożsamości spada",
       "kr_sha256": "2ef95c4c209783b547ac2ffb24d271591da120ab8dbdedf566656a5d51e607b3",
-      "en_sha256": "aead76d0012087778e1b0b0332c8e93da065539a205eacfc3c664ae414721124",
-      "origin": "ai"
+      "en_sha256": "aead76d0012087778e1b0b0332c8e93da065539a205eacfc3c664ae414721124"
     },
     "dataList[id=10906].options[#1].result[#0]": {
-      "pl": "Pochłonięty zmaganiami z matką, mężczyzna nie spostrzegł naszego nadejścia—dopuścił do ciosu w plecy.\\n\\n„Ach, z-zaraza...!”\\n\\nMężczyzna natychmiast zawrócił i zniknął w ciemnych zaułkach.\\n\\nPodeszliśmy do starej kobiety z jej rzeczami, mając nadzieję, że przynajmniej zapewniamy jej spokój ducha...\\n\\n„Więc wy <i>po cieliście mojego syna bronią?!</i> Co jest z wami nie tak?!”\\n\\n... lecz musieliśmy zrobić krok w tył, gdy zaczęła z furią osypywać nas ciosami w plecy.\\n\\nPróbowaliśmy wyjaśnić jej, że najlepszym sposobem na powstrzymanie go przed próbą szarpania się z nią było przestraszenie go, dawając mu lekką ranę ciała, lecz zdawało się, że stara kobieta skończyła nas słuchać.\\n\\nWróciliśmy na pierwotną drogę, starając się jak najlepiej, by przekleństwa starej kobiety nas nie dosięgły...",
+      "pl": "Mężczyzna chyba nie wyczuł nagłego ataku, bo od razu został ranny.\n\n“C-cholera…!”\n\nNie oglądając się za siebie, co sił w nogach uciekł w ciemność.\n\nGdy oddaliśmy kobiecie tobołek i chcieliśmy ją uspokoić, że już wszystko w porządku…\n\n“A kto wam pozwolił tak ciąć mojego syna?!”\n\nTo stara matka porządnie nas zbeształa, a do tego oberwaliśmy po plecach.\n\nPróbowaliśmy w pośpiechu wyjaśnić, że lekko go zraniliśmy tylko po to, żeby nie zabrał jej tobołka, ale może dlatego, że widziała na własne oczy rannego syna, nie chciała nas już słuchać.\n\nUdając, że nie słyszymy wyzwisk sypiących się za naszymi plecami, nie mieliśmy innego wyjścia, jak tylko ruszyć dalej swoją drogą…",
       "kr_sha256": "53ea9fab48509959eefdac66a78a19fe0c1141050bed42f6f7d4a88ddf710373",
-      "en_sha256": "da458f6e6179042e4a692bbf732598c5baf6d1195a9b9e2c2b71bb153a03ae2d",
-      "origin": "ai"
+      "en_sha256": "da458f6e6179042e4a692bbf732598c5baf6d1195a9b9e2c2b71bb153a03ae2d"
     }
   }
 }

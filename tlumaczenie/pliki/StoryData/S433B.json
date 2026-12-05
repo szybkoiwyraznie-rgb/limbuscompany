@@ -1,0 +1,29 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Cofam to o braku ikry. Kiedy myśmy się tak fajnie bawili z tamtymi, wyście jakoś nie zwiali, co?",
+      "kr_sha256": "550fec93759d885fc5bcf1ca57c232b9da0c596ac5b441ee5eeda9fb7d9b2a34",
+      "en_sha256": "8b2b26f93af7a33a82017775dccf2b30abd81e32b3b96f52f83eca413dda8272"
+    },
+    "dataList[id=1].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=2].content": {
+      "pl": "Już po was. Banda nędznych przemądrzalców, co umieją tylko podbierać cudze…",
+      "kr_sha256": "986505d733da7aed660d17c24d070be5ac1d1aa9986293afc99637024551dcc3",
+      "en_sha256": "636e51e61c1d2fd4b37bf8e7364c0cc682af7cf8462e8d2730b4a6090dfdccc6"
+    },
+    "dataList[id=3].content": {
+      "pl": "Słuszna uwaga.",
+      "kr_sha256": "95b698f33d1583d728ce1f59b9a8acc1fd3273f40844951f0900845d44834985",
+      "en_sha256": "6b0c45b87741be32b6fbfabd400d0826c05ef1341dd6f178b95fc6b9a78b4089"
+    },
+    "dataList[id=4].content": {
+      "pl": "Dlatego tym razem przynieśliśmy z filii L Corp. coś zupełnie nowego.",
+      "kr_sha256": "5429a0dc6a89a493191edcee5e5437ba6fce6faf45e36fb84d2b1061c9a6632f",
+      "en_sha256": "d76e7248fc1ecd1a87596619f554e26a874ebae0dbd07377a9f5592514fbd36f"
+    }
+  }
+}

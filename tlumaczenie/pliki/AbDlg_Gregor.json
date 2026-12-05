@@ -31,10 +31,9 @@
       "origin": "ai"
     },
     "dataList[id=1].dialog": {
-      "pl": "Oh, to w ogóle nie powinno być żadnym problemem, co?",
+      "pl": "O, to się da szybko załatwić, co?",
       "kr_sha256": "a6cc9e942fa0d7b1c34bc27b8da440b93e3e1961eff499395ccc5a0743391648",
-      "en_sha256": "ada4df8d83b07b3ac815c305072676a23cae967ec9127e6ad9d63c95055ad4f6",
-      "origin": "ai"
+      "en_sha256": "ada4df8d83b07b3ac815c305072676a23cae967ec9127e6ad9d63c95055ad4f6"
     },
     "dataList[id=1].teller": {
       "pl": "Gregor",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=2].dialog": {
-      "pl": "Wygląda na trochę kłopotliwe, ale, eh… pewnie wykonalne.",
+      "pl": "Trochę z tym zachodu… ale da się zrobić.",
       "kr_sha256": "fcc71a441b4819428aa613e95d6d8899a47bf5835cc163b1be2a57c70737164d",
-      "en_sha256": "c70d3e393e82698e848cc3049de7facabcebe944cc889cc1cc3f8b58083602bf",
-      "origin": "ai"
+      "en_sha256": "c70d3e393e82698e848cc3049de7facabcebe944cc889cc1cc3f8b58083602bf"
     },
     "dataList[id=2].teller": {
       "pl": "Gregor",
@@ -55,10 +53,9 @@
       "origin": "ai"
     },
     "dataList[id=3].dialog": {
-      "pl": "No cóż… Jakoś nie czuję tego, ale jak ty mówisz.",
+      "pl": "No… nie chce mi się, ale jak każesz, to trzeba.",
       "kr_sha256": "8c69dc5f60808948bb9042826b8d807106d7f34bb58a5dcdfd623406176b3fb1",
-      "en_sha256": "2f4eb8a469023101ec76b7ce6e516f935d28125cd38f62390d74928c676acf2a",
-      "origin": "ai"
+      "en_sha256": "2f4eb8a469023101ec76b7ce6e516f935d28125cd38f62390d74928c676acf2a"
     },
     "dataList[id=3].teller": {
       "pl": "Gregor",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=4].dialog": {
-      "pl": "To rozkaz? Jeśli tylko pytasz, to zasugeruję kogoś innego.",
+      "pl": "To rozkaz? Jeśli prośba, to poproś kogoś innego.",
       "kr_sha256": "1e7058229ea4336ea2e0aa8ff94f4791d2219042a55cffd45cdcc09abf3fecdd",
-      "en_sha256": "03d7374ac7b04702678a225ea868cc873a272ba84c7bbf03620bbdba4785ba9a",
-      "origin": "ai"
+      "en_sha256": "03d7374ac7b04702678a225ea868cc873a272ba84c7bbf03620bbdba4785ba9a"
     },
     "dataList[id=4].teller": {
       "pl": "Gregor",
@@ -79,10 +75,9 @@
       "origin": "ai"
     },
     "dataList[id=5].dialog": {
-      "pl": "…Czyli byłeś tym rodzajem szefa, którego własni ludzie przystrzelują.",
+      "pl": "…Tacy przełożeni jak ty dostawali kulkę w potylicę.",
       "kr_sha256": "45b64b6ee8a95a6beccf341ad53813646861f4cd783f062664f3481272322cf1",
-      "en_sha256": "2b6f67868c77cb853d113f57213dd56db441f8d91cae4ee2267ef6e8d6ec4ab2",
-      "origin": "ai"
+      "en_sha256": "2b6f67868c77cb853d113f57213dd56db441f8d91cae4ee2267ef6e8d6ec4ab2"
     },
     "dataList[id=5].teller": {
       "pl": "Gregor",
@@ -91,10 +86,9 @@
       "origin": "ai"
     },
     "dataList[id=6].dialog": {
-      "pl": "Hm, szczęście mi sprzyjało.",
+      "pl": "Hm, fart.",
       "kr_sha256": "f9daef6b72872e20f07939fab7403fc8dac8d0120225fb91b5b8c2569c4fc793",
-      "en_sha256": "7e607e12b58948bf1fc59f87255e8f88780e05121915b4e188cd8ef461e80bbd",
-      "origin": "ai"
+      "en_sha256": "7e607e12b58948bf1fc59f87255e8f88780e05121915b4e188cd8ef461e80bbd"
     },
     "dataList[id=6].teller": {
       "pl": "Gregor",
@@ -103,10 +97,9 @@
       "origin": "ai"
     },
     "dataList[id=7].dialog": {
-      "pl": "Dumm gelaufen. Fajka?",
+      "pl": "Bywa i tak. Zapalisz?",
       "kr_sha256": "26a868993c0bc6fc2e84291b9c1307016e8d3fe0f19e581353bed9cb4b33cf12",
-      "en_sha256": "677d035bff2bb254041c4d35d814b57af9aa6e3e2a0871009dad37261b4f39ac",
-      "origin": "ai"
+      "en_sha256": "677d035bff2bb254041c4d35d814b57af9aa6e3e2a0871009dad37261b4f39ac"
     },
     "dataList[id=7].teller": {
       "pl": "Gregor",

@@ -13,10 +13,9 @@
       "origin": "ai"
     },
     "dataList[id=40004101].name": {
-      "pl": "The Nascent Crimson God",
+      "pl": "Młody Szkarłatny Bóg",
       "kr_sha256": "f6a65babbcfad5cce8532e5caff874c91842f8cb902e5740c664f5922818f650",
-      "en_sha256": "9c30648a6b20de3c00cea873636f42ff2fdc7fdb1d71f1aa7c243227dcd39090",
-      "origin": "ai"
+      "en_sha256": "9c30648a6b20de3c00cea873636f42ff2fdc7fdb1d71f1aa7c243227dcd39090"
     },
     "dataList[id=40004101].summary": {
       "pl": "Zyskuje [ChargeRouge]",
@@ -37,10 +36,9 @@
       "origin": "ai"
     },
     "dataList[id=40004102].name": {
-      "pl": "Pulsating Nature",
+      "pl": "Pulsująca natura",
       "kr_sha256": "f34afafb0e6351109994c1542e4ca192c2e10a19ebb9724846aabf14d995d2ec",
-      "en_sha256": "3d6680a86765ea60521e3c66e612e2655df42235c5be0f0db8861cf15e8fdba8",
-      "origin": "ai"
+      "en_sha256": "3d6680a86765ea60521e3c66e612e2655df42235c5be0f0db8861cf15e8fdba8"
     },
     "dataList[id=40004102].summary": {
       "pl": "Zwiększa Licznik [ChargeRouge]",
@@ -61,10 +59,9 @@
       "origin": "ai"
     },
     "dataList[id=40004103].name": {
-      "pl": "The Adventure",
+      "pl": "Przygoda",
       "kr_sha256": "0fa1ddd018f195b187cc465030a386b4ef290fbbdef37e9a6b757f1fb52a0172",
-      "en_sha256": "fb023412d0ef9ed2a5625b310b79cabce548517355828fb10eb70d48a3ee9026",
-      "origin": "ai"
+      "en_sha256": "fb023412d0ef9ed2a5625b310b79cabce548517355828fb10eb70d48a3ee9026"
     },
     "dataList[id=40004103].summary": {
       "pl": "Efekt wzmocniony w zależności od Siły [ChargeRouge] tej jednostki",
@@ -73,16 +70,15 @@
       "origin": "ai"
     },
     "dataList[id=40004104].desc": {
-      "pl": "Gdy w walce któryś sojusznik zostanie Oszołomiony, używa na nim Umiejętności „Grab My Hand” (2 razy na turę)",
+      "pl": "Gdy w walce któryś sojusznik zostanie Przełamany, używa na nim Umiejętności „Złap mnie za rękę” (2 razy na turę)",
       "kr_sha256": "7b4d7a9f7a2d211d3180ad20acaf95868db5d9c61645fbfc3cb4e591896781a2",
       "en_sha256": "6b5c8c58f74a8a458bc8d7d7bf4e1346111b5e93e86df2a58c990a87a572a28e",
       "origin": "ai"
     },
     "dataList[id=40004104].name": {
-      "pl": "A Helping Hand",
+      "pl": "Pomocna dłoń",
       "kr_sha256": "3adf52c02ab8451c00d495a904e2e7a43dc284e70112c5335a7988d145f92e89",
-      "en_sha256": "65728c12a123c9e2fd1a1fb4bfa504354086b5f06b1e3549f95e5892f8785118",
-      "origin": "ai"
+      "en_sha256": "65728c12a123c9e2fd1a1fb4bfa504354086b5f06b1e3549f95e5892f8785118"
     },
     "dataList[id=40004105].desc": {
       "pl": "Jeżeli ta jednostka ma efekt [GourmandiseAlly], zyskuje następujące efekty:\n- przywraca HP równe 20% zadanych obrażeń\n- przy użyciu Umiejętności zwiększa Licznik [Laceration] o 3\n- przy trafieniu Umiejętnością zyskuje 1 [Laceration]",
@@ -97,10 +93,9 @@
       "origin": "ai"
     },
     "dataList[id=40004105].name": {
-      "pl": "Body Out of Control",
+      "pl": "Ciało poza kontrolą",
       "kr_sha256": "851639947f2d33eddb0434645c6909026653912a5cf43aedbb5e3014239e20b4",
-      "en_sha256": "0eac13140d07ea06ce6787ebed0237aaedc87028d663d4d4597d3ca078296623",
-      "origin": "ai"
+      "en_sha256": "0eac13140d07ea06ce6787ebed0237aaedc87028d663d4d4597d3ca078296623"
     },
     "dataList[id=40004105].summary": {
       "pl": "Zyskuje 1 [Laceration]",
@@ -109,7 +104,7 @@
       "origin": "ai"
     },
     "dataList[id=40004107].desc": {
-      "pl": "Gdy Umiejętność ataku nie pokonuje wroga, używa na nim Umiejętności „I'll End It for You...” (1 raz na turę)",
+      "pl": "Gdy Umiejętność ataku nie pokonuje wroga, używa na nim Umiejętności „Ja to za ciebie skończę…” (1 raz na turę)",
       "kr_sha256": "41404a9a7ef7f7ba816a492aa1b599c24046de28b7f969a0d37eccdcc0d58781",
       "en_sha256": "d89df191328ce307edf99bfe40bc82cc2ba23f79879eb1994046d3e3562ef46e",
       "origin": "ai"
@@ -121,10 +116,9 @@
       "origin": "ai"
     },
     "dataList[id=40004107].name": {
-      "pl": "Leather-sewing Nail",
+      "pl": "Gwóźdź do szycia skóry",
       "kr_sha256": "cedefe705509a3cbcd20d1482f4c9b212d25fcf70155eab1e400070c0b32692e",
-      "en_sha256": "23011f02cfaf970e874dca720cd212f55d2958baca9267f561b199bbc796e5d0",
-      "origin": "ai"
+      "en_sha256": "23011f02cfaf970e874dca720cd212f55d2958baca9267f561b199bbc796e5d0"
     },
     "dataList[id=40004108].desc": {
       "pl": "Jeżeli ta jednostka ginie, walka jest przegrana",
@@ -139,10 +133,9 @@
       "origin": "ai"
     },
     "dataList[id=40004108].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40004202].desc": {
       "pl": "Jeżeli ta jednostka ginie, walka jest przegrana",
@@ -157,10 +150,9 @@
       "origin": "ai"
     },
     "dataList[id=40004202].name": {
-      "pl": "Fate Lost",
+      "pl": "Utracony los",
       "kr_sha256": "0c3443d129e717d19fcf6ce39ce1c37ce8a9aff67990b36e154f719d3b7d4217",
-      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591",
-      "origin": "ai"
+      "en_sha256": "5771fa05333ecba358eb5a85f5558522ea4fd7103fde77a70b899ba20f01d591"
     },
     "dataList[id=40004203].desc": {
       "pl": "Ta jednostka otrzymuje obrażenia tylko od Umiejętności, których celem głównym jest ta jednostka; innych obrażeń nie otrzymuje\n\nGdy po raz pierwszy pojawia się w walce, tworzy [BuffetField] na polu walki\n\nPoczątek tury: jednostki w zasięgu [BuffetField] otrzymują następujące efekty\n- sojusznicy (licząc tę jednostkę)\n· przywraca 5% Maks. HP\n· zwiększa Licznik [Charge] o 4\n· nakłada 1 [Protection]\n· jeżeli dotknięty sojusznik należy do frakcji Le Rouge, nakłada 2 [Enhancement]\n· Umiejętności E.G.O zadają +50% obrażeń\n\n- wrogowie\n· nakłada 3 [AttackDown]\n· nakłada 3 [DefenseDown]\n· nakłada 2 [BloodyMucusAlly]",
@@ -177,8 +169,7 @@
     "dataList[id=40004203].name": {
       "pl": "Le Visqueux-Abject",
       "kr_sha256": "5216d2ebfad2c458c64de775408e41090cc43f61974cf093c61c21037e649200",
-      "en_sha256": "5ddd27cbe6bbe17c9f0461d4372e6b9c7d610138c5d50f756a506c60aef61180",
-      "origin": "ai"
+      "en_sha256": "5ddd27cbe6bbe17c9f0461d4372e6b9c7d610138c5d50f756a506c60aef61180"
     },
     "dataList[id=40004204].desc": {
       "pl": "Początek etapu: zyskuje 5 Siły [ChargeRouge]\n\nKoniec tury: przy Liczniku [ChargeRouge] 15+, wyposaża Umiejętność „La Nausée”\nNa początku każdej tury zyskuje +20 [Aggro]",
@@ -195,8 +186,7 @@
     "dataList[id=40004204].name": {
       "pl": "La Fin de l'Enfance",
       "kr_sha256": "3dea13a01dda14c94beb256b5cc60a03842460f73c4fdbac907c1ab5f0286752",
-      "en_sha256": "a0a3c54d7c856289925a067ae05da03e7aa05ea9d2e9ef01c5160004569b3f58",
-      "origin": "ai"
+      "en_sha256": "a0a3c54d7c856289925a067ae05da03e7aa05ea9d2e9ef01c5160004569b3f58"
     }
   }
 }

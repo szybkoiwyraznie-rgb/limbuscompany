@@ -55,13 +55,13 @@
       "origin": "ai"
     },
     "dataList[key=N104011].displayName": {
-      "pl": "Surowa Noga",
+      "pl": "Jednonóg",
       "kr_sha256": "f2c88decd3785066fd5407ad2b9fa7a43115a7b491233e2120117a438cc147f1",
       "en_sha256": "7a4425b3138f03786940a22c8b56abe11084f1d5667dc6bf96698209ec8834dc",
       "origin": "ai"
     },
     "dataList[key=N104012].displayName": {
-      "pl": "Czteronogi",
+      "pl": "Czworonóg",
       "kr_sha256": "df89bef4104c2b02735dd4347d81d186ccc72244cbc6d79dd852df5189372019",
       "en_sha256": "f07c4ac4a81b5f069730c9d312590be7062c0298e6e57bb7fe580055eea7b412",
       "origin": "ai"

@@ -6,10 +6,9 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_10405_1].dlg": {
-      "pl": "Ech.",
+      "pl": "Ha.",
       "kr_sha256": "8a6db700e71a625033982f4ea2a72eaf7e512000aa1a9696167b54e58652a943",
-      "en_sha256": "5a08868f7fc2d40c9a92a7393379f6c166ef751780f56c1511dbc8633c4e47f4",
-      "origin": "ai"
+      "en_sha256": "5a08868f7fc2d40c9a92a7393379f6c166ef751780f56c1511dbc8633c4e47f4"
     },
     "dataList[id=battle_clear_10405_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_10405_1].dlg": {
-      "pl": "Było znośnie. Teraz, czekać na następny pociąg.",
+      "pl": "Nie było źle… A teraz poczekajmy na następny pociąg.",
       "kr_sha256": "914f7f0dcccd858fda31105c72e65c3a8b74dfa88394af2bc9c0c75a83c5972b",
-      "en_sha256": "db1ec551bad10bbc5df37154cfcc13f13b09e4c906d112812e0ad40f4a49cca1",
-      "origin": "ai"
+      "en_sha256": "db1ec551bad10bbc5df37154cfcc13f13b09e4c906d112812e0ad40f4a49cca1"
     },
     "dataList[id=battle_clear_ex_10405_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,10 +26,9 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_10405_1].dlg": {
-      "pl": "To była niemała wystawa. Może powinnam podziękować im za tak urzekającą kolekcję sztuk?",
+      "pl": "Wspaniała wystawa. Ha, może powinnam jeszcze podziękować?",
       "kr_sha256": "896f60da8fc700c343b92003e2432a5e57fe0ba2eeee6f288262e6748d06cb4f",
-      "en_sha256": "7c9bb33f689e0d1b9e5576bda0c275e25da9faee1d0b04c91922a6109ed56968",
-      "origin": "ai"
+      "en_sha256": "7c9bb33f689e0d1b9e5576bda0c275e25da9faee1d0b04c91922a6109ed56968"
     },
     "dataList[id=battle_dead_10405_1].desc": {
       "pl": "Własna śmierć",
@@ -39,10 +36,9 @@
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_dead_10405_1].dlg": {
-      "pl": "Hah, i to też... całkiem awangardowe...",
+      "pl": "Ha, to też… dość awangardowe…",
       "kr_sha256": "b0155993ed54b5d9524ad87d61b2bee94d76f9eedc1eb7a9445fab8b94f6ddf9",
-      "en_sha256": "26b4428e9b7e5ec376c88fda3d194c4d238e7a666e1eb9a3e16ce7b69a526197",
-      "origin": "ai"
+      "en_sha256": "26b4428e9b7e5ec376c88fda3d194c4d238e7a666e1eb9a3e16ce7b69a526197"
     },
     "dataList[id=battle_defeat_10405_1].desc": {
       "pl": "Porażka",
@@ -50,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10405_1].dlg": {
-      "pl": "Ohydne. ...Nie. Zakładam, że degradacja do L2 dałaby mi więcej pracy w terenie.",
+      "pl": "Okropne. …Chwila, jak mnie zdegradują, to częściej trafię w teren?",
       "kr_sha256": "35a84b0479afd5daef519aabdfd04a1342871cb6c2938133fc41723cce16ad6a",
-      "en_sha256": "8fdfef1e38337195312fbbf0edf61d1ea6657136398057282d9f4da22bc2dbe1",
-      "origin": "ai"
+      "en_sha256": "8fdfef1e38337195312fbbf0edf61d1ea6657136398057282d9f4da22bc2dbe1"
     },
     "dataList[id=battle_endcommand_10405_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -61,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10405_1].dlg": {
-      "pl": "Patrzcie na moje dzieło.",
+      "pl": "Wyryję ci to w oczach.",
       "kr_sha256": "002fe57627c23a8852f9436cf5c003071e336f6c86c5248df8cb6eda3950a2cf",
-      "en_sha256": "23764d2377ae55b760a3809360e2493bfb41491fba4ad580e0ef3138dcca3e6e",
-      "origin": "ai"
+      "en_sha256": "23764d2377ae55b760a3809360e2493bfb41491fba4ad580e0ef3138dcca3e6e"
     },
     "dataList[id=battle_enemy_break_10405_1].desc": {
       "pl": "Przełamanie wroga",
@@ -72,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_10405_1].dlg": {
-      "pl": "Już niemal ukończone...",
+      "pl": "Już prawie gotowe…",
       "kr_sha256": "2fc3cc44eacadfdae5f8428e63faa00e7784ab38d2f1e489d624797f0abfb1f7",
-      "en_sha256": "713a336b8895926b5dbcc3435c1a077f9c3e1cdc6d13ca4921d33c3d985d75f1",
-      "origin": "ai"
+      "en_sha256": "713a336b8895926b5dbcc3435c1a077f9c3e1cdc6d13ca4921d33c3d985d75f1"
     },
     "dataList[id=battle_kill_10405_1].desc": {
       "pl": "Pokonanie wroga",
@@ -83,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10405_1].dlg": {
-      "pl": "Ostatnie szlify.",
+      "pl": "Wykończenie.",
       "kr_sha256": "8c76f1eb6269386bf809a94a1e2aef0299f440a84079e5e7a7a225323556a9a8",
-      "en_sha256": "dec6e94a7906445901e597e23a403bb6a5a36002f66c101615baf0c6691f15c0",
-      "origin": "ai"
+      "en_sha256": "dec6e94a7906445901e597e23a403bb6a5a36002f66c101615baf0c6691f15c0"
     },
     "dataList[id=battle_select_10405_1].desc": {
       "pl": "Wybór w walce",
@@ -94,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_10405_1].dlg": {
-      "pl": "Zejdź z drogi. Jestem... w swoim żywiole.",
+      "pl": "Nie wtrącaj się. Teraz… jest najlepiej.",
       "kr_sha256": "76b93cf6e8a6fdf9d986fa9763185c31b3272ee2f809842b6400df27f5e53d5b",
-      "en_sha256": "883eed8f388c125fc14dc192c6ffc6633090b7a4c190f09b600e3609de57cec9",
-      "origin": "ai"
+      "en_sha256": "883eed8f388c125fc14dc192c6ffc6633090b7a4c190f09b600e3609de57cec9"
     },
     "dataList[id=battleentry_10405_1].desc": {
       "pl": "Wejście na etap",
@@ -105,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10405_1].dlg": {
-      "pl": "Czas sprzątnąć.",
+      "pl": "Pora na porządki.",
       "kr_sha256": "e3c377a84749ef4df5e62c1e4cf4b7fe50e747ef383a22f4fae9201dbdb14a23",
-      "en_sha256": "4a62dd7a32c274dc786b70fe30d9d4f2e7a5a7b79e520d900baa9e7aaf20d4a7",
-      "origin": "ai"
+      "en_sha256": "4a62dd7a32c274dc786b70fe30d9d4f2e7a5a7b79e520d900baa9e7aaf20d4a7"
     },
     "dataList[id=choice_fail_n_10405_1].desc": {
       "pl": "Nieudana próba",
@@ -116,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_10405_1].dlg": {
-      "pl": "S.H.I.T.",
+      "pl": "Sz.L.",
       "kr_sha256": "ef020254754959ace4fc0ce065377e5e3080e44eb9ed65c02008b3ca89a0e724",
-      "en_sha256": "cb75cebd8baca4f16a2a66ac2da8020171a78868ab5d6233f11b1bbac2458843",
-      "origin": "ai"
+      "en_sha256": "cb75cebd8baca4f16a2a66ac2da8020171a78868ab5d6233f11b1bbac2458843"
     },
     "dataList[id=choice_success_p_10405_2].desc": {
       "pl": "Udana próba",
@@ -127,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_10405_2].dlg": {
-      "pl": "N.P.",
+      "pl": "B.P.",
       "kr_sha256": "0a001060e3038436c0d3a7b4cf291943187628e7ab16c6474d18f1ddc44d15d0",
-      "en_sha256": "1e089fe419b4829bdbc1cb522674d82a4f8ef1cfc693645a08406b0776b84160",
-      "origin": "ai"
+      "en_sha256": "1e089fe419b4829bdbc1cb522674d82a4f8ef1cfc693645a08406b0776b84160"
     },
     "dataList[id=formation_10405_1].desc": {
       "pl": "Wybór do składu",
@@ -138,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_10405_1].dlg": {
-      "pl": "W końcu praca w terenie.",
+      "pl": "Wreszcie w teren.",
       "kr_sha256": "0555cfb0f51c5b5524ee77448173e3690555b233fa89cfbe214b26fe7f0dfb47",
-      "en_sha256": "18cb4170338dfaff3c7ddac95feabf2352ff63d18fcca8b8b81501b33a5447e0",
-      "origin": "ai"
+      "en_sha256": "18cb4170338dfaff3c7ddac95feabf2352ff63d18fcca8b8b81501b33a5447e0"
     },
     "dataList[id=gacksung_10405_1].desc": {
       "pl": "Synchronizacja",
@@ -149,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_10405_1].dlg": {
-      "pl": "Hmph. Więc uznajesz moje zdolności. To przydziel mnie do właściwej pracy w terenie, nie do ochronki.",
+      "pl": "Hmf, skoro uznajesz moje umiejętności, przydziel mnie do sprzątania w terenie, a nie do pilnowania ludzi.",
       "kr_sha256": "a758e10e96493859e1e33574f999b70990ea6960f104f2c4781487f28b4e9964",
-      "en_sha256": "933134b50a8707a97ad1774cf611532f261447f0f73b3aaaea91f0d6f037142c",
-      "origin": "ai"
+      "en_sha256": "933134b50a8707a97ad1774cf611532f261447f0f73b3aaaea91f0d6f037142c"
     },
     "dataList[id=get_10405_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -160,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_10405_1].dlg": {
-      "pl": "Absurd. Nie wierzę, że zepchnięto mnie do B.S.",
+      "pl": "Absurd. Każą mi się bawić w N.K.",
       "kr_sha256": "29d9eb18fc27a661674c45b6f02f3605e42d4b8a04a2bd96ad815b63bb6573e5",
-      "en_sha256": "1b8279318c0ccb914e6a12ed1301b9566fc1faf7e172f8948d16f7e4399878db",
-      "origin": "ai"
+      "en_sha256": "1b8279318c0ccb914e6a12ed1301b9566fc1faf7e172f8948d16f7e4399878db"
     },
     "dataList[id=lobby_morning_10405_1].desc": {
       "pl": "Poranne powitanie",
@@ -171,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_10405_1].dlg": {
-      "pl": "Skup się na porannych lekcjach... I nie zawracaj mi głowy.",
+      "pl": "Skup się na porannym szkoleniu… i nie zawracaj mi głowy.",
       "kr_sha256": "5ce26f0b20337ecf92b90322affa51c4c487b8229da7a9320e2227ff16ff0e6b",
-      "en_sha256": "c54cc43398658fb735775f599e57c8fe4a004bb6393586b864d42a5cf143ab76",
-      "origin": "ai"
+      "en_sha256": "c54cc43398658fb735775f599e57c8fe4a004bb6393586b864d42a5cf143ab76"
     },
     "dataList[id=lobby_night_10405_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -182,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_10405_1].dlg": {
-      "pl": "Noc, mówisz... Pociąg wkrótce przybędzie. W końcu coś zabawnego.",
+      "pl": "Noc… Zaraz wjedzie pociąg. Wreszcie zrobi się ciekawie.",
       "kr_sha256": "a32982401702186ce366d7df5e9bcf7b983a50f2a67ea89f1c3f56aee03406f7",
-      "en_sha256": "7289eb7583ad5966b1bb0506438828f7623953acd71663a6ddf570f93332145f",
-      "origin": "ai"
+      "en_sha256": "7289eb7583ad5966b1bb0506438828f7623953acd71663a6ddf570f93332145f"
     },
     "dataList[id=lobby_noon_10405_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -193,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_10405_1].dlg": {
-      "pl": "Lunch...? I.D.C. Bycie tu o tej porze to udręka sama w sobie.",
+      "pl": "Jedzenie…? J.S. Już to, że muszę tu być o tej porze, mnie wkurza.",
       "kr_sha256": "b61577dfcc5cbb92272839893d199a8ed5b0f21353211c11f01617925232d5ac",
-      "en_sha256": "a4c5468f93d3ba0930858e0b351d34ec86ca255246a5c8a5d5f188c6e3210801",
-      "origin": "ai"
+      "en_sha256": "a4c5468f93d3ba0930858e0b351d34ec86ca255246a5c8a5d5f188c6e3210801"
     },
     "dataList[id=neglect_10405_1].desc": {
       "pl": "Bezczynność",
@@ -204,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_10405_1].dlg": {
-      "pl": "Hmmm... Robię się niespokojna. Kiedy w końcu zabierzemy się do roboty?",
+      "pl": "Fuuu… Kiedy się skończy to cholerne czekanie. Wszystko mnie swędzi…",
       "kr_sha256": "c0987f1d9a9d7bfa33335e57e1452119183283565efc09da56c6139133010eac",
-      "en_sha256": "cdcf854f6de72a085a5dc8f48002a0c2ec67b7d3037255d72b47363e21df9a62",
-      "origin": "ai"
+      "en_sha256": "cdcf854f6de72a085a5dc8f48002a0c2ec67b7d3037255d72b47363e21df9a62"
     },
     "dataList[id=smalltalk_10405_1].desc": {
       "pl": "Rozmowa 1",
@@ -215,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10405_1].dlg": {
-      "pl": "„Zwykła robota oczyszczania”…? Ha, to nie jest zwykłe sprzątanie. To forma sztuki.",
+      "pl": "Zwykłe porządkowanie i sprzątanie pociągu… Ha, to nie jest taka prosta robota. To swego rodzaju sztuka.",
       "kr_sha256": "68f309863bc15700d7b92c49314c3824e31e76a8b0e862be97e4767069b9d343",
-      "en_sha256": "64c0d80c658ac053ba2b3544d624eb8a9916f6125009b30b1284ae9a0a3af840",
-      "origin": "ai"
+      "en_sha256": "64c0d80c658ac053ba2b3544d624eb8a9916f6125009b30b1284ae9a0a3af840"
     },
     "dataList[id=smalltalk_10405_2].desc": {
       "pl": "Rozmowa 2",
@@ -226,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_10405_2].dlg": {
-      "pl": "Za każdym razem, gdy przechodzę przez drzwi tego pociągu, wita mnie ogromnie odmienne style sztuki. To sposobność, by obserwować jednostkową, odosobnioną historię artystyczną, formowaną i szlifowaną przez tysiące lat. Po prostu elektryzujące, prawda?",
+      "pl": "Za każdym otwarciem drzwi czekają tam coraz to inne dzieła. Okazja, by obserwować estetykę budowaną przez tysiące lat - czyż sama myśl nie cieszy?",
       "kr_sha256": "9319bde2dc344525ab7947b276f01cbb25de1e0b809df82a62341d7aa955ad77",
-      "en_sha256": "87bc05f5858473cbde7bf18f77bbc1484eb2ac27851507524035e001d331c7f7",
-      "origin": "ai"
+      "en_sha256": "87bc05f5858473cbde7bf18f77bbc1484eb2ac27851507524035e001d331c7f7"
     },
     "dataList[id=smalltalk_10405_3].desc": {
       "pl": "Rozmowa 3",
@@ -237,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_10405_3].dlg": {
-      "pl": "Powinni mnie wysyłać do robót oczyszczania, nie do czułowania nad nowymi pracownikami... Hej, ty. Zaskarż mnie władzom albo coś.",
+      "pl": "Powinnam iść do porządkowania pociągów, ile się da, a tu nagle każą mi szkolić nowych… Ej, ty, powiedz coś tym na górze.",
       "kr_sha256": "7d7c4cbeb5d0dffa5885f14675ee99ba3f7ae13bea2d20dc2df91913d84f6a9c",
-      "en_sha256": "ceb5859a3bf79fee92d0f2b1610a37622a029a3be4dfd0269a79a3cb47a54ba5",
-      "origin": "ai"
+      "en_sha256": "ceb5859a3bf79fee92d0f2b1610a37622a029a3be4dfd0269a79a3cb47a54ba5"
     },
     "dataList[id=smalltalk_10405_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -248,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_10405_4].dlg": {
-      "pl": "Niektóre... Nieobrobione dzieła sztuki potrafią się wtaczać, a nawet biegać. Zwykle wynika to z połączenia wielu pasażerów w jedno ciało. Muszę przyznać, że samo w sobie to piękny widok... Szkoda tylko, że w końcu trzeba je wszystkie rozdzielić.",
+      "pl": "Czasem… jeszcze nieobrobione dzieło chodzi albo biega. Zwykle to kilku pasażerów zlepionych w jedno.\nUważam, że to samo w sobie jest piękne… ale to, że w końcu trzeba je rozdzielić… trochę wkurza.",
       "kr_sha256": "5d23540055ab533bda3cf93b227652ad0826364b18ab0f062fadb79748e933b9",
-      "en_sha256": "ae29838848a03513b6dfc091a2194b10c7147a4fbe67d2c1f2483621f0e58119",
-      "origin": "ai"
+      "en_sha256": "ae29838848a03513b6dfc091a2194b10c7147a4fbe67d2c1f2483621f0e58119"
     },
     "dataList[id=smalltalk_10405_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -259,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_10405_5].dlg": {
-      "pl": "Moja ulubiona część tej pracy...? Jasne, nasłuchaj uważnie. To fakt, że kiedy brali ten pociąg z własnej woli, każde pojedyncze z tych dzieł sztuki nie wiedziało, na co się zapisuje. Cóż, może to, że nawet nie chciało wiedzieć. Wykwintna ironia, nieprawdaż?",
+      "pl": "Co w tym najlepsze… Mogę ci powiedzieć. To, że wszystkie te dzieła same wsiadły do pociągu i stały się dziełami, nie wiedząc, że tak się skończy.\n Nie, nie tyle nie wiedziały… co nie chciały wiedzieć. Wspaniała ironia.",
       "kr_sha256": "600033634205ee66c5fd0d13a3032499a8e2304117e8bc9eee5c4ab2e6a7ede5",
-      "en_sha256": "1d8b0ef717b59775612d33d737feee1047b38570b45c4b4d43b85a1ad762badc",
-      "origin": "ai"
+      "en_sha256": "1d8b0ef717b59775612d33d737feee1047b38570b45c4b4d43b85a1ad762badc"
     }
   }
 }

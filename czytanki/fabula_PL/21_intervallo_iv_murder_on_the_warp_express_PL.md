@@ -2,7 +2,7 @@
 
 *rok 984-12 · T Corp. · Dystrykt 20*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 12 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 9 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -142,16 +142,16 @@ Heathcliff asked, gesturing toward Meursault with his chin.
 **Don Quixote:** UOOOOOOH!!!!!
 **???:** AAAAAAAH!!!!!
 Three seconds of screaming duet; one of utter fascination, the other of unmitigated frustration.
-**Fixer from the North** (*???*): What the shit?! You nearly blew out my eardrums!
+**Fikser z Północy** (*???*): What the shit?! You nearly blew out my eardrums!
 **Heathcliff:** You're the one to talk...
-**Fixer from the North:** Dude, I've got an audible frequency range expansion implant in my eardrums!!! Holy shit, man...
-**Fixer from the North:** Now, get the hell outta my way! You're blocking the walkway like a ragtag band of hicks who's never even seen a WARP train before.
-**Fixer from the North:** Dammit, I take the train all the way here for an expedition, only to lose my target, and now these assholes are trying to blow out my eardrums. Great, just great. I love this.
+**Fikser z Północy:** Dude, I've got an audible frequency range expansion implant in my eardrums!!! Holy shit, man...
+**Fikser z Północy:** Now, get the hell outta my way! You're blocking the walkway like a ragtag band of hicks who's never even seen a WARP train before.
+**Fikser z Północy:** Dammit, I take the train all the way here for an expedition, only to lose my target, and now these assholes are trying to blow out my eardrums. Great, just great. I love this.
 **Rodion:** G-guys, is it that obvious that we've never been on a WARP train before?
-**Fixer from the North:** And the round trip ticket fee came straight out of my damn pocket!
+**Fikser z Północy:** And the round trip ticket fee came straight out of my damn pocket!
 **Gregor:** Woah... Watch out, big fella... Someone might get seriously hurt if you keep swinging those four arms around. Each holding a weapon, to boot...
 **Don Quixote:** P-prithee, wilt thou stand still for but a moment to satisfy a few inquiries of mine regarding thy outfit? Ooh, yes, yes!! Stand in absolute stillness for five minutes, and I—
-**Fixer from the North:** Seriously?!!!
+**Fikser z Północy:** Seriously?!!!
 The Fixer, with a particularly impressive set of prosthetic arms, spent a few minutes venting several of his numerous grievances at us before storming off to a different platform.
 **Don Quixote:** Ah, indeed... 'tis grand, this City of sundry odd personalities...
 **Ishmael:** I'm pretty sure he was thinking the same thing...
@@ -552,7 +552,7 @@ She seemed to be sizing us up for a moment.
 **???:** Are y'all from the first class car?
 **Ishmael:** Yeah. We just woke up from our capsules.
 **???:** Hmm, but none of you look very... I mean, aren't first class seats supposed to be... Well, why didn't you say so from the get-go?
-**Sasha** (*MultiCrack Office*): Name's Sasha. MultiCrack Office Rep.
+**Sasha** (*Biuro MultiCrack*): Name's Sasha. MultiCrack Office Rep.
 With that, she lowered her weapons and allowed us to pass.
 **Faust:** Have you not left this car for the duration of the ride, Sasha?
 **Sasha:** Hm? Uh, no, I haven't...
@@ -756,7 +756,7 @@ It seemed that Don Quixote was now invigorated, while the other Sinners also app
 We're making the best of what's available to us at the moment.
 Let's move forward... for now.
 
-### Etap 9 · Agent Porządkowy
+### Etap 9 · Agent porządkowy
 
 *— Po walce —*
 
@@ -929,7 +929,7 @@ With that, I opened the door leading to the last car of this train.
 **Faust:** It appears that this Bloodfiend leaves this car only on rare occasions...
 **Faust:** ... Yet we have seen signs of his insidious influence throughout every car we have visited so far.
 **Hong Lu:** Then what he meant by how "the Bloodbags present themselves" before him has to be...
-**Sasha** (*MultiCrack Office*): HOLD ON A MINUTE!
+**Sasha** (*Biuro MultiCrack*): HOLD ON A MINUTE!
 **Cassetti:** GYAH!!!
 Someone suddenly and frantically charged into this car.
 It was Sasha, the Fixer we ran into in one of the earlier cars.
@@ -971,7 +971,7 @@ Blood rapidly crystallized around Sasha like a suit of armor as she swung her gr
 **Don Quixote:** T-then... the passengers who were under thy protection...
 **Cassetti:** Haven't I told you... that the count matters?
 **Cassetti:** The longer the procession... the better.
-**Bloodbags** (*Bloodbag*): Ksshhh...
+**Bloodbags** (*Bukłak Krwi*): Ksshhh...
 Dozens of Bloodbags began shambling into the room from behind Sasha. ... A smaller one among them stood out to me.
 ... My mind immediately snapped to the child who grabbed Don Quixote's coattails.
 **Dante:** …….

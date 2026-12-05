@@ -91,13 +91,13 @@
       "origin": "ai"
     },
     "dataList[id=1055].lowMoraleDescription": {
-      "pl": "Początek Tury: zyskaj 1 Wrażliwości i 1 Wzmocnienia Leczenia PŻ. Przy Trafieniu: nałóż 1 Rozdarcia i 1 Krwawienia",
+      "pl": "Początek Tury: zyskaj 1 Wrażliwości i 1 Wzmocnienia Leczenia PŻ. Przy Trafieniu: nałóż 1 Rozerwania i 1 Krwawienia",
       "kr_sha256": "713b23082b5905d429017152084e1ad8d1063dedb70ccac149939ba65fe48529",
       "en_sha256": "10b7bdc0fc6ad701b012f903dee3fc670033f3b5cd7c8bdc78ce2a49f028d308",
       "origin": "ai"
     },
     "dataList[id=1055].panicDescription": {
-      "pl": "Początek Tury: zyskaj 2 Wrażliwości i 2 Wzmocnienia Leczenia PŻ. Przy Trafieniu: nałóż 1 Rozdarcia i 1 Krwawienia",
+      "pl": "Początek Tury: zyskaj 2 Wrażliwości i 2 Wzmocnienia Leczenia PŻ. Przy Trafieniu: nałóż 1 Rozerwania i 1 Krwawienia",
       "kr_sha256": "3d3c48bc5cbd929dc18fc4be42f454efa26f940a57f3bbf27ec834209bac04df",
       "en_sha256": "af428e531a88d58526c7ae2c830a4e60b091bc2ff3e94c8c377907ca4ed8c8fe",
       "origin": "ai"

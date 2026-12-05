@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=2060411].levelList[level=1].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2060411].levelList[level=3].abName": {
       "pl": "Wellcheers",
@@ -49,10 +48,9 @@
       "origin": "ai"
     },
     "dataList[id=2060411].levelList[level=3].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2060411].levelList[level=4].abName": {
       "pl": "Wellcheers",
@@ -79,10 +77,9 @@
       "origin": "ai"
     },
     "dataList[id=2060411].levelList[level=4].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2060421].levelList[level=1].abName": {
       "pl": "Wellcheers",
@@ -109,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=2060421].levelList[level=1].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2060421].levelList[level=3].abName": {
       "pl": "Wellcheers",
@@ -127,7 +123,7 @@
       "origin": "ai"
     },
     "dataList[id=2060421].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 4 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 4 Drżenia",
       "kr_sha256": "ed7f2cde815d2d5cb69d23b9778d5d57dea5dee23ae7548f1dc411cf4c894ff7",
       "en_sha256": "9e4fb115e759bd1f84baf6fc1eb9ec754782a6622ccb4db9f8cc9f947bf34144",
       "origin": "ai"
@@ -139,10 +135,9 @@
       "origin": "ai"
     },
     "dataList[id=2060421].levelList[level=3].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2060421].levelList[level=4].abName": {
       "pl": "Wellcheers",
@@ -157,7 +152,7 @@
       "origin": "ai"
     },
     "dataList[id=2060421].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 5 Wstrząsu",
+      "pl": "[OnSucceedAttack] Nakłada 5 Drżenia",
       "kr_sha256": "466b54aee88557076afc58f9cc203c990b5894f77d32f874b523ee12ecfed1fe",
       "en_sha256": "7e273f509bdcbccd19cc7bae455d19beb5916f94c5ae476c05d41ae1ac2cc7f2",
       "origin": "ai"
@@ -169,19 +164,18 @@
       "origin": "ai"
     },
     "dataList[id=2060421].levelList[level=4].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2060511].levelList[level=1].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
     },
     "dataList[id=2060511].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 2) Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 2) Rozerwania",
       "kr_sha256": "a909c7e537039d8a91b6a4c52f59dc9da89a4241fcfe9d9839f8fd9b4056d3b0",
       "en_sha256": "c1367ee688f63eebb2a552090934aa77be6649f8bb7471e987a3267f464b137d",
       "origin": "ai"
@@ -195,17 +189,16 @@
     "dataList[id=2060511].levelList[level=1].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2060511].levelList[level=3].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
     },
     "dataList[id=2060511].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 2) Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 2) Rozerwania",
       "kr_sha256": "a909c7e537039d8a91b6a4c52f59dc9da89a4241fcfe9d9839f8fd9b4056d3b0",
       "en_sha256": "c1367ee688f63eebb2a552090934aa77be6649f8bb7471e987a3267f464b137d",
       "origin": "ai"
@@ -231,17 +224,16 @@
     "dataList[id=2060511].levelList[level=3].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2060511].levelList[level=4].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
     },
     "dataList[id=2060511].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 2) Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 2) Rozerwania",
       "kr_sha256": "a909c7e537039d8a91b6a4c52f59dc9da89a4241fcfe9d9839f8fd9b4056d3b0",
       "en_sha256": "c1367ee688f63eebb2a552090934aa77be6649f8bb7471e987a3267f464b137d",
       "origin": "ai"
@@ -267,17 +259,16 @@
     "dataList[id=2060511].levelList[level=4].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2060521].levelList[level=1].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
     },
     "dataList[id=2060521].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 3) Licznika Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 3) Licznika Rozerwania",
       "kr_sha256": "51d643524b7ba1c4a0aa9be032b82d1be6a1227922bcdb735cc4ff039506a2bc",
       "en_sha256": "4aefeea559395ec72b4ad009183a1029ec8cc86920b830a0896ef27e33af2ac2",
       "origin": "ai"
@@ -303,17 +294,16 @@
     "dataList[id=2060521].levelList[level=1].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2060521].levelList[level=3].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
     },
     "dataList[id=2060521].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 3) Licznika Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 3) Licznika Rozerwania",
       "kr_sha256": "51d643524b7ba1c4a0aa9be032b82d1be6a1227922bcdb735cc4ff039506a2bc",
       "en_sha256": "4aefeea559395ec72b4ad009183a1029ec8cc86920b830a0896ef27e33af2ac2",
       "origin": "ai"
@@ -339,17 +329,16 @@
     "dataList[id=2060521].levelList[level=3].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2060521].levelList[level=4].abName": {
-      "pl": "Krocząca Perła",
+      "pl": "Wędrowna Perła",
       "kr_sha256": "1a86c81bb57c016cc6c123814ddde49be3db56b5d1da8ca1b06df7643a47154d",
       "en_sha256": "0e65a532c2cef06d90e58f284c6154aa456d6771d475e60f2aea5eb7fc67adb7",
       "origin": "ai"
     },
     "dataList[id=2060521].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 3) Licznika Rozdarcia",
+      "pl": "[OnSucceedAttack] nakłada (Rezonans Obżarstwa / 3) Licznika Rozerwania",
       "kr_sha256": "51d643524b7ba1c4a0aa9be032b82d1be6a1227922bcdb735cc4ff039506a2bc",
       "en_sha256": "4aefeea559395ec72b4ad009183a1029ec8cc86920b830a0896ef27e33af2ac2",
       "origin": "ai"
@@ -375,11 +364,10 @@
     "dataList[id=2060521].levelList[level=4].name": {
       "pl": "Wrząca Korozja",
       "kr_sha256": "cc1101045fc57c8809193ab076635f1f8bf2b1c170070b0385f451820d7022a6",
-      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae",
-      "origin": "ai"
+      "en_sha256": "b64572c090fcf071236a1fca7ce05640f0e805bdc3d8532d8df15a9af6d9c4ae"
     },
     "dataList[id=2060611].levelList[level=1].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -403,13 +391,12 @@
       "origin": "ai"
     },
     "dataList[id=2060611].levelList[level=1].name": {
-      "pl": "Niskie Zawodzenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2060611].levelList[level=3].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -439,13 +426,12 @@
       "origin": "ai"
     },
     "dataList[id=2060611].levelList[level=3].name": {
-      "pl": "Niskie Zawodzenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2060611].levelList[level=4].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -475,13 +461,12 @@
       "origin": "ai"
     },
     "dataList[id=2060611].levelList[level=4].name": {
-      "pl": "Niskie Zawodzenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2060621].levelList[level=1].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -505,13 +490,12 @@
       "origin": "ai"
     },
     "dataList[id=2060621].levelList[level=1].name": {
-      "pl": "Niskie Zawodzenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2060621].levelList[level=3].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -547,13 +531,12 @@
       "origin": "ai"
     },
     "dataList[id=2060621].levelList[level=3].name": {
-      "pl": "Niskie Zawodzenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2060621].levelList[level=4].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -589,13 +572,12 @@
       "origin": "ai"
     },
     "dataList[id=2060621].levelList[level=4].name": {
-      "pl": "Niskie Zawodzenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2060711].levelList[level=1].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -631,13 +613,12 @@
       "origin": "ai"
     },
     "dataList[id=2060711].levelList[level=1].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2060711].levelList[level=3].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -673,13 +654,12 @@
       "origin": "ai"
     },
     "dataList[id=2060711].levelList[level=3].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2060711].levelList[level=4].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -721,13 +701,12 @@
       "origin": "ai"
     },
     "dataList[id=2060711].levelList[level=4].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2060721].levelList[level=1].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -769,13 +748,12 @@
       "origin": "ai"
     },
     "dataList[id=2060721].levelList[level=1].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2060721].levelList[level=3].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -817,13 +795,12 @@
       "origin": "ai"
     },
     "dataList[id=2060721].levelList[level=3].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2060721].levelList[level=4].abName": {
-      "pl": "Łowca Róż",
+      "pl": "Łowczyni Róż",
       "kr_sha256": "474818877d63090b89de7e915096e99151442960e998feab34b2f64e994119e0",
       "en_sha256": "fe0bf7499ff29f40d79410a8a5be512e21df4f13de4f315d668eba866be73644",
       "origin": "ai"
@@ -871,10 +848,9 @@
       "origin": "ai"
     },
     "dataList[id=2060721].levelList[level=4].name": {
-      "pl": "Lasso",
+      "pl": "Pętla",
       "kr_sha256": "291a495a9de9e08b026f908362790d2e10c6aaf40d9a948bca8962ad533e9936",
-      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce",
-      "origin": "ai"
+      "en_sha256": "eeed3deb90f4a83e4145c38462dfae950d2ff70a28b2328e3c6034ccea077bce"
     },
     "dataList[id=2060811].levelList[level=1].abName": {
       "pl": "Yinglong",
@@ -883,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=2060811].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "ta jednostka otrzymuje obrażenia stałe równe Mocy Końcowej tej Umiejętności\n- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1",
+      "pl": "ta jednostka otrzymuje obrażenia stałe równe Mocy Końcowej tej Umiejętności\n- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1",
       "kr_sha256": "bfb052e2c4f65eea08449886e300d13f68271cee6e4dd594a7aeac6e4343f29b",
       "en_sha256": "06caadd70887a685b3dcbe8d59d80d12203122db852ef16c0df2ebcfac0de2de",
       "origin": "ai"
@@ -895,10 +871,9 @@
       "origin": "ai"
     },
     "dataList[id=2060811].levelList[level=1].name": {
-      "pl": "Łzy Splamionej Krwi - Początek [始]",
+      "pl": "Łzy Skażonej Krwi - Początek",
       "kr_sha256": "6b5ae82077bfeed10fa9a43a74a855778904c7859dc14e74ec7f40897c44afb6",
-      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d",
-      "origin": "ai"
+      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d"
     },
     "dataList[id=2060811].levelList[level=3].abName": {
       "pl": "Yinglong",
@@ -907,7 +882,7 @@
       "origin": "ai"
     },
     "dataList[id=2060811].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "ta jednostka otrzymuje obrażenia stałe równe Mocy Końcowej tej Umiejętności\n- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1<style=\"highlight\"></style>",
+      "pl": "ta jednostka otrzymuje obrażenia stałe równe Mocy Końcowej tej Umiejętności\n- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1<style=\"highlight\"></style>",
       "kr_sha256": "0c8926064993a27db2c2266ba5ad310d48235f3540ded36fa3fdc40dcf71f6c1",
       "en_sha256": "15586a80c7fec9589692b0df8120fa781695fd1f824cc76ebd0cef57cd56838a",
       "origin": "ai"
@@ -919,10 +894,9 @@
       "origin": "ai"
     },
     "dataList[id=2060811].levelList[level=3].name": {
-      "pl": "Łzy Splamionej Krwi - Początek [始]",
+      "pl": "Łzy Skażonej Krwi - Początek",
       "kr_sha256": "6b5ae82077bfeed10fa9a43a74a855778904c7859dc14e74ec7f40897c44afb6",
-      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d",
-      "origin": "ai"
+      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d"
     },
     "dataList[id=2060811].levelList[level=4].abName": {
       "pl": "Yinglong",
@@ -931,7 +905,7 @@
       "origin": "ai"
     },
     "dataList[id=2060811].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "ta jednostka otrzymuje obrażenia stałe równe Mocy Końcowej tej Umiejętności\n- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1<style=\"highlight\"></style>",
+      "pl": "ta jednostka otrzymuje obrażenia stałe równe Mocy Końcowej tej Umiejętności\n- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1<style=\"highlight\"></style>",
       "kr_sha256": "0c8926064993a27db2c2266ba5ad310d48235f3540ded36fa3fdc40dcf71f6c1",
       "en_sha256": "15586a80c7fec9589692b0df8120fa781695fd1f824cc76ebd0cef57cd56838a",
       "origin": "ai"
@@ -943,10 +917,9 @@
       "origin": "ai"
     },
     "dataList[id=2060811].levelList[level=4].name": {
-      "pl": "Łzy Splamionej Krwi - Początek [始]",
+      "pl": "Łzy Skażonej Krwi - Początek",
       "kr_sha256": "6b5ae82077bfeed10fa9a43a74a855778904c7859dc14e74ec7f40897c44afb6",
-      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d",
-      "origin": "ai"
+      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d"
     },
     "dataList[id=2060812].levelList[level=1].abName": {
       "pl": "Yinglong",
@@ -985,10 +958,9 @@
       "origin": "ai"
     },
     "dataList[id=2060812].levelList[level=1].name": {
-      "pl": "Łzy Splamionej Krwi - Koniec [終]",
+      "pl": "Łzy Skażonej Krwi - Koniec",
       "kr_sha256": "de4802a38a1a343e32fbd0d3b2f639465f6f47ee14a92080b7b409b9e597d078",
-      "en_sha256": "f2e69543df0f52c40bd8ac36adb57d0f47e0ab99b293d116e5d17594e2392f7c",
-      "origin": "ai"
+      "en_sha256": "f2e69543df0f52c40bd8ac36adb57d0f47e0ab99b293d116e5d17594e2392f7c"
     },
     "dataList[id=2060812].levelList[level=3].abName": {
       "pl": "Yinglong",
@@ -1027,10 +999,9 @@
       "origin": "ai"
     },
     "dataList[id=2060812].levelList[level=3].name": {
-      "pl": "Łzy Splamionej Krwi - Koniec [終]",
+      "pl": "Łzy Skażonej Krwi - Koniec",
       "kr_sha256": "de4802a38a1a343e32fbd0d3b2f639465f6f47ee14a92080b7b409b9e597d078",
-      "en_sha256": "f2e69543df0f52c40bd8ac36adb57d0f47e0ab99b293d116e5d17594e2392f7c",
-      "origin": "ai"
+      "en_sha256": "f2e69543df0f52c40bd8ac36adb57d0f47e0ab99b293d116e5d17594e2392f7c"
     },
     "dataList[id=2060812].levelList[level=4].abName": {
       "pl": "Yinglong",
@@ -1069,10 +1040,9 @@
       "origin": "ai"
     },
     "dataList[id=2060812].levelList[level=4].name": {
-      "pl": "Łzy Splamionej Krwi - Koniec [終]",
+      "pl": "Łzy Skażonej Krwi - Koniec",
       "kr_sha256": "de4802a38a1a343e32fbd0d3b2f639465f6f47ee14a92080b7b409b9e597d078",
-      "en_sha256": "f2e69543df0f52c40bd8ac36adb57d0f47e0ab99b293d116e5d17594e2392f7c",
-      "origin": "ai"
+      "en_sha256": "f2e69543df0f52c40bd8ac36adb57d0f47e0ab99b293d116e5d17594e2392f7c"
     },
     "dataList[id=2060821].levelList[level=1].abName": {
       "pl": "Yinglong",
@@ -1117,10 +1087,9 @@
       "origin": "ai"
     },
     "dataList[id=2060821].levelList[level=1].name": {
-      "pl": "Łzy Splamionej Krwi - Początek [始]",
+      "pl": "Łzy Skażonej Krwi - Początek",
       "kr_sha256": "6b5ae82077bfeed10fa9a43a74a855778904c7859dc14e74ec7f40897c44afb6",
-      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d",
-      "origin": "ai"
+      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d"
     },
     "dataList[id=2060821].levelList[level=3].abName": {
       "pl": "Yinglong",
@@ -1183,10 +1152,9 @@
       "origin": "ai"
     },
     "dataList[id=2060821].levelList[level=3].name": {
-      "pl": "Łzy Splamionej Krwi - Początek [始]",
+      "pl": "Łzy Skażonej Krwi - Początek",
       "kr_sha256": "6b5ae82077bfeed10fa9a43a74a855778904c7859dc14e74ec7f40897c44afb6",
-      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d",
-      "origin": "ai"
+      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d"
     },
     "dataList[id=2060821].levelList[level=4].abName": {
       "pl": "Yinglong",
@@ -1249,10 +1217,9 @@
       "origin": "ai"
     },
     "dataList[id=2060821].levelList[level=4].name": {
-      "pl": "Łzy Splamionej Krwi - Początek [始]",
+      "pl": "Łzy Skażonej Krwi - Początek",
       "kr_sha256": "6b5ae82077bfeed10fa9a43a74a855778904c7859dc14e74ec7f40897c44afb6",
-      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d",
-      "origin": "ai"
+      "en_sha256": "f013ea6b2fecd587d5011f6a5e15d5ec5b016afacabd416943b2f0c3bba28d9d"
     },
     "dataList[id=2060911].levelList[level=1].abName": {
       "pl": "Ling",
@@ -1285,10 +1252,9 @@
       "origin": "ai"
     },
     "dataList[id=2060911].levelList[level=1].name": {
-      "pl": "To Remain Oneself [宁作吾]",
+      "pl": "Wolę Być Sobą",
       "kr_sha256": "e061e1fd3ec36c68c244b9eb8e9e08e9c6071c937e2ce4a38c0a6006c18a4f6d",
-      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6",
-      "origin": "ai"
+      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6"
     },
     "dataList[id=2060911].levelList[level=3].abName": {
       "pl": "Ling",
@@ -1321,10 +1287,9 @@
       "origin": "ai"
     },
     "dataList[id=2060911].levelList[level=3].name": {
-      "pl": "To Remain Oneself [宁作吾]",
+      "pl": "Wolę Być Sobą",
       "kr_sha256": "e061e1fd3ec36c68c244b9eb8e9e08e9c6071c937e2ce4a38c0a6006c18a4f6d",
-      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6",
-      "origin": "ai"
+      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6"
     },
     "dataList[id=2060911].levelList[level=4].abName": {
       "pl": "Ling",
@@ -1357,10 +1322,9 @@
       "origin": "ai"
     },
     "dataList[id=2060911].levelList[level=4].name": {
-      "pl": "To Remain Oneself [宁作吾]",
+      "pl": "Wolę Być Sobą",
       "kr_sha256": "e061e1fd3ec36c68c244b9eb8e9e08e9c6071c937e2ce4a38c0a6006c18a4f6d",
-      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6",
-      "origin": "ai"
+      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6"
     },
     "dataList[id=2060921].levelList[level=1].abName": {
       "pl": "Ling",
@@ -1429,10 +1393,9 @@
       "origin": "ai"
     },
     "dataList[id=2060921].levelList[level=1].name": {
-      "pl": "To Remain Oneself [宁作吾]",
+      "pl": "Wolę Być Sobą",
       "kr_sha256": "e061e1fd3ec36c68c244b9eb8e9e08e9c6071c937e2ce4a38c0a6006c18a4f6d",
-      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6",
-      "origin": "ai"
+      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6"
     },
     "dataList[id=2060921].levelList[level=3].abName": {
       "pl": "Ling",
@@ -1501,10 +1464,9 @@
       "origin": "ai"
     },
     "dataList[id=2060921].levelList[level=3].name": {
-      "pl": "To Remain Oneself [宁作吾]",
+      "pl": "Wolę Być Sobą",
       "kr_sha256": "e061e1fd3ec36c68c244b9eb8e9e08e9c6071c937e2ce4a38c0a6006c18a4f6d",
-      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6",
-      "origin": "ai"
+      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6"
     },
     "dataList[id=2060921].levelList[level=4].abName": {
       "pl": "Ling",
@@ -1573,10 +1535,9 @@
       "origin": "ai"
     },
     "dataList[id=2060921].levelList[level=4].name": {
-      "pl": "To Remain Oneself [宁作吾]",
+      "pl": "Wolę Być Sobą",
       "kr_sha256": "e061e1fd3ec36c68c244b9eb8e9e08e9c6071c937e2ce4a38c0a6006c18a4f6d",
-      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6",
-      "origin": "ai"
+      "en_sha256": "4c2c591a87678eadf2df6cf1705c4897826fccae3885ec5c16f4f1db96d9a6e6"
     },
     "dataList[id=2061011].levelList[level=1].abName": {
       "pl": "Mieszkaniec Metropolaris",
@@ -1597,10 +1558,9 @@
       "origin": "ai"
     },
     "dataList[id=2061011].levelList[level=1].name": {
-      "pl": "Repudiacja",
+      "pl": "Odrzucenie",
       "kr_sha256": "8a9ff92e76d63689144e4e36839c28436294b69264ca221e170f5308c45bca50",
-      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4",
-      "origin": "ai"
+      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4"
     },
     "dataList[id=2061011].levelList[level=3].abName": {
       "pl": "Mieszkaniec Metropolaris",
@@ -1627,10 +1587,9 @@
       "origin": "ai"
     },
     "dataList[id=2061011].levelList[level=3].name": {
-      "pl": "Repudiacja",
+      "pl": "Odrzucenie",
       "kr_sha256": "8a9ff92e76d63689144e4e36839c28436294b69264ca221e170f5308c45bca50",
-      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4",
-      "origin": "ai"
+      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4"
     },
     "dataList[id=2061011].levelList[level=4].abName": {
       "pl": "Mieszkaniec Metropolaris",
@@ -1657,10 +1616,9 @@
       "origin": "ai"
     },
     "dataList[id=2061011].levelList[level=4].name": {
-      "pl": "Repudiacja",
+      "pl": "Odrzucenie",
       "kr_sha256": "8a9ff92e76d63689144e4e36839c28436294b69264ca221e170f5308c45bca50",
-      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4",
-      "origin": "ai"
+      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4"
     },
     "dataList[id=2061021].levelList[level=1].abName": {
       "pl": "Mieszkaniec Metropolaris",
@@ -1699,10 +1657,9 @@
       "origin": "ai"
     },
     "dataList[id=2061021].levelList[level=1].name": {
-      "pl": "Repudiacja",
+      "pl": "Odrzucenie",
       "kr_sha256": "8a9ff92e76d63689144e4e36839c28436294b69264ca221e170f5308c45bca50",
-      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4",
-      "origin": "ai"
+      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4"
     },
     "dataList[id=2061021].levelList[level=3].abName": {
       "pl": "Mieszkaniec Metropolaris",
@@ -1747,10 +1704,9 @@
       "origin": "ai"
     },
     "dataList[id=2061021].levelList[level=3].name": {
-      "pl": "Repudiacja",
+      "pl": "Odrzucenie",
       "kr_sha256": "8a9ff92e76d63689144e4e36839c28436294b69264ca221e170f5308c45bca50",
-      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4",
-      "origin": "ai"
+      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4"
     },
     "dataList[id=2061021].levelList[level=4].abName": {
       "pl": "Mieszkaniec Metropolaris",
@@ -1795,10 +1751,9 @@
       "origin": "ai"
     },
     "dataList[id=2061021].levelList[level=4].name": {
-      "pl": "Repudiacja",
+      "pl": "Odrzucenie",
       "kr_sha256": "8a9ff92e76d63689144e4e36839c28436294b69264ca221e170f5308c45bca50",
-      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4",
-      "origin": "ai"
+      "en_sha256": "add532c10ca0dfa90667656d1b6cc81f4c5207507e38ebcc1321b589af1db0e4"
     },
     "dataList[id=2061111].levelList[level=1].abName": {
       "pl": "Rycerz Rozpaczy",
@@ -1819,16 +1774,15 @@
       "origin": "ai"
     },
     "dataList[id=2061111].levelList[level=1].desc": {
-      "pl": "[CantChangeTarget]\n[SupportAlly]\nzadaje +20% obrażeń za każde [DespairKnightEGOSword] na tej jednostce\n[BeforeAttack] zadaje +1% obrażeń za każde 20 [DespairKnightEGOMind] na tej jednostce\n[BeforeAttack] jeżeli celem jest wróg, Waga Ataku +2\n[BeforeAttack] zyskuje +3 Licznika [Breath]\n[BeforeAttack] zyskuje +6 Licznika [Charge]\n[BeforeAttack] przy 999 [DespairKnightEGOMind] zużywa wszystkie Liczniki [DespairKnightEGOMind], by następnej tury zyskać 1 [CriticalDamageUp]\n\n[EndSkill] zyskuje 1 [DespairKnightEGOSword]\n[EndSkill] zyskuje 100 [DespairKnightEGOMind]\n\n[EndSkill] jeżeli celem jest sojusznik:\n- jeżeli to [PersonalityBreath] lub [PersonalityCharge], nakłada 2 [AttackDmgUp]\n- nakłada 5 Siły [Breath]\n- nakłada +3 Licznika [Breath] na cel\n- nakłada +6 Licznika [Charge] na cel\n- nakłada Tarczę równą 20% Maks. HP tej jednostki\n- nakłada [DespairKnightEGOProtect]\n",
+      "pl": "[CantChangeTarget]\n[SupportAlly]\nzadaje +20% obrażeń za każde [DespairKnightEGOSword] na tej jednostce\n[BeforeAttack] zadaje +1% obrażeń za każde 20 [DespairKnightEGOMind] na tej jednostce\n[BeforeAttack] jeżeli celem jest wróg, Waga Ataku +2\n[BeforeAttack] zyskuje +3 Licznika [Breath]\n[BeforeAttack] zyskuje +6 Licznika [Charge]\n[BeforeAttack] przy 999 [DespairKnightEGOMind] zużywa wszystkie Liczniki [DespairKnightEGOMind], by następnej tury zyskać 1 [CriticalDamageUp]\n\n[EndSkill] zyskuje 1 [DespairKnightEGOSword]\n[EndSkill] zyskuje 100 [DespairKnightEGOMind]\n\n[EndSkill] jeżeli celem jest sojusznik:\n- jeżeli to [PersonalityBreath] lub [PersonalityCharge], nakłada 2 [AttackDmgUp]\n- nakłada 5 Siły [Breath]\n- nakłada +3 Licznika [Breath] na cel\n- nakłada +6 Licznika [Charge] na cel\n- nakłada Tarczę równą 20% Maks. HP tej jednostki\n- nakłada [DespairKnightEGOProtect]",
       "kr_sha256": "51eb94931aebeb553124812e3aefc6f632188d2c9f5fe95dd4b9977ed614cb9b",
       "en_sha256": "dba631d32c03666710d682b98c100ca4e0fcd83bc9f1efaf35bae84cb2841387",
       "origin": "ai"
     },
     "dataList[id=2061111].levelList[level=1].name": {
-      "pl": "Ostrze Wykute z Łez",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
-      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227",
-      "origin": "ai"
+      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227"
     },
     "dataList[id=2061111].levelList[level=3].abName": {
       "pl": "Rycerz Rozpaczy",
@@ -1855,10 +1809,9 @@
       "origin": "ai"
     },
     "dataList[id=2061111].levelList[level=3].name": {
-      "pl": "Ostrze Wykute z Łez",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
-      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227",
-      "origin": "ai"
+      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227"
     },
     "dataList[id=2061111].levelList[level=4].abName": {
       "pl": "Rycerz Rozpaczy",
@@ -1891,10 +1844,9 @@
       "origin": "ai"
     },
     "dataList[id=2061111].levelList[level=4].name": {
-      "pl": "Ostrze Wykute z Łez",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
-      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227",
-      "origin": "ai"
+      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227"
     },
     "dataList[id=2061121].levelList[level=1].abName": {
       "pl": "Rycerz Rozpaczy",
@@ -1927,10 +1879,9 @@
       "origin": "ai"
     },
     "dataList[id=2061121].levelList[level=1].name": {
-      "pl": "Ostrze Wykute z Łez",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
-      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227",
-      "origin": "ai"
+      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227"
     },
     "dataList[id=2061121].levelList[level=3].abName": {
       "pl": "Rycerz Rozpaczy",
@@ -1981,10 +1932,9 @@
       "origin": "ai"
     },
     "dataList[id=2061121].levelList[level=3].name": {
-      "pl": "Ostrze Wykute z Łez",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
-      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227",
-      "origin": "ai"
+      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227"
     },
     "dataList[id=2061121].levelList[level=4].abName": {
       "pl": "Rycerz Rozpaczy",
@@ -2047,10 +1997,9 @@
       "origin": "ai"
     },
     "dataList[id=2061121].levelList[level=4].name": {
-      "pl": "Ostrze Wykute z Łez",
+      "pl": "Miecz Hartowany Łzami",
       "kr_sha256": "1e5e88fe295cdfe7ee170e3642de73a33d90fee1a433c3a139122960843dbde3",
-      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227",
-      "origin": "ai"
+      "en_sha256": "747f3a17063ae9215bb7ee4157e214851e85ade67e1a0b53000bd0ca62415227"
     }
   }
 }

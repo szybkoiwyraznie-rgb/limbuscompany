@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=10].content": {
-      "pl": "Rozdarcie",
+      "pl": "Rozerwanie",
       "kr_sha256": "ac357921c019ff11e7b60482d18a11b05ab4d836cff3ffb869e35519d3dbc388",
       "en_sha256": "45ab2e3f28dc2a998a91a20f134145ba90d81ff41568475d64ead25238e24d00",
       "origin": "ai"
     },
     "dataList[id=11].content": {
-      "pl": "Kłucie, Oddech",
+      "pl": "Przebicie, Oddech",
       "kr_sha256": "457f68b1e78b1566d0146a76355042b899c4f3972be6442a14e9e22d00ad0aab",
       "en_sha256": "414db87e9079d3bcc51ac5ab3306fa9d1c7bab652535036d2e0eabfb2a0d6be1",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=15].content": {
-      "pl": "Krwawienie, Zawiść",
+      "pl": "Krwawienie, Zazdrość",
       "kr_sha256": "a2df5a435b645f8b6696985082754edbb4a3d5eae32f78bd2eba5a00c5c61d02",
       "en_sha256": "a17b96f2965f287c9cf3466bfb111872df6771af874fe89752bb39c3a14fc138",
       "origin": "ai"
@@ -55,19 +55,19 @@
       "origin": "ai"
     },
     "dataList[id=19].content": {
-      "pl": "Rozdarcie",
+      "pl": "Rozerwanie",
       "kr_sha256": "ac357921c019ff11e7b60482d18a11b05ab4d836cff3ffb869e35519d3dbc388",
       "en_sha256": "45ab2e3f28dc2a998a91a20f134145ba90d81ff41568475d64ead25238e24d00",
       "origin": "ai"
     },
     "dataList[id=1].content": {
-      "pl": "Kłucie, Oddech",
+      "pl": "Przebicie, Oddech",
       "kr_sha256": "457f68b1e78b1566d0146a76355042b899c4f3972be6442a14e9e22d00ad0aab",
       "en_sha256": "414db87e9079d3bcc51ac5ab3306fa9d1c7bab652535036d2e0eabfb2a0d6be1",
       "origin": "ai"
     },
     "dataList[id=20].content": {
-      "pl": "Ładunek, Rozdarcie",
+      "pl": "Ładunek, Rozerwanie",
       "kr_sha256": "a469c226168d01b6f70eb0e0debc6c476b158b1b805d18b9f35551a2ab24a1b0",
       "en_sha256": "02ed28d265e5f2169dd988b2a5e2b69046409c6a82e7254585bf54a724505a24",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=23].content": {
-      "pl": "Zawiść, Krwawienie",
+      "pl": "Zazdrość, Krwawienie",
       "kr_sha256": "7c2e0d9a1a23f5bdc48ddd6838ba149317981a0d5c46e36b4a89ae760ddcca49",
       "en_sha256": "d41e1fab2cc5bb6ff6b7edd0d149b607619c4551b0df0e59c5fb99bd92b55132",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=25].content": {
-      "pl": "Zawiść, Krwawienie",
+      "pl": "Zazdrość, Krwawienie",
       "kr_sha256": "7c2e0d9a1a23f5bdc48ddd6838ba149317981a0d5c46e36b4a89ae760ddcca49",
       "en_sha256": "d41e1fab2cc5bb6ff6b7edd0d149b607619c4551b0df0e59c5fb99bd92b55132",
       "origin": "ai"
@@ -109,25 +109,25 @@
       "origin": "ai"
     },
     "dataList[id=27].content": {
-      "pl": "Wstrząs, Podpalenie",
+      "pl": "Drżenie, Oparzenie",
       "kr_sha256": "aaa93192fa7d2dc27ec32ee3df36c4bf00f4f446d7831fd480fc7704af80e501",
       "en_sha256": "e4e2386b8f5f757cca32cde800a4d6659b73b5e938afdd3a1110e3020d843ccb",
       "origin": "ai"
     },
     "dataList[id=28].content": {
-      "pl": "Rozdarcie",
+      "pl": "Rozerwanie",
       "kr_sha256": "ac357921c019ff11e7b60482d18a11b05ab4d836cff3ffb869e35519d3dbc388",
       "en_sha256": "45ab2e3f28dc2a998a91a20f134145ba90d81ff41568475d64ead25238e24d00",
       "origin": "ai"
     },
     "dataList[id=29].content": {
-      "pl": "Ładunek, Rozdarcie",
+      "pl": "Ładunek, Rozerwanie",
       "kr_sha256": "a469c226168d01b6f70eb0e0debc6c476b158b1b805d18b9f35551a2ab24a1b0",
       "en_sha256": "02ed28d265e5f2169dd988b2a5e2b69046409c6a82e7254585bf54a724505a24",
       "origin": "ai"
     },
     "dataList[id=2].content": {
-      "pl": "Wstrząs",
+      "pl": "Drżenie",
       "kr_sha256": "8b4519476f7d39b6e3aaa6029c2e06dd7d35b17040ccca042f3c224a3f34464e",
       "en_sha256": "12b9e407bcba8980b6146c295ae39a3718b8b618ed7445ba1ccab22071c1cd04",
       "origin": "ai"
@@ -139,13 +139,13 @@
       "origin": "ai"
     },
     "dataList[id=31].content": {
-      "pl": "Oddech, Kłucie",
+      "pl": "Oddech, Przebicie",
       "kr_sha256": "021c2a2d8cbaa4c85a07687171594b2ba97b27b58dbc03bf44fba29fc7e2fa0f",
       "en_sha256": "85796b0500c9ff7b1587a8e4df8d9496ce2145046c9bfa178a12ebf751c51e92",
       "origin": "ai"
     },
     "dataList[id=32].content": {
-      "pl": "Zawiść, Krwawienie",
+      "pl": "Zazdrość, Krwawienie",
       "kr_sha256": "7c2e0d9a1a23f5bdc48ddd6838ba149317981a0d5c46e36b4a89ae760ddcca49",
       "en_sha256": "d41e1fab2cc5bb6ff6b7edd0d149b607619c4551b0df0e59c5fb99bd92b55132",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=35].content": {
-      "pl": "Wstrząs, Ładunek",
+      "pl": "Drżenie, Ładunek",
       "kr_sha256": "8ff33dedb8f0717f3abdd53737e449f4da8e520a3701723a82a3ed3214d87490",
       "en_sha256": "b19b22b8c3ccb92f33cb118dcf5d8481c406d232c2ab66743a24e5175869ac16",
       "origin": "ai"
@@ -193,19 +193,25 @@
       "origin": "ai"
     },
     "dataList[id=3].content": {
-      "pl": "Rozdarcie",
+      "pl": "Rozerwanie",
       "kr_sha256": "ac357921c019ff11e7b60482d18a11b05ab4d836cff3ffb869e35519d3dbc388",
       "en_sha256": "45ab2e3f28dc2a998a91a20f134145ba90d81ff41568475d64ead25238e24d00",
       "origin": "ai"
     },
+    "dataList[id=40].content": {
+      "pl": "Ładunek",
+      "kr_sha256": "01de6fca3ec9d54ab901f983b4c115125301648cb571f70cfe5074dde2b26b86",
+      "en_sha256": "ff9f88ce353a222860a9f826971a2b2ee3da6b06c696d67537285890506d4bda",
+      "origin": "ai"
+    },
     "dataList[id=4].content": {
-      "pl": "Wstrząs, Podpalenie, Rozdarcie, Oddech, Ładunek",
+      "pl": "Drżenie, Oparzenie, Rozerwanie, Oddech, Ładunek",
       "kr_sha256": "93fcca5db8433fdf46155de65f0cc3a59b5fea01663c598d305b259f44959bcc",
       "en_sha256": "8d294332cfe42163417fcb0aa75fc6f048d318270ecb47a28159abbb1d72d3d2",
       "origin": "ai"
     },
     "dataList[id=5].content": {
-      "pl": "Podpalenie, Krwawienie, Wstrząs",
+      "pl": "Oparzenie, Krwawienie, Drżenie",
       "kr_sha256": "9e9b7fc2ab8f48ffbcdbf7ca3cd9f04396d0b220e72cfee1139bf008114a603a",
       "en_sha256": "c2fbdd021b96df9bf566d695083c26793e0a802feb9477274beaa62369c89619",
       "origin": "ai"
@@ -223,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=8].content": {
-      "pl": "Ładunek, Rozdarcie",
+      "pl": "Ładunek, Rozerwanie",
       "kr_sha256": "a469c226168d01b6f70eb0e0debc6c476b158b1b805d18b9f35551a2ab24a1b0",
       "en_sha256": "02ed28d265e5f2169dd988b2a5e2b69046409c6a82e7254585bf54a724505a24",
       "origin": "ai"

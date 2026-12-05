@@ -1,5 +1,11 @@
 {
   "entries": {
+    "dataList[id=limtochess_affiliation_name_L_CORP].content": {
+      "pl": "L Corp.",
+      "kr_sha256": "b73c673bed668854bc4e39f02d449c18e3e261573acb7dc79335d860091b14fa",
+      "en_sha256": "4faaa3ccc336b8823aecf0b418c68eed8aaf45a580d1bda8beeae53b9e6c877c",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_affiliation_tail].content": {
       "pl": "· Przynależność: {0}",
       "kr_sha256": "c8f5c690cddb370a2f898e2c3ae3f49a9619a5052fc11d239014f5d2b98a24d5",
@@ -18,8 +24,14 @@
       "en_sha256": "3f3d4e3a0fd591b3272746dd2c23a5497d5cda4f268de486297bf84f74a1d35a",
       "origin": "ai"
     },
+    "dataList[id=limtochess_battle_dealmeter_title].content": {
+      "pl": "Pokaż pasek zadanych obrażeń",
+      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "en_sha256": "7f939c65a3678113c65d6f14c81dea8b84810a7abef553722d89ad196f36f132",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_battle_distortion_row].content": {
-      "pl": "Wypaczenie Schematu",
+      "pl": "Zniekształcenie Schematu",
       "kr_sha256": "1e0d747167af12e4f7dd2c3d353e33252874aabecb891b11119242643925005b",
       "en_sha256": "746528cab56aa8d12b19cf10fafe715ea825f52d0fbdc4faab6436b7f241bdb1",
       "origin": "ai"
@@ -162,6 +174,12 @@
       "en_sha256": "76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769",
       "origin": "ai"
     },
+    "dataList[id=limtochess_battleprep_exit].content": {
+      "pl": "Wyjdź",
+      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "en_sha256": "d17d84a604994b722db37b35860b1ac7e8d9e43e725d0eb50702a9f7228a2999",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_battleprep_level_label].content": {
       "pl": "Poziom Tożsamości",
       "kr_sha256": "e60747ba5faba1cfd5be68696c0e6b285619e5ff9070a6084783a8f58ccbe8bc",
@@ -234,6 +252,12 @@
       "en_sha256": "fc1355e46e4cf9dde632e5e21ef1eec9cacb69cb592010ac03c7c2c27496f310",
       "origin": "ai"
     },
+    "dataList[id=limtochess_bossreward_pack_grade_badge].content": {
+      "pl": "{0}-{1}",
+      "kr_sha256": "515c12347bc8b2d31042c8980820ea819c135988feaf766ce5c64555611a41a3",
+      "en_sha256": "515c12347bc8b2d31042c8980820ea819c135988feaf766ce5c64555611a41a3",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_bossreward_pack_random].content": {
       "pl": "+ 1 losowy Pakiet (Tier {0})",
       "kr_sha256": "7601b948fa0420eb93ad2b01bf6deec8d428244a757c717dcb5899c322d6c7b9",
@@ -250,6 +274,12 @@
       "pl": "Pakiet Grzesznika Tier {0}",
       "kr_sha256": "9e1f010d1b2c87e575396093c23a8229d3c3c72a6b647929093297bfd9fe4916",
       "en_sha256": "d2e304280714ba3f876140a098918b149fe3e341cd22cdc5b471726c16b1888b",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_bossreward_pack_sinner_joined].content": {
+      "pl": "W składzie",
+      "kr_sha256": "a0dc5026f3a8b496ebf2c98b9d72528b0fe262ff94d6b37a0d2a50f6be32c7f1",
+      "en_sha256": "eb3d623c69bfd839489aaf813224acaa2d19336439ffb8d943e5cad7fc81dc9c",
       "origin": "ai"
     },
     "dataList[id=limtochess_bossreward_pack_sinner_not_joined].content": {
@@ -702,6 +732,30 @@
       "en_sha256": "d6fc4a4ec2aae107d2464f4c721d78258dae06d9553500a40fbb8f2cee9fd665",
       "origin": "ai"
     },
+    "dataList[id=limtochess_confirm_personality_replace_desc].content": {
+      "pl": "Wymienić Tożsamość Grzesznika {0}?",
+      "kr_sha256": "4e38595f206b9750b5331e2652a86ca6a0624ea04c5ee42f421835240383f138",
+      "en_sha256": "23255cd24715174b9d06be8c24493a884c5edf2a0a61005d3c7741ab38e45820",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_confirm_personality_replace_title].content": {
+      "pl": "Wymiana Tożsamości",
+      "kr_sha256": "4ef4cf953d7833332895e2e3d1e90fafaa534bfc45b46652200a6270635931c5",
+      "en_sha256": "a0b9f832bb1c8a49fe451a29c53728e0e254d9089b8adc75cf082c746bd2d491",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_confirm_replace_accept].content": {
+      "pl": "Wymień",
+      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "en_sha256": "95e154398a4bc0091aa4d6b607472ac5a89e41fbc84a3a49f823314d6de9eebc",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_confirm_replace_decline].content": {
+      "pl": "Nie wymieniaj",
+      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "en_sha256": "e661a052c3297c4ae50d088b1574f1bdb2abe295f8d14e9e19ac59fec5990829",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_confirm_reward_rest_generic].content": {
       "pl": "W tym Wytchnieniu możesz jeszcze wydać {0} Okruchów Uniwersalnych (maks. {1} razy).\nOdebranie nagrody Wytchnienia kończy je — wtedy już nie wydasz.",
       "kr_sha256": "ea29c1e84dcd7483e52186ec98634293e762e1c55af16ab145140d47d5f22b09",
@@ -805,7 +859,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10111].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Wabiku Wróżek poniżej 3",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Wróżkowej przynęcie poniżej 3",
       "kr_sha256": "f918e13d14f1510181e82eec983321f213c5ffef1a83579093afe79f8168e240",
       "en_sha256": "5b008913e453714cce3542d2a42aabd49acc11e289398eb0c04a9a215b5904dd",
       "origin": "ai"
@@ -829,9 +883,9 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10116].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładowania poniżej 7 i HP 60%+ po zapłacie kosztu HP. Używaj też Umiejętności obrony przy Liczniku Ładowania 15+ i HP poniżej 85%",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładunku poniżej 7 i HP 60%+ po zapłacie kosztu HP. Używaj też Umiejętności obrony przy Liczniku Ładunku 15+ i HP poniżej 85%",
       "kr_sha256": "1f4f7d2131231833ef571c9e678c0f55ed454130f34048073f6ab474f5811eea",
-      "en_sha256": "6e248edbc667c6933c963669f8ad653e304a5fe703d6a6e032d5ab79f0abde58",
+      "en_sha256": "84daebfc1fee797cc4893a63bfe874405c7341e433ca772370c533ea599f253c",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10117].content": {
@@ -841,19 +895,19 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10207].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Wstrząsu poniżej 6",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Drżenia poniżej 6",
       "kr_sha256": "f6d92c9ff12ea2d9216d44f796a79bd1de37c57a440e3a95e6fd173af6e5a186",
       "en_sha256": "532d6a9a3a218c00e871ad7d18d6ffd4cf66955b5b37a5b3e55d35bb4131983b",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10210].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 5",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "be9a73d7360ec46edab67228ca8f2df0f6a2c379e01d470ac9911426111a157e",
       "en_sha256": "aac122a51e582558f4b513c15f776b85032f63025e0dbeb91feff15c115eb32a",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10211].content": {
-      "pl": "Użyj Umiejętności obrony, gdy jesteś celem ataku i masz 10+ Podpalenia na sobie",
+      "pl": "Użyj Umiejętności obrony, gdy jesteś celem ataku i masz 10+ Oparzenia na sobie",
       "kr_sha256": "9a7759ab8949b8b9b762fd2a46842e904653b68f046b3a8b844106ef632d5c80",
       "en_sha256": "592252a6f46945e6a234a468e1a9fbe980ca8b4b1014729f38068057fe3608a3",
       "origin": "ai"
@@ -883,13 +937,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10309].content": {
-      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony Czas",
+      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony czas",
       "kr_sha256": "bbf4c09e87ad1ddf7fede1af205f6d8a6bdfbe1507c0f49da7746e0b7df3ba2c",
       "en_sha256": "effa4e671cdb0a19d03390bdc6a014571e02a0fad77235bd5cdfe464f8d45517",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10310].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1, gdy masz 10+ Krwawej Uczty, mniej niż 10 Twardej Krwi i 60%+ HP",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1, gdy masz 10+ Krwawej uczty, mniej niż 10 Twardej Krwi i 60%+ HP",
       "kr_sha256": "18ca318501d2f0e0a3652200dedcadb748a50ae80ef66e3291ed398765d2761a",
       "en_sha256": "6dfa29d7b28eecd1e41144d4ccf8893e50db9e053699a3cd9554a6c7df2a47d0",
       "origin": "ai"
@@ -925,9 +979,9 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10410].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, jeśli Kontra da ci mniej niż 7 Czerwonych Ok lub Pokuty",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, jeśli Kontra da ci mniej niż 7 Czerwonych Oczu lub Skruchy",
       "kr_sha256": "c666045040a43b3e24e86f330023ba3c686b37a0ecc9d3719f7199713527d167",
-      "en_sha256": "cd31fd24ede7e7b03e248c69e88368b58bbbf3826b365231bcd08a3592130564",
+      "en_sha256": "f46ddf4e6061b62807b0a8e96870f65b4eeafaed607e6e2ae1b38b54dfe02ae8",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10411].content": {
@@ -955,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10415].content": {
-      "pl": "Użyj Umiejętności obrony, gdy można przygotować Cięcie Ostrzem Gwiazdy Tiansha przeciw sojusznikowi Domu Pajęczyn na polu",
+      "pl": "Użyj Umiejętności obrony, gdy można przygotować Cięcie Ostrzem Gwiazdy Tiansha przeciw sojusznikowi Domu Pająków na polu",
       "kr_sha256": "80752365147aafdd9ca4db6448e95c21c3f54f6a71c2b014ae570f89deeeaa28",
       "en_sha256": "b27f8714fb10013a72525cacd854584ccce8ee85514b8241d260e2c2e67a1d16",
       "origin": "ai"
@@ -967,13 +1021,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10503].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładowania poniżej 5",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "a996f4786b3dc65cbcf52569869d2832c60faa8bc326741a0a111ad743150f15",
       "en_sha256": "0a1f0e6360b0e9c067db28c8f2ec7bc9f228a2f2d4c3a068e2f784a2108b7bcf",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10506].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 5",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "be9a73d7360ec46edab67228ca8f2df0f6a2c379e01d470ac9911426111a157e",
       "en_sha256": "aac122a51e582558f4b513c15f776b85032f63025e0dbeb91feff15c115eb32a",
       "origin": "ai"
@@ -997,7 +1051,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10605].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy masz 50% HP lub mniej i mniej niż 2 Ampułki Korp. K",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy masz 50% HP lub mniej i mniej niż 2 Ampułki K Corp.",
       "kr_sha256": "5791127684dbb65054ba6d1b3e3a3860b34f6e216a7ba6d4d83661e0c6c27180",
       "en_sha256": "8b489827ecd513bacc484c05808b65fe49b7bb15030cedfd5b3fb86686f17fbd",
       "origin": "ai"
@@ -1015,7 +1069,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10612].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 10",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 10",
       "kr_sha256": "5dfc1409786b749dbdb37c9e5c03c42fb6ee9d715155d4eab4ddc8593619080f",
       "en_sha256": "50f9dcadb20dad5421f12d38ffdfbaaf450cd2b124a37f451abf7d75af371564",
       "origin": "ai"
@@ -1053,11 +1107,11 @@
     "dataList[id=limtochess_defense_identity_condition_10705].content": {
       "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy HP wynosi 60% lub mniej, Poczytalność mieści się w przedziale od -20 do 0, a Zatonięcia na sobie masz mniej niż 5",
       "kr_sha256": "a1d8837d918426c7970f4b2b8b289940721319ba43fda2a778d6585490107ccf",
-      "en_sha256": "34bd3bdcd541a013d46a45bc0afcbf288242abc070c4efa0ab6b9f0bbd807343",
+      "en_sha256": "8e41fa01eabeed0cdb2f69f2fd13b051317eda8fa47de10ae18449cadd2ca999",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10709].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 5",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "be9a73d7360ec46edab67228ca8f2df0f6a2c379e01d470ac9911426111a157e",
       "en_sha256": "aac122a51e582558f4b513c15f776b85032f63025e0dbeb91feff15c115eb32a",
       "origin": "ai"
@@ -1069,13 +1123,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10711].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy do Wsparcia dostępny jest Hong Lu z Biura Kropki, a nie masz Skupienia【Snajper】",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy do Wsparcia dostępny jest Hong Lu z Biura Kropka, a nie masz Skupienia【Snajper】",
       "kr_sha256": "e0d137ba87ab8257376c0bb3670204cf3e40a4e91778d8aff41bfcb92b63d4a8",
       "en_sha256": "7ff51e202c01d61aa10e002e3bdb7ab0f63482db6da00b46773d402645728cab",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10713].content": {
-      "pl": "Użyj Umiejętności obrony przy Liczniku Ładowania poniżej 15, gdy można przygotować Nadładowanie",
+      "pl": "Użyj Umiejętności obrony przy Liczniku Ładunku poniżej 15, gdy można przygotować Nadładowanie",
       "kr_sha256": "e2eee06cb23d3d7200cb1ac7a972fa9d502d4ac021e07e9bb33ebeeff4a3baa6",
       "en_sha256": "0e87d341e5927dc8bf40d519ea6d91398f23552ccb97cf83e9817612ffe0e96f",
       "origin": "ai"
@@ -1107,7 +1161,7 @@
     "dataList[id=limtochess_defense_identity_condition_10811].content": {
       "pl": "Użyj Umiejętności obrony, gdy któryś z 2 najszybszych sojuszników Klanu Kurokumo ma 70% HP lub mniej i nie ma Wzrostu Mocy Obrony",
       "kr_sha256": "546397539fd71d5d47b759dcec49d8eef82e556e4fd2c1e6ee60782defa992b2",
-      "en_sha256": "bc6492413967a595673f94204b54413a359cbfff7080c4304e6abade4f6f8916",
+      "en_sha256": "37e84f6f952bf56a43ab0ab4513a6a3700d3cd86541777bc5cfb6eaa4ab4ebc0",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10812].content": {
@@ -1141,7 +1195,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10905].content": {
-      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładowania poniżej 5",
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1 przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "a996f4786b3dc65cbcf52569869d2832c60faa8bc326741a0a111ad743150f15",
       "en_sha256": "0a1f0e6360b0e9c067db28c8f2ec7bc9f228a2f2d4c3a068e2f784a2108b7bcf",
       "origin": "ai"
@@ -1153,7 +1207,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10909].content": {
-      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony Czas",
+      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony czas",
       "kr_sha256": "bbf4c09e87ad1ddf7fede1af205f6d8a6bdfbe1507c0f49da7746e0b7df3ba2c",
       "en_sha256": "effa4e671cdb0a19d03390bdc6a014571e02a0fad77235bd5cdfe464f8d45517",
       "origin": "ai"
@@ -1167,7 +1221,7 @@
     "dataList[id=limtochess_defense_identity_condition_10911].content": {
       "pl": "Gdy jesteś atakowany, użyj Umiejętności obrony, gdy inny sojusznik ma 3+ Krwawienia",
       "kr_sha256": "43ed9a39cf167dba80d0724c82c263c77486306aa02afbaf26c0b96be18c14ce",
-      "en_sha256": "e7f9f4cdf7e1cd98d29414476911d8fccfed8dfdef81e76a930fdfb63166225b",
+      "en_sha256": "ef66a97e126dac919a24197a1a331a4dc87aefddf5ee25166213767948a72cc3",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10912].content": {
@@ -1183,7 +1237,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10914].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 5",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 5",
       "kr_sha256": "be9a73d7360ec46edab67228ca8f2df0f6a2c379e01d470ac9911426111a157e",
       "en_sha256": "aac122a51e582558f4b513c15f776b85032f63025e0dbeb91feff15c115eb32a",
       "origin": "ai"
@@ -1219,7 +1273,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11010].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Wstrząsu poniżej 3",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Drżenia poniżej 3",
       "kr_sha256": "c5e631521a3a8f12a9f57a9d27cf0e4a1915d84092be2a78b6dcc8197c53bb91",
       "en_sha256": "cf16055e1861d8d781eb76ce52743e6b24d31b50d92ec28728e9b68048015e55",
       "origin": "ai"
@@ -1261,13 +1315,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11107].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy Magicznych Pocisków masz mniej niż 6, a Poczytalność po zapłacie kosztu wynosi -20 lub więcej",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy Zaczarowanych Kul masz mniej niż 6, a Poczytalność po zapłacie kosztu wynosi -20 lub więcej",
       "kr_sha256": "021e80be4f42b8dee66ad06ec421fbd9c34455f5b070dd432b4d924c69070fb8",
       "en_sha256": "20d034c2e3f2f9c62f700f0389c133f9ad81f15ce5d7c332c8dc2b00033c83e1",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11110].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładowania poniżej 15",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony przy Liczniku Ładunku poniżej 15",
       "kr_sha256": "8511cd5fbb02d6bcae38b20813adfb31e28e374df42f032a9fd288b0a19440fa",
       "en_sha256": "40ac96bcf02196be321ca2acd82cf7cdf0f0075dd5dd12e7c5ac9f0294670b07",
       "origin": "ai"
@@ -1279,7 +1333,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11113].content": {
-      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony Czas",
+      "pl": "Użyj Umiejętności obrony, gdy można rozpocząć Pożyczony czas",
       "kr_sha256": "bbf4c09e87ad1ddf7fede1af205f6d8a6bdfbe1507c0f49da7746e0b7df3ba2c",
       "en_sha256": "effa4e671cdb0a19d03390bdc6a014571e02a0fad77235bd5cdfe464f8d45517",
       "origin": "ai"
@@ -1291,9 +1345,9 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11210].content": {
-      "pl": "Użyj Umiejętności obrony przy HP 40% lub mniej, jeśli masz Krwawą Ucztę. W przeciwnym razie użyj Umiejętności obrony zamiast Umiejętności 1 przy Zmęczonym Sercu poniżej 3 i HP 60%+ po zapłacie kosztu Krwawienia",
+      "pl": "Użyj Umiejętności obrony przy HP 40% lub mniej, jeśli masz Krwawą ucztę. W przeciwnym razie użyj Umiejętności obrony zamiast Umiejętności 1 przy Zużytym sercu poniżej 3 i HP 60%+ po zapłacie kosztu Krwawienia",
       "kr_sha256": "8ad528c867a72eec2d0fad1fd782906c6e061d637fd1b21ef18a456402d81c75",
-      "en_sha256": "30537260e7b06ead78fb0d157f1ed5e18780e7c45461f4808cee9f6562a81c40",
+      "en_sha256": "480027e3dc7e2569228a2671c61607046b8da0e7490d752e88dcb2b419010a27",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_11211].content": {
@@ -1407,7 +1461,7 @@
     "dataList[id=limtochess_defense_preset_name_11].content": {
       "pl": "{0}+ Rezonansu tym samym Grzechem w kolejce",
       "kr_sha256": "13ab6b9bc77e774a3138aead5060bb735c8ac34f2cb94e8dfc615ca76eb7fd5b",
-      "en_sha256": "451caf7257d86b09e8fb4877743c694e59d4b8cc2c9e0a9c7cd7cf78bd0ec79d",
+      "en_sha256": "922a491f64e7f283839737eb2d339b4582504a2ce614a513b69cb2227e4d53eb",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_preset_name_12].content": {
@@ -1461,7 +1515,7 @@
     "dataList[id=limtochess_duration_minutes].content": {
       "pl": "{0} min {1} s",
       "kr_sha256": "b1d87423771835ebdbfe62a4021c3ac2c93abb3d02d5ab21e09d6bc75ad5a545",
-      "en_sha256": "e9a688425a3ac6bac7b5b01c06b87110f6d323fd59fc36c527c5f88eeadd7350",
+      "en_sha256": "fd87dd6a002fb96ffde07158fc1bb5c9340e4fe35ac6137688e6a273b770a794",
       "origin": "ai"
     },
     "dataList[id=limtochess_ego_badge_absolute].content": {
@@ -1485,7 +1539,7 @@
     "dataList[id=limtochess_ego_badge_oneside].content": {
       "pl": "Bez oporu",
       "kr_sha256": "db2e687b65c07a48c8b084a7be43b2b63e677ba9ee22229aa03f97412619719f",
-      "en_sha256": "b230041379d44a5512d51a944032798ad09443608fc43c85f1e2fd040daba2fa",
+      "en_sha256": "ca4590e1f52221047ce3939fceabc46e57a5786fdb12303339714a9c941f929f",
       "origin": "ai"
     },
     "dataList[id=limtochess_ego_badge_resonance].content": {
@@ -1584,6 +1638,30 @@
       "en_sha256": "f6da22e8c85b2e8fa530b215ed12194a131e91404b69d3a36059bc72181c40ed",
       "origin": "ai"
     },
+    "dataList[id=limtochess_egoaim_part_cancel].content": {
+      "pl": "Zamknij",
+      "kr_sha256": "1e8c10206f5b35bd96122e14038b5afd38e326a758874332b3931d6db9b25259",
+      "en_sha256": "7d9eb7acb13e24625c404401d8e88b2350e32162455885f18276cf802f7701ed",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egoaim_part_closing].content": {
+      "pl": "Zamykanie wyboru Części",
+      "kr_sha256": "5bdfe1601ee1e5fbb71f42d4cdeff1e2815e22c4b62f937cf868bbeb3f26c8c5",
+      "en_sha256": "42a1e61cda72d41cc1ed76be6175929ffc1eb761d4013ed40a8c78d8c70e6675",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egoaim_part_hold].content": {
+      "pl": "Przytrzymaj kursor, aby wybrać Część",
+      "kr_sha256": "3073cbe9b130150804c5fd8ded0cebd37e4439aaaea06fdaa52c411e42a15047",
+      "en_sha256": "fc14362c59695caaf254613610915fa376537e5f8564dfa181669af9e1770d04",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egoaim_part_picking].content": {
+      "pl": "Wybieranie Części",
+      "kr_sha256": "cf579da194d039157dd7bf53a4a1998927f9a027646cbbbd791e0267460b813c",
+      "en_sha256": "abf6f18ac89c1b0161e66f4369243c681eed880fcc10dde8a6f29b20ef6cdd13",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_egoaim_resonance].content": {
       "pl": "{0} Rezonans",
       "kr_sha256": "79a44b7654e9b9a78cbe8566a376ef535043999c7101b5f7a4f25e6d4305228a",
@@ -1632,6 +1710,36 @@
       "en_sha256": "0786aed8cee4efa5969d3a3b0f9342411c811d7f4ee829ab94ab5c4611285d6a",
       "origin": "ai"
     },
+    "dataList[id=limtochess_egobar_hint_auto_target].content": {
+      "pl": "Auto",
+      "kr_sha256": "ca7eb2ef0a71d4f5568cd23b034d418ecd4a33cc7d24c9735e1e8f309e565350",
+      "en_sha256": "0286249762f7c94349cdc0ba3bb2255baf9a80036e2193ead1d77696f888582f",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egobar_hint_duel].content": {
+      "pl": "Starcie",
+      "kr_sha256": "53a5c7ce2646eeb46cd8fe51ae331b99d164726816a30446b69fe83c61b2afba",
+      "en_sha256": "11ce6c777cfd653320a0bd22bc6f41433c665490b186fa95e08206d622755a75",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egobar_hint_duel_predicted].content": {
+      "pl": "Możliwe Starcie",
+      "kr_sha256": "98f7ee6d480f391defffe9c9fd3c04762848e8faf2287e79e960918f35fa3c90",
+      "en_sha256": "9b28e82d93a8041144ed5690be95d11becb4061afdc27260cdefe21d542de6ac",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egobar_hint_duel_rate].content": {
+      "pl": "Starcie {0}%",
+      "kr_sha256": "c1ae600515c3926fcffa8e2a4f8d65eb1175575397219f3f5a0b6724d5798d73",
+      "en_sha256": "67345241c0c8cc8bb4ce42f54591a5760537b575cecac97a2744b3ac4b11c20e",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egobar_hint_onesided].content": {
+      "pl": "Bez oporu",
+      "kr_sha256": "db2e687b65c07a48c8b084a7be43b2b63e677ba9ee22229aa03f97412619719f",
+      "en_sha256": "ca4590e1f52221047ce3939fceabc46e57a5786fdb12303339714a9c941f929f",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_egobar_lethal].content": {
       "pl": "Tuż przed śmiercią",
       "kr_sha256": "13fc28bd4460a373cc436ba24725a428e721202c0b92cba3519c2c5886afb6d9",
@@ -1641,7 +1749,13 @@
     "dataList[id=limtochess_egobar_notice_lack].content": {
       "pl": "Brak zasobów — potrzeba jeszcze {0}",
       "kr_sha256": "803a70887fac1d3b213bcbafb7282a899e0e72ea785a7b4e27cd38188ec1593b",
-      "en_sha256": "1ccc95030a93e2a347be1cbf8333e84a741c512c4926c0b35c1a4f27c40ee8a9",
+      "en_sha256": "7aea01c26088c515b941b7ab13620423560f8367614b20a8d5046490ce6fd573",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egobar_notice_lack_item].content": {
+      "pl": "{0} {1}",
+      "kr_sha256": "10866a9df5f8be5be75c79314de01412b0b35db060b06fdc333c1d9cd82d73c0",
+      "en_sha256": "83ddfa0cf5ed1fa2d1117cfc8d4479f9f20a8fc75abf211d8263644a80633c39",
       "origin": "ai"
     },
     "dataList[id=limtochess_egobar_notice_no_overclock].content": {
@@ -1677,13 +1791,13 @@
     "dataList[id=limtochess_egobar_waiting_target].content": {
       "pl": "Oczekiwanie na aktywację → {0}",
       "kr_sha256": "e7d7d9414ef9f4b53acc549870d64639a1778897493912592bc65937ab13e748",
-      "en_sha256": "974dbcd1cae05ab832fd7064bbd216a2e4eac21b677dcf7ee1d5e39763001cd9",
+      "en_sha256": "68706879873c17f59c60172346cd38ef8308871e1110ece3048d4df023ebed6a",
       "origin": "ai"
     },
     "dataList[id=limtochess_egoreplace_sync_label].content": {
-      "pl": "Analiza Anomalii",
+      "pl": "Interpretacja Anomalii",
       "kr_sha256": "92c48bfa94cdf90c990c236c2c639ea41b2489a704a8ce9a00f55787edc271dc",
-      "en_sha256": "358844d8ed1b124df0d9b2b23efd54492b1705616e8c121db7bcaa9d39137163",
+      "en_sha256": "2f9e7f5666e06fb81797f10de9a40e38cc63d83ef533aada97813df36ae987d2",
       "origin": "ai"
     },
     "dataList[id=limtochess_elite_back].content": {
@@ -1755,7 +1869,7 @@
     "dataList[id=limtochess_elite_fx_boss_desc].content": {
       "pl": "Początek spotkania: 1 wrog z najwyższym HP zyskuje Maks. HP +{0}% i zadaje +{1}% obrażeń",
       "kr_sha256": "42b3a18188e6f869e6b0af81fbe088446f5c673452fb957eafa2ee9c6db30f89",
-      "en_sha256": "fb0ad19baa71a83568a207351af93a9d3378804fb71acf7953ccad9d89b1f5b9",
+      "en_sha256": "665d966aa8cfa4e751dededbe47cbf27a720ad4d677391124bb879a7d7dde084",
       "origin": "ai"
     },
     "dataList[id=limtochess_elite_fx_brawl].content": {
@@ -1791,7 +1905,7 @@
     "dataList[id=limtochess_elite_fx_companion_desc].content": {
       "pl": "Wrogowie otrzymują +{0}% obrażeń Umiejętności, a {1}% otrzymanych obrażeń końcowych wraca do atakującego Grzesznika",
       "kr_sha256": "4118043fbea0fb256af6112b087b91298ee7b27470a14fe69b8dd45d2c8f3ebf",
-      "en_sha256": "aa7bb6939bad1a07fa624152b5e558d04923c6d5f231b3a7359f4d31a21cac11",
+      "en_sha256": "a363d4d3c22a8dc35a859f3fa759947ba338302b1dadedae36913afa2d048986",
       "origin": "ai"
     },
     "dataList[id=limtochess_elite_fx_firststrike].content": {
@@ -1921,7 +2035,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_elite_head_recruit].content": {
-      "pl": "Wystawienie do składu",
+      "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "59f7b430b12aac74d4ccb826bb7813d26011b4dacf9805a776245cfb30001d6e",
       "origin": "ai"
@@ -2016,10 +2130,16 @@
       "en_sha256": "d0337fa725a107440accf4a1b9d2879c5a311c113f72ce4c93220f0d5dae0363",
       "origin": "ai"
     },
+    "dataList[id=limtochess_ending_skip].content": {
+      "pl": "POMIŃ",
+      "kr_sha256": "6ad446059a8bb8d8722e1420110f2784368a2ad5a56384d516c602530e5af256",
+      "en_sha256": "6ad446059a8bb8d8722e1420110f2784368a2ad5a56384d516c602530e5af256",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_entrance_auto_select_bonus].content": {
       "pl": "W tej rozgrywce szans na odnowienie losowego składu: +{0}",
       "kr_sha256": "012c1f1684036939b413fa6d2f149ae4539c1471605e0be16402cd6b8a18cec7",
-      "en_sha256": "298a9dfdf9cca438d68497a483209e48ff37243a728de83145657d90949108f3",
+      "en_sha256": "9bbe7d6a2f009c4fb8d57879e28404c4ec29e154fc6b0e3e3a481bf77fc3c5f9",
       "origin": "ai"
     },
     "dataList[id=limtochess_entrance_continue].content": {
@@ -2143,9 +2263,15 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_event_boss_name_jun].content": {
-      "pl": "Jun, Kapitan Klanu Kurokumo",
+      "pl": "Jun, Wicedowódca Klanu Kurokumo",
       "kr_sha256": "7fada5cf1e8cc71b09abbac973d1de3a0b45aec73283e8b2ec696e89572f94f2",
       "en_sha256": "213f8b2e3b071b6173431ec73f28c3ab405d738bc60cbec1eb896da1717a7285",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_boss_name_leruse].content": {
+      "pl": "Dyrektorka Marki Le Rouge",
+      "kr_sha256": "15bcb30fb775273f934d7a2f1eb28273e75e3c968f28c8b749d6a7e686e074e4",
+      "en_sha256": "643ce3279dab97af9f3ee70bd915f3dc9a869c9fd67f26fb9fda8a05e997e9e0",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_boss_name_ricardo].content": {
@@ -2167,7 +2293,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_event_boss_weakness_alley].content": {
-      "pl": "[Zalecane Grzechy: Obuch · Lenistwo · Pycha]",
+      "pl": "[Zalecane Grzechy: Uderzenie · Lenistwo · Pycha]",
       "kr_sha256": "d27fa886e3eb7014bf3533d6e43cd3bd8f5e0180348014fa493960593c0ae439",
       "en_sha256": "4426d1260ab76735a31e7bda7916e5482f9f7d4301234532e4d1974ba74831be",
       "origin": "ai"
@@ -2179,7 +2305,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_event_boss_weakness_cleaners].content": {
-      "pl": "[Zalecane Grzechy: Kłucie · Żądza · Pycha]",
+      "pl": "[Zalecane Grzechy: Przebicie · Żądza · Pycha]",
       "kr_sha256": "2a4ed79bb52da37ee0fe647b97f6f1a8b4eb09674302db294231bb2832f2ccb3",
       "en_sha256": "23aaa4136926accd94638f683b8e21697b74dcf4b1fa01e574f4cf278f996673",
       "origin": "ai"
@@ -2190,8 +2316,14 @@
       "en_sha256": "848e789a699397dd7dd26f47225d0d17b3a8379d38fbf8e6ccd1926de4dad990",
       "origin": "ai"
     },
+    "dataList[id=limtochess_event_boss_weakness_leruse].content": {
+      "pl": "[Zalecane Grzechy: Cięcie · Obżarstwo]",
+      "kr_sha256": "f6203bc3558b78ac56d2a1de4666942735cdf75e80db9e126d3b7ae24890b106",
+      "en_sha256": "c4100551f52578f58fc291dd7038cfe513c41659a000ad7232cb567953d08ce3",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_event_boss_weakness_ricardo].content": {
-      "pl": "[Zalecane Grzechy: Obuch · Lenistwo · Zawiść]",
+      "pl": "[Zalecane Grzechy: Uderzenie · Lenistwo · Zazdrość]",
       "kr_sha256": "62b595a0122cae52e6e37ec1bc12fb2ececee1ccad987df86b6c972901ab31ef",
       "en_sha256": "6f9ddd9d90bf03e0a72845399b835e2dfcab47904c1eda72f47aa11cacb13e5a",
       "origin": "ai"
@@ -2241,7 +2373,7 @@
     "dataList[id=limtochess_event_deck_title].content": {
       "pl": "Opcja {0}",
       "kr_sha256": "6fd00d80029276f1b703f95884da9db7dc9658b21b57cc9f89d4d60bf5fd2e92",
-      "en_sha256": "488348872fd0097024908e52c48a2ad54973896227c25262c6aa83070052cc34",
+      "en_sha256": "ee4a590b255f09e5d9295e339826a9f168a0819926b76d33964be45031f104df",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_effect_cost_up_tail].content": {
@@ -2289,7 +2421,7 @@
     "dataList[id=limtochess_event_effect_pack_grade_open].content": {
       "pl": "Koszt: {0} odświeżeń · Zdobądź losowy Pakiet Tier {1}",
       "kr_sha256": "7570ec2e749ade73dcad3e98f756259bd89b147bf3a247f91c6f8c387dec0659",
-      "en_sha256": "96732ab75e3823bbf1233b29705e412c30e17ddf57e511d8942642f357bbdaef",
+      "en_sha256": "dceea2ad493bf896ad81c901b360c082cb429d53a8e99e7029e5ce21dfb31dce",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_effect_pack_keyword].content": {
@@ -2313,7 +2445,7 @@
     "dataList[id=limtochess_event_effect_pack_random_grade].content": {
       "pl": "Zdobądź losowy Pakiet Tier {0}",
       "kr_sha256": "bf42fa4d4fa3362368a946a2dee8afdad1cb546ead0e9864383121014f13a822",
-      "en_sha256": "5a8056f605742a61c41113dff6d9c1f381b8d53ce2949348775e961c4d28aa3c",
+      "en_sha256": "68fbfdf4e6c0b0e6cbbf8d74b11bdfa48f8f05e3f0634ad4c22f0a35afc568ed",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_effect_pack_sync_tail].content": {
@@ -2343,7 +2475,7 @@
     "dataList[id=limtochess_event_effect_reroll_to_generic].content": {
       "pl": "Za każde {0} pozostałych odświeżeń: 1 Okruch Uniwersalny",
       "kr_sha256": "5cf194f500e36f27a87f8b665d41482fa2ce97f02536f701be59bc5fcdfae45d",
-      "en_sha256": "5f0761fbcfa90c6be7751c25fd072cca19a395e626e99ff12679ca81b0bb06d7",
+      "en_sha256": "00101a7b53429258bd8e8761f24c05becff647cdfd9416cace6d3d1317d1b7f9",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_effect_segment_boss].content": {
@@ -2353,9 +2485,9 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_event_effect_segment_pool].content": {
-      "pl": "Walki Schematu {0} będą toczyć się z wrogami z {1}",
-      "kr_sha256": "6e23707f6686ab9cc24a843a611097ef504bde56126d075d87c006a5eb030aa0",
-      "en_sha256": "53b615edddf210c4a396cca9badd00f6d6cdc174c5cba0bec36e2a6ed60e8b8b",
+      "pl": "Dodano Schemat {0}",
+      "kr_sha256": "269adcd57c877356999c8c3b1fee9a9ac03b43392e1c4839eef8f9a95c63fe0e",
+      "en_sha256": "86c85099f2380dc05319a3e424991de2906f8938093c83bf800e43e90b645749",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_effect_stage_unlock].content": {
@@ -2379,7 +2511,7 @@
     "dataList[id=limtochess_event_effect_swap_all_cost_up].content": {
       "pl": "Wymień cały skład na losowe Tożsamości\nSynchronizacja bez zmian · {0}% szans na Koszt +1",
       "kr_sha256": "fc66f71fe005d4b57441ca70efed35363c028d65d8641d8ccc05bec57ba87f93",
-      "en_sha256": "9d6d481305ef54c207e5fe687e0b4d6283725dc38fd268f3ae6e8740a0fe7376",
+      "en_sha256": "f8024a7dec37c034e139b01a170693230980dfab52998265fe12dd3c24f484fc",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_effect_swap_cost_up_pick].content": {
@@ -2463,7 +2595,7 @@
     "dataList[id=limtochess_event_hardship_stacked].content": {
       "pl": "Otrzymane Próby: {0} — {1}",
       "kr_sha256": "b032fa3eb939910cb032c1cdbf9c5707ce4b8eda88c6231dbad9712a2aed5f5b",
-      "en_sha256": "366913a4cbe55897aaa7c95206258c94bdf8cd521652600b80cb0a59dfb7f8d1",
+      "en_sha256": "06c2f4bd54b98ba08d5bfa4f3b683039ff42e129ed9b01577f448037d0890f1a",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_keyword_picked].content": {
@@ -2619,7 +2751,7 @@
     "dataList[id=limtochess_event_roster_note].content": {
       "pl": "Skład {0}/{1} — werbunek zastąpi 1 Tożsamość ze składu",
       "kr_sha256": "7838de24dd1bc461dcd550f2a4e7a6a972c3901b44e70b012d314c07071dcac5",
-      "en_sha256": "23a46b25d8c171236e37626fc97c68c68d2edd40b28e184f77bba65e53c9ee80",
+      "en_sha256": "5e05ff0b33651d02b92ed1e6bdd6f0fd466f40c78d29349141649e3605e4de66",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_skip_short].content": {
@@ -2739,7 +2871,7 @@
     "dataList[id=limtochess_final_count].content": {
       "pl": "{0}<color=#a16a3b>/{1}</color>",
       "kr_sha256": "2e5ed94ed044858cf5c05d7b5c5740039b06b108a6cab034d01cdef8c3184a8d",
-      "en_sha256": "4d792247a2ff79b525f34d41dbc180aba1e1707e5067e38d133ccdb3b0140999",
+      "en_sha256": "2e5ed94ed044858cf5c05d7b5c5740039b06b108a6cab034d01cdef8c3184a8d",
       "origin": "ai"
     },
     "dataList[id=limtochess_final_damage_head].content": {
@@ -2751,7 +2883,7 @@
     "dataList[id=limtochess_final_damage_row].content": {
       "pl": "Zadane obrażenia {0} ({1}%) · Otrzymane obrażenia {2} · Pokonani {3} · Występy {4}",
       "kr_sha256": "a37ebffed55caf30022c1a6f55b84c051fe3eaf76467e51635aca04dde650d68",
-      "en_sha256": "fcbbe9730ad29c7bb64fec4c3d172fc63315dd65c391bc94868ad3ab1eab3605",
+      "en_sha256": "0b4d522eb4b2dafeac81c8741e32fcdf8f3132a0bdb0af009f5d9fa481e02ab6",
       "origin": "ai"
     },
     "dataList[id=limtochess_final_damage_row_deaths].content": {
@@ -2805,7 +2937,7 @@
     "dataList[id=limtochess_final_generic_shards].content": {
       "pl": "Liczba Okruchów Uniwersalnych",
       "kr_sha256": "1f2ac5f8bfa9d2e56310afe83e94eaedf16773126a7d467ae0dc5248b2cc0376",
-      "en_sha256": "884e7e4f446f97ed7d935f659941f9ec2779c915017bb75a090f42da6ad35a24",
+      "en_sha256": "f22e465a90824030efd0d6fc8afe8d415bb69012d69b81a46c57cbc29bb08ca4",
       "origin": "ai"
     },
     "dataList[id=limtochess_final_gift_enhance].content": {
@@ -2979,13 +3111,13 @@
     "dataList[id=limtochess_gauge_cycle_state_extended].content": {
       "pl": "Tury wspólne wydłużone",
       "kr_sha256": "62d50b272bc8df29d11d566cb0cd32989934f751843f9d267b1cf5a94e7c1c52",
-      "en_sha256": "d9ba577f00910fc4682a6440ff94ec69627d2fa6cbfcb6ad34125e5e05165b33",
+      "en_sha256": "5d818cd36d94687bc8fff1af6acdfb04d33296b6a1126eb97ee7c1c9bda5be7d",
       "origin": "ai"
     },
     "dataList[id=limtochess_gauge_onesided].content": {
       "pl": "Atak bez oporu",
       "kr_sha256": "cf29cf5ab984a3fdb8259a82418dd6ea230e80d5241dfaa6f6436196bd278df9",
-      "en_sha256": "de6da7acb7b15129540fc7f003b9c2b5bcde734d465a7c4b1091edb94d63f080",
+      "en_sha256": "0022bf0af93b4fa547bd5a2a882c9525efea1a8229cdfa7d70db8cf316a6b585",
       "origin": "ai"
     },
     "dataList[id=limtochess_gauge_skill_tier].content": {
@@ -2995,7 +3127,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_giftstatus_title].content": {
-      "pl": "Stan Darów E.G.O",
+      "pl": "Stan E.G.O Gift",
       "kr_sha256": "82f36000bd8639c30083097ab1dcdd10243c2a3c0ff60a80c7c2fe722fecf726",
       "en_sha256": "4b245fde39c1b7d515715c5c57aef1ca4d204998f68bbeb7da7c38b77ccb9e50",
       "origin": "ai"
@@ -3049,19 +3181,19 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_hud_penalty_target_all].content": {
-      "pl": "Wypaczenie Schematu dotyczy wszystkich walk tego Schematu.",
+      "pl": "Zniekształcenie Schematu dotyczy wszystkich walk tego Schematu.",
       "kr_sha256": "d510a55347bb733b4478185cbb9a571787da2bfe29a1f2c4b784eba6493c9811",
       "en_sha256": "9cfa4d7b21ab6c9a28ec5291f46777560138ac933854d7844ee1eb478b4f867d",
       "origin": "ai"
     },
     "dataList[id=limtochess_hud_penalty_target_boss].content": {
-      "pl": "Wypaczenie Schematu dotyczy walki z bossem tego Schematu.",
+      "pl": "Zniekształcenie Schematu dotyczy walki z bossem tego Schematu.",
       "kr_sha256": "42363e95d7ed6a6badf2ffdd8643e4a0c373585ac4f9435c9eff8e7089e61353",
       "en_sha256": "61bc1391ae176a6fde4344192f72eb36ccb4c29417d320449ff471c2ea4bd83c",
       "origin": "ai"
     },
     "dataList[id=limtochess_hud_segment_penalty].content": {
-      "pl": "Wypaczenie Schematu: {0}",
+      "pl": "Zniekształcenie Schematu: {0}",
       "kr_sha256": "c3d8016fca0887d7d155347fe20807ac3667537df241587c598932f9a9996486",
       "en_sha256": "a2d23c1969b0a1aedec585930903fca5eb1ef14f39581c092e7650ba52aaf27c",
       "origin": "ai"
@@ -3192,6 +3324,12 @@
       "en_sha256": "ddcd2779294a61f056090b2bbc47444816ff791ed0cf9ec295821e82a384ef81",
       "origin": "ai"
     },
+    "dataList[id=limtochess_ink_pass_tab_mission].content": {
+      "pl": "Osiągnięcia",
+      "kr_sha256": "59f92b9d7532912616e176d24f79da08354806f0795d0ea17e49078364244a7c",
+      "en_sha256": "74cf2bc63fe122206c82cecc1b3f31a100d5d4aaca6e12682590271276fb4691",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_ink_pass_tab_mission_progress].content": {
       "pl": "Osiągnięcia {0}%",
       "kr_sha256": "4a62e35b44cb3abc9d7652d639e72f46c658b3e4793b5a74d290a5d89bcb0704",
@@ -3288,12 +3426,6 @@
       "en_sha256": "788bb1d3edaeb17d3838806ef6a6c959e33fbbe7b681e986b90f6591a5b2594f",
       "origin": "ai"
     },
-    "dataList[id=limtochess_map_elite_conversion_warning].content": {
-      "pl": "(※ Od 3. nadmiarowego rzutu wszystkie pozostałe Zwykłe Starcia tego Schematu zamieniają się w Walki Elitarne.)",
-      "kr_sha256": "d03f3d8c477c83209771c671a461b1827a684de7ca6f73fad5849be580e274b3",
-      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "origin": "ai"
-    },
     "dataList[id=limtochess_map_extra_move_steps].content": {
       "pl": "Rzuty dodatkowe",
       "kr_sha256": "c1eda9da2eae42ac80c9e0c911ea9cc48c74017fd5024a30f8ee935ab0af2940",
@@ -3301,9 +3433,15 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_map_extra_roll_warning].content": {
-      "pl": "Nadmiarowe rzuty wywołują Wypaczenie Schematu",
+      "pl": "Nadmiarowe rzuty wywołują Zniekształcenie Schematu",
       "kr_sha256": "f90ae586cc3ab3e297b9f461dcbba0f8e2d3814429a2df05048c567ded23cd4e",
-      "en_sha256": "ea5cb6ecf44d44eaba26a663c2b6273cabb0ff9ba4a6379477277819acc69c3c",
+      "en_sha256": "eaa9adefea76127cd0148bef65f25d5298686812f58fd44ade6045dfcd32e260",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_map_hardship_run_notice].content": {
+      "pl": "※ Próby dotyczą wszystkich walk w tym podejściu do Konstrukcji Schematów.",
+      "kr_sha256": "2bb1ba930b11da3939b62ae71b5885225058aaa45ce8caf21d2d5ad2db3fd7a1",
+      "en_sha256": "b698b3aa12d1c648a8ebb7cbfc2b5572f33e188ded0441f64f33a0ada1b82f47",
       "origin": "ai"
     },
     "dataList[id=limtochess_map_legend_boss].content": {
@@ -3340,6 +3478,18 @@
       "pl": "Legenda",
       "kr_sha256": "96b68d6b8f83c0f2236a6d4ce1cd72c8ed180bbfd7dc9720abed26454c2fc832",
       "en_sha256": "7482e374b5bddc0a48ea3b3430de633b7938e3045e64aebca2574a50a53a5719",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_map_levelup_card_gain].content": {
+      "pl": "Poz. +{0}",
+      "kr_sha256": "420cacf25e780743a390cd271667e95d9105bc1acbdd7808f19f8bcaa1066674",
+      "en_sha256": "420cacf25e780743a390cd271667e95d9105bc1acbdd7808f19f8bcaa1066674",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_map_levelup_title].content": {
+      "pl": "AWANS",
+      "kr_sha256": "ec89a5737cd9d82fe27310a0ce07360274a939becff3dae47231586b74616958",
+      "en_sha256": "ec89a5737cd9d82fe27310a0ce07360274a939becff3dae47231586b74616958",
       "origin": "ai"
     },
     "dataList[id=limtochess_map_roster_standby].content": {
@@ -3387,7 +3537,43 @@
     "dataList[id=limtochess_map_unreachable_room].content": {
       "pl": "Nie można się tam udać. Ta Reprezentacja jest zbyt daleko.",
       "kr_sha256": "3bbca926c4128a5cfd4cc666ad8c22e7ef1794c4805bf630dcac1f87ec719526",
-      "en_sha256": "b44e32060a3da5d3b7efb2d0edf2b2b7fa71e436adde8cfa2508ff6140571ff0",
+      "en_sha256": "7bd67f0514c734ac19872bfcb43540a4b8966ef0ba0b466cd58ddda0a5b87a96",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_mission_category_title_SCHEMA_CRAFT_BOSS].content": {
+      "pl": "Bossowie",
+      "kr_sha256": "031bf95933a4931cb8a6db4a98487adab6a7a88508872a3bd5f061b972ea0876",
+      "en_sha256": "addb8394e9ecb296ca2c7617edfc5f1c5c819500bd17112bd502f4db14b362b8",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR].content": {
+      "pl": "Ukończenia",
+      "kr_sha256": "34d2fe4296c1f03767eeeb6d3714cf7d827973b0da873a4f5c65cf1614fe1c41",
+      "en_sha256": "4a29e5ed67a5558e659722feba3be891adb7c0637d274041989e9d50356724f2",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION].content": {
+      "pl": "Kompletność",
+      "kr_sha256": "8c5bd50cb06f74a96187e961727aa442f6065f954e5e6ce9e10d75547fd84ebe",
+      "en_sha256": "1d4697453d9c1619ce8fb652edc7265693f840ba4de1f3d749fbd726c660f423",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_mission_category_title_SCHEMA_CRAFT_DECK].content": {
+      "pl": "Skład drużyny",
+      "kr_sha256": "ea9d343f8c45a24bf41a61c95d383c953253e187705697cbeeccbe4c347956ec",
+      "en_sha256": "7455d4640a6d1d6debfd0524af90d48d2f2c7981e52b67a2295f600e1ee35043",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING].content": {
+      "pl": "Konstrukcja",
+      "kr_sha256": "3ea4a9b415de4f8426caed9a69a9ed328198d814dcbad7f8531c55c8c5c69e93",
+      "en_sha256": "000b821603b6642608a49169b354e5bd95c66163c7ffc56cd20bcf1d480ecefd",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP].content": {
+      "pl": "Próby",
+      "kr_sha256": "2bff82607d4e1b26659e34edf73e8b92f5185ba37678fc51a4d9168c64aa3411",
+      "en_sha256": "4df5b65f6b1c7b8936dfc68b9a48ef4b5e1071cc58368818b6bd5c44cabc6396",
       "origin": "ai"
     },
     "dataList[id=limtochess_mode_name].content": {
@@ -3501,7 +3687,7 @@
     "dataList[id=limtochess_notice_roster_cap_up].content": {
       "pl": "Maksymalny rozmiar składu wzrósł z {0} do {1}.",
       "kr_sha256": "6f271f958232d119e68d34e11a9c55998f8d328232c9c11c2ec0fd0baf60e7a8",
-      "en_sha256": "fa355acfa568d7b03539fb6e79a7f60046a595694609fcc4db8d7df66cd4146a",
+      "en_sha256": "9f99e9acc10652328ae4f83a0ed8545bcc8225f4559814cdda26e9169ac5b31f",
       "origin": "ai"
     },
     "dataList[id=limtochess_notice_run_in_progress].content": {
@@ -3531,7 +3717,7 @@
     "dataList[id=limtochess_option_retry_left].content": {
       "pl": "Pozostałe ponowienia: {0}",
       "kr_sha256": "0eb90561b15dd3ddb052accd1ab970253657a6df7db7a7a46448bdeb177b2d5a",
-      "en_sha256": "e7715335bceb77861c78ecf79e176ce9645d9dcb961fe1d0546137a7388c2f48",
+      "en_sha256": "002b228fd994353c9f208845c29b995621276d9643b8c917548b78b9748d8bd4",
       "origin": "ai"
     },
     "dataList[id=limtochess_pack_cost].content": {
@@ -3645,7 +3831,7 @@
     "dataList[id=limtochess_packselect_confirm_count].content": {
       "pl": "{0}/{1}",
       "kr_sha256": "cca770ce6397400c6aafac0afd746ccc490210390d1c998a48d4d1148978eb6d",
-      "en_sha256": "9b89da6b26e87007d6884804dd47f36edfe08ed6085d9c48469a614447fcc5ff",
+      "en_sha256": "cca770ce6397400c6aafac0afd746ccc490210390d1c998a48d4d1148978eb6d",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_confirm_preview].content": {
@@ -3709,7 +3895,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_ego_tier].content": {
-      "pl": "Stopień Splotu Nici {0}",
+      "pl": "Stopień Interpretacji Anomalii {0}",
       "kr_sha256": "1096588dcd404edeb81ccd7db8accf79e3c5b696cc162ed609bbe3b10ce0cba3",
       "en_sha256": "68ef20b7a3f64f216cf1406230aaace00acf5990a2793e66905b7f5856560a97",
       "origin": "ai"
@@ -3879,25 +4065,31 @@
     "dataList[id=limtochess_packselect_summary_ego_equip].content": {
       "pl": "Wyposaż {0} E.G.O",
       "kr_sha256": "c13e336ecb1f1932fd1e4a77ba9d58cd819920ef3570d7dbf1029ad268670d61",
-      "en_sha256": "d3bad643aaf6cbfc35a0ed6efd7bfc5adba19043af587c17677bcfe8cdd0ccf1",
+      "en_sha256": "62ec4ffb409b87e13c9dbd7c25c6b5aff2e83e1dd84678d453d87fc3772a8ed8",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_summary_ego_keep].content": {
       "pl": "Schowaj {0} E.G.O",
       "kr_sha256": "0fd8ae9a9b8aa65cf020883249f4b9d843faca3420fbcea1b7d8f779615381f3",
-      "en_sha256": "fabb3ab5950bec926548d572b04614719173a5a17dc9310c07b74cbdebc2cf42",
+      "en_sha256": "3668b95c512bc85af251513b5b728b053ba38d98d7701fab05e3750fdd7eb11d",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_summary_ego_replace].content": {
       "pl": "Wymiana {0} E.G.O",
       "kr_sha256": "2a88515a75ae469f97964b01765da42ea2a1d265415fa022c76ce5b4ed0bb3ad",
-      "en_sha256": "ce55cbb01543a07237acda98129aa31d04b9df6e7ced6bfe897676d3e886d5be",
+      "en_sha256": "bf268ef8cab706626960635fb7ab3514eddc91d9ac259925403881d85f383214",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_summary_fragment].content": {
       "pl": "Okruchy {0} zdobyte ({1} z {2} Okruchów wymaganych do Synchronizacji)",
       "kr_sha256": "a4778f7ee2bc6bae18d8c7c8a9515e0affe6b4a142064ea91ac26dd1130234a1",
-      "en_sha256": "84ce112f259e6384b624228d9b1f808af200d911a4b021d3e448f0087f61b9ae",
+      "en_sha256": "d66d6f3331209bb39fbc5674108c4e4fd43092a5b3c690653d967ddaa9a0db29",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_summary_fragment_gain].content": {
+      "pl": "{0} — Okruchy +{1} ({2}/{3})",
+      "kr_sha256": "7de4d13df0e060f76135cff8cc2aad57b9d336b845efae094229be30c691b5a2",
+      "en_sha256": "63621f82455ae213a471586cc4c11447f8f6c08ed37a7864c819271ad33e6f3b",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_summary_fragment_generic].content": {
@@ -3910,6 +4102,30 @@
       "pl": "Zdobądź {1} Okruch(y) {0}",
       "kr_sha256": "67a4f312ad926470b0c9f569b7a30135c284c825e9d3435c2a21b5245cccd867",
       "en_sha256": "19356de889f780222bd7f75b56aa34ad9a547cd8c370c0a229c073f3f0701d68",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_summary_fragment_keep_gain].content": {
+      "pl": "{0} — Okruchy +{1} (w zapasie: {2})",
+      "kr_sha256": "2448ea18e67b62da26a805b20f1a760f824a2e8fbf5191c2cdc4e890a6245922",
+      "en_sha256": "4aa161a84b82085bb8472d44e1c2c1f5e17cf5e8ffcad8c579b464b2fe830061",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_summary_fragment_synccap].content": {
+      "pl": "{0} — Okruchy +{1} → Synchronizacja {2}",
+      "kr_sha256": "294a4dac2aeba1be3df19e613da1a8bf1faa57fa9625dbdf9e42dc5f4bc9ec1a",
+      "en_sha256": "e565d15a0115e24db866691d9beec9603f8062fc615cb83a45c12b62729db115",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_summary_fragment_synccap_generic].content": {
+      "pl": "{0} — Okruchy +{1} → Synchronizacja {2} · Okruchy Uniwersalne +{3}",
+      "kr_sha256": "b9006d07ff19ad0933bbe0c047db9cc5a696889363e78edb5271319972d58bfc",
+      "en_sha256": "a9987b438b1cbca97c06a02251e444b80fe4c50151f049e3e57e1a2c675901ba",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_summary_fragment_syncup].content": {
+      "pl": "{0} — Okruchy +{1} → Synchronizacja {2} ({3}/{4})",
+      "kr_sha256": "7e93475546e067b13a2245e91994063d1ae30d108cc9a2ee43fb59ec03ed89ef",
+      "en_sha256": "f86f81afda57661dc56e3c7edc45fce9e6e2b8f441efd0bc9f6b549c7112c7b2",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_summary_none].content": {
@@ -3927,7 +4143,7 @@
     "dataList[id=limtochess_packselect_summary_replace].content": {
       "pl": "Zamień Tożsamość {0}",
       "kr_sha256": "e226e0a5cb6390ea2a2084230f992bd6ff0ce6613215197c85909ef30719530e",
-      "en_sha256": "5849791e6b8398409631ee2f6c65da92c0d6671006651c62f0675634aa047b67",
+      "en_sha256": "cad510d8b2982221346b69c3ced4d2e6790c6a74730c5a8e047dc053adeead0a",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_summary_syncup].content": {
@@ -3945,7 +4161,7 @@
     "dataList[id=limtochess_packselect_swap_cost].content": {
       "pl": "Wymiana Pakietu · zużywa {0} odnowień",
       "kr_sha256": "cc914110efd1591fa98e1f5d8b901d1b218f7629c95136c83341e6987654554e",
-      "en_sha256": "cde547f53c5fc39011b726e0b76f9423db55b13f922e04f3db67af8f4fb373d6",
+      "en_sha256": "cd295a924705d19bd9714e5e4f77120b92c12ed97090580fdd1aa456da78be46",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_swap_done].content": {
@@ -3990,6 +4206,18 @@
       "en_sha256": "148b8c3e077ed024f5193a0aa9856528038faf437510f0a4cb1ea00b18670249",
       "origin": "ai"
     },
+    "dataList[id=limtochess_packselect_toggle_fragment_count].content": {
+      "pl": "Okruchy +{0}",
+      "kr_sha256": "979db7b4eefefca8fc686729edc75dcc7c085a3bbcb764a2f62d9cf2d0a98a37",
+      "en_sha256": "7234ae5f65c80e8bdaeb576e8f4319771aca23f5965e42172524c6ce09d4e1fe",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_toggle_fragment_generic_count].content": {
+      "pl": "Okruchy Uniwersalne +{0}",
+      "kr_sha256": "013997766ec2a15f78908db40a1ae58669d0f0221927ff2badfe849a082a8cde",
+      "en_sha256": "04ba80e301a213bdac47bc6de1325d8bf5cb655ad51bd16a6ec13ec4ba02baec",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_packselect_toggle_recruit].content": {
       "pl": "Skład drużyny",
       "kr_sha256": "ea9d343f8c45a24bf41a61c95d383c953253e187705697cbeeccbe4c347956ec",
@@ -4011,7 +4239,7 @@
     "dataList[id=limtochess_packselect_toggle_replace_identity].content": {
       "pl": "Wymiana Tożsamości",
       "kr_sha256": "4ef4cf953d7833332895e2e3d1e90fafaa534bfc45b46652200a6270635931c5",
-      "en_sha256": "71061033d2c7425061a74bdf78081656e9068753755f777a782eed6d659a9393",
+      "en_sha256": "a0b9f832bb1c8a49fe451a29c53728e0e254d9089b8adc75cf082c746bd2d491",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_toggle_syncup].content": {
@@ -4081,19 +4309,19 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_part_focus_6011_pole].content": {
-      "pl": "Atakuj najpierw Telepole",
+      "pl": "Atakuj najpierw Słup Telegraficzny",
       "kr_sha256": "fdc8a5caed5aea6a403d0529bbc3f334e3dc672c4f3d4ebfa966284d401a4a7b",
       "en_sha256": "64a1b002921e48494120af5ccb0b0166a2a96355f2b6edcab1e858574be57e6d",
       "origin": "ai"
     },
     "dataList[id=limtochess_part_focus_6011_pole_broken].content": {
-      "pl": "Zniszczono Telepole",
+      "pl": "Zniszczono Słup Telegraficzny",
       "kr_sha256": "9d31f583d953056c3456c12b47914b1ef79ea2a23332de2bfbf25d1f53a4e5bd",
       "en_sha256": "b7c8d7471fa8d8bfda7887fc34a54028cfad2d34b5da63a1e9fd3731212e312b",
       "origin": "ai"
     },
     "dataList[id=limtochess_part_focus_6011_pole_failed].content": {
-      "pl": "Nie zniszczono Telepole",
+      "pl": "Nie zniszczono Słupa Telegraficznego",
       "kr_sha256": "48963dc7a505e45ddf18e83ab0abb1652e964d729624cc5eaed286b61a776e3f",
       "en_sha256": "44855427b272be8c8a674bc09e7e1caac7bd8b6de02a2e8424dcc4f175479ce3",
       "origin": "ai"
@@ -4140,6 +4368,18 @@
       "en_sha256": "177fd547e13732ad1d524e8f9ef63053fedf9a87bef70196aa92ba05e96327e4",
       "origin": "ai"
     },
+    "dataList[id=limtochess_report_attempt_no].content": {
+      "pl": "#{0}",
+      "kr_sha256": "5be320aaffc591570f458aa72154b6eb60a8300892559820172cbb9f2902e2b3",
+      "en_sha256": "5be320aaffc591570f458aa72154b6eb60a8300892559820172cbb9f2902e2b3",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_report_attempt_title].content": {
+      "pl": "Ponowienie",
+      "kr_sha256": "1d9e7fda2b3ac5d5bdc415a9f4e3170adce6efee0017d1ea6e7278cbc4a338c2",
+      "en_sha256": "942087cc2d41e01304b7195558d093d10c72af8e838c7556d6a02d471ee71852",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_report_axis_round].content": {
       "pl": "T{0}",
       "kr_sha256": "02f7ca1a13dcc0ffcfc8318d66036631002318f772284fcecd84c101db4830d6",
@@ -4183,7 +4423,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_report_detail_ally_death].content": {
-      "pl": "Śmierć Sojusznika",
+      "pl": "Śmierć sojusznika",
       "kr_sha256": "799f5b4441c724a22ba095d2d03a9467f2ec24c625c3f7e78b1ec6922d00f72a",
       "en_sha256": "eebaab5b4f511d3e29fd9ffa54b4dd988c5b1b4fe5284777db47909464c4d2a5",
       "origin": "ai"
@@ -4269,7 +4509,7 @@
     "dataList[id=limtochess_report_p0_death_more].content": {
       "pl": "{0} i {1} innych",
       "kr_sha256": "580dcfdbddc5f7721eda1bf31f3ffaaa4e8770d91677b72858b16c2c8b7805da",
-      "en_sha256": "bfe83cf055e18345a476d88911a70a070826ba60f1d31f4dc146f2cf5530cd09",
+      "en_sha256": "c6739c4d90ac85bd3bceeaa0ac8f224fc8eb0015c998e9a4c61dc3bcb6c93707",
       "origin": "ai"
     },
     "dataList[id=limtochess_report_p0_death_noskill].content": {
@@ -4287,7 +4527,7 @@
     "dataList[id=limtochess_report_retry_button].content": {
       "pl": "Ponów (pozostało: <color=#6F87FF>{2}</color>)",
       "kr_sha256": "be0bcec7a38247974bd7ca1aba4190411d07a1c3e1cb551ee141e4505ffa13c4",
-      "en_sha256": "ca50801a37c6d7168632193e2df7d03d66985e1d6645eeb2fac85b55d23b17a5",
+      "en_sha256": "cc1db3ab2b42f514e5d8e5e2fe527ec844be92f043b403eb2a769edc6860a1e5",
       "origin": "ai"
     },
     "dataList[id=limtochess_report_retry_button_unlimited].content": {
@@ -4402,6 +4642,36 @@
       "pl": "Trafione <color=#FF6B5E>Słabe</color>·<color=#6FB2FF>Odporności</color>",
       "kr_sha256": "172a47c0266eed720b797c11a83a698dd9787d286b57b4461c80651e7989b5ff",
       "en_sha256": "0ebc2fe37bd6001f417210b8868cf1f4edfceed21a8e1c1d97e06c67bde4754f",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rerollrate_desc].content": {
+      "pl": "Po odświeżeniu kart Tożsamości · E.G.O pojawiają się z poniższymi szansami.\nSzanse są zaokrąglone w dół do 2. miejsca po przecinku; faktyczna suma szans wynosi 100%.",
+      "kr_sha256": "9a11e31843073353022ebab7be94a83ca868a7a292d2f07c6066e987067f1abf",
+      "en_sha256": "526eaae71db1029cd743c103865dbc18811ac54e5c32b26c63e4584d6174d5c9",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rerollrate_head_cost].content": {
+      "pl": "Koszt Tożsamości",
+      "kr_sha256": "6b2efa1057b1f246bed2090a15bf2ca4ee93686ffc3849fa765b0d0743545276",
+      "en_sha256": "5d62d7708376cbba825b5634f1c99ea029f0d3aeba89739dcd8fd0e221f3d977",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rerollrate_head_ego].content": {
+      "pl": "Ranga E.G.O",
+      "kr_sha256": "21611a1911068aa128bd24d3e97aca86b5eb142d5294a44bbaa9e78f38d3d48e",
+      "en_sha256": "a7e9c3a73ba160d214bee05cf23eb2bcd7af733b9c997d8c0128d5f5503d8822",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rerollrate_head_rate].content": {
+      "pl": "Szansa",
+      "kr_sha256": "bf7f08b3cb54dc63d51fbb81d598f1473bc7c6daee81f1098336085cc61ce9fe",
+      "en_sha256": "54dd2169ecf0b3304c4f4110adb6a85e13771e225a44bfaf19e5e5e74967ac28",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rerollrate_title].content": {
+      "pl": "Szanse odświeżenia",
+      "kr_sha256": "35a3cc549e9a8ebc474f191f96de1046ebf2381766aaf2db4716b6bcf9d1f067",
+      "en_sha256": "2762486d40eefcdc1442e89a9afa3e534d3c82382a72f80afa81b2de93a51fa0",
       "origin": "ai"
     },
     "dataList[id=limtochess_rest_empty].content": {
@@ -4599,7 +4869,7 @@
     "dataList[id=limtochess_reward_why_generic_cost].content": {
       "pl": "Synchronizacja {0} · potrzeba {1} Okruchów Uniwersalnych",
       "kr_sha256": "105c28d3afa0a85d962cc6e6a1879635b8f1af82978168ec2816455051407530",
-      "en_sha256": "3c4a91773ab0afd383dd32ab2e1389d4f5dea81440c5eefc2679d12cd3968ffd",
+      "en_sha256": "5b44c2cd0de1ba8c0381b25118aa47e3bd73a3776ad7e6132c441141b42f3b38",
       "origin": "ai"
     },
     "dataList[id=limtochess_reward_why_generic_max].content": {
@@ -4639,7 +4909,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_roll_penalty_count].content": {
-      "pl": "Wypaczenia Schematu: {0}",
+      "pl": "Zniekształcenia Schematu: {0}",
       "kr_sha256": "a2762293d169ed98f430f032fb5e2012a14365b42b9ba85ded0c9c6eddc05d77",
       "en_sha256": "028aea3d4ba0674bfc65dde875c5ce7b74c42f9fb71945e75991106465f2e373",
       "origin": "ai"
@@ -4693,7 +4963,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_roll_penalty_next].content": {
-      "pl": "1 losowe Wypaczenie (z {0})",
+      "pl": "1 losowe Zniekształcenie (z {0})",
       "kr_sha256": "4ecbafdc64c8e95c71c00ccb379bccf0025322e4fa74a5c55a8debff017a8a52",
       "en_sha256": "a7e73b8c494c7463924d3032b9499b5161865c398e5f2295d9570100af86244d",
       "origin": "ai"
@@ -4705,7 +4975,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_roll_penalty_title].content": {
-      "pl": "Wypaczenie Schematu",
+      "pl": "Zniekształcenie Schematu",
       "kr_sha256": "1e0d747167af12e4f7dd2c3d353e33252874aabecb891b11119242643925005b",
       "en_sha256": "746528cab56aa8d12b19cf10fafe715ea825f52d0fbdc4faab6436b7f241bdb1",
       "origin": "ai"
@@ -4791,7 +5061,7 @@
     "dataList[id=limtochess_roominfo_bonus_mp_risk].content": {
       "pl": "Ryzyko utraty Poczytalności -{0} (działa przy wejściu do pokoju)",
       "kr_sha256": "444ba8b2a6f31179a96f4954386144fa2fef2f362f9c3fa3480559c8370d30f3",
-      "en_sha256": "a7df585c920e95124180f14dbe25c22fa429a6623c187eee5852627b8f853a90",
+      "en_sha256": "107415004aa574b44025919431bc5aba186c8fe2f83f2f1f2a23cf875c4e6dab",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_bonus_none].content": {
@@ -4809,49 +5079,49 @@
     "dataList[id=limtochess_roominfo_choice_1].content": {
       "pl": "Opcja 1",
       "kr_sha256": "493dc8e6b05226f5ab448841e359a4af84e00025597eef613677ba2ed30664b5",
-      "en_sha256": "fae2db093e1dd31042e8ab9427e8673a70c43f4bc519235d9a232efad60769aa",
+      "en_sha256": "90d9f00e1b8ededf57fe4d78244c6ce135bc33dbe84526123291933be6b3d84d",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_choice_2].content": {
       "pl": "Opcja 2",
       "kr_sha256": "0e2eb3a98cc1c0641ca8da1f1163151bf1bab8a55354ca76b12d7ca5fb5ddb85",
-      "en_sha256": "206b16770f1f7a6eeab74786ad3c033beb3aa0e0ec4943f39890fd528c54e445",
+      "en_sha256": "5826a49f25f6ee19707ac0a57a28c717277530426a37a408d92eea48c9684480",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_choice_3].content": {
       "pl": "Opcja 3",
       "kr_sha256": "38f8b4afa1be8e2b894518cd0da2f348586a11d0a6deea53274ba2c195a67b76",
-      "en_sha256": "55d63781de0ecc02c4188b2e689af9621f56d381f9494bd88343a2bf50d5ba2a",
+      "en_sha256": "b1789a9a383edb11ff6a1f6547d298b51398306041d2c3277c1618df59429e2e",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_choice_4].content": {
       "pl": "Opcja 4",
       "kr_sha256": "5d12005c959114d69570c927d9e1b27d8ca611f8e377eea53541259025304d8f",
-      "en_sha256": "a1fbe409625f1e3e490b0ef29f54833e18c7bc408f8dcc6324d241de15c52e1e",
+      "en_sha256": "89a3a9a2ce1eb6624d1e3fd48857f179596aa038a3631753053ef56270e538e2",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_choice_5].content": {
       "pl": "Opcja 5",
       "kr_sha256": "778ee5277f158ae2e4ca109e0d8e140607c3d71df2b5bdb81db32570d8a8de9a",
-      "en_sha256": "fcd9ff3c0ad9d7c95b5b545cc966ca1a9b27785de9d9fe7e45364e4286df6476",
+      "en_sha256": "055faff209d26813e6ee90844d358701392a3851808e4da0f57da60bbad7c405",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_choice_6].content": {
       "pl": "Opcja 6",
       "kr_sha256": "d56e7e6e30f7abf09a01ab8293e0c54c376ffecfe43ba392b9cd523942699a0b",
-      "en_sha256": "8bb87e4c8f60b507f8309165bfa62d1f58f5cc419d84ff2f7b78f88ec3602467",
+      "en_sha256": "71f257b07069c83f931ec6a0311c416742effe448b0d2e574adafee53984f382",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_choice_7].content": {
       "pl": "Opcja 7",
       "kr_sha256": "93abd53b77418b273c9e7a7d5c076b632e0ec4cafdd7ffe1f8d12282a8916edd",
-      "en_sha256": "a944c5069f0b12f594e01882c1f452af7264c713723af39d394c83bfefcb3ab5",
+      "en_sha256": "aa5f0eb37562d719f226b73b02232d571e0cef9ed13b908f4af45c5209b10769",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_choice_8].content": {
       "pl": "Opcja 8",
       "kr_sha256": "92c113cbb0ab42c20ce0421723d7cc5df79eb565e1fdcfbd04463b6a801eaf7e",
-      "en_sha256": "6db039ea850b5df8ff12933a732640777a8fedfd36aa1a16bf2f29abe9b2cf0e",
+      "en_sha256": "bf9bc62bd5822a78844e4304ac29aa2bc047dc05401a4eae3ad5b0be75bcf7fa",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_choice_option].content": {
@@ -5013,7 +5283,7 @@
     "dataList[id=limtochess_roominfo_list_event_skip].content": {
       "pl": "Wyjście bez wyboru oznacza brak efektów i brak prób",
       "kr_sha256": "51e137a7fde0d3affdaad4188f43d1832ac6a2c71449a235a242dc842cde4a28",
-      "en_sha256": "bd7e4d9676923a1db4a3a31d31a12638917e63c46a2724bcfb58e5781765a4a6",
+      "en_sha256": "f9b35522bbe1551fc01a8b2f1e6baa07ea5eaa2bb65aa68b6d939cf11a4ecf36",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_list_event_skip_head].content": {
@@ -5079,7 +5349,7 @@
     "dataList[id=limtochess_roominfo_merit_elite].content": {
       "pl": "Wybierz 1 nagrodę elit (Wymiana Tożsamości/E.G.O, Skład albo Synchronizacja)",
       "kr_sha256": "b429385517e1a601efdac276dc81f268335d0b393efecdf0fdb53036bd277b31",
-      "en_sha256": "fcb332e005581945581c7c8fb4ab35eb6a9338a3f2f324e1cc070a9254cfd575",
+      "en_sha256": "599f8e2e466ca7da15916c31ed5b6a13a424d8d0da20b70671383531cd970f94",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_merit_level].content": {
@@ -5146,6 +5416,18 @@
       "pl": "Tier {0} {1}",
       "kr_sha256": "44cd5ded50784a964f757cbfb99e9aefd2e9ceff8d2b3a2f44f21025732082f6",
       "en_sha256": "9427c27d2e185077f11737814653c0104526362b6d9d4aeca6e7410300ac36b4",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_roominfo_retry_count].content": {
+      "pl": "{0}/{1}",
+      "kr_sha256": "cca770ce6397400c6aafac0afd746ccc490210390d1c998a48d4d1148978eb6d",
+      "en_sha256": "cca770ce6397400c6aafac0afd746ccc490210390d1c998a48d4d1148978eb6d",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_roominfo_retry_label].content": {
+      "pl": "Ponowienia",
+      "kr_sha256": "ee4d23f9c6e0a6cde4c2dc331113f2926b1896f0d828cb9cecbbfb3fb037387e",
+      "en_sha256": "ef21130cc848a5f67d6504d8f6baaff2e5e53ae899fba1496e30ac76a74198d3",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_section_packs].content": {
@@ -5521,7 +5803,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_black_beast_horse_family_ga].content": {
-      "pl": "Wataha Heishou - Adept Gałęzi Wu Yi Sang + Kandydatka na Głowę Rodu Ishmael",
+      "pl": "Wataha Heishou - Przodownik Gałęzi Wu Yi Sang + Kandydatka na Głowę Rodu Ishmael",
       "kr_sha256": "2f1ba141d77ffb102d39a71e6df9364b403ec7c50da6914e7cf2c5eb76d2ba2c",
       "en_sha256": "8bddef79bca28b0cd5a0c9464a7068de38ac69ff0ae568b9db6c694b066e3cf3",
       "origin": "ai"
@@ -5551,7 +5833,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_dawn_office].content": {
-      "pl": "Biuro Świtu",
+      "pl": "Biuro Jutrzenka",
       "kr_sha256": "66f216aa28436977b6d6a4b78f286d88d47a112721d1e6b08136862968a74980",
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe",
       "origin": "ai"
@@ -5575,13 +5857,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_gyeongmyeol_gyeongoe].content": {
-      "pl": "Pogarda, Trwoga",
+      "pl": "Pogarda, Bojaźń",
       "kr_sha256": "274e88b86e118ec50985e9aa8ad8bf34358d98aa9aa4407b67e4ce10479ff54f",
       "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_hongyeomsal].content": {
-      "pl": "Gwiazda Żarzącego Kwiatu",
+      "pl": "Gwiazda Płomiennego Kwiatu",
       "kr_sha256": "2651d604286cf6150e7ccaf544b332b6d1997bf773cac85626ea644717203fa0",
       "en_sha256": "b93de2c76947fc39f60fe4d3ca5a683ed312a162e43d8bf38b504ef5d47dc69c",
       "origin": "ai"
@@ -5599,13 +5881,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_matan].content": {
-      "pl": "Magiczny Pocisk",
+      "pl": "Zaczarowana Kula",
       "kr_sha256": "d492fcd9372842e8bc6756d99e6fad423624be4b4afa59eebde101b25dcd77f0",
       "en_sha256": "b92fae600ceaf3cccaeb5e4e8db25dbed443f2ebf14684e4195cab3b23822ad0",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_ohyeol_eupru].content": {
-      "pl": "Łzy Splamionej Krwi",
+      "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
       "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
       "origin": "ai"
@@ -5617,7 +5899,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_ego_solemn_lament].content": {
-      "pl": "Uroczysty Lament",
+      "pl": "Uroczysta Żałoba",
       "kr_sha256": "3610db6b86f58b004efa2668b16a008ec072e42ad51785908c8b761a27888cf8",
       "en_sha256": "6f22b8f6a5c6b5208fc9b0c575e30e966b61d7d79efe7bae917ae35bb112c0c3",
       "origin": "ai"
@@ -5629,13 +5911,13 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_full_stop_office].content": {
-      "pl": "Biuro Kropki",
+      "pl": "Biuro Kropka",
       "kr_sha256": "5050ca5ee8c12ed176ec53af225a67bb9d19191622b48deedb910818c7190b41",
       "en_sha256": "a214a1f3b673875e22bec77b00f3642b48a2be4249a1d1525231491968cb358c",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_index_finger].content": {
-      "pl": "Wskazujący",
+      "pl": "Wskaziciel",
       "kr_sha256": "97d0cc0e32bb24a74e0de1f3d4d14cbba104b42f6da65e85ef3293f4fbcb9780",
       "en_sha256": "612bcb87f4a613658040693316c5da3c4af764b3af384494dbc1f439ff5927c0",
       "origin": "ai"
@@ -5647,7 +5929,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_la_mancha_land_mircalla].content": {
-      "pl": "La Manchaland + Tęsknota-Mircalla",
+      "pl": "La Manchaland + Pragnienie-Mircalla",
       "kr_sha256": "733a202d721a899ff60b7d7136ae4a947c4af7173e2e295a57331f637e35496f",
       "en_sha256": "f2b074e4527eb7a6da60b5188b5bc5f864bd246e3bffe35bb22c525e3eb0a482",
       "origin": "ai"
@@ -5677,19 +5959,19 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_middle_finger_spider_house].content": {
-      "pl": "Środkowy i Dom Pajęczyn",
+      "pl": "Środkowy i Dom Pająków",
       "kr_sha256": "6c49dabdcfa6099d117a5105a607a8f9ffc900fdbd14fe3f158f749d4d2026de",
       "en_sha256": "14003af92e4d231d04a8b6dbe2e372d22d6ea345befce7dcb94d53b99540ee15",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_n_corp_ego].content": {
-      "pl": "E.G.O Korp. N",
+      "pl": "E.G.O N Corp.",
       "kr_sha256": "86e8b46f24adc4ea16064b8127919beefaba85a166b26a3d3eeec48e977d0113",
       "en_sha256": "7b3daad030fa22753309a064e22eb28711c0c60e0f5a97eebc78ac4d9c082d8d",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_n_corp_fanatic].content": {
-      "pl": "Fanatyk Korp. N",
+      "pl": "Fanatyk N Corp.",
       "kr_sha256": "fa446429ac2398f3c0657c944805d9870cee0a2cd75ac648bb0243d2290ef73b",
       "en_sha256": "a01b35c965ba58c5d9adba614ce2d998513cae890de8402acaaf2a4fd92b9f12",
       "origin": "ai"
@@ -5719,25 +6001,25 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_spider_house].content": {
-      "pl": "Dom Pajęczyn",
+      "pl": "Dom Pająków",
       "kr_sha256": "06cee8329c6ddae3a8f35acf1fe17a20a8423576a96c984d91a6244cbfc6cda3",
       "en_sha256": "b74e70d906210794ab86a6a0b37cfbcf8ab9b4e64fbb476e5483380f1ccb171e",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_spider_house_middle].content": {
-      "pl": "Dom Pajęczyn: Środkowy",
+      "pl": "Dom Pająków: Środkowy",
       "kr_sha256": "3e0b15742f2d6d09147e425e29bd8471963464e9658d3267dfdd7404ec2c5f00",
       "en_sha256": "d660ade1df4c5c125a0ca027cae0f184db52245620debe5f6a745648c92bd746",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_spider_house_ring].content": {
-      "pl": "Dom Pajęczyn: Serdeczny",
+      "pl": "Dom Pająków: Serdeczny",
       "kr_sha256": "dcd1b6cd763e29b9d1b8eab328e9b64f4055d319aff2c252434ee090d3110344",
       "en_sha256": "73e956e8a2440fa973968d31a9594d1ad87afe2c53fd563c2da33f4715866bd9",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_spider_house_thumb].content": {
-      "pl": "Dom Pajęczyn: Kciuk",
+      "pl": "Dom Pająków: Kciuk",
       "kr_sha256": "9fe1756f0f92d3869f105f67ca2f190955fb1f4b9760f02d5dc4b7096c67415f",
       "en_sha256": "ce87874048379b932b08d67b8f859f1b25380061b243d819c77b70cf094cf01b",
       "origin": "ai"
@@ -5761,19 +6043,19 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_wedge_dawn_office].content": {
-      "pl": "Klin + Biuro Świtu",
+      "pl": "Klin + Biuro Jutrzenka",
       "kr_sha256": "2aebf717fc81c5ad89bf667b9b0f799a3eca4fc46cdd3f31cc39f42e3abc0610",
       "en_sha256": "c0b598acf92cdd93dda6d43721ee7fabe29233c243059d578d312cb5e168e768",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_wedge_office].content": {
-      "pl": "Biuro Klina",
+      "pl": "Biuro Klin",
       "kr_sha256": "07fc5ca9213d2e2c13ff45beea36fee30ec827b8998babe72d21b0dabf3e8cbf",
       "en_sha256": "05ddbe5003ced79da2bef677a8ff8d2cbd72ae0e7312cba075e71fbc448343a7",
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_wuthering_heights].content": {
-      "pl": "Wichrowe Wzgórza",
+      "pl": "Wuthering Heights",
       "kr_sha256": "4597398437997bcde19b5a979b586f1d1580f1ffdb0bb588d8910d9bd897a97b",
       "en_sha256": "404fcf69f65aa086b9797b4b9794c128e8102b48b7ea4c5afba4a8363ecb63db",
       "origin": "ai"
@@ -5859,17 +6141,23 @@
     "dataList[id=limtochess_tempt_roll_cost].content": {
       "pl": "Utrata {1} rzutów kością",
       "kr_sha256": "d6108287f68f163481f0f5c5bdc6ef26e7f8c51d97c001ca505ec1b0dcec18e2",
-      "en_sha256": "0a3327d613dc04a4113e9d4e749634554f5b0135dd5c44a774c2f006961ad964",
+      "en_sha256": "537a39ff578f2ddaf620237483a6e7c25f2c8f0ee29a0cde9b37541e0510f862",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_tempt_roll_count].content": {
+      "pl": "Rzuty kością",
+      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "en_sha256": "483329514aa9394e42120a3df540047aeed1bb45899d2c1795d8ce0a7259b2a9",
       "origin": "ai"
     },
     "dataList[id=limtochess_tempt_roll_free].content": {
       "pl": "Bez utraty rzutów kością",
       "kr_sha256": "168953b51ab955c4e9490309311b207560fad6aa7ab49ff7465a9d658cf3f884",
-      "en_sha256": "f11b7e14199e67a55a336e55d4e6c451c7e31953e6215af8106eebf7cf243081",
+      "en_sha256": "b0dfba8c924d514b5a2dd9f2f45fe3a344420ea71c9b36408ac037d409c0e0fd",
       "origin": "ai"
     },
     "dataList[id=limtochess_tempt_roll_penalty].content": {
-      "pl": "Za mało rzutów — Wypaczenie Schematu +{0}",
+      "pl": "Za mało rzutów — Zniekształcenie Schematu +{0}",
       "kr_sha256": "2dcf259b76f986c261433877a5deb8e63ca7a4e54fc510a9aba441706946ee89",
       "en_sha256": "ff8619f36e9beed09e6deb585c705fb202de66b38a8cc7b87c68b3ee070f9134",
       "origin": "ai"
@@ -5926,6 +6214,366 @@
       "pl": "Konstrukcja zakończona",
       "kr_sha256": "1eb4ba2653efe16ccf88a5987c05f8f90ac44afab397a13035ca54684187f56b",
       "en_sha256": "b261aea13987b1c7576748e7b3ae8121181c4228cc6b5c739b3aa6384e76590b",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401001001].content": {
+      "pl": "Ukończ walkę z bossem Schematu 1",
+      "kr_sha256": "d6b335e8fccf51851beefda5672fa47a7049ed1e671ea10e65477728ad8c8f05",
+      "en_sha256": "f77ec4e13c8dbdb62348121110d61df3443d0a0a3683735facab0f681bb21b03",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401001002].content": {
+      "pl": "Ukończ walkę z bossem Schematu 2",
+      "kr_sha256": "c08494a22b96fcdaab5cb124c38407d1a0a48364c6d1b87998c430fc2e3615d4",
+      "en_sha256": "212fe4d669626311b3891c195ee5e3f6315efc02d7910d942ea17492b304664c",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401001003].content": {
+      "pl": "Ukończ walkę z bossem Schematu 3 (łącznie {0} razy)",
+      "kr_sha256": "f7c2586eeb732fc70b743f166166e5f49272885a987931d663358cb4ed793d27",
+      "en_sha256": "16e593b117bc5e2e5d4d7855bfbf016b7519d902de678486f180fdded9ee5a12",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401001005].content": {
+      "pl": "Ukończ walkę z bossem Schematu 4 (łącznie {0} razy)",
+      "kr_sha256": "0a3fb8aeb5ea6a6d6ed2d017fcf8958c79070201b27dab78e9d422b0bc734324",
+      "en_sha256": "12863acd45f782b3c288580a76123322347c40de0166d234817163bd44f3c95f",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401001008].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 (łącznie {0} razy)",
+      "kr_sha256": "ca8d3bede0e42d93d376e1f4e71e9c5b37fe11edb495e968ebeede0151e3869a",
+      "en_sha256": "c8a4ff80c9fca9afb3b8795eae8298460923b4f1dd681f80ab0313662f6bb4c6",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401001012].content": {
+      "pl": "Wygraj Walki Elitarne (łącznie {0} razy)",
+      "kr_sha256": "7e19d17ea94a20198a7c6b4ac37a59bfe093be2dd30735a7a4f66930f5bdb8e8",
+      "en_sha256": "4780a6c3b27430376e760f2bc4685ddb8ecfcda5cfa6d05acaa733cc543a06b2",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401001013].content": {
+      "pl": "Wygraj walki z bossami Schematów (łącznie {0} razy)",
+      "kr_sha256": "f6601f2cc151b7cab668879eabe3a3bb27f5d617956fafd3c328c05fd6270625",
+      "en_sha256": "ab3a8f1f2c91b56e32a613b2be3b198af16fd2089938b0941721e96b2b7356a7",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401002001].content": {
+      "pl": "Pokonaj Juna jako Bossa Finałowego",
+      "kr_sha256": "4bb03e4d6bf7dea420b8c1bc3543ea85fe6e671f9565c770b5f68a1486affe00",
+      "en_sha256": "f5e19bc350c400964daf892eb8b53c57117c8b02cbcd7ebfbff62f519e28205e",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401002002].content": {
+      "pl": "Pokonaj Bossa Finałowego, który pojawia się po wybraniu opcji „Z zewnątrz płynęła muzyka. Ma w sobie taneczny rytm.”",
+      "kr_sha256": "2fbe79b9031f010a7f56687cfe201c9de8a936c41dab7644b15212bf4738b2fe",
+      "en_sha256": "e901c9db6ab8eadc8199888b09397175dc940033b20b4e7d6256bfa885109933",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401002003].content": {
+      "pl": "Pokonaj Bossa Finałowego, który pojawia się po wybraniu opcji „Ciemność, która się zbliża. Lepiej wyciągnąć terminal PDA i sprawdzić godzinę.”",
+      "kr_sha256": "6806d13e53502ccf2cbc2870afc8b5059fa970e6aa098c60bbca370007f455a0",
+      "en_sha256": "ddf217a6d07104e301fca6f43a57f99b89921cc1060ae456eafe278e0a843092",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401002004].content": {
+      "pl": "Pokonaj Bossa Finałowego, który pojawia się po wybraniu opcji „Z zewnątrz dobiegło szczekanie…”",
+      "kr_sha256": "e7ab6e5573939d6e94cca6d55eae5a6df21775967f74d2df533e6e3a76c035b6",
+      "en_sha256": "2f7e2f76955065fbc25280994fe41749161ffec526e96966228e0d3b07fe3c71",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401002005].content": {
+      "pl": "Pokonaj Bossa Finałowego, który pojawia się po wybraniu opcji „Rozcinam chmurę.”",
+      "kr_sha256": "edd0eebe388b0e3034087868ad82b887c387a34b394bb7f4ac68b8f99e9f1055",
+      "en_sha256": "2fe872e90f2ac661fdfa941685a4b4371e53bdb1d8403ad8e8e5e4683d9a3b67",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401002006].content": {
+      "pl": "Pokonaj Bossa Finałowego, który pojawia się po wybraniu opcji „Podążam za kołysanką.”",
+      "kr_sha256": "d46a77f57570bba528394af034b6a5f39bd06eb0b49c0bdc6b05c07883a18c73",
+      "en_sha256": "5b05bc28f8dea074ff09fe12ca39bd6fc314ea6f6df707ec8420ad24a60ca5ec",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003001].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8+ Tożsamościami o Słowie Kluczowym Oparzenie w składzie",
+      "kr_sha256": "d0d1b0eb59c906e2a16cdeee479c27f48506cf3351abba6eff034642a18e678b",
+      "en_sha256": "5bd078a9915b4ba6e1fc183309cc96a73a537daad8ccf172d81b6c6da1704f36",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003002].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8+ Tożsamościami o Słowie Kluczowym Krwawienie w składzie",
+      "kr_sha256": "a69148c627355a67cba80e6c8b6ba8484e9971d071218a7ce2bd0044d2c7e5ce",
+      "en_sha256": "64a1bf0d7a02a145da2ada7dfde819aed662a6b73b628c8e8417de8ac1356ff3",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003003].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8+ Tożsamościami o Słowie Kluczowym Drżenie w składzie",
+      "kr_sha256": "6fb39a9336eb30ec0d27f2d22bb5761ef980544fa4265c89dd97a305a13c188c",
+      "en_sha256": "e1b588ea47d142ca480859e10f837d3d4291dbaf000e787acd717e3037c470da",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003004].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8+ Tożsamościami o Słowie Kluczowym Rozerwanie w składzie",
+      "kr_sha256": "01cf6d5027e700b61b30cc0cff2a8c3aeaeceb4535f52a37cdc9e4154282c40b",
+      "en_sha256": "a8de604709508f8c4635f984603ad5d619df344fa19615b6b8e58d800bc2b748",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003005].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8+ Tożsamościami o Słowie Kluczowym Zatonięcie w składzie",
+      "kr_sha256": "be7b30b420abf05fec30d0ef8e90a9bbac72f788766f2cbb54ed54db0674f46e",
+      "en_sha256": "79eeffa0b97ac55a44d41275e39aa6cd159bc6dafca11bee5bdca1c1766d7221",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003006].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8+ Tożsamościami o Słowie Kluczowym Oddech w składzie",
+      "kr_sha256": "7ad27f91becba6cbd67c35034b2ac509023d7a1079ef880081834dd21893a8ae",
+      "en_sha256": "24c45b7f797f38ebe1f2ab9fc6a189e00e6bfd159f7cd045255ce5f0588f7422",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003007].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8+ Tożsamościami o Słowie Kluczowym Ładunek w składzie",
+      "kr_sha256": "a91ff1b133615c141d461d8b800563073eb10b5bc745830c6ac8e1f34d84d6cf",
+      "en_sha256": "1f3fe59f0968b36d094ab891b39c3860027d9ca8c847e660a0868415077366f0",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003008].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8 Tożsamościami mającymi 2+ Umiejętności Cięcia w składzie",
+      "kr_sha256": "4d5941d36fabc331675edcfdc6a8e9fb978437bcd964c99278da07d6e0d31bfb",
+      "en_sha256": "bb90287092879365c05c6f29c5c146f1aadfc9b2a4d50e06726bdcc8e9cc6dfb",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003009].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8 Tożsamościami mającymi 2+ Umiejętności Przebicia w składzie",
+      "kr_sha256": "c8715107cd14d476cf17aedc20d9a0055a662400b07ddf61f140cc17d4396ea0",
+      "en_sha256": "1d9790087a491fa7dbcb542e37f03958a284741bcde010dcaefca128966f4ae1",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003010].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8 Tożsamościami mającymi 2+ Umiejętności Uderzenia w składzie",
+      "kr_sha256": "c47e3f683e2218afa48ba1d571509e44823568d948d797f1e1cf8e11cc6bf92e",
+      "en_sha256": "1b684dfbec92800387245034a99faab0fdf27822ab0e32181a58125865c62fe3",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003011].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 6+ Tożsamościami z Przynależności „H Corp.” w składzie",
+      "kr_sha256": "500f5a51386fcd85e41e0dc8c0feeccef4d40b9830c2cf91bc0ce274f98e0fb6",
+      "en_sha256": "75802ab1364667b3562d61f3122e4317af352f5d24b7fc9cd5fe196a3885511b",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003012].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 6+ Tożsamościami z Przynależności „Dom Pająków” w składzie",
+      "kr_sha256": "5dd616ffdec5b50d6ecbd2364ba6adc2586437c77bacb0be066d4f8a7ec485dd",
+      "en_sha256": "2cf04cb05573229fc20bcd34b5120e632d498444fc183b4a9c9b2fa18a0b0374",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003013].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 6+ Tożsamościami z Przynależności „Ród Ostrza” w składzie",
+      "kr_sha256": "bf659ebc77515e7d4fe266ab132a4227de6ee1fdc0da6d7940266977a406f0b8",
+      "en_sha256": "b0b757a067aab7816d9662601845c4aa4be8e125c421048c15b28a297f26064c",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003014].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 6+ Tożsamościami z Przynależności „Sisyphe” w składzie",
+      "kr_sha256": "6191d017834a33de24ade93d0319940fd9f62d1bed45f238b6782845fa61d3d1",
+      "en_sha256": "147d9fa1380441c63039a8c8da2ccef184add4544b356311121af1d68aec0934",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003015].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 4+ Tożsamościami z Przynależności „La Manchaland” w składzie",
+      "kr_sha256": "ccc2fea9c1475a92873a357dfebda2a6f8f44ff2db6022a5eecac6749c173ec0",
+      "en_sha256": "323587bc0b1d10a46ceedd00eda2f9a4f65288c122b52ec19bcdcf6223c39414",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003016].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 4+ Tożsamościami z Przynależności „Kciuk” w składzie",
+      "kr_sha256": "2d790c4b909d71b30df887601a02122d435f27323e914b37df35ff69dda87e97",
+      "en_sha256": "5929db9b1cfd04c7713b7c99b30fd15bebb08ef60d8f2e2d06a4e7cca125e291",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003017].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 3+ Tożsamościami z Przynależności „Wskaziciel” w składzie",
+      "kr_sha256": "eba3c58acf84ae9c3d3d7138a960357db4cc91266678594f2d8182ecaf10544c",
+      "en_sha256": "cf08e50be8b7ac99faa69ca67c9c26da785737e0adb1d8fbb6c296b168804e54",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003018].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 6+ Tożsamościami z Przynależności „Środkowy Palec” w składzie",
+      "kr_sha256": "a53d87268902e875d0315f9534f0b0a5ceb59c7dc72f4a304dff733b89246ff3",
+      "en_sha256": "37dd555ea8db7605e458a6292147381c1f7daacf19ebeded3ef4f8ca48a512ed",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003019].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 4+ Tożsamościami z Przynależności „Serdeczny Palec” w składzie",
+      "kr_sha256": "4907c70b83440734e4380ea30f269b5f46b55c425541243af1a1fd73a57d97d8",
+      "en_sha256": "299a9c816f803adb4343337796b22cbdbb5d045e3e41d1bd2c4cdb9a53f5c6ca",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003020].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 3+ Tożsamościami z Przynależności „Biuro Jutrzenka” w składzie",
+      "kr_sha256": "685291dbe4dd1a1a3f8d96f17b8a902c31371347fef1ada7cc836c34d6e73b00",
+      "en_sha256": "09429d2e18cb063fdea96aa63d1427a130dca76d799205f54ba89039f345cabc",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003021].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 3+ Tożsamościami z Przynależności „Biuro Klin” w składzie",
+      "kr_sha256": "fee3a746c6046323fe7e85679c22a97d5b689521cce6b3bb5fdd8a9bf1710443",
+      "en_sha256": "1b63c2d1136c2bbc78c06dc93585b15e3a7f8b0c6a8f937678f04be69c0a6563",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003022].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 {0} razy w podejściach rozpoczętych ze Składem losowym",
+      "kr_sha256": "a2ce068fcedf7f106f3f4987c15eb4f8e95920cd9a548a63044f11741780a163",
+      "en_sha256": "39cfb2f6161028e11f619e684f268ccae6f32499c923e621649e5cb7066843f4",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003025].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5, zaczynając ze składem ułożonym ręcznie wyłącznie z Tożsamości o Koszcie 3 lub niższym",
+      "kr_sha256": "cf07fa19d2835a3b0450779cb5b137da6769b9f2c3488b398dd16190eaeb9de3",
+      "en_sha256": "08a2076641edf054ce26f206e8bb01e99138d90f3aec6e1af895f26f84731a25",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003026].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Siłą Konstrukcji niższą niż Zalecana Siła Konstrukcji",
+      "kr_sha256": "c62c8124d5b7c6d44c4d05b7dbbf44d5ce0ddfcefed94ace0ad6d2f7601899d0",
+      "en_sha256": "688c1c8bc4ef3ef4a170913cc27d319ac0c6679ccf9c4c639dd099f15f38e8ce",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003027].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Siłą Konstrukcji 800+",
+      "kr_sha256": "d4df671450cc5ca1d09db5be7dde6b55d291f0c474670ef0e3f85b737c6d34dd",
+      "en_sha256": "aa6da14692f7603b9388ecab624744e8a79188b1a558ff3ea52efd6adc66471a",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003028].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Siłą Konstrukcji 1200+",
+      "kr_sha256": "16cafc806a5ad8c3f77e1fc9797cf5fad5b31f14a0e0e60e3a9d884b16d75ecb",
+      "en_sha256": "74eb9a6cf0444fdfc9b38227f98c402af9f132fa96831e39270f0d673e4fb554",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401003029].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Siłą Konstrukcji 1500+",
+      "kr_sha256": "3996aa88fecaba7970fec6f5f16e57bd6bc13f349b9614aefa816061483dcb0c",
+      "en_sha256": "73a1e9248ffe152f27ee7c4f35fb12204611317bdb9320af3c6a10d8779cb571",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401004001].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 4+ Tożsamościami na Synchronizacji 4 w składzie",
+      "kr_sha256": "20ce4eacd14cf5d7bb9e62380170586cab8510721da6f4cccdc3b699db094d71",
+      "en_sha256": "d4db8ac94f0342b80789b4a2168ddda67c25b9c189897ebcbc395ffb477fc100",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401004002].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 6+ Tożsamościami na Synchronizacji 4 w składzie",
+      "kr_sha256": "3bcd573fba79c491634f6832469e0498b2a11dff709ce9cb93b2b4d4f347f98a",
+      "en_sha256": "7a862ac86e7d841985a8ef7cd5ce5916cac33a0de73711246e0df1c34bb67a38",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401004003].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 7+ Tożsamościami na Synchronizacji 4 w składzie",
+      "kr_sha256": "9d0b58dd73bef8e382cbe91589e206596b769e101c02ffa9924d30005a05d5f7",
+      "en_sha256": "0fa6f2a27fc1732b4d9640c229a8604593733b3dec4bdd8cd012c095efc185b8",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401004004].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z 8+ Tożsamościami na Synchronizacji 4 w składzie",
+      "kr_sha256": "f85e1de32b199f0518717841fa3ab44816a36ed5404d89e8087ebd2ce93bd4cf",
+      "en_sha256": "105b0ac7c768fc67b91084dfeb3596d756c84988ade7d293ef9504dec1fa08d9",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005001].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Yi Sanga na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "7906c6c43bb89284eec0d853e04a9535f24b2e8f844567bf83196c15d9a53a08",
+      "en_sha256": "71dc0a5cfa03ed8bd265234a2cdc6255c561f087de1918ec18fcb38d4e9efa76",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005002].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Faust na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "87f7cb8dcaa445c0cf13c76056854426985fe34e5bc54b5f9ed9323342bb39a5",
+      "en_sha256": "447354f96acbe96b75ed7e43c12fbada999f3913955b9b77444974ea37cbe52e",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005003].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Don Quixote na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "28ca26a4cb7cef9834407a4092c1095ead639dfa6d97df348cd3b28f3b86d11e",
+      "en_sha256": "454556b553721a2613f7586de80aa4e593fe1cb3c27a44a419b21a0af522c668",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005004].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Ryōshū na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "a128a7452d725e04bb71b8288a502bf2b22286b78d1de9565c4661abe4d84bed",
+      "en_sha256": "c7284ab09015f05b07509371d03607fe444ff8ebbd2d9d5ae8db8650d7597c2e",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005005].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Meursaulta na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "c8cbc2ccdd0a9d60a8c2dbcfd9aae8b89cec4b6f32163714d110c6efde4a8c5d",
+      "en_sha256": "17278e40a720a37413c1f18b07124b4bd44722846bc207e9b3635c1c7c679027",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005006].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Hong Lu na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "0b7030fa2fb6001565f00619f73f596ec3acc2ecb5c6c1fabc6c0c34125973f5",
+      "en_sha256": "451afa78ea01aaaff4033e2901500b3d383866785483ea452421eb071ea2b5db",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005007].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Heathcliffa na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "d0a49c1d3448bc2418f52666aad630efaa5367d896d549be7562e8d14a5d32b1",
+      "en_sha256": "11c3461acdf27d38144b3a5c40b838743f8f468f9c8e8752cbffbd7cbe67b4a6",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005008].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Ishmael na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "a0573942639d388a2e66822b856d8ddb7a9176d5410288e9cfe035418ca244ec",
+      "en_sha256": "364e11075f31c5c9d53ff35b0d336018800dce36608043766a6948d98d0a7669",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005009].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Rodion na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "84643918058142f96cea840d99145dd69466c352bd3932a4d8a7a3a04ffe7715",
+      "en_sha256": "756e5f446dbd50ca3dea291a88d26dd3abc6199f5cf7e33b7eba53241635d0ed",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005010].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Sinclaira na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "f81de4d18d14844f94feca1011bc18ec9218f83f30aa6bbbc2986a5a49448755",
+      "en_sha256": "0c941192b39292225cb6979303d177659fb10d6669b8a954b375ef340e6cf811",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005011].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Outis na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "34468617ad412b87434fe13147d3b797a1eb43973e3f710c0ae5c4887a9b312a",
+      "en_sha256": "a3973b75dbc5c7aa9622b5244c0f62da8a87bac50503d7b3404de219934b6bea",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005012].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5 z Tożsamością Gregora na Synchronizacji 4 z E.G.O we wszystkich slotach ZAYIN~WAW",
+      "kr_sha256": "83eeb6e322a12005a924fffcfab86dcd401002d1c7709deca5fa4496e16c7890",
+      "en_sha256": "2b6683ff879dd5119ceab6d3acc7807635d7923849ed39eb22200552b59359d4",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401006001].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5, mając Próby",
+      "kr_sha256": "f4e7f3ca0d975981df14f7046d9d4b2fc64a922f5201a6fd98c1f0099fc2c5b7",
+      "en_sha256": "9d356c211c9e1908e3caea112ded19637abfe53fdb842b037b737cec94c08211",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401006002].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5, mając Zniekształcenie Schematu 5",
+      "kr_sha256": "99539a10c53268cfcf9667081a562f38631aa6f7fe87fc11818c715d7ec210e6",
+      "en_sha256": "1c38dbd87973a5123437bad88f835a41e50ab54ff47219922d1f8847ce75b973",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401006003].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5, mając Próby i Zniekształcenie Schematu 5",
+      "kr_sha256": "8d26be3705f93b05d870386c62ad8a5952fa79ab23ef9d1ccc273dd700913a6f",
+      "en_sha256": "a2330aec564944f5a4aa2b7fe7a99657436c411040e983ebc1ddde9e1e844d24",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401006004].content": {
+      "pl": "Ukończ wszystko aż do walki z bossem Schematu 5 bez ponowień",
+      "kr_sha256": "78da53f223788e0cf384e821925a9d82f34e078aa36848ea5f14f70e28d21968",
+      "en_sha256": "f06116f968d76e83836999c8cf0558d5611628a1ae11687804b0a932d936122b",
       "origin": "ai"
     }
   }

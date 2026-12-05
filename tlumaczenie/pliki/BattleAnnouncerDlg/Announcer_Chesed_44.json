@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_44_1].dlg": {
-      "pl": "„Przynajmniej nie zsyłacie pracowników na skraj śmierci jak niejaka Pani w czerwieni, Kierowniku.",
+      "pl": "Ty przynajmniej, Kierowniku… nie wysyłasz pracowników na pewną śmierć jak pewna wiadoma osoba.",
       "kr_sha256": "d7970a70ac2409ea4257b7ee7f43103d5841e501348bad2b9650b53314a1d80d",
-      "en_sha256": "2675e362d90edd55e95f67aa6c73c4a7580428dd181da47f52cc6c5571df46f1",
-      "origin": "ai"
+      "en_sha256": "2675e362d90edd55e95f67aa6c73c4a7580428dd181da47f52cc6c5571df46f1"
     },
     "dataList[id=announcer_advatk_physical_44_1].dlg": {
-      "pl": "„Podobno Zespół Dyscypliny nie pozniszczył <i>wszystkiego</i>. Część sprzętu została nietknięta.",
+      "pl": "Myślałem, że Zespół Dyscyplinarny wszystko zniszczył, a tu jednak został jakiś cały sprzęt.",
       "kr_sha256": "c7a858909ba98796e15c91a62aa230ece2336668de22949e0d2811ee2d13f5dc",
-      "en_sha256": "34278ff3ec264cf8140e990752fd8500116931825311de9c1db719d68140ae80",
-      "origin": "ai"
+      "en_sha256": "34278ff3ec264cf8140e990752fd8500116931825311de9c1db719d68140ae80"
     },
     "dataList[id=announcer_ally_adv_44_1].dlg": {
-      "pl": "„To powinno wydłużyć życie naszych pracowników, choćby odrobinę.\\nNikt nie rzuci złośliwego słowa, nawet jeśli poprzestaniecie na tym, co jest teraz, Kierowniku.",
+      "pl": "Dzięki temu życie pracowników choć trochę się wydłużyło.\nCzyli nikt by cię nie winił, gdybyś na tym poprzestał.",
       "kr_sha256": "4fb2ba63e51ce318bc50ba5e9e5ecf27f74e6ae99f2f4a55ad55c5eaeaeac857",
-      "en_sha256": "d97c944f1308eae037896b8cdf5a1bcbaddb552561fe67884b8129533a75636d",
-      "origin": "ai"
+      "en_sha256": "d97c944f1308eae037896b8cdf5a1bcbaddb552561fe67884b8129533a75636d"
     },
     "dataList[id=announcer_ally_advex_44_1].dlg": {
-      "pl": "„No cóż, wygląda na to, że nie było tak źle. Widać, że nie jesteście tak niezdolni, jak mówią.\\nOch, nie mam trudności ze zrozumieniem waszej determinacji, by dążyć do samego końca. Zastanawiam jedynie, jaki to wszystko ma sens — o ile w ogóle go ma.",
+      "pl": "Chyba jednak nie jesteś zupełnie nieudolny. Jakoś sobie radzisz.\nRozumiem tę chęć, by starać się do końca. Pytam tylko, jaki to wszystko ma sens.",
       "kr_sha256": "2c9c097f554b86e153e55f32636878cd0710fff3ff6ce248b7a72252b0bbf3f6",
-      "en_sha256": "5c1344eed8081dc142afbfcecbd49d2090fb2915dc6a01aedff7af8ba1f07027",
-      "origin": "ai"
+      "en_sha256": "5c1344eed8081dc142afbfcecbd49d2090fb2915dc6a01aedff7af8ba1f07027"
     },
     "dataList[id=announcer_ally_break_44_1].dlg": {
-      "pl": "„Bywacie czasem bez serca, Kierowniku. Naprawdę trzeba to wykrzyknąć na głos, zanim zauważycie, że jeden z waszych pracowników zredukowany został do takiego stanu?”",
+      "pl": "Ale jesteś okrutny, Kierowniku. Muszę ci sam powiedzieć, w jakim stanie jest pracownik, żebyś to zauważył?",
       "kr_sha256": "b3b66f818a1230399ede4d93131f8b58619697fbb8616b5a67a6874623deae9a",
-      "en_sha256": "590d6fde67e92c8213a145bdc066850225c78598df3d528321fbdb4ee68e94ab",
-      "origin": "ai"
+      "en_sha256": "590d6fde67e92c8213a145bdc066850225c78598df3d528321fbdb4ee68e94ab"
     },
     "dataList[id=announcer_ally_dead_44_1].dlg": {
-      "pl": "„Jeden z pracowników zginął.\\n... Przydałby mi się kubek kawy.",
+      "pl": "Zginął jeden pracownik.\n…Napiłbym się kawy.",
       "kr_sha256": "b53f6cc88bfd1a7f4b8571468d0c78a6ab86b416aad493daef1684c2a50960de",
-      "en_sha256": "db1148a7d37ecf691510884e1be49701879df24a223e17513636383a37762217",
-      "origin": "ai"
+      "en_sha256": "db1148a7d37ecf691510884e1be49701879df24a223e17513636383a37762217"
     },
     "dataList[id=announcer_ally_specialbuff_44_1].dlg": {
-      "pl": "„Ten płomień w ich sercach nie potrwa długo. Ale też nie ma powodu, by zniechęcać Pana i Panią Gorliwość do wypalania się na złość.",
+      "pl": "Ten płonący zapał też długo nie potrwa. Póki nie ostygnie, niech się wykażą.",
       "kr_sha256": "4dc2e6f7c71b717a0a3e7db99e168ef02af351cac39c964b7984a2c2de85c8bd",
-      "en_sha256": "548728b68529bb4913518593bdbc9a6f8487b3a995a785b9cdc3430dd7c0a657",
-      "origin": "ai"
+      "en_sha256": "548728b68529bb4913518593bdbc9a6f8487b3a995a785b9cdc3430dd7c0a657"
     },
     "dataList[id=announcer_ally_specialdebuff_44_1].dlg": {
-      "pl": "„Życie od czasu do czasu potrzebuje odrobinę gorzawego posmaku.",
+      "pl": "Czasem w życiu potrzeba i goryczy.",
       "kr_sha256": "b46da58c8b84bde0cecbb584e0d30fc3a02536f2f26381a04c5aa84fb21bc2bc",
-      "en_sha256": "e4923ab6fbb0409e05c4715dccccd2b04effb0724af5d9dbcea3cdcb785038df",
-      "origin": "ai"
+      "en_sha256": "e4923ab6fbb0409e05c4715dccccd2b04effb0724af5d9dbcea3cdcb785038df"
     },
     "dataList[id=announcer_battle_defeat_44_1].dlg": {
-      "pl": "„Ile razy jeszcze mamy się walić, ilu ciemnościom mamy się oswajać, by w końcu ujrzeć światło? ... Hah. Zazdroszczę wam, Kierowniku. Musza to być przyjemność — tak wygodnie zapominać nawet te wstydliwe chwile.",
+      "pl": "Ile jeszcze musimy upaść i przywyknąć do ciemności, by ujrzeć światło?\n…Ha. Dobrze ci, Kierowniku. Możesz zapomnieć nawet o takim wstydzie.",
       "kr_sha256": "0f8a96a1a911eeb70a94fd9cb58c59f3fddb2439ce950defa1cdfb8ff56967e6",
-      "en_sha256": "de35292c58fd03db807888105255e206629e1e772487f7bd1fa3375742ed9b39",
-      "origin": "ai"
+      "en_sha256": "de35292c58fd03db807888105255e206629e1e772487f7bd1fa3375742ed9b39"
     },
     "dataList[id=announcer_battle_win_44_1].dlg": {
-      "pl": "„Znów wypadliście znakomicie. Pani Angela musiała obsypać was pochwałami za tę robotę, co? „Wasz trud przyczyni się do tego, że to miejsce stanie się czymś lepszym...” Wiesz — te wspaniałe, a przecież pozbawione wszelkiej przyjemności banały.",
+      "pl": "I tym razem świetnie ci poszło. Pewnie pani Angela obsypała cię pochwałami?\nCoś w stylu “Pański trud pomoże uczynić to miejsce wspanialszym.” Brzmi przekonująco, a zupełnie nie bawi.",
       "kr_sha256": "4d57bd1eceb3d407490576368a3eb9f4bc350326c6d478d0b27dba2494507b02",
-      "en_sha256": "b65fb9e3f19bf2d0bef136f5783b3cd082f9381c890572f5aec99b3870ca6efe",
-      "origin": "ai"
+      "en_sha256": "b65fb9e3f19bf2d0bef136f5783b3cd082f9381c890572f5aec99b3870ca6efe"
     },
     "dataList[id=announcer_cheer_44_1].dlg": {
-      "pl": "„Cicho tu, prawda? Nieważne, ile razy tego świadczę, wciąż trudno uwierzyć, że tak ciche miejsce zaraz pochłonie piekło zamieszania.",
+      "pl": "Cicho, prawda? Wciąż nie mogę w to uwierzyć. Że takie ciche miejsce zaraz zmieni się w piekło na ziemi.",
       "kr_sha256": "a16774ebc8ef75cc881c948047de061d097ad5ebaa6b3875c8deafa51afffefd",
-      "en_sha256": "db482514c5e17aba5307a1116afa1804e517214d8139dfc305b154790aa6e3f6",
-      "origin": "ai"
+      "en_sha256": "db482514c5e17aba5307a1116afa1804e517214d8139dfc305b154790aa6e3f6"
     },
     "dataList[id=announcer_cheer_44_2].dlg": {
-      "pl": "„To kłopotliwe. Jestem pewien, że potrafię dogadać się z każdym, lecz wy, Kierowniku, jesteście wyjątkiem.\\nŻycie z wami beztrosko i wesoło to zbyt duże obciążenie, nawet dla mnie.",
+      "pl": "Kłopot. Jestem pewien, że dogadam się z każdym, ale ty, Kierowniku, jesteś wyjątkiem.\nBeztroskie chichoty z tobą to nawet dla mnie za dużo.",
       "kr_sha256": "b7a118f305f55295e35f5f569276989733ea4ba6fef95721493ed40e355a86c3",
-      "en_sha256": "f3731bb9d4fa674e921e909705334b10137cff41a42724dec75a741a9173aedc",
-      "origin": "ai"
+      "en_sha256": "f3731bb9d4fa674e921e909705334b10137cff41a42724dec75a741a9173aedc"
     },
     "dataList[id=announcer_danger_44_1].dlg": {
-      "pl": "„Dzisiejsza robota wkrótce się skończy. Nie ma w tym wielkiej wagi. Wszystko ma swój koniec, lecz to nie ten, na który czekam, Kierowniku.",
+      "pl": "Dzisiejsza praca zaraz się skończy. Ale to niewiele znaczy. Kropka, na którą czekam, to nie koniec takiego dnia, Kierowniku.",
       "kr_sha256": "5b5c302f148159da190f52258b6c9facc7a7c5b6c2a81422dd579c91b5e621cf",
-      "en_sha256": "c3a7be94aa0ea3da4de5f69c7a32c1502bd907e19918d0b9ea112423e1e16018",
-      "origin": "ai"
+      "en_sha256": "c3a7be94aa0ea3da4de5f69c7a32c1502bd907e19918d0b9ea112423e1e16018"
     },
     "dataList[id=announcer_disadvatk_attr_44_1].dlg": {
-      "pl": "„Jest tu tyle rzeczy do pilnowania. Zabrakłoby ducha u każdego, kto wiecznie czuwałby nad każdym takim drobnym potknięciem.",
+      "pl": "Tu i tak jest mnóstwo na głowie. Jak będziesz się przejmować każdą taką drobną pomyłką, postradasz zmysły.",
       "kr_sha256": "45d0516c5fd9bb08150832e342187b80059d7d0390ba0435c8004173cc98c50f",
-      "en_sha256": "e837a50a69a611ee1ebd1498f8288c3f9cd51798e37924b55340bd750a4ef32e",
-      "origin": "ai"
+      "en_sha256": "e837a50a69a611ee1ebd1498f8288c3f9cd51798e37924b55340bd750a4ef32e"
     },
     "dataList[id=announcer_disadvatk_physical_44_1].dlg": {
-      "pl": "„W porządku. Nie od was wymaga się troski o każdą drobnostkę.",
+      "pl": "Nic nie szkodzi. Trudno, żebyś pilnował jeszcze i tego.",
       "kr_sha256": "7ca15ad9ccfdc39b2db4b5b2093ce37ba1f566708564d7cadefbbfb7ec45c4d1",
-      "en_sha256": "b374c1e21c2648505c7d9cc9f98f85344a16fa830f637b7a639b07cf7ac31a76",
-      "origin": "ai"
+      "en_sha256": "b374c1e21c2648505c7d9cc9f98f85344a16fa830f637b7a639b07cf7ac31a76"
     },
     "dataList[id=announcer_enemy_adv_44_1].dlg": {
-      "pl": "„Nie bądźcie dla nich zbyt surowi. Ci pracownicy i tak wkrótce znikną — po co inwestować tyle wysiłku, karząc i pogardzając ich za drobne wpadki?",
+      "pl": "Nie bądź dla nich zbyt surowy. To pracownicy, których i tak niedługo już nie zobaczymy, więc po co się czepiać.",
       "kr_sha256": "97bd77a5c924d99fee76cf6c1c840c1b262049f2ad42486d79dd31cd99af5878",
-      "en_sha256": "e92f7dbf1f562c776a24b62693a827424c8fcbeb691f5b2167afc259186cda2b",
-      "origin": "ai"
+      "en_sha256": "e92f7dbf1f562c776a24b62693a827424c8fcbeb691f5b2167afc259186cda2b"
     },
     "dataList[id=announcer_enemy_break_44_1].dlg": {
-      "pl": "„Poziom Tłumienia Qliphoth jest obecnie najwyższy z możliwych — radziłbym pośpieszyć się ze stłumieniem, Kierowniku.",
+      "pl": "Skoro Tłumienie Qliphoth wzrosło, lepiej szybko z nimi skończ, Kierowniku.",
       "kr_sha256": "e09a554ed8bc9c8ff925cfe4fda916a0b5d21e46e153b4e803c9492980ff8f5c",
-      "en_sha256": "ef1dd068a3fa69a7c1f85de5e4f16468b2d053e092f5b5fa559b02da77fc547e",
-      "origin": "ai"
+      "en_sha256": "ef1dd068a3fa69a7c1f85de5e4f16468b2d053e092f5b5fa559b02da77fc547e"
     },
     "dataList[id=announcer_enemy_destroy_44_1].dlg": {
-      "pl": "„Odłamkowaście część tej jednostki. Wiedzieliście, że wczoraj zabiła ona 8 pracowników Zespołu Opieki? Pozostawiła ich ciała poszatkowane — makabryczny widok.",
+      "pl": "Zniszczyłeś część obiektu. Wiesz, że przez to coś jeszcze wczoraj zginęło 8 pracowników Zespołu Socjalnego? Porozrywani na kawałki, okropny widok.",
       "kr_sha256": "a46021df935828f40e50f80c6770174574d2eacdd9fafc1381f3259cd2c1725e",
-      "en_sha256": "9899cf9e86bfe33b0dc3e2f4af42334591a44ad1953e760090ed5a73c50e260a",
-      "origin": "ai"
+      "en_sha256": "9899cf9e86bfe33b0dc3e2f4af42334591a44ad1953e760090ed5a73c50e260a"
     },
     "dataList[id=announcer_enemy_destroy_44_2].dlg": {
-      "pl": "„Teraz, Kierowniku, pracownicy spotkają spokojniejszą śmierć.",
+      "pl": "Dzięki temu pracownicy spotkają trochę spokojniejszą śmierć, Kierowniku.",
       "kr_sha256": "9f5f3c7ea31d42e474274dd09a957c27c2ad5f735c72cc17e2d5a44602a8d8e8",
-      "en_sha256": "8a5e584ad8b939f75ccb614df2c105e7516eb05a84b57cc50d0d11b6da836ef9",
-      "origin": "ai"
+      "en_sha256": "8a5e584ad8b939f75ccb614df2c105e7516eb05a84b57cc50d0d11b6da836ef9"
     },
     "dataList[id=announcer_enemy_specialbuff_44_1].dlg": {
-      "pl": "„... Osłabiłem Tłumienie Qliphoth. Nic nie mogłem na to poradzić, Kierowniku. Tak rozkazała Pani Angela.\\nA ja... wolałbym nie wywoływać jej gniewu, o ile się da.",
+      "pl": "…Osłabiłem Tłumienie Qliphoth. Nic nie mogłem poradzić, Kierowniku. To rozkaz pani Angeli.\nJa… wolę w miarę możliwości nie zaleźć jej za skórę.",
       "kr_sha256": "0cb0280f77321564cc698c05fde16094999a0b812d0650c55e7d94ee8beb9949",
-      "en_sha256": "3a66e4208b823c487e940728219751bab8652561c2b7b3df11673dd4ae83d511",
-      "origin": "ai"
+      "en_sha256": "3a66e4208b823c487e940728219751bab8652561c2b7b3df11673dd4ae83d511"
     },
     "dataList[id=announcer_enemy_specialdebuff_44_1].dlg": {
-      "pl": "„Podniosłem Tłumienie Qliphoth o odrobinę. Mówiłem przecież. Zespół Opieki to całkiem zajęty dział.",
+      "pl": "Trochę wzmocniłem Tłumienie Qliphoth. Mówiłem przecież. Zespół Socjalny to na swój sposób zapracowany dział.",
       "kr_sha256": "5827087d0fc36b9a5e1b44f100c91a0b1ab0f5a02e0f5c98a00ee7be8d169455",
-      "en_sha256": "c9605bcbe9f3e773811af4a000c78409d2dbd047f7ba798c795283a03cdde269",
-      "origin": "ai"
+      "en_sha256": "c9605bcbe9f3e773811af4a000c78409d2dbd047f7ba798c795283a03cdde269"
     },
     "dataList[id=announcer_enemy_specialgimmick_44_1].dlg": {
-      "pl": "„Czyż nie wygodnie, że każdy ma tak jasno przypisaną rolę?\\nOszczędza to głębszego myślenia — wystarczy skupić się na tym, co akurat do zrobienia.",
+      "pl": "Wygodnie, kiedy każdy ma jasno przydzieloną rolę, nie sądzisz?\nW takiej chwili nie trzeba się głęboko zastanawiać, wystarczy robić swoje.",
       "kr_sha256": "81cd5f2946ed927a63b852e492aee9b164f7436487cfbda723fa9fd3b66bad77",
-      "en_sha256": "7314d016a165ed3822e3543cedfdd17d30c98483af8e005705ce387d187578c7",
-      "origin": "ai"
+      "en_sha256": "7314d016a165ed3822e3543cedfdd17d30c98483af8e005705ce387d187578c7"
     },
     "dataList[id=announcer_enemy_specialskill_44_1].dlg": {
-      "pl": "„Poziom Tłumienia osłabł. Moce uśpionych źródeł wkrótce je przebudzą.\\nWygląda na to, trzeba się przygotować na to, kiedy los zdecyduje, co was spotka, Kierowniku.",
+      "pl": "Tłumienie osłabło. Stłamszona moc źródła zaraz ich przebudzi.\nWygląda na to, że trzeba się przygotować, by zdać się na los jak w hazardzie, Kierowniku.",
       "kr_sha256": "735d7af3d1444b0618662722dfcaf1fcf51743f7bbdc51f2f86cd46e7c529335",
-      "en_sha256": "f8d72eccb4f39afcd1175997fc5914fee121906b7a2c18788c712662d5b29e62",
-      "origin": "ai"
+      "en_sha256": "f8d72eccb4f39afcd1175997fc5914fee121906b7a2c18788c712662d5b29e62"
     },
     "dataList[id=announcer_equip_44_1].dlg": {
-      "pl": "„Dziękuję, że zaczekaliście. Mam nadzieję, że nie uraza was mój sposób mówienia?\\nCześć. Jestem Chesed. Kieruję Zespołem Opieki. Pani Angela rozkazała, byśmy na razie współpracowali.",
+      "pl": "Dzięki, że zaczekałeś. Nie obraziłeś się chyba, że mówię ci na ty?\nMiło mi. Jestem Chesed. Kieruję Zespołem Socjalnym. Pani Angela mówi, że przez jakiś czas mamy współpracować.",
       "kr_sha256": "4e7ca4dc8eb8235e225dfa417357c6347ab013baa5f76fe023aebcea182c033b",
-      "en_sha256": "da2fb9ac40d669d1de0dd5e22503b740620aff1fae7be7d1c917914c12d01b64",
-      "origin": "ai"
+      "en_sha256": "da2fb9ac40d669d1de0dd5e22503b740620aff1fae7be7d1c917914c12d01b64"
     },
     "dataList[id=announcer_killenemy_44_1].dlg": {
-      "pl": "„Zdążyliście stłumić, zanim zrobiło się strasznie brzydko. Ładnie zrobione, Kierowniku.",
+      "pl": "Stłumiłeś go, zanim stało się coś strasznego. Dobra robota, Kierowniku.",
       "kr_sha256": "85bc9f6f1a4c84d35d0b714395e667c49c941d10a3172557c5397e45d079c4f0",
-      "en_sha256": "41d5d051d92c4a71d0fb5f5312a10429d6872805b8e04e58f283023ac8bc7b82",
-      "origin": "ai"
+      "en_sha256": "41d5d051d92c4a71d0fb5f5312a10429d6872805b8e04e58f283023ac8bc7b82"
     },
     "dataList[id=announcer_multikillenemy_44_1].dlg": {
-      "pl": "„Hm... Kierowniku, chyba ten pracownik nie trafił do odpowiedniego dla jego zdatności działu.",
+      "pl": "Hm… Kierowniku. Chyba któryś pracownik trafił do niewłaściwego działu.",
       "kr_sha256": "69bb84bc8bb16aec1e8009a38f9f13cab98b868e344449235c6c8a65a5927f3f",
-      "en_sha256": "9fc3d8621f4da40b18b966301a69443c47f73753aec1032fca41bd648582da41",
-      "origin": "ai"
+      "en_sha256": "9fc3d8621f4da40b18b966301a69443c47f73753aec1032fca41bd648582da41"
     },
     "dataList[id=announcer_round_givebigdmg_44_1].dlg": {
-      "pl": "„Czy ten plan stłumienia nie jest odrobinę zbyt rozmachisty? Można przecież iść spokojniej.",
+      "pl": "Nie za duża skala tego planu tłumienia? Można by sobie trochę odpuścić.",
       "kr_sha256": "7ccdb866a71d0251bcca489e305cf388272efadb2354cf1f61474752c50c47a3",
-      "en_sha256": "1e011712daf8d1d181bd89ac50767b48c76ac4702b8620c3314a817e0794d495",
-      "origin": "ai"
+      "en_sha256": "1e011712daf8d1d181bd89ac50767b48c76ac4702b8620c3314a817e0794d495"
     },
     "dataList[id=announcer_round_givebigdmg_44_2].dlg": {
-      "pl": "„Taka rzeź stłumienia może wydawać się „efektywna”, jeśli przemilczy się straty. O ile nie należycie do tych, którzy uważają kilku martwych pracowników za uczciwą cenę, nie traćcie się w stłumieniu Anomalii. Masakrowanie Anomalii nie jest naszym celem, Kierowniku — to i tak wiecie.",
+      "pl": "Takie tłumienie może i jest wydajne dla firmy, ale zawsze idą za nim ofiary wśród pracowników.\nJeśli nie uważasz tych ofiar za tanią cenę, nie przywiązuj się tak do tłumienia Anomalii. Przecież wiesz, Kierowniku, że nie po to jest to miejsce.",
       "kr_sha256": "1beca7f6381ac035d97af4ee0d521779d20b175ca6ece55c6df5b5199d13d5a5",
-      "en_sha256": "1f7dad738f4a27b0eaee5eeb34653b65a01397d840d126b15d07ea3253556fd9",
-      "origin": "ai"
+      "en_sha256": "1f7dad738f4a27b0eaee5eeb34653b65a01397d840d126b15d07ea3253556fd9"
     },
     "dataList[id=announcer_round_takebigdmg_44_1].dlg": {
-      "pl": "„Kawa ostatecznie wystygła. Najlepiej wylać ją bez zbędnych wahań.",
+      "pl": "Kawa w końcu wystygła. W takiej chwili lepiej bez żalu wszystko wylać.",
       "kr_sha256": "2c965994be4cddd1548b02a22d23549d0043f5cd0b86a6eb943c4139c6e8e72b",
-      "en_sha256": "babc8b19dd8c98f9741179a0827c5820c4c41383dd01fb1a18b6d8ccb2997db2",
-      "origin": "ai"
+      "en_sha256": "babc8b19dd8c98f9741179a0827c5820c4c41383dd01fb1a18b6d8ccb2997db2"
     },
     "dataList[id=announcer_round_takebigdmg_44_2].dlg": {
-      "pl": "„To miejsce jest jak kawa, która wystygła dawno temu. Niezależnie od moich uczuć albo waszego trudu, Kierowniku, wszyscy i tak gramy wedle reguł Pani Angeli. Chcę przez to powiedzieć, że nie ma potrzeby inwestować uczuć i pracy w takie uciążliwe drobnostki jak ranni pracownicy.",
+      "pl": "To miejsce jest jak kawa, która wystygła dawno temu. Cokolwiek czuję, jakkolwiek ty się starasz, Kierowniku… wszystko dzieje się w granicach, na które pozwala pani Angela.\nWięc nie musisz się przejmować takimi kłopotliwymi sprawami jak ranni pracownicy.",
       "kr_sha256": "5a0bb85af6b16554d694f1b23113465107b9157dfdfaa02659a9e844176c28af",
-      "en_sha256": "da31436bf565ee077163da1e5b34a229da011788c69820df92ef77eb8b6b4a39",
-      "origin": "ai"
+      "en_sha256": "da31436bf565ee077163da1e5b34a229da011788c69820df92ef77eb8b6b4a39"
     },
     "dataList[id=announcer_specialcheer_44_1].dlg": {
-      "pl": "„Ludzie z Zespołu Opieki nie wyglądają najlepiej. Bądźcie czujni i przyglądajcie im się.",
+      "pl": "Pracownicy Zespołu Socjalnego są w kiepskim stanie. Zwróć na nich trochę uwagi.",
       "kr_sha256": "8b7f31a31a94afcf7a06e5b326f614bc8d1f59f9e6117f0053bb74c1c9afaa9b",
-      "en_sha256": "0ea2aa2ba60318b4e02d3dacdf7e3d4c739efd3b062bc569f82869b039981d4d",
-      "origin": "ai"
+      "en_sha256": "0ea2aa2ba60318b4e02d3dacdf7e3d4c739efd3b062bc569f82869b039981d4d"
     },
     "dataList[id=announcer_specialcheer_44_2].dlg": {
-      "pl": "„Miałem nadzieję, że skończy się to bez bólu... Ale chyba i to było zbyt wielkim pragnieniem.",
+      "pl": "Wolałem, żeby skończyło się to bez bólu, ale to chyba było zbyt wygórowane życzenie.",
       "kr_sha256": "539f97fae1b4a5b2e3f70f3e7d63333ded0ebf870f75df435394e30559facd2b",
-      "en_sha256": "ffb905eb271498dbc48b8ca8cb5488277d6e511813c8122d6a6e093e542c7075",
-      "origin": "ai"
+      "en_sha256": "ffb905eb271498dbc48b8ca8cb5488277d6e511813c8122d6a6e093e542c7075"
     }
   }
 }

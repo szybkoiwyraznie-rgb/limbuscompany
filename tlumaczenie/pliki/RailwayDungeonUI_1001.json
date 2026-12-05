@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=railwayBannerTitle].content": {
-      "pl": "Otwarcie Kolei Załamania",
+      "pl": "Otwarcie Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "974086d5f9049a37515d1095d3bed3a1764151d4976bc300bd1a539b161832bf",
       "en_sha256": "8507df5b856e1528a3ffcfaf77072343d78516d473b90da7500b19f96e2c48db",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_1001_entrance_recommended_gacksung].content": {
-      "pl": "- E.G.O: Splot Nici poz. 4",
+      "pl": "- E.G.O: Interpretacja Anomalii poz. 4",
       "kr_sha256": "acfd64c6e48791b5a62b177fb6e3560f6656f7e77d2abc2abf3ce0fbbbf7cb90",
       "en_sha256": "edf27e92e93875c4aa75d21044fc254a127586109162950adc269a407029f1b3",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_dungeon_advice_1001_level_desc].content": {
-      "pl": "- Tożsamości: Synchronizacja poz. 4, poziom 55\n- E.G.O: Splot Nici poz. 4",
+      "pl": "- Tożsamości: Synchronizacja poz. 4, poziom 55\n- E.G.O: Interpretacja Anomalii poz. 4",
       "kr_sha256": "346916fb3b3138ca9037c2e5f518fbebada4bb5e2351359aa2377dd73b8c6f3d",
       "en_sha256": "4559ea5953bc1b8983486dc6fd166cbd230db33b7374f8fb2875fcb265f8b0bc",
       "origin": "ai"

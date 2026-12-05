@@ -1,0 +1,1625 @@
+# K15 — teksty AI zgodne z Tłumaczem (E-107): A = ten sam KR co wpis Tłumacza → jego przekład;
+# B = dawne nazwy AI w tekstach AI → nazwy Tłumacza (z odmianą; tylko teksty, których KR zawiera KR nazwy).
+# Wygenerowano: tools/spojnosc_tlumacza.py; stosowanie: tools/korekta_ai.py podmiany --id K15.
+# Kolumny: zakres (^plik :: adres / fragment KR) / wzorzec regex / zamiana / uwaga.
+^AbDlg_DonQuixote.json :: dataList[id=42].dialog	\APrawdziwy\ bohater\ musi\ potrzebnie\ umieć\ pokonać\ trud\.\ Wysmiemy\ znów\ przy\ następnej\ sposobności!\Z	Prawdziwy bohater pokonuje przeciwności. Spróbujmy znowu następnym razem!	A 역경을 이겨내야 진정한 영웅인 법. 다음에 다시 가보세!
+^AbDlg_DonQuixote.json :: dataList[id=49].dialog	\APrawdziwy\ bohater\ musi\ potrzebnie\ umieć\ pokonać\ trud\.\ Wysmiemy\ znów\ przy\ następnej\ sposobności!\Z	Prawdziwy bohater pokonuje przeciwności. Spróbujmy znowu następnym razem!	A 역경을 이겨내야 진정한 영웅인 법. 다음에 다시 가보세!
+^AbDlg_DonQuixote.json :: dataList[id=50].dialog	\APrawdziwy\ bohater\ musi\ potrzebnie\ umieć\ pokonać\ trud\.\ Wysmiemy\ znów\ przy\ następnej\ sposobności!\Z	Prawdziwy bohater pokonuje przeciwności. Spróbujmy znowu następnym razem!	A 역경을 이겨내야 진정한 영웅인 법. 다음에 다시 가보세!
+^AbDlg_Merusault.json :: dataList[id=6].dialog	\AUdało\ mi\ się\.\Z	Udało się.	A 해냈다.
+^AbDlg_Merusault.json :: dataList[id=7].dialog	\ANie\ udało\ mi\ się\.\Z	Nie udało się.	A 실패했군.
+^AbDlg_Outis.json :: dataList[id=6].dialog	\ATo\ zwycięstwo\ można\ przypisać\ wyłącznie\ waszemu\ doskonałemu\ planowaniu\.\Z	Zwyciężyliśmy wyłącznie dzięki znakomitemu planowi.	A 훌륭한 작전 덕분에 승리했을 뿐입니다.
+^AbDlg_Ryoshu.json :: dataList[id=6].dialog	\APowstało\ z\ tego\ piękne\ dzieło\.\Z	Wyszło piękne dzieło.	A 아름다운 작품을 하나 만들었지.
+^AbDlg_YiSang.json :: dataList[id=14].dialog	\ACzłowiek\ ma\ popadać\ w\ rozpacz\.\Z	Człowiecze, rozpaczaj.	A 사람은 절망하라.
+^AbDlg_YiSang.json :: dataList[id=7].dialog	\ACzłowiek\ ma\ popadać\ w\ rozpacz\.\Z	Człowiecze, rozpaczaj.	A 사람은 절망하라.
+^AbEvents-a1c5p3.json :: dataList[id=810001].title	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^AbEvents-a1c5p3.json :: dataList[id=810101].title	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^AbEvents-a1c5p3.json :: dataList[id=810201].title	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^AbEvents-a1c6p3.json :: dataList[id=816601].title	\AHeathcliff\ o\ Złamanym\ Sercu\Z	Heathcliff o Rozdartym Sercu	A 마음이 찢겨진 히스클리프
+^AbEvents-a1c6p3.json :: dataList[id=816602].title	\AHeathcliff\ o\ Złamanym\ Sercu\Z	Heathcliff o Rozdartym Sercu	A 마음이 찢겨진 히스클리프
+^AbEvents-a1c7p3.json :: dataList[id=837601].title	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^AbEvents-a1c9p2.json :: dataList[id=132001].title	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^AbEvents-a1c9p2.json :: dataList[id=876301].title	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^AbEvents-a1c9p2.json :: dataList[id=876701].title	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^AbEvents-walpu10.json :: dataList[id=97112201].title	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^AbEvents.json :: dataList[id=1040801].title	\ASpróbuj\ Zagadać\Z	Zagadnąć	A 말을 건네본다
+^AbEvents.json :: dataList[id=804501].title	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^AbEvents.json :: dataList[id=804601].title	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^AbEvents.json :: dataList[id=804701].title	\ABy\ Nikt\ Nie\ Płakał\Z	Aby Nikt Nie Płakał	A 누구도 울지 않도록
+^AbEvents.json :: dataList[id=805002].title	\APostaw\ mu\ przeszkodę\.\Z	Zastąpić mu drogę.	A 막아선다.
+^AbEvents.json :: dataList[id=805004].title	\APostaw\ mu\ przeszkodę\.\Z	Zastąpić mu drogę.	A 막아선다.
+^AbEvents.json :: dataList[id=805006].title	\APostaw\ mu\ przeszkodę\.\Z	Zastąpić mu drogę.	A 막아선다.
+^AbEvents.json :: dataList[id=805901].title	\ADługonoga\ Wróżka\Z	Wróżka-Długonóżka	A 키다리 요정
+^AbEvents.json :: dataList[id=851001].title	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^AbEvents.json :: dataList[id=852701].title	\AForma,\ Którą\ Wypełnia\ Pustka\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^AbEvents_Mirror8.json :: dataList[id=97111601].title	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^AbEvents_Refraction2.json :: dataList[id=853901].title	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^AbEvents_Refraction2.json :: dataList[id=854101].title	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^AbEvents_Refraction2.json :: dataList[id=854401].title	\ABy\ Nikt\ Nie\ Płakał\Z	Aby Nikt Nie Płakał	A 누구도 울지 않도록
+^AbEvents_Refraction2.json :: dataList[id=854501].title	\ADługonoga\ Wróżka\Z	Wróżka-Długonóżka	A 키다리 요정
+^AbEvents_Refraction2.json :: dataList[id=855001].title	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^AbEvents_Refraction2.json :: dataList[id=855501].title	\AMaszyna\ Transportowa\ na\ Parę\Z	Parowa Maszyna Transportowa	A 증기 운반 기계
+^AbEvents_Refraction3.json :: dataList[id=857701].title	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^AbEvents_Refraction4.json :: dataList[id=862903].title	\AKról\ w\ Spętaniu\Z	Spętany Król	A 묶인 왕
+^ActionEvents-a1c5p3.json :: dataList[id=10505].options[#1].message	\AOdpuszczamy\.\Z	Odejść.	A 자리를 떠난다.
+^ActionEvents-a1c7p3.json :: dataList[id=10702].options[#2].message	\AOdpuszczamy\.\Z	Odejść.	A 자리를 떠난다.
+^ActionEvents-cultivation.json :: dataList[id=971073].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Drgania\Z	Po wyborze otrzymujesz E.G.O Gift (Drżenie)	A 선택 시, 진동 E.G.O GIFT 획득
+^ActionEvents-pilgrimage.json :: dataList[id=971078].options[#0].messageDesc	\ATest\ z\ Przewagą\ Gniewu\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Gniew · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	A 분노 · 우울 유리 판정 성공 시, 범용 E.G.O GIFT 획득
+^ActionEvents-tktRe.json :: dataList[id=10815].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Żądza · Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	A 색욕 · 나태 유리 판정 성공 시, 범용 E.G.O GIFT 획득
+^ActionEvents-tktRe.json :: dataList[id=10816].options[#2].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Drgania\Z	Po wyborze otrzymujesz E.G.O Gift (Drżenie)	A 선택 시, 진동 E.G.O GIFT 획득
+^ActionEvents-walpu10.json :: dataList[id=971122].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^ActionEvents-walpu10.json :: dataList[id=971124].name	\ABiuro\ Klina\Z	Biuro Klin	A 쐐기 사무소
+^ActionEvents-walpu10.json :: dataList[id=971124].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Drgania\Z	Po wyborze otrzymujesz E.G.O Gift (Drżenie)	A 선택 시, 진동 E.G.O GIFT 획득
+^ActionEvents-walpu10.json :: dataList[id=971125].name	\ABiuro\ Klina\Z	Biuro Klin	A 쐐기 사무소
+^ActionEvents-walpu10.json :: dataList[id=971125].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Drgania\Z	Po wyborze otrzymujesz E.G.O Gift (Drżenie)	A 선택 시, 진동 E.G.O GIFT 획득
+^ActionEvents-walpu4.json :: dataList[id=971032].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Krwawienia\Z	Po wyborze otrzymujesz E.G.O Gift (Krwawienie)	A 선택 시, 출혈 E.G.O GIFT 획득
+^ActionEvents-walpu6.json :: dataList[id=971062].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents-walpu6.json :: dataList[id=971063].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents-walpu6.json :: dataList[id=971063].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents-walpu8.json :: dataList[id=971090].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Krwawienia\Z	Po wyborze otrzymujesz E.G.O Gift (Krwawienie)	A 선택 시, 출혈 E.G.O GIFT 획득
+^ActionEvents-walpu8.json :: dataList[id=971092].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents-walpu8.json :: dataList[id=971096].options[#1].message	\AOdmawiamy\.\Z	Odmówić.	A 거절한다.
+^ActionEvents.json :: dataList[id=102001].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\Z	Otrzymujesz E.G.O Gift	A E.G.O GIFT 획득
+^ActionEvents.json :: dataList[id=102001].options[#1].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\Z	Otrzymujesz E.G.O Gift	A E.G.O GIFT 획득
+^ActionEvents.json :: dataList[id=102001].options[#2].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\Z	Otrzymujesz E.G.O Gift	A E.G.O GIFT 획득
+^ActionEvents.json :: dataList[id=10200301].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\Z	Otrzymujesz E.G.O Gift	A E.G.O GIFT 획득
+^ActionEvents.json :: dataList[id=103001].options[#2].message	\AMilczymy\.\Z	Milczeć.	A 침묵한다.
+^ActionEvents.json :: dataList[id=10309].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\Z	Otrzymujesz E.G.O Gift	A E.G.O GIFT 획득
+^ActionEvents.json :: dataList[id=10401].options[#1].message	\AOdpuszczamy\.\Z	Odejść.	A 자리를 떠난다.
+^ActionEvents.json :: dataList[id=801501].options[#1].message	\AOdmawiamy\.\Z	Odmówić.	A 거절한다.
+^ActionEvents.json :: dataList[id=910301].options[#0].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\Z	Otrzymujesz E.G.O Gift	A E.G.O GIFT 획득
+^ActionEvents.json :: dataList[id=910301].options[#1].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\Z	Otrzymujesz E.G.O Gift	A E.G.O GIFT 획득
+^ActionEvents.json :: dataList[id=910301].options[#2].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\Z	Otrzymujesz E.G.O Gift	A E.G.O GIFT 획득
+^ActionEvents_Mirror4.json :: dataList[id=971025].options[#1].message	\AIgnorujemy\ i\ ruszamy\ dalej\.\Z	Zignorować.	A 무시한다.
+^ActionEvents_Mirror6.json :: dataList[id=971056].options[#1].message	\AIgnorujemy\ ich\.\Z	Zignorować.	A 무시한다.
+^ActionEvents_Mirror8.json :: dataList[id=971115].options[#1].message	\AIgnorujemy\ ich\.\Z	Zignorować.	A 무시한다.
+^ActionEvents_Mirror8.json :: dataList[id=971116].name	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^ActionEvents_Mirror8.json :: dataList[id=971120].options[#1].message	\AOdmawiamy\.\Z	Odmówić.	A 거절한다.
+^ActionEvents_Refraction5.json :: dataList[id=863301].options[#0].message	\AIgnorujemy\ ich\.\Z	Zignorować.	A 무시한다.
+^ActionEvents_Ycgd.json :: dataList[id=10508].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Smutku\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Krwawienia\.\Z	Test z ułatwieniem (Żądza · Przygnębienie). Sukces: otrzymujesz E.G.O Gift (Krwawienie)	A 색욕 · 우울 유리 판정 성공 시, 출혈 E.G.O GIFT 획득
+^ActionEvents_Ycgd.json :: dataList[id=910701].options[#0].message	\APrzyciskamy\ jeden\ z\ przycisków\ w\ górnym\ rzędzie\.\Z	Nacisnąć jeden z przycisków w górnym rzędzie.	A 제일 윗열의 버튼 중 하나를 눌러본다.
+^ActionEvents_Ycgd.json :: dataList[id=910701].options[#1].message	\APrzyciskamy\ jeden\ z\ przycisków\ w\ środkowym\ rzędzie\.\Z	Nacisnąć jeden z przycisków w środkowym rzędzie.	A 중간 열의 버튼 중 하나를 눌러본다.
+^ActionEvents_Ycgd.json :: dataList[id=910701].options[#2].message	\APrzyciskamy\ jeden\ z\ przycisków\ w\ dolnym\ rzędzie\.\Z	Nacisnąć jeden z przycisków w dolnym rzędzie.	A 제일 아랫열의 버튼 중 하나를 눌러본다.
+^ActionEvents_Ycgd.json :: dataList[id=910701].options[#2].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Otrzymujesz E.G.O Gift (uniwersalny)	A 범용 E.G.O GIFT 획득
+^ActionEvents_Ycgd.json :: dataList[id=971050].options[#0].messageDesc	\ATest\ z\ Przewagą\ Żądzy\ i\ Dumy\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Żądza · Pycha). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	A 색욕 · 오만 유리 판정 성공 시, 범용 E.G.O GIFT 획득
+^ActionEvents_exme.json :: dataList[id=10901].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Poise\Z	Po wyborze otrzymujesz E.G.O Gift (Oddech)	A 선택 시, 호흡 E.G.O GIFT 획득
+^ActionEvents_exme.json :: dataList[id=10901].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Krwawienia\Z	Po wyborze otrzymujesz E.G.O Gift (Krwawienie)	A 선택 시, 출혈 E.G.O GIFT 획득
+^ActionEvents_exme.json :: dataList[id=10901].options[#2].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents_exme.json :: dataList[id=10901].options[#3].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Cięcia\Z	Po wyborze otrzymujesz E.G.O Gift (Cięcie)	A 선택 시, 참격 E.G.O GIFT 획득
+^ActionEvents_exme.json :: dataList[id=10902].options[#1].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Dumy\ —\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (uniwersalny)	A 탐식 · 오만 유리 판정 진행 시, 범용 E.G.O GIFT 획득
+^ActionEvents_lcbcheckup-re.json :: dataList[id=10713].name	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격지네
+^ActionEvents_lcbcheckup-re.json :: dataList[id=10714].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents_lcbcheckup-re.json :: dataList[id=971102].name	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격지네
+^ActionEvents_lcbcheckup-re.json :: dataList[id=971103].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents_lcbcheckup.json :: dataList[id=971042].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Poparzenia\Z	Po wyborze otrzymujesz E.G.O Gift (Oparzenie)	A 선택 시, 화상 E.G.O GIFT 획득
+^ActionEvents_lcbcheckup.json :: dataList[id=971042].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Rupture\Z	Po wyborze otrzymujesz E.G.O Gift (Rozerwanie)	A 선택 시, 파열 E.G.O GIFT 획득
+^ActionEvents_lcbcheckup.json :: dataList[id=971042].options[#2].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents_lcbcheckup.json :: dataList[id=971047].options[#1].message	\AOdmawiamy\.\Z	Odmówić.	A 거절한다.
+^ActionEvents_lcbcheckup.json :: dataList[id=971048].options[#0].message	\AIgnorujemy\ i\ ruszamy\ dalej\.\Z	Zignorować.	A 무시한다.
+^ActionEvents_mowe-re.json :: dataList[id=971080].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Krwawienia\Z	Po wyborze otrzymujesz E.G.O Gift (Krwawienie)	A 선택 시, 출혈 E.G.O GIFT 획득
+^ActionEvents_mowe-re.json :: dataList[id=971084].options[#1].messageDesc	\ATest\ z\ Przewagą\ Zazdrości\ i\ Gniewu\.\ Sukces\ daje\ podarunek\ E\.G\.O\ Charge\.\Z	Test z ułatwieniem (Zazdrość · Gniew). Sukces: otrzymujesz E.G.O Gift (Ładunek)	A 질투 · 분노 유리 판정 성공 시, 충전 E.G.O GIFT 획득
+^ActionEvents_mowe.json :: dataList[id=97102801].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents_mowe.json :: dataList[id=97102802].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Po wyborze otrzymujesz E.G.O Gift (uniwersalny)	A 선택 시, 범용 E.G.O GIFT 획득
+^ActionEvents_mowe.json :: dataList[id=971031].options[#1].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Krwawienia\Z	Po wyborze otrzymujesz E.G.O Gift (Krwawienie)	A 선택 시, 출혈 E.G.O GIFT 획득
+^ActionEvents_night-clean-up-re.json :: dataList[id=971108].options[#0].messageDesc	\AWybierz,\ by\ zdobyć\ podarunek\ E\.G\.O\ Rupture\Z	Po wyborze otrzymujesz E.G.O Gift (Rozerwanie)	A 선택 시, 파열 E.G.O GIFT 획득
+^ActionEvents_night-clean-up.json :: dataList[id=971054].options[#0].messageDesc	\ATest\ z\ Przewagą\ Ochłoty\ i\ Dumy\ —\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Obżarstwo · Pycha): otrzymujesz E.G.O Gift (uniwersalny)	A 탐식 · 오만 유리 판정 진행 시, 범용 E.G.O GIFT 획득
+^ActionEvents_tkt.json :: dataList[id=10512].options[#0].messageDesc	\ATest\ z\ Przewagą\ Smutku\ i\ Lenistwa\.\ Sukces\ daje\ podarunek\ E\.G\.O\ bez\ atrybutu\.\Z	Test z ułatwieniem (Przygnębienie · Lenistwo). Sukces: otrzymujesz E.G.O Gift (uniwersalny)	A 우울 · 나태 유리 판정 성공 시, 범용 E.G.O GIFT 획득
+^ActionEvents_tkt.json :: dataList[id=10515].options[#1].message	\AIgnorujemy\ i\ ruszamy\ dalej\.\Z	Zignorować.	A 무시한다.
+^ActionEvents_tkt.json :: dataList[id=910901].options[#0].message	\APrzyciskamy\ jeden\ z\ przycisków\ w\ górnym\ rzędzie\.\Z	Nacisnąć jeden z przycisków w górnym rzędzie.	A 제일 윗열의 버튼 중 하나를 눌러본다.
+^ActionEvents_tkt.json :: dataList[id=910901].options[#1].message	\APrzyciskamy\ jeden\ z\ przycisków\ w\ środkowym\ rzędzie\.\Z	Nacisnąć jeden z przycisków w środkowym rzędzie.	A 중간 열의 버튼 중 하나를 눌러본다.
+^ActionEvents_tkt.json :: dataList[id=910901].options[#2].message	\APrzyciskamy\ jeden\ z\ przycisków\ w\ dolnym\ rzędzie\.\Z	Nacisnąć jeden z przycisków w dolnym rzędzie.	A 제일 아랫열의 버튼 중 하나를 눌러본다.
+^ActionEvents_tkt.json :: dataList[id=910901].options[#2].messageDesc	\AZdobądź\ podarunek\ E\.G\.O\ bez\ atrybutu\Z	Otrzymujesz E.G.O Gift (uniwersalny)	A 범용 E.G.O GIFT 획득
+^Announcer.json :: dataList[id=19].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^Announcer.json :: dataList[id=28].name	\AWergiliusz\Z	Vergilius	A 베르길리우스
+^AnnouncerVoiceType.json :: dataList[id=Defeat].content	\APorażka\ w\ walce\Z	Porażka	A 전투 패배
+^AnnouncerVoiceType.json :: dataList[id=Win].content	\AZwycięstwo\ w\ walce\Z	Zwycięstwo	A 전투 승리
+^BattleKeywords-a1c10p1.json :: dataList[id=HorribleEat].name	\APowtarzanie\ Powtórzeń\Z	Powtórka w pętli	A 반복 재생 반복
+^BattleKeywords-a1c10p1.json :: dataList[id=HorribleTerror].name	\APrzerażające\ Nieskończone\ Odtwarzanie\Z	Straszliwa nieskończona powtórka	A 끔찍한 반복 재생
+^BattleKeywords-a1c10p1.json :: dataList[id=NoirBindArmor].name	\ALe\ Noir:\ Tkanina\ Czesankowa\Z	Le Noir: wełna czesankowa	A 르누아르 우스티드 원단
+^BattleKeywords-a1c10p2.json :: dataList[id=ChargeKhaki].name	\ABezwładność\ Dryfowania\Z	Bezwładność dryfu	A 표류 관성
+^BattleKeywords-a1c10p2.json :: dataList[id=ThreadDye].name	\ABarwiona\ Nić\Z	Farbiarnia	A 염색실
+^BattleKeywords-a1c10p3.json :: dataList[id=GoldenFabricWarderFirstPhase].name	\ABezruch\Z	Zatrzymanie	A 정지
+^BattleKeywords-a1c10p3.json :: dataList[id=GoldenFabricWarderSecondPhase].name	\ABezruch\Z	Zatrzymanie	A 정지
+^BattleKeywords-a1c10p3.json :: dataList[id=GoldenFabricWarderThirdPhase].name	\ABezruch\Z	Zatrzymanie	A 정지
+^BattleKeywords-a1c5p1.json :: dataList[id=AaCePaBa].name	\AKompulsja\Z	Przymus	A 강박
+^BattleKeywords-a1c5p2.json :: dataList[id=AaCePbBe].name	\AZemsta\Z	Odwet	A 앙갚음
+^BattleKeywords-a1c5p2.json :: dataList[id=AaCePbBf].name	\AZemsta\Z	Odwet	A 앙갚음
+^BattleKeywords-a1c5p3.json :: dataList[id=AaCePcBa].name	\AOznaczony\Z	Naznaczenie	A 표식
+^BattleKeywords-a1c5p3.json :: dataList[id=AaCePcBl].name	\APojmanie\Z	Pochwycenie	A 포획
+^BattleKeywords-a1c6p2.json :: dataList[id=AaCfPbBc].name	\AWybuchowy\ Gniew\Z	Wybuchowy gniew	A 폭발하는 분노
+^BattleKeywords-a1c6p2.json :: dataList[id=AaCfPbBd].name	\AGłęboka\ Żałoba\Z	Głęboka strata	A 깊은 상실
+^BattleKeywords-a1c6p2.json :: dataList[id=AaCfPbBf].name	\AKompleks\ Niższości\Z	Kompleks niższości	A 열등감
+^BattleKeywords-a1c6p3.json :: dataList[id=AaCfPcBe].name	\AGłęboka\ Żałoba\Z	Głęboka strata	A 깊은 상실
+^BattleKeywords-a1c6p3.json :: dataList[id=AaCfPcBn].name	\ARwające\ Serce\Z	Pękające serce	A 찢어지는 마음
+^BattleKeywords-a1c6p3.json :: dataList[id=AaCfPcBo].name	\APostanowienie\Z	Determinacja	A 각오
+^BattleKeywords-a1c6p3.json :: dataList[id=AaCfPcBq].name	\AZłamane\ Serce\Z	Rozdarte serce	A 찢긴 마음
+^BattleKeywords-a1c6p3.json :: dataList[id=AaCfPcBs].name	\ANie\ Przeszkadzaj\Z	Nie przeszkadzaj	A 방해하지마
+^BattleKeywords-a1c7p1.json :: dataList[id=BloodDinner].name	\AKrwawa\ Uczta\Z	Krwawa uczta	A 혈찬
+^BattleKeywords-a1c7p1.json :: dataList[id=BloodScissor].name	\AKrwawe\ Ostrza\ Nożyc\Z	Krwawe ostrza nożyc	A 핏빛 가위날
+^BattleKeywords-a1c7p1.json :: dataList[id=ConcentratedAttack].name	\AAtak\ Skupiony\Z	Skupiony atak	A 집중 공격
+^BattleKeywords-a1c7p1.json :: dataList[id=StarvingBarberOne].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^BattleKeywords-a1c7p1.json :: dataList[id=StarvingBarberTwo].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^BattleKeywords-a1c7p2.json :: dataList[id=BloodyHand].name	\AKrwawa\ Dłoń\Z	Ręka zbroczona krwią	A 피로 물든 손
+^BattleKeywords-a1c7p2.json :: dataList[id=StarvingDolcineaOne].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^BattleKeywords-a1c7p2.json :: dataList[id=StarvingDolcineaServant].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^BattleKeywords-a1c7p2.json :: dataList[id=StarvingPriestOne].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^BattleKeywords-a1c7p3.json :: dataList[id=ConfinementOfGoldenBranch].name	\APrzymusowy\ Arbitraż\ Złotej\ Gałęzi\Z	Wymuszony arbitraż Złotej Gałęzi	A 황금가지의 강제 조율
+^BattleKeywords-a1c7p3.json :: dataList[id=OneDropNutrition].name	\AKropla\ Pożywienia\Z	Kropla pożywienia	A 한 방울의 양분
+^BattleKeywords-a1c7p3.json :: dataList[id=RegainedStrength].name	\APowracający\ Popęd\ Krwi\Z	Powracająca żądza krwi	A 다시 도는 피의 충동
+^BattleKeywords-a1c7p3.json :: dataList[id=StarvingDonqui].name	\AWygłodniały\ i\ Zwiędnięty\Z	Głód i zgrzybiałość	A 굶주림과 노쇠
+^BattleKeywords-a1c7p3.json :: dataList[id=StarvingPriestTwo].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^BattleKeywords-a1c7p3.json :: dataList[id=WornHeart].name	\AWytarte\ Serce\Z	Zużyte serce	A 닳아버린 마음
+^BattleKeywords-a1c8p3.json :: dataList[id=EgoErodeReplica].name	\AKorozja\ E\.G\.O\ \-\ Korporacja\ N\Z	Korozja E.G.O - N Corp.	A E.G.O 침식 - N사
+^BattleKeywords-a1c8p3.json :: dataList[id=OutpouringAnger].name	\AOstatnie\ Zrywy\Z	Ostatni zryw	A 발악
+^BattleKeywords-a1c9114.json :: dataList[id=A1c971a].name	\AWrzący\ Gniew\Z	Wrzący gniew	A 끓어오르는 분노
+^BattleKeywords-a1c9116.json :: dataList[id=Persistent].name	\AWytrwałość\Z	Nieustępliwość	A 끈질김
+^BattleKeywords-a1c9p2.json :: dataList[id=LvDownLittleFingerBoss].name	\AWyczekiwanie\Z	Obserwacja z dystansu	A 관망
+^BattleKeywords-a1c9p3.json :: dataList[id=FutureEyeOn].name	\AOko\ Prekognicji\Z	Oko przewidywania	A 예지안
+^BattleKeywords-a1c9p3.json :: dataList[id=LivingSpecimenTheRings].name	\ATeatr\ Ciała\Z	Teatr Ciał	A 신체관극
+^BattleKeywords-a1c9p3.json :: dataList[id=LookingFuture].name	\APrzyspieszająca\ Przyszłość\Z	Przyspieszająca przyszłość	A 가속하는 미래
+^BattleKeywords-a1c9p3.json :: dataList[id=LvDownLittleFingerBossTwo].name	\ARana\ Ostrza\ Gwiazdy\ Tiansha\ \[天殺星傷\]\Z	Rana gwiazdy niebobójczej	A 천살성상[天殺星傷]
+^BattleKeywords-a1c9p3.json :: dataList[id=LvUpFireFly].name	\AWzrost\ Dostrojenia\ E\.G\.O\Z	Wzrost dostrojenia E.G.O	A E.G.O 감응도 증가
+^BattleKeywords-a1c9p3.json :: dataList[id=LvUpHohenheimBigBird].name	\AWzrost\ Dostrojenia\ E\.G\.O\Z	Wzrost dostrojenia E.G.O	A E.G.O 감응도 증가
+^BattleKeywords-a1c9p3.json :: dataList[id=ObsessionAndGreed].name	\AShin\ \(心\)\ \-\ Valencina\Z	Shin - Valencina	A 신(心) - 발렌치나
+^BattleKeywords-a1c9p3.json :: dataList[id=SignAwakenSinclair].name	\AZnak\ \-\ Manifestacja\ Przyszłości\Z	Znak - Objawienie Przyszłości	A 표지 - 미래현현
+^BattleKeywords-a1c9p3.json :: dataList[id=WillAwakenSinclair].name	\AShin\ \(心\)\ \-\ Pewien\ Sinclair\Z	Shin - Pewien Sinclair	A 신(心) - 어느 싱클레어
+^BattleKeywords-cultivation.json :: dataList[id=DrunkDrifter_LowMorale].name	\APijanica\ Nocny\ Wędrowiec\Z	Nocny Wędrowiec Pijanej Dłoni	A 취수야객
+^BattleKeywords-cultivation.json :: dataList[id=DrunkDrifter_Panic].name	\APijanica\ Nocny\ Wędrowiec\Z	Nocny Wędrowiec Pijanej Dłoni	A 취수야객
+^BattleKeywords-mowe.json :: dataList[id=KeptBlood].name	\AZmagazynowana\ Krew\Z	Zatrzymana krew	A 머금은 피
+^BattleKeywords-pilgrimage.json :: dataList[id=NervousImpairment].name	\AUszkodzenie\ Nerwów\Z	Uszkodzenie nerwów	A 신경 손상
+^BattleKeywords-pilgrimage.json :: dataList[id=ParticipationMod].name	\AStan\ Bojowy\Z	Wejście do walki	A 참전
+^BattleKeywords-pilgrimage.json :: dataList[id=WaitingforCommandMod].name	\AStan\ Oczekiwania\Z	Oczekiwanie na rozkaz	A 명령 대기
+^BattleKeywords-schema.json :: dataList[id=EngageToBattleEnemy].name	\AGotowość\ Bojowa\Z	Gotów do boju	A 임전
+^BattleKeywords-twth.json :: dataList[id=PanicChangeLock].name	\AZablokowana\ Panika\Z	Stała panika	A 패닉 변경 불가
+^BattleKeywords-walpu10.json :: dataList[id=DawnOffice_LowMorale].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^BattleKeywords-walpu10.json :: dataList[id=DawnOffice_Panic].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^BattleKeywords-walpu10.json :: dataList[id=LoneFixer].name	\ASamotny\ Fixer\Z	Samotny Fikser	A 고독한 해결사
+^BattleKeywords-walpu10.json :: dataList[id=PhilipShield].name	\ATarcza\ z\ Piór\Z	Tarcza z piór	A 깃털 방패
+^BattleKeywords-walpu10.json :: dataList[id=PhilipSword].name	\AKipiący\ Miecz\Z	Rozżarzone ostrze	A 이글거리는 검
+^BattleKeywords-walpu10.json :: dataList[id=WalpuTenWedgeOffice].name	\ABiuro\ Klina\Z	Biuro Klin	A 쐐기 사무소
+^BattleKeywords-walpu10.json :: dataList[id=WedgeOffice_LowMorale].name	\ABiuro\ Klina\Z	Biuro Klin	A 쐐기 사무소
+^BattleKeywords-walpu10.json :: dataList[id=WedgeOffice_Panic].name	\ABiuro\ Klina\Z	Biuro Klin	A 쐐기 사무소
+^BattleKeywords-walpu4.json :: dataList[id=ImpendingCollapse].name	\ANieuchronny\ Upadek\Z	Nieuchronny rozpad	A 붕괴 임박
+^BattleKeywords-walpu6.json :: dataList[id=WornOutKnight].name	\AZwietczały\ Rycerz\Z	Wysłużony rycerz	A 닳디 닳은 기사
+^BattleKeywords-ycgd.json :: dataList[id=Grudge].name	\ANarastający\ Żal\Z	Narastająca uraza	A 맺혀가는 응어리
+^BattleKeywords.json :: dataList[id=BladelineagePride].name	\APostawa\ Salsu\Z	Postawa zabójcy	A 살수본위
+^BattleKeywords.json :: dataList[id=Blame_LowMorale].name	\APogarda\Z	Potępienie	A 비난
+^BattleKeywords.json :: dataList[id=Blame_Panic].name	\APogarda\Z	Potępienie	A 비난
+^BattleKeywords.json :: dataList[id=BloodPocket].name	\ASakiewka\ Krwi\Z	Bukłak Krwi	A 피주머니
+^BattleKeywords.json :: dataList[id=BloodScissorPersonalityFirst].name	\AZakrwawione\ Ostrza\ Nożyc\Z	Krwawe ostrza nożyc	A 핏빛 가위날
+^BattleKeywords.json :: dataList[id=BloodyHandGregFirst].name	\AZakrwawiona\ Dłoń\Z	Ręka zbroczona krwią	A 피로 물든 손
+^BattleKeywords.json :: dataList[id=Bull_ReinforcedSadness].name	\ARozszerzający\ Smutek\Z	Wzbierający smutek	A 팽창하는 슬픔
+^BattleKeywords.json :: dataList[id=Bullet_Crab].name	\APocisk\ ze\ Starego\ Pancerza\ Kraba\Z	Pocisk ze starej skorupy	A 오래된 게딱지 탄
+^BattleKeywords.json :: dataList[id=ChargeKhakiAlly].name	\ABezwładność\ Dryfu\Z	Bezwładność dryfu	A 표류 관성
+^BattleKeywords.json :: dataList[id=Choice_9010400101].name	\APostanowienie\Z	Determinacja	A 각오
+^BattleKeywords.json :: dataList[id=CyclingKarma].name	\AKrążąca\ Karma\Z	Krążąca karma	A 순환하는 업보
+^BattleKeywords.json :: dataList[id=DawnTeam].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^BattleKeywords.json :: dataList[id=DespairKnightEGOAlly].name	\AOstrze\ Zapomnianego\ Rycerza\Z	Miecz Zapomnianego Rycerza	A 잊혀진 기사의 검
+^BattleKeywords.json :: dataList[id=DespairKnightEGOMind].name	\AZwietrzała\ Duma\Z	Wytarta duma	A 닳아버린 긍지
+^BattleKeywords.json :: dataList[id=DistortedDongrangEarnestAchievement].name	\AGorliwy\ Dorobek\Z	Upragnione osiągnięcie	A 간절한 성과
+^BattleKeywords.json :: dataList[id=DistortedDongrangEmptyHonor].name	\APusta\ Chwała\Z	Pusty zaszczyt	A 공허한 영예
+^BattleKeywords.json :: dataList[id=DistortedDongrangFruition].name	\ADojrzały\ Owoc\Z	Zawiązany owoc	A 맺힌 결실
+^BattleKeywords.json :: dataList[id=DistortedDongrangRadiantVanity].name	\AJaśniejąca\ Próżność\Z	Lśniąca próżność	A 빛나는 허영
+^BattleKeywords.json :: dataList[id=DogThunder].name	\APiorun\Z	Błyskawica	A 번개
+^BattleKeywords.json :: dataList[id=DongbaekFullBloomDisplay].name	\APełen\ Rozkwit\Z	Pełen rozkwit	A 만개
+^BattleKeywords.json :: dataList[id=DongbaekFullBloom].name	\APełen\ Rozkwit\Z	Pełen rozkwit	A 만개
+^BattleKeywords.json :: dataList[id=DongbaekShowdown].name	\AKonfrontacja\Z	Pojedynek	A 대결
+^BattleKeywords.json :: dataList[id=EgoAwakenDongrangRadiantDesire].name	\AJaśniejące\ Pożądanie\Z	Lśniące pragnienie	A 빛나는 욕망
+^BattleKeywords.json :: dataList[id=EgoAwakenDongrangTreeDisplay].name	\APobór\ Substancji\Z	Wchłanianie składników odżywczych	A 양분 흡수
+^BattleKeywords.json :: dataList[id=EgoAwakenDongrangTree].name	\APobór\ Substancji\Z	Wchłanianie składników odżywczych	A 양분 흡수
+^BattleKeywords.json :: dataList[id=EmergencyFeed].name	\AAwaryjna\ Dostawa\ Substancji\Z	Awaryjne uzupełnienie składników	A 긴급 영양 보급
+^BattleKeywords.json :: dataList[id=EngageToBattle].name	\AGotowość\ Bojowa\Z	Gotów do boju	A 임전
+^BattleKeywords.json :: dataList[id=Enrage].name	\AFuria\Z	Szał	A 광란
+^BattleKeywords.json :: dataList[id=Exalted].name	\APodniesienie\ Moralu\Z	Podniesienie morale	A 고양
+^BattleKeywords.json :: dataList[id=FaubismMaskMeursault].name	\ALe\ Fauvisme\ \-\ Masque\ de\ Chien\Z	Fowizm - Masque de Chien	A 야수파 - 마스크 드 시앵
+^BattleKeywords.json :: dataList[id=Fragile_Mind_LowMorale].name	\AChwiejne\ Serce\Z	Chwiejne serce	A 위태로운 마음
+^BattleKeywords.json :: dataList[id=Fragile_Mind_Panic].name	\ARoztrzęsione\ Serce\Z	Rozchwiane serce	A 흐트러진 마음
+^BattleKeywords.json :: dataList[id=FutureEyeOnRodion].name	\AOko\ Prekognicji\Z	Oko przewidywania	A 예지안
+^BattleKeywords.json :: dataList[id=GlowingLantern].name	\AWabik\ Wróżek\Z	Wróżkowa przynęta	A 미끼 요정
+^BattleKeywords.json :: dataList[id=GrudgePersonal].name	\ANarastający\ Żal\Z	Narastająca uraza	A 맺혀가는 응어리
+^BattleKeywords.json :: dataList[id=HeishouSupportProtect].name	\AStraż\ Władcy\Z	Straż	A 호위
+^BattleKeywords.json :: dataList[id=HoldingBreath].name	\AGłęboki\ Wdech\Z	Głęboki wdech	A 깊은 들숨
+^BattleKeywords.json :: dataList[id=Liu_Meursault_Guard_Buff].name	\AWielka\ Góra\Z	Góra Tai	A 태산
+^BattleKeywords.json :: dataList[id=LivingSpecimenPersonality].name	\ATeatr\ Ciała\Z	Teatr Ciał	A 신체관극
+^BattleKeywords.json :: dataList[id=LookingFutureRodion].name	\APrzyspieszająca\ Przyszłość\Z	Przyspieszająca przyszłość	A 가속하는 미래
+^BattleKeywords.json :: dataList[id=MeleeCover].name	\AWsparcie\ z\ Bliska\Z	Wsparcie w zwarciu	A 근접 지원
+^BattleKeywords.json :: dataList[id=Meursault_Last_Remodeling].name	\AOstateczna\ Przeróbka\Z	Ostatnia modyfikacja	A 마지막 개조
+^BattleKeywords.json :: dataList[id=NiddlePinGather].name	\AMałe\ i\ Ostre\ Gwoździe\Z	Drobne, ostre gwoździe	A 작고 뾰족한 못
+^BattleKeywords.json :: dataList[id=PinkRibbon].name	\ARóżowa\ Wstążka\Z	Różowe wstążki	A 분홍 리본
+^BattleKeywords.json :: dataList[id=PinkRibbon_Ishmael].name	\ARóżowa\ Wstążka\Z	Różowe wstążki	A 분홍 리본
+^BattleKeywords.json :: dataList[id=Predation].name	\ADrapieżność\Z	Pożeranie	A 포식
+^BattleKeywords.json :: dataList[id=RootSoupKimPersonal].name	\APochwa\ Przesiąknięta\ Urazą\Z	Pochwa przesiąknięta żalem	A 한 서린 검집
+^BattleKeywords.json :: dataList[id=Run_Panic].name	\APrzytłoczenie\Z	Zdominowanie	A 압도
+^BattleKeywords.json :: dataList[id=SwordPlayOfTheHomeland].name	\ASzermierka\ Ojczyzny\Z	Ojczysta szermierka	A 본국검술
+^BattleKeywords.json :: dataList[id=SwordPlayOfTheMemorial].name	\APamięć\Z	Ku pamięci	A 추모
+^BattleKeywords.json :: dataList[id=TimeRentalTwoPersonality].name	\AWypożyczony\ Czas\Z	Pożyczony czas	A 시간 대여
+^BattleKeywords.json :: dataList[id=Tipsiness].name	\APijaństwo\Z	Upojenie	A 취기
+^BattleKeywords.json :: dataList[id=WOverCharge].name	\ANadładowanie\Z	Przeciążenie	A 과충전
+^BattleKeywords.json :: dataList[id=WedgeOffice].name	\ABiuro\ Klinów\Z	Biuro Klin	A 쐐기 사무소
+^BattleKeywords.json :: dataList[id=WildHunt].name	\ADziki\ Gon\Z	Wild Hunt	A 와일드헌트
+^BattleKeywords.json :: dataList[id=WornHeartGreg].name	\AZmęczone\ Serce\Z	Zużyte serce	A 닳아버린 마음
+^BattleKeywords.json :: dataList[id=Zazen].name	\AMedytacja\Z	Medytacja zen	A 참선
+^BattleKeywords_Mirror4.json :: dataList[id=MDHMab].name	\AWytrzymałość\Z	Twardość	A 단단함
+^BattleKeywords_Mirror7.json :: dataList[id=FutureEyeOnMirror].name	\AOko\ Prekognicji\Z	Oko przewidywania	A 예지안
+^BattleKeywords_Refraction2.json :: dataList[id=PassedPortal_Blue].name	\AWymiar\ Emitujący\ Prąd\Z	Wymiar Tryskający Prądem	A 전류를 뿜어내는 차원
+^BattleKeywords_Refraction2.json :: dataList[id=PassedPortal_Yellow].name	\ANieustannie\ Wstrząsany\ Wymiar\Z	Nieustannie Drżący Wymiar	A 끊임없이 진동하는 차원
+^BattleKeywords_Refraction2.json :: dataList[id=TimeRental_Re].name	\APożyczony\ Czas\Z	Pożyczony czas	A 시간 대여
+^BattleKeywords_Refraction3.json :: dataList[id=MRcAfBb].name	\ACzerwono\ Ubarwiona\ Bawełna\Z	Bawełna zbroczona czerwienią	A 붉게 물든 목화
+^BattleKeywords_Refraction3.json :: dataList[id=MRcAiBa].name	\AOgnik\Z	Iskra płomienia	A 불씨
+^BattleKeywords_Refraction3.json :: dataList[id=MRcAiBc].name	\AIskra\Z	Podpalenie	A 점화
+^BattleKeywords_Refraction3.json :: dataList[id=MRcAmBd].name	\AWszystkowidzące\ Spojrzenie\Z	Spojrzenie widzące wszystko	A 전부를 보는 시선
+^BattleKeywords_Refraction4.json :: dataList[id=BigWelcome].name	\AWspaniałe\ Powitanie\Z	Wystawne powitanie	A 성대한 환대
+^BattleKeywords_Refraction4.json :: dataList[id=ThundercloudFormation].name	\AGromadząca\ się\ Chmura\ Gromu\Z	Gromadzenie burzowych chmur	A 전운집
+^BattleKeywords_Refraction4.json :: dataList[id=UninvitedGuest].name	\ANieproszony\ Gość\Z	Nieproszony gość	A 불청객
+^BattleKeywords_Refraction5.json :: dataList[id=MRR503].name	\AZałamany\ Umysł\Z	Załamany umysł	A 굴절된 정신
+^BattleKeywords_Refraction5.json :: dataList[id=MRR505].name	\AZałamane\ Ładowanie\Z	Załamany Ładunek	A 굴절된 충전
+^BattleKeywords_Refraction6.json :: dataList[id=MiddleFingerLeashBuff].name	\AStłumiona\ Siła\Z	Stłumiona moc	A 억제된 힘
+^BattleSpeechBubbleDlg.json :: dataList[id=battle_s3_10903_1_2].dlg	\AWejście\ siłowe!\Z	Breaching!	A 브리칭!
+^BuffAbilities.json :: dataList[id=TimeRentalTwoPersonality].name	\APożyczony\ Czas\Z	Pożyczony czas	A 시간 대여
+^Bufs-a1c10p1.json :: dataList[id=HorribleEat].name	\APowtarzanie\ Powtórzeń\Z	Powtórka w pętli	A 반복 재생 반복
+^Bufs-a1c10p1.json :: dataList[id=HorribleTerror].name	\APrzerażające\ Nieskończone\ Odtwarzanie\Z	Straszliwa nieskończona powtórka	A 끔찍한 반복 재생
+^Bufs-a1c10p1.json :: dataList[id=NoirBindArmor].name	\ALe\ Noir:\ Tkanina\ Czesankowa\Z	Le Noir: wełna czesankowa	A 르누아르 우스티드 원단
+^Bufs-a1c10p2.json :: dataList[id=ChargeKhaki].name	\ABezwładność\ Dryfu\Z	Bezwładność dryfu	A 표류 관성
+^Bufs-a1c10p2.json :: dataList[id=ThreadDye].name	\ABarwiona\ Nić\Z	Farbiarnia	A 염색실
+^Bufs-a1c10p3.json :: dataList[id=GoldenFabricWarderFirstPhase].name	\ABezruch\Z	Zatrzymanie	A 정지
+^Bufs-a1c10p3.json :: dataList[id=GoldenFabricWarderSecondPhase].name	\ABezruch\Z	Zatrzymanie	A 정지
+^Bufs-a1c10p3.json :: dataList[id=GoldenFabricWarderThirdPhase].name	\ABezruch\Z	Zatrzymanie	A 정지
+^Bufs-a1c5p1.json :: dataList[id=AaCePaBa].name	\AKompulsja\Z	Przymus	A 강박
+^Bufs-a1c5p2.json :: dataList[id=AaCePbBe].name	\AZemsta\Z	Odwet	A 앙갚음
+^Bufs-a1c5p2.json :: dataList[id=AaCePbBf].name	\AZemsta\Z	Odwet	A 앙갚음
+^Bufs-a1c5p3.json :: dataList[id=AaCePcBa].name	\AOznaczony\Z	Naznaczenie	A 표식
+^Bufs-a1c5p3.json :: dataList[id=AaCePcBl].name	\APojmanie\Z	Pochwycenie	A 포획
+^Bufs-a1c6p2.json :: dataList[id=AaCfPbBc].name	\AWybuchowy\ Gniew\Z	Wybuchowy gniew	A 폭발하는 분노
+^Bufs-a1c6p2.json :: dataList[id=AaCfPbBd].name	\AGłęboka\ Żałoba\Z	Głęboka strata	A 깊은 상실
+^Bufs-a1c6p2.json :: dataList[id=AaCfPbBf].name	\AKompleks\ Niższości\Z	Kompleks niższości	A 열등감
+^Bufs-a1c6p3.json :: dataList[id=AaCfPcBa].name	\APostanowienie\Z	Determinacja	A 각오
+^Bufs-a1c6p3.json :: dataList[id=AaCfPcBe].name	\AGłęboka\ Żałoba\Z	Głęboka strata	A 깊은 상실
+^Bufs-a1c6p3.json :: dataList[id=AaCfPcBn].name	\ARwające\ Serce\Z	Pękające serce	A 찢어지는 마음
+^Bufs-a1c6p3.json :: dataList[id=AaCfPcBo].name	\APostanowienie\Z	Determinacja	A 각오
+^Bufs-a1c6p3.json :: dataList[id=AaCfPcBq].name	\AZłamane\ Serce\Z	Rozdarte serce	A 찢긴 마음
+^Bufs-a1c6p3.json :: dataList[id=AaCfPcBs].name	\ANie\ Przeszkadzaj\Z	Nie przeszkadzaj	A 방해하지마
+^Bufs-a1c7p1.json :: dataList[id=BloodDinner].name	\AKrwawa\ Uczta\Z	Krwawa uczta	A 혈찬
+^Bufs-a1c7p1.json :: dataList[id=BloodScissor].name	\AZakrwawione\ Ostrza\ Nożyc\Z	Krwawe ostrza nożyc	A 핏빛 가위날
+^Bufs-a1c7p1.json :: dataList[id=ConcentratedAttack].name	\AAtak\ Skupiony\Z	Skupiony atak	A 집중 공격
+^Bufs-a1c7p1.json :: dataList[id=StarvingBarberOne].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^Bufs-a1c7p1.json :: dataList[id=StarvingBarberTwo].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^Bufs-a1c7p2.json :: dataList[id=BloodyHand].name	\AZakrwawiona\ Dłoń\Z	Ręka zbroczona krwią	A 피로 물든 손
+^Bufs-a1c7p2.json :: dataList[id=StarvingDolcineaOne].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^Bufs-a1c7p2.json :: dataList[id=StarvingDolcineaServant].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^Bufs-a1c7p2.json :: dataList[id=StarvingPriestOne].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^Bufs-a1c7p3.json :: dataList[id=ConfinementOfGoldenBranch].name	\APrzymusowy\ Arbitraż\ Złotej\ Gałęzi\Z	Wymuszony arbitraż Złotej Gałęzi	A 황금가지의 강제 조율
+^Bufs-a1c7p3.json :: dataList[id=OneDropNutrition].name	\AKropla\ Pożywienia\Z	Kropla pożywienia	A 한 방울의 양분
+^Bufs-a1c7p3.json :: dataList[id=RegainedStrength].name	\APowracający\ Popęd\ Krwi\Z	Powracająca żądza krwi	A 다시 도는 피의 충동
+^Bufs-a1c7p3.json :: dataList[id=StarvingDonqui].name	\AWygłodniały\ i\ Zwiędnięty\Z	Głód i zgrzybiałość	A 굶주림과 노쇠
+^Bufs-a1c7p3.json :: dataList[id=StarvingPriestTwo].name	\AZwiędnięcie\Z	Zgrzybiałość	A 노쇠
+^Bufs-a1c7p3.json :: dataList[id=WornHeart].name	\AZmęczone\ Serce\Z	Zużyte serce	A 닳아버린 마음
+^Bufs-a1c8p3.json :: dataList[id=EgoErodeReplica].name	\AKorozja\ E\.G\.O\ \-\ Korporacja\ N\Z	Korozja E.G.O - N Corp.	A E.G.O 침식 - N사
+^Bufs-a1c8p3.json :: dataList[id=OutpouringAnger].name	\AOstatnie\ Zrywy\Z	Ostatni zryw	A 발악
+^Bufs-a1c9114.json :: dataList[id=A1c971a].name	\AWrzący\ Gniew\Z	Wrzący gniew	A 끓어오르는 분노
+^Bufs-a1c9116.json :: dataList[id=Persistent].name	\AWytrwałość\Z	Nieustępliwość	A 끈질김
+^Bufs-a1c9p2.json :: dataList[id=LvDownLittleFingerBoss].name	\AWyczekiwanie\Z	Obserwacja z dystansu	A 관망
+^Bufs-a1c9p3.json :: dataList[id=FutureEyeOn].name	\AOko\ Prekognicji\Z	Oko przewidywania	A 예지안
+^Bufs-a1c9p3.json :: dataList[id=LivingSpecimenTheRings].name	\ATeatr\ Ciała\Z	Teatr Ciał	A 신체관극
+^Bufs-a1c9p3.json :: dataList[id=LookingFuture].name	\APrzyspieszająca\ Przyszłość\Z	Przyspieszająca przyszłość	A 가속하는 미래
+^Bufs-a1c9p3.json :: dataList[id=LvDownLittleFingerBossTwo].name	\ARana\ Ostrza\ Gwiazdy\ Tiansha\ \[天殺星傷\]\Z	Rana gwiazdy niebobójczej	A 천살성상[天殺星傷]
+^Bufs-a1c9p3.json :: dataList[id=LvUpFireFly].name	\AWzrost\ Dostrojenia\ E\.G\.O\Z	Wzrost dostrojenia E.G.O	A E.G.O 감응도 증가
+^Bufs-a1c9p3.json :: dataList[id=LvUpHohenheimBigBird].name	\AWzrost\ Dostrojenia\ E\.G\.O\Z	Wzrost dostrojenia E.G.O	A E.G.O 감응도 증가
+^Bufs-a1c9p3.json :: dataList[id=ObsessionAndGreed].name	\AShin\ \(心\)\ \-\ Valencina\Z	Shin - Valencina	A 신(心) - 발렌치나
+^Bufs-a1c9p3.json :: dataList[id=SignAwakenSinclair].name	\AZnak\ \-\ Manifestacja\ Przyszłości\Z	Znak - Objawienie Przyszłości	A 표지 - 미래현현
+^Bufs-a1c9p3.json :: dataList[id=WillAwakenSinclair].name	\AShin\ \(心\)\ \-\ Pewien\ Sinclair\Z	Shin - Pewien Sinclair	A 신(心) - 어느 싱클레어
+^Bufs-cultivation.json :: dataList[id=DrunkDrifter_LowMorale].name	\APijanica\ Nocny\ Wędrowiec\Z	Nocny Wędrowiec Pijanej Dłoni	A 취수야객
+^Bufs-cultivation.json :: dataList[id=DrunkDrifter_Panic].name	\APijanica\ Nocny\ Wędrowiec\Z	Nocny Wędrowiec Pijanej Dłoni	A 취수야객
+^Bufs-mowe.json :: dataList[id=KeptBlood].name	\AZmagazynowana\ Krew\Z	Zatrzymana krew	A 머금은 피
+^Bufs-pilgrimage.json :: dataList[id=NervousImpairment].name	\AUszkodzenie\ Nerwów\Z	Uszkodzenie nerwów	A 신경 손상
+^Bufs-pilgrimage.json :: dataList[id=ParticipationMod].name	\AStan\ Bojowy\Z	Wejście do walki	A 참전
+^Bufs-pilgrimage.json :: dataList[id=WaitingforCommandMod].name	\AStan\ Oczekiwania\Z	Oczekiwanie na rozkaz	A 명령 대기
+^Bufs-schema.json :: dataList[id=EngageToBattleEnemy].name	\AGotowość\ Bojowa\Z	Gotów do boju	A 임전
+^Bufs-twth.json :: dataList[id=PanicChangeLock].name	\AZablokowana\ Panika\Z	Stała panika	A 패닉 변경 불가
+^Bufs-walpu10.json :: dataList[id=DawnOffice_LowMorale].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^Bufs-walpu10.json :: dataList[id=DawnOffice_Panic].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^Bufs-walpu10.json :: dataList[id=LoneFixer].name	\ASamotny\ Fixer\Z	Samotny Fikser	A 고독한 해결사
+^Bufs-walpu10.json :: dataList[id=PhilipShield].name	\ATarcza\ z\ Piór\Z	Tarcza z piór	A 깃털 방패
+^Bufs-walpu10.json :: dataList[id=PhilipSword].name	\AKipiący\ Miecz\Z	Rozżarzone ostrze	A 이글거리는 검
+^Bufs-walpu10.json :: dataList[id=WalpuTenWedgeOffice].name	\ABiuro\ Klinów\Z	Biuro Klin	A 쐐기 사무소
+^Bufs-walpu10.json :: dataList[id=WedgeOffice_LowMorale].name	\ABiuro\ Klinów\Z	Biuro Klin	A 쐐기 사무소
+^Bufs-walpu10.json :: dataList[id=WedgeOffice_Panic].name	\ABiuro\ Klinów\Z	Biuro Klin	A 쐐기 사무소
+^Bufs-walpu4.json :: dataList[id=ImpendingCollapse].name	\ANieuchronny\ Upadek\Z	Nieuchronny rozpad	A 붕괴 임박
+^Bufs-walpu6.json :: dataList[id=WornOutKnight].name	\AZwietczały\ Rycerz\Z	Wysłużony rycerz	A 닳디 닳은 기사
+^Bufs-ycgd.json :: dataList[id=Grudge].name	\ANarastający\ Żal\Z	Narastająca uraza	A 맺혀가는 응어리
+^Bufs.json :: dataList[id=AaCfPaBa_Alt2].name	\AŚcina\ Głowy\ Heathcliffów\Z	Ściąć Heathcliffów	A 히스클리프들의 목을 벤다
+^Bufs.json :: dataList[id=AaCfPcBa_Alt2].name	\AŚcina\ Głowy\ Heathcliffów\Z	Ściąć Heathcliffów	A 히스클리프들의 목을 벤다
+^Bufs.json :: dataList[id=BladelineagePride].name	\APostawa\ Salsu\Z	Postawa zabójcy	A 살수본위
+^Bufs.json :: dataList[id=Blame_LowMorale].name	\APogarda\Z	Potępienie	A 비난
+^Bufs.json :: dataList[id=Blame_Panic].name	\APogarda\Z	Potępienie	A 비난
+^Bufs.json :: dataList[id=BloodPocket].name	\ASakiewka\ Krwi\Z	Bukłak Krwi	A 피주머니
+^Bufs.json :: dataList[id=BloodScissorPersonalityFirst].name	\AZakrwawione\ Ostrza\ Nożyc\Z	Krwawe ostrza nożyc	A 핏빛 가위날
+^Bufs.json :: dataList[id=BloodyHandGregFirst].name	\AZakrwawiona\ Dłoń\Z	Ręka zbroczona krwią	A 피로 물든 손
+^Bufs.json :: dataList[id=Bull_ReinforcedSadness].name	\ARozszerzający\ Smutek\Z	Wzbierający smutek	A 팽창하는 슬픔
+^Bufs.json :: dataList[id=Bullet_Crab].name	\APocisk\ ze\ Starego\ Pancerza\ Kraba\Z	Pocisk ze starej skorupy	A 오래된 게딱지 탄
+^Bufs.json :: dataList[id=ChargeKhakiAlly].name	\ABezwładność\ Dryfu\Z	Bezwładność dryfu	A 표류 관성
+^Bufs.json :: dataList[id=Choice_9010400101].name	\APostanowienie\Z	Determinacja	A 각오
+^Bufs.json :: dataList[id=CyclingKarma].name	\AKrążąca\ Karma\Z	Krążąca karma	A 순환하는 업보
+^Bufs.json :: dataList[id=DawnTeam].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^Bufs.json :: dataList[id=Decay].name	\AGnijąca\ Skóra\Z	Gnijąca skóra	A 썩어가는 피부
+^Bufs.json :: dataList[id=DespairKnightEGOAlly].name	\AOstrze\ Zapomnianego\ Rycerza\Z	Miecz Zapomnianego Rycerza	A 잊혀진 기사의 검
+^Bufs.json :: dataList[id=DespairKnightEGOMind].name	\AZwietrzała\ Duma\Z	Wytarta duma	A 닳아버린 긍지
+^Bufs.json :: dataList[id=DistortedDongrangEarnestAchievement].name	\AGorliwy\ Dorobek\Z	Upragnione osiągnięcie	A 간절한 성과
+^Bufs.json :: dataList[id=DistortedDongrangEmptyHonor].name	\APusta\ Chwała\Z	Pusty zaszczyt	A 공허한 영예
+^Bufs.json :: dataList[id=DistortedDongrangFruition].name	\ADojrzały\ Owoc\Z	Zawiązany owoc	A 맺힌 결실
+^Bufs.json :: dataList[id=DistortedDongrangRadiantVanity].name	\AJaśniejąca\ Próżność\Z	Lśniąca próżność	A 빛나는 허영
+^Bufs.json :: dataList[id=DogThunder].name	\APiorun\Z	Błyskawica	A 번개
+^Bufs.json :: dataList[id=DongbaekFullBloomDisplay].name	\APełen\ Rozkwit\Z	Pełen rozkwit	A 만개
+^Bufs.json :: dataList[id=DongbaekFullBloom].name	\APełen\ Rozkwit\Z	Pełen rozkwit	A 만개
+^Bufs.json :: dataList[id=DongbaekShowdown].name	\AKonfrontacja\Z	Pojedynek	A 대결
+^Bufs.json :: dataList[id=EgoAwakenDongrangRadiantDesire].name	\AJaśniejące\ Pożądanie\Z	Lśniące pragnienie	A 빛나는 욕망
+^Bufs.json :: dataList[id=EgoAwakenDongrangTreeDisplay].name	\APobór\ Substancji\Z	Wchłanianie składników odżywczych	A 양분 흡수
+^Bufs.json :: dataList[id=EgoAwakenDongrangTree].name	\APobór\ Substancji\Z	Wchłanianie składników odżywczych	A 양분 흡수
+^Bufs.json :: dataList[id=EmergencyFeed].name	\AAwaryjna\ Dostawa\ Substancji\Z	Awaryjne uzupełnienie składników	A 긴급 영양 보급
+^Bufs.json :: dataList[id=EngageToBattle].name	\AGotowość\ Bojowa\Z	Gotów do boju	A 임전
+^Bufs.json :: dataList[id=Enrage].name	\AFuria\Z	Szał	A 광란
+^Bufs.json :: dataList[id=Exalted].name	\APodniesienie\ Moralu\Z	Podniesienie morale	A 고양
+^Bufs.json :: dataList[id=FaubismMaskMeursault].name	\ALe\ Fauvisme\ \-\ Masque\ de\ Chien\Z	Fowizm - Masque de Chien	A 야수파 - 마스크 드 시앵
+^Bufs.json :: dataList[id=Fragile_Mind_LowMorale].name	\AChwiejne\ Serce\Z	Chwiejne serce	A 위태로운 마음
+^Bufs.json :: dataList[id=Fragile_Mind_Panic].name	\ARoztrzęsione\ Serce\Z	Rozchwiane serce	A 흐트러진 마음
+^Bufs.json :: dataList[id=FutureEyeOnRodion].name	\AOko\ Prekognicji\Z	Oko przewidywania	A 예지안
+^Bufs.json :: dataList[id=GlowingLantern].name	\AWabik\ Wróżek\Z	Wróżkowa przynęta	A 미끼 요정
+^Bufs.json :: dataList[id=GreedyReady].name	\AŚciskające\ Żądze\Z	Zaciskające się pragnienia	A 조여드는 욕망
+^Bufs.json :: dataList[id=GrudgePersonal].name	\ANarastający\ Żal\Z	Narastająca uraza	A 맺혀가는 응어리
+^Bufs.json :: dataList[id=HeishouSupportProtect].name	\AStraż\ Władcy\Z	Straż	A 호위
+^Bufs.json :: dataList[id=HoldingBreath].name	\AGłęboki\ Wdech\Z	Głęboki wdech	A 깊은 들숨
+^Bufs.json :: dataList[id=Liu_Meursault_Guard_Buff].name	\AWielka\ Góra\Z	Góra Tai	A 태산
+^Bufs.json :: dataList[id=LivingSpecimenPersonality].name	\ATeatr\ Ciała\Z	Teatr Ciał	A 신체관극
+^Bufs.json :: dataList[id=LookingFutureRodion].name	\APrzyspieszająca\ Przyszłość\Z	Przyspieszająca przyszłość	A 가속하는 미래
+^Bufs.json :: dataList[id=MeleeCover].name	\AWsparcie\ z\ Bliska\Z	Wsparcie w zwarciu	A 근접 지원
+^Bufs.json :: dataList[id=Meursault_Last_Remodeling].name	\AOstateczna\ Przeróbka\Z	Ostatnia modyfikacja	A 마지막 개조
+^Bufs.json :: dataList[id=NiddlePinGather].name	\AMałe\ i\ Ostre\ Gwoździe\Z	Drobne, ostre gwoździe	A 작고 뾰족한 못
+^Bufs.json :: dataList[id=Overwhelm_Panic].name	\APrzytłoczenie\Z	Zdominowanie	A 압도
+^Bufs.json :: dataList[id=PinkRibbon_Ishmael].name	\ARóżowa\ Wstążka\Z	Różowe wstążki	A 분홍 리본
+^Bufs.json :: dataList[id=Predation].name	\ADrapieżność\Z	Pożeranie	A 포식
+^Bufs.json :: dataList[id=PriceOfCare].name	\ANienasycony\ Głód\Z	Nienasycony głód	A 채워지지 않는 허기
+^Bufs.json :: dataList[id=ReinforcedAssemble].desc	\ANie\ będziemy\ się\ bać,\ albowiem\ Dzierżąca\ jest\ z\ nami\.\Z	Nie znamy lęku, albowiem Dzierżąca jest z nami.	A 쥐는 자께서 함께하시니 두려움 없도다.
+^Bufs.json :: dataList[id=RootSoupKimPersonal].name	\APochwa\ Przesiąknięta\ Urazą\Z	Pochwa przesiąknięta żalem	A 한 서린 검집
+^Bufs.json :: dataList[id=Run_Panic].name	\APrzytłoczenie\Z	Zdominowanie	A 압도
+^Bufs.json :: dataList[id=SwordPlayOfTheHomeland].name	\ASzermierka\ Ojczyzny\Z	Ojczysta szermierka	A 본국검술
+^Bufs.json :: dataList[id=SwordPlayOfTheMemorial].name	\APamięć\Z	Ku pamięci	A 추모
+^Bufs.json :: dataList[id=TimeRentalTwoPersonality].name	\APożyczony\ Czas\Z	Pożyczony czas	A 시간 대여
+^Bufs.json :: dataList[id=WOverCharge].name	\ANadładowanie\Z	Przeciążenie	A 과충전
+^Bufs.json :: dataList[id=WedgeOffice].name	\ABiuro\ Klinów\Z	Biuro Klin	A 쐐기 사무소
+^Bufs.json :: dataList[id=Whistle_Courage].name	\AOdwaga\ Pokonująca\ Strach\Z	Odwaga silniejsza od strachu	A 공포를 이기는 용기
+^Bufs.json :: dataList[id=Whistle_Fear].name	\APrzerażające\ Gwizdki\Z	Groza gwizdania	A 휘파람의 공포
+^Bufs.json :: dataList[id=WildHunt].name	\ADziki\ Gon\Z	Wild Hunt	A 와일드헌트
+^Bufs.json :: dataList[id=WornHeartGreg].name	\AZmęczone\ Serce\Z	Zużyte serce	A 닳아버린 마음
+^Bufs.json :: dataList[id=Zazen].name	\AMedytacja\Z	Medytacja zen	A 참선
+^Bufs_Mirror4.json :: dataList[id=MDHMab].name	\AWytrzymałość\Z	Twardość	A 단단함
+^Bufs_Mirror7.json :: dataList[id=FutureEyeOnMirror].name	\AOko\ Prekognicji\Z	Oko przewidywania	A 예지안
+^Bufs_Refraction2.json :: dataList[id=PassedPortal_Blue].name	\AWymiar\ Emitujący\ Prąd\Z	Wymiar Tryskający Prądem	A 전류를 뿜어내는 차원
+^Bufs_Refraction2.json :: dataList[id=PassedPortal_Yellow].name	\ANieustannie\ Wstrząsany\ Wymiar\Z	Nieustannie Drżący Wymiar	A 끊임없이 진동하는 차원
+^Bufs_Refraction2.json :: dataList[id=TimeRental_Re].name	\APożyczony\ Czas\Z	Pożyczony czas	A 시간 대여
+^Bufs_Refraction3.json :: dataList[id=MRcAfBb].name	\ACzerwono\ Ubarwiona\ Bawełna\Z	Bawełna zbroczona czerwienią	A 붉게 물든 목화
+^Bufs_Refraction3.json :: dataList[id=MRcAiBa].name	\AOgnik\Z	Iskra płomienia	A 불씨
+^Bufs_Refraction3.json :: dataList[id=MRcAiBc].name	\AIskra\Z	Podpalenie	A 점화
+^Bufs_Refraction3.json :: dataList[id=MRcAmBd].name	\AWszystkowidzące\ Spojrzenie\Z	Spojrzenie widzące wszystko	A 전부를 보는 시선
+^Bufs_Refraction4.json :: dataList[id=BigWelcome].name	\AWspaniałe\ Powitanie\Z	Wystawne powitanie	A 성대한 환대
+^Bufs_Refraction4.json :: dataList[id=ThundercloudFormation].name	\AGromadząca\ się\ Chmura\ Gromu\Z	Gromadzenie burzowych chmur	A 전운집
+^Bufs_Refraction4.json :: dataList[id=UninvitedGuest].name	\ANieproszony\ Gość\Z	Nieproszony gość	A 불청객
+^Bufs_Refraction5.json :: dataList[id=MRR503].name	\AZałamany\ Umysł\Z	Załamany umysł	A 굴절된 정신
+^Bufs_Refraction5.json :: dataList[id=MRR505].name	\AZałamane\ Ładowanie\Z	Załamany Ładunek	A 굴절된 충전
+^Bufs_Refraction6.json :: dataList[id=MiddleFingerLeashBuff].name	\AStłumiona\ Siła\Z	Stłumiona moc	A 억제된 힘
+^DungeonNode1-5.json :: dataList[id=10501].stageList[id=10507].title	\AMiasteczko\ Pequod\Z	Pequod Town	A 피쿼드타운
+^EGOgift_MirrorDungeon-EventTheme.json :: dataList[id=9703].name	\AMarynata\ Tango\Z	Kurza marynata tango	A 탱고 닭양념장
+^EGOgift_MirrorDungeon-mowe-re.json :: dataList[id=9843].name	\AGlaiva\ z\ Twardej\ Krwi\Z	Glewia Twardej Krwi	A 경혈식 글레이브
+^EGOgift_MirrorDungeon.json :: dataList[id=9008].name	\AOblepiony\ Żelazny\ Pal\Z	Lepki żelazny pal	A 늘어붙은 쇠말뚝
+^EGOgift_MirrorDungeon.json :: dataList[id=9018].name	\AKorona\ z\ Róż\Z	Korona z róż	A 장미 면류관
+^EGOgift_MirrorDungeon.json :: dataList[id=9020].name	\ABiałe\ Gossypium\Z	Biała bawełna	A 흰 목화
+^EGOgift_MirrorDungeon.json :: dataList[id=9024].name	\AStopiona\ Gałka\ Oczna\Z	Roztopiona gałka oczna	A 녹아내린 눈알
+^EGOgift_MirrorDungeon.json :: dataList[id=9050].name	\ACzerwono\ Ubarwiona\ Bawełna\Z	Bawełna zbroczona czerwienią	A 붉게 물든 목화
+^EGOgift_MirrorDungeon.json :: dataList[id=9056].name	\ACzterolistna\ Koniczyna\Z	Czterolistna koniczyna	A 네잎클로버
+^EGOgift_MirrorDungeon.json :: dataList[id=9068].name	\AWspaniałe\ Powitanie\Z	Wystawne powitanie	A 성대한 환대
+^EGOgift_MirrorDungeon.json :: dataList[id=9119].name	\AZniszczony\ Parasol\Z	Postrzępiony parasol	A 해진 우산
+^EGOgift_MirrorDungeon_2.json :: dataList[id=9160].name	\ARozdarty\ Worek\ Krwi\Z	Rozdarty bukłak krwi	A 찢어진 피주머니
+^EGOgift_MirrorDungeon_7.json :: dataList[id=9221].name	\ABroń\ Termiczna\Z	Broń termiczna	A 열선 무기
+^EGOgift_MirrorDungeon_7.json :: dataList[id=9225].name	\APajęcza\ Nić\Z	Pajęczyny	A 거미줄
+^EGOgift_StoryDungeon-a1c7p3.json :: dataList[id=2058].name	\AOblepiony\ Żelazny\ Pal\Z	Lepki żelazny pal	A 늘어붙은 쇠말뚝
+^EGOgift_StoryDungeon.json :: dataList[id=1054].name	\AMarynata\ Tango\Z	Kurza marynata tango	A 탱고 닭양념장
+^EGOgift_walpu10.json :: dataList[id=9294].name	\APusta\ Duma\Z	Marna duma	A 볼품없는 긍지
+^EGOgift_walpu10.json :: dataList[id=9296].name	\AMiecz\ Przesiąknięty\ Żałobą\Z	Miecz spowity żalem	A 비통이 맺힌 검
+^FormationUI_S6.json :: dataList[id=ego_sort_label_syncLevel].content	\AAnaliza\ Anomalii\Z	Interpretacja Anomalii	A 환상 해석
+^HellsChickenDungeonNode.json :: dataList[id=910301].desc	\ASkądś\ unosi\ się\ smakowity\ zapach\ chrupiącej\ pieczeni\.\Z	Skądś snuje się zapach czegoś chrupiącego i przyrumienionego.	A 어디선가 바삭하고 고소한 향이 솔솔 올라온다.
+^HellsChickenDungeonNode.json :: dataList[id=910301].title	\AŚladem\ Chrupiącego\ Aromatu\Z	Za chrupiącym zapachem	A 고소한 향을 따라서
+^IntroductionPreset.json :: dataList[id=introduce_word_130].content	\AKamerdyner\Z	Butlerzy	A 버틀러
+^IntroductionPreset.json :: dataList[id=introduce_word_40].content	\AGrzesznik\Z	Grzesznicy	A 수감자
+^Items.json :: dataList[id=20013].name	\APrzepełniona\ Żalem\ Pochwa\Z	Pochwa przesiąknięta żalem	A 한 서린 검집
+^LimtochessUI.json :: dataList[id=limtochess_egoreplace_sync_label].content	\AAnaliza\ Anomalii\Z	Interpretacja Anomalii	A 환상 해석
+^LimtochessUI.json :: dataList[id=limtochess_elite_head_recruit].content	\AWystawienie\ do\ składu\Z	Wybór do składu	A 인격 편성
+^LimtochessUI.json :: dataList[id=limtochess_report_detail_ally_death].content	\AŚmierć\ Sojusznika\Z	Śmierć sojusznika	A 아군 사망
+^MainUIText-a1c10p1.json :: dataList[id=main_ui_rpg_battle_defeated_title].content	\APorażka\ w\ Walce\Z	Porażka	A 전투 패배
+^MainUIText_UPDATE_ON_0720.json :: dataList[id=progress_personality_gacksung].content	\ASynchronizuj\Z	Synchronizacja	A 동기화 진행
+^MirrorDungeonTheme-1.json :: dataList[id=1106].name	\AMorderstwo\ w\ Ekspresie\ WARP\Z	Morderstwo w Warp Expressie	A 워프특급 살인사건
+^MirrorDungeonTheme-1.json :: dataList[id=1129].name	\AKlin\ Przebijający\ za\ Świtem\Z	Klin nadciągający za świtem	A 새벽 뒤 꿰뚫어 오는 쐐기
+^MirrorDungeonTheme-1.json :: dataList[id=1408].name	\ANiepowstrzymany\ Rozmach\Z	Niepowstrzymany impet	A 파죽지세
+^MirrorDungeonTheme-1.json :: dataList[id=1511].name	\AKod\ Fioletowy\Z	Code Purple	A 코드 퍼플
+^MirrorDungeonUI.json :: dataList[id=mirrordungeonui_acquire_new_character].content	\AZdobyto\ Tożsamość\Z	Pozyskanie Tożsamości	A 인격 획득
+^PanicInfo-a1c7p3.json :: dataList[id=1034].panicName	\ABrzemię\ Odpowiedzialności\Z	Ciężar odpowiedzialności	A 책임의 무게
+^PanicInfo-walpu10.json :: dataList[id=1123].panicName	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^PanicInfo-walpu10.json :: dataList[id=1124].panicName	\ABiuro\ Klina\Z	Biuro Klin	A 쐐기 사무소
+^Passives.json :: dataList[id=1011701].name	\AZadośćuczyniące\ Tłoczenie\Z	Pokutny embossing	A 속죄적 엠보싱
+^Passives.json :: dataList[id=1011702].name	\AZbiór\ Surowej\ Skóry:\ W\ Stylu\ Grzechu\ Pierworodnego\Z	Pozyskiwanie surowej skóry: grzech pierworodny	A 원죄적 원피수급
+^Passives.json :: dataList[id=1011703].name	\AZasady\ Tannery\Z	Zasady garbarni	A 태너리 규칙
+^Passives.json :: dataList[id=1011711].name	\AZadośćuczyniące\ Tłoczenie\Z	Pokutny embossing	A 속죄적 엠보싱
+^Passives.json :: dataList[id=999901].name	\ACzerwone\ Spojrzenie\Z	Szkarłatne Spojrzenie	A 붉은시선
+^Passives_Abnormality_Refraction.json :: dataList[id=852702].desc	\ANIE\ DO\ OGLĄDANIA\ ANI\ PATRZENIA\Z	Nic tu nie ma	A 나오면 안되는 텍스트
+^Passives_Abnormality_Refraction.json :: dataList[id=852706].desc	\ANIE\ WIDZĘ\ TU\ TEKSTU\\nNIE\ SŁYSZĘ\ TU\ TEKSTU\\nNIE\ MÓWIĘ\ TU\ TEKSTU\Z	Nic tu nie ma	A 나오면 안되는 텍스트
+^Passives_Enemy-schema.json :: dataList[id=601104].name	\ARozpadające\ się\ Odłamki\Z	Kruszące się odłamki	A 부서지는 파편
+^Personalities.json :: dataList[id=9999].name	\AWergiliusz\Z	Vergilius	A 베르길리우스
+^Personalities.json :: dataList[id=9999].title	\ACzerwone\ Spojrzenie\Z	Szkarłatne Spojrzenie	A 붉은시선
+^PersonalityCompanion.json :: dataList[id=1].title	\AFikser\\nBiura\ Klina\Z	Fikser\nBiura Klin	A 쐐기 사무소 해결사
+^PersonalityVoiceDlg/Voice_Faust_LEGO_10207.json :: dataList[id=battle_break_10207_1].dlg	\AUh\.\.\.\Z	Ej…	A 엇…
+^PersonalityVoiceDlg/Voice_Heathcliff_LEGO_10705.json :: dataList[id=battle_select_10705_1].dlg	\A\.\.\.Co\?\Z	…Co?	A …뭐야?
+^PersonalityVoiceDlg/Voice_Heathcliff_Seven_10706.json :: dataList[id=battle_break_10706_1].dlg	\AKah\.\.\.\Z	Kh…	A 큭…
+^PersonalityVoiceDlg/Voice_Rodion_Kcorp_10905.json :: dataList[id=battle_break_10905_1].dlg	\AKuh…\Z	Kh…	A 큭…
+^PersonalityVoiceDlg/Voice_Ryoshu_LCCB_10406.json :: dataList[id=battle_break_10406_1].dlg	\ACz\.\.\.\Z	Tsk…	A 쯧…
+^PersonalityVoiceDlg/Voice_Yisang_Molar_10105.json :: dataList[id=battle_break_10105_1].dlg	\AAch…\Z	Kh…	A 큭…
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1021].texts[#29].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1021].texts[#30].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1021].texts[#32].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1021].texts[#36].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1021].texts[#38].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1021].texts[#40].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1021].texts[#41].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D10221].texts[#2].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D10222].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D10223].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D10225].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1022].texts[#3].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1022].texts[#6].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1022].texts[#7].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1023].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1023].texts[#1].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1023].texts[#2].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1023].texts[#4].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1028].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D10400].texts[#1].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D10400].texts[#2].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1981].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1-b.json :: dataList[key=D1982].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#13].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#14].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#16].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#20].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#22].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#24].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#25].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#27].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#34].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#35].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#36].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#38].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#41].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#42].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1021].texts[#45].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D10221].texts[#25].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D10221].texts[#2].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D10222].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D10223].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D10225].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1022].texts[#11].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1022].texts[#13].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1022].texts[#16].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1023].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1023].texts[#1].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1023].texts[#2].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1023].texts[#4].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1028].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D10400].texts[#1].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D10400].texts[#2].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1981].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-1.json :: dataList[key=D1982].texts[#0].speaker	\AMimoza\Z	Mimosa	A 미모사
+^RPGSystem/rpg-loc-dialogue-floor-3-b.json :: dataList[key=D3181].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3-b.json :: dataList[key=D3181].texts[#1].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3-b.json :: dataList[key=D3182].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3-b.json :: dataList[key=D3220].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3-b.json :: dataList[key=D3220].texts[#1].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3-b.json :: dataList[key=D3922].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3-b.json :: dataList[key=D3922].texts[#1].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D-PB-FLOOR3MASTER].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3011R].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3011].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3011].texts[#13].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3011].texts[#7].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3012].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3012].texts[#1].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3013].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3013].texts[#1].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3014].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3017].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3020].texts[#0].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-3.json :: dataList[key=D3020].texts[#1].speaker	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40211].texts[#0].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40211].texts[#1].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40212].texts[#0].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40212].texts[#1].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40212].texts[#2].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40212].texts[#3].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#0].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#10].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#12].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#13].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#15].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#16].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#17].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#2].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#3].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#4].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#7].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40213].texts[#8].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40215].texts[#0].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40215].texts[#2].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40215].texts[#3].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40215].texts[#4].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40215].texts[#5].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#14].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#19].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#1].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#20].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#21].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#22].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#4].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#6].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#8].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230B].texts[#9].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230].texts[#0].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D40230].texts[#1].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D4960].texts[#0].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4-b.json :: dataList[key=D4961].texts[#0].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40211].texts[#0].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40211].texts[#1].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40212].texts[#0].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40212].texts[#1].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40212].texts[#2].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40212].texts[#3].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#0].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#10].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#14].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#15].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#17].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#18].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#19].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#21].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#22].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#23].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#24].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#25].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#26].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#27].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#29].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#2].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#30].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#31].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#32].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#33].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#35].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#3].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#4].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#6].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#7].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40213].texts[#8].speaker	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40230].texts[#0].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40230].texts[#1].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40230].texts[#2].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40230].texts[#4].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40230].texts[#5].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#0].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#10].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#11].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#12].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#13].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#14].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#18].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#19].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#1].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#22].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#23].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#24].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#25].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#27].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#28].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#2].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#30].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#6].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#7].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D40231].texts[#8].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#10].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#12].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#15].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#16].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#19].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#1].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#2].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#3].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#5].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#8].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D41331].texts[#9].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D4960].texts[#0].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-4.json :: dataList[key=D4961].texts[#0].speaker	\AJednonogi\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-dialogue-floor-5-b.json :: dataList[key=D5003A].texts[#0].speaker	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-dialogue-floor-5-b.json :: dataList[key=D5025B].texts[#0].speaker	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-dialogue-floor-5-b.json :: dataList[key=D5025B].texts[#1].speaker	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-dialogue-floor-5-b.json :: dataList[key=D5025C].texts[#0].speaker	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-dialogue-floor-5-b.json :: dataList[key=D5025E].texts[#0].speaker	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-dialogue-floor-5-b.json :: dataList[key=D5025].texts[#0].speaker	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-dialogue-floor-5-b.json :: dataList[key=D5025].texts[#1].speaker	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-dialogue-floor-5-b.json :: dataList[key=D5025].texts[#2].speaker	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-dialogue-floor-5-b.json :: dataList[key=D5025].texts[#3].speaker	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203C].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203C].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203C].texts[#4].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203C].texts[#5].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203D].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203E].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203F].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203G].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203H].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203H].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203I].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203J].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203J].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203K].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203K].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203L].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203L].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1203].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204B].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204B].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204B].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204B].texts[#4].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204B].texts[#5].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204B].texts[#6].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204B].texts[#7].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204B].texts[#8].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1204].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#10].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#11].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#13].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#14].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#16].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#17].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#18].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#21].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#22].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#23].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-12052].texts[#3].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1205].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1205].texts[#20].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1205].texts[#22].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1205].texts[#24].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1205].texts[#25].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1205].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1205].texts[#4].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1205].texts[#6].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1205].texts[#8].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1209B].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1209B].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1209C].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1209C].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1209E].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1209H].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1209].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1231].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1236].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1237].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1238].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1285].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1286].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1287].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1288].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1288].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294A].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294A].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294A].texts[#6].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294B].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294B].texts[#11].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294B].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294B].texts[#3].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294B].texts[#4].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294B].texts[#5].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294B].texts[#6].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294B].texts[#9].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294C].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1294C].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1295].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1295].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1296].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1296].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1296].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1296].texts[#3].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1296].texts[#5].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1296].texts[#6].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1390].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-1391].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1-b.json :: dataList[key=D-PB-SOUSCHEF].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#11].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#13].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#16].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#19].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#20].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#22].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#23].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#25].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#27].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#29].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#33].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#35].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#49].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#51].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#52].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1009].texts[#5].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1010].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1010].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1010].texts[#4].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1011].texts[#10].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1011].texts[#11].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1011].texts[#13].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1011].texts[#14].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1011].texts[#17].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1011].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1011].texts[#25].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1011].texts[#3].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1011].texts[#5].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#11].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#12].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#15].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#17].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#19].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#3].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#5].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#7].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1012].texts[#9].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1018].texts[#2].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1018].texts[#5].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#17].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#1].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#21].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#25].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#27].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#28].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#29].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#3].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#4].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#6].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1028].texts[#8].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1033].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1034].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1089].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1104].texts[#10].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1104].texts[#11].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1104].texts[#13].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b1.json :: dataList[key=D-1901].texts[#0].speaker	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-dialogue-floor-b3-b.json :: dataList[key=D-3221B].texts[#0].text	\A\.\.\.\ Oh,\ dla\ miłości—\Z	…Mój Boże.	A …맙소사.
+^RPGSystem/rpg-loc-item-common-a1c10p2.json :: dataList[key=I990311].displayName	\ACzerwony\ Gwóźdź\Z	Szkarłatny gwóźdź	A 붉은 못
+^RPGSystem/rpg-loc-npc-floor-1-a-enemy.json :: dataList[key=N101004].displayName	\APracownik\ Le\ Rouge\ Mimosa\Z	Sprzedawczyni Le Rouge Mimosa	A 르루주 점원 미모사
+^RPGSystem/rpg-loc-npc-floor-1-a-enemy.json :: dataList[key=N101006].displayName	\APracownik\ Le\ Noir\ Gustave\Z	Sprzedawca Le Noir Gustave	A 르누아르 점원 구스타프
+^RPGSystem/rpg-loc-npc-floor-1-b-enemy.json :: dataList[key=N101004].displayName	\APracownik\ Le\ Rouge\ Mimosa\Z	Sprzedawczyni Le Rouge Mimosa	A 르루주 점원 미모사
+^RPGSystem/rpg-loc-npc-floor-1-b-enemy.json :: dataList[key=N101006].displayName	\APracownik\ Le\ Noir\ Gustave\Z	Sprzedawca Le Noir Gustave	A 르누아르 점원 구스타프
+^RPGSystem/rpg-loc-npc-floor-2.json :: dataList[key=N102047].displayName	\AKarmazynowy\ Bóg\ \[Zarodek\ Życia\]\Z	Szkarłatny Bóg [Zarodek Życia]	A 붉은 신[미생]
+^RPGSystem/rpg-loc-npc-floor-3-a-enemy.json :: dataList[key=N103012].displayName	\APracownik\ Le\ Noir\ \[Napromieniony\]\Z	Sprzedawca Le Noir [Nasłoneczniony]	A 르누아르 점원[햇살]
+^RPGSystem/rpg-loc-npc-floor-3-a-enemy.json :: dataList[key=N103014].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-npc-floor-3-a-enemy.json :: dataList[key=N103016C].displayName	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-npc-floor-3-a-enemy.json :: dataList[key=N103016].displayName	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-npc-floor-3-b-enemy.json :: dataList[key=N103014].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-npc-floor-3-b-enemy.json :: dataList[key=N103016C].displayName	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-npc-floor-3-b-enemy.json :: dataList[key=N103016].displayName	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^RPGSystem/rpg-loc-npc-floor-4-b.json :: dataList[key=N104011].displayName	\ASurowa\ Noga\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-npc-floor-4-b.json :: dataList[key=N104012].displayName	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-npc-floor-4.json :: dataList[key=N104011].displayName	\ASurowa\ Noga\Z	Jednonóg	A 원레그
+^RPGSystem/rpg-loc-npc-floor-4.json :: dataList[key=N104012].displayName	\ACzteronogi\Z	Czworonóg	A 포레그
+^RPGSystem/rpg-loc-npc-floor-5-b-enemy.json :: dataList[key=N105101].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-npc-floor-5-b-enemy.json :: dataList[key=N105102].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-npc-floor-5-b-enemy.json :: dataList[key=N105104].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-npc-floor-5-b-enemy.json :: dataList[key=N105105].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-npc-floor-5-b-enemy.json :: dataList[key=N105111].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-npc-floor-5-b-enemy.json :: dataList[key=N105114].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-npc-floor-5-b-enemy.json :: dataList[key=N105115].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-npc-floor-5-b-enemy.json :: dataList[key=N105118].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-npc-floor-5-b.json :: dataList[key=N105001].displayName	\ADyrektor\ Marki\ Le\ Noir\Z	Kierownik marki Le Noir	A 르누아르 브랜드 매니저
+^RPGSystem/rpg-loc-npc-floor-b1-a-enemy.json :: dataList[key=N201103].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-a-enemy.json :: dataList[key=N201106].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-a-enemy.json :: dataList[key=N201108].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-a-enemy.json :: dataList[key=N201109].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b-enemy.json :: dataList[key=N201103].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b-enemy.json :: dataList[key=N201106].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b-enemy.json :: dataList[key=N201108].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b-enemy.json :: dataList[key=N201109].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b-enemy.json :: dataList[key=N201112].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b-enemy.json :: dataList[key=N201113].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b-enemy.json :: dataList[key=N201114].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b-enemy.json :: dataList[key=N201115].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201003A].displayName	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201003B].displayName	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201003C].displayName	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201003].displayName	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201008].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201009].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201010].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201019].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201021].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201023].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201025].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201028].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201034].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1-b.json :: dataList[key=N201035].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1.json :: dataList[key=N201003].displayName	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^RPGSystem/rpg-loc-npc-floor-b1.json :: dataList[key=N201008].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1.json :: dataList[key=N201009].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1.json :: dataList[key=N201010].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1.json :: dataList[key=N201019].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1.json :: dataList[key=N201021].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1.json :: dataList[key=N201023].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-npc-floor-b1.json :: dataList[key=N201025].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b1.json :: dataList[key=N201028].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-npc-floor-b2-b-enemy.json :: dataList[key=N202203].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-npc-floor-b2-b-enemy.json :: dataList[key=N202207].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-npc-floor-b3-b-enemy.json :: dataList[key=N203105].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-npc-floor-b3-b-enemy.json :: dataList[key=N203106].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-npc-floor-b3-b-enemy.json :: dataList[key=N203107].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-npc-floor-b3-b-enemy.json :: dataList[key=N203115].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-npc-floor-b3-b-enemy.json :: dataList[key=N203116].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-npc-route-b.json :: dataList[key=N999102].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-swarm-mob-floor-3-a.json :: dataList[key=swarm_lanoir_fanatic_3f].displayName	\APracownik\ Le\ Noir\ \[Napromieniony\]\Z	Sprzedawca Le Noir [Nasłoneczniony]	A 르누아르 점원[햇살]
+^RPGSystem/rpg-loc-swarm-mob-floor-3-a.json :: dataList[key=swarm_larouge_spa_staff_3f].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-swarm-mob-floor-3-b.json :: dataList[key=swarm_larouge_spa_staff_3f].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-swarm-mob-floor-5-b.json :: dataList[key=swarm_lanoir_fanatic].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-swarm-mob-floor-5-b.json :: dataList[key=swarm_lanoir_fanatic_3f].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-swarm-mob-floor-b1-a.json :: dataList[key=swarm_resident].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-swarm-mob-floor-b1-a.json :: dataList[key=swarm_resident_b].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-swarm-mob-floor-b1-b.json :: dataList[key=swarm_resident].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-swarm-mob-floor-b1-b.json :: dataList[key=swarm_resident_b].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-swarm-mob-floor-b1-b.json :: dataList[key=swarm_resident_b_fisher].displayName	\AGłodny\ Le\ Kaki\Z	Głodny Kaki	A 배고픈 르카키
+^RPGSystem/rpg-loc-swarm-mob-floor-b1-b.json :: dataList[key=swarm_resident_fisher].displayName	\ASpragniony\ Le\ Kaki\Z	Spragniony Kaki	A 목마른 르카키
+^RPGSystem/rpg-loc-swarm-mob-floor-b2-b.json :: dataList[key=swarm_lanoir_fanatic].displayName	\APracownik\ Le\ Noir\Z	Sprzedawca Le Noir	A 르누아르 점원
+^RPGSystem/rpg-loc-swarm-mob-floor-b3-b.json :: dataList[key=swarm_b3_larouge_1st].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-swarm-mob-floor-b3-b.json :: dataList[key=swarm_b3_larouge_2nd].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-swarm-mob-floor-b3-b.json :: dataList[key=swarm_b3_larouge_3rd].displayName	\APracownik\ Le\ Rouge\ \[Napromieniony\]\Z	Sprzedawca Le Rouge [Nasłoneczniony]	A 르루주 점원[햇살]
+^RPGSystem/rpg-loc-ui-common-a1c10p1.json :: dataList[key=Log_BattleLose].text	\APorażka\ w\ walce\Z	Porażka	A 전투 패배
+^RPGSystem/rpg-loc-ui-common-a1c10p1.json :: dataList[key=Log_BattleWin].text	\AZwycięstwo\ w\ walce\Z	Zwycięstwo	A 전투 승리
+^ScenarioModelCodes-AutoCreated.json :: dataList[id=3층플로어매니저].name	\AKierownik\ 3\.\ Piętra\Z	Kierownik piętra 3	A 3층 플로어 매니저
+^ScenarioModelCodes-AutoCreated.json :: dataList[id=수셰프].name	\ASous\-chef\Z	Zastępca szefa kuchni	A 수셰프
+^Skills_Ego.json :: dataList[id=2010411].levelList[level=1].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2010411].levelList[level=3].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2010411].levelList[level=4].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2010421].levelList[level=1].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2010421].levelList[level=3].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2010421].levelList[level=4].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2010511].levelList[level=1].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2010511].levelList[level=3].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2010521].levelList[level=1].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2010521].levelList[level=3].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2020211].levelList[level=1].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2020211].levelList[level=3].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2020211].levelList[level=4].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2020221].levelList[level=1].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2020221].levelList[level=3].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2020221].levelList[level=4].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2020311].levelList[level=1].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego.json :: dataList[id=2020311].levelList[level=3].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego.json :: dataList[id=2020311].levelList[level=4].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego.json :: dataList[id=2020321].levelList[level=1].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego.json :: dataList[id=2020321].levelList[level=3].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego.json :: dataList[id=2020321].levelList[level=4].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego.json :: dataList[id=2020411].levelList[level=1].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2020411].levelList[level=3].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2020411].levelList[level=4].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2020421].levelList[level=1].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2020421].levelList[level=3].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2020421].levelList[level=4].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2030211].levelList[level=1].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2030211].levelList[level=3].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2030211].levelList[level=4].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2030221].levelList[level=1].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2030221].levelList[level=3].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2030221].levelList[level=4].abName	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^Skills_Ego.json :: dataList[id=2030311].levelList[level=1].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2030311].levelList[level=3].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2030311].levelList[level=4].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2030321].levelList[level=1].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2030321].levelList[level=3].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2030321].levelList[level=4].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2050211].levelList[level=1].abName	\AChcesz\ oberwać\?\ Mocno\?\Z	Chcesz oberwać? Boleśnie?	A 너 맞아볼래? 매우?
+^Skills_Ego.json :: dataList[id=2050211].levelList[level=3].abName	\AChcesz\ oberwać\?\ Mocno\?\Z	Chcesz oberwać? Boleśnie?	A 너 맞아볼래? 매우?
+^Skills_Ego.json :: dataList[id=2050221].levelList[level=1].abName	\AChcesz\ oberwać\?\ Mocno\?\Z	Chcesz oberwać? Boleśnie?	A 너 맞아볼래? 매우?
+^Skills_Ego.json :: dataList[id=2050221].levelList[level=3].abName	\AChcesz\ oberwać\?\ Mocno\?\Z	Chcesz oberwać? Boleśnie?	A 너 맞아볼래? 매우?
+^Skills_Ego.json :: dataList[id=2060211].levelList[level=1].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060211].levelList[level=3].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060211].levelList[level=4].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060221].levelList[level=1].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060221].levelList[level=3].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060221].levelList[level=4].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2060311].levelList[level=1].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2060311].levelList[level=3].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2060321].levelList[level=1].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2060321].levelList[level=3].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego.json :: dataList[id=2070211].levelList[level=1].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2070211].levelList[level=3].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2070211].levelList[level=4].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2070221].levelList[level=1].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2070221].levelList[level=3].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2070221].levelList[level=4].abName	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^Skills_Ego.json :: dataList[id=2070311].levelList[level=1].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2070311].levelList[level=3].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2070321].levelList[level=1].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2070321].levelList[level=3].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2070321].levelList[level=4].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2070411].levelList[level=1].abName	\AMoja\ Forma\ Pusteje\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2070411].levelList[level=3].abName	\AMoja\ Forma\ Pusteje\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2070411].levelList[level=4].abName	\AMoja\ Forma\ Pusteje\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2070421].levelList[level=1].abName	\AMoja\ Forma\ Pusteje\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2070421].levelList[level=3].abName	\AMoja\ Forma\ Pusteje\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2070421].levelList[level=4].abName	\AMoja\ Forma\ Pusteje\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2080211].levelList[level=1].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080211].levelList[level=3].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080211].levelList[level=4].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080221].levelList[level=1].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080221].levelList[level=3].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080221].levelList[level=4].abName	\ARóżowe\ Buciki\Z	Czerwone Trzewiki	A 분홍신
+^Skills_Ego.json :: dataList[id=2080311].levelList[level=1].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego.json :: dataList[id=2080311].levelList[level=3].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego.json :: dataList[id=2080311].levelList[level=4].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego.json :: dataList[id=2080321].levelList[level=1].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego.json :: dataList[id=2080321].levelList[level=3].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego.json :: dataList[id=2080321].levelList[level=4].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego.json :: dataList[id=2110311].levelList[level=1].abName	\AWolę\ się\ Opróżnić\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2110311].levelList[level=3].abName	\AWolę\ się\ Opróżnić\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2110321].levelList[level=1].abName	\AWolę\ się\ Opróżnić\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2110321].levelList[level=3].abName	\AWolę\ się\ Opróżnić\Z	Moja Postać Się Opróżnia	A 나는 비워내느니
+^Skills_Ego.json :: dataList[id=2110411].levelList[level=1].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2110411].levelList[level=3].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2110411].levelList[level=4].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2110421].levelList[level=1].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2110421].levelList[level=3].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2110421].levelList[level=4].abName	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^Skills_Ego.json :: dataList[id=2120211].levelList[level=1].abName	\AZłociste\ Jabłko\Z	Złote Jabłko	A 황금빛의 사과
+^Skills_Ego.json :: dataList[id=2120211].levelList[level=3].abName	\AZłociste\ Jabłko\Z	Złote Jabłko	A 황금빛의 사과
+^Skills_Ego.json :: dataList[id=2120211].levelList[level=4].abName	\AZłociste\ Jabłko\Z	Złote Jabłko	A 황금빛의 사과
+^Skills_Ego.json :: dataList[id=2120221].levelList[level=1].abName	\AZłociste\ Jabłko\Z	Złote Jabłko	A 황금빛의 사과
+^Skills_Ego.json :: dataList[id=2120221].levelList[level=3].abName	\AZłociste\ Jabłko\Z	Złote Jabłko	A 황금빛의 사과
+^Skills_Ego.json :: dataList[id=2120221].levelList[level=4].abName	\AZłociste\ Jabłko\Z	Złote Jabłko	A 황금빛의 사과
+^Skills_Ego.json :: dataList[id=2120411].levelList[level=1].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2120411].levelList[level=3].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2120411].levelList[level=4].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2120421].levelList[level=1].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2120421].levelList[level=3].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego.json :: dataList[id=2120421].levelList[level=4].abName	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^Skills_Ego_Personality-01.json :: dataList[id=2010711].levelList[level=1].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-01.json :: dataList[id=2010711].levelList[level=3].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-01.json :: dataList[id=2010711].levelList[level=4].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-01.json :: dataList[id=2010721].levelList[level=1].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-01.json :: dataList[id=2010721].levelList[level=3].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-01.json :: dataList[id=2010721].levelList[level=4].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-02.json :: dataList[id=2020511].levelList[level=1].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-02.json :: dataList[id=2020511].levelList[level=3].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-02.json :: dataList[id=2020511].levelList[level=4].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-02.json :: dataList[id=2020511].levelList[level=5].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-02.json :: dataList[id=2020521].levelList[level=1].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-02.json :: dataList[id=2020521].levelList[level=3].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-02.json :: dataList[id=2020521].levelList[level=4].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-02.json :: dataList[id=2020521].levelList[level=5].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-02.json :: dataList[id=2020711].levelList[level=1].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-02.json :: dataList[id=2020711].levelList[level=3].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-02.json :: dataList[id=2020711].levelList[level=4].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-02.json :: dataList[id=2020721].levelList[level=1].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-02.json :: dataList[id=2020721].levelList[level=3].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-02.json :: dataList[id=2020721].levelList[level=4].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-02.json :: dataList[id=2021011].levelList[level=1].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego_Personality-02.json :: dataList[id=2021011].levelList[level=3].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego_Personality-02.json :: dataList[id=2021011].levelList[level=4].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego_Personality-02.json :: dataList[id=2021021].levelList[level=1].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego_Personality-02.json :: dataList[id=2021021].levelList[level=3].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego_Personality-02.json :: dataList[id=2021021].levelList[level=4].abName	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^Skills_Ego_Personality-03.json :: dataList[id=2030811].levelList[level=1].abName	\ABy\ Nikt\ Nie\ Płakał\Z	Aby Nikt Nie Płakał	A 누구도 울지 않도록
+^Skills_Ego_Personality-03.json :: dataList[id=2030811].levelList[level=3].abName	\ABy\ Nikt\ Nie\ Płakał\Z	Aby Nikt Nie Płakał	A 누구도 울지 않도록
+^Skills_Ego_Personality-03.json :: dataList[id=2030811].levelList[level=4].abName	\ABy\ Nikt\ Nie\ Płakał\Z	Aby Nikt Nie Płakał	A 누구도 울지 않도록
+^Skills_Ego_Personality-03.json :: dataList[id=2030821].levelList[level=1].abName	\ABy\ Nikt\ Nie\ Płakał\Z	Aby Nikt Nie Płakał	A 누구도 울지 않도록
+^Skills_Ego_Personality-03.json :: dataList[id=2030821].levelList[level=3].abName	\ABy\ Nikt\ Nie\ Płakał\Z	Aby Nikt Nie Płakał	A 누구도 울지 않도록
+^Skills_Ego_Personality-03.json :: dataList[id=2030821].levelList[level=4].abName	\ABy\ Nikt\ Nie\ Płakał\Z	Aby Nikt Nie Płakał	A 누구도 울지 않도록
+^Skills_Ego_Personality-03.json :: dataList[id=2031011].levelList[level=1].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-03.json :: dataList[id=2031011].levelList[level=3].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-03.json :: dataList[id=2031011].levelList[level=4].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-03.json :: dataList[id=2031021].levelList[level=1].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-03.json :: dataList[id=2031021].levelList[level=3].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-03.json :: dataList[id=2031021].levelList[level=4].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-04.json :: dataList[id=2040611].levelList[level=1].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-04.json :: dataList[id=2040611].levelList[level=3].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-04.json :: dataList[id=2040611].levelList[level=4].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-04.json :: dataList[id=2040621].levelList[level=1].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-04.json :: dataList[id=2040621].levelList[level=3].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-04.json :: dataList[id=2040621].levelList[level=4].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-05.json :: dataList[id=2050611].levelList[level=1].abName	\AMarząca\ Elektryczna\ Owca\Z	Śniąca Elektryczna Owca	A 꿈꾸는 전기양
+^Skills_Ego_Personality-05.json :: dataList[id=2050611].levelList[level=3].abName	\AMarząca\ Elektryczna\ Owca\Z	Śniąca Elektryczna Owca	A 꿈꾸는 전기양
+^Skills_Ego_Personality-05.json :: dataList[id=2050611].levelList[level=4].abName	\AMarząca\ Elektryczna\ Owca\Z	Śniąca Elektryczna Owca	A 꿈꾸는 전기양
+^Skills_Ego_Personality-05.json :: dataList[id=2050621].levelList[level=1].abName	\AMarząca\ Elektryczna\ Owca\Z	Śniąca Elektryczna Owca	A 꿈꾸는 전기양
+^Skills_Ego_Personality-05.json :: dataList[id=2050621].levelList[level=3].abName	\AMarząca\ Elektryczna\ Owca\Z	Śniąca Elektryczna Owca	A 꿈꾸는 전기양
+^Skills_Ego_Personality-05.json :: dataList[id=2050621].levelList[level=4].abName	\AMarząca\ Elektryczna\ Owca\Z	Śniąca Elektryczna Owca	A 꿈꾸는 전기양
+^Skills_Ego_Personality-05.json :: dataList[id=2050811].levelList[level=1].abName	\AMaszyna\ Transportowa\ na\ Parę\Z	Parowa Maszyna Transportowa	A 증기 운반 기계
+^Skills_Ego_Personality-05.json :: dataList[id=2050811].levelList[level=3].abName	\AMaszyna\ Transportowa\ na\ Parę\Z	Parowa Maszyna Transportowa	A 증기 운반 기계
+^Skills_Ego_Personality-05.json :: dataList[id=2050811].levelList[level=4].abName	\AMaszyna\ Transportowa\ na\ Parę\Z	Parowa Maszyna Transportowa	A 증기 운반 기계
+^Skills_Ego_Personality-05.json :: dataList[id=2050821].levelList[level=1].abName	\AMaszyna\ Transportowa\ na\ Parę\Z	Parowa Maszyna Transportowa	A 증기 운반 기계
+^Skills_Ego_Personality-05.json :: dataList[id=2050821].levelList[level=3].abName	\AMaszyna\ Transportowa\ na\ Parę\Z	Parowa Maszyna Transportowa	A 증기 운반 기계
+^Skills_Ego_Personality-05.json :: dataList[id=2050821].levelList[level=4].abName	\AMaszyna\ Transportowa\ na\ Parę\Z	Parowa Maszyna Transportowa	A 증기 운반 기계
+^Skills_Ego_Personality-06.json :: dataList[id=2060511].levelList[level=1].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-06.json :: dataList[id=2060511].levelList[level=3].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-06.json :: dataList[id=2060511].levelList[level=4].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-06.json :: dataList[id=2060521].levelList[level=1].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-06.json :: dataList[id=2060521].levelList[level=3].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-06.json :: dataList[id=2060521].levelList[level=4].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-06.json :: dataList[id=2060611].levelList[level=1].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-06.json :: dataList[id=2060611].levelList[level=3].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-06.json :: dataList[id=2060611].levelList[level=4].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-06.json :: dataList[id=2060621].levelList[level=1].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-06.json :: dataList[id=2060621].levelList[level=3].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-06.json :: dataList[id=2060621].levelList[level=4].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-06.json :: dataList[id=2060711].levelList[level=1].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-06.json :: dataList[id=2060711].levelList[level=3].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-06.json :: dataList[id=2060711].levelList[level=4].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-06.json :: dataList[id=2060721].levelList[level=1].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-06.json :: dataList[id=2060721].levelList[level=3].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-06.json :: dataList[id=2060721].levelList[level=4].abName	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^Skills_Ego_Personality-07.json :: dataList[id=2070611].levelList[level=1].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-07.json :: dataList[id=2070611].levelList[level=3].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-07.json :: dataList[id=2070611].levelList[level=4].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-07.json :: dataList[id=2070621].levelList[level=1].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-07.json :: dataList[id=2070621].levelList[level=3].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-07.json :: dataList[id=2070621].levelList[level=4].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-07.json :: dataList[id=2070711].levelList[level=1].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-07.json :: dataList[id=2070711].levelList[level=3].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-07.json :: dataList[id=2070711].levelList[level=4].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-07.json :: dataList[id=2070721].levelList[level=1].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-07.json :: dataList[id=2070721].levelList[level=3].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-07.json :: dataList[id=2070721].levelList[level=4].abName	\AStrzelec\ Przeklętej\ Kuli\Z	Strzelec Złowieszczej Kuli	A 흉탄의 사수
+^Skills_Ego_Personality-08.json :: dataList[id=2080511].levelList[level=1].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-08.json :: dataList[id=2080511].levelList[level=3].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-08.json :: dataList[id=2080511].levelList[level=4].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-08.json :: dataList[id=2080521].levelList[level=1].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-08.json :: dataList[id=2080521].levelList[level=3].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-08.json :: dataList[id=2080521].levelList[level=4].abName	\AMułowy\ Prąd\ Pożerający\ Sny\Z	Mętny Nurt Pożerający Sny	A 꿈먹는 탁류
+^Skills_Ego_Personality-09.json :: dataList[id=2090411].levelList[level=1].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-09.json :: dataList[id=2090411].levelList[level=3].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-09.json :: dataList[id=2090411].levelList[level=4].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-09.json :: dataList[id=2090421].levelList[level=1].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-09.json :: dataList[id=2090421].levelList[level=3].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-09.json :: dataList[id=2090421].levelList[level=4].abName	\AKrocząca\ Perła\Z	Wędrowna Perła	A 걷는 진주
+^Skills_Ego_Personality-09.json :: dataList[id=2090711].levelList[level=1].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-09.json :: dataList[id=2090711].levelList[level=3].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-09.json :: dataList[id=2090711].levelList[level=4].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-09.json :: dataList[id=2090721].levelList[level=1].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-09.json :: dataList[id=2090721].levelList[level=3].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-09.json :: dataList[id=2090721].levelList[level=4].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-10.json :: dataList[id=2100511].levelList[level=1].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-10.json :: dataList[id=2100511].levelList[level=3].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-10.json :: dataList[id=2100511].levelList[level=4].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-10.json :: dataList[id=2100521].levelList[level=1].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-10.json :: dataList[id=2100521].levelList[level=3].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-10.json :: dataList[id=2100521].levelList[level=4].abName	\AProrok\ Skóry\Z	Prorok ze Skóry	A 살갗 예언자
+^Skills_Ego_Personality-10.json :: dataList[id=2100611].levelList[level=1].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-10.json :: dataList[id=2100611].levelList[level=3].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-10.json :: dataList[id=2100611].levelList[level=4].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-10.json :: dataList[id=2100621].levelList[level=1].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-10.json :: dataList[id=2100621].levelList[level=3].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-10.json :: dataList[id=2100621].levelList[level=4].abName	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^Skills_Ego_Personality-10.json :: dataList[id=2100711].levelList[level=1].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-10.json :: dataList[id=2100711].levelList[level=3].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-10.json :: dataList[id=2100711].levelList[level=4].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-10.json :: dataList[id=2100721].levelList[level=1].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-10.json :: dataList[id=2100721].levelList[level=3].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-10.json :: dataList[id=2100721].levelList[level=4].abName	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^Skills_Ego_Personality-11.json :: dataList[id=2110611].levelList[level=1].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-11.json :: dataList[id=2110611].levelList[level=3].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-11.json :: dataList[id=2110611].levelList[level=4].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-11.json :: dataList[id=2110621].levelList[level=1].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-11.json :: dataList[id=2110621].levelList[level=3].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-11.json :: dataList[id=2110621].levelList[level=4].abName	\AKról\ w\ Okowach\Z	Spętany Król	A 묶인 왕
+^Skills_Ego_Personality-11.json :: dataList[id=2110711].levelList[level=1].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego_Personality-11.json :: dataList[id=2110711].levelList[level=3].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego_Personality-11.json :: dataList[id=2110711].levelList[level=4].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego_Personality-11.json :: dataList[id=2110721].levelList[level=1].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego_Personality-11.json :: dataList[id=2110721].levelList[level=3].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego_Personality-11.json :: dataList[id=2110721].levelList[level=4].abName	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^Skills_Ego_Personality-11.json :: dataList[id=2110911].levelList[level=1].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-11.json :: dataList[id=2110911].levelList[level=3].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-11.json :: dataList[id=2110911].levelList[level=4].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-11.json :: dataList[id=2110921].levelList[level=1].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-11.json :: dataList[id=2110921].levelList[level=3].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Ego_Personality-11.json :: dataList[id=2110921].levelList[level=4].abName	\APobawisz\ się\?\Z	Pobawisz się ze mną?	A 놀아줄래
+^Skills_Enemy-schema.json :: dataList[id=600703].levelList[level=1].name	\AWywóz\ Śmieci\Z	Wywóz śmieci	A 쓰레기 처리
+^Skills_Enemy-schema.json :: dataList[id=601101].levelList[level=1].name	\AElektromotoryczny\ Pościg\Z	Pościg pod napięciem	A 등압추격
+^Skills_Enemy-schema.json :: dataList[id=601103].levelList[level=1].name	\ACzerwone\ Pociski\Z	Czerwone pioruny	A 적뢰
+^Skills_personality-01.json :: dataList[id=1011701].levelList[level=1].name	\AZdzieranie\ Skóry\Z	Zdzieranie skóry	A 가죽 뜯기
+^Skills_personality-01.json :: dataList[id=1011701].levelList[level=2].name	\AZdzieranie\ Skóry\Z	Zdzieranie skóry	A 가죽 뜯기
+^Skills_personality-01.json :: dataList[id=1011701].levelList[level=4].name	\AZdzieranie\ Skóry\Z	Zdzieranie skóry	A 가죽 뜯기
+^Skills_personality-01.json :: dataList[id=1011702].levelList[level=1].name	\ARozszczepianie\Z	Splitting	A 스플리팅
+^Skills_personality-01.json :: dataList[id=1011702].levelList[level=2].name	\ARozszczepianie\Z	Splitting	A 스플리팅
+^Skills_personality-01.json :: dataList[id=1011702].levelList[level=4].name	\ARozszczepianie\Z	Splitting	A 스플리팅
+^Skills_personality-01.json :: dataList[id=1011703].levelList[level=3].name	\ATumbling\ Skór\ w\ Tłuszczu\ Mózgu:\ W\ Stylu\ Grzechu\ Pierworodnego\Z	Tumbling w tłuszczu mózgowym: grzech pierworodny	A 원죄적 뇌유 텀블링
+^Skills_personality-01.json :: dataList[id=1011703].levelList[level=4].name	\ATumbling\ Skór\ w\ Tłuszczu\ Mózgu:\ W\ Stylu\ Grzechu\ Pierworodnego\Z	Tumbling w tłuszczu mózgowym: grzech pierworodny	A 원죄적 뇌유 텀블링
+^StageNode-a1c5p2.json :: dataList[id=10534].title	\AStarzec\ Indygo\Z	Indygowy Starzec	A 쪽빛노인
+^StageNode-a1c6p1.json :: dataList[id=10601].title	\AWichrowe\ Wzgórza\Z	Wuthering Heights	A 워더링하이츠
+^StageNode-a1c6p1.json :: dataList[id=10609].title	\AGorące\ Powitanie\Z	Powitanie	A 환영 인사
+^StageNode-a1c6p3.json :: dataList[id=10638].title	\ADziki\ Gon\Z	Wild Hunt	A 와일드헌트
+^StageNode-a1c6p3.json :: dataList[id=10643].title	\AZłota\ Gałąź\Z	Złote Gałęzie	A 황금가지
+^StageNode-a1c8p3.json :: dataList[id=10821].title	\AGłowa\ Rodu\ Hongyuanu\Z	Władca Hongyuan	A 홍원의 가주
+^StageNode-a1c9p1.json :: dataList[id=10902].title	\APajęcza\ Nić\Z	Pajęczyny	A 거미줄
+^StageNode-a1c9p2.json :: dataList[id=10925].title	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격지네
+^StageNode-a1c9p3.json :: dataList[id=10946].title	\AOczekiwanie\Z	Czekanie	A 기다림
+^StageNode-a1c9p3.json :: dataList[id=10950].title	\APajęcza\ Nić\Z	Pajęczyny	A 거미줄
+^StageNode1-4.json :: dataList[id=10401].place	\AWnętrze\ Mephistophelesa\Z	Na pokładzie Mephistophelesa	A 메피스토펠레스 안
+^StageNode91-10.json :: dataList[id=911009].title	\AAgent\ Porządkowy\Z	Agent porządkowy	A 정리 요원
+^StageNode91-5.json :: dataList[id=910503].place	\ATylne\ Drzwi\ Autobusu\Z	Tylne Drzwi autobusu	A 버스의 뒷문
+^StageNode91-7.json :: dataList[id=910711].title	\AKim\ w\ Słomkowym\ Kapeluszu\Z	Kim w Bambusowym Kapeluszu	A 김삿갓
+^StoryTheaterOther.json :: dataList[id=STORY_902003].title	\ACzarodziejka\Z	Magiczna Dziewczyna	A 마법소녀
+^StoryTheaterOther.json :: dataList[id=STORY_910309].title	\AŁagodna\ Głębia\ Szefa\ Kuchni\Z	Głębie właściciela: wersja łagodna	A 사장님의 순한맛 심도
+^StoryTheaterPersonality.json :: dataList[id=blade_meursault_analysis].content	\AWymaga\ jasnych\ i\ krótkich\ rozkazów\ —\ niewymagających\ żadnego\ własnego\ osądu\.\Z	Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.	A 명확하며 짧은 지시를, 즉 개인의 판단을 맡기지 않는 명령을 요함.
+^StoryTheaterPersonality.json :: dataList[id=deadrabbit_meursault_analysis].content	\AWymaga\ jasnych\ i\ krótkich\ rozkazów\ —\ niewymagających\ żadnego\ własnego\ osądu\.\Z	Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.	A 명확하며 짧은 지시를, 즉 개인의 판단을 맡기지 않는 명령을 요함.
+^StoryTheaterPersonality.json :: dataList[id=dialog01].content	\ARozmowa\ \#1\Z	Rozmowa 1	A 대화 1
+^StoryTheaterPersonality.json :: dataList[id=dialog02].content	\ARozmowa\ \#2\Z	Rozmowa 2	A 대화 2
+^StoryTheaterPersonality.json :: dataList[id=dialog03].content	\ARozmowa\ \#3\Z	Rozmowa 3	A 대화 3
+^StoryTheaterPersonality.json :: dataList[id=failure].content	\APorażka\ w\ walce\Z	Porażka	A 전투 패배
+^StoryTheaterPersonality.json :: dataList[id=kcorp_meursault_analysis].content	\AWymaga\ jasnych\ i\ krótkich\ rozkazów\ —\ niewymagających\ żadnego\ własnego\ osądu\.\Z	Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.	A 명확하며 짧은 지시를, 즉 개인의 판단을 맡기지 않는 명령을 요함.
+^StoryTheaterPersonality.json :: dataList[id=liu_meursault_analysis].content	\AWymaga\ jasnych\ i\ krótkich\ rozkazów\ —\ niewymagających\ żadnego\ własnego\ osądu\.\Z	Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.	A 명확하며 짧은 지시를, 즉 개인의 판단을 맡기지 않는 명령을 요함.
+^StoryTheaterPersonality.json :: dataList[id=middlefinger_meursault_analysis].content	\AWymaga\ jasnych\ i\ krótkich\ rozkazów\ —\ niewymagających\ żadnego\ własnego\ osądu\.\Z	Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.	A 명확하며 짧은 지시를, 즉 개인의 판단을 맡기지 않는 명령을 요함.
+^StoryTheaterPersonality.json :: dataList[id=ncorp_meursault_analysis].content	\AWymaga\ jasnych\ i\ krótkich\ rozkazów\ —\ niewymagających\ żadnego\ własnego\ osądu\.\Z	Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.	A 명확하며 짧은 지시를, 즉 개인의 판단을 맡기지 않는 명령을 요함.
+^StoryTheaterPersonality.json :: dataList[id=organization].content	\AWystawienie\ do\ składu\Z	Wybór do składu	A 인격 편성
+^StoryTheaterPersonality.json :: dataList[id=rcorp_meursault_analysis].content	\AWymaga\ jasnych\ i\ krótkich\ rozkazów\ —\ niewymagających\ żadnego\ własnego\ osądu\.\Z	Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.	A 명확하며 짧은 지시를, 즉 개인의 판단을 맡기지 않는 명령을 요함.
+^StoryTheaterPersonality.json :: dataList[id=success].content	\AZwycięstwo\ w\ walce\Z	Zwycięstwo	A 전투 승리
+^StoryTheaterPersonality.json :: dataList[id=sync_dialog01].content	\ARozmowa\ po\ Synchronizacji\ \#1\Z	Rozmowa po synchronizacji 1	A 동기화 후 대화 1
+^StoryTheaterPersonality.json :: dataList[id=sync_dialog02].content	\ARozmowa\ po\ Synchronizacji\ \#2\Z	Rozmowa po synchronizacji 2	A 동기화 후 대화 2
+^StoryTheaterPersonality.json :: dataList[id=wcorp_meursault_analysis].content	\AWymaga\ jasnych\ i\ krótkich\ rozkazów\ —\ niewymagających\ żadnego\ własnego\ osądu\.\Z	Wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu.	A 명확하며 짧은 지시를, 즉 개인의 판단을 맡기지 않는 명령을 요함.
+^ThreadDungeon.json :: dataList[id=11].name	\ADługonoga\ Wróżka\Z	Wróżka-Długonóżka	A 키다리 요정
+^ThreadDungeon.json :: dataList[id=12].name	\ASpiżowy\ Byk\ —\ Łzawiący\Z	Spiżowy Byk - Łzawiący	A 놋쇠 황소 - 눈물 흘리는
+^ThreadDungeon.json :: dataList[id=14].name	\ASzlochająca\ Ropucha\Z	Zapłakana Ropucha	A 울음 두꺼비
+^ThreadDungeon.json :: dataList[id=15].name	\AŁowca\ Róż\Z	Łowczyni Róż	A 장미 사냥꾼
+^ThreadDungeon.json :: dataList[id=17].name	\AWstrząsowa\ Stonoga\Z	Skolopendra Porażająca	A 충격 지네
+^ThreadDungeon.json :: dataList[id=18].name	\AZbłąkany\ Pasażer\Z	Zabłąkany Pasażer	A 길 잃은 승객
+^ThreadDungeon.json :: dataList[id=19].name	\AĆma\ Szkarłatnego\ Płomienia\Z	Ćma Płomiennego Kwiatu	A 홍염나방
+^ThreadDungeon.json :: dataList[id=21].name	\ACierpiący\ Miś\Z	Obolały Miś	A 아파하는 테디
+^ThreadDungeon.json :: dataList[id=2].name	\ABezgłowy\ Ichtis\Z	Bezgłowa Ryba	A 단수어
+^ThreadDungeon.json :: dataList[id=3].name	\AZłociste\ Jabłko\Z	Złote Jabłko	A 황금빛의 사과
+^ThreadDungeon.json :: dataList[id=4].name	\APies\ Stróżujący\ Zaułków\Z	Zaułkowy Pies Stróżujący	A 골목파수견
+^ThreadDungeon.json :: dataList[id=5].name	\AChcesz\ oberwać\?\ Mocno\?\Z	Chcesz oberwać? Boleśnie?	A 너 맞아볼래? 매우?
+^ThreadDungeon.json :: dataList[id=6].name	\AUrzekające\ Różowe\ Buciki\Z	Czarujące Czerwone Trzewiki	A 매혹하는 분홍신
+^ThreadDungeon.json :: dataList[id=8].name	\ABy\ Nikt\ Nie\ Płakał\Z	Aby Nikt Nie Płakał	A 누구도 울지 않도록
+^ThreadDungeon.json :: dataList[id=9].name	\ABłędny\ Lis\Z	Włóczęga Lis	A 떠돌이 여우
+^TutorialMainUIText.json :: dataList[id=tutorial_mainui_railway2_mainTitle].content	\ALustrzana\ Kolej\ Refrakcyjna\ —\ Linia\ 2\Z	Lustrzana Kolej Refrakcyjna, linia 2	A 거울굴절철도 2호선
+^TutorialMainUIText.json :: dataList[id=tutorial_mainui_railway3_title_01].content	\ALustrzana\ Kolej\ Refrakcyjna\ —\ Linia\ 3\Z	Lustrzana Kolej Refrakcyjna, linia 3	A 거울굴절철도 3호선
+^TutorialMainUIText.json :: dataList[id=tutorial_mainui_railway4_title_01].content	\ALustrzana\ Kolej\ Refrakcyjna\ —\ Linia\ 4\Z	Lustrzana Kolej Refrakcyjna, linia 4	A 거울굴절철도 4호선
+^UnitKeyword.json :: dataList[id=UnitKeyword_DEVYAT].content	\AStowarzyszenie\ Diewiat'\Z	Stowarzyszenie Devyat'	A 제뱌찌 협회
+^UnitKeyword.json :: dataList[id=UnitKeyword_FIXER].content	\AFikser\Z	Fikserzy	A 해결사
+^UnlockCode-1.json :: dataList[id=9110].relatedChapterText	\AMorderstwo\ w\ Ekspresie\ WARP\Z	Morderstwo w Warp Expressie	A 워프특급 살인사건
+^UserBanner.json :: dataList[id=36].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^UserBanner.json :: dataList[id=41].name	\AMorderstwo\ w\ Ekspresie\ WARP\Z	Morderstwo w Warp Expressie	A 워프특급 살인사건
+^UserBanner.json :: dataList[id=63].name	\ACzarodziejska\ Panienka\Z	Magiczna Dziewczyna	A 마법소녀
+^UserBanner.json :: dataList[id=88].name	\AFikser\ o\ Świcie\Z	Fikser o brzasku	A 새벽녘의 해결사
+^UserBanner.json :: dataList[id=97].name	\ABiuro\ Klinów\Z	Biuro Klin	A 쐐기 사무소
+^UserTicket-EGOBg-a1c10p3.json :: dataList[id=82].name	\AGrand\ Magasin\ Sisyphe\Z	Dom Towarowy Sisyphe	A 시지프 백화점
+^UserTicket-EGOBg.json :: dataList[id=30].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^UserTicket-EGOBg.json :: dataList[id=35].name	\AMorderstwo\ w\ Ekspresie\ WARP\Z	Morderstwo w Warp Expressie	A 워프특급 살인사건
+^UserTicket-EGOBg.json :: dataList[id=78].name	\AFikser\ o\ Świcie\Z	Fikser o brzasku	A 새벽녘의 해결사
+^UserTicket-EGOBg.json :: dataList[id=86].name	\ABiuro\ Klinów\Z	Biuro Klin	A 쐐기 사무소
+^UserTicket-L-a1c10p3.json :: dataList[id=82].name	\AGrand\ Magasin\ Sisyphe\Z	Dom Towarowy Sisyphe	A 시지프 백화점
+^UserTicket-L.json :: dataList[id=30].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^UserTicket-L.json :: dataList[id=35].name	\AMorderstwo\ w\ Ekspresie\ WARP\Z	Morderstwo w Warp Expressie	A 워프특급 살인사건
+^UserTicket-L.json :: dataList[id=78].name	\AFikser\ o\ Świcie\Z	Fikser o brzasku	A 새벽녘의 해결사
+^UserTicket-L.json :: dataList[id=86].name	\ABiuro\ Klinów\Z	Biuro Klin	A 쐐기 사무소
+^UserTicket-R-a1c10p3.json :: dataList[id=82].name	\AGrand\ Magasin\ Sisyphe\Z	Dom Towarowy Sisyphe	A 시지프 백화점
+^UserTicket-R.json :: dataList[id=30].name	\ABiuro\ Świtu\Z	Biuro Jutrzenka	A 새벽 사무소
+^UserTicket-R.json :: dataList[id=35].name	\AMorderstwo\ w\ Ekspresie\ WARP\Z	Morderstwo w Warp Expressie	A 워프특급 살인사건
+^UserTicket-R.json :: dataList[id=78].name	\AFikser\ o\ Świcie\Z	Fikser o brzasku	A 새벽녘의 해결사
+^UserTicket-R.json :: dataList[id=86].name	\ABiuro\ Klinów\Z	Biuro Klin	A 쐐기 사무소
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastun (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojciec \1	R 아비 = Ojciec (Enemies, LC_PL5)
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastuna (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojca \1	R 아비 = Ojciec (Enemies, LC_PL5)
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastunowi (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojcu \1	R 아비 = Ojciec (Enemies, LC_PL5)
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastunem (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojcem \1	R 아비 = Ojciec (Enemies, LC_PL5)
+아비	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Piastunie (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Ojcu \1	R 아비 = Ojciec (Enemies, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczeń (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Uczeń \1	R 제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Ucznia (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Ucznia \1	R 제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniowi (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Uczniowi \1	R 제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniem (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Uczniem \1	R 제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniu (?:ze?) (Kciuka|Środkowego Palca|Małego Palca)(?![\w])	Uczniu \1	R 제자 = Uczeń (엄지/중지/소지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczeń (?:ze?) (Wskaziciela|Serdecznego Palca)(?![\w])	Uczennica \1	R 제자 = Uczennica (검지/약지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniowi (?:ze?) (Wskaziciela|Serdecznego Palca)(?![\w])	Uczennicy \1	R 제자 = Uczennica (검지/약지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniem (?:ze?) (Wskaziciela|Serdecznego Palca)(?![\w])	Uczennicą \1	R 제자 = Uczennica (검지/약지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczniu (?:ze?) (Wskaziciela|Serdecznego Palca)(?![\w])	Uczennicy \1	R 제자 = Uczennica (검지/약지, LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczennica (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Uczennica \1	R 제자 = Uczennica (LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczennicy (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Uczennicy \1	R 제자 = Uczennica (LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczennicę (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Uczennicę \1	R 제자 = Uczennica (LC_PL5)
+제자	(?<!Pająków: )(?<!Pająków:\n)(?<!Pająków:/)(?<![\w])Uczennicą (?:ze?) (Kciuka|Wskaziciela|Środkowego Palca|Serdecznego Palca|Małego Palca)(?![\w])	Uczennicą \1	R 제자 = Uczennica (LC_PL5)
+시테러	\ASea Terror\Z	Morski Postrach	R 시테러 — cały tekst
+시테러	(?<![\w])Sea Terrorów(?![\w])	Morskich Postrachów	R 시테러
+시테러	(?<![\w])Sea Terrorach(?![\w])	Morskich Postrachach	R 시테러
+시테러	(?<![\w])Sea Terrorami(?![\w])	Morskimi Postrachami	R 시테러
+시테러	(?<![\w])Sea Terrory(?![\w])	Morskie Postrachy	R 시테러
+시테러	(?<![\w])Sea Terror(?![\w])	Morskiego Postrachu	R 시테러 — w tekstach AI zawsze po rzeczowniku (Próbka, Okaz, Asymilacja, jednostka): dopełniacz
+수셰프	(?<![\w])Sous-chef(?= (?:użyje|ma|jest|zdobywa|traktuje|nie pokona))	Zastępca szefa kuchni	R 수셰프
+신체파	(?<![\w])Szkoła Korporyzmu(?![\w])	Korporyzm	R 신체파
+신체파	(?<![\w])Szkoły Korporyzmu(?![\w])	Korporyzmu	R 신체파
+신체파	(?<![\w])Szkołę Korporyzmu(?![\w])	Korporyzm	R 신체파
+신체파	(?<![\w])Szkołą Korporyzmu(?![\w])	Korporyzmem	R 신체파
+신체파	(?<![\w])Szkole Korporyzmu(?![\w])	Korporyzmie	R 신체파
+크랲게	(?<![\w])Kraba(?![\w])	Śmieciokraba	R 크랲게
+크랲게	(?<![\w])Krabem(?![\w])	Śmieciokrabem	R 크랲게
+크랲게	(?<![\w])Krabowi(?![\w])	Śmieciokrabowi	R 크랲게
+여왕 요정	(?<![\w])Królowej Wróżek(?![\w])	Wróżkowej Królowej	R 여왕 요정 — Wróżkowa Królowa
+여왕 요정	(?<![\w])Królową Wróżek(?![\w])	Wróżkową Królową	R 여왕 요정
+키다리 요정	(?<![\w])Długonogą Wróżkę(?![\w])	Wróżkę-Długonóżkę	R 키다리 요정 — Wróżka-Długonóżka
+키다리 요정	(?<![\w])Długonogiej Wróżki(?![\w])	Wróżki-Długonóżki	R 키다리 요정
+키다리 요정	(?<![\w])Długonogą Wróżką(?![\w])	Wróżką-Długonóżką	R 키다리 요정
+원레그	(?<![\w])Surowej Nodze(?![\w])	Jednonogowi	R 원레그 — Jednonóg (celownik: „przekażmy … Jednonogowi”)
+원레그	(?<![\w])Surową Nogę(?![\w])	Jednonoga	R 원레그
+원레그	(?<![\w])Surową Nogą(?![\w])	Jednonogiem	R 원레그
+원레그	(?<![\w])Surowej Nogi(?![\w])	Jednonoga	R 원레그
+미끼 요정	(?<![\w])Wabiku Wróżek(?![\w])	Wróżkowej przynęcie	R 미끼 요정 — Wróżkowa przynęta (miejscownik)
+미끼 요정	(?<![\w])Wabika Wróżek(?![\w])	Wróżkowej przynęty	R 미끼 요정
+미끼 요정	(?<![\w])Wabikiem Wróżek(?![\w])	Wróżkową przynętą	R 미끼 요정
+네 피부 아래 맥동하는 붉은 색감을 거칠게	(?<![\w])Wykwint\ Nieustannie\ Pulsującej\ Szkarłatności\ pod\ Twoją\ Skórą(?![\w])	Wyrwij spod skóry pulsującą czerwień	B Wykwint Nieustannie Pulsującej Szkarłatności pod Twoją Skórą (3)
+옆선 바깥에 박음선 두 줄 보이면 더블니들. 탈락!	(?<![\w])Podwójny\ ścieg\ za\ szwem\ bocznym\?\ Podwójna\ igła!\ Odrzucone!(?![\w])	Dwa szwy za szwem bocznym? Podwójna igła. Odpada!	B Podwójny ścieg za szwem bocznym? Podwójna igła! Odrzucone! (1)
+홍염살 최대 감응 【열화침식】	(?<![\w])Maks\.\ Dostrojenie\ Gwiazdy\ Płomiennego\ Kwiatu\ 【Degradacja】(?![\w])	Pełne zestrojenie z G.P.K. [Degradująca Korozja]	B Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Degradacja】 (3)
+흑수 묘 오의 - 운해현현	„Wyższy\ Heishou\ \-\ Technika\ Mao:\ Objawienie\ Morza\ Chmur”	„Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur”	B Wyższy Heishou - Technika Mao: Objawienie Morza Chmur (5)
+출력 최대 - 초고압 전류 방전	(?<![\w])Maks\.\ Moc\ \-\ Wyładowanie\ Ultra\ Wysokonapięciowego\ Prądu(?![\w])	Maksymalna moc - rozładowanie prądu ultrawysokiego napięcia	B Maks. Moc - Wyładowanie Ultra Wysokonapięciowego Prądu (2)
+멋있는 걸 막내가 다 하게 둘 순 없지!	(?<![\w])Nie\ Pozwolę,\ Żeby\ Nasz\ Najmłodszy\ Zgarnął\ Całą\ Chwałę!(?![\w])	Nie dam młodemu zgarnąć całej chwały!	B Nie Pozwolę, Żeby Nasz Najmłodszy Zgarnął Całą Chwałę! (1)
+설치 미술 제 3호 ‘간이늑골’	(?<![\w])Sztuka\ Instalacji\ nr\ 3:\ Improwizowana\ Klatka\ Piersiowa(?![\w])	Instalacja nr 3: “Prowizoryczna klatka żeber”	B Sztuka Instalacji nr 3: Improwizowana Klatka Piersiowa (6)
+당신의 피부 아래 맥동하는 붉은 색감을 거칠게.	(?<![\w])Niech\ Pulsujący\ Karmazyn\ Wybuchnie\ pod\ Twoją\ Skórą\.(?![\w])	Wyzwolę dziko czerwień pulsującą pod twoją skórą.	B Niech Pulsujący Karmazyn Wybuchnie pod Twoją Skórą. (2)
+살고자 하는 모든 것들과 무덤으로 돌아가리	(?<![\w])Zostanie\ złożone\ do\ grobu\ ze\ wszystkim,\ co\ chce\ żyć(?![\w])	…wróci do grobu ze wszystkim, co pragnie żyć	B Zostanie złożone do grobu ze wszystkim, co chce żyć (1)
+우리 같이 카페에서 이야기 나누던 때들이 생각나	(?<![\w])Te\ czasy,\ gdy\ rozmawialiśmy\ razem\ w\ kawiarni(?![\w])	Pamiętam nasze rozmowy w kawiarni	B Te czasy, gdy rozmawialiśmy razem w kawiarni (3)
+...전원 격돌 준비.	(?<![\w])\.\.\.Wszystkie\ jednostki,\ gotowość\ do\ szarży\.(?![\w])	…Wszystkie jednostki, gotowość do zderzenia.	B ...Wszystkie jednostki, gotowość do szarży. (2)
+진 - 진진종참(眞-眞鎭終斬)	(?<![\w])Ostateczna\ Prawdziwa\ Dekapitacja\ \(眞\-眞鎭終斬\)(?![\w])	Prawda - Prawdziwe cięcie ostateczne	B Ostateczna Prawdziwa Dekapitacja (眞-眞鎭終斬) (1)
+이 낫으로 답하나이다!	(?<![\w])Tym\ Sierpem\ Odpowiadam\ na\ Wasze\ Wołanie!(?![\w])	Tym sierpem odpowiadam!	B Tym Sierpem Odpowiadam na Wasze Wołanie! (1)
+앗! 제 식사시간인거예요	(?<![\w])Ach!\ To\ czas\ mojego\ lunchu,\ rozumiecie\?(?![\w])	Ach! Mam przerwę na posiłek, słyszysz?	B Ach! To czas mojego lunchu, rozumiecie? (3)
+큥큥이[오렌지맛 착즙기]	(?<![\w])BunBun\ \[Wyciskarka\ Soku\ \-\ Pomarańczowa\](?![\w])	Bąbąbek [wyciskarka - pomarańcza]	B BunBun [Wyciskarka Soku - Pomarańczowa] (3)
+사차각 왜곡 시계열 절단	(?<![\w])Czterowymiarowe\ Złamanie\ Szeregów\ Czasu(?![\w])	Przecięcie szeregu czasowego w czterowymiarowym załamaniu	B Czterowymiarowe Złamanie Szeregów Czasu (2)
+시지프 시스템을 진짜 망가트리려고?	(?<![\w])Naprawdę\ chcecie\ zepsuć\ System\ Sisyphe\?(?![\w])	Naprawdę chcesz zepsuć System Sisyphe?	B Naprawdę chcecie zepsuć System Sisyphe? (1)
+상전 청린화	(?<![\w])Rozliczenie\ \-\ Błękitny\ Falujący\ Płomień(?![\w])	Wyrównanie szans - Lśniący falisty płomień	B Rozliczenie - Błękitny Falujący Płomień (2)
+소지 천퇴성 뇌횡	(?<![\w])Lei\ Heng,\ Gwiazda\ Tiantui\ Małego\ Palca(?![\w])	Lei Heng, Gwiazda Odwrotu Niebios Małego Palca	B Lei Heng, Gwiazda Tiantui Małego Palca (1)
+목소리에 따라 기꺼이 나의 안으로	(?<![\w])Na\ Głos\ Chętnie\ Wycofuję\ się\ do\ Siebie(?![\w])	Jak każe głos, chętnie zamykam się w sobie	B Na Głos Chętnie Wycofuję się do Siebie (1)
+약지 아비 - 칼리스토	(?<![\w])Piastun\ z\ Serdecznego\ Palca\ \-\ Callisto(?![\w])	Ojciec Serdecznego Palca - Callisto	B Piastun z Serdecznego Palca - Callisto (1)
+중지 아비 - 마티아스	(?<![\w])Piastun\ ze\ Środkowego\ Palca\ \-\ Matthias(?![\w])	Ojciec Środkowego Palca - Matthias	B Piastun ze Środkowego Palca - Matthias (3)
+약지 제자 - 알비나	(?<![\w])Uczennica\ z\ Serdecznego\ Palca\ \-\ Albina(?![\w])	Uczennica Serdecznego Palca - Albina	B Uczennica z Serdecznego Palca - Albina (3)
+이 무대에서만큼은 모든게 정해져 있어.	(?<![\w])Na\ tej\ scenie\ wszystko\ jest\ ustalone\.(?![\w])	Przynajmniej na tej scenie wszystko jest ustalone.	B Na tej scenie wszystko jest ustalone. (2)
+끔찍한 반복 재생	(?<![\w])Przerażające\ Nieskończone\ Odtwarzanie(?![\w])	Straszliwa nieskończona powtórka	B Przerażające Nieskończone Odtwarzanie (1)
+공간 절단 - CCA 오버드라이브	(?<![\w])Rozcięcie\ Przestrzeni\ \-\ CCA\ Overdrive(?![\w])	Rozdarcie przestrzeni - CCA Overdrive	B Rozcięcie Przestrzeni - CCA Overdrive (1)
+나는... 이 행진의... 왕자이다...!	(?<![\w])Jestem\.\.\.\ Księciem\.\.\.\ tej\ Parady\.\.\.!(?![\w])	Jestem… księciem… tej parady…!	B Jestem... Księciem... tej Parady...! (1)
+거듭 내리쳐, 탄생을 끊으리라!	(?<![\w])Każdym\ ciosem\ utnę\ twoje\ nadejście!(?![\w])	Z każdym ciosem przetnę twe narodziny!	B Każdym ciosem utnę twoje nadejście! (1)
+사특한 주살승	(?<![\w])Niegodziwego\ Mnicha\ Obrzędu\ Śmierci(?![\w])	Nikczemnego Mnicha Śmiertelnego Rytu	B Niegodziwy Mnich Obrzędu Śmierci (1)
+붉은 신의 뜯긴 살점	(?<![\w])Wyrwanego\ Ciała\ Karmazynowego\ Boga(?![\w])	Wyrwanego Ciała Szkarłatnego Boga	B Wyrwane Ciało Karmazynowego Boga (1)
+자, 잠깐 정비 좀 할게요...!	(?<![\w])Z\-zaraz,\ muszę\ coś\ wyregulować\.\.\.!(?![\w])	C-chwileczkę, muszę coś naprawić…!	B Z-zaraz, muszę coś wyregulować...! (2)
+비탄하고, 애탄하며, 파탄하라	(?<![\w])Zalujcie,\ Opłakujcie,\ Rozpaczajcie(?![\w])	Lamentuj, opłakuj i rozpaczaj	B Zalujcie, Opłakujcie, Rozpaczajcie (7)
+섬광 현상 - 임경업	(?<![\w])Zjawisko\ Rozbłysku\ —\ Im\ Gyeong\-eop(?![\w])	Zjawisko Błysku - Im Gyeong-eop	B Zjawisko Rozbłysku — Im Gyeong-eop (1)
+작은 다툼들도 있었지.	(?<![\w])Mieliśmy\ swoje\ małe\ kłótnie,\ tak\.(?![\w])	Zdarzały się nam drobne sprzeczki.	B Mieliśmy swoje małe kłótnie, tak. (1)
+아름답지 않은 건 필요없어!!	(?<![\w])Nie\ Potrzebuję\ Brzydkich\ Rzeczy!!(?![\w])	Nie potrzebuję brzydkich rzeczy!!	B Nie Potrzebuję Brzydkich Rzeczy!! (1)
+원한 문신 [<s>큰 형님</s>]	(?<![\w])Tatuaż\ urazy\ \[<s>Wielki\ Brat</s>\](?![\w])	Tatuaż urazy [<s>Wielki brat</s>]	B Tatuaż urazy [<s>Wielki Brat</s>] (2)
+나른한 흑운회 조직원	(?<![\w])Zmęczona\ Członkini\ Klanu\ Kurokumo(?![\w])	Znużona członkini Klanu Kurokumo	B Zmęczona Członkini Klanu Kurokumo (1)
+내 헤어쿠포오오오온!!!!	(?<![\w])MOJE\ KUPONY\ NA\ FRYZUROOOOOOO!!!!(?![\w])	MOJE KUPONY DO FRYZJEEEEEEERA!!!!	B MOJE KUPONY NA FRYZUROOOOOOO!!!! (2)
+중지 제자 - 키라	(?<![\w])Uczeń\ ze\ Środkowego\ Palca\ \-\ Kira(?![\w])	Uczeń Środkowego Palca - Kira	B Uczeń ze Środkowego Palca - Kira (2)
+능숙한 흑운회 조직원	(?<![\w])Wprawna\ Członkini\ Klanu\ Kurokumo(?![\w])	Wprawna członkini Klanu Kurokumo	B Wprawna Członkini Klanu Kurokumo (1)
+붉은 신의 뜯긴 살점	(?<![\w])Wyrwane\ Ciało\ Karmazynowego\ Boga(?![\w])	Wyrwane Ciało Szkarłatnego Boga	B Wyrwane Ciało Karmazynowego Boga (3)
+빈틈 없이 확실하게 꿰뚫어주지	(?<![\w])Włócznia\ Przebi\ Cię\ Precyzyjnie!(?![\w])	Ma włócznia przebije cię na wylot!	B Włócznia Przebi Cię Precyzyjnie! (2)
+곧 피어날 꽃	„Kwiat,\ Który\ Wkrótce\ Zakwitnie”	„Kwiat Bliski Rozkwitu”	B Kwiat, Który Wkrótce Zakwitnie (2)
+짙어진 패잔병	(?<![\w])Zmroczonego\ Rozbitego\ Żołnierza(?![\w])	Posępnego weterana	B Zmroczony Rozbity Żołnierz (1)
+마음을 찢는 검	(?<![\w])Mieczowi\ Rozdzierającemu\ Serce(?![\w])	Mieczowi Rozdzierającemu Serca	B Miecz Rozdzierający Serce (1)
+우린 피와 살을 사랑한답니다	(?<![\w])O,\ Jak\ Uwielbiamy\ Ciało\ i\ Krew(?![\w])	Ach, jakże kochamy krew i ciało	B O, Jak Uwielbiamy Ciało i Krew (2)
+원 킥 - 쿠튀르 뮐티플	(?<![\w])Single\ Kick\ \-\ Couture\ Multiple(?![\w])	One Kick - Couture Multiple	B Single Kick - Couture Multiple (5)
+흙에서 태어난 자	(?<![\w])Ten,\ Który\ Wyłonił\ się\ z\ Ziemi(?![\w])	Ten, Który Wyszedł z Ziemi	B Ten, Który Wyłonił się z Ziemi (1)
+재료를 얻는 거예요	(?<![\w])Zbieram\ składniki,\ rozumiecie\?(?![\w])	Zbieram składniki, słyszysz?	B Zbieram składniki, rozumiecie? (1)
+들어줘서… 고맙다…	(?<![\w])Dziękuję\.\.\.\ za\ wysłuchanie\.\.\.(?![\w])	Dziękuję… że słuchaliście…	B Dziękuję... za wysłuchanie... (3)
+끊임없이 진동하는 차원	(?<![\w])Nieustannie\ Wstrząsany\ Wymiar(?![\w])	Nieustannie Drżący Wymiar	B Nieustannie Wstrząsany Wymiar (3)
+심판…! 선고…! 단죄…!	(?<![\w])Sąd\.\.\.!\ Wyrok\.\.\.!\ Potępienie!(?![\w])	Sąd…! Wyrok…! Potępienie…!	B Sąd...! Wyrok...! Potępienie! (2)
+흙으로 돌아가고자 하는 소망을 품고	(?<![\w])Z\ Nadzieją\ Powrotu\ w\ Proch\.\.\.(?![\w])	W nadziei powrotu do prochu…	B Z Nadzieją Powrotu w Proch... (1)
+붉은못 세례	(?<![\w])Chrzest\ Szkarłatnych\ Gwoździ(?![\w])	Chrzest szkarłatnych gwoździ	B Chrzest Szkarłatnych Gwoździ (3)
+나는 비워내느니	(?<![\w])Forma,\ Którą\ Wypełnia\ Pustka(?![\w])	Moja Postać Się Opróżnia	B Forma, Którą Wypełnia Pustka (3)
+퍼레이드는 영원히 반복될거야	(?<![\w])Parada\ Powtarza\ się\ Wiecznie(?![\w])	Parada będzie trwać w nieskończoność	B Parada Powtarza się Wiecznie (1)
+엄지 아비 - 발렌치나	(?<![\w])Piastun\ z\ Kciuka\ \-\ Valencina(?![\w])	Ojciec Kciuka - Valencina	B Piastun z Kciuka - Valencina (1)
+빠르고 확실하게 꿰뚫어주마	(?<![\w])Przebiję\ cię\ Szybko\ i\ Pewnie(?![\w])	Przebiję cię szybko i pewnie	B Przebiję cię Szybko i Pewnie (2)
+갇혀버린 차원 탈출	(?<![\w])Uwięziona\ Wymiarowa\ Ucieczka(?![\w])	Ucieczka z wymiaru, który uwięził	B Uwięziona Wymiarowa Ucieczka (2)
+꿈꾸는 모험의 기억	(?<![\w])Wspomnienia\ Śnionej\ Przygody(?![\w])	Wspomnienia Wyśnionej Przygody	B Wspomnienia Śnionej Przygody (2)
+거친 애정표현	„Brutalne\ Wyrażenie\ Miłości”	„Szorstka czułość”	B Brutalne Wyrażenie Miłości (1)
+저돌적인 톱니 광신도	(?<![\w])Agresywnego\ Fanatyka\ Trybów(?![\w])	Szarżującego fanatyka Zębatki	B Agresywny Fanatyk Trybów (4)
+새벽 뒤 꿰뚫어 오는 쐐기	(?<![\w])Klin\ Przebijający\ za\ Świtem(?![\w])	Klin nadciągający za świtem	B Klin Przebijający za Świtem (1)
+워프특급 살인사건	(?<![\w])Morderstwa\ w\ Ekspresie\ WARP(?![\w])	Morderstwa w Warp Expressie	B Morderstwo w Ekspresie WARP (6)
+워프특급 살인사건	(?<![\w])Morderstwo\ w\ Ekspresie\ WARP(?![\w])	Morderstwo w Warp Expressie	B Morderstwo w Ekspresie WARP (28)
+잊혀진 기사의 검	(?<![\w])Ostrza\ Zapomnianego\ Rycerza(?![\w])	Miecza Zapomnianego Rycerza	B Ostrze Zapomnianego Rycerza (1)
+로직 아틀리에제 고속분쇄탄	(?<![\w])Pocisk\ Rozdrabniający\ AL\-HV(?![\w])	Pocisk miażdżący HV Logic Atelier	B Pocisk Rozdrabniający AL-HV (2)
+마을 주민의 심장	(?<![\w])Serce\ Mieszkańca\ Miasteczka(?![\w])	Serce Mieszkańców Miasteczka	B Serce Mieszkańca Miasteczka (1)
+이건... 잠시 전략적 휴식이야!	(?<![\w])To\.\.\.\ strategiczna\ przerwa!(?![\w])	To tylko… strategiczna przerwa!	B To... strategiczna przerwa! (2)
+한 서린 검집	\[Przepełniona\ Żalem\ Pochwa\]	[Pochwa przesiąknięta żalem]	B Przepełniona Żalem Pochwa (4)
+옛 바다의 검은 실	(?<![\w])Czarnej\ Nici\ Dawnego\ Morza(?![\w])	Czarnej Nici Pradawnego Morza	B Czarna Nić Dawnego Morza (1)
+패밀리의 숙청인	(?<![\w])Egzekutor\ Czystki\ Famiglie(?![\w])	Czyściciel Famiglie	B Egzekutor Czystki Famiglie (1)
+멈추지 않는 이야기	(?<![\w])Historie,\ Które\ Nie\ Ustają(?![\w])	Niekończące się opowieści	B Historie, Które Nie Ustają (1)
+꿈먹는 탁류	(?<![\w])Mułowy\ Prąd\ Pożerający\ Sny(?![\w])	Mętny Nurt Pożerający Sny	B Mułowy Prąd Pożerający Sny (2)
+시지프 백화점 설계도	(?<![\w])Plan\ Grand\ Magasin\ Sisyphe(?![\w])	Plan Domu Towarowego Sisyphe	B Plan Grand Magasin Sisyphe (1)
+정오의 해체	(?<![\w])Rozczłonkowanie\ w\ Południe(?![\w])	Rozczłonkowanie w samo południe	B Rozczłonkowanie w Południe (7)
+뛰어드는 금 간 항아리	(?<![\w])Skaczące\ Pęknięte\ Naczynie(?![\w])	Skaczący pęknięty dzban	B Skaczące Pęknięte Naczynie (1)
+나생 - 도래	(?<![\w])Splątany\ Żywot\ \-\ Nadejście(?![\w])	Splątane żywoty - Nadejście	B Splątany Żywot - Nadejście (4)
+오래된 게딱지 탄	(?<![\w])Strzał\ Zrzuconym\ Pancerzem(?![\w])	Pocisk ze starej skorupy	B Strzał Zrzuconym Pancerzem (2)
+홍염나방	(?<![\w])Ćma\ Szkarłatnego\ Płomienia(?![\w])	Ćma Płomiennego Kwiatu	B Ćma Szkarłatnego Płomienia (17)
+홍염나방	(?<![\w])Ćmy\ Szkarłatnego\ Płomienia(?![\w])	Ćmy Płomiennego Kwiatu	B Ćma Szkarłatnego Płomienia (5)
+홍염나방	(?<![\w])Ćmę\ Szkarłatnego\ Płomienia(?![\w])	Ćmę Płomiennego Kwiatu	B Ćma Szkarłatnego Płomienia (4)
+청린화	(?<![\w])Błękitny\ Falujący\ Płomień(?![\w])	Lśniący falisty płomień	B Błękitny Falujący Płomień (4)
+김삿갓	(?<![\w])Kim\ w\ Słomkowym\ Kapeluszu(?![\w])	Kim w Bambusowym Kapeluszu	B Kim w Słomkowym Kapeluszu (5)
+마음을 꿰뚫는 검	(?<![\w])Miecz\ Przeszywający\ Serce(?![\w])	Miecz Przeszywający Serca	B Miecz Przeszywający Serce (1)
+마음을 찢는 검	(?<![\w])Miecz\ Rozdzierający\ Serce(?![\w])	Miecz Rozdzierający Serca	B Miecz Rozdzierający Serce (1)
+소지 아비	(?<![\w])Piastunowi\ z\ Małego\ Palca(?![\w])	Ojcu Małego Palca	B Piastun z Małego Palca (9)
+그림자의 건너편	(?<![\w])Po\ Drugiej\ Stronie\ Cienia(?![\w])	Po drugiej stronie cienia	B Po Drugiej Stronie Cienia (2)
+다시 도는 피의 충동	(?<![\w])Powracającego\ Popędu\ Krwi(?![\w])	Powracającej żądzy krwi	B Powracający Popęd Krwi (4)
+르루주 고위 스태프	(?<![\w])Starszy\ Personel\ Le\ Rouge(?![\w])	Starszy personel Le Rouge	B Starszy Personel Le Rouge (3)
+엄지 제자 - 루치오	(?<![\w])Uczniowi\ z\ Kciuka\ \-\ Lucio(?![\w])	Uczniowi Kciuka - Lucio	B Uczeń z Kciuka - Lucio (2)
+대상 지정 사격	(?<![\w])Wystrzału\ Wskazanego\ Celu(?![\w])	Ostrzału wskazanego celu	B Wystrzał Wskazanego Celu (1)
+발해의 수확자	(?<![\w])Żniwiarza\ Morskiej\ Niecki(?![\w])	Żniwiarza z Zatoki	B Żniwiarz Morskiej Niecki (2)
+흩뿌려지는 목화	„Rozsypująca\ Się\ Bawełna”	„Rozsiewana bawełna”	B Rozsypująca Się Bawełna (1)
+보옥	(?<![\w])Baoyu,\ Drogocenny\ Nefryt(?![\w])	Baoyu, Drogocenny Jadeit	B Baoyu, Drogocenny Nefryt (2)
+영원히 같이 놀자~!	(?<![\w])Bawmy\ się\ Razem\ Zawsze\~!(?![\w])	Bawmy się razem na zawsze~!	B Bawmy się Razem Zawsze~! (1)
+마음을 부수는 검	(?<![\w])Mieczowi\ Łamiącemu\ Serce(?![\w])	Mieczowi Kruszącemu Serca	B Miecz Łamiący Serce (1)
+좋은 향기가 나는 월계관	(?<![\w])Pachnący\ Wieniec\ Laurowy(?![\w])	Wonny wieniec laurowy	B Pachnący Wieniec Laurowy (1)
+취수야객	(?<![\w])Pijanica\ Nocny\ Wędrowiec(?![\w])	Nocny Wędrowiec Pijanej Dłoni	B Pijanica Nocny Wędrowiec (1)
+트리플 스탬피드 스티칭	(?<![\w])Potrójny\ Podbijany\ Ścieg(?![\w])	Triple Stamped Stitching	B Potrójny Podbijany Ścieg (2)
+쏘아내겠소 / 언제든지	(?<![\w])Przyjmę\ Ostrzał\ /\ Zawsze(?![\w])	Wystrzelę / Kiedy zechcesz	B Przyjmę Ostrzał / Zawsze (1)
+골목파수견	(?<![\w])Psa\ Stróżującego\ Zaułków(?![\w])	Zaułkowego Psa Stróżującego	B Pies Stróżujący Zaułków (3)
+흉탄의 사수	(?<![\w])Strzelca\ Przeklętej\ Kuli(?![\w])	Strzelca Złowieszczej Kuli	B Strzelec Przeklętej Kuli (3)
+엄지 제자 - 루치오	(?<![\w])Uczniem\ z\ Kciuka\ \-\ Lucio(?![\w])	Uczniem Kciuka - Lucio	B Uczeń z Kciuka - Lucio (4)
+찬란한 봄바람	(?<![\w])Wspaniała\ Wiosenna\ Bryza(?![\w])	Wspaniały wiosenny wiatr	B Wspaniała Wiosenna Bryza (1)
+대상 지정 사격	(?<![\w])Wystrzał\ Wskazanego\ Celu(?![\w])	Ostrzał wskazanego celu	B Wystrzał Wskazanego Celu (2)
+핏빛 가위날	(?<![\w])Zakrwawione\ Ostrza\ Nożyc(?![\w])	Krwawe ostrza nożyc	B Zakrwawione Ostrza Nożyc (12)
+적참	„Szkarłatne\ Rozpłatanie”	„Szkarłatne cięcie”	B Szkarłatne Rozpłatanie (3)
+뀽뀽이[오렌지맛]	(?<![\w])BongBong\ \[Pomarańczowy\](?![\w])	Bąbąbek [pomarańczowy]	B BongBong [Pomarańczowy] (9)
+재단사 잔느 사르트르	(?<![\w])Krojczyni\ Jeanne\ Sartre(?![\w])	Krawcowa Jeanne Sartre	B Krojczyni Jeanne Sartre (3)
+불안정한 자아의 껍질	(?<![\w])Niestabilna\ Skorupa\ Ego(?![\w])	Niestabilna skorupa ego	B Niestabilna Skorupa Ego (1)
+빈틈찌르기	(?<![\w])Pchnięcie\ w\ Słaby\ Punkt(?![\w])	Pchnięcie w lukę	B Pchnięcie w Słaby Punkt (1)
+소지 아비	(?<![\w])Piastuna\ z\ Małego\ Palca(?![\w])	Ojca Małego Palca	B Piastun z Małego Palca (8)
+진심 대가리 터트리기	(?<![\w])Poważne\ Rozwalanie\ Głów(?![\w])	Rozwalenie łba na serio	B Poważne Rozwalanie Głów (2)
+탄생을 끊으리라!	(?<![\w])Przerwie\ Twe\ Narodziny!(?![\w])	Przetnę twe narodziny!	B Przerwie Twe Narodziny! (2)
+백화점 설계도	(?<![\w])Schemat\ Domu\ Towarowego(?![\w])	Plan domu towarowego	B Schemat Domu Towarowego (1)
+나생 - 회귀	(?<![\w])Splątany\ Żywot\ \-\ Regres(?![\w])	Splątane żywoty - Powrót	B Splątany Żywot - Regres (4)
+푸드코트	(?<![\w])Strefie\ Gastronomicznej(?![\w])	Strefie gastronomicznej	B Strefa Gastronomiczna (1)
+정의의 이름으로!	(?<![\w])W\ Imię\ Sprawiedliwości!(?![\w])	W imię sprawiedliwości!	B W Imię Sprawiedliwości! (2)
+파괴된 표류물	(?<![\w])Zniszczonymi\ Szczątkami(?![\w])	Zniszczonymi szczątkami	B Zniszczone Szczątki (2)
+운명의 총아	„Ulubione\ Dziecko\ Losu”	„Wybraniec losu”	B Ulubione Dziecko Losu (1)
+네잎클로버	(?<![\w])Czterolistna\ Koniczyna(?![\w])	Czterolistna koniczyna	B Czterolistna Koniczyna (1)
+경고방송	(?<![\w])Komunikat\ Ostrzegawczy(?![\w])	Komunikat ostrzegawczy	B Komunikat Ostrzegawczy (2)
+선망하여 표류하는 메이어스	(?<![\w])Mayors,\ Tęskniący\ Dryf(?![\w])	Mayors, Tęskniący Rozbitek	B Mayors, Tęskniący Dryf (2)
+소지 아비	(?<![\w])Piastun\ z\ Małego\ Palca(?![\w])	Ojciec Małego Palca	B Piastun z Małego Palca (3)
+무언가를 찾는 울음소리	(?<![\w])Płacz\ Szukający\ Czegoś(?![\w])	Płacz, który czegoś szuka	B Płacz Szukający Czegoś (3)
+푸드코트	(?<![\w])Strefy\ Gastronomicznej(?![\w])	Strefy gastronomicznej	B Strefa Gastronomiczna (10)
+엄지 제자 - 루치오	(?<![\w])Uczeń\ z\ Kciuka\ \-\ Lucio(?![\w])	Uczeń Kciuka - Lucio	B Uczeń z Kciuka - Lucio (5)
+바이올렛 브레이크 슬램!	(?<![\w])Violet\~\ Breaking\ Slam!(?![\w])	Violet Break Slam!	B Violet~ Breaking Slam! (2)
+황홀한 종말	(?<![\w])Wspaniałomyślny\ Koniec(?![\w])	Wspaniały koniec	B Wspaniałomyślny Koniec (1)
+새벽 사무소 - 선배	(?<![\w])Biuro\ Świtu\ \-\ Seonbae(?![\w])	Biuro Jutrzenka - Starszy kolega	B Biuro Świtu - Seonbae (6)
+죄책감의 무게	(?<![\w])Ciężaru\ Poczucia\ Winy(?![\w])	Ciężaru winy	B Ciężar Poczucia Winy (2)
+시간 살인 시간	(?<![\w])Czasu\ Zabijania\ Czasu(?![\w])	Czasu zabijania czasu	B Czas Zabijania Czasu (3)
+붉은시선	(?<![\w])Czerwonym\ Spojrzeniem(?![\w])	Szkarłatnym Spojrzeniem	B Czerwone Spojrzenie (1)
+시지프 백화점	(?<![\w])Grand\ Magasin\ Sisyphe(?![\w])	Dom Towarowy Sisyphe	B Grand Magasin Sisyphe (42)
+종말 토우	(?<![\w])Lalkę\ z\ Gliny\ Zagłady(?![\w])	Glinianą Lalkę Zagłady	B Lalka z Gliny Zagłady (5)
+늘어붙은 쇠말뚝	(?<![\w])Oblepiony\ Żelazny\ Pal(?![\w])	Lepki żelazny pal	B Oblepiony Żelazny Pal (1)
+진진종참	(?<![\w])Prawdziwa\ Dekapitacja(?![\w])	Ostateczne ścięcie	B Prawdziwa Dekapitacja (1)
+쐐기 대형 전개	(?<![\w])Przyjęcia\ Szyku\ Klina(?![\w])	Szyku klina	B Przyjęcie Szyku Klina (1)
+쐐기 대형 전개	(?<![\w])Przyjęcie\ Szyku\ Klina(?![\w])	Szyk klina	B Przyjęcie Szyku Klina (2)
+공간 절단	(?<![\w])Rozcięcie\ Przestrzeni(?![\w])	Rozdarcie przestrzeni	B Rozcięcie Przestrzeni (1)
+불씨 지피기	(?<![\w])Rozdmuchanie\ Płomieni(?![\w])	Podsycanie ognia	B Rozdmuchanie Płomieni (1)
+내가 끝내줄게…	(?<![\w])Skończę\ to\ za\ Ciebie…(?![\w])	Ja to za ciebie skończę…	B Skończę to za Ciebie… (1)
+푸드코트	(?<![\w])Strefa\ Gastronomiczna(?![\w])	Strefa gastronomiczna	B Strefa Gastronomiczna (3)
+푸드코트	(?<![\w])Strefą\ Gastronomiczną(?![\w])	Strefą gastronomiczną	B Strefa Gastronomiczna (1)
+전류를 뿜어내는 차원	(?<![\w])Wymiar\ Emitujący\ Prąd(?![\w])	Wymiar Tryskający Prądem	B Wymiar Emitujący Prąd (3)
+군주의 길을 열겠다	(?<![\w])Wytyczam\ Drogę\ Władcy(?![\w])	Wytyczę drogę władcy	B Wytyczam Drogę Władcy (2)
+확정된 상대	(?<![\w])Wyznaczony\ Przeciwnik(?![\w])	Przesądzony przeciwnik	B Wyznaczony Przeciwnik (1)
+시간 살인 시간	(?<![\w])Czas\ Zabijania\ Czasu(?![\w])	Czas zabijania czasu	B Czas Zabijania Czasu (1)
+주광성 행렬	(?<![\w])Fototaktyczny\ Pochód(?![\w])	Fototaktyczny pochód	B Fototaktyczny Pochód (1)
+3층 플로어 매니저	(?<![\w])Kierownika\ 3\.\ Piętra(?![\w])	Kierownika piętra 3	B Kierownik 3. Piętra (6)
+태동 시작	(?<![\w])Pierwsze\ Ruchy\ Płodu(?![\w])	Pierwsze poruszenia	B Pierwsze Ruchy Płodu (1)
+범 사냥	(?<![\w])Polowanie\ na\ Tygrysa(?![\w])	Polowanie na tygrysa	B Polowanie na Tygrysa (6)
+경청하셔야죠?	(?<![\w])Posłuchacie,\ prawda\?(?![\w])	Trzeba słuchać, prawda?	B Posłuchacie, prawda? (1)
+팽창하는 슬픔	(?<![\w])Rozszerzający\ Smutek(?![\w])	Wzbierający smutek	B Rozszerzający Smutek (1)
+녹아내린 눈알	(?<![\w])Stopiona\ Gałka\ Oczna(?![\w])	Roztopiona gałka oczna	B Stopiona Gałka Oczna (2)
+전원, 처형이다!!	(?<![\w])WSZYSCY,\ EGZEKUCJA!!(?![\w])	WSZYSTKICH NA EGZEKUCJĘ!!	B WSZYSCY, EGZEKUCJA!! (1)
+패턴 따기	(?<![\w])Wycenianie\ Szablonów(?![\w])	Kopiowanie wykroju	B Wycenianie Szablonów (1)
+공즉시색	(?<![\w])Ya\ Śūnyatā\ Tad\ Rūpam(?![\w])	Pustka jest formą	B Ya Śūnyatā Tad Rūpam (1)
+굴절된 요정주	(?<![\w])Załamane\ Wino\ Wróżek(?![\w])	Załamane Wróżkowe Wino	B Załamane Wino Wróżek (1)
+의도된 패턴대로 하지 않았잖아.	(?<![\w])Zboczyłeś\ ze\ wzorca\.(?![\w])	Nie trzymasz się zamierzonego wykroju.	B Zboczyłeś ze wzorca. (1)
+쾌속 찌르기	„Szybkie\ Dzierżenie”	„Błyskawiczne pchnięcia”	B Szybkie Dzierżenie (3)
+공격적 마케팅	(?<![\w])Agresywny\ Marketing(?![\w])	Agresywny marketing	B Agresywny Marketing (1)
+붉은시선	(?<![\w])Czerwone\ Spojrzenie(?![\w])	Szkarłatne Spojrzenie	B Czerwone Spojrzenie (3)
+바이올렛 브레이크 슬램	(?<![\w])Fioletowe\~\ Rozbicie(?![\w])	Fioletowe~ łamiące walnięcie	B Fioletowe~ Rozbicie (1)
+야수파 스튜던트	(?<![\w])Fowistyczny\ Student(?![\w])	Student fowizmu	B Fowistyczny Student (8)
+지혜성[地慧星]	(?<![\w])Gwiazda\ Dihui\ \[地慧星\](?![\w])	Gwiazda Mądrości Ziemi	B Gwiazda Dihui [地慧星] (2)
+열등감	(?<![\w])Kompleksu\ Niższości(?![\w])	Kompleksu niższości	B Kompleks Niższości (2)
+핏빛 가위날	(?<![\w])Krwawe\ Ostrza\ Nożyc(?![\w])	Krwawe ostrza nożyc	B Krwawe Ostrza Nożyc (8)
+피쿼드타운	(?<![\w])Miasteczkiem\ Pequod(?![\w])	Pequod Town	B Miasteczko Pequod (2)
+마음을 부수는 검	(?<![\w])Miecz\ Łamiący\ Serce(?![\w])	Miecz Kruszący Serca	B Miecz Łamiący Serce (1)
+검지 수행자	(?<![\w])Prozelita\ The\ Index(?![\w])	Prozelita Wskaziciela	B Prozelita The Index (4)
+잠식 액체	(?<![\w])Płynu\ Podżerającego(?![\w])	Pochłaniającego płynu	B Płyn Podżerający (2)
+찢어진 피주머니	(?<![\w])Rozdarty\ Worek\ Krwi(?![\w])	Rozdarty bukłak krwi	B Rozdarty Worek Krwi (1)
+정의로운 앙갚음	(?<![\w])Sprawiedliwa\ Zemsta(?![\w])	Sprawiedliwa zemsta	B Sprawiedliwa Zemsta (1)
+간절한 성과	(?<![\w])Szczere\ Osiągnięcie(?![\w])	Upragnione osiągnięcie	B Szczere Osiągnięcie (1)
+현재 [現在]	(?<![\w])Teraźniejszość\ \[現在\](?![\w])	Teraźniejszość	B Teraźniejszość [現在] (4)
+시간 대여	(?<![\w])Wypożyczonego\ Czasu(?![\w])	Pożyczonego czasu	B Wypożyczony Czas (1)
+사출-정오	(?<![\w])Wystrzał\ \-\ Południe(?![\w])	Wyrzut - samo południe	B Wystrzał - Południe (2)
+머금은 피	(?<![\w])Zmagazynowanej\ Krwi(?![\w])	Zatrzymanej krwi	B Zmagazynowana Krew (2)
+닳디 닳은 기사	„Zwietczały\ Rycerz”	„Wysłużony rycerz”	B Zwietczały Rycerz (2)
+누구도 울지 않도록	(?<![\w])By\ Nikt\ Nie\ Płakał(?![\w])	Aby Nikt Nie Płakał	B By Nikt Nie Płakał (1)
+양분이 되어주세요	(?<![\w])Bądź\ Moim\ Pokarmem(?![\w])	Proszę, zostań moją pożywką	B Bądź Moim Pokarmem (1)
+사형 집행	(?<![\w])Egzekucja\ Skazańca(?![\w])	Wykonanie wyroku	B Egzekucja Skazańca (2)
+검계 우두머리	(?<![\w])Mentor\ Rodu\ Ostrza(?![\w])	Przywódca Rodu Ostrza	B Mentor Rodu Ostrza (14)
+패닉 변경 불가	(?<![\w])Panika\ zablokowana(?![\w])	Stała panika	B Panika zablokowana (1)
+목마른 르카키	(?<![\w])Spragniony\ Le\ Kaki(?![\w])	Spragniony Kaki	B Spragniony Le Kaki (2)
+권한: 시선	(?<![\w])Uprawnienia:\ Wzrok(?![\w])	Uprawnienia: Spojrzenie	B Uprawnienia: Wzrok (1)
+신경 손상	(?<![\w])Uszkodzenia\ Nerwów(?![\w])	Uszkodzenia nerwów	B Uszkodzenie Nerwów (10)
+신경 손상	(?<![\w])Uszkodzenie\ Nerwów(?![\w])	Uszkodzenie nerwów	B Uszkodzenie Nerwów (1)
+수선실	(?<![\w])Warsztatu\ Poprawek(?![\w])	Pracowni krawieckiej	B Warsztat Poprawek (14)
+배로 갚기	(?<![\w])Wielokrotna\ Zemsta(?![\w])	Oddać z nawiązką	B Wielokrotna Zemsta (1)
+충격지네	(?<![\w])Wstrząsowa\ Stonoga(?![\w])	Skolopendra Porażająca	B Wstrząsowa Stonoga (3)
+충격지네	(?<![\w])Wstrząsową\ Stonogę(?![\w])	Skolopendrę Porażającą	B Wstrząsowa Stonoga (2)
+폭발하는 감정	(?<![\w])Wybuchowych\ Emocji(?![\w])	Wybuchowych emocji	B Wybuchowe Emocje (2)
+차원 도주	(?<![\w])Wymiarowa\ Ucieczka(?![\w])	Ucieczka w wymiar	B Wymiarowa Ucieczka (2)
+배떼지를 갈라주지	(?<![\w])Wyprę\ Cię\ jak\ Rybę(?![\w])	Wypatroszę cię jak rybę	B Wyprę Cię jak Rybę (2)
+새겨라!	(?<![\w])Wyryj\ Ich\ Grzechy!(?![\w])	Wyryjcie to!	B Wyryj Ich Grzechy! (1)
+뒤덮혀오는 목화	(?<![\w])Zalewająca\ Bawełna(?![\w])	Nadciągająca bawełna	B Zalewająca Bawełna (1)
+심해의 정초자	(?<![\w])Założyciela\ Głębin(?![\w])	Fundatora z Głębin	B Założyciel Głębin (1)
+해진 우산	(?<![\w])Zniszczony\ Parasol(?![\w])	Postrzępiony parasol	B Zniszczony Parasol (1)
+똬리 틀기	(?<![\w])Zwinięcie\ w\ Kłębek(?![\w])	Zwinięcie się w kłębek	B Zwinięcie w Kłębek (1)
+똬리틀기	(?<![\w])Zwinięcie\ w\ Kłębek(?![\w])	Zwinięcie się w kłębek	B Zwinięcie w Kłębek (1)
+집중 공격	(?<![\w])Atakiem\ Skupionym(?![\w])	Skupionym atakiem	B Atak Skupiony (2)
+묶인 왕	(?<![\w])Królem\ w\ Spętaniu(?![\w])	Spętanym Królem	B Król w Spętaniu (2)
+황제의 군세	(?<![\w])Legion\ Imperatora(?![\w])	Cesarskie zastępy	B Legion Imperatora (1)
+피쿼드타운	(?<![\w])Miasteczka\ Pequod(?![\w])	Pequod Town	B Miasteczko Pequod (2)
+피쿼드타운	(?<![\w])Miasteczko\ Pequod(?![\w])	Pequod Town	B Miasteczko Pequod (3)
+접지 거부	(?<![\w])Odmowa\ Uziemienia(?![\w])	Odmowa uziemienia	B Odmowa Uziemienia (2)
+양분 흡수	(?<![\w])Poboru\ Substancji(?![\w])	Wchłaniania składników odżywczych	B Pobór Substancji (2)
+이연참	(?<![\w])Podwójnego\ Cięcia(?![\w])	Podwójnego cięcia	B Podwójne Cięcie (2)
+삼연격	(?<![\w])Potrójnego\ Cięcia(?![\w])	Potrójnego ciosu	B Potrójne Cięcie (4)
+황제의 포식	(?<![\w])Pożeranie\ Cesarza(?![\w])	Cesarskie pożarcie	B Pożeranie Cesarza (1)
+시간 대여	(?<![\w])Pożyczonego\ Czasu(?![\w])	Pożyczonego czasu	B Pożyczony Czas (6)
+르누아르 점원	(?<![\w])Pracownik\ Le\ Noir(?![\w])	Sprzedawca Le Noir	B Pracownik Le Noir (3)
+사화?	(?<![\w])Shi\ Hua…\ coś\ tam\?(?![\w])	Shi Hua… jakoś tam?	B Shi Hua… coś tam? (1)
+적춘	(?<![\w])Szkarłatną\ Wiosną(?![\w])	Szkarłatną wiosną	B Szkarłatna Wiosna (1)
+신체파	(?<![\w])Szkoła\ Korporyzmu(?![\w])	Korporyzm	B Szkoła Korporyzmu (1)
+신체파	(?<![\w])Szkoły\ Korporyzmu(?![\w])	Korporyzm	B Szkoła Korporyzmu (1)
+근접 지원	(?<![\w])Wsparcie\ z\ Bliska(?![\w])	Wsparcie w zwarciu	B Wsparcie z Bliska (2)
+애정표현	(?<![\w])Wyrażenie\ Miłości(?![\w])	Okazywanie czułości	B Wyrażenie Miłości (1)
+똑똑히 새겨라	(?<![\w])Zapisz\ Wszystkich(?![\w])	Zapisz to sobie dobrze	B Zapisz Wszystkich (1)
+내 손 잡아	(?<![\w])Złap\ Mnie\ za\ Rękę(?![\w])	Złap mnie za rękę	B Złap Mnie za Rękę (1)
+흰 목화	„Białe\ Gossypium”	„Biała bawełna”	B Białe Gossypium (1)
+정리 요원	(?<![\w])Agent\ Porządkowy(?![\w])	Agent porządkowy	B Agent Porządkowy (1)
+집중 공격	(?<![\w])Ataku\ Skupionego(?![\w])	Skupionego ataku	B Atak Skupiony (2)
+해안의 폭주자	(?<![\w])Biegacz\ Wybrzeża(?![\w])	Szaleniec z Wybrzeża	B Biegacz Wybrzeża (1)
+마구 마구 찍기	(?<![\w])Brutalne\ Walenie(?![\w])	Bezładne walenie	B Brutalne Walenie (1)
+포장을 뜯어볼까	(?<![\w])Czas\ Rozpakować!(?![\w])	Pora rozpakować!	B Czas Rozpakować! (3)
+키다리 요정	(?<![\w])Długonogą\ Wróżkę(?![\w])	“Wróżka-Długonóżka”	B Długonoga Wróżka (4)
+묶인 왕	(?<![\w])Króla\ w\ Spętaniu(?![\w])	Spętanego Króla	B Król w Spętaniu (6)
+인형	(?<![\w])Pluszowa\ Zabawka(?![\w])	Pluszak	B Pluszowa Zabawka (3)
+잠식 액체	(?<![\w])Płyn\ Podżerający(?![\w])	Pochłaniający płyn	B Płyn Podżerający (1)
+퍼져라!	(?<![\w])Rozproszcie\ się!(?![\w])	Rozlej się!	B Rozproszcie się! (3)
+붉은 점	(?<![\w])Szkarłatny\ Punkt(?![\w])	Szkarłatny punkt	B Szkarłatny Punkt (2)
+권한: 차단	(?<![\w])Uprawnienia:\ Ban(?![\w])	Uprawnienia: Blokada	B Uprawnienia: Ban (1)
+가척아원	(?<![\w])Wspierający\ Cios(?![\w])	Cios wsparcia	B Wspierający Cios (1)
+피로 물든 손	(?<![\w])Zakrwawiona\ Dłoń(?![\w])	Ręka zbroczona krwią	B Zakrwawiona Dłoń (12)
+피로 물든 손	(?<![\w])Zakrwawioną\ Dłoń(?![\w])	Rękę zbroczoną krwią	B Zakrwawiona Dłoń (6)
+배로 먹여주마	(?<![\w])Zwróć\ z\ Nawiązką(?![\w])	Odpłacę z procentem	B Zwróć z Nawiązką (1)
+천구성	(?<![\w])Gwiazdy\ Tianjiu(?![\w])	Gwiazdy Dociekań Niebios	B Gwiazda Tianjiu (2)
+묶인 왕	(?<![\w])Król\ w\ Spętaniu(?![\w])	Spętany Król	B Król w Spętaniu (1)
+여왕 요정	(?<![\w])Królowej\ Wróżek(?![\w])	“Wróżkowa Królowa”	B Królowa Wróżek (2)
+예지안	(?<![\w])Oko\ Prekognicji(?![\w])	Oko przewidywania	B Oko Prekognicji (15)
+일등 항해사	(?<![\w])Pierwszy\ Oficer(?![\w])	Pierwszy oficer	B Pierwszy Oficer (1)
+이연참	(?<![\w])Podwójne\ Cięcie(?![\w])	Podwójne cięcie	B Podwójne Cięcie (4)
+삼연격	(?<![\w])Potrójne\ Cięcie(?![\w])	Potrójny cios	B Potrójne Cięcie (4)
+뚫린 골목	(?<![\w])Przebity\ Zaułek(?![\w])	Otwarty zaułek	B Przebity Zaułek (1)
+과거 [過去]	(?<![\w])Przeszłość\ \[過去\](?![\w])	Przeszłość	B Przeszłość [過去] (4)
+미래 [未來]	(?<![\w])Przyszłość\ \[未來\](?![\w])	Przyszłość	B Przyszłość [未來] (4)
+타오르는 일격	(?<![\w])Płonącego\ Ciosu(?![\w])	Płonącego ciosu	B Płonący Cios (8)
+대가리 터트리기	(?<![\w])Rozwalanie\ Głów(?![\w])	Rozwalenie łba	B Rozwalanie Głów (2)
+굳어진 꿈	(?<![\w])Skrzepnięty\ Sen(?![\w])	Skrzepły Sen	B Skrzepnięty Sen (3)
+적격	(?<![\w])Szkarłatny\ Cios(?![\w])	Szkarłatny cios	B Szkarłatny Cios (2)
+엄폐	(?<![\w])Szukanie\ Osłony(?![\w])	Za osłoną	B Szukanie Osłony (2)
+폭발하는 분노	(?<![\w])Wybuchowy\ Gniew(?![\w])	Wybuchowy gniew	B Wybuchowy Gniew (2)
+뒷골목의 규칙	(?<![\w])Zasady\ Zauloków(?![\w])	Zasady Zaułków	B Zasady Zauloków (1)
+닳아버린 마음	(?<![\w])Zmęczonym\ Sercu(?![\w])	Zużytym sercu	B Zmęczone Serce (1)
+즉흥 조리	„Ruch\ Kuchenny”	„Improwizacja w kuchni”	B Ruch Kuchenny (1)
+차원 베기	(?<![\w])Cięcie\ Wymiaru(?![\w])	Przecięcie wymiaru	B Cięcie Wymiaru (1)
+욕망의 나무	(?<![\w])Drzewa\ Pożądań(?![\w])	Drzewa Pragnień	B Drzewo Pożądań (3)
+배고픈 르카키	(?<![\w])Głodny\ Le\ Kaki(?![\w])	Głodny Kaki	B Głodny Le Kaki (2)
+LCCB 과장	(?<![\w])Kierownik\ LCCB(?![\w])	Kierownik działu LCCB	B Kierownik LCCB (1)
+걷는 진주	(?<![\w])Krocząca\ Perła(?![\w])	Wędrowna Perła	B Krocząca Perła (2)
+걷는 진주	(?<![\w])Kroczącą\ Perłę(?![\w])	Wędrowną Perłę	B Krocząca Perła (2)
+여왕 요정	(?<![\w])Królowa\ Wróżek(?![\w])	Wróżkowa Królowa	B Królowa Wróżek (8)
+여왕 요정	(?<![\w])Królową\ Wróżek(?![\w])	“Wróżkowa Królowa”	B Królowa Wróżek (2)
+밤의 송곳	(?<![\w])Nocnych\ Szydeł(?![\w])	Nocnego szydła	B Nocne Szydła (4)
+시간 대여	(?<![\w])Pożyczony\ Czas(?![\w])	Pożyczony czas	B Pożyczony Czas (10)
+쪽빛노인	(?<![\w])Starcem\ Indygo(?![\w])	Indygowym Starcem	B Starzec Indygo (1)
+쪽빛노인	(?<![\w])Starzec\ Indygo(?![\w])	Indygowy Starzec	B Starzec Indygo (1)
+이건 내가 먹어야지!	(?<![\w])To\ Ja\ To\ Zjem!(?![\w])	To wypiję ja!	B To Ja To Zjem! (1)
+억압당한 육체	(?<![\w])Tłumione\ Ciało(?![\w])	Stłamszone ciało	B Tłumione Ciało (1)
+태너리 규칙	(?<![\w])Zasad\ Garbarni(?![\w])	Zasad garbarni	B Zasady Garbarni (18)
+사냥 시간	„Czas\ na\ Łowy”	„Godzina łowów”	B Czas na Łowy (2)
+흑수군주	„Heishou\ Lord”	„Władca Heishou”	B Heishou Lord (1)
+집중 공격	(?<![\w])Atak\ Skupiony(?![\w])	Skupiony atak	B Atak Skupiony (8)
+강제 퇴장	(?<![\w])Ban\ Systemowy(?![\w])	Przymusowe usunięcie	B Ban Systemowy (2)
+애원하는 울음소리	(?<![\w])Błagalne\ Jęki(?![\w])	Błagalny płacz	B Błagalne Jęki (1)
+와일드헌트	(?<![\w])Dzikiego\ Gonu(?![\w])	Wild Hunt	B Dziki Gon (3)
+탕. 탕.	(?<![\w])Kabum\.\ Kabum\.(?![\w])	Pif. Paf.	B Kabum. Kabum. (2)
+혈찬	(?<![\w])Krwawej\ Uczty(?![\w])	Krwawej uczty	B Krwawa Uczta (7)
+혈화	(?<![\w])Krwisty\ Kwiat(?![\w])	Krwawy kwiat	B Krwisty Kwiat (2)
+증기총	(?<![\w])Miotacza\ Pary(?![\w])	Parowego Miotacza	B Miotacz Pary (3)
+에드가 가문	(?<![\w])Rodziny\ Edgar(?![\w])	Rodu Edgarów	B Rodzina Edgar (1)
+분홍신	(?<![\w])Różowe\ Buciki(?![\w])	Czerwone Trzewiki	B Różowe Buciki (1)
+서글픈 포옹	(?<![\w])Smutny\ Uścisk(?![\w])	Smutny uścisk	B Smutny Uścisk (2)
+쪽빛노인	(?<![\w])Starca\ Indygo(?![\w])	Indygowego Starca	B Starzec Indygo (1)
+원레그	(?<![\w])Surowej\ Nodze(?![\w])	“Jednonóg”	B Surowa Noga (1)
+신체관극	(?<![\w])Teatrem\ Ciała(?![\w])	Teatrem Ciał	B Teatr Ciała (1)
+미끼 요정	(?<![\w])Wabiku\ Wróżek(?![\w])	“Wróżkowa przynęta”	B Wabik Wróżek (1)
+황금 시간	(?<![\w])Złotego\ Czasu(?![\w])	Złotej godziny	B Złoty Czas (5)
+골단	(?<![\w])Łamanie\ Kości(?![\w])	Zmiażdżyć kości	B Łamanie Kości (15)
+아르카나 슬레이브	(?<![\w])ARCANA\ SLAVE(?![\w])	Arcana Slave	B ARCANA SLAVE (6)
+염색실	(?<![\w])Barwioną\ Nić(?![\w])	Farbiarnię	B Barwiona Nić (2)
+쐐기 사무소	(?<![\w])Biura\ Klinów(?![\w])	Biura Klin	B Biuro Klinów (6)
+쐐기 사무소	(?<![\w])Biurem\ Klina(?![\w])	Biurem Klin	B Biuro Klina (2)
+새벽 사무소	(?<![\w])Biurem\ Świtu(?![\w])	Biurem Jutrzenka	B Biuro Świtu (2)
+쐐기 사무소	(?<![\w])Biuro\ Klinów(?![\w])	Biuro Klin	B Biuro Klinów (1)
+전투 종료	(?<![\w])Koniec\ Walki(?![\w])	Koniec walki	B Koniec Walki (1)
+혈찬	(?<![\w])Krwawa\ Uczta(?![\w])	Krwawa uczta	B Krwawa Uczta (10)
+혈찬	(?<![\w])Krwawą\ Ucztę(?![\w])	Krwawą ucztę	B Krwawa Uczta (19)
+증기총	(?<![\w])Miotacz\ Pary(?![\w])	Parowy Miotacz	B Miotacz Pary (6)
+세게! 찍기	(?<![\w])Mocne!\ Bicie(?![\w])	Mocno! Walnąć	B Mocne! Bicie (1)
+밤의 송곳	(?<![\w])Nocne\ Szydła(?![\w])	Nocne szydło	B Nocne Szydła (1)
+파사	(?<![\w])Odparcie\ Zła(?![\w])	Pogromienie zła	B Odparcie Zła (6)
+주인님의 초상화	(?<![\w])Portret\ Pana(?![\w])	Portret pana	B Portret Pana (2)
+공허한 영예	(?<![\w])Pustą\ Chwałę(?![\w])	Pusty zaszczyt	B Pusta Chwała (2)
+타오르는 일격	(?<![\w])Płonący\ Cios(?![\w])	Płonący cios	B Płonący Cios (4)
+호위	(?<![\w])Straż\ Władcy(?![\w])	Straż	B Straż Władcy (2)
+연기전쟁	(?<![\w])Wojnie\ Dymów(?![\w])	Wojnie Dymnej	B Wojna Dymów (2)
+피주머니	(?<![\w])Workiem\ Krwi(?![\w])	Bukłakiem Krwi	B Worek Krwi (4)
+추노꾼	„Ch'unokkun”	„Łowca zbiegów”	B Ch'unokkun (1)
+중지	„The\ Middle”	„Środkowy Palec”	B The Middle (1)
+쐐기 사무소	(?<![\w])Biura\ Klina(?![\w])	Biura Klin	B Biuro Klina (56)
+새벽 사무소	(?<![\w])Biura\ Świtu(?![\w])	Biura Jutrzenka	B Biuro Świtu (27)
+쐐기 사무소	(?<![\w])Biuro\ Klina(?![\w])	Biuro Klin	B Biuro Klina (23)
+새벽 사무소	(?<![\w])Biuro\ Świtu(?![\w])	Biuro Jutrzenka	B Biuro Świtu (27)
+여명의 섬광	(?<![\w])Błysk\ Świtu(?![\w])	Błysk świtu	B Błysk Świtu (4)
+어이, 물러서라	(?<![\w])Hej,\ Odstąp(?![\w])	Hej, odsuń się	B Hej, Odstąp (2)
+피로 물든 손	(?<![\w])Krwawa\ Dłoń(?![\w])	Ręka zbroczona krwią	B Krwawa Dłoń (2)
+피로 물든 손	(?<![\w])Krwawą\ Dłoń(?![\w])	Rękę zbroczoną krwią	B Krwawa Dłoń (4)
+기다림	(?<![\w])Oczekiwanie(?![\w])	Czekanie	B Oczekiwanie (2)
+겁화	(?<![\w])Ogień\ Kalpy(?![\w])	Ogień kalpy	B Ogień Kalpy (6)
+거미줄	(?<![\w])Pajęcza\ Nić(?![\w])	Pajęczyny	B Pajęcza Nić (3)
+원 킥	(?<![\w])Single\ Kick(?![\w])	One Kick	B Single Kick (5)
+원레그	(?<![\w])Surowa\ Noga(?![\w])	Jednonóg	B Surowa Noga (2)
+원레그	(?<![\w])Surową\ Nogą(?![\w])	“Jednonóg”	B Surowa Noga (1)
+원레그	(?<![\w])Surową\ Nogę(?![\w])	“Jednonóg”	B Surowa Noga (2)
+신체관극	(?<![\w])Teatr\ Ciała(?![\w])	Teatr Ciał	B Teatr Ciała (7)
+요정주	(?<![\w])Wino\ Wróżek(?![\w])	Wróżkowe Wino	B Wino Wróżek (14)
+연기전쟁	(?<![\w])Wojna\ Dymów(?![\w])	Wojna Dymna	B Wojna Dymów (2)
+연기전쟁	(?<![\w])Wojny\ Dymów(?![\w])	Wojny Dymnej	B Wojna Dymów (3)
+네가 이겼어	(?<![\w])Wygrałeś\.\.\.(?![\w])	Wygrałeś…	B Wygrałeś... (1)
+사랑으로!	(?<![\w])Z\ Miłością!(?![\w])	Z miłością!	B Z Miłością! (2)
+수셰프	\[Sous\-chef\]	[Zastępca szefa kuchni]	B Sous-chef (2)
+형벌 촛대	(?<![\w])Świeca\ Kary(?![\w])	Świecznik Kary	B Świeca Kary (1)
+형벌 촛대	(?<![\w])Świecę\ Kary(?![\w])	Świecznik Kary	B Świeca Kary (7)
+고통 함께하기	„Dziel\ Ból”	„Dzielenie bólu”	B Dziel Ból (1)
+왼팔	(?<![\w])Lewe\ Ramię(?![\w])	Lewe ramię	B Lewe Ramię (2)
+연참	(?<![\w])Seria\ Cięć(?![\w])	Ciąg cięć	B Seria Cięć (2)
+베르길리우스	(?<![\w])Wergiliusz(?![\w])	Vergilius	B Wergiliusz (1)
+피주머니	(?<![\w])Worek\ Krwi(?![\w])	Bukłak Krwi	B Worek Krwi (4)
+피주머니	(?<![\w])Worka\ Krwi(?![\w])	Bukłaka Krwi	B Worek Krwi (1)
+사냥 표식	(?<![\w])Znak\ Łowcy(?![\w])	Znak łowcy	B Znak Łowcy (1)
+이리 와!	(?<![\w])Chodź\ Tu!(?![\w])	Chodź tu!	B Chodź Tu! (1)
+수확의 시간	(?<![\w])Czas\ Żniw(?![\w])	Czas żniw	B Czas Żniw (1)
+와일드헌트	(?<![\w])Dziki\ Gon(?![\w])	Wild Hunt	B Dziki Gon (9)
+이발사	(?<![\w])Golibrody(?![\w])	Balwierza	B Golibroda (1)
+로시난테	(?<![\w])Rocinante(?![\w])	Rosynant	B Rocinante (11)
+오려내기	(?<![\w])Wycinankę(?![\w])	Wycięcie	B Wycinanka (1)
+장미 사냥꾼	(?<![\w])Łowca\ Róż(?![\w])	Łowczyni Róż	B Łowca Róż (5)
+장미 사냥꾼	(?<![\w])Łowcę\ Róż(?![\w])	Łowczynię Róż	B Łowca Róż (2)
+부릉부릉	(?<![\w])Wru\-Wru(?![\w])	Brum-brum	B Wru-Wru (1)
+저리가	(?<![\w])Odejdź(?![\w])	Idź sobie	B Odejdź (2)
+포장하겠어요	(?<![\w])Pakuję(?![\w])	Zapakuję was	B Pakuję (1)
+새벽녘	(?<![\w])Świtem(?![\w])	Brzaskiem	B Świt (1)
+크랲게	(?<![\w])Kraba(?![\w])	“Śmieciokrab”	B Krab (1)
+새벽녘	(?<![\w])Świtu(?![\w])	Brzasku	B Świt (10)
+새벽녘	(?<![\w])Świt(?![\w])	Brzask	B Świt (9)

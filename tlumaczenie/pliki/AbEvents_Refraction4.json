@@ -1,94 +1,79 @@
 {
   "entries": {
     "dataList[id=860501].behaveDesc": {
-      "pl": "Kto odpowie?",
+      "pl": "Który Grzesznik odpowie?",
       "kr_sha256": "40744639eaecc2155a19e4891f84e4391eae10e1f73f080aeec05be21ed2567f",
-      "en_sha256": "9dad438434d6ae4db8c53632cafba8eee58a2b9ba94a8aade8b187141554281f",
-      "origin": "ai"
+      "en_sha256": "9dad438434d6ae4db8c53632cafba8eee58a2b9ba94a8aade8b187141554281f"
     },
     "dataList[id=860501].eventDesc": {
-      "pl": "'Jestem lokajem tej rezydencji.'\\n\\n'Lecz nie poznaję waszych twarzy.'\\n\\n'Nie mogę nie być czujny; może chcecie znów zalać tę rezydencję smutkiem.'\\n\\n'Jeśli twierdzicie inaczej, pozwolę sobie zapytać. Który z tych portretów przedstawia mego pana?'",
+      "pl": "“Jestem kamerdynerem strzegącym tej rezydencji.”\n\n“Lecz kim wy jesteście?”\n\n“Podejrzewam, że chcecie znów sprowadzić na tę rezydencję smutek.”\n\n“Jeśli nie, zapytam. Który z tych portretów przedstawia mojego pana?”",
       "kr_sha256": "d5530ef480687298141bb70c269b2de41f883a9d96e4b3b376473aa5f1d6606b",
-      "en_sha256": "c2e6f41474a25f6f1743c8d9f74466697e62be97ce5827b8272dc69dafff4b57",
-      "origin": "ai"
+      "en_sha256": "c2e6f41474a25f6f1743c8d9f74466697e62be97ce5827b8272dc69dafff4b57"
     },
     "dataList[id=860501].failureDesc[#0]": {
-      "pl": "[{0}] pewnie wysuwa się naprzód i palcem wskazuje jeden z portretów.\\n\\nPotwór zamarł na chwilę, po czym nagle ryka.\\n\\n'Nawet oblicza mego pana nie rozpoznajesz...'\\n\\n'Zatem jesteście kolejnymi intruzami, którzy pragną znowu przynieść temu miejscu smutek.'\\n\\n'Jak śmiesz udawać, że wiesz, czego nie wiesz. Ta zbrodnia nie zostanie tak łatwo wybaczona.'\\n\\nWtem każdy portret w pomieszczeniu mierzy [{0}] płonącym spojrzeniem.\\n\\nW każdym z nich kryje się... uraza.",
+      "pl": "Grzesznik [{0}] występuje naprzód i pewnie wskazuje palcem jeden z portretów.\n\nWtedy potwór nieruchomieje i mówi, niemal zawodząc:\n\n“Nie znać nawet twarzy mojego pana…”\n\n“A więc to jednak kolejny, który chce przynieść smutek.”\n\n“Nic nie wiedzieć, a udawać, że się wie. Tego nie mogę wybaczyć.”\n\nW tej samej chwili wszystkie portrety naraz wbijają wzrok w Grzesznika [{0}].\n\nW każdym z tych spojrzeń bez wątpienia kryje się uraza.",
       "kr_sha256": "41bb2f1fd6db9218b06dc72d1d46e60b083f8ac8058054193d1bbb189232e746",
-      "en_sha256": "13e4cc8f58b4b0c99eac732990cd0d7c7025c342bfde5ecafc73f0373f1d3138",
-      "origin": "ai"
+      "en_sha256": "13e4cc8f58b4b0c99eac732990cd0d7c7025c342bfde5ecafc73f0373f1d3138"
     },
     "dataList[id=860501].successDesc[#0]": {
-      "pl": "[{0}] pewnie wysuwa się naprzód i palcem wskazuje jeden z portretów.\\n\\nPotwór zamarł na chwilę, po czym odpowiada przytakująco.\\n\\n'Znasz mego pana.'\\n\\n'Choć nadal jesteście intruzami, nie widzę w was przynosicieli smutku.'\\n\\nPotwór, wciąż trzymający portret, wydaje się nieco mniej wrogi.",
+      "pl": "Grzesznik [{0}] występuje naprzód i pewnie wskazuje palcem jeden z portretów.\n\nWtedy potwór nieruchomieje i odpowiada z aprobatą:\n\n“Znasz mojego pana.”\n\n“Choć jesteś nieproszonym gościem, nie wyglądasz na kogoś, kto niesie smutek.”\n\nPotwór z portretem odrobinę złagodniał.",
       "kr_sha256": "f6929f76b2953d2e5f597d9b051ac973c36c39bd4426c01987a70b27ecdb99a5",
-      "en_sha256": "b5b3e09a09fa5b794def8eb6360dba30aa528d5ca6e80eaf835c43bdefd47f82",
-      "origin": "ai"
+      "en_sha256": "b5b3e09a09fa5b794def8eb6360dba30aa528d5ca6e80eaf835c43bdefd47f82"
     },
     "dataList[id=860501].title": {
-      "pl": "Portrait of a Certain Day",
+      "pl": "Portret Pewnego Dnia",
       "kr_sha256": "a5dc48ce22a96fec65fe1c76c189df3700c58f7f3531ee13fed4b8ecfa0dbd52",
-      "en_sha256": "c360db77dc45ca0c2fda0d92dea73c31af5f3dc0960f0584dcab1d6989627ffa",
-      "origin": "ai"
+      "en_sha256": "c360db77dc45ca0c2fda0d92dea73c31af5f3dc0960f0584dcab1d6989627ffa"
     },
     "dataList[id=860801].behaveDesc": {
-      "pl": "Kto spróbuje przytrzymać owcę?",
+      "pl": "Który Grzesznik powstrzyma owcę?",
       "kr_sha256": "d381c3361322270ac21fd1e7f29f898f85a4cb99b4f07d4be65fdc651311cbed",
-      "en_sha256": "b79b25d4ee8a53046ee8347ed84ec1280cea4867e9063513bdf84e4ca17f216c",
-      "origin": "ai"
+      "en_sha256": "b79b25d4ee8a53046ee8347ed84ec1280cea4867e9063513bdf84e4ca17f216c"
     },
     "dataList[id=860801].eventDesc": {
-      "pl": "Na końcu każdego kabla porzuconego na podłodze jest wtyczka.\\n\\nMoże owca wie, co to oznacza.\\n\\nWyda rozdzierający płacz.\\n\\nIm bliżej zbliżają się Grzesznicy, tym głośniejszy, bardziej rozpaczliwy staje się jej krzyk...\\n\\nWtem owca zaczyna szamotać się ze wszystkich sił.\\n\\nJej opór będzie tylko rósł.",
+      "pl": "Na podłodze leży kabel, a na jego końcu wtyczka.\n\nCzy ta owca wie, co to oznacza?\n\nOwca żałośnie beczy.\n\nIm bliżej podchodzą Grzesznicy, tym głośniej krzyczy, jakby się temu opierała…\n\naż w końcu zaczyna szamotać się z całych sił.\n\nJej opór pewnie będzie tylko narastał.",
       "kr_sha256": "9d1b87fe8141c0cc2b26764a51e240249e4a0a955cbad8a62c696fba912efdce",
-      "en_sha256": "4c0d849cd062ac7c3b5b02073d05c59fbb882760d2960cb334c4a872f1fbadc8",
-      "origin": "ai"
+      "en_sha256": "4c0d849cd062ac7c3b5b02073d05c59fbb882760d2960cb334c4a872f1fbadc8"
     },
     "dataList[id=860801].failureDesc[#0]": {
-      "pl": "Właśnie gdy [{0}] zamierzał podłączyć kabel do owcy,\\n\\nta kopie [{0}] mocno długimi nogami.\\n\\nPo paru turlach po ziemi Grzesznik przez chwilę obojętnie wpatruje się w wpół wpiętą wtyczkę...\\n\\nNim piorun fioletowy, wyjący, trafia go wprost.",
+      "pl": "Grzesznik [{0}] już ma podłączyć kabel do owcy, gdy nagle…\n\nowca kopie Grzesznika [{0}] długą nogą.\n\nPowalony na podłogę Grzesznik bezradnie patrzy na luźno wetknięty kabel…\n\naż wraz z wrzaskiem spada nań fioletowa błyskawica.",
       "kr_sha256": "c49ca970199e979529213758a8c69dd7b8022365525b6881f43bdf0819700b4d",
-      "en_sha256": "98e99eff433de765b436460e0e29a03554adf46f54b82caa241acd38f1baeba5",
-      "origin": "ai"
+      "en_sha256": "98e99eff433de765b436460e0e29a03554adf46f54b82caa241acd38f1baeba5"
     },
     "dataList[id=860801].successDesc[#0]": {
-      "pl": "[{0}] podnosi kabel i podłącza go do owcy.\\n\\nGwałtowne kepki iskier zapełniają twoje pole widzenia przez krótką chwilę.\\n\\nOwca wyje strasznie przez dłuższą chwilę, po czym cichnie, z zamkniętymi oczami.\\n\\n[{0}] przypatruje się cichej owcy. Cichej jak we śnie.\\n\\n[{0}] wraca do bitwy, ciało oparzone od piorunów.",
+      "pl": "Grzesznik [{0}] podnosi kabel i podłącza go do owcy.\n\nIskry z furią strzelają na wszystkie strony,\n\na owca długo beczy, aż wreszcie zamyka oczy i cichnie.\n\nPatrząc na owcę, potulną, jakby śniła,\n\nGrzesznik [{0}] wlecze osmalone piorunem ciało z powrotem na pole walki.",
       "kr_sha256": "aef7be35affd78b425725b47b99ad5e238b4857294378401e26449a8896a59bd",
-      "en_sha256": "1a0352e6b2970d2e65e0caa23741a31951ed870bfae185791fd218b3e3b1b24c",
-      "origin": "ai"
+      "en_sha256": "1a0352e6b2970d2e65e0caa23741a31951ed870bfae185791fd218b3e3b1b24c"
     },
     "dataList[id=860801].title": {
       "pl": "Śniąca Elektryczna Owca",
       "kr_sha256": "325226144eb3a17c821aaaf08065bbfb5a219a4a361071d31a11b6573f69841f",
-      "en_sha256": "632ae70ba2a82564c74635ab1f4741e18f71ed800f0a6de63f00fa685011f437",
-      "origin": "ai"
+      "en_sha256": "632ae70ba2a82564c74635ab1f4741e18f71ed800f0a6de63f00fa685011f437"
     },
     "dataList[id=862903].behaveDesc": {
-      "pl": "Czy da się stawić opór temu smutkowi?",
+      "pl": "Czy da się oprzeć temu smutkowi?",
       "kr_sha256": "c618806c05c2d739e1b55bc899dbbebd96308ae2f350883ab32884ab8906f1be",
-      "en_sha256": "26bbfb9bd6a9651ca194c3b1939e00c0426e61882358e1ba6f6244921a96f0e7",
-      "origin": "ai"
+      "en_sha256": "26bbfb9bd6a9651ca194c3b1939e00c0426e61882358e1ba6f6244921a96f0e7"
     },
     "dataList[id=862903].eventDesc": {
-      "pl": "Ponowne założenie maski przywołuje żarliwe emocje, które powoli sączą się w serce.\\n\\nSmutek przebił się przez zamęt gorącej bitwy; jego gęsty ciężar wbija się głęboko, głęboko w twoje emocje.",
+      "pl": "Gdy znów zakładamy maskę, rozpalone uczucia przenikają do piersi.\n\nSmutek, przesłonięty żarem zaciekłej walki, znów podnosi głowę i zaraz wdziera się w serce, przytłaczając je.",
       "kr_sha256": "6588b62c427572a33b2611b4c00a6302d7b702b39cbc87925e2f4f7f0af00938",
-      "en_sha256": "f74a97ff4907c5de77dc18ed9a7b1904f1a9587045e0532e6921f4a9cf7df85b",
-      "origin": "ai"
+      "en_sha256": "f74a97ff4907c5de77dc18ed9a7b1904f1a9587045e0532e6921f4a9cf7df85b"
     },
     "dataList[id=862903].failureDesc[#0]": {
-      "pl": "Ulewę smutku zmiotła Grzeszników w jeszcze głębszą przepaść.\\n\\nLecz bankiet wciąż trwa...\\n\\nGrzesznicy tłumią smutek i ruszają naprzód.",
+      "pl": "Pod naporem smutku serca Grzeszników zapadają się w głęboką toń.\n\nAle uczta jeszcze się nie skończyła, więc…\n\nGrzesznicy tłumią smutek i ruszają naprzód.",
       "kr_sha256": "2bfb81bb948ac324b6412c8b7b10392384aa35bd5083ca8474a1696d7e7bb2fc",
-      "en_sha256": "d486add02faa8633cf5d95f0570be68be04db1b06d097f8b674aecd5caca825f",
-      "origin": "ai"
+      "en_sha256": "d486add02faa8633cf5d95f0570be68be04db1b06d097f8b674aecd5caca825f"
     },
     "dataList[id=862903].successDesc[#0]": {
-      "pl": "Ucisk smutku w sercu powoli słabnie.\\n\\nBankiet wciąż się nie skończył.\\n\\nGrzesznicy każdy po kolei biorą się w garść i znowu strząsają smutek.",
+      "pl": "Przytłaczający serce smutek powoli blednie.\n\nUczta jeszcze się nie skończyła.\n\nGrzesznicy, każdy na swój sposób, umacniają się w postanowieniu i znów otrząsają się ze smutku.",
       "kr_sha256": "1d43ababda2d126720e808c94655c635316b110476437b876112f771326bd3c8",
-      "en_sha256": "1caec7642c6676c829cf86126828df6d95141f25aeec8b8da2b82d7cc295ca74",
-      "origin": "ai"
+      "en_sha256": "1caec7642c6676c829cf86126828df6d95141f25aeec8b8da2b82d7cc295ca74"
     },
     "dataList[id=862903].title": {
-      "pl": "The King in Binds",
+      "pl": "Spętany Król",
       "kr_sha256": "fcb57fc25729c4559666f2f949ba022607f8891714afb69115fd2faf362dd4b3",
-      "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d",
-      "origin": "ai"
+      "en_sha256": "136295ed0633523630baf3864d64dc49be3f27377baec1c5c9fc2bb76a62215d"
     }
   }
 }

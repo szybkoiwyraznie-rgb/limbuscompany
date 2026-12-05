@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=boss_raid_10001_banner_title].content": {
-      "pl": "Splatanie Pasm",
+      "pl": "Splatanie nici",
       "kr_sha256": "3833f728fb44196fc3a13162c0d6fd08614bf7c7a193876fad0340a66795992b",
       "en_sha256": "9d6eafae1cb8ab765a1b0cbb20f32aa00b97532ee33a9cb4109767dc56e5df49",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=boss_raid_rule_popup_desc_10001].content": {
-      "pl": "- „Walka Projekcyjna][anjyckejorP aklaW” to <color=#ff0000>wyzwanie o wysokim poziomie trudności</color>.\nZalecamy przystąpienie do walki dopiero po <color=#ff0000>odpowiednim rozwinięciu Tożsamości i E.G.O</color> zgodnie z zalecanymi parametrami.\n(※ Nie można korzystać z Tożsamości Wsparcia.)\n\n- Każda walka z bossem posiada unikalne efekty.\nEfekty Odbicia działają na wszystkich poziomach trudności, natomiast <color=#f8c200>Próby wyłącznie na poziomie Trudnym</color>.\n\n- W walce można użyć kolejno maksymalnie <color=#f8c200>3 składów drużyny</color>.\nTożsamości użyte we wcześniejszym składzie nie mogą jednak zostać wybrane ponownie w kolejnych składach.\n\n- Każdy skład drużyny może walczyć przez maksymalnie <color=#f8c200>12 tur</color>.\nPo przekroczeniu 12 tur lub ręcznym zakończeniu walki dla bieżącego składu\nfaza bossa, jego PŻ i SP oraz pozostałe zasoby E.G.O zostaną zapisane,\nco pozwoli kontynuować starcie kolejnym składem.\n(※ Schemat ataków bossa, PŻ i SP pozostałych wrogów oraz nałożone na wrogów efekty nie są zapisywane.)\n\n- Począwszy od drugiego składu, przy wejściu do walki proporcjonalnie do łącznej liczby tur\n<color=#f8c200>wzrasta początkowe SP</color> sojuszników (※ +5 za turę).\n\nW przypadku Tożsamości z Monetami Ujemnymi początkowe SP przyjmuje wartości ujemne (※ -5 za turę, min. -25).",
+      "pl": "- „Bój odbić][ćibdo jóB” to <color=#ff0000>wyzwanie o wysokim poziomie trudności</color>.\nZalecamy przystąpienie do walki dopiero po <color=#ff0000>odpowiednim rozwinięciu Tożsamości i E.G.O</color> zgodnie z zalecanymi parametrami.\n(※ Nie można korzystać z Tożsamości Wsparcia.)\n\n- Każda walka z bossem posiada unikalne efekty.\nEfekty Odbicia działają na wszystkich poziomach trudności, natomiast <color=#f8c200>Próby wyłącznie na poziomie Trudnym</color>.\n\n- W walce można użyć kolejno maksymalnie <color=#f8c200>3 składów drużyny</color>.\nTożsamości użyte we wcześniejszym składzie nie mogą jednak zostać wybrane ponownie w kolejnych składach.\n\n- Każdy skład drużyny może walczyć przez maksymalnie <color=#f8c200>12 tur</color>.\nPo przekroczeniu 12 tur lub ręcznym zakończeniu walki dla bieżącego składu\nfaza bossa, jego PŻ i SP oraz pozostałe zasoby E.G.O zostaną zapisane,\nco pozwoli kontynuować starcie kolejnym składem.\n(※ Schemat ataków bossa, PŻ i SP pozostałych wrogów oraz nałożone na wrogów efekty nie są zapisywane.)\n\n- Począwszy od drugiego składu, przy wejściu do walki proporcjonalnie do łącznej liczby tur\n<color=#f8c200>wzrasta początkowe SP</color> sojuszników (※ +5 za turę).\n\nW przypadku Tożsamości z Monetami Ujemnymi początkowe SP przyjmuje wartości ujemne (※ -5 za turę, min. -25).",
       "kr_sha256": "362c4285e405e6db64fc225d7579966006bdb7676527fbf39b268c3c982e3978",
       "en_sha256": "c2bd0459ea8a0513a800edbb238f5ad0c0bd172c53faeb4842ebe9210813c630",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=boss_raid_ui_enter_from_event_ui].content": {
-      "pl": "Walka Projekcyjna][anjyckejorP aklaW",
+      "pl": "Bój odbić][ćibdo jóB",
       "kr_sha256": "e739809f9ec0fac2597dbd0490154e125228f4fbe45afc3df29e22559cae30ce",
       "en_sha256": "1d3c8672f14db23ab590a28ea34b16d113f84df7070e46577495fd27ba48e89b",
       "origin": "ai"
@@ -367,13 +367,13 @@
       "origin": "ai"
     },
     "dataList[id=boss_raid_ui_recommend_state_desc].content": {
-      "pl": "- Tożsamości: Synchronizacja <color=#ff0000>poz. {1}</color> · Poziom <color=#ff0000>{0}</color>\n- E.G.O: Splot Nici <color=#ff0000>poz. {1}</color>",
+      "pl": "- Tożsamości: Synchronizacja <color=#ff0000>poz. {1}</color> · Poziom <color=#ff0000>{0}</color>\n- E.G.O: Interpretacja Anomalii <color=#ff0000>poz. {1}</color>",
       "kr_sha256": "b3ca544a5ada67d432f84cdd252e05824b5ac108de7a62f28bab965bb700a111",
       "en_sha256": "370e2eab88d2a7e7e28c6a1310f3dc61f9bdc16c18276c344c4154cf993dd559",
       "origin": "ai"
     },
     "dataList[id=boss_raid_ui_recommend_state_desc_with_max_level_adjust].content": {
-      "pl": "- Tożsamości: Synchronizacja <color=#ff0000>poz. {1}</color> · Poziom <color=#ff0000>{0}</color>\n(Maks. poziom <color=#ff0000>{2}</color>)\n- E.G.O: Splot Nici <color=#ff0000>poz. {1}</color>",
+      "pl": "- Tożsamości: Synchronizacja <color=#ff0000>poz. {1}</color> · Poziom <color=#ff0000>{0}</color>\n(Maks. poziom <color=#ff0000>{2}</color>)\n- E.G.O: Interpretacja Anomalii <color=#ff0000>poz. {1}</color>",
       "kr_sha256": "f77f9c01e5fdc8e88a5b8a983f536bf7dd446a9cd669ad2a93d8261c26bf2807",
       "en_sha256": "be2a9ca2b47de4d65674db9dd3c0d05c48173685261c2d50d790212c66513438",
       "origin": "ai"

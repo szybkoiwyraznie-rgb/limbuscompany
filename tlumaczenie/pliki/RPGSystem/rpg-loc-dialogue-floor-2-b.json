@@ -2671,7 +2671,7 @@
       "origin": "ai"
     },
     "dataList[key=D2910].texts[#12].text": {
-      "pl": "Cóż, trudno. Witryny zresztą zdają się być zrobione z całkiem wytrzymałego materiału.\\nPostanowiliśmy iść dalej.",
+      "pl": "Cóż, trudno. Witryny zresztą zdają się być zrobione z całkiem wytrzymałego materiału.\nPostanowiliśmy iść dalej.",
       "kr_sha256": "1d0c494bb978d9e4be8fa21da36d95b4685f9d35708100bd1148e7925e68865f",
       "en_sha256": "71e7060ca3a6c65f24fabec3cb682889dcf3ed29e7d4065da0010852c177797e",
       "origin": "ai"

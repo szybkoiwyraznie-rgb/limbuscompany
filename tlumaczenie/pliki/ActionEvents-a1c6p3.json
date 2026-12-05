@@ -1,28 +1,24 @@
 {
   "entries": {
     "dataList[id=817301].desc": {
-      "pl": "\"Słyszysz? Słyszysz mnie?!\"\\n\\nNagle pojęliśmy, że obcy głos rozbrzmiewa wprost w mej głowie.\\n\\n\"<To... czy ten dźwięk niesie się wprost przez Złotą Gałąź...?>\"\\n\\n\"... Ty też to słyszysz, Zegarogłowy?\"\\n\\nObejrzałem się ku Heathcliffowi. Wyglądał wyczerpany długą walką, ciałem i duchem.\\n\\nZłota Gałąź, która kiedyś przebiła jego pierś, została usunięta, gdy mój zegar się rozkręcił...\\n\\n...lecz jej wpływ z jakiegoś powodu zdaje się trwać.\\n\\n\"Catherine...?\"\\n\\nMruczy Heathcliff.",
+      "pl": "“Słyszysz? Słyszysz mnie?!”\n\nNagle dociera do mnie, że obcy głos rozbrzmiewa wprost w mojej głowie.\n\n“<Czy to… dochodzi przez Złotą Gałąź…?>”\n\n“…Zegarowy Łbie. Też to słyszysz?”\n\nOdwracam głowę i widzę stężałą twarz Heathcliffa, wyczerpanego długą walką na ciele i duszy.\n\nZłota Gałąź, która tkwiła w jego piersi, wysunęła się z niej, gdy zegar się obrócił…\n\nale z jakiegoś powodu jej wpływ chyba nie zniknął.\n\n“Catherine…?”\n\nHeathcliff mamrocze cicho.",
       "kr_sha256": "06ca3600070bd2c94aa378f6a425732ec1259964b57b915e5e0e57eed0fc07d6",
-      "en_sha256": "f54da399a6e7fa5607fccdebbdf40a2d7f16511e310a88c15f1669d26010fe4f",
-      "origin": "ai"
+      "en_sha256": "f54da399a6e7fa5607fccdebbdf40a2d7f16511e310a88c15f1669d26010fe4f"
     },
     "dataList[id=817301].options[#0].message": {
-      "pl": "Wsłuchujemy się uważniej.",
+      "pl": "Wytężyć słuch.",
       "kr_sha256": "034a8d4bb41456ab309727d89a23cfce499904014ec6d665af635c1c381cbcba",
-      "en_sha256": "d6e0206373da7d4c95dfc4a7ed1f01eaba95b73094d0370ac46d72c82dd1410b",
-      "origin": "ai"
+      "en_sha256": "d6e0206373da7d4c95dfc4a7ed1f01eaba95b73094d0370ac46d72c82dd1410b"
     },
     "dataList[id=817303].desc": {
-      "pl": "Mą głowę znów wypełnia głos.\\n\\n\"Nigdy nie powinnam była przyzywać tamtej Catherine...\"\\n\\n\"Myślałam... myślałam, że Heathcliff już nigdy nie będzie musiał cierpieć, jeśli każda Catherine przestanie istnieć...\"\\n\\n\"...A przecież powinnam była wiedzieć, że Heathcliff pomyślał dokładnie tak samo...!\"\\n\\nCzuję jej rozdzierające serce smutek.\\n\\n\"...Ah... Nigdy nie powinnam była uciekać. Powinnam była z nią porozmawiać, zamiast zniknąć.\"\\n\\nHeathcliff miał rację. Każde niedopowiedziane słowo, każda nieprowadzona rozmowa tylko rozdzierały ich serca coraz dalej od siebie... aż ich słowa zaczęły biec równolegle, już by się nie zeszły.\\n\\n\"Gdybym tylko mogła się cofnąć...\"\\n\\n\"Czy naprawdę nie ma drogi ucieczki z tej pułapki, którą zastawiła nam ona...?\"",
+      "pl": "Znów rozbrzmiewa głos, jakby wypełniał mi całą głowę.\n\n“Nie powinnam była przywoływać tamtej Catherine…”\n\n“Myślałam, że jeśli ja i wszystkie Catherine znikniemy… Heathcliff już nigdy nie będzie nieszczęśliwy…”\n\n“A przecież Heathcliff musiał pomyśleć dokładnie to samo…!”\n\nCzuję przenikliwy smutek, od którego pęka serce.\n\n“…Kh. Trzeba było wtedy nie uciekać, tylko jej to powiedzieć.”\n\nJak w tych pełnych żalu słowach Heathcliffa… wszystko, co przemilczeli i przełknęli, ułożyło się w końcu w dwie równoległe, które nigdy się nie przetną.\n\n“Czy nie da się tego choćby teraz odwrócić…”\n\n“Czy nie ma sposobu, by wyrwać się z pułapki, którą zastawiła ta kobieta?”",
       "kr_sha256": "9f266aac0bb1d8f4f252dcb0e23e6b63f1c361d7285582e9303d350d0ea9fa75",
-      "en_sha256": "808485c266440c76a85bbf69007ed6e75bae8c72e2a704d8baefbe596c3853c3",
-      "origin": "ai"
+      "en_sha256": "808485c266440c76a85bbf69007ed6e75bae8c72e2a704d8baefbe596c3853c3"
     },
     "dataList[id=817303].options[#0].message": {
       "pl": "Heathcliff krzyczy.",
       "kr_sha256": "d36d4410675bef5ccf33b35c57b2d8454f7967c56017cba6d401c27c39ff5941",
-      "en_sha256": "297dbf57af2b9ba09dffc0537169e5d61d3c0c43ec27d7f8b5883a75642f3725",
-      "origin": "ai"
+      "en_sha256": "297dbf57af2b9ba09dffc0537169e5d61d3c0c43ec27d7f8b5883a75642f3725"
     }
   }
 }

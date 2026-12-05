@@ -1,0 +1,189 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Co o tym myślisz?",
+      "kr_sha256": "89333bbe868fd3426390e059475697e8762014174e66220a827c760fcec913e4",
+      "en_sha256": "8b265ebee7ac003b7ae14e10fefa32187694748b38094f1c19449711e4c5b0fd"
+    },
+    "dataList[id=10].content": {
+      "pl": "okazał się galerią, w której stopiły się dzieła sztuki wyrzeźbione przez czas!",
+      "kr_sha256": "9d6f0923f7d8b8d3427f0b874b25192407494e9a6d31181dac11f6038daff71f",
+      "en_sha256": "788c0ba694103de19462993b86d46c5e3474fd0bc3b270eea4b285966a437fd2"
+    },
+    "dataList[id=11].content": {
+      "pl": "Pomyślałam co prawda, że nieźle to przed wszystkimi ukrywali, ale jednocześnie przyszła mi do głowy inna myśl.",
+      "kr_sha256": "e6674edabe375ad122ac7ef5bf332e45e1b28c12f421f2277d5382f4d53f9476",
+      "en_sha256": "ace8d7782d50485aa5970b9db73d67d74a375bed59edcf09b8480be7673e9830"
+    },
+    "dataList[id=12].content": {
+      "pl": "Gratka. Jedno słowo, dwie sylaby.",
+      "kr_sha256": "d03a7464d8d80bd9228e8a36a6ce0a1b30d33815da110d05753f433d90db7f7a",
+      "en_sha256": "55951ea1e303911be6c1ede94bcafacf7161c3de173f78cb432a55fce501a8ac"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jak się zastanowić, ostatnio tylko sama dążyłam do “sztuki” i ją tworzyłam.",
+      "kr_sha256": "bd6b8b8b34346238fe16fa5edde76ca2cc488e60f9bb2b4330926a3daabd1652",
+      "en_sha256": "4e68b955639cf4a2f34d843f9266b59f360e8486897b7c167e1d3564ba647400"
+    },
+    "dataList[id=14].content": {
+      "pl": "Cudzej “sztuki” nie oglądałam wcale.",
+      "kr_sha256": "0469426c5b7d83eb9881150324756f6a05a2b7ccd0d2cda457f158191277d1f2",
+      "en_sha256": "120229148b9bdda7d3757b558737fdce240e5d8c7fb4e29d7c9d889b4ab63941"
+    },
+    "dataList[id=15].content": {
+      "pl": "Wstyd. Przecież oglądanie sztuki, jakiejkolwiek, poszerza horyzonty i pogłębia smak.",
+      "kr_sha256": "b46ab6b3a6cbbb5f27472bc24669a560cdda7a87892ce2d2f60bbb2f3ea48fb5",
+      "en_sha256": "ecd4cd2dbdc0ae7cd27fd99fa1d4e09600632d75e1ca0b2d2b79c45e280f8269"
+    },
+    "dataList[id=16].content": {
+      "pl": "Dopiero wtedy zrozumiałam, czemu moje prace popadły ostatnio w manierę.",
+      "kr_sha256": "db97625c40588bb0695868daa0c40a0543d007f92b08bcd8aa854d29d41feaf6",
+      "en_sha256": "371d293f48ca8e495de9d9c31d661c91046d9a6f84d1b286f9f8cb8c5893d1a3"
+    },
+    "dataList[id=17].content": {
+      "pl": "Bez przyglądania się rzeczywistości nie da się przecież tworzyć żywych skojarzeń.",
+      "kr_sha256": "281e26bd64131a92b45f8950c4adb80561116b5c4f8f06e789062bf3821d89d6",
+      "en_sha256": "8d6f51bb5d5302ba73964761ab9730dde561ee6d980414030d93fd21e1a91410"
+    },
+    "dataList[id=18].content": {
+      "pl": "Choćby dzieło, które rozciągnęło się między wagonami i zaczęło pełnić rolę nowych ‘drzwi’,",
+      "kr_sha256": "10ebd99f9f09a06616d6f5b0015dc3c6d3bb0351c0a8ce31040d9cd1d3bd9949",
+      "en_sha256": "108b34f82797cf5418c2045ecd5916bc4b487c0dd3398882f77f2341a8f43dd8"
+    },
+    "dataList[id=19].content": {
+      "pl": "albo dzieło, które jeszcze grubiej obłożyło miękkie, pulchne siedzenie i samo stało się nowym fotelem,",
+      "kr_sha256": "771eaccc6519a551f83c1f9e450f76e3520edf9cd81f9ff9927a7787f804b2da",
+      "en_sha256": "60cc5b422bb208e694b54a97a52b12d7de23769f28f7c1b90552c9709936c01e"
+    },
+    "dataList[id=1].content": {
+      "pl": "O dniach, kiedy w zamian za umiarkowany wysiłek codziennie, i to po kilka razy, podjeżdża galeria pełna nowych dzieł sztuki.",
+      "kr_sha256": "264912361c1bb4d000fef2d74f0c1eb068fc609df8eac7f4e4f293b38dfa1a13",
+      "en_sha256": "5bfc6e642cd4b85cca1bd4bff75662ab29c8198f90bfe05b1fb6f6672ea80f04"
+    },
+    "dataList[id=20].content": {
+      "pl": "albo to, co zlepiło się w kształt nowego stworzenia i idzie w twoją stronę… To jeszcze nie jest dzieło.",
+      "kr_sha256": "afd0f6a5433672e1ee69d1f161c97cee33c18554dc8f3717124358aaaa76046a",
+      "en_sha256": "3deecab37d9ffa110ac128c8309f80a65c9d03468cbc27ee94e6799d56825506"
+    },
+    "dataList[id=21].content": {
+      "pl": "Performansem też tego nazwać nie można. One same nie miały zamiaru uprawiać ‘sztuki’.",
+      "kr_sha256": "40c5b9764b7dafa81be6b6d94d7f94bde3565523aac7e0f26e49f1c27825d3c3",
+      "en_sha256": "b537d770f72bce2381f08bc722e85fae6891a8d0cd9f5239a3ddc9ec0c400847"
+    },
+    "dataList[id=22].content": {
+      "pl": "Skoro rusza się bez wyraźnego zamysłu, to koniec końców jest niedokończone, nieskończone dzieło.",
+      "kr_sha256": "33f344cd9cb263518b7b51ea4aeea8f03b8c69d8dfba776c0c7cedeb21074203",
+      "en_sha256": "c44940837a04e272733a604c12804948e689272a6f54551ba336405646912a83"
+    },
+    "dataList[id=23].content": {
+      "pl": "Takie rzeczy przeważnie kroję w plasterki. Firma kazała, żeby łatwiej się sprzątało.",
+      "kr_sha256": "85da1bc8f206606cfad17fbf3ccd76d1c149c991a8412b20f6e53b4d7e03254b",
+      "en_sha256": "ac0aa49f0cf339af65d7f47bdf58733bc68f59f92480049181b5d77ec1909818"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ruszać coś, co mimowolnie chciało stać się dziełem, to nie w moim stylu… ale nie zdarza się to często. A to, co można zyskać, jest warte o wiele więcej.",
+      "kr_sha256": "b0dc65e431dbf4aa62e2bf94fdb6e6c5df3b21f190a9f4c17fec26fd736cac0d",
+      "en_sha256": "135f6728769fa4ad29a7fcc59e6ca65c0808cbbee5b92d0b22c30c8ae5e73176"
+    },
+    "dataList[id=25].content": {
+      "pl": "Sprzęt, który wydaje firma, też bardzo przypadł mi do gustu.",
+      "kr_sha256": "115698f0a2f621c24706fab5aecd9f3f8beb2798693565c1e288e1b2f2f8e3a3",
+      "en_sha256": "0f890d01aa670c4973005485c34f2974b41cb7df6a8f101c04744249fcb565fa"
+    },
+    "dataList[id=26].content": {
+      "pl": "Przestrzenne Przeklęte Ostrze, Załamany Demoniczny Nóż, Dimension Art Knife… Spośród wielu kandydatów dałam mu w końcu imię Wymiarowy demoniczny miecz.",
+      "kr_sha256": "d1a3fa6dbbe55182f0944cb7703e581288d6cfa92e72b5a8cdf125d6ba7ce2b6",
+      "en_sha256": "5f5ffdb763f46d302376acd44b82ffb78ddb21d02361d4a9a7ad5ee28700ef7a"
+    },
+    "dataList[id=27].content": {
+      "pl": "Najbardziej podoba mi się to, że jak bez przygotowania potnę niedokończone dzieło, to wysysa mi siły.",
+      "kr_sha256": "a68fc01d83cc02f91f8ee28ee8e33bba2ff7a24cd8b8e7d779b37354f11cbee6",
+      "en_sha256": "5cf03c8c09d41760f76dd1d8ea42e2cc73e02ac0387de54d74352f1a42a3105f"
+    },
+    "dataList[id=28].content": {
+      "pl": "To poczucie, że kto bierze się do dzieł sztuki bez należytego nastawienia, ten spłynie krwią.",
+      "kr_sha256": "c193e9058ba8155be9f9eaf6a6abd8b822e0cdfbafa22a120de06380feecb8ae",
+      "en_sha256": "8db1faea1e3a6851b5e5593e49954282f1e74a7b218d06808ed2af48eed089a1"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ha… Gdybym tylko mogła tak dalej, bez snu, ciągnąć tę robotę…",
+      "kr_sha256": "0487bb2e444e3f64672e879ae485547433028af87bb218885ade4b4342c0b182",
+      "en_sha256": "09ab983abbf22467ea941a2d5d8d9b741f853f730279ec607eb3f2bbab556a3e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ach, nie piszę tego w oczekiwaniu na odpowiedź. Nie sądzę też, żeby ktoś to czytał.",
+      "kr_sha256": "9382dcfea74ab671bed6fccd1b565a0f9091cb805ccdd326b32b024d75aef35f",
+      "en_sha256": "763bc2676eb18f28315e74cb154d62fedff0067afb5a471f5291ad8f0081f8ca"
+    },
+    "dataList[id=30].content": {
+      "pl": "Byłoby pięknie.",
+      "kr_sha256": "a1aa881a7391f774be1ba5805397391da4d3a1ccf7d581211f01c03e40d76246",
+      "en_sha256": "24a21f8fe8dbc692012bdadbf459d04a764acb3f4f9d08399d5d86ea5af1ddbf"
+    },
+    "dataList[id=31].content": {
+      "pl": "Cholera… Co te ważniaki na górze sobie myślą? Wepchnęli mnie tam, gdzie się niańczy kurczaki.",
+      "kr_sha256": "6a33668d05f9cc0867508a970ddf0e945c733438ccf9eca2bb10895ba6f2af93",
+      "en_sha256": "680a43b98487cbc524d0b2bb77dd721a44c563e9b51a73ab3b7ccd6501881d87"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ha, popatrzcie tylko, jak ten obok mieli ozorem. Jemu to najwyraźniej sprawia frajdę.",
+      "kr_sha256": "d1f0105a66b498d4393c96f2b0774981b7c5ba9b4161224c06a1e3db742877e4",
+      "en_sha256": "77f3449bb1e7a4e25fbb269f67b0870cdf79434b296a4bd3fd9e71a2044aa7a8"
+    },
+    "dataList[id=33].content": {
+      "pl": "Dziwak, nie ma co. Jak można się interesować czymś innym, kiedy samo złoto bez końca toczy się prosto w ręce?",
+      "kr_sha256": "9154b2f208a9c4ee94be48d0783d756159e96de2490d4d48e6bbb533e2f7f790",
+      "en_sha256": "332cd6cd6cd71e8bf4b96c37f84cc310b16e4ec8ad43a988287bb8dfb8b05865"
+    },
+    "dataList[id=34].content": {
+      "pl": "Gdyby to on zamiast mnie odwalał całą tę robotę…",
+      "kr_sha256": "b1dbc157ebc16b0cfad8ebd1edcffa822b22b87fc13206330baee0f447ae1ac8",
+      "en_sha256": "97265df212be29024b3c5480cdebe7bc05d04ec5951a5827ed23f63ddd65976b"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ha, akurat tak będzie.",
+      "kr_sha256": "584a44d62b8e16843ffa9db0d0777ffe13ae81a2f1ab42547835b2ba2b249b08",
+      "en_sha256": "2bdfac4ca7f47802891c1f1550bd7d71b0105bf7ed70d60a5dd9be259687c63f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Cholera. A przez ten czas przechodzą mi koło nosa dzieła, które mogłabym obejrzeć.",
+      "kr_sha256": "396aeeb89ea5ef2bf86cddecf46b8b48489778229fa0032595b9562d1773b9c9",
+      "en_sha256": "b926edf6569056d1b69ea2340751bf289c724ec1b32829ad5a290bb2d08c10fd"
+    },
+    "dataList[id=3].content": {
+      "pl": "Powiedzmy, że to wrażenia po obejrzeniu dzieł… recenzja z wystawy, której nie da się skrócić.",
+      "kr_sha256": "2913411b136ca90dd2dce0c3f41898d94e08f95c2701b610ba792e4714c0f211",
+      "en_sha256": "0209c66f04cac75293096362942322f1ff1e60679e9afbbb94a6844feefaf26e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Powód, dla którego trafiłam do tej firmy, był prosty. Specjalnie się też niczego nie spodziewałam.",
+      "kr_sha256": "c3148754d144a4359e9115ba2782c27b306cf1d7a74bef70ced579d7d0ad5b49",
+      "en_sha256": "23a6b6242644bf6a109ab4eb5805e8f90e783bb9e112fbd346ef829a47eff08d"
+    },
+    "dataList[id=5].content": {
+      "pl": "Kiedy zaproponowano mi robotę agentki porządkowej, pomyślałam tylko, że będę miała stałego zleceniodawcę.",
+      "kr_sha256": "04b687ff7f8f1ac8efcd43ee6ba02efdf89bc163c2daa3945defae528a8f9adf",
+      "en_sha256": "ee08e786985336f7ec852274f6e0ae76ba4947c48c9a0980c90198b8c84de5de"
+    },
+    "dataList[id=6].content": {
+      "pl": "No tak, jak się jest aż Skrzydłem, to wokół zawsze znajdzie się to i owo, na co trzeba uważać.",
+      "kr_sha256": "8fdd08862aacf0edc19ff64ba6e60168b0f099439d891737d78719bb6533d327",
+      "en_sha256": "64b634e735444f82d40ca8d20bb99a7939d3c9cc51b673f1e28909666140ac8a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Byle mnie niepotrzebnie nie drażnili, a reszta mi obojętna. Z tą myślą przybiłam pieczęć pod umową.",
+      "kr_sha256": "d1a6c407012fb21ba1038b1a16ba745e2f09ab7229b14913c2fbdd6abf46853f",
+      "en_sha256": "bfa01e3dac49158bdd3c9f4a817c11389c00468baf52179116a9582d325c5914"
+    },
+    "dataList[id=8].content": {
+      "pl": "A tu… ha!",
+      "kr_sha256": "63a94c6306c056c76715ac8db25b31232b14ff19fc22c99d6df7a57f8d36c44a",
+      "en_sha256": "3a819aed700d8f3d50842d5771792b5d3fb7540347c2c5b116a7f175c82b6ee6"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ten pociąg, który jak gdyby nigdy nic jeździł sobie od lat…",
+      "kr_sha256": "5d3f028d6fe6786f34d16c7402a1de5ca360b40d5b4733b1a872d00f9ffec61c",
+      "en_sha256": "8e5b9c39f6dc3c83d024843b39b0fc9ca991ce5aa93cf3b2c794d469bf6e006a"
+    }
+  }
+}

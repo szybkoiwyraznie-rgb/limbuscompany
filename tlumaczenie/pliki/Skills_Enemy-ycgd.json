@@ -15,8 +15,7 @@
     "dataList[id=9011001].levelList[level=1].name": {
       "pl": "Rozcięcie",
       "kr_sha256": "4ffe7d60a3e55e0fb5b77bc49adc4367870652a15a67e261953bb2aba9827cd7",
-      "en_sha256": "ccc9303affa51d300dfdd3f0fdb0b0e6c7582e196cd81048e722c44e928e9509",
-      "origin": "ai"
+      "en_sha256": "ccc9303affa51d300dfdd3f0fdb0b0e6c7582e196cd81048e722c44e928e9509"
     },
     "dataList[id=9011002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "jeżeli cel ma [Laceration], zadaje +50% obrażeń",
@@ -37,10 +36,9 @@
       "origin": "ai"
     },
     "dataList[id=9011002].levelList[level=1].name": {
-      "pl": "Skupione Uderzenie",
+      "pl": "Fa Jin",
       "kr_sha256": "895e724eb1d37f2b856b458a026c30a5d238cb7e8db0f587e3b14d29604bd38d",
-      "en_sha256": "e3bc0dbb45f95d2d8923ca1a09f2a7e5e7baedbf95b75cecd91a91bd26197eec",
-      "origin": "ai"
+      "en_sha256": "e3bc0dbb45f95d2d8923ca1a09f2a7e5e7baedbf95b75cecd91a91bd26197eec"
     },
     "dataList[id=9011003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "jeżeli cel ma [Laceration], zadaje +20% obrażeń",
@@ -67,10 +65,9 @@
       "origin": "ai"
     },
     "dataList[id=9011003].levelList[level=1].name": {
-      "pl": "Rozpadająca się Chmura",
+      "pl": "Rozpierzchłe chmury",
       "kr_sha256": "bc058e47990ddb426ae1a72920cca1bccf52a9861d5500979d25dd7b8d169717",
-      "en_sha256": "4e5aad408b04789f02bf160451dedf2fddc02f7886921acde18ecec3b8be56d5",
-      "origin": "ai"
+      "en_sha256": "4e5aad408b04789f02bf160451dedf2fddc02f7886921acde18ecec3b8be56d5"
     },
     "dataList[id=9011004].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] zyskuje w następnej turze 1 [SlashDamageUp] (1 raz na turę)",
@@ -81,8 +78,7 @@
     "dataList[id=9011004].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=9011101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -93,8 +89,7 @@
     "dataList[id=9011101].levelList[level=1].name": {
       "pl": "Zamach",
       "kr_sha256": "c5d3f21f0f1beead9048b00dfbb63f79982ac3122d73bf55638b89add50411eb",
-      "en_sha256": "3f275d858425700456cc0acbc2c3ee28a7ac38148288438596f9a3d0115048a0",
-      "origin": "ai"
+      "en_sha256": "3f275d858425700456cc0acbc2c3ee28a7ac38148288438596f9a3d0115048a0"
     },
     "dataList[id=9011102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "jeżeli cel ma [Laceration], zadaje +30% obrażeń",
@@ -109,10 +104,9 @@
       "origin": "ai"
     },
     "dataList[id=9011102].levelList[level=1].name": {
-      "pl": "Rozcięcie",
+      "pl": "Rozpłatanie",
       "kr_sha256": "ed8c4301cb5e0ca439e377eed4bd9f4201c6574e6e0c580dbe7ec8d5e67cb383",
-      "en_sha256": "87bd786502645b41722cc9421c3b8b79c1a64b1ab6e44eb856cdf1c1efc54b1d",
-      "origin": "ai"
+      "en_sha256": "87bd786502645b41722cc9421c3b8b79c1a64b1ab6e44eb856cdf1c1efc54b1d"
     },
     "dataList[id=9011103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "jeżeli cel ma [Laceration], zadaje +10% obrażeń",
@@ -139,10 +133,9 @@
       "origin": "ai"
     },
     "dataList[id=9011103].levelList[level=1].name": {
-      "pl": "Ostre Cięcie",
+      "pl": "Ostre cięcie",
       "kr_sha256": "c5e0821bb0151d937e80da4ca7f0064d0396494dfc0fb95e86831ec414eb1c26",
-      "en_sha256": "3889a2638f691a2c78eeb6dcd38f278329bf2a7ce6d26fc2d3cbca057f3c7ea6",
-      "origin": "ai"
+      "en_sha256": "3889a2638f691a2c78eeb6dcd38f278329bf2a7ce6d26fc2d3cbca057f3c7ea6"
     },
     "dataList[id=9011104].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] zyskuje w następnej turze 1 [SlashDamageUp] (1 raz na turę)",
@@ -153,8 +146,7 @@
     "dataList[id=9011104].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=9011201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -169,10 +161,9 @@
       "origin": "ai"
     },
     "dataList[id=9011201].levelList[level=1].name": {
-      "pl": "Cięcie w Dół",
+      "pl": "Cięcie w dół",
       "kr_sha256": "3c4d5d3b7feb62348956ec5e2606f8eea1d4ce91b10f79c5eb656dd1ae62913d",
-      "en_sha256": "8198d4893eb55c77cfdc9fb0409d16c760958b9f600b8e8cf12b2fe56854bd67",
-      "origin": "ai"
+      "en_sha256": "8198d4893eb55c77cfdc9fb0409d16c760958b9f600b8e8cf12b2fe56854bd67"
     },
     "dataList[id=9011202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Laceration]",
@@ -187,10 +178,9 @@
       "origin": "ai"
     },
     "dataList[id=9011202].levelList[level=1].name": {
-      "pl": "Odbite Cięcie",
+      "pl": "Cięcie z obrotu",
       "kr_sha256": "7c448edc58e7f490cf29e371dde0df8b9b609bd66ff15e1b8ff1088b2d3acd48",
-      "en_sha256": "6a377a873876d9292690f4b22d5e6b53dd7c59183099eaf91421f34baaf06a76",
-      "origin": "ai"
+      "en_sha256": "6a377a873876d9292690f4b22d5e6b53dd7c59183099eaf91421f34baaf06a76"
     },
     "dataList[id=9011203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -211,10 +201,9 @@
       "origin": "ai"
     },
     "dataList[id=9011203].levelList[level=1].name": {
-      "pl": "Skupione Uderzenie",
+      "pl": "Fa Jin",
       "kr_sha256": "895e724eb1d37f2b856b458a026c30a5d238cb7e8db0f587e3b14d29604bd38d",
-      "en_sha256": "e3bc0dbb45f95d2d8923ca1a09f2a7e5e7baedbf95b75cecd91a91bd26197eec",
-      "origin": "ai"
+      "en_sha256": "e3bc0dbb45f95d2d8923ca1a09f2a7e5e7baedbf95b75cecd91a91bd26197eec"
     },
     "dataList[id=9011204].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje 1 [Protection]",
@@ -223,10 +212,9 @@
       "origin": "ai"
     },
     "dataList[id=9011204].levelList[level=1].name": {
-      "pl": "Garda",
+      "pl": "Obrona",
       "kr_sha256": "1ca3cf82813fd6b9f9a7b7c9549e62ae51b20a03e733709bd4172ddcef314d9d",
-      "en_sha256": "8e2b77617882e02292923215f823f9bcecf697a16e793ad38e172f98c6c64023",
-      "origin": "ai"
+      "en_sha256": "8e2b77617882e02292923215f823f9bcecf697a16e793ad38e172f98c6c64023"
     },
     "dataList[id=9011301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
@@ -247,10 +235,9 @@
       "origin": "ai"
     },
     "dataList[id=9011301].levelList[level=1].name": {
-      "pl": "Przebijające Cięcie",
+      "pl": "Wwiercające się cięcie",
       "kr_sha256": "64a7b2d6db05c7a7213cb3ba81b50bfcda0b6481b58fb8da8989e84c8d1ceccd",
-      "en_sha256": "926b4231e368d3d3ea8e01367cc681fbe955f47a6fb2364ed8e229f39b7ac350",
-      "origin": "ai"
+      "en_sha256": "926b4231e368d3d3ea8e01367cc681fbe955f47a6fb2364ed8e229f39b7ac350"
     },
     "dataList[id=9011302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Laceration] o 3",
@@ -271,10 +258,9 @@
       "origin": "ai"
     },
     "dataList[id=9011302].levelList[level=1].name": {
-      "pl": "Wyostrzony Cios",
+      "pl": "Precyzyjny cios",
       "kr_sha256": "0093684025d48c8b5115973a819fff9961db41b2861db276a2b5880926f0638b",
-      "en_sha256": "2c77cd0560bb21a00f83f0643d9ece3838c98c9929a6741f22b5dde78f61c27a",
-      "origin": "ai"
+      "en_sha256": "2c77cd0560bb21a00f83f0643d9ece3838c98c9929a6741f22b5dde78f61c27a"
     },
     "dataList[id=9011303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Laceration] o 2",
@@ -295,10 +281,9 @@
       "origin": "ai"
     },
     "dataList[id=9011303].levelList[level=1].name": {
-      "pl": "Skupione Uderzenie",
+      "pl": "Fa Jin",
       "kr_sha256": "895e724eb1d37f2b856b458a026c30a5d238cb7e8db0f587e3b14d29604bd38d",
-      "en_sha256": "e3bc0dbb45f95d2d8923ca1a09f2a7e5e7baedbf95b75cecd91a91bd26197eec",
-      "origin": "ai"
+      "en_sha256": "e3bc0dbb45f95d2d8923ca1a09f2a7e5e7baedbf95b75cecd91a91bd26197eec"
     },
     "dataList[id=9011304].levelList[level=1].desc": {
       "pl": "[StartBattle] zyskuje 2 [Protection]",
@@ -307,10 +292,9 @@
       "origin": "ai"
     },
     "dataList[id=9011304].levelList[level=1].name": {
-      "pl": "Garda",
+      "pl": "Obrona",
       "kr_sha256": "1ca3cf82813fd6b9f9a7b7c9549e62ae51b20a03e733709bd4172ddcef314d9d",
-      "en_sha256": "8e2b77617882e02292923215f823f9bcecf697a16e793ad38e172f98c6c64023",
-      "origin": "ai"
+      "en_sha256": "8e2b77617882e02292923215f823f9bcecf697a16e793ad38e172f98c6c64023"
     },
     "dataList[id=9101301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration] i zwiększa Licznik [Laceration] o 1",
@@ -331,10 +315,9 @@
       "origin": "ai"
     },
     "dataList[id=9101301].levelList[level=1].name": {
-      "pl": "Chmura Cienia",
+      "pl": "Czarna chmura",
       "kr_sha256": "fe2ed8aa706e9bbeb4ad12289bf8e6b0feb58b76d420af30866072fc511932f4",
-      "en_sha256": "334a2df94b79b7e37cd015bde16c88503c9a9c4a6be27497cee27dc0c7b4cd10",
-      "origin": "ai"
+      "en_sha256": "334a2df94b79b7e37cd015bde16c88503c9a9c4a6be27497cee27dc0c7b4cd10"
     },
     "dataList[id=9101302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [SlashTakeDamageUp] w następnej turze",
@@ -367,10 +350,9 @@
       "origin": "ai"
     },
     "dataList[id=9101302].levelList[level=1].name": {
-      "pl": "Posprzątanie",
+      "pl": "Sprzątanie",
       "kr_sha256": "cf84ae452c774db6e5ed8b154738d6690a273c70848012ea8bbefe0f2366ee10",
-      "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e",
-      "origin": "ai"
+      "en_sha256": "650917c85ce8407187e79bc723466d72be4ea35c0b7a3226c36a3d3c949c4c8e"
     },
     "dataList[id=9101303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Paralysis] w następnej turze",
@@ -397,10 +379,9 @@
       "origin": "ai"
     },
     "dataList[id=9101303].levelList[level=1].name": {
-      "pl": "Soczewkowate Cięcie",
+      "pl": "Cięcie chmury",
       "kr_sha256": "dfc76696990b4e32b9daeeae81d1d413920e435f8eeecfd8002720f2ab957bb7",
-      "en_sha256": "d45f6ee6b56fb0281b9f0ed537068b8a4490c3a17695b557fdd37f608b004404",
-      "origin": "ai"
+      "en_sha256": "d45f6ee6b56fb0281b9f0ed537068b8a4490c3a17695b557fdd37f608b004404"
     },
     "dataList[id=9101304].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
@@ -415,10 +396,9 @@
       "origin": "ai"
     },
     "dataList[id=9101304].levelList[level=1].name": {
-      "pl": "Ostra Krawędź",
+      "pl": "Wyostrzone ostrze",
       "kr_sha256": "bb879ad6f2e1c3f03c40c07aaee1a08513143edf1d7006e60080f85acc0b5b39",
-      "en_sha256": "c6eff4310d976d2e163acc1798a3efe8c71065da5b06d7ceb1f6a2d23f61066b",
-      "origin": "ai"
+      "en_sha256": "c6eff4310d976d2e163acc1798a3efe8c71065da5b06d7ceb1f6a2d23f61066b"
     },
     "dataList[id=9101305].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttackHead] nakłada 2 [Laceration]",
@@ -451,10 +431,9 @@
       "origin": "ai"
     },
     "dataList[id=9101305].levelList[level=1].name": {
-      "pl": "Przecinak Rozpogadzający",
+      "pl": "Cięcie na pogodne niebo",
       "kr_sha256": "1017fad801715cdd5e9d73ae653fd4fdb9f10f0329cb8b8ce072b1a4997ca4a9",
-      "en_sha256": "82e1f04cf78ff4599ecb21ad4d4546762044f0a1afebeaf71251b35c3fedf37b",
-      "origin": "ai"
+      "en_sha256": "82e1f04cf78ff4599ecb21ad4d4546762044f0a1afebeaf71251b35c3fedf37b"
     },
     "dataList[id=9101306].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Laceration] o 2",
@@ -475,10 +454,9 @@
       "origin": "ai"
     },
     "dataList[id=9101306].levelList[level=1].name": {
-      "pl": "Zasady Zauloków",
+      "pl": "Zasady Zaułków",
       "kr_sha256": "80338be937cf992b54f97c21d67ce924e03a25b8b8ffe98b628db00fb6c66b92",
-      "en_sha256": "33b52b90ae92641f39bb48b11f46d5e9c6a1eba7e9bb0ec8b3466681b48c55d5",
-      "origin": "ai"
+      "en_sha256": "33b52b90ae92641f39bb48b11f46d5e9c6a1eba7e9bb0ec8b3466681b48c55d5"
     }
   }
 }

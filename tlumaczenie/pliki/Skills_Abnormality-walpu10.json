@@ -25,16 +25,15 @@
       "origin": "ai"
     },
     "dataList[id=158001].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] przywraca 10 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[BeforeAttack] przywraca 10 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "f4ffacf2e334e112ca41a7c5b3940e9187005e311cdcd5f8c7b76c5da624aef7",
       "en_sha256": "7ee52a531e6e6ef4d21b7797d62e643b61ea2eb936028e50d7c3d83959ae7662",
       "origin": "ai"
     },
     "dataList[id=158001].levelList[level=1].name": {
-      "pl": "Obsługa Zlecenia",
+      "pl": "Załatwienie zlecenia",
       "kr_sha256": "1569b0ba76cc52290f184cdd9ef14da9d3e9e65fa3217b20365dc7e0b844b3f7",
-      "en_sha256": "607e594d1fdba911db4b75926575453b16a21da016092fc1843f18b5983f45fb",
-      "origin": "ai"
+      "en_sha256": "607e594d1fdba911db4b75926575453b16a21da016092fc1843f18b5983f45fb"
     },
     "dataList[id=158002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Combustion]",
@@ -67,10 +66,9 @@
       "origin": "ai"
     },
     "dataList[id=158002].levelList[level=1].name": {
-      "pl": "Błysk Świtu",
+      "pl": "Błysk świtu",
       "kr_sha256": "f6b0036e03ce14229f1bfb263a87df763f248ee72ac6dcd35665408777ebb6ed",
-      "en_sha256": "e78794746e8ac712f3ae13960feaeb29f85f2c3373dd2bcf09caf124a800294e",
-      "origin": "ai"
+      "en_sha256": "e78794746e8ac712f3ae13960feaeb29f85f2c3373dd2bcf09caf124a800294e"
     },
     "dataList[id=158003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Combustion]",
@@ -109,10 +107,9 @@
       "origin": "ai"
     },
     "dataList[id=158003].levelList[level=1].name": {
-      "pl": "Miecz Zachodzącego Słońca",
+      "pl": "Ostrze barwy zachodu",
       "kr_sha256": "7e65285d59aef270a5334ca41b3a08f8af9d5cc9b50b96f1d0d1b3a358be62b6",
-      "en_sha256": "ecca231404bf9e98ee48be04d37547e1487583c8bea41533f350b1f29ce06d4d",
-      "origin": "ai"
+      "en_sha256": "ecca231404bf9e98ee48be04d37547e1487583c8bea41533f350b1f29ce06d4d"
     },
     "dataList[id=158004].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -145,16 +142,15 @@
       "origin": "ai"
     },
     "dataList[id=158004].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń za każde 10 [DawnOfficeStigmaSOne] na sobie\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +1 i zadaje +10% obrażeń za każde 10 [DawnOfficeStigmaSOne] na sobie\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "aa1a6648d839b4b20e62d28b7055d329bc066373c2d81e926bfbf46747e1d314",
       "en_sha256": "14ab55132ca229baa713e028873ed4e8dae945dd40583a269fa676dd1171290f",
       "origin": "ai"
     },
     "dataList[id=158004].levelList[level=1].name": {
-      "pl": "Rozszczepiacz Świtu",
+      "pl": "Ostrze rozcinające świt",
       "kr_sha256": "1f9fbaf3a96207c84e90b50ca57faed795972317b9bfc1f23b7f2c6ec2dfd1b4",
-      "en_sha256": "5c5273217d0be7c1cbb8dbcaa326fadbe1caf24f7f9935696b9fddf4ce870e5a",
-      "origin": "ai"
+      "en_sha256": "5c5273217d0be7c1cbb8dbcaa326fadbe1caf24f7f9935696b9fddf4ce870e5a"
     },
     "dataList[id=158005].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -199,7 +195,7 @@
       "origin": "ai"
     },
     "dataList[id=158005].levelList[level=1].desc": {
-      "pl": "[WhenUse] zadaje +20% obrażeń za każdego wskazanego celu (maks. 60%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] przywraca HP równe (suma Mocy [Combustion] wszystkich celów x 2)% Maks. HP (maks. 30%)\n[EndSkill] zużywa wszystkie [DawnOfficeStigmaSOne] i [Combustion] na sobie",
+      "pl": "[WhenUse] zadaje +20% obrażeń za każdego wskazanego celu (maks. 60%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] przywraca HP równe (suma Mocy [Combustion] wszystkich celów x 2)% Maks. HP (maks. 30%)\n[EndSkill] zużywa wszystkie [DawnOfficeStigmaSOne] i [Combustion] na sobie",
       "kr_sha256": "10964397d20d3d7c95ea5d273421b833f52b66a8aa32bd2b5f0f5106bf980c03",
       "en_sha256": "40acf9bf4455bae1518f34ac6cf5825e32e469fa330c0a22aaad580da46ca89e",
       "origin": "ai"
@@ -211,10 +207,9 @@
       "origin": "ai"
     },
     "dataList[id=158005].levelList[level=1].name": {
-      "pl": "Świt",
+      "pl": "Brzask",
       "kr_sha256": "38ee216043b60b75b43b101111173d1622554656309fde1908dadd97d2ac6aa8",
-      "en_sha256": "8448f2a8a7aab26c67a9b533ed066525451544be701d5cf94b9b9111dd17bb10",
-      "origin": "ai"
+      "en_sha256": "8448f2a8a7aab26c67a9b533ed066525451544be701d5cf94b9b9111dd17bb10"
     },
     "dataList[id=158006].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -229,10 +224,9 @@
       "origin": "ai"
     },
     "dataList[id=158006].levelList[level=1].name": {
-      "pl": "Strażnik",
+      "pl": "Obrońca",
       "kr_sha256": "accf98b7aa17779905bdc1b878e585a090b14a0763dd58d4459b77f974a112a2",
-      "en_sha256": "1d228f258f494c8a88b8b785a63b8ea22ef34a530f6e9bd5899bbcecd3fce678",
-      "origin": "ai"
+      "en_sha256": "1d228f258f494c8a88b8b785a63b8ea22ef34a530f6e9bd5899bbcecd3fce678"
     },
     "dataList[id=158007].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Combustion] o 1",
@@ -253,10 +247,9 @@
       "origin": "ai"
     },
     "dataList[id=158007].levelList[level=1].name": {
-      "pl": "Zadymka",
+      "pl": "Drżenie powietrza",
       "kr_sha256": "543e6718e9044b8c1cd95890f9ab360bbbd069a4f07fa9f768f345d0df13c62c",
-      "en_sha256": "476248322c56d7b714b6215529ecbe10cd15227920dc8656f65b131fa0d225df",
-      "origin": "ai"
+      "en_sha256": "476248322c56d7b714b6215529ecbe10cd15227920dc8656f65b131fa0d225df"
     },
     "dataList[id=158101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -283,16 +276,15 @@
       "origin": "ai"
     },
     "dataList[id=158101].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] przywraca 10 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[BeforeAttack] przywraca 10 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "f4ffacf2e334e112ca41a7c5b3940e9187005e311cdcd5f8c7b76c5da624aef7",
       "en_sha256": "7ee52a531e6e6ef4d21b7797d62e643b61ea2eb936028e50d7c3d83959ae7662",
       "origin": "ai"
     },
     "dataList[id=158101].levelList[level=1].name": {
-      "pl": "Obsługa Zlecenia",
+      "pl": "Załatwienie zlecenia",
       "kr_sha256": "1569b0ba76cc52290f184cdd9ef14da9d3e9e65fa3217b20365dc7e0b844b3f7",
-      "en_sha256": "607e594d1fdba911db4b75926575453b16a21da016092fc1843f18b5983f45fb",
-      "origin": "ai"
+      "en_sha256": "607e594d1fdba911db4b75926575453b16a21da016092fc1843f18b5983f45fb"
     },
     "dataList[id=158102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Combustion]",
@@ -343,10 +335,9 @@
       "origin": "ai"
     },
     "dataList[id=158102].levelList[level=1].name": {
-      "pl": "Cięcie Motyla",
+      "pl": "Cięcie motyla",
       "kr_sha256": "97ed14e080cc968fcfc9ef9b62d09ffd5e13e5db1680b8ba066de28056480be4",
-      "en_sha256": "c082842acc5d4ce7d69787eba55cf2cee4649ea17a85c72e19ce0723108757b8",
-      "origin": "ai"
+      "en_sha256": "c082842acc5d4ce7d69787eba55cf2cee4649ea17a85c72e19ce0723108757b8"
     },
     "dataList[id=158103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -403,16 +394,15 @@
       "origin": "ai"
     },
     "dataList[id=158103].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 8 [DawnOfficeStigmaYOne]\n[WhenUse] Moc Końcowa +1 za każde 10 [DawnOfficeStigmaYOne] na sobie\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] zyskuje 8 [DawnOfficeStigmaYOne]\n[WhenUse] Moc Końcowa +1 za każde 10 [DawnOfficeStigmaYOne] na sobie\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "45c625ec7045e52fc04fd7856d1445f5c34326d9f3ed3447fb971c905e834046",
       "en_sha256": "4ff8766fb43d45e1246ebee59f60e411ae96b78fc6a98251fbfd0e052a81b2c3",
       "origin": "ai"
     },
     "dataList[id=158103].levelList[level=1].name": {
-      "pl": "Wystrzał",
+      "pl": "Wyrzut",
       "kr_sha256": "f9bd733fbd35d44dff3d9e4dc8224efef7033ca1b2ffcd34bf3614c6d5f57940",
-      "en_sha256": "4496452440f3111ac1d2c207b8016d028522b95fe65b3842f047997bad9fbd09",
-      "origin": "ai"
+      "en_sha256": "4496452440f3111ac1d2c207b8016d028522b95fe65b3842f047997bad9fbd09"
     },
     "dataList[id=158104].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -481,16 +471,15 @@
       "origin": "ai"
     },
     "dataList[id=158104].levelList[level=1].desc": {
-      "pl": "[WideAreaRampage]\n[WhenUse] zadaje +20% obrażeń za każdego wskazanego celu (maks. 60%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n[BeforeAttack] uruchamia [Switch_Vibration] u wszystkich celów w [VibrationIgnition]\n[EndSkill] przywraca HP równe (suma Mocy [Combustion] wszystkich celów)% Maks. HP (maks. 15%)\n[EndSkill] przywraca HP równe (Moc [Combustion] na sobie)% Maks. HP (maks. 15%)\n[EndSkill] zużywa wszystkie [DawnOfficeStigmaYOne] i [Combustion] na sobie",
+      "pl": "[WideAreaRampage]\n[WhenUse] zadaje +20% obrażeń za każdego wskazanego celu (maks. 60%)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n[BeforeAttack] uruchamia [Switch_Vibration] u wszystkich celów w [VibrationIgnition]\n[EndSkill] przywraca HP równe (suma Mocy [Combustion] wszystkich celów)% Maks. HP (maks. 15%)\n[EndSkill] przywraca HP równe (Moc [Combustion] na sobie)% Maks. HP (maks. 15%)\n[EndSkill] zużywa wszystkie [DawnOfficeStigmaYOne] i [Combustion] na sobie",
       "kr_sha256": "c23dc22461f80f6332bd2517f5f14df3de4de2904e910007c02b36a080268588",
       "en_sha256": "407fc28150ea354a7d7d74b8722c1e718f95809d672fdaf60be265c0d183a49d",
       "origin": "ai"
     },
     "dataList[id=158104].levelList[level=1].name": {
-      "pl": "Wystrzał - Wysokie Słońce",
+      "pl": "Wyrzut - Południe",
       "kr_sha256": "5c012910a6a51f9044967228bfeef61d932e9635452ae89e8bf703ba0f0e3abd",
-      "en_sha256": "fe13f81978721172de4f46059229a29fdb41ed8148aa090583951d38a8fe8a19",
-      "origin": "ai"
+      "en_sha256": "fe13f81978721172de4f46059229a29fdb41ed8148aa090583951d38a8fe8a19"
     },
     "dataList[id=158105].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 1 [Combustion]",
@@ -523,10 +512,9 @@
       "origin": "ai"
     },
     "dataList[id=158105].levelList[level=1].name": {
-      "pl": "Napiętnowanie",
+      "pl": "Piętno",
       "kr_sha256": "14d4e8729dcf613a0a19b02c9085f45cfc0047366696f1eea9c343a9da669997",
-      "en_sha256": "f50b5b46b6c07ffb9aac7affb6e5a540b2aa7aa004f31377404b2b7701472b4b",
-      "origin": "ai"
+      "en_sha256": "f50b5b46b6c07ffb9aac7affb6e5a540b2aa7aa004f31377404b2b7701472b4b"
     },
     "dataList[id=158106].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Vibration] o 1",
@@ -547,10 +535,9 @@
       "origin": "ai"
     },
     "dataList[id=158106].levelList[level=1].name": {
-      "pl": "Łączenie",
+      "pl": "Wspólne natarcie",
       "kr_sha256": "b37ff377b518e4a064c0258f06b1eeacd9d54f147983986aa327737bf1bd98cc",
-      "en_sha256": "2b1e6911aa8b366e4c4b51208782f9d14d0188cb9d034b045757706ed3d4166c",
-      "origin": "ai"
+      "en_sha256": "2b1e6911aa8b366e4c4b51208782f9d14d0188cb9d034b045757706ed3d4166c"
     },
     "dataList[id=158201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -577,16 +564,15 @@
       "origin": "ai"
     },
     "dataList[id=158201].levelList[level=1].desc": {
-      "pl": "[BeforeAttack] przywraca 20 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[BeforeAttack] przywraca 20 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "33526c3f6b067b0293f1eb402484bf14cdbdfe8b97ed5dd21079ae149c055a9f",
       "en_sha256": "7234a3c54dd4be71cff89216f69c5405134646645efcf5c8b6e338992a361f5f",
       "origin": "ai"
     },
     "dataList[id=158201].levelList[level=1].name": {
-      "pl": "Obsługa Zlecenia",
+      "pl": "Załatwienie zlecenia",
       "kr_sha256": "1569b0ba76cc52290f184cdd9ef14da9d3e9e65fa3217b20365dc7e0b844b3f7",
-      "en_sha256": "607e594d1fdba911db4b75926575453b16a21da016092fc1843f18b5983f45fb",
-      "origin": "ai"
+      "en_sha256": "607e594d1fdba911db4b75926575453b16a21da016092fc1843f18b5983f45fb"
     },
     "dataList[id=158202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Combustion] o 2",
@@ -613,10 +599,9 @@
       "origin": "ai"
     },
     "dataList[id=158202].levelList[level=1].name": {
-      "pl": "Miecz Zachodzącego Słońca",
+      "pl": "Ostrze barwy zachodu",
       "kr_sha256": "7e65285d59aef270a5334ca41b3a08f8af9d5cc9b50b96f1d0d1b3a358be62b6",
-      "en_sha256": "ecca231404bf9e98ee48be04d37547e1487583c8bea41533f350b1f29ce06d4d",
-      "origin": "ai"
+      "en_sha256": "ecca231404bf9e98ee48be04d37547e1487583c8bea41533f350b1f29ce06d4d"
     },
     "dataList[id=158203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -643,16 +628,15 @@
       "origin": "ai"
     },
     "dataList[id=158203].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Combustion] na celu (maks. 2)\n[BeforeAttack] przywraca 15 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Combustion] na celu (maks. 2)\n[BeforeAttack] przywraca 15 Poczytalności\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "1586e41b541b45cebd1ffb037047df1e932408eb94e66ac282ee0c263d0b1e1c",
       "en_sha256": "4312f6a16dcaa39b0358940e260919efc2c1dcfc458de733c1a37594908814af",
       "origin": "ai"
     },
     "dataList[id=158203].levelList[level=1].name": {
-      "pl": "Napiętnowanie",
+      "pl": "Piętno",
       "kr_sha256": "14d4e8729dcf613a0a19b02c9085f45cfc0047366696f1eea9c343a9da669997",
-      "en_sha256": "f50b5b46b6c07ffb9aac7affb6e5a540b2aa7aa004f31377404b2b7701472b4b",
-      "origin": "ai"
+      "en_sha256": "f50b5b46b6c07ffb9aac7affb6e5a540b2aa7aa004f31377404b2b7701472b4b"
     },
     "dataList[id=158204].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Końcowa +1 za każde 4 [Combustion] na celu (maks. 3)\n<color=#ff6000><mark color=#ff000040><b><u>[OnSucceedEvade] przywraca 15% HP</color></mark></b></u>",
@@ -663,8 +647,7 @@
     "dataList[id=158204].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=158301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
@@ -691,10 +674,9 @@
       "origin": "ai"
     },
     "dataList[id=158301].levelList[level=1].name": {
-      "pl": "Szybkie Dzierżenie",
+      "pl": "Błyskawiczne pchnięcia",
       "kr_sha256": "15f3b20f947a9514b1d9e027d9adbc940d683c5355b96ecf8c3159a674bbcd2e",
-      "en_sha256": "78210761804fac66a387babd3446e1442e3179d6458a4068e55ce3b24d784933",
-      "origin": "ai"
+      "en_sha256": "78210761804fac66a387babd3446e1442e3179d6458a4068e55ce3b24d784933"
     },
     "dataList[id=158302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 3 [Breath]",
@@ -721,10 +703,9 @@
       "origin": "ai"
     },
     "dataList[id=158302].levelList[level=1].name": {
-      "pl": "Błyskawiczna Włócznia",
+      "pl": "Iskrząca włócznia",
       "kr_sha256": "c7c2609ae05aed8fbba0adc253194c5d237c35863ba2b16521377fb514668841",
-      "en_sha256": "349342cbaa4af860ddf796533c1c59408092fc319fc5d54ddb951ce89fde6530",
-      "origin": "ai"
+      "en_sha256": "349342cbaa4af860ddf796533c1c59408092fc319fc5d54ddb951ce89fde6530"
     },
     "dataList[id=158303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -769,13 +750,12 @@
       "origin": "ai"
     },
     "dataList[id=158303].levelList[level=1].name": {
-      "pl": "Pchnięcie",
+      "pl": "Wbicie",
       "kr_sha256": "4a3517d75ea24d32b92683c4ce30b9aefdaab0d25efa10a0277d55e0a7f0653c",
-      "en_sha256": "96a241f4ae02ff1f4e0e94fe7c0e22b6b0721f20201179edebb6197a4f0575d3",
-      "origin": "ai"
+      "en_sha256": "96a241f4ae02ff1f4e0e94fe7c0e22b6b0721f20201179edebb6197a4f0575d3"
     },
     "dataList[id=158304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[ComboSkill]: Biuro Klina[TabExplain] Fikser Pamela",
+      "pl": "[ComboSkill]: Biuro Klin[TabExplain] Fikser Pamela",
       "kr_sha256": "1d9792a0918dc98a79639bbc15a56a822c1a48c261eaace1a85ed0fd8ca1d990",
       "en_sha256": "3cf4b0097fc29b1d201b80eb79e3fb0bcc91cae84079be7fa14032a9c0b26053",
       "origin": "ai"
@@ -799,7 +779,7 @@
       "origin": "ai"
     },
     "dataList[id=158304].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
-      "pl": "[ComboSkill]: Biuro Klina[TabExplain] Fikser Pameli",
+      "pl": "[ComboSkill]: Biuro Klin[TabExplain] Fikser Pameli",
       "kr_sha256": "8fcd4bdd251af652c936b32e3b41e83d66328c68061a6ece854c9c0cddfe33d6",
       "en_sha256": "4da7798c7c91e8d9cb81f43df00a2856942d24829bba80a178d39ad35fc80079",
       "origin": "ai"
@@ -841,16 +821,15 @@
       "origin": "ai"
     },
     "dataList[id=158304].levelList[level=1].desc": {
-      "pl": "zadaje +30% obrażeń za każdego celu ataku poniżej Wagi Ataku tej Umiejętności\n[WhenUse]\n- zwiększa Licznik [Breath] o 3\n- <color=#ff6000><mark color=#ff000040><b><u>zwiększa Wagę Ataku o liczbę pozostałych działających sojuszników Biura Klina</color></mark></b></u> (maks. 2)\n[EndSkill]\n- zużywa 25 [WalpuTenComboWedge] na sobie\n- zyskuje w następnej turze [WalpuTenComboWedge] równe (liczba niewykorzystanych monet x 5)\n- nakłada 1 [PenetrateResultUp] w następnej turze pozostałym sojusznikom Biura Klina",
+      "pl": "zadaje +30% obrażeń za każdego celu ataku poniżej Wagi Ataku tej Umiejętności\n[WhenUse]\n- zwiększa Licznik [Breath] o 3\n- <color=#ff6000><mark color=#ff000040><b><u>zwiększa Wagę Ataku o liczbę pozostałych działających sojuszników Biura Klin</color></mark></b></u> (maks. 2)\n[EndSkill]\n- zużywa 25 [WalpuTenComboWedge] na sobie\n- zyskuje w następnej turze [WalpuTenComboWedge] równe (liczba niewykorzystanych monet x 5)\n- nakłada 1 [PenetrateResultUp] w następnej turze pozostałym sojusznikom Biura Klin",
       "kr_sha256": "89843992b25ca4b201ff2ff67c3568da400792982d17244708518e7b6cb33cc0",
       "en_sha256": "cda14831645283bba95f63970ec644a5c7639c3ca77fa0f10d5309f7ba5c61d4",
       "origin": "ai"
     },
     "dataList[id=158304].levelList[level=1].name": {
-      "pl": "Przyjęcie Szyku Klina",
+      "pl": "Szyk klina",
       "kr_sha256": "efbc918599767a465df441fcccd3bbd1a4b7f3f959a04a85d46da4cd27c34d89",
-      "en_sha256": "039573caab78b14fc5155cb37c12fd0dcb90589dd64d0ee87cce57008aed2812",
-      "origin": "ai"
+      "en_sha256": "039573caab78b14fc5155cb37c12fd0dcb90589dd64d0ee87cce57008aed2812"
     },
     "dataList[id=158305].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Monet +1 za każde 3 Mocy [Breath] na sobie (maks. 2)\n[OnSucceedEvade]\n- zyskuje 2 [Breath] (3 razy na turę)\n- zyskuje 2 [Agility] w następnej turze (1 raz na turę)\n[EndBattle] zyskuje w następnej turze 1 [PenetrateResultUp] i 1 [PenetrateDamageUp] (1 raz na turę)",
@@ -859,10 +838,9 @@
       "origin": "ai"
     },
     "dataList[id=158305].levelList[level=1].name": {
-      "pl": "Wyrównanie Oddechu",
+      "pl": "Złapanie oddechu",
       "kr_sha256": "6dd4145c381afd979668e63ec96a196a6d3d739aedd6e9b49624772be8cf2497",
-      "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27",
-      "origin": "ai"
+      "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
     "dataList[id=158306].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -907,10 +885,9 @@
       "origin": "ai"
     },
     "dataList[id=158306].levelList[level=1].name": {
-      "pl": "Zejdź z Drogi.",
+      "pl": "Odsuń się.",
       "kr_sha256": "bd799ffdda98819645ec7e50c2d953e5c7f1a5caa5e4c8296cf11f61c920a58a",
-      "en_sha256": "3a7331c7a2dd3d4c3d105e8efe92c41e84d847fcfe103b1e4f513656e9e2a5d6",
-      "origin": "ai"
+      "en_sha256": "3a7331c7a2dd3d4c3d105e8efe92c41e84d847fcfe103b1e4f513656e9e2a5d6"
     },
     "dataList[id=158401].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
@@ -937,7 +914,7 @@
       "origin": "ai"
     },
     "dataList[id=158401].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu) (maks. 3)\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- ponownie używa ostatniej monety (1 raz na Umiejętność)",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu) (maks. 3)\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- ponownie używa ostatniej monety (1 raz na Umiejętność)",
       "kr_sha256": "8c6834de7248c9959393c0632e5db85dea6c40489efcc3a11c05a37e3686e921",
       "en_sha256": "cc53b9cb0ed68bec1870faa64a0a886b81c8b0c09d7137b8ede286317f142e96",
       "origin": "ai"
@@ -945,8 +922,7 @@
     "dataList[id=158401].levelList[level=1].name": {
       "pl": "Zderzenie",
       "kr_sha256": "64a648b90c8f2c03034ad8e23bc394599da33e2c255fcc2428d2fb24d2262294",
-      "en_sha256": "f68a6490116e0bd4f0a69dffb45e4c5b370478d5eaffe35643e99018ed8d7f77",
-      "origin": "ai"
+      "en_sha256": "f68a6490116e0bd4f0a69dffb45e4c5b370478d5eaffe35643e99018ed8d7f77"
     },
     "dataList[id=158402].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
@@ -979,10 +955,9 @@
       "origin": "ai"
     },
     "dataList[id=158402].levelList[level=1].name": {
-      "pl": "Korzystając z Impetu",
+      "pl": "Na fali natarcia",
       "kr_sha256": "8942a20f6448dd8758a544fdda3ebbc926858652ad2bcbc89304edb5a58564f6",
-      "en_sha256": "d21eb22f0d7634fba4e91ea9e1c21a2661ef01e3d1bf37ca4ee4149766acde97",
-      "origin": "ai"
+      "en_sha256": "d21eb22f0d7634fba4e91ea9e1c21a2661ef01e3d1bf37ca4ee4149766acde97"
     },
     "dataList[id=158403].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
@@ -1027,16 +1002,15 @@
       "origin": "ai"
     },
     "dataList[id=158403].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń",
+      "pl": "[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń",
       "kr_sha256": "3a1ce5a4353dab7f2f1937aca4ddb750e852bcd7d32a872c04174f3f4947139e",
       "en_sha256": "2457e848d021facdd25a41f77e2d5b0ba51c85313da1e30991d762c6aaa7a09d",
       "origin": "ai"
     },
     "dataList[id=158403].levelList[level=1].name": {
-      "pl": "Zamieć Włócznią",
+      "pl": "Zamach włócznią",
       "kr_sha256": "240e28117cec0530102170f627771b15dcfb638f7178d354a54a1318b25956c3",
-      "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f",
-      "origin": "ai"
+      "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f"
     },
     "dataList[id=158404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
@@ -1093,16 +1067,15 @@
       "origin": "ai"
     },
     "dataList[id=158404].levelList[level=1].desc": {
-      "pl": "Moc Starcia +1 za każde [WalpuTenWedgeMarkSilver] na celu (maks. 5)\n[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń\n[EndSkill] zużywa wszystkie [WalpuTenWedgeMarkSilver] celu",
+      "pl": "Moc Starcia +1 za każde [WalpuTenWedgeMarkSilver] na celu (maks. 5)\n[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pamela</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń\n[EndSkill] zużywa wszystkie [WalpuTenWedgeMarkSilver] celu",
       "kr_sha256": "4de72507a4b54f430ecdb1e82159154d1fa054e3f357e77c78a1d261decff2c3",
       "en_sha256": "a9492a7717208d97254bd1e90eef38dce0c879fc0477c5cae0ba6a8ef2ab497a",
       "origin": "ai"
     },
     "dataList[id=158404].levelList[level=1].name": {
-      "pl": "Przebiję cię Szybko i Pewnie",
+      "pl": "Przebiję cię szybko i pewnie",
       "kr_sha256": "7cb8d96e59cc1d7f86b813e26dd7022dbf9a41246d02a4c4bc29f08ffe9620fa",
-      "en_sha256": "fb346f106df28e480fd12d9a4d646ed8c26dcf81357aa08be9954eb3f96391f9",
-      "origin": "ai"
+      "en_sha256": "fb346f106df28e480fd12d9a4d646ed8c26dcf81357aa08be9954eb3f96391f9"
     },
     "dataList[id=158405].levelList[level=1].desc": {
       "pl": "[WhenUse] przy 6+ Mocy [Breath], Moc Monet +1\n[OnSucceedEvade] zyskuje 2 [Breath] (1 raz na Umiejętność)\n[OnSucceedEvade] zyskuje 1 [Agility] w następnej turze (1 raz na turę)\n[EndBattle] zyskuje w następnej turze 1 [PenetrateResultUp] (1 raz na turę)",
@@ -1111,10 +1084,9 @@
       "origin": "ai"
     },
     "dataList[id=158405].levelList[level=1].name": {
-      "pl": "Wyrównanie Oddechu",
+      "pl": "Złapanie oddechu",
       "kr_sha256": "6dd4145c381afd979668e63ec96a196a6d3d739aedd6e9b49624772be8cf2497",
-      "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27",
-      "origin": "ai"
+      "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
     "dataList[id=158501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Vibration]",
@@ -1129,7 +1101,7 @@
       "origin": "ai"
     },
     "dataList[id=158501].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu) (maks. 3)\n[WhenUse] zyskuje 4 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- ponownie używa ostatniej monety (1 raz na Umiejętność)\n[WinDuel] zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +1 za każdy [WalpuTenBattleFieldKnow] na sobie (maks. 2)",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu) (maks. 3)\n[WhenUse] zyskuje 4 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- ponownie używa ostatniej monety (1 raz na Umiejętność)\n[WinDuel] zyskuje w następnej turze 1 [PenetrateDamageUp] (1 raz na turę)\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +1 za każdy [WalpuTenBattleFieldKnow] na sobie (maks. 2)",
       "kr_sha256": "a591258013f2e02123a9169b5d8fdfd643db0c0721871f11b25739a3b34622f2",
       "en_sha256": "f720e2e274164109df840158319949dd6fd75cf39e63f34f291b6d6b220855d1",
       "origin": "ai"
@@ -1137,8 +1109,7 @@
     "dataList[id=158501].levelList[level=1].name": {
       "pl": "Zderzenie",
       "kr_sha256": "64a648b90c8f2c03034ad8e23bc394599da33e2c255fcc2428d2fb24d2262294",
-      "en_sha256": "f68a6490116e0bd4f0a69dffb45e4c5b370478d5eaffe35643e99018ed8d7f77",
-      "origin": "ai"
+      "en_sha256": "f68a6490116e0bd4f0a69dffb45e4c5b370478d5eaffe35643e99018ed8d7f77"
     },
     "dataList[id=158502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
@@ -1159,10 +1130,9 @@
       "origin": "ai"
     },
     "dataList[id=158502].levelList[level=1].name": {
-      "pl": "Uderzenie w Szczelinę",
+      "pl": "Cios w lukę",
       "kr_sha256": "22a8bc6fab8dcf69d29778b76d0289488ab84a6b1a8bd62021765af23997457d",
-      "en_sha256": "4487cccadc7fe3df182b4530919ae75b5930cff99967f148577ec147510969fc",
-      "origin": "ai"
+      "en_sha256": "4487cccadc7fe3df182b4530919ae75b5930cff99967f148577ec147510969fc"
     },
     "dataList[id=158503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
@@ -1201,16 +1171,15 @@
       "origin": "ai"
     },
     "dataList[id=158503].levelList[level=1].desc": {
-      "pl": "[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +40% obrażeń\n[WinDuel] nakłada 2 [Vibration] na cel, po czym uruchamia [VibrationExplosion] i zmniejsza Licznik [Vibration] celu o 1\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +1 za każdy [WalpuTenBattleFieldKnow] na sobie (maks. 4)",
+      "pl": "[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +40% obrażeń\n[WinDuel] nakłada 2 [Vibration] na cel, po czym uruchamia [VibrationExplosion] i zmniejsza Licznik [Vibration] celu o 1\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +1 za każdy [WalpuTenBattleFieldKnow] na sobie (maks. 4)",
       "kr_sha256": "a51973d68b514e10f050c84e9c76c45e31ec668f8f369914a0d6782d9099ab1f",
       "en_sha256": "5521e7c18128355363efd7fbac4f834fb544b35884b742c07e9b99f531c308db",
       "origin": "ai"
     },
     "dataList[id=158503].levelList[level=1].name": {
-      "pl": "Zamieć Włócznią",
+      "pl": "Zamach włócznią",
       "kr_sha256": "240e28117cec0530102170f627771b15dcfb638f7178d354a54a1318b25956c3",
-      "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f",
-      "origin": "ai"
+      "en_sha256": "6966ddd42e4e667d26c4a319e20c1a793e4c5eebc24fb150aba6174cec5d489f"
     },
     "dataList[id=158504].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 4 [Breath]",
@@ -1249,16 +1218,15 @@
       "origin": "ai"
     },
     "dataList[id=158504].levelList[level=1].desc": {
-      "pl": "Moc Starcia +1 za każde [WalpuTenWedgeMarkGold] na celu (maks. 5)\n[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klina[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń\n[WinDuel] nakłada 4 [Vibration] na cel, po czym uruchamia [VibrationExplosion]\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +([WalpuTenBattleFieldKnow] na sobie + [WalpuTenWedgeMarkGold] na celu) (maks. 8)\n[EndSkill] zużywa wszystkie [WalpuTenWedgeMarkGold] celu",
+      "pl": "Moc Starcia +1 za każde [WalpuTenWedgeMarkGold] na celu (maks. 5)\n[WhenUse] przy 6+ (suma Mocy [Breath] na sobie i Mocy [Vibration] na celu), Moc Monet +1\n[WhenUse] zyskuje 2 [Breath]\n[WhenUse] wszystkie monety tej Umiejętności zmieniają się w [SuperCoin]y\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>[ComboSkill]: Biuro Klin[TabExplain] Fikser Pameli</color></mark></b></u> (1 raz na turę)\n- zyskuje 1 [WalpuTenBattleFieldKnow]\n- zadaje +30% obrażeń\n[WinDuel] nakłada 4 [Vibration] na cel, po czym uruchamia [VibrationExplosion]\n[BeforeAttack] ostatnia moneta zyskuje Moc Końcowa +([WalpuTenBattleFieldKnow] na sobie + [WalpuTenWedgeMarkGold] na celu) (maks. 8)\n[EndSkill] zużywa wszystkie [WalpuTenWedgeMarkGold] celu",
       "kr_sha256": "fbf954aaf3a13b9df85407582ede760cc0d79d1576a92b9d05a1365a75b43c67",
       "en_sha256": "a717a7a8fd5618d82afc28e6110cd841094bbeb1b7bbe569b7e8758cb42cb1f2",
       "origin": "ai"
     },
     "dataList[id=158504].levelList[level=1].name": {
-      "pl": "Moja włócznia przebije cię bez chyby.",
+      "pl": "Ma włócznia przebije cię na wylot!",
       "kr_sha256": "4414ea0ab16d2474f704d3adebc2c532ea13c7c7af71f66a054984b215b8c8e7",
-      "en_sha256": "f4a46c6091ee1c9d9736cf379220669aea059713d730837a7f3f2ebb981b5c9c",
-      "origin": "ai"
+      "en_sha256": "f4a46c6091ee1c9d9736cf379220669aea059713d730837a7f3f2ebb981b5c9c"
     },
     "dataList[id=158505].levelList[level=1].desc": {
       "pl": "[WhenUse] przy 6+ Mocy [Breath], Moc Monet +1\n[OnSucceedEvade] zyskuje 3 [Breath] (1 raz na Umiejętność)\n[OnSucceedEvade] zyskuje 1 [Agility] w następnej turze (1 raz na turę)\n[EndBattle] zyskuje w następnej turze 1 [PenetrateResultUp] (1 raz na turę)",
@@ -1267,10 +1235,9 @@
       "origin": "ai"
     },
     "dataList[id=158505].levelList[level=1].name": {
-      "pl": "Wyrównanie Oddechu",
+      "pl": "Złapanie oddechu",
       "kr_sha256": "6dd4145c381afd979668e63ec96a196a6d3d739aedd6e9b49624772be8cf2497",
-      "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27",
-      "origin": "ai"
+      "en_sha256": "230e167f8546b9c509d6faf962879b5500c0b3d224bbee807ada00968f565b27"
     },
     "dataList[id=158601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1309,16 +1276,15 @@
       "origin": "ai"
     },
     "dataList[id=158601].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +2 za każde 4 [Combustion] na celu (maks. 4)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>przy 20+/40+ Poczytalności</color></mark></b></u>, zadaje +50%/+100% obrażeń\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu",
+      "pl": "[WhenUse] Moc Końcowa +2 za każde 4 [Combustion] na celu (maks. 4)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>przy 20+/40+ Poczytalności</color></mark></b></u>, zadaje +50%/+100% obrażeń\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu",
       "kr_sha256": "475d20f048a09068f1b93a34e83b887131242c146a887ea0b749a4db9aacadfc",
       "en_sha256": "3de705834c412251997a91bfcfe65ba30a5e409a2e05ab9017df2d42040a27e5",
       "origin": "ai"
     },
     "dataList[id=158601].levelList[level=1].name": {
-      "pl": "Skrucha",
+      "pl": "Żal",
       "kr_sha256": "a146bc1db8a47a35e28a0f0137b5ffeb3312507bdc9afed70389ca91315a593a",
-      "en_sha256": "14b06bb8b01406831c0ef01d8b40ed40b6a3709af21ab18aa504e27c568b54e8",
-      "origin": "ai"
+      "en_sha256": "14b06bb8b01406831c0ef01d8b40ed40b6a3709af21ab18aa504e27c568b54e8"
     },
     "dataList[id=158701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Combustion]",
@@ -1339,10 +1305,9 @@
       "origin": "ai"
     },
     "dataList[id=158701].levelList[level=1].name": {
-      "pl": "Smutny Zmierzch",
+      "pl": "Smętna zorza wieczorna",
       "kr_sha256": "2e5ffd48e95f4f593601a057dfaac7e128b0e0c8e4cc40f7abe6338bb4750a7d",
-      "en_sha256": "dbfd9b443abb5f2ff005a16647f6b611465fb258def7b0c715b14fda8fd40e75",
-      "origin": "ai"
+      "en_sha256": "dbfd9b443abb5f2ff005a16647f6b611465fb258def7b0c715b14fda8fd40e75"
     },
     "dataList[id=158702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Combustion] o 3",
@@ -1363,10 +1328,9 @@
       "origin": "ai"
     },
     "dataList[id=158702].levelList[level=1].name": {
-      "pl": "Tarcza z Piór",
+      "pl": "Tarcza z piór",
       "kr_sha256": "e0923cede4ff3dba1b1de5f8c84194d951579937cfeb4832b5a5fe2fe801551c",
-      "en_sha256": "40af1e78298d9004902a2b26a2367c7d4eead99fdca1c362553d710d5e8530b7",
-      "origin": "ai"
+      "en_sha256": "40af1e78298d9004902a2b26a2367c7d4eead99fdca1c362553d710d5e8530b7"
     },
     "dataList[id=158703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1405,16 +1369,15 @@
       "origin": "ai"
     },
     "dataList[id=158703].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 6 [Combustion] na celu (maks. 2)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n[BeforeAttack] przy 40+/45+ Poczytalności, Waga Ataku +1/+2",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 6 [Combustion] na celu (maks. 2)\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n[BeforeAttack] przy 40+/45+ Poczytalności, Waga Ataku +1/+2",
       "kr_sha256": "da9d55a1c594648789130f86f5c94bb277c50c3368be0c4df2051743e9fae725",
       "en_sha256": "4414ea83fc490976bcbf31d12cc77005e248a3ff816c66bfa03c6e2a4666f1a5",
       "origin": "ai"
     },
     "dataList[id=158703].levelList[level=1].name": {
-      "pl": "Żarzący się Miecz",
+      "pl": "Rozżarzone ostrze",
       "kr_sha256": "98e6af74e44bb4e65a193a0149dca879354e0501ba5b9c84af48f76d4da67bc3",
-      "en_sha256": "97df7cba2dab046cd90056a5777a3bb74792b44d3a239089f832b1e987c29fcf",
-      "origin": "ai"
+      "en_sha256": "97df7cba2dab046cd90056a5777a3bb74792b44d3a239089f832b1e987c29fcf"
     },
     "dataList[id=158704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Combustion]",
@@ -1447,10 +1410,9 @@
       "origin": "ai"
     },
     "dataList[id=158704].levelList[level=1].name": {
-      "pl": "Gwałtowny Napór",
+      "pl": "Zaciekła szarża",
       "kr_sha256": "f9173ef84d3e35472e3e45281e509f16dae00698897627734435b1ce17a9d13c",
-      "en_sha256": "320169cba778901b1d191c94f67e49db6dafbf6a43645e1392a648f3d7358385",
-      "origin": "ai"
+      "en_sha256": "320169cba778901b1d191c94f67e49db6dafbf6a43645e1392a648f3d7358385"
     },
     "dataList[id=158705].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1471,16 +1433,15 @@
       "origin": "ai"
     },
     "dataList[id=158705].levelList[level=1].desc": {
-      "pl": "<color=#ff6000><mark color=#ff000040><b><u>niezależnie od Szybkości może przeprowadzić Starcie z tą Umiejętnością</color></mark></b></u>\nw turze, w której jednostka ma tę Umiejętność wyposażoną, <color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością ataku zyskuje 2 [ResultReduction]</color></mark></b></u> (1 raz na Umiejętność; maks. 3 razy na turę)\n[WhenUse] Moc Końcowa +2 za każde 4 [Combustion] na głównym celu (maks. 4)\n[BeforeAttack] przy 20+/40+ Poczytalności, zadaje +50%/+100% obrażeń\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Oszołamiają celu\n[EndSkill] kończy tę turę",
+      "pl": "<color=#ff6000><mark color=#ff000040><b><u>niezależnie od Szybkości może przeprowadzić Starcie z tą Umiejętnością</color></mark></b></u>\nw turze, w której jednostka ma tę Umiejętność wyposażoną, <color=#ff6000><mark color=#ff000040><b><u>przy trafieniu Umiejętnością ataku zyskuje 2 [ResultReduction]</color></mark></b></u> (1 raz na Umiejętność; maks. 3 razy na turę)\n[WhenUse] Moc Końcowa +2 za każde 4 [Combustion] na głównym celu (maks. 4)\n[BeforeAttack] przy 20+/40+ Poczytalności, zadaje +50%/+100% obrażeń\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia z tej Umiejętności nie Przełamują celu\n[EndSkill] kończy tę turę",
       "kr_sha256": "601cafd719606c9d6b2c7e3beb6acee0a01794ddce4cb347728d4ec4fe9b5585",
       "en_sha256": "353bb87a0d738eb4a1d7d87a1dd786d49b38f44b64a93a2c56b0ace63a8163d8",
       "origin": "ai"
     },
     "dataList[id=158705].levelList[level=1].name": {
-      "pl": "Płonący Cios",
+      "pl": "Płonący cios",
       "kr_sha256": "26245c1b98856c34d776fa341b423d334b4a8ce63143bbfaa56a69b5773e5bdb",
-      "en_sha256": "ad350a0ad4140280b8f750afe461fe0d9cafdda9c91ca1862aa35311449005c2",
-      "origin": "ai"
+      "en_sha256": "ad350a0ad4140280b8f750afe461fe0d9cafdda9c91ca1862aa35311449005c2"
     }
   }
 }

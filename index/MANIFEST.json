@@ -1,22 +1,22 @@
 {
  "format": "lcb-index-v1",
  "localize": {
-  "zrodlo": "zbieracz LCB_DANE_20261126_094359_ef145d.zip (build Steam 26917622, SHA-256 28f53cdbd6bd8b144ff48a5dd84ecd76bbcea5e90bdbf44db24069f005badfa8)",
+  "zrodlo": "zbieracz LCB_DANE_20261203_132402_eb9261.zip (build Steam 27030324, SHA-256 4d6c245d84cff501a46c687bb9e35da7a738ab56af25fb892e3fc0967005aa2b)",
   "jezyki": {
    "kr": {
-    "pliki": 2464,
-    "bajty": 24886012,
-    "sha256": "54c9f37d1477f584fe95f3b85eb5ee6c9d4d5defe46a090d9ccbf9b2c7fae6e2"
+    "pliki": 2465,
+    "bajty": 24918341,
+    "sha256": "e14db4ffc217d7e2c084e0a32eddabfcd34711135ec4be973149cc50531d14b3"
    },
    "en": {
-    "pliki": 2421,
-    "bajty": 25781011,
-    "sha256": "d10485fb3a8e49cbc48f8f2b12de9bf527097997f8df18ef5cf5d2b53aee9c10"
+    "pliki": 2422,
+    "bajty": 25812671,
+    "sha256": "74b61d7028648b8ebf3479be08b1936e1271b0d74888e8bfa260fa9136b946f0"
    }
   }
  },
  "static_data": {
-  "zrodlo": "lustro LEAGUE-OF-NINE/OpenLethe, commit 8f24cba5721482c85a7ab22ba2d2105914d175ac (dane 2026-11-12); build Steam nieznany; repozytorium bez pliku licencji",
+  "zrodlo": "lustro LEAGUE-OF-NINE/OpenLethe, commit 281f0bf93e35b6f5f164d39081d21b97928c262a (2026-11-27, „update resources”; Localize/en tego commitu = build Steam 26917622 bajt w bajt); repozytorium bez pliku licencji",
   "tabele": {
    "storytheater-main": {
     "pliki": 13,
@@ -30,13 +30,13 @@
    },
    "storytheater-personality": {
     "pliki": 12,
-    "bajty": 94431,
-    "sha256": "c821ac1d2e39a848e18cc6ee55676791a6c9f6d3a02587fb57bc46ffbb5448e9"
+    "bajty": 95283,
+    "sha256": "74b5c0eb27df4f83a9f5a3a41f0f91b42e0641d21c003e671301ef030eb0c21f"
    },
    "storytheater-mirrorworld": {
     "pliki": 1,
-    "bajty": 7209,
-    "sha256": "8d51776337fad41b9104058e9e05924f03f710a2e04dedfa2c7da08b9f1cd79a"
+    "bajty": 7239,
+    "sha256": "9680b4884493fd1d0cb4a26043183b88be0e7aaaa2fecedc59199025b3564f8c"
    },
    "story": {
     "pliki": 13,
@@ -44,9 +44,9 @@
     "sha256": "1304fef6cad0737ffd355d74f9a099a6996b096dff690cdeea45543abd1ea894"
    },
    "battle-story": {
-    "pliki": 48,
-    "bajty": 880994,
-    "sha256": "6201dcf905e5fad391c634173cd40d4fdf0a941313ab9c1698235167fc1c7f24"
+    "pliki": 49,
+    "bajty": 896059,
+    "sha256": "0562fc2d20c9b057517d6b8fb07638c90717b5cb917417419ae8f9f26f65bdbc"
    },
    "battle-ab": {
     "pliki": 20,
@@ -60,38 +60,68 @@
    },
    "personality": {
     "pliki": 17,
-    "bajty": 445526,
-    "sha256": "d6b88534f287a7a9bdf99521495e600da1b89c9022074d0e6cbaa3629cbf67f6"
+    "bajty": 450718,
+    "sha256": "57b892458550dca4a58460521b18b77a4884d59bd323b14825304d5f6ed3ced0"
    },
    "skill": {
-    "pliki": 147,
-    "bajty": 14629086,
-    "sha256": "dad9bfc63b576aa77cd585e2ff6f97065c2780cf2fa3f964095d38b5fbb16c9a"
+    "pliki": 149,
+    "bajty": 14746206,
+    "sha256": "81ccff4e74e63b0bc9e1df3b1479ee848e8f055fb3363c49ff9baa80712f6c9f"
    },
    "personality-passive": {
     "pliki": 18,
-    "bajty": 94153,
-    "sha256": "ebaf53695147132f0d7e25374734a10eb092f95375c7fbf3b3d1570607e30e3c"
+    "bajty": 95391,
+    "sha256": "af19fc58898086903cdc0b24b6715fe7d7175d82aac0a49b2ab5ae12cb0e07c3"
    },
    "passive": {
-    "pliki": 78,
-    "bajty": 239259,
-    "sha256": "7b81d0a3bd290110c132bdd439d2cd2cd66ebb9f48bf0808d18ea01ea6c52ad6"
+    "pliki": 79,
+    "bajty": 243373,
+    "sha256": "5cf6df91c3280078eca6d94e0c0b86affa12366e9858689a833497dc83956abc"
    },
    "enemy": {
-    "pliki": 42,
-    "bajty": 2538047,
-    "sha256": "53d292a5c30c129090a3ddd09f1c5e59ed072ebe9cedfc8af08683a9ba870063"
+    "pliki": 43,
+    "bajty": 2595879,
+    "sha256": "4865ae7259d95b66ec853588f0092a86960edb74558f4be878d1fd97f122d3c7"
    },
    "abnormality-unit": {
-    "pliki": 68,
-    "bajty": 6806555,
-    "sha256": "be1ccab3fbf11486ce19318bb000b6ad9a64a8445e177f8976767c345a057ccf"
+    "pliki": 69,
+    "bajty": 6854375,
+    "sha256": "ad7339f3f3ae83635ab890ba30b5ab3bd5d4188225de0c61c2dd6cdde22ef7ec"
    },
    "abnormality-part": {
-    "pliki": 67,
-    "bajty": 2571845,
-    "sha256": "8038707e9c298beb1f245a213ae2be35c72c8fe2f587d2e460dcc2bc095c64ae"
+    "pliki": 68,
+    "bajty": 2584054,
+    "sha256": "bb72a5701b8702adf47bc16348286fae63748904ad304365779438fe67896b0c"
+   },
+   "storytheater-dantenote": {
+    "pliki": 1,
+    "bajty": 23298,
+    "sha256": "efafbb9a30217ab36fec00ec4985fac085b7f5a12d4cfe2b1f311b5402fa6bf3"
+   },
+   "storytheater-dantenote-detail": {
+    "pliki": 10,
+    "bajty": 24681,
+    "sha256": "3146571898dbc42702c4cf2c6c39ebb1706557a8a5cfa6c7ad611add0e05ee81"
+   },
+   "battle-dungeon": {
+    "pliki": 19,
+    "bajty": 204071,
+    "sha256": "f4ac15a33224dfc05c51f14de4fe9c620f408754e7b307fedb9202edea32f832"
+   },
+   "dungeon": {
+    "pliki": 10,
+    "bajty": 7120,
+    "sha256": "e23fe20d5d1b6ca05a0b743f0d6304b0c4fa6c88990e9d3b80c1ca8eea31d6e9"
+   },
+   "dungeonMap": {
+    "pliki": 8,
+    "bajty": 228519,
+    "sha256": "ac4aa3f258eba8e94f2b97d1dc65096d24eb768e90634a83638b131446dc16b0"
+   },
+   "abnormality-event": {
+    "pliki": 47,
+    "bajty": 1155487,
+    "sha256": "b842c786a467a147796b4bad69d18697350894a47fb8a0e2b7eef4197b55d078"
    }
   }
  }

@@ -617,9 +617,9 @@ liczbami, ograniczenia. Bez tekstów gry i prywatnych ścieżek. Najnowsze na do
   Snapshot `local/cz_snapshot/` i `local/lang_pl_v3/` regenerowalne,
   zignorowane w `.gitignore` (test polityki zaktualizowany razem, 65/65).
 - **Dostawa na Dysk Google (folder kanału):** paczka produkcyjna
-  `LCB_PL_Polski_26917622_v3.zip` (`1C8LtGyPaKaJ_BdK5bJ7CkAGZWDmrJtGt`,
+  `LCB_PL_Polski_26917622_v3.zip` (`<ID Dysku>`,
   `7 574 690` B) oraz Czytanki PL `LCB_Czytanki_PL_2026-11-27.zip`
-  (`1RVUhsYgyv2Hs6hwqliS8JwAZOXzusKzs`, `2 115 411` B, 61 plików MD:
+  (`<ID Dysku>`, `2 115 411` B, 61 plików MD:
   fabula_PL + plik_ID_PL + plik_EGO_PL).
 
 ### E-018 · 2026-11-27 · Formatowanie Czytanek: tabele wyrównane w pionie (konwencja mtgcrawler) i usunięcie technicznych znaczników scen (uwagi właściciela)
@@ -653,8 +653,8 @@ prawostronnie przez `---:` — a nie jako gołe wiersze `|---|---|`;
   tożsamościowa (159/159). Testy: 69/69 (nowe 4 w
   `tests/test_md_table_align.py`, port z mtgcrawler + idempotencja).
 - **Dostawa:** paczka `LCB_Czytanki_PL_2026-11-27.zip` odświeżona na
-  Dysku Google (`1Fz9csdM4jhg1TAOIUNastxaP_yKAqrdh`, `2 125 507` B,
-  61 plików MD; wcześniejsza wersja `1RVUhsYgyv2Hs6hwqliS8JwAZOXzusKzs`
+  Dysku Google (`<ID Dysku>`, `2 125 507` B,
+  61 plików MD; wcześniejsza wersja `<ID Dysku>`
   z E-017 przeniesiona do kosza).
 
 ### E-019 · 2026-11-27 · Integracja trzeciej zwrotki tłumacza (`LC_PL3.zip`) — akta Grzeszników (#1–#12)
@@ -715,13 +715,13 @@ prawostronnie przez `---:` — a nie jako gołe wiersze `|---|---|`;
   `34,16%`** przetłumaczonych liści (v3: 32,32%) — Tłumacz
   (LC_PL1+LC_PL2+LC_PL3) + AI (P01–P68), `0` znaczników diagnostycznych.
 - **Dostawa na Dysk Google (folder kanału):** paczka
-  `LCB_PL_Polski_26917622_v4.zip` (`1oAwOD_r6cKf-GjXx7Fh5mbdbgUqPPABr`,
+  `LCB_PL_Polski_26917622_v4.zip` (`<ID Dysku>`,
   `7 581 096` B) oraz Czytanki `LCB_Czytanki_PL_2026-11-27_v2.zip`
-  (`1-6eX0Uy6U_tGT4C8vHAknZyRjshifjaC`, `2 205 379` B, `65` plików MD;
+  (`<ID Dysku>`, `2 205 379` B, `65` plików MD;
   SHA-256 `463a0a4740d2db86aa3240d73fc99f22f81795999acb15b3e8e781cc03daae10`).
   Poprzednie wersje przeniesione do kosza: paczka v3
-  (`1C8LtGyPaKaJ_BdK5bJ7CkAGZWDmrJtGt`) i Czytanki z E-018
-  (`1Fz9csdM4jhg1TAOIUNastxaP_yKAqrdh`).
+  (`<ID Dysku>`) i Czytanki z E-018
+  (`<ID Dysku>`).
 
 ## E-021 · 2026-11-28 · Patch v5, deploymenty misji i piosenki w Czytankach (fakt z pomiaru)
 
@@ -760,13 +760,13 @@ prawostronnie przez `---:` — a nie jako gołe wiersze `|---|---|`;
   `2 422` plików JSON (`1 420` zmodyfikowanych), **`85 391 / 193 309` =
   `44,17%`** przetłumaczonych liści (v4: 34,16%), `0` znaczników diagnostycznych.
 - **Dostawa na Dysk Google (folder kanału):** paczka
-  `LCB_PL_Polski_26917622_v5.zip` (`1y6cvYlnA_peim__XTGh28R-KSs-qUEkn`) i
+  `LCB_PL_Polski_26917622_v5.zip` (`<ID Dysku>`) i
   Czytanki `LCB_Czytanki_PL_2026-11-28_v3.zip`
-  (`1AcF5S8ttUPWih0qSZx6L1497Iu9d2FbV`, `2 444 164` B, SHA-256
+  (`<ID Dysku>`, `2 444 164` B, SHA-256
   `b1dd9e6a8feec01ac53acd73da010ca695f81d23ac77af07eb4d99ce7e9a106f`).
   Poprzednie wersje przeniesione do kosza (odzyskiwalne): paczka v4
-  (`1oAwOD_r6cKf-GjXx7Fh5mbdbgUqPPABr`) i Czytanki v2
-  (`1-6eX0Uy6U_tGT4C8vHAknZyRjshifjaC`).
+  (`<ID Dysku>`) i Czytanki v2
+  (`<ID Dysku>`).
 - **Testy:** `76/76` po importach i przebudowach. `docs/CZYTANKI.md`
   (seria META: 7 plików + opisy 05/06) i `docs/STATUS.md` (odnośnik do v5)
   zaktualizowane.
@@ -856,9 +856,9 @@ oraz jawne „Pasywki: brak”.
   `967ab6add18a789e7645787d2d9baeaebce3d30b270d0e7ac640137894385deb`
   (v5 = ta sama struktura + 5 rekordów katalogowych zipa).
 - **Dostawa na Dysk Google:** patch
-  `LCB_PL_Polski_26917622_v6.zip` (`1smLctKdFP8syKzun6GwoAS4uTMtxNy3M`) i
+  `LCB_PL_Polski_26917622_v6.zip` (`<ID Dysku>`) i
   Czytanki `LCB_Czytanki_PL_2026-11-28_v6.zip`
-  (`1vqSu5vMg55zd993gfpaYHYy0mMnMTQND`); poprzednie wersje (patch v5,
+  (`<ID Dysku>`); poprzednie wersje (patch v5,
   Czytanki v5) przeniesione do kosza (odzyskiwalne).
 - **Testy:** `76/76` po przebudowach. `docs/CZYTANKI.md` (opis kart) i
   `docs/STATUS.md` (odnośnik do v6) zaktualizowane.
@@ -883,7 +883,7 @@ Reakcja na dwie uwagi właściciela do serii `deployment_PL`:
 - **Czytanki v7:** `dist/LCB_Czytanki_PL_2026-11-28_v7.zip` = 99 plików MD,
   2 562 532 B, SHA-256
   `cc183faf658974f7618f5827c57d09899f2f9aef99cd3d5527ea0228576b1500`;
-  Drive `1oLAqhxvgNFKv0ExCjkxMZLbTu_X96awU`; v6 w koszu. Patch v6 bez zmian.
+  Drive `<ID Dysku>`; v6 w koszu. Patch v6 bez zmian.
 - **Testy:** `76/76`. `docs/CZYTANKI.md` (opis kart) i `docs/STATUS.md`
   zaktualizowane.
 
@@ -897,7 +897,7 @@ potwierdza **0 nagłówków bez poprzedzającej pustej linii**.
 - **Czytanki v8:** `dist/LCB_Czytanki_PL_2026-11-28_v8.zip` = 99 plików MD,
   2 562 510 B, SHA-256
   `76d758f1aa0d71bf371796b86ab22b6b63e4c7db22a7f7b19ad8a6f0fd0bacb8`;
-  Drive `1inkiQ5DS5_cd3Ej2a4JyLclcpdyA3ITX`; v7 w koszu. Patch v6 bez zmian.
+  Drive `<ID Dysku>`; v7 w koszu. Patch v6 bez zmian.
 - **Testy:** `76/76`.
 
 ## E-025 · 2026-11-28 · Fale czysto fabularnych etapów i przesunięte misje rozdz. 1 (zgłoszenie z gry) — Czytanki v9
@@ -943,7 +943,7 @@ kolizjach z story.
 - **Czytanki v9:** `dist/LCB_Czytanki_PL_2026-11-28_v9.zip` = 99 plików MD,
   2 532 807 B, SHA-256
   `2f198dc2c7a7743b044abc1ba2c47625d1d73355f9d95f0d728038eaee06ea25`;
-  Drive `1ZdqbWMCSPpIK6eUhSpTcWXDRhsvC9r0R`; v8 w koszu. Patch v6 bez zmian.
+  Drive `<ID Dysku>`; v8 w koszu. Patch v6 bez zmian.
 - **Testy:** `76/76`. `docs/CZYTANKI.md` i `docs/STATUS.md` zaktualizowane.
 
 ## E-026 · 2026-11-28 · Format „Notatek Dantego": tytuły wpisów, numery i daty zapisków (zgłoszenie właściciela) — Czytanki v10
@@ -977,7 +977,7 @@ kategorii = sekwencja 1..K, każda kategoria ma hasło w słowniku PL.
 - **Czytanki v10:** `dist/LCB_Czytanki_PL_2026-11-28_v10.zip` = 99 plików MD,
   2 535 896 B, SHA-256
   `c2adc62b19782393df66d48a7973c8f6df863355f351c397c38bdc4c337255aa`;
-  Drive `1zKaj-GkRTzrL_lI8AYHVl4eucpzNGu1B`; v9 w koszu. Patch v6 bez zmian.
+  Drive `<ID Dysku>`; v9 w koszu. Patch v6 bez zmian.
 - **Testy:** `76/76`.
 
 ## E-027 · 2026-11-28 · Tłumaczenie 133 brakujących Notatek Dantego (PL==EN) — patch v7 + Czytanki v11
@@ -1019,13 +1019,13 @@ Kurokumo, Monolit, Wędrowiec, Starzec Indygo, Podatek Czasowy, Peccatula
 - **Patch v7:** `dist/LCB_PL_Polski_26917622.zip` = 7 614 185 B, SHA-256
   `368989c678bb5bfbfd44e266a5797ba2284bd26e165a73120ac3f3ccef93f463`;
   2422 JSON (zmodyfikowanych 1429), 85 525/193 309 liści, 0 znaczników
-  diagnostycznych; Drive `15e9BykkCfuRDFpPQCrcSdR2eXabQrRMd`; v6 w koszu;
+  diagnostycznych; Drive `<ID Dysku>`; v6 w koszu;
 - **Czytanki v11:** rebuild `build_meta.py` → `02_notatki_dantego_PL.md`
   ma 99 haseł / 176 zapisków PL (było 43);
   `dist/LCB_Czytanki_PL_2026-11-28_v11.zip` = 99 plików MD, 2 571 855 B,
   SHA-256
   `a31381b047a85921b454ab3e80eb4928bd0ce923c8584536fe4e4a191496dbdf`;
-  Drive `1t_scwmtrrBfE4QG6WdJBGFoH9RCSzXZo`; v10 w koszu.
+  Drive `<ID Dysku>`; v10 w koszu.
 - **Testy:** `76/76`.
 
 **Propozycje terminów bez precedensu (do decyzji właściciela — nie
@@ -1057,10 +1057,42 @@ Wataha, Zakład Korekcyjny Traum Otchłani, Kamienie Księżycowe, Zespół
 Autobusu, bronie rozstrzygające) — bez zmian. **Patch v8:**
 7 614 182 B, SHA-256
 `c8744a472373cb599de9e89ff57a5fa1b4df9e18ef91e7e50bf7fb201e37eeba`;
-Drive `1MwKTmqAXlVt5wkMsok6BlZ92OP7pdcvE`; v7 w koszu. **Czytanki
+Drive `<ID Dysku>`; v7 w koszu. **Czytanki
 v12:** 99 plików MD, 2 571 864 B, SHA-256
 `59622a0f541fa212dbecd71140b2edbeab3b2224147aed88d997ef9df0547324`;
-Drive `1_hR7QKViW0vzBv4OychJgLUsClpBkHX5`; v11 w koszu. Testy `76/76`.
+Drive `<ID Dysku>`; v11 w koszu. Testy `76/76`.
+
+## E-028…E-036 · 2026-11-28…29 · Fala 4: odzywki Tożsamości, limbo, „Kierownik”, komentatorzy, piosenki, start RPGSystem, LC_PL4 (wpis odtworzony w E-086)
+
+Wpisy tego zakresu nie trafiły do dziennika w PR #3; odtworzono je z
+`local/fala4/RESUME.md` (skróty commitów odnoszą się do gałęzi PR #3,
+dostępnej jako `refs/pull/3/head`). Wszystkie wpisy AI z tego okresu były
+zapisywane skryptami `local/pipeline/*` z pominięciem importera — od E-086
+są w magazynie wyłącznie przez zwrotkę `R01`.
+
+- **E-028** — numer nieprzydzielony w żadnym źródle (luka w numeracji).
+  W tym czasie: PRIORYTET-1 nazwy przeciwników/umiejętności (1 568 liści,
+  32 pliki `Enemies*`/`Skills_Enemy*`) i P84-REDO (310 liści, zasada nazw —
+  lekcja 31).
+- **E-029** — odzywki Tożsamości (polecenie właściciela „aż do Canto V”):
+  76 Tożsamości wydanych do 2023-11-16, 7 partii, 1 789 kwestii; etykiety
+  typów kwestii dla wszystkich Tożsamości (6 540 liści). Tożsamości po
+  Canto V zostają po angielsku (D-13, `O-08`).
+- **E-030** — audyt „limbo” (przekłady w paczkach bez zapisu w magazynie):
+  RPGSystem 138 / Announcer 63 / BgmLyrics 5 → dopisane (3 212 liści).
+- **E-031** — Dante = „Kierownik” (kanon Prologu Tłumacza): 211 wpisów AI
+  „Zarządc-” → „Kierownik-”.
+- **E-032 / E-032b** — komentatorzy walki: 1 917/1 917 (parts_50…69).
+- **E-033** — piosenki `BgmLyrics`: 501/501 (parts_70…79) + `BgmLyrics_Pv`.
+- **E-034** — start RPGSystem: parts_81…85 (seq 12526–13230). Uwaga:
+  wcześniejsze opisy „E-034…E-079/E-083 = parts_81…130” były skrótem
+  myślowym — numery E-035…E-038 dotyczą innych prac (niżej i E-037/E-038);
+  kolejne partie RPGSystem mają własne wpisy E-039…E-084.
+- **E-035** — integracja zwrotki Tłumacza `LC_PL4` (13 plików widoków:
+  1 681 przetłumaczonych, 3 263 odziedziczonych, 4 944 adresów,
+  `replaced_ai` 4 775, 0 błędów).
+- **E-036** — zapis paczek fali 4: Announcer + BgmLyrics (2 753 liści) i
+  RPGSystem częściowo (4 114 liści).
 
 ## E-037 · 2026-11-29 · Nowa seria Czytanek: Historie Grzeszników (ID Stories) + rebuild 5 serii PL (patch v15, LC_PL4) — Czytanki v17
 
@@ -1093,14 +1125,14 @@ notatki_dantego` + `05_piosenki` (E-036); `fabula_PL`, `plik_EGO_PL`,
 **Czytanki v17:** `dist/LCB_Czytanki_PL_2026-11-29_v17.zip` = **112
 plików MD** (99 + 13 historii_ID), 3 029 517 B, SHA-256
 `f3a3fa6aed37f12d00f4cb3e6c2e115bcdf3c0bb24e3cddf8c262c2fc4213891`;
-Drive `10K-Xp3kVbjT0974kknkRpW2BtLxWlSDs`; v16 w koszu.
+Drive `<ID Dysku>`; v16 w koszu.
 
 **Patch v15:** `dist/LCB_PL_Polski_26917622.zip` = 7 679 188 B, SHA-256
 `f82c7d13100d06db60be4d33af6f02637fe1102367e7de48a225dd6aeef85146`;
 2424 JSON (1884 zmodyfikowanych), **107 777/193 309 liści**, 0 znaczników
 diagnostycznych — zawiera E-035 (LC_PL4: karty tożsamości + notatki
 Dantego) i E-036 (Announcer + BgmLyrics + RPGSystem 12526–13230);
-Drive `1QjWjeRAb3ImSqmZkTqHP8Q3sjC816J_f`; v14 w koszu. Testy `76/76`.
+Drive `<ID Dysku>`; v14 w koszu. Testy `76/76`.
 
 ## E-038 · 2026-11-29 · Dymki bitewne: ASCII cudzysłowy → polskie „…” (zgłoszenie z gry) — patch v16
 
@@ -1121,8 +1153,8 @@ w parach (46/46). Kwestie `.dlg` PV/EGOVoiceDig i etykiety — czyste (0).
 **Patch v16:** `dist/LCB_PL_Polski_26917622.zip` = 7 679 199 B, SHA-256
 `a20a153d4e9de909f1dc9a96c37758952688f0fa6247db486c1685a01b743ebe`;
 2422 JSON (1884 zm.), 107 777/193 309 liści, 0 znaczników
-diagnostycznych; Drive `1z7V2Y9Ee9AldV46_9HjgKj5KFyLvIzhg`; v15
-`1QjWjeRAb3ImSqmZkTqHP8Q3sjC816J_f` w koszu. Czytanki bez zmian (v17).
+diagnostycznych; Drive `<ID Dysku>`; v15
+`<ID Dysku>` w koszu. Czytanki bez zmian (v17).
 Testy `76/76`.
 
 Nota techniczna: store PL trzyma łamanie wiersza jako literal `\n`
@@ -1139,7 +1171,7 @@ Naprawiony przy okazji efekt uboczny czyszczenia (BAT18-06: zjedzona
 spacja po `</i>`). **Patch v17:** 7 679 066 B, SHA-256
 `169438814192cff64d107d6dc7b776b528779fbeb06ffd0e5cb0745ef5a37410`;
 107 777/193 309 liści, 0 diagnostyki; Drive
-`1IIcvLUFOATdCAKIqWCZxw4mbWSNQ7F8r`; v16 w koszu. Testy `76/76`.
+`<ID Dysku>`; v16 w koszu. Testy `76/76`.
 
 ## E-039 · 2026-11-29 · Wznowienie fali 4: RPGSystem parts_86 (13231–13370) — patch v18
 
@@ -1166,7 +1198,7 @@ wyświetlany — triage, nie blokuje). MANIFEST: **100 729/193 309**
 **Patch v18:** 7 678 908 B, SHA-256
 `4308c31b7da86d8714a7399ebdf6f97c98ca85571561131f20fe4a40618f94a3`;
 2422 JSON (1884 zm.), 107 989/193 309 liści, 0 diagnostyki; Drive
-`1rwaUlVo2jWOB1MurGh8ha2hmdqSrO_Is`; v17 w koszu. RPGSystem stan:
+`<ID Dysku>`; v17 w koszu. RPGSystem stan:
 **684+137=821/6742**; missing 5921 od seq 13371 (rpg_work_g.txt do
 wygenerowania).
 
@@ -1211,7 +1243,7 @@ Siedem chunków w jednej turze (957 seq, ~136–138 każdy; każdy: dump
 **Patch v19:** 7 679 977 B, SHA-256
 `fb82f973830d767b0a86c3628b98e0729bfffaf5d1dbd605cb8d0b14b083e170`;
 2422 JSON (1887 zm.), **109 063/193 309 liści**, 0 diagnostyki;
-Drive `1I2kgkIDjkNxfhyMDNtP7pYSsmDXq60dL`; v18 w koszu.
+Drive `<ID Dysku>`; v18 w koszu.
 
 RPGSystem: **1778/6742** (missing 4964, od 14351; zrzut
 `rpg_work_n.txt` gotowy). Sandbox zrestartowany między turami —
@@ -1258,7 +1290,7 @@ recovery fetch+reset, zrzut `rpg_work_n.txt` regenerowany):
 **Patch v20:** 7 683 049 B, SHA-256
 `13eeea4310b5470c392d351cbc789ac2bb94ecd7e5094265b0108ae9389cbd7f`;
 2422 JSON (1887 zm.), **109 896/193 309 liści**, 0 diagnostyki;
-Drive `1XD5IM39QTL0PkJLcmScRkew8Zk7QjT0h`; v19 w koszu.
+Drive `<ID Dysku>`; v19 w koszu.
 
 RPGSystem: **2469/6742** (missing 4273, od 15051; zrzut
 `rpg_work_s.txt` gotowy). `rpg_reuse.py` → en2pl **2404**
@@ -1303,7 +1335,7 @@ Pięć chunków w jednej turze (681 seq, 130–140 każdy; 4/3/0/0/0 dup):
 **Patch v21:** 7 685 770 B, SHA-256
 `9f2c222b0d6a85632c068c7d6dd21e6af86535c3525c221fab8b6925ad346ac3`;
 2422 JSON (1887 zm.), **110 760/193 309 liści**, 0 diagnostyki;
-Drive `1cN1jxzT1cjvZTB7X7g2WQaW_NUJ2bOUE`; v20 w koszu.
+Drive `<ID Dysku>`; v20 w koszu.
 
 RPGSystem: **3150/6742** (missing 3592, od 15751; zrzut
 `rpg_work_x.txt` gotowy). `rpg_reuse.py` range rozszerzony do
@@ -1341,7 +1373,7 @@ Sześć chunków w jednej turze (840 seq, 140/134/139/138/140/138; dup
 
 **Patch v22:** 7 687 162 B, SHA-256 `1f83fbbf…`; 2422 JSON (1887
 zm.), **111 216/193 309 liści**, 0 diagnostyki; Drive
-`1gp8ewWFFQM2GrCt4zepWApL2ECqIWOXn`; v21 w koszu.
+`<ID Dysku>`; v21 w koszu.
 
 - **parts_108** (16311–16450, 140): Carmen=słońce (żeńska; głos
   #E1B643 nad kokonem dziecka), Jeanne i Złota Gałąź (wymiana matki
@@ -1356,7 +1388,7 @@ zm.), **111 216/193 309 liści**, 0 diagnostyki; Drive
 **Patch v23:** 7 687 086 B, SHA-256
 `204a9d4c09574e4243af6ff34ec9404bd4910797595f5c4d02e38a0cfe90d246`;
 2422 JSON (1887 zm.), **111 697/193 309 liści**, 0 diagnostyki;
-Drive `15IUx8zxxulTiw859SZkrlPATWLPqsY29`; v22 w koszu.
+Drive `<ID Dysku>`; v22 w koszu.
 
 RPGSystem: **3839/6742** (missing 2903, od 16591; zrzut
 `rpg_work_ad.txt` do wygenerowania). en2pl **3077** STALE — range
@@ -1389,7 +1421,7 @@ Cztery chunki w jednej turze (548 seq, 138/137/138/135; dup 0/1/0/0):
 **Patch v24:** 7 689 648 B, SHA-256
 `5c1f8d99fc2a3649dbbbbbe40805d4ba3e59b306ba0b55eb5560c29538a5ca7b`;
 2422 JSON (1887 zm.), **112 323/193 309 liści**, 0 diagnostyki;
-Drive `17VVxNwv6UH7VOWqvCRdSDpFl5ylhtrJ0`; v23 w koszu.
+Drive `<ID Dysku>`; v23 w koszu.
 
 RPGSystem: **4527/6742** (missing 2215, od 17151; zrzut
 `rpg_work_ah.txt` do wygenerowania). en2pl **3892** (range (81,110)).
@@ -1424,7 +1456,7 @@ Trzy chunki w jednej turze (416 seq, 138/138/140; dup 1/0/1):
 **Patch v25:** 7 690 868 B, SHA-256
 `a423226351fbd7e9428e95e264c29c353a653d336860b81ad7bee70102605867`;
 2422 JSON (1887 zm.), **112 857/193 309 liści**, 0 diagnostyki;
-Drive `1JkO58T3_7sx8lHZlP7ATt6hjuUzgIZzH`; v24 w koszu.
+Drive `<ID Dysku>`; v24 w koszu.
 
 RPGSystem: **4805/6742** (missing 1937, od 17571; zrzut
 `rpg_work_ak.txt` do wygenerowania). Nowy kanon: Rozmyślania Zdobyczy
@@ -1457,7 +1489,7 @@ Trzy chunki w jednej turze (413 seq, 139/138/136; dup 0/1/1):
 **Patch v26:** 7 690 798 B, SHA-256
 `cff084b4728bd8cc2e3b396f2a67acf319e43a0458bbc185c7c5d64bb90ae410`;
 2422 JSON (1887 zm.), **113 296/193 309 liści**, 0 diagnostyki;
-Drive `1zX8w7Zifr3FwtFe7qOaOPUGgv2fdQYcm`; v25 w koszu.
+Drive `<ID Dysku>`; v25 w koszu.
 
 RPGSystem: **5079/6742** (missing 1663, od 17991; zrzut
 `rpg_work_an.txt` do wygenerowania). Nowy kanon: Fragment Mapy (Map
@@ -1467,7 +1499,7 @@ Fragment), Hala Odzieży Codziennej (Casualwear Hall), Hala Jedzenia
 EN 1:1, Camemblack Scabbardfish EN 1:1, Zupa Chef (Soup Chef),
 Cieniowe (the Shadowed), „robaczy-robaczy” (buggy-buggy).
 
-## E-073…E-079 · 2026-12-01 · Fala 4 ciąg dalszy: RPGSystem parts_120…126 (17991–18970) — patch v27
+## E-073…E-079 · 2026-11-30 (pierwotnie błędnie 2026-12-01) · Fala 4 ciąg dalszy: RPGSystem parts_120…126 (17991–18970) — patch v27
 
 Siedem chunków w jednej turze (915 seq, 134/139/140/136/138/133/135; dup
 0/0/0/0/0/0/1):
@@ -1514,7 +1546,7 @@ Siedem chunków w jednej turze (915 seq, 134/139/140/136/138/133/135; dup
 **Patch v27:** 7 694 109 B, SHA-256
 `51bd54d07b00fcb5aacad1a950397fa28421bdb0f4e67f22bfcab131c343b484`;
 2422 JSON (1887 zm.), **114 349/193 309 liści**, 0 diagnostyki;
-Drive `1-qyASzdpwiHebT2L70HGAGOlfixsMz-H`; v26 w koszu.
+Drive `<ID Dysku>`; v26 w koszu.
 
 RPGSystem: **5765/6742** (missing 977, od 18971; zrzut
 `rpg_work_au.txt` do wygenerowania). Nowy kanon: Garbarz (Tanner),
@@ -1525,7 +1557,7 @@ wyrzutu, Certyfikat Autentyczności, Prestiżowy Tier, skórownicy,
 Izba Cięcia, garbarnia, Cichy Deathmatch, „kłutki-kłucie”, „Zakres”
 — język systemowy B3 CAPS→PL CAPS.
 
-## E-080…E-084 · 2026-12-01 · Fala 4 finał: RPGSystem parts_127…130 KOMPLETNY (18971–19405) + resztki PV/StoryTheater — patch v28
+## E-080…E-084 · 2026-11-30 (pierwotnie błędnie 2026-12-01) · Fala 4 finał: RPGSystem parts_127…130 KOMPLETNY (18971–19405) + resztki PV/StoryTheater — patch v28
 
 Cztery chunki + sprzątanie w jednej turze; sandbox restart ×1 (recovery
 fetch+reset --hard origin skuteczna):
@@ -1576,4 +1608,1230 @@ parts_129).
 **Patch v28:** 7 695 807 B, SHA-256
 `3607a0bef899c4d08ee07c8277de065ed7e3b0a4708bb72b0d71b3e7c1da77ff`;
 2424 JSON (1892 zm.), **114 977/193 311 liści = 59,48%**, 0 diagnostyki;
-Drive `1vf7BIr2ExkV57nQvyAR0OCyCG06momtO`; v27 w koszu.
+Drive `<ID Dysku>`; v27 w koszu.
+
+## E-085 · 2026-11-30 · Audyt PR #3 i dokumentacji (stan po scaleniu `3f937e4`)
+
+**Wejście:** `main` = `3f937e4` (scalenie PR #3 jako jeden commit, 359 commitów
+gałęzi, 3 387 plików, +2 881 862 / −126 872 linii). **Metoda:** kontrole z
+`ENVIRONMENT.md`, odtworzenie paczki i Czytanek PL z repozytorium, porównanie
+magazynu z rejestrem zwrotek, przegląd dokumentów wobec `D-01`…`D-12`.
+
+**Wyniki pozytywne:** CI zielone (Ubuntu/Windows × 3.11/3.12), lokalnie
+`check_repository` OK, testy `76/76`; `build_lang.py` odtwarza patch v28 bajt
+w bajt (`3607a0be…`, 7 695 807 B, 114 977/193 311 liści); 5 z 6 serii Czytanek
+PL odtwarza się bez różnic; Hangul w PL tylko w 3 uprawnionych wpisach.
+
+**Uchybienia (naprawione w E-086…E-089):**
+1. ~28 465 wpisów AI w rodzinach, które `D-11` rezerwuje dla Tłumacza (fala 4 —
+   polecenia właściciela zapisane wyłącznie w `local/fala4/RESUME.md`), bez
+   decyzji w `DECYZJE.md` i bez korekty `AGENTS.md`/`PLAN_TLUMACZENIA_AI.md`.
+2. 44 identyfikatory prywatnych plików Dysku w publicznych dokumentach.
+3. Brak wpisów E-028…E-036 w dzienniku; brak zwrotek P51–P58 w repozytorium;
+   od P59 źródła AI w niejednolitym układzie, a fala 4 i poprawki zapisywały
+   magazyn bezpośrednio (`TranslationStore.set_leaf`) z pominięciem importera
+   — w tym 2 832 wpisy z dosłownym `\n` (dwa znaki) zamiast łamania wiersza
+   oraz `tlumaczenie/MANIFEST.json` bez buildu (`steam_buildid: null`).
+4. Daty `2026-12-01` w dzienniku/STATUS/RESUME (commity z 29–30.11).
+5. Nieaktualne `STATUS.md`, `README.md`, `ENVIRONMENT.md`, `WORKFLOW.md`,
+   `PLAN_TLUMACZENIA_AI.md` (bramka startowa, liczby, brak 6 narzędzi).
+6. `czytanki/plik_ID_PL/` nieaktualny wobec magazynu (12 plików).
+7. Opis PR #3 kończy się na E-014; `local/fala4/scope.json` = 97% limitu pliku;
+   Czytanki PL bez jednego polecenia budującego z repozytorium.
+
+## E-086 · 2026-11-30 · Magazyn: StaticData do najnowszej wersji i jedna procedura AI (rejestr zwrotek, `R01`)
+
+- **StaticData:** `tools/import_data.py --static-data` z lustra OpenLethe
+  `281f0bf9` (2026-11-27, „update resources”) zamiast `8f24cba5` (dane
+  2026-11-12). Sprawdzenie buildu: wszystkie 52 pliki `Localize/en`
+  zmienione w tym commicie są identyczne (JSON) z naszym `index/localize/en`
+  = **ten sam build Steam `26917622`** — StaticData i Localize są wreszcie z
+  jednego buildu. Zmiany: 20 plików (m.in. `personality`, `skill`,
+  `passive`, `battle-story`, `storytheater-personality`): tabele dla
+  Tożsamości `10117` (Yi Sang) i `11217` (Gregor) z łatki 2026-11-26.
+  `story_index.py`: obie historie przypisane z danych zamiast reguły nazw.
+  Tabele `storytheater-dantenote` i `…-detail` dograno w E-026 z pominięciem
+  importera (brak w `MANIFEST.json`) — są teraz w `STATIC_TABLES` (17 tabel,
+  1 348 plików), a test pilnuje zgodności `index/` z manifestem.
+  Nowszego buildu gry niż `26917622` brak (Dysk: brak nowszego `LCB_DANE_*`;
+  lustro TW `story-data` 2026-11-26 = ten sam dzień).
+- **Rejestr zwrotek:** `zwrotki/REJESTR.json` (kolejność: `P01-P50` AI,
+  `LC_PL1`…`LC_PL4` Tłumacz, `R01`, `K01` AI) + `tools/rebuild_store.py`
+  (`--write` odtwarza `tlumaczenie/` kanonicznym importerem, `--check`
+  porównuje bajt w bajt; krok CI na Ubuntu i Windows; importer zapisuje LF
+  niezależnie od systemu).
+- **Odtworzenie:** sama sekwencja `P01`–`P50` + `LC_PL1`–`4` daje 11 934
+  wpisy Tłumacza (100% zgodne z magazynem) i 35 096 wpisów AI; **60 687
+  wpisów AI nie miało żadnej zwrotki** (P51–P87, fala 4), 19 kolejnych
+  różniło się od swoich zwrotek (korekta E-031 „Kierownik”).
+- **`R01`** = `tools/export_zwrotka_ai.py --tryb ai --bazowy <odtworzenie>`
+  na stanie `3f937e4`: 42 pliki w formacie widoków, **39 889 elementów /
+  60 704 adresy**; import przez `--ai`: 0 błędów, 0 ostrzeżeń (wszystkie
+  bramki: adresy, źródło, tokeny, Hangul).
+- **Normalizacja przez importer (jedyne różnice treści wobec v28):**
+  2 828 wpisów AI miało dosłowne `\n` (dwa znaki) zamiast łamania wiersza
+  (EN/KR i wszystkie wpisy z importera mają prawdziwe łamania — notatka
+  „literal `\n`” z RESUME była obejściem skryptów fali 4) → prawdziwe
+  łamania; 9 wpisów bez spacji na brzegach; 2 puste wpisy dla nieużywanych
+  tekstów KR `[미사용]` (`rpg-loc-dialogue-theater-b/c.json`, brak EN) nie są
+  przekładem i odpadły — paczka ma 2 422 zamiast 2 424 plików.
+  `tlumaczenie/MANIFEST.json` ma znów build, źródło i SHA-256 Localize
+  (wcześniej `null` — zapis spoza importera).
+- **Wycofane:** skrypty zapisujące magazyn z pominięciem importera
+  (`local/pipeline/fala4_apply.py`, `…_kierownik_apply.py`,
+  `…_names_apply.py`, `…_p84_apply.py`, `…_pv_apply.py`,
+  `skills_batch_apply.py`, `tr_dante/dante_notes_apply.py`) i pochodny
+  `local/fala4/scope.json` (10,1 MB = 97% limitu pliku); `local/README.md`
+  opisuje katalog jako archiwum. Decyzja: **D-13**.
+
+## E-087 · 2026-11-30 · Etykiety kwestii AI według kanonu Tłumacza (`K01`)
+
+Fala 4 nadała etykietom typów kwestii (`PersonalityVoiceDlg/*.desc`) własne
+nazwy, sprzeczne z etykietami Tłumacza z `LC_PL1`–`4` dla **tego samego KR**
+(np. `인격 획득`: AI „Zdobyto Tożsamość” vs Tłumacz „Pozyskanie Tożsamości”;
+`인격 편성`: „Wtrącenie” vs „Wybór do składu”; `흐트러질 시 대사`:
+„Pochwianie” vs „Przełamanie”; „Rozmowa #1” vs „Rozmowa 1”; „Rozmowa po
+Synchronizacji #1” vs „Rozmowa po synchronizacji 1”). Korekta procedurą
+D-13: eksport `--tryb ai --pliki '*Voice*'`, zamiana `PL:` na etykietę
+Tłumacza o identycznym KR (warianty numerowane = etykieta + numer;
+`본인 사망 시` → „Własna śmierć”), zwrotka **`K01`: 1 066 elementów** w 73
+plikach. Etykiety E.G.O (`EGOVoiceDig`) bez odpowiednika u Tłumacza — bez
+zmian. Plik ID PL ma teraz jednolite etykiety (0 × „Uptie”, „Wysłanie”,
+„Pozyskanie Persony”).
+
+## E-088 · 2026-11-30 · Czytanki jednym poleceniem i Czytanki v18
+
+- `tools/build_czytanki.py`: buduje paczkę z repozytorium, snapshot w
+  ignorowanym `build/czytanki/` (koniec z ręcznym `local/cz_snapshot`),
+  uruchamia 6 builderów PL z jawnymi argumentami; `--jezyki en kr` dla
+  fabuły i pliku ID EN/KR; `--zip` pakuje serie PL deterministycznie.
+  `build_deployments.py` domyślnie czyta ten snapshot.
+- **Angielskie etykiety w Czytankach PL:** `build_profiles.py` i
+  `build_deployments.py` brały etykiety odporności z listy EN („Fatal”,
+  „Endured”, „Normal”), a plik ID miał wiersz „Progi Stagger”. Etykiety
+  pochodzą teraz z `ResistText` gry w języku Czytanki (PL: Zabójcza / Słaba /
+  Zwykła / Odporna / Nieskut. / Niewrażl.; EN bez zmian poza „Endure” jak w
+  grze), wiersz = „Progi Oszołomienia (HP)” (słownik: 흐트러짐 = Oszołomienie).
+  5 tekstów AI z „Fatal” w treści poprawiła zwrotka **`K02`** (7 adresów,
+  procedura D-13). W seriach PL 0 × „Fatal/Endured/Stagger” (poza
+  nieprzetłumaczoną fabułą Canto IV — zakres Tłumacza).
+- Zmiany treści: `plik_ID_PL` (12 plików — był nieaktualny wobec magazynu,
+  audyt E-085; plus `K01` i nowe Tożsamości `10117`/`11217`), `plik_ID_EN/KR`
+  (nowe Tożsamości w 2 plikach, etykiety odporności we wszystkich 12),
+  `deployment_PL` (31 plików: etykiety odporności, nowe StaticData),
+  `plik_META_PL` (spis, `K02`). `fabula_PL`, `plik_EGO_PL`, `historie_ID_PL` bez
+  zmian.
+- **Czytanki v18:** `dist/LCB_Czytanki_PL_2026-11-30_v18.zip` = **112 plików
+  MD** (6 serii), 3 047 459 B, SHA-256
+  `fc69e5551cd2a5acb984a34eab16ddcd7af1a27592cc7f7669111e22dbb6382e`.
+
+## E-089 · 2026-11-30 · Patch v29 i dokumentacja po audycie
+
+- **Patch v29:** `dist/LCB_PL_Polski_26917622.zip` = 7 692 003 B, SHA-256
+  `b27447b98fe70f1479ffc6bff333d634341523a9023d06a8a0f9c571938c3fe6`;
+  2 422 JSON (1 890 zmodyfikowanych), **114 975 / 193 309 liści = 59,48%**,
+  0 znaczników diagnostycznych. Porównanie liść po liściu z v28 (odbudowanym
+  z `3f937e4` bajt w bajt): 2 840 zmian łamań/spacji (E-086), 1 066 etykiet
+  (E-087), 7 adresów `K02`, 2 nieużywane pliki KR mniej; nic więcej.
+- **Magazyn:** 11 934 wpisy Tłumacza, 95 781 AI, 1 552 pliki; zgodny z
+  rejestrem `P01-P50` → `LC_PL1`–`4` → `R01` → `K01` → `K02`
+  (`rebuild_store.py --check`).
+- **Znana luka (następna paczka AI, nie korekta):** ok. 7 100 wpisów AI ma PL
+  identyczne z EN; większość to nazwy własne i kody zgodne ze słownikiem, ale
+  nazwy pasywek przeciwników i Anomalii (`Passives_Enemy` 308,
+  `Passives_Abnormality*` ~1 060, np. „Injured Augmentation” = 부상당한 강화
+  육체) zostały 1:1 po angielsku wbrew lekcji 31 — 646 takich nazw widać w
+  deploymentach PL. Do przełożenia jako paczka `B01` (D-13,
+  `export_zwrotka_ai.py --tryb ai --pliki 'Passives_*'`).
+- **Dokumentacja:** D-13 i `O-08` w `DECYZJE.md` (zakres fali 4, zakaz fabuły
+  Canto V+, otwarte odzywki po Canto V), D-11 bez nieaktualnej bramki;
+  `AGENTS.md`, `PLAN_TLUMACZENIA_AI.md` (sekcja „Jedna procedura”),
+  `WORKFLOW.md` (pełna tabela narzędzi + procedura), `ENVIRONMENT.md`
+  (katalogi zgodne z D-12, kontrola `rebuild_store`), `CZYTANKI.md` (6 serii,
+  jedno polecenie), `README.md`, `STATUS.md` od nowa; wpis E-028…E-036
+  odtworzony; daty „2026-12-01” → 2026-11-30; 44 identyfikatory Dysku
+  usunięte z dokumentów (pozostają w historii Git sprzed tego PR).
+- **Testy:** 84/84 (nowe: `tests/test_store_registry.py` — eksport/import,
+  normalizacja `\n`, kolejność i priorytet Tłumacza w rejestrze, wykrycie
+  zapisu z pominięciem importera, walidacja rejestru; dokumentacja: każde
+  `tools/*.py` w tabeli WORKFLOW, brak identyfikatorów Dysku; `index/`
+  zgodny z manifestem). Lekcja 32 w `LESSONS.md`.
+
+## E-090 · 2026-11-30 · Nomenklatura Tłumacza ze `stan_pracy.zip` w magazynie AI i słowniku
+
+Zadanie właściciela: archiwum robocze Tłumacza (`stan_pracy.zip` — glosariusz
+`work/glossary_pl.tsv`, `work/research/terminologia.md`, surowe przekłady
+`work/tr/`) ma poprawić wszystkie słowniki agentów AI i przekłady AI w
+magazynie („Tłumacz ma zawsze rację i pierwszeństwo”). Archiwum leży w
+ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
+
+- **`K03` — nazwy R1 Tłumacza (882 adresy):** `work/tr` to przekłady na
+  pakiecie v2 (E-008, odtworzonym bajt w bajt z `3d79dc27`); nowe narzędzie
+  `tools/zwrotka_ze_stanu_pracy.py` wpisuje `@N` do kopii pakietu, importuje
+  je `--ai` do kopii magazynu i eksportuje różnicę jako zwrotkę. Zakres:
+  nazwy Tożsamości, E.G.O, umiejętności i pasywek (`Skills_Ego_Personality`
+  343, `Personalities` 194, `Skills_Ego` 135, `Passives` 89, `Egos` 84,
+  `Passive` 32, inne 5). 2 ostrzeżenia importera (Gregor_a 153 > 40 znaków;
+  `StageChapterText` 1110 — zmienione źródło). Wpisy mają `origin: ai`, bo
+  to wersja robocza Tłumacza, nie dostawa `LC_PL*` — dostawa ją zastąpi.
+- **`K04` — przecieki etykiet (1 587 adresów):** rekonstrukcja `R01`
+  zostawiła na początku tekstów etykiety pakietu („— nazwa] ”, „— opis] ”,
+  „(ulepszenie N) — moneta N, efekt N — opis] ”), widoczne w grze.
+  `tools/korekta_ai.py artefakty` je usuwa (pozostałe 83 z 1 670 wykrytych
+  pokrywał już `K03`).
+- **`K05` — terminy Tłumacza (3 549 adresów):** `tools/korekta_ai.py
+  terminy` — reguły z zakresem KR/EN i wyjątkami: Stagger 흐트러짐 →
+  Przełamanie (1 965 podstawień; „Oszołomiony Strażnik” 어지러운 i 기절
+  bez zmian), Zniekształcenie, Przygnębienie (bez „Posępny Jęk”, „Posępna
+  Chmura”), Zazdrość, Wskaziciel, Mephistopheles/Mefi (r. męski),
+  Kierownik (bez „Menedżer Piętra”/„Menedżerka Marki”), Grzesznik, Fikser,
+  Barwny Fikser, Anomalia, Tożsamość, Lochy Lustra, lustrzane światy,
+  Lustrzana Kolej Refrakcyjna, Interpretacja Anomalii / Interpretacja E.G.O,
+  Loch Wydobywczy nici, Don Quixote i inne imiona nieodmienne, Hell’s
+  Chicken, Ekipa Tieqiu / Gang Tingtang, tytuły Canto IV–X i Intervallo
+  (np. Przebudzona, Uznana za zło, Poświęcić ciało, by zmiażdżyć kości), oraz
+  208 nazw o KR identycznym z adresami `K03` (Bufs/BattleKeywords/
+  Passives_Abnormality; pominięte etykiety „Start”, „Słaba”, „Obżar.”, pliki
+  `ResistText`, `FormationNameFilterUI`, `BattleUIText`, `LimtochessUI`).
+- **Kontrola:** 0 zmienionych wpisów Tłumacza (porównanie wpis po wpisie z
+  `HEAD`: 5 911 zmian, wszystkie `origin: ai`); `rebuild_store.py --check`
+  zgodny bajt w bajt. Po korekcie w AI zostało 15 → 0 form „Oszołom-” w
+  kontekście 흐트러짐, 0 × „Kolej Załamania”, „Splot Nici”, „Mefistofeles”,
+  „Don Kichot”, „Kierownik Wykonawczy”, „Piekielny Kurczak”.
+- **Słownik `paczki_ai/SLOWNIK_TERMINOW.md`:** §1–§3 przepisane wg glosariusza
+  Tłumacza; nowa tabela „Formy wycofane → forma Tłumacza”; §2 z Dantem
+  (r. męski), Charon/Yuri/Kromer/Hermann (kobiety, nieodmienne),
+  Sonya/Effie (mężczyźni), Mefi. Dziennik paczek (§4+) zostaje jako historia z
+  adnotacją, że obowiązuje tabela form wycofanych.
+- **Czytanki (treść etykiet, nie układ):** `build_profiles.py` „Progi
+  Przełamania (HP)”, `build_deployments.py` „Canto VII: Przebudzona”,
+  „Hell’s Chicken”, `build_meta.py` „Lochy Lustra”.
+- **Otwarte (do decyzji Tłumacza, nie zmieniane):** 도감 „Kompendium” vs
+  „dziennik obserwacji” w UI, „Erozja” (5) vs Korozja, Jurodiwi, ok. 1 370
+  angielskich nazw pasywek przeciwników (luka `B01`).
+
+## E-091 — `B01`: nazwy i opisy pasywek przeciwników po polsku (2026-11-30)
+
+- **Problem (uwaga właściciela):** fala 4 zostawiła w `Passive*` 1 477 wpisów
+  AI 1:1 po angielsku (PL = EN; nazwy i opisy pasywek przeciwników i
+  Anomalii, widoczne w grze i w deploymentach Czytanek). „To przeoczenie —
+  przetłumacz.”
+- **Tabela `paczki_ai/B01_nazwy_pasywek.tsv` (1 086 par KR+EN):** 4 źródła
+  w kolejności pierwszeństwa — glosariusz Tłumacza (`glossary_pl.tsv`: 살수 →
+  Salsu, 혈찬 → Krwawa Uczta, HP탄 → Pociski HP…), istniejący PL tego samego KR
+  w magazynie (forma większościowa, 20 poprawionych ręcznie: np. Pobladnienie,
+  Łowca Krwiożerców, Wymiarowe Ostrze Demonów), nowy przekład AI (981 par,
+  w tym opisy wielowierszowe) oraz 71 par świadomie 1:1: nazwy obce (Le
+  Fauvisme…, La Spada di Palermo, Hora de Fiesta, Unctio Extrema,
+  Sacramentum Paenitentiae, Anatman, Nirmāna, Bhaishajya, Kokuuntō),
+  placeholdery „NOT FOR DISPLAY”, nazwy identyczne po polsku (Gambit,
+  Generator, Dullahan). Żartobliwe napisy deweloperskie („NOTHING TO SEE
+  HERE”, „THREE WISE TEXTS”) przełożone, bo gra może je wyświetlić.
+  Ucięte nazwy (zakłócenia „...rity”, „Bod... ...st”) odtworzone jako ucięte
+  polskie odpowiedniki. Terminy wg K05 (Przełamanie, Korozja E.G.O,
+  Krwiożerca, Wskaziciel, Ojciec Zastępczy Serdecznego Palca…).
+- **Narzędzie:** nowy tryb `tools/korekta_ai.py mapa --mapa <tsv>` — zmienia
+  wyłącznie wpisy `origin: ai` z PL = EN i identyczną parą KR+EN; wpisy
+  zwrotki `K03` chronione; testy `tests/test_korekta_ai.py` (+3).
+- **Wynik:** zwrotka `zwrotki/ai/B01_nazwy_pasywek` — 1 568 adresów w 9
+  rodzinach plików (`Passives`/`Passive` oraz te same nazwy w `Skills`,
+  `Enemies`, `BattleSpeechBubbleDlg`, `RPGSystem`, `ScenarioModelCodes`,
+  `AbEvents`, `ActionEvents`), wpis w `REJESTR.json` po `K05`,
+  `rebuild_store.py --check` zgodny bajt w bajt; 0 zmienionych wpisów
+  Tłumacza; 0 zgubionych tagów/placeholderów/łamań wiersza. W `Passive*`
+  zostało 89 wpisów 1:1 (wyłącznie celowe, j.w.).
+- **Wydanie:** patch v31 (`7 691 352` B, SHA-256 `39634a9a…c774`; liczba
+  liści PL bez zmian — `114 975 / 193 309`, bo wpisy 1:1 liczyły się już jako
+  obecne), Czytanki v20 (112 MD; 38 plików z polskimi nazwami pasywek, głównie
+  deploymenty).
+- **Dalej (`B02`):** `Enemies` 581 wpisów / 360 par i `Skills*` 872 / 348
+  wciąż 1:1 po angielsku — ten sam tryb `mapa`. RPGSystem,
+  ScenarioModelCodes, Personalities i LobbyBGM 1:1 to w większości nazwy
+  własne / tytuły utworów (bez zmian).
+
+## E-092 — `B02`: nazwy i opisy przeciwników oraz umiejętności po polsku (2026-11-30)
+
+- **Problem:** po `B01` zostały 1:1 po angielsku (PL = EN) wpisy AI w
+  `Enemies*` (581 wpisów / 360 par KR+EN: nazwy i opisy przeciwników) oraz
+  `Skills*` (872 wpisy / 348 par: nazwy umiejętności, `abName`, opisy).
+- **Tabela `paczki_ai/B02_przeciwnicy_umiejetnosci.tsv` (706 par KR+EN, 533
+  z PL ≠ EN):** glosariusz Tłumacza (20 par; np. 질투 죄종 → **Peccatula
+  Zazdrości** — l.mn. jak w glosariuszu, także „Peccatula Lenistwa?”…),
+  istniejący PL tego samego KR (109 par, 32 poprawione ręcznie) i nowy
+  przekład AI (577 par). Świadomie 1:1: nazwy francuskie/włoskie/hiszpańskie/
+  sanskryckie, imiona, onomatopeje oraz „Maximized Reversed Arcana Slave -
+  Erasure of Hatred” (wybór samego Tłumacza w `work/tr`). Formy Tłumacza:
+  거미집 엄지/중지/약지/검지/소지 아비 → **Piastun z Kciuka / ze Środkowego
+  Palca / z Serdecznego Palca / ze Wskaziciela / z Małego Palca** (dawniej
+  „Ojciec Zastępczy…”), 가시 올가미 → **Kolczasta Pętla**, 봉이 → **Bongi**
+  (np. „Ogromny Bongi”, „Bongistraż”).
+- **Wynik:** zwrotka `zwrotki/ai/B02_przeciwnicy_umiejetnosci` — 1 199
+  adresów w 9 rodzinach (`Enemies`, `Skills`, `Passives`, `AbEvents`,
+  `AbnormalityGuides`, `ActionEvents`, `BattleSpeechBubbleDlg`, `RPGSystem`,
+  `ScenarioModelCodes`), tryb `tools/korekta_ai.py mapa`, wpis w
+  `REJESTR.json` po `B01`; 0 wpisów Tłumacza zmienionych; parzystość tagów i
+  łamań wiersza zachowana. Po angielsku zostały celowo: `Enemies` 63,
+  `Skills*` 553 (w tym 132 tagi `[SuperCoin]<style…>` bez treści do
+  przekładu), `Passive*` 89.
+
+## E-093 — `K06`: formy Tłumacza z `K03` w pozostałych tekstach AI (2026-11-30)
+
+- **Problem:** `K03` ustawił nazwy R1 Tłumacza tylko w wpisach z identycznym
+  KR (nazwy E.G.O, tytuły Tożsamości). W opisach, misjach, bannerach i
+  warunkach zdobycia zostały stare formy AI (Dom Pajęczyn, Ojciec
+  Środkowego, Walka Projekcyjna, Magiczna Amunicja, Czerwone Oko, Telepole…),
+  a 1 501 wpisów AI zaczynało się przeciekiem etykiety pakietu
+  (`— opis skrócony] ` 1 118, `— tekst] ` 370, `— podsumowanie] `,
+  `— tekst klimatyczny] `, `— tytuł] `, `— nazwa Anomalii] `), którego K04 nie
+  objął.
+- **Narzędzie:** nowy tryb `tools/korekta_ai.py podmiany --podmiany <tsv>` —
+  jawna tabela reguł (zakres KR / wzorzec / zamiana / uwaga): zakres `*`,
+  „KR zawiera” albo `=KR` (dokładnie). Działa tylko na `origin: ai`, adresy
+  `K03` chronione; testy `tests/test_korekta_ai.py` (+3, razem 97).
+- **Tabela `paczki_ai/K06_nazwy_tlumacza_w_tekstach.tsv` (498 reguł):**
+  przecieki etykiet; 370 warunków zdobycia Tożsamości odtworzonych z tytułów
+  `Personalities` (formy Tłumacza): „Zdobądź Tożsamość {tytuł} {imię}”,
+  „Doprowadź Tożsamość {tytuł} {imię} do 3. stopnia Synchronizacji” (동기화 =
+  synchronizacja wg glosariusza; dawniej „Doprowadź Ród Ostrza Zabójca Yi Sang
+  do 3. etapu Uptie”); 25 tytułów Tożsamości z `K03` w innych tekstach;
+  Dom Pająków (거미집) oraz 아비/제자 z palcami w odmianie (Piastuna,
+  Piastunowi, Ucznia z…); nazwy E.G.O i statusy z odmianą i składnią
+  (Kolczastym Lasso → Kolczastą Pętlą, Czerwonego Oka → Czerwonych Oczu,
+  Nie zniszczono Słupa Telegraficznego, „dodany zostanie Bój odbić” — także
+  lustrzane „][ćibdo jóB”), 봉이 → Bongi. Pokuta → Skrucha tylko przy 적안
+  (Tłumacz: 적안・참회 → Czerwone Oczy i Skrucha; „Pokuta Queequega”
+  zostaje). Świadomie pominięte fałszywe trafienia skanu: 시작 (Starcie),
+  탐식, 약점, 응원, 탄산 음료 (≠ 소다 Oranżada).
+- **Wynik:** zwrotka `zwrotki/ai/K06_nazwy_tlumacza_w_tekstach` — 1 937
+  adresów w 35 rodzinach (1 128 samych przecieków, 370 warunków zdobycia,
+  439 nazw), wpis w `REJESTR.json` po `B02`; `rebuild_store.py --check`
+  zgodny bajt w bajt; 0 wpisów Tłumacza zmienionych; 0 przecieków
+  w magazynie; łamania wiersza zachowane. Wszystkie wpisy zostają
+  `origin: ai` — zwrotka Tłumacza je zastąpi.
+- **Wydanie (B02 + K06):** patch v32 (`7 691 908` B, SHA-256
+  `0be85988…82da`; `114 975 / 193 309` liści — bez zmian, bo zmieniły się
+  tylko teksty AI), Czytanki v21 (112 MD, 42 pliki zmienione;
+  SHA-256 `c3a2d632…5faa`).
+
+## E-094 · 2026-11-30 · Nadmiarowe „ w kwestiach komentatorów (BattleAnnouncerDlg) — patch v33
+
+- **Zgłoszenie właściciela (zrzuty z gry):** kwestie komentatorów w walce
+  zaczynają się od „ bez domknięcia, np. `Announcer_EpiSode_7`:
+  „- Trafienie krytyczne!⏎„- Ta bitwa prawie nasza, co?…”, `Announcer_Charon_3`:
+  „Pasażer przywalił im z kopyta.”. Ten błąd był już zgłaszany:
+  E-038/E-038b poprawiło wtedy tylko rodzinę `BattleSpeechBubbleDlg*`
+  (dymki postaci), a komentatorzy (`BattleAnnouncerDlg/`, fala 4, same wpisy
+  AI) zostali bez zmian. Przyczyna: poprawka trafiła do niewłaściwej rodziny,
+  bo nie sprawdzono, który plik wyświetla zgłoszony tekst.
+- **Diagnoza:** `BattleAnnouncerDlg` ma 1 982 wpisy AI w 68 plikach; 805
+  wpisów w 30 plikach ma „ na początku linii (791 bez domykającego ”,
+  12 z linią w całości w „…”). KR/EN tych kwestii nie mają cudzysłowów
+  (apostrofy w EN to skróty „That's”), więc „ dopisało AI. Wyjątek to
+  `Announcer_Charon_3` „Dwa szczury na jednym kamieniu”: EN ma tam cudzysłów,
+  a AI podwoiło „„, więc zostaje jeden „…”.
+  Inne rodziny dialogów (`.dlg`, dymki, PV, kwestie E.G.O) mają 0 takich
+  wpisów. W opisach zostają poprawne „ cytatów wieloakapitowych i nazwy w
+  samouczkach („Starcie”).
+- **Narzędzie:** `tools/korekta_ai.py podmiany` ma nowy zakres reguły
+  `@<prefiks pliku logicznego>` (np. `@BattleAnnouncerDlg/`), bo dotąd zakres
+  działał tylko po KR. Dodane testy `tests/test_korekta_ai.py` (+2, razem 99).
+- **Tabela `paczki_ai/K07_cudzyslowy_komentatorow.tsv` (2 reguły):** linia
+  w całości w „…” traci oba cudzysłowy; początkowe „ (także podwójne) bez
+  domknięcia ” w tej samej linii zostaje usunięte. Słowa cytowane w środku
+  zdania („zaufaniem”, „Binah”, „instynkt”) zostają, a wszystkie pary są
+  domknięte. Zgodnie z decyzją E-038b dymki nie mają cudzysłowów.
+- **Wynik:** zwrotka `zwrotki/ai/K07_cudzyslowy_komentatorow`, 805 adresów,
+  wpis w `REJESTR.json` po `K06`; `rebuild_store.py --check` zgodny bajt
+  w bajt; 0 wpisów Tłumacza zmienionych; w `BattleAnnouncerDlg` 0 linii
+  zaczynających się od niedomkniętego „. Wpisy zostają `origin: ai`.
+- **Wydanie:** patch v33 (`7 691 492` B, SHA-256 `51d354e1…811b`;
+  `114 975 / 193 309` liści, bez zmian). Czytanki bez zmian (v21, ten sam
+  SHA-256 — komentatorów w nich nie ma).
+
+## E-095 · 2026-11-30 · Tutoriale lochu 1-11 w Czytance „Teksty z misji” — Czytanki v22
+
+- **Zgłoszenie właściciela:** w pierwszym lochu gra pokazuje teksty
+  tutoriala, których brakuje w `czytanki/plik_META_PL/01_teksty_z_misji_PL.md`,
+  np. „Pojawiła się nowa Anomalia. Sprawdźmy jej wpis w Kompendium
+  Anomalii.”, „W Kompendium Anomalii zapisywane są informacje…” oraz wcześniejsze
+  teksty o walkach z Anomaliami.
+- **Przyczyna:** `tools/build_meta.py` brał z `TutorialRenewalDesc` tylko id
+  `tuto_CC_SS_NN_NN`. Pominął w ten sposób 68 ze 198 wpisów (wszystkie miały
+  już przekład AI): 48 wpisów lochu 1-11 (42 teksty i 6 tytułów; grupy
+  `abbattle_01/02`, `snow_white_01–03`), 17 tytułów paneli `*_title` w
+  innych etapach, okienko
+  `tuto_00_02_03_05_popup_*` (Obliczanie Mocy Końcowej) i
+  `tuto_02_12_01_01_start`. W `TutorialPopUpDesc` brakowało 2 wpisów
+  (`tutorial_dungeon_formation_start_button`, `tutorial_dungeon_saveroom`).
+- **Indeks:** StaticData `battle-ab/abbattle1-1.json` wiąże tutoriale ze
+  spotkaniami w lochu przez `stageScriptList`. `TutorialRenewal_1_11_Peccatulum`
+  należy do walki `100101` (Spotkanie 1 · Peccatulum Obżarstwa), a
+  `TutorialRenewal_1_11_SnowWhite` do walki `100107` (Spotkanie 7 · Jabłko
+  Hebanowej Królowej). Numeracja jest taka sama jak w serii deploymentów.
+- **Zmiana:** `build_meta.py` przyjmuje każde id `tuto_CC_SS_…` w kolejności
+  z danych gry. Tytuły paneli są pogrubione przed swoim tekstem, a grupy
+  lochu mają podtytuły `#### Spotkanie N · <Anomalia>` z nazwą skryptu
+  (`TUTORIAL_GROUP_SCRIPT`). Okna pop-up idą w kolejności z gry (dawniej
+  alfabetycznie po treści). Wpisy bez sufiksu liczbowego trafiają do swojej
+  grupy, a powtórzenia są pomijane. Test
+  `tests/test_build_meta.py` (+1, razem 100).
+- **Wynik:** `01_teksty_z_misji_PL.md` ma 322 wpisy (dawniej 252), w tym nową
+  sekcję „Etap 1-11 · Filia D-02”. Przekład się nie zmienił, więc patch
+  zostaje w wersji v33. Czytanki v22: 112 MD, `3 049 125` B, SHA-256 `4bf81ea7…4921`.
+- **Poza zakresem (bez zmian):** `TutorialMainUIText`, `TutorialMirrorDungeon`,
+  starsze `TutorialDesc*`, `TutorialNewUpperSkillInfoUI`.
+
+## E-096 · 2026-11-30 · Punkty wyboru Anomalii w deploymentach; nazwy Anomalii po angielsku (K08, K09) — patch v34, Czytanki v23
+
+- **Zgłoszenie właściciela:** Jabłko Hebanowej Królowej ma fabularny „punkt
+  wyboru” („Serce porwane na tysiące strzępów musi…”), którego nie ma w
+  Czytankach. Ten tekst powinien być w karcie Anomalii w serii deploymentów.
+- **Źródło:** tekst pochodzi z `AbEvents` 800101 (`title` „백설선택지1”).
+  Każde wydarzenie ma pola `prevDesc` (zapowiedź), `eventDesc`,
+  `behaveDesc` (kto się podejmie) oraz `successDesc[]` i `failureDesc[]`, a
+  komunikaty wyniku są w `AbEventsResultLog*` (`800101_whitesnow_success_1_1`).
+  Indeksem jest StaticData: `abnormalityEventList` wiersza walki. Walka
+  `100107` (loch 1-11, Spotkanie 7) ma `[800101, 800105]`. Łącznie 38
+  wierszy walk odwołuje się do 63 wydarzeń, z czego 44 mają tekst. 800102 i
+  800104 nie mają wiersza walki, a ich zapowiedź to koreański zaślepek, więc
+  to wycięte wydarzenia.
+- **Zmiana:** `tools/build_deployments.py` (`_unit_events`,
+  `_ab_event_maps`, `_render_events`) dodaje pod opisem Anomalii sekcję
+  „Punkty wyboru (wydarzenia wyboru)”. Wydarzenie trafia do jednostki
+  `id // 100` (`800101` → `8001`) lub `// 10000` (`12880101` → `1288`),
+  a gdy jej nie ma w walce, do pierwszej Anomalii tej walki. `0` w tekście
+  to ‹imię› Grzesznika, a w komunikatach wyniku ‹…› (nazwa stanu lub części).
+  Komunikaty z niewypełnionymi zmiennymi i powtórzenia są pomijane. Tytuły są
+  ukryte, gdy to robocza etykieta KR, CamelCase albo nazwa karty. Nowe testy
+  `tests/test_build_deployments_events.py` (+4, razem 104). Sekcja pojawia
+  się w 28 kartach w 10 plikach (44 wydarzenia).
+- **Przy okazji (zasada: angielskie resztki to przeoczenie):** tytuły
+  wydarzeń i nazwy w Kompendium Anomalii zostały po angielsku.
+  - `K08` (`paczki_ai/K08_nazwy_anomalii_po_angielsku.tsv`, tryb `mapa`, 37
+    par KR+EN): 116 wpisów AI (`AbnormalityGuides*` 93, `AbEvents*` 18,
+    `ActionEvents` 5) dostało nazwę tej samej pary z `Enemies*`, np. So That
+    No One Will Cry → By Nikt Nie Płakał, Faelantern → Wróżkowa Latarnia,
+    Core → Główne Ciało, Ebony Queen's Apple → Jabłko Hebanowej Królowej.
+    Poprawki: 여우비 = Ślepy Deszcz (glosariusz Tłumacza; w `Enemies` jest
+    jeszcze „Mżawka”), „Który Zaprzecza Wszystkiemu” zamiast błędnego
+    „Wszystku”. Pary 몸통, 왼팔 i 오른팔 mają sprzeczne formy, więc są pominięte.
+  - `K09` (`paczki_ai/K09_komunikat_wyniku_talizmany.tsv`, tryb `podmiany`):
+    komunikat 804701 brzmi teraz „By Nikt Nie Płakał zyskuje 5 Ponownie
+    Naklejonych Talizmanów Klątwy” (status według `Bufs`).
+  - Oba pakiety zostają `origin: ai`, a `rebuild_store.py --check` jest
+    zgodny bajt w bajt.
+  - Do dalszej korekty zostają angielskie nazwy własne w dłuższych tekstach
+    `AbEvents*`/`AbEventsResultLog*`: Blade Lineage, Ardor Blossom Moth,
+    Butterfly of Entangled Lives, pasywki Distorted Hohenheim, Harmony Guitar.
+- **Wydanie:** patch v34 (`7 691 419` B, SHA-256 `dacfa3a5…bfa9`;
+  `114 975 / 193 309` liści). Czytanki v23 (112 MD, `3 073 295` B,
+  SHA-256 `c1e6e30d…9afd`).
+
+## E-097 · 2026-11-30 · Angielskie nazwy własne w tekstach AI; Mżawka → Ślepy Deszcz (K10) — patch v35, Czytanki v24
+
+- **Polecenie właściciela** (odpowiedź na pytanie z E-096): „zajmij się jednym
+  i drugim. Nie poprawiaj tylko tego, co już przełożył Tłumacz”. Chodziło o
+  dwie rzeczy. Pierwsza to „Mżawka” w nazwie przeciwnika, która ma brzmieć
+  „Ślepy Deszcz”. Druga to angielskie nazwy własne w dłuższych tekstach
+  `AbEvents*`/`AbEventsResultLog*` i tych samych nazwach w innych plikach.
+- **Zakres:** skan magazynu (wpisy AI, w których PL zawiera angielską nazwę
+  własną z EN). Żadna ze znalezionych nazw nie występuje we wpisie Tłumacza.
+  `korekta_ai.py` i tak czyta wyłącznie wpisy `origin: ai`. Kontrola po
+  `rebuild_store --write`: 203 zmienione wpisy, wszystkie AI→AI, 0 wpisów
+  Tłumacza.
+- **Formy** (z SLOWNIK §1, glosariusza Tłumacza albo istniejącej nazwy AI tej
+  samej pary KR w `Enemies`/`Passives`/`Skills`):
+  - 검계 Blade Lineage → **Ród Ostrza** („z Rodu Ostrza”, „wojna z Rodem
+    Ostrza”, „Tacy właśnie są członkowie Rodu Ostrza”, kwestie „Outis/Sinclair
+    z Rodu Ostrza”); literówka „Ródu” poprawiona.
+  - 흑운회 Kurokumo Clan → **Klan Kurokumo** („groźby Klanu Kurokumo”,
+    „pozwolili Klanowi Kurokumo”, „na Juna, Kapitana Klanu Kurokumo”).
+  - 나생접 → **Motyl Splątanych Żywotów**. 18 opisów punktów wyboru
+    Refraction6 przepisano w całości: Pasyw „Przeszłość/Teraźniejszość/
+    Przyszłość”, Stan Przeszłości…, »Kalpāgni«, »Zgniot Złych«, »Krwisty
+    Kwiat«, Podpalenie, Siła i Licznik Oddechu. Warianty „Splątanego Żywotu”,
+    „Splątanych Życiów” i „Splecionych Żywotów” ujednolicone.
+  - 홍염나방 → **Ćma Szkarłatnego Płomienia** (np. „stłumić Ćmę…”, „skrzydeł
+    zbiegłej Ćmy…”).
+  - 시테러 Sea Terror → **Morski Koszmar** (lock krmap P37, większość magazynu;
+    „Postrach Mórz” i dawna uwaga „bez tłumaczenia” wycofane).
+  - 뒤틀린 호엔하임 → **Zniekształcony Hohenheim** i nazwy pasywek
+    (Adaptacja/Nieprzystosowanie, Mechanizm obronny/Nieudolny mechanizm
+    obronny, Efekt potwierdzenia/Zwątpienie w siebie) w komunikatach wyniku,
+    opcjach i opisach.
+  - Pozostałe nazwy:
+    - Peccatula/Peccatulum **Zazdrości**;
+    - **Wstrząsowa Stonoga** (5 tytułów i nazw w Kompendium oraz opis);
+    - **Fabryka Ulepszeń w Ruchu**;
+    - „Tożsamości z %Umiejętnością ataku o Afiniczności {0}/%” (8
+      komunikatów; również „Persony” → Tożsamości);
+    - **Gitara Harmonia**;
+    - **Bolus Mao**;
+    - „Zgniot Złych” w pasywkach.
+  - Mżawka → **Ślepy Deszcz** (`Enemies` 8043). Teraz wszystkie 22 wpisy
+    여우비 brzmią tak samo.
+- **Zostają 1:1:** imiona postaci, Kalpāgni, nazwy jednostek z kolaboracji
+  (Shell Sea Runner, Nethersea Founder), Battō Shisei. Zostaje też „Rend Space”,
+  bo tej umiejętności nie ma w magazynie.
+- **Pakiet:** `paczki_ai/K10_angielskie_nazwy_w_tekstach.tsv` (76 reguł
+  `podmiany`, odmiana według kontekstu). Zwrotka
+  `zwrotki/ai/K10_angielskie_nazwy_w_tekstach` (14 rodzin, 203 adresy)
+  zostaje `origin: ai`. `rebuild_store.py --check` jest zgodny bajt w bajt, a
+  SLOWNIK ma nowe wiersze w tabeli form wycofanych.
+- **Wydanie:**
+  - patch v35 (`7 691 501` B, SHA-256 `c0f44a5b…98c4`; `114 975 / 193 309`
+    liści — liczba bez zmian, bo zmienione wpisy już wcześniej różniły się od
+    EN);
+  - Czytanki v24 (112 MD, `3 073 265` B, SHA-256 `02db6130…2bb24`).
+
+## E-098 · 2026-11-30 · Nazwy ustalane z koreańskiego — zasady a/b/c (K11, D-14) — patch v36, Czytanki v25
+
+- **Polecenie właściciela** (odpowiedź na raport E-097): „We wszystkich
+  przytoczonych przez ciebie przykładach powinny zostać zachowane nadrzędne
+  zasady tłumaczenia: (a) tłumaczymy Z KOREAŃSKIEGO, nie angielskiego (b) jeśli
+  słowo koreańskie podaje zapis fonetyczny słowa angielskiego lub z innego
+  języka to w takiej formie je zostawiamy (c) jeśli słowo koreańskie
+  traktowane jest znaczeniowo, nie fonetycznie to tłumaczymy to na polski”.
+  Zapis jako `D-14`, w AGENTS.md, WORKFLOW.md i SLOWNIK.
+- **Błąd K10:** część form ustalono z EN, nie z KR (Morski Koszmar dla
+  fonetycznego 시테러; Gitara Harmonia; Kalpāgni i Battō Shisei z EN dla
+  znaczeniowych 겁화 i 발도 자세). Każdą nazwę z raportu E-097 i z audytu
+  Pielgrzymki sprawdzono w kolumnie KR.
+- **Pytanie do właściciela** (`ask_user`): 속성 → wybrany **Atrybut**
+  (zamiast kalki „Afiniczność”); zaakceptowane formy znaczeniowe poniżej.
+  „Grzech X” dla grzechów zostaje.
+- **Formy (b) — fonetyczne:** 시테러 → **Sea Terror** (l.mn. Sea Terrory,
+  Sea Terrorów; D. l.poj. nieodmienne: „Próbka Sea Terror”, „Asymilacja Sea
+  Terror”); 시본 → **Seaborn** (pasywka i słowo kluczowe „Zrodzony z Morza”);
+  하모니 → **Harmony**; 하모닉스 → **Harmonics**; 하모니 기타 → **Gitara
+  Harmony** (기타 to zwykłe zapożyczenie — jak 던전 → loch u Tłumacza);
+  Kumogiri i Hell’s Chicken bez zmian.
+- **Formy (c) — znaczeniowe:**
+  - 명흔 → **Piętno Morza Otchłani** (dawniej Piętno Głębin / Nethersea Brand);
+  - 고요함(대침묵) → **Wielka Cisza**;
+  - 조력자 → **Pomocnik**; moduły z KR: Jednostka Przetrwania w Terenie,
+    Moduł Pomocy Domowej, Firmware Zwiększania Ruchu, Zestaw do Usuwania Plam,
+    Zewnętrzne Urządzenie Wzmacniające (także opcje i wyniki zdarzenia 129702);
+  - 성도의 손 → **Dłoń Świętego** (zamiast Ręka Świętego / Hand of the Saint);
+  - 심상 던전 → **Loch Umysłu**; 거울 던전 po angielsku → **Lochy Lustra**;
+    공방 → **Warsztat** (lista broni warsztatowej z KR);
+  - 겁화 → **Ogień Kalpy**; 파사 → **Odparcie Zła**; 무상 → **Nietrwałość**;
+    낙뢰 → **Uderzenie Pioruna [落雷]** (było błędne „Robienie Zamieszania”);
+  - 발도 자세 → **Postawa Dobycia**; 발도술[쿠로쿠모] → **Sztuka Dobycia
+    [Kurokumo]**; 공간참 → **Cięcie Przestrzeni** (literówka „samoł”);
+  - 아비규환 → **Piekło na Ziemi** (jak u Tłumacza);
+  - 나생접::나비/고치 → **::Motyl** / **::Kokon**;
+  - wrogowie Pielgrzymki w opisach po polsku (Biegacz Wybrzeża, Ślizgacz
+    Morskiej Niziny, Założyciel/Wydzielacz Głębin, Żniwiarz Morskiej Niecki,
+    Wyznawca Głębin, Mayors, Tęskniący Dryf), pasywka „Fototaktyczny Pochód”,
+    umiejętność „Zanim dobroć, w którą wierzą, straci wartość.”, członkowie
+    Klanu Kurokumo w pasywkach Schema; 린수 → łuskozwierz;
+  - 강인환 → **Bolus Wytrwałości** (ujednolicone).
+- **Pakiet:** `paczki_ai/K11_zasady_kr_nazwy.tsv` (115 reguł `podmiany`,
+  baza bez K11), zwrotka `zwrotki/ai/K11_zasady_kr_nazwy` (25 rodzin, 262
+  adresy), `origin: ai`. Kontrola: 262 zmienione wpisy, wszystkie AI→AI, 0
+  wpisów Tłumacza; skan po zmianie — 0 resztek starych form.
+- **Do rozważenia później:** około stu cytowanych angielskich nazw
+  umiejętności i pasywek w opisach AI (np. „Cry of the Cocoon”, „Jeanne
+  Sartre, the Sartorial Tailor”) — ta sama zasada (a), osobna korekta.
+- **Wydanie:**
+  - patch v36 (`7 691 260` B, SHA-256 `c2f0fe3e…9d6a`; `114 975 / 193 309`
+    liści — bez zmian);
+  - Czytanki v25 (112 MD, `3 073 161` B, SHA-256 `7a882b55…51b8`).
+
+## E-099 · 2026-11-30 · Deploymenty: wszystkie walki lochów i karty zwykłych przeciwników; wydarzenia Anomalii jako sama narracja — Czytanki v26
+
+- **Polecenie właściciela:** „(1) Jestem w etapie 1-11 Canto I. Dungeon. Tam
+  jest wiele spotkań z walkami. Ale w pliku deplyment opisujesz tylko
+  anomalie. A tam jest też sporo walk ze zwykłymi przeciwnikami. Nie ma ani
+  ich Spotkań/fal ani opisów samych przeciwników i ich zdolności. (2)
+  Czytanka deployment. Events anomalii. Prosiłbym o: (a) usunięcie dopisków
+  czysto ID-technicznych […] (b) Usunięcie poprzedzania treści eventów
+  znakami „>” (c) usunięcie znaczników ‹imię› z treści eventów. Niech
+  zostanie Grzesznik, bez imienia. (d) całkowite usunięcie opisu efektów
+  sukcesu/porażki […]. Zostaw tylko narrację.”
+- **Przyczyna (1):** walki ze zwykłymi przeciwnikami w lochach są w tabeli
+  StaticData `battle-dungeon`, której nie było w `index/`; spotkania z
+  Anomaliami lochu 1-11 były dołączane po kotwicy skryptu
+  `TutorialRenewal_1_11`, a w pozostałych rozdziałach lądowały w pulach
+  „Spotkania z Anomalią” bez miejsca w lochu.
+- **Dane:** `import_data.py` importuje dodatkowo `battle-dungeon` (19
+  plików), `dungeon` (10) i `dungeonMap` (8) z tego samego lustra OpenLethe
+  `281f0bf9` (pozostałe tabele bajt w bajt bez zmian; MANIFEST uzupełniony).
+- **Lochy w deploymentach:** mapa `dungeonMap` (piętra → sektory → węzły);
+  węzły `battle`/`hard_battle` → `battle-dungeon`, `ab_battle`/
+  `hard_ab_battle`/`boss` → `battle-ab`. Etap lochu z `entranceStory`
+  `S<rozdział><nr>B` (1-11, 2-19, 3-22, 4-54, 5-39, 8-20), jedynego etapu części
+  pliku mapy (7-36) albo miejsca „…던전” w KR `StageNode` (5.5-12, 6.5-15);
+  lochy wydarzeń bez etapu (Hell’s Chicken, wersje trudne, Okresowe badania
+  LCB, Pielgrzymka, Pamięć doświadczeń) → blok z nazwą `DungeonName_Event`.
+  Każda walka: „Spotkanie N · Walka / Trudna walka / Walka z Anomalią /
+  Trudna walka z Anomalią / Walka z bossem (piętro, sektor; ścieżka i z n)”
+  + nazwa pomieszczenia (`DungeonNode*`) + fale; karty wszystkich
+  przeciwników lochu pod listą. Sektor o węzłach połączonych ze sobą
+  (Canto VII) to łańcuch, nie wybór. Razem 21 lochów, 275 walk: 105 zwykłych,
+  20 trudnych, 92 z Anomaliami, 13 trudnych z Anomaliami, 45 z bossami.
+  Wiersze `battle-ab` użyte na mapach znikają z pul „Spotkania z Anomalią”
+  (zostają tylko spoza map, np. 100112) i nie tworzą pseudo-etapów wydarzeń.
+  Kotwica `TutorialRenewal_1_11` w deploymentach zbędna (nadal używa jej
+  `build_meta.py` dla tutoriali).
+- **Wydarzenia Anomalii (2):** bez `*(AbEvents NNN)*`, eventDesc zwykłymi
+  akapitami (bez „>”), bez komunikatów `AbEventsResultLog` („*Efekt:*”);
+  zostają zapowiedź, narracja, pytanie wyboru i narracja sukcesu/porażki.
+  `{0}` → „Grzesznik” bez imienia: „Grzesznik {0}”/„Grzesznika {0}” → samo
+  słowo; samodzielne `{0}`/`[{0}]` odmieniane heurystycznie (mianownik po
+  granicy zdania, przecinku i spójniku; celownik po „ku” i czasownikach
+  dawania; miejscownik po „po/przy/o”; inaczej dopełniacz = biernik). Tylko
+  Czytanka — paczka do gry zachowuje `{0}`.
+- **Testy:** `tests/test_build_deployments_events.py` (+3: mapa lochu,
+  wyłączenie z pul, „Grzesznik” bez imienia; zaktualizowane oczekiwania
+  narracji) — razem 107.
+- **Wydanie:** Czytanki v26 (112 MD, `3 093 980` B, SHA-256
+  `52c1f0d6…3aff`); patch v36 bez zmian.
+
+## E-100 · 2026-11-30 · Deploymenty: wydarzenia fabularne lochów w miejscu na mapie — Czytanki v27
+
+- **Polecenie właściciela:** „Jestem na II poziomie dungeon 1-11. Doszedłem do
+  lokacji, gdzie Event nie jest powiązany z walką z anomalią tylko jest
+  elementem narracyjnym. Nie mam go nigdzie w Czytankach. Takie eventy
+  powinny być wplecione w deployment w miejscu gdzie występują.” (przykład:
+  „Grzebią w zwłokach, jakby czegoś szukali…” = wydarzenie 101001 „Ludzka
+  Ofiara”, 1-11, piętro 2, sektor 3).
+- **Przyczyna:** E-099 renderowało z map lochów tylko węzły walk; węzły
+  `event` pomijano (błędnie zakładając brak lokalizacji — teksty wydarzeń
+  z opcjami są w `ActionEvents*`, wydarzenia z testem monet w `AbEvents*`).
+- **Dane:** `import_data.py` importuje dodatkowo `abnormality-event` (logika
+  wydarzeń: opcje, `nextEventID`, `nextBattleID`) z tego samego lustra
+  OpenLethe `281f0bf9`; pozostałe tabele bez zmian, MANIFEST uzupełniony.
+- **Deploymenty:** węzły `event` w kolejności mapy (piętro, sektor, ścieżka)
+  jako „Wydarzenie · <nazwa>” z nazwą pomieszczenia; zapowiedź, opis,
+  „Wybór N” z narracją wyniku (kilka wyników = „Wynik 1/2…”), bez opisów
+  efektów (`messageDesc`), id i notatek z Hangul; `COIN_EVENT` jak punkty
+  wyboru Anomalii (z Sukces/Porażka — decyzja właściciela po E-099). Ciągi
+  dalsze (`nextEventID`) jako „— ciąg dalszy (po wyborze „…”)”; walki
+  uruchamiane wyborem (`nextBattleID`, np. 100112 po „Nie poświęcać osoby”)
+  z falami, przeciwnicy w kartach lochu, wiersze `battle-ab` (7) znikają z
+  pul „Spotkania z Anomalią”. Razem 124 węzły, 248 wydarzeń (149 z
+  wyborami, 99 z testem monet), 29 walk z wydarzeń; przy duplikatach id w
+  dwóch plikach — wiersz z pliku części mapy.
+- **Testy:** +1 (`test_dungeon_narrative_event_in_place`) — razem 108.
+- **Wydanie:** Czytanki v27 (112 MD, `3 207 596` B, SHA-256
+  `b63c14e4…f631`); patch v36 bez zmian.
+
+## E-101 · 2026-11-30 · Jurodiwi zamiast Yurodiviye (K12), koreańskie notatki z danych gry (B03, Czytanki) — patch v37, Czytanki v28
+
+- **Polecenie właściciela:** „Popraw to” — dwie uwagi zgłoszone po E-100:
+  „Yurodiviye” w tekście wydarzenia Intervallo IV przy „Jurodiwy” w nazwach
+  przeciwników; koreańskie notatki z danych gry w opisach przeciwników
+  Canto IV, IX i X.
+- **Jurodiwi (K12):** kanon Tłumacza (StoryData 2D306A/B, S203B, S216B, S217B,
+  `DanteNoteDetail_118`): organizacja 유로지비 = **Jurodiwi** (Jurodiwych,
+  Jurodiwym), członek = **Jurodiwy**. W tekstach AI zostały angielskie
+  Yurodiviye (19) i Yurodivy (14). Tabela `paczki_ai/K12_jurodiwi.tsv`
+  (12 reguł `podmiany` z odmianą: „od/do/w Jurodiwych”, „Tajna kryjówka
+  Jurodiwych”, „Kapitan Jurodiwych”, „Członek Jurodiwych”, „Jurodiwi z
+  Dystryktu 20”, „J-Jurodiwi Miasta, zjednoczcie się!”, „Jurodiwi nie mają
+  do stracenia nic prócz łańcuchów” (KR 유로지비가 … 잃을 것이라고는 사슬뿐),
+  „ludzie z Jurodiwych”; „Tożsamości/należy do Jurodiwi” → dopełniacz
+  „Jurodiwych”). Zwrotka `zwrotki/ai/K12_jurodiwi`: 28 adresów w 13 plikach,
+  wszystkie AI→AI, 0 wpisów Tłumacza; w magazynie 0 „Yurodiv” poza kluczami.
+  W Czytankach „Yurodiviye” zostaje tylko w nieprzetłumaczonych tekstach
+  (fallback EN): fabuła Intervallo IV i kwestie Tożsamości — dla Tłumacza.
+- **Notatki KR w opisach przeciwników (B03):** 4 teksty `Enemies-a1c10p2`
+  (EN = KR, gra pokazuje je po koreańsku) przełożone z KR: 4층 보스 = „Boss
+  4. piętra”, B3 보스 = „Boss piętra B3”, B2층 보스 = „Boss piętra B2”, 검은 실
+  괴물 부위 = „Część potwora Czarnej Nici” (jak nazwa „Czarna Nić Dawnego
+  Morza”). Zwrotka `zwrotki/ai/B03_opisy_przeciwnikow_z_kr` (7 adresów,
+  `export_zwrotka_ai.py --tryb puste`).
+- **Zaślepki pasywek (Czytanki):** „나오면 안되는 텍스트 (번역 x)” (tekst,
+  który nie powinien się pojawić — nie tłumaczyć; 804901/804902, Canto IV)
+  i „(미사용 패시브)” (nieużywana pasywka; 132217/132218, Canto IX) to
+  notatki twórców przy pasywkach, których gra nie pokazuje — nie tłumaczone,
+  `build_deployments.py` je pomija (`DEV_NOTE`). Deploymenty PL: 0 linii z
+  Hangul.
+- **Przynależność w pliku ID:** zamiast surowego kodu (`Yurodivy`, `L_Corp`)
+  nazwa z `UnitKeyword_<KOD>` (Jurodiwi, Stowarzyszenie Seven…); `L_CORP`
+  bez wpisu → „Korp. L”.
+- **Testy:** +1 (`test_dev_note_passives_hidden`) — razem 109.
+- **Wydanie:** patch v37 (`7 691 214` B, SHA-256 `5e343ab1…ba16`; `114 982 /
+  193 309` liści, +7 z B03); Czytanki v28 (112 MD, `3 206 977` B, SHA-256
+  `68aba946…a2fc`).
+
+## E-102 · 2026-11-30 · Wszystkie wydarzenia Anomalii w deploymentach (EVENT z ActionEvents) — Czytanki v29
+
+- **Zgłoszenie właściciela:** w Czytankach deploymentów nadal brak części
+  wydarzeń, np. Canto I, Kalendarz Zagłady: brak „Jest wiele sposobów, by
+  kogoś uspokoić,” i „By osłabić płomień, potrzeba zimnej wody.”.
+- **Przyczyna:** `abnormalityEventList` walki miesza dwa rodzaje wydarzeń.
+  `COIN_EVENT` (test monet) ma tekst w `AbEvents*`, ale `EVENT` (zwykły
+  wybór; typ w `abnormality-event`) ma tekst w `ActionEvents*`, a w
+  `AbEvents*` tylko zapowiedź `prevDesc`. Stary `_render_events` czytał
+  wyłącznie `AbEvents*` — z 800201/800203/800205 zostawała sama zapowiedź,
+  a ich ciągi dalsze (800202/800204) wychodziły jako osobne „Punkty wyboru”
+  bez kontekstu. Spośród 63 wydarzeń walk: 32 COIN (wiersze
+  `personalityEvent` bez `eventType`), 5 `COIN_EVENT`, 25 `EVENT` (18 tylko
+  w `ActionEvents*`, 7 w obu), 1 śmieciowe id `6`.
+- **Naprawa (`build_deployments.py`):** typ z `eventType`, a przy braku i
+  obecnym `personalityEvent` = `COIN_EVENT`; wspólne `_chain_lines` dla walk
+  i lochów — `EVENT`: `desc`, „Wybór N: `message`”, wyniki; ciągi dalsze
+  wplecione pod wydarzeniem (nie osobne punkty), nazwa z pierwszego ogniwa
+  z sensowną nazwą (`_meaningful_title`: bez Hangul, CamelCase, „-”, nazwy
+  jednostki — np. „Ahab” zamiast „Ahab 2”); notatki „UNUSED TEXT” /
+  „NIEUŻYWANY TEKST” pomijane (`UNUSED_NOTE`).
+- **Kontrola:** wszystkie 63 wydarzenia walk i 248 wydarzeń lochów obecne w
+  `deployment_PL` (porównanie bez znaczników `<i>`/`\<`). Nieużyte
+  pozostają teksty bez odwołań w StaticData: Lustrzane Lochy, Kolej
+  Refrakcyjna, wycięte (800102/800104 „백설선택지”, 802901 Kromer). Zmienione
+  pliki: Canto I, II, IV, V, VI, VII, IX, Intervallo IV i V, Noc Walpurgii 4,
+  8.5 EX.
+- **Testy:** +1 (`test_anomaly_action_event_with_follow_up`) — razem 110.
+- **Wydanie:** Czytanki v29 (112 MD, `3 223 456` B, SHA-256
+  `6c23b69f…a9ac`); patch v37 bez zmian.
+
+## E-103 · 2026-11-30 · Lalka z Gliny Zagłady i Kalendarz Zagłady w pasywkach i umiejętnościach (K13) — patch v38, Czytanki v30
+
+- **Polecenie właściciela:** „Tak, ujednolicić” — po uwadze, że pasywka
+  Kalendarza Zagłady w Czytankach mówi „…po pokonaniu wszystkich Clay
+  Dollów”, a jednostka w kartach nazywa się „Lalka z Gliny Zagłady”.
+- **Zakres:** 종말 토우 (EN Clay Doll / Doomsday Clay Doll) = **Lalka z Gliny
+  Zagłady**, 종말의 달력 (EN Doomsday Calendar) = **Kalendarz Zagłady** — jak
+  nazwy jednostek (`Enemies` 8003/8713/8733, `AbnormalityGuides`). 9 adresów
+  AI: pasywka „Niech Popłynie Festiwal Krwi” (800201, 139001 — „po pokonaniu
+  wszystkich Lalek z Gliny Zagłady”, KR też 종말 토우), pasywka Lalki
+  (800301, 139101 w Lochach Lustra 7 Extreme — „Zostaje pokonana razem z
+  Kalendarzem Zagłady”), 5 umiejętności Lochów Lustra 7 Extreme („za każdą
+  inną żywą Lalkę z Gliny Zagłady”, rodzaj żeński zamiast „każdego innego
+  żywego”). Tabela `paczki_ai/K13_lalka_z_gliny.tsv`, zwrotka
+  `zwrotki/ai/K13_lalka_z_gliny` (`korekta_ai.py podmiany`; 0 wpisów
+  Tłumacza). W magazynie 0 „Clay Doll” i „Doomsday Calendar”.
+- **Zauważone, poza zakresem:** w opisach pasywek i umiejętności AI zostaje
+  więcej angielskich nazw jednostek (np. Candle of Retribution, Green Slime,
+  Fairy Wine, Tanned Prisoner, Steam Blaster, Sign of Roses) — do osobnej
+  decyzji właściciela.
+- **Wydanie:** patch v38 (`7 691 230` B, SHA-256 `022da8cc…95a5`; `114 982 /
+  193 309` liści, bez zmian liczby); Czytanki v30 (112 MD, `3 223 454` B,
+  SHA-256 `af629217…b9b3`; zmiana tylko w Canto I).
+
+## E-104 · 2026-11-30 · Angielskie nazwy jednostek i Umiejętności w tekstach AI (K14) — patch v39, Czytanki v31
+
+- **Polecenie właściciela:** „Jeśli koreańskie nazwy są fonetycznie angielskie
+  to je zostaw, jeśli nie to zmień. Nie musisz mnie pytać.” — dotyczy
+  angielskich nazw jednostek, części, Anomalii i Umiejętności, które zostały w
+  tekstach AI (uwaga z E-103).
+- **Skan:** nazwy (`name`, `levelList[].name`) z `Enemies`, `AbnormalityGuides`,
+  `Skills_*`/`Passives_*` (Abnormality, Enemy, Assist) i `Assist` bez Hangul,
+  szukane w tekstach `origin: ai` — 300 nazw, 1 502 wystąpienia. Dla każdej
+  porównana nazwa KR: zapis fonetyczny angielskiego → EN zostaje (D-14 b),
+  KR znaczeniowy → polska forma z nazwy jednostki/Umiejętności (D-14 c),
+  odmieniona w kontekście („przywołuje 2 Świece Kary”, „za każdego żywego
+  Wygarbowanego Więźnia”, „HP Strażnika”, „po uaktywnieniu Złotego Czasu”,
+  „przez Kroczącą Perłę”, „Rdzeń Znaku Róż zostaje zabity”); nazwy bez
+  łatwej odmiany w cudzysłowie („używa „Szkarłatne Rozpłatanie””, „część
+  „Odwrócona Łuska””).
+- **Zakres (462 adresy AI, 0 wpisów Tłumacza):** m.in. Candle of Retribution
+  → Świeca Kary, Green Slime → Zielony Śluz, Fairy Wine → Wino Wróżek, Tanned
+  Prisoner → Wygarbowany Więzień, The Warden / The Chaplain → Strażnik /
+  Ksiądz, Fairy Gentleman → Wróżkowy Dżentelmen, Bamboo-hatted Kim → Kim w
+  Bambusowym Kapeluszu, Inverted Scale → Odwrócona Łuska, Sign of Roses → Znak
+  Róż, Steam Blaster → Miotacz Pary, Le Rouge Senior Staff → Starszy Personel
+  Le Rouge, Ripped Flesh of the Crimson God → Wyrwane Ciało Karmazynowego
+  Boga, wymiary Refrakcji, części i przywołańce bossów, cytowane Umiejętności,
+  dymki walki pozostawione po angielsku; 설계도 jako rodzaj jednostki w pasywkach Jeanne = „jednostka Planu”. Wedge Office → Biuro Klina
+  (`Fikser <noparse>Biura Klina</noparse> Sinclair`, `Szef … Outis`; przy okazji
+  „Biura Klin” → „Biura Klina” w tytułach Tożsamości). Nazwy-wpisy z KR
+  znaczeniowym: Become Strong? Genuinely? → Silniejszy? Naprawdę?, Coil /
+  Feral Mane / Mimicry Corroded → Skorodowany Zwój / Skorodowana Zwierzęca
+  Grzywa / Skorodowane Mimicry, Four-hundred Roses → Czterysta Róż, Kromer the
+  Attempted Protoplast → Kromer, która chciała być Pierwszym Człowiekiem, Pink
+  Shoes / Pink Shoes-A → Różowe Buciki / Różowe Buciki-A (kanon Tłumacza 분홍신, także w 12 nazwach skutków E.G.O), W Corp. Bloodbag → Worek Krwi Korp. W, Peccatulum
+  Irae/Luxuriae/… → Peccatulum Gniewu/Żądzy/…, a także łacina, włoski i
+  hiszpański z KR znaczeniowym (Vicarius Dei → Namiestnik Boga, Dies Irae →
+  Dzień Sądu, Unctio Extrema → Ostatnie Namaszczenie, Sacramentum
+  Paenitentiae → Sakrament Spowiedzi, Regola Infranta → Złamana Reguła, Se
+  Acabó la Fiesta → Koniec Imprezy, Dhyāna → Medytacja, Nirmāna → Przemiana).
+  육참 = Oddam Ciało (SŁOWNIK) także w nazwach Umiejętności z formą
+  „Poświęcić Ciało”; 재단사 잔느 사르트르 = Krojczyni Jeanne Sartre.
+- **Zostaje EN (KR fonetyczny):** Lobotomy E.G.O, Sous Chef (수셰프), Refracted
+  Clover → Załamany Clover (클로버), nazwy francuskie Le Rouge/Le Fauvisme,
+  włoskie i hiszpańskie zapisane w KR fonetycznie (Sezionatura…, La Spada di
+  Palermo, Hora de Fiesta = 파티 타임, ¡Excelente!…), imiona chińskie i
+  koreańskie, Ch'unokkun, wykrzykniki, NOT FOR DISPLAY. Trzy nazwy, które AI
+  wcześniej spolszczyło mimo zapisu fonetycznego, wróciły do EN: Punishing
+  Burnishing Finishing (퍼니싱 버니싱 피니싱), Single Kick (- Couture Multiple)
+  (원 킥), Violet~ Breaking Slam! (바이올렛 브레이크 슬램!).
+- **Świadome wyjątki:** tytuły utworów `LobbyBGM` (KR też po angielsku) bez
+  zmian; seria Le Fauvisme / Casque de Fauve zostaje po francusku jak w
+  SŁOWNIKU, choć część KR jest znaczeniowa; „Kim w Słomkowym Kapeluszu” w
+  węzłach lochu (52 wystąpienia) nie ujednolicone z nazwą jednostki.
+- **Narzędzia:** tabela `paczki_ai/K14_nazwy_jednostek.tsv` (260 reguł:
+  kontekstowe formy przed formą ogólną; wzorce całych wpisów zawężone
+  zakresem KR tam, gdzie trzeba ominąć `LobbyBGM`), zwrotka
+  `zwrotki/ai/K14_nazwy_jednostek` (`korekta_ai.py podmiany`). Po imporcie w
+  tekstach AI nie zostało żadne angielskie wystąpienie nazw spoza listy
+  wyjątków.
+- **Wydanie:** patch v39 (`7 690 802` B, SHA-256 `5f6ff31e…79a4`; `114 982 /
+  193 309` liści, bez zmian liczby); Czytanki v31 (112 MD, `3 222 375` B,
+  SHA-256 `e4ef4fae…256c`).
+
+## E-105 · 2026-11-30 · Deploymenty chronologicznie: spotkanie → karty nowych przeciwników — Czytanki v32
+
+- **Polecenie właściciela:** zamiast listy spotkań i osobnego katalogu
+  przeciwników — chronologicznie: „Spotkanie 1 — lista przeciwników/Anomalii,
+  występujący w nim przeciwnicy — pełne opisy; Spotkanie 2 — …”, wydarzenia
+  wplecione jak dotąd; pełne opisy tylko przy pierwszym wystąpieniu w danym
+  Canto.
+- **`build_deployments.py`:** `Context.encounter()` — dla każdego spotkania
+  (etap fabularny, walka lochu, walka po wyborze w wydarzeniu, spotkanie z
+  Anomalią z puli rozdziału) fale, a pod nimi pełne karty jednostek nowych w
+  pliku; jednostki już opisane — odsyłacz „*Opis przy wcześniejszym spotkaniu:
+  …*”. Stan zerowany na początku każdego pliku (`begin_file`), więc „pierwsze
+  wystąpienie” liczy się osobno dla każdego Canto/Intervallo/Nocy Walpurgii.
+  Karta podaje sumę z całego pliku: „Wystąpienia w tej części: ×N w M
+  spotkaniach (poz. …)” (znacznik rozwiązywany po zbudowaniu pliku).
+- **Warianty:** wiele jednostek ma tę samą nazwę, ale inne dane (np. Chuligan
+  Liczący Liczby w 1-2: HP 20, w 1-3: HP 48; trzy różne Peccatulum Obżarstwa
+  w jednej walce lochu 1-11). Karta identyczna z już opisaną (inne id) = ta
+  sama jednostka (odsyłacz); inne dane → osobna karta „Nazwa (wariant N)”,
+  tak samo w liniach fal, by było jasne, której karty dotyczy.
+- **Efekt:** kart jednostek w serii `1 062` zamiast `2 129` (wcześniej
+  powtarzane w każdym etapie), deploymenty `4,2` MB zamiast `7,0` MB; spis i META opisują nowy układ. Test
+  `test_cards_only_at_first_encounter`; testy 111/111.
+- **Wydanie:** Czytanki v32 (112 MD, `3 151 771` B, SHA-256 `3f4ec651…2e14`);
+  patch v39 bez zmian.
+
+## E-106 · 2026-12-01 · Zwrotka Tłumacza LC_PL5 — patch v40, Czytanki v33
+
+- **Wejście:** `LC_PL5.zip` z Dysku (5 406 696 B, MD5 `4f41cd03…8e9d`), 78
+  plików MD (21 scen, 57 widoków) — zbiorcza: zawiera też treść `LC_PL1`–`4`,
+  nowe widoki: karty Tożsamości `_b`, `02_tozsamosc_13_wspolne_i_dodatkowe`,
+  `03_ego_postaci_a–d`, `04_anomalie_przewodnik`, `04_jednostki_wsparcia`,
+  `04_wrogowie_dymki_i_umiejetnosci_a–w`, `04_wydarzenia_interaktywne_b`,
+  `mowcy-rpg-i-anomalii`.
+- **Import:** `zwrotki/tlumacz/LC_PL5/` + pozycja w `REJESTR.json` po `LC_PL4`
+  (`starszy_pakiet: true`). Bez tego trybu import odrzucał 15 elementów
+  (pakiet starszy niż build 26917622): 14 ze zmienioną linią EN — wszystkie
+  bez przekładu Tłumacza; 1 przetłumaczony ze zmienionym KR (StageChapterText:
+  제 10 회 발푸르기스의 밤 → 바라보아지는) — pominięty z ostrzeżeniem. Drugie
+  ostrzeżenie: tytuł Tożsamości Gregora (Personalities 11203) „Zastępca
+  kierownika\npierwszej klasy G Corp.” ma 43 znaki przy limicie 40.
+- **Raport:** przeczytano 71 361 elementów; przetłumaczonych 16 306 +
+  6 756 odziedziczonych powtórzeń, bez przekładu 35 680; zaktualizowano
+  24 534 adresy (reszta to treść LC_PL1–4 bez zmian), 197 pozycji słownika
+  scen.
+- **Magazyn:** wpisy Tłumacza `11 934` → `24 708`, AI `95 788` → `83 018`.
+  Zmiany: 12 770 tekstów AI zastąpionych przekładem Tłumacza (umiejętności
+  wrogów i Anomalii 3 205, Tożsamości 1 612, inne 725, E.G.O 672; pasywki
+  wrogów i Anomalii 1 607, Tożsamości i inne 881, E.G.O 126; nazwy i opisy
+  wrogów 1 425; mówcy `ScenarioModelCodes` 1 117; karty Tożsamości 624, E.G.O
+  122; wydarzenia interaktywne 411; przewodnik Anomalii 193; jednostki
+  wsparcia 25; inne 25), 42 poprawki wcześniejszego przekładu Tłumacza (fabuła
+  i Teatr 36, etapy 6), 4 nowe adresy. Korekty AI `K03` (0 adresów) i część
+  `K14` (378 z 462) i innych straciły znaczenie — ich wpisy przejął Tłumacz.
+- **Pokrycie gry:** przekład Tłumacza `19 409` → `32 146` z `193 308` liści
+  (`10,04%` → `16,63%`); razem z AI `114 986 / 193 309` (`59,48%`).
+- **Zauważone (do decyzji):** Tłumacz nazywa część jednostek i Umiejętności
+  inaczej niż AI — 3 819 nazw o innym brzmieniu (np. Złoty Czas → Złota
+  godzina, Różowe Buciki → Czerwone Trzewiki, Krojczyni → Krawcowa Jeanne
+  Sartre, Oddam Ciało → Poświęcić ciało, Łamanie Kości → Zmiażdżyć kości),
+  1 195 różniących się tylko wielkością liter (nazwy Umiejętności zdaniowo).
+  Pozostałe teksty AI cytują dawne formy (co najmniej 222 teksty z nazwą w
+  „…”) — do korekty AI zgodnej z kanonem Tłumacza.
+- **Wydanie:** patch v40 (`7 686 655` B, SHA-256 `377cde98…8082`); Czytanki
+  v33 (112 MD, `3 149 753` B, SHA-256 `22b34d75…1a70`).
+
+## E-107 · 2026-12-01 · Teksty AI zgodne z Tłumaczem (K15, K16) — patch v41, Czytanki v34
+
+- **Polecenie Właściciela:** „Tłumacz decyduje, więc jeśli masz coś w
+  tłumaczeniach AI niezgodnych z Tłumaczem to teraz je popraw”. Ustalenia
+  (`ask_user`): terminy słów kluczowych zmienić wszędzie z odmianą i
+  zaktualizować słownik; interpunkcji/stylu nie ruszać; „Ojciec X” / „Uczeń X”
+  / „Uczennica X” w tekstach AI, 4 tytuły Tożsamości „Dom Pająków: Piastun z …”
+  zostają jak u Tłumacza.
+- **Narzędzia:** `tools/korekta_ai.py` — zakresy reguł `^plik :: adres`,
+  alternatywy ` | `, koniunkcja ` & `, negacja `!` (`scope_match`);
+  `tools/odmiana_nazw.py` (odmiana nazw wielowyrazowych, Morfeusz 2 —
+  zależność opcjonalna generatorów); `tools/spojnosc_tlumacza.py` (generator
+  K15); `tools/terminy_tlumacza.py` (generator K16). Testy
+  `tests/test_korekta_ai.py` 15 → 20.
+- **K15 — nazwy (2 363 adresy AI, 59 plików):** A — 1 216 reguł: wpis AI o tym
+  samym KR co wpis Tłumacza (ta sama rodzina pól) dostaje jego tekst (pominięte:
+  niejednoznaczne 49, inna rodzina pól 420, krótki KR w innej rodzinie 48);
+  B — 360 reguł (4 570 par): dawne nazwy AI cytowane w dłuższych tekstach AI →
+  nazwy Tłumacza we właściwym przypadku (pominięte m.in.: tylko w cudzysłowie
+  509, niejednoznaczna forma 303, jednowyrazowy krótki KR 226); 45 reguł
+  ręcznych (Ojciec/Uczeń/Uczennica Kciuka…, Morski Postrach zamiast Sea Terror
+  z K11, Zastępca szefa kuchni, Korporyzm, Śmieciokrab, odmiana Wróżkowej
+  Królowej, Wróżki-Długonóżki, Jednonoga, Wróżkowej przynęty).
+- **K16 — terminy (3 273 adresy AI, 45 plików):** 화상 Podpalenie → Oparzenie,
+  진동 Wstrząs → Drżenie, 파열 Rozdarcie → Rozerwanie, 충전 Ładowanie → Ładunek,
+  관통 Kłucie → Przebicie, 타격 Obuch → Uderzenie (przymiotnik „obuchowy” małą
+  literą), Dar/podarunek E.G.O → E.G.O Gift (nieodmienne), Korp. X → X Corp.,
+  Duma → Pycha, Smutek → Przygnębienie, Pożądanie → Żądza, Ochłota → Obżarstwo;
+  uzgodnienie rodzaju (Szczególne Drżenie, Szczególny Ładunek). Terminy
+  statusów tylko w tekstach z terminem KR lub tokenem statusu, poza
+  `StoryData/`; wyjątki: 뇌진탕 „Wstrząs Mózgu”, 점화, „Rozdarcie
+  przestrzeni”, 긍지/품격 Duma, 욕망. 198 opisów wyborów (`messageDesc`) według
+  wzoru Tłumacza: „Po wyborze otrzymujesz E.G.O Gift (Drżenie)”, „Test z
+  ułatwieniem (Gniew · Żądza). Sukces: otrzymujesz E.G.O Gift (Oparzenie)”.
+- **Razem:** `5 573` wpisy AI zmienione w `459` plikach magazynu; wpisów
+  Tłumacza `24 708` (bez zmian), AI `83 018`. Pokrycie gry bez zmian
+  (`59,48%`).
+- **Zostawione (świadomie):** różnice znaczeniowe, gdzie Tłumacz ma kilka form
+  lub forma AI jest poprawna w kontekście (Korpus/Tułów, Rozwój/Wzrost,
+  Strażnik/Strażnik Więzienny, Ksiądz/Kapelan, Gigant/Olbrzym), wyjątki r1
+  (UI „Wejdź”, wykrzykniki, „Bezruch”), narracja fabuły (`StoryData/`).
+  Znane drobne usterki do następnej korekty: „Dom Towarowy Sisyphe” w
+  mianowniku w kilku pozycjach zależnych, pojedyncze nazwy z cytatów.
+- **Wydanie:** patch v41 (`7 685 709` B, SHA-256 `29b00cf0…49a1`); Czytanki
+  v34 (112 MD, `3 148 962` B, SHA-256 `a92e2359…3fa0`).
+
+## E-108 · 2026-12-02 · Zwrotka Tłumacza LC_PL6 — patch v42, Czytanki v35
+
+- **Wejście:** `LC_PL6.zip` z Dysku (6 971 658 B, MD5 `6829010b…d2a4`), 88
+  plików MD (23 sceny, 65 widoków) — zbiorcza, z treścią `LC_PL1`–`5` (48
+  plików zmienionych wobec LC_PL5); nowe: sceny `07_canto_iv_the_unchanging_a/b`,
+  widoki `04_wrogowie_dymki_i_umiejetnosci_i/o`, `04_wydarzenia_anomalii_a/b`,
+  `04_wydarzenia_interaktywne_a/c`, `05_komentatorzy_bitwy_a/b`.
+- **Import:** `zwrotki/tlumacz/LC_PL6/` + pozycja w `REJESTR.json` po `LC_PL5`
+  (`starszy_pakiet: true`); pełny priorytet Tłumacza — wpisy AI nadpisane.
+  Ostrzeżenia (5): 3 przetłumaczone elementy ze zmienionym KR pominięte
+  (ActionEvents-walpu10 ×2: 범용 → 관통 E.G.O GIFT; StageChapterText: 제 10 회
+  발푸르기스의 밤 → 바라보아지는), 1 zmieniona referencja EN (dymek
+  BattleSpeechBubbleDlg), tytuł Tożsamości Gregora 43/40 znaków (jak w E-106).
+- **Raport:** przeczytano 81 084 elementy; przetłumaczonych 26 810 + 8 358
+  odziedziczonych powtórzeń, bez przekładu 33 770; zaktualizowano 36 563
+  adresy, 275 pozycji słownika scen.
+- **Magazyn:** pliki `1 552` → `1 631`; wpisy Tłumacza `24 708` → `36 737`
+  (+12 029), AI `83 018` → `74 189`. Zmiany: 8 829 tekstów AI zastąpionych
+  przekładem Tłumacza (wydarzenia interaktywne `ActionEvents` 2 136,
+  komentatorzy `BattleAnnouncerDlg` 1 950, dymki wrogów
+  `BattleSpeechBubbleDlg` 1 557, wydarzenia Anomalii `AbEvents` 1 306 +
+  `AbEventsResultLog` 328, kwestie E.G.O 699, kwestie Tożsamości 300, węzły
+  etapów i lochów 272, `ChoiceEvent*` 161, dialogi Anomalii 120), 3 200
+  nowych adresów (fabuła Canto IV `StoryData` 3 076, wydarzenia 95, kwestie
+  Tożsamości 29), 17 zmian we wcześniejszym przekładzie Tłumacza. Korekty AI
+  straciły część adresów — przejął je Tłumacz (K07 1 → 0, K15 2 363 → 2 163,
+  K16 3 273 → 2 918).
+- **Zmiany kanonu Tłumacza:** Czerwone Trzewiki → Różowe Trzewiki (Enemies,
+  AbnormalityGuides; 13 wpisów), Morski Postrach → Sea Terror
+  (ScenarioModelCodes; powrót do formy z K11), Impreza z piniatą → Pañata Party
+  (Skills 1100403; w innych 8 wpisach Tłumacz ma nadal „piniatę”). Teksty AI z
+  dawnymi formami: Morski Postrach 24, Czerwone Trzewiki 14 — do korekty `K17`.
+- **Pokrycie gry:** przekład Tłumacza `32 146` → `46 198` z `193 308` liści
+  (`16,63%` → `23,90%`); razem z AI `120 211 / 193 309` (`62,19%`).
+- **Wydanie:** patch v42 (`7 644 680` B, SHA-256 `e26bb48c…e63a`); Czytanki
+  v35 (112 MD, `3 136 537` B, SHA-256 `4de088d3…16b2`).
+
+## E-109 · 2026-12-02 · Teksty AI zgodne z LC_PL6 (K17) — patch v43, Czytanki v36
+
+- **Polecenie Właściciela:** „dostosuj przekład AI do najnowszej wersji
+  Tłumacza” — kanon z LC_PL6 także w tekstach AI (`origin: ai`); przekład
+  Tłumacza i interpunkcja AI bez zmian.
+- **Tabela:** `tools/spojnosc_tlumacza.py --stary <magazyn sprzed LC_PL6,
+  2b5de8e> --reczne paczki_ai/K17_spojnosc_reczne.tsv` → 40 reguł A (ten sam
+  KR co nowy wpis Tłumacza), 17 reguł ręcznych, 5 reguł B (183 pary nazw);
+  odrzucone 3 reguły A (status CollapseAmpoule w l.mn. z tytułu etapu → reguła
+  ręczna w l.poj.; RPG D1945 — sama interpunkcja). Wynik:
+  `paczki_ai/K17_spojnosc_z_tlumaczem.tsv`, zastosowany przez
+  `tools/korekta_ai.py podmiany` → `zwrotki/ai/K17_zgodnosc_z_LC_PL6/`,
+  pozycja `K17` w `REJESTR.json` po `K16`.
+- **Zmiany (112 adresów AI w 53 plikach magazynu):** 시테러 Morski Postrach →
+  **Sea Terror** 24 (Sea Terrory / Sea Terrorów; „Próbka Sea Terror”,
+  „Asymilacja Sea Terror”, słowo kluczowe jednostki), 빨간 구두 Czerwone
+  Trzewiki → **Różowe Trzewiki** 14 (12 nazw Umiejętności E.G.O, „Czarujące
+  Różowe Trzewiki” w Lochu Nici, przewodnik Anomalii), Sojusz Wyzwolenia
+  Technologii → **Techniki** 12, 육참 „Oddam Ciało” → **„Poświęcić ciało”** 6,
+  Ampułka Rozpadu / Ampułki Rozkładu → **Ampułka / Ampułki rozpadu** 5, ten sam
+  KR co nowe wpisy Tłumacza 23 (7 kwestii Tożsamości, RPG 그렇다 → „Tak.”,
+  „…Co pan powiedział?”, „Otrzymujesz E.G.O Gift”, „Cisio! Cisio!”, „Nic tu nie
+  ma”…). Przy okazji poprawki K15: status 염색실 ThreadDye (EN Dyed Thread)
+  „Farbiarnia” → **„Barwiona Nić”** 4 (homonim z lokacją RPG — ta zostaje
+  „Farbiarnią”), „Dom Towarowy Sisyphe” w dopełniaczu / miejscowniku → **Domu
+  Towarowego / Domu Towarowym Sisyphe** 24 (mianownik zostaje tam, gdzie jest
+  mianownikiem lub w cudzysłowie).
+- **Kontrola:** w tekstach AI 0 form „Morski Postrach”, „Czerwone Trzewiki”,
+  „Sojusz Wyzwolenia Technologii”, „Oddam Ciało”, „Ampułka Rozkładu”.
+  Pañata Party (Umiejętność Tożsamości 1100403) — brak tekstów AI do zmiany;
+  „Impreza z piniatą~!” Anomalii/wroga zostaje jak u Tłumacza.
+  `rebuild_store.py --check` OK, testy 116/116, `check_repository` OK.
+  Słownik `paczki_ai/SLOWNIK_TERMINOW.md` zaktualizowany.
+- **Wydanie:** patch v43 (`7 644 654` B, SHA-256 `89f7f261…477b`; pokrycie bez
+  zmian: `120 211 / 193 309` = `62,19%`, Tłumacz `46 198`); Czytanki v36 (112 MD,
+  `3 136 507` B, SHA-256 `ab541e54…53c7`).
+
+## E-110 · 2026-12-03 · Aktualizacja gry `27030324`: paczka zbieracza bez nowych tekstów (fakt z pomiaru)
+
+- **Wejście:** `LCB_DANE_20261203_111810_f9ef5c.zip` (`19 235 021` B, SHA-256
+  `71c50769…4b731`); `validate_collector_return.py`: `complete`, 0 problemów,
+  build Steam **`27030324`** (aktualizacja Steam 2026-12-03 10:08 UTC, zbieranie
+  10:19 UTC), `Localize` `2 464` `kr` / `2 421` `en` / `2 481` `jp`.
+- **Audyt (`audit_update.py --old-rev HEAD`):** 0 zmian — pliki `Localize`
+  identyczne bajt w bajt z buildem `26917622` (daty w inwentarzu: 2026-11-25/26);
+  Steam podmienił tylko pliki silnika (`level*`, `sharedassets*`, `il2cpp`,
+  `StreamingAssets/aa`). Teksty tej aktualizacji gra dociąga przy uruchomieniu —
+  gra nie była uruchomiona przed zbieraniem. **Do powtórzenia** po uruchomieniu
+  gry i pobraniu danych. `index/` bez zmian.
+- **Wczesne ostrzeżenie (lustro TW `story-data`, commit `146b4a01`
+  „2026/12/3”; poprzedni `5e47052c` = nasz `index/` dla wszystkich dotkniętych
+  plików):** `kr` +1 plik (`UiSkin.json`), 12 zmienionych; liście: **+199**
+  nowych, 4 zmienione, 2 usunięte (przekład 2 adresów do usunięcia); `en` +203,
+  79 zmienionych. Treść: rozbudowa trybu Limtochess / SchemaCraft
+  (`LimtochessUI`, `SchemaCraftChoice`, `*-schema`: wrogowie, umiejętności,
+  pasywki, statusy), `MainUIText`, `SelectDUI`, `MirrorDungeonRentalName`,
+  `UiSkin`; poprawki EN w historiach Tożsamości `P10117`, `P11217`.
+  Do zrobienia po paczce właściciela: import, pakiet przyrostowy dla Tłumacza
+  (2 sceny + 17 widoków, 277 adresów), patch dla `27030324`.
+
+## E-111 · 2026-12-03 · Aktualizacja gry `27030324`: import, zwrotka AI `B04`, pakiet przyrostowy — patch v44, Czytanki v37
+
+- **Wejście:** pełna paczka zbieracza `LCB_DANE_20261203_132402_eb9261.zip`
+  (`19 248 136` B, SHA-256 `4d6c245d…aa2b`), zebrana po uruchomieniu gry;
+  `validate_collector_return.py`: `complete`, 0 problemów, build Steam
+  **`27030324`**, `Localize` `2 465` `kr` / `2 422` `en` / `2 478` `jp`,
+  inwentarz `11 608` wierszy.
+- **Audyt (`audit_update.py --old-rev HEAD`, `build/upd/audit2.json`):** `kr`
+  +1 plik (`UiSkin.json`) / 12 zmienionych, liście +199 / 4 zmienione / 2
+  usunięte; `en` +1 / 17, liście +203 / 79 zmienionych. Dotknięte: 2 sceny
+  (`StoryData/P10117`, `P11217` — tylko EN) i 17 widoków, 277 adresów. Zgodne
+  z wczesnym ostrzeżeniem z lustra TW (E-110). Treść: Konstrukcja Schematów
+  (`LimtochessUI` 274 adresy, `SchemaCraftChoice` — zakończenie z Le Rouge,
+  osiągnięcia, szanse odświeżenia), boss Dyrektorka Marki Le Rouge
+  (`Enemies/Passives/Skills/Bufs/BattleKeywords-schema`), `MainUIText`,
+  `SelectDUI` + nowy `UiSkin` (skórka UI Beta), `MirrorDungeonRentalName`,
+  `Passives_Abnormality_Refraction6` 955301 (bez akapitu o początku walki),
+  pasywki 600201/600508 (próg Poczytalności 0 → -15), w `BattleSpeechBubbleDlg`
+  nowy identyfikator `battle_s3_10910_1_1-02` zamiast `-01` (ten sam tekst).
+- **Pakiet przyrostowy dla Tłumacza:**
+  `pakiet_przyrostowy_26917622_do_27030324.zip` (`53 890` B, SHA-256
+  `23ab9471…7882`; `--delta-scope items`): 2 historie Tożsamości, 0 pozycji
+  glosariusza, 9 plików widoków, 425 pustych pozycji PL, 0 wypełnionych.
+- **Import:** `import_data.py --localize <zip>` → `index/` (30 plików
+  zmienionych, 2 nowe `UiSkin.json`), `index/MANIFEST.json` z buildem
+  `27030324`. StaticData bez zmian (OpenLethe `281f0bf9` nadal najnowszy).
+- **Odtworzenie magazynu:** `rebuild_store.py --check` po nowym `index/`
+  odrzucił zwrotki AI ze zmienioną linią EN / usuniętym adresem → 8 pozycji
+  rejestru (`P01-P50`, `R01`, `K05`, `K06`, `K10`, `K11`, `K15`, `K16`)
+  dostało `"starszy_pakiet": true`. **Błąd znaleziony przy okazji:** w trybie
+  starszego pakietu importer pomijał adres, jeżeli magazyn miał już wpis
+  zapisany przy bieżącej referencji EN — także wpis AI z *wcześniejszej*
+  zwrotki, przez co późniejsze korekty (`K11`/`K15`/`K16`) przegrywały z
+  pierwotnymi paczkami (np. 환상 해석 wracało do „Analiza Anomalii”, 도상 왜곡
+  do „Wypaczenie Schematu”, „Postawa Dobycia” do „Battō Shisei”).
+  Poprawka: `keep_fresher_existing` w `tools/import_zwrotki.py` chroni
+  wyłącznie świeższy wpis Tłumacza przed starszą zwrotką Tłumacza; między
+  zwrotkami AI wygrywa późniejsza, a Tłumacz zawsze zastępuje AI. Na starym
+  `index/` magazyn odtwarza się bajt w bajt jak przed poprawką (sprawdzone w
+  osobnym drzewie roboczym). Test `OlderPackagePriorityTests`.
+- **Skutek w magazynie:** 9 plików — zaktualizowane referencje EN (bez zmiany
+  PL), usunięte 6 adresów: kwestia Tłumacza `battle_s3_10910_1_1-01` (adres
+  zniknął z gry), `limtochess_map_elite_conversion_warning` (zniknął z gry) i
+  4 teksty AI ze zmienionym KR. Żaden przekład Tłumacza nie zmienił brzmienia.
+- **Zwrotka AI `B04`** (`zwrotki/ai/B04_aktualizacja_27030324/`, 12 plików,
+  193 pozycje / 208 adresów): `export_zwrotka_ai.py --tryb puste` dla 13 plików,
+  zawężony do adresów zmienionych w `27030324` (pozostałe puste pozycje
+  `BattleSpeechBubbleDlg` / `LimtochessUI` sprzed aktualizacji poza zakresem).
+  Przekład z KR według kanonu Tłumacza i słownika: Starszy personel Le Rouge,
+  Sprzedawca Le Rouge, Szkarłatny Bóg, Wszyscy na zbiórkę, Ród Ostrza, Dom
+  Pająków, Wskaziciel, Środkowy / Serdeczny Palec, Biuro Jutrzenka / Klin,
+  Tułów, „Sierp szuka powolnych szyj”; formy AI z `LimtochessUI`
+  (Konstrukcja Schematów, Schemat, Okruchy, Próby, Zniekształcenie Schematu,
+  Siła Konstrukcji); nowe: Dyrektorka Marki Le Rouge, (Firmowy) Rąbek Rękawa,
+  „Dłoń, Która Podtrzymuje Kołyskę”; zapisy fonetyczne zostają (D-14 b):
+  Directing, Feedback, Rebranding, A Necessary Touch, sezon Rough-out.
+  Kwestia `-02` ma brzmienie Tłumacza z `-01`. 0 ostrzeżeń importera; po
+  `--write` 0 przetłumaczalnych adresów z 27030324 bez wpisu.
+- **Kontrola:** `rebuild_store.py --check` OK, testy 117/117,
+  `check_repository.py` OK.
+- **Wydanie:** patch v44 `LCB_PL_Polski_27030324.zip` (`7 650 737` B,
+  SHA-256 `1417107a…9fc5`): `2 423` pliki JSON, `120 415 / 193 512` =
+  `62,23%`, Tłumacz `46 198`; Czytanki v37 `LCB_Czytanki_PL_2026-12-03_v37.zip`
+  (112 MD, `3 136 559` B, SHA-256 `91e5335d…8244`; zmiany: poprawki EN w
+  historiach Tożsamości, pasywka 600201 w pliku ID).
+
+## E-112 · 2026-12-05 · Zwrotka Tłumacza LC_PL7 — patch v45, Czytanki v38
+
+- **Wejście:** `LC_PL7.zip` z Dysku (`7 013 003` B, MD5 `cae0d88b…4007` —
+  zgodny z Dyskiem), 88 plików MD (23 sceny, 65 widoków) — zbiorcza, ten sam
+  zestaw plików co `LC_PL6`; 20 plików różnych: sceny `identity-01, -02, -04,
+  -06…-12` i widoki `02_tozsamosc_<NN>_<Grzesznik>_a` tych Grzeszników.
+  Wszystkie różnice to wypełnione puste linie `PL:` (864); 0 zmian w
+  dotychczasowym przekładzie, 0 zmian poza liniami `PL:`.
+- **Import:** `zwrotki/tlumacz/LC_PL7/` + pozycja w `REJESTR.json` po `LC_PL6`
+  (`starszy_pakiet: true`), `rebuild_store.py --write`. Ostrzeżenia (5) — te
+  same co przy LC_PL6: tytuł Tożsamości Gregora 43/40 znaków, usunięty adres
+  `battle_s3_10910_1_1-01` (w buildzie `27030324` `-02`, tekst AI z brzmieniem
+  Tłumacza — B04), 3 elementy ze zmienionym KR (ActionEvents-walpu10 ×2,
+  StageChapterText). Raport: przeczytano 81 084 elementy, przetłumaczonych
+  27 674 + 8 238 odziedziczonych powtórzeń, bez przekładu 32 906.
+- **Magazyn:** pliki `1 632` → `1 653` (+21 plików `StoryData`); wpisy
+  Tłumacza `36 736` → `37 617` (+881), AI `74 392` → `74 056`. Zmiany: 545
+  nowych adresów fabuły — 14 historii Tożsamości w całości (`P10105`,
+  `P10106`, `P10205`, `P10206`, `P10207`, `P10405`, `P10606`, `P10607`,
+  `P10706`, `P10807`, `P10907`, `P11007`, `P11105`, `P11206`) i 17
+  odziedziczonych powtórzeń w 8 innych scenach; 336 tekstów AI zastąpionych
+  przekładem Tłumacza — kwestie tych 14 Tożsamości (`PersonalityVoiceDlg`,
+  14 × 24). Żaden wpis Tłumacza nie zmienił brzmienia.
+- **Pokrycie gry:** przekład Tłumacza `46 198` → `47 079` z `193 511` liści
+  (`23,87%` → `24,33%`); razem z AI `120 415` → `120 960 / 193 512`
+  (`62,23%` → `62,51%`).
+- **Kontrola:** testy 117/117, `check_repository` OK, `rebuild_store.py
+  --check` OK.
+- **Wydanie:** patch v45 `LCB_PL_Polski_27030324.zip` (na Dysku
+  `LCB_PL_Polski_27030324_v45.zip`; `7 648 669` B, SHA-256 `ce482e9a…d807`);
+  Czytanki v38 `LCB_Czytanki_PL_2026-12-05_v38.zip` (112 MD, `3 135 044` B,
+  SHA-256 `6dd8b008…feb0`; zmienione 21 plików: historie Tożsamości i pliki
+  ID 10 Grzeszników, spis — historie z EN bez przekładu 123 → 105).
+
+## E-113 · 2026-12-05 · K18: teksty AI zgodne z formami Tłumacza + zwrotka LC_PL7.1 — patch v46, Czytanki v39
+
+- **Polecenie Właściciela** (po raporcie E-112): „tak, ujednolić co trzeba z
+  wersją tłumacza”, a przed produkcją paczek — zaimportować z Dysku
+  `LC_PL7.1.zip` („delikatne korekty”).
+- **LC_PL7.1:** `7 012 852` B, MD5 `a76aa640…8308` (zgodny z Dyskiem), te same
+  88 plików co `LC_PL7`; różni się 12 scen `identity-01…12` — 443 linie `PL:`,
+  głównie dosłowne „dziecko” (아이) zastąpione imieniem lub zaimkiem
+  Grzesznika z właściwym rodzajem („Yi Sang wsunął miecz…”, „Faust wsunęła
+  nadajnik…”). W repozytorium `zwrotki/tlumacz/LC_PL7.1/` tylko te 12 plików
+  (pakiet częściowy, jak `LC_PL1`), w `REJESTR.json` po `LC_PL7`
+  (`starszy_pakiet: true`). Magazyn: 443 wpisy Tłumacza w `StoryData`
+  zmieniły brzmienie, liczba wpisów bez zmian (`37 617`).
+- **K18 (AI):** ręczna tabela `paczki_ai/K18_spojnosc_reczne.tsv` (113
+  reguł, każda z KR i źródłem: tytuł Tożsamości z `Personalities` albo
+  tekst Tłumacza), `korekta_ai.py podmiany` → `zwrotki/ai/K18_zgodnosc_z_LC_PL7/`
+  (29 plików MD), w rejestrze po `B04`. Zmieniono 361 adresów AI w 65
+  plikach logicznych (469 podmian); wpisy Tłumacza nietknięte, `origin: ai`
+  zachowany. Większość rozbieżności to resztki sprzed LC_PL7 (tytuły
+  Tożsamości z LC_PL5/6). Największe grupy: 인격 osobowość → Tożsamość (64),
+  Kamerdyner → Butler (20), Salsu → Zabójca Rodu Ostrza (18), Rep →
+  Szef/Szefowa (18), Wichrowe Wzgórza → Wuthering Heights (14), Biuro
+  Trzonowca → Trzonowiec (12), szyk „Południowa/Wschodnia Sekcja N
+  Stowarzyszenia X” (16), Biura Kropki → Kropka (10), Chief Butler (10),
+  Kapitan → Wicedowódca Klanu Kurokumo (10), „… Serdecznego/Środkowego” →
+  „… Palca” (18), Różany Klucz (9), Ring → Serdeczny Palec (9), Ryośu →
+  Ryōshū (8), Kapitan Zespołu Dowodzenia → Szef Zespołu Kontroli (8), Piraci
+  Dwóch Haków (8), Heishou Przodownik Gałęzi (8), La Manchalandu (7), Ojciec
+  Serdecznego Palca (7), Zastępca kapitana, Dead Rabbits, Ognista Pięść (po 6),
+  Warp, Devyat' (po 5), Balwierz, Osobliwość, Awangarda Udjat (po 4) i
+  pojedyncze (Proboszcz, Kamelia, Łowca zbiegów, Pracownik ekscyzji, Zespół
+  Dedukcji Terenowej, Pomoc kuchenna, Zielony Świt, Próba Bursztynowego Świtu).
+- **Decyzje:** zgodnie z odpowiedziami Właściciela z E-107 — w tekstach AI
+  „Ojciec X” / „Uczeń X” / „Uczennica X” (pasywki Domu Pająków), interpunkcja
+  i styl bez zmian; przy kobiecie forma żeńska słowa Tłumacza (Agentka
+  porządkowa — Ryōshū, Szefowa porządkowych i Poborczyni siłowa — Outis,
+  Szefowa Outis); przy mężczyźnie forma Tłumacza („Agent porządkowy … Yi Sang”,
+  „Zastępca kapitana” zamiast „Pierwsza Oficer” u Gregora). Bez zmian:
+  „Kompendium Anomalii”, LobbyBGM „Cut Your Rings” / „Fallen Rings”, różnice
+  samego rodzaju, odmiany lub wielkości liter, „E.G.O::”, identyfikatory
+  `[…TheRings]`. `SLOWNIK_TERMINOW.md`: nowa notka i 19 wierszy „K18” w
+  tabeli form wycofanych.
+- **Kontrola:** testy 117/117, `check_repository` OK, `rebuild_store.py
+  --check` OK (bajt w bajt); w magazynie zmieniło się wyłącznie 443 wpisy
+  Tłumacza (StoryData) i 361 wpisów AI, 0 usuniętych.
+- **Wydanie:** patch v46 `LCB_PL_Polski_27030324.zip` (na Dysku
+  `LCB_PL_Polski_27030324_v46.zip`; `7 648 550` B, SHA-256 `504b448c…c887`,
+  `120 960 / 193 512` = `62,51%`); Czytanki v39
+  `LCB_Czytanki_PL_2026-12-05_v39.zip` (112 MD, `3 134 534` B, SHA-256
+  `d57a665b…be39`; zmienione 32 pliki: historie Tożsamości, pliki ID,
+  deploymenty i fabuła z tytułami Tożsamości). v45 i v38 przeniesione do kosza.
+
+## E-114 · 2026-12-05 · K19: imiona mówców i tytuły w historiach Tożsamości (AI) — patch v47, Czytanki v40
+
+- **Polecenie Właściciela** (czytając historię „Średni Młot N Corp.” Don
+  Quixote): „Czemu to wszystko jest nieprzetłumaczone? Dużo takich jest w
+  historiach IDs? Nie chodzi mi o same dialogi, ale o nazwy mówców. […]
+  Przetłumaczysz na razie t?” Wyjątek od D-13 dopisany w `docs/DECYZJE.md`.
+- **Diagnoza:** imiona mówców / tytuły / miejsca to osobny słownik
+  (`mowcy-i-miejsca.md` w pakiecie Tłumacza → `slowniki.json` `story.*`).
+  Na `1 536` pozycji Tłumacz wypełnił `275`; pustych było `1 261` (mówcy 423,
+  miejsca 381, tytuły 288, modele 169) — te w Czytankach i w grze zostawały po
+  angielsku (Terrified Prosthesis, Solemn Inquisitor, Stern Inquisitor…). W
+  historiach Tożsamości występowało `405` pustych pozycji (`361` wyłącznie
+  tam).
+- **K19 (AI):** `zwrotki/ai/K19_mowcy_ID/PL/sceny/mowcy-i-miejsca.md` (format
+  pakietu, tylko wypełnione pozycje), w rejestrze po `K18`. Zakres: historie
+  Tożsamości + sceny z kwestiami Tłumacza = `414` pozycji (207 imion mówców,
+  11 imion postaci z tabeli modeli, 196 tytułów; w tym 2 napisy tylko-EN z
+  historii Heathcliffa P10705). Miejsca i nazwy występujące tylko w Cantach
+  bez przekładu Tłumacza — poza zakresem (`847`).
+- **Zasady:** tytuły Tożsamości dosłownie z `Personalities` (Tłumacz: Średni /
+  Wielki / Mały Młot N Corp., Wicedowódca Klanu Kurokumo, Capitano Nocnych
+  Szydeł, Zastępca kierownika LCCB, „Południowa Sekcja N Stowarzyszenia X” →
+  w tytułach bez kierunku „Sekcja N Stowarzyszenia X”…); pozostałe wg form
+  Tłumacza z magazynu (이단심문관 Inkwizytor, 의체 proteza, 혈귀 Krwiopijca,
+  작은 형님/아우 Starszy/Młodszy Brat, 큰 형님 Wielki brat, 어르신 Starszy,
+  주민 mieszkaniec, 시민 obywatel, 사병 najemnik, 부장 Dyrektor, 점원
+  Sprzedawca, 피주머니 Bukłak Krwi, 붉은 신 Szkarłatny Bóg, 환상체 Anomalia…)
+  i D-14; „Ojciec X” / „Uczeń X” / „Uczennica X” (E-107); formy żeńskie przy
+  kobietach (Szefowa Zespołu Kontroli — Faust, jak u Tłumacza w dialogu;
+  Szefowa Zespołu Bezpieczeństwa — Ryōshū, Szefowa Zespołu Szkoleniowego —
+  Outis, Uczennica Środkowego Palca — Ishmael, Pracownica Zespołu Informacji —
+  Vera). Przykłady z P10304: 경악한 의체보유자 Przerażony człowiek z protezą,
+  중후한 이단심문관 Dostojny Inkwizytor, 근엄한 이단심문관 Surowy Inkwizytor,
+  사로잡힌 의체보유자 Schwytany człowiek z protezą. Odrzucone kandydaty AI z
+  magazynu: 부하 „Obciążenie”, 보좌 „Asysta przy Boskości”, 앰버 „Bursztyn”,
+  혈귀 „Krwiożerca”. Limit pola (43 znaki) sprawdzony.
+- **Kontrola:** import bez ostrzeżeń, w `story.*` 414 nowych wpisów AI (wpisy
+  Tłumacza bez zmian: 127 mówców, 71 miejsc, 60 tytułów, 17 modeli);
+  `rebuild_store.py --check` OK, testy 117/117, `check_repository` OK. W
+  Czytankach historii Tożsamości nie zostało żadne angielskie imię/tytuł z
+  zakresu (poza nazwami identycznymi w PL: Sancho, N Corp.).
+- **Wydanie:** patch v47 `LCB_PL_Polski_27030324.zip` (na Dysku
+  `LCB_PL_Polski_27030324_v47.zip`; `7 652 322` B, SHA-256 `d8d1b560…23d7`,
+  `130 821 / 193 512` = `67,60%`); Czytanki v40
+  `LCB_Czytanki_PL_2026-12-05_v40.zip` (112 MD, `3 135 618` B, SHA-256
+  `49b5e33e…7202`; zmienione 25 plików: 13 historii Tożsamości i 12 rozdziałów
+  fabuły z tymi mówcami). v46 i v39 przeniesione do kosza.
+
+## E-115 · 2026-12-05 · Czytanki v41: bez licznika „N-ta Tożsamość X” w plikach ID
+
+- **Polecenie Właściciela:** „czy możesz usunąć z czytanek - identity* takie
+  wiersze: > Druga Tożsamość Ryōshū. To odliczanie nic nie wnosi, tylko mi
+  przeszkadza.”
+- `tools/build_profiles.py` nie wypisuje już pola `desc` z `Personalities`
+  (we wszystkich 197 Tożsamościach to wyłącznie licznik: „Pierwsza Tożsamość
+  Yi Sanga”, EN „Don Quixote's 13th Identity”, KR „…의 n번째 인격”). Akta
+  więźnia (cytat „Akta więźnia”) bez zmian. Przekład w magazynie i patch v47
+  bez zmian.
+- Przebudowane `plik_ID_PL` (12 plików, −197 wierszy) oraz `plik_ID_EN` /
+  `plik_ID_KR` (te same wiersze; przy okazji zaległe etykiety builderów, np.
+  „Progi Przełamania”, „Przynależność” po nazwie frakcji).
+- **Wydanie:** Czytanki v41 `LCB_Czytanki_PL_2026-12-05_v41.zip` (112 MD,
+  `3 134 256` B, SHA-256 `2dcf2c2e…dc53`); v40 przeniesione do kosza.
+
+## E-116 · 2026-12-05 · Zwrotka Tłumacza LC_PL8 + K20 — patch v48, Czytanki v42
+
+- **Polecenie Właściciela:** „Na drive znajdziesz nowe tłumaczenie LC_PL8.zip
+  z poprawionym tłumaczeniem i nowymi tłumaczeniami. Tradycyjna procedura —
+  import, patch i czytanki.”
+- **LC_PL8:** `7 038 204` B, MD5 `fe903c39…ebf5` (zgodny z Dyskiem); te same
+  88 plików co `LC_PL7`, bez zmian poza liniami `PL:`. Różni się 16 plików:
+  sceny `identity-01, 03, 04, 05, 07, 10, 11, 12` i karty `02_tozsamosc_*_a`
+  tych Grzeszników. W repozytorium `zwrotki/tlumacz/LC_PL8/` tylko te pliki
+  (jak `LC_PL7.1`), w `REJESTR.json` po `LC_PL7.1` (`starszy_pakiet: true`).
+- **Treść:** 587 nowych przekładów — historie (386 linii) i karty (opis,
+  kwestie Tożsamości) 8 Tożsamości: P10107 Pierwszy oficer Pequoda Yi Sang,
+  P10306 Młodsza Siostra Środkowego Palca Don Quixote, P10406 Zastępca
+  kierownika LCCB Ryōshū, P10507 Młodszy Brat Środkowego Palca Meursault,
+  P10707 Harpunnik Pequoda Heathcliff, P11008 Dyrektor Sekcji 4 Stowarzyszenia
+  Cinq Sinclair, P11106 Sekcja 4 Stowarzyszenia Cinq Outis, P11207 Zastępca
+  kapitana Piratów Dwóch Haków Gregor. 2 zmiany: umiejętności Ryōshū z Sekcji
+  6 Seven 슬래시 Cięcie → **Slash**, 스워시 Zamaszyste cięcie → **Swash**
+  (spójnie z „Upper Slash”; pytanie Właściciela po E-115). Ostrzeżenie
+  importu (1) bez zmian względem LC_PL7: tytuł 11203 „Zastępca
+  kierownika\npierwszej klasy G Corp.” 43 > 40 znaków (dwie linie).
+- **Magazyn:** wpisy Tłumacza `37 617` → `38 221` (539 nowych, 65 tekstów AI
+  zastąpionych, 3 zmienione), AI `74 056` → `73 991`; K18 obejmuje teraz 359
+  adresów (2 przejął Tłumacz).
+- **K20 (AI):** Tłumacz odmienia w opisach Tożsamości „Ósma Tożsamość
+  Sinclaira”, „Siódma Tożsamość Gregora”; 34 opisy AI („N-ta Tożsamość
+  Gregor / Sinclair”) dostosowane (`paczki_ai/K20_odmiana_desc.tsv`,
+  `korekta_ai.py podmiany` → `zwrotki/ai/K20_odmiana_z_LC_PL8/`). Opisy nie
+  trafiają do Czytanek (E-115), tylko do gry.
+- **Kontrola:** `rebuild_store.py --check` OK, testy 117/117,
+  `check_repository` OK.
+- **Wydanie:** patch v48 (`LCB_PL_Polski_27030324_v48.zip`; `7 651 752` B,
+  SHA-256 `ea46122c…618d`, `131 360 / 193 512` = `67,88%`, Tłumacz `47 683`
+  = `24,64%`); Czytanki v42 `LCB_Czytanki_PL_2026-12-05_v42.zip` (112 MD,
+  `3 133 879` B, SHA-256 `9a2a5ff3…1269`; zmienione 17 plików: historie i pliki
+  ID 8 Grzeszników, spis). v47 i v41 przeniesione do kosza.
+

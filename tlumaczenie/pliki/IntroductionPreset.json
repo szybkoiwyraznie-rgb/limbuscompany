@@ -1237,7 +1237,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_sentence_37].content": {
-      "pl": "Mephi kocha {0}.",
+      "pl": "Mefi kocha {0}.",
       "kr_sha256": "3c9e6b06ca18e70ebfa20baae01b60b5d3082feaa9ef2bf2ff253ffe962231ec",
       "en_sha256": "9ccfb9a5835dda8a21fcec54cbfca9f8caff8d70965e94287e95d15cd44f3d10",
       "origin": "ai"
@@ -1849,7 +1849,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_130].content": {
-      "pl": "Kamerdyner",
+      "pl": "Butlerzy",
       "kr_sha256": "7e391f51bf47f8714609fa5b215e64ec78a8e1ceeb3361788c2556d02d97664e",
       "en_sha256": "676e2d10c4e5403d984a7082eb9f0541a073c75b5a3ae776c4f91f4ed6b601df",
       "origin": "ai"
@@ -2101,7 +2101,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_169].content": {
-      "pl": "Złowroga Kula",
+      "pl": "Złowieszcza Kula",
       "kr_sha256": "e9d43a5a1796343dd6355379bd406d0a6bdbdec45dc2d5e6b5bd506760ca5d49",
       "en_sha256": "edf02308fdfe774b6b7ac84410f1aaba014cf7ec92cd8db49d685b13ee535bb8",
       "origin": "ai"
@@ -2215,7 +2215,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_186].content": {
-      "pl": "Biuro Ognistej Pięści",
+      "pl": "Biuro Ognista Pięść",
       "kr_sha256": "d7b80f6c4181e91f976bedd02fc069cee17617dea89572d0b51e5ba6a041b165",
       "en_sha256": "a2eaf69d6c9df1a20914a77c6d06dfcf9ed1e738dd80a54c68d085ef2d909cbe",
       "origin": "ai"
@@ -2563,7 +2563,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_238].content": {
-      "pl": "Harmonia",
+      "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
       "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
       "origin": "ai"
@@ -2623,7 +2623,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_247].content": {
-      "pl": "Pajęcza Nić",
+      "pl": "Pajęczyny",
       "kr_sha256": "5806eb3f0ec42e5a771d5be37889b507ea11772d0946aa00adc1d88c6d1743a6",
       "en_sha256": "516278bb0dfb3bd22b08a23ffb8e17f03ca8bd232b9a41494c99153998827a92",
       "origin": "ai"
@@ -2911,7 +2911,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_40].content": {
-      "pl": "Grzesznik",
+      "pl": "Grzesznicy",
       "kr_sha256": "dff14b7f8cd694d3427df39c3e94e4facd9e231472615a34ec9b72c48054ec70",
       "en_sha256": "848b037c01d501e78e9ddc022a567dc72cfa662340c640807e8c54a93f8d62dd",
       "origin": "ai"
@@ -2953,7 +2953,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_47].content": {
-      "pl": "Przebity Zaułek",
+      "pl": "Otwarty zaułek",
       "kr_sha256": "2ffc5115136fa16a275fef5093f2077d3ad5d3d12b3583a4498e101aeed152fe",
       "en_sha256": "d891bda3fbacc916930cb95ff7f1f7ae9fc534a4aea1d06abba20e8f067d3956",
       "origin": "ai"
@@ -3043,7 +3043,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_60].content": {
-      "pl": "Wino Wróżek",
+      "pl": "Wróżkowe Wino",
       "kr_sha256": "8e8b5db1eb126bda14ac0a45ab8cb41439071c8dc247c42dac6f9a2ed0adb9e5",
       "en_sha256": "7241d6136a309ddf6a1099ed2d7d8486868743cd3f8b2731e062e8e0a13ad2ff",
       "origin": "ai"
@@ -3145,7 +3145,7 @@
       "origin": "ai"
     },
     "dataList[id=introduce_word_76].content": {
-      "pl": "Pociągi WARP",
+      "pl": "Pociągi Warp",
       "kr_sha256": "116df1f992d80efb95c67c748e90e44fcccb7a72251de73024e5db54a433f6f7",
       "en_sha256": "dd2d502a89508de5f6d61f4c538acfbb1937281bfa266bb901e183a427abba5f",
       "origin": "ai"

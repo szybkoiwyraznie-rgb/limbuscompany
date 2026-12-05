@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[key=D10009].texts[#0].text": {
-      "pl": "Jeśli Kierownik Wykonawczy wciąż czuje zmęczenie, proszę odpocząć dłużej. Wystarczy rozkaz, a ja, Outis, wydzielę oddział poszukiwawczy i...",
+      "pl": "Jeśli Kierownik wciąż czuje zmęczenie, proszę odpocząć dłużej. Wystarczy rozkaz, a ja, Outis, wydzielę oddział poszukiwawczy i...",
       "kr_sha256": "78fcbe3593f48d44e5721b623f06add2653f36d93edc1f838c3e254a23fecb81",
       "en_sha256": "4b3c41acbf85e6610fd202116d558205e168de7b294afc09b4d788117f6d5a9b",
       "origin": "ai"
@@ -175,7 +175,7 @@
       "origin": "ai"
     },
     "dataList[key=D10009].texts[#2].text": {
-      "pl": "Jak przystało na Kierownika Wykonawczego. Jest wzorem dla każdej jednostki pod twoim dowództwem...",
+      "pl": "Jak przystało na Kierownika. Jest wzorem dla każdej jednostki pod twoim dowództwem...",
       "kr_sha256": "ae930ede5c6475b32785319adec3ea012946fc96ea13dbe9b0aedcf8183833ac",
       "en_sha256": "04770963f7d07286e8e5895bb15da80662d1367b29bbbe5f3a79ec9f3252e18c",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[key=D1003].texts[#7].text": {
-      "pl": "Teren poza tymi drzwiami nie został jeszcze skontrolowany, Kierowniku Wykonawczy. Proszę wycofać się na dystans obronny. Heathcliff wybije drzwi i rozpozna przód.",
+      "pl": "Teren poza tymi drzwiami nie został jeszcze skontrolowany, Kierowniku. Proszę wycofać się na dystans obronny. Heathcliff wybije drzwi i rozpozna przód.",
       "kr_sha256": "2248a77c9006f16c78b5ebd3c9772aab5ce89dca6514804bbd35c024c237059b",
       "en_sha256": "ebf6ee3dc1eea1d689a0b6cbcc15f858035428cd7628ffa9fc3db5230e92625b",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[key=D1003].texts[#9].text": {
-      "pl": "Hm. Słuszna uwaga. Jak to ten pan ujął, Kierowniku Wykonawczy. Rozpoznanie za tymi drzwiami należy odłożyć...",
+      "pl": "Hm. Słuszna uwaga. Jak to ten pan ujął, Kierowniku. Rozpoznanie za tymi drzwiami należy odłożyć...",
       "kr_sha256": "1b7653f4133ae7be4d0cad41bb4dd0d5c42fae8adfb6f5fdc154ec81a8d09148",
       "en_sha256": "5870b6bec7630975c80e7a5012ba721e782f1094d3484ddf190f564e06b0a665",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[key=D1006].texts[#1].text": {
-      "pl": "Kierownik Wykonawczy prowadzi metodyczne przeszukanie terenu! Nawet te armatury mogą kryć poszlaki rozstrzygające dla operacji!",
+      "pl": "Kierownik prowadzi metodyczne przeszukanie terenu! Nawet te armatury mogą kryć poszlaki rozstrzygające dla operacji!",
       "kr_sha256": "7cf397848dc29e46c85e3b5aa628f0a258b7901da9b1ce209ed65b8172cd403f",
       "en_sha256": "b4d890cb628872ff7749bcfafbd0d25b3607a7272bc4fb5f6e024258a1650d65",
       "origin": "ai"
@@ -691,7 +691,7 @@
       "origin": "ai"
     },
     "dataList[key=D10088].texts[#0].text": {
-      "pl": "Powinniśmy ustanowić to miejsce bazą wypadową i najpierw rozpoznać okolicę, Kierowniku Wykonawczy.",
+      "pl": "Powinniśmy ustanowić to miejsce bazą wypadową i najpierw rozpoznać okolicę, Kierowniku.",
       "kr_sha256": "a06d2f4d8dbabfc6bc6aff34d9d7eab840289fa0d2cda02accbd9a01fea75d73",
       "en_sha256": "c6946a034fada748b8d3b2301a6c38eceb9d3d78a548fc058361caabf497a2d1",
       "origin": "ai"
@@ -1009,7 +1009,7 @@
       "origin": "ai"
     },
     "dataList[key=D1938].texts[#0].text": {
-      "pl": "Dość frustrujące jest to, że uwięziony w tym miejscu nie mogę służyć pomocą. Gdyby mnie potrzebowano, Kierowniku Wykonawczy, ja, Outis, jestem gotowa służyć na twój rozkaz.",
+      "pl": "Dość frustrujące jest to, że uwięziony w tym miejscu nie mogę służyć pomocą. Gdyby mnie potrzebowano, Kierowniku, ja, Outis, jestem gotowa służyć na twój rozkaz.",
       "kr_sha256": "aeeed7922c8b46d7b8309375a007bc26d6c58aee7888c8a719a98ebf92d69b1e",
       "en_sha256": "558cb5e1a13580a619cf9094e7f7e2aeda3e8e1f39792cbd774afd615b4a86d9",
       "origin": "ai"
@@ -1369,7 +1369,7 @@
       "origin": "ai"
     },
     "dataList[key=D_VIPUP_AMETHYST].texts[#2].text": {
-      "pl": "<color=#ebcaa2>W Grand Magasin Sisyphe klienci, którzy wydają więcej, zyskują status godny ich mecenatu. Zachęcamy do dalszych zakupów i wspinania się ku naszym najwyższym poziomom.</color>",
+      "pl": "<color=#ebcaa2>W Domu Towarowym Sisyphe klienci, którzy wydają więcej, zyskują status godny ich mecenatu. Zachęcamy do dalszych zakupów i wspinania się ku naszym najwyższym poziomom.</color>",
       "kr_sha256": "2a075e3dc25e2b02b252a8d7192f93d63fa3d794577abb4564221369ce325f32",
       "en_sha256": "2540c0d0244b36038c78e6fc1cd65a2facda7b18ff857dbbee0069e35eefe146",
       "origin": "ai"

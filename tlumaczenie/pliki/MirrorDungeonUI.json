@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=mirrordunge_ego_gift_history_button_label].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_acquire_ego_gift_popup].content": {
-      "pl": "Zdobyto Dar E.G.O!",
+      "pl": "Zdobyto E.G.O Gift!",
       "kr_sha256": "8b0bac37c1d9aaafdd98a98e437bebd11617a85c6166bbf7d612afade4e932a0",
       "en_sha256": "0eea61a2291a438f9979eced4b75c59f7935cfef110ee6e75e9205bfe6963fd2",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeon_select_start_character].content": {
-      "pl": "Wejdź do Świata Lustrzanego",
+      "pl": "Wejdź do lustrzanego świata",
       "kr_sha256": "a5b60f00fc1affe66172069360140f122e6a0ba31577e78bdc013c27ea0e25d7",
       "en_sha256": "29461a445ea4c205405873dada212f5f71efb6e16230043e284c17331933429b",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=mirrordungeonui_acquire_new_character].content": {
-      "pl": "Zdobyto Tożsamość",
+      "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "fad30223c13110676c5a1eb60650bf41ad8d5e0f4aba64a0c20533d42f8f81f4",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=select_ego_gift].content": {
-      "pl": "Wybierz Dar E.G.O",
+      "pl": "Wybierz E.G.O Gift",
       "kr_sha256": "f530ed4cce8291e90bf4155e05604b87f41ebd3a4c7bab200ccac550d9479636",
       "en_sha256": "0d2fc30708f26ca2ff4c64a521d0ff394fb581529e14ea1c7dea1d302b562dff",
       "origin": "ai"

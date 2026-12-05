@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[key=Q-3010].steps[#0].goalDescription8": {
-      "pl": "Zdobądź Złotą Skórę Kierownika 3. Piętra",
+      "pl": "Zdobądź Złotą Skórę Kierownika piętra 3",
       "kr_sha256": "f93ae0126c2351d20e40855ae2d37a3de75a91e1f03ff815b86333956de8fc63",
       "en_sha256": "0763d1910f781890fd722c2ae928d38e78c0c97fff76adadac1962981e5c0acf",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[key=Q-3011R].description": {
-      "pl": "Cena oddania ramienia była za wysoka. Wróćmy do Sous Chef ze Strefy Gastronomicznej na poziomie -1 i zaoferujmy jej inną zapłatę za Złotą Skórę.",
+      "pl": "Cena oddania ramienia była za wysoka. Wróćmy do Sous Chef ze Strefy gastronomicznej na poziomie -1 i zaoferujmy jej inną zapłatę za Złotą Skórę.",
       "kr_sha256": "81e062f3ef82027bc651cbe386941c921cd8bb19a058dd48492c8548350a9104",
       "en_sha256": "886e8c3bf2b3ba590f12a1af009226479322c2d8a546ba04dfb6149b43271793",
       "origin": "ai"
@@ -319,13 +319,13 @@
       "origin": "ai"
     },
     "dataList[key=Q-3011].description": {
-      "pl": "Nadzorca zażądał ośmiu skór; ta pochodzi z poziomu -1.\nOderwij ją od Sous Chef ze Strefy Gastronomicznej.",
+      "pl": "Nadzorca zażądał ośmiu skór; ta pochodzi z poziomu -1.\nOderwij ją od Sous Chef ze Strefy gastronomicznej.",
       "kr_sha256": "fdd0923d9250dd12fdc53e21d07e4fdc5c487a5c62b7d8fe72000e197bfe6375",
       "en_sha256": "15c4a80395bcb765e322329c269afd89da5f5f839491e6d70ee723d189cd93f3",
       "origin": "ai"
     },
     "dataList[key=Q-3011].steps[#0].goalDescription1": {
-      "pl": "Do Strefy Gastronomicznej poziomu -1",
+      "pl": "Do Strefy gastronomicznej poziomu -1",
       "kr_sha256": "190e29476e024d11b1b7af484c557981689fa1941c79571befc68aa8f006ff69",
       "en_sha256": "acf9163bf21ffb6c51fb1f732cc23cfe84edb516f8eafd960c1ee46bacba46a7",
       "origin": "ai"
@@ -391,19 +391,19 @@
       "origin": "ai"
     },
     "dataList[key=Q-3014].description": {
-      "pl": "Nadzorca zażądał ośmiu skór; ta pochodzi z 3. piętra.\nOderwij ją od Kierownika 3. Piętra.",
+      "pl": "Nadzorca zażądał ośmiu skór; ta pochodzi z 3. piętra.\nOderwij ją od Kierownika piętra 3.",
       "kr_sha256": "932c67d1786c4cedbdc7d6341810008681c557a69ed23cdba5310cfd0b843385",
       "en_sha256": "a46ce8f3d3d4984324deb06cd6c453dd498e8c0142e72686fc97fd04e6fb60b5",
       "origin": "ai"
     },
     "dataList[key=Q-3014].steps[#0].goalDescription1": {
-      "pl": "Do pokoju Kierownika 3. Piętra",
+      "pl": "Do pokoju Kierownika piętra 3",
       "kr_sha256": "9d1257d1430c5d540a0878b52b210904b240419dd01cb3ee336bb5dbaeb95601",
       "en_sha256": "26b73382f9a86e59aaa8cf30686e69a624b951df226920becaede70633512afa",
       "origin": "ai"
     },
     "dataList[key=Q-3014].steps[#0].goalDescription2": {
-      "pl": "Złota Skóra Kierownika 3. Piętra (8/8) zdobyta",
+      "pl": "Złota Skóra Kierownika piętra 3 (8/8) zdobyta",
       "kr_sha256": "e18c38f04d610daab8ad3f0f117caf0800c345b0b467b9eb7864c4731ecdc550",
       "en_sha256": "beb844867d0098d07b22b01c010f8c36a9c5bc900a39a8b7469b4fdc57debd8f",
       "origin": "ai"

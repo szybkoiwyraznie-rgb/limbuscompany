@@ -1,25 +1,25 @@
 {
   "entries": {
     "dataList[id=BloodDinner].desc": {
-      "pl": "- Maks. wartości: 999\n- Przechowuje obrażenia Krwawienia zadane w tym miejscu\n- Resetuje się przy zmianie miejsca walki\n- Wartość jest współdzielona przez wszystkie postacie\n- Jeżeli wśród sojuszników jest wyższy Pokrewny, który w tej samej turze zużywa Krwawą Ucztę, ta jednostka nie może jej zużyć, dopóki nie zrobi tego tamten sojusznik",
+      "pl": "- Maks. wartości: 999\n- Przechowuje obrażenia Krwawienia zadane w tym miejscu\n- Resetuje się przy zmianie miejsca walki\n- Wartość jest współdzielona przez wszystkie postacie\n- Jeżeli wśród sojuszników jest wyższy Pokrewny, który w tej samej turze zużywa Krwawą ucztę, ta jednostka nie może jej zużyć, dopóki nie zrobi tego tamten sojusznik",
       "kr_sha256": "76feff4fdbf84cab97dac30adbc92657845f44117ec2f25b2b44f6b54b45a33f",
       "en_sha256": "e225526dc70f1da9edbba7afe33ae102ab9d6f25dfe2a6012d004b74b0fa1f11",
       "origin": "ai"
     },
     "dataList[id=BloodDinner].name": {
-      "pl": "Krwawa Uczta",
+      "pl": "Krwawa uczta",
       "kr_sha256": "f5700dcc78928782572f472a62c7e0593254d34c4f4fff89ceaf59d0571c5411",
       "en_sha256": "cf9136a9b13a7e14df15e39eae75ce74e860e431241fa8fe1a80bc223afb7591",
       "origin": "ai"
     },
     "dataList[id=BloodDinner_Accumulation].desc": {
-      "pl": "- Maks. wartości: 999\n- Wyświetla łączną liczbę Krwawej Uczty skonsumowanej w tej walce",
+      "pl": "- Maks. wartości: 999\n- Wyświetla łączną liczbę Krwawej uczty skonsumowanej w tej walce",
       "kr_sha256": "9263d5e4d8432933d7480174fe1ee6b77628980a1a260573480436b04673ff34",
       "en_sha256": "15a6231c7135e24d32636bfcc8ab87660e984551ee3ff697c812b3041ae973a5",
       "origin": "ai"
     },
     "dataList[id=BloodDinner_Accumulation].name": {
-      "pl": "Skonsumowana Krwawa Uczta",
+      "pl": "Skonsumowana Krwawa uczta",
       "kr_sha256": "2b3d707e6f46325c2b6e5532ab854ad0dccd375c923c16b3a8f7c04c60fb5ae3",
       "en_sha256": "28eccac01c58451b73f35ecec5f55c6f6938a0661cce9b3d83edd7f3d4f9d82b",
       "origin": "ai"
@@ -37,43 +37,43 @@
       "origin": "ai"
     },
     "dataList[id=BloodScissorThree].desc": {
-      "pl": "- Maks. wartości: 30\n- Krwawe Ostrza Nożyc 3. stopnia\n- Na początku tury zyskuje 2 Wzrostu Poziomu Ataku i 1 Spadek Poziomu Obrony za każde 5 wartości\n- Służy Umiejętnościom specjalnym",
+      "pl": "- Maks. wartości: 30\n- Krwawe ostrza nożyc 3. stopnia\n- Na początku tury zyskuje 2 Wzrostu Poziomu Ataku i 1 Spadek Poziomu Obrony za każde 5 wartości\n- Służy Umiejętnościom specjalnym",
       "kr_sha256": "8d20ff5fb7d20e5b3c21d7e9d01580370b2e12a45cdf2f2024a5e606687edf5a",
       "en_sha256": "ef2afcb203b44eabcc710d24ca2a3649b8254ec80158cb5385a61b38061ddf14",
       "origin": "ai"
     },
     "dataList[id=BloodScissorThree].name": {
-      "pl": "Krwawe Ostrza Nożyc III",
+      "pl": "Krwawe ostrza nożyc III",
       "kr_sha256": "ed11404c5c07cbc36e9071a05589c4cfcbf0041cfac84913f080264985eef545",
       "en_sha256": "22c382b368a738a0762230a1d528ef28528b03f86f8dfeb6458d18c3653f56df",
       "origin": "ai"
     },
     "dataList[id=BloodScissorTwo].desc": {
-      "pl": "- Maks. wartości: 20\n- Krwawe Ostrza Nożyc 2. stopnia\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony za każde 5 wartości\n- Służy Umiejętnościom specjalnym",
+      "pl": "- Maks. wartości: 20\n- Krwawe ostrza nożyc 2. stopnia\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku i 1 Spadek Poziomu Obrony za każde 5 wartości\n- Służy Umiejętnościom specjalnym",
       "kr_sha256": "599a0e8849084eb6b6e201e8a25e650dea000eaa03997e3982a57f5fc9a5b4b5",
       "en_sha256": "f03a442ca9ffcf831589a9af3fa167cfae13b22cb08434d01eafc0c629ef68cb",
       "origin": "ai"
     },
     "dataList[id=BloodScissorTwo].name": {
-      "pl": "Krwawe Ostrza Nożyc II",
+      "pl": "Krwawe ostrza nożyc II",
       "kr_sha256": "02c0fdf90f3af49b7ce32c16b5e1f9fcabee8382166b8e439b7d8fe7d7472d1b",
       "en_sha256": "635ab26cfe80f2e717bfa36fec6bb3340a9a02bdd1a11c6cf909805f4ede0346",
       "origin": "ai"
     },
     "dataList[id=BloodScissor].desc": {
-      "pl": "- Maks. wartości: 10\n- Krwawe Ostrza Nożyc 1. stopnia\n- Służy Umiejętnościom specjalnym",
+      "pl": "- Maks. wartości: 10\n- Krwawe ostrza nożyc 1. stopnia\n- Służy Umiejętnościom specjalnym",
       "kr_sha256": "4b2fd6d40067381f11d8e5d273c94a11f745d4dbee136c15fddddee7693948a2",
       "en_sha256": "2d98bddb300fe2ed6405fd5e84aea6c8e16b482a1fc60d498ec600b38175e598",
       "origin": "ai"
     },
     "dataList[id=BloodScissor].name": {
-      "pl": "Krwawe Ostrza Nożyc",
+      "pl": "Krwawe ostrza nożyc",
       "kr_sha256": "bd9326d7506e5da2b0b6b41a6452991e4b63a92a4311db6d75d937c853eb7c13",
       "en_sha256": "109e89441c0584316118c7f401a93696e2e9b7b4b73f143620cf62b344c56dc1",
       "origin": "ai"
     },
     "dataList[id=BloodShooting].desc": {
-      "pl": "Po śmierci\n- Krwawa Uczta +30\n- Zyskuje 2 Zasoby E.G.O najmniej posiadanego Grzechu\n- W następnej turze wszystkie odporności fizyczne postaci z jego drużyny rosną o 0,1. Ten efekt się kumuluje. (maks. 5)",
+      "pl": "Po śmierci\n- Krwawa uczta +30\n- Zyskuje 2 Zasoby E.G.O najmniej posiadanego Grzechu\n- W następnej turze wszystkie odporności fizyczne postaci z jego drużyny rosną o 0,1. Ten efekt się kumuluje. (maks. 5)",
       "kr_sha256": "c620f87a2e6f176d3dd2a3e72443c44159392d39fae24e4090926b2c00dc7f61",
       "en_sha256": "77559655426f8b06ac4d8227ad341981aa366cf5244494c6be7b95a965b02f8f",
       "origin": "ai"
@@ -85,13 +85,13 @@
       "origin": "ai"
     },
     "dataList[id=ConcentratedAttackMeursault].desc": {
-      "pl": "<Wyłącznie walki skupione>\nJednostka, która nałożyła Atak Skupiony, zyskuje następujące efekty zależnie od liczby stosów Ataku Skupionego na celu slocie\n1 stos: Moc Starcia +1\n2 stosy: Moc Bazowa +1\n3 stosy: Moc Bazowa +1, Moc Monety +1\n- Znika, jeżeli przez turę nakładająca jednostka nie trafi slotu z nałożonym swoim Atakiem Skupionym.\n- Znika, gdy jednostka, która nałożyła Atak Skupiony, nałoży go na inny slot.\n- Zastępowany, gdy inna postać nałoży Atak Skupiony na slot, który go już ma.\n- Na początku następnej tury, jeżeli slot z Atakiem Skupionym już nie istnieje, Ataki Skupione nałożone na wszystkie sloty tej części są przearanżowane według kolejności rozmieszczenia",
+      "pl": "<Wyłącznie walki skupione>\nJednostka, która nałożyła Skupiony atak, zyskuje następujące efekty zależnie od liczby stosów Skupionego ataku na celu slocie\n1 stos: Moc Starcia +1\n2 stosy: Moc Bazowa +1\n3 stosy: Moc Bazowa +1, Moc Monety +1\n- Znika, jeżeli przez turę nakładająca jednostka nie trafi slotu z nałożonym swoim Skupionym atakiem.\n- Znika, gdy jednostka, która nałożyła Skupiony atak, nałoży go na inny slot.\n- Zastępowany, gdy inna postać nałoży Skupiony atak na slot, który go już ma.\n- Na początku następnej tury, jeżeli slot z Skupionym atakiem już nie istnieje, Ataki Skupione nałożone na wszystkie sloty tej części są przearanżowane według kolejności rozmieszczenia",
       "kr_sha256": "b4e6cedfd6ac263036db6e149d73937a11a35363741e3572fb72c2cee71a4968",
       "en_sha256": "f01ca96731b948c6a46e5094569532515fc313df8407fa439ae296967b772d7c",
       "origin": "ai"
     },
     "dataList[id=ConcentratedAttackMeursault].name": {
-      "pl": "Atak Skupiony - Meursault",
+      "pl": "Skupiony atak - Meursault",
       "kr_sha256": "bed4338437e96ffdebabf6a3beb51146a7f49fa6b5a98ac90be0a172d6b335d5",
       "en_sha256": "fe9e784541c9c13b2d71ddc4716e9307d73999ef4bef7bc1f16a38fc99131d9d",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=ConcentratedAttack].name": {
-      "pl": "Atak Skupiony",
+      "pl": "Skupiony atak",
       "kr_sha256": "fb280bc2db6a07a33db6b54258999bb07af176987c6c9b0e1db803964c3ee327",
       "en_sha256": "87ddf36b43f6d8a99479716bb14b9659dedeaee98cd80ff72fa0354f8f39d823",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=StarvingBarberOne].name": {
-      "pl": "Zwiędnięcie",
+      "pl": "Zgrzybiałość",
       "kr_sha256": "ce2cc8c95a600ab71b7a9b07b20fc6a0295acb2815f5f1b4b38e76164de01a34",
       "en_sha256": "569e0e5a062b3f0364a21d10d68a897dd5ecff9c63ae542ad7c0c9ffaacf7994",
       "origin": "ai"
@@ -283,7 +283,7 @@
       "origin": "ai"
     },
     "dataList[id=StarvingBarberTwo].name": {
-      "pl": "Zwiędnięcie",
+      "pl": "Zgrzybiałość",
       "kr_sha256": "ce2cc8c95a600ab71b7a9b07b20fc6a0295acb2815f5f1b4b38e76164de01a34",
       "en_sha256": "569e0e5a062b3f0364a21d10d68a897dd5ecff9c63ae542ad7c0c9ffaacf7994",
       "origin": "ai"

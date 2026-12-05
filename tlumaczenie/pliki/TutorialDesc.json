@@ -157,25 +157,25 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_104_01].content": {
-      "pl": "Na pasku PŻ każdej postaci widnieją żółte linie oznaczające progi Oszołomienia.",
+      "pl": "Na pasku PŻ każdej postaci widnieją żółte linie oznaczające progi Przełamania.",
       "kr_sha256": "74f8c6e5c2fe022d2b077d82d2bab0795a750c41d262a1643f36d03ea99b7b22",
       "en_sha256": "ef9d7fc004b29f7b00cdecab7ab1d2e57a5610e4c32cec4fdbb100fc7a61002a",
       "origin": "ai"
     },
     "dataList[id=tutorial_104_02].content": {
-      "pl": "Gdy PŻ spadną poniżej progu Oszołomienia, postać przechodzi w stan „Oszołomienia”.\n„Oszołomienie” zmienia wszystkie odporności fizyczne na Podatne.\nKażdy kolejny próg Oszołomienia przekroczony w tej samej turze podnosi stopień „Oszołomienia”.\nIstnieją 3 stopnie „Oszołomienia” — im wyższy stopień, tym większe obrażenia przyjmuje cel.",
+      "pl": "Gdy PŻ spadną poniżej progu Przełamania, postać przechodzi w stan „Przełamania”.\n„Przełamanie” zmienia wszystkie odporności fizyczne na Podatne.\nKażdy kolejny próg Przełamania przekroczony w tej samej turze podnosi stopień „Przełamania”.\nIstnieją 3 stopnie „Przełamania” — im wyższy stopień, tym większe obrażenia przyjmuje cel.",
       "kr_sha256": "2e4e2cb5aaee2f075c0e015de7eefbe7d64f232f4d7965c278379ac8840bee97",
       "en_sha256": "9b922474b64ce40e481d04c33d19946046dd5bbadff844d15b4554dfbc0a3100",
       "origin": "ai"
     },
     "dataList[id=tutorial_104_02_popup_title].content": {
-      "pl": "Oszołomienie",
+      "pl": "Przełamanie",
       "kr_sha256": "836c57630ee17be686c179f4654bf088290d9549af12e059511ab8de238c769c",
       "en_sha256": "2eceafdb5ec0d4326c7ea57a9233175791914fa881c7e3961d95777246aa5193",
       "origin": "ai"
     },
     "dataList[id=tutorial_104_03].content": {
-      "pl": "Doskonale. Wróg został „Oszołomiony”. Kontynuuj walkę, wydając rozkazy zgodnie z dotychczasowymi wskazówkami.",
+      "pl": "Doskonale. Wróg został „Przełamany”. Kontynuuj walkę, wydając rozkazy zgodnie z dotychczasowymi wskazówkami.",
       "kr_sha256": "71c0e982fcc18b2729a1ab70caa2b2353fbaac7e269d2fb26e3337088949c00f",
       "en_sha256": "e0b762500bd4b63cd5651c68b5a6fbf96b4885022d3d8f6ec4c0cca8a5a68806",
       "origin": "ai"
@@ -271,7 +271,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_202_01].content": {
-      "pl": "Na początku każdej tury — niezależnie od „Oszołomienia”, „Paniki” czy „Korozji E.G.O” — dodawane są kolejne pola umiejętności zgodnie z kolejnością wystawienia w składzie.",
+      "pl": "Na początku każdej tury — niezależnie od „Przełamania”, „Paniki” czy „Korozji E.G.O” — dodawane są kolejne pola umiejętności zgodnie z kolejnością wystawienia w składzie.",
       "kr_sha256": "92f38202fe4a1adbb222f4d4dd49a6d58a25a45e83cca9307aeb429408594211",
       "en_sha256": "3e3f414e5a3ecc5cfa4d5e64b86a8ca4d77424710223d60835563bd2cac1ae10",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_301_02].content": {
-      "pl": "Umiejętności dzielą się pod względem typu ataku na „Cięcie”, „Kłucie” i „Obuch”\noraz pod względem Grzechu na „Gniew”, „Żądzę”, „Lenistwo”, „Obżarstwo”, „Posępność”, „Pychę” i „Zawiść”.\nOstateczne obrażenia zależą od odporności celu na dany typ ataku oraz Grzech.",
+      "pl": "Umiejętności dzielą się pod względem typu ataku na „Cięcie”, „Przebicie” i „Uderzenie”\noraz pod względem Grzechu na „Gniew”, „Żądzę”, „Lenistwo”, „Obżarstwo”, „Przygnębienie”, „Pychę” i „Zazdrość”.\nOstateczne obrażenia zależą od odporności celu na dany typ ataku oraz Grzech.",
       "kr_sha256": "ad6aba73ac49f6f373d6f88d50c47e80e13babbf4717708b0b01dc8745767b74",
       "en_sha256": "7a818bd53e349bb55f81c359bfdb80401e74ba3fcf0e85818bf05b0a765e76ca",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_302_08].content": {
-      "pl": "W odróżnieniu od pozostałych umiejętności obrony Kontra posiada własny Grzech i po użyciu generuje zasób E.G.O.\nPo przyjęciu trafienia postać wyprowadza atak jednostronny przeciwko agresorowi.\nJeśli jednak cios doprowadzi do Oszołomienia, Kontra nie zostanie wykonana.",
+      "pl": "W odróżnieniu od pozostałych umiejętności obrony Kontra posiada własny Grzech i po użyciu generuje zasób E.G.O.\nPo przyjęciu trafienia postać wyprowadza atak jednostronny przeciwko agresorowi.\nJeśli jednak cios doprowadzi do Przełamania, Kontra nie zostanie wykonana.",
       "kr_sha256": "49caa6c4537fb9518b68351316ffcc19ebc4fa2592171b74cb2bebeb126e4970",
       "en_sha256": "64ad91191184e8cb47c64c69b5b3689d143c96b2fc62195d7e4e581f39f03bad",
       "origin": "ai"

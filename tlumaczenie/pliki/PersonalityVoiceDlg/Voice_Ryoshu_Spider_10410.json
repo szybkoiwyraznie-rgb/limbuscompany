@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=battle_break_10410_1].desc": {
-      "pl": "Pochwianie 1",
+      "pl": "Przełamanie 1",
       "kr_sha256": "5ac266f0eccae58cf664353ec1a6fc8e32f3c558f6ae04ec34f18708acb5c711",
       "en_sha256": "89b289d5130262f05a669979173d8738011baf677e79faf834f9cd880274794a",
       "origin": "ai"
     },
     "dataList[id=battle_break_10410_2].desc": {
-      "pl": "Pochwianie 2",
+      "pl": "Przełamanie 2",
       "kr_sha256": "1bae6570fca25e215061f802146b2cdd5c3488e27e81379f2f6d518e578fc6de",
       "en_sha256": "606e30db0b21ddcbf09dc389a5c0faed281c6dec0873b67a088b49f080cdf040",
       "origin": "ai"
@@ -18,7 +18,7 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_ex_10410_1].desc": {
-      "pl": "Spełnienie dodatkowych warunków",
+      "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "b7c517bed4f3b5ef6fbf706c53b4f855bcab4f51224a4a9bccd393108345bfcb",
       "origin": "ai"

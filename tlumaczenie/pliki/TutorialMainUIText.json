@@ -127,7 +127,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoBossraid_P2_D1].content": {
-      "pl": "Walka Projekcyjna][anjyckejorP aklaW to zawartość o wysokim poziomie trudności —\nprzed podjęciem wyzwania odpowiednio rozwiń Tożsamości oraz E.G.O\ndo zalecanych parametrów.",
+      "pl": "Bój odbić][ćibdo jóB to zawartość o wysokim poziomie trudności —\nprzed podjęciem wyzwania odpowiednio rozwiń Tożsamości oraz E.G.O\ndo zalecanych parametrów.",
       "kr_sha256": "d26eb105e5ab09f8f013c3294e1fd4aac6eb61887f33d4e19ba532b5f59f14dd",
       "en_sha256": "7e57b3fa42e70b3c9b6b15c2d015f1351a9bae2d51be12209488ee20a3e07732",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoBossraid_P3_D1].content": {
-      "pl": "W Walce Projekcyjnej][ąnjyckejorP ęklaW w każdym starciu i fazie\nobowiązują specjalne efekty.\n\nUwzględnij je podczas układania drużyn,\naby zyskać przewagę w walce.",
+      "pl": "W Boju odbić][ćibdo ujoB w każdym starciu i fazie\nobowiązują specjalne efekty.\n\nUwzględnij je podczas układania drużyn,\naby zyskać przewagę w walce.",
       "kr_sha256": "7abe0b9d646a9c00d801e0e9c7fe0541258ff33ea63921ed1196f4725470adb0",
       "en_sha256": "97210548283ad93cb1a63b249c41a1596b9873a35421f7d98628c79b490e6312",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoBossraid_P4_D1].content": {
-      "pl": "Tutaj sprawdzisz ogólne zasady przebiegu\nWalki Projekcyjnej][ąnjyckejorP ęklaW.",
+      "pl": "Tutaj sprawdzisz ogólne zasady przebiegu\nBoju odbić][ćibdo ujoB.",
       "kr_sha256": "07cd630d54c9775caf6fce3be2cd871413025394eddda268742927f5bfaa58b9",
       "en_sha256": "8907c0dbbdc192a7c9b12d7f8e160faf963c2bc57ea10f7be90b1f27e8b982f2",
       "origin": "ai"
@@ -223,7 +223,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoBossraid_Title].content": {
-      "pl": "Walka Projekcyjna][anjyckejorP aklaW",
+      "pl": "Bój odbić][ćibdo jóB",
       "kr_sha256": "e739809f9ec0fac2597dbd0490154e125228f4fbe45afc3df29e22559cae30ce",
       "en_sha256": "1d3c8672f14db23ab590a28ea34b16d113f84df7070e46577495fd27ba48e89b",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5501_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Cud w Dystrykcie 20 BokGak.\n\nW trakcie wydarzenia ukończenie etapów Cudu w Dystrykcie 20, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Worki Ozdób].\n\n※ [Worków Ozdób] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Cud w Dystrykcie 20 BokGak.\n\nW trakcie wydarzenia ukończenie etapów Cudu w Dystrykcie 20, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Worki Ozdób].\n\n※ [Worków Ozdób] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "070063e29274e449750e215d03b744b0b73812f9c6fefeb1530b65c8be939ce5",
       "en_sha256": "5a289124ed15417bbde86dbb851f5080c9fff05179949d8f08c0bfd6e2edacfd",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5501_P4_D1].content": {
-      "pl": "Wystawienie E.G.O wydarzenia w drużynie zwiększa liczbę [Worków Ozdób] zdobywanych na etapach oraz w Lustrzanych Lochach.",
+      "pl": "Wystawienie E.G.O wydarzenia w drużynie zwiększa liczbę [Worków Ozdób] zdobywanych na etapach oraz w Lochach Lustra.",
       "kr_sha256": "2feb1cabcaca465ebde11cba8b7c8ef9b3c57d169afc4dab6fd331faad1973cc",
       "en_sha256": "29ff178550e6f4578f2e4a1d39b5b084a844b0b3a429987485683d8e09deda44",
       "origin": "ai"
@@ -343,7 +343,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5502_P1_D1].content": {
-      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Oddam Ciało, by Złamać Ich Kości BokGak].",
+      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Poświęcić ciało, by zmiażdżyć kości BokGak].",
       "kr_sha256": "7f968898f159ee1ab7d4e65c0b047521ff3c85a2c29c511a7934b485aabbcc61",
       "en_sha256": "c0b8c5b5cbbe48baf2e747af2402084a9da19021405e43d708f0c05a33a26694",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5502_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Oddam Ciało, by Złamać Ich Kości BokGak. W trakcie wydarzenia ukończenie etapów wydarzenia, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Zakrwawione Pochwy].\n\n※ [Zakrwawionych Pochew] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Poświęcić ciało, by zmiażdżyć kości BokGak. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Zakrwawione Pochwy].\n\n※ [Zakrwawionych Pochew] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "aa6d35c4f42b60d707268ad8eac841fb4d47eae6115ea9e57d838682af4a256f",
       "en_sha256": "a48034be080459a22fd6b810c654ad50253361980093874d92f84c1ce724e7cd",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5502_P3_D1].content": {
-      "pl": "Wydarzenie Oddam Ciało, by Złamać Ich Kości BokGak obejmuje łącznie 11 etapów (wraz z fabularnymi) oraz 1 loch.\nWalki wydarzenia zapewniają oprócz zwykłych nagród także [Zakrwawione Pochwy] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
+      "pl": "Wydarzenie Poświęcić ciało, by zmiażdżyć kości BokGak obejmuje łącznie 11 etapów (wraz z fabularnymi) oraz 1 loch.\nWalki wydarzenia zapewniają oprócz zwykłych nagród także [Zakrwawione Pochwy] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
       "kr_sha256": "5bdb25fcf8322513e76231d6792c03e5d759512c349cf419d46b8c4271ab10d4",
       "en_sha256": "6070386ea996a78bb006450cb31ec97770caf6fc4f8e7cdd22f9d893d0cd8228",
       "origin": "ai"
@@ -379,7 +379,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5502_P4_D1].content": {
-      "pl": "Wystawienie Tożsamości wydarzenia w drużynie zwiększa liczbę [Zakrwawionych Pochew] zdobywanych na etapach i w Lustrzanych Lochach.",
+      "pl": "Wystawienie Tożsamości wydarzenia w drużynie zwiększa liczbę [Zakrwawionych Pochew] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "ef3738cbce6a8eb1a02d2a357ab6b5c0c5a62d691f48ea773d181ba26474680e",
       "en_sha256": "fd880f2185ab8fc78d98e7a5778cecbb63f15b15809f5776611f6987f0ff1ca7",
       "origin": "ai"
@@ -415,7 +415,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5502_P7_D1].content": {
-      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Przepełnionej Żalem Pochwy].\nZdobyta [Przepełniona Żalem Pochwa] zamienia się automatycznie na 20 [Zakrwawionych Pochew].",
+      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Przepełnionej Żalem Pochwy].\nZdobyta [Pochwa przesiąknięta żalem] zamienia się automatycznie na 20 [Zakrwawionych Pochew].",
       "kr_sha256": "345d46287f344e83bb41087ac9a88b2e426a30629224a0e4e48f046aacead8da",
       "en_sha256": "b02de6b8780a334a7397be8e03dea9c6d9c8f7b8c81f03b9aefc3ed067de1316",
       "origin": "ai"
@@ -427,7 +427,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5502_P8_D1].content": {
-      "pl": "W trakcie wydarzenia dostępny jest poziom trudności Hard „Oddam Ciało, by Złamać Ich Kości”. Odblokowuje się on po ukończeniu etapu 6-48 Głównej Opowieści.",
+      "pl": "W trakcie wydarzenia dostępny jest poziom trudności Hard „Poświęcić ciało, by zmiażdżyć kości”. Odblokowuje się on po ukończeniu etapu 6-48 Głównej Opowieści.",
       "kr_sha256": "a30f38a3ea047663e1661f889180e9dde1986e5bd04b164dc0d167c4c9cb56a5",
       "en_sha256": "8f46fa9eef5f5b7d311c75a91f735319dece02c29006d3a3bf13bb79122d9be7",
       "origin": "ai"
@@ -451,13 +451,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent5502_P9_D1].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę „Oddam Ciało, by Złamać Ich Kości” możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę „Poświęcić ciało, by zmiażdżyć kości” możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "7fbdfb54ca6af5b9084290f6a74a82e8894742dbf42741c4fcd90a99fb4646a4",
       "en_sha256": "a8d1f605cf522802c767d28b2bd0c9d6f58ac54703fe4bf071e96c343c80f1d4",
       "origin": "ai"
     },
     "dataList[id=TutoEvent6511_P1_D1].content": {
-      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Czas Zabijania Czasu BokGak].",
+      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Czas zabijania czasu BokGak].",
       "kr_sha256": "aa31a21287c5527b392b5e534965d8a9d6c5a5c97fd61275bc452b8be284361e",
       "en_sha256": "833d6023634aedb2708d770f70bf773f4fb9da4c091f8e3ac83c4d15dd0679a3",
       "origin": "ai"
@@ -469,7 +469,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6511_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Czas Zabijania Czasu BokGak. W trakcie wydarzenia ukończenie etapów wydarzenia, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Zegarki Kieszonkowe].\n※ [Zegarków Kieszonkowych] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Czas zabijania czasu BokGak. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Zegarki Kieszonkowe].\n※ [Zegarków Kieszonkowych] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "ac50639cd2ba91bc21e5938f34e4798e07a03a7a9a900a1bb1e61086bbf88945",
       "en_sha256": "eb848acc393d37d5e170b5206a6d3cfeaa219478c0fa7dd4186b0effff82ef32",
       "origin": "ai"
@@ -481,7 +481,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6511_P3_D1].content": {
-      "pl": "Wydarzenie Czas Zabijania Czasu BokGak obejmuje łącznie 14 etapów (wraz z fabularnymi) oraz 1 loch. Walki wydarzenia zapewniają dodatkowo [Zegarki Kieszonkowe] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
+      "pl": "Wydarzenie Czas zabijania czasu BokGak obejmuje łącznie 14 etapów (wraz z fabularnymi) oraz 1 loch. Walki wydarzenia zapewniają dodatkowo [Zegarki Kieszonkowe] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
       "kr_sha256": "4562e035fa0401a4a673c4eeaa4fa8ca04c1c512e48505654c2ca23311677e06",
       "en_sha256": "09f79484c4624b445a3bf80bbb17bc00fb6e48a9ac6c34e49ceb4f555b8022bd",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6511_P4_D1].content": {
-      "pl": "Wystawienie w drużynie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Zegarków Kieszonkowych] zdobywanych na etapach i w Lustrzanych Lochach.",
+      "pl": "Wystawienie w drużynie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Zegarków Kieszonkowych] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "9858663e40d57130b3e3bb2126b8a44c91717f15462dfe1f0776cbb3b4891a6d",
       "en_sha256": "b930ec493b17762822f0b177c957de81ca81c1980174aaece64662d902fc723c",
       "origin": "ai"
@@ -541,7 +541,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6511_P8_D1].content": {
-      "pl": "W trakcie wydarzenia dostępny jest poziom trudności Hard Czasu Zabijania Czasu. Odblokowuje się on po ukończeniu etapu 7-36 Głównej Opowieści.",
+      "pl": "W trakcie wydarzenia dostępny jest poziom trudności Hard Czasu zabijania czasu. Odblokowuje się on po ukończeniu etapu 7-36 Głównej Opowieści.",
       "kr_sha256": "64dd7f67c216517045f573793d5aa7ca82e79c9bdcd47878bb8e8e9de714ca75",
       "en_sha256": "9088d4b946017d4c7eedbed67c7942a810b6755a4ae194a312abf869f3f4bede",
       "origin": "ai"
@@ -565,13 +565,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6511_P9_D1].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Czasu Zabijania Czasu możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Czasu zabijania czasu możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "f120a83ca3b756e163e99b8a786a83a51a8fbf9c48fbfe0605918c0f84846558",
       "en_sha256": "a5b9f3109b6cfc5738fc1acaa8d25bf38139cff341374b9a92de7f6f751646ee",
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P1_D1].content": {
-      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Morderstwo w Ekspresie WARP BokGak].",
+      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Morderstwo w Warp Expressie BokGak].",
       "kr_sha256": "b3031f34d74ef56ec9c182da85b5eed6548d448e111ed6ff9c60f97bf950f4c6",
       "en_sha256": "db9767a4a43508749cdf14d0009a0934344c8980115c7408e42a1eb379bb1125",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Morderstwo w Ekspresie WARP BokGak. W trakcie wydarzenia ukończenie etapów wydarzenia, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Pakiety Rekonstrukcyjne Pasażera].\n※ [Pakietów Rekonstrukcyjnych Pasażera] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Morderstwo w Warp Expressie BokGak. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Pakiety Rekonstrukcyjne Pasażera].\n※ [Pakietów Rekonstrukcyjnych Pasażera] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "8c8d39f885637dc10ccb38628d443ce8182e950c5ebad3dcc1140125d51a5c34",
       "en_sha256": "30bc8975c825e7f86978c57c093ba262a550a0efe6d02dd18cfcb0fbd8a165b1",
       "origin": "ai"
@@ -595,7 +595,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P3_D1].content": {
-      "pl": "Wydarzenie Morderstwo w Ekspresie WARP BokGak obejmuje łącznie 15 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Pakiety Rekonstrukcyjne Pasażera] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
+      "pl": "Wydarzenie Morderstwo w Warp Expressie BokGak obejmuje łącznie 15 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Pakiety Rekonstrukcyjne Pasażera] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
       "kr_sha256": "54358250d6db8d8e7a7cf7e6c5b825402c90f38a44968ff72600f27f3cb6b951",
       "en_sha256": "c29a7ad19bea5eec8e8c3b59abe220b5992c4dc6e7aab967aec14dd3209a842d",
       "origin": "ai"
@@ -607,7 +607,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P4_D1].content": {
-      "pl": "Wystawienie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Pakietów Rekonstrukcyjnych Pasażera] zdobywanych na etapach i w Lustrzanych Lochach.",
+      "pl": "Wystawienie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Pakietów Rekonstrukcyjnych Pasażera] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "ba4be151bdb340ee1a626282f29815f1ed0bcb3fdd6cd46c018f9c6581107109",
       "en_sha256": "1fbaf93f0efb834cd31c0152fa743f323dcf3659a2da41d02ad09d3786eb0b44",
       "origin": "ai"
@@ -655,7 +655,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P8_D1].content": {
-      "pl": "W trakcie wydarzenia dostępny jest poziom Hard Morderstwa w Ekspresie WARP. Odblokowuje się on po ukończeniu etapu 7-36 Głównej Opowieści.",
+      "pl": "W trakcie wydarzenia dostępny jest poziom Hard Morderstwa w Warp Expressie. Odblokowuje się on po ukończeniu etapu 7-36 Głównej Opowieści.",
       "kr_sha256": "73c4d3a92b5cd4ee5baf1afbf4f1766940ccb95e73f868147c5df73fb08ec9ea",
       "en_sha256": "82712d24e0512d6fc13ae3814a1f61ff83f0c72553c3037c4c2e63a4817d6c42",
       "origin": "ai"
@@ -679,13 +679,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_P9_D1].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Morderstwa w Ekspresie WARP możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Morderstwa w Warp Expressie możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "31483a8232ff97bec1ebc552f75c28390a505e37d30dd4d4f8e7bb4f0a6498f6",
       "en_sha256": "a470cdff0fde4a6ecf20c774bd5ec62d4e4d49b2753fda1250f00f3902c0dc0b",
       "origin": "ai"
     },
     "dataList[id=TutoEvent6512_Title].content": {
-      "pl": "Morderstwo w Ekspresie WARP BokGak",
+      "pl": "Morderstwo w Warp Expressie BokGak",
       "kr_sha256": "b4825fdb64b6090c928dbc6094810e65ddf19046ad7ec9fe1385621e80bfb922",
       "en_sha256": "155c1a9cc744f942f2297d09ed06a53c1c4ce756babde00ade1fcc698a011471",
       "origin": "ai"
@@ -709,13 +709,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7501_P1_T1].content": {
-      "pl": "Okresowe Badania LCB",
+      "pl": "Okresowe badania LCB",
       "kr_sha256": "65c5e58a8bd7a86fe398040bee99a7add09898b4b1b363a24746832ccc2c98d6",
       "en_sha256": "5a1f00b1efc7ac94c8e8c40a3ba4610ee90675355389d7025457fdcaf18b741a",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7501_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Okresowe Badania LCB. W trakcie wydarzenia ukończenie etapów wydarzenia, etapów Głównej Opowieści lub Lustrzanych Lochów zapewnia [Akta Informacyjne].\n\n※ [Akt Informacyjnych] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Okresowe badania LCB. W trakcie wydarzenia ukończenie etapów wydarzenia, etapów Głównej Opowieści lub Lochów Lustra zapewnia [Akta Informacyjne].\n\n※ [Akt Informacyjnych] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "4c2252fad8516ddd0c6fe3f8545fcacaa002b97e3625bbbac3fefe16194a5be8",
       "en_sha256": "e3fc123f20af7225e6880efc5a57cfc107e25f5a069f9dbe55ca6d582986f00f",
       "origin": "ai"
@@ -727,7 +727,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7501_P3_D1].content": {
-      "pl": "Okresowe Badania LCB obejmują łącznie 13 etapów (wraz z fabularnymi) oraz 1 loch.\nWalki wydarzenia zapewniają dodatkowo [Akta Informacyjne] za pierwsze ukończenie (1 raz).",
+      "pl": "Okresowe badania LCB obejmują łącznie 13 etapów (wraz z fabularnymi) oraz 1 loch.\nWalki wydarzenia zapewniają dodatkowo [Akta Informacyjne] za pierwsze ukończenie (1 raz).",
       "kr_sha256": "76da8bb7a0748acf133f15fcc308a53169971076abef37a7381ee3f3063e913b",
       "en_sha256": "8d40e924afefe017cdf30deedb2bebf4060b90864aa9167702cc0fdfa45f6610",
       "origin": "ai"
@@ -745,7 +745,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7501_P4_D1].content": {
-      "pl": "Wystawienie w drużynie Tożsamości i E.G.O wydarzenia Okresowe Badania LCB zwiększa liczbę [Akt Informacyjnych] zdobywanych na etapach i w lochach.",
+      "pl": "Wystawienie w drużynie Tożsamości i E.G.O wydarzenia Okresowe badania LCB zwiększa liczbę [Akt Informacyjnych] zdobywanych na etapach i w lochach.",
       "kr_sha256": "cf4de74ad31901e62a921269eb2cbfb2b0585a9cfc4665955cbaa8536d6dfa5a",
       "en_sha256": "a7901ec671b2e3aded5ffa4bbb4aaea088c79c78c299f8b5f14ab288c34c1919",
       "origin": "ai"
@@ -793,7 +793,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7501_P8_D1].content": {
-      "pl": "Na samym końcu Okresowych Badań LCB czeka loch w trybie Lustrzanych Lochów; wejście do niego zużywa Moduły Enkefaliny.",
+      "pl": "Na samym końcu Okresowych Badań LCB czeka loch w trybie Lochów Lustra; wejście do niego zużywa Moduły Enkefaliny.",
       "kr_sha256": "9395a6b91510ec09c48404c058c7ab07d4186bdf959cf044921349d392cc2794",
       "en_sha256": "5f4e1a3a7d306d691fdf633c012d240b4444aac58509e6c8facb559e316cc3d2",
       "origin": "ai"
@@ -817,25 +817,25 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7502_P1_D1].content": {
-      "pl": "Odblokowanie Nocnego Sprzątania",
+      "pl": "Odblokowanie Nocnego zamiatania",
       "kr_sha256": "243da039ff2765f28e984c606b7d98a7d90ba79f23b136f9bc037a51cc1aed0d",
       "en_sha256": "1be93b8ad45114b3e78e1fcc96326d8261c259c8f490b01b38d1e99fe0c9a947",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7502_P1_D2].content": {
-      "pl": "[Nocne Sprzątanie] odblokowuje się po ukończeniu etapu 7.5-14 Głównej Opowieści. Wejdziesz do niego przez baner wydarzenia w Oknie lub Jeździe.",
+      "pl": "[Nocne zamiatanie] odblokowuje się po ukończeniu etapu 7.5-14 Głównej Opowieści. Wejdziesz do niego przez baner wydarzenia w Oknie lub Jeździe.",
       "kr_sha256": "0de4d97d57268e49c81f2450ec1f3ed2f543fee37a644dc9511c8ee163b20f04",
       "en_sha256": "b002d7793f9ddad4151f178cab042fb6a8a2d8c33105043a9b8bac39b9630cc9",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7502_P1_T1].content": {
-      "pl": "Nocne Sprzątanie",
+      "pl": "Nocne zamiatanie",
       "kr_sha256": "0e5d3b316cc6023f3e65d07f618dd0b16950d03736e7c5c88382863bde671114",
       "en_sha256": "0f36a2f9ac9610687d75510e61862a902fab0ae6e8260394e567b107a7d7b9d9",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7502_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Nocne Sprzątanie. W trakcie wydarzenia ukończenie etapów Nocnego Sprzątania, etapów Głównej Opowieści lub Lustrzanych Lochów zapewnia [Kanistry Płynnego Paliwa Sprzątacza].\n\n※ [Kanistrów Płynnego Paliwa Sprzątacza] nie można zdobyć w Lochach Wydobywczych, Kolei Załamania ani w Trybie Superpozycji Równoległej Lustrzanych Lochów (piętro 6+).",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Nocne zamiatanie. W trakcie wydarzenia ukończenie etapów Nocnego zamiatania, etapów Głównej Opowieści lub Lochów Lustra zapewnia [Kanistry Płynnego Paliwa Sprzątacza].\n\n※ [Kanistrów Płynnego Paliwa Sprzątacza] nie można zdobyć w Lochach Wydobywczych, Lustrzanej Kolei Refrakcyjnej ani w Trybie Superpozycji Równoległej Lochów Lustra (piętro 6+).",
       "kr_sha256": "5e2099dbe77cec332f10d01c2a2a7146c1518f3979b72290fcc2a45733a99582",
       "en_sha256": "28b0f58ab060075fda6b1face586d71f12f5417e34e085080bd09bc32e1548f5",
       "origin": "ai"
@@ -847,13 +847,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7502_P3_D1].content": {
-      "pl": "Nocne Sprzątanie obejmuje łącznie 12 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Kanistry Płynnego Paliwa Sprzątacza] za pierwsze ukończenie (1 raz).",
+      "pl": "Nocne zamiatanie obejmuje łącznie 12 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Kanistry Płynnego Paliwa Sprzątacza] za pierwsze ukończenie (1 raz).",
       "kr_sha256": "0f3cec922c38694659792cab65f33e1691503f475caf981a4f4ecf11ceb0a08d",
       "en_sha256": "c6adcccb191d935f02317b196d6cfd83bdbcab01992f66e171e6722021c04c92",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7502_P3_D2].content": {
-      "pl": "Etapy Nocnego Sprzątania zapewniają znacznie więcej [Kanistrów Płynnego Paliwa Sprzątacza] niż etapy Głównej Opowieści.",
+      "pl": "Etapy Nocnego zamiatania zapewniają znacznie więcej [Kanistrów Płynnego Paliwa Sprzątacza] niż etapy Głównej Opowieści.",
       "kr_sha256": "0d0a2056c041b5865224cbb222802974e4c4b5ebf45cf460575d96d202392ef1",
       "en_sha256": "659bd5d90c522bb31d57b1848fc85a26aafc7204ebbe2842ee23a6b233ed1b85",
       "origin": "ai"
@@ -865,7 +865,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7502_P4_D1].content": {
-      "pl": "Wystawienie w drużynie Tożsamości wydarzenia Nocne Sprzątanie zwiększa liczbę [Kanistrów Płynnego Paliwa Sprzątacza] zdobywanych na etapach i w lochach.",
+      "pl": "Wystawienie w drużynie Tożsamości wydarzenia Nocne zamiatanie zwiększa liczbę [Kanistrów Płynnego Paliwa Sprzątacza] zdobywanych na etapach i w lochach.",
       "kr_sha256": "59c4dbe7c6f45c14b6991ca8f23516a15410462f0ce5c99f64e2517a5561466f",
       "en_sha256": "d171453caa4a22670475ffb5b03885f7ef277f1f8dbf9811aebdefaa7a1c1368",
       "origin": "ai"
@@ -901,7 +901,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7502_P7_D1].content": {
-      "pl": "Walki Nocnego Sprzątania to Walki Seryjne. W Walkach Seryjnych śmierć sojusznika nie obniża Poczytalności (PP) pozostałych.",
+      "pl": "Walki Nocnego zamiatania to Walki Seryjne. W Walkach Seryjnych śmierć sojusznika nie obniża Poczytalności (PP) pozostałych.",
       "kr_sha256": "912d750b570888119e6031d59ef14a83126aaabb3deb3081291611fead9f6460",
       "en_sha256": "3959d376a29dd080abb276faad4c52a854d12a359cb4cd7f73d74fdd70d6ba09",
       "origin": "ai"
@@ -925,13 +925,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7502_P9_D1].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Nocnego Sprzątania możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Nocnego zamiatania możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "6644296de8d8806414493b147acffdf9cef6b10c1445347cb2871cf3e686306f",
       "en_sha256": "8450d60ed8582fa035e6e39468358cb49c9689ba10750a8fbcc601db342d7961",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7512_P1_D1].content": {
-      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Okresowe Badania LCB BokGak].",
+      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Okresowe badania LCB BokGak].",
       "kr_sha256": "798ac23198a21c2931c881b6a7735db3d84fe09d92ae9abb05f8d34ea91e76ab",
       "en_sha256": "543d1dc8375ff087236c01004225137b6c032e7337efbcac6faf2216305f8dd5",
       "origin": "ai"
@@ -943,7 +943,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7512_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Okresowe Badania LCB BokGak.\n\nW trakcie wydarzenia ukończenie etapów wydarzenia, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Akta Informacyjne].\n\n※ [Akt Informacyjnych] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Okresowe badania LCB BokGak.\n\nW trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Akta Informacyjne].\n\n※ [Akt Informacyjnych] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "d33895d3961d3ce88235486fdaf88c425c1ad2f6f631f8a884d11ce05bb31e36",
       "en_sha256": "b030e415b047f3cdc8363dc18783b7011d05feceeb585563f61bd1c5a5a02785",
       "origin": "ai"
@@ -955,7 +955,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7512_P3_D1].content": {
-      "pl": "Wydarzenie Okresowe Badania LCB BokGak obejmuje łącznie 12 etapów (wraz z fabularnymi) oraz 1 loch.\n\nWalki wydarzenia zapewniają dodatkowo [Akta Informacyjne] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
+      "pl": "Wydarzenie Okresowe badania LCB BokGak obejmuje łącznie 12 etapów (wraz z fabularnymi) oraz 1 loch.\n\nWalki wydarzenia zapewniają dodatkowo [Akta Informacyjne] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
       "kr_sha256": "5f964fe44288c2b674ccf3c1a5bd8b9b132d1cd58d3ff75352e6f295a930b8ea",
       "en_sha256": "cfdf20f9acf620f76cbd361fad622a30a9afaba448b2bbee2eb376655aafcbb8",
       "origin": "ai"
@@ -967,7 +967,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7512_P4_D1].content": {
-      "pl": "Wystawienie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Akt Informacyjnych] zdobywanych na etapach i w Lustrzanych Lochach.",
+      "pl": "Wystawienie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Akt Informacyjnych] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "82046ad49f0625b8316cc743f392369a54a0350f609ed82da86776e7226c1237",
       "en_sha256": "40e00198461b5c90ae852c42417398f6e427943e7ace4b7dda6a84932c28db5f",
       "origin": "ai"
@@ -1045,37 +1045,37 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7512_Title].content": {
-      "pl": "Okresowe Badania LCB BokGak",
+      "pl": "Okresowe badania LCB BokGak",
       "kr_sha256": "cbc989bebc0e930cd10a2ed750cba8cedf0a9a8a75e239a372571449cf90795e",
       "en_sha256": "af65b1b7b65f76c039b92776e3a59bda8ff50d144ca9e3fbcaed3ec41f36344c",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7522_P10_D1].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Nocnego Sprzątania możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Nocnego zamiatania możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "799fb7bce367a9540d6eee0294b745a6f98c168e1307a657cc7e98d5c3d6717e",
       "en_sha256": "588b02b172c1594c4a695dd6e77f46126c75a66f87db489cb8667dc05d3a8b6c",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7522_P1_D1].content": {
-      "pl": "Odblokowanie Nocnego Sprzątania",
+      "pl": "Odblokowanie Nocnego zamiatania",
       "kr_sha256": "243da039ff2765f28e984c606b7d98a7d90ba79f23b136f9bc037a51cc1aed0d",
       "en_sha256": "1be93b8ad45114b3e78e1fcc96326d8261c259c8f490b01b38d1e99fe0c9a947",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7522_P1_D2].content": {
-      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Nocne Sprzątanie BokGak].",
+      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Nocne zamiatanie BokGak].",
       "kr_sha256": "76a5073f95536ad9a0ca0d6f481a4baa3edb969c4d2ce7aa9995d42678600a4d",
       "en_sha256": "18bda5522f386e272e13dc8471ce2d7bd41fcda1aa68b4813232a77004ae8fdd",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7522_P1_T1].content": {
-      "pl": "Nocne Sprzątanie BokGak",
+      "pl": "Nocne zamiatanie BokGak",
       "kr_sha256": "aa8b7ae3b04835bc3a63539ffdf7b570f8f46618af28c0cf7635ed39decaa8eb",
       "en_sha256": "bdb10e10b3a806369f31ac52a1fec2441bc70c07185b453d5809c2a0dbc94c8a",
       "origin": "ai"
     },
     "dataList[id=TutoEvent7522_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Nocne Sprzątanie BokGak.\nW trakcie wydarzenia ukończenie etapów wydarzenia, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Kanistry Płynnego Paliwa Sprzątacza].\n※ [Kanistrów Płynnego Paliwa Sprzątacza] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Nocne zamiatanie BokGak.\nW trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Kanistry Płynnego Paliwa Sprzątacza].\n※ [Kanistrów Płynnego Paliwa Sprzątacza] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "f9f47f7622c7d681ab2ab5f05769057660183c28f4bdf95fb9fdbee5256681d7",
       "en_sha256": "063971f7240f4688a4a2a40b2f71ed22c1d7379ca617fb79cb494bb58c8145fb",
       "origin": "ai"
@@ -1087,7 +1087,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7522_P3_D1].content": {
-      "pl": "Wydarzenie Nocne Sprzątanie BokGak obejmuje łącznie 12 etapów wraz z fabularnymi.",
+      "pl": "Wydarzenie Nocne zamiatanie BokGak obejmuje łącznie 12 etapów wraz z fabularnymi.",
       "kr_sha256": "9c51064d52f1cad6c4822d145f12c2d2af98ddd8015ed4cc9fe6b89607987687",
       "en_sha256": "53b9e8458e48d3da5a9c4fffe0868ab814db3cb954032c671af9ae644bb3964a",
       "origin": "ai"
@@ -1105,7 +1105,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7522_P4_D1].content": {
-      "pl": "Wystawienie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Kanistrów Płynnego Paliwa Sprzątacza] zdobywanych na etapach i w Lustrzanych Lochach.",
+      "pl": "Wystawienie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Kanistrów Płynnego Paliwa Sprzątacza] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "10410358ba6052262d843d30357e4c8b2029886c5856c8b6770520ec552e2387",
       "en_sha256": "fe65c3c53ba5426ddf98b76c2a68cfd04d11864fa935c1826b1a874762c4a5b1",
       "origin": "ai"
@@ -1141,7 +1141,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7522_P7_D1].content": {
-      "pl": "Walki Nocnego Sprzątania to Walki Seryjne. W Walkach Seryjnych śmierć sojusznika nie obniża Poczytalności (PP) pozostałych.",
+      "pl": "Walki Nocnego zamiatania to Walki Seryjne. W Walkach Seryjnych śmierć sojusznika nie obniża Poczytalności (PP) pozostałych.",
       "kr_sha256": "912d750b570888119e6031d59ef14a83126aaabb3deb3081291611fead9f6460",
       "en_sha256": "247d686029ecd9a261a201fe51bdf04071e4fcb1daa19b0c059ad1f2ab387cf1",
       "origin": "ai"
@@ -1165,7 +1165,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent7522_P9_D1].content": {
-      "pl": "W trakcie wydarzenia dostępny jest poziom Hard Nocnego Sprzątania. Odblokowuje się on po ukończeniu etapu 8-33 Głównej Opowieści.",
+      "pl": "W trakcie wydarzenia dostępny jest poziom Hard Nocnego zamiatania. Odblokowuje się on po ukończeniu etapu 8-33 Głównej Opowieści.",
       "kr_sha256": "8d6e0eddebcbd5c164ca8aed4d88bf3a9ffd94dbe4c7fe64df3454487a7cb150",
       "en_sha256": "1299f1ecd2ad57900d0030ee13033a188a0a4c3764ebc8160e8c3200e604271b",
       "origin": "ai"
@@ -1201,13 +1201,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P11_D1].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Wiosennego Szlifu możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Wiosennych szlifów możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "976493fb03c1b1c4ecc37453a2073533504a58c5a236bdfade5381ea302433b4",
       "en_sha256": "bf3fc370ceeaaa9cced5fc1921d4301d9990cd220afe1fdf4c70112a71b39ace",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P1_D1].content": {
-      "pl": "[Wiosenny Szlif] odblokowuje się po ukończeniu etapu 8-33 Głównej Opowieści. Wejdziesz do niego przez baner wydarzenia w Oknie lub Jeździe.",
+      "pl": "[Wiosenne szlify] odblokowuje się po ukończeniu etapu 8-33 Głównej Opowieści. Wejdziesz do niego przez baner wydarzenia w Oknie lub Jeździe.",
       "kr_sha256": "f495768f5f1a7fcce1e5869f1f79c4893bb9c0fdfc03087b8af05df21475b4dd",
       "en_sha256": "586787f259329a7ba9c98beff9484dac2c58486adc103151b87d13a376670f27",
       "origin": "ai"
@@ -1219,7 +1219,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Wiosenny Szlif. W trakcie wydarzenia ukończenie etapów wydarzenia, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Wprowadzenie do Zhi, Yong i Ren].\n※ [Wprowadzenia do Zhi, Yong i Ren] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Wiosenne szlify. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Wprowadzenie do Zhi, Yong i Ren].\n※ [Wprowadzenia do Zhi, Yong i Ren] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "e4b27538eb616ded684dc8ebe40944f928eba59ac269200f4b97b05ed23de11c",
       "en_sha256": "fb08a92dae5bb5326e253f5ac33b6a8056b951a01729c07fd9fedb63f14ffbf5",
       "origin": "ai"
@@ -1231,7 +1231,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P3_D1].content": {
-      "pl": "Wydarzenie Wiosenny Szlif obejmuje łącznie 12 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Wprowadzenie do Zhi, Yong i Ren] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
+      "pl": "Wydarzenie Wiosenne szlify obejmuje łącznie 12 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Wprowadzenie do Zhi, Yong i Ren] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
       "kr_sha256": "1ce1ddc71c33ae672b53e3e6a7baa1ea297239d83fc52741b2a3a7e796425d8d",
       "en_sha256": "c4a98505111e7e87e6d769d8e67e25412b34aa2d7b11de6344210420119b57d6",
       "origin": "ai"
@@ -1243,7 +1243,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P4_D1].content": {
-      "pl": "Wystawienie premiowanych Tożsamości w drużynie zwiększa liczbę [Wprowadzenia do Zhi, Yong i Ren] zdobywanego na etapach i w Lustrzanych Lochach.",
+      "pl": "Wystawienie premiowanych Tożsamości w drużynie zwiększa liczbę [Wprowadzenia do Zhi, Yong i Ren] zdobywanego na etapach i w Lochach Lustra.",
       "kr_sha256": "6487182895a86c65d20dfd1727a9390630b405e925f1150545cb48c08f441119",
       "en_sha256": "2d44f401cb426765f746f29f43de4ab52b2ba5ee017f105e06bf331a14c52fe1",
       "origin": "ai"
@@ -1303,7 +1303,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P9_D1].content": {
-      "pl": "Ostatnia walka Wiosennego Szlifu to Walka Seryjna; wejście do niej zużywa Moduły Enkefaliny.",
+      "pl": "Ostatnia walka Wiosennych szlifów to Walka Seryjna; wejście do niej zużywa Moduły Enkefaliny.",
       "kr_sha256": "febbee653833b355dcea16cecb6e8877b8f3c18c90d723887a32f36ab43e81cb",
       "en_sha256": "552b850114dae99a61648d36640b8fdc6ae092d348a9f201e6f3db9f36f24f1e",
       "origin": "ai"
@@ -1315,13 +1315,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_Title].content": {
-      "pl": "Wiosenny Szlif",
+      "pl": "Wiosenne szlify",
       "kr_sha256": "6752961b28158e5ae4597a751f56155788f1bbb4bbc35d15401c371d23dd20f0",
       "en_sha256": "f67d2577b913960a2f6a63f1557db66fc048cea270a266f4d964a9f0c39cb129",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P10_D1].content": {
-      "pl": "W trakcie wydarzenia dostępny jest poziom Hard Pielgrzymki Współczucia.\nOdblokowuje się on po ukończeniu etapu 0-4 Głównej Opowieści.",
+      "pl": "W trakcie wydarzenia dostępny jest poziom Hard Pielgrzymki dobrej woli.\nOdblokowuje się on po ukończeniu etapu 0-4 Głównej Opowieści.",
       "kr_sha256": "8719fc1e34d70eefd9468e1bd63d132514284d2687e26ad5e73aba877ad19c60",
       "en_sha256": "a72e047c417bbda12904dcf46c1d0387a13e914561cc4a3922f3d911920b3e78",
       "origin": "ai"
@@ -1351,37 +1351,37 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P11_D1].content": {
-      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Lśniącej Próbki Morskiego Koszmaru], która automatycznie zamienia się na 20 [Próbek Morskiego Koszmaru].",
+      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Lśniącej Próbki Sea Terror], która automatycznie zamienia się na 20 [Próbek Sea Terror].",
       "kr_sha256": "fa529c10d0a95b8adfa642cdc50213eaed049f6573db31c4377d3862d4dcc6e5",
       "en_sha256": "0f490f0959a3ee9cce1d116c021976d0f955d814bfb9234a8216253acc4bb05c",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P11_T1].content": {
-      "pl": "Lśniąca Próbka Morskiego Koszmaru",
+      "pl": "Lśniąca Próbka Sea Terror",
       "kr_sha256": "3feb1627d669d12ed1e6c1f0c1caf8b80f5f071490cec19639ab95f8c7b94609",
       "en_sha256": "3f076d93cf98674f6a7ce11690889d72485a2ec735b265199ac1b7a4efbd628d",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P12_D1].content": {
-      "pl": "W trakcie trwania wydarzenia walki oraz fabułę Pielgrzymki Współczucia możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "W trakcie trwania wydarzenia walki oraz fabułę Pielgrzymki dobrej woli możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "0fb5184cb13dd7e94b001307653cafc1c97b7f76d8b397b19e103bfdb683fce8",
       "en_sha256": "abe6f56ffea08c64b43a1db1bd55566ea2ac165104c5193203b62676c223079f",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P12_D2].content": {
-      "pl": "※ Po zakończeniu okresu wydarzenia (2025/9/25 12:00 ~ 10/23 06:00 (KST)) walki oraz fabuła Pielgrzymki Współczucia zostaną usunięte z menu Jazdy i Teatru.",
+      "pl": "※ Po zakończeniu okresu wydarzenia (2025/9/25 12:00 ~ 10/23 06:00 (KST)) walki oraz fabuła Pielgrzymki dobrej woli zostaną usunięte z menu Jazdy i Teatru.",
       "kr_sha256": "c206bea1faeda86aae15fe18f9d132534e953f0b1a1b7e40e96a7023e6e55cac",
       "en_sha256": "4dbe102c04f668a7aa9d870a975984bf92db6062ccddb3536a5d18a20a14c98c",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P1_D1].content": {
-      "pl": "[Pielgrzymka Współczucia] odblokowuje się po ukończeniu etapu 0-4 Głównej Opowieści. Wejdziesz do niej przez baner wydarzenia w Oknie lub Jeździe.",
+      "pl": "[Pielgrzymka dobrej woli] odblokowuje się po ukończeniu etapu 0-4 Głównej Opowieści. Wejdziesz do niej przez baner wydarzenia w Oknie lub Jeździe.",
       "kr_sha256": "8e786b6bd15ab28b274999a1573efed74f9487fb635abd88c42cb2ad6c262568",
       "en_sha256": "a91595bd379c134a7f837dcbc5c93be36ea1ef88da2e3a62ac24b206010edb3a",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P1_D2].content": {
-      "pl": "Uwaga: chronologicznie historia ta rozgrywa się po odcinku 8.5 (Wiosenny Szlif), więc u osób, które jeszcze go nie ukończyły, niektóre wątki mogą zawierać spojlery.",
+      "pl": "Uwaga: chronologicznie historia ta rozgrywa się po odcinku 8.5 (Wiosenne szlify), więc u osób, które jeszcze go nie ukończyły, niektóre wątki mogą zawierać spojlery.",
       "kr_sha256": "d4fdd8e3555cbe5121968bcce6357d2bec42dedbcd46cfa34d6acb8a03a43a2a",
       "en_sha256": "4d8161afa53ca6d798acd1b67c76cf2a21c325fb3ffc95c5ac2ad912186935c8",
       "origin": "ai"
@@ -1393,13 +1393,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Pielgrzymka Współczucia. W trakcie wydarzenia ukończenie etapów wydarzenia, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Próbki Morskiego Koszmaru].\n※ [Próbek Morskiego Koszmaru] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Pielgrzymka dobrej woli. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Próbki Sea Terror].\n※ [Próbek Sea Terror] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "d93053b04631ef46e3e5133bfbf244a99657875dd74b583385f392d573a40f8a",
       "en_sha256": "72c2211be62ee7dd6caf9e85d0893706a4a43c3400ad28c08f79ec2fd689e6a8",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P2_D2].content": {
-      "pl": "Pielgrzymka Współczucia to zawartość limitowana dostępna wyłącznie podczas trwania wydarzenia — po jego zakończeniu fabuła, etapy ani walki nie będą już dostępne.",
+      "pl": "Pielgrzymka dobrej woli to zawartość limitowana dostępna wyłącznie podczas trwania wydarzenia — po jego zakończeniu fabuła, etapy ani walki nie będą już dostępne.",
       "kr_sha256": "0eb7d0e8a66ebb148ecf3b2478e98907f18004c6a2a7e24622fce30678a4bbdb",
       "en_sha256": "248914b005295bb7680278fe9d0fa91a5606a3245221dd45e0bd19a029cd3154",
       "origin": "ai"
@@ -1411,7 +1411,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P3_D1].content": {
-      "pl": "Wydarzenie Pielgrzymka Współczucia obejmuje łącznie 14 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Próbki Morskiego Koszmaru] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
+      "pl": "Wydarzenie Pielgrzymka dobrej woli obejmuje łącznie 14 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Próbki Sea Terror] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
       "kr_sha256": "a4da643c7f0f70f8c74aa6b22fc9d1aafd1b17716e8c6a0f23fbdf62998c87bd",
       "en_sha256": "db09db81a5dcf6748dc8a2a3c2ae9bcfa98b6e5deab612021c35c4687ea1cced",
       "origin": "ai"
@@ -1423,7 +1423,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P4_D1].content": {
-      "pl": "Wystawienie premiowanych E.G.O wydarzenia zwiększa liczbę [Próbek Morskiego Koszmaru] zdobywanych na etapach i w Lustrzanych Lochach.",
+      "pl": "Wystawienie premiowanych E.G.O wydarzenia zwiększa liczbę [Próbek Sea Terror] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "3f7c32a0d1b55217028738be947a762d23e89c3029b6c2888e1263aa3812d9c0",
       "en_sha256": "4c70158e98d96d44c3ca3e760290835be3879bd43e2cb95f11b5bac24eb97613",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P5_D1].content": {
-      "pl": "Wydawaj zdobyte [Próbki Morskiego Koszmaru] w [Wymianie nagród], aby odbierać rozmaite nagrody.",
+      "pl": "Wydawaj zdobyte [Próbki Sea Terror] w [Wymianie nagród], aby odbierać rozmaite nagrody.",
       "kr_sha256": "b91956244cbf07d48e45f51911e0e4fbf9034c16952a56c6aaeff5ca6dc1ed74",
       "en_sha256": "aa0849c120c363fe09a047432684cde110e61cc733a74e53413e9c129f71133c",
       "origin": "ai"
@@ -1459,13 +1459,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P7_D1].content": {
-      "pl": "Na poziomie Normal zbyt niski poziom i stopień Synchronizacji Tożsamości oraz stopień Splotu Nici E.G.O zostają podniesione w następujący sposób:",
+      "pl": "Na poziomie Normal zbyt niski poziom i stopień Synchronizacji Tożsamości oraz stopień Interpretacji Anomalii E.G.O zostają podniesione w następujący sposób:",
       "kr_sha256": "d29527c3f0f74c757c7644993cbf4aa24be4c643acd07554d10cab43b1a73473",
       "en_sha256": "42ffe0a8ce98ad85c0afa77199127b9e7158c846b848010cf82606a5fa545295",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P7_D2].content": {
-      "pl": "※ Poziom Tożsamości rośnie do 55, Synchronizacja Tożsamości do 4. stopnia, a Splot Nici E.G.O do 4. stopnia.",
+      "pl": "※ Poziom Tożsamości rośnie do 55, Synchronizacja Tożsamości do 4. stopnia, a Interpretacja Anomalii E.G.O do 4. stopnia.",
       "kr_sha256": "2ad7c524a22d53c7b38efd54e7cf3121c7cba00552f21764e943ffdd51e8fdae",
       "en_sha256": "9161b3ab3475df9dfaa6f14833e2d16ba7ea4b172c6abf6e59444f316c1b6854",
       "origin": "ai"
@@ -1483,7 +1483,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_P9_D1].content": {
-      "pl": "Ostatnia walka Pielgrzymki Współczucia to loch,\nktórego wejście zużywa Moduły Enkefaliny.",
+      "pl": "Ostatnia walka Pielgrzymki dobrej woli to loch,\nktórego wejście zużywa Moduły Enkefaliny.",
       "kr_sha256": "5eaa40e86e28233d5e96e1ebe9a83c25dc9ff69af19441daf0aaa3b91cc16770",
       "en_sha256": "225b867f5d695a52e40c370c8a9bae23498973c4c13691c48ef6ba45f4f27a37",
       "origin": "ai"
@@ -1495,13 +1495,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8502_Title].content": {
-      "pl": "Pielgrzymka Współczucia",
+      "pl": "Pielgrzymka dobrej woli",
       "kr_sha256": "263eaa64c692918a03c19ea0e799baa8140fc83a9cc391374af2db249f56dd05",
       "en_sha256": "50f5016d85c6ff8d894bd5a6f1c6cc72c3b8a6d9fa36df52b16f97745eedbadd",
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_P1_D1].content": {
-      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Splatanie Pasm].",
+      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Splatanie nici].",
       "kr_sha256": "aab8003905226bfbe199f1f0e4d6a468e808ab41a9cd125958f9e751fa84eec0",
       "en_sha256": "633d68d2f00e805d5dbff9f023000bfbe88b92981914f32573a5116c0f04b64c",
       "origin": "ai"
@@ -1513,7 +1513,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Splatanie Pasm.\n\nW trakcie wydarzenia ukończenie etapów Splatania Pasm, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Odcięte Nici].\n\n※ [Odciętych Nici] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Splatanie nici.\n\nW trakcie wydarzenia ukończenie etapów Splatania nici, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Odcięte Nici].\n\n※ [Odciętych Nici] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "e77bdcd5bef973c31cf1782ec5c9eeace2b5db7727687f3925ec6d9e45888694",
       "en_sha256": "41af654c0fb68b4511fd9d9b38c90a337d550073719ae222f79d7af9f840e23c",
       "origin": "ai"
@@ -1525,7 +1525,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_P3_D1].content": {
-      "pl": "Wydarzenie Splatanie Pasm obejmuje łącznie 14 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Odcięte Nici] za pierwsze ukończenie każdego etapu (1 raz na walkę).\n\nEtapy Splatania Pasm zapewniają znacznie więcej [Odciętych Nici] niż etapy Głównej Opowieści.",
+      "pl": "Wydarzenie Splatanie nici obejmuje łącznie 14 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Odcięte Nici] za pierwsze ukończenie każdego etapu (1 raz na walkę).\n\nEtapy Splatania nici zapewniają znacznie więcej [Odciętych Nici] niż etapy Głównej Opowieści.",
       "kr_sha256": "d6bc1ff601b11b56c1d2e242bb11da48eabecdb41bcf6ddc276f0c2fe84e6cc5",
       "en_sha256": "8027aac1707e259ea7c9b04e0b290160c349a7c4c61c11e64b9c0b5c80010609",
       "origin": "ai"
@@ -1537,7 +1537,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_P4_D1].content": {
-      "pl": "Wystawienie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Odciętych Nici] zdobywanych na etapach i w Lustrzanych Lochach.",
+      "pl": "Wystawienie premiowanych Tożsamości i E.G.O wydarzenia zwiększa liczbę [Odciętych Nici] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "00453af95168559ccf5fa29645b96f5caf03090251726f4b6367b2b2aad895fd",
       "en_sha256": "c4e8aec0b3abeb62732abc92f408626c22cc8513dc648ce061edc4d97949b4a4",
       "origin": "ai"
@@ -1585,13 +1585,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_P8_D1].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Splatania Pasm możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Splatania nici możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "e75eef745920859a697b9b698e44c1a8269f274d1a51e0ad9f985df1b2eda381",
       "en_sha256": "d858cbcd25b9cfa49ce5c3ba257fff2577337348713abd8211c6134b1949e601",
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_P9_D1].content": {
-      "pl": "W 2. tygodniu wydarzenia dodana zostanie Walka Projekcyjna][anjyckejorP aklaW,\nodblokowywana po ukończeniu wszystkich etapów wydarzenia.",
+      "pl": "W 2. tygodniu wydarzenia dodany zostanie Bój odbić][ćibdo jóB,\nodblokowywany po ukończeniu wszystkich etapów wydarzenia.",
       "kr_sha256": "b2904fd12029e7314c5ab0b655d7e9b80da26f44586a76852dd59fd7408f4d88",
       "en_sha256": "9f3464abd9c54c3e7bac71664d0062e16b505aa3530a8c3b19b0266f89210980",
       "origin": "ai"
@@ -1603,19 +1603,19 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_P9_T1].content": {
-      "pl": "Walka Projekcyjna][anjyckejorP aklaW",
+      "pl": "Bój odbić][ćibdo jóB",
       "kr_sha256": "e739809f9ec0fac2597dbd0490154e125228f4fbe45afc3df29e22559cae30ce",
       "en_sha256": "1d3c8672f14db23ab590a28ea34b16d113f84df7070e46577495fd27ba48e89b",
       "origin": "ai"
     },
     "dataList[id=TutoEvent9125_Title].content": {
-      "pl": "Splatanie Pasm",
+      "pl": "Splatanie nici",
       "kr_sha256": "3833f728fb44196fc3a13162c0d6fd08614bf7c7a193876fad0340a66795992b",
       "en_sha256": "262b8fedec51286669b3f159f0ca7f508059b66280e63eb1a496384f38050b36",
       "origin": "ai"
     },
     "dataList[id=TutoEvent9127_P1_D1].content": {
-      "pl": "[Strona wydarzenia Pamięć Doświadczenia] odblokowuje się po ukończeniu etapu 0-4 Głównej Opowieści. Wejdziesz na nią przez baner wydarzenia w Oknie lub Jeździe.",
+      "pl": "[Strona wydarzenia Pamięć doświadczeń] odblokowuje się po ukończeniu etapu 0-4 Głównej Opowieści. Wejdziesz na nią przez baner wydarzenia w Oknie lub Jeździe.",
       "kr_sha256": "5cc4b1f1374d4231a901225db62c5f12b46de8a797e0e61d55efc287f7000e4c",
       "en_sha256": "f804a2891a1d3c73eb132d43c306a4c8eafd958d78d64765c59ca214bfdbfedb",
       "origin": "ai"
@@ -1627,7 +1627,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9127_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Pamięć Doświadczenia.\nW trakcie wydarzenia ukończenie etapów wydarzenia, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Zdjęcia].\n※ [Zdjęć] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Pamięć doświadczeń.\nW trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Zdjęcia].\n※ [Zdjęć] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "f3420d0bdb4f355d630f4961f8bc8ac2d6225f3f3718a7b8d0fa03f5ef212971",
       "en_sha256": "8132c523b54391ba7751e6d149f9a1e53ed1d1d8ef0e6b6f77f1a55457847f9b",
       "origin": "ai"
@@ -1639,7 +1639,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9127_P3_D1].content": {
-      "pl": "Wydarzenie Pamięć Doświadczenia obejmuje łącznie 11 etapów (wraz z fabularnymi) oraz 1 loch.\nWalki wydarzenia zapewniają dodatkowo [Zdjęcia] za pierwsze ukończenie każdego etapu (1 raz na walkę).\n\nEtapy Pamięci Doświadczenia zapewniają znacznie więcej [Zdjęć] niż etapy Głównej Opowieści.",
+      "pl": "Wydarzenie Pamięć doświadczeń obejmuje łącznie 11 etapów (wraz z fabularnymi) oraz 1 loch.\nWalki wydarzenia zapewniają dodatkowo [Zdjęcia] za pierwsze ukończenie każdego etapu (1 raz na walkę).\n\nEtapy Pamięci doświadczeń zapewniają znacznie więcej [Zdjęć] niż etapy Głównej Opowieści.",
       "kr_sha256": "803bdcd0eea2094ab1d570f0645e81207be20c0187bfcd654ef90d346e1320c0",
       "en_sha256": "6d750666c95a50e32a0f08a96a77f03b0e7c9c4a8656d88a4c5cdc834a2ca1fb",
       "origin": "ai"
@@ -1651,7 +1651,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9127_P4_D1].content": {
-      "pl": "Wystawienie premiowanych Tożsamości w drużynie zwiększa liczbę [Zdjęć] zdobywanych na etapach i w Lustrzanych Lochach.",
+      "pl": "Wystawienie premiowanych Tożsamości w drużynie zwiększa liczbę [Zdjęć] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "03be852b1f34e5ab69ccb151fd02ac7dd21d53265fbaed437ea2dd8c091f60c5",
       "en_sha256": "e33f1e6dfbc4d7ab0d6b015d3274765378f014ff6101cde3b96a9fbdd2c7d252",
       "origin": "ai"
@@ -1699,13 +1699,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent9127_P8_D1].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Pamięci Doświadczenia możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Pamięci doświadczeń możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "5eb0b97960a9f596b03418fb9bb12cc4dc035c94b72666d64fd3c5d9aa260818",
       "en_sha256": "979c6f2a386126df47bf4c5972a237f88cbacd8b345aedd55e3753301153c51c",
       "origin": "ai"
     },
     "dataList[id=TutoEvent9127_Title].content": {
-      "pl": "Pamięć Doświadczenia",
+      "pl": "Pamięć doświadczeń",
       "kr_sha256": "f9eb86699cc3a3ef89e3845d4f72b1be96dcd5b68ad7cad3f55e08ab7a938439",
       "en_sha256": "9c7cf3d4194cada8e7293e15fea03daca222d9e843c9e158aaf19e1e0dd44db4",
       "origin": "ai"
@@ -2047,7 +2047,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoIDList_P4_D1].content": {
-      "pl": "Wyświetla listę E.G.O wybranego w składzie Grzesznika.\n\nSprawdzisz tu klasę, stopień Splotu Nici, główny grzech oraz nazwę E.G.O.",
+      "pl": "Wyświetla listę E.G.O wybranego w składzie Grzesznika.\n\nSprawdzisz tu klasę, stopień Interpretacji Anomalii, główny grzech oraz nazwę E.G.O.",
       "kr_sha256": "dbc2382a10fc4c4026dbdaac6b291949365094a79eca15a36917e610cd4ad44d",
       "en_sha256": "93215dfd343f98926ab30b91d2f7d16ed9e73318d8c4d083400839ce0a37063a",
       "origin": "ai"
@@ -2359,7 +2359,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway1BokGak_P14_D1].content": {
-      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Kolei Załamania — Linii 1.",
+      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Lustrzanej Kolei Refrakcyjnej — Linii 1.",
       "kr_sha256": "b264ec2ddbda32b35678b961adfa475207f1a09898ca54400af91ec3bcfc7b05",
       "en_sha256": "9100d183d03c80fb3919da0b8d0554920bcc6e63d877859b6ceb221e36f07fa5",
       "origin": "ai"
@@ -2401,13 +2401,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway1BokGak_P1_T1].content": {
-      "pl": "Odblokowanie Kolei Załamania",
+      "pl": "Odblokowanie Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "974086d5f9049a37515d1095d3bed3a1764151d4976bc300bd1a539b161832bf",
       "en_sha256": "8507df5b856e1528a3ffcfaf77072343d78516d473b90da7500b19f96e2c48db",
       "origin": "ai"
     },
     "dataList[id=TutoRailway1BokGak_P2_D1].content": {
-      "pl": "Zalecane parametry wejścia do Kolei Załamania widnieją z boku linii.",
+      "pl": "Zalecane parametry wejścia do Lustrzanej Kolei Refrakcyjnej widnieją z boku linii.",
       "kr_sha256": "b3c8c3415b0d2e90c4007e816d99f14cd2520ea89d91b341f410ebc37eb42c2f",
       "en_sha256": "f09b6a04004941c293140e12b700de9073d82ca6f919a697faac575d0ff95e75",
       "origin": "ai"
@@ -2491,7 +2491,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway1BokGak_P5_D3].content": {
-      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Splotu Nici E.G.O poza Koleją Załamania zostanie uwzględnione także w trwającej wyprawie.",
+      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Interpretacji Anomalii E.G.O poza Lustrzaną Koleją Refrakcyjną zostanie uwzględnione także w trwającej wyprawie.",
       "kr_sha256": "2ad34883b5f69f3a5b5da0b91eae9637926ee13c67099aed7bd31ecb11803b49",
       "en_sha256": "a3bb18f1ccce77a3c6998869c7ba3df077fc4258889f152549de98b48c1b74e8",
       "origin": "ai"
@@ -2659,7 +2659,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway2BokGak_P15_D4].content": {
-      "pl": "Ukończenie Stacji końcowej to ostateczny cel Kolei Załamania — Linii 2. Po jej przejściu zapisywane są liczba cykli, łączna liczba tur, uczestniczące Tożsamości i E.G.O oraz lista wzmocnień.",
+      "pl": "Ukończenie Stacji końcowej to ostateczny cel Lustrzanej Kolei Refrakcyjnej — Linii 2. Po jej przejściu zapisywane są liczba cykli, łączna liczba tur, uczestniczące Tożsamości i E.G.O oraz lista wzmocnień.",
       "kr_sha256": "e6ae05bf9f44798861be86dd2f6de2254def642f18e2563601cd8d01ff3a9ed4",
       "en_sha256": "d8289f50d3d27d07f2ad515c56d747585988527a2e3efd644c16602ed866ceee",
       "origin": "ai"
@@ -2707,13 +2707,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway2BokGak_P1_T1].content": {
-      "pl": "Odblokowanie Kolei Załamania",
+      "pl": "Odblokowanie Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "974086d5f9049a37515d1095d3bed3a1764151d4976bc300bd1a539b161832bf",
       "en_sha256": "8507df5b856e1528a3ffcfaf77072343d78516d473b90da7500b19f96e2c48db",
       "origin": "ai"
     },
     "dataList[id=TutoRailway2BokGak_P20_D1].content": {
-      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Kolei Załamania — Linii 2 BokGak.",
+      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Lustrzanej Kolei Refrakcyjnej — Linii 2 BokGak.",
       "kr_sha256": "da8e466b245dfa58104ca4f842882d3cac84f646a726e6d02b80ca6112d7bebb",
       "en_sha256": "0c97118463f0155306e99ef220e735dd97cb2e1570d1b1feb28d81ba18abbba4",
       "origin": "ai"
@@ -2749,7 +2749,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway2BokGak_P2_D1].content": {
-      "pl": "Zalecane parametry wejścia do Kolei Załamania widnieją u góry linii.",
+      "pl": "Zalecane parametry wejścia do Lustrzanej Kolei Refrakcyjnej widnieją u góry linii.",
       "kr_sha256": "df6caa2488252b7326409d2f48210b94f568e51dccff91f5a793dd5cde9785d5",
       "en_sha256": "c56f50dbd78961e6d618392b024aa6ce53aba76d639a5308c248c03eb843041f",
       "origin": "ai"
@@ -2857,7 +2857,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway2BokGak_P6_D3].content": {
-      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Splotu Nici E.G.O poza Koleją Załamania zostanie uwzględnione także w trwającej wyprawie.",
+      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Interpretacji Anomalii E.G.O poza Lustrzaną Koleją Refrakcyjną zostanie uwzględnione także w trwającej wyprawie.",
       "kr_sha256": "2ad34883b5f69f3a5b5da0b91eae9637926ee13c67099aed7bd31ecb11803b49",
       "en_sha256": "a3bb18f1ccce77a3c6998869c7ba3df077fc4258889f152549de98b48c1b74e8",
       "origin": "ai"
@@ -3043,7 +3043,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway5_P18_D1].content": {
-      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Kolei Załamania — Linii 5.",
+      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Lustrzanej Kolei Refrakcyjnej — Linii 5.",
       "kr_sha256": "bea3cbc3998ac5c7940963924bc7f897750a078cecb62fd2c2429d61509f6138",
       "en_sha256": "5d459ded207f0190a86393695efdc67b8a38e5cb97b1b9c02c5ffb90716cb6dd",
       "origin": "ai"
@@ -3085,19 +3085,19 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway5_P1_D2].content": {
-      "pl": "Wybierz aktywną linię, aby wejść.\n\nWejście do Kolei Załamania nie zużywa żadnych walut.",
+      "pl": "Wybierz aktywną linię, aby wejść.\n\nWejście do Lustrzanej Kolei Refrakcyjnej nie zużywa żadnych walut.",
       "kr_sha256": "a154422e4bb717bc69de6ccaf7fed6223e9461c15597bc70d3a22eefc93463c0",
       "en_sha256": "3fcf4ac6183bc99c6d6f20855830ccc8f7f27761427e2e78e2d0365f140c0dfc",
       "origin": "ai"
     },
     "dataList[id=TutoRailway5_P1_T1].content": {
-      "pl": "Kolej Załamania — Linia 5",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 5",
       "kr_sha256": "62395b517aa07164241e2400310b78dab7577572c333aab811a223468eb9446c",
       "en_sha256": "402d7938b9e10049b4b294b8191f72ae7eb6666d627b5ba89fd8732d6d04da98",
       "origin": "ai"
     },
     "dataList[id=TutoRailway5_P20_D1].content": {
-      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Kolei Załamania; możesz przeglądać maksymalnie 20 rekordów.",
+      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Lustrzanej Kolei Refrakcyjnej; możesz przeglądać maksymalnie 20 rekordów.",
       "kr_sha256": "4fcd5b96f1e05beb6f59925348e698e424e86ec32d1ca38bdc316d6334b32b40",
       "en_sha256": "b90e74fc069aec983013417269fc5e76743eecfc1eb2ecd62ed463c1eb75e3cb",
       "origin": "ai"
@@ -3115,7 +3115,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway5_P2_D1].content": {
-      "pl": "Zalecane parametry na Linii 5 to 4. stopień Synchronizacji i 50. poziom Tożsamości oraz 4. stopień Splotu Nici E.G.O.",
+      "pl": "Zalecane parametry na Linii 5 to 4. stopień Synchronizacji i 50. poziom Tożsamości oraz 4. stopień Interpretacji Anomalii E.G.O.",
       "kr_sha256": "eff75bbd83c11690723bc2f5f5c165eff6270c9998176fefa07b41e1dcb42372",
       "en_sha256": "13180e46409cb7faa70399aac0155af51f5808c9326d2712f28eb5d87c6f2ced",
       "origin": "ai"
@@ -3127,7 +3127,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway5_P2_T1].content": {
-      "pl": "Kolej Załamania to zawartość o bardzo wysokim poziomie trudności.",
+      "pl": "Lustrzana Kolej Refrakcyjna to zawartość o bardzo wysokim poziomie trudności.",
       "kr_sha256": "92237955d55badbd9bc171dd98d281036b737136dcb64e85654f0258c2694e92",
       "en_sha256": "c0e4bd66aaff22554c10553c0569a1875ea7165584cce902e3bfffe5a34d3d37",
       "origin": "ai"
@@ -3211,7 +3211,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway5_P7_D2].content": {
-      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Splotu Nici E.G.O poza Koleją Załamania zostanie odzwierciedlone również w trwającej wyprawie.",
+      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Interpretacji Anomalii E.G.O poza Lustrzaną Koleją Refrakcyjną zostanie odzwierciedlone również w trwającej wyprawie.",
       "kr_sha256": "7717564cbc63af77b91966be47bd349904b0f4884cab6c7475e69f6d341f5779",
       "en_sha256": "a3bb18f1ccce77a3c6998869c7ba3df077fc4258889f152549de98b48c1b74e8",
       "origin": "ai"
@@ -3349,7 +3349,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway6_P17_D1].content": {
-      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Kolei Załamania — Linii 6.",
+      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Lustrzanej Kolei Refrakcyjnej — Linii 6.",
       "kr_sha256": "e63df316d714fd8db6b514d098dbdd1b7aeccf47bb37d8482b70d575d6eec823",
       "en_sha256": "5e600e0bd19e912cc6cabcde33d586e0567d42d955ea92dfa3c13b2031779510",
       "origin": "ai"
@@ -3385,7 +3385,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway6_P19_D1].content": {
-      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Kolei Załamania; możesz przeglądać maksymalnie 20 rekordów.",
+      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Lustrzanej Kolei Refrakcyjnej; możesz przeglądać maksymalnie 20 rekordów.",
       "kr_sha256": "4fcd5b96f1e05beb6f59925348e698e424e86ec32d1ca38bdc316d6334b32b40",
       "en_sha256": "b90e74fc069aec983013417269fc5e76743eecfc1eb2ecd62ed463c1eb75e3cb",
       "origin": "ai"
@@ -3409,19 +3409,19 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway6_P1_T1].content": {
-      "pl": "Odblokowanie Kolei Załamania",
+      "pl": "Odblokowanie Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "974086d5f9049a37515d1095d3bed3a1764151d4976bc300bd1a539b161832bf",
       "en_sha256": "8507df5b856e1528a3ffcfaf77072343d78516d473b90da7500b19f96e2c48db",
       "origin": "ai"
     },
     "dataList[id=TutoRailway6_P2_D1].content": {
-      "pl": "Zalecane parametry wejścia do Kolei Załamania widnieją z boku linii.",
+      "pl": "Zalecane parametry wejścia do Lustrzanej Kolei Refrakcyjnej widnieją z boku linii.",
       "kr_sha256": "b3c8c3415b0d2e90c4007e816d99f14cd2520ea89d91b341f410ebc37eb42c2f",
       "en_sha256": "f09b6a04004941c293140e12b700de9073d82ca6f919a697faac575d0ff95e75",
       "origin": "ai"
     },
     "dataList[id=TutoRailway6_P2_D2].content": {
-      "pl": "Kolej Załamania to zawartość bojowa o wysokim poziomie trudności. Zalecamy wejście dopiero po spełnieniu sugerowanych parametrów rozwoju.",
+      "pl": "Lustrzana Kolej Refrakcyjna to zawartość bojowa o wysokim poziomie trudności. Zalecamy wejście dopiero po spełnieniu sugerowanych parametrów rozwoju.",
       "kr_sha256": "616725edb243295b0dcfdd02ad1b4f23784c0b0132078cc9acc7aa1ba9e2e875",
       "en_sha256": "7416e05229e3d8ba6e4e720acc5054b811b9d8c2cb897686cfdd568caf98b549",
       "origin": "ai"
@@ -3517,7 +3517,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoRailway6_P6_D2].content": {
-      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Splotu Nici E.G.O poza Koleją Załamania zostanie uwzględnione także w trwającej wyprawie.",
+      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Interpretacji Anomalii E.G.O poza Lustrzaną Koleją Refrakcyjną zostanie uwzględnione także w trwającej wyprawie.",
       "kr_sha256": "7717564cbc63af77b91966be47bd349904b0f4884cab6c7475e69f6d341f5779",
       "en_sha256": "a3bb18f1ccce77a3c6998869c7ba3df077fc4258889f152549de98b48c1b74e8",
       "origin": "ai"
@@ -3645,7 +3645,7 @@
     "dataList[id=TutoSchemacraft_P11_D3].content": {
       "pl": "Wydaj szansę odświeżenia, aby zamienić proponowany Pakiet na inny z listy Dostępnych Pakietów.",
       "kr_sha256": "ffff0d7e71d1e817b6023df46cbbebeeb66862e246d839582d3a2d9e079f5eb1",
-      "en_sha256": "529cba7915168c1a92c970ec8f70f2842cf396e80b00936af6f8f81e96873250",
+      "en_sha256": "caa797f88793b029286790da7d97cf4a153193d29b452c3ab374f24044fe2867",
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P11_D4].content": {
@@ -3709,7 +3709,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P12_D8].content": {
-      "pl": "Stopień Splotu Nici E.G.O odpowiada stanowi na koncie, natomiast nieposiadane E.G.O mają 1. stopień Splotu Nici.",
+      "pl": "Stopień Interpretacji Anomalii E.G.O odpowiada stanowi na koncie, natomiast nieposiadane E.G.O mają 1. stopień Interpretacji Anomalii.",
       "kr_sha256": "f9508ec173988086e9c30d6174c3dff5ef68a522ce284338f073bcffc2bbb69d",
       "en_sha256": "b450b4d7e8200c23da9e68ab36e93047c525585a0d930fed40b7ae968937a7e3",
       "origin": "ai"
@@ -3739,7 +3739,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P12_T5].content": {
-      "pl": "Splot Nici E.G.O",
+      "pl": "Interpretacja Anomalii E.G.O",
       "kr_sha256": "32389050fc51035ea86cede36f4d549f5fe96bf0b565e0646999672da7f93e61",
       "en_sha256": "0706527844a5fb86e557acb2541608dab10d28bddb87b939bd8c44f646f814cb",
       "origin": "ai"
@@ -3793,7 +3793,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P14_D3].content": {
-      "pl": "Niektóre propozycje odejmują rzuty kością. Możesz je przyjąć nawet przy braku rzutów, lecz niedobór nałoży odpowiednią ilość Wypaczenia Schematu.",
+      "pl": "Niektóre propozycje odejmują rzuty kością. Możesz je przyjąć nawet przy braku rzutów, lecz niedobór nałoży odpowiednią ilość Zniekształcenia Schematu.",
       "kr_sha256": "1a00017a1523527d7e313ea8279509746edeffac2725f7fb4abb02a5278e3b65",
       "en_sha256": "a3456bfc1f30f2918030a20192887c7abaf831026d6b95a4dfba5cbc21cc7d68",
       "origin": "ai"
@@ -3807,7 +3807,7 @@
     "dataList[id=TutoSchemacraft_P15_D1].content": {
       "pl": "W Reprezentacji Wydarzenia prezentowane są opcje wyboru zależne od sytuacji — wskaż jedną, aby uzyskać jej efekt.",
       "kr_sha256": "3ba3d542d548feb79c7e3fbebd7a76ad06ae0f536d41b9a2dcb3330ba110aa08",
-      "en_sha256": "a8ffe77bf6780110e83f5708ee60dcacddb98c31ba8b6279a3e0741eeba0151b",
+      "en_sha256": "af7358ddd85442435e0c0349f298abb849860b76bd182ac7c4acf3d278096abb",
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P15_D2].content": {
@@ -4017,7 +4017,7 @@
     "dataList[id=TutoSchemacraft_P3_D1].content": {
       "pl": "Konstrukcja Schematów składa się z kolejnych Schematów; pokonanie bossa danego Schematu przenosi do następnego.",
       "kr_sha256": "dc8fbb765def8a8a438e1bfb9044a065c3016d3f9add0ed12eb00580c8731d37",
-      "en_sha256": "585f717f00257e62e470796750ebc13a994c101a3eb0c1291aceb117acbb6ff7",
+      "en_sha256": "6cf7eb6d5b5aa4936aab4c85b5bc267590aff9fa5ae1e42444c99cf5fc8e75de",
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P3_D2].content": {
@@ -4033,13 +4033,13 @@
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P3_D4].content": {
-      "pl": "Możesz nadal rzucać kością po wyczerpaniu pozostałych i dodatkowych rzutów, lecz każdy kolejny rzut nakłada Wypaczenie Schematu.",
+      "pl": "Możesz nadal rzucać kością po wyczerpaniu pozostałych i dodatkowych rzutów, lecz każdy kolejny rzut nakłada Zniekształcenie Schematu.",
       "kr_sha256": "7c28cdbb0638eac996499688fa99dfb214700328a7a767e06ca1491409254c0a",
       "en_sha256": "2a59ad543a01d04d826186bd10985b62ebf1fa77cd4781721bfe16c436bf8702",
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P3_D5].content": {
-      "pl": "Wypaczenie Schematu wzmacnia wrogów w bieżącym Schemacie.",
+      "pl": "Zniekształcenie Schematu wzmacnia wrogów w bieżącym Schemacie.",
       "kr_sha256": "51fab8eb3be033f09bda1a17ffe0db56caced70a3a95302f54c9c33d986f1c19",
       "en_sha256": "791f01cc2c324cf612a588851386dd960fda90d753b03716726fd314ff163883",
       "origin": "ai"
@@ -4069,7 +4069,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P3_T3].content": {
-      "pl": "Wypaczenie Schematu",
+      "pl": "Zniekształcenie Schematu",
       "kr_sha256": "1e0d747167af12e4f7dd2c3d353e33252874aabecb891b11119242643925005b",
       "en_sha256": "746528cab56aa8d12b19cf10fafe715ea825f52d0fbdc4faab6436b7f241bdb1",
       "origin": "ai"
@@ -4219,7 +4219,7 @@
       "origin": "ai"
     },
     "dataList[id=TutoSchemacraft_P8_D4].content": {
-      "pl": "Sprawdzisz tu efekty nałożone na wrogów przez Próby oraz Wypaczenie Schematu.",
+      "pl": "Sprawdzisz tu efekty nałożone na wrogów przez Próby oraz Zniekształcenie Schematu.",
       "kr_sha256": "d7138f415177eb3193986eef629b7e036f2057b63fe7798914133969a5313592",
       "en_sha256": "992af713d8d116be32258cdddb2eb86ccd4582feda7cc17c9108890a5440c6ea",
       "origin": "ai"
@@ -4711,7 +4711,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_02_identitylist_page_04_desc_01].content": {
-      "pl": "Sprawdzisz tu rangę E.G.O, stopień Splotu Nici, główny Grzech oraz nazwę.",
+      "pl": "Sprawdzisz tu rangę E.G.O, stopień Interpretacji Anomalii, główny Grzech oraz nazwę.",
       "kr_sha256": "be18463316cd788adb89f04238b76e499bcec005c5fc1e365a591ef08535c849",
       "en_sha256": "2f0c6bafa3463edcefe2b911c5351291b91181f6f3ecd2eb82fbfbf9a6c3dea1",
       "origin": "ai"
@@ -4837,7 +4837,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_03_identityinfo_page_07_desc_01].content": {
-      "pl": "Kolor ikony umiejętności określa jej Grzech: Gniew, Żądzę, Lenistwo, Obżarstwo, Posępność, Pychę lub Zawiść.",
+      "pl": "Kolor ikony umiejętności określa jej Grzech: Gniew, Żądzę, Lenistwo, Obżarstwo, Przygnębienie, Pychę lub Zazdrość.",
       "kr_sha256": "1a44a26b73759bd41075a74e25c37ded28712e6f9ba647549850645c0f53ba9f",
       "en_sha256": "25ab6c0b77f3d8273c79566815b88c3353bda0a7de2e3b51bfdf958bfeca36fb",
       "origin": "ai"
@@ -4849,7 +4849,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_03_identityinfo_page_08_desc_01].content": {
-      "pl": "U dołu ikony umiejętności widnieje jej typ ataku: Cięcie, Kłucie lub Obuch.",
+      "pl": "U dołu ikony umiejętności widnieje jej typ ataku: Cięcie, Przebicie lub Uderzenie.",
       "kr_sha256": "33978ca05240cfca99d39698c8d35935e2d12405357ebda9b0e67b0ac41bd9f3",
       "en_sha256": "c916919389fb1927e4c21dcc97b2bd1aeefafdf31eac5e354562223157f31f8b",
       "origin": "ai"
@@ -4921,13 +4921,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_04_egoinfo_page_01_desc_01].content": {
-      "pl": "Wyższy stopień Splotu Nici wzmacnia efekty umiejętności E.G.O.",
+      "pl": "Wyższy stopień Interpretacji Anomalii wzmacnia efekty umiejętności E.G.O.",
       "kr_sha256": "fcf65f6335d7fd5a2af5df8a8d00c4f9e6298234a70d35584cf3d41742585da1",
       "en_sha256": "d65b10e6447ea5d9d10a563c331d673950692a4cb842d531ef8ea5c42d097d01",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_04_egoinfo_page_01_title_01].content": {
-      "pl": "Stopień Splotu Nici",
+      "pl": "Stopień Interpretacji Anomalii",
       "kr_sha256": "f8564156d508512a8fedbccb6fe8bd56db33b461fa10c3b9ba6d42a0f58d286d",
       "en_sha256": "3e434850cfbd77be87eef8d17b5f14798feb338d738a2aaa60b1063194d2cb57",
       "origin": "ai"
@@ -5011,7 +5011,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_04_egoinfo_page_07_desc_01].content": {
-      "pl": "Kolor ikony umiejętności określa jej Grzech: Gniew, Żądzę, Lenistwo, Obżarstwo, Posępność, Pychę lub Zawiść.",
+      "pl": "Kolor ikony umiejętności określa jej Grzech: Gniew, Żądzę, Lenistwo, Obżarstwo, Przygnębienie, Pychę lub Zazdrość.",
       "kr_sha256": "1a44a26b73759bd41075a74e25c37ded28712e6f9ba647549850645c0f53ba9f",
       "en_sha256": "25ab6c0b77f3d8273c79566815b88c3353bda0a7de2e3b51bfdf958bfeca36fb",
       "origin": "ai"
@@ -5023,7 +5023,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_04_egoinfo_page_08_desc_01].content": {
-      "pl": "U dołu ikony umiejętności widnieje jej typ ataku: Cięcie, Kłucie lub Obuch.",
+      "pl": "U dołu ikony umiejętności widnieje jej typ ataku: Cięcie, Przebicie lub Uderzenie.",
       "kr_sha256": "33978ca05240cfca99d39698c8d35935e2d12405357ebda9b0e67b0ac41bd9f3",
       "en_sha256": "c916919389fb1927e4c21dcc97b2bd1aeefafdf31eac5e354562223157f31f8b",
       "origin": "ai"
@@ -5179,37 +5179,37 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_07_storymirror].content": {
-      "pl": "Światy Lustrzane",
+      "pl": "Lustrzane światy",
       "kr_sha256": "ea9523fcbba5800423505399edd5275c2134ae543b6462d5a4ed08d4ae7be3ef",
       "en_sha256": "060044e281cdd67f1d6a8744d4b5cb5e4ac774ec91614ea6b08346b36272ae65",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_07_storymirror_page_01_desc_01].content": {
-      "pl": "Po wybraniu przełącza widok na listę Światów Lustrzanych.",
+      "pl": "Po wybraniu przełącza widok na listę lustrzanych światów.",
       "kr_sha256": "2e276f4f45fbe6b4d6ec7344aedecc6ac48ae2f36e8996abc032cb0245628d7a",
       "en_sha256": "ba5403ee5dba8be261135539b69602ce804f3e9e31a54fe566b7fa3591fae2e0",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_07_storymirror_page_01_desc_02].content": {
-      "pl": "W zakładce Światów Lustrzanych historie poszczególnych Tożsamości są pogrupowane według światów, z których pochodzą. Sprawdzisz tu poszczególne Światy Lustrzane oraz występujące w nich frakcje.",
+      "pl": "W zakładce lustrzanych światów historie poszczególnych Tożsamości są pogrupowane według światów, z których pochodzą. Sprawdzisz tu poszczególne lustrzane światy oraz występujące w nich frakcje.",
       "kr_sha256": "197d9500c86519470a5a3669e6ffa6e00ed720d6354a9d1fc81a724a0d27a363",
       "en_sha256": "ab8e48b2e174348ce28c800ca769e1181872d4b795d1fb919fb8d27fce8623ce",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_07_storymirror_page_01_title_01].content": {
-      "pl": "Światy Lustrzane",
+      "pl": "Lustrzane światy",
       "kr_sha256": "ea9523fcbba5800423505399edd5275c2134ae543b6462d5a4ed08d4ae7be3ef",
       "en_sha256": "060044e281cdd67f1d6a8744d4b5cb5e4ac774ec91614ea6b08346b36272ae65",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_07_storymirror_page_01_title_02].content": {
-      "pl": "Lista Światów Lustrzanych",
+      "pl": "Lista lustrzanych światów",
       "kr_sha256": "ce6bd208797f8d890376bad4215d99190a99ad84a448799dd0454bd7e7c61d27",
       "en_sha256": "d764d42592fc968709b4c6c25c6e6b77919295dfce2c57ead02bedac5ddb3218",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_07_storymirror_page_02_desc_01].content": {
-      "pl": "Pozwala przeglądać historie Tożsamości przypisane do danego Świata Lustrzanego.",
+      "pl": "Pozwala przeglądać historie Tożsamości przypisane do danego lustrzanego świata.",
       "kr_sha256": "2bcd572014766aa6be9576a8941115947de3e7c928d57cfee2a765bcc7bf157b",
       "en_sha256": "5f66411ad4c95f9f212bbfdfa2149ab4e4edd287910b703529bf23f7a0d778d9",
       "origin": "ai"
@@ -5377,7 +5377,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_09_stagedungeon_page_04_desc_01].content": {
-      "pl": "W trakcie eksploracji lochu zdobywasz Dary E.G.O — przedmioty zapewniające potężne efekty obowiązujące wyłącznie wewnątrz danego lochu.",
+      "pl": "W trakcie eksploracji lochu zdobywasz E.G.O Gift — przedmioty zapewniające potężne efekty obowiązujące wyłącznie wewnątrz danego lochu.",
       "kr_sha256": "aa31843e405af685784d916d8e369c632e8e4e9cbf0634f5ad901bfc2acaf7b6",
       "en_sha256": "8d290a2db19303a235257a9c6a1ab47c1b5681ee279507985d5248807cdfe56a",
       "origin": "ai"
@@ -5389,7 +5389,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_09_stagedungeon_page_04_title_01].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -5401,43 +5401,43 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon].content": {
-      "pl": "Lustrzane Lochy",
+      "pl": "Lochy Lustra",
       "kr_sha256": "2317f4133280cdc740348b484a5e263c6c1757d20935498dd9fa7d6a05f418b5",
       "en_sha256": "a35363b9f083591460a3edb04d6f661f8f27f7238689f2319cdadfa4cad1cdee",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_01_desc_01].content": {
-      "pl": "Wybierz jeden z dostępnych Lustrzanych Lochów, aby rozpocząć wyprawę. Odebranie nagród wymaga zużycia Modułów Enkefaliny.",
+      "pl": "Wybierz jeden z dostępnych Lochów Lustra, aby rozpocząć wyprawę. Odebranie nagród wymaga zużycia Modułów Enkefaliny.",
       "kr_sha256": "aba9a125c96695066f05d8a767aa3f379051c3e4e408a75255bcded82b2a77cc",
       "en_sha256": "04bac5ab7aa493e8c958edee0fc3e1b2e27632a143c973c80d4a61cf0ff1d5e1",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_01_title_01].content": {
-      "pl": "Lista Lustrzanych Lochów",
+      "pl": "Lista Lochów Lustra",
       "kr_sha256": "67b06a6386b6c19aa55a053fc2ac300228b4e0c994f92401567de761a33e7ce5",
       "en_sha256": "5ce6ac9d0d9273cd301a5cf2b8e09e0882bea739aef7b7ec5797b1bd7ea07a6f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_02_desc_01].content": {
-      "pl": "Sprawdzisz tu Dary E.G.O pojawiające się w Lustrzanych Lochach. Niektóre z nich wymagają spełnienia specjalnych warunków odblokowania.",
+      "pl": "Sprawdzisz tu E.G.O Gift pojawiające się w Lochach Lustra. Niektóre z nich wymagają spełnienia specjalnych warunków odblokowania.",
       "kr_sha256": "bb7a49de62357fb882a01853ed005c8a711f32d5001fd8471ee3f64ecc97e291",
       "en_sha256": "acdca77c2ac3dbbe01cf9627f98251b658c0d53aa1ef1903e2d5d548809aae18",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_02_title_01].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "414ef64c97d8e2fdb2f7d4c455ae9194b24e93dc4b7deb18dc072116e8685c4e",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_03_desc_01].content": {
-      "pl": "Przy wejściu do Lustrzanego Lochu losowane są początkowe Dary E.G.O — wybierz jeden, by korzystać z jego efektu przez całą wyprawę.",
+      "pl": "Przy wejściu do Lochu Lustra losowane są początkowe E.G.O Gift — wybierz jeden, by korzystać z jego efektu przez całą wyprawę.",
       "kr_sha256": "0e4033968cd5bdbfce73532e6e1a2dbb55860ab479de0c848206c344c729ff08",
       "en_sha256": "0cc8c2f3045be1a1c32c038c248a8bd2242b26f5b6745569e70d481d4fa4206f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_03_title_01].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "29563cff5bf952e1feec9537c242398720306a21f04e57afd9b6135b078c8d7d",
       "en_sha256": "c9c1b3a2d2cd0cc095dcfb5e7f1c0574f7cd5ece64cdc863b1e7c84e9eb268b9",
       "origin": "ai"
@@ -5455,7 +5455,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_05_desc_01].content": {
-      "pl": "Wybierz Tożsamości dla wskazanych Grzeszników. W tym Lustrzanym Lochu obowiązuje odrębny rozwój, a wszystkie Tożsamości zaczynają na 10. poziomie.",
+      "pl": "Wybierz Tożsamości dla wskazanych Grzeszników. W tym Lochu Lustra obowiązuje odrębny rozwój, a wszystkie Tożsamości zaczynają na 10. poziomie.",
       "kr_sha256": "f0700bb58bcd8ec06dc62b932445295bd66d91ebfb21b1fc3d95056149c1039d",
       "en_sha256": "1492883b6633245bc383a4c37bce18e2013172eb3eef139f172b858fe0652c30",
       "origin": "ai"
@@ -5479,19 +5479,19 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_07_desc_01].content": {
-      "pl": "Przy każdym wejściu do Lustrzanego Lochu układ komnat i ścieżek jest generowany losowo. Przemieszczaj się do połączonych węzłów, stawiając czoła losowym walkom i wydarzeniom.",
+      "pl": "Przy każdym wejściu do Lochu Lustra układ komnat i ścieżek jest generowany losowo. Przemieszczaj się do połączonych węzłów, stawiając czoła losowym walkom i wydarzeniom.",
       "kr_sha256": "4cd0f45abcf52ac0b2682e08d92c21b3ebeec828b848d5198b9e102548602b48",
       "en_sha256": "c94b7bf1ff241614a4a3927f7a80593ff813dd9b77ad53204f763e4e6f783581",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_07_title_01].content": {
-      "pl": "Eksploracja Lustrzanego Lochu",
+      "pl": "Eksploracja Lochu Lustra",
       "kr_sha256": "82f357632a2853ba2cabcee428b0201bdfb173380d72333abd3d5a59657a1b48",
       "en_sha256": "49d41a43e869183a31632bda69398710501978341cccbbda19975f6750a60d4a",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_08_desc_01].content": {
-      "pl": "W trakcie eksploracji lochu zdobywasz Dary E.G.O — przedmioty zapewniające potężne efekty obowiązujące wyłącznie wewnątrz danego lochu.",
+      "pl": "W trakcie eksploracji lochu zdobywasz E.G.O Gift — przedmioty zapewniające potężne efekty obowiązujące wyłącznie wewnątrz danego lochu.",
       "kr_sha256": "aa31843e405af685784d916d8e369c632e8e4e9cbf0634f5ad901bfc2acaf7b6",
       "en_sha256": "8d290a2db19303a235257a9c6a1ab47c1b5681ee279507985d5248807cdfe56a",
       "origin": "ai"
@@ -5503,7 +5503,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_08_title_01].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -5521,7 +5521,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_09_desc_02].content": {
-      "pl": "W tym Lustrzanym Lochu obowiązuje odrębny system wzmocnień — poprzez walki i wydarzenia podnosisz poziomy oraz odblokowujesz kolejne gniazda E.G.O.",
+      "pl": "W tym Lochu Lustra obowiązuje odrębny system wzmocnień — poprzez walki i wydarzenia podnosisz poziomy oraz odblokowujesz kolejne gniazda E.G.O.",
       "kr_sha256": "3b4bcce24402ad986ecc61ad6d4dfc7e355f0375acf248d33cdb77b993393414",
       "en_sha256": "50c93cd4e2caf2b9c46a34eea7bee159f90ed0db55356ebc9f8baf65a553f435",
       "origin": "ai"
@@ -5545,7 +5545,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_10_mirrordungeon_page_10_title_01].content": {
-      "pl": "Nagrody Lustrzanego Lochu",
+      "pl": "Nagrody Lochu Lustra",
       "kr_sha256": "c4b0c3ea82a6d1342cd80a5b987c6d4c5efbf59f31f5ce1c7761080ddf241b17",
       "en_sha256": "557ca6aa1539e9de71558a0dca0da438feaa138ef08e18efa61e3e4f21b50715",
       "origin": "ai"
@@ -5689,7 +5689,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_12_vendingmachine_page_04_desc_02].content": {
-      "pl": "Nić służy do Synchronizacji Tożsamości oraz Splotu Nici E.G.O.",
+      "pl": "Nić służy do Synchronizacji Tożsamości oraz Interpretacji Anomalii E.G.O.",
       "kr_sha256": "8b549946aa31597576d03d702547839700805a9c8223e297943c1986d3f67a3f",
       "en_sha256": "8b37f65236fa459a5a26fa755942e02cf54830a7b0a2a2b6631f91cad0de1c23",
       "origin": "ai"
@@ -5989,25 +5989,25 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_16_thread_dungeon_title].content": {
-      "pl": "Lochy Wydobywcze Nici",
+      "pl": "Lochy Wydobywcze nici",
       "kr_sha256": "37ab84558f4a35c5487accaeb18d363ffa0eb329f51ea0636345980d7e9c1f63",
       "en_sha256": "536c4988ff58ed14e9bfdb9cb7398d1cde0c0961a9d339f63531c7807e8b74ea",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_01_desc_01].content": {
-      "pl": "W okresie kursowania Kolei Załamania pojawiają się dostępne linie.\nAktywną linię możesz wybrać i rozgrywać bez zużywania jakichkolwiek zasobów.",
+      "pl": "W okresie kursowania Lustrzanej Kolei Refrakcyjnej pojawiają się dostępne linie.\nAktywną linię możesz wybrać i rozgrywać bez zużywania jakichkolwiek zasobów.",
       "kr_sha256": "804c986d6763c42f466f5037f12c592af02f8d61990886222bf43bd378ec8416",
       "en_sha256": "4a6c53e14ee2af57dcc2e2914147b52eea2f85ffe040fbd91faa383eb1dd930c",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_01_title_01].content": {
-      "pl": "Otwarcie Kolei Załamania",
+      "pl": "Otwarcie Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "974086d5f9049a37515d1095d3bed3a1764151d4976bc300bd1a539b161832bf",
       "en_sha256": "8507df5b856e1528a3ffcfaf77072343d78516d473b90da7500b19f96e2c48db",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_02_desc_01].content": {
-      "pl": "Czas kursowania Kolei Załamania widnieje z boku danej linii.",
+      "pl": "Czas kursowania Lustrzanej Kolei Refrakcyjnej widnieje z boku danej linii.",
       "kr_sha256": "2a35a6fac8583e3e14b940b7d5147046beadb796f0fe9aa4321607ee50f1f2a6",
       "en_sha256": "de4a65da8226a1e8b923487e41aabdf4a98a6378ed9134b27e9d85d117134b11",
       "origin": "ai"
@@ -6025,7 +6025,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_04_desc_01].content": {
-      "pl": "W odróżnieniu od pozostałych trybów bojowych po zatwierdzeniu składu późniejsze podnoszenie poziomów, Synchronizacja ani Splot Nici nie zostaną odzwierciedlone w trwającym przejeździe.",
+      "pl": "W odróżnieniu od pozostałych trybów bojowych po zatwierdzeniu składu późniejsze podnoszenie poziomów, Synchronizacja ani Interpretacja Anomalii nie zostaną odzwierciedlone w trwającym przejeździe.",
       "kr_sha256": "3bbeaad6cc019e979c8784431af17dc58e0a503ef48c45ec071f4a10c4b82d1d",
       "en_sha256": "792ce5daa2a2b0ae0d945b2eafac8eea57e38d1081c9fe53c6a1caa0c8f8eb8e",
       "origin": "ai"
@@ -6037,19 +6037,19 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_06_desc_01].content": {
-      "pl": "Ta linia Kolei Załamania składa się łącznie z 13 stacji bojowych.",
+      "pl": "Ta linia Lustrzanej Kolei Refrakcyjnej składa się łącznie z 13 stacji bojowych.",
       "kr_sha256": "3ef3983523522895b2e152221bd18ecc2c41d0fa5d33ccefc07359395b9f8ff4",
       "en_sha256": "59f57aa239da0d1b16c494be0a18b77b4f48dea9813d16f65cd31a4ade2e533b",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_06_title_01].content": {
-      "pl": "Ekran główny Kolei Załamania",
+      "pl": "Ekran główny Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "87e3063a6696760193e85f91294e7b2e9d6a549600b53b2f0a6d976b6e67a746",
       "en_sha256": "6a296f5632fbf023b72b27d03abe5ed9e2ea41ddcde0afb7583a8b4c5fbd0ab0",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_07_desc_01].content": {
-      "pl": "Wszystkie walki na Kolei Załamania rozgrywane są tak jak starcia skupione — poprzez bezpośrednie parowanie umiejętności sojuszników z polami wrogów.",
+      "pl": "Wszystkie walki na Lustrzanej Kolei Refrakcyjnej rozgrywane są tak jak starcia skupione — poprzez bezpośrednie parowanie umiejętności sojuszników z polami wrogów.",
       "kr_sha256": "8ad27cb7380f05b9d131404a675b7d75ed342fc26482603ef558ae31fb3dbd8a",
       "en_sha256": "6e48bde9e88b231efb261491a21db9d093699e69242fcb661694e65616af0d1c",
       "origin": "ai"
@@ -6145,7 +6145,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_13_desc_01].content": {
-      "pl": "Ukończenie ostatniej stacji zapisuje wynik przejazdu Kolei Załamania — archiwum przechowuje maksymalnie 20 zapisów.\nPo przekroczeniu 20 wpisów w pierwszej kolejności usuwane są przejazdy z największą łączną liczbą tur, a przy remisie — z większą liczbą zgonów Tożsamości.\nJeśli również ta wartość jest identyczna, usunięty zostaje starszy zapis.",
+      "pl": "Ukończenie ostatniej stacji zapisuje wynik przejazdu Lustrzanej Kolei Refrakcyjnej — archiwum przechowuje maksymalnie 20 zapisów.\nPo przekroczeniu 20 wpisów w pierwszej kolejności usuwane są przejazdy z największą łączną liczbą tur, a przy remisie — z większą liczbą zgonów Tożsamości.\nJeśli również ta wartość jest identyczna, usunięty zostaje starszy zapis.",
       "kr_sha256": "8e682edcbe6adbc98ff6285a328e4343f8bb9830c18cdb4d2f55e87de03cf6a0",
       "en_sha256": "997dde0d09056fac164082b060889819b29dc3c1a2a27f93f9f75f3597337248",
       "origin": "ai"
@@ -6181,43 +6181,43 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_16_desc_01].content": {
-      "pl": "Po zakończeniu okresu kursowania danej linii Kolei Załamania na zdobytym sztandarze zostanie uwieczniony twój najlepszy rekord łącznej liczby tur.",
+      "pl": "Po zakończeniu okresu kursowania danej linii Lustrzanej Kolei Refrakcyjnej na zdobytym sztandarze zostanie uwieczniony twój najlepszy rekord łącznej liczby tur.",
       "kr_sha256": "8b8c19864503363450d14e26ef743a36c0aa512b6ded555216c74bd9a1b5910d",
       "en_sha256": "3ee15e227f60abced3a45b24b57d418939074bcdcc435c72ba4121f9a4a5b21c",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_page_16_title_01].content": {
-      "pl": "Specjalny sztandar Kolei Załamania",
+      "pl": "Specjalny sztandar Lustrzanej Kolei Refrakcyjnej",
       "kr_sha256": "1205c0fbb28aae606453c688e3832b56d637ab8281a795f76c76e89719b17ede",
       "en_sha256": "ab570db78c39dcd5262f760b18e8125dba605b074eedc5c71908e6e02aea0a54",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_17_railway_title].content": {
-      "pl": "Kolej Załamania",
+      "pl": "Lustrzana Kolej Refrakcyjna",
       "kr_sha256": "2a2f9172b7795d19e6445d1822ee181791ea22687d5d8974d79521aa2c7577ff",
       "en_sha256": "9c94771ac3d4ed6ef87c850af35b1b70ec51ef5da178459e9f84eef6bfa10102",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_01_desc_01].content": {
-      "pl": "[Strona wydarzenia Piekielny Kurczak] odblokowuje się po ukończeniu etapu 3-22 Głównej Opowieści.\nWejdziesz na nią przez baner wydarzenia w Oknie lub zakładce Jazda.",
+      "pl": "[Strona wydarzenia Hell’s Chicken] odblokowuje się po ukończeniu etapu 3-22 Głównej Opowieści.\nWejdziesz na nią przez baner wydarzenia w Oknie lub zakładce Jazda.",
       "kr_sha256": "583deb0fb499196b88f1fc6f09d1c1cf2729c0a24ff30c09d09fcb91f2152a0e",
       "en_sha256": "e3a5cd1655f4ca2e8e2ab032424fb1982a73a6dd416f74dfaf36d4a12f1cd820",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_01_title_01].content": {
-      "pl": "Odblokowanie Piekielnego Kurczaka",
+      "pl": "Odblokowanie Hell’s Chicken",
       "kr_sha256": "e7bf1593351fd36d458811eaa2812529f456ee560f978c98262bb585f75bacf5",
       "en_sha256": "a9c45582b5d22a425191e75bfd99a392b151eb53ef349a219a3f4fd6d8d1fc62",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_02_desc_01].content": {
-      "pl": "Wyświetla czas trwania wydarzenia Piekielny Kurczak. W tym okresie za ukończenie etapów i lochów wydarzenia oraz Głównej Opowieści zdobywasz [Maskotki Bongiego].",
+      "pl": "Wyświetla czas trwania wydarzenia Hell’s Chicken. W tym okresie za ukończenie etapów i lochów wydarzenia oraz Głównej Opowieści zdobywasz [Maskotki Bongiego].",
       "kr_sha256": "291339c221ce25765bc95b6542f8e3316dbdc3a6c98677aec6de2d441fe1e4e4",
       "en_sha256": "cd7d0d310a8aa68d75a981b831436d4758c2de69ad36873635e0bd037c2dcdf0",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_02_desc_02].content": {
-      "pl": "※ [Maskotek Bongiego] nie można zdobyć w Lustrzanych Lochach, Wydobyciu ani na Kolei Załamania.",
+      "pl": "※ [Maskotek Bongiego] nie można zdobyć w Lochach Lustra, Wydobyciu ani na Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "0f0c101bcc52c4351ac0d50cc9c6889c4d660fee19e55f0325d7898b85a2e6c2",
       "en_sha256": "e79515c1a0fbfd1f4f60265c80e97127446b15dd7053623fa126dbd43692a607",
       "origin": "ai"
@@ -6229,13 +6229,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_03_desc_01].content": {
-      "pl": "Walki Piekielnego Kurczaka obejmują 8 etapów oraz 2 lochy.\nOprócz zwykłych nagród pierwsze ukończenie z warunkiem EX zapewnia dodatkowe [Maskotki Bongiego] (jednorazowo).",
+      "pl": "Walki Hell’s Chicken obejmują 8 etapów oraz 2 lochy.\nOprócz zwykłych nagród pierwsze ukończenie z warunkiem EX zapewnia dodatkowe [Maskotki Bongiego] (jednorazowo).",
       "kr_sha256": "b324708464ab48eb4b8e2f30c9e270bb9b54cbbef05ded0db002482fbd52ab2b",
       "en_sha256": "a9ecdb8244d3598fff9153528b5e44fb875559920fd5490ea83eaf3ed276d00c",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_03_desc_02].content": {
-      "pl": "Lochy Piekielnego Kurczaka zapewniają znacznie więcej [Maskotek Bongiego] niż zwykłe etapy.",
+      "pl": "Lochy Hell’s Chicken zapewniają znacznie więcej [Maskotek Bongiego] niż zwykłe etapy.",
       "kr_sha256": "685effaa6344ade4c14b9fb1d36de8862e3e46cf2ae6e07f25e353d5c1c34353",
       "en_sha256": "f718e339f645aa18fe7e2b5f6a733afb7a3c826011c191fd81f2f18f58699612",
       "origin": "ai"
@@ -6247,7 +6247,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_04_desc_01].content": {
-      "pl": "Wystawienie w składzie Tożsamości lub E.G.O z wydarzenia Piekielny Kurczak zwiększa liczbę [Maskotek Bongiego] zdobywanych za etapy i lochy.",
+      "pl": "Wystawienie w składzie Tożsamości lub E.G.O z wydarzenia Hell’s Chicken zwiększa liczbę [Maskotek Bongiego] zdobywanych za etapy i lochy.",
       "kr_sha256": "ab13f867c2f97bf597b0aa860104b6f92a202fefe853ed1b8d315bca95753dbe",
       "en_sha256": "56d9943426c582600283544bf860346f75acfc53f557b5c38ce249f8878bf08f",
       "origin": "ai"
@@ -6289,7 +6289,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_07_desc_01].content": {
-      "pl": "Lochy Piekielnego Kurczaka opierają się na zasadach Lustrzanych Lochów.\nDostępne są dwa poziomy trudności różniące się następującymi cechami:",
+      "pl": "Lochy Hell’s Chicken opierają się na zasadach Lochów Lustra.\nDostępne są dwa poziomy trudności różniące się następującymi cechami:",
       "kr_sha256": "23e0aeaa34116984263a273ea8a155f979fd5d0425e9f3542fdc19a08dda92ce",
       "en_sha256": "ee89dbd87229a9442c7ba8af35c5b4243069c56fae472ad608a7b4c50c1be46c",
       "origin": "ai"
@@ -6301,25 +6301,25 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_08_desc_01].content": {
-      "pl": "W lochach Piekielnego Kurczaka pojawia się wybrana pula Darów E.G.O z Lustrzanych Lochów.\nWspierają one mocne strony Tożsamości i E.G.O powiązanych z wydarzeniem.",
+      "pl": "W lochach Hell’s Chicken pojawia się wybrana pula E.G.O Gift z Lochów Lustra.\nWspierają one mocne strony Tożsamości i E.G.O powiązanych z wydarzeniem.",
       "kr_sha256": "bead3054c8f040243b39f25d9833efaa38e29fae34b989b2b69ab3e5df63bf2d",
       "en_sha256": "817c397e7c922a7b9ea184e4b5bf3353a9c3e21e43ccef5e3b7ce50a1a372fc1",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_08_title_01].content": {
-      "pl": "Wybór Darów E.G.O",
+      "pl": "Wybór E.G.O Gift",
       "kr_sha256": "f530ed4cce8291e90bf4155e05604b87f41ebd3a4c7bab200ccac550d9479636",
       "en_sha256": "0cbe2ce5b9a06b58c61ec9436754d67beaf157dfb267d945753308b25d526481",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_09_desc_01].content": {
-      "pl": "Do lochu Piekielnego Kurczaka zabierasz skład złożony z 5 Tożsamości.",
+      "pl": "Do lochu Hell’s Chicken zabierasz skład złożony z 5 Tożsamości.",
       "kr_sha256": "c5756a0c0bb89319fa7b67350c7a6a6c6bbde52c2d1191d0ed85280729f9ca72",
       "en_sha256": "799e87ec9b6244fe3b379e6fdcbacf356b73f55ac3ae8be606ea002b68c1adeb",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_09_desc_02].content": {
-      "pl": "Dla wygody w lochach Piekielnego Kurczaka dodano funkcję szablonu.\nPrzycisk szablonu pozwala błyskawicznie wczytać ostatnio użyte Tożsamości i E.G.O.",
+      "pl": "Dla wygody w lochach Hell’s Chicken dodano funkcję szablonu.\nPrzycisk szablonu pozwala błyskawicznie wczytać ostatnio użyte Tożsamości i E.G.O.",
       "kr_sha256": "e4b4752c63f4e05a9bc7806a1308ac2357ebff899edb5b04fc8a0d33ef522e24",
       "en_sha256": "3e6433d6183a21d0594b6fd717cd30023283a79e0a04a04de2802b17f94fb5bf",
       "origin": "ai"
@@ -6337,7 +6337,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_10_desc_01].content": {
-      "pl": "Przy każdym wejściu do lochu Piekielnego Kurczaka układ komnat i ścieżek jest losowany tak jak w Lustrzanych Lochach.\nLoch składa się z jednego piętra, a w ostatniej komnacie zawsze czeka finałowy boss Piekielnego Kurczaka.",
+      "pl": "Przy każdym wejściu do lochu Hell’s Chicken układ komnat i ścieżek jest losowany tak jak w Lochach Lustra.\nLoch składa się z jednego piętra, a w ostatniej komnacie zawsze czeka finałowy boss Hell’s Chicken.",
       "kr_sha256": "8137093f3a6aa2271ca8c2dfceceea7393d97cb2d328a1d764b5bb20296f1521",
       "en_sha256": "55a80402037b144615b6d261a05fb76e67a5eee2f3987d48e9682a42a61e6d63",
       "origin": "ai"
@@ -6349,19 +6349,19 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_11_desc_01].content": {
-      "pl": "W lochach Piekielnego Kurczaka występują unikalne wydarzenia oraz Dary E.G.O.\nWęzły z wydarzeniami specjalnymi mają osobną ikonę pod komnatą, dzięki czemu łatwo je rozpoznać.",
+      "pl": "W lochach Hell’s Chicken występują unikalne wydarzenia oraz E.G.O Gift.\nWęzły z wydarzeniami specjalnymi mają osobną ikonę pod komnatą, dzięki czemu łatwo je rozpoznać.",
       "kr_sha256": "0aa683013d0fe2299c0c595733033be93ebb6082f62d9a7ca68dcb8f1a8ab26f",
       "en_sha256": "9ef1a5c2404cffb1e2a1a4f537a3e560af5e1b525f8f7e3fc1706c1f19927e16",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_11_title_01].content": {
-      "pl": "Wydarzenia specjalne Piekielnego Kurczaka",
+      "pl": "Wydarzenia specjalne Hell’s Chicken",
       "kr_sha256": "2159e44ed927e8413305b2d5b9484d3b7d3638e2d95562b4a497d231dca72bfb",
       "en_sha256": "15be3011b3c0dced2fc1e0a34da3b311684c3a3b47e5deafa478a32fc93f4c22",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_12_desc_01].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Piekielnego Kurczaka możesz w każdej chwili odtworzyć poprzez Jazda — [Intervallo] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Hell’s Chicken możesz w każdej chwili odtworzyć poprzez Jazda — [Intervallo] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "5c49c3d2271d43619aa99e3fef1bd344b89b3b3224f13a3462c371ccf1210bb3",
       "en_sha256": "44bac39e8d82e4dc5c621037f82fe6091aecadef21a328236896e1f5e32bdb65",
       "origin": "ai"
@@ -6373,55 +6373,55 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_18_hells_chicken_title].content": {
-      "pl": "Piekielny Kurczak",
+      "pl": "Hell’s Chicken",
       "kr_sha256": "524f9d3406b7fc30ae0b30ab471fec49a64e31eecf39212d299e9c563aa8adf1",
       "en_sha256": "ed8443d8d315e84ce9175aa488434ac45b1d3fdf0348536827dbedcc9b01d33b",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon].content": {
-      "pl": "Lustrzane Lochy",
+      "pl": "Lochy Lustra",
       "kr_sha256": "2317f4133280cdc740348b484a5e263c6c1757d20935498dd9fa7d6a05f418b5",
       "en_sha256": "a35363b9f083591460a3edb04d6f661f8f27f7238689f2319cdadfa4cad1cdee",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_01].content": {
-      "pl": "Wybierz jeden z Lustrzanych Lochów na liście, aby rozpocząć wyprawę.\nNaraz możesz prowadzić tylko jedną wyprawę — wejście do innego Lustrzanego Lochu wymaga ukończenia lub porzucenia bieżącego.\nKażdy Lustrzany Loch (z wyjątkiem Lustra Początku) dzieli się na poziom Normalny oraz Trudny.",
+      "pl": "Wybierz jeden z Lochów Lustra na liście, aby rozpocząć wyprawę.\nNaraz możesz prowadzić tylko jedną wyprawę — wejście do innego Lochu Lustra wymaga ukończenia lub porzucenia bieżącego.\nKażdy Loch Lustra (z wyjątkiem Lustra Początku) dzieli się na poziom Normalny oraz Trudny.",
       "kr_sha256": "a3f5ae27d5e8196d6a57f142c966f808b60447fb65304952ff89c389561b7f8e",
       "en_sha256": "356c83ee2ba6bed40be27e0b57094d2314cb62897ff4d7a3c45f62287e612d52",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_02].content": {
-      "pl": "W Lustrzanych Lochach co tydzień otrzymujesz 3 szanse Cotygodniowej Premii zapewniające dodatkowe nagrody za ukończenie.",
+      "pl": "W Lochach Lustra co tydzień otrzymujesz 3 szanse Cotygodniowej Premii zapewniające dodatkowe nagrody za ukończenie.",
       "kr_sha256": "54cd9b2277897261331179e3ac7e7c83a4e56e9c633663baffda78261f5dace1",
       "en_sha256": "3bcdf9d70a2f3f953e910b567b5835ff835742222a43cc4de8867aad89e02961",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_03].content": {
-      "pl": "Każdy Lustrzany Loch posiada własne warunki odblokowania.",
+      "pl": "Każdy Loch Lustra posiada własne warunki odblokowania.",
       "kr_sha256": "3c4234d0c23ae5dd913f66dfc71e43a5a240ea813ce15669154598c0408989c3",
       "en_sha256": "39534e620b1136059fcba793e0d623d88dc6bd4c51094a62e5d75a3f8f697b74",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_04].content": {
-      "pl": "Sprawdzisz tu Dary E.G.O pojawiające się w Lustrzanych Lochach.\nPozycje oznaczone jako „Brak danych” zostaną odsłonięte po pierwszym zdobyciu ich podczas wyprawy.",
+      "pl": "Sprawdzisz tu E.G.O Gift pojawiające się w Lochach Lustra.\nPozycje oznaczone jako „Brak danych” zostaną odsłonięte po pierwszym zdobyciu ich podczas wyprawy.",
       "kr_sha256": "bb23afe60d396eee80b8a669b0b4aea455f8141ca4156f2a1f9289083b51e978",
       "en_sha256": "c6ba8751b8b285af5c7465f2b70c3a97279dfdb11549e51986afc108445a0c31",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_05].content": {
-      "pl": "Przy wejściu do Lustrzanego Lochu losowane są początkowe Dary E.G.O — wybierz jeden, by korzystać z jego efektu przez całą wyprawę.",
+      "pl": "Przy wejściu do Lochu Lustra losowane są początkowe E.G.O Gift — wybierz jeden, by korzystać z jego efektu przez całą wyprawę.",
       "kr_sha256": "0e4033968cd5bdbfce73532e6e1a2dbb55860ab479de0c848206c344c729ff08",
       "en_sha256": "0cc8c2f3045be1a1c32c038c248a8bd2242b26f5b6745569e70d481d4fa4206f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_06].content": {
-      "pl": "Wybierz Grzeszników biorących udział w wyprawie.\nKażdy Lustrzany Loch określa maksymalną liczbę Grzeszników w początkowym składzie.",
+      "pl": "Wybierz Grzeszników biorących udział w wyprawie.\nKażdy Loch Lustra określa maksymalną liczbę Grzeszników w początkowym składzie.",
       "kr_sha256": "5309ac767f8b5dbd1835552ac27b59bf039ccf74a65cc07c67a50197faa8a7a0",
       "en_sha256": "fea65d2c5ab0b970e950be660f782491c2fdd070b4c796dd3ec5b275b8b55e8e",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_07].content": {
-      "pl": "Wyświetla listę aktualnie posiadanych Darów E.G.O.",
+      "pl": "Wyświetla listę aktualnie posiadanych E.G.O Gift.",
       "kr_sha256": "68038a8a8d1e4d83d78c65cc805e10dd963503f35e78a4c2b10a9906b36abeeb",
       "en_sha256": "a3dcb363de6909af4e542dc9bbb597512a4daa3a6cc6d3a438de93730aa260bc",
       "origin": "ai"
@@ -6433,13 +6433,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_09].content": {
-      "pl": "Pokazuje aktualnie posiadany Koszt.\nKoszt służy do kupowania Darów E.G.O w Sklepie oraz dobierania nowych Tożsamości i E.G.O w Sklepach i Przystankach Odpoczynku.\nNa poziomie Normalnym zaczynasz bez Kosztu, lecz wybór początkowego składu jest bezpłatny.\nNa poziomie Trudnym otrzymujesz określoną pulę początkowego Kosztu, z której opłacasz również początkowy skład.",
+      "pl": "Pokazuje aktualnie posiadany Koszt.\nKoszt służy do kupowania E.G.O Gift w Sklepie oraz dobierania nowych Tożsamości i E.G.O w Sklepach i Przystankach Odpoczynku.\nNa poziomie Normalnym zaczynasz bez Kosztu, lecz wybór początkowego składu jest bezpłatny.\nNa poziomie Trudnym otrzymujesz określoną pulę początkowego Kosztu, z której opłacasz również początkowy skład.",
       "kr_sha256": "232c1841cbd160acd46bd867110d4b52dd736f2fbee1a3f456867fe2e5af3b11",
       "en_sha256": "54f82055a1707b072958679c580f12b41e3efd6d8cf8fef1f6f9a09f6bf22cd4",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_10].content": {
-      "pl": "Wybierz Tożsamości wskazanych Grzeszników.\nW Lustrzanych Lochach automatycznie stosowany jest poziom Tożsamości przewidziany dla danego lochu.",
+      "pl": "Wybierz Tożsamości wskazanych Grzeszników.\nW Lochach Lustra automatycznie stosowany jest poziom Tożsamości przewidziany dla danego lochu.",
       "kr_sha256": "a13863224244f31b78d6e52275330837221e67102e6e066852c5030debfc7424",
       "en_sha256": "669f9652b1855f14b4fc10b1b11fde673a476d6a07f4c3e204a55551d9dbf6e6",
       "origin": "ai"
@@ -6451,19 +6451,19 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_12].content": {
-      "pl": "Po skonfigurowaniu Tożsamości oraz E.G.O naciśnij „Potwierdź”, aby wejść do Lustrzanego Lochu.",
+      "pl": "Po skonfigurowaniu Tożsamości oraz E.G.O naciśnij „Potwierdź”, aby wejść do Lochu Lustra.",
       "kr_sha256": "02580f16e5adfb4d77e1bb782f2a442f20274573a3796f6e27237f7d8b578832",
       "en_sha256": "20b5a38817f70bf1c37b27b78592f7617a659126a09788474f5aee33df0ab921",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_13].content": {
-      "pl": "Po wejściu do Lustrzanego Lochu komnaty i ścieżki są generowane losowo.\nWybieraj połączone węzły, aby posuwać się naprzód przez losowe walki i wydarzenia.",
+      "pl": "Po wejściu do Lochu Lustra komnaty i ścieżki są generowane losowo.\nWybieraj połączone węzły, aby posuwać się naprzód przez losowe walki i wydarzenia.",
       "kr_sha256": "2ad2e136ca920300a1c35d40caef53f91b398ef26f2f87097104168b88ec7fe1",
       "en_sha256": "043e83ccd6b9c224eb7cbc1944ca9e51d8396f2f24b2dbd19781e6423eb7b44f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_14].content": {
-      "pl": "Podczas wyprawy zdobywasz Dary E.G.O.\nTo przedmioty zapewniające potężne efekty obowiązujące wyłącznie do końca bieżącego lochu.",
+      "pl": "Podczas wyprawy zdobywasz E.G.O Gift.\nTo przedmioty zapewniające potężne efekty obowiązujące wyłącznie do końca bieżącego lochu.",
       "kr_sha256": "6825ed0722ae49e6b2ed930d3c80853940c47923550a65216ffce79f147f8f8d",
       "en_sha256": "03f5d1155d54905d098e6568eabced42b0b83a227853d128538906cdeb7a3694",
       "origin": "ai"
@@ -6475,7 +6475,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_16].content": {
-      "pl": "Pod węzłami bojowymi w Lustrzanych Lochach wyświetlane są typy ataków najskuteczniejsze na danym etapie.",
+      "pl": "Pod węzłami bojowymi w Lochach Lustra wyświetlane są typy ataków najskuteczniejsze na danym etapie.",
       "kr_sha256": "bb1cc9771243bdd0597160fdae11c2bf449f8b2f099f35d65ff04468d97c14d5",
       "en_sha256": "f782a96c59b403a9ecf71663fbe619f74d0258674f11fbb8a7c50da73fb86f6e",
       "origin": "ai"
@@ -6487,7 +6487,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_18].content": {
-      "pl": "W Sklepie wydasz Koszt zdobyty w walkach na zakup Darów E.G.O, leczenie sojuszników, dobranie Tożsamości i E.G.O lub wzmocnienie wskazanych Tożsamości.",
+      "pl": "W Sklepie wydasz Koszt zdobyty w walkach na zakup E.G.O Gift, leczenie sojuszników, dobranie Tożsamości i E.G.O lub wzmocnienie wskazanych Tożsamości.",
       "kr_sha256": "096b53596fded345b33226ef88153094fe737bf414db210bfec2ddcb57fe8c1e",
       "en_sha256": "1bdbf6a0bc8455062281d513b821a8524f44e0e16296ca334b050a896e809a39",
       "origin": "ai"
@@ -6511,13 +6511,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_desc_22].content": {
-      "pl": "Wzmocnienia początkowe odblokowujesz za walutę zwaną Gwiezdnym Blaskiem, zyskując rozmaite ułatwienia podczas wypraw do Lustrzanych Lochów.\nGwiezdny Blask zdobywasz za grę w Lustrzanych Lochach — im wyższe piętro osiągniesz, tym więcej go otrzymasz.\nWzmocnienia początkowe danego Lustrzanego Lochu działają zarówno na poziomie Normalnym, jak i Trudnym, lecz nie przechodzą na inne Lustrzane Lochy.\nGwiezdnego Blasku zdobytego w jednym Lustrzanym Lochu nie można użyć w innym.",
+      "pl": "Wzmocnienia początkowe odblokowujesz za walutę zwaną Gwiezdnym Blaskiem, zyskując rozmaite ułatwienia podczas wypraw do Lochów Lustra.\nGwiezdny Blask zdobywasz za grę w Lochach Lustra — im wyższe piętro osiągniesz, tym więcej go otrzymasz.\nWzmocnienia początkowe danego Lochu Lustra działają zarówno na poziomie Normalnym, jak i Trudnym, lecz nie przechodzą na inne Lochy Lustra.\nGwiezdnego Blasku zdobytego w jednym Lochu Lustra nie można użyć w innym.",
       "kr_sha256": "37b4d2210d10da5f0e0f8a30f945799e19162b8455a84c7bdebbe7696336578d",
       "en_sha256": "c72ba12c42e0de00b22185004eb523ad5de0ebe2a9da24e761d3655871d96969",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_01].content": {
-      "pl": "Lista Lustrzanych Lochów",
+      "pl": "Lista Lochów Lustra",
       "kr_sha256": "67b06a6386b6c19aa55a053fc2ac300228b4e0c994f92401567de761a33e7ce5",
       "en_sha256": "5ce6ac9d0d9273cd301a5cf2b8e09e0882bea739aef7b7ec5797b1bd7ea07a6f",
       "origin": "ai"
@@ -6535,13 +6535,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_04].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_05].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "29563cff5bf952e1feec9537c242398720306a21f04e57afd9b6135b078c8d7d",
       "en_sha256": "c9c1b3a2d2cd0cc095dcfb5e7f1c0574f7cd5ece64cdc863b1e7c84e9eb268b9",
       "origin": "ai"
@@ -6553,7 +6553,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_07].content": {
-      "pl": "Posiadane Dary E.G.O",
+      "pl": "Posiadane E.G.O Gift",
       "kr_sha256": "4484aff0dd556992fd083fdb251570800080ddce5e8274421d107c273e496cb0",
       "en_sha256": "d41715f0374e06b8783b08b0162e3371acd7ff3dd1bac5b89fd409a2b4783b03",
       "origin": "ai"
@@ -6583,19 +6583,19 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_12].content": {
-      "pl": "Wejście do Lustrzanego Lochu",
+      "pl": "Wejście do Lochu Lustra",
       "kr_sha256": "fe86f5b04b1ec4d786d0482afd03c8efa8c0194d618f6058040dfd552d859974",
       "en_sha256": "68164dfa49f1f06f7e57ef58af597f976d90e471d03ef7459a3f115a6025b783",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_13].content": {
-      "pl": "Eksploracja Lustrzanego Lochu",
+      "pl": "Eksploracja Lochu Lustra",
       "kr_sha256": "82f357632a2853ba2cabcee428b0201bdfb173380d72333abd3d5a59657a1b48",
       "en_sha256": "49d41a43e869183a31632bda69398710501978341cccbbda19975f6750a60d4a",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_14].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -6625,7 +6625,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_19_mirrordungeon_title_19].content": {
-      "pl": "Nagrody Lustrzanego Lochu",
+      "pl": "Nagrody Lochu Lustra",
       "kr_sha256": "c4b0c3ea82a6d1342cd80a5b987c6d4c5efbf59f31f5ce1c7761080ddf241b17",
       "en_sha256": "557ca6aa1539e9de71558a0dca0da438feaa138ef08e18efa61e3e4f21b50715",
       "origin": "ai"
@@ -6667,7 +6667,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_20_umida_02_desc_02].content": {
-      "pl": "※ [Złomu do Przebudowy Autobusu] nie można zdobyć w Lustrzanych Lochach ani w Wydobyciu.",
+      "pl": "※ [Złomu do Przebudowy Autobusu] nie można zdobyć w Lochach Lustra ani w Wydobyciu.",
       "kr_sha256": "8b42a5094076c8b2ad41a41ee5b0cb4dee9ca0b130ecc210817ffaf924931a72",
       "en_sha256": "69cc2cf8588aac642f24661b2a7bc67d0ba6bb1713a6ccb2bee47b9be7584221",
       "origin": "ai"
@@ -6787,7 +6787,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_21_railway2_page_01_desc_01].content": {
-      "pl": "Wejście na Linię 2 Kolei Załamania nie zużywa zasobów. Wybierz linię, aby rozpocząć przejazd.",
+      "pl": "Wejście na Linię 2 Lustrzanej Kolei Refrakcyjnej nie zużywa zasobów. Wybierz linię, aby rozpocząć przejazd.",
       "kr_sha256": "c26e00a694f0f8bd92155824bd16d5ab96402175025ded421c609f95a1bd2e89",
       "en_sha256": "10c1e15fb5718191add68def47370bb3e29bd97a1c972ce3325a40f7741a8f88",
       "origin": "ai"
@@ -6811,13 +6811,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_21_railway2_page_03_desc_01].content": {
-      "pl": "Składu nie można zmieniać w trakcie przejazdu, a w odróżnieniu od pozostałych trybów bojowych późniejsze podnoszenie poziomów, Synchronizacja ani Splot Nici nie wpływają na zatwierdzony już skład.",
+      "pl": "Składu nie można zmieniać w trakcie przejazdu, a w odróżnieniu od pozostałych trybów bojowych późniejsze podnoszenie poziomów, Synchronizacja ani Interpretacja Anomalii nie wpływają na zatwierdzony już skład.",
       "kr_sha256": "0e81b7e7f200af225ffb74ffbad43541fc4b7d8ed3c75441cafee4861f0b2631",
       "en_sha256": "0e8ae3b0cf1d521ef6eb62008e5777f364c07419a25620b3197776d268259d68",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_21_railway2_page_04_desc_01].content": {
-      "pl": "Linia 2 Kolei Załamania składa się łącznie z 9 stacji.",
+      "pl": "Linia 2 Lustrzanej Kolei Refrakcyjnej składa się łącznie z 9 stacji.",
       "kr_sha256": "b8abb76ad040287bd80d3c4e8b9022c89e98d907d3f0054715331c6db0c47a3c",
       "en_sha256": "2cdc7d8383e2d1e65cc6fae79b38c79c31460ca28497514cd9df66abcfce8fd2",
       "origin": "ai"
@@ -7021,7 +7021,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_21_railway2_page_18_desc_02].content": {
-      "pl": "Ukończenie Stacji końcowej to ostateczny cel Kolei Załamania — Linii 2. Po jej przejściu zapisywane są liczba cykli, łączna liczba tur, uczestniczące Tożsamości i E.G.O oraz lista wzmocnień.",
+      "pl": "Ukończenie Stacji końcowej to ostateczny cel Lustrzanej Kolei Refrakcyjnej — Linii 2. Po jej przejściu zapisywane są liczba cykli, łączna liczba tur, uczestniczące Tożsamości i E.G.O oraz lista wzmocnień.",
       "kr_sha256": "e6ae05bf9f44798861be86dd2f6de2254def642f18e2563601cd8d01ff3a9ed4",
       "en_sha256": "d8289f50d3d27d07f2ad515c56d747585988527a2e3efd644c16602ed866ceee",
       "origin": "ai"
@@ -7069,7 +7069,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_21_railway2_page_21_desc_01].content": {
-      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Kolei Załamania; możesz przeglądać maksymalnie 20 rekordów.",
+      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Lustrzanej Kolei Refrakcyjnej; możesz przeglądać maksymalnie 20 rekordów.",
       "kr_sha256": "0b5f38737bf0cf475913a1e72ad3c6b7648752ec07f2d37ed2d2d0f7f043b111",
       "en_sha256": "964715a3a2d45c39798aa7a8567134cd3e372365742d6eb298a995e47d864c08",
       "origin": "ai"
@@ -7177,7 +7177,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_23_railway2_page_1_desc_02].content": {
-      "pl": "Ukończenie Stacji końcowej to ostateczny cel Kolei Załamania — Linii 2. Po jej przejściu zapisywane są liczba cykli, łączna liczba tur, uczestniczące Tożsamości i E.G.O oraz lista wzmocnień.",
+      "pl": "Ukończenie Stacji końcowej to ostateczny cel Lustrzanej Kolei Refrakcyjnej — Linii 2. Po jej przejściu zapisywane są liczba cykli, łączna liczba tur, uczestniczące Tożsamości i E.G.O oraz lista wzmocnień.",
       "kr_sha256": "e6ae05bf9f44798861be86dd2f6de2254def642f18e2563601cd8d01ff3a9ed4",
       "en_sha256": "d8289f50d3d27d07f2ad515c56d747585988527a2e3efd644c16602ed866ceee",
       "origin": "ai"
@@ -7327,13 +7327,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_25_walpu2_03_desc_01].content": {
-      "pl": "Kliknij drzwi, aby rozpocząć walkę Próby Zielonego Świtu na poziomie Normalnym. Walka zużywa Moduł Enkefaliny po zakończeniu. Na poziomie Normalnym Tożsamości poniżej 40. poziomu zostają podniesione do poziomu 40, natomiast stopień Synchronizacji Tożsamości i Splotu Nici E.G.O odpowiadają twojemu aktualnemu rozwojowi.",
+      "pl": "Kliknij drzwi, aby rozpocząć walkę Próby Zielonego Świtu na poziomie Normalnym. Walka zużywa Moduł Enkefaliny po zakończeniu. Na poziomie Normalnym Tożsamości poniżej 40. poziomu zostają podniesione do poziomu 40, natomiast stopień Synchronizacji Tożsamości i Interpretacji Anomalii E.G.O odpowiadają twojemu aktualnemu rozwojowi.",
       "kr_sha256": "300708f0ad5ef0548ccda9d882a3124b9f7a5bd6d4acb2b9718c9f0d54e2299d",
       "en_sha256": "8dd10e3c0b4a678cb1786be557cdd168178181cdb95ccdf6b363388baa687549",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_25_walpu2_03_desc_02].content": {
-      "pl": "Ukończenie Próby Zielonego Świtu na poziomie Normalnym odblokowuje poziom Trudny. Na poziomie Trudnym poziomy Tożsamości, stopnie Synchronizacji oraz stopnie Splotu Nici E.G.O odpowiadają aktualnemu rozwojowi.",
+      "pl": "Ukończenie Próby Zielonego Świtu na poziomie Normalnym odblokowuje poziom Trudny. Na poziomie Trudnym poziomy Tożsamości, stopnie Synchronizacji oraz stopnie Interpretacji Anomalii E.G.O odpowiadają aktualnemu rozwojowi.",
       "kr_sha256": "52332faa095843868cbdfce7467319983f156b5dd0b6b0020bfef3c0c8d21a10",
       "en_sha256": "26e9700bcc88ea128f12ca513ad22a497eae5a37283185431468678f408fde64",
       "origin": "ai"
@@ -7357,7 +7357,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_25_walpu2_04_desc_02].content": {
-      "pl": "Grzesznik wybrany jako nr 1 w ustawieniu drużyny otrzymuje efekt „Kapitana Zespołu Dowodzenia”. W walce Próby Zielonego Świtu zyskuje on dodatkowe sloty akcji, zmienioną pulę umiejętności oraz korzystne wzmocnienia.",
+      "pl": "Grzesznik wybrany jako nr 1 w ustawieniu drużyny otrzymuje efekt „Szefa Zespołu Kontroli”. W walce Próby Zielonego Świtu zyskuje on dodatkowe sloty akcji, zmienioną pulę umiejętności oraz korzystne wzmocnienia.",
       "kr_sha256": "46a2a52aceb819a676ace7acf778e682b23dd42eb5cac1ee43bb3bd99e5408d8",
       "en_sha256": "af670f7864812bd931b81540acc05c2b3858292813c4908792389c3668e6d445",
       "origin": "ai"
@@ -7369,7 +7369,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_25_walpu2_04_title_02].content": {
-      "pl": "Efekty Kapitana Zespołu Dowodzenia",
+      "pl": "Efekty Szefa Zespołu Kontroli",
       "kr_sha256": "4b04eaab079357c3ab9a5522f664c3524155c39181710354ee10b3ddc5d94a07",
       "en_sha256": "c7af52b2e9470b3dd2a7f10ef6bcbfa637f72bd625d1f4f2c79432f1c4002f57",
       "origin": "ai"
@@ -7411,25 +7411,25 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_01_desc_01].content": {
-      "pl": "[Strona wydarzenia Oddam Ciało, by Złamać Ich Kości] odblokowuje się po ukończeniu etapu 5.5-12 Głównej Opowieści.\n\nWejdziesz na nią przez baner wydarzenia w Oknie lub Jeździe.",
+      "pl": "[Strona wydarzenia Poświęcić ciało, by zmiażdżyć kości] odblokowuje się po ukończeniu etapu 5.5-12 Głównej Opowieści.\n\nWejdziesz na nią przez baner wydarzenia w Oknie lub Jeździe.",
       "kr_sha256": "f228b58ac13706eb615f4367269447ae77735c8317f0908a34e8d5f202a2323f",
       "en_sha256": "c1811365d742a1ffa697bb178489c7691ed4c46d2aaabdb78570c8ee1576f575",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_01_title].content": {
-      "pl": "Oddam Ciało, by Złamać Ich Kości",
+      "pl": "Poświęcić ciało, by zmiażdżyć kości",
       "kr_sha256": "9509ec09eb2b43783f11239f2ca90599d3658ab19069fb09a3ca4b93231cb723",
       "en_sha256": "c720dfea4335cbf0876933d387d947209aeb83862fd66e0f451e965431a88374",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_01_title_01].content": {
-      "pl": "Odblokowanie: Oddam Ciało, by Złamać Ich Kości",
+      "pl": "Odblokowanie: Poświęcić ciało, by zmiażdżyć kości",
       "kr_sha256": "d4ca00746f04728f3f8b5a716d50f55c6df2523c868539d3326f63a2384c6ff5",
       "en_sha256": "aaffa35c03a2ed107d4b4ee5304cf829b2acf5cc067065af0669b2d4584b9344",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_02_desc_01].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Oddam Ciało, by Złamać Ich Kości.\n\nZa każde ukończenie etapów i lochu wydarzenia otrzymasz [Zakrwawione Pochwy]. Zdobędziesz je także za pierwsze ukończenie etapów i lochów Głównej Opowieści oraz za przejście Lustrzanych Lochów.\n\n※ [Zakrwawionych Pochew] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Poświęcić ciało, by zmiażdżyć kości.\n\nZa każde ukończenie etapów i lochu wydarzenia otrzymasz [Zakrwawione Pochwy]. Zdobędziesz je także za pierwsze ukończenie etapów i lochów Głównej Opowieści oraz za przejście Lochów Lustra.\n\n※ [Zakrwawionych Pochew] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "3fc5981507855bb1c1d58808b549fd92628fa3aaa996fc32c90cd942c6d6083f",
       "en_sha256": "9d2e1523304ab69acc70881a0c457fd8d6b35c84bad38d605058505dd558fb24",
       "origin": "ai"
@@ -7441,13 +7441,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_03_desc_01].content": {
-      "pl": "Walki wydarzenia Oddam Ciało, by Złamać Ich Kości obejmują łącznie 12 etapów wraz z etapami fabularnymi.",
+      "pl": "Walki wydarzenia Poświęcić ciało, by zmiażdżyć kości obejmują łącznie 12 etapów wraz z etapami fabularnymi.",
       "kr_sha256": "5cc11eea2886127a90404c096ec0128ad4e7843bc5cf0aa7eeb8bf95cae744a3",
       "en_sha256": "d274a7b4894aa5cc91ce30247361759a5b327bf835c1d00352c7dc9af2ce6e3e",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_03_desc_02].content": {
-      "pl": "Etapy wydarzenia Oddam Ciało, by Złamać Ich Kości zapewniają znacznie więcej [Zakrwawionych Pochew] niż etapy Głównej Opowieści.",
+      "pl": "Etapy wydarzenia Poświęcić ciało, by zmiażdżyć kości zapewniają znacznie więcej [Zakrwawionych Pochew] niż etapy Głównej Opowieści.",
       "kr_sha256": "ba028308bc3d04750294403ed42a993adc481f2fed91e2e6d92331deb838b2d6",
       "en_sha256": "cfb2d0239b4d3fc8161184c620219921d4f69e900bd5f136854656d450b43db6",
       "origin": "ai"
@@ -7459,7 +7459,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_04_desc_01].content": {
-      "pl": "Umieszczenie w drużynie Tożsamości z wydarzenia Oddam Ciało, by Złamać Ich Kości zwiększa liczbę [Zakrwawionych Pochew] zdobywanych na etapach i w lochach.",
+      "pl": "Umieszczenie w drużynie Tożsamości z wydarzenia Poświęcić ciało, by zmiażdżyć kości zwiększa liczbę [Zakrwawionych Pochew] zdobywanych na etapach i w lochach.",
       "kr_sha256": "cb45e442d3982ee4989f822abd3bf1da812a31f948510cc450bab880575cf802",
       "en_sha256": "e8f2a6482ca7a1a5a55b14fe05d337759f3f278dea747a7beffb714a248768d0",
       "origin": "ai"
@@ -7495,7 +7495,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_07_desc_01].content": {
-      "pl": "Ostatnia walka wydarzenia Oddam Ciało, by Złamać Ich Kości przebiega na zasadach Lustrzanych Lochów.\n\nWejście zużywa Moduły Enkefaliny.",
+      "pl": "Ostatnia walka wydarzenia Poświęcić ciało, by zmiażdżyć kości przebiega na zasadach Lochów Lustra.\n\nWejście zużywa Moduły Enkefaliny.",
       "kr_sha256": "118357df374cb16d1e7b0718c61756834680efa75020ef1504d325cadfb825fe",
       "en_sha256": "3b82e8d34d3726282ae1cc2026130d32c3fd76b81a17fd90685060d84c0d0e82",
       "origin": "ai"
@@ -7507,7 +7507,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_08_desc_01].content": {
-      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Przepełnionej Żalem Pochwy].\n\nZdobyta [Przepełniona Żalem Pochwa] jest automatycznie zamieniana na 20 [Zakrwawionych Pochew].",
+      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Przepełnionej Żalem Pochwy].\n\nZdobyta [Pochwa przesiąknięta żalem] jest automatycznie zamieniana na 20 [Zakrwawionych Pochew].",
       "kr_sha256": "2a7edd6a29a7ad8f1573d362ac9822f2afc48f3de1f904e5735e3de209f1e75a",
       "en_sha256": "b02de6b8780a334a7397be8e03dea9c6d9c8f7b8c81f03b9aefc3ed067de1316",
       "origin": "ai"
@@ -7519,25 +7519,25 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_26_ycgd_09_desc_01].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę „Oddam Ciało, by Złamać Ich Kości” możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę „Poświęcić ciało, by zmiażdżyć kości” możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "7fbdfb54ca6af5b9084290f6a74a82e8894742dbf42741c4fcd90a99fb4646a4",
       "en_sha256": "a8d1f605cf522802c767d28b2bd0c9d6f58ac54703fe4bf071e96c343c80f1d4",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_28_tkt].content": {
-      "pl": "Czas Zabijania Czasu",
+      "pl": "Czas zabijania czasu",
       "kr_sha256": "c69542103a65b1ae48bbc11729f9d1fe743394e73df134c756cca95aeb4e4ed0",
       "en_sha256": "4f6bb38b5d15b5696ef94bc157228a44c4e1f9b13f394949b1eeab46e961ae3a",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_28_tkt_01_desc_01].content": {
-      "pl": "[Okno wydarzenia Czas Zabijania Czasu] odblokowuje się po ukończeniu etapu 6-48 Głównej Opowieści. Wejdziesz do niego przez baner wydarzenia w Oknie lub Jeździe.",
+      "pl": "[Okno wydarzenia Czas zabijania czasu] odblokowuje się po ukończeniu etapu 6-48 Głównej Opowieści. Wejdziesz do niego przez baner wydarzenia w Oknie lub Jeździe.",
       "kr_sha256": "3f6908157390a555bd2a02cfd77686e873ccbdb21edec61a975a0218131d1ba3",
       "en_sha256": "6556cf09a1ed8c9bb2d4fcb3dfd035b9cd99112b9fed7729c3851a0820b8a8cb",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_28_tkt_01_title].content": {
-      "pl": "Czas Zabijania Czasu",
+      "pl": "Czas zabijania czasu",
       "kr_sha256": "c69542103a65b1ae48bbc11729f9d1fe743394e73df134c756cca95aeb4e4ed0",
       "en_sha256": "4f6bb38b5d15b5696ef94bc157228a44c4e1f9b13f394949b1eeab46e961ae3a",
       "origin": "ai"
@@ -7549,7 +7549,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_28_tkt_02_desc_01].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Czas Zabijania Czasu.\nW trakcie wydarzenia ukończenie etapów Czasu Zabijania Czasu, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Zegarki Kieszonkowe].\n\n※ [Zegarków Kieszonkowych] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Czas zabijania czasu.\nW trakcie wydarzenia ukończenie etapów Czasu zabijania czasu, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Zegarki Kieszonkowe].\n\n※ [Zegarków Kieszonkowych] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "f805c1908cb57039c1f0283caa8cfd904d08211f24c12b463ac3ddfd6c7a612e",
       "en_sha256": "784fe0b1d4b8de937a3bac8674681689e69597f0e8d1800f6b5dfe5f7c45d0c3",
       "origin": "ai"
@@ -7561,7 +7561,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_28_tkt_03_desc_01].content": {
-      "pl": "Wydarzenie Czas Zabijania Czasu obejmuje łącznie 14 etapów (wraz z fabularnymi) oraz 1 loch.\n\nWalki wydarzenia zapewniają bardzo dużo [Zegarków Kieszonkowych] jako nagrodę za pierwsze ukończenie (1 raz).",
+      "pl": "Wydarzenie Czas zabijania czasu obejmuje łącznie 14 etapów (wraz z fabularnymi) oraz 1 loch.\n\nWalki wydarzenia zapewniają bardzo dużo [Zegarków Kieszonkowych] jako nagrodę za pierwsze ukończenie (1 raz).",
       "kr_sha256": "0461229e98a7510f0f14980834902721233075e27a3b8baf4a92d06c62fa6e59",
       "en_sha256": "4bd649bf7d2f9b74713f694ec2abf585dbbddea03b056870ea67e531e74bb622",
       "origin": "ai"
@@ -7573,7 +7573,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_28_tkt_04_desc_01].content": {
-      "pl": "Umieszczenie w drużynie premiowanych Tożsamości i E.G.O wydarzenia znacznie zwiększa liczbę [Zegarków Kieszonkowych] zdobywanych na etapach i w Lustrzanych Lochach.",
+      "pl": "Umieszczenie w drużynie premiowanych Tożsamości i E.G.O wydarzenia znacznie zwiększa liczbę [Zegarków Kieszonkowych] zdobywanych na etapach i w Lochach Lustra.",
       "kr_sha256": "38bd612dd0e9fff86187d72923cb28a277d216326849cceb7834ef4eeff6a8e9",
       "en_sha256": "b930ec493b17762822f0b177c957de81ca81c1980174aaece64662d902fc723c",
       "origin": "ai"
@@ -7609,7 +7609,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_28_tkt_07_desc_01].content": {
-      "pl": "Na samym końcu wydarzenia Czas Zabijania Czasu czeka loch w trybie Lustrzanych Lochów; wejście do niego zużywa Moduły Enkefaliny.",
+      "pl": "Na samym końcu wydarzenia Czas zabijania czasu czeka loch w trybie Lochów Lustra; wejście do niego zużywa Moduły Enkefaliny.",
       "kr_sha256": "f94cbf6801b7c151c4c20330dccba5111aa39901e6c22a7fdee25fa69fc26001",
       "en_sha256": "5ade28eba392878ac60be86854f787bb7e3d5dedccd4b92b791bbe69eb75c99f",
       "origin": "ai"
@@ -7633,31 +7633,31 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_28_tkt_09_desc_01].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Czasu Zabijania Czasu możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Czasu zabijania czasu możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "f120a83ca3b756e163e99b8a786a83a51a8fbf9c48fbfe0605918c0f84846558",
       "en_sha256": "a5b9f3109b6cfc5738fc1acaa8d25bf38139cff341374b9a92de7f6f751646ee",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_01_desc_01].content": {
-      "pl": "[Strona wydarzenia Morderstwo w Ekspresie WARP] odblokowuje się po ukończeniu etapu 0-4 Głównej Opowieści. Wejdziesz na nią przez baner wydarzenia w Oknie lub Jeździe.",
+      "pl": "[Strona wydarzenia Morderstwo w Warp Expressie] odblokowuje się po ukończeniu etapu 0-4 Głównej Opowieści. Wejdziesz na nią przez baner wydarzenia w Oknie lub Jeździe.",
       "kr_sha256": "f41ee525fcce7342603d235565bb25c0c7bcfa262ae374cc4088a3b5fc795800",
       "en_sha256": "7d007b32292769eafea76641b5a3a6c6b60d81e77ce1c5ca9ade21d797993513",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_01_title].content": {
-      "pl": "Morderstwo w Ekspresie WARP",
+      "pl": "Morderstwo w Warp Expressie",
       "kr_sha256": "318990182fc982c44a6bba37ac09862e88c03d83d0e7cbf3fcc7c238e20814ca",
       "en_sha256": "3b0ffebe3a4479ed6d080e22cfdd588937949981eebddfef7079bf342adf51a4",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_01_title_01].content": {
-      "pl": "Odblokowanie Morderstwa w Ekspresie WARP",
+      "pl": "Odblokowanie Morderstwa w Warp Expressie",
       "kr_sha256": "b82284c420e44d5bc006af1f6fff49697f3349212a4ccfa1d2e4fafe1a61e670",
       "en_sha256": "1c7cf44bc796bc56074c59653805bec4ad99437046eda0648ab9ceede39cb2cb",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_02_desc_01].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Morderstwo w Ekspresie WARP. W trakcie wydarzenia ukończenie etapów wydarzenia, Lustrzanych Lochów lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Pakiety Rekonstrukcyjne Pasażera]. ※ [Pakietów Rekonstrukcyjnych Pasażera] nie można zdobyć w Lochach Wydobywczych ani w Kolei Załamania.",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Morderstwo w Warp Expressie. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Pakiety Rekonstrukcyjne Pasażera]. ※ [Pakietów Rekonstrukcyjnych Pasażera] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "731659d663ff46c1ed3859b10bbd7a1b169e4332a7d36dce03dec0b4d900a9b9",
       "en_sha256": "80da388865ad1ece8c5b265ce26f7c95b1e6a1d13a1d2f9e3fa4b2f5f13a12aa",
       "origin": "ai"
@@ -7669,13 +7669,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_03_desc_01].content": {
-      "pl": "Morderstwo w Ekspresie WARP obejmuje łącznie 15 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Pakiety Rekonstrukcyjne Pasażera] za pierwsze ukończenie (1 raz).",
+      "pl": "Morderstwo w Warp Expressie obejmuje łącznie 15 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Pakiety Rekonstrukcyjne Pasażera] za pierwsze ukończenie (1 raz).",
       "kr_sha256": "27e86a1734f7177a4c3e64760ca0665c1827d350be8359455826e8cba10fcb95",
       "en_sha256": "62664744d53136956761f00718a69a910859a7e2c0c6059439bcbc8876391a6f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_03_desc_02].content": {
-      "pl": "Etapy Morderstwa w Ekspresie WARP zapewniają znacznie więcej [Pakietów Rekonstrukcyjnych Pasażera] niż etapy Głównej Opowieści.",
+      "pl": "Etapy Morderstwa w Warp Expressie zapewniają znacznie więcej [Pakietów Rekonstrukcyjnych Pasażera] niż etapy Głównej Opowieści.",
       "kr_sha256": "ea4a5415e48bf9fa528156e892c7a927fa39f91a836471cc6d2af0b2d364be3c",
       "en_sha256": "8a49d351d5b64a866d2ecd15368dc00d5527df3beb7bf9c9790132c7d8702fc5",
       "origin": "ai"
@@ -7687,7 +7687,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_04_desc_01].content": {
-      "pl": "Wystawienie w drużynie Tożsamości i E.G.O wydarzenia Morderstwo w Ekspresie WARP zwiększa liczbę zdobywanych [Pakietów Rekonstrukcyjnych Pasażera].",
+      "pl": "Wystawienie w drużynie Tożsamości i E.G.O wydarzenia Morderstwo w Warp Expressie zwiększa liczbę zdobywanych [Pakietów Rekonstrukcyjnych Pasażera].",
       "kr_sha256": "64f8da0f1f8bac0ff87661d65c7491686baa6f8bc102d07d3a9303618aecf38c",
       "en_sha256": "c939f671b5327ee47f7d77444beebe5d1306d03b5b844894c2a101af2797b359",
       "origin": "ai"
@@ -7723,7 +7723,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_07_desc_01].content": {
-      "pl": "Część walk Morderstwa w Ekspresie WARP to Walki Seryjne. W Walkach Seryjnych śmierć sojusznika nie obniża Poczytalności (PP) pozostałych.",
+      "pl": "Część walk Morderstwa w Warp Expressie to Walki Seryjne. W Walkach Seryjnych śmierć sojusznika nie obniża Poczytalności (PP) pozostałych.",
       "kr_sha256": "8c407193a95a7c4678677cba69b117ef1021f2eb1ea806aafb14db022f324452",
       "en_sha256": "4aae2b40d47f5de5104bd6ab7b67d814c5182ef7f1b89a477241eb6e88604712",
       "origin": "ai"
@@ -7747,19 +7747,19 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_29_mowe_09_desc_01].content": {
-      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Morderstwa w Ekspresie WARP możesz w każdej chwili odtworzyć w menu Jazda oraz Teatr — [Opowieści Poboczne].",
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Morderstwa w Warp Expressie możesz w każdej chwili odtworzyć w menu Jazda oraz Teatr — [Opowieści Poboczne].",
       "kr_sha256": "3b0fa37e8a42d3f937000ba8d420522a433e6afd9748b5248252909bf47d2766",
       "en_sha256": "b64eab14d13ad89bd4c1579e202cb8397eca19fb3a91584feb492714f8ede9b2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway2_mainTitle].content": {
-      "pl": "Kolej Załamania — Linia 2",
+      "pl": "Lustrzana Kolej Refrakcyjna, linia 2",
       "kr_sha256": "fe166b29f5584f5fd48655367d93c499a1ea2cb416e63eda0a258c9a25ff9d90",
       "en_sha256": "f781033a8b9d23e0b5dafc5d395cba8ea472ef2af3a244fa139711969653a8d0",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway3_page_01_desc_01].content": {
-      "pl": "Wybierz aktywną linię, aby wejść. Wejście do Kolei Załamania nie zużywa żadnych walut ani zasobów.",
+      "pl": "Wybierz aktywną linię, aby wejść. Wejście do Lustrzanej Kolei Refrakcyjnej nie zużywa żadnych walut ani zasobów.",
       "kr_sha256": "a2c9217df273db2cfd12a7593a66405284cf89b4e17bb9c88748ff71745395ed",
       "en_sha256": "3fcf4ac6183bc99c6d6f20855830ccc8f7f27761427e2e78e2d0365f140c0dfc",
       "origin": "ai"
@@ -7783,7 +7783,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway3_page_03_desc_01].content": {
-      "pl": "Kolej Załamania — Linia 3 składa się łącznie z 13 stacji, z czego na 10 stacjach toczą się walki.",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 3 składa się łącznie z 13 stacji, z czego na 10 stacjach toczą się walki.",
       "kr_sha256": "8dcecc5fb2c56ebb249a014dfd710e6ab2d1976c3a0807a8099114408ae5b11f",
       "en_sha256": "d8ddb37050f938d02c04e5a33776bcd252851ca69c9eb4f79ae0054e232508d8",
       "origin": "ai"
@@ -7837,7 +7837,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway3_page_07_desc_01].content": {
-      "pl": "Jeśli napotkasz Anomalie, których Poziomy Obserwacji odblokowano już podczas walk w Lochach Fabularnych, zostaną one odzwierciedlone w Kompendium Anomalii w Kolei Załamania.",
+      "pl": "Jeśli napotkasz Anomalie, których Poziomy Obserwacji odblokowano już podczas walk w Lochach Fabularnych, zostaną one odzwierciedlone w Kompendium Anomalii w Lustrzanej Kolei Refrakcyjnej.",
       "kr_sha256": "6cc738c759600707d466433d50244b790a0bc0b57d8b7cffb92fbe068d247058",
       "en_sha256": "fcc3c436e66367ebafcb2961f704c757371c541c7065542851b0d24dca7ed5d6",
       "origin": "ai"
@@ -7849,7 +7849,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway3_page_07_desc_03].content": {
-      "pl": "W Kolei Załamania — Linii 3 zaktualizowane wpisy Kompendium zostają zapisane nawet wtedy, gdy poddasz walkę w jej trakcie.",
+      "pl": "W Lustrzanej Kolei Refrakcyjnej — Linii 3 zaktualizowane wpisy Kompendium zostają zapisane nawet wtedy, gdy poddasz walkę w jej trakcie.",
       "kr_sha256": "5abbb5d8ff6c5860497c1531f81ff89ec2705e3c938c35ec8caedb0f885a037a",
       "en_sha256": "1c5157a486fea20f9a0b5f96066e90f93269513f774ff57063c6297f9f1a3c7e",
       "origin": "ai"
@@ -7939,13 +7939,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway3_page_13_desc_02].content": {
-      "pl": "Ukończenie Stacji końcowej to ostateczny cel Kolei Załamania — Linii 3.",
+      "pl": "Ukończenie Stacji końcowej to ostateczny cel Lustrzanej Kolei Refrakcyjnej — Linii 3.",
       "kr_sha256": "958c77f37fd00e83895e5466a1709509daaa57e343863598116d7270c8b95a17",
       "en_sha256": "d27783820d05554a70499d4121dbde959fe9460888b58260bcf41d5496f5fcf3",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway3_page_14_desc_01].content": {
-      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Kolei Załamania — Linii 3.",
+      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Lustrzanej Kolei Refrakcyjnej — Linii 3.",
       "kr_sha256": "ac65b4d1677ddd73b20d05ad425ffbd4bfaf8182efc0ab84b0c3646200b6b0d1",
       "en_sha256": "8a3a35938c5def3b994789e8eb3daa5bca2e8a11d911a5f8eb5a5b0297df35ab",
       "origin": "ai"
@@ -7987,7 +7987,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway3_page_16_desc_01].content": {
-      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Kolei Załamania; możesz przeglądać maksymalnie 20 rekordów.",
+      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Lustrzanej Kolei Refrakcyjnej; możesz przeglądać maksymalnie 20 rekordów.",
       "kr_sha256": "4fcd5b96f1e05beb6f59925348e698e424e86ec32d1ca38bdc316d6334b32b40",
       "en_sha256": "b5367e81dd7fe7fc7d7bffb7ea7ac016d59681619da69db5d7148e0281725d1b",
       "origin": "ai"
@@ -8005,13 +8005,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway3_title_01].content": {
-      "pl": "Kolej Załamania — Linia 3",
+      "pl": "Lustrzana Kolej Refrakcyjna, linia 3",
       "kr_sha256": "56505a448d9469638905a56ef8e9f8b942d92b352face9e5def2e2af3e4ea5ed",
       "en_sha256": "d42de9d014b36386c214137b9f5c9d797b5116d320c3349a056bc31fa07a5df0",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_page_01_desc_01].content": {
-      "pl": "Wybierz aktywną linię, aby wejść.\n\nWejście do Kolei Załamania nie zużywa żadnych walut.",
+      "pl": "Wybierz aktywną linię, aby wejść.\n\nWejście do Lustrzanej Kolei Refrakcyjnej nie zużywa żadnych walut.",
       "kr_sha256": "a154422e4bb717bc69de6ccaf7fed6223e9461c15597bc70d3a22eefc93463c0",
       "en_sha256": "3fcf4ac6183bc99c6d6f20855830ccc8f7f27761427e2e78e2d0365f140c0dfc",
       "origin": "ai"
@@ -8023,13 +8023,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_page_02_desc_01].content": {
-      "pl": "Kolej Załamania to zawartość o bardzo wysokim poziomie trudności.",
+      "pl": "Lustrzana Kolej Refrakcyjna to zawartość o bardzo wysokim poziomie trudności.",
       "kr_sha256": "92237955d55badbd9bc171dd98d281036b737136dcb64e85654f0258c2694e92",
       "en_sha256": "c0e4bd66aaff22554c10553c0569a1875ea7165584cce902e3bfffe5a34d3d37",
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_page_02_desc_02].content": {
-      "pl": "Zalecane parametry na Linii 4 to 4. stopień Synchronizacji i 45. poziom Tożsamości oraz 4. stopień Splotu Nici E.G.O.",
+      "pl": "Zalecane parametry na Linii 4 to 4. stopień Synchronizacji i 45. poziom Tożsamości oraz 4. stopień Interpretacji Anomalii E.G.O.",
       "kr_sha256": "1877d96755fdae78095d3ce3a1f5fb69c329dee87c4d3aed040d1625622139da",
       "en_sha256": "7b5bff63b1c540d7748ebc7986ebfa0a31bf4d4244a6496bf0482c9dab8a0c7c",
       "origin": "ai"
@@ -8047,7 +8047,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_page_03_desc_02].content": {
-      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Splotu Nici E.G.O poza Koleją Załamania zostanie odzwierciedlone również w trwającej wyprawie.",
+      "pl": "Podniesienie poziomu Tożsamości, stopnia Synchronizacji lub stopnia Interpretacji Anomalii E.G.O poza Lustrzaną Koleją Refrakcyjną zostanie odzwierciedlone również w trwającej wyprawie.",
       "kr_sha256": "7717564cbc63af77b91966be47bd349904b0f4884cab6c7475e69f6d341f5779",
       "en_sha256": "a3bb18f1ccce77a3c6998869c7ba3df077fc4258889f152549de98b48c1b74e8",
       "origin": "ai"
@@ -8131,7 +8131,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_page_08_desc_01].content": {
-      "pl": "Wszystkie walki odbywają się w trybie starcia skupionego, w którym bezpośrednio kierujesz umiejętności sojuszników przeciw wrogom.\nPo wejściu na Linię 4 Kolei Załamania możesz użyć zdolności Sadzonki Światła 1 raz na wyprawę.\nJej użycie nie zużywa dziennego limitu poza tym trybem.",
+      "pl": "Wszystkie walki odbywają się w trybie starcia skupionego, w którym bezpośrednio kierujesz umiejętności sojuszników przeciw wrogom.\nPo wejściu na Linię 4 Lustrzanej Kolei Refrakcyjnej możesz użyć zdolności Sadzonki Światła 1 raz na wyprawę.\nJej użycie nie zużywa dziennego limitu poza tym trybem.",
       "kr_sha256": "da011464f74ae4912366929a4a4083c45eea4b8a61fc897c1052e22aced6ac98",
       "en_sha256": "1016f18cdf1738fa8a4778ead7ec476c3e5f9b39c998e62b7320d5142c3e6dbe",
       "origin": "ai"
@@ -8197,7 +8197,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_page_12_desc_01].content": {
-      "pl": "Jeśli w Lochach Fabularnych lub Lustrzanych Lochach odblokowano Poziomy Obserwacji napotkanych Anomalii, zostaną one uwzględnione w Kompendium Anomalii i będą widoczne podczas walki.",
+      "pl": "Jeśli w Lochach Fabularnych lub Lochach Lustra odblokowano Poziomy Obserwacji napotkanych Anomalii, zostaną one uwzględnione w Kompendium Anomalii i będą widoczne podczas walki.",
       "kr_sha256": "5ed41d2c8d7d1d54878f3f4395e2b82867018f07633f4fa8c59e92387274e89e",
       "en_sha256": "027692b348b8e10ce4355e0c87d968468767fbb3bab9c7efb0fa70fb6752d0ca",
       "origin": "ai"
@@ -8275,7 +8275,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_page_17_desc_01].content": {
-      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Kolei Załamania — Linii 4.",
+      "pl": "Tutaj sprawdzisz warunki zdobycia banerów Lustrzanej Kolei Refrakcyjnej — Linii 4.",
       "kr_sha256": "56bbf0818a14ab2786e9ffee4749756dd6e582cc178673f054f3901a1590d99f",
       "en_sha256": "78fb4cb980c241748fe862e0f72063850a1c763c6d6902b2c7ae1a1c6fcea493",
       "origin": "ai"
@@ -8311,7 +8311,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_page_19_desc_01].content": {
-      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Kolei Załamania; możesz przeglądać maksymalnie 20 rekordów.",
+      "pl": "Po ukończeniu finałowego etapu zapisywany jest rekord przejścia Lustrzanej Kolei Refrakcyjnej; możesz przeglądać maksymalnie 20 rekordów.",
       "kr_sha256": "4fcd5b96f1e05beb6f59925348e698e424e86ec32d1ca38bdc316d6334b32b40",
       "en_sha256": "b90e74fc069aec983013417269fc5e76743eecfc1eb2ecd62ed463c1eb75e3cb",
       "origin": "ai"
@@ -8329,7 +8329,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_railway4_title_01].content": {
-      "pl": "Kolej Załamania — Linia 4",
+      "pl": "Lustrzana Kolej Refrakcyjna, linia 4",
       "kr_sha256": "bf23fd1d917e107310abd6ae9c17fdbc634c94e0a2d3ad6920975d953641057e",
       "en_sha256": "25abf018ca4ac4ccabfe71630311690c5a5a23459af90717e421382986c862f0",
       "origin": "ai"
@@ -8437,13 +8437,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page10_desc_02].content": {
-      "pl": "Pod węzłami walk w Lustrzanych Lochach wyświetlane są typy ataków i grzechy skuteczne na danym etapie.",
+      "pl": "Pod węzłami walk w Lochach Lustra wyświetlane są typy ataków i grzechy skuteczne na danym etapie.",
       "kr_sha256": "9532a2898a8122f7f9b9dbd4ed4117a7b1ddf9f2fefff92bc5c5c3ffa0892bdc",
       "en_sha256": "51ab6a73be20afc292fb18a7029117f6c8b877c2f3eb6371fbbb68fe9edd3f34",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_01_desc_01].content": {
-      "pl": "Lustrzane Lochy Sezonu 3 noszą nazwę „Lustro Jeziora”.",
+      "pl": "Lochy Lustra Sezonu 3 noszą nazwę „Lustro Jeziora”.",
       "kr_sha256": "9d34c50af87501bac5f26da5bf14b147da831944ae23573f457858d7dad5a159",
       "en_sha256": "a16842323cb7247da0f40fb52fedd4b1e222844a8aff1bdcfd7ce6cb708948f5",
       "origin": "ai"
@@ -8461,7 +8461,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_02_desc_01].content": {
-      "pl": "Co tydzień w Lustrzanych Lochach otrzymujesz szanse na Cotygodniową Premię. Wykorzystanie ich przy odbiorze nagród znacznie zwiększa zdobywane łupy.",
+      "pl": "Co tydzień w Lochach Lustra otrzymujesz szanse na Cotygodniową Premię. Wykorzystanie ich przy odbiorze nagród znacznie zwiększa zdobywane łupy.",
       "kr_sha256": "704d9b9d1fef82cd2e4e9d06e67a1de430c38a2ff1288697694b34d38cf51164",
       "en_sha256": "4e8ff0957eeb3ed5c818c56891d0fb2f0b5889d591dba6c4c58cb0922eebd7bb",
       "origin": "ai"
@@ -8491,13 +8491,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_03_desc_02].content": {
-      "pl": "Wykorzystaj Gwiezdny Blask zdobywany za kończenie Lustrzanych Lochów, aby odblokować rozmaite wzmocnienia ułatwiające wyprawy.",
+      "pl": "Wykorzystaj Gwiezdny Blask zdobywany za kończenie Lochów Lustra, aby odblokować rozmaite wzmocnienia ułatwiające wyprawy.",
       "kr_sha256": "d6f68edd031a61769f42831d96ebe5cece0b9d69d3fe8777ba363edfe56f1b25",
       "en_sha256": "2c78ebad019f7b30f25c3619187c61331e008d7d4473ce56e1d2d2f00f554b89",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_03_desc_03].content": {
-      "pl": "Tutaj przejrzysz Dary E.G.O występujące w Lustrzanych Lochach. Zdobycie Daru E.G.O podczas wyprawy dodaje jego wpis do Kompendium.",
+      "pl": "Tutaj przejrzysz E.G.O Gift występujące w Lochach Lustra. Zdobycie E.G.O Gift podczas wyprawy dodaje jego wpis do Kompendium.",
       "kr_sha256": "5057e954d8d91d30e059fe032421bf43c569913841950696d86b6183f8245883",
       "en_sha256": "1167e375eb22d14f9567166cabeac871717453891573e2fcdb92555568dee19c",
       "origin": "ai"
@@ -8515,13 +8515,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_03_title_03].content": {
-      "pl": "Kompendium Darów E.G.O",
+      "pl": "Kompendium E.G.O Gift",
       "kr_sha256": "ca7d3ca26b161f2370a4be7e54f476ad8baea6e16a23aff361d8528d040d26c2",
       "en_sha256": "d7adb32dd19ed77dcfa25e6cc6626797eccf7a4685d01b89466e1fcb472e7bc2",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_04_desc_01].content": {
-      "pl": "W Lustrze Jeziora im więcej wzmocnień startowych aktywujesz, tym większa szansa na zdobycie Darów E.G.O wyższej rangi w trakcie wyprawy.",
+      "pl": "W Lustrze Jeziora im więcej wzmocnień startowych aktywujesz, tym większa szansa na zdobycie E.G.O Gift wyższej rangi w trakcie wyprawy.",
       "kr_sha256": "a7f055b64b3b363249cf24ac00f60b54c78b83fd625b50be719db4ed0e582fcb",
       "en_sha256": "c7e81d16028e7d424fab95d7782a0b05bf6398f1aaa781912953caf0c1bffd6f",
       "origin": "ai"
@@ -8533,7 +8533,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_04_desc_03].content": {
-      "pl": "Gwiezdny Blask zdobywasz za ukończenie Lustrzanych Lochów.",
+      "pl": "Gwiezdny Blask zdobywasz za ukończenie Lochów Lustra.",
       "kr_sha256": "ead66955701674d358e4ecaa7596ebf48ecbbe5948bf9e0b3e2c0e00c3bfeee7",
       "en_sha256": "f9865d7976989235cfdb908826f773f7e4cfb349162460a0e1485d16f9c62a9d",
       "origin": "ai"
@@ -8557,37 +8557,37 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_desc_01].content": {
-      "pl": "Przy wejściu do Lustrzanych Lochów prezentowanych jest łącznie 8 kategorii Darów E.G.O.",
+      "pl": "Przy wejściu do Lochów Lustra prezentowanych jest łącznie 8 kategorii E.G.O Gift.",
       "kr_sha256": "225591af7701a778840857ad05a608d471eef88032b34efc142fb031421e935d",
       "en_sha256": "7004b4e7f024380bd2244cd55ca00678219a66d3a7d1b02380a87822a9f513b5",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_desc_02].content": {
-      "pl": "Z wybranej kategorii możesz odebrać tyle Darów E.G.O, na ile pozwala twój limit wyboru.",
+      "pl": "Z wybranej kategorii możesz odebrać tyle E.G.O Gift, na ile pozwala twój limit wyboru.",
       "kr_sha256": "d7b145c74c08321d3b45fda1d68e0ca77326c05960aa76b1a749cd85b5871178",
       "en_sha256": "5b65f006d0ac514943d627e9ad201a509aa386cf6422aac02243121be1d1dd2e",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_desc_03].content": {
-      "pl": "Specjalne efekty Darów E.G.O wspomogą twoją drużynę podczas walk w Lustrzanych Lochach.",
+      "pl": "Specjalne efekty E.G.O Gift wspomogą twoją drużynę podczas walk w Lochach Lustra.",
       "kr_sha256": "bb4ce05403df283eb28cd17c4ac83121475934a667423f29c0a82657391f9876",
       "en_sha256": "8ef0976c01fa053268bb9f386127cfad147b6a83b69bb2a239a4ee3afdf28e8b",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_desc_04].content": {
-      "pl": "Ukończenie Lustrzanych Lochów z kategorią Darów E.G.O niewybraną w poprzedniej wyprawie zapewnia dodatkowy Gwiezdny Blask.",
+      "pl": "Ukończenie Lochów Lustra z kategorią E.G.O Gift niewybraną w poprzedniej wyprawie zapewnia dodatkowy Gwiezdny Blask.",
       "kr_sha256": "16bd4d569fc3f3bc2130607e231f6a92bdd86d860afb763dd8c74ab636b088da",
       "en_sha256": "f6da66bbe2accc005e485a43a1b74f74c13636bc568a2f3604af9b0df6aec6ad",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_05_title_01].content": {
-      "pl": "Wybór początkowego Daru E.G.O",
+      "pl": "Wybór początkowego E.G.O Gift",
       "kr_sha256": "29563cff5bf952e1feec9537c242398720306a21f04e57afd9b6135b078c8d7d",
       "en_sha256": "5a319e2e64bbe0c1e258fc79a5e0378eca29eb26d25d415d3f335224e913b7b6",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_06_desc_01].content": {
-      "pl": "Wybierz i ustaw Grzeszników, którzy wezmą udział w wyprawie do Lustrzanych Lochów.",
+      "pl": "Wybierz i ustaw Grzeszników, którzy wezmą udział w wyprawie do Lochów Lustra.",
       "kr_sha256": "3f02457d6082b9d2c6763572885a4ea05aaa2c297686ba86401825c61625f2e7",
       "en_sha256": "eba61b1eaf34879407f561bf6f57b8b49b043c5c496f02ec87e5cf39a3ab81ec",
       "origin": "ai"
@@ -8617,7 +8617,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_07_desc_01].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów cała Premia Odpoczynku wystawionych Tożsamości zostaje zużyta, a jej suma zapewnia dodatkowy Gwiezdny Blask.",
+      "pl": "Po ukończeniu Lochów Lustra cała Premia Odpoczynku wystawionych Tożsamości zostaje zużyta, a jej suma zapewnia dodatkowy Gwiezdny Blask.",
       "kr_sha256": "27a889866c76baaf0cff61fb7ca73b80d90d9c10bb7b4f3c2941286c3d28df97",
       "en_sha256": "41110ba5a361a12602d63ce060c3936b8053410d51d722cc65f72c7f795e1f78",
       "origin": "ai"
@@ -8641,7 +8641,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_08_desc_01].content": {
-      "pl": "Po zakończeniu ustawiania Tożsamości i E.G.O naciśnij przycisk potwierdzenia, aby wejść do Lustrzanych Lochów.",
+      "pl": "Po zakończeniu ustawiania Tożsamości i E.G.O naciśnij przycisk potwierdzenia, aby wejść do Lochów Lustra.",
       "kr_sha256": "02580f16e5adfb4d77e1bb782f2a442f20274573a3796f6e27237f7d8b578832",
       "en_sha256": "d0cca0e2b7dc07244cdf8e68e49119827553a58f024cccc386eacb4ec21b13a8",
       "origin": "ai"
@@ -8653,13 +8653,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_08_title_01].content": {
-      "pl": "Wejście do Lustrzanych Lochów",
+      "pl": "Wejście do Lochów Lustra",
       "kr_sha256": "1a8f28e2c2b4acc60129a6602789374a9678756ee59a91784e743b6b410a73d4",
       "en_sha256": "68164dfa49f1f06f7e57ef58af597f976d90e471d03ef7459a3f115a6025b783",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_09_desc_01].content": {
-      "pl": "Po wejściu do Lustrzanych Lochów komnaty oraz ścieżki generowane są losowo.",
+      "pl": "Po wejściu do Lochów Lustra komnaty oraz ścieżki generowane są losowo.",
       "kr_sha256": "dc56ea903cfe6dcf59ac0b4ee78ae3e1af6e2aa2da3480f99d0771e1c42edc30",
       "en_sha256": "58ece87c4aa353f393b5168b331990b09e02e69ca8db7405aa35d07c952366ca",
       "origin": "ai"
@@ -8671,13 +8671,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_09_desc_03].content": {
-      "pl": "Podczas wyprawy przez Lustrzane Lochy zdobywasz Koszt, który możesz wydawać na funkcje Sklepów oraz Przystanków Odpoczynku.",
+      "pl": "Podczas wyprawy przez Lochy Lustra zdobywasz Koszt, który możesz wydawać na funkcje Sklepów oraz Przystanków Odpoczynku.",
       "kr_sha256": "5a45d4eeb5f66ca1e64f57d6565c9c8f9a89e53263b1d94517f8f15748c89bd1",
       "en_sha256": "765d7e5e84bf3ebf537d37400972f93f9b1d531de390ff685eeb8f1050c0297c",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_09_title_01].content": {
-      "pl": "Eksploracja Lustrzanych Lochów",
+      "pl": "Eksploracja Lochów Lustra",
       "kr_sha256": "82f357632a2853ba2cabcee428b0201bdfb173380d72333abd3d5a59657a1b48",
       "en_sha256": "49d41a43e869183a31632bda69398710501978341cccbbda19975f6750a60d4a",
       "origin": "ai"
@@ -8689,7 +8689,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_10_desc_01].content": {
-      "pl": "Tutaj widnieją zdobyte Dary E.G.O — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
+      "pl": "Tutaj widnieją zdobyte E.G.O Gift — przedmioty zapewniające potężne efekty działające wewnątrz lochu.",
       "kr_sha256": "6488fb5c5416bbb0947f608c0d3d7693828534cc5037fb2627af29fbe622f9a5",
       "en_sha256": "465fa9e038432313e201da10785e28f32b88424e7a17dd037d9983d7e66f2847",
       "origin": "ai"
@@ -8701,7 +8701,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_10_title_01].content": {
-      "pl": "Dary E.G.O",
+      "pl": "E.G.O Gift",
       "kr_sha256": "92eb16c2f8c5a7d468fbe2e0ae40b6e970f3afa405d2463f785c84ae07ac9315",
       "en_sha256": "62203a689073286965bc24516ebfc1a0ef510b59b4567b413acabe402d95b898",
       "origin": "ai"
@@ -8719,13 +8719,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_11_desc_01].content": {
-      "pl": "W Sklepie możesz wydawać Koszt, aby kupować Dary E.G.O, leczyć sojuszników, dobierać skład lub wzmacniać wskazane Tożsamości.",
+      "pl": "W Sklepie możesz wydawać Koszt, aby kupować E.G.O Gift, leczyć sojuszników, dobierać skład lub wzmacniać wskazane Tożsamości.",
       "kr_sha256": "fcbf58965eee0e0dbb6b70e8e9e02d34f6721c921dfa61098c0410473529bf9c",
       "en_sha256": "c70a44ac7a39670ff91dda3b640e5d5f69ff34344dd787fc2d7a7006c6993c1f",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_11_desc_02].content": {
-      "pl": "W Sklepie możesz sprzedawać nieużywane Dary E.G.O, aby zyskać Koszt.",
+      "pl": "W Sklepie możesz sprzedawać nieużywane E.G.O Gift, aby zyskać Koszt.",
       "kr_sha256": "ea2e706b1a29d4a33be7e2d442bf3d7b6ebaa80701a3633a14a06016e6dc1200",
       "en_sha256": "6baa4f6f636e36d17787a9b5f59198f41c1308f9d58ad3b6281805ecef1f77f1",
       "origin": "ai"
@@ -8737,13 +8737,13 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_12_desc_01].content": {
-      "pl": "Na Przystanku Odpoczynku możesz wydać Koszt na leczenie sojuszników, dobór składu oraz ulepszanie Darów E.G.O.",
+      "pl": "Na Przystanku Odpoczynku możesz wydać Koszt na leczenie sojuszników, dobór składu oraz ulepszanie E.G.O Gift.",
       "kr_sha256": "ab4e666c0aae100ff65dda1537897a2b795a0320aaa62861e3e8b87a3b91302d",
       "en_sha256": "fac0d0fbb7c757c2d0f6fb6799dc4141d6618556f6606de2e0ddd488f09e7290",
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_12_desc_02].content": {
-      "pl": "Możesz też syntezować Dary E.G.O, aby spróbować zdobyć inny Dar E.G.O.",
+      "pl": "Możesz też syntezować E.G.O Gift, aby spróbować zdobyć inny E.G.O Gift.",
       "kr_sha256": "e9cdab196500c702ce50c70d8fee8e25d02a88b1d5eeb05ea1bc1d170a2ce618",
       "en_sha256": "0c74f533a5cb2b364a354b44765c830cd6d0611e0b0ee4337c5cd6bda4b1f590",
       "origin": "ai"
@@ -8755,7 +8755,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_13_desc_01].content": {
-      "pl": "Po ukończeniu piętra wraz z Darem E.G.O nakładane jest powiązane z nim losowe wzmocnienie wrogów.",
+      "pl": "Po ukończeniu piętra wraz z E.G.O Gift nakładane jest powiązane z nim losowe wzmocnienie wrogów.",
       "kr_sha256": "d8912a3366d47a6146804485be8b197ead68201b76fdf50d56a0d4b72f6b0cd6",
       "en_sha256": "ce164aea948367f612fcb9d2503d6f6672a5b5539d782c09ba1d821bc0a011db",
       "origin": "ai"
@@ -8773,7 +8773,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_14_desc_01].content": {
-      "pl": "Po ukończeniu Lustrzanych Lochów wydaj Moduły Enkefaliny, aby odebrać nagrody.",
+      "pl": "Po ukończeniu Lochów Lustra wydaj Moduły Enkefaliny, aby odebrać nagrody.",
       "kr_sha256": "dd30989bddb32df6d1b452585c7f0b930c64bb3e27eba887c8dba43adffccfa7",
       "en_sha256": "92827e6e7f8b13c4d9b1c9c93391956eed1f5b64f1bd2768c1ad7c9610a8a839",
       "origin": "ai"
@@ -8785,7 +8785,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mirrordungeon03_page_14_title_01].content": {
-      "pl": "Nagrody Lustrzanych Lochów",
+      "pl": "Nagrody Lochów Lustra",
       "kr_sha256": "c4b0c3ea82a6d1342cd80a5b987c6d4c5efbf59f31f5ce1c7761080ddf241b17",
       "en_sha256": "557ca6aa1539e9de71558a0dca0da438feaa138ef08e18efa61e3e4f21b50715",
       "origin": "ai"

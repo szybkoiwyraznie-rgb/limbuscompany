@@ -1,142 +1,119 @@
 {
   "entries": {
     "dataList[id=810001_skinPredector_failure_1_1].content": {
-      "pl": "{0} zyskuje %{2} {1}/% i %{4} {3}/% na czas spotkania.",
+      "pl": "Na czas etapu {0} otrzymuje %{1} {2}/% i %{3} {4}/%.",
       "kr_sha256": "d41c7192eb93ba573186083294e2775a43c1d9f8e7acf7ef8844140a0b488dc6",
-      "en_sha256": "d8c22d6b4fe9cf75f2ea93a6ec1384fedbff462b25ba8573c086915bda8cfc3f",
-      "origin": "ai"
+      "en_sha256": "d8c22d6b4fe9cf75f2ea93a6ec1384fedbff462b25ba8573c086915bda8cfc3f"
     },
     "dataList[id=810001_skinPredector_failure_1_2].content": {
-      "pl": "Wszystkie Persony zyskują %{1} {0}/% i %{3} {2}/%.",
+      "pl": "Wszystkie Tożsamości otrzymują %{0} {1}/% i %{2} {3}/%.",
       "kr_sha256": "427789f69affe25df2d63ee3a4be629483ea1f19a8c5574ee95042ad44ed84bf",
-      "en_sha256": "71b273748e43dc4383ded39ec68f10535786b73823dc7eca756eba5e5fb3c07d",
-      "origin": "ai"
+      "en_sha256": "71b273748e43dc4383ded39ec68f10535786b73823dc7eca756eba5e5fb3c07d"
     },
     "dataList[id=810001_skinPredector_success_1_1].content": {
-      "pl": "{0} <color=#fe4b48>traci {1} Poczytalności</color>",
+      "pl": "{0}: <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "2b51f86b75bf86027a4dcc4d0f51d9c0a90af2167d30960fb6e9a84654e85d76",
-      "en_sha256": "0ea5721f608cb188d3797413a2d865cf83e6615b362f42ce3ebdb8e9d477d86c",
-      "origin": "ai"
+      "en_sha256": "0ea5721f608cb188d3797413a2d865cf83e6615b362f42ce3ebdb8e9d477d86c"
     },
     "dataList[id=810001_skinPredector_success_1_2].content": {
-      "pl": "{0} zyskuje %{2} {1}/% na czas spotkania.",
+      "pl": "Na czas etapu {0} otrzymuje %{1} {2}/%.",
       "kr_sha256": "f19b1bd3ed1c1c553da36eddebe9f530971aeb48a98812d0d9657920850312d9",
-      "en_sha256": "ad832eb0edd4fbae2dd47ccd7b20a1107c5e1fc43ff080d02b0d9feda0e969a7",
-      "origin": "ai"
+      "en_sha256": "ad832eb0edd4fbae2dd47ccd7b20a1107c5e1fc43ff080d02b0d9feda0e969a7"
     },
     "dataList[id=810001_skinPredector_success_1_3].content": {
-      "pl": "{0} zyskuje %{2} {1}/% i %{4} {3}/% na czas spotkania.",
+      "pl": "Na czas etapu {0} otrzymuje %{1} {2}/% i %{3} {4}/%.",
       "kr_sha256": "d41c7192eb93ba573186083294e2775a43c1d9f8e7acf7ef8844140a0b488dc6",
-      "en_sha256": "d8c22d6b4fe9cf75f2ea93a6ec1384fedbff462b25ba8573c086915bda8cfc3f",
-      "origin": "ai"
+      "en_sha256": "d8c22d6b4fe9cf75f2ea93a6ec1384fedbff462b25ba8573c086915bda8cfc3f"
     },
     "dataList[id=810001_skinPredector_success_1_4].content": {
-      "pl": "Obniża PŻ {0} z <color=#ebcaa2>najwyższym PŻ do 1</color>",
+      "pl": "{0} z najwyższym HP (jeden cel): <color=#ebcaa2>HP spada do 1</color>",
       "kr_sha256": "e31756ded875e4dba49a582e29a223f00e02c4d70fdefd2fbf09d1961ea6cf0f",
-      "en_sha256": "f6ecd61aeffe662a816e88f9c30bc91619e9cfa02c2d5078c49b91f9c91440db",
-      "origin": "ai"
+      "en_sha256": "f6ecd61aeffe662a816e88f9c30bc91619e9cfa02c2d5078c49b91f9c91440db"
     },
     "dataList[id=810101_walkingPearl_failure_1_1].content": {
-      "pl": "{0} <color=#fe4b48>traci {1} Poczytalności</color>",
+      "pl": "{0}: <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "2b51f86b75bf86027a4dcc4d0f51d9c0a90af2167d30960fb6e9a84654e85d76",
-      "en_sha256": "0ea5721f608cb188d3797413a2d865cf83e6615b362f42ce3ebdb8e9d477d86c",
-      "origin": "ai"
+      "en_sha256": "0ea5721f608cb188d3797413a2d865cf83e6615b362f42ce3ebdb8e9d477d86c"
     },
     "dataList[id=810101_walkingPearl_failure_1_2].content": {
-      "pl": "{0} <color=#e30000>traci {1} PŻ</color>",
+      "pl": "{0}: <color=#e30000>HP -{1}</color>",
       "kr_sha256": "980fcef6f679f7a94d08904e8a1ab5bd14959778e6557a548f0916647feb2143",
-      "en_sha256": "f42600511cd93de9d8fcf909a36b54f9c52608c42e65babce05664a0fbfb4ac3",
-      "origin": "ai"
+      "en_sha256": "f42600511cd93de9d8fcf909a36b54f9c52608c42e65babce05664a0fbfb4ac3"
     },
     "dataList[id=810101_walkingPearl_success_1_1].content": {
-      "pl": "{0} <color=#fe4b48>traci {1} Poczytalności</color>",
+      "pl": "{0}: <color=#fe4b48>Poczytalność -{1}</color>",
       "kr_sha256": "238bbe7f28544e43b01fa8920aae9475aa844facbcd0cabd3e6212816b34cdaf",
-      "en_sha256": "0ea5721f608cb188d3797413a2d865cf83e6615b362f42ce3ebdb8e9d477d86c",
-      "origin": "ai"
+      "en_sha256": "0ea5721f608cb188d3797413a2d865cf83e6615b362f42ce3ebdb8e9d477d86c"
     },
     "dataList[id=810101_walkingPearl_success_1_2].content": {
-      "pl": "{0} <color=#e30000>traci {1} PŻ</color>",
+      "pl": "{0}: <color=#e30000>HP -{1}</color>",
       "kr_sha256": "980fcef6f679f7a94d08904e8a1ab5bd14959778e6557a548f0916647feb2143",
-      "en_sha256": "f42600511cd93de9d8fcf909a36b54f9c52608c42e65babce05664a0fbfb4ac3",
-      "origin": "ai"
+      "en_sha256": "f42600511cd93de9d8fcf909a36b54f9c52608c42e65babce05664a0fbfb4ac3"
     },
     "dataList[id=810101_walkingPearl_success_1_3].content": {
-      "pl": "{0} %traci {2} {1}/%",
+      "pl": "{0} %{1} -{2}/%",
       "kr_sha256": "a0af00930cce6dcff05f4e8ffc37dbcf049c29da0fa618183ff34870ef21ad11",
-      "en_sha256": "1e36a7acc6728de170c8ab48f9940a5ef5c65c72ff93e834674d2491ce2bc53a",
-      "origin": "ai"
+      "en_sha256": "1e36a7acc6728de170c8ab48f9940a5ef5c65c72ff93e834674d2491ce2bc53a"
     },
     "dataList[id=810201_nk_failure_1_1].content": {
-      "pl": "1 {0} <color=#e30000>traci {1} PŻ</color>",
+      "pl": "{0} (jeden cel): <color=#e30000>HP -{1}</color>",
       "kr_sha256": "889322cef67fe574006e363e2ba27ce69912956decd5e550694c8b1e46148b3d",
-      "en_sha256": "320349d30a9edfe5e14d80fc0a4197392978945742f9cd6703b0af22d34060e9",
-      "origin": "ai"
+      "en_sha256": "320349d30a9edfe5e14d80fc0a4197392978945742f9cd6703b0af22d34060e9"
     },
     "dataList[id=810201_nk_failure_1_2].content": {
-      "pl": "{0} <color=#e30000>traci {1} PŻ</color>",
+      "pl": "{0}: <color=#e30000>HP -{1}</color>",
       "kr_sha256": "980fcef6f679f7a94d08904e8a1ab5bd14959778e6557a548f0916647feb2143",
-      "en_sha256": "f42600511cd93de9d8fcf909a36b54f9c52608c42e65babce05664a0fbfb4ac3",
-      "origin": "ai"
+      "en_sha256": "f42600511cd93de9d8fcf909a36b54f9c52608c42e65babce05664a0fbfb4ac3"
     },
     "dataList[id=810201_nk_success_1_1].content": {
-      "pl": "1 {0} <color=#e30000>traci {1} PŻ</color>",
+      "pl": "{0} (jeden cel): <color=#e30000>HP -{1}</color>",
       "kr_sha256": "889322cef67fe574006e363e2ba27ce69912956decd5e550694c8b1e46148b3d",
-      "en_sha256": "320349d30a9edfe5e14d80fc0a4197392978945742f9cd6703b0af22d34060e9",
-      "origin": "ai"
+      "en_sha256": "320349d30a9edfe5e14d80fc0a4197392978945742f9cd6703b0af22d34060e9"
     },
     "dataList[id=810201_nk_success_1_2].content": {
-      "pl": "{0} zyskuje %{2} {1}/%",
+      "pl": "{0} otrzymuje %{1} {2}/%.",
       "kr_sha256": "ae830c71978860173d21f67605e530098f8681bc9747c2ed172012e61dcb9872",
-      "en_sha256": "aeb19eccd8d0913b8fe405a72514c5bef29d53fc9bf364fe5a48a8677c7fa034",
-      "origin": "ai"
+      "en_sha256": "aeb19eccd8d0913b8fe405a72514c5bef29d53fc9bf364fe5a48a8677c7fa034"
     },
     "dataList[id=810602_success_1_1].content": {
-      "pl": "{0} zyskuje %{2} [{1}]/% i %{4} [{3}]/%",
+      "pl": "{0} otrzymuje %[{1}] {2}/% i %[{3}] {4}/%",
       "kr_sha256": "9a0ded8bf3a9b43c5e9ab2d4ecab59718dd73400b53b3654b57245dd7a926541",
-      "en_sha256": "bb27d4892d1b97f1791c8dbd1bf4b808c0d75808e828513622ccb8fab42a4e72",
-      "origin": "ai"
+      "en_sha256": "bb27d4892d1b97f1791c8dbd1bf4b808c0d75808e828513622ccb8fab42a4e72"
     },
     "dataList[id=810602_success_1_2].content": {
-      "pl": "{0} <color=#80c9ff>odzyskuje pełną Poczytalność</color>",
+      "pl": "{0}: <color=#80c9ff>Poczytalność w pełni odnowiona</color>",
       "kr_sha256": "7f6cc92b181f99956b31ea4ecebcb337b37348e794338c2a9766f4344cbd0336",
-      "en_sha256": "3bb5bbf5e8f455769dbe27f069ffe0575a6c700721962c67cb02c425eac366b3",
-      "origin": "ai"
+      "en_sha256": "3bb5bbf5e8f455769dbe27f069ffe0575a6c700721962c67cb02c425eac366b3"
     },
     "dataList[id=810602_success_1_3].content": {
-      "pl": "Wszyscy sojusznicy zyskują %{1} [{0}]/%",
+      "pl": "Wszyscy sojusznicy otrzymują %[{0}] {1}/%",
       "kr_sha256": "77e771ac8aac96d01f9e5dee8d6df929fa1482523981d466c0309bf56434fc99",
-      "en_sha256": "e57bb7e8fdcfaf54be075b2a739d5a525824f143ea6c61f5de6014e29fd603fa",
-      "origin": "ai"
+      "en_sha256": "e57bb7e8fdcfaf54be075b2a739d5a525824f143ea6c61f5de6014e29fd603fa"
     },
     "dataList[id=810602_success_1_4].content": {
       "pl": "Wszyscy sojusznicy <color=#80c9ff>odzyskują {0} Poczytalności</color>",
       "kr_sha256": "3ad7191f484e83298b0a571ea18705f632829886f7f115b27f06446dc82d855e",
-      "en_sha256": "73155cd6e1518d1c2e2ce0662e3a3d50243a8218f5607220e24ebc7946203b2d",
-      "origin": "ai"
+      "en_sha256": "73155cd6e1518d1c2e2ce0662e3a3d50243a8218f5607220e24ebc7946203b2d"
     },
     "dataList[id=810602_success_1_5].content": {
-      "pl": "{0} zyskuje %{2} [{1}]/%",
+      "pl": "{0} otrzymuje %[{1}] {2}/%",
       "kr_sha256": "37e9e70c506baceaeb88a00e5b39014451f624372bfa1067fa1ea778c6089883",
-      "en_sha256": "4139b1d6bd4ce8f489c0dab607d42aecb20b938602a9dd77168c7af7495b78cb",
-      "origin": "ai"
+      "en_sha256": "4139b1d6bd4ce8f489c0dab607d42aecb20b938602a9dd77168c7af7495b78cb"
     },
     "dataList[id=810603_failure_1_1].content": {
-      "pl": "{0} zyskuje %{2} [{1}]/% i %{4} [{3}]/%",
+      "pl": "{0} otrzymuje %[{1}] {2}/% i %[{3}] {4}/%",
       "kr_sha256": "9a0ded8bf3a9b43c5e9ab2d4ecab59718dd73400b53b3654b57245dd7a926541",
-      "en_sha256": "bb27d4892d1b97f1791c8dbd1bf4b808c0d75808e828513622ccb8fab42a4e72",
-      "origin": "ai"
+      "en_sha256": "bb27d4892d1b97f1791c8dbd1bf4b808c0d75808e828513622ccb8fab42a4e72"
     },
     "dataList[id=810603_failure_1_2].content": {
-      "pl": "{0} <color=#80c9ff>odzyskuje pełną Poczytalność</color>",
+      "pl": "{0}: <color=#80c9ff>Poczytalność w pełni odnowiona</color>",
       "kr_sha256": "7f6cc92b181f99956b31ea4ecebcb337b37348e794338c2a9766f4344cbd0336",
-      "en_sha256": "3bb5bbf5e8f455769dbe27f069ffe0575a6c700721962c67cb02c425eac366b3",
-      "origin": "ai"
+      "en_sha256": "3bb5bbf5e8f455769dbe27f069ffe0575a6c700721962c67cb02c425eac366b3"
     },
     "dataList[id=810603_failure_1_3].content": {
-      "pl": "{0} zyskuje %{2} [{1}]/%",
+      "pl": "{0} otrzymuje %[{1}] {2}/%",
       "kr_sha256": "37e9e70c506baceaeb88a00e5b39014451f624372bfa1067fa1ea778c6089883",
-      "en_sha256": "4139b1d6bd4ce8f489c0dab607d42aecb20b938602a9dd77168c7af7495b78cb",
-      "origin": "ai"
+      "en_sha256": "4139b1d6bd4ce8f489c0dab607d42aecb20b938602a9dd77168c7af7495b78cb"
     }
   }
 }

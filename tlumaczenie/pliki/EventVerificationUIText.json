@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=event_verification_level_required].content": {
-      "pl": "Weryfikacja dostępna tylko dla kont z poziomem Menedżera {0} lub wyższym.",
+      "pl": "Weryfikacja dostępna tylko dla kont z poziomem Kierownika {0} lub wyższym.",
       "kr_sha256": "5951c100ad117eb7b1b0a1c97905111510f1c80d33741c212943e7ed72d131c2",
       "en_sha256": "c5ccc092535746f35324561139cac77ec9e1ad7e40fe6d221720a3b718947e38",
       "origin": "ai"

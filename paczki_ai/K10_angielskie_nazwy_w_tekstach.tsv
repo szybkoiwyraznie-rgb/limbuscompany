@@ -1,0 +1,79 @@
+# K10 — angielskie nazwy własne w tekstach AI (AbEvents/ResultLog i pokrewne) oraz Mżawka → Ślepy Deszcz (E-097); wpisy zostają origin: ai.
+# Tylko wpisy origin: ai (korekta_ai.py nie czyta wpisów Tłumacza). Formy: SLOWNIK §1 (Ród Ostrza, Klan Kurokumo), glossary Tłumacza (여우비, 죄종, 인격), istniejące nazwy AI (Enemies/Passives/Skills).
+# Kolumny: zakres (* / =KR / fragment KR / @plik) / wzorzec regex / zamiana / uwaga.
+여우비	Mżawka	Ślepy Deszcz	Enemies 8043; glossary 여우비
+=검계 오티스	^Blade Lineage Outis$	Outis z Rodu Ostrza	AbDlg teller
+=검계 싱클레어	^Blade Lineage Sinclair$	Sinclair z Rodu Ostrza	AbDlg teller
+*	wojna z Blade Lineage	wojna z Rodem Ostrza	Ycgd
+*	podobnych mi 'Blade Lineage'	podobnych mi „Rodem Ostrza”	exme
+*	siebie Blade Lineage	siebie Rodem Ostrza	exme
+*	Tacy właśnie są Blade Lineage	Tacy właśnie są członkowie Rodu Ostrza	exme
+*	Czyżby Blade Lineage	Czyżby Ród Ostrza	Ycgd
+*	wśród Blade Lineage	wśród członków Rodu Ostrza	Announcer Aengdu
+*	(ludźmi|łobuzy|łajdaki z) Blade Lineage	\1 z Rodu Ostrza	gen.
+*	z z Rodu	z Rodu	porządek po regule wyżej
+*	Blade Lineage	Rodu Ostrza	pozostałe: dopełniacz (z/imię/Mentora)
+검계	Ródu Ostrza	Rodu Ostrza	literówka
+*	do czynienia z Kurokumo Clan	do czynienia z Klanem Kurokumo	narzędnik
+*	pozwolili Kurokumo Clan	pozwolili Klanowi Kurokumo	celownik
+*	„Kurokumo Clan\.\.\.	„Klan Kurokumo...	mianownik
+*	na Kurokumo Clan Captain Jun	na Juna, Kapitana Klanu Kurokumo	Enemies-ycgd: Jun, Kapitan Klanu Kurokumo
+*	„Kurokumo Clan”	z Klanu Kurokumo	Passives_Enemy-schema
+*	Kurokumo Clan	Klanu Kurokumo	pozostałe: dopełniacz
+나생접	Gdy zostaje trafiona przez Grzesznika, Butterfly of Entangled Lives nakłada na tego Grzesznika Poparzenie i Licznik Poparzenia	Gdy Motyl Splątanych Żywotów zostaje trafiony przez Grzesznika, nakłada na niego Podpalenie i Licznik Podpalenia	
+나생접	Umiejętność 'Kalpāgni', ekskluzywna dla stanu 'In the Past' Butterfly of Entangled Lives,	Umiejętność »Kalpāgni«, dostępna wyłącznie w Stanie Przeszłości Motyla Splątanych Żywotów,	Bufs_Refraction6 Stan …; Skills_Abnormality_Refraction6
+나생접	Umiejętność 'Smite the Wicked', ekskluzywna dla stanu 'In the Present' Butterfly of Entangled Lives,	Umiejętność »Zgniot Złych«, dostępna wyłącznie w Stanie Teraźniejszości Motyla Splątanych Żywotów,	Bufs_Refraction6 Stan …; Skills_Abnormality_Refraction6
+나생접	Umiejętność 'Bloodflower', ekskluzywna dla stanu 'In the Future' Butterfly of Entangled Lives,	Umiejętność »Krwisty Kwiat«, dostępna wyłącznie w Stanie Przyszłości Motyla Splątanych Żywotów,	Bufs_Refraction6 Stan …; Skills_Abnormality_Refraction6
+나생접	nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników posiadających dostateczną ilość Poparzenia	nakłada Spadek Wydajności Leczenia PŻ i Kruchość Gniewu na Grzeszników z dostatecznym Podpaleniem	
+나생접	jej ostatnia Moneta przywraca jej PŻ	jej ostatnia Moneta przywraca mu PŻ	
+나생접	aktywowane na niej lub Grzesznikach	aktywowane na nim lub na Grzesznikach	
+나생접	swojej Mocy i Licznika Oddechu	swojej Siły i Licznika Oddechu	Potency = Siła
+나생접	dużą ilość Mocy i Licznika Oddechu	dużo Siły i Licznika Oddechu	Potency = Siła
+나생접	W Spotkaniu przeciwko Butterfly of Entangled Lives::Imago	W Spotkaniu z Motylem Splątanych Żywotów::Imago	
+나생접	efekt Pasywnego "Past":\n"(.*)"$	efekt Pasywu „Przeszłość”:\n„\1”	Passives_Abnormality_Refraction6
+나생접	efekt Pasywnego "Present":\n"(.*)"$	efekt Pasywu „Teraźniejszość”:\n„\1”	Passives_Abnormality_Refraction6
+나생접	efekt Pasywnego "Future":\n"(.*)"$	efekt Pasywu „Przyszłość”:\n„\1”	Passives_Abnormality_Refraction6
+나생접	Butterfly\[TabExplain\] of Entangled Lives::Imago jest Przełamane	Motyl[TabExplain] Splątanych Żywotów::Imago jest przełamany	Passives_Abnormality_Refraction6; przełamany
+나생접	równym Butterfly\[TabExplain\] of Entangled Lives::The Pupa	równym HP Motyla[TabExplain] Splątanych Żywotów::Poczwarka	Enemies_Refraction6 ::Poczwarka
+나생접	Illusory Butterfly\[TabExplain\] of Entangled Lives::The Past / The Present / The Future	Iluzoryczny Motyl[TabExplain] Splątanych Żywotów::Przeszłość / Teraźniejszość / Przyszłość	Enemies_Refraction6
+나생접	(jednostki|obrażenia|na) Butterfly\[TabExplain\] of Entangled Lives	\1 Motyla[TabExplain] Splątanych Żywotów	dopełniacz/biernik
+나생접	Butterfly\[TabExplain\] of Entangled Lives	Motyl[TabExplain] Splątanych Żywotów	mianownik
+나생접	Butterfly of Entangled Lives	Motyl Splątanych Żywotów	SLOWNIK l.233
+나생접	Motyl(a?) Spl(?:ątanego Żywotu|ątanych Życiów|ątanych Żyć|ecionych Żywotów)	Motyl\1 Splątanych Żywotów	ujednolicenie nazwy
+@AbEventsResultLog.json	Persony z</color> %\{0\} Affinity Attack Skill/%	Tożsamości z</color> %Umiejętnością ataku o Afiniczności {0}/%	인격 = Tożsamość
+@AbEventsResultLog.json	Persony bez</color> %\{0\} Affinity Attack Skill/%	Tożsamości bez</color> %Umiejętności ataku o Afiniczności {0}/%	
+*	liczbą Peccatulum Invidiae	liczbą Peccatula Zazdrości	DanteNote
+*	(Peccatul(?:a|um)) Invidiae	\1 Zazdrości	glossary 죄종 = Peccatula
+@AbEventsResultLog.json	swoje Pasywne \[Upgrade Factory at Work\]	swoje Pasywki [Fabryka Ulepszeń w Ruchu]	Passives_Abnormality: Fabryka Ulepszeń w Ruchu
+*	uciekłej Ardor Blossom Moth	zbiegłej Ćmy Szkarłatnego Płomienia	
+*	(skrzydeł|izolacyjną|z|samej) Ardor Blossom Moth	\1 Ćmy Szkarłatnego Płomienia	dopełniacz
+*	(stłumić|widzimy|Znacie) Ardor Blossom Moth	\1 Ćmę Szkarłatnego Płomienia	biernik
+*	ten Ardor Blossom Moth	ta Ćma Szkarłatnego Płomienia	
+*	Ardor Blossom Moth	Ćma Szkarłatnego Płomienia	mianownik; Enemies
+*	o Sea Terrorach	o Morskich Koszmarach	
+*	w Sea Terrory	w Morskie Koszmary	
+*	z Sea Terrorów	z Morskich Koszmarów	
+*	(Rycerz i|wynurzone) Sea Terrors	\1 Morskie Koszmary	
+*	hordy Sea Terrors	hordy Morskich Koszmarów	
+*	z Sea Terrors	z Morskimi Koszmarami	
+*	- Sea Terror na Piętnie Głębin znacznie zwiększa	- Morskie Koszmary na Piętnie Głębin znacznie zwiększają	
+*	(terytorium|jednostkom|hordę) Sea Terror	\1 Morskich Koszmarów	
+*	Asymilacja Sea Terror	Asymilacja Morskiego Koszmaru	
+*	przywołany przez jednostkę Sea Terror zginie	przywołany przez tę jednostkę Morski Koszmar zginie	
+시테러	Postrach Mórz	Morski Koszmar	krmap P37: 시테러 = Morski Koszmar
+하모니 기타	Harmony Guitar	Gitara Harmonia	
+*	Załamany Distorted Hohenheim	Załamany Zniekształcony Hohenheim	Enemies: Zniekształcony Hohenheim
+@AbEventsResultLog-a1c971.json	^Pasywna równowagi Distorted Hohenheim 「Adaptation」 słabnie, stając się 「Maladaptation」$	Pasyw Oddechu Zniekształconego Hohenheima 「Adaptacja」 słabnie i zmienia się w 「Nieprzystosowanie」	Passive-a1c971
+@AbEventsResultLog-a1c971.json	^Pasywna tarczy Distorted Hohenheim 「Defense Mechanism」 słabnie, stając się 「Inadequate Defense Mechanism」$	Pasyw Tarczy Zniekształconego Hohenheima 「Mechanizm obronny」 słabnie i zmienia się w 「Nieudolny mechanizm obronny」	
+@AbEventsResultLog-a1c971.json	^Pasywna Poczytalności Distorted Hohenheim 「Confirmation Bias」 słabnie, stając się 「Self-doubt」$	Pasyw Poczytalności Zniekształconego Hohenheima 「Efekt potwierdzenia」 słabnie i zmienia się w 「Zwątpienie w siebie」	
+@ActionEvents_a1c971.json	Pasyw Poise 「Adaptation」	Pasyw Oddechu 「Adaptacja」	
+@ActionEvents_a1c971.json	「Defense Mechanism」	「Mechanizm obronny」	
+@ActionEvents_a1c971.json	「Confirmation Bias」	「Efekt potwierdzenia」	
+@Passives_Abnormality-a1c9p3.json	„Adaptation”	„Adaptacja”	
+@Passives_Abnormality-a1c9p3.json	„Defense Mechanism”	„Mechanizm obronny”	
+@Passives_Abnormality-a1c9p3.json	„Confirmation Bias”	„Efekt potwierdzenia”	
+@Passives_Abnormality_Refraction6.json	„Smite the Wicked"	„Zgniot Złych”	Skills_Abnormality_Refraction6 파사
+*	Mao Bolus	Bolus Mao	ActionEvents_night-clean-up-re: Bolus Mao
+=충격 지네	^Shock Centipede$	Wstrząsowa Stonoga	Enemies 충격지네
+*	widzimy Shock Centipede\.	widzimy Wstrząsową Stonogę.	
+*	jak Shock Centipede staje się efektywnie „nieśmiertelny”	jak Wstrząsowa Stonoga staje się efektywnie „nieśmiertelna”	

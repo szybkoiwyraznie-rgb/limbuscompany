@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=10601].title": {
-      "pl": "Wichrowe Wzgórza",
+      "pl": "Wuthering Heights",
       "kr_sha256": "4597398437997bcde19b5a979b586f1d1580f1ffdb0bb588d8910d9bd897a97b",
       "en_sha256": "404fcf69f65aa086b9797b4b9794c128e8102b48b7ea4c5afba4a8363ecb63db",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=10609].title": {
-      "pl": "Gorące Powitanie",
+      "pl": "Powitanie",
       "kr_sha256": "87a19b97b79dbbb7af7baa50ef0b429eb471dc6a70852a0e7449d1471891aa47",
       "en_sha256": "3e4df9630c5a6c4eeae02112f0c348cb30b889681e8de77632f58e28f989b9de",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=10611].title": {
-      "pl": "Kamerdynerzy",
+      "pl": "Butlerzy",
       "kr_sha256": "7e391f51bf47f8714609fa5b215e64ec78a8e1ceeb3361788c2556d02d97664e",
       "en_sha256": "07788a09ac8aba35152f38c00921ab10e15bf313555d5d7e2cdfdf1a3fa2c072",
       "origin": "ai"
@@ -97,13 +97,13 @@
       "origin": "ai"
     },
     "dataList[id=10617].title": {
-      "pl": "Martwe Króliki",
+      "pl": "Dead Rabbits",
       "kr_sha256": "da1f3b99894b83ff9582be8b9930c4b8472c4988fb87bfd4d0aa87f0ea0f1392",
       "en_sha256": "4246282a2768bf4b4c49cf10fef3cd4ed760aa6fb121c4f7faa661e227121bb3",
       "origin": "ai"
     },
     "dataList[id=10618].title": {
-      "pl": "Martwe Króliki 2",
+      "pl": "Dead Rabbits 2",
       "kr_sha256": "19de0193d35a29ec5de0094d3dabd4cb95dd50d3f361d9b7ea27cbd2f3c3c92e",
       "en_sha256": "8ee51a07e9dc0867bec86ec4d354aff60f2a32260e3c57ad5def75a61bea0fae",
       "origin": "ai"

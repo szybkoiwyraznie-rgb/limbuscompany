@@ -1,52 +1,44 @@
 {
   "entries": {
     "dataList[id=97110802].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97110802].failureDesc[#0]": {
-      "pl": "Opierając się na tym, co wie o odłamie Mao, {0} usiłuje przekonać Heishou.\\n\\nLecz {0} musiał rzucić coś błędnego lub podejrzanego, bo ledwie dokończyli słuchanie {0}, wyrzucono nas z powrotem.",
+      "pl": "Grzesznik {0} opowiada wszystko, co wie o Gałęzi Mao.\n\nAle gdzieś musiało się wkraść coś nieprawdziwego albo podejrzanego… bo nas przegnano.",
       "kr_sha256": "46ed74529fb0e66707cbcbb4d7f7277571058c3529752feacf2142aa3021d984",
-      "en_sha256": "9ab3ba7c570a7c5cc61227ae2458fac5f4fc814557c210ca5ffdc46e16b9db08",
-      "origin": "ai"
+      "en_sha256": "9ab3ba7c570a7c5cc61227ae2458fac5f4fc814557c210ca5ffdc46e16b9db08"
     },
     "dataList[id=97110802].successDesc[#0]": {
-      "pl": "Opierając się na tym, co wie o odłamie Mao, {0} usiłuje przekonać Heishou.\\n\\nNa szczęście wydawało się to wystarczyć — Heishou oddalili się od miejsca, wręczywszy nam Mao Bolus.",
+      "pl": "Grzesznik {0} opowiada wszystko, co wie o Gałęzi Mao.\n\nNa szczęście chyba rozwiało to podejrzenia, bo Heishou dali nam pigułkę Mao i odeszli.",
       "kr_sha256": "996bcabde5665e801d2c1f3bb92cb1add0279ec6799cdab1a9d52085abc1418c",
-      "en_sha256": "84f31acc82836e8b36c024203c0ce9cd762de8572caf61a61fe3e15dd4586c67",
-      "origin": "ai"
+      "en_sha256": "84f31acc82836e8b36c024203c0ce9cd762de8572caf61a61fe3e15dd4586c67"
     },
     "dataList[id=97110802].title": {
-      "pl": "Rozwinięcie po wyborze Heishou",
+      "pl": "Po wyborze przy Heishou",
       "kr_sha256": "9d51627d7c4a039a0dbaa31fb097f707d7d244de62f351a4a7d1a2db336916d9",
-      "en_sha256": "6310287a4aaa12aef0baa2cb2546bb5f1ae19f98f814c5f2661c46394ca23345",
-      "origin": "ai"
+      "en_sha256": "6310287a4aaa12aef0baa2cb2546bb5f1ae19f98f814c5f2661c46394ca23345"
     },
     "dataList[id=97110901].behaveDesc": {
-      "pl": "Kto wyjdzie naprzód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "44833eeee1ea1afa3a65c317a5c65b626a42195c962683e4e455697d547dc602",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97110901].failureDesc[#0]": {
-      "pl": "Ledwie {0} podniósł boombox, rozbrzmiała z niego głośna elektroniczna muzyka, niesąca się echem po zaułkach.\\n\\nZaalarmowani nagłą muzyką, łobuzi Middle natychmiast ruszają na nas pędem.",
+      "pl": "Ledwie Grzesznik {0} podniósł boombox, rozległa się z niego wrzaskliwa muzyka elektroniczna.\n\nCzłonkowie Syndykatu pilnujący przejścia jak jeden mąż rzucili się na nas.",
       "kr_sha256": "8fa51e0418f85b8c71c427e904092d74407f9d0feee6fbf91f86cc67eae7cf36",
-      "en_sha256": "206302e4aa915fbab56cc3b41d7f38d6c5132c18eec5cfcd273ea30406476d60",
-      "origin": "ai"
+      "en_sha256": "206302e4aa915fbab56cc3b41d7f38d6c5132c18eec5cfcd273ea30406476d60"
     },
     "dataList[id=97110901].successDesc[#0]": {
-      "pl": "{0} przemknął niezauważenie i zabrał boombox.\\n\\nZaniesiony do bocznej uliczki boombox zaczął grać donośną elektroniczną muzykę.\\n\\nZaalarmowani nagłym wybuchem muzyki, pobliscy członkowie Middle ruszyli w stronę tej uliczki, porzucając posterunki.\\n\\n<Tamto przejście powinno być teraz wolne. Ruszajmy, póki nie wrócą.>\\n\\nWyłączyliśmy muzykę i przemknęliśmy niezauważenie z powrotem na pierwotną drogę — teraz już wolną.\\n\\nDroga przed nami wolna, przeszliśmy bez przeszkód.",
+      "pl": "Grzesznik {0} po cichu przyniósł boombox.\n\nGdy włączyliśmy go w sąsiednim zaułku, rozległa się z niego wrzaskliwa muzyka elektroniczna.\n\nCzłonkowie Środkowego Palca, którzy kręcili się w pobliżu, zaczęli schodzić się w tamtą stronę, jakby szukali boomboxa.\n\n<Tamten zaułek powinien być teraz pusty. Pospieszmy się.>\n\nWyłączyliśmy muzykę i po cichu wróciliśmy na pierwotną drogę.\n\nNikt już jej nie blokował, więc po prostu przeszliśmy.",
       "kr_sha256": "0ff83ef402b247cf11a1e6bfedc833f9b290161a38d1afcef4c9cb66e7b0a11e",
-      "en_sha256": "d9fadfa13e5a7b7d4a38628e4655524941a9becb82bce36f7c498ccd4c244244",
-      "origin": "ai"
+      "en_sha256": "d9fadfa13e5a7b7d4a38628e4655524941a9becb82bce36f7c498ccd4c244244"
     },
     "dataList[id=97110901].title": {
-      "pl": "Dziwnie znajomy boombox",
+      "pl": "Skądś znajomy boombox",
       "kr_sha256": "00c6d952ee98a47366f27bc2b9e92d59e3fec02a39dddf2e076cd5e7cfcc7031",
-      "en_sha256": "5ee0a43fa2b1e9da43f88cdd28afec3d064ac57aaa18cb83e6bba63f7747b605",
-      "origin": "ai"
+      "en_sha256": "5ee0a43fa2b1e9da43f88cdd28afec3d064ac57aaa18cb83e6bba63f7747b605"
     }
   }
 }

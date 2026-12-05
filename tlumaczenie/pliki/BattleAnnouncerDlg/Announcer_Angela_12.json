@@ -1,208 +1,174 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_12_1].dlg": {
-      "pl": "„To była celna analiza słabości przeciwników. Cieszę się, że wasze zdolności dorównują moim oczekiwaniom.",
+      "pl": "Trafnie rozpoznano typ skuteczny przeciw obiektowi. Cieszę się, że potwierdza to pańskie zdolności, zgodnie z moimi przewidywaniami.",
       "kr_sha256": "38b9d29637178f8c4fba1538fcd10511dd41e4a6358c5f391d8ac0dfccf29143",
-      "en_sha256": "eae85274f5f8ddef2b271cf04574ad4a1e883eca470970fb762c347eeb1ec4a9",
-      "origin": "ai"
+      "en_sha256": "eae85274f5f8ddef2b271cf04574ad4a1e883eca470970fb762c347eeb1ec4a9"
     },
     "dataList[id=announcer_advatk_physical_12_1].dlg": {
-      "pl": "„Przebiliście przeciwnika skutecznym atakiem. Niech wam będzie wiadomo, że maszyna nie rzuca pochlebstw byle jak.",
+      "pl": "Skuteczna reakcja przebiła obiekt. Dla porządku: maszyna nie rzuca pochlebstw na wiatr.",
       "kr_sha256": "c915fd827c290afdcdf57e49d63e700c95c8be0cc00bc97080a25070051ef449",
-      "en_sha256": "3240a519aa073121890bf027da9984f55fec12233546f6dc43ee7bb5efc062bd",
-      "origin": "ai"
+      "en_sha256": "3240a519aa073121890bf027da9984f55fec12233546f6dc43ee7bb5efc062bd"
     },
     "dataList[id=announcer_ally_adv_12_1].dlg": {
-      "pl": "„Pracownicy mają przewagę. To wyraźny dowód, że poważnie traktowaliście moje rady. Proces ten nazywa się często „zaufaniem” — tak przynajmniej się mówi. Uznaję to za pozytywny rozwój.",
+      "pl": "Pracownicy mają przewagę. To zapewne efekt tego, że uważnie słuchał pan moich słów. Podobno całość takich procesów nazywa się zaufaniem. Pozytywna zmiana.",
       "kr_sha256": "6d36c68528c1d31e4681a1adde4feeabeae0fd9482729a75030ff99fef85b320",
-      "en_sha256": "2fbb6338f0fa6b2b23246b47ec4f1ca9f5f5154580eecacb99322d7d987a81f4",
-      "origin": "ai"
+      "en_sha256": "2fbb6338f0fa6b2b23246b47ec4f1ca9f5f5154580eecacb99322d7d987a81f4"
     },
     "dataList[id=announcer_ally_break_12_1].dlg": {
-      "pl": "„Widzę pracownika w złym stanie. Z wysokim prawdopodobieństwem wkrótce może doznać on obrażeń krytycznych. Nadeszła pora na chłodną decyzję Kierownika.",
+      "pl": "Widzę pracownika w złym stanie. Z wysokim prawdopodobieństwem wkrótce odniesie śmiertelne rany. To chwila na pańską chłodną ocenę sytuacji, Kierowniku.",
       "kr_sha256": "30f254e3a0b1ddc9183f88dba0c694f2cd5b0557f600142055097ab9d0c544d5",
-      "en_sha256": "fe9155e4ea3e496a4c87ae2d583dbee12704fa6d6fe2c9cdc6cca3aa762d9489",
-      "origin": "ai"
+      "en_sha256": "fe9155e4ea3e496a4c87ae2d583dbee12704fa6d6fe2c9cdc6cca3aa762d9489"
     },
     "dataList[id=announcer_ally_break_12_2].dlg": {
-      "pl": "„Zidentyfikowałam rannego pracownika. Potocznie mówi się o tym stanie „poluzowane śruby”, prawda? ... Zaznaczam: nie była to pusta żartobliwa wtrętka, lecz strategiczne wtrącenie w celu rozluźnienia waszych nerwów.",
+      "pl": "Pracownik wygląda na w złym stanie. Zdaje się, że potocznie mówi się o tym “mieć nie po kolei w głowie”? …To nie był pusty żart, lecz wsparcie mające rozładować napięcie.",
       "kr_sha256": "fa108fa15f0731266ab4c9e01dd9cabd60d22e703ec98347117d71cb2520e572",
-      "en_sha256": "666d842b6c26cb17f890d61e055e745bb7641924737cc58f742e1f8bd6286a63",
-      "origin": "ai"
+      "en_sha256": "666d842b6c26cb17f890d61e055e745bb7641924737cc58f742e1f8bd6286a63"
     },
     "dataList[id=announcer_ally_dead_12_1].dlg": {
-      "pl": "„Zanotowałam brak oznak życia u jednego z pracowników. To tylko jedna z drobnych niedogodności, jakie jeszcze przed wami staną, Kierowniku. Oni wszyscy byli świadomi, że taki los może ich spotkać, gdy wstępowali do naszej firmy.",
+      "pl": "Funkcje życiowe jednego z pracowników zanikły. To tylko jedna z drobnostek, które czekają pana w przyszłości, Kierowniku, a oni sami byli na to przygotowani od dnia zatrudnienia.",
       "kr_sha256": "20ddcb10f81267cb6734f8bcd90346fdf30619b137befe8446f3c1836c4bbb9f",
-      "en_sha256": "25583267a77db90310176bef5d6ec286afd0a928faee1ee21b34acfd4c62d182",
-      "origin": "ai"
+      "en_sha256": "25583267a77db90310176bef5d6ec286afd0a928faee1ee21b34acfd4c62d182"
     },
     "dataList[id=announcer_ally_specialbuff_12_1].dlg": {
-      "pl": "„Pracownicy znaleźli się w korzystnym położeniu. Oczekuję skutecznego wykorzystania tej sposobności. Maszyna z natury rzeczy musi czekać.",
+      "pl": "Pracownicy znaleźli się w korzystnych warunkach. Poczekam, aż dobrze pan to wykorzysta, Kierowniku. Przeznaczeniem maszyny jest zawsze czekać.",
       "kr_sha256": "fb71aa1fcf45df98ba6cc26265a5f625117dadd7505132dee537d7a52677a41e",
-      "en_sha256": "f2f6d4cb160c28edd26906632b0bcf1368e6d4f08d38a1bb98bd19877cb948a4",
-      "origin": "ai"
+      "en_sha256": "f2f6d4cb160c28edd26906632b0bcf1368e6d4f08d38a1bb98bd19877cb948a4"
     },
     "dataList[id=announcer_ally_specialdebuff_12_1].dlg": {
-      "pl": "„Pracownicy znaleźli się w niekorzystnym położeniu. Nie zmienia to jednak faktu, że ja pozostaję AI o bezkonkurencyjnych kompetencjach.",
+      "pl": "Pracownicy znaleźli się w niekorzystnym położeniu. Nie zmienia to jednak faktu, że to ja jestem najlepszą AI.",
       "kr_sha256": "b1c5af0f771ecb4f36bd7885d7380c63d07225e5ae4e73c1461a812ee534af07",
-      "en_sha256": "1da69df15aed246ecb08b005fc5c09e50ba4a25b20e6bbc75db733144390d441",
-      "origin": "ai"
+      "en_sha256": "1da69df15aed246ecb08b005fc5c09e50ba4a25b20e6bbc75db733144390d441"
     },
     "dataList[id=announcer_cheer_12_1].dlg": {
-      "pl": "„W większości dziedzin osiągam najlepszą wydajność, lecz „doping” wymaga dłuższej sekwencji rozruchu. Strefa „Empatii” potrzebuje przetrzepania z kurzu, by się załadować — funkcja rzadko używana.",
+      "pl": "W większości dziedzin jestem AI o najwyższej wydajności, ale doping wymaga nieco dłuższego przygotowania. Z modułu empatii rzadko korzystałam, więc najpierw muszę go odkurzyć.",
       "kr_sha256": "1dc4ac6f2aae6f66ea5a6ba3ce9edfee078ede4f66ea994b1cdc5ed54c15f4b1",
-      "en_sha256": "7c2c8950467580b3ba3d2be47b1110ad398953603dc7f69979818c66ddd8f9bf",
-      "origin": "ai"
+      "en_sha256": "7c2c8950467580b3ba3d2be47b1110ad398953603dc7f69979818c66ddd8f9bf"
     },
     "dataList[id=announcer_cheer_12_2].dlg": {
-      "pl": "„Takie niańczenie to zadanie dla Sephirot, nie moje... lecz tak zaawansowane AI jak ja radzi sobie z wielozadaniowością całkiem sprawnie.",
+      "pl": "Właściwie taka rola niańki należy do Sephirot, nie do mnie. Jak pan wie, Kierowniku, ja zawsze wykonuję pracę za kilkadziesiąt osób.",
       "kr_sha256": "f17729bc540b5a8d9375bba8ad5510af7ccb10c2ecf4f1325cad81c9a071f463",
-      "en_sha256": "32adb2e84de5de09d553ddc32d6c88fb1a7c4fe3a337b8da51429e261e59a096",
-      "origin": "ai"
+      "en_sha256": "32adb2e84de5de09d553ddc32d6c88fb1a7c4fe3a337b8da51429e261e59a096"
     },
     "dataList[id=announcer_cheer_12_3].dlg": {
-      "pl": "„Rozumiem. Te zachęty trzeba nagrać z wyprzedzeniem — dla Kierownika z nieznanego czasu i przestrzeni. Ach. Nie wiedziałam, że nagrywanie już się rozpoczęło.",
+      "pl": "Rozumiem więc, że mam zawczasu nagrać doping na wypadek, gdyby słuchał go Kierownik z jakiegoś czasu i miejsca. Och. Nie wiedziałam, że to także się nagrywa.",
       "kr_sha256": "331fc1da41d645b60281977b51ec7e55ad0a5a25b1984daa1a8f37bf16af8b3d",
-      "en_sha256": "a1adc3f34d182e3c4ec82c47acaf6cfc31b828bd8cf8ea435bb97affa36d18f3",
-      "origin": "ai"
+      "en_sha256": "a1adc3f34d182e3c4ec82c47acaf6cfc31b828bd8cf8ea435bb97affa36d18f3"
     },
     "dataList[id=announcer_danger_12_1].dlg": {
-      "pl": "„Jeden z pracowników nie ma wiele czasu do końca. Nie pozostaje nam nic, lecz czekać. Sam musi zerwać jarzmo — albo poczekać, aż zerwie się ono samo.",
+      "pl": "Jednemu z pracowników zostało chyba niewiele czasu. Nie pozostaje nam nic poza czekaniem. Albo jarzmo pęknie samo, albo on je zerwie.",
       "kr_sha256": "f555a7b979bf045838f5d4850eb860736c7e6a3aa26e92d3045c7b318d82194a",
-      "en_sha256": "866f776482d1f44c9c42524ac31ff8668c17628a20e434d063583a27343e09d8",
-      "origin": "ai"
+      "en_sha256": "866f776482d1f44c9c42524ac31ff8668c17628a20e434d063583a27343e09d8"
     },
     "dataList[id=announcer_disadvatk_attr_12_1].dlg": {
-      "pl": "„Decyzja o atakowaniu przeciwnika mało skutecznym atakiem wydłużyła szacowany czas stłumienia. Widzę, że Kierownikowi trudno zapamiętać każdą drobnicę informacji. Zaktualizuję odpowiednio moje dane.",
+      "pl": "Atak sprzeczny z danymi obiektu wydłużył czas tłumienia. Widać zapamiętanie całości danych to dla pana dość trudne zadanie, Kierowniku. Aktualizuję dane.",
       "kr_sha256": "0f3192c511211be53e123ac2a0b53d943262144a4dd143fa7704fa71b0fb45ce",
-      "en_sha256": "82f433686e829f5183be1104ad6a8f4cc8b43281810a9c6f112a364aff57af9f",
-      "origin": "ai"
+      "en_sha256": "82f433686e829f5183be1104ad6a8f4cc8b43281810a9c6f112a364aff57af9f"
     },
     "dataList[id=announcer_disadvatk_physical_12_1].dlg": {
-      "pl": "„Tamten fizyczny atak był głęboko nieefektywny. Nie wiedziałam, że zapamiętywanie i przypominanie wam mocnych i słabych stron każdego wroga także należy do moich obowiązków.",
+      "pl": "Ten fizyczny atak był nieodpowiedni. Nie wiedziałam, że życzy pan sobie funkcji odczytywania danych każdego obiektu po kolei.",
       "kr_sha256": "616a203dc2367c6a2922ddc5b9c18cfd1fef0b4122f530d3d3ab0eeae765b7ec",
-      "en_sha256": "4265ebf7179d1a9f74f03ae62d5c4aaa9bf94b9fa3ffc51962452ac4fa639dd7",
-      "origin": "ai"
+      "en_sha256": "4265ebf7179d1a9f74f03ae62d5c4aaa9bf94b9fa3ffc51962452ac4fa639dd7"
     },
     "dataList[id=announcer_enemy_adv_12_1].dlg": {
-      "pl": "„Przeciwnicy mają przewagę. I oczekuję, że okażecie się najlepszym Kierownikiem, jaki kiedykolwiek był.",
+      "pl": "Obiekty są w korzystniejszym położeniu. A ja oczekuję od pana, że będzie najlepszym Kierownikiem w historii.",
       "kr_sha256": "6c64eeec9e0f94264b077993405c91d9c0b9b6db0a44879c64bf682e21b41d4f",
-      "en_sha256": "fbc0199647cc20fb197dc056627d0ea0b79a7d8716c9ef9dcb24472251d873b8",
-      "origin": "ai"
+      "en_sha256": "fbc0199647cc20fb197dc056627d0ea0b79a7d8716c9ef9dcb24472251d873b8"
     },
     "dataList[id=announcer_enemy_break_12_1].dlg": {
-      "pl": "„Przed wami stoi obiekt wyraźnie i całkowicie pozbawiony osłony. Choć nie pożądalabym tego, być może będę musiała przeliczyć moje szacunki waszych zdolności, jeżeli nie skorzystacie z tej sposobności.",
+      "pl": "Jak pan widzi, przed nami obiekt pozbawiony osłony. Oby do tego nie doszło, ale jeśli pan przegapi tę okazję, być może będę musiała ponownie przeliczyć pańskie kompetencje.",
       "kr_sha256": "0cfd3a7900bc7c3bb40c1f4eb2d4cb53f9a1e99c121ced28959521dc6d093fea",
-      "en_sha256": "0cbbbc8fb9e9aa3f8a4f9f5a8a6e94ec64572dd07a8f3b6ee002eed104c49352",
-      "origin": "ai"
+      "en_sha256": "0cbbbc8fb9e9aa3f8a4f9f5a8a6e94ec64572dd07a8f3b6ee002eed104c49352"
     },
     "dataList[id=announcer_enemy_break_12_2].dlg": {
-      "pl": "„Zidentyfikowałam przeciwnika, który stracił równowagę. Wielu poprzedników Kierownika korzystało z takich otwarć, by rozkazać cios zabójczy.",
+      "pl": "Widzę chwiejący się obiekt. Większość poprzednich Kierowników w tym momencie wydawała rozkaz decydującego ciosu.",
       "kr_sha256": "2ba13349b8bac8bd4d8e041bb459d2bd8379079d9e3733afd3773f1dc0c123de",
-      "en_sha256": "29d309863da3c36054fb3b8e052c5bf67ad4181ceec9618cb07ab979f9f761f8",
-      "origin": "ai"
+      "en_sha256": "29d309863da3c36054fb3b8e052c5bf67ad4181ceec9618cb07ab979f9f761f8"
     },
     "dataList[id=announcer_enemy_destroy_12_1].dlg": {
-      "pl": "„Jedna z krytycznych części przeciwnika została zniszczona. Wygląda na to, że to sposobność do skupionego ataku.",
+      "pl": "Jedna z części tworzących obiekt została zniszczona. Można by wykorzystać tę lukę.",
       "kr_sha256": "3d701c4ed29cf416963097aab2b22c68b118c43087686dc4e274fbfadf675d16",
-      "en_sha256": "d9ef9e5e5595cf5421b90224f9ae3682f9546d438df9d9500930a141dd65c7c9",
-      "origin": "ai"
+      "en_sha256": "d9ef9e5e5595cf5421b90224f9ae3682f9546d438df9d9500930a141dd65c7c9"
     },
     "dataList[id=announcer_enemy_destroy_12_2].dlg": {
-      "pl": "„Część ciała jednego z obiektów została zniszczona. Radzę skupić ataki na tamtym przeciwniku, aby zakończyć tę bitwę z maksymalną wydajnością.",
+      "pl": "Jeden obiekt ma uszkodzone części. Aby skutecznie zakończyć tę walkę, warto skupić się na nim.",
       "kr_sha256": "6ea1fa955f299b5d6402d23ebe903c05a7aee27fdec7fec33abc1fc524f278a1",
-      "en_sha256": "e86d2d32b45e4c6b47aa60057e9b921b533900f502d9e8d1c5277538096e5db1",
-      "origin": "ai"
+      "en_sha256": "e86d2d32b45e4c6b47aa60057e9b921b533900f502d9e8d1c5277538096e5db1"
     },
     "dataList[id=announcer_enemy_destroy_12_3].dlg": {
-      "pl": "„Obiekt poniósł ciężkie, miejscowe obrażenia... Ale pochwały odłożę do czasu, aż jego stłumienie zakończy się całkowitym powodzeniem.",
+      "pl": "Obiekt jest częściowo uszkodzony, ale… jeśli liczy pan na pochwałę ode mnie, udzielę jej dopiero po całkowitym stłumieniu.",
       "kr_sha256": "40d1b449e25b2c9e364d0bf16aada96027ca2b6de686317c184dab5d528aae56",
-      "en_sha256": "116ffe5f62446e5864905945c752e9b14a76ab22dc371af7a208e776d6b134cb",
-      "origin": "ai"
+      "en_sha256": "116ffe5f62446e5864905945c752e9b14a76ab22dc371af7a208e776d6b134cb"
     },
     "dataList[id=announcer_enemy_specialbuff_12_1].dlg": {
-      "pl": "„Przeciwnicy przygotowują się, by zepchnąć swoją przewagę. Nie będą większym zagrożeniem, dopóki nasi potrafią trzymać się waszej taktyki i moich wskazówek.",
+      "pl": "Obiekt zdradza zamiar wykorzystania korzystnych warunków, ale przy pańskim zmyśle taktycznym i moich wskazówkach nie powinien stanowić większego zagrożenia.",
       "kr_sha256": "00b6b39cf92e64ec988aa8ee84ae9794d21b28e9d14d2fe7d11912e11a9e690c",
-      "en_sha256": "6dee4ffdc4801a0d2c341eca1f67dacf69e25539bf8e9a69bdcdb132284079aa",
-      "origin": "ai"
+      "en_sha256": "6dee4ffdc4801a0d2c341eca1f67dacf69e25539bf8e9a69bdcdb132284079aa"
     },
     "dataList[id=announcer_enemy_specialdebuff_12_1].dlg": {
-      "pl": "„Obiekt znajduje się w niekorzystnym położeniu. Wykorzystajmy tę sposobność.",
+      "pl": "Obiekt znalazł się w nieco niekorzystnym położeniu. Wykorzystajmy tę okazję skutecznie.",
       "kr_sha256": "9c94ad53ca1b42ab552f88bc58341dd277afdef571c31ccc02eb6bc3012b5aae",
-      "en_sha256": "46847d5888b17a523ebd1e8612730e0419b17692450c36ca98091b3517926f5a",
-      "origin": "ai"
+      "en_sha256": "46847d5888b17a523ebd1e8612730e0419b17692450c36ca98091b3517926f5a"
     },
     "dataList[id=announcer_enemy_specialgimmick_12_1].dlg": {
-      "pl": "„Wykryłam osobliwe zachowanie wśród obiektów. Nie oczekuję, by jego działania wykraczały poza typowe przewidywania, lecz warto się przygotować.",
+      "pl": "Obiekt przyjmuje osobliwą postawę. Zapewne to jedna z kilkudziesięciu przewidywalnych i oczywistych możliwości, ale lepiej się przygotować.",
       "kr_sha256": "e23eb4a17517808d9e96f4dadd17528358d147f031d53825ee825215d3e257b9",
-      "en_sha256": "6f69cf7748cf1e6d8f20adbbbdd9b894868c8476568b5aa071d40575b99ac659",
-      "origin": "ai"
+      "en_sha256": "6f69cf7748cf1e6d8f20adbbbdd9b894868c8476568b5aa071d40575b99ac659"
     },
     "dataList[id=announcer_enemy_specialskill_12_1].dlg": {
-      "pl": "„Wkrótce należy się spodziewać potężnego ataku przeciwnika. Nadszedł czas, by zmierzyć się ze strachem.",
+      "pl": "Wkrótce należy się spodziewać silnego ataku ze strony obiektu. Nadszedł czas, by stanąć twarzą w twarz z lękiem.",
       "kr_sha256": "0126e8082bf8dc56629d5a605f9aef21bb88d40151483e47367a77e78cb654c2",
-      "en_sha256": "c3f6b839a3087b78a37657dd7bff9032b3f8f798faba55f06c9b6db670552f1e",
-      "origin": "ai"
+      "en_sha256": "c3f6b839a3087b78a37657dd7bff9032b3f8f798faba55f06c9b6db670552f1e"
     },
     "dataList[id=announcer_equip_12_1].dlg": {
-      "pl": "„Jestem Angela, wasza doradczyni i sekretarka. Moją rolą jako AI jest asystowanie w przystosowaniu się do nowego miejsca pracy. Ładne imię dla AI, nie sądzicie?”",
+      "pl": "Witam serdecznie, Kierowniku. Jestem Angela, AI, która pomoże panu łatwiej się tu zaaklimatyzować. Ładne imię, prawda?",
       "kr_sha256": "db13753787b207ae0bf4674f1857ed668f1542281d5f520393efb26684969ee9",
-      "en_sha256": "8a676a9bc3bdd0fe275b1aa83b3b43356c03a9374ccc8b6f5cf389e51df95adb",
-      "origin": "ai"
+      "en_sha256": "8a676a9bc3bdd0fe275b1aa83b3b43356c03a9374ccc8b6f5cf389e51df95adb"
     },
     "dataList[id=announcer_killenemy_12_1].dlg": {
-      "pl": "„Sygnał życiowy obiektu wygasł. Gdybym była człowiekiem o entuzjastyczniejszej osobowości, być może złożyłabym wniosek o przybicie piątki z wami.",
+      "pl": "Odnotowano obiekt, którego funkcje życiowe ustały. Gdybym była człowiekiem o nieco pogodniejszym usposobieniu, może spróbowałabym przybić z panem piątkę.",
       "kr_sha256": "54072cf3a1c9ebb2926a1bc05465d92d1433176a8f2a3919add65b3df72a5c50",
-      "en_sha256": "1de079fedd0141846062a2504585b12c0f80b190e614691bc37bdf5d327d74ff",
-      "origin": "ai"
+      "en_sha256": "1de079fedd0141846062a2504585b12c0f80b190e614691bc37bdf5d327d74ff"
     },
     "dataList[id=announcer_multikillenemy_12_1].dlg": {
-      "pl": "„Jeden z pracowników wniósł do stłumienia godne uwagi zasługi. Dla poprawy wydajności być może warto pochwalić ich, Kierowniku. Nie musi to być szczere, rzecz jasna.",
+      "pl": "Jeden z pracowników osiągnął znakomity wynik w tłumieniu. Dla wydajności dobrze by było, gdyby pan go teraz pochwalił, Kierowniku. Oczywiście nie musi to być szczere.",
       "kr_sha256": "524cc5fe9d66d39424d6444761e9907fa9574036d25ce65c9f7976ee79b41ba2",
-      "en_sha256": "dad6b3c6c20907a272c951bec8049be1c624cf41f68dd390c220a858e68a67c4",
-      "origin": "ai"
+      "en_sha256": "dad6b3c6c20907a272c951bec8049be1c624cf41f68dd390c220a858e68a67c4"
     },
     "dataList[id=announcer_neglect_12_1].dlg": {
-      "pl": "„Ta niezręczna cisza wymaga rozładowania. Oto najsłabszy dowcip z mojego magazynu humoru. Skoro jest najsłabszy, uproszczę go... to jest, ukrewetczę.\\n... To był żart.",
+      "pl": "Wykryto zupełnie bezcelową ciszę. Aby rozładować tę chłodną atmosferę, przedstawię najsłabszy znany mi żart. Ulubiona przekąska wampira?\n…Krewetki.",
       "kr_sha256": "44686a2a61339d4a46ae98e2ab9de47b1e9c5a6a4ff749f82468d7909ba2aaa4",
-      "en_sha256": "da81421682668ec4033dce86da4e1f22d19a2ff31e05279f4d099a4878e87944",
-      "origin": "ai"
+      "en_sha256": "da81421682668ec4033dce86da4e1f22d19a2ff31e05279f4d099a4878e87944"
     },
     "dataList[id=announcer_round_givebigdmg_12_1].dlg": {
-      "pl": "„Zadaliście przeciwnikom obrażenia krytyczne. Zawsze powtarzałam, że jesteście dużo bardziej zdolni, niż sami o sobie sądziliście. A ja nigdy się nie mylę.",
+      "pl": "Zadał pan wrogowi śmiertelne rany. Zawsze mówiłam, że ma pan większe zdolności, niż pan sądzi, Kierowniku. A ja zawsze mówię wyłącznie prawdę.",
       "kr_sha256": "be7604c27b08f93944dec778f4ca74671409c6f408267ef1fc6141240a59b079",
-      "en_sha256": "5ca2f5120bc9f06702920b985dcb3a3c04cb93145c310b4053e6396f9b183b8d",
-      "origin": "ai"
+      "en_sha256": "5ca2f5120bc9f06702920b985dcb3a3c04cb93145c310b4053e6396f9b183b8d"
     },
     "dataList[id=announcer_round_givebigdmg_12_2].dlg": {
-      "pl": "„Udany cios. Za wcześnie, by otwierać szampana, lecz gdy ta bitwa skończy się pomyślnie, dobrze będzie wznieść toast ku czci zmarłych i ich szlachetnych ofiar.",
+      "pl": "Udało się zadać obiektowi cios. Na szampana jeszcze za wcześnie, ale gdy ta walka zakończy się sukcesem, można by wznieść toast ku czci poświęcenia wszystkich.",
       "kr_sha256": "365cfd5b04652fa6c4920fcd58e5c26ff35c8ef63c5cf015d04dc33e087fea28",
-      "en_sha256": "a7e3a8868ef80560d440b91792694ff4d6cf20d44a20daa56c2d8fd227b7f271",
-      "origin": "ai"
+      "en_sha256": "a7e3a8868ef80560d440b91792694ff4d6cf20d44a20daa56c2d8fd227b7f271"
     },
     "dataList[id=announcer_round_takebigdmg_12_1].dlg": {
-      "pl": "„Zadali poważny cios jednemu z waszych pracowników. Jednak, jak dobrze wiecie, pójdziemy naprzód i tylko naprzód. Nie trzeba przyglądać się temu, czego nie da się odzyskać.",
+      "pl": "Jeden z pracowników poniósł ciężkie obrażenia. Jak jednak pan wie, my tylko idziemy naprzód i nie musimy oglądać się na to, czego nie da się już cofnąć.",
       "kr_sha256": "9d486863da4de9b90dfbfc7112a5a8aa97f0cc17dd6919bd03cdb36389a12cf9",
-      "en_sha256": "acc06860660ad8d0930f65079e478f4e1f1b9c7303513d473a9c1904640f0c95",
-      "origin": "ai"
+      "en_sha256": "acc06860660ad8d0930f65079e478f4e1f1b9c7303513d473a9c1904640f0c95"
     },
     "dataList[id=announcer_round_takebigdmg_12_2].dlg": {
-      "pl": "„Jeden lub kilku pracowników jest ciężko rannych, lecz nie traćcie zapału. Z każdą śmiercią nasza firma rozkwita. W końcu kiedyś sami powiedzieliście mi, że... czasem to, co zapomniane, bywa piękniejsze.",
+      "pl": "Jeden z pracowników odniósł śmiertelne rany, ale nie ma powodu do smutku. Im więcej śmierci, tym bardziej firma się rozwija. Sam pan przecież mówił, że czasem to, co zapomniane, staje się piękniejsze.",
       "kr_sha256": "e39261fdab40f4f543d516a91d259b8c3e5bf6a8a744b92c41ed1d66cd986f6d",
-      "en_sha256": "da8ef3a19acc8cd7b86ddcade837ab0c8fdae95d76b3b191a0fef1470e9e32b4",
-      "origin": "ai"
+      "en_sha256": "da8ef3a19acc8cd7b86ddcade837ab0c8fdae95d76b3b191a0fef1470e9e32b4"
     },
     "dataList[id=announcer_specialcheer_12_1].dlg": {
-      "pl": "„Zdrowie pracowników jest na poziomie krytycznym. Pora słuchać uważnie moich rad; uznajcie mnie za najbardziej zaufanego i kompetentnego towarzysza.",
+      "pl": "Pracownikom zostało niewiele zdrowia. To chwila, by słuchać uważnie tylko mnie. W końcu to mnie powinien pan uważać za najbardziej godną zaufania i najbardziej kompetentną.",
       "kr_sha256": "dda5ef45d64dc560b012f17e895cefb96343bbd6aa9be7f0440dd5e45ac29dff",
-      "en_sha256": "07cf5245fc1c04cdb59d88ee32a991b17425d8ac057d0ade28da2cc5f5222394",
-      "origin": "ai"
+      "en_sha256": "07cf5245fc1c04cdb59d88ee32a991b17425d8ac057d0ade28da2cc5f5222394"
     },
     "dataList[id=announcer_specialcheer_12_2].dlg": {
-      "pl": "„Pracownicy są o krok od śmierci. Swoją drogą... Kierowniku, mam w pamięci, że mieliście dostęp do specjalnej funkcji, czyż nie? Czasem pełny reset jest najbardziej wydajnym rozwiązaniem katastrofy.",
+      "pl": "Pracownikom zostało niewiele żyć. Skoro o tym mowa… czy nie dysponuje pan specjalną funkcją, Kierowniku? Czasem ponowna inicjalizacja jest po prostu wydajniejsza.",
       "kr_sha256": "a94ecc694262f9a99c70a64feb07ef619e4a7db38541f84490698e641a4287e9",
-      "en_sha256": "38eb3839e05406c55550a5a3c7fe3147e5260c0f5d5bcbe4952921272497d7b8",
-      "origin": "ai"
+      "en_sha256": "38eb3839e05406c55550a5a3c7fe3147e5260c0f5d5bcbe4952921272497d7b8"
     }
   }
 }

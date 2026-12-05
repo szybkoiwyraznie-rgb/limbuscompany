@@ -349,7 +349,7 @@
       "origin": "ai"
     },
     "dataList[key=D10121].texts[#3].text": {
-      "pl": "Kierowniku Wykonawczy. Rekomenduję powrót do toalety, by przegrupować i zreorganizować siły.",
+      "pl": "Kierowniku. Rekomenduję powrót do toalety, by przegrupować i zreorganizować siły.",
       "kr_sha256": "c0e2d8c5666bfed01309365fffc224860b535791035d0f0a975fc96f44312bc9",
       "en_sha256": "ed8d79e17dd642a3ee4d7d4cb7cb3976b06a2b1223663c8acf8a3a9021756ad1",
       "origin": "ai"
@@ -1111,7 +1111,7 @@
       "origin": "ai"
     },
     "dataList[key=D1021].texts[#29].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1135,7 +1135,7 @@
       "origin": "ai"
     },
     "dataList[key=D1021].texts[#30].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1159,7 +1159,7 @@
       "origin": "ai"
     },
     "dataList[key=D1021].texts[#32].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1207,7 +1207,7 @@
       "origin": "ai"
     },
     "dataList[key=D1021].texts[#36].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1231,7 +1231,7 @@
       "origin": "ai"
     },
     "dataList[key=D1021].texts[#38].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1261,7 +1261,7 @@
       "origin": "ai"
     },
     "dataList[key=D1021].texts[#40].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1273,7 +1273,7 @@
       "origin": "ai"
     },
     "dataList[key=D1021].texts[#41].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1333,7 +1333,7 @@
       "origin": "ai"
     },
     "dataList[key=D1021].texts[#7].text": {
-      "pl": "Tak. Pamiętam każde zdarzenie po moim wejściu do Grand Magasin Sisyphe, włącznie ze zdarzeniami na drugim piętrze.",
+      "pl": "Tak. Pamiętam każde zdarzenie po moim wejściu do Domu Towarowego Sisyphe, włącznie ze zdarzeniami na drugim piętrze.",
       "kr_sha256": "6d589447e6064b35bd40c7fd45d3a7cf055cd070a97d14dbd25e279bfdaeda25",
       "en_sha256": "91bc34f2cdd91ccf97d61622fed5e8cb94d9f2db2f800ec7f2c551fe02c63eff",
       "origin": "ai"
@@ -1387,7 +1387,7 @@
       "origin": "ai"
     },
     "dataList[key=D10221].texts[#2].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1399,7 +1399,7 @@
       "origin": "ai"
     },
     "dataList[key=D10222].texts[#0].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1411,7 +1411,7 @@
       "origin": "ai"
     },
     "dataList[key=D10223].texts[#0].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1435,7 +1435,7 @@
       "origin": "ai"
     },
     "dataList[key=D10225].texts[#0].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1603,7 +1603,7 @@
       "origin": "ai"
     },
     "dataList[key=D1022].texts[#3].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1639,7 +1639,7 @@
       "origin": "ai"
     },
     "dataList[key=D1022].texts[#6].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1651,7 +1651,7 @@
       "origin": "ai"
     },
     "dataList[key=D1022].texts[#7].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1681,7 +1681,7 @@
       "origin": "ai"
     },
     "dataList[key=D1022].texts[#9].text": {
-      "pl": "<Mannequiny to tak zwane tu Wypaczenia, a „pomóc im dojść do wyjścia” znaczy „pokonać je”... Chyba.>",
+      "pl": "<Mannequiny to tak zwane tu Zniekształcenia, a „pomóc im dojść do wyjścia” znaczy „pokonać je”... Chyba.>",
       "kr_sha256": "ac4a3fd790d784b6523497b24a1284e59701b9e77fb679b92cb4a37f231ff1b8",
       "en_sha256": "35a8a4a651573ea3feef837589f07c6f0dd1b7038640251cf7e6fa77d422819e",
       "origin": "ai"
@@ -1837,7 +1837,7 @@
       "origin": "ai"
     },
     "dataList[key=D102306].texts[#1].text": {
-      "pl": "<Czemu nie wyjaśnisz więcej o samym Grand Magasin Sisyphe? Rodya i Ishmael doceniłyby szybkie streszczenie, myślę.>",
+      "pl": "<Czemu nie wyjaśnisz więcej o samym Domu Towarowym Sisyphe? Rodya i Ishmael doceniłyby szybkie streszczenie, myślę.>",
       "kr_sha256": "6ea271e7826c358c11fc9b33f1ee47be41b679d3ed8ba6866e1da18b08dc6047",
       "en_sha256": "93d7df10701525d3f520009913ee2f34a84d4c980d7ba7f36f36593cf505c126",
       "origin": "ai"
@@ -1855,7 +1855,7 @@
       "origin": "ai"
     },
     "dataList[key=D102307C].texts[#0].text": {
-      "pl": "<Czas na streszczenie. Grand Magasin Sisyphe nie jest miejscem fizycznym. To rzeczywistość wirtualna, a my jesteśmy tu tylko umysłami. Ciało Meursaulta umieszczono w kadzi przy Wieży Sisyphe, a nasze fizyczne ciała śpią w środku Suicide Vending Machine, z której skorzystaliśmy.>",
+      "pl": "<Czas na streszczenie. Dom Towarowy Sisyphe nie jest miejscem fizycznym. To rzeczywistość wirtualna, a my jesteśmy tu tylko umysłami. Ciało Meursaulta umieszczono w kadzi przy Wieży Sisyphe, a nasze fizyczne ciała śpią w środku Suicide Vending Machine, z której skorzystaliśmy.>",
       "kr_sha256": "1cdee03b6aceded1edeb419695d744f431832a2df9207827f0e91c6c84a1c3e8",
       "en_sha256": "ebeeb75e1360cf413ae02e3bc5a9ad39289697c23d049eedae10ba076c6e1ed0",
       "origin": "ai"
@@ -1975,7 +1975,7 @@
       "origin": "ai"
     },
     "dataList[key=D1023].texts[#0].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1987,7 +1987,7 @@
       "origin": "ai"
     },
     "dataList[key=D1023].texts[#1].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -1999,7 +1999,7 @@
       "origin": "ai"
     },
     "dataList[key=D1023].texts[#2].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -2017,7 +2017,7 @@
       "origin": "ai"
     },
     "dataList[key=D1023].texts[#4].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -2029,7 +2029,7 @@
       "origin": "ai"
     },
     "dataList[key=D1028].texts[#0].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -2041,7 +2041,7 @@
       "origin": "ai"
     },
     "dataList[key=D1029].texts[#0].text": {
-      "pl": "Dla Zgubionych Klientów:\\nProszę trzymać wzrok uniesiony w górę, by cieszyć się kolekcją Rouge. Proszę trzymać wzrok przyklejony do ziemi, by cieszyć się kolekcją Noir.",
+      "pl": "Dla Zgubionych Klientów:\nProszę trzymać wzrok uniesiony w górę, by cieszyć się kolekcją Rouge. Proszę trzymać wzrok przyklejony do ziemi, by cieszyć się kolekcją Noir.",
       "kr_sha256": "661eb260a72e436aa42090742206adf4761a2a319ac5b83aa9957dda9c4d6517",
       "en_sha256": "f57cfa335e35b56acb42d8902ddc487758d6915bf7106b1fa4930c0c884565ed",
       "origin": "ai"
@@ -2317,7 +2317,7 @@
       "origin": "ai"
     },
     "dataList[key=D10400].texts[#1].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -2329,7 +2329,7 @@
       "origin": "ai"
     },
     "dataList[key=D10400].texts[#2].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -2515,7 +2515,7 @@
       "origin": "ai"
     },
     "dataList[key=D10421].texts[#11].text": {
-      "pl": "<color=#7d7d7d>Nie zniesiesz tych, którzy skrobać będą Złoto.\\nOczyść naszą domenę z odstępstwa.</color>",
+      "pl": "<color=#7d7d7d>Nie zniesiesz tych, którzy skrobać będą Złoto.\nOczyść naszą domenę z odstępstwa.</color>",
       "kr_sha256": "e6e8e5d6cf07899e5ea1c96b84240eacf39dd8b6ba99e54402a1477deabd1128",
       "en_sha256": "7c510949c659e90c3432552b94918c448439ac39510c2cca884dca03b8481526",
       "origin": "ai"
@@ -2533,7 +2533,7 @@
       "origin": "ai"
     },
     "dataList[key=D10421].texts[#13].text": {
-      "pl": "<color=#7d7d7d>Wygnasz odstępców...\\nZachowasz złoty odcień...\\nJesteś uświęcony boskim obowiązkiem ocieniania profanującego światła, strażniku wiecznego spoczynku...</color>",
+      "pl": "<color=#7d7d7d>Wygnasz odstępców...\nZachowasz złoty odcień...\nJesteś uświęcony boskim obowiązkiem ocieniania profanującego światła, strażniku wiecznego spoczynku...</color>",
       "kr_sha256": "1ec289f0c6a5a65e6b64bced0a4143907a86b8c7c69a38fa983dbe843706104c",
       "en_sha256": "57edcaa1de7e670d2a7cd2c7708f72467eb0619042863c81ed3737ab391e6371",
       "origin": "ai"
@@ -2707,7 +2707,7 @@
       "origin": "ai"
     },
     "dataList[key=D1042].texts[#5].text": {
-      "pl": "... Chyba źle usłyszałam.",
+      "pl": "…Co pan powiedział?",
       "kr_sha256": "2a928beecd036684006060a6ea5cb8688eda6fbae34cf96576978f23683ba434",
       "en_sha256": "27f87490e0cf6bea4079ab7d119b8a652ce0d35d255e46ec58db5c65f5b74e25",
       "origin": "ai"
@@ -4375,7 +4375,7 @@
       "origin": "ai"
     },
     "dataList[key=D1091].texts[#6].text": {
-      "pl": "Fantastyczna intuicja, Kierowniku Wykonawczy! Po raz kolejny uratowałeś dzień i zapobiegłeś niepotrzebnej stracie personelu.",
+      "pl": "Fantastyczna intuicja, Kierowniku! Po raz kolejny uratowałeś dzień i zapobiegłeś niepotrzebnej stracie personelu.",
       "kr_sha256": "6742edea130d075f5fa017d890a3a4544b607976d525efe73ff7dafcdbfff726",
       "en_sha256": "d79df4f727dcb288ee722617b05115defe0d74a9fbd8b9a0f1deab2b23bf3bfb",
       "origin": "ai"
@@ -4831,7 +4831,7 @@
       "origin": "ai"
     },
     "dataList[key=D1109].texts[#1].text": {
-      "pl": "Kierowniku Wykonawczy. Czy zdołacie ujrzeć obecne otoczenie Meursaulta? Zdowiadaję się, że obudziliście w sobie wysoce wygodną umiejętność, by wesprzeć bardziej niedołężnych członków naszego zespołu.",
+      "pl": "Kierowniku. Czy zdołacie ujrzeć obecne otoczenie Meursaulta? Zdowiadaję się, że obudziliście w sobie wysoce wygodną umiejętność, by wesprzeć bardziej niedołężnych członków naszego zespołu.",
       "kr_sha256": "962b8a0b9beb58fff31738f3a92b387f640cfd423312c49257fda97455e1451c",
       "en_sha256": "00cc08139d15c12f5f7783fb79c6da257085f4faeec301f43692201658594fbe",
       "origin": "ai"
@@ -5359,7 +5359,7 @@
       "origin": "ai"
     },
     "dataList[key=D1914].texts[#3].text": {
-      "pl": "Światy tworzące Grand Magasin Sisyphe to „Symboliczny” i „Cień”.",
+      "pl": "Światy tworzące Dom Towarowy Sisyphe to „Symboliczny” i „Cień”.",
       "kr_sha256": "5ccf08f3fb70e1bf45397a1d5e9cf1a66b22304ef7f26f56ef14447d21c360ed",
       "en_sha256": "3ee180aa85d59bd7993bd4496bf4426f35981ee89215f0dcebf60e4ab9e1d5b0",
       "origin": "ai"
@@ -6187,7 +6187,7 @@
       "origin": "ai"
     },
     "dataList[key=D1981].texts[#0].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -6199,7 +6199,7 @@
       "origin": "ai"
     },
     "dataList[key=D1982].texts[#0].speaker": {
-      "pl": "Mimoza",
+      "pl": "Mimosa",
       "kr_sha256": "eaec00bca9a444edda3dd4e1cc7c50b888c1f872bd43ae5719524571c051f411",
       "en_sha256": "7d09770e065e4a0da058a5dcb9428ee2e2f07011ce1adf915e195cfe0ecc47ab",
       "origin": "ai"
@@ -6325,7 +6325,7 @@
       "origin": "ai"
     },
     "dataList[key=DDS101].texts[#3].text": {
-      "pl": "(ulepszenie 1) — nazwa] Mm.",
+      "pl": "Mm.",
       "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
       "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95",
       "origin": "ai"

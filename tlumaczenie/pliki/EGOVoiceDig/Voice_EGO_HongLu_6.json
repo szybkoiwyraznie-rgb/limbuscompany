@@ -3,422 +3,352 @@
     "dataList[id=battle_awaken_20601_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20601_1].dlg": {
-      "pl": "Odwiedźmy świat cudów.",
+      "pl": "Zajrzyjmy do świata złudzeń.",
       "kr_sha256": "7e8b06088c199e3c49830fc767ae5ccb1f27aa4fe4258c50f09b683fa9a89f36",
-      "en_sha256": "31eb3349aa45e3f8f6f5233984d6d80b0e4088f59a2a56a4a54c2ebf1f0a79e8",
-      "origin": "ai"
+      "en_sha256": "31eb3349aa45e3f8f6f5233984d6d80b0e4088f59a2a56a4a54c2ebf1f0a79e8"
     },
     "dataList[id=battle_awaken_20601_2].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20601_2].dlg": {
-      "pl": "Oczyszczenie wszelkiej nietrwałości i obojętności może być niczym.\\nMimo to i tak rzucam się w ten świat zamętu.",
+      "pl": "Choćby i daremne było zmywać wszelką nietrwałość i obojętność…\nchętnie rzucę się w ten burzliwy świat.",
       "kr_sha256": "dff19431291f0b39f9d270ffe93196856fbd254e12a91da05d347cca0e73a47e",
-      "en_sha256": "39f1a2ec29e5d07d1d6dbc15b7acfe1d534b2d35e9d66d4fdd0053d503883d4a",
-      "origin": "ai"
+      "en_sha256": "39f1a2ec29e5d07d1d6dbc15b7acfe1d534b2d35e9d66d4fdd0053d503883d4a"
     },
     "dataList[id=battle_awaken_20602_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20602_1].dlg": {
-      "pl": "Związuję cię dokładnie na tyle.",
+      "pl": "Ścisnę cię tylko tyle, ile trzeba.",
       "kr_sha256": "32b78b7b7a498f61bba189d210aaa542b5d0b4e438dc5877162c6a8274f5b5d0",
-      "en_sha256": "7ce7c032f1c25a1d9d45f082d36ec10bd8e523e905fd2904a870a58214758b68",
-      "origin": "ai"
+      "en_sha256": "7ce7c032f1c25a1d9d45f082d36ec10bd8e523e905fd2904a870a58214758b68"
     },
     "dataList[id=battle_awaken_20603_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20603_1].dlg": {
-      "pl": "Aby przeskoczyć do następnego świata… Hurra! Ruszamy!",
+      "pl": "Żeby przejść do następnego świata… hop! O, tutaj!",
       "kr_sha256": "1bd35b0b6c758bc1349346ba1023ebc8dd4abb025040e9b313cf2460a220ed92",
-      "en_sha256": "85e9c85c0f87cd099488a6d74b4888caf12b89836422b76411272a2ec8566784",
-      "origin": "ai"
+      "en_sha256": "85e9c85c0f87cd099488a6d74b4888caf12b89836422b76411272a2ec8566784"
     },
     "dataList[id=battle_awaken_20604_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20604_1].dlg": {
-      "pl": "Tadaa~ Transformacja zakończona! Hah, mamy tu całą łódź!",
+      "pl": "No i proszę~ Przemiana zakończona! Hm, pełna ładownia!",
       "kr_sha256": "2724629a5730cab7a9f2983603eacaa6eac17dce25a2f042b76638f799626c65",
-      "en_sha256": "85166e0976b465ee26c822dbe826ee8d0716ac27ad05baa3265961395ba00cba",
-      "origin": "ai"
+      "en_sha256": "85166e0976b465ee26c822dbe826ee8d0716ac27ad05baa3265961395ba00cba"
     },
     "dataList[id=battle_awaken_20605_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20605_1].dlg": {
-      "pl": "Będzie szczypać~ Nie zejdzie, gdy już cię pokroję.",
+      "pl": "Będzie mocno szczypać~ Jak raz zatnie, to z rany już nie zejdzie.",
       "kr_sha256": "31178336ebb532d850f4cc6f9fd5d53abdc0485581cac4d5f6b9b4b19b65105a",
-      "en_sha256": "a5ad8ff82a414989de9be265382156601d13aaacec0c862a2cf04d1d31a1c33a",
-      "origin": "ai"
+      "en_sha256": "a5ad8ff82a414989de9be265382156601d13aaacec0c862a2cf04d1d31a1c33a"
     },
     "dataList[id=battle_awaken_20606_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20606_1].dlg": {
-      "pl": "Serce poruszone smutkiem pęka... właśnie tak.",
+      "pl": "Serce wstrząśnięte smutkiem pęka… o, tak.",
       "kr_sha256": "72558f8345100b5b765b2435be9eec5f6877840b98c9d9c7e6c00ded9ba703ba",
-      "en_sha256": "a1c58fba52ea5ef5c44aac10aa5a1eeabc9a5b1468d2899ab8f4b072ef18ee99",
-      "origin": "ai"
+      "en_sha256": "a1c58fba52ea5ef5c44aac10aa5a1eeabc9a5b1468d2899ab8f4b072ef18ee99"
     },
     "dataList[id=battle_awaken_20607_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20607_1].dlg": {
-      "pl": "Pobiegnij z nurtem i voilà~ Już cię mam!",
+      "pl": "Wystarczy pobiec z prądem~ No proszę, tu się schowałeś?",
       "kr_sha256": "5e2fac9669514aa5eae0a68a4c0c5d5c9d88d2cabcde5a84f97ccbb9b702af66",
-      "en_sha256": "64ea6fc32ab21fdffe0cb2c157cd8d2fb03ebe03aba825c424c89b3423a0ac05",
-      "origin": "ai"
+      "en_sha256": "64ea6fc32ab21fdffe0cb2c157cd8d2fb03ebe03aba825c424c89b3423a0ac05"
     },
     "dataList[id=battle_awaken_20608_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20608_1].dlg": {
-      "pl": "Z uroczystą łaską przyjmuję tę zasłużoną karę.",
+      "pl": "Z pokorą przyjmuję winę i karę, jaką słusznie wymierzasz memu ciału.",
       "kr_sha256": "f5c2d0f4d75e46a8a3bd926b687f05512a65cf8ee38ace6b94a3aace6c8f1f5f",
-      "en_sha256": "f3d02f913a343c5d7067a604aaccca641e56a308496d8a5f1b2a85bc7d98fe64",
-      "origin": "ai"
+      "en_sha256": "f3d02f913a343c5d7067a604aaccca641e56a308496d8a5f1b2a85bc7d98fe64"
     },
     "dataList[id=battle_awaken_20608_2].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20608_2].dlg": {
-      "pl": "Rozmyślaniem zaciemnię jasne niebiosa nade mną;\\npoświęceniem wyleję swoją cielesną krew na tę ziemię.",
+      "pl": "Zadumą przesłonię czyste niebo;\nofiarując to jedno ciało, wyleję na ziemię całą krew.",
       "kr_sha256": "cadcf0a6d9afc3d384adfe068fcf2322289c24457e5a26d9837756f2b8b340a9",
-      "en_sha256": "070bfef08417eeb2aa9c432b7cd92bfcf9a7068dbda0b3ac6d68bd88da254aec",
-      "origin": "ai"
+      "en_sha256": "070bfef08417eeb2aa9c432b7cd92bfcf9a7068dbda0b3ac6d68bd88da254aec"
     },
     "dataList[id=battle_awaken_20609_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20609_1].dlg": {
-      "pl": "Blady blask lampy rozlewa się po starannie złożonym papierze;\\nkreska pędzla z wiersza staje się loongiem na wyschłym kamieniu kałamarza.",
+      "pl": "Mdłe światło lampy rozlało się po starannie złożonym papierze;\njedna kreska wiersza została smokiem na pustym kamieniu do tuszu.",
       "kr_sha256": "6908928e414cdbbef5cf395230526fa13e52ad362ff6267d523596a89e029e49",
-      "en_sha256": "8fd2a7985794ad77d8a19bc4c85154a22a372006bbb8cdb51c93e674a926c6b7",
-      "origin": "ai"
+      "en_sha256": "8fd2a7985794ad77d8a19bc4c85154a22a372006bbb8cdb51c93e674a926c6b7"
     },
     "dataList[id=battle_awaken_20610_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20610_1].dlg": {
-      "pl": "Pewnego dnia i ty zaczniesz za nim tęsknić...\\nza światem, który był nasz. Ah—Aah—!",
+      "pl": "I ty kiedyś zatęsknisz.\nZa naszym światem. Aaa… Aaach…!",
       "kr_sha256": "0a38599b00da3935d56b8f74b2962733aca61d0c55f0f17af8c51c645795467b",
-      "en_sha256": "ed1a1e5904345024e4a219fe364798b1c116507a208d60c473015d8e4af27c5c",
-      "origin": "ai"
+      "en_sha256": "ed1a1e5904345024e4a219fe364798b1c116507a208d60c473015d8e4af27c5c"
     },
     "dataList[id=battle_awaken_20610_2].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20610_2].dlg": {
-      "pl": "Pewnego dnia i ty zaczniesz za nim tęsknić...\\nza światem, który był nasz.",
+      "pl": "I ty kiedyś zatęsknisz.\nZa naszym światem.",
       "kr_sha256": "f1155229a3c45ff5f43e9be7061bf32df24c80c87790287663722d2eeb1c4711",
-      "en_sha256": "86864317020183ec11db34205ec08dae74dd02a1a5367ebfcfd8a3fd55af2a72",
-      "origin": "ai"
+      "en_sha256": "86864317020183ec11db34205ec08dae74dd02a1a5367ebfcfd8a3fd55af2a72"
     },
     "dataList[id=battle_awaken_20610_3-01].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20610_3-01].dlg": {
-      "pl": "Aa—",
+      "pl": "Aaa…",
       "kr_sha256": "e755b0e15b71ed787f5276ff2b51d531bcef79bbd62a185119a5583f457e0bc6",
-      "en_sha256": "dba911f348f9797acfcf1e9cc6192cdc35f815758f4c22a9a45142ce66119b03",
-      "origin": "ai"
+      "en_sha256": "dba911f348f9797acfcf1e9cc6192cdc35f815758f4c22a9a45142ce66119b03"
     },
     "dataList[id=battle_awaken_20610_3].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20610_3].dlg": {
-      "pl": "Aa—",
+      "pl": "Aaa…",
       "kr_sha256": "e755b0e15b71ed787f5276ff2b51d531bcef79bbd62a185119a5583f457e0bc6",
-      "en_sha256": "dba911f348f9797acfcf1e9cc6192cdc35f815758f4c22a9a45142ce66119b03",
-      "origin": "ai"
+      "en_sha256": "dba911f348f9797acfcf1e9cc6192cdc35f815758f4c22a9a45142ce66119b03"
     },
     "dataList[id=battle_awaken_20610_4-01].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20610_4-01].dlg": {
-      "pl": "Aah—!",
+      "pl": "Aaach…!",
       "kr_sha256": "c539634e2b37cfefb101e8833c2e4f21b24043ee32872ccc47f34dafac9dda74",
-      "en_sha256": "2ec8f7a794a84bc6efcdc845dd5e44cd9b097a6aefcbdc61a1a2d390ada352ec",
-      "origin": "ai"
+      "en_sha256": "2ec8f7a794a84bc6efcdc845dd5e44cd9b097a6aefcbdc61a1a2d390ada352ec"
     },
     "dataList[id=battle_awaken_20610_4].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20610_4].dlg": {
-      "pl": "Aah—!",
+      "pl": "Aaach…!",
       "kr_sha256": "c539634e2b37cfefb101e8833c2e4f21b24043ee32872ccc47f34dafac9dda74",
-      "en_sha256": "2ec8f7a794a84bc6efcdc845dd5e44cd9b097a6aefcbdc61a1a2d390ada352ec",
-      "origin": "ai"
+      "en_sha256": "2ec8f7a794a84bc6efcdc845dd5e44cd9b097a6aefcbdc61a1a2d390ada352ec"
     },
     "dataList[id=battle_awaken_20611_1].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20611_1].dlg": {
-      "pl": "Ten miecz, naostrzony niedotrzymanymi przysięgami...\\n...musi znać żal głębszy niż jakikolwiek inny...\\n...gdy nie pozostał już nikt, by podzielić smutek.",
+      "pl": "Ten miecz, hartowany niedotrzymanymi przysięgami…\nzna chyba żal głębszy niż wszystko inne… bo nie został nikt, z kim dzieliłby smutek…",
       "kr_sha256": "a1397544a4b605b5e349cf7bbabe371eecba1b6b453385807d1170e3720b2571",
-      "en_sha256": "bf9b20bcc84daca7516c2e3c30166ed2a58198a736cf76ebb0531a064673b221",
-      "origin": "ai"
+      "en_sha256": "bf9b20bcc84daca7516c2e3c30166ed2a58198a736cf76ebb0531a064673b221"
     },
     "dataList[id=battle_awaken_20611_2].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20611_2].dlg": {
-      "pl": "Ten miecz, naostrzony niedotrzymanymi przysięgami...",
+      "pl": "Ten miecz, hartowany niedotrzymanymi przysięgami…",
       "kr_sha256": "b8c1f3d2d54c8a88abcd857e9832f3c4d45b48b3c3d61a1fbcd8e60e4d2c3bee",
-      "en_sha256": "f059bc59d65824cf466b0fc94d5ccc05744134499d1368ea3a198ccd767c6c32",
-      "origin": "ai"
+      "en_sha256": "f059bc59d65824cf466b0fc94d5ccc05744134499d1368ea3a198ccd767c6c32"
     },
     "dataList[id=battle_awaken_20611_3].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20611_3].dlg": {
-      "pl": "Musi znać żal głębszy niż jakikolwiek inny...",
+      "pl": "zna chyba żal głębszy niż wszystko inne…",
       "kr_sha256": "a98abcd2d422139d20d05d92166e98de014f088bba4323225018ba5c6c5762dd",
-      "en_sha256": "1e001b01ef14ed376c0352b18ddc3c169d55d8cb079be39a3906d692220f3c05",
-      "origin": "ai"
+      "en_sha256": "1e001b01ef14ed376c0352b18ddc3c169d55d8cb079be39a3906d692220f3c05"
     },
     "dataList[id=battle_awaken_20611_4].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20611_4].dlg": {
-      "pl": "Gdy nie pozostał już nikt, by podzielić smutek.",
+      "pl": "bo nie został nikt, z kim dzieliłby smutek…",
       "kr_sha256": "ba3583dbfd9f9bfe3dceb956d822b27789e9f9760d6d725c36d807cfe6db0647",
-      "en_sha256": "0089a39a543c70daf0777db9a767c4f0547ba723ee105acf4df9921c6842c79a",
-      "origin": "ai"
+      "en_sha256": "0089a39a543c70daf0777db9a767c4f0547ba723ee105acf4df9921c6842c79a"
     },
     "dataList[id=battle_awaken_20611_5].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20611_5].dlg": {
-      "pl": "Przyjmę na siebie ciężar twojego smutku...",
+      "pl": "Wezmę na siebie część twojego smutku…",
       "kr_sha256": "3dc84a626557fafa70439b4b1776221006568f8b87b90e679d0f1cfabfbddbcc",
-      "en_sha256": "a06a778bff56938ac4b482bd0b4f6c773db565e244155a87cb4dafb1b8039c1d",
-      "origin": "ai"
+      "en_sha256": "a06a778bff56938ac4b482bd0b4f6c773db565e244155a87cb4dafb1b8039c1d"
     },
     "dataList[id=battle_awaken_20611_6].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20611_6].dlg": {
-      "pl": "I zwiążę go tymi wytartymi przysięgami...",
+      "pl": "zwiążę go wytartymi przysięgami…",
       "kr_sha256": "3f0f602689cfa37a68fa327baaf416e701648cec06b41d457adf5ce04b0fcdba",
-      "en_sha256": "c8f49cd87c5d3f4a8143cfa07b734cdb3da1a63b3adceef66b422b7b8970b182",
-      "origin": "ai"
+      "en_sha256": "c8f49cd87c5d3f4a8143cfa07b734cdb3da1a63b3adceef66b422b7b8970b182"
     },
     "dataList[id=battle_awaken_20611_7].desc": {
       "pl": "Aktywacja E.G.O",
       "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
-      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
-      "origin": "ai"
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015"
     },
     "dataList[id=battle_awaken_20611_7].dlg": {
-      "pl": "Niech osiądzie w najgłębszych otchłaniach serca...",
+      "pl": "niech zatonie w najgłębszym zakątku serca…",
       "kr_sha256": "44ea364caa7598d8a366657bb5ac747f8ecdec2e19d892128644bee4d761bff0",
-      "en_sha256": "50e5631b36718408917594cf0f3e1fc09439056e8b59102f4994f456379b9c47",
-      "origin": "ai"
+      "en_sha256": "50e5631b36718408917594cf0f3e1fc09439056e8b59102f4994f456379b9c47"
     },
     "dataList[id=battle_erosion_20602_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20602_1].dlg": {
-      "pl": "Stęp w stęp, cłup… cłup…",
+      "pl": "Razem, stuk… stuk…",
       "kr_sha256": "f01f35d1d6ab0dcaba9fbac9bc6e5a21a51b93a59505892988502801b77ea9d0",
-      "en_sha256": "c79b6d77d81daee66151b6827c4acdccc19fdea51080315f3fe7c20bbb68ab2f",
-      "origin": "ai"
+      "en_sha256": "c79b6d77d81daee66151b6827c4acdccc19fdea51080315f3fe7c20bbb68ab2f"
     },
     "dataList[id=battle_erosion_20603_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20603_1].dlg": {
-      "pl": "Nic nie mówi… że muszę się tam znajdować… Heheh.",
+      "pl": "Przecież wcale… nie muszę tam być… Hi, hi.",
       "kr_sha256": "feea6f8298c0aafd74073192868ded7c4bb5c036bbb06a36fb3c587aeb6ef5ac",
-      "en_sha256": "e3a47d819b0cbec9d8af4f90b4cf4bf5ebd22c9fd5ee0f73302ca34e82719141",
-      "origin": "ai"
+      "en_sha256": "e3a47d819b0cbec9d8af4f90b4cf4bf5ebd22c9fd5ee0f73302ca34e82719141"
     },
     "dataList[id=battle_erosion_20604_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20604_1].dlg": {
-      "pl": "Mewy... Nie przestają krzyczeć i wrzeszczeć...!",
+      "pl": "Mewy… ciągle słyszę krzyk mew…!",
       "kr_sha256": "110ce502cc801553fd6a9aab758d518ee937a04f90acc321ec722e4451721c29",
-      "en_sha256": "734482ab49c2cb1dae55ad4afdfd716a8c74dcd419185c92465522fc0f4e2fb0",
-      "origin": "ai"
+      "en_sha256": "734482ab49c2cb1dae55ad4afdfd716a8c74dcd419185c92465522fc0f4e2fb0"
     },
     "dataList[id=battle_erosion_20605_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20605_1].dlg": {
-      "pl": "Brud gniazduje we mnie... by mógł się odradzać jako coś użytecznego.",
+      "pl": "Wchłonąć brud… i zrobić z niego użytek.",
       "kr_sha256": "656b150617618ae18c641e6791f6aabda98987775c5babb2a2ddf9d43fb0c690",
-      "en_sha256": "4cca97665d6c37f72a3b2b0356af81003bdccb57d3f86da54e111a8c8bebe003",
-      "origin": "ai"
+      "en_sha256": "4cca97665d6c37f72a3b2b0356af81003bdccb57d3f86da54e111a8c8bebe003"
     },
     "dataList[id=battle_erosion_20606_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20606_1].dlg": {
-      "pl": "Płacz ze mną... Płaćmy, aż nasze ciała pękną.",
+      "pl": "Płaczmy razem… aż ciała nam pękną.",
       "kr_sha256": "354c88b0f0e1d0f00e58368464149286c8c9e6aec56c585c96f6cb694fd97527",
-      "en_sha256": "ae316b9c3afdcfefade2a106b09eda9513f014d1c7621f064fc2e8bf5a86fec8",
-      "origin": "ai"
+      "en_sha256": "ae316b9c3afdcfefade2a106b09eda9513f014d1c7621f064fc2e8bf5a86fec8"
     },
     "dataList[id=battle_erosion_20607_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20607_1].dlg": {
-      "pl": "Hahah! Mam cię~! Tak dzieje się, gdy\\nnie znasz swojego miejsca i uciekasz, zbiegu.",
+      "pl": "Ha, ha! Mam cię~! Tak to się kończy,\ngdy ktoś nie zna swojego miejsca i ucieka.",
       "kr_sha256": "64e947d0207f9e7aafd2d9c9c9d380de886de6a199d8f8dd6d0ea942bb43cd7c",
-      "en_sha256": "de879e96e02ecb9a479e7394b49a3ccdd5caefdfec0fd51a6037e142767adcfa",
-      "origin": "ai"
+      "en_sha256": "de879e96e02ecb9a479e7394b49a3ccdd5caefdfec0fd51a6037e142767adcfa"
     },
     "dataList[id=battle_erosion_20608_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20608_1].dlg": {
-      "pl": "Niebiosa przemówiły: to splamione, plugawe ciało nie ma nieba, ku któremu mogłoby wzlecieć…\\nO, wszystkie złośliwe rzeczy tego świata, trwajcie tu ze mną na wieczność!",
+      "pl": "Skoro splugawione ciało nie ma nawet nieba, do którego mogłoby wstąpić…\nWszystko, co zwą złem! Pozostańmy razem na wieki!",
       "kr_sha256": "47d4a05a7a3b34edcfdac7b78fefb2cc0ce4cf7b1b774fb5b8e0f0b1b39d09fc",
-      "en_sha256": "57769828beab8ad3c5d820c19c023df88e217203ecebf194e16fab733a7df568",
-      "origin": "ai"
+      "en_sha256": "57769828beab8ad3c5d820c19c023df88e217203ecebf194e16fab733a7df568"
     },
     "dataList[id=battle_erosion_20609_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20609_1].dlg": {
-      "pl": "Jeden oddech zwala błękitne niebo;",
+      "pl": "Jeden oddech burzy błękitny nieboskłon.",
       "kr_sha256": "6c1601466b15e0c52241c0e92741e83acf96b19187ffbd7ecdb01e2adadf87ee",
-      "en_sha256": "61aa720b1c91bb68827766c31a2f1e5f80d1a95d3b5e1e6b1ccf4485b53aa4c0",
-      "origin": "ai"
+      "en_sha256": "61aa720b1c91bb68827766c31a2f1e5f80d1a95d3b5e1e6b1ccf4485b53aa4c0"
     },
     "dataList[id=battle_erosion_20609_2].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20609_2].dlg": {
-      "pl": "Zlany w jedno pogłos rozdzwoni dzwony zmierzchu!",
+      "pl": "Zlany w jedno pogłos niech uderzy w wieczorny dzwon!",
       "kr_sha256": "651fe2a72c58bbd70754e002240aa8ea811816654365092985a66b7f2c62e93c",
-      "en_sha256": "6971e592b15f63367f701e3aeaef776c8ce3818d7b2b7994d19cfd05b23fe30b",
-      "origin": "ai"
+      "en_sha256": "6971e592b15f63367f701e3aeaef776c8ce3818d7b2b7994d19cfd05b23fe30b"
     },
     "dataList[id=battle_erosion_20610_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20610_1].dlg": {
-      "pl": "Nie! Nie, nie! Trzymaj się ode mnie z daleka!\\nNie wyciągaj do mnie ręki!!",
+      "pl": "Nie! Nie! Nie! Nie zbliżaj się,\nnie wyciągaj do mnie ręki!!",
       "kr_sha256": "3a2e2ab028983580a2777c83b64672d76db1a66c5ccbc257399a94694becd5ca",
-      "en_sha256": "a7ed2edb5a856c2ae427e9652cca4ee2fa7b4c5f31189f44213e168167aec5eb",
-      "origin": "ai"
+      "en_sha256": "a7ed2edb5a856c2ae427e9652cca4ee2fa7b4c5f31189f44213e168167aec5eb"
     },
     "dataList[id=battle_erosion_20611_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
-      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
-      "origin": "ai"
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b"
     },
     "dataList[id=battle_erosion_20611_1].dlg": {
-      "pl": "Przysięgi, których nie dotrzymano... i wytarta duma...\\nNiech wszystkie skwierkną i zbledną.",
+      "pl": "Niedotrzymane przysięgi… i wytarta duma…\nniech zakrzepną i znikną.",
       "kr_sha256": "81e9ce4530c05206a22b5289a31877c3193eba8315ce59e70438de7e4e37161d",
-      "en_sha256": "a02700898f658fb9c35118d8320999af8e6629e90eb7438adfb11b741c8daabc",
-      "origin": "ai"
+      "en_sha256": "a02700898f658fb9c35118d8320999af8e6629e90eb7438adfb11b741c8daabc"
     }
   }
 }

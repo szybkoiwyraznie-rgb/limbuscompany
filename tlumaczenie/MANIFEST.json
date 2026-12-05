@@ -1,16 +1,16 @@
 {
   "format_version": 1,
-  "steam_buildid": null,
-  "zrodlo_localize": null,
-  "localize_kr_sha256": null,
-  "localize_en_sha256": null,
-  "translated_files": 1554,
-  "translated_addresses": 107717,
-  "human_addresses": 11934,
-  "ai_addresses": 95783,
-  "story_glossary_entries": 197,
-  "ai_story_glossary_entries": 0,
+  "steam_buildid": "27030324",
+  "zrodlo_localize": "zbieracz LCB_DANE_20261203_132402_eb9261.zip (build Steam 27030324, SHA-256 4d6c245d84cff501a46c687bb9e35da7a738ab56af25fb892e3fc0967005aa2b)",
+  "localize_kr_sha256": "e14db4ffc217d7e2c084e0a32eddabfcd34711135ec4be973149cc50531d14b3",
+  "localize_en_sha256": "74b61d7028648b8ebf3479be08b1936e1271b0d74888e8bfa260fa9136b946f0",
+  "translated_files": 1668,
+  "translated_addresses": 112212,
+  "human_addresses": 38221,
+  "ai_addresses": 73991,
+  "story_glossary_entries": 689,
+  "ai_story_glossary_entries": 414,
   "view_glossary_entries": 0,
   "ai_view_glossary_entries": 0,
-  "story_repeat_links": 413
+  "story_repeat_links": 532
 }

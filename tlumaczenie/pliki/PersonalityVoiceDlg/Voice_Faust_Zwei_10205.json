@@ -8,8 +8,7 @@
     "dataList[id=battle_break_10205_1].dlg": {
       "pl": "Ugh…",
       "kr_sha256": "2b72cf03f43852c71dbbeee106a23c7df1786039c4c682ccb6769046a90ee697",
-      "en_sha256": "47018c07a29d6b658259a3e555c1d653359142941cb8b7fc8335341523f60b99",
-      "origin": "ai"
+      "en_sha256": "47018c07a29d6b658259a3e555c1d653359142941cb8b7fc8335341523f60b99"
     },
     "dataList[id=battle_clear_10205_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_10205_1].dlg": {
-      "pl": "Zlecenie ochrony zrealizowane. Powrót do patrolu.",
+      "pl": "Zadanie ochrony wykonane. Wracajmy do patrolu.",
       "kr_sha256": "8f314fbf58d37bf5c4b71f86b851e4151369e74fc8cd64f81b3c6305562fa78a",
-      "en_sha256": "d691e4fd399e4f77b11d32a4e1495b3496d9194253b4891a4c529ea457fa4839",
-      "origin": "ai"
+      "en_sha256": "d691e4fd399e4f77b11d32a4e1495b3496d9194253b4891a4c529ea457fa4839"
     },
     "dataList[id=battle_clear_ex_10205_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,10 +26,9 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_10205_1].dlg": {
-      "pl": "Zajęliśmy się wszystkimi potencjalnymi kłopotami w tym terytorium. Zakończmy dzisiejszy patrol tutaj.",
+      "pl": "Wszystkie przewidywane problemy na tym terenie rozwiązane. Na dziś kończymy patrol.",
       "kr_sha256": "37b5446d07ab120f4f6e54eed7b59ce7fc4b49830ba88ddf13c5df06819578e1",
-      "en_sha256": "0e8aebb967e591fe630a8f547b347bee643b328a05a18dcd48010ee69c5b1fe3",
-      "origin": "ai"
+      "en_sha256": "0e8aebb967e591fe630a8f547b347bee643b328a05a18dcd48010ee69c5b1fe3"
     },
     "dataList[id=battle_dead_10205_1].desc": {
       "pl": "Własna śmierć",
@@ -39,10 +36,9 @@
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_dead_10205_1].dlg": {
-      "pl": "Nie martw… się. Moi koledzy… będą… chronić…",
+      "pl": "Proszę… się nie martwić. Inni… klienta…",
       "kr_sha256": "67dcc48f852ee55a77318da5099330ef7ed7e75c2de96f622c80fce1eed35c83",
-      "en_sha256": "3527643899aaa49f045b5434fcbc64e2f985cd0c4a94af6ee91463d87762a7f4",
-      "origin": "ai"
+      "en_sha256": "3527643899aaa49f045b5434fcbc64e2f985cd0c4a94af6ee91463d87762a7f4"
     },
     "dataList[id=battle_defeat_10205_1].desc": {
       "pl": "Porażka",
@@ -50,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10205_1].dlg": {
-      "pl": "Wszystko… w porządku. W Zwei są inne tarcze. Proszę przemyśleć decyzję o rozwiązaniu naszego kontraktu…",
+      "pl": "Nic… mi nie jest. Nie jestem jedyną tarczą Zwei. Co do rozwiązania umowy, proszę to jeszcze dobrze przemyśleć…",
       "kr_sha256": "26d2c56a0884d210a53718c9c214c43079c803f6dc8fe65dec196ae735003c03",
-      "en_sha256": "0e145757ec86c116cb2b3ac867ecf3056b9e0efd08e447cee58c8b7652d9b16b",
-      "origin": "ai"
+      "en_sha256": "0e145757ec86c116cb2b3ac867ecf3056b9e0efd08e447cee58c8b7652d9b16b"
     },
     "dataList[id=battle_endcommand_10205_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -61,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10205_1].dlg": {
-      "pl": "Przechodzę do ochrony.",
+      "pl": "Chronię.",
       "kr_sha256": "a4359baf9f6925a3fd41e83364a553bbfa831df2ee2c48468cff688ad6b41526",
-      "en_sha256": "a5e7f82064423f951bb79b8326918e0bd6bb64cf5fcfdfa24c340bd251eeee41",
-      "origin": "ai"
+      "en_sha256": "a5e7f82064423f951bb79b8326918e0bd6bb64cf5fcfdfa24c340bd251eeee41"
     },
     "dataList[id=battle_enemy_break_10205_1].desc": {
       "pl": "Przełamanie wroga",
@@ -72,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_10205_1].dlg": {
-      "pl": "Zostałeś unieruchomiony.",
+      "pl": "Raczej się nie ruszy.",
       "kr_sha256": "1e51c185436e07c069d848204e0cf10ee0a46d635bb081b9b490cd060c77b8c7",
-      "en_sha256": "6e0992a91a06fa691b5ab6b81a17c3dc2a97178e970eaa53d3afbf913ffa0a6e",
-      "origin": "ai"
+      "en_sha256": "6e0992a91a06fa691b5ab6b81a17c3dc2a97178e970eaa53d3afbf913ffa0a6e"
     },
     "dataList[id=battle_kill_10205_1].desc": {
       "pl": "Pokonanie wroga",
@@ -83,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10205_1].dlg": {
-      "pl": "Wrogowie wyeliminowani.",
+      "pl": "Wyeliminowano siły wroga.",
       "kr_sha256": "4a22705100e14874dfd86b0e0e91eb586e56836c68fb0f835c83731cea6c0d50",
-      "en_sha256": "6be9762baf8b78a9020e471ecdb42506505b958532d74034527224f8dd219bab",
-      "origin": "ai"
+      "en_sha256": "6be9762baf8b78a9020e471ecdb42506505b958532d74034527224f8dd219bab"
     },
     "dataList[id=battle_select_10205_1].desc": {
       "pl": "Wybór w walce",
@@ -94,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_10205_1].dlg": {
-      "pl": "Czy inne terytoria wymagają mej uwagi?",
+      "pl": "W innym sektorze też są problemy?",
       "kr_sha256": "86ac767be87c4585fdc98daafc1a4c892f813a4c42f1f78c95a69a7c56989e74",
-      "en_sha256": "954d4cdca365aa7d4fe3bb987795dd8b2e2af6fa3905c5fd80cfa9cdfb671a7e",
-      "origin": "ai"
+      "en_sha256": "954d4cdca365aa7d4fe3bb987795dd8b2e2af6fa3905c5fd80cfa9cdfb671a7e"
     },
     "dataList[id=battleentry_10205_1].desc": {
       "pl": "Wejście na etap",
@@ -105,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10205_1].dlg": {
-      "pl": "Otrzymano zlecenie ochrony.",
+      "pl": "Prośba o ochronę, odebrano.",
       "kr_sha256": "e910c88d56f6071811236150ca38eb0953acdb349344fbbf2c50428fcde2ff8b",
-      "en_sha256": "12cf9ce7730483b7fb61a84e60d56aa1b55822573f93265c3f7f22d5e83913d7",
-      "origin": "ai"
+      "en_sha256": "12cf9ce7730483b7fb61a84e60d56aa1b55822573f93265c3f7f22d5e83913d7"
     },
     "dataList[id=choice_fail_n_10205_1].desc": {
       "pl": "Nieudana próba",
@@ -116,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_10205_1].dlg": {
-      "pl": "To nie leżało w kompetencjach Faust.",
+      "pl": "Problem nie dla Faust, jak widać.",
       "kr_sha256": "e6e5d0d6bb1f75590de468fbe50771bb09fe1ca79260b8f2ac68067887f286e5",
-      "en_sha256": "bdd7fdafde1f1826e1c2608ace776cc0f913c0a51adebd2d60344c267d2c388e",
-      "origin": "ai"
+      "en_sha256": "bdd7fdafde1f1826e1c2608ace776cc0f913c0a51adebd2d60344c267d2c388e"
     },
     "dataList[id=choice_success_p_10205_2].desc": {
       "pl": "Udana próba",
@@ -127,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_10205_2].dlg": {
-      "pl": "Problem elementarny.",
+      "pl": "Takie problemy są proste.",
       "kr_sha256": "210d6a5e819879244e3ab61d844203330a05ab0d9a9a678e61b9250ce05c6e1b",
-      "en_sha256": "5615af25c9b0f649dd80f322419846a66aef2b41bdf5bd9075c3c52e32bb78b3",
-      "origin": "ai"
+      "en_sha256": "5615af25c9b0f649dd80f322419846a66aef2b41bdf5bd9075c3c52e32bb78b3"
     },
     "dataList[id=formation_10205_1].desc": {
       "pl": "Wybór do składu",
@@ -138,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_10205_1].dlg": {
-      "pl": "W pogotowiu.",
+      "pl": "Gotowa.",
       "kr_sha256": "e040f0203f5b4a60d8c83d863877a98aacb44d44dbf5b84dc22fe9cb07d8b422",
-      "en_sha256": "0b66343d8946d79ee939b914aa1bbe47cc790db30a40430e8409c8533782d7e0",
-      "origin": "ai"
+      "en_sha256": "0b66343d8946d79ee939b914aa1bbe47cc790db30a40430e8409c8533782d7e0"
     },
     "dataList[id=gacksung_10205_1].desc": {
       "pl": "Synchronizacja",
@@ -149,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_10205_1].dlg": {
-      "pl": "Tak, istotnie. To naturalne, że większe zobowiązania powierza się lepszym agentkom. Liczę na owocną współpracę.",
+      "pl": "Rozumiem. To słuszne, by osoba bardziej kompetentna odpowiadała za większy teren. Liczę na współpracę.",
       "kr_sha256": "e2668e193244921c9ea717a6f189dc9cd4045137218fcbf4840cafbec98c9dbf",
-      "en_sha256": "2a5ef654d2869b461a23d3ddd1874c58aa9ce6517f2005182353a1c8b0821872",
-      "origin": "ai"
+      "en_sha256": "2a5ef654d2869b461a23d3ddd1874c58aa9ce6517f2005182353a1c8b0821872"
     },
     "dataList[id=get_10205_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -160,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_10205_1].dlg": {
-      "pl": "Zlecenie przyjęte. To Faust. Wyruszam do lokalizacji chronionego celu.",
+      "pl": "Faust, odebrano. Udaję się tam, skąd przyszła prośba o ochronę.",
       "kr_sha256": "0b18de48cadf25c34a42895459fdfe93599cde2c48eabcd44d69d18ab2d6b355",
-      "en_sha256": "97160d72caf0f0d06930719ce9db7395f1c42ddae1c567c1e5f7edc1eaa21135",
-      "origin": "ai"
+      "en_sha256": "97160d72caf0f0d06930719ce9db7395f1c42ddae1c567c1e5f7edc1eaa21135"
     },
     "dataList[id=lobby_morning_10205_1].desc": {
       "pl": "Poranne powitanie",
@@ -171,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_10205_1].dlg": {
-      "pl": "Bezpieczny poranek. Jak zawsze zobowiązujemy się zapewnić bezpieczeństwo okolicznych terenów. Miłego dnia.",
+      "pl": "Bezpieczny poranek. Dziś również dołożymy wszelkich starań o bezpieczeństwo terenu. Miłego dnia.",
       "kr_sha256": "5be8399ef6a402e9623d482263649f1cc73db7b22b516255e0c18bb7230d359c",
-      "en_sha256": "b6f2bd86ea0c40267cc0fb21dbefba8fc4da641d3f6f2ba049ea7570c38f9125",
-      "origin": "ai"
+      "en_sha256": "b6f2bd86ea0c40267cc0fb21dbefba8fc4da641d3f6f2ba049ea7570c38f9125"
     },
     "dataList[id=lobby_night_10205_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -182,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_10205_1].dlg": {
-      "pl": "W porze nocnej… Proszę pozostawać w bliskiej odległości od Faust. Zawężone pole widzenia może opóźnić manewry ochronne.",
+      "pl": "Nocą… proszę w miarę możliwości trzymać się bliżej Faust. Pole widzenia się zawęża, więc ochrona może reagować wolniej niż za dnia.",
       "kr_sha256": "c5ddf3014ce3557849871ec77441ff2a4b3b0e8d7980e8118ed0f81840b51b22",
-      "en_sha256": "eef07a6226d4fb5afcf8f311efe83ed953b136395e8ee97b334609059dc569c3",
-      "origin": "ai"
+      "en_sha256": "eef07a6226d4fb5afcf8f311efe83ed953b136395e8ee97b334609059dc569c3"
     },
     "dataList[id=lobby_noon_10205_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -193,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_10205_1].dlg": {
-      "pl": "Melduję: podczas południowego patrolu nie wykryto żadnych nieprawidłowości. Ah… Nie ma potrzeby martwić się, czy spożyłyśmy posiłek. Podczas gdy Faust je, jej partnerka obsługuje patrol. O, i nie ma potrzeby martwić się o wspominaną partnerkę; Faust pracuje z wybitną jednostką z Sekcji 4. Faust pozostaje jednak nadrzędna.",
+      "pl": "Melduję, że południowy patrol również nie wykazał problemów. Ach… o posiłek nie trzeba się martwić. Kiedy Faust je, patrolem zajmuje się druga osoba z jej pary.\nAch, to również talent z Sekcji 4, więc nie ma powodu do obaw. Choć Faust jest lepsza.",
       "kr_sha256": "4e842f446194a595cd6afab975483bfb0a128bbaed0457e4acbf857e1f141028",
-      "en_sha256": "4fcfbfcc2e3aecd16e976a24e210020d41074508752e9ecaba3359755f1bf8c9",
-      "origin": "ai"
+      "en_sha256": "4fcfbfcc2e3aecd16e976a24e210020d41074508752e9ecaba3359755f1bf8c9"
     },
     "dataList[id=neglect_10205_1].desc": {
       "pl": "Bezczynność",
@@ -204,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_10205_1].dlg": {
-      "pl": "Jeśli nic więcej, chciałabym wyruszyć na następny zaplanowany patrol.",
+      "pl": "Jeśli nie ma szczególnej sprawy, wolałabym zająć się następnym patrolem z grafiku.",
       "kr_sha256": "599bdaa9cfbc4b1a4e694b6cafb211b831b51f6cec86c9f2bef8eeaaf6b5dc2a",
-      "en_sha256": "18cb3ffd99eee1254ab7dea86d7adaa9080deb8b61445952af5e8ae3b531c692",
-      "origin": "ai"
+      "en_sha256": "18cb3ffd99eee1254ab7dea86d7adaa9080deb8b61445952af5e8ae3b531c692"
     },
     "dataList[id=smalltalk_10205_1].desc": {
       "pl": "Rozmowa 1",
@@ -215,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10205_1].dlg": {
-      "pl": "Ochrona terytorium wymaga znaczących sił ludzkich, jak i indywidualnych zdolności, skoro personel musi być rozstawiony na całym obszarze kontraktu. Choć usługa jest kosztowna… dodatkowe bezpieczeństwo warte jest ceny.",
+      "pl": "Ochrona terenu wymaga wielu ludzi i umiejętności każdego z nich. Trzeba przecież obsadzić cały teren objęty umową.\nDlatego jest kosztowna… ale skuteczność możemy zagwarantować.",
       "kr_sha256": "2348c528ba1c9ec98e8d89185c70ce04f5e39fb42d567b6056febfd11353f1e9",
-      "en_sha256": "77b555bace6539eba7cf93bdbe542d0a908425de67fcc7fbb5519015c9a9327a",
-      "origin": "ai"
+      "en_sha256": "77b555bace6539eba7cf93bdbe542d0a908425de67fcc7fbb5519015c9a9327a"
     },
     "dataList[id=smalltalk_10205_2].desc": {
       "pl": "Rozmowa 2",
@@ -226,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_10205_2].dlg": {
-      "pl": "Przy kontraktach ochrony terytorium staramy się nosić cywilne ubrania. Lepiej skryć się na jawnym krajobrazie, by rozpoznać tych, którzy chcą skrzywdzić naszych klientów.",
+      "pl": "Przy ochronie terenu w miarę możliwości działamy w cywilnych ubraniach. Kto nie rzuca się w oczy, łatwiej wyłapie tych, którzy czyhają na chronionych.",
       "kr_sha256": "235effbcd5880c31843154bffea7a2e9a29aad1ebfd97aa5cc1d932f0579389a",
-      "en_sha256": "fb07baa7b546acb3944b2e8280989c8bf7ebcb30ec3a882944e81b6831f7babc",
-      "origin": "ai"
+      "en_sha256": "fb07baa7b546acb3944b2e8280989c8bf7ebcb30ec3a882944e81b6831f7babc"
     },
     "dataList[id=smalltalk_10205_3].desc": {
       "pl": "Rozmowa 3",
@@ -237,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_10205_3].dlg": {
-      "pl": "Nie wszyscy agenci Zwei przyjmują kontrakty ochrony terytorium. Oczywiście, ochrona terytorium nie jest też wyłącznym przeznaczeniem Sekcji 4.",
+      "pl": "Nie wszyscy w Zwei zajmują się ochroną terenu. Oczywiście nasza Sekcja 4 również nie zajmuje się wyłącznie nią.",
       "kr_sha256": "8d95c48c55b95aed1cebead0e627d398b1930fe1b85b71235935ff17dab5a926",
-      "en_sha256": "c355c702429803937376e0c2d1eab57ddcba153cff34bdfb6ee31071260a8b3a",
-      "origin": "ai"
+      "en_sha256": "c355c702429803937376e0c2d1eab57ddcba153cff34bdfb6ee31071260a8b3a"
     },
     "dataList[id=smalltalk_10205_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -248,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_10205_4].dlg": {
-      "pl": "Normalnie kontrakty te podpisuje się, gdy klient zleca ochronę kilku celów. Dlatego… często kończy nam się na bronieniu klientów przed wieloma zagrożeniami. I Faust także.",
+      "pl": "Zwykle tę umowę zawiera się, gdy chronionych osób jest wiele.\nTym samym… oczekuje się od nas ochrony klientów przed wieloma wrogami. Faust również.",
       "kr_sha256": "bb93349bf1dac9db01c2a79a298d0752256852e8fccc2d71a9c17c3e50f84fa8",
-      "en_sha256": "0f7ee6b191772046f658ff015ca90b6d2a5622d7773ed85f0448040ec9dd5f06",
-      "origin": "ai"
+      "en_sha256": "0f7ee6b191772046f658ff015ca90b6d2a5622d7773ed85f0448040ec9dd5f06"
     },
     "dataList[id=smalltalk_10205_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -259,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_10205_5].dlg": {
-      "pl": "Czy moja praca jest wyczerpująca, pytasz? Takie szczegóły nie wchodzą w zakres moich rozważań. Faust rozważa wyłącznie bezpieczeństwo chronionych przez siebie celów.",
+      "pl": "Pyta pan, czy ta praca jest ciężka? Nie zastanawiałam się nad tym specjalnie. Faust myśli wyłącznie o bezpieczeństwie chronionych.",
       "kr_sha256": "1c7fe24c36af98c39006ba474d6f51109adde6a7be91b9e6be877f60a81f2bd5",
-      "en_sha256": "dbf79d35d8dbcf7a6b8f655ccc142f6501509e9b02ae311db8f98efa8a7bca3d",
-      "origin": "ai"
+      "en_sha256": "dbf79d35d8dbcf7a6b8f655ccc142f6501509e9b02ae311db8f98efa8a7bca3d"
     }
   }
 }

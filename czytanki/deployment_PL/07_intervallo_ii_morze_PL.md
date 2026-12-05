@@ -1,54 +1,54 @@
 # Limbus Company — Intervallo II: M.O.R.Z.E. — deploymenty misji
 
-Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami). Dane celowo powtarzają się między etapami. „poz.” = poziom jednostki w etapie; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Walki z Anomaliami bez przypisanego etapu (lochy) → sekcja „Spotkania z Anomalią”.
+Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — fale przeciwników, a pod nimi pełne karty (statystyki, opis, umiejętności z mocami monet, pasywki; Anomalie z częściami i punktami wyboru) tylko tych jednostek, które w tej części pojawiają się po raz pierwszy; przy kolejnych spotkaniach — odsyłacz. „poz.” = poziom jednostki; „(wsparcie)” = jednostka towarzysząca; „×N” = liczba sztuk. Wartości bazowe z StaticData. Etapy-lochy: wszystkie walki z mapy lochu (zwykłe, trudne, z Anomaliami, bossowie) wg pięter i sektorów. Walki z Anomaliami spoza map lochów → sekcja „Spotkania z Anomalią”.
 
 ## Część: Część `91-4`
 
 ### Etap 2 · Złomowisko na Mieliznach
 
-- **Fala 1:** Ostry Krab ×1 (poz. 35); Kolczasty Krab ×1 (poz. 35); Twardy Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Ostry śmieciokrab ×1 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35); Twardy śmieciokrab ×1 (poz. 35); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie)
 
-#### Ostry Krab
+#### Ostry śmieciokrab
 
-*Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×12 w 4 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                          |
+| HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                     |
+| Progi przełamania | 35% / 0%                                                                                                                                                                   |
+| Typ paniki        | Przytłoczenie                                                                                                                                                              |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -56,51 +56,51 @@ Dla każdego etapu: fale przeciwników, a pod nimi pełne karty (statystyki, opi
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Kolczasty Krab
+#### Kolczasty śmieciokrab
 
-*Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×13 w 4 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                          |
+| HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                     |
+| Progi przełamania | 35% / 0%                                                                                                                                                                   |
+| Typ paniki        | Przytłoczenie                                                                                                                                                              |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -108,51 +108,51 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Twardy Krab
+#### Twardy śmieciokrab
 
-*Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×15 w 5 spotkaniach (poz. 35) · też jako wsparcie.*
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                          |
+| HP                | 49 (+1,45 za poziom)                                                                                                                                                       |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Sloty akcji       | start: 1/2/2 · maks. 3                                                                                                                                                     |
+| Progi przełamania | 35% / 0%                                                                                                                                                                   |
+| Typ paniki        | Przytłoczenie                                                                                                                                                              |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -160,267 +160,63 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ### Etap 3 · Złomokraby?
 
-- **Fala 1:** Ostry Krab ×2 (poz. 35); Twardy Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Ostry Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Ostry śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×1 (poz. 35); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie)
 
-#### Ostry Krab
-
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Twardy Krab
-
-*Wystąpienia: ×3 (poz. 35) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+*Opis przy wcześniejszym spotkaniu: Ostry śmieciokrab, Twardy śmieciokrab.*
 
 ### Etap 5 · Czas Zbierać Złom!
 
-- **Fala 1:** Ostry Krab ×2 (poz. 35); Twardy Krab ×1 (poz. 35); Twardy Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Krab z Pociskami ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Ostry śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×1 (poz. 35); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Śmieciokrab-kanonier ×1 (poz. 35) (wsparcie)
 
-#### Ostry Krab
+*Opis przy wcześniejszym spotkaniu: Ostry śmieciokrab, Twardy śmieciokrab.*
 
-*Wystąpienia: ×2 (poz. 35).*
+#### Śmieciokrab-kanonier
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Twardy Krab
-
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                |
+| HP                | 137 (+3,23 za poziom)                                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                                              |
+| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                           |
+| Progi przełamania | 35% / 0%                                                                                                                                                         |
+| Typ paniki        | Przytłoczenie                                                                                                                                                    |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Walnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Walenie (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    2 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Wystrzał krabowych flaków!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    3 |
 
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Krab z Pociskami
-
-*Wystąpienia: ×1 (poz. 35) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                  |
-| HP                 | 137 (+3,23 za poziom)                                                                                                                              |
-| Szybkość           | 2–4                                                                                                                                                |
-| Sloty akcji        | start: 2/2/2 · maks. 3                                                                                                                             |
-| Progi oszołomienia | 35% / 0%                                                                                                                                           |
-| Typ paniki         | Przytłoczenie                                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Bęc (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Bęc Bęc Bęc (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      2 |    2 |
-
-##### Umiejętność: Ostrzał Krabiem!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +8 |      1 |    3 |
-
-##### Umiejętność: GUOH!
+##### Umiejętność: KŁOO!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -428,381 +224,75 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ### Etap 7 · Siatkówka… Plażowa?
 
-- **Fala 1:** Ostry Krab ×2 (poz. 35); Kolczasty Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Ostry Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Ostry śmieciokrab ×2 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie)
 
-#### Ostry Krab
-
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Kolczasty Krab
-
-*Wystąpienia: ×3 (poz. 35) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+*Opis przy wcześniejszym spotkaniu: Ostry śmieciokrab, Kolczasty śmieciokrab.*
 
 ### Etap 8 · Rozłam
 
-- **Fala 1:** Kolczasty Krab ×2 (poz. 35); Twardy Krab ×2 (poz. 35); Kolczasty Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Kolczasty śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×2 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie)
 
-#### Kolczasty Krab
-
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Twardy Krab
-
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+*Opis przy wcześniejszym spotkaniu: Kolczasty śmieciokrab, Twardy śmieciokrab.*
 
 ### Etap 9 · Czas Zbierać Złom…
 
-- **Fala 1:** Kolczasty Krab ×2 (poz. 35); Twardy Krab ×2 (poz. 35); Kolczasty Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Krab z Bagnetem ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Kolczasty śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×2 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Śmieciokrab z działobagnetem ×1 (poz. 35) (wsparcie)
 
-#### Kolczasty Krab
+*Opis przy wcześniejszym spotkaniu: Kolczasty śmieciokrab, Twardy śmieciokrab.*
 
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
+#### Śmieciokrab z działobagnetem
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 35) · też jako wsparcie.*
 
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Twardy Krab
-
-*Wystąpienia: ×2 (poz. 35).*
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                         |
-| HP                 | 49 (+1,45 za poziom)                                                                                                                                      |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Sloty akcji        | start: 1/2/2 · maks. 3                                                                                                                                    |
-| Progi oszołomienia | 35% / 0%                                                                                                                                                  |
-| Typ paniki         | Przytłoczenie                                                                                                                                             |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | 2                                                                                                                                                                |
+| HP                | 137 (+3,23 za poziom)                                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                                              |
+| Sloty akcji       | start: 2/2/2 · maks. 3                                                                                                                                           |
+| Progi przełamania | 35% / 0%                                                                                                                                                         |
+| Typ paniki        | Przytłoczenie                                                                                                                                                    |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Zwykły Wróg
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Walnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Walenie (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +3 |      2 |    2 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Wślizg skorupą!!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Wystrzał ze starej skorupy
 
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |        +10 |      1 |    5 |
 
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Krab z Bagnetem
-
-*Wystąpienia: ×1 (poz. 35) · też jako wsparcie.*
-
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | 2                                                                                                                                                  |
-| HP                 | 137 (+3,23 za poziom)                                                                                                                              |
-| Szybkość           | 2–4                                                                                                                                                |
-| Sloty akcji        | start: 2/2/2 · maks. 3                                                                                                                             |
-| Progi oszołomienia | 35% / 0%                                                                                                                                           |
-| Typ paniki         | Przytłoczenie                                                                                                                                      |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Zwykły Wróg
-
-##### Umiejętność: Bęc (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bęc Bęc Bęc (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +3 |      2 |    2 |
-
-##### Umiejętność: Pancerne Tarany!!!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Strzał Wylinki
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |        +10 |      1 |    5 |
-
-##### Umiejętność: GUOH!
+##### Umiejętność: KŁOO!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -810,27 +300,27 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Molted Shell Shot** — na początku walki: zyskuje 1 Molted Shell Shot
+- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Pocisk ze starej skorupy
 
 ### Etap 11 · Ostatnia Część
 
-- **Fala 1:** Krab z Pociskami ×1 (poz. 35); Ostry Krab ×1 (poz. 35); Twardy Krab ×2 (poz. 35); Ostry Krab ×1 (poz. 35)
-- **Fala 2:** Krab z Bagnetem ×1 (poz. 35); Ostry Krab ×1 (poz. 35); Kolczasty Krab ×2 (poz. 35); Ostry Krab ×1 (poz. 35)
-- **Fala 3:** King Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35); Kolczasty Krab ×1 (poz. 35); Twardy Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Krab z Pociskami ×1 (poz. 35) (wsparcie); Krab z Bagnetem ×1 (poz. 35) (wsparcie)
+- **Fala 1:** Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
+- **Fala 2:** Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
+- **Fala 3:** Król śmieciokrabów ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Twardy śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35) (wsparcie); Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35) (wsparcie)
 
-#### Krab z Pociskami
+#### Śmieciokrab-kanonier (wariant 2)
 
-*Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -838,41 +328,41 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                  |
-| HP                 | 120 (+2,15 za poziom)                                                                                                                              |
-| Szybkość           | 2–4                                                                                                                                                |
-| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                     |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                          |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                |
+| HP                | 120 (+2,15 za poziom)                                                                                                                                            |
+| Szybkość          | 2–4                                                                                                                                                              |
+| Progi przełamania | 40% / 15% / 0%                                                                                                                                                   |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Bęc (×3)
+##### Umiejętność: Walnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Bęc Bęc Bęc (×2)
+##### Umiejętność: Walenie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      2 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +3 |      2 |    2 |
 
-##### Umiejętność: Ostrzał Krabiem!
+##### Umiejętność: Wystrzał krabowych flaków!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +8 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +8 |      1 |    3 |
 
-##### Umiejętność: GUOH!
+##### Umiejętność: KŁOO!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -880,20 +370,20 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Ostry Krab
+#### Ostry śmieciokrab (wariant 2)
 
-*Wystąpienia: ×6 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×12 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -901,41 +391,41 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 40 (+1 za poziom)                                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 45% / 20% / 0%                                                                                                                                                             |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -943,20 +433,20 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Twardy Krab
+#### Twardy śmieciokrab (wariant 2)
 
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -964,41 +454,41 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 40 (+1 za poziom)                                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 45% / 20% / 0%                                                                                                                                                             |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1006,20 +496,20 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### Krab z Bagnetem
+#### Śmieciokrab z działobagnetem (wariant 2)
 
-*Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×4 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 5                     |
 | HP          | 120 (+2,15 za poziom) |
 | Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1027,47 +517,47 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                   |
-| HP                 | 120 (+2,15 za poziom)                                                                                                                               |
-| Szybkość           | 2–4                                                                                                                                                 |
-| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                           |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                 |
+| HP                | 120 (+2,15 za poziom)                                                                                                                                             |
+| Szybkość          | 2–4                                                                                                                                                               |
+| Progi przełamania | 40% / 15% / 0%                                                                                                                                                    |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,5 (Słaba); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Bęc (×3)
+##### Umiejętność: Walnięcie (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +5 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +5 |      1 |    1 |
 
-##### Umiejętność: Bęc Bęc Bęc (×2)
+##### Umiejętność: Walenie (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +3 |      2 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |         +3 |      2 |    2 |
 
-##### Umiejętność: Pancerne Tarany!!!
+##### Umiejętność: Wślizg skorupą!!!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          6 |         +4 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          6 |         +4 |      1 |    1 |
 
-##### Umiejętność: Strzał Wylinki
+##### Umiejętność: Wystrzał ze starej skorupy
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |        +10 |      1 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          6 |        +10 |      1 |    5 |
 
-##### Umiejętność: GUOH!
+##### Umiejętność: KŁOO!
 
 | Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
@@ -1075,21 +565,21 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Molted Shell Shot** — na początku walki: zyskuje 1 Molted Shell Shot
+- **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Pocisk ze starej skorupy
 
-#### Kolczasty Krab
+#### Kolczasty śmieciokrab (wariant 2)
 
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
+*Wystąpienia w tej części: ×8 w 2 spotkaniach (poz. 35) · też jako wsparcie.*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 5                     |
 | HP          | 40 (+1 za poziom)     |
 | Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1097,41 +587,41 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Tułów
 
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                                          |
+| HP                | 40 (+1 za poziom)                                                                                                                                                          |
+| Szybkość          | 1–4                                                                                                                                                                        |
+| Progi przełamania | 45% / 20% / 0%                                                                                                                                                             |
+| Odporności        | Cięcie ×0,75; Przebicie ×2; Żądza ×0,75 (Odporna); Lenistwo ×1,5 (Słaba); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Gwah (×3)
+##### Umiejętność: Kłak (×3)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          2 |         +2 |      2 |    1 |
 
-##### Umiejętność: Pancerne Tarany! (×2)
+##### Umiejętność: Wślizg skorupą! (×2)
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Przebicie |          3 |         +6 |      1 |    1 |
 
-##### Umiejętność: Gwaaah!
+##### Umiejętność: Kłaaak!
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          4 |         +7 |      1 |    2 |
 
-##### Umiejętność: Pustelnik
+##### Umiejętność: Krabi unik
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1139,20 +629,20 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-#### King Krab
+#### Król śmieciokrabów
 
-*Wystąpienia: ×1 (poz. 35).*
+*Wystąpienia w tej części: ×2 w 2 spotkaniach (poz. 35).*
 
 | Parametr    | Wartość               |
 | ----------- | --------------------- |
 | Poziom      | 5                     |
 | HP          | 220 (+9,5 za poziom)  |
 | Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
+| Odporności  | wszystkie ×1 (Zwykła) |
 
 *Opis:* Główne Ciało
 
@@ -1160,65 +650,65 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ##### Głowa
 
-| Parametr           | Wartość                                                                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                         |
-| HP                 | 178 (+5,12 za poziom)                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                       |
-| Progi oszołomienia | 20% / 0%                                                                                                                                  |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,5 (Ineff.); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                                  |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                        |
+| HP                | 178 (+5,12 za poziom)                                                                                                                                    |
+| Szybkość          | 2–4                                                                                                                                                      |
+| Progi przełamania | 20% / 0%                                                                                                                                                 |
+| Odporności        | Cięcie ×0,5; Przebicie ×2; Żądza ×0,5 (Nieskut.); Lenistwo ×1,2; Obżar. ×0,75 (Odporna); Przygnębienie ×1,2; Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
 ##### Muszla
 
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 51 (+1,46 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 30% / 0%                                                                                                                  |
-| Odporności         | Cięcie ×0,5; Obuch ×2; Żądza ×0,5 (Ineff.); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
+| Parametr          | Wartość                                                                                                                                            |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poziom            | —                                                                                                                                                  |
+| HP                | 51 (+1,46 za poziom)                                                                                                                               |
+| Szybkość          | 2–4                                                                                                                                                |
+| Progi przełamania | 60% / 30% / 0%                                                                                                                                     |
+| Odporności        | Cięcie ×0,5; Uderzenie ×2; Żądza ×0,5 (Nieskut.); Obżar. ×0,75 (Odporna); Przygnębienie ×2 (Zabójcza); Szaleń. ×2 (Zabójcza); Trwoga ×2 (Zabójcza) |
 
 *Opis:* Część
 
-##### Umiejętność: Brutalne Walicie
+##### Umiejętność: Bezładne walenie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          3 |         +2 |      3 |    1 |
 
-##### Umiejętność: Mocne! Bicie
+##### Umiejętność: Mocno! Walnąć
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +7 |      1 |    3 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Żądza  | Przebicie |          5 |         +7 |      1 |    3 |
 
-##### Umiejętność: Pienienie
+##### Umiejętność: Piana z pyska
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          3 |         +4 |      2 |    5 |
 
-##### Umiejętność: Atak Pancerzem!!!
+##### Umiejętność: Atak skorupą!!!
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |        +10 |      1 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |        +10 |      1 |    5 |
 
-##### Umiejętność: Krabia Balanga
+##### Umiejętność: Krabowa zadyma
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |        +11 |      1 |    5 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Obżar. | Uderzenie |          5 |        +11 |      1 |    5 |
 
-##### Umiejętność: Pancerz z Piany
+##### Umiejętność: Pancerz z piany
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
 
-##### Umiejętność: Pancerz z Piany
+##### Umiejętność: Pancerz z piany
 
 | Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
@@ -1226,425 +716,16 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 **Pasywki:**
 
-- **Emergency Nutrient Supply** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
+- **Awaryjne uzupełnienie składników** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
 na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi, odnawia muszlę.
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, Umiejętności Brutal Pummelling, Powerful! Pummel i Foaming wskazują innego sojusznika z najniższym aktualnym HP.
+- **Krab krabowi wilkiem** — przy mniej niż 70% HP, Umiejętności „Bezładne walenie”, „Mocno! Walnąć” i „Foaming” wskazują innego sojusznika z najniższym aktualnym HP.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
 ### Etap 12 · Polowanie na Króla Złomokrabów
 
-- **Fala 1:** Krab z Pociskami ×1 (poz. 35); Ostry Krab ×1 (poz. 35); Twardy Krab ×2 (poz. 35); Ostry Krab ×1 (poz. 35)
-- **Fala 2:** Krab z Bagnetem ×1 (poz. 35); Ostry Krab ×1 (poz. 35); Kolczasty Krab ×2 (poz. 35); Ostry Krab ×1 (poz. 35)
-- **Fala 3:** King Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35); Kolczasty Krab ×1 (poz. 35); Twardy Krab ×1 (poz. 35); Ostry Krab ×1 (poz. 35) (wsparcie); Kolczasty Krab ×1 (poz. 35) (wsparcie); Twardy Krab ×1 (poz. 35) (wsparcie); Krab z Pociskami ×1 (poz. 35) (wsparcie); Krab z Bagnetem ×1 (poz. 35) (wsparcie)
-
-#### Krab z Pociskami
-
-*Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 120 (+2,15 za poziom) |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                            |
-| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                  |
-| HP                 | 120 (+2,15 za poziom)                                                                                                                              |
-| Szybkość           | 2–4                                                                                                                                                |
-| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                     |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Bęc (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Bęc Bęc Bęc (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +3 |      2 |    2 |
-
-##### Umiejętność: Ostrzał Krabiem!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +8 |      1 |    3 |
-
-##### Umiejętność: GUOH!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          2 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Ostry Krab
-
-*Wystąpienia: ×6 (poz. 35) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 40 (+1 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Cięcie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Twardy Krab
-
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 40 (+1 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### Krab z Bagnetem
-
-*Wystąpienia: ×2 (poz. 35) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 120 (+2,15 za poziom) |
-| Sloty akcji | start: 2 · maks. 2    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                             |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                   |
-| HP                 | 120 (+2,15 za poziom)                                                                                                                               |
-| Szybkość           | 2–4                                                                                                                                                 |
-| Progi oszołomienia | 40% / 15% / 0%                                                                                                                                      |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,5 (Weak); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Bęc (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +5 |      1 |    1 |
-
-##### Umiejętność: Bęc Bęc Bęc (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |         +3 |      2 |    2 |
-
-##### Umiejętność: Pancerne Tarany!!!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          6 |         +4 |      1 |    1 |
-
-##### Umiejętność: Strzał Wylinki
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          6 |        +10 |      1 |    5 |
-
-##### Umiejętność: GUOH!
-
-| Poz. | Grzech | Typ            | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | obrona: kontra |          2 |         +1 |      3 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-- **Molted Shell Shot** — na początku walki: zyskuje 1 Molted Shell Shot
-
-#### Kolczasty Krab
-
-*Wystąpienia: ×4 (poz. 35) · też jako wsparcie.*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 40 (+1 za poziom)     |
-| Sloty akcji | start: 1 · maks. 1    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Tułów
-
-| Parametr           | Wartość                                                                                                                                                   |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                                         |
-| HP                 | 40 (+1 za poziom)                                                                                                                                         |
-| Szybkość           | 1–4                                                                                                                                                       |
-| Progi oszołomienia | 45% / 20% / 0%                                                                                                                                            |
-| Odporności         | Cięcie ×0,75; Kłucie ×2; Żądza ×0,75 (Endured); Lenistwo ×1,5 (Weak); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Gwah (×3)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          2 |         +2 |      2 |    1 |
-
-##### Umiejętność: Pancerne Tarany! (×2)
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Kłucie |          3 |         +6 |      1 |    1 |
-
-##### Umiejętność: Gwaaah!
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          4 |         +7 |      1 |    2 |
-
-##### Umiejętność: Pustelnik
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          4 |         +6 |      1 |    1 |
-
-**Pasywki:**
-
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, wskazuje innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
-
-#### King Krab
-
-*Wystąpienia: ×1 (poz. 35).*
-
-| Parametr    | Wartość               |
-| ----------- | --------------------- |
-| Poziom      | 5                     |
-| HP          | 220 (+9,5 za poziom)  |
-| Sloty akcji | start: 5 · maks. 5    |
-| Odporności  | wszystkie ×1 (Normal) |
-
-*Opis:* Główne Ciało
-
-**Części (anatomia):**
-
-##### Głowa
-
-| Parametr           | Wartość                                                                                                                                   |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                                         |
-| HP                 | 178 (+5,12 za poziom)                                                                                                                     |
-| Szybkość           | 2–4                                                                                                                                       |
-| Progi oszołomienia | 20% / 0%                                                                                                                                  |
-| Odporności         | Cięcie ×0,5; Kłucie ×2; Żądza ×0,5 (Ineff.); Lenistwo ×1,2; Obżar. ×0,75 (Endured); Posępność ×1,2; Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Muszla
-
-| Parametr           | Wartość                                                                                                                         |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| Poziom             | —                                                                                                                               |
-| HP                 | 51 (+1,46 za poziom)                                                                                                            |
-| Szybkość           | 2–4                                                                                                                             |
-| Progi oszołomienia | 60% / 30% / 0%                                                                                                                  |
-| Odporności         | Cięcie ×0,5; Obuch ×2; Żądza ×0,5 (Ineff.); Obżar. ×0,75 (Endured); Posępność ×2 (Fatal); Szaleń. ×2 (Fatal); Trwoga ×2 (Fatal) |
-
-*Opis:* Część
-
-##### Umiejętność: Brutalne Walicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          3 |         +2 |      3 |    1 |
-
-##### Umiejętność: Mocne! Bicie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Żądza  | Kłucie |          5 |         +7 |      1 |    3 |
-
-##### Umiejętność: Pienienie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          3 |         +4 |      2 |    5 |
-
-##### Umiejętność: Atak Pancerzem!!!
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |        +10 |      1 |    5 |
-
-##### Umiejętność: Krabia Balanga
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Obżar. | Obuch |          5 |        +11 |      1 |    5 |
-
-##### Umiejętność: Pancerz z Piany
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
-
-##### Umiejętność: Pancerz z Piany
-
-| Poz. | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
-|    1 | Neutral | obrona: blok |          5 |        +10 |      1 |    1 |
-
-**Pasywki:**
-
-- **Emergency Nutrient Supply** — gdy ta jednostka zabije swojego sojusznika, przywraca HP równe 5% Maks. HP.
-na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi, odnawia muszlę.
-- **A Crab-eat-crab World** — przy mniej niż 70% HP, Umiejętności Brutal Pummelling, Powerful! Pummel i Foaming wskazują innego sojusznika z najniższym aktualnym HP.
-atakując sojusznika, przywraca HP równe zadanym obrażeniom.
-zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
+- **Fala 1:** Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
+- **Fala 2:** Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
+- **Fala 3:** Król śmieciokrabów ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Twardy śmieciokrab (wariant 2) ×1 (poz. 35) (wsparcie); Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35) (wsparcie); Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35) (wsparcie)
+
+*Opis przy wcześniejszym spotkaniu: Śmieciokrab-kanonier (wariant 2), Ostry śmieciokrab (wariant 2), Twardy śmieciokrab (wariant 2), Śmieciokrab z działobagnetem (wariant 2), Kolczasty śmieciokrab (wariant 2), Król śmieciokrabów.*

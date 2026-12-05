@@ -1,97 +1,97 @@
 {
   "entries": {
     "dataList[id=100001].openCondition": {
-      "pl": "Ukończ Kolej Załamania — Linia 1",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linia 1",
       "kr_sha256": "4e3de3817e1f65797ce370cf78d92e42db234157507ddb926b91d06820077c3f",
       "en_sha256": "0ca1cfa29322450f6ead73e03c7d0a0ef03de7834044d771d377926d530f6425",
       "origin": "ai"
     },
     "dataList[id=100001].relatedChapterText": {
-      "pl": "Kolej Załamania — Linia 1",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 1",
       "kr_sha256": "4862cefe96bb3ab227cf282bf050e9a062e026678ff1175bfb9c045c09e41283",
       "en_sha256": "fc6559b377fb3efbe9af2a7bb183cbac85ebd2e277014496fe15d60e54c16fe2",
       "origin": "ai"
     },
     "dataList[id=100002].openCondition": {
-      "pl": "Ukończ Kolej Załamania — Linia 2",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linia 2",
       "kr_sha256": "cb863fdd976339c6710f9abee066ecbeff93ad8f28522e0ac351c68e32bff37a",
       "en_sha256": "2ccb34e7c3ed1832c29603d93c1308ef392a7e656a3683f366399d796a30e3ad",
       "origin": "ai"
     },
     "dataList[id=100002].relatedChapterText": {
-      "pl": "Kolej Załamania — Linia 2",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 2",
       "kr_sha256": "fe166b29f5584f5fd48655367d93c499a1ea2cb416e63eda0a258c9a25ff9d90",
       "en_sha256": "f781033a8b9d23e0b5dafc5d395cba8ea472ef2af3a244fa139711969653a8d0",
       "origin": "ai"
     },
     "dataList[id=100003].openCondition": {
-      "pl": "Ukończ Kolej Załamania — Linia 3",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linia 3",
       "kr_sha256": "bbab068e1a090b54d5185448ecde4e96a51bd08104856a75f41d3468191f97e4",
       "en_sha256": "0cfead7f993c30e1bb9a24e887b31c75e2133c65692dbcb9a2c5f6b92c333245",
       "origin": "ai"
     },
     "dataList[id=100003].relatedChapterText": {
-      "pl": "Kolej Załamania — Linia 3",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 3",
       "kr_sha256": "56505a448d9469638905a56ef8e9f8b942d92b352face9e5def2e2af3e4ea5ed",
       "en_sha256": "d42de9d014b36386c214137b9f5c9d797b5116d320c3349a056bc31fa07a5df0",
       "origin": "ai"
     },
     "dataList[id=100004].openCondition": {
-      "pl": "Ukończ Kolej Załamania — Linia 4",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linia 4",
       "kr_sha256": "c262fe6e2c89d4f1df33032c329da670054d7fac7e9be2958651f8a1de95d1ca",
       "en_sha256": "02fb04cb4a4f35e9878e26e487bae32e359a7516e7b5b3d7fe28f9c2fb02972c",
       "origin": "ai"
     },
     "dataList[id=100004].relatedChapterText": {
-      "pl": "Kolej Załamania — Linia 4",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 4",
       "kr_sha256": "bf23fd1d917e107310abd6ae9c17fdbc634c94e0a2d3ad6920975d953641057e",
       "en_sha256": "25abf018ca4ac4ccabfe71630311690c5a5a23459af90717e421382986c862f0",
       "origin": "ai"
     },
     "dataList[id=100005].openCondition": {
-      "pl": "Ukończ Kolej Załamania — Linia 5",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linia 5",
       "kr_sha256": "8030692d6a9334c3159f0abc1972b706406f9f9dc64ecf74025289234d792e97",
       "en_sha256": "eff914f3de0a7a4d34561ba7882581997e96d34ec938d9f76b7ae0cc7ef9a4c1",
       "origin": "ai"
     },
     "dataList[id=100005].relatedChapterText": {
-      "pl": "Kolej Załamania — Linia 5",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 5",
       "kr_sha256": "62395b517aa07164241e2400310b78dab7577572c333aab811a223468eb9446c",
       "en_sha256": "402d7938b9e10049b4b294b8191f72ae7eb6666d627b5ba89fd8732d6d04da98",
       "origin": "ai"
     },
     "dataList[id=100006].openCondition": {
-      "pl": "Ukończ Kolej Załamania — Linia 6",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linia 6",
       "kr_sha256": "06b824666e113712c04b79550039052b7ab292b3c9209d723fc80ebecc0a16d8",
       "en_sha256": "1daee5ebc7619f74da56730bff30a5b6cfda3971fee5914c11e8d27ea8765794",
       "origin": "ai"
     },
     "dataList[id=100006].relatedChapterText": {
-      "pl": "Kolej Załamania — Linia 6",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 6",
       "kr_sha256": "9d61694c1af04e4d0a22b943ea0411f2e4b60655860de7983538934583ade7cf",
       "en_sha256": "971885eb4213fac9128387ebcdefcbedd45b4559b94e66bd0ceac26bdb154a87",
       "origin": "ai"
     },
     "dataList[id=101001].openCondition": {
-      "pl": "Ukończ Kolej Załamania — Linia 1 BokGak",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linia 1 BokGak",
       "kr_sha256": "dfcd43be776475f75f24b10f9fa5142f84507cc694cff489bf180edc1fcd7160",
       "en_sha256": "3b3adbb6f680618cb5034e3a46d5c7f178688b5825021a7370cd1d98145980d5",
       "origin": "ai"
     },
     "dataList[id=101001].relatedChapterText": {
-      "pl": "Kolej Załamania — Linia 1 BokGak",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 1 BokGak",
       "kr_sha256": "ab0a19c8b37516a7ba047f776b340f205bd5ab1bd20b0aeeba8580ff056eb167",
       "en_sha256": "be815f833493eb213220265685e40388cb4408da3b02369a3a0bb6c0dc02cc23",
       "origin": "ai"
     },
     "dataList[id=101002].openCondition": {
-      "pl": "Ukończ Kolej Załamania — Linia 2 BokGak",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linia 2 BokGak",
       "kr_sha256": "198e81bb5d5b8367f44398e51fee9c73cad6b44daec360b1c5db7a1793cb5cbd",
       "en_sha256": "aa3fbbcc8bdaecae8832137badaaa81252416a2df6536896a4d7606c02e82ae9",
       "origin": "ai"
     },
     "dataList[id=101002].relatedChapterText": {
-      "pl": "Kolej Załamania — Linia 2 BokGak",
+      "pl": "Lustrzana Kolej Refrakcyjna — Linia 2 BokGak",
       "kr_sha256": "23a147ba33fc065616db98d7998d9ab0322312e29b7b6ccfbae53590ab498aba",
       "en_sha256": "fd3f163c068f4288266497c3c49b25f928b5ff4105a07ad97a6fa3069310a036",
       "origin": "ai"
@@ -247,13 +247,13 @@
       "origin": "ai"
     },
     "dataList[id=9103].openCondition": {
-      "pl": "Ukończ Piekielny Kurczak",
+      "pl": "Ukończ Hell’s Chicken",
       "kr_sha256": "7781e360454f8e25c7411c65bd75e09d51f10c12b9a5db01ea0217cc81d3d712",
       "en_sha256": "cae0589968608a7019ccb41d03521460c045c8ac543cab737ba2039d409d4938",
       "origin": "ai"
     },
     "dataList[id=9103].relatedChapterText": {
-      "pl": "Piekielny Kurczak",
+      "pl": "Hell’s Chicken",
       "kr_sha256": "e1db8d4ca1f3bb4bea17bc3b65f6099f7a4d3996a27ae8e4ab61a6e41d068674",
       "en_sha256": "c1fc0b633108c3c9cf396b0c65d9fc696aecdb7139851cd1b12ece1babdfb808",
       "origin": "ai"
@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=9107].openCondition": {
-      "pl": "Ukończ Oddam Ciało, by Złamać Ich Kości",
+      "pl": "Ukończ Poświęcić ciało, by zmiażdżyć kości",
       "kr_sha256": "314038dc2b9a6fef37b7878321ec98f92eb11202054e4695a42cdbcb08e2ae4c",
       "en_sha256": "5946d6557b17742e00372155e3f765793cce102f01145dbc5a159160d518cc58",
       "origin": "ai"
     },
     "dataList[id=9107].relatedChapterText": {
-      "pl": "Oddam Ciało, by Złamać Ich Kości",
+      "pl": "Poświęcić ciało, by zmiażdżyć kości",
       "kr_sha256": "9509ec09eb2b43783f11239f2ca90599d3658ab19069fb09a3ca4b93231cb723",
       "en_sha256": "c720dfea4335cbf0876933d387d947209aeb83862fd66e0f451e965431a88374",
       "origin": "ai"
@@ -319,25 +319,25 @@
       "origin": "ai"
     },
     "dataList[id=9109].openCondition": {
-      "pl": "Ukończ Czas Zabijania Czasu",
+      "pl": "Ukończ Czas zabijania czasu",
       "kr_sha256": "32a31b899be375746d3a2c8870eb783a9310e2b074efa74e46a3b316f63013ab",
       "en_sha256": "fced2247ad98a99856ab15cf39b7903f09d7d322307abeb3731a7f54a435cce4",
       "origin": "ai"
     },
     "dataList[id=9109].relatedChapterText": {
-      "pl": "Czas Zabijania Czasu",
+      "pl": "Czas zabijania czasu",
       "kr_sha256": "c69542103a65b1ae48bbc11729f9d1fe743394e73df134c756cca95aeb4e4ed0",
       "en_sha256": "4f6bb38b5d15b5696ef94bc157228a44c4e1f9b13f394949b1eeab46e961ae3a",
       "origin": "ai"
     },
     "dataList[id=9110].openCondition": {
-      "pl": "Ukończ Morderstwo w Ekspresie WARP",
+      "pl": "Ukończ Morderstwo w Warp Expressie",
       "kr_sha256": "3cb3331231b52fc49222db56a98524fd8bcc35c3306457c62e09c53b75e15cb6",
       "en_sha256": "7a443aff28248d7cbc0d6d221362d67b47f9d5191d0c2f6f3782ca19cd1671d7",
       "origin": "ai"
     },
     "dataList[id=9110].relatedChapterText": {
-      "pl": "Morderstwo w Ekspresie WARP",
+      "pl": "Morderstwo w Warp Expressie",
       "kr_sha256": "318990182fc982c44a6bba37ac09862e88c03d83d0e7cbf3fcc7c238e20814ca",
       "en_sha256": "3b0ffebe3a4479ed6d080e22cfdd588937949981eebddfef7079bf342adf51a4",
       "origin": "ai"
@@ -367,25 +367,25 @@
       "origin": "ai"
     },
     "dataList[id=9114].openCondition": {
-      "pl": "Ukończ Okresowe Badania LCB",
+      "pl": "Ukończ Okresowe badania LCB",
       "kr_sha256": "c3e885302b9fbdcf22081e50ae0155b60a528855ca6ba796b623381db4e80846",
       "en_sha256": "a77b62373328fdda13a618db64623c9e7f3b1d89aaeeb08114058816b4056429",
       "origin": "ai"
     },
     "dataList[id=9114].relatedChapterText": {
-      "pl": "Okresowe Badania LCB",
+      "pl": "Okresowe badania LCB",
       "kr_sha256": "65c5e58a8bd7a86fe398040bee99a7add09898b4b1b363a24746832ccc2c98d6",
       "en_sha256": "5a1f00b1efc7ac94c8e8c40a3ba4610ee90675355389d7025457fdcaf18b741a",
       "origin": "ai"
     },
     "dataList[id=9116].openCondition": {
-      "pl": "Ukończ Nocne Sprzątanie",
+      "pl": "Ukończ Nocne zamiatanie",
       "kr_sha256": "66f099b13b09a9d0eca24a85df95e5624fd89973d739ded3a767c8872be8f23c",
       "en_sha256": "93c5b3d1f7c41d790b1dae0177dd9be8cac28da7f077da5fbaac7755d6ba3120",
       "origin": "ai"
     },
     "dataList[id=9116].relatedChapterText": {
-      "pl": "Nocne Sprzątanie",
+      "pl": "Nocne zamiatanie",
       "kr_sha256": "0e5d3b316cc6023f3e65d07f618dd0b16950d03736e7c5c88382863bde671114",
       "en_sha256": "0f36a2f9ac9610687d75510e61862a902fab0ae6e8260394e567b107a7d7b9d9",
       "origin": "ai"
@@ -403,13 +403,13 @@
       "origin": "ai"
     },
     "dataList[id=9119].openCondition": {
-      "pl": "Ukończ Wiosenny Szlif",
+      "pl": "Ukończ Wiosenne szlify",
       "kr_sha256": "890c1f9582ab3701abb90d504932ba9b6417b9b55d0d4ecebe2f0ee17b09ed26",
       "en_sha256": "9e208466fbb26678aef2ba8a4481077ec7ab851602fe81d3426739efb620eff2",
       "origin": "ai"
     },
     "dataList[id=9119].relatedChapterText": {
-      "pl": "Wiosenny Szlif",
+      "pl": "Wiosenne szlify",
       "kr_sha256": "6752961b28158e5ae4597a751f56155788f1bbb4bbc35d15401c371d23dd20f0",
       "en_sha256": "f67d2577b913960a2f6a63f1557db66fc048cea270a266f4d964a9f0c39cb129",
       "origin": "ai"
@@ -427,19 +427,19 @@
       "origin": "ai"
     },
     "dataList[id=912520].openCondition": {
-      "pl": "Ukończ Walkę Projekcyjną][ąnjyckejorP ęklaW — Splatanie Pasm (Normalny)",
+      "pl": "Ukończ Bój odbić][ćibdo jóB — Splatanie nici (Normalny)",
       "kr_sha256": "e723e17877e09dcc954b7aefc888c70c354976a556ca3d2e84ca166cd08467a6",
       "en_sha256": "a203b47f7ebd0c545c6908209a98fe5830daa9d3d76b863e3459c1d34ae13006",
       "origin": "ai"
     },
     "dataList[id=912521].openCondition": {
-      "pl": "Ukończ Walkę Projekcyjną][ąnjyckejorP ęklaW — Splatanie Pasm (Trudny)",
+      "pl": "Ukończ Bój odbić][ćibdo jóB — Splatanie nici (Trudny)",
       "kr_sha256": "94bd6632873f633d2d53c694d6b0568e52846911aaa6ffc570b61e8d05dda7b2",
       "en_sha256": "8cf8f4599c451e2ba4da5e13a2c218d337708a6184ebb1c6318a0d8dee2df7c4",
       "origin": "ai"
     },
     "dataList[id=9125].openCondition": {
-      "pl": "Ukończ Splatanie Pasm",
+      "pl": "Ukończ Splatanie nici",
       "kr_sha256": "8af398abfbfe82128a8c23fee19da6ab34bb0389d421c8f035e509471d99ef60",
       "en_sha256": "04eae65ccee1800ac0736994eb2cebe516fdec32ea3f0ad88ea976777f6b3975",
       "origin": "ai"
@@ -451,25 +451,25 @@
       "origin": "ai"
     },
     "dataList[id=9125].relatedChapterText": {
-      "pl": "Splatanie Pasm",
+      "pl": "Splatanie nici",
       "kr_sha256": "3833f728fb44196fc3a13162c0d6fd08614bf7c7a193876fad0340a66795992b",
       "en_sha256": "262b8fedec51286669b3f159f0ca7f508059b66280e63eb1a496384f38050b36",
       "origin": "ai"
     },
     "dataList[id=912620].openCondition": {
-      "pl": "Ukończ Walkę Projekcyjną][ąnjyckejorP ęklaW — Nocne Sprzątanie BokGak (Normalny)",
+      "pl": "Ukończ Bój odbić][ćibdo jóB — Nocne zamiatanie BokGak (Normalny)",
       "kr_sha256": "ef68385f18245ecf9833d36016e15b37ac9f684552d51fc70e0cbb30d679a78d",
       "en_sha256": "76dbf54b625383c35413825699d38e35288c33f45fee1716f22ae2b243d12230",
       "origin": "ai"
     },
     "dataList[id=912621].openCondition": {
-      "pl": "Ukończ Walkę Projekcyjną][ąnjyckejorP ęklaW — Nocne Sprzątanie BokGak (Trudny)",
+      "pl": "Ukończ Bój odbić][ćibdo jóB — Nocne zamiatanie BokGak (Trudny)",
       "kr_sha256": "b02fa194dcf5b285b9d66253b0ef1b430d0b1d4d8b409760eed753c55e4342d9",
       "en_sha256": "27d08f3facf753ef5c7d7eb2ff4b5f52279e1547da32e422917b7706c1621438",
       "origin": "ai"
     },
     "dataList[id=9126].openCondition": {
-      "pl": "Ukończ Nocne Sprzątanie BokGak",
+      "pl": "Ukończ Nocne zamiatanie BokGak",
       "kr_sha256": "64e0ad44da0b90418d1e413a1461c9d2092006650219a7c6ff89b968141ed8a9",
       "en_sha256": "2ee1d67605a6a852dc9f7135e90b7db55b584ceb4141f97f7273c1bf20100ea6",
       "origin": "ai"
@@ -481,37 +481,37 @@
       "origin": "ai"
     },
     "dataList[id=9126].relatedChapterText": {
-      "pl": "Nocne Sprzątanie BokGak",
+      "pl": "Nocne zamiatanie BokGak",
       "kr_sha256": "aa8b7ae3b04835bc3a63539ffdf7b570f8f46618af28c0cf7635ed39decaa8eb",
       "en_sha256": "bdb10e10b3a806369f31ac52a1fec2441bc70c07185b453d5809c2a0dbc94c8a",
       "origin": "ai"
     },
     "dataList[id=912720].openCondition": {
-      "pl": "Ukończ Walkę Projekcyjną][ąnjyckejorP ęklaW — Pamięć Doświadczenia (Normalny)",
+      "pl": "Ukończ Bój odbić][ćibdo jóB — Pamięć doświadczeń (Normalny)",
       "kr_sha256": "de55f6df7f884cc51c56a980e4c64ddb3861cf431d64c257fbb6e5286cbd3301",
       "en_sha256": "83e21d18d733a0aa958abad5c05be67152997cb8b928990cdd7a88a0c3c552ef",
       "origin": "ai"
     },
     "dataList[id=912721].openCondition": {
-      "pl": "Ukończ Walkę Projekcyjną][ąnjyckejorP ęklaW — Pamięć Doświadczenia (Trudny)",
+      "pl": "Ukończ Bój odbić][ćibdo jóB — Pamięć doświadczeń (Trudny)",
       "kr_sha256": "43c90e37a35b7a1517bb18c44a3a899baa2f949df71915b22afc0e6a9999f2c3",
       "en_sha256": "44ab935d33fee1cb500e6c71723ac5541bec57dc6b282302c7d4ae9d8d8de449",
       "origin": "ai"
     },
     "dataList[id=912722].openCondition": {
-      "pl": "Ukończ Walkę Projekcyjną][ąnjyckejorP ęklaW — Chachihu (Normalny)",
+      "pl": "Ukończ Bój odbić][ćibdo jóB — Chachihu (Normalny)",
       "kr_sha256": "4014752a063fce239476cbec157eb943bb7dbff2b4b384162a12aa32ce792be0",
       "en_sha256": "5e5c443a25a9e1d773a0002894ec206cca59f8ebc5ea6d43dc99dc24e08b260d",
       "origin": "ai"
     },
     "dataList[id=912723].openCondition": {
-      "pl": "Ukończ Walkę Projekcyjną][ąnjyckejorP ęklaW — Chachihu (Trudny)",
+      "pl": "Ukończ Bój odbić][ćibdo jóB — Chachihu (Trudny)",
       "kr_sha256": "a7ada658d6772958903ed8f035da9a8f840328a4253f7054b4f0ff6297755ff8",
       "en_sha256": "c15f301c7b142886f0939c685e5b72b36905f9a5af3251c8debfe66b6d50d749",
       "origin": "ai"
     },
     "dataList[id=9127].openCondition": {
-      "pl": "Ukończ Pamięć Doświadczenia",
+      "pl": "Ukończ Pamięć doświadczeń",
       "kr_sha256": "5908f2109467823dea0a95c15fe0fb744792cebdfb56a87eab12de1a7ff8f1b3",
       "en_sha256": "4e1f5d6ec1422f4099fed96d546aa8bbfc82197b34ac93e28aa2061a7b412b39",
       "origin": "ai"
@@ -523,7 +523,7 @@
       "origin": "ai"
     },
     "dataList[id=9127].relatedChapterText": {
-      "pl": "Pamięć Doświadczenia",
+      "pl": "Pamięć doświadczeń",
       "kr_sha256": "f9eb86699cc3a3ef89e3845d4f72b1be96dcd5b68ad7cad3f55e08ab7a938439",
       "en_sha256": "9c7cf3d4194cada8e7293e15fea03daca222d9e843c9e158aaf19e1e0dd44db4",
       "origin": "ai"

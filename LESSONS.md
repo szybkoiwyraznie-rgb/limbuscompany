@@ -140,3 +140,35 @@ Nowe lekcje z tego projektu dopisuj na końcu, z datą i odnośnikiem do wpisu w
     1:1; redo takich decyzji: PRIORYTET-1 i P84-REDO w `SLOWNIK_TERMINOW.md`.
     Kanony rodzin bierz z `local/krmap.json` i już przetłumaczonych plików,
     zamiast wymyślać na nowo; niespójne warianty notuj w SŁOWNIKU do ujednolicenia.
+
+32. **Jedna droga zapisu do magazynu — inaczej nikt go nie odtworzy.** (LCB,
+    2026-11-30, E-086.) Fala 4 zapisywała `tlumaczenie/` doraźnymi skryptami
+    `local/pipeline/*_apply.py`: 60 687 wpisów AI bez żadnej zwrotki, `null` w
+    manifeście, dosłowne `\n` zamiast łamań w 2 828 tekstach, dwie tabele
+    StaticData spoza manifestu. Każdy przekład (AI i Tłumacza) wchodzi tylko
+    jako zwrotka w `zwrotki/` + wpis w `REJESTR.json` przez
+    `tools/import_zwrotki.py`; magazyn to pochodna, którą CI odtwarza bajt w
+    bajt (`rebuild_store.py --check`). Poprawka = nowa zwrotka korygująca
+    (`Knn`), nie edycja plików. Tak samo `index/`: tylko `import_data.py`.
+    Gdy dwa źródła mówią o tym samym (etykiety kwestii AI vs Tłumacza), kanon
+    Tłumacza wygrywa także w tekstach, których Tłumacz jeszcze nie dotknął.
+
+33. **Korekta terminów = reguła z zakresem, nie „znajdź i zamień”.** (LCB,
+    2026-11-30, E-090.) Glosariusz Tłumacza zmienił kilkanaście terminów
+    obecnych w ~5 000 tekstach AI (Oszołomienie → Przełamanie, Posępność →
+    Przygnębienie…). Każda reguła w `tools/korekta_ai.py` działa tylko, gdy KR
+    (lub EN) zawiera odpowiedni termin źródłowy, ma listę wyjątków (nazwy
+    własne: „Posępny Jęk”, 어지러운 „Oszołomiony Strażnik”) i dotyka wyłącznie
+    `origin: ai`; wynik to zwrotka `Knn`, przeglądana próbką różnic przed
+    rejestracją. Ślepa zamiana dała „Lustrzanej Lustrzanej Kolei” i „ze
+    Grzeszników” — oba wyłapane w próbce. Przy okazji: etykiety pakietu
+    („— opis] ”) przeciekły do gry w 1 670 tekstach — eksport/rekonstrukcja
+    musi zdejmować znaczniki struktury, a test powinien ich szukać w magazynie.
+
+34. **Poprawkę zgłoszenia z gry weryfikuj w rodzinie, którą pokazuje zrzut.**
+    (LCB, 2026-11-30, E-094.) Zgłoszenie „nadmiarowy „ w dymkach bitewnych”
+    poprawiono w E-038 w `BattleSpeechBubbleDlg`. W grze ten sam objaw
+    wyświetlali komentatorzy z `BattleAnnouncerDlg` (805 kwestii), więc
+    właściciel zgłosił go ponownie. Najpierw znajdź w magazynie dokładny
+    tekst ze zrzutu, potem przeskanuj objaw we wszystkich rodzinach dialogów,
+    a nie tylko w tej, którą sugeruje nazwa.

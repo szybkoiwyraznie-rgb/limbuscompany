@@ -2,7 +2,7 @@
 
 *rok 984-12 · T Corp. · Dystrykt 20*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 18 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 12 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -46,9 +46,9 @@ Don Quixote and Rodya, the two Sinners guaranteed to draw the full attention of 
 **Don Quixote:** W-well, there may be those who seek to interview us after reading this very article, mayhaps...?
 **Ishmael:** Yeah, I'm sure they'll have a grand old time looking for 'wandering bystanders' for an interview. Very descriptive.
 We were standing there for a good moment in a big group, chattering about the article... when someone slowly but smoothly walked between us.
-**Class 2 Collection Staff** (*T Corp.*): Excuse me. Are you Limbus Company employees, by any chance?
+**Poborca 2. klasy** (*T Corp.*): Excuse me. Are you Limbus Company employees, by any chance?
 **Gregor:** ... You fellas are...?
-**Class 2 Collection Staff:** I'm sure you are already aware of the reason for our visit.
+**Poborca 2. klasy:** I'm sure you are already aware of the reason for our visit.
 **Don Quixote:** Ooho! I welcome thee here! Long and hard have I awaited thy arrival!
 **Don Quixote:** Now, now! From whence shall we begin?
 **Rodion:** Woah, is she actually here to interview us?
@@ -56,12 +56,12 @@ We were standing there for a good moment in a big group, chattering about the ar
 **Faust:** I was not told that any... interview... would be taking place...
 **Rodion:** My, where'd Verg go at a time like this~? Now, where'd I put that leftover hair gel from Heath's makeover...?
 **Don Quixote:** Ahem, ahem... Thou may commence.
-**Class 2 Collection Staff:** Alright, then...
+**Poborca 2. klasy:** Alright, then...
 **Don Quixote & T Corp. Staff** (*LCB & T Corp.*): Verily, I shan’t rightly take aaalllll the credit for what we have accomplished there! Will you be making your tax payment in installments?
-**Class 2 Collection Staff:** Hm?
+**Poborca 2. klasy:** Hm?
 **Don Quixote:** Huh?
 Okay, we're clearly not on the same page here...
-**Class 2 Collection Staff:** We are Tax Collectors from T Corp.'s Time Collections Agency, currently on a mission to collect your overdue Time Tax.
+**Poborca 2. klasy:** We are Tax Collectors from T Corp.'s Time Collections Agency, currently on a mission to collect your overdue Time Tax.
 **Yi Sang:** Those ilks are never bringers of good tidings, indeed...
 **Ishmael:** Wait, Time Tax...? No, that doesn't make any sense...
 **Ishmael:** We already paid our Time Tax in full when we went through the T Corp. Nest immigration process. Vergilius said—
@@ -91,14 +91,14 @@ Heathcliff muttered, gesturing toward Sinclair and Hong Lu with his chin.
 **Sinclair:** Mmm... if it'll help pay for the Time Tax, then sure...
 **Hong Lu:** Oh, maybe? I didn't pack much when I left, though...
 **Gregor:** Well, let's hear the damage. How much 'Time Tax' do we owe ya?
-**Class 2 Collection Staff:** ... Khm.
-**Class 2 Collection Staff:** Currently, you are...
-**Class 2 Collection Staff:** ... 10,040,000,000 Ahn behind in Time Tax payments.
+**Poborca 2. klasy:** ... Khm.
+**Poborca 2. klasy:** Currently, you are...
+**Poborca 2. klasy:** ... 10,040,000,000 Ahn behind in Time Tax payments.
 **Dante:** WHAT?!
 **Rodion:** Ah, ha ha ha... Did my hearing get worse or something? I heard uh, a ten... a forty... and the rest just kinda flew right over my head?
 **Hong Lu:** For that much money... Oh, we might have to make a brief stop at my place first!
 **Sinclair:** What other options do we have, if we don't... I mean, if we can't pay the tax?
-**Class 2 Collection Staff:** 'Can't pay the tax' is not an option. Your only options are the following: make your payment with time or money. With interest, of course.
+**Poborca 2. klasy:** 'Can't pay the tax' is not an option. Your only options are the following: make your payment with time or money. With interest, of course.
 **Gregor:** What the hell does 'making payment with time' even mean...?
 Now that I think about it... I remember someone talking about 'paying with time' before. I never really cared to find out what exactly they meant, though...
 **Dante:** Yi Sang? Heathcliff? Know anything about this...?
@@ -109,14 +109,14 @@ Now that I think about it... I remember someone talking about 'paying with time'
 **Dante:** Well, then...
 With their not-so-helpful answers, my mind immediately began to wander toward Faust, who I hoped would know something more about this than the two of them. And that's when Outis suddenly and defiantly stood between us and the Collectors.
 **Outis:** This is completely unreasonable. What kind of shoddy calculation led to this nonsensical figure?
-**Class 2 Collection Staff:** Tax calculations in T Corp. are always exceptionally reasonable.
-**Class 2 Collection Staff:** The clock's ticking. Would I be correct to assume that you lack both the capability and the will to make your fair payments?
+**Poborca 2. klasy:** Tax calculations in T Corp. are always exceptionally reasonable.
+**Poborca 2. klasy:** The clock's ticking. Would I be correct to assume that you lack both the capability and the will to make your fair payments?
 **Sinclair:** Wait, wait... we don't have to escalate this. Can we get a time-out?
 **Yi Sang:** Your choice of words may be quite... unwise...
 **Outis:** Cry and whine all you want about not wanting to escalate things when you've got ten billion Ahn in your pockets. I won't recognize your opinion as anything of worth otherwise.
 **Outis:** No? Then shut up and stay out of our way while we deal with this obstacle that dares to stand in our path.
 **Ryōshū:** How exciting. A ten-billion-Ahn death...
-**Class 2 Collection Staff:** ... Ten-billion-and-forty-million Ahn, to be exact.
+**Poborca 2. klasy:** ... Ten-billion-and-forty-million Ahn, to be exact.
 
 ### Etap 2 · Urzędnik Zarządu Czasu
 
@@ -139,7 +139,7 @@ A T Corp. Staff in a different uniform approached the Sinners as both sides went
 **Meursault:** —appear.
 **Gregor:** Man, weren't things much better between us and the guide bud only a few days ago? Feels like it's been forever since then.
 **Rodion:** C'mon, don't glare at us like that. We had our reasons, 'kay? They showed up outta nowhere and tried to extort a whole ten billion Ahn—
-**Class 2 Collection Staff** (*T Corp.*): Ten-billion-and-forty-million Ahn, to be exact.
+**Poborca 2. klasy** (*T Corp.*): Ten-billion-and-forty-million Ahn, to be exact.
 **Gregor:** You really like saying that, don't ya? Geez...
 **Rodion:** Yeah, yeah. The point is, there's no way we owe ‘em that much money! We’re kind, law-abiding citizens...
 **Don Quixote:** Who art brimming with a sense of Justice!
@@ -629,25 +629,25 @@ Some time later, in a certain alleyway...
 
 #### Alleyways of T Corp.
 
-**Class 2 Collection Staff** (*T Corp.*): A group of people unhappy with the state of affairs in the Nest...?
-**Class 2 Collection Staff:** Perhaps you are looking for the Yurodiviye?
+**Poborca 2. klasy** (*T Corp.*): A group of people unhappy with the state of affairs in the Nest...?
+**Poborca 2. klasy:** Perhaps you are looking for the Yurodiviye?
 **Rodion:** …!
 **Hong Lu:** Ah, that rings a bell! Isn't your friend the founder of that organization, Rodya?
 Rodya stopped dead in her tracks.
 **Rodion:** The Yurodiviye...
 **Rodion:** Here...?
-**Class 2 Collection Staff:** Do you know something about that organization?
-**Class 2 Collection Staff:** I did hear that they've been spreading through the Nests as of late. Though it hasn't been long since they started poppin' up within T Corp.'s borders.
-**Class 2 Collection Staff:** So direct T Corp. employees like myself have been stationed all over the Nest to question any suspicious individuals.
-**Class 2 Collection Staff:** Methinks it's a real bother. Standing guard here, all this stop-and-search... So tedious.
+**Poborca 2. klasy:** Do you know something about that organization?
+**Poborca 2. klasy:** I did hear that they've been spreading through the Nests as of late. Though it hasn't been long since they started poppin' up within T Corp.'s borders.
+**Poborca 2. klasy:** So direct T Corp. employees like myself have been stationed all over the Nest to question any suspicious individuals.
+**Poborca 2. klasy:** Methinks it's a real bother. Standing guard here, all this stop-and-search... So tedious.
 **Rodion:** So... what are the Yurodiviye up to 'round here?
-**Class 2 Collection Staff:** All kinds of stuff that petty thieves get up to. Stealing things like time or money.
-**Class 2 Collection Staff:** Well, I did hear that they also do some pro bono detective work for people who can't afford the time or money to hire people, and—
-**Class 2 Collection Staff:** Wait, stop right there, you! What are you looking around all shifty for? It's a stop-and-search!
+**Poborca 2. klasy:** All kinds of stuff that petty thieves get up to. Stealing things like time or money.
+**Poborca 2. klasy:** Well, I did hear that they also do some pro bono detective work for people who can't afford the time or money to hire people, and—
+**Poborca 2. klasy:** Wait, stop right there, you! What are you looking around all shifty for? It's a stop-and-search!
 **Passerby** (*District 20*): Wha— Hey, I'm just trying to walk away from that lady with the cig and that creepy glare...!
 **Ryōshū:** …….
 **Rodion:** ... Where can we find them? The Yurodiviye.
-**Class 2 Collection Staff:** Well, quite easily, in fact. Let's see, they're—
+**Poborca 2. klasy:** Well, quite easily, in fact. Let's see, they're—
 **Dante:** Hong Lu!!!
 A sudden explosion tore Hong Lu to shreds as he was peeking around an alleyway...
 **Assistant:** Speak of the devil... Maybe I should've activated their badges earlier.
@@ -655,9 +655,9 @@ A sudden explosion tore Hong Lu to shreds as he was peeking around an alleyway..
 **Rodion:** Whew... Starting off with a bang, huh? Good luck, Dante...
 **Rodion:** Let's bring him back.
 **Dante:** Gotcha. Turning the clock now.
-**Class 2 Collection Staff:** Wait, you can bring him back?
-**Meticulous Activist** (*District 20 Yurodivy*): There! The explosion came from that way!
-**Aggressive Activist** (*District 20 Yurodivy*): Damn watch chains of T Corp...! Here to collect your filthy dues, eh?!
+**Poborca 2. klasy:** Wait, you can bring him back?
+**Meticulous Activist** (*Jurodiwy z Dystryktu 20*): There! The explosion came from that way!
+**Aggressive Activist** (*Jurodiwy z Dystryktu 20*): Damn watch chains of T Corp...! Here to collect your filthy dues, eh?!
 **Rodion:** Mmkay, no time to explain, right? Then let's talk about that later.
 
 ### Etap 7 · Cofający się Zegar
@@ -668,7 +668,7 @@ A sudden explosion tore Hong Lu to shreds as he was peeking around an alleyway..
 
 #### Alleyways of T Corp.
 
-**Meticulous Activist** (*District 20 Yurodivy*): Tsk, retreat!
+**Meticulous Activist** (*Jurodiwy z Dystryktu 20*): Tsk, retreat!
 **Assistant** (*T Corp.*): Hey, participation trophy.
 **Dante:** Participation... trophy...? Is he talking to me?
 **Assistant:** How on earth did you do that earlier? Tick-tock tick-tock and voilà, it seemed to me that you rewound the time and un-wounded your friends. I've never seen a tech that could rewind time like that.
@@ -748,7 +748,7 @@ I whipped around, noticing the now-familiar sensation of a Distortion, and caugh
 **Hong Lu:** But we don't know when she'll... recover.
 Some time later...
 **Ryōshū:** Catch.
-**Fainted Activist** (*District 20 Yurodivy*): …….
+**Fainted Activist** (*Jurodiwy z Dystryktu 20*): …….
 **Dante:** ... Are you sure you captured him alive?
 **Rodion:** Hey, Ryōshū, doesn't he kinda look...
 **Rodion:** ... a bit different from the mysterious person that got away? He's clearly wearing something different.
@@ -756,7 +756,7 @@ Some time later...
 **Ryōshū:** Clothes are just husks that can be cast off at any moment.
 **Ryōshū:** He started running as soon as our eyes met.
 **Ryōshū:** Hey. Rise and shine.
-**Fleeing Activist** (*District 20 Yurodivy*): U...ugh… How am I the suspicious one…? Anyone would run if someone like you started sprinting after them… with that big sword in your hands…
+**Fleeing Activist** (*Jurodiwy z Dystryktu 20*): U...ugh… How am I the suspicious one…? Anyone would run if someone like you started sprinting after them… with that big sword in your hands…
 **Ryōshū:** Haah... I have many, many ways to crush the truth out of you.
 **Ryōshū:** First.
 **Dante:** No dismembering.
@@ -780,21 +780,21 @@ Some time later...
 
 After matching various pieces of information we found from the defeated Yurodiviye members together...
 ... we managed to track them down to a run-down building that appeared to be their hideout.
-**Yurodiviye Captain:** You've finally managed to track us down, haven't you... Filthy watch chains of T Corp.! And you... you clock!
+**Przywódca Jurodiwych:** You've finally managed to track us down, haven't you... Filthy watch chains of T Corp.! And you... you clock!
 **Dante:** "'You clock", he says...
 **Rodion:** It's only elementary. Because I am... an ace detective.
 Rodya exclaimed triumphantly as she flicked her hair back, but I sensed the smallest hint of uncertainty in her voice.
 **Hong Lu:** Yep, we're all ace detectives.
-**Yurodiviye Captain:** Tsk... I'll admit, we shouldn't have let you track us down. ... But you don't look too strong.
-**Yurodiviye Captain:** It is a foolish move to fight a lion in his den... I hope you've prepared yourselves.
+**Przywódca Jurodiwych:** Tsk... I'll admit, we shouldn't have let you track us down. ... But you don't look too strong.
+**Przywódca Jurodiwych:** It is a foolish move to fight a lion in his den... I hope you've prepared yourselves.
 **Rodion:** Don'tcha worry about our butts. We've got a Class 5 with us, y'know!
-**Yurodiviye Captain:** Hm, I can deduce a few things about you. One. That man's outfit... that aloof look on his face... I see. It's likely that you're not lying that he really is a Class 5 Staff member.
-**Yurodiviye Captain:** Two. You are absolutely shameless for bringing a Class 5 watch chain to a run-down hideout like this.
+**Przywódca Jurodiwych:** Hm, I can deduce a few things about you. One. That man's outfit... that aloof look on his face... I see. It's likely that you're not lying that he really is a Class 5 Staff member.
+**Przywódca Jurodiwych:** Two. You are absolutely shameless for bringing a Class 5 watch chain to a run-down hideout like this.
 **Rodion:** Why does this have anything to do with shame...?
 **Hong Lu:** I don't know about shame, but this place sure is run-down.
 **Assistant** (*T Corp.*): Right, how about this? I'll sit this one out just for the sake of fairness.
 **Assistant:** It'll be like cheating if I were to take part in this fight, yeah?
-**Yurodiviye Captain:** That is... a fair proposal. Fine, I accept your offer.
+**Przywódca Jurodiwych:** That is... a fair proposal. Fine, I accept your offer.
 **Dante:** Do we not get a say in any of this...?
 
 ### Etap 10 · Tajemnica Jurodiwych
@@ -806,69 +806,69 @@ Rodya exclaimed triumphantly as she flicked her hair back, but I sensed the smal
 #### Yurodiviye Hideout
 
 We quickly moved our conversation into the hideout after defeating the Yurodiviye members.
-**Yurodiviye Captain:** Gah...!
+**Przywódca Jurodiwych:** Gah...!
 **Ryōshū:** Surrender and confess.
 **Ryōshū:** Starting to run low on patience. Might kill you soon.
 **Dante:** Ah, no... Looks like Ryōshū's getting tired of playing detective...
-**Yurodiviye Captain:** We've surrendered already. Not sure what you want us to confess, either. What, would you like for us to confess that we're the Yurodiviye or something?
+**Przywódca Jurodiwych:** We've surrendered already. Not sure what you want us to confess, either. What, would you like for us to confess that we're the Yurodiviye or something?
 We hesitated, unsure if he really was clueless or not. That's when Rodya confidently strode forward and pointed an accusatory finger at the Yurodiviye Captain.
 **Rodion:** Right, questioning time! You've always hated this Nest's state of affairs, am I right?
-**Yurodiviye Captain:** … Must you really ask?
+**Przywódca Jurodiwych:** … Must you really ask?
 **Rodion:** You like inventing stuff and not registering them to the Tech Agency, don'tcha?
-**Yurodiviye Captain:** Again... must you really inquire about something you could discern simply by looking around?
+**Przywódca Jurodiwych:** Again... must you really inquire about something you could discern simply by looking around?
 **Assistant** (*T Corp.*): Ooh, mind if I take a gander at these inventions?
-**Yurodiviye Captain:** Wait, don't just go around touching—
+**Przywódca Jurodiwych:** Wait, don't just go around touching—
 **Assistant:** Hm, I see. This hedgehog toy is a time bomb disguised as a stuffie. It scans the palm as soon as it enters within a certain proximity range, and if it doesn't recognize the palm as an authorized individual's, it'll shoot out its spines to penetrate the intruder.
 **Assistant:** But you've screwed the parts too tightly down here. You'll do well to remember that mechanical engineering isn't all about tightening the screws as hard as you can; sometimes you need a slightly loose screw or two to make things fit better. And another thing: if I were you, I would've made the spine holes hexagon-shaped, not circular.
-**Yurodiviye Captain:** ... You could tell all that from a quick look? You are certainly no common employee.
-**Yurodiviye Captain:** Either way, most of those are experiments, incomplete products. In truth...
+**Przywódca Jurodiwych:** ... You could tell all that from a quick look? You are certainly no common employee.
+**Przywódca Jurodiwych:** Either way, most of those are experiments, incomplete products. In truth...
 **Rodion:** ... In truth, ya like making more dangerous, destructive inventions too, right?
-**Yurodiviye Captain:** You really are a persistent one, aren't you? What are you getting at?
+**Przywódca Jurodiwych:** You really are a persistent one, aren't you? What are you getting at?
 **Rodion:** And I'm sure these violent inventions eventually led to something that can completely rip someone's time away.
-**Yurodiviye Captain:** Wait, I'm... what?
+**Przywódca Jurodiwych:** Wait, I'm... what?
 **Rodion:** The culprit behind 'The Case of Timekilling Time'...
 **Rodion:** ... it's you guys, right?
 **Rodion:** It's what you do, isn't it? Ya see something that rubs ya the wrong way, so you go ahead and smash it to bits.
-**Yurodiviye Captain:** That's a bit of a logical leap, isn't it? Who do you think we Yurodiviye are?
+**Przywódca Jurodiwych:** That's a bit of a logical leap, isn't it? Who do you think we Yurodiviye are?
 **Assistant:** Sounds like this pal of yours in the Yurodiviye really messed up big time in the past, hmm? Did he do something drastically violent?
 **Rodion:** No, Sonya... he...
 **Rodion:** He always knew how to say the right things. Things to get people to agree with him, to convince them to join his cause.
 **Rodion:** His words filled me with this... confidence. That we could really change the world, that it really was as effortless as letting candy slowly melt away in my mouth.
 **Rodion:** But... what could he possibly do to change the world? He doesn't even do anything, not like these guys. I bet the T Corp. Yurodiviye are nothing more than knockoffs who just found themselves inspired by stories coming out of J Corp. Or—
-**Yurodiviye Captain:** It's absolutely baffling how you failed to correctly deduce a single thing. No, we're not 'knockoffs'. Besides, the Saint has already brought many changes to this world. Changes that you mere detectives can't even dream of.
+**Przywódca Jurodiwych:** It's absolutely baffling how you failed to correctly deduce a single thing. No, we're not 'knockoffs'. Besides, the Saint has already brought many changes to this world. Changes that you mere detectives can't even dream of.
 **Rodion:** The Saint...?
-**Yurodiviye Captain:** Indeed. Saint Sonya was the one who really sparked the fire of the Yurodiviye in every Nest. Well, that isn't the only reason they call him the Saint, but that's besides the point.
+**Przywódca Jurodiwych:** Indeed. Saint Sonya was the one who really sparked the fire of the Yurodiviye in every Nest. Well, that isn't the only reason they call him the Saint, but that's besides the point.
 **Rodion:** Yurodiviye... in every Nest...? Sonya did that?
-**Yurodiviye Captain:** …….
-**Yurodiviye Captain:** Since you claim to be Saint Sonya's friend, allow me to say it in no uncertain terms. The Yurodiviye has nothing to do with your case.
+**Przywódca Jurodiwych:** …….
+**Przywódca Jurodiwych:** Since you claim to be Saint Sonya's friend, allow me to say it in no uncertain terms. The Yurodiviye has nothing to do with your case.
 **Rodion:** Sonya... he...
 **Ryōshū:** Hah, are we supposed to take you at your word?
-**Yurodiviye Captain:** First, we don't have this 'time killing' technology. We can steal time or timepieces, but it's practically impossible to kill time. Making something so absurd would surely catch the Tech Agency's attention.
-**Yurodiviye Captain:** And that is trouble that I am not willing to invite.
+**Przywódca Jurodiwych:** First, we don't have this 'time killing' technology. We can steal time or timepieces, but it's practically impossible to kill time. Making something so absurd would surely catch the Tech Agency's attention.
+**Przywódca Jurodiwych:** And that is trouble that I am not willing to invite.
 **Assistant:** Why? You've certainly been causing a ruckus here. Isn't that what the Yurodiviye wants? Chaos?
-**Yurodiviye Captain:** Please, don't compare us to the likes of Backstreets gangs. Though there are those among us who want that chaos, of course.
-**Yurodiviye Captain:** One of our former members insisted that we must take the abundance of time in T Corp. for ourselves and have our comrades divide it equally among us.
-**Yurodiviye Captain:** But such drastic action would also hurt the have-nots, those who do not deserve such pain. So we must adhere to the Saint's teachings. To truly tear out the throats of the rich, we must wait for the right moment.
+**Przywódca Jurodiwych:** Please, don't compare us to the likes of Backstreets gangs. Though there are those among us who want that chaos, of course.
+**Przywódca Jurodiwych:** One of our former members insisted that we must take the abundance of time in T Corp. for ourselves and have our comrades divide it equally among us.
+**Przywódca Jurodiwych:** But such drastic action would also hurt the have-nots, those who do not deserve such pain. So we must adhere to the Saint's teachings. To truly tear out the throats of the rich, we must wait for the right moment.
 **Rodion:** The right moment... haah, so it really was Sonya...
-**Yurodiviye Captain:** … So, I've been wondering. Are you really the Saint's friend?
+**Przywódca Jurodiwych:** … So, I've been wondering. Are you really the Saint's friend?
 **Hong Lu:** Of course she is~ He even invited her to join his journey!
 **Dante:** Why don't we leave for now? We can always come back here once we uncover more evidence.
 **Hong Lu:** Dante says "let's leave for now".
 **Assistant:** Hm? Are we not arresting them? Didn't one of you give me a whole lecture about how it's my job to arrest them?
 **Rodion:** …….
 Rodya ignored the Assistant's question and turned around to leave the hideout, wearing a dark expression—something I had never seen from her before. The Assistant shrugged, and we were about to leave the hideout as well... but the Yurodiviye Captain stopped us.
-**Yurodiviye Captain:** Wait. If you really are a friend of the Saint, then I can't let you leave without giving you some advice as the more experienced detective. I was able to establish a few things from this conversation, so allow me to share them with you.
+**Przywódca Jurodiwych:** Wait. If you really are a friend of the Saint, then I can't let you leave without giving you some advice as the more experienced detective. I was able to establish a few things from this conversation, so allow me to share them with you.
 **Assistant:** Ohh~ Right! You dabble in detective work from time to time as well, yes? Is this a common thing that you Yurodiviye get up to?
-**Yurodiviye Captain:** No, only the Yurodiviye branch in District 20 do. Anyway, if I were you... I would start by looking for a common thread that ties all victims together. Find out what they have in common.
+**Przywódca Jurodiwych:** No, only the Yurodiviye branch in District 20 do. Anyway, if I were you... I would start by looking for a common thread that ties all victims together. Find out what they have in common.
 **Rodion:** ... Why?
-**Yurodiviye Captain:** The T Corp. Collections Agency knows everything about time. Where it comes from, where it goes. But not with this case.
+**Przywódca Jurodiwych:** The T Corp. Collections Agency knows everything about time. Where it comes from, where it goes. But not with this case.
 **Hong Lu:** But... if they know everything about comings and goings of time, how are you avoiding their eyes?
-**Yurodiviye Captain:** ... Not all of us do. I can't tell you more, however. Just know that we have an ace up our sleeve that lets us continue our guerilla activities in this Nest.
-**Yurodiviye Captain:** Anyways... does it not strike you as odd that, for someone with such impressive technology that can quite literally rip away time without a trace, the killer seems unusually passive?
-**Yurodiviye Captain:** This tells me that there is a condition they must first meet to use their powers. Another possibility is that they have a certain creed, or a belief system that they follow... but ideologically motivated culprits usually leave behind more obvious evidence that points to their beliefs.
+**Przywódca Jurodiwych:** ... Not all of us do. I can't tell you more, however. Just know that we have an ace up our sleeve that lets us continue our guerilla activities in this Nest.
+**Przywódca Jurodiwych:** Anyways... does it not strike you as odd that, for someone with such impressive technology that can quite literally rip away time without a trace, the killer seems unusually passive?
+**Przywódca Jurodiwych:** This tells me that there is a condition they must first meet to use their powers. Another possibility is that they have a certain creed, or a belief system that they follow... but ideologically motivated culprits usually leave behind more obvious evidence that points to their beliefs.
 **Hong Lu:** Ooh... I think that adds up nicely! Wanna join our squad of ace detectives?
-**Yurodiviye Captain:** ... Who the hell hired this bumbling team of amateur detective wannabes?
-**Yurodiviye Captain:** Haah... never mind. Now, would you kindly leave this place?
+**Przywódca Jurodiwych:** ... Who the hell hired this bumbling team of amateur detective wannabes?
+**Przywódca Jurodiwych:** Haah... never mind. Now, would you kindly leave this place?
 **Dante:** Well, we now know where the Yurodiviye are. We can always come back here if we ever need anything else.
 
 ### Etap 11 · Osobliwa Recenzja
@@ -916,7 +916,7 @@ Rodya ignored the Assistant's question and turned around to leave the hideout, w
 **Rodion:** ... I'm not 'most people'.
 **Rodion:** I'm...
 From the distance, loud, rapid footsteps broke through Rodya's quiet whispers.
-**Yurodiviye Captain:** Gah!!
+**Przywódca Jurodiwych:** Gah!!
 **Ryōshū:** ... They're here. Won't give them the slip this time.
 **Hong Lu:** Okay, let's go! Maybe you'll catch them this time if you learn to breathe like Meursault, Ryōshū~
 **Dante:** Rodya, let's—
@@ -965,38 +965,38 @@ The two Sinners had a head start, but it didn't take very long before we caught 
 **Rodion:** You're...
 **Hong Lu:** Rodya~ Dante~ The culprit ran that way!
 **Rodion:** You're... The Time Ripper.
-**The Time Ripper:** Correct.
+**Rozpruwacz Czasu:** Correct.
 **Rodion:** …!
 **Dante:** This isn't good... It'll take a while for Hong Lu and Ryōshū to get here...!
-**The Time Ripper:** But before we get down to business, allow me to make a few corrections.
-**The Time Ripper:** One. I am no longer bound to an organization like the Yurodiviye.
-**The Time Ripper:** In fact, I found their hypocrisy detestable. Did you know that even the Yurodiviye do not use their hours equally amongst one another? That is why I have chosen action.
-**The Time Ripper:** Two. I am not 'killing time'. You will not compare my crusade to something so hollow.
-**The Time Ripper:** I merely reap the dying hours... to share it among those who need it most.
-**The Time Ripper:** You may call me the Time Saint instead.
+**Rozpruwacz Czasu:** But before we get down to business, allow me to make a few corrections.
+**Rozpruwacz Czasu:** One. I am no longer bound to an organization like the Yurodiviye.
+**Rozpruwacz Czasu:** In fact, I found their hypocrisy detestable. Did you know that even the Yurodiviye do not use their hours equally amongst one another? That is why I have chosen action.
+**Rozpruwacz Czasu:** Two. I am not 'killing time'. You will not compare my crusade to something so hollow.
+**Rozpruwacz Czasu:** I merely reap the dying hours... to share it among those who need it most.
+**Rozpruwacz Czasu:** You may call me the Time Saint instead.
 **Rodion:** What... the hell are you talking about? Shut up and—
-**The Time Ripper:** All this is flying over your head, isn't it? You poor little thing, starved for even a morsel of praise...
-**The Time Ripper:** This is both a correction of your ignorance, and our final warning.
-**The Time Ripper:** If you wish to capture me... no, us... then you must be prepared to pay the price in time.
+**Rozpruwacz Czasu:** All this is flying over your head, isn't it? You poor little thing, starved for even a morsel of praise...
+**Rozpruwacz Czasu:** This is both a correction of your ignorance, and our final warning.
+**Rozpruwacz Czasu:** If you wish to capture me... no, us... then you must be prepared to pay the price in time.
 **Rodion:** Was that an attempt at a threat? Ha, do you seriously think you can scare me like that?
 **Rodion:** Sure, you're the big, scary 'Time Ripper', but I've got ya all figured out. I know your patterns. There's something staying your hand, isn't there? Whether it's your creed, some kind of a design flaw in your tech... you can't touch my time.
 **Rodion:** How'd ya like this ace detective's deductions, huh? Fuhu.
-**The Time Ripper:** Half right. But you have given me two more corrections to make.
-**The Time Ripper:** One. I am not the one killing time. It's you, and everyone like you who's killing time.
-**The Time Ripper:** Two. Indeed, we cannot rip time away from just anyone, no. But... I can take yours.
-**The Time Ripper:** Because you, at this very moment...
-**The Time Ripper:** ... are mired in tedium.
+**Rozpruwacz Czasu:** Half right. But you have given me two more corrections to make.
+**Rozpruwacz Czasu:** One. I am not the one killing time. It's you, and everyone like you who's killing time.
+**Rozpruwacz Czasu:** Two. Indeed, we cannot rip time away from just anyone, no. But... I can take yours.
+**Rozpruwacz Czasu:** Because you, at this very moment...
+**Rozpruwacz Czasu:** ... are mired in tedium.
 **Rodion:** … What?
-**The Time Ripper:** Just biding the time, aren't you? Waiting for something to happen. Killing time.
-**The Time Ripper:** We are merely taking back the time that you would have killed anyway.
+**Rozpruwacz Czasu:** Just biding the time, aren't you? Waiting for something to happen. Killing time.
+**Rozpruwacz Czasu:** We are merely taking back the time that you would have killed anyway.
 **Rodion:** Hah, ha... haha...
-**The Time Ripper:** Swing that axe and you might carve a small chunk of our flesh. But...
-**The Time Ripper:** ... We... will rip a chunk out of your existence.
-**The Time Ripper:** You will stir awake when the clock strikes four, in fifty-years' time; having done nothing, having lived through nothing, all in the blink of an eye.
-**The Time Ripper:** That's when it shall dawn on you, that despair. It'll all come rushing in like a flood; that disparity, the unfamiliarity... of all the time you killed.
-**The Time Ripper:** ... Every pain a reminder of every single second you've killed, thinking about how tedious it all is.
+**Rozpruwacz Czasu:** Swing that axe and you might carve a small chunk of our flesh. But...
+**Rozpruwacz Czasu:** ... We... will rip a chunk out of your existence.
+**Rozpruwacz Czasu:** You will stir awake when the clock strikes four, in fifty-years' time; having done nothing, having lived through nothing, all in the blink of an eye.
+**Rozpruwacz Czasu:** That's when it shall dawn on you, that despair. It'll all come rushing in like a flood; that disparity, the unfamiliarity... of all the time you killed.
+**Rozpruwacz Czasu:** ... Every pain a reminder of every single second you've killed, thinking about how tedious it all is.
 **Rodion:** …….
-**The Time Ripper:** You look scared. I—we—like that look in your eyes.
+**Rozpruwacz Czasu:** You look scared. I—we—like that look in your eyes.
 Rodya stood there, completely frozen. No one could stop the Time Ripper as he walked away from us. Not me, not Rodya.
 **Ryōshū:** The culprit. Where are they?
 **Rodion:** I... I thought I could take them on. But... when I came face-to-face with the Ripper, I...
@@ -1049,7 +1049,7 @@ Some time later...
 
 #### Yurodiviye Hideout Entrance
 
-**Irate Activist** (*District 20 Yurodivy*): Dammit... The Ripper got our boss...?!
+**Irate Activist** (*Jurodiwy z Dystryktu 20*): Dammit... The Ripper got our boss...?!
 **Irate Activist:** Huh? Are you asking if anyone quit recently?
 **Irate Activist:** Well, it's not like they formally 'quit' or anything, but there were some who went completely off the grid.
 **Irate Activist:** Someone who wanted to steal the surplus time at T Corp. to share it equally among everyone...?
@@ -1085,7 +1085,7 @@ Some time later...
 
 #### Alleyways of T Corp. Past
 
-**Class 2 Collection Staff** (*T Corp.*): Methinks it's a real bother. Standing guard here, all this stop-and-search... So tedious.
+**Poborca 2. klasy** (*T Corp.*): Methinks it's a real bother. Standing guard here, all this stop-and-search... So tedious.
 
 #### Dark Alleyways of T Corp.
 
@@ -1146,29 +1146,29 @@ I thought the condition of getting exempt from our Time Tax was that we had to c
 **Dante:** Will this really work?
 **Ryōshū:** Tsk. Annoying.
 **Rodion:** ... Shh, let's hide.
-**The Time Ripper:** …….
+**Rozpruwacz Czasu:** …….
 **Hong Lu:** Hiya. I've been waiting for you.
 **Dante:** …….
 **Rodion:** ... Did he just say 'Hiya' to the Ripper...?
-**The Time Ripper:** How interesting... Not only did you know that I'd be coming here, but you also had the manners to extend your greetings?
-**The Time Ripper:** I see. You've been tailing us this whole time.
+**Rozpruwacz Czasu:** How interesting... Not only did you know that I'd be coming here, but you also had the manners to extend your greetings?
+**Rozpruwacz Czasu:** I see. You've been tailing us this whole time.
 **Hong Lu:** Hehe, of course. You were right under our noses all this time, weren't you?
-**The Time Ripper:** You're one of those fools playing pretend as a detective, aren't you? Killing time...
+**Rozpruwacz Czasu:** You're one of those fools playing pretend as a detective, aren't you? Killing time...
 **Hong Lu:** You're right. Say, can you teach me how to make the most of my time?
-**The Time Ripper:** Give us your time and we might tell you.
-**The Time Ripper:** What, thirty hours? What is this, a bloody joke? That ain't enough.
-**The Time Ripper:** Just think about all those hours we've lost fleeing from these sods! We could've spent that time ripping more hours from others. I say that it's only fair that we take 300 hours from him.
-**The Time Ripper:** Agreed. He's one of the Nest's lackeys... working with those filthy watch chains of T Corp... He deserves it. If we let him go, he'll only bring further trouble. Let's show them what happens to those that oppose us.
-**The Time Ripper:** Seconded. Let's try to extract the exact amount of hours that evenly splits into twelve pieces.
-**The Time Ripper:** Sod it, let's stab as deep as we can go! We don't want the repeat of the fat cat at the factory, do we? We're aiming straight for the center. We're not letting this bastard slip away with just a gash of a hundred hours!
-**The Time Ripper:** Silence. I will decide the time. We will stab as deep as we can and rip a thousand hours from him. That should be more than enough time for us to happily share.
-**The Time Ripper:** Well, I suppose we'll be losing our sense of taste for the next thousand hours. If we divide the burden of thousand hours equally amongst one 'nother... yeah, I can roll with that.
+**Rozpruwacz Czasu:** Give us your time and we might tell you.
+**Rozpruwacz Czasu:** What, thirty hours? What is this, a bloody joke? That ain't enough.
+**Rozpruwacz Czasu:** Just think about all those hours we've lost fleeing from these sods! We could've spent that time ripping more hours from others. I say that it's only fair that we take 300 hours from him.
+**Rozpruwacz Czasu:** Agreed. He's one of the Nest's lackeys... working with those filthy watch chains of T Corp... He deserves it. If we let him go, he'll only bring further trouble. Let's show them what happens to those that oppose us.
+**Rozpruwacz Czasu:** Seconded. Let's try to extract the exact amount of hours that evenly splits into twelve pieces.
+**Rozpruwacz Czasu:** Sod it, let's stab as deep as we can go! We don't want the repeat of the fat cat at the factory, do we? We're aiming straight for the center. We're not letting this bastard slip away with just a gash of a hundred hours!
+**Rozpruwacz Czasu:** Silence. I will decide the time. We will stab as deep as we can and rip a thousand hours from him. That should be more than enough time for us to happily share.
+**Rozpruwacz Czasu:** Well, I suppose we'll be losing our sense of taste for the next thousand hours. If we divide the burden of thousand hours equally amongst one 'nother... yeah, I can roll with that.
 **Dante:** Huh... it's almost like there are multiple personalities in there, all taking turns to speak...
 The culprit wasn't the only one who suddenly began to behave strangely. Hong Lu did, too.
 His face relaxed into a tranquil look, as though he was ready to let something go.  ... Or perhaps... that was an expression of liberation.
 **Hong Lu:** A thousand hours...
 **Hong Lu:** Will a thousand hours have passed in the blink of an eye?
-**The Time Ripper:** Yes. And there will be no pain. Only the despair that awaits you upon your awakening.
+**Rozpruwacz Czasu:** Yes. And there will be no pain. Only the despair that awaits you upon your awakening.
 **Hong Lu:** Then... I like that.
 **Hong Lu:** Rip my time away.
 **Dante:** …!
@@ -1176,14 +1176,14 @@ His face relaxed into a tranquil look, as though he was ready to let something g
 **Ryōshū:** A time-tearing razor, is it?
 **Assistant** (*T Corp.*): So that is the core of the power that extracts time. Though it was no invention at all, but a Distortion...
 **Assistant:** My, this is still highly fascinating! So this is the kind of power that a Distortion can grant? Powers that only one could have dreamt of...
-**The Time Ripper:** …!
+**Rozpruwacz Czasu:** …!
 **Hong Lu:** …….
 After a lengthy silence, as though the world itself had come to a grinding halt...
-**The Time Ripper:** Why... can't we rip away your time?
+**Rozpruwacz Czasu:** Why... can't we rip away your time?
 **Hong Lu:** I see. Everything went according to plan. It's all... so same.
 **Hong Lu:** I blinked, but the world is just as familiar and changeless as ever.
-**The Time Ripper:** Wh-what...?!
-**The Time Ripper:** We've walked right into a trap, you daft idiots! Don't you understand?!
+**Rozpruwacz Czasu:** Wh-what...?!
+**Rozpruwacz Czasu:** We've walked right into a trap, you daft idiots! Don't you understand?!
 **Ryōshū:** Detectives. A.O.T.S.
 **Dante:** Phew... that's a relief. Had me worried for a moment there...
 About 30 minutes ago...
@@ -1230,9 +1230,9 @@ About 30 minutes ago...
 
 #### Clock Tower
 
-**The Time Ripper:** Have you ever wept in such deep longing for that extra minute, that extra second you let slip through your fingers?
-**The Time Ripper:** Where you wished that your heart would forever sleep, for its every beat was but a painful reminder of the merciless march of time?
-**The Time Ripper:** I don't suppose you have... Because you all have plenty of time to spare...
+**Rozpruwacz Czasu:** Have you ever wept in such deep longing for that extra minute, that extra second you let slip through your fingers?
+**Rozpruwacz Czasu:** Where you wished that your heart would forever sleep, for its every beat was but a painful reminder of the merciless march of time?
+**Rozpruwacz Czasu:** I don't suppose you have... Because you all have plenty of time to spare...
 With that, the Time Ripper slips into the shimmering portal.
 **Meursault:** A Mirror Dungeon of the Fathoms. It appears to be the same kind as the one we have seen before.
 **Rodion:** …….
@@ -1250,7 +1250,7 @@ Ryōshū quickly shut us down with her brief summary of the circumstances. We di
 
 ### Etap 15 · Ostatnia Sprawa
 
-*Miejsce: Lustrzany Loch Głębi*
+*Miejsce: Loch Lustra Głębi*
 
 *— Przed walką —*
 
@@ -1295,9 +1295,9 @@ Because my life was spent in a rush. Because its entirety slipped through my fin
 **Listless T Corp. Citizen** (*T Corp.*): Man, I can't wait to read what happens next. Won't somebody knock me out and wake me up when the next volume's out?
 The City...
 **T Corp. Watch Factory Owner** (*T Corp.*): I can't wait for them to finally complete my portrait-uh~ I hope they captured the little upward flick at the tip of my moustache-ah... It's supposed to look like a bird's wings, yes-uh...? Ugh, it's so tedious, waiting for it to be finished-ah!
-**Class 2 Collection Staff** (*T Corp.*): Yaaaawn... Still 3 in the afternoon? This is one long shift... When'll this tedious busywork end...?
+**Poborca 2. klasy** (*T Corp.*): Yaaaawn... Still 3 in the afternoon? This is one long shift... When'll this tedious busywork end...?
 ... has too many people who so indifferently kill time.
-**Yurodiviye Captain:** Our time will come, just like the Saint said. I know it's tedious, but everyone feels the same way. Stop pestering me about it, yeah? You think I'm happy with this small-time stuff? I'm just as tired as you are of punching those bloody Collectors and running away!
+**Przywódca Jurodiwych:** Our time will come, just like the Saint said. I know it's tedious, but everyone feels the same way. Stop pestering me about it, yeah? You think I'm happy with this small-time stuff? I'm just as tired as you are of punching those bloody Collectors and running away!
 I was ignorant. I lacked the time.
 If only I had the time they killed. If only... my brother had the time they killed.
 He would still be alive.
@@ -1306,19 +1306,19 @@ Can't wait for the moment that won't come.
 Now is the time for action.
 I'll find everyone so content with killing their time.
 And I'll...
-**The Time Ripper:** Though a clock may look as though it turns evenly on the outside... the cogs that make up the clockwork within each turn at disparate rates.
-**The Time Ripper:** Some living forty-four hour days. Some living four hour days.
-**The Time Ripper:** I—we—are not like the Yurodiviye. We know that we must take action.
+**Rozpruwacz Czasu:** Though a clock may look as though it turns evenly on the outside... the cogs that make up the clockwork within each turn at disparate rates.
+**Rozpruwacz Czasu:** Some living forty-four hour days. Some living four hour days.
+**Rozpruwacz Czasu:** I—we—are not like the Yurodiviye. We know that we must take action.
 **Rodion:** …….
 **Heathcliff:** So that's... what you've turned yourself into?
-**The Time Ripper:** Within me is a place where all may live in equal hours. Our nest.
-**The Time Ripper:** A place for all who have felt the very same pain.
+**Rozpruwacz Czasu:** Within me is a place where all may live in equal hours. Our nest.
+**Rozpruwacz Czasu:** A place for all who have felt the very same pain.
 **Meursault:** Your explanations fail to justify your 'timekilling'.
-**The Time Ripper:** Yet I am not the Timekiller.
-**The Time Ripper:** It is the people of the City who have been slaughtering time!
-**The Time Ripper:** No one even took a moment to doubt that the Clock Tower may have been broken. Instead, they stopped at merely complaining that it was a 'slow day' and that they should just 'pass the time'!
-**The Time Ripper:** ... Killing... time...
-**The Time Ripper:** I saved the dying times from their wasteful clutches. Will you still claim that I am... in the wrong?
+**Rozpruwacz Czasu:** Yet I am not the Timekiller.
+**Rozpruwacz Czasu:** It is the people of the City who have been slaughtering time!
+**Rozpruwacz Czasu:** No one even took a moment to doubt that the Clock Tower may have been broken. Instead, they stopped at merely complaining that it was a 'slow day' and that they should just 'pass the time'!
+**Rozpruwacz Czasu:** ... Killing... time...
+**Rozpruwacz Czasu:** I saved the dying times from their wasteful clutches. Will you still claim that I am... in the wrong?
 
 ### Etap 12
 
@@ -1326,54 +1326,54 @@ And I'll...
 
 #### Mirror Dungeon of the Fathoms
 
-**The Time Ripper:** Tsk, irritating little tricks...
-**The Time Ripper:** Oi, remember what you said earlier? Might be the time to put that to use.
-**The Time Ripper:** But... I'm sorry, doesn't that use too much time?
-**The Time Ripper:** It drains too much time from all of us!
-**The Time Ripper:** Shush, my friends...
-**The Time Ripper:** Letting this drag on for any longer will cost us more in the long term.
-**The Time Ripper:** This attack will surely eliminate them.
-**The Time Ripper:** Think of how much time we will save by taking care of them here and now. We shall share this burden of time together.
+**Rozpruwacz Czasu:** Tsk, irritating little tricks...
+**Rozpruwacz Czasu:** Oi, remember what you said earlier? Might be the time to put that to use.
+**Rozpruwacz Czasu:** But... I'm sorry, doesn't that use too much time?
+**Rozpruwacz Czasu:** It drains too much time from all of us!
+**Rozpruwacz Czasu:** Shush, my friends...
+**Rozpruwacz Czasu:** Letting this drag on for any longer will cost us more in the long term.
+**Rozpruwacz Czasu:** This attack will surely eliminate them.
+**Rozpruwacz Czasu:** Think of how much time we will save by taking care of them here and now. We shall share this burden of time together.
 
 *— W trakcie walki —*
 
-**The Time Ripper:** N-no, this doesn't make sense! That had to work...! More tricks, is it...?!
-**The Time Ripper:** Oi, wait up. You took five hours from me earlier. What's up with you taking another three hours from me? You only took two from that sod.
-**The Time Ripper:** We will settle that as soon as we deal with this present threat. Focus on the battle for now.
-**The Time Ripper:** Deal with this present threat when?! In three hours? Four? This fight's been goin' on for too bloody long!
-**The Time Ripper:** I understand. That is why we must all sacrifice our collective time to—
-**The Time Ripper:** Nope. I ain't givin' you more than an hour of my time. Take more from the rest. I got the short end of the stick last time when the numbers didn't evenly divide by twel—
-**The Time Ripper:** Shut up about the 'last time'! You're just an uneducated fool who doesn't even understand basic additions and subtractions...
-**The Time Ripper:** Oi, what the hell was that? Who said that?! It's the new one, innit?
+**Rozpruwacz Czasu:** N-no, this doesn't make sense! That had to work...! More tricks, is it...?!
+**Rozpruwacz Czasu:** Oi, wait up. You took five hours from me earlier. What's up with you taking another three hours from me? You only took two from that sod.
+**Rozpruwacz Czasu:** We will settle that as soon as we deal with this present threat. Focus on the battle for now.
+**Rozpruwacz Czasu:** Deal with this present threat when?! In three hours? Four? This fight's been goin' on for too bloody long!
+**Rozpruwacz Czasu:** I understand. That is why we must all sacrifice our collective time to—
+**Rozpruwacz Czasu:** Nope. I ain't givin' you more than an hour of my time. Take more from the rest. I got the short end of the stick last time when the numbers didn't evenly divide by twel—
+**Rozpruwacz Czasu:** Shut up about the 'last time'! You're just an uneducated fool who doesn't even understand basic additions and subtractions...
+**Rozpruwacz Czasu:** Oi, what the hell was that? Who said that?! It's the new one, innit?
 **Dante:** They're starting to fight each other.
 **Hong Lu:** Ah, I get it. You're saying that now is our chance, right?
 
 *— W trakcie walki —*
 
-**The Time Ripper:** Bloody hell, this is really gettin' on my nerves. Oi!
-**The Time Ripper:** Quit hidin' us, yeah? Give us a proper view!
-**The Time Ripper:** Dammit... I hoped that I wouldn't have to show them my true form...
+**Rozpruwacz Czasu:** Bloody hell, this is really gettin' on my nerves. Oi!
+**Rozpruwacz Czasu:** Quit hidin' us, yeah? Give us a proper view!
+**Rozpruwacz Czasu:** Dammit... I hoped that I wouldn't have to show them my true form...
 Though we couldn't be sure if there were multiple personalities in the Ripper's head, or if it was truly the voice of the 'many', we did hear several voices of varying pitches echoing from all corners of the room.
 The Time Ripper, cornered, grabs the lapels of his long coat, and...
 **Ryōshū:** …!
 
 ### Etap 15 · Ostatnia Sprawa
 
-*Miejsce: Lustrzany Loch Głębi*
+*Miejsce: Loch Lustra Głębi*
 
 *— Po walce —*
 
 #### Clock Tower
 
-**The Time Ripper:** …….
+**Rozpruwacz Czasu:** …….
 **Assistant** (*T Corp.*): "If only I had 10 more minutes...! No, a minute, a few more seconds, even...!"
 **Assistant:** "I could've changed so much more if only I had the time...!"
 **Assistant:** ... Or so I thought, once upon a time.
-**The Time Ripper:** S...o...
-**The Time Ripper:** What... did you do...? Did you... even try to change... anything...?
+**Rozpruwacz Czasu:** S...o...
+**Rozpruwacz Czasu:** What... did you do...? Did you... even try to change... anything...?
 **Assistant:** Believe it or not...
 **Assistant:** I am the creator of every change you see around you.
-**The Time Ripper:** …….
+**Rozpruwacz Czasu:** …….
 **Assistant:** I know, I know. I know what the burning question is. "What changes?!", right? Because, at the end of the day, this place became no different from the other horrible, horrible Nests. There's so much pain here... just like any other place in the City.
 **Assistant:** So... listen up, and listen close. Because there's only one way to truly be free from suffering.
 **Assistant:** Stopping time.

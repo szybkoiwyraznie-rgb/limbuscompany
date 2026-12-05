@@ -1,196 +1,164 @@
 {
   "entries": {
     "dataList[id=announcer_advatk_attr_29_1].dlg": {
-      "pl": "Tamten atak? Absolutna rozkoszność.",
+      "pl": "Ten atak przed chwilą. Pu-szy-sty. W samej istocie.",
       "kr_sha256": "f50a1975c70d3279d38709ff6e297e4f2e8712a4a0dc563db5c4f7fb4592b4be",
-      "en_sha256": "6e5884238720e5808dd07a0239c3360ac69371ebcf329d4efea1d633ba5ba8c8",
-      "origin": "ai"
+      "en_sha256": "6e5884238720e5808dd07a0239c3360ac69371ebcf329d4efea1d633ba5ba8c8"
     },
     "dataList[id=announcer_advatk_physical_29_1].dlg": {
-      "pl": "Piekielnie tak! To już jest to!",
+      "pl": "Dobra, tym razem weszło porządnie!",
       "kr_sha256": "fcdd70fdfe79f1f40d5c72ef999ff445626cfde3210435c71d30ea253372751e",
-      "en_sha256": "5d0a03fe0f794b03a65076dfcafa259560ba98496e6e9161995ed5e6c173c326",
-      "origin": "ai"
+      "en_sha256": "5d0a03fe0f794b03a65076dfcafa259560ba98496e6e9161995ed5e6c173c326"
     },
     "dataList[id=announcer_ally_adv_29_1].dlg": {
-      "pl": "... Nie wytrzymam tego dłużej. Zaraz zanudzę się na śmierć—dokończcie ich prędko.",
+      "pl": "…Aż się ziewać chce. Robi się nudno, lepiej szybko to skończyć.",
       "kr_sha256": "1e38f9eae1d9869464b0c41eede9a221e226e01b4a90e809456d12c3094ffbce",
-      "en_sha256": "ea848a81a27947ca27f6e544272b7d0ca6dddfdfd2f765ae32e28fffaeefe3c9",
-      "origin": "ai"
+      "en_sha256": "ea848a81a27947ca27f6e544272b7d0ca6dddfdfd2f765ae32e28fffaeefe3c9"
     },
     "dataList[id=announcer_ally_advex_29_1].dlg": {
-      "pl": "Środek nigdy nie zapomina... No dalej, mieszkacie w Mieście, prawda? Powinniście byli uważniej przyglądać się temu, gdzie mieszkacie. Chyba że myśleliście, że blefujemy... Czyżby?",
+      "pl": "Środkowy nie zapomina… Jak się chce żyć w Mieście, to akurat tego trzeba było słuchać uważnie. Myślałeś, że to puste słowa?",
       "kr_sha256": "7cd5d8f64993d729998417ae065cfd953a7e080ab69be83cbb1ef77613e2fcf2",
-      "en_sha256": "d554915865e299c5f7db8d0c7dd775c7d8c337e40ff3bd685f4379d590cd1931",
-      "origin": "ai"
+      "en_sha256": "d554915865e299c5f7db8d0c7dd775c7d8c337e40ff3bd685f4379d590cd1931"
     },
     "dataList[id=announcer_ally_break_29_1].dlg": {
-      "pl": "Cholera, już nieprzytomny, co. Ta uraza wędruje do Księgi Zemsty... Pomszczę cię wkrótce.",
+      "pl": "Cholera… Już odpłynął. Uraza brata. Dopiszę do księgi… a niedługo się odpłacę.",
       "kr_sha256": "d633bd345c705c73ab358908839a33ce6756124d10ba3557744ebe62a45ae689",
-      "en_sha256": "61ef5bb796d27f1cf042a1b1b1cc7dd6f73ba6984dd10097e73d7e391d4ca041",
-      "origin": "ai"
+      "en_sha256": "61ef5bb796d27f1cf042a1b1b1cc7dd6f73ba6984dd10097e73d7e391d4ca041"
     },
     "dataList[id=announcer_ally_dead_29_1].dlg": {
-      "pl": "Nie zadziera się ze Środkiem! Zapiszcie ich wszystkich, wygrawerujcie w pamięciach i wykonajcie.",
+      "pl": "Jak śmiecie tknąć Środkowego? Wszystkich wyryć w pamięci, a potem wytępić.",
       "kr_sha256": "2dfb53f132b1463e9015e79c90ace09b421ad7e748261c7cab22e1157d4eba94",
-      "en_sha256": "860c23cecad8f5f23fa448065cc6266adcd9c992699670376654b24ed96adf9e",
-      "origin": "ai"
+      "en_sha256": "860c23cecad8f5f23fa448065cc6266adcd9c992699670376654b24ed96adf9e"
     },
     "dataList[id=announcer_ally_specialbuff_29_1].dlg": {
-      "pl": "Haah... wy to dopiero jesteście coś, wiecie? Co was tak zmotywowało? Obietnica grilla z wielora po wszystkim?",
+      "pl": "Ha… Śmieszne z was dranie. Obiecałem imprezę z wielorybem z grilla po robocie, to wam się zachciało?",
       "kr_sha256": "985a6bf2a7d1706bde348958f31499886edd9c7d7c2dfd06a02c3b3fc1388763",
-      "en_sha256": "e4a46ed9cd6c3e9a2269191fdc5141343d5643a20586fc3a928bb130d9e56041",
-      "origin": "ai"
+      "en_sha256": "e4a46ed9cd6c3e9a2269191fdc5141343d5643a20586fc3a928bb130d9e56041"
     },
     "dataList[id=announcer_ally_specialdebuff_29_1].dlg": {
-      "pl": "Co... co to dziwactwo na tobie? Zedrzyj to. Mówiłem wam, byście przestali podnosić dziwne gówno z ziemi, nie mówiłem?",
+      "pl": "Ty… czemu nagle przyłazisz z czymś dziwnym? Mówiłem, żeby takie rzeczy otrzepywać zawczasu.",
       "kr_sha256": "c577af72a70a832b5484a1d13f8b5c2a308f6f5a212ba9a5b79f54a0303400ab",
-      "en_sha256": "4fbdc69a6edd679d20f7ec5c20fa4f3bfde66bcce477f22acb1c0a6d566f9d0c",
-      "origin": "ai"
+      "en_sha256": "4fbdc69a6edd679d20f7ec5c20fa4f3bfde66bcce477f22acb1c0a6d566f9d0c"
     },
     "dataList[id=announcer_cheer_29_1].dlg": {
-      "pl": "Oh, jak rozkoszne, jak miękkie... Stary, to szczytowy dzień fryzury dla mnie. Nic nigdy nie idzie źle, gdy budzę się po rozkosznej stronie łóżka.",
+      "pl": "Ta stabilność, ta miękkość w dłoni, ta puszys… Pierwsza klasa. W taki pu-szy-sty dzień nic nie może pójść źle.",
       "kr_sha256": "a7c5d2c231e4f50f79c2591d81b08a02852249664ac298d261e93fa233b1f62a",
-      "en_sha256": "7a707e5f60d5a8b034f6a351aa0614deececc28fd91b8eb14c3d71bc866337f3",
-      "origin": "ai"
+      "en_sha256": "7a707e5f60d5a8b034f6a351aa0614deececc28fd91b8eb14c3d71bc866337f3"
     },
     "dataList[id=announcer_cheer_29_2].dlg": {
-      "pl": "Po prostu nie pojmuję, jak ktoś może sam wpisać się do Księgi Zemsty. Środek nie ma wtykanego kciuka jak... no właśnie, Kciuk. I nie jesteśmy zawiło-tajemniczy jak Index... No to jak to możliwe?",
+      "pl": "Ci zapisani w księdze zawsze mnie zdumiewają. Przecież nasz Środkowy nie jest surowy jak Kciuk ani nie żąda niepojętych rzeczy jak Wskaziciel.",
       "kr_sha256": "1eb3a013e9991ba273716a2f7d69ea9ed6429047a25e5d741448c35b311a5d13",
-      "en_sha256": "88f587415d84d4edb3383fa3e01bb662dcf327e844bfec6ab1405f8a362e5f52",
-      "origin": "ai"
+      "en_sha256": "88f587415d84d4edb3383fa3e01bb662dcf327e844bfec6ab1405f8a362e5f52"
     },
     "dataList[id=announcer_danger_29_1].dlg": {
-      "pl": "Mógłbym załatwić ten problem za was, ale... Nie mogę złamać prośby Wielkiej Siostry, bym się nie mieszał. Ale... jeśli mielibyście paść w tej bitwie... Zmuszę ich do zapłaty. Mam słowo.",
+      "pl": "Mógłbym to załatwić za was… ale nie mogę złamać prośby Wielkiej Siostry, żebym nie ruszał się z miejsca. Za to… jeśli zginiecie, uraza… zostanie spłacona, słowo.",
       "kr_sha256": "0b9e29cfccfd23429ba2990c4d61d6a94573d9e6d1bd3649dcc17524a48d6322",
-      "en_sha256": "36452edd1b1efa83829c089325629f153d7f6c5ccd6d3ad156b8c65df0f4fda2",
-      "origin": "ai"
+      "en_sha256": "36452edd1b1efa83829c089325629f153d7f6c5ccd6d3ad156b8c65df0f4fda2"
     },
     "dataList[id=announcer_disadvatk_attr_29_1].dlg": {
-      "pl": "Bezwaga, bez uroku... Co za szczeciniasty cios.",
+      "pl": "Bez ciężaru, bez stylu, ta pięść… Szorstka.",
       "kr_sha256": "b0f67e7ba9e9d22bb499d2f1410ed954f6dff66583c2341f77bc36173b55545b",
-      "en_sha256": "b7a8decbaa2c1b7ad461d222e62e548feba5587b1825696b52b968180e7853b5",
-      "origin": "ai"
+      "en_sha256": "b7a8decbaa2c1b7ad461d222e62e548feba5587b1825696b52b968180e7853b5"
     },
     "dataList[id=announcer_disadvatk_physical_29_1].dlg": {
-      "pl": "Młody... samo bicie to nie wszystko w walce. Masz nogi, pamiętasz? Nie zapominaj o kopaniu.",
+      "pl": "No nie… Same pięści to nie wszystko. Trzeba mieszać z kopniakami.",
       "kr_sha256": "30f6a41176e2e44d56465167f55070568080066314c3fde47feff6092642f7e1",
-      "en_sha256": "cbe3d370d2c5a55991a2a02944b93be9c3a5c0daf90e48605c2c751ffc79a368",
-      "origin": "ai"
+      "en_sha256": "cbe3d370d2c5a55991a2a02944b93be9c3a5c0daf90e48605c2c751ffc79a368"
     },
     "dataList[id=announcer_enemy_adv_29_1].dlg": {
-      "pl": "Środek pamięta, zawsze. Zapamiętam każdą drobną paskudną rzecz, którą zrobili mojej rodzinie dziś tu... i dopilnuję, by za to zapłacili!",
+      "pl": "Środkowy zawsze pamięta. Wszystkie te świństwa, które tamci zrobili dziś naszej rodzinie… odpłacimy z nawiązką!",
       "kr_sha256": "8ea2d738ceece6b7f8157587239e74fb4c524fd3bc8820c555a2bb3192ffdd2b",
-      "en_sha256": "fef93a9ccbb8a8b47dca6fe858ce49300f75fa2d4ffbad139d27996da3cde0bb",
-      "origin": "ai"
+      "en_sha256": "fef93a9ccbb8a8b47dca6fe858ce49300f75fa2d4ffbad139d27996da3cde0bb"
     },
     "dataList[id=announcer_enemy_break_29_1].dlg": {
-      "pl": "Powalenie na ziemię nie było karą, gdybyście czuli się szczęśliwymi.",
+      "pl": "Jeśli ktoś myślał, że jak padnie, to nie zapłaci za winy, to grubo się myli.",
       "kr_sha256": "4507c8c8d8423486efbb1c1e35c0014dfed43b2ac03fb0a93b1b214aaeb265a2",
-      "en_sha256": "6804ae4324fd5cdae6bd908b6da4bb0cb05406bb7dcaa6fd3ed4f83c58473565",
-      "origin": "ai"
+      "en_sha256": "6804ae4324fd5cdae6bd908b6da4bb0cb05406bb7dcaa6fd3ed4f83c58473565"
     },
     "dataList[id=announcer_enemy_destroy_29_1].dlg": {
-      "pl": "Yeahhh! Obijcie im mordy na kark!",
+      "pl": "Dobra! Tak się to rozwala!",
       "kr_sha256": "7fef96d7a28f503e29673dfafc0091695afcb254f60540ba16a43e7c71df9dd3",
-      "en_sha256": "99691b538e423c9f5730e38d41938e0a7278582faacd2e6fe065669d99a9c30c",
-      "origin": "ai"
+      "en_sha256": "99691b538e423c9f5730e38d41938e0a7278582faacd2e6fe065669d99a9c30c"
     },
     "dataList[id=announcer_enemy_destroy_29_2].dlg": {
-      "pl": "Teraz widzicie, co się dzieje z tymi, co irytują Środek. Całkowita likwidacja.",
+      "pl": "Teraz już wiecie. Kto podpadnie Środkowemu, ten oberwie. Na pewno.",
       "kr_sha256": "9e14fbc6c677da6bd63e95d52f7cfbea8e649d852bb2a6c8e89a8ed07ac07609",
-      "en_sha256": "42f5fbd08cc9e68db2e42b00fbeae9fbb14643aedf2a7cda08933ef3c6869ce3",
-      "origin": "ai"
+      "en_sha256": "42f5fbd08cc9e68db2e42b00fbeae9fbb14643aedf2a7cda08933ef3c6869ce3"
     },
     "dataList[id=announcer_enemy_specialbuff_29_1].dlg": {
-      "pl": "Tytuł 72, Sekcja 3, Rząd D, Linia 4. Grożenie członkowi Środka środkami pochodzącymi z użycia niezarejestrowanych procedur wzmacniających. Kara: bito do śmierci.",
+      "pl": "Artykuł 72, ustęp 3, wiersz D, kolumna 4. Zagrożenie Środkowemu za pomocą niezidentyfikowanego zabiegu wzmacniającego. Bicie aż do śmierci.",
       "kr_sha256": "a082756be231d40b15641f12371dea9c95f1ca2510bcaab20df0764fd60be4c8",
-      "en_sha256": "0e1daced69bc991a7dad3a368a15dff66c36b0060297940ec555249bba826f9a",
-      "origin": "ai"
+      "en_sha256": "0e1daced69bc991a7dad3a368a15dff66c36b0060297940ec555249bba826f9a"
     },
     "dataList[id=announcer_enemy_specialdebuff_29_1].dlg": {
-      "pl": "Co, myśleliście, że polityka zemsty Środka to tylko groźba? Zrobimy cokolwiek, jeśli znaczy to, że możemy dokonać zemsty.",
+      "pl": "Myślałeś, że zemsta Środkowego to tylko przemoc? Jeśli da się spłacić urazę, nie ma powodu przebierać w środkach.",
       "kr_sha256": "2f42955cacb25eb93c57179b3f681dfda62e76b4a29c0aa8cc676ccb86206775",
-      "en_sha256": "e5f6bfc0fae5bad13fc86577f12a4e6f7be397d1cb93cf88c261063a66996e49",
-      "origin": "ai"
+      "en_sha256": "e5f6bfc0fae5bad13fc86577f12a4e6f7be397d1cb93cf88c261063a66996e49"
     },
     "dataList[id=announcer_enemy_specialgimmick_29_1].dlg": {
-      "pl": "Co to diabli było? Nigdy czegoś takiego nie widziałem... Miasto to naprawdę pełno dziwnego gówna.",
+      "pl": "A to co znowu? Nie znam tej techniki… Ciągle się człowiek napatrzy na najdziwniejsze rzeczy.",
       "kr_sha256": "7db719846260c24113f1846f2849fbb2ccb8417a4aa244e843cb70ba018df340",
-      "en_sha256": "6a992ee8dbd0d1be543f18a6147b1624cfde5229a98ca0a4f9142843d113201a",
-      "origin": "ai"
+      "en_sha256": "6a992ee8dbd0d1be543f18a6147b1624cfde5229a98ca0a4f9142843d113201a"
     },
     "dataList[id=announcer_enemy_specialskill_29_1].dlg": {
-      "pl": "Napotwornie umieją rozgrzać main event, co... Cz. Chłopcy, podskoczcie temu łobuzowi najpierw!",
+      "pl": "Ale głośny ten main event… Cz. Wszyscy razem, najpierw to!",
       "kr_sha256": "a6494f6711fbac5c49c5a1430805b636022d8c030b93d20252a5071bc9089cb6",
-      "en_sha256": "207d4c794e507274be6a30189c72569085790486fc5ab5e04df1184b9629b4f7",
-      "origin": "ai"
+      "en_sha256": "207d4c794e507274be6a30189c72569085790486fc5ab5e04df1184b9629b4f7"
     },
     "dataList[id=announcer_equip_29_1].dlg": {
-      "pl": "Zdecydowanie wolę być sam w wirze, ale... Ja, Ricardo, przyjmuję teraz tę rolę na prośbę Wielkiej Siostry!",
+      "pl": "Samo wydawanie rozkazów to nie w moim guście… ale Wielka Siostra poprosiła, więc przyszedłem. Ja, Ricardo!",
       "kr_sha256": "9d3922825efe9d774b9af1e7e6b708d5a1ba33ab71fe6661f8a8c7aae43c50ce",
-      "en_sha256": "1514a4795364bc074ac48bef7ce525042d09afdb8b4d800b68c4e43494c9a7b0",
-      "origin": "ai"
+      "en_sha256": "1514a4795364bc074ac48bef7ce525042d09afdb8b4d800b68c4e43494c9a7b0"
     },
     "dataList[id=announcer_killenemy_29_1].dlg": {
-      "pl": "Ich grzech jest zbyt poważny, by zapłacić go jednym życiem... No to ruszamy, wykonujemy wszystkich w środku! Włączając tamtych, kurczowo tuliących się w kącie!",
+      "pl": "Na śmierć jednego to za wielka wina… Tamci, co się trzęsą w kącie, też idą na egzekucję!",
       "kr_sha256": "3c94ceabb2ea23ba7629ffe3bec70575a451ad6dc5864ee0ca95ca80183fbe98",
-      "en_sha256": "0eeea254b6e15eeaa0e4abe0ab66b5b4ea496d5a5f42b564c2cf432a832161b3",
-      "origin": "ai"
+      "en_sha256": "0eeea254b6e15eeaa0e4abe0ab66b5b4ea496d5a5f42b564c2cf432a832161b3"
     },
     "dataList[id=announcer_multikillally_29_1].dlg": {
-      "pl": "Dammit… to przypomina mi tego skurwysyna. Jakiś czas temu ten wściekły pies wparował do naszej południowej filii znikąd i zaczął rzezać naszych seniorów w lewo i w prawo.\\nŚrodek wszystkich czterech kierunków świata wciąż pamięta tamten dzień — a my dokonamy naszej zemsty... nieważne co...",
+      "pl": "Cholera… Przypomina mi się ten drań. Kiedyś przez jednego wściekłego psa starsi bracia i siostry z południa zostali wybici, zanim zrozumieli, co się dzieje.\nŚrodkowy ze wschodu, zachodu, północy i południa nie zapomina tamtego dnia i ciągle zgrzyta zębami. Ta uraza na pewno…",
       "kr_sha256": "85efd5eda2f1318dcb2fda98a89fd880a4001999571fdb0d7e6e05f3790cafd9",
-      "en_sha256": "4bc7f01b1823c321b000dc530b181524c8fc029d65256888ddd91767f5f24d30",
-      "origin": "ai"
+      "en_sha256": "4bc7f01b1823c321b000dc530b181524c8fc029d65256888ddd91767f5f24d30"
     },
     "dataList[id=announcer_multikillenemy_29_1].dlg": {
-      "pl": "Ha ha! O, tak. To jest piekielnie odlotowe!",
+      "pl": "Ha, ha! Tak jest. Takie widowisko to rozumiem!",
       "kr_sha256": "4eaa836ea6e0f1c515a479848ef9d9cde0c75f035c09b24f5eed466b43d4196d",
-      "en_sha256": "26a07ffaedd80f00ca7abe8ce3008ace0c824a2c71c269edca9218580f895b7f",
-      "origin": "ai"
+      "en_sha256": "26a07ffaedd80f00ca7abe8ce3008ace0c824a2c71c269edca9218580f895b7f"
     },
     "dataList[id=announcer_round_givebigdmg_29_1].dlg": {
-      "pl": "Ohh tak! Bardzo sprytne dopasowanie granic kary do klauzul Tytułu 13, Sekcji 2. Heh.",
+      "pl": "Tak! Akurat na wpół zatłuczony! Idealnie, żeby się zmieścić w artykule 13, ustępie 2. Heh.",
       "kr_sha256": "acfcbbcb49eb8aea753d3cc160e5a948acf45d5fb6719697039c781360c60b71",
-      "en_sha256": "8a64283f027f7999e4139be817d6ed344d375077bfe4d97831caff582b4ed4bc",
-      "origin": "ai"
+      "en_sha256": "8a64283f027f7999e4139be817d6ed344d375077bfe4d97831caff582b4ed4bc"
     },
     "dataList[id=announcer_round_givebigdmg_29_2].dlg": {
-      "pl": "Cudowna robota tam! Teraz domknijcie to porządnie, a wręczę wam naklejkę kotka edycji limitowanej na wasze Księgi Zemsty!",
+      "pl": "Dobra robota! Jak to dokończycie, przykleję wam do ksiąg zemsty specjalną limitowaną naklejkę z kotkiem!",
       "kr_sha256": "0c35f750bc9fb82cf35d912193c0618079b36b72e0926613343f3d80a8b8bcb2",
-      "en_sha256": "66680ff60182241be296ea1ddbbc45dbc430035df6cc7a21effd56c611b34ede",
-      "origin": "ai"
+      "en_sha256": "66680ff60182241be296ea1ddbbc45dbc430035df6cc7a21effd56c611b34ede"
     },
     "dataList[id=announcer_round_takebigdmg_29_1].dlg": {
-      "pl": "Haha! To było porządnie dobre! Znaleźliście sobie chłopcy zabawnego przeciwnika.",
+      "pl": "Ha, ha! Ale porządnie dostaliście! Trafiliście na całkiem zabawnego przeciwnika.",
       "kr_sha256": "d5b590817316217afcd222e967193e406e95e4435e1da2aae0b3e57fc2e991fb",
-      "en_sha256": "7166391c806e11421963973106b3284c2b3fbcaacdc837da2dd50eefeb652f85",
-      "origin": "ai"
+      "en_sha256": "7166391c806e11421963973106b3284c2b3fbcaacdc837da2dd50eefeb652f85"
     },
     "dataList[id=announcer_round_takebigdmg_29_2].dlg": {
-      "pl": "Mam nadzieję, że wszyscy wciąż stojecie po tym. Musimy pokazać im, co znaczy zadzierać ze Środkiem!",
+      "pl": "Chyba nikt nie padnie od czegoś takiego. Musimy pokazać, co znaczy atakować Środkowego!",
       "kr_sha256": "f12cb09d55a5a36e91b1138b933c5f2baf07198a6a5cbc284995c25abbedc63a",
-      "en_sha256": "36ebf4a9011dc9663e2e28ea55d96083bb980b72a2bf721fb965cc9ce57a004b",
-      "origin": "ai"
+      "en_sha256": "36ebf4a9011dc9663e2e28ea55d96083bb980b72a2bf721fb965cc9ce57a004b"
     },
     "dataList[id=announcer_specialcheer_29_1].dlg": {
-      "pl": "Wszystko okej tam? Wyglądacie, jakby ktoś zdupał wam na śniadanie.",
+      "pl": "Wszystko gra? Wyglądacie jak trupy.",
       "kr_sha256": "cc960d8237675c6bfc613a85bf6ad95f0888514b6d8c47d157f65a401d7d9586",
-      "en_sha256": "13e375459251ab7f614b22ced36dd82814e51326bda152cbe13c8aa1db285035",
-      "origin": "ai"
+      "en_sha256": "13e375459251ab7f614b22ced36dd82814e51326bda152cbe13c8aa1db285035"
     },
     "dataList[id=announcer_specialcheer_29_2].dlg": {
-      "pl": "Patrzcie, jak nie macie, to nie macie. Przestańcie upierać się i wycofajcie, by ja albo inni seniori mogli wstąpić i to ogarnąć.",
+      "pl": "Jak naprawdę nie dajecie rady, nie upierajcie się i się wycofajcie. Resztą zajmę się ja albo inne siostry i bracia.",
       "kr_sha256": "3be70b3866e0b22bf073f2b74f996beaf9c3ab06d4675f01460b3f81a124afe0",
-      "en_sha256": "744b73d5ec42a84d0d785ea845cff4108b88afac7a83c157fbb74496f9ac1b0c",
-      "origin": "ai"
+      "en_sha256": "744b73d5ec42a84d0d785ea845cff4108b88afac7a83c157fbb74496f9ac1b0c"
     },
     "dataList[id=announcer_wait_29_1].dlg": {
-      "pl": "Powinienem zabrać was, chłopcy, do moich seniorów na wschodzie. Chętnie zobaczę znowu ich unikalne techniki i poddam was ocenom.",
+      "pl": "Kiedyś trzeba będzie zabrać was do starszych braci na wschodzie. Chętnie znów zobaczę ich niesamowity styl walki, a i wam przyda się ocena po długiej przerwie.",
       "kr_sha256": "b696950efdf10749e09c4345b59f0b84a333eed210581923fd1b0eb7a74a894e",
-      "en_sha256": "16293d2a92f024961493802fffcd6306ab54035e2c23c2c816ea5faa3b3315be",
-      "origin": "ai"
+      "en_sha256": "16293d2a92f024961493802fffcd6306ab54035e2c23c2c816ea5faa3b3315be"
     }
   }
 }

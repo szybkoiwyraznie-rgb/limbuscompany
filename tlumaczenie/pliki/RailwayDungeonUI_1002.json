@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=railway_1001_bgm_reward_desc].content": {
-      "pl": "Ukończ Kolej Załamania — Linię 1 BokGak",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linię 1 BokGak",
       "kr_sha256": "dfcd43be776475f75f24b10f9fa5142f84507cc694cff489bf180edc1fcd7160",
       "en_sha256": "3b3adbb6f680618cb5034e3a46d5c7f178688b5825021a7370cd1d98145980d5",
       "origin": "ai"
     },
     "dataList[id=railway_1002_bgm_reward_desc].content": {
-      "pl": "Ukończ Kolej Załamania — Linię 2 BokGak",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linię 2 BokGak",
       "kr_sha256": "198e81bb5d5b8367f44398e51fee9c73cad6b44daec360b1c5db7a1793cb5cbd",
       "en_sha256": "aa3fbbcc8bdaecae8832137badaaa81252416a2df6536896a4d7606c02e82ae9",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=railway_6_bgm_reward_desc].content": {
-      "pl": "Ukończ Kolej Załamania — Linię 6",
+      "pl": "Ukończ Lustrzaną Kolej Refrakcyjną — Linię 6",
       "kr_sha256": "06b824666e113712c04b79550039052b7ab292b3c9209d723fc80ebecc0a16d8",
       "en_sha256": "1daee5ebc7619f74da56730bff30a5b6cfda3971fee5914c11e8d27ea8765794",
       "origin": "ai"

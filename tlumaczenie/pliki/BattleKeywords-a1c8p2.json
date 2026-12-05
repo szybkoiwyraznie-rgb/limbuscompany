@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=BurstStop].desc": {
-      "pl": "Wartość bazowa: 4\n- Obrzęd Śmierci\n- Gdy wywołane zostaje Rozdarcie, a jednostka ma 3 lub więcej Spętań, maleje o 1.\n- Przy utracie wartości podnosi Próg Oszołomienia o 10\n- Przy wartości 0 podnosi Próg Oszołomienia o Siłę Rozdarcia, po czym znika\n- ※ Ten efekt nie odnawia się.",
+      "pl": "Wartość bazowa: 4\n- Obrzęd Śmierci\n- Gdy wywołane zostaje Rozerwanie, a jednostka ma 3 lub więcej Spętań, maleje o 1.\n- Przy utracie wartości podnosi Próg Przełamania o 10\n- Przy wartości 0 podnosi Próg Przełamania o Siłę Rozerwania, po czym znika\n- ※ Ten efekt nie odnawia się.",
       "kr_sha256": "7b9b3af698664847ab16d969fc684bf31a3b0395fc05ccd9ac2e688c13f91c4e",
       "en_sha256": "ed4bf96b3db6b22d564c08f30e3003a6c6563535ef91c565bcb9f7b2578f5968",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=BurstWave].desc": {
-      "pl": "Wartość bazowa: 10\n- Obrzęd Śmierci\nGdy jednostka, która nałożyła ten efekt, wywołuje Rozdarcie, maleje o 1.\n- Dodatkowo o 1 maleje wartość losowego Obrzędu Śmierci na tej jednostce (poza tym Obrzędem)\n- Przy wartości 0 znika\n- ※ Ten efekt nie odnawia się.",
+      "pl": "Wartość bazowa: 10\n- Obrzęd Śmierci\nGdy jednostka, która nałożyła ten efekt, wywołuje Rozerwanie, maleje o 1.\n- Dodatkowo o 1 maleje wartość losowego Obrzędu Śmierci na tej jednostce (poza tym Obrzędem)\n- Przy wartości 0 znika\n- ※ Ten efekt nie odnawia się.",
       "kr_sha256": "c07ed25953a7de47f0019d704723de343b4414cc00dbc622c7c09a9b575dd16b",
       "en_sha256": "04ba50c95353117807961bca5e3ea472fe55e893071c9d4e7efdca0c168f67d2",
       "origin": "ai"
@@ -37,7 +37,7 @@
       "origin": "ai"
     },
     "dataList[id=BurstWeakness].desc": {
-      "pl": "Wartość bazowa: 5\n- Obrzęd Śmierci\n- Jeżeli Szybkość celu jest większa, a różnica Szybkości wynosi 5 lub więcej: gdy przy trafieniu wywołane zostaje Rozdarcie, maleje o 1.\n- Przy utracie wartości zyskuje 1 Spadek Poziomu Obrony na następną turę (1 raz na turę)\n- Przy wartości 0 zyskuje 3 Spadek Poziomu Obrony i 1 Spętanie na następną turę, po czym znika\n- ※ Ten efekt nie odnawia się.",
+      "pl": "Wartość bazowa: 5\n- Obrzęd Śmierci\n- Jeżeli Szybkość celu jest większa, a różnica Szybkości wynosi 5 lub więcej: gdy przy trafieniu wywołane zostaje Rozerwanie, maleje o 1.\n- Przy utracie wartości zyskuje 1 Spadek Poziomu Obrony na następną turę (1 raz na turę)\n- Przy wartości 0 zyskuje 3 Spadek Poziomu Obrony i 1 Spętanie na następną turę, po czym znika\n- ※ Ten efekt nie odnawia się.",
       "kr_sha256": "fbde8833137dab90b2ca4fc2cdd23988913dfc7a9241509cbf7c02ca1f1a164a",
       "en_sha256": "34bb254a104ff7a97180dc6d7f17fdf92e92f22faedc497aef4638ef413be9a9",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=MadFeather].desc": {
-      "pl": "- Maks. stosów: 10\n- Na koniec tury zyskuje (stosy/2) Licznika Rozdarcia i Licznika Krwawienia (zaokrąglone w dół)\n- Na koniec tury traci 1 stos",
+      "pl": "- Maks. stosów: 10\n- Na koniec tury zyskuje (stosy/2) Licznika Rozerwania i Licznika Krwawienia (zaokrąglone w dół)\n- Na koniec tury traci 1 stos",
       "kr_sha256": "4d42637e23e5c1309edf95ba1d2d3c5636080436cb8f179a14b30334612596a5",
       "en_sha256": "239ceee89aaa4b313ae6f7a3714160f983bb76d4dff3ff4f3369bb1e370a5c94",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=MadFeather_LowMorale].desc": {
-      "pl": "- Niskie Morale\nNa początku tury zyskuje 1 Wrażliwości i 1 Wzrost Leczenia HP. Przy trafieniu nakłada 1 Rozdarcie i 1 Krwawienie",
+      "pl": "- Niskie Morale\nNa początku tury zyskuje 1 Wrażliwości i 1 Wzrost Leczenia HP. Przy trafieniu nakłada 1 Rozerwanie i 1 Krwawienie",
       "kr_sha256": "4fd671109402103a493545c16ca87f93ea89a5fcf7672daed32f38fc9945d9ea",
       "en_sha256": "62a6173878375dc2232c15934d97fde90a23b83ce9f0b306461cb7c52665bb07",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=MadFeather_Panic].desc": {
-      "pl": "- Panika\nNa początku tury zyskuje 2 Wrażliwości i 2 Wzrost Leczenia HP. Przy trafieniu nakłada 1 Rozdarcie i 1 Krwawienie",
+      "pl": "- Panika\nNa początku tury zyskuje 2 Wrażliwości i 2 Wzrost Leczenia HP. Przy trafieniu nakłada 1 Rozerwanie i 1 Krwawienie",
       "kr_sha256": "ba855b099a2fed72f2781f097483ea5c50033e857d458d194d510dd12f501a6c",
       "en_sha256": "b262ea81ff297ec8c25cc0c3d1c00cef2b29b19728c75df1ad83f0eed19df849",
       "origin": "ai"
@@ -193,7 +193,7 @@
       "origin": "ai"
     },
     "dataList[id=OminousTalisman].desc": {
-      "pl": "- Wartość bazowa: 10\n- Przy spadku do 0 stosów otrzymuje obrażenia Obżarstwa i obrażenia Poczytalności równe Sile Rozdarcia, po czym znika (maks. obrażeń Poczytalności: 20)\n- Gdy Złowieszczy Talizman maleje, zyskuje Siłę Rozdarcia równą utraconej liczbie, a Licznik Rozdarcia rośnie o połowę tej liczby (zaokrąglone w dół)\n※ Ten efekt nie odnawia się",
+      "pl": "- Wartość bazowa: 10\n- Przy spadku do 0 stosów otrzymuje obrażenia Obżarstwa i obrażenia Poczytalności równe Sile Rozerwania, po czym znika (maks. obrażeń Poczytalności: 20)\n- Gdy Złowieszczy Talizman maleje, zyskuje Siłę Rozerwania równą utraconej liczbie, a Licznik Rozerwania rośnie o połowę tej liczby (zaokrąglone w dół)\n※ Ten efekt nie odnawia się",
       "kr_sha256": "4cf2b29f109595a2828bd3855f4152cefdc206c81deff8f03fb9deabf2a71a8f",
       "en_sha256": "7079102a217892a43e8aa7322e601f9542bbd81e30e10b3c03a77fc8f3b879fe",
       "origin": "ai"
@@ -301,31 +301,31 @@
       "origin": "ai"
     },
     "dataList[id=UncontrolledChargeAxe_LowMorale].desc": {
-      "pl": "- Niskie Morale\nW Starciu z celami posiadającymi Rozdarcie zyskuje +3 Liczby Ładunków i 1 Wrażliwości (2 razy na turę)",
+      "pl": "- Niskie Morale\nW Starciu z celami posiadającymi Rozerwanie zyskuje +3 Liczby Ładunków i 1 Wrażliwości (2 razy na turę)",
       "kr_sha256": "b544ece9fc2619b8f3318540df4d038cdbb123d61dc8527546034dc0a4adef8d",
       "en_sha256": "cb7b353efd34f0c52a0c2a307e4e07ebeeea25bfd72d2a036fd3ce6246365ab3",
       "origin": "ai"
     },
     "dataList[id=UncontrolledChargeAxe_LowMorale].name": {
-      "pl": "Wsteczny Prąd Obwodu Ładowania",
+      "pl": "Wsteczny Prąd Obwodu Ładunku",
       "kr_sha256": "5ba8e57bdcd15e9903c2fbe7d3e1255bf85452bbedaae52b107468249e4f688a",
       "en_sha256": "c916a3a2e005c5ace35f7a26888418e245402215d82f1f6cbe748a2e591f99d5",
       "origin": "ai"
     },
     "dataList[id=UncontrolledChargeAxe_Panic].desc": {
-      "pl": "- Panika\nW Starciu z celami posiadającymi Rozdarcie zyskuje +5 Liczby Ładunków, 1 Wzrost Obrażeń i 2 Wrażliwości (2 razy na turę)",
+      "pl": "- Panika\nW Starciu z celami posiadającymi Rozerwanie zyskuje +5 Liczby Ładunków, 1 Wzrost Obrażeń i 2 Wrażliwości (2 razy na turę)",
       "kr_sha256": "4de5c08b555e05c7e7da97ff7e9b0c63a77272f9877ca2e179051d095a3d6d39",
       "en_sha256": "d48a43ef32d915bad8c823bd1d87588463bd82da85020800fc74c72872d4d67b",
       "origin": "ai"
     },
     "dataList[id=UncontrolledChargeAxe_Panic].name": {
-      "pl": "Wsteczny Prąd Obwodu Ładowania",
+      "pl": "Wsteczny Prąd Obwodu Ładunku",
       "kr_sha256": "5ba8e57bdcd15e9903c2fbe7d3e1255bf85452bbedaae52b107468249e4f688a",
       "en_sha256": "c916a3a2e005c5ace35f7a26888418e245402215d82f1f6cbe748a2e591f99d5",
       "origin": "ai"
     },
     "dataList[id=WitheredWood_LowMorale].desc": {
-      "pl": "- Niskie Morale\n- Zyskuje 1 Wzrost Obrażeń, 1 Wrażliwości i 1 Wrażliwość na Rozdarcie",
+      "pl": "- Niskie Morale\n- Zyskuje 1 Wzrost Obrażeń, 1 Wrażliwości i 1 Wrażliwość na Rozerwanie",
       "kr_sha256": "af4cebf0e2a72d9be6bf540fc2e1cd98aca87cad00628b6685979a043a484efa",
       "en_sha256": "b18a9542a62771bedc1b3595e9b7bd8f96c1c9b28ff5a3f3b2a2d9c9110787ed",
       "origin": "ai"
@@ -337,7 +337,7 @@
       "origin": "ai"
     },
     "dataList[id=WitheredWood_Panic].desc": {
-      "pl": "- Panika\n- Zyskuje 2 Wzrostu Obrażeń, 2 Wrażliwości i 2 Wrażliwość na Rozdarcie",
+      "pl": "- Panika\n- Zyskuje 2 Wzrostu Obrażeń, 2 Wrażliwości i 2 Wrażliwość na Rozerwanie",
       "kr_sha256": "1c751a652679ae135737d00d506d2d3130a0ce84c7433f17ceedbf77cffd2c3d",
       "en_sha256": "7f029b7ea955ac9cff8718951fe07b1e0a3afcd15bf56f427b7723603ebe2fbc",
       "origin": "ai"

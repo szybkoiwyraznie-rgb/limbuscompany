@@ -9,8 +9,7 @@
     "dataList[id=815101].levelList[level=1].name": {
       "pl": "Wbicie",
       "kr_sha256": "92fb0c209941b125efdc8142ff948181404c0f26cc12e0e075020c4003d28f59",
-      "en_sha256": "fdbcce10bb64e78278fa01ea32ceef3c85079a4356ad7861441ef199eca1252f",
-      "origin": "ai"
+      "en_sha256": "fdbcce10bb64e78278fa01ea32ceef3c85079a4356ad7861441ef199eca1252f"
     },
     "dataList[id=815102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 5 [Combustion] i zwiększa Licznik [Combustion] o 2",
@@ -25,10 +24,9 @@
       "origin": "ai"
     },
     "dataList[id=815102].levelList[level=1].name": {
-      "pl": "Bicz Ogonem",
+      "pl": "Smagnięcie ogonem",
       "kr_sha256": "cb42108e99ee13e68fd6ede1a82c57ed915775da213e6dd5279c16504a0627ac",
-      "en_sha256": "032b86c554fe85ae206596c237763df5ba5448163fca0708206d2cbb5057f814",
-      "origin": "ai"
+      "en_sha256": "032b86c554fe85ae206596c237763df5ba5448163fca0708206d2cbb5057f814"
     },
     "dataList[id=815103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 Licznika [Combustion]",
@@ -61,10 +59,9 @@
       "origin": "ai"
     },
     "dataList[id=815103].levelList[level=1].name": {
-      "pl": "Wdmuchnięcie Tchnienia",
+      "pl": "Tchnięcie oddechu",
       "kr_sha256": "ef7a7c58c065bd5ec76410951523edb8a4f2a0eae2200a34ba6919066d817e9b",
-      "en_sha256": "4cab7fd4a16d3ea38ab295d31c28adfaf9a240bca2cef989e44ded22680214d2",
-      "origin": "ai"
+      "en_sha256": "4cab7fd4a16d3ea38ab295d31c28adfaf9a240bca2cef989e44ded22680214d2"
     },
     "dataList[id=815104].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje w następnej turze 1 [AttackDmgUp_Weak]",
@@ -81,8 +78,7 @@
     "dataList[id=815104].levelList[level=1].name": {
       "pl": "Kontra",
       "kr_sha256": "3690acde30b8feb284afac918def49647698c65cc98ef2849e7bad69341fec13",
-      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
-      "origin": "ai"
+      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=815201].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Sinking] i 2 Licznika [Sinking]",
@@ -97,10 +93,9 @@
       "origin": "ai"
     },
     "dataList[id=815201].levelList[level=1].name": {
-      "pl": "Wpadnięcie",
+      "pl": "Wskok",
       "kr_sha256": "5d9c6c751f037bad358bef26affb2892ed251c8823817770bd42dcb4c10fc580",
-      "en_sha256": "74300134a107a4a069f0b800f46a06e330a86be7daac8d7740d944cc1f8ae325",
-      "origin": "ai"
+      "en_sha256": "74300134a107a4a069f0b800f46a06e330a86be7daac8d7740d944cc1f8ae325"
     },
     "dataList[id=815202].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Sinking] i zwiększa Licznik [Sinking] o 3",
@@ -115,10 +110,9 @@
       "origin": "ai"
     },
     "dataList[id=815202].levelList[level=1].name": {
-      "pl": "Zgryzienie",
+      "pl": "Ostra odpowiedź",
       "kr_sha256": "0673d9b05eab5e3a81bed492ebd6c6f245bb8db8c574b52c1509691a4d75d051",
-      "en_sha256": "47cd91d6d8bba3819f26df8f70e249b39dc8933036b3f6849d4007aa81cc7fa7",
-      "origin": "ai"
+      "en_sha256": "47cd91d6d8bba3819f26df8f70e249b39dc8933036b3f6849d4007aa81cc7fa7"
     },
     "dataList[id=815203].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 8 [Sinking]",
@@ -139,10 +133,9 @@
       "origin": "ai"
     },
     "dataList[id=815203].levelList[level=1].name": {
-      "pl": "Wodna Bomba",
+      "pl": "Bomba wodna",
       "kr_sha256": "b3574b7e1ac1dd19ed4024f7a414e18cb9f1b9bc2e041ea0a9974b09fa76cead",
-      "en_sha256": "db9b18ee60649063efec0457e63e8a8901fe75fc8e67d5010673aabfba9e8434",
-      "origin": "ai"
+      "en_sha256": "db9b18ee60649063efec0457e63e8a8901fe75fc8e67d5010673aabfba9e8434"
     },
     "dataList[id=815204].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] nakłada 2 [Sinking]",
@@ -153,8 +146,7 @@
     "dataList[id=815204].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=815301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Laceration] o 3",
@@ -175,10 +167,9 @@
       "origin": "ai"
     },
     "dataList[id=815301].levelList[level=1].name": {
-      "pl": "Dobycie Ostrza",
+      "pl": "Dobycie miecza",
       "kr_sha256": "4df915a1488bb4ab09941c0fd95a8974a67b304879bf81487c4bb7304b9d13b4",
-      "en_sha256": "207d026e1ef460be4af9b61111bc8534d4e2e92e9469a7ccfcb6bf552b9bd59d",
-      "origin": "ai"
+      "en_sha256": "207d026e1ef460be4af9b61111bc8534d4e2e92e9469a7ccfcb6bf552b9bd59d"
     },
     "dataList[id=815302].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Laceration] o 3",
@@ -223,10 +214,9 @@
       "origin": "ai"
     },
     "dataList[id=815302].levelList[level=1].name": {
-      "pl": "Paraliżer",
+      "pl": "Porażenie",
       "kr_sha256": "324042f5f59ff749bd003527aa8db279bb8b951a4f44beafd2a60516fa0964a5",
-      "en_sha256": "a14057f0214bae7282a0401f40fa85a184b8bc008dfec0c6a80630e8927934ab",
-      "origin": "ai"
+      "en_sha256": "a14057f0214bae7282a0401f40fa85a184b8bc008dfec0c6a80630e8927934ab"
     },
     "dataList[id=815303].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 1 [Breath] i zwiększa Licznik [Breath] o 1",
@@ -259,10 +249,9 @@
       "origin": "ai"
     },
     "dataList[id=815303].levelList[level=1].name": {
-      "pl": "Egzekucja",
+      "pl": "Rozprawa",
       "kr_sha256": "d8a160bd4a90a84d2aad523c9296c732d474b5dfe3f9a6b7a8f26316fb007cdd",
-      "en_sha256": "8c4587b0d81f3f73ba327fd1abaf0c01fb80fc3a490b04ccf5f6e94b9f1b07b0",
-      "origin": "ai"
+      "en_sha256": "8c4587b0d81f3f73ba327fd1abaf0c01fb80fc3a490b04ccf5f6e94b9f1b07b0"
     },
     "dataList[id=815304].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje 3 [Breath] i 1 Licznika [Breath]",
@@ -315,8 +304,7 @@
     "dataList[id=815304].levelList[level=1].name": {
       "pl": "Obalenie",
       "kr_sha256": "33f981dbc5d4b55125c3438cc18155e82756c9ed9a79dacb68fbbc4dab7f46de",
-      "en_sha256": "d3b5249ceee7a323d32abd57f63205618fbba48fbde71cc1b871802bbf6f0ddd",
-      "origin": "ai"
+      "en_sha256": "d3b5249ceee7a323d32abd57f63205618fbba48fbde71cc1b871802bbf6f0ddd"
     },
     "dataList[id=815305].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [SlashResistDown]",
@@ -349,10 +337,9 @@
       "origin": "ai"
     },
     "dataList[id=815305].levelList[level=1].name": {
-      "pl": "Łamanie Kości",
+      "pl": "Zmiażdżyć kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
-      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e",
-      "origin": "ai"
+      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     },
     "dataList[id=815306].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] zyskuje 4 [Breath]",
@@ -363,8 +350,7 @@
     "dataList[id=815306].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=815307].levelList[level=1].desc": {
       "pl": "zyskuje w następnej turze [Grudge] równy obrażeniom otrzymanym od Umiejętności, która wywołała Umiejętność kontrataku",
@@ -373,10 +359,9 @@
       "origin": "ai"
     },
     "dataList[id=815307].levelList[level=1].name": {
-      "pl": "Oddam Ciało",
+      "pl": "Poświęcić ciało",
       "kr_sha256": "d944fcaef320d3d7fe1dff98413f36a7bc465c43fdebcb234ed1718cbbdb2034",
-      "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0",
-      "origin": "ai"
+      "en_sha256": "880b673d55bd2fb9e2ee3b4ad59e152f564c0d214c001f360a94871c7cf654b0"
     },
     "dataList[id=815405].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [SlashResistDown]",
@@ -415,10 +400,9 @@
       "origin": "ai"
     },
     "dataList[id=815405].levelList[level=1].name": {
-      "pl": "Łamanie Kości",
+      "pl": "Zmiażdżyć kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
-      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e",
-      "origin": "ai"
+      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     },
     "dataList[id=815408].levelList[level=1].desc": {
       "pl": "[EnemyKill] zyskuje w następnej turze 3 [AttackUp] i 3 [DefenseUp]",
@@ -427,10 +411,9 @@
       "origin": "ai"
     },
     "dataList[id=815408].levelList[level=1].name": {
-      "pl": "Taniec Klingi",
+      "pl": "Taniec ostrzy",
       "kr_sha256": "bdd3dcd95e4961d3f3645f0dc3776cda437cd3af7217161704f6c2f6a0eeefdb",
-      "en_sha256": "d2f6facf21cd28d0a109a216d4c4288d1b2cc6d08016aae335c9538012108c7f",
-      "origin": "ai"
+      "en_sha256": "d2f6facf21cd28d0a109a216d4c4288d1b2cc6d08016aae335c9538012108c7f"
     },
     "dataList[id=815409].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zadaje stałe obrażenia równe wartości [Grudge].",
@@ -445,10 +428,9 @@
       "origin": "ai"
     },
     "dataList[id=815409].levelList[level=1].name": {
-      "pl": "Łamanie Kości",
+      "pl": "Zmiażdżyć kości",
       "kr_sha256": "884d0287c30a78f00929c1ed543efd1cd156d129c406a5226da27e704d209a7f",
-      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e",
-      "origin": "ai"
+      "en_sha256": "a965c4610b07eb25aea802413d68498d153679ec427fcac81e358bbd9a95b47e"
     }
   }
 }

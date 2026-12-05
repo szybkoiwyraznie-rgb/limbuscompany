@@ -31,10 +31,9 @@
       "origin": "ai"
     },
     "dataList[id=40000101].levelList[level=1].name": {
-      "pl": "Crimson Strike",
+      "pl": "Szkarłatny cios",
       "kr_sha256": "d006d16cb4cb34ee18179ea701e513c169d94d84c0e67281e199c1a9ee1c0465",
-      "en_sha256": "f887df992ab882f78b9cb2ca69a7f02156b15bb32846ca427301343ad20fd340",
-      "origin": "ai"
+      "en_sha256": "f887df992ab882f78b9cb2ca69a7f02156b15bb32846ca427301343ad20fd340"
     },
     "dataList[id=40000101].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 2",
@@ -67,10 +66,9 @@
       "origin": "ai"
     },
     "dataList[id=40000101].levelList[level=2].name": {
-      "pl": "Crimson Strike Second Form - Rupture (破)",
+      "pl": "Szkarłatny cios: forma 2 - Rozbicie",
       "kr_sha256": "c2a7ee5a1a370af5593113c76f5a4d3cf7f87f87d1bf40d0dfe3eb909384bc49",
-      "en_sha256": "7db918c7b3bfb1a028b6b221de4f04ef263698301f45594ab6dbcc8bfdd7f50e",
-      "origin": "ai"
+      "en_sha256": "7db918c7b3bfb1a028b6b221de4f04ef263698301f45594ab6dbcc8bfdd7f50e"
     },
     "dataList[id=40000101].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Burst] i zwiększa Licznik [Burst] o 2",
@@ -103,10 +101,9 @@
       "origin": "ai"
     },
     "dataList[id=40000101].levelList[level=3].name": {
-      "pl": "Crimson Strike Third Form - Might (强)",
+      "pl": "Szkarłatny cios: forma 3 - Moc",
       "kr_sha256": "c43db5321bfa87e6eb9c428ff83d0db46cb58e1c9d054d031faff283b5657a3d",
-      "en_sha256": "5714419d38c2e5bb60712662d3afda63c4bb1949b19029095d8629861e98bdbd",
-      "origin": "ai"
+      "en_sha256": "5714419d38c2e5bb60712662d3afda63c4bb1949b19029095d8629861e98bdbd"
     },
     "dataList[id=40000101].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Burst] i zwiększa Licznik [Burst] o 2",
@@ -145,10 +142,9 @@
       "origin": "ai"
     },
     "dataList[id=40000101].levelList[level=4].name": {
-      "pl": "Crimson Strike Fourth Form - Binding (束)",
+      "pl": "Szkarłatny cios: forma 4 - Spętanie",
       "kr_sha256": "492ac92b297200f11f1409915c92f3c84ea6203cab1eaedb6791999c76f8b731",
-      "en_sha256": "456aff1827b571d33a1d20895c94a2fe8a20072747de0368a6f84a9bca1069ed",
-      "origin": "ai"
+      "en_sha256": "456aff1827b571d33a1d20895c94a2fe8a20072747de0368a6f84a9bca1069ed"
     },
     "dataList[id=40000101].levelList[level=5].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Burst] i zwiększa Licznik [Burst] o 2",
@@ -199,10 +195,9 @@
       "origin": "ai"
     },
     "dataList[id=40000101].levelList[level=5].name": {
-      "pl": "Crimson Strike Fifth Form - March (進)",
+      "pl": "Szkarłatny cios: forma 5 - Natarcie",
       "kr_sha256": "29b07099c3c68111cd5fa1d6ed408822a2d6ac727a2a59b144ee444a8719adad",
-      "en_sha256": "b1b03fd71f8eca868dd794fd4d6f7408df5b09791a3674c92e287b3711c7bd96",
-      "origin": "ai"
+      "en_sha256": "b1b03fd71f8eca868dd794fd4d6f7408df5b09791a3674c92e287b3711c7bd96"
     },
     "dataList[id=40000102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 1",
@@ -265,10 +260,9 @@
       "origin": "ai"
     },
     "dataList[id=40000102].levelList[level=1].name": {
-      "pl": "Crimson Phoenix",
+      "pl": "Szkarłatny feniks",
       "kr_sha256": "eeb098870ed0f9de95c99afccbfcd169b4947b68305c84a1b6c49728c4b0053a",
-      "en_sha256": "b549f2ba946556c435132bebf3da52a50deba42d9dae2ea4dcfed36059657b81",
-      "origin": "ai"
+      "en_sha256": "b549f2ba946556c435132bebf3da52a50deba42d9dae2ea4dcfed36059657b81"
     },
     "dataList[id=40000102].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 2",
@@ -331,10 +325,9 @@
       "origin": "ai"
     },
     "dataList[id=40000102].levelList[level=2].name": {
-      "pl": "Crimson Phoenix Second Form - Rupture (破)",
+      "pl": "Szkarłatny feniks: forma 2 - Rozbicie",
       "kr_sha256": "f1038996ce1b565071cd3f61aa440933bee077f8b1a827ee2ef843917fb45537",
-      "en_sha256": "9fbb59a01e385369f95cdaf874033763e19bfa0703bd3990515fab990329b3c7",
-      "origin": "ai"
+      "en_sha256": "9fbb59a01e385369f95cdaf874033763e19bfa0703bd3990515fab990329b3c7"
     },
     "dataList[id=40000102].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 2",
@@ -409,10 +402,9 @@
       "origin": "ai"
     },
     "dataList[id=40000102].levelList[level=3].name": {
-      "pl": "Crimson Phoenix Third Form - Blaze (炎)",
+      "pl": "Szkarłatny feniks: forma 3 - Płomień",
       "kr_sha256": "2805bd7aac6bcdc77c0500fe9ee1393fbe4d4b4b26ff774d43dad20d242ddb66",
-      "en_sha256": "5be8b704a0c8228305c5a7aada3b6fe8376065547e2b861db684059b187a90f7",
-      "origin": "ai"
+      "en_sha256": "5be8b704a0c8228305c5a7aada3b6fe8376065547e2b861db684059b187a90f7"
     },
     "dataList[id=40000102].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 2",
@@ -505,10 +497,9 @@
       "origin": "ai"
     },
     "dataList[id=40000102].levelList[level=4].name": {
-      "pl": "Crimson Phoenix Fourth Form - Qi (氣)",
+      "pl": "Szkarłatny feniks: forma 4 - Energia",
       "kr_sha256": "0111f143e3ed45e0825f6afb55d01e56799987cab7ccf9cecde75fd4969d6589",
-      "en_sha256": "1a05099e26c57b207565bbddde7d851048b869db004b98b871a525c1af3d582a",
-      "origin": "ai"
+      "en_sha256": "1a05099e26c57b207565bbddde7d851048b869db004b98b871a525c1af3d582a"
     },
     "dataList[id=40000102].levelList[level=5].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 2",
@@ -595,13 +586,13 @@
       "origin": "ai"
     },
     "dataList[id=40000102].levelList[level=5].coinlist[#3].coindescs[#3].desc": {
-      "pl": "[CriticalEnemyTargetKillFail] używa Crimson Cleave na celu",
+      "pl": "[CriticalEnemyTargetKillFail] używa „Szkarłatne cięcie” na celu",
       "kr_sha256": "fea562f707c39ba26aa6b8e3d610bf2fdcf2013bf89f35b45d4230f7bebd551c",
       "en_sha256": "c53b9508017aeea15afffa27d99a6efc39fca52eba9d49f82371bd86a49d99a0",
       "origin": "ai"
     },
     "dataList[id=40000102].levelList[level=5].coinlist[#3].coindescs[#4].desc": {
-      "pl": "[CriticalEnemyTargetKill] używa Crimson Cleave na losowym wrogu",
+      "pl": "[CriticalEnemyTargetKill] używa „Szkarłatne cięcie” na losowym wrogu",
       "kr_sha256": "fac4b065da6d51a91b20107a43ec16fc938571103aad69b872cf013b7ebe8f0e",
       "en_sha256": "3253d61d5e4f90600cec8ef289350be60f447f644bf93adf265824dda7999702",
       "origin": "ai"
@@ -613,10 +604,9 @@
       "origin": "ai"
     },
     "dataList[id=40000102].levelList[level=5].name": {
-      "pl": "Crimson Phoenix Fifth Form - Wings (翼)",
+      "pl": "Szkarłatny feniks: forma 5 - Skrzydła",
       "kr_sha256": "61fd11fcde35272d4c3ecf91c9fb77efcc2d44151546efc3af0eeec935e7a69b",
-      "en_sha256": "4401be611e5762604402f38080888bbb11f08bd8cbcce8871ae4e2edd9bba7c4",
-      "origin": "ai"
+      "en_sha256": "4401be611e5762604402f38080888bbb11f08bd8cbcce8871ae4e2edd9bba7c4"
     },
     "dataList[id=40000103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 7 Krwawienia",
@@ -649,10 +639,9 @@
       "origin": "ai"
     },
     "dataList[id=40000103].levelList[level=1].name": {
-      "pl": "Crimson Spring",
+      "pl": "Szkarłatna wiosna",
       "kr_sha256": "85d1b76979fca9feaa2ca14068ea6957ef19c8b17a0c75454ccaacf7ac6ff125",
-      "en_sha256": "542d9cee5eb48a07ac0b539685ee7ccf7cc89d13a6d25ecfc769737f6736b568",
-      "origin": "ai"
+      "en_sha256": "542d9cee5eb48a07ac0b539685ee7ccf7cc89d13a6d25ecfc769737f6736b568"
     },
     "dataList[id=40000103].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 7 Krwawienia",
@@ -685,10 +674,9 @@
       "origin": "ai"
     },
     "dataList[id=40000103].levelList[level=2].name": {
-      "pl": "Crimson Spring Second Form - Passion (熱)",
+      "pl": "Szkarłatna wiosna: forma 2 - Żar",
       "kr_sha256": "2a09af41cf342c82483548f20aae867389eb4c14162cc7a930848ad79283f8c6",
-      "en_sha256": "e893ce82da4d56ca75c0c34b3a1a30f5f93ca3e0ff4cef89910cb191ec83e922",
-      "origin": "ai"
+      "en_sha256": "e893ce82da4d56ca75c0c34b3a1a30f5f93ca3e0ff4cef89910cb191ec83e922"
     },
     "dataList[id=40000103].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Krwawienia",
@@ -739,10 +727,9 @@
       "origin": "ai"
     },
     "dataList[id=40000103].levelList[level=3].name": {
-      "pl": "Crimson Spring Third Form - Decapitation (斬)",
+      "pl": "Szkarłatna wiosna: forma 3 - Ścięcie",
       "kr_sha256": "52626c5298642a8400b3b24ecc2425b741d3db587794537ead9a27cd8cd972f7",
-      "en_sha256": "b0fb67a12d7183875f2d378159aedd214b882913effd1a5eeae6031470fa4aae",
-      "origin": "ai"
+      "en_sha256": "b0fb67a12d7183875f2d378159aedd214b882913effd1a5eeae6031470fa4aae"
     },
     "dataList[id=40000103].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Krwawienia",
@@ -793,10 +780,9 @@
       "origin": "ai"
     },
     "dataList[id=40000103].levelList[level=4].name": {
-      "pl": "Crimson Spring Fourth Form - Flow (巡)",
+      "pl": "Szkarłatna wiosna: forma 4 - Krążenie",
       "kr_sha256": "5381976bc703b238df73dde1343333c89fe2381086222689c184ff2b0e28199d",
-      "en_sha256": "37836de93187124b38d331a1f776028e3b64aae0b6fa3f19d33427f9efd1b2cd",
-      "origin": "ai"
+      "en_sha256": "37836de93187124b38d331a1f776028e3b64aae0b6fa3f19d33427f9efd1b2cd"
     },
     "dataList[id=40000103].levelList[level=5].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 Krwawienia",
@@ -865,10 +851,9 @@
       "origin": "ai"
     },
     "dataList[id=40000103].levelList[level=5].name": {
-      "pl": "Crimson Spring Fifth Form - 花 (Blossom)",
+      "pl": "Szkarłatna wiosna: forma 5 - Kwiat",
       "kr_sha256": "80b623ce7bad3a9bef53ec877f13489429ad9b3c6a160d1a375090e401313663",
-      "en_sha256": "8fd8f7905b53cba9d59de28bd06330b37fa8387a60918e752a96b262a64f48ce",
-      "origin": "ai"
+      "en_sha256": "8fd8f7905b53cba9d59de28bd06330b37fa8387a60918e752a96b262a64f48ce"
     },
     "dataList[id=40000104].levelList[level=1].desc": {
       "pl": "[OnSucceedEvade] zyskuje 1 [Breath] w następnej turze. (maks. 3 razy na Umiejętność)",
@@ -877,10 +862,9 @@
       "origin": "ai"
     },
     "dataList[id=40000104].levelList[level=1].name": {
-      "pl": "Adept Evasion",
+      "pl": "Wprawny unik",
       "kr_sha256": "957fa15db815a5ba8aad34b863690679cd1f68c2317a393929261b9dce9b5087",
-      "en_sha256": "eb392ec5e2a78b0aac0bab8a5e8eada41384ddee6dfdc5db317a452f8a2f6ec5",
-      "origin": "ai"
+      "en_sha256": "eb392ec5e2a78b0aac0bab8a5e8eada41384ddee6dfdc5db317a452f8a2f6ec5"
     },
     "dataList[id=40000104].levelList[level=2].desc": {
       "pl": "[OnSucceedEvade] zyskuje 3 [Breath] w następnej turze. (maks. 2 razy na Umiejętność)",
@@ -889,10 +873,9 @@
       "origin": "ai"
     },
     "dataList[id=40000104].levelList[level=2].name": {
-      "pl": "Adept Evasion",
+      "pl": "Wprawny unik",
       "kr_sha256": "957fa15db815a5ba8aad34b863690679cd1f68c2317a393929261b9dce9b5087",
-      "en_sha256": "eb392ec5e2a78b0aac0bab8a5e8eada41384ddee6dfdc5db317a452f8a2f6ec5",
-      "origin": "ai"
+      "en_sha256": "eb392ec5e2a78b0aac0bab8a5e8eada41384ddee6dfdc5db317a452f8a2f6ec5"
     },
     "dataList[id=40000104].levelList[level=3].desc": {
       "pl": "[WhenUse] Moc Bazowa +2 za każde 2 rodzaje negatywnych efektów celu (maks. 10)\n[OnSucceedEvade] zyskuje 3 [Breath] w następnej turze. (maks. 2 razy na Umiejętność)",
@@ -901,22 +884,20 @@
       "origin": "ai"
     },
     "dataList[id=40000104].levelList[level=3].name": {
-      "pl": "Adept Evasion",
+      "pl": "Wprawny unik",
       "kr_sha256": "957fa15db815a5ba8aad34b863690679cd1f68c2317a393929261b9dce9b5087",
-      "en_sha256": "eb392ec5e2a78b0aac0bab8a5e8eada41384ddee6dfdc5db317a452f8a2f6ec5",
-      "origin": "ai"
+      "en_sha256": "eb392ec5e2a78b0aac0bab8a5e8eada41384ddee6dfdc5db317a452f8a2f6ec5"
     },
     "dataList[id=40000104].levelList[level=4].desc": {
-      "pl": "[WhenUse] Moc Bazowa +2 za każde 2 rodzaje negatywnych efektów celu (maks. 10)\n[OnSucceedEvade] zyskuje 3 [Breath] w następnej turze. (maks. 2 razy na Umiejętność)\n[OnSucceedEvade] używa Crimson Cleave (1 raz na turę)",
+      "pl": "[WhenUse] Moc Bazowa +2 za każde 2 rodzaje negatywnych efektów celu (maks. 10)\n[OnSucceedEvade] zyskuje 3 [Breath] w następnej turze. (maks. 2 razy na Umiejętność)\n[OnSucceedEvade] używa „Szkarłatne cięcie” (1 raz na turę)",
       "kr_sha256": "a7cae4fa63665ba1244770693ac55d1c3fb7d134cef42771f69ddd9204d3465b",
       "en_sha256": "3e7c6f12605732796216a20101e88a9787703efec4e791ceae9183640ad08d32",
       "origin": "ai"
     },
     "dataList[id=40000104].levelList[level=4].name": {
-      "pl": "Adept Evasion - Redirected Counter",
+      "pl": "Wprawny unik - Przekierowana kontra",
       "kr_sha256": "c27b4cb56affbcae17c395f3957d6dc96de12d225101fdd1c054eb7d4f2be408",
-      "en_sha256": "8b57019d995c976d4be9f5e2faed4a8361874359e71584ffaba27ee9163b7bbe",
-      "origin": "ai"
+      "en_sha256": "8b57019d995c976d4be9f5e2faed4a8361874359e71584ffaba27ee9163b7bbe"
     }
   }
 }

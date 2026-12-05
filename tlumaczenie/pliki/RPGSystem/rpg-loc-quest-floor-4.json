@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[key=Q4003].description": {
-      "pl": "Surowa Noga, pracownik Salonu Obuwia Le Noir, opowiedział nam o legendarnej broni zdolnej poderwać każdą tkaninę. Na razie opuśćmy Salon Obuwia Le Noir i rozejrzyjmy się po reszcie 4. piętra.",
+      "pl": "Jednonóg, pracownik Salonu Obuwia Le Noir, opowiedział nam o legendarnej broni zdolnej poderwać każdą tkaninę. Na razie opuśćmy Salon Obuwia Le Noir i rozejrzyjmy się po reszcie 4. piętra.",
       "kr_sha256": "fa186808dba3a8e893539e67870cad07dddac34c0de27bedfa6b5a6e0b33a0b7",
       "en_sha256": "470f7acab28edc5feb7d87f8dcf60b43e64f7e3d376c11e2ba93bb7a82126359",
       "origin": "ai"
     },
     "dataList[key=Q4003].steps[#0].goalDescription1": {
-      "pl": "Dokończ rozmowę z Surową Nogą",
+      "pl": "Dokończ rozmowę z Jednonogiem",
       "kr_sha256": "d702147adc8bc14a714f474827875e36116335164f57da19864e6a6ef01cc2dc",
       "en_sha256": "aecd9f075204f7b1edb0a28921c31170cd98d0afa0036c551decbb8cc6e6d83e",
       "origin": "ai"

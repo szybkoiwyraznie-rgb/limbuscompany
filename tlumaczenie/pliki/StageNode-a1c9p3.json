@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=10939].title": {
-      "pl": "Wskazujący",
+      "pl": "Wskaziciel",
       "kr_sha256": "97d0cc0e32bb24a74e0de1f3d4d14cbba104b42f6da65e85ef3293f4fbcb9780",
       "en_sha256": "612bcb87f4a613658040693316c5da3c4af764b3af384494dbc1f439ff5927c0",
       "origin": "ai"
@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=10946].title": {
-      "pl": "Oczekiwanie",
+      "pl": "Czekanie",
       "kr_sha256": "1842c2eb5d03cd6fe55f474e93bdb8ba9d80b7ed79619bc494682c6b2331a265",
       "en_sha256": "6e293a8c009e001103199768f7bcbea1729c59f9fc1ef2748958757f47ab99ed",
       "origin": "ai"
@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=10950].title": {
-      "pl": "Pajęcza Nić",
+      "pl": "Pajęczyny",
       "kr_sha256": "5806eb3f0ec42e5a771d5be37889b507ea11772d0946aa00adc1d88c6d1743a6",
       "en_sha256": "1de0130a2165e139695638f73024d914298557b0411c49745a80730e6289291e",
       "origin": "ai"

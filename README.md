@@ -6,10 +6,11 @@ fabuły i lore. Projekt fanowski, niepowiązany z Project Moon. Tłumaczenie
 korzysta wyłącznie z oficjalnego mechanizmu *Custom Language* gry: nie
 modyfikuje plików gry, a odinstalowanie to usunięcie folderu.
 
-**Stan:** pierwsza produkcyjna paczka `LCB_PL_Polski_26917622_v1.zip` (Prolog +
-Canto I–III + 36 historii Identity + Notatki Dantego / Teatr, build `26917622`)
-jest zbudowana z repozytorium i gotowa na Dysku do gry, a tłumaczenie kolejnych
-części trwa — [docs/STATUS.md](docs/STATUS.md).
+**Stan:** paczka produkcyjna `LCB_PL_Polski_27030324.zip` (patch **v48**, build
+`27030324`, `131 360 / 193 512` = `67,88%` tekstów gry po polsku: przekład
+Tłumacza ze zwrotek `LC_PL1`–`LC_PL8` + tymczasowy przekład AI, fallback EN dla
+reszty) i Czytanki PL v42 (6 serii) są zbudowane z repozytorium; tłumaczenie
+kolejnych części trwa — [docs/STATUS.md](docs/STATUS.md).
 
 ## Dla właściciela — co zrobić teraz
 
@@ -32,8 +33,8 @@ gra właściciela ──URUCHOM.bat──▶ LCB_DANE_*.zip ──Dysk──▶ 
                                                               │
      tłumacz ◀── Pakiet dla Tłumacza (sceny w kolejności, mówcy, tokeny) ◀┘
         │
-        └─ zwrotka PL ──▶ import ──▶ tlumaczenie/ ──▶ Lang/<Nazwa>/ (paczka do gry)
-                                               └───▶ Czytanki (EN, potem PL)
+        └─ zwrotka PL ──▶ zwrotki/ + REJESTR.json ──▶ import ──▶ tlumaczenie/ ──▶ Lang/Polski/ (paczka do gry)
+     agenci AI ─ zwrotka AI (D-11/D-13) ──┘                                 └──▶ Czytanki (EN/KR, PL)
 ```
 
 Podział ról: agenci robią całą technikę, zewnętrzny tłumacz tłumaczy z
@@ -56,7 +57,7 @@ Pakietów, właściciel decyduje i testuje w grze — [docs/WORKFLOW.md](docs/WO
 | [docs/FORMAT_LOCALIZE.md](docs/FORMAT_LOCALIZE.md) | format źródła `Localize` |
 | [docs/LANG_FORMAT.md](docs/LANG_FORMAT.md) | format paczki `Lang/`, czcionki |
 | [docs/PAKIET_TLUMACZA.md](docs/PAKIET_TLUMACZA.md) | Pakiety dla Tłumacza i import zwrotek |
-| [docs/PLAN_TLUMACZENIA_AI.md](docs/PLAN_TLUMACZENIA_AI.md) | tymczasowy przekład UI/technikaliów/meta (`AI-tymczasowe`, 87 paczek `P01`–`P87`, D-11) |
+| [docs/PLAN_TLUMACZENIA_AI.md](docs/PLAN_TLUMACZENIA_AI.md) | tymczasowy przekład AI (`AI-tymczasowe`): paczki `P01`–`P87` (D-11), fala 4 i jedna procedura (D-13) |
 | [docs/CZYTANKI.md](docs/CZYTANKI.md) | Czytanki |
 | [docs/EXPERIMENT_LOG.md](docs/EXPERIMENT_LOG.md) | dziennik badań z liczbami i hashami |
 | [docs/PRIOR_ART.md](docs/PRIOR_ART.md) | projekty społeczności: lustra plików, narzędzia, co przejmujemy |
@@ -73,6 +74,7 @@ Python 3.11+, tylko biblioteka standardowa:
 ```sh
 python tools/check_repository.py
 python tools/run_tests.py
+python tools/rebuild_store.py --check
 ```
 
 Testy używają wyłącznie danych wymyślonych; testy zbieracza z prawdziwym

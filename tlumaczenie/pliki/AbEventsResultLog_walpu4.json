@@ -1,40 +1,34 @@
 {
   "entries": {
     "dataList[id=836601_failed_1].content": {
-      "pl": "Osłona przed Interwencją Fizyczną aktywowana",
+      "pl": "Osłona przed Ingerencją Fizyczną aktywna",
       "kr_sha256": "8ec3181e30e7c49fb61b89cffea715aa0ee6628f575153bf2eec205e47259f55",
-      "en_sha256": "b86357b2781f0201d92baec23a27a403202d972b86f6e491510d7dcf7c156864",
-      "origin": "ai"
+      "en_sha256": "b86357b2781f0201d92baec23a27a403202d972b86f6e491510d7dcf7c156864"
     },
     "dataList[id=836601_succeed_1].content": {
-      "pl": "Osłona przed Interwencją Fizyczną aktywowana",
+      "pl": "Osłona przed Ingerencją Fizyczną aktywna",
       "kr_sha256": "8ec3181e30e7c49fb61b89cffea715aa0ee6628f575153bf2eec205e47259f55",
-      "en_sha256": "b86357b2781f0201d92baec23a27a403202d972b86f6e491510d7dcf7c156864",
-      "origin": "ai"
+      "en_sha256": "b86357b2781f0201d92baec23a27a403202d972b86f6e491510d7dcf7c156864"
     },
     "dataList[id=836602_1_1].content": {
-      "pl": "Wszyscy sojusznicy <color=#00ff9c>odzyskują 30 PŻ</color>",
+      "pl": "Wszyscy sojusznicy odzyskują <color=#00ff9c>30 HP</color>",
       "kr_sha256": "249cb45afb787a823e86f599990a7e2ea4a8dc5842f62c6d8cdf3700e2911704",
-      "en_sha256": "6f37e22dd14e17dc6eeb23d29458265256c81e25a6bb0183f08372bfdd497386",
-      "origin": "ai"
+      "en_sha256": "6f37e22dd14e17dc6eeb23d29458265256c81e25a6bb0183f08372bfdd497386"
     },
     "dataList[id=836602_2_1].content": {
-      "pl": "Wszyscy sojusznicy <color=#80c9ff>odzyskują 30 Poczytalności</color>",
+      "pl": "Wszyscy sojusznicy odzyskują <color=#80c9ff>30 Poczytalności</color>",
       "kr_sha256": "d1b4473d15ff5d4c3bafdb82703996de81cbc23d930cee61ba9ccea46321f800",
-      "en_sha256": "7c28b81e2a151d430793d37348e8cf07be0356bdf112db38dd1c3bc86c21ed61",
-      "origin": "ai"
+      "en_sha256": "7c28b81e2a151d430793d37348e8cf07be0356bdf112db38dd1c3bc86c21ed61"
     },
     "dataList[id=836602_3_1].content": {
-      "pl": "Wszyscy sojusznicy <color=#00ff9c>odzyskują 3 PŻ co turę</color>",
+      "pl": "Wszyscy sojusznicy odzyskują <color=#00ff9c>3 HP co turę</color>",
       "kr_sha256": "3db14fb8cbb8a24bba4174f6cc1fd8341364f84c6c73962310e9b766a2549b4d",
-      "en_sha256": "4390cad7f1faa544c89fe4653524673b01b3cfb0aa393e1cdb0af89936130c11",
-      "origin": "ai"
+      "en_sha256": "4390cad7f1faa544c89fe4653524673b01b3cfb0aa393e1cdb0af89936130c11"
     },
     "dataList[id=836602_3_2].content": {
-      "pl": "Wszyscy sojusznicy <color=#80c9ff>odzyskują 3 Poczytalności co turę</color>",
+      "pl": "Wszyscy sojusznicy odzyskują <color=#80c9ff>3 Poczytalności co turę</color>",
       "kr_sha256": "0621a4f9d5d1d13a993a5e97024548a28b5d577ebfb4bf16265d19ef6c90b3da",
-      "en_sha256": "f4ea384d5995c5932bca8a5c09ee1d2bccc70289f9d5eb41c4b6927ddb284221",
-      "origin": "ai"
+      "en_sha256": "f4ea384d5995c5932bca8a5c09ee1d2bccc70289f9d5eb41c4b6927ddb284221"
     }
   }
 }

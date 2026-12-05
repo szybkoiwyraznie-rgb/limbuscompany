@@ -19,7 +19,7 @@
       "origin": "ai"
     },
     "dataList[id=BloodArmor].name": {
-      "pl": "Skondensowana Krew",
+      "pl": "Twarda krew",
       "kr_sha256": "953e3acc380ba25b5276a99fe7aeb1311b2a3e40daca35173a78cf0dfa6513df",
       "en_sha256": "3d81490e6ceaf6bee11c9c2cbc6cb9c5857f64f1428cdcef580acd4771448d7d",
       "origin": "ai"
@@ -49,13 +49,13 @@
       "origin": "ai"
     },
     "dataList[id=BloodDinner_Common_Accumulation].desc": {
-      "pl": "Łączna liczba Krwawej Uczty skonsumowanej w tej walce",
+      "pl": "Łączna liczba Krwawej uczty skonsumowanej w tej walce",
       "kr_sha256": "8911102137d64876e10724a8a2d58e5c68eaa19851794a9ea9e0884eaf087fbe",
       "en_sha256": "422b5566d61e76fbdbb027f5d188ec5d8214ff048fc1a9e726dee2917d14f614",
       "origin": "ai"
     },
     "dataList[id=BloodDinner_Common_Accumulation].name": {
-      "pl": "Krwawa Uczta (wspólna)",
+      "pl": "Krwawa uczta (wspólna)",
       "kr_sha256": "8f0629741826ed003bbfe9d84351cf05a76608c0227decf256ded39aeb7fa577",
       "en_sha256": "5af6cf591252a9a423dc65b4e7d107bec31e730a62e3ed5ddc5d4590e8045d7e",
       "origin": "ai"
@@ -85,25 +85,25 @@
       "origin": "ai"
     },
     "dataList[id=BloodyHand_2nd].desc": {
-      "pl": "- Efekty zdobywające Krwawą Dłoń zdobywają zamiast tego ten efekt\n- Maks. wartości: 20\n- Wartość bazowa: 10\n- Zyskuje 1 Poziomu Ataku za każde 6 stosów",
+      "pl": "- Efekty zdobywające Rękę zbroczoną krwią zdobywają zamiast tego ten efekt\n- Maks. wartości: 20\n- Wartość bazowa: 10\n- Zyskuje 1 Poziomu Ataku za każde 6 stosów",
       "kr_sha256": "109b2d43bdc5ecfee629d30b957f41ef2d25abd7a4ba91e4c9e4bb6fd4ef19f4",
       "en_sha256": "031f8f69c1dfce9385ea690e8f643cb08c7c5275bc383128746ce89b4aa321c2",
       "origin": "ai"
     },
     "dataList[id=BloodyHand_2nd].name": {
-      "pl": "Zakrwawiona Dłoń II",
+      "pl": "Ręka zbroczona krwią II",
       "kr_sha256": "719ecba24751533e493669525cbf95b595c4da75b45d47d4d158fcac856d3aa2",
       "en_sha256": "336ba42c4baab8d970c3197f6d0ada6c9d78c207647cb4893ec061d271c55fe3",
       "origin": "ai"
     },
     "dataList[id=BloodyHand_3rd].desc": {
-      "pl": "- Efekty zdobywające Krwawą Dłoń zdobywają zamiast tego ten efekt\n- Maks. wartości: 30\n- Wartość bazowa: 20\n- Zyskuje 1 Mocy Ataku\n- Przy 30 stosach Umiejętności tej jednostki nakładają przy trafieniu dodatkowe 2 Rozdarcia i +1 Licznika Rozdarcia\n- Przy 30 stosach Umiejętności tej jednostki nakładają przy trafieniu po 3 Siły Krwawienia na sobie i na celu",
+      "pl": "- Efekty zdobywające Rękę zbroczoną krwią zdobywają zamiast tego ten efekt\n- Maks. wartości: 30\n- Wartość bazowa: 20\n- Zyskuje 1 Mocy Ataku\n- Przy 30 stosach Umiejętności tej jednostki nakładają przy trafieniu dodatkowe 2 Rozerwania i +1 Licznika Rozerwania\n- Przy 30 stosach Umiejętności tej jednostki nakładają przy trafieniu po 3 Siły Krwawienia na sobie i na celu",
       "kr_sha256": "5244b1d9997eaf2c618abf1cfd180e74c637947ea53665aede85eef491e8858d",
       "en_sha256": "16b75b1056143926d2a3d474f2b5b5cedace42f538133844dc0012d1a3a938a0",
       "origin": "ai"
     },
     "dataList[id=BloodyHand_3rd].name": {
-      "pl": "Zakrwawiona Dłoń III",
+      "pl": "Ręka zbroczona krwią III",
       "kr_sha256": "51238f3018ac83b5000379b6b83733d0e07b8390d1997b553103a29e685d68dd",
       "en_sha256": "0ded07236f281cb8146cf4c3b54adc01cb504dcc3084cc8e41281bb50a82b679",
       "origin": "ai"
@@ -115,7 +115,7 @@
       "origin": "ai"
     },
     "dataList[id=ConfinementOfGoldenBranch].name": {
-      "pl": "Przymusowy Arbitraż Złotej Gałęzi",
+      "pl": "Wymuszony arbitraż Złotej Gałęzi",
       "kr_sha256": "e66aa0cea110c78393b856b075066047a951087d119de03d67c1cfefebbfde69",
       "en_sha256": "3720e22ee41c67cbf2dc64b9ed0cbc100338b99a03700f6dd8500b02e6316192",
       "origin": "ai"
@@ -247,7 +247,7 @@
       "origin": "ai"
     },
     "dataList[id=OneDropNutrition].name": {
-      "pl": "Kropla Pożywienia",
+      "pl": "Kropla pożywienia",
       "kr_sha256": "e5c979217ba811f2c812aa4df96dc9104945e503cf76ba581bc94db9afee0b47",
       "en_sha256": "1a233930f80e192dc3ff614218943c28344ff346688739bfcc0bf8a02e82fa48",
       "origin": "ai"
@@ -283,13 +283,13 @@
       "origin": "ai"
     },
     "dataList[id=RegainedStrength].name": {
-      "pl": "Powracający Popęd Krwi",
+      "pl": "Powracająca żądza krwi",
       "kr_sha256": "62e298cb9dcd5630b23ec0435c249af19b4e464fadd64de65795b07ec44a53ce",
       "en_sha256": "a0f9f2b3349b482704ae60cd2424280ac2b37870fcbe2b12e81b0584da77bb68",
       "origin": "ai"
     },
     "dataList[id=RegainedStrength_2nd].desc": {
-      "pl": "- Maks. 20\n- Powracający Popęd Krwi 2. stopnia\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 wartości\n- Umiejętności zużywające Powracający Popęd Krwi zyskują Moc Starcia +1 i nakładają o 1 więcej Siły i Licznika Krwawienia oraz Rozdarcia",
+      "pl": "- Maks. 20\n- Powracający Popęd Krwi 2. stopnia\n- Na początku tury zyskuje 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 wartości\n- Umiejętności zużywające Powracający Popęd Krwi zyskują Moc Starcia +1 i nakładają o 1 więcej Siły i Licznika Krwawienia oraz Rozerwania",
       "kr_sha256": "82ebddbcc109fc9e9d97c672b909b92bee94936ae9c0fdc488f418714eedefcb",
       "en_sha256": "9b5a4ee0d3f546a3a62ea46d178de106e84dc1ee02c58823777cc6e3882ce65d",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=RegainedStrength_3rd].desc": {
-      "pl": "- Maks. 30\n- Powracający Popęd Krwi 3. stopnia\n- Na początku tury zyskuje 2 Wzrostu Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 wartości\n- Umiejętności zużywające Powracający Popęd Krwi zyskują Moc Monety +1 i nakładają o 1 więcej Siły i Licznika Krwawienia oraz Rozdarcia",
+      "pl": "- Maks. 30\n- Powracający Popęd Krwi 3. stopnia\n- Na początku tury zyskuje 2 Wzrostu Poziomu Ataku i 1 Wzrost Poziomu Obrony za każde 5 wartości\n- Umiejętności zużywające Powracający Popęd Krwi zyskują Moc Monety +1 i nakładają o 1 więcej Siły i Licznika Krwawienia oraz Rozerwania",
       "kr_sha256": "1bcebc9c83e6fd3b56938a266e3f246aaf5bc7bc2d4bdce80018ea01bdec790b",
       "en_sha256": "e97cbd68662325575ea20b69c82d89c32190b5334ea7b69c37a4425ef6bef615",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=RoseWedge].desc": {
-      "pl": "- Maks. Siły: 10\n- Maks. Licznika: 4\n- Zyskuje 1 Siły za każde otrzymanie 10 obrażeń Krwawienia\n- Przy otrzymaniu od trafienia Krwawienia lub Specjalnego Krwawienia z efektu Umiejętności zyskuje 2 Krwawienia i nakłada 1 Krwawienie na atakującego. (maks. 5 razy na turę)\n· Przy 10 Siły, podczas wywołania powyższego efektu, zyskuje dodatkowo +1 Licznika Krwawienia.\n- Na koniec tury traci 1 Licznika\n- Po zakończeniu walki, przy 10 Siły lub 1 Liczniku, efekt znika, a jednostka otrzymuje (Siła x 10) obrażeń Żądzy.\n- Przy śmierci jednostki z tym efektem lub zniknięciu efektu: Krwawa Uczta rośnie o (Siła x 10), a wszyscy sojusznicy jednostki otrzymują (Siła x 2) obrażeń Żądzy (min. 1)",
+      "pl": "- Maks. Siły: 10\n- Maks. Licznika: 4\n- Zyskuje 1 Siły za każde otrzymanie 10 obrażeń Krwawienia\n- Przy otrzymaniu od trafienia Krwawienia lub Specjalnego Krwawienia z efektu Umiejętności zyskuje 2 Krwawienia i nakłada 1 Krwawienie na atakującego. (maks. 5 razy na turę)\n· Przy 10 Siły, podczas wywołania powyższego efektu, zyskuje dodatkowo +1 Licznika Krwawienia.\n- Na koniec tury traci 1 Licznika\n- Po zakończeniu walki, przy 10 Siły lub 1 Liczniku, efekt znika, a jednostka otrzymuje (Siła x 10) obrażeń Żądzy.\n- Przy śmierci jednostki z tym efektem lub zniknięciu efektu: Krwawa uczta rośnie o (Siła x 10), a wszyscy sojusznicy jednostki otrzymują (Siła x 2) obrażeń Żądzy (min. 1)",
       "kr_sha256": "a26dce4a9a3922fec2cc558159f43cafd2505a078ec86f9d9983bc4b21e70f0f",
       "en_sha256": "79e679fea8160cc9ebbe79e6bcb9b39e3681dec5e59b3643347260a394537d59",
       "origin": "ai"
@@ -355,7 +355,7 @@
       "origin": "ai"
     },
     "dataList[id=StarvingDonqui].name": {
-      "pl": "Wygłodniały i Zwiędnięty",
+      "pl": "Głód i zgrzybiałość",
       "kr_sha256": "a46d41694db4b8ceec20232ec6c494306e13c9f56636dda277aa3a512cced1c4",
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc",
       "origin": "ai"
@@ -367,7 +367,7 @@
       "origin": "ai"
     },
     "dataList[id=StarvingPriestTwo].name": {
-      "pl": "Zwiędnięcie",
+      "pl": "Zgrzybiałość",
       "kr_sha256": "ce2cc8c95a600ab71b7a9b07b20fc6a0295acb2815f5f1b4b38e76164de01a34",
       "en_sha256": "569e0e5a062b3f0364a21d10d68a897dd5ecff9c63ae542ad7c0c9ffaacf7994",
       "origin": "ai"
@@ -397,13 +397,13 @@
       "origin": "ai"
     },
     "dataList[id=ThornNoose].desc": {
-      "pl": "- Maks. 3 stosów\n- Na koniec tury zyskuje 2 Siły Rozdarcia i 2 Licznika Rozdarcia\n- Na koniec tury przy 1+ stosach Szybkość w następnej turze wynosi 1.\n- Na koniec tury przy 2 stosach otrzymuje 20 obrażeń Obżarstwa.\n- Na koniec tury przy 3 stosach przechodzi w wymuszone Oszołomienie w następnej turze; efekt i połączone Kolczaste Lasso znikają.\n- Na początku tury rośnie o 1",
+      "pl": "- Maks. 3 stosów\n- Na koniec tury zyskuje 2 Siły Rozerwania i 2 Licznika Rozerwania\n- Na koniec tury przy 1+ stosach Szybkość w następnej turze wynosi 1.\n- Na koniec tury przy 2 stosach otrzymuje 20 obrażeń Obżarstwa.\n- Na koniec tury przy 3 stosach przechodzi w wymuszone Przełamanie w następnej turze; efekt i połączona Kolczasta Pętla znikają.\n- Na początku tury rośnie o 1",
       "kr_sha256": "670a70ccb575e318e699ffd604c9d1fae3f62544bfe84c24483e732b62dea00b",
       "en_sha256": "e75cacb866a6c46e0860a3d3d70b2e0bb6b76d875ae68b51c533ef7c9b2fb0ce",
       "origin": "ai"
     },
     "dataList[id=ThornNoose].name": {
-      "pl": "Kolczaste Lasso",
+      "pl": "Kolczasta Pętla",
       "kr_sha256": "1f53cc71daf481bda8df28118f3ff177942b10f194ed63ad4d6b0c9e9e2b2eee",
       "en_sha256": "09647c90d602b3a5debaa715541b4cae1d1c84013144f9780ad6915dc135e8a4",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=WeightOfResponsibility_LowMorale].desc": {
-      "pl": "- Niskie Morale\n- Zyskuje 2 Wzrostu Mocy Ataku i 1 Wrażliwości; Maks. Szybkość +2\n- Leczenie HP +30%\n- Na koniec tury, jeżeli wartość Powracającego Popędu Krwi jest niższa niż na początku tury, w następnej turze zyskuje 2 Wzrostu Poziomu Ataku i 2 Spadek Poziomu Obrony.",
+      "pl": "- Niskie Morale\n- Zyskuje 2 Wzrostu Mocy Ataku i 1 Wrażliwości; Maks. Szybkość +2\n- Leczenie HP +30%\n- Na koniec tury, jeżeli wartość Powracającej żądzy krwi jest niższa niż na początku tury, w następnej turze zyskuje 2 Wzrostu Poziomu Ataku i 2 Spadek Poziomu Obrony.",
       "kr_sha256": "d331cbfc684987b7e2174c9823cb03929cd5d29297e4d788846baa57280af8ca",
       "en_sha256": "0a3a413cbc4fa79781a11177a0e0dd286fd83ee724606105f88c62e0e8cb7788",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=WeightOfResponsibility_Panic].desc": {
-      "pl": "- Panika\n- Zyskuje 2 Wzrostu Mocy Ataku, 2 Pośpiechu i 2 Wrażliwości\n- Leczenie HP +50%\n- Na koniec tury, jeżeli wartość Powracającego Popędu Krwi jest niższa niż na początku tury, w następnej turze zyskuje 3 Wzrostu Poziomu Ataku i 5 Spadek Poziomu Obrony.",
+      "pl": "- Panika\n- Zyskuje 2 Wzrostu Mocy Ataku, 2 Pośpiechu i 2 Wrażliwości\n- Leczenie HP +50%\n- Na koniec tury, jeżeli wartość Powracającej żądzy krwi jest niższa niż na początku tury, w następnej turze zyskuje 3 Wzrostu Poziomu Ataku i 5 Spadek Poziomu Obrony.",
       "kr_sha256": "1b249e29eaf5f5bcc3e0ffea0a81a85706453a1005e086ac9ddb4bc38425b23f",
       "en_sha256": "e3ede5236d64ed2974e8a11e36d7b22254142367c65c2839203b473947c6627b",
       "origin": "ai"
@@ -463,7 +463,7 @@
       "origin": "ai"
     },
     "dataList[id=WornHeart].name": {
-      "pl": "Zmęczone Serce",
+      "pl": "Zużyte serce",
       "kr_sha256": "b57b03bd35b09b0fb0d7065161b62fa11ab30eebd2412e88de7a11185ad22720",
       "en_sha256": "1f6e2cbf0b9dcb8fa128ff671308cf0637882d05227886045c3a73431456e504",
       "origin": "ai"

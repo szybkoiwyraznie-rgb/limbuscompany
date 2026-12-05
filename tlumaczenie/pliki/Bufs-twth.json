@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=FaubismWolfMask].flavor": {
-      "pl": "„Można pytać: co odróżnia les Fauves od frakcji takich jak Heishou, stada Korporacji R i innych, które wplatają bestie w swoją tożsamość?”\n\n„Słuszne pytanie; odpowiem tak: my przemieniamy dzikość w dzieło sztuki nakładane na siebie, podczas gdy Heishou bezmyślnie wpisują je we własne ciała, nie dbając o walory estetyczne.”",
+      "pl": "„Można pytać: co odróżnia les Fauves od frakcji takich jak Heishou, stada R Corp. i innych, które wplatają bestie w swoją tożsamość?”\n\n„Słuszne pytanie; odpowiem tak: my przemieniamy dzikość w dzieło sztuki nakładane na siebie, podczas gdy Heishou bezmyślnie wpisują je we własne ciała, nie dbając o walory estetyczne.”",
       "kr_sha256": "39b9fe79e61e92626b4fc66f9571f401822f4ef14696ac4931529335e82e0daa",
       "en_sha256": "25f45e4dc06356014989e1fec489dfa1d6fce0a648396b107649f75eb9d6e55d",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=HeatingWireOnSpiderTwo].desc": {
-      "pl": "Przy trafieniu monetą Umiejętności Ostrzy Termicznych dodatkowo nadaje Podpalenie (Moc i Licznik) w wysokości nadawanego Krwawienia (Moc i Licznik)",
+      "pl": "Przy trafieniu monetą Umiejętności Ostrzy Termicznych dodatkowo nadaje Oparzenie (Moc i Licznik) w wysokości nadawanego Krwawienia (Moc i Licznik)",
       "kr_sha256": "66bcd7f8e5f495281232c9374c51849a4cc122847ec13ae21db0e3535b57ed74",
       "en_sha256": "b31a1bde5b2c5843b803601221593ab9c0f607681498f2d804c9636a7672aefc",
       "origin": "ai"
@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=PanicChangeLock].name": {
-      "pl": "Zablokowana Panika",
+      "pl": "Stała panika",
       "kr_sha256": "022645407df8f1f503b3d72fa79a606d0cf612893766211214b3e4678922de6c",
       "en_sha256": "a5e1553c8afe13b2d619f5b5d64dc7dbc5f20873838ae1e557d124c8ceaeab2f",
       "origin": "ai"

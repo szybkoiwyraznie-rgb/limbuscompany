@@ -107,6 +107,22 @@ def is_ai_entry(entry: dict | None) -> bool:
     return bool(entry and entry.get("origin") == ORIGIN_AI)
 
 
+def keep_fresher_existing(existing: dict | None, current_en_sha: str, origin: str) -> bool:
+    """Starszy pakiet ze zmienioną linią EN nie nadpisuje świeższego przekładu Tłumacza.
+
+    Chroni wyłącznie wpis Tłumacza (bez ``"origin": "ai"``) zapisany już przy
+    bieżącej referencji EN i tylko przed inną zwrotką Tłumacza. Wpis AI zawsze
+    ustępuje Tłumaczowi, a między zwrotkami AI późniejsza (korekta) wygrywa —
+    także gdy obie pochodzą ze starszego buildu (E-111).
+    """
+    return (
+        origin == ORIGIN_TRANSLATOR
+        and existing is not None
+        and not is_ai_entry(existing)
+        and existing.get("en_sha256") == current_en_sha
+    )
+
+
 def is_story_script_comment(kr_raw: str, en_raw: str, logical_file: str = "") -> bool:
     """Return True for scenario-script ``//…`` markers left verbatim by official EN."""
     stripped = kr_raw.strip()
@@ -631,6 +647,7 @@ class TranslationStore:
                 out_path.write_text(
                     json.dumps({"entries": ordered}, ensure_ascii=False, indent=2) + "\n",
                     encoding="utf-8",
+                    newline="\n",
                 )
 
             slowniki_payload = {
@@ -648,12 +665,14 @@ class TranslationStore:
             (staging / "slowniki.json").write_text(
                 json.dumps(slowniki_payload, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
+                newline="\n",
             )
             if self.story_repeats:
                 ordered_repeats = {k: self.story_repeats[k] for k in sorted(self.story_repeats)}
                 (staging / "powtorzenia.json").write_text(
                     json.dumps(ordered_repeats, ensure_ascii=False, indent=2) + "\n",
                     encoding="utf-8",
+                    newline="\n",
                 )
 
             buildid, zrodlo, kr_sha, en_sha = parse_index_manifest(index_manifest)
@@ -685,6 +704,7 @@ class TranslationStore:
             (staging / "MANIFEST.json").write_text(
                 json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
+                newline="\n",
             )
 
             if self.root.exists():
@@ -785,7 +805,7 @@ def _parse_story_glossary_file(
                 )
             )
             existing_gl = store.story_glossary.get(current_kind, {}).get(src_key)
-            if existing_gl and existing_gl.get("en_sha256") == sha256_text(expected_ref):
+            if keep_fresher_existing(existing_gl, sha256_text(expected_ref), origin):
                 continue
 
         tok_errs = validate_tokens(pl_line, src_key, expected_ref, ref.known_kw_ids)
@@ -965,7 +985,7 @@ def _parse_story_scenes_file(
                 )
             )
             existing_leaf = store.get_leaf(logical_file, addr)
-            if existing_leaf and existing_leaf.get("en_sha256") == sha256_text(en_raw):
+            if keep_fresher_existing(existing_leaf, sha256_text(en_raw), origin):
                 continue
 
         pl_decoded = decode_story_text(pl_line, kr_raw, en_raw)
@@ -1202,7 +1222,7 @@ def _parse_views_file(
             gkey = f"{src_enc}\t{ref_enc}"
             if en_mismatch and allow_older_package:
                 existing_vg = store.view_glossary.get(gkind, {}).get(gkey)
-                if existing_vg and existing_vg.get("en_sha256") == sha256_text(en_raw):
+                if keep_fresher_existing(existing_vg, sha256_text(en_raw), origin):
                     continue
             res = store.set_view_glossary(
                 gkind, gkey, src_enc, ref_enc, pl_decoded, kr_raw, en_raw, origin=origin
@@ -1224,7 +1244,7 @@ def _parse_views_file(
                 a_en = en_leaves.get(addr, "")
                 if allow_older_package and en_mismatch:
                     existing_leaf = store.get_leaf(logical_file, addr)
-                    if existing_leaf and existing_leaf.get("en_sha256") == sha256_text(a_en):
+                    if keep_fresher_existing(existing_leaf, sha256_text(a_en), origin):
                         continue
                 res = store.set_leaf(
                     logical_file, addr, pl_decoded, a_kr, a_en, origin=origin

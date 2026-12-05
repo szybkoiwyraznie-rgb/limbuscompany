@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=10501].place": {
-      "pl": "Autobus-Łódź Mefistofeles",
+      "pl": "Autobus-Łódź Mephistopheles",
       "kr_sha256": "fd0a83494dae30ebf5d8a3e796201199b2dc87e4d4bd0b1e731f38811a8a69e3",
       "en_sha256": "a2b7c10180b9e2bf6609240d55d4154bd0d2fa7c53ac1f16fe3cbd295837967c",
       "origin": "ai"
@@ -25,7 +25,7 @@
       "origin": "ai"
     },
     "dataList[id=10502].place": {
-      "pl": "Autobus-Łódź Mefistofeles",
+      "pl": "Autobus-Łódź Mephistopheles",
       "kr_sha256": "fd0a83494dae30ebf5d8a3e796201199b2dc87e4d4bd0b1e731f38811a8a69e3",
       "en_sha256": "a2b7c10180b9e2bf6609240d55d4154bd0d2fa7c53ac1f16fe3cbd295837967c",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=10503].place": {
-      "pl": "Autobus-Łódź Mefistofeles",
+      "pl": "Autobus-Łódź Mephistopheles",
       "kr_sha256": "fd0a83494dae30ebf5d8a3e796201199b2dc87e4d4bd0b1e731f38811a8a69e3",
       "en_sha256": "a2b7c10180b9e2bf6609240d55d4154bd0d2fa7c53ac1f16fe3cbd295837967c",
       "origin": "ai"
@@ -157,13 +157,13 @@
       "origin": "ai"
     },
     "dataList[id=10509].title": {
-      "pl": "Pierwsza Oficer",
+      "pl": "Zastępca kapitana",
       "kr_sha256": "1a73b09ef00d0e281f68da2f1e6494778ed327ecb02ff48eb8af9b7675ba80be",
       "en_sha256": "4bdec7a3483e25c48897009be4c96cedeaebb25615987f222eac9b5089c97ee0",
       "origin": "ai"
     },
     "dataList[id=10510].desc": {
-      "pl": "Dzięki Sinclairowi odnaleźliśmy właściwe drzwi. Czekająca w środku kobieta przedstawiła się jako pierwsza oficer Piratów Podwójnego Haka…",
+      "pl": "Dzięki Sinclairowi odnaleźliśmy właściwe drzwi. Czekająca w środku kobieta przedstawiła się jako zastępca kapitana Piratów Dwóch Haków…",
       "kr_sha256": "7c790ba235034cd99f7bb08533db599325741b84623ffb9ffa6aada4fbc05c0d",
       "en_sha256": "170e83e5968e072520a50d820380e34a14dbbeb7e38309df492dfe1df299c0e3",
       "origin": "ai"
@@ -175,13 +175,13 @@
       "origin": "ai"
     },
     "dataList[id=10510].title": {
-      "pl": "Pierwsza Oficer 2",
+      "pl": "Zastępca kapitana 2",
       "kr_sha256": "efa7463daadce5501e4219b8a6c9fe887eb963e4ffdaa6aea5ef348fff774917",
       "en_sha256": "b63367714fcf2c61e9de5d13b4daf694992d6ecf65f911f00fd186ac06da8628",
       "origin": "ai"
     },
     "dataList[id=10511].desc": {
-      "pl": "Smee, pierwsza oficer Piratów Podwójnego Haka, zdradziła nam miejsce przetrzymywania kierownika zespołu LCCB. Ishmael chciała wybić piratów co do nogi, lecz własnym ciałem zastąpiłem jej drogę. Nie potrafiłem jej tego logicznie wytłumaczyć, ale nie żałuję swojej decyzji.",
+      "pl": "Smee, zastępca kapitana Piratów Dwóch Haków, zdradziła nam miejsce przetrzymywania kierownika zespołu LCCB. Ishmael chciała wybić piratów co do nogi, lecz własnym ciałem zastąpiłem jej drogę. Nie potrafiłem jej tego logicznie wytłumaczyć, ale nie żałuję swojej decyzji.",
       "kr_sha256": "57d446305ce47d20f632e1309b90087172a9194aab245541cdb0b45a8b4447a8",
       "en_sha256": "a028f0c55f432d5340e690a9a7f6fb6afa47fae30bc78bc5b26b3f2a7f8f6357",
       "origin": "ai"
@@ -277,7 +277,7 @@
       "origin": "ai"
     },
     "dataList[id=10516].place": {
-      "pl": "Autobus-Łódź Mefistofeles",
+      "pl": "Autobus-Łódź Mephistopheles",
       "kr_sha256": "fd0a83494dae30ebf5d8a3e796201199b2dc87e4d4bd0b1e731f38811a8a69e3",
       "en_sha256": "a2b7c10180b9e2bf6609240d55d4154bd0d2fa7c53ac1f16fe3cbd295837967c",
       "origin": "ai"
@@ -289,13 +289,13 @@
       "origin": "ai"
     },
     "dataList[id=10517].desc": {
-      "pl": "Na ogonie siedzieli nam Piraci Podwójnego Haka. Za radą Ishmael postanowiliśmy pierwsi wedrzeć się na ich pokład.",
+      "pl": "Na ogonie siedzieli nam Piraci Dwóch Haków. Za radą Ishmael postanowiliśmy pierwsi wedrzeć się na ich pokład.",
       "kr_sha256": "b4b3085e0a8f14994d5791ba3fe4331660f244df4fe7f51170d9a284e4c249d0",
       "en_sha256": "b99bac0958c04da4dc76b1a733e5d58125cfed2964b2319ad671ce128ccdde99",
       "origin": "ai"
     },
     "dataList[id=10517].place": {
-      "pl": "Autobus-Łódź Mefistofeles",
+      "pl": "Autobus-Łódź Mephistopheles",
       "kr_sha256": "fd0a83494dae30ebf5d8a3e796201199b2dc87e4d4bd0b1e731f38811a8a69e3",
       "en_sha256": "a2b7c10180b9e2bf6609240d55d4154bd0d2fa7c53ac1f16fe3cbd295837967c",
       "origin": "ai"
@@ -313,7 +313,7 @@
       "origin": "ai"
     },
     "dataList[id=10518].place": {
-      "pl": "Autobus-Łódź Mefistofeles",
+      "pl": "Autobus-Łódź Mephistopheles",
       "kr_sha256": "fd0a83494dae30ebf5d8a3e796201199b2dc87e4d4bd0b1e731f38811a8a69e3",
       "en_sha256": "a2b7c10180b9e2bf6609240d55d4154bd0d2fa7c53ac1f16fe3cbd295837967c",
       "origin": "ai"
@@ -331,7 +331,7 @@
       "origin": "ai"
     },
     "dataList[id=10519].place": {
-      "pl": "Autobus-Łódź Mefistofeles",
+      "pl": "Autobus-Łódź Mephistopheles",
       "kr_sha256": "fd0a83494dae30ebf5d8a3e796201199b2dc87e4d4bd0b1e731f38811a8a69e3",
       "en_sha256": "a2b7c10180b9e2bf6609240d55d4154bd0d2fa7c53ac1f16fe3cbd295837967c",
       "origin": "ai"

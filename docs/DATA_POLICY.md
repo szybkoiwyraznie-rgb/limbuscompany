@@ -35,12 +35,16 @@ diff przeglądaj samodzielnie.
     ([CZYTANKI.md](CZYTANKI.md)).
 - **`wiedza/`:** wiedza o strukturze gry (nazwy plików, identyfikatory,
   liczby), np. `indeks_fabuly.json`, `kolejnosc_fabuly.json`.
-- **`tlumaczenie/`, `zwrotki/` (planowane):** przyjęte przekłady i rejestr
-  zwrotek tłumacza z raportami importu.
-- **`local/` (D-12):** artefakty pracy agentów — rendery paczek, wyciągi AI
-  (`parsed`/`work`/`krmatch`/`fresh`), `merged`/`filled`, skrypty builderów,
-  `krmap.json` — commitowane w checkpointach. `/tmp` tylko na śmieci turyczne.
-- **`assets/fonts/` (planowane):** wyłącznie czcionki na licencji pozwalającej
+- **`zwrotki/`:** zwrotki Tłumacza (`tlumacz/LC_PLn`) i AI (`ai/Pnn`, `R01`,
+  `K01`, …) w formacie widoków + `REJESTR.json` (kolejność importu, D-13).
+- **`tlumaczenie/`:** przyjęte przekłady — pochodna rejestru zwrotek
+  (`tools/rebuild_store.py --write`), nigdy edytowana ręcznie ani skryptem
+  spoza `tools/import_zwrotki.py`.
+- **`local/` (D-12):** archiwum pracy agentów sprzed D-13 — rendery paczek,
+  wyciągi AI, skrypty builderów, `krmap.json` ([local/README.md](../local/README.md)).
+  Nie zapisuje magazynu. Pliki robocze nowych prac: ignorowane `build/`;
+  `/tmp` tylko na śmieci turyczne.
+- **`assets/fonts/`:** wyłącznie czcionki na licencji pozwalającej
   na redystrybucję (np. SIL OFL) razem z plikiem licencji.
 
 Teksty gry w repozytorium potwierdził właściciel 2026-11-25 (O-06 zamknięte;
@@ -55,7 +59,9 @@ repozytorium zostaje publiczne, jak WWM i SRW). Pliki binarne gry nadal
   `local/inspekcja/` zawiera nazwy plików i pól, a z `--probki N` także
   **fragmenty tekstu gry** → prywatny, nie wklejać do PR.
 - Testy jednostkowe działają na danych wymyślonych (szybkie, niezależne od
-  aktualizacji gry); `index/` służy do budowania wyników, nie do testów CI.
+  aktualizacji gry); `index/` służy do budowania wyników. Wyjątki to kontrole
+  spójności, nie treści: `index/` zgodny z `MANIFEST.json` i magazyn zgodny z
+  rejestrem zwrotek (`rebuild_store.py --check`).
 
 ## Przekazywanie tekstów
 

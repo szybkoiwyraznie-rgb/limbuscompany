@@ -7,7 +7,7 @@
       "origin": "ai"
     },
     "dataList[id=2100411].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] Nakłada 3 Rozerwania",
       "kr_sha256": "9985392761e5d94da2127f045060fd98a62248167749ff9a61d8d2040de0a5bb",
       "en_sha256": "4c4cd45fde3b343403b3bbb9b096e2b4bee30438066fee4bf78cf0ec55f17c26",
       "origin": "ai"
@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=2100411].levelList[level=1].name": {
-      "pl": "Lampa",
+      "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100411].levelList[level=3].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -31,7 +30,7 @@
       "origin": "ai"
     },
     "dataList[id=2100411].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttackHead] Nakłada 3 Rozerwania",
       "kr_sha256": "9985392761e5d94da2127f045060fd98a62248167749ff9a61d8d2040de0a5bb",
       "en_sha256": "4c4cd45fde3b343403b3bbb9b096e2b4bee30438066fee4bf78cf0ec55f17c26",
       "origin": "ai"
@@ -49,10 +48,9 @@
       "origin": "ai"
     },
     "dataList[id=2100411].levelList[level=3].name": {
-      "pl": "Lampa",
+      "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100411].levelList[level=4].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -61,7 +59,7 @@
       "origin": "ai"
     },
     "dataList[id=2100411].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Nakłada 3 Rozdarcia",
+      "pl": "[OnSucceedAttack] Nakłada 3 Rozerwania",
       "kr_sha256": "e59dade59d8d046842dda56dc1bb4fa658fa8e0412fc7db9677a49aab3a59d32",
       "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
       "origin": "ai"
@@ -79,10 +77,9 @@
       "origin": "ai"
     },
     "dataList[id=2100411].levelList[level=4].name": {
-      "pl": "Lampa",
+      "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100421].levelList[level=1].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -109,10 +106,9 @@
       "origin": "ai"
     },
     "dataList[id=2100421].levelList[level=1].name": {
-      "pl": "Lampa",
+      "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100421].levelList[level=3].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -145,10 +141,9 @@
       "origin": "ai"
     },
     "dataList[id=2100421].levelList[level=3].name": {
-      "pl": "Lampa",
+      "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100421].levelList[level=4].abName": {
       "pl": "Wróżkowa Latarnia",
@@ -157,7 +152,7 @@
       "origin": "ai"
     },
     "dataList[id=2100421].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik Rozdarcia o 3",
+      "pl": "[OnSucceedAttack] Zwiększa Licznik Rozerwania o 3",
       "kr_sha256": "54c53d9775387080838ea1ae8cfcc4493142066fa699231c34cc1cb37236028b",
       "en_sha256": "def411e0029fc653c2c0d9ee156167cea89249559701b38167a7e48c350cfb28",
       "origin": "ai"
@@ -181,25 +176,24 @@
       "origin": "ai"
     },
     "dataList[id=2100421].levelList[level=4].name": {
-      "pl": "Lampa",
+      "pl": "Latarnia",
       "kr_sha256": "21c7d1822f86e863e6d8febe69cc4c08b8e488c59692c602a8ddf6dada84debb",
-      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294",
-      "origin": "ai"
+      "en_sha256": "ee4b4532f4c4fc3628b33c3cfab34ee318fbbbde4d382b70c3f0649a5de39294"
     },
     "dataList[id=2100511].levelList[level=1].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
     },
     "dataList[id=2100511].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 4 Oparzenia",
       "kr_sha256": "d4af42b5021622fd56c8fa26bf341cf6d67c9690fcbd5e6d9014da53a8949a04",
       "en_sha256": "550c25b702900337b2aa73534d288414e28f80cf965c98ee3cff5c12959c4b62",
       "origin": "ai"
     },
     "dataList[id=2100511].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ccc26fe0b5d4897174a5cd7db2f63d0abec3cca84baa6b90a92e2e8c67534f54",
       "origin": "ai"
@@ -207,23 +201,22 @@
     "dataList[id=2100511].levelList[level=1].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100511].levelList[level=3].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
     },
     "dataList[id=2100511].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 4 Oparzenia",
       "kr_sha256": "d4af42b5021622fd56c8fa26bf341cf6d67c9690fcbd5e6d9014da53a8949a04",
       "en_sha256": "550c25b702900337b2aa73534d288414e28f80cf965c98ee3cff5c12959c4b62",
       "origin": "ai"
     },
     "dataList[id=2100511].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ccc26fe0b5d4897174a5cd7db2f63d0abec3cca84baa6b90a92e2e8c67534f54",
       "origin": "ai"
@@ -237,23 +230,22 @@
     "dataList[id=2100511].levelList[level=3].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100511].levelList[level=4].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
     },
     "dataList[id=2100511].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 4 Oparzenia",
       "kr_sha256": "d4af42b5021622fd56c8fa26bf341cf6d67c9690fcbd5e6d9014da53a8949a04",
       "en_sha256": "550c25b702900337b2aa73534d288414e28f80cf965c98ee3cff5c12959c4b62",
       "origin": "ai"
     },
     "dataList[id=2100511].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ccc26fe0b5d4897174a5cd7db2f63d0abec3cca84baa6b90a92e2e8c67534f54",
       "origin": "ai"
@@ -273,23 +265,22 @@
     "dataList[id=2100511].levelList[level=4].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100521].levelList[level=1].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
     },
     "dataList[id=2100521].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 6 Podpalenia",
+      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 6 Oparzenia",
       "kr_sha256": "be3a31ed067ef6c34838e0e7f20d44846d836f72abcc6df8cc3c56f0c442dafc",
       "en_sha256": "2eb79363b3cb2f07706a117abe207453764f6afc635020b79193c51407964821",
       "origin": "ai"
     },
     "dataList[id=2100521].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ccc26fe0b5d4897174a5cd7db2f63d0abec3cca84baa6b90a92e2e8c67534f54",
       "origin": "ai"
@@ -303,23 +294,22 @@
     "dataList[id=2100521].levelList[level=1].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100521].levelList[level=3].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
     },
     "dataList[id=2100521].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 6 Podpalenia",
+      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 6 Oparzenia",
       "kr_sha256": "be3a31ed067ef6c34838e0e7f20d44846d836f72abcc6df8cc3c56f0c442dafc",
       "en_sha256": "2eb79363b3cb2f07706a117abe207453764f6afc635020b79193c51407964821",
       "origin": "ai"
     },
     "dataList[id=2100521].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ccc26fe0b5d4897174a5cd7db2f63d0abec3cca84baa6b90a92e2e8c67534f54",
       "origin": "ai"
@@ -339,23 +329,22 @@
     "dataList[id=2100521].levelList[level=3].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100521].levelList[level=4].abName": {
-      "pl": "Prorok Skóry",
+      "pl": "Prorok ze Skóry",
       "kr_sha256": "07abae8db0facb76f4dbe5f2d3d59136ab72c6e402c2f3de3ceb224536d1e9c1",
       "en_sha256": "868833435b84a114a9d401c0932e200e0dbb20e164e88edb1ef1bc6d917d0643",
       "origin": "ai"
     },
     "dataList[id=2100521].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 6 Podpalenia",
+      "pl": "[OnSucceedAttack] jeżeli cel nie ma [Combustion], nakłada 6 Oparzenia",
       "kr_sha256": "be3a31ed067ef6c34838e0e7f20d44846d836f72abcc6df8cc3c56f0c442dafc",
       "en_sha256": "2eb79363b3cb2f07706a117abe207453764f6afc635020b79193c51407964821",
       "origin": "ai"
     },
     "dataList[id=2100521].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada 4 Podpalenia",
+      "pl": "[OnSucceedAttack] nakłada 4 Oparzenia",
       "kr_sha256": "9a97962897d3e54ea5a94834d0c784982c72c333d787d87842127df843d4c01c",
       "en_sha256": "ccc26fe0b5d4897174a5cd7db2f63d0abec3cca84baa6b90a92e2e8c67534f54",
       "origin": "ai"
@@ -375,11 +364,10 @@
     "dataList[id=2100521].levelList[level=4].name": {
       "pl": "9:2",
       "kr_sha256": "56a6d1a6ac8fe88e3baae5daa4a64b03ff609035f42b5bc9bcfdc7df0fdb0f1d",
-      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7",
-      "origin": "ai"
+      "en_sha256": "61456c3ba4db5db7414a046a471fd6aee7719e68ce26e4f94664a0dbc9013ab7"
     },
     "dataList[id=2100611].levelList[level=1].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -403,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=2100611].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"",
+      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"",
       "kr_sha256": "dd58df7ca69ddfbe116048c05082bac972349b53ae7dd5d0cdf018208b85c622",
       "en_sha256": "84e8371141c71dd97fbe505e2a67ebc14fe8afbf0f84c0226155c36375c7aa9e",
       "origin": "ai"
@@ -415,13 +403,12 @@
       "origin": "ai"
     },
     "dataList[id=2100611].levelList[level=1].name": {
-      "pl": "Niskie Ualenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100611].levelList[level=3].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -439,7 +426,7 @@
       "origin": "ai"
     },
     "dataList[id=2100611].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
-      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"<style=\"highlight\"></style>",
+      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"<style=\"highlight\"></style>",
       "kr_sha256": "bcc7bbb0c56a805a1a6e39bfc0c09597a76c257d9ab9a5a65a924deb363df7bd",
       "en_sha256": "f42ed3a68b70f5e4134f6927f918d70e21e1de09d60646cb001a83477a3a89f2",
       "origin": "ai"
@@ -451,13 +438,12 @@
       "origin": "ai"
     },
     "dataList[id=2100611].levelList[level=3].name": {
-      "pl": "Niskie Ualenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100611].levelList[level=4].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -475,7 +461,7 @@
       "origin": "ai"
     },
     "dataList[id=2100611].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
-      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"<style=\"highlight\"></style>",
+      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"<style=\"highlight\"></style>",
       "kr_sha256": "bcc7bbb0c56a805a1a6e39bfc0c09597a76c257d9ab9a5a65a924deb363df7bd",
       "en_sha256": "f42ed3a68b70f5e4134f6927f918d70e21e1de09d60646cb001a83477a3a89f2",
       "origin": "ai"
@@ -487,13 +473,12 @@
       "origin": "ai"
     },
     "dataList[id=2100611].levelList[level=4].name": {
-      "pl": "Niskie Ualenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100621].levelList[level=1].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -517,7 +502,7 @@
       "origin": "ai"
     },
     "dataList[id=2100621].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „zyskuje 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"",
+      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „zyskuje 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"",
       "kr_sha256": "dd58df7ca69ddfbe116048c05082bac972349b53ae7dd5d0cdf018208b85c622",
       "en_sha256": "a7965d60a02ecdf8d7d4923f960698d8a47819110ed5bf16d24cfc60a738c2f9",
       "origin": "ai"
@@ -529,13 +514,12 @@
       "origin": "ai"
     },
     "dataList[id=2100621].levelList[level=1].name": {
-      "pl": "Niskie Ualenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100621].levelList[level=3].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -559,7 +543,7 @@
       "origin": "ai"
     },
     "dataList[id=2100621].levelList[level=3].coinlist[#0].coindescs[#3].desc": {
-      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"<style=\"highlight\"></style>",
+      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"<style=\"highlight\"></style>",
       "kr_sha256": "bcc7bbb0c56a805a1a6e39bfc0c09597a76c257d9ab9a5a65a924deb363df7bd",
       "en_sha256": "f42ed3a68b70f5e4134f6927f918d70e21e1de09d60646cb001a83477a3a89f2",
       "origin": "ai"
@@ -571,13 +555,12 @@
       "origin": "ai"
     },
     "dataList[id=2100621].levelList[level=3].name": {
-      "pl": "Niskie Ualenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100621].levelList[level=4].abName": {
-      "pl": "Szlochająca Ropucha",
+      "pl": "Zapłakana Ropucha",
       "kr_sha256": "123640286422e5594e004103cc561e2f9dda7b7c4f76a3cd941484b0c097a0fe",
       "en_sha256": "f77301ee2ec147ec7b5f0c99f40d4450782c11c8c3dd51d78210d6c6c5197f3d",
       "origin": "ai"
@@ -601,13 +584,13 @@
       "origin": "ai"
     },
     "dataList[id=2100621].levelList[level=4].coinlist[#0].coindescs[#3].desc": {
-      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Posępności) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"<style=\"highlight\"></style>",
+      "pl": "- przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe efekty tej Umiejętności zmieniają się odpowiednio na „nakłada 3 [ShieldManagerCryingToad]\" i „zmienia wartość [ShieldManagerCryingToad] na 3\"<style=\"highlight\"></style>",
       "kr_sha256": "bcc7bbb0c56a805a1a6e39bfc0c09597a76c257d9ab9a5a65a924deb363df7bd",
       "en_sha256": "f42ed3a68b70f5e4134f6927f918d70e21e1de09d60646cb001a83477a3a89f2",
       "origin": "ai"
     },
     "dataList[id=2100621].levelList[level=4].coinlist[#0].coindescs[#4].desc": {
-      "pl": "<style=\"highlight\">- przy Rezonansie Posępności 4+ dodatkowo nakłada na siebie Tarczę równą 10% Maks. HP tej jednostki</style>",
+      "pl": "<style=\"highlight\">- przy Rezonansie Przygnębienia 4+ dodatkowo nakłada na siebie Tarczę równą 10% Maks. HP tej jednostki</style>",
       "kr_sha256": "2d25e21b7510399168c3a0da0f31e32d95285b6430be3b2a7b3b86012d6e66e7",
       "en_sha256": "0c1c0bc2d75a4b66550d1e177326784031dcc875fc81c69f5db98d9bb72d5ebc",
       "origin": "ai"
@@ -619,13 +602,12 @@
       "origin": "ai"
     },
     "dataList[id=2100621].levelList[level=4].name": {
-      "pl": "Niskie Ualenie",
+      "pl": "Głuche Zawodzenie",
       "kr_sha256": "434b5b0325c2132d79360ecc312abfbc014e7ac64da7ec53629912643f188c04",
-      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e",
-      "origin": "ai"
+      "en_sha256": "f2633adbcf823e95e999d13820b36808ab6d7d0b0e2487305e6a15425c9b6f8e"
     },
     "dataList[id=2100711].levelList[level=1].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -657,11 +639,10 @@
     "dataList[id=2100711].levelList[level=1].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100711].levelList[level=3].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -699,11 +680,10 @@
     "dataList[id=2100711].levelList[level=3].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100711].levelList[level=4].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -747,11 +727,10 @@
     "dataList[id=2100711].levelList[level=4].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100721].levelList[level=1].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -783,11 +762,10 @@
     "dataList[id=2100721].levelList[level=1].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100721].levelList[level=3].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -825,11 +803,10 @@
     "dataList[id=2100721].levelList[level=3].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100721].levelList[level=4].abName": {
-      "pl": "Cierpiący Miś",
+      "pl": "Obolały Miś",
       "kr_sha256": "14a99a294e85474d72b219c4567635c518c8f8f04550f8c0af82caeef9548763",
       "en_sha256": "e059ad99b03a0630085070ef60ca7e23f9dd2731d3b0d72e01863e3cfd1f0bd9",
       "origin": "ai"
@@ -879,8 +856,7 @@
     "dataList[id=2100721].levelList[level=4].name": {
       "pl": "Gwóźdź Klątwy",
       "kr_sha256": "c5dd98324b958bd4addae338a43ade39ec38201ad9870178baabf9652471c0d0",
-      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4",
-      "origin": "ai"
+      "en_sha256": "8ba182266467481bf5c28c044081e5b291d3463e121c918ee10aa699d83361b4"
     },
     "dataList[id=2100811].levelList[level=1].abName": {
       "pl": "Yinglong",
@@ -913,16 +889,15 @@
       "origin": "ai"
     },
     "dataList[id=2100811].levelList[level=1].desc": {
-      "pl": "[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje tyle [YesdragonSelf], ile wynosi Rezonans Obżarstwa (maks. 5)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP\n[EndSkill] przez 3 tury traci 10 SP na koniec tury",
+      "pl": "[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje tyle [YesdragonSelf], ile wynosi Rezonans Obżarstwa (maks. 5)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP\n[EndSkill] przez 3 tury traci 10 SP na koniec tury",
       "kr_sha256": "bc01f9221539c6ac6038f97ce26374bf448a92b8537f57cf6938ba0c45ceba5d",
       "en_sha256": "2f8f4ad8109f8f718501067df7fcb8ae2159112af9534a62243c7b90baebac8e",
       "origin": "ai"
     },
     "dataList[id=2100811].levelList[level=1].name": {
-      "pl": "Łzy Splamionej Krwi",
+      "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100811].levelList[level=3].abName": {
       "pl": "Yinglong",
@@ -955,16 +930,15 @@
       "origin": "ai"
     },
     "dataList[id=2100811].levelList[level=3].desc": {
-      "pl": "<style=\"highlight\">przy 6+ [YesdragonSelf] Moc Monety +1</style>\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje tyle [YesdragonSelf], ile wynosi Rezonans Obżarstwa (maks. 5)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP\n[EndSkill] przez 3 tury traci 10 SP na koniec tury",
+      "pl": "<style=\"highlight\">przy 6+ [YesdragonSelf] Moc Monety +1</style>\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje tyle [YesdragonSelf], ile wynosi Rezonans Obżarstwa (maks. 5)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP\n[EndSkill] przez 3 tury traci 10 SP na koniec tury",
       "kr_sha256": "ca50a47a7f8b56c2b7f61dae1a4b7c139a4632b0f5d34472bb0f4c731e8dc22c",
       "en_sha256": "5ee1405291d4e0ed7ed2f0444e26f206260ea86f0c48efd7744c586c466accaa",
       "origin": "ai"
     },
     "dataList[id=2100811].levelList[level=3].name": {
-      "pl": "Łzy Splamionej Krwi",
+      "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100811].levelList[level=4].abName": {
       "pl": "Yinglong",
@@ -1003,16 +977,15 @@
       "origin": "ai"
     },
     "dataList[id=2100811].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">Moc Monety +1 za każde 6 [YesdragonSelf] na tej jednostce (maks. 3)</style>\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje tyle [YesdragonSelf], ile wynosi Rezonans Obżarstwa (maks. 5)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP\n[EndSkill] przez 3 tury traci 10 SP na koniec tury",
+      "pl": "<style=\"highlight\">Moc Monety +1 za każde 6 [YesdragonSelf] na tej jednostce (maks. 3)</style>\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje tyle [YesdragonSelf], ile wynosi Rezonans Obżarstwa (maks. 5)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP\n[EndSkill] przez 3 tury traci 10 SP na koniec tury",
       "kr_sha256": "e0e473ff1bfd27797a1ecb7d2a7b280312c5bf78c4826defe3ac2ffc62d7e523",
       "en_sha256": "063978f42254cef863542a342f421aec889c91e929fc9682ca8f52cbe292b1ba",
       "origin": "ai"
     },
     "dataList[id=2100811].levelList[level=4].name": {
-      "pl": "Łzy Splamionej Krwi",
+      "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100821].levelList[level=1].abName": {
       "pl": "Yinglong",
@@ -1045,16 +1018,15 @@
       "origin": "ai"
     },
     "dataList[id=2100821].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje (Rezonans Obżarstwa + 4) [YesdragonSelf] (maks. 10)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje (Rezonans Obżarstwa + 4) [YesdragonSelf] (maks. 10)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP",
       "kr_sha256": "d23331e0e9ed7578269ef7924f31594b41463ff5e1678c33c1874336d2510a0c",
       "en_sha256": "c11a8043de937555ed727e047aee2474d437f65103919137e943729d34c5f28e",
       "origin": "ai"
     },
     "dataList[id=2100821].levelList[level=1].name": {
-      "pl": "Łzy Splamionej Krwi",
+      "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100821].levelList[level=3].abName": {
       "pl": "Yinglong",
@@ -1087,16 +1059,15 @@
       "origin": "ai"
     },
     "dataList[id=2100821].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n<style=\"highlight\">przy 10+ [YesdragonSelf] Moc Bazowa +1</style>\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje (Rezonans Obżarstwa + 4) [YesdragonSelf] (maks. 10)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n<style=\"highlight\">przy 10+ [YesdragonSelf] Moc Bazowa +1</style>\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje (Rezonans Obżarstwa + 4) [YesdragonSelf] (maks. 10)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP",
       "kr_sha256": "5d0461c0220ea164b6f7bad8ed60c9aeaf0a3092bf3200ca3f6c458c0827528d",
       "en_sha256": "38785ce11b0dc0e6ae137848e81c7fe571331d3a0fa7c360232216daf0ab2579",
       "origin": "ai"
     },
     "dataList[id=2100821].levelList[level=3].name": {
-      "pl": "Łzy Splamionej Krwi",
+      "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100821].levelList[level=4].abName": {
       "pl": "Yinglong",
@@ -1135,16 +1106,15 @@
       "origin": "ai"
     },
     "dataList[id=2100821].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n<style=\"highlight\">Moc Bazowa +1 za każde 10 [YesdragonSelf] na tej jednostce (maks. 2)</style>\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje (Rezonans Obżarstwa + 4) [YesdragonSelf] (maks. 10)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Oszołomienia, ta jednostka nie zostaje Oszołamiona; zamiast tego usuwa próg Oszołomienia wyższy niż jej aktualne HP",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n<style=\"highlight\">Moc Bazowa +1 za każde 10 [YesdragonSelf] na tej jednostce (maks. 2)</style>\n[StartBattle] zyskuje [YesdragonNodie]\n[BeforeAttack] zyskuje (Rezonans Obżarstwa + 4) [YesdragonSelf] (maks. 10)\n[BeforeAttack] otrzymuje (posiadane [YesdragonSelf] x 2) obrażeń HP\n- jeżeli przez ten efekt HP spadłoby poniżej progu Przełamania, ta jednostka nie zostaje Przełamana; zamiast tego usuwa próg Przełamania wyższy niż jej aktualne HP",
       "kr_sha256": "96528ad022efe9dfec82f634540dc17b1ddc22f15ba94dbee3f18cdd592e92d6",
       "en_sha256": "5eb107e2696d29638bd2a3c979176b0aa47790ed092bd452381d22116591e36d",
       "origin": "ai"
     },
     "dataList[id=2100821].levelList[level=4].name": {
-      "pl": "Łzy Splamionej Krwi",
+      "pl": "Łzy Skażonej Krwi",
       "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
-      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
-      "origin": "ai"
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e"
     },
     "dataList[id=2100911].levelList[level=1].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1165,7 +1135,7 @@
       "origin": "ai"
     },
     "dataList[id=2100911].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)\n- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1",
+      "pl": "[OnSucceedAttackHead] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)\n- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1",
       "kr_sha256": "83d7436a01bbc5737b6ecfa0f13941458231004eb2d4da280dbea161d1c1e73a",
       "en_sha256": "a4b7aec82e302f183f9b71fb340226d2923b758e9a07616c3a12b4e81346fa9a",
       "origin": "ai"
@@ -1201,10 +1171,9 @@
       "origin": "ai"
     },
     "dataList[id=2100911].levelList[level=1].name": {
-      "pl": "Harmonia",
+      "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100911].levelList[level=3].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1225,7 +1194,7 @@
       "origin": "ai"
     },
     "dataList[id=2100911].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)\n- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1",
+      "pl": "[OnSucceedAttackHead] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)\n- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1",
       "kr_sha256": "83d7436a01bbc5737b6ecfa0f13941458231004eb2d4da280dbea161d1c1e73a",
       "en_sha256": "a4b7aec82e302f183f9b71fb340226d2923b758e9a07616c3a12b4e81346fa9a",
       "origin": "ai"
@@ -1261,10 +1230,9 @@
       "origin": "ai"
     },
     "dataList[id=2100911].levelList[level=3].name": {
-      "pl": "Harmonia",
+      "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100911].levelList[level=4].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1285,7 +1253,7 @@
       "origin": "ai"
     },
     "dataList[id=2100911].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttackHead] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)\n- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1",
+      "pl": "[OnSucceedAttackHead] przy HP 10% lub wyższym, otrzymuje 4 ~ 8 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety (maks. 4 razy na Umiejętność)\n- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1",
       "kr_sha256": "83d7436a01bbc5737b6ecfa0f13941458231004eb2d4da280dbea161d1c1e73a",
       "en_sha256": "a4b7aec82e302f183f9b71fb340226d2923b758e9a07616c3a12b4e81346fa9a",
       "origin": "ai"
@@ -1321,10 +1289,9 @@
       "origin": "ai"
     },
     "dataList[id=2100911].levelList[level=4].name": {
-      "pl": "Harmonia",
+      "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100921].levelList[level=1].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1363,7 +1330,7 @@
       "origin": "ai"
     },
     "dataList[id=2100921].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)\n- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1",
+      "pl": "[OnSucceedAttack] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)\n- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1",
       "kr_sha256": "fd027f821c0e02e0e365a888e574cf9aa04ae342acd43d29cdf0c7de7365badd",
       "en_sha256": "6049e037e4ea2af1b9015097c1461c63cc5703cba1d9876c2cbe9b03fea643d7",
       "origin": "ai"
@@ -1399,10 +1366,9 @@
       "origin": "ai"
     },
     "dataList[id=2100921].levelList[level=1].name": {
-      "pl": "Harmonia",
+      "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100921].levelList[level=3].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1441,7 +1407,7 @@
       "origin": "ai"
     },
     "dataList[id=2100921].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)\n- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1",
+      "pl": "[OnSucceedAttack] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)\n- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1",
       "kr_sha256": "fd027f821c0e02e0e365a888e574cf9aa04ae342acd43d29cdf0c7de7365badd",
       "en_sha256": "6049e037e4ea2af1b9015097c1461c63cc5703cba1d9876c2cbe9b03fea643d7",
       "origin": "ai"
@@ -1477,10 +1443,9 @@
       "origin": "ai"
     },
     "dataList[id=2100921].levelList[level=3].name": {
-      "pl": "Harmonia",
+      "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     },
     "dataList[id=2100921].levelList[level=4].abName": {
       "pl": "Śpiewająca Maszyna",
@@ -1519,7 +1484,7 @@
       "origin": "ai"
     },
     "dataList[id=2100921].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)\n- te obrażenia nie Oszołamiają i nie obniżają HP tej jednostki poniżej 1",
+      "pl": "[OnSucceedAttack] przy HP 10% lub wyższym, otrzymuje 10 ~ 20 obrażeń HP (1 raz na Monetę)\n- po czym ponownie używa tej Monety, jeżeli suma HP zużytego przez ten efekt jest niższa niż 50 (maks. 4 razy na Umiejętność)\n- te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1",
       "kr_sha256": "fd027f821c0e02e0e365a888e574cf9aa04ae342acd43d29cdf0c7de7365badd",
       "en_sha256": "6049e037e4ea2af1b9015097c1461c63cc5703cba1d9876c2cbe9b03fea643d7",
       "origin": "ai"
@@ -1555,10 +1520,9 @@
       "origin": "ai"
     },
     "dataList[id=2100921].levelList[level=4].name": {
-      "pl": "Harmonia",
+      "pl": "Harmony",
       "kr_sha256": "ef3ea3fb627b456ae4ff28367fa579ef35e75fee2f53b97aca988cd00bf8dd3b",
-      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4",
-      "origin": "ai"
+      "en_sha256": "ccfe55dfa0fe963910dc3949af46239e26744dbe365e6504920774f5bfb9e4f4"
     }
   }
 }

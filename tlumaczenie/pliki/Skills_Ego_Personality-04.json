@@ -19,10 +19,9 @@
       "origin": "ai"
     },
     "dataList[id=2040511].levelList[level=1].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2040511].levelList[level=3].abName": {
       "pl": "Wellcheers",
@@ -43,10 +42,9 @@
       "origin": "ai"
     },
     "dataList[id=2040511].levelList[level=3].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2040511].levelList[level=4].abName": {
       "pl": "Wellcheers",
@@ -67,10 +65,9 @@
       "origin": "ai"
     },
     "dataList[id=2040511].levelList[level=4].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2040511].levelList[level=5].abName": {
       "pl": "Wellcheers",
@@ -97,16 +94,15 @@
       "origin": "ai"
     },
     "dataList[id=2040511].levelList[level=5].desc": {
-      "pl": "<style=\"highlight\">jeżeli cel ma mniej niż 25% HP, zadaje +40% obrażeń\n[BeforeAttack] przy 4+ najwyższego Rezonansu zyskuje +1 Wagi Ataku\n\n[EndSkill] nakłada 1 [GainSinStockAdder] następnej tury na (2 + najwyższy Rezonans) losowych sojuszników, wliczając tę jednostkę (maks. 7)\n[EndSkill] jeżeli wśród celów są jednostki Oszołomione lub w Panice, zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu; odzyskuje 3 SP</style>",
+      "pl": "<style=\"highlight\">jeżeli cel ma mniej niż 25% HP, zadaje +40% obrażeń\n[BeforeAttack] przy 4+ najwyższego Rezonansu zyskuje +1 Wagi Ataku\n\n[EndSkill] nakłada 1 [GainSinStockAdder] następnej tury na (2 + najwyższy Rezonans) losowych sojuszników, wliczając tę jednostkę (maks. 7)\n[EndSkill] jeżeli wśród celów są jednostki Przełamane lub w Panice, zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu; odzyskuje 3 SP</style>",
       "kr_sha256": "7e5559f4c414c280f523e2ff4f06de5c11a2db89c2670c442db847ce19538357",
       "en_sha256": "6c5424ebd032ba5864637946a381a6680d525aa0b1dc0e6d7ed072ea79fe70c2",
       "origin": "ai"
     },
     "dataList[id=2040511].levelList[level=5].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2040521].levelList[level=1].abName": {
       "pl": "Wellcheers",
@@ -133,10 +129,9 @@
       "origin": "ai"
     },
     "dataList[id=2040521].levelList[level=1].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2040521].levelList[level=3].abName": {
       "pl": "Wellcheers",
@@ -163,10 +158,9 @@
       "origin": "ai"
     },
     "dataList[id=2040521].levelList[level=3].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2040521].levelList[level=4].abName": {
       "pl": "Wellcheers",
@@ -193,10 +187,9 @@
       "origin": "ai"
     },
     "dataList[id=2040521].levelList[level=4].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2040521].levelList[level=5].abName": {
       "pl": "Wellcheers",
@@ -235,31 +228,30 @@
       "origin": "ai"
     },
     "dataList[id=2040521].levelList[level=5].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n\n<style=\"highlight\">jeżeli cel ma mniej niż 25% HP, zadaje +40% obrażeń\n[DefeatDuel] Moc Bazowa -12\n[BeforeAttack] przy 4+ najwyższego Rezonansu zyskuje +1 Wagi Ataku\n[EndSkill] jeżeli wśród celów są jednostki Oszołomione lub w Panice, zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu; odzyskuje 3 SP</style>",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n\n<style=\"highlight\">jeżeli cel ma mniej niż 25% HP, zadaje +40% obrażeń\n[DefeatDuel] Moc Bazowa -12\n[BeforeAttack] przy 4+ najwyższego Rezonansu zyskuje +1 Wagi Ataku\n[EndSkill] jeżeli wśród celów są jednostki Przełamane lub w Panice, zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu; odzyskuje 3 SP</style>",
       "kr_sha256": "3fd7438db00872b7148f96ba66dccd486b193fc7432571ce9609d3b845a21b53",
       "en_sha256": "72e3eefd29b8cfd26b426916aa858ca62dcbd5af92e04e6f3c382975be5300ad",
       "origin": "ai"
     },
     "dataList[id=2040521].levelList[level=5].name": {
-      "pl": "Gazowany Napój",
+      "pl": "Soda",
       "kr_sha256": "9386c03c1aeb6d2f67fc56e74305c24ca9c93ddd3a4b03f01eed2c28b1f7847e",
-      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56",
-      "origin": "ai"
+      "en_sha256": "49dadc5e16e6944748d54fecdec5726e170227f1f02841ed98c57ba61ab01c56"
     },
     "dataList[id=2040611].levelList[level=1].abName": {
-      "pl": "Mułowy Prąd Pożerający Sny",
+      "pl": "Mętny Nurt Pożerający Sny",
       "kr_sha256": "35d15affa2313737956cb7bcb4281e5bd2839ccc2f2d61d7996ae7ebd858a104",
       "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7",
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładowania o 2",
+      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładunku o 2",
       "kr_sha256": "a1dc8a1f11153290994dafaea46140e999d57ea924e77d42f3356c27f8fdb07c",
       "en_sha256": "b0a5a0af40661610e7a8364bdb286d7a0dc31bdc7bc454f93010b33df5283188",
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładowania",
+      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładunku",
       "kr_sha256": "18a68455817a72e976b004415e8b27ab046d97e4895b28ff930ef0fc2b2fb155",
       "en_sha256": "b09caa0482e625fd43f2a48cbbc9ece0f09435aee7504050fefb711f0054687d",
       "origin": "ai"
@@ -271,25 +263,24 @@
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=1].name": {
-      "pl": "Zaślepiona Obsesja",
+      "pl": "Ślepa Obsesja",
       "kr_sha256": "e3cd010eb775ce408be8368a13811a011457000a52093bc0e39953da655eb611",
-      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8",
-      "origin": "ai"
+      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8"
     },
     "dataList[id=2040611].levelList[level=3].abName": {
-      "pl": "Mułowy Prąd Pożerający Sny",
+      "pl": "Mętny Nurt Pożerający Sny",
       "kr_sha256": "35d15affa2313737956cb7bcb4281e5bd2839ccc2f2d61d7996ae7ebd858a104",
       "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7",
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładowania o 2",
+      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładunku o 2",
       "kr_sha256": "a1dc8a1f11153290994dafaea46140e999d57ea924e77d42f3356c27f8fdb07c",
       "en_sha256": "b0a5a0af40661610e7a8364bdb286d7a0dc31bdc7bc454f93010b33df5283188",
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładowania",
+      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładunku",
       "kr_sha256": "18a68455817a72e976b004415e8b27ab046d97e4895b28ff930ef0fc2b2fb155",
       "en_sha256": "b09caa0482e625fd43f2a48cbbc9ece0f09435aee7504050fefb711f0054687d",
       "origin": "ai"
@@ -301,25 +292,24 @@
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=3].name": {
-      "pl": "Zaślepiona Obsesja",
+      "pl": "Ślepa Obsesja",
       "kr_sha256": "e3cd010eb775ce408be8368a13811a011457000a52093bc0e39953da655eb611",
-      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8",
-      "origin": "ai"
+      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8"
     },
     "dataList[id=2040611].levelList[level=4].abName": {
-      "pl": "Mułowy Prąd Pożerający Sny",
+      "pl": "Mętny Nurt Pożerający Sny",
       "kr_sha256": "35d15affa2313737956cb7bcb4281e5bd2839ccc2f2d61d7996ae7ebd858a104",
       "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7",
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładowania o 2",
+      "pl": "[OnSucceedAttack] Zwiększa Licznik Ładunku o 2",
       "kr_sha256": "a1dc8a1f11153290994dafaea46140e999d57ea924e77d42f3356c27f8fdb07c",
       "en_sha256": "b0a5a0af40661610e7a8364bdb286d7a0dc31bdc7bc454f93010b33df5283188",
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładowania",
+      "pl": "[CriticalOnSucceedAttack] zyskuje +2 Licznika Ładunku",
       "kr_sha256": "18a68455817a72e976b004415e8b27ab046d97e4895b28ff930ef0fc2b2fb155",
       "en_sha256": "b09caa0482e625fd43f2a48cbbc9ece0f09435aee7504050fefb711f0054687d",
       "origin": "ai"
@@ -331,13 +321,12 @@
       "origin": "ai"
     },
     "dataList[id=2040611].levelList[level=4].name": {
-      "pl": "Zaślepiona Obsesja",
+      "pl": "Ślepa Obsesja",
       "kr_sha256": "e3cd010eb775ce408be8368a13811a011457000a52093bc0e39953da655eb611",
-      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8",
-      "origin": "ai"
+      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8"
     },
     "dataList[id=2040621].levelList[level=1].abName": {
-      "pl": "Mułowy Prąd Pożerający Sny",
+      "pl": "Mętny Nurt Pożerający Sny",
       "kr_sha256": "35d15affa2313737956cb7bcb4281e5bd2839ccc2f2d61d7996ae7ebd858a104",
       "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7",
       "origin": "ai"
@@ -349,19 +338,18 @@
       "origin": "ai"
     },
     "dataList[id=2040621].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładowania, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładowania za każdą jednostkę pokonaną przez tę Umiejętność",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładunku, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładunku za każdą jednostkę pokonaną przez tę Umiejętność",
       "kr_sha256": "285065014a19891a57ca152831a43a778f0c25208ddf242e2d6d5b23838267f5",
       "en_sha256": "209eebca2b9b8fee1529e863a952b2991ff5f47582bd1936fc9cbd5e8cbcb412",
       "origin": "ai"
     },
     "dataList[id=2040621].levelList[level=1].name": {
-      "pl": "Zaślepiona Obsesja",
+      "pl": "Ślepa Obsesja",
       "kr_sha256": "e3cd010eb775ce408be8368a13811a011457000a52093bc0e39953da655eb611",
-      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8",
-      "origin": "ai"
+      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8"
     },
     "dataList[id=2040621].levelList[level=3].abName": {
-      "pl": "Mułowy Prąd Pożerający Sny",
+      "pl": "Mętny Nurt Pożerający Sny",
       "kr_sha256": "35d15affa2313737956cb7bcb4281e5bd2839ccc2f2d61d7996ae7ebd858a104",
       "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7",
       "origin": "ai"
@@ -373,19 +361,18 @@
       "origin": "ai"
     },
     "dataList[id=2040621].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładowania, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładowania za każdą jednostkę pokonaną przez tę Umiejętność",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładunku, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładunku za każdą jednostkę pokonaną przez tę Umiejętność",
       "kr_sha256": "285065014a19891a57ca152831a43a778f0c25208ddf242e2d6d5b23838267f5",
       "en_sha256": "209eebca2b9b8fee1529e863a952b2991ff5f47582bd1936fc9cbd5e8cbcb412",
       "origin": "ai"
     },
     "dataList[id=2040621].levelList[level=3].name": {
-      "pl": "Zaślepiona Obsesja",
+      "pl": "Ślepa Obsesja",
       "kr_sha256": "e3cd010eb775ce408be8368a13811a011457000a52093bc0e39953da655eb611",
-      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8",
-      "origin": "ai"
+      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8"
     },
     "dataList[id=2040621].levelList[level=4].abName": {
-      "pl": "Mułowy Prąd Pożerający Sny",
+      "pl": "Mętny Nurt Pożerający Sny",
       "kr_sha256": "35d15affa2313737956cb7bcb4281e5bd2839ccc2f2d61d7996ae7ebd858a104",
       "en_sha256": "04356d67cf95999c37bba59122986c26ba4a60c0073e0c05b64c9334d7abb3b7",
       "origin": "ai"
@@ -403,16 +390,15 @@
       "origin": "ai"
     },
     "dataList[id=2040621].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładowania, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładowania za każdą jednostkę pokonaną przez tę Umiejętność",
+      "pl": "[CantIdentify]\nAtakuje losowy cel\n[BeforeAttack] zyskuje 4 Równowagi. Zużywa 2 Liczników Ładunku, by zyskać 1 Równowagę (maks. 10)\n[EndSkill] zyskuje +4 Licznika Ładunku za każdą jednostkę pokonaną przez tę Umiejętność",
       "kr_sha256": "285065014a19891a57ca152831a43a778f0c25208ddf242e2d6d5b23838267f5",
       "en_sha256": "209eebca2b9b8fee1529e863a952b2991ff5f47582bd1936fc9cbd5e8cbcb412",
       "origin": "ai"
     },
     "dataList[id=2040621].levelList[level=4].name": {
-      "pl": "Zaślepiona Obsesja",
+      "pl": "Ślepa Obsesja",
       "kr_sha256": "e3cd010eb775ce408be8368a13811a011457000a52093bc0e39953da655eb611",
-      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8",
-      "origin": "ai"
+      "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8"
     },
     "dataList[id=2040711].levelList[level=1].abName": {
       "pl": "Spirala Pogardy",
@@ -433,10 +419,9 @@
       "origin": "ai"
     },
     "dataList[id=2040711].levelList[level=1].name": {
-      "pl": "Pogarda, Trwoga",
+      "pl": "Pogarda, Bojaźń",
       "kr_sha256": "274e88b86e118ec50985e9aa8ad8bf34358d98aa9aa4407b67e4ce10479ff54f",
-      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253",
-      "origin": "ai"
+      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253"
     },
     "dataList[id=2040711].levelList[level=3].abName": {
       "pl": "Spirala Pogardy",
@@ -457,10 +442,9 @@
       "origin": "ai"
     },
     "dataList[id=2040711].levelList[level=3].name": {
-      "pl": "Pogarda, Trwoga",
+      "pl": "Pogarda, Bojaźń",
       "kr_sha256": "274e88b86e118ec50985e9aa8ad8bf34358d98aa9aa4407b67e4ce10479ff54f",
-      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253",
-      "origin": "ai"
+      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253"
     },
     "dataList[id=2040711].levelList[level=4].abName": {
       "pl": "Spirala Pogardy",
@@ -481,10 +465,9 @@
       "origin": "ai"
     },
     "dataList[id=2040711].levelList[level=4].name": {
-      "pl": "Pogarda, Trwoga",
+      "pl": "Pogarda, Bojaźń",
       "kr_sha256": "274e88b86e118ec50985e9aa8ad8bf34358d98aa9aa4407b67e4ce10479ff54f",
-      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253",
-      "origin": "ai"
+      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253"
     },
     "dataList[id=2040721].levelList[level=1].abName": {
       "pl": "Spirala Pogardy",
@@ -517,10 +500,9 @@
       "origin": "ai"
     },
     "dataList[id=2040721].levelList[level=1].name": {
-      "pl": "Pogarda, Trwoga",
+      "pl": "Pogarda, Bojaźń",
       "kr_sha256": "274e88b86e118ec50985e9aa8ad8bf34358d98aa9aa4407b67e4ce10479ff54f",
-      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253",
-      "origin": "ai"
+      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253"
     },
     "dataList[id=2040721].levelList[level=3].abName": {
       "pl": "Spirala Pogardy",
@@ -553,10 +535,9 @@
       "origin": "ai"
     },
     "dataList[id=2040721].levelList[level=3].name": {
-      "pl": "Pogarda, Trwoga",
+      "pl": "Pogarda, Bojaźń",
       "kr_sha256": "274e88b86e118ec50985e9aa8ad8bf34358d98aa9aa4407b67e4ce10479ff54f",
-      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253",
-      "origin": "ai"
+      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253"
     },
     "dataList[id=2040721].levelList[level=4].abName": {
       "pl": "Spirala Pogardy",
@@ -589,13 +570,12 @@
       "origin": "ai"
     },
     "dataList[id=2040721].levelList[level=4].name": {
-      "pl": "Pogarda, Trwoga",
+      "pl": "Pogarda, Bojaźń",
       "kr_sha256": "274e88b86e118ec50985e9aa8ad8bf34358d98aa9aa4407b67e4ce10479ff54f",
-      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253",
-      "origin": "ai"
+      "en_sha256": "4b8f02bee53e41e7f6166316706a1e4880bb4530fd9c003a2c769933b335e253"
     },
     "dataList[id=2040811].levelList[level=1].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -613,13 +593,12 @@
       "origin": "ai"
     },
     "dataList[id=2040811].levelList[level=1].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2040811].levelList[level=3].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -643,13 +622,12 @@
       "origin": "ai"
     },
     "dataList[id=2040811].levelList[level=3].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2040811].levelList[level=4].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -673,13 +651,12 @@
       "origin": "ai"
     },
     "dataList[id=2040811].levelList[level=4].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2040821].levelList[level=1].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -691,19 +668,18 @@
       "origin": "ai"
     },
     "dataList[id=2040821].levelList[level=1].desc": {
-      "pl": "[CantIdentify]\nPriorytet ataku: cele z najniższym HP (najpierw sojusznicy)\njeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń\n\n[BeforeAttack] przy [Breath] niższym niż 15 zużywa 10% HP, by zyskać 5 [Breath] i +5 Licznika [Breath]\n- ten efekt nie powoduje Oszołomienia ani śmierci\n\n[EndSkill] jeżeli cel ginie, następnej tury zyskuje 2 [HoldingBreath]. (1 raz na turę) Jeżeli tym celem był sojusznik, dodatkowo uruchamia poniższe:\n- sojusznicy, którzy z powodu pokonanych sojuszników wstępują do walki lub są odsuwani do Rezerwy, zyskują 2 [Breath] i +2 Licznika [Breath]",
+      "pl": "[CantIdentify]\nPriorytet ataku: cele z najniższym HP (najpierw sojusznicy)\njeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń\n\n[BeforeAttack] przy [Breath] niższym niż 15 zużywa 10% HP, by zyskać 5 [Breath] i +5 Licznika [Breath]\n- ten efekt nie powoduje Przełamania ani śmierci\n\n[EndSkill] jeżeli cel ginie, następnej tury zyskuje 2 [HoldingBreath]. (1 raz na turę) Jeżeli tym celem był sojusznik, dodatkowo uruchamia poniższe:\n- sojusznicy, którzy z powodu pokonanych sojuszników wstępują do walki lub są odsuwani do Rezerwy, zyskują 2 [Breath] i +2 Licznika [Breath]",
       "kr_sha256": "d829eb272de05897b8f55b2f23cea9f9a8cd476a8e355324803fadb53d234ead",
       "en_sha256": "defd8ca76b8f71b270831228f4795e69928a957a6a22240cf7ce38a35bd9d134",
       "origin": "ai"
     },
     "dataList[id=2040821].levelList[level=1].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2040821].levelList[level=3].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -721,19 +697,18 @@
       "origin": "ai"
     },
     "dataList[id=2040821].levelList[level=3].desc": {
-      "pl": "[CantIdentify]\nPriorytet ataku: cele z najniższym HP (najpierw sojusznicy)\njeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń\n\n[BeforeAttack] przy [Breath] niższym niż 15 zużywa 10% HP, by zyskać 5 [Breath] i +5 Licznika [Breath]\n- ten efekt nie powoduje Oszołomienia ani śmierci\n<style=\"highlight\">- za każdego sojusznika w celach tej Umiejętności zyskuje 1 [Breath] (maks. 2)</style>\n\n[EndSkill] jeżeli cel ginie, następnej tury zyskuje 2 [HoldingBreath]. (1 raz na turę) Jeżeli tym celem był sojusznik, dodatkowo uruchamia poniższe:\n- sojusznicy, którzy z powodu pokonanych sojuszników wstępują do walki lub są odsuwani do Rezerwy, zyskują <style=\"highlight\">4</style> [Breath] i +2 Licznika [Breath]\n<style=\"highlight\">- odzyskuje połowę SP zużytego przez tę Umiejętność</style>",
+      "pl": "[CantIdentify]\nPriorytet ataku: cele z najniższym HP (najpierw sojusznicy)\njeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń\n\n[BeforeAttack] przy [Breath] niższym niż 15 zużywa 10% HP, by zyskać 5 [Breath] i +5 Licznika [Breath]\n- ten efekt nie powoduje Przełamania ani śmierci\n<style=\"highlight\">- za każdego sojusznika w celach tej Umiejętności zyskuje 1 [Breath] (maks. 2)</style>\n\n[EndSkill] jeżeli cel ginie, następnej tury zyskuje 2 [HoldingBreath]. (1 raz na turę) Jeżeli tym celem był sojusznik, dodatkowo uruchamia poniższe:\n- sojusznicy, którzy z powodu pokonanych sojuszników wstępują do walki lub są odsuwani do Rezerwy, zyskują <style=\"highlight\">4</style> [Breath] i +2 Licznika [Breath]\n<style=\"highlight\">- odzyskuje połowę SP zużytego przez tę Umiejętność</style>",
       "kr_sha256": "918e60095c1370190295b3921aa623362b301b2e544e81e19d41061bbb2f4322",
       "en_sha256": "23a1f58ca6605df372f83d41cec600aeb6aea8dd9206b6bb25c0a167004639b3",
       "origin": "ai"
     },
     "dataList[id=2040821].levelList[level=3].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2040821].levelList[level=4].abName": {
-      "pl": "Śpiwór Dni Przeszłych",
+      "pl": "Śpiwór Minionych Dni",
       "kr_sha256": "0d8e6f3ae6898b1f36760c5bb5b96f64c48fdc6d7c87d18f21769f77c1a26881",
       "en_sha256": "d872effce50f3ecd47d7da3f3596c0195c6b362c98b21cebce5c10ab6986284b",
       "origin": "ai"
@@ -751,19 +726,18 @@
       "origin": "ai"
     },
     "dataList[id=2040821].levelList[level=4].desc": {
-      "pl": "[CantIdentify]\nPriorytet ataku: cele z najniższym HP (najpierw sojusznicy)\njeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń\n\n[BeforeAttack] przy [Breath] niższym niż 15 zużywa 10% HP, by zyskać 5 [Breath] i +5 Licznika [Breath]\n- ten efekt nie powoduje Oszołomienia ani śmierci\n- za każdego sojusznika w celach tej Umiejętności zyskuje <style=\"highlight\">2</style> [Breath] (maks. <style=\"highlight\">4</style>)\n\n[EndSkill] jeżeli cel ginie, następnej tury zyskuje 3 [HoldingBreath]. (1 raz na turę) Jeżeli tym celem był sojusznik, dodatkowo uruchamia poniższe:\n- sojusznicy, którzy z powodu pokonanych sojuszników wstępują do walki lub są odsuwani do Rezerwy, zyskują 4 [Breath] i +<style=\"highlight\">4</style> Licznika [Breath]\n<style=\"highlight\">- odzyskuje SP zużyte przez tę Umiejętność i odzyskuje po 1 każdym zużytym zasobie E.G.O</style>",
+      "pl": "[CantIdentify]\nPriorytet ataku: cele z najniższym HP (najpierw sojusznicy)\njeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń\n\n[BeforeAttack] przy [Breath] niższym niż 15 zużywa 10% HP, by zyskać 5 [Breath] i +5 Licznika [Breath]\n- ten efekt nie powoduje Przełamania ani śmierci\n- za każdego sojusznika w celach tej Umiejętności zyskuje <style=\"highlight\">2</style> [Breath] (maks. <style=\"highlight\">4</style>)\n\n[EndSkill] jeżeli cel ginie, następnej tury zyskuje 3 [HoldingBreath]. (1 raz na turę) Jeżeli tym celem był sojusznik, dodatkowo uruchamia poniższe:\n- sojusznicy, którzy z powodu pokonanych sojuszników wstępują do walki lub są odsuwani do Rezerwy, zyskują 4 [Breath] i +<style=\"highlight\">4</style> Licznika [Breath]\n<style=\"highlight\">- odzyskuje SP zużyte przez tę Umiejętność i odzyskuje po 1 każdym zużytym zasobie E.G.O</style>",
       "kr_sha256": "b98c37cdfc0a10fddaea6c4347b5bc15dbd347da13b5d85125dc93bedac46d5d",
       "en_sha256": "714df53389de398d7d6f0a535b26d09ab2987d67ea98b9c26119c72a371088db",
       "origin": "ai"
     },
     "dataList[id=2040821].levelList[level=4].name": {
-      "pl": "Torakalgia",
+      "pl": "Ból w Piersi",
       "kr_sha256": "301d0a94e36b59af3df92004a2a8359dc43555a7f0b4e044a5076d68e7d023fc",
-      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594",
-      "origin": "ai"
+      "en_sha256": "2f09e188f242c13fac368235410379145fbc54255b18cf9a32e0c601a65ec594"
     },
     "dataList[id=2040911].levelList[level=1].abName": {
-      "pl": "Motyl Splątanych Życiów [羅生蝶]",
+      "pl": "Motyl Splątanych Żywotów [羅生蝶]",
       "kr_sha256": "33b402760ba3922685cbf26045f0530b23f051e69351e17f7ff26d1c032a8371",
       "en_sha256": "fb2533199f905841ce1f031261966aac8dc36dc8ee1f84ca03fe42d2301799b1",
       "origin": "ai"
@@ -823,13 +797,12 @@
       "origin": "ai"
     },
     "dataList[id=2040911].levelList[level=1].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
-      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
-      "origin": "ai"
+      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a"
     },
     "dataList[id=2040911].levelList[level=3].abName": {
-      "pl": "Motyl Splątanych Życiów [羅生蝶]",
+      "pl": "Motyl Splątanych Żywotów [羅生蝶]",
       "kr_sha256": "33b402760ba3922685cbf26045f0530b23f051e69351e17f7ff26d1c032a8371",
       "en_sha256": "fb2533199f905841ce1f031261966aac8dc36dc8ee1f84ca03fe42d2301799b1",
       "origin": "ai"
@@ -913,13 +886,12 @@
       "origin": "ai"
     },
     "dataList[id=2040911].levelList[level=3].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
-      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
-      "origin": "ai"
+      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a"
     },
     "dataList[id=2040911].levelList[level=4].abName": {
-      "pl": "Motyl Splątanych Życiów [羅生蝶]",
+      "pl": "Motyl Splątanych Żywotów [羅生蝶]",
       "kr_sha256": "33b402760ba3922685cbf26045f0530b23f051e69351e17f7ff26d1c032a8371",
       "en_sha256": "fb2533199f905841ce1f031261966aac8dc36dc8ee1f84ca03fe42d2301799b1",
       "origin": "ai"
@@ -1003,13 +975,12 @@
       "origin": "ai"
     },
     "dataList[id=2040911].levelList[level=4].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
-      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
-      "origin": "ai"
+      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a"
     },
     "dataList[id=2040921].levelList[level=1].abName": {
-      "pl": "Motyl Splątanych Życiów [羅生蝶]",
+      "pl": "Motyl Splątanych Żywotów [羅生蝶]",
       "kr_sha256": "33b402760ba3922685cbf26045f0530b23f051e69351e17f7ff26d1c032a8371",
       "en_sha256": "fb2533199f905841ce1f031261966aac8dc36dc8ee1f84ca03fe42d2301799b1",
       "origin": "ai"
@@ -1069,13 +1040,12 @@
       "origin": "ai"
     },
     "dataList[id=2040921].levelList[level=1].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
-      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
-      "origin": "ai"
+      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a"
     },
     "dataList[id=2040921].levelList[level=3].abName": {
-      "pl": "Motyl Splątanych Życiów [羅生蝶]",
+      "pl": "Motyl Splątanych Żywotów [羅生蝶]",
       "kr_sha256": "33b402760ba3922685cbf26045f0530b23f051e69351e17f7ff26d1c032a8371",
       "en_sha256": "fb2533199f905841ce1f031261966aac8dc36dc8ee1f84ca03fe42d2301799b1",
       "origin": "ai"
@@ -1159,13 +1129,12 @@
       "origin": "ai"
     },
     "dataList[id=2040921].levelList[level=3].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
-      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
-      "origin": "ai"
+      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a"
     },
     "dataList[id=2040921].levelList[level=4].abName": {
-      "pl": "Motyl Splątanych Życiów [羅生蝶]",
+      "pl": "Motyl Splątanych Żywotów [羅生蝶]",
       "kr_sha256": "33b402760ba3922685cbf26045f0530b23f051e69351e17f7ff26d1c032a8371",
       "en_sha256": "fb2533199f905841ce1f031261966aac8dc36dc8ee1f84ca03fe42d2301799b1",
       "origin": "ai"
@@ -1249,10 +1218,9 @@
       "origin": "ai"
     },
     "dataList[id=2040921].levelList[level=4].name": {
-      "pl": "Wielki Trichiliokosm [三千大世界]",
+      "pl": "Wielki Trzytysięczny Świat",
       "kr_sha256": "f2fa956ef2c8420fb77e3574b6e3ec7f277db0bf4e532f3165c1ca66c34a6883",
-      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a",
-      "origin": "ai"
+      "en_sha256": "c3d873ec9632f5ca505c4aa4906af8d5b4c48a713cc0f4999e79e6fce50d7e6a"
     }
   }
 }

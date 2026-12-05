@@ -36,7 +36,7 @@
       "en_sha256": "b99e53ef1269f22cce986a059971f4f2e09d3fcddd81d3e348a9ba5065bed4d4"
     },
     "dataList[id=16].content": {
-      "pl": "Przecież przed chwilą, kiedy się rozglądał, dziecka nie było, a tu nagle wyrasta mu za plecami.",
+      "pl": "Przecież przed chwilą, kiedy się rozglądał, Gregora nie było, a tu nagle wyrasta mu za plecami.",
       "kr_sha256": "1988353810230fd7f923e4337a6e5ffb6dfb86e93a4604f4fe75dd36eecd59be",
       "en_sha256": "929e2775eaa9ae097792d647913487753f4094aa2a0341e68c1a4fe0774b374b"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "001ab33824390e45c18ef64ddea6140a6806fecd461c4de3e032c2b7f0ba1524"
     },
     "dataList[id=1].content": {
-      "pl": "Dziecko zostało zapędzone w ślepy zaułek. Naprzeciw stał ktoś, kto je ścigał.",
+      "pl": "Gregor został zapędzony w ślepy zaułek. Naprzeciw stał ktoś, kto go ścigał.",
       "kr_sha256": "eab2019266ce33e8c571d5cba25aa7dca00377f611e68e06dcf221c7caeb8ace",
       "en_sha256": "9d4846bf7394e0d8913262fbd525167bbac1dd8dcdb76c7377de37ab93b9b2d0"
     },
@@ -111,7 +111,7 @@
       "en_sha256": "06e3b796e315ba2669ccc7bbc696e03a55a6bf07a8599259d150039b4292721f"
     },
     "dataList[id=2].content": {
-      "pl": "Poprawił chwyt na długim mieczu, trzymanym oburącz, i powoli wyrównywał oddech. Wyglądał, jakby lada chwila miał rozpłatać dziecko na dwoje.",
+      "pl": "Poprawił chwyt na długim mieczu, trzymanym oburącz, i powoli wyrównywał oddech. Wyglądał, jakby lada chwila miał rozpłatać Gregora na dwoje.",
       "kr_sha256": "e65193a132674773158fe537aff5dae9a08f061edbf579e537f06ea5b90bce59",
       "en_sha256": "d56215c96dd1718cf97a1a6a7c6d66e8578ac386a6b4831981ed0809dfa3c321"
     },
@@ -136,7 +136,7 @@
       "en_sha256": "78d46b922d040f62adda1cffb28d776db6baff4f15fbe893e281f95fa29df8db"
     },
     "dataList[id=34].content": {
-      "pl": "Postukując nim w ramię spiętej ofiary, dziecko wylewa swoje żale.",
+      "pl": "Postukując nim w ramię spiętej ofiary, Gregor wylewa swoje żale.",
       "kr_sha256": "1917c20879bce8c866f7948f1b57bbf529a08b99f61c6e774736e7f7a282f868",
       "en_sha256": "d1bc92eedc276d0a671820ab9f40176ead964ece544b9d21e5b8f58d1ce65c6d"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "c719cf6583f65d334ba8be95fa72cacf24b423efe53aa07d46235e926437faf8"
     },
     "dataList[id=45].content": {
-      "pl": "Pracując rękami przy mlaszczącej masie, dziecko mamrocze dalej.",
+      "pl": "Pracując rękami przy mlaszczącej masie, Gregor mamrocze dalej.",
       "kr_sha256": "a5ba39aacfacaf3ce8fdc59af1b1ecdd2e1b6cadb7302e87563ec05ed686d067",
       "en_sha256": "ee643521df3af5b554f4b0c3f7834a946b8ac98dda9390c9f712c3b6493c4004"
     },
@@ -216,7 +216,7 @@
       "en_sha256": "67760409f3cb7a8e307abf150ed925a21f38a3f50e0bf7eaf8f54b8bdc2b59b7"
     },
     "dataList[id=49].content": {
-      "pl": "Co zamierza zrobić, kiedy to “na razie” minie? Ciekawe, co dziecko ma w głowie, ale…",
+      "pl": "Co zamierza zrobić, kiedy to “na razie” minie? Ciekawe, co Gregor ma w głowie, ale…",
       "kr_sha256": "f2b28e8dd9210f59309844965cf9f66a281d8f986f436e04ffc5b76770dc8277",
       "en_sha256": "d26d206320665f216a6d0de51e9fb8b65add9708de93b0dcf05741b3bcc5467a"
     },
@@ -236,17 +236,17 @@
       "en_sha256": "8d8358c6472c4cb487cc28d8913b26a8c75ac5fc25434d6a0c160a276e1cae4f"
     },
     "dataList[id=6].content": {
-      "pl": "…dziecko z łoskotem zniknęło gdzieś na prawo.",
+      "pl": "…Gregor z łoskotem zniknął gdzieś na prawo.",
       "kr_sha256": "0e24c298de07f3087ecdb4fb6092cec4f050dafc608bfe167f8049c5cecffa48",
       "en_sha256": "8d9dc0de0d581ed8be1ea736c15315f6b4e0511f7ad2af55e6232130980e76d2"
     },
     "dataList[id=7].content": {
-      "pl": "Ktoś, kto wyglądał na członka jakiegoś Syndykatu z Zaułków, rzuca przekleństwa i powoli rusza w głąb uliczki, tam, gdzie przed chwilą było dziecko.",
+      "pl": "Ktoś, kto wyglądał na członka jakiegoś Syndykatu z Zaułków, rzuca przekleństwa i powoli rusza w głąb uliczki, tam, gdzie przed chwilą był Gregor.",
       "kr_sha256": "b56c8104c7b9ff667eaa27309794e2541badf72efd23058e2216936dec60d664",
       "en_sha256": "85e8bba9c5e266a9f4580dd65e72d1c8dba1efa436149e141d30c5d9b9db9294"
     },
     "dataList[id=8].content": {
-      "pl": "Żelazne drzwi oblepione czerwoną rdzą. Dziecko na pewno się tu schowało.",
+      "pl": "Żelazne drzwi oblepione czerwoną rdzą. Gregor na pewno się tu schował.",
       "kr_sha256": "46a43366d4747925aeca2f38f0a78211cf252bef35601c793d9db105f37f70f1",
       "en_sha256": "8f78537992a069b207c1205818bf805c6bdc15fe2e159f0b0c55d00cb9b1b773"
     },

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=148305].desc": {
-      "pl": "poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine\n\nNa początku etapu: zyskuje 2 Siły [ChargeNoir] i +15 Licznika [ChargeNoir]\n\nrozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy",
+      "pl": "poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca\n\nNa początku etapu: zyskuje 2 Siły [ChargeNoir] i +15 Licznika [ChargeNoir]\n\nrozpoczyna tę walkę z 30 SP i 1000 trwałej Tarczy",
       "kr_sha256": "152b2ca5f4abba5aad1be24d895b192c0cb4a01200dab092453e9867548175fc",
       "en_sha256": "7cc233de83cf1fcce05a3fa7116fea827f330bcecdd70119776d7f7f8898d1cf",
       "origin": "ai"
@@ -13,13 +13,12 @@
       "origin": "ai"
     },
     "dataList[id=148305].name": {
-      "pl": "Shower of Stinging Sunshine",
+      "pl": "Piekące promienie słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
-      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a",
-      "origin": "ai"
+      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     },
     "dataList[id=148801].desc": {
-      "pl": "Początek tury: jeżeli na polu jest 2 lub mniej Tanned Prisoner, tworzy dodatkowy slot\nKoniec tury: zyskuje 1 [AttackDmgUp] w następnej turze za każdego <color=#ff6000><mark=#ff000040><b><u>Tanned Prisoner na polu</u></b></mark></color>",
+      "pl": "Początek tury: jeżeli na polu jest 2 lub mniej Wygarbowanych Więźniów, tworzy dodatkowy slot\nKoniec tury: zyskuje 1 [AttackDmgUp] w następnej turze za każdego <color=#ff6000><mark=#ff000040><b><u>Wygarbowanego Więźnia na polu</u></b></mark></color>",
       "kr_sha256": "ccd1addb55e1a7fb29b9a2edcb0cef99e9bad947b5b59813c69dc03ceae47e5b",
       "en_sha256": "b6113b1be69094125d66eb0042a218f191c37079cda152f8f48dd19ec6fde3e9",
       "origin": "ai"
@@ -31,10 +30,9 @@
       "origin": "ai"
     },
     "dataList[id=148801].name": {
-      "pl": "Reaping Raw Hide: Original Sin Style",
+      "pl": "Pozyskiwanie surowej skóry: grzech pierworodny",
       "kr_sha256": "90ec32f837c4597766bf698bab4af502a1c921299959be9ee11684f25775ab47",
-      "en_sha256": "7ca3353c0bdd5499ba762b51d6d2c23d3f3c3dab42ec9fcd78d12cf44736d2de",
-      "origin": "ai"
+      "en_sha256": "7ca3353c0bdd5499ba762b51d6d2c23d3f3c3dab42ec9fcd78d12cf44736d2de"
     },
     "dataList[id=148802].desc": {
       "pl": "tworzy dodatkowy slot, jeżeli na polu jest sojusznik — z wyłączeniem tej jednostki — mający mniej niż 80% HP",
@@ -49,10 +47,9 @@
       "origin": "ai"
     },
     "dataList[id=148802].name": {
-      "pl": "Retanning Preparation",
+      "pl": "Przygotowanie do ponownego garbowania",
       "kr_sha256": "10dfee110cfe9670dae941040fdcd48a1d9f2140c07ede8816dc0128da7b46bf",
-      "en_sha256": "3c029447fdf563642298c8d24a91031b38b2ea1d41fad604aad56213fca27470",
-      "origin": "ai"
+      "en_sha256": "3c029447fdf563642298c8d24a91031b38b2ea1d41fad604aad56213fca27470"
     },
     "dataList[id=148803].desc": {
       "pl": "gdy HP rdzenia tej jednostki spadnie poniżej 50% Maks. HP, kończy turę, przechodzi do nowego wzorca, a wszyscy sojusznicy — łącznie z tą jednostką — zyskują [RestrictFailed] na resztę tej walki",
@@ -67,10 +64,9 @@
       "origin": "ai"
     },
     "dataList[id=148803].name": {
-      "pl": "Tannery of the Original Sin: Full Operation",
+      "pl": "Garbarnia Grzechu Pierworodnego: pełna moc",
       "kr_sha256": "79e2bfc6d591e20fb74ba56cd3682ff53423e263a4c82fe3197a5f5e29445f07",
-      "en_sha256": "a946e94d6307bf4a7835317afc50f3986ea5e9097c7a41bc2514c38f74a732c4",
-      "origin": "ai"
+      "en_sha256": "a946e94d6307bf4a7835317afc50f3986ea5e9097c7a41bc2514c38f74a732c4"
     },
     "dataList[id=148804].desc": {
       "pl": "od tury 2 na początku każdej tury nakłada losowo 1 z poniższych efektów na 3 losowych wrogów\n- [RestrictMob]\n- [RestrictBoss]\n- [RestrictTier1]\n- [RestrictDef]\n\nprzy naruszeniu reguły nakłada 1 [RestrictDenied]",
@@ -85,10 +81,9 @@
       "origin": "ai"
     },
     "dataList[id=148804].name": {
-      "pl": "Rules of the Tannery",
+      "pl": "Zasady garbarni",
       "kr_sha256": "9e1bf915c514fa9dbc4bcb765ba332b999dc72a6f20e56b129d5d4b98b0ceb9f",
-      "en_sha256": "10383dd0ed81f67c056ef68d2ce8f3211162d7ef7c4af4369a87a90754bbba68",
-      "origin": "ai"
+      "en_sha256": "10383dd0ed81f67c056ef68d2ce8f3211162d7ef7c4af4369a87a90754bbba68"
     },
     "dataList[id=148805].desc": {
       "pl": "rozpoczyna tę walkę z 90% HP i 45 SP",
@@ -97,22 +92,20 @@
       "origin": "ai"
     },
     "dataList[id=148805].name": {
-      "pl": "The Battle Continues",
+      "pl": "Walka trwa dalej",
       "kr_sha256": "96a971aed2ec52a975a74a09b03ec3cc2fa277fb9c061e6814c931f7b9f9f410",
-      "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817",
-      "origin": "ai"
+      "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817"
     },
     "dataList[id=149101].desc": {
-      "pl": "po śmierci Poziom Obrony The Overseer trwale maleje o 1 na resztę tej walki",
+      "pl": "po śmierci Poziom Obrony Nadzorcy trwale maleje o 1 na resztę tej walki",
       "kr_sha256": "43561f3444b1a41c0a94d52434b279473c14a8b82eb1390afb2cbd9bae13f05b",
       "en_sha256": "9dac2824631e330325293626a269e45b79e381e5824de698bb16d8cef730a740",
       "origin": "ai"
     },
     "dataList[id=149101].name": {
-      "pl": "Tanned Prisoner",
+      "pl": "Wygarbowany Więzień",
       "kr_sha256": "785b2e474dfd43bf6ac19b370516f61b2cb0bd500967ad7d870b9f0b377590c8",
-      "en_sha256": "60a533d5fbfc4b153c209ae9ad10e912b41668b4beb9f73201d0eb106a82aaa7",
-      "origin": "ai"
+      "en_sha256": "60a533d5fbfc4b153c209ae9ad10e912b41668b4beb9f73201d0eb106a82aaa7"
     },
     "dataList[id=149501].desc": {
       "pl": "Początek tury: <color=#ff6000><mark=#ff000040><b><u>nakłada 1 [TailoringTarget] na Grzesznika, który zadał najwięcej obrażeń</u></b></mark></color> tej jednostce w poprzedniej turze, i używa „Patterning”\n- jeżeli Grzesznik z [TailoringTarget] <color=#ff6000><mark=#ff000040><b><u>ma 9 [ScissorsMark]</u></b></mark></color>, „Patterning” uruchamia się jako <color=#ff6000><mark=#ff000040><b><u>„Surfile à la Chaîne”</u></b></mark></color>\n\nza każdym razem, gdy ta jednostka zostanie trafiona przez Grzesznika:\n- nakłada 1 [ScissorsMark] na tego Grzesznika (maks. 5 na turę na Grzesznika)\n- zyskuje 1 Licznika [ChargeKhaki] (maks. 5 na turę na Grzesznika)\n\n<color=#ff6000><mark=#ff000040><b><u>za każdym razem, gdy ta jednostka zostanie trafiona Umiejętnością ataku Grzesznika mającego [TailoringTarget], zyskuje 3 [ResultEnhancement] (maks. 9 na turę)</u></b></mark></color>",
@@ -127,13 +120,12 @@
       "origin": "ai"
     },
     "dataList[id=149501].name": {
-      "pl": "Alteration",
+      "pl": "Przeróbka",
       "kr_sha256": "9de1ff063d395642a84d01cfc1a838b3d6af5e098a2774869c14bb4d4cd103f1",
-      "en_sha256": "187218b805a772f9158e8980810d9bd2a59612066434897cbd99d03bb38b144c",
-      "origin": "ai"
+      "en_sha256": "187218b805a772f9158e8980810d9bd2a59612066434897cbd99d03bb38b144c"
     },
     "dataList[id=149503].desc": {
-      "pl": "Na początku etapu albo na początku tury, w której ta jednostka doszła do siebie po Oszołamieniu, zyskuje 30 [FinishedFabric]\n\nstosuje efekt [PanicChangeLock]\nKoniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 30\n\nPoczątek tury:\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje Tarczę równą (Stosy [FinishedFabric])% HP</u></b></mark></color> (maks. 30%)\n- przywraca SP równe Stosom [FinishedFabric]",
+      "pl": "Na początku etapu albo na początku tury, w której ta jednostka doszła do siebie po Przełamaniu, zyskuje 30 [FinishedFabric]\n\nstosuje efekt [PanicChangeLock]\nKoniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 30\n\nPoczątek tury:\n- <color=#ff6000><mark=#ff000040><b><u>zyskuje Tarczę równą (Stosy [FinishedFabric])% HP</u></b></mark></color> (maks. 30%)\n- przywraca SP równe Stosom [FinishedFabric]",
       "kr_sha256": "9b809c8bf93e4c11263dc094bab6a01af70c1a009d091d663bf5449696cb7e46",
       "en_sha256": "e41be6528cb80b9de2b0c16093db18371ddc769f2d8059c9657fe5adee244690",
       "origin": "ai"
@@ -145,13 +137,12 @@
       "origin": "ai"
     },
     "dataList[id=149503].name": {
-      "pl": "Tailoring",
+      "pl": "Krój",
       "kr_sha256": "98b42aa9c6b28fa867eff93d970ed649a35a373e4dd77455479e755f986d9012",
-      "en_sha256": "7d854f73f443c7cc5f5a4be1bdf0439d57b746226f95fc80e7b02fc0c9ebe714",
-      "origin": "ai"
+      "en_sha256": "7d854f73f443c7cc5f5a4be1bdf0439d57b746226f95fc80e7b02fc0c9ebe714"
     },
     "dataList[id=149504].desc": {
-      "pl": "za każde trafienie Annette the Alterationist przez Grzesznika <color=#ff6000><mark=#ff000040><b><u>podnosi Próg Oszołomienia o wartość 0.8% HP</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy przechodzi w Oszołamienie, traci całą Tarczę, wszystkie [FinishedFabric] i [LargeTailoringShears], a następnie zyskuje 3 [Vulnerable]</u></b></mark></color>\n\nPoczątek tury: przy HP 60% lub mniej:\n- zyskuje 1 [ResultEnhancement] i 1 [SlashDamageUp] za każde 20% utraconego HP (maks. 3 każde)\n- ostatnia Moneta „Trimming” i druga Moneta „Cutting” zamieniają się w [SuperCoin]",
+      "pl": "za każde trafienie Krawcowej Annette przez Grzesznika <color=#ff6000><mark=#ff000040><b><u>podnosi Próg Przełamania o wartość 0.8% HP</u></b></mark></color>\n\n<color=#ff6000><mark=#ff000040><b><u>gdy przechodzi w Przełamanie, traci całą Tarczę, wszystkie [FinishedFabric] i [LargeTailoringShears], a następnie zyskuje 3 [Vulnerable]</u></b></mark></color>\n\nPoczątek tury: przy HP 60% lub mniej:\n- zyskuje 1 [ResultEnhancement] i 1 [SlashDamageUp] za każde 20% utraconego HP (maks. 3 każde)\n- ostatnia Moneta „Trimming” i druga Moneta „Cutting” zamieniają się w [SuperCoin]",
       "kr_sha256": "fab01288fea73cef7c0aa5c1e0ae185b327f7beef04c17086292d54767091be6",
       "en_sha256": "43241373a9e749b2f5e05f968a30117872e60350c8ff8a45b577f5834644779b",
       "origin": "ai"
@@ -163,10 +154,9 @@
       "origin": "ai"
     },
     "dataList[id=149504].name": {
-      "pl": "Scissors That Do Not Rest",
+      "pl": "Nożyce, które nie spoczną",
       "kr_sha256": "c562f304a91af2d2e29b08b306d87edd36123c28449bc9939925146fb29cbcc7",
-      "en_sha256": "4b9035898145e81f2df0393d55d1bb126e4f0eded434b4fb01823c79bb030376",
-      "origin": "ai"
+      "en_sha256": "4b9035898145e81f2df0393d55d1bb126e4f0eded434b4fb01823c79bb030376"
     },
     "dataList[id=149505].desc": {
       "pl": "zyskuje 1 Siły [ChargeKhaki] za każde 10 łącznie zużytych Liczników [ChargeKhaki] tej jednostki w tej walce\n\nprzy 3+/5+ Siły [ChargeKhaki] maks. wartość Liczników [ChargeKhaki] +5/+10",
@@ -181,10 +171,9 @@
       "origin": "ai"
     },
     "dataList[id=149505].name": {
-      "pl": "Inertia of Drifting",
+      "pl": "Bezwładność dryfu",
       "kr_sha256": "47d7764893093f7c9ce6e109a347c2314d5ccc876171005c4d405b7cb9cda284",
-      "en_sha256": "1fd78544bba2eed7c305ed00198a0a97cb8cf501033fb0b6584460915d1a1461",
-      "origin": "ai"
+      "en_sha256": "1fd78544bba2eed7c305ed00198a0a97cb8cf501033fb0b6584460915d1a1461"
     },
     "dataList[id=149604].desc": {
       "pl": "poziom tej jednostki jest podniesiony pod wpływem słońca\n\nNa początku etapu: zyskuje [GoldenLeatherEnhance]",
@@ -199,10 +188,9 @@
       "origin": "ai"
     },
     "dataList[id=149604].name": {
-      "pl": "Shower of Stinging Sunshine",
+      "pl": "Piekące promienie słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
-      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a",
-      "origin": "ai"
+      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     },
     "dataList[id=149608].desc": {
       "pl": "„Cry of the Cocoon” słychać w każdej turze\nnie może zostać unieruchomiona[TabExplain]",
@@ -211,10 +199,9 @@
       "origin": "ai"
     },
     "dataList[id=149608].name": {
-      "pl": "Unending, Unavoidable Stream of Customer Complaints",
+      "pl": "Skargi widać nawet z zatkanymi uszami",
       "kr_sha256": "4df7bcef2395aaa6e4d1ab740bffea337e668569c2fde003d24c0e077ccb16a0",
-      "en_sha256": "046f4cc26d8109b4638a24b43e8e474c611092f1ac3313443578300dcfbdd5b1",
-      "origin": "ai"
+      "en_sha256": "046f4cc26d8109b4638a24b43e8e474c611092f1ac3313443578300dcfbdd5b1"
     },
     "dataList[id=150101].desc": {
       "pl": "Na początku etapu: przywraca HP do maksimum\n\nrdzeń i Części nie otrzymują obrażeń od [Combustion] i [Laceration]",
@@ -229,13 +216,12 @@
       "origin": "ai"
     },
     "dataList[id=150101].name": {
-      "pl": "A Doll Molded from Clay",
+      "pl": "Lalka ulepiona z gliny",
       "kr_sha256": "18a066fcbe35630bcd2eca52e9aba056253f1b4b080a534c304d9d3e1bed82c4",
-      "en_sha256": "4732cda512d708fa44c23be23b34e54b32e66b0bd9b2a25c8d13d253847d22c4",
-      "origin": "ai"
+      "en_sha256": "4732cda512d708fa44c23be23b34e54b32e66b0bd9b2a25c8d13d253847d22c4"
     },
     "dataList[id=150102].desc": {
-      "pl": "Początek walki: zyskuje 1 [AlriunePetal]\n\njeżeli ta jednostka przechodzi w Oszołamienie:\n- zyskuje 2 [Vulnerable] w następnej turze\n- przywraca 20 SP Grzesznikom i jednostkom wsparcia\n- Początek tury, w której doszła do siebie po Oszołamieniu: resetuje [AlriunePetal] do 1\n\nPoczątek tury: jeżeli żaden wróg nie ma [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada Umiejętność „Fragrant Laurel Wreath”</u></b></mark></color>\n- jeżeli w tej turze założono „Bearing the hope to return to dust...”, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [FlowerLaurelWreath]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +150% obrażeń od wrogów mających [FlowerLaurelWreath]</u></b></mark></color>",
+      "pl": "Początek walki: zyskuje 1 [AlriunePetal]\n\njeżeli ta jednostka przechodzi w Przełamanie:\n- zyskuje 2 [Vulnerable] w następnej turze\n- przywraca 20 SP Grzesznikom i jednostkom wsparcia\n- Początek tury, w której doszła do siebie po Przełamaniu: resetuje [AlriunePetal] do 1\n\nPoczątek tury: jeżeli żaden wróg nie ma [FlowerLaurelWreath], <color=#ff6000><mark color=#ff000040><b><u>zakłada Umiejętność „Wonny wieniec laurowy”</u></b></mark></color>\n- jeżeli w tej turze założono „W nadziei powrotu do prochu…”, zakłada ją w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje -50% obrażeń z Umiejętności wrogów nieposiadających [FlowerLaurelWreath]</u></b></mark></color>\n<color=#ff6000><mark color=#ff000040><b><u>otrzymuje +150% obrażeń od wrogów mających [FlowerLaurelWreath]</u></b></mark></color>",
       "kr_sha256": "87fc266ffddbaa063d18965e71b6a7e0061941499eeb6d7c2103f0c7fcb11637",
       "en_sha256": "2ea5afe6546e641ca11682c5739c732bf3dc9633cbeb4e158d96625807628c3d",
       "origin": "ai"
@@ -247,13 +233,12 @@
       "origin": "ai"
     },
     "dataList[id=150102].name": {
-      "pl": "Unwithering Flower",
+      "pl": "Niewiędnący kwiat",
       "kr_sha256": "b52c07986d32af24dd4b5afe9991983420a74b1190021a06fd848a91663491e5",
-      "en_sha256": "5b3a762139ab33046fdc62911828e53c33247102d657e6f12d299ae5dd051d3e",
-      "origin": "ai"
+      "en_sha256": "5b3a762139ab33046fdc62911828e53c33247102d657e6f12d299ae5dd051d3e"
     },
     "dataList[id=150103].desc": {
-      "pl": "zadaje 20 obrażeń SP oszołamionym wrogom\n\nPoczątek tury: <color=#ff6000><mark color=#ff000040><b><u>jeżeli istnieje cel w Panice lub w Korozji, używa „... It shall go back to the grave with all that desires to live” na tym celu</u></b></mark></color> (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)\n\njeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 One Who Emerged from the Earth\n- efekt nie uruchamia się, jeżeli na polu są 4 One Who Emerged from the Earth",
+      "pl": "zadaje 20 obrażeń SP przełamanym wrogom\n\nPoczątek tury: <color=#ff6000><mark color=#ff000040><b><u>jeżeli istnieje cel w Panice lub w Korozji, używa „... …wróci do grobu ze wszystkim, co pragnie żyć” na tym celu</u></b></mark></color> (maks. 2 razy na turę, używa na celach od najwolniejszych, z wyłączeniem jednostek wsparcia)\n\njeżeli ta Umiejętność pokonała cel, w następnej turze powstaje 1 Ten, Który Wyszedł z Ziemi\n- efekt nie uruchamia się, jeżeli na polu są 4 jednostki „Ten, Który Wyszedł z Ziemi”",
       "kr_sha256": "3b17a938332c55951deadbb5d0d15569e6ad41fa5df90589090a1588199099de",
       "en_sha256": "ac0e675ef659ade4c0299efffda4c1accb0a3ab6ba70dfd4bee4e0f2845bb27e",
       "origin": "ai"
@@ -265,13 +250,12 @@
       "origin": "ai"
     },
     "dataList[id=150103].name": {
-      "pl": "Spring's Advent",
+      "pl": "Nadejście wiosny",
       "kr_sha256": "36fb6899705c862f96e6661026a5ae73c77b9626bbb875d0129522589e3ec147",
-      "en_sha256": "7231e9e8b25aaa360620e66596b329b690147d82539b5211065e63499d64fba2",
-      "origin": "ai"
+      "en_sha256": "7231e9e8b25aaa360620e66596b329b690147d82539b5211065e63499d64fba2"
     },
     "dataList[id=150201].desc": {
-      "pl": "ta jednostka nie otrzymuje obrażeń od [Combustion] i [Laceration]\n\n<color=#ff6000><mark color=#ff000040><b><u>podniesienie Progu Oszołomienia przez [Vibration] zwiększa się o 100%</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>ta jednostka zostaje pokonana, gdy przechodzi w Oszołamienie</u></b></mark></color>",
+      "pl": "ta jednostka nie otrzymuje obrażeń od [Combustion] i [Laceration]\n\n<color=#ff6000><mark color=#ff000040><b><u>podniesienie Progu Przełamania przez [Vibration] zwiększa się o 100%</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>ta jednostka zostaje pokonana, gdy przechodzi w Przełamanie</u></b></mark></color>",
       "kr_sha256": "46acc2cbe3c90efcbccc3f74bbcf9e6010fd42105eb1635c1e86c195adf5d160",
       "en_sha256": "32be00f2c6ded8e13d8fb0a61b5c56df5dee33a7aaf7de1ed3c458799cdad497",
       "origin": "ai"
@@ -283,10 +267,9 @@
       "origin": "ai"
     },
     "dataList[id=150201].name": {
-      "pl": "From the Earth",
+      "pl": "Z ziemi",
       "kr_sha256": "14684e0ce5b7753001a776f9a1ddaec0f21ef82831b09b76e2543c5da958419d",
-      "en_sha256": "5fbaa6a5532f8224b4ca5dafc8ed66118e89140f1d653c6f49c421a1a705e681",
-      "origin": "ai"
+      "en_sha256": "5fbaa6a5532f8224b4ca5dafc8ed66118e89140f1d653c6f49c421a1a705e681"
     },
     "dataList[id=150301].desc": {
       "pl": "Na początku etapu: rozpoczyna walkę w Panice\n\nw Panice stosuje następujące efekty:\n- <color=#ff6000><mark color=#ff000040><b><u>wszystkie ataki celują w Pwie</u></b></mark></color>\n- przy użyciu Umiejętności, jeżeli Pwie jest głównym celem, zwiększa Moc Starcia i Moc Bazową[TabExplain]\n- na początku walki wszystkie Monety tej Umiejętności zamieniają się w [SuperCoin]y",
@@ -301,13 +284,12 @@
       "origin": "ai"
     },
     "dataList[id=150301].name": {
-      "pl": "Ceaseless Wailing",
+      "pl": "Nieustający lament",
       "kr_sha256": "84f7943e24dc0093a65dceeaca22ab38328adfac92fb5701ec205f4f7aa51689",
-      "en_sha256": "818e56b617dc85638199697a9c78d6a41279d1073ecb5b140fe4a57a2ef049de",
-      "origin": "ai"
+      "en_sha256": "818e56b617dc85638199697a9c78d6a41279d1073ecb5b140fe4a57a2ef049de"
     },
     "dataList[id=150302].desc": {
-      "pl": "Umiejętności tej jednostki, Niski Moral oraz Panika nakładają [TangleBlackYarn] na wroga\n※ [TangleBlackYarn] można zmniejszyć, <color=#ff6000><mark color=#ff000040><b><u>używając Umiejętności obrony lub przez określone Umiejętności tej jednostki</u></b></mark></color>\n\nprzy trafieniu uruchamia następujące efekty:\n- zyskuje 1 [SickBlackYarn]\n- jeżeli Umiejętność, którą trafiono tę jednostkę, ma <color=#ff6000><mark color=#ff000040><b><u>Afiniczność Cięcia</u></b></mark></color>, zyskuje dodatkowo 1 [SickBlackYarn]\n- przy trafieniu Umiejętnością o <color=#ff6000><mark color=#ff000040><b><u>Wadze Ataku 5+</u></b></mark></color> zyskuje w następnej turze [HeavyBlackYarn] (1 raz na turę)",
+      "pl": "Umiejętności tej jednostki, Niski Moral oraz Panika nakładają [TangleBlackYarn] na wroga\n※ [TangleBlackYarn] można zmniejszyć, <color=#ff6000><mark color=#ff000040><b><u>używając Umiejętności obrony lub przez określone Umiejętności tej jednostki</u></b></mark></color>\n\nprzy trafieniu uruchamia następujące efekty:\n- zyskuje 1 [SickBlackYarn]\n- jeżeli Umiejętność, którą trafiono tę jednostkę, ma <color=#ff6000><mark color=#ff000040><b><u>Atrybut Cięcia</u></b></mark></color>, zyskuje dodatkowo 1 [SickBlackYarn]\n- przy trafieniu Umiejętnością o <color=#ff6000><mark color=#ff000040><b><u>Wadze Ataku 5+</u></b></mark></color> zyskuje w następnej turze [HeavyBlackYarn] (1 raz na turę)",
       "kr_sha256": "0ec8045c93233387296f3e01b9f6f001c95621786ca6bb75547570611e1f9483",
       "en_sha256": "defce3dd2f5943ad8471323bb8a88ccb18a9c57f9a68c0a90190f8638f479502",
       "origin": "ai"
@@ -319,13 +301,12 @@
       "origin": "ai"
     },
     "dataList[id=150302].name": {
-      "pl": "Tangled Black Thread",
+      "pl": "Splątana czarna nić",
       "kr_sha256": "d73176f8e2a9a86980f112e9515f9e10ad9bfe1fea2fa4558319831d7cb5a5ce",
-      "en_sha256": "3d3cb33f3271994a6c9e26dc7a1c9625f83f14e1b12c0e3132f87861cafffaad",
-      "origin": "ai"
+      "en_sha256": "3d3cb33f3271994a6c9e26dc7a1c9625f83f14e1b12c0e3132f87861cafffaad"
     },
     "dataList[id=150303].desc": {
-      "pl": "gdy <color=#ff6000><mark color=#ff000040><b><u>Część przechodzi w Oszołamienie</u></b></mark></color>, <color=#ff6000><mark color=#ff000040><b><u>usuwa po 1 Próg Oszołomienia z innych Części i kończy turę</u></b></mark></color>, a następnie wszystkie Części zyskują [HideBlackYarn] w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli [HideBlackYarn] wygasło przez trafienie</u></b></mark></color>,\n- zyskuje 10 [SickBlackYarn]\n- jeżeli zyskane [SickBlackYarn] przekroczyło maksimum, zyskuje w tej i w następnej turze 3 Kruchości\n\njeżeli [HideBlackYarn] wygasło na koniec tury,\n- zyskuje (7 - pozostała Siła) [SickBlackYarn]\n- zyskuje 1 [AngryBlackYarn] w następnej turze",
+      "pl": "gdy <color=#ff6000><mark color=#ff000040><b><u>Część przechodzi w Przełamanie</u></b></mark></color>, <color=#ff6000><mark color=#ff000040><b><u>usuwa po 1 Próg Przełamania z innych Części i kończy turę</u></b></mark></color>, a następnie wszystkie Części zyskują [HideBlackYarn] w następnej turze\n\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli [HideBlackYarn] wygasło przez trafienie</u></b></mark></color>,\n- zyskuje 10 [SickBlackYarn]\n- jeżeli zyskane [SickBlackYarn] przekroczyło maksimum, zyskuje w tej i w następnej turze 3 Kruchości\n\njeżeli [HideBlackYarn] wygasło na koniec tury,\n- zyskuje (7 - pozostała Siła) [SickBlackYarn]\n- zyskuje 1 [AngryBlackYarn] w następnej turze",
       "kr_sha256": "b1e26c9aed60f09c74de7388a937abb8828694cb302ba6676684d9a597cd5926",
       "en_sha256": "687dad67857a4e5d6c2dba854d381954723443ccb7428b28973ef6346541c8b5",
       "origin": "ai"
@@ -337,13 +318,12 @@
       "origin": "ai"
     },
     "dataList[id=150303].name": {
-      "pl": "Into the Waters of Eld",
+      "pl": "W wody pradawnego morza",
       "kr_sha256": "637f4a4c95487de3a8981a2965e436fd7d497d0401b8f028eec2f29465606e0d",
-      "en_sha256": "60c43a4d67a777978a40dc774b0b034914588b9e84674add8c9f50930aa18aca",
-      "origin": "ai"
+      "en_sha256": "60c43a4d67a777978a40dc774b0b034914588b9e84674add8c9f50930aa18aca"
     },
     "dataList[id=150304].desc": {
-      "pl": "otrzymuje -50% obrażeń HP i SP od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; podniesienie Progu Oszołomienia przez [Vibration] zmniejsza się o 50%\n\ntyp Paniki tej jednostki nie ulega zmianie\nKoniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0",
+      "pl": "otrzymuje -50% obrażeń HP i SP od [Combustion], [Laceration], [Vibration], [Burst] i [Sinking]; podniesienie Progu Przełamania przez [Vibration] zmniejsza się o 50%\n\ntyp Paniki tej jednostki nie ulega zmianie\nKoniec tury: jeżeli ta jednostka jest w Panice, jej SP wynosi 0",
       "kr_sha256": "3e51fdc378af7c669d1d6e847b4b18a20b2e128939ef8365ba18aad89e442531",
       "en_sha256": "b81526185c081b1bc7cffafb01117e2bb2a394be61ba097438a32c2516a31a75",
       "origin": "ai"
@@ -355,13 +335,12 @@
       "origin": "ai"
     },
     "dataList[id=150304].name": {
-      "pl": "Lingering Dampness",
+      "pl": "Nieobeschnięta wilgoć",
       "kr_sha256": "5ac923bbf00e7f736f339bbab2efd8e4c41fb172ddaaa573c812f8174bc11847",
-      "en_sha256": "aadf2b04e175bd149885bcfb30cad72550c31851b14b0e1895769f25f3a96f10",
-      "origin": "ai"
+      "en_sha256": "aadf2b04e175bd149885bcfb30cad72550c31851b14b0e1895769f25f3a96f10"
     },
     "dataList[id=150401].desc": {
-      "pl": "Przy pierwszym pojawieniu się w walce zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki\n\ngdy staje się Oszołamiona, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Oszołamieniu, zyskuje 5 [NoirBindArmor]",
+      "pl": "Przy pierwszym pojawieniu się w walce zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki\n\ngdy staje się Przełamana, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [NoirBindArmor]",
       "kr_sha256": "2383751d3c3573534f0355f763ed318818944e7695bf748b795260f2b0162260",
       "en_sha256": "f524385e49312ac079e9474f509619444c0e977c9c60937bd188665fbb3e4f39",
       "origin": "ai"
@@ -373,10 +352,9 @@
       "origin": "ai"
     },
     "dataList[id=150401].name": {
-      "pl": "Le Noir: Fabric",
+      "pl": "Le Noir: tkanina",
       "kr_sha256": "d123c5395d881d4693ae1bb17715e3d533641be5b3e240abea5ceed6f3e89d9c",
-      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584",
-      "origin": "ai"
+      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584"
     },
     "dataList[id=150402].desc": {
       "pl": "uruchamia następujące efekty, zależnie od łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce:\n- zyskuje 1 [NoirBindArmor] za każde 3 łącznie zużyte Liczniki [ChargeNoir]\n- zyskuje 1 [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir]\n\nprzy 3+ Siły [ChargeNoir] maks. wartość Liczników [ChargeNoir] +5",
@@ -391,10 +369,9 @@
       "origin": "ai"
     },
     "dataList[id=150402].name": {
-      "pl": "Conservation",
+      "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
-      "en_sha256": "e43f60bbc4e69bac962d92f4e903eb284d459dd45574a3cdc7d767b5943fb26d",
-      "origin": "ai"
+      "en_sha256": "e43f60bbc4e69bac962d92f4e903eb284d459dd45574a3cdc7d767b5943fb26d"
     },
     "dataList[id=150403].desc": {
       "pl": "przy trafieniu, gdy ta jednostka ma Tarczę, zyskuje 1 Licznika [ChargeNoir]\n\nprzy 10+ Licznika [ChargeNoir] używa potężnej Umiejętności",
@@ -409,10 +386,9 @@
       "origin": "ai"
     },
     "dataList[id=150403].name": {
-      "pl": "Quality Preservation",
+      "pl": "Zachowanie jakości",
       "kr_sha256": "77dd1daff694e9f8c413a001e4cd00f05994baf3c02591571e67c7798a33c5e2",
-      "en_sha256": "0fc16cb702404c1d622d439bfe9abaa0dcca34c01f74a16229e226131056a118",
-      "origin": "ai"
+      "en_sha256": "0fc16cb702404c1d622d439bfe9abaa0dcca34c01f74a16229e226131056a118"
     },
     "dataList[id=150404].desc": {
       "pl": "przy 3+/5+ Siły [ChargeNoir] nakłada dodatkowo +1/+2 Siły [Vibration]\n\nprzy użyciu Umiejętności, jeżeli Poziom Obrony tej jednostki jest wyższy niż celu, zadaje +3% obrażeń za każdą 1 różnicy Poziomu Obrony (maks. 30%)\n- przy Poziomie Obrony wyższym o 5+ Moc Bazowa +1",
@@ -427,13 +403,12 @@
       "origin": "ai"
     },
     "dataList[id=150404].name": {
-      "pl": "Fabric Density Disparity",
+      "pl": "Różnica gęstości tkaniny",
       "kr_sha256": "b03842296a65d9251ac7079727ffab70570a83dfeb1c0a381c192a347960ed68",
-      "en_sha256": "34fece8ce79af60e57815aeb2a59455c123a39f29ce5f8efbda8c455e07c2cdb",
-      "origin": "ai"
+      "en_sha256": "34fece8ce79af60e57815aeb2a59455c123a39f29ce5f8efbda8c455e07c2cdb"
     },
     "dataList[id=150501].desc": {
-      "pl": "Przy pierwszym pojawieniu się w walce zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki\n\ngdy staje się Oszołamiona, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Oszołamieniu, zyskuje 5 [NoirBindArmor]",
+      "pl": "Przy pierwszym pojawieniu się w walce zyskuje 5 [NoirBindArmor]\n\nPoczątek tury: zyskuje Tarczę równą (Stosy [NoirBindArmor])% Maks. HP tej jednostki\n\ngdy staje się Przełamana, traci wszystkie [NoirBindArmor]\nPoczątek tury: gdy ta jednostka dochodzi do siebie po Przełamaniu, zyskuje 5 [NoirBindArmor]",
       "kr_sha256": "2383751d3c3573534f0355f763ed318818944e7695bf748b795260f2b0162260",
       "en_sha256": "f524385e49312ac079e9474f509619444c0e977c9c60937bd188665fbb3e4f39",
       "origin": "ai"
@@ -445,10 +420,9 @@
       "origin": "ai"
     },
     "dataList[id=150501].name": {
-      "pl": "Le Noir: Fabric",
+      "pl": "Le Noir: tkanina",
       "kr_sha256": "d123c5395d881d4693ae1bb17715e3d533641be5b3e240abea5ceed6f3e89d9c",
-      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584",
-      "origin": "ai"
+      "en_sha256": "9d372b95f01e3da69c4a7ac8bf5979253ee97315da44866c1f3b2d93241c1584"
     },
     "dataList[id=150502].desc": {
       "pl": "uruchamia następujące efekty, zależnie od łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce:\n- zyskuje 1 [NoirBindArmor] za każde 3 łącznie zużyte Liczniki [ChargeNoir]\n- zyskuje 1 [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir]\n\nprzy 3+ Siły [ChargeNoir] maks. wartość Liczników [ChargeNoir] +5",
@@ -463,10 +437,9 @@
       "origin": "ai"
     },
     "dataList[id=150502].name": {
-      "pl": "Conservation",
+      "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
-      "en_sha256": "e43f60bbc4e69bac962d92f4e903eb284d459dd45574a3cdc7d767b5943fb26d",
-      "origin": "ai"
+      "en_sha256": "e43f60bbc4e69bac962d92f4e903eb284d459dd45574a3cdc7d767b5943fb26d"
     },
     "dataList[id=150503].desc": {
       "pl": "przy 10+ Licznika [ChargeNoir] używa potężnej Umiejętności",
@@ -481,10 +454,9 @@
       "origin": "ai"
     },
     "dataList[id=150503].name": {
-      "pl": "Inspection Preservation",
+      "pl": "Zachowanie przez inspekcję",
       "kr_sha256": "bd1fca173eb5c4ba9855d9b4ae866af1bbfa18d6c2f7aa188ccd12b0c4e1e91c",
-      "en_sha256": "5cdc98e37a16cc564dcf5ec31a478daed2ec02bde5d645692d1f6cd1e369c404",
-      "origin": "ai"
+      "en_sha256": "5cdc98e37a16cc564dcf5ec31a478daed2ec02bde5d645692d1f6cd1e369c404"
     },
     "dataList[id=150504].desc": {
       "pl": "przy 3+/5+ Siły [ChargeNoir] nakłada dodatkowo +1/+2 Siły [Vibration]\n\nprzy użyciu Umiejętności ataku, jeżeli Poziom Obrony tej jednostki jest wyższy niż celu, zadaje +3% obrażeń za każdą 1 różnicy Poziomu Obrony (maks. 30%)\n- przy Poziomie Obrony wyższym o 5+ Moc Bazowa +1",
@@ -499,10 +471,9 @@
       "origin": "ai"
     },
     "dataList[id=150504].name": {
-      "pl": "Fabric Density Disparity",
+      "pl": "Różnica gęstości tkaniny",
       "kr_sha256": "b03842296a65d9251ac7079727ffab70570a83dfeb1c0a381c192a347960ed68",
-      "en_sha256": "34fece8ce79af60e57815aeb2a59455c123a39f29ce5f8efbda8c455e07c2cdb",
-      "origin": "ai"
+      "en_sha256": "34fece8ce79af60e57815aeb2a59455c123a39f29ce5f8efbda8c455e07c2cdb"
     },
     "dataList[id=150601].desc": {
       "pl": "zyskuje 1 Siły [ChargeNoir] za każde 10 łącznie zużytych Liczników [ChargeNoir] tej jednostki w tej walce\nmaks. wartość Liczników [ChargeNoir] +10",
@@ -511,10 +482,9 @@
       "origin": "ai"
     },
     "dataList[id=150601].name": {
-      "pl": "Conservation",
+      "pl": "Zachowanie",
       "kr_sha256": "cb5195070b54c5ad248fe736df48dc198352051f04a57ce223980e1141befa68",
-      "en_sha256": "e43f60bbc4e69bac962d92f4e903eb284d459dd45574a3cdc7d767b5943fb26d",
-      "origin": "ai"
+      "en_sha256": "e43f60bbc4e69bac962d92f4e903eb284d459dd45574a3cdc7d767b5943fb26d"
     },
     "dataList[id=150602].desc": {
       "pl": "przy trafieniu lub gdy ta jednostka zostanie trafiona, zyskuje 1 Licznika [ChargeNoir]",
@@ -531,8 +501,7 @@
     "dataList[id=150602].name": {
       "pl": "Malleus Promissionis",
       "kr_sha256": "58cebcf53bd53e229e8a3cb6a059c48c6b9a6ebf9248e29b22dc4eb33d3087da",
-      "en_sha256": "ade2c2b1222897e1e60d5efc2cc888069cd004b6bd93cb748c8f622b2b4a36eb",
-      "origin": "ai"
+      "en_sha256": "ade2c2b1222897e1e60d5efc2cc888069cd004b6bd93cb748c8f622b2b4a36eb"
     },
     "dataList[id=150603].desc": {
       "pl": "znacznie podnosi poziom sojuszników Le Noir\n\nwszyscy sojusznicy Le Noir otrzymują -5% obrażeń za każdego żywego sojusznika Le Noir na polu\npo śmierci sojusznika Le Noir wszyscy sojusznicy Le Noir zyskują 1 [NoirSquareCollapse] na resztę tej walki (łącznie z nowo przywołanymi jednostkami)",
@@ -547,10 +516,9 @@
       "origin": "ai"
     },
     "dataList[id=150603].name": {
-      "pl": "Formation Conservation",
+      "pl": "Zachowanie szyku",
       "kr_sha256": "0ec33ab5c274a24737e700f8d3e6f3e76beb04d7e9048ea29483bec9d1866fca",
-      "en_sha256": "454add2cc5bd9ba75d7c512a5263795710137db53867259c52197cde525ca854",
-      "origin": "ai"
+      "en_sha256": "454add2cc5bd9ba75d7c512a5263795710137db53867259c52197cde525ca854"
     },
     "dataList[id=150604].desc": {
       "pl": "rozpoczyna tę walkę z 80% HP i 45 SP",
@@ -559,10 +527,9 @@
       "origin": "ai"
     },
     "dataList[id=150604].name": {
-      "pl": "The Battle Continues",
+      "pl": "Walka trwa dalej",
       "kr_sha256": "96a971aed2ec52a975a74a09b03ec3cc2fa277fb9c061e6814c931f7b9f9f410",
-      "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817",
-      "origin": "ai"
+      "en_sha256": "7aade3c684dd2ebdeff1ba4cd0f913427a4ca253c4e3047d3e8a3bbde738c817"
     },
     "dataList[id=151001].desc": {
       "pl": "Początek tury: nakłada [NiddleExpected] na 2 losowych wrogów",
@@ -571,10 +538,9 @@
       "origin": "ai"
     },
     "dataList[id=151001].name": {
-      "pl": "The Sewing Commences",
+      "pl": "Początek szycia",
       "kr_sha256": "f4032e363dc6a2812d3d263e353a1d3741358c9946f2ea03e0fba1a623cc0c3f",
-      "en_sha256": "99f852810dceadaf0f1334471b292ccc7e518300aaefa2166be4dd8ff95dc0d6",
-      "origin": "ai"
+      "en_sha256": "99f852810dceadaf0f1334471b292ccc7e518300aaefa2166be4dd8ff95dc0d6"
     },
     "dataList[id=151002].desc": {
       "pl": "Moc Końcowa Umiejętności +1 za każdego 1 Needlekin[TabExplain] na polu",
@@ -591,11 +557,10 @@
     "dataList[id=151002].name": {
       "pl": "Handmade",
       "kr_sha256": "dbf8553443ef9349a7b09ac34e2900b3c307f9c3ae0256716695677f2ddc0847",
-      "en_sha256": "354daa8752272b474f36848515530335e4e1a3442683dd616f4bfd1537bbe822",
-      "origin": "ai"
+      "en_sha256": "354daa8752272b474f36848515530335e4e1a3442683dd616f4bfd1537bbe822"
     },
     "dataList[id=151003].desc": {
-      "pl": "„Cry of the Cocoon” słychać w turach będących wielokrotnością 3\nod wejścia do Fazy 2 „Cry of the Cocoon” słychać w każdej turze\n\nw turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna na stan unieruchomienia\n\njeżeli HP tej jednostki spadnie poniżej jej Progu Oszołomienia, zyskuje w następnej turze 2 [Vulnerable]",
+      "pl": "„Cry of the Cocoon” słychać w turach będących wielokrotnością 3\nod wejścia do Fazy 2 „Cry of the Cocoon” słychać w każdej turze\n\nw turze, w której słychać „Cry of the Cocoon”, ta jednostka jest odporna na stan unieruchomienia\n\njeżeli HP tej jednostki spadnie poniżej jej Progu Przełamania, zyskuje w następnej turze 2 [Vulnerable]",
       "kr_sha256": "f083c510a46253b7f9de93dcca334425b340129e98493b34db6683f43db94491",
       "en_sha256": "7f82e89d6ca8865127f29fbe78dfb900e5cb6053d75c3887698602df36d506fc",
       "origin": "ai"
@@ -607,13 +572,12 @@
       "origin": "ai"
     },
     "dataList[id=151003].name": {
-      "pl": "Unending, Unavoidable Stream of Customer Complaints",
+      "pl": "Skargi widać nawet z zatkanymi uszami",
       "kr_sha256": "4df7bcef2395aaa6e4d1ab740bffea337e668569c2fde003d24c0e077ccb16a0",
-      "en_sha256": "046f4cc26d8109b4638a24b43e8e474c611092f1ac3313443578300dcfbdd5b1",
-      "origin": "ai"
+      "en_sha256": "046f4cc26d8109b4638a24b43e8e474c611092f1ac3313443578300dcfbdd5b1"
     },
     "dataList[id=151101].desc": {
-      "pl": "poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine\nNa początku etapu: zyskuje [SapsareeGold]",
+      "pl": "poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca\nNa początku etapu: zyskuje [SapsareeGold]",
       "kr_sha256": "fcd0840085307f1754cff6ef0f5fbd18d774654606ab4b50bcfcad5d6bb54ed4",
       "en_sha256": "f5e0da4707183174580f27132ae3b4eb44b09e29bf0383e4ad9f0d51ae590fe4",
       "origin": "ai"
@@ -625,13 +589,12 @@
       "origin": "ai"
     },
     "dataList[id=151101].name": {
-      "pl": "Shower of Stinging Sunshine",
+      "pl": "Piekące promienie słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
-      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a",
-      "origin": "ai"
+      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     },
     "dataList[id=151201].desc": {
-      "pl": "poziom tej jednostki jest podniesiony pod wpływem Shower of Stinging Sunshine\n\nNa początku etapu: przywraca całe HP i zyskuje [GoldenManager]",
+      "pl": "poziom tej jednostki jest podniesiony pod wpływem Deszczu Kłującego Słońca\n\nNa początku etapu: przywraca całe HP i zyskuje [GoldenManager]",
       "kr_sha256": "a95d42beaee874f7f25e380ee8af0a862c8ff5e1caea5646ba9aa2ca3c3da3da",
       "en_sha256": "ab53de3a83b373a9babf8150482725b924775ef658af120d67fda34ce79e2219",
       "origin": "ai"
@@ -643,10 +606,9 @@
       "origin": "ai"
     },
     "dataList[id=151201].name": {
-      "pl": "Shower of Stinging Sunshine",
+      "pl": "Piekące promienie słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
-      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a",
-      "origin": "ai"
+      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     },
     "dataList[id=151901].desc": {
       "pl": "jeżeli <color=#ff6000><mark color=#ff000040><b><u>Szybkość atakowanego celu jest niższa niż tej jednostki, Moc Starcia +3</u></b></mark></color>\n\n<color=#ff6000><mark color=#ff000040><b><u>jeżeli na koniec tury, w której ta jednostka użyła Umiejętności zużywającej Liczniki [ChargeKhaki], ma ona 11+ Licznika [ChargeKhaki],</u></b></mark></color> używa potężnej Umiejętności\n\nprzy HP 50% lub mniej używa potężnej Umiejętności (1 raz na walkę)",
@@ -655,16 +617,15 @@
       "origin": "ai"
     },
     "dataList[id=151901].flavor": {
-      "pl": "Big Sis can reach 10,000 SPM.",
+      "pl": "Siostrzyczka potrafi dojść do 10 000 SPM.",
       "kr_sha256": "5f9fd7a441aef4b2bc0a7f07f88e61e11454c83321b431c87f7fb625e995606d",
       "en_sha256": "d4791d990cf535e012b1e95b1e8c4bb0c0e0e376f25a0d341bed55a693785f49",
       "origin": "ai"
     },
     "dataList[id=151901].name": {
-      "pl": "Ultra-High-Speed SPM",
+      "pl": "Ultraszybkie SPM",
       "kr_sha256": "cf2b7d76ac133b790ab420010fac5caab0d1bff87503bb51e413ab84fba47ffe",
-      "en_sha256": "a2c2483d83ab7828e1d71923c367da9edc2cb6018f88694dec580c22ef4627d0",
-      "origin": "ai"
+      "en_sha256": "a2c2483d83ab7828e1d71923c367da9edc2cb6018f88694dec580c22ef4627d0"
     },
     "dataList[id=151901].summary": {
       "pl": "jeżeli Szybkość celu jest niższa niż tej jednostki, zwiększa Moc Starcia",
@@ -673,7 +634,7 @@
       "origin": "ai"
     },
     "dataList[id=151902].desc": {
-      "pl": "zadaje +40% obrażeń celom oszołamionym lub unieruchomionym",
+      "pl": "zadaje +40% obrażeń celom przełamanym lub unieruchomionym",
       "kr_sha256": "6d27a2f2c4447896e00d70fb595065a6ce92b85256155ddd45ac08f353edbbbe",
       "en_sha256": "c772cfde8377083eaae5e79f59c36193ff20d0f121038d9a8a7e3fb48e999b0e",
       "origin": "ai"
@@ -687,8 +648,7 @@
     "dataList[id=151902].name": {
       "pl": "Nailed Stitch",
       "kr_sha256": "ce06e687d1209f97caa493c1fd1ab49b01bbcc71e4ac013e47791517ae1f414b",
-      "en_sha256": "441262f9cedddc40aa2a5e780bdecde277386d008ba6e63a9cf76f15de7de20a",
-      "origin": "ai"
+      "en_sha256": "441262f9cedddc40aa2a5e780bdecde277386d008ba6e63a9cf76f15de7de20a"
     },
     "dataList[id=151903].desc": {
       "pl": "jeżeli ta jednostka ma [SpreadingDye], nakłada 1 [StickyDye] na cele trafione Umiejętnością tej jednostki\n\nstosuje poniższe efekty na celach mających [ThreadDye]:\n- Umiejętności nakładają dodatkowo (Siła [ThreadDye]) Siły [Laceration] i Licznika [Laceration]\n- nakładając [StickyDye] tym efektem, nakłada 1 [StickyDye] na 1 losowego wroga mającego [ThreadDye], z wyłączeniem celu, któremu nakładano\n\nnie nakłada [ThreadDye] na cele Umiejętności mające [Inactible]",
@@ -697,7 +657,7 @@
       "origin": "ai"
     },
     "dataList[id=151903].flavor": {
-      "pl": "You stitch the fabric, Big Sis. I'll dye with you.",
+      "pl": "Ty zszywasz tkaninę, Siostrzyczko. Ja ją farbuję.",
       "kr_sha256": "5977f41bfa3edcaa01bc0fce796e1b2c8acce0052de0eb88035d4e9311ffb7b7",
       "en_sha256": "bb26fbe09931fb1969ff879aa01dc45ed8c83b29eb8fc06da814167a595d7466",
       "origin": "ai"
@@ -705,8 +665,7 @@
     "dataList[id=151903].name": {
       "pl": "Color Stitch",
       "kr_sha256": "5ce4801bd28e2bbf7f57ee2d8bd9f54e74d1088f79f461e29896a579eb8edfa7",
-      "en_sha256": "baa0fbff1a995e5a35c624404eebc5c0018bfd63a583ddc7b4bd303386539719",
-      "origin": "ai"
+      "en_sha256": "baa0fbff1a995e5a35c624404eebc5c0018bfd63a583ddc7b4bd303386539719"
     },
     "dataList[id=151904].desc": {
       "pl": "Na początku etapu: przywraca HP do maksimum i 45 SP\n\nzyskuje 1 [ChargeKhaki] za każde 10 łącznie zużytych Liczników [ChargeKhaki] tej jednostki w tej walce",
@@ -715,10 +674,9 @@
       "origin": "ai"
     },
     "dataList[id=151904].name": {
-      "pl": "Stitch Count Regulator Adjustment",
+      "pl": "Regulacja licznika ściegów",
       "kr_sha256": "0d1fd72bd83d682cf2f216a214c464d6a00ee31db49a069ef4c2e7ed27da9778",
-      "en_sha256": "8ad7ffd4d367062a05e8d8410569a5b3ddd0a34e9b3dcd9e4bae13888dea8232",
-      "origin": "ai"
+      "en_sha256": "8ad7ffd4d367062a05e8d8410569a5b3ddd0a34e9b3dcd9e4bae13888dea8232"
     },
     "dataList[id=1590001].desc": {
       "pl": "poziom tej jednostki jest podniesiony pod wpływem słońca",
@@ -733,10 +691,9 @@
       "origin": "ai"
     },
     "dataList[id=1590001].name": {
-      "pl": "Shower of Stinging Sunshine",
+      "pl": "Piekące promienie słońca",
       "kr_sha256": "e90248619a5d6976088653e935d3c67c29421faddbeafe58ba6710a95059e3b4",
-      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a",
-      "origin": "ai"
+      "en_sha256": "600bf07affdcfb5841f44a8a912867b953de1caef6b486acd2551d0b82579e6a"
     }
   }
 }

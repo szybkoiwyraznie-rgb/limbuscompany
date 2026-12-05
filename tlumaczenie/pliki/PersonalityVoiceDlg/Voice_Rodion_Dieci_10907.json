@@ -6,10 +6,9 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_10907_1].dlg": {
-      "pl": "Ah!",
+      "pl": "Och!",
       "kr_sha256": "12535361d1dd0a1ecc9405220e17cda4d303696601e6eb7120ce5b990361c743",
-      "en_sha256": "39d46cac33a71dfd9498b62534ce8034188b52ab82d4c2459a174645ba503886",
-      "origin": "ai"
+      "en_sha256": "39d46cac33a71dfd9498b62534ce8034188b52ab82d4c2459a174645ba503886"
     },
     "dataList[id=battle_clear_10907_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_10907_1].dlg": {
-      "pl": "Jedyną otchłanią jest otchłań niewiedzy, i... I uh... psiakrew. Jak to szło jeszcze raz?",
+      "pl": "Nie ma ciemności prócz niewiedzy.\n…Ach, jak to szło dalej…?!",
       "kr_sha256": "12f45c387a2d7ea15344c249ba65e445224a5b4097649bf57ea4c3b48bddf426",
-      "en_sha256": "2740df30c3a4a2c75e297a6e72a2afe6a3dd3f82ac409f6decf140539f12680b",
-      "origin": "ai"
+      "en_sha256": "2740df30c3a4a2c75e297a6e72a2afe6a3dd3f82ac409f6decf140539f12680b"
     },
     "dataList[id=battle_clear_ex_10907_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,10 +26,9 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_10907_1].dlg": {
-      "pl": "Whew, czyli nie zjadam się z tyłu w studiach, tak? No jasne.",
+      "pl": "Uff, czyli jednak nauki mi nie brakowało. Nie? Super.",
       "kr_sha256": "69debb94606eef237e7ef35d6ba9787f324596bc8182ea4022c8613499c60585",
-      "en_sha256": "5934adaddfabd1a3e05e9123d22f39dfbfbf50cdc4ca40d7397f2a7a318ce777",
-      "origin": "ai"
+      "en_sha256": "5934adaddfabd1a3e05e9123d22f39dfbfbf50cdc4ca40d7397f2a7a318ce777"
     },
     "dataList[id=battle_dead_10907_1].desc": {
       "pl": "Własna śmierć",
@@ -39,10 +36,9 @@
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_dead_10907_1].dlg": {
-      "pl": "Powinnam była studiować... jak moi starsi zawsze mi kazali...",
+      "pl": "Trzeba było… jak mówili starsi… więcej się uczyć…",
       "kr_sha256": "a03eb59781d94422e0b9d8657c49a9a06019f8c4566be1658610bfb402fc42cc",
-      "en_sha256": "f07b06068dba94534d20c3c187f86665ef80b4adecbf7e593b51ac46af93cadd",
-      "origin": "ai"
+      "en_sha256": "f07b06068dba94534d20c3c187f86665ef80b4adecbf7e593b51ac46af93cadd"
     },
     "dataList[id=battle_defeat_10907_1].desc": {
       "pl": "Porażka",
@@ -50,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_10907_1].dlg": {
-      "pl": "Ugh, może jem aż za dużo... Czuję się ospała, także... Zdaje się, powinnałam studiować ambitniej...",
+      "pl": "Za dużo tylko jadłam… I coś jestem ociężała… Chyba jednak muszę się trochę więcej pouczyć…",
       "kr_sha256": "9d0f30ec5ac66792c7a34df737ddae4df9bb4288ecf888bca5a076b8060886cd",
-      "en_sha256": "5d957ed86c159d3bfcbc5d5517300334448a1d57322775c0428e0a23ccac848f",
-      "origin": "ai"
+      "en_sha256": "5d957ed86c159d3bfcbc5d5517300334448a1d57322775c0428e0a23ccac848f"
     },
     "dataList[id=battle_endcommand_10907_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -61,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_10907_1].dlg": {
-      "pl": "Niech prawdy będą im oczywiste same z siebie.",
+      "pl": "Daj, że poznasz to sama.",
       "kr_sha256": "e4ec340593a45dabc045f826d90cb98da769d0d522ee15683278236b389f9d60",
-      "en_sha256": "aa3804f16fb8891f3e79514ace197cc0455eac6f47e489c94c49cb1ee75a6f7b",
-      "origin": "ai"
+      "en_sha256": "aa3804f16fb8891f3e79514ace197cc0455eac6f47e489c94c49cb1ee75a6f7b"
     },
     "dataList[id=battle_enemy_break_10907_1].desc": {
       "pl": "Przełamanie wroga",
@@ -72,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_10907_1].dlg": {
-      "pl": "Ignoranci...",
+      "pl": "Bo niewiedza…",
       "kr_sha256": "3d748ef53eb6c05f364d6cd165c27e34667dd8f833d6837cd07091c5e92ee088",
-      "en_sha256": "4f669dcc5c080e33ac29d0492bba1a968b19add9cb53fd4795571cbdf198a58d",
-      "origin": "ai"
+      "en_sha256": "4f669dcc5c080e33ac29d0492bba1a968b19add9cb53fd4795571cbdf198a58d"
     },
     "dataList[id=battle_kill_10907_1].desc": {
       "pl": "Pokonanie wroga",
@@ -83,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_10907_1].dlg": {
-      "pl": "Weźcie klapsa.",
+      "pl": "Tak to właśnie jest.",
       "kr_sha256": "51d9baa39c3971870f069353ad736f32410073db187ae7eaa7a7f23bb342358a",
-      "en_sha256": "0b5183ae720e51d8194e78ef22dafd2ad4cfaa5a8966c6086219435dfd44f410",
-      "origin": "ai"
+      "en_sha256": "0b5183ae720e51d8194e78ef22dafd2ad4cfaa5a8966c6086219435dfd44f410"
     },
     "dataList[id=battle_select_10907_1].desc": {
       "pl": "Wybór w walce",
@@ -94,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_10907_1].dlg": {
-      "pl": "Ooh? Pora podjadania?!",
+      "pl": "Co? Przekąska?!",
       "kr_sha256": "b8bea92ca222c36aae65a6a0e095762a6c08396b2a715c0bd79ab578805f3aad",
-      "en_sha256": "cfa10150430b876b054fc095d82e02ce67353d637358e5f64c3dba7833fc2b92",
-      "origin": "ai"
+      "en_sha256": "cfa10150430b876b054fc095d82e02ce67353d637358e5f64c3dba7833fc2b92"
     },
     "dataList[id=battleentry_10907_1].desc": {
       "pl": "Wejście na etap",
@@ -105,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_10907_1].dlg": {
-      "pl": "Żadna wiedza nie jest zdobywana bez bólu... albo co tam, bla bla...",
+      "pl": "Że niby nie ma wiedzy bez bólu czy jakoś tak…",
       "kr_sha256": "30c5fe53c00db47c1d95bdac414f8e10d3af5a5cde621cf4f5699960a649f9c4",
-      "en_sha256": "eea7ff7b4123aecc6b16bbea2a71cb2142a4fb0ea41a114a1c02e45514b71639",
-      "origin": "ai"
+      "en_sha256": "eea7ff7b4123aecc6b16bbea2a71cb2142a4fb0ea41a114a1c02e45514b71639"
     },
     "dataList[id=choice_fail_n_10907_1].desc": {
       "pl": "Nieudana próba",
@@ -116,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_10907_1].dlg": {
-      "pl": "Agh... Ale jestem pewna, że czytałam o tym przedtem?!",
+      "pl": "Ach… gdzie ja to czytałam?",
       "kr_sha256": "76b6c96eacc01e9da1d9e30ef2688be9458a94b783904df08fcaad964fa8613f",
-      "en_sha256": "e1254ae323c9c4ae949b491b78ede83ebe03d2805213158c4e840e007b71b6ad",
-      "origin": "ai"
+      "en_sha256": "e1254ae323c9c4ae949b491b78ede83ebe03d2805213158c4e840e007b71b6ad"
     },
     "dataList[id=choice_success_p_10907_2].desc": {
       "pl": "Udana próba",
@@ -127,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_10907_2].dlg": {
-      "pl": "Ohh! Znam to!",
+      "pl": "Ach, to akurat wiedziałam!",
       "kr_sha256": "650c847bcbde9f4271c91ebcb10ad7daf5e3ec9a4ae643d5aff13c4531cfdf28",
-      "en_sha256": "48fa75aa5efd26cbc683225814acaaff1920b59d359e13e2613ca204cbb643f9",
-      "origin": "ai"
+      "en_sha256": "48fa75aa5efd26cbc683225814acaaff1920b59d359e13e2613ca204cbb643f9"
     },
     "dataList[id=formation_10907_1].desc": {
       "pl": "Wybór do składu",
@@ -138,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_10907_1].dlg": {
-      "pl": "Hę? Ja?",
+      "pl": "O, ja?",
       "kr_sha256": "a8758cba6e239fcf2b95dafdf14cd44fdf112f0f58a0effe581511ed2e54406c",
-      "en_sha256": "640550ebc65e0a38bd0ae76b25afc0d9eaec685ecf966f6995a8070e3f45d375",
-      "origin": "ai"
+      "en_sha256": "640550ebc65e0a38bd0ae76b25afc0d9eaec685ecf966f6995a8070e3f45d375"
     },
     "dataList[id=gacksung_10907_1].desc": {
       "pl": "Synchronizacja",
@@ -149,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_10907_1].dlg": {
-      "pl": "Jak to szło jeszcze raz? Z wiedzą jako moim kluczem... Będę dalej poświęcać się otwieraniu drzwi.",
+      "pl": "Jak to szło… A! Wiedza jest moim kluczem… więc będę pilnie dążyć, by otworzyć drzwi.",
       "kr_sha256": "dad2c83abfeec35eced3dd4af6b1aaa2555e8dce1bff7499e1460ad4c174e3fc",
-      "en_sha256": "95eb15a5802161509d372cf07602f9c4fd166a6c46654a1a2d5851474eb2face",
-      "origin": "ai"
+      "en_sha256": "95eb15a5802161509d372cf07602f9c4fd166a6c46654a1a2d5851474eb2face"
     },
     "dataList[id=get_10907_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -160,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_10907_1].dlg": {
-      "pl": "Ciii...! Hej, zjedz to. Nie udawaj zdziwionego. Po prostu włóż to do buzi i żuj— nie trzeba mi dziękować, fuhu.",
+      "pl": "Ciii…! Jedz. Tylko się nie zdradź. I po prostu przeżuwaj. Nie dziękuj. Hi, hi.",
       "kr_sha256": "debd1fd864c839bc8b48d6af8d5e74c3f88c50cca834b11dfd885566aa440315",
-      "en_sha256": "ed663778509326fe97160b15749ad17fc09ecd4feec4814a8d6b58ee6bc8203a",
-      "origin": "ai"
+      "en_sha256": "ed663778509326fe97160b15749ad17fc09ecd4feec4814a8d6b58ee6bc8203a"
     },
     "dataList[id=lobby_morning_10907_1].desc": {
       "pl": "Poranne powitanie",
@@ -171,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_10907_1].dlg": {
-      "pl": "Ughhh... Czy możemy wziąć przynajmniej dzień czy dwa wolnego od tych porannych sesji badawczych? Wciąż wstaję...",
+      "pl": "Uuu… Zbierać ludzi od rana na badania… Nie mogliby choć raz czy dwa odpuścić? I tak nic nie wchodzi do głowy.",
       "kr_sha256": "91830030e80dfb8d073e87b4cba9996eea331fba812c19061352225a2ffeaddd",
-      "en_sha256": "d89d44bc1665169f29cda41797ead4921807e819d784ab93165ba8f38dad0a21",
-      "origin": "ai"
+      "en_sha256": "d89d44bc1665169f29cda41797ead4921807e819d784ab93165ba8f38dad0a21"
     },
     "dataList[id=lobby_night_10907_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -182,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_10907_1].dlg": {
-      "pl": "Idziesz też na nocne studia? Whew... Jakby wszyscy przybili swoje zadek do miejsc. Czekaj, czy oni faktycznie—?!",
+      "pl": "Ty też na wieczornej nauce? Uff… Jak inni mogą tak siedzieć, jakby ich przybito do krzeseł? Zaraz, może naprawdę ich przybili?!",
       "kr_sha256": "e5bbf4c04109c4c6aa9736e59a29edd5745ba81bd27195e3994b120b334fa053",
-      "en_sha256": "66475026ab5cc8fe35e3b06a707e43f0127361d851b693aad6fbd5989a52034e",
-      "origin": "ai"
+      "en_sha256": "66475026ab5cc8fe35e3b06a707e43f0127361d851b693aad6fbd5989a52034e"
     },
     "dataList[id=lobby_noon_10907_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -193,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_10907_1].dlg": {
-      "pl": "Chyba odpuszczę lunch dziś. Co? „Iż żyję i oddycham…”? To dlatego, że uhh... Cóż, podjadałam odrobinę... aż za dużo w bibliotece Stowarzyszenia.",
+      "pl": "Chyba mogę dziś odpuścić obiad. Co mi się stało? Eee… no bo w bibliotece Stowarzyszenia… za dużo podjadałam.",
       "kr_sha256": "e4a4dd8ecd1fc7ffb60be4d63b4e032ffafe09f205d29979c0e8ade0de2124a4",
-      "en_sha256": "cb095e384601eb770955c789b6f1d57f614e9ea9bd22aa10cc103a2f0a49a89e",
-      "origin": "ai"
+      "en_sha256": "cb095e384601eb770955c789b6f1d57f614e9ea9bd22aa10cc103a2f0a49a89e"
     },
     "dataList[id=neglect_10907_1].desc": {
       "pl": "Bezczynność",
@@ -204,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_10907_1].dlg": {
-      "pl": "Nom... Tak? Nie, pani. Właśnie studiowałam.",
+      "pl": "Mniam… Słucham? Nie, pani bibliotekarko. Uczyłam się.",
       "kr_sha256": "77153ff0f79d2842012db3bfea3f3aaf1aa8e9726803cc0d3ec7fc32eb2f9cc3",
-      "en_sha256": "248ac0aed85fd3c8f595e45d1cdc53504e04f37657d268292f4ceca9c9000065",
-      "origin": "ai"
+      "en_sha256": "248ac0aed85fd3c8f595e45d1cdc53504e04f37657d268292f4ceca9c9000065"
     },
     "dataList[id=smalltalk_10907_1].desc": {
       "pl": "Rozmowa 1",
@@ -215,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_10907_1].dlg": {
-      "pl": "Nie mam nic przeciwko dzieleniu, ale trzymajmy to poza oczami głównej bibliotekarki, okej? Jeśli złapią mnie znów na podjadaniu, sądzę, że nie skończy się to tygodniowym zakazem biblioteki.",
+      "pl": "Dzielić się to fajna sprawa, tylko żeby nas nie przyłapała pani bibliotekarka od nadzoru… dobra?\nJak znowu wpadnę, to się nie skończy na tygodniowym zakazie wstępu do biblioteki.",
       "kr_sha256": "d2c5858891bc74df304657757bf11ab452fb5e87d5e0a8ccb14eb78bc227f768",
-      "en_sha256": "c5fcd7922b12ecf3a8428a9205792f58ce45b19ab7e5c19f4d95ff1f60ad66a9",
-      "origin": "ai"
+      "en_sha256": "c5fcd7922b12ecf3a8428a9205792f58ce45b19ab7e5c19f4d95ff1f60ad66a9"
     },
     "dataList[id=smalltalk_10907_2].desc": {
       "pl": "Rozmowa 2",
@@ -226,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_10907_2].dlg": {
-      "pl": "Klucz do skradankowego podjadania...? Wszystko w oczach. Zrób najmartwsze, najbardziej oderwane od świata oczy, jakie się da. Jakby twój mózg był przeciążony tak wielką wiedzą… gdy to tylko twoja twarz jest przeciążona ciastem.",
+      "pl": "Jak jeść po kryjomu… Najważniejsze jest spojrzenie. Trzeba mieć oczy bardziej puste niż ktokolwiek.\nJakby człowiek wpychał sobie do głowy wiedzę, aż go skurcz złapał. A tak naprawdę wpycha bułkę.",
       "kr_sha256": "bc882b321c792636fd21f08ba455253b9cc7e1e6fa163b6a476fda0adfd26233",
-      "en_sha256": "9412801eadf9b9548f80643e8c5376692c67eae384e6e34880ebc6c50a061baa",
-      "origin": "ai"
+      "en_sha256": "9412801eadf9b9548f80643e8c5376692c67eae384e6e34880ebc6c50a061baa"
     },
     "dataList[id=smalltalk_10907_3].desc": {
       "pl": "Rozmowa 3",
@@ -237,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_10907_3].dlg": {
-      "pl": "Mówią, że nic nie jest tak pociągające jak nowa wiedza... Ale czyż te świeżo ugotowane przysmaki... nie są mniej więcej tak pociągające?",
+      "pl": "Podobno nic nie jest tak kuszące jak nowa wiedza… ale te lśniące… smakołyki… też strasznie kuszą, nie?",
       "kr_sha256": "5b0401b846fc42668862392db9b97be15bd0a1f0bce416ac1ee407ef33ce1e21",
-      "en_sha256": "b0ce7bd4a5177c2cf952cbc8c370ad095f6a451ab58a17de5218f630e45901be",
-      "origin": "ai"
+      "en_sha256": "b0ce7bd4a5177c2cf952cbc8c370ad095f6a451ab58a17de5218f630e45901be"
     },
     "dataList[id=smalltalk_10907_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -248,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_10907_4].dlg": {
-      "pl": "Skąd we mnie tyle siły? Wzdycham, jak to nie wiesz czegoś tak podstawowego? Słuchaj... 'Wiedza to potęga'.",
+      "pl": "Jak można być taką silną? Ech, nie znasz nawet tak prostego powiedzenia, to i obrywasz.\nSłuchaj uważnie… “Wiedza to potęga.”",
       "kr_sha256": "b56f30ba9704a923aa0f13d136a68bb6bb1d05b750e94683e9fe16910805f66b",
-      "en_sha256": "f3b13e0cacaf51d655e157e8892ed2354dcd7a10a1676450bdea645c07a380fb",
-      "origin": "ai"
+      "en_sha256": "f3b13e0cacaf51d655e157e8892ed2354dcd7a10a1676450bdea645c07a380fb"
     },
     "dataList[id=smalltalk_10907_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -259,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_10907_5].dlg": {
-      "pl": "Nasze Stowarzyszenie ma dwie wielkie dywizje: Klucze i Pięści. Której jestem ja? Fuhu, nie poznajesz? Zbiję tym pięściami trochę oświecenia w tych pałach.",
+      "pl": "Nasze Stowarzyszenie dzieli się z grubsza na frakcję Klucza i frakcję Walki. A ja? Hi, hi. Nie widać na pierwszy rzut oka? Pięścią uczę ciemnotę rozumu.",
       "kr_sha256": "92fc4ea3df5f5f7d14299d7f7c51e70e04b6acfe9528e70c732f0f1f40e725ae",
-      "en_sha256": "628ca19958835c191a90d70ce2ffad804af0a6976b63f071ef9f8088655eec75",
-      "origin": "ai"
+      "en_sha256": "628ca19958835c191a90d70ce2ffad804af0a6976b63f071ef9f8088655eec75"
     }
   }
 }

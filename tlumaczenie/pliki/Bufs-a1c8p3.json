@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=BulletPropellantSpecial].desc": {
-      "pl": "- Specjalna amunicja\n- Zużywana przy użyciu określonych Umiejętności (działa jak Pocisk Znaku Tygrysa)\n- Siła i Licznik tego efektu oznaczają „Załadowaną Amunicję” i „Pozostałą Amunicję”\n· Maks. Siły (Załadowana Amunicja): 6\n- Monety, które zużyły tę amunicję, zadają +30% obrażeń i nakładają dwukrotnie więcej Siły i Licznika Podpalenia\n- Po zużyciu całej Załadowanej i Pozostałej Amunicji zmienia się z powrotem w Pocisk Znaku Tygrysa",
+      "pl": "- Specjalna amunicja\n- Zużywana przy użyciu określonych Umiejętności (działa jak Pocisk Znaku Tygrysa)\n- Siła i Licznik tego efektu oznaczają „Załadowaną Amunicję” i „Pozostałą Amunicję”\n· Maks. Siły (Załadowana Amunicja): 6\n- Monety, które zużyły tę amunicję, zadają +30% obrażeń i nakładają dwukrotnie więcej Siły i Licznika Oparzenia\n- Po zużyciu całej Załadowanej i Pozostałej Amunicji zmienia się z powrotem w Pocisk Znaku Tygrysa",
       "kr_sha256": "c8b86efed4a2c6d33386cde7007baaf4dce82399ee6de82d7f00c33da21375af",
       "en_sha256": "7da7de2223ba191d4736f460bdff542d87cdef98620491cda76addff73f6993b",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=DisengageCombat].desc": {
-      "pl": "- Na koniec tury dochodzi do siebie po oszołomieniu i opuszcza walkę (poza wymuszonym oszołomieniem; nie liczy się jako śmierć)",
+      "pl": "- Na koniec tury dochodzi do siebie po przełamaniu i opuszcza walkę (poza wymuszonym przełamaniem; nie liczy się jako śmierć)",
       "kr_sha256": "418300eb86519eaf84e151815c4810cbde19961b471ad265fc9b2f3a583cdaf0",
       "en_sha256": "69362f815ecb105d72340cba648b1525cec5ec676be31edf951ccd6617782db8",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=EgoErodeReplica].name": {
-      "pl": "Korozja E.G.O - Korporacja N",
+      "pl": "Korozja E.G.O - N Corp.",
       "kr_sha256": "873de636d54cfc22078d17de42ebdf1c2a167ff1accd7b0920f9df9f53a62cbd",
       "en_sha256": "7307a2a02bac1ea80c12cbbb508fbcc29b555433a398c266eea23fe73bb9a3f3",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=GahwanEgoContempt].desc": {
-      "pl": "- E.G.O wyekstrahowane przez Korporację N. Użytkownik spełnia wymogi predyspozycji, ale brak doświadczenia może sprawiać trudności.\n- Maks. stosów: 5\n- Poziom Ataku i Poziom Obrony -7\n- Po wygranym Starciu zyskuje 1 stos\n- Traci 1 Poziom Ataku i zyskuje 1 Poziom Obrony za każdy stos\n- Przy Maks. stosach zyskuje w następnej turze 2 Ochrony i resetuje liczbę stosów do 0",
+      "pl": "- E.G.O wyekstrahowane przez N Corp. Użytkownik spełnia wymogi predyspozycji, ale brak doświadczenia może sprawiać trudności.\n- Maks. stosów: 5\n- Poziom Ataku i Poziom Obrony -7\n- Po wygranym Starciu zyskuje 1 stos\n- Traci 1 Poziom Ataku i zyskuje 1 Poziom Obrony za każdy stos\n- Przy Maks. stosach zyskuje w następnej turze 2 Ochrony i resetuje liczbę stosów do 0",
       "kr_sha256": "00d229b2670fa9116083c91737c16472515ce7452a8273343a0130276349868b",
       "en_sha256": "4e29b5b52c7dba14e8ac01d434e1b30d696e619fc2d5c30adf76f73e70a9420e",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=GuboEgoShooter].desc": {
-      "pl": "- E.G.O wyekstrahowane przez Korporację N. Użytkownik spełnia wymogi predyspozycji, ale brak doświadczenia może sprawiać trudności.\n- Maks. stosów: 5\n- Poziom Ataku i Poziom Obrony -2\n- Po przegranej w Starciu zyskuje 1 stos\n- Zyskuje 1 Poziom Ataku i traci 1 Poziom Obrony za każdy stos\n- Przy Maks. stosach zyskuje w następnej turze 2 Wzrost Obrażeń i resetuje liczbę stosów do 0",
+      "pl": "- E.G.O wyekstrahowane przez N Corp. Użytkownik spełnia wymogi predyspozycji, ale brak doświadczenia może sprawiać trudności.\n- Maks. stosów: 5\n- Poziom Ataku i Poziom Obrony -2\n- Po przegranej w Starciu zyskuje 1 stos\n- Zyskuje 1 Poziom Ataku i traci 1 Poziom Obrony za każdy stos\n- Przy Maks. stosach zyskuje w następnej turze 2 Wzrost Obrażeń i resetuje liczbę stosów do 0",
       "kr_sha256": "d6c718ca13ba4d68a7ffe7eefcbf095abc3512e5ae1bb1b39a49f9c3f723ff1a",
       "en_sha256": "a07011d7ae90c8e82b1169a5d6994e1525ae80b239d77c37e191641da7571529",
       "origin": "ai"
@@ -325,7 +325,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Ai].desc": {
-      "pl": "- Moc Końcowa Hong Lua +3\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Końcowa Hong Lu +3\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "119b8ded43795b63dd3ce9528497a9d5dfe89b5b3c77be87dbeb3f09ab83606f",
       "en_sha256": "6dd43865dc8397c8a5dc69ee8af0ddd741883848a7888f1bedc403c9a940d9ea",
       "origin": "ai"
@@ -361,7 +361,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Le].desc": {
-      "pl": "- Moc Końcowa Hong Lua +1\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Końcowa Hong Lu +1\n- Po wygranej w Starciu sojusznik (łącznie z tą jednostką) z najniższą Poczytalnością regeneruje 5 Poczytalności\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "b7a0ac3ca0e518b6aaeb59ff570ab9bf228553f263f96cafd5b857319833189a",
       "en_sha256": "ff8a96b753c5bf1bf431bd1f8316838400d6d13e467d1546c1c841ff53f8699c",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Nu].desc": {
-      "pl": "- Moc Końcowa Hong Lua +5\n- Na początku każdej tury wszyscy sojusznicy regenerują 5 Poczytalności (łącznie z tą jednostką)\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\n- Zadawane obrażenia rosną o 30% łącznie utraconego procentu HP w tej walce (maks. 100%)\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Końcowa Hong Lu +5\n- Na początku każdej tury wszyscy sojusznicy regenerują 5 Poczytalności (łącznie z tą jednostką)\n- Po śmierci sojusznika pozostali sojusznicy zyskują na koniec tury 1 Wzrost Mocy Ataku w następnej turze (raz na turę)\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\n- Zadawane obrażenia rosną o 30% łącznie utraconego procentu HP w tej walce (maks. 100%)\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "80397367c56e54cd9d47da0ff5b1818aa5d5c6dee80ddd777499d17a7616d040",
       "en_sha256": "7000acf5846b2cf00e14d6448002aceca5da9ba55a5dc84a63c350c64c0d97c8",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Xi].desc": {
-      "pl": "- Moc Starcia Hong Lua +1\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lua do 1 nie zabija go — regeneruje 50% HP\n- Jednorazowo unieważnia przemianę w Jadeit; w Starciu z Umiejętnością przemieniającą w Jadeit Moc Starcia +5; po wygranej nie następuje przemiana, oszołomienie zostaje wyleczone, Poczytalność Jia Mu maleje o 10, a Jia Mu otrzymuje 2 Wrażliwości\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
+      "pl": "- Moc Starcia Hong Lu +1\n- W tej walce, gdy żyje co najmniej 1 inny sojusznik: otrzymanie obrażeń redukujących HP Hong Lu do 1 nie zabija go — regeneruje 50% HP\n- Jednorazowo unieważnia przemianę w Jadeit; w Starciu z Umiejętnością przemieniającą w Jadeit Moc Starcia +5; po wygranej nie następuje przemiana, przełamanie zostaje wyleczone, Poczytalność Jia Mu maleje o 10, a Jia Mu otrzymuje 2 Wrażliwości\nPo wygranej w Starciu z Jia Mu zyskuje po 1 zasobu losowych atrybutów E.G.O z 3 najbardziej deficytowych",
       "kr_sha256": "c1eb760cdb409f42660d404dc7badacb175c20b646fb566d3d7b7eb3602076bd",
       "en_sha256": "99c10d2033daf0dc4193c851f1d94cacff377ecc9812003e4d13cd3ecfa8ee13",
       "origin": "ai"
@@ -421,7 +421,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Xi_Mirror].desc": {
-      "pl": "- Moc Starcia +1\n- Raz w tej fazie nie staje się Jadeitem. W Starciu z Umiejętnościami zamieniającymi w Jadeit Moc Starcia +5; przy wygranej w takim Starciu nie staje się Jadeitem, dochodzi do siebie z Oszołomienia, Poczytalność Jia Mu spada o 10, a Jia Mu otrzymuje 2 Wrażliwości\nWygrana w Starciu z Jia Mu: zyskuje po 1 zasobu E.G.O losowych atrybutów spośród 3 najmniej posiadanych, łącznie 3 zasoby",
+      "pl": "- Moc Starcia +1\n- Raz w tej fazie nie staje się Jadeitem. W Starciu z Umiejętnościami zamieniającymi w Jadeit Moc Starcia +5; przy wygranej w takim Starciu nie staje się Jadeitem, dochodzi do siebie z Przełamania, Poczytalność Jia Mu spada o 10, a Jia Mu otrzymuje 2 Wrażliwości\nWygrana w Starciu z Jia Mu: zyskuje po 1 zasobu E.G.O losowych atrybutów spośród 3 najmniej posiadanych, łącznie 3 zasoby",
       "kr_sha256": "458f90560d3912394565a8bdfe988e9706356ac56f74ba4da2d6e86f98a53a1a",
       "en_sha256": "9960f59006f3c6406ca91318a7383aaf77ac90500f824ad9057a6334fd77a377",
       "origin": "ai"
@@ -433,7 +433,7 @@
       "origin": "ai"
     },
     "dataList[id=HugeIrritation].desc": {
-      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 15% brakującego HP (każdy maks. 5)\n- Umiejętności nakładają na wrogów o 3 więcej Siły Wstrząsu i +1 Licznika Wstrząsu\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnie Monety „Podwójnego Cięcia - Wybuch” i „Potrójnego Cięcia - Wybuch” stają się Niezniszczalnymi Monetami",
+      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 15% brakującego HP (każdy maks. 5)\n- Umiejętności nakładają na wrogów o 3 więcej Siły Drżenia i +1 Licznika Drżenia\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnie Monety „Podwójnego cięcia - Wybuch” i „Potrójnego ciosu - Wybuch” stają się Niezniszczalnymi Monetami",
       "kr_sha256": "5ad7e4650e8f3000105f11f657e113e6a08a33b75f5258cdbc11913f62d32984",
       "en_sha256": "3c480a377e8a782c5f8318a9a2de7cf2e7f72e620bd9ad2699f5373d9f63304d",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=ImperfectEternalLife].desc": {
-      "pl": "- Jest absorbowany przy trafieniu określonymi Umiejętnościami Jia Mu\n- Jeżeli ten efekt nałożono na Jia Mu, zyskuje 1 Wrażliwości za każdy stos; przy 5 stosach przechodzi w stan Oszołomienia",
+      "pl": "- Jest absorbowany przy trafieniu określonymi Umiejętnościami Jia Mu\n- Jeżeli ten efekt nałożono na Jia Mu, zyskuje 1 Wrażliwości za każdy stos; przy 5 stosach przechodzi w stan Przełamania",
       "kr_sha256": "32bf0e41fa8c7671450dc5dec81f0aa50549e5418ee418d01d65f322e70b377a",
       "en_sha256": "cf49af2a4e19d0c9a682f3b601c0b8a344e80f0d819913be847a56befac2756e",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=Irritation].desc": {
-      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 20% brakującego HP (każdy maks. 3)\n- Umiejętności nakładają na wrogów o 2 więcej Siły Wstrząsu\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnia Moneta „Potrójnego Cięcia - Wybuch” staje się Niezniszczalną Monetą\n- Przy określonym wzorcu ten buff zmienia się w Shin (心) - Gwiazdę Tiantui [天退星]",
+      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 20% brakującego HP (każdy maks. 3)\n- Umiejętności nakładają na wrogów o 2 więcej Siły Drżenia\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnia Moneta „Potrójnego ciosu - Wybuch” staje się Niezniszczalną Monetą\n- Przy określonym wzorcu ten buff zmienia się w Shin (心) - Gwiazdę Tiantui [天退星]",
       "kr_sha256": "703e345b4e97374a11575381d3205db17b34c221230b238007c79ff24ef20a64",
       "en_sha256": "6e327c89f4674e2e37e2fa03c997bbdd9f9d830dde774924e320eb4e2f69ab19",
       "origin": "ai"
@@ -493,7 +493,7 @@
       "origin": "ai"
     },
     "dataList[id=LeRegole_LowMorale].desc": {
-      "pl": "- Niskie Morale\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Wstrząsu, zyskuje 1 Wzrost Obrażeń Lenistwa,\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Podpalenia, zyskuje 1 Wzrost Obrażeń Gniewu,\n- Jeżeli nie nałożyła niczego, zyskuje 2 Spadek Poziomu Obrony",
+      "pl": "- Niskie Morale\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Drżenia, zyskuje 1 Wzrost Obrażeń Lenistwa,\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Oparzenia, zyskuje 1 Wzrost Obrażeń Gniewu,\n- Jeżeli nie nałożyła niczego, zyskuje 2 Spadek Poziomu Obrony",
       "kr_sha256": "88ec0b743147f079b49a8a797134ece0fcdfa1ef6f2f5af052dcc68ea5b6b682",
       "en_sha256": "21d54a2ddb3cf6ff1b95d0f6877f43c20b6e2a34db126b0ae53f98cc7fdfa577",
       "origin": "ai"
@@ -505,7 +505,7 @@
       "origin": "ai"
     },
     "dataList[id=LeRegole_Panic].desc": {
-      "pl": "- Panika\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Wstrząsu, zyskuje 2 Wzrostu Obrażeń Lenistwa,\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Podpalenia, zyskuje 2 Wzrostu Obrażeń Gniewu,\n- Jeżeli nie nałożyła niczego, zyskuje 3 Spadek Poziomu Obrony",
+      "pl": "- Panika\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Drżenia, zyskuje 2 Wzrostu Obrażeń Lenistwa,\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Oparzenia, zyskuje 2 Wzrostu Obrażeń Gniewu,\n- Jeżeli nie nałożyła niczego, zyskuje 3 Spadek Poziomu Obrony",
       "kr_sha256": "834186b769ad0ec7616dab15e9c5fd2efafd811b6ae3f5bc48f16f7c8ff5ab6f",
       "en_sha256": "09de41e9ada411ad7d6593d87c7a984632276a8d5a358940f98dc9a400b2f80a",
       "origin": "ai"
@@ -583,7 +583,7 @@
       "origin": "ai"
     },
     "dataList[id=OutpouringAnger].name": {
-      "pl": "Ostatnie Zrywy",
+      "pl": "Ostatni zryw",
       "kr_sha256": "5b8ccbebe952e051896405353f1be4bf098a2d906abccc5dd5fba13696b0919c",
       "en_sha256": "9c6aa95845a73edcec9a9568deba187100fbe690f0a6dfcc010810f04e6a9245",
       "origin": "ai"
@@ -661,13 +661,13 @@
       "origin": "ai"
     },
     "dataList[id=VibrationIgnition].desc": {
-      "pl": "- Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Gniewu równe (suma Siły Wstrząsu i Siły Podpalenia / 2) i traci 1 Licznika Podpalenia\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Oszołomienia o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n(Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
+      "pl": "- Przy Wyładowaniu Drżenia otrzymuje obrażenia Gniewu równe (suma Siły Drżenia i Siły Oparzenia / 2) i traci 1 Licznika Oparzenia\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Drżenia podnosi Próg Przełamania o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n(Działa tak samo jak zwykłe Drżenie wobec efektów zwiększających lub zmniejszających Siłę i Licznik Drżenia)",
       "kr_sha256": "32b617923c9d0101055234ba19217aa8792c438a43fd6610e5a2e64d3ee6a01e",
       "en_sha256": "9493deafe8638811e4f8c9eedda72a3ac9b803dda580f330eda0e14aa4dc5668",
       "origin": "ai"
     },
     "dataList[id=VibrationIgnition].name": {
-      "pl": "Wstrząs - Żar",
+      "pl": "Drżenie - Żar",
       "kr_sha256": "1d2abf903a86c72eb32b6ee824821523e4cb91045ea608641a6c25eb5993ebea",
       "en_sha256": "a4c8519cf6c4ad15c8be3629999fe5e97cd2f8490f03b0f8846e98d0fc310928",
       "origin": "ai"

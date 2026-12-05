@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=formation_name_filter_Etc_ATL].content": {
-      "pl": "Sojusz Wyzwolenia Technologii",
+      "pl": "Sojusz Wyzwolenia Techniki",
       "kr_sha256": "09b236bcd96f150391ca1627d4a38bb47183e33c25b482f1b9c80b9911460e1f",
       "en_sha256": "7c52e5c7e0cd56cd54c6a032749b4c1b6c18cb4ae3d5b2d44cb6ded7fd175747",
       "origin": "ai"
@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=formation_name_filter_Etc_INDEX_FINGER].content": {
-      "pl": "Wskazujący",
+      "pl": "Wskaziciel",
       "kr_sha256": "97d0cc0e32bb24a74e0de1f3d4d14cbba104b42f6da65e85ef3293f4fbcb9780",
       "en_sha256": "612bcb87f4a613658040693316c5da3c4af764b3af384494dbc1f439ff5927c0",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=formation_name_filter_Etc_SPIDER_HOUSE].content": {
-      "pl": "Dom Pajęczyn",
+      "pl": "Dom Pająków",
       "kr_sha256": "06cee8329c6ddae3a8f35acf1fe17a20a8423576a96c984d91a6244cbfc6cda3",
       "en_sha256": "b74e70d906210794ab86a6a0b37cfbcf8ab9b4e64fbb476e5483380f1ccb171e",
       "origin": "ai"

@@ -61,13 +61,13 @@
       "origin": "ai"
     },
     "dataList[id=cultivation_reward_popup_desc].content": {
-      "pl": "Zdobywaj <color=#ffa7a7>[Wprowadzenie do Zhi, Yong i Ren]</color> przez:\nukończenia etapów wydarzenia i lochów, Lustrzane Lochy,\nOsiągnięcia oraz pierwsze ukończenia etapów i lochów Głównej Fabuły.\n\nW oknie <color=#ffa7a7>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#ffa7a7>[Wprowadzenie do Zhi, Yong i Ren]</color>.",
+      "pl": "Zdobywaj <color=#ffa7a7>[Wprowadzenie do Zhi, Yong i Ren]</color> przez:\nukończenia etapów wydarzenia i lochów, Lochy Lustra,\nOsiągnięcia oraz pierwsze ukończenia etapów i lochów Głównej Fabuły.\n\nW oknie <color=#ffa7a7>[Wymiany nagród]</color> możesz kupić różne nagrody\nza zebrane <color=#ffa7a7>[Wprowadzenie do Zhi, Yong i Ren]</color>.",
       "kr_sha256": "75a2a89d99ec2df2f4b39e2d270d7fbae903d8aca2a6c4b6b6cfcbae7daea704",
       "en_sha256": "761151c90ba7a4d96d3cacc24ea1640b477c97b259abe9da529e2dfdfe26932f",
       "origin": "ai"
     },
     "dataList[id=cultivation_rewardpage_desc].content": {
-      "pl": "Ukończoną każdą etap wydarzenia, zdobywasz <color=#ffa7a7>[Wprowadzenie do Zhi, Yong i Ren]</color>. Możesz je także zdobyć za pierwsze ukończenia etapów Głównej Fabuły, Lustrzane Lochy lub Osiągnięcia.\n\nUkończywszy etapy wydarzenia, Głównej Fabuły lub Lustrzane Lochy, z pewnym prawdopodobieństwem zdobędziesz <color=#ffa7a7>[Zdecydowanie Nie Tajny Zwój]</color>, który od razu zamienia się na 20 szt. <color=#ffa7a7>[Wprowadzenia do Zhi, Yong i Ren]</color>.\n\nW oknie <color=#ffa7a7>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#ffa7a7>[Wprowadzenie do Zhi, Yong i Ren]</color>.",
+      "pl": "Ukończoną każdą etap wydarzenia, zdobywasz <color=#ffa7a7>[Wprowadzenie do Zhi, Yong i Ren]</color>. Możesz je także zdobyć za pierwsze ukończenia etapów Głównej Fabuły, Lochy Lustra lub Osiągnięcia.\n\nUkończywszy etapy wydarzenia, Głównej Fabuły lub Lochy Lustra, z pewnym prawdopodobieństwem zdobędziesz <color=#ffa7a7>[Zdecydowanie Nie Tajny Zwój]</color>, który od razu zamienia się na 20 szt. <color=#ffa7a7>[Wprowadzenia do Zhi, Yong i Ren]</color>.\n\nW oknie <color=#ffa7a7>[Wymiany nagród]</color> możesz kupić różne nagrody za zebrane <color=#ffa7a7>[Wprowadzenie do Zhi, Yong i Ren]</color>.",
       "kr_sha256": "36debb6121929863c2c8a7e512283673979f380d00c1094b236aa99bcd4aa05b",
       "en_sha256": "2c5eb2e09ee9291c0d107d7def7b1e89e601ed6e84c44c636eaded1e76f8affb",
       "origin": "ai"

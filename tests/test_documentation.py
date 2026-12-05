@@ -80,6 +80,26 @@ class DocumentationTests(unittest.TestCase):
                     if exists:
                         self.assertNotIn("planowane", row.lower(), f"{tool} exists but marked planowane")
 
+    def test_every_tool_is_listed_in_workflow_table(self):
+        """Nic poza procedurami (D-13): każde narzędzie z tools/ ma wiersz w WORKFLOW.md."""
+        workflow = (ROOT / "docs/WORKFLOW.md").read_text(encoding="utf-8")
+        helpers = {"__init__.py", "localize.py", "lcb_text.py", "package_views.py", "static_data.py"}
+        for path in sorted((ROOT / "tools").glob("*.py")):
+            if path.name in helpers:
+                continue
+            with self.subTest(tool=path.name):
+                self.assertTrue(f"`tools/{path.name}`" in workflow, f"tools/{path.name} brak w tabeli WORKFLOW.md")
+
+    def test_no_private_drive_ids_in_tracked_text(self):
+        """Prywatne identyfikatory plików Dysku nie trafiają do dokumentów (E-085)."""
+        drive_id = re.compile(r"\b1[A-Za-z0-9_-]{32}\b")
+        skip = {".git", "google_drive", "build", "dist", "downloads", "index", "tlumaczenie", "zwrotki", "czytanki"}
+        for path in sorted(ROOT.rglob("*.md")):
+            if skip.intersection(path.relative_to(ROOT).parts):
+                continue
+            with self.subTest(path=path.relative_to(ROOT).as_posix()):
+                self.assertEqual(drive_id.findall(path.read_text(encoding="utf-8")), [])
+
     def test_referenced_docs_in_code_exist(self):
         for path in sorted(list((ROOT / "tools").glob("*.py")) + list((ROOT / "tests").glob("*.py"))):
             for ref in re.findall(r"\bdocs/[A-Z_]+\.md\b", path.read_text(encoding="utf-8")):

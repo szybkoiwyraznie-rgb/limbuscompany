@@ -1,13 +1,13 @@
 {
   "entries": {
     "dataList[id=AaCePcBa].desc": {
-      "pl": "Staje się głównym celem ataków.\nPrzy trafieniu zyskuje dodatkowo podwójną ilość Siły Podpalenia i Licznika Podpalenia",
+      "pl": "Staje się głównym celem ataków.\nPrzy trafieniu zyskuje dodatkowo podwójną ilość Siły Oparzenia i Licznika Oparzenia",
       "kr_sha256": "dd48d4935101c0c674cfe67c7c60bb5ba5141a7e351fdfcd7e219293826e0ba0",
       "en_sha256": "4ce9c0dc6bc9f91c4f7273efe4892cb1bfadaea392003489aa1cfbe2a64e5691",
       "origin": "ai"
     },
     "dataList[id=AaCePcBa].name": {
-      "pl": "Oznaczony",
+      "pl": "Naznaczenie",
       "kr_sha256": "7e8f90bd8ee5bc408867138e5704da86cac544457a56105612663e35710f72f0",
       "en_sha256": "9a2e1f2d2519b988e481b7e4f1188ff69bc4efbb9196d0ab2c9c22b215745eef",
       "origin": "ai"
@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBc].desc": {
-      "pl": "Przy wartości 3 lub większej jednostka zostaje oszołomiona.",
+      "pl": "Przy wartości 3 lub większej jednostka zostaje przełamana.",
       "kr_sha256": "18745ebbf10b05258b0a530144329e18ae7bbe528554632bdaa46d3f7e678be8",
       "en_sha256": "e083821a4c0ff4f8df09ff9f59d511234fafc5bab46cd6f6965f245a68f89943",
       "origin": "ai"
     },
     "dataList[id=AaCePcBc].name": {
-      "pl": "Zaślepiona Obsesja",
+      "pl": "Ślepa Obsesja",
       "kr_sha256": "e3cd010eb775ce408be8368a13811a011457000a52093bc0e39953da655eb611",
       "en_sha256": "f0df4fc91e8024737be82202e9e7b843b7809e061d810de63e129c2f10a34db8",
       "origin": "ai"
@@ -109,7 +109,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBk].desc": {
-      "pl": "Jeżeli nałożony na cel posiadający „Pojmanie”, cel zostaje oszołomiony. Na celach, które już są oszołomione, ten efekt nie działa.",
+      "pl": "Jeżeli nałożony na cel posiadający „Pojmanie”, cel zostaje przełamany. Na celach, które już są przełamane, ten efekt nie działa.",
       "kr_sha256": "966489bd94a3a8bf0f60916344f73e4ea988e8442bc13453e5faaafc02efb969",
       "en_sha256": "d96d949d72e698e933cce848e105282d822467536b7a136ba08b88c79793db06",
       "origin": "ai"
@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBl].desc": {
-      "pl": "Jeżeli nałożony na cel posiadający „Splecenie”, cel zostaje oszołomiony. Na celach, które już są oszołomione, ten efekt nie działa.",
+      "pl": "Jeżeli nałożony na cel posiadający „Splecenie”, cel zostaje przełamany. Na celach, które już są przełamane, ten efekt nie działa.",
       "kr_sha256": "4d26dfa7f8a9ebe97702e63b078c8ab408cbe203edfe8cd58b52afb75dc31f06",
       "en_sha256": "c00a15ad5ddc4823913f0252996f758a662682c6a0a46154505a7eab50e33a6e",
       "origin": "ai"
     },
     "dataList[id=AaCePcBl].name": {
-      "pl": "Pojmanie",
+      "pl": "Pochwycenie",
       "kr_sha256": "310da02bd21e76527175e12c38301184c534d8e28d2991f9cdfde02e1a1ad3b6",
       "en_sha256": "1900b478a5860384597f32d4b22c4bfb537daf25016106d3657d44442b183f2b",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBo].desc": {
-      "pl": "Na początku tury odzyskuje 3 Poczytalności za wartość.\nMaleje przy nieudanym Uniku i użyciu „Ciężaru Poczucia Winy”.\nNa koniec tury przy 0 — Oszołomienie.",
+      "pl": "Na początku tury odzyskuje 3 Poczytalności za wartość.\nMaleje przy nieudanym Uniku i użyciu „Ciężaru winy”.\nNa koniec tury przy 0 — Przełamanie.",
       "kr_sha256": "54a36bd6820cc6f9a4e02c6db9723a50f2beee19c834ac5c00e873d2fdad793e",
       "en_sha256": "78a5b43a6c7f4cc9f38c4ce90123980b713a9e5de80cd9d876204311d554844d",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBp].desc": {
-      "pl": "Na początku tury zyskuje 1 Ochrony za każde 5 wartości.\nMaleje o liczbę Monet zniszczonych w Starciu z celem posiadającym „Piętno Zdobyczy”.\nNa koniec tury przy wartości 0 jednostka zostaje oszołomiona.",
+      "pl": "Na początku tury zyskuje 1 Ochrony za każde 5 wartości.\nMaleje o liczbę Monet zniszczonych w Starciu z celem posiadającym „Piętno Zdobyczy”.\nNa koniec tury przy wartości 0 jednostka zostaje przełamana.",
       "kr_sha256": "dcba7f0d8ee2332946e71d60a20db0d1c0a7f9687007568815743f7b806819cf",
       "en_sha256": "a32d4c5f5079d6a028dc61bdaf68306ca8bcc255bd49b5b9ca0d930ffc1d0980",
       "origin": "ai"
@@ -187,7 +187,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBq].desc": {
-      "pl": "Na koniec tury, gdy jest Tarcza, wartość rośnie\nNa koniec tury maleje bez Tarczy lub przy użyciu „Wybielonej Pokuty”.\nNa koniec tury przy 0 — Oszołomienie.",
+      "pl": "Na koniec tury, gdy jest Tarcza, wartość rośnie\nNa koniec tury maleje bez Tarczy lub przy użyciu „Wybielonej Pokuty”.\nNa koniec tury przy 0 — Przełamanie.",
       "kr_sha256": "ef1548e56ea975f2b143792aa2d217b225ff872f68bae263731820907f625838",
       "en_sha256": "071a478ba1f9351838dd6f4d800ffea52d1336bcb9461a420f6593f0251a9416",
       "origin": "ai"
@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBr].desc": {
-      "pl": "Przy trafieniu maleje o ilość otrzymanych obrażeń.\nNie znika na koniec tury.\nNa koniec tury przy wartości 0 jednostka zostaje oszołomiona w następnej turze.",
+      "pl": "Przy trafieniu maleje o ilość otrzymanych obrażeń.\nNie znika na koniec tury.\nNa koniec tury przy wartości 0 jednostka zostaje przełamana w następnej turze.",
       "kr_sha256": "07d31604b352accb3e89d546963be7c8a51eb438f70e260e44260edae9567998",
       "en_sha256": "9f2dd101f2d8f300cf9c19a0660a5520f3beba43d4a1e83aae311fc16acaea0f",
       "origin": "ai"

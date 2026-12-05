@@ -1,0 +1,129 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Terrorystów nie widać.",
+      "kr_sha256": "78813d0e757c8c4d8296a3d4b967022bb4010ee50f21affe41a33e596abf4dfc",
+      "en_sha256": "b37f26d5c35f19058f011d9c07b497ce63ab6ff32ed7e1110e7aea7efe3acff8"
+    },
+    "dataList[id=10].content": {
+      "pl": "Wy jesteście bezwartościowymi dżdżownicami.",
+      "kr_sha256": "dabd97ce5619eac332eadc66f0899d5c022dcbe4ddf1d0149b1aed320136c39d",
+      "en_sha256": "3b109614cf1a6542f093883e133acec6254826f559f88f169af605b39cecebcf"
+    },
+    "dataList[id=11].content": {
+      "pl": "Tak, właśnie tak. Jesteście zwykłymi dżdżownicami!",
+      "kr_sha256": "a173f6b76f7e37a37eca5b9dbda6b3329657bbcce7f589d41e741228331e4721",
+      "en_sha256": "1253200a301445c7f068f2267e0b164424b079481ed04ea30f3f2aa560351f97"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ale klapa. A ja się tak skupiłem.",
+      "kr_sha256": "03ef0ef278d0a768ffc25c263944580d10395ab2ac62984d7943b31769ff92a7",
+      "en_sha256": "9a500a648ffce0d43e74efbc7e37738710164cea2415b5721f81e4cc941ff8a4"
+    },
+    "dataList[id=13].content": {
+      "pl": "Gregor coś pomamrotał, po czym, drapiąc się w potylicę, podszedł do głośnika.",
+      "kr_sha256": "d5cda51f634f1e3fa24541ab1951f86784876464f470ea7d0785b56bbdae4f80",
+      "en_sha256": "00e2a947050741c1e3138402a441f396c1184939172a582d32dd6eb27def08b9"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Czekaj, Gregor!>",
+      "kr_sha256": "f65b0fa871bd8697a7dd12f3366f66ab20c5ef0c38da2197822243e60e450bfc",
+      "en_sha256": "9decbf26463d9afd660f2e76f1f4fed8a332a6764371c1d792cd80d12c1e9661"
+    },
+    "dataList[id=15].content": {
+      "pl": "Maszyna, która skończyła odtwarzać głos, nagle zaczyna się rozgrzewać i puchnąć.",
+      "kr_sha256": "3e1f2f2c48ae52d456bc097adc6d932cc6b95a901cffd65a2d95e60b56475b4a",
+      "en_sha256": "ff6567954e5d3c481febbb23480e7270529a51d52ec7ba421202fe8cc3eb3274"
+    },
+    "dataList[id=16].content": {
+      "pl": "Temperatura maszyny rośnie w nienaturalnym tempie, a podzespoły się rozszerzają.",
+      "kr_sha256": "06c7a923d531464b09a11383e4bded613a8bde256315ef47770c85bcf125ab5c",
+      "en_sha256": "cf700961588659fa2ffe6e718c6dbf1a6b8437bf597ee0b68d4a959d9c3a673b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ojej, rzeczywiście. Typowy objaw zapowiadający wybuch ciśnieniowy.",
+      "kr_sha256": "626d3f321988a946b0e3046eb37796e4ace9c460bf7ed428d92854b015d56e8d",
+      "en_sha256": "10da29e6b826fb31a196504af3ed51534eebc1775d68092861038ad2faa3ec3a"
+    },
+    "dataList[id=18].content": {
+      "pl": "Właśnie, a to znaczy, że…",
+      "kr_sha256": "f8377982fbf67d61759b30ead4f91eb0544e30ac78459365c5da4269143c16b8",
+      "en_sha256": "4d0731b89e0f67d10123b43e12e9923736c457a3644ab9e62852bec91db89e24"
+    },
+    "dataList[id=19].content": {
+      "pl": "Szlag! Złaź od tego porąbanego złomu, ale już!",
+      "kr_sha256": "903567e0ef9f15646fae3db4412e254e8435606be59a3bf56cb0f6e5378af8cd",
+      "en_sha256": "cf2cae2f7dc41ead74fb825fc1a864099fa4e9be63a30a336204f4ddd0e77014"
+    },
+    "dataList[id=1].content": {
+      "pl": "Spokojnie. Wzięłam dość ampułek regeneracyjnych, więc nawet jak te maszyny do zabijania zaczną szaleć, nic się nie stanie.",
+      "kr_sha256": "a6f459f8d8c4a86f87c04c293e073659ad4b5e352dd678477e6b7efb26e5a9cf",
+      "en_sha256": "7dc3caa92ea7bb9cff28803c4097b4868819381bbd877bdb77c0a811f77d0ac8"
+    },
+    "dataList[id=20].content": {
+      "pl": "Heathcliff kopniakiem odepchnął Gregora.",
+      "kr_sha256": "92506c609cfa6554b0727a1ba96ecd8fa705c34c84d526a3127c329e65f54b06",
+      "en_sha256": "0499758373e8ef9427a3e0ea9aeaec2f904fad1125f675c1efd37d69571ec57f"
+    },
+    "dataList[id=21].content": {
+      "pl": "Hmm… Mieli mało czasu, a jednak starannie zastawili pułapkę.",
+      "kr_sha256": "a5dbf55c5ed32e30e0c9e9a550e1d43f3540c66794f144e1be47b9daa6611c56",
+      "en_sha256": "27e93c6b9f90b766f8a5a5ea88af5ca1ef916d074fe0befd20cde9992d374130"
+    },
+    "dataList[id=22].content": {
+      "pl": "Godne podziwu. Teraz aż chciałbym zobaczyć twarz projektanta.",
+      "kr_sha256": "19a70ca97c7a4bcd74108dc08d9dd4a01538ccdf6056285a8f1fc9a05c2d8de9",
+      "en_sha256": "464d8a70f6a0ac0228acd91e04d0e9713bc1a2c043ada4bb6aca5a3072500dd9"
+    },
+    "dataList[id=23].content": {
+      "pl": "<Wszyscy badacze są tacy? To chyba nie pora na zachwyty.>",
+      "kr_sha256": "49e6d0d30e1ecbceddca22d12c9e4a869637b14b247f3c9a4aac2849921dd2a8",
+      "en_sha256": "b474ca56f230783acdbce4838768b2fec6a26d69d70f0d4a2534f190c7b58357"
+    },
+    "dataList[id=24].content": {
+      "pl": "Taki już nasz los.",
+      "kr_sha256": "95b7e0168314b2c5a123161bd91c36d56547c7b780d333dbedd929aab30b555c",
+      "en_sha256": "d1f786b192cfee05f8c0e9534a13a0a1ba0ce55b3283115b1d56a2c76a9e73d7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Spośród unieruchomionych maszyn dobiegł złowrogi, trzeszczący szum.",
+      "kr_sha256": "ebea4a3038d683cd19c59797810bf09bce55acdeb0e824073405d2f374a5bbc4",
+      "en_sha256": "0bfcfe2c2eaa397953b3f70902f19df9229bc0db1b0e3407183c5d8ebc1bbfc2"
+    },
+    "dataList[id=3].content": {
+      "pl": "No, wszyscy… słychać mnie?",
+      "kr_sha256": "b8bd9072964b7fb810e6506b3ea14196ea4b11d6a0b82a5f22e565be37157b10",
+      "en_sha256": "67d2a9060a808b2b5e3c882be87b0facafcc0819e5f4e8bb9cdfd55f38596a7e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wkurzyło mnie, że pewnie myślicie, że stchórzyliśmy i daliśmy nogę, więc mówię wam to chociaż przez głośnik.",
+      "kr_sha256": "63822d55998ea9640206b6c189733c94cccca042f76ec185ee88f4e836313ec7",
+      "en_sha256": "2c07856799f27491c8732dad941c5a6d4c60b75580b0dc49d45e250b34a8a408"
+    },
+    "dataList[id=5].content": {
+      "pl": "Teraz powiem coś ważnego, więc słuchajcie uważnie.",
+      "kr_sha256": "effe73d1249aed78ce72a8c834c113d606ee0324545adee5d344fc7d4bcd2510",
+      "en_sha256": "35baf2e172a57ba3cfe98d2d22e98beaa11d5db268c81357f283db353eac411c"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=7].content": {
+      "pl": "Cisza, żeby podkręcić napięcie… Dobrze.",
+      "kr_sha256": "f7bf1971ae97d17be23e663425eb56a1118eb0dcd82d419dfc3dd8cc225e13ba",
+      "en_sha256": "c78b2795ebaca0fc7b38307db976fea6364b0104a134fe235891d1d69e76b66b"
+    },
+    "dataList[id=8].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "67edbf55a8ee9ed08fa013c521ca911941e46de6461565aeb03d4d8895d469ae"
+    },
+    "dataList[id=9].content": {
+      "pl": "Otóż wy…",
+      "kr_sha256": "1c12ac2f2115fb5223ee5116dca8e16bfc50b004448a51b19e234375021021d8",
+      "en_sha256": "ba4d6a36e5dc0d822212bfb2b4e9106495cad371dfa0c422f778afac991a5254"
+    }
+  }
+}

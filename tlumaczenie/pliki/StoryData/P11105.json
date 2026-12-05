@@ -1,0 +1,169 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Rozszarpię cię!",
+      "kr_sha256": "562afea358cee509c68c990fbd73dac0d9cb0bdb3c00f18ec1b8de77447eb114",
+      "en_sha256": "6882577c9df50ebef63e4db21e34ba8c615a572f04e6bf2107063d61ce239cf1"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jak na tak małe biuro, Outis załatwiała dziennie całkiem sporo spraw… Czy nie dorównywała już niższym Sekcjom Stowarzyszeń?",
+      "kr_sha256": "9474530958f09e454ec67a6cf429fdf015d9a18858b218052473b10769ab4d3f",
+      "en_sha256": "bab1cca65927ee92ffb2257b052c89d19cc77ccef72034c4321ace52bf8719e5"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ech. Nie po to zakładałam biuro, żeby żyć w takim pędzie.",
+      "kr_sha256": "33cfa9847d7d85aa85c2a75e81e230d5974f7ca8d4d4fcde2cc9278c783b4971",
+      "en_sha256": "3d9b2f83cf663e6e7a2f90f8dbcd20adf249bd2dacc6de0a64018c1c0c13f84f"
+    },
+    "dataList[id=12].content": {
+      "pl": "I biura, i Stowarzyszenia to organizacje złożone z Fikserów, ale trochę się od siebie różnią.",
+      "kr_sha256": "43a368a9444d340cac05003a673dd66e43948ae3dcd455590b76bca32bb160c6",
+      "en_sha256": "15b6f696e8309cdd38268ccfb0ff9e5d7d4fd9c930b86750c7c25011a07140d8"
+    },
+    "dataList[id=13].content": {
+      "pl": "Trudno powiedzieć, że Stowarzyszenia stoją nad biurami, ale prawdą jest, że działają na większą skalę… dlatego sporo biur utrzymuje ze Stowarzyszeniami relacje symbiotyczne.",
+      "kr_sha256": "cc0c0250e67590e12be65f4a44923674bc6d0f9ff632937bc9f1aa69f762d1b3",
+      "en_sha256": "0dbeedcff0d276582048b32d57ceb4f11f89194de224620b561bdbb07633659b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Zwykle wyobrażamy sobie, że biura pracują na zlecenia od osób prywatnych, ale jeśli biuro nie zdobyło jakiej takiej renomy, niełatwo, żeby ktoś je w ogóle wybrał.",
+      "kr_sha256": "945006f2f0ac1c263f5cdf33e369491cdec3b1724d2bf5eac5f9b8425423bfb5",
+      "en_sha256": "1e39d4511690f8f5452dc7eeaff1a9aa9a193e97398a8fc1e443b75a8467b89b"
+    },
+    "dataList[id=15].content": {
+      "pl": "Takie świeżo założone biura korzystają często ze zleceń otwartych.",
+      "kr_sha256": "8c648802ac143d17617c4165bf3977ce271b8e282315632cba053c24a23b326d",
+      "en_sha256": "739ae131bb6debfbc2d605649f6f300b5456786fcdb351d5d987e8f1afc88b24"
+    },
+    "dataList[id=16].content": {
+      "pl": "Spośród zleceń, które wpłynęły do Stowarzyszenia, wybiera się część i udostępnia publicznie, żeby biura mogły je brać, ale i tu decyduje kolejność zgłoszeń, więc nieraz nie da się niczego wyrwać.",
+      "kr_sha256": "d2ee89395fdb12f09d3e05438693f3592868713c8b3ee0ffeeec2841777797d2",
+      "en_sha256": "b69cbc6e98781aa50ed9ab27f66937e419b365cd98680b4c6648052017c1cf73"
+    },
+    "dataList[id=17].content": {
+      "pl": "Kto ma plecy albo należy do biura współpracującego, ten czasem dostaje od Stowarzyszenia podzlecenia, ale żadna z tych dróg nie miała z Outis nic wspólnego.",
+      "kr_sha256": "9addfbe16256e89a4bc2a61d4103881bd4f4324a400c2d4c25cbc6013d27f4b4",
+      "en_sha256": "17dec0f217ee4f9bc0866ff8fd08fe04104758ef26c4ddebd85ff8c42fbb347e"
+    },
+    "dataList[id=18].content": {
+      "pl": "Outis założyła biuro z myślą, że będzie sobie żyła na luzie… robiła, co trzeba, i piła dobre trunki.",
+      "kr_sha256": "a3f28bf277926dbccf2cbc8506e9b70b781f9dd7b65fee840f157ec756d328c3",
+      "en_sha256": "f0fb75c51f28082830d5ffec457d5e47527635ed4afc797ec8a35bb18c7dab0e"
+    },
+    "dataList[id=19].content": {
+      "pl": "W dni, kiedy udało się złapać zlecenie otwarte, pracowała, a w dni, kiedy było już za późno - piła.",
+      "kr_sha256": "9764fce97d76debab0ffa172514f842d7eee931151bed447e33e004d367f3da0",
+      "en_sha256": "abb4109cd9257dbcbdbb85442dd653a34f8e4877684d15a5e2a552a050170f3a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Z maszyny dobiegały odrażające dźwięki, jakich maszyna wydawać nie powinna, aż wreszcie rozległ się trzask rozdzieranego metalu i na wszystkie strony prysnęły iskry.",
+      "kr_sha256": "9c3181e1ac389f39f40fa4a3344eb14656d679b51886bd6595011e3eeb40f5ac",
+      "en_sha256": "83ada6c05126e355c099afbc8ae093c70f73bfa1e66f5e67c48799cec67ac322"
+    },
+    "dataList[id=20].content": {
+      "pl": "Tylko tak sobie żyła, a jednak, może dlatego, że świetnie załatwiała sprawy, zaczęły wpływać zlecenia prywatne, terminy z wolna się wydłużały i biuro wyrobiło sobie całkiem niezłą pozycję.",
+      "kr_sha256": "dd979ea2c983bd5ab81988ae66f79a6d9fdc0a8bc6b2b73397fc5446707e1d0d",
+      "en_sha256": "416d572dcf4177a4157e2f61561582965f6e2ab0d2b5d394bbe398d2dd7d8f1b"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ale tym razem Outis przyjęła…",
+      "kr_sha256": "02995dc184923363ab30010e571d41fc0f9e47f7e3bccda0ef0706e1894b54f2",
+      "en_sha256": "85ada79065ac6a700e61b9ea8346407aafc7064cfe0078be5c20ebae2acbbc54"
+    },
+    "dataList[id=22].content": {
+      "pl": "sprawę zupełnie innego formatu, o ogromnej skali.",
+      "kr_sha256": "c35fdfa71740f07453e2cd8073473b621763589ae8c0f26e5386695647604c9a",
+      "en_sha256": "b4eeb271fe2107943b28f131475b24b58169f023609a07753b6935810e44c085"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ha, ha… Mam powiedzieć, że mam szczęście do przyjaciół? A może to tylko szukanie guza?",
+      "kr_sha256": "95a52e228cdc8dec213994ddc8b32e0abf3a407aae84664e2efd046675c5e7d7",
+      "en_sha256": "8b8e78baebcd6af0b4c6bf28d588b789872a3c87788520c10422a9982bf2d39d"
+    },
+    "dataList[id=24].content": {
+      "pl": "Skrzydło… Nawet ja czuję pewien ciężar na barkach.",
+      "kr_sha256": "ad4ba55d6a9ad5f086900cc021e2b854bf919fc5fdac5cfbc7c009745df6a91f",
+      "en_sha256": "ed182d34c4bf810e9709336d2b82c4427cccc052b19353aa503b6a152008d4fa"
+    },
+    "dataList[id=25].content": {
+      "pl": "Skrzydło. Zlecenie imienne prosto od R Corp. Takie właśnie zlecenie trafiło do jej biura.",
+      "kr_sha256": "9f005b373e7d1b5ba5dc0d04e9a848693f2dd330ef30de7efe74415026a21e71",
+      "en_sha256": "20294edd3f7c64cbed8412d1bcb131777a7e1874549ea01306f5be0597b1ae3e"
+    },
+    "dataList[id=26].content": {
+      "pl": "Oczywiście dlatego, że ktoś z jej przyjaciół rzucił temat, a Outis połknęła haczyk…",
+      "kr_sha256": "57fdff2b2d2d918db2a0ba6f08fa25bf2e6b9a137e301ed6abfc84d76f81bd38",
+      "en_sha256": "88f30e93f33aeeb445b5e0d960c4b2bec6782b7166a31a3fa16d5f7bdd9cff9b"
+    },
+    "dataList[id=27].content": {
+      "pl": "ale skoro mówią, że szczęście nie sprzyja tym, którzy nic nie umieją, to znaczy też, że jej biuro aż tak urosło.",
+      "kr_sha256": "555eb13a6b5b322f6831a163e9d54ea9c15d19bcc14396f9b8665c06733266ee",
+      "en_sha256": "9d2c79339dfc1715f02f9555b3084515421308905dcda7f1a5e76427b2462281"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ech, martwić się, zanim się w ogóle spróbuje, to nie w moim stylu.",
+      "kr_sha256": "c8f3877c0be8762538a07c086532547c08ae9970851737544285b2d4213c3590",
+      "en_sha256": "ff56a1017e535c3101590d0e45ac877c89cd676804fbd8751e6832f32a93dc45"
+    },
+    "dataList[id=29].content": {
+      "pl": "Zamiast tak siedzieć, lepiej łyknąć coś przed jazdą pociągiem. Dobrze się rozgrzać…!",
+      "kr_sha256": "a9b475b2a200e2781982c90e63c4156826699c049bdfd066e7af7d728e05cdc2",
+      "en_sha256": "fce649fa9f333ce86bd54ecf9167b13974dcf04ebad5a45d470904710ea25c00"
+    },
+    "dataList[id=2].content": {
+      "pl": "Fuu… Ten był ostatni?",
+      "kr_sha256": "2929480aa7482b2c8ef7e78b49225732230414004865184d1cc37f3231ca6365",
+      "en_sha256": "dbb31c3380ff864ec5420d82a9547fe874e59bbe4aee4008f54ac22cb42ad1c6"
+    },
+    "dataList[id=30].content": {
+      "pl": "Hej! Yi Sang! Znowu wychodzę!",
+      "kr_sha256": "f6abfccce5a52e3965779ec3c607f856be464fa154c4a7100d9a19e1c6316ef0",
+      "en_sha256": "0d4185d1d7952d2726dd62a96515acfacab6dbdc3f3a66b20de9f11cfcb2cacc"
+    },
+    "dataList[id=31].content": {
+      "pl": "Na tym Outis skończyła i zerwała się z miejsca.",
+      "kr_sha256": "84ac1390d548550e856e1df89b4483d208600ef28e8d6c28f39836b53fa259d2",
+      "en_sha256": "a1413f0081151541d9de5e74f4351800810c95f0b8aa26cf16e8e9d9acecc531"
+    },
+    "dataList[id=32].content": {
+      "pl": "Żeby przed wielką robotą nabrać mnóstwo dobrej energii (a może raczej rauszu?).",
+      "kr_sha256": "60199a6decbbf9126434acbf9deb5705c5338a5433c3ec9b89a41f4e63f02eaf",
+      "en_sha256": "6915f19d9a7b883512ae8982abc4e1303dffabe6b60023b64203cc8d1639933a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Outis rzuciła nieruchomą już protezę (która i tak przestała działać) w kąt zaułka i przysiadła byle gdzie w pobliżu.",
+      "kr_sha256": "81a6ab9625e42bf1d54c8363e2a00cd3dcbf998ccae0778d75ae88923dc0c96a",
+      "en_sha256": "43ada051e58d8b12ac5c45d949aa5180d08e2297f339dc818d80a3c80bad9b36"
+    },
+    "dataList[id=4].content": {
+      "pl": "Męczące to… Za dużo roboty naraz sobie wzięłam?",
+      "kr_sha256": "bd4a2934f0a65664a766eb48683582cdf64500d23d27fc86476b5f0a392b995a",
+      "en_sha256": "54c24f3fff1feb688df8d68c8ff7a812fcd2690d97e585e78c66004d4acd1283"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ale… skoro mam się zająć tamtą sprawą, którą mi podrzucono, to słusznie będzie najpierw pozamykać wszystkie zaległości.",
+      "kr_sha256": "157ae933f690ce6d5ea012afd1f4940344f91c489deaa74260d0751919ac10e6",
+      "en_sha256": "0eccdf62f61186a36fbf4dc02e0165fa7249d18563549eb5b4b55c26e08f1ae8"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wzdychając, Outis nabazgrała coś w małym notesie.",
+      "kr_sha256": "8a994d615ab226e8f2ebd0fb1d020c4cdc3d828ef804a25450fc27fa61d40af0",
+      "en_sha256": "f5bf33e355946886997f77975f2e045acbf11021da8202840155d11069185a0a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zaraz potem zamknęła notes i ruszyła w stronę biura.",
+      "kr_sha256": "1b2854b9863d49d25f33041cd9998d0fe91df7bf13a475fa4a285a7cddc14929",
+      "en_sha256": "3fc55a2fc80ab675ee38cf5b508c453307e3ccaf499d564c15f2bca44041ae11"
+    },
+    "dataList[id=8].content": {
+      "pl": "[Zlecenia otwarte 4/4], tak było zapisane w notesie.",
+      "kr_sha256": "d90c7ac520c8a39d40f1dd92d9a961e0f6249a8e1f28334362b43b266e156257",
+      "en_sha256": "c1ff8c5cab1c392cd095fb7ffba0399fad82d8ed2fe215200cf14ec7a6d9e1c2"
+    },
+    "dataList[id=9].content": {
+      "pl": "A wyżej figurowało jeszcze sporo pozycji z dopiskiem “zlecenie prywatne”.",
+      "kr_sha256": "f851192d1f699de412d7b97870d808912abfb31b9990299a25a08568616d444c",
+      "en_sha256": "32add736af6b575cd45edcd3d68a9bbeeb40919d0ce78d047668df59d189b3d5"
+    }
+  }
+}

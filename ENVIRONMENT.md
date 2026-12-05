@@ -17,6 +17,7 @@ python --version
 git status --short --branch
 python tools/check_repository.py
 python tools/run_tests.py
+python tools/rebuild_store.py --check   # magazyn = rejestr zwrotek (D-13), ok. 30 s
 git diff --check
 ```
 
@@ -34,15 +35,16 @@ wynik każdego commita sprawdzaj osobno.
 
 ## Narzędzia
 
-| Narzędzie | Do czego | Wejście → wynik |
-|---|---|---|
-| `tools/build_collector_kit.py` | buduje zestaw zbieracza dla właściciela | `collector/` → `artifacts/LCB_ZBIERZ_DANE.zip` |
-| `tools/validate_collector_return.py` | sprawdza ZIP od właściciela bez rozpakowania | `LCB_DANE_*.zip` → podsumowanie liczbowe |
-| `tools/inspect_localize.py` | pierwsze rozpoznanie korpusu | ZIP lub katalog `Localize/` → prywatny raport `local/inspekcja/*.json` |
-| `tools/localize.py` | wspólne czytniki (prefiksy, adresy tekstów) | biblioteka |
-| `tools/import_data.py` | kopiuje teksty gry (JSON) do repo | ZIP zbieracza / lustro + StaticData → `index/` + `MANIFEST.json` |
-| `tools/story_index.py`, `tools/build_reading.py`, `tools/build_profiles.py`, `tools/build_package.py` | indeks fabuły, Czytanki, plik ID, pakiet | `index/` → `wiedza/`, `czytanki/`, `local/pakiet/*.zip` |
-| `tools/check_repository.py`, `tools/run_tests.py` | kontrole repozytorium | — |
+Pełna, jedyna lista aktualnych narzędzi z etapami i stanem jest w
+[WORKFLOW.md](docs/WORKFLOW.md) („Aktualne narzędzia”; test dokumentacji
+pilnuje, by każdy plik `tools/*.py` miał tam wiersz). Najczęstsze polecenia:
+
+```sh
+python tools/import_data.py --localize google_drive/LCB_DANE_….zip --localize-source "…"
+python tools/rebuild_store.py --write          # po dodaniu zwrotki do zwrotki/REJESTR.json
+python tools/build_lang.py                     # → dist/LCB_PL_Polski_<build>.zip
+python tools/build_czytanki.py --zip dist/LCB_Czytanki_PL_<data>_vN.zip   # 6 serii PL
+```
 
 Przykład pracy z paczką od właściciela:
 
@@ -63,11 +65,13 @@ python tools/inspect_localize.py google_drive/LCB_DANE_....zip
 | `index/` | tak | teksty gry jako JSON: Localize `kr`/`en` bajt w bajt + tabele StaticData, `MANIFEST.json` ([INDEX_FORMAT.md](docs/INDEX_FORMAT.md)) |
 | `czytanki/` | tak | wygenerowane Czytanki i pliki ID (Markdown) |
 | `wiedza/` | tak | indeks i kolejność fabuły (identyfikatory) |
-| `tlumaczenie/` *(planowany)* | tak | magazyn przyjętych przekładów |
-| `zwrotki/` *(planowany)* | tak | rejestr zwrotek tłumacza (manifesty, raporty importu) |
-| `assets/fonts/` *(planowany)* | tak | wyłącznie czcionki na wolnej licencji + plik licencji |
-| `local/`, `google_drive/` | **nie** | prywatne kopie od właściciela, raporty inspekcji |
-| `build/`, `dist/`, `artifacts/` | **nie** | wyniki budowania (ZIP-y) |
+| `tlumaczenie/` | tak | magazyn przekładów — **pochodna** `zwrotki/REJESTR.json` (`rebuild_store.py`) |
+| `zwrotki/` | tak | zwrotki Tłumacza (`tlumacz/LC_PLn/`) i AI (`ai/`), rejestr `REJESTR.json` |
+| `paczki_ai/` | tak | plan paczek AI (D-11) i słownik terminów |
+| `assets/fonts/` | tak | wyłącznie czcionki na wolnej licencji + plik licencji |
+| `local/` | tak (D-12) | archiwum pracy AI sprzed D-13 (fala 4, P59–P87) — tylko do wglądu, nic stąd nie zapisuje magazynu ([local/README.md](local/README.md)) |
+| `google_drive/`, `downloads/` | **nie** | surowe ZIP-y od właściciela, pobrane lustra (wejścia `import_data.py`) |
+| `build/`, `dist/`, `artifacts/` | **nie** | wyniki budowania (ZIP-y, snapshot Czytanek, katalog roboczy `rebuild_store`) |
 
 **Budowanie czyta wyłącznie repozytorium.** Pakiety dla Tłumacza, paczka
 `Lang/`, Czytanki i audyt aktualizacji biorą dane z `index/`,

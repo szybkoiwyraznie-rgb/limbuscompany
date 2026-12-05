@@ -1,25 +1,25 @@
 {
   "entries": {
     "dataList[key=N103005].displayName": {
-      "pl": "Flannel",
+      "pl": "Flanela",
       "kr_sha256": "1a40344390fa883beb5f025fa578177b42042fd28a388a9743874a4b8fe0091c",
       "en_sha256": "afa8bb6bcf374495decd3aa31190682b58fcb2121ca031fc70015deb67479b37",
       "origin": "ai"
     },
     "dataList[key=N103014].displayName": {
-      "pl": "Pracownik Le Rouge [Napromieniony]",
+      "pl": "Sprzedawca Le Rouge [Nasłoneczniony]",
       "kr_sha256": "47700443d32cb17e94e9d86dc52a5d6a7d080cb2fe3f83fd75e2c8892007a1b3",
       "en_sha256": "3c448a7900901ddb9947c97f0f07419ad80e66268d079ec303b4d4687ed019a8",
       "origin": "ai"
     },
     "dataList[key=N103016C].displayName": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"
     },
     "dataList[key=N103016].displayName": {
-      "pl": "Kierownik 3. Piętra",
+      "pl": "Kierownik piętra 3",
       "kr_sha256": "75d680b98de16a66ce47fd0ee062c8f898072c5944f94d1ce0739d606d432d58",
       "en_sha256": "5a2de83464ba0083aaf9125aa6fc3aa35ae0277656d3a18cf43ceca429b1c3d4",
       "origin": "ai"

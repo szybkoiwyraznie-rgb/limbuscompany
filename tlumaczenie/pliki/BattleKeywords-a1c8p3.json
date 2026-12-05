@@ -73,7 +73,7 @@
       "origin": "ai"
     },
     "dataList[id=BulletPropellantSpecial].desc": {
-      "pl": "- Specjalna amunicja\n- Zużywana przy użyciu określonych Umiejętności (działa jak Pocisk Znaku Tygrysa)\n- Siła i Licznik tego efektu oznaczają „Załadowaną Amunicję” i „Pozostałą Amunicję”\n· Maks. Siły (Załadowana Amunicja): 6\n- Monety, które zużyły tę amunicję, zadają +30% obrażeń i nakładają dwukrotnie więcej Siły i Licznika Podpalenia\n- Po zużyciu całej Załadowanej i Pozostałej Amunicji zmienia się z powrotem w Pocisk Znaku Tygrysa",
+      "pl": "- Specjalna amunicja\n- Zużywana przy użyciu określonych Umiejętności (działa jak Pocisk Znaku Tygrysa)\n- Siła i Licznik tego efektu oznaczają „Załadowaną Amunicję” i „Pozostałą Amunicję”\n· Maks. Siły (Załadowana Amunicja): 6\n- Monety, które zużyły tę amunicję, zadają +30% obrażeń i nakładają dwukrotnie więcej Siły i Licznika Oparzenia\n- Po zużyciu całej Załadowanej i Pozostałej Amunicji zmienia się z powrotem w Pocisk Znaku Tygrysa",
       "kr_sha256": "c8b86efed4a2c6d33386cde7007baaf4dce82399ee6de82d7f00c33da21375af",
       "en_sha256": "7da7de2223ba191d4736f460bdff542d87cdef98620491cda76addff73f6993b",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=DisengageCombat].desc": {
-      "pl": "- Na koniec tury wychodzi z Oszołomienia i opuszcza walkę (poza wymuszonym Oszołomieniem; nie liczy się jako śmierć)",
+      "pl": "- Na koniec tury wychodzi z Przełamania i opuszcza walkę (poza wymuszonym Przełamaniem; nie liczy się jako śmierć)",
       "kr_sha256": "418300eb86519eaf84e151815c4810cbde19961b471ad265fc9b2f3a583cdaf0",
       "en_sha256": "69362f815ecb105d72340cba648b1525cec5ec676be31edf951ccd6617782db8",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=EgoErodeReplica].name": {
-      "pl": "Korozja E.G.O - Korporacja N",
+      "pl": "Korozja E.G.O - N Corp.",
       "kr_sha256": "873de636d54cfc22078d17de42ebdf1c2a167ff1accd7b0920f9df9f53a62cbd",
       "en_sha256": "7307a2a02bac1ea80c12cbbb508fbcc29b555433a398c266eea23fe73bb9a3f3",
       "origin": "ai"
@@ -241,7 +241,7 @@
       "origin": "ai"
     },
     "dataList[id=GahwanEgoContempt].desc": {
-      "pl": "- E.G.O wyekstrahowane przez Korporację N. Użytkownik spełnia wymogi predyspozycji, ale brak doświadczenia może sprawiać trudności.\n- Maks. stosów: 5\n- Poziom Ataku i Poziom Obrony -7\n- Po wygranym Starciu zyskuje 1 stos\n- Traci 1 Poziom Ataku i zyskuje 1 Poziom Obrony za każdy stos\n- Przy Maks. stosach zyskuje w następnej turze 2 Ochrony i resetuje liczbę stosów do 0",
+      "pl": "- E.G.O wyekstrahowane przez N Corp. Użytkownik spełnia wymogi predyspozycji, ale brak doświadczenia może sprawiać trudności.\n- Maks. stosów: 5\n- Poziom Ataku i Poziom Obrony -7\n- Po wygranym Starciu zyskuje 1 stos\n- Traci 1 Poziom Ataku i zyskuje 1 Poziom Obrony za każdy stos\n- Przy Maks. stosach zyskuje w następnej turze 2 Ochrony i resetuje liczbę stosów do 0",
       "kr_sha256": "00d229b2670fa9116083c91737c16472515ce7452a8273343a0130276349868b",
       "en_sha256": "4e29b5b52c7dba14e8ac01d434e1b30d696e619fc2d5c30adf76f73e70a9420e",
       "origin": "ai"
@@ -301,7 +301,7 @@
       "origin": "ai"
     },
     "dataList[id=GuboEgoShooter].desc": {
-      "pl": "- E.G.O wyekstrahowane przez Korporację N. Użytkownik spełnia wymogi predyspozycji, ale brak doświadczenia może sprawiać trudności.\n- Maks. stosów: 5\n- Poziom Ataku i Poziom Obrony -2\n- Po przegranej w Starciu zyskuje 1 stos\n- Zyskuje 1 Poziom Ataku i traci 1 Poziom Obrony za każdy stos\n- Przy Maks. stosach zyskuje w następnej turze 2 Wzrost Obrażeń i resetuje liczbę stosów do 0",
+      "pl": "- E.G.O wyekstrahowane przez N Corp. Użytkownik spełnia wymogi predyspozycji, ale brak doświadczenia może sprawiać trudności.\n- Maks. stosów: 5\n- Poziom Ataku i Poziom Obrony -2\n- Po przegranej w Starciu zyskuje 1 stos\n- Zyskuje 1 Poziom Ataku i traci 1 Poziom Obrony za każdy stos\n- Przy Maks. stosach zyskuje w następnej turze 2 Wzrost Obrażeń i resetuje liczbę stosów do 0",
       "kr_sha256": "d6c718ca13ba4d68a7ffe7eefcbf095abc3512e5ae1bb1b39a49f9c3f723ff1a",
       "en_sha256": "a07011d7ae90c8e82b1169a5d6994e1525ae80b239d77c37e191641da7571529",
       "origin": "ai"
@@ -373,7 +373,7 @@
       "origin": "ai"
     },
     "dataList[id=Honglu_Xi].desc": {
-      "pl": "- Moc Starcia Hong Lu +1\n- Jeżeli w tej walce żyje co najmniej 1 inny sojusznik, gdy Hong Lu otrzyma obrażenia obniżające HP do 1, nie ginie i leczy 50% Maks. HP\n- Raz na fazę nie przechodzi w stan Jadeitu. W Starciu z Umiejętnościami zamieniającymi w Jadeit Moc Starcia +5; jeżeli wygra to Starcie, nie przechodzi w stan Jadeitu, wychodzi z Oszołomienia, obniża Poczytalność Jia Mu o 10 i nakłada na Jia Mu 2 Wrażliwości\nPo wygranym Starciu z Jia Mu zyskuje 1 losowy Zasób E.G.O z każdego z 3 Grzechów o najmniejszej liczbie zasobów",
+      "pl": "- Moc Starcia Hong Lu +1\n- Jeżeli w tej walce żyje co najmniej 1 inny sojusznik, gdy Hong Lu otrzyma obrażenia obniżające HP do 1, nie ginie i leczy 50% Maks. HP\n- Raz na fazę nie przechodzi w stan Jadeitu. W Starciu z Umiejętnościami zamieniającymi w Jadeit Moc Starcia +5; jeżeli wygra to Starcie, nie przechodzi w stan Jadeitu, wychodzi z Przełamania, obniża Poczytalność Jia Mu o 10 i nakłada na Jia Mu 2 Wrażliwości\nPo wygranym Starciu z Jia Mu zyskuje 1 losowy Zasób E.G.O z każdego z 3 Grzechów o najmniejszej liczbie zasobów",
       "kr_sha256": "c1eb760cdb409f42660d404dc7badacb175c20b646fb566d3d7b7eb3602076bd",
       "en_sha256": "99c10d2033daf0dc4193c851f1d94cacff377ecc9812003e4d13cd3ecfa8ee13",
       "origin": "ai"
@@ -385,7 +385,7 @@
       "origin": "ai"
     },
     "dataList[id=HugeIrritation].desc": {
-      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 15% brakującego HP (każdy maks. 5)\n- Umiejętności nakładają na wrogów o 3 więcej Siły Wstrząsu i +1 Licznika Wstrząsu\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnie Monety „Podwójnego Cięcia - Wybuch” i „Potrójnego Cięcia - Wybuch” stają się Niezniszczalnymi Monetami",
+      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 15% brakującego HP (każdy maks. 5)\n- Umiejętności nakładają na wrogów o 3 więcej Siły Drżenia i +1 Licznika Drżenia\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnie Monety „Podwójnego cięcia - Wybuch” i „Potrójnego ciosu - Wybuch” stają się Niezniszczalnymi Monetami",
       "kr_sha256": "5ad7e4650e8f3000105f11f657e113e6a08a33b75f5258cdbc11913f62d32984",
       "en_sha256": "3c480a377e8a782c5f8318a9a2de7cf2e7f72e620bd9ad2699f5373d9f63304d",
       "origin": "ai"
@@ -397,7 +397,7 @@
       "origin": "ai"
     },
     "dataList[id=ImperfectEternalLife].desc": {
-      "pl": "- Jest absorbowany przy trafieniu określonymi Umiejętnościami Jia Mu\n- Jeżeli ten efekt nałożono na Jia Mu, zyskuje 1 Wrażliwości za każdy stos; przy 5 stosach przechodzi w stan Oszołomienia",
+      "pl": "- Jest absorbowany przy trafieniu określonymi Umiejętnościami Jia Mu\n- Jeżeli ten efekt nałożono na Jia Mu, zyskuje 1 Wrażliwości za każdy stos; przy 5 stosach przechodzi w stan Przełamania",
       "kr_sha256": "32bf0e41fa8c7671450dc5dec81f0aa50549e5418ee418d01d65f322e70b377a",
       "en_sha256": "cf49af2a4e19d0c9a682f3b601c0b8a344e80f0d819913be847a56befac2756e",
       "origin": "ai"
@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=Irritation].desc": {
-      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 20% brakującego HP (każdy maks. 3)\n- Umiejętności nakładają na wrogów o 2 więcej Siły Wstrząsu\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnia Moneta „Potrójnego Cięcia - Wybuch” staje się Niezniszczalną Monetą\n- Przy określonym wzorcu ten buff zmienia się w Shin (心) - Gwiazdę Tiantui [天退星]",
+      "pl": "- Na początku tury zyskuje 1 Wzrost Obrażeń i 1 Wzrost Mocy za każde 20% brakującego HP (każdy maks. 3)\n- Umiejętności nakładają na wrogów o 2 więcej Siły Drżenia\n- Jeżeli Szybkość tej jednostki jest o 3 lub więcej większa od Szybkości celu, zadaje +(różnica Szybkości x 5)% obrażeń (maks. 20%)\n- Ostatnia Moneta „Potrójnego ciosu - Wybuch” staje się Niezniszczalną Monetą\n- Przy określonym wzorcu ten buff zmienia się w Shin (心) - Gwiazdę Tiantui [天退星]",
       "kr_sha256": "703e345b4e97374a11575381d3205db17b34c221230b238007c79ff24ef20a64",
       "en_sha256": "6e327c89f4674e2e37e2fa03c997bbdd9f9d830dde774924e320eb4e2f69ab19",
       "origin": "ai"
@@ -445,7 +445,7 @@
       "origin": "ai"
     },
     "dataList[id=LeRegole_LowMorale].desc": {
-      "pl": "- Niskie Morale\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Wstrząsu, zyskuje 1 Wzrost Obrażeń Lenistwa,\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Podpalenia, zyskuje 1 Wzrost Obrażeń Gniewu,\n- Jeżeli nie nałożyła niczego, zyskuje 2 Spadek Poziomu Obrony",
+      "pl": "- Niskie Morale\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Drżenia, zyskuje 1 Wzrost Obrażeń Lenistwa,\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Oparzenia, zyskuje 1 Wzrost Obrażeń Gniewu,\n- Jeżeli nie nałożyła niczego, zyskuje 2 Spadek Poziomu Obrony",
       "kr_sha256": "88ec0b743147f079b49a8a797134ece0fcdfa1ef6f2f5af052dcc68ea5b6b682",
       "en_sha256": "21d54a2ddb3cf6ff1b95d0f6877f43c20b6e2a34db126b0ae53f98cc7fdfa577",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=LeRegole_Panic].desc": {
-      "pl": "- Panika\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Wstrząsu, zyskuje 2 Wzrostu Obrażeń Lenistwa,\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Podpalenia, zyskuje 2 Wzrostu Obrażeń Gniewu,\n- Jeżeli nie nałożyła niczego, zyskuje 3 Spadek Poziomu Obrony",
+      "pl": "- Panika\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Drżenia, zyskuje 2 Wzrostu Obrażeń Lenistwa,\n- Jeżeli w poprzedniej turze nałożyła 2 lub więcej Oparzenia, zyskuje 2 Wzrostu Obrażeń Gniewu,\n- Jeżeli nie nałożyła niczego, zyskuje 3 Spadek Poziomu Obrony",
       "kr_sha256": "834186b769ad0ec7616dab15e9c5fd2efafd811b6ae3f5bc48f16f7c8ff5ab6f",
       "en_sha256": "09de41e9ada411ad7d6593d87c7a984632276a8d5a358940f98dc9a400b2f80a",
       "origin": "ai"
@@ -535,7 +535,7 @@
       "origin": "ai"
     },
     "dataList[id=OutpouringAnger].name": {
-      "pl": "Ostatnie Zrywy",
+      "pl": "Ostatni zryw",
       "kr_sha256": "5b8ccbebe952e051896405353f1be4bf098a2d906abccc5dd5fba13696b0919c",
       "en_sha256": "9c6aa95845a73edcec9a9568deba187100fbe690f0a6dfcc010810f04e6a9245",
       "origin": "ai"
@@ -613,13 +613,13 @@
       "origin": "ai"
     },
     "dataList[id=VibrationIgnition].desc": {
-      "pl": "- Przy Wyładowaniu Wstrząsu otrzymuje obrażenia Gniewu równe (suma Siły Wstrząsu i Siły Podpalenia / 2) i traci 1 Licznika Podpalenia\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Wstrząsu podnosi Próg Oszołomienia o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n(Działa tak samo jak zwykły Wstrząs wobec efektów zwiększających lub zmniejszających Siłę i Licznik Wstrząsu)",
+      "pl": "- Przy Wyładowaniu Drżenia otrzymuje obrażenia Gniewu równe (suma Siły Drżenia i Siły Oparzenia / 2) i traci 1 Licznika Oparzenia\n- Przy trafieniu Umiejętnościami wywołującymi Wyładowanie Drżenia podnosi Próg Przełamania o Siłę tego efektu\n- Po zakończeniu tury traci 1 Licznika\n(Działa tak samo jak zwykłe Drżenie wobec efektów zwiększających lub zmniejszających Siłę i Licznik Drżenia)",
       "kr_sha256": "32b617923c9d0101055234ba19217aa8792c438a43fd6610e5a2e64d3ee6a01e",
       "en_sha256": "9493deafe8638811e4f8c9eedda72a3ac9b803dda580f330eda0e14aa4dc5668",
       "origin": "ai"
     },
     "dataList[id=VibrationIgnition].name": {
-      "pl": "Wstrząs - Żar",
+      "pl": "Drżenie - Żar",
       "kr_sha256": "1d2abf903a86c72eb32b6ee824821523e4cb91045ea608641a6c25eb5993ebea",
       "en_sha256": "a4c8519cf6c4ad15c8be3629999fe5e97cd2f8490f03b0f8846e98d0fc310928",
       "origin": "ai"

@@ -1,10 +1,9 @@
 {
   "entries": {
     "dataList[id=36].dialog": {
-      "pl": "Pozwól, że poprowadzę szarżę! Wzniosę sztandar zwycięstwa w imię sprawiedliwości!",
+      "pl": "Poślij mnie! Zatknę sztandar zwycięstwa w imię sprawiedliwości i wrócę!",
       "kr_sha256": "36bc7c8c391cc3c0bcc514faa6985961dc6eb8b310af27880c215868070c9217",
-      "en_sha256": "daec5e02f46c9c3e5bae576a1b133612f8fb1ccdd46227a6d8cc05a6c4022b92",
-      "origin": "ai"
+      "en_sha256": "daec5e02f46c9c3e5bae576a1b133612f8fb1ccdd46227a6d8cc05a6c4022b92"
     },
     "dataList[id=36].teller": {
       "pl": "Don Quixote",
@@ -13,10 +12,9 @@
       "origin": "ai"
     },
     "dataList[id=37].dialog": {
-      "pl": "Lękaj się nie. To łatwo w granicach moich możliwości!",
+      "pl": "Nie lękaj się! Wszak to dla mnie fraszka!",
       "kr_sha256": "9c97fb32c56768e1e2e7fea89a1d821ba37b7ef33b1e1ca2677fe108ea0b3d4c",
-      "en_sha256": "d6291ac05fead16649bb01e365db518b99cc565d1aa96fd3a5147d577c1a8d2e",
-      "origin": "ai"
+      "en_sha256": "d6291ac05fead16649bb01e365db518b99cc565d1aa96fd3a5147d577c1a8d2e"
     },
     "dataList[id=37].teller": {
       "pl": "Don Quixote",
@@ -25,10 +23,9 @@
       "origin": "ai"
     },
     "dataList[id=38].dialog": {
-      "pl": "Zdołam tego dokonać! Trzeba być gotowym włożyć trudu, by zrobić krok naprzód!",
+      "pl": "Zdołam! Wszak bez trudu nikt jeszcze naprzód nie poszedł!",
       "kr_sha256": "43bc4307788af556f9f40e008b77626a045f25066d31aa01f8d748342955482c",
-      "en_sha256": "b54e09a4b8909a7041a746c3699679b26a1364ee0e1d3f7041f5f394012d63d9",
-      "origin": "ai"
+      "en_sha256": "b54e09a4b8909a7041a746c3699679b26a1364ee0e1d3f7041f5f394012d63d9"
     },
     "dataList[id=38].teller": {
       "pl": "Don Quixote",
@@ -37,10 +34,9 @@
       "origin": "ai"
     },
     "dataList[id=39].dialog": {
-      "pl": "Poświęcę temu całe serce! Bohaterką jest ta, która osiąga niemożliwe!",
+      "pl": "Dołożę wszelkich sił! Czyż bohater nie jest tym, kto dokonuje niemożliwego?!",
       "kr_sha256": "4bc4a127b71ed3de7c09807c662d624dd909a1b84ec58c3a48e0ad402d408052",
-      "en_sha256": "b025fd5070c6c1ccf7b55ec92f1c02d7d1d9e60dd0f5c57eb6810d112d92f5ec",
-      "origin": "ai"
+      "en_sha256": "b025fd5070c6c1ccf7b55ec92f1c02d7d1d9e60dd0f5c57eb6810d112d92f5ec"
     },
     "dataList[id=39].teller": {
       "pl": "Don Quixote",
@@ -49,10 +45,9 @@
       "origin": "ai"
     },
     "dataList[id=40].dialog": {
-      "pl": "…Marsz naprzód, mimo że wiadomo o niebezpieczeństwie krokoczącym w zasadzce— taka jest droga bohatera!",
+      "pl": "…Iść naprzód, choć wie się, że to szaleństwo, oto co czyni bohatera!",
       "kr_sha256": "33ed3131e6479659d6b72c0f15e6283f46ea139c8c8f7cb0cfaaf744b5d09dfe",
-      "en_sha256": "705661430744cdf5f7ee94fc22eb5a22b57a2e651e57ba04aaac46ed9c8abff2",
-      "origin": "ai"
+      "en_sha256": "705661430744cdf5f7ee94fc22eb5a22b57a2e651e57ba04aaac46ed9c8abff2"
     },
     "dataList[id=40].teller": {
       "pl": "Don Quixote",
@@ -61,10 +56,9 @@
       "origin": "ai"
     },
     "dataList[id=41].dialog": {
-      "pl": "Nie będę kąpać się w chwale! Wiem przecież, że historia zapamięta ten wyczyn!",
+      "pl": "Nie będę się pysznić! Wszak historia i tak to zapisze!",
       "kr_sha256": "fb23b70e0b6225e546d35329fedd3e84038b454dbc39eddd6713c510a5d1691b",
-      "en_sha256": "a90bbe586f0e688a40c4b0c006a9b3b669ab049c4829d795c929c6dd43de2d79",
-      "origin": "ai"
+      "en_sha256": "a90bbe586f0e688a40c4b0c006a9b3b669ab049c4829d795c929c6dd43de2d79"
     },
     "dataList[id=41].teller": {
       "pl": "Don Quixote",
@@ -73,10 +67,9 @@
       "origin": "ai"
     },
     "dataList[id=42].dialog": {
-      "pl": "Prawdziwy bohater musi potrzebnie umieć pokonać trud. Wysmiemy znów przy następnej sposobności!",
+      "pl": "Prawdziwy bohater przezwycięża przeciwności. Następnym razem ruszymy raz jeszcze!",
       "kr_sha256": "bb64d5745632f10d528337a404d4c87d999ffa86025610880a8e9b83cf7f218c",
-      "en_sha256": "233a6b6a65d064312ee5cd382c6821ec1b4e4534794356b9e86ea4443987b6d5",
-      "origin": "ai"
+      "en_sha256": "233a6b6a65d064312ee5cd382c6821ec1b4e4534794356b9e86ea4443987b6d5"
     },
     "dataList[id=42].teller": {
       "pl": "Don Quixote",
@@ -85,10 +78,9 @@
       "origin": "ai"
     },
     "dataList[id=43].dialog": {
-      "pl": "Pozwól, że poprowadzę szarżę! Wzniosę sztandar zwycięstwa w imię sprawiedliwości!",
+      "pl": "Poślij mnie! Zatknę sztandar zwycięstwa w imię sprawiedliwości i wrócę!",
       "kr_sha256": "36bc7c8c391cc3c0bcc514faa6985961dc6eb8b310af27880c215868070c9217",
-      "en_sha256": "daec5e02f46c9c3e5bae576a1b133612f8fb1ccdd46227a6d8cc05a6c4022b92",
-      "origin": "ai"
+      "en_sha256": "daec5e02f46c9c3e5bae576a1b133612f8fb1ccdd46227a6d8cc05a6c4022b92"
     },
     "dataList[id=43].teller": {
       "pl": "Don Quixote",
@@ -97,10 +89,9 @@
       "origin": "ai"
     },
     "dataList[id=44].dialog": {
-      "pl": "Lękaj się nie. To łatwo w granicach moich możliwości!",
+      "pl": "Nie lękaj się! Wszak to dla mnie fraszka!",
       "kr_sha256": "9c97fb32c56768e1e2e7fea89a1d821ba37b7ef33b1e1ca2677fe108ea0b3d4c",
-      "en_sha256": "d6291ac05fead16649bb01e365db518b99cc565d1aa96fd3a5147d577c1a8d2e",
-      "origin": "ai"
+      "en_sha256": "d6291ac05fead16649bb01e365db518b99cc565d1aa96fd3a5147d577c1a8d2e"
     },
     "dataList[id=44].teller": {
       "pl": "Don Quixote",
@@ -109,10 +100,9 @@
       "origin": "ai"
     },
     "dataList[id=45].dialog": {
-      "pl": "Zdołam tego dokonać! Trzeba być gotowym włożyć trudu, by zrobić krok naprzód!",
+      "pl": "Zdołam! Wszak bez trudu nikt jeszcze naprzód nie poszedł!",
       "kr_sha256": "43bc4307788af556f9f40e008b77626a045f25066d31aa01f8d748342955482c",
-      "en_sha256": "b54e09a4b8909a7041a746c3699679b26a1364ee0e1d3f7041f5f394012d63d9",
-      "origin": "ai"
+      "en_sha256": "b54e09a4b8909a7041a746c3699679b26a1364ee0e1d3f7041f5f394012d63d9"
     },
     "dataList[id=45].teller": {
       "pl": "Don Quixote",
@@ -121,10 +111,9 @@
       "origin": "ai"
     },
     "dataList[id=46].dialog": {
-      "pl": "Poświęcę temu całe serce! Bohaterką jest ta, która osiąga niemożliwe!",
+      "pl": "Dołożę wszelkich sił! Czyż bohater nie jest tym, kto dokonuje niemożliwego?!",
       "kr_sha256": "4bc4a127b71ed3de7c09807c662d624dd909a1b84ec58c3a48e0ad402d408052",
-      "en_sha256": "b025fd5070c6c1ccf7b55ec92f1c02d7d1d9e60dd0f5c57eb6810d112d92f5ec",
-      "origin": "ai"
+      "en_sha256": "b025fd5070c6c1ccf7b55ec92f1c02d7d1d9e60dd0f5c57eb6810d112d92f5ec"
     },
     "dataList[id=46].teller": {
       "pl": "Don Quixote",
@@ -133,10 +122,9 @@
       "origin": "ai"
     },
     "dataList[id=47].dialog": {
-      "pl": "…Marsz naprzód, mimo że wiadomo o niebezpieczeństwie krokoczącym w zasadzce— taka jest droga bohatera!",
+      "pl": "…Iść naprzód, choć wie się, że to szaleństwo, oto co czyni bohatera!",
       "kr_sha256": "33ed3131e6479659d6b72c0f15e6283f46ea139c8c8f7cb0cfaaf744b5d09dfe",
-      "en_sha256": "705661430744cdf5f7ee94fc22eb5a22b57a2e651e57ba04aaac46ed9c8abff2",
-      "origin": "ai"
+      "en_sha256": "705661430744cdf5f7ee94fc22eb5a22b57a2e651e57ba04aaac46ed9c8abff2"
     },
     "dataList[id=47].teller": {
       "pl": "Don Quixote",
@@ -145,10 +133,9 @@
       "origin": "ai"
     },
     "dataList[id=48].dialog": {
-      "pl": "Nie będę kąpać się w chwale! Wiem przecież, że historia zapamięta ten wyczyn!",
+      "pl": "Nie będę się pysznić! Wszak historia i tak to zapisze!",
       "kr_sha256": "fb23b70e0b6225e546d35329fedd3e84038b454dbc39eddd6713c510a5d1691b",
-      "en_sha256": "a90bbe586f0e688a40c4b0c006a9b3b669ab049c4829d795c929c6dd43de2d79",
-      "origin": "ai"
+      "en_sha256": "a90bbe586f0e688a40c4b0c006a9b3b669ab049c4829d795c929c6dd43de2d79"
     },
     "dataList[id=48].teller": {
       "pl": "Don Quixote",
@@ -157,10 +144,9 @@
       "origin": "ai"
     },
     "dataList[id=49].dialog": {
-      "pl": "Prawdziwy bohater musi potrzebnie umieć pokonać trud. Wysmiemy znów przy następnej sposobności!",
+      "pl": "Prawdziwy bohater przezwycięża przeciwności. Następnym razem ruszymy raz jeszcze!",
       "kr_sha256": "bb64d5745632f10d528337a404d4c87d999ffa86025610880a8e9b83cf7f218c",
-      "en_sha256": "233a6b6a65d064312ee5cd382c6821ec1b4e4534794356b9e86ea4443987b6d5",
-      "origin": "ai"
+      "en_sha256": "233a6b6a65d064312ee5cd382c6821ec1b4e4534794356b9e86ea4443987b6d5"
     },
     "dataList[id=49].teller": {
       "pl": "Don Quixote",
@@ -169,10 +155,9 @@
       "origin": "ai"
     },
     "dataList[id=50].dialog": {
-      "pl": "Prawdziwy bohater musi potrzebnie umieć pokonać trud. Wysmiemy znów przy następnej sposobności!",
+      "pl": "Prawdziwy bohater przezwycięża przeciwności. Następnym razem ruszymy raz jeszcze!",
       "kr_sha256": "bb64d5745632f10d528337a404d4c87d999ffa86025610880a8e9b83cf7f218c",
-      "en_sha256": "233a6b6a65d064312ee5cd382c6821ec1b4e4534794356b9e86ea4443987b6d5",
-      "origin": "ai"
+      "en_sha256": "233a6b6a65d064312ee5cd382c6821ec1b4e4534794356b9e86ea4443987b6d5"
     },
     "dataList[id=50].teller": {
       "pl": "Don Quixote",

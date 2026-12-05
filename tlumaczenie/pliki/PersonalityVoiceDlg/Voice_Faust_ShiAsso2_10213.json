@@ -47,13 +47,13 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_select_10213_1].desc": {
-      "pl": "Podgląd w bitwie 1",
+      "pl": "Wybór w walce 1",
       "kr_sha256": "a5dd5e408559892e8eb804ea2ac27b363b59985bc7405fc2afb4bc5bb4efcfd8",
       "en_sha256": "6cc2a277cff8d5c29f227773858b3d564c2f1fd8e1a17aa463332e103f3b28e5",
       "origin": "ai"
     },
     "dataList[id=battle_select_10213_2].desc": {
-      "pl": "Podgląd w bitwie 2",
+      "pl": "Wybór w walce 2",
       "kr_sha256": "86d4eaf1708d98e8a7630399243c087827a9f7a985b3aca1ab7295a44d323f4f",
       "en_sha256": "f4764ddff3a7762681488ffd6650754484ee8c11d61e08e693321e892ea24150",
       "origin": "ai"

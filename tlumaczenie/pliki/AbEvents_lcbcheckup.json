@@ -1,100 +1,84 @@
 {
   "entries": {
     "dataList[id=97104301].behaveDesc": {
-      "pl": "Kto wystąpi?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "747849da88b23fc19239e83c206593c59597f39f69bce33d749934e0ab42749e",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97104301].failureDesc[#0]": {
-      "pl": "\"Hm, zbyt duże obciążenie dla ciała, co? Chyba to nie był dla ciebie dobry wybór.\"\\n\\nNaukowiec marszczy brew, wyraźnie niezadowolony z wyników.\\n\\n{0} też krzywi minę — lecz głównie z bólu.\\n\\n\"Cóż, może potrzeba ci czasu, by się do tego przyzwyczaić. Weź to ze sobą i spróbuj się oswoić.\"\\n\\n\"Przymierz go parę razy, a jeśli uznasz, że nie do zniesienia, przynieś mi go z powrotem.\"",
+      "pl": "“Hm, obciąża organizm? Może jednak nie pasował.”\n\nBadacz marszczy brwi, najwyraźniej niezadowolony z wyniku.\n\nGrzesznik {0}, który go założył, też ma nietęgą minę, jakby cierpiał.\n\n“Ale jeszcze nic nie wiadomo, więc weź go i spróbuj się przyzwyczaić.”\n\n“Załóż go parę razy, a jak uznasz, że się nie da, przynieś z powrotem.”",
       "kr_sha256": "f3c8108eca3b7aae987fe1728a390c7c11c5c37226ea6539d78ec9397d6aa006",
-      "en_sha256": "d3bfa8c75e00bfdda855435b7f46961c844d646cdd05011e07b452f5e9776be9",
-      "origin": "ai"
+      "en_sha256": "d3bfa8c75e00bfdda855435b7f46961c844d646cdd05011e07b452f5e9776be9"
     },
     "dataList[id=97104301].successDesc[#0]": {
-      "pl": "\"Oho, ciekawa reakcja. Znośna synchronizacja również.\"\\n\\nMoże naukowcowi spodobało się to, co zobaczył?\\n\\nPo skrobaniu swoich obserwacji na rozmaitych kartkach naukowiec wypuścił {0}.\\n\\n{0} zdjął sprzęt i podstawił go naukowcowi do zwrotu, lecz ten odmachał ręką.\\n\\n\"Ten sprzęt chyba pasuje do ciebie idealnie. Zabierz go ze sobą.\"",
+      "pl": "“Oho, taka reakcja? I całkiem niezły stopień synchronizacji.”\n\nCzyżby wynik przypadł mu do gustu?\n\nBadacz wypuścił Grzesznika {0} dopiero po wypełnieniu kilku dokumentów.\n\nGdy Grzesznik {0} chciał oddać sprzęt, badacz machnął ręką.\n\n“Ten sprzęt chyba należy do ciebie. Zabierz go.”",
       "kr_sha256": "23d0d32f6b7a7e6abe4d21d14b17bdf40007ed44a3c25e84db4c699a70261f20",
-      "en_sha256": "5470f2ce7e080a8bd58dd8d7cfd189088c218ff1c4b9f0c91d5143099d30929d",
-      "origin": "ai"
+      "en_sha256": "5470f2ce7e080a8bd58dd8d7cfd189088c218ff1c4b9f0c91d5143099d30929d"
     },
     "dataList[id=97104301].title": {
-      "pl": "To my jesteśmy 'próbkami'.",
+      "pl": "To my jesteśmy próbkami.",
       "kr_sha256": "ae842849f33db17a5bf34ecbac176a31d5084b17ab00b74a26787623377ddd84",
-      "en_sha256": "7a987d78fe0dcc6f619f839bca69ce0c3c6017d049b3b63869f8d289b350d386",
-      "origin": "ai"
+      "en_sha256": "7a987d78fe0dcc6f619f839bca69ce0c3c6017d049b3b63869f8d289b350d386"
     },
     "dataList[id=97104401].behaveDesc": {
-      "pl": "Kto wyjdzie na przód?",
+      "pl": "Który Grzesznik wystąpi?",
       "kr_sha256": "dce66c067ae9647c140df5365d51812dbaedb276bd646a5a7e7d075aa886b76f",
-      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2",
-      "origin": "ai"
+      "en_sha256": "7fb1dd3ff73779a7eb0a19b13664af82085713e07267b88242b475fc548001a2"
     },
     "dataList[id=97104401].failureDesc[#0]": {
-      "pl": "Twarz {0} marszczy się w bruzdy wstrętu, ledwie wziął łyk eliksiru od naukowca.\\n\\nWygląda na to, że {0} czuje się bardzo źle — co gorsza, nie potrafi przestać zwracać na smak.\\n\\n\"Wyniki testu klinicznego chyba są porażką... Przykro mi.\"\\n\\n\"Weź przynajmniej to. To jeden z naszych najnowszych leków.\"",
+      "pl": "Grzesznik {0} wypił tajemniczy lek od badacza i skrzywił się z obrzydzeniem.\n\nGrzesznik {0} mówi, że to straszne paskudztwo, a ciało zrobiło mu się ciężkie - i rzeczywiście wygląda fatalnie.\n\n“Badanie kliniczne chyba się nie powiodło… Przykro mi.”\n\n“To nowy lek, wszedł niedawno. Weź chociaż to.”",
       "kr_sha256": "c8a0746eb3a4c20b8336353f93a3b80feaf7d1f1b85b40e956c54b224278e670",
-      "en_sha256": "d414aaed019b140448f185f40bd6b4189b4fd060ddb31a5aa58e3b99e7badb80",
-      "origin": "ai"
+      "en_sha256": "d414aaed019b140448f185f40bd6b4189b4fd060ddb31a5aa58e3b99e7badb80"
     },
     "dataList[id=97104401].successDesc[#0]": {
-      "pl": "Twarz {0} rozświetla się zaskoczeniem, ledwie wziął łyk eliksiru od naukowca.\\n\\nEliksir zdaje się zdjąć z {0} ogromną część ciężaru — oczy aż lśnią.\\n\\n\"Test kliniczny zakończył się sukcesem. Dzięki za wolontariat.\"\\n\\n\"Proszę, weź to. To jeden z naszych najnowszych leków.\"",
+      "pl": "Grzesznik {0} wypił tajemniczy lek od badacza i wykrzyknął z zachwytem, że jest niesamowity.\n\nGrzesznik {0} mówi, że wzrok mu się wyostrzył, a ciało stało się lekkie - i rzeczywiście wygląda świetnie.\n\n“Badanie kliniczne zakończone sukcesem. Dzięki.”\n\n“To nowy lek, wszedł niedawno. Weź chociaż to.”",
       "kr_sha256": "580528a7d1240ea3b31bec4c5bc4b855c89bdeb2ad46d255616dbffcdcf922d3",
-      "en_sha256": "cd3f77b157560696136e54f995924240de489c6917e0543367c42cd2860c25ba",
-      "origin": "ai"
+      "en_sha256": "cd3f77b157560696136e54f995924240de489c6917e0543367c42cd2860c25ba"
     },
     "dataList[id=97104401].title": {
-      "pl": "Zjedz to.",
+      "pl": "Skosztować.",
       "kr_sha256": "03de2db63d782e91a905d518380a8096d6a342c7315788dc5411a946931997d8",
-      "en_sha256": "b88b907063b6332a658349c619bf94577bf255bd55a4a8331af32aa59167683a",
-      "origin": "ai"
+      "en_sha256": "b88b907063b6332a658349c619bf94577bf255bd55a4a8331af32aa59167683a"
     },
     "dataList[id=97104701].behaveDesc": {
-      "pl": "Kto przyjmie?",
+      "pl": "Który Grzesznik się zgodzi?",
       "kr_sha256": "e9d941b0a400888826d0fdcc7acbeecfdcb8aa9c57dc3000de8d2bbdb089cdf3",
-      "en_sha256": "0e83fb2b1f52f2c7490bbe887d9746c424f4856e38812e6ea21fe1d621a4874b",
-      "origin": "ai"
+      "en_sha256": "0e83fb2b1f52f2c7490bbe887d9746c424f4856e38812e6ea21fe1d621a4874b"
     },
     "dataList[id=97104701].failureDesc[#0]": {
-      "pl": "\"Chyba spróbujcie udawać choć trochę zapału, co?\"\\n\\n\"Cóż, przynajmniej doprowadzimy was do pełni sił. Nie krzywiącie się tak.\"\\n\\nKilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.\\n\\nGdy krótki czas minął, Grzesznicy wrócili do pełni formy.",
+      "pl": "“Nie za bardzo okazujecie, jak bardzo nie chcecie iść?”\n\n“No cóż. Doprowadzimy was do najlepszej formy, więc nie róbcie takich min.”\n\nKilku badaczy obstąpiło Grzeszników i zaczęło ich badać.\n\nPo krótkiej chwili Grzesznicy wrócili do najlepszej formy.",
       "kr_sha256": "c75e9a39370c5c725e53eef9e5463503cc1036f38490d375a2c0282475c9c35f",
-      "en_sha256": "bbd4766bec8378ae539ddce0327d703a1fca9102301f99940eeac73147eb46fa",
-      "origin": "ai"
+      "en_sha256": "bbd4766bec8378ae539ddce0327d703a1fca9102301f99940eeac73147eb46fa"
     },
     "dataList[id=97104701].successDesc[#0]": {
-      "pl": "\"Lubię widzieć należny zapał. Tak... Podoba mi się wasza postawa. Weźcie to ze sobą.\"\\n\\n\"Przyda się w waszych badaniach.\"\\n\\nPo wręczeniu nam sprzętu kilkoro naukowców podeszło do Grzeszników i zaczęło ich przeglądać.\\n\\nGdy krótki czas minął, Grzesznicy wrócili do pełni formy.",
+      "pl": "“Proszę, jaka ochocza zgoda. Cóż… przy takim zapale możecie to zabrać.”\n\n“Przyda się w dalszych badaniach.”\n\nGdy odebraliśmy sprzęt, kilku badaczy obstąpiło Grzeszników i zaczęło ich badać.\n\nPo krótkiej chwili Grzesznicy wrócili do najlepszej formy.",
       "kr_sha256": "749681d86bb38ae9c26b38206713cbfe0048960b24cbd72c219e68e20a9f83b5",
-      "en_sha256": "f2b72858f1ac3ef69f4258dc062daa2b7b28a9965ad83e56a9266722438fc8dc",
-      "origin": "ai"
+      "en_sha256": "f2b72858f1ac3ef69f4258dc062daa2b7b28a9965ad83e56a9266722438fc8dc"
     },
     "dataList[id=97104701].title": {
-      "pl": "Przyjmij i prowadź badania.",
+      "pl": "Zgodzić się na badanie.",
       "kr_sha256": "9006052f729352ba118a2aebd0b4b18ea3f58d2d703e4a3315c33a5adae45d12",
-      "en_sha256": "e58fc4a758b9474a85dd3445d3b4971220d87ab19ac5c0ae11735557ee9c45ed",
-      "origin": "ai"
+      "en_sha256": "e58fc4a758b9474a85dd3445d3b4971220d87ab19ac5c0ae11735557ee9c45ed"
     },
     "dataList[id=97104801].behaveDesc": {
-      "pl": "Komu zlecić poszukiwania?",
+      "pl": "Komu zlecić przeszukanie?",
       "kr_sha256": "731bdb4325f5a6b2b72608c0cd9625aa36fba104bc7c0419a793df9725555bd5",
-      "en_sha256": "cc493d9d1eb0cf785fe591fdc3507b54160b675e7ed7fba952345ae28a1dd57b",
-      "origin": "ai"
+      "en_sha256": "cc493d9d1eb0cf785fe591fdc3507b54160b675e7ed7fba952345ae28a1dd57b"
     },
     "dataList[id=97104801].failureDesc[#0]": {
-      "pl": "Spostrzegłszy coś, {0} wskazał miejsce na ścianie.\\n\\nW szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...\\n\\nNa czubku palców czuję leczone ampułki poplamione krwią.\\n\\nCzy może toczyli się o nią spory?\\n\\nWokół ampułki pełno śladów rozpaczy i śmierci.\\n\\nUżyliśmy ampułki i odeszliśmy, lecz miny Grzeszników nie wyglądają wcale najlepiej.",
+      "pl": "Grzesznik {0} chyba coś znalazł, bo wskazał fragment ściany.\n\nW szczelinie między niezliczonymi literami… gdy ostrożnie wsunąć tam rękę…\n\npalce natrafiają na zakrwawioną ampułkę leczniczą.\n\nCzyżby ktoś się o nią bił?\n\nWokół ampułki pełno śladów rozpaczy i śmierci.\n\nUżyliśmy ampułki i ruszyliśmy dalej, ale Grzesznicy mają nietęgie miny.",
       "kr_sha256": "150750240df8146d54de3d63e71b1e0d330d74b7b54c33c7bfef58f5d8e2f75f",
-      "en_sha256": "499c9b39fe0997ecb15ac94eab332a23a92a92a02bd96063e0f1659ce2c1d6bc",
-      "origin": "ai"
+      "en_sha256": "499c9b39fe0997ecb15ac94eab332a23a92a92a02bd96063e0f1659ce2c1d6bc"
     },
     "dataList[id=97104801].successDesc[#0]": {
-      "pl": "Spostrzegłszy coś, {0} wskazał miejsce na ścianie.\\n\\nW szczelinie między niezliczonymi naskrobanymi literami, gdy ostrożnie wsuwam tam rękę...\\n\\nNa czubku palców czuję kartę, którą ktoś chyba tam schował.\\n\\nPrzyda się może później.",
+      "pl": "Grzesznik {0} chyba coś znalazł, bo wskazał fragment ściany.\n\nW szczelinie między niezliczonymi literami… gdy ostrożnie wsunąć tam rękę…\n\npalce natrafiają na kartę, którą ktoś chyba schował.\n\nPewnie do czegoś się przyda.",
       "kr_sha256": "08722e27aec825d00b39c05adcb54dedfc4d9769a232da4a67d35605b0bfd0ed",
-      "en_sha256": "3c54b9c8afcc4f6fe8e5d38a630640c58cbfcd8a0961fdab1684130ea5d6be49",
-      "origin": "ai"
+      "en_sha256": "3c54b9c8afcc4f6fe8e5d38a630640c58cbfcd8a0961fdab1684130ea5d6be49"
     },
     "dataList[id=97104801].title": {
-      "pl": "Rozglądaj się uważnie.",
+      "pl": "Uważnie się rozejrzeć.",
       "kr_sha256": "4fcbf561eb19bc0172cefc73c0d4d46fa439d09285efd5069ecc412d394aac0f",
-      "en_sha256": "6ef6e2da4ecbe59b00fef01a2b743f6df0a7604373312562f3a7defe779aad02",
-      "origin": "ai"
+      "en_sha256": "6ef6e2da4ecbe59b00fef01a2b743f6df0a7604373312562f3a7defe779aad02"
     }
   }
 }

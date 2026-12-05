@@ -7,25 +7,25 @@
       "origin": "ai"
     },
     "dataList[id=Burst].name": {
-      "pl": "Rozdarcie",
+      "pl": "Rozerwanie",
       "kr_sha256": "ac357921c019ff11e7b60482d18a11b05ab4d836cff3ffb869e35519d3dbc388",
       "en_sha256": "45ab2e3f28dc2a998a91a20f134145ba90d81ff41568475d64ead25238e24d00",
       "origin": "ai"
     },
     "dataList[id=Charge].name": {
-      "pl": "Ładowanie",
+      "pl": "Ładunek",
       "kr_sha256": "01de6fca3ec9d54ab901f983b4c115125301648cb571f70cfe5074dde2b26b86",
       "en_sha256": "ff9f88ce353a222860a9f826971a2b2ee3da6b06c696d67537285890506d4bda",
       "origin": "ai"
     },
     "dataList[id=Combustion].name": {
-      "pl": "Podpalenie",
+      "pl": "Oparzenie",
       "kr_sha256": "447e879f7338c52cbc36bc8d47299a77648c96ab56e3168542b9a9044db1a2fd",
       "en_sha256": "926c5b4314047434601585221956407b3818b5f1cda70febda6e25d04f204e4c",
       "origin": "ai"
     },
     "dataList[id=Hit].name": {
-      "pl": "Obuch",
+      "pl": "Uderzenie",
       "kr_sha256": "035fbb69e1bf87792f1669179d16a1f7e2fc31c409d37ea6e2fee70b1028e877",
       "en_sha256": "b0a4414c4c0f6056f6a14531145966e40c2daea00a867f264e95d5d1bca59c5f",
       "origin": "ai"
@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=Penetrate].name": {
-      "pl": "Kłucie",
+      "pl": "Przebicie",
       "kr_sha256": "b1b6f9c01d5e9586d24aaadeb92a48f8ac9750a938cc88cf6ec6aa238d3e1cba",
       "en_sha256": "712c62949e028a91e3967aa595c3fde29a772118d0e0fa5952f90b9bbf40f9fa",
       "origin": "ai"
@@ -67,7 +67,7 @@
       "origin": "ai"
     },
     "dataList[id=Vibration].name": {
-      "pl": "Wstrząs",
+      "pl": "Drżenie",
       "kr_sha256": "8b4519476f7d39b6e3aaa6029c2e06dd7d35b17040ccca042f3c224a3f34464e",
       "en_sha256": "12b9e407bcba8980b6146c295ae39a3718b8b618ed7445ba1ccab22071c1cd04",
       "origin": "ai"

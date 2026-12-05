@@ -67,13 +67,13 @@
       "origin": "ai"
     },
     "dataList[id=mission_condition_ui_group_4].content": {
-      "pl": "Kopalnia Nici",
+      "pl": "Loch Wydobywczy nici",
       "kr_sha256": "37ab84558f4a35c5487accaeb18d363ffa0eb329f51ea0636345980d7e9c1f63",
       "en_sha256": "536c4988ff58ed14e9bfdb9cb7398d1cde0c0961a9d339f63531c7807e8b74ea",
       "origin": "ai"
     },
     "dataList[id=mission_condition_ui_group_6].content": {
-      "pl": "Lustrzane Lochy",
+      "pl": "Lochy Lustra",
       "kr_sha256": "2317f4133280cdc740348b484a5e263c6c1757d20935498dd9fa7d6a05f418b5",
       "en_sha256": "dd7904caf7cf61e1dc057e8045891dd1053d74f3161e6f9ea34a09c3a0e4128d",
       "origin": "ai"
@@ -109,25 +109,25 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_103004001].content": {
-      "pl": "Ukończ {0} Węzłów Lustrzanych Loch (węzły walki)",
+      "pl": "Ukończ {0} Węzłów Lochów Lustra (węzły walki)",
       "kr_sha256": "80850d161ad0e53c63f20059b20433ee2edc991863ee38da38b907d7eb7a3085",
       "en_sha256": "5b71082f4b86a70c970fc9ff02dac1417d36de06d74de6c9a835caf781c2d4a6",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_103004002].content": {
-      "pl": "Ukończ Lustrzane Lochy (poziom Normalny lub wyższy), osiągnąwszy piętro {0}",
+      "pl": "Ukończ Lochy Lustra (poziom Normalny lub wyższy), osiągnąwszy piętro {0}",
       "kr_sha256": "3da191ca7f4c123ed068422d21829cdaeed55dba1849116a7aa321f6c075adc8",
       "en_sha256": "091f523d77230285733c90a878d47d8d1c56e4a970e0bbd855bed30b97b86549",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_103004003].content": {
-      "pl": "Ukończ Lustrzane Lochy (poziom Normalny lub wyższy), osiągnąwszy piętro {0}",
+      "pl": "Ukończ Lochy Lustra (poziom Normalny lub wyższy), osiągnąwszy piętro {0}",
       "kr_sha256": "3da191ca7f4c123ed068422d21829cdaeed55dba1849116a7aa321f6c075adc8",
       "en_sha256": "091f523d77230285733c90a878d47d8d1c56e4a970e0bbd855bed30b97b86549",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_103004004].content": {
-      "pl": "Ukończ Lustrzane Lochy (poziom Normalny lub wyższy) {0} razy\n(Trzeba pokonać bossa ostatniego piętra)",
+      "pl": "Ukończ Lochy Lustra (poziom Normalny lub wyższy) {0} razy\n(Trzeba pokonać bossa ostatniego piętra)",
       "kr_sha256": "4864874aa3e3794e035305003de38ad417b64d3ef045c7de4bfceb87e5306165",
       "en_sha256": "4561851c9f89522cc6b1e68d0c5e9ce92e007d14a8d0663d37fdb7ca9906be1e",
       "origin": "ai"
@@ -151,7 +151,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_103005004].content": {
-      "pl": "Podnieś {0} dowolnych E.G.O do Stopnia Splotu Nici {1}",
+      "pl": "Podnieś {0} dowolnych E.G.O do Stopnia Interpretacji Anomalii {1}",
       "kr_sha256": "763582c4f177de18c1d60e745deb6c3af2297836d865656ad5c468146494cdb3",
       "en_sha256": "53af4dbb438055ffb04db6907e8ea05739b2adbf387c4bc2cbf92608ab65b453",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=returning_user_attendance_check_title].content": {
-      "pl": "Lista obecności dla powracającego Menedżera",
+      "pl": "Lista obecności dla powracającego Kierownika",
       "kr_sha256": "9ec5ceb4db9ee1c55ba59c0351f1ff60f0048760ce0762c616b9bdc0d5485136",
       "en_sha256": "2fa9d124be2b64d55fd097928511d2d51f2309503d8eea595bf24ad410eb45f5",
       "origin": "ai"
@@ -235,13 +235,13 @@
       "origin": "ai"
     },
     "dataList[id=warning_about_change_season_item].content": {
-      "pl": "Po rozpoczęciu nowego sezonu tylko połowa zapasu „Odłamków wyłącznie na Synchronizację i Splot Nici Sezonu 4” zostanie przeniesiona do nadchodzącego sezonu.\nOdebrać mimo to?",
+      "pl": "Po rozpoczęciu nowego sezonu tylko połowa zapasu „Odłamków wyłącznie na Synchronizację i Interpretacja Anomalii Sezonu 4” zostanie przeniesiona do nadchodzącego sezonu.\nOdebrać mimo to?",
       "kr_sha256": "dcc78705d4b9f9d8df9fc25acacb291615a3dd8290233e8d3efb116239dd837b",
       "en_sha256": "71010ba6b0b2b4e891b44403f3679b6f8afca6293e55ee4df66cadbe0042d03b",
       "origin": "ai"
     },
     "dataList[id=welcome_returing_user_desc].content": {
-      "pl": "Witamy z powrotem w biurze, Panie Menedżerze.",
+      "pl": "Witamy z powrotem w biurze, Panie Kierowniku.",
       "kr_sha256": "ea8aa40c8df09f001147ffe4372ab2abec5ee3a305d4d7e79c3ba76d98945240",
       "en_sha256": "5080144d9b22e4ef3e1c751902658af6c3c579d9ad227d34e14abbbb72bedc81",
       "origin": "ai"
@@ -253,7 +253,7 @@
       "origin": "ai"
     },
     "dataList[id=welcome_returning_user].content": {
-      "pl": "Witamy z powrotem w biurze, Panie Menedżerze!",
+      "pl": "Witamy z powrotem w biurze, Panie Kierowniku!",
       "kr_sha256": "3ce6233211e5bb22a0d7cf6ee62f9ca58d514882de0e454d321aa2d1ba42f88c",
       "en_sha256": "11986487093196d9f39b3b221fe84b227313198b5b987caf614cec0a1c68576a",
       "origin": "ai"

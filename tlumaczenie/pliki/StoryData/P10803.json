@@ -11,7 +11,7 @@
       "en_sha256": "c275008dd70c45736a9e069da11cd9e76b772010bd2745938d36ca2f20364b92"
     },
     "dataList[id=11].content": {
-      "pl": "Dziecko, poowijane bandażami tu i ówdzie, brało właśnie takie zlecenia na ochotnika.",
+      "pl": "Ishmael, poowijana bandażami tu i ówdzie, brała właśnie takie zlecenia na ochotnika.",
       "kr_sha256": "fdf2d5de02c96e13a70df73fb081bd178ba0642d71564595f2fdbe395e839e95",
       "en_sha256": "56d0ea6598cd8ef0422bf7c5b637a18ea7ad077af75034bb669ea6e779fd0db5"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "25a4e3c05452f7b48eedbb9992bf19498128c9a6109984a6f2d0910ef43e04a5"
     },
     "dataList[id=17].content": {
-      "pl": "Był to krzyk, jakiego dziecko nigdy jeszcze nie słyszało u swojej dyrektorki: pełen szczerego gniewu.",
+      "pl": "Był to krzyk, jakiego Ishmael nigdy jeszcze nie słyszała u swojej dyrektorki: pełen szczerego gniewu.",
       "kr_sha256": "71585d39388f25fc737ea5e217936a11250859fd9e0669c9b2e8fb05e4dfb451",
       "en_sha256": "c4c331ff625261e645584e9c8bfbd8c701891130ca1ad3b26d146fa45ee5a477"
     },
@@ -51,12 +51,12 @@
       "en_sha256": "13aebb8f2b9de9e11a5690233af1c42ac1e6e1a762491f791b9a04c2787dd5d6"
     },
     "dataList[id=19].content": {
-      "pl": "Dziecko wstrzymało oddech i przyłożyło ucho do drzwi gabinetu dyrektorki. Teraz słyszało rozmowę jeszcze wyraźniej.",
+      "pl": "Ishmael wstrzymała oddech i przyłożyła ucho do drzwi gabinetu dyrektorki. Teraz słyszała rozmowę jeszcze wyraźniej.",
       "kr_sha256": "9814045720e0db76dc35ef40c769a6415608a7e4ba055e9c44a3525bb1a0d606",
       "en_sha256": "444dc43681b1fe26e95b28f946fddefad5adfa77e3efac2bb7dbf41fe52680f7"
     },
     "dataList[id=1].content": {
-      "pl": "Dziecko zagryzało wargi i mamrotało pod nosem.",
+      "pl": "Ishmael zagryzała wargi i mamrotała pod nosem.",
       "kr_sha256": "02f1db0624bcb574636ddb247e3b8101893867b0e6293f4b8c28d2fe4b70cc6f",
       "en_sha256": "6f8cd8421d3cf277179064787d164d6ce31e003c61e095bd22a0260251ca171d"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
     },
     "dataList[id=22].content": {
-      "pl": "Rozdrażnienie dziecka szybko ustąpiło zamyśleniu.",
+      "pl": "Rozdrażnienie Ishmael szybko ustąpiło zamyśleniu.",
       "kr_sha256": "a201f905f78ecbdd3c92e48a91a6141e0676811c2efa270041b91741850fe840",
       "en_sha256": "050884c7ccd9b14dd2cd17b63adf2fd53d4d4b6f5e7569410f812e822a808dbe"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "b0379ca700c90908ee82835102ec9d29ad41b0c275a28ce8f3805832614fb9f5"
     },
     "dataList[id=25].content": {
-      "pl": "Z takimi myślami dziecko…",
+      "pl": "Z takimi myślami Ishmael…",
       "kr_sha256": "bf9e70eb7a21be468f8fa185b1afcd553c623b47d7817ffdd2196ff478a603ec",
       "en_sha256": "3f4ea634b6e092c229df303bf31c37eb1a4e0904e39d4a642030efd7067e906c"
     },
@@ -96,12 +96,12 @@
       "en_sha256": "100bb55e178cf8579e464bf55f17bed108dd67481577ca5016cf002dd1e00056"
     },
     "dataList[id=27].content": {
-      "pl": "…tylko ciężko westchnęło.",
+      "pl": "…tylko ciężko westchnęła.",
       "kr_sha256": "a60e0955940d2b97c440263f923f12ef53dd54788003640494980669d97c7c55",
       "en_sha256": "d533f7ab7575c477219dd2c49d8778d0d42bce5e3e49241eb2905c7b70431b3c"
     },
     "dataList[id=2].content": {
-      "pl": "Prawdę mówiąc, w sercu dziecka od dawna wzbierała frustracja.",
+      "pl": "Prawdę mówiąc, w jej sercu od dawna wzbierała frustracja.",
       "kr_sha256": "efb8912ac4daaf040a180fbdc29bcc67ad85acc5bb8a5982287ea3a7938fecb6",
       "en_sha256": "ea8a382f3fc86ef8153b3cdfbec96b31ea85c1c1d901fbf04f849db7dd4cfa07"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "90cff8da2d996e0f91b2ca97b5f03faf95f8870bf7ca18f0691b989b083704a1"
     },
     "dataList[id=5].content": {
-      "pl": "Poprawiając bandaż na świeżo otwartej ranie, dziecko cicho jęknęło. Choć pewnie nie tylko z tego powodu.",
+      "pl": "Poprawiając bandaż na świeżo otwartej ranie, Ishmael cicho jęknęła. Choć pewnie nie tylko z tego powodu.",
       "kr_sha256": "ec22e7bd869bf4b0e8687cba4a0b7c81f01bef07dc0167f6f246b66731160946",
       "en_sha256": "d5a93afc17bb8480aabe5cec0bc99565685ed3c141ba91cac76c5e9637875674"
     },

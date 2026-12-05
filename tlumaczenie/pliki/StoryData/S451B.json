@@ -1,0 +1,79 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Po walce przyjrzałem im się dokładniej i zobaczyłem, że z oczu sączy im się płyn znajomej barwy.",
+      "kr_sha256": "9d9890a4a8bb8ae1b5baac63e81252aa93e7fc936a755beaa00370df3a1df608",
+      "en_sha256": "0bc0ccd6c5a433c7cf3c52316415036e6f3595c6145fc13ce63a1d2fc2ae3250"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ma pan na myśli więź?",
+      "kr_sha256": "c49ad6c27de742125a0a2cbf3bda6114e6723bd25a8ba95bb7a670eeba8d2ab6",
+      "en_sha256": "e06d18e682fd80d62d37e5baa48814582b8e24023dba4ca1355dc2b4ea27d5e1"
+    },
+    "dataList[id=11].content": {
+      "pl": "Tak… to był jeden z jej skutków, prawda?",
+      "kr_sha256": "90d602cca727b626254064a1d34759294b02c170c41f16f52a9c40cb20c82eb5",
+      "en_sha256": "2082025b6d3ea6d4924bf39d4320372f5ea517a65c4b525e220f976fbc742ee7"
+    },
+    "dataList[id=12].content": {
+      "pl": "To co się stanie, jeśli ktoś taki jak pan Dongrang dotrze do Głębi Jaźni?",
+      "kr_sha256": "2d8b3f6e485263e3306f707a494452eb3bbf2b834d6ffc3f09030cb9a3b7f7f3",
+      "en_sha256": "604344882ce067c8ec3ad5f1085b6adeff62e54508fc1d97751fc7539f2b0679"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ależ to właśnie pójdziemy sprawdzić!",
+      "kr_sha256": "374d83360cc7c9910ccdf0735a9a628ea48c2e6cf271f51f713ff2ce4dee359e",
+      "en_sha256": "e11f9d3c5e37890580229274b50eba39b629f20adda4340dfc7ad44f2738dc97"
+    },
+    "dataList[id=14].content": {
+      "pl": "Wpierw rozprawmyż się z tamtymi!",
+      "kr_sha256": "ea86c9bf4e6c149aa34af624f9fdc6d6cb6450be49f0ff7339d71760a75725d4",
+      "en_sha256": "5976af73f21ebeceaae170dc042c067ad38ffb705f686bd9d598be92d9386c15"
+    },
+    "dataList[id=1].content": {
+      "pl": "Uuu… aaa-yyy…",
+      "kr_sha256": "97701b85903454d2aee827acf7f7f168fe48cf499b6424657d620b697f53ad29",
+      "en_sha256": "af0454e31a2fce2734d5fab5bc2991cfdcb95b4d83b052cc88f54ef6ede0fbc4"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dante, czuje pan w pobliżu Złotą Gałąź?",
+      "kr_sha256": "a551ddb2317a83671432bf8e9bda9a736fcfadc9ebf287e3eca34d641ddef75f",
+      "en_sha256": "6fb48554ecbbc0177609659da152d3ce6380e05154f9d5d55774900a321b7ad4"
+    },
+    "dataList[id=3].content": {
+      "pl": "Złota Gałąź tkwiła w ciele owej Dongbaek, ale…",
+      "kr_sha256": "6880cbde23c4b95f8c49b2c9df4884230e5584c8cf8a3445dd6ce1eb9439dc9e",
+      "en_sha256": "d5ee104c2bd7e4dbb9513438c79050c1ce73620b9ebab479bbd179387f3e36c8"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Pewnie przez to, że przestrzeń się zmieniła… nigdzie nie widać zwłok.>",
+      "kr_sha256": "bc0b8a81180dfe665978f4df9bce7c92409749ef74a723e0de15f780fdd3d3bc",
+      "en_sha256": "974b4c62f0fde982944517ad70c0be153927c851117ca1db45c044bed40cca69"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Ale na pewno są niedaleko. Czuję to…>",
+      "kr_sha256": "9cd4134e585f1ff0d77666be105f88bfd232279034d46f0401e76dd1e98729ca",
+      "en_sha256": "f80223f65dac6376860682072c3b4c56f83f16648d2eebee6d806713831e440a"
+    },
+    "dataList[id=6].content": {
+      "pl": "A, pana Dongranga też nie widać.",
+      "kr_sha256": "604d5e58537af28c6e3017718f5ed24c5ce1e4041ee0596fb1c99a3218a4342c",
+      "en_sha256": "133226851034b9f6931625ef212b518e69d67dff67e1e9a8ba2c4d508d54dbde"
+    },
+    "dataList[id=7].content": {
+      "pl": "Najpewniej jest tam, gdzie martwa Dongbaek.",
+      "kr_sha256": "ebc09188d3394c51bf03144e0836895f48ad05464c623daa833b3839b9b6ad22",
+      "en_sha256": "e9696256f0b3c23be25c662abe119342d0df06fd6ace362a35316cdaa6376687"
+    },
+    "dataList[id=8].content": {
+      "pl": "Do tej pory my… doświadczaliśmy Głębi Jaźni wszyscy naraz. Pewnie dzięki tej… zażyłości z panem Dantem, czy jak to nazwać…?",
+      "kr_sha256": "6fc8bdb115b1c797e6af47518b285bb38e9edc6ab4ff55653984728ce63c239e",
+      "en_sha256": "ffb2eb52efa19fba213f1dcb5e147dfe327da7e79435c80d75f69ad3a190b0b7"
+    },
+    "dataList[id=9].content": {
+      "pl": "Co ty za bzdury gadasz. Zażyłość?",
+      "kr_sha256": "ae7e40d1bb73c2fce879cab402d5391aa083f7442bf5f496e42ac23596c08e62",
+      "en_sha256": "85c68ba988ba4e30c2164d11a4f745c8d077b44ba2349753915a77cfbe270729"
+    }
+  }
+}

@@ -2,9 +2,9 @@
 
 > **Uwaga dla czytelnika:** teksty w wersji polskiej; sceny Historii Tożsamości z `StoryData/` (Teatr Opowieści), kolejność wg numeru Identity. Historie bez przekładu pozostają w oryginale (angielskim).
 
-## Agent porządkowy 2. poziomu W Corp.: historia Faust — W Corp. L2 Agentka Oczyszczania
+## Agent porządkowy 2. poziomu W Corp.: historia Faust
 
-**Faust** (*W Corp. Cleanup Agent*): [22:32:40] [Warp, czyli podróż międzywymiarowa…]
+**Faust** (*Agent porządkowy W Corp.*): [22:32:40] [Warp, czyli podróż międzywymiarowa…]
 **Faust:** [23:02:11] […Godzina 23:02, mówi Faust… Ciąg dalszy nagrania nr 16.]
 **Faust:** [23:02:15] [W praktyce Osobliwość W Corp. jest uwikłana w gąszcz wyrachowanych interesów.]
 **Faust:** [23:02:33] [Tanio kupiono Osobliwość firmy, której nie udało się zostać Skrzydłem, i po prostu wrzucono pociągi w ‘wymiar’, w którym ustalono jedynie cel podróży.]
@@ -22,14 +22,14 @@
 
 ## Ocalała pracownica Lobotomy Corporation: historia Faust
 
-Dziecku nie zostało nic. Za to straconych rzeczy miało aż nadto.
+Faust nie zostało nic. Za to straconych rzeczy miała aż nadto.
 Utracone prawe oko, utraceni koledzy, utracona praca, utracone zaufanie. I niezliczone inne straty, które krążyły jej po głowie.
-**Faust** (*Lobotomy Corp. Remnant*): Zadanie wykonane. Wracam.
-Po tym krótkim meldunku dziecko wsunęło nadajnik do kieszeni.
-Świat, na który dziecko spoglądało jednym okiem…
+**Faust** (*Ocalała pracownica Lobotomy Corporation*): Zadanie wykonane. Wracam.
+Po tym krótkim meldunku Faust wsunęła nadajnik do kieszeni.
+Świat, na który spoglądała jednym okiem…
 …to były tylko zwłoki kogoś przeciętego na pół, zimny bruk Zaułków Miasta i dawno nienaprawiana niebieska lampa, mrugająca bez końca.
 **Faust:** Wiesz może?
-Dziecko zadało pytanie komuś, kto nie mógł odpowiedzieć.
+Faust zadała pytanie komuś, kto nie mógł odpowiedzieć.
 Nie czeka jednak na odpowiedź i mówi dalej.
 **Faust:** Kiedyż wreszcie Faust zostanie doceniona?
 Nikt nie słucha tego wyschniętego głosu. Nawet zwykły robak.
@@ -38,23 +38,23 @@ Jeśli czegoś nie straciła, to faktu, że pracowała w dawnym L Corp.… Tak, 
 **Faust:** Czy był jakiś powód, dla którego musiałam wyjść żywa z tego piekła na ziemi?
 **Faust:** Czy jest gdzieś miejsce, które mnie potrzebuje?
 **Faust:** Czy w tym zasypanym miejscu przeżył ktoś jeszcze? Czym były te białe noce i czarne jak smoła dni?
-Dziecko cicho westchnęło,
+Faust cicho westchnęła,
 **Faust:** Faust nie może wiedzieć niczego.
 Westchnienie nie wypełniło nawet kąta zaułka. Rozproszyło się i znikło.
 
-## Dzierżąca: historia Faust — Ta, Która Ściska
+## Dzierżąca: historia Faust
 
-Dziecko już trzeci dzień nie ruszało się z miejsca.
+Faust już trzeci dzień nie ruszała się z miejsca.
 Jakby monitor przed nią wchłonął wszystkie bodźce, a z nimi głód i senność.
-Dziecko zdaje się nie czuć zupełnie nic.
-**Faust** (*The One Who Grips*): Tak… właśnie tak… i wciąż więcej…
+Zdaje się nie czuć zupełnie nic.
+**Faust** (*Dzierżąca*): Tak… właśnie tak… i wciąż więcej…
 W pomieszczeniu nie słychać nic poza wybuchającym co jakiś czas upiornym chichotem, szeptanym mamrotaniem, stukotem klawiszy i klikaniem myszy.
 **Faust:** Mmm! Tylu ich drukuje protezy… Ohyda! Obrzydliwość!
-W komputerze przed dzieckiem tkwił nośnik danych, zdobyty nie wiadomo skąd.
+W komputerze przed nią tkwił nośnik danych, zdobyty nie wiadomo skąd.
 Drobne świecące litery układały się w słowo “Emil”. To pewnie ten klucz, który podobno dostała od Sinclaira.
 **Faust:** Sinclair… Sinclair…! Doprawdy, cóż za wspaniały człowiek… z pana!
 **Faust:** Khe, przecież całe to miasteczko to jedno gniazdo herezji…! Życie w takim miejscu musiało być dla pana bardzo przykre, Sinclairze!
-W głowie dziecka myśli wirują jak szalone.
+W jej głowie myśli wirują jak szalone.
 **Faust:** Jak oczyścić te nieczyste istoty?
 **Faust:** Nie, zastanówmy się spokojnie.
 **Faust:** Przecież w cielskach heretyków kryje się coś najczystszego, prawda?
@@ -65,9 +65,9 @@ W głowie dziecka myśli wirują jak szalone.
 **Faust:** Tak nie może być. Żal tego, co czyste. Sama ta sprzeczność jest odrażająca!
 **Faust:** Trzeba będzie rozedrzeć im łby, żeby nieczystość została tam, gdzie jej miejsce.
 **Faust:** Dobrze… Dobrze!
-Skończywszy wreszcie rozmyślać, dziecko wstało z krzesła i chwyciło wielki gwóźdź.
+Skończywszy wreszcie rozmyślać, Faust wstała z krzesła i chwyciła wielki gwóźdź.
 **Faust:** Hu, hu… Jest pan moim bohaterem, Sinclairze.
-Drugą ręką rozkładało przy tym mapę poplamioną krwią i smarem.
+Drugą ręką rozkładała przy tym mapę poplamioną krwią i smarem.
 **Faust:** Zupełnie jak odbicie w szybie, które widziałam w laboratorium tamtej firmy!
 **Faust:** Ten słuszny, płomienny gniew na plugastwo, który pan na chwilę zdradził… Wystarczyło go lekko trącić, a podarował mi pan ten skarb.
 Chrup. Zębami ściągnęła skuwkę czerwonego pisaka i ją wypluła. Wyglądała, jakby już coś w nią wstąpiło.
@@ -75,162 +75,162 @@ Chrup. Zębami ściągnęła skuwkę czerwonego pisaka i ją wypluła. Wygląda�
 **Faust:** Pan na pewno szybko zrozumie! Przyszłość, w której razem będziemy sądzić heretyków… jest już przesądzona!
 **Faust:** Do rychłego zobaczenia, Sinclairze.
 Płochy śmiech, obsesyjne gesty.
-Dziecko zanosiło się śmiechem…
-…i w kółko obrysowywało na mapie miejsce podpisane ‘Miasteczko Calw’.
+Faust zanosiła się śmiechem…
+…i w kółko obrysowywała na mapie miejsce podpisane ‘Miasteczko Calw’.
 **Faust:** Ramię w ramię będziemy oczyszczać to, co plugawe…
 Miasteczko na mapie barwiło się czerwienią, coraz głębszą i głębszą.
 Jakby zapowiadało, czym wkrótce się stanie.
 
-## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust — Południowe Stowarzyszenie Zwei Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust
 
-**Faust** (*Zwei Section 4*): ...Yes, I have visual confirmation.
-**Faust:** Reporting: Gregor on proximity protection has successfully neutralized the hostiles.
-The child was busy communicating with someone else on the line.
-She did not forget to diligently observe her surroundings while doing so, of course.
-**Faust:** Relaying to Rodion and Heathcliff. Reporting in a situation from proximity protection. Please continue to be on guard for hostile reinforcements.
-**Rodion** (*Zwei Section 5*): This is appointed-persons protection. Acknowledged~
-**Rodion:** Ugh, hey! Don't eat all the donuts, leave some for me!
-**Faust:** ...If you need extra provisions, you may report the costs as additional expenses.
-**Rodion:** Ooh! You serious? Gotcha~ Signing off!
-**Faust:** …….
-**Ishmael** (*Zwei Section 4*): Did you just sigh, Faust?
-**Faust:** No. Faust merely exhaled more forcefully for a moment.
-**Ishmael:** I'm not saying that there's anything wrong with that, it's just... it's been a while since you've shown a genuine reaction to anything.
-The other child snickered before producing a notepad.
-**Faust:** ...There is no need to record something like this, Ishmael.
-**Ishmael:** It's our job to observe and record every event during a territory protection contract, isn't it?
-**Faust:** I am not some observation target.
-**Ishmael:** Hey, Don Quixote is on the move.
-**Faust:** ...Hm.
-While the other child scribbled in her notepad, this child breathed warily and began to fiddle with the panel in her hands.
-**Faust:** To Sinclair. Have you noticed any suspicious individuals entering the territory?
-**Sinclair** (*Zwei Section 6*): Uh... That's uh...
-**Faust:** Don Quixote is advancing... somewhere.
-**Sinclair:** T–that's, uh, she thought some people were tailing our client, so she said we should follow them.
-**Sinclair:** And I... agree with her. We're the Zwei, our client's shield.
-**Faust:** The client has already made contact with the hostiles. They appear to be forces from outside the territory...
-**Ishmael:** Oh, someone's moving in on Don Quixote's position.
-**Faust:** ...Sinclair, immediately move to Don Quixote's position and provide support. Section 6, follow the plan and focus on neutralizing any and all external forces.
-**Sinclair:** Ah! That fast... Roger that!
-**Ishmael:** ...This turned out to be a pretty big operation, huh?
-**Faust:** While a joint operation isn't strictly uncommon, it's not quotidian, either.
-**Faust:** If sections 4, 5, and 6 are all being deployed at once, it is most likely because there will be a conflict of an equivalent scale.
-**Faust:** For example...
-**Ishmael:** Huh, speak of the devil.
-**Faust:** Indeed. Such occurrences would warrant it.
-What could the two children have seen?
-It must be the horde of hostile forces ganging up on the customer, or "client" as they call them.
-**Faust:** I have visual confirmation of overwhelming hostile forces converging in the area. Faust, commencing on-the-ground protection.
-**Faust:** Understood. Please direct further reports to Ishmael's side.
-Disconnecting from the comms, the child threw on the Zwei's coat.
-When she arrived, every corner of the alleyway was already filled with enemies.
-*Beep*
-**Shady Dealer** (*???*): Are you... from the Zwei?
-**Faust:** Correct. We are the shield of our client.
-**Shady Dealer:** Where the hell are you Zwei bastards even coming from... Mess 'er up!
-The child took up her Zweihänder handily, as though it was an extension of her arm...
-**Faust:** Faust, moving to protect.
-...and muttered impassively before charging forward.
+**Faust** (*Sekcja 4 Stowarzyszenia Zwei*): …Tak, potwierdzam.
+**Faust:** Melduję: pan Gregor z ochrony osobistej skutecznie rozbił siły wroga.
+Faust najwyraźniej z kimś pospiesznie rozmawiała.
+A przy tym nie zapominała co chwila rozglądać się wokół.
+**Faust:** Rodion, panie Heathcliff, przekazuję: zdarzenie przy ochronie osobistej. Proszę dalej śledzić, czy nie nadciągają posiłki wroga.
+**Rodion** (*Sekcja 5 Stowarzyszenia Zwei*): Ochrona osób wyznaczonych, przyjęłam~
+**Rodion:** Ej, chwila! Zostaw mi pączka!
+**Faust:** …Jeśli potrzebny jest dodatkowy posiłek, można go wpisać w koszty.
+**Rodion:** O! Serio? Dobra~ Rozłączam się!
+**Faust:** …
+**Ishmael** (*Sekcja 4 Stowarzyszenia Zwei*): Westchnęłaś właśnie, Faust?
+**Faust:** Nie. Faust po prostu na chwilę odetchnęła mocniej.
+**Ishmael:** Nie mam nic do zarzucenia… Po prostu dawno nie widziałam, żebyś na cokolwiek zareagowała.
+Ishmael, która stała obok, zachichotała cicho i wyjęła notes.
+**Faust:** …Chyba nie trzeba zapisywać nawet czegoś takiego, pani Ishmael.
+**Ishmael:** A czy to nie nasza robota: obserwować i zapisywać wszystko, co się dzieje podczas ochrony terenu?
+**Faust:** Ja nie jestem obiektem obserwacji…
+**Ishmael:** O, Don Quixote się rusza.
+**Faust:** …Hm.
+Kiedy Ishmael gryzmoliła w notesie, Faust odetchnęła podejrzliwie i od razu zaczęła manipulować przy trzymanym w ręku terminalu.
+**Faust:** Panie Sinclairze, czy wśród osób wchodzących na teren z zewnątrz był ktoś podejrzany?
+**Sinclair** (*Sekcja 6 Stowarzyszenia Zwei*): Eee… no bo.
+**Faust:** Pani Don Quixote dokądś się przemieszcza, jak widzę.
+**Sinclair:** N-no bo… Powiedziała, że chyba widzi ludzi, którzy śledzą klienta, i że trzeba za nimi iść.
+**Sinclair:** I ja… też uważam, że tak będzie lepiej. Zwei to przecież… tarcza klienta.
+**Faust:** Klient już natknął się na siły wroga. Ci, o których pan mówi, kwalifikują się jako zewnętrzne siły wroga…
+**Ishmael:** O, ktoś się przyczepił do Don Quixote.
+**Faust:** …Panie Sinclairze, proszę szybko dołączyć do pani Don Quixote i wesprzeć ją w walce. Jak mówiłam, Sekcja 6 ma się skupić na obezwładnianiu osób z zewnątrz.
+**Sinclair:** Ojej, już… Tak jest! Przyjąłem!
+**Ishmael:** …Ta robota jest większa, niż myślałam.
+**Faust:** Wspólne operacje nie są aż tak rzadkie, ale nie są też codziennością.
+**Faust:** Skoro rzucono do akcji wszystkie trzy Sekcje, 4, 5 i 6, to pewnie dlatego, że może się wydarzyć coś na tę miarę.
+**Faust:** Na przykład…
+**Ishmael:** Ha, o wilku mowa.
+**Faust:** Tak. Na przykład coś takiego.
+Co takiego zobaczyły obie?
+Pewnie… całe mnóstwo sił wroga, które oblazły klienta, czy też, jak go nazywają, zleceniodawcę.
+**Faust:** Potwierdzam nadmierny przyrost sił wroga. Od tej chwili Faust przechodzi do ochrony bezpośredniej.
+**Faust:** Tak, dalsze meldunki proszę kierować do pani Ishmael.
+Faust się rozłączyła i narzuciła na siebie płaszcz Zwei.
+Dotarła do zaułka, w którym roiło się już od wrogów.
+Pip.
+**Podejrzany handlarz** (*???*): Ty… jesteś z Zwei?
+**Faust:** Tak. Jesteśmy tarczą klienta.
+**Podejrzany handlarz:** Ale się was namnożyło… Rozwalić ją!
+Faust wprawnym ruchem chwyciła Zweihänder…
+**Faust:** Faust rozpoczyna zadanie ochrony.
+…i rzuciwszy sucho te słowa, jakby to była błahostka, ruszyła biegiem.
 
-## Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust — Południowe Stowarzyszenie Seven Sekcja 4
+## Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust
 
-**Faust** (*Seven Section 4*): I apologize for the long wait. Faust will take your orders now.
-The child calmly walks up to a table in a cramped, bustling cafeteria and begins to speak.
-**Faust:** Milk tea, I see. Would Ceylon leaves be to your liking? The tea will be boiled to 94 degrees Celsius unless special requests are made.
-The child's quiet voice slowly begins to accelerate, her rather sizeable pair of glasses rattling with every word.
-**Faust:** One teaspoon of sugar, noted. Would you like to receive your first cup already filled? Depending on your preference, we can also provide a cup without emptying the warming waters.
-Loud clickity—clack of typewriters gets dangerously close to drowning out her voice, but the Child raises her voice in response. The entire time, she does not slow down, not one bit.
-Instead, she stops dead in her tracks.
-Brought to complete, frozen stillness by a single sentence the guest uttered.
-**Faust:** ... May I inquire what your intentions for ordering a milk pitcher might be?
-**Faust:** If you prefer your tea with a higher milk content than our standards, we can accommodate it to your liking. However, we do not recommend adding more milk after the tea is poured.
-**Faust:** Adding it afterward causes milk to heat unevenly, which leads to its protein denaturing. This, in turn, results in a significant loss of aromatic and flavorous qualities of your tea. Allow me to expound on that point, in which...
-... Perhaps we can skip ahead. The child will likely go on for a good while.
-Some indeterminate amount of time later...
-**Faust:** ... Next order, please.
-Another guest stands before the visibly exhausted child.
-**The Client** (*???*): Oh, I'm not here for an order...
-**Faust:** Then I regret to inform you that I am currently on my café shift, and any inquiry regarding an Association contract must wait until...
-**The Client:** Ah! No, no. People at the reception told me I'd find you here, Ms. Faust. It's about the case we last contracted with you, and uh... the... Let's see, where'd I put that business card—
-**Faust:** ... I presume this is about the post-contract management.
-Though the child is currently working as a tea brewer here, this café is an employee-run, volunteer-based establishment by a subsection of the Seven Association Fixers who are deeply invested in the art of tea brewing.
-Of course, once their volunteered hours are complete, the employees all return to their duties as Fixers of the Seven Association.
-This child's primary duty at the Association is to draw conclusions on contracted cases based on evidence gathered by other Fixers of the Seven Association.
-And...
-**Faust:** I'm certain you are already aware, but we can provide you with a discount should you choose to leave the post-contract management to our Association as well. You may also consult our affiliated Fixer Offices, of course, if you are seeking more affordable options.
-**The Client:** If I were to leave it to the Seven again... would you be assigned to the post-contract management?
-**Faust:** Indeed.
-**The Client:** Well, then... I'd like to contract the Seven Association with the post-contract management as well. Your name carries a lot of weight in this business, you know.
-**Faust:** ... A wise decision.
-'Post-contract management' is the child's other duty.
-And what does a post-contract management entail, you ask?
-**Faust:** That was our last target on the list. Heathcliff, let us ascend to the second floor.
-It entails variations of no-holds-barred retribution or extermination of the perpetrators revealed in the investigation.
-Yes, the child's name carries a lot of weight in the business indeed.
-Whether that be the business of brewing tea leaves...
-... or hewing heads.
+**Faust** (*Sekcja 4 Stowarzyszenia Seven*): Przepraszam za długie oczekiwanie. Zamówienie przyjmie Faust.
+Mała, zatłoczona kafejka. Faust stanęła przy stoliku i odezwała się spokojnym głosem.
+**Faust:** Herbata z mlekiem, rozumiem. Czy liście cejlońskie będą odpowiednie? Jeśli nie ma szczególnych życzeń co do temperatury, przygotujemy ją w 94 stopniach Celsjusza.
+Wielkie szkła okularów pobrzękują, a cichy głos coraz bardziej przyspiesza.
+**Faust:** Jedna łyżeczka cukru, rozumiem. Czy pierwszą filiżankę mamy podać już nalaną? Możemy też podać ją bez wylewania wody, którą ogrzewamy naczynie.
+Zawzięty stukot maszyn do pisania mógłby zagłuszyć jej głos, ale ona podnosi głos do jego poziomu i ani myśli zwalniać.
+Aż tu nagle - stop.
+Jedno słowo, które padło z drugiej strony stolika, wszystko zatrzymało.
+**Faust:** …Czy wolno zapytać, w jakim celu potrzebny jest mlecznik?
+**Faust:** Jeśli preferowana jest większa ilość mleka, możemy to uwzględnić. Natomiast dolewania mleka po nalaniu herbaty wolałabym nie zalecać.
+**Faust:** Mleko dolane później powoduje szybką denaturację białek. Dochodzi przy tym do istotnej utraty walorów smakowych i aromatycznych, w związku z czym…
+…Zanosi się na to, że Faust długo nie skończy tego kazania, więc poczekajmy chwilę.
+Chwilę później…
+**Faust:** …Tak, następne zamówienie, proszę.
+Przed Faust, która wyglądała na mocno zmęczoną, podeszła kolejna osoba.
+**Zleceniodawca** (*???*): Ach, ja nie w sprawie zamówienia…
+**Faust:** Jeśli chodzi o sprawę Stowarzyszenia, to w tej chwili pracuję w kawiarni, więc nieco później…
+**Zleceniodawca:** Ach! Nie, nie, w recepcji powiedzieli, że panią Faust znajdę tutaj. Chodzi o sprawę z niedawnego zlecenia… Ach, wizytówka…
+**Faust:** …Zatem chodzi o rozliczenie.
+Faust pracuje teraz w kafejce, ale tę kafejkę prowadzą wyłącznie ochotniczo ci spośród Fikserów Stowarzyszenia Seven, dla których herbata to głęboka pasja.
+Poza ustalonymi godzinami oczywiście wracają do roli Fikserów Seven i zajmują się swoją robotą.
+Jej główne zadanie to zbierać informacje od innych Fikserów, którzy prowadzili dochodzenia w zleceniach przyjętych przez Seven, i wyciągać z nich wnioski.
+A poza tym…
+**Faust:** Jak zapewne wiadomo, jeśli rozliczenie także zostanie powierzone Seven, udzielamy pewnego rabatu na opłatę za zlecenie. Oczywiście, gdyby zależało komuś na tańszym wariancie, można też skorzystać z biur współpracujących.
+**Zleceniodawca:** Jeśli dalej zostanę przy Seven… to rozliczeniem zajmie się pani?
+**Faust:** Tak jest.
+**Zleceniodawca:** W takim razie… chcę dalej zlecać to Seven. Pani umiejętności są przecież sławne pod niejednym względem.
+**Faust:** …Mądry wybór.
+Drugim jej zadaniem są rozliczenia.
+A rozliczenie to…
+**Faust:** To już wszyscy z listy. Teraz na drugie piętro, Heathcliff.
+Bezwzględna zemsta na sprawcach wykrytych w poprzednim zleceniu albo ich wytępienie. Takie rzeczy.
+Tak, Faust to Fikserka, która w obu dziedzinach cieszy się uznaniem.
+Czy chodzi o parzenie herbaty,
+czy o cięcie ludzi.
 
-## Lobotomy E.G.O::Żal: historia Faust — Lobotomy E.G.O:: Skrucha
+## Lobotomy E.G.O::Żal: historia Faust — Lobotomy E.G.O:: Żal
 
-**Faust** (*Control Team Captain*): Initiating Voice Log.
-**Faust:** This is Control Team Captain Agent Faust. Logging today's Work records.
-**Faust:** My current location is... the Lobotomy Corporation Headquarters. Upper Layer, Control Team Department.
-**Faust:** It has been 9 days since the Manager's first day at work. 3 days have passed since the Information Team Department opened.
-**Faust:** The Clerks are almost all here... It is quite busy.
-**Faust:** This voice log will resume when Management Work begins. Pausing the recording.
-**Faust:** ... Resuming Voice Log.
-**Faust:** I am... currently headed to educate our new hires.
-**Faust:** Also, the Manager has requested that I be assigned to manage the new Abnormality we received yesterday. It appears that the personnel newly deployed to the Control Team has expired.
-**Faust:** It seems that we've hired a new employee...
-**Faust:** Oh, Excuse me... (Shuffling noises)
-**Faust:** Hello, Jacob. What is it? You are hesitating outside the containment unit.
-**Jacob** (*Level 1 Agent*): Ah, Team Captain Faust... I-It's my first assignment, and I'm... a bit scared....
-**Faust:** There is no cause for concern, Jacob. The Abnormality assigned to you is likely to be the safest Abnormality here.
-**Jacob:** But... Its name here, look... It's really intimidating...
-**Jacob:** One Sin and Hundreds of Good Deeds...
-**Jacob:** Team Captain! W-what happens if I get unlucky and the thing decides to commit that one Sin against me? I-I don't... I still haven't...
-**Faust:** Relax. That is not how this Abnormality behaves.
-**Faust:** Peruse the Abnormality Details, and conduct Insight or Attachment Works. And nothing will happen.
-**Jacob:** R-really...?
-**Faust:** Faust does not lie.
-**Jacob:** O-okay. Thank you, Team Captain.
-**Faust:** ... We are running somewhat behind schedule. Jacob is one of the newest hires assigned to the Control Team. It appears he was unnecessarily intimidated by a brief description of the Abnormality.
-**Faust:** I suppose this is a part of a Team Captain's job. I am certain that the Manager will be understanding.
-**Faust:** Then... I will continue this recording once I arrive at the containment unit.
-**Faust:** Testing, testing. Resuming Voice Log.
-**Faust:** My arrival was delayed beyond my initial predictions... I had a run-in with Ms. Malkuth, and had the pleasure of exchanging a few words with her.
-**Faust:** She inquired about the Work we had planned for the day, so I made an impromptu report.
-**Faust:** While it was unexpected that she wanted to know the expected completion time down to the seconds, I believe that records were helpful in giving her a satisfactory answer.
-**Faust:** She is a Sephirah, after all. She is responsible for an entire department. Her demands are not entirely unreasonable.
-**Faust:** Moving on... This is the containment unit of T-01-54, also known as the Forsaken Murderer.
-**Faust:** According to the prior records... As long as the Work results are good, there shouldn't be any difficulties with managing this Abnormality.
-**Faust:** Hm... (Sounds of flipping through papers) Work records show that the employee previously assigned to this Abnormality conducted Repression Works.
-**Faust:** ... Which resulted in the overproduction of NE-Box. The Abnormality's head transformed into something akin to a metallic substance, which it used to crush the employee to death... Hm.
-**Faust:** Not many would understand the process by which a person's head transforms from flesh to metal. But that ineffability is simply the nature of Abnormalities.
-**Faust:** This record at least informed me that avoiding Repression Work on this Abnormality would be preferable.
-**Faust:** Even if something were to happen... I have an E.G.O Suit resistant against RED damage, so I foresee little trouble ahead.
-**Faust:** I will continue this documentation once the Work is complete.
-**Faust:** ... This is Faust.
-**Faust:** The Work was successful.
-**Faust:** The Abnormality was observed muttering something to itself. It shuddered with anxiety and refused to look away from the floor. A proper communication was deemed difficult.
-**Faust:** It looked rather emaciated, so I attempted to perform an Instinct Work by providing it food items that humans find useful.
-**Faust:** The results are encouraging. I will record that Instinct Work is effective for this Abnormality.
-**Faust:** But... I have not observed any signs of its head turning into metal, nor am I any closer to learning the mechanics behind that phenomenon.
-**Faust:** Considering this E.G.O weapon was extracted from the Abnormality in question, it seems evident that the Abnormality's characteristics are at least partially carried over to the shape and particularities of the E.G.O weapon.
-**Faust:** Ah, the siren...
-**Komunikat** (*Lobotomy Corporation*): [WARNING. ORDEAL OF GREEN DAWN ALERT. SUPPRESSION PERSONNEL FROM ALL DEPARTMENTS MUST IMMEDIATELY ASSEMBLE AT THE BOTTOM RIGHT ELEVATOR OF THE UPPER LAYER.]
-**Faust:** The Manager's orders have arrived via the devices. ... It is time for the Ordeals already, then.
-**Faust:** Each employee is equipped with a device that displays orders from the Manager in text form. The devices must be checked often as the orders are rather frequent.
-**Faust:** I must go and assist them in Suppressing this Ordeal.
-**Faust:** I am not particularly concerned. Maybe this Ordeal will be Suppressed before Faust even gets there.
-**Faust:** The Manager does not yet know... but the Ordeal of Green Dawn is quite insignificant compared to what is to come.
-**Faust:** ... Hm, no. I must hold my tongue, lest I risk confusing any other individual who will be listening to this recording.
-**Faust:** Faust is... determined to struggle, to survive the remaining 41 days of Work.
-**Faust:** And I will leave it at that.
-**Faust:** Well, then...
-**Faust:** Faust, ending the Voice Log.
+**Faust** (*Szefowa Zespołu Kontroli*): Rozpoczynam nagranie.
+**Faust:** Faust, szefowa Zespołu Kontroli, kadra kierownicza. Rozpoczynam dziennik z dzisiejszych godzin pracy.
+**Faust:** Obecna lokalizacja… siedziba główna Lobotomy Corporation. Górna Warstwa, dział Zespołu Kontroli.
+**Faust:** Dzień 9. od rozpoczęcia pracy. Od otwarcia działu Zespołu Informacji minęły 3 dni.
+**Faust:** Personel biurowy zaraz skończy się zjawiać w pracy… Robi się nieco gwarno.
+**Faust:** Wznowię nagranie, gdy zacznie się praca z Anomaliami. Na chwilę wstrzymuję.
+**Faust:** …Wznawiam nagranie.
+**Faust:** W tej chwili… przemieszczam się, by przeszkolić nowych pracowników.
+**Faust:** Poza tym Kierownik poprosił mnie wczoraj o zajęcie się nowo przybyłą Anomalią. Wygląda na to, że osoba przydzielona do Zespołu Kontroli nie żyje.
+**Faust:** Zdaje się, że przyjęto jeszcze jednego nowego pracownika…
+**Faust:** Ach, momencik… (szelest)
+**Faust:** Jacob, to pan. Czemu się pan waha przed izolatką…
+**Jacob** (*Pracownik kadry kierowniczej 1. klasy*): Ach, pani szefowo… T-to mój pierwszy przydział… i trochę… się boję…
+**Faust:** Może pan być spokojny, Jacob. W całej tej filii nie ma chyba Anomalii bezpieczniejszej od tej, którą pan się zajmie.
+**Jacob:** Ale… ta nazwa w dokumentach brzmi tak strasznie…
+**Jacob:** Jedno Zło i Setki Dobrych Uczynków…
+**Jacob:** Pani szefowo! A co, jeśli to jedno zło spadnie na mnie? J-ja jeszcze…
+**Faust:** Proszę się uspokoić. Ta Anomalia tak się nie zachowuje.
+**Faust:** Jeśli przeprowadzi pan pracę Wglądu albo Przywiązania, jak podaje katalog Anomalii, nic się nie stanie.
+**Jacob:** N-naprawdę…
+**Faust:** Faust nie kłamie.
+**Jacob:** D-dobrze… Dziękuję, pani szefowo.
+**Faust:** …Straciłam trochę czasu. Jacob to nowy pracownik, świeżo przydzielony do Zespołu Kontroli; zdaje się, że opis Anomalii nastraszył go ponad potrzebę.
+**Faust:** To pewnie też należy do obowiązków szefowej zespołu… Sądzę, że Kierownik to zrozumie.
+**Faust:** Zatem… nagram dalszą część, gdy dotrę przed izolatkę.
+**Faust:** Próba, próba. Wznawiam nagranie.
+**Faust:** Dotarłam nieco później, niż przewidywałam… Spotkałam panią Malkuth i chwilę rozmawiałyśmy.
+**Faust:** Zapytała o dzisiejszą pracę z Anomaliami, więc złożyłam jej meldunek.
+**Faust:** Nie spodziewałam się, że zażąda przewidywanego czasu zakończenia co do sekundy, ale dzięki zapisom chyba udało mi się udzielić zadowalającej odpowiedzi.
+**Faust:** Jest Sephirah, która musi zarządzać całym działem… kimś w randze kierownika działu, więc trudno się temu dziwić.
+**Faust:** W każdym razie… jestem przed izolatką T-01-54, zwanego Porzuconym Mordercą.
+**Faust:** Według dotychczasowych zapisów… jeśli tylko wyniki pracy nie będą złe, problemów raczej nie będzie.
+**Faust:** Hm… (szelest kartek) Z historii prac wynika, że poprzedni pracownik prowadził pracę Represji.
+**Faust:** W rezultacie… nagromadził za dużo NE-BOX, głowa zmutowała w coś przypominającego żelazo… obiekt zatłukł pracownika głową na śmierć… Hm.
+**Faust:** Mało kto dokładnie rozumie, jak to możliwe, by głowa zmieniła się w żelazo, ale takie już są Anomalie.
+**Faust:** Z zapisów da się przynajmniej wywnioskować, że pracy Represji należy unikać.
+**Faust:** Nawet gdyby coś się stało… mam E.G.O Suit, który osłabia obrażenia RED, więc nic mi nie będzie.
+**Faust:** Zatem przeprowadzę pracę i nagram, jak przebiegła.
+**Faust:** …Tu Faust.
+**Faust:** Praca zakończyła się sukcesem.
+**Faust:** Zaobserwowano, że obiekt coś mamrocze, wciąż patrzy w dół i drży z niepokoju; uznałam, że racjonalna rozmowa byłaby trudna.
+**Faust:** Wyglądał na bardzo wymizerowanego, więc spróbowałam pracy Instynktu, podając pożywienie przydatne dla człowieka.
+**Faust:** Ostatecznie uzyskałam dobry efekt pracy. Wystarczy zapisać, że w przypadku tej Anomalii skuteczna jest praca Instynktu.
+**Faust:** Natomiast… nie stwierdzono, dlaczego głowa zmienia się w żelazo ani jakie są tego zwiastuny.
+**Faust:** Sądząc po cechach tego E.G.O Weapon wydobytego z tej Anomalii, widać, że właściwości Anomalii wpływają na kształt i cechy E.G.O Weapon.
+**Faust:** Ach, syrena…
+**Komunikat** (*Lobotomy Corporation*): [Uwaga, pojawiła się Próba Zielonego Świtu. Uruchomiono Trumpet 1. stopnia. Personel ds. tłumienia ze wszystkich działów natychmiast do prawej windy na samym dole Górnej Warstwy.]
+**Faust:** Na terminalu wyświetliło się wezwanie z rozkazem od Kierownika. …Już czas na Próby.
+**Faust:** Rozkazy Kierownika wyświetlają się w ten sposób jako tekst na terminalu każdego pracownika. Przychodzą jeden za drugim, więc trzeba je szybko sprawdzać.
+**Faust:** Ja też muszę dołączyć do tłumienia Próby.
+**Faust:** Nie martwię się szczególnie. Może zostanie stłumiona, zanim Faust w ogóle dotrze na miejsce.
+**Faust:** Obecny Kierownik jeszcze tego nie wie, ale Próba Świtu to naprawdę drobiazg, naprawdę…
+**Faust:** …Nie. Mogłabym wprowadzić w błąd kogoś jeszcze, kto będzie odsłuchiwał ten zapis, więc lepiej się od tego powstrzymam.
+**Faust:** Po prostu… Faust jest gotowa przetrwać i przeżyć pozostałe 41 dni pracy…
+**Faust:** Tylko tyle niech zostanie zapisane.
+**Faust:** Zatem…
+**Faust:** Faust, koniec nagrania.
 
-## Salsu Rodu Ostrza: historia Faust — Ród Ostrza Salsu
+## Zabójca Rodu Ostrza: historia Faust
 
 The world is abound with things of beauty.
 The scattering moonlight. The blooming red plum blossoms.
@@ -275,7 +275,7 @@ Whoever it may be, the outcome is inevitable.
 The cloud shall scatter, and red plum blossoms shall bloom from our foes.
 As it all should be.
 
-## Kamerdynerka Wichrowych Wzgórz: historia Faust — Wichrowe Wzgórza Kamerdyner
+## Butler Wuthering Heights: historia Faust
 
 **Faust** (*Wuthering Heights*): I shall now take my leave. Please, enjoy your meal.
 Elegant music plays over an expensively lit dining hall.
@@ -316,25 +316,25 @@ But it seemed that the child was already expecting this sight. She does not even
 **Sinclair:** O-oh...
 **Faust:** Please pay attention to the areas that are not normally observed as well. So that our guests may not be inconvenienced.
 **Sinclair:** Yes, ma'am... I will put greater care in my work.
-**Faust:** Well, then...
+**Faust:** Zatem…
 After the brief warning, she wrapped her fist with her serviette and joined the ranks of other Butlers in the dark.
 The dark where sounds of leaping, throwing, tearing, and ripping continued to echo from.
 ... A new sound joined the fray, continuing to echo through the basement.
 
-## P10210 — Biuro MultiCrack Szefowa
+## P10210 — Szef Biura MultiCrack
 
 Several noises are present at this child's desk. Sounds of fingers tapping on a keyboard and a pen tip scratching against the paper among them.
 A Fixer, armed with prosthetics, nervously approached the child and presented a set of documents before her. The child took them with one hand, barely paying any attention to the Fixer.
-**Faust** (*MultiCrack Office*): Your budget proposal has been reviewed, but several points of necessary adjustments have also been identified.
-**Prosthetic Fixer** (*MultiCrack Office*): Yes, ma'am...
+**Faust** (*Biuro MultiCrack*): Your budget proposal has been reviewed, but several points of necessary adjustments have also been identified.
+**Fikser z protezami** (*Biuro MultiCrack*): Yes, ma'am...
 The Fixer shuddered a little, dreading her next words.
 While this child was generally of a gentle disposition, she was very strict when it came to documents and numbers.
 It barely mattered how many times the Office employees reviewed, proofread, and meticulously checked every little detail in their reports for typos and miscalculations; they could never stand proudly in front of this perfectionist child as they presented their reports to her.
 And just as the Fixer had dreaded, the child stops and loads up numerous data graphics on her monitor even before moving past the first few pages of the document.
 **Faust:** It feels necessary to note that the purposes of this contract expedition extend beyond the contract itself; a part of it is to expand the Office's partnership via business meetings with T Corp., and the other is to attend inventors' conferences to establish partnerships with new trading workshops.
-**Prosthetic Fixer:** Ah, yes! Actually, I did take that part into account when setting our budget. I made sure to prepare more than enough funds to—
+**Fikser z protezami:** Ah, yes! Actually, I did take that part into account when setting our budget. I made sure to prepare more than enough funds to—
 **Faust:** Mm. It appears that each participant in this expedition is universally assigned a twenty-four-hour-day budget. However, each participant must be assigned hours specifically tailored toward their roles in this expedition; please note that we will be meeting with Workshops of varying wealth brackets, some located within Nests, some located in the Backstreets.
-**Prosthetic Fixer:** Oh...
+**Fikser z protezami:** Oh...
 **Faust:** Research the average daily hours for T Corp. upper class and Backstreets inventors. Oh, and you have neglected to include a list of Workshops that the Office seeks to visit.
 The Fixer froze in place. If it weren't for his prosthetic eye, he would've been constantly squeezing his eyes shut, cringing at each pointed criticism she made.
 **Faust:** Most of the Office's contracts have been with P Corp., so your ignorance of T Corp.'s idiosyncrasies is understandable and expected. What is impressive is Faust's knowledge, which lies far beyond any average metric.
@@ -344,32 +344,32 @@ It was her own way of giving him a carrot after the series of sticks she just de
 Just as the Fixer was about to respond, she motioned him to stop.
 And after a long contemplation, she began.
 **Faust:** ... Expand the WARP train budget.
-**Prosthetic Fixer:** Um, ma'am, that budget is more than enough. W Corp. is running a promotion for economy class tickets, so...
+**Fikser z protezami:** Um, ma'am, that budget is more than enough. W Corp. is running a promotion for economy class tickets, so...
 **Faust:** That would normally be the case, indeed. However...
 The child gazes into the air for a moment, before closing her eyes to think.
 She does that often when she's trying to understand something that's not so easily understood.
 **Faust:** ... I may be traveling in a first class seat instead.
-**Prosthetic Fixer:** Seriously?
+**Fikser z protezami:** Seriously?
 The Fixer raised all four of his hands, surprised by her request.
 The child looked away from the documents at the Fixer's overreaction. She glared at him, her eyebrows lowered, with a look of perplexed disdain.
 **Faust:** Is there a problem with that?
-**Prosthetic Fixer:** N-no, it's just... unexpected.
-**Prosthetic Fixer:** I just thought you would consider a first class seat a waste of money. Like, what's the use of all that luxury and the immense budget if you only get to enjoy it for just ten seconds? That's horribly inefficient.
+**Fikser z protezami:** N-no, it's just... unexpected.
+**Fikser z protezami:** I just thought you would consider a first class seat a waste of money. Like, what's the use of all that luxury and the immense budget if you only get to enjoy it for just ten seconds? That's horribly inefficient.
 **Faust:** On that, I do agree. However...
 **Faust:** Oh, well. It is how it is. I do not quite understand what the Gesellschaft is thinking.
-**Prosthetic Fixer:** S-shaft? Are you feeling shafted by something, boss?
+**Fikser z protezami:** S-shaft? Are you feeling shafted by something, boss?
 **Faust:** No, it's nothing.
 **Faust:** In any case... update the proposal as per my requests and place it on this desk by tomorrow morning. If you believe that is too much workload for you to handle within a day, wake up Mister Heathcliff from his workday nap and ask him to assist you in proofreading the document.
-**Prosthetic Fixer:** H-heathcliff! Wake up!
-**Heathcliff** (*MultiCrack Office*): Yaaaawn... Guh? Yeah, what?
+**Fikser z protezami:** H-heathcliff! Wake up!
+**Heathcliff** (*Biuro MultiCrack*): Yaaaawn... Guh? Yeah, what?
 **Faust:** And please, tell him to get himself a cup of coffee or any substance of the like from the break room.
-**Prosthetic Fixer:** Yes... ma'am...
+**Fikser z protezami:** Yes... ma'am...
 As the Fixer dragged the sleepy child to the break room, this child rose from her seat and slowly walked to the windows.
 Past the full-glass window is a view of numerous tall-buildings emblematic of the northern architecture. On the streets are people, so far and so small, almost ant-like in the child's eyes, busily walking through their daily lives.
 The child sips on her cup of coffee as she reviews the adjusted plan, taking in the view.
 So that she could perfect the plan even further using Faust's knowledge.
 And the meticulously crafted plan began paying off almost as soon as the contract began in earnest.
-**Henchman** (*???*): H-how's that arm still intact?! We hit 'em with the explosives!
+**Zbir** (*???*): H-how's that arm still intact?! We hit 'em with the explosives!
 **Faust:** We have been informed that the T Corp. Backstreets Syndicates often make use of inventions of more explosive variety.
 **Faust:** Model 40Y-3, specifically crafted to withstand high levels of heat and shock, was indeed a good choice of gear for this contract.
 The child's prosthetic eye had already finished mapping out the interiors of the dark warehouse.
@@ -382,48 +382,48 @@ However, the child did not even spare a moment to celebrate, and instead walked 
 **Faust:** A lamp that returns colors... I have never seen one this bright and large. Now the impressive magnitude of the contract sum seems more reasonable.
 Just as soon as the door swings open, the sepia-toned room immediately begins filling with brilliantly varied colors.
 That spectacular scene was enough to catch the attention of other Fixers as well, who were finishing off the remaining Syndicate henchmen.
-**Prosthetic Fixer:** This thing is massive. I don't know if we have enough collective horsepower to... you know...
+**Fikser z protezami:** This thing is massive. I don't know if we have enough collective horsepower to... you know...
 **Heathcliff:** Oi, boss lady. Do we really have to deliver this ourselves?
 **Faust:** Of course not. The Devyat' Association has already been contacted and informed that we would like for them to deliver this item to our client.
 **Heathcliff:** When the hell did you... mm, nevermind.
 **Heathcliff:** Huh, this scuffle wasn't as exciting as I thought it'd be.
-**Prosthetic Fixer:** Right? I thought we'd struggle because we're all out of our elements here at T Corp. Backstreets.
+**Fikser z protezami:** Right? I thought we'd struggle because we're all out of our elements here at T Corp. Backstreets.
 A grin, of a nigh-unnoticeably slight arc, appeared on her lips as she proudly crossed her arms together. The Office Fixers' response was that of unmitigated respect.
 **Faust:** This can all be attributed to Faust's meticulous and flawless plan that eliminates all uncertainties and variables.
 And...
 **Faust:** Your contributions were also of some help, however minuscule they may have been.
 ... she did not forget to impart a few words of encouragement, fashioned in her very own unique way of delivering them.
 
-## P10211 — LCE E.G.O:: Gwiazda Żarzącego Kwiatu
+## P10211 — LCE E.G.O:: Gwiazda Płomiennego Kwiatu
 
-**Faust** (*LCE Research Team*): …….
+**Faust** (*Zespół Badawczy LCE*): …….
 A hallway within the LCE.
 The child who's been analyzing the amassed data suddenly senses two sets of eyes intensely focused on her back. This was unusual.
 She briefly turned around and realized that the source of the intense gazing was their new junior researcher, who'd joined just yesterday.
 What could possibly be the reason for this staring, she wondered. Especially when he was already with another senior researcher.
 She could not imagine why, until the pair began talking.
-**Novice Researcher** (*LCE Research Team*): Huh, I thought all E.G.O gear worn by the LCE looked ridiculous, but...
-**Novice Researcher:** ... the one she's wearing looks pretty clean. It almost looks workshop-made.
-**Yi Sang** (*LCE Research Team*): Perhaps you found the E.G.O gears of the LCE odd, for unlike the gears of Lobotomy Corporation, various inhuman features such as tails or scales may sprout on their users.
+**Nowy badacz** (*Zespół Badawczy LCE*): Huh, I thought all E.G.O gear worn by the LCE looked ridiculous, but...
+**Nowy badacz:** ... the one she's wearing looks pretty clean. It almost looks workshop-made.
+**Yi Sang** (*Zespół Badawczy LCE*): Perhaps you found the E.G.O gears of the LCE odd, for unlike the gears of Lobotomy Corporation, various inhuman features such as tails or scales may sprout on their users.
 **Yi Sang:** Yet... hold not so much envy in your heart for her gear, for many failed to find it within themselves to don it.
-**Novice Researcher:** Whaat! But that E.G.O gear looks so cool!
+**Nowy badacz:** Whaat! But that E.G.O gear looks so cool!
 **Yi Sang:** ... For it may go... 'boom'.
 **Yi Sang:** Shall it be during battle, or during study, one cannot say. Perhaps it may erupt... even now.
-**Novice Researcher:** W-wait, then...
+**Nowy badacz:** W-wait, then...
 The child, unable to bear this any longer, paused and turned around.
 **Faust:** Please refrain from sharing rumors of ambiguous sources to new hires, Yi Sang.
-**Novice Researcher:** ... C'mon, were you trying to prank me again?
+**Nowy badacz:** ... C'mon, were you trying to prank me again?
 **Faust:** I had wondered for what cause you could possibly have for bringing someone else along... But it does not seem to have been for any productive purpose.
 **Yi Sang:** Ha ha...
 **Faust:** Well. He did not lie, to be precise. It is indeed true that this E.G.O gear is prone to reactions of explosive nature.
 **Faust:** Yet, the safety trials have already been completed regarding such risks. There is no reason to fear.
-**Novice Researcher:** Ugh, I don't know. I don't think I'd ever feel safe if I had to wear that.
-**Novice Researcher:** Isn't it too risky?
+**Nowy badacz:** Ugh, I don't know. I don't think I'd ever feel safe if I had to wear that.
+**Nowy badacz:** Isn't it too risky?
 **Faust:** ... Most subjects of study here at LCE are fraught with risks of unknown natures. One cannot hope to accomplish anything should they flee before high-risk research projects.
 **Faust:** Researchers must endeavor to be able to explain the fundamentals of their operations, and thus face what dangers may lie ahead to establish conclusions.
 **Faust:** You would do well to remember that, if your aim is to accomplish anything here at the LCE through research.
-**Novice Researcher:** ... That's true. Whatever you guys are dealing with here at the LCE, the Abnormalities, the Distortions are... I simply haven't seen or heard of anything like them anywhere else.
-**Novice Researcher:** I... I'll remember that.
+**Nowy badacz:** ... That's true. Whatever you guys are dealing with here at the LCE, the Abnormalities, the Distortions are... I simply haven't seen or heard of anything like them anywhere else.
+**Nowy badacz:** I... I'll remember that.
 **Yi Sang:** Be not so harsh on him, for it has been but two days since his onboarding.
 **Faust:** Yi Sang, perhaps you should adjust your attunement level with that E.G.O.
 **Yi Sang:** Ahm. It may be that, in the process of welcoming a promising junior researcher, I have allowed my mischievousness to get out of hand.
@@ -436,24 +436,24 @@ Because she whipped around and began walking away, as though her business here w
 **Faust:** Very well.
 It's unusual for researchers of most companies to be involved in any degree of combat...
 This seemed to have piqued the junior researcher's interest.
-**Novice Researcher:** Woah... combat tests?
+**Nowy badacz:** Woah... combat tests?
 **Faust:** Yes. It guarantees results, should it succeed. Repression Work efficiency. Abnormality or Distortion containment breach suppression efficiency. Not to mention the various additional data that can be procured from engaging them in combat.
 But the junior researcher didn't have much time to ask his questions, as they arrived at the laboratory within minutes.
 The child walked into the laboratory alone as the junior researcher watched through the glass window.
 The Peccatula in there surrounded the child as though they were drawn by something.
-**Novice Researcher:** Y-you're gonna be okay, right?
+**Nowy badacz:** Y-you're gonna be okay, right?
 **Faust:** No variables of any risk have been observed.
 **Faust:** Raising attunement level. Resonating.
 The child soared toward the ceiling, making some distance between herself and the gathering Peccatula.
 This must've been made possible thanks to her assimilation rate—also known here as attunement rate.
 Normally, this wouldn't have been possible even with a high attunement rate, but the LCE E.G.O were different.
-**Novice Researcher:** Woah, wait. Winged E.G.Os can fly? I thought they were just for show?!
+**Nowy badacz:** Woah, wait. Winged E.G.Os can fly? I thought they were just for show?!
 **Faust:** Not necessarily. Most Winged E.G.O gears do not have flight capabilities.
 **Faust:** Indeed, it is true that, as long as high attunement level can be maintained, it can utilize the source Abnormality's idiosyncrasies with greater flexibility compared to Lobotomy Corporation E.G.O.
 By gaining a deep understanding of the Abnormality, and by maintaining, even for a brief moment, empathy for it...
 ... she was able to temporarily raise her attunement level by her own volition.
 Perhaps, in a way, it is closer to the usage of actual E.G.O rather than E.G.O gears of Lobotomy Corporation.
-**Novice Researcher:** I see. So I should try my best to raise my attunement levels.
+**Nowy badacz:** I see. So I should try my best to raise my attunement levels.
 **Faust:** Maybe so, but over-investment is discouraged.
 **Faust:** Deeper studies and obsession may cause the wearer to be consumed by the E.G.O.
 **Faust:** Like so.
@@ -462,14 +462,14 @@ Spreading embers everywhere... just like the Abnormality, Ardor Blossom Moth.
 That's when a sudden crackling noise echoed through the laboratory.
 It wasn't anything special, considering that the entire chamber was practically on fire...
 ... but the junior researcher couldn't help but flinch out of fear, given what the senior researcher from earlier had told him.
-**Novice Researcher:** A-are you about to blow?
+**Nowy badacz:** A-are you about to blow?
 **Faust:** Were I to raise the attunement level further, yes. I would explode.
 **Faust:** But I don't intend to, of course. There is still much that must be studied.
 Just as that bizarre heat began to coalesce around her, the child closed her eyes as though she was emptying her thoughts. And...
 ... the flames were extinguished. The burning wings, the fire that had traced the path of her weapon... all gone.
 Just as the experiment was over, the researcher ran up to the child, mesmerized.
-**Novice Researcher:** That was awesome. Crazy how you could so freely control your attunement to the E.G.O just like that.
-**Novice Researcher:** Think I can be a researcher like you, Ms. Faust?
+**Nowy badacz:** That was awesome. Crazy how you could so freely control your attunement to the E.G.O just like that.
+**Nowy badacz:** Think I can be a researcher like you, Ms. Faust?
 **Faust:** It is inadvisable to do so, however. Though it may appear as though the attunement levels were freely controlled...
 **Faust:** ... not even Faust may be free from the effects of corrosion.
 It was indeed the child's natural disposition to welcome risks in pursuit of knowledge.
@@ -482,9 +482,9 @@ So she failed to notice a look of ominous passion in the researcher's eyes.
 E.G.O. And attunement to the Abnormality.
 Failing to see the misfortune that the burning embers of his passion will one day spark.
 
-## P10212 — Wataha Heishou - Gałąź Mao, Adept
+## P10212 — Wataha Heishou - Przodownik Gałęzi Mao
 
-**Faust** (*Heishou Pack - Mao Branch Adept*): I understand your point.
+**Faust** (*Wataha Heishou - Przodownik Gałęzi Mao*): I understand your point.
 **Faust:** Is the management Faust's insinuation that my unrestrained stubbornness is due to the fact that I am a simple-minded, uneducated swordswoman? Is that what you are implying?
 **Faust:** It is not? Hm.
 **Faust:** The intent behind that expression I observed exists still, though embellished by flowery language it has been.
@@ -569,115 +569,115 @@ Failing to see the misfortune that the burning embers of his passion will one da
 **Faust:** I will... not relay his greeting to the Fausts. That must be what Faust wants as well.
 **Faust:** Ending the report.
 
-## P10213 — Wschodnie Stowarzyszenie Shi Sekcja 3
+## P10213 — Wschodnia Sekcja 3 Stowarzyszenia Shi
 
-**Interviewer** (*???*): Thank you so much for making time for this interview. I—
-**Faust** (*Shi East Section 3*): Do not worry. It is a shame that it had to happen under such inclement weather.
-**Interviewer:** No, no. It's alright. I nearly froze my ass off during my dispatch up north, and I gotta tell you, that was way, way worse than some drizzle.
+**Prowadzący wywiad** (*???*): Thank you so much for making time for this interview. I—
+**Faust** (*Wschodnia Sekcja 3 Stowarzyszenia Shi*): Do not worry. It is a shame that it had to happen under such inclement weather.
+**Prowadzący wywiad:** No, no. It's alright. I nearly froze my ass off during my dispatch up north, and I gotta tell you, that was way, way worse than some drizzle.
 The interviewer quips lightly before taking a seat.
 The place was dark, smelled of mold, and was coated in a thick layer of dust, but as far as the interviewer's pre-investigation could tell, the child often rented places like these—she was in no position to complain.
 **Faust:** It is more efficient to stand by in a small, low-profile building such as this when multiple contracts are lined up. Especially for operations beyond a reasonable distance from the headquarters.
-**Interviewer:** Oh, then is the target near this—
+**Prowadzący wywiad:** Oh, then is the target near this—
 **Faust:** ... As far as Faust remembers, this interview was to exclude any details regarding our contracts.
-**Interviewer:** Ah, right. Apologies...
+**Prowadzący wywiad:** Ah, right. Apologies...
 The child knew that the interviewer didn't really have any ulterior motives in asking that question. So, she did not press the matter beyond a brief warning reminder, and left to check her shelves.
 **Faust:** Would you like a cup of hōji tea?
-**Interviewer:** Of course! I'd appreciate that, thank you.
-**Interviewer:** You've brought tea with you to this temporary hideout?
+**Prowadzący wywiad:** Of course! I'd appreciate that, thank you.
+**Prowadzący wywiad:** You've brought tea with you to this temporary hideout?
 **Faust:** Indeed. There is no better medicine to still one's heart than a warm cup of tea. An archer must always calibrate their emotions and avoid letting it distract their aim.
-**Interviewer:** Oh...!
+**Prowadzący wywiad:** Oh...!
 The interviewer pulled out her notepad and flipped through its pages.
 "Interview goals: learn more about the unique weaponry used by the Shi Association's eastern branch!"
 The interviewer realized that this was her chance. She continued as she accepted the warm cup of tea.
-**Interviewer:** That reminds me—the eastern branch of the Shi Association is unique in that it has chosen archery as its primary approach, right?
+**Prowadzący wywiad:** That reminds me—the eastern branch of the Shi Association is unique in that it has chosen archery as its primary approach, right?
 **Faust:** Taking into account the various Fixer Offices and other Associations, it can hardly be said that we are the only Fixers who employ archery... however, if you are asking regarding the Shi Association branches, then yes.
 The City was teeming with all kinds of demands and business opportunities to meet them, but the business with the most demand has to be "assassinations."
 And the motivations for it were quite diverse, too. Straightforward revenge, manipulation to come out on top of a deal, removal of a rival Syndicate's leadership...
 As the purpose of assassinations was to pursue a much cleaner approach to getting things done that does not draw too much attention to the contractor, only a few individuals were capable enough to carry out the tasks to satisfaction.
 So, many people seek out the Shi Association and its associate Offices...
-**Interviewer:** As far as I'm aware, the Shi association has always been rather short on manpower—which makes me wonder, why does your branch primarily use bows, which are notoriously difficult to use?
-**Interviewer:** From what I hear, the southern branch is still trying to rebuild from the devastating blow it suffered...
+**Prowadzący wywiad:** As far as I'm aware, the Shi association has always been rather short on manpower—which makes me wonder, why does your branch primarily use bows, which are notoriously difficult to use?
+**Prowadzący wywiad:** From what I hear, the southern branch is still trying to rebuild from the devastating blow it suffered...
 It's true. While the Shi Association has always had more than enough contracts, they never had enough Fixers under their employment to carry them out.
 **Faust:** You ask many questions.
 After that curt reply, the child walked up toward the wide-open terrace of the building.
 The rain had grown into a torrential downpour.
 **Faust:** I am aware of what occurred in the southern branch. That many of them were turned into books by the Library, and that the entire branch is at the risk of falling apart for... internal reasons that cannot be made public record.
-**Interviewer:** …….
+**Prowadzący wywiad:** …
 **Faust:** Let us explore a different subject.
 **Faust:** What thoughts come to mind when you hear the... rain?
-**Interviewer:** Hm? Rain?
+**Prowadzący wywiad:** Hm? Rain?
 The interviewer put down her teacup and stood next to the child.
-**Interviewer:** Well, it's... loud. I can't hear a thing over the downpour, even though we're right next to a busy market street.
+**Prowadzący wywiad:** Well, it's... loud. I can't hear a thing over the downpour, even though we're right next to a busy market street.
 **Faust:** That would normally be the case.
 **Faust:** But focus. Does it not sound as though the din of this downpour is consolidating into a single thread?
-**Interviewer:** Uh... a single... thread?
+**Prowadzący wywiad:** Uh... a single... thread?
 **Faust:** While it may sound as though the patterns in which raindrops fall are completely random, one can find the rules that connect them. Connect and tie those rules with one another, and eventually... they consolidate into one sound.
-**Interviewer:** Um...
+**Prowadzący wywiad:** Um...
 **Faust:** Once that sound has been isolated, the other sounds come alive—pattering footsteps as people hurriedly flee from the rain, rustling of unfurling umbrellas, irate drunkards picking a fight...
 The interviewer wasn't sure what the child was talking about, but it was clear that the child's eyes had narrowed into a cold, focused glare.
 Then…
 ... she eventually picked up that the child had drawn the long bow's string, testing the weapon's elasticity.
-**Interviewer:** …!
+**Prowadzący wywiad:** …!
 **Faust:** Full draw.
 There was a faint whistle of an arrow, but it went buried and unnoticed in the downpour.
 If anything did change, it was that the downpour had grown even louder.
 And that the arrow had left the child's hand.
 **Faust:** Contract fulfilled.
-**Interviewer:** Wait, did... did that just kill somebody?
+**Prowadzący wywiad:** Wait, did... did that just kill somebody?
 **Faust:** Indeed. The target designated by this contract is dead.
-**Interviewer:** But, uh... I don't see anything or anyone out there. Oops, my tea—
+**Prowadzący wywiad:** But, uh... I don't see anything or anyone out there. Oops, my tea—
 The interviewer leans outside the window and into the rain, searching for the supposed target, but nothing comes into her view.
 **Faust:** In the extremely narrow, liminal space between buildings...
 **Faust:** ... was the target, kneeling and hiding with bated breath.
-**Interviewer:** And you... found this person in the rain, and... hit them?
+**Prowadzący wywiad:** And you... found this person in the rain, and... hit them?
 The child paid no mind to the flabbergasted interviewer and sipped on her cup of tea, which had cooled and become rather tepid.
 **Faust:** Indeed, the bow must be a rather difficult weapon to use.
 **Faust:** Just as it is difficult to walk a long distance without spilling the contents of a full teacup...
 **Faust:** So, this tool and occupation does not make for a particularly popular career path. In fact, most hardly even consider this line of work.
 **Faust:** And Shi Association seeks to exploit that very gap in imagination.
-**Interviewer:** …….
+**Prowadzący wywiad:** …
 The interviewer admires the child from behind, her eyes full of awe.
 The child's quiver was filled with numerous arrows, which, given the rumors of how lower-ranking Fixers were issued fewer arrows, implied that the child must be a Fixer recognized as an expert even among those in the Association.
 **Faust:** Yes, it is difficult to use. However, once mastered, this will make every contract a success.
 **Faust:** The Shi Association does not have many Fixers, because...
 **Faust:** ... only those who master the difficult techniques can remain here.
 The interviewer's hand moved hurriedly over her notepad.
-**Interviewer:** Amazing...! Impressively done with just a single arrow.
-**Interviewer:** Oh, that reminds me—I once heard there was this legendary archer who only ever carries a single arrow for their contracts!
+**Prowadzący wywiad:** Amazing...! Impressively done with just a single arrow.
+**Prowadzący wywiad:** Oh, that reminds me—I once heard there was this legendary archer who only ever carries a single arrow for their contracts!
 **Faust:** ... Faust is also quite interested in learning the truthfulness of that story.
 The child's words would make for rather nice quotes, yes, but... what filled the interviewer's notepad was the vivid depiction of the child's remarkable feat of dexterity and precision that cleared the contract in one fell swoop.
-**Interviewer:** Whew... wow. I never thought I'd get to witness something this awesome with my own two eyes. This'll make for an excellent article.
+**Prowadzący wywiad:** Whew... wow. I never thought I'd get to witness something this awesome with my own two eyes. This'll make for an excellent article.
 **Faust:** Detailed descriptions are fine. However, please note that recording of exact locations, times, and behaviors is—
-**Interviewer:** Oh, of course! Of course, I wouldn't dare write them down.
+**Prowadzący wywiad:** Oh, of course! Of course, I wouldn't dare write them down.
 **Faust:** ... Very well.
 **Faust:** With these bows, Fixers at the Shi Association's eastern branch train their hearts to maintain the perfect balance, and employ that tranquility out in the field.
 **Faust:** Those who cannot find and maintain that balance are bound to be easily swayed by emotions, which is what may lead one to commit a singular mistake that will cost them their life.
 **Faust:** Avoiding that is the purpose of our training.
-**Interviewer:** Mmhm, mmhm. Yes...
+**Prowadzący wywiad:** Mmhm, mmhm. Yes...
 **Faust:** Also, it must be said that Shi Association Fixers enjoy a higher rate on average than Fixers of other specializations.
-**Interviewer:** ... Come again?
+**Prowadzący wywiad:** ... Come again?
 **Faust:** Please write a good article to promote our recruitment rates.
-**Interviewer:** U-uh, where are you going?
+**Prowadzący wywiad:** U-uh, where are you going?
 **Faust:** To retrieve the arrow and confirm the target's status.
 **Faust:** The cost of bowblade arrows is non-negligible.
 ... With that, the child left the interviewer in the abandoned building.
-**Interviewer:** ... Wait, this whole thing was for a recruitment promotion fluff piece?!
+**Prowadzący wywiad:** ... Wait, this whole thing was for a recruitment promotion fluff piece?!
 The interviewer grumbled upon realizing why she had been called here to begin with, but all that annoyance evaporated when she looked down at her notepad.
 The child used her for a fluff piece, yes... but what she saw today was certainly valuable.
-**Interviewer:** Well, I guess that's the admission fee, then.
+**Prowadzący wywiad:** Well, I guess that's the admission fee, then.
 She smiles wryly as she chugs the rest of her tea,
 already formulating what the first hook for the article would be.
 
-## P10214 — Akolitka Wskazującego: 【Karteczka】
+## P10214 — Prozelita Wskaziciela: [Karteczka]
 
 【To Faust】
 【Consume your vocal cords, boiled for 14 seconds in simmering salt water, as part of your dinnertime meal】
-**Faint-hearted Messenger** (*The Index Messenger*): .......
-**Faint-hearted Messenger:** Will you be all right?
-**Faust** (*The Index Proselyte*): It is the Will of the Prescript. I merely ensure that it is fulfilled.
-**Faint-hearted Messenger:** ... There seem to be more Prescripts of this sort lately.
-**Faint-hearted Messenger:** Last time, a Proselyte received a Prescript telling them to grill their own head medium-rare and serve it to their neighbor...
-**Faint-hearted Messenger:** Does that not make you... scared?
+**Bojaźliwy posłaniec** (*Posłaniec Wskaziciela*): .......
+**Bojaźliwy posłaniec:** Will you be all right?
+**Faust** (*Prozelita Wskaziciela*): It is the Will of the Prescript. I merely ensure that it is fulfilled.
+**Bojaźliwy posłaniec:** ... There seem to be more Prescripts of this sort lately.
+**Bojaźliwy posłaniec:** Last time, a Proselyte received a Prescript telling them to grill their own head medium-rare and serve it to their neighbor...
+**Bojaźliwy posłaniec:** Does that not make you... scared?
 **Faust:** The Prescript knows it all.
 **Faust:** And consequently, Faust, who submits to the Prescript, is equivalent to knowing it all.
 **Faust:** As such, there can be no place for fear.
@@ -694,30 +694,30 @@ already formulating what the first hook for the article would be.
 【Within 1 week, rendezvous with other Proselytes at the intersection at Block B and walk the streets】
 【Postscript: Walk by following the Proselyte who arrives last】
 **Faust:** The texture of the slip is different.
-**Faint-hearted Messenger:** It was given to me by a Messenger of another District.
-**Faint-hearted Messenger:** Wait... The Prescript you received yesterday—didn't it tell you to eat your...
+**Bojaźliwy posłaniec:** It was given to me by a Messenger of another District.
+**Bojaźliwy posłaniec:** Wait... The Prescript you received yesterday—didn't it tell you to eat your...
 **Faust:** It is rather outdated to think that one cannot vocalize without vocal cords.
-**Faint-hearted Messenger:** A-apologies.
+**Bojaźliwy posłaniec:** A-apologies.
 **Faust:** That wasn't meant as a demand for apology, but... very well.
 **Faust:** Hmm... I think I now understand how to carry out this Prescript.
-**Faint-hearted Messenger:** Really? But it seemed... quite cryptic...
-**Faint-hearted Messenger:** How do you plan to execute it?
+**Bojaźliwy posłaniec:** Really? But it seemed... quite cryptic...
+**Bojaźliwy posłaniec:** How do you plan to execute it?
 **Faust:** ... I'll tell you when we meet again.
 【To Faust】
 【Climb to the rooftop of a building 3 stories or higher and wave your hand while looking down for 1 minute】
 **Faust:** A simple enough Prescript. And that is...?
-**Faint-hearted Messenger:** I received a Prescript telling me to deliver extra fabric to you.
+**Bojaźliwy posłaniec:** I received a Prescript telling me to deliver extra fabric to you.
 **Faust:** ... It has been a while since I last received more fabric for patching.
-**Faint-hearted Messenger:** Congratulations. If you receive it just once more, you might be able to lengthen your cloak.
+**Bojaźliwy posłaniec:** Congratulations. If you receive it just once more, you might be able to lengthen your cloak.
 **Faust:** Perhaps.
-**Faint-hearted Messenger:** By the way, how did you carry out the Prescript from last time?
-**Faint-hearted Messenger:** You said you'd tell me when we met again.
+**Bojaźliwy posłaniec:** By the way, how did you carry out the Prescript from last time?
+**Bojaźliwy posłaniec:** You said you'd tell me when we met again.
 **Faust:** ... For an entire week, I kept walking around the intersection at Block B.
 **Faust:** I walked in a wide loop with neither a start nor finish. In that way, I was able to fulfill the Prescript even when new Proselytes joined the group.
-**Faint-hearted Messenger:** ......
-**Faint-hearted Messenger:** The way you're progressing, the Prescript may grant you a sword of your own rather than mere fabric.
+**Bojaźliwy posłaniec:** ......
+**Bojaźliwy posłaniec:** The way you're progressing, the Prescript may grant you a sword of your own rather than mere fabric.
 **Faust:** If that is where the Prescript leads me.
-**Tailor** (*The Carnival*): Got Prescript? Not much time. Need tailoring? Give fabric.
+**Krawiec** (*Karnawał*): Got Prescript? Not much time. Need tailoring? Give fabric.
 **Faust:** The Tailor has arrived. I must take my leave.
 【To Faust】
 【Enter as the third customer of the day to a restaurant that sells chickens, and leave last】
@@ -728,25 +728,25 @@ already formulating what the first hook for the article would be.
 【Kill the liar within the alley within alleys】
 **Faust:** It seems you haven't followed the Prescript for quite some time.
 **Faust:** There is no other explanation as to why a Messenger's long cloak could be sliced through with such ease.
-**Faint-hearted Messenger:** Gah...
+**Bojaźliwy posłaniec:** Gah...
 **Faust:** The different texture of the paper slip. The instructions that have become too intuitive. The unlimited deadline—as though someone had intended to allow me some room for flexibility. It all seemed too convenient to be true.
 **Faust:** It wasn't hard to deduce the liar's identity.
-**Faint-hearted Messenger:** Ngh... W-wait!
+**Bojaźliwy posłaniec:** Ngh... W-wait!
 **Faust:** ... With this, I will be able to "kill the liar."
-**Faint-hearted Messenger:** I... I was only undertaking the Prescript myself!
-**Faint-hearted Messenger:** I was told to make false Prescripts and distribute them to the Proselytes... h-here, look—
+**Bojaźliwy posłaniec:** I... I was only undertaking the Prescript myself!
+**Bojaźliwy posłaniec:** I was told to make false Prescripts and distribute them to the Proselytes... h-here, look—
 **Faust:** Interesting. That, however, doesn't seem to be the direction to which the Prescript intended to lead you.
-**Faint-hearted Messenger:** ... What?
+**Bojaźliwy posłaniec:** ... What?
 **Faust:** I mean to say that *not* following the Prescript could have been a way to serve its Will.
-**Faint-hearted Messenger:** B-but... That makes no sense! That's not—
+**Bojaźliwy posłaniec:** B-but... That makes no sense! That's not—
 **Faust:** A warning, perhaps, that one must not be so easily swayed by what is visible.
 
-## P10215 — Dom Pajęczyn: Uczeń Serdecznego
+## P10215 — Dom Pająków: Uczeń z Serdecznego Palca
 
 A Faust posed a contemplative query.
 "What, among all conceivable artwork, would constitute the *true* apogee of art—the one absolute piece that an artist could possibly create?"
 And that singular inquiry is where the beginning of *this* Faust's record is situated.
-**Faust** (*The Ring Apprentice*): How do you find the intercostal musculature, Fascia?
+**Faust** (*Uczennica Serdecznego Palca*): How do you find the intercostal musculature, Fascia?
 Fragments of flesh, caged between plates of dull iron, quivered intermittently.
 The heart melodized an arrhythmic cadence, while the vasculature, arborizing in no particular order, convulsed and twitched liberally.
 The thing gave no response. Or perhaps "could not respond" would be a more precise statement,
@@ -767,7 +767,7 @@ Faust's observation does justice to the present state of being. The only remaini
 **Faust:** Sorry, Fascia. Your absorption of the corpus ought to be accompanied by a more stimulating conversation...
 **Faust:** The wait won't be long, though. A critique symposium is scheduled for today with the other Apprentices.
 **Faust:** It did require some degree of effort to convince those laypeople who have no interest in this study of art, but...
-**Don Quixote** (*The Index Apprentice*): Ah...! Y-Young Faust.
+**Don Quixote** (*Uczennica Wskaziciela*): Ah...! Y-Young Faust.
 **Faust:** How puzzling. Faust does not recall extending an invitation to Don Quixote.
 **Don Quixote:** V-verily, that is... I did ch-chance to overhear thee c-conversing with another Apprentice... a-and... uh, I, too, have a g-goodly store of s-stories for thee, so... Hehe...
 **Don Quixote:** F-few there be that lend an ear to m-my words... and I y-yet have many a tale to recount about Fixers. F-forsooth, the thirst for the lore of Fixers is not s-sated easily, no matter h-how much one learneth...
@@ -814,9 +814,9 @@ Even today, in this very moment, Faust stands in anticipation of the day that is
 **Faust:** "... Faust...?"
 With a question mark.
 
-## P10216 — Biuro Świtu Fikser
+## P10216 — Fikser Biura Jutrzenka
 
-**Faust** (*Dawn Office Fixer*): [.......]
+**Faust** (*Fikser Biura Jutrzenka*): [.......]
 **Faust:** [It has been determined that this case merits preservation as a record. The following is the case record pertaining to today's request.]
 **Faust:** [Case Name: Thousand Needles.] [Serial Code: Dn-00113.] [Grade: Urban Legend.]
 **Faust:** [The case has now developed to a point where assigning codes beginning with "A-" to the victims no longer serves any practical purpose.]
@@ -878,15 +878,15 @@ With a question mark.
 | 10202 | Agent porządkowy 2. poziomu W Corp.: historia Faust | PL |
 | 10203 | Ocalała pracownica Lobotomy Corporation: historia Faust | PL |
 | 10204 | Dzierżąca: historia Faust | PL |
-| 10205 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust | EN (fallback) |
-| 10206 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust | EN (fallback) |
+| 10205 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust | PL |
+| 10206 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust | PL |
 | 10207 | Lobotomy E.G.O::Żal: historia Faust | PL |
-| 10208 | Salsu Rodu Ostrza: historia Faust | EN (fallback) |
-| 10209 | Kamerdynerka Wichrowych Wzgórz: historia Faust | EN (fallback) |
-| 10210 | P10210 | EN (fallback) |
-| 10211 | P10211 | EN (fallback) |
-| 10212 | P10212 | EN (fallback) |
-| 10213 | P10213 | EN (fallback) |
-| 10214 | P10214 | EN (fallback) |
-| 10215 | P10215 | EN (fallback) |
-| 10216 | P10216 | EN (fallback) |
+| 10208 | Zabójca Rodu Ostrza: historia Faust | EN (fallback) |
+| 10209 | Butler Wuthering Heights: historia Faust | PL |
+| 10210 | P10210 | PL |
+| 10211 | P10211 | PL |
+| 10212 | P10212 | PL |
+| 10213 | P10213 | PL |
+| 10214 | P10214 | PL |
+| 10215 | P10215 | PL |
+| 10216 | P10216 | PL |

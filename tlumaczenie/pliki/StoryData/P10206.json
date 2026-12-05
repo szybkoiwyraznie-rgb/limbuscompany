@@ -1,0 +1,179 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Przepraszam za długie oczekiwanie. Zamówienie przyjmie Faust.",
+      "kr_sha256": "515d73a8ddb8d7e9049d2abdb7d0b24c85240831919388df184a17c4d5f7d2ce",
+      "en_sha256": "bd9680a0f923b04f13f83530f082da279d514515a308378b058b2cf59541804d"
+    },
+    "dataList[id=10].content": {
+      "pl": "Mleko dolane później powoduje szybką denaturację białek. Dochodzi przy tym do istotnej utraty walorów smakowych i aromatycznych, w związku z czym…",
+      "kr_sha256": "9c8a7be76c69b4d722548aa18a33d826b89ef4056b47ca47304a60fe78d9de93",
+      "en_sha256": "3db126fa968a36dd208d7d905e3c82916dab5a79f5bfc48ca27eaa1770c8bc93"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Zanosi się na to, że Faust długo nie skończy tego kazania, więc poczekajmy chwilę.",
+      "kr_sha256": "581024b3969d82ba56ccbffd2163f8583d7c4c71c4bf0adfbe45837368d8b0f4",
+      "en_sha256": "fdad119cc424d1ef8f81444a938439b2930c9d34c26f19aa8ea229d396c65d1a"
+    },
+    "dataList[id=12].content": {
+      "pl": "Chwilę później…",
+      "kr_sha256": "b87443e858bdca64bc8941cb0f6523f54d320f0712d30978ad7e40db3e72bdd9",
+      "en_sha256": "a474e1e2c3e725a92ae1667fef4b5fc15cb69ed8567460d93fb998b934eb5bd2"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Tak, następne zamówienie, proszę.",
+      "kr_sha256": "61297329d03eebe67a88b3d000b7b638407a7d9613872e9c40af44d6d7d57093",
+      "en_sha256": "f3292cfffe20a9e6378a7946bd78c4a982b683ddb4021198d537602868100f1f"
+    },
+    "dataList[id=14].content": {
+      "pl": "Przed Faust, która wyglądała na mocno zmęczoną, podeszła kolejna osoba.",
+      "kr_sha256": "3b1bc747a4f505b3410d30d309a8bf4adab10f503858c2f26e01faab112c17b5",
+      "en_sha256": "89ca41fa6e08ee1d035b6d2bc67ec4ed3750eece35d08302211b83f96db0da8c"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ach, ja nie w sprawie zamówienia…",
+      "kr_sha256": "a7573180cdce1717da2f925f4908017c5cca4cbb84c41f5efd4938fdd74ddadc",
+      "en_sha256": "031c185fd7baaaa3fa4f558cf02d85311581c4168194bed98e7fc14a016f5fa4"
+    },
+    "dataList[id=16].content": {
+      "pl": "Jeśli chodzi o sprawę Stowarzyszenia, to w tej chwili pracuję w kawiarni, więc nieco później…",
+      "kr_sha256": "51d62afe59f0d860c0d049fb140302cd8ef970c866f8dbce27a1fbda7af86ea4",
+      "en_sha256": "78772d1444f1456e5436911e8cf16407ecc1e39d3943c99ffed8cb11fb21a616"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ach! Nie, nie, w recepcji powiedzieli, że panią Faust znajdę tutaj. Chodzi o sprawę z niedawnego zlecenia… Ach, wizytówka…",
+      "kr_sha256": "2182519dd63bfbe5f87fc6929d23d8bda2558574026fe3e78c40090b0acb7928",
+      "en_sha256": "dcdccfb37f1c50a1b4676388b4d411ea3857df37857fe86c038de69119588911"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Zatem chodzi o rozliczenie.",
+      "kr_sha256": "f0a8cc838422a6b80cc525392ac1beb8d7ca7edb14aea251406329111f3aec3e",
+      "en_sha256": "2aa0af62da99f9f8ee7ac4e4463a07c3ff7b60d242b39cca96271b89598ae8b8"
+    },
+    "dataList[id=19].content": {
+      "pl": "Faust pracuje teraz w kafejce, ale tę kafejkę prowadzą wyłącznie ochotniczo ci spośród Fikserów Stowarzyszenia Seven, dla których herbata to głęboka pasja.",
+      "kr_sha256": "a2c1af32d6134f984979c62bcfef028384118a3cfe911040dca7f01af4633705",
+      "en_sha256": "9f5db6d9a5b08f2b53c93229199d9cc160089ab6b249e544f3c4e57e1447c55c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Mała, zatłoczona kafejka. Faust stanęła przy stoliku i odezwała się spokojnym głosem.",
+      "kr_sha256": "6310cba0c627b15426db8642e374880481cdca31ebeadcc7bb722eff9c485be6",
+      "en_sha256": "07abb4ee53e8c9e043793f2af21720d628ccd3688e5fc3cb32f5ca4404656f1b"
+    },
+    "dataList[id=20].content": {
+      "pl": "Poza ustalonymi godzinami oczywiście wracają do roli Fikserów Seven i zajmują się swoją robotą.",
+      "kr_sha256": "459fdb059d309a77507c5e6bc82da6147835956a3167d9e5a2ccb27a5612ab04",
+      "en_sha256": "5676e88c92e82d62df1d7486b476418e7fcacec82cd9209f7241062b9f7e2615"
+    },
+    "dataList[id=21].content": {
+      "pl": "Jej główne zadanie to zbierać informacje od innych Fikserów, którzy prowadzili dochodzenia w zleceniach przyjętych przez Seven, i wyciągać z nich wnioski.",
+      "kr_sha256": "e918e5223cb69f36bbeef54e057177ba474efda3a7857236cddeb3dbb11333ec",
+      "en_sha256": "5b04a40d3d446396219899286a425e67d62715b4ef78c61daaa8c31d450eb5d5"
+    },
+    "dataList[id=22].content": {
+      "pl": "A poza tym…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=23].content": {
+      "pl": "Jak zapewne wiadomo, jeśli rozliczenie także zostanie powierzone Seven, udzielamy pewnego rabatu na opłatę za zlecenie. Oczywiście, gdyby zależało komuś na tańszym wariancie, można też skorzystać z biur współpracujących.",
+      "kr_sha256": "24fffc5ae2f64b5e01bd4b6df4d05fc20662ec1def9cf9def43c09ff15ee8f01",
+      "en_sha256": "7b209a21961440c26e1c927d030af19d208b7d5a732d1a4c3309a0560c30ed27"
+    },
+    "dataList[id=24].content": {
+      "pl": "Jeśli dalej zostanę przy Seven… to rozliczeniem zajmie się pani?",
+      "kr_sha256": "6f546639d6a3dca0b21c96ce495b071c823e166b9217bb570348422b1dc63c0a",
+      "en_sha256": "cd9dc3740e067a27dd3ca3055e0a5cfe15aae3b2b2961b507137b6e166ea7638"
+    },
+    "dataList[id=25].content": {
+      "pl": "Tak jest.",
+      "kr_sha256": "7dc9e6ad383d96cb3709c9ecf8f311deaae55e8ae2405cffa47977447d8e4a0d",
+      "en_sha256": "f3c093c166d451bbdbe09c96841e9991d4e39241aa4f8c0b33551c37b0dbf6b7"
+    },
+    "dataList[id=26].content": {
+      "pl": "W takim razie… chcę dalej zlecać to Seven. Pani umiejętności są przecież sławne pod niejednym względem.",
+      "kr_sha256": "bae137206b972cab0a8d8321dcd1894cfba7bc7f1da278571ea2e5abbf8a556c",
+      "en_sha256": "60f1dea665be831e2532d4d8f398f3ded5cdbed0edf7848bf5cba2ada96be376"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Mądry wybór.",
+      "kr_sha256": "b6f8ae216353b20f58e31b72597b52c680886c490fa46736f408a7583670bfd5",
+      "en_sha256": "369ef8a25705f2fa327e43b24d61578fd1653ea25e619b29e85a85d30d9103f5"
+    },
+    "dataList[id=28].content": {
+      "pl": "Drugim jej zadaniem są rozliczenia.",
+      "kr_sha256": "d270b06706299517482a2e6c97bc82e3be2eb65d8cdb1ffeb14e1aa5051cd42f",
+      "en_sha256": "8541180af61ad9e73714b95f73710b72e2e0744e9ece17fe025ee60d85fe75b5"
+    },
+    "dataList[id=29].content": {
+      "pl": "A rozliczenie to…",
+      "kr_sha256": "e82c763c43a31007cef914391a605fb7462bbda55f079ff3bc7a7780a653156d",
+      "en_sha256": "ff220b7fef18ea42ca9ba6249ab2b122145200b2804dd49535ca45a7f01c87e4"
+    },
+    "dataList[id=2].content": {
+      "pl": "Herbata z mlekiem, rozumiem. Czy liście cejlońskie będą odpowiednie? Jeśli nie ma szczególnych życzeń co do temperatury, przygotujemy ją w 94 stopniach Celsjusza.",
+      "kr_sha256": "6a6bce19e15f9d281df7a5ba82049f0094a66e9835922f97ee9ef000b968808a",
+      "en_sha256": "b16dafc5430d81a14281dd9deb9213040f16f0ff2e84bd575b62a89d60b50d36"
+    },
+    "dataList[id=30].content": {
+      "pl": "To już wszyscy z listy. Teraz na drugie piętro, Heathcliff.",
+      "kr_sha256": "cc327a82c0a1ba76b6b529db16c12af614297a1fee4d2198e373989e9e0fa063",
+      "en_sha256": "4b40f8251a9b74c8d9020afadf8e5101c167537e010b4cc90dcd014bcfec9b37"
+    },
+    "dataList[id=31].content": {
+      "pl": "Bezwzględna zemsta na sprawcach wykrytych w poprzednim zleceniu albo ich wytępienie. Takie rzeczy.",
+      "kr_sha256": "51c95c77aea0636c8196013e085618f6bbf99d40aac54528657758fcfcb8b453",
+      "en_sha256": "5745943f02a824ecb59c14af725a32a60cee7f75fe75ce997fafa869fb722383"
+    },
+    "dataList[id=32].content": {
+      "pl": "Tak, Faust to Fikserka, która w obu dziedzinach cieszy się uznaniem.",
+      "kr_sha256": "df93fcbb50eb2bd50c92ec535f3839ca1de415b0223a17f1c9a1ef5b5e837cc2",
+      "en_sha256": "d2b09a00cabd289bf77978e457004f6a7db33389cd6c20dd86d133e5bbf38f5a"
+    },
+    "dataList[id=33].content": {
+      "pl": "Czy chodzi o parzenie herbaty,",
+      "kr_sha256": "5ec7d16ea10d4c1713ba91d857bbac3207a0fa0bfb56898f4e79d778419ac08a",
+      "en_sha256": "167201553afca732b9d67bcb40701f3f9c87447dea9f0fb9d9a0f004cd3916bb"
+    },
+    "dataList[id=34].content": {
+      "pl": "czy o cięcie ludzi.",
+      "kr_sha256": "c710e864d1af20cedb53a023711b09b055de0ce2137b8f313d8be186b835f783",
+      "en_sha256": "b7faa54ef838ceb9d5c5e2cb11bea387baf51a1793a5a79c303574b0b8a13348"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wielkie szkła okularów pobrzękują, a cichy głos coraz bardziej przyspiesza.",
+      "kr_sha256": "cb40b4d622c33a52cff88a09270c66de13a3036d1ea6d8445f7b170d58e85fe7",
+      "en_sha256": "5b1c3a41f3c3bacc2a1819dd33c82e307f41b19697e674f4362849092c5377ed"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jedna łyżeczka cukru, rozumiem. Czy pierwszą filiżankę mamy podać już nalaną? Możemy też podać ją bez wylewania wody, którą ogrzewamy naczynie.",
+      "kr_sha256": "1d1dceb57894b19163e474e627ec112c7b5e0e936d19d4f7af362ed5527f4e1d",
+      "en_sha256": "6c9bc72c84d4667d4f4cff416756aed3bd3ab1c0c08f98a6f4d5ba2179163ff7"
+    },
+    "dataList[id=5].content": {
+      "pl": "Zawzięty stukot maszyn do pisania mógłby zagłuszyć jej głos, ale ona podnosi głos do jego poziomu i ani myśli zwalniać.",
+      "kr_sha256": "97502776408ac9f3aa7b75423928f30327f9135b8837fdc0fc60fed14cc1d4bc",
+      "en_sha256": "676e3bd9c30bf72013b6cee8ee98ca3672a44f05d3241da72243c072be1ab6a1"
+    },
+    "dataList[id=6].content": {
+      "pl": "Aż tu nagle - stop.",
+      "kr_sha256": "1ccd832a56df3b75fe65dfc958bb3e6d2766d55c18f3ca18be5d919e8801db4b",
+      "en_sha256": "f2894ef8b957b43f3285d05c0f1074c1b565124d827c01d18cd7938aeb874c70"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jedno słowo, które padło z drugiej strony stolika, wszystko zatrzymało.",
+      "kr_sha256": "6da2ae100a9a0ba88c4bdfcd6f2325cf1f5f1fa00de11078e778b0a0d81f4729",
+      "en_sha256": "27e1a799e29caf3b24ee8ed5fb9be914ed581567afe2fb2c87180b6912a01ac8"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Czy wolno zapytać, w jakim celu potrzebny jest mlecznik?",
+      "kr_sha256": "d6c0f65e9ce1f61822b0ef62d1f67f37f17563889e3f1198ec6886d76a48eaf3",
+      "en_sha256": "ce4102e1a3708639929b224a0cbded11cded798475c742c8150c0a9d66f53c23"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jeśli preferowana jest większa ilość mleka, możemy to uwzględnić. Natomiast dolewania mleka po nalaniu herbaty wolałabym nie zalecać.",
+      "kr_sha256": "be700f29d36cf14219920f1ea1bea44c7957c17dd774337420e9eb3774d64e1f",
+      "en_sha256": "29ed8cc2e9b565ea3b2e9105d6bd523c935a63ed8f6e9f337d80440e909fb412"
+    }
+  }
+}

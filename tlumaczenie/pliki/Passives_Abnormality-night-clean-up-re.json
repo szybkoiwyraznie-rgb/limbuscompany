@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=142001].name": {
-      "pl": "Bestowed Mission",
+      "pl": "Powierzona misja",
       "kr_sha256": "a1265fec26a56b487afc27ce087d652ffa4442c4c79ce5170eb1a166fa87aaf1",
-      "en_sha256": "978f2591f830d32f3cd0c14a9fa7dc0637088a4a3d4d4c7a83225dbac905dff8",
-      "origin": "ai"
+      "en_sha256": "978f2591f830d32f3cd0c14a9fa7dc0637088a4a3d4d4c7a83225dbac905dff8"
     },
     "dataList[id=142101].desc": {
       "pl": "rozpoczyna walkę z 10% mniej HP (łącznie z Częściami)",
@@ -19,10 +18,9 @@
       "origin": "ai"
     },
     "dataList[id=142101].name": {
-      "pl": "Wounded in Battle",
+      "pl": "Rany odniesione w walce",
       "kr_sha256": "f6d933c7f1fc9d375610d67fab9d3db376ab242d3654fb60a58dc23b905159e9",
-      "en_sha256": "226b1b8457410579e01724ba89998c3885019e0eadd023c0a200e8abe45bc3c7",
-      "origin": "ai"
+      "en_sha256": "226b1b8457410579e01724ba89998c3885019e0eadd023c0a200e8abe45bc3c7"
     },
     "dataList[id=9018601].desc": {
       "pl": "przy wejściu na etap, zyskuje [RepressedMurderousIntendHard]",
@@ -31,10 +29,9 @@
       "origin": "ai"
     },
     "dataList[id=9018601].name": {
-      "pl": "Received Mission",
+      "pl": "Otrzymany rozkaz",
       "kr_sha256": "25c327f98fa6f8ac66c6df06e88b3d1ea62203a6150ed30ada7b61bf0ac51b0a",
-      "en_sha256": "df488b634bc03a50eb3a4ed2c0e0aba2ce3c821a6fa28b4a2a57cc90e34ab08f",
-      "origin": "ai"
+      "en_sha256": "df488b634bc03a50eb3a4ed2c0e0aba2ce3c821a6fa28b4a2a57cc90e34ab08f"
     },
     "dataList[id=9018705].desc": {
       "pl": "jeżeli wchodzi po Drugiej Fali, wchodzi z 30 SP\nwszystkie jednostki biorące udział w tej walce nie mogą się wycofać",
@@ -45,8 +42,7 @@
     "dataList[id=9018705].name": {
       "pl": "Noc w Zaułkach",
       "kr_sha256": "3d7e98bced7f9c124a84f1f236d24839e28cbfdcc951995f0412a6ac872d7de7",
-      "en_sha256": "e5f2adbd5502fca9fea59d7f8e74ae74f5fc71b3965f29cbf6bac10035135c47",
-      "origin": "ai"
+      "en_sha256": "e5f2adbd5502fca9fea59d7f8e74ae74f5fc71b3965f29cbf6bac10035135c47"
     }
   }
 }

@@ -1,0 +1,122 @@
+# K18 — formy Tłumacza (LC_PL7 i tytuły Tożsamości z Personalities) w tekstach AI (E-113).
+# Kolumny: zakres (fragment KR / ^plik :: adres / @plik) / wzorzec regex / zamiana / uwaga. Kolejność ma znaczenie.
+# Zasady: tylko origin: ai; bez zmian interpunkcji i stylu; „Ojciec X” / „Uczeń X” w tekstach AI (decyzja Właściciela);
+# żeńskie formy tego samego słowa zostają (Fikserka, Szefowa, Dowódczyni, Docentka); inne słowo → forma Tłumacza,
+# przy kobiecie w formie żeńskiej (jak „Uczennica X” — decyzja Właściciela): Agentka porządkowa, Szefowa porządkowych, Poborczyni siłowa.
+# Wpisy jednostkowe (przed regułami ogólnymi)
+^BattleKeywords.json :: dataList[id=ArrowInTheEyeFau].desc	osobowości Shi Wschodnia Sekcja 3 Faust	Tożsamości Wschodnia Sekcja 3 Stowarzyszenia Shi Faust	동부 시 협회 3과 (tytuł Tłumacza), 인격 = Tożsamość
+^BattleKeywords.json :: dataList[id=MarkOfButler].desc	Ryośu, Głównej Kamerdynerki Rodziny Edgara	Ryōshū, Chief Butler Rodu Edgarów	에드가 가문 치프 버틀러 (tytuł Tłumacza)
+^BattleKeywords.json :: dataList[id=MarkOfButler].name	\AOznaczenie Kamerdynera\Z	Oznaczenie Butlera	버틀러 = Butler (Tłumacz)
+^Bufs.json :: dataList[id=ArrowInTheEyeFau].desc	osobowości Shi Wschodnia Sekcja 3 Faust	Tożsamości Wschodnia Sekcja 3 Stowarzyszenia Shi Faust	동부 시 협회 3과 (tytuł Tłumacza), 인격 = Tożsamość
+^Bufs.json :: dataList[id=MarkOfButler].desc	Ryośu, Głównej Kamerdynerki Rodziny Edgara	Ryōshū, Chief Butler Rodu Edgarów	에드가 가문 치프 버틀러 (tytuł Tłumacza)
+^Bufs.json :: dataList[id=MarkOfButler].name	\AOznaczenie Kamerdynera\Z	Oznaczenie Butlera	버틀러 = Butler (Tłumacz)
+^GachaTitle.json :: dataList[id=181].content	Dyrektorka Sekcji 4 Stow\. Dieci Południa	Dyrektorka Południowej Sekcji 4 Stow. Dieci	남부 디에치 협회 4과 부장 (tytuł Tłumacza)
+^Walpu8EventText.json :: dataList[id=LobotomyStartTypo_Title_Walpu8_Start].content	\APróba Bursztynowego Zmierzchu\Z	Próba Bursztynowego Świtu	여명 = Świt (어스름 = Zmierzch zostaje w _Appear)
+^EGOgift_walpu10.json :: dataList[id=9297].desc	(?<![\w])dla Rep Outis	dla Szefowej Outis	쐐기 사무소 대표 = Szef Biura Klin
+^StageNode-a1c5p1.json :: dataList[id=10509].title	\APierwsza Oficer\Z	Zastępca kapitana	부선장 = Zastępca kapitana (Smee, Tłumacz)
+^StageNode-a1c5p1.json :: dataList[id=10510].title	\APierwsza Oficer 2\Z	Zastępca kapitana 2	부선장 = Zastępca kapitana
+^PersonalityVoiceDlg/Voice_Gregor_Hook_11207.json :: dataList[id=formation_11207_1].dlg	Pierwszej Oficer	Zastępcy kapitana	쌍갈고리 해적단 부선장 (tytuł Tłumacza)
+# Dom Pająków: angielskie i zniekształcone etykiety → Ojciec / Uczeń X (jak Tłumacz: Ojciec Serdecznego Palca, Uczennica Wskaziciela)
+^Passives.json :: dataList[id=1041502].desc	Wyroczni Abi Yi Sang Domu Pająków:	Dom Pająków — Ojciec Wskaziciela Yi Sang:	거미집 검지 아비
+^Passives.json :: dataList[id=1041502].desc	Rozkwita E\.G\.O::	Rozkwitłe E.G.O::	검지 대행자 - 개화 E.G.O:: 대행 (tytuł Tłumacza)
+^Passives.json :: dataList[id=1041502].desc	Środkowego Uczeń Ishmael Domu Pająków:	Dom Pająków — Uczennica Środkowego Palca Ishmael:	거미집 중지 제자
+^Passives.json :: dataList[id=1041502].desc	Ringu Abi Hong Lu Domu Pająków:	Dom Pająków — Ojciec Serdecznego Palca Hong Lu:	거미집 약지 아비
+^Passives.json :: dataList[id=1041502].desc	Ringu Uczeń Faust Domu Pająków:	Dom Pająków — Uczennica Serdecznego Palca Faust:	거미집 약지 제자
+^Passives.json :: dataList[id=1041502].desc	Wyroczni Mały Palec Uczeń Sinclair Domu Pająków:	Dom Pająków — Uczeń Małego Palca Sinclair:	거미집 소지 제자
+^Passives.json :: dataList[id=1061401].desc	Apprentis Ringu Faust	Dom Pająków — Uczennica Serdecznego Palca Faust	거미집 약지 제자
+^Passives.json :: dataList[id=1061401].desc	Abi Ringu Hong Lu	Dom Pająków — Ojciec Serdecznego Palca Hong Lu	거미집 약지 아비
+^Passives.json :: dataList[id=1061411].desc	Apprentis Ringu Faust	Dom Pająków — Uczennica Serdecznego Palca Faust	거미집 약지 제자
+^Passives.json :: dataList[id=1061411].desc	Abi Ringu Hong Lu	Dom Pająków — Ojciec Serdecznego Palca Hong Lu	거미집 약지 아비
+^Passives.json :: dataList[id=1091502].desc	Uczniowie Fowizmu Ringu	Studenci fowizmu Serdecznego Palca	약지 야수파 스튜던트
+^Passives.json :: dataList[id=1091502].desc	Uczniów Ringu	Studentów Serdecznego Palca	약지 스튜던트
+약지 | 아비 | 제자 | 소지	The Ring Nursefather i The Ring Apprentice	Ojciec Serdecznego Palca i Uczennica Serdecznego Palca	약지 아비 / 약지 제자 (Tłumacz)
+약지 | 아비 | 제자 | 소지	(?<![\w])(przez|Umiejętność|pojawieniu się) The Ring Nursefather(?![\w])	\1 Ojca Serdecznego Palca	약지 아비 (Tłumacz: Ojciec Serdecznego Palca)
+약지 | 아비 | 제자 | 소지	(?<![\w])The Ring Nursefather(?![\w])	Ojciec Serdecznego Palca	약지 아비
+약지 | 아비 | 제자 | 소지	(?<![\w])The Thumb Nursefather(?![\w])	Ojciec Kciuka	엄지 아비 (Tłumacz)
+약지 | 아비 | 제자 | 소지	(?<![\w])The Middle Nursefather(?![\w])	Ojciec Środkowego Palca	중지 아비 (Tłumacz)
+약지 | 아비 | 제자 | 소지	(?<![\w])Korytarza Pinky Nursefather(?![\w])	Korytarza Ojca Małego Palca	소지 아비 (Tłumacz: Ojciec Małego Palca)
+약지 | 아비 | 제자 | 소지	(?<![\w])Nursefathera Wskaziciela(?![\w])	Ojca Wskaziciela	검지 아비 (Tłumacz)
+약지 | 아비 | 제자 | 소지	(?<![\w])Nursefather Wskaziciela(?![\w])	Ojciec Wskaziciela	검지 아비 (Tłumacz)
+약지 | 아비 | 제자 | 소지	(?<![\w])Nursefathera Serdecznego(?![\w])	Ojca Serdecznego Palca	약지 아비
+약지 | 아비 | 제자 | 소지	(?<![\w])Nursefathera Ringu(?![\w])	Ojca Serdecznego Palca	약지 아비
+약지 | 아비 | 제자 | 소지	(?<![\w])Nursefather Środkowego(?![\w])	Ojciec Środkowego Palca	중지 아비
+약지 | 아비 | 제자 | 소지	„Nursefatherów”	„Ojców”	아비 (Tłumacz: Ojciec)
+약지 | 아비 | 제자 | 소지	„Apprentice”	„Uczniów”	제자 (Tłumacz: Uczeń)
+약지 | 아비 | 제자 | 소지	(?<![\w])jego Apprentice(?![\w])	jego Uczennica	검지 제자 (Tłumacz: Uczennica Wskaziciela)
+약지 | 아비 | 제자 | 소지	(?<![\w])Apprentice Wskaziciela(?![\w])	Uczennica Wskaziciela	검지 제자 (Tłumacz)
+약지 | 아비 | 제자 | 소지	(?<![\w])(frakcji|Studenta|działalnością) Ringu(?![\w])	\1 Serdecznego Palca	약지 = Serdeczny Palec (Tłumacz)
+약지 | 아비 | 제자 | 소지	(?<![\w])że Ring\.\.\.	że Serdeczny Palec...	약지 = Serdeczny Palec
+약지 야수파	(?<![\w])sojusznika Fauvist Student of the Ring(?![\w])	sojuszniczego Studenta fowizmu Serdecznego Palca	약지 야수파 스튜던트 (tytuł Tłumacza)
+약지 야수파	(?<![\w])sojuszników Fauvist Student of the Ring(?![\w])	sojuszniczych Studentów fowizmu Serdecznego Palca	약지 야수파 스튜던트
+약지 야수파	(?<![\w])sojusznikom Fauvist Student of the Ring(?![\w])	sojuszniczym Studentom fowizmu Serdecznego Palca	약지 야수파 스튜던트
+크리틱 & @Passives_Abnormality-twth	„Critique	„Krytyki	크리틱 = Krytyka (słownik)
+약지	(?<![\w])(Pointylizmu|Fowizmu) Serdecznego(?! Palca)(?![\w])	\1 Serdecznego Palca	약지 … 스튜던트/도슨트 (tytuł Tłumacza: … Serdecznego Palca)
+중지	(?<![\w])(Brat|Siostra) Środkowego(?! Palca)(?![\w])	\1 Środkowego Palca	중지 작은 형님/아우 (tytuł Tłumacza)
+거미집의 검	(?<![\w])Miecz Domu Pająków(?![\w])	Ostrze Domu Pająków	거미집의 검 (tytuł Tłumacza)
+# Terminy
+지휘팀	(?<![\w])Kapitan Zespołu Dowodzenia(?![\w])	Szef Zespołu Kontroli	지휘팀 팀장 (Tłumacz: Szef Zespołu Kontroli, szefowa Zespołu Kontroli)
+지휘팀	(?<![\w])Kapitana Zespołu Dowodzenia(?![\w])	Szefa Zespołu Kontroli	지휘팀 팀장
+녹빛 여명	(?<![\w])Świt Zieleni(?![\w])	Zielony Świt	녹빛 여명 = Zielony Świt (Tłumacz)
+특이점	(?<![\w])Singularnoś(ć|ci|cią|ciom|ciami|ciach)(?![\w])	Osobliwoś\1	특이점 = Osobliwość (Tłumacz)
+워프	(?<![\w])WARP(?![\w])	Warp	워프 열차 = pociąg Warp (Tłumacz)
+인격	(?<![\w])osobowoś(ć|ci|cią|ciom|ciami|ciach)(?![\w])	Tożsamoś\1	인격 = Tożsamość (słownik, Tłumacz)
+료슈	(?<![\w])Ryośu(?![\w])	Ryōshū	료슈 = Ryōshū (kanon)
+# Tytuły Tożsamości i nazwy organizacji (Personalities *.title Tłumacza)
+검계 살수	(?<![\w])Salsu Rodu Ostrza(?![\w])	Zabójca Rodu Ostrza	검계 살수 (tytuł Tłumacza)
+살수	(?<![\w])Salsusów(?![\w])	Zabójców	살수 = zabójca (Tłumacz)
+살수	(?<![\w])Salsusi(?![\w])	Zabójcy	살수 = zabójca (Tłumacz)
+검계 우두머리	(?<![\w])Mentora Rodu Ostrza(?![\w])	Przywódcy Rodu Ostrza	검계 우두머리 (tytuł Tłumacza)
+쐐기 사무소 해결사	(?<![\w])Rozwiązującego Biura Klin(?![\w])	Fiksera Biura Klin	쐐기 사무소 해결사 (tytuł Tłumacza)
+대표	(?<![\w])Rep (?=Outis(?![\w]))	Szefowa 	대표 = Szef/Szefowa (Tłumacz)
+대표	(?<![\w])Rep (?=Gregor|Oscar|Biura Kropka)	Szef 	대표 = Szef (Tłumacz)
+마침표	(?<![\w])(Biur[oa]) Kropki(?![\w])	\1 Kropka	마침표 사무소 = Biuro Kropka (Tłumacz: Biura Kropka)
+흑수	(?<![\w])Adept(?:ka)? Watahy Heishou - Gałąź (Mao|You|Wu|Si)(?![\w])	Wataha Heishou - Przodownik Gałęzi \1	흑수 - X 필두 (tytuł Tłumacza)
+흑수	(?<![\w])Wataha Heishou - Gałąź Wu, Adept(?![\w])	Wataha Heishou - Przodownik Gałęzi Wu	흑수 - 오 필두 (tytuł Tłumacza)
+흑수	(?<![\w])Wataha Heishou - Adept Gałęzi Wu(?![\w])	Wataha Heishou - Przodownik Gałęzi Wu	흑수 - 오 필두 (tytuł Tłumacza)
+흑수	(?<![\w])Heishou - Mao Adept(?![\w])	Wataha Heishou - Przodownik Gałęzi Mao	흑수 - 묘 필두 (tytuł Tłumacza)
+흑수	(?<=· )Heishou - (Mao|Si)(?= )	Wataha Heishou - Gałąź \1	흑수 - 묘/사 (tytuł Tłumacza)
+흑수	(?<![\w])Sfory Heishou - Odgałęzienie Mao(?![\w])	Watahy Heishou - Gałąź Mao	흑수 - 묘 (tytuł Tłumacza)
+흑수	(?<![\w])Sfory Heishou - Mao(?![\w])	Watahy Heishou - Gałąź Mao	흑수 - 묘
+흑수	(?<![\w])Heishou Pack - Mao Branch(?![\w])	Watahy Heishou - Gałąź Mao	흑수 - 묘
+흑수	(?<![\w])obecnością Heishou Packs(?![\w])	obecnością Watah Heishou	흑수 = Wataha Heishou
+흑수 필두	(?<![\w])Adept Watahy Heishou(?! -)	Przodownik Watahy Heishou	필두 = Przodownik (Tłumacz)
+홍원 군주	(?<![\w])Lord Hongyuan(?![\w])	Władca Hongyuan	홍원 군주 (tytuł Tłumacza)
+워더링하이츠	(?<![\w])Wichrow(?:ych Wzgórz|e Wzgórza)(?![\w])	Wuthering Heights	워더링하이츠 = Wuthering Heights (Tłumacz)
+치프 버틀러	(?<![\w])Główn(?:a|y) [Kk]amerdyner(?:ka)?(?![\w])	Chief Butler	치프 버틀러 = Chief Butler (tytuł Tłumacza)
+버틀러	(?<![\w])Kamerdynerka(?![\w])	Butler	버틀러 = Butler (Tłumacz, także dla kobiet)
+버틀러	(?<![\w])Kamerdyner(a|zy|ów|ami|owi)?(?![\w])	Butler\1	버틀러 = Butler (Tłumacz)
+데드레빗츠	(?<![\w])Martw(?:ych Królików|e Króliki)(?![\w])	Dead Rabbits	데드레빗츠 = Dead Rabbits (Tłumacz)
+부선장	(?<![\w])Pierwsz(?:y|a) [Oo]ficer(?![\w])	Zastępca kapitana	부선장 = Zastępca kapitana (Tłumacz)
+부선장	(?<![\w])pierwsz(?:y|a) oficer(?![\w])	zastępca kapitana	부선장 = zastępca kapitana
+쌍갈고리	(?<![\w])(Piratów|Piraci) Podwójnego Haka(?![\w])	\1 Dwóch Haków	쌍갈고리 해적단 = Piraci Dwóch Haków (Tłumacz)
+장미스패너	(?<![\w])(Warsztatu?) Różanego Klucza(?![\w])	\1 Różany Klucz	장미스패너 공방 = Warsztat Różany Klucz (Tłumacz)
+어금니	(?<![\w])(Biur[oa]|Stoczni) Trzonowca(?![\w])	\1 Trzonowiec	어금니 사무소/보트 센터 (Tłumacz: Biura/Stoczni Trzonowiec)
+제뱌찌	(?<![\w])Diewiat'	Devyat'	제뱌찌 = Devyat' (Tłumacz)
+불주먹	(?<![\w])(Biur[oa]) Ognistej Pięści(?![\w])	\1 Ognista Pięść	불주먹 사무소 (Tłumacz: Biura/Biuro Ognista Pięść)
+라만차랜드	(?<![\w])La Manchalandy(?![\w])	La Manchalandu	라만차랜드 (Tłumacz: La Manchalandu)
+이발사	(?<![\w])(?:Cyruliczka|Fryzjer) (La Manchaland)	Balwierz \1	라만차랜드 이발사 (tytuł Tłumacza)
+라만차랜드 신부	(?<![\w])(?:Kapelan|Ksiądz) (La Manchaland)	Proboszcz \1	라만차랜드 신부 (tytuł Tłumacza)
+부조장	(?<![\w])Kapitan Klanu Kurokumo(?![\w])	Wicedowódca Klanu Kurokumo	흑운회 부조장 (tytuł Tłumacza)
+부조장	(?<![\w])Kapitana Klanu Kurokumo(?![\w])	Wicedowódcy Klanu Kurokumo	흑운회 부조장
+동부 엄지	(?<![\w])Wschodni (Capo IIII|Soldato II) Kciuka(?![\w])	\1 Wschodniego Kciuka	동부 엄지 … (tytuł Tłumacza)
+남부 & 협회	(?<![\w])Sekcja (\d+) Południowego (Stowarzyszenia|Stow\.)	Południowa Sekcja \1 \2	남부 … 협회 N과 = Południowa Sekcja N Stowarzyszenia (tytuł Tłumacza)
+남부 & 협회	(?<![\w])Sekcji (\d+) Południowego (Stowarzyszenia|Stow\.)	Południowej Sekcji \1 \2	남부 … 협회 N과 부장 = Dyrektor Południowej Sekcji N (tytuł Tłumacza)
+동부 & 협회	(?<![\w])Sekcja (\d+) Wschodniego (Stowarzyszenia|Stow\.)	Wschodnia Sekcja \1 \2	동부 … 협회 N과 = Wschodnia Sekcja N Stowarzyszenia (tytuł Tłumacza)
+서부 & 협회	(?<![\w])Sekcja (\d+) Zachodniego (Stowarzyszenia|Stow\.)	Zachodnia Sekcja \1 \2	서부 … 협회 N과 = Zachodnia Sekcja N Stowarzyszenia (tytuł Tłumacza)
+북부 & 협회	(?<![\w])Sekcja (\d+) Północnego (Stowarzyszenia|Stow\.)	Północna Sekcja \1 \2	북부 … 협회 N과 = Północna Sekcja N Stowarzyszenia (tytuł Tłumacza)
+서부 & 협회	(?<![\w])Sekcja (\d+) Zach\. Stow\.	Zach. Sekcja \1 Stow.	서부 … 협회 3과 (szyk Tłumacza, skrót zostaje)
+개화 E.G.O	(?<![\w])Krzew Korzenny(?![\w])	Kamelia	개화 E.G.O:: 동백 = Rozkwitłe E.G.O:: Kamelia (tytuł Tłumacza)
+조수	(?<![\w])Sous-chef R\.P\.M\.	Pomoc kuchenna R.P.M.	료. 고. 파. 조수 (tytuł Tłumacza)
+추노꾼	(?<![\w])Ch'unokkun S Corp\.	Łowca zbiegów S Corp.	S사 추노꾼 (tytuł Tłumacza)
+추노꾼	(?<![\w])Ch'unokkunom(?![\w])	łowcom zbiegów	추노꾼 = łowca zbiegów (Tłumacz)
+추노꾼	(?<![\w])Ch'unokkunowie(?![\w])	Łowcy zbiegów	추노꾼 = łowca zbiegów (Tłumacz)
+적출직	(?<![\w])Pracownik wycinania(?![\w])	Pracownik ekscyzji	K사 3등급 적출직 직원 (tytuł Tłumacza)
+강력징수직	(?<![\w])Egzekutorka 3\. klasy T Corp\.	Poborczyni siłowa 3. klasy T Corp.	T사 3등급 강력징수직 직원 (tytuł Tłumacza: Poborca siłowy; Outis — forma żeńska)
+현장추리팀	(?<![\w])Zespół Śledczy LCD(?![\w])	Zespół Dedukcji Terenowej LCD	LCD 현장추리팀 (tytuł Tłumacza)
+현장추리팀	(?<![\w])Zespołu Śledczych Rozumowań Na Miejscu(?![\w])	Zespołu Dedukcji Terenowej	LCD 현장추리팀 (Tłumacz)
+우제트	(?<![\w])Dowódczyni 3\. Zespołu Szpicy Udjat LCA	Dowódczyni Zespołu 3 Awangardy Udjat LCA	LCA 우제트 선봉 3팀 팀장 (tytuł Tłumacza)
+정리	(?<![\w])Kapitan Agentek Oczyszczania L3 W Corp\.	Szefowa porządkowych 3. poziomu W Corp.	W사 3등급 정리 요원 팀장 (tytuł Tłumacza: Szef porządkowych; Outis — forma żeńska)
+정리	(?<![\w])Kapitan porządkowa 3\. poziomu W Corp\.	Szefowa porządkowych 3. poziomu W Corp.	W사 3등급 정리 요원 팀장 (tytuł Tłumacza: Szef porządkowych; Outis — forma żeńska)
+정리	(?<![\w])Agentka Oczyszczania L(\d) W Corp\. (?=Ryōshū)	Agentka porządkowa \1. poziomu W Corp. 	W사 N등급 정리 요원 (tytuł Tłumacza: Agent porządkowy; Ryōshū — forma żeńska)
+정리	(?<![\w])Agent(?:ka)? Oczyszczania L(\d) W Corp\.	Agent porządkowy \1. poziomu W Corp.	W사 N등급 정리 요원 (tytuł Tłumacza)
+G사 부장	(?<![\w])Szefa Wydziału G Corp\.	Dyrektora G Corp.	G사 부장 (tytuł Tłumacza)

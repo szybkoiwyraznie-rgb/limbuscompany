@@ -61,13 +61,13 @@
       "origin": "ai"
     },
     "dataList[id=enter_mirror_dungeon].content": {
-      "pl": "Lustrzane Lochy",
+      "pl": "Lochy Lustra",
       "kr_sha256": "2317f4133280cdc740348b484a5e263c6c1757d20935498dd9fa7d6a05f418b5",
       "en_sha256": "a35363b9f083591460a3edb04d6f661f8f27f7238689f2319cdadfa4cad1cdee",
       "origin": "ai"
     },
     "dataList[id=enter_thread_dungeon].content": {
-      "pl": "Lochy Wydobywcze Nici",
+      "pl": "Lochy Wydobywcze nici",
       "kr_sha256": "37ab84558f4a35c5487accaeb18d363ffa0eb329f51ea0636345980d7e9c1f63",
       "en_sha256": "536c4988ff58ed14e9bfdb9cb7398d1cde0c0961a9d339f63531c7807e8b74ea",
       "origin": "ai"

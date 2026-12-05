@@ -122,6 +122,52 @@ class BuildMetaTests(unittest.TestCase):
         self.assertNotIn("<color", text)
         self.assertEqual(count, 3 + 1 + 1 + 1 + 1 + 1)
 
+    def test_dungeon_groups_titles_and_popup_fallback(self) -> None:
+        """Named groups of 1-11 (E-095): ids ``tuto_01_11_<group>_NN_NN[_title]``,
+        sub-heading from the ``battle-ab`` row running the group's script."""
+        base = Path(self._tmp.name) / "dungeon"
+        files = {
+            "StageNode1-1.json": _doc([{"id": "10111", "title": "Synthetic dungeon", "desc": "", "place": ""}]),
+            "TutorialRenewalDesc.json": _doc([
+                {"id": "tuto_00_02_01_05_title", "content": "Synthetic panel title"},
+                {"id": "tuto_00_02_01_05", "content": "Synthetic panel text"},
+                {"id": "tuto_01_11_snow_white_01_01", "content": "Synthetic new Abnormality"},
+                {"id": "tuto_01_11_snow_white_01_02_title", "content": "Synthetic Guide"},
+                {"id": "tuto_01_11_snow_white_01_02", "content": "Synthetic Guide text"},
+                {"id": "tuto_02_12_01_01_start", "content": "Synthetic level text"},
+            ]),
+            "TutorialPopUpDesc.json": _doc([
+                {"id": "tutorial_syn_1", "content": "Synthetic popup body"},
+                {"id": "tutorial_syn_start_button", "content": "Synthetic start button"},
+                {"id": "tutorial_syn_1_copy", "content": "Synthetic popup body"},
+            ]),
+            "Enemies.json": _doc([{"id": "8001", "name": "Synthetic Apple", "desc": ""}]),
+        }
+        for name, data in files.items():
+            path = base / "Localize" / "en" / f"EN_{name}"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
+        static = base / "static-data"
+        (static / "storytheater-main").mkdir(parents=True)
+        (static / "battle-ab").mkdir(parents=True)
+        (static / "battle-ab" / "abbattle1-1.json").write_text(json.dumps({"list": [
+            {"id": 100107, "stageScriptList": ["X", "TutorialRenewal_1_11_SnowWhite"],
+             "waveList": [{"unitList": [{"unitID": 8001, "unitCount": 1}]}]},
+        ]}), encoding="utf-8")
+        with Snapshot.open(base) as snapshot:
+            text, count = build_mission_file(Texts(snapshot, "en"), "en", StaticData(static))
+        self.assertLess(text.index("**Synthetic panel title**"), text.index("Synthetic panel text"))
+        self.assertIn("#### Encounter 7 · Synthetic Apple", text)
+        self.assertIn("*(script `TutorialRenewal_1_11_SnowWhite`)*", text)
+        order = [text.index(s) for s in ("#### Encounter 7", "Synthetic new Abnormality",
+                                         "**Synthetic Guide**", "Synthetic Guide text")]
+        self.assertEqual(order, sorted(order))
+        self.assertIn("### Etap 2-12", text)
+        self.assertIn("Synthetic level text", text)
+        self.assertIn("Synthetic start button", text)
+        self.assertEqual(text.count("Synthetic popup body"), 1)
+        self.assertEqual(count, 6 + 2)
+
     def test_mission_line_breaks_kept_as_hard_breaks(self) -> None:
         text, _ = build_mission_file(self.texts, "en")
         self.assertIn("Synthetic mission text two  \nsecond line", text)

@@ -2,13 +2,13 @@
 
 *rok 984-10 · T Corp. · Dystrykt 20*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 9 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 5 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
 ### Etap 1 · Zaułki Dystryktu 20
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Wnętrze Mephistophelesa*
 
 > Ile minęło, odkąd wjechaliśmy w Zaułki T Corp.?
 > Świat za oknami autobusu jeszcze bardziej wyblakł z barw, zamieniając się w mętną, szarą przestrzeń.
@@ -104,7 +104,7 @@ Heathcliff replied in a monotone voice like he was reading from an encyclopedia.
 **Heathcliff:** Like... right, there he is. Blokes like that one over there. The one walking right at us.
 Heathcliff raised his bat and pointed it at the approaching man.
 He wore the same outfit as the other Kurokumo Clan members.
-**???** (*Kurokumo Clan*): The hell are you lookin' at? Crowdin' like you're here to start shit...
+**???** (*Klan Kurokumo*): The hell are you lookin' at? Crowdin' like you're here to start shit...
 **???:** Gonna keep pointing that bat at me? You wanna go? Is that it?
 **Outis:** Hey, lower your weapon. Let's not do anything rash—no need to escalate this further, is there?
 Outis stepped in to warn Heathcliff, but he did not budge. He remained motionless, the bat still raised and pointing threateningly at the approaching man.
@@ -202,7 +202,7 @@ And before he even finished his sentence...
 
 ### Etap 3 · Ród Władający Ostrzem
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Wnętrze Mephistophelesa*
 
 > Zabraliśmy ranną, nieprzytomną kobietę do autobusu.
 > Nasłuchałem się wprawdzie od Vergiliusa, ale… czułem, że tak należy postąpić, więc zamierzam doprowadzić sprawę do końca.
@@ -293,7 +293,7 @@ We'll have to think about this later. For now, let's take care of the reinforcem
 
 ### Etap 4 · Nieproszony Gość
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Wnętrze Mephistophelesa*
 
 > Po powrocie zastaliśmy w autobusie osobę, której nigdy wcześniej nie widzieliśmy, a która mimo to wydała nam się dziwnie znajoma.
 > Gdyby miała na sobie błękitny mundur i nieco inną kamizelkę… przypominałaby kilkoro dawnych znajomych.
@@ -406,7 +406,7 @@ And the bus took off.
 
 *Miejsce: Zaułki T Corp.*
 
-> Góra Limbus Company zażądała odzyskania z „Budynku Yong-jin” obiektu powiązanego z Wypaczeniem.
+> Góra Limbus Company zażądała odzyskania z „Budynku Yong-jin” obiektu powiązanego z Zniekształceniem.
 > Nie widzę w tym żadnego związku ze Złotymi Gałęziami, lecz zaczynam rozumieć, że polecenia firmy nie podlegają dyskusji.
 > Tylko…
 > Vergilius zdawał się od początku wiedzieć, dokąd zmierzamy. Po co więc kazał nam nadkładać drogi?
@@ -452,7 +452,7 @@ Aeng-du had already leaped out of the bus and was rushing in with her weapon dra
 
 #### Yong-jin Building Entrance
 
-**Defeated Henchman** (*Kurokumo Clan*): Ach... Damn it!
+**Defeated Henchman** (*Klan Kurokumo*): Ach... Damn it!
 **Aeng-du** (*Blade Lineage*): Looks like this was the last one of them.
 **Ryōshū:** Ah, the aroma of blood... Some splattered fresh, some old and growing viscous...
 **Ryōshū:** Heh, I can already tell that there will be a collage of different blood splatters waiting for me in there. I am excited to see this collection for myself.
@@ -512,13 +512,13 @@ The call dropped before any of us even had the chance to say anything.
 **Dante:** We don't have a choice... Come on, let's go!
 I put the radio back in my pocket and began running up the stairs.
 
-### Etap 7 · Kim w Słomkowym Kapeluszu i Towarzysze
+### Etap 7 · Kim w Bambusowym Kapeluszu i Towarzysze
 
 *Miejsce: Budynek Yong-jin*
 
 > Aeng-du bez wytchnienia wycina kolejnych wrogów w budynku, rozpaczliwie szukając swojego mentora — Kima w Słomkowym Kapeluszu.
 > Jej rany z pewnością jeszcze się nie zagoiły… To musi być czysta determinacja.
-> Jakim człowiekiem był właściwie Kim w Słomkowym Kapeluszu?
+> Jakim człowiekiem był właściwie Kim w Bambusowym Kapeluszu?
 
 *— Przed walką —*
 
@@ -554,7 +554,7 @@ Then... we have no choice but to make haste with her.
 
 *Miejsce: Budynek Yong-jin*
 
-> Gęsta, lepka posępność i palący gniew przyprawiają mnie o zawrót głowy.
+> Gęsta, lepka przygnębienie i palący gniew przyprawiają mnie o zawrót głowy.
 > Skąd tutaj odczucie obecności Peccatulów…?
 > Co więcej…
 > jest nieporównanie silniejsze niż wszystko, co czułem dotąd!
@@ -655,7 +655,7 @@ Before I even had the chance to suggest waiting for a bit to come up with a stra
 **???:** I'd toss you into that office if I could, but...
 **???:** ... the 'merchandise' is still in there... Gah, come on...
 **???:** 'Spose I've got no choice but to fight. At least allow me to introduce myself. Then you can tell me who you are.
-**Jun** (*Kurokumo Clan Captain*): Name's Jun. Captain of the boys you killed.
+**Jun** (*Wicedowódca Klanu Kurokumo*): Name's Jun. Captain of the boys you killed.
 **Aeng-du:** ... Aeng-du. Salsu from the Lineage of Blades. A follower of mentor Bamboo-hatted Kim.
 The hallway before the door falls silent. It is as calm as a winter dawn.
 The two warriors, blades drawn, begin to take cautious steps. It's as though they are attempting to gauge the distance between each other...
@@ -692,7 +692,7 @@ The Sinners wordlessly begin to surround Jun.
 
 **Aeng-du** (*Blade Lineage*): Haah... now let us converse for a moment.
 Aeng-du seemed to have recovered somewhat as we fought. She bound Jun with a rope before throwing him to the ground.
-**Jun** (*Kurokumo Clan Captain*): Agh...
+**Jun** (*Wicedowódca Klanu Kurokumo*): Agh...
 **Aeng-du:** I do not expect a mere Captain to know why your organization has put a bounty on our heads.
 **Aeng-du:** But... I cannot quite place the reason you were standing guard before this room. It was as though you were protecting our mentor from us, of all people.
 **Aeng-du:** Wait, it wasn't just you, was it? Every Kurokumo Clan filth we killed on our way up to this floor stood in our path like they were protecting something with their lives.
@@ -741,7 +741,7 @@ Aeng-du's hands tremble as they wrap around the doorknob.
 She slammed the door open...
 ... only to come face-to-face with a Distortion.
 
-### Etap 11 · Kim w Słomkowym Kapeluszu
+### Etap 11 · Kim w Bambusowym Kapeluszu
 
 *Miejsce: Budynek Yong-jin*
 
@@ -777,7 +777,7 @@ We tensed up, sensing the changing atmosphere. We slowly raised our weapons.
 
 ### Etap 12 · Głębia Demona Miecza
 
-*Miejsce: Lustrzany Loch Głębi*
+*Miejsce: Loch Lustra Głębi*
 
 *— Po walce —*
 

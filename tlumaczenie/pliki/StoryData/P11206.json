@@ -1,0 +1,224 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No~ kliencie, tu sobie zapalimy jednego i idziemy dalej.",
+      "kr_sha256": "ae8e3fdf2c3f2e99ff3dbf5a287725f2408ac50879fa5f35582317978f4950ad",
+      "en_sha256": "0f56aac2aed3730042b7fd300412adfb9693b558bc021e6081ba4dbfd0e36005"
+    },
+    "dataList[id=10].content": {
+      "pl": "Dość. Zbyt bliski kontakt z VIP-em.",
+      "kr_sha256": "1c974550af200cebcd320749562f64e81803f882a51f6d49d79921e4a23e5256",
+      "en_sha256": "35b442ae79a77ed1ef6c69beae9b05aa711f0bbc16561a09ff634f89c2de6fd2"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ojej… Wielkoludzie, czemu taki sztywny? Pierwszy raz w tej robocie?",
+      "kr_sha256": "d4583a9a72efdd744af66b6d7133b8d8a9f4383dd70c3bcd680e16b8dcb21f34",
+      "en_sha256": "4febd3a3d52587b5382430c139dab87468043c149f899a4674ad70660fa581dd"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie wiem, jak pracuje Zwei, ale nasze biuro nie toleruje takiego zachowania.",
+      "kr_sha256": "26a8da23a234266d427ae2d64e525f20e6542fd244f1cdf884ad6eb0ffe7ab2f",
+      "en_sha256": "42d9e5ae0446ba1af0d69cdbc4c38d9a9a6fe5fb1eea6657705019288e9cf3df"
+    },
+    "dataList[id=13].content": {
+      "pl": "No wiesz… Jak tak wszystko robisz na pokaz, to jakby klient chodził i rozpowiadał: “Wiem, że napadniecie, wszystko gotowe, no dalej!”",
+      "kr_sha256": "b79d7d780cb2b4dc705480a8e3c7b3caacdd94b06c9db229b4f055d977ce8737",
+      "en_sha256": "247a5cfea5f35c118b45ebd9d9110a2d76fdaa5b78d9f383bfb99c30d86738b3"
+    },
+    "dataList[id=14].content": {
+      "pl": "Gregor wypuścił gęsty dym i ciągnął dalej z westchnieniem w głosie.",
+      "kr_sha256": "88ccb72402a010e73bbfd3af37002a86a4c0da065757bcacbe10f00d9b22d65e",
+      "en_sha256": "6d384d3bb0ab3654d34b3a3cc22e577f8c1d9e9512f9b3f4b144b7cd8e570eee"
+    },
+    "dataList[id=15].content": {
+      "pl": "Najlepiej, żeby żadna “sytuacja” w ogóle się nie wydarzyła. Siły się nie traci, a kasa leci. Fajnie, nie? Co?",
+      "kr_sha256": "36c71fcf0569fbafdd00b23e5be83e246ee8eb79e56b32c2ef6eca15551065bb",
+      "en_sha256": "922d29b568e8c9fadefde92f08a503a073fbe184bd41b6f84253e8102a88fe1b"
+    },
+    "dataList[id=16].content": {
+      "pl": "Eee… Nie wypada chyba mówić tak przy zleceniodawcy?",
+      "kr_sha256": "d7813106a0c063c3f0fe3d10075aada36220e53d37ce492d1e2d8a3af60b2986",
+      "en_sha256": "30b4405ecec3e83d23c8a2577ad9d91ee6c221ab57456d7eb6650fed84a767a0"
+    },
+    "dataList[id=17].content": {
+      "pl": "Hę? A, przepraszam, przepraszam. Ha, ha.",
+      "kr_sha256": "3ef63f64553bb7d3c9b641f480e3bdda85a008913c2f60c88eb0e3792b3de963",
+      "en_sha256": "6353880d5188544234d44df2e7120a8cf6d380828c03193129387e4d5d70c1f8"
+    },
+    "dataList[id=18].content": {
+      "pl": "W oczach tej osoby, którą nazywano klientem, czaił się niepokój.",
+      "kr_sha256": "187f7336979fa78d82be34a08d0e775f541f593b1feb81f988d7049a1e9c89c4",
+      "en_sha256": "48cca37851db070a7f12eb7c84a12970ee6e3a82d9c1b483194f478e7d743ce9"
+    },
+    "dataList[id=19].content": {
+      "pl": "Sam Fikser z biura nie dawał mi spokoju, więc za ciężkie pieniądze doszedł jeszcze ktoś z Sekcji 4 Stowarzyszenia Zwei…",
+      "kr_sha256": "97f3b3fd8c920113e7f9880eead796089ac3c20adf62852aade9a4f37e9e6119",
+      "en_sha256": "ec31146af9e2984244e398bd2f7e0df4f5c1066cc89d81b678eb781808352a36"
+    },
+    "dataList[id=1].content": {
+      "pl": "Co? Znowu?",
+      "kr_sha256": "fcbb220b4fe6761ccf8d2d6435b1d7071e747c039ae3a04e0db406de2840ac62",
+      "en_sha256": "a5a3d6917c9a1b9ed844093da2902604b2693c679fe7ec4bf2a6987e5da962cc"
+    },
+    "dataList[id=20].content": {
+      "pl": "A tu przysyłają takiego namolnego wujaszka…",
+      "kr_sha256": "74db01a021c5f2ac3c62727d69f0d070bced2d18ad51fa5073477e79f5114a5f",
+      "en_sha256": "45749a5e3a91b9d78f03052631726388caeca8c0dd482bb5567ec6d52d789454"
+    },
+    "dataList[id=21].content": {
+      "pl": "Zaraz “wujaszka”, ostro…",
+      "kr_sha256": "113a9a7be7bd8452d23e5515d2545654d77e80bfefca34f859bb1652ef00ed97",
+      "en_sha256": "67b55ed6def37df165d6026d9c684be15d702e6e75b4cb095c1567f413ec0b16"
+    },
+    "dataList[id=22].content": {
+      "pl": "Zdawało mi się, że w Stowarzyszeniu Zwei są ludzie bardziej nieugięci, twardo trzymający się zasad.",
+      "kr_sha256": "528dc27d42cffc07a6018beae0bcb08bd1dc90fac1405edd56a1c01c64b2e217",
+      "en_sha256": "ea2a3342d7522f1751203163cb4600fbbda532324c5145abd10155e63e6d16c9"
+    },
+    "dataList[id=23].content": {
+      "pl": "Hę? Tak? No w sumie… ten płaszcz wygląda trochę sztywno. Nie?",
+      "kr_sha256": "f71b3498a4e3e8a47fbe5929429ed80c3dc4b81ff390bd6b86c61fa18da6d978",
+      "en_sha256": "bc7041899fe8927c7c21ba091330673ed8c4f97bf986965f17ab120dbddc6ec7"
+    },
+    "dataList[id=24].content": {
+      "pl": "Nie o to…",
+      "kr_sha256": "5dce9b161092fb7df85ba4b6ed370b061afa0e7b2e9de15f16365b8909a4e898",
+      "en_sha256": "15b661b41f4790b1eb6b972ac99fc6bd0c6de9ecf21894ff5827d45237a7293d"
+    },
+    "dataList[id=25].content": {
+      "pl": "E tam, co za różnica, jak to wygląda z zewnątrz, byle robota była dobrze zrobiona? No więc…",
+      "kr_sha256": "642c852e1ee666a37a74b468365e2ad1febad4447952282b0f5358ec46f03148",
+      "en_sha256": "21ec5e78202a7a03e301a51c2e253f6a1f541329fe3c8a092d0df1685e1081c8"
+    },
+    "dataList[id=26].content": {
+      "pl": "Na przykład tak.",
+      "kr_sha256": "1926af36e6d03d82411f0a82ab15b1a1f6264df8deed1310962f28a5089d9a70",
+      "en_sha256": "1a979364863e2cd7808302cfd2dd7790c12bc37b4f729b8f5dee04368913e919"
+    },
+    "dataList[id=27].content": {
+      "pl": "Gregor nagle uniósł nogę i jednym pchnięciem stopy przewrócił ochroniarza z drugiego biura.",
+      "kr_sha256": "dd01894cc1f46d2c9a48b213ab1eb361a29f2e2afcc05c5a77860e98d3dc2b74",
+      "en_sha256": "bef130ecc9127af2bb7a947a08a76d92b899df1eba325849eec6522f85bf062e"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ojej?!",
+      "kr_sha256": "2d248a129dbe7ba064a72c699dadc42174e16e512e7dcf73f34e1724fddc754c",
+      "en_sha256": "b99e53ef1269f22cce986a059971f4f2e09d3fcddd81d3e348a9ba5065bed4d4"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ach! Tylko bez nieporozumień, kliencie. To żadna zdrada…",
+      "kr_sha256": "509b02d5110a73c54c513406ea510f6c3c517a137c4f0b75121d1ad882c663ee",
+      "en_sha256": "a8839dee4ff6f63c87f36c1e751d7059761f581b99c5d71b2e598d15278ebf0c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ojej, jak tu przejdziemy, to długo nie będzie gdzie zapalić, mówię ci. Jeszcze mi potem podziękujesz.",
+      "kr_sha256": "89dd8a0a9335671538d4414890a3906a34fb337f4fbd7226c5e70d58cbb01527",
+      "en_sha256": "87c02fd71aa097b4c6ec9d48b006bd140fcfc4a1eaddc3f5e83e0200d2e27a60"
+    },
+    "dataList[id=30].content": {
+      "pl": "Chwilę później w miejsce, gdzie stał ochroniarz, wbiło się mnóstwo ostrzy.",
+      "kr_sha256": "9ea7fa7cb82fb0274e522b72be2a01676198e62aebf3c840fe27ff9b78bc85af",
+      "en_sha256": "a25257ce84b40b2844799736c92baa05b14451a2eb02efb61e45c351916d3a68"
+    },
+    "dataList[id=31].content": {
+      "pl": "Tylko ratunek. Wielkoludzie, mógłbyś okazać trochę wdzięczności~",
+      "kr_sha256": "070a3be08d16d7449d3cdd178d5005fe1a55e77a9b968aed0994653b8041da0f",
+      "en_sha256": "9ed794bdb81e87d33633225e521e003507922d55f95f8f7c7fd9012f5472379f"
+    },
+    "dataList[id=32].content": {
+      "pl": "Rzucając żarcikami, Gregor zrzucił wierzchnie okrycie i stanął przed klientem.",
+      "kr_sha256": "2be41a0111e45ff380f8df2efd9e2e6d64dbefad5c3fa10b70a43c3e0fed0fcc",
+      "en_sha256": "01d319490fbe28e79d8b0e17c8c1eb26aba8818b87206115a0fa9608c03c68db"
+    },
+    "dataList[id=33].content": {
+      "pl": "Bo właśnie w to miejsce spadało ostrze napastnika.",
+      "kr_sha256": "2ef5c8b534963c27a6fcc1c8c69000016c5b3822919510549772e92f07059160",
+      "en_sha256": "2e29f51c404bb8ad080bbbc68aeeddd0127c8560167e993ca763b8f304867005"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hop!",
+      "kr_sha256": "c096dd0172a303be1de95d539806b0c60c9f301004034f9df9760826ee684789",
+      "en_sha256": "92c92cc0037c00db8adf06019273be6e947b66a36ed0186fafaa925af5974bb8"
+    },
+    "dataList[id=35].content": {
+      "pl": "Pod zrzuconym okryciem ukazał się ten sam granatowy płaszcz Zwei, który podobno wyglądał tak sztywno.",
+      "kr_sha256": "c16d32656ae4927726062b632e6f3af9315cdbe4ba55a88fc77f58939a4c7e93",
+      "en_sha256": "0bfa7e283be972dd6527d9e60fd8afe44334c6e2e59d9e568a138677425762dc"
+    },
+    "dataList[id=36].content": {
+      "pl": "A spod rękawicy wyłoniła się stalowa proteza ręki.",
+      "kr_sha256": "13676cfa6d810e5f5c7af2c668faa178105d2e608fbcfa18202fc6ebd2d9e8c1",
+      "en_sha256": "50519e23da798c54c63fe214499ee53d9c2888de57ab5927bb257f331e78ebd7"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ojej, ale ich naciągnęli…",
+      "kr_sha256": "ebf06dc8627b7c2810e396cfa0757cc8281318acd18eae25f7ec4db1a301bf0e",
+      "en_sha256": "da7886d03137fd392710a2d3698b84c21e365ff9fc83100833f0f355fb49597b"
+    },
+    "dataList[id=38].content": {
+      "pl": "Z Zweihändera, który zatrzymał ostrze, posypały się iskry jaśniejsze niż żar na końcu papierosa Gregora. Gdyby taki cios spadł na człowieka, przeciąłby go na pół i jeszcze by zostało.",
+      "kr_sha256": "d95c1aab1180732a8eca5cf7a75b8aed3f8fa20347d93adc9d9f1e9e91e0f511",
+      "en_sha256": "ff26531437bdb0b812c2319695fa30b5bbd9b2e5270f2bfbec19062ac4b89c42"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ale Gregor przyjmuje go bez trudu.",
+      "kr_sha256": "766e75601641ceedc33b48c9f420107f2d9ae9f87f2460500800e38d208a6bf8",
+      "en_sha256": "143c29c311f64a5dce2c88f3e1925df19d379ca66498a13781158efcb8c9afc4"
+    },
+    "dataList[id=3].content": {
+      "pl": "Hm…",
+      "kr_sha256": "b0f652be87c259202a54fc8e998f9d04bcd28990c7733a7b901cbebb8fabb9d7",
+      "en_sha256": "6ebac8131d5267ac2e41631e3670fc0835e1e39c214b356633f939a1e8a7e74d"
+    },
+    "dataList[id=40].content": {
+      "pl": "Jakby jedna ręka w zupełności wystarczała, by wytrzymać, Gregor wziął lewą ręką palonego papierosa i strząsnął popiół.",
+      "kr_sha256": "5d4841df0c1581b55b384da825e37a7d56af8e9b3d5885ad1313640c3b5bb4e6",
+      "en_sha256": "8823e38bfd7a272ef223e684b84f5a8b8f61eb6e5a1ba0f91f514e36eff3f252"
+    },
+    "dataList[id=41].content": {
+      "pl": "I mówi tak:",
+      "kr_sha256": "394db15bcdd58e0d994a6ef3d911e63d14dbde6dd813dc1c7b0ed3967f6c8cb3",
+      "en_sha256": "61a1fddc1de8787e54b660d8da30563c783da8ebe2fab43707e1f9c0e17ec67a"
+    },
+    "dataList[id=42].content": {
+      "pl": "No… kliencie? Skończę, zanim dopalę tego papierosa, więc spokojnie postój sobie z tyłu.",
+      "kr_sha256": "011f2debca0c8aece843fc1ac8f84d544d03a65103a5716913cb7b8508b748fb",
+      "en_sha256": "de2c72a907965f34fdd1889219c8ce1bda3a9e5155be548b907d23af62a654fa"
+    },
+    "dataList[id=43].content": {
+      "pl": "Bo Zwei jest twoją tarczą.",
+      "kr_sha256": "99041a0fff6e0dbab37ff1b92acabb8f2d604ad9eabd30efbfdd1e2245842867",
+      "en_sha256": "d67f47d9d6c6731c140055117aefe765dfa1d1624ed453ec61012bcd45714665"
+    },
+    "dataList[id=4].content": {
+      "pl": "I tego… ogień by się znalazł…",
+      "kr_sha256": "984dd23f120614db0922612575b6a669d43a4144d0fc1d4ab31acd5f12c29563",
+      "en_sha256": "2a3e7e07f4feabeee661386abeed3fc2cc90e4a62b3e2dc0617f76b044db6603"
+    },
+    "dataList[id=5].content": {
+      "pl": "Gregor ze śmiechem w głosie wyciągnął jakby od niechcenia palce w stronę klienta.",
+      "kr_sha256": "5abe4be102ff331de1cb2f44198fef97290df60c3b2bffe893eeba86e8d0e922",
+      "en_sha256": "1594088953ef4f11d946dd329d62d1d137a754b3dc6d0b3160e94404ad0f1c20"
+    },
+    "dataList[id=6].content": {
+      "pl": "Z daleka można by bez trudu wziąć ich za starych kumpli.",
+      "kr_sha256": "cbef40b910cbbbc4db71755128f3277d2ccc955171c3834b3c41fce2febfd12d",
+      "en_sha256": "c17df47bc850ca51f151100104fc98078d5d15e592895c030ac224c7ace081ab"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zwei chroni klientów na wiele sposobów, ale jeśli wskazać najpowszechniejszy, to będzie nim pewnie ochrona osobista.",
+      "kr_sha256": "7e8c64b866f4f32184d99a2ff4e9f7c835626d13404d5983cb5332c565332b37",
+      "en_sha256": "7dafdedd46557ef3a4695e0468f8322cb1aee7c0ca530a6f2e7921ecfe18bd18"
+    },
+    "dataList[id=8].content": {
+      "pl": "Z najbliższej odległości panować nad nagłymi sytuacjami, które wyskakują znienacka.",
+      "kr_sha256": "ec7eddc33949e239f3e3a1d0f1be12519176e71e1f7991199c12c52b68b3e405",
+      "en_sha256": "f0d1312f5af310f526716f4da26d82d92023727f277a9e5d0c2dec9e043cdf5d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Gregor od dawna zajmował się wyłącznie ochroną osobistą.",
+      "kr_sha256": "f7aae5b430e35821949da4b6f7a877a712f34274eee4a18052e68671d3ecadb7",
+      "en_sha256": "c12eb6ede187a83160a17c24e4f133321a60d6d92356402768115ef30672d44d"
+    }
+  }
+}

@@ -7,10 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=9014501].levelList[level=1].name": {
-      "pl": "Zkrzepnięta Ręka",
+      "pl": "Stwardniałe ramię",
       "kr_sha256": "a4e8783a7fe70151cc4eabbb17ef066049852d78762e9da271ee40432501a00a",
-      "en_sha256": "425541158a7a7ddc2472d387fe2270fdb66e0017c4f4ea05396df3f8877cd397",
-      "origin": "ai"
+      "en_sha256": "425541158a7a7ddc2472d387fe2270fdb66e0017c4f4ea05396df3f8877cd397"
     },
     "dataList[id=9014502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada +1 Licznika [Laceration]",
@@ -25,10 +24,9 @@
       "origin": "ai"
     },
     "dataList[id=9014502].levelList[level=1].name": {
-      "pl": "Hardblood Jag",
+      "pl": "Wzmocnione pchnięcie Twardej Krwi",
       "kr_sha256": "a9c83539fa945f1e0cedaefec9601414b9a936fa2eff592ad2083bcfc878f2e9",
-      "en_sha256": "1384b5fcbe8bcb170d168c8818db08d1d30f4f7b0676a68852a9279925b0bc48",
-      "origin": "ai"
+      "en_sha256": "1384b5fcbe8bcb170d168c8818db08d1d30f4f7b0676a68852a9279925b0bc48"
     },
     "dataList[id=9014503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -61,10 +59,9 @@
       "origin": "ai"
     },
     "dataList[id=9014503].levelList[level=1].name": {
-      "pl": "Zbieranie Krwi",
+      "pl": "Zbieranie krwi",
       "kr_sha256": "79b246d3dce7c68da43cd90d35b66f9611ddef480d7cf196035c987760b1f996",
-      "en_sha256": "79828279b95fd3e7c437164bfdb54bcd2c693e05c93d3c91deb753becf3e09ad",
-      "origin": "ai"
+      "en_sha256": "79828279b95fd3e7c437164bfdb54bcd2c693e05c93d3c91deb753becf3e09ad"
     },
     "dataList[id=9014504].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
@@ -81,8 +78,7 @@
     "dataList[id=9014504].levelList[level=1].name": {
       "pl": "Kontra",
       "kr_sha256": "3690acde30b8feb284afac918def49647698c65cc98ef2849e7bad69341fec13",
-      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
-      "origin": "ai"
+      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=9014601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -91,10 +87,9 @@
       "origin": "ai"
     },
     "dataList[id=9014601].levelList[level=1].name": {
-      "pl": "Zkrzepnięta Ręka",
+      "pl": "Stwardniałe ramię",
       "kr_sha256": "a4e8783a7fe70151cc4eabbb17ef066049852d78762e9da271ee40432501a00a",
-      "en_sha256": "425541158a7a7ddc2472d387fe2270fdb66e0017c4f4ea05396df3f8877cd397",
-      "origin": "ai"
+      "en_sha256": "425541158a7a7ddc2472d387fe2270fdb66e0017c4f4ea05396df3f8877cd397"
     },
     "dataList[id=9014602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
@@ -109,10 +104,9 @@
       "origin": "ai"
     },
     "dataList[id=9014602].levelList[level=1].name": {
-      "pl": "Hardblood Slice",
+      "pl": "Wzmocnione cięcie Twardej Krwi",
       "kr_sha256": "b37d2b5e1439cd455a8d9d6517bc15e70e3335ffa0fa6d6f4c52e48f518f097d",
-      "en_sha256": "c51d94e7f5087b8a38e97234dfe10d25401ea2190ce83cff1c22d64524c62243",
-      "origin": "ai"
+      "en_sha256": "c51d94e7f5087b8a38e97234dfe10d25401ea2190ce83cff1c22d64524c62243"
     },
     "dataList[id=9014603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -145,10 +139,9 @@
       "origin": "ai"
     },
     "dataList[id=9014603].levelList[level=1].name": {
-      "pl": "Zbieranie Krwi",
+      "pl": "Zbieranie krwi",
       "kr_sha256": "79b246d3dce7c68da43cd90d35b66f9611ddef480d7cf196035c987760b1f996",
-      "en_sha256": "79828279b95fd3e7c437164bfdb54bcd2c693e05c93d3c91deb753becf3e09ad",
-      "origin": "ai"
+      "en_sha256": "79828279b95fd3e7c437164bfdb54bcd2c693e05c93d3c91deb753becf3e09ad"
     },
     "dataList[id=9014604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
@@ -165,8 +158,7 @@
     "dataList[id=9014604].levelList[level=1].name": {
       "pl": "Kontra",
       "kr_sha256": "3690acde30b8feb284afac918def49647698c65cc98ef2849e7bad69341fec13",
-      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
-      "origin": "ai"
+      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=9014701].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
@@ -181,10 +173,9 @@
       "origin": "ai"
     },
     "dataList[id=9014701].levelList[level=1].name": {
-      "pl": "Zkrzepnięta Ręka",
+      "pl": "Stwardniałe ramię",
       "kr_sha256": "a4e8783a7fe70151cc4eabbb17ef066049852d78762e9da271ee40432501a00a",
-      "en_sha256": "425541158a7a7ddc2472d387fe2270fdb66e0017c4f4ea05396df3f8877cd397",
-      "origin": "ai"
+      "en_sha256": "425541158a7a7ddc2472d387fe2270fdb66e0017c4f4ea05396df3f8877cd397"
     },
     "dataList[id=9014702].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -199,10 +190,9 @@
       "origin": "ai"
     },
     "dataList[id=9014702].levelList[level=1].name": {
-      "pl": "Hardblood Strike",
+      "pl": "Wzmocnione uderzenie Twardej Krwi",
       "kr_sha256": "49fcfbc572eacfe5578f91ad925866e3c2f341a763df4586413de27c727bd8bb",
-      "en_sha256": "b7b59b4ec88aa70b64cfe20e86b1c4d6172653bbe8326e44791dc99f305e44f3",
-      "origin": "ai"
+      "en_sha256": "b7b59b4ec88aa70b64cfe20e86b1c4d6172653bbe8326e44791dc99f305e44f3"
     },
     "dataList[id=9014703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -235,10 +225,9 @@
       "origin": "ai"
     },
     "dataList[id=9014703].levelList[level=1].name": {
-      "pl": "Zbieranie Krwi",
+      "pl": "Zbieranie krwi",
       "kr_sha256": "79b246d3dce7c68da43cd90d35b66f9611ddef480d7cf196035c987760b1f996",
-      "en_sha256": "79828279b95fd3e7c437164bfdb54bcd2c693e05c93d3c91deb753becf3e09ad",
-      "origin": "ai"
+      "en_sha256": "79828279b95fd3e7c437164bfdb54bcd2c693e05c93d3c91deb753becf3e09ad"
     },
     "dataList[id=9014704].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 2 [Laceration]",
@@ -255,8 +244,7 @@
     "dataList[id=9014704].levelList[level=1].name": {
       "pl": "Kontra",
       "kr_sha256": "3690acde30b8feb284afac918def49647698c65cc98ef2849e7bad69341fec13",
-      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
-      "origin": "ai"
+      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=9014801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje +2 Licznika [Charge]",
@@ -277,10 +265,9 @@
       "origin": "ai"
     },
     "dataList[id=9014801].levelList[level=1].name": {
-      "pl": "Przecięcie",
+      "pl": "Odcięcie",
       "kr_sha256": "72efb24e82a6c714affd52cd77d4b910e4cb826d1fb3c9ba327761deddf3ce0b",
-      "en_sha256": "60cf0d7e6d7f3abe793534177265d47b0759dad50bd6638ff67bc4a90ff65949",
-      "origin": "ai"
+      "en_sha256": "60cf0d7e6d7f3abe793534177265d47b0759dad50bd6638ff67bc4a90ff65949"
     },
     "dataList[id=9014802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje +2 Licznika [Charge]",
@@ -313,10 +300,9 @@
       "origin": "ai"
     },
     "dataList[id=9014802].levelList[level=1].name": {
-      "pl": "Bicie z Góry",
+      "pl": "Dźgnięcie w dół",
       "kr_sha256": "cedd359c1ec04ddc1a86b748dd3a899521dd914a59cae6a21f9e58f0d7b45acb",
-      "en_sha256": "65a5079cc04081599ba99b64f2f5374ab6b8456302d0eded26db663f2c6278d0",
-      "origin": "ai"
+      "en_sha256": "65a5079cc04081599ba99b64f2f5374ab6b8456302d0eded26db663f2c6278d0"
     },
     "dataList[id=9014803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 6 [Laceration]",
@@ -349,10 +335,9 @@
       "origin": "ai"
     },
     "dataList[id=9014803].levelList[level=1].name": {
-      "pl": "Hardblood Weapon",
+      "pl": "Broń Twardej Krwi",
       "kr_sha256": "c6b0f7d08aa59ba06cf676a59d6ab5385448dfde85eb3a6da980b6c1a9480df9",
-      "en_sha256": "b4696cce796b6bdb848988282b52f45564b346bae0b362fa1a726200178cdc64",
-      "origin": "ai"
+      "en_sha256": "b4696cce796b6bdb848988282b52f45564b346bae0b362fa1a726200178cdc64"
     },
     "dataList[id=9014804].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Bazowa +1 za każde 3 Liczników [Laceration] jednostki (maks. 2)",
@@ -363,8 +348,7 @@
     "dataList[id=9014804].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9014901].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje +2 Licznika [Charge]",
@@ -387,8 +371,7 @@
     "dataList[id=9014901].levelList[level=1].name": {
       "pl": "Pchnięcie",
       "kr_sha256": "516b20ce6bf7447a58dd576d4b38bb6f94e70e687f529545011fccdc37bd7e9b",
-      "en_sha256": "61315705d257c44078434e26d4b322d29d1657aa6ce51cc15145d56e6a4e0246",
-      "origin": "ai"
+      "en_sha256": "61315705d257c44078434e26d4b322d29d1657aa6ce51cc15145d56e6a4e0246"
     },
     "dataList[id=9014902].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje +2 Licznika [Charge]",
@@ -423,8 +406,7 @@
     "dataList[id=9014902].levelList[level=1].name": {
       "pl": "Rozcięcie",
       "kr_sha256": "7a1e6ac7a7578684a313fad58017ba7dbdb7c4ccfcdd7c6a81876e8747e273f5",
-      "en_sha256": "e946abd159c3e001431a6266172cc524d41158117457180e81e85ef7690a4354",
-      "origin": "ai"
+      "en_sha256": "e946abd159c3e001431a6266172cc524d41158117457180e81e85ef7690a4354"
     },
     "dataList[id=9014903].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 6 [Laceration]",
@@ -457,10 +439,9 @@
       "origin": "ai"
     },
     "dataList[id=9014903].levelList[level=1].name": {
-      "pl": "Hardblood Weapon",
+      "pl": "Broń Twardej Krwi",
       "kr_sha256": "c6b0f7d08aa59ba06cf676a59d6ab5385448dfde85eb3a6da980b6c1a9480df9",
-      "en_sha256": "b4696cce796b6bdb848988282b52f45564b346bae0b362fa1a726200178cdc64",
-      "origin": "ai"
+      "en_sha256": "b4696cce796b6bdb848988282b52f45564b346bae0b362fa1a726200178cdc64"
     },
     "dataList[id=9014904].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Bazowa +1 za każde 3 Liczników [Laceration] jednostki (maks. 2)",
@@ -471,8 +452,7 @@
     "dataList[id=9014904].levelList[level=1].name": {
       "pl": "Unik",
       "kr_sha256": "36ef7ada0ab2d08d5368ed6d46474882fa1cbad2847f0823b82be92924a17c21",
-      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824",
-      "origin": "ai"
+      "en_sha256": "53e75daf07ad06bd061504213f73a96169e4ef57d29831d888bf4c38187e2824"
     },
     "dataList[id=9015001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje +2 Licznika [Charge]",
@@ -499,10 +479,9 @@
       "origin": "ai"
     },
     "dataList[id=9015001].levelList[level=1].name": {
-      "pl": "Machnięcie Włócznią",
+      "pl": "Zamach włócznią",
       "kr_sha256": "1883c5d580a2a8b6589cfa6c7473d5a3547564df154a4c4b8b6c16c3dd20e478",
-      "en_sha256": "42970e8bc8735be3f47d6e513be81f05bee0ccf4e2d6a9f5ea6707d3da73538d",
-      "origin": "ai"
+      "en_sha256": "42970e8bc8735be3f47d6e513be81f05bee0ccf4e2d6a9f5ea6707d3da73538d"
     },
     "dataList[id=9015002].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] zyskuje +2 Licznika [Charge]",
@@ -547,10 +526,9 @@
       "origin": "ai"
     },
     "dataList[id=9015002].levelList[level=1].name": {
-      "pl": "Rozdzieranie Ran",
+      "pl": "Rozdrapanie rany",
       "kr_sha256": "28a3369f33a79c23a4cd372145f5c5f8123ee80cdfbf1f672d5423dc1d902585",
-      "en_sha256": "b78f821b5e4617c74b8d09e5c60ec4d47b2fbc25fda973c7b22e5d6d2ea7d307",
-      "origin": "ai"
+      "en_sha256": "b78f821b5e4617c74b8d09e5c60ec4d47b2fbc25fda973c7b22e5d6d2ea7d307"
     },
     "dataList[id=9015003].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 6 [Laceration]",
@@ -589,10 +567,9 @@
       "origin": "ai"
     },
     "dataList[id=9015003].levelList[level=1].name": {
-      "pl": "Hardblood Weapon",
+      "pl": "Broń Twardej Krwi",
       "kr_sha256": "c6b0f7d08aa59ba06cf676a59d6ab5385448dfde85eb3a6da980b6c1a9480df9",
-      "en_sha256": "b4696cce796b6bdb848988282b52f45564b346bae0b362fa1a726200178cdc64",
-      "origin": "ai"
+      "en_sha256": "b4696cce796b6bdb848988282b52f45564b346bae0b362fa1a726200178cdc64"
     },
     "dataList[id=9015004].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Bazowa +1 za każde 3 Liczników [Laceration] jednostki (maks. 2)",
@@ -603,8 +580,7 @@
     "dataList[id=9015004].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9015101].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -619,10 +595,9 @@
       "origin": "ai"
     },
     "dataList[id=9015101].levelList[level=1].name": {
-      "pl": "Aktywacja Protezy",
+      "pl": "Aktywacja protezy",
       "kr_sha256": "8880dd5c0273538ab97f5d6b04b614ca649145f23634ba6be963a2839bf8a11a",
-      "en_sha256": "0de3b78959a0acb71a406962a8a58e9a3da72be0c9b349d7ce91ac11a5fa6767",
-      "origin": "ai"
+      "en_sha256": "0de3b78959a0acb71a406962a8a58e9a3da72be0c9b349d7ce91ac11a5fa6767"
     },
     "dataList[id=9015102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -649,10 +624,9 @@
       "origin": "ai"
     },
     "dataList[id=9015102].levelList[level=1].name": {
-      "pl": "Znak Harpuna",
+      "pl": "Znacznik harpuna",
       "kr_sha256": "3b19a17a6f150b393c022ac11c9c5c4fb36ef8c43bb17e6a1a47d6fe0c425e26",
-      "en_sha256": "bc5a8407ccfb1a5f4ce8a4f97e36950c238f4179385acdbbfc099d1e1bb6f5f2",
-      "origin": "ai"
+      "en_sha256": "bc5a8407ccfb1a5f4ce8a4f97e36950c238f4179385acdbbfc099d1e1bb6f5f2"
     },
     "dataList[id=9015103].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada +3 Licznika [Laceration]",
@@ -685,10 +659,9 @@
       "origin": "ai"
     },
     "dataList[id=9015103].levelList[level=1].name": {
-      "pl": "Hardblood Harpoon",
+      "pl": "Harpun Twardej Krwi",
       "kr_sha256": "38e499d0fbd5305dea4b4c3a57d9ed0ce6e9e7a082a71c21b37a73c0eca73107",
-      "en_sha256": "15b16096fe51957a08459536af64fe2a73092688d2f096de3ab605cc4dc883d9",
-      "origin": "ai"
+      "en_sha256": "15b16096fe51957a08459536af64fe2a73092688d2f096de3ab605cc4dc883d9"
     },
     "dataList[id=9015104].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Bazowa +1 za każde 3 Liczników [Laceration] jednostki (maks. 2)",
@@ -699,8 +672,7 @@
     "dataList[id=9015104].levelList[level=1].name": {
       "pl": "Kontra",
       "kr_sha256": "3690acde30b8feb284afac918def49647698c65cc98ef2849e7bad69341fec13",
-      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33",
-      "origin": "ai"
+      "en_sha256": "a78cfdf4acfc294235d591aeb71a207048d6733d3019b68d69647b8c55d45d33"
     },
     "dataList[id=9101801].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -721,10 +693,9 @@
       "origin": "ai"
     },
     "dataList[id=9101801].levelList[level=1].name": {
-      "pl": "Aktywacja Protezy",
+      "pl": "Aktywacja protezy",
       "kr_sha256": "8880dd5c0273538ab97f5d6b04b614ca649145f23634ba6be963a2839bf8a11a",
-      "en_sha256": "0de3b78959a0acb71a406962a8a58e9a3da72be0c9b349d7ce91ac11a5fa6767",
-      "origin": "ai"
+      "en_sha256": "0de3b78959a0acb71a406962a8a58e9a3da72be0c9b349d7ce91ac11a5fa6767"
     },
     "dataList[id=9101802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -769,10 +740,9 @@
       "origin": "ai"
     },
     "dataList[id=9101802].levelList[level=1].name": {
-      "pl": "Hardblood Reflux",
+      "pl": "Cofnięcie krwi Twardej Krwi",
       "kr_sha256": "12fd00b4f86ee4b4cb236d5db3a0207cad6d76d1ece86873229659d68c822e88",
-      "en_sha256": "0839a677d1c9ddefb4d093afff14f5e69f9f26286a0dccf63f9ae367db2b0a7d",
-      "origin": "ai"
+      "en_sha256": "0839a677d1c9ddefb4d093afff14f5e69f9f26286a0dccf63f9ae367db2b0a7d"
     },
     "dataList[id=9101803].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -811,10 +781,9 @@
       "origin": "ai"
     },
     "dataList[id=9101803].levelList[level=1].name": {
-      "pl": "Ładowanie z Konwersji Bioenergii",
+      "pl": "Ładowanie z konwersji bioenergii",
       "kr_sha256": "fd20901430893528f91817b5a17d346a44e807e3f09908fc54929a9439e3d60c",
-      "en_sha256": "ed867b8f2a12cc1150874b81c8094c3721efa80f0b157d22df6cae7d38edde26",
-      "origin": "ai"
+      "en_sha256": "ed867b8f2a12cc1150874b81c8094c3721efa80f0b157d22df6cae7d38edde26"
     },
     "dataList[id=9101804].levelList[level=1].desc": {
       "pl": "[WhenUse] Moc Bazowa +1 za każde 3 Liczników [Laceration] jednostki (maks. 2)",
@@ -825,8 +794,7 @@
     "dataList[id=9101804].levelList[level=1].name": {
       "pl": "Garda",
       "kr_sha256": "456870007cfcb4ce80c3be5920075115e875671d71421af5dace6396d9e2cb52",
-      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094",
-      "origin": "ai"
+      "en_sha256": "c8d3fc567bbcbf384407a4ca279787fdb6e73932155e962e562507acfbf53094"
     },
     "dataList[id=9101805].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Laceration]",
@@ -853,10 +821,9 @@
       "origin": "ai"
     },
     "dataList[id=9101805].levelList[level=1].name": {
-      "pl": "Hardblood Transfusion",
+      "pl": "Transfuzja Twardej Krwi",
       "kr_sha256": "993b91d6d95fe6ebd55bb35f76a534ea9be6cb04c1ee3c383ad117e232144755",
-      "en_sha256": "00370886ab158dab12a99a64a14de38226ef2f22640161e3767f56dbf746d1fe",
-      "origin": "ai"
+      "en_sha256": "00370886ab158dab12a99a64a14de38226ef2f22640161e3767f56dbf746d1fe"
     },
     "dataList[id=9101806].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
@@ -907,10 +874,9 @@
       "origin": "ai"
     },
     "dataList[id=9101806].levelList[level=1].name": {
-      "pl": "Przeładowanie z Konwersji Bioenergii",
+      "pl": "Doładowanie z konwersji bioenergii",
       "kr_sha256": "b389bd56874fb599a92d02144f6fe1e752f34a595644b3a866041776d6b40c49",
-      "en_sha256": "2ac805becf779b4c1db3a15c1fabb4cf607bcc9c79d599b30e2443411e5f9d7b",
-      "origin": "ai"
+      "en_sha256": "2ac805becf779b4c1db3a15c1fabb4cf607bcc9c79d599b30e2443411e5f9d7b"
     }
   }
 }

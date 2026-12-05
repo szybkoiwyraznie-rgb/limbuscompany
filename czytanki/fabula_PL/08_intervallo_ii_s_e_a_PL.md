@@ -2,13 +2,13 @@
 
 *rok 984-05 · U Corp. · Dystrykt 21*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 9 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 3 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
 ### Etap 1 · Morze!
 
-*Miejsce: Wnętrze Mefistofelesa*
+*Miejsce: Wnętrze Mephistophelesa*
 
 > Po długiej podróży tunelem dotarliśmy wreszcie nad tak zwane Wielkie Jezioro.
 > Na widok rozległego błękitnego brzegu Grzesznicy z przejęciem zaczęli snuć plany plażowego wypoczynku.
@@ -205,14 +205,14 @@ But nothing good could ever come out of this conversation, so I decided to table
 *Miejsce: Warsztat Szkutniczy Molar*
 
 > Dwójka imieniem Mika i Rain najwyraźniej już na nas czekała — widać LCCB uprzedziło ich o naszym przybyciu.
-> Aby dotrzeć do kolejnego celu, musimy przebudować tutaj Mefistofelesa.
+> Aby dotrzeć do kolejnego celu, musimy przebudować tutaj Mephistophelesa.
 
 *— Przed walką —*
 
 #### Inside Molar Boatworks
 
-**Mika** (*Molar Boatworks*): Rain~ I’m going to take a look at this bus, so why don’t you get them to recepti— I mean, entertain the guests?
-**Rain** (*Molar Boatworks*): …Okay.
+**Mika** (*Stocznia Trzonowiec*): Rain~ I’m going to take a look at this bus, so why don’t you get them to recepti— I mean, entertain the guests?
+**Rain** (*Stocznia Trzonowiec*): …Okay.
 The Sinners were led into what appeared to be a workshop packed with tools and various mechanical apparatus.
 **Outis:** Hm. It seems to me that this workshop is capable of making more sophisticated modifications than it initially appeared.
 **Rain:** Ah, you recognize these?
@@ -257,7 +257,7 @@ After some time passed...
 
 **Faust:** Allow me to formally introduce them, with Olga this time.
 **Faust:** They are from the Molar Boatworks, here to help us with 'modifications' for Mephistopheles.
-**Olga** (*Molar Boatworks*): Woah... We're getting a whole intro and everything? Color me flattered.
+**Olga** (*Stocznia Trzonowiec*): Woah... We're getting a whole intro and everything? Color me flattered.
 **Rain:** Big Sis, they're still our dear customers! We should watch our...
 **Olga:** Aw, come on! I didn't do nothing wrong, did I? Bugger, I didn't even do anything yet!
 **Rain:** Sigh… 'Yet' being the keyword here...
@@ -363,7 +363,7 @@ We were able to defeat a considerable number of trash crabs and collect enough s
 
 #### Molar Boatworks Entrance
 
-**Mika** (*Molar Boatworks*): Right, I think this'll be enough for us to get started.
+**Mika** (*Stocznia Trzonowiec*): Right, I think this'll be enough for us to get started.
 **Rodion:** Phew~ Can we rest now? Listen, I can hear my shoulders creaking with every move~
 **Sinclair:** Rodion, can you stop that? It looks like you're flexing at them...
 **Gregor:** Well, it'll take some time to modify the bus, so we'll at least have a few days to enjoy.
@@ -378,7 +378,7 @@ Of course. I knew it.
 **Mika:** Which means you'll have to go collect more scrap, of course.
 **Gregor:** How much... more, to be exact?
 **Mika:** Umm... about... five times the amount you've collected so far?
-**Rain** (*Molar Boatworks*): Mika, we're going to have to work on the rear wheels too.
+**Rain** (*Stocznia Trzonowiec*): Mika, we're going to have to work on the rear wheels too.
 **Mika:** Sorry, seven times.
 **Meursault:** Considering our current productivity rate, it seems that we will not be provided with adequate rest.
 **Meursault:** Perhaps reducing the time dedicated to sleep would be contributive to our collective effort.
@@ -602,9 +602,9 @@ She raises it high, as though she could strike it down at any moment. Her arm tr
 I wasn't sure what caused her sudden change of heart, but it was a relief of sorts, at least. She looked at Heathcliff with her eyes wide open... and dropped the mace to the ground.
 **Yi Sang:** I wished that I would not have to again be witness to such belligerency amongst friends...
 **Yi Sang:** Yet, such quarrels among fellows is but an ineluctability, perhaps...
-**Olga** (*Molar Boatworks*): Hyaah~ Now that brings me back, watching them fight! We used to tussle just like they do now.
-**Rain** (*Molar Boatworks*): Big Sis, shush! Shh!!
-**Mika** (*Molar Boatworks*): Haah...
+**Olga** (*Stocznia Trzonowiec*): Hyaah~ Now that brings me back, watching them fight! We used to tussle just like they do now.
+**Rain** (*Stocznia Trzonowiec*): Big Sis, shush! Shh!!
+**Mika** (*Stocznia Trzonowiec*): Haah...
 **Faust:** Dante, I neglected to mention this to you since we have not had a dispute like this since our first mission...
 **Faust:** But you could be held responsible in the future for management failure, should a similar workplace conflict arise.
 **Dante:** I...
@@ -645,15 +645,15 @@ We spent the next few days collecting scraps with the rest of the Sinners.
 The days were as suffocating for them as it was for me.
 Well, save for Outis, maybe...
 **Outis:** You there! Connecting those parts will cause an issue with the intake fan!
-**Mika** (*Molar Boatworks*): What do we do, then? That's like three separate wires.
+**Mika** (*Stocznia Trzonowiec*): What do we do, then? That's like three separate wires.
 **Outis:** Amateurish. Allow me to demonstrate.
 **Outis:** Hmph, this is nothing compared to what I had to do back in the day, when I worked with the engineering corps...
 ...Outis, who appeared to be rather knowledgeable in engineering, continued to support Molar Boatworks' bus modifications.
 **Yi Sang:** Miss Faust, do you by any chance possess any documentation of items that the Sinners may be partial to, or have preferences for in their personal information forms?
 **Faust:** ...We do not keep records of such details.
 **Faust:** Yi Sang, as I have informed you repeatedly, it is the best policy as a Sinner to leave the decisions to the manager's...
-**Olga** (*Molar Boatworks*): Oiiyi~ There's nothing like booze and gettin' right sloshed to mend a broken friendship! What, maybe you could try my secret weapon?
-**Rain** (*Molar Boatworks*): No way... you mean the king trash crab brain wine that you've been talking about?
+**Olga** (*Stocznia Trzonowiec*): Oiiyi~ There's nothing like booze and gettin' right sloshed to mend a broken friendship! What, maybe you could try my secret weapon?
+**Rain** (*Stocznia Trzonowiec*): No way... you mean the king trash crab brain wine that you've been talking about?
 **Rodion:** Ooh... color me interested, actually.
 **Yi Sang:** N-no... no, I don't think I will. I shall inquire them myself. Thank you still.
 **Olga:** Mmm, doubt it'll work~
@@ -729,7 +729,7 @@ Mephistopheles' mise à mer was entering its final stages.
 
 *Miejsce: Warsztat Szkutniczy Molar*
 
-> Choć między nami wciąż nic się nie wyjaśniło, przebudowa Mefistofelesa dobiegła niemal końca.
+> Choć między nami wciąż nic się nie wyjaśniło, przebudowa Mephistophelesa dobiegła niemal końca.
 > Mika z poważną miną poprosiła, bym zebrał wszystkich na rejs próbny.
 > Cieszę się z ukończenia prac… ale czy naprawdę możemy ruszać dalej w takim stanie?
 
@@ -744,14 +744,14 @@ All the Sinners, save for Ishmael, gathered to behold the finished product.
 **Outis:** A needless concern. Of course it has been modified to be amphibious, with both a boat form and a bus form.
 **Gregor:** What is this, some kind of magic bus...?
 **Faust:** The myriad of possibilities Mephistopheles holds means it has always been capable of various functions. Hasn't Faust expounded upon this detail once?
-**Mika** (*Molar Boatworks*): Now now, that's enough of that... Let's start it up.
+**Mika** (*Stocznia Trzonowiec*): Now now, that's enough of that... Let's start it up.
 **Don Quixote:** Gulp...
 As Mika fiddled with its controls, the bus... I mean, the boat... I mean, the busboat shuddered awake...
 **Dante:** Huh?!
 And sputtered off with the odd screeching noise we heard earlier.
 **Mika:** Nhgh... I think we're missing something. Maybe it's the form transmogrifier that's messing up.
 **Rodion:** Yeow~ I thought my eardrums were going to burst. What could possibly be causing that noise?
-**Rain** (*Molar Boatworks*): Mika... I think it's that one part where we had to make do with what we had.
+**Rain** (*Stocznia Trzonowiec*): Mika... I think it's that one part where we had to make do with what we had.
 **Outis:** What was that? Did you just say "make do"?
 **Mika:** W-we didn't have a choice! There weren't enough parts in stock...
 **Mika:** There's this one thing that was supposed to be irreplaceable, but the problem is...
@@ -759,7 +759,7 @@ And sputtered off with the odd screeching noise we heard earlier.
 **Rain:** ...This wasn't the sound of its engine, was it?
 **Faust:** It's the gigantic mutant we've encountered before. It's headed this way.
 **Yi Sang:** It is likely drawn here by the same clamor as afore.
-**Olga** (*Molar Boatworks*): Hmm hmm, that's good news~
+**Olga** (*Stocznia Trzonowiec*): Hmm hmm, that's good news~
 **Olga:** That big boy has the exact part we're missing on its back, don't it?
 **Mika:** I-it does, I guess...
 **Rain:** Big Sis, are you really...?
@@ -833,10 +833,10 @@ After experiencing a WARP train malfunction, they apparently decided they'd rath
 ...I considered telling them the truth I learned from a number of Identities, but I figured ignorance is bliss and kept my figurative mouth shut.
 ...Maybe I feared that the things I said could bring bad results again.
 Like how Ishmael has fallen out with me.
-**Mika** (*Molar Boatworks*): C'mon... Get working...
-**Olga** (*Molar Boatworks*): Ohh, we've got 'em now!
+**Mika** (*Stocznia Trzonowiec*): C'mon... Get working...
+**Olga** (*Stocznia Trzonowiec*): Ohh, we've got 'em now!
 **Mika:** Phew... Looks like our job's done.
-**Rain** (*Molar Boatworks*): And... lucky you, the tide is in. You should be able to set off now.
+**Rain** (*Stocznia Trzonowiec*): And... lucky you, the tide is in. You should be able to set off now.
 **Mika:** Now, then... Switch to boat mode!
 **Don Quixote:** Oooh?! It transforms thusly, then!
 **Mika:** I've got to say, I have great admiration for whoever designed this vehicle. I heard stories of it, but to see it in motion firsthand...
