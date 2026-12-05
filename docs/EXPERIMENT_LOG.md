@@ -2733,3 +2733,51 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `LCB_Czytanki_PL_2026-12-05_v39.zip` (112 MD, `3 134 534` B, SHA-256
   `d57a665b…be39`; zmienione 32 pliki: historie Tożsamości, pliki ID,
   deploymenty i fabuła z tytułami Tożsamości). v45 i v38 przeniesione do kosza.
+
+## E-114 · 2026-12-05 · K19: imiona mówców i tytuły w historiach Tożsamości (AI) — patch v47, Czytanki v40
+
+- **Polecenie Właściciela** (czytając historię „Średni Młot N Corp.” Don
+  Quixote): „Czemu to wszystko jest nieprzetłumaczone? Dużo takich jest w
+  historiach IDs? Nie chodzi mi o same dialogi, ale o nazwy mówców. […]
+  Przetłumaczysz na razie t?” Wyjątek od D-13 dopisany w `docs/DECYZJE.md`.
+- **Diagnoza:** imiona mówców / tytuły / miejsca to osobny słownik
+  (`mowcy-i-miejsca.md` w pakiecie Tłumacza → `slowniki.json` `story.*`).
+  Na `1 536` pozycji Tłumacz wypełnił `275`; pustych było `1 261` (mówcy 423,
+  miejsca 381, tytuły 288, modele 169) — te w Czytankach i w grze zostawały po
+  angielsku (Terrified Prosthesis, Solemn Inquisitor, Stern Inquisitor…). W
+  historiach Tożsamości występowało `405` pustych pozycji (`361` wyłącznie
+  tam).
+- **K19 (AI):** `zwrotki/ai/K19_mowcy_ID/PL/sceny/mowcy-i-miejsca.md` (format
+  pakietu, tylko wypełnione pozycje), w rejestrze po `K18`. Zakres: historie
+  Tożsamości + sceny z kwestiami Tłumacza = `414` pozycji (207 imion mówców,
+  11 imion postaci z tabeli modeli, 196 tytułów; w tym 2 napisy tylko-EN z
+  historii Heathcliffa P10705). Miejsca i nazwy występujące tylko w Cantach
+  bez przekładu Tłumacza — poza zakresem (`847`).
+- **Zasady:** tytuły Tożsamości dosłownie z `Personalities` (Tłumacz: Średni /
+  Wielki / Mały Młot N Corp., Wicedowódca Klanu Kurokumo, Capitano Nocnych
+  Szydeł, Zastępca kierownika LCCB, „Południowa Sekcja N Stowarzyszenia X” →
+  w tytułach bez kierunku „Sekcja N Stowarzyszenia X”…); pozostałe wg form
+  Tłumacza z magazynu (이단심문관 Inkwizytor, 의체 proteza, 혈귀 Krwiopijca,
+  작은 형님/아우 Starszy/Młodszy Brat, 큰 형님 Wielki brat, 어르신 Starszy,
+  주민 mieszkaniec, 시민 obywatel, 사병 najemnik, 부장 Dyrektor, 점원
+  Sprzedawca, 피주머니 Bukłak Krwi, 붉은 신 Szkarłatny Bóg, 환상체 Anomalia…)
+  i D-14; „Ojciec X” / „Uczeń X” / „Uczennica X” (E-107); formy żeńskie przy
+  kobietach (Szefowa Zespołu Kontroli — Faust, jak u Tłumacza w dialogu;
+  Szefowa Zespołu Bezpieczeństwa — Ryōshū, Szefowa Zespołu Szkoleniowego —
+  Outis, Uczennica Środkowego Palca — Ishmael, Pracownica Zespołu Informacji —
+  Vera). Przykłady z P10304: 경악한 의체보유자 Przerażony człowiek z protezą,
+  중후한 이단심문관 Dostojny Inkwizytor, 근엄한 이단심문관 Surowy Inkwizytor,
+  사로잡힌 의체보유자 Schwytany człowiek z protezą. Odrzucone kandydaty AI z
+  magazynu: 부하 „Obciążenie”, 보좌 „Asysta przy Boskości”, 앰버 „Bursztyn”,
+  혈귀 „Krwiożerca”. Limit pola (43 znaki) sprawdzony.
+- **Kontrola:** import bez ostrzeżeń, w `story.*` 414 nowych wpisów AI (wpisy
+  Tłumacza bez zmian: 127 mówców, 71 miejsc, 60 tytułów, 17 modeli);
+  `rebuild_store.py --check` OK, testy 117/117, `check_repository` OK. W
+  Czytankach historii Tożsamości nie zostało żadne angielskie imię/tytuł z
+  zakresu (poza nazwami identycznymi w PL: Sancho, N Corp.).
+- **Wydanie:** patch v47 `LCB_PL_Polski_27030324.zip` (na Dysku
+  `LCB_PL_Polski_27030324_v47.zip`; `7 652 322` B, SHA-256 `d8d1b560…23d7`,
+  `130 821 / 193 512` = `67,60%`); Czytanki v40
+  `LCB_Czytanki_PL_2026-12-05_v40.zip` (112 MD, `3 135 618` B, SHA-256
+  `49b5e33e…7202`; zmienione 25 plików: 13 historii Tożsamości i 12 rozdziałów
+  fabuły z tymi mówcami). v46 i v39 przeniesione do kosza.

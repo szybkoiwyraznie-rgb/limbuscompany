@@ -7,7 +7,7 @@
 > Za szybami autobusu
 > majaczą wichrowe wzgórza.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 59 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 53 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -871,7 +871,7 @@ And even that simple action was stumbling and pathetic.
 **Don Quixote:** … Edgar Family?
 **Linton:** The time for whining, crying, and throwing a tantrum to get what you want is… long past. Cough.
 **Hindley:** Bold words for some milksop who’s about to choke himself to death on air!
-**Discreet Butler** (*Edgar Family*): Please maintain your distance, Mister Hindley.
+**Discreet Butler** (*Ród Edgarów*): Please maintain your distance, Mister Hindley.
 **Hindley:** I’ve seen mongrels more loyal than you lot! I was your master only a few years ago! Have you cast aside your memories as well when you did your loyalty?
 **Nelly:** Cease this at once, Master Hindley. The Butlers have all left Hindley Earnshaw behind, as you are very well aware yourself.
 **Nelly:** And you too, Butlers. We do not want to make further trouble here, hmm?
@@ -1463,9 +1463,9 @@ Heathcliff asked, incredulously.
 **Nelly:** You... What are you doing?
 The room, now without its master, was completely turned upside-down.
 And in the center of all that mess were Butlers, awkwardly standing, frozen mid-movement as though they'd all been caught red-handed.
-**Discreet Butler** (*Edgar Family*): ... We were cleaning the room, as per Master Linton's orders.
+**Discreet Butler** (*Ród Edgarów*): ... We were cleaning the room, as per Master Linton's orders.
 **Nelly:** You lot were clearly ransacking the room!
-**Firm Butler** (*Edgar Family*): ... Chief Butler Nelly, have you seen any of the Dead Rabbits or the Wuthering Heights Butlers on your way here?
+**Firm Butler** (*Ród Edgarów*): ... Chief Butler Nelly, have you seen any of the Dead Rabbits or the Wuthering Heights Butlers on your way here?
 **Firm Butler:** We have good reason to believe that the Wuthering Heights Butlers are scheming with that villain Hindley to harm Master Linton.
 **Heathcliff:** ... The Dead Rabbits ain’t the type of gang to kill people for no reason.
 **Gregor:** Okay, but they did try to kill us for no reason.
@@ -1481,7 +1481,7 @@ And in the center of all that mess were Butlers, awkwardly standing, frozen mid-
 *— Po walce —*
 
 **Nelly:** That's enough, Heathcliff!
-**Discreet Butler** (*Edgar Family*): Gaah... Cough...
+**Discreet Butler** (*Ród Edgarów*): Gaah... Cough...
 **Ishmael:** We can't kill her. Otherwise we won’t know what they were looking for, or why.
 **Heathcliff:** ... Speak.
 **Heathcliff:** I am going to take your utensils and cut off your fingers one by one with each dodgy answer you give me.
@@ -1653,7 +1653,7 @@ There already was a group of people by the fireplace.
 **Linton:** …….
 **Nelly:** Master Linton, what are you hiding in the basement?
 **Linton:** ... I see that they have gotten their hands on it first. Despite the fact that you had the head start.
-**Discreet Butler** (*Edgar Family*): Our most profound apologies, Master Linton...
+**Discreet Butler** (*Ród Edgarów*): Our most profound apologies, Master Linton...
 **Linton:** ... Return that diary to me.
 **Outis:** Why must we?
 **Linton:** ... Is it that unreasonable for a husband to request that you return his loving wife's memento to his hands?
@@ -1974,7 +1974,7 @@ Then...
 #### Wuthering Heights Basement
 
 Ryōshū stops one of the fleeing enemies with a swift swing of her scabbard.
-**Researcher** (*Öufi? The Ring?*): Ugh...
+**Badacz** (*Öufi? The Ring?*): Ugh...
 **Ryōshū:** I normally couldn't give any less of a crap about what kind of art the Ring makes.
 **Ryōshū:** But this one... I find this one quite interesting.
 **Ryōshū:** The Ring playing at being the Öufi... What is this, some kind of pop art?
@@ -1982,11 +1982,11 @@ Ryōshū stops one of the fleeing enemies with a swift swing of her scabbard.
 **Dante:** What's the Ring? The Middle's neighbor, or something?
 **Rodion:** Neighbor... ha ha. Yeah, I don't really know much about them. What I do know is that they are all at least halfway insane. Obsessed with what's beautiful and all that...
 **Ryōshū:** They run their own gallery and display their own art, but none of their work is quite to my taste.
-**Researcher:** How... pitiful... you... do not understand the true philosophical beauty of Pointillism...
+**Badacz:** How... pitiful... you... do not understand the true philosophical beauty of Pointillism...
 **Ryōshū:** Is a Maestro involved in this? Where are they?
-**Researcher:** A Maestro wouldn't bother to be in a place like this, would they...? Besides, we're not even a part of the Ring anymore.
+**Badacz:** A Maestro wouldn't bother to be in a place like this, would they...? Besides, we're not even a part of the Ring anymore.
 **Ryōshū:** Then what are you?
-**Researcher:** Ahahahahaha! You think I'd tell you that so easi—
+**Badacz:** Ahahahahaha! You think I'd tell you that so easi—
 Heathcliff tore the man's head clean off with a full swing of his club.
 None of this chaos mattered to him.
 Only the coffin he was walking toward mattered.
@@ -2382,8 +2382,8 @@ Welcome home, Heathcliff.
 
 #### Wuthering Heights Basement
 
-**Researcher** (*The Ring*): W-we gotta run!
-**Heathcliff, The Heartbroken** (*Distortion*): …….
+**Badacz** (*The Ring*): W-we gotta run!
+**Heathcliff, The Heartbroken** (*Zniekształcenie*): …….
 I see Distorted Heathcliff before me.
 He mauls, rips, and tears into everything before him...
 ... but his mournful howling is tinged with so much pain that it hurts me to even listen.

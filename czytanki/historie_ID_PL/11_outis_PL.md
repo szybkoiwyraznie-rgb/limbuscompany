@@ -4,7 +4,7 @@
 
 ## Zabójca Rodu Ostrza: historia Outis
 
-**Outis** (*Blade Lineage Salsu*): Najważniejsze to ciąć w pas. Stopy muszą śmigać jak błyskawica…
+**Outis** (*Zabójca Rodu Ostrza*): Najważniejsze to ciąć w pas. Stopy muszą śmigać jak błyskawica…
 **Outis:** Tak brzmiały twoje słowa.
 Ciche zwierzenia Outis, a raczej rozmowa, kierują się ku ostrzu.
 **Outis:** A jednak to ciebie, nauczyciela, własna uczennica przecięła w pół. Czyż to nie sprzeczność, nie paradoks?
@@ -22,19 +22,19 @@ Oczy Outis rozbłysły determinacją.
 
 ## Dyrektor G Corp.: historia Outis
 
-**Judge Presiding** (*Military Court*): Proszę wymienić firmy, które sprzymierzyły się z panią w czasie wojny.
-**Outis** (*G Corp. Head Manager*): …F Corp. i E Corp.
-**Judge Presiding:** …A poza nimi?
+**Przewodniczący sądu** (*Sąd wojskowy*): Proszę wymienić firmy, które sprzymierzyły się z panią w czasie wojny.
+**Outis** (*Dyrektor G Corp.*): …F Corp. i E Corp.
+**Przewodniczący sądu:** …A poza nimi?
 Outis myślała: po co pytacie, skoro wszystko wiecie? Ale aż za dobrze wiedziała, że wypowiedzenie tego na głos tylko jej zaszkodzi.
 **Outis:** …Dawne L Corp.
-**Judge Presiding:** Wynika z tego zatem, że walczyła pani ramię w ramię z tym, kto tę wojnę rozpętał. Przyznaje pani?
+**Przewodniczący sądu:** Wynika z tego zatem, że walczyła pani ramię w ramię z tym, kto tę wojnę rozpętał. Przyznaje pani?
 **Outis:** Ja jako pracownica jedynie wykonywałam rozkazy G Corp.…!
-**Judge Presiding:** Pani kierownik działu Outis.
+**Przewodniczący sądu:** Pani kierownik działu Outis.
 Sędzia, najwyraźniej niezadowolony, że Outis ciągle mu przerywa, spokojnie uniósł dłoń, by ją powstrzymać.
 **Outis:** …Kierownik działu Outis.
-**Judge Presiding:** Proszę posłuchać, wojna się skończyła. I to waszym zwycięstwem.
-**Judge Presiding:** G Corp. zgodnie z planem uzyskało z produktów ubocznych dymu energię na najbliższe dziesięciolecia.
-**Judge Presiding:** To posiedzenie nie ma na celu pociągnięcia pani do odpowiedzialności ani ukarania. Czy to jasne?
+**Przewodniczący sądu:** Proszę posłuchać, wojna się skończyła. I to waszym zwycięstwem.
+**Przewodniczący sądu:** G Corp. zgodnie z planem uzyskało z produktów ubocznych dymu energię na najbliższe dziesięciolecia.
+**Przewodniczący sądu:** To posiedzenie nie ma na celu pociągnięcia pani do odpowiedzialności ani ukarania. Czy to jasne?
 Akurat, pomyślała Outis.
 Zwycięstwo nie oznacza, że sojusz G Corp. rozciąga wpływy na całe Miasto.
 Przeciwnie, w wojnie, w której tak zawile splatały się interesy wielu Skrzydeł, zwycięzca potrzebuje usprawiedliwienia.
@@ -52,7 +52,7 @@ Raniła innych i sama bywała raniona.
 Outis nie brakowało umiejętności. Zresztą bez nich kto by zaszedł aż tak wysoko?
 Sama Outis wiedziała, że bardziej pasuje jej kierowanie ludźmi i skupianie ich wokół siebie, więc pewnie dobrze się stało.
 Ktoś może i kpiłby, że to ledwie szefostwo w szeregowej Sekcji 6…
-**Outis** (*Seven Section 6 Director*): Hm…?
+**Outis** (*Dyrektor Sekcji 6 Stowarzyszenia Seven*): Hm…?
 …ale skoro jej cel wcale tu się nie kończy, gadanie tak, jakby to był cały finał tej historii, byłoby zwykłym czepialstwem.
 **Outis:** Liczby… się nie zgadzają.
 Oczy Outis błysnęły. Nie szkła okularów na nosie, tylko właśnie oczy.
@@ -72,7 +72,7 @@ Tej osoby, którą zawsze miała na oku.
 
 ## Fikserka Biura Trzonowiec: historia Outis — Fikser Biura Trzonowiec
 
-**Outis** (*Molar Office*): Rozszarpię cię!
+**Outis** (*Biuro Trzonowiec*): Rozszarpię cię!
 Z maszyny dobiegały odrażające dźwięki, jakich maszyna wydawać nie powinna, aż wreszcie rozległ się trzask rozdzieranego metalu i na wszystkie strony prysnęły iskry.
 **Outis:** Fuu… Ten był ostatni?
 Outis rzuciła nieruchomą już protezę (która i tak przestała działać) w kąt zaułka i przysiadła byle gdzie w pobliżu.
@@ -108,48 +108,48 @@ Na tym Outis skończyła i zerwała się z miejsca.
 
 ## Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis
 
-**Outis** (*Cinq Section 4*): ... I see. So you have already conducted an interview with the members of Section 5.
-**Interviewer** (*???*): Yeah... Their Director was... well, she certainly was a character.
+**Outis** (*Sekcja 4 Stowarzyszenia Cinq*): ... I see. So you have already conducted an interview with the members of Section 5.
+**Prowadzący wywiad** (*???*): Yeah... Their Director was... well, she certainly was a character.
 **Outis:** Cinq South Section 5 Director... Don Quixote, was it? I have heard many tales about her, yes.
 As the child slowly strolled through an alleyway, a woman with a small notepad followed closely behind her.
-**Interviewer:** She also brought me on a 30-minute-long stroll through the alleyways, actually. Like we're doing now.
+**Prowadzący wywiad:** She also brought me on a 30-minute-long stroll through the alleyways, actually. Like we're doing now.
 **Outis:** Oh, my apologies. Perhaps this interview would have been better conducted at a proper reception room...
-**Interviewer:** No, no... I got pretty much everything I wanted to know about the Cinq Association from you.
+**Prowadzący wywiad:** No, no... I got pretty much everything I wanted to know about the Cinq Association from you.
 The interviewer smiled, flipping through her notepad.
 Unlike in her previous interview, her notepad was filled to the brim with information.
 **Outis:** I thank you for your understanding.
 **Outis:** I am certain that you have already been informed... but this is a part of our work process. Please do understand.
-**Interviewer:** Yes, of course.
+**Prowadzący wywiad:** Yes, of course.
 In the corner margins of her notepad, the interviewer scribbled the following: 'Interviewee is somewhat unfriendly'.
 Of course, the child didn't see that.
 **Outis:** Well... If I were to speak my mind, I don't believe that either directors of Sections 4 and 5 are individuals fit for their respective positions.
-**Interviewer:** Gasp...
+**Prowadzący wywiad:** Gasp...
 **Outis:** Wouldn't you agree...? Such flippant behavior ill befits the position of a leader.
 The child sighed, then looked at the interviewer. It was as though she was expecting an answer.
-**Interviewer:** Ha ha ha... I... wouldn't know a thing about that.
+**Prowadzący wywiad:** Ha ha ha... I... wouldn't know a thing about that.
 **Outis:** Hm, is that so.
 **Outis:** Well, whichever it may be... I have no complaints about their martial prowess.
 **Outis:** When the Director of our Section 4 wields his blade, for example... It inspires a certain chilling awe in people.
-**Interviewer:** Ohh... Yeah, I've heard the stories. He moves as though in a trance, guided by the blade itself right into the opponent's weakness...
+**Prowadzący wywiad:** Ohh... Yeah, I've heard the stories. He moves as though in a trance, guided by the blade itself right into the opponent's weakness...
 **Outis:** That is no exaggeration, indeed. The 'stories' are true.
 **Outis:** His technique is... well, it's not an easily replicated technique. If it could even be replicated, that is.
 The interviewer nodded along, jotting things down on her notepad as the child lectured.
 **Outis:** However... I, Outis, can confidently say that my very own skills do not fall behind the Director's.
 **Outis:** Once this is over, I plan to return to the training hall for a spar. Unless you have prior engagements...
 **Outis:** ... would you like to watch me duel?
-**Interviewer:** Oh! Of course. Wouldn't miss it for the world.
+**Prowadzący wywiad:** Oh! Of course. Wouldn't miss it for the world.
 The child laughed gently and fixed her hat. She liked that answer.
 **Outis:** Very well. Then let us hurry.
 The child began walking a little faster as though the thought raised her spirits.
-**Interviewer:** (... She seems very proud of her own skills. ... Maybe too proud.)
+**Prowadzący wywiad:** (... She seems very proud of her own skills. ... Maybe too proud.)
 Of course, the child didn't see the interviewer write that down either.
 Not that the child needed to see it, that is. And the interviewer would soon see why.
-**Interviewer:** Right... she said the most important thing in a duel is to properly manage the distance between oneself and the opponent...
+**Prowadzący wywiad:** Right... she said the most important thing in a duel is to properly manage the distance between oneself and the opponent...
 The interviewer whispered to herself, observing the child...
 When the opponent finally had the chance to press the offensive, the child was already out of their reach.
 And when the opponent's defense cracked, even for a split second, the child quickly bridged the gap to exploit the opening. Then, she rapidly retreated to the exact position as before.
 The child's distancing was precise, exact. It was almost as though she was measuring her every step with a ruler.
-**Interviewer:** She's doing all that... with a hat on, too...
+**Prowadzący wywiad:** She's doing all that... with a hat on, too...
 The interviewer gulped, and looked down at her notepad.
 And...
 ... she quickly crossed out her earlier comment about the child's pride.
@@ -266,28 +266,28 @@ The child wrapped the serviette she had been carrying over her fist... and mutte
 
 ## Studentka Pointylizmu Serdecznego Palca: historia Outis — Student pointylizmu Serdecznego Palca
 
-**Outis** (*The Ring Pointillist Student*): Incorrect. The use of Pointillism techniques will greatly reinforce this area. Going by the Fauvists' methodology, as you have suggested, would give far too little detail on the left side of the frame. What, is your tasteless animal mask blurring your vision? Is it so hard to see that your technique will make the final piece imbalanced?
-**Fauvist Henchman** (*The Ring Fauvist Student*): Is that all you can glean from the striking use of primary colors? I should've known better than to expect even an ounce of nuance from a dotting machine of the Pointillists.
+**Outis** (*Student pointylizmu Serdecznego Palca*): Incorrect. The use of Pointillism techniques will greatly reinforce this area. Going by the Fauvists' methodology, as you have suggested, would give far too little detail on the left side of the frame. What, is your tasteless animal mask blurring your vision? Is it so hard to see that your technique will make the final piece imbalanced?
+**Fowista** (*Student fowizmu Serdecznego Palca*): Is that all you can glean from the striking use of primary colors? I should've known better than to expect even an ounce of nuance from a dotting machine of the Pointillists.
 **Outis:** A dotting machine? Hah. We depict the flow of light without letting garish colors and overcomplicated lines crowd the image. It is not mechanical; it is merely rational.
 **Outis:** The exquisite rendering of depth... I daresay that our philosophy embodies what constitutes true artistry.
 This is a rather common sight among the members of the Ring.
 While this collaborative effort certainly allowed for more communication between them and made room for new inspirations and positive feedback...
 ... to be a part of the Ring is to be prideful. These conversations rarely did ever end amicably.
-**Cubist Henchman** (*The Ring Cubist Student*): Fine. Let's talk about 'depth', then. Wouldn't you say that the works of us Cubists, which seek to incorporate and hold the three-dimensionality within a single gaze, far surpass anything that your faction could come up with in that regard?
+**Kubista** (*Student kubizmu Serdecznego Palca*): Fine. Let's talk about 'depth', then. Wouldn't you say that the works of us Cubists, which seek to incorporate and hold the three-dimensionality within a single gaze, far surpass anything that your faction could come up with in that regard?
 **Outis:** Fine. I'll admit that there is a certain 'depth' to Cubist art.
 **Outis:** But such unmitigated deconstruction of your subjects... now that brings with it quite the unintuitiveness, doesn't it?
 The child's taunts kicked the proverbial hornet's nest; the atelier quickly turned into a chaotic mess.
 A chaotic mess of indignant and intense arguments about the artistic and technical superiority of each of their factions.
 In the midst of that chaos, the Fauvist from earlier suddenly asked the child a rather pointed question.
-**Fauvist Henchman:** ... So you claim that... 'Pointillism' art stands above that of every other faction? Is that it?
+**Fowista:** ... So you claim that... 'Pointillism' art stands above that of every other faction? Is that it?
 **Outis:** ... I believe that you are misrepresenting the severity of my assertions.
 **Outis:** In truth, my belief is that the work of each Maestro is incomparable to one another in their ineffable profoundness, regardless of which faction they represent. I wouldn't even dare to discuss the notion of objective superiority of one art over the other.
 The child added the last bit in an effort to douse the flames she started.
 After all... this was a group project. She had to work with people from other factions to complete this task.
 **Outis:** I merely suggested that we make use of our technique as we worked on the rough sketch of our project. I meant no disrespect to the other factions.
-**Fauvist Henchman:** …….
+**Fowista:** …….
 **Outis:** Besides... our deadline is coming up, and these unproductive arguments are costing us precious time. We don't want to miss the deadline, do we?
-**Fauvist Henchman:** Right. I don't even want to think about what'd happen...
+**Fowista:** Right. I don't even want to think about what'd happen...
 **Outis:** Good, we're in agreement. Then we should at least get through the rough sketch first. All of you! Quit gawking and return to your positions! Let's get it done.
 If there was one thing everyone in the room agreed on... it was that they did NOT want to miss the deadline. They all quickly returned to their seats, lightly trembling from the sheer thought of the consequences.
 It was a pretty weak defense, but it was precisely what she needed to say to divert people away from this argument.
@@ -297,11 +297,11 @@ Besides, she had other responsibilities to attend to, aside from this particular
 She isn't always the 'student' getting her work graded.
 Her other responsibility was to grade the shabby 'artwork' of countless civilians who crowded to be under the Ring's protection.
 **Outis:** Haaah... This isn't art. This is nothing more than a bloody mess. I can't even tell what you were trying to do here.
-**Terrified Civilian** (*District 22 Backstreets*): N-no! Please, look closer. There's...
+**Przerażony mieszkaniec** (*Zaułki Dystryktu 22*): N-no! Please, look closer. There's...
 The child reached out and wiped the blood off the artwork with her hand.
 Once the wet blood was wiped clean, she could see the painting the civilian drew using his own blood.
 **Outis:** Did you really think that this uninspired garbage would earn you the protection of the Ring?
-**Terrified Civilian:** Please... p-please... This is literally all I...
+**Przerażony mieszkaniec:** Please... p-please... This is literally all I...
 The child spits heartlessly at the civilian, who could barely stand due to severe anemia.
 **Outis:** I won't hear any more excuses. I'm failing you.
 **Outis:** ... For the third time.
@@ -309,13 +309,13 @@ The civilian's face turned even paler. He knew the consequences of failing for t
 First failure: a warning. Second failure: withdrawal of the Ring's protection.
 And third failure...
 **Outis:** Any last words?
-**Terrified Civilian:** I-I'll paint over it! Please, I can improve it! Just give me a chance—
+**Przerażony mieszkaniec:** I-I'll paint over it! Please, I can improve it! Just give me a chance—
 **Outis:** Oh, you're going to 'paint over' this art you presented before me as complete? I don't need to waste any more time on someone who doesn't even have an ounce of pride for their own work.
 The child picked up the large weapon she had left leaning on the wall, and slowly brought it toward the civilian who was sobbing and screaming with terror.
 It needn't be said that the civilian was never seen nor heard from again.
 **Outis:** Next.
 **Outis:** ... Hm. Not bad. I see some potential there. I'll give you a C+.
-**Bowing Civilian** (*District 22 Backstreets*): Thank you, ma'am. Thank you...!
+**Kłaniający się mieszkaniec** (*Zaułki Dystryktu 22*): Thank you, ma'am. Thank you...!
 **Outis:** What's this now? You made a sculpture with your son's amputated arms? How bland.
 She rarely ever takes more than 10 seconds to review and grade each submission.
 Of course, many protest her quick evaluations, but...
@@ -329,10 +329,10 @@ And the child's judgment... was as merciless as the civilian had expected.
 
 A hollow train.
 A spatter of prismatic sparks flies, briefly illuminating the hushed train car of guts and gore. Three children emerge into the enclosure as though transported inside by the light.
-**Yi Sang** (*W Corp. Cleanup Agent*): Captain Outis, are you of absolute certitude that us three should be sufficient for this task? Whyever have you decided to not involve those waiting outside—
+**Yi Sang** (*Agent porządkowy W Corp.*): Captain Outis, are you of absolute certitude that us three should be sufficient for this task? Whyever have you decided to not involve those waiting outside—
 The other child asks with apparent exhaustion, but this child is not one to be swayed.
-**Outis** (*W Corp. Cleanup Agent*): No. New recruits are unfit to deal with a train like this. It's not like we're here to clean up the usual 'suicidal' types, are we?
-**Ryōshū** (*W Corp. Cleanup Agent*): I.A. The B.S. duty'll only get in our way.
+**Outis** (*Agent porządkowy W Corp.*): No. New recruits are unfit to deal with a train like this. It's not like we're here to clean up the usual 'suicidal' types, are we?
+**Ryōshū** (*Agent porządkowy W Corp.*): I.A. The B.S. duty'll only get in our way.
 **Outis:** If the passengers have retained enough sense to barricade themselves behind the train doors, then it is likely that they also retained a degree of intelligence. Keep your guards up.
 Today was supposed to be a day for new recruits to get one of their first tastes of fieldwork.
 The child had been preparing herself to employ her stern, commanding voice against the new recruits who will doubtless show frustrating degrees of clumsiness commonly seen with trainees on their first jobs, but...
@@ -424,10 +424,10 @@ The child pulled her cap low over her face and placed the pamphlet on a seat. Sh
 The child is already so busy, so early in the morning.
 Browsing through several layers of fabric, cutting them into shapes, and sewing them in various elaborate patterns with a needle as thick as her fingers.
 And after the busyness passes, she stands in one spot and stares intently at something.
-**Outis** (*The Barber of La Manchaland*): Hm... This seems slightly off-balance.
+**Outis** (*Balwierz La Manchalandu*): Hm... This seems slightly off-balance.
 The child quickly sewed together a whole party dress and placed it on a mannequin.
 It looked downright dazzling from a glance, but... perhaps there was something that the child found unsatisfying.
-**???** (*The Princess of La Manchaland*): On a block again?
+**???** (*Księżniczka La Manchalandu*): On a block again?
 A high-pitched click-clack of heels cuts into the quiet, heavy atmosphere of the tailor's room...
 ... and a large shadow comes up to the child before coming to a stop.
 **Outis:** Must you keep that parasol unfurled indoors as well? It blurs the colors on my artwork.
@@ -481,8 +481,8 @@ A certain agreement to enact a plan... a plan so terrifying, that they couldn't 
 
 One night in Hongyuan, brightly lit under its artificial light.
 The child's yellow eyes glimmer menacingly in the shadows as she stares down at the thief.
-**Outis** (*Heishou Pack - Mao Branch*): Done running? It was embarrassing to watch.
-**Thief** (*???*): I knew that the Mao branch were supposed to be fast, but... this is...
+**Outis** (*Wataha Heishou - Gałąź Mao*): Done running? It was embarrassing to watch.
+**Złodziej** (*???*): I knew that the Mao branch were supposed to be fast, but... this is...
 **Outis:** Did you really think you could outrun a hare? Foolish.
 The thief had snatched a rather important shipment as it was en route to the child's lord.
 She received the command to capture the thief a whole two hours after he'd already made off with the shipment, but...
@@ -508,36 +508,36 @@ Not out of pity, of course.
 She was simply carrying out the will of her lord.
 Perhaps the thief saw the slimmest chance for life through the child's cold, cold words?
 He dropped to his knees and began to share a tearful tale of his own.
-**Thief:** I-I only needed some money, that's all.
-**Thief:** O-one of the other families approached me first, offering me enough riches to live the rest of my life without concern as long as I brought this to them.
-**Thief:** Please, I had no choice but to accept the offer. My mother is very sick, and, and with her old age—
+**Złodziej:** I-I only needed some money, that's all.
+**Złodziej:** O-one of the other families approached me first, offering me enough riches to live the rest of my life without concern as long as I brought this to them.
+**Złodziej:** Please, I had no choice but to accept the offer. My mother is very sick, and, and with her old age—
 **Outis:** You lie. Do you take me, a beast of a Heishou Pack, for a fool?
 **Outis:** Your "sick and old" mother died three years ago.
-**Thief:** How do you already know so much about me...?
+**Złodziej:** How do you already know so much about me...?
 **Outis:** Now, the truth.
 **Outis:** My lord has given you a way out of this hole you've dug yourself into, but know that the path is extremely narrow.
 **Outis:** Should you lie any further...
 The thief hesitated for a long time, sensing that he was likely walking on very thin ice.
-**Thief:** …….
-**Thief:** I... I was tired and scared of waiting for the Restructuring Days to come. That I might tumble down a hole I could never come back from.
+**Złodziej:** …….
+**Złodziej:** I... I was tired and scared of waiting for the Restructuring Days to come. That I might tumble down a hole I could never come back from.
 The buildings within Hongyuan shift after every set interval.
 The process is called 'restructuring', a redistribution of living spaces based on each individual's net worth.
 The poor are fated to live in their ever-shrinking homes, feeling unsafe even where they should feel the safest.
 It is unfortunate, yes... but to the child, a beast of a Heishou Pack, it mattered very little.
 **Outis:** So it was greed, after all.
 **Outis:** If that's all there was to it, then... we have nothing more to discuss.
-**Thief:** T-take a single step, or if I see signs of your heels transforming... I'm inserting the Anamnaworm into my ear!
+**Złodziej:** T-take a single step, or if I see signs of your heels transforming... I'm inserting the Anamnaworm into my ear!
 **Outis:** ... You must have a death wish. Those memories aren't for the faint of heart. Besides—
-**Thief:** W-wait, stop!!!
+**Złodziej:** W-wait, stop!!!
 **Outis:** No, we've talked enough.
 The sword hanging from the child's back began to shimmer with a sinister glow.
 The glyphs were inscribed onto the sword using Q Corp.'s technology, and they activate and bestow power when a specific trigger is met.
 And for this mission, the condition was... the Anamnaworm thief refusing her lord's mercy.
 The child unsheathes her sword as her feet begin to crack and twist, transforming into digitigrade limbs—strikingly similar to those of a hare. Standing on her toes alone, she braces to lunge at the thief.
 At this point, he realizes that his efforts were most likely for nothing. But as a last ditch effort, he leaped backward, and—
-**Thief:** Agh... Dammit!
+**Złodziej:** Agh... Dammit!
 —hurriedly shoved the Anamnaworm into his ear.
-**Thief:** Guhhh...
+**Złodziej:** Guhhh...
 **Outis:** You can try inserting the Anamnaworm into your body... but I can get it back fully intact as long as I cut you down immediately.
 **Outis:** You seem to have missed that part.
 The child, who leaped forward in an explosive burst of speed, had killed the thief before he even had a chance to let out his final cry.
@@ -554,60 +554,60 @@ Perhaps it was a mistake to have reflexively volunteered the moment he heard tha
 The Class 1 Collection Staff employee, who was fresh in the field... greeted his boss with the rigidity of a stone, his expression frozen with anxiety.
 Such panic was understandable, given that the first thing he heard the moment he opened the door was...
 **Outis** (*T Corp.*): Commence mission briefing. You have thirty seconds—keep it concise.
-**Class 1 Collection Staff** (*T Corp.*): Thir...ty...
+**Poborca 1. klasy** (*T Corp.*): Thir...ty...
 **Outis:** If you don't have the competency for it, now's your time to fess up. I don't have the time to listen to you stutter through a half-baked briefing.
 ... was something of incredibly high difficulty, something he never knew to be a part of his job description.
 The employee was anxious before the child, but... perhaps anxiety helped.
 Not a single social nicety to dress up the briefing came to mind; instead, his mind instantly wandered to the mission brief he had read over and over again today, and his mouth was on autopilot from that moment onward.
-**Class 1 Collection Staff:** Three days ago, there was a break-in by a Backstreets Syndicate at a warehouse with a time vault, the ownership of which belongs to an individual by the surname Charlie, a high-ranking clerical staff member at the timepiece factory. With his thirty-four-hour days, Mister Charlie...
+**Poborca 1. klasy:** Three days ago, there was a break-in by a Backstreets Syndicate at a warehouse with a time vault, the ownership of which belongs to an individual by the surname Charlie, a high-ranking clerical staff member at the timepiece factory. With his thirty-four-hour days, Mister Charlie...
 He wasn't entirely familiar with the words coming out of his mouth.
 But it seems that the briefing's succinctness and clarity were up to the child's standards.
 **Outis:** Hm. Any chance they already managed to flee the scene after extracting the time vault from the warehouse?
-**Class 1 Collection Staff:** Unlike U Corp.'s stasis preservation packaging, which advertises primarily based on completely static transportation, T Corp.'s time vaults boast their stationary preservative and management qualities based on internal time scale adjustments.
-**Class 1 Collection Staff:** Given that the perpetrators are defaulters who are unable to make even their time tax payments, it can be assumed that they are still at the scene, having failed to procure a getaway method.
-**Class 1 Collection Staff:** That is all.
+**Poborca 1. klasy:** Unlike U Corp.'s stasis preservation packaging, which advertises primarily based on completely static transportation, T Corp.'s time vaults boast their stationary preservative and management qualities based on internal time scale adjustments.
+**Poborca 1. klasy:** Given that the perpetrators are defaulters who are unable to make even their time tax payments, it can be assumed that they are still at the scene, having failed to procure a getaway method.
+**Poborca 1. klasy:** That is all.
 **Outis:** ... How long do you think I've had this car for?
 As the child was internally sighing with relief at completing that sudden extra assignment, the child surprises him with an odd question.
 The employee stares silently, not knowing what to say. The child continues with a slight smile.
 He was mentally preparing himself for the scolding of a lifetime for failing to answer such a 'simple' question, but...
-**Class 1 Collection Staff:** ......
+**Poborca 1. klasy:** ......
 **Outis:** I purchased it when I joined the ranks of the Class 2 Collection Staff. The first automotive vehicle I ever purchased here at T Corp.
 **Outis:** I had a feeling that, as I continued to put in serious, honest work here... one day, I would no longer be able to ride in a car with a roof.
 ... the child has misunderstood the employee's nervous silence as nothing more than a show of deference and readiness to listen to the words of a senior officer.
 **Outis:** Do you understand what I am saying?
-**Class 1 Collection Staff:** It's hard to get into a car with a tall top hat... and... I should think of my future...?
+**Poborca 1. klasy:** It's hard to get into a car with a tall top hat... and... I should think of my future...?
 **Outis:** I'll give you 85 out of 100 for that answer. What I'm saying is that if you intend to use your time, you must have a clear sight of your purpose.
 **Outis:** For someone born in T Corp., you have a halfway decent sense of color fashion. That pink necktie—not a bad choice.
-**Class 1 Collection Staff:** Ma'am, this is, uhm—
+**Poborca 1. klasy:** Ma'am, this is, uhm—
 **Outis:** But it doesn't mesh very well with your shirt, which is sepia and deprived of color.
 The employee must've wanted to tell her that the necktie was a gift from his mother, who purchased this color necktie to celebrate his employment at T Corp.
 But the moment to correct the child had already passed; the rookie had no choice but to maintain his silence now.
-**Class 1 Collection Staff:** Of course, ma'am.
+**Poborca 1. klasy:** Of course, ma'am.
 **Outis:** Giving a color to nothing else but your necktie—it only gives the impression that you're a half-measure kind of employee. It may have helped if you had colored your shirt as well.
 **Outis:** In other words, you are dressed like a common nouveau riche... A time waster.
-**Class 1 Collection Staff:** I see, ma'am. I never knew my outfit could imply such a thing...!
+**Poborca 1. klasy:** I see, ma'am. I never knew my outfit could imply such a thing...!
 **Outis:** Next time, just don't wear any color.
 **Outis:** If you're heading to a function where being tidily dressed is important, be sure to color in your shirt as well.
-**Class 1 Collection Staff:** I will... keep that in mind, ma'am.
+**Poborca 1. klasy:** I will... keep that in mind, ma'am.
 **Outis:** Hmph. I don't waste my time on worthless fools.
 **Outis:** So, I trust you will make the time I just spent on you worthwhile.
 And like she said, she never wastes time in pursuit of her goal.
 While the child has already accumulated a fair bit of time in her watch, she's always being chased by time.
 Pursued by the idea that... her 'time' is always approaching.
-**Class 1 Collection Staff:** Yes, ma'am. I'll—and she's gone.
+**Poborca 1. klasy:** Yes, ma'am. I'll—and she's gone.
 She steps one foot into the warehouse...
 ... and announces toward the hostiles before they have the time to react with a full sentence.
 That unnecessary chat with the employee, in whom she saw a smidgen of potential, was an investment. But to engage in an extended parlay with these Syndicate henchmen was an unwise use of her time.
-**Panicked Henchman** (*???*): You...
+**Spanikowany pirat** (*???*): You...
 **Outis:** Thirty-one T Corp. Central Clock Tower seconds.
 **Outis:** That is how much time you have to present your defense. Let's get right to the point and avoid beating around the bush.
 It seemed that she managed to communicate her firm stance on the matter; the henchmen began to discuss their next course of action.
 "We should run", "let's surrender"...
 A multitude of opinions were offered, but this was a foregone conclusion.
-**Panicked Henchman:** ... Don't forget the kind of shite we had to do to get this much time.
-**Determined Henchman** (*???*): Yeah... I ain't going back to the kind of life where I lose two bloody days a sleep.
+**Spanikowany pirat:** ... Don't forget the kind of shite we had to do to get this much time.
+**Zdeterminowany zbir** (*???*): Yeah... I ain't going back to the kind of life where I lose two bloody days a sleep.
 **Outis:** Five seconds have passed. You're wasting precious time.
-**Violent Henchman** (*???*): What are you lot doin'?! Get 'er 'fore she gets reinforcements!
+**Brutalny zbir** (*???*): What are you lot doin'?! Get 'er 'fore she gets reinforcements!
 The child could not help but grin at this rather predictable outcome.
 This foolish choice wasn't exactly what she hoped they'd go for...
 ... but at least they were quick to act, which she did appreciate.
@@ -615,16 +615,16 @@ This foolish choice wasn't exactly what she hoped they'd go for...
 **Outis:** But don't you fret for missing the best option. Your preemptive attack...
 **Outis:** ... is certainly a wonderful, if second-best, option.
 **Outis:** Refusal to comply with collections logged. From *ThisMomentForth—%&!&@*
-**Panicked Henchman:** What'd she just—
+**Spanikowany pirat:** What'd she just—
 Prismatic aura exudes from her briefly before fading away.
 She just stepped into a different time.
-**Determined Henchman:** ……
+**Zdeterminowany zbir:** ……
 In the blink of an eye, before they could even flinch a finger, five of the Syndicate henchmen almost simultaneously hit the ground.
 One of them hit himself with his own weapon, while some fell and hurt their heads.
 And one of them was hanging from the ceiling, and no one but the child knew how he got up there.
 The child was trying to use fear as her weapon, to compel them to surrender and end this battle early.
-**Panicked Henchman:** W-wait! Let's talk. We can talk this out, can't we?
-**Panicked Henchman:** Listen, I know that, by the way you're moving, you're spending too much time. Even for you.
+**Spanikowany pirat:** W-wait! Let's talk. We can talk this out, can't we?
+**Spanikowany pirat:** Listen, I know that, by the way you're moving, you're spending too much time. Even for you.
 **Outis:** *OhIsThat#*%$YouThink?YetThisIsButTheEv@^#nceOfTheCompany'sFai&!InMe.*
 **Outis:** *INotice$YouFromEarlier,Look$##AroundLike#*^Idiot.*
 One of them tried talking to her, watching his comrades fall like blades of grass to a scythe, but...
@@ -634,39 +634,39 @@ One of them tried talking to her, watching his comrades fall like blades of gras
 She shakes the small vault in her hands as if to flaunt—and as if on cue, bodies of the Syndicate henchmen who were searching the emptied box suddenly contort in all the wrong ways.
 They continue falling for what seems seconds, their bodies twisting left and right, up and down.
 Once the time in moratorium rushed back all at once, there was only a handful of them left standing.
-**Violent Henchman:** ... We'll all be arrested at this rate. She takes the rest of our time, and we won't even get a chance to try anything like this again.
-**Violent Henchman:** Remember the watches I handed out? Now's the time to activate them.
+**Brutalny zbir:** ... We'll all be arrested at this rate. She takes the rest of our time, and we won't even get a chance to try anything like this again.
+**Brutalny zbir:** Remember the watches I handed out? Now's the time to activate them.
 **Outis:** …….
 **Outis:** They're not standard-issue watches for Collectors.
-**Determined Henchman:** But that's—
+**Zdeterminowany zbir:** But that's—
 **Outis:** And it looks too thrown together to properly latch onto T Corp.'s timestream.
-**Henchman** (*???*): Dammit, activate them anyway!
+**Zbir** (*???*): Dammit, activate them anyway!
 The child activated the watch on her waist without finishing her thought.
 Seeing that, the Syndicate henchmen hurriedly fumbled with their watches, doing the same.
 And once they perceived the hat falling from her head...
 ... they realized that, at this very moment at least, they were living in the same time as the child's.
-**Henchman:** ... It works. It works! With this, we can take on a Collector, lads!
+**Zbir:** ... It works. It works! With this, we can take on a Collector, lads!
 **Outis:** ... I dropped my hat?
 The henchmen excitedly rushed at the child, but...
 **Outis:** Very good. If we're dealing with defaulters who can keep up with this much time... this should register positively on my performance review.
-**Violent Henchman:** Exoskeleton? When'd she...?
+**Brutalny zbir:** Exoskeleton? When'd she...?
 A piece of exoskeleton armor appeared in a blink, and clicked onto her upper arm.
 And with that, the staff she held began to separate and expand with a violent mechanical noise.
 **Outis:** Illegal inventions from unqualified individuals. Unregistered with the T Corp. Patents Agency, I assume?
 **Outis:** The acceleration was indeed impressive, but...
-**Violent Henchman:** H...u...u...u...h...?...!
+**Brutalny zbir:** H...u...u...u...h...?...!
 **Outis:** ... your watches are defective. They've got no safeguards against time collection at all.
 The child's weapon siphoned the invisible time from their watches.
 The henchmen, who just had a large sum of time siphoned by the child, grew furious. Very, very slowly.
 The child took this chance to transform her staff once again.
-**Violent Henchman:** N...o...o...o... Y...o...u... C...a...n...'t... D...o...
+**Brutalny zbir:** N...o...o...o... Y...o...u... C...a...n...'t... D...o...
 **Outis:** There are many unforgivable crimes here at T Corp. But the most heinous of them all...
 **Outis:** ... is time trafficking. Organized time trafficking, smuggling rackets.
 **Outis:** And that's why a Violent Defaulter Collections Unit Staff member such as myself handles these cases.
 **Outis:** Acceleration ratio adjusted. Max activate collection mace.
 But they never got the chance to witness the final form of her weapon.
 Only a brief glimpse of the transforming weapon etched itself in their brains like a severed piece of film.
-**Henchmen** (*???*): …….
+**Zbiry** (*???*): …….
 Those struck by the child's mace can no longer move.
 Assigned task completed. The child crosses off an entry in her notepad, then—ah, and she's gone.
 What remains in the child's wake is the impending doom, slowly approaching from the delayed time.
@@ -674,7 +674,7 @@ And there lies the hopeless future—or the lack thereof—of the criminal Syndi
 
 ## P11114 — Dowódca Zespołu 3 Awangardy Udjat LCA
 
-**Outis** (*LCA Vanguard Team 3*): ... I don't understand.
+**Outis** (*Zespół 3 Awangardy LCA*): ... I don't understand.
 Stored in this armory are the very same gear my team and I have been using until just a few days ago.
 I remember receiving a report that there were Abnormalities and Distortions that we were to exercise martial force to suppress.
 Upon hearing that, I came in here and packed a few ammo cans full of anti-Abnormality special rounds for the mission. I remember it as clearly as if it happened yesterday.
@@ -685,13 +685,13 @@ These were all functions that, while never used that frequently, were consequent
 Something about this smelled funny; it was too precise and intentional to be disregarded as a mere coincidence.
 Almost as if... someone who possesses a comprehensive technical and tactical knowledge of each gear sabotaged them.
 **Outis:** What the hell is this?
-**Udjat Agent** (*LCA Vanguard Team 3*): Ma'am?
+**Członek oddziału Udjat** (*Zespół 3 Awangardy LCA*): Ma'am?
 **Outis:** …….
 **Outis:** Couldn't you have kno— Hm. I don't suppose there was any reason for you to knock.
-**Udjat Agent:** No, Ma'am. I did not knock, on account of this being an armory.
+**Członek oddziału Udjat:** No, Ma'am. I did not knock, on account of this being an armory.
 **Outis:** ... So, what is your business?
-**Udjat Agent:** A document for you, Ma'am.
-**Udjat Agent:** It is a business letter... *Latest-release Dimensional Container Issuance Logistics Notice*, Ma'am.
+**Członek oddziału Udjat:** A document for you, Ma'am.
+**Członek oddziału Udjat:** It is a business letter... *Latest-release Dimensional Container Issuance Logistics Notice*, Ma'am.
 Latest-release Dimensional Container...? Must be referring to the wallet model I saw in the pamphlets some time ago.
 **Outis:** I do wonder if it really is necessary to replace that gear again, especially when the last renewal was but a month ago... But why not, I suppose.
 This company... is disgustingly rich.
@@ -700,23 +700,23 @@ When I see them eagerly issuing us gears loaded with Singularity tech, which mus
 Even the gears in this armory are all high-quality—no, they're not *just* high-quality, they're *extravagantly* top-notch.
 **Outis:** Very well. Leave it on my desk, and...
 **Outis:** ... Hold on. Do you know who was responsible for running the last gear inspection?
-**Udjat Agent:** Of this armory? Technicians sent directly by the higher-ups in the LCA, Ma'am. They came in a few days ago to test their functionalities.
+**Członek oddziału Udjat:** Of this armory? Technicians sent directly by the higher-ups in the LCA, Ma'am. They came in a few days ago to test their functionalities.
 **Outis:** From the HQ?
-**Udjat Agent:** Yes, Ma'am. Ah, by any chance, would you like us to run an inspection of our own—
+**Członek oddziału Udjat:** Yes, Ma'am. Ah, by any chance, would you like us to run an inspection of our own—
 **Outis:** ... No, don't worry about it. They already ran an inspection just a few days ago anyway; no need to concern yourselves with doing it again.
 **Outis:** Anyway... How's the situation down at the research facility?
-**Udjat Agent:** According to the transmission from the Before Team, it seems to me they're having a hard time getting a clear picture of what's happening within the facility.
-**Udjat Agent:** Regardless, the word is that the Recon team of the special operations unit might be getting deployed soon.
+**Członek oddziału Udjat:** According to the transmission from the Before Team, it seems to me they're having a hard time getting a clear picture of what's happening within the facility.
+**Członek oddziału Udjat:** Regardless, the word is that the Recon team of the special operations unit might be getting deployed soon.
 **Outis:** The special operations unit? Are the portals working again?
-**Udjat Agent:** No, Ma'am.
+**Członek oddziału Udjat:** No, Ma'am.
 Strange. The HQ's response is too tepid, considering it's the Research Facility of the LCE under attack.
 Even stranger still, Wayfarer Corp., responsible for the development and service of the Backdoor Portal stabilization technology for the HQ, hasn't reacted in any meaningful way to this rather serious breach of security.
 Perhaps they've already talked this out with the higher-ups, but...
 ... Either way, this isn't something a mere Team Leader like myself should rack her head over.
-**Udjat Agent:** Would you like us to go on standby for deployment, just in case?
+**Członek oddziału Udjat:** Would you like us to go on standby for deployment, just in case?
 **Outis:** Ha. Say it like you mean it next time.
 **Outis:** Just take it easy for now.
-**Udjat Agent:** Yes, Ma'am.
+**Członek oddziału Udjat:** Yes, Ma'am.
 **Outis:** ... I should inspect the rest of the gear in here.
 **Outis:** …….
 **Outis:** Hmm...
@@ -738,18 +738,18 @@ There's this sudden chill again, that I might be getting swept up in a current m
 **Outis:** In the zone we're handling... ah. Looks like we'll be responsible for dealing with a... Proxy of the Index, who was once a Star of the City all on his own.
 **Outis:** …….
 **Outis:** ... We're going to need a new strategy.
-**Udjat Agent:** …….
+**Członek oddziału Udjat:** …….
 **Outis:** Udjat Talata, cover the gap on our left.
 **Outis:** I'll take the right.
 **Outis:** …….
 **Outis:** Tsk. We lost the target.
-**Udjat Agent:** Ma'am, how do you think the Proselytes found out about this place?
+**Członek oddziału Udjat:** Ma'am, how do you think the Proselytes found out about this place?
 **Outis:** Through the Prescripts. What else could it possibly be?
 Among the Index members who crashed the fight, the ones wearing long capes went after the so-called "Index Nursefather" without engaging us.
 That Nursefather had a rather nasty, almost fatal wound...
 ... but assuming that the Index members who went after the Nursefather would provide appropriate medical assistance, survival was still a possibility.
 **Outis:** We suffered some heavy losses, but... this is a rather acceptable outcome.
-**Udjat Agent:** Numerous rarely-used functions and additional Workshop gear you brought to the mission really came in through the clutch in this operation, Ma'am.
+**Członek oddziału Udjat:** Numerous rarely-used functions and additional Workshop gear you brought to the mission really came in through the clutch in this operation, Ma'am.
 **Outis:** ... I thought preparing as wide a range of options as possible seemed to be the most apt countermeasure against an enemy that is difficult to predict, that is all.
 **Outis:** As for our deceased, collect their gear...
 **Outis:** ... and either incinerate or crush their faces.
@@ -779,45 +779,45 @@ There were many questions to be explored upon my return, but...
 
 ## P11115 — Dom Pająków: Piastun ze Środkowego Palca
 
-**Outis** (*The Middle Nursefather*): Buddy...?
+**Outis** (*Ojciec Środkowego Palca*): Buddy...?
 **Outis:** Buddy, is that you? It's you, right?
-**Hong Lu** (*The Ring Nursefather*): Yes, she is. Have you no eyes? Now be silent; your braggadocio is as distracting as ever.
-**Yi Sang** (*The Index Nursefather*): ... She has reached the end of her homeward journey.
-**Rodion** (*The Thumb Nursefather*): Hah. You've got some fuckin' nerve, coming home after that shit you pulled when you left—
+**Hong Lu** (*Ojciec Serdecznego Palca*): Yes, she is. Have you no eyes? Now be silent; your braggadocio is as distracting as ever.
+**Yi Sang** (*Ojciec Wskaziciela*): ... She has reached the end of her homeward journey.
+**Rodion** (*Ojciec Kciuka*): Hah. You've got some fuckin' nerve, coming home after that shit you pulled when you left—
 **Rodion:** ... The hell? You let some fools beat your ass out there? Why're you so bloodied up?
 **Rodion:** And who the fuck is that brat?
 **Outis:** Who dared to hurt our—
-**Research Team Leader** (*The LCE*): Has the collaborator been evacuated?
-**Anxious Researcher** (*The LCE*): Yes. Moved to a separate location, as planned.
+**Kierownik zespołu badawczego** (*LCE*): Has the collaborator been evacuated?
+**Zdenerwowany badacz** (*LCE*): Yes. Moved to a separate location, as planned.
 Researchers of the LCE Department recalled the request relayed by the "collaborator."
 No need to try to kill the intruders—only slow them down as much as possible. Every second helps.
 Engaging the intruders directly, even with E.G.O gear, proved to be mostly ineffective.
 Some managed to take advantage of the uniqueness inherent in certain E.G.O gears to catch the intruders off guard and buy some time, but most did not fare so well.
-**Research Team Leader:** Embers status?
-**Collected Researcher** (*The LCE*): Two intruders have infiltrated the hallway. That makes it five targets.
+**Kierownik zespołu badawczego:** Embers status?
+**Opanowany badacz** (*LCE*): Two intruders have infiltrated the hallway. That makes it five targets.
 So, the LCE Department decided to adopt certain methodologies employed by another department...
 ... and release the Abnormalities, the monsters that were born of humanity.
-**Ishmael** (*The Middle Apprentice*): Dang, it suddenly got hella hot in here... What the heck is that...?
+**Ishmael** (*Uczennica Środkowego Palca*): Dang, it suddenly got hella hot in here... What the heck is that...?
 **Outis:** Ah, and here I was, wondering when she'd grown so fond of playing tag after hating it all her life.
 **Outis:** Looks like she'd prepared a fun little toy for me to play with.
 A great embered moth blocks the Nursefather's way, its sweeping wings fluttering ponderously in the air.
 The room soon fills with heat haze, tongues of flame licking through the hallway corner-to-corner with each beating of its wings.
 **Outis:** Too bad...
 **Outis:** Because this one's not as bad as that monster from back when.
-**Great Sister** (*The Middle*): My lil' sis, you've not been to the Ruins before, have you?
-**Outis** (*The Middle's Big Sister*): I have read of it a few times in the Book, but never have I set foot in it until today.
+**Wielka siostra** (*Środkowy Palec*): My lil' sis, you've not been to the Ruins before, have you?
+**Outis** (*Starsza Siostra Środkowego Palca*): I have read of it a few times in the Book, but never have I set foot in it until today.
 **Outis:** ... And that creature... I've not seen anything like it.
-**Great Sister:** Hehe, you ain't scared, are ya?
+**Wielka siostra:** Hehe, you ain't scared, are ya?
 **Outis:** ... Of course not.
 **Outis:** A giant of lava... I can see now how it could have killed a Great Brother of ages past.
 **Outis:** Indeed, this is a most fitting foe to be given a Labor designation from the Middle...
 **Outis:** Hah! But now that we three siblings are here, not even such a monstrous creature will be spared from the Middle's Vengeance.
-**Great Sister:** Daaaaamn, girl! That's what I'm talkin' about!
-**Great Brother** (*The Middle*): Like I always say, kid's got a bright future ahead of her.
+**Wielka siostra:** Daaaaamn, girl! That's what I'm talkin' about!
+**Wielki brat** (*Środkowy Palec*): Like I always say, kid's got a bright future ahead of her.
 **Outis:** Then shall we get right to—
-**Great Brother:** Junior, we're not in any rush. Let's take a slow look around the place before we get down to business—we're in the Ruins for cryin' out loud!
+**Wielki brat:** Junior, we're not in any rush. Let's take a slow look around the place before we get down to business—we're in the Ruins for cryin' out loud!
 **Outis:** Great Brother, Great Sister... You must both understand how much our family suffers when your absence becomes... prolonged.
-**Great Brother:** Don't worry about 'em, kiddo. That's what *family* is. They can afford to make a little sacrifice if it's for one of us, ain't that right?
+**Wielki brat:** Don't worry about 'em, kiddo. That's what *family* is. They can afford to make a little sacrifice if it's for one of us, ain't that right?
 **Outis:** …….
 **Outis:** Great Brother. I, Outis, shall etch your words to my heart.
 **Outis:** Still, I think you deserve a little credit.
@@ -845,9 +845,9 @@ reaching out for the incandescent, crimson wings.
 **Yi Sang:** Though... perhaps this calls for a reinvention of certain parenting techniques.
 **Ishmael:** I dunno what you cowards are yapping away about behind that monster, but...
 **Ishmael:** Hey, whaddaya think? Mama's badass, isn't she?
-**Anxious Researcher:** ... The intruder has destroyed Entity O-01-20-07's Wings.
-**Research Team Leader:** I thought releasing the Abnormalities from containment could buy enough time for the collaborator, but...
-**Research Team Leader:** ... I'm not so certain now.
+**Zdenerwowany badacz:** ... The intruder has destroyed Entity O-01-20-07's Wings.
+**Kierownik zespołu badawczego:** I thought releasing the Abnormalities from containment could buy enough time for the collaborator, but...
+**Kierownik zespołu badawczego:** ... I'm not so certain now.
 **Outis:** Ah, Kiddo! Don't activate those thermal blades for this one.
 **Outis:** It's a fire monster, huh? It's probably immune to heat.
 **Ishmael:** Huh... Yeah, Burn debuff generally doesn't stick on fire-type enemies, even in those games we played together.
@@ -857,15 +857,15 @@ reaching out for the incandescent, crimson wings.
 **Outis:** Hmm.
 **Outis:** Appreciate the toy, but it's getting a bit old.
 **Outis:** Well, then...
-**Great Brother:** Well, then...
-**Great Brother:** As the eldest brother, I claim this sword as mine!
+**Wielki brat:** Well, then...
+**Wielki brat:** As the eldest brother, I claim this sword as mine!
 **Outis:** .......
-**Great Sister:** Uh-huh. Sure. It's not like there's anyone else who can wield that thing.
-**Great Sister:** We don't have the aptitude for it, lil' Sis here and I.
-**Great Sister:** Anyways, put that back. We can pick up that sword on our way back.
-**Great Sister:** Just one look at that monster tells me fire won't do jack.
-**Great Brother:** ... Ah, yeah. Guess we gotta handle the junior Sister's Labor first.
-**Great Brother:** So, Sister. Tell me about that monster's crimes.
+**Wielka siostra:** Uh-huh. Sure. It's not like there's anyone else who can wield that thing.
+**Wielka siostra:** We don't have the aptitude for it, lil' Sis here and I.
+**Wielka siostra:** Anyways, put that back. We can pick up that sword on our way back.
+**Wielka siostra:** Just one look at that monster tells me fire won't do jack.
+**Wielki brat:** ... Ah, yeah. Guess we gotta handle the junior Sister's Labor first.
+**Wielki brat:** So, Sister. Tell me about that monster's crimes.
 **Outis:** It has brought harm to a Great Brother of the Middle. And it goes without reading, but that is a crime punishable by...
 **Outis:** ... complete and immediate execution.
 **Outis:** Ha ha... There it is.
@@ -879,16 +879,16 @@ reaching out for the incandescent, crimson wings.
 **Ishmael:** He's a Section 1 Fixer of the Zwei Association... Known to have a squeaky-clean record in single-client bodyguarding missions.
 **Outis:** That so?
 **Outis:** Sounds like... I've finally found someone who'll be worth unboxing for.
-**Great Brother:** Gah... Over here, Junior!
-**Great Brother:** Great Bro's got a good grip on this shithead! Now's your chance, guys!
+**Wielki brat:** Gah... Over here, Junior!
+**Wielki brat:** Great Bro's got a good grip on this shithead! Now's your chance, guys!
 The Junior's mind raced.
 This is an opening, but striking the monster's lava exterior does next to nothing.
 She has to go for its core, the origin of the flame that burns so hot that it feels just about ready to devour the whole world...
 ... But as things are now, she can't get a good angle on it.
 At least not by herself.
 **Outis:** Let us attack in tandem, Sister!
-**Great Sister:** Urgh... Sorry, Junior, but I'm all outta gas—can't take so much as a single step right now.
-**Great Sister:** Looks like... Looks like it's up to you.
+**Wielka siostra:** Urgh... Sorry, Junior, but I'm all outta gas—can't take so much as a single step right now.
+**Wielka siostra:** Looks like... Looks like it's up to you.
 **Outis:** But how—ah.
 The "Junior" of past saw it then.
 Adjust the arc of her kick by just a hair...
@@ -898,9 +898,9 @@ And in that moment...
 Indeed, in that very moment, a realization—a certitude—struck the Junior like a flash of lightning.
 **Outis:** Haha! I see now! To think our Great Brother himself would go that far for my sake...!
 Yes—what else could it have meant? The Great Brother, moved by boundless fraternal devotion, had chosen to sacrifice himself to become the very stepping stone by which his Junior would shatter the monster's core!
-**Great Brother:** Hey, Kiddo, I'm, uh, starting to lose my grip here. Mind wrappin' this up quick?
+**Wielki brat:** Hey, Kiddo, I'm, uh, starting to lose my grip here. Mind wrappin' this up quick?
 **Outis:** Of course, Brother! Your directive will be carried out to the T, right this instant.
-**Great Brother:** Right. Hurry up and—
+**Wielki brat:** Right. Hurry up and—
 Objectively speaking, there was no need to destroy the core *right that instant*.
 After all, exhaustion was beginning to become apparent in the monster after the trio's relentless assault. And the Junior had no doubt that her strong Brother still had more in him to give.
 As for the Great Sister, she had only overdrawn the power of her tattoos in a moment of urgency. Nothing someone of her caliber couldn't manage—given a little time, she'd be back on her feet.
@@ -909,18 +909,18 @@ Envy.
 Jealousy.
 The Junior poured the full force of her tattoos into her leg, which soon began to emit a rippling, shimmering purple glow.
 And in her mind, in her eyes, a singular image burned hotter than lava: the sight of the Great Brother and his triumphant laughter as he claimed the sword as his own.
-**Great Sister:** W-wait, Junior... Your kick's goin' straight for—!
-**Great Brother:** Huh...?
-**Great Brother:** Kiddo...? Why...?
+**Wielka siostra:** W-wait, Junior... Your kick's goin' straight for—!
+**Wielki brat:** Huh...?
+**Wielki brat:** Kiddo...? Why...?
 **Outis:** Hmm?
 **Outis:** Oh, but Brother, you did say...
 **Outis:** ... that *family* can afford to make a little sacrifice if it's for one of them.
 **Outis:** Haha...
 **Outis:** Hahahaha!
-**Great Sister:** Y-you... What have you done...?!
+**Wielka siostra:** Y-you... What have you done...?!
 **Outis:** Heh...
-**Great Sister:** Sis... Don't tell me you're gonna— Listen, why don't you just put that down so we can—
-**Great Sister:** Gah...!
+**Wielka siostra:** Sis... Don't tell me you're gonna— Listen, why don't you just put that down so we can—
+**Wielka siostra:** Gah...!
 The Great Sister, who was desperately scratching something into her Book, slumped to the ground right where she stood.
 Silence fell upon the Ruins. The only sound that could be heard was the soft turning of pages.
 A moment later, the Junior let out a breath of relief.
@@ -937,10 +937,10 @@ because she had to reach the designated Backdoor before the appointed time.
 Perhaps the pressure of time was what spurred her sword,
 as her movements began to show signs of frustration.
 As if on cue, however, the Apprentice of the House of Spiders somehow managed to spot an opening in the Fixer's guard and launched herself to tie the opponent's feet.
-**Hired Fixer** (*Zwei Section 1*): Ngh...!
+**Wynajęty fikser** (*Sekcja 1 Zwei*): Ngh...!
 **Ishmael:** Teehee. Whatchagonna do about it now, huh?
 **Ishmael:** I read up about that gimmick in a mag. That shield needs refueling every 10 blocks, right?
-**Hired Fixer:** How did you—
+**Wynajęty fikser:** How did you—
 **Ishmael:** Mama! Now!
 **Outis:** .......
 **Outis:** ... Good girl.
@@ -967,7 +967,7 @@ I picked up the charred ribbon and tucked it against my chest.
 These Apprentices had been raised and nurtured to replace me—or perhaps to face me.
 But I had no sympathy left in me to spare for them. I spent it all feeling sorry about my own life wasted as a mere replacement for my mom.
 There was no room left in me for "pity."
-**Yoshihide** (*The House of Spiders*): You... and the other Nursefathers... You still don't understand what Mom truly cherished.
+**Yoshihide** (*Dom Pająków*): You... and the other Nursefathers... You still don't understand what Mom truly cherished.
 **Outis:** ... No. You're the one who doesn't know the first thing about my daughter! My buddy and I lived together under this roof for decades longer!
 **Outis:** I don't know about her other Nursefathers, but my parental love for my daughter? It has always been completely earnest.
 **Outis:** All you have to do is submit quietly and be completed. That'll make us truly happy—both us Nursefathers and my precious daughter!
@@ -1041,14 +1041,14 @@ I will conclude my report here.
 | 11103 | Dyrektor G Corp.: historia Outis | PL |
 | 11104 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven: historia Outis | PL |
 | 11105 | Fikserka Biura Trzonowiec: historia Outis | PL |
-| 11106 | Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis | EN (fallback) |
+| 11106 | Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis | PL |
 | 11107 | Lobotomy E.G.O::Zaczarowana Kula: historia Outis | EN (fallback) |
 | 11108 | Chief Butler Wuthering Heights: historia Outis | EN (fallback) |
-| 11109 | Studentka Pointylizmu Serdecznego Palca: historia Outis | EN (fallback) |
-| 11110 | P11110 | EN (fallback) |
-| 11111 | P11111 | EN (fallback) |
-| 11112 | P11112 | EN (fallback) |
-| 11113 | P11113 | EN (fallback) |
-| 11114 | P11114 | EN (fallback) |
-| 11115 | P11115 | EN (fallback) |
+| 11109 | Studentka Pointylizmu Serdecznego Palca: historia Outis | PL |
+| 11110 | P11110 | PL |
+| 11111 | P11111 | PL |
+| 11112 | P11112 | PL |
+| 11113 | P11113 | PL |
+| 11114 | P11114 | PL |
+| 11115 | P11115 | PL |
 | 11116 | P11116 | EN (fallback) |

@@ -2,7 +2,7 @@
 
 *rok 985-01 · H Corp. · Dystrykt 8*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 46 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 44 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -566,7 +566,7 @@ For some reason, Xichun appeared to hesitate before the mirror.
 #### Daguanyuan - Nuanxiangwu Interior
 
 **Wei** (*Xichun's Clan*): My lady, do you recall Sunzhen, of the Shi family who contacted you for a meeting?
-**Jia Xichun** (*Jia Family*): Yeah, the guy who said he was gonna show me a precious flower that blooms only at night? I remember that you were vehemently against me going out there, so I stayed inside. I wonder what kind of flower it was...
+**Jia Xichun** (*Ród Jia*): Yeah, the guy who said he was gonna show me a precious flower that blooms only at night? I remember that you were vehemently against me going out there, so I stayed inside. I wonder what kind of flower it was...
 **Wei:** ... Don't tell me you were actually looking forward to meeting him, my lady?
 **Jia Xichun:** ... Oh, of course not.
 **Wei:** You were wise to stay inside.
@@ -1454,7 +1454,7 @@ Then the Night Drifter pokes Jia Xichun's back with the twig.
 
 #### Daguanyuan - Nuanxiangwu, Past
 
-**Jia Xichun** (*Jia Family*): … Hey, Wei. Should I send big bro a silver spoon or something?
+**Jia Xichun** (*Ród Jia*): … Hey, Wei. Should I send big bro a silver spoon or something?
 **Jia Xichun:** It wasn’t that bad this time, but what if they give him a way worse poison next time?
 **Wei** (*Xichun's Clan*): You know young master Baoyu won’t accept your gift, my lady. I doubt he’s even seeking the culprit now.
 **Jia Xichun:** So stupid.

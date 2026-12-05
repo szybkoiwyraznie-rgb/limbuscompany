@@ -2,7 +2,7 @@
 
 *rok 985-01 · H Corp. · Dystrykt 8*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 18 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 8 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -617,8 +617,8 @@ So I decided to ask.
 **???:** So, big brother. Something felt off to you too, huh?
 That's when we caught a familiar voice.
 **Hong Lu:** Wow, Xichun! It's you! And so soon, too!
-**Jia Xichun** (*Jia Family*): Yeah, I told you I had a feeling we'd be seeing each other again very soon.
-**Wei** (*Jia Family*): Have you been well, young master?
+**Jia Xichun** (*Ród Jia*): Yeah, I told you I had a feeling we'd be seeing each other again very soon.
+**Wei** (*Ród Jia*): Have you been well, young master?
 **Hong Lu:** I'm so glad to see that you're doing well, Mister Wei. Oh, wait! Don't tell me you're staying here too, Xichun?
 **Jia Xichun:** I normally wouldn't ever set foot in a place like this, but...
 **Jia Xichun:** I ran into some kind of large-scale construction on my way back to the family mansion. Had to come in through the Backstreets.
@@ -681,7 +681,7 @@ The kerfuffle sparked by the particularly unsightly piece of indoor furniture ca
 **Gregor:** Well. My guess is that the maintenance staff's been slacking...
 **Heathcliff:** Maybe, but why's everything so neatly organized if that's the case? I've been to enough seedy establishments to tell when a place has gone a while without a tidy-up.
 **Outis:** Ahem. At least it appears that each room is furnished with a bed. While this is far from optimal, Executive Manager, we may be able to rest here.
-**Jia Xichun** (*Jia Family*): Huh. I guess they really didn't have the time to clean up.
+**Jia Xichun** (*Ród Jia*): Huh. I guess they really didn't have the time to clean up.
 Jia Xichun, the last person to walk in after having taken her time to examine the area outside the lobby, stared blankly around the room with an aghast expression...
 **Jia Xichun:** ... I'm not even sure what to say to this ridiculous negligence.
 ... then found her room after leaving a scathing remark.
@@ -736,7 +736,7 @@ Faust and I chatted a little more about Qingtao and his plans, but our discussio
 I realized that Hong Lu was missing as I was spending time chatting with the Sinners.
 I didn't notice him going into his room...
 So I walked to the exit, about to look for Hong Lu outside, and ran into Jia Xichun and Wei who decided to stay in the room close to the door.
-**Jia Xichun** (*Jia Family*): It's getting late. Where are you going alone without a guard?
+**Jia Xichun** (*Ród Jia*): It's getting late. Where are you going alone without a guard?
 **Dante:** Oh... just looking for Hong Lu.
 **Jia Xichun:** …….
 **Jia Xichun:** Right. I can't understand what you're saying.
@@ -753,7 +753,7 @@ And Jia Xichun, who saw through me with that short exchange...
 **Dante:** N-no, not really. I'm just looking for Hong Lu because I haven't seen him in a while.
 **Jia Xichun:** ... You're shaking your head, so no. Then are you looking for something to eat?
 She's a new one. The type that tries to figure out what I'm saying without asking for help...
-**Wei** (*Jia Family*): My lady, would it not be wise to wake or find someone who may be able to translate...?
+**Wei** (*Ród Jia*): My lady, would it not be wise to wake or find someone who may be able to translate...?
 **Jia Xichun:** They would've done that themself if it were something important. I'm kinda curious, though. What was that hand gesture you made when I first asked? You, uh... brought your index fingers up to your... cheeks.
 Well, Hong Lu's always smiling...
 ... So I thought maybe I could simulate his smile to convey that I'm looking for him.
@@ -893,7 +893,7 @@ I had a vague notion of what he meant, but... now I was really feeling it.
 **Ryōshū:** N.F.W. What is happening?
 Just as Ryōshū was struggling to stop that one blade...
 ... the intruder pulled out another dagger with their other arm and slashed at Ryōshū's neck.
-**Wei** (*Jia Family*): A beast of a Heishou Pack...
+**Wei** (*Ród Jia*): A beast of a Heishou Pack...
 The intruder would've cut her throat had Wei not burst through my door.
 **Wei:** Who wields you now?
 **???:** …….
@@ -903,7 +903,7 @@ The intruder would've cut her throat had Wei not burst through my door.
 The intruder reached into his clothes, muttering an odd invocation...
 **Ryōshū:** Little shit...! A talisman...!
 **???:** ... Kuh!
-**Jia Xichun** (*Jia Family*): Wei! Get it together!
+**Jia Xichun** (*Ród Jia*): Wei! Get it together!
 **Wei:** My lady!
 Just as the intruder's muttering began to grow intense, Jia Xichun leaped into my room and struck the stranger with her fan.
 **Jia Xichun:** Were you going to let that bastard finish that stupid spell? They almost activated the Q Corp. talisman!
@@ -995,7 +995,7 @@ Some time later...
 **Qingtao:** Whoa, whoa. Please, hold on a moment.
 **Outis:** ... You?!
 I can still see some people inside the lobby, which was also in the bizarre process of melting away.
-**Jia Xichun** (*Jia Family*): Whew...
+**Jia Xichun** (*Ród Jia*): Whew...
 Among them, I notice Jia Xichun clashing against a figure wearing a bamboo hat.
 **Jia Xichun:** ... Going on the offensive already, huh? How come a big shot in control of a Heishou Pack decided to come after small fries like us?
 And behind the black bamboo-hat wearing assassin stood...
@@ -1013,7 +1013,7 @@ There stood Qingtao, our supposed 'collaborator' who led us here, and Wei, who w
 **Heathcliff:** Have you got no self-respect...? What *do* you have, anyway?
 **Jia Xichun:** Okay... Everyone, shut up for a second. He's obviously taunting you, stop indulging him.
 **Jia Xichun:** Wei, speak.
-**Wei** (*Jia Family*): I know that you have no means to wield a Heishou Pack.
+**Wei** (*Ród Jia*): I know that you have no means to wield a Heishou Pack.
 **Wei:** So speak—which master did you choose to serve? Who controls them?
 **Qingtao:** …….
 **???:** Ah, so they are curious.
@@ -1027,7 +1027,7 @@ The voice soon reveals himself from the shadows, walking into the light with a c
 **Jia Xichun:** Huh, seriously? You?
 **Hong Lu:** I see, you're...
 **???:** Allow me to grace you ignoramuses with my exalted name.
-**Shi Yihua** (*Shi Family*): I am Yihua, of the Shi family.
+**Shi Yihua** (*Ród Shi*): I am Yihua, of the Shi family.
 **Shi Yihua:** You may know me as a very prominent candidate to the throne of the Family Hierarch.
 
 ### Etap 10 · Niespodziewany Wróg
@@ -1036,8 +1036,8 @@ The voice soon reveals himself from the shadows, walking into the light with a c
 
 #### Melted Kezhan Lobby
 
-**Jia Xichun** (*Jia Family*): "Prominent"...?
-**Shi Yihua** (*Shi Family*): But of course. I claimed control of a branch of the Heishou Packs.
+**Jia Xichun** (*Ród Jia*): "Prominent"...?
+**Shi Yihua** (*Ród Shi*): But of course. I claimed control of a branch of the Heishou Packs.
 **Shi Yihua:** While you were wasting your time out there searching for the river of immortality or whatever.
 **Jia Xichun:** ... I don't even know where I'd even start to refute your braindead accusation.
 **Jia Xichun:** Haah, this is way beneath me. I don't even want to address you as my senior, either.
@@ -1116,14 +1116,14 @@ So, I decided to borrow a few words from a book Hong Lu once lent me. It was a g
 A... strange tune crashes through the sound of this fierce battle.
 Is this... electronic dance music? Something about it sounds familiar.
 **???:** Hah... finally.
-**Ricardo** (*The Middle's Big Brother*): Thanks to the merry chase you've led me on, I have slid ever so slightly further into the world of the bristly.
+**Ricardo** (*Starszy Brat Środkowego Palca*): Thanks to the merry chase you've led me on, I have slid ever so slightly further into the world of the bristly.
 **Ricardo:** Let's see. Title 2, Section 11... ah, Row C. The punishment for those who dare to flee from the Middle's retribution begins by tearing their legs apart from the groin.
 **Ricardo:** I will make sure you suffer for all of my time you wasted.
 **Heathcliff:** W-what the fuck is that blighter doin' here?!
 **Heathcliff:** The hell's wrong with you?! You've been stalkin' us all along?!
 **Ricardo:** Since when is chasing after a thief conflated with stalking? I'll have you know that I'm still banished from the world of the *luscious* thanks to you who dared to pinch my hair coupons...!
-**Shi Yihua** (*Shi Family*): W-what the hell? Where'd they come from?!
-**Jia Xichun** (*Jia Family*): ... You guys are just pissing people off left and right, aren't you...?!
+**Shi Yihua** (*Ród Shi*): W-what the hell? Where'd they come from?!
+**Jia Xichun** (*Ród Jia*): ... You guys are just pissing people off left and right, aren't you...?!
 **Shi Yihua:** Zilu, take 'em out!
 **Zilu:** ... What an utterly insular fool.
 **Shi Yihua:** What did you say?!
@@ -1174,7 +1174,7 @@ There was an explosive noise from a distance... and moments later, Ricardo lande
 
 *— Po walce —*
 
-**Shi Yihua** (*Shi Family*): ... Wait!
+**Shi Yihua** (*Ród Shi*): ... Wait!
 A shout cuts across the battlefield, just as the sudden appearance of Ricardo was making things incredibly more difficult for us.
 **Shi Yihua:** Wahah! Ahahahaha!!!
 **Gregor:** Huh...? Didn't that guy split? What's he doing here, laughing his butt off...?
@@ -1198,7 +1198,7 @@ Crashing and breaking, devoid of any recognizable stops, the lines between where
 **Ricardo:** You can't possibly be thinking that the Sweepers'll somehow break the Taboo to help you.
 **Shi Yihua:** Still missing the point, botched purple dye job.
 **Shi Yihua:** Zilu, let us leave to the promised location.
-**Zilu** (*Heishou Pack - Mao Branch*): …….
+**Zilu** (*Wataha Heishou - Gałąź Mao*): …….
 **Rodion:** ... Huh? Did he actually scamper all the way here just to gloat at us and run away?
 Indeed, Shi Yihua gloated at us with a confident boast as though he was finally ready to face us... only to turn tail again with an unmistakable look of relief.
 **Ricardo:** I don't get it... Does he actually believe that the Sweepers will help him?
@@ -1305,7 +1305,7 @@ We realized that we'd been relocated on top of a roof, as though we had all just
 Ryōshū and Don Quixote's words were indeed unnerving, but we'd have plenty of time to discuss that once we returned to the bus.
 ... If we can return in one piece.
 **Dante:** Shi Yihua...
-**Shi Yihua** (*Shi Family*): I'll be frank. That was impressive.
+**Shi Yihua** (*Ród Shi*): I'll be frank. That was impressive.
 **Shi Yihua:** I thought for sure you'd have been long *swept *away by now.
 Shi Yihua must've been waiting somewhere nearby to watch us die, because it did not take long for him to reappear before us.
 Perhaps they agreed upon a new deal while we were fending off the waves of Sweepers... the 'Mao' branch and Zilu were both approaching us in an intimidating gait that contrasted with their earlier passivity.
@@ -1327,7 +1327,7 @@ But when they've completely surrounded us... I don't know if I can bring them ba
 **Shi Yihua:** And guess who it was that relayed your real-time location to all kinds of forces in the District... yes. It was me.
 **Shi Yihua:** And this trashy lodging without a residential permit? Hahahaha! All devised by none other than yours truly, using Q Corp.'s technology!
 **Dante:** ... I see.
-**Jia Xichun** (*Jia Family*): …….
+**Jia Xichun** (*Ród Jia*): …….
 **Shi Yihua:** Ahaha! Ohh, it's so good. It was so good, wasn't it? What a perfect strategy.
 **Shi Yihua:** What did you think, aren't I great? Aren't I so utterly clever?
 **Shi Yihua:** This is exactly why I deserve to be the next Family Hiera—
@@ -1341,7 +1341,7 @@ He walks toward us, in step with the drip, drip of the blood.
 **Jia Xichun:** ... It can't be. Jia... Qiu?
 **Jia Xichun:** I... I knew Yihua was working for someone. It was him...
 **Shi Yihua:** W-why do you have Qingtao's head...?
-**Jia Qiu** (*Jia Family*): ... I have brought back the wayward pet to his master; that it may once again be leashed.
+**Jia Qiu** (*Ród Jia*): ... I have brought back the wayward pet to his master; that it may once again be leashed.
 **???:** There is a serpent, my lord.
 **Jia Qiu:** Leave it. We needn't shoo it away.
 **Shi Yihua:** W-wha...
@@ -1361,7 +1361,7 @@ For a serpentine blade struck from the umbra and separated his head from his tor
 **Jia Qiu:** ... Little Yihua, have I not warned you time and again to guard your tongue against the creeping desperation?
 **???:** I believe that we have gathered the intelligence we had hoped to collect, my lord.
 **Jia Qiu:** You needn't pursue the serpent, Zilu.
-**Zilu** (*Heishou Pack - Mao Branch*): …….
+**Zilu** (*Wataha Heishou - Gałąź Mao*): …….
 His voice boomed as he commanded those who appeared to be his officers. The tall, built man took a ponderous step from the shadows and stood before us.
 With an enigmatic expression, he wordlessly looked at Yihua’s decapitated head, now lying on the ground—then at us.
 ... It was as though he was gazing upon the clouds or blades of grass.
@@ -1405,18 +1405,18 @@ I instinctively knew that we *had* to find out as much as I could about that man
 **Faust:** They introduced themself as Manager Dante.
 **Zigong:** ... I see. Your candidness is appreciated.
 **Zigong:** Zilu, withdraw the Mao. It seems that we need not contend with them at the moment.
-**Zilu** (*Heishou Pack - Mao Branch*): Very well.
+**Zilu** (*Wataha Heishou - Gałąź Mao*): Very well.
 It seemed that they had the very same thought about us.
 **Zigong:** Now, is that sufficient proof of our intent to engage in a brief discourse?
 **Zigong:** To discuss some matters with you to mark a courtly ending to this encounter should be of benefit to us, for the prospects of our future. So... ask away, as they say.
-**Jia Xichun** (*Jia Family*): So...
+**Jia Xichun** (*Ród Jia*): So...
 That's when Jia Xichun stepped forward, after having retreated from the domineering presence.
 **Jia Xichun:** ... So that's what those suspicious songs I heard in the Backstreets were about. It's about you guys, wasn't it?
 **Jia Xichun:** So, are those lyrics... true?
 **Zigong:** Ahh. So that is what you wish to know.
 **Zigong:** Xichun of the Jia family... it is said that you possess talent in rhetoric, yet walk a path beclouded by concern and anxiety.
 **Zigong:** Truly, your insignificance precludes your part in greatness.
-**Wei** (*Jia Family*): …!
+**Wei** (*Ród Jia*): …!
 **Jia Xichun:** Wei. Don't speak for me.
 **Jia Xichun:** I would've been the first to say anything if... I thought she was wrong.
 **Wei:** ... Yes, my lady.

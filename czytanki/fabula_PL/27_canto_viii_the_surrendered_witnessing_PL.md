@@ -7,7 +7,7 @@
 > Wciąż nie wiedząc, dokąd biegnie to spojrzenie,
 > wkroczyłem w gęsty las budowli.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 68 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 54 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -41,7 +41,7 @@
 **Sinclair:** Ha ha… Hong Lu, that has to be the funniest jo...ke you’ve ever told, ha ha ha...
 **Hong Lu:** Ha ha, I wasn’t joking, but I’m glad you enjoyed it anyway~
 **Yi Sang:** I must ask, Hong Lu, for I spy no other sibling of yours here; this is quite odd, for I had thought this to be a welcoming party for your return...
-**Jia Xichun** (*Jia Family*): Hey, it’s my welcoming party, too.
+**Jia Xichun** (*Ród Jia*): Hey, it’s my welcoming party, too.
 **Jia Xichun:** Besides, what makes you think we’d ever want to see their stupid faces? Just to get mad?
 **Jia Xichun:** It’s been like ten whole years since we even shared a meal together.
 **Jia Xichun:** Oh, and… don’t even think about trying to chat me up. Did you already forget what I said earlier? There is nothing between us anymore. We're enemies.
@@ -348,7 +348,7 @@ The Golden Bough is close, and it is resonating with Hong Lu's fathoms.
 **???:** *Who lays me to rest once I die?*
 **???:** *When spring passes, youth passes, as wrinkles shear it all away*
 **???:** *Flowers pass, people pass, and ignorant they remain to where they hie.*
-**Jia Baoyu** (*Jia Family*): Why do you always recite these strange, complicated poems, Daiyu?
+**Jia Baoyu** (*Ród Jia*): Why do you always recite these strange, complicated poems, Daiyu?
 **Jia Baoyu:** There are plenty of ways to remain young, aren't there?
 **Daiyu?** (*???*): Because we needn't see the snow in our hair to know that spring will pass.
 **Jia Baoyu:** Why are you cleaning up those fallen petals?
@@ -628,7 +628,7 @@ That's when an unfamiliar, chipper voice hopped jovially into our conversation.
 **Hong Lu:** Aha, big sis Xue Baochai. It’s been so long.
 **Hong Lu:** You’ve come all the way to my welcome banquet to fill a seat? I appreciate that.
 **Xue Baochai:** Had I known that you’d be coming home today, Baoyu, I would’ve summoned everyone I could from my family to see you, too. Big bro Pan’s really been itching to know how you’ve been doing.
-**Jia Xichun** (*Jia Family*): ... Yeah, sure he was.
+**Jia Xichun** (*Ród Jia*): ... Yeah, sure he was.
 Xichun, who’d been sitting in complete silence for the entire banquet, muttered quietly to herself.
 **Xue Baochai:** Who else have you greeted since you arrived today, Baoyu?
 **Hong Lu:** My parents and Jia Mu.
@@ -1055,7 +1055,7 @@ She held in her hands a tightly sealed gourd bottle.
 **Faust:** As there are but an extremely small number of people privy to the knowledge of the rivers, if the contents of that bottle are genuine, Faust expects her to pass.
 **Jia Zheng:** ... Xichun of the Jia family passes.
 **Jia Yuanchun:** You have brought before us a priceless treasure. It must have taken unparalleled efforts to obtain this, given the meager size of your clan.
-**Jia Xichun** (*Jia Family*): ... Thank you, big sister Yuanchun.
+**Jia Xichun** (*Ród Jia*): ... Thank you, big sister Yuanchun.
 As Faust expected, all three judges appeared quite satisfied by what Jia Xichun brought before them.
 
 ### Etap 8-11 · N Corp.
@@ -1314,7 +1314,7 @@ Unlike Jia Qiu, whose appearance plunged the hall into utter stillness, Hong Lu'
 As Meursault observed, I realized that the chaos wasn't restricted to the audiences; the candidates were starting to get agitated, too.
 **Jia Huan:** And there he is. The disgusting, duplicitous bastard who brings annihilation to everyone around him with that silly, innocent smile...!
 **Xue Baochai:** Huhh!? What's going on? I thought Baoyu wasn't participating in the Hierarch war?
-**Jia Xichun** (*Jia Family*): ... That dumbass.
+**Jia Xichun** (*Ród Jia*): ... That dumbass.
 **Ryōshū:** S.Y.N.C...
 **Ryōshū:** ...? Explain yourself. Now.
 **Sinclair:** Miss Saude told me to grab onto your sword like my life depended on it if you said that exact phrase...!
@@ -1614,7 +1614,7 @@ As I stood there pondering, Outis walked up to the front with the letter in hand
 **Outis:** Dammit, you! Grab your weapons, prepare for batt—
 Despite our rush, the person by the door was none other than Jia Xichun.
 She wore an expression that we had grown quite familiar with by now: an interesting combination of annoyance and disappointment.
-**Jia Xichun** (*Jia Family*): Why do I ever expect anything better from you anymore?
+**Jia Xichun** (*Ród Jia*): Why do I ever expect anything better from you anymore?
 **Jia Xichun:** So you're just opening your front door to anyone, without even checking who knocked? Just like that?
 **Ishmael:** Uh, I thought you were done talking with—
 **Rodion:** Ha ha ha, yeah, we can be pretty heedless from time to time.
@@ -1839,7 +1839,7 @@ It was not a threat, but her gesture carried such implicit resoluteness that it 
 #### Daguanyuan - Yihongyuan Yard, Past
 
 **Jia Baoyu:** Daiyu. I'll be departing Daguanyuan soon. The elders have commanded me to leave here and experience more of the world.
-**Lin Daiyu** (*Bodyguard*): You're leaving Daguanyuan?
+**Lin Daiyu** (*Ochroniarz*): You're leaving Daguanyuan?
 **Lin Daiyu:** So you leave me now, still refusing to illuminate me the truths about that day.
 **Lin Daiyu:** …….
 **Lin Daiyu:** Why...
@@ -3593,7 +3593,7 @@ Wordless tears streamed down Daiyu's cheeks.
 
 #### Evaluation Arena B2
 
-**Jia Xichun** (*Jia Family*): Oh...
+**Jia Xichun** (*Ród Jia*): Oh...
 **Jia Xichun:** Dammit...
 **Jia Xichun:** It had to be you, huh. I really hoped we'd never have to meet...
 **Rodion:** Xichun...! Ya doing okay?!
@@ -3951,7 +3951,7 @@ The silence has grown.
 
 #### Daguanyuan - Yihongyuan Yard, Past
 
-**Lin Daiyu** (*Bodyguard*): You're leaving Daguanyuan?
+**Lin Daiyu** (*Ochroniarz*): You're leaving Daguanyuan?
 **Lin Daiyu:** After all those years... you keep your silence to the final moments of your departure.
 **Lin Daiyu:** Not even... a hint of an answer about that day.
 **Lin Daiyu:** …….
@@ -4286,7 +4286,7 @@ At that moment, I'm pretty sure we were all thinking of the same person.
 
 #### Evaluation Arena B2, Recent Past
 
-**Jia Xichun** (*Jia Family*): Gyah...! Huff, huff... Holy crap, I almost got pancaked...
+**Jia Xichun** (*Ród Jia*): Gyah...! Huff, huff... Holy crap, I almost got pancaked...
 **Wei** (*Xichun's Clan*): Are you alright, my lady?
 **Jia Xichun:** ... The heck are you guys doing here?
 **Dante:** Hi, we've been looking for you.
@@ -4677,7 +4677,7 @@ Zigong looked at us and Jia Qiu anxiously.
 
 #### Evaluation Arena B2, Recent Past
 
-**Jia Xichun** (*Jia Family*): Now that I’m looking at these piles of coins, it feels like…
+**Jia Xichun** (*Ród Jia*): Now that I’m looking at these piles of coins, it feels like…
 **Jia Xichun:** It feels like I’m looking at all the rooms of Daguanyuan. I used to hate that sight so much as a kid…
 **Jia Xichun:** Can I... can I really be a good Hierarch to Hongyuan?
 Did Xichun like the gift, as Hong Lu wanted her to?
@@ -5479,7 +5479,7 @@ Despite our sudden arrival, they all turned to us at once without even a hint of
 **Starszy:** ... is pleasure, all along!
 **Starszy:** Every other emotion is fleeting and meaningless—we can no longer feel them.
 **Starszy:** Death is finite, yet boredom is infinite.
-**Jia Xichun** (*Jia Family*): Big... big bro...?
+**Jia Xichun** (*Ród Jia*): Big... big bro...?
 Jia Xichun seemed to have regained consciousness. She calls out to Hong Lu in a faint, fading voice.
 **Jia Mu:** I see that you have come to.
 **Jia Xichun:** Where am... I? W-where is thi— Ah, venerable Jia Mu...
@@ -5823,7 +5823,7 @@ Wrath.
 **Hong Lu:** Letting the will of Daguanyuan carry me away would have had me wed big sis Baochai.
 **Hong Lu:** But this feeling she spoke of, this excitement, was nothing more than a heavy, cumbersome accessory.
 **Hong Lu:** It was unwieldly, and it was much more than what I deserved. So I smiled.
-**Lin Daiyu** (*Bodyguard*): So now you'd rather isolate yourself in this room?
+**Lin Daiyu** (*Ochroniarz*): So now you'd rather isolate yourself in this room?
 **Lin Daiyu:** I don't know what to do anymore. Whenever I see your smile, I...
 **Lin Daiyu:** I find myself drawn to it… before I become so hateful of it that I never want to see it again.
 …….
@@ -5981,7 +5981,7 @@ The initial sense of oppressiveness was replaced by... peace.
 **Meursault:** It is likely that the sole nutrient supplier for them was the Family Hierarch. Their deaths will be very slow.
 **Ryōshū:** Puff... just like a gu poison jar. Ultimate solitude.
 Besides, all they'll ever get to witness in their last moments is the blurred, barely-recognizable, and heavily delayed display. It's gotta be pretty infuriating.
-**Jia Xichun** (*Jia Family*): Big bro...
+**Jia Xichun** (*Ród Jia*): Big bro...
 **Jia Xichun:** What'll happen to me once we leave here?
 **Jia Xichun:** I couldn't do anything in there but shudder with fear. Do I... even deserve to rule over Hongyuan and its families?
 **Hong Lu:** Here's what I think, Xichun.
@@ -6239,7 +6239,7 @@ I only see an incandescent, radiant smile.
 #### ???
 
 **Xue Baochai:** I-it's so dark...
-**???** (*Heishou Pack - Si Branch*): We have brought her here, my lord.
+**???** (*Wataha Heishou - Gałąź Si*): We have brought her here, my lord.
 **Jia Yuanchun:** I wish to be left alone with her. Leave us.
 **???:** Your wish is my command.
 **Xue Baochai:** S-so, big sister Yuanchun...? Why did you...?

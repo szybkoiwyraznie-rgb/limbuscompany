@@ -4,10 +4,10 @@
 
 ## Wakashu Klanu Kurokumo: historia Hong Lu
 
-**Kashira** (*Kurokumo Clan*): Ty mały…
+**Kashira** (*Klan Kurokumo*): Ty mały…
 Hong Lu, czerwony i siny ze złości, już miał wypluć przekleństwo, które podeszło mu do gardła, ale jakoś je przełknął.
 **Kashira:** Trochę już minęło, odkąd tu trafiłeś, gnojku.
-**Hong Lu** (*Kurokumo Wakashu*): Nie “gnojku”, tylko Hong Lu.
+**Hong Lu** (*Wakashu Klanu Kurokumo*): Nie “gnojku”, tylko Hong Lu.
 **Kashira:** …Myślałem, że już przywykłem do twoich bezczelnych odzywek, a tu nadal mnie krew zalewa.
 Nic dziwnego, że kashira tak reaguje.
 Bo Klan Kurokumo to organizacja podległa ‘Palcowi’, i to samemu Kciukowi.
@@ -24,25 +24,25 @@ Bo jestem twoim szefem - powiedział kashira, prychając śmiechem.
 
 ## Szef gangu Tingtang: historia Hong Lu
 
-**Hong Lu** (*Tingtang Boss*): No to po kolei, po kolei~
+**Hong Lu** (*Szef gangu Tingtang*): No to po kolei, po kolei~
 Ruchy rąk i ciała Hong Lu były tak szybkie, że wzrok ledwie za nimi nadążał.
 **Hong Lu:** O~ ty tam~ jak nie będziesz porządnie machać, to jak wrócimy, rozłupię ci łeb~
-**Disciplined Lackey** (*Gang Tingtang*): Tak jest! Przepraszam!
+**Wyprężony podwładny** (*Gang Tingtang*): Tak jest! Przepraszam!
 Przy tym wszystkim Hong Lu nie zapomina o wydawaniu poleceń podwładnym.
 **Hong Lu:** No dobrze, dobrze. To po co właściwie państwo tu przyszli?
 Tym razem Hong Lu zagadnął wrogów, którzy wtargnęli na jego teren. Nie zapominając przy tym siekać tych, którzy na niego nacierali.
-**Wincing Intruder** (*???*): Ugh… Do w-wieży z samochodów…
+**Cierpiący intruz** (*???*): Ugh… Do w-wieży z samochodów…
 **Hong Lu:** Wieży z samochodów? A po co wam ona?
-**Wincing Intruder:** Plotka… ta plotka o J Corp. …
+**Cierpiący intruz:** Plotka… ta plotka o J Corp. …
 **Hong Lu:** …Hej~ ktoś wie, co on tu bredzi?
 Hong Lu zapytał podwładnych znudzonym głosem. Któryś z nich pospiesznie mu odpowiedział.
-**Disciplined Lackey:** C-chyba chodzi o… to koło fortuny, szefie.
+**Wyprężony podwładny:** C-chyba chodzi o… to koło fortuny, szefie.
 **Hong Lu:** Koło…? To z kart tarota?
 Hong Lu wciąż z niezrozumieniem patrzył na wrogów.
 **Hong Lu:** Czemu szukacie go u nas?
-**Wincing Intruder:** …Koła.
+**Cierpiący intruz:** …Koła.
 **Hong Lu:** Słucham?
-**Wincing Intruder:** …Samochody… mają… dużo kół…
+**Cierpiący intruz:** …Samochody… mają… dużo kół…
 Oczy Hong Lu się zwęziły, a twarz zaraz wykrzywiła się w rozdrażnieniu.
 A potem…
 **Hong Lu:** Trochę mi przeszła ochota… Może po prostu wszyscy zginiecie?
@@ -50,7 +50,7 @@ A potem…
 
 ## Południowa Sekcja 5 Stowarzyszenia Liu: historia Hong Lu
 
-**Hong Lu** (*Liu Section 5*): I jak, smakuje ci, Faust?
+**Hong Lu** (*Sekcja 5 Stowarzyszenia Liu*): I jak, smakuje ci, Faust?
 **Faust** (*???*): …Hm. W porównaniu z aromatem smaku nie ma żadnego. …Czy to w ogóle fizycznie możliwe?
 Oko Hong Lu zalśniło nefrytową zielenią.
 Zawsze było nefrytowe… ale czasem, tak jak teraz, lśniło jeszcze mocniej.
@@ -85,36 +85,36 @@ Dni i noce Hong Lu zawsze płynęły w tamtej szklanej kapsule.
 Pewnie po to, by bez przerwy utrzymywać go w “najbardziej stabilnym stanie”, jak to określiła K Corp.
 Jego ciało po prostu śpi w tej szklanej trumnie, bez końca.
 Dopóki ktoś z zewnątrz go nie obudzi.
-**Hong Lu** (*K Corp. Class 3 Excision Staff*): Ach~ Dzisiaj też tyle pracy~ Ci, co byli tu wcześniej, poszli chyba na obiad?
-**Excision Management Staff** (*K Corp.*): …
+**Hong Lu** (*Pracownik ekscyzji 3. klasy K Corp.*): Ach~ Dzisiaj też tyle pracy~ Ci, co byli tu wcześniej, poszli chyba na obiad?
+**Nadzorca ekscyzji** (*K Corp.*): …
 **Hong Lu:** A obiad już był? Co dzisiaj było dobrego?
-**Excision Management Staff:** …
+**Nadzorca ekscyzji:** …
 **Hong Lu:** Rozmowy o jedzeniu przestały bawić? To może…
-**Excision Management Staff:** Ty codziennie tak trajkoczesz i nie męczy cię to?
+**Nadzorca ekscyzji:** Ty codziennie tak trajkoczesz i nie męczy cię to?
 **Hong Lu:** Ach~ Wreszcie patrzymy sobie w oczy~
 Kto wie, może ktoś tu przez chwilę żałował, że nacisnął guzik i obudził Hong Lu.
 Spośród tak zwanych pracowników ekscyzji K Corp. ci z 3. klasy, kiedy nie są na akcji, zawsze żyją w takich szklanych kapsułach.
 Pracownikom 3. klasy ampułki podaje się w nadmiarze znacznie częściej niż innym, więc muszą żyć w kapsułach, by podnieść swoją zgodność. Wystarczy drobne odchylenie, a ampułka może zacząć prowadzić ich ku rozpadowi.
-**Excision Management Staff:** Ledwie się obudzisz, a już gadasz jak najęty… A to przecież nie zwykły sen, tylko wybudzenie z letargu.
+**Nadzorca ekscyzji:** Ledwie się obudzisz, a już gadasz jak najęty… A to przecież nie zwykły sen, tylko wybudzenie z letargu.
 **Hong Lu:** No~ Jak się człowiek przyzwyczai, to i do tego da się przywyknąć.
 Ich sen to nie to, co zwykle nazywamy snem. Wprowadza się ich wprost w letarg.
 Bo nawet sama podświadomość, która zmienia się w snach, grozi rozpadem.
 Ale Hong Lu wygląda wręcz na wypoczętego, jakby nic z tego go nie dotyczyło.
 **Hong Lu:** Ha, ha, przecież nie mogę wychodzić, kiedy zechcę. Co mam poradzić, że tak strasznie się nudzę?
-**Excision Management Staff:** No naprawdę… Jak ty w ogóle trafiłeś do ekscyzji? Gdybyś miał choć trochę niższą zgodność z ampułkami, siedziałbyś na innym stanowisku.
+**Nadzorca ekscyzji:** No naprawdę… Jak ty w ogóle trafiłeś do ekscyzji? Gdybyś miał choć trochę niższą zgodność z ampułkami, siedziałbyś na innym stanowisku.
 **Hong Lu:** Hmm~ Chyba jednak nie. To babcia mnie tu przysłała.
-**Excision Management Staff:** Babcia?
+**Nadzorca ekscyzji:** Babcia?
 **Hong Lu:** Tak~ Kazała mi chodzić po różnych zakątkach Miasta i uczyć się świata.
-**Excision Management Staff:** Czyli… po znajomości, tak? Twoja… szanowna babka to ktoś ważny. Tylko czy kogoś po znajomości wysyła się zwykle do ekscyzji na pierwszą linię…?
+**Nadzorca ekscyzji:** Czyli… po znajomości, tak? Twoja… szanowna babka to ktoś ważny. Tylko czy kogoś po znajomości wysyła się zwykle do ekscyzji na pierwszą linię…?
 Zamiast się roześmiać, Hong Lu wypuścił z bulgotem bąbelki.
 Głowa po drugiej stronie szyby poderwała się gwałtownie w obawie, że coś się stało, ale Hong Lu tylko uśmiechał się z zamkniętymi oczami, unosząc kąciki ust.
-**Excision Management Staff:** Nie strasz mnie tak…
+**Nadzorca ekscyzji:** Nie strasz mnie tak…
 **Hong Lu:** Hi, hi, po prostu było mi wesoło, to się zaśmiałem.
 **Hong Lu:** No~ Co sobie myśli babcia, tego nie wiem i mało mnie to obchodzi~
 **Hong Lu:** Ale spróbować takiej pracy to chyba nic złego.
-**Excision Management Staff:** …
+**Nadzorca ekscyzji:** …
 Przy nadgarstku osoby, która przyglądała się Hong Lu z niejednoznaczną miną, rozległ się jakiś alarm.
-**Excision Management Staff:** Nudziło ci się, to masz szczęście. Akcja.
+**Nadzorca ekscyzji:** Nudziło ci się, to masz szczęście. Akcja.
 **Hong Lu:** Och! A nie mówiłem!
 Hong Lu…
 …już po chwili w mgnieniu oka dotarł na miejsce wskazane w rozkazie.
@@ -125,8 +125,8 @@ Jakby cieszył się, że może zdobyć nowe doświadczenie.
 
 ## Agent porządkowy 2. poziomu W Corp.: historia Hong Lu
 
-**Hong Lu** (*W Corp. Cleanup Agent*): Ach~ Ale było pyszne! Gdzie pójdziemy następnym razem?
-**Ryōshū** (*W Corp. Cleanup Agent*): W.J. Dziś poszłam z tobą z kaprysu i tyle. Następnym razem radź sobie sam.
+**Hong Lu** (*Agent porządkowy W Corp.*): Ach~ Ale było pyszne! Gdzie pójdziemy następnym razem?
+**Ryōshū** (*Agent porządkowy W Corp.*): W.J. Dziś poszłam z tobą z kaprysu i tyle. Następnym razem radź sobie sam.
 **Hong Lu:** Szkoda~
 Hong Lu powiedział to nadąsanym głosem, ale Ryōshū nic sobie z tego nie robiła i tylko wypuszczała dym z papierosa.
 **Hong Lu:** Ach, właśnie. Fajnie się szkoli nowych pracowników? To też ciekawa robota.
@@ -155,12 +155,12 @@ Bo nie potrzebował uznania ani go nie pragnął… tak przynajmniej się wydaje
 
 ## Fikser Biura Haka: historia Hong Lu
 
-**Hong Lu** (*Hook Office*): Hmm~ Dziś też noc ma wspaniałe powietrze. Stęchłe i gęste, Zaułki jak się patrzy.
+**Hong Lu** (*Biuro Hak*): Hmm~ Dziś też noc ma wspaniałe powietrze. Stęchłe i gęste, Zaułki jak się patrzy.
 Hong Lu lekko zsunął maskę z ust i wciągnął powietrze głęboko do płuc.
 Zaułki aż kipią od woni nadgniłych śmieci, spalin nie wiadomo skąd i czegoś na kształt kadzidła z kurzu, który ani myśli opaść, ale Hong Lu te zapachy po prostu się podobają.
 Może dlatego, że jeszcze kilka lat temu w rodzinnym domu znał wyłącznie wykwintne, zbytkowne wonie? Zapachy, od których zwykłym mieszkańcom Miasta robi się niedobrze, Hong Lu lubił, bo pachniały mu “prostym ludem”.
-**Ryōshū** (*Hook Office*): Sz.G.
-**Meursault** (*Hook Office*): Nie mogę się zgodzić, ale uważam, że można mieć takie odczucia.
+**Ryōshū** (*Biuro Hak*): Sz.G.
+**Meursault** (*Biuro Hak*): Nie mogę się zgodzić, ale uważam, że można mieć takie odczucia.
 Wokół Hong Lu kręcili się też inni. Ktoś w masce, z kapturem parki naciągniętym głęboko na głowę, i ktoś w masce zasłaniającej całą twarz.
 Od kilku lat razem wałęsali się po Zaułkach i robili swoje.
 **Hong Lu:** No cóż~ Nie musicie myśleć tak samo. Nam przecież wystarczy jedna wspólna rzecz.
@@ -209,7 +209,7 @@ Dokąd też ta trójka trafi?
 
 ## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu
 
-**Hong Lu** (*Dieci Section 4*): Aha~ I see! So that's how you read this word.
+**Hong Lu** (*Sekcja 4 Stowarzyszenia Dieci*): Aha~ I see! So that's how you read this word.
 The child was reading a book through a ring on his key, muttering to himself.
 The book was so ancient that holding it at a slightly wrong angle could completely unbind it. Its pages were filled with numerous, indecipherable, and squiggly letters.
 The child didn't know exactly what each of those letters meant, but...
@@ -224,8 +224,8 @@ The Fists, who directly collect and grasp knowledge with their own hands.
 The Keys, who use their tools to study something indirectly through a lens, from a distance.
 The Fists naturally veered toward hand-to-hand combat, encouraged by the essence of their main mode of knowledge acquisition.
 And the Keys naturally veered toward using their very tools of observing and acquiring knowledge—thus charging their strength—as weapons.
-**Rodion** (*Dieci Section 4*): Umm... We're not allowed to touch this book, right?
-**Yi Sang** (*Dieci Section 4*): Indeed. This is an ancient document—a slight contamination from the sebum on the surface of our skin could alter it irrevocably.
+**Rodion** (*Sekcja 4 Stowarzyszenia Dieci*): Umm... We're not allowed to touch this book, right?
+**Yi Sang** (*Sekcja 4 Stowarzyszenia Dieci*): Indeed. This is an ancient document—a slight contamination from the sebum on the surface of our skin could alter it irrevocably.
 **Rodion:** Tsk... how am I supposed to really understand this without touching it?
 **Yi Sang:** Physical contact isn't always necessary. Sufficient information can be garnered from simply taking in the texts using this comparison chart that I have prepared. Now, observe this part where...
 Though the difference between the two sects merely boils down to the personal tastes and the upbringing of each child...
@@ -249,7 +249,7 @@ And that's how these missions usually end.
 
 ## Jurodiwy z Dystryktu 20: historia Hong Lu
 
-**Hong Lu** (*District 20 Yurodivy*): Hm, I guess I'll start by taking a quick look around.
+**Hong Lu** (*Jurodiwy z Dystryktu 20*): Hm, I guess I'll start by taking a quick look around.
 The child leisurely strolls into a dark and stuffy basement.
 He has a casual look on his face, as though all was right in the world.
 In his mouth is a sweet lollipop, and his gait is relaxed and gentle.
@@ -262,41 +262,41 @@ Now that the Yurodiviye was widespread enough to establish themselves as a real 
 Such disaccord often leads to internal conflict. Sometimes, their opinions of the Wings and the Nests just don't always see eye-to-eye... and sometimes, violence becomes the preferred conflict resolution method. But that's just the way things are in the City, isn't it?
 And that is where the child comes in; he has been working as a Yurodiviye detective of sorts, investigating instances of such violence.
 **Hong Lu:** My, blood splatters all over the place... all those broken cups... that'll fetch quite the compensation.
-**Tense Colleague** (*District 20 Yurodivy*): Hey, you're finally here.
+**Przewrażliwiony kolega** (*Jurodiwy z Dystryktu 20*): Hey, you're finally here.
 **Hong Lu:** Yes, I am. Can I get a low-down on what we're dealing with?
 His colleague extends his greetings as the child bends down to traverse under several layers of tapes outlining the crime scene.
-**Tense Colleague:** Well, like always... can't say I've got a 'low-down' to give ya.
-**Tense Colleague:** But I'm sure this mess is nothing more than one of 'em brawls that break out after a potent mix of too many shots of liquor and overly-passionate debates.
-**Tense Colleague:** I've got confirmation from the witnesses and the owner, too. One of 'em just glassed the other one outta nowhere, right in the forehead!
+**Przewrażliwiony kolega:** Well, like always... can't say I've got a 'low-down' to give ya.
+**Przewrażliwiony kolega:** But I'm sure this mess is nothing more than one of 'em brawls that break out after a potent mix of too many shots of liquor and overly-passionate debates.
+**Przewrażliwiony kolega:** I've got confirmation from the witnesses and the owner, too. One of 'em just glassed the other one outta nowhere, right in the forehead!
 **Hong Lu:** Ouch... With a glass cup? Sounds painful.
-**Tense Colleague:** Yeah, ouch is right. And that was probably the last straw. The moment of no return where all hopes of resolving the situation without a casualty were lost.
+**Przewrażliwiony kolega:** Yeah, ouch is right. And that was probably the last straw. The moment of no return where all hopes of resolving the situation without a casualty were lost.
 The partner muttered bitterly before letting out a deep sigh.
-**Tense Colleague:** Sigh... Lad, I can't understand how people gathered under the same banner and the same cause could hate one another so much. I just don't.
+**Przewrażliwiony kolega:** Sigh... Lad, I can't understand how people gathered under the same banner and the same cause could hate one another so much. I just don't.
 **Hong Lu:** It's easy to bring people together for something happy because everyone wants the same thing.
 **Hong Lu:** But bringing angry people together for something unhappy is hard. Because once you really look into it, you'll notice that not everyone wants the same thing.
 **Hong Lu:** People all have different reasons for feeling unhappy about the Wings... right?
-**Tense Colleague:** ... Sometimes I can't help but wonder how you can act so aloof, like you're above all this.
-**Tense Colleague:** If you decided to join the Yurodiviye, I bet you had your own reasons too. Am I wrong?
+**Przewrażliwiony kolega:** ... Sometimes I can't help but wonder how you can act so aloof, like you're above all this.
+**Przewrażliwiony kolega:** If you decided to join the Yurodiviye, I bet you had your own reasons too. Am I wrong?
 **Hong Lu:** Oh, I'm just here to expand my horizons. It's certainly given me an 'eye' for picking up clues and getting a better picture of each case, fuhu.
-**Tense Colleague:** Hmmh...
+**Przewrażliwiony kolega:** Hmmh...
 The colleague simply could not understand the child, nor could he share in his casualness. But perhaps, he thought, that was precisely why the child could be trusted to resolve these cases with a fair eye and swift feet.
 Besides, it was more fitting for the Yurodiviye to settle their own problems rather than to rely on a Wing or the Associations.
-**Tense Colleague:** Right... What do you see? Give me something to work with here.
+**Przewrażliwiony kolega:** Right... What do you see? Give me something to work with here.
 **Hong Lu:** Of course~ Let's reconstruct the crime scene!
 The child adjusted the dial on his clockwork monocle as he replied. His voice suggested that he was in high spirits.
 The monocle, crafted by a skilled artificer who once worked for a famous Workshop, highlighted various points of interest. Adjusting the dials would play various scenes that could help with the viewer's deductions.
 **Hong Lu:** Look, the blood splatters all dried at different rates. This one's dried and viscous, and it's halfway permeated into the wood. The other splatter's a bit fresh, though.
-**Tense Colleague:** Not sure how much that info's worth. Like, how dried the blood splatters are doesn't help us much if one of them was living eight-hour-days and the other one six-hour-days. Can't tell who bled first from that.
+**Przewrażliwiony kolega:** Not sure how much that info's worth. Like, how dried the blood splatters are doesn't help us much if one of them was living eight-hour-days and the other one six-hour-days. Can't tell who bled first from that.
 **Hong Lu:** Hmm, let's reconstruct the broken pieces of the glass. ... Wait, this was a light bulb, not a glass cup. Then above us must be...?
-**Tense Colleague:** Huh. One of the lights is missing.
+**Przewrażliwiony kolega:** Huh. One of the lights is missing.
 **Hong Lu:** Mm, this could be interesting. Let's check the register, shall we?
 The child sang a cheerful hum as he sauntered up to the register.
 **Hong Lu:** The owner of this shop organizes his daily earnings by collecting the receipts. I remember how he was always so proud to show off his collection of receipts whenever we came here for a meal.
 **Hong Lu:** Hm, looks like he's been deep in the red as of late. ... Replacing a precariously hanging light must've been the last thing on his mind.
-**Tense Colleague:** Wait, that means...
+**Przewrażliwiony kolega:** Wait, that means...
 **Hong Lu:** Yep.
 **Hong Lu:** Ah, that explains the confused look on the victim's face I saw through my monocle~
-**Tense Colleague:** Haah... So all that was over a misunderstanding...?
+**Przewrażliwiony kolega:** Haah... So all that was over a misunderstanding...?
 The colleague sighed and ran his hand through his hair with a bitter expression.
 It must have pained him to see the Yurodiviye's name, to which people flocked under the same cause of revolution, degrade in the public eye.
 It's tragic, but... maybe all this was inevitable.
@@ -304,7 +304,7 @@ Expecting everything to go right in a world of ever-shifting chaos is to slumber
 
 ## P10610 — Fikser Biura Łowców Kłów
 
-**Hong Lu** (*Fanghunt Office*): Hello! Anyone home?
+**Hong Lu** (*Biuro Łowców Kłów*): Hello! Anyone home?
 **Hong Lu:** Hmm~ I heard on good authority that this was your hideout... So I wonder why you're ignoring me?
 The child strode confidently through the dilapidated, run-down hallway of an old building.
 He comes to a sudden stop in front of a small door at the metallic stench of blood.
@@ -323,47 +323,47 @@ Still, there was no reply. But this silence seemed to have only emboldened the c
 He slowly and casually lifts his leg, then...
 ... kicked the door down.
 **Hong Lu:** ... you leave me no choice but to let myself in!
-**Bloodfiend** (*???*): Agh!
+**Krwiopijca** (*???*): Agh!
 The door splinters open, and...
 ... the Bloodfiend, who'd been hiding and listening from behind the door, gets flung across the room.
 The child smiles cheerfully at the Bloodfiend on the ground.
 **Hong Lu:** Aww. Why didn't you just open up when I asked you nicely? You gave me no option, you know.
 **Hong Lu:** It's not like we'll turn a blind eye and walk away just because you're holed up in here like a dirty little rat~
-**Bloodfiend:** How... did you find this place...?
+**Krwiopijca:** How... did you find this place...?
 **Hong Lu:** I'm impressed by the bond between you and your Family. They knew the addresses of every single one of their relatives, including yours...
 The child lightly tapped a photograph framed on a wall with his hammer and took a slow look around the room.
 There was a whole mound of letters on the table, while framed group photos with other Bloodfiends were placed about the room.
 The Bloodfiend realized that something must've happened to his Family.
 Something... awful. If they were forced to spill even his location, then...
-**Bloodfiend:** W-wait! There's— There's been a misunderstanding. Can we talk first? Without waving that hammer in my face...?
+**Krwiopijca:** W-wait! There's— There's been a misunderstanding. Can we talk first? Without waving that hammer in my face...?
 **Hong Lu:** A... misunderstanding?
-**Bloodfiend:** Yeah! A misunderstanding! I've never... I've never hurt a human before!
-**Bloodfiend:** I always kept to myself, drinking blood only from humans who were already dead!
+**Krwiopijca:** Yeah! A misunderstanding! I've never... I've never hurt a human before!
+**Krwiopijca:** I always kept to myself, drinking blood only from humans who were already dead!
 The Bloodfiend wasn't lying.
 Bloodfiends hiding out in this area were yet to hurt a human.
 They've been stalking the Backstreets, subsisting on stale blood from corpses.
 An inexperienced Fixer on their first Bloodfiend hunt might hesitate upon hearing this, but...
 ... it didn't matter to this child, who's been in the business for a while.
 **Hong Lu:** Ah~ Yep, I remember! That's exactly what your Family told me.
-**Bloodfiend:** M-my Children would never spill the beans on me... Unless you— What have you done to my Family...?
+**Krwiopijca:** M-my Children would never spill the beans on me... Unless you— What have you done to my Family...?
 **Hong Lu:** They had the audacity to bite a human. How... uncivilized, hm? So, I employed a little ice-breaking trick grandfather taught me.
 **Hong Lu:** And it worked! It really was a chatterbox; it started sharing all kinds of fun stories with me.
-**Bloodfiend:** Broke the ice...? Y-you just tortured my Family!
+**Krwiopijca:** Broke the ice...? Y-you just tortured my Family!
 **Hong Lu:** Oh, don't be overdramatic. I don't think it was *that* bad. At least, not enough to be called 'torture'.
-**Bloodfiend:** Why... why are you doing this to us?! We've never even made a Bloodbag! Not one!
-**Bloodfiend:** We just wanted to live! We just wanted to live a life like anyone else! Why are you doing this?!
+**Krwiopijca:** Why... why are you doing this to us?! We've never even made a Bloodbag! Not one!
+**Krwiopijca:** We just wanted to live! We just wanted to live a life like anyone else! Why are you doing this?!
 **Hong Lu:** What? Oh, that's...
 The child started, then stopped himself with a scoff.
 Maybe he thought whatever he said wouldn't matter.
 So, the child's answer to the Bloodfiend's cries was far from logical... almost flippant.
 **Hong Lu:** Because you're a Bloodfiend. What other reason do I need?
-**Bloodfiend:** What... what the hell...
+**Krwiopijca:** What... what the hell...
 **Hong Lu:** Oops...! We've wasted enough time. Shall we begin? I hope to hear...
 **Hong Lu:** ... many, many stories from you tonight, too.
 **Hong Lu:** Stories about your family.
 The child produced a silver bottle and swished it in front of the Bloodfiend.
 Then...
-**Bloodfiend:** Ahh-aghhhhhhh! Go away! Get that thing away from me!
+**Krwiopijca:** Ahh-aghhhhhhh! Go away! Get that thing away from me!
 **Hong Lu:** What's so scary about this little vial of water? Ha ha.
 A drop of water falls through a small crack in the vial.
 As soon as the drop lands on his skin, the Bloodfiend begins to convulse, an inhuman scream escaping his mouth.
@@ -371,7 +371,7 @@ The child continued to swish the vial in front of the Bloodfiend, until...
 ... he grew so exhausted that he couldn't even scream anymore. Then, the child picked up the hammer.
 **Hong Lu:** That sure was scary, huh? Don't worry. I'll help you forget this horror soon enough.
 As the Bloodfiend shuddered helplessly from the sheer horror engraved in his instincts, the child suddenly raised the hammer and brought it down upon his leg.
-**Bloodfiend:** Gahhh!
+**Krwiopijca:** Gahhh!
 **Hong Lu:** Wow~ You can regenerate from a crushed leg? Your kind sure are persistent~
 He continued to pummel the Bloodfiend's legs with the hammer until they were nothing more than shards of bone amidst a sludge of meat. So that he may never pursue a human again... so that he may never flee from hunters such as himself again.
 **Hong Lu:** Just...
@@ -383,13 +383,13 @@ Then, he held the Bloodfiend's jaws open and pulled his teeth out one by one, so
 What followed was a brutal, one-sided beatdown.
 **Hong Lu:** You're holding out for longer than I expected.
 **Hong Lu:** But struggling won't change anything.
-**Bloodfiend:** Why... but... why... are you so... cruel...
-**Bloodfiend:** I... never attack... a human... I live just like... humans do... a normal life...
+**Krwiopijca:** Why... but... why... are you so... cruel...
+**Krwiopijca:** I... never attack... a human... I live just like... humans do... a normal life...
 The child shook his head in exasperation, watching the Bloodfiend trying to speak through his mangled gums and lips.
 **Hong Lu:** What? Ha... haha. Wait, you're serious?
 **Hong Lu:** You are a monster. A beast, filled with nothing but yearning for blood. You can act like a human, but your nature... doesn't change.
 **Hong Lu:** Sure, a few corpses might fill you up for now. But sooner or later, you won't be able to stand that yearning. Besides... you have other sins to answer for, don't you?
-**Bloodfiend:** What... sins...? I just... I just want to live a quiet life... with my Family...
+**Krwiopijca:** What... sins...? I just... I just want to live a quiet life... with my Family...
 **Hong Lu:** Whoa, would you look at the time! Let's wrap this up, okay?
 With that, the child raised the hammer over his head, and slammed it onto the Bloodfiend's head.
 Then again. And again. And again, until he could no longer regenerate. Until the sun began to rise over the horizon.
@@ -410,9 +410,9 @@ And whether he wished to or not, the child had to behold so many more things abo
 
 ## P10611 — Szef Biura Kropka
 
-**Hong Lu** (*Full-Stop Office*): Hold your fire.
-**Sinclair** (*Full-Stop Office*): Uagh, aaaagh!
-**Heathcliff** (*Full-Stop Office*): Oi! Hold your fire, lad! Low ready, now!
+**Hong Lu** (*Biuro Kropka*): Hold your fire.
+**Sinclair** (*Biuro Kropka*): Uagh, aaaagh!
+**Heathcliff** (*Biuro Kropka*): Oi! Hold your fire, lad! Low ready, now!
 **Hong Lu:** Ha ha, thanks for repeating after me. Can't see too well through all this smoke.
 A battlefield thick with the smoke of war...
 The chaotic cacophony of gunfire and grinding gears came to a sudden stop at the child's hand sign.
@@ -492,9 +492,9 @@ By the time the echoes of the three gunshots had dissipated into thin air, the w
 
 The faint glow of the afternoon light shines on into the living quarters.
 The child sits quietly, waiting for the commander to arrive, as his fellow Reindeer continues to chatter on.
-**Ishmael** (*R Corp. 4th Pack Reindeer*): Apparently, if this proxy war deal goes through, it's gonna be at H Corp.
+**Ishmael** (*Zespół Reniferów 4. Stada R Corp.*): Apparently, if this proxy war deal goes through, it's gonna be at H Corp.
 **Ishmael:** I got myself a pamphlet from there... wanna take a look, Hong Lu?
-**Hong Lu** (*R Corp. 4th Pack Reindeer*): Mm, I'm good.
+**Hong Lu** (*Zespół Reniferów 4. Stada R Corp.*): Mm, I'm good.
 **Ishmael:** I mean, H Corp.'s a real maze of a place, you know? I bet the knowledge'll come in pretty handy even if you just skim through the whole thing.
 **Hong Lu:** Thank you, but I'm good. I don't really need the pamphlet—I already know a little about H Corp.
 **Ishmael:** Why don't you at least take a quick—
@@ -513,26 +513,26 @@ His nature constantly pushes him to be polite, despite the interminable migraine
 **Ishmael:** No matter how many pill bottles we empty... this damn neurosis just won't end.
 As the child was about to nod weakly at the fellow Reindeer's griping...
 ... the Pack commander marched into their living quarters.
-**Commander** (*R Corp. 4th Pack*): Hm. You look terrible—the medicine distribution must've missed a spot. I'll make sure that you receive your supply before the contract begins.
+**Dowódca** (*4. Stado R Corp.*): Hm. You look terrible—the medicine distribution must've missed a spot. I'll make sure that you receive your supply before the contract begins.
 **Hong Lu:** Wowsers~ Thank you, commander.
-**Commander:** ... At least wipe that scowl off your face if you're going to dial up the sweet talk.
-**Commander:** Anyways... like I shared earlier, we decided to accept the proxy war contract.
-**Commander:** The compensation is quite... meagre, for the risks involved with the mission...
+**Dowódca:** ... At least wipe that scowl off your face if you're going to dial up the sweet talk.
+**Dowódca:** Anyways... like I shared earlier, we decided to accept the proxy war contract.
+**Dowódca:** The compensation is quite... meagre, for the risks involved with the mission...
 **Ishmael:** But without the regular supply of cash from L Corp., the 4th Pack doesn't have the luxury of picking our battles.
 **Hong Lu:** And given that you've come to visit us first... the Reindeer are the advance team again, aren't we?
-**Commander:** Correct. Reindeer team will enter the zone first and eliminate any human resistance.
+**Dowódca:** Correct. Reindeer team will enter the zone first and eliminate any human resistance.
 **Ishmael:** I heard the Reindeer team of the 2nd Pack went in second.
-**Commander:** That's... Well, the only similarity between this team and the one in the 2nd Pack is that you share certain outward characteristics. They have different attack strategies, different dispositions...
+**Dowódca:** That's... Well, the only similarity between this team and the one in the 2nd Pack is that you share certain outward characteristics. They have different attack strategies, different dispositions...
 The commander changed the subject as soon as one of them brought up the other Pack's Reindeer team.
 The commander wasn't wrong—even if they looked similar, those in different Packs were more or less completely different.
-**Commander:** Once you're finished, Rhinos will go in and destroy whatever facilities there are. After that, it's the Rabbits—they'll be putting down any remaining resistance.
+**Dowódca:** Once you're finished, Rhinos will go in and destroy whatever facilities there are. After that, it's the Rabbits—they'll be putting down any remaining resistance.
 **Hong Lu:** So just go in there and light'em all up, okay.
-**Commander:** Now, do whatever it takes to prove your worth in this mission. I'm sure nobody here wants to get culled.
+**Dowódca:** Now, do whatever it takes to prove your worth in this mission. I'm sure nobody here wants to get culled.
 Zone Extermination.
 Some called the 4th Pack R Corp.'s white elephant with all of its conditions and downsides, but...
 ... they were still the go-to option for extermination missions, which is their specialty.
-**Backstreets Resident Going Insane** (*District 8*): Hnnngh... N-no, please stop!
-**Insane Backstreets Resident** (*District 8*): Gnawing! Ahhnnngghh!!! At my mind! The nerves... my brain...!
+**Popadający w obłęd mieszkaniec Zaułków** (*Dystrykt 8*): Hnnngh... N-no, please stop!
+**Obłąkany mieszkaniec Zaułków** (*Dystrykt 8*): Gnawing! Ahhnnngghh!!! At my mind! The nerves... my brain...!
 Every burst of the blinding light exploding from his staff drove dozens of people caught in its radius insane; they dropped to their knees, clutching their heads in their palms.
 Such hatred and resentment from those who were helpless to do anything but let out the anguished screams.
 But that doesn't stop the child. He transforms his brainwaves through the staff, radiating the light to all corners.
@@ -558,8 +558,8 @@ The great silence that was the indiscriminately destructive force of the Rabbits
 **Hong Lu:** …
 Death was cheap for these Reindeers who had already experienced multiple deaths and rebirths.
 It was more of a nap, a brief respite from the constant, excruciating noises in their heads.
-**Heathcliff** (*R Corp. 4th Pack Rabbit*): I spy with my eyes a fresh patch of grass!
-**Meursault** (*R Corp. 4th Pack Rhino*): Commencing... suit pressurization.
+**Heathcliff** (*Zespół Królików 4. Stada R Corp.*): I spy with my eyes a fresh patch of grass!
+**Meursault** (*Zespół Nosorożców 4. Stada R Corp.*): Commencing... suit pressurization.
 When the blind destruction comes to shore, the child puts his staff down and shuts his eyes.
 Soon, the child will be just another casualty in the devastating, indiscriminate wave that was the extermination operation of the 4th Pack...
 ... and he will open his eyes again in peace, in the welcome silence.
@@ -581,15 +581,15 @@ The ancient, innumerably multitudinous rules and laws fade beyond the veils of h
 The land transforms as blue sea becomes a forest of mulberry trees with passage of time(滄海桑田); the fell practices that had come to be accepted as laws are swept away by waves upon waves of obsidian beasts.
 Jia Baoyu, the precious gem of Daguanyuan.
 Cool as the morning dew and icy enough to make a man shiver, his gaze pierces Daguanyuan. Yet this presence is utterly departed from his former, gentle temperament.
-**Jia Baoyu** (*The Master of Hongyuan*): You seem busy with your brush, amidst others who dare not raise their heads in my presence.
-**Chronicler** (*Daguanyuan*): A great tide has struck Hongyuan, my lord; though I know not whether it be for the better or worse, history must rightly be passed down in these records.
+**Jia Baoyu** (*Pan Hongyuan*): You seem busy with your brush, amidst others who dare not raise their heads in my presence.
+**Kronikarz** (*Daguanyuan*): A great tide has struck Hongyuan, my lord; though I know not whether it be for the better or worse, history must rightly be passed down in these records.
 To that, the zenith of Hongyuan replied thusly:
 **Jia Baoyu:** There was very little fear in your heart despite the chaos; I see that you have accompanied me from Tiekan Temple to here in service of your duties.  Very well. Let your records henceforth be known as Zheng Cheng Lu(正承錄) (Chronicles of the Rightful Inheritance).
-**Chronicler:** It will be done, my lord.
+**Kronikarz:** It will be done, my lord.
 **Jia Baoyu:** Your insolence is forgiven, for it was in service of Hongyuan; yet, I find myself growing curious of its contents.
 **Jia Baoyu:** Bring it before me. I will not ask you to correct it.
-**Chronicler:** ... Yes, my lord.
-**Ishmael** (*The Hierarch of Hongyuan*): ... Big brother Baoyu?
+**Kronikarz:** ... Yes, my lord.
+**Ishmael** (*Głowa rodu Hongyuan*): ... Big brother Baoyu?
 **Ishmael:** How... lucky I am... To see the precious jade of... Daguanyuan the moment I woke...
 **Jia Baoyu** (*???*): …
 **Jia Baoyu:** The worm has tarnished my little sister's tongue and spirit both.
@@ -602,34 +602,34 @@ It transpired within the hour of Baoyu, of the Jia family's name, departing for 
 *That was 23 hours after the commencement of the Family Hierarch Ascension, by the count of both sun and moon.*
 **Jia Baoyu:** I'm glad we were able to finish the job before they were fully assimilated.
 **Jia Baoyu:** Retrieve the Xianhuang Worm, dissect it down to its every tissue, and please extract everything it's got to offer. Do whatever you need to do to get the job done—I won't ask any questions.
-**Faust** (*Heishou Pack - Mao Branch Adept*): Your wish is my command.
+**Faust** (*Wataha Heishou - Przodownik Gałęzi Mao*): Your wish is my command.
 **Faust:** Yet, my lord...
 **Faust:** ... what of those within?
 Those who have done a great deal of service to Hongyuan shall learn the secrets of immortality and gain the right to ascend to a higher plane of existence.
 So sang the song of the revered Xianren, known well to the denizens of Daguanyuan.
 Yet none of them could have foreseen the terrible, twisted, bizarre truth that awaited within the walls of Tiekan Temple.
-**Elder in a Jar:** L-little Baoyu...! What is the meaning of this?! How could you, of all people?!
+**Starszy w Słoju:** L-little Baoyu...! What is the meaning of this?! How could you, of all people?!
 Grotesque figures, their forms mutated beyond recognition, sit amidst earth riddled with human remains, testimony to their predilection for cannibalism.
 The vision before this chronicler was much like a congregation of malevolent ghosts and ghouls(魑魅魍魎), physical manifestations of the supernatural, strength, chaos, and spirits(怪力亂神).
 **Jia Baoyu:** Ha, ha ha. That's a good one, grandpa.
 **Jia Baoyu:** "Of all people"? ... Really, who else did you expect?
-**Elder in Monk Robes:** Not even a stray bitch roaming the streets would have the audacity to show such disrespect against those who raised it! Thankless rat, that's what you are! How dare—!
-**Elder in a Machine:** How dare you brandish such crude steel at Tiekan Temple, the heart of Hongyuan's history! Mark my words; your transgressions shall beget severe consequences!
+**Starszy w Mnisiej Szacie:** Not even a stray bitch roaming the streets would have the audacity to show such disrespect against those who raised it! Thankless rat, that's what you are! How dare—!
+**Starszy w Maszynie:** How dare you brandish such crude steel at Tiekan Temple, the heart of Hongyuan's history! Mark my words; your transgressions shall beget severe consequences!
 The Xianren, an elder of the Xue family, casts vulgar curses toward Jia Baoyu.
 Yet, without even a scant trace of wrath, he replies placidly—
 **Jia Baoyu:** A misunderstanding, perhaps born out of my steady adherence to the path. This is untrue.
 **Jia Baoyu:** No, I did not let their vulgarities linger overlong in my heart. Yet... the hollow eye-socket ached still.
-**Chronicler:** …
+**Kronikarz:** …
 **Jia Baoyu:** Cease. You needn't rise. Records often fail to speak the truth, even when honesty has guided the brush.
 Then, the new master of Hongyuan shut his eye, deep in thought.
 He rubbed his chin contemplatively, then spoke again only after enough time to imbibe a cup of tea had passed.
 **Jia Baoyu:** You there, kowtowing one, with your head buried between your hands—speak. Regale us with the tale of the Kong family, and how they came to be annihilated.
-**Fearful Employee** (*H Corp. Board Member*): T-the Kong family has, in their greed, violated the laws of Hongyuan...
-**Fearful Employee:** ... and for that, they were annihilated... my lord.
+**Drżący pracownik** (*Członek zarządu H Corp.*): T-the Kong family has, in their greed, violated the laws of Hongyuan...
+**Drżący pracownik:** ... and for that, they were annihilated... my lord.
 **Jia Baoyu:** Hmmh. See how he is made a liar, though earnestly he read from the records?
 **Jia Baoyu:** Yet, returning the Kongs' honor shan't be of any benefit to Hongyuan just yet.
 **Jia Baoyu:** Let us continue this perusal.
-**Elder in a Machine:** How dare you defy our will, the will of Hongyuan's venerable ancestors... Have you no shame, have you not enjoyed the precious blessings we have bestowed upon—
+**Starszy w Maszynie:** How dare you defy our will, the will of Hongyuan's venerable ancestors... Have you no shame, have you not enjoyed the precious blessings we have bestowed upon—
 **Jia Baoyu:** Oh... Is that what you call those things you granted me in your endeavor to sate your puerile need for entertainment? "Blessings"?
 **Jia Baoyu:** I was made to witness the ruin that destroyed the Kong family, all for the sake of the Xianren's entertainment.
 **Jia Baoyu:** Black-feathered cuckoos pecking humans apart, seizing their nests, forcing their eggs inside... and newborns, tearing their way out to the world through their stomachs, and... and the people... ha... ha ha!
@@ -638,38 +638,38 @@ He rubbed his chin contemplatively, then spoke again only after enough time to i
 **Jia Baoyu:** No, no.
 **Jia Baoyu:** It was simple, unbearable disgust. Knowing that the old and odious worms, the ailing vermin of Hongyuan, lurked behind the eye, how their voracious jaws coveted my emotions... I had to remove it, lest I vomited.
 **Jia Baoyu:** They weren't *blessings*. All you've given me is a curse.
-**Elder in a Jar:** D-dear child, only time stands between you and understanding the joy of that entertainment... with time, you too shall know!
-**Elder in a Jar:** Do you not recall, child...? We never spared any expenses for anything you had ever sought, anything you ever desired!
+**Starszy w Słoju:** D-dear child, only time stands between you and understanding the joy of that entertainment... with time, you too shall know!
+**Starszy w Słoju:** Do you not recall, child...? We never spared any expenses for anything you had ever sought, anything you ever desired!
 **Jia Baoyu:** Oh... *that*.
 **Jia Baoyu:** I remember still. It was only after a week, a week with that eye locked in my room that you could not bear the tedium and sent someone for me.
 **Jia Baoyu:** A billion ahn did I ask for travel expenses with the jade, for I knew not by what other means I might dissuade you. And... not long after, Shi Miyin sent Devyat' Fixers to deliver all kinds of precious riches before me.
 **Jia Baoyu:** But all that gold, all that treasure you have given me were just... transactions, were they not?
 **Jia Baoyu:** You sought me to provide you with entertainment, with something to assuage the tedium of your overlong existences, and I received gold and treasures in return.
 **Jia Baoyu:** What is this, if not a mere exchange of goods and services? Our relationship, if you can call it that, was simply... business.
-**Elder in Monk Robes:** Enough! We shan't suffer your insolence any longer... what an awful brute you have become! Worry not, this foolish attempt at a rebellion shall soon come to an end. Now, with the Tiekan Temple opened, the Jialan Guards shall be here any minute!
+**Starszy w Mnisiej Szacie:** Enough! We shan't suffer your insolence any longer... what an awful brute you have become! Worry not, this foolish attempt at a rebellion shall soon come to an end. Now, with the Tiekan Temple opened, the Jialan Guards shall be here any minute!
 Jialan Guards, the protectors of the Jia family.
 Unlike the Heishou, whose loyalty changes with the hand that wields their leashes, the Jialan Guards have sworn utter loyalty to the Family Hierarch and Daguanyuan.
 Due to the nature of their publicity, many who are known for their martial strength have deigned to join the Jialan Guards...
 Thus, the Xianren seemed to be of the belief that once their full force makes their way to Tiekan Temple, they would bring a swift end to Jia Baoyu.
-**Elder in a Jar:** No matter what childish trickery you have prepared outside, Hongyuan shall—
+**Starszy w Słoju:** No matter what childish trickery you have prepared outside, Hongyuan shall—
 **Jia Baoyu:** ... The years in this claustrophobic chamber have clearly rotted your brains.
 **Jia Baoyu:** Ishmael is dead; without the next Family Hierarch to fill the seat, the ascension is null, ending the beasts' respite.
-**Elder in Monk Robes:** …!
+**Starszy w Mnisiej Szacie:** …!
 **Jia Baoyu:** I wield the leashes of every house and the beasts who were wandering without a Family Hierarch to serve.
 **Jia Baoyu:** ... The twelve beasts are all mine.
-**Elder in a Jar:** That... that cannot... Baoyu, how?! You control them all?!
-**Elder in a Machine:** N-no...! How has this come to be?! O revered Heishou-Xianren... why... why Jia Baoyu...?
+**Starszy w Słoju:** That... that cannot... Baoyu, how?! You control them all?!
+**Starszy w Maszynie:** N-no...! How has this come to be?! O revered Heishou-Xianren... why... why Jia Baoyu...?
 My lord, by "Heishou-Xianren"...
-**Chronicler:** ... might that be another name for their Adepts?
+**Kronikarz:** ... might that be another name for their Adepts?
 **Jia Baoyu:** No. Adepts may be mighty, yet they are animals of the pack still.
 **Jia Baoyu:** To wield the full might of Hongyuan, I needed the approval of the twelve Heishou-Xianren.
 **Jia Baoyu:** I would have loved nothing more than to borrow the true strength of each Branch as well, alas... they were adamant that such forces cannot be deployed unless the need was to battle forces foreign to this land.
-**Chronicler:** …
+**Kronikarz:** …
 **Faust:** Everything you have heard thus far is classified information. You will not record them.
 ... Thus spoke the Adept of Mao, and impressed upon this chronicler that he mustn't leave any record of exchanges concerning the Heishou-Xianren, and the negotiations that were had with those of whose existence we hitherto knew nothing.
 The Adept of Mao, upon realizing that this chronicler had been making a transcript of her entire speech, drew her hand close to the hilt of her blade, doubtless contemplating the untimely departure of his head from the torso, until the new master of Hongyuan laughed and spoke thusly:
 "There are no rules against records in new Hongyuan—record as you will!" said he, and permitted this record to be made.
-**Jia Baoyu** (*The Master of Twelve Beasts*): Heed me, twelve beasts.
+**Jia Baoyu** (*Pan Dwunastu Bestii*): Heed me, twelve beasts.
 **Jia Baoyu:** Plunge these parasites working against the prosperity of Hongyuan into the gutters of Avīci.
 They were availed not even a moment of respite, their existences now eternally condemned.
 Screeches tainted by hatred and drenched in suffering echoes endlessly betwixt the walls of Tiekan Temple.
@@ -707,8 +707,8 @@ The tone was low, but its reverberations were deep and bone-chilling...
 **Jia Baoyu:** The four great houses are in decline. Only bloodstains remain in the path of history Hongyuan has taken.
 **Jia Baoyu:** Thus, Hongyuan shall no longer suffer the Hierarchs.
 **Jia Baoyu:** Its master needs a name still, however... a new title.
-**Jia Baoyu** (*The Lord*): The Lord of Hongyuan.
-**Hong Lu** (*The Lord*): All shall henceforth address me as Hong Lu(紅露) (Crimson Dew), the Lord of Hongyuan.
+**Jia Baoyu** (*Władca*): The Lord of Hongyuan.
+**Hong Lu** (*Władca*): All shall henceforth address me as Hong Lu(紅露) (Crimson Dew), the Lord of Hongyuan.
 …
 …
 .
@@ -737,11 +737,11 @@ Thus, this chronicler shall rectify the name of this title, hitherto called Zhen
 
 ## P10614 — Dom Pająków: Piastun z Serdecznego Palca
 
-**Hong Lu** (*The Ring Nursefather*): Such vibrant freshness, even after an entire day outside the storage.
+**Hong Lu** (*Ojciec Serdecznego Palca*): Such vibrant freshness, even after an entire day outside the storage.
 **Hong Lu:** In a mere month, you've absorbed the finer points of this technique like a sponge—down to the microscopic subtleties only relentless obsession can hope to capture.
 A chalky-white gallery showered in even dryer, sterile light.
 Laid upon the sharp-angled machine palm was a beating, bright-red heart. Just as the child observed earlier, there was even a vibrant sheen to it, as though it was only recently removed from "storage"—or a body.
-**Faust** (*The Ring Apprentice*): Faust intends to commit your teachings in their entirety to Faust, down to the smallest marginalia.
+**Faust** (*Uczennica Serdecznego Palca*): Faust intends to commit your teachings in their entirety to Faust, down to the smallest marginalia.
 **Faust:** Because Faust is a genius.
 **Hong Lu:** You may succeed yet indeed. Many Students have I cultivated under my tutelage, but I have not seen anyone master the arts as quickly as Faust does... not since *that* child.
 **Hong Lu:** I have no more heart-sculpting lessons to give. Starting tomorrow, we will shift our focus to the details.
@@ -802,7 +802,7 @@ The child gave a faint smile, then began descending the spiral staircase alongsi
 It was, indeed, no false alarm.
 A squad of people, all dressed in bright blue gear, was wandering through the gallery of art installations.
 Though it was quite a spacious hall, they were threading their way between the sculptures with extra caution...
-**???** (*Uninvited Guest?*): Has this location ever been recorded before? By the looks of it, we've just walked into one of The Ring's galleries.
+**???** (*Nieproszony gość?*): Has this location ever been recorded before? By the looks of it, we've just walked into one of The Ring's galleries.
 **???:** No, I think we might've stepped wrong somewhere along the way. ... This might be the first time this location's been observed.
 ... and from the tense anxiety tinting their voices as they talked to each other, it was clear that they had stumbled in here by accident.
 **???:** Hey, who knows... Might be one of those places where no one survived to deliver the report—
@@ -858,29 +858,29 @@ He had faith that one day, someone will arrive with due recognition.
 
 ## P10615 — Łowca zbiegów S Corp.
 
-**Levelheaded Resident** (*District 19*): *pant* *pant* It's just up ahead, young man. Soon, we shall find ourselves past the border of the T Corp. Backstreets...
-**Youthful Resident** (*District 19*): What... *pant* What happened to everyone else?
-**Levelheaded Resident:** All snared by the Ch'unokkuns... those vile wretches...
-**Young Resident** (*District 19*): S-sir, behind you! Look behind you!
-**Levelheaded Resident:** Gah...!
-**Hong Lu** (*Ch'unokkun*): Gotcha.
+**Opanowany mieszkaniec** (*Dystrykt 19*): *pant* *pant* It's just up ahead, young man. Soon, we shall find ourselves past the border of the T Corp. Backstreets...
+**Młodziutki mieszkaniec** (*Dystrykt 19*): What... *pant* What happened to everyone else?
+**Opanowany mieszkaniec:** All snared by the Ch'unokkuns... those vile wretches...
+**Młodziutki mieszkaniec:** S-sir, behind you! Look behind you!
+**Opanowany mieszkaniec:** Gah...!
+**Hong Lu** (*Łowca zbiegów*): Gotcha.
 It is well into the late hours of the night, only a few minutes after the Night of the Backstreets has passed.
 The child, hot on the heels of the two residents who had chosen to use that precarious hour as cover to flee S Corp., threw a heavy lasso at one of them.
 The lasso was made from ropes called *Ohra*, or Scarlet Bonds.
 The fugitive fell to the ground helplessly, and was soon dragged before the child.
-**Youthful Resident:** No!
-**Levelheaded Resident:** Forget about me and flee! *Go!*
+**Młodziutki mieszkaniec:** No!
+**Opanowany mieszkaniec:** Forget about me and flee! *Go!*
 The fugitive shouted in a desperate attempt to at least get the boy out of there, but...
 ... the child was a Ch'unokkun, and Ch'unokkuns *never* hunt alone.
 Unlike the Royal Censors, who act under royal decree, Ch'unokkuns are Fixers, each serving their own interests.
 And when the hunt begins, they form packs with those among their ranks who stand to gain from the same pursuit.
 **Hong Lu:** Can I trust you to handle the kid?
-**Colleague** (*Ch'unokkun*): Of course.
+**Kolega** (*Łowca zbiegów*): Of course.
 **Hong Lu:** .......
-**Levelheaded Resident:** ... I thought we had lost you in the maze of alleys. I commend your tenacity, for what it's worth.
+**Opanowany mieszkaniec:** ... I thought we had lost you in the maze of alleys. I commend your tenacity, for what it's worth.
 **Hong Lu:** Hehe, I hate to break it to you, but these parts are a common escape route for you fugitives~
 **Hong Lu:** So thanks to you, I can navigate this entire network of alleys with my eyes closed!
-**Levelheaded Resident:** ... And you're proud of that?
+**Opanowany mieszkaniec:** ... And you're proud of that?
 **Hong Lu:** Proud? No, it's got nothing to do with pride—I've just been here enough times that I know it like the back of my hand.
 Those seeking a way out of S Corp. didn't have that many options, which made their routes rather predictable.
 They would often make for the borders between Districts, where their hunters know they are likely to turn up...
@@ -888,10 +888,10 @@ In the cover of dark alleyways, the narrow spaces between collapsed walls, and w
 There was no mistaking it: the fugitives fleeing their homeland already knew that these were the places the Ch'unokkun were keen to look.
 But it wasn't like they had any alternatives.
 There weren't any other places to go, anyway.
-**Levelheaded Resident:** ... I've already given up any hope of seeing S Corp. change for the better.
-**Levelheaded Resident:** I've given up. I no longer care about its current state of affairs—all we want is to put this place behind us and never look back, yet you still pursue us with such doggedness... Why...?
+**Opanowany mieszkaniec:** ... I've already given up any hope of seeing S Corp. change for the better.
+**Opanowany mieszkaniec:** I've given up. I no longer care about its current state of affairs—all we want is to put this place behind us and never look back, yet you still pursue us with such doggedness... Why...?
 **Hong Lu:** Because it pays to bring you in. And who knows, maybe I'll land a big fish and climb my way up the ladder.
-**Levelheaded Resident:** .......
+**Opanowany mieszkaniec:** .......
 **Hong Lu:** There's something I've been wondering for a while, actually.
 **Hong Lu:** Why does your kind flee? Do you actually expect something to change? There's nothing for you in the other Districts.
 **Hong Lu:** You think your life'll improve once you make it to a different Wing? The Wings are all the same. There's nothing you penniless, powerless people can do to better your lives.
@@ -899,49 +899,49 @@ Thrash and struggle from within, flee to a different Wing without, but nothing w
 Why do they flee, knowing the risk to their lives? What could possibly be motivating them?
 The child failed to understand the drive behind their desperation to flee.
 And he never will.
-**Levelheaded Resident:** ... You think we're fleeing in search of warmth and safety? In search of a home, nay, in *search* of anything?
-**Levelheaded Resident:** Wrong. We've grown... too weary to hope, too spent to expect even the faintest turn toward better days.
-**Levelheaded Resident:** We only seek to be free of this hell.
-**Levelheaded Resident:** Free of this awful hell that will reave us of our families, our neighbors, and eventually... our lives.
+**Opanowany mieszkaniec:** ... You think we're fleeing in search of warmth and safety? In search of a home, nay, in *search* of anything?
+**Opanowany mieszkaniec:** Wrong. We've grown... too weary to hope, too spent to expect even the faintest turn toward better days.
+**Opanowany mieszkaniec:** We only seek to be free of this hell.
+**Opanowany mieszkaniec:** Free of this awful hell that will reave us of our families, our neighbors, and eventually... our lives.
 **Hong Lu:** Be careful what you wish for, because you might find an even worse hell at the end of your journey.
-**Levelheaded Resident:** That may be so. A life more horrid than this may indeed await us.
-**Levelheaded Resident:** But to us, who wish for nothing save liberty, the uncertainty of tomorrow is a peril we would take with willing hearts.
+**Opanowany mieszkaniec:** That may be so. A life more horrid than this may indeed await us.
+**Opanowany mieszkaniec:** But to us, who wish for nothing save liberty, the uncertainty of tomorrow is a peril we would take with willing hearts.
 Somewhat unhappy with the resident's cryptic reply, the child stopped chatting with the captured Nobi...
 ... and the captive, too, fell quiet, eyes turned toward the direction where the Nobi boy had fled.
-**Levelheaded Resident:** .......
+**Opanowany mieszkaniec:** .......
 After an indeterminable amount of time spent in silence...
 ... the other Ch'unokkun returned, but instead of welcoming his return, the child responded with a click of his tongue...
 ... when he noticed that his pair came back empty-handed, evidently having lost the boy.
 **Hong Lu:** ... Where's the boy?
-**Colleague:** Got stopped by some new upstart Syndicate. Said I was to cough up a toll if I wanted to get past them.
+**Kolega:** Got stopped by some new upstart Syndicate. Said I was to cough up a toll if I wanted to get past them.
 **Hong Lu:** That can't be helped, I guess. We're running a business, after all—no need to incur unnecessary expenses.
 As they were preparing to return the Nobis, the child noticed something that soured his mood. It was the look on the captured Nobi's face. A smile.
 The child frowned, puzzled by the fugitive's strange cheer. Surely he knew that his treatment would only grow harsher once he was dragged back. What could he possibly be smirking about?
 Curious, the child tugged on the Scarlet Bond tied to the fugitive, and asked:
 **Hong Lu:** ... That boy who got away, he's just a stranger to you, isn't he? He's not even your kin.
 **Hong Lu:** You do know they're going to punish you once you're taken back, right? For all that effort, all you managed was to help just one other person escape. So tell me—whatever are you smiling for?
-**Levelheaded Resident:** .......
+**Opanowany mieszkaniec:** .......
 The child's query was met with another quiet smile.
 What that smile carried...
 ... *this* child would never understand.
 
 ## P10616 — Wschodnia Sekcja 3 Stowarzyszenia Cinq
 
-**Hong Lu** (*Cinq East Section 3*): Ohh, I see, I see~
-**Interviewer** (*???*): Yeah, guess that's the way it is. Things haven't really changed much since then.
-**Interviewer:** What's more important, though, was finding new material for my next artic—whoa! Watch your head!
+**Hong Lu** (*Wschodnia Sekcja 3 Stowarzyszenia Cinq*): Ohh, I see, I see~
+**Prowadzący wywiad** (*???*): Yeah, guess that's the way it is. Things haven't really changed much since then.
+**Prowadzący wywiad:** What's more important, though, was finding new material for my next artic—whoa! Watch your head!
 **Hong Lu:** Fuhu, I appreciate your concern, but it really is unnecessary~
 **Hong Lu:** You should be watching out for yourself, actually. I sure hope a stray utensil from all the fighting going on around us doesn't come flying straight at you.
-**Interviewer:** *cough* I mentioned this in my last article, but growing up, I used to work out a lot at the Association gym, so...
+**Prowadzący wywiad:** *cough* I mentioned this in my last article, but growing up, I used to work out a lot at the Association gym, so...
 **Hong Lu:** ... Phew! That one almost got you.
-**Interviewer:** Th-thanks.
+**Prowadzący wywiad:** Th-thanks.
 It wasn't rare to see utensils, insults, and—with rare but meaningful frequency—bits and bowls of food flying across the hall in this particularly pugnacious kezhan located in the eastern part of the City.
 Amidst the chaos sat two people with a table between them, both looking quite unbothered by the perpetual chaos that surrounded them.
 On one side of the table was, an audio recorder in tow, a reporter who had once interviewed a child under the Cinq Association Eastern branch's employ.
 On the other was once again a Fixer under the same employer, though it was a different child this time.
 The two continued to chat, sipping cheap tea between each exchange.
 **Hong Lu:** Speaking of, I thought you'd already conducted an interview with a member of the Cinq East? Miss Don Quixote, I believe. Hard to forget, since she'd been shoving that particular issue of the magazine in my face until I read your article in front of her.
-**Interviewer:** Oh yeah, I did. Um, the article actually did much better than any of us could have expected, and... well, I'm sure you know what followed, haha.
+**Prowadzący wywiad:** Oh yeah, I did. Um, the article actually did much better than any of us could have expected, and... well, I'm sure you know what followed, haha.
 **Hong Lu:** Aha... They wanted you to do a follow-up story because of its popularity.
 With a deep sigh and a shake of the head, the interviewer raised her arms in a gesture of exasperation before taking a long sip from her teacup.
 She'd already written a story about this branch in her last article—made it a special feature, even. Everything she thought people might want to know about the Cinq East, she'd crammed into the feature page. But instructions from the higher-ups being what they are, her job today wasn't to write a journalistic masterpiece, but to squeeze this subject dry for anything that could be even remotely interesting to the readers.
@@ -949,53 +949,53 @@ Now she was mulling over one miserable question: where should she even begin? Th
 **Hong Lu:** Hmm... That must be troublesome.
 **Hong Lu:** Well, I've an idea, then.
 The child didn't appear offended, however. He smiled gently as though he had expected the interviewer's dilemma, and reached into his belongings—and produced a magazine issue.
-**Interviewer:** Ah! That's our magazine!
+**Prowadzący wywiad:** Ah! That's our magazine!
 **Hong Lu:** I just thought it was only polite to get an idea of the person who'll be interviewing me.
-**Interviewer:** That's very considerate of you...
+**Prowadzący wywiad:** That's very considerate of you...
 **Hong Lu:** It's... this page here, right? "The Cinq as the Cultural Lodestone: A Journey Through the East and the West."
-**Interviewer:** ... You know, I never thought about it, but it's a little more embarrassing than I thought it'd be to have someone read my title out loud.
+**Prowadzący wywiad:** ... You know, I never thought about it, but it's a little more embarrassing than I thought it'd be to have someone read my title out loud.
 **Hong Lu:** Your article really went in-depth about us, but... some of these might not be entirely correct.
-**Interviewer:** Really?! Oh, that's not good. We're gonna have to print a retraction—
+**Prowadzący wywiad:** Really?! Oh, that's not good. We're gonna have to print a retraction—
 **Hong Lu:** Oh, no, it's not like that. Just parts that might seem like a bit of a generalization about my Section and colleagues.
 **Hong Lu:** Maybe elaborating on some of those finer points could enrich the article as a whole *and* satisfy your readers at the same time?
 The interviewer barely managed to hold her arms back from propelling forward and vigorously shaking the child's hand.
 The circumstances of her journalistic career may indeed be dire today, but her pride as a reporter simply would not allow her to rely so shamelessly upon the very interviewee she had come to interview.
-**Interviewer:** I know this is kind of out of the blue, but... have you ever considered working in journalism? Some way down the line, if you ever want to retire from Association work, we'd be happy to have you.
-**Interviewer:** I've... I've got to admit, you certainly have the talent, haha...
+**Prowadzący wywiad:** I know this is kind of out of the blue, but... have you ever considered working in journalism? Some way down the line, if you ever want to retire from Association work, we'd be happy to have you.
+**Prowadzący wywiad:** I've... I've got to admit, you certainly have the talent, haha...
 **Hong Lu:** Fuhu, I don't know. Maybe. Who knows what the future holds?
-**Interviewer:** Hey, I'm gonna hold you to that "maybe," when that future comes, okay?
+**Prowadzący wywiad:** Hey, I'm gonna hold you to that "maybe," when that future comes, okay?
 Laughing off her half-joking, half-serious recruitment effort, she hit the record button on her device.
-**Interviewer:** Okay, then. Let's start from the parts you thought weren't entirely correct.
+**Prowadzący wywiad:** Okay, then. Let's start from the parts you thought weren't entirely correct.
 **Hong Lu:** Sure thing~ Let's see...
 **Hong Lu:** So, about the part where you wrote "Cinq Fixers, the Battle Fiends: Blood Boiling, Body Itching to Duel at the Sight of Violence!"... It kind of leaves a lot of room for misunderstanding, doesn't it~?
-**Interviewer:** Oh! That's, uhm. The editor's office asked me to give them something eye-catching as the subheading...
-**Interviewer:** If you read a little further, you can see that I also wrote something about how the Cinq Fixers have the, the soul of the East, burning with the flame of justice... Quenched only by its enactment and so and so...!
+**Prowadzący wywiad:** Oh! That's, uhm. The editor's office asked me to give them something eye-catching as the subheading...
+**Prowadzący wywiad:** If you read a little further, you can see that I also wrote something about how the Cinq Fixers have the, the soul of the East, burning with the flame of justice... Quenched only by its enactment and so and so...!
 **Hong Lu:** Ohh~ Of course, I've read that part, too.
 **Hong Lu:** But I'd like to clarify that the "burning with the flame of justice" part is... uniquely applicable to Miss Don Quixote.
-**Interviewer:** Ah.
+**Prowadzący wywiad:** Ah.
 **Hong Lu:** Let's see... Oh, here it is. "At the end of each duel, a Cinq Fixer must raise their right arm and strike a victorious pose..."
-**Interviewer:** I'm gonna go out on a limb and guess that's another thing uniquely applicable to—
+**Prowadzący wywiad:** I'm gonna go out on a limb and guess that's another thing uniquely applicable to—
 **Hong Lu:** Mmhmm~
-**Interviewer:** Ah.
+**Prowadzący wywiad:** Ah.
 **Hong Lu:** Of course, it's basic dueling etiquette to state your name and affiliation at the beginning of each match. That one's universally applicable.
 Scratch, scritch.
 As the minutes crawled by, more and more strikethroughs began filling the poor reporter's notebook.
 Yes, the reporter had suspected that some of Don Quixote's claims might have been a tad exaggerated, given her uncannily overenthusiastic demeanor. But it was also true that the Fixer had showcased a duel nothing short of spectacular, and answered every interview question with unwavering confidence...
 The reporter pressed the tip of her pen into her furrowed brow. Quite the understandable reaction, as she'd just realized that a good chunk of the answers her past interviewee had given were, in fact, mere exaggerations. She pressed down the urge to sigh in frustration—she was a professional, after all, and couldn't be seen getting emotional in the presence of an interviewee.
-**Interviewer:** I'm getting a feeling that this won't be a follow-up story so much as an entire special feature for a public apology...
+**Prowadzący wywiad:** I'm getting a feeling that this won't be a follow-up story so much as an entire special feature for a public apology...
 **Hong Lu:** Oh, but technically, you didn't write any lies in your story~
 **Hong Lu:** You need only add one sentence to the bottom of your article: "Disclaimer: Some details may apply only to Miss Don Quixote." There, problem solved!
-**Interviewer:** ... Thank you. I'll make sure to do that.
+**Prowadzący wywiad:** ... Thank you. I'll make sure to do that.
 **Hong Lu:** Um, and regarding the part about our fees...
 **Hong Lu:** Don Quixote charges twice the usual rate for emergency contracts, doesn't she?
-**Interviewer:** Oh, come on... She's got her own rules about fees, too? I mean, passion for justice notwithstanding, she seemed really strict about "matters of coin." I took that as proof of her professionalism, separating business from personal conviction...
+**Prowadzący wywiad:** Oh, come on... She's got her own rules about fees, too? I mean, passion for justice notwithstanding, she seemed really strict about "matters of coin." I took that as proof of her professionalism, separating business from personal conviction...
 **Hong Lu:** It puts us in a rather difficult position when she...
-**Interviewer:** Wait, don't tell me she's been embezzling contract fees with nonexistent surcharges...?
+**Prowadzący wywiad:** Wait, don't tell me she's been embezzling contract fees with nonexistent surcharges...?
 **Hong Lu:** ... charges the clients so little.
-**Interviewer:** Oh.
+**Prowadzący wywiad:** Oh.
 **Hong Lu:** Sometimes, she even handles contracts free of charge just because she feels sorry for the client... And as the stand-in accountant, I'm the one who has to deal with that~
 **Hong Lu:** Ever since your story came out, we've been receiving multiple complaints about overcharging, so... I'd really appreciate it if you could, um, clear that up!
-**Interviewer:** I'm so sorry about that. I'll amend that part and have the new article published ASAP.
+**Prowadzący wywiad:** I'm so sorry about that. I'll amend that part and have the new article published ASAP.
 **Hong Lu:** Fuhu... There's no need to apologize!
 The child raised his teacup without a care in the world, then tipped it back and drained it in one easy gulp.
 Then he said:
@@ -1003,33 +1003,33 @@ Then he said:
 And rose from his seat in a graceful motion.
 **Hong Lu:** All right, that's quite enough~
 **???:** Gah...!
-**Interviewer:** Huh...? You had a contract here?
+**Prowadzący wywiad:** Huh...? You had a contract here?
 **Hong Lu:** Yup~ Look over there. Do you see that person signaling to me with his palm?
 **Hong Lu:** For clients who find it difficult to state their requests verbally, Cinq Association's East Section also accepts contracts via hand signals.
-**Interviewer:** Oh! This'll be an interesting bit of trivia to add to the article. It could prove useful to quite a lot of readers!
+**Prowadzący wywiad:** Oh! This'll be an interesting bit of trivia to add to the article. It could prove useful to quite a lot of readers!
 **Hong Lu:** Please don't forget to add that hand-signal commissions incur a surcharge of 1.5 times the usual rate~
-**Interviewer:** ... Ah.
+**Prowadzący wywiad:** ... Ah.
 **???:** Y-you little... Ngh! What the hell...?! Coward, you can't just start whaling away without even stating your name and affiliation!
 **Hong Lu:** Oh, do excuse me for that. Hand-signal commissions carry an additional fee, so dueling etiquette can be dispensed with for a single clash~
 **Hong Lu:** Now that the first blow has been traded... Allow me to introduce myself. Hong Lu of Cinq East Section 3, here to act as proxy for the duel.
 **Hong Lu:** I look forward to facing you!
-**The Client** (*???*): M-my thanks to you. I'll pay whatever you ask—teach that insolent cur a lesson...!
+**Zleceniodawca** (*???*): M-my thanks to you. I'll pay whatever you ask—teach that insolent cur a lesson...!
 **Hong Lu:** Happy to receive the contract~ Rush fee is 3.7 times the base contract fee.
-**The Client:** Kgh... F-fine! I came prepared. The pamphlet did mention that rush fees are a standard surcharge.
+**Zleceniodawca:** Kgh... F-fine! I came prepared. The pamphlet did mention that rush fees are a standard surcharge.
 **Hong Lu:** What else... Right, you called upon me while I was on break, so...
 **Hong Lu:** That's an off-duty commission fee added!
-**The Client:** Th-there's more...?
+**Zleceniodawca:** Th-there's more...?
 **Hong Lu:** Mmhmm! And it just so happens, this is a Category-3 Commercial Establishment, so there's a surcharge for compensation. I mean, it's only natural, isn't it? The Cinq Association will compensate the proprietor for anything broken during the fight, and that fund has to come from the client who commissioned the duel in the first place.
-**The Client:** Ah... Aaaah...!
+**Zleceniodawca:** Ah... Aaaah...!
 **Hong Lu:** It's not as bad as it sounds. First-time clients get a 50% discount!
 **Hong Lu:** Though only up to a maximum of 10,000 Ahn, of course.
-**The Client:** Don't call it 50%, then!!
+**Zleceniodawca:** Don't call it 50%, then!!
 **???:** Kehe... Kehehe... Joke's on you for picking a fight in here...
 **???:** Hey, Master Fixer... Emptying that whoreson's pockets is good enough a comeback from me.
 **???:** I won't fight back, so just make it quick, will you?
 **Hong Lu:** Why, thank you! That'll make things so much simpler for the both of us~
 **Hong Lu:** Before we begin, please note that the client may choose to apply a rider to the contract and extend the duration of the duel. That'll, of course, subject you to an additional hour-long beating at max.
-**The Client:** I didn't know there was an option like that...
+**Zleceniodawca:** I didn't know there was an option like that...
 **Hong Lu:** Are you interested?
 This kezhan was quickly becoming a site of cutthroat bargaining with surcharges of positively staggering proportions.
 The interviewer, who had caught herself watching the spectacle unfold with her mouth agape, sat herself upright at her table and began to write.
@@ -1042,7 +1042,7 @@ As I gingerly waded through the gloom of the Public Address room, a complicated 
 The room was nothing short of creepy—eerie sounds could be heard from the depths of the stalks of each pipe and clashed together into an unnerving ambiance, and in the corner of the room, there was a small mound of... *things* that were no longer individually identifiable, with their shadows melding into one another.
 It wasn't long before I noticed a stark ray of sunshine that somehow managed to squeeze past the thickets to shine upon the room.
 Though it was only a single sliver of a ray, the light was so blinding that I had to squint to look more closely.
-**Golden Tape** (*Public Address Room*): Deee...ire... nd... to the meas...re of... des...rrrrrrre...
+**Złota Taśma** (*Radiowęzeł*): Deee...ire... nd... to the meas...re of... des...rrrrrrre...
 The figure caught in the sunlight seemed to be this floor's manager.
 Nestled under his birdcage, he was quietly watching an object that was fluttering...
 ... within the bars of his blanket.
@@ -1066,7 +1066,7 @@ The first thing I recognized was the multilayered style of the Noir fabric blank
 It seemed a shame that picking a side meant ironing out so much of what made each style of attire unique and different.
 **Dubois:** Come to think of it, I heard you'd opened the path for the Rouges...
 **Dubois:** So how come you're with Le Noir now?
-**Hong Lu** (*Le Noir Public Address Room*): The Rouges, who used to have nothing but the worn-out broadcast to cling to, have stopped lending their ears ever since their new Voice arrived.
+**Hong Lu** (*Radiowęzeł Le Noir*): The Rouges, who used to have nothing but the worn-out broadcast to cling to, have stopped lending their ears ever since their new Voice arrived.
 **Hong Lu:** On the other hand, the Noirs, frustrated by the uncertainties of the Obsidian God, now seek his Voice from me.
 **Hong Lu:** What can I say? I'm inclined to deliver the Voice to those who would listen.
 ... Yeah, that adds up. If what I'd heard down on B2F was true, then the Obsidian God has begun to speak less and less frequently to the Noirs, and it's been making them increasingly anxious.
@@ -1087,40 +1087,40 @@ A little later...
 **???:** Floor Manager, what are you wearing...?
 **Hong Lu:** It's been a while.
 Footsteps, led by a voracious hunger, broke through—and a group of Rouges entered the room.
-**Le Rouge Store Manager** (*Le Rouge*): ... I've come too late, haven't I?
+**Kierownik sklepu Le Rouge** (*Le Rouge*): ... I've come too late, haven't I?
 **Hong Lu:** I'm sorry to say, but yes.
 Hesitation and something like regret hung in the air between them. Was that how it was with old business partners who'd ended up on opposite sides?
-**Le Rouge Store Manager:** Though it is only right that we sever you here, for you have become our enemy... I cannot bring myself to disregard the seasons of contributions you have made to bring peace to us Rouges. So, I would like to make a proposal.
+**Kierownik sklepu Le Rouge:** Though it is only right that we sever you here, for you have become our enemy... I cannot bring myself to disregard the seasons of contributions you have made to bring peace to us Rouges. So, I would like to make a proposal.
 **Hong Lu:** Hm, and what proposal might that be?
-**Le Rouge Store Manager:** A new Voice is born. Naturally, we would like to deal with the tapes of the old Voice.
-**Le Rouge Store Manager:** Simply hand over the profane tapes of the old Voice, and we need not resort to violence.
+**Kierownik sklepu Le Rouge:** A new Voice is born. Naturally, we would like to deal with the tapes of the old Voice.
+**Kierownik sklepu Le Rouge:** Simply hand over the profane tapes of the old Voice, and we need not resort to violence.
 **Hong Lu:** That's a rather tall order for something you're calling an offer.
 **Hong Lu:** Don't you feel anything? It was once... the song you listened to. The song you followed.
-**Le Rouge Store Manager:** ... Please think of it as our final order.
+**Kierownik sklepu Le Rouge:** ... Please think of it as our final order.
 **Hong Lu:** .......
 The Floor Manager appeared to be absorbed in deep thought.
 Maybe he too, has a specific voice he wishes to broadcast... just as I wish to design a particular outfit.
 A twinkle passed behind his faded jade eye.
 **Hong Lu:** "Desire."
-**Le Rouge Store Manager:** ... What is this?
+**Kierownik sklepu Le Rouge:** ... What is this?
 **Hong Lu:** "Desire. And to the measure of your desire..."
 The Floor Manager muttered the broadcast I'd heard back in the Boutique du Rouge in a low voice, as though he were speaking to himself.
-**Le Rouge Store Manager:** ... Blasphemy.
+**Kierownik sklepu Le Rouge:** ... Blasphemy.
 **Hong Lu:** ... A broadcast once started cannot be stopped, no.
 **Hong Lu:** But answer my question, and I will gladly return the old Voices to you.
-**Le Rouge Store Manager:** ... *sigh*
+**Kierownik sklepu Le Rouge:** ... *sigh*
 The Rouge visitor's tentacles trembled angrily at this ambush of a quiz.
 **Hong Lu:** Do you remember the words of the last Voice to speak in today's broadcast? What came after "Desire. And to the measure of your desire..."?
 I'd heard that line before... It's from the broadcast endlessly playing at the Boutique du Rouge.
-**Le Rouge Store Manager:** "... consume all."
-**Le Rouge Store Manager:** So determined to air the molt of shame we took such pains to bury. I had not realized you were hiding such a cruel streak, Floor Manager.
+**Kierownik sklepu Le Rouge:** "... consume all."
+**Kierownik sklepu Le Rouge:** So determined to air the molt of shame we took such pains to bury. I had not realized you were hiding such a cruel streak, Floor Manager.
 The cold look that followed was far from pleasing.
-**Le Rouge Store Manager:** I would like nothing more than to wring those profane horns before devouring them whole, but...
-**Le Rouge Store Manager:** ... we have other matters to attend to first.
+**Kierownik sklepu Le Rouge:** I would like nothing more than to wring those profane horns before devouring them whole, but...
+**Kierownik sklepu Le Rouge:** ... we have other matters to attend to first.
 Just as him and his group of Rouges reached out to grab the tapes from the pipes,
 the blanket slammed down between him and his prize, a heavy, metallic clang ringing as it landed.
 **Hong Lu:** That was the wrong answer. I'm sorry, but... please go back the way you came.
-**Le Rouge Store Manager:** Floor Manager... are you implying that I'd forgotten this dark part of our history that *I* personally placed in your hands?
+**Kierownik sklepu Le Rouge:** Floor Manager... are you implying that I'd forgotten this dark part of our history that *I* personally placed in your hands?
 **Hong Lu:** Well, your memory may exist still... but I don't think you've actually *experienced* it.
 **Hong Lu:** How about you? Why don't you give it a go?
 **Hong Lu:** It's an easy question for anyone who'd been paying attention to the broadcast.
@@ -1138,7 +1138,7 @@ Though, in today's broadcast, the tape wore out before the Voice could finish—
 **Dubois:** The tape stretched out at the end, and we didn't get to hear what came next.
 Hearing my answer, the Floor Manager beamed, striking the kind of smile I hadn't seen since I'd entered this department store.
 **Hong Lu:** Bingo.
-**Le Rouge Store Manager:** Enough of this ridiculous riddle...
+**Kierownik sklepu Le Rouge:** Enough of this ridiculous riddle...
 At that, like a chorus responding, the black pipe horns of the room began to quiver violently,
 and out poured screams, frustration, laughter... the noises that had been slumbering within the Grand Magasin.
 The shrieking din ripped the Rouges to shreds before the blanket crushed them,
@@ -1178,13 +1178,13 @@ But it didn't take long before I was able to decide on what to do with it.
 | 10605 | Pracownik ekscyzji 3. klasy K Corp.: historia Hong Lu | PL |
 | 10606 | Agent porządkowy 2. poziomu W Corp.: historia Hong Lu | PL |
 | 10607 | Fikser Biura Haka: historia Hong Lu | PL |
-| 10608 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu | EN (fallback) |
-| 10609 | Jurodiwy z Dystryktu 20: historia Hong Lu | EN (fallback) |
+| 10608 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu | PL |
+| 10609 | Jurodiwy z Dystryktu 20: historia Hong Lu | PL |
 | 10610 | P10610 | PL |
-| 10611 | P10611 | EN (fallback) |
+| 10611 | P10611 | PL |
 | 10612 | P10612 | PL |
 | 10613 | P10613 | PL |
-| 10614 | P10614 | EN (fallback) |
-| 10615 | P10615 | EN (fallback) |
-| 10616 | P10616 | EN (fallback) |
+| 10614 | P10614 | PL |
+| 10615 | P10615 | PL |
+| 10616 | P10616 | PL |
 | 10617 | P10617 | PL |

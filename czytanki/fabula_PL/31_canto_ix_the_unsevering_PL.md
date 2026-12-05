@@ -8,7 +8,7 @@
 > w milczeniu patrzę na to, co zawisło nad nami:
 > pajęczą sieć utkaną z czerwonej nici.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 57 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 54 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -1931,7 +1931,7 @@ A few hours ago...
 **Moses:** ... Thanks to you, yes. Let me help you walk. Keep the pressure on the wound to staunch the bleeding.
 **Aeng-du:** Mm...! Let us fall back posthaste.
 **Kira:** Hey!! Where d'you think you're going?!!!
-**The Human Thunderbolt** (*Distortion*): …….
+**The Human Thunderbolt** (*Zniekształcenie*): …….
 **Matthias:** Ugh... clingy bastards... Looks like they'll keep comin' till I kill that sparkly bastard.
 **Matthias:** Tch... Princess! Go on ahead and chase 'em down!
 **Kira:** Rad! For real? Can I really finish them off?
@@ -3097,7 +3097,7 @@ Sinclair paused for a moment, then...
 **Yi Sang:** Toys are imbued with meaning only when they are played with.
 **Yi Sang:** Thus, one must come to wonder—why have they kept these untouched in their packaging, in a way that seems to hamper even the purpose of detached admiration?
 **Moses:** ... An object's purpose is often determined by its owner. As it stands now, it seems that the "purpose" is to display the goods, nothing more.
-**Old-model TV** (*The House of Spiders*): ♬Leaping across rooftops of the City♬
+**Old-model TV** (*Dom Pająków*): ♬Leaping across rooftops of the City♬
 **Old-model TV:** ♬To protect its peace and safety♬
 **Vespa:** Do you hear that?
 **Ezra:** Eh? What, the song?
@@ -5379,24 +5379,24 @@ Every time I revive the Sinners, Ryōshū, too, will exist in that moment...
 
 #### N Corp.
 
-**Nelly** (*N Corp. New League of Nine Littérateurs*): Madam Director. I have some updates to report on Limbus Company.
+**Nelly** (*Nowe Koło Dziewięciu N Corp.*): Madam Director. I have some updates to report on Limbus Company.
 **Hermann** (*N Corp.*): Do tell.
 **Nelly:** First, Limbus Company's Golden Bough grafting experiments have finally succeeded. Only five more Boughs left to be retrieved, and...
 **Hermann:** And the sapling will be planted. It won't be long now.
 **Nelly:** Next, the LCB's 11th Sinner—Sinclair's "Sign"... has completely awakened, though only for a moment.
-**Sonya** (*N Corp. New League of Nine Littérateurs*): That's interesting indeed. I thought it'd take a few more years.
+**Sonya** (*Nowe Koło Dziewięciu N Corp.*): That's interesting indeed. I thought it'd take a few more years.
 **Sonya:** Did all three strokes manifest?
 **Nelly:** The Signs aren't visible to me, so I cannot say with much certainty... But I don't believe he has. It was most likely just a... short-lived awakening.
 **Hermann:** They say an accomplished butler's resourcefulness rivals that of a Fixer in Seven Association's Section 1... The speed and accuracy of your information-gathering is indeed commendable. Anything else I should be aware of?
 **Nelly:** Yes. Lastly... Your son's royal-blood gene factor has also awakened.
-**Gubo** (*N Corp. New League of Nine Littérateurs*): The "factor," huh... Does that mean your son has finally unwrapped what you gave him?
+**Gubo** (*Nowe Koło Dziewięciu N Corp.*): The "factor," huh... Does that mean your son has finally unwrapped what you gave him?
 **Hermann:** No.
 **Hermann:** The Roach Emperor is but another layer of wrappings, if a bit fancier than the others.
 **Hermann:** He has yet to unwrap the valuable, precious gift I've given him.
 **Hermann:** But it may not be long now. The real surprise gift will begin from the mistletoe that will bud from the sapling.
-**Aseah** (*N Corp. New League of Nine Littérateurs*): By the way, where's the captain? I haven't seen her around since H Corp.
+**Aseah** (*Nowe Koło Dziewięciu N Corp.*): By the way, where's the captain? I haven't seen her around since H Corp.
 **Nelly:** Ah, she should be whetting her harpoon for the Whale-hunting. She asked to call her and her crew only once the hunt begins.
-**Jia Huan** (*N Corp. New League of Nine Littérateurs*): Hah... How long will we be stuck in this pure-white building?
+**Jia Huan** (*Nowe Koło Dziewięciu N Corp.*): Hah... How long will we be stuck in this pure-white building?
 **Hermann:** ... For now, we will focus on restoring the Xianhuang Worm and interpreting its interactions in this place. Although circumstances might change fast once the upcoming N Corp. board meeting concludes.
 **Hermann:** Speaking of, Sonya... Have you looked into what I asked?
 **Sonya:** Yes, the infiltrator agents reported back just yesterday. Heinrich Kromer and Jacob—both are confirmed to attend the board meeting.

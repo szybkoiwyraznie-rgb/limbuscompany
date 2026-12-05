@@ -2,7 +2,7 @@
 
 *rok 985-02 · ?? · ??*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 15 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 12 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -540,7 +540,7 @@ In that case...
 As soon as I call out to the Sinners, their voices come through Hohenheim's radio one after another.
 **Ishmael** (*Radio*): Huh? Uh... I guess so?
 **Outis** (*Radio*): Ready for your order, Executive Manager! I, Outis, am prepared to answer your call whenever and wherever—
-**Rodya** (*Radio*): Eh?! H-hang on, I just need to finish this bite...!
+**Rodion** (*Radio*): Eh?! H-hang on, I just need to finish this bite...!
 **Dante:** Everyone to me.
 
 *— Po walce —*
@@ -904,7 +904,7 @@ The pieces clicked together, and I voiced the other memory I saw back at the Hou
 
 **Yoshihide:** Sorry... it hurt a lot, didn't it?
 **Yoshihide:** I... I should've finished my homework faster.
-**Saru** (*The House of Spiders*): *whine*
+**Saru** (*Dom Pająków*): *whine*
 **Yoshihide:** Why isn't she getting any better...? I gave her lots to eat...
 **Yoshihide:** Oh, I know! Wanna go for walkies? You love walkies, don't you, Saru?
 **Saru:** *bark*
@@ -1825,7 +1825,7 @@ Still, if this has anything to do with Ryōshū's memories...
 
 #### Rien's Dungeon, Past
 
-**Araya** (*The House of Spiders*): What's... up there?
+**Araya** (*Dom Pająków*): What's... up there?
 **Rien:** ... You may speak to me casually, Araya. But...
 **Rien:** ... in the presence of other Apprentices, perhaps you should find it preferable to mimic the tone of the Dihui Star.
 **Araya:** ... C'mon. It's not like I wanted to be Dihui Star. Just lemme do whatever I want while I'm here.

@@ -7,7 +7,7 @@
 > Skrywam w sobie pewną prawdę,
 > zapomnianą nawet przez tę, której dotyczy.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 64 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 58 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -167,7 +167,7 @@ Vergilius looked up just as Heathcliff asked his question.
 #### P Corp. WARP train platform
 
 So she's the one we were supposed to meet here at the station...
-**???** (*The Client*): My, my... what an honor this is, to meet the Red Gaze himself in the flesh.
+**???** (*Zleceniodawca*): My, my... what an honor this is, to meet the Red Gaze himself in the flesh.
 **Cesara:** Everyone, I am pleased to meet you all. I am Cesara, Head Manager of P Corp. Archival Department.
 **Outis:** Archival Department? So you are... bookkeepers, then?
 **Cesara:** In a manner of speaking, yes. It is a rather significant department within P Corp., regardless of how other Wings treat their own archivists.
@@ -382,9 +382,9 @@ The obnoxious guy, who was clearly way in over his head, hurried away when the g
 
 #### Backstreets of P Corp., Outside the Tent
 
-**Bloodfiend Hunter** (*Fanghunt Office*): Your... transformations... I must say, I haven't seen anything like it before.
+**Łowca Krwiopijców** (*Biuro Łowców Kłów*): Your... transformations... I must say, I haven't seen anything like it before.
 **Heathcliff:** That enough demonstration for you, you twit?
-**Bloodfiend Hunter:** ... Fine. I'll admit, you've got some skill.
+**Łowca Krwiopijców:** ... Fine. I'll admit, you've got some skill.
 **???:** Ooh, they're not half bad! We always welcome cooperation with fellow Fixers who can carry their own weight.
 **Romero:** Hey, I recognize you. I saw you guys busily chatting away back at the WARP train platform. My name's Romero, by the way.
 **Outis:** You just sat there and watched as your men were out here fighting?
@@ -1065,14 +1065,14 @@ As murmur among the Fixers begin to grow, slowly increasing in intensity, Alessi
 **Amazed Fixer** (*???*): Who... who are they? What Office are they from?
 **Murmuring Fixer** (*???*): Are they Association Fixers?
 Excitement is in the air as the Fixers attempt to guess who they are.
-**Delighted Fixer** (*Firefist Office*): ... They're all...
+**Delighted Fixer** (*Biuro Ognista Pięść*): ... They're all...
 **Delighted Fixer:** ... They're all from the Firefist Office! I recognize their outfits, they're from our Office!
 **Delighted Fixer:** Haha! I told y'all, boys! I told y'all! I told y'all that the boss ladies are going to make it!
 **Delighted Fixer:** Even if we were to fail the eradication contract, if they can make a fifteen-minute testimony and share what intel they found... we'll nab the contribution reward...
 **Alessio:** Like I said, please hold for at least ten minutes until they finish expelling—
 A Fixer ignores Alessio's warning and rushes out to greet the survivor and helps her to her feet.
 **Wzruszony Fikser:** Big sis, big sis...!
-**Survivor?** (*Firefist Office*): La.... la...
+**Survivor?** (*Biuro Ognista Pięść*): La.... la...
 **Alessio:** …….
 **Delighted Fixer:** We made it, boss! We made it... we can finally move out of that moldy semi-basement office and find a place with some sunlight.
 **Delighted Fixer:** Remember how they all scoffed at us? C'mon, let's go. Let's do some interviews, get paid, make a name for ourselves...
@@ -2769,7 +2769,7 @@ The speaker, his body one with the pillar from which the scent emanated...
 #### A Certain Castle, Past
 
 **Don Quixote** (*Father*): Sancho. I have conceived an idea most ingenious.
-**Sancho** (*Family*): Please don't.
+**Sancho** (*Rodzina*): Please don't.
 **Don Quixote:** I intend to take part in the Bloodfiend War.
 **Sancho:** You don't mean...
 **Don Quixote:** Indeed. I shall stand with the humans.
@@ -2838,16 +2838,16 @@ The speaker, his body one with the pillar from which the scent emanated...
 **Don Quixote:** Thus, now is your final chance.
 **Don Quixote:** If you do not wish to participate, if you refuse, then I will not stop you.
 **Sancho:** I refuse.
-**Balwierz** (*Family*): Has she gone mad...?
+**Balwierz** (*Rodzina*): Has she gone mad...?
 **Don Quixote:** ... W-wait, really?
 **Sancho:** I know you won't let me go anyway.
 **Sancho:** Just as a child cannot stop being an offspring of their parent, even if they wish they were.
-**Proboszcz** (*Family*): …….
+**Proboszcz** (*Rodzina*): …….
 **Proboszcz:** On that day... when the Machine Purge took place... I was already a dead man.
 **Proboszcz:** The will of the Father is the will of my own.
 **Balwierz:** I haven't had the chance to sharpen my scissors as of late. I'll enjoy this.
 **Don Quixote:** Very well. What of you, dear Dulcinea?
-**Dulcynea** (*Family*): …….
+**Dulcynea** (*Rodzina*): …….
 **Dulcynea:** Do as you will.
 **Don Quixote:** I am very glad to have my Children stand by my side.
 **Don Quixote:** Worry not, for I am the strongest there is. As you must all be well aware.
@@ -2997,7 +2997,7 @@ The entire time they bickered, I wracked my brain trying to come up with somethi
 **Sancho:** Even there, you dreamed.
 **Don Quixote:** A hollow dream... nothing more.
 **Don Quixote** (*Father*): Hark, my dearest compatriots! Art thou ready for this battle?! We shall soon strike the battlefield with our full might; speak, if aught ails thee!
-**Sancho** (*Family*): …….
+**Sancho** (*Rodzina*): …….
 **Sancho:** "Aught" ails me.
 **Don Quixote:** Ahem! O Sancho, thou art recognized! Speak thy mind!
 **Sancho:** Why are you talking like that?
@@ -3701,7 +3701,7 @@ A familiar red sign, though incomplete, briefly flickered from his forehead...
 
 **Don Quixote:** …….
 **Don Quixote** (*Father*): A human. At my mansion.
-**Genuflecting Bloodfiend** (*Family*): A-apologies, your worship. We should never have let her through, but she... she wields all kinds of fantastical weapons. She demanded to be granted audience with you, Father.
+**Genuflecting Bloodfiend** (*Rodzina*): A-apologies, your worship. We should never have let her through, but she... she wields all kinds of fantastical weapons. She demanded to be granted audience with you, Father.
 **Don Quixote:** A Bloodfiend Hunter, are you? And you've managed to break through my Children's vigilance?
 **Don Quixote:** ... I commend your skill, human. It cannot have been easy.
 **Don Quixote:** So, what is it that you seek from this audience?
@@ -3735,7 +3735,7 @@ A familiar red sign, though incomplete, briefly flickered from his forehead...
 **Bari:** Should you employ your Children to kill me...
 **Bari:** You will never learn the source of your suffering. You will remain unchanging, stagnant, steeped in your misery...
 **Bari:** ... until one day, the memory of this moment returns to you as regret.
-**Sancho** (*Family*): ... Father.
+**Sancho** (*Rodzina*): ... Father.
 **Sancho:** If you would allow me, I will quietly take care of this interloper.
 **Bari:** Grab your weapon.
 **Bari:** Answer my duel...

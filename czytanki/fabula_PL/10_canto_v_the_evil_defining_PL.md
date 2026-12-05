@@ -7,7 +7,7 @@
 > W sam środek niepojętych Fal,
 > tam, dokąd wiódł płomień czyjegoś gniewu.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 69 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 60 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -703,7 +703,7 @@ And that was more than enough for the clubbers to realize the seriousness of the
 
 **???:** Whew~ You’ve certainly made a mess out there. Tell me. Who sent ya? A rival Captain? Or are you looking to collect my head for the bounty?
 **Gregor:** Haah… So you’re the boss here?
-**Smee** (*Twinhook Pirates*): Yeah. I’m Smee, first mate of the Twinhook Pirates.
+**Smee** (*Piraci Dwóch Haków*): Yeah. I’m Smee, first mate of the Twinhook Pirates.
 **Smee:** Heard ya wanted to see me. What, want an autograph?
 **Meursault:** We were last informed that you were the second-in-command.
 **Meursault:** We seek your superior. Tell us of their whereabouts.
@@ -726,7 +726,7 @@ And that was more than enough for the clubbers to realize the seriousness of the
 
 *— Po walce —*
 
-**Smee** (*Twinhook Pirates*): W-wait! You better stay away! Lay a finger on me, and you'll regret it!
+**Smee** (*Piraci Dwóch Haków*): W-wait! You better stay away! Lay a finger on me, and you'll regret it!
 **Smee:** You have no idea who's looking out for me.
 **Gregor:** What?
 **Smee:** It's... don't freak out now... a Big Brother. From 'the Middle'.
@@ -930,7 +930,7 @@ Rodya seemed to have noticed that I was following them all along. She signaled m
 **Pilot:** It took us a hot minute to pinpoint the location of the Lobotomy Corp. Branch housing the Golden Bough, actually...
 **Pilot:** Me and my teammates, we ran a pretty tight ship...
 **Pilot:** But the Twinhook Pirates of U Corp. Backstreets caught wind of us sniffin' around!
-**Kidnapper** (*Twinhook Pirates*): Listen 'ere lad! This be the cheapest bottle of oil in all the Great Lake, I tell ye!
+**Kidnapper** (*Piraci Dwóch Haków*): Listen 'ere lad! This be the cheapest bottle of oil in all the Great Lake, I tell ye!
 **Pilot:** What? How? That's ridiculous! Y'all are tellin' me that this Whale oil of dubious origin is worth HOW much?!
 **Rodion:** Wait...! Yeah, no wonder! You pretty much antagonized them to their faces!
 **Pilot:** Okay, in my defense, those fellers was about to rob us blind!
@@ -948,7 +948,7 @@ Rodya seemed to have noticed that I was following them all along. She signaled m
 **Gregor:** So those pirates followed you guys there, huh...
 **Pilot:** Team Leader Haru assured us that nothing was out of the ordinary and that these uh, interruptions by opposin' parties happened all the time.
 **Pilot:** But...
-**Smee** (*Twinhook Pirates*): So... I don't really care what you're doing all the way out here on this creepy ship, but...
+**Smee** (*Piraci Dwóch Haków*): So... I don't really care what you're doing all the way out here on this creepy ship, but...
 **Smee:** This gentleman here was rather curious about what business you guys were up to. So I tagged along. No objections, hmm?
 Pilot's face turned pale with fear for the first time since he started recounting this story.
 **Pilot:** ... That's when I heard the weapon slip outta our Team Leader's hand and onto the ground.
@@ -981,8 +981,8 @@ Pilot's face turned pale with fear for the first time since he started recountin
 **Rodion:** ... They all called him 'the Big Brother'? Did you hear that right? I guess there really was a big fish looking out for the pirates...
 **Pilot:** Yes ma'am. Loud and clear. They called him 'Big Brother'.
 **Ryōshū:** Keh... Kehehe... Hah! I wonder how those fools are doing nowadays.
-**Big Brother** (*The Middle*): Take only the high-value hostages. We're leaving. Now.
-**Big Brother:** That right there is one of the Five Calamities. We have to book it before that thing gets here. We're all dead meat if we don't.
+**Starszy Brat** (*Środkowy Palec*): Take only the high-value hostages. We're leaving. Now.
+**Starszy Brat:** That right there is one of the Five Calamities. We have to book it before that thing gets here. We're all dead meat if we don't.
 **Pilot:** One last thing I remember... is our Team Leader.
 **Pilot:** Right before I lost consciousness... The Team Leader, she...
 **Pilot:** Stuck her employee card badge to my chest when the pirates weren't looking...
@@ -1177,29 +1177,29 @@ I was wondering if all the times I've spent thinking, hoping, and contemplating 
 
 #### The Twinhook Pirate Ship
 
-**Panicked Pirate** (*Twinhook Pirates*): Ye crafty bastards, we were going to board yer ship first...!
+**Spanikowany pirat** (*Piraci Dwóch Haków*): Ye crafty bastards, we were going to board yer ship first...!
 **Rodion:** We've got places to be, things to do~ Okay~?
 **Heathcliff:** Now, answer my question. Lie or flap your gums meaninglessly, and I'll tear the lips off your mugs.
 **Heathcliff:** Speak. Who sent you plonkers after us?
-**Panicked Pirate:** We can't let someone who dared to lay a finger on our first mate leave in one piece.
-**Panicked Pirate:** Yer very breath brings shame to our Syndicate! By Captain Hook's orders, ye won't leave here alive!
+**Spanikowany pirat:** We can't let someone who dared to lay a finger on our first mate leave in one piece.
+**Spanikowany pirat:** Yer very breath brings shame to our Syndicate! By Captain Hook's orders, ye won't leave here alive!
 **Heathcliff:** Heh, ain't that bloody marvelous. I like seeing a good camaraderie.
 **Heathcliff:** ... So what'd I say about flapping your gums meaninglessly?
-**Panicked Pirate:** Khaha! Think yer threats'll rattle us? We're no tenderfoots, ye stupid sons of bachelors!
+**Spanikowany pirat:** Khaha! Think yer threats'll rattle us? We're no tenderfoots, ye stupid sons of bachelors!
 **Rodion:** What a clingy bunch... We spared their first mate's life, and this is the thanks we get?
 **Sinclair:** You think this is what Smee meant? That we'll regret it if we...
 **Ishmael:** No.
 **Ishmael:** Your juvenile whining... That's not from shame.
-**Panicked Pirate:** Huh?
+**Spanikowany pirat:** Huh?
 **Ishmael:** When all of your mates lay dead, consumed, manipulated and led into a meat grinder by a collective insanity of a madwoman... when you are left in that endless void where the only sound is the beating of your heart...
-**Panicked Pirate:** W-wait...
+**Spanikowany pirat:** W-wait...
 **Ishmael:** And when you realize that... your heart continues to beat because it's still desperately, pathetically clinging onto life, despite all that...
 **Ishmael:** That's... When you'll feel true shame.
-**Panicked Pirate:** Wait, wait. Looking at the sorry state of yer boat, I can hazard ye have no clue what yer doin' out here...
-**Panicked Pirate:** Spare me and I'll tell ye what ye need to know. I'll even put in a good word to the bossman for ye.
-**Panicked Pirate:** Nothing to lose here eh, lass? You won't have anyone to put in a good... word!... If you kill me.
+**Spanikowany pirat:** Wait, wait. Looking at the sorry state of yer boat, I can hazard ye have no clue what yer doin' out here...
+**Spanikowany pirat:** Spare me and I'll tell ye what ye need to know. I'll even put in a good word to the bossman for ye.
+**Spanikowany pirat:** Nothing to lose here eh, lass? You won't have anyone to put in a good... word!... If you kill me.
 **Ishmael:** ......
-**Panicked Pirate:** Haha...! Am I getting through to ye? Spare me, and ye just might sail out of this Lake with yer—
+**Spanikowany pirat:** Haha...! Am I getting through to ye? Spare me, and ye just might sail out of this Lake with yer—
 **Ishmael:** ... Haah. I'm tired of listening to these inane, meaningless pleas.
 **Ishmael:** That was the last one, right? Let's go back to our ship.
 The ship was still as death. Its sails fluttered a forlorn dance in the winds.
@@ -2143,7 +2143,7 @@ Ryoshu parried a few harpoons away with the back of her sword, but there were si
 **Ishmael:** That's... not what the Pirates use harpoons for.
 **Dante:** …….
 **Dante:** So that's how...
-**Jolly Pirate** (*Twinhook Pirates*): Ha ha, now ye know why they call us the Twinhooks!
+**Jolly Pirate** (*Piraci Dwóch Haków*): Ha ha, now ye know why they call us the Twinhooks!
 **Jolly Pirate:** Are ye ready, kids? Who wants to ride the harpoon?!
 
 ### Etap 5-32 · Starszy Brat
@@ -2181,67 +2181,67 @@ Rodya rarely ever showed this much fear and anxiety.
 **Ryōshū:** Time for my one last cig. This is a good day to die, isn't it?
 **Dante:** ... Ryōshū, even you...?
 **Yi Sang:** ... If a trial must be weathered, we will weather it with dignity and tenacity, Dante.
-**Big Brother** (*The Middle*): All right. How was the warmup?
-**Little Brother** (*The Middle*): Big Bro's givin' y'all time for a warmup! Appreciate it!
+**Starszy Brat** (*Środkowy Palec*): All right. How was the warmup?
+**Młodszy Brat** (*Środkowy Palec*): Big Bro's givin' y'all time for a warmup! Appreciate it!
 **Dante:** He's wearing Sunglasses? In this gloomy weather...?
 **Outis:** All hands. Prepare for battle.
 **Outis:** Executive Manager, this battle... this foe... will not be like any other we have encountered before. Under such dire circumstances, ensuring the safety of the commanding officer has to be our primary objective.
 **Outis:** Please, find a safe place to hide. Make sure to stay out of his sight...
-**Big Brother:** Boring. Didn't think you would take this long for a warm-up.
+**Starszy Brat:** Boring. Didn't think you would take this long for a warm-up.
 **Outis:** Let us negotiate! If you're seeking to negotiate... we're more than ready to listen.
 **Don Quixote:** Negotiate with a villain such as he...? How...
 **Gregor:** Well, looks like we're the ones begging for our lives now...
 **Rodion:** I-I didn't think that a Big Brother of the Middle would be here, in person...
-**Big Brother:** Yeah. But I am.
-**Big Brother:** So... In all those years I've spent as a part of the Middle...
-**Big Brother:** I had this ONE iron rule that I never broke.
-**Big Brother:** ... Until today, that is.
-**Big Brother:** Your raid of my personal safe has forced my hand!
-**Little Brother:** Hot damn... Unbelievable! What awful mind thinks of doin' something so heinous...?
+**Starszy Brat:** Yeah. But I am.
+**Starszy Brat:** So... In all those years I've spent as a part of the Middle...
+**Starszy Brat:** I had this ONE iron rule that I never broke.
+**Starszy Brat:** ... Until today, that is.
+**Starszy Brat:** Your raid of my personal safe has forced my hand!
+**Młodszy Brat:** Hot damn... Unbelievable! What awful mind thinks of doin' something so heinous...?
 **Heathcliff:** ... What? Ain't this about what happened back at the Twinhooks' club?
 A bulky, ancient book hung from his waist, secured in place by thick chains. He lifted it with his hand.
-**Big Brother:** So here on this day, I declare your sins, o guilty ones.
-**Big Brother:** Your unforgivable sins...!
+**Starszy Brat:** So here on this day, I declare your sins, o guilty ones.
+**Starszy Brat:** Your unforgivable sins...!
 **Rodion:** Look, we had a little kerfuffle with Ms. Smee, but...
 **Yi Sang:** ... Your subordinate, she... remains safe and unharmed.
 **Gregor:** W-wait, no! Stop—
-**Big Brother:** ......
-**Big Brother:** Smee? Who's that?
-**Little Brother:** Oh, uh... whisper, whisper...
+**Starszy Brat:** ......
+**Starszy Brat:** Smee? Who's that?
+**Młodszy Brat:** Oh, uh... whisper, whisper...
 **Dante:** ... No way. He didn't know...?
 **Yi Sang:** ... My interjection may have been unnecessary.
-**Big Brother:** Well then... uh, okay. Let's see... With that sin piled on top...
+**Starszy Brat:** Well then... uh, okay. Let's see... With that sin piled on top...
 The Big Brother began flipping through the pages, taking time to wet his fingers...
 **Ryōshū:** That's 'The Book of Vengeance'. Once your name's written on that book... F.U.B.A.R is also written into your fate. Hilarious. So hilarious that I might go mad... Ha ha.
-**Big Brother:** Listen. We live in a binary world. The world that is luscious... and the world that is bristly. Are you aware of their differences?
+**Starszy Brat:** Listen. We live in a binary world. The world that is luscious... and the world that is bristly. Are you aware of their differences?
 Silence.
 The urge to blurt out "what the hell are you talking about?" was palpable, yet it was suppressed by an unknown, incredibly patient, force.
-**Big Brother:** The luscious...
-**Big Brother:** Is what flows and wraps gently around your hand when your fingers comb through it...
-**Big Brother:** And the bristly... is what roughly stabs and pokes out between your fingers.
-**Big Brother:** Patience, perseverance, and a delicate pair of talented hands are crucial to becoming the most luscious that one can be.
+**Starszy Brat:** The luscious...
+**Starszy Brat:** Is what flows and wraps gently around your hand when your fingers comb through it...
+**Starszy Brat:** And the bristly... is what roughly stabs and pokes out between your fingers.
+**Starszy Brat:** Patience, perseverance, and a delicate pair of talented hands are crucial to becoming the most luscious that one can be.
 **Dante:** …….
-**Big Brother:** Do you understand?
-**Big Brother:** Do you understand now, the incredible amount of effort that goes into maintaining this hair in the right shape and the perfect lusciousness?
-**Big Brother:** There once was a coupon. A coupon to get the coveted personal hands-on hair care...
-**Big Brother:** ... from the director of a top-level luxury hair salon on one of the richest ports of U Corp., the Stingray Portship! Continuously, for FIVE HOURS!
-**Big Brother:** It is said that, with that coupon, anyone could enter the world of the luscious! And anyone with a coupon had the privilege of an appointment-free visit!
+**Starszy Brat:** Do you understand?
+**Starszy Brat:** Do you understand now, the incredible amount of effort that goes into maintaining this hair in the right shape and the perfect lusciousness?
+**Starszy Brat:** There once was a coupon. A coupon to get the coveted personal hands-on hair care...
+**Starszy Brat:** ... from the director of a top-level luxury hair salon on one of the richest ports of U Corp., the Stingray Portship! Continuously, for FIVE HOURS!
+**Starszy Brat:** It is said that, with that coupon, anyone could enter the world of the luscious! And anyone with a coupon had the privilege of an appointment-free visit!
 **Dante:** …….
 **Heathcliff:** Oh.
 **Dante:** So... we're being accused of taking his... coupons for a hair salon?
 **Sinclair:** So when you called him a B**ch Brother...
 **Ryōshū:** I meant that he can be a real Bitch to get rid of once you piss him off.
 **Ryōshū:** Damnit... We should've steered clear of these bastards...
-**Big Brother:** They were to be my first steps into the world of the luscious.
-**Big Brother:** Yet, the coupon thief...
-**Big Brother:** ... has left me stranded indefinitely in the world of the bristly...
-**Big Brother:** Behold. Behold the testament to your heinous sins.
+**Starszy Brat:** They were to be my first steps into the world of the luscious.
+**Starszy Brat:** Yet, the coupon thief...
+**Starszy Brat:** ... has left me stranded indefinitely in the world of the bristly...
+**Starszy Brat:** Behold. Behold the testament to your heinous sins.
 The Big Brother tossed a piece of paper before us.
 On it was... a picture.
 **Dante:** ... Heathcliff?
 **Heathcliff:** I-I didn't know the safe was his! Look! It's got colorful kitty stickers on it! You've got to be absolutely barmy to assume that it's the safe of the Middle's Big Brother, right?!
-**Big Brother:** Everyone has... different tastes, just like the numerous, colorful Lakes of the Great Lake.
-**Big Brother:** Your blatant lack of respect for diverse, differing tastes will have to be added to the Book of Vengeance as well.
+**Starszy Brat:** Everyone has... different tastes, just like the numerous, colorful Lakes of the Great Lake.
+**Starszy Brat:** Your blatant lack of respect for diverse, differing tastes will have to be added to the Book of Vengeance as well.
 **Rodion:** Someone, please shut Heath up before he adds anything more to that book...
 **Heathcliff:** Hup...
 **Dante:** Heathcliff... Did you even know who, what, or where these coupons were for?
@@ -2255,21 +2255,21 @@ On it was... a picture.
 **Meursault:** The bad news...
 **Sinclair:** ... is that we'll all be O.O.F.-ed before Heathcliff even gets the chance to use them...
 With his extended, passionate speech coming to an end, the Big Brother of the Middle and Don Quixote both wiped the tears from their eyes.
-**Big Brother:** And the price of your sins...
-**Big Brother:** Uh... Let's see. Title 8, Section 20 says...
-**Big Brother:** On row A... Line 6... Hair Salon Coupons...
+**Starszy Brat:** And the price of your sins...
+**Starszy Brat:** Uh... Let's see. Title 8, Section 20 says...
+**Starszy Brat:** On row A... Line 6... Hair Salon Coupons...
 **Dante:** That book has instructions in case someone steals their hair salon coupons?!
-**Big Brother:** Aha! I've found it.
-**Big Brother:** Complete and total extermination of all involved parties; execute the coupon thief and any and all of their affiliates. Effective immediately.
+**Starszy Brat:** Aha! I've found it.
+**Starszy Brat:** Complete and total extermination of all involved parties; execute the coupon thief and any and all of their affiliates. Effective immediately.
 **Ryōshū:** Hmph. Truly, a B.B.
-**Ricardo** (*The Middle's Big Brother*): My name's Ricardo, a Big Brother of the Middle. Let my name be the last thing you remember before you perish. Memories are important, after all.
+**Ricardo** (*Starszy Brat Środkowego Palca*): My name's Ricardo, a Big Brother of the Middle. Let my name be the last thing you remember before you perish. Memories are important, after all.
 Ryōshū threw her one last cig to the ground, smoked down to the butt...
 **Ryōshū:** Unsatisfying... I'll get a proper luxury cig next time. ... If there is a next time.
 And the Big Brother quite literally soared into the air.
 
 *— Po walce —*
 
-**Ricardo** (*The Middle's Big Brother*): You regenerate... Like nothing happened.
+**Ricardo** (*Starszy Brat Środkowego Palca*): You regenerate... Like nothing happened.
 **Ricardo:** Unlike my hairdo... Which should have received its rightful care that day... and will never recover...
 Can my clock even make a difference against someone so overwhelmingly powerful?
 My legs began to shake. Strategy, resurrections... it all seemed completely meaningless against this onslaught.
@@ -2334,7 +2334,7 @@ With every turn of the clock, with every revival, he howled with laughter and cl
 
 #### Lobotomy Corp. Drilling Ship Entrance
 
-**Ricardo** (*The Middle's Big Brother*): Good, good! You nicked my sunglasses!
+**Ricardo** (*Starszy Brat Środkowego Palca*): Good, good! You nicked my sunglasses!
 **Ricardo:** Too bad~ You'll have to try again!
 **Ishmael:** ... Damn it...!
 **Ishmael:** I... didn't face... all those Waves just to...!
@@ -2828,7 +2828,7 @@ And like a droplet in sea, we melted into the fathomless dark.
 **Ishmael:** The wounds on her skin that only I knew of... the memories of her pain... I didn't want those monsters to heartlessly rip into them, to gorge themselves with her scarred flesh.
 **Ishmael:** So, Queequeg built herself a coffin.
 **Ishmael:** Built hardily and fastened with ropes twisted and knotted with all her strength. So that her coffin would not sink no matter how precariously the ship swayed.
-**Ishmael** (*The Pequod*): Huff... Huff...
+**Ishmael** (*Pequod*): Huff... Huff...
 **Ishmael:** My hands gripping onto that very same rope tied to the coffin... were starting to peel and bleed.
 **Ishmael:** And my dearest friend's hollow coffin was the only thing keeping me afloat on that whirling Lake.
 **Ishmael:** Any... Is there anyone out there?

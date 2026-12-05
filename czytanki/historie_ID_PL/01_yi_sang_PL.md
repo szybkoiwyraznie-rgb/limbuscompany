@@ -4,20 +4,20 @@
 
 ## Południowa Sekcja 6 Stowarzyszenia Seven: historia Yi Sanga
 
-**Yi Sang** (*Seven Section 6*): Twój styl walki, jak mniemam, wywodzi się od Zwei.
-**Preoccupied Coworker** (*Seven Section 6*): …Ach, tak! W walce z panem Yi Sangiem zawsze przegrywam… więc tym razem stawiam na obronę.
+**Yi Sang** (*Sekcja 6 Stowarzyszenia Seven*): Twój styl walki, jak mniemam, wywodzi się od Zwei.
+**Zafrasowany kolega** (*Sekcja 6 Stowarzyszenia Seven*): …Ach, tak! W walce z panem Yi Sangiem zawsze przegrywam… więc tym razem stawiam na obronę.
 **Yi Sang:** Pomysł sam w sobie bez zarzutu… lecz jak zwie się broń, którą trzymasz w dłoni?
-**Preoccupied Coworker:** A, to jest rapier…
+**Zafrasowany kolega:** A, to jest rapier…
 **Yi Sang:** Ostrze tej broni jest zabójczo cienkie. Broń Zwei zaś jest gruba i masywna.
 **Yi Sang:** Dlatego obrona i kontratak przychodzą im z łatwością. Cienką klingą dokonać tego samego jest dwakroć trudniej.
-**Preoccupied Coworker:** Ach…
+**Zafrasowany kolega:** Ach…
 **Yi Sang:** Ja, na przykład, posługuję się techniką Cinq.
-**Preoccupied Coworker:** Co? Naprawdę? …A, w sumie coś w tym jest, trochę przypomina Stowarzyszenie Cinq.
+**Zafrasowany kolega:** Co? Naprawdę? …A, w sumie coś w tym jest, trochę przypomina Stowarzyszenie Cinq.
 **Yi Sang:** Zapożyczyć wystarczy podstawy. Wierna kopia cudzego stylu to styl, który zna każdy, a taki łatwo przejrzeć.
 Yi Sang wsunął miecz do pochwy i mówił dalej.
 **Yi Sang:** Nie zaniedbuj obserwacji.
 **Yi Sang:** Co jest ledwie podróbką czy odbiciem w lustrze, nigdy nie stanie się twoje. Radzę raz jeszcze przyjrzeć się innym i zgłębić podstawy.
-**Preoccupied Coworker:** D-dziękuję bardzo!
+**Zafrasowany kolega:** D-dziękuję bardzo!
 Po tych słowach zszedł z placu i wyszedł na zewnątrz.
 Czemu zarówno przypadkowi świadkowie, jak i ten, kto przed chwilą pobierał nauki, zawsze mówili “pan Yi Sang” z takim uznaniem? Zwykle właśnie dlatego.
 Sprawiał wrażenie chłodnego i oschłego, ale kiedy trzeba było, nie skąpił cennych rad.
@@ -26,9 +26,9 @@ Choć on sam, rzecz jasna, wcale się nad tym nie zastanawiał.
 
 ## Zabójca Rodu Ostrza: historia Yi Sanga
 
-**Yi Sang** (*Blade Lineage Salsu*): Chciałbym ledwie popatrzeć przez okno, lecz tu blask księżyca rozmywa się na papierze i nie sięga serca.
+**Yi Sang** (*Zabójca Rodu Ostrza*): Chciałbym ledwie popatrzeć przez okno, lecz tu blask księżyca rozmywa się na papierze i nie sięga serca.
 Yi Sang, wciąż z niezadowoleniem mrużąc oczy na okno z papieru, zdawał się nie zwracać na rozmówczynię najmniejszej uwagi.
-**Outis** (*Blade Lineage Salsu*): Sam mówiłeś, że chcesz spać w domu krytym dachówką.
+**Outis** (*Zabójca Rodu Ostrza*): Sam mówiłeś, że chcesz spać w domu krytym dachówką.
 Siorb. Odgłos picia herbaty brzmiał jak pieśń niezadowolenia.
 **Outis:** I to ty, Yi Sangu, chciałeś przenieść się na nowy teren, na południe.
 **Yi Sang:** Nie przeczę, lecz…
@@ -54,48 +54,48 @@ Prawda?
 **Yi Sang** (*Sojusz Wyzwolenia Techniki*): A zatem… to ta osoba?
 Głos Yi Sanga był dość suchy.
 Z obojętną miną i takim samym głosem patrzył z góry na kogoś, kogo przed niego przywleczono.
-**Diligent Member** (*Sojusz Wyzwolenia Techniki*): Tak. Nie wiem, czy chodziło o kradzież Enkefaliny… Ta osoba zeszła w pojedynkę aż do podziemi filii.
+**Pracowity członek oddziału** (*Sojusz Wyzwolenia Techniki*): Tak. Nie wiem, czy chodziło o kradzież Enkefaliny… Ta osoba zeszła w pojedynkę aż do podziemi filii.
 **Yi Sang:** …Rozumiem. Możesz odejść.
 Może to był jego podwładny. Ten, kto przywlókł skrępowaną osobę, skłonił mu się i zniknął gdzieś bez słowa.
 **Yi Sang:** A teraz… mów. Cóż cię tam sprowadziło?
 Wachlarz złożył się z szelestem, a przywleczona osoba zaczęła mówić tonem protestu.
-**Captured Thief** (*???*): T-ty jesteś szefem tych ludzi?
+**Schwytany złodziej** (*???*): T-ty jesteś szefem tych ludzi?
 **Yi Sang:** …Na razie zajmuję takie stanowisko, owszem.
-**Captured Thief:** No weź… Nie wynajęliście sobie przecież tej filii na wyłączność. Ja też schodzę tam z narażeniem życia, żeby coś zarobić. Ubędzie wam, jak się podzielicie?
+**Schwytany złodziej:** No weź… Nie wynajęliście sobie przecież tej filii na wyłączność. Ja też schodzę tam z narażeniem życia, żeby coś zarobić. Ubędzie wam, jak się podzielicie?
 Mina Yi Sanga robi się jeszcze bardziej obojętna. Jakby się zastanawiał, o czym ta osoba w ogóle mówi.
 **Yi Sang:** Zda się, że zaszło tu jakieś nieporozumienie…
-**Captured Thief:** Jakie znowu nieporozumienie! Laboratorium sobie urządziliście, aż się błyszczy… Co, w tej filii nie zostało już Enkefaliny, którą dałoby się upchnąć po kieszeniach?
+**Schwytany złodziej:** Jakie znowu nieporozumienie! Laboratorium sobie urządziliście, aż się błyszczy… Co, w tej filii nie zostało już Enkefaliny, którą dałoby się upchnąć po kieszeniach?
 **Yi Sang:** To nie jest urządzenie do pozyskiwania Enkefaliny…
-**Captured Thief:** To co niby?!
+**Schwytany złodziej:** To co niby?!
 Szast!
 Yi Sang, jakby nie chciał już tego słuchać, rozpostarł wachlarz jednym zamachem.
 Osoba, która przed nim zrzędziła, chyba też była przytłoczona tym dźwiękiem i ostrą wonią, bo na moment połknęła słowa.
-**Captured Thief:** C-co jest? Teraz, jak patrzę, to ty jakiś dziwny jesteś. Z głowy wyrastają ci kwiaty…
+**Schwytany złodziej:** C-co jest? Teraz, jak patrzę, to ty jakiś dziwny jesteś. Z głowy wyrastają ci kwiaty…
 **Yi Sang:** To… rozkwitło.
 **Yi Sang:** Tęsknota mego serca za pewnym dawnym czasem, który pragnąłbym przywołać… przybrała kształt.
 Yi Sang podnosi się i powoli podchodzi do osłupiałej twarzy.
-**Captured Thief:** Iii! N-nie podchodź!
+**Schwytany złodziej:** Iii! N-nie podchodź!
 **Yi Sang:** Nie ma się czego lękać. Wszak, jak twierdzisz, i tak stawiasz życie na szali.
 Nie zdradza najmniejszej chęci ataku. Raczej zdawał się patrzeć na coś bardzo, bardzo dalekiego.
 **Yi Sang:** Czy… zdarzyło ci się ostatnio ujrzeć prawdziwy kwiat?
-**Captured Thief:** …Na żywo to chyba… nigdy. Za to sztucznych aż do obrzydzenia.
+**Schwytany złodziej:** …Na żywo to chyba… nigdy. Za to sztucznych aż do obrzydzenia.
 **Yi Sang:** Tak… W końcu technika odebrała nam nawet to, co niegdyś nas cieszyło i budziło uśmiech.
 **Yi Sang:** Pewnego dnia… zgubiliśmy to. Goniąc za wygodą i poręcznością, zgubiliśmy coś ważniejszego niż technika.
 **Yi Sang:** Gdyby nie ta cała technika, czyż trzeba by ci teraz żyć z kradzieży Enkefaliny?
 Na te słowa przywleczona osoba zmieszała się i zaczęła wodzić oczami, ale…
-**Captured Thief:** No, ale jednak…
-**Captured Thief:** Gdyby jej nie było, to w ogóle by mnie już nie było wśród żywych… chyba?
-**Captured Thief:** Słono kosztowała, ale raz uratowała mi życie jakaś ampułka czy coś tam od K Corp.…
+**Schwytany złodziej:** No, ale jednak…
+**Schwytany złodziej:** Gdyby jej nie było, to w ogóle by mnie już nie było wśród żywych… chyba?
+**Schwytany złodziej:** Słono kosztowała, ale raz uratowała mi życie jakaś ampułka czy coś tam od K Corp.…
 **Yi Sang:** …
 Yi Sang na chwilę zamilkł, jakby coś sobie przypominał…
 **Yi Sang:** Tak… i w tym jest racja.
 …odpowiedział, parskając cicho śmiechem.
-**Captured Thief:** Co?
+**Schwytany złodziej:** Co?
 **Yi Sang:** Jakoś tak wyszło, że ogłosiłem się jednym z ich przywódców… lecz mój cel różni się nieco od tego, co oni wszyscy wykrzykują.
 **Yi Sang:** Kiedy po raz pierwszy zrobiono sztuczny kwiat, kiedy po raz pierwszy wymyślono fajerwerki…
 **Yi Sang:** Czysta radość i zachwyt, gdy coś, czego dotąd nie było, nagle zjawia się na świecie.
 **Yi Sang:** Czyż i tobie nie marzy się zakosztować tego uczucia?
-**Captured Thief:** …Ty chyba nie jesteś przy zdrowych zmysłach, co?
+**Schwytany złodziej:** …Ty chyba nie jesteś przy zdrowych zmysłach, co?
 **Yi Sang:** I w tym możesz mieć rację. Wszelako…
 **Yi Sang:** Mnie ta droga wydaje się wielce piękna. A mój duch, gdy o niej myślałem, zda się, rozkwitał pełniej niż kiedykolwiek.
 Duch Yi Sanga był mocny i jasny.
@@ -103,8 +103,8 @@ Jakby nikt nie zdołał go złamać.
 
 ## Fikser Biura Trzonowiec: historia Yi Sanga
 
-**Yi Sang** (*Molar Office*): Znowu pani wychodzi?
-**Outis** (*Molar Office*): “Znowu”…? Nie podoba mi się ten ton. To wyjście służbowe. Zrozumiano?
+**Yi Sang** (*Biuro Trzonowiec*): Znowu pani wychodzi?
+**Outis** (*Biuro Trzonowiec*): “Znowu”…? Nie podoba mi się ten ton. To wyjście służbowe. Zrozumiano?
 **Yi Sang:** Skoro każde wyjście służbowe kończy się pijaństwem, czyż mogę nie mieć się na baczności?
 **Outis:** To też praca! Żeby dograć sprawy z klientem, trzeba czasem odrobiny alkoholu!
 **Yi Sang:** …Rozumiem. Zatem proszę pić z umiarem.
@@ -167,8 +167,8 @@ Czuję na nowo, że w tych krokach nie ma woli, i na usta wypływa mi cierpki, p
 
 ## Pierwszy oficer Pequoda: historia Yi Sanga
 
-**Yi Sang** (*The Pequod*): See! Is this approach not much more convenient?
-**Sailors** (*The Pequod*): Oh, ooh...
+**Yi Sang** (*Pequod*): See! Is this approach not much more convenient?
+**Marynarze** (*Pequod*): Oh, ooh...
 The child was pointing at something with a gentle smile on his face.
 This plank of wood was once used to tie the sails to a mast, but now its primary function was to suffer as a practice target for the sailors.
 The plank was riddled with hundreds of marks from various weapons...
@@ -177,8 +177,8 @@ But the deepest marks were the most recent, made by none other than the child hi
 Wielding his spear, the child adjusted his stance once again.
 The spear was long and narrow, yet keenly whetted. It was perfect for both swinging and stabbing motions.
 **Yi Sang:** Once the weapon has punctured the flesh of your foe, alter your center of gravity like so. This maneuver shall be followed by...
-**Confused Sailor** (*The Pequod*): W-wait. Wait. That move looks way too advanced for us.
-**Flabbergasted Sailor** (*The Pequod*): Yeah. What kind of explanation is that, boss? That's like if we were in an art class and you asked us to draw a whole owl from two circles.
+**Zmieszany marynarz** (*Pequod*): W-wait. Wait. That move looks way too advanced for us.
+**Osłupiały marynarz** (*Pequod*): Yeah. What kind of explanation is that, boss? That's like if we were in an art class and you asked us to draw a whole owl from two circles.
 **Yi Sang:** ... Is that so?
 The child made a peculiar expression as he rubbed his chin.
 He was probably starting to wonder if his instructions weren't getting through to the junior sailors.
@@ -276,7 +276,7 @@ A+.
 
 ## P10110 — Lobotomy E.G.O:: Uroczysta Żałoba
 
-**Yi Sang** (*Safety Team Agent*): Nay, I have rested well enough. Oft I am summoned for work, yet I despise it not; thus there is no need for you to worry.
+**Yi Sang** (*Pracownik Zespołu Bezpieczeństwa*): Nay, I have rested well enough. Oft I am summoned for work, yet I despise it not; thus there is no need for you to worry.
 An invisible bell resounds two pleasant, high-pitched rings.
 The only sounds within the containment unit are the child's voice and the bell.
 **Yi Sang:** You worry that I may be overstraining myself...? Perhaps I would say that, were the current workload much worse than usual. Yet it is as burdensome as it always has been, thus familiar; which in turn makes it rather... passable.
@@ -308,7 +308,7 @@ The Abnormality quite enjoyed that response. Probably.
 **Yi Sang:** Mm. Then I shall take my leave. Until next time, fare well.
 With that, the child exited the containment unit.
 He stands there for a moment, gladly enjoying that brief moment of respite...
-**Ryōshū** (*Safety Team Captain*): Still trapped in a daydream?
+**Ryōshū** (*Szefowa Zespołu Bezpieczeństwa*): Still trapped in a daydream?
 **Yi Sang:** ... Captain Ryōshū.
 ... only to be awoken from his ruminations by the child with a cigarette in her mouth: Captain of the Safety Team.
 **Ryōshū:** Treating Abnormalities like they're people will only complicate things.
@@ -338,7 +338,7 @@ He'd grown into a very skilled employee over his time here, enough so that he co
 **Yi Sang:** As that level of preparation appears rather unnecessary for Ordeals of Dawn... patently, a calamity of greater magnitude is nigh to unfold.
 **Ryōshū:** It'll be a waste to use the bursting bullet on someone useful like you.
 **Yi Sang:** I heard tale that the Sephirah in charge of Captain Faust's department maintains quite the... dangerously high standard for her subordinates.
-**Malkuth** (*Control Team Sephirah*): Testing, testing! Can you hear me, upper layer employees? I will be in charge of the operations for this Ordeal, so please follow my directions!
+**Malkuth** (*Sephirah Zespołu Kontroli*): Testing, testing! Can you hear me, upper layer employees? I will be in charge of the operations for this Ordeal, so please follow my directions!
 **Ryōshū:** She can try to come up with something airtight, but she's not smart enough for that. The Captain must have prepared those countermeasures for such emergencies.
 **Yi Sang:** Ah, yet the more complicated the structure of a thing is, the greater the room it is for holes to go unnoticed.
 **Malkuth:** And I mean all of you, Training Team, Information Team, and Safety Team! I know that our employees can handle this!
@@ -353,73 +353,73 @@ In solemn silence.
 
 ## P10111 — LCE E.G.O:: Latarnia
 
-**Researcher** (*LCE Research Team*): Oh...
+**Badacz** (*Zespół Badawczy LCE*): Oh...
 The researcher ran after the giggling blue fairy, only to realize that he had walked into an unfamiliar place.
 He whips around, realizing his mistake... only to see that the door locked behind him.
-**Yi Sang** (*LCE Research Team*): Oh no... the door has locked behind you, hasn't it?
+**Yi Sang** (*Zespół Badawczy LCE*): Oh no... the door has locked behind you, hasn't it?
 **Yi Sang:** It seems that you have found yourself mired in my tricks again.
 The child let out a light chuckle before gloating at the researcher who was lured in by his E.G.O gear.
-**Researcher:** Boss. Yi Sang. For the seventeenth time...
-**Researcher:** ... can you please stop using your E.G.O gear for pranks like this? I swear, I keep getting scared that I just walked into an actual Abnormality's den.
+**Badacz:** Boss. Yi Sang. For the seventeenth time...
+**Badacz:** ... can you please stop using your E.G.O gear for pranks like this? I swear, I keep getting scared that I just walked into an actual Abnormality's den.
 **Yi Sang:** ... My apologies. The report must be compiled by the end of day today, yet I am availed but two hands of mine to complete it.
-**Researcher:** Yeah, and guess how many hands I've got. Two.
+**Badacz:** Yeah, and guess how many hands I've got. Two.
 **Yi Sang:** And I must ask for your understanding, for the longer an E.G.O gear remains equipped, the greater the synchronization of the user and the source Abnormality.
 **Yi Sang:** For, in addition, these gears are made to transform and change with the fluctuations in the level of attunement betwixt the wearer and the source.
 **Yi Sang:** I have not the nature of deception; it is but the manifestation of the gear's effects...
-**Researcher:** Well, then take it off from time to time, will you?!
+**Badacz:** Well, then take it off from time to time, will you?!
 **Yi Sang:** Yet how shall I, as a proper researcher...?
 This department of Limbus Company focuses on the study of Abnormalities and Distortions, coupled with managing Enkephalin extractions.
 They are called the LCE.
 Perhaps it is inevitable that an occupation dedicated to the study of what are essentially monsters would invite a sundry of oddball personalities, but it was particularly pronounced for this department.
-**Researcher:** Oh yeah? If you gotta slowly lose yourself to be a 'proper researcher', then what does that make me?
+**Badacz:** Oh yeah? If you gotta slowly lose yourself to be a 'proper researcher', then what does that make me?
 **Yi Sang:** W-well, that is not what I had intended to convey...
 To get straight to the point—this child was one of those 'oddballs'.
 Fully geared-up in his E.G.O gear all day, clocking into work even on his off days... truly, an incomprehensible individual.
 **Yi Sang:** It is merely by need that it must remain on me at all times, for this research report concerns this fellow. Besides, it may be put to use for one such purpose as well, and...
-**Researcher:** ... Man. I should put in a transfer request to a different zone.
-**Researcher:** I swear, you better watch your back once I get my own E.G.O gear.
+**Badacz:** ... Man. I should put in a transfer request to a different zone.
+**Badacz:** I swear, you better watch your back once I get my own E.G.O gear.
 **Yi Sang:** ... Very well. Perhaps it shall be understood, my perspective—in no time.
-**Researcher:** Aw, shush. Just tell me what I gotta do.
+**Badacz:** Aw, shush. Just tell me what I gotta do.
 If he despised the child's overbearing trickery so much, he could've simply turned around and left... but he did not.
 ... Well, perhaps it was that he simply could not.
 **Yi Sang:** I must ask you to review the files from AFQ155564 to 30000, and rearrange them in order...
-**Researcher:** ... Are you sure that's doable in a day?
+**Badacz:** ... Are you sure that's doable in a day?
 **Yi Sang:** ... Anything can be made possible should we put our minds to it.
-**Researcher:** It's! Literally! On all physical levels! Impossible!
+**Badacz:** It's! Literally! On all physical levels! Impossible!
 The researcher finally exploded at the child.
-**Researcher:** I mean, what the hell were you thinking, making a locking mechanism like that?! What could possibly be the purpose of a door that locks from the inside, but can't be reopened until a certain amount of work is complete?
+**Badacz:** I mean, what the hell were you thinking, making a locking mechanism like that?! What could possibly be the purpose of a door that locks from the inside, but can't be reopened until a certain amount of work is complete?
 **Yi Sang:** Mm. For reasons ascribable to our human births, the time may come in which we are faced with an ostensibly insurmountable wall, thus breaking our wills.
 **Yi Sang:** Yet, were one to be surrounded by walls, given no choice but to crawl oneself out of—
-**Researcher:** Yeah, okay! Great! Just don't drag other people into your problems!
-**Researcher:** I probably have some other responsibilities I should be working on today, so...
+**Badacz:** Yeah, okay! Great! Just don't drag other people into your problems!
+**Badacz:** I probably have some other responsibilities I should be working on today, so...
 **Yi Sang:** Mm... No.
 **Yi Sang:** You did not have any other responsibilities.
-**Researcher:** ... What?
+**Badacz:** ... What?
 Tap.
 For a moment, it was as though the office was hit by a blackout...
 ... then an ominous red light began to flash.
 **Komunikat** (*Limbus Company*): [WARNING. ABNORMALITY CONTAINMENT BREACH. CODE RED. AREA: OFFICE WING LANE C...]
-**Researcher:** Huh...? This has to be...
+**Badacz:** Huh...? This has to be...
 The trumpet. The audio warning that a degree of damage, such as Abnormality containment breach, has occurred at the facility.
 The LCE Department, the group that has absorbed much of Lobotomy Corporation... has maintained this practice.
 It doesn't sound exactly the same, however.
-**Researcher:** Is this... the first Trumpet?
+**Badacz:** Is this... the first Trumpet?
 The researcher looked around nervously, taken by surprise.
 But the child began gravely, as though he had been expecting this to happen.
 **Yi Sang:** You were also an excellent researcher, indeed; even on the days you weren't on duty, you would come into the office, diligently composing Abnormality experiment reports.
 **Yi Sang:** It must have been quite exciting for you, as an opportunity to wear the E.G.O gear prototype of this Abnormality was yours.
 A corner of the child's E.G.O gear began to pulse and twist, growing into the form of a massive mallet.
 He stood before the confused researcher with a vague expression that could've been either sorrow or determination.
-**Researcher:** What... are you even talking about? Actually, forget that.
-**Researcher:** There's been an Abnormality containment breach! W-we're stuck in here thanks to your stupid locking mechanism!
+**Badacz:** What... are you even talking about? Actually, forget that.
+**Badacz:** There's been an Abnormality containment breach! W-we're stuck in here thanks to your stupid locking mechanism!
 **Yi Sang:** My locking mechanism opens under one of the following two conditions.
 **Yi Sang:** One, when my work is complete. Two... when an anomaly within the office has been dealt with.
 **Yi Sang:** The latter must be fulfilled now, it seems.
-**Researcher** (*???*): …
+**Badacz** (*???*): …
 **Yi Sang:** It has been a fortnight since the expungement of your records.
 **Yi Sang:** In the process of raising the attunement levels for the report, your resonance with the gear was broken... and you were devoured, having become a 'lure' yourself.
 **Yi Sang:** Thereafter, you were a part of the Abnormality itself, forced to amble hither and thither within the interiors of this department.
-**Researcher:** ... I was?
+**Badacz:** ... I was?
 The child nodded gravely.
 His dour expression was hardly a surprise.
 The child had been fond of him; he was one of the very few junior researchers that he had been training to become a full-fledged researcher.
@@ -473,7 +473,7 @@ Breaths of loathing, gestures shrinking, eyes avoidant, yet lips loose and leaki
 All but sights and sensations too familiar to irk my heart.
 Indeed, I claim what is theirs instead, in spite of it all.
 I assume a frown as they do, my gaze an icy glower; they pay me this expression in kind, as though it was something to be expected.
-**Yi Sang** (*N Corp. New League of Nine Littérateurs*): …
+**Yi Sang** (*Nowe Koło Dziewięciu N Corp.*): …
 I sense my expression drawing a wry grin.
 Against the current of people I walk, and enter.
 Not the laboratory of the League of Nine, no—there is no warm, gentle sunlight penetrating through the glass windows, no wistful smell of old places here.
@@ -620,118 +620,118 @@ My gait is swifter than any in Hongyuan...
 
 **@!($&$2w!** (*???*): ... Biosignal identified. Begin recording.
 …
-**Yi Sang** (*The Index Nursefather*): Mm. You came to.
-**Man Tied to a Chair** (*???*): Wha... where am...
+**Yi Sang** (*Ojciec Wskaziciela*): Mm. You came to.
+**Przywiązany do krzesła** (*???*): Wha... where am...
 **Yi Sang:** Dense overgrowth by the general jaw area. Haggard man. ... This one will do.
 **Yi Sang:** Be not perplexed by the unfamiliarity of your surroundings; muted response is much more favored over a thrashing scream. Will you well embrace my entreaties?
-**Man Tied to a Chair:** ...!!!
+**Przywiązany do krzesła:** ...!!!
 **Yi Sang:** ... Oh.
-**Man Tied to a Chair:** Hnnnngh!!!
+**Przywiązany do krzesła:** Hnnnngh!!!
 **Yi Sang:** Excuse me. It seemed that a thrashing scream was more appropriate.
-**Man Tied to a Chair:** You got a few... screws loose upstairs or something?
-**Man Tied to a Chair:** What's up with the sudden violence...? Kicking down the chair... stomping on me... What's the point of...
+**Przywiązany do krzesła:** You got a few... screws loose upstairs or something?
+**Przywiązany do krzesła:** What's up with the sudden violence...? Kicking down the chair... stomping on me... What's the point of...
 **Yi Sang:** You have known such fickleness, as this demonstration must have reminded you.
 **Yi Sang:** It is simply what it is... these Prescripts.
 **Yi Sang:** Concepts that are hardly the sort that answers demands for understanding... if its truth even lies in the realm of fathomability.
-**Man Tied to a Chair:** Oh...
-**Man Tied to a Chair:** Right, I see what's going on here...
-**Man Tied to a Chair:** So, that wasn't how I was supposed to resolve the "Weave the gliding thread" Prescript.
-**Man Tied to a Chair:** I always knew this day would come, but...
+**Przywiązany do krzesła:** Oh...
+**Przywiązany do krzesła:** Right, I see what's going on here...
+**Przywiązany do krzesła:** So, that wasn't how I was supposed to resolve the "Weave the gliding thread" Prescript.
+**Przywiązany do krzesła:** I always knew this day would come, but...
 **Yi Sang:** Indeed, you remain remarkably composed in spite of the circumstances.
-**Man Tied to a Chair:** Seen enough fellas around me who croaked while under The Index's protection, y'know. I'd say I had a good run, comparatively speaking.
-**Man Tied to a Chair:** Speaking of which... Aren't you Proselytes and Proxies supposed to wear a white cloak? Were there exceptions to that dress code or something?
+**Przywiązany do krzesła:** Seen enough fellas around me who croaked while under The Index's protection, y'know. I'd say I had a good run, comparatively speaking.
+**Przywiązany do krzesła:** Speaking of which... Aren't you Proselytes and Proxies supposed to wear a white cloak? Were there exceptions to that dress code or something?
 **Yi Sang:** As I am neither, "exception" is no apt explanation for my attire.
 **Yi Sang:** Now, let us proceed.
-**Man Tied to a Chair:** So this is it for me, huh. Go on, do your job. I'm not gonna make this hard for you.
+**Przywiązany do krzesła:** So this is it for me, huh. Go on, do your job. I'm not gonna make this hard for you.
 **Yi Sang:** …
-**Man Tied to a Chair:** Others tried to make theirs last just a little longer, but... they all met the same end anyway. It doesn't matter.
+**Przywiązany do krzesła:** Others tried to make theirs last just a little longer, but... they all met the same end anyway. It doesn't matter.
 **Yi Sang:** Though the peace with which you face the imminent inevitability is indeed intriguing, and as much as I wish to engage in further dialogue... we are approaching the hour.
 **Yi Sang:** …?
 **Yi Sang:** ... Hah. So be it. It seems that I am not alone in finding your attitude intriguing.
 **Yi Sang:** You have bought 15 more minutes. *beep* No, 23. Hermes has gauged that the worth of your existence is increasingly meaningful.
-**Man Tied to a Chair:** "Meaningful?" How, to whom?
+**Przywiązany do krzesła:** "Meaningful?" How, to whom?
 **Yi Sang:** Well... What else could it possibly be, but the City itself?
 **Yi Sang:** For every Prescript is written by the Will of the City.
-**Man Tied to a Chair:** Hah, okay. So it's given me some extra time, just enough to read another pulp magazine. I still don't see how that changes anything when I'm tied to a chair inside this dank basement dungeon.
+**Przywiązany do krzesła:** Hah, okay. So it's given me some extra time, just enough to read another pulp magazine. I still don't see how that changes anything when I'm tied to a chair inside this dank basement dungeon.
 **Yi Sang:** The City's flow works in mysterious ways, its intent and will conveyed yet veiled from us.
 **Yi Sang:** So, why not, instead of squandering this precious evanescence on such trivial contemplations...
 **Yi Sang:** ... take a trip down memory lane with me?
-**Man Tied to a Chair:** Is that what the Prescript told you to do?
+**Przywiązany do krzesła:** Is that what the Prescript told you to do?
 **Yi Sang:** In the absence of justification for secrecy, I shall reply "indeed."
 **Yi Sang:** My Prescripts are swift in both the intervals by which they are relayed... and by which they vacillate; such dithering makes their execution a rather serpentine affair.
 **Yi Sang:** That is why... I maintain a collection of sundry people in this basement, that I might need to select one of them with particular attributes that the Prescript demands I find.
 **Yi Sang:** Indeed, even such preparedness seems to have been ordained by the Will of the City—for the collection somehow consists only of those who have defied the Prescripts of the City.
-**Man Tied to a Chair:** What's your point? That you're keeping this... this butchershop of people down here because the City asked you to? That it?
+**Przywiązany do krzesła:** What's your point? That you're keeping this... this butchershop of people down here because the City asked you to? That it?
 **Yi Sang:** That is what I believe to be true, yes. Lest I be cast as naught but an insane murder-kidnapper.
-**Man Tied to a Chair:** …
-**Man Tied to a Chair:** Some of them are... There are children in here.
+**Przywiązany do krzesła:** …
+**Przywiązany do krzesła:** Some of them are... There are children in here.
 **Yi Sang:** It cannot be helped, for the Prescript is indiscriminate in its demands.
-**Man Tied to a Chair:** ... How did little kids like them even end up snaring themselves in The Index's web?
-**Man Tied to a Chair:** I hope my little girl'll get to live a life where she won't ever have to associate with the likes of you.
+**Przywiązany do krzesła:** ... How did little kids like them even end up snaring themselves in The Index's web?
+**Przywiązany do krzesła:** I hope my little girl'll get to live a life where she won't ever have to associate with the likes of you.
 **Yi Sang:** You have a daughter?
-**Man Tied to a Chair:** ... Yeah. Celebrated her fifth birthday just a few days ago.
+**Przywiązany do krzesła:** ... Yeah. Celebrated her fifth birthday just a few days ago.
 **Yi Sang:** ... Ha ha. I understand now.
-**Man Tied to a Chair:** Sounds like you've got one yourself.
+**Przywiązany do krzesła:** Sounds like you've got one yourself.
 **Yi Sang:** I *did*.
-**Man Tied to a Chair:** ... She passed away, I assume.
+**Przywiązany do krzesła:** ... She passed away, I assume.
 **Yi Sang:** You assume correctly. She was torn limb from limb before my eyes.
-**Man Tied to a Chair:** That's... horrible. Just how...
+**Przywiązany do krzesła:** That's... horrible. Just how...
 **Yi Sang:** In truth— Oh. In the moment of witnessing her demise, no anger, no sadness swept me.
-**Man Tied to a Chair:** …?
+**Przywiązany do krzesła:** …?
 **Yi Sang:** Those tides await, until every affair has been taken care of, until the eyes catch the glimpse of the empty bed and the untouched gift box whose ribbons are still tied like a butterfly.
 **Yi Sang:** The tides await until the body lays itself upon the couch, the eyes blankly yet ceaselessly glued to an empty spot on the ceiling... Then it comes.
-**Man Tied to a Chair:** Just who could've possibly— Well, I suppose that's the City for you.
-**Man Tied to a Chair:** I suppose I'll die a happy man... knowing that, by my death, at least my family will be safe.
-**Man Tied to a Chair:** Failing to protect those you were supposed to keep safe... That kind of loss rips out everything inside and leaves nothing behind.
+**Przywiązany do krzesła:** Just who could've possibly— Well, I suppose that's the City for you.
+**Przywiązany do krzesła:** I suppose I'll die a happy man... knowing that, by my death, at least my family will be safe.
+**Przywiązany do krzesła:** Failing to protect those you were supposed to keep safe... That kind of loss rips out everything inside and leaves nothing behind.
 **Yi Sang:** ... No. The husk. The empty husk yet remains.
 **Yi Sang:** It must have been a rainy season, a constant drizzle suffocating the air.
 **Yi Sang:** Musty air. Gray room.
 **Yi Sang:** ... A bit large for one person.
-**Man Tied to a Chair:** ... Are you reading that from somewhere?
+**Przywiązany do krzesła:** ... Are you reading that from somewhere?
 **Yi Sang:** Ah, pay it no mind. Now then—where had I left off my account?
-**Man Tied to a Chair:** You don't remember...? You were speaking of the emotions... that followed your daughter's death.
+**Przywiązany do krzesła:** You don't remember...? You were speaking of the emotions... that followed your daughter's death.
 **Yi Sang:** Ah.
-**Man Tied to a Chair:** If you can lock people up like this and carry out the Prescripts without any hindrance... you've got to be one of the stronger fighters in the City.
-**Man Tied to a Chair:** So, did you manage to avenge your daughter?
+**Przywiązany do krzesła:** If you can lock people up like this and carry out the Prescripts without any hindrance... you've got to be one of the stronger fighters in the City.
+**Przywiązany do krzesła:** So, did you manage to avenge your daughter?
 **Yi Sang:** ... No.
-**Man Tied to a Chair:** ... I see. Well, I suppose it only makes sense that your enemies must've been equally formidable if they felt safe enough to go after *your* family.
+**Przywiązany do krzesła:** ... I see. Well, I suppose it only makes sense that your enemies must've been equally formidable if they felt safe enough to go after *your* family.
 **Yi Sang:** That is not the case. I simply abstained from delivering vengeance.
-**Man Tied to a Chair:** Co?
-**Man Tied to a Chair:** So you held back on avenging your family... out of some noble rationalization? "The futility of revenge," huh? That's impressive, in its own way. But still...
+**Przywiązany do krzesła:** Co?
+**Przywiązany do krzesła:** So you held back on avenging your family... out of some noble rationalization? "The futility of revenge," huh? That's impressive, in its own way. But still...
 **Yi Sang:** There is no labyrinthine profundity in my words. I simply said I abstained from taking revenge.
 **Yi Sang:** I was occupied by sundry labors to which Hermes guided me. In truth, revenge had no crevice in which to take root, as the Prescripts came to me as would a multitude of raindrops after the passing of my family.
 **Yi Sang:** My becoming a Star of the City was not my intention. It was, perhaps, a result of leaving the Southern Zwei half-crippled—perhaps that drew too much attention...
 **Yi Sang:** ...? Ah. In truth, revenge only begets more revenge, which is why...
-**Man Tied to a Chair:** You know... there's something wrong with the way you're telling your story. You... sound awkward, as though you are reading from a script.
-**Man Tied to a Chair:** ... Are you just repeating whatever your Prescript tells you to?
+**Przywiązany do krzesła:** You know... there's something wrong with the way you're telling your story. You... sound awkward, as though you are reading from a script.
+**Przywiązany do krzesła:** ... Are you just repeating whatever your Prescript tells you to?
 **Yi Sang:** ... Hmm.
 **Yi Sang:** Well... I am afraid I do not see the necessity for an answer.
-**Man Tied to a Chair:** You said earlier there was no need to hide anything, and now you're changing your tune just like that? Just the way your Prescripts so often do, huh?
+**Przywiązany do krzesła:** You said earlier there was no need to hide anything, and now you're changing your tune just like that? Just the way your Prescripts so often do, huh?
 **Yi Sang:** Haha.
-**Man Tied to a Chair:** Anyone who knows the joy of having a daughter—no, no *parent* could possibly speak or act as you do. Not after a loss like that.
-**Man Tied to a Chair:** You lost your child, the apple of your eye... and you're *laughing*?
+**Przywiązany do krzesła:** Anyone who knows the joy of having a daughter—no, no *parent* could possibly speak or act as you do. Not after a loss like that.
+**Przywiązany do krzesła:** You lost your child, the apple of your eye... and you're *laughing*?
 **Yi Sang:** That I once had a beloved wife and daughter is true.
 **Yi Sang:** And though I lost a child... It is also true that I have forgotten a child.
 **Yi Sang:** Or perhaps I ought to phrase it in reverse. Haha...
-**Man Tied to a Chair:** Sick bastard...
+**Przywiązany do krzesła:** Sick bastard...
 **Yi Sang:** ... Hah.
 **Yi Sang:** It is... still far from sufficient.
 **Yi Sang:** I must recount the tale of my daughter further.
-**Man Tied to a Chair:** Just kill me and be done with it! Listening to this sick story of yours is driving me crazy with fear for my own daughter...
+**Przywiązany do krzesła:** Just kill me and be done with it! Listening to this sick story of yours is driving me crazy with fear for my own daughter...
 **Yi Sang:** Is your daughter possessed of abundant talent? Any father, naturally, might flatter himself that his child is gifted in all things. Yet I assure you: mine is unique. Tell me, you have heard of the Time Vault, have you not?
-**Man Tied to a Chair:** Enough...
+**Przywiązany do krzesła:** Enough...
 **Yi Sang:** In any age, the education of the child has been both burden and concern to the father. Thus we fathers have decided not to spare the whip for the good of our darling daughter. We drove a spiral stake into the body of her beloved puppy and promised it would be spared should she complete her "homework" with flying colors. The puppy, of course, was placed safely within the Time Vault, where temporality is indefinitely deferred. The so-called "shock therapy," as many term that specific direction of pedagogy.
-**Man Tied to a Chair:** Are you sure you're in your right mind...? The hell do you mean "father*s*"...? Are you saying you're not the only one?
+**Przywiązany do krzesła:** Are you sure you're in your right mind...? The hell do you mean "father*s*"...? Are you saying you're not the only one?
 **Yi Sang:** My darling daughter, being the clever, bright child she is, returned after swiftly completing her "homework" with nothing short of excellence. I am compelled to say the killing was faster, cleaner than any of us had expected. Haha... I am indeed proud of her.
 **Yi Sang:** And so we opened the vault and returned the puppy, still impaled by the spiral that turned not once since the animal was placed in the safe. And from that, my daughter discerned a revelation: that the time of one's life, too, may be deferred within the confines of the Vault. She realized it could serve as a sanctuary she could use to hide from us whenever she so wished.
 **Yi Sang:** The new "daughter" I have acquired recently is also rather talented... yet she has not the wondrous aptitude to perceive time, nor will she ever attain it. *sigh* I cannot help but find myself wondering when my darling daughter will come home to me...
-**Man Tied to a Chair:** …
+**Przywiązany do krzesła:** …
 **Yi Sang:** Pray, have you naught to say? I am allotted 7 minutes of paternal pride to extol my darling daughter.
 **Yi Sang:** An ideal dialogue requires parity. 5:5 is the ratio of the trading of words that is most desirable. Thus, you should speak—
-**Man Tied to a Chair:** *spit*
-**Man Tied to a Chair:** I hope you rot alive before you die, you psycho. The City's always been a vile place, but even that pales in comparison to scum like you!
-**Man Tied to a Chair:** Just you wait. One day, some piece of trash just as sick and twisted as you's gonna come for you and leave you a stinking corpse in a gutter somewhere!
-**Man Tied to a Chair:** Gah...! Kergh...
+**Przywiązany do krzesła:** *spit*
+**Przywiązany do krzesła:** I hope you rot alive before you die, you psycho. The City's always been a vile place, but even that pales in comparison to scum like you!
+**Przywiązany do krzesła:** Just you wait. One day, some piece of trash just as sick and twisted as you's gonna come for you and leave you a stinking corpse in a gutter somewhere!
+**Przywiązany do krzesła:** Gah...! Kergh...
 **Yi Sang:** …
 **Yi Sang:** Then is then, and now is now.
 **Yi Sang:** There ought to have been some 3 minutes remaining... It seems Hermes has obtained the desired reaction sooner than expected.
@@ -854,11 +854,11 @@ And amidst it all stood...
 **Dubois:** ... Are you telling me that scrap of leather is worth a *trillion* eyeballs?
 As it was starting to seem as though he took me for some gullible amateur (admittedly, I somewhat do look the part) and was trying to rip me off, I snapped back with a barely disguised irritation.
 **Yi Sang:** The hidescraper of five seasons past, responsible for the roasted chestnut-colored leather, is to come before me this instant. IMMEDIATEINCARCERATIONFORDESERTIONOFDUTY.
-**Leather Glove** (*???*): …….
+**Skórzana Rękawica** (*???*): …….
 **Yi Sang:** Every aspect of leather orders mine, from skinning to delivery, is to remain under absolute control and oversight with nary a blind spot spared. Do you recall hearing these instructions? ENTITY'SINTELLIGENCEUNKNOWNATDOUBT.
-**Leather Glove:** Yes, of course. B-but—
+**Skórzana Rękawica:** Yes, of course. B-but—
 **Yi Sang:** Excuses are the most unideal form of defense. INTERNMENTINTHEALLEY-ENDOFINTERMINABLEDARK.
-**Leather Glove:** N-no, please! No!!!
+**Skórzana Rękawica:** N-no, please! No!!!
 The leather glove trembled pathetically, pleading and flinging whatever excuses it could come up with as the Floor Manager hoisted it up and shoved it into a dark room in the far corner.
 **Yi Sang:** The scraps of leather you covet are, as you must have borne witness, truly pitiable products whose point of failure and the subsequent removal from circulation are alike unknown. DOUBTLESSABEINGDEVIATEDFROMCONTROL,RELEASEDWILDFROMTHECAGEOFOVERSIGHT.
 **Yi Sang:** As the manager of this floor, I cannot bring myself to put such failures up for sale—one hopes that this conundrum has been successfully communicated.
@@ -935,7 +935,7 @@ Only then did I finally realize...
 | 10104 | Rozkwitłe E.G.O::Kamelia: historia Yi Sanga | PL |
 | 10105 | Fikser Biura Trzonowiec: historia Yi Sanga | PL |
 | 10106 | Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga | PL |
-| 10107 | Pierwszy oficer Pequoda: historia Yi Sanga | EN (fallback) |
+| 10107 | Pierwszy oficer Pequoda: historia Yi Sanga | PL |
 | 10108 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Yi Sanga | EN (fallback) |
 | 10109 | Student Pointylizmu Serdecznego Palca: historia Yi Sanga | EN (fallback) |
 | 10110 | P10110 | PL |
@@ -945,4 +945,4 @@ Only then did I finally realize...
 | 10114 | P10114 | EN (fallback) |
 | 10115 | P10115 | PL |
 | 10116 | P10116 | EN (fallback) |
-| 10117 | P10117 | EN (fallback) |
+| 10117 | P10117 | PL |

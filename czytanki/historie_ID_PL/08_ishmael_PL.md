@@ -8,7 +8,7 @@ Pierwsza linijka w notesie zaczynała się od drobnej wątpliwości.
 ‘Architektura R Corp. jest dziwna. Styl zabudowy zwykle przypomina Skrzydła z sąsiednich rejonów, a tu nie widać żadnego związku z J Corp., S Corp. ani T Corp.’
 ‘Prędzej już… jest jej blisko do W Corp. Wypytywałam ludzi, szukałam w Bibliotece, ale nikt nie zna przyczyny.’
 ‘Piszę ten notes, żeby ją odkryć.’
-**Ishmael** (*R Corp. 4th Pack Reindeer*): Pewne jest jedno… przed obecnym R Corp. musiało istnieć dawne R Corp.
+**Ishmael** (*Zespół Reniferów 4. Stada R Corp.*): Pewne jest jedno… przed obecnym R Corp. musiało istnieć dawne R Corp.
 Jaką Osobliwość miało dawne R Corp. i czemu zniknęło? To właśnie nie dawało Ishmael spokoju.
 A idąc tym tropem…
 **Ishmael:** Ugh… żeby to znaleźć… muszę zdobyć informacje o dawnym R Corp.
@@ -20,7 +20,7 @@ Bo na razie wystarczy popatrzeć, jak przeżuwa na sucho środki przeciwbólowe,
 
 ## Południowa Sekcja 5 Stowarzyszenia Shi: historia Ishmael
 
-**Ishmael** (*Shi Section 5*): Jednak muszę coś powiedzieć…
+**Ishmael** (*Sekcja 5 Stowarzyszenia Shi*): Jednak muszę coś powiedzieć…
 Ishmael zagryzała wargi i mamrotała pod nosem.
 Prawdę mówiąc, w jej sercu od dawna wzbierała frustracja.
 Dyrektorka forsowała nierealne cele, a kolega miał charakter, który zupełnie nie pasował do stylu Stowarzyszenia.
@@ -36,7 +36,7 @@ Kto wie, może to wyłącznie dzięki temu trafiła teraz do Stowarzyszenia Shi.
 Kiedy ledwie żywa wróciła z zadania, na którym życie wisiało na włosku, przy szpitalnym łóżku czekał na nią list z propozycją przyjęcia do Stowarzyszenia Shi.
 **Ishmael:** Choć nie sądziłam, że trafię na taką dyrektorkę…
 Kiedy tak wzdychała, z sąsiedniego pokoju dobiegł głośny krzyk.
-**Don Quixote** (*Shi Section 5*): …mówię przecież!!
+**Don Quixote** (*Sekcja 5 Stowarzyszenia Shi*): …mówię przecież!!
 Był to krzyk, jakiego Ishmael nigdy jeszcze nie słyszała u swojej dyrektorki: pełen szczerego gniewu.
 **Don Quixote:** Moi podopieczni harują w pocie czoła, a wy wciąż ślecie takie rozkazy?! Oto, co rzekłam!
 Ishmael wstrzymała oddech i przyłożyła ucho do drzwi gabinetu dyrektorki. Teraz słyszała rozmowę jeszcze wyraźniej.
@@ -51,17 +51,17 @@ Z takimi myślami Ishmael…
 
 ## Zastępca kierownika LCCB: historia Ishmael
 
-**Panicking Colleague** (*LCCB*): Wróg na wprost! 100 m!
-**Anxious Colleague** (*LCCB*): “Kh… a nam już skończyła się amunicja…”
+**Gorączkowy kolega** (*LCCB*): Wróg na wprost! 100 m!
+**Niespokojny kolega** (*LCCB*): “Kh… a nam już skończyła się amunicja…”
 Sytuacja była krytyczna, to widział każdy. Ludzie spowici w czerń od stóp do głów miotali się, nie wiedząc, jak poradzić sobie z wrogiem.
-**Anxious Colleague:** Cholera… trzeba było nie brać mniej amunicji tylko po to, żeby oszczędzać firmie!
-**Panicking Colleague:** I tak by ci za to nie podnieśli oceny okresowej, to czemu… A.
+**Niespokojny kolega:** Cholera… trzeba było nie brać mniej amunicji tylko po to, żeby oszczędzać firmie!
+**Gorączkowy kolega:** I tak by ci za to nie podnieśli oceny okresowej, to czemu… A.
 Zdanie urwało się w pół. Bo choć ciągnięto za spust, kule już nie wylatywały.
-**Panicking Colleague:** …25 m.
-**Anxious Colleague:** Czyli to koniec…
+**Gorączkowy kolega:** …25 m.
+**Niespokojny kolega:** Czyli to koniec…
 I właśnie wtedy zjawiła się ona, a jej włosy barwy zachodzącego słońca powiewały na wietrze.
-**Ishmael** (*LCCB Assistant Manager*): Spokojnie. Dalej ja się tym zajmę.
-**Panicking Colleague:** …Pani Ishmael!
+**Ishmael** (*Zastępca kierownika LCCB*): Spokojnie. Dalej ja się tym zajmę.
+**Gorączkowy kolega:** …Pani Ishmael!
 Ishmael uniosła wielką tarczę i przeszyła wroga niewzruszonym spojrzeniem,
 **Ishmael:** Tu Ishmael, dołączam w strefie operacyjnej BA21. Pomogę wytępić Szczury. Bez odbioru.
 …a z lufy trysnęły błyski niczym zbawcze światło.
@@ -112,13 +112,13 @@ Ishmael siedziała sama przy stole i delektowała się obiadem.
 Nie żeby bardzo stroniła od ludzi, ale też specjalnie za nimi nie przepadała. Taka już była jej natura.
 Ludzie ze Stowarzyszenia Liu zwykle walą na posiłki całą hałaśliwą gromadą, ale Ishmael była jakby z innej gliny.
 Mogłaby się pewnie wcisnąć między nich i jakoś się z nimi przepychać, ale najwyraźniej lepiej się czuje, jedząc w samotności.
-**Ishmael** (*Liu Section 4*): …Ała, gorące. Tak, słucham.
+**Ishmael** (*Sekcja 4 Stowarzyszenia Liu*): …Ała, gorące. Tak, słucham.
 **Ishmael:** Teraz…? Właśnie jem, może później…
 **Ishmael:** Rozumiem…
 No tak, może to wszystko przez pracę.
-**Kind Restaurant Owner** (*Beef Noodle Restaurant*): Ojejku, znowu nie dojedzone i lecisz?
+**Życzliwy właściciel restauracji** (*Jadłodajnia z zupą wołową*): Ojejku, znowu nie dojedzone i lecisz?
 **Ishmael:** Ach… Przepraszam. Proszę zrobić tak jak ostatnio.
-**Kind Restaurant Owner:** Zapakować i przechować, tak? Ano dobrze~
+**Życzliwy właściciel restauracji:** Zapakować i przechować, tak? Ano dobrze~
 Najwyraźniej nie pierwszy i nie drugi raz Ishmael zostawiała jedzenie przez wezwanie.
 **Ishmael:** Tak, jestem na zewnątrz. W którą stronę?
 **Ishmael:** Haa… I jeszcze jedno. Owszem, sama prosiłam o takie rozwiązanie, bo trudno mi się zgrać z innymi, ale chciałabym mieć zagwarantowany chociaż czas na posiłek.
@@ -131,21 +131,21 @@ Ishmael ze złością przerwała połączenie.
 Wygląda na to, że nawet w Południowej Sekcji 4 Stowarzyszenia Liu Ishmael należała do najlepszych. Szczególnie dobrze szła jej zamaszysta walka wręcz z szybkim doskokiem, idealna do rozprawiania się w pojedynkę z wieloma wrogami.
 No… co z drugiej strony może znaczyć, że nie pasuje do Stowarzyszenia Liu, którego siłą jest współpraca.
 Gdyby od początku łatwo dopasowywała się do innych, nie musiałaby teraz, przy rozjechanych porach posiłków, zrywać się w połowie jedzenia na zadanie, na które wszyscy mieli wyruszyć razem, prawda?
-**Puny Thug** (*???*): Ugh, kh!
+**Cherlawy zbir** (*???*): Ugh, kh!
 **Ishmael:** Następny.
 I tak Ishmael, z ostentacyjnie gniewną miną, kładzie wrogów jednego po drugim.
-**Panicked Thug** (*???*): Tsk, tej gnidy nie da się przebić przez ten materiał!
-**Panicked Thug:** Aaagh!
+**Spanikowany pirat** (*???*): Tsk, tej gnidy nie da się przebić przez ten materiał!
+**Spanikowany pirat:** Aaagh!
 **Ishmael:** Ha, czymś takim chce się przebić strój Stowarzyszenia?
 Z tak przytłaczającą szybkością, że nawet towarzysze wokół byli lekko skonsternowani. Szło jak burza.
-**Fearful Thug** (*???*): T-ty…
+**Wystraszony zbir** (*???*): T-ty…
 A kiedy pozostali wrogowie zawahali się przed nią…
 …Ishmael kiwnęła na nich ręką i powiedziała:
 **Ishmael:** Zapraszam, wszyscy naraz. Makaron mi rozmókł, więc jestem w podłym nastroju.
 
 ## Fikserka Stoczni Trzonowiec: historia Ishmael — Fikser Stoczni Trzonowiec
 
-**Ishmael** (*Molar Boatworks*): Ech… Ależ tu duchota, naprawdę.
+**Ishmael** (*Stocznia Trzonowiec*): Ech… Ależ tu duchota, naprawdę.
 Nad lepką, zielono połyskującą mielizną roiło się od odgłosów cichego miażdżenia krabich pancerzy i westchnień tak ciężkich, że błoto mogłoby się zapaść.
 **Ishmael:** Czemu to znowu tak nie chce odejść… Ngh!
 Ishmael kilka razy stęknęła z wysiłku, aż w końcu metalowa część z chlupotem spadła w błoto.
@@ -178,14 +178,14 @@ A potem, celując bronią w śmieciokraba ukrytego w głębinie, wymamrotała:
 
 ## Kapitan Pequoda: historia Ishmael
 
-**Ishmael** (*Captain of the Pequod*): ALL HANDS!
+**Ishmael** (*Kapitan Pequoda*): ALL HANDS!
 The child thundered, slamming her giant harpoon upon the ship's deck.
 The Captain stands tall in the middle of a wild and calamitous Lake, on top of her precariously swaying ship.
 **Ishmael:** The Captain wishes to hear your voices! Answers, you dogs! ALL HANDS!
 **Harpunnik:** AYE!!!
 First of the crew to roar was the one covered head to toe in tattoos.
 **Ishmael:** What about the rest of you?! Cat got your tongues? ALL HANDS!!!
-**Sailors** (*The Pequod*): AYE!!!
+**Marynarze** (*Pequod*): AYE!!!
 The crew, their hearts united as one, screams their reply from the top of their lungs to the child's thunders like the roaring waves.
 **Ishmael:** All of you here must already know where this ship has set course to.
 **Ishmael:** Indeed! We have set course to brave the Waves head on!
@@ -195,15 +195,15 @@ They merely look up to the child with conviction in their eyes. As though this w
 **Ishmael:** Yes!
 **Ishmael:** Tonight, we will fell a Whale!
 **Ishmael:** What Whale is that, men?!
-**Sailors:** THE ALL-WITHERING CRIMSON WHALE!!!
+**Marynarze:** THE ALL-WITHERING CRIMSON WHALE!!!
 It's a rather long name, but they have no trouble chanting it in unison.
 But that wasn't the answer this child was looking for. The child slowly but emphatically shakes her head before shouting.
 **Ishmael:** WRONG!
 **Ishmael:** That Whale is a culmination of our goals, our tenacity! It is our purpose!
-**Sailors:** AYE!!!
+**Marynarze:** AYE!!!
 **Ishmael:** Its terrible limbs will constrict around us, strangle us!
 **Ishmael:** Its nightmarish suction cups will attempt to latch onto our ship! Onto the flesh of our dearest crew!
-**Sailors:** …….
+**Marynarze:** …….
 There is no reply. But this silence is not one of fear.
 Instead, they...
 ... smile.
@@ -212,7 +212,7 @@ They all wear a giddy, toothy grin as though a long-awaited present had arrived 
 **Ishmael:** Just as I expected. The crew of the Pequod has no fear for such insignificant things.
 **Ishmael:** Concern yourself with naught but following your Captain's compass! Captain Ishmael's compass!
 **Ishmael:** At the end of that path lies all of our victories! The purpose of this voyage!
-**Sailors:** AYE, CAPTAIN!!!
+**Marynarze:** AYE, CAPTAIN!!!
 **Pierwszy oficer:** Captain, I see a storm ahead! Thunder and lightning strike at the wild sea!
 Another child barges out of the cabins.
 There is a look of urgency in his eyes, yes; but there is no fear. In fact, he wears a slight smile.
@@ -228,11 +228,11 @@ Yet no one moves. No one hides. Not even their eyebrows twitch.
 **Ishmael:** Wait for an opening at the stern of the ship, then make your strike count! Skewer the beast with all your might!
 **Harpunnik:** AYE!!!
 As the crew exchanges rousing speeches with one another, something crimson begins emerging from the depths of the Lake. It begins to approach the water's surface.
-**Thundering Sailor** (*The Pequod*): There's the bastard! The Whale's tail opens!
+**Donośny marynarz** (*Pequod*): There's the bastard! The Whale's tail opens!
 **Ishmael:** Welcome to my ship...
 The child calmly watches as the Whale's gargantuan body breaks through the Lake's surface.
 **Ishmael:** SAY MY NAME!
-**Sailors:** ISHMAEL, CAPTAIN OF THE PEQUOD!
+**Marynarze:** ISHMAEL, CAPTAIN OF THE PEQUOD!
 **Ishmael:** INDEED!
 The child twirls her massive harpoon before aiming it straight toward the Whale's tail.
 **Ishmael:** Crimson Whale, you shall know and call my name as well.
@@ -240,7 +240,7 @@ The child twirls her massive harpoon before aiming it straight toward the Whale'
 The gaslight inside her harpoon burned brighter and hotter as though it was responding to the crew's passion.
 **Ishmael:** Let the flames of my harpoon be your guiding light!
 **Ishmael:** And everything shall come to be! My purpose awaits! Your purpose awaits!
-**Sailors:** AYE!!!
+**Marynarze:** AYE!!!
 There is burning fervor in the eyes of the crew. But their gaze is fixed onward, clear and focused.
 The child takes a sweeping look at her crew and their conviction...
 **Ishmael:** ALL HANDS!
@@ -253,12 +253,12 @@ The Edgar Manor, wreathed in the ambient sunlight, is full of sounds of brooms a
 Butlers of the Edgar Family are busy with their last-minute deep cleaning of the manor before the wolven hunt.
 Brooms brushing against the floor. Dishes clattering against one another. Loud, bustling footsteps.
 The child is quietly and impassively dusting the window frames amidst that clamor.
-**Ishmael** (*Edgar Family*): Come on, let's try not to neglect these out-of-the-way corners.
+**Ishmael** (*Ród Edgarów*): Come on, let's try not to neglect these out-of-the-way corners.
 The child would normally have quietly taken care of it herself without telling anyone, but...
 ... now that they're all busily preparing for the hunt, she decided to give them a warning to avoid drawing the ire of her Master or the Chief Butler.
 It may have sounded a tad nosy, but... it was her own way of caring for the other Butlers.
 **Ishmael:** Even a pinch of dust particles could be dangerous for our Master, you know.
-**Butler Colleague** (*Edgar Family*): S-sorry. I'll be more careful from now on.
+**Kolega Butler** (*Ród Edgarów*): S-sorry. I'll be more careful from now on.
 **Ishmael:** C'mon. The hunt's coming up, so let's keep ourselves in tip-top shape, alright?
 Of course, she wasn't just worried for her fellow Butlers.
 It was clear from the way she spoke that she cared terribly for her Master.
@@ -269,13 +269,13 @@ Perhaps that is why...
 ... the child does not tell the Chief Butler whenever the other child—her Master—indulges in alcoholic drinks.
 That is why the child does not even dare open the window when her Master is home—for fear of letting chill winds into the manor.
 Her devotion to her Master almost appears like a blind obsession.
-**Butler Colleague:** Do you think Master would've been... less ill, had he not been hunting for the wolf?
+**Kolega Butler:** Do you think Master would've been... less ill, had he not been hunting for the wolf?
 **Ishmael:** I doubt it. Master had already lost his arm and Miss Isabella even before the hunt started.
-**Butler Colleague:** Yeah, but...
+**Kolega Butler:** Yeah, but...
 **Ishmael:** Besides, it doesn't matter whether our Master gives up his hunt or not. Because that wolf won't.
 **Ishmael:** ... He won't stop until he's taken everything that our Master has.
 **Ishmael:** ... Oh, speaking of which, didn't that wolf love... uh, um...
-**Butler Colleague:** Huh? Love? What are you talking about?
+**Kolega Butler:** Huh? Love? What are you talking about?
 **Ishmael:** ... Uh, what was it again...? Haah, it's nothing. Sorry, I have no idea where that came from.
 There was a large hole where that child once stood. The child who was likely the cause of all this misery.
 This child grew puzzled as she suddenly felt the fog of memory from this casual conversation.
@@ -286,7 +286,7 @@ The sun hangs over the horizon.
 The terrible wailings of those pulled from the other side begin to echo from nearby.
 The great rumbling begins to intensify within the halls of the manor.
 Past the window were the forces of the dead, wreathed under the orange light of the eventide, swarming up toward the manor.
-**Gregor** (*Edgar Family*): Even as I remain awake does that endless nightmare seek to claim me...
+**Gregor** (*Ród Edgarów*): Even as I remain awake does that endless nightmare seek to claim me...
 **Ryōshū** (*Chief Butler*): They're nothing but weaklings. An advance party... I see. The wolf caught wind of our hunt, I suppose.
 The other child—her Master—draws his sabre and readies himself. But the child shakes her head.
 **Ishmael:** Master. Lady Ryōshū. Leave them to me.
@@ -309,71 +309,71 @@ Doesn't seem like housekeeping will cause them to run late to the hunt.
 
 ## P10810 — Zachodnia Sekcja 3 Stowarzyszenia Zwei
 
-**Fixer on the Podium** (*Zwei West Section 3 Director*): ... This contract lasts three days. Any non-Nest residents during this period will not be a priority protection target.
-**Ishmael** (*Zwei West Section 3*): Three-day contract... priority protection targets... Nest residents...
+**Fikser na mównicy** (*Dyrektor Sekcji 3 Zwei Zachód*): ... This contract lasts three days. Any non-Nest residents during this period will not be a priority protection target.
+**Ishmael** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): Three-day contract... priority protection targets... Nest residents...
 Dozens of people are lined up in rows and columns in an empty lot. The hot sun blazes over their shoulders.
 The child quietly whispers, repeating the information listed in the briefing by the Association. Her eyes are full of fervor.
 After spending several years living under the punitive and ambiguous laws of the Great Lake, this behavior naturally became something of a habit to her.
 She repeated and memorized whatever information was given to her like it was her duty to do so.
-**Fixer on the Podium:** X Corp. has requested the help of the adjacent M Corp.'s Order of the Lunar Visage, but they will not be a part of this contract; they are currently absent on an expedition.
-**Fixer on the Podium:** Even so, the alloy excavation site we are responsible for is comparable to the size of this village in District 24. Therefore, it can be said that the difficulty of this mission isn't too—
+**Fikser na mównicy:** X Corp. has requested the help of the adjacent M Corp.'s Order of the Lunar Visage, but they will not be a part of this contract; they are currently absent on an expedition.
+**Fikser na mównicy:** Even so, the alloy excavation site we are responsible for is comparable to the size of this village in District 24. Therefore, it can be said that the difficulty of this mission isn't too—
 **Ishmael:** No assistance from a Wing... If it's in an alloy excavation site, then it's gotta be pretty risky... and the size of the area we're responsible for is... huh?
 She is always like this whenever they are about to depart on a new contract.
 Most other fixers are yawning or zoning out, staring at the clouds go by, but she is fully focused on the briefing.
 Then...
-**Fixer on the Podium:** You are recognized, Knight Ishmael of Section 3.
+**Fikser na mównicy:** You are recognized, Knight Ishmael of Section 3.
 ... she'd ask a question whenever she grew curious about something, just like she's doing now.
 **Ishmael:** Isn't the protection of that excavation site currently managed by District 24 Advanced Excavation Fellowship and X Corp. Alloy Guardians? I know it's near the border, but it's still within a Nest, isn't it?
-**Fixer on the Podium:** X Corp. sent us a notice of cooperation request. They will be absent from the site for about three days, apparently.
-**Fixer on the Podium:** That is why the Zwei were contracted to protect that designated area, normally under their jurisdiction, within District 24. Does that answer your question, or do you have any further questions?
+**Fikser na mównicy:** X Corp. sent us a notice of cooperation request. They will be absent from the site for about three days, apparently.
+**Fikser na mównicy:** That is why the Zwei were contracted to protect that designated area, normally under their jurisdiction, within District 24. Does that answer your question, or do you have any further questions?
 **Ishmael:** No, that does answer my question.
 The child shook her head before standing with her hands behind her back. She tried to focus on the briefing again.
 ... If it weren't for the annoying chatter coming from behind her row, that is.
-**Disgruntled Colleague** (*Zwei West Section 3*): More territory protection contracts? It's starting to get old.
-**Whiny Colleague** (*Zwei West Section 3*): Should've applied for the Order of the Land's End. At least the expeditions into the Ruins would've kept things interesting.
-**Disgruntled Colleague:** M Corp.'s right next door anyway. This whole endeavor is pointless...
+**Niezadowolony kolega** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): More territory protection contracts? It's starting to get old.
+**Marudny kolega** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): Should've applied for the Order of the Land's End. At least the expeditions into the Ruins would've kept things interesting.
+**Niezadowolony kolega:** M Corp.'s right next door anyway. This whole endeavor is pointless...
 **Ishmael:** Ahem.
 The child coughed lightly then whipped around in hopes of putting a stop to that incessant chatter once and for all.
 Of course, the child's every word was dripping with barely-suppressed annoyance.
 **Ishmael:** Can you zip it and pay attention to the briefing, please?
-**Disgruntled Colleague:** We're paying attention.
+**Niezadowolony kolega:** We're paying attention.
 **Ishmael:** Oh yeah? Are you though?
 **Ishmael:** Four minutes ago, the director already answered your complaints by explaining that M Corp.'s Order of the Lunar Visage doesn't have the time or resources to help us out because they're busy with an expedition.
-**Whiny Colleague:** Eh, he's probably just saying that to keep us on our toes. Remember our last contract when they said that there wouldn't be any reinforcements... and there were?
+**Marudny kolega:** Eh, he's probably just saying that to keep us on our toes. Remember our last contract when they said that there wouldn't be any reinforcements... and there were?
 **Ishmael:** You know what they call X Corp.'s excavation sites, right? Hellholes. Literal hellholes. We *do* have to stay on our toes, because who knows what kind of monster might come crawling out of that dungeon? Seriously, it's—
 The child curled her fists and let out a frustrated sigh.
 **Ishmael:** Haah... nevermind. You do you, I guess. Keep going like that and you'll eventually find yourselves up shit creek without a paddle.
-**Whiny Colleague:** F-fine. Why don't you quit staring at us and pay attention to the podium?
+**Marudny kolega:** F-fine. Why don't you quit staring at us and pay attention to the podium?
 Perhaps her threats worked. The child was allowed to focus fully on the director's briefing...
 ... but it wasn't long before the chatter resumed.
 The child had given up on lecturing them, however.
 It was better to tune them out and focus on the briefing, rather than trying to get them to shut up.
 And the wisdom of her choice became apparent not long after the briefing.
-**Terrified Citizen** (*District 24*): H-help! Monsters, from the tunnels...!
+**Przerażony obywatel** (*Dystrykt 24*): H-help! Monsters, from the tunnels...!
 A terrified civilian is shuddering, cornered at a dead end of a tunnel.
 Next to the civilian are two dead bodies in armors, sprawled unceremoniously on the floor.
 It was clear what happened here.
-**Terrified Citizen:** Nngh... I knew that things were too good to be true when I excavated a superalloy microwave from this tunnel...
+**Przerażony obywatel:** Nngh... I knew that things were too good to be true when I excavated a superalloy microwave from this tunnel...
 The various types of the excavation site's monsters and their environs had been explained in detail during the briefing, but these two Fixers, who neglected to pay attention, did not know what to do in case of an emergency and met their demise.
 This was the consequence of even the briefest moment of laxity in the City.
 One of the monsters picked up a spiked bat it found in the excavation site and charged the miner...
-**Terrified Citizen:** Gah...!
+**Przerażony obywatel:** Gah...!
 The civilian closed his eyes, realizing that this was to be his final few seconds on earth.
 **Ishmael:** I knew it. Glad I got to you in time.
 But a greatsword that appeared from outside his line of sight stopped the spiked bat dead in its striking arc.
 Instead of the crushing sensation of the spiked bat to his face, however, the civilian heard the sound of metal striking against metal. He carefully opened his eyes.
-**Terrified Citizen:** Y...you're... a Fixer...? But I was told that this excavation zone was assigned only two of you guys...?
+**Przerażony obywatel:** Y...you're... a Fixer...? But I was told that this excavation zone was assigned only two of you guys...?
 **Ishmael:** I was doing some extra patrols in this area. Had a bad feeling that something might've gone wrong.
-**Terrified Citizen:** P-please be careful! They already killed two of your colleagues... If they kill you too, I'm really done for!
-**Terrified Citizen:** Gah, what can one Fixer do what two of 'em couldn't...?!
+**Przerażony obywatel:** P-please be careful! They already killed two of your colleagues... If they kill you too, I'm really done for!
+**Przerażony obywatel:** Gah, what can one Fixer do what two of 'em couldn't...?!
 **Ishmael:** Yeah, I can see that. Wish I could tell them 'I told you so' right about now.
 Despite the civilian's worry, the child had no problem repelling the monsters' attacks from all directions.
 At first, the monsters attacked her with abandon, emboldened by her passive, defensive stance...
-**Monster of the Tunnels** (*???*): Keeh...!?
+**Potwór z Tuneli** (*???*): Keeh...!?
 ... But they all soon found themselves rolling on the ground, gripping their arms, and howling in pain.
 The recoil from striking her greatsword was actually hurting them.
 **Ishmael:** Now sit tight behind me until the reinforcements get here.
-**Terrified Citizen:** H-how long can you hold out for?
+**Przerażony obywatel:** H-how long can you hold out for?
 **Ishmael:** Well, let's see...
 **Ishmael:** Three days should be a piece of cake.
 The serenity of her dry statement heavily contrasted with the peril that surrounded her.
@@ -385,29 +385,29 @@ And the child, who was polishing her greatsword to get the dirt off its blade.
 
 ## P10811 — Wicedowódca Klanu Kurokumo
 
-**Underling** (*Kurokumo Clan*): Captain, about the— uh...
-**Ishmael** (*Kurokumo Clan Captain*): …….
-**Underling:** My deepest apologies. I did not realize that you were cleaning the Kokuuntō...
+**Podwładny** (*Klan Kurokumo*): Captain, about the— uh...
+**Ishmael** (*Wicedowódca Klanu Kurokumo*): …….
+**Podwładny:** My deepest apologies. I did not realize that you were cleaning the Kokuuntō...
 **Ishmael:** Don't worry about it. You must have something important to report.
 **Ishmael:** ... If you don't, then I suppose I might delay cleaning my blade until later.
-**Underling:** I-it's about the Library! The Library, ma'am!
+**Podwładny:** I-it's about the Library! The Library, ma'am!
 **Ishmael:** ... You just saved your life. I was just kidding, of course.
-**Underling:** Phew...
+**Podwładny:** Phew...
 I didn't have very high expectations anyway, but... There was nothing new about our former Captain this time either.
 When we first heard the news of her disappearance, we wondered if she'd pissed off the wrong Capo of the Thumb or something... We'd always get so worried about her whenever she had to interact with the Thumb, given her very distinct lack of filters.
 But, when we heard from the Thumb that she hadn't stopped by to pay our tributes, we realized that she'd been done in by that 'Library'.
-**Underling:** Captain, the entire City must know about the Library by now. And it's not like the Kurokumo Clan's short on people on the case.
-**Underling:** But we haven't been able to hear a peep about that 'Library'... what if it's just a rumor?
+**Podwładny:** Captain, the entire City must know about the Library by now. And it's not like the Kurokumo Clan's short on people on the case.
+**Podwładny:** But we haven't been able to hear a peep about that 'Library'... what if it's just a rumor?
 **Ishmael:** Are you implying that the former Captain has abandoned our Syndicate?
 **Ishmael:** I suppose that could also be an explanation. She's not the kind of person to go quietly in some ditch... I can't think of any other reason she might disappear like this without a trace.
-**Underling:** We did hear that the site of the former L Corp. had suddenly turned into an empty lot, but...
+**Podwładny:** We did hear that the site of the former L Corp. had suddenly turned into an empty lot, but...
 **Ishmael:** That is quite the ridiculous news as well... haah.
-**Underling:** Captain... I understand that it hasn't been too long since the sakazuki ceremony, but it's not exactly rare for someone to just disappear like that. Especially in our line of work.
-**Underling:** I am just as confused as you are as to how this happened, but... you must steel yourself. For our Syndicate.
+**Podwładny:** Captain... I understand that it hasn't been too long since the sakazuki ceremony, but it's not exactly rare for someone to just disappear like that. Especially in our line of work.
+**Podwładny:** I am just as confused as you are as to how this happened, but... you must steel yourself. For our Syndicate.
 **Ishmael:** ... But I can't stop the search now. While I will take your words into account, I—
-**Underling:** But *you* are our Captain, now...!
+**Podwładny:** But *you* are our Captain, now...!
 **Ishmael:** Hm, my blade is still slick with blood. I wonder if I can get some more use out of it before I'll have to clean it fully.
-**Underling:** ... Allow me to excuse myself.
+**Podwładny:** ... Allow me to excuse myself.
 Haah.
 Well, I did think that this position would be mine were it to ever become vacant for whatever reason, but I didn't think it would happen this soon. Or this abruptly, for that matter.
 No instructions on what to do, what my responsibilities are, nothing. When I walked into this room after that hasty and chaotic succession ceremony, this blade alone, marked with four characters signifying 'The Thirty-Fourth', greeted me.
@@ -421,7 +421,7 @@ The gathering of Thumb subsidiaries was... in three days.
 **Ishmael:** Looks like I'll at least get to see some blood soon.
 I can't help but grin a little at this news. I suppose I'm not in a Syndicate for nothing—the thrill of battle, the feeling of swinging my blade in a fight is my only outlet for my frustrations.
 Three days later...
-**Heathcliff** (*Kurokumo Clan*): ... Captain.
+**Heathcliff** (*Klan Kurokumo*): ... Captain.
 **Ishmael:** Didn't you get all giddy and reward yourself another layer of enhancement tattoos when I became a Captain? How come they've already reduced you to this bloodied pile of raggedy flesh, Heathcliff?
 **Heathcliff:** There was a shitload of 'em... Heh, I did quite alright considering the odds, didn't I?
 This same guy who's presently giving me the snark also gave me a ninety-degree bow when he first joined the Syndicate, going on and on about how he'll always worship me as his superior...
@@ -434,7 +434,7 @@ He might be a dumbass, but he's one tough bastard.
 So, as his Captain, in return for his services...
 **Ishmael:** What, did you think that you no-name rabbles could surpass Kurokumo Clan by making an alliance?
 ... I suppose I'll have to make sure my underlings' efforts weren't for nothing. They did clear a path to their Syndicate boss against such overwhelming odds.
-**???** (*Syndicate Rep*): Listen. At the end of the day, we're all just dogs eating from the same bowl the Thumb tosses us. I never wanted things to come to this!
+**???** (*Szef syndykatu*): Listen. At the end of the day, we're all just dogs eating from the same bowl the Thumb tosses us. I never wanted things to come to this!
 **???:** But you brought this upon yourselves! You just couldn't resist hoarding all that territory, huh? You said so back at the gathering!
 Fuck off. You've been jumping at every opportunity to bury me.
 **???:** Yo. 'Captain' girl. We've already drawn our swords, haven't we? Let's not waste any more time.
@@ -452,8 +452,8 @@ Ah, yes...
 
 ## P10812 — Kandydat na głowę rodu
 
-**Ishmael** (*Jia Family*): Ugh... Makes you wonder why they even hold these banquets, doesn't it?
-**Yi Sang** (*Ishmael's Clan*): Had they come, they would have done naught but bring displeasure to you; have you not said as such yourself?
+**Ishmael** (*Ród Jia*): Ugh... Makes you wonder why they even hold these banquets, doesn't it?
+**Yi Sang** (*Klan Ishmael*): Had they come, they would have done naught but bring displeasure to you; have you not said as such yourself?
 **Ishmael:** I... guess that's true.
 The child walked out of the banquet hall and let out a deep sigh, folding her fan.
 All she got for attending a Daguanyuan banquet for once...
@@ -535,12 +535,12 @@ The child's expression hardened with the realization that she was under even gre
 **Ishmael:** The hares... the rats... No, there's more...?
 **Yi Sang:** Our clan is under attack. They must have allowed the Mao to strike them in the dark... as the rat swarm is coming to overwhelm us.
 **Ishmael:** And here I was, wondering where you'd all gone instead of coming to my banquet.
-**???** (*Jia Family*): Hm? That is such a heartless thing to say, Ishmael.
+**???** (*Ród Jia*): Hm? That is such a heartless thing to say, Ishmael.
 **???:** I was the only one who filled a seat at that barren banquet of yours at Dahuating, wasn't I?
 **Ishmael:** ... Big brother Baoyu?
 **Ishmael:** Huh. So much for trusting anyone in this stupid house.
 **Ishmael:** Looks like you've found a hidden knack for knifing people in the back while I was gone, huh?
-**Jia Baoyu** (*Jia Family*): Hm~ are you sure 'knack' is the right word? Please, I've learned and studied hard for this.
+**Jia Baoyu** (*Ród Jia*): Hm~ are you sure 'knack' is the right word? Please, I've learned and studied hard for this.
 **Ishmael:** How did you even get ahold of the snakes' leashes— Ah. I guess all this questioning is kinda pointless, huh.
 **Jia Baoyu:** Hehe...
 He carries himself with the air of an enlightened person, but the child knows that it's all a charade.
@@ -571,19 +571,19 @@ The struggle against the current, surviving through these deadly, painful circum
 The presence of observers in a gambling den does not guarantee that games played there will be completely fair and just. It’s not even a moral obligation.
 Sometimes, the rule itself may state that one may freely cheat as long as they manage to avoid the eyes of us observers–or that even if we were to recognize certain sleights-of-hand, as long as no one else on the table calls it out, we’re not necessarily obligated to intervene.
 The rules we were called today to observe were…
-**Loudmouthed Gambler** (*J Corp. Resident*): Hah! 8 Kkeut! That's 8 points for me!
-**Grumbling Gambler** (*J Corp. Resident*): Oh, dammit! That beats mine by 2 points!
+**Hałaśliwy hazardzista** (*Mieszkaniec J Corp.*): Hah! 8 Kkeut! That's 8 points for me!
+**Zrzędliwy hazardzista** (*Mieszkaniec J Corp.*): Oh, dammit! That beats mine by 2 points!
 … "One-Hundred Flowers' Swirl."
 We were called to observe games of Hwatu—an all-out war of flowers like its namesake, if you will—a battlefield wherein the blossoming chaos of sundry petals hides the poison-kissed weeds from plain sight.
 So, while we overlook those who know their place and keep their underhanded tactics low-key…
 *snap*
-**Loudmouthed Gambler:** The hell?!
+**Hałaśliwy hazardzista:** The hell?!
 … if a poisonous flower blooms too large and elaborate, drawing the ire of other flowers… we cut it off by its roots.
-**Grumbling Gambler:** …?! O-observer? I-is there anything we can help you with…?
-**Ishmael** (*Jeong's Office Rep*): “Behave yourselves. Overplay your tricks, and we'll catch you.”
+**Zrzędliwy hazardzista:** …?! O-observer? I-is there anything we can help you with…?
+**Ishmael** (*Szef Biura Jeonga*): “Behave yourselves. Overplay your tricks, and we'll catch you.”
 **Ishmael:** Remember? I'm sure I shared that rule with everyone before today's games began.
-**Grumbling Gambler:** D-dammit, I knew it! I knew that piece of shit’s been cheating all night long!
-**Grumbling Gambler:** Hot damn! Gold tier sure is on another level! Silver-tier games didn't have these keen-eyed observers to catch them cheaters!
+**Zrzędliwy hazardzista:** D-dammit, I knew it! I knew that piece of shit’s been cheating all night long!
+**Zrzędliwy hazardzista:** Hot damn! Gold tier sure is on another level! Silver-tier games didn't have these keen-eyed observers to catch them cheaters!
 … These casinos run on a… membership system.
 The said membership system is multi-tiered from Silver to Diamond; of course, higher tiers provide additional benefits to the guests of J Corp.’s gambling dens, but what matters more is…
 … that climbing the ladder grants access to seats in higher-tier games.
@@ -591,42 +591,42 @@ With higher-tier memberships come higher stakes, higher rollers, and higher leve
 So, the gamblers always dream of advancing their placement in the membership tier system.
 Silver-tier games rarely ever hire us observers. We don't come cheap, of course, but the Silver-tier games' smaller scale doesn't really warrant the scrutiny anyway.
 Gold is where people like us start showing up. We are hired to observe these professional-level games, and catch participants with particularly sticky hands... like this one.
-**Loudmouthed Gambler:** Come on, man. I know I've been on a roll tonight, but cheating? Really? You're breaking my heart here.
-**Loudmouthed Gambler:** You'd better have ironclad evidence to hit the brakes.
+**Hałaśliwy hazardzista:** Come on, man. I know I've been on a roll tonight, but cheating? Really? You're breaking my heart here.
+**Hałaśliwy hazardzista:** You'd better have ironclad evidence to hit the brakes.
 **Ishmael:** And you must be new here. Do you really think your Silver-tier attitude'll fly here? You think you're still at some dingy den where you can get off scot-free from scrutiny by being the loudest person in the room?
 **Ishmael:** Listen. I can't just sit here and watch you use wishpower to blatantly flip one game after another in your favor, okay?
-**Grumbling Gambler:** Really, wishpower? You little—
-**Loudmouthed Gambler:** Seriously, man? Are you talking about this tattoo on my arm? This ain't anything special, it's just a tattoo of a centipede! What, too icky for you?
+**Zrzędliwy hazardzista:** Really, wishpower? You little—
+**Hałaśliwy hazardzista:** Seriously, man? Are you talking about this tattoo on my arm? This ain't anything special, it's just a tattoo of a centipede! What, too icky for you?
 **Ishmael:** Hm. That's a funny-looking "centipede" you've got there. Poor thing's only got 10 legs. Seems hardly enough to crawl about, given its size.
-**Grumbling Gambler:** I knew it! It had more legs earlier!
-**Loudmouthed Gambler:** W-what are you suggest—
+**Zrzędliwy hazardzista:** I knew it! It had more legs earlier!
+**Hałaśliwy hazardzista:** W-what are you suggest—
 Oh boy. Look at him go, spilling water all over his arm.
-**Loudmouthed Gambler:** Alrighty! Take a good look at this. If it were a wishpower tattoo sticker, scrubbing it like so... would've erased it, yeah? But—
+**Hałaśliwy hazardzista:** Alrighty! Take a good look at this. If it were a wishpower tattoo sticker, scrubbing it like so... would've erased it, yeah? But—
 **Ishmael:** I suppose that excuse has worked for you before in Silver-tier games.
 **Ishmael:** But anyone who's been in the game for long enough knows about procedures that actually tattoo wishpowers to your skin.
-**Loudmouthed Gambler:** I-I...!
-**Grumbling Gambler:** Heh, serves you right. That's what you get for disrespectin' the observer's presence—
+**Hałaśliwy hazardzista:** I-I...!
+**Zrzędliwy hazardzista:** Heh, serves you right. That's what you get for disrespectin' the observer's presence—
 **Ishmael:** What are you babbling on about, cheater?
-**Grumbling Gambler:** Uh...?
+**Zrzędliwy hazardzista:** Uh...?
 Let's see... where did I sense the strongest ripples...?
 It's thanks to him that I managed to snag that wishpower-user, too.
 Ah, bingo.
 **Ishmael:** You've placed a chip inside that Hwatu card, didn't you? That way, you can tell what card it is even with its face down.
-**Grumbling Gambler:** I'm sorry, I don't—
+**Zrzędliwy hazardzista:** I'm sorry, I don't—
 **Ishmael:** Listen up, people.
 **Ishmael:** We're in J Corp. The origin of both wishpower and the Singularity capable of "locking anything safely."
 **Ishmael:** I know it's gotten a bit cheaper to lock little things like cards nowadays, but...
 *crack*
 **Ishmael:** ... storing chips inside cards... this is such an obvious cheat, man. I see this exact trick at least twice a week.
-**Grumbling Gambler:** N-no way... But... but they said these locks are literally impossible to open...?
+**Zrzędliwy hazardzista:** N-no way... But... but they said these locks are literally impossible to open...?
 **Ishmael:** You've got some nerve thinking that a professional observer like myself wouldn't carry an F Corp. All-purpose Unlocker Fairy with me...
 **Ishmael:** Anyways, as per the rules stipulated, both of you are to give up your hands. Arms out, please—
-**Loudmouthed Gambler:** ... O...
-**Loudmouthed & Grumbling Gamblers** (*J Corp. Resident*): ... Oh, fuck it!!!
+**Hałaśliwy hazardzista:** ... O...
+**Hałaśliwy & zrzędliwy hazardzista** (*Mieszkaniec J Corp.*): ... Oh, fuck it!!!
 *sigh* Are these people ever going to accept the consequences of their actions?
 Just admit they got caught cheating, lose their hands, big deal. Why make a mess and end up writhing around with their entrails splayed across the floor?
 **Ishmael:** Nice try...
-**Grumbling Gambler:** Ngh, that bullet cost me a damn fortune...
+**Zrzędliwy hazardzista:** Ngh, that bullet cost me a damn fortune...
 **Ishmael:** ... but I hope you weren't counting on beating us observers.
 Slice the runner from his right shoulder down to his left hip...
 ... as for the pipe gun-toting fool, chop off his arms, then cut him horizontally by his abdomen.
@@ -665,8 +665,8 @@ There's no other way to put it. Looks like the biggest winner in today's games..
 
 ## P10814 — Dom Pająków: Uczeń ze Środkowego Palca
 
-**Ishmael** (*The Middle Apprentice*): You're working late tonight? Why?
-**Outis** (*The Middle Nursefather*): There's this tricky Vengeance they're having some trouble avenging.
+**Ishmael** (*Uczennica Środkowego Palca*): You're working late tonight? Why?
+**Outis** (*Ojciec Środkowego Palca*): There's this tricky Vengeance they're having some trouble avenging.
 **Outis:** So, as a Great Sister, I decided to avenge it in their stead.
 **Outis:** Is there something you need my help with? I thought you've already finished your homework for the week, Kiddo.
 **Ishmael:** I mean, it's... Staying home all day can get a bit boring, y'know...?
@@ -699,44 +699,44 @@ Perhaps it was because she had already gone through them all, or perhaps she had
 **Ishmael:** ... Welp, mama *did* say that I can go out and play today.
 The child turned the TV off with a dissatisfied pout before raking her eyes through the pages of her Book. Her hands searched for her weapon, and once her grip found the blade, she smoothly jumped to her feet.
 She then rushed out of her room as though the sheer size of it had become an oppressive weight she could no longer bear alone.
-**Little Brother** (*The Middle*): Hmm? That chain...
+**Młodszy Brat** (*Środkowy Palec*): Hmm? That chain...
 The Vengeances listed in the Book are shared among the members of The Middle, so sometimes, the child would encounter the so-called "Brothers" and "Sisters" of the Finger.
 For better or worse, most members of The Middle were completely unaware of who the child was or the organization she belonged to,
 but the Chain of Loyalty around her arms told them that she was, perhaps, one of them.
-**Little Brother:** Haven't seen you around before... You a newbie?
-**Little Brother:** This ain't the kind of Vengeance you can cross out without backup... Why'd they send a new Sister out here all on her own?
+**Młodszy Brat:** Haven't seen you around before... You a newbie?
+**Młodszy Brat:** This ain't the kind of Vengeance you can cross out without backup... Why'd they send a new Sister out here all on her own?
 **Ishmael:** Uh, um... I... uh...
 By the time you'd become a Big Brother or a Sister of The Middle, however, there were certain things that you could pick up without meaning to.
 They may come in the form of a warning written in fine print in the corner of the page, or rumors regarding a Great Sister who had forsworn the absolute loyalty to which every member of The Middle is expected to adhere.
-**Big Brother** (*The Middle*): Wait a minute. You... Are you Great Sister Outis's daughter?
+**Starszy Brat** (*Środkowy Palec*): Wait a minute. You... Are you Great Sister Outis's daughter?
 **Ishmael:** Oh! You know my mama?
-**Big Brother:** ... Yeah, I know *of* her.
-**Big Brother:** But first, let's hear who you're here for. What Vengeance are you here to avenge?
+**Starszy Brat:** ... Yeah, I know *of* her.
+**Starszy Brat:** But first, let's hear who you're here for. What Vengeance are you here to avenge?
 **Ishmael:** Sol Office. Not only are they behind on protection fees, but they also killed The Middle Sibling who went there to collect, so...
-**Big Brother:** Tsk. Guess we share the same target.
-**Big Brother:** Man, I thought I asked Sis to make sure that our targets won't overlap.
+**Starszy Brat:** Tsk. Guess we share the same target.
+**Starszy Brat:** Man, I thought I asked Sis to make sure that our targets won't overlap.
 **Ishmael:** Um... Do you think... I can join you?
-**Big Brother:** Well, it's true you're part of The Middle, but you're not exactly family, so...
+**Starszy Brat:** Well, it's true you're part of The Middle, but you're not exactly family, so...
 It was just as the Big Brother said. The child was, indeed, part of The Middle, but she wasn't a full member of the Syndicate.
 She was wearing the Chains of Loyalty, but was not granted the Vengeance Tattoos the Brothers and Sisters shared—which meant she had no choice but to use The Middle *Styled* Augmentation Tattoos.
 On top of that, she never received a title. She was Sister to no one in The Middle.
 In any serious discussion of the child's affiliation, it would be more accurate to say she belonged to the House of Spiders rather than The Middle.
-**Big Brother:** …….
+**Starszy Brat:** …….
 Still, the Big Brother needed to ensure the survival of his younger Siblings and carry out the Vengeance.
 And for that purpose, there were clear benefits to having someone of her strength join the fight.
 The Middle's Big Brother decided to make an exception just for today.
-**Big Brother:** We'll let you come with us... until we take care of this Vengeance.
-**Big Brother:** But under one condition: you will not talk to, let alone discuss the matters of your organization with, my younger Siblings.
+**Starszy Brat:** We'll let you come with us... until we take care of this Vengeance.
+**Starszy Brat:** But under one condition: you will not talk to, let alone discuss the matters of your organization with, my younger Siblings.
 **Ishmael:** ... Okay.
-**Big Brother:** Here comes the Fixers... Right on time.
-**Big Brother:** Don't even bother checking the Book for their punishment, boys and girls. They killed one of us, and that's a crime that deserves nothing but the complete and total obliteration of their being. Get 'em!
-**Little Brother:** On it, Big Bro!
+**Starszy Brat:** Here comes the Fixers... Right on time.
+**Starszy Brat:** Don't even bother checking the Book for their punishment, boys and girls. They killed one of us, and that's a crime that deserves nothing but the complete and total obliteration of their being. Get 'em!
+**Młodszy Brat:** On it, Big Bro!
 With the child on their side, it wasn't long before the battle ended in The Middle's decisive victory.
 Each flourish of the child's blade cut cleanly through the mayhem of the brawl, quickly turning the tide of the battle...
 ... and the child's intimate knowledge of the Fixers' techniques made quick work of their Office Rep., ending the battle with one of her blades slashing through the enemy leader's jugular.
 **Ishmael:** Hah, we totally owned them. Let's face it! I totally carried the team—
 **Ishmael:** Uh... guys...?
-**Big Brother:** Well, that's a job well done. Let's head back.
+**Starszy Brat:** Well, that's a job well done. Let's head back.
 But the Siblings do not utter a word of acknowledgement for the child, whose placement among them was quite awkward.
 Led by their Big Brother, The Middle crew hurried away, turning their backs on the child without giving her so much as a chance to bid them farewell.
 **Ishmael:** And they're gone...
@@ -809,8 +809,8 @@ The Blade Lineage is no more. But you and I, Mentor... *We* survived.
 And the living have their own responsibilities they must see to.
 Whichever journey you embark on—whether you choose to take up the blade again, abandon it forever, fulfill your responsibilities to the Blade Lineage, or return to S Corp....
 ... never lose sight of what you must do... No. Never lose sight of where you heart *really* wishes to go.
-**???** (*LCD OSIR Team*): *yawn* Junior, ya still writing? It's for the hat guy, right?
-**Ishmael** (*LCD OSIR Team*): ... Well, it is, but I guess I just had a lot on my mind that I wanted to tell him.
+**???** (*Zespół Dedukcji Terenowej LCD*): *yawn* Junior, ya still writing? It's for the hat guy, right?
+**Ishmael** (*Zespół Dedukcji Terenowej LCD*): ... Well, it is, but I guess I just had a lot on my mind that I wanted to tell him.
 **???:** So, how are ya feelin' about today? Got the butterflies? No anxiety attacks? It's your first real mission with those spankin' new arms.
 **Ishmael:** A bit anxious, yeah. But I'm not afraid. I feel...
 **Ishmael:** ... I couldn't feel any better.
@@ -835,7 +835,7 @@ So I've made my way upstairs, hoping to see if this "prison" does visits or, at 
 **Ishmael:** Hmmm...
 **Ishmael:** You look too lost to be a Kaki... yet too eloquent to be a Mannequin...
 **Ishmael:** Huh. It's been quite a while since I've seen a stranger on the third floor.
-**Dubois** (*Stranger*): I-is it that obvious?
+**Dubois** (*Obcy*): I-is it that obvious?
 **Ishmael:** You've been looking all around the shop since you came in, but hardly giving the clothes a second glance. Thought you seemed surprisingly unconcerned about your incredibly disheveled fashion.
 **Dubois:** Aha...
 **Dubois:** A-anyways, I wanted to ask if I could borrow your phone? I need to get in touch with my friends outside, but no one on the first floor seems to know where I can make a call.
@@ -849,7 +849,7 @@ Trying my luck there seems like my best bet, but how many eyeballs would I have 
 **Ishmael:** You've made it to the third floor anyway. Why don't you do yourself a favor and get a nice style makeover?
 **Ishmael:** You could consider switching over to a full kit of Rouge-branded apparel while you're at it...
 **Ishmael:** How about this leather coat, hm?
-**Dubois** (*Customer*): I think it'll look a bit big on me...
+**Dubois** (*Klient*): I think it'll look a bit big on me...
 **Ishmael:** I promise you, an oversized fit is exactly what customers with a frame as slim as yours need. Here, let me help you put it on...
 **Ishmael:** Aha, how's that? Positively dashing, wouldn't you agree?
 **Dubois:** I-it's pretty cool, I guess, but...
@@ -914,12 +914,12 @@ I've probably found enough eyeballs here to afford that coat without a discount.
 | 10805 | Lobotomy E.G.O::Chlupot: historia Ishmael | PL |
 | 10806 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael | PL |
 | 10807 | Fikserka Stoczni Trzonowiec: historia Ishmael | PL |
-| 10808 | Kapitan Pequoda: historia Ishmael | EN (fallback) |
-| 10809 | Butler Rodu Edgarów: historia Ishmael | EN (fallback) |
-| 10810 | P10810 | EN (fallback) |
-| 10811 | P10811 | EN (fallback) |
-| 10812 | P10812 | EN (fallback) |
-| 10813 | P10813 | EN (fallback) |
-| 10814 | P10814 | EN (fallback) |
-| 10815 | P10815 | EN (fallback) |
-| 10816 | P10816 | EN (fallback) |
+| 10808 | Kapitan Pequoda: historia Ishmael | PL |
+| 10809 | Butler Rodu Edgarów: historia Ishmael | PL |
+| 10810 | P10810 | PL |
+| 10811 | P10811 | PL |
+| 10812 | P10812 | PL |
+| 10813 | P10813 | PL |
+| 10814 | P10814 | PL |
+| 10815 | P10815 | PL |
+| 10816 | P10816 | PL |

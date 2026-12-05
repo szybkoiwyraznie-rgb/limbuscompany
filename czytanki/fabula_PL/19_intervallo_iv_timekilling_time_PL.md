@@ -2,7 +2,7 @@
 
 *rok 984-12 · T Corp. · Dystrykt 20*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 18 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 12 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -46,9 +46,9 @@ Don Quixote and Rodya, the two Sinners guaranteed to draw the full attention of 
 **Don Quixote:** W-well, there may be those who seek to interview us after reading this very article, mayhaps...?
 **Ishmael:** Yeah, I'm sure they'll have a grand old time looking for 'wandering bystanders' for an interview. Very descriptive.
 We were standing there for a good moment in a big group, chattering about the article... when someone slowly but smoothly walked between us.
-**Class 2 Collection Staff** (*T Corp.*): Excuse me. Are you Limbus Company employees, by any chance?
+**Poborca 2. klasy** (*T Corp.*): Excuse me. Are you Limbus Company employees, by any chance?
 **Gregor:** ... You fellas are...?
-**Class 2 Collection Staff:** I'm sure you are already aware of the reason for our visit.
+**Poborca 2. klasy:** I'm sure you are already aware of the reason for our visit.
 **Don Quixote:** Ooho! I welcome thee here! Long and hard have I awaited thy arrival!
 **Don Quixote:** Now, now! From whence shall we begin?
 **Rodion:** Woah, is she actually here to interview us?
@@ -56,12 +56,12 @@ We were standing there for a good moment in a big group, chattering about the ar
 **Faust:** I was not told that any... interview... would be taking place...
 **Rodion:** My, where'd Verg go at a time like this~? Now, where'd I put that leftover hair gel from Heath's makeover...?
 **Don Quixote:** Ahem, ahem... Thou may commence.
-**Class 2 Collection Staff:** Alright, then...
+**Poborca 2. klasy:** Alright, then...
 **Don Quixote & T Corp. Staff** (*LCB & T Corp.*): Verily, I shan’t rightly take aaalllll the credit for what we have accomplished there! Will you be making your tax payment in installments?
-**Class 2 Collection Staff:** Hm?
+**Poborca 2. klasy:** Hm?
 **Don Quixote:** Huh?
 Okay, we're clearly not on the same page here...
-**Class 2 Collection Staff:** We are Tax Collectors from T Corp.'s Time Collections Agency, currently on a mission to collect your overdue Time Tax.
+**Poborca 2. klasy:** We are Tax Collectors from T Corp.'s Time Collections Agency, currently on a mission to collect your overdue Time Tax.
 **Yi Sang:** Those ilks are never bringers of good tidings, indeed...
 **Ishmael:** Wait, Time Tax...? No, that doesn't make any sense...
 **Ishmael:** We already paid our Time Tax in full when we went through the T Corp. Nest immigration process. Vergilius said—
@@ -91,14 +91,14 @@ Heathcliff muttered, gesturing toward Sinclair and Hong Lu with his chin.
 **Sinclair:** Mmm... if it'll help pay for the Time Tax, then sure...
 **Hong Lu:** Oh, maybe? I didn't pack much when I left, though...
 **Gregor:** Well, let's hear the damage. How much 'Time Tax' do we owe ya?
-**Class 2 Collection Staff:** ... Khm.
-**Class 2 Collection Staff:** Currently, you are...
-**Class 2 Collection Staff:** ... 10,040,000,000 Ahn behind in Time Tax payments.
+**Poborca 2. klasy:** ... Khm.
+**Poborca 2. klasy:** Currently, you are...
+**Poborca 2. klasy:** ... 10,040,000,000 Ahn behind in Time Tax payments.
 **Dante:** WHAT?!
 **Rodion:** Ah, ha ha ha... Did my hearing get worse or something? I heard uh, a ten... a forty... and the rest just kinda flew right over my head?
 **Hong Lu:** For that much money... Oh, we might have to make a brief stop at my place first!
 **Sinclair:** What other options do we have, if we don't... I mean, if we can't pay the tax?
-**Class 2 Collection Staff:** 'Can't pay the tax' is not an option. Your only options are the following: make your payment with time or money. With interest, of course.
+**Poborca 2. klasy:** 'Can't pay the tax' is not an option. Your only options are the following: make your payment with time or money. With interest, of course.
 **Gregor:** What the hell does 'making payment with time' even mean...?
 Now that I think about it... I remember someone talking about 'paying with time' before. I never really cared to find out what exactly they meant, though...
 **Dante:** Yi Sang? Heathcliff? Know anything about this...?
@@ -109,14 +109,14 @@ Now that I think about it... I remember someone talking about 'paying with time'
 **Dante:** Well, then...
 With their not-so-helpful answers, my mind immediately began to wander toward Faust, who I hoped would know something more about this than the two of them. And that's when Outis suddenly and defiantly stood between us and the Collectors.
 **Outis:** This is completely unreasonable. What kind of shoddy calculation led to this nonsensical figure?
-**Class 2 Collection Staff:** Tax calculations in T Corp. are always exceptionally reasonable.
-**Class 2 Collection Staff:** The clock's ticking. Would I be correct to assume that you lack both the capability and the will to make your fair payments?
+**Poborca 2. klasy:** Tax calculations in T Corp. are always exceptionally reasonable.
+**Poborca 2. klasy:** The clock's ticking. Would I be correct to assume that you lack both the capability and the will to make your fair payments?
 **Sinclair:** Wait, wait... we don't have to escalate this. Can we get a time-out?
 **Yi Sang:** Your choice of words may be quite... unwise...
 **Outis:** Cry and whine all you want about not wanting to escalate things when you've got ten billion Ahn in your pockets. I won't recognize your opinion as anything of worth otherwise.
 **Outis:** No? Then shut up and stay out of our way while we deal with this obstacle that dares to stand in our path.
 **Ryōshū:** How exciting. A ten-billion-Ahn death...
-**Class 2 Collection Staff:** ... Ten-billion-and-forty-million Ahn, to be exact.
+**Poborca 2. klasy:** ... Ten-billion-and-forty-million Ahn, to be exact.
 
 ### Etap 2 · Urzędnik Zarządu Czasu
 
@@ -139,7 +139,7 @@ A T Corp. Staff in a different uniform approached the Sinners as both sides went
 **Meursault:** —appear.
 **Gregor:** Man, weren't things much better between us and the guide bud only a few days ago? Feels like it's been forever since then.
 **Rodion:** C'mon, don't glare at us like that. We had our reasons, 'kay? They showed up outta nowhere and tried to extort a whole ten billion Ahn—
-**Class 2 Collection Staff** (*T Corp.*): Ten-billion-and-forty-million Ahn, to be exact.
+**Poborca 2. klasy** (*T Corp.*): Ten-billion-and-forty-million Ahn, to be exact.
 **Gregor:** You really like saying that, don't ya? Geez...
 **Rodion:** Yeah, yeah. The point is, there's no way we owe ‘em that much money! We’re kind, law-abiding citizens...
 **Don Quixote:** Who art brimming with a sense of Justice!
@@ -629,25 +629,25 @@ Some time later, in a certain alleyway...
 
 #### Alleyways of T Corp.
 
-**Class 2 Collection Staff** (*T Corp.*): A group of people unhappy with the state of affairs in the Nest...?
-**Class 2 Collection Staff:** Perhaps you are looking for the Yurodiviye?
+**Poborca 2. klasy** (*T Corp.*): A group of people unhappy with the state of affairs in the Nest...?
+**Poborca 2. klasy:** Perhaps you are looking for the Yurodiviye?
 **Rodion:** …!
 **Hong Lu:** Ah, that rings a bell! Isn't your friend the founder of that organization, Rodya?
 Rodya stopped dead in her tracks.
 **Rodion:** The Yurodiviye...
 **Rodion:** Here...?
-**Class 2 Collection Staff:** Do you know something about that organization?
-**Class 2 Collection Staff:** I did hear that they've been spreading through the Nests as of late. Though it hasn't been long since they started poppin' up within T Corp.'s borders.
-**Class 2 Collection Staff:** So direct T Corp. employees like myself have been stationed all over the Nest to question any suspicious individuals.
-**Class 2 Collection Staff:** Methinks it's a real bother. Standing guard here, all this stop-and-search... So tedious.
+**Poborca 2. klasy:** Do you know something about that organization?
+**Poborca 2. klasy:** I did hear that they've been spreading through the Nests as of late. Though it hasn't been long since they started poppin' up within T Corp.'s borders.
+**Poborca 2. klasy:** So direct T Corp. employees like myself have been stationed all over the Nest to question any suspicious individuals.
+**Poborca 2. klasy:** Methinks it's a real bother. Standing guard here, all this stop-and-search... So tedious.
 **Rodion:** So... what are the Yurodiviye up to 'round here?
-**Class 2 Collection Staff:** All kinds of stuff that petty thieves get up to. Stealing things like time or money.
-**Class 2 Collection Staff:** Well, I did hear that they also do some pro bono detective work for people who can't afford the time or money to hire people, and—
-**Class 2 Collection Staff:** Wait, stop right there, you! What are you looking around all shifty for? It's a stop-and-search!
+**Poborca 2. klasy:** All kinds of stuff that petty thieves get up to. Stealing things like time or money.
+**Poborca 2. klasy:** Well, I did hear that they also do some pro bono detective work for people who can't afford the time or money to hire people, and—
+**Poborca 2. klasy:** Wait, stop right there, you! What are you looking around all shifty for? It's a stop-and-search!
 **Passerby** (*District 20*): Wha— Hey, I'm just trying to walk away from that lady with the cig and that creepy glare...!
 **Ryōshū:** …….
 **Rodion:** ... Where can we find them? The Yurodiviye.
-**Class 2 Collection Staff:** Well, quite easily, in fact. Let's see, they're—
+**Poborca 2. klasy:** Well, quite easily, in fact. Let's see, they're—
 **Dante:** Hong Lu!!!
 A sudden explosion tore Hong Lu to shreds as he was peeking around an alleyway...
 **Assistant:** Speak of the devil... Maybe I should've activated their badges earlier.
@@ -655,9 +655,9 @@ A sudden explosion tore Hong Lu to shreds as he was peeking around an alleyway..
 **Rodion:** Whew... Starting off with a bang, huh? Good luck, Dante...
 **Rodion:** Let's bring him back.
 **Dante:** Gotcha. Turning the clock now.
-**Class 2 Collection Staff:** Wait, you can bring him back?
-**Meticulous Activist** (*District 20 Yurodivy*): There! The explosion came from that way!
-**Aggressive Activist** (*District 20 Yurodivy*): Damn watch chains of T Corp...! Here to collect your filthy dues, eh?!
+**Poborca 2. klasy:** Wait, you can bring him back?
+**Meticulous Activist** (*Jurodiwy z Dystryktu 20*): There! The explosion came from that way!
+**Aggressive Activist** (*Jurodiwy z Dystryktu 20*): Damn watch chains of T Corp...! Here to collect your filthy dues, eh?!
 **Rodion:** Mmkay, no time to explain, right? Then let's talk about that later.
 
 ### Etap 7 · Cofający się Zegar
@@ -668,7 +668,7 @@ A sudden explosion tore Hong Lu to shreds as he was peeking around an alleyway..
 
 #### Alleyways of T Corp.
 
-**Meticulous Activist** (*District 20 Yurodivy*): Tsk, retreat!
+**Meticulous Activist** (*Jurodiwy z Dystryktu 20*): Tsk, retreat!
 **Assistant** (*T Corp.*): Hey, participation trophy.
 **Dante:** Participation... trophy...? Is he talking to me?
 **Assistant:** How on earth did you do that earlier? Tick-tock tick-tock and voilà, it seemed to me that you rewound the time and un-wounded your friends. I've never seen a tech that could rewind time like that.
@@ -748,7 +748,7 @@ I whipped around, noticing the now-familiar sensation of a Distortion, and caugh
 **Hong Lu:** But we don't know when she'll... recover.
 Some time later...
 **Ryōshū:** Catch.
-**Fainted Activist** (*District 20 Yurodivy*): …….
+**Fainted Activist** (*Jurodiwy z Dystryktu 20*): …….
 **Dante:** ... Are you sure you captured him alive?
 **Rodion:** Hey, Ryōshū, doesn't he kinda look...
 **Rodion:** ... a bit different from the mysterious person that got away? He's clearly wearing something different.
@@ -756,7 +756,7 @@ Some time later...
 **Ryōshū:** Clothes are just husks that can be cast off at any moment.
 **Ryōshū:** He started running as soon as our eyes met.
 **Ryōshū:** Hey. Rise and shine.
-**Fleeing Activist** (*District 20 Yurodivy*): U...ugh… How am I the suspicious one…? Anyone would run if someone like you started sprinting after them… with that big sword in your hands…
+**Fleeing Activist** (*Jurodiwy z Dystryktu 20*): U...ugh… How am I the suspicious one…? Anyone would run if someone like you started sprinting after them… with that big sword in your hands…
 **Ryōshū:** Haah... I have many, many ways to crush the truth out of you.
 **Ryōshū:** First.
 **Dante:** No dismembering.
@@ -1049,7 +1049,7 @@ Some time later...
 
 #### Yurodiviye Hideout Entrance
 
-**Irate Activist** (*District 20 Yurodivy*): Dammit... The Ripper got our boss...?!
+**Irate Activist** (*Jurodiwy z Dystryktu 20*): Dammit... The Ripper got our boss...?!
 **Irate Activist:** Huh? Are you asking if anyone quit recently?
 **Irate Activist:** Well, it's not like they formally 'quit' or anything, but there were some who went completely off the grid.
 **Irate Activist:** Someone who wanted to steal the surplus time at T Corp. to share it equally among everyone...?
@@ -1085,7 +1085,7 @@ Some time later...
 
 #### Alleyways of T Corp. Past
 
-**Class 2 Collection Staff** (*T Corp.*): Methinks it's a real bother. Standing guard here, all this stop-and-search... So tedious.
+**Poborca 2. klasy** (*T Corp.*): Methinks it's a real bother. Standing guard here, all this stop-and-search... So tedious.
 
 #### Dark Alleyways of T Corp.
 
@@ -1295,7 +1295,7 @@ Because my life was spent in a rush. Because its entirety slipped through my fin
 **Listless T Corp. Citizen** (*T Corp.*): Man, I can't wait to read what happens next. Won't somebody knock me out and wake me up when the next volume's out?
 The City...
 **T Corp. Watch Factory Owner** (*T Corp.*): I can't wait for them to finally complete my portrait-uh~ I hope they captured the little upward flick at the tip of my moustache-ah... It's supposed to look like a bird's wings, yes-uh...? Ugh, it's so tedious, waiting for it to be finished-ah!
-**Class 2 Collection Staff** (*T Corp.*): Yaaaawn... Still 3 in the afternoon? This is one long shift... When'll this tedious busywork end...?
+**Poborca 2. klasy** (*T Corp.*): Yaaaawn... Still 3 in the afternoon? This is one long shift... When'll this tedious busywork end...?
 ... has too many people who so indifferently kill time.
 **Przywódca Jurodiwych:** Our time will come, just like the Saint said. I know it's tedious, but everyone feels the same way. Stop pestering me about it, yeah? You think I'm happy with this small-time stuff? I'm just as tired as you are of punching those bloody Collectors and running away!
 I was ignorant. I lacked the time.

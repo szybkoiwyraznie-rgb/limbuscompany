@@ -2,7 +2,7 @@
 
 *rok 984-10 · T Corp. · Dystrykt 20*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 9 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 5 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -104,7 +104,7 @@ Heathcliff replied in a monotone voice like he was reading from an encyclopedia.
 **Heathcliff:** Like... right, there he is. Blokes like that one over there. The one walking right at us.
 Heathcliff raised his bat and pointed it at the approaching man.
 He wore the same outfit as the other Kurokumo Clan members.
-**???** (*Kurokumo Clan*): The hell are you lookin' at? Crowdin' like you're here to start shit...
+**???** (*Klan Kurokumo*): The hell are you lookin' at? Crowdin' like you're here to start shit...
 **???:** Gonna keep pointing that bat at me? You wanna go? Is that it?
 **Outis:** Hey, lower your weapon. Let's not do anything rash—no need to escalate this further, is there?
 Outis stepped in to warn Heathcliff, but he did not budge. He remained motionless, the bat still raised and pointing threateningly at the approaching man.
@@ -452,7 +452,7 @@ Aeng-du had already leaped out of the bus and was rushing in with her weapon dra
 
 #### Yong-jin Building Entrance
 
-**Defeated Henchman** (*Kurokumo Clan*): Ach... Damn it!
+**Defeated Henchman** (*Klan Kurokumo*): Ach... Damn it!
 **Aeng-du** (*Blade Lineage*): Looks like this was the last one of them.
 **Ryōshū:** Ah, the aroma of blood... Some splattered fresh, some old and growing viscous...
 **Ryōshū:** Heh, I can already tell that there will be a collage of different blood splatters waiting for me in there. I am excited to see this collection for myself.
@@ -655,7 +655,7 @@ Before I even had the chance to suggest waiting for a bit to come up with a stra
 **???:** I'd toss you into that office if I could, but...
 **???:** ... the 'merchandise' is still in there... Gah, come on...
 **???:** 'Spose I've got no choice but to fight. At least allow me to introduce myself. Then you can tell me who you are.
-**Jun** (*Kurokumo Clan Captain*): Name's Jun. Captain of the boys you killed.
+**Jun** (*Wicedowódca Klanu Kurokumo*): Name's Jun. Captain of the boys you killed.
 **Aeng-du:** ... Aeng-du. Salsu from the Lineage of Blades. A follower of mentor Bamboo-hatted Kim.
 The hallway before the door falls silent. It is as calm as a winter dawn.
 The two warriors, blades drawn, begin to take cautious steps. It's as though they are attempting to gauge the distance between each other...
@@ -692,7 +692,7 @@ The Sinners wordlessly begin to surround Jun.
 
 **Aeng-du** (*Blade Lineage*): Haah... now let us converse for a moment.
 Aeng-du seemed to have recovered somewhat as we fought. She bound Jun with a rope before throwing him to the ground.
-**Jun** (*Kurokumo Clan Captain*): Agh...
+**Jun** (*Wicedowódca Klanu Kurokumo*): Agh...
 **Aeng-du:** I do not expect a mere Captain to know why your organization has put a bounty on our heads.
 **Aeng-du:** But... I cannot quite place the reason you were standing guard before this room. It was as though you were protecting our mentor from us, of all people.
 **Aeng-du:** Wait, it wasn't just you, was it? Every Kurokumo Clan filth we killed on our way up to this floor stood in our path like they were protecting something with their lives.

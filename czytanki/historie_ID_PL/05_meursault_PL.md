@@ -4,15 +4,15 @@
 
 ## Południowa Sekcja 6 Stowarzyszenia Liu: historia Meursaulta
 
-**Clumsy Newcomer** (*Liu Section 6*): Ło?!
+**Niezdarny nowicjusz** (*Sekcja 6 Stowarzyszenia Liu*): Ło?!
 Buchnął szkarłatny płomień.
 Nowicjusz z mieczem ze strachu klapnął na tyłek, a Meursault w rękawicach bojowych podał mu rękę.
-**Clumsy Newcomer:** Panie Meursault…
-**Meursault** (*Liu Section 6*): Jeśli trafić we właściwy punkt we właściwej chwili, sprzęt Liu potrafi skrzesać ogień.
+**Niezdarny nowicjusz:** Panie Meursault…
+**Meursault** (*Sekcja 6 Stowarzyszenia Liu*): Jeśli trafić we właściwy punkt we właściwej chwili, sprzęt Liu potrafi skrzesać ogień.
 Tak przemówił małomówny Meursault, wyciągając ku leżącemu rękawicę, na której dogasał płomień.
-**Clumsy Newcomer:** …
+**Niezdarny nowicjusz:** …
 **Meursault:** Z drugiej strony, bez właściwej trajektorii i tarcia nic nie zapłonie. Żaden płomień nie wznieca się sam.
-**Clumsy Newcomer:** Eee…
+**Niezdarny nowicjusz:** Eee…
 **Meursault:** Uczono mnie, że tak jest ze wszystkim w Liu. Dlatego to naturalne, że ogień się rozpala, i naturalne, że wciąż jestem w Sekcji 6.
 Nowicjusz, który zadał pytanie, wciąż przekrzywiał głowę, jakby nadal nic nie rozumiał, a ten, który odpowiedział, patrzył na niego z bladym uśmiechem.
 **Meursault:** Ćwicz pilniej.
@@ -20,17 +20,17 @@ I Meursault odszedł.
 
 ## Agent porządkowy 2. poziomu W Corp.: historia Meursaulta
 
-**Irked Teammate** (*W Corp.*): Popatrz na niego. Zawsze bez słowa robi swoje. Gdyby tak choć w połowie…
+**Poirytowany członek zespołu** (*W Corp.*): Popatrz na niego. Zawsze bez słowa robi swoje. Gdyby tak choć w połowie…
 Bierz z niego przykład - pewnie tak chciał dokończyć kolega z zespołu, ale zacisnął usta.
 I zaczyna mówić o czymś innym.
-**Irked Teammate:** Nie, jednak nie bierz z niego przykładu. Szczerze mówiąc, z nim też nie jest przyjemnie.
+**Poirytowany członek zespołu:** Nie, jednak nie bierz z niego przykładu. Szczerze mówiąc, z nim też nie jest przyjemnie.
 Mniejsza z tym.
 Ten, o którym mowa, w milczeniu robi swoje.
 Wysoki Meursault o chłodnym spojrzeniu nie miał niczego w uszach, a jednak był tak obojętny, jakby nikt o nim nie mówił.
-**Irked Teammate:** …Ej, jak mówią o tobie, to chociaż się odezwij.
+**Poirytowany członek zespołu:** …Ej, jak mówią o tobie, to chociaż się odezwij.
 Marudzącego kolegę najwyraźniej porządnie to zirytowało. Dopiero wtedy wyrośnięty Meursault spojrzał na niego i otworzył usta.
-**Meursault** (*W Corp. Cleanup Agent*): Nie odniosłem wrażenia, by ktoś domagał się ode mnie odpowiedzi.
-**Irked Teammate:** No ale trzeba mieć jakieś wyczucie… Jakby cię obgadywali, też byś tak siedział?
+**Meursault** (*Agent porządkowy W Corp.*): Nie odniosłem wrażenia, by ktoś domagał się ode mnie odpowiedzi.
+**Poirytowany członek zespołu:** No ale trzeba mieć jakieś wyczucie… Jakby cię obgadywali, też byś tak siedział?
 **Meursault:** Dopóki nikt nie robi mi krzywdy.
 Powiedziawszy to, Meursault w milczeniu wrócił do pracy.
 Marudzący kolega wciąż wbijał w niego lodowate spojrzenie…
@@ -40,17 +40,17 @@ Marudzący kolega wciąż wbijał w niego lodowate spojrzenie…
 
 Meursaulta otaczało wielu ludzi w grubych, ciężkich zbrojach.
 Każdy trzymał w jednej ręce gruby gwóźdź, a w drugiej młot tak ogromny, że aż człowiek się zastanawiał, czy da się go utrzymać jedną dłonią.
-**Faithful Inquisitor** (*N Corp. Mittelhammer*): O Wielki Młocie.
+**Wierny Inkwizytor** (*Średni Młot N Corp.*): O Wielki Młocie.
 Jeden z nich wystąpił naprzód i zwrócił się do Meursaulta.
-**Faithful Inquisitor:** W tym rejonie nie widać już cienia herezji.
-**Meursault** (*N Corp. Großhammer*): …
+**Wierny Inkwizytor:** W tym rejonie nie widać już cienia herezji.
+**Meursault** (*Wielki Młot N Corp.*): …
 Meursault, którego nazwano Wielkim Młotem, cicho wypuścił powietrze. W tym oddechu było jakieś drżenie.
 **Meursault:** Wolno wam już wracać.
 Jego głos zawsze brzmi nisko i wyniośle.
 A gdy odbił się od maski, którą zawsze nosił na twarzy, rozbrzmiewał jeszcze bardziej świątobliwie.
-**Faithful Inquisitor:** A Wielki Młot…
+**Wierny Inkwizytor:** A Wielki Młot…
 **Meursault:** Ja mam obowiązek sprawdzić wszystko do końca. Tak rozkazała Dzierżąca.
-**Faithful Inquisitor:** Jeśli tak życzy sobie Dzierżąca.
+**Wierny Inkwizytor:** Jeśli tak życzy sobie Dzierżąca.
 Brzęk, brzęk.
 Pozostali odeszli i na korytarzu, który zmienił się w grządkę trupów, został tylko Meursault.
 **Meursault:** Uff…
@@ -72,9 +72,9 @@ I mamrocząc tak, odszedł gdzieś przed siebie.
 
 ## Fikser Warsztatu Różany Klucz: historia Meursaulta
 
-**Angry Employee** (*Warsztat Różany Klucz*): …Ej! Ta sprawa wciąż nieskończona?!
+**Rozgniewany pracownik** (*Warsztat Różany Klucz*): …Ej! Ta sprawa wciąż nieskończona?!
 **Meursault** (*Warsztat Różany Klucz*): W toku. Zakończenie planowane za około 3 godziny.
-**Mooching Employee** (*Warsztat Różany Klucz*): Słuchaj… Zrobisz dla mnie jeszcze jedną rzecz? Ha, ha, postawię ci coś do picia.
+**Pasożytujący pracownik** (*Warsztat Różany Klucz*): Słuchaj… Zrobisz dla mnie jeszcze jedną rzecz? Ha, ha, postawię ci coś do picia.
 **Meursault:** Proszę położyć na trzecim od prawej stosie dokumentów.
 W tym biurze Fikserów zawsze jest chyba gwarno.
 A już szczególnie przy biurku Meursaulta.
@@ -88,11 +88,11 @@ Meursault z pewnością załatwia procedury potrzebne do sprzedaży sprzętu, kt
 Stowarzyszenie Tres… zwane też Stowarzyszeniem Warsztatów, ocenia działanie wszystkich wyrobów warsztatowych w Mieście.
 No, maszynek sklejanych w domu do szuflady nie sprawdzają… ale żeby coś sprzedawać, trzeba przejść ocenę i rejestrację.
 Bo nieautoryzowany obrót… to Tabu.
-**Imploring Employee** (*Warsztat Różany Klucz*): O… Skończyłeś rozmawiać? I jak, wszystko idzie dobrze?
+**Natarczywy pracownik** (*Warsztat Różany Klucz*): O… Skończyłeś rozmawiać? I jak, wszystko idzie dobrze?
 **Meursault:** Tak. To prosty sprzęt, więc według nich przechodzi właśnie procedurę rejestracji.
-**Imploring Employee:** No właśnie! Znowu się spisałeś~!
+**Natarczywy pracownik:** No właśnie! Znowu się spisałeś~!
 **Meursault:** Do dodatkowego zatwierdzenia trzeba jeszcze wypełnić pisemnie dokumenty. Z wierzchu drugiego stosu…
-**Imploring Employee:** A ha ha… Przecież już ustaliliśmy, że takie rzeczy też możesz załatwiać według własnego uznania, no nie?
+**Natarczywy pracownik:** A ha ha… Przecież już ustaliliśmy, że takie rzeczy też możesz załatwiać według własnego uznania, no nie?
 **Meursault:** …Rozumiem.
 Meursault nigdy nie odmawiał, gdy ktoś o coś prosił.
 Ściślej mówiąc, nie miał powodu odmawiać.
@@ -140,7 +140,7 @@ Bo… to dzięki niemu przeżyłem.
 
 ## Młodszy Brat Środkowego Palca: historia Meursaulta
 
-**Meursault** (*The Middle*): It has been carried out.
+**Meursault** (*Środkowy Palec*): It has been carried out.
 **???:** ...... Gah!
 The child had a bloodied man in a tight hold by the lapels. He shook the man from side to side, observing and scrutinizing.
 It was clear that the man was way past being able to put up any kind of resistance, but the child didn't care. He continued to observe and observe like he was playing a game of spot the difference.
@@ -186,11 +186,11 @@ He grabbed the man by his hair and began dragging him off to some corner.
 **Meursault:** Let regret be your last thought. You should not have insulted the Middle.
 After a heavy clang of the chains, a pile of meat that used to be a person fell to the ground, unmoving.
 The child had completed another task.
-**Friendly Little Brother** (*The Middle*): Damn, Meursault! Made another one bite the dust, huh?
+**Przyjazny Młodszy Brat** (*Środkowy Palec*): Damn, Meursault! Made another one bite the dust, huh?
 **Meursault:** Yes.
-**Smooth Little Brother** (*The Middle*): Man, how'd you find those extra crimes? I thought tearing his arm off was the end of the verdict!
+**Śliski Młodszy Brat** (*Środkowy Palec*): Man, how'd you find those extra crimes? I thought tearing his arm off was the end of the verdict!
 **Meursault:** I have observed. It is nothing of note.
-**Friendly Little Brother:** C'mon, brother! Learn to take a compliment~ Big Brother'll like this.
+**Przyjazny Młodszy Brat:** C'mon, brother! Learn to take a compliment~ Big Brother'll like this.
 **Meursault:** In that case, I would be most overjoyed.
 The child was awkward both in stance and speech. But the others surrounded him, cheering his exploits.
 The child really didn't fit into this group...
@@ -206,49 +206,49 @@ The furnace was dark and unlit; the room was freezing. The two sat without even 
 Yet the moon was fully waxed and bright...
 ... bright enough to cast its cold light upon the black and white stones on the board.
 The Left State Councilor and his bodyguard were having a silent discussion via the game of baduk.
-**Left State Councilor** (*S Corp.*): Apologies, young man. I was absorbed in thought.
-**Meursault** (*Protector*): It is quite all right. We have not set a time limit for this game.
-**Left State Councilor:** Ha ha ha.
+**Lewy Radca Stanu** (*S Corp.*): Apologies, young man. I was absorbed in thought.
+**Meursault** (*Ochroniarz*): It is quite all right. We have not set a time limit for this game.
+**Lewy Radca Stanu:** Ha ha ha.
 The old man gently chuckled.
 He sat there for a moment, toying with the black stones in the bowl.
 **Meursault:** Mind me not, Left State Councilor. I am but a student in this match. It would be unbecoming of me to bid you hurry.
-**Left State Councilor:** Yet you are quite impatient now, no?
+**Lewy Radca Stanu:** Yet you are quite impatient now, no?
 Clack.
 The sound of smooth pebbles grinding against each other ceased.
-**Left State Councilor:** Has it been seven winters already?
+**Lewy Radca Stanu:** Has it been seven winters already?
 **Meursault:** Yes.
 **Meursault:** I have been your protector for seven years and four months, Left State Councilor. Time passes fast.
-**Left State Councilor:** Mmh.
-**Left State Councilor:** May I ask for your opinion? I am certain that your perspective may vary from mine; I was raised in affluence, yet you have clawed your way up from the bottom.
+**Lewy Radca Stanu:** Mmh.
+**Lewy Radca Stanu:** May I ask for your opinion? I am certain that your perspective may vary from mine; I was raised in affluence, yet you have clawed your way up from the bottom.
 The child began fiddling with the stones again, briefly absorbed in thought. Then he answers with a gentle voice.
 **Meursault:** The path you walk is a dark and arduous one.
 **Meursault:** But I believe that you walk that path with unyielding tenacity for the good of this Nest and its feathers.
 The old man knitted his brows. Perhaps the child's answer wasn't what he was looking for.
-**Left State Councilor:** You have not once shared your opinion with me, ever since you became my protector.
-**Left State Councilor:** I suppose that is why I am content with you by my side.
+**Lewy Radca Stanu:** You have not once shared your opinion with me, ever since you became my protector.
+**Lewy Radca Stanu:** I suppose that is why I am content with you by my side.
 **Meursault:** I apologize. My response must not have been to your satisfaction.
-**Left State Councilor:** Ha ha, there is no need for apologies.
-**Left State Councilor:** ... You had the potential to become a Un'geom (Cloudblade) had you served the Right State Councilor instead.
-**Left State Councilor:** Is that not the title all those who walk the path of the blade in S Corp. seek? To be recognized as one of the very best in the Nest.
-**Left State Councilor:** Not even you would jest that you have never sought one such privilege.
+**Lewy Radca Stanu:** Ha ha, there is no need for apologies.
+**Lewy Radca Stanu:** ... You had the potential to become a Un'geom (Cloudblade) had you served the Right State Councilor instead.
+**Lewy Radca Stanu:** Is that not the title all those who walk the path of the blade in S Corp. seek? To be recognized as one of the very best in the Nest.
+**Lewy Radca Stanu:** Not even you would jest that you have never sought one such privilege.
 **Meursault:** I am your blade to wield, Left State Councilor. You were the one who chose me.
 The child responds immediately and indifferently.
 **Meursault:** A blade follows the hand that wields it. And you are that hand, Left State Councilor.
-**Left State Councilor:** Hah. This is not a move one makes without nary a thought, young man.
+**Lewy Radca Stanu:** Hah. This is not a move one makes without nary a thought, young man.
 **Meursault:** I saw no reason for hesitation.
-**Left State Councilor:** ......
+**Lewy Radca Stanu:** ......
 The old man—the Left State Councilor—smiled, but there was a tinge of woe in his eyes.
-**Left State Councilor:** ... If that is your answer, then... I have something to ask of you. Though I hardly deserve to.
+**Lewy Radca Stanu:** ... If that is your answer, then... I have something to ask of you. Though I hardly deserve to.
 **Meursault:** I will do as you command.
-**Left State Councilor:** Next week... I plan to present this appeal. May I ask you to protect me until then?
+**Lewy Radca Stanu:** Next week... I plan to present this appeal. May I ask you to protect me until then?
 **Meursault:** I fail to see your purpose in asking me to do the duties that I am already intent on performing.
 **Meursault:** ... Ah, do you seek to dismiss me after this?
-**Left State Councilor:** Ha ha ha! I see that your talent in jests have grown since we first met.
-**Left State Councilor:** ... Written in this appeal are the hideous conspiracies, heinous deeds, and studies that have been conducted in secret.
-**Left State Councilor:** Should the contents of my appeal be made public... it will shake S Corp. to its roots.
+**Lewy Radca Stanu:** Ha ha ha! I see that your talent in jests have grown since we first met.
+**Lewy Radca Stanu:** ... Written in this appeal are the hideous conspiracies, heinous deeds, and studies that have been conducted in secret.
+**Lewy Radca Stanu:** Should the contents of my appeal be made public... it will shake S Corp. to its roots.
 **Meursault:** ......
-**Left State Councilor:** That is the strength this appeal carries. And such revelatory strength begets those that seek to destroy it. Assassins.
-**Left State Councilor:** ... Be my blade so that I may see this path to its end. That is my request.
+**Lewy Radca Stanu:** That is the strength this appeal carries. And such revelatory strength begets those that seek to destroy it. Assassins.
+**Lewy Radca Stanu:** ... Be my blade so that I may see this path to its end. That is my request.
 **Meursault:** It shall be done.
 The child replied without a moment of hesitation. He had no reason to.
 Because he never questioned the fact that it was his purpose to protect the Left State Councilor.
@@ -260,16 +260,16 @@ But the child knew.
 It was the old man's political enemy... the Right State Councilor's doing.
 It is before sunbreak; not a soul stirs awake in this hour.
 There was another old man, sleeping—yet soon awakened by a noise from outside his window.
-**Right State Councilor** (*S Corp.*): What... I-is there anyone out there?
+**Prawy Radca Stanu** (*S Corp.*): What... I-is there anyone out there?
 The old man peeked open the sliding paper door to his room...
-**Right State Councilor:** Huh...?!
+**Prawy Radca Stanu:** Huh...?!
 And came face-to-face with the child.
 **Meursault:** It was you.
-**Right State Councilor:** H-how are you still alive? How did you even get in he—
+**Prawy Radca Stanu:** H-how are you still alive? How did you even get in he—
 The child was surrounded by corpses of decapitated men.
 He glared at the Right State Councilor with a look of a fiend; there was naught but the silence of dead men who were once his bodyguards.
-**Right State Councilor:** I-if you cut me down, it shall not end with your neck! Your entire family, your entire bloodline shall be purged!
-**Right State Councilor:** The Royal Court will send the Ch'unokkun against you!! Y-you must know how terribly tenacious they are; they will not let the borders of a Nest stop them!
+**Prawy Radca Stanu:** I-if you cut me down, it shall not end with your neck! Your entire family, your entire bloodline shall be purged!
+**Prawy Radca Stanu:** The Royal Court will send the Ch'unokkun against you!! Y-you must know how terribly tenacious they are; they will not let the borders of a Nest stop them!
 S Corp., a Wing that places heavy emphasis on tradition and hierarchies, oft sends the Ch'unokkun after contractors who have fled or violated a Taboo.
 Within S Corp., the Fixers might as well be called Ch'unokkun.
 And the Ch'unokkun sent by the Royal Court are known to be like the Taboo Hunters of other Wings; they are deadlier and more tenacious than any pursuers.
@@ -278,10 +278,10 @@ The child's voice is terrifyingly cold and collected.
 **Meursault:** Let this be a warning still.
 **Meursault:** A warning that, if I ever find anyone who is capable of tearing these putrid roots from the ground... I will return.
 **Meursault:** A warning that I can easily separate your pathetic head from your body as a blade cuts through weed.
-**Right State Councilor:** What—?!
+**Prawy Radca Stanu:** What—?!
 With that, the child disappeared into the early morning wind.
-**Right State Councilor:** Men!!! Find the best Ch'unokkun in the Nest, now! Arrest anyone who ever had ties to that man!
-**Right State Councilor:** I want them hung before me!!!
+**Prawy Radca Stanu:** Men!!! Find the best Ch'unokkun in the Nest, now! Arrest anyone who ever had ties to that man!
+**Prawy Radca Stanu:** I want them hung before me!!!
 The child left the Right State Councilor's echoing bellows behind and resolutely made his way to the borders of S Corp.
 His persecuted fellows who were barely maintaining their status as feathers at S Corp.
 Those who wielded their blades under the banner of the Blade Lineage. He would one day return to this place with them by his side.
@@ -323,73 +323,73 @@ Tonight, I sleep expecting great things from this 'Heathcliff'.
 
 ## P10510 — Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci
 
-**Meursault** (*Dieci Section 4 Director*): ... That is a rather straightforward question.
+**Meursault** (*Dyrektor Sekcji 4 Stowarzyszenia Dieci*): ... That is a rather straightforward question.
 **Meursault:** Unlike 'information', the accumulation of 'knowledge' involves two extra steps: perception and understanding. One must apply various perspectives to what information was gained, make it their own, and only then does it become knowledge.
 Sounds of rustling papers fill the library.
 The child does not look away from the pages of his book as he responds to the notepad-scribbling interviewer.
-**Interviewer** (*???*): So just looking at or listening to something once isn't enough... Hm! That's not exactly straightforward, but I think I get what you mean!
-**Interviewer:** And the purpose of the late-night study sessions is... to gain a deeper understanding of... um. So, they're in order to gain more knowledge?
+**Prowadzący wywiad** (*???*): So just looking at or listening to something once isn't enough... Hm! That's not exactly straightforward, but I think I get what you mean!
+**Prowadzący wywiad:** And the purpose of the late-night study sessions is... to gain a deeper understanding of... um. So, they're in order to gain more knowledge?
 The interviewer took detailed notes of every word coming out of the child's mouth. She didn't forget to constantly ask him questions like a good student, either.
 The interviewer grew increasingly excited with every detailed answer the child gave.
 She was finally getting some real answers from her interview subject for once, so she intended to get the most out of this interview as she could. Especially as her other subjects weren't as... receptive to her questions.
 She might even be crying tears of joy inside.
 **Meursault:** Hm. That is certainly one of many perspectives from which to view our practice. It is most likely not incorrect, if incomplete.
-**Interviewer:** Incomplete? Do you mean that there are other reasons—
+**Prowadzący wywiad:** Incomplete? Do you mean that there are other reasons—
 **Meursault:** These late-night study sessions double as catch-up sessions. They are the best time to replenish knowledge lost during a contract.
 **Meursault:** New knowledge can be gained in the process of relearning what was lost; that is the core of the Dieci Association's late-night study sessions.
-**Interviewer:** Right, I get it now. While solidifying what you've studied before is important, you shouldn't neglect to learn completely new things either. That's some wisdom right there.
-**Interviewer:** So... how's that going?
+**Prowadzący wywiad:** Right, I get it now. While solidifying what you've studied before is important, you shouldn't neglect to learn completely new things either. That's some wisdom right there.
+**Prowadzący wywiad:** So... how's that going?
 The sound of a rustling bag of chips echoed from somewhere in the room.
 There was an infinitesimal twitch by his brows. The interviewer couldn't help but cover her mouth to hide her laughter.
 The child narrows his eyes, scanning the room for the culprit who dared to make that noise... before letting out the smallest groan of frustration.
 **Meursault:** We are making... the intended progress, despite certain shortcomings.
-**Interviewer:** Ha ha, I know this can't possibly be easy.
+**Prowadzący wywiad:** Ha ha, I know this can't possibly be easy.
 The interviewer lightly chuckles to herself after scribbling the following observation in the notepad: "Pretty unfriendly, but also less of a hardass than expected."
-**Interviewer:** Next question. So another popular image of the Dieci Association is that it is an Association that specializes in contracts involving Relics and Ruins. Do you have any personal opinions regarding those contracts?
+**Prowadzący wywiad:** Next question. So another popular image of the Dieci Association is that it is an Association that specializes in contracts involving Relics and Ruins. Do you have any personal opinions regarding those contracts?
 **Meursault:** I merely carry out the will of those who have taken me under their wings.
 **Meursault:** If you would like to hear my reply still... Mm, I should be able to formulate a sufficient reply based on available information.
 **Meursault:** Each Relic has its idiosyncrasies in usage and mechanisms; naturally, using them requires deep study and analysis. That is the process during which we gain an abundance of first-rate knowledge, and...
 **Meursault:** ... even have first-hand experience of the unique atmosphere of the Ruins. I judge them to be one of the foremost sites of education.
-**Interviewer:** Ruins as sites of education, huh... Well, that's certainly a unique but impressive perspective.
+**Prowadzący wywiad:** Ruins as sites of education, huh... Well, that's certainly a unique but impressive perspective.
 Though the interviewer's notes said "I have no idea what he's talking about, but that sounds pretty impressive", she flashed a big, knowing smile back at the child.
-**Interviewer:** All right, then. Last question, and I'll get out of your hair. Do you have any long-term goals as a Fixer, Director? Maybe there's some coveted knowledge that you're seeking...?
+**Prowadzący wywiad:** All right, then. Last question, and I'll get out of your hair. Do you have any long-term goals as a Fixer, Director? Maybe there's some coveted knowledge that you're seeking...?
 **Meursault:** My goal is to be granted audience with the Saint.
-**Interviewer:** The Saint...? How are they like?
+**Prowadzący wywiad:** The Saint...? How are they like?
 **Meursault:** In each cardinal branch of the Dieci Association is a Saint. They are wise people, all individuals of unfathomably grand repositories of knowledge.
-**Interviewer:** Ooh... I see, so you have people you look up to! If you're making such a big deal out of gaining even an audience with them, I guess they're really busy?
+**Prowadzący wywiad:** Ooh... I see, so you have people you look up to! If you're making such a big deal out of gaining even an audience with them, I guess they're really busy?
 **Meursault:** Mm. It would be accurate to state that I, at this moment, cannot meet them.
-**Interviewer:** So there's some kind of a... condition you have to fulfill?
+**Prowadzący wywiad:** So there's some kind of a... condition you have to fulfill?
 **Meursault:** I must continue to persevere in my studies and grow my repository of knowledge.
-**Interviewer:** Ha ha, then I guess it's only a matter of time before you gain an audience with them.
-**Interviewer:** Well, looks like that's everything. We can—
+**Prowadzący wywiad:** Ha ha, then I guess it's only a matter of time before you gain an audience with them.
+**Prowadzący wywiad:** Well, looks like that's everything. We can—
 A loud alarm blared through the halls of the library just as the interviewer was putting her notebook back into her pocket.
 A librarian ran toward the child and whispered something in his ear. He nodded calmly in response.
 The child's relative composure heavily contrasted with the interviewer's panic.
 **Meursault:** It appears that someone has broken into this establishment in search of our Holy Relic.
-**Interviewer:** Holy... Relic?
+**Prowadzący wywiad:** Holy... Relic?
 High-ranking Fixers might have heard about Dieci Association's Holy Relics, but...
 ... the Interviewer's knowledge extended only as far as the rumors did. She cocked her head to the side, not sure what he was talking about.
 The interviewer sat in silence, anticipatingly looking at the child for an answer. But he showed no signs of reciprocating her expectations.
-**Interviewer:** Who could it be...? To raid an Association is...
+**Prowadzący wywiad:** Who could it be...? To raid an Association is...
 **Meursault:** Another new Syndicate covets our Holy Relic. I assume this invasion is their doing.
 **Meursault:** They wear red masks emblematic of their organization; it should not be very difficult to identify them.
 The child rose from his seat and wrapped his stoles over his fist.
 The interviewer's wandering eyes soon turned into a look of concern for the child.
 If they're bold enough to break into an Association office... then it's likely that they're no mere Backstreets ruffians.
-**Interviewer:** P-please be careful.
+**Prowadzący wywiad:** P-please be careful.
 **Meursault:** There is no need to worry. I have been rather studious as of late.
 The Syndicate henchman looks around nervously with a key in his hand.
-**Henchman** (*???*): Damn it, I thought this was supposed to be one of the Holy Relics... but this ain't even a Relic!
+**Zbir** (*???*): Damn it, I thought this was supposed to be one of the Holy Relics... but this ain't even a Relic!
 Well, of course. Because the true Holy Relics of the Dieci Association are held by its Saints, and only its Saints.
 The keys and stoles that the other librarians use... are just downgraded versions of the true Holy Relics.
 **Meursault:** You mistook the Holy Relic's blessing for the Relic itself, allowing misinformation to guide your path.
-**Henchman:** Well, in for an Ahn, in for a... Screw it, I'll use this to...!
+**Zbir:** Well, in for an Ahn, in for a... Screw it, I'll use this to...!
 The henchman rushes forward, the key in his hand, but the child doesn't even blink an eye.
 The brilliant light of knowledge, so diligently studied, focuses on the child's fist...
 And the building soon echoes with the heavy noise of crumbling floor.
 Once things have calmed down somewhat...
 The interviewer carefully exited the room, only to be greeted by a surprising sight.
-**Interviewer:** …….
+**Prowadzący wywiad:** …….
 Before her were numerous Syndicate members splayed out across the demolished floor, and the completely unharmed child stood tall amidst them. The interviewer whips out her notepad and begins furiously scribbling down the scene before her.
 The child she interviewed earlier, the one with a particularly large appetite, told her that the Dieci Association was more than just an educational facility. But...
 ... hearing it and seeing it in person are two different things.
@@ -402,8 +402,8 @@ It was that the Dieci Association was not an Association of frail scholars...
 
 ## P10511 — Zachodnia Sekcja 3 Stowarzyszenia Cinq
 
-**Meursault** (*Cinq West Section 3*): A detailed answer to that question can be found on page thirty-five of Cinq Association's official promotion booklet.
-**Interviewer** (*???*): Uh huh... okay...
+**Meursault** (*Zachodnia Sekcja 3 Stowarzyszenia Cinq*): A detailed answer to that question can be found on page thirty-five of Cinq Association's official promotion booklet.
+**Prowadzący wywiad** (*???*): Uh huh... okay...
 **Meursault:** While I can verbally relay that information to you, consider that you are making use of your own precious time to conduct this interview; it is recommended that you ask questions that cannot be answered by external means.
 Why won't you just give me a straight answer so I can move on to the next question?
 So thought the interviewer as she bit her tongue to hold back that very question. She smiled awkwardly, tightly gripping onto her poor microphone.
@@ -411,21 +411,21 @@ Any local—anyone who has even a passing interest in the Cinq, actually—would
 ... But nothing could prepare her for just how intense he was.
 'I wish he was just playing things up for the show... But that's confidence in his eyes. He totally believes in everything he's saying.'
 As she scribbled in her notepad, the interviewer began to wrack her brain for what questions she could use to redirect this into a normal interview.
-**Interviewer:** Hm hm. Then let's move onto the next question.
-**Interviewer:** I've heard that you often broadcast or livestream yourself during work, Meursault...
+**Prowadzący wywiad:** Hm hm. Then let's move onto the next question.
+**Prowadzący wywiad:** I've heard that you often broadcast or livestream yourself during work, Meursault...
 **Meursault:** That is a true statement, yes.
-**Interviewer:** Right. And I've watched a few edits of your streams before.
+**Prowadzący wywiad:** Right. And I've watched a few edits of your streams before.
 **Meursault:** Ah, it would be preferable to rewatch the recording of my broadcasts instead of the 'edits'. I have watched several stream compilations of my broadcasts and determined that the various visual effects and exaggerated edits make it difficult to observe the form and the movement, both of which are of paramount importance—
-**Interviewer:** Ahaha! I see, I see!
+**Prowadzący wywiad:** Ahaha! I see, I see!
 ... This interviewer was infamous in the north for annoying her interviewees. In other, slightly more crass words, she was a chatterbox.
 She knew her own reputation, and was willing to run with it if it meant that she could get an even better interview out of her subjects, but...
 'This guy's way worse than I am..."
 The conflicted writing in her notepad was starting to slant from the sheer pressure.
-**Interviewer:** Hm, hm. Anyways, I wanted to ask what got you into the world of livestreaming.
+**Prowadzący wywiad:** Hm, hm. Anyways, I wanted to ask what got you into the world of livestreaming.
 **Meursault:** Mm. That is a question that has been answered numerous times during my broadc—
-**Interviewer:** Yes, however!
+**Prowadzący wywiad:** Yes, however!
 **Meursault:** …….
-**Interviewer:** ... This particular recording is for viewers who are not necessarily familiar with the Cinq or you, Meursault. Ha ha.
+**Prowadzący wywiad:** ... This particular recording is for viewers who are not necessarily familiar with the Cinq or you, Meursault. Ha ha.
 **Meursault:** ... I see, I did not think of that. My apologies.
 The child bowed politely, then began.
 **Meursault:** It began with the need for anonymous critiques of my form.
@@ -434,17 +434,17 @@ The interviewer had a good idea why, but she did not show it. Instead, she grinn
 **Meursault:** As expected, critiques from anonymous sources have been very beneficial to the improvement of my skills. Incidental benefits of this practice were—
 **Meursault:** ... Mm. This is quite the timely opportunity.
 The child stopped and looked to the side.
-**Challenger** (*???*): Cinq Association West Section 3, Meursault. Didn't expect to see you this far up north.
-**Interviewer:** U-um, excuse me. What's going on?
+**Pretendent do pojedynku** (*???*): Cinq Association West Section 3, Meursault. Didn't expect to see you this far up north.
+**Prowadzący wywiad:** U-um, excuse me. What's going on?
 **Meursault:** Mm. I mentioned in passing in one of my broadcasts that I am going on an expedition in the northern regions. Thereafter, I received several, simultaneous challenges to a duel.
 **Meursault:** I made an appointment with all of them, scheduled to occur at the same time, for the sake of efficiency. However, it seems that I have underestimated the duration of this interview.
-**Interviewer:** ... Same here. Didn't think it'd go on for this long.
+**Prowadzący wywiad:** ... Same here. Didn't think it'd go on for this long.
 **Meursault:** It may be wise to stop the recording for a moment. If you would like to analyze my form, then I refer you to my currently live broadcast.
-**Interviewer:** Oh...
+**Prowadzący wywiad:** Oh...
 **Meursault:** The following scene may be too violent for a majority of your viewers, as you have stated earlier.
 With that, the child unsheathed his sword and raised it vertically in front of his eyes.
 **Meursault:** I believe that the Öufi Association has already notarized this activity.
-**Challenger:** Yeah... This won't be a duel to the death. Let the one who allows the other's blade to touch their body first be the loser.
+**Pretendent do pojedynku:** Yeah... This won't be a duel to the death. Let the one who allows the other's blade to touch their body first be the loser.
 **Meursault:** Very wise. Well, then.
 A moment of silence, then...
 ... A gust of wind blasts the field, then... it was all over.
@@ -452,7 +452,7 @@ The five challengers, who had been holding their swords just a moment ago, found
 Then blood, bright-red, suddenly spurted from various parts of their bodies.
 The first challenger, the wrist. The second, the thigh. The third, the torso.
 He had struck each of them in their vitals... or, to be more precise, at spots that were approximately a centimeter away from being fatal.
-**Interviewer:** I knew that the western Cinq specialized in focused attacks against their opponents' weaknesses, but this is something else...
+**Prowadzący wywiad:** I knew that the western Cinq specialized in focused attacks against their opponents' weaknesses, but this is something else...
 **Meursault:** It may be difficult for first-time viewers to follow my movement. Viewers who would prefer to review the video may re-watch this stream at a slower speed—
 The child muttered on as he wiped the blood off his sword, but the interviewer was barely listening.
 Or, perhaps, she realized that there was no need for her to listen anymore.
@@ -460,7 +460,7 @@ This interviewer had already gotten her time's worth by watching that impressive
 
 ## P10512 — Capo IIII Wschodniego Kciuka
 
-**Meursault** (*The Thumb's Capo ⅠⅠⅠⅠ*): ... I understand that the room may be disorderly. But I insist that you sit anyway.
+**Meursault** (*Capo IIII Kciuka*): ... I understand that the room may be disorderly. But I insist that you sit anyway.
 Puffffff.
 Air rushes out of the leather chair. Its sound fills the empty, quiet room with its at once sophisticated and suffocating momentousness.
 At the center of it all is the child, sitting with one leg over the other in an overbearingly assured manner.
@@ -570,14 +570,14 @@ That, unbeknownst to him, his lips were twisted into a grin.
 Sometimes, I dream.
 I dream of the burning confessional.
 Of the Kindreds' dismembered bodies and the crumbling rides of the amusement park.
-**???** (*Bloodfiend Hunter*): Die...! Filthy, disgusting beasts...
+**???** (*Łowca Krwiopijców*): Die...! Filthy, disgusting beasts...
 **???:** Look, I've brought water! You need water to put out the fire burning your home to the ground, don't you? Too bad you're too scared to go anywhere near your own salvation... hah!
 Raiders yell at the top of their lungs as they trample our land.
-**???** (*Family*): W-we... we wanted to live, too...!
+**???** (*Rodzina*): W-we... we wanted to live, too...!
 **???:** Do you have even an inkling of the suffering we'd endured day after day while your kind blissfully frolicked across La Manchaland...?
 My Family protests, their voices trembling with fear.
 Some beg for their lives, too.
-**???** (*Firefist Office*): Today... today's the day I finally reduce this damned place to a pile of ashes.
+**???** (*Biuro Ognista Pięść*): Today... today's the day I finally reduce this damned place to a pile of ashes.
 **???:** Big sis... rest easy now. I'll get you that proper office building you'd always dreamed of.
 But my Family never survive this dream.
 Just as they failed to in the waking world.
@@ -589,63 +589,63 @@ And I do nothing but witness it all from the Parade's vanguard.
 For the first time, the Parade comes to a stop, and my vantage point presents me with a vision of a massacre inflamed by mania...
 ... which is reminiscent of the crowd of humans who once cheered happily at our Parade.
 So, standing still like a stone, I observe them.
-**Maman** (*Third Kindred*): ... Meursault. Listen to me.
+**Matka** (*Trzeci krewniak*): ... Meursault. Listen to me.
 ... The dream is nearing its end.
 At this moment, with mere minutes separating this dream and the waking world, maman always grabs me by my shoulders and calls my name.
-**Meursault** (*Fourth Kindred*): …….
+**Meursault** (*Czwarty krewniak*): …….
 But I do not answer her.
 Because there is no "Meursault" in the procession. As that is the rule as written, I follow it.
-**Maman:** ... Haah. In moments like this, I begin to wonder how I understand so little of my own Child.
-**The Princess** (*La Manchaland*): ... O, noble Prince.
+**Matka:** ... Haah. In moments like this, I begin to wonder how I understand so little of my own Child.
+**Księżniczka** (*La Manchaland*): ... O, noble Prince.
 **Meursault:** Have you aught to say, Princess?
-**The Princess:** We now stand upon the last vestiges of our kingdom. Those who are green with envy have looted and plundered our land bare.
-**The Princess:** You are the first prince. Its fate now lies solely in your hands; thus—
+**Księżniczka:** We now stand upon the last vestiges of our kingdom. Those who are green with envy have looted and plundered our land bare.
+**Księżniczka:** You are the first prince. Its fate now lies solely in your hands; thus—
 **Meursault:** Are you suggesting that I flee, Princess?
-**The Princess:** What other recourse have I to suggest?
+**Księżniczka:** What other recourse have I to suggest?
 **Meursault:** A royal prince must rightly stand his ground, no matter what is to come. He shall fight to the bitter end...
-**Maman:** ... I see. If that is your rule, then I suppose no words, regardless of its speaker, would sway you from here.
-**The Princess:** Allow me to rephrase that, noble Prince.
-**The Princess:** You are aware of the rule that this march must never stop, correct?
+**Matka:** ... I see. If that is your rule, then I suppose no words, regardless of its speaker, would sway you from here.
+**Księżniczka:** Allow me to rephrase that, noble Prince.
+**Księżniczka:** You are aware of the rule that this march must never stop, correct?
 **Meursault:** Indeed. For this is the endlessly, eternally blessed Carnival.
-**The Princess:** My Prince, you are the vanguard of the procession. Should you stop, you will reave it of its eternity.
-**The Princess:** Thus, I implore you to march on, dear Prince. March over the ruins of this kingdom and go forward—found a new kingdom, reborn and rewritten by your hands.
+**Księżniczka:** My Prince, you are the vanguard of the procession. Should you stop, you will reave it of its eternity.
+**Księżniczka:** Thus, I implore you to march on, dear Prince. March over the ruins of this kingdom and go forward—found a new kingdom, reborn and rewritten by your hands.
 **Meursault:** ... You mean...?
-**The Princess:** Become King, my Prince.
+**Księżniczka:** Become King, my Prince.
 **Meursault:** ... If that is your will, Princess, the fairest and the wisest of the kingdom, then...
 That was the new rule bestowed upon me.
 When the request behind a rule is reasonable, I carry it out—no more, no less.
-**Maman:** ... Live.
+**Matka:** ... Live.
 I turn away from the lingering whisper of maman's last words. I feel the pressure of the Bloodfiend hierarchy, the very essence of which has infused my blood, intensify a degree higher—
-**Squire** (*Fourth Kindred*): O Third Kindred, now...
-**Meursault** (*Third Kindred*): ... Mm.
+**Giermek** (*Czwarty krewniak*): O Third Kindred, now...
+**Meursault** (*Trzeci krewniak*): ... Mm.
 ... Then, I wake.
 **Meursault:** Report.
-**Squire:** We have marched to the halfway point of the economy class section, as per Your Majesty's command.
-**Squire:** The procession's end is near... and so is the time for Your Majesty to join it at its rear.
+**Giermek:** We have marched to the halfway point of the economy class section, as per Your Majesty's command.
+**Giermek:** The procession's end is near... and so is the time for Your Majesty to join it at its rear.
 **Meursault:** Mm.
 As maman had commanded me, I fled La Manchaland to build my own kingdom.
 **Meursault:** How many new Bloodbags have we gained?
-**Squire:** A total of six today and not one more. I have relayed that no more than that is to be made, as per Your Majesty's decree.
-**Squire:** And... as the time for you to create a new Kindred is nigh, I have set aside a few prospective passengers who may receive that honor.
+**Giermek:** A total of six today and not one more. I have relayed that no more than that is to be made, as per Your Majesty's decree.
+**Giermek:** And... as the time for you to create a new Kindred is nigh, I have set aside a few prospective passengers who may receive that honor.
 **Meursault:** Well done. I commend your efforts.
-**Squire:** ... Anything for the kingdom and the Family's prosperity.
+**Giermek:** ... Anything for the kingdom and the Family's prosperity.
 It was rather convenient how the rules perfectly dovetailed with instinct.
 The moment maman ceased to exist, my very instincts alerted to my ascension in the hierarchy.
 And with it, a sudden pressure sliced through me—the inescapable responsibility to propagate the Family, as I had no Children of my own.
 Indeed, I required a place where propagation of the Family was guaranteed, a furtive place that could hide our growth from foreign forces...
 ... making it a most reasonable decision to hide myself within the WARP train to escape P Corp.
 No other place has so perfectly met the needs of my purpose, and none shall ever again.
-**Terrified Human** (*???*): P-please, please don't kill me... Aagh!
+**Przerażony człowiek** (*???*): P-please, please don't kill me... Aagh!
 The squire leads me to a room with a passenger, who is terrified out of his mind.
 Terrified as he may be, and despite the considerable amount of time this train must have spent in stasis, there is a spark of life within him, desperately clawing to prolong its existence... And that makes him a prime candidate to join my Family.
 **Meursault:** You need not be afraid.
 **Meursault:** For I too, was once human.
 **Meursault:** Hm. However, considering the City's standards of what constitutes a human and what does not, I still belong in the former category. Therefore, upon adjusting the distinction to "before Bloodfiend characteristics became apparent" and "after"...
-**Terrified Human:** …!
+**Przerażony człowiek:** …!
 **Meursault:** But to me, the human existence and the princely existence...
 **Meursault:** ... were indistinguishable from one another.
 **Meursault:** Thus, the same shall be true to thee.
-**Terrified Human:** W-wait... what does that even mean?! That doesn't make any sense—!!!
+**Przerażony człowiek:** W-wait... what does that even mean?! That doesn't make any sense—!!!
 I do not wait for him to finish his reply and sink my teeth into his jugular.
 Warm blood... spreads to every corner of my body.
 Some may say that subjects of the King deserve to be heard. But that would be inefficient.
@@ -656,8 +656,8 @@ Two, I must raise my kingdom.
 
 ## P10514 — Lobotomy E.G.O:: Hornet [Modyfikacja]
 
-**Meursault** (*Welfare Team Captain*): Victim #4 already.
-**???** (*Welfare Team Clerk*): Hnnngh...
+**Meursault** (*Szef Zespołu Socjalnego*): Victim #4 already.
+**???** (*Urzędniczka Zespołu Socjalnego*): Hnnngh...
 **Meursault:** I had dispatched a clear warning to all relevant personnel that they must steer clear of the Abnormality's containment unit while Work is in progress, as the biohazardous material the entity secretes could permeate through the barrier.
 **Meursault:** ... Perhaps it could not be helped, as the authority to physically quarantine a section of the facility lies with the manager.
 **???:** Itchy... Captain, I'm so itchy...
@@ -667,7 +667,7 @@ Two, I must raise my kingdom.
 **Meursault:** There is no need for you to worry about the bleeding or excoriation of your skin.
 **???:** Ah... Agh...
 **Meursault:** "Amber" of the Clerical staff. That is you, correct?
-**Amber** (*Welfare Team Clerk*): Tha-that's correct... Agh...
+**Amber** (*Urzędniczka Zespołu Socjalnego*): Tha-that's correct... Agh...
 **Meursault:** The subject complained of pruritus for the 28th time since the beginning of this interview. Primary memory retention ability remains in good condition.
 **Meursault:** With that, I record that 10 or more casualties have shown no changes to the brain activity at the 23 hours, 06 minutes, and 21 seconds mark since spore inhalation.
 **Meursault:** Extrapolation: Occipital lobe hypertrophy, observed in the late stages of spore infection—henceforth the "pre-hatch" state—accelerates rapidly at an undetermined time since initial contact. This finding boosts the value of "early egg identification & extermination" protocol research by 7.1409%.
@@ -705,7 +705,7 @@ Two, I must raise my kingdom.
 **Meursault:** Reporting test results of conducting an interview near T-04-50's containment unit. While no variance in the interval between contraction and the late stage of infection has been observed, it can be said that the subject perceives the "Queen" at a relatively earlier point.
 **Meursault:** Recording an observation of note: the entity spoke through the victim immediately before eclosion, suggesting that it has the capability to seize the victim's nervous system.
 **Meursault:** And...
-**Ryōshū** (*Welfare Team Agent*): Hey, Captain.
+**Ryōshū** (*Pracownik Zespołu Socjalnego*): Hey, Captain.
 **Meursault:** Mm.
 **Ryōshū:** You know W.I.H.
 **Meursault:** Another containment breach.
@@ -789,7 +789,7 @@ A disadvantage of such a method is that it instills excitability in the user.
 If only I could paint them over... with my brush...
 Wouldn't that, too... make for a fine piece of art...?
 What a shame.
-**Meursault** (*The Ring Fauvist Student*): *Grrr...*
+**Meursault** (*Student fowizmu Serdecznego Palca*): *Grrr...*
 If only the instruction manual specified that such a moment of passion could be redirected toward my work...
 ... it would have enabled the composition of... better art.
 
@@ -805,12 +805,12 @@ If only the instruction manual specified that such a moment of passion could be 
 | 10504 | Wielki Młot N Corp.: historia Meursaulta | PL |
 | 10505 | Fikser Warsztatu Różany Klucz: historia Meursaulta | PL |
 | 10506 | Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta | PL |
-| 10507 | Młodszy Brat Środkowego Palca: historia Meursaulta | EN (fallback) |
-| 10508 | Przywódca Rodu Ostrza: historia Meursaulta | EN (fallback) |
+| 10507 | Młodszy Brat Środkowego Palca: historia Meursaulta | PL |
+| 10508 | Przywódca Rodu Ostrza: historia Meursaulta | PL |
 | 10509 | Szef Dead Rabbits: historia Meursaulta | EN (fallback) |
-| 10510 | P10510 | EN (fallback) |
-| 10511 | P10511 | EN (fallback) |
-| 10512 | P10512 | EN (fallback) |
-| 10513 | P10513 | EN (fallback) |
-| 10514 | P10514 | EN (fallback) |
-| 10515 | P10515 | EN (fallback) |
+| 10510 | P10510 | PL |
+| 10511 | P10511 | PL |
+| 10512 | P10512 | PL |
+| 10513 | P10513 | PL |
+| 10514 | P10514 | PL |
+| 10515 | P10515 | PL |

@@ -251,6 +251,12 @@ dotąd tylko w `local/fala4/RESUME.md`) oraz napraw z audytu E-085:
   (E-086), a skrypty zapisujące z `local/pipeline/` wycofane.
 - Prywatne identyfikatory plików Dysku nie trafiają do repozytorium (test
   dokumentacji); wydania opisuje nazwa pliku, rozmiar i SHA-256.
+- **Wyjątek (właściciel, 2026-12-05, E-114):** „Przetłumaczysz na razie t?” —
+  AI tłumaczy **imiona mówców, tytuły mówców i imiona z tabeli modeli**
+  (słownik `mowcy-i-miejsca.md` → `slowniki.json` `story.*`) występujące w
+  historiach Tożsamości i w scenach z kwestiami Tłumacza (zwrotka `K19`,
+  `origin: ai`). Kwestie i narracja `StoryData/*` pozostają wyłącznie dla
+  Tłumacza; każdy jego wpis słownika ma pierwszeństwo i wypiera wpis AI.
 
 ### D-14 · 2026-11-30 · Nazwy w przekładzie AI ustalane z koreańskiego (zasady a/b/c)
 
