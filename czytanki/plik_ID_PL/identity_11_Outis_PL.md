@@ -45,8 +45,6 @@
 
 ### 0 Grzesznik LCB — Outis
 
-> Pierwsza Tożsamość Outis
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -145,8 +143,6 @@ Gdy Poczytalność celu jest poniżej 0, zadaje +10% obrażeń
 - **Porażka:** Jakkolwiek było, to nie jest wina ani pana, ani moja.
 
 ### 00 Zabójca Rodu Ostrza — Outis
-
-> Druga Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -253,8 +249,6 @@ Zadaje +20% obrażeń celom z HP poniżej 25%
 
 ### 00 Dyrektor G Corp. — Outis
 
-> Trzecia Tożsamość Outis
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -359,8 +353,6 @@ W następnej turze nakłada 2 [Pośpiech] na siebie i Sojuszników przylegający
 - **Porażka:** Gdybym tylko miała naczelne dowództwo…
 
 ### 000 Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven — Outis
-
-> Czwarta Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -484,8 +476,6 @@ Przy ataku słabą lub śmiertelną dla celu stroną zadaje +10% obrażeń
 - **Porażka:** Tsk… Już… tak zardzewiałam.
 
 ### 000 Fikser Biura Trzonowiec — Outis
-
-> Piąta Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -618,8 +608,6 @@ Przy wywołaniu Wybuchu Drżenia u wroga zadaje obrażenia Lenistwa równe 30% P
 - **Porażka:** To niemożliwe… Ha, przeze mnie?
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Cinq — Outis
-
-> Szósta Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -763,8 +751,6 @@ Jeżeli ten sojusznik jest Fikserem Stowarzyszenia Cinq, zadaje +10% obrażeń P
 - **Porażka:** I suppose a proper duelist must accept when she is... beaten.
 
 ### 000 Lobotomy E.G.O:: Zaczarowana Kula — Outis
-
-> Siódma Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -911,8 +897,6 @@ Jeżeli Umiejętność E.G.O zużywa 7+ zasobów E.G.O, zadaje dodatkowo +5% obr
 
 ### 000 Chief Butler Wuthering Heights — Outis
 
-> Ósma Tożsamość Outis
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1038,8 +1022,6 @@ Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Echa Rezydencji], zadaje obrażenia P
 - **Porażka:** My deepest apologies, Mistress. We were... underprepared.
 
 ### 00 Student pointylizmu Serdecznego Palca — Outis
-
-> Dziewiąta Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1199,8 +1181,6 @@ Odzyskuje dodatkowo 1 za każdy rodzaj negatywnego efektu posiadanego przez cel.
 
 ### 000 Szef porządkowych 3. poziomu W Corp. — Outis
 
-> Dziesiąta Tożsamość Outis
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1345,8 +1325,6 @@ Na koniec tury nakłada 1 [Wzrost Mocy Starcia] w następnej turze na ([Ładunek
 - **Porażka:** ... Cleanup failed. Gear charge at... zero. I can't... go back...
 
 ### 000 Balwierz La Manchalandu — Outis
-
-> Jedenasta Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1548,8 +1526,6 @@ Przy trafieniu zadaje +0.5% obrażeń za każde 1 [Krwawienie] celu (maks. 10%)
 
 ### 000 Wataha Heishou - Gałąź Mao — Outis
 
-> Dwunasta Tożsamość Outis
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1696,8 +1672,6 @@ Zyskuje 1 [Pośpiech] w następnej turze (maks. 1 raz na turę)
 - **Porażka:** My failure is not the failure of our Heishou Pack. I am but one of many beasts... for I am nobody, nothing at all. More will arrive in droves to erase this failure.
 
 ### 000 Poborca siłowy 3. klasy T Corp. — Outis
-
-> Trzynasta Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1865,8 +1839,6 @@ Jeżeli ma [Pożyczony czas], jej Umiejętności zyskują Moc Końcowa +1
 - **Porażka:** You... don't have a tomorrow... When the Class 4 Future Severance Unit arrives... they'll rip your tomorrows away...!
 
 ### 000 Dowódca Zespołu 3 Awangardy Udjat LCA — Outis
-
-> Czternasta Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2071,8 +2043,6 @@ Na początku walki nakłada 1 [Ochrona] w następnej turze na 1 Sojusznika z naj
 - **Porażka:** But I checked every piece of equipment for failure... How did these—dammit! We can't handle these targets with faulty equipment! Alerting all Udjat stations! Obstacle insurmountable! Extract, extract now!
 
 ### 000 Dom Pająków: Piastun ze Środkowego Palca — Outis
-
-> Piętnasta Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2629,8 +2599,6 @@ Na początku walki nakłada 1 [Wzrost Obrażeń] i 1 [Ochrona] na sojuszników w
 - **Porażka:** That's one cheap shot of a gimmick! Tsk. Got my hands full right now, so I'll make a note in the Book and come back to it. Don't think you've gotten away with this.
 
 ### 000 Szef Biura Klin — Outis
-
-> Szesnasta Tożsamość Outis
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

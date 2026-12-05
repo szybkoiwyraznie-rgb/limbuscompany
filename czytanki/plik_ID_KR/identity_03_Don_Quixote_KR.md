@@ -45,8 +45,6 @@
 
 ### 0 LCB 수감자 — 돈키호테
 
-> 돈키호테의 첫번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
@@ -55,9 +53,9 @@
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -146,8 +144,6 @@ Moneta 3: [적중시] 출혈 횟수 2 부여
 
 ### 000 W사 3등급 정리 요원 — 돈키호테
 
-> 돈키호테의 두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -156,9 +152,9 @@ Moneta 3: [적중시] 출혈 횟수 2 부여
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | W_Corp                                           |
+| Przynależność             | W사                                              |
 | Słowa kluczowe            | 충전, 파열                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -254,8 +250,6 @@ Moneta 5: [앞면 적중시] 파열 5 부여
 
 ### 00 남부 시 협회 5과 부장 — 돈키호테
 
-> 돈키호테의 세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -264,9 +258,9 @@ Moneta 5: [앞면 적중시] 파열 5 부여
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −4                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 80% / 60%                                        |
+| Progi Przełamania (HP)    | 80% / 60%                                        |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | Shi                                              |
+| Przynależność             | 시 협회                                          |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -361,8 +355,6 @@ Moneta 2: [적중시] 다음 턴에 신속 3 얻음
 
 ### 00 N사 중간 망치 — 돈키호테
 
-> 돈키호테의 네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -371,9 +363,9 @@ Moneta 2: [적중시] 다음 턴에 신속 3 얻음
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +1                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | N_Corp, N_Corp_Fnatic                            |
+| Przynależność             | N사, N사 광신도                                  |
 | Słowa kluczowe            | 진동, 출혈                                       |
 | Data aktualizacji         | 20230504                                         |
 
@@ -481,8 +473,6 @@ Moneta 3: [적중시] 진동 횟수 1 증가
 
 ### 000 남부 섕크 협회 5과 부장 — 돈키호테
 
-> 돈키호테의 다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -491,9 +481,9 @@ Moneta 3: [적중시] 진동 횟수 1 증가
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Cinq                                             |
+| Przynależność             | 섕크 협회                                        |
 | Słowa kluczowe            | —                                                |
 | Data aktualizacji         | 20230720                                         |
 
@@ -599,8 +589,6 @@ Moneta 2: [적 처치 시] 자신의 정신력 15 회복
 
 ### 000 중지 작은 아우 — 돈키호테
 
-> 돈키호테의 여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -609,9 +597,9 @@ Moneta 2: [적 처치 시] 자신의 정신력 15 회복
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                        |
+| Progi Przełamania (HP)    | 50% / 20%                                        |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Middle_Finger                                    |
+| Przynależność             | 중지                                             |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20231123                                         |
 
@@ -764,8 +752,6 @@ Moneta 4: [공격 종료시] 대상이 사망하면 정신력이 가장 낮은 �
 
 ### 00 로보토미 E.G.O:: 초롱 — 돈키호테
 
-> 돈키호테의 일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -774,9 +760,9 @@ Moneta 4: [공격 종료시] 대상이 사망하면 정신력이 가장 낮은 �
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                        |
+| Progi Przełamania (HP)    | 50% / 20%                                        |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | L_Corp                                           |
+| Przynależność             | L Corp.                                          |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20240111                                         |
 
@@ -906,8 +892,6 @@ Moneta 3: 자신의 체력이 최대 체력의 50% 미만이면 코인 1회 재�
 
 ### 00 검계 살수 — 돈키호테
 
-> 돈키호테의 여덟번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -916,9 +900,9 @@ Moneta 3: 자신의 체력이 최대 체력의 50% 미만이면 코인 1회 재�
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Blade_Lineage                                    |
+| Przynależność             | 검계                                             |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20240222                                         |
 
@@ -1044,8 +1028,6 @@ Moneta 3: [공격 종료시] 대상이 사망했으면, 자신과 무작위 아�
 
 ### 000 T사 3등급 징수직 직원 — 돈키호테
 
-> 돈키호테의 아홉번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1054,9 +1036,9 @@ Moneta 3: [공격 종료시] 대상이 사망했으면, 자신과 무작위 아�
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | T_Corp                                           |
+| Przynależność             | T사                                              |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20240627                                         |
 
@@ -1188,8 +1170,6 @@ Moneta 4: [적중시] 대상의 속도가 자신보다 낮다면, [진동 - 사�
 
 ### 000 라만차랜드 실장 — 돈키호테
 
-> 돈키호테의 열번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1198,9 +1178,9 @@ Moneta 4: [적중시] 대상의 속도가 자신보다 낮다면, [진동 - 사�
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 65% / 40% / 20%                                  |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | La_Mancha_Land                                   |
+| Przynależność             | 라만차랜드                                       |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20241212                                         |
 
@@ -1539,8 +1519,6 @@ Moneta 2: [적중시] [출혈] 횟수 3 증가
 
 ### 000 동부 섕크 협회 3과 — 돈키호테
 
-> 돈키호테의 열한번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1549,9 +1527,9 @@ Moneta 2: [적중시] [출혈] 횟수 3 증가
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Cinq                                             |
+| Przynależność             | 섕크 협회                                        |
 | Słowa kluczowe            | 호흡, 화상                                       |
 | Data aktualizacji         | 20250306                                         |
 
@@ -1718,8 +1696,6 @@ Moneta 4: [적중시] 대상에게 [점혈 - 돈키호테]가 있으면 [방어 
 
 ### 000 로보토미 E.G.O:: 사랑과 증오의 이름으로 — 돈키호테
 
-> 돈키호테의 열두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1728,9 +1704,9 @@ Moneta 4: [적중시] 대상에게 [점혈 - 돈키호테]가 있으면 [방어 
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 15%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 15%                                  |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | L_Corp                                           |
+| Przynależność             | L Corp.                                          |
 | Słowa kluczowe            | 충전, 파열, 침잠                                 |
 | Data aktualizacji         | 20250717                                         |
 
@@ -2036,8 +2012,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 흑수 - 미 — 돈키호테
 
-> 돈키호테의 열세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2046,9 +2020,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Black_Beast_Sheep, H_Corp                        |
+| Przynależność             | 흑수 - 미, H사                                   |
 | Słowa kluczowe            | 파열, 침잠                                       |
 | Data aktualizacji         | 20251120                                         |
 
@@ -2240,8 +2214,6 @@ Moneta 2: [적중시] [침잠] 1 부여
 
 ### 000 검지 대행자 - 개화 E.G.O:: 대행 — 돈키호테
 
-> 돈키호테의 열네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2250,9 +2222,9 @@ Moneta 2: [적중시] [침잠] 1 부여
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Index_Finger, Spider_House                       |
+| Przynależność             | 검지, 거미집                                     |
 | Słowa kluczowe            | 호흡, 침잠                                       |
 | Data aktualizacji         | 20260108                                         |
 
@@ -2623,8 +2595,6 @@ Moneta 3: [적중시] [침잠] 1 부여
 
 ### 000 오트쿠튀르:: 르누아르 브랜드 매니저 — 돈키호테
 
-> 돈키호테의 열다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2633,9 +2603,9 @@ Moneta 3: [적중시] [침잠] 1 부여
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 40%                                              |
+| Progi Przełamania (HP)    | 40%                                              |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Le_Noir, Sisyphe                                 |
+| Przynależność             | 르누아르, 시지프                                 |
 | Słowa kluczowe            | 충전, 진동                                       |
 | Data aktualizacji         | 20261001                                         |
 
@@ -3003,8 +2973,6 @@ Moneta 2: [적중시] 자신의 [보존] 횟수 4 증가
 
 ### 000 쐐기 사무소 해결사 — 돈키호테
 
-> 돈키호테의 열여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -3013,9 +2981,9 @@ Moneta 2: [적중시] 자신의 [보존] 횟수 4 증가
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Wedge                                            |
+| Przynależność             | 쐐기 사무소                                      |
 | Słowa kluczowe            | 호흡, 진동                                       |
 | Data aktualizacji         | 20261112                                         |
 

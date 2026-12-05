@@ -45,8 +45,6 @@
 
 ### 0 Grzesznik LCB — Yi Sang
 
-> Pierwsza Tożsamość Yi Sanga
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -145,8 +143,6 @@ Sojusznik z najniższą Poczytalnością: jeżeli w tej turze stracił Poczytaln
 - **Porażka:** Mgliście… blednie…
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Seven — Yi Sang
-
-> Druga Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -254,8 +250,6 @@ Podczas Starcia Moc Starcia celu -2
 - **Porażka:** Trzeba będzie poszukać innej metody…
 
 ### 000 Zabójca Rodu Ostrza — Yi Sang
-
-> Trzecia Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -370,8 +364,6 @@ Moc Monet +1 za każde 5 Liczników [Oddech] (maks. 3)
 - **Porażka:** Mój miecz naciął się do syta. Niczego więc nie żałuję.
 
 ### 000 Rozkwitłe E.G.O:: Kamelia — Yi Sang
-
-> Czwarta Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -499,8 +491,6 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 
 ### 00 Fikser Biura Trzonowiec — Yi Sang
 
-> Piąta Tożsamość Yi Sanga
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -626,8 +616,6 @@ Przy wywołaniu Wybuchu Drżenia na wrogu nakłada 1 [Spadek Poziomu Obrony] za 
 - **Porażka:** Za dużo błędów… Nie byłem pomocny. Przepraszam.
 
 ### 000 Agent porządkowy 3. poziomu W Corp. — Yi Sang
-
-> Szósta Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -769,8 +757,6 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 
 ### 00 Pierwszy oficer Pequoda — Yi Sang
 
-> Siódma Tożsamość Yi Sanga
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -891,8 +877,6 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 - **Porażka:** ... Our vessel is far too damaged to continue... Let us anchor and repair. ... Then we shall set sail to the Lake once again.
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Dieci — Yi Sang
-
-> Ósma Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1036,8 +1020,6 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 - **Porażka:** You must be disappointed. It appears that my studies were not enough... I must delve deeper in my erudition.
 
 ### 000 Student pointylizmu Serdecznego Palca — Yi Sang
-
-> Dziewiąta Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1205,8 +1187,6 @@ Jeżeli cel ma [Krwawienie], odzyskuje dodatkowe 3 Poczytalności.
 - **Porażka:** How dreadful... The ingredients lay broken, and not an ounce of inspiration remains. I have not felt such shame in a long time.
 
 ### 000 Lobotomy E.G.O:: Uroczysta Żałoba — Yi Sang
-
-> Dziesiąta Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1449,8 +1429,6 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 
 ### 00 LCE E.G.O:: Latarnia — Yi Sang
 
-> Jedenasta Tożsamość Yi Sanga
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -1617,8 +1595,6 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 
 ### 000 Południowa Sekcja 3 Stowarzyszenia Liu — Yi Sang
 
-> Dwunasta Tożsamość Yi Sanga
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1782,8 +1758,6 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością (poza tą jednostką o
 - **Porażka:** Ah... an overreliance on text over practice, is it? I must expand my trainings. Should such failures continue, I shan't be selected for dispatches to different regions, let alone claim promotion to Section 2...
 
 ### 000 N Corp. E.G.O:: Złowieszcza Kula — Yi Sang
-
-> Trzynasta Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2000,8 +1974,6 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 - **Porażka:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Wu — Yi Sang
-
-> Czternasta Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2289,8 +2261,6 @@ Nakłada następujący efekt na 1 sojusznika z najwyższym Maks. HP
 - **Porażka:** ... The efforts have failed to bear fruit. It will take far too many years to reach the young Miss's ideal. I shall hold until His Majesty makes the next move. There lies too much fear in my heart to gallop on alone.
 
 ### 000 Dom Pająków: Piastun ze Wskaziciela — Yi Sang
-
-> Piętnasta Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2706,8 +2676,6 @@ Umiejętności bazowe Cięcia, Przebicia i Uderzenia użyte po raz pierwszy w te
 
 ### 000 LCE E.G.O:: Rozdzieracz Wymiarów — Yi Sang
 
-> Szesnasta Tożsamość Yi Sanga
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2920,8 +2888,6 @@ Gdy 1 sojusznik z najwyższą Szybkością użyje Umiejętności zyskującej lub
 - **Porażka:** As a matter of fact, the alley is a dead end.
 
 ### 000 Haute Couture:: Le Noir B3F Suszarnia — Yi Sang
-
-> Siedemnasta Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

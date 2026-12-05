@@ -47,8 +47,6 @@
 
 ### 0 LCB Sinner — Outis
 
-> Outis’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -57,9 +55,9 @@
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -148,8 +146,6 @@ If target’s SP is below 0, deal +10% damage.
 
 ### 00 Blade Lineage Salsu — Outis
 
-> Outis’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -158,9 +154,9 @@ If target’s SP is below 0, deal +10% damage.
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Blade_Lineage                                             |
+| Przynależność             | Blade Lineage                                             |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -255,8 +251,6 @@ Deal +20% damage to targets below 25% HP.
 
 ### 00 G Corp. Head Manager — Outis
 
-> Outis’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -265,9 +259,9 @@ Deal +20% damage to targets below 25% HP.
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | G_Corp                                                    |
+| Przynależność             | G Corp.                                                   |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -362,8 +356,6 @@ Next turn, apply 2 [Haste] to self and allies who are adjacent to this unit on t
 
 ### 000 Seven Assoc. South Section 6 Director — Outis
 
-> Outis’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -372,9 +364,9 @@ Next turn, apply 2 [Haste] to self and allies who are adjacent to this unit on t
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 60%                                                       |
+| Progi Przełamania (HP)    | 60%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Seven                                                     |
+| Przynależność             | Seven Association                                         |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230406                                                  |
 
@@ -487,8 +479,6 @@ When attacking a target with a damage type the target is “Weak” or “Fatal�
 
 ### 000 Molar Office Fixer — Outis
 
-> Outis's 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -497,9 +487,9 @@ When attacking a target with a damage type the target is “Weak” or “Fatal�
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Molar                                                     |
+| Przynależność             | Molar Office                                              |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20231004                                                  |
 
@@ -621,8 +611,6 @@ Upon triggering Tremor Burst on an enemy, inflict 30% of Raised Stagger Threshol
 
 ### 00 Cinq Assoc. South Section 4 — Outis
 
-> Outis's 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -631,9 +619,9 @@ Upon triggering Tremor Burst on an enemy, inflict 30% of Raised Stagger Threshol
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Cinq                                                      |
+| Przynależność             | Cinq Association                                          |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20231221                                                  |
 
@@ -766,8 +754,6 @@ If the said ally is a Cinq Association Fixer, the fastest ally deals +10% Pierce
 
 ### 000 Lobotomy E.G.O::Magic Bullet — Outis
 
-> Outis's 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -776,9 +762,9 @@ If the said ally is a Cinq Association Fixer, the fastest ally deals +10% Pierce
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | L_Corp                                                    |
+| Przynależność             | L Corp.                                                   |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20240111                                                  |
 
@@ -913,8 +899,6 @@ If the E.G.O Skill consumes 7+ E.G.O resources, deal additional +5% damage
 
 ### 000 Wuthering Heights Chief Butler — Outis
 
-> Outis's 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -923,9 +907,9 @@ If the E.G.O Skill consumes 7+ E.G.O resources, deal additional +5% damage
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Wuthering_Heights                                         |
+| Przynależność             | Wuthering Heights                                         |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240328                                                  |
 
@@ -1041,8 +1025,6 @@ Clash Power +1 to 1 ally that has the most SP when Clashing against targets that
 
 ### 00 The Ring Pointillist Student — Outis
 
-> Outis's 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1051,9 +1033,9 @@ Clash Power +1 to 1 ally that has the most SP when Clashing against targets that
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                      |
+| Przynależność             | School of Pointillism, The Ring                           |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20240516                                                  |
 
@@ -1201,8 +1183,6 @@ Heal 1 additional SP for every type of negative effect on the target. (max 4. 3 
 
 ### 000 W Corp. L3 Cleanup Captain — Outis
 
-> Outis’s 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1211,9 +1191,9 @@ Heal 1 additional SP for every type of negative effect on the target. (max 4. 3 
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | W_Corp                                                    |
+| Przynależność             | W Corp.                                                   |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20240725                                                  |
 
@@ -1348,8 +1328,6 @@ Turn End: Apply 1 [Clash Power Up] next turn to ([Charge]) W Corp. employees, in
 
 ### 000 The Barber of La Manchaland — Outis
 
-> Outis’s 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1358,9 +1336,9 @@ Turn End: Apply 1 [Clash Power Up] next turn to ([Charge]) W Corp. employees, in
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | La_Mancha_Land                                            |
+| Przynależność             | La Manchaland                                             |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20241017                                                  |
 
@@ -1550,8 +1528,6 @@ On Hit, deal +0.5% damage for every [Bleed] on the target (max 10%)
 
 ### 000 Heishou Pack - Mao Branch — Outis
 
-> Outis’s 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1560,9 +1536,9 @@ On Hit, deal +0.5% damage for every [Bleed] on the target (max 10%)
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                                |
+| Przynależność             | Heishou Pack - Mao Branch, H Corp.                        |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20250320                                                  |
 
@@ -1699,8 +1675,6 @@ Gain 1 [Haste] next turn (once per turn)
 
 ### 000 T Corp. Class 3 VDCU Staff — Outis
 
-> Outis’s 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1709,9 +1683,9 @@ Gain 1 [Haste] next turn (once per turn)
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | T_Corp                                                    |
+| Przynależność             | T Corp.                                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20250731                                                  |
 
@@ -1868,8 +1842,6 @@ If this unit has [Borrowed Time], its Skills gain Final Power +1
 
 ### 000 LCA Udjat Vanguard Team 3 Leader — Outis
 
-> Outis’s 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1878,9 +1850,9 @@ If this unit has [Borrowed Time], its Skills gain Final Power +1
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lca                        |
+| Przynależność             | Limbus Company, LCA                                       |
 | Słowa kluczowe            | Tremor, Sinking                                           |
 | Data aktualizacji         | 20251231                                                  |
 
@@ -2074,8 +2046,6 @@ Combat Start: apply 1 [Protection] next turn to 1 ally with the lowest HP percen
 
 ### 000 The House of Spiders: The Middle Nursefather — Outis
 
-> Outis's 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2084,9 +2054,9 @@ Combat Start: apply 1 [Protection] next turn to 1 ally with the lowest HP percen
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 75%                                                       |
+| Progi Przełamania (HP)    | 75%                                                       |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Spider_House, Middle_Finger                               |
+| Przynależność             | The House of Spiders, The Middle                          |
 | Słowa kluczowe            | Burn, Bleed                                               |
 | Data aktualizacji         | 20260528                                                  |
 
@@ -2632,8 +2602,6 @@ Combat Start: Apply 1 [Damage Up] and 1 [Protection] on allies that equipped Cou
 
 ### 000 Wedge Office Rep — Outis
 
-> Outis's 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2642,9 +2610,9 @@ Combat Start: Apply 1 [Damage Up] and 1 [Protection] on allies that equipped Cou
 | Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 55%                                                       |
+| Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Wedge                                                     |
+| Przynależność             | Wedge Office                                              |
 | Słowa kluczowe            | Tremor, Poise                                             |
 | Data aktualizacji         | 20261112                                                  |
 

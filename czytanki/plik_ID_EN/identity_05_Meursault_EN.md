@@ -38,8 +38,6 @@
 
 ### 0 LCB Sinner — Meursault
 
-> Meursault’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -48,9 +46,9 @@
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                                 |
+| Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -142,8 +140,6 @@ At less than 50% HP, gain 1 Protection at the start of the combat phase.
 
 ### 00 Liu Assoc. South Section 6 — Meursault
 
-> Meursault’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -152,9 +148,9 @@ At less than 50% HP, gain 1 Protection at the start of the combat phase.
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Liu                                                       |
+| Przynależność             | Liu Association                                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -257,8 +253,6 @@ When attacked, inflict 1 Burn on a random enemy.
 
 ### 000 W Corp. L2 Cleanup Agent — Meursault
 
-> Meursault’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -267,9 +261,9 @@ When attacked, inflict 1 Burn on a random enemy.
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +4                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | W_Corp                                                    |
+| Przynależność             | W Corp.                                                   |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -387,8 +381,6 @@ After losing a clash, gain +1 Charge Count. (Up 6 times, counted independently o
 
 ### 000 N Corp. Großhammer — Meursault
 
-> Meursault’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -397,9 +389,9 @@ After losing a clash, gain +1 Charge Count. (Up 6 times, counted independently o
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                     |
+| Przynależność             | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230309                                                  |
 
@@ -505,8 +497,6 @@ If the ally is an 'N Corp. Fanatic', also apply 1 Fanatic.
 
 ### 00 Rosespanner Workshop Fixer — Meursault
 
-> Meursault’s 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -515,9 +505,9 @@ If the ally is an 'N Corp. Fanatic', also apply 1 Fanatic.
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Trouble_Shooter                                           |
+| Przynależność             | Rosespanner Workshop                                      |
 | Słowa kluczowe            | Tremor, Charge                                            |
 | Data aktualizacji         | 20230601                                                  |
 
@@ -630,8 +620,6 @@ When recovering from Stagger, heal 5% of Max HP.
 
 ### 000 R Corp. 4th Pack Rhino — Meursault
 
-> Meursault’s 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -640,9 +628,9 @@ When recovering from Stagger, heal 5% of Max HP.
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 40%                                                       |
+| Progi Przełamania (HP)    | 40%                                                       |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | R_Corp                                                    |
+| Przynależność             | R Corp.                                                   |
 | Słowa kluczowe            | Charge, Bleed                                             |
 | Data aktualizacji         | 20230713                                                  |
 
@@ -769,8 +757,6 @@ At the end of the turn, 1 ally that has the highest Charge Count gains Max Speed
 
 ### 00 The Middle Little Brother — Meursault
 
-> Meursault’s 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -779,9 +765,9 @@ At the end of the turn, 1 ally that has the highest Charge Count gains Max Speed
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Middle_Finger                                             |
+| Przynależność             | The Middle                                                |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20231123                                                  |
 
@@ -902,8 +888,6 @@ The 1 ally with the least SP heals 10 SP at Turn End if there is another ally fr
 
 ### 000 Blade Lineage Mentor — Meursault
 
-> Meursault’s 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -912,9 +896,9 @@ The 1 ally with the least SP heals 10 SP at Turn End if there is another ally fr
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 80% / 20%                                                 |
+| Progi Przełamania (HP)    | 80% / 20%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Blade_Lineage                                             |
+| Przynależność             | Blade Lineage                                             |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20240222                                                  |
 
@@ -1137,8 +1121,6 @@ Combat Start: 1 ally that has the most [Poise] deals +15% damage on Critical Hit
 
 ### 00 Dead Rabbits Boss — Meursault
 
-> Meursault’s 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1147,9 +1129,9 @@ Combat Start: 1 ally that has the most [Poise] deals +15% damage on Critical Hit
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Dead_Rabbits                                              |
+| Przynależność             | The Dead Rabbits                                          |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20240328                                                  |
 
@@ -1269,8 +1251,6 @@ When 1 ally with the fastest Speed hits an enemy that has 3+ [Rupture], inflict 
 
 ### 000 Dieci Assoc. South Section 4 Director — Meursault
 
-> Meursault’s 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1279,9 +1259,9 @@ When 1 ally with the fastest Speed hits an enemy that has 3+ [Rupture], inflict 
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Dieci                                                     |
+| Przynależność             | Dieci Association                                         |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240711                                                  |
 
@@ -1405,8 +1385,6 @@ If the unit has [Insight], multiply the above Shield value by 1.5
 
 ### 000 Cinq Assoc. West Section 3 — Meursault
 
-> Meursault’s 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1415,9 +1393,9 @@ If the unit has [Insight], multiply the above Shield value by 1.5
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Cinq                                                      |
+| Przynależność             | Cinq Association                                          |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20241010                                                  |
 
@@ -1577,8 +1555,6 @@ The fastest ally, on Clash Win, gains 1 [Haste] next turn (2 times per turn)
 
 ### 000 The Thumb East Capo IIII — Meursault
 
-> Meursault’s 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1587,9 +1563,9 @@ The fastest ally, on Clash Win, gains 1 [Haste] next turn (2 times per turn)
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65%                                                       |
+| Progi Przełamania (HP)    | 65%                                                       |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Thumb_Finger                                              |
+| Przynależność             | The Thumb                                                 |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20250619                                                  |
 
@@ -1856,8 +1832,6 @@ When 1 ally with the fastest Speed uses a Skill that spends [Ammo], if their Spe
 
 ### 000 The Prince of La Manchaland — Meursault
 
-> Meursault’s 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1866,9 +1840,9 @@ When 1 ally with the fastest Speed uses a Skill that spends [Ammo], if their Spe
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65%                                                       |
+| Progi Przełamania (HP)    | 65%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | La_Mancha_Land                                            |
+| Przynależność             | La Manchaland                                             |
 | Słowa kluczowe            | Bleed, Rupture                                            |
 | Data aktualizacji         | 20251030                                                  |
 
@@ -2145,8 +2119,6 @@ For the turn, multiply the amount of [Bloodfeast] generated by 1.5 (2 times per 
 
 ### 000 Lobotomy E.G.O:: Hornet 【Alteration】 — Meursault
 
-> Meursault's 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2155,9 +2127,9 @@ For the turn, multiply the amount of [Bloodfeast] generated by 1.5 (2 times per 
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | L_Corp                                                    |
+| Przynależność             | L Corp.                                                   |
 | Słowa kluczowe            | Burn, Bleed                                               |
 | Data aktualizacji         | 20260305                                                  |
 
@@ -2400,8 +2372,6 @@ Apply the following effects for this turn (2 times per Encounter)
 
 ### 000 The Ring Fauvist Student — Meursault
 
-> Meursault’s 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2410,9 +2380,9 @@ Apply the following effects for this turn (2 times per Encounter)
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40%                                                 |
+| Progi Przełamania (HP)    | 70% / 40%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                          |
+| Przynależność             | The Ring, School of Fauvism                               |
 | Słowa kluczowe            | Bleed, Sinking                                            |
 | Data aktualizacji         | 20260416                                                  |
 

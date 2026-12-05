@@ -46,8 +46,6 @@
 
 ### 0 LCB 수감자 — 싱클레어
 
-> 싱클레어의 첫번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
@@ -56,9 +54,9 @@
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −4                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -145,8 +143,6 @@ Moneta 3: [앞면 적중시] 파열 1 부여
 
 ### 000 검계 살수 — 싱클레어
 
-> 싱클레어의 두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -155,9 +151,9 @@ Moneta 3: [앞면 적중시] 파열 1 부여
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Blade_Lineage                                    |
+| Przynależność             | 검계                                             |
 | Słowa kluczowe            | 호흡, 출혈                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -272,8 +268,6 @@ Moneta 1: [적중시] 출혈 3 부여
 
 ### 00 남부 츠바이 협회 6과 — 싱클레어
 
-> 싱클레어의 세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -282,9 +276,9 @@ Moneta 1: [적중시] 출혈 3 부여
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                        |
+| Progi Przełamania (HP)    | 55% / 20%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Zwei                                             |
+| Przynależność             | 츠바이 협회                                      |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -387,8 +381,6 @@ Moneta 1: [적중시] 타격 취약 2 부여
 
 ### 00 마리아치 보스 — 싱클레어
 
-> 싱클레어의 네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -397,9 +389,9 @@ Moneta 1: [적중시] 타격 취약 2 부여
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Mariachi                                         |
+| Przynależność             | 마리아치                                         |
 | Słowa kluczowe            | 호흡, 침잠                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -504,8 +496,6 @@ Moneta 1: [적중시] 피해량의 50%만큼 흐트러짐 회복
 
 ### 000 쥐어들 자 — 싱클레어
 
-> 싱클레어의 다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -514,9 +504,9 @@ Moneta 1: [적중시] 피해량의 50%만큼 흐트러짐 회복
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom −4                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | N_Corp, N_Corp_Fnatic                            |
+| Przynależność             | N사, N사 광신도                                  |
 | Słowa kluczowe            | 출혈, 화상                                       |
 | Data aktualizacji         | 20230504                                         |
 
@@ -637,8 +627,6 @@ Moneta 3: [적 처치 시] 다음 턴에 타격 위력 증가 1을 얻음
 
 ### 00 로보토미 E.G.O:: 홍적 — 싱클레어
 
-> 싱클레어의 여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -647,9 +635,9 @@ Moneta 3: [적 처치 시] 다음 턴에 타격 위력 증가 1을 얻음
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Atl                                              |
+| Przynależność             | 기술해방연합                                     |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230629                                         |
 
@@ -753,8 +741,6 @@ Moneta 2: [적중시] 대상에게 [부적]이 있으면 파열 횟수 3 증가
 
 ### 00 어금니 보트 센터 해결사 — 싱클레어
 
-> 싱클레어의 일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -763,9 +749,9 @@ Moneta 2: [적중시] 대상에게 [부적]이 있으면 파열 횟수 3 증가
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Molar                                            |
+| Przynależność             | 어금니 사무소                                    |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20230727                                         |
 
@@ -871,8 +857,6 @@ Moneta 1: [적중시] 자신의 진동 횟수가 10 이상이면, 진동 횟수�
 
 ### 000 남부 섕크 협회 4과 부장 — 싱클레어
 
-> 싱클레어의 여덟번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -881,9 +865,9 @@ Moneta 1: [적중시] 자신의 진동 횟수가 10 이상이면, 진동 횟수�
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Cinq                                             |
+| Przynależność             | 섕크 협회                                        |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20231221                                         |
 
@@ -1001,8 +985,6 @@ Moneta 3: 크리티컬 피해량 +50%
 
 ### 000 새벽 사무소 해결사 — 싱클레어
 
-> 싱클레어의 아홉번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1011,9 +993,9 @@ Moneta 3: 크리티컬 피해량 +50%
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Dawn                                             |
+| Przynależność             | 새벽 사무소                                      |
 | Słowa kluczowe            | 화상                                             |
 | Data aktualizacji         | 20240502                                         |
 
@@ -1230,8 +1212,6 @@ Moneta 1: [적 처치 시] 처치한 대상의 [화상] 위력을 무작위 적�
 
 ### 00 서부 츠바이 협회 3과 — 싱클레어
 
-> 싱클레어의 열번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -1240,9 +1220,9 @@ Moneta 1: [적 처치 시] 처치한 대상의 [화상] 위력을 무작위 적�
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 60%                                              |
+| Progi Przełamania (HP)    | 60%                                              |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Zwei                                             |
+| Przynależność             | 츠바이 협회                                      |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20241010                                         |
 
@@ -1376,8 +1356,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 북부 제뱌찌 협회 3과 — 싱클레어
 
-> 싱클레어의 열한번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1386,9 +1364,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Devyat                                           |
+| Przynależność             | 제뱌찌 협회                                      |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20241128                                         |
 
@@ -1567,8 +1545,6 @@ Moneta 3: [적중시] 이 스킬의 마지막 코인 위력이 증가하는 효�
 
 ### 000 중지 작은 아우 — 싱클레어
 
-> 싱클레어의 열두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1577,9 +1553,9 @@ Moneta 3: [적중시] 이 스킬의 마지막 코인 위력이 증가하는 효�
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                        |
+| Progi Przełamania (HP)    | 50% / 20%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Middle_Finger                                    |
+| Przynależność             | 중지                                             |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20250403                                         |
 
@@ -1752,8 +1728,6 @@ Moneta 2: [적중시] [출혈] 1 부여
 
 ### 000 동부 엄지 솔다토II — 싱클레어
 
-> 싱클레어의 열세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1762,9 +1736,9 @@ Moneta 2: [적중시] [출혈] 1 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | Thumb_Finger                                     |
+| Przynależność             | 엄지                                             |
 | Słowa kluczowe            | 화상, 진동                                       |
 | Data aktualizacji         | 20250619                                         |
 
@@ -1967,8 +1941,6 @@ Moneta 3: [적중시] 이 스킬에서 [작열 추진탄]을 3개 소모했으�
 
 ### 000 흑수 - 유 — 싱클레어
 
-> 싱클레어의 열네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1977,9 +1949,9 @@ Moneta 3: [적중시] 이 스킬에서 [작열 추진탄]을 3개 소모했으�
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom −4                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Black_Beast_Chicken, H_Corp                      |
+| Przynależność             | 흑수 - 유, H사                                   |
 | Słowa kluczowe            | 파열, 화상                                       |
 | Data aktualizacji         | 20250828                                         |
 
@@ -2153,8 +2125,6 @@ Moneta 2: [적중시] [화상] 1 부여
 
 ### 000 거미집 소지 제자 — 싱클레어
 
-> 싱클레어의 열다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2163,9 +2133,9 @@ Moneta 2: [적중시] [화상] 1 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Spider_House                                     |
+| Przynależność             | 거미집                                           |
 | Słowa kluczowe            | 호흡, 출혈                                       |
 | Data aktualizacji         | 20260205                                         |
 
@@ -2352,8 +2322,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 오트쿠튀르:: 르루주 붉은 신 — 싱클레어
 
-> 싱클레어의 열여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2362,9 +2330,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 55%                                              |
+| Progi Przełamania (HP)    | 55%                                              |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Le_Rouge, Sisyphe                                |
+| Przynależność             | 르루주, 시지프                                   |
 | Słowa kluczowe            | 충전, 출혈                                       |
 | Data aktualizacji         | 20261015                                         |
 
@@ -2947,8 +2915,6 @@ Moneta 2: [적중시] 자신이 [폭주] 상태이면, [라브젝트(l'abject)] 
 
 ### 000 쐐기 사무소 해결사 — 싱클레어
 
-> 싱클레어의 열일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2957,9 +2923,9 @@ Moneta 2: [적중시] 자신이 [폭주] 상태이면, [라브젝트(l'abject)] 
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Wedge                                            |
+| Przynależność             | 쐐기 사무소                                      |
 | Słowa kluczowe            | 호흡, 진동                                       |
 | Data aktualizacji         | 20261112                                         |
 

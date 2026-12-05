@@ -45,8 +45,6 @@
 
 ### 0 LCB Sinner — Ishmael
 
-> Ishmael’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -55,9 +53,9 @@
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -144,8 +142,6 @@ At less than 25% HP, gain +1 clash Power in a clash.
 
 ### 000 R Corp. 4th Pack Reindeer — Ishmael
 
-> Ishmael’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -154,9 +150,9 @@ At less than 25% HP, gain +1 clash Power in a clash.
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | R_Corp                                                    |
+| Przynależność             | R Corp.                                                   |
 | Słowa kluczowe            | Charge, Sinking                                           |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -285,8 +281,6 @@ If this unit fails to deal damage this turn, lose 15 SP at the end of the turn.
 
 ### 00 Shi Assoc. South Section 5 — Ishmael
 
-> Ishmael’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -295,9 +289,9 @@ If this unit fails to deal damage this turn, lose 15 SP at the end of the turn.
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 80% / 60%                                                 |
+| Progi Przełamania (HP)    | 80% / 60%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Shi                                                       |
+| Przynależność             | Shi Association                                           |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -399,8 +393,6 @@ At less than 50% HP, gain 1 additional Poise from skills.
 
 ### 00 LCCB Assistant Manager — Ishmael
 
-> Ishmael’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -409,9 +401,9 @@ At less than 50% HP, gain 1 additional Poise from skills.
 | Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                        |
+| Przynależność             | Limbus Company, LCC                                       |
 | Słowa kluczowe            | Tremor, Rupture                                           |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -523,8 +515,6 @@ Attacks inflict 1 Tremor in a won clash.
 
 ### 00 Lobotomy E.G.O::Sloshing — Ishmael
 
-> Ishmael’s 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -533,9 +523,9 @@ Attacks inflict 1 Tremor in a won clash.
 | Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                                 |
+| Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Atl                                                       |
+| Przynależność             | Technology Liberation Alliance                            |
 | Słowa kluczowe            | Tremor, Rupture                                           |
 | Data aktualizacji         | 20230615                                                  |
 
@@ -644,8 +634,6 @@ When 1 ally with the fastest Speed triggers Tremor Burst, they inflict 2 Rupture
 
 ### 000 Liu Assoc. South Section 4 — Ishmael
 
-> Ishmael’s 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -654,9 +642,9 @@ When 1 ally with the fastest Speed triggers Tremor Burst, they inflict 2 Rupture
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Liu                                                       |
+| Przynależność             | Liu Association                                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20230706                                                  |
 
@@ -766,8 +754,6 @@ Deal +10% Blunt damage for every 3 Burn Count on target. (Max 30%)
 
 ### 000 Molar Boatworks Fixer — Ishmael
 
-> Ishmael’s 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -776,9 +762,9 @@ Deal +10% Blunt damage for every 3 Burn Count on target. (Max 30%)
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Molar                                                     |
+| Przynależność             | Molar Office                                              |
 | Słowa kluczowe            | Sinking, Tremor                                           |
 | Data aktualizacji         | 20230727                                                  |
 
@@ -895,8 +881,6 @@ When an ally that has the lowest Max HP hits with Heads Coins, they inflict +1 S
 
 ### 000 The Pequod Captain — Ishmael
 
-> Ishmael’s 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -905,9 +889,9 @@ When an ally that has the lowest Max HP hits with Heads Coins, they inflict +1 S
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Pequod_Crew                                               |
+| Przynależność             | The Pequod                                                |
 | Słowa kluczowe            | Bleed, Burn, Poise                                        |
 | Data aktualizacji         | 20240208                                                  |
 
@@ -1061,8 +1045,6 @@ Attack End: 1 ally with the highest SP gains 2 Poise and +2 Poise Count when the
 
 ### 00 Edgar Family Butler — Ishmael
 
-> Ishmael’s 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1071,9 +1053,9 @@ Attack End: 1 ally with the highest SP gains 2 Poise and +2 Poise Count when the
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Linton                                                    |
+| Przynależność             | Edgar Family                                              |
 | Słowa kluczowe            | Poise, Sinking                                            |
 | Data aktualizacji         | 20240418                                                  |
 
@@ -1200,8 +1182,6 @@ When 1 ally with the fastest Speed attacks a target that has [Sinking], deal +1%
 
 ### 000 Zwei Assoc. West Section 3 — Ishmael
 
-> Ishmael's 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1210,9 +1190,9 @@ When 1 ally with the fastest Speed attacks a target that has [Sinking], deal +1%
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 55%                                                       |
+| Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Zwei                                                      |
+| Przynależność             | Zwei Association                                          |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20241003                                                  |
 
@@ -1377,8 +1357,6 @@ At Combat Start, compare each Identity's current HP to their HP at the start of 
 
 ### 000 Kurokumo Clan Captain — Ishmael
 
-> Ishmael's 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1387,9 +1365,9 @@ At Combat Start, compare each Identity's current HP to their HP at the start of 
 | Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Black_Cloud                                               |
+| Przynależność             | Kurokumo Clan                                             |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20250206                                                  |
 
@@ -1552,8 +1530,6 @@ Combat Start: apply 1 [Dark Cloud] to Kurokumo Clan Identities adjacent to this 
 
 ### 000 Family Hierarch Candidate — Ishmael
 
-> Ishmael's 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1562,9 +1538,9 @@ Combat Start: apply 1 [Dark Cloud] to Kurokumo Clan Identities adjacent to this 
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 15%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Family_Ga, H_Corp                                         |
+| Przynależność             | Jia Family, H Corp.                                       |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20250605                                                  |
 
@@ -1773,8 +1749,6 @@ In Chain Battles, if this unit is a Backup unit or has Retreated, activate the f
 
 ### 000 Jeong's Office Rep — Ishmael
 
-> Ishmael's 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1783,9 +1757,9 @@ In Chain Battles, if this unit is a Backup unit or has Retreated, activate the f
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Jeong_Office, Oufi_Coop                                   |
+| Przynależność             | Jeong's Office, Associate Office - Öufi                   |
 | Słowa kluczowe            | Tremor, Sinking                                           |
 | Data aktualizacji         | 20251106                                                  |
 
@@ -2008,8 +1982,6 @@ Combat Start: when 1 ally that has the least SP uses a Base Attack Skill to Head
 
 ### 000 The House of Spiders: The Middle Apprentice — Ishmael
 
-> Ishmael's 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2018,9 +1990,9 @@ Combat Start: when 1 ally that has the least SP uses a Base Attack Skill to Head
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +4                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50% / 30%                                                 |
+| Progi Przełamania (HP)    | 50% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Middle_Finger, Spider_House                               |
+| Przynależność             | The Middle, The House of Spiders                          |
 | Słowa kluczowe            | Bleed, Burn                                               |
 | Data aktualizacji         | 20260122                                                  |
 
@@ -2205,8 +2177,6 @@ If the Dashboard has Envy A-Reson., #1 Deployed Identity deals +10% damage with 
 
 ### 000 LCD OSIR Team — Ishmael
 
-> Ishmael's 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2215,9 +2185,9 @@ If the Dashboard has Envy A-Reson., #1 Deployed Identity deals +10% damage with 
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 40%                                                       |
+| Progi Przełamania (HP)    | 40%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcd, Blade_Lineage         |
+| Przynależność             | Limbus Company, LCD, Blade Lineage                        |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20260611                                                  |
 
@@ -2543,8 +2513,6 @@ Skill End: Gain 1 [Mook Workshop - Ye [銳] Type II Bladedraw / Thrust Force: Do
 
 ### 000 Haute Couture:: Boutique du Rouge — Ishmael
 
-> Ishmael's 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2553,9 +2521,9 @@ Skill End: Gain 1 [Mook Workshop - Ye [銳] Type II Bladedraw / Thrust Force: Do
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Le_Rouge, Sisyphe                                         |
+| Przynależność             | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Bleed, Charge                                             |
 | Data aktualizacji         | 20260917                                                  |
 

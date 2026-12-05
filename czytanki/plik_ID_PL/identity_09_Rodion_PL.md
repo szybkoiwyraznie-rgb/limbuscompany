@@ -45,8 +45,6 @@
 
 ### 0 Grzesznik LCB — Rodion
 
-> Pierwsza Tożsamość Rodion
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -151,8 +149,6 @@ Przy trafieniu 50% szansy na nałożenie 1 Krwawienia.
 - **Porażka:** Trzeba było się bardziej postarać~ To nie moja wina, jakby co.
 
 ### 000 Wakashu Klanu Kurokumo — Rodion
-
-> Druga Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -287,8 +283,6 @@ Przy 5+ [Oddech] Kontra używa Umiejętności 3
 
 ### 00 Zastępca kierownika LCCB — Rodion
 
-> Trzecia Tożsamość Rodion
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -395,8 +389,6 @@ Zadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 - **Porażka:** Ech… Misja nieudana. Tsk, humor mi siadł.
 
 ### 00 Średni Młot N Corp. — Rodion
-
-> Czwarta Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -507,8 +499,6 @@ Gdy wróg ginie, Sojusznik z najwyższą Poczytalnością zyskuje w następnej t
 - **Porażka:** Tej… hańby… nigdy nie zapomnę…
 
 ### 000 Szef Warsztatu Różany Klucz — Rodion
-
-> Piąta Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -638,8 +628,6 @@ Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Drżenia], zwiększ
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Zwei — Rodion
 
-> Szósta Tożsamość Rodion
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -751,8 +739,6 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 - **Porażka:** Ach… teraz trzeba będzie pisać wyjaśnienia… Chlip, chlip.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Rodion
-
-> Siódma Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -884,8 +870,6 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 - **Porażka:** Za dużo tylko jadłam… I coś jestem ociężała… Chyba jednak muszę się trochę więcej pouczyć…
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu — Rodion
-
-> Ósma Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1023,8 +1007,6 @@ Na początku walki, jeżeli wszyscy wrogowie mają 6+ Mocy [Oparzenie], nakłada
 - **Porażka:** Welp, ya win some, ya lose some. Let's fill up with some food, train hard, and try again! I'm sure we'll get 'em next time.
 
 ### 00 Poborca 2. klasy T Corp. — Rodion
-
-> Dziewiąta Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1168,8 +1150,6 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 - **Porażka:** We failed this mission, but don't be too hard on yourself. We'll... take our time and try it again. From the start.
 
 ### 000 Północna Sekcja 3 Stowarzyszenia Devyat' — Rodion
-
-> Dziesiąta Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1357,8 +1337,6 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 - **Porażka:** ... W-we gotta try this fight again now. C'mon, let's go at 'em right now. I might be late for delivery, for real... T-then...
 
 ### 000 Księżniczka La Manchalandu — Rodion
-
-> Jedenasta Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1591,8 +1569,6 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 
 ### 000 Wataha Heishou - Gałąź Si — Rodion
 
-> Dwunasta Tożsamość Rodion
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1744,8 +1720,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozerwanie],
 - **Porażka:** ... Looks like this lord's don't got much time left, either. Well, I never expected much from him anyway. I just have to butter up our next lord. And... and one day, I'll...
 
 ### 000 Lobotomy E.G.O:: Miecz Hartowany Łzami — Rodion
-
-> Trzynasta Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2138,8 +2112,6 @@ Przy Poczytalności -30 lub niższej zamiast tego Monet Minus zyskują Moc Końc
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Rodion
 
-> Czternasta Tożsamość Rodion
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2309,8 +2281,6 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 - **Porażka:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
 
 ### 000 Docent fowizmu Serdecznego Palca — Rodion
-
-> Piętnasta Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2601,8 +2571,6 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 - **Porażka:** Merde! This doesn't make any sense! I know Corporism's washed-up, but how could a Maestro's gallery be filled with mass-produced trash...? Going back empty-handed's kinda lame, though... Ah! I should probably pick up some usable tools at least. Mediocre ones too, if we can attach some kinda story to tug at the heartstrings.
 
 ### 000 Dom Pająków: Piastun z Kciuka — Rodion
-
-> Szesnasta Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -3060,8 +3028,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Drżenia] na wrogu,
 - **Porażka:** You... you little...! Heathcliff... You... You dare betray me, after everything...? Gah...
 
 ### 000 Haute Couture:: Pracownia przeróbek — Rodion
-
-> Siedemnasta Tożsamość Rodion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

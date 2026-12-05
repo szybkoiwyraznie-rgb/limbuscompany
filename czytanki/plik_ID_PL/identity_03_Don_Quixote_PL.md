@@ -45,8 +45,6 @@
 
 ### 0 Grzesznik LCB — Don Quixote
 
-> Pierwsza Tożsamość Don Quixote
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -145,8 +143,6 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 - **Porażka:** Kch… Zapłacą… za to… zapłacą…
 
 ### 000 Agent porządkowy 3. poziomu W Corp. — Don Quixote
-
-> Druga Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -254,8 +250,6 @@ Na początku walki zwiększa w tej turze Licznik Ładunku o (Rezonans Przygnębi
 
 ### 00 Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi — Don Quixote
 
-> Trzecia Tożsamość Don Quixote
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -360,8 +354,6 @@ Zyskuje w następnej turze [Pośpiech] w liczbie (Rezonans Gniewu / 3)
 - **Porażka:** Już nie wiem. Księżyc zachodzi… Czy sprawiedliwość naprawdę kiedyś się dokona?
 
 ### 00 Średni Młot N Corp. — Don Quixote
-
-> Czwarta Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -481,8 +473,6 @@ Sojusznik z najniższą Poczytalnością wśród posiadających Fanatyzm zadaje 
 
 ### 000 Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq — Don Quixote
 
-> Piąta Tożsamość Don Quixote
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -598,8 +588,6 @@ Jeżeli Szybkość wszystkich sojuszników przewyższa Szybkość wszystkich wro
 - **Porażka:** Kh… cóż za hańba…
 
 ### 000 Młodsza Siostra Środkowego Palca — Don Quixote
-
-> Szósta Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -764,8 +752,6 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 
 ### 00 Lobotomy E.G.O:: Latarnia — Don Quixote
 
-> Siódma Tożsamość Don Quixote
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -906,8 +892,6 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 
 ### 00 Zabójca Rodu Ostrza — Don Quixote
 
-> Ósma Tożsamość Don Quixote
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -1043,8 +1027,6 @@ Sojusznik z najmniejszym [Oddech] zyskuje o 1 więcej Mocy [Oddech], gdy sam zys
 - **Porażka:** A flaw in my techniques... I must have grown complacent. I shall persevere...
 
 ### 000 Poborca 3. klasy T Corp. — Don Quixote
-
-> Dziewiąta Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1186,8 +1168,6 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Dr
 - **Porażka:** My time collections rate is beneath the baseline...? Ah, thus I am become failure, a fool who knows not how to make the best of her time...
 
 ### 000 Zarządca La Manchalandu — Don Quixote
-
-> Dziesiąta Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1538,8 +1518,6 @@ Na początku walki 1 Sojusznik z najmniejszym HP zyskuje 1 [Wzrost Obrażeń] za
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Cinq — Don Quixote
 
-> Jedenasta Tożsamość Don Quixote
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1716,8 +1694,6 @@ Zadaje +(Moc [Oparzenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 - **Porażka:** Ne'er did I once imagine that I would be defeated, despite the complicatedness of this contract... F-fie... they are to discover that I have absconded from training in favor of roaming the streets...! Agh, what must I do...?!
 
 ### 000 Lobotomy E.G.O:: W Imię Miłości i Nienawiści — Don Quixote
-
-> Dwunasta Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2035,8 +2011,6 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładunek] wśród zyskujących Liczni
 
 ### 000 Wataha Heishou - Gałąź Wei — Don Quixote
 
-> Trzynasta Tożsamość Don Quixote
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2238,8 +2212,6 @@ Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętności�
 - **Porażka:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
 
 ### 000 Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo — Don Quixote
-
-> Czternasta Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2612,8 +2584,6 @@ Na początku walki odzyskuje 15 Poczytalności sojusznika z najniższą Poczytal
 - **Porażka:** ... I did desire... to hear more of my master's words... and the Prescript of the Great Beeper...
 
 ### 000 Haute Couture:: Le Noir Menedżer marki — Don Quixote
-
-> Piętnasta Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2992,8 +2962,6 @@ Na początku walki za każdego 1 Sojusznika [Tożsamość Ładunku] na polu wszy
 - **Porażka:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
 
 ### 000 Fikser Biura Klin — Don Quixote
-
-> Szesnasta Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

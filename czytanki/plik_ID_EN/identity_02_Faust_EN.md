@@ -46,8 +46,6 @@
 
 ### 0 LCB Sinner — Faust
 
-> Faust’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -56,9 +54,9 @@
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 60% / 30% / 15%                                           |
+| Progi Przełamania (HP)    | 60% / 30% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -141,8 +139,6 @@ Deal +10% damage to targets that have negative status effects
 
 ### 00 W Corp. L2 Cleanup Agent — Faust
 
-> Faust’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -151,9 +147,9 @@ Deal +10% damage to targets that have negative status effects
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | W_Corp                                                    |
+| Przynależność             | W Corp.                                                   |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -255,8 +251,6 @@ A random ally gains +1 [Charge] Count at Attack End
 
 ### 00 Lobotomy Corp. Remnant — Faust
 
-> Faust’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -265,9 +259,9 @@ A random ally gains +1 [Charge] Count at Attack End
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | L_Corp                                                    |
+| Przynależność             | L Corp.                                                   |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -364,8 +358,6 @@ At the next Turn Start, at 4+ [Poise] Count, gain 2 [Haste]
 
 ### 000 The One Who Grips — Faust
 
-> Faust’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -374,9 +366,9 @@ At the next Turn Start, at 4+ [Poise] Count, gain 2 [Haste]
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                     |
+| Przynależność             | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230323                                                  |
 
@@ -496,8 +488,6 @@ If the ally is an "N Corp. Fanatic", also apply 2 [Fanatic]
 
 ### 00 Zwei Assoc. South Section 4 — Faust
 
-> Faust’s 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -506,9 +496,9 @@ If the ally is an "N Corp. Fanatic", also apply 2 [Fanatic]
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Zwei                                                      |
+| Przynależność             | Zwei Association                                          |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230810                                                  |
 
@@ -628,8 +618,6 @@ If the ally has less than 50% HP, apply an additional 2 [Defense Level Up]
 
 ### 000 Seven Assoc. South Section 4 — Faust
 
-> Faust’s 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -638,9 +626,9 @@ If the ally has less than 50% HP, apply an additional 2 [Defense Level Up]
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Seven                                                     |
+| Przynależność             | Seven Association                                         |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230907                                                  |
 
@@ -754,8 +742,6 @@ If the ally is a Seven Association Fixer, deal additional damage (+0.5% for ever
 
 ### 000 Lobotomy E.G.O::Regret — Faust
 
-> Faust’s 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -764,9 +750,9 @@ If the ally is a Seven Association Fixer, deal additional damage (+0.5% for ever
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | L_Corp                                                    |
+| Przynależność             | L Corp.                                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20231026                                                  |
 
@@ -906,8 +892,6 @@ In a Clash, if the target of the ally with the slowest Speed has 3+ types of neg
 
 ### 000 Blade Lineage Salsu — Faust
 
-> Faust’s 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -916,9 +900,9 @@ In a Clash, if the target of the ally with the slowest Speed has 3+ types of neg
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Blade_Lineage                                             |
+| Przynależność             | Blade Lineage                                             |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20240222                                                  |
 
@@ -1044,8 +1028,6 @@ When the ally with the earliest Deployment order hits Critically using a Slash S
 
 ### 00 Wuthering Heights Butler — Faust
 
-> Faust's 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1054,9 +1036,9 @@ When the ally with the earliest Deployment order hits Critically using a Slash S
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Wuthering_Heights                                         |
+| Przynależność             | Wuthering Heights                                         |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240404                                                  |
 
@@ -1170,8 +1152,6 @@ When 1 ally that has the lowest SP hits an enemy that has 5+ [Sinking], the ally
 
 ### 000 MultiCrack Office Rep — Faust
 
-> Faust's 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1180,9 +1160,9 @@ When 1 ally that has the lowest SP hits an enemy that has 5+ [Sinking], the ally
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Multi_Crack                                               |
+| Przynależność             | MultiCrack Office                                         |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20240808                                                  |
 
@@ -1310,8 +1290,6 @@ When 1 ally that has the lowest [Charge] Count kills an enemy, the ally gains +3
 
 ### 000 LCE E.G.O:: Ardor Blossom Star — Faust
 
-> Faust's 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1320,9 +1298,9 @@ When 1 ally that has the lowest [Charge] Count kills an enemy, the ally gains +3
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                                 |
+| Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                        |
+| Przynależność             | Limbus Company, LCE                                       |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20250123                                                  |
 
@@ -1525,8 +1503,6 @@ When 1 ally that has the lowest SP inflicts [Burn] with a Base Skill's On Hit ef
 
 ### 000 Heishou Pack - Mao Branch Adept — Faust
 
-> Faust's 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1535,9 +1511,9 @@ When 1 ally that has the lowest SP inflicts [Burn] with a Base Skill's On Hit ef
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                                |
+| Przynależność             | Heishou Pack - Mao Branch, H Corp.                        |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20250522                                                  |
 
@@ -1787,8 +1763,6 @@ When 1 ally with the fastest Speed inflicts [Rupture] damage, gain 1 [Offense Le
 
 ### 000 Shi Assoc. East Section 3 — Faust
 
-> Faust's 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1797,9 +1771,9 @@ When 1 ally with the fastest Speed inflicts [Rupture] damage, gain 1 [Offense Le
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 50% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 50% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Shi                                                       |
+| Przynależność             | Shi Association                                           |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20251009                                                  |
 
@@ -2031,8 +2005,6 @@ Turn End: Apply 1 [Pierce DMG Up] next turn to the ally who inflicted the most [
 
 ### 000 The Index Proselyte: 【Paper Slip】 — Faust
 
-> Faust's 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2041,9 +2013,9 @@ Turn End: Apply 1 [Pierce DMG Up] next turn to the ally who inflicted the most [
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Index_Finger                                              |
+| Przynależność             | The Index                                                 |
 | Słowa kluczowe            | Poise, Sinking                                            |
 | Data aktualizacji         | 20251231                                                  |
 
@@ -2244,8 +2216,6 @@ Combat Start: If this unit's leftmost Skill on the Dashboard and other allies ta
 
 ### 000 The House of Spiders: The Ring Apprentice — Faust
 
-> Faust's 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2254,9 +2224,9 @@ Combat Start: If this unit's leftmost Skill on the Dashboard and other allies ta
 | Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 50% / 30%                                                 |
+| Progi Przełamania (HP)    | 50% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House           |
+| Przynależność             | School of Corporism, The Ring, The House of Spiders       |
 | Słowa kluczowe            | Bleed, Charge                                             |
 | Data aktualizacji         | 20260402                                                  |
 
@@ -2636,8 +2606,6 @@ When hit, allies that equipped Defense Skill on their Slots this turn inflict 4 
 
 ### 000 Dawn Office Fixer — Faust
 
-> Faust's 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2646,9 +2614,9 @@ When hit, allies that equipped Defense Skill on their Slots this turn inflict 4 
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 55% / 25%                                                 |
+| Progi Przełamania (HP)    | 55% / 25%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Dawn                                                      |
+| Przynależność             | Dawn Office                                               |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20260709                                                  |
 

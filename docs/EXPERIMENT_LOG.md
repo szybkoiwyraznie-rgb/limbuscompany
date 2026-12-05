@@ -2781,3 +2781,20 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `LCB_Czytanki_PL_2026-12-05_v40.zip` (112 MD, `3 135 618` B, SHA-256
   `49b5e33e…7202`; zmienione 25 plików: 13 historii Tożsamości i 12 rozdziałów
   fabuły z tymi mówcami). v46 i v39 przeniesione do kosza.
+
+## E-115 · 2026-12-05 · Czytanki v41: bez licznika „N-ta Tożsamość X” w plikach ID
+
+- **Polecenie Właściciela:** „czy możesz usunąć z czytanek - identity* takie
+  wiersze: > Druga Tożsamość Ryōshū. To odliczanie nic nie wnosi, tylko mi
+  przeszkadza.”
+- `tools/build_profiles.py` nie wypisuje już pola `desc` z `Personalities`
+  (we wszystkich 197 Tożsamościach to wyłącznie licznik: „Pierwsza Tożsamość
+  Yi Sanga”, EN „Don Quixote's 13th Identity”, KR „…의 n번째 인격”). Akta
+  więźnia (cytat „Akta więźnia”) bez zmian. Przekład w magazynie i patch v47
+  bez zmian.
+- Przebudowane `plik_ID_PL` (12 plików, −197 wierszy) oraz `plik_ID_EN` /
+  `plik_ID_KR` (te same wiersze; przy okazji zaległe etykiety builderów, np.
+  „Progi Przełamania”, „Przynależność” po nazwie frakcji).
+- **Wydanie:** Czytanki v41 `LCB_Czytanki_PL_2026-12-05_v41.zip` (112 MD,
+  `3 134 256` B, SHA-256 `2dcf2c2e…dc53`); v40 przeniesione do kosza.
+

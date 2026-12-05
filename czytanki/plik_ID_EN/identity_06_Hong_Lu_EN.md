@@ -46,8 +46,6 @@
 
 ### 0 LCB Sinner — Hong Lu
 
-> Hong Lu’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -56,9 +54,9 @@
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Sinking, Rupture                                          |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -152,8 +150,6 @@ At the start of the combat phase, the ally with the least SP heals 6 SP.
 
 ### 00 Kurokumo Clan Wakashu — Hong Lu
 
-> Hong Lu’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -162,9 +158,9 @@ At the start of the combat phase, the ally with the least SP heals 6 SP.
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Black_Cloud                                               |
+| Przynależność             | Kurokumo Clan                                             |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -260,8 +256,6 @@ The last Coin on the last skill in the chain inflicts 3 Bleed.
 
 ### 000 Tingtang Gang Gangleader — Hong Lu
 
-> Hong Lu’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -270,9 +264,9 @@ The last Coin on the last skill in the chain inflicts 3 Bleed.
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Kong_Kong                                                 |
+| Przynależność             | Tingtang Gang                                             |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -377,8 +371,6 @@ Heal (2x Gluttony Reson.) SP next turn.
 
 ### 00 Liu Assoc. South Section 5 — Hong Lu
 
-> Hong Lu’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -387,9 +379,9 @@ Heal (2x Gluttony Reson.) SP next turn.
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Liu                                                       |
+| Przynależność             | Liu Association                                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20230406                                                  |
 
@@ -485,8 +477,6 @@ At 30+ SP, inflict +1 Burn Count with the effects of attack skills/coins.
 
 ### 000 K Corp. Class 3 Excision Staff — Hong Lu
 
-> Hong Lu’s 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -495,9 +485,9 @@ At 30+ SP, inflict +1 Burn Count with the effects of attack skills/coins.
 | Szybkość (ulepszenia 1–4) | 1–5 / 2–5 / 2–6 / 2–6                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | K_Corp                                                    |
+| Przynależność             | K Corp.                                                   |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230629                                                  |
 
@@ -607,8 +597,6 @@ At the start of the combat phase, give 2 K Corp Ampule to 1 ally with the lowest
 
 ### 00 W Corp. L2 Cleanup Agent — Hong Lu
 
-> Hong Lu’s 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -617,9 +605,9 @@ At the start of the combat phase, give 2 K Corp Ampule to 1 ally with the lowest
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | W_Corp                                                    |
+| Przynależność             | W Corp.                                                   |
 | Słowa kluczowe            | Rupture, Charge                                           |
 | Data aktualizacji         | 20230824                                                  |
 
@@ -737,8 +725,6 @@ An ally with the slowest Speed gains 2 [Haste] next turn if at 5+ Charge Count a
 
 ### 00 Hook Office Fixer — Hong Lu
 
-> Hong Lu's 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -747,9 +733,9 @@ An ally with the slowest Speed gains 2 [Haste] next turn if at 5+ Charge Count a
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Hook_Office                                               |
+| Przynależność             | Hook Office                                               |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20231026                                                  |
 
@@ -864,8 +850,6 @@ When 1 ally with the fastest Speed defeats an enemy that has Bleed, gain 1 Attac
 
 ### 000 Dieci Assoc. South Section 4 — Hong Lu
 
-> Hong Lu's 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -874,9 +858,9 @@ When 1 ally with the fastest Speed defeats an enemy that has Bleed, gain 1 Attac
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Dieci                                                     |
+| Przynależność             | Dieci Association                                         |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240125                                                  |
 
@@ -993,8 +977,6 @@ Attack End: If the target is in a staggered or defeated state by an attack from 
 
 ### 000 District 20 Yurodivy — Hong Lu
 
-> Hong Lu's 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1003,9 +985,9 @@ Attack End: If the target is in a staggered or defeated state by an attack from 
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Yurodivy                                                  |
+| Przynależność             | Yurodiviye                                                |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20240613                                                  |
 
@@ -1129,8 +1111,6 @@ When #1 Deployed Identity triggers Tremor Burst with Skill or Coin effects, 25% 
 
 ### 00 Fanghunt Office Fixer — Hong Lu
 
-> Hong Lu’s 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1139,9 +1119,9 @@ When #1 Deployed Identity triggers Tremor Burst with Skill or Coin effects, 25% 
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Fang_Hunt                                                 |
+| Przynależność             | Fanghunt Office                                           |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20241017                                                  |
 
@@ -1267,8 +1247,6 @@ When 1 ally with the fastest Speed hits an enemy that has [Rupture], inflict 1 [
 
 ### 000 Full-Stop Office Rep — Hong Lu
 
-> Hong Lu’s 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1277,9 +1255,9 @@ When 1 ally with the fastest Speed hits an enemy that has [Rupture], inflict 1 [
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Full_Stop                                                 |
+| Przynależność             | Full-Stop Office                                          |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20250109                                                  |
 
@@ -1565,8 +1543,6 @@ Ally Identity that has the most [Ammo] deals +10% damage using Skills that spend
 
 ### 000 R Corp. 4th Pack Reindeer — Hong Lu
 
-> Hong Lu’s 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1575,9 +1551,9 @@ Ally Identity that has the most [Ammo] deals +10% damage using Skills that spend
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | R_Corp                                                    |
+| Przynależność             | R Corp.                                                   |
 | Słowa kluczowe            | Charge, Sinking                                           |
 | Data aktualizacji         | 20250430                                                  |
 
@@ -1747,8 +1723,6 @@ At 2+ [Charge]:
 
 ### 000 The Lord of Hongyuan — Hong Lu
 
-> Hong Lu's 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1757,9 +1731,9 @@ At 2+ [Charge]:
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | H_Corp, Family_Ga_Canceled                                |
+| Przynależność             | H Corp., Jia Family                                       |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20250814                                                  |
 
@@ -2023,8 +1997,6 @@ Identity that has the least current HP percentage: Deal +(types of Deathrites on
 
 ### 000 The House of Spiders: The Ring Nursefather — Hong Lu
 
-> Hong Lu's 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2033,9 +2005,9 @@ Identity that has the least current HP percentage: Deal +(types of Deathrites on
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House           |
+| Przynależność             | School of Corporism, The Ring, The House of Spiders       |
 | Słowa kluczowe            | Bleed, Charge                                             |
 | Data aktualizacji         | 20260402                                                  |
 
@@ -2450,8 +2422,6 @@ Turn End: Inflict 2 [Offense Level Down] and +1 [Bleed] Count next turn on 1 ene
 
 ### 000 S Corp. Ch'unokkun — Hong Lu
 
-> Hong Lu's 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2460,9 +2430,9 @@ Turn End: Inflict 2 [Offense Level Down] and +1 [Bleed] Count next turn on 1 ene
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | S_Corp                                                    |
+| Przynależność             | S Corp.                                                   |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20260611                                                  |
 
@@ -2649,8 +2619,6 @@ When 1 ally with the earliest Deployment order attacks an enemy that has [Bind],
 
 ### 000 Cinq Assoc. East Section 3 — Hong Lu
 
-> Hong Lu's 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2659,9 +2627,9 @@ When 1 ally with the earliest Deployment order attacks an enemy that has [Bind],
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Cinq                                                      |
+| Przynależność             | Cinq Association                                          |
 | Słowa kluczowe            | Poise, Burn                                               |
 | Data aktualizacji         | 20260820                                                  |
 
@@ -2868,8 +2836,6 @@ Deal +([Burn] Potency on target)% damage on Critical Hit (max 15%)
 
 ### 000 Haute Couture:: Le Noir 3F Public Address Room — Hong Lu
 
-> Hong Lu's 17th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2878,9 +2844,9 @@ Deal +([Burn] Potency on target)% damage on Critical Hit (max 15%)
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +4                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 45%                                                       |
+| Progi Przełamania (HP)    | 45%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Le_Noir, Sisyphe                                          |
+| Przynależność             | Le Noir, Sisyphe                                          |
 | Słowa kluczowe            | Charge, Tremor                                            |
 | Data aktualizacji         | 20261029                                                  |
 

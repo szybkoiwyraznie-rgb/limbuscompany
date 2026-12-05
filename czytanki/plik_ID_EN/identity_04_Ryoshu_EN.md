@@ -45,8 +45,6 @@
 
 ### 0 LCB Sinner — Ryōshū
 
-> Ryōshū’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -55,9 +53,9 @@
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -144,8 +142,6 @@ Deal and take +25% damage.
 
 ### 00 Seven Assoc. South Section 6 — Ryōshū
 
-> Ryōshū’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -154,9 +150,9 @@ Deal and take +25% damage.
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Seven                                                     |
+| Przynależność             | Seven Association                                         |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -245,8 +241,6 @@ Deal +10% Slash damage this turn.
 
 ### 000 Kurokumo Clan Wakashu — Ryōshū
 
-> Ryōshū’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -255,9 +249,9 @@ Deal +10% Slash damage this turn.
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Black_Cloud                                               |
+| Przynależność             | Kurokumo Clan                                             |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -357,8 +351,6 @@ Deal +10% damage to targets that have [Bleed]
 
 ### 000 R.B. Chef de Cuisine — Ryōshū
 
-> Ryōshū’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -367,9 +359,9 @@ Deal +10% damage to targets that have [Bleed]
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Backstreet_Cook                                           |
+| Przynależność             | R.B.                                                      |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230420                                                  |
 
@@ -471,8 +463,6 @@ When an enemy is defeated, the ally with the least HP heals 15 HP. (Once per tur
 
 ### 000 W Corp. L3 Cleanup Agent — Ryōshū
 
-> Ryōshū’s 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -481,9 +471,9 @@ When an enemy is defeated, the ally with the least HP heals 15 HP. (Once per tur
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | W_Corp                                                    |
+| Przynależność             | W Corp.                                                   |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20230824                                                  |
 
@@ -618,8 +608,6 @@ When an ally with the lowest Max HP defeats an enemy, they gain +3 Charge Count 
 
 ### 00 LCCB Assistant Manager — Ryōshū
 
-> Ryōshū’s 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -628,9 +616,9 @@ When an ally with the lowest Max HP defeats an enemy, they gain +3 Charge Count 
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                        |
+| Przynależność             | Limbus Company, LCC                                       |
 | Słowa kluczowe            | Poise, Tremor, Rupture                                    |
 | Data aktualizacji         | 20231116                                                  |
 
@@ -768,8 +756,6 @@ If 1 ally with the least Ammo uses up their last Ammo with a Coin, deal 50% of t
 
 ### 00 Liu Assoc. South Section 4 — Ryōshū
 
-> Ryōshū's 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -778,9 +764,9 @@ If 1 ally with the least Ammo uses up their last Ammo with a Coin, deal 50% of t
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Liu                                                       |
+| Przynależność             | Liu Association                                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20240307                                                  |
 
@@ -906,8 +892,6 @@ When 1 ally with the slowest Speed defeats an enemy that has [Burn], inflict 3 [
 
 ### 000 Edgar Family Chief Butler — Ryōshū
 
-> Ryōshū's 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -916,9 +900,9 @@ When 1 ally with the slowest Speed defeats an enemy that has [Burn], inflict 3 [
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Linton                                                    |
+| Przynależność             | Edgar Family                                              |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20240418                                                  |
 
@@ -1057,8 +1041,6 @@ When the ally that was deployed last wins a Clash, gain +1 [Poise] Count (3 time
 
 ### 00 District 20 Yurodivy — Ryōshū
 
-> Ryōshū's 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1067,9 +1049,9 @@ When the ally that was deployed last wins a Clash, gain +1 [Poise] Count (3 time
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Yurodivy                                                  |
+| Przynależność             | Yurodiviye                                                |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20240613                                                  |
 
@@ -1189,8 +1171,6 @@ Moneta 3: [On Hit] Trigger [Tremor Burst]; then, reduce target's [Tremor] Count 
 
 ### 000 Lobotomy E.G.O:: Red Eyes & Penitence — Ryōshū
 
-> Ryōshū's 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1199,9 +1179,9 @@ Moneta 3: [On Hit] Trigger [Tremor Burst]; then, reduce target's [Tremor] Count 
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | L_Corp                                                    |
+| Przynależność             | L Corp.                                                   |
 | Słowa kluczowe            | Charge, Bleed                                             |
 | Data aktualizacji         | 20240905                                                  |
 
@@ -1417,8 +1397,6 @@ Combat Start:
 
 ### 000 Heishou Pack - Mao Branch — Ryōshū
 
-> Ryōshū's 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1427,9 +1405,9 @@ Combat Start:
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Black_Beast_Rabbit, H_Corp                                |
+| Przynależność             | Heishou Pack - Mao Branch, H Corp.                        |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20250320                                                  |
 
@@ -1581,8 +1559,6 @@ Turn End: 1 ally with the fastest Speed gains 2 [Haste] next turn
 
 ### 000 N Corp. E.G.O:: Contempt, Awe — Ryōshū
 
-> Ryōshū's 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1591,9 +1567,9 @@ Turn End: 1 ally with the fastest Speed gains 2 [Haste] next turn
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | N_Corp                                                    |
+| Przynależność             | N Corp.                                                   |
 | Słowa kluczowe            | Bleed, Tremor                                             |
 | Data aktualizacji         | 20250911                                                  |
 
@@ -1904,8 +1880,6 @@ If the ally with the earliest Deployment order is hit by an enemy, inflict 1 [Tr
 
 ### 000 Drifting Blade of Hongyuan — Ryōshū
 
-> Ryōshū's 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1914,9 +1888,9 @@ If the ally with the earliest Deployment order is hit by an enemy, inflict 1 [Tr
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 30%                                                       |
+| Progi Przełamania (HP)    | 30%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | H_Corp                                                    |
+| Przynależność             | H Corp.                                                   |
 | Słowa kluczowe            | Poise, Rupture                                            |
 | Data aktualizacji         | 20251204                                                  |
 
@@ -2087,8 +2061,6 @@ Combat Start: The ally with the earliest Deployment order gains 1 Shield for eve
 
 ### 000 Lobotomy E.G.O:: Faint Aroma & Solitude — Ryōshū
 
-> Ryōshū's 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2097,9 +2069,9 @@ Combat Start: The ally with the earliest Deployment order gains 1 Shield for eve
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | L_Corp                                                    |
+| Przynależność             | L Corp.                                                   |
 | Słowa kluczowe            | Sinking, Tremor                                           |
 | Data aktualizacji         | 20260305                                                  |
 
@@ -2309,8 +2281,6 @@ When the ally with the fastest Speed hits an enemy using a Skill that inflicts [
 
 ### 000 Blade of the House of Spiders — Ryōshū
 
-> Ryōshū's 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2319,9 +2289,9 @@ When the ally with the fastest Speed hits an enemy using a Skill that inflicts [
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 40%                                                       |
+| Progi Przełamania (HP)    | 40%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Little_Finger, Spider_House                               |
+| Przynależność             | The Pinky, The House of Spiders                           |
 | Słowa kluczowe            | Burn, Bleed, Poise                                        |
 | Data aktualizacji         | 20260514                                                  |
 
@@ -2714,8 +2684,6 @@ When the ally with the earliest Deployment order uses a Base Skill, the said all
 
 ### 000 Haute Couture:: Le Noir Footwear Hall — Ryōshū
 
-> Ryōshū's 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2724,9 +2692,9 @@ When the ally with the earliest Deployment order uses a Base Skill, the said all
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Le_Noir, Sisyphe                                          |
+| Przynależność             | Le Noir, Sisyphe                                          |
 | Słowa kluczowe            | Charge, Tremor                                            |
 | Data aktualizacji         | 20260917                                                  |
 

@@ -45,8 +45,6 @@
 
 ### 0 LCB Sinner — Rodion
 
-> Rodion’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -55,9 +53,9 @@
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -152,8 +150,6 @@ On hit, inflict 1 Bleed at a 50% chance.
 
 ### 000 Kurokumo Clan Wakashu — Rodion
 
-> Rodion’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -162,9 +158,9 @@ On hit, inflict 1 Bleed at a 50% chance.
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Black_Cloud                                               |
+| Przynależność             | Kurokumo Clan                                             |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -287,8 +283,6 @@ At 5+ [Poise], counter skills use Skill 3.
 
 ### 00 LCCB Assistant Manager — Rodion
 
-> Rodion’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -297,9 +291,9 @@ At 5+ [Poise], counter skills use Skill 3.
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc                        |
+| Przynależność             | Limbus Company, LCC                                       |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -396,8 +390,6 @@ Deal +10% damage to enemies that used defense skills this turn.
 
 ### 00 N Corp. Mittelhammer — Rodion
 
-> Rodion’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -406,9 +398,9 @@ Deal +10% damage to enemies that used defense skills this turn.
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                     |
+| Przynależność             | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230309                                                  |
 
@@ -509,8 +501,6 @@ After an enemy is defeated, apply 1 [Haste] and 1 Damage Up next turn to the all
 
 ### 000 Rosespanner Workshop Rep — Rodion
 
-> Rodion’s 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -519,9 +509,9 @@ After an enemy is defeated, apply 1 [Haste] and 1 Damage Up next turn to the all
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Trouble_Shooter                                           |
+| Przynależność             | Rosespanner Workshop                                      |
 | Słowa kluczowe            | Tremor, Charge                                            |
 | Data aktualizacji         | 20230601                                                  |
 
@@ -639,8 +629,6 @@ When 1 ally with the slowest Speed triggers [Tremor Burst], increase the Stagger
 
 ### 00 Zwei Assoc. South Section 5 — Rodion
 
-> Rodion’s 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -649,9 +637,9 @@ When 1 ally with the slowest Speed triggers [Tremor Burst], increase the Stagger
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Zwei                                                      |
+| Przynależność             | Zwei Association                                          |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230713                                                  |
 
@@ -753,8 +741,6 @@ At the start of the combat phase, 1 ally with the lowest HP percentage gains 1 S
 
 ### 000 Dieci Assoc. South Section 4 — Rodion
 
-> Rodion's 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -763,9 +749,9 @@ At the start of the combat phase, 1 ally with the lowest HP percentage gains 1 S
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Dieci                                                     |
+| Przynależność             | Dieci Association                                         |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20230921                                                  |
 
@@ -886,8 +872,6 @@ If this unit has 3 [Insight] at the end of the turn, remove 1 negative effect ap
 
 ### 000 Liu Assoc. South Section 4 Director — Rodion
 
-> Rodion's 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -896,9 +880,9 @@ If this unit has 3 [Insight] at the end of the turn, remove 1 negative effect ap
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Liu                                                       |
+| Przynależność             | Liu Association                                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20240307                                                  |
 
@@ -1025,8 +1009,6 @@ Combat Start: If all enemies have 6+ [Burn] Potency, apply 1 [Wrath DMG Up] to (
 
 ### 00 T Corp. Class 2 Collection Staff — Rodion
 
-> Rodion's 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1035,9 +1017,9 @@ Combat Start: If all enemies have 6+ [Burn] Potency, apply 1 [Wrath DMG Up] to (
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | T_Corp                                                    |
+| Przynależność             | T Corp.                                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20240627                                                  |
 
@@ -1170,8 +1152,6 @@ To 1 ally with the fastest Speed: Clash Power +1 when Clashing against targets t
 
 ### 000 Devyat' Assoc. North Section 3 — Rodion
 
-> Rodion's 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1180,9 +1160,9 @@ To 1 ally with the fastest Speed: Clash Power +1 when Clashing against targets t
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Devyat                                                    |
+| Przynależność             | Devyat' Association                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20240919                                                  |
 
@@ -1359,8 +1339,6 @@ To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply [Rupture] 
 
 ### 000 The Princess of La Manchaland — Rodion
 
-> Rodion's 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1369,9 +1347,9 @@ To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply [Rupture] 
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | La_Mancha_Land                                            |
+| Przynależność             | La Manchaland                                             |
 | Słowa kluczowe            | Bleed, Rupture                                            |
 | Data aktualizacji         | 20241114                                                  |
 
@@ -1592,8 +1570,6 @@ To 1 ally that has the highest [Bleed] Potency at Turn End: Reduce the ally's [B
 
 ### 000 Heishou Pack - Si Branch — Rodion
 
-> Rodion's 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1602,9 +1578,9 @@ To 1 ally that has the highest [Bleed] Potency at Turn End: Reduce the ally's [B
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Black_Beast_Snake, H_Corp                                 |
+| Przynależność             | Heishou Pack - Si Branch, H Corp.                         |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20250515                                                  |
 
@@ -1746,8 +1722,6 @@ When 1 ally with the fastest Speed inflicts [Rupture] damage to an enemy, inflic
 
 ### 000 Lobotomy E.G.O:: The Sword Sharpened with Tears — Rodion
 
-> Rodion's 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1756,9 +1730,9 @@ When 1 ally with the fastest Speed inflicts [Rupture] damage to an enemy, inflic
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | L_Corp                                                    |
+| Przynależność             | L Corp.                                                   |
 | Słowa kluczowe            | Charge, Sinking                                           |
 | Data aktualizacji         | 20250717                                                  |
 
@@ -2139,8 +2113,6 @@ At -30 or less SP, +15% damage and +1 Final Power to Minus Coin Skills instead
 
 ### 000 R Corp. 4th Pack Reindeer — Rodion
 
-> Rodion's 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2149,9 +2121,9 @@ At -30 or less SP, +15% damage and +1 Final Power to Minus Coin Skills instead
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 35%                                                 |
+| Progi Przełamania (HP)    | 70% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | R_Corp                                                    |
+| Przynależność             | R Corp.                                                   |
 | Słowa kluczowe            | Charge, Sinking                                           |
 | Data aktualizacji         | 20251218                                                  |
 
@@ -2311,8 +2283,6 @@ At less than 35% HP, Base Attack Skills gain Final Power +1
 
 ### 000 The Ring Fauvist Docent — Rodion
 
-> Rodion’s 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2321,9 +2291,9 @@ At less than 35% HP, Base Attack Skills gain Final Power +1
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                          |
+| Przynależność             | The Ring, School of Fauvism                               |
 | Słowa kluczowe            | Bleed, Sinking                                            |
 | Data aktualizacji         | 20260416                                                  |
 
@@ -2603,8 +2573,6 @@ Apply the following effects to the Identity with the earliest Deployment order:
 
 ### 000 The House of Spiders: The Thumb Nursefather — Rodion
 
-> Rodion’s 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2613,9 +2581,9 @@ Apply the following effects to the Identity with the earliest Deployment order:
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60%                                                       |
+| Progi Przełamania (HP)    | 60%                                                       |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Thumb_Finger, Spider_House, Sevenfamilies_Canceled        |
+| Przynależność             | The Thumb, The House of Spiders, Le Sette Famiglie        |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20260625                                                  |
 
@@ -3060,8 +3028,6 @@ Base Skills deal +1% damage for every 2 [Burn] on the main target (max 15%)
 
 ### 000 Haute Couture:: Alteration Shop — Rodion
 
-> Rodion's 17th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -3070,7 +3036,7 @@ Base Skills deal +1% damage for every 2 [Burn] on the main target (max 15%)
 | Szybkość (ulepszenia 1–4) | 2–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
 | Przynależność             | Sisyphe                                                   |
 | Słowa kluczowe            | Charge, Tremor                                            |

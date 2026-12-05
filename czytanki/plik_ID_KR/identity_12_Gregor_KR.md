@@ -46,8 +46,6 @@
 
 ### 0 LCB 수감자 — 그레고르
 
-> 그레고르의 첫번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
@@ -56,9 +54,9 @@
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -149,8 +147,6 @@ Moneta 2: [앞면 적중시] 피해량의 30%만큼 체력 회복
 
 ### 00 남부 리우 협회 6과 — 그레고르
 
-> 그레고르의 두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -159,9 +155,9 @@ Moneta 2: [앞면 적중시] 피해량의 30%만큼 체력 회복
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | Liu                                              |
+| Przynależność             | 리우 협회                                        |
 | Słowa kluczowe            | 화상                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -270,8 +266,6 @@ Moneta 4: [적중시] 화상 3 부여
 
 ### 000 G사 일등대리 — 그레고르
 
-> 그레고르의 세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -280,9 +274,9 @@ Moneta 4: [적중시] 화상 3 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | G_Corp                                           |
+| Przynależność             | G사                                              |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -384,8 +378,6 @@ Moneta 4: [적중시] 피해량의 100%만큼 체력 회복
 
 ### 00 료. 고. 파. 조수 — 그레고르
 
-> 그레고르의 네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -394,9 +386,9 @@ Moneta 4: [적중시] 피해량의 100%만큼 체력 회복
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Backstreet_Cook                                  |
+| Przynależność             | 료.고.파                                         |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20230420                                         |
 
@@ -497,8 +489,6 @@ Moneta 4: [적중시] 대상의 [출혈]에 비례하여 체력 회복 (최대 2
 
 ### 00 장미스패너 공방 해결사 — 그레고르
 
-> 그레고르의 다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -507,9 +497,9 @@ Moneta 4: [적중시] 대상의 [출혈]에 비례하여 체력 회복 (최대 2
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Trouble_Shooter                                  |
+| Przynależność             | 장미스패너 공방                                  |
 | Słowa kluczowe            | 충전, 진동, 파열                                 |
 | Data aktualizacji         | 20230608                                         |
 
@@ -618,8 +608,6 @@ Moneta 3: [적중시] 대상의 진동 횟수가 5 이상이면, 파열 3 부여
 
 ### 000 남부 츠바이 협회 4과 — 그레고르
 
-> 그레고르의 여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -628,9 +616,9 @@ Moneta 3: [적중시] 대상의 진동 횟수가 5 이상이면, 파열 3 부여
 | Szybkość (ulepszenia 1–4) | 3–7 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Zwei                                             |
+| Przynależność             | 츠바이 협회                                      |
 | Słowa kluczowe            | —                                                |
 | Data aktualizacji         | 20230810                                         |
 
@@ -747,8 +735,6 @@ Moneta 3: [적중시] 다음 턴에 모든 아군에게 방어 레벨 증가 3 �
 
 ### 000 쌍갈고리 해적단 부선장 — 그레고르
 
-> 그레고르의 일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -757,9 +743,9 @@ Moneta 3: [적중시] 다음 턴에 모든 아군에게 방어 레벨 증가 3 �
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −3                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Dual_Hook_Pirate                                 |
+| Przynależność             | 쌍갈고리 해적단                                  |
 | Słowa kluczowe            | 호흡, 출혈                                       |
 | Data aktualizacji         | 20231116                                         |
 
@@ -892,8 +878,6 @@ Moneta 2: [적 처치 시] 다음 턴에 더하기 코인 강화 1을 얻음
 
 ### 00 흑운회 부조장 — 그레고르
 
-> 그레고르의 여덟번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -902,9 +886,9 @@ Moneta 2: [적 처치 시] 다음 턴에 더하기 코인 강화 1을 얻음
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Black_Cloud                                      |
+| Przynależność             | 흑운회                                           |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20240222                                         |
 
@@ -1027,8 +1011,6 @@ Moneta 3: [적중시] 대상의 [출혈]이 7 이상이면, 다음 턴에 더하
 
 ### 000 에드가 가문 승계자 — 그레고르
 
-> 그레고르의 아홉번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1037,9 +1019,9 @@ Moneta 3: [적중시] 대상의 [출혈]이 7 이상이면, 다음 턴에 더하
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom −4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Linton                                           |
+| Przynależność             | 에드가 가문                                      |
 | Słowa kluczowe            | 침잠                                             |
 | Data aktualizacji         | 20240404                                         |
 
@@ -1169,8 +1151,6 @@ Moneta 4: [적중시] 대상의 [침잠]을 10 흡수하여 다음 턴에 [더�
 
 ### 000 라만차랜드 신부 — 그레고르
 
-> 그레고르의 열번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1179,9 +1159,9 @@ Moneta 4: [적중시] 대상의 [침잠]을 10 흡수하여 다음 턴에 [더�
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 80%                                              |
+| Progi Przełamania (HP)    | 80%                                              |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | La_Mancha_Land                                   |
+| Przynależność             | 라만차랜드                                       |
 | Słowa kluczowe            | 출혈, 파열                                       |
 | Data aktualizacji         | 20241031                                         |
 
@@ -1373,8 +1353,6 @@ Moneta 3: [적중시] [파열] 2 부여
 
 ### 000 불주먹 사무소 생존자 — 그레고르
 
-> 그레고르의 열한번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1383,9 +1361,9 @@ Moneta 3: [적중시] [파열] 2 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 0%                                         |
+| Progi Przełamania (HP)    | 70% / 0%                                         |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Firepunch_Office                                 |
+| Przynależność             | 불주먹 사무소                                    |
 | Słowa kluczowe            | 화상                                             |
 | Data aktualizacji         | 20250306                                         |
 
@@ -1540,8 +1518,6 @@ Moneta 1: [적중시] [화상] 1 부여
 
 ### 000 흑수 - 사 — 그레고르
 
-> 그레고르의 열두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1550,9 +1526,9 @@ Moneta 1: [적중시] [화상] 1 부여
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Black_Beast_Snake, H_Corp                        |
+| Przynależność             | 흑수 - 사, H사                                   |
 | Słowa kluczowe            | 파열, 호흡                                       |
 | Data aktualizacji         | 20250515                                         |
 
@@ -1699,8 +1675,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 밤의 송곳 카피타노 — 그레고르
 
-> 그레고르의 열세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1709,9 +1683,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 1–4 / 2–5 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Nightstiletto                                    |
+| Przynależność             | 밤의 송곳                                        |
 | Słowa kluczowe            | 진동, 출혈                                       |
 | Data aktualizacji         | 20251106                                         |
 
@@ -1939,8 +1913,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 로보토미 E.G.O:: 램프 — 그레고르
 
-> 그레고르의 열네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1949,9 +1921,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 1–6 / 1–5 / 1–4 / 1–4                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 40%                                              |
+| Progi Przełamania (HP)    | 40%                                              |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce               |
+| Przynależność             | 림버스 컴퍼니, LCE                               |
 | Słowa kluczowe            | 침잠, 화상                                       |
 | Data aktualizacji         | 20260205                                         |
 
@@ -2191,8 +2163,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 LCE E.G.O:: AEDD — 그레고르
 
-> 그레고르의 열다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2201,9 +2171,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce               |
+| Przynależność             | 림버스 컴퍼니, LCE                               |
 | Słowa kluczowe            | 충전, 파열                                       |
 | Data aktualizacji         | 20260319                                         |
 
@@ -2490,8 +2460,6 @@ Moneta 3: [적중시] 자신의 [충전]만큼 다음 턴에 [전하침] 부여 
 
 ### 000 새벽 사무소 대표 — 그레고르
 
-> 그레고르의 열여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2500,9 +2468,9 @@ Moneta 3: [적중시] 자신의 [충전]만큼 다음 턴에 [전하침] 부여 
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +4                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 55%                                              |
+| Progi Przełamania (HP)    | 55%                                              |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | Dawn                                             |
+| Przynależność             | 새벽 사무소                                      |
 | Słowa kluczowe            | 화상, 진동                                       |
 | Data aktualizacji         | 20260709                                         |
 
@@ -2837,8 +2805,6 @@ Moneta 2: [적중시] [진동] 1 부여
 
 ### 000 오트쿠튀르:: 르루주 B2F 타래둥지 — 그레고르
 
-> 그레고르의 열일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2847,9 +2813,9 @@ Moneta 2: [적중시] [진동] 1 부여
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 50% / 30%                                        |
+| Progi Przełamania (HP)    | 50% / 30%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Le_Rouge, Sisyphe                                |
+| Przynależność             | 르루주, 시지프                                   |
 | Słowa kluczowe            | 출혈, 충전                                       |
 | Data aktualizacji         | 20261126                                         |
 

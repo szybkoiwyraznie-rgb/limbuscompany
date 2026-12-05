@@ -46,8 +46,6 @@
 
 ### 0 Grzesznik LCB — Heathcliff
 
-> Pierwsza Tożsamość Heathcliffa
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -141,8 +139,6 @@ Jeżeli cel ma wyższe Maks. HP niż ta jednostka, zadaje +10% obrażeń
 - **Porażka:** Cholera, ale mnie to wkurza! Kolego, chyba na tym nie skończymy, co?
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Shi — Heathcliff
-
-> Druga Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -250,8 +246,6 @@ Gdy w tej turze otrzyma obrażenia od ataku, zadaje +10% obrażeń.
 - **Porażka:** Moje ostrze jeszcze nie skończyło! Kolego, idziemy jeszcze raz!
 
 ### 000 Zespół Królików 4. Stada R Corp. — Heathcliff
-
-> Trzecia Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -378,8 +372,6 @@ Zawsze aktywne: na początku etapu, zyskuje +3 Amunicji.
 
 ### 00 Mały Młot N Corp. — Heathcliff
 
-> Czwarta Tożsamość Heathcliffa
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -490,8 +482,6 @@ jeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyk
 - **Porażka:** Nie, nie! J-jak tak wrócę… Ugh!
 
 ### 000 Lobotomy E.G.O:: Ślepy Deszcz — Heathcliff
-
-> Piąta Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -621,8 +611,6 @@ Przy trafieniu zyskuje 1 Wzrostu Obrażeń Uderzenia w następnej turze (maks. 3
 - **Porażka:** Tsk… Znowu nie wyszło. Wyrzucisz mnie?
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Seven — Heathcliff
-
-> Szósta Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -755,8 +743,6 @@ Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nak
 - **Porażka:** Nie myślałem, że polegniemy przy rozliczeniu… Nie taki wniosek miałem w głowie.
 
 ### 000 Harpunnik Pequoda — Heathcliff
-
-> Siódma Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -906,8 +892,6 @@ Zadaje więcej obrażeń w zależności od brakującego HP.
 
 ### 000 Południowa Sekcja 3 Stowarzyszenia Öufi — Heathcliff
 
-> Ósma Tożsamość Heathcliffa
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1029,8 +1013,6 @@ Gdy przekształca [Drżenie] w [Drżenie - Rozpad] efektami własnych Umiejętno
 - **Porażka:** Another contract fell through. Haah... this doesn't even get reflected in the performance reviews. Tsk, I suppose I should move on to the next case soon.
 
 ### 00 Fikser Biura MultiCrack — Heathcliff
-
-> Dziewiąta Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1168,8 +1150,6 @@ Licznik [Ładunek] Sojusznika przydzielonego na 1. pozycji +5
 - **Porażka:** If you ain't sure if it's okay to say something, then say nothing. I'm already irritated as it is from this botched contract...
 
 ### 000 Wild Hunt — Heathcliff
-
-> Dziesiąta Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1469,8 +1449,6 @@ Dla celów bez Poczytalności ten sojusznik nakłada o 1 więcej Mocy i Licznika
 
 ### 000 Fikser Biura Kropka — Heathcliff
 
-> Jedenasta Tożsamość Heathcliffa
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1728,8 +1706,6 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 
 ### 000 Wakashu Klanu Kurokumo — Heathcliff
 
-> Dwunasta Tożsamość Heathcliffa
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1944,8 +1920,6 @@ Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest pon
 
 ### 000 Agent porządkowy 4. poziomu W Corp. - CCA — Heathcliff
 
-> Trzynasta Tożsamość Heathcliffa
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2108,8 +2082,6 @@ Moneta 1: [Moneta Niezniszczalna]
 - **Porażka:** Darn it, this isn't the sort of issue that Cleanup Agents can deal with... Ngh! R Corp. or Fixer Association—just reach out to whoever you can! At this rate, everyone here's goin' to be...
 
 ### 000 Wataha Heishou - Przodownik Gałęzi You — Heathcliff
-
-> Czternasta Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2362,8 +2334,6 @@ Na koniec tury, jeżeli Sojusznik z najniższym procentem obecnego HP ma mniej n
 - **Porażka:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
 
 ### 000 Starszy Brat Środkowego Palca — Heathcliff
-
-> Piętnasta Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2634,8 +2604,6 @@ Gdy Tożsamość sojusznika frakcji Środkowego ginie podczas walki, wszystkie T
 - **Porażka:** ... Cut the music. *fume* Hah... Breathe, me... Fine, they got us this time. But this ain't the end of it—still got pages full o' Vengeances to settle with that lot. 'Least we'll get to go after those tossers again and again 'till we're satisfied. Let's make it a proper game next time, yeah?
 
 ### 000 Dom Pająków: Uczeń z Kciuka — Heathcliff
-
-> Szesnasta Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2914,8 +2882,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością wygrywa starcie podstawową Umiejętn
 - **Porażka:** Should've at least taken a stab at it 'fore I bit the dust like this...
 
 ### 000 Haute Couture:: Król Szycia Le Rouge — Heathcliff
-
-> Siedemnasta Tożsamość Heathcliffa
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

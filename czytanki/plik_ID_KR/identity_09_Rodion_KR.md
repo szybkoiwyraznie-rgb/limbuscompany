@@ -45,8 +45,6 @@
 
 ### 0 LCB 수감자 — 로쟈
 
-> 로쟈의 첫번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
@@ -55,9 +53,9 @@
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -152,8 +150,6 @@ Moneta 4: [적중시] 대상의 [출혈]이 6 이상이면, 피해량 +20%
 
 ### 000 흑운회 와카슈 — 로쟈
 
-> 로쟈의 두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -162,9 +158,9 @@ Moneta 4: [적중시] 대상의 [출혈]이 6 이상이면, 피해량 +20%
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Black_Cloud                                      |
+| Przynależność             | 흑운회                                           |
 | Słowa kluczowe            | 출혈, 호흡                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -287,8 +283,6 @@ Moneta 1: [크리티컬 적중 시] 출혈 10 부여
 
 ### 00 LCCB 대리 — 로쟈
 
-> 로쟈의 세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -297,9 +291,9 @@ Moneta 1: [크리티컬 적중 시] 출혈 10 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcc               |
+| Przynależność             | 림버스 컴퍼니, LCC                               |
 | Słowa kluczowe            | —                                                |
 | Data aktualizacji         | 20230227                                         |
 
@@ -396,8 +390,6 @@ Moneta 2: [앞면 적중시] 마비 3 부여
 
 ### 00 N사 중간 망치 — 로쟈
 
-> 로쟈의 네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -406,9 +398,9 @@ Moneta 2: [앞면 적중시] 마비 3 부여
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | N_Corp, N_Corp_Fnatic                            |
+| Przynależność             | N사, N사 광신도                                  |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20230309                                         |
 
@@ -508,8 +500,6 @@ Moneta 4: [앞면 적중시] 출혈 2 부여
 
 ### 000 장미스패너 공방 대표 — 로쟈
 
-> 로쟈의 다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -518,9 +508,9 @@ Moneta 4: [앞면 적중시] 출혈 2 부여
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Trouble_Shooter                                  |
+| Przynależność             | 장미스패너 공방                                  |
 | Słowa kluczowe            | 진동, 충전                                       |
 | Data aktualizacji         | 20230601                                         |
 
@@ -638,8 +628,6 @@ Moneta 3: [적중시] 대상이 흐트러짐 상태면 피해량의 25%만큼 �
 
 ### 00 남부 츠바이 협회 5과 — 로쟈
 
-> 로쟈의 여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -648,9 +636,9 @@ Moneta 3: [적중시] 대상이 흐트러짐 상태면 피해량의 25%만큼 �
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                        |
+| Progi Przełamania (HP)    | 55% / 20%                                        |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | Zwei                                             |
+| Przynależność             | 츠바이 협회                                      |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20230713                                         |
 
@@ -752,8 +740,6 @@ Moneta 3: [크리티컬 적중 시] 다음 턴에 취약 1 부여
 
 ### 000 남부 디에치 협회 4과 — 로쟈
 
-> 로쟈의 일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -762,9 +748,9 @@ Moneta 3: [크리티컬 적중 시] 다음 턴에 취약 1 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | Dieci                                            |
+| Przynależność             | 디에치 협회                                      |
 | Słowa kluczowe            | 침잠                                             |
 | Data aktualizacji         | 20230921                                         |
 
@@ -885,8 +871,6 @@ Moneta 4: [적중시] 침잠 횟수 2 증가
 
 ### 000 남부 리우 협회 4과 부장 — 로쟈
 
-> 로쟈의 여덟번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -895,9 +879,9 @@ Moneta 4: [적중시] 침잠 횟수 2 증가
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Liu                                              |
+| Przynależność             | 리우 협회                                        |
 | Słowa kluczowe            | 화상                                             |
 | Data aktualizacji         | 20240307                                         |
 
@@ -1024,8 +1008,6 @@ Moneta 4: [적중시] 대상의 [화상] 위력만큼 분노 속성 피해를 �
 
 ### 00 T사 2등급 징수직 직원 — 로쟈
 
-> 로쟈의 아홉번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -1034,9 +1016,9 @@ Moneta 4: [적중시] 대상의 [화상] 위력만큼 분노 속성 피해를 �
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | T_Corp                                           |
+| Przynależność             | T사                                              |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20240627                                         |
 
@@ -1169,8 +1151,6 @@ Moneta 4: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소
 
 ### 000 북부 제뱌찌 협회 3과 — 로쟈
 
-> 로쟈의 열번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1179,9 +1159,9 @@ Moneta 4: [적중시] [진동 폭발]. 대상의 [진동] 횟수 1 감소
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Devyat                                           |
+| Przynależność             | 제뱌찌 협회                                      |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20240919                                         |
 
@@ -1358,8 +1338,6 @@ Moneta 3: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 
 ### 000 라만차랜드 공주 — 로쟈
 
-> 로쟈의 열한번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1368,9 +1346,9 @@ Moneta 3: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | La_Mancha_Land                                   |
+| Przynależność             | 라만차랜드                                       |
 | Słowa kluczowe            | 출혈, 파열                                       |
 | Data aktualizacji         | 20241114                                         |
 
@@ -1591,8 +1569,6 @@ Moneta 2: [적중시] [출혈] 횟수 1 증가
 
 ### 000 흑수 - 사 — 로쟈
 
-> 로쟈의 열두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1601,9 +1577,9 @@ Moneta 2: [적중시] [출혈] 횟수 1 증가
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Black_Beast_Snake, H_Corp                        |
+| Przynależność             | 흑수 - 사, H사                                   |
 | Słowa kluczowe            | 파열, 호흡                                       |
 | Data aktualizacji         | 20250515                                         |
 
@@ -1745,8 +1721,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 로보토미 E.G.O:: 눈물로 벼려낸 검 — 로쟈
 
-> 로쟈의 열세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1755,9 +1729,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | L_Corp                                           |
+| Przynależność             | L Corp.                                          |
 | Słowa kluczowe            | 충전, 침잠                                       |
 | Data aktualizacji         | 20250717                                         |
 
@@ -2138,8 +2112,6 @@ Moneta 2: [적중시] [침잠] 2 부여
 
 ### 000 R사 제 4무리 순록팀 — 로쟈
 
-> 로쟈의 열네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2148,9 +2120,9 @@ Moneta 2: [적중시] [침잠] 2 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 35%                                        |
+| Progi Przełamania (HP)    | 70% / 35%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | R_Corp                                           |
+| Przynależność             | R사                                              |
 | Słowa kluczowe            | 충전, 침잠                                       |
 | Data aktualizacji         | 20251218                                         |
 
@@ -2310,8 +2282,6 @@ Moneta 4: [적중시] 피해량의 5%만큼 흐트러짐 손상을 입힘
 
 ### 000 약지 야수파 도슨트 — 로쟈
 
-> 로쟈의 열다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2320,9 +2290,9 @@ Moneta 4: [적중시] 피해량의 5%만큼 흐트러짐 손상을 입힘
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                 |
+| Przynależność             | 약지, 야수파                                     |
 | Słowa kluczowe            | 출혈, 침잠                                       |
 | Data aktualizacji         | 20260416                                         |
 
@@ -2604,21 +2574,19 @@ Moneta 1: [적중시] 이 코인이 3번째 사용하는 코인이면, [과감�
 
 ### 000 거미집 엄지 아비 — 로쟈
 
-> 로쟈의 열여섯번째 인격
-
-| Parametr                  | Wartość bazowa                                     |
-| ------------------------- | -------------------------------------------------- |
-| Rzadkość                  | 000                                                |
-| Sezon                     | 7                                                  |
-| HP                        | 66 (+3,03 za poziom)                               |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                              |
-| Poziom obrony             | poziom +0                                          |
-| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약)   |
-| Progi Oszołomienia (HP)   | 60%                                                |
-| Grzech wyróżniony         | 나태                                               |
-| Przynależność             | Thumb_Finger, Spider_House, Sevenfamilies_Canceled |
-| Słowa kluczowe            | 화상, 진동                                         |
-| Data aktualizacji         | 20260625                                           |
+| Parametr                  | Wartość bazowa                                   |
+| ------------------------- | ------------------------------------------------ |
+| Rzadkość                  | 000                                              |
+| Sezon                     | 7                                                |
+| HP                        | 66 (+3,03 za poziom)                             |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                            |
+| Poziom obrony             | poziom +0                                        |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
+| Progi Przełamania (HP)    | 60%                                              |
+| Grzech wyróżniony         | 나태                                             |
+| Przynależność             | 엄지, 거미집, 7대 패밀리                         |
+| Słowa kluczowe            | 화상, 진동                                       |
+| Data aktualizacji         | 20260625                                         |
 
 #### Umiejętność 1 (×3): 콜피 디 탈리오
 
@@ -3057,8 +3025,6 @@ Moneta 2: [적중시] [진동] 1 부여
 
 ### 000 오트쿠튀르:: 수선실 — 로쟈
 
-> 로쟈의 열일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -3067,9 +3033,9 @@ Moneta 2: [적중시] [진동] 1 부여
 | Szybkość (ulepszenia 1–4) | 2–6 / 4–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Sisyphe                                          |
+| Przynależność             | 시지프                                           |
 | Słowa kluczowe            | 충전, 진동                                       |
 | Data aktualizacji         | 20260924                                         |
 

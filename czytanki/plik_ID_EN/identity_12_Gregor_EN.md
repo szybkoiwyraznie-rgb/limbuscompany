@@ -47,8 +47,6 @@
 
 ### 0 LCB Sinner — Gregor
 
-> Gregor’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -57,9 +55,9 @@
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -150,8 +148,6 @@ At the start of the combat phase, the ally with the least HP heals 5 HP.
 
 ### 00 Liu Assoc. South Section 6 — Gregor
 
-> Gregor’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -160,9 +156,9 @@ At the start of the combat phase, the ally with the least HP heals 5 HP.
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Liu                                                       |
+| Przynależność             | Liu Association                                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -271,8 +267,6 @@ The 3rd and subsequent Coins of a skill inflict 1 Burn on hit.
 
 ### 000 G Corp. Manager Corporal — Gregor
 
-> Gregor’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -281,9 +275,9 @@ The 3rd and subsequent Coins of a skill inflict 1 Burn on hit.
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | G_Corp                                                    |
+| Przynależność             | G Corp.                                                   |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -385,8 +379,6 @@ The ally with the least HP heals 5 HP after winning a clash.
 
 ### 00 R.B. Sous-chef — Gregor
 
-> Gregor’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -395,9 +387,9 @@ The ally with the least HP heals 5 HP after winning a clash.
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Backstreet_Cook                                           |
+| Przynależność             | R.B.                                                      |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230420                                                  |
 
@@ -498,8 +490,6 @@ Boost the healing of R.B. Chef de Cuisine Ryōshū’s Passive ‘Rustle Up’ b
 
 ### 00 Rosespanner Workshop Fixer — Gregor
 
-> Gregor’s 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -508,9 +498,9 @@ Boost the healing of R.B. Chef de Cuisine Ryōshū’s Passive ‘Rustle Up’ b
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Trouble_Shooter                                           |
+| Przynależność             | Rosespanner Workshop                                      |
 | Słowa kluczowe            | Charge, Tremor, Rupture                                   |
 | Data aktualizacji         | 20230608                                                  |
 
@@ -617,8 +607,6 @@ Inflict +1 Rupture to targets that have [Tremor]
 
 ### 000 Zwei Assoc. South Section 4 — Gregor
 
-> Gregor’s 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -627,9 +615,9 @@ Inflict +1 Rupture to targets that have [Tremor]
 | Szybkość (ulepszenia 1–4) | 3–7 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Zwei                                                      |
+| Przynależność             | Zwei Association                                          |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230810                                                  |
 
@@ -746,8 +734,6 @@ If 1 ally with the highest Max HP is targeted by 2 or more attacks, gain 3 Defen
 
 ### 000 Twinhook Pirates First Mate — Gregor
 
-> Gregor's 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -756,9 +742,9 @@ If 1 ally with the highest Max HP is targeted by 2 or more attacks, gain 3 Defen
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Dual_Hook_Pirate                                          |
+| Przynależność             | Twinhook Pirates                                          |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20231116                                                  |
 
@@ -891,8 +877,6 @@ If 1 ally that has the most Poise defeats an enemy, gain 1 Pierce DMG Up next tu
 
 ### 00 Kurokumo Clan Captain — Gregor
 
-> Gregor's 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -901,9 +885,9 @@ If 1 ally that has the most Poise defeats an enemy, gain 1 Pierce DMG Up next tu
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Black_Cloud                                               |
+| Przynależność             | Kurokumo Clan                                             |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20240222                                                  |
 
@@ -1026,8 +1010,6 @@ When 1 ally with the slowest Speed hits an enemy that has 7+ [Bleed], inflict 1 
 
 ### 000 Edgar Family Heir — Gregor
 
-> Gregor's 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1036,9 +1018,9 @@ When 1 ally with the slowest Speed hits an enemy that has 7+ [Bleed], inflict 1 
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Linton                                                    |
+| Przynależność             | Edgar Family                                              |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240404                                                  |
 
@@ -1168,8 +1150,6 @@ Combat Start: 1 ally with the least SP loses 5 SP, then gains 1 [Gloom DMG Up]
 
 ### 000 The Priest of La Manchaland — Gregor
 
-> Gregor’s 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1178,9 +1158,9 @@ Combat Start: 1 ally with the least SP loses 5 SP, then gains 1 [Gloom DMG Up]
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 80%                                                       |
+| Progi Przełamania (HP)    | 80%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | La_Mancha_Land                                            |
+| Przynależność             | La Manchaland                                             |
 | Słowa kluczowe            | Bleed, Rupture                                            |
 | Data aktualizacji         | 20241031                                                  |
 
@@ -1372,8 +1352,6 @@ In this Encounter, when this unit takes damage that brings their HP down to 0, n
 
 ### 000 Firefist Office Survivor — Gregor
 
-> Gregor’s 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1382,9 +1360,9 @@ In this Encounter, when this unit takes damage that brings their HP down to 0, n
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 0%                                                  |
+| Progi Przełamania (HP)    | 70% / 0%                                                  |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Firepunch_Office                                          |
+| Przynależność             | Firefist Office                                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20250306                                                  |
 
@@ -1539,8 +1517,6 @@ At 1+ [District 12 Fuel] or [Overheated Fuel], if this unit Staggers or defeats 
 
 ### 000 Heishou Pack - Si Branch — Gregor
 
-> Gregor’s 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1549,9 +1525,9 @@ At 1+ [District 12 Fuel] or [Overheated Fuel], if this unit Staggers or defeats 
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Black_Beast_Snake, H_Corp                                 |
+| Przynależność             | Heishou Pack - Si Branch, H Corp.                         |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20250515                                                  |
 
@@ -1698,8 +1674,6 @@ If this unit is killed in this Encounter: every turn, at Combat Start, apply 2 [
 
 ### 000 Night Awls Capitano — Gregor
 
-> Gregor’s 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1708,9 +1682,9 @@ If this unit is killed in this Encounter: every turn, at Combat Start, apply 2 [
 | Szybkość (ulepszenia 1–4) | 1–4 / 2–5 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Nightstiletto                                             |
+| Przynależność             | Night Awls                                                |
 | Słowa kluczowe            | Tremor, Bleed                                             |
 | Data aktualizacji         | 20251106                                                  |
 
@@ -1938,8 +1912,6 @@ After ally Attack using Base Attack Skills, if the enemy(Core) has 20%- HP, use 
 
 ### 000 Lobotomy E.G.O::Lamp — Gregor
 
-> Gregor’s 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1948,9 +1920,9 @@ After ally Attack using Base Attack Skills, if the enemy(Core) has 20%- HP, use 
 | Szybkość (ulepszenia 1–4) | 1–6 / 1–5 / 1–4 / 1–4                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 40%                                                       |
+| Progi Przełamania (HP)    | 40%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                        |
+| Przynależność             | Limbus Company, LCE                                       |
 | Słowa kluczowe            | Sinking, Burn                                             |
 | Data aktualizacji         | 20260205                                                  |
 
@@ -2190,8 +2162,6 @@ Turn End: Apply the following to the ally with the earliest Deployment order amo
 
 ### 000 LCE E.G.O:: AEDD — Gregor
 
-> Gregor's 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2200,9 +2170,9 @@ Turn End: Apply the following to the ally with the earliest Deployment order amo
 | Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                        |
+| Przynależność             | Limbus Company, LCE                                       |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20260319                                                  |
 
@@ -2482,8 +2452,6 @@ Turn End: 3 allies with the earliest Deployment order each heal HP equal to (the
 
 ### 000 Dawn Office Rep — Gregor
 
-> Gregor's 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2492,9 +2460,9 @@ Turn End: 3 allies with the earliest Deployment order each heal HP equal to (the
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +4                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 55%                                                       |
+| Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Dawn                                                      |
+| Przynależność             | Dawn Office                                               |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20260709                                                  |
 
@@ -2833,8 +2801,6 @@ The ally who has the highest current HP inflicts 2 [Tremor] On Hit against enemi
 
 ### 000 Haute Couture:: Le Rouge B2F Skein Nest — Gregor
 
-> Gregor's 17th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2843,9 +2809,9 @@ The ally who has the highest current HP inflicts 2 [Tremor] On Hit against enemi
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 50% / 30%                                                 |
+| Progi Przełamania (HP)    | 50% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Le_Rouge, Sisyphe                                         |
+| Przynależność             | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Bleed, Charge                                             |
 | Data aktualizacji         | 20261126                                                  |
 
@@ -3009,7 +2975,7 @@ Moneta 1: [Unbreakable Coin]
 [Duality]  
 If this Skill targeted an ally, this Skill becomes [Unclashable]  
   
-[Combat Start] Gain 2 [Stitched] (once per turn)  
+[Combat Start] Gain 2 [Stitched] (once per turn)   
 [Combat Start] Apply +2 [Charge] Count on all allied Identities that have equipped Lust Skills (including this unit; once per turn)  
 [Combat Start] Gain +4 [Pulsation] Count (2 times per turn)  
 [Combat Start] If this Skill targeted an ally, use the "Tying Up Loose Ends" Skill on the targeted ally (once per turn)  

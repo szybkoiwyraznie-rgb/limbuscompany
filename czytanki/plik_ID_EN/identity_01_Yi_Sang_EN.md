@@ -46,8 +46,6 @@
 
 ### 0 LCB Sinner — Yi Sang
 
-> Yi Sang’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -56,9 +54,9 @@
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -147,8 +145,6 @@ Turn End: If 1 ally that has the lowest SP lost SP this turn, heal 10 SP for the
 
 ### 00 Seven Assoc. South Section 6 — Yi Sang
 
-> Yi Sang’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -157,9 +153,9 @@ Turn End: If 1 ally that has the lowest SP lost SP this turn, heal 10 SP for the
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Seven                                                     |
+| Przynależność             | Seven Association                                         |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -256,8 +252,6 @@ In a Clash, the opponent has Clash Power -2
 
 ### 000 Blade Lineage Salsu — Yi Sang
 
-> Yi Sang’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -266,9 +260,9 @@ In a Clash, the opponent has Clash Power -2
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Blade_Lineage                                             |
+| Przynależność             | Blade Lineage                                             |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -372,8 +366,6 @@ Coin Power +1 for every 5 [Poise] Count (max 3)
 
 ### 000 Effloresced E.G.O::Spicebush — Yi Sang
 
-> Yi Sang’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -382,9 +374,9 @@ Coin Power +1 for every 5 [Poise] Count (max 3)
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Atl                                                       |
+| Przynależność             | Technology Liberation Alliance                            |
 | Słowa kluczowe            | Tremor, Sinking                                           |
 | Data aktualizacji         | 20230615                                                  |
 
@@ -500,8 +492,6 @@ When attacking 2 or more targets at once, deal +30% damage
 
 ### 00 Molar Office Fixer — Yi Sang
 
-> Yi Sang's 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -510,9 +500,9 @@ When attacking 2 or more targets at once, deal +30% damage
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Molar                                                     |
+| Przynależność             | Molar Office                                              |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230920                                                  |
 
@@ -628,8 +618,6 @@ Upon triggering [Tremor Burst] on an enemy, inflict 1 [Defense Level Down] for e
 
 ### 000 W Corp. L3 Cleanup Agent — Yi Sang
 
-> Yi Sang's 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -638,9 +626,9 @@ Upon triggering [Tremor Burst] on an enemy, inflict 1 [Defense Level Down] for e
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | W_Corp                                                    |
+| Przynależność             | W Corp.                                                   |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20231109                                                  |
 
@@ -770,8 +758,6 @@ Moneta 3: [On Kill] Gain 5 [Charge Barrier]
 
 ### 00 The Pequod First Mate — Yi Sang
 
-> Yi Sang's 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -780,9 +766,9 @@ Moneta 3: [On Kill] Gain 5 [Charge Barrier]
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Pequod_Crew                                               |
+| Przynależność             | The Pequod                                                |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20231207                                                  |
 
@@ -893,8 +879,6 @@ On Crit, 1 ally that has the highest [Poise] inflicts +2 more [Bleed] Potency us
 
 ### 00 Dieci Assoc. South Section 4 — Yi Sang
 
-> Yi Sang's 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -903,9 +887,9 @@ On Crit, 1 ally that has the highest [Poise] inflicts +2 more [Bleed] Potency us
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Dieci                                                     |
+| Przynależność             | Dieci Association                                         |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240125                                                  |
 
@@ -1038,8 +1022,6 @@ When 1 ally with the fastest Speed Discards a Skill, gain (5 x Discarded Skill r
 
 ### 000 The Ring Pointillist Student — Yi Sang
 
-> Yi Sang's 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1048,9 +1030,9 @@ When 1 ally with the fastest Speed Discards a Skill, gain (5 x Discarded Skill r
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Ring_Finger_Pointillism, Ring_Finger                      |
+| Przynależność             | School of Pointillism, The Ring                           |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20240516                                                  |
 
@@ -1207,8 +1189,6 @@ If the target has [Bleed], heal 3 additional SP
 
 ### 000 Lobotomy E.G.O:: Solemn Lament — Yi Sang
 
-> Yi Sang's 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1217,9 +1197,9 @@ If the target has [Bleed], heal 3 additional SP
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30% / 15%                                           |
+| Progi Przełamania (HP)    | 60% / 30% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | L_Corp                                                    |
+| Przynależność             | L Corp.                                                   |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240905                                                  |
 
@@ -1450,8 +1430,6 @@ When an ally hits with a Skill, consume 2 [Sinking] on the target to inflict the
 
 ### 00 LCE E.G.O:: Lantern — Yi Sang
 
-> Yi Sang's 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1460,9 +1438,9 @@ When an ally hits with a Skill, consume 2 [Sinking] on the target to inflict the
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                        |
+| Przynależność             | Limbus Company, LCE                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20250123                                                  |
 
@@ -1618,8 +1596,6 @@ When 1 ally that has the lowest current HP is killed, gain 2 E.G.O resources for
 
 ### 000 Liu Assoc. South Section 3 — Yi Sang
 
-> Yi Sang's 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1628,9 +1604,9 @@ When 1 ally that has the lowest current HP is killed, gain 2 E.G.O resources for
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Liu                                                       |
+| Przynależność             | Liu Association                                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20250220                                                  |
 
@@ -1784,8 +1760,6 @@ For 2 allies that have the lowest SP: If they lost SP this turn, heal 5 SP at Tu
 
 ### 000 N Corp. E.G.O:: Fell Bullet — Yi Sang
 
-> Yi Sang's 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1794,9 +1768,9 @@ For 2 allies that have the lowest SP: If they lost SP this turn, heal 5 SP at Tu
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 30% / 15%                                           |
+| Progi Przełamania (HP)    | 70% / 30% / 15%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | N_Corp                                                    |
+| Przynależność             | N Corp.                                                   |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20250703                                                  |
 
@@ -2002,8 +1976,6 @@ When the ally with the slowest Speed attacked an ally, Attack End: Gain 1 [Damag
 
 ### 000 Heishou Pack - Wu Branch Adept — Yi Sang
 
-> Yi Sang's 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2012,9 +1984,9 @@ When the ally with the slowest Speed attacked an ally, Attack End: Gain 1 [Damag
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Family_Ga, Black_Beast_Horse, H_Corp                      |
+| Przynależność             | Jia Family, Heishou Pack - Wu Branch, H Corp.             |
 | Słowa kluczowe            | Rupture, Tremor                                           |
 | Data aktualizacji         | 20250828                                                  |
 
@@ -2288,8 +2260,6 @@ Apply the following effect to 1 ally that has the highest max HP
 
 ### 000 The House of Spiders: The Index Nursefather — Yi Sang
 
-> Yi Sang's 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2298,9 +2268,9 @@ Apply the following effect to 1 ally that has the highest max HP
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65%                                                       |
+| Progi Przełamania (HP)    | 65%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Index_Finger, Spider_House                                |
+| Przynależność             | The Index, The House of Spiders                           |
 | Słowa kluczowe            | Sinking, Poise                                            |
 | Data aktualizacji         | 20260219                                                  |
 
@@ -2703,8 +2673,6 @@ Deal +5% damage with Slash, Pierce, and Blunt Base Attack Skills that are used f
 
 ### 000 LCE E.G.O:: Dimension Shredder — Yi Sang
 
-> Yi Sang's 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2713,9 +2681,9 @@ Deal +5% damage with Slash, Pierce, and Blunt Base Attack Skills that are used f
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lce                        |
+| Przynależność             | Limbus Company, LCE                                       |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20260805                                                  |
 
@@ -2918,8 +2886,6 @@ When 1 ally with the fastest Speed uses a Skill that gains or consumes [Charge] 
 
 ### 000 Haute Couture:: Le Noir B3F Drying Room — Yi Sang
 
-> Yi Sang's 17th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2928,9 +2894,9 @@ When 1 ally with the fastest Speed uses a Skill that gains or consumes [Charge] 
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Le_Noir, Sisyphe                                          |
+| Przynależność             | Le Noir, Sisyphe                                          |
 | Słowa kluczowe            | Charge, Tremor                                            |
 | Data aktualizacji         | 20261126                                                  |
 
@@ -3214,7 +3180,7 @@ Combat End: 1 allied [Charge ID] that has the lowest [Charge] Count gains +1 [Ch
 #### Kwestie
 
 - **Identity Acquisition:** Forbidden are we to take refuge from the sun 'neath the membrane of an umbrella, lest one mistake the duties of the rainshade for those of a sunshade. INSTRUCTINGREFRAINMENTFROMINDEPENDENTTOILS.
-- **Morning Greeting:** In comes a being so odd and anomalous, for those who tumble down to this place do not avail themselves of the escalator. Could it be that whence you came, too, is a land of stranger oddities? CONDUCTINGSPATIALSHADOWTRACEANALYSISOFTHEODDITYENTITY.
+- **Morning Greeting:** In comes a being so odd and anomalous, for those who tumble down to this place do not avail themselves of the escalator. Could it be that whence you came, too, is a land of stranger oddities? CONDUCTINGSPATIALTENDENCYANALYSISOFTHEODDITYENTITY.
 - **Afternoon Greeting:** Taking in this ideal leather, one wonders: how did this beauty tinged in sundry hues of sun-dried patina come to be, for so idle a process it seems when the leather lounges lazily upon the pinch of a well-lit patch? Alas, never once did the sunshine submit to elusiveness since its first infiltration; thus the hide shall know no departure from the ideal, for as long as the Grand Magasin remains under preservation.
 - **Evening Greeting:** If you have come before me bearing queries, I urge you to wear only silence upon your lips and return to whence you came. Though it be a tragedy to leave curiosity unanswered, such insistence on communicating past business hours shall be subject to proscription. FIRSTSTRIKERECORDED.
 - **Chatter #1:** To have a mind whose thoughts beget thoughts begetting thoughts is the privilege afforded only to those whose dialogues with the sunshine have reached mutual understanding; the natural flow of reality is that a great majority of Mannequins lack such talent by which the causal line tethers thought and thought into reasoned contemplation. The prisoners who are lined up for tanning, too, are of the same lot; thus I encourage you—redirect that fount of curiosity to me. SUBMITTINGREQUESTFORQUERYSUBJECTIDENTIFICATION.

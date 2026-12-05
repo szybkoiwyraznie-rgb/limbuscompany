@@ -38,8 +38,6 @@
 
 ### 0 Grzesznik LCB — Meursault
 
-> Pierwsza Tożsamość Meursaulta
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -141,8 +139,6 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 - **Porażka:** Proszę ponownie przemyśleć strategię.
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Liu — Meursault
-
-> Druga Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -255,8 +251,6 @@ Przy trafieniu nakłada 1 Oparzenia na losowego wroga. (maks. 4 razy)
 - **Porażka:** Nic się nie stało. Problem został zidentyfikowany.
 
 ### 000 Agent porządkowy 2. poziomu W Corp. — Meursault
-
-> Trzecia Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -385,8 +379,6 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładunku. (do 6 razy, liczone niezal
 
 ### 000 Wielki Młot N Corp. — Meursault
 
-> Czwarta Tożsamość Meursaulta
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -501,8 +493,6 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 - **Porażka:** Wszystko… to wina mojej słabości…
 
 ### 00 Fikser Warsztatu Różany Klucz — Meursault
-
-> Piąta Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -626,8 +616,6 @@ Gdy wydobywa się z Przełamania, odzyskuje 5% Maks. HP.
 - **Porażka:** Sprawy… się skomplikowały.
 
 ### 000 Zespół Nosorożców 4. Stada R Corp. — Meursault
-
-> Szósta Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -766,8 +754,6 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładunku zyskuje Maks. Szybk
 
 ### 00 Młodszy Brat Środkowego Palca — Meursault
 
-> Siódma Tożsamość Meursaulta
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -898,8 +884,6 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 - **Porażka:** It is all right. Their crimes are now written in the Book of Vengeance... The Middle remembers. The family will now come to claim their vengeance.
 
 ### 000 Przywódca Rodu Ostrza — Meursault
-
-> Ósma Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1134,8 +1118,6 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 
 ### 00 Szef Dead Rabbits — Meursault
 
-> Dziewiąta Tożsamość Meursaulta
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -1265,8 +1247,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozerwanie], nakła
 - **Porażka:** Sometimes we end up losing time. ... This is fine. As long as there is some time remaining in our watch... we will be all right.
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci — Meursault
-
-> Dziesiąta Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1401,8 +1381,6 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 - **Porażka:** We will gain new knowledge as a consequence of this defeat. Hone it to forge our next victory.
 
 ### 000 Zachodnia Sekcja 3 Stowarzyszenia Cinq — Meursault
-
-> Jedenasta Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1573,8 +1551,6 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 - **Porażka:** Such defeat was not an expected outcome. However, as the reason for this defeat may be reviewed and analyzed, it can be said that this skirmish has yielded a net positive result.
 
 ### 000 Capo IIII Wschodniego Kciuka — Meursault
-
-> Dwunasta Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1852,8 +1828,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 - **Porażka:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
 
 ### 000 Książę La Manchalandu — Meursault
-
-> Trzynasta Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2142,8 +2116,6 @@ W tej turze [Krwawa uczta] tworzy się x 1.5 (2 razy na spotkanie; zaokrąglone 
 
 ### 000 Lobotomy E.G.O:: Hornet [Modyfikacja] — Meursault
 
-> Czternasta Tożsamość Meursaulta
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2396,8 +2368,6 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 - **Porażka:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 Student fowizmu Serdecznego Palca — Meursault
-
-> Piętnasta Tożsamość Meursaulta
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

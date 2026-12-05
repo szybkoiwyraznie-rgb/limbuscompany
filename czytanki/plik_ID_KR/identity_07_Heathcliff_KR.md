@@ -46,8 +46,6 @@
 
 ### 0 LCB 수감자 — 히스클리프
 
-> 히스클리프의 첫번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
@@ -56,9 +54,9 @@
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -142,8 +140,6 @@ Moneta 2: [적중시] 진동 폭발
 
 ### 00 남부 시 협회 5과 — 히스클리프
 
-> 히스클리프의 두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -152,9 +148,9 @@ Moneta 2: [적중시] 진동 폭발
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +1                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 80% / 60%                                        |
+| Progi Przełamania (HP)    | 80% / 60%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Shi                                              |
+| Przynależność             | 시 협회                                          |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -251,8 +247,6 @@ Moneta 2: [공격 시작 전] 자신의 체력 5 감소, 이 코인의 스킬 �
 
 ### 000 R사 제 4무리 토끼팀 — 히스클리프
 
-> 히스클리프의 세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -261,9 +255,9 @@ Moneta 2: [공격 시작 전] 자신의 체력 5 감소, 이 코인의 스킬 �
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | R_Corp                                           |
+| Przynależność             | R사                                              |
 | Słowa kluczowe            | 충전, 출혈, 파열                                 |
 | Data aktualizacji         | 20230227                                         |
 
@@ -370,8 +364,6 @@ Moneta 5: [적중시] 파열 3 부여
 
 ### 00 N사 작은 망치 — 히스클리프
 
-> 히스클리프의 네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -380,9 +372,9 @@ Moneta 5: [적중시] 파열 3 부여
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +1                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | N_Corp, N_Corp_Fnatic                            |
+| Przynależność             | N사, N사 광신도                                  |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20230323                                         |
 
@@ -483,8 +475,6 @@ Moneta 3: [앞면 적중시] 피해량 10% 만큼 추가 피해
 
 ### 000 로보토미 E.G.O:: 여우비 — 히스클리프
 
-> 히스클리프의 다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -493,9 +483,9 @@ Moneta 3: [앞면 적중시] 피해량 10% 만큼 추가 피해
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–5 / 3–5 / 3–5                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                        |
+| Progi Przełamania (HP)    | 55% / 20%                                        |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Atl                                              |
+| Przynależność             | 기술해방연합                                     |
 | Słowa kluczowe            | 침잠, 파열                                       |
 | Data aktualizacji         | 20230608                                         |
 
@@ -614,8 +604,6 @@ Moneta 2: [적중시] 파열 5 부여
 
 ### 00 남부 세븐 협회 4과 — 히스클리프
 
-> 히스클리프의 여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -624,9 +612,9 @@ Moneta 2: [적중시] 파열 5 부여
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Seven                                            |
+| Przynależność             | 세븐 협회                                        |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230907                                         |
 
@@ -748,8 +736,6 @@ Moneta 4: [적 처치 시] 현재 파열 횟수가 가장 낮은 적 1명의 파
 
 ### 000 피쿼드호 작살잡이 — 히스클리프
 
-> 히스클리프의 일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -758,9 +744,9 @@ Moneta 4: [적 처치 시] 현재 파열 횟수가 가장 낮은 적 1명의 파
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 80%                                              |
+| Progi Przełamania (HP)    | 80%                                              |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Pequod_Crew                                      |
+| Przynależność             | 피쿼드호                                         |
 | Słowa kluczowe            | 호흡, 출혈                                       |
 | Data aktualizacji         | 20231207                                         |
 
@@ -898,8 +884,6 @@ Moneta 4: [크리티컬 적중 시] 크리티컬 피해량 +50%
 
 ### 000 남부 외우피 협회 3과 — 히스클리프
 
-> 히스클리프의 여덟번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -908,9 +892,9 @@ Moneta 4: [크리티컬 적중 시] 크리티컬 피해량 +50%
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Oufi                                             |
+| Przynależność             | 외우피 협회                                      |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20240321                                         |
 
@@ -1022,8 +1006,6 @@ Moneta 3: [적중시] 대상의 [진동] 위력과 횟수의 합이 20 이상이
 
 ### 00 멀티크랙 사무소 해결사 — 히스클리프
 
-> 히스클리프의 아홉번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -1032,9 +1014,9 @@ Moneta 3: [적중시] 대상의 [진동] 위력과 횟수의 합이 20 이상이
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Multi_Crack                                      |
+| Przynależność             | 멀티크랙 사무소                                  |
 | Słowa kluczowe            | 충전                                             |
 | Data aktualizacji         | 20240808                                         |
 
@@ -1161,8 +1143,6 @@ Moneta 4: [적중시] 자신의 [충전] 2당 [타격 취약] 1 부여 (최대 2
 
 ### 000 와일드헌트 — 히스클리프
 
-> 히스클리프의 열번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1171,9 +1151,9 @@ Moneta 4: [적중시] 자신의 [충전] 2당 [타격 취약] 1 부여 (최대 2
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 20%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 20%                                  |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Wild_Hunt, Wuthering_Heights                     |
+| Przynależność             | 와일드헌트, 워더링하이츠                         |
 | Słowa kluczowe            | 침잠                                             |
 | Data aktualizacji         | 20240822                                         |
 
@@ -1461,8 +1441,6 @@ Moneta 2: [적 처치 시] 정신력 15 회복
 
 ### 000 마침표 사무소 해결사 — 히스클리프
 
-> 히스클리프의 열한번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1471,9 +1449,9 @@ Moneta 2: [적 처치 시] 정신력 15 회복
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Full_Stop                                        |
+| Przynależność             | 마침표 사무소                                    |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20250109                                         |
 
@@ -1720,8 +1698,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 흑운회 와카슈 — 히스클리프
 
-> 히스클리프의 열두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1730,9 +1706,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | Black_Cloud                                      |
+| Przynależność             | 흑운회                                           |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20250206                                         |
 
@@ -1936,8 +1912,6 @@ Moneta 1: [적중시] 자신에게 [임전]이 있으면 코인 1회 재사용 (
 
 ### 000 W사 4등급 정리 요원 - CCA — 히스클리프
 
-> 히스클리프의 열세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1946,9 +1920,9 @@ Moneta 1: [적중시] 자신에게 [임전]이 있으면 코인 1회 재사용 (
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | W_Corp                                           |
+| Przynależność             | W사                                              |
 | Słowa kluczowe            | 충전, 파열                                       |
 | Data aktualizacji         | 20251023                                         |
 
@@ -2101,8 +2075,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 흑수 - 유 필두 — 히스클리프
 
-> 히스클리프의 열네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2111,9 +2083,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70%                                              |
+| Progi Przełamania (HP)    | 70%                                              |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | H_Corp, Black_Beast_Chicken                      |
+| Przynależność             | H사, 흑수 - 유                                   |
 | Słowa kluczowe            | 파열, 화상                                       |
 | Data aktualizacji         | 20251120                                         |
 
@@ -2355,8 +2327,6 @@ Moneta 2: [적중시] [화상] 1 부여
 
 ### 000 중지 작은 형님 — 히스클리프
 
-> 히스클리프의 열다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2365,9 +2335,9 @@ Moneta 2: [적중시] [화상] 1 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Middle_Finger                                    |
+| Przynależność             | 중지                                             |
 | Słowa kluczowe            | 출혈, 화상                                       |
 | Data aktualizacji         | 20260430                                         |
 
@@ -2627,8 +2597,6 @@ Moneta 2: [적중시] [출혈] 2 부여
 
 ### 000 거미집 엄지 제자 — 히스클리프
 
-> 히스클리프의 열여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2637,9 +2605,9 @@ Moneta 2: [적중시] [출혈] 2 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                        |
+| Progi Przełamania (HP)    | 55% / 20%                                        |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | Thumb_Finger, Spider_House                       |
+| Przynależność             | 엄지, 거미집                                     |
 | Słowa kluczowe            | 진동, 화상                                       |
 | Data aktualizacji         | 20260625                                         |
 
@@ -2916,8 +2884,6 @@ Moneta 1: [파괴 불가 코인]
 
 ### 000 오트쿠튀르:: 르루주 바느질의 왕 — 히스클리프
 
-> 히스클리프의 열일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2926,9 +2892,9 @@ Moneta 1: [파괴 불가 코인]
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 50% / 30%                                        |
+| Progi Przełamania (HP)    | 50% / 30%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Le_Rouge, Sisyphe                                |
+| Przynależność             | 르루주, 시지프                                   |
 | Słowa kluczowe            | 출혈, 충전                                       |
 | Data aktualizacji         | 20261029                                         |
 

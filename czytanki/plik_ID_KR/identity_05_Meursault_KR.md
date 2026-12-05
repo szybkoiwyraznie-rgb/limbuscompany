@@ -38,8 +38,6 @@
 
 ### 0 LCB 수감자 — 뫼르소
 
-> 뫼르소의 첫번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
@@ -48,9 +46,9 @@
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                        |
+| Progi Przełamania (HP)    | 50% / 20%                                        |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -142,8 +140,6 @@ Moneta 4: [적중시] 진동 횟수 2 증가
 
 ### 00 남부 리우 협회 6과 — 뫼르소
 
-> 뫼르소의 두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -152,9 +148,9 @@ Moneta 4: [적중시] 진동 횟수 2 증가
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Liu                                              |
+| Przynależność             | 리우 협회                                        |
 | Słowa kluczowe            | 화상                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -256,8 +252,6 @@ Moneta 3: [적중시] 대상의 [화상]이 6 이상이면, 무작위 적 2명�
 
 ### 000 W사 2등급 정리 요원 — 뫼르소
 
-> 뫼르소의 세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -266,9 +260,9 @@ Moneta 3: [적중시] 대상의 [화상]이 6 이상이면, 무작위 적 2명�
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom +4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                        |
+| Progi Przełamania (HP)    | 60% / 30%                                        |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | W_Corp                                           |
+| Przynależność             | W사                                              |
 | Słowa kluczowe            | 충전, 파열                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -385,8 +379,6 @@ Moneta 4: [적중시] 충전 횟수 2를 소모하여 방어 레벨 감소 2 부
 
 ### 000 N사 큰 망치 — 뫼르소
 
-> 뫼르소의 네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -395,9 +387,9 @@ Moneta 4: [적중시] 충전 횟수 2를 소모하여 방어 레벨 감소 2 부
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | N_Corp, N_Corp_Fnatic                            |
+| Przynależność             | N사, N사 광신도                                  |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20230309                                         |
 
@@ -502,8 +494,6 @@ Moneta 2: [적중시] 피해량의 50%만큼 체력 회복
 
 ### 00 장미스패너 공방 해결사 — 뫼르소
 
-> 뫼르소의 다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -512,9 +502,9 @@ Moneta 2: [적중시] 피해량의 50%만큼 체력 회복
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Trouble_Shooter                                  |
+| Przynależność             | 장미스패너 공방                                  |
 | Słowa kluczowe            | 진동, 충전                                       |
 | Data aktualizacji         | 20230601                                         |
 
@@ -627,8 +617,6 @@ Moneta 4: [적중시] [진동 폭발]
 
 ### 000 R사 제 4무리 코뿔소팀 — 뫼르소
 
-> 뫼르소의 여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -637,9 +625,9 @@ Moneta 4: [적중시] [진동 폭발]
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 40%                                              |
+| Progi Przełamania (HP)    | 40%                                              |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | R_Corp                                           |
+| Przynależność             | R사                                              |
 | Słowa kluczowe            | 충전, 출혈                                       |
 | Data aktualizacji         | 20230713                                         |
 
@@ -766,8 +754,6 @@ Moneta 2: [적중시] 충전 횟수 3 소모. 출혈 횟수 1 증가
 
 ### 00 중지 작은 아우 — 뫼르소
 
-> 뫼르소의 일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -776,9 +762,9 @@ Moneta 2: [적중시] 충전 횟수 3 소모. 출혈 횟수 1 증가
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                        |
+| Progi Przełamania (HP)    | 55% / 20%                                        |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Middle_Finger                                    |
+| Przynależność             | 중지                                             |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20231123                                         |
 
@@ -899,8 +885,6 @@ Moneta 2: [적중시] 출혈 1 부여
 
 ### 000 검계 우두머리 — 뫼르소
 
-> 뫼르소의 여덟번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -909,9 +893,9 @@ Moneta 2: [적중시] 출혈 1 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +3                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 80% / 20%                                        |
+| Progi Przełamania (HP)    | 80% / 20%                                        |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Blade_Lineage                                    |
+| Przynależność             | 검계                                             |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20240222                                         |
 
@@ -1134,8 +1118,6 @@ Moneta 4: [적중시] 다음 턴에 마비 5 부여
 
 ### 00 데드레빗츠 보스 — 뫼르소
 
-> 뫼르소의 아홉번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -1144,9 +1126,9 @@ Moneta 4: [적중시] 다음 턴에 마비 5 부여
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Dead_Rabbits                                     |
+| Przynależność             | 데드레빗츠                                       |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20240328                                         |
 
@@ -1266,8 +1248,6 @@ Moneta 4: [적중시] 대상의 [파열]이 6 이상이면, 다음 턴에 [공�
 
 ### 000 남부 디에치 협회 4과 부장 — 뫼르소
 
-> 뫼르소의 열번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1276,9 +1256,9 @@ Moneta 4: [적중시] 대상의 [파열]이 6 이상이면, 다음 턴에 [공�
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Dieci                                            |
+| Przynależność             | 디에치 협회                                      |
 | Słowa kluczowe            | 침잠                                             |
 | Data aktualizacji         | 20240711                                         |
 
@@ -1402,8 +1382,6 @@ Moneta 3: [적중시] [침잠] 위력과 [침잠] 횟수를 합하여 [탐구한
 
 ### 000 서부 섕크 협회 3과 — 뫼르소
 
-> 뫼르소의 열한번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1412,9 +1390,9 @@ Moneta 3: [적중시] [침잠] 위력과 [침잠] 횟수를 합하여 [탐구한
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Cinq                                             |
+| Przynależność             | 섕크 협회                                        |
 | Słowa kluczowe            | 파열, 호흡                                       |
 | Data aktualizacji         | 20241010                                         |
 
@@ -1574,8 +1552,6 @@ Moneta 3: [공격 종료시] 이 코인으로 대상을 처치하거나 부위�
 
 ### 000 동부 엄지 카포IIII — 뫼르소
 
-> 뫼르소의 열두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1584,9 +1560,9 @@ Moneta 3: [공격 종료시] 이 코인으로 대상을 처치하거나 부위�
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65%                                              |
+| Progi Przełamania (HP)    | 65%                                              |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Thumb_Finger                                     |
+| Przynależność             | 엄지                                             |
 | Słowa kluczowe            | 화상, 진동                                       |
 | Data aktualizacji         | 20250619                                         |
 
@@ -1853,8 +1829,6 @@ Moneta 2: [적중시] [진동] 횟수 1 증가 (턴당 2회)
 
 ### 000 라만차랜드 왕자 — 뫼르소
 
-> 뫼르소의 열세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1863,9 +1837,9 @@ Moneta 2: [적중시] [진동] 횟수 1 증가 (턴당 2회)
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65%                                              |
+| Progi Przełamania (HP)    | 65%                                              |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | La_Mancha_Land                                   |
+| Przynależność             | 라만차랜드                                       |
 | Słowa kluczowe            | 출혈, 파열                                       |
 | Data aktualizacji         | 20251030                                         |
 
@@ -2142,8 +2116,6 @@ Moneta 2: [적중시] [출혈] 1 부여
 
 ### 000 로보토미 E.G.O:: 호넷【변조】 — 뫼르소
 
-> 뫼르소의 열네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2152,9 +2124,9 @@ Moneta 2: [적중시] [출혈] 1 부여
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | L_Corp                                           |
+| Przynależność             | L Corp.                                          |
 | Słowa kluczowe            | 화상, 출혈                                       |
 | Data aktualizacji         | 20260305                                         |
 
@@ -2400,8 +2372,6 @@ Moneta 4: [적중시] [화상] 횟수 1 증가, [출혈] 횟수 2 증가
 
 ### 000 약지 야수파 스튜던트 — 뫼르소
 
-> 뫼르소의 열다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2410,9 +2380,9 @@ Moneta 4: [적중시] [화상] 횟수 1 증가, [출혈] 횟수 2 증가
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 40%                                        |
+| Progi Przełamania (HP)    | 70% / 40%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Ring_Finger, Ring_Finger_Fauvism                 |
+| Przynależność             | 약지, 야수파                                     |
 | Słowa kluczowe            | 출혈, 침잠                                       |
 | Data aktualizacji         | 20260416                                         |
 

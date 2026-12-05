@@ -46,8 +46,6 @@
 
 ### 0 LCB Sinner — Heathcliff
 
-> Heathcliff’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -56,9 +54,9 @@
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -142,8 +140,6 @@ Deal +10% damage to targets that have higher Max HP.
 
 ### 00 Shi Assoc. South Section 5 — Heathcliff
 
-> Heathcliff’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -152,9 +148,9 @@ Deal +10% damage to targets that have higher Max HP.
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 80% / 60%                                                 |
+| Progi Przełamania (HP)    | 80% / 60%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Shi                                                       |
+| Przynależność             | Shi Association                                           |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -251,8 +247,6 @@ After taking damage from attacks this turn, deal +10% damage.
 
 ### 000 R Corp. 4th Pack Rabbit — Heathcliff
 
-> Heathcliff’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -261,9 +255,9 @@ After taking damage from attacks this turn, deal +10% damage.
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | R_Corp                                                    |
+| Przynależność             | R Corp.                                                   |
 | Słowa kluczowe            | Charge, Bleed, Rupture                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -378,8 +372,6 @@ Always Activate: At the start of the stage, gain +3 Ammo.
 
 ### 00 N Corp. Kleinhammer — Heathcliff
 
-> Heathcliff’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -388,9 +380,9 @@ Always Activate: At the start of the stage, gain +3 Ammo.
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                     |
+| Przynależność             | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230323                                                  |
 
@@ -491,8 +483,6 @@ If 4 or more surviving units in the team, including this unit, are 'N Corp. Fana
 
 ### 000 Lobotomy E.G.O:: Sunshower — Heathcliff
 
-> Heathcliff’s 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -501,9 +491,9 @@ If 4 or more surviving units in the team, including this unit, are 'N Corp. Fana
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–5 / 3–5 / 3–5                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Atl                                                       |
+| Przynależność             | Technology Liberation Alliance                            |
 | Słowa kluczowe            | Sinking, Rupture                                          |
 | Data aktualizacji         | 20230608                                                  |
 
@@ -622,8 +612,6 @@ When hit, gain 1 Blunt DMG Up next turn. (3 per turn)
 
 ### 00 Seven Assoc. South Section 4 — Heathcliff
 
-> Heathcliff’s 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -632,9 +620,9 @@ When hit, gain 1 Blunt DMG Up next turn. (3 per turn)
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Seven                                                     |
+| Przynależność             | Seven Association                                         |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230907                                                  |
 
@@ -756,8 +744,6 @@ If the ally is a Seven Association Fixer, additional +1 more Rupture
 
 ### 000 The Pequod Harpooneer — Heathcliff
 
-> Heathcliff's 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -766,9 +752,9 @@ If the ally is a Seven Association Fixer, additional +1 more Rupture
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 80%                                                       |
+| Progi Przełamania (HP)    | 80%                                                       |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Pequod_Crew                                               |
+| Przynależność             | The Pequod                                                |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20231207                                                  |
 
@@ -906,8 +892,6 @@ Deal more damage the less HP this unit has.
 
 ### 000 Öufi Assoc. South Section 3 — Heathcliff
 
-> Heathcliff's 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -916,9 +900,9 @@ Deal more damage the less HP this unit has.
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Oufi                                                      |
+| Przynależność             | Öufi Association                                          |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20240321                                                  |
 
@@ -1030,8 +1014,6 @@ To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply [Tremor] P
 
 ### 00 MultiCrack Office Fixer — Heathcliff
 
-> Heathcliff's 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1040,9 +1022,9 @@ To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply [Tremor] P
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Multi_Crack                                               |
+| Przynależność             | MultiCrack Office                                         |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20240808                                                  |
 
@@ -1169,8 +1151,6 @@ Turn End: At 3+ [Charge], gain 1 additional [Haste] and 1 [Clash Power Up] next 
 
 ### 000 Wild Hunt — Heathcliff
 
-> Heathcliff’s 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1179,9 +1159,9 @@ Turn End: At 3+ [Charge], gain 1 additional [Haste] and 1 [Clash Power Up] next 
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 20%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 20%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Wild_Hunt, Wuthering_Heights                              |
+| Przynależność             | The Wild Hunt, Wuthering Heights                          |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240822                                                  |
 
@@ -1473,8 +1453,6 @@ For targets that are Non-SP Units, the said ally inflicts +1 more [Sinking] Pote
 
 ### 000 Full-Stop Office Fixer — Heathcliff
 
-> Heathcliff’s 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1483,9 +1461,9 @@ For targets that are Non-SP Units, the said ally inflicts +1 more [Sinking] Pote
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Full_Stop                                                 |
+| Przynależność             | Full-Stop Office                                          |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20250109                                                  |
 
@@ -1732,8 +1710,6 @@ Turn End: If this unit did not use any Attack Skills (including E.G.O Skills, ex
 
 ### 000 Kurokumo Clan Wakashu — Heathcliff
 
-> Heathcliff’s 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1742,9 +1718,9 @@ Turn End: If this unit did not use any Attack Skills (including E.G.O Skills, ex
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Black_Cloud                                               |
+| Przynależność             | Kurokumo Clan                                             |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20250206                                                  |
 
@@ -1948,8 +1924,6 @@ If the enemy killed another ally, or if the said ally's HP is at less than 25% a
 
 ### 000 W Corp. L4 Cleanup Agent - CCA — Heathcliff
 
-> Heathcliff’s 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1958,9 +1932,9 @@ If the enemy killed another ally, or if the said ally's HP is at less than 25% a
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | W_Corp                                                    |
+| Przynależność             | W Corp.                                                   |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20251023                                                  |
 
@@ -2113,8 +2087,6 @@ Moneta 1: [Unbreakable Coin]
 
 ### 000 Heishou Pack - You Branch Adept — Heathcliff
 
-> Heathcliff’s 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2123,9 +2095,9 @@ Moneta 1: [Unbreakable Coin]
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70%                                                       |
+| Progi Przełamania (HP)    | 70%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | H_Corp, Black_Beast_Chicken                               |
+| Przynależność             | H Corp., Heishou Pack - You Branch                        |
 | Słowa kluczowe            | Rupture, Burn                                             |
 | Data aktualizacji         | 20251120                                                  |
 
@@ -2367,8 +2339,6 @@ Turn End: if an ally with the lowest current HP percentage has less than 50% HP,
 
 ### 000 The Middle Big Brother — Heathcliff
 
-> Heathcliff’s 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2377,9 +2347,9 @@ Turn End: if an ally with the lowest current HP percentage has less than 50% HP,
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Middle_Finger                                             |
+| Przynależność             | The Middle                                                |
 | Słowa kluczowe            | Bleed, Burn                                               |
 | Data aktualizacji         | 20260430                                                  |
 
@@ -2639,8 +2609,6 @@ If any of The Middle-faction allies are killed during combat this turn, all The 
 
 ### 000 The House of Spiders: The Thumb Apprentice — Heathcliff
 
-> Heathcliff’s 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2649,9 +2617,9 @@ If any of The Middle-faction allies are killed during combat this turn, all The 
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Thumb_Finger, Spider_House                                |
+| Przynależność             | The Thumb, The House of Spiders                           |
 | Słowa kluczowe            | Tremor, Burn                                              |
 | Data aktualizacji         | 20260625                                                  |
 
@@ -2921,8 +2889,6 @@ Take -3% damage for every ([Maturing Textbook] on self + [The Duel Escalates] on
 
 ### 000 Haute Couture:: Le Rouge King of Needleworks — Heathcliff
 
-> Heathcliff's 17th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2931,9 +2897,9 @@ Take -3% damage for every ([Maturing Textbook] on self + [The Duel Escalates] on
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 50% / 30%                                                 |
+| Progi Przełamania (HP)    | 50% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Le_Rouge, Sisyphe                                         |
+| Przynależność             | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Bleed, Charge                                             |
 | Data aktualizacji         | 20261029                                                  |
 

@@ -45,8 +45,6 @@
 
 ### 0 Grzesznik LCB — Ishmael
 
-> Pierwsza Tożsamość Ishmael
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -143,8 +141,6 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 - **Porażka:** …Kto zignorował, co mówiłam, i rzucił się prosto przed siebie?
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Ishmael
-
-> Druga Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -285,8 +281,6 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Shi — Ishmael
 
-> Trzecia Tożsamość Ishmael
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -398,8 +392,6 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 - **Porażka:** Czyżbym była za szybka?
 
 ### 00 Zastępca kierownika LCCB — Ishmael
-
-> Czwarta Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -523,8 +515,6 @@ Po wygranej w starciu każde trafienie nakłada 1 Drżenia
 
 ### 00 Lobotomy E.G.O:: Chlupot — Ishmael
 
-> Piąta Tożsamość Ishmael
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -643,8 +633,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Drżenia], nakłada
 - **Porażka:** Cholera… Nie udało nam się niczego wyzwolić. Nic nie wychodzi.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Liu — Ishmael
-
-> Szósta Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -765,8 +753,6 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Oparzenia celu (maks. 30%)
 - **Porażka:** Chyba potrzeba mi… więcej ćwiczeń i doświadczenia…
 
 ### 000 Fikser Stoczni Trzonowiec — Ishmael
-
-> Siódma Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -894,8 +880,6 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 - **Porażka:** Ech… Czy teraz nie będziemy musieli zapłacić kary umownej?
 
 ### 000 Kapitan Pequoda — Ishmael
-
-> Ósma Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1061,8 +1045,6 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 
 ### 00 Butler Rodu Edgarów — Ishmael
 
-> Dziewiąta Tożsamość Ishmael
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -1199,8 +1181,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 - **Porażka:** Guess I'm due for another scolding from Lady Ryōshū. Well, what can I do?
 
 ### 000 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Ishmael
-
-> Dziesiąta Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1377,8 +1357,6 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 
 ### 000 Wicedowódca Klanu Kurokumo — Ishmael
 
-> Jedenasta Tożsamość Ishmael
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1551,8 +1529,6 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 - **Porażka:** ... Be honest. Which one of you idiots started this ridiculous fight? I *clearly* remember asking all of you not to get into any trouble...
 
 ### 000 Kandydat na głowę rodu — Ishmael
-
-> Dwunasta Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1772,8 +1748,6 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 - **Porażka:** ... My clan... destroyed...? They didn't... even stand a chance... Haah, it's... ngh, it's nothing. This is all my fault. I... should've been better prepared.
 
 ### 000 Szef Biura Jeonga — Ishmael
-
-> Trzynasta Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2008,8 +1982,6 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 
 ### 000 Dom Pająków: Uczeń ze Środkowego Palca — Ishmael
 
-> Czternasta Tożsamość Ishmael
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2204,8 +2176,6 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 - **Porażka:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
 
 ### 000 Zespół Dedukcji Terenowej LCD — Ishmael
-
-> Piętnasta Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2542,8 +2512,6 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 - **Porażka:** Our stones on the board are driven to fatal positions, cornered on every side. We ought to devise a proper strategem to counter this... Oh. A Letter of Explanation and Apology? Oh, no, I'll write it, but it's just that... I... I've never had to write one before... Um, all right. I'll submit it at once if you give me the format.
 
 ### 000 Haute Couture:: Boutique du Rouge — Ishmael
-
-> Szesnasta Tożsamość Ishmael
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

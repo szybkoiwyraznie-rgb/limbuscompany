@@ -46,8 +46,6 @@
 
 ### 0 Grzesznik LCB — Gregor
 
-> Pierwsza Tożsamość Gregor
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -148,8 +146,6 @@ Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP
 - **Porażka:** Przepraszam. Dziś jakoś nie mogłem się skupić. Bywają takie dni, nie?
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Liu — Gregor
-
-> Druga Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -270,8 +266,6 @@ Monety od 3. włącznie nakładają 1 Oparzenia przy trafieniu
 
 ### 000 Zastępca kierownika pierwszej klasy G Corp. — Gregor
 
-> Trzecia Tożsamość Gregor
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -384,8 +378,6 @@ Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
 
 ### 00 Pomoc kuchenna R.P.M. — Gregor
 
-> Czwarta Tożsamość Gregor
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -496,8 +488,6 @@ Zwiększa leczenie pasywki „Improwizacja w kuchni” Szef Kuchni Ryōshū R.B.
 - **Porażka:** Ugh… To pewnie było niesmaczne mięso.
 
 ### 00 Fikser Warsztatu Różany Klucz — Gregor
-
-> Piąta Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -617,8 +607,6 @@ Nakłada +1 Rozerwania na cele posiadające [Drżenie]
 - **Porażka:** Ech, psiakość… Smar w ręce nie chciał chwycić… Trochę skrzypiała.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Zwei — Gregor
-
-> Szósta Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -746,8 +734,6 @@ Jeżeli 1 Sojusznik z najwyższym Maks. HP jest celem 2 lub więcej ataków, zys
 - **Porażka:** Sss… Misja nieudana… Tsk. Zapłaty nie będzie… Przyjdzie mi przy okazji rzucić palenie na siłę.
 
 ### 000 Zastępca kapitana Piratów Dwóch Haków — Gregor
-
-> Siódma Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -892,8 +878,6 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 
 ### 00 Wicedowódca Klanu Kurokumo — Gregor
 
-> Ósma Tożsamość Gregor
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -1026,8 +1010,6 @@ Gdy 1 Sojusznik z najniższą Szybkością trafi wroga z 7+ [Krwawienie], nakła
 - **Porażka:** ... No dinner for anyone tonight. Go back to the office and remain on standby because I'm going to teach you all a lesson. Prepare to see some shit, you useless bastards...!
 
 ### 000 Dziedzic Rodu Edgarów — Gregor
-
-> Dziewiąta Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1168,8 +1150,6 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością traci 5 Poczytalno
 - **Porażka:** It was simply not the time.
 
 ### 000 Proboszcz La Manchalandu — Gregor
-
-> Dziesiąta Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1373,8 +1353,6 @@ W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje 
 
 ### 000 Ocalały z Biura Ognista Pięść — Gregor
 
-> Jedenasta Tożsamość Gregor
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1540,8 +1518,6 @@ Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo poko
 
 ### 000 Wataha Heishou - Gałąź Si — Gregor
 
-> Dwunasta Tożsamość Gregor
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1698,8 +1674,6 @@ Jeżeli ginie w tym spotkaniu: każdej tury na początku walki nakłada 2 [Oddec
 - **Porażka:** Gonna have to keep things low-key for a while. Failing such an easy mission... guess I'll be sticking with this lord for a bit, huh?
 
 ### 000 Capitano Nocnych Szydeł — Gregor
-
-> Trzynasta Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1938,8 +1912,6 @@ Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) 
 - **Porażka:** The Library, the Backstreets... It was pointless to think about escape routes. *shaky breath* Trying to outrun the Purge... couldn't cheat death... in the end.
 
 ### 000 Lobotomy E.G.O:: Lamp — Gregor
-
-> Czternasta Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2190,8 +2162,6 @@ Na koniec tury stosuje poniższe efekty na sojusznika z najwcześniejszą kolejn
 - **Porażka:** Hah... I see. There never was any beast... in this forest...
 
 ### 000 LCE E.G.O:: AEDD — Gregor
-
-> Piętnasta Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2479,8 +2449,6 @@ Na koniec tury 3 sojuszników z najwcześniejszą kolejnością Przydziału każ
 - **Porażka:** Wrath is but a hideous emotion, nothing more. Still... emotional fluctuations may inevitably occur in such recreations of the past. *puff*
 
 ### 000 Szef Biura Jutrzenka — Gregor
-
-> Szesnasta Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2826,8 +2794,6 @@ Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodat
 - **Porażka:** I always knew... it would end this way. I've no attachment to life, but... I'm simply worried about the kid's future...
 
 ### 000 Haute Couture:: Le Rouge B2F Kłębowisko Kłębek — Gregor
-
-> Siedemnasta Tożsamość Gregor
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

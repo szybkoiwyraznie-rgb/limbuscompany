@@ -45,8 +45,6 @@
 
 ### 0 Grzesznik LCB — Hong Lu
 
-> Pierwsza Tożsamość Hong Lu
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -150,8 +148,6 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczyt
 - **Porażka:** Tak bywa, prawda? Głowa do góry~
 
 ### 00 Wakashu Klanu Kurokumo — Hong Lu
-
-> Druga Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -258,8 +254,6 @@ Ostatnia moneta ostatniej Umiejętności w łańcuchu łączonej Winy nakłada 3
 - **Porażka:** Ostrze chyba trochę się stępiło~
 
 ### 000 Szef gangu Tingtang — Hong Lu
-
-> Trzecia Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -376,8 +370,6 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Liu — Hong Lu
 
-> Czwarta Tożsamość Hong Lu
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -483,8 +475,6 @@ Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej 
 - **Porażka:** No, chodźmy na herbatę. Czasem tak bywa, prawda?
 
 ### 000 Pracownik ekscyzji 3. klasy K Corp. — Hong Lu
-
-> Piąta Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -605,8 +595,6 @@ Na początku walki daje 2 Ampułki K Corp. 1 Sojusznikowi z najniższym procente
 - **Porażka:** Ojej… Chyba jednak trzeba było wezwać posiłki.
 
 ### 00 Agent porządkowy 2. poziomu W Corp. — Hong Lu
-
-> Szósta Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -736,8 +724,6 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 
 ### 00 Fikser Biura Hak — Hong Lu
 
-> Siódma Tożsamość Hong Lu
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -862,8 +848,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 - **Porażka:** Co…? Fikserowi wręcz trudniej zabijać ludzi…? Oszukali mnie…
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Hong Lu
-
-> Ósma Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -991,8 +975,6 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Przełamuje albo pokonuje cel na 
 - **Porażka:** Mm... Maybe I should've cast a wider net when collecting my knowledge... I probably shouldn't get too immersed in a single subject.
 
 ### 000 Jurodiwy z Dystryktu 20 — Hong Lu
-
-> Dziewiąta Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1127,8 +1109,6 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Drżenia] efektami
 - **Porażka:** Well... It's okay. The Yurodiviye is no stranger to failures. But we're nothing if not persistent. We'll keep trying, trying, and trying again for the great triumph!
 
 ### 00 Fikser Biura Łowców Kłów — Hong Lu
-
-> Dziesiąta Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1265,8 +1245,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozerwanie], nakłada
 - **Porażka:** Ha ha... we lost, huh? For all that big talk I did... it's a bit embarrassing. But next time, I'll...
 
 ### 000 Szef Biura Kropka — Hong Lu
-
-> Jedenasta Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1564,8 +1542,6 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Hong Lu
 
-> Dwunasta Tożsamość Hong Lu
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1745,8 +1721,6 @@ Gdy 1 Sojusznik z najwyższym [Ładunek] użyje podstawowej Umiejętności ataku
 - **Porażka:** Huh? No headache...? And... am I back at the Hatchery...? Looks like 'I' failed the mission, huh?
 
 ### 000 Władca Hongyuan — Hong Lu
-
-> Trzynasta Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2021,8 +1995,6 @@ Tożsamość z najniższym procentem obecnego HP zadaje +(rodzaje Obrzędów Śm
 - **Porażka:** When has the first attempt ever perfected anything? Never, not once since I departed Daguanyuan. I need only bleed and struggle until it is over. ... I have more than enough venom to see it through, after all.
 
 ### 000 Dom Pająków: Piastun z Serdecznego Palca — Hong Lu
-
-> Czternasta Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2449,8 +2421,6 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 
 ### 000 Łowca zbiegów S Corp. — Hong Lu
 
-> Piętnasta Tożsamość Hong Lu
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2647,8 +2617,6 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 - **Porażka:** Oh, my... There they go, scattering like beans again. Hmm... We can't afford to waste too much time in a District controlled by another Wing. Shall we withdraw before the venture turns sour? As for the Nobis who have escaped here... Well, other Ch'unokkuns should come hunting for them if they're slaves worth their rope.
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Cinq — Hong Lu
-
-> Szesnasta Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2866,8 +2834,6 @@ Gdy Sojusznik z najwyższą Szybkością wygrywa starcie z wrogiem mającym [Opa
 - **Porażka:** I'm sorry. I hadn't imagined the request could fail... Yes, of course. I'll cover the failure compensation in full. It's just that... I simply can't understand what a person of such skill is doing in a place like this... Oh, I... never mind what I said!
 
 ### 000 Haute Couture:: Radiowęzeł Le Noir, 3. piętro — Hong Lu
-
-> Siedemnasta Tożsamość Hong Lu
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

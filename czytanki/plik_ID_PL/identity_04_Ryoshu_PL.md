@@ -45,8 +45,6 @@
 
 ### 0 Grzesznik LCB — Ryōshū
 
-> Pierwsza Tożsamość Ryōshū
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -143,8 +141,6 @@ Zadaje i otrzymuje +25% obrażeń.
 - **Porażka:** S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie.
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Seven — Ryōshū
-
-> Druga Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -244,8 +240,6 @@ Zadaje +10% obrażeń Cięcia w tej turze.
 - **Porażka:** To dzieło… chyba było nieudane.
 
 ### 000 Wakashu Klanu Kurokumo — Ryōshū
-
-> Trzecia Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -356,8 +350,6 @@ Zadaje +10% obrażeń celom z [Krwawienie]
 - **Porażka:** Sama skończyłabym to już dawno.
 
 ### 000 Szef kuchni R.P.M. — Ryōshū
-
-> Czwarta Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -470,8 +462,6 @@ Gdy wróg ginie, 1 Sojusznik z najmniejszym HP odzyskuje 15 HP. (1 raz na turę.
 - **Porażka:** Tch… Nic to. Składniki zawsze można znaleźć.
 
 ### 000 Agent porządkowy 3. poziomu W Corp. — Ryōshū
-
-> Piąta Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -617,8 +607,6 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładun
 - **Porażka:** Okropne. …Chwila, jak mnie zdegradują, to częściej trafię w teren?
 
 ### 00 Zastępca kierownika LCCB — Ryōshū
-
-> Szósta Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -768,8 +756,6 @@ Gdy 1 Sojusznik z najmniejszym [Amunicja] zużyje ostatnią amunicję monetą, n
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Liu — Ryōshū
 
-> Siódma Tożsamość Ryōshū
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -905,8 +891,6 @@ Gdy 1 Sojusznik z najniższą Szybkością pokonuje wroga z [Oparzenie], nakład
 - **Porażka:** We... lost...? N.W. No way we lost to these fleshy dummies. My training routine cannot possibly be wrong...!
 
 ### 000 Chief Butler Rodu Edgarów — Ryōshū
-
-> Ósma Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1057,8 +1041,6 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 
 ### 00 Jurodiwy z Dystryktu 20 — Ryōshū
 
-> Dziewiąta Tożsamość Ryōshū
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -1188,8 +1170,6 @@ Sojusznik przydzielony na 1. pozycji zyskuje o 1 więcej Licznika [Drżenie] z e
 - **Porażka:** So this D.O.N.T.E. didn't go as planned, did it? No deconstruction of normalcy, no one's terrified... Well, no matter. I can always make more time as long as I'm breathing.
 
 ### 000 Lobotomy E.G.O:: Czerwone Oczy i Skrucha — Ryōshū
-
-> Dziesiąta Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1417,8 +1397,6 @@ Na początku walki:
 
 ### 000 Wataha Heishou - Gałąź Mao — Ryōshū
 
-> Jedenasta Tożsamość Ryōshū
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1580,8 +1558,6 @@ Na koniec tury 1 Sojusznik z najwyższą Szybkością zyskuje w następnej turze
 - **Porażka:** The hunter becomes the hunted... I don't hate a good paradox, but it is... unpleasant.
 
 ### 000 N Corp. E.G.O:: Pogarda, Bojaźń — Ryōshū
-
-> Dwunasta Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1902,8 +1878,6 @@ Gdy 1 Sojusznik przydzielony najwcześniej zostaje trafiona przez wroga, nakład
 
 ### 000 Wędrowny szermierz z Hongyuan — Ryōshū
 
-> Trzynasta Tożsamość Ryōshū
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2084,8 +2058,6 @@ Na początku walki 1 Sojusznik przydzielony najwcześniej zyskuje 1 Tarczy za ka
 - **Porażka:** Looks like... my spear's lost its bite. Makes sense I failed him that day too... Hah. Be seeing you soon, my foolish lord.
 
 ### 000 Lobotomy E.G.O:: Ulotna Woń i Samotność — Ryōshū
-
-> Czternasta Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2306,8 +2278,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga Umiejętnością nakład
 - **Porażka:** Heh. So this is the day I finally get to see that Dusk Ordeal... with my own eyes. ... This unpleasant feeling... It's starting again. Time is being rewound once more...
 
 ### 000 Ostrze Domu Pająków — Ryōshū
-
-> Piętnasta Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2711,8 +2681,6 @@ Gdy 1 Sojusznik przydzielony najwcześniej użyje podstawowej Umiejętności, zy
 - **Porażka:** It's... not... over yet. Soon... soon, I'll become the bottomless well *just* like you wished in your deepest desires—the abyss where everything and anything can be ground beyond the veil of oblivion. And when I do, you'll be the first in line to be cast into me, all of you in the House of Spiders... Yes, you, the rejects of your own homes... Your own families want nothing more than to forget about you... Haha... Hahaha...
 
 ### 000 Haute Couture:: Dział obuwia Le Noir — Ryōshū
-
-> Szesnasta Tożsamość Ryōshū
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

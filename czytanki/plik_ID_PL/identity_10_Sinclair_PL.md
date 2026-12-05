@@ -46,8 +46,6 @@
 
 ### 0 Grzesznik LCB — Sinclair
 
-> Pierwsza Tożsamość Sinclair
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -144,8 +142,6 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 - **Porażka:** Przepraszam. Powinienem był się bardziej postarać… Chyba wciąż jeszcze dużo mi brakuje.
 
 ### 000 Zabójca Rodu Ostrza — Sinclair
-
-> Druga Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -272,8 +268,6 @@ za każdym razem, gdy sojusznik inny niż ta jednostka zyskuje Licznik Poise, ta
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Zwei — Sinclair
 
-> Trzecia Tożsamość Sinclair
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -386,8 +380,6 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 - **Porażka:** Nie udało mi się was ochronić. Myślałem, że tym razem będzie inaczej…
 
 ### 00 Szef Los Mariachis — Sinclair
-
-> Czwarta Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -503,8 +495,6 @@ Po skutecznym uniku, z szansą (Rezonans Przygnębienia x 5)%, Obniża Próg Prz
 - **Porażka:** Będzie jeszcze okazja. Wystarczy znów potrząsnąć.
 
 ### 000 Ten, który będzie dzierżył — Sinclair
-
-> Piąta Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -637,8 +627,6 @@ Jeżeli Poczytalność tego sojusznika jest poniżej 0, im niższa Poczytalnoś�
 
 ### 00 Lobotomy E.G.O:: Czerwony Arkusz — Sinclair
 
-> Szósta Tożsamość Sinclair
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -752,8 +740,6 @@ Przy trafieniu, jeżeli cel ma [Rozerwanie], zyskuje 1 Talizmanu
 - **Porażka:** Czyżby… przeklęty nie nadawał się nawet do tego, by przeklinać innych…
 
 ### 00 Fikser Stoczni Trzonowiec — Sinclair
-
-> Siódma Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -870,8 +856,6 @@ Przy trafieniu awersem przy 10+ Licznika Drżenia, efekty monet nakładają o 1 
 - **Porażka:** Nie… nie myślałem, że tak będzie… Czegoś zabrakło?
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq — Sinclair
-
-> Ósma Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1000,8 +984,6 @@ Na początku walki, jeżeli Szybkość wszystkich sojuszników jest wyższa niż
 - **Porażka:** It can't end like this. I have—I know I can do better!
 
 ### 000 Fikser Biura Jutrzenka — Sinclair
-
-> Dziewiąta Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1230,8 +1212,6 @@ Gdy Sojusznik przydzielony na 1. pozycji trafi awersem, nakłada 1 Licznika [Opa
 
 ### 00 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Sinclair
 
-> Dziesiąta Tożsamość Sinclair
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -1375,8 +1355,6 @@ Na koniec tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Obrony] w następnej t
 - **Porażka:** We... failed the contract. I couldn't protect anyone... They're... all dead...
 
 ### 000 Północna Sekcja 3 Stowarzyszenia Devyat' — Sinclair
-
-> Jedenasta Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1567,8 +1545,6 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozerwanie], nakłada 
 
 ### 000 Młodszy Brat Środkowego Palca — Sinclair
 
-> Dwunasta Tożsamość Sinclair
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1751,8 +1727,6 @@ Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wz
 - **Porażka:** ... I don't care that we failed. It's my failure, not the Middle's. And the Middle always pays its debts.
 
 ### 000 Soldato II Wschodniego Kciuka — Sinclair
-
-> Trzynasta Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1967,8 +1941,6 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 
 ### 000 Wataha Heishou - Gałąź You — Sinclair
 
-> Czternasta Tożsamość Sinclair
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2152,8 +2124,6 @@ Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Oparzenie] albo [Rozerwan
 - **Porażka:** My talons may break... my wings may burn... and my flesh may tear, but... I need to fight... more...! More...! Nngh...
 
 ### 000 Dom Pająków: Uczeń z Małego Palca — Sinclair
-
-> Piętnasta Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2351,8 +2321,6 @@ Na koniec walki, przy Mocy [Oddech] 20+, zwiększa własny Licznik [Oddech] o 1
 - **Porażka:** It seems my lowly self's usefulness... has run its course here. This sword of mine is still soft and dull—unable to safeguard the fragile, delicate master I serve, nor attain the uttermost height of the Way of the Blade. In the end, I have achieved nothing of worth...
 
 ### 000 Haute Couture:: Szkarłatny Bóg Le Rouge — Sinclair
-
-> Szesnasta Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2941,8 +2909,6 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 - **Porażka:** ... I am once again reduced to an experience. I am still nothing more than an experience that ravenously devours...
 
 ### 000 Fikser Biura Klin — Sinclair
-
-> Siedemnasta Tożsamość Sinclair
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

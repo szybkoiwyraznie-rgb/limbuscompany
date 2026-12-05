@@ -45,8 +45,6 @@
 
 ### 0 Grzesznik LCB — Faust
 
-> Pierwsza Tożsamość Faust
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
@@ -139,8 +137,6 @@ Zadaje +10% obrażeń celom z negatywnymi efektami
 - **Porażka:** Nie wiązałam z tym wielkich nadziei.
 
 ### 00 Agent porządkowy 2. poziomu W Corp. — Faust
-
-> Druga Tożsamość Faust
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -254,8 +250,6 @@ po zakończeniu ataku, losowy sojusznik zyskuje +1 Licznik [Ładunek]
 
 ### 00 Ocalała pracownica Lobotomy Corporation — Faust
 
-> Trzecia Tożsamość Faust
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -362,8 +356,6 @@ Na początku następnej tury przy 4+ Liczniku Oddechu zyskuje 2 Pośpiechu
 - **Porażka:** Szczęście, że istnieje coś takiego jak następna szansa.
 
 ### 000 Dzierżąca — Faust
-
-> Czwarta Tożsamość Faust
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -495,8 +487,6 @@ jeżeli sojusznik jest Fanatykiem N Corp., nakłada 2 [Fanatyzm]
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Zwei — Faust
 
-> Piąta Tożsamość Faust
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -627,8 +617,6 @@ Jeżeli jego HP jest poniżej 50%, nakłada dodatkowo 2 Wzrosty Poziomu Obrony
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Seven — Faust
 
-> Szósta Tożsamość Faust
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -754,8 +742,6 @@ Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seve
 - **Porażka:** Nie poszło zgodnie z zamierzeniem… Pewnie przez niedobór herbaty. Zróbmy przerwę na herbatę i spróbujmy ponownie.
 
 ### 000 Lobotomy E.G.O:: Żal — Faust
-
-> Siódma Tożsamość Faust
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -907,8 +893,6 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 
 ### 000 Zabójca Rodu Ostrza — Faust
 
-> Ósma Tożsamość Faust
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -1044,8 +1028,6 @@ Gdy sojusznik z pierwszą kolejnością przydziału trafi krytycznie Umiejętno�
 
 ### 00 Butler Wuthering Heights — Faust
 
-> Dziewiąta Tożsamość Faust
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
@@ -1169,8 +1151,6 @@ Gdy 1 Sojusznik z najniższą Poczytalnością trafi wroga z 5+ [Zatonięcie], o
 - **Porażka:** My most sincere apologies; our response was far from acceptable. ... I shall try my utmost to not disappoint you.
 
 ### 000 Szef Biura MultiCrack — Faust
-
-> Dziesiąta Tożsamość Faust
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1309,8 +1289,6 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładunek] zabije wroga, zyskuje 3 Licz
 - **Porażka:** This expedition was a failure. Expeditious retreat and prosthetic replacement are necessary before we prepare for the expedition once again.
 
 ### 000 LCE E.G.O:: Gwiazda Płomiennego Kwiatu — Faust
-
-> Jedenasta Tożsamość Faust
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1524,8 +1502,6 @@ Gdy 1 Sojusznik z najniższą Poczytalnością nakłada [Oparzenie] efektem traf
 - **Porażka:** ... E.G.O:Ardor Blossom Star damage level at 70%. Experiment continuation is infeasible. ... Further preparation seems necessary before the continuation of this experiment.
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Mao — Faust
-
-> Dwunasta Tożsamość Faust
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -1787,8 +1763,6 @@ Gdy sojusznik z najwyższą Szybkością zadaje obrażenia [Rozerwanie], zyskuje
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Shi — Faust
 
-> Trzynasta Tożsamość Faust
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2033,8 +2007,6 @@ Na koniec tury nakłada w następnej turze 1 [Wzrost Obrażeń Przebicia] na soj
 
 ### 000 Prozelita Wskaziciela: [Karteczka] — Faust
 
-> Czternasta Tożsamość Faust
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
@@ -2246,8 +2218,6 @@ Na początku walki, jeżeli inni sojusznicy namierzyli ten sam slot wroga, co sk
 - **Porażka:** ... I do not deem this a failure of the Prescript—it is I who have failed, and that, too, is part of the Prescript's design. I am but a speck that will fade from the City, and soon, another Proselyte or Proxy will arrive to take my place. Such must be the direction to which the Prescript points.
 
 ### 000 Dom Pająków: Uczeń z Serdecznego Palca — Faust
-
-> Piętnasta Tożsamość Faust
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -2638,8 +2608,6 @@ Gdy w tej turze sojusznik z wyposażoną Umiejętnością obrony zostanie trafio
 - **Porażka:** Faust only wished to be friends with you... Is this where the curtains are drawn upon Faust's art? Ah... Sorry, Fascia... Faust was in too much of a hurry...
 
 ### 000 Fikser Biura Jutrzenka — Faust
-
-> Szesnasta Tożsamość Faust
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

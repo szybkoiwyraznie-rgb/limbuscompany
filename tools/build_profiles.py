@@ -189,9 +189,8 @@ class Library:
         row = self.personalities[pid]
         title, name = self.identity_name(pid)
         out += [f"### {RANK.get(row.get('rank'), '?')} {title} — {name}", ""]
-        desc = one_line(self.kw(self.names.get(str(pid), {}).get("desc")))
-        if desc:
-            out += [f"> {desc}", ""]
+        # Pole `desc` w Personalities to tylko licznik („Druga Tożsamość Ryōshū”);
+        # pomijane na prośbę Właściciela (E-115).
         hp = row.get("hp", {}) or {}
         speeds = " / ".join(f"{a}–{b}" for a, b in zip(row.get("minSpeedList", []), row.get("maxSpeedList", [])))
         resist = ", ".join(f"{self.attack(r.get('type'))} {resist_label(r.get('value'), self.resists)}"

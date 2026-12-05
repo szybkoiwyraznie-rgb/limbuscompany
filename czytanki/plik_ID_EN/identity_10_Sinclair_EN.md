@@ -47,8 +47,6 @@
 
 ### 0 LCB Sinner — Sinclair
 
-> Sinclair’s 1st Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
@@ -57,9 +55,9 @@
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb                        |
+| Przynależność             | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -146,8 +144,6 @@ When an ally is defeated, gain 1 Attack Power Up next turn.
 
 ### 000 Blade Lineage Salsu — Sinclair
 
-> Sinclair’s 2nd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -156,9 +152,9 @@ When an ally is defeated, gain 1 Attack Power Up next turn.
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Blade_Lineage                                             |
+| Przynależność             | Blade Lineage                                             |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -273,8 +269,6 @@ Whenever an ally other than this unit gains Poise Count, this unit gains +1 Pois
 
 ### 00 Zwei Assoc. South Section 6 — Sinclair
 
-> Sinclair’s 3rd Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -283,9 +277,9 @@ Whenever an ally other than this unit gains Poise Count, this unit gains +1 Pois
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                                 |
+| Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Zwei                                                      |
+| Przynależność             | Zwei Association                                          |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -388,8 +382,6 @@ At the start of the combat phase, apply 2 Defense Power Up and 1 Protection to a
 
 ### 00 Los Mariachis Jefe — Sinclair
 
-> Sinclair’s 4th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -398,9 +390,9 @@ At the start of the combat phase, apply 2 Defense Power Up and 1 Protection to a
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                     |
 | Poziom obrony             | poziom +3                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50%                                                       |
+| Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Mariachi                                                  |
+| Przynależność             | Los Mariachis                                             |
 | Słowa kluczowe            | Poise, Sinking                                            |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -505,8 +497,6 @@ After a successful evade, lower Stagger Threshold by the evade skill’s Power a
 
 ### 000 The One Who Shall Grip — Sinclair
 
-> Sinclair’s 5th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -515,9 +505,9 @@ After a successful evade, lower Stagger Threshold by the evade skill’s Power a
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | N_Corp, N_Corp_Fnatic                                     |
+| Przynależność             | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed, Burn                                               |
 | Data aktualizacji         | 20230504                                                  |
 
@@ -638,8 +628,6 @@ If said ally is below 0 SP, further boost their Blunt damage the lower their SP 
 
 ### 00 Lobotomy E.G.O::Red Sheet — Sinclair
 
-> Sinclair’s 6th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -648,9 +636,9 @@ If said ally is below 0 SP, further boost their Blunt damage the lower their SP 
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                                 |
+| Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Atl                                                       |
+| Przynależność             | Technology Liberation Alliance                            |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230629                                                  |
 
@@ -754,8 +742,6 @@ On hit, if the target had [Rupture], gain 1 Talisman.
 
 ### 00 Molar Boatworks Fixer — Sinclair
 
-> Sinclair’s 7th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -764,9 +750,9 @@ On hit, if the target had [Rupture], gain 1 Talisman.
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Molar                                                     |
+| Przynależność             | Molar Office                                              |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230727                                                  |
 
@@ -872,8 +858,6 @@ On hit with Heads Coins at 10+ Tremor Count on self, Inflict +1 Tremor and Tremo
 
 ### 000 Cinq Assoc. South Section 4 Director — Sinclair
 
-> Sinclair’s 8th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -882,9 +866,9 @@ On hit with Heads Coins at 10+ Tremor Count on self, Inflict +1 Tremor and Tremo
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Cinq                                                      |
+| Przynależność             | Cinq Association                                          |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20231221                                                  |
 
@@ -1002,8 +986,6 @@ The fastest ally, On Evade, gains 1 [Haste] next turn (Max 5)
 
 ### 000 Dawn Office Fixer — Sinclair
 
-> Sinclair's 9th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1012,9 +994,9 @@ The fastest ally, On Evade, gains 1 [Haste] next turn (Max 5)
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Dawn                                                      |
+| Przynależność             | Dawn Office                                               |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20240502                                                  |
 
@@ -1234,8 +1216,6 @@ When the #1 Sinner to be Deployed Heads Hits, inflict +1 [Burn] Count (4 times p
 
 ### 00 Zwei Assoc. West Section 3 — Sinclair
 
-> Sinclair’s 10th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
@@ -1244,9 +1224,9 @@ When the #1 Sinner to be Deployed Heads Hits, inflict +1 [Burn] Count (4 times p
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +4                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 60%                                                       |
+| Progi Przełamania (HP)    | 60%                                                       |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Zwei                                                      |
+| Przynależność             | Zwei Association                                          |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20241010                                                  |
 
@@ -1380,8 +1360,6 @@ Turn End: apply 1 [Haste] and 3 [Defense Level Up] to 1 ally with the lowest HP 
 
 ### 000 Devyat' Assoc. North Section 3 — Sinclair
 
-> Sinclair’s 11th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1390,9 +1368,9 @@ Turn End: apply 1 [Haste] and 3 [Defense Level Up] to 1 ally with the lowest HP 
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Devyat                                                    |
+| Przynależność             | Devyat' Association                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20241128                                                  |
 
@@ -1571,8 +1549,6 @@ When 1 ally with the fastest Speed hits an enemy with [Rupture], inflict 1 [Defe
 
 ### 000 The Middle Little Brother — Sinclair
 
-> Sinclair’s 12th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1581,9 +1557,9 @@ When 1 ally with the fastest Speed hits an enemy with [Rupture], inflict 1 [Defe
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Oszołomienia (HP)   | 50% / 20%                                                 |
+| Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Middle_Finger                                             |
+| Przynależność             | The Middle                                                |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20250403                                                  |
 
@@ -1756,8 +1732,6 @@ Combat Start: 1 ally with the least current HP percentage gains 2 [Defense Level
 
 ### 000 The Thumb East Soldato II — Sinclair
 
-> Sinclair’s 13th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1766,9 +1740,9 @@ Combat Start: 1 ally with the least current HP percentage gains 2 [Defense Level
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Thumb_Finger                                              |
+| Przynależność             | The Thumb                                                 |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20250619                                                  |
 
@@ -1971,8 +1945,6 @@ When the 1 ally Identity with the earliest Deployment order among those using [A
 
 ### 000 Heishou Pack - You Branch — Sinclair
 
-> Sinclair’s 14th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -1981,9 +1953,9 @@ When the 1 ally Identity with the earliest Deployment order among those using [A
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −4                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Black_Beast_Chicken, H_Corp                               |
+| Przynależność             | Heishou Pack - You Branch, H Corp.                        |
 | Słowa kluczowe            | Rupture, Burn                                             |
 | Data aktualizacji         | 20250828                                                  |
 
@@ -2157,8 +2129,6 @@ When an ally with the fastest Speed inflicts [Burn] or [Rupture] Potency with th
 
 ### 000 The House of Spiders: The Pinky Apprentice — Sinclair
 
-> Sinclair’s 15th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2167,9 +2137,9 @@ When an ally with the fastest Speed inflicts [Burn] or [Rupture] Potency with th
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −2                                                 |
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                                 |
+| Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Spider_House                                              |
+| Przynależność             | The House of Spiders                                      |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20260205                                                  |
 
@@ -2356,8 +2326,6 @@ The ally with the fastest Speed heals 5 SP and gains 5 Shield when starting comb
 
 ### 000 Haute Couture:: The Crimson God of Le Rouge — Sinclair
 
-> Sinclair’s 16th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2366,9 +2334,9 @@ The ally with the fastest Speed heals 5 SP and gains 5 Shield when starting comb
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 55%                                                       |
+| Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Le_Rouge, Sisyphe                                         |
+| Przynależność             | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Charge, Bleed                                             |
 | Data aktualizacji         | 20261015                                                  |
 
@@ -2950,8 +2918,6 @@ The said ally heals 5% HP at Attack Skill End (min 1, once per turn)
 
 ### 000 Wedge Office Fixer — Sinclair
 
-> Sinclair’s 17th Identity
-
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
@@ -2960,9 +2926,9 @@ The said ally heals 5% HP at Attack Skill End (min 1, once per turn)
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +0                                                 |
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Oszołomienia (HP)   | 60% / 30%                                                 |
+| Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Wedge                                                     |
+| Przynależność             | Wedge Office                                              |
 | Słowa kluczowe            | Poise, Tremor                                             |
 | Data aktualizacji         | 20261112                                                  |
 

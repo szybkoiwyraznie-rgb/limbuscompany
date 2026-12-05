@@ -45,8 +45,6 @@
 
 ### 0 LCB 수감자 — 홍루
 
-> 홍루의 첫번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
@@ -55,9 +53,9 @@
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Limbus_Company, Limbus_Company_Lcb               |
+| Przynależność             | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 침잠, 파열                                       |
 | Data aktualizacji         | 20230227                                         |
 
@@ -151,8 +149,6 @@ Moneta 2: [적중시] 파열 2 부여
 
 ### 00 흑운회 와카슈 — 홍루
 
-> 홍루의 두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -161,9 +157,9 @@ Moneta 2: [적중시] 파열 2 부여
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +1                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35% / 15%                                  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Black_Cloud                                      |
+| Przynależność             | 흑운회                                           |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -259,8 +255,6 @@ Moneta 3: [적중시] 마비 5 부여
 
 ### 000 콩콩이파 두목 — 홍루
 
-> 홍루의 세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -269,9 +263,9 @@ Moneta 3: [적중시] 마비 5 부여
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 질투                                             |
-| Przynależność             | Kong_Kong                                        |
+| Przynależność             | 콩콩이파                                         |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -376,8 +370,6 @@ Moneta 1: [재사용 앞면 적중 시] 대상의 [출혈]이 10 이상이면, �
 
 ### 00 남부 리우 협회 5과 — 홍루
 
-> 홍루의 네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -386,9 +378,9 @@ Moneta 1: [재사용 앞면 적중 시] 대상의 [출혈]이 10 이상이면, �
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom +1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Liu                                              |
+| Przynależność             | 리우 협회                                        |
 | Słowa kluczowe            | 화상                                             |
 | Data aktualizacji         | 20230406                                         |
 
@@ -484,8 +476,6 @@ Moneta 2: [적중시] 대상의 [화상] 횟수가 6 이상이면, 피해량의 
 
 ### 000 K사 3등급 적출직 직원 — 홍루
 
-> 홍루의 다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -494,9 +484,9 @@ Moneta 2: [적중시] 대상의 [화상] 횟수가 6 이상이면, 피해량의 
 | Szybkość (ulepszenia 1–4) | 1–5 / 2–5 / 2–6 / 2–6                            |
 | Poziom obrony             | poziom +5                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | K_Corp                                           |
+| Przynależność             | K사                                              |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230629                                         |
 
@@ -606,8 +596,6 @@ Moneta 2: [적중시] K사 앰플 만큼 파열 횟수 증가. (K사 앰플 x 5)
 
 ### 00 W사 2등급 정리 요원 — 홍루
 
-> 홍루의 여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -616,9 +604,9 @@ Moneta 2: [적중시] K사 앰플 만큼 파열 횟수 증가. (K사 앰플 x 5)
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                        |
+| Progi Przełamania (HP)    | 55% / 20%                                        |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | W_Corp                                           |
+| Przynależność             | W사                                              |
 | Słowa kluczowe            | 파열, 충전                                       |
 | Data aktualizacji         | 20230824                                         |
 
@@ -736,8 +724,6 @@ Moneta 3: [적중시] 다음 턴에 충전 역장 2를 얻음
 
 ### 00 갈고리 사무소 해결사 — 홍루
 
-> 홍루의 일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -746,9 +732,9 @@ Moneta 3: [적중시] 다음 턴에 충전 역장 2를 얻음
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −3                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | Hook_Office                                      |
+| Przynależność             | 갈고리 사무소                                    |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20231026                                         |
 
@@ -863,8 +849,6 @@ Moneta 4: [적중시] 출혈 2 부여
 
 ### 000 남부 디에치 협회 4과 — 홍루
 
-> 홍루의 여덟번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -873,9 +857,9 @@ Moneta 4: [적중시] 출혈 2 부여
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Dieci                                            |
+| Przynależność             | 디에치 협회                                      |
 | Słowa kluczowe            | 침잠                                             |
 | Data aktualizacji         | 20240125                                         |
 
@@ -992,8 +976,6 @@ Moneta 3: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 
 ### 000 20구 유로지비 — 홍루
 
-> 홍루의 아홉번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1002,9 +984,9 @@ Moneta 3: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Yurodivy                                         |
+| Przynależność             | 유로지비                                         |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20240613                                         |
 
@@ -1128,8 +1110,6 @@ Moneta 4: [적중시] 스킬 사용시 [진동] 횟수를 10 이상 소모했다
 
 ### 00 송곳니 사냥 사무소 해결사 — 홍루
 
-> 홍루의 열번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
@@ -1138,9 +1118,9 @@ Moneta 4: [적중시] 스킬 사용시 [진동] 횟수를 10 이상 소모했다
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | Fang_Hunt                                        |
+| Przynależność             | 송곳니 사냥 사무소                               |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20241017                                         |
 
@@ -1266,8 +1246,6 @@ Moneta 3: [적중시] 대상의 [파열]이 15 이상이거나, 대상의 현재
 
 ### 000 마침표 사무소 대표 — 홍루
 
-> 홍루의 열한번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1276,9 +1254,9 @@ Moneta 3: [적중시] 대상의 [파열]이 15 이상이거나, 대상의 현재
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 30%                                        |
+| Progi Przełamania (HP)    | 70% / 30%                                        |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | Full_Stop                                        |
+| Przynależność             | 마침표 사무소                                    |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20250109                                         |
 
@@ -1564,8 +1542,6 @@ Moneta 2: [적중시] [호흡] 1 얻음
 
 ### 000 R사 제 4무리 순록팀 — 홍루
 
-> 홍루의 열두번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1574,9 +1550,9 @@ Moneta 2: [적중시] [호흡] 1 얻음
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −1                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | R_Corp                                           |
+| Przynależność             | R사                                              |
 | Słowa kluczowe            | 충전, 침잠                                       |
 | Data aktualizacji         | 20250430                                         |
 
@@ -1746,8 +1722,6 @@ Moneta 1: [적중시] [침잠] 4 부여, [침잠] 횟수 4 증가
 
 ### 000 홍원 군주 — 홍루
 
-> 홍루의 열세번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -1756,9 +1730,9 @@ Moneta 1: [적중시] [침잠] 4 부여, [침잠] 횟수 4 증가
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom −2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 65% / 35%                                        |
+| Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | H_Corp, Family_Ga_Canceled                       |
+| Przynależność             | H사, 가씨 가문                                   |
 | Słowa kluczowe            | 파열, 호흡                                       |
 | Data aktualizacji         | 20250814                                         |
 
@@ -2023,8 +1997,6 @@ E.G.O 스킬 ‘오혈읍루 - 종’ 발동 시, 공격 종료시 사망 효과
 
 ### 000 거미집 약지 아비 — 홍루
 
-> 홍루의 열네번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2033,9 +2005,9 @@ E.G.O 스킬 ‘오혈읍루 - 종’ 발동 시, 공격 종료시 사망 효과
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 50%                                              |
+| Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | Ring_Finger_Physical, Ring_Finger, Spider_House  |
+| Przynależność             | 신체파, 약지, 거미집                             |
 | Słowa kluczowe            | 출혈, 충전                                       |
 | Data aktualizacji         | 20260402                                         |
 
@@ -2450,8 +2422,6 @@ Moneta 2: [적중시] [출혈] 2 부여
 
 ### 000 S사 추노꾼 — 홍루
 
-> 홍루의 열다섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2460,9 +2430,9 @@ Moneta 2: [적중시] [출혈] 2 부여
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Oszołomienia (HP)   | 55% / 20%                                        |
+| Progi Przełamania (HP)    | 55% / 20%                                        |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | S_Corp                                           |
+| Przynależność             | S사                                              |
 | Słowa kluczowe            | 출혈, 호흡                                       |
 | Data aktualizacji         | 20260611                                         |
 
@@ -2651,8 +2621,6 @@ Moneta 1: [파괴되지 않고 적중시] [출혈] 1 부여
 
 ### 000 동부 섕크 협회 3과 — 홍루
 
-> 홍루의 열여섯번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2661,9 +2629,9 @@ Moneta 1: [파괴되지 않고 적중시] [출혈] 1 부여
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
-| Progi Oszołomienia (HP)   | 70% / 40% / 20%                                  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Cinq                                             |
+| Przynależność             | 섕크 협회                                        |
 | Słowa kluczowe            | 호흡, 화상                                       |
 | Data aktualizacji         | 20260820                                         |
 
@@ -2870,8 +2838,6 @@ Moneta 3: [재사용 적중시] 이 코인 최종 피해량의 (대상의 [화�
 
 ### 000 오트쿠튀르:: 르누아르 3F 방송실 — 홍루
 
-> 홍루의 열일곱번째 인격
-
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
@@ -2880,9 +2846,9 @@ Moneta 3: [재사용 적중시] 이 코인 최종 피해량의 (대상의 [화�
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +4                                        |
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Oszołomienia (HP)   | 45%                                              |
+| Progi Przełamania (HP)    | 45%                                              |
 | Grzech wyróżniony         | 우울                                             |
-| Przynależność             | Le_Noir, Sisyphe                                 |
+| Przynależność             | 르누아르, 시지프                                 |
 | Słowa kluczowe            | 충전, 진동                                       |
 | Data aktualizacji         | 20261029                                         |
 
