@@ -2798,3 +2798,40 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** Czytanki v41 `LCB_Czytanki_PL_2026-12-05_v41.zip` (112 MD,
   `3 134 256` B, SHA-256 `2dcf2c2e…dc53`); v40 przeniesione do kosza.
 
+## E-116 · 2026-12-05 · Zwrotka Tłumacza LC_PL8 + K20 — patch v48, Czytanki v42
+
+- **Polecenie Właściciela:** „Na drive znajdziesz nowe tłumaczenie LC_PL8.zip
+  z poprawionym tłumaczeniem i nowymi tłumaczeniami. Tradycyjna procedura —
+  import, patch i czytanki.”
+- **LC_PL8:** `7 038 204` B, MD5 `fe903c39…ebf5` (zgodny z Dyskiem); te same
+  88 plików co `LC_PL7`, bez zmian poza liniami `PL:`. Różni się 16 plików:
+  sceny `identity-01, 03, 04, 05, 07, 10, 11, 12` i karty `02_tozsamosc_*_a`
+  tych Grzeszników. W repozytorium `zwrotki/tlumacz/LC_PL8/` tylko te pliki
+  (jak `LC_PL7.1`), w `REJESTR.json` po `LC_PL7.1` (`starszy_pakiet: true`).
+- **Treść:** 587 nowych przekładów — historie (386 linii) i karty (opis,
+  kwestie Tożsamości) 8 Tożsamości: P10107 Pierwszy oficer Pequoda Yi Sang,
+  P10306 Młodsza Siostra Środkowego Palca Don Quixote, P10406 Zastępca
+  kierownika LCCB Ryōshū, P10507 Młodszy Brat Środkowego Palca Meursault,
+  P10707 Harpunnik Pequoda Heathcliff, P11008 Dyrektor Sekcji 4 Stowarzyszenia
+  Cinq Sinclair, P11106 Sekcja 4 Stowarzyszenia Cinq Outis, P11207 Zastępca
+  kapitana Piratów Dwóch Haków Gregor. 2 zmiany: umiejętności Ryōshū z Sekcji
+  6 Seven 슬래시 Cięcie → **Slash**, 스워시 Zamaszyste cięcie → **Swash**
+  (spójnie z „Upper Slash”; pytanie Właściciela po E-115). Ostrzeżenie
+  importu (1) bez zmian względem LC_PL7: tytuł 11203 „Zastępca
+  kierownika\npierwszej klasy G Corp.” 43 > 40 znaków (dwie linie).
+- **Magazyn:** wpisy Tłumacza `37 617` → `38 221` (539 nowych, 65 tekstów AI
+  zastąpionych, 3 zmienione), AI `74 056` → `73 991`; K18 obejmuje teraz 359
+  adresów (2 przejął Tłumacz).
+- **K20 (AI):** Tłumacz odmienia w opisach Tożsamości „Ósma Tożsamość
+  Sinclaira”, „Siódma Tożsamość Gregora”; 34 opisy AI („N-ta Tożsamość
+  Gregor / Sinclair”) dostosowane (`paczki_ai/K20_odmiana_desc.tsv`,
+  `korekta_ai.py podmiany` → `zwrotki/ai/K20_odmiana_z_LC_PL8/`). Opisy nie
+  trafiają do Czytanek (E-115), tylko do gry.
+- **Kontrola:** `rebuild_store.py --check` OK, testy 117/117,
+  `check_repository` OK.
+- **Wydanie:** patch v48 (`LCB_PL_Polski_27030324_v48.zip`; `7 651 752` B,
+  SHA-256 `ea46122c…618d`, `131 360 / 193 512` = `67,88%`, Tłumacz `47 683`
+  = `24,64%`); Czytanki v42 `LCB_Czytanki_PL_2026-12-05_v42.zip` (112 MD,
+  `3 133 879` B, SHA-256 `9a2a5ff3…1269`; zmienione 17 plików: historie i pliki
+  ID 8 Grzeszników, spis). v47 i v41 przeniesione do kosza.
+

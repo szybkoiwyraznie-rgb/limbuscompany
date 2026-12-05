@@ -725,30 +725,30 @@ Jeżeli ten sojusznik jest Fikserem Stowarzyszenia Cinq, zadaje +10% obrażeń P
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Now, accept the duel. Or flee like the dirty coward you are.
-- **Poranne powitanie:** I hope you had a pleasant night. I must apologize for my curt greeting. I have business to attend to.
-- **Popołudniowe powitanie:** Aha, so you plan to dine here. This place is well known for its simple, quick, yet high-quality à la carte meals. Now, if you will excuse me, I must take my leave.
-- **Wieczorne powitanie:** Turning in for the night, I see. Rest well.
-- **Rozmowa 1:** I wouldn't call this a patrol... no. The alleys are rife with those who seek us to duel in their stead. I am simply in search of potential clients.
-- **Rozmowa 2:** In combat, every move is critical indeed... But I am of the opinion that there is one move that holds paramount importance. A single clash, a determined thrust to impale my opponent.
-- **Rozmowa 3:** Fighting multiple enemies at once is antithetical to the way we duel, yes. But if they were to be corralled into a narrow alleyway, I am rather confident that I should have no trouble making short work of them.
-- **Rozmowa po synchronizacji 1:** One cannot twirl their sword through every battle. Sometimes we face foes that prefer close-quarters combat, so close that our blades become unwieldy. I would need to keep a trick up my sleeve in case of such instances.
-- **Rozmowa po synchronizacji 2:** A duelist's greatest opportunity is when the opponent attempts a furious charge. I can redirect that very force against them without spending much of my own energy.
-- **Bezczynność:** I will take my leave, if you have no further business to discuss.
-- **Synchronizacja:** Yes, it is an honor to be acknowledged by you. I will not disappoint.
-- **Wybór do składu:** I'm always ready.
-- **Wejście na etap:** Step forth, my opponent!
-- **Wybór w walce:** ... I'm a bit preoccupied at the moment.
-- **Rozpoczęcie ataku:** A perfect distance.
-- **Przełamanie wroga:** Hmph, predictable.
+- **Pozyskanie Tożsamości:** Przyjmij wyzwanie. Albo uciekaj w niesławie.
+- **Poranne powitanie:** Czy noc minęła panu spokojnie? Wybaczy pan krótkie powitanie. Zaraz mam kolejne zajęcia.
+- **Popołudniowe powitanie:** Aha, zamierza pan zjeść obiad tutaj. Proste i szybkie, ale wykwintne jednodaniowe posiłki mają swój urok. W takim razie pozwolę sobie już wstać.
+- **Wieczorne powitanie:** Udaje się pan na spoczynek. Proszę dobrze wypocząć.
+- **Rozmowa 1:** Patrol… to nie jest. W zaułkach zawsze znajdą się chętni na pojedynek w zastępstwie, więc po prostu krążę w celach handlowych.
+- **Rozmowa 2:** W walce każdy ruch ma znaczenie… ale ja uważam, że najważniejsze jest jedno starcie. To jedno, w które wkłada się szczere postanowienie, by przebić przeciwnika na wylot.
+- **Rozmowa 3:** Walka z wieloma przeciwnikami naraz jest wprawdzie daleka od naszego stylu. Ale jeśli będą nadciągać gęsiego wąskim zaułkiem, poradzę sobie z każdą ich liczbą.
+- **Rozmowa po synchronizacji 1:** Sztuka nie polega wyłącznie na władaniu mieczem. Często przychodzi walczyć z wrogiem tak bliskim, że długie ostrze tylko zawadza. Na taką okazję trzeba mieć w zanadrzu choć jedną tajną technikę.
+- **Rozmowa po synchronizacji 2:** Gdy wróg rzuca się na mnie rozjuszony, to jest właśnie największa szansa. Mogę bowiem obrócić jego własną siłę przeciw niemu. I to bez żadnego wysiłku.
+- **Bezczynność:** Jeśli nie ma pan szczególnej sprawy… oddalę się na chwilę.
+- **Synchronizacja:** Jeśli zechce mnie pan docenić, będzie to dla mnie zaszczyt. Nadal postaram się pana nie rozczarować.
+- **Wybór do składu:** Zawsze w gotowości.
+- **Wejście na etap:** Gdzie jest mój przeciwnik?!
+- **Wybór w walce:** … Teraz jestem zajęta.
+- **Rozpoczęcie ataku:** Idealny dystans.
+- **Przełamanie wroga:** Hmf, przewidywalne.
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** Ah, my victory.
-- **Własna śmierć:** Gah... what... a shame...
-- **Udana próba:** Hm, that was rather straightforward.
-- **Nieudana próba:** ... I wasn't expecting to duel something like this...
-- **Zwycięstwo:** A fair duel. All fell silent before this blade.
-- **Zwycięstwo EX CLEAR:** I can say with certainty that a painting of this duel would become nothing short of a masterpiece.
-- **Porażka:** I suppose a proper duelist must accept when she is... beaten.
+- **Pokonanie wroga:** Oto moje zwycięstwo.
+- **Własna śmierć:** Khh… Cóż za… hańba…
+- **Udana próba:** Hm, nie był to trudny fortel.
+- **Nieudana próba:** … Takiego pojedynku nie przewidziałam…
+- **Zwycięstwo:** Czysty pojedynek. Wszyscy zamilkli wobec tego miecza.
+- **Zwycięstwo EX CLEAR:** Gdyby uwiecznić ten pojedynek na płótnie, z pewnością powstałoby arcydzieło.
+- **Porażka:** Przyjęcie wyniku z godnością to także etykieta pojedynkującego się… prawda?
 
 ### 000 Lobotomy E.G.O:: Zaczarowana Kula — Outis
 

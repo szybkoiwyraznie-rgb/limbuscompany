@@ -191,62 +191,62 @@ Będzie się tego trzymać do końca, byle znaleźć lepszą drogę.
 
 ## Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq: historia Sinclaira
 
-The training hall was bustling with noise.
-Sounds of training swords clashing against one another, loud noises from Association members' busy footwork scraping against the wooden floor.
-**Sinclair** (*Dyrektor Sekcji 4 Stowarzyszenia Cinq*): Right, this is going to be our third engagement...
-**Odważny pracownik Stowarzyszenia** (*Sekcja 4 Stowarzyszenia Cinq*): Yessir!
-The child was a part of that noise.
-... Well, to be more precise, the child's timid voice was presently getting buried in the noise.
-**Sinclair:** You should try going on the offensive first...
-The child drew his sword, looking somewhat hesitant.
-One may see a meek and nervous child with not a speck of talent in the art of dueling, going by the way he carried himself...
-**Odważny pracownik Stowarzyszenia:** Gulp...
-... but for whatever reason, the opposing Association member appeared extremely tense, as though he was facing off against an overwhelming foe.
-**Sinclair:** On the third engagement, it's important to... ah, parry and redirect your opponent's straightforward momentum to the side...
-**Odważny pracownik Stowarzyszenia:** Yes, Director...!
-The child, with his trembling and nervous voice, was teaching swordplay to the Association member. A confusing sight, indeed.
-Even more confusing was that, somehow, the child was the Director of Cinq Association Section 4.
-**Sinclair:** Next, with this attack...
-**Odważny pracownik Stowarzyszenia:** Oh.
-Woosh.
-The child's blade moved faster than the speed of thought, pierced through the defenses, and narrowly missed the opponent's jaw.
-**Sinclair:** O-oh?! I'm so sorry. I-I was trying to show you how to smoothly connect that parry into an attack...
-**Odważny pracownik Stowarzyszenia:** Haah... Haah... I-I'm okay.
-**Odważny pracownik Stowarzyszenia:** So this is... the Director's famed...
-**Sinclair:** No, this... this isn't anything impressive. 'Moving like the blade guides me'... just means that I don't have control over my own blade.
-Unlike the spectators' impressed hollers, the child appears rather dejected.
-It was as though the child descends into a world of his own where there is naught else but himself and the blade—a manifestation of an extremely intense level of focus. With his particular techniques, perfected in that focused state, the child rose through the ranks to become the Director of the Cinq Association Section 4. But...
-... the child felt as though his achievements weren't his own. That he didn't get this far purely with his skills with the blade. This position was a burden to him, and the child thought himself undeserving of such a responsibility.
-**Sinclair:** ... Agh!
-As the child mused quietly to himself after regaining a bit of distance from his sparring opponent, a gauntlet flew out of nowhere and struck the child.
-... To throw the gauntlet as a member of the Cinq Association... is to challenge someone to a duel.
-Of course, these challenges happened among the members of the Cinq Association as well.
-**Chłodny pracownik Stowarzyszenia** (*Sekcja 4 Stowarzyszenia Cinq*): Sorry 'bout that, Director.
-**Chłodny pracownik Stowarzyszenia:** Somebody put out a Duel contract against you, so...
-**Sinclair:** ... I see.
-One of the main functions of the Cinq Association is to duel in the client's stead. To be hired as a champion in a duel against an individual of the client's choosing. Of course, their goal is to carry out the terms of the contract as stipulated.
-Contracts against other members of the Cinq Association happened more often than one might think.
-It was common for members of the Cinq Association to make enemies in the City, after all.
-And these contracts happened quite often against the Director of Section 4, considering that he was known for his rather timid disposition.
-**Sinclair:** ... And the rules are?
-**Chłodny pracownik Stowarzyszenia:** I tried my best to talk 'em out of it, but... haah, my client really has it out for you, Director.
-**Chłodny pracownik Stowarzyszenia:** My client requested a Level 3 Duel, trial by combat. ... A duel to the death.
-**Sinclair:** Fine, I accept...
-The child sighed.
-It was almost a shuddering sigh. The Association member who threw the gauntlet noticed it too—he grinned.
-But... the child's sigh did not indicate fear.
-**Sinclair:** You're... a new transfer to Section 4, aren't you?
-**Chłodny pracownik Stowarzyszenia:** ... Yes, I am.
-**Sinclair:** I guess you didn't hear what happened last time...
-Several voices echo through the training hall. 'Oh, that poor man.' 'That's a shame.'
-**Sinclair:** But... it would be a shame to withdraw a thrown gauntlet.
-**Sinclair:** Es-tu prêt? (Ready?)
-**Chłodny pracownik Stowarzyszenia:** A-Allez!
-The room's atmosphere, everyone's attitude... everything was telling him that something was seriously wrong. But it was too late.
-His grand plan of taking the massive sum of the contract fee, his plan of taking over the tragically vacated office of the Director...
-**Sinclair:** Focus... on the tip of my blade...
-**Chłodny pracownik Stowarzyszenia:** ...!
-... scattered to nothingness as the child's blade swiftly yet brutally penetrated his skull.
+Na sali treningowej panował rozgardiasz.
+Zewsząd rozlegał się szczęk ćwiczebnych mieczy i dudnienie kroków, które gorączkowo szurały i tupały po parkiecie.
+**Sinclair** (*Dyrektor Sekcji 4 Stowarzyszenia Cinq*): No więc… akcja numer trzy…
+**Odważny pracownik Stowarzyszenia** (*Sekcja 4 Stowarzyszenia Cinq*): Tak jest!
+Sinclair bez trudu wtapiał się w ten zgiełk.
+A ściślej mówiąc, jego cichutki głos po prostu w nim tonął.
+**Sinclair:** Zacznijmy od tego, że ja się bronię…
+Z niepewną miną wysunął miecz.
+Ktoś mógłby wziąć go za nieśmiałego chłopaka bez krzty talentu do pojedynków, ale…
+**Odważny pracownik Stowarzyszenia:** Glup…
+Nie wiedzieć czemu, stojący naprzeciw członek Stowarzyszenia był wyraźnie spięty, jakby miał przed sobą potężnego przeciwnika.
+**Sinclair:** W akcji numer trzy najważniejsze jest… ugh, zepchnąć na bok impet przeciwnika, który atakuje po prostej…
+**Odważny pracownik Stowarzyszenia:** Tak jest, panie dyrektorze…!
+A już naprawdę zdumiewało, że tym niepewnym, drżącym głosem uczył on szermierki podwładnego.
+Do tego nosił tytuł dyrektora Sekcji 4 Stowarzyszenia Cinq, który zdawał się do niego zupełnie nie pasować.
+**Sinclair:** To teraz ja atakuję…
+**Odważny pracownik Stowarzyszenia:** O.
+Świst.
+Zanim tamten zdążył pomyśleć, miecz Sinclaira przemknął o włos od jego podbródka.
+**Sinclair:** O, oj?! Przepraszam. Ch-chciałem tylko pokazać, jak po sparowaniu ataku płynnie przejść do własnego…
+**Odważny pracownik Stowarzyszenia:** Hhh… hhh… N-nic mi nie jest.
+**Odważny pracownik Stowarzyszenia:** Więc to jest ta słynna… technika pana dyrektora…
+**Sinclair:** Nie… To nic wielkiego… Jeśli ktoś porusza się, jakby opętał go miecz, to w gruncie rzeczy znaczy, że to miecz nim kieruje, a nie on mieczem.
+Wokół wybuchają okrzyki podziwu, a Sinclair wciąż ma markotną minę.
+To dzięki tym atakom, w których skupiał się do granic możliwości, jakby na świecie istnieli tylko on i miecz, zdołał objąć stanowisko dyrektora Sekcji 4, ale…
+Myśl, że nic z tego nie było owocem jego własnego wysiłku, sprawiała, że to stanowisko ciążyło mu i wydawało się nie dla niego.
+**Sinclair:** … Ach!
+Gdy odsunął się od partnera ćwiczeń, żeby zebrać myśli, nagle coś w niego uderzyło. Rzucona rękawica.
+… W Cinq rzucenie rękawicy to oficjalne wyzwanie na pojedynek.
+I rzecz jasna, takie wyzwania zdarzają się także wewnątrz Cinq.
+**Chłodny pracownik Stowarzyszenia** (*Sekcja 4 Stowarzyszenia Cinq*): Przykro mi, panie dyrektorze.
+**Chłodny pracownik Stowarzyszenia:** Wpłynęło zlecenie na pojedynek z panem…
+**Sinclair:** … Rozumiem.
+Główną działalnością Stowarzyszenia Cinq są pojedynki w zastępstwie. Wyzywają na pojedynek osobę wskazaną przez zleceniodawcę i doprowadzają do wyniku zgodnego z treścią zlecenia.
+A to, że wskazana osoba należy do samego Cinq, zdarza się częściej, niż mogłoby się wydawać.
+Ileż to ludzi w Mieście ucierpiało przez nich?
+Do tego krążą słuchy, że dyrektor Sekcji 4 Południa to słabeusz, więc takie rzeczy zdarzają się nie raz i nie dwa.
+**Sinclair:** … Zasady?
+**Chłodny pracownik Stowarzyszenia:** Długo próbowałem go przekonać, ale… ech, to wyjątkowo zawzięty człowiek.
+**Chłodny pracownik Stowarzyszenia:** Duel 3. stopnia, czyli sąd pojedynkowy… Innymi słowy, do śmierci jednej ze stron.
+**Sinclair:** Przyjmuję…
+Sinclair ciężko westchnął.
+W tym westchnieniu było lekkie drżenie i podwładny, który rzucił rękawicę, wyczuł to i uśmiechnął się pod nosem.
+Ale… Sinclair wcale nie westchnął ze strachu przed pojedynkiem.
+**Sinclair:** Pan… niedawno został przeniesiony do Sekcji 4, prawda?
+**Chłodny pracownik Stowarzyszenia:** … Owszem.
+**Sinclair:** Chyba nikt panu nie opowiedział, co się zdarzyło wcześniej…
+Ojej, szkoda go… Biedaczysko. Takie szepty rozchodzą się po sali.
+**Sinclair:** Ale wycofanie rzuconej rękawicy byłoby hańbą.
+**Sinclair:** Es-tu prêt? (Gotów?)
+**Chłodny pracownik Stowarzyszenia:** A-allez!
+Z atmosfery wokół wyczuł, że coś jest nie tak. Ale było już za późno.
+Wielki plan nowego, który chciał zgarnąć gigantyczne honorarium, a do tego zająć zwolnione stanowisko dyrektora…
+**Sinclair:** Patrzę… na czubek miecza…
+**Chłodny pracownik Stowarzyszenia:** …!
+Przepadł w jednej chwili razem z przebitą na wylot głową.
 
 ## Fikser Biura Jutrzenka: historia Sinclaira
 

@@ -851,30 +851,30 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Hooh... Tak, to ja. Zastępca kapitana Piratów Dwóch Haków. Co, chcesz autograf?
-- **Poranne powitanie:** Hej~ Dzień dobry. Oh, gadanie będzie musiało poczekać. No, chłopaki! Chcę raport! Jak idzą nasze 'boczne fuchy'~?
-- **Popołudniowe powitanie:** Lunch? Na statku? Lunch nie jest rzeczą w życiu żeglarza, przyjacielu. Po prostu jedz, kiedy zaczynasz czuć głód. Jeśli jednak ukradniesz z naszej spiżarni... To już jest proszenie się o przywiązanie do masztu.
-- **Wieczorne powitanie:** Robi się późno... I czuję przywołanie alkoholu z zewnątrz. Hook, ty nędzniku. Gdzie ty, do diabła, jesteś? Chętnie wyszedłbym na chwilę, ale mam zobowiązania.
-- **Rozmowa 1:** Perfuma Syreny nie jest tak zyskownym przedsięwzięciem. Trzeba rozgałęziać się jak kraken. Wywiady, olej Wieloryba, albo nawet ludzie!
-- **Rozmowa 2:** Co, wtykamy zbyt wiele gniazd szerszeni? Cóż, to po prostu życie pirata. ... Poza tym, mamy kogoś, kto na nas uważa.
-- **Rozmowa 3:** Hej, zaczekaj. Zaczekaj. Zakładnicy? Odrobinę chropawie nazywać ich tak, co? Po prostu mamy... bardzo ważnych gości w interesach. I po prostu popisujemy się trochę tym twardzielskim aktem.
-- **Rozmowa po synchronizacji 1:** Uh huh. Taa taa. To jest groźba. Chodź z nami, albo dam twej czaszce nową dziurę do oddychania. Nie, nie zamierzam strzelać. Pociski są drogie, wiesz. Zamiast tego... pozwól, że przedstawię ci mój hak właśnie tutaj.
-- **Rozmowa po synchronizacji 2:** Teraz po prostu idź naprzód i odpocznij w tamtym kontenerze transportowym, okej? Czekaj~ Cz cz! Czemu dygoczesz? Będziesz miał mnóstwo czasu na to, kiedy przytulnie umieścimy cię w tamtej chłodni. Nie marnuj teraz sił~
-- **Bezczynność:** Wzdycham~ Robienie takiej nudnej biurkowej roboty na portowcu... Sprawia, że tęsknię za dniami, gdy Hook i ja żeglowaliśmy wielkie Jeziora, grabiąc skarby, statki...
-- **Synchronizacja:** Chcesz współpracować? Hmm~ No, jasne. Myślę, że się nadajesz. No więc... działajmy.
-- **Wybór do składu:** Potrzebujesz Zastępcy kapitana?
-- **Wejście na etap:** Dobrze, zrobię to sam.
-- **Wybór w walce:** Jestem zajęta. Idź zanudzać jednego z moich podwładnych.
-- **Rozpoczęcie ataku:** Wywierć ci nową dziurę do oddychania.
-- **Przełamanie wroga:** Fruniesz jak podarta żagiel, co?
-- **Przełamanie:** Co...
-- **Pokonanie wroga:** Heh, to było nic.
-- **Własna śmierć:** N-nie mogę umrzeć tak... Ś-Środek będzie...
-- **Udana próba:** Heh, łatwiejsze niż podważanie skrzyni skarbów.
-- **Nieudana próba:** Co ja mówiłem? Nie jestem dobry w tego rodzaju rzeczach.
-- **Zwycięstwo:** Kolejny dzień, kolejne zyskowne interesy. Weźmy kilku z nich jako naszych gości.
-- **Zwycięstwo EX CLEAR:** No, zmieciśmy z nimi podłogę. To nie zostawia wiele dla naszych... 'interesów'. Hm, sprawdźmy ich portfele i zobaczmy, co mają.
-- **Porażka:** Haah... Mam wasze twarze i imiona... Kiedy Siostra tu przybędzie, jesteście skończeni. Wszyscy.
+- **Pozyskanie Tożsamości:** Puuh… No, jestem Gregor, zastępca kapitana Piratów Dwóch Haków. Może dać autograf?
+- **Poranne powitanie:** O~ Dzień dobry. A, pogadamy trochę później. Ej~ Melduj no który, jak tam dziś idą boczne interesy~
+- **Popołudniowe powitanie:** Na statku nikt sobie spokojnie obiadków nie szykuje. Jak zgłodniejesz, to jest pora na jedzenie i tyle. Oczywiście kto bez pozwolenia grzebie w spiżarni, ląduje przywiązany do masztu.
+- **Wieczorne powitanie:** Noc już, chętnie bym wyskoczył na kielicha… Ale ten Hook jak nie wracał, tak nie wraca, tsk. Nawet jakbym chciał się urwać, to nie mogę.
+- **Rozmowa 1:** Na perfumach z syren kokosów nie ma. Kasa przychodzi dopiero, jak się sięga po wszystko po trochu. Informacje, tran wielorybi… ludzie!
+- **Rozmowa 2:** Że wszędzie węszymy i rozrabiamy? No, piraci, to chyba normalne, nie? … My mamy też solidne plecy.
+- **Rozmowa 3:** Oj, chwila, chwila. Zakładnicy? Ostre słowo~ My tylko gościmy ważnych dla naszego interesu klientów. Tyle że trochę twardą ręką.
+- **Rozmowa po synchronizacji 1:** A, no tak, tak. To jest groźba. Jak teraz z nami nie pójdziesz, będziesz miał w łbie dziurę na przewiew, mówię ci. Nie, nie, kule są drogie, więc zrobię ją tym hakiem.
+- **Rozmowa po synchronizacji 2:** Tylko na chwilkę do kontenera, na chwilkę~ Sss! Czego już się tak trzęsiesz? W środku i tak będziesz się trząsł z zimna, nie trać sił zawczasu~
+- **Bezczynność:** Fiuu~ Jak tak sterczę na statku portowym przy jakiejś pierdółkowej robocie, to aż tęsknię za czasami, kiedy z Hookiem łupiliśmy statki na jeziorze…
+- **Synchronizacja:** Chcesz wejść w spółkę? Hm~ No, czemu nie. Ty też chyba masz odpowiedni gabaryt. To co, do roboty.
+- **Wybór do składu:** Potrzebny zastępca kapitana?
+- **Wejście na etap:** Sam się tym zajmę.
+- **Wybór w walce:** Zajęty jestem, gadaj z chłopakami.
+- **Rozpoczęcie ataku:** Zrobię ci dziurę na przewiew.
+- **Przełamanie wroga:** Łopocze jak podarty żagiel.
+- **Przełamanie:** Co…
+- **Pokonanie wroga:** Heh, nic wielkiego.
+- **Własna śmierć:** Ja… nie mogę… zginąć… Środkowy… Palec…
+- **Udana próba:** Hmf, otwarcie skrzyni ze skarbem byłoby trudniejsze.
+- **Nieudana próba:** Ostrzegałem, że takie rzeczy mi nie wychodzą.
+- **Zwycięstwo:** Udany interes. Paru weźmiemy na gości.
+- **Zwycięstwo EX CLEAR:** Wszystkich wykosiłem… Mniej z tego kasy. Hm, zajrzyjmy im do portfeli?
+- **Porażka:** Ha… Wszystko zapamiętałem. Twarze, imiona… Jak wkroczy Starsza Siostra, będzie po was.
 
 ### 00 Wicedowódca Klanu Kurokumo — Gregor
 

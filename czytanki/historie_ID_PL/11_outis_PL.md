@@ -108,53 +108,53 @@ Na tym Outis skończyła i zerwała się z miejsca.
 
 ## Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis
 
-**Outis** (*Sekcja 4 Stowarzyszenia Cinq*): ... I see. So you have already conducted an interview with the members of Section 5.
-**Prowadzący wywiad** (*???*): Yeah... Their Director was... well, she certainly was a character.
-**Outis:** Cinq South Section 5 Director... Don Quixote, was it? I have heard many tales about her, yes.
-As the child slowly strolled through an alleyway, a woman with a small notepad followed closely behind her.
-**Prowadzący wywiad:** She also brought me on a 30-minute-long stroll through the alleyways, actually. Like we're doing now.
-**Outis:** Oh, my apologies. Perhaps this interview would have been better conducted at a proper reception room...
-**Prowadzący wywiad:** No, no... I got pretty much everything I wanted to know about the Cinq Association from you.
-The interviewer smiled, flipping through her notepad.
-Unlike in her previous interview, her notepad was filled to the brim with information.
-**Outis:** I thank you for your understanding.
-**Outis:** I am certain that you have already been informed... but this is a part of our work process. Please do understand.
-**Prowadzący wywiad:** Yes, of course.
-In the corner margins of her notepad, the interviewer scribbled the following: 'Interviewee is somewhat unfriendly'.
-Of course, the child didn't see that.
-**Outis:** Well... If I were to speak my mind, I don't believe that either directors of Sections 4 and 5 are individuals fit for their respective positions.
-**Prowadzący wywiad:** Gasp...
-**Outis:** Wouldn't you agree...? Such flippant behavior ill befits the position of a leader.
-The child sighed, then looked at the interviewer. It was as though she was expecting an answer.
-**Prowadzący wywiad:** Ha ha ha... I... wouldn't know a thing about that.
-**Outis:** Hm, is that so.
-**Outis:** Well, whichever it may be... I have no complaints about their martial prowess.
-**Outis:** When the Director of our Section 4 wields his blade, for example... It inspires a certain chilling awe in people.
-**Prowadzący wywiad:** Ohh... Yeah, I've heard the stories. He moves as though in a trance, guided by the blade itself right into the opponent's weakness...
-**Outis:** That is no exaggeration, indeed. The 'stories' are true.
-**Outis:** His technique is... well, it's not an easily replicated technique. If it could even be replicated, that is.
-The interviewer nodded along, jotting things down on her notepad as the child lectured.
-**Outis:** However... I, Outis, can confidently say that my very own skills do not fall behind the Director's.
-**Outis:** Once this is over, I plan to return to the training hall for a spar. Unless you have prior engagements...
-**Outis:** ... would you like to watch me duel?
-**Prowadzący wywiad:** Oh! Of course. Wouldn't miss it for the world.
-The child laughed gently and fixed her hat. She liked that answer.
-**Outis:** Very well. Then let us hurry.
-The child began walking a little faster as though the thought raised her spirits.
-**Prowadzący wywiad:** (... She seems very proud of her own skills. ... Maybe too proud.)
-Of course, the child didn't see the interviewer write that down either.
-Not that the child needed to see it, that is. And the interviewer would soon see why.
-**Prowadzący wywiad:** Right... she said the most important thing in a duel is to properly manage the distance between oneself and the opponent...
-The interviewer whispered to herself, observing the child...
-When the opponent finally had the chance to press the offensive, the child was already out of their reach.
-And when the opponent's defense cracked, even for a split second, the child quickly bridged the gap to exploit the opening. Then, she rapidly retreated to the exact position as before.
-The child's distancing was precise, exact. It was almost as though she was measuring her every step with a ruler.
-**Prowadzący wywiad:** She's doing all that... with a hat on, too...
-The interviewer gulped, and looked down at her notepad.
-And...
-... she quickly crossed out her earlier comment about the child's pride.
-She had to, of course.
-It was no mere boast. She was certainly skilled enough to back up her own claims.
+**Outis** (*Sekcja 4 Stowarzyszenia Cinq*): Rozumiem. Była już pani na wywiadzie w Sekcji 5.
+**Prowadzący wywiad** (*???*): Tak… Bardzo energiczna osoba.
+**Outis:** Dyrektor Sekcji 5 Południa… Don Quixote, jeśli się nie mylę. Słyszałam o niej niejedno.
+Outis i osoba z niewielkim notesem w ręku rozmawiały, idąc powoli zaułkiem.
+**Prowadzący wywiad:** Wtedy też… ponad pół godziny chodziłyśmy tylko po zaułkach.
+**Outis:** Ach, czy to było nietaktowne? Może należało przeprowadzić rozmowę w porządnym salonie…
+**Prowadzący wywiad:** Nie… W każdym razie na prawie wszystkie moje pytania o Stowarzyszenie Cinq dostałam odpowiedź.
+Idąca z tyłu kobieta przewracała kartki notesu z lekkim uśmiechem.
+Były zapisane gęsto, w niczym nie przypominały tych kilku marnych linijek z poprzedniego wywiadu.
+**Outis:** Dziękuję za wyrozumiałość.
+**Outis:** Zapewne już pani o tym słyszała… ale to część naszych obowiązków, więc proszę o wybaczenie.
+**Prowadzący wywiad:** Tak, tak.
+Odpowiadając, dziennikarka dopisała na marginesie notesu coś w rodzaju: ‘Chyba bardzo sztywna.’
+Choć Outis nie miała jak się o tym dowiedzieć.
+**Outis:** Cóż… Szczerze mówiąc, uważam, że i tamta dyrektor, i nasz dyrektor Sekcji 4 to ludzie, którzy na swoje stanowiska nie bardzo się nadają.
+**Prowadzący wywiad:** Och…
+**Outis:** Nie sądzi pani, że brakuje im powagi? Żeby ktoś, kto stoi na czele oddziału, tak się zachowywał…
+Outis lekko westchnęła i spojrzała na dziennikarkę, jakby czekała na jej zdanie.
+**Prowadzący wywiad:** Ha, ha… Ja się na takich rzeczach nie znam.
+**Outis:** Hm, doprawdy.
+**Outis:** Cóż… Nie znaczy to jednak, że mam zastrzeżenia do ich umiejętności.
+**Outis:** Choćby nasz dyrektor Sekcji 4… Gdy z mieczem w dłoni staje do pojedynku, aż ciarki przechodzą.
+**Prowadzący wywiad:** Ach… Słyszałam. Podobno, jakby w transie, wdziera się w obronę przeciwnika i przebija go na wylot…
+**Outis:** To szczera prawda, bez cienia przesady. Dosłownie tak to wygląda.
+**Outis:** Taki styl walki niełatwo byłoby skopiować, nawet gdyby ktoś próbował.
+Dziennikarka kiwała głową, skrzętnie notując jej słowa.
+**Outis:** Niemniej… ja, Outis, śmiem twierdzić, że moje umiejętności w niczym im nie ustępują.
+**Outis:** Później… jeśli w zaułku nic szczególnego się nie wydarzy, mam w planach sparing na sali treningowej.
+**Outis:** Czy zechciałaby go pani uwzględnić w swoim reportażu?
+**Prowadzący wywiad:** Och! Bardzo chętnie, jeśli można.
+Outis z zadowoleniem zaśmiała się cicho i poprawiła kapelusz.
+**Outis:** Doskonale. W takim razie pospieszmy się.
+Nagle w wyraźnie lepszym humorze, ruszyła zaułkiem lżejszym krokiem.
+**Prowadzący wywiad:** (… Chyba też bardzo dumna z siebie.)
+Nie wiedząc, co tym razem zanotowała dziennikarka.
+Wkrótce jednak dało się zrozumieć, czemu nie musiała się takimi notatkami przejmować.
+**Prowadzący wywiad:** Przecież na wywiadzie mówiła, że ‘najważniejsze to wyczucie dystansu do przeciwnika…’
+Kobieta z notesem mruczała to niemal szeptem, przyglądając się Outis.
+Gdy przeciwnik mógł się już wedrzeć w jej obronę, ona o oddech wcześniej była już poza zasięgiem.
+A gdy tylko dostrzegła u niego choćby cień zachwiania, błyskawicznie atakowała i znów odtwarzała ten sam dystans co przed chwilą.
+Jakby odmierzała go linijką, przez cały czas walki dystans ani na moment się nie zmieniał.
+**Prowadzący wywiad:** I to tak… że nawet kapelusz jej nie spadł.
+Dziennikarka przełknęła ślinę i spuściła wzrok na swój notes.
+A potem…
+Szast-prast, przekreśliła uwagę o dumie, którą zapisała chwilę wcześniej.
+Nic dziwnego.
+Bo nie była to żadna przechwałka, tylko po prostu stwierdzenie faktu.
 
 ## Lobotomy E.G.O::Zaczarowana Kula: historia Outis — Lobotomy E.G.O:: Zaczarowana Kula
 

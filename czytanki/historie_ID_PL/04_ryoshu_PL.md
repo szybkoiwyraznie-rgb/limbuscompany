@@ -118,53 +118,53 @@ Cholera. A przez ten czas przechodzą mi koło nosa dzieła, które mogłabym ob
 
 ## Zastępca kierownika LCCB: historia Ryōshū
 
-**Instruktor** (*LCCB*): Dear new employees! Everyone, I know that everyone's gotta be tired of hearing this, but...
-**Instruktor:** ... please stay focused during these loyalty training classes! The purpose of this class is to enhance your psychological readiness for battle.
-**Ryōshū** (*Zastępca kierownika LCCB*): ……
-Click. Clack.
-The table vibrated ever-so-slightly as the child shook her leg impatiently. Her trousers kept making that annoying, brushing noise.
-What accompanied that was the sound of restless, irritated click-clacking of her ballpoint pen.
-**Instruktor:** I understand it can be a bit tiring, a bit boring... but let's try reading it out loud.
-**Instruktor:** Open page 3 of the new hire training guide.
-**Nowi pracownicy** (*LCCB*): ... This is a reminder to all LCCB employees. We, the Before Team, are assigned the paramount task of clearing the path before anyone else does. Every bloodied step, every flesh given becomes...
-**Ryōshū:** W.O.T.
-The child muttered with a sigh. She was clearly miffed about this waste of time.
-It wasn't loud enough for the instructor to pick up, but it sure was loud enough for her colleagues to hear.
-**Ryōshū:** How much longer do I have to suffer this drivel? I went along with it once or twice... But it's really starting to get on my nerves.
-**Ishmael** (*Zastępca kierownika LCCB*): ... Excuse me. Can you pipe down a little?
-Another child sat beside this one. The expression of boredom was evident on her face as well, but she still went along with the lesson for some reason. It was an odd juxtaposition of dissatisfaction and compliance.
-**Ryōshū:** Did I say anything wrong? Sacrifice ourselves for everyone else? Be proud of it? What a load of bull. What's so fun about suffering in others' stead?
-**Ishmael:** Sure, I can agree with some of what you said, but... It's not like we work for fun. Better to just go along with it.
-**Ryōshū:** I don't agree with anything you said. I work for fun.
-**Ishmael:** ... Yeah, okay. Good for you.
-The other child frowned and opened her mouth as though she wanted to add something... before sighing and turning away.
-**Ryōshū:** Hmph.
-**Instruktor:** Oh, and... while ammunition is a part of your standard issue gear, please refrain from using them unless absolutely necessary. You know how expensive they are.
-**Instruktor:** Remember: the more ammunition you save, the more extra pay you'll get.
-The child scoffed, but she knew that the other child had a point.
-She wouldn't be getting any 'interesting jobs' if she got fired.
-Instead of continuing to sigh and complain, the child began chewing on her ballpoint pen. Hopefully, that would make this waste of time go just a little faster.
-She kept waiting and waiting for a smoke break to arrive... She craved that thick, eye-watering puff of smoke.
-So here she was.
-Leaving a trail of voluminous, eye-watering smoke in her wake.
-Smoke from the cigarette in her mouth? Sure.
-**Ryōshū:** ……
-But there also was a trail of smoke coming from the shotgun in the child's hands.
-**Ryōshū:** Hmph. So here we are.
-**Ryōshū:** W.O.W.W.I.E.
-**Ryōshū:** Waiting overlong was worth it eventually.
-There was no other sound than the metallic ch-chak of the firearm, the light sound of plastic shell casing hitting the floor...
-... and the sound of her military boots clacking against the ground.
-There was nothing else here. No new recruits, no teammates... No one.
+**Instruktor** (*LCCB*): Proszę państwa, nowi pracownicy. Powtarzam to już któryś raz, ale…
+**Instruktor:** Celem tego szkolenia jest wzmocnienie gotowości psychicznej do walki, więc bardzo proszę o współpracę.
+**Ryōshū** (*Zastępca kierownika LCCB*): …
+Klik. Klik.
+Ledwie wyczuwalne drżenie, bo Ryōshū machała nerwowo nogą, i szelest nogawek.
+A w bezładnym klikaniu długopisu aż kipiało od nudy i irytacji.
+**Instruktor:** Wiem, że jest trochę sennie i nudno… ale przeczytajmy to na głos.
+**Instruktor:** Podręcznik szkoleniowy, strona trzecia, pierwszy akapit.
+**Nowi pracownicy** (*LCCB*): … Przypominamy wszystkim pracownikom LCCB: my, zespół Before, mamy ważne zadanie torowania drogi w imieniu wszystkich. Wy…
+**Ryōshū:** S. C.
+Powiedziała to z ciężkim westchnieniem. Najwyraźniej nie w smak jej było takie wyrzucanie czasu w błoto.
+Nie dało się tego usłyszeć z przodu sali, ale koledzy z sąsiednich miejsc z pewnością słyszeli to aż za dobrze.
+**Ryōshū:** Jak długo jeszcze mam słuchać tych bzdur. Raz czy dwa można to wytrzymać, ale teraz już mi uszami wychodzi.
+**Ishmael** (*Zastępca kierownika LCCB*): … Słuchaj. Możesz być trochę ciszej?
+Obok niej siedziała jeszcze jedna dziewczyna. Też wyglądała na śmiertelnie znudzoną, ale choć się dąsała, powtarzała grzecznie wszystko, co kazano z przodu, i ta dziwna sumienność od razu rzucała się w oczy.
+**Ryōshū:** Powiedziałam coś nie tak? Poświęcać się za wszystkich i jeszcze być z tego dumnym. Co niby takiego zabawnego w tym, że cię popychają inni?
+**Ishmael:** Częściowo się zgodzę, ale… No, nie po to się tu zatrudniłyśmy, żeby było zabawnie. Lepiej siedzieć cicho i robić, co każą.
+**Ryōshū:** Ja się nie zgadzam nawet częściowo. Ja pracuję dla zabawy.
+**Ishmael:** … Aha. No to baw się dobrze. Tak.
+Dziewczyna obok, najwyraźniej oniemiała, zmarszczyła brwi, otworzyła i zamknęła usta, a potem westchnęła i odwróciła głowę.
+**Ryōshū:** Hmf.
+**Instruktor:** A, i jeszcze… Amunicję dostajecie, ale że jest droga, lepiej ją jak najbardziej oszczędzać.
+**Instruktor:** I nie zapominajcie, że to, co zaoszczędzicie, wlicza się do dodatku.
+Ryōshū parsknęła pogardliwie, ale dobrze wiedziała, że w tym, co usłyszała od sąsiadki, było trochę racji.
+Żeby dostawać “zabawną robotę”, tak czy inaczej musiała się tu utrzymać i nie wylecieć z pracy.
+Wsadziła do ust wydany jej długopis, żeby nie wyrwało się z nich westchnienie ani narzekanie, i gryząc go z chrzęstem, czekała, aż ten czas jak najszybciej minie.
+Czekając na chwilę, gdy będzie mogła zapalić i wypuścić gęsty, gryzący dym…
+A teraz.
+Szła, zostawiając za sobą kłęby gryzącego dymu.
+Oczywiście był to dym z papierosa w jej ustach, ale…
+**Ryōshū:** …
+Zarazem był to też dym prochowy, który sączył się z lufy strzelby w jej rękach.
+**Ryōshū:** Hmf. No i jednak tak to się skończyło.
+**Ryōshū:** C. C. W.
+**Ryōshū:** Czekałam, czekałam… i wreszcie dali mi coś zabawnego.
+Zgrzyt metalu o metal i lekki stuk plastikowej łuski spadającej na ziemię.
+I stukanie jej wojskowych butów.
+Poza tym nie zostało już nic. Ani nowych pracowników, ani jej kolegów…
 **Cherlawy pirat** (*Piraci Dwóch Haków*): …!
-And now, no enemies.
-The child gleefully took a hit from her cigarette. What an entertaining predicament. Some things were taken from her, yet... she'd also taken from them.
-**Ryōshū:** Weaklings... All of them so-called superiors.
-**Ryōshū:** Was that all they could manage with such a weapon? This great communicator?
-**Ryōshū:** To be fair, it's running low on ammo... But it's decently useful as a blunt weapon.
-**Ryōshū:** So we had to find some coordinates, huh... Bet they'll greet me with open arms if I return with the mission objective and body bags of my former superiors.
-**Ryōshū:** Now they'll give me more interesting jobs in the future for sure... heh.
-The child grinned. All's well that ends well. She spat out the butt of the cigarette and made her way deeper into the building.
+Ani życia tego, kto jeszcze przed chwilą oddychał.
+Coś zabrała ona, coś zabrano jej, a Ryōshū z zadowoloną miną zaciągnęła się papierosem.
+**Ryōshū:** Słabsi, niż myślałam… ci cali starsi koledzy.
+**Ryōshū:** Mieli takie wspaniałe i zabawne narzędzie do rozmowy, a tak marnie się nim porozumiewali…
+**Ryōshū:** No, nabojów chyba zostało niewiele, więc trzeba będzie na zmianę po prostu nią przywalić.
+**Ryōshū:** Celem było znalezienie jakichś współrzędnych… Jak im zaniosę je razem z workami na zwłoki tych byłych starszych kolegów, to pewnie nieźle mnie potraktują.
+**Ryōshū:** Odtąd… będą mnie przydzielać tylko do zabawnej roboty, nie? Hm.
+Uśmiechnęła się szeroko, jakby wszystko poszło po jej myśli, wypluła dopalony niedopałek i ruszyła dalej w głąb budynku.
 
 ## Południowa Sekcja 4 Stowarzyszenia Liu: historia Ryōshū
 
@@ -548,7 +548,7 @@ Footsteps approach from behind her.
 **Ryōshū:** Need to let it rest and enjoy the luxury of taking in the results after the work is done.
 **Ryōshū:** Though, I guess one could argue that the process of creation isn't done until the machine has scrubbed it clean.
 **Yi Sang:** Harangue I will not on your perspective on art, yet I would prefer if you did not force viewership upon the unwilling.
-**Ryōshū:** Hmph.
+**Ryōshū:** Hmf.
 The child... instead of dropping the cigarette and snuffing it out, she sizzled its tip on the red button on a wall, pushing it inward.
 Then, a large machine that resembled a vacuum came down and siphoned up the haphazardly stacked hill of flesh.
 **Ryōshū:** I had high hopes you'd be someone who's artistically inclined when I saw you put lead behind the backs of your comrades, but... you've been S.A.D.

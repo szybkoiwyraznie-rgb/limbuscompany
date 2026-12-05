@@ -133,35 +133,35 @@ Szkoda, że od nawału roboty człowiek zaczyna to załatwiać bez żadnych emoc
 
 ## Harpunnik Pequoda: historia Heathcliffa
 
-The child held a dagger, sharp as a razor.
-His hands were trembling. Beads of sweat rolled down his forehead as he fixed his eyes upon the tip of the dagger.
-The child bit down on a thick piece of rope in his mouth. He brought the dagger close to his forearm. And cut.
-A pained weeping. A quiet wailing. Something in between. The rope could not contain such sounds from escaping the child's mouth. But his knife-arm continued to cut.
-The child began cutting faster. And faster.
-Flesh splitting with every gash hewn by the dagger. Lifting his tattooed flesh off his skin little by little.
-Because the brand of the Middle must be removed.
-Is there really no place in the City that could remove his tattoos? Of course there are.
-No matter how special the Middle's tattoos are compared to other augmentation tattoos, there has to be a solution somewhere in the City.
-But that wasn't how this child wanted to remove his tattoos.
-Regret for the choices he's made. Shame of his past. Brand of his alignment.
-There once was a woman whom he loved dearly. With her words she broke his heart. Wrath and jealousy drove him to wander until he somehow found his way into the Middle.
-But no matter how much time he spent as a part of the Middle... there was no going back like this.
-All of that... had to be removed by his own hands. And that's the only way he could be free from them. So that he can stand proud before the one he loves when he returns.
-That is what the child thought. That is why this child continues to mutilate himself.
-Perhaps the child boarded this ship in hopes that, in the far Lakes, they would not be able to pursue him.
-... The child killed many things as he toiled as the Pequod's Harpooneer.
-He killed Mermaids to turn their flesh into jerky. He killed Pirates that got in the way. He even hunted Whales.
-He was the Captain's harpoon, always striking where the Captain ordered the child to strike.
-Killing wasn't anything new or difficult for the child.
-The child's ended countless lives with his own hands when he was a part of the Middle.
-But... things have changed since then.
-Back then, he killed by choice.
-Now... he no longer trusts himself. So he kills under the Captain's orders instead.
-He clearly recalled what the Captain declared.
-'Once this voyage is over... everything will come to be.'
-The future the child wanted. The path that this child truly wished to go in. An old love he so dearly wanted to meet again.
-The child believed that once this voyage is over... they will all return.
-Thus, he continues to tear his own flesh. Thus, he continues to pierce the Whales with his harpoon.
+Heathcliff trzymał sztylet o ostrzu ostrym jak brzytwa.
+Druga ręka przez cały czas mu dygotała, a zimny pot, który z niego spływał, gdy wpatrywał się w czubek ostrza, lał się niemal jak deszcz.
+Przygryzając gruby sznur, który trzymał w zębach, raz jeszcze przyłożył ostrze do przedramienia i pociągnął.
+Przez sznur sączył się po trochu straszny dźwięk, coś pomiędzy krzykiem a jękiem, ale Heathcliff nie zamierzał przestać.
+Przeciwnie, rozorywał skórę coraz szybciej, raz za razem.
+Z każdą kreską, którą ostrze kreśliło na skórze, ciało się rozchylało, a tatuaż pod spodem po trochu, bardzo po trochu znikał.
+Bo Heathcliff chciał zatrzeć wszelkie ślady Środkowego Palca.
+Czy w Mieście nie było sposobu na usuwanie tatuaży? Na pewno był.
+Choćby tatuaże Środkowego Palca były wyjątkowe na tle innych tatuaży wzmacniających, gdyby poszukać, gdzieś na pewno znalazłoby się rozwiązanie.
+Ale Heathcliff nie chciał pozbywać się ich w taki sposób.
+Żal za własne wybory, wstyd za przeszłość, piętno przynależności.
+Środkowy Palec, do którego trafił, błąkając się we wściekłości i zazdrości, gdy zraniły go słowa ukochanej osoby.
+Wiedział, że choćby nie wiadomo jak długo w nim tkwił, nie wróci w ten sposób do tamtych czasów.
+Wierzył, że tylko wydłubawszy to wszystko własnymi rękami zdoła się uwolnić i z podniesionym czołem wrócić do ukochanej…
+I dlatego wciąż to powtarzał.
+Może, wypływając na dalekie jezioro, zdoła choć trochę umknąć ich pościgowi. Może właśnie z taką myślą wszedł na pokład.
+… Jako harpunnik Pequoda musiał zabić wiele istot.
+Od polowań na syreny dla suszonego mięsa z ich płetw… po zawadzających piratów, a nawet wieloryby.
+Jego wielki harpun zawsze wiernie, na rozkaz kapitana, uderzał i wracał.
+Nie żeby było mu z tym ciężko.
+Wszak już w czasach Środkowego Palca zabił niezliczenie wielu ludzi.
+Jedyna różnica między tamtym czasem a teraz…
+Taka, że wtedy sam wybrał, kim się stał.
+A teraz nie potrafił uznać samego siebie za kogoś godnego zaufania i wypełniał cudze rozkazy.
+Bo przecież kapitan wyraźnie mu powiedziała:
+‘Gdy ten rejs się skończy, wszystko będzie zagwarantowane.’
+Przyszłość, której pragnął mieć pewną, kierunek, w którym naprawdę chciał podążać, ukochana, do której koniecznie chciał wrócić.
+Wierząc, że gdy tylko ten rejs się skończy, wszystko to do niego wróci,
+również dziś rozdziera skórę na tatuażach i przebija wieloryby.
 
 ## Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa
 
@@ -1172,7 +1172,7 @@ And I'd be another step closer to the "runway."
 | 10704 | Mały Młot N Corp.: historia Heathcliffa | PL |
 | 10705 | Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa | PL |
 | 10706 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa | PL |
-| 10707 | Harpunnik Pequoda: historia Heathcliffa | EN (fallback) |
+| 10707 | Harpunnik Pequoda: historia Heathcliffa | PL |
 | 10708 | Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa | PL |
 | 10709 | P10709 | PL |
 | 10710 | P10710 | EN (fallback) |

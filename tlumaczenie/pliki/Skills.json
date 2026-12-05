@@ -2142,7 +2142,7 @@
       "origin": "ai"
     },
     "dataList[id=1040201].levelList[level=1].name": {
-      "pl": "Cięcie",
+      "pl": "Slash",
       "kr_sha256": "a565812aa649fa4feade46e6386ad5d0d403b382cf54159a447ea5b6c1278dda",
       "en_sha256": "9c92721ec67ac82c7a922abfd7e8c24c4fb666dce75cb1e0f875b30fdf3bcc4e"
     },
@@ -2153,7 +2153,7 @@
       "origin": "ai"
     },
     "dataList[id=1040201].levelList[level=2].name": {
-      "pl": "Cięcie",
+      "pl": "Slash",
       "kr_sha256": "a565812aa649fa4feade46e6386ad5d0d403b382cf54159a447ea5b6c1278dda",
       "en_sha256": "9c92721ec67ac82c7a922abfd7e8c24c4fb666dce75cb1e0f875b30fdf3bcc4e"
     },
@@ -2204,7 +2204,7 @@
       "origin": "ai"
     },
     "dataList[id=1040203].levelList[level=3].name": {
-      "pl": "Zamaszyste cięcie",
+      "pl": "Swash",
       "kr_sha256": "2dc48ba690d173ad5a00418175902c68bf5a4203fdb408537124351eaf63a34f",
       "en_sha256": "ea9d0deac80886202aece438e4a479844151bdc3aa89ef514314b0170d2960ec"
     },

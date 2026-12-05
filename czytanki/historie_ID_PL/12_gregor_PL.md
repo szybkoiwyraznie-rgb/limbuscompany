@@ -188,64 +188,64 @@ I mówi tak:
 
 ## Zastępca kapitana Piratów Dwóch Haków: historia Gregora
 
-**Gregor** (*Zastępca kapitana Piratów Dwóch Haków*): Oh, man...
-Air sighed out of the sofa as the child rested on its cushion. He lifted his legs and placed his leather boot-wearing-feet on the desk.
-As soon as he sat down, everyone around him began busily going through the contents of their pockets...
-**Gregor:** Hm? Ooh, that one looks good. I'll try that cig today.
-**Zdenerwowany pirat** (*Piraci Dwóch Haków*): Yessir!
-**Gregor:** Gotta light, anyone~?
-**Bystry pirat** (*Piraci Dwóch Haków*): Here it is, sir!
-One of the nearest sailors quickly ran up to the child with a lighter.
-The child motioned with his chin as though he'd grown accustomed to this royal treatment and let his underling light his cigarette. He breathed in a lungful of smoke.
-**Gregor:** Hoo... This ain't so bad. Which port didya snag this from?
-**Zdenerwowany pirat:** We found it from one of our 'guests'. If you wish, sir, we could...
-**Gregor:** Nah, don't worry about it. Don't want them to get a heart attack and bite it or anything. This cig'll get old soon anyway.
-**Zdenerwowany pirat:** Understood, sir.
-**Gregor:** Well, anyways...
-The child flicked the ashes on one of the pirates' hands, who'd been standing there with open palms like a human ashtray. He took a sweeping look at his crew, drawing another heavy hit from the cigarette.
-**Gregor:** Right, time for a morning assembly. How are our side jobs doing? Let's hear some reports. Starting from you. Yeah, you there. To my left.
-**Zdenerwowany pirat:** Yes sir! We of the Mermaid Perfume department have captured ourselves a new species of Mermaids, and...
-As soon as the child gives his order, the crew begins listing the state of their respective departments.
-Sales figures from various products such as Mermaid perfume, ice cream, et cetra... Different numbers and statistics went in one ear and out the other.
-**Gregor:** ... Hm, well. Okay.
-**Gregor:** So it's all shit, then. Am I wrong?
-**Zbiry** (*Piraci Dwóch Haków*): ......
-**Gregor:** What's wrong? Cat got your tongues? C'mon, I'm not trying to blame anyone here~
-**Gregor:** None of them's our main moneymaker anyway... So let's get to our actual business.
-**Gregor:** ... How are our 'guests' doing?
-**Przydatny pirat** (*Piraci Dwóch Haków*): We currently have a total of 6 guests in our lodgings, including the one we snagged recently.
-**Gregor:** And how many customers do we have, looking to get our 'guests' back?
-**Przydatny pirat:** We currently have two in active negotiation, sir. They say that one of them's pretty loaded, and came from one of the Nests...
-**Gregor:** Whoo. Nice~
-**Przydatny pirat:** Oh, and, and one thing of note for one of our guests, sir.
-**Przydatny pirat:** We managed to snag somebody sent from... some company. Apparently, a Team Leader of sorts. Maybe we can really milk this one dry, sir.
-**Gregor:** Oho, a Team Leader, eh? Now that's a catch.
-**Przydatny pirat:** Seemed a bit... green for a Team Leader, but I don't believe that to be of much concern, first mate. Sir.
-**Gregor:** Aw. Yeah, you did good work~
-**Gregor:** Sorry about all the trouble, guys~ Having to listen to a lowly first mate in the Captain's absence... Sucks, don't it?
-**Zbiry:** Not at all, sir!
-**Gregor:** Naw, I understand~ Sigh. Hook, that bastard... Used to be a lot more reliable when we sailed the high seas... But as soon as we're docked, poof! Gone, off to drown in that fairy wine or whatever.
-The child grumbles in a half-joking, half-serious manner, but none of the crew laughed nor moved. They stood stiff and still like new recruits.
-They were awfully rigid for pirates, but...
-They had a good reason to be.
-And that... was why this man of such casual, seemingly laid-back disposition was the first mate of the pirates.
-**Gregor:** Look here, now!
-**???:** Aaahhh!!
-**Gregor:** Oh~ Don't freak out, now. Thrash about a little too much, and I just might slip and take your whole noggin clean off. If something so unfortunate were to happen... well, don't blame me, 'kay?
-**???:** ... Gulp.
-**Gregor:** Now, lookee here~ My future guest~
-**Gregor:** This here is called a pistol. With a little POW!... you can get a new hole to breathe out of. Why don't you say hello to my little friend? You know, taxes make it one expensive friend to keep.
-**Gregor:** Ooh, don't you nod your little head too hard. I messed with the trigger mechanism... and now it's really a hair-trigger.
-**Gregor:** So I'd like you to answer with a blink~ Not that you've got much to say.
-**Gregor:** From now on, you'll be our 'guest'. You've got rich friends, rich family, hmm?
-**???:** ……
-**Gregor:** Yeah, just like that. Just blink. Chill with us here until your friends get here with the ransom, 'kay? Play nice, and I won't kill ya. Ain't that nice?
-**Gregor:** Not gonna blink? Eyes too dry? Want some eye drops? Still got some fight in ya, is that it?
-**???:** N-no! Not at...
-**Zdenerwowany pirat:** ... Gulp.
-With him doing this to every new guest in front of the whole crew, how could they not be afraid?
-Maybe this 'Captain Hook' knew this child's talents. Maybe that's why the child was left to take charge in the Captain's absence.
-Captain Hook didn't seem to mind how annoyed the child was, though. Probably didn't even care to find out.
+**Gregor** (*Zastępca kapitana Piratów Dwóch Haków*): Ojojoj…
+Kanapa zapadła się głęboko, a obcasy grubych skórzanych butów stuknęły o blat stołu.
+Zaraz potem wokół zaczęło się gorączkowe szeleszczenie i przetrząsanie kieszeni…
+**Gregor:** Hm? O, niech będzie. Dziś zapalę tego.
+**Zdenerwowany pirat** (*Piraci Dwóch Haków*): Tak jest!
+**Gregor:** A ogień~?
+**Bystry pirat** (*Piraci Dwóch Haków*): Proszę bardzo!
+Jeden z marynarzy stojących obok w pośpiechu pstryknął zapalniczką i podsunął mu ją.
+Gregor, jakby był do tego aż nazbyt przyzwyczajony, kiwnął brodą, przytknął papierosa do płomienia i z lubością się zaciągnął.
+**Gregor:** Puuh… Niezły, co? Z jakiego portu?
+**Zdenerwowany pirat:** Miał go przy sobie ten, którego niedawno przywieźliśmy jako ‘gościa’. Jeśli pan sobie życzy, to od niego…
+**Gregor:** E, daj spokój, daj spokój. Jeszcze się chłop wystraszy i wyzionie ducha. I tak mi się zaraz znudzi~
+**Zdenerwowany pirat:** Tak jest…
+**Gregor:** Ale, ale…
+Strzepnął dwa razy popiół na dłoń marynarza, który nadstawiał ją jako popielniczkę, znów wziął papierosa w usta i powiódł wzrokiem po marynarzach ustawionych przed nim w szeregu.
+**Gregor:** No, czas na poranną odprawę. Zaczynamy od tych po lewej. Melduj, jak tam nasze boczne interesy.
+**Zdenerwowany pirat:** A, tak jest! My od perfum z syren złapaliśmy ostatnio nową syrenę i…
+Na jego polecenie marynarze po kolei recytują, co słychać w ich działkach.
+Utarg z perfum z syren, lodów i różnych innych drobiazgów chaotycznie wpadał mu jednym uchem i wypadał drugim.
+**Gregor:** … Hm, no. Niech będzie.
+**Gregor:** Czyli w sumie wszystko kiepsko. Mam rację?
+**Zbiry** (*Piraci Dwóch Haków*): …
+**Gregor:** Co, języki połknęliście? Czemu nikt nic nie mówi? Ja nikogo nie obwiniam~
+**Gregor:** I tak myślałem, że na żadnym z nich się nie zarobi… Nasz główny interes to przecież co innego, nie?
+**Gregor:** … Co z naszymi ‘gośćmi’?
+**Przydatny pirat** (*Piraci Dwóch Haków*): Licząc z tym nowo przyjętym, siedzi u nas w sumie sześciu.
+**Gregor:** A klienci, którzy się o nich dopytują?
+**Przydatny pirat:** Podobno dwóch prowadzi rozmowy. Jeden z nich jest z Gniazda i podobno ma gruby portfel…
+**Gregor:** Fiuu, nieźle~
+**Przydatny pirat:** A, i jeszcze jedna rzecz godna uwagi…
+**Przydatny pirat:** Przywieźliśmy kierownika zespołu, chyba wysłanego przez jakąś… firmę. Pewnie zaraz ktoś przyjdzie z gigantycznym okupem, nie?
+**Gregor:** Oho… Kierownik zespołu. Słono będzie kosztował.
+**Przydatny pirat:** Jak na kierownika zespołu wyglądał trochę na rozkojarzonego… Ale to nie sprawa, którą musiałby się pan przejmować, panie zastępco kapitana.
+**Gregor:** Ech, dobra~ Dobra robota~
+**Gregor:** Wy też się nieźle namęczycie~ Kapitan się obija, więc rządzi wami jakiś zastępca niskiej rangi. Co nie?
+**Zbiry:** Skądże!
+**Gregor:** Jak to skądże~ Ech, ten żałosny Hook. Kiedy razem walczyliśmy na pokładzie, dało się na nim jakoś polegać, ale ledwie zacumujemy, to tylko chodzi pić tę nalewkę z wróżek czy jak jej tam…
+Gregor żartuje sobie leniwym głosem, ale marynarze stoją bez ruchu jak żołnierze w karbach dyscypliny.
+Jak na takich, co nazywają się piratami, ta sztywna atmosfera jakoś do nich nie pasuje, ale…
+Prawdę mówiąc, mieli ku temu powód.
+I to był też… powód, dla którego zastępcą kapitana był ktoś tak cwanie wyluzowany.
+**Gregor:** No! Patrz no tutaj.
+**???:** Iiiiich!!
+**Gregor:** Oj~ Tylko się za bardzo nie bój. Jak ze strachu zaczniesz się trząść i się źle ruszysz, to będziesz miał w karku dziurę na przewiew. Nie zwalaj wtedy winy na mnie, dobra?
+**???:** … Glup.
+**Gregor:** No, patrz uważnie~ Przyszły gościu~
+**Gregor:** To jest tak zwany pistolet. Bum! I masz w ciele dziurę na przewiew. Straszny z niego kolega. Przywitasz się? Wiesz, że takie kulki są drogie przez te cholerne podatki?
+**Gregor:** A, a, tylko za mocno nie kiwaj głową. Majstrowałem trochę przy spuście, więc wystarczy podmuch wiatru i bum!
+**Gregor:** Więc odpowiadaj samym mruganiem~ Choć wyboru odpowiedzi to ty i tak raczej nie masz.
+**Gregor:** Od teraz będziesz naszym ‘gościem’. Twoi przyjaciele albo rodzina mają pewnie kupę kasy. Zgadza się?
+**???:** …
+**Gregor:** Grzeczny. Właśnie tak, mrugnij. Dopóki twoi kumple nie przyjdą z okupem, pomieszkasz sobie z nami. To wtedy nie umrzesz. Fajnie, nie?
+**Gregor:** Oho, oczy ci wyschły? Czemu nie mrugasz? Jeszcze ci się chce stawiać?
+**???:** N-nie! Nie…
+**Zdenerwowany pirat:** … Glup.
+… Marynarze za każdym razem patrzyli, jak tak traktuje każdego przywiezionego gościa, więc nie mogli się go nie bać.
+Może kapitan, którego zwą Hookiem, wiedział o tym i dlatego zostawił wszystko na jego głowie.
+A czy Gregora to męczy, czy nie, kapitana pewnie niespecjalnie obchodziło.
 
 ## Wicedowódca Klanu Kurokumo: historia Gregora
 

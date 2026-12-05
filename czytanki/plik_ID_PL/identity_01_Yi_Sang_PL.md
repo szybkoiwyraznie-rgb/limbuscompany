@@ -851,30 +851,30 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** You may call me Yi Sang. I am the first mate of the Pequod.
-- **Poranne powitanie:** I pray that the waves did not keep you up at night. The Lake remains tranquil today... Perhaps we may be availed a brief moment to savor its sights for once.
-- **Popołudniowe powitanie:** Hm... I grow weary of this diet of desiccated fins. How do you fare?
-- **Wieczorne powitanie:** Do not sail overlong under the night sky. It is common wisdom that such practice invites peril to a journey. Please, do get yourself some rest.
-- **Rozmowa 1:** See, this is the part of a Whale that you must assail. If a singular, powerful strike is difficult to execute, apply multiple strikes to a single point. Then you should be able to perform effectively.
-- **Rozmowa 2:** Deckhands! Cease your loitering and return to your stations! ... Ah, apologies. That may have been quite loud for you. I apologize.
-- **Rozmowa 3:** The life of a sailor is... Quite all right. Once this endeavor is complete, however, I wish to start a café of my own. I have begun dreaming of a leisurely life, free from urgency.
-- **Rozmowa po synchronizacji 1:** Do not let go of the rope! To release the rope is to release your hold on life! Be wise... yet bold!
-- **Rozmowa po synchronizacji 2:** Captain Ishmael has not ordered you to your deaths! We must... All of us must kill it and return to where we belong!
-- **Bezczynność:** Hm... All is silent, save for the sound of the vessel hewing across the waters. This is also quite pleasant.
-- **Synchronizacja:** Thus I must step up to the occasion, then...! Very well. Wield the harpoon I shall!
-- **Wybór do składu:** It appears that I must let go of the helm and join the fray.
-- **Wejście na etap:** Do not let go of the harpoon.
-- **Wybór w walce:** Is the Captain in danger?
-- **Rozpoczęcie ataku:** Please, allow me to demonstrate.
-- **Przełamanie wroga:** Hm! They appear to be quite spent.
-- **Przełamanie:** Haah...
-- **Pokonanie wroga:** Tsk. There is no oil to be gleaned from this fellow.
-- **Własna śmierć:** Ha ha ha... Thus does my... voyage... end...
-- **Udana próba:** This was a trivial endeavor. Even a third mate should have little trouble accomplishing this task.
-- **Nieudana próba:** Ahem... I have very seldom set my foot outside the ship... Do understand.
-- **Zwycięstwo:** The end of this voyage rises upon the horizon. Let us persevere but for a little longer!
-- **Zwycięstwo EX CLEAR:** We have done it! Not many pirates or Whales shall dare attack this vessel again. Hm hm, this was quite the satisfactory outcome.
-- **Porażka:** ... Our vessel is far too damaged to continue... Let us anchor and repair. ... Then we shall set sail to the Lake once again.
+- **Pozyskanie Tożsamości:** Proszę mówić mi Yi Sang. Pełnię funkcję pierwszego oficera Pequoda.
+- **Poranne powitanie:** Czy noc minęła panu spokojnie? Jezioro jest dziś dość ciche. Może zechciałby pan nacieszyć oczy widokiem?
+- **Popołudniowe powitanie:** Hmm… Nuży mnie już jedzenie tego zasuszonego mięsa z płetw. Czy panu ono jeszcze smakuje?
+- **Wieczorne powitanie:** Nie należy zbyt długo żeglować nocą. Wymaga tego zwykły rozsądek. Niechże pan uda się na spoczynek.
+- **Rozmowa 1:** Otóż w tę część wieloryba należy uderzać. Jeśli trudno o jeden potężny cios… wystarczy kłuć raz za razem w jedno miejsce, a skutek będzie ten sam.
+- **Rozmowa 2:** Załoga! Dość obijania się, na stanowiska! … Ach, pewnie było to dla pana nieco za głośno. Przepraszam.
+- **Rozmowa 3:** Praca oficera… cóż, nie jest zła. Lecz gdy ten rejs dobiegnie końca, chciałbym otworzyć kawiarnię. Zamiast spraw naglących zaczynam marzyć o zajęciu niespiesznym.
+- **Rozmowa po synchronizacji 1:** Nie puszczajcie liny! Komu ręka z harpunem się omsknie, ten zginie! Roztropnie… i śmiało!
+- **Rozmowa po synchronizacji 2:** Kapitan Ishmael nie rozkazała wam umierać! Musimy wszyscy… schwytać to i wrócić każdy na swoje miejsce.
+- **Bezczynność:** Hm… I sam plusk rozcinanej wody ma w sobie swój urok.
+- **Synchronizacja:** Czyżbym i ja musiał wkroczyć…! Dobrze, chwycę za harpun!
+- **Wybór do składu:** Zdaje się, że nie pora tylko trzymać ster.
+- **Wejście na etap:** Nie wypuśćcie harpuna.
+- **Wybór w walce:** Czy kapitan jest w niebezpieczeństwie?
+- **Rozpoczęcie ataku:** Pozwólcie, że pokażę.
+- **Przełamanie wroga:** Hm! Zdaje się, że opadł z sił.
+- **Przełamanie:** Hah…
+- **Pokonanie wroga:** Tsk, nawet tranu z niego nie będzie.
+- **Własna śmierć:** Ha, ha… Więc mój rejs… tu… dobiega kresu…
+- **Udana próba:** To dziecinnie proste. Poradziłby sobie i trzeci oficer.
+- **Nieudana próba:** Ekhm… Całe życie spędziłem na statku. Khm.
+- **Zwycięstwo:** Proszę, do końca rejsu niedaleko. Płyńmy dalej!
+- **Zwycięstwo EX CLEAR:** Udało się! Niewielu piratów i wielorybów odważy się teraz napaść na ten statek. Hm, hm, jestem rad.
+- **Porażka:** … Kadłub ma zbyt wiele uszkodzeń… Rzućmy kotwicę i naprawmy go. … A potem znów wypłyniemy na jezioro.
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Dieci — Yi Sang
 

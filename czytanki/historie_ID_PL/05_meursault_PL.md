@@ -140,62 +140,62 @@ Bo… to dzięki niemu przeżyłem.
 
 ## Młodszy Brat Środkowego Palca: historia Meursaulta
 
-**Meursault** (*Środkowy Palec*): It has been carried out.
-**???:** ...... Gah!
-The child had a bloodied man in a tight hold by the lapels. He shook the man from side to side, observing and scrutinizing.
-It was clear that the man was way past being able to put up any kind of resistance, but the child didn't care. He continued to observe and observe like he was playing a game of spot the difference.
-**Meursault:** Title 3, Section 4... row G. Three strikes to the abdomen, delivered using a body part. Completed.
-**Meursault:** Title 11, Section 1, row A. Single strike to the jaw, power irrelevant... Completed.
-**Meursault:** Title 5, Section 157, row C... variation 5. Leave...
-**???:** Aaaaauuuggghhhh!!!
-**Meursault:** ... nothing of the right arm but its stump. Completed.
-**???:** Gah... Haah... Haah... All... good now...?
-**Meursault:** According to the information in the Book, yes.
-**???:** Ngh... I said I'm sorry...! I made a little mistake at the club, that's all! Why are you doing any of this...!?
-The man shouted desperately. His voice was muffled by the sound of blood and saliva gurgling and rising from his throat.
-**Meursault:** Because the club you insulted was under the Middle's management. Everyone and everything under the Middle's protection is a part of the Middle's family and property.
-**???:** Damnit... How was I supposed to know that...
-**???:** Why'd it have to be the Middle...? Shit...
-The man grabbed his torn shoulder and grimaced. He had broad shoulders and a mean face, and seemed to have seen his share of the rough and tumble. But...
-... even he seemed to know that the Middle was not to be messed with. He sat there, breathing heavily.
-**???:** Damnit... how am I even going to stitch that arm back...?
-**???:** ... So, will you erase my name from your Book now?
-**Meursault:** …….
-The child does not respond.
-Instead, he flips through several pages in his Book, searching for something.
-**Meursault:** ... I have been observing you for an hour before this act of vengeance was carried out.
-**???:** ...!
-**Meursault:** The information I have been relayed prior to arrival stated that you have committed three sins.
-**Meursault:** Clearly, that did not account for the other sins you have committed.
-**???:** T-that's because I didn't know that this was the Middle's turf!
-**Meursault:** Your ignorance of the Middle is not a defense against the slights you have committed against us.
-The Book closed with a light *thump*. The child had found all he needed.
-He grabbed the man by his hair and began dragging him off to some corner.
-**???:** Agh. Aaahhhh!!!
-**Meursault:** The sin of speaking foul language against the Big Brother, the manager of this club. Committed at row B, line 4 of the standing seats.
-**???:** I said I didn't know who he was!!
-**Meursault:** Strike a nearby table twice with the guilty one's head. Grab by the hair if possible.
-**???:** Kagh, agh!!!
-**Meursault:** Completed.
-**???:** ALL I SAID WAS THAT HIS HAIR SEEMED A BIT BRISTLY!
-**Meursault:** Compounded, in that the said foul language... was about something the Big Brother was particularly sensitive of.
-**Meursault:** The sin of making the Big Brother sigh twice. Uncomfortably.
-**Meursault:** ... Only by your death shall this Vengeance be fulfilled.
-**???:** W-what? No. No...!
-**Meursault:** I am certain that you are already aware of the following procedures. I will not elaborate further.
-**Meursault:** Let regret be your last thought. You should not have insulted the Middle.
-After a heavy clang of the chains, a pile of meat that used to be a person fell to the ground, unmoving.
-The child had completed another task.
-**Przyjazny Młodszy Brat** (*Środkowy Palec*): Damn, Meursault! Made another one bite the dust, huh?
-**Meursault:** Yes.
-**Śliski Młodszy Brat** (*Środkowy Palec*): Man, how'd you find those extra crimes? I thought tearing his arm off was the end of the verdict!
-**Meursault:** I have observed. It is nothing of note.
-**Przyjazny Młodszy Brat:** C'mon, brother! Learn to take a compliment~ Big Brother'll like this.
-**Meursault:** In that case, I would be most overjoyed.
-The child was awkward both in stance and speech. But the others surrounded him, cheering his exploits.
-The child really didn't fit into this group...
-But that was none of his business.
-It didn't matter if he fit in or not. He will carry out the tasks as written in the Book.
+**Meursault** (*Środkowy Palec*): To wystarczy.
+**???:** … Khhh!
+Meursault trzymał zakrwawionego mężczyznę za kołnierz, potrząsał nim to w jedną, to w drugą stronę i wodził po nim wzrokiem.
+Każdy by widział, że tamten nie jest już w stanie się bronić, ale Meursault, jakby bał się coś przeoczyć, oglądał go skrupulatnie ze wszystkich stron, niczym w zagadce “znajdź różnice”.
+**Meursault:** Artykuł 3, ustęp 4… kolumna G. Trzy ciosy w brzuch zadane częścią ciała. Wykonane.
+**Meursault:** Artykuł 11, ustęp 1, kolumna A. Jeden cios w dolną część twarzy, siła dowolna… Wykonane.
+**Meursault:** Artykuł 7, ustęp 157, kolumna C… wariant piąty. Prawą rękę pozostawić do wysokości barku…
+**???:** Aaaaaaargh!!!
+**Meursault:** Oddzielić od reszty ciała. Wykonane.
+**???:** Hhh, hhh… hhh… Już… koniec…?
+**Meursault:** Według tego, co mi przekazano, tak.
+**???:** Ugh… Mówiłem, że przepraszam… Czemu robicie mi coś takiego przez jedną głupią wpadkę w klubie…?!
+Mężczyzna krzyczał rozpaczliwie. W gardle bulgotała mu chyba flegma zmieszana z krwią, bo co chwila wydobywał się z niego obrzydliwy, chlupoczący dźwięk.
+**Meursault:** Ponieważ tym klubem zarządza Środkowy Palec. Wszyscy i wszystko pod opieką Środkowego Palca to jego rodzina i jego własność.
+**???:** Cholera… A skąd ja miałem to wiedzieć…
+**???:** Że też akurat Środkowy Palec… Szlag…
+Mężczyzna, który z grymasem bólu ściskał kikut barku, sam miał groźną gębę i potężną posturę, więc pewnie niejedno w brutalnej robocie przeszedł, ale…
+Może i on wiedział, że ze Środkowym Palcem nic się nie wskóra, bo tylko siedział cicho i łapał oddech.
+**???:** Cholera… Jak ja teraz tę rękę przyszyję…
+**???:** … To teraz wykreślisz mnie z tej księgi?
+**Meursault:** …
+Meursault nie odpowiada.
+Tylko szeleści kartkami małej księgi, czegoś w niej szukając.
+**Meursault:** … Zanim przystąpiłem do zemsty, obserwowałem cię przez mniej więcej godzinę.
+**???:** …!
+**Meursault:** Przed przybyciem tutaj przekazano mi, że ciążą na tobie mniej więcej trzy winy.
+**Meursault:** Okazało się, że jest ich znacznie więcej.
+**???:** T-to dlatego… że nie wiedziałem, że za tym lokalem stoi Środkowy Palec!
+**Meursault:** Twoja niewiedza nie usprawiedliwia szkód, jakie wyrządziłeś Środkowemu Palcowi.
+Najwyraźniej znalazł już wszystko, bo zamknął księgę z cichym plaśnięciem.
+Potem złapał mężczyznę za włosy i zaczął go gdzieś wlec po podłodze.
+**???:** Aaa, aaaaa!!!
+**Meursault:** Sektor stojący, rząd B, miejsce czwarte. Wina obrażenia Starszego Brata, kierownika tego klubu.
+**???:** Mówiłem, że nie wiedziałem, że kierownik jest od Środkowego Palca!!
+**Meursault:** Złapać za włosy, zaprowadzić do stołu i dwukrotnie uderzyć czołem.
+**???:** Kha, aaa!!!
+**Meursault:** Wykonane.
+**???:** Co, to, że powiedziałem, że ma trochę potargane włosy, to ma być obraza?!
+**Meursault:** Ponadto: treść obrazy dotyczyła sprawy, na którą Starszy Brat jest szczególnie wrażliwy.
+**Meursault:** Ponadto: Starszy Brat aż dwukrotnie westchnął z niezadowoleniem.
+**Meursault:** … Łącznie zemsta zostanie dopełniona wyłącznie przez odebranie życia.
+**???:** C-co? N-nie…
+**Meursault:** Zapewne dobrze wiesz, co dalej. Nie będę się powtarzał.
+**Meursault:** Umieraj, żałując, że obraziłeś Środkowy Palec.
+… Rozległ się brzęk łańcuchów, a zaraz po nim już tylko plaśnięcie czegoś, co niedawno było człowiekiem, o podłogę.
+Znaczyło to, że Meursault wykonał kolejne zlecenie.
+**Przyjazny Młodszy Brat** (*Środkowy Palec*): Ej, Meursault, znowu kogoś sprzątnąłeś?
+**Meursault:** Tak.
+**Śliski Młodszy Brat** (*Środkowy Palec*): No proszę, ten gość miał skończyć tylko z urwaną ręką, a ty skąd znowu wytrzasnąłeś te dodatkowe paragrafy?
+**Meursault:** Jedynie obserwowałem.
+**Przyjazny Młodszy Brat:** No i znowu ta skromność! Starszy Brat będzie zachwycony, nie?
+**Meursault:** Jeśli tak się stanie, będzie mi bardzo miło.
+Meursault mówił niezręcznie, z nijaką miną, a wokół niego kłębili się rozgadani towarzysze.
+Zupełnie do nich nie pasował, ale…
+Dla niego nie miało to najmniejszego znaczenia.
+Pasował czy nie, po prostu wykonywał zadania tak, jak zapisano je w księdze.
 
 ## Przywódca Rodu Ostrza: historia Meursaulta
 
@@ -216,7 +216,7 @@ He sat there for a moment, toying with the black stones in the bowl.
 Clack.
 The sound of smooth pebbles grinding against each other ceased.
 **Lewy Radca Stanu:** Has it been seven winters already?
-**Meursault:** Yes.
+**Meursault:** Tak.
 **Meursault:** I have been your protector for seven years and four months, Left State Councilor. Time passes fast.
 **Lewy Radca Stanu:** Mmh.
 **Lewy Radca Stanu:** May I ask for your opinion? I am certain that your perspective may vary from mine; I was raised in affluence, yet you have clawed your way up from the bottom.
@@ -389,7 +389,7 @@ The brilliant light of knowledge, so diligently studied, focuses on the child's 
 And the building soon echoes with the heavy noise of crumbling floor.
 Once things have calmed down somewhat...
 The interviewer carefully exited the room, only to be greeted by a surprising sight.
-**Prowadzący wywiad:** …….
+**Prowadzący wywiad:** …
 Before her were numerous Syndicate members splayed out across the demolished floor, and the completely unharmed child stood tall amidst them. The interviewer whips out her notepad and begins furiously scribbling down the scene before her.
 The child she interviewed earlier, the one with a particularly large appetite, told her that the Dieci Association was more than just an educational facility. But...
 ... hearing it and seeing it in person are two different things.
@@ -424,7 +424,7 @@ The conflicted writing in her notepad was starting to slant from the sheer press
 **Prowadzący wywiad:** Hm, hm. Anyways, I wanted to ask what got you into the world of livestreaming.
 **Meursault:** Mm. That is a question that has been answered numerous times during my broadc—
 **Prowadzący wywiad:** Yes, however!
-**Meursault:** …….
+**Meursault:** …
 **Prowadzący wywiad:** ... This particular recording is for viewers who are not necessarily familiar with the Cinq or you, Meursault. Ha ha.
 **Meursault:** ... I see, I did not think of that. My apologies.
 The child bowed politely, then began.
@@ -512,7 +512,7 @@ And the child did not let this brief moment of weakness pass. Biting lightly ont
 **Meursault:** We call them Tigermark Rounds(虎標彈). The City makes it rather difficult to make liberal use of ammunition, but these are quite special, even among them.
 **Meursault:** Not to mention the cost for my subordinates' propellant ammo.
 **Meursault:** In addition, I must also ask if you really are prepared to pay the price of letting *me* loose.
-**???:** …….
+**???:** …
 **Meursault:** Be assured, however, that... once we are committed to a mission, we do make liberal use of ammunition. Take this into your consideration.
 **???:** Do you really think that the Shi family, one of the four great houses, has such a thing as monetary concerns?
 **Meursault:** That is not the concern that I am speaking of.
@@ -522,7 +522,7 @@ And the child did not let this brief moment of weakness pass. Biting lightly ont
 **???:** ... Well, okay. But what of it?
 **???:** Must I actually be a part of the family to meddle in their affairs?
 **???:** I'm sure *you*, of all people, should know.
-**Meursault:** …….
+**Meursault:** …
 **???:** Ah, that blade... It has been forged into a rather fancy podao, hasn't it?
 **Meursault:** ... We will take the contract.
 **???:** Oh my. That's good news.
@@ -592,7 +592,7 @@ So, standing still like a stone, I observe them.
 **Matka** (*Trzeci krewniak*): ... Meursault. Listen to me.
 ... The dream is nearing its end.
 At this moment, with mere minutes separating this dream and the waking world, maman always grabs me by my shoulders and calls my name.
-**Meursault** (*Czwarty krewniak*): …….
+**Meursault** (*Czwarty krewniak*): …
 But I do not answer her.
 Because there is no "Meursault" in the procession. As that is the rule as written, I follow it.
 **Matka:** ... Haah. In moments like this, I begin to wonder how I understand so little of my own Child.
@@ -697,7 +697,7 @@ Two, I must raise my kingdom.
 **Amber:** ... My Queen.
 **Meursault:** It's hatching.
 **Amber:** .......
-...!
+…!
 **Meursault:** … Eclosion of entity T-04-50-2 identified and eliminated.
 **Meursault:** And the subsequent emergence of Amber Ordeal, also identified.
 …! ……. …!

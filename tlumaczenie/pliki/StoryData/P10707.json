@@ -1,0 +1,149 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Heathcliff trzymał sztylet o ostrzu ostrym jak brzytwa.",
+      "kr_sha256": "dce9c7951703782f92de229ff39bd42edf5b2a44b848b99becab2f3d03622489",
+      "en_sha256": "4fa907f308aca33f312f27b63fb293d509567bce4d305217357be95ba0b65723"
+    },
+    "dataList[id=10].content": {
+      "pl": "Żal za własne wybory, wstyd za przeszłość, piętno przynależności.",
+      "kr_sha256": "9a076269f3420d6e923527966faca838620f060c7c1a85671a4b40cea2fad7e4",
+      "en_sha256": "da71a9cc54ae7498439876556bc3440c6b2afcfbc7ef0242f9ea5725f9483720"
+    },
+    "dataList[id=11].content": {
+      "pl": "Środkowy Palec, do którego trafił, błąkając się we wściekłości i zazdrości, gdy zraniły go słowa ukochanej osoby.",
+      "kr_sha256": "98f60d9e685d85fa62538f881e6420e1ea8c02b261acb89962fa4f196348cba2",
+      "en_sha256": "0e1519e87b2bfbeae14011659be8fd4409566b4c40877ffb93c26b696a69be1c"
+    },
+    "dataList[id=12].content": {
+      "pl": "Wiedział, że choćby nie wiadomo jak długo w nim tkwił, nie wróci w ten sposób do tamtych czasów.",
+      "kr_sha256": "ffd0959537e066c211477fcf6a06373da16e38a49b1706913e0b592a00b8a5e8",
+      "en_sha256": "1d27ae0a2035243f100b3111f5aa29f471951696478a47b7aa79a45561af9891"
+    },
+    "dataList[id=13].content": {
+      "pl": "Wierzył, że tylko wydłubawszy to wszystko własnymi rękami zdoła się uwolnić i z podniesionym czołem wrócić do ukochanej…",
+      "kr_sha256": "9c18b86ca79387a784f4a54cc67c6fc641cb18bb4ffdd419e325f4333974c7ec",
+      "en_sha256": "2bf9efec91e48e1d53954c0884863d624d5f79c18fa7e61a2ab0a0fa283b413d"
+    },
+    "dataList[id=14].content": {
+      "pl": "I dlatego wciąż to powtarzał.",
+      "kr_sha256": "a825aef4752415a8164891506bfeccf3fb459280431735641f4f622dbddb6fa9",
+      "en_sha256": "a7a93b95c5a01e634a0356b03739abb359e560391434f2046a686c61f07d6db5"
+    },
+    "dataList[id=15].content": {
+      "pl": "Może, wypływając na dalekie jezioro, zdoła choć trochę umknąć ich pościgowi. Może właśnie z taką myślą wszedł na pokład.",
+      "kr_sha256": "540dfc8190026f6cfc2864ed8c024c7338f6ba85483560e143975844bccc6f0e",
+      "en_sha256": "4d644f7ef4d739e47b3153b60e40603c325696c2ad5e0628f67ee91ebd945a62"
+    },
+    "dataList[id=16].content": {
+      "pl": "… Jako harpunnik Pequoda musiał zabić wiele istot.",
+      "kr_sha256": "5cce7600b9431fc0264002c0808d7eefc3aaa5f2e73be7c6312a4b60583b0412",
+      "en_sha256": "b9bae312ff8d7bf632bb86cff72ce86909e5d635cbda8f0e29478f43adb222b0"
+    },
+    "dataList[id=17].content": {
+      "pl": "Od polowań na syreny dla suszonego mięsa z ich płetw… po zawadzających piratów, a nawet wieloryby.",
+      "kr_sha256": "cc5555dbc7170f4682b6592c9c649198e0493294f9165087631414aca766b091",
+      "en_sha256": "fd865488779023b3290ed13295920ef2c5ee8e1813b402d3bdebf0067c3865c1"
+    },
+    "dataList[id=18].content": {
+      "pl": "Jego wielki harpun zawsze wiernie, na rozkaz kapitana, uderzał i wracał.",
+      "kr_sha256": "f667370dd8fdb9000baaf2cb606c2630646a57852cd6db3ec8c70a609e5d12d5",
+      "en_sha256": "6e23537de68568dcc98e653ba12ca3f76babe7f1e821529783426903381f3e8b"
+    },
+    "dataList[id=19].content": {
+      "pl": "Nie żeby było mu z tym ciężko.",
+      "kr_sha256": "d04bfb79b4b7cdfbee94bd5e7795ccf8acd9947092cd32170ed7e10b90f52ae7",
+      "en_sha256": "9d565cdd84651fcdd05362a2473ef7bfd4a901eb5e7a27372bdb920d1fd85596"
+    },
+    "dataList[id=1].content": {
+      "pl": "Druga ręka przez cały czas mu dygotała, a zimny pot, który z niego spływał, gdy wpatrywał się w czubek ostrza, lał się niemal jak deszcz.",
+      "kr_sha256": "a7c7d2af29affc7d46a46826e132714766c4b36da3ea71dc9e156b01f532243d",
+      "en_sha256": "6669905a3822db5f8fb40e9ad29f19b2a7d234dfa133aedf0c74378c7aa74c74"
+    },
+    "dataList[id=20].content": {
+      "pl": "Wszak już w czasach Środkowego Palca zabił niezliczenie wielu ludzi.",
+      "kr_sha256": "957ea13089d45e1b4a6818d80ff48e165e2592b8ae770fb573a6af8ff19fa751",
+      "en_sha256": "00fb63b661f308885b90088da60f6f26d61105495a933a253e9d53040d4cb767"
+    },
+    "dataList[id=21].content": {
+      "pl": "Jedyna różnica między tamtym czasem a teraz…",
+      "kr_sha256": "078a77ffcc045c9ff264665cca68313575cb47bb99981899435c7f12331d190f",
+      "en_sha256": "8849bdd3f9c97c4adcaa3fcbfe2ec90a5988e35f55d4f9dfa7de6efb01a7bde7"
+    },
+    "dataList[id=22].content": {
+      "pl": "Taka, że wtedy sam wybrał, kim się stał.",
+      "kr_sha256": "0b612c3d0adcd195dea087b63eda60e89c21204f045da9cb7b1d56d6540e7ed8",
+      "en_sha256": "5319fce77835045c22a9dd49f4dd35030045fa54173c58f2fdbfaa59442f16b0"
+    },
+    "dataList[id=23].content": {
+      "pl": "A teraz nie potrafił uznać samego siebie za kogoś godnego zaufania i wypełniał cudze rozkazy.",
+      "kr_sha256": "dca7cdea9ce0bca78c4434222573ef300622528b6e5034aa8a48314df2ba5a88",
+      "en_sha256": "423d532a7225c0ba1ba739a52136fac75b8f5935e64a8c8fc539e386b176d42e"
+    },
+    "dataList[id=24].content": {
+      "pl": "Bo przecież kapitan wyraźnie mu powiedziała:",
+      "kr_sha256": "74dfb1276fd0ee51b840c173860996d247a84380bf85d2f62414113af82788ab",
+      "en_sha256": "20ff329be4fe790e576b98def464d8f744780376ed437dc89e186ee2c83d3dbb"
+    },
+    "dataList[id=25].content": {
+      "pl": "‘Gdy ten rejs się skończy, wszystko będzie zagwarantowane.’",
+      "kr_sha256": "6b01be3b6a6ec8097eff86abc4136cdc0a0f3cb149789c17661bf326959c551f",
+      "en_sha256": "ada0aa4c19ec1f10f73d6708fe55afce28bf18b87118aaa582a9f6ad79a4e773"
+    },
+    "dataList[id=26].content": {
+      "pl": "Przyszłość, której pragnął mieć pewną, kierunek, w którym naprawdę chciał podążać, ukochana, do której koniecznie chciał wrócić.",
+      "kr_sha256": "3ce2867f93056644007b3888fc7f952975be416281fb6437818362ad98f54032",
+      "en_sha256": "c52184d341c18442f735ac9d37459cd9659fa9c2611ecbc2277deea4c585ef88"
+    },
+    "dataList[id=27].content": {
+      "pl": "Wierząc, że gdy tylko ten rejs się skończy, wszystko to do niego wróci,",
+      "kr_sha256": "5f9402f9777f9a92d206b10ab94ebdcc2f5cc832ea2eb4ee89376a689746baa4",
+      "en_sha256": "a2096fbbfe40741647962c8f2646e4c778046988264fede2ffea1cefe0044a9f"
+    },
+    "dataList[id=28].content": {
+      "pl": "również dziś rozdziera skórę na tatuażach i przebija wieloryby.",
+      "kr_sha256": "231e44d75250ee00d97443220e138fb4e9991c9a3175ecebece0de6ba21a242a",
+      "en_sha256": "365e685d0eaab3c5be4694bed33f31de924eb3299c9d2f07e47d5f231e66c45c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Przygryzając gruby sznur, który trzymał w zębach, raz jeszcze przyłożył ostrze do przedramienia i pociągnął.",
+      "kr_sha256": "b1575293502a6f9c87d5ecd5ed8f05356d321271b46d403b85a9f4f8657579ba",
+      "en_sha256": "0e0ce668084ea35c722c1382375072c8bfdaedd4ea9257d2494ab2808535a27b"
+    },
+    "dataList[id=3].content": {
+      "pl": "Przez sznur sączył się po trochu straszny dźwięk, coś pomiędzy krzykiem a jękiem, ale Heathcliff nie zamierzał przestać.",
+      "kr_sha256": "71000e8747c2b458111f536eec574592f17073b78a1ab27c7da4ed04b1640c47",
+      "en_sha256": "335c54ae66d0c84cdc98cff56b5463c9715e46f64a1e024da0c1846e1d4c8df9"
+    },
+    "dataList[id=4].content": {
+      "pl": "Przeciwnie, rozorywał skórę coraz szybciej, raz za razem.",
+      "kr_sha256": "c8a9911f82122444e75c9e825ecba6e96e3cda7440a2854c68daed040cf56bb9",
+      "en_sha256": "953a60db0263b21d4653f955fd430263a022a9627965844c3a74e6fbe94ff233"
+    },
+    "dataList[id=5].content": {
+      "pl": "Z każdą kreską, którą ostrze kreśliło na skórze, ciało się rozchylało, a tatuaż pod spodem po trochu, bardzo po trochu znikał.",
+      "kr_sha256": "2c8a5d89551535757e9da9599dd24458537c95caa11b0be7071bbea6ea794cfd",
+      "en_sha256": "0ed82cc8e21ae2e21fe0bf812e61c1e6220dbd0d916ab1ae32c6a5036ef73999"
+    },
+    "dataList[id=6].content": {
+      "pl": "Bo Heathcliff chciał zatrzeć wszelkie ślady Środkowego Palca.",
+      "kr_sha256": "181045ad5732a07b5aa231ff8737fe3b910542cc689c55c2be013c49f526ecd5",
+      "en_sha256": "e9c15073bb9b1c1d737f06e96a64dfaeed339acd0e37ce964e9c8c2bea67658e"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czy w Mieście nie było sposobu na usuwanie tatuaży? Na pewno był.",
+      "kr_sha256": "356f1edd386e1c1246921e97f50cda22f0be2a9769a5dcdac21227bad4f2d1a7",
+      "en_sha256": "b6ec4c072feb254f3072ec57b2aea6b7c0db5a8cd22e2f30fff4462b26451693"
+    },
+    "dataList[id=8].content": {
+      "pl": "Choćby tatuaże Środkowego Palca były wyjątkowe na tle innych tatuaży wzmacniających, gdyby poszukać, gdzieś na pewno znalazłoby się rozwiązanie.",
+      "kr_sha256": "ac82e5a531ffcd64eaee13c89527e5cb140049b5f26bb23d24415b2293407a9f",
+      "en_sha256": "e29344d46fcb49cd51440a7eec9f86c7e0a0739554ec933b2b3c3575b6591907"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ale Heathcliff nie chciał pozbywać się ich w taki sposób.",
+      "kr_sha256": "f730d9a25ea32fecc9258847fd3bf93031d0431b8b74b15f0f9ded57ce30f745",
+      "en_sha256": "2f164ba488bd6d1902c81e96230ec6a75e14ea7c413b59ee6b414127090090a3"
+    }
+  }
+}

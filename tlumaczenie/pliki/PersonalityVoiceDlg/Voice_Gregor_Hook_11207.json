@@ -6,10 +6,9 @@
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
     "dataList[id=battle_break_11207_1].dlg": {
-      "pl": "Co...",
+      "pl": "Co…",
       "kr_sha256": "137e6a2a23d9e84cc829e32afd8a56c8e028822311aa1208ed00b74e50738db9",
-      "en_sha256": "09fd1f5206ffb14f17a06da39e401cc1a96d56ce5f611c4285400855011c39bc",
-      "origin": "ai"
+      "en_sha256": "09fd1f5206ffb14f17a06da39e401cc1a96d56ce5f611c4285400855011c39bc"
     },
     "dataList[id=battle_clear_11207_1].desc": {
       "pl": "Zwycięstwo",
@@ -17,10 +16,9 @@
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
     },
     "dataList[id=battle_clear_11207_1].dlg": {
-      "pl": "Kolejny dzień, kolejne zyskowne interesy. Weźmy kilku z nich jako naszych gości.",
+      "pl": "Udany interes. Paru weźmiemy na gości.",
       "kr_sha256": "a88214c898ccf5d7373c3f3df0c9e98e221ec790a5f30b7cef21c6ec01639509",
-      "en_sha256": "7211f0e7b10d379b222106dc2b9af029bf280abe303d2736ca88a78d6ab75600",
-      "origin": "ai"
+      "en_sha256": "7211f0e7b10d379b222106dc2b9af029bf280abe303d2736ca88a78d6ab75600"
     },
     "dataList[id=battle_clear_ex_11207_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
@@ -28,10 +26,9 @@
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
     "dataList[id=battle_clear_ex_11207_1].dlg": {
-      "pl": "No, zmieciśmy z nimi podłogę. To nie zostawia wiele dla naszych... 'interesów'. Hm, sprawdźmy ich portfele i zobaczmy, co mają.",
+      "pl": "Wszystkich wykosiłem… Mniej z tego kasy. Hm, zajrzyjmy im do portfeli?",
       "kr_sha256": "a261edc84e7834271f89f3951a502277d4b0ead7fb541331f8513ae8d852de6a",
-      "en_sha256": "3c00d74dff14530b8c85b3191aff3320d296b55a0314a421e15f21d5c74a1492",
-      "origin": "ai"
+      "en_sha256": "3c00d74dff14530b8c85b3191aff3320d296b55a0314a421e15f21d5c74a1492"
     },
     "dataList[id=battle_dead_11207_1].desc": {
       "pl": "Własna śmierć",
@@ -39,10 +36,9 @@
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
     },
     "dataList[id=battle_dead_11207_1].dlg": {
-      "pl": "N-nie mogę umrzeć tak... Ś-Środek będzie...",
+      "pl": "Ja… nie mogę… zginąć… Środkowy… Palec…",
       "kr_sha256": "63b24b8a06d753501a308f7c53c7515496f5b3331131758f1374430c819a0c80",
-      "en_sha256": "47b2de743eee1c5ec821086aec01b9c9026ac69f01e9d116c7804891547baeb3",
-      "origin": "ai"
+      "en_sha256": "47b2de743eee1c5ec821086aec01b9c9026ac69f01e9d116c7804891547baeb3"
     },
     "dataList[id=battle_defeat_11207_1].desc": {
       "pl": "Porażka",
@@ -50,10 +46,9 @@
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
     "dataList[id=battle_defeat_11207_1].dlg": {
-      "pl": "Haah... Mam wasze twarze i imiona... Kiedy Siostra tu przybędzie, jesteście skończeni. Wszyscy.",
+      "pl": "Ha… Wszystko zapamiętałem. Twarze, imiona… Jak wkroczy Starsza Siostra, będzie po was.",
       "kr_sha256": "35ef899151bf63d9ad0e42ace0987e199f12e098f64c8937f8cc924d4fa4f5c5",
-      "en_sha256": "7f11d32cb329986b3bd41dd9b53d3caf322ce0896d83f69f791011d33dcd28b0",
-      "origin": "ai"
+      "en_sha256": "7f11d32cb329986b3bd41dd9b53d3caf322ce0896d83f69f791011d33dcd28b0"
     },
     "dataList[id=battle_endcommand_11207_1].desc": {
       "pl": "Rozpoczęcie ataku",
@@ -61,10 +56,9 @@
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
     },
     "dataList[id=battle_endcommand_11207_1].dlg": {
-      "pl": "Wywierć ci nową dziurę do oddychania.",
+      "pl": "Zrobię ci dziurę na przewiew.",
       "kr_sha256": "94ec226ef1a941b4f3b42764c0707511c91eb14465e8b5372f711c2350242c1c",
-      "en_sha256": "e060250db4625d8338da7929cf31f6dbcac9e66ba83f298d6d8b2d393522eb94",
-      "origin": "ai"
+      "en_sha256": "e060250db4625d8338da7929cf31f6dbcac9e66ba83f298d6d8b2d393522eb94"
     },
     "dataList[id=battle_enemy_break_11207_1].desc": {
       "pl": "Przełamanie wroga",
@@ -72,10 +66,9 @@
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
     "dataList[id=battle_enemy_break_11207_1].dlg": {
-      "pl": "Fruniesz jak podarta żagiel, co?",
+      "pl": "Łopocze jak podarty żagiel.",
       "kr_sha256": "29dae7efb1d74b5e8d8e5ffd59045d7d8d35e75d492d3d0257198ff95281084c",
-      "en_sha256": "da9f446ac0d77ea2a30e0cf3016437e3138ed97408df945f514ca86bd3dd14e3",
-      "origin": "ai"
+      "en_sha256": "da9f446ac0d77ea2a30e0cf3016437e3138ed97408df945f514ca86bd3dd14e3"
     },
     "dataList[id=battle_kill_11207_1].desc": {
       "pl": "Pokonanie wroga",
@@ -83,10 +76,9 @@
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
     },
     "dataList[id=battle_kill_11207_1].dlg": {
-      "pl": "Heh, to było nic.",
+      "pl": "Heh, nic wielkiego.",
       "kr_sha256": "3dff37403e64e43a6fb848e400b68de5105de9a61f276c2156b1053f4e979954",
-      "en_sha256": "56d899611974f0d87da19ff88687f483b51104b3de70f08898ead9aa63780826",
-      "origin": "ai"
+      "en_sha256": "56d899611974f0d87da19ff88687f483b51104b3de70f08898ead9aa63780826"
     },
     "dataList[id=battle_select_11207_1].desc": {
       "pl": "Wybór w walce",
@@ -94,10 +86,9 @@
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
     "dataList[id=battle_select_11207_1].dlg": {
-      "pl": "Jestem zajęta. Idź zanudzać jednego z moich podwładnych.",
+      "pl": "Zajęty jestem, gadaj z chłopakami.",
       "kr_sha256": "ce409d4ccde193185425b1622a6a57f3ab377a6f67b9b6bb93fb43b810208e26",
-      "en_sha256": "56d2aa0eeb515d495c6c99d188b3056634521df9f5be1553d926fe60b6f8666e",
-      "origin": "ai"
+      "en_sha256": "56d2aa0eeb515d495c6c99d188b3056634521df9f5be1553d926fe60b6f8666e"
     },
     "dataList[id=battleentry_11207_1].desc": {
       "pl": "Wejście na etap",
@@ -105,10 +96,9 @@
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
     },
     "dataList[id=battleentry_11207_1].dlg": {
-      "pl": "Dobrze, zrobię to sam.",
+      "pl": "Sam się tym zajmę.",
       "kr_sha256": "500db731a92ff3a40f681fbab2398df1c40711b505539c0db732ebef49c72daf",
-      "en_sha256": "a83197f92defe835d8b7bb21cfb6ddd69d2fd803a860e752d42cb5817e222f43",
-      "origin": "ai"
+      "en_sha256": "a83197f92defe835d8b7bb21cfb6ddd69d2fd803a860e752d42cb5817e222f43"
     },
     "dataList[id=choice_fail_n_11207_1].desc": {
       "pl": "Nieudana próba",
@@ -116,10 +106,9 @@
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
     "dataList[id=choice_fail_n_11207_1].dlg": {
-      "pl": "Co ja mówiłem? Nie jestem dobry w tego rodzaju rzeczach.",
+      "pl": "Ostrzegałem, że takie rzeczy mi nie wychodzą.",
       "kr_sha256": "57c7ec4bf8116b2132d305f75ebd74beb4058b71ea6d663e469cb5dbc1c3fe16",
-      "en_sha256": "3e2aa1f8e4fb5a73a16d39674ed03fd14c4c6d755fe7c54d4ba27098fa7db69a",
-      "origin": "ai"
+      "en_sha256": "3e2aa1f8e4fb5a73a16d39674ed03fd14c4c6d755fe7c54d4ba27098fa7db69a"
     },
     "dataList[id=choice_success_p_11207_2].desc": {
       "pl": "Udana próba",
@@ -127,10 +116,9 @@
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
     },
     "dataList[id=choice_success_p_11207_2].dlg": {
-      "pl": "Heh, łatwiejsze niż podważanie skrzyni skarbów.",
+      "pl": "Hmf, otwarcie skrzyni ze skarbem byłoby trudniejsze.",
       "kr_sha256": "905ee113948958d44051193d8bee64c4e17ebdd39788fe0325fda553af8d8885",
-      "en_sha256": "52032262dacc883d656315a62884e6e46d1a0a3ab6c3b6aa524dc0b70f1b46e0",
-      "origin": "ai"
+      "en_sha256": "52032262dacc883d656315a62884e6e46d1a0a3ab6c3b6aa524dc0b70f1b46e0"
     },
     "dataList[id=formation_11207_1].desc": {
       "pl": "Wybór do składu",
@@ -138,10 +126,9 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_11207_1].dlg": {
-      "pl": "Potrzebujesz Zastępcy kapitana?",
+      "pl": "Potrzebny zastępca kapitana?",
       "kr_sha256": "a3a1fdd44443a6a85d115728cac6c5944622478cff85b40b4bdb07a4682de146",
-      "en_sha256": "c2a68b97f5fbbfb2363481f8dd26e2d7e1b5b75502bd372a3f3b11f38e44e6f3",
-      "origin": "ai"
+      "en_sha256": "c2a68b97f5fbbfb2363481f8dd26e2d7e1b5b75502bd372a3f3b11f38e44e6f3"
     },
     "dataList[id=gacksung_11207_1].desc": {
       "pl": "Synchronizacja",
@@ -149,10 +136,9 @@
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
     },
     "dataList[id=gacksung_11207_1].dlg": {
-      "pl": "Chcesz współpracować? Hmm~ No, jasne. Myślę, że się nadajesz. No więc... działajmy.",
+      "pl": "Chcesz wejść w spółkę? Hm~ No, czemu nie. Ty też chyba masz odpowiedni gabaryt. To co, do roboty.",
       "kr_sha256": "f103154bb23268cdb46ea26afb1d532fe1f4062ef2bd6191d8b191e835855ec8",
-      "en_sha256": "cf3266ab60fd14430099d3d2700762d102177e2987e2bdcbb196e5ae0b22e3df",
-      "origin": "ai"
+      "en_sha256": "cf3266ab60fd14430099d3d2700762d102177e2987e2bdcbb196e5ae0b22e3df"
     },
     "dataList[id=get_11207_1].desc": {
       "pl": "Pozyskanie Tożsamości",
@@ -160,10 +146,9 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_11207_1].dlg": {
-      "pl": "Hooh... Tak, to ja. Zastępca kapitana Piratów Dwóch Haków. Co, chcesz autograf?",
+      "pl": "Puuh… No, jestem Gregor, zastępca kapitana Piratów Dwóch Haków. Może dać autograf?",
       "kr_sha256": "2ca67aec8220e9dbe5316879c847bee27acca45be5bcf8bb18db70690623abde",
-      "en_sha256": "8684bd4e57c63781512d6df3c9aa2dc519a8d0283f380280c8f435f5b43b45d7",
-      "origin": "ai"
+      "en_sha256": "8684bd4e57c63781512d6df3c9aa2dc519a8d0283f380280c8f435f5b43b45d7"
     },
     "dataList[id=lobby_morning_11207_1].desc": {
       "pl": "Poranne powitanie",
@@ -171,10 +156,9 @@
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
     },
     "dataList[id=lobby_morning_11207_1].dlg": {
-      "pl": "Hej~ Dzień dobry. Oh, gadanie będzie musiało poczekać. No, chłopaki! Chcę raport! Jak idzą nasze 'boczne fuchy'~?",
+      "pl": "O~ Dzień dobry. A, pogadamy trochę później.\nEj~ Melduj no który, jak tam dziś idą boczne interesy~",
       "kr_sha256": "6cc12dd0b36a88c30490358acc6284927f78f22087861408a2807148fea8eba0",
-      "en_sha256": "47275a4abc7a996888d534e629ce3054b072350a2e7d61f0b7c3bf02da45d478",
-      "origin": "ai"
+      "en_sha256": "47275a4abc7a996888d534e629ce3054b072350a2e7d61f0b7c3bf02da45d478"
     },
     "dataList[id=lobby_night_11207_1].desc": {
       "pl": "Wieczorne powitanie",
@@ -182,10 +166,9 @@
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
     "dataList[id=lobby_night_11207_1].dlg": {
-      "pl": "Robi się późno... I czuję przywołanie alkoholu z zewnątrz. Hook, ty nędzniku. Gdzie ty, do diabła, jesteś? Chętnie wyszedłbym na chwilę, ale mam zobowiązania.",
+      "pl": "Noc już, chętnie bym wyskoczył na kielicha… Ale ten Hook jak nie wracał, tak nie wraca, tsk. Nawet jakbym chciał się urwać, to nie mogę.",
       "kr_sha256": "f22f7e4cddc98c13f7374e540ac97dfbe7ee4eb4b057eca56d9a99d4428a82ba",
-      "en_sha256": "64d3811095e1c9093a6060bc86bbd8205dc8611320561aa8185b7a56d6e44ccb",
-      "origin": "ai"
+      "en_sha256": "64d3811095e1c9093a6060bc86bbd8205dc8611320561aa8185b7a56d6e44ccb"
     },
     "dataList[id=lobby_noon_11207_1].desc": {
       "pl": "Popołudniowe powitanie",
@@ -193,10 +176,9 @@
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
     },
     "dataList[id=lobby_noon_11207_1].dlg": {
-      "pl": "Lunch? Na statku? Lunch nie jest rzeczą w życiu żeglarza, przyjacielu. Po prostu jedz, kiedy zaczynasz czuć głód. Jeśli jednak ukradniesz z naszej spiżarni... To już jest proszenie się o przywiązanie do masztu.",
+      "pl": "Na statku nikt sobie spokojnie obiadków nie szykuje. Jak zgłodniejesz, to jest pora na jedzenie i tyle.\nOczywiście kto bez pozwolenia grzebie w spiżarni, ląduje przywiązany do masztu.",
       "kr_sha256": "be1de3a4bb2725ab86570d405c707937a82b0b24e63f0a86ce44d30e0a95c7d6",
-      "en_sha256": "510f99a7487d80623a62c88f8bc7c8a9ec4b62764eca065d56337befec5ba624",
-      "origin": "ai"
+      "en_sha256": "510f99a7487d80623a62c88f8bc7c8a9ec4b62764eca065d56337befec5ba624"
     },
     "dataList[id=neglect_11207_1].desc": {
       "pl": "Bezczynność",
@@ -204,10 +186,9 @@
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
     "dataList[id=neglect_11207_1].dlg": {
-      "pl": "Wzdycham~ Robienie takiej nudnej biurkowej roboty na portowcu... Sprawia, że tęsknię za dniami, gdy Hook i ja żeglowaliśmy wielkie Jeziora, grabiąc skarby, statki...",
+      "pl": "Fiuu~ Jak tak sterczę na statku portowym przy jakiejś pierdółkowej robocie, to aż tęsknię za czasami, kiedy z Hookiem łupiliśmy statki na jeziorze…",
       "kr_sha256": "2e09183fb1d9f1a8290064deae4751a87acac7da7a50978a1c57319a16831c84",
-      "en_sha256": "4c5d87c51a6a88e023db4853e68a82e51c35f7bc6573ff61cc2e4309d9ba12e4",
-      "origin": "ai"
+      "en_sha256": "4c5d87c51a6a88e023db4853e68a82e51c35f7bc6573ff61cc2e4309d9ba12e4"
     },
     "dataList[id=smalltalk_11207_1].desc": {
       "pl": "Rozmowa 1",
@@ -215,10 +196,9 @@
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
     },
     "dataList[id=smalltalk_11207_1].dlg": {
-      "pl": "Perfuma Syreny nie jest tak zyskownym przedsięwzięciem. Trzeba rozgałęziać się jak kraken. Wywiady, olej Wieloryba, albo nawet ludzie!",
+      "pl": "Na perfumach z syren kokosów nie ma. Kasa przychodzi dopiero, jak się sięga po wszystko po trochu. Informacje, tran wielorybi… ludzie!",
       "kr_sha256": "052b8056e8e9b710ffbcdde6bcf2bd33df4ade7e77944d9f0feabcc5e3623dda",
-      "en_sha256": "86dfd90c481463cb006ce5db9cec07c17f519745e496415e4125b1b297636524",
-      "origin": "ai"
+      "en_sha256": "86dfd90c481463cb006ce5db9cec07c17f519745e496415e4125b1b297636524"
     },
     "dataList[id=smalltalk_11207_2].desc": {
       "pl": "Rozmowa 2",
@@ -226,10 +206,9 @@
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
     "dataList[id=smalltalk_11207_2].dlg": {
-      "pl": "Co, wtykamy zbyt wiele gniazd szerszeni? Cóż, to po prostu życie pirata. ... Poza tym, mamy kogoś, kto na nas uważa.",
+      "pl": "Że wszędzie węszymy i rozrabiamy? No, piraci, to chyba normalne, nie? … My mamy też solidne plecy.",
       "kr_sha256": "dde10fceec56f8c6e764c67e48242b5b418acf943582ebb6649bf8582a5cab88",
-      "en_sha256": "b9a9c2528a511095dfa9a960bccbc89662bbdf9e6b59c223713b56c3f81e9a8d",
-      "origin": "ai"
+      "en_sha256": "b9a9c2528a511095dfa9a960bccbc89662bbdf9e6b59c223713b56c3f81e9a8d"
     },
     "dataList[id=smalltalk_11207_3].desc": {
       "pl": "Rozmowa 3",
@@ -237,10 +216,9 @@
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
     },
     "dataList[id=smalltalk_11207_3].dlg": {
-      "pl": "Hej, zaczekaj. Zaczekaj. Zakładnicy? Odrobinę chropawie nazywać ich tak, co? Po prostu mamy... bardzo ważnych gości w interesach. I po prostu popisujemy się trochę tym twardzielskim aktem.",
+      "pl": "Oj, chwila, chwila. Zakładnicy? Ostre słowo~ My tylko gościmy ważnych dla naszego interesu klientów. Tyle że trochę twardą ręką.",
       "kr_sha256": "1137c0037fb7c91148d9c25816b6c5f37fb6108a915fe2af78cc272e7f88f143",
-      "en_sha256": "0c9d1e176b7889366272bb0bd835a67978d87c8005389dea9875b24836c7e9ed",
-      "origin": "ai"
+      "en_sha256": "0c9d1e176b7889366272bb0bd835a67978d87c8005389dea9875b24836c7e9ed"
     },
     "dataList[id=smalltalk_11207_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
@@ -248,10 +226,9 @@
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
     "dataList[id=smalltalk_11207_4].dlg": {
-      "pl": "Uh huh. Taa taa. To jest groźba. Chodź z nami, albo dam twej czaszce nową dziurę do oddychania. Nie, nie zamierzam strzelać. Pociski są drogie, wiesz. Zamiast tego... pozwól, że przedstawię ci mój hak właśnie tutaj.",
+      "pl": "A, no tak, tak. To jest groźba. Jak teraz z nami nie pójdziesz, będziesz miał w łbie dziurę na przewiew, mówię ci. Nie, nie, kule są drogie, więc zrobię ją tym hakiem.",
       "kr_sha256": "1259d58b45f72e41140067c811cf472da34154f9f0c44c990891a5912607b8c1",
-      "en_sha256": "4834fc246da003d9dce99126c1e982873623182f2c03d83448d9c6349caad814",
-      "origin": "ai"
+      "en_sha256": "4834fc246da003d9dce99126c1e982873623182f2c03d83448d9c6349caad814"
     },
     "dataList[id=smalltalk_11207_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
@@ -259,10 +236,9 @@
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
     },
     "dataList[id=smalltalk_11207_5].dlg": {
-      "pl": "Teraz po prostu idź naprzód i odpocznij w tamtym kontenerze transportowym, okej? Czekaj~ Cz cz! Czemu dygoczesz? Będziesz miał mnóstwo czasu na to, kiedy przytulnie umieścimy cię w tamtej chłodni. Nie marnuj teraz sił~",
+      "pl": "Tylko na chwilkę do kontenera, na chwilkę~ Sss! Czego już się tak trzęsiesz?\nW środku i tak będziesz się trząsł z zimna, nie trać sił zawczasu~",
       "kr_sha256": "2c269651609a67d475e68a453ec4b7fea80db25578c5cb82d0cad4a01055b944",
-      "en_sha256": "f638e9ccbba88df5222e8c8d2ee12f7fdfbcbf67c82ad64ee5a0b964255c1371",
-      "origin": "ai"
+      "en_sha256": "f638e9ccbba88df5222e8c8d2ee12f7fdfbcbf67c82ad64ee5a0b964255c1371"
     }
   }
 }

@@ -167,41 +167,41 @@ Czuję na nowo, że w tych krokach nie ma woli, i na usta wypływa mi cierpki, p
 
 ## Pierwszy oficer Pequoda: historia Yi Sanga
 
-**Yi Sang** (*Pequod*): See! Is this approach not much more convenient?
-**Marynarze** (*Pequod*): Oh, ooh...
-The child was pointing at something with a gentle smile on his face.
-This plank of wood was once used to tie the sails to a mast, but now its primary function was to suffer as a practice target for the sailors.
-The plank was riddled with hundreds of marks from various weapons...
-But the deepest marks were the most recent, made by none other than the child himself.
-**Yi Sang:** The secret, dear fellows, is alacrity. This isn't to say that you mustn't hurl your weapons with your weight behind it. However...
-Wielding his spear, the child adjusted his stance once again.
-The spear was long and narrow, yet keenly whetted. It was perfect for both swinging and stabbing motions.
-**Yi Sang:** Once the weapon has punctured the flesh of your foe, alter your center of gravity like so. This maneuver shall be followed by...
-**Zmieszany marynarz** (*Pequod*): W-wait. Wait. That move looks way too advanced for us.
-**Osłupiały marynarz** (*Pequod*): Yeah. What kind of explanation is that, boss? That's like if we were in an art class and you asked us to draw a whole owl from two circles.
-**Yi Sang:** ... Is that so?
-The child made a peculiar expression as he rubbed his chin.
-He was probably starting to wonder if his instructions weren't getting through to the junior sailors.
-He was hoping that, with these training exercises, he could train the sailors to be stronger. So that more of them would survive when facing the inevitable Waves...
-... but it was no easy task.
-Facing the Waves, challenging the Whales... always resulted in losses.
-Lucky sailors met a swift death or were swept away to the sea by the Waves.
-Some unlucky, wounded sailors survived the encounters with the Whales. This meant that they had to watch as their own bodies and minds were slowly overwritten by that of the Mermaids.
-"... Lower the skiff."
-The Captain often ordered the child to lower the skiff.
-And the child knew exactly why. On the Pequod, no one was allowed to die. Not without the Captain's explicit orders.
-But there had to be some other explanation for their disappearances, and that was what the skiff was for.
-The child used to protest the Captain's orders.
-"We could have at least tried to save them." "Why did the ship have to sail directly into the Waves? Why now?"
-... But now, the child knew.
-The first mate still answers directly to the Captain. And the Captain could not be defied.
-That's why the child let the sailors play their silly pranks on him.
-That's why the child spent so much time trying to teach the junior sailors how to fight with these training sessions.
-But watching them disappear one by one from the ship made the child realize something. That in the end, nothing he did mattered.
-**Yi Sang:** "... Once this voyage is over."
-He had naught but a single wish left.
-And the most he could do to speed the voyage on even a little bit... was to obey the Captain of the Pequod without question.
-To obey Captain Ishmael.
+**Yi Sang** (*Pequod*): Proszę! Czyż tak nie jest o wiele łatwiej?
+**Marynarze** (*Pequod*): O, ooo…
+Yi Sang z dobrodusznym uśmiechem wskazywał na coś palcem.
+Belka, na której niegdyś wisiał żagiel, była już tylko złomowanym drewnem i cieszyła się wielkim wzięciem jako cel ćwiczebny dla marynarzy.
+Zostały na niej ślady setek przeróżnych ostrzy.
+A najgłębsze z nich powstały przed chwilą.
+**Yi Sang:** Sekret tkwi w szybkości. Nie twierdzę, panowie, że nie należy wkładać w broń ciężaru ciała, jednakże…
+Yi Sang znów uniósł włócznię i poprawił postawę.
+Długa i smukła, lecz świetnie naostrzona, była jak stworzona do lekkich, szybkich pchnięć i cięć.
+**Yi Sang:** Otóż, gdy broń już się wbije, należy od razu przenieść środek ciężkości. W ten sposób…
+**Zmieszany marynarz** (*Pequod*): Nie, chwila, chwila… Przecież tak od razu tego nie zrobimy, prawda?
+**Osłupiały marynarz** (*Pequod*): No właśnie. Co to w ogóle za tłumaczenie… To jak prymus, który mówi, że wystarczy się uczyć z podręcznika…
+**Yi Sang:** … Doprawdy?
+Yi Sang z niewyraźną miną pogładził się po brodzie.
+Pewnie zaczął się zastanawiać, czy jego sposób tłumaczenia w ogóle trafia do marynarzy.
+Miał nadzieję, że dzięki takim ćwiczeniom staną się silniejsi i nauczą się, jak przeżyć, gdy przyjdą fale…
+Tylko że to nie było łatwe.
+Kiedy nadchodziły fale i pojawiały się wieloryby, ktoś zawsze musiał paść ofiarą.
+Śmierć albo zniknięcie bez śladu w odmętach jeziora to jeszcze był łut szczęścia.
+Przeciętni marynarze, ani słabi, ani dość silni, odnosili w walce z wielorybami rany i musieli patrzeć, jak powoli zmieniają się w syreny.
+“… Spuścić łódkę.”
+Kapitan często wydawała mu ten rozkaz.
+Yi Sang aż za dobrze rozumiał jego cel. Bez rozkazu kapitana Pequoda nikt na tym statku nie miał prawa umrzeć.
+Żeby móc twierdzić, że nikt nie zginął ani nie zmienił się w syrenę, potrzebny był pretekst, który by to przysłonił.
+Na początku Yi Sang buntował się przeciw temu rozkazowi.
+Czy nie dało się ich uratować? Czy w ogóle trzeba było płynąć prosto na fale właśnie teraz? I tak dalej…
+Ale w końcu zrozumiał.
+Zrozumiał, że jako pierwszy oficer nie może sprzeciwić się kapitanowi.
+Dlatego… udawał, że nie zauważa, i dawał się nabierać na głupie żarty marynarzy.
+I wciąż pokazywał im ćwiczenia walki, które niewiele dawały, w nadziei, że choć trochę rzadziej będzie musiał wydawać ten rozkaz.
+Ale patrząc, jak ludzi na pokładzie ubywa, zrozumiał, że to wszystko nic nie daje.
+**Yi Sang:** … Byle tylko ten rejs dobiegł końca.
+Jego pragnienia skurczyły się do tej jednej drogi.
+Doszedł do wniosku, że rejs najszybciej się skończy, jeśli będzie oficerem wiernym każdemu słowu kapitana.
+Kapitana Pequoda, Ishmael.
 
 ## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Yi Sanga
 

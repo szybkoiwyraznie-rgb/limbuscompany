@@ -958,30 +958,30 @@ Na początku walki, jeżeli Szybkość wszystkich sojuszników jest wyższa niż
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** O—oh, I'm sorry! W-was I too rough...?!
-- **Poranne powitanie:** Ah, hello~ Having a good morning today? You're looking pretty upbeat!
-- **Popołudniowe powitanie:** How about we grab lunch together today— Ah, uh... Give me a second. Haah, I'm sorry. My coworkers are calling me over, and I shouldn't refuse them.
-- **Wieczorne powitanie:** I love breathing in the night air. It helps me focus solely on my sword... All I can see are the tip of my blade and my enemy's throat.
-- **Rozmowa 1:** Sometimes... I wonder if the sword is wielding me and not the other way around. I sometimes lose myself and get too aggressive, even during a friendly spar.
-- **Rozmowa 2:** I'm a bit all over the place, and I make a lot of mistakes... but I like it here! My coworkers are so nice to me. Mmm... Sometimes, they give me worried looks, though. I guess they're worried that I might stumble into another blunder?
-- **Rozmowa 3:** So uh... I just need to use my arm to... Woaaah?! Did I do that right...? I can just topple them, just like that?!
-- **Rozmowa po synchronizacji 1:** Imagine that the end of the blade is already touching the enemy's vitals. Did you ever learn about the exercise where you can make your fingers touch just by imagining it really hard? It's just like that. See?
-- **Rozmowa po synchronizacji 2:** When I'm ready to duel, my surroundings fade away. A part of me does, too. There is nothing before me but the enemy in a dark, dark place.
-- **Bezczynność:** Ah! I'm finally free from work! Now we can talk... Ah, where are you?
-- **Synchronizacja:** I'll show you impeccable focus. Though you will never see as I do.
-- **Wybór do składu:** Is it work?
-- **Wejście na etap:** Focus... on the tip of my blade...
+- **Pozyskanie Tożsamości:** O, och! Przepraszam! Czy t-to było za dużo…?!
+- **Poranne powitanie:** D-dzień dobry~ Ma pan dziś rześki poranek? Dobrze pan wygląda!
+- **Popołudniowe powitanie:** To może zjemy dziś razem obiad… Ach, och… Chwileczkę… Haa, przepraszam. Dziś też wołają mnie inni koledzy… Trudno mi odmówić.
+- **Wieczorne powitanie:** Bardzo lubię zapach nocnego powietrza. Wtedy najłatwiej… skupić się na samym mieczu, można by rzec. Widzę tylko czubek ostrza. I przeciwnika.
+- **Rozmowa 1:** Czasem… mam wrażenie, że to miecz mnie prowadzi. Nawet na sparingu, kiedy się ocknę, ciało jest już daleko przede mną, wie pan?
+- **Rozmowa 2:** Zawsze robię wszystko byle jak i często się mylę… ale koledzy są dla mnie tacy mili, że dobrze mi się tu żyje! Hm… Choć czasem patrzą na mnie z przerażeniem. Może denerwują się, że znowu coś zepsuję?
+- **Rozmowa 3:** Eee, czyli… rękę trzeba tak… Uooo?! Dobrze to robię…? Czy ten pan powinien się tak przewracać?!
+- **Rozmowa po synchronizacji 1:** Trzeba myśleć, że czubek miecza już dotyka czułego punktu przeciwnika. Jakby zbliżać do siebie czubki dwóch palców, aż w pewnej chwili się zetkną. O, widział pan?
+- **Rozmowa po synchronizacji 2:** Otoczenia prawie nie widzę. Siebie samego też nie. Kiedy jestem gotów… w ciemnej przestrzeni zostaje tylko przeciwnik w pojedynku.
+- **Bezczynność:** Ach! Chyba mam teraz trochę wolnego. Może teraz porozmawiamy… Och, nie ma pana?
+- **Synchronizacja:** Pokażę panu doskonałe skupienie. Choć tego, co ja widzę, pokazać nie mogę.
+- **Wybór do składu:** Jest robota?
+- **Wejście na etap:** Patrzę… na czubek miecza…
 - **Wybór w walce:** …
-- **Rozpoczęcie ataku:** There it is.
-- **Przełamanie wroga:** More.
-- **Przełamanie:** Hah?!
-- **Pokonanie wroga:** I've hit all of your vital areas.
-- **Własna śmierć:** Huh? No... I thought... the duel was... going well...
-- **Udana próba:** Hmph... Huh? That worked?
-- **Nieudana próba:** That didn't work? Then how about here? No, here?!
-- **Zwycięstwo:** Well, that worked out... somehow! Whew, I guess I didn't make any mistakes this time.
-- **Zwycięstwo EX CLEAR:** More... Oh hey, guys! Uh... why are you backing away?
-- **Porażka:** It can't end like this. I have—I know I can do better!
+- **Rozpoczęcie ataku:** Tam jesteś.
+- **Przełamanie wroga:** Jeszcze za mało.
+- **Przełamanie:** Hę?!
+- **Pokonanie wroga:** Wszystkie czułe punkty przebite.
+- **Własna śmierć:** Co? Jak to… Przecież dobrze… mi… szło.
+- **Udana próba:** Hm… Oj, już załatwione?
+- **Nieudana próba:** Nie tak? To tutaj, nie. Tutaj!
+- **Zwycięstwo:** Jakoś… udało się zakończyć! Uff, chyba tym razem nic nie zepsułem?
+- **Zwycięstwo EX CLEAR:** Jeszcze za mało… Och, wszyscy! Eee…? Czemu się tak cofacie?
+- **Porażka:** To nie może się tak skończyć. Mogę jeszcze, jeszcze lepiej!
 
 ### 000 Fikser Biura Jutrzenka — Sinclair
 

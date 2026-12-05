@@ -137,66 +137,66 @@ Z rześkim uśmiechem na twarzy.
 
 ## Młodsza Siostra Środkowego Palca: historia Don Quixote
 
-**Don Quixote** (*Środkowy Palec*): 'Tis true honor that I was availed the chance...
-**Don Quixote:** ... to be a squire to none other than the Big Brother himself!
-**Don Quixote:** And that is not all! I am brought to tears that I have been deemed enough to be made a member of the Middle!
-**Don Quixote:** How... could have I known, that a FINGER hath deemed me worthy...?!
-**Zmęczony Młodszy Brat** (*Środkowy Palec*): Ahm. H-ha ha...
-**Wyluzowany Młodszy Brat** (*Środkowy Palec*): Hey, new girl... We like your energy, we really do. But Big Brother'll be here soon. So...
-**Zmęczony Młodszy Brat:** ... let's try to watch our manners for now. 'kay?
-**Don Quixote:** Hup! Q-quite!
-With a most dramatic and exaggerated expression, the child shuts her mouth. Then she straightened her back and politely placed one palm over the other.
-**Don Quixote:** Khm! Hm. Hmm...
-But there was a tempest of words whirling behind the child's shut, yet restlessly trembling, mouth. If anyone were to give her a chance... it would come pouring out like a cascade.
-With everyone lined up so neatly along the walls, the mood seemed somewhat serious in this hallway. Some might say that the child could not possibly fit in to such a group, but...
-... looking closer would reveal that even the other members were secretly giggling and whispering amongst each other in low voices. Maybe this organization is more laid back and tight-knit than it initially appeared.
-Well, maybe not as loud as this child, but still.
-**Don Quixote:** Ah! There he arriveth...!
-An intimidating figure could be seen confidently walking from the other end of the hallway.
-**Don Quixote:** By the... Behold, the density of tattoos on his magnificence...!
-His entire body was covered with the augmentation tattoos of the Middle. With each vengeance carried out, a Middle member would gain the right to add a single tattoo. There was this unseen aura about him, as though he could defeat dozens of enemies all on his own...
-His overwhelming aura made the child's skin tingle merely by proximity.
-**Starszy Brat** (*Środkowy Palec*): Lookin' lively, boys and girls. Everything good?
-**Don Quixote:** Ooohh... Oho...
-**Don Quixote:** How hath he found the time to enumerate so many Vengeances? Carrying them out alone must have been a trial! To fill that gargantuan Book to the brim with grievances must require more than mere scribbling with a pencil—
-**Starszy Brat:** ... Khm.
-**Starszy Brat:** Who's this kid?
-**Wyluzowany Młodszy Brat:** Ah, she's our new family. Bit of a chatterbox, but she's pretty capable.
-**Don Quixote:** Ahm...!
-**Starszy Brat:** Is that so... Yeah, I can see that.
-**Starszy Brat:** Hm. A new Sister, huh? Now this is an occasion deserving of a proper evening party.
-**Don Quixote:** Par...ty...!
-**Starszy Brat:** Too bad I'm a bit busy this evening. I'll leave it up to you guys to take care of it. Here, take this card. Get whatever you want.
-**Zmęczony Młodszy Brat:** Thank you, Big Brother!
-**Starszy Brat:** And good luck to you, new girl. I've got some business to take care of at a different portship, so I'll be gone for a while.
-**Młodsi Bracia** (*Środkowy Palec*): Yessir!
-As soon as the Big Brother turned the corner of the hallway, waving his hand...
-**Don Quixote:** D-d-d-d-didst thou see that! D-d-d-d-didst thou hear?!
-**Don Quixote:** Sir Big Brother, he... he hath beheld mine countenance in his eyes! And plans to host a party in my honor!
-**Wyluzowany Młodszy Brat:** Geez, the girl's got a whole loudspeaker in her lungs or somethin'. Heh, good for you though, good for you~
-**Zmęczony Młodszy Brat:** We do that for every new member, y'know? No need to lose your head over it.
-**Don Quixote:** I! LOVE! TO! PAR-TAY!!
-**Zmęczony Młodszy Brat:** Well, if ya love to party that much, let's try finishing our chores early today so we can get right to it, huh?
-**Wyluzowany Młodszy Brat:** Yeah, let's make this quick. 'Kay?
-**Don Quixote:** WELL!!! SAID!!!
-How will this child even fit in at a place like this? ... One might wonder.
-But it is often the case that... such a simple mind can bring the best results.
-**Don Quixote:** PAR-TAY! PAR-TAY!
-**???:** Kuh... Ugh...
-As long as a reward is in sight... their work efficiency will skyrocket.
-**Don Quixote:** Behold! Thy sins enumerated in this very Book!
-**Don Quixote:** I must leave this place posthaste for a PAR— ah, for a business! Resist not and accept thy punishment with dignity!
-**???:** I-I didn't know! I didn't...! I didn't know they were one of the Middle—
-**Don Quixote:** I! CARE! NOT!
-**???:** Augh...
-**Don Quixote:** Thou art evil! For it is evil to speak so ill of the brotherhood, the sisterhood of the Middle, to not take the Middle's side! Fie on thee!
-**Don Quixote:** With mine vengeance, and with mine justice and thy sin, I shall add another tattoo to myself!
-**Wyluzowany Młodszy Brat:** She's really beating the crap outta that one, huh... And with such a bright smile, too...
-**Zmęczony Młodszy Brat:** Betcha she'll go far. She won't be one of us juniors for long. We better make the party something to remember then, eh?
-**Wyluzowany Młodszy Brat:** Oi, Don Quixote! Craving anything in particular for the party?
-**Don Quixote:** I! WANT! TO! EAT! ICEEE-CRRREAM!
-The child carries out the vengeance of the Middle, shouting the name of her current cravings from the top of her lungs.
-Truly, an individual most fit for the Middle.
+**Don Quixote** (*Środkowy Palec*): Ja, powiadam wam!
+**Don Quixote:** Zaiste, toż to zaszczyt służyć u boku samego Starszego Brata!
+**Don Quixote:** Jużci samo przyjęcie w szeregi Środkowego Palca wzrusza mnie do łez!
+**Don Quixote:** Jakżeż ja…! Jakżem mogła wiedzieć! Że Palec sam mnie zechce…!
+**Zmęczony Młodszy Brat** (*Środkowy Palec*): Ekhm, ha, ha, ha…
+**Wyluzowany Młodszy Brat** (*Środkowy Palec*): Słuchaj, nowa… Fajnie, że masz tyle energii, ale zaraz przyjdzie Starszy Brat, więc…
+**Zmęczony Młodszy Brat:** Może postoimy chwilę z buzią na kłódkę, dobra?
+**Don Quixote:** Hup! D-dobrze!
+Don Quixote przesadnie mocno zacisnęła usta, które przed chwilą trajkotały bez ustanku, grzecznie złożyła ręce i wyprostowała plecy jak struna.
+**Don Quixote:** Khm, hm, hmm…
+Ale wargi wciąż jej drgały, jakby tylko czekała, aż ktoś da jej okazję, żeby wylać z siebie wodospad słów.
+Ludzie ustawieni wzdłuż korytarza mieli dość uroczyste miny, co niezbyt pasowało do jej usposobienia, ale…
+Skoro i oni po cichu chichotali i szeptali między sobą, można było pomyśleć, że ta grupa z natury jest raczej wyluzowana i zżyta.
+Oczywiście nie aż tak hałaśliwa jak ona.
+**Don Quixote:** Ach, nadchodzi…!
+Tak jak szepnęła, z drugiego końca korytarza powoli nadchodził ktoś o potężnej posturze.
+**Don Quixote:** Na Boga… Patrzcie, jak gęsto pokryty jest tatuażami… Ileż urazów musiał wyrównać…!
+Całe jego ciało pokrywały tatuaże wzmacniające, właściwe tylko Środkowemu Palcowi, które można sobie dodać za każdą wyrównaną urazę. Bił od niego taki duch, jakby sam jeden mógł się rozprawić z kilkudziesięcioma ludźmi naraz…
+Wyglądał tak przytłaczająco, że bez przesady można rzec, iż otaczała go potężna siła, i Don Quixote czuła na własnej skórze, jak przechodzą ją ciarki.
+**Starszy Brat** (*Środkowy Palec*): No, widzę, że wszyscy w formie. Wszystko w porządku?
+**Don Quixote:** Ooo… Oho…
+**Don Quixote:** Jakimże sposobem spisał tyle urazów? Wszak samo wymierzanie zemsty musiało go tak zaprzątać! By zapełniać księgę większą niż moja, nie wystarczy zapewne gryzmolić ołówkiem, jeno…
+**Starszy Brat:** … Khm.
+**Starszy Brat:** A to kto?
+**Wyluzowany Młodszy Brat:** A, to nowa w rodzinie. Trochę gaduła, ale robotę zna.
+**Don Quixote:** Hmhm…!
+**Starszy Brat:** Tak? No, widać.
+**Starszy Brat:** Hm, jak przyszedł ktoś nowy, to trzeba by wyprawić wieczorem imprezę.
+**Don Quixote:** Im… pre… za…!
+**Starszy Brat:** Ja dziś jestem zajęty. Załatwcie to sami. Macie, tu karta.
+**Zmęczony Młodszy Brat:** Dziękujemy!
+**Starszy Brat:** Powodzenia, nowa! Ja mam dziś sprawę na innym statku portowym, więc wiecie.
+**Młodsi Bracia** (*Środkowy Palec*): Tak jest!
+Gdy ten, którego zwano Starszym Bratem, zniknął w głębi korytarza, machając na pożegnanie…
+**Don Quixote:** Wi-wi-wi-wi-widzieliście?! Sły-sły-sły-sły-słyszeliście?!
+**Don Quixote:** Starszy Brat mnie dostrzegł! Rzekł, że wyprawi dla mnie im-pre-zę!!!
+**Wyluzowany Młodszy Brat:** Ała, ale głośna… Heh. No, ciesz się, ciesz.
+**Zmęczony Młodszy Brat:** Zawsze to robimy, jak ktoś nowy dochodzi. Aż tak cię to cieszy?
+**Don Quixote:** Ja! Imprezy! Uwielbiam!!
+**Zmęczony Młodszy Brat:** To jak chcesz się nacieszyć tą swoją imprezą, trzeba szybko skończyć dzisiejszą robotę, nie?
+**Wyluzowany Młodszy Brat:** Migiem tam i z powrotem, co?
+**Don Quixote:** Zgo!!! Da!!!
+… Czy ktoś taki naprawdę odnajdzie się w życiu Syndykatu? Pewnie można by mieć wątpliwości.
+Ale, o dziwo, takim prostolinijnym ludziom najłatwiej jest powierzać zadania.
+**Don Quixote:** Im-pre-za, im-pre-za!
+**???:** Khhh, ugh…
+Wystarczy dać im wyraźną motywację… a wydajność pracy wystrzeli w górę.
+**Don Quixote:** Hej, ty! Czyż nie widzisz, że twe przewiny spisane są w tej oto księdze?!
+**Don Quixote:** Mam wieczorem pilną im… znaczy, sprawę! Nie opieraj się już i stój spokojnie!
+**???:** Nie wiedziałem, nie wiedziałem…! Gdybym wiedział, że to ktoś ze Środkowego Palca…
+**Don Quixote:** Nie! Ob! Chodzi mnie to!
+**???:** Aaagh…
+**Don Quixote:** Już to, żeś wzgardził braterstwem Środkowego Palca i nie stanął po jego stronie, czyni cię złoczyńcą!
+**Don Quixote:** A ja! Wymierzę tę sprawiedliwość i wytatuuję sobie kolejną kreskę na znak zasłużonego odznaczenia!
+**Wyluzowany Młodszy Brat:** Ale z jaką minką ona leje ludzi…
+**Zmęczony Młodszy Brat:** Coś czuję, że taki talent nie będzie długo kisł wśród młodszych. Chyba trzeba zrobić porządną imprezę, co?
+**Wyluzowany Młodszy Brat:** Ej, Don Quixote! Masz na coś szczególną ochotę na imprezę?
+**Don Quixote:** Ja! Chcę! LOOODÓÓÓW!
+Wykrzykując łamanym od emocji głosem, na co ma ochotę, wymierzała zemstę Środkowego Palca…
+Nie sposób nie przyznać, że pasowała do niego jak nikt inny.
 
 ## Lobotomy E.G.O::Latarnia: historia Don Quixote — Lobotomy E.G.O:: Latarnia
 

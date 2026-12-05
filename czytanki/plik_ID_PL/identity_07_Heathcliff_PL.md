@@ -865,30 +865,30 @@ Zadaje więcej obrażeń w zależności od brakującego HP.
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** This rope. Hold on tight. ... Or sink.
-- **Poranne powitanie:** Sunrise. Time to start work. Work hard.
-- **Popołudniowe powitanie:** Mermaid fin jerky. Good nosh. What, not good enough for you?
-- **Wieczorne powitanie:** Nights are good. Sunset comes, before night comes. Shadow covers my body. Covers my tattoos.
-- **Rozmowa 1:** This... is shame. Engraved it myself, on my skin. Want to erase. But can't erase.
-- **Rozmowa 2:** The Middle branded my tongue. My speech. So I cut them up. Cut up my brain and my tongue. Did it to myself.
-- **Rozmowa 3:** This knot, called Desperate's Knot. Used in the Middle. Hard to undo.
-- **Rozmowa po synchronizacji 1:** Harpooneers kill Whale. Kill the Whale... and it'll be over. This voyage.
-- **Rozmowa po synchronizacji 2:** Never broke Captain's orders. Never. But no more. My way. Not her way. It's different now. Now... want to know my path.
-- **Bezczynność:** (Sounds of whetting a harpoon and tying ropes to it)
-- **Synchronizacja:** It is time. Time to kill the Whale. To destroy the Whale-heart. Time to escape.
-- **Wybór do składu:** Rope. Knot tight.
-- **Wejście na etap:** Let's go. Let's kill.
-- **Wybór w walce:** Want me to tie knot again? Desperate's Knot?
-- **Rozpoczęcie ataku:** Stab deep.
-- **Przełamanie wroga:** That one. Slowed. Easy target.
-- **Przełamanie:** Aagh...
-- **Pokonanie wroga:** End of voyage. Nearing.
-- **Własna śmierć:** Miss the sunset... the shimmering... sky...
-- **Udana próba:** Did it. Job done.
-- **Nieudana próba:** Can't do it. Someone else can do better.
-- **Zwycięstwo:** Killed everyone. Let's return. To ship.
-- **Zwycięstwo EX CLEAR:** No more heart beating. Even when all Whale hearts stop beating... to where I return?
-- **Porażka:** Must build coffin. Send me away. Put me in the coffin. So at least my body... finds way back to Cathy. One day...
+- **Pozyskanie Tożsamości:** Lina. Trzymaj mocno. … Jak nie chcesz pójść na dno.
+- **Poranne powitanie:** Słońce wstało. Bierz się do roboty. Rzetelnie.
+- **Popołudniowe powitanie:** Suszone mięso z płetw syreny. Dobre. A wam. Nie smakuje, czy co?
+- **Wieczorne powitanie:** Noc jest, dobra. Bo z nocą przychodzi zmierzch. I zakrywa. Moje ciało, tatuaże.
+- **Rozmowa 1:** To… wstyd. Sam go wyryłem, na skórze. Chcę zetrzeć, a nie mogę.
+- **Rozmowa 2:** Kryje się. Nawet w mowie, piętno. Środkowy Palec. Więc rozorałem. Mózg i język, sam.
+- **Rozmowa 3:** Ten węzeł, ze Środkowego Palca. Często go wiązaliśmy. Węzeł Rozpaczy. Byle co, go nie rozwiąże.
+- **Rozmowa po synchronizacji 1:** Harpunnik, zabija wieloryby. Jak zabiję wieloryba, to się skończy. Ten rejs.
+- **Rozmowa po synchronizacji 2:** Rozkazów kapitan, nigdy nie złamałem. Nigdy. Ale chyba, nie tak. Ja chcę iść, gdzie indziej. Teraz, chcę wiedzieć. Dokąd ja chcę iść.
+- **Bezczynność:** (Odgłos ostrzenia harpuna i wiązania węzłów)
+- **Synchronizacja:** Przyszedł, czas. Zabić wieloryba. Rozerwać serce. I odejść.
+- **Wybór do składu:** Lina, mocno zawiązana.
+- **Wejście na etap:** Idziemy, zabijać.
+- **Wybór w walce:** Zawiązać jeszcze raz? Węzeł Rozpaczy.
+- **Rozpoczęcie ataku:** Wbij głęboko.
+- **Przełamanie wroga:** Zwolnił, ten. Łatwo trafić.
+- **Przełamanie:** Ugh…
+- **Pokonanie wroga:** Bliżej, koniec rejsu.
+- **Własna śmierć:** Chciałbym, zobaczyć zmierzch… falujące… niebo.
+- **Udana próba:** Zrobione, załatwione.
+- **Nieudana próba:** Tego, nie umiem. Ktoś inny, zrobi to lepiej.
+- **Zwycięstwo:** Poderżnąłem. Gardła. Wszystkim. Wracajmy, na statek.
+- **Zwycięstwo EX CLEAR:** Nie słychać, bicia serca. Wszystkie wieloryby. Serca. Nawet jak staną. Czy będę miał? Dokąd wrócić.
+- **Porażka:** Trumnę, trzeba zbić. … Odeślij mnie. Włóż do trumny. Choć ciało. Do Cathy. Kiedyś…
 
 ### 000 Południowa Sekcja 3 Stowarzyszenia Öufi — Heathcliff
 

@@ -84,6 +84,15 @@
    "opis": "Zwrotka Tłumacza 7.1 (E-113; korekta LC_PL7 z Dysku, LC_PL7.1.zip MD5 a76aa640…8308): w repozytorium tylko 12 zmienionych plików — sceny identity-01…12 (historie Tożsamości). 443 poprawione linie PL, głównie „dziecko” (아이) zastąpione imieniem lub zaimkiem Grzesznika z właściwym rodzajem; pozostałe 76 plików identyczne z LC_PL7."
   },
   {
+   "id": "LC_PL8",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL8"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Zwrotka Tłumacza 8 (E-116; LC_PL8.zip z Dysku, MD5 fe903c39…ebf5; te same 88 plików co LC_PL7/7.1): w repozytorium tylko 16 zmienionych plików — historie i karty (a) 8 Tożsamości: Pierwszy oficer Pequoda Yi Sang (P10107), Młodsza Siostra Środkowego Palca Don Quixote (P10306), Zastępca kierownika LCCB Ryōshū (P10406), Młodszy Brat Środkowego Palca Meursault (P10507), Harpunnik Pequoda Heathcliff (P10707), Dyrektor Sekcji 4 Stowarzyszenia Cinq Sinclair (P11008), Sekcja 4 Stowarzyszenia Cinq Outis (P11106), Zastępca kapitana Piratów Dwóch Haków Gregor (P11207). 587 nowych przekładów (386 linii historii, 201 w kartach: opis, kwestie Tożsamości) i 2 zmiany: umiejętności Ryōshū z Sekcji 6 Seven 슬래시 Cięcie → Slash, 스워시 Zamaszyste cięcie → Swash (zgodnie z Upper Slash)."
+  },
+  {
    "id": "R01",
    "pochodzenie": "ai",
    "sciezki": [
@@ -281,6 +290,14 @@
     "zwrotki/ai/K19_mowcy_ID"
    ],
    "opis": "Słownik mówców i tytułów (E-114): przekład AI imion mówców, tytułów mówców i imion z tabeli modeli w historiach Tożsamości oraz w scenach z kwestiami Tłumacza (polecenie Właściciela 5.12.2026: „Przetłumaczysz na razie t?” — wyjątek od D-13). 414 pozycji (207 imion mówców, 11 imion postaci, 196 tytułów; w tym 2 napisy istniejące tylko w EN historii Heathcliffa P10705: „Heathcliff”, „Sojusz Wyzwolenia Techniki”), których Tłumacz nie wypełnił w `mowcy-i-miejsca.md`. Tytuły Tożsamości dokładnie z Personalities (Tłumacz), pozostałe nazwy wg form Tłumacza (Inkwizytor, proteza, Krwiopijca, Starszy Brat Środkowego Palca, Sekcja N Stowarzyszenia X…) i D-14; formy żeńskie dla kobiet zgodnie z kanonem. Pochodzenie ai — każdy wpis Tłumacza ma pierwszeństwo, importer go nie nadpisuje."
+  },
+  {
+   "id": "K20",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K20_odmiana_z_LC_PL8"
+   ],
+   "opis": "Korekta (E-116): opisy Tożsamości (Personalities desc) w tekstach AI z odmianą jak u Tłumacza w LC_PL8 — „N-ta Tożsamość Gregora / Sinclaira” zamiast nieodmiennego „Gregor / Sinclair” (34 wpisy; tabela `paczki_ai/K20_odmiana_desc.tsv`, `tools/korekta_ai.py podmiany`)."
   }
  ]
 }

@@ -129,8 +129,7 @@
     "dataList[id=10107].desc": {
       "pl": "Siódma Tożsamość Yi Sanga",
       "kr_sha256": "8569407da6280418810808b352019440421e8ef4acf4d4f74bb5f3893081c782",
-      "en_sha256": "ef101e9151de22ca32d9e9e856bd2a88fc58b3ea67491d6ad1f46e1c1ca47b15",
-      "origin": "ai"
+      "en_sha256": "ef101e9151de22ca32d9e9e856bd2a88fc58b3ea67491d6ad1f46e1c1ca47b15"
     },
     "dataList[id=10107].name": {
       "pl": "Yi Sang",
@@ -804,8 +803,7 @@
     "dataList[id=10306].desc": {
       "pl": "Szósta Tożsamość Don Quixote",
       "kr_sha256": "0bd67a52257c6a89310d12d31b93acac407898b291a209e7882989ce32b4fc7a",
-      "en_sha256": "c62057eff317a35b61ed9c52a00c7a499370295ca48819ecfe5e78c2f1d5114a",
-      "origin": "ai"
+      "en_sha256": "c62057eff317a35b61ed9c52a00c7a499370295ca48819ecfe5e78c2f1d5114a"
     },
     "dataList[id=10306].name": {
       "pl": "Don Quixote",
@@ -1140,8 +1138,7 @@
     "dataList[id=10406].desc": {
       "pl": "Szósta Tożsamość Ryōshū",
       "kr_sha256": "f231ff42fb6de0653104615f260d2ab3fc86f66bb86f38135049c213856ee86c",
-      "en_sha256": "b83fe20898e333edc83190627a58f396e3472b6d502c4a844813612cfda1e201",
-      "origin": "ai"
+      "en_sha256": "b83fe20898e333edc83190627a58f396e3472b6d502c4a844813612cfda1e201"
     },
     "dataList[id=10406].name": {
       "pl": "Ryōshū",
@@ -1497,8 +1494,7 @@
     "dataList[id=10507].desc": {
       "pl": "Siódma Tożsamość Meursaulta",
       "kr_sha256": "de7a36a17b67cb4579c7bcc26528fb9129113f6dde46490c50ba9568af46a6da",
-      "en_sha256": "5e5d22036decbae4207998cf20e2207ca8fd8afcad61bd1ac6c7cb1d31df83c4",
-      "origin": "ai"
+      "en_sha256": "5e5d22036decbae4207998cf20e2207ca8fd8afcad61bd1ac6c7cb1d31df83c4"
     },
     "dataList[id=10507].name": {
       "pl": "Meursault",
@@ -2169,8 +2165,7 @@
     "dataList[id=10707].desc": {
       "pl": "Siódma Tożsamość Heathcliffa",
       "kr_sha256": "f6203184e18d851dab9f45e8ecfeb010485168ab23cbacfbb5d812ffe0f10957",
-      "en_sha256": "d077e71438e89384bfd8ee2d78b4a09c2688e781b3664b2044b2c6a5c0b0766d",
-      "origin": "ai"
+      "en_sha256": "d077e71438e89384bfd8ee2d78b4a09c2688e781b3664b2044b2c6a5c0b0766d"
     },
     "dataList[id=10707].name": {
       "pl": "Heathcliff",
@@ -3091,7 +3086,7 @@
       "en_sha256": "5096a5bcd7489f60561a3173c1a88208891d745fa0c2be8fc00a5091e9698472"
     },
     "dataList[id=11001].desc": {
-      "pl": "Pierwsza Tożsamość Sinclair",
+      "pl": "Pierwsza Tożsamość Sinclaira",
       "kr_sha256": "2079c1c560a890ef37389fb22fd6e9b91f3174d89c85bf7a1a7348a33792c899",
       "en_sha256": "a270cabd4722554cd28b97f14e91ccb8ebf466390ad490b4b3622aa11d4c3b65",
       "origin": "ai"
@@ -3112,7 +3107,7 @@
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542"
     },
     "dataList[id=11002].desc": {
-      "pl": "Druga Tożsamość Sinclair",
+      "pl": "Druga Tożsamość Sinclaira",
       "kr_sha256": "81712132671692c36b796efd0ab939bcec2f06a264ac4bcb607320f7bd0dbc4f",
       "en_sha256": "1bc2ca5310d4173b025cad2aa818eda67fabb6e47f4d31b432babb83bf2f679f",
       "origin": "ai"
@@ -3133,7 +3128,7 @@
       "en_sha256": "565a7e6db7bcdf742809293e2fae609e19c45992cfbc13e601d4eac8cda78007"
     },
     "dataList[id=11003].desc": {
-      "pl": "Trzecia Tożsamość Sinclair",
+      "pl": "Trzecia Tożsamość Sinclaira",
       "kr_sha256": "7237881665879e8a76009895640c1b63fdaf1fc43055345e10236fb1c6c7f3b4",
       "en_sha256": "6b9da2bb9a1a8967a81d3a5273637dcd19309de9a5d9358434ce60d2d27e3083",
       "origin": "ai"
@@ -3154,7 +3149,7 @@
       "en_sha256": "119243401682038cea374af36c10a4b15da79fd8e39053d0bb4b054fdebc5b49"
     },
     "dataList[id=11004].desc": {
-      "pl": "Czwarta Tożsamość Sinclair",
+      "pl": "Czwarta Tożsamość Sinclaira",
       "kr_sha256": "4877ba3a7b560a68d1f858e583a5dfce8d8860a7421cf7740ab6e0c23c5fa8db",
       "en_sha256": "3861b8274d29fb2d3e0a81dcdae3b0413ef231ac285c2d628d47b89718cf60ed",
       "origin": "ai"
@@ -3175,7 +3170,7 @@
       "en_sha256": "6864f6d2aed3644e2c0b221bd2b7bd61e48652d51edd0bc96a9d3f954125b5fb"
     },
     "dataList[id=11005].desc": {
-      "pl": "Piąta Tożsamość Sinclair",
+      "pl": "Piąta Tożsamość Sinclaira",
       "kr_sha256": "f5c6d47dd9f8f40494df9d468cf4056fdaad2a8d965b989b5e07784dd45fd03f",
       "en_sha256": "939f8826e5c8b0f723c67f0a04b537f729b434ea98d7c1e59d3983fc2442f3e2",
       "origin": "ai"
@@ -3196,7 +3191,7 @@
       "en_sha256": "4ee3e222e5f1bcddc2954fa32393b68b3865adc1de2754e0ffbfce6021a70a43"
     },
     "dataList[id=11006].desc": {
-      "pl": "Szósta Tożsamość Sinclair",
+      "pl": "Szósta Tożsamość Sinclaira",
       "kr_sha256": "daa77628f3f6e098a1dcd0086c97b8312ba7224e974233451e1537b684242218",
       "en_sha256": "ac4322e7f45bea565b36b261b17b6b319ae035b5952d8e2afa2ca6f7b94bbee1",
       "origin": "ai"
@@ -3217,7 +3212,7 @@
       "en_sha256": "dfd28bf229601a5c8c9b400471f4a9816f02fea3160c4603aa5d24157cbd7aeb"
     },
     "dataList[id=11007].desc": {
-      "pl": "Siódma Tożsamość Sinclair",
+      "pl": "Siódma Tożsamość Sinclaira",
       "kr_sha256": "900efad06e93c102e1f716b4952c85b8dc656c87f6f04e24978cc65439857204",
       "en_sha256": "abfb3918909775be51bcb80bccfe85fb96cf828eb6e7586f04eca77721255f4f",
       "origin": "ai"
@@ -3238,10 +3233,9 @@
       "en_sha256": "08a82f348b037c8db233e544aa4bdd21144ccdffe057d538c02fcfb8e3e2323c"
     },
     "dataList[id=11008].desc": {
-      "pl": "Ósma Tożsamość Sinclair",
+      "pl": "Ósma Tożsamość Sinclaira",
       "kr_sha256": "dde1eb5642b5c173b43d5d41d5ad7d8004c87cae551b77bce56e97199e872d66",
-      "en_sha256": "55a1f91b2140f84e7caa52248dbb2897ce0d92c6df9bdbdc744c2895edcf5812",
-      "origin": "ai"
+      "en_sha256": "55a1f91b2140f84e7caa52248dbb2897ce0d92c6df9bdbdc744c2895edcf5812"
     },
     "dataList[id=11008].name": {
       "pl": "Sinclair",
@@ -3259,7 +3253,7 @@
       "en_sha256": "0ee4fcf9a788f8c876c7891ac98dd2a8eeda1121a6e47006781ae512dfe55e92"
     },
     "dataList[id=11009].desc": {
-      "pl": "Dziewiąta Tożsamość Sinclair",
+      "pl": "Dziewiąta Tożsamość Sinclaira",
       "kr_sha256": "85582871037584628867edd370dbe0dd896927c747d1b69dfefc293e39a336f4",
       "en_sha256": "81b99e7359ba6ed107b27b4fd57b338e65a94c79dc2ab547395453ad06f40c8b",
       "origin": "ai"
@@ -3280,7 +3274,7 @@
       "en_sha256": "eda6e8167c0a7d428a0c4173d42767a0f1c3a86707e094d2c587a096e83bf4ee"
     },
     "dataList[id=11010].desc": {
-      "pl": "Dziesiąta Tożsamość Sinclair",
+      "pl": "Dziesiąta Tożsamość Sinclaira",
       "kr_sha256": "3e2d43699a51099926cc6dea3720b86bc4e915483e7a0829049cb63af1aec42c",
       "en_sha256": "1e992d4893bde1ba452fa03f04dae35ef742682ada06ad25e9629d4daa4aaf9d",
       "origin": "ai"
@@ -3301,7 +3295,7 @@
       "en_sha256": "5dcdadc88d11803163be3154ba42ff6051816d01f3fafd3c07632d07e8a25182"
     },
     "dataList[id=11011].desc": {
-      "pl": "Jedenasta Tożsamość Sinclair",
+      "pl": "Jedenasta Tożsamość Sinclaira",
       "kr_sha256": "107d5083e5320b8a3c09ebd85d04a92223bb2ebdda5e241dd98c11873c28db80",
       "en_sha256": "a2b14889b3d46c9102726c968e2dd47a415fdd0ced4abd311617dd9acbb1fc4a",
       "origin": "ai"
@@ -3322,7 +3316,7 @@
       "en_sha256": "3d8bb37886c95b934252f9faecf9f2e2c39b55224794f1a9d8a301b9044f2f3f"
     },
     "dataList[id=11012].desc": {
-      "pl": "Dwunasta Tożsamość Sinclair",
+      "pl": "Dwunasta Tożsamość Sinclaira",
       "kr_sha256": "ec1309560ea244ace745a05de8f07d8e8f14171c52cb8b424fc66772fc7cb237",
       "en_sha256": "9ed0cc8eaf9523a5bf747bf9fad986bb3206810fd70a5df547c395b495aef3d4",
       "origin": "ai"
@@ -3343,7 +3337,7 @@
       "en_sha256": "264c3dca7ef51d02939017f5542ad9f74e774a88e5e7846da7396fcd085537e5"
     },
     "dataList[id=11013].desc": {
-      "pl": "Trzynasta Tożsamość Sinclair",
+      "pl": "Trzynasta Tożsamość Sinclaira",
       "kr_sha256": "b304feec99a004a5009580996187ba2a578b157014e2595412c9ce400e910389",
       "en_sha256": "950374952dc2d6f33b2c6d27594560aad32cc2a41820fbc38376d0f6ee297468",
       "origin": "ai"
@@ -3364,7 +3358,7 @@
       "en_sha256": "bcd0c4ec516ce3b1e55354d626a448b5328b74f1aebe2c976c44822a4b628afe"
     },
     "dataList[id=11014].desc": {
-      "pl": "Czternasta Tożsamość Sinclair",
+      "pl": "Czternasta Tożsamość Sinclaira",
       "kr_sha256": "6e891905154138d57ef4946cf1c78bb599d4c25b7600df70547eb8fa0cb3c9bd",
       "en_sha256": "ae6d7fbb5363a97cb6a5b86d056eed554166193f90bc1373aa71045f834dfe55",
       "origin": "ai"
@@ -3385,7 +3379,7 @@
       "en_sha256": "3df3175355af88b762aad4c3effa0284a21492381d42ecd8914580e7526d4478"
     },
     "dataList[id=11015].desc": {
-      "pl": "Piętnasta Tożsamość Sinclair",
+      "pl": "Piętnasta Tożsamość Sinclaira",
       "kr_sha256": "b7af3bd46a3b67ca48c3065d0e4ff3f10905eb06c7ba7e8354fdecc04795c8bf",
       "en_sha256": "058329a0e6948cb4b74659a7a341ef08ec33f82519e0124e7f5145470416f3f7",
       "origin": "ai"
@@ -3406,7 +3400,7 @@
       "en_sha256": "c66e40e87b56f4db21b4b759a857e46485a701fdc2cb50ed9636aedfa96806c8"
     },
     "dataList[id=11016].desc": {
-      "pl": "Szesnasta Tożsamość Sinclair",
+      "pl": "Szesnasta Tożsamość Sinclaira",
       "kr_sha256": "159c84787a03e6e79b2721e8b4290c73de0ac10dd4da8f38c63663a42cb06a4a",
       "en_sha256": "9d9ef8d62420f7721296fdb0734d2bfc9267f44cd7d3c12612a23ddbf19b0644",
       "origin": "ai"
@@ -3427,7 +3421,7 @@
       "en_sha256": "0069e98b10c43018ee19e149bf51386f00f9b2b686dce5b13d5b5a840fc8c9cc"
     },
     "dataList[id=11017].desc": {
-      "pl": "Siedemnasta Tożsamość Sinclair",
+      "pl": "Siedemnasta Tożsamość Sinclaira",
       "kr_sha256": "68fbe69ebae5d9f1beda3c525e9b9226342bcc37a78eeb7195d10bffc80ddf70",
       "en_sha256": "1128f39b1d2bdb9b8271b159e55ec157b0a04e7c71e67d87da621535c1b5bb1a",
       "origin": "ai"
@@ -3555,8 +3549,7 @@
     "dataList[id=11106].desc": {
       "pl": "Szósta Tożsamość Outis",
       "kr_sha256": "d80ff2a78b6f2059f162c5db1e1d94c93d6627d73fd838f70fb5453b4a84b723",
-      "en_sha256": "ccac151c4d1c5a893d1f792d2043249d200ef0407a7e67dabf71ca78d27e818e",
-      "origin": "ai"
+      "en_sha256": "ccac151c4d1c5a893d1f792d2043249d200ef0407a7e67dabf71ca78d27e818e"
     },
     "dataList[id=11106].name": {
       "pl": "Outis",
@@ -3784,7 +3777,7 @@
       "en_sha256": "63f0da526563f545d8e4e72d4cf7eb8c9e4beb8bf67279c913e8a1b3823a6f8c"
     },
     "dataList[id=11201].desc": {
-      "pl": "Pierwsza Tożsamość Gregor",
+      "pl": "Pierwsza Tożsamość Gregora",
       "kr_sha256": "a616e357695aa47c87952853e69b329dda941b3c27de556a10c06026e44a4dc1",
       "en_sha256": "9b75193f77943a148bc9542aa1ec52825bf675cbd338c5c78df5efbfa8b76562",
       "origin": "ai"
@@ -3805,7 +3798,7 @@
       "en_sha256": "aca04260f3990debe638b5fa44cb402ba1267cc6048be7ba53b6714ea8b42542"
     },
     "dataList[id=11202].desc": {
-      "pl": "Druga Tożsamość Gregor",
+      "pl": "Druga Tożsamość Gregora",
       "kr_sha256": "c8c4baa47147938acad23385f0a9fc63e9f84c260176cfbbb1b5eaf6a8729208",
       "en_sha256": "740de271cbe19e7198f79dbb73636f2aa113d1783e2ab0451a0c6a3b2a508932",
       "origin": "ai"
@@ -3826,7 +3819,7 @@
       "en_sha256": "e505453e45fd3e0b2a65cc6bd0e2cdc060cf6fe379ccea26c40c9bae039b3f85"
     },
     "dataList[id=11203].desc": {
-      "pl": "Trzecia Tożsamość Gregor",
+      "pl": "Trzecia Tożsamość Gregora",
       "kr_sha256": "6676d5851b0c18ae54ec0d26be58b353f93ed2a2850d18159aac520c456f34ab",
       "en_sha256": "744c2f06b3a51ac11a483e61d7067eb263ba9d3e5a3e34b075c13380b79e35f4",
       "origin": "ai"
@@ -3847,7 +3840,7 @@
       "en_sha256": "bb0e5eadd1b89a96513645d17e4f0cd004eebe12a680c0b5f471292441b46533"
     },
     "dataList[id=11204].desc": {
-      "pl": "Czwarta Tożsamość Gregor",
+      "pl": "Czwarta Tożsamość Gregora",
       "kr_sha256": "354c040e3323531a91aa99bd129b29195cedeb847712f5fc12ea33a7f0449d0a",
       "en_sha256": "d7c9a4981836db42c8b4d67eb5e48833a8f1fb78f4efc771d0d41adae994d6e3",
       "origin": "ai"
@@ -3868,7 +3861,7 @@
       "en_sha256": "108c70b0c5a7e179422aba0b2b28cd02c191e061fd20fde207f0447ffdb9ddaf"
     },
     "dataList[id=11205].desc": {
-      "pl": "Piąta Tożsamość Gregor",
+      "pl": "Piąta Tożsamość Gregora",
       "kr_sha256": "6ff378b21e050f2c73907559fe2b4d6081058a5dfcddbc506155e72a56a4efa3",
       "en_sha256": "4bd5d3d188d6aafbc12961101440dc2d449b30a5b69c4029b88eb87b8ad647aa",
       "origin": "ai"
@@ -3889,7 +3882,7 @@
       "en_sha256": "25159dcbe342a3777e4c45d4e255d0ab25c1fff495b0f3ad685dc5dfa29c68ee"
     },
     "dataList[id=11206].desc": {
-      "pl": "Szósta Tożsamość Gregor",
+      "pl": "Szósta Tożsamość Gregora",
       "kr_sha256": "f452860bf02d32e840cbfcfd7a8a238f4bb6c844c1c7f8e47682a2a00a0b64fc",
       "en_sha256": "1a0fb8e41e48b7c55fc495672f40030a882c5d461c01068eef75e7b953a3e492",
       "origin": "ai"
@@ -3910,10 +3903,9 @@
       "en_sha256": "8be23922f00e5abb09df67ea898b5365e2b756da536d305bd7b5980f3117c0fe"
     },
     "dataList[id=11207].desc": {
-      "pl": "Siódma Tożsamość Gregor",
+      "pl": "Siódma Tożsamość Gregora",
       "kr_sha256": "d1d657121aad23bef636ec0f04f635a3e9015dbbefcd137a718302ae38f2e5c0",
-      "en_sha256": "aab92c35fb11bb6c8d26fc173b044e70db2a288ba1eaf777cfed4f39e84bcee2",
-      "origin": "ai"
+      "en_sha256": "aab92c35fb11bb6c8d26fc173b044e70db2a288ba1eaf777cfed4f39e84bcee2"
     },
     "dataList[id=11207].name": {
       "pl": "Gregor",
@@ -3931,7 +3923,7 @@
       "en_sha256": "089cffe5dea7c068971b5d9768467c77339824a38a6216cb9b3b5aaa093b8a02"
     },
     "dataList[id=11208].desc": {
-      "pl": "Ósma Tożsamość Gregor",
+      "pl": "Ósma Tożsamość Gregora",
       "kr_sha256": "58b3d99902be72c6babdac75600bf92f83469f38add0086c3c6745269a8a4ff0",
       "en_sha256": "5c32468a86869d8f8692b8a63bd0125ef350cf2c92f97a364e42fe52b31ac2d1",
       "origin": "ai"
@@ -3952,7 +3944,7 @@
       "en_sha256": "95f1f498735ebd873f8ac659617ee7fb9b2255a5f37b0f1e28835b183c772855"
     },
     "dataList[id=11209].desc": {
-      "pl": "Dziewiąta Tożsamość Gregor",
+      "pl": "Dziewiąta Tożsamość Gregora",
       "kr_sha256": "9a0d09a31930ff3b99f7ee1cfa0d0d402430ba6906ecec20764a78a6be6e8051",
       "en_sha256": "63d686e5f6ba46780fa520601c6bf4bbb4aa0bf786a76a06d81635fb5cbf391b",
       "origin": "ai"
@@ -3973,7 +3965,7 @@
       "en_sha256": "012d996b727d269dea13a642df9cb1551cc49c506e142bb47f4837b3a1e83930"
     },
     "dataList[id=11210].desc": {
-      "pl": "Dziesiąta Tożsamość Gregor",
+      "pl": "Dziesiąta Tożsamość Gregora",
       "kr_sha256": "06d670c8d6ad937e22dd37bae8e8a111d513ec4e5cd782decc33bf8ac62f5f84",
       "en_sha256": "4fabcbf817839111c1489b642e9c4d691909c62aa8aeb9a133aa0c09ab9e83cd",
       "origin": "ai"
@@ -3994,7 +3986,7 @@
       "en_sha256": "0d131125448bb3d457efd230dd3e460477f86061235e0077951dde9cc4d5240e"
     },
     "dataList[id=11211].desc": {
-      "pl": "Jedenasta Tożsamość Gregor",
+      "pl": "Jedenasta Tożsamość Gregora",
       "kr_sha256": "e801058405178e2ae227ccb02d9e6eed138e4adc20e6fc9cedc791b859af44e3",
       "en_sha256": "6021fa171ddcb48a563d737072c2fb595330769a28758cca9accc8e2307425d7",
       "origin": "ai"
@@ -4015,7 +4007,7 @@
       "en_sha256": "9be8a60b4f90211661d7896ae30e6528a16e5dc1edb162ac397793d44cc3be83"
     },
     "dataList[id=11212].desc": {
-      "pl": "Dwunasta Tożsamość Gregor",
+      "pl": "Dwunasta Tożsamość Gregora",
       "kr_sha256": "656186a876a122783ae91b56b0ea0014560624229ad29597f8d827eed07ef9a3",
       "en_sha256": "b0aaba3a83abd0c547063c0e234deaff71085ad708450aadf0494ce24c0675dd",
       "origin": "ai"
@@ -4036,7 +4028,7 @@
       "en_sha256": "b254fd115fbfd14892aa1165f82308ab6296ee38e1f8e5a9ec35e06b0c97e947"
     },
     "dataList[id=11213].desc": {
-      "pl": "Trzynasta Tożsamość Gregor",
+      "pl": "Trzynasta Tożsamość Gregora",
       "kr_sha256": "d4c1d98801957f480e2f3819b43fe37fef33842c31577e8e385f6db03e2789b6",
       "en_sha256": "75c2442dfa6ad451c1edd7d9eb88087886b749df3fde7a24cb35cde47a2febfd",
       "origin": "ai"
@@ -4057,7 +4049,7 @@
       "en_sha256": "ebdb8daec865c021ce963db552f5d817b25affb46441343f395fa61de510cd87"
     },
     "dataList[id=11214].desc": {
-      "pl": "Czternasta Tożsamość Gregor",
+      "pl": "Czternasta Tożsamość Gregora",
       "kr_sha256": "26b14f579ed354ef63e5999ce44ad0715adbb14ea37ccaf706b8aabced79482c",
       "en_sha256": "7ff486dcf2305cfaffb4b6864877fc92b62bb63582ab5938ab5fc1a04ef7529c",
       "origin": "ai"
@@ -4078,7 +4070,7 @@
       "en_sha256": "0d459ef7620fd1ba7a06ef02868ed166ba85793abc415d6fe95b38b8c384b7cb"
     },
     "dataList[id=11215].desc": {
-      "pl": "Piętnasta Tożsamość Gregor",
+      "pl": "Piętnasta Tożsamość Gregora",
       "kr_sha256": "36c38920d02339af46b6814d8b22ee2395003d58a27895a165601831b751db8c",
       "en_sha256": "9dead3007ae3cbac1b092627d8762b8e28e864bfae5a3dc46300c981133a84b9",
       "origin": "ai"
@@ -4099,7 +4091,7 @@
       "en_sha256": "1f3a65e44f3d4eba08fcbbcdc57079032fb8334d50c10885c55642132f35cf61"
     },
     "dataList[id=11216].desc": {
-      "pl": "Szesnasta Tożsamość Gregor",
+      "pl": "Szesnasta Tożsamość Gregora",
       "kr_sha256": "a26a703e8e8ed331ecb034a30f9bf903cd2832f429d7fbe2f00cb5491b92b1a9",
       "en_sha256": "9b977c6568ea58949c063aba028c1b83ad1b35fc36b67c302f0dfcccd0427a43",
       "origin": "ai"
@@ -4120,7 +4112,7 @@
       "en_sha256": "b051e2306a24c0a35863c3b36a22c79998988ea907e9879951d8047f8ff79a55"
     },
     "dataList[id=11217].desc": {
-      "pl": "Siedemnasta Tożsamość Gregor",
+      "pl": "Siedemnasta Tożsamość Gregora",
       "kr_sha256": "6cd062d918d4f6e0ee2c5abc3ef0dd1558b9aa4d4e2fcf56309c118668bb99aa",
       "en_sha256": "824b929b5d7d95ebc7b952638ada79a17f2a1de9cff18d5722db5cb35f6013ab",
       "origin": "ai"

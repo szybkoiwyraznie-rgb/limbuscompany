@@ -11,7 +11,7 @@ Format dialogów jak w Czytance fabuły (Cantos).
 | 4 | Ryōshū | 15 | 987 | 1 | [04_ryoshu_PL.md](04_ryoshu_PL.md) |
 | 5 | Meursault | 14 | 749 | 1 | [05_meursault_PL.md](05_meursault_PL.md) |
 | 6 | Hong Lu | 16 | 1115 | 0 | [06_hong_lu_PL.md](06_hong_lu_PL.md) |
-| 7 | Heathcliff | 17 | 1107 | 4 | [07_heathcliff_PL.md](07_heathcliff_PL.md) |
+| 7 | Heathcliff | 17 | 1107 | 3 | [07_heathcliff_PL.md](07_heathcliff_PL.md) |
 | 8 | Ishmael | 15 | 854 | 0 | [08_ishmael_PL.md](08_ishmael_PL.md) |
 | 9 | Rodion | 16 | 1332 | 1 | [09_rodion_PL.md](09_rodion_PL.md) |
 | 10 | Sinclair | 16 | 913 | 2 | [10_sinclair_PL.md](10_sinclair_PL.md) |

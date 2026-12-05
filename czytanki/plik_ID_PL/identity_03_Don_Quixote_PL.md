@@ -725,30 +725,30 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Call me Don Quixote! A Little Sister of the Middle, and a trusty minion to the Big Brother! Pleased to make thine acquaintance!
-- **Poranne powitanie:** 'Tis a wonderful morn! Art thou aware of the goings of the Big Brother today? Share with me such details!
-- **Popołudniowe powitanie:** The Big Brother invites me to dine out together this lunch! Wilt thou be joining us? Marry, he so generously offered to pay!
-- **Wieczorne powitanie:** 'Tis only proper that a party accompanies a dinner! Our dinners are always party-like, full of busy, jovial chatters.
-- **Rozmowa 1:** True villainy is to bother a member, a family of the Middle! And to smite our two—no, threefold vengeance upon those curs is true justice!
-- **Rozmowa 2:** Our Big Brother is one who pays much care to styling his hair. It is said that he frequents a... rather boutique hair shop in one of the portships marked by affluence.
-- **Rozmowa 3:** Though mine strength may be incomparable to the Big Brother's... I must still muse. Is he stronger than I tenfold? A hundredfold? Hm hm!
-- **Rozmowa po synchronizacji 1:** Ha ha! Wherefore hath thou meddled with one of our own? Now, pay thy price!
-- **Rozmowa po synchronizacji 2:** Lo! Read it well, for this is the Book of Vengeance. Here are tasks that we must complete to achieve justice. Behold, written here is thy name. Wouldst thou like for me to erase it? ... Then thou must perish.
-- **Bezczynność:** 'Tis important to keep the Book organized. For one day I shall rise to become a Big Sister... nay, a Great Sister!
-- **Synchronizacja:** I have been tasked by the Big Brother himself to carry out this quest for the Book of Vengeance! Haha, heigh-ho! I must live up to his expectations!
-- **Wybór do składu:** There be a cur who deserves our vengeance, then?!
-- **Wejście na etap:** Allow me!
-- **Wybór w walce:** Ah! Hath the Big Brother summoned me?
-- **Rozpoczęcie ataku:** Ha ha! Charge!
-- **Przełamanie wroga:** Steel thyself! The Book demands that thy death be carried out in clear mind.
-- **Przełamanie:** No...!
-- **Pokonanie wroga:** Vengeance hath been executed.
-- **Własna śmierć:** To end here... is... No. The Middle... will remember...
-- **Udana próba:** Hah! Bring forth a real challenge!
-- **Nieudana próba:** Mine conviction must have fallen short...
-- **Zwycięstwo:** Thus this Vengeance hath been carried out to the end! There is more to boast this evening!
-- **Zwycięstwo EX CLEAR:** Let's see... Indeed! This entire row may be crossed out. The Big Brother must be pleased, for I have played a significant part in this quest!
-- **Porażka:** Lest you forget... The Middle remembers... The Middle records... And Vengeance shall rain down upon thee tenfold.
+- **Pozyskanie Tożsamości:** Jam jest Don Quixote! Młodsza Siostra Środkowego Palca i wierna podkomendna Starszego Brata! Rada cię poznać!
+- **Poranne powitanie:** Cudny poranek! Wiesz może, dokąd dziś wybiera się Starszy Brat? Zdradźże mi to!
+- **Popołudniowe powitanie:** Starszy Brat rzekł, że dziś jemy na mieście! Idziesz z nami? I jeszcze on stawia!
+- **Wieczorne powitanie:** Wieczór wprost stworzony do imprezy! Nasze wieczerze zawsze są jak imprezy! Gwar, wrzawa i mnóstwo zabawnych opowieści!
+- **Rozmowa 1:** Tknąć człeka czy rodzinę Środkowego Palca to grzech nad grzechy. A oddać to z nawiązką po stokroć, oto sprawiedliwość!
+- **Rozmowa 2:** Nasz Starszy Brat wielce dba o fryzurę. Podobno bywa w drogim zakładzie… na najmodniejszym ze statków portowych.
+- **Rozmowa 3:** Jużci nie śmiem nawet równać się z potęgą Starszego Brata… lecz czasem ciekawam, ileż to razy jest ode mnie silniejszy!
+- **Rozmowa po synchronizacji 1:** Ha, ha, czemuż tknąłeś naszego człeka? Teraz zapłać za swe winy!
+- **Rozmowa po synchronizacji 2:** Patrz no uważnie. Oto… Księga zemsty. Spisano w niej, co czynić trzeba dla sprawiedliwości. Widzisz tu swe imię? Chcesz, by je wykreślono? Zatem… pora ci umrzeć.
+- **Bezczynność:** Wolną chwilę trzeba spożytkować na porządkowanie księgi. Wszak kiedyś i ja zostanę Starszą Siostrą… nie, Najstarszą Siostrą!
+- **Synchronizacja:** Sam Starszy Brat powierzył mi sprawę z księgi! Ha, ha, a to ci dopiero! Muszę sprostać jego oczekiwaniom!
+- **Wybór do składu:** Zda się, że jest komu odpłacić!
+- **Wejście na etap:** Ja ruszam!
+- **Wybór w walce:** Ach! Czyżby wzywał mnie Starszy Brat?
+- **Rozpoczęcie ataku:** Ha, ha! Naprzód!
+- **Przełamanie wroga:** Ocknij się, wedle księgi masz zginąć przytomny.
+- **Przełamanie:** Cóż…
+- **Pokonanie wroga:** Oto odpłacone.
+- **Własna śmierć:** Tak… skończyć… Lecz Środkowy Palec zapamięta…
+- **Udana próba:** Ha! Nie masz czegoś trudniejszego?
+- **Nieudana próba:** Widać zbrakło mi woli…
+- **Zwycięstwo:** Odpłacone do samego końca! Będzie się czym chwalić dziś wieczorem!
+- **Zwycięstwo EX CLEAR:** Niechże spojrzę… Tak! Ten wiersz w księdze można wykreślić. I ja się do tego przyłożyłam, więc Starszy Brat będzie rad!
+- **Porażka:** Nie zapominaj… że Środkowy Palec pamięta… zapisuje… i odpłaca.
 
 ### 00 Lobotomy E.G.O:: Latarnia — Don Quixote
 

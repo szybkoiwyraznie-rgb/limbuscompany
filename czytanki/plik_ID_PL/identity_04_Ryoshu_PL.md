@@ -156,7 +156,7 @@ Zadaje i otrzymuje +25% obrażeń.
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
-#### Umiejętność 1 (×3): Cięcie
+#### Umiejętność 1 (×3): Slash
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -183,7 +183,7 @@ Moneta 1: [Trafienie Awersem] Nakłada 2 Spadku Poziomu Obrony
 [Wygrane Starcie] Zyskuje w następnej turze 1 Wzrost Mocy Ataku  
 Moneta 1: [Przy Trafieniu] Nakłada 2 Spadku Poziomu Obrony
 
-#### Umiejętność 3 (×1): Zamaszyste cięcie
+#### Umiejętność 3 (×1): Swash
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -729,30 +729,30 @@ Gdy 1 Sojusznik z najmniejszym [Amunicja] zużyje ostatnią amunicję monetą, n
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Ryōshū. I.A.L. Hm? To nie jest standardowy protokół łączności? Przestać używać akronimów? Co, czemu? ...Bo jestem nowicjuszką...? Haah...
-- **Poranne powitanie:** Nie masz porannych lekcji? Masz wtedy szczęście. Chętnie podzieliłabym ból powtarzalnych codziennych obowiązków.
-- **Popołudniowe powitanie:** Rada sobie z tym, co przydzielono nam na misję. ... Dużo bardziej wolę smak papierosa.
-- **Wieczorne powitanie:** Czy oni myślą, że coś może się stać, jeśli nie będą urządzać tych zbiórek nowym rekrutom co noc...? Haah...
-- **Rozmowa 1:** 'My, Drużyna Przednia, mamy przydzielone najważniejsze zadanie: oczyścić ścieżkę, zanim zrobi to ktokolwiek inny. Krewawy krok, każdy kawał ciała oddany...' Diabli. Powtarzałam to tyle razy, że zaczęłam wypowiadać to bez powodu.
-- **Rozmowa 2:** Nasza następna misja odbywa się na jakimś portowcu U Corp. Hmph, wątpię, by przydzielili mi coś istotnego do zrobienia.
-- **Rozmowa 3:** B.A.H. Wstąpiłam, słysząc, że Sekcja 3 jest najtwardsza... Ale ta nuda to odmiana twardości, której nie oczekiwałam...
-- **Rozmowa po synchronizacji 1:** Ta strzelba jest najbardziej użyteczna z całej serii. Skoro Dowódczyni drużyny zostawiła mi ją na pamiątkę... Czas na moje własne wyrażenie wdzięczności.
-- **Rozmowa po synchronizacji 2:** Ktokolwiek z odrobiną zdrowego rozsądku musiał wyciągnąć z lekcji, że wrzucają nas wszystkich do mielarki do mięsa. Dzięki temu w końcu mam miejsce, gdzie mogę się wyżyć. Czas na S.P.
-- **Bezczynność:** Haah... Pragnę... papierosa...
-- **Synchronizacja:** Potwierdzam. Tu Ryōshū. Zgłaszam całkowite unicestwienie jednostki... Huh. Radio również martwe. W końcu... Mogę się wyżyć.
-- **Wybór do składu:** Czyż w końcu dostanę jakąś prawdziwą robotę?
-- **Wejście na etap:** Pojedynczy nabój w komorze. Gotowa do ognia.
-- **Wybór w walce:** Oh, czy nadchodzi sygnał? Potwierdzam.
-- **Rozpoczęcie ataku:** Skatuję cię i rozwalię na kawałki.
-- **Przełamanie wroga:** Jesteś chwiejny... Następnie rozwalę twoje trzewia na drobiny.
+- **Pozyskanie Tożsamości:** Ryōshū, S. O. … Hm? Tak się nie melduje przez radio? Nie skracać…? Czemu… Bo jestem nowa? Haa…
+- **Poranne powitanie:** Dobrze ci, nie masz porannego szkolenia. Powinieneś poznać tę grozę nudnego powtarzania tego samego dzień w dzień.
+- **Popołudniowe powitanie:** Jem byle co z racji wydawanych na danej akcji. … Papieros smakuje o wiele lepiej.
+- **Wieczorne powitanie:** Ta firma splajtuje, jak co wieczór nie zrobi nowym szkolenia ideowego…? Haa…
+- **Rozmowa 1:** ‘My, zespół Before, mamy ważne zadanie torowania drogi w imieniu wszystkich. Wy, przelewając krew…’ Cholera, tyle razy to klepią, że weszło mi w nawyk.
+- **Rozmowa 2:** Następna akcja ma być na jakimś statku portowym U Corp.… I tak nie dadzą mi nic porządnego do roboty.
+- **Rozmowa 3:** N. Z. Zgłosiłam się do Sekcji 3, bo mówili, że jest najcięższa… Ale że może być ciężka w taki sposób…
+- **Rozmowa po synchronizacji 1:** Ta strzelba jest najlepsza. Skoro szef zespołu zostawił mi coś takiego i zniknął, trzeba mu się z wdzięcznością odwdzięczyć.
+- **Rozmowa po synchronizacji 2:** Kto ma choć trochę oleju w głowie, po paru szkoleniach zrozumiał, że to robota, przy której łatwo wszyscy wykitują. Dzięki temu jest wreszcie gdzie się zabawić. Czas na S. G. Hm.
+- **Bezczynność:** Ha… Chce mi się… zapalić…
+- **Synchronizacja:** Tu Ryōshū, cały skład akcji zginął… Co jest, radio też nie odbiera… Dobra, od teraz to mój świat.
+- **Wybór do składu:** Wreszcie dadzą mi porządną robotę?
+- **Wejście na etap:** Jeden nabój w komorze.
+- **Wybór w walce:** O, radio? Słychać mnie?
+- **Rozpoczęcie ataku:** Stłukę cię i rozwalę.
+- **Przełamanie wroga:** Straciłeś postawę… Teraz rozwalę ci brzuch.
 - **Przełamanie:** Tsk…
-- **Pokonanie wroga:** T.N. To znaczy... Cel Zneutralizowany.
-- **Własna śmierć:** Akh... Cz, nie myślałam... że pójdę za nimi tak szybko...
-- **Udana próba:** Strzelba to piękny rozwiązywacz problemów. Heh.
-- **Nieudana próba:** Nie moja wina. Przydzielili mi śmieciowy sprzęt.
-- **Zwycięstwo:** Misja ukończona. Powrót do punktu zbiórki. LCCB / P.O. / Jednostka 3. Powracające jednostki... Tylko jedna.
-- **Zwycięstwo EX CLEAR:** Powrót do bazy ze zmiennymi współrzędnymi. To zdaje się był cel naszej misji. Hmph, od teraz lepiej mnie dobrze traktuj.
-- **Porażka:** Misja nieudana. Całkowite unicestwienie, i po co? Nic. Cz, jestem pewna, że wyniosłe i możne LCCA zaopiekuje się resztą.
+- **Pokonanie wroga:** C. U. Znaczy… cel unieszkodliwiony.
+- **Własna śmierć:** Kh… Tsk, nie myślałam… że pójdę za nimi tak szybko.
+- **Udana próba:** Strzelba rozwiązuje też najróżniejsze problemy. Hm.
+- **Nieudana próba:** To nie moja wina. Tylko tych z góry, co rozdają sam szmelc.
+- **Zwycięstwo:** Koniec akcji. Wracam na wyznaczone miejsce. LCCB / Z. K. / Sekcja 3. Wracających… jedna.
+- **Zwycięstwo EX CLEAR:** Zabezpieczyłam zmienne współrzędne, chyba cel akcji. Wracam z nimi. Hmf, macie mnie porządnie potraktować.
+- **Porażka:** Akcja nieudana. Wszyscy wykitowali i nic z tego nie wyszło. Tsk, to wspaniałe LCCA jakoś to załatwi.
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Liu — Ryōshū
 

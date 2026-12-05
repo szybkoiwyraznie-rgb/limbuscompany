@@ -1,0 +1,239 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Proszę państwa, nowi pracownicy. Powtarzam to już któryś raz, ale…",
+      "kr_sha256": "7cfd6a522c07fbaa5116693026bfc96eedd214ae8ebf0cf069577b145ce27272",
+      "en_sha256": "7d2aa1a050e2648675f4fad4d0a0ca36f015733dc640541d26cc4eeae8dfb5df"
+    },
+    "dataList[id=10].content": {
+      "pl": "Powiedziała to z ciężkim westchnieniem. Najwyraźniej nie w smak jej było takie wyrzucanie czasu w błoto.",
+      "kr_sha256": "4ab4753fe491bb04cac2664b4ce15a01cb7032217aeb366853a106c6aa91bab1",
+      "en_sha256": "3fa0c7a01ec8fea82caddba9aed85aee561ae75f52c2a3a29dc728ef765ec4c4"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie dało się tego usłyszeć z przodu sali, ale koledzy z sąsiednich miejsc z pewnością słyszeli to aż za dobrze.",
+      "kr_sha256": "2dc760516148c062ccc78bd654c11dbd77ddfdf148cb938706a75ce2390924d8",
+      "en_sha256": "3f021e636c00107b78a7da077019ca454c3d47b615acbd356c4eef09a7a8fd10"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jak długo jeszcze mam słuchać tych bzdur. Raz czy dwa można to wytrzymać, ale teraz już mi uszami wychodzi.",
+      "kr_sha256": "92bda76ee248d31f8a8e043103a92b4af86100d0c004c00aa0fb636db613f424",
+      "en_sha256": "bcc30f6f342437c89561e115a04a9f072a7468b6735a22f851f0489e5cc49da1"
+    },
+    "dataList[id=13].content": {
+      "pl": "… Słuchaj. Możesz być trochę ciszej?",
+      "kr_sha256": "bbe71e7446b094146c2cdf15f92f0689c3d86d215b70428fb062648f785a03a3",
+      "en_sha256": "5497bff5faf3f8ff09e09ba711ce8a639c015686a07c67a81c7381270802566e"
+    },
+    "dataList[id=14].content": {
+      "pl": "Obok niej siedziała jeszcze jedna dziewczyna. Też wyglądała na śmiertelnie znudzoną, ale choć się dąsała, powtarzała grzecznie wszystko, co kazano z przodu, i ta dziwna sumienność od razu rzucała się w oczy.",
+      "kr_sha256": "7c11b215319372b80bd556f4543f8952c607de9037b2c3764b0949a1a3d80847",
+      "en_sha256": "d116e02bc0fa45871501e1a4e695cd44b4f64624013f9e2713df04319d44c496"
+    },
+    "dataList[id=15].content": {
+      "pl": "Powiedziałam coś nie tak? Poświęcać się za wszystkich i jeszcze być z tego dumnym. Co niby takiego zabawnego w tym, że cię popychają inni?",
+      "kr_sha256": "7616fc85b3265034a264c5e3ece63ee770944ac522458d3b87fd21886c55d261",
+      "en_sha256": "ea6bcc10c0d99f2b855f37e1a2764dc87c163749c2079c86e6e6a0550edd8d07"
+    },
+    "dataList[id=16].content": {
+      "pl": "Częściowo się zgodzę, ale… No, nie po to się tu zatrudniłyśmy, żeby było zabawnie. Lepiej siedzieć cicho i robić, co każą.",
+      "kr_sha256": "c9ac77c78b68ed76ca510fd751a74d0c0c205339c80687cb628a76c527399b7f",
+      "en_sha256": "b0cf5cc72f4e784837ee399c2ec606b97ac8302258c7507d8f7c1e2636eefe4d"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ja się nie zgadzam nawet częściowo. Ja pracuję dla zabawy.",
+      "kr_sha256": "f65cb89df411d3363a73c5954a939457de769a84bfc6f9165acfa482fc18eae9",
+      "en_sha256": "509e9c9f8ddf790d8ddb55236f69d112c0ed3c75866c1c3273fb5cf15f5ee609"
+    },
+    "dataList[id=18].content": {
+      "pl": "… Aha. No to baw się dobrze. Tak.",
+      "kr_sha256": "69bdb16d3dd814867d710bc4e897237839572ea52727c51650f0e0cf44ca92ca",
+      "en_sha256": "4ede6717a33ee378d53bc0743939ba39b2258f1d1b14c144e7371849425a9935"
+    },
+    "dataList[id=19].content": {
+      "pl": "Dziewczyna obok, najwyraźniej oniemiała, zmarszczyła brwi, otworzyła i zamknęła usta, a potem westchnęła i odwróciła głowę.",
+      "kr_sha256": "8e1beb845b81b71aa7b522d864f849c5f3da54c93c6b3b3de9c2b23483551a17",
+      "en_sha256": "e275145c15196a40f58dffc7e4b06b950a9f9e89726e176207dad522a75f33c1"
+    },
+    "dataList[id=1].content": {
+      "pl": "Celem tego szkolenia jest wzmocnienie gotowości psychicznej do walki, więc bardzo proszę o współpracę.",
+      "kr_sha256": "d4c521f31689822dd6e8fa0f2cdf43c5eacd4930d45f5abc220816f48f958325",
+      "en_sha256": "acd8ba0a39078399548a66c9e176665a5ba7ad331caf1062901826fd54bf7f8b"
+    },
+    "dataList[id=20].content": {
+      "pl": "Hmf.",
+      "kr_sha256": "90fea492e9230da08850c5f888afbfce0fcd4dc69beb26bbe5bcbd42c53733cb",
+      "en_sha256": "10dea1148eb96ab35bd441970a270d580d3df2d6104856146e14b01bd5a9e412"
+    },
+    "dataList[id=21].content": {
+      "pl": "A, i jeszcze… Amunicję dostajecie, ale że jest droga, lepiej ją jak najbardziej oszczędzać.",
+      "kr_sha256": "3bce30ebecdbb255e5c6ef78c016d7581a30b909f02fb0745321482fab7030d4",
+      "en_sha256": "235bfdc5d3d1d310d85526c8546ae21f85db699bb6d30639e6999656f8df8059"
+    },
+    "dataList[id=22].content": {
+      "pl": "I nie zapominajcie, że to, co zaoszczędzicie, wlicza się do dodatku.",
+      "kr_sha256": "cccf43b1889f045a83bd4a244e05082a8cf0a6ac029003bf7fd5f63891def765",
+      "en_sha256": "b3e56928b4e62746c0ce05c83f814f47848098176b162265ea2edd4f5349d200"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ryōshū parsknęła pogardliwie, ale dobrze wiedziała, że w tym, co usłyszała od sąsiadki, było trochę racji.",
+      "kr_sha256": "29481640254214b7b20f6e116b49678b072b18ec507d8dc531025edf04d995a5",
+      "en_sha256": "09cff99c241dc9d4e710cf62945eb6c8a3992bba1837267cdd63a3e56a3672a1"
+    },
+    "dataList[id=24].content": {
+      "pl": "Żeby dostawać “zabawną robotę”, tak czy inaczej musiała się tu utrzymać i nie wylecieć z pracy.",
+      "kr_sha256": "c2821c5cad2777bbe9e771126da21aa04ffe6c4ab0daaaea52a5f58c0e2b302f",
+      "en_sha256": "304d9aec31e32a09a892770735682cb0a0ad7ab3c0f2abb5f395937427cf7d27"
+    },
+    "dataList[id=25].content": {
+      "pl": "Wsadziła do ust wydany jej długopis, żeby nie wyrwało się z nich westchnienie ani narzekanie, i gryząc go z chrzęstem, czekała, aż ten czas jak najszybciej minie.",
+      "kr_sha256": "5206ee9c0d841621ce81890838ed0ec99a47ee1f2a282c542b30164e712b8b37",
+      "en_sha256": "391f4d5407ecd389523eba1f126416e34e8eb9962933032dd8f4c4936a32fd9d"
+    },
+    "dataList[id=26].content": {
+      "pl": "Czekając na chwilę, gdy będzie mogła zapalić i wypuścić gęsty, gryzący dym…",
+      "kr_sha256": "5a25a0f47c61b0d6c3ba85c68105048d5f89f428d80ec64278be484fafa705ec",
+      "en_sha256": "482f35659fe4e041f2bc709120c276c663dc921111a455dfebe75b298e21e3a5"
+    },
+    "dataList[id=27].content": {
+      "pl": "A teraz.",
+      "kr_sha256": "5fc1ee05ac79955013aae4fe74898c732ece512ee43cccbb08e6a2aecd5b935f",
+      "en_sha256": "322a0426ea69102b6adad8702e53e8e5e4b6a4fc4acf4c9944de24f90b0e8129"
+    },
+    "dataList[id=28].content": {
+      "pl": "Szła, zostawiając za sobą kłęby gryzącego dymu.",
+      "kr_sha256": "3f82a87491e9e2db192711dead31a377cda9fbf26e0555ae5913963015743c53",
+      "en_sha256": "0aa00a703472aa2a1f4569f9d605342d146852bd088e95dc2da27f431412d0e1"
+    },
+    "dataList[id=29].content": {
+      "pl": "Oczywiście był to dym z papierosa w jej ustach, ale…",
+      "kr_sha256": "87daa81a850e41c7f1b745ea0a6e0b6d9dd4732b633712fc5243283eb3063343",
+      "en_sha256": "ee030b89ce1e34f330d312ffd4c7a70d993f2fc0debb3a2030f6f92a48e2184b"
+    },
+    "dataList[id=2].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=30].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "a7f878b8ced1a7957c560d573e30ddbbc1696e38c370513aacbbf4bff12e7f43"
+    },
+    "dataList[id=31].content": {
+      "pl": "Zarazem był to też dym prochowy, który sączył się z lufy strzelby w jej rękach.",
+      "kr_sha256": "4d2a67fa58d13acc290753a06302f69e764bff178fe1023f994f000d99f54b75",
+      "en_sha256": "8ed311b071f244d72dfc5355ac6e24c7c042ed9975cf1843c2501d4104a013c7"
+    },
+    "dataList[id=32].content": {
+      "pl": "Hmf. No i jednak tak to się skończyło.",
+      "kr_sha256": "1cec56d425f6b0bb29153c35f0e8b431b9468b63d7cdb20d3ed0a148ad17427a",
+      "en_sha256": "da86b24d93aba724d07f358ce125a2ed66437bb5df86d259ed9013c30c4fc3f2"
+    },
+    "dataList[id=33].content": {
+      "pl": "C. C. W.",
+      "kr_sha256": "4ed0956f04ad3a6e22e04dc9963fd57df2cc10b824d51e5f996942424eac24e8",
+      "en_sha256": "45ed3308b12b67d043e5e67de893d4545f6172ed2d93d8b94388975fae9c769c"
+    },
+    "dataList[id=34].content": {
+      "pl": "Czekałam, czekałam… i wreszcie dali mi coś zabawnego.",
+      "kr_sha256": "d8d819d39bd12d4f02a4c1dc680b017078e4c8df57239ae77adfa1e2f02d8ff2",
+      "en_sha256": "c46682ae78ca4d2afafefe7185f65f29310ed50ebbaac36a912187b791203d9c"
+    },
+    "dataList[id=35].content": {
+      "pl": "Zgrzyt metalu o metal i lekki stuk plastikowej łuski spadającej na ziemię.",
+      "kr_sha256": "ea8b91f3b6a0a008969acc360c78cb279c40b8bdc10ba0a816b6644de26960da",
+      "en_sha256": "35a538487cff3adb55f63936d8aa14c9e9b59cce79e076f40099709038e13ecb"
+    },
+    "dataList[id=36].content": {
+      "pl": "I stukanie jej wojskowych butów.",
+      "kr_sha256": "e61429e6f97e03a15c8b3ee7a9378b9a982e6bfb99d0c979cf395c98d1b107a8",
+      "en_sha256": "7a240b63866514723d2df22ecdbe2d224899be03761bfa27be232d2bd625f266"
+    },
+    "dataList[id=37].content": {
+      "pl": "Poza tym nie zostało już nic. Ani nowych pracowników, ani jej kolegów…",
+      "kr_sha256": "ba976cce4c929c7bf4bf5457dded79b0881efcef2e214d7df7360f165a327d11",
+      "en_sha256": "d3e1be4e62eb2e250c159f980a4ff69cc95ea090b839be5769d572a95c6538dd"
+    },
+    "dataList[id=38].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ani życia tego, kto jeszcze przed chwilą oddychał.",
+      "kr_sha256": "b6985a1ce2e74e90e4b4e6de5946a02d6ece0063ac6f474dbc78aea704af514e",
+      "en_sha256": "9b70045903afa9e16027ddbd69c8ac5d8b3a75fe293b610122476ea2fa59cc4d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Klik. Klik.",
+      "kr_sha256": "d94067e8467bbb3f34b9f9817394e466236e6b414db0df5709a33f9904eb6605",
+      "en_sha256": "461de02f44cfb53061a69ce34df3050d1586ca8691347fcf7883e197ef3f7267"
+    },
+    "dataList[id=40].content": {
+      "pl": "Coś zabrała ona, coś zabrano jej, a Ryōshū z zadowoloną miną zaciągnęła się papierosem.",
+      "kr_sha256": "2163c860a055e809a42e806a5220a1cbe063fd87d40de6155388b0fde1eea3f3",
+      "en_sha256": "868bf778e93c7534e28d38542a2dfba2e8d4e67ee4baaa3f403ed98f6a7352e0"
+    },
+    "dataList[id=41].content": {
+      "pl": "Słabsi, niż myślałam… ci cali starsi koledzy.",
+      "kr_sha256": "fa87b70eba67865f52446d9f52024d04f785477f83535b8e5c4bda1c0c5a8e9a",
+      "en_sha256": "97798408100a21d43f762c346ba15ac6353c54c359a09e464ffcff133229a26c"
+    },
+    "dataList[id=42].content": {
+      "pl": "Mieli takie wspaniałe i zabawne narzędzie do rozmowy, a tak marnie się nim porozumiewali…",
+      "kr_sha256": "694f39d384a2a38dd197136af4dc28056d4093e649f53aa8acd6acacce1dd344",
+      "en_sha256": "8d12cd35f8df0b30762b77cba7344d33f5d7bb31f8893c77c2772abbb705ad58"
+    },
+    "dataList[id=43].content": {
+      "pl": "No, nabojów chyba zostało niewiele, więc trzeba będzie na zmianę po prostu nią przywalić.",
+      "kr_sha256": "d635adc8074a6759db4fdb3203698b223d22d57eed5b4bc885e29e905398ed7d",
+      "en_sha256": "b4a4b932ee5117d702db7468026446983cb2bef12284e3d7da0d565ea1ce51c4"
+    },
+    "dataList[id=44].content": {
+      "pl": "Celem było znalezienie jakichś współrzędnych… Jak im zaniosę je razem z workami na zwłoki tych byłych starszych kolegów, to pewnie nieźle mnie potraktują.",
+      "kr_sha256": "ae07a6792f6a4cfbe75cde5942d5d21137b4eee4b7efa7dcc6ef32d8f4a258a5",
+      "en_sha256": "9d21cffb74af8245f06906ee2d65894f01c541182a19b488a16f2d274a4612f9"
+    },
+    "dataList[id=45].content": {
+      "pl": "Odtąd… będą mnie przydzielać tylko do zabawnej roboty, nie? Hm.",
+      "kr_sha256": "85eb4f5d303266cab454b5e09dc083ee28a77802d32a20f0a5e28a0ab7edaf12",
+      "en_sha256": "d6ea3535340501ea77a6eba7102224fbbc204ae82b3656d7c3ba3475608a5a1b"
+    },
+    "dataList[id=46].content": {
+      "pl": "Uśmiechnęła się szeroko, jakby wszystko poszło po jej myśli, wypluła dopalony niedopałek i ruszyła dalej w głąb budynku.",
+      "kr_sha256": "84eff231fa2418b3bdff51fc01d1643a55a0c2aa6d240e5726a384ba2ea74eef",
+      "en_sha256": "b7ceb6331bf130a99b6325a53afc82673af745ad1075cf8234761d3ea8305858"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ledwie wyczuwalne drżenie, bo Ryōshū machała nerwowo nogą, i szelest nogawek.",
+      "kr_sha256": "2fc1b36c343efa893107736318924524750e48aef7c7cb62165dea22d2c6d271",
+      "en_sha256": "9ae96d2c1f1b07d39cacf90fca1abad47a73c4c11cdc13322f0aff96388b106d"
+    },
+    "dataList[id=5].content": {
+      "pl": "A w bezładnym klikaniu długopisu aż kipiało od nudy i irytacji.",
+      "kr_sha256": "d11fd7d42b2f56e09225c5aa99f5ec6022eaa10f40fd1d14d3b744bec17c94cc",
+      "en_sha256": "0cc530018da1ceaf8a95716e4feed064a4528e4539ca4fc6a34eb888caeca4dd"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wiem, że jest trochę sennie i nudno… ale przeczytajmy to na głos.",
+      "kr_sha256": "585661672f0d8e05ce2547e08d02f7d3c2b9e066391164e44224e0402398a9d8",
+      "en_sha256": "101608214dd558d0bf5d801c204ba75ffd1eea65f514afce61911bb96bec1e2a"
+    },
+    "dataList[id=7].content": {
+      "pl": "Podręcznik szkoleniowy, strona trzecia, pierwszy akapit.",
+      "kr_sha256": "9c97789fe4bb4a9c2e8751368bcf5b706e552c658644e301f2181a4d0d2defc8",
+      "en_sha256": "005d545e5fdd9c741cce3dad070bd040b7c41ee288dbfeb1a66b674d8e14b7a4"
+    },
+    "dataList[id=8].content": {
+      "pl": "… Przypominamy wszystkim pracownikom LCCB: my, zespół Before, mamy ważne zadanie torowania drogi w imieniu wszystkich. Wy…",
+      "kr_sha256": "53dde709ea3a46b0400d4e16dcf2df28cc3d976ba821e8aba8fcc34bfd333586",
+      "en_sha256": "1ad245ddca95194abc90f146f9ade34188174e1c70afcc4432bda3cb06e7c9c7"
+    },
+    "dataList[id=9].content": {
+      "pl": "S. C.",
+      "kr_sha256": "bda71e2aa2fbdf74bdb4b2feccebcad9c397d5873159ba42e2c4f5a84dea1a13",
+      "en_sha256": "343624d6f00150d46de3d69df2426de29fdaafa8ad1a87e2641695eee56430f7"
+    }
+  }
+}

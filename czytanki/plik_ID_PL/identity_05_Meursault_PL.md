@@ -858,30 +858,30 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** I am Meursault. I aid the Big Brother in his endeavors. That is all.
-- **Poranne powitanie:** Good morning. Let us head to the living room together. My fellow junior Brothers, senior Brothers, and Sisters want to have a chat with you.
-- **Popołudniowe powitanie:** If you have no particular outdoor activities scheduled, then join the other remaining family for a meal. It is important that the Middle always dine and chat together.
-- **Wieczorne powitanie:** I... have been summoned by a senior Brother and must visit our site of business. I can not 'flake' on a drinking night with my senior Brothers. That is the rule.
-- **Rozmowa 1:** Us junior Brothers do not concern ourselves with seniority amongst ourselves. It is a detail of very little significance. All we wish to do is to support each other and our senior Brothers, and no more.
-- **Rozmowa 2:** Little mistakes may occur within a family. It is my little joy to sweep such little mistakes under the rug. I have been taught that that is true loyalty.
-- **Rozmowa 3:** These chains represent solidarity and connection. Together, we who are bound by the same chain bear the responsibilities hand in hand. We will face our destinies and share the weight together. We have no need to remove these chains. We have no means to remove these chains. And we have no need for those who intend to remove these chains.
-- **Rozmowa po synchronizacji 1:** Many things are written in The Book of Vengeance. From instructions for avenging a Brother's death to instructions for avenging getting our foot stepped on in the streets. This time, I will refer to Title 3, Section 1...
-- **Rozmowa po synchronizacji 2:** The Middle always pays their debts. There are no 'little mistakes', unless the mistake is from one of us.
-- **Bezczynność:** I am not used to... being on my lonesome.
-- **Synchronizacja:** Has something happened to you? Please, come here and tell me what transpired, in full detail. I will add it to the Book of Vengeance so that this offense may be avenged.
-- **Wybór do składu:** For my senior Brothers and Sisters.
-- **Wejście na etap:** I will conduct a warm-up exercise.
-- **Wybór w walce:** I am reading the Book.
-- **Rozpoczęcie ataku:** Vengeance comes for you.
-- **Przełamanie wroga:** You should have prepared for retribution when you slighted a member of our family.
-- **Przełamanie:** Kgh.
-- **Pokonanie wroga:** Vengeance has been executed.
-- **Własna śmierć:** I won't... Be the last... of us... The Middle... Remembers...
-- **Udana próba:** Hm. I have done it.
-- **Nieudana próba:** ... A family member better suited for this job will take over.
-- **Zwycięstwo:** This has been taken care of. We can cross that out from the Book of Vengeance.
-- **Zwycięstwo EX CLEAR:** Conditions as written on the Book of Vengeance have been fulfilled. This is what happens when one lays their hands upon a member of our family. Do not forget that.
-- **Porażka:** It is all right. Their crimes are now written in the Book of Vengeance... The Middle remembers. The family will now come to claim their vengeance.
+- **Pozyskanie Tożsamości:** Meursault. Służę Starszemu Bratu. To wszystko.
+- **Poranne powitanie:** Wstał pan. Przejdźmy razem do salonu. Pozostali Młodsi Bracia, Starsi Bracia i Starsze Siostry chcą z panem porozmawiać.
+- **Popołudniowe powitanie:** Jeśli nie ma pan zaplanowanych zajęć na zewnątrz, proszę zjeść posiłek z domownikami. Wspólne jedzenie i rozmowa to ważny punkt dnia w Środkowym Palcu.
+- **Wieczorne powitanie:** Ja… zostałem wezwany przez Starszego Brata i muszę udać się do lokalu. Nie wolno opuścić popijawy ze Starszym Bratem. Taka jest zasada.
+- **Rozmowa 1:** Wśród nas, Młodszych Braci, nie ma hierarchii. Nie jest to istotne. Wspieramy Starszych i siebie nawzajem. To wszystko.
+- **Rozmowa 2:** Drobne pomyłki w rodzinie się zdarzają. Tuszowanie ich to moja drobna przyjemność. Nauczono mnie, że to jest lojalność.
+- **Rozmowa 3:** Łańcuch ten oznacza podobno więź i połączenie. Wszyscy jesteśmy skuci tym samym łańcuchem: dzielimy los, dźwigamy ten sam ciężar i tę samą odpowiedzialność. Nie ma potrzeby go zdejmować, nie da się go zdjąć, a ci, którzy chcieliby go zdjąć, nie są potrzebni.
+- **Rozmowa po synchronizacji 1:** W Księdze zemsty zapisano wiele rzeczy. Od sposobu pomszczenia śmierci towarzysza… po odpłatę za nadepnięcie na stopę na ulicy. Tym razem stosuje się… artykuł 3, ustęp 1…
+- **Rozmowa po synchronizacji 2:** Środkowy Palec zawsze oddaje. Jeśli sprawca nie jest jednym z nas, nic nie jest drobnostką.
+- **Bezczynność:** Samotność… jest mi obca.
+- **Synchronizacja:** Czy coś panu zrobiono? Proszę podejść i opowiedzieć szczegółowo. Zapiszę to w księdze i z pewnością odpłacę.
+- **Wybór do składu:** Dla Starszych Braci i Sióstr.
+- **Wejście na etap:** Rozgrzewka.
+- **Wybór w walce:** Czytam księgę.
+- **Rozpoczęcie ataku:** Odpłacę.
+- **Przełamanie wroga:** Z takim przygotowaniem tknąłeś naszą rodzinę?
+- **Przełamanie:** Kh.
+- **Pokonanie wroga:** Odpłacono.
+- **Własna śmierć:** Na mnie… to się nie… skończy… Środkowy Palec pamięta…
+- **Udana próba:** Hm. Okazało się możliwe.
+- **Nieudana próba:** … Zrobi to ktoś z rodziny, kto nadaje się lepiej ode mnie.
+- **Zwycięstwo:** Załatwione. Można wykreślić linijkę z księgi.
+- **Zwycięstwo EX CLEAR:** Oddano to, co otrzymano, zgodnie z Księgą zemsty. Tak kończy się tknięcie rodziny. Proszę o tym pamiętać.
+- **Porażka:** Nic się nie stało. Ich zbrodnie zapisano w księdze… Środkowy Palec pamięta. Rodzina z pewnością wkroczy.
 
 ### 000 Przywódca Rodu Ostrza — Meursault
 

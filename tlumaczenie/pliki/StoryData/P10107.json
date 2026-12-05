@@ -1,0 +1,179 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Proszę! Czyż tak nie jest o wiele łatwiej?",
+      "kr_sha256": "88a58e3d09f50079ac865b83cfa855f242496f0c1c27c24c638b730c6abbdde1",
+      "en_sha256": "632ce670566318cdf1e239c3e22777495945c2fb5ba5ed6848ad6b55195ad1b2"
+    },
+    "dataList[id=10].content": {
+      "pl": "Nie, chwila, chwila… Przecież tak od razu tego nie zrobimy, prawda?",
+      "kr_sha256": "2cf05c8c36b5894f3f2b4976f057bdea902eb1ac7f3a12543dea6312d9839d1c",
+      "en_sha256": "52751e3079d12c8de0f378d935180b2942de30e7c800afb8ce1cebd548e0b329"
+    },
+    "dataList[id=11].content": {
+      "pl": "No właśnie. Co to w ogóle za tłumaczenie… To jak prymus, który mówi, że wystarczy się uczyć z podręcznika…",
+      "kr_sha256": "1ea919d82a1589b8769eaee911a343c6c23157bdaf128ef46e80a61de2f38929",
+      "en_sha256": "c09d224f255557641c80631ff0497623f87c20cad9b208b611536bccfcb45126"
+    },
+    "dataList[id=12].content": {
+      "pl": "… Doprawdy?",
+      "kr_sha256": "2f0fa55ab710a806658d3e685c5009745d40e1d2e6b8f448eb707616347b3637",
+      "en_sha256": "e3ea7ea2773081a986f314f8157b9fdede2adc725cca8d7c68bde1f9b566f7ba"
+    },
+    "dataList[id=13].content": {
+      "pl": "Yi Sang z niewyraźną miną pogładził się po brodzie.",
+      "kr_sha256": "80ee7b483207373961ca1309bb1665a2b925b79dba7926a5e66db3f27a9628bf",
+      "en_sha256": "3d3ae800cdc90c3f08bbdfaee28e27deec1a743031f0cc683810c09059ff449c"
+    },
+    "dataList[id=14].content": {
+      "pl": "Pewnie zaczął się zastanawiać, czy jego sposób tłumaczenia w ogóle trafia do marynarzy.",
+      "kr_sha256": "6f0d6d708dde3c4f77b211f02009d22bd75f59d1f2e1faa263155c6006d73078",
+      "en_sha256": "3f8744cbba09ccb9d2d19efb86695cfc82f0a064bdea543cfe7598216a91a5c6"
+    },
+    "dataList[id=15].content": {
+      "pl": "Miał nadzieję, że dzięki takim ćwiczeniom staną się silniejsi i nauczą się, jak przeżyć, gdy przyjdą fale…",
+      "kr_sha256": "4b35eef437624e4536a09d9701eb48dc957405b61f2f84381a7bc05edae9bac6",
+      "en_sha256": "04f85fdcac07147672a35885473635d89acd194c6014dfe93146cc57d7c1b57b"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tylko że to nie było łatwe.",
+      "kr_sha256": "e205a7374af20fd85594ec5a1dd3c220356120f7feb44021877b480fa98b4682",
+      "en_sha256": "7b2d7c74c62c9e9fc00212c02cec5adf41743921f8bbf2b98bf685f0074b2d29"
+    },
+    "dataList[id=17].content": {
+      "pl": "Kiedy nadchodziły fale i pojawiały się wieloryby, ktoś zawsze musiał paść ofiarą.",
+      "kr_sha256": "6813d1d26e8eb5943477d3f95a0dae4c62e0207bcdeea18fefb71aebc357a9e7",
+      "en_sha256": "582f561dd02c5e56b16d22adc0c485b718e7fe563f6ac298bd1efa027a115abf"
+    },
+    "dataList[id=18].content": {
+      "pl": "Śmierć albo zniknięcie bez śladu w odmętach jeziora to jeszcze był łut szczęścia.",
+      "kr_sha256": "ffe9809b989c33e1f0ad4c9446485782b0003d80be78b5a6402abd26c9dc46a8",
+      "en_sha256": "77ce28e20d54d5571d13681492edf5aa88894f0ccc1556a4a5ce717f14b687ca"
+    },
+    "dataList[id=19].content": {
+      "pl": "Przeciętni marynarze, ani słabi, ani dość silni, odnosili w walce z wielorybami rany i musieli patrzeć, jak powoli zmieniają się w syreny.",
+      "kr_sha256": "b3aff1c915deed4f08eb348d275632616d81fb734e800828f4948f9c86d8aa17",
+      "en_sha256": "5fe78d4c95ede78dad97ce27cdbce21a782e6ae5f839b08b0e9184e49c91b05b"
+    },
+    "dataList[id=1].content": {
+      "pl": "O, ooo…",
+      "kr_sha256": "0677ec311b12577fd4fde3a04906f6c7b9dd52a959adc7dc3ac8bcaab3d372a8",
+      "en_sha256": "83989e00c04704b42fba9eb0eabb46a30f5a918c351d3eb12157037c92b53112"
+    },
+    "dataList[id=20].content": {
+      "pl": "“… Spuścić łódkę.”",
+      "kr_sha256": "198d3a85a25b9223d4e050d8f07a68027f8910707ba45653f3544ba8031865ab",
+      "en_sha256": "409da89a86b4b7834ef775f3e8b4aef5948476c43273337651fd522b44be1638"
+    },
+    "dataList[id=21].content": {
+      "pl": "Kapitan często wydawała mu ten rozkaz.",
+      "kr_sha256": "5146a2292d7711d13d4fcdc321140104bf24f9981651accbeffd6b14629fda11",
+      "en_sha256": "9eb3af6f933b953c12ac2b27f6d73ef92dd417abf13a5adff3334fe234e54940"
+    },
+    "dataList[id=22].content": {
+      "pl": "Yi Sang aż za dobrze rozumiał jego cel. Bez rozkazu kapitana Pequoda nikt na tym statku nie miał prawa umrzeć.",
+      "kr_sha256": "5ee10dbb9f44fac2476a903c7ff7103af457c67f152fe5ef116b391483d55ff1",
+      "en_sha256": "ddbeb06f773aa719cc093ebe6e08a8590a6e3ee850763d9d1637818011b59220"
+    },
+    "dataList[id=23].content": {
+      "pl": "Żeby móc twierdzić, że nikt nie zginął ani nie zmienił się w syrenę, potrzebny był pretekst, który by to przysłonił.",
+      "kr_sha256": "d7f3b52e4b54113d3e680321555b7cb08e15cf97223e3994e74ea1d521f855e4",
+      "en_sha256": "b11af8a1576f2efc5738f6acbdfd82fd0c3c08b7e9683236ce74f31705ee4f49"
+    },
+    "dataList[id=24].content": {
+      "pl": "Na początku Yi Sang buntował się przeciw temu rozkazowi.",
+      "kr_sha256": "213cf548627a0a777c94af463ce4588c1def8a72a864d168fb722437af41faf3",
+      "en_sha256": "5fa39d1eb178dc19441e7386ea7df876634291c42c362fe904567a2fe742c7d0"
+    },
+    "dataList[id=25].content": {
+      "pl": "Czy nie dało się ich uratować? Czy w ogóle trzeba było płynąć prosto na fale właśnie teraz? I tak dalej…",
+      "kr_sha256": "f938fffa328920d0f2d6361334931410c160af336f9045cfabb7ee6041bc8676",
+      "en_sha256": "d31266f4e916d7ebc623c5f624c73a1cbb9bef02fd308322e116829c10004ec0"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ale w końcu zrozumiał.",
+      "kr_sha256": "397eab69a524a98dec2870f442dd57e751e96873be8fe834d94a159e77defb33",
+      "en_sha256": "c4fe52b9bc9c840266fd748e9b475670810887960f144661188bdf5beca1e49c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Zrozumiał, że jako pierwszy oficer nie może sprzeciwić się kapitanowi.",
+      "kr_sha256": "a2eae5c7024046ec23f78c535c7fb2608caf465442cc10d2940f83f9567e1ae0",
+      "en_sha256": "dfaef93662705c65535486a1b999a980531ac6be284dfe8893a01ad81a725aae"
+    },
+    "dataList[id=28].content": {
+      "pl": "Dlatego… udawał, że nie zauważa, i dawał się nabierać na głupie żarty marynarzy.",
+      "kr_sha256": "f79feee87517a3267ece735c422ad8d7860e3fbdf9f8660b5e07b8972f298026",
+      "en_sha256": "4cc7c0494ee27db25a07d36ab59f7216c99c6887ba37076f2621fbfa20848be6"
+    },
+    "dataList[id=29].content": {
+      "pl": "I wciąż pokazywał im ćwiczenia walki, które niewiele dawały, w nadziei, że choć trochę rzadziej będzie musiał wydawać ten rozkaz.",
+      "kr_sha256": "fa8eb68eb5ede7778cbea88e5e7ecb45c0b0d0213f77d1c8e11fba176b75f494",
+      "en_sha256": "a3b214a2a8b9cbfa216fdba024b3352902604b4985f1ee9ba5d5d416f76e2016"
+    },
+    "dataList[id=2].content": {
+      "pl": "Yi Sang z dobrodusznym uśmiechem wskazywał na coś palcem.",
+      "kr_sha256": "d245d5bd95d378d6e6cc9ab3016c35261ef76380073bc94b24ce173f629539c9",
+      "en_sha256": "c41bae8365e7c4ef1528bd3d3ac33dd8eb7aead74fde833af67a08c6978c3a6c"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ale patrząc, jak ludzi na pokładzie ubywa, zrozumiał, że to wszystko nic nie daje.",
+      "kr_sha256": "0128aabda2569ec2e6ad407b4750bae729928c9d74a9abf84d9a9690e50f0eaa",
+      "en_sha256": "70dfc2873a1a3a5615085d0f805c032fd28fed083e539db56df04674c0a80b6a"
+    },
+    "dataList[id=31].content": {
+      "pl": "… Byle tylko ten rejs dobiegł końca.",
+      "kr_sha256": "8d54b40fe08ae2218dff82226b2c0ce9aed4c5537c758292ddba954304dcf453",
+      "en_sha256": "ea46f497cb009a19042ce9fe5369971cd5bf2c9a179fcef5fa83c7c2be6432c5"
+    },
+    "dataList[id=32].content": {
+      "pl": "Jego pragnienia skurczyły się do tej jednej drogi.",
+      "kr_sha256": "82b03df6c5cf0504776f5f6bf523e609d812c08b992953db687b09f6ef0f3cb3",
+      "en_sha256": "621ee152f3d1e012c47298b3d2357f609c07d9595ef3857d8132488987a814ab"
+    },
+    "dataList[id=33].content": {
+      "pl": "Doszedł do wniosku, że rejs najszybciej się skończy, jeśli będzie oficerem wiernym każdemu słowu kapitana.",
+      "kr_sha256": "733f88629847677503d122ef68efc4b6bdae96469816f5505e3895810632d019",
+      "en_sha256": "c6cdacf8dd7253349ad1048f70651ee40107b09a38282112de83e0511aa98cfd"
+    },
+    "dataList[id=34].content": {
+      "pl": "Kapitana Pequoda, Ishmael.",
+      "kr_sha256": "d4386260b24e074127828e7bd90ceea61471d115f7ee6c4a79d74d86525d12dc",
+      "en_sha256": "c1ccabc13004659b5070a6a46c9285b285f22f2fea62766eaaade9418ee368b7"
+    },
+    "dataList[id=3].content": {
+      "pl": "Belka, na której niegdyś wisiał żagiel, była już tylko złomowanym drewnem i cieszyła się wielkim wzięciem jako cel ćwiczebny dla marynarzy.",
+      "kr_sha256": "733158a9d8d19ada930e69df6be6f942fff5efa29e39d8ef033f935eba0bbf9e",
+      "en_sha256": "97cc86798c150c08bcf3b2aea16374bd82b4f64f48befad85412fc6eba13c905"
+    },
+    "dataList[id=4].content": {
+      "pl": "Zostały na niej ślady setek przeróżnych ostrzy.",
+      "kr_sha256": "d89a795911c60bf5c59a40b5d7124be865fcd662e02b0299a89d5045c5828f21",
+      "en_sha256": "35a2bf451a5dad586256303be314ee6c12c5483e970c3201351443980519cfd7"
+    },
+    "dataList[id=5].content": {
+      "pl": "A najgłębsze z nich powstały przed chwilą.",
+      "kr_sha256": "73d5dd66d9661a69143e2283d43e27a31a1255941bb3a94604d8d8a90f0a8699",
+      "en_sha256": "7ea7e0ac0a2e6a4d5faada710e373a08833e27fa41d1fac8b24aa38cc7c33e09"
+    },
+    "dataList[id=6].content": {
+      "pl": "Sekret tkwi w szybkości. Nie twierdzę, panowie, że nie należy wkładać w broń ciężaru ciała, jednakże…",
+      "kr_sha256": "ee24e78ed1b33943a4c3c431b40f51929a4d1b531c664417b675b6f1e3d78644",
+      "en_sha256": "a5255b15a60348a70d1acaff9420bcafbd16a63d821b8e506f9e111ed714a0e6"
+    },
+    "dataList[id=7].content": {
+      "pl": "Yi Sang znów uniósł włócznię i poprawił postawę.",
+      "kr_sha256": "6b081eefcf0c3b3b2036710eed08421d398f2d3162de31d72abe120b8a48f8ff",
+      "en_sha256": "84ab0ed924551680fa48eb32420f557526ef5407d929cae360401fa1931b8b59"
+    },
+    "dataList[id=8].content": {
+      "pl": "Długa i smukła, lecz świetnie naostrzona, była jak stworzona do lekkich, szybkich pchnięć i cięć.",
+      "kr_sha256": "106d24dcd0fd4e6c173c253e4899fff5d87c953c60bcd60a8d4d2a510243a2c5",
+      "en_sha256": "6e94778a40ba01bc460afc0f88aaccf2607c352eda3294c062f0a7c833130067"
+    },
+    "dataList[id=9].content": {
+      "pl": "Otóż, gdy broń już się wbije, należy od razu przenieść środek ciężkości. W ten sposób…",
+      "kr_sha256": "8bfcfbcf772fb25e666351dba1adc9cb6b51725c712c49112c4a73b47ea101e5",
+      "en_sha256": "52c81d750695644d9895836a6672c4edf7b457f0ecab00c05e962bce929e2283"
+    }
+  }
+}
