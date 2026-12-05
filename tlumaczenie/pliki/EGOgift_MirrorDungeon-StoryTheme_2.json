@@ -61,7 +61,7 @@
       "origin": "ai"
     },
     "dataList[id=19435].name": {
-      "pl": "Sztuka Wiązania Kamerdynera+",
+      "pl": "Sztuka Wiązania Butlera+",
       "kr_sha256": "1f9c1d62e1e7ad9c27f7a03b569bf71b7e92f1711e83442d1e1a4f0ad4741858",
       "en_sha256": "4fcdcff1fa48039ea71a24397a77ecdd31e11c9a4a0364b0a2e330955c4f2742",
       "origin": "ai"
@@ -169,7 +169,7 @@
       "origin": "ai"
     },
     "dataList[id=29435].name": {
-      "pl": "Sztuka Wiązania Kamerdynera++",
+      "pl": "Sztuka Wiązania Butlera++",
       "kr_sha256": "56d3e8291757a052d1e5f9cf2579739816cc1cc57578e8f0bcf2764c16e13bf6",
       "en_sha256": "71dd414a8c19a2bee6eebd8cf79792156ac2fc17aa557f0b5d4fcd480ff1c531",
       "origin": "ai"
@@ -289,7 +289,7 @@
       "origin": "ai"
     },
     "dataList[id=9435].name": {
-      "pl": "Sztuka Wiązania Kamerdynera",
+      "pl": "Sztuka Wiązania Butlera",
       "kr_sha256": "a01fb073f2a4f36331061a5ab5d861a7cc9de700558517a66cf1704aa9ebf847",
       "en_sha256": "34c5a82a9b03a4076081a6d50a4339ef41679e58f37b857cc59818808364e147",
       "origin": "ai"

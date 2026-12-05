@@ -37,13 +37,13 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_BLACK_BEAST_CHIEF].content": {
-      "pl": "Adept Watahy Heishou",
+      "pl": "Przodownik Watahy Heishou",
       "kr_sha256": "bfd3586318e28460823a723d3f46645f97af4731e9fddf782eb01c27aab83fb4",
       "en_sha256": "947186dc3b9d1c3952bc00e7006449c07e818f32fa02d85ab2f680c6af84db58",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_BLACK_BEAST_CHIEF_FORMER].content": {
-      "pl": "<color=#d40000><s>Adept Watahy Heishou</s></color>",
+      "pl": "<color=#d40000><s>Przodownik Watahy Heishou</s></color>",
       "kr_sha256": "58310f22fb7a76261989cc45b5602812315f5c1d39862a7d0703531924bcc412",
       "en_sha256": "cd5fdfe0e33fb75a033988548fba0d0f518e3912862e5d7d80cc07ad50212945",
       "origin": "ai"
@@ -103,7 +103,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DEAD_RABBITS].content": {
-      "pl": "Martwe Króliki",
+      "pl": "Dead Rabbits",
       "kr_sha256": "da1f3b99894b83ff9582be8b9930c4b8472c4988fb87bfd4d0aa87f0ea0f1392",
       "en_sha256": "4246282a2768bf4b4c49cf10fef3cd4ed760aa6fb121c4f7faa661e227121bb3",
       "origin": "ai"
@@ -133,7 +133,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DUAL_HOOK_PIRATE].content": {
-      "pl": "Piraci Podwójnego Haka",
+      "pl": "Piraci Dwóch Haków",
       "kr_sha256": "4164a3799971097098874f12ff8e60a4aa403147b6e788589fd26439ab916d13",
       "en_sha256": "7d60e38815b6a8c9505f10f2af3d3e4e03b8e02fb7fd50fd1da8b0f6ba855ba1",
       "origin": "ai"
@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_FIREPUNCH_OFFICE].content": {
-      "pl": "Biuro Ognistej Pięści",
+      "pl": "Biuro Ognista Pięść",
       "kr_sha256": "d7b80f6c4181e91f976bedd02fc069cee17617dea89572d0b51e5ba6a041b165",
       "en_sha256": "a2eaf69d6c9df1a20914a77c6d06dfcf9ed1e738dd80a54c68d085ef2d909cbe",
       "origin": "ai"
@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_MOLAR].content": {
-      "pl": "Biuro Trzonowca",
+      "pl": "Biuro Trzonowiec",
       "kr_sha256": "b19ac264bb14704fc198bca2d050e57f47bdb0a9e874a49ba2489f70930a7145",
       "en_sha256": "ce1b77c8deca421b64466666d8a478e846af8a6ab1af640b720f66628741de02",
       "origin": "ai"
@@ -451,7 +451,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_TROUBLE_SHOOTER].content": {
-      "pl": "Warsztat Różanego Klucza",
+      "pl": "Warsztat Różany Klucz",
       "kr_sha256": "664414a5300cc7d844a3d2e208fc1658d3e60521ce9f281685a23b2bdae9df41",
       "en_sha256": "c2df34c86f6885c968803f8ce76e9ed2ffaa83ac8e6c3c79ac85d47ab26aea9d",
       "origin": "ai"
@@ -487,7 +487,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_WUTHERING_HEIGHTS].content": {
-      "pl": "Wichrowe Wzgórza",
+      "pl": "Wuthering Heights",
       "kr_sha256": "4597398437997bcde19b5a979b586f1d1580f1ffdb0bb588d8910d9bd897a97b",
       "en_sha256": "404fcf69f65aa086b9797b4b9794c128e8102b48b7ea4c5afba4a8363ecb63db",
       "origin": "ai"

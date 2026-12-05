@@ -514,7 +514,7 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Warsztat Różanego Klucza                                              |
+| Przynależność             | Warsztat Różany Klucz                                                 |
 | Słowa kluczowe            | Drżenie, Ładunek                                                      |
 | Data aktualizacji         | 20230601                                                              |
 
@@ -1146,7 +1146,7 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Martwe Króliki                                                        |
+| Przynależność             | Dead Rabbits                                                          |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20240328                                                              |
 

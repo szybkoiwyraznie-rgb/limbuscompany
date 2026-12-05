@@ -11,13 +11,13 @@
       "en_sha256": "46c5b3a67c20ba4ee18c7284fef4d882c827e9d4485e91ed1eaa51ee66345d76"
     },
     "dataList[id=MirrorWorld_Story_Title_P10104].content": {
-      "pl": "Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga",
+      "pl": "Rozkwitłe E.G.O::Kamelia: historia Yi Sanga",
       "kr_sha256": "16e9788172d44d5dd3906861682f1aa28586e206ba231982d89304168d1fed0d",
       "en_sha256": "3416903cf1da5d242d16dc50c5852c486172793563045daec0abb44851e0ea9b",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10105].content": {
-      "pl": "Fikser Biura Trzonowca: historia Yi Sanga",
+      "pl": "Fikser Biura Trzonowiec: historia Yi Sanga",
       "kr_sha256": "e5f4c266cfd9395ab675835d46715c7f1378028d10c8078ea9a9903f2d6684a9",
       "en_sha256": "c5a82f473eb983ff0cd33eba2d6196c2ed8c1101529b56c0dff46338f73d4aa4",
       "origin": "ai"
@@ -41,7 +41,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10109].content": {
-      "pl": "Student Pointylizmu Serdecznego: historia Yi Sanga",
+      "pl": "Student Pointylizmu Serdecznego Palca: historia Yi Sanga",
       "kr_sha256": "d89463a98a273be8ee464431c39a576fa7974e940409bb6b05d2361a69f4beac",
       "en_sha256": "d9c12acb4c21fa359c304abca6082f1868a7023a7b6b3b38a2a28f6cd5e01c0d",
       "origin": "ai"
@@ -128,13 +128,13 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10208].content": {
-      "pl": "Salsu Rodu Ostrza: historia Faust",
+      "pl": "Zabójca Rodu Ostrza: historia Faust",
       "kr_sha256": "1640a85233806c0efebfde52ff13d5397e071f1d9be09b2d3124dc5f9f322f0b",
       "en_sha256": "3550ea8b6949e4235c965bfea62edbce2521b264bb17704d8e40f155acafdf2c",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10209].content": {
-      "pl": "Kamerdynerka Wichrowych Wzgórz: historia Faust",
+      "pl": "Butler Wuthering Heights: historia Faust",
       "kr_sha256": "3dbb904b70d25be8d3eb1522a216b30fd85ed287fe50840c9dfca984abfa7973",
       "en_sha256": "99cea6df57cfacc60de8d3edee2eb3dd8ea44daf9bc206aa990542a36f1f13b2",
       "origin": "ai"
@@ -152,7 +152,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10212].content": {
-      "pl": "Adeptka Watahy Heishou - Gałąź Mao: historia Faust",
+      "pl": "Wataha Heishou - Przodownik Gałęzi Mao: historia Faust",
       "kr_sha256": "bd44843db558d5b4b74aa5b7724bbf9d814991ed6276d22f9144f20519f94415",
       "en_sha256": "141296997093dcb9fc4044faf8308bc5689020351e112e6a56a3f18be8b40d78",
       "origin": "ai"
@@ -203,7 +203,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10306].content": {
-      "pl": "Młodsza Siostra Środkowego: historia Don Quixote",
+      "pl": "Młodsza Siostra Środkowego Palca: historia Don Quixote",
       "kr_sha256": "bb837c0060460a105e43e793af45015b9e5c0f68b3888dcaaa030ff4bc93d027",
       "en_sha256": "6073ea5cea1582580229101766a38759216db4d3e78c8bc0904244a81a8f68f6",
       "origin": "ai"
@@ -215,7 +215,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10308].content": {
-      "pl": "Salsu Rodu Ostrza: historia Don Quixote",
+      "pl": "Zabójca Rodu Ostrza: historia Don Quixote",
       "kr_sha256": "6682bff940a268881cb97a5b0d6c3f288c0f45a08afd8392e6001487312f073f",
       "en_sha256": "f430e8d55809c61dbc33653c4cb08522460eb64affe70e4bfebceca446c1a765",
       "origin": "ai"
@@ -302,7 +302,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10408].content": {
-      "pl": "Główna Kamerdynerka Rodu Edgarów: historia Ryōshū",
+      "pl": "Chief Butler Rodu Edgarów: historia Ryōshū",
       "kr_sha256": "e67c42ad82a2b51c13036dd731b2ec71480516f82201981be12a001dc692f5ce",
       "en_sha256": "a6dbf425e41c5e74612117f51dd2a86e7ecd23a622a104b38fa9ecadbf3136f9",
       "origin": "ai"
@@ -371,7 +371,7 @@
       "en_sha256": "3ef9034d8beefa349cb6f15ef51dbe8407fe13dda2eaa5a5988336217a249ade"
     },
     "dataList[id=MirrorWorld_Story_Title_P10505].content": {
-      "pl": "Fikser Warsztatu Różanego Klucza: historia Meursaulta",
+      "pl": "Fikser Warsztatu Różany Klucz: historia Meursaulta",
       "kr_sha256": "4b68b0c033cec2d6c9dcbf0e25bf6f60d03673543680e5e42d20410902a4edd4",
       "en_sha256": "f9fd6212297f047e75c318d3fa9f708ae7e216ab243b4a2bbc3c49420d1b08c0",
       "origin": "ai"
@@ -383,7 +383,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10507].content": {
-      "pl": "Młodszy Brat Środkowego: historia Meursaulta",
+      "pl": "Młodszy Brat Środkowego Palca: historia Meursaulta",
       "kr_sha256": "b417b96e857c779bf54e444c025809c5ccf1d4263bb2a3f3fcb0c50b741297f1",
       "en_sha256": "f26cdb1233be214edb57353f5a9496f1ca5001280c5e313ffffd9c145c14dc80",
       "origin": "ai"
@@ -395,7 +395,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10509].content": {
-      "pl": "Szef Martwych Królików: historia Meursaulta",
+      "pl": "Szef Dead Rabbits: historia Meursaulta",
       "kr_sha256": "260127909badc73ea25701adc64ea0f19642e6d02d655344dfcfa83784ad8af9",
       "en_sha256": "c059f9c7095ca146f6ec2fac35b16dad48bb2774d5e3cca9097b5084293ddf49",
       "origin": "ai"
@@ -413,7 +413,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10512].content": {
-      "pl": "Wschodni Capo IIII Kciuka: historia Meursaulta",
+      "pl": "Capo IIII Wschodniego Kciuka: historia Meursaulta",
       "kr_sha256": "ea28c99c4d195cdff21aff3062c2a843f64c4942de84dd4b44028a2c1c9fd69b",
       "en_sha256": "4df704871072acbcba139e20eb5c25e16576e5df033f854ef78781e2d9563912",
       "origin": "ai"
@@ -431,7 +431,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10515].content": {
-      "pl": "Student Fowizmu Serdecznego: historia Meursaulta",
+      "pl": "Student Fowizmu Serdecznego Palca: historia Meursaulta",
       "kr_sha256": "708cd9a7e76c3e1352399eb6cfbdeffc43d03d17a891fab5e94cba9246932c98",
       "en_sha256": "0bff5435554d43d28dd11b351abc0f2a7b6d06a9f61a9d2549571f68fc8db85f",
       "origin": "ai"
@@ -452,7 +452,7 @@
       "en_sha256": "970725341d76b7ed9a4950dea8d532911e7c02842a7c05ebc258a0d652c8e653"
     },
     "dataList[id=MirrorWorld_Story_Title_P10605].content": {
-      "pl": "Pracownik wycinania 3. klasy K Corp.: historia Hong Lu",
+      "pl": "Pracownik ekscyzji 3. klasy K Corp.: historia Hong Lu",
       "kr_sha256": "8e349deeaa13c24ccde5406fe2347f1fbf975fa9b27372fa6aad7589f778a006",
       "en_sha256": "373eca20fc38550c7123ccf5e7fa8e0e325c6a301c64cd5aae941ed0cf5a399f",
       "origin": "ai"
@@ -488,7 +488,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10611].content": {
-      "pl": "Szef Biura Kropki: historia Hong Lu",
+      "pl": "Szef Biura Kropka: historia Hong Lu",
       "kr_sha256": "b7167f27fd0ad9547faa74a897e67048f8260760b47ba5e055ebff82a097182b",
       "en_sha256": "d3b81e6c92b25c2a12e912c99b0893e41192c85f005528d165562c03698be529",
       "origin": "ai"
@@ -581,7 +581,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10711].content": {
-      "pl": "Fikser Biura Kropki: historia Heathcliffa",
+      "pl": "Fikser Biura Kropka: historia Heathcliffa",
       "kr_sha256": "ee66e70696f82d3a75c1dd4c309d8044350634fbf5ef3b9efba6704b011cddc5",
       "en_sha256": "e9c9562717e4f3021dbb43f49fe6fed61b8d9e10e40e3a4b3e2f936cf8caf9fc",
       "origin": "ai"
@@ -599,13 +599,13 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10714].content": {
-      "pl": "Adept Watahy Heishou - Gałąź You: historia Heathcliffa",
+      "pl": "Wataha Heishou - Przodownik Gałęzi You: historia Heathcliffa",
       "kr_sha256": "86326504f4a78dcec3c57f2d3d41d4eab6f4f74edfebe13e94b61468c4784c4c",
       "en_sha256": "778e3a55fa9c97d2964e0e07e904931d6aeda7ccb3a457681b8c88039138f1be",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10715].content": {
-      "pl": "Starszy Brat Środkowego: historia Heathcliffa",
+      "pl": "Starszy Brat Środkowego Palca: historia Heathcliffa",
       "kr_sha256": "4c1439bfacf7505a026eab82a2ff201b085528e0f344e794be33e089c98605b0",
       "en_sha256": "c97791876fa78473b28fda7704a891f3f4ce05c32cd641601a687bc7521f8c9b",
       "origin": "ai"
@@ -650,7 +650,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10807].content": {
-      "pl": "Fikserka Stoczni Trzonowca: historia Ishmael",
+      "pl": "Fikserka Stoczni Trzonowiec: historia Ishmael",
       "kr_sha256": "6b1ab0a898bed519bf7cc13a718b2cc1faef9214b4384ddebc26cefa05774da5",
       "en_sha256": "30f715ef97ede75cd0812e55f2854c63095a1daba22e88a89ab3367085b62632",
       "origin": "ai"
@@ -662,7 +662,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10809].content": {
-      "pl": "Kamerdynerka Rodu Edgarów: historia Ishmael",
+      "pl": "Butler Rodu Edgarów: historia Ishmael",
       "kr_sha256": "773474410f53d2f24f193278782d12e841279deedc08426d3e4ea26930848a94",
       "en_sha256": "68e7a363bb94f4b1bc5423a207d52a6e857467860c611e6a9252aedbab8b8a5e",
       "origin": "ai"
@@ -674,7 +674,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10811].content": {
-      "pl": "Kapitan Klanu Kurokumo: historia Ishmael",
+      "pl": "Wicedowódca Klanu Kurokumo: historia Ishmael",
       "kr_sha256": "028f36a699ddc4077b9fce9a83c8009de69495fb34e5196b008dee89488361d2",
       "en_sha256": "a0c39ce019e71a8c48218966900103dcb541b81415116343e970fbc9b2445484",
       "origin": "ai"
@@ -698,7 +698,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10815].content": {
-      "pl": "Zespół Śledczy LCD: historia Ishmael",
+      "pl": "Zespół Dedukcji Terenowej LCD: historia Ishmael",
       "kr_sha256": "494b97f01eec34d6d3ab1ca966911558630b17ecdc55db17cbcd6f5f37aebb23",
       "en_sha256": "9139d829bffb6ed3ec36ab7a226cf1a102362318d52314cd1a2ffbc875f3623b",
       "origin": "ai"
@@ -725,7 +725,7 @@
       "en_sha256": "819daeb11258043250ae89ac8a727663e0fde0ac0dd3c0de293f04845938fe69"
     },
     "dataList[id=MirrorWorld_Story_Title_P10905].content": {
-      "pl": "Szefowa Warsztatu Różanego Klucza: historia Rodion",
+      "pl": "Szefowa Warsztatu Różany Klucz: historia Rodion",
       "kr_sha256": "a91df0815113f3407145c7fa88ea3878a17e8d598a9a57c09b9347d7523e2143",
       "en_sha256": "cf43d34a07c1a342e2e0d54e31a74d8c1f2750f2d06f800a25b34c208cd71d0a",
       "origin": "ai"
@@ -755,7 +755,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10910].content": {
-      "pl": "Północna Sekcja 3 Stowarzyszenia Diewiat': historia Rodion",
+      "pl": "Północna Sekcja 3 Stowarzyszenia Devyat': historia Rodion",
       "kr_sha256": "9c5f6d82077864cdda8834076803e20038e2d1c885fc60dd38b9e928fdcecfc2",
       "en_sha256": "6b0497951ba002cdb63c6111d9ef264342218be58d08d8a296e1c6429cd8bb60",
       "origin": "ai"
@@ -785,7 +785,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P10915].content": {
-      "pl": "Docent Fowizmu Serdecznego: historia Rodion",
+      "pl": "Docent Fowizmu Serdecznego Palca: historia Rodion",
       "kr_sha256": "efef7061e767246255212e16cd2b6c9041c52c589fb4753e20de814a2c7c2731",
       "en_sha256": "2bf468ccf0d30625065e415015541c06e875bf46a70d4b82ffe4911d38085fc6",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11007].content": {
-      "pl": "Fikser Stoczni Trzonowca: historia Sinclaira",
+      "pl": "Fikser Stoczni Trzonowiec: historia Sinclaira",
       "kr_sha256": "136c7d7822668e6f1bbc2d8029ecd7abe36e3b6f88b37b4b1026a81088763a60",
       "en_sha256": "3f0a19f9c2d7f34de6b42f5ddeda92759a3a32e250d12eb9e42942706485202e",
       "origin": "ai"
@@ -853,19 +853,19 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11011].content": {
-      "pl": "Północna Sekcja 3 Stowarzyszenia Diewiat': historia Sinclaira",
+      "pl": "Północna Sekcja 3 Stowarzyszenia Devyat': historia Sinclaira",
       "kr_sha256": "896319b91f18bb45c8a08cb923785017967814c408cab09855370e6a21da191b",
       "en_sha256": "fddac903515ddb069dae0825eed41ce8681ed52210cd80d2c26db78081b562b6",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11012].content": {
-      "pl": "Młodszy Brat Środkowego: historia Sinclaira",
+      "pl": "Młodszy Brat Środkowego Palca: historia Sinclaira",
       "kr_sha256": "e579da37bf0ff191b575c427a782494f1f66e3b60a4303014e4d6480c982e546",
       "en_sha256": "52d9c835e1c93da5fd846520e0a63e9cb369480a46d452070d8bdd5623d1a59d",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11013].content": {
-      "pl": "Wschodni Soldato II Kciuka: historia Sinclaira",
+      "pl": "Soldato II Wschodniego Kciuka: historia Sinclaira",
       "kr_sha256": "b687212b9b4830fe501a10f7c2d9b9e3fe228d586b8c326c6a1b9a5af05e4f6f",
       "en_sha256": "b1ee64570752513d192996c148c3ef85eef4a57327c7d0bff854cc2759b993ad",
       "origin": "ai"
@@ -910,7 +910,7 @@
       "en_sha256": "549e9cdb761b26b08e0c138c3b6dd7e716f8395c28710dfe0dabc684d2e0147c"
     },
     "dataList[id=MirrorWorld_Story_Title_P11105].content": {
-      "pl": "Fikserka Biura Trzonowca: historia Outis",
+      "pl": "Fikserka Biura Trzonowiec: historia Outis",
       "kr_sha256": "3d0ef8a1be9956546ea18e33ded049b7d17ce7be0b601adbab083d5156b2eb43",
       "en_sha256": "b01b4da0d50f04863063efe06fbf3a46607d29d0ded6edf89eaf83dd0ff2538b",
       "origin": "ai"
@@ -928,25 +928,25 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11108].content": {
-      "pl": "Główna Kamerdynerka Wichrowych Wzgórz: historia Outis",
+      "pl": "Chief Butler Wuthering Heights: historia Outis",
       "kr_sha256": "1c7195846a081b71450216c351cd6f907682f0c312b503f42fa39d4de4cfe4c3",
       "en_sha256": "4ca766cf914604bed87facec55effc00129cff9e51dc8d0ea9a4d31b6bfa73f3",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11109].content": {
-      "pl": "Studentka Pointylizmu Serdecznego: historia Outis",
+      "pl": "Studentka Pointylizmu Serdecznego Palca: historia Outis",
       "kr_sha256": "7d362c2123f617a5ccc1050b967bd7cc8ee6a5a32a8c9af5b173557267498871",
       "en_sha256": "999a5e910d62d3b6f07772ab9abbb378ef6c56e0c9cbc5b2d1e86af54fec4605",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11110].content": {
-      "pl": "Kapitan porządkowa 3. poziomu W Corp.: historia Outis",
+      "pl": "Szefowa porządkowych 3. poziomu W Corp.: historia Outis",
       "kr_sha256": "d8e0ffd55597db11965c0ef2ba4ba88b5615a9816a4a5263808056d19dc982f8",
       "en_sha256": "a872d943c8bdfa08dfa52bc610e99065d974b7729d990a33f11079c2c33a7988",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11111].content": {
-      "pl": "Cyruliczka La Manchalandu: historia Outis",
+      "pl": "Balwierz La Manchalandu: historia Outis",
       "kr_sha256": "9eff17540cc991ad90150cacff151a376013b4a25d4699898dedd6f00a7bdb9d",
       "en_sha256": "5c659aa9c5d415009006ea25c42cb9afe1e3f9d4b22ce5404627cdbb3c457eb2",
       "origin": "ai"
@@ -958,13 +958,13 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11113].content": {
-      "pl": "Egzekutorka 3. klasy T Corp.: historia Outis",
+      "pl": "Poborczyni siłowa 3. klasy T Corp.: historia Outis",
       "kr_sha256": "c64cf6c3b21dd3a00d7b5e189c917b6afa1c3c6d7e95c702d9671ddee36092e0",
       "en_sha256": "c694b729ed29f20e155b45f260e855887c706fef3115619535fe5b88d04312b7",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11114].content": {
-      "pl": "Dowódczyni 3. Zespołu Szpicy Udjat LCA: historia Outis",
+      "pl": "Dowódczyni Zespołu 3 Awangardy Udjat LCA: historia Outis",
       "kr_sha256": "da2f8bbf68a94d6fa88864d6746d0245f7691869bda8b54dde948a868eaf274a",
       "en_sha256": "8461a4e9a6eecf514e2390f0b4b51edead4c0fd4ec7685e00fb20452cf058596",
       "origin": "ai"
@@ -997,7 +997,7 @@
       "en_sha256": "447bbdd3feaf9265d936fda5b4e1b9dba7e08665ee13d60ed1ad9ed1b6eb1096"
     },
     "dataList[id=MirrorWorld_Story_Title_P11205].content": {
-      "pl": "Fikser Warsztatu Różanego Klucza: historia Gregora",
+      "pl": "Fikser Warsztatu Różany Klucz: historia Gregora",
       "kr_sha256": "054e43ac3ce84c37e94f1ec9959e2edb2a5f82150fe8676abd28046ae17d75ef",
       "en_sha256": "0ec1c319871dc10ff87a04525d103163d8b0f1528b583b64c894b1a9e498857a",
       "origin": "ai"
@@ -1009,13 +1009,13 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11207].content": {
-      "pl": "Pierwszy oficer Piratów Podwójnego Haka: historia Gregora",
+      "pl": "Zastępca kapitana Piratów Dwóch Haków: historia Gregora",
       "kr_sha256": "381c46a64ca4d2cac8827ecb6082a8e9b001d95ff730b01850549241ab74de6b",
       "en_sha256": "ea5418b58b5711fb6857ee1e9614d8f3d4064894dd832390a3216eeb36386776",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11208].content": {
-      "pl": "Kapitan Klanu Kurokumo: historia Gregora",
+      "pl": "Wicedowódca Klanu Kurokumo: historia Gregora",
       "kr_sha256": "b7a809a487392839334eeb44b7d4ee9ef075032b8769a4fcc76808feb05e0816",
       "en_sha256": "3f075b66fe824889eef2439630e1e674b12f7e7da000a1bdc56726688242f992",
       "origin": "ai"
@@ -1027,13 +1027,13 @@
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11210].content": {
-      "pl": "Ksiądz La Manchalandu: historia Gregora",
+      "pl": "Proboszcz La Manchalandu: historia Gregora",
       "kr_sha256": "05c1bfc9ebce68075cecb36bbcdac98f8326831034d2ce82f32842bc21077da8",
       "en_sha256": "192fd1f7a22e70dda126d71648f0369ec9da1dc8f0f593b84d57cdf3de395942",
       "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11211].content": {
-      "pl": "Ocalały z Biura Ognistej Pięści: historia Gregora",
+      "pl": "Ocalały z Biura Ognista Pięść: historia Gregora",
       "kr_sha256": "8c3b5e88535fd6483d1b75abe50adf0e637365238db0507556eb8dc5740a36c0",
       "en_sha256": "59b515a478b17611d9340e35fc8a7085c5265231df22bdf8914def2ca4442533",
       "origin": "ai"

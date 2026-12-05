@@ -1316,7 +1316,7 @@
       "en_sha256": "4b31f212bc3b93c48e5f5e4f644b8c8357de33ae1cb7e01e222c132ea3a9680c"
     },
     "dataList[id=1071104].levelList[level=1].desc": {
-      "pl": "Na początku tury przy 0 amunicji stosuje się jako „Za osłoną”\n[WhenUse] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
+      "pl": "Na początku tury przy 0 amunicji stosuje się jako „Za osłoną”\n[WhenUse] Jeżeli Tożsamość Szef Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
       "kr_sha256": "dc055a6e3246bbbe3075e6b1ce8162ee30e2a57372dd326c7551eabd332bedb4",
       "en_sha256": "e0197824d7bad26b05d989b9343b87cb751c9bde65c0ce4916f3cbe328d1a2ff",
       "origin": "ai"
@@ -1327,7 +1327,7 @@
       "en_sha256": "46aa2f1adb4c0fd0dedb9f01040b2b8e4cf9ad08b35876ebda6ccef3093b6460"
     },
     "dataList[id=1071104].levelList[level=4].desc": {
-      "pl": "Na początku tury przy 0 amunicji stosuje się jako „Za osłoną”\n[WhenUse] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 3 [Breath] (maks. 3 razy na turę)</style>\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
+      "pl": "Na początku tury przy 0 amunicji stosuje się jako „Za osłoną”\n[WhenUse] Jeżeli Tożsamość Szef Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n<style=\"highlight\">[OnSucceedEvade] Zyskuje 3 [Breath] (maks. 3 razy na turę)</style>\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
       "kr_sha256": "261b67cb01f66fe08467ba265ae2bdc3ca48f1a5d03599eeba23b09e9319378e",
       "en_sha256": "617e4aa1480d72e2cd205cc9406b74bf0c8010db7f00112171a8bee4a004c4aa",
       "origin": "ai"
@@ -1408,7 +1408,7 @@
       "origin": "ai"
     },
     "dataList[id=1071106].levelList[level=1].desc": {
-      "pl": "[CanDuelGuard]\n[WhenUse] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
+      "pl": "[CanDuelGuard]\n[WhenUse] Jeżeli Tożsamość Szef Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
       "kr_sha256": "9f2bd9a1811a5b138ce93d05962f32f88d2d091cadc3387843443b816e4c3f50",
       "en_sha256": "c8adeb45a2e7619366ce55385a34542c56ef3c3f85e3b51a8407f0748e6e268e",
       "origin": "ai"
@@ -1425,7 +1425,7 @@
       "origin": "ai"
     },
     "dataList[id=1071106].levelList[level=4].desc": {
-      "pl": "[CanDuelGuard]\n[WhenUse] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n<style=\"highlight\">[WinDuel] Nakłada 1 [PenetrateResistDown] (1 raz na turę)</style>\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
+      "pl": "[CanDuelGuard]\n[WhenUse] Jeżeli Tożsamość Szef Biura Kropka Hong Lu jest na polu, prosi ją o [MeleeCover] (1 raz na turę)\n<style=\"highlight\">[WinDuel] Nakłada 1 [PenetrateResistDown] (1 raz na turę)</style>\n[EndBattle] Zyskuje 1 [LogicAtelierAM] w następnej turze (1 raz na turę)",
       "kr_sha256": "6b02194bde262a862c1e63e258a2ae2777f1086eddc07ba570c2d4ad261e0a61",
       "en_sha256": "1979abbeccb41478a3a8e06ef7f19c4218eb685da636aefda606a967c9cb8ab1",
       "origin": "ai"
@@ -1728,7 +1728,7 @@
       "origin": "ai"
     },
     "dataList[id=1071204].levelList[level=1].desc": {
-      "pl": "[DuelCounter]\nJeżeli Kapitan Klanu Kurokumo Ishmael jest na polu, stosują się poniższe efekty:\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n- Przy przegranej w starciu Moc Końcowa tej Umiejętności +3\n[WhenUse] Jeżeli ma [CloudWall], uruchamia bezwarunkowo wszystkie efekty ponownego użycia monet tej Umiejętności",
+      "pl": "[DuelCounter]\nJeżeli Wicedowódca Klanu Kurokumo Ishmael jest na polu, stosują się poniższe efekty:\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n- Przy przegranej w starciu Moc Końcowa tej Umiejętności +3\n[WhenUse] Jeżeli ma [CloudWall], uruchamia bezwarunkowo wszystkie efekty ponownego użycia monet tej Umiejętności",
       "kr_sha256": "f0ee735318b191c76389d2aa0e4686c01f553229ae99ecea79c6a428a282b271",
       "en_sha256": "03732521e5f446cb43696c0bf6704b8e623f7f3d8fd676ab29d654dc2776067b",
       "origin": "ai"
@@ -1757,7 +1757,7 @@
       "origin": "ai"
     },
     "dataList[id=1071204].levelList[level=4].desc": {
-      "pl": "[DuelCounter]\nJeżeli Kapitan Klanu Kurokumo Ishmael jest na polu, stosują się poniższe efekty:\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n- Przy przegranej w starciu Moc Końcowa tej Umiejętności <style=\"highlight\">+4\nZadaje +10% obrażeń za każdy 1 rodzaj negatywnego efektu na celu (maks. 100%)</style>\n[WhenUse] Jeżeli ma [CloudWall], uruchamia bezwarunkowo wszystkie efekty ponownego użycia monet tej Umiejętności",
+      "pl": "[DuelCounter]\nJeżeli Wicedowódca Klanu Kurokumo Ishmael jest na polu, stosują się poniższe efekty:\n- Wszystkie monety tej Umiejętności stają się [SuperCoin]ami\n- Przy przegranej w starciu Moc Końcowa tej Umiejętności <style=\"highlight\">+4\nZadaje +10% obrażeń za każdy 1 rodzaj negatywnego efektu na celu (maks. 100%)</style>\n[WhenUse] Jeżeli ma [CloudWall], uruchamia bezwarunkowo wszystkie efekty ponownego użycia monet tej Umiejętności",
       "kr_sha256": "aa3f85c9f25cd6794a8b33eed5405b4c97a07bad7ef6fa5997ac1f4f8faa1e46",
       "en_sha256": "f50f07ff7eaf5915703f34b0b99ba90704384007c1e77a1f410e1d7278978e41",
       "origin": "ai"

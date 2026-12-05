@@ -16,7 +16,7 @@
       "en_sha256": "4b26f3f5ef9d71c2bc8a157d8f196c4f1530a271f61108249ac08f9d115415e9"
     },
     "dataList[id=12].content": {
-      "pl": "Najwyraźniej nie pierwszy i nie drugi raz dziecko zostawiało jedzenie przez wezwanie.",
+      "pl": "Najwyraźniej nie pierwszy i nie drugi raz Ishmael zostawiała jedzenie przez wezwanie.",
       "kr_sha256": "be0ac6101bf2cace9c91642fc0d218721191342bff32958161d31292c195d797",
       "en_sha256": "b40643fc6dad0251da1e03e6b051472850cb647aeba6e8038bf26c377eddc1ce"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "7e2f7edbc94cfb21def96efc7e22714a10d306d6fb9e4ec352083cc9263cd85c"
     },
     "dataList[id=18].content": {
-      "pl": "Dziecko ze złością przerwało połączenie.",
+      "pl": "Ishmael ze złością przerwała połączenie.",
       "kr_sha256": "f27df9ce610d287b1c11e8836e74dbf69491c77eb058b0fcbde295643bc6cde3",
       "en_sha256": "736d5f29a7f7fdbd355b7232ab6a5c7fa8e4b4169e5b479910432abfb97f5b55"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "5bff8d5509ef0b5bea25d4bf028b73d77faddcc799dd91a869eb4939fd5482f6"
     },
     "dataList[id=1].content": {
-      "pl": "Dziecko siedziało samo przy stole i delektowało się obiadem.",
+      "pl": "Ishmael siedziała sama przy stole i delektowała się obiadem.",
       "kr_sha256": "1f54f16e2026b0f0b705a76cdc537fcb7b6719c7bcb980da1d64ab657d788db1",
       "en_sha256": "8d804110a79716104e5329c5d4e03f2591ecd5d9ba7b6aa61cc0ff769d391fd5"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "7c35eb1af2cbb8609f630503367d5d766432644a725b5e2c49ad5b827ff96d0d"
     },
     "dataList[id=21].content": {
-      "pl": "Wygląda na to, że nawet w Południowej Sekcji 4 Stowarzyszenia Liu dziecko należało do najlepszych. Szczególnie dobrze szła mu zamaszysta walka wręcz z szybkim doskokiem, idealna do rozprawiania się w pojedynkę z wieloma wrogami.",
+      "pl": "Wygląda na to, że nawet w Południowej Sekcji 4 Stowarzyszenia Liu Ishmael należała do najlepszych. Szczególnie dobrze szła jej zamaszysta walka wręcz z szybkim doskokiem, idealna do rozprawiania się w pojedynkę z wieloma wrogami.",
       "kr_sha256": "2451a1865b19de874424989ac118a4ef0e813e5926029eb3b0e54fff97ffd3bc",
       "en_sha256": "d218ddff9c666f2678ff54e7e855e55aee2d46956f26e6a055b2b54c590c7a8c"
     },
@@ -76,7 +76,7 @@
       "en_sha256": "ca23d988f893a1245614d4eecd640034024cee9ca2ce2e25fe92309e283d6a2e"
     },
     "dataList[id=23].content": {
-      "pl": "Gdyby od początku łatwo dopasowywało się do innych, nie musiałoby teraz, przy rozjechanych porach posiłków, zrywać się w połowie jedzenia na zadanie, na które wszyscy mieli wyruszyć razem, prawda?",
+      "pl": "Gdyby od początku łatwo dopasowywała się do innych, nie musiałaby teraz, przy rozjechanych porach posiłków, zrywać się w połowie jedzenia na zadanie, na które wszyscy mieli wyruszyć razem, prawda?",
       "kr_sha256": "54e91f8365edf39f831656eccfa1b76be300dfa2541aa9f22f0c5328b4028a42",
       "en_sha256": "11c05ba6464f9a09925f6a71b50c40dfd1832fe7efe33fcdcf47d82c8c29b272"
     },
@@ -91,7 +91,7 @@
       "en_sha256": "3afc86e0d447bbf9162f547b03ca0fc0c8f746dc161fc3ab269070be2f310e75"
     },
     "dataList[id=26].content": {
-      "pl": "I tak dziecko, z ostentacyjnie gniewną miną, kładzie wrogów jednego po drugim.",
+      "pl": "I tak Ishmael, z ostentacyjnie gniewną miną, kładzie wrogów jednego po drugim.",
       "kr_sha256": "18595b54af8942884f38ba99bca8a4e2522719cfbc20bb83de47c9d84ebbb7c8",
       "en_sha256": "efc02a50074ec519bdea84467d3250f6f71fdb3ba280222a3550b1d250d81507"
     },
@@ -111,7 +111,7 @@
       "en_sha256": "8a00302634d28befe0592f3860e567dacf6d376d04b625beaad93b6fb4d263a9"
     },
     "dataList[id=2].content": {
-      "pl": "Nie żeby bardzo stroniło od ludzi, ale też specjalnie za nimi nie przepadało. Taka już była jego natura.",
+      "pl": "Nie żeby bardzo stroniła od ludzi, ale też specjalnie za nimi nie przepadała. Taka już była jej natura.",
       "kr_sha256": "067265ca12e3a1ea640f9633235a87cfee26ecd4b7bb0b643ca9f54e9c399032",
       "en_sha256": "49c65b7893c87ac0e69a580ea70d6cbb922f6fb3bf1bb9c55491d52a250e89f5"
     },
@@ -126,12 +126,12 @@
       "en_sha256": "5287522d86411b62b0e1889bfc1540a6e5b1d9bd205c26ff667e5da4b6c3b3f7"
     },
     "dataList[id=32].content": {
-      "pl": "A kiedy pozostali wrogowie zawahali się przed dzieckiem…",
+      "pl": "A kiedy pozostali wrogowie zawahali się przed nią…",
       "kr_sha256": "79ebaaba431ba90706baf8a8394fa80d477ecf79040d1124247eea7949ddecb4",
       "en_sha256": "885ebae8e28524f1e7eb11a026dd8adee71b712234b75e24cc611115179ffb5a"
     },
     "dataList[id=33].content": {
-      "pl": "…dziecko kiwnęło na nich ręką i powiedziało:",
+      "pl": "…Ishmael kiwnęła na nich ręką i powiedziała:",
       "kr_sha256": "0b0554a6e2c213d31600443069e7840c6c68868efb2dacb20654bee069be34f8",
       "en_sha256": "dbb0ccfc2c0eb39568121d84608d132e30f81667b994218c1d33a910c029219d"
     },
@@ -141,12 +141,12 @@
       "en_sha256": "1afe51b7648ca3b583b931bfb09f5cab3b861ba7ad088792ef33e85d4d26f7bd"
     },
     "dataList[id=3].content": {
-      "pl": "Ludzie ze Stowarzyszenia Liu zwykle walą na posiłki całą hałaśliwą gromadą, ale dziecko było jakby z innej gliny.",
+      "pl": "Ludzie ze Stowarzyszenia Liu zwykle walą na posiłki całą hałaśliwą gromadą, ale Ishmael była jakby z innej gliny.",
       "kr_sha256": "1b914a7ccf6a19bffe6efd00c929890d8c0174820e7e5a6b4687f3f3f9e663f4",
       "en_sha256": "3eb055cfdab51c8ecc72efe38892d1ed59e4283a3c61ab5cd2e582253bd767a8"
     },
     "dataList[id=4].content": {
-      "pl": "Mogłoby się pewnie wcisnąć między nich i jakoś się z nimi przepychać, ale najwyraźniej lepiej się czuje, jedząc w samotności.",
+      "pl": "Mogłaby się pewnie wcisnąć między nich i jakoś się z nimi przepychać, ale najwyraźniej lepiej się czuje, jedząc w samotności.",
       "kr_sha256": "2afa017733359affac64c68fed0665da3e0d1903985e4318f7b26c8bf3db211a",
       "en_sha256": "4e31d367b4df67b0a1fb55013bc0780e08222d74869ce083dfef61e70881d76f"
     },

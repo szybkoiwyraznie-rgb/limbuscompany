@@ -9,60 +9,60 @@ Pierwsza linijka w notesie zaczynała się od drobnej wątpliwości.
 ‘Prędzej już… jest jej blisko do W Corp. Wypytywałam ludzi, szukałam w Bibliotece, ale nikt nie zna przyczyny.’
 ‘Piszę ten notes, żeby ją odkryć.’
 **Ishmael** (*R Corp. 4th Pack Reindeer*): Pewne jest jedno… przed obecnym R Corp. musiało istnieć dawne R Corp.
-Jaką Osobliwość miało dawne R Corp. i czemu zniknęło? To właśnie nie dawało dziecku spokoju.
+Jaką Osobliwość miało dawne R Corp. i czemu zniknęło? To właśnie nie dawało Ishmael spokoju.
 A idąc tym tropem…
 **Ishmael:** Ugh… żeby to znaleźć… muszę zdobyć informacje o dawnym R Corp.
-…dziecko wierzy, że znajdzie odpowiedź na pytanie o to, czego szuka.
+…Ishmael wierzy, że znajdzie odpowiedź na pytanie o to, czego szuka.
 A czym jest to coś… chyba nie warto teraz o tym opowiadać.
 Jeśli nadarzy się okazja, porozmawiamy o tym innym razem.
 **Ishmael:** Ugh… N-następny punkt…
-Bo na razie wystarczy popatrzeć, jak to dziecko przeżuwa na sucho środki przeciwbólowe, by poczuć, że ta historia jest już aż nadto pełna.
+Bo na razie wystarczy popatrzeć, jak przeżuwa na sucho środki przeciwbólowe, by poczuć, że ta historia jest już aż nadto pełna.
 
 ## Południowa Sekcja 5 Stowarzyszenia Shi: historia Ishmael
 
 **Ishmael** (*Shi Section 5*): Jednak muszę coś powiedzieć…
-Dziecko zagryzało wargi i mamrotało pod nosem.
-Prawdę mówiąc, w sercu dziecka od dawna wzbierała frustracja.
+Ishmael zagryzała wargi i mamrotała pod nosem.
+Prawdę mówiąc, w jej sercu od dawna wzbierała frustracja.
 Dyrektorka forsowała nierealne cele, a kolega miał charakter, który zupełnie nie pasował do stylu Stowarzyszenia.
 **Ishmael:** Ugh…
-Poprawiając bandaż na świeżo otwartej ranie, dziecko cicho jęknęło. Choć pewnie nie tylko z tego powodu.
+Poprawiając bandaż na świeżo otwartej ranie, Ishmael cicho jęknęła. Choć pewnie nie tylko z tego powodu.
 Gdyby tylko zwierzyła się ze swoich trosk, w Mieście znalazłoby się sporo ludzi, którzy by ją zrozumieli.
 Dziesiątki przejść, które spotkały ją w Mieście, i cały ten czas tułaczki.
 Nawet po zdobyciu licencji Fiksera tkwiła na samym dole i wykonywała tylko czarną robotę, więc to wszystko musiało jej się wydawać nieefektywne i niesprawiedliwe.
 A czarna robota wcale nie była łatwa.
 Fikserzy niby brudzą sobie ręce krwią, ale nawet wśród nich są zlecenia, przed którymi każdy się wzbrania.
-Dziecko, poowijane bandażami tu i ówdzie, brało właśnie takie zlecenia na ochotnika.
+Ishmael, poowijana bandażami tu i ówdzie, brała właśnie takie zlecenia na ochotnika.
 Kto wie, może to wyłącznie dzięki temu trafiła teraz do Stowarzyszenia Shi.
 Kiedy ledwie żywa wróciła z zadania, na którym życie wisiało na włosku, przy szpitalnym łóżku czekał na nią list z propozycją przyjęcia do Stowarzyszenia Shi.
 **Ishmael:** Choć nie sądziłam, że trafię na taką dyrektorkę…
 Kiedy tak wzdychała, z sąsiedniego pokoju dobiegł głośny krzyk.
 **Don Quixote** (*Shi Section 5*): …mówię przecież!!
-Był to krzyk, jakiego dziecko nigdy jeszcze nie słyszało u swojej dyrektorki: pełen szczerego gniewu.
+Był to krzyk, jakiego Ishmael nigdy jeszcze nie słyszała u swojej dyrektorki: pełen szczerego gniewu.
 **Don Quixote:** Moi podopieczni harują w pocie czoła, a wy wciąż ślecie takie rozkazy?! Oto, co rzekłam!
-Dziecko wstrzymało oddech i przyłożyło ucho do drzwi gabinetu dyrektorki. Teraz słyszało rozmowę jeszcze wyraźniej.
+Ishmael wstrzymała oddech i przyłożyła ucho do drzwi gabinetu dyrektorki. Teraz słyszała rozmowę jeszcze wyraźniej.
 **Don Quixote:** Mnie też nie w smak prawić im kazania! Wiecie wy, jak mnie trzewia skręcają, gdy marnymi słówkami muszę ich zagrzewać: hej-hop, do roboty?!
 **Ishmael:** …
-Rozdrażnienie dziecka szybko ustąpiło zamyśleniu.
+Rozdrażnienie Ishmael szybko ustąpiło zamyśleniu.
 Cicho odsunęła ucho od drzwi i wróciła tam, skąd przyszła.
 Myślałam, że jestem już Fikserką, która coś niecoś wie, a wcale się nie zmieniłam.
-Z takimi myślami dziecko…
+Z takimi myślami Ishmael…
 **Ishmael:** Fuu…
-…tylko ciężko westchnęło.
+…tylko ciężko westchnęła.
 
 ## Zastępca kierownika LCCB: historia Ishmael
 
 **Panicking Colleague** (*LCCB*): Wróg na wprost! 100 m!
 **Anxious Colleague** (*LCCB*): “Kh… a nam już skończyła się amunicja…”
-Sytuacja była krytyczna, to widział każdy. Dzieci spowite w czerń od stóp do głów miotały się, nie wiedząc, jak poradzić sobie z wrogiem.
+Sytuacja była krytyczna, to widział każdy. Ludzie spowici w czerń od stóp do głów miotali się, nie wiedząc, jak poradzić sobie z wrogiem.
 **Anxious Colleague:** Cholera… trzeba było nie brać mniej amunicji tylko po to, żeby oszczędzać firmie!
 **Panicking Colleague:** I tak by ci za to nie podnieśli oceny okresowej, to czemu… A.
-Dziecko nie dokończyło. Bo choć ciągnęło za spust, kule już nie wylatywały.
+Zdanie urwało się w pół. Bo choć ciągnięto za spust, kule już nie wylatywały.
 **Panicking Colleague:** …25 m.
 **Anxious Colleague:** Czyli to koniec…
 I właśnie wtedy zjawiła się ona, a jej włosy barwy zachodzącego słońca powiewały na wietrze.
 **Ishmael** (*LCCB Assistant Manager*): Spokojnie. Dalej ja się tym zajmę.
 **Panicking Colleague:** …Pani Ishmael!
-Dziecko uniosło wielką tarczę i przeszyło wroga niewzruszonym spojrzeniem,
+Ishmael uniosła wielką tarczę i przeszyła wroga niewzruszonym spojrzeniem,
 **Ishmael:** Tu Ishmael, dołączam w strefie operacyjnej BA21. Pomogę wytępić Szczury. Bez odbioru.
 …a z lufy trysnęły błyski niczym zbawcze światło.
 **Ishmael:** A… i mamy za sobą gigantyczne źródło pieniędzy, więc proszę mi więcej nie wyskakiwać z idiotycznymi pomysłami oszczędzania amunicji w LCC.
@@ -71,9 +71,9 @@ Dziecko uniosło wielką tarczę i przeszyło wroga niewzruszonym spojrzeniem,
 ## Lobotomy E.G.O::Chlupot: historia Ishmael — Lobotomy E.G.O:: Chlupot
 
 **Ishmael** (*Sojusz Wyzwolenia Techniki*): …Nie śmiejcie się, serio.
-Całe ciało dziecka oblepiało coś zielonego i lepkiego.
-Oblepiało, nie… ściślej mówiąc, należałoby powiedzieć, że dziecko “miało to na sobie”.
-Bo to był rodzaj “wyposażenia”, “kombinezonu”, “ubioru” i “narzędzia”, które dziecko włożyło z własnej woli.
+Całe ciało Ishmael oblepiało coś zielonego i lepkiego.
+Oblepiało, nie… ściślej mówiąc, należałoby powiedzieć, że Ishmael “miała to na sobie”.
+Bo to był rodzaj “wyposażenia”, “kombinezonu”, “ubioru” i “narzędzia”, które włożyła z własnej woli.
 No właśnie. W dawnym L Corp.… w Lobotomy Corporation, z Anomalii wydobywano pewien rodzaj “narzędzi”.
 Wyciągano najgłębszą istotę Anomalii… i robiono z niej narzędzie, którego moc każdy mógł użyć w dowolnej chwili.
 W Lobotomy Corporation dzielono je na E.G.O Weapon i E.G.O Suit.
@@ -88,30 +88,30 @@ Skoro Anomalii było wiele rodzajów, to i E.G.O dało się wydobywać w różny
 Ta filia przed zasypaniem zarządzała chyba tylko kilkoma Anomaliami. Może była nową, świeżo zatwierdzoną filią.
 Może zarządzała nimi zbyt krótko, żeby zdążyć wydobyć E.G.O.
 **Ishmael:** Czyli… naprawdę musimy walczyć, używając nawet tego?
-Dziecko mówiło to, otrzepując włosy ze śluzu.
+Ishmael mówiła to, otrzepując włosy ze śluzu.
 **Ishmael:** Ci z K Corp.… pracownicy ekscyzji, tak? Wróg, owszem, uciążliwy, ale żeby aż tak…
 **Rodion:** Nie chcesz? Jak nie chcesz… to walcz gołymi rękami, co~
 **Ishmael:** Yyy…
-Dziecko wciąż nie potrafiło zetrzeć z twarzy wyrazu niezadowolenia.
-Ale kiedy poczuło tę moc, chyba trochę zmieniło zdanie.
+Ishmael wciąż nie potrafiła zetrzeć z twarzy wyrazu niezadowolenia.
+Ale kiedy poczuła tę moc, chyba trochę zmieniła zdanie.
 **Ishmael:** Rany… Taka ciężka z wyglądu broń, a tak lekko się nią wywija?
 **Rodion:** Hej… Mówić takie rzeczy, kiedy się kogoś tłucze, to trochę… niezręczne, nie?
 **Ishmael:** Ale zobacz, o tak!
-Z tymi słowami dziecko wymachuje w poprzek nabrzmiałą zieloną pałką. Ruchem tak wprawnym, jakby władało tą bronią od lat.
+Z tymi słowami Ishmael wymachuje w poprzek nabrzmiałą zieloną pałką. Ruchem tak wprawnym, jakby władała tą bronią od lat.
 **Ishmael:** …Aż miło! Ho, ho, po powrocie grog dla całej zało…
 **Ishmael:** Ugh.
-Dziecko zatyka sobie usta, słysząc, jaki dziwny sposób mówienia nagle się z niego wyrwał.
-Towarzysze wokół zaśmiewają się na ten widok, a dziecko płonie ze wstydu, ale…
+Ishmael zatyka sobie usta, słysząc, jaki dziwny sposób mówienia nagle się z niej wyrwał.
+Towarzysze wokół zaśmiewają się na ten widok, a Ishmael płonie ze wstydu, ale…
 …że to wcale nie jest tylko powód do śmiechu…
 …zrozumieją chyba już niedługo. Tak mi się przynajmniej wydaje.
 
 ## Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael
 
 Gdzieś w zaułku bar z zupą wołową z makaronem.
-Dziecko siedziało samo przy stole i delektowało się obiadem.
-Nie żeby bardzo stroniło od ludzi, ale też specjalnie za nimi nie przepadało. Taka już była jego natura.
-Ludzie ze Stowarzyszenia Liu zwykle walą na posiłki całą hałaśliwą gromadą, ale dziecko było jakby z innej gliny.
-Mogłoby się pewnie wcisnąć między nich i jakoś się z nimi przepychać, ale najwyraźniej lepiej się czuje, jedząc w samotności.
+Ishmael siedziała sama przy stole i delektowała się obiadem.
+Nie żeby bardzo stroniła od ludzi, ale też specjalnie za nimi nie przepadała. Taka już była jej natura.
+Ludzie ze Stowarzyszenia Liu zwykle walą na posiłki całą hałaśliwą gromadą, ale Ishmael była jakby z innej gliny.
+Mogłaby się pewnie wcisnąć między nich i jakoś się z nimi przepychać, ale najwyraźniej lepiej się czuje, jedząc w samotności.
 **Ishmael** (*Liu Section 4*): …Ała, gorące. Tak, słucham.
 **Ishmael:** Teraz…? Właśnie jem, może później…
 **Ishmael:** Rozumiem…
@@ -119,61 +119,61 @@ No tak, może to wszystko przez pracę.
 **Kind Restaurant Owner** (*Beef Noodle Restaurant*): Ojejku, znowu nie dojedzone i lecisz?
 **Ishmael:** Ach… Przepraszam. Proszę zrobić tak jak ostatnio.
 **Kind Restaurant Owner:** Zapakować i przechować, tak? Ano dobrze~
-Najwyraźniej nie pierwszy i nie drugi raz dziecko zostawiało jedzenie przez wezwanie.
+Najwyraźniej nie pierwszy i nie drugi raz Ishmael zostawiała jedzenie przez wezwanie.
 **Ishmael:** Tak, jestem na zewnątrz. W którą stronę?
 **Ishmael:** Haa… I jeszcze jedno. Owszem, sama prosiłam o takie rozwiązanie, bo trudno mi się zgrać z innymi, ale chciałabym mieć zagwarantowany chociaż czas na posiłek.
 **Ishmael:** …No nie! Jak wracam, to makaron jest cały rozmiękły! To ma sens, żebym mogła jeść same pierożki?
 **Ishmael:** Co?! Opakowanie U Corp. utrwalające stan? Wiadomo w ogóle, ile to kosztuje?
 **Ishmael:** Dobra, nieważne! Proszę się rozłączyć.
-Dziecko ze złością przerwało połączenie.
+Ishmael ze złością przerwała połączenie.
 **Ishmael:** Haa… Zamówiłam podwójną porcję, bo myślałam, że dziś będzie spokój. No naprawdę.
 **Ishmael:** …Skoro mówią, że tylko mnie mogą to powierzyć, to co ja mam na to powiedzieć.
-Wygląda na to, że nawet w Południowej Sekcji 4 Stowarzyszenia Liu dziecko należało do najlepszych. Szczególnie dobrze szła mu zamaszysta walka wręcz z szybkim doskokiem, idealna do rozprawiania się w pojedynkę z wieloma wrogami.
+Wygląda na to, że nawet w Południowej Sekcji 4 Stowarzyszenia Liu Ishmael należała do najlepszych. Szczególnie dobrze szła jej zamaszysta walka wręcz z szybkim doskokiem, idealna do rozprawiania się w pojedynkę z wieloma wrogami.
 No… co z drugiej strony może znaczyć, że nie pasuje do Stowarzyszenia Liu, którego siłą jest współpraca.
-Gdyby od początku łatwo dopasowywało się do innych, nie musiałoby teraz, przy rozjechanych porach posiłków, zrywać się w połowie jedzenia na zadanie, na które wszyscy mieli wyruszyć razem, prawda?
+Gdyby od początku łatwo dopasowywała się do innych, nie musiałaby teraz, przy rozjechanych porach posiłków, zrywać się w połowie jedzenia na zadanie, na które wszyscy mieli wyruszyć razem, prawda?
 **Puny Thug** (*???*): Ugh, kh!
 **Ishmael:** Następny.
-I tak dziecko, z ostentacyjnie gniewną miną, kładzie wrogów jednego po drugim.
+I tak Ishmael, z ostentacyjnie gniewną miną, kładzie wrogów jednego po drugim.
 **Panicked Thug** (*???*): Tsk, tej gnidy nie da się przebić przez ten materiał!
 **Panicked Thug:** Aaagh!
 **Ishmael:** Ha, czymś takim chce się przebić strój Stowarzyszenia?
 Z tak przytłaczającą szybkością, że nawet towarzysze wokół byli lekko skonsternowani. Szło jak burza.
 **Fearful Thug** (*???*): T-ty…
-A kiedy pozostali wrogowie zawahali się przed dzieckiem…
-…dziecko kiwnęło na nich ręką i powiedziało:
+A kiedy pozostali wrogowie zawahali się przed nią…
+…Ishmael kiwnęła na nich ręką i powiedziała:
 **Ishmael:** Zapraszam, wszyscy naraz. Makaron mi rozmókł, więc jestem w podłym nastroju.
 
-## Fikserka Stoczni Trzonowca: historia Ishmael — Fikser Stoczni Trzonowiec
+## Fikserka Stoczni Trzonowiec: historia Ishmael — Fikser Stoczni Trzonowiec
 
 **Ishmael** (*Molar Boatworks*): Ech… Ależ tu duchota, naprawdę.
 Nad lepką, zielono połyskującą mielizną roiło się od odgłosów cichego miażdżenia krabich pancerzy i westchnień tak ciężkich, że błoto mogłoby się zapaść.
 **Ishmael:** Czemu to znowu tak nie chce odejść… Ngh!
-Dziecko kilka razy stęknęło z wysiłku, aż w końcu metalowa część z chlupotem spadła w błoto.
+Ishmael kilka razy stęknęła z wysiłku, aż w końcu metalowa część z chlupotem spadła w błoto.
 Sterta złomu urosła już ponad dwa śmieciokraby.
 **Ishmael:** Kiedy ten młody wreszcie przyjdzie… Miał przyciągnąć wózek, a nie zaczynać od robienia koła…
 **Ishmael:** Haa, może chwilę odpocznę…
-Dziecko otarło pot z grzywki i usiadło na skorupie śmieciokraba, która zamieniła się w całkiem wygodne siedzisko.
-Wyjęło zza pasa manierkę, którą zabrało na mieliznę, żeby zwilżyć gardło, ale zaraz się skrzywiło.
+Ishmael otarła pot z grzywki i usiadła na skorupie śmieciokraba, która zamieniła się w całkiem wygodne siedzisko.
+Wyjęła zza pasa manierkę, którą zabrała na mieliznę, żeby zwilżyć gardło, ale zaraz się skrzywiła.
 **Ishmael:** Co jest… Przecież brałam wodę pełną lodu? Czemu się zrobiła ciepła?
 **Ishmael:** I jeszcze… tfu. Słone… Ugh, chyba wcześniej wlała się do środka woda.
-Dziecko z niezadowoloną miną przenosiło wzrok z manierki na jezioro i z powrotem, aż znów westchnęło głęboko i wylało sobie resztę wody na głowę.
-Pewnie pomyślało, że niech chociaż trochę się ochłodzi.
+Ishmael z niezadowoloną miną przenosiła wzrok z manierki na jezioro i z powrotem, aż znów westchnęła głęboko i wylała sobie resztę wody na głowę.
+Pewnie pomyślała, że niech chociaż trochę się ochłodzi.
 **Ishmael:** Ech… Jak długo jeszcze mam odwalać tę robotę?
-Dziecko przeczesało ociekające wodą włosy i zamyśliło się.
-Przypomniało sobie chwilę, gdy po raz pierwszy ocknęło się na tej mieliźnie.
-To, że zdołało wrócić z ksiąg, było szczęściem w nieszczęściu, ale największym nieszczęściem było to, że nie mogło wybrać, gdzie się obudzi.
-Oczywiście nie zostało mu zupełnie nic… a zanim zdążyło się w ogóle rozeznać, w jego stronę już pełzł zamaszyście śmieciokrab.
-Mogło tylko stawić mu czoła gołymi rękami.
-Może przydały się czasy, gdy było Fikserką?
-Kiedy właściciele okolicznych stoczni zobaczyli, jak gołymi rękami łapie śmieciokraba, wyszli i zagadnęli, że odkupią od niego złom…
+Ishmael przeczesała ociekające wodą włosy i zamyśliła się.
+Przypomniała sobie chwilę, gdy po raz pierwszy ocknęła się na tej mieliźnie.
+To, że zdołała wrócić z ksiąg, było szczęściem w nieszczęściu, ale największym nieszczęściem było to, że nie mogła wybrać, gdzie się obudzi.
+Oczywiście nie zostało jej zupełnie nic… a zanim zdążyła się w ogóle rozeznać, w jej stronę już pełzł zamaszyście śmieciokrab.
+Mogła tylko stawić mu czoła gołymi rękami.
+Może przydały się czasy, gdy była Fikserką?
+Kiedy właściciele okolicznych stoczni zobaczyli, jak gołymi rękami łapie śmieciokraba, wyszli i zagadnęli, że odkupią od niej złom…
 **Ishmael:** …I dzięki ich pomocy udało nam się w ogóle otworzyć stocznię.
 **Ishmael:** Haa, chociaż i to byłoby trudne, gdyby reszta nie wróciła.
-Celem dziecka był powrót do Dystryktu 22, do V Corp.
+Celem Ishmael był powrót do Dystryktu 22, do V Corp.
 Tam, gdzie kiedyś mieściło się ich biuro… Żeby odzyskać dawne życie.
 **Ishmael:** …Do uzbierania na bilet jeszcze daleko.
 **Ishmael:** Ech, nie mam czasu tak siedzieć. Jak nałapię jeszcze trochę, wózek do tego czasu pewnie dojedzie.
-Dziecko mruknęło to pod nosem i znów rzuciło się do jeziora.
-A potem, celując bronią w śmieciokraba ukrytego w głębinie, wymamrotało:
+Ishmael mruknęła to pod nosem i znów rzuciła się do jeziora.
+A potem, celując bronią w śmieciokraba ukrytego w głębinie, wymamrotała:
 **Ishmael:** Nie ruszaj się… Bez głupich numerów!
 
 ## Kapitan Pequoda: historia Ishmael
@@ -247,7 +247,7 @@ The child takes a sweeping look at her crew and their conviction...
 ... before leaping head-on against the advancing Whale.
 **Ishmael:** CHARGE!
 
-## Kamerdynerka Rodu Edgarów: historia Ishmael — Butler Rodu Edgarów
+## Butler Rodu Edgarów: historia Ishmael
 
 The Edgar Manor, wreathed in the ambient sunlight, is full of sounds of brooms and Butler boots moving about its premises.
 Butlers of the Edgar Family are busy with their last-minute deep cleaning of the manor before the wolven hunt.
@@ -913,9 +913,9 @@ I've probably found enough eyeballs here to afford that coat without a discount.
 | 10804 | Zastępca kierownika LCCB: historia Ishmael | PL |
 | 10805 | Lobotomy E.G.O::Chlupot: historia Ishmael | PL |
 | 10806 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael | PL |
-| 10807 | Fikserka Stoczni Trzonowca: historia Ishmael | PL |
+| 10807 | Fikserka Stoczni Trzonowiec: historia Ishmael | PL |
 | 10808 | Kapitan Pequoda: historia Ishmael | EN (fallback) |
-| 10809 | Kamerdynerka Rodu Edgarów: historia Ishmael | EN (fallback) |
+| 10809 | Butler Rodu Edgarów: historia Ishmael | EN (fallback) |
 | 10810 | P10810 | EN (fallback) |
 | 10811 | P10811 | EN (fallback) |
 | 10812 | P10812 | EN (fallback) |

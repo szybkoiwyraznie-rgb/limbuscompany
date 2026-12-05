@@ -6,7 +6,7 @@
 
 **Outis** (*Blade Lineage Salsu*): Najważniejsze to ciąć w pas. Stopy muszą śmigać jak błyskawica…
 **Outis:** Tak brzmiały twoje słowa.
-Ciche zwierzenia dziecka, a raczej rozmowa, kierują się ku ostrzu.
+Ciche zwierzenia Outis, a raczej rozmowa, kierują się ku ostrzu.
 **Outis:** A jednak to ciebie, nauczyciela, własna uczennica przecięła w pół. Czyż to nie sprzeczność, nie paradoks?
 Mistrz, który przekazał jej sztukę miecza, owszem, był, ale mógł należeć do Rodu Ostrza albo i nie.
 Ludzie, których nikt nie nauczył, jak mają władać mieczem; zbyt nieokiełznani, by nazwać ich po prostu wolnymi.
@@ -18,92 +18,92 @@ Postanowiła nie żałować dnia, w którym ścięła mistrza. Usunięcie przesz
 Bo taki był główny prąd.
 Dlatego i tym razem postanowiła nie żałować, że dała się ponieść nurtowi.
 **Outis:** …Jeśli coś stoi na drodze, po prostu to zetnę.
-Oczy dziecka rozbłysły determinacją.
+Oczy Outis rozbłysły determinacją.
 
 ## Dyrektor G Corp.: historia Outis
 
 **Judge Presiding** (*Military Court*): Proszę wymienić firmy, które sprzymierzyły się z panią w czasie wojny.
 **Outis** (*G Corp. Head Manager*): …F Corp. i E Corp.
 **Judge Presiding:** …A poza nimi?
-Dziecko myślało: po co pytacie, skoro wszystko wiecie? Ale aż za dobrze wiedziało, że wypowiedzenie tego na głos tylko mu zaszkodzi.
+Outis myślała: po co pytacie, skoro wszystko wiecie? Ale aż za dobrze wiedziała, że wypowiedzenie tego na głos tylko jej zaszkodzi.
 **Outis:** …Dawne L Corp.
 **Judge Presiding:** Wynika z tego zatem, że walczyła pani ramię w ramię z tym, kto tę wojnę rozpętał. Przyznaje pani?
 **Outis:** Ja jako pracownica jedynie wykonywałam rozkazy G Corp.…!
 **Judge Presiding:** Pani kierownik działu Outis.
-Sędzia, najwyraźniej niezadowolony, że dziecko ciągle mu przerywa, spokojnie uniósł dłoń, by ją powstrzymać.
+Sędzia, najwyraźniej niezadowolony, że Outis ciągle mu przerywa, spokojnie uniósł dłoń, by ją powstrzymać.
 **Outis:** …Kierownik działu Outis.
 **Judge Presiding:** Proszę posłuchać, wojna się skończyła. I to waszym zwycięstwem.
 **Judge Presiding:** G Corp. zgodnie z planem uzyskało z produktów ubocznych dymu energię na najbliższe dziesięciolecia.
 **Judge Presiding:** To posiedzenie nie ma na celu pociągnięcia pani do odpowiedzialności ani ukarania. Czy to jasne?
-Akurat, pomyślało dziecko.
+Akurat, pomyślała Outis.
 Zwycięstwo nie oznacza, że sojusz G Corp. rozciąga wpływy na całe Miasto.
 Przeciwnie, w wojnie, w której tak zawile splatały się interesy wielu Skrzydeł, zwycięzca potrzebuje usprawiedliwienia.
 A zatem firma wybierze… strategię umacniania wizerunku nieskazitelnego zwycięzcy przez pozbycie się kogoś, na kogo łatwo wskazać palcem.
-Ja bym tak zrobiła - myślało dziecko…
+Ja bym tak zrobiła - myślała Outis…
 **Outis:** …Rozumiem.
 
 ## Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven: historia Outis
 
-Dziecko popijało czarną herbatę z łagodnie przymkniętymi oczami.
+Outis popijała czarną herbatę z łagodnie przymkniętymi oczami.
 Krótki odpoczynek i wspomnienia z jakiejś dawnej chwili.
 Od wstąpienia do Stowarzyszenia minął już ponad rok i przez ten czas wydarzyło się naprawdę wiele.
 Jako Fikserka ruszała na zadania i staczała walki…
 Raniła innych i sama bywała raniona.
-Dziecku nie brakowało umiejętności. Zresztą bez nich kto by zaszedł aż tak wysoko?
-Samo dziecko wiedziało, że bardziej pasuje mu kierowanie ludźmi i skupianie ich wokół siebie, więc pewnie dobrze się stało.
+Outis nie brakowało umiejętności. Zresztą bez nich kto by zaszedł aż tak wysoko?
+Sama Outis wiedziała, że bardziej pasuje jej kierowanie ludźmi i skupianie ich wokół siebie, więc pewnie dobrze się stało.
 Ktoś może i kpiłby, że to ledwie szefostwo w szeregowej Sekcji 6…
 **Outis** (*Seven Section 6 Director*): Hm…?
-…ale skoro cel dziecka wcale tu się nie kończy, gadanie tak, jakby to był cały finał tej historii, byłoby zwykłym czepialstwem.
+…ale skoro jej cel wcale tu się nie kończy, gadanie tak, jakby to był cały finał tej historii, byłoby zwykłym czepialstwem.
 **Outis:** Liczby… się nie zgadzają.
-Oczy dziecka błysnęły. Nie szkła okularów na nosie, tylko właśnie oczy.
+Oczy Outis błysnęły. Nie szkła okularów na nosie, tylko właśnie oczy.
 **Outis:** To ja. Jesteś gdzieś w pobliżu?
-Dziecko płynnym ruchem podniosło słuchawkę i wybrało numer.
+Outis płynnym ruchem podniosła słuchawkę i wybrała numer.
 **Outis:** W terenie… No tak, tak myślałam. Wezwali cię z góry?
 Ze słuchawki dobiegał głos innego Fiksera.
 Brzmiał na zaskoczony, coś w rodzaju “skąd wiesz?”.
 **Outis:** To nie pierwszy raz. Pewnie za jakąś godzinę… skończysz to, co robisz, prawda?
-Dziecko zerknęło kątem oka na stos papierów na biurku.
+Outis zerknęła kątem oka na stos papierów na biurku.
 Podejrzane wydatki na cele służbowe, ślady wzywania wielu różnych osób na to samo miejsce.
-W głowie dziecka zaczynał się układać pewien obraz.
+W jej głowie zaczynał się układać pewien obraz.
 **Outis:** Dobrze. To jak tylko skończysz, zajrzyj do sali treningowej Sekcji 6, zanim wrócisz.
-Dziecko… potrzebowało kogoś, z kim mogłoby przeanalizować ten obraz.
-Tej osoby, którą zawsze miało na oku.
+Outis… potrzebowała kogoś, z kim mogłaby przeanalizować ten obraz.
+Tej osoby, którą zawsze miała na oku.
 **Outis:** Tak, przyprowadź tę osobę.
 
-## Fikserka Biura Trzonowca: historia Outis — Fikser Biura Trzonowiec
+## Fikserka Biura Trzonowiec: historia Outis — Fikser Biura Trzonowiec
 
 **Outis** (*Molar Office*): Rozszarpię cię!
 Z maszyny dobiegały odrażające dźwięki, jakich maszyna wydawać nie powinna, aż wreszcie rozległ się trzask rozdzieranego metalu i na wszystkie strony prysnęły iskry.
 **Outis:** Fuu… Ten był ostatni?
-Dziecko rzuciło nieruchomą już protezę (która i tak przestała działać) w kąt zaułka i przysiadło byle gdzie w pobliżu.
+Outis rzuciła nieruchomą już protezę (która i tak przestała działać) w kąt zaułka i przysiadła byle gdzie w pobliżu.
 **Outis:** Męczące to… Za dużo roboty naraz sobie wzięłam?
 **Outis:** Ale… skoro mam się zająć tamtą sprawą, którą mi podrzucono, to słusznie będzie najpierw pozamykać wszystkie zaległości.
-Wzdychając, dziecko nabazgrało coś w małym notesie.
-Zaraz potem zamknęło notes i ruszyło w stronę biura.
+Wzdychając, Outis nabazgrała coś w małym notesie.
+Zaraz potem zamknęła notes i ruszyła w stronę biura.
 [Zlecenia otwarte 4/4], tak było zapisane w notesie.
 A wyżej figurowało jeszcze sporo pozycji z dopiskiem “zlecenie prywatne”.
-Jak na tak małe biuro, dziecko załatwiało dziennie całkiem sporo spraw… Czy nie dorównywało już niższym Sekcjom Stowarzyszeń?
+Jak na tak małe biuro, Outis załatwiała dziennie całkiem sporo spraw… Czy nie dorównywała już niższym Sekcjom Stowarzyszeń?
 **Outis:** Ech. Nie po to zakładałam biuro, żeby żyć w takim pędzie.
 I biura, i Stowarzyszenia to organizacje złożone z Fikserów, ale trochę się od siebie różnią.
 Trudno powiedzieć, że Stowarzyszenia stoją nad biurami, ale prawdą jest, że działają na większą skalę… dlatego sporo biur utrzymuje ze Stowarzyszeniami relacje symbiotyczne.
 Zwykle wyobrażamy sobie, że biura pracują na zlecenia od osób prywatnych, ale jeśli biuro nie zdobyło jakiej takiej renomy, niełatwo, żeby ktoś je w ogóle wybrał.
 Takie świeżo założone biura korzystają często ze zleceń otwartych.
 Spośród zleceń, które wpłynęły do Stowarzyszenia, wybiera się część i udostępnia publicznie, żeby biura mogły je brać, ale i tu decyduje kolejność zgłoszeń, więc nieraz nie da się niczego wyrwać.
-Kto ma plecy albo należy do biura współpracującego, ten czasem dostaje od Stowarzyszenia podzlecenia, ale żadna z tych dróg nie miała z dzieckiem nic wspólnego.
-Dziecko założyło biuro z myślą, że będzie sobie żyło na luzie… robiło, co trzeba, i piło dobre trunki.
-W dni, kiedy udało się złapać zlecenie otwarte, pracowało, a w dni, kiedy było już za późno - piło.
-Tylko tak sobie żyło, a jednak, może dlatego, że świetnie załatwiało sprawy, zaczęły wpływać zlecenia prywatne, terminy z wolna się wydłużały i biuro wyrobiło sobie całkiem niezłą pozycję.
-Ale tym razem dziecko przyjęło…
+Kto ma plecy albo należy do biura współpracującego, ten czasem dostaje od Stowarzyszenia podzlecenia, ale żadna z tych dróg nie miała z Outis nic wspólnego.
+Outis założyła biuro z myślą, że będzie sobie żyła na luzie… robiła, co trzeba, i piła dobre trunki.
+W dni, kiedy udało się złapać zlecenie otwarte, pracowała, a w dni, kiedy było już za późno - piła.
+Tylko tak sobie żyła, a jednak, może dlatego, że świetnie załatwiała sprawy, zaczęły wpływać zlecenia prywatne, terminy z wolna się wydłużały i biuro wyrobiło sobie całkiem niezłą pozycję.
+Ale tym razem Outis przyjęła…
 sprawę zupełnie innego formatu, o ogromnej skali.
 **Outis:** Ha, ha… Mam powiedzieć, że mam szczęście do przyjaciół? A może to tylko szukanie guza?
 **Outis:** Skrzydło… Nawet ja czuję pewien ciężar na barkach.
-Skrzydło. Zlecenie imienne prosto od R Corp. Takie właśnie zlecenie trafiło do biura dziecka.
-Oczywiście dlatego, że ktoś z przyjaciół dziecka rzucił temat, a dziecko połknęło haczyk…
-ale skoro mówią, że szczęście nie sprzyja tym, którzy nic nie umieją, to znaczy też, że biuro dziecka aż tak urosło.
+Skrzydło. Zlecenie imienne prosto od R Corp. Takie właśnie zlecenie trafiło do jej biura.
+Oczywiście dlatego, że ktoś z jej przyjaciół rzucił temat, a Outis połknęła haczyk…
+ale skoro mówią, że szczęście nie sprzyja tym, którzy nic nie umieją, to znaczy też, że jej biuro aż tak urosło.
 **Outis:** Ech, martwić się, zanim się w ogóle spróbuje, to nie w moim stylu.
 **Outis:** Zamiast tak siedzieć, lepiej łyknąć coś przed jazdą pociągiem. Dobrze się rozgrzać…!
 **Outis:** Hej! Yi Sang! Znowu wychodzę!
-Na tym dziecko skończyło i zerwało się z miejsca.
+Na tym Outis skończyła i zerwała się z miejsca.
 Żeby przed wielką robotą nabrać mnóstwo dobrej energii (a może raczej rauszu?).
 
 ## Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis
@@ -202,7 +202,7 @@ Has she deceived even herself for her singular goal? ... Or is that merely an ex
 Alas, the answers will never be known. But that is how this contract will end.
 Because the child will gladly meet the altered trajectory of her own making.
 
-## Główna Kamerdynerka Wichrowych Wzgórz: historia Outis — Chief Butler Wuthering Heights
+## Chief Butler Wuthering Heights: historia Outis
 
 **Outis** (*Wuthering Heights*): I have prepared the tea as you have requested. There is a chill in the manor; please imbibe the tea before it cools.
 The child placed the cup on the table with such graceful dexterity that it barely made any noise. There wasn't even the infinitesimally small clatter of the teacup against the saucer.
@@ -264,7 +264,7 @@ The Butlers began preparing for combat the moment the child finished her sentenc
 The child wrapped the serviette she had been carrying over her fist... and muttered.
 **Outis:** Now, dear uninvited guests... vacate the premises, if you will.
 
-## Studentka Pointylizmu Serdecznego: historia Outis — Student pointylizmu Serdecznego Palca
+## Studentka Pointylizmu Serdecznego Palca: historia Outis — Student pointylizmu Serdecznego Palca
 
 **Outis** (*The Ring Pointillist Student*): Incorrect. The use of Pointillism techniques will greatly reinforce this area. Going by the Fauvists' methodology, as you have suggested, would give far too little detail on the left side of the frame. What, is your tasteless animal mask blurring your vision? Is it so hard to see that your technique will make the final piece imbalanced?
 **Fauvist Henchman** (*The Ring Fauvist Student*): Is that all you can glean from the striking use of primary colors? I should've known better than to expect even an ounce of nuance from a dotting machine of the Pointillists.
@@ -1040,11 +1040,11 @@ I will conclude my report here.
 | 11102 | Zabójca Rodu Ostrza: historia Outis | PL |
 | 11103 | Dyrektor G Corp.: historia Outis | PL |
 | 11104 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven: historia Outis | PL |
-| 11105 | Fikserka Biura Trzonowca: historia Outis | PL |
+| 11105 | Fikserka Biura Trzonowiec: historia Outis | PL |
 | 11106 | Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis | EN (fallback) |
 | 11107 | Lobotomy E.G.O::Zaczarowana Kula: historia Outis | EN (fallback) |
-| 11108 | Główna Kamerdynerka Wichrowych Wzgórz: historia Outis | EN (fallback) |
-| 11109 | Studentka Pointylizmu Serdecznego: historia Outis | EN (fallback) |
+| 11108 | Chief Butler Wuthering Heights: historia Outis | EN (fallback) |
+| 11109 | Studentka Pointylizmu Serdecznego Palca: historia Outis | EN (fallback) |
 | 11110 | P11110 | EN (fallback) |
 | 11111 | P11111 | EN (fallback) |
 | 11112 | P11112 | EN (fallback) |

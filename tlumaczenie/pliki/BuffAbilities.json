@@ -205,7 +205,7 @@
       "origin": "ai"
     },
     "dataList[id=Heishou10114].desc": {
-      "pl": "Wataha Heishou - Gałąź Wu, Adept Yi Sang: przy trafieniu ostatnią monetą Umiejętności bazowej wywołuje Wybuch Drżenia (raz na turę)",
+      "pl": "Wataha Heishou - Przodownik Gałęzi Wu Yi Sang: przy trafieniu ostatnią monetą Umiejętności bazowej wywołuje Wybuch Drżenia (raz na turę)",
       "kr_sha256": "ae757e2c644517c1e334ba291e4f49750ab767394bffffe94cd32aabc548c2f2",
       "en_sha256": "f8925eaacf940284fd858564f32c8e544441fa6ce36a7d5ca96431c4560222c0",
       "origin": "ai"
@@ -691,7 +691,7 @@
       "origin": "ai"
     },
     "dataList[id=SojiRyoshuEntangle].desc": {
-      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną osobowość sojuszniczego Ojca Domu Pająków\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza osobowość Domu Pająków poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
+      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną Tożsamość sojuszniczego Ojca Domu Pająków\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza Tożsamość Domu Pająków poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
       "kr_sha256": "67bf6a346b090fafa7ec53acee0188a87d67b51be9a975729ef05816032755d5",
       "en_sha256": "d83156b110fbb492078d7319af583212859fe9a25a749eb832fba15165bd9da9",
       "origin": "ai"

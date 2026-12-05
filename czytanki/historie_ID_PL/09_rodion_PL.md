@@ -5,14 +5,14 @@
 ## Wakashu Klanu Kurokumo: historia Rodion
 
 **Rodion** (*Kurokumo Wakashu*): Panie szanowny. Ja dobrze wiem, ile pan trzyma w sejfie.
-Dziecko mówi to przymilnym tonem, a jednocześnie z ostrym jak brzytwa, cynicznym uśmieszkiem.
+Rodion mówi to przymilnym tonem, a jednocześnie z ostrym jak brzytwa, cynicznym uśmieszkiem.
 Syndykaty w większości są do siebie podobne i Klan Kurokumo niczym się od nich nie różni.
 Na co dzień ściskają za gardło sklepy w Zaułkach pod pozorem opłat za ochronę i zgarniają brzęczące monety, wyciśnięte z biedaków jak krew.
-Ale, co ciekawe, spośród wszystkich sklepów w Zaułkach dziecko było szczególnie bezwzględne akurat dla tego.
+Ale, co ciekawe, spośród wszystkich sklepów w Zaułkach Rodion była szczególnie bezwzględna akurat dla tego.
 Pewnie gdzieś słyszała, że właściciel to znany sknera, i uznała, że jego pieniądze pomogłyby jej licznym głodującym podwładnym.
-Dziecko najchętniej od razu chwyciłoby tego dusigrosza za gardło, nie, poderżnęłoby mu gardło, ale chyba jakoś nie mogło się na to zdobyć.
-Samowolne działanie jest w Syndykacie zakazane, więc pewnie uznało, że lepiej nie szukać kłopotów.
-O, na szczęście nadchodzi chyba przewodniczka, która odwróci uwagę dziecka.
+Rodion najchętniej od razu chwyciłaby tego dusigrosza za gardło, nie, poderżnęłaby mu gardło, ale chyba jakoś nie mogła się na to zdobyć.
+Samowolne działanie jest w Syndykacie zakazane, więc pewnie uznała, że lepiej nie szukać kłopotów.
+O, na szczęście nadchodzi chyba przewodniczka, która odwróci jej uwagę.
 **Ryōshū** (*Kurokumo Wakashu*): Rodia, D.W. Wreszcie wyrwiemy się z tych marnych zleceń.
 **Rodion:** …Mhm, czyli dobra wiadomość, tak?
 Przewodniczka, która bez potrzeby lubi wszystko skracać, uniosła kąciki ust i skinęła głową, po czym zapaliła papierosa i powiedziała:
@@ -20,23 +20,23 @@ Przewodniczka, która bez potrzeby lubi wszystko skracać, uniosła kąciki ust 
 
 ## Zastępca kierownika LCCB: historia Rodion
 
-Oczy dziecka były pełne senności i zmęczenia.
+Oczy Rodion były pełne senności i zmęczenia.
 **Strict Junior** (*LCCB*): …Odczyty czujników w normie. Zabezpieczamy przejście.
 **Rodion** (*LCCB*): Aaach… Eee~ ale mi się nie chce.
 **Strict Junior:** …To praca.
 **Rodion:** No, skoro praca, to zrobię~ Haa, ale czemu my w ogóle musimy pomagać tym z autobusu?
 **Another Colleague** (*LCCB*): Przecież to zadanie LCC, prawda?
-Wiem przecież - rzuciło dziecko, mlasnąwszy, i zbyło to żartem.
-Wspieranie dwunastu Grzeszników jeżdżących Mephistophelesem, żeby skutecznie odzyskiwali Złote Gałęzie, to zadanie Działu Sprzątania, czyli LCC. Dziecko dobrze o tym wiedziało.
-Prawdę mówiąc, nie było to dla niego szczególnym ciężarem.
-Nie miało też amatorskich pretensji w rodzaju “nie chcę ryzykować życia dla ludzi, których nawet nie znam”.
-Tylko że… od tej pracy serce wcale nie biło mu szybciej.
+Wiem przecież - rzuciła Rodion, mlasnąwszy, i zbyła to żartem.
+Wspieranie dwunastu Grzeszników jeżdżących Mephistophelesem, żeby skutecznie odzyskiwali Złote Gałęzie, to zadanie Działu Sprzątania, czyli LCC. Rodion dobrze o tym wiedziała.
+Prawdę mówiąc, nie było to dla niej szczególnym ciężarem.
+Nie miała też amatorskich pretensji w rodzaju “nie chcę ryzykować życia dla ludzi, których nawet nie znam”.
+Tylko że… od tej pracy serce wcale nie biło jej szybciej.
 **Rodion:** Eech~ Ja też umiałabym jeździć autobusem. I tego… Vergiliusa? Też chciałabym go zobaczyć.
 **Another Colleague:** …Dobrze wiesz, że nie można. Ci Grzesznicy…
 **Rodion:** Wiem, muszą rezonować z tym Zegarowym Łbem czy jakoś tak. Tsk, wiem. Tak sobie tylko gadam…
-Dziecko westchnęło i powiedziało do krótkofalówki:
+Rodion westchnęła i powiedziała do krótkofalówki:
 **Rodion:** Tu Rodia, rozpoczynam wstępne rozpoznanie izolatki w sektorze E-361~
-Po czym trochę się porozciągało i zwróciło do pozostałych:
+Po czym trochę się porozciągała i zwróciła do pozostałych:
 **Rodion:** Gotowi? Idziemy~?
 **Rodion:** Breaching!
 
@@ -62,20 +62,20 @@ Po czym trochę się porozciągało i zwróciło do pozostałych:
 **Rodion:** Patrząc na nich, nadzianych tak, by byli jak najdalej od ziemi… śmiałam się z radości.
 **Rodion:** Tak bardzo, że miałam ochotę ucałować oczyszczoną ziemię mojego miasta.
 
-## Szefowa Warsztatu Różanego Klucza: historia Rodion — Szef Warsztatu Różany Klucz
+## Szefowa Warsztatu Różany Klucz: historia Rodion — Szef Warsztatu Różany Klucz
 
 **Rodion** (*Warsztat Różany Klucz*): No to… va banque~ No dalej, dawaj!
 Wśród stukotu klawiatur, szelestu przewracanych kartek i gwaru rozmów…
 …rozbrzmiewała wesoła piosenka, jakiej trudno by się spodziewać w biurze.
 **Rodion:** O to chodzi…! Ładnie się ułożyło~
-W przeciwieństwie do innych, którzy marszczą czoła, dziecko ma minę rozradowaną i podekscytowaną.
-Kasynowa gra online, która podobno jest ostatnio modna w Zaułkach, gdzie mieści się biuro dziecka.
-Od jakiegoś czasu dziecko najwyraźniej całkiem w niej przepadło.
+W przeciwieństwie do innych, którzy marszczą czoła, Rodion ma minę rozradowaną i podekscytowaną.
+Kasynowa gra online, która podobno jest ostatnio modna w Zaułkach, gdzie mieści się jej biuro.
+Od jakiegoś czasu Rodion najwyraźniej całkiem w niej przepadła.
 **Rodion:** Dobra… jeszcze tylko jedna dobra karta…
 **Concerned Employee** (*Warsztat Różany Klucz*): Przepraszam, szefowo…
 **Rodion:** …Hę? Teraz się skupiam, nie może być później?
 **Concerned Employee:** Nie może być później. Musi pani to przejrzeć…
-Może to ktoś z podwładnych dziecka? Osoba, która wołała je lekko nadąsanym głosem, trzymała w objęciach naręcze papierów.
+Może to ktoś z jej podwładnych? Osoba, która wołała ją lekko nadąsanym głosem, trzymała w objęciach naręcze papierów.
 **Rodion:** Ech, no weź…
 **Concerned Employee:** Proszę, tu zaległe dokumenty do podpisu z 5 dni. Niech pani szybko przeczyta i…
 **Rodion:** JEST!!!!!!
@@ -84,11 +84,11 @@ Może to ktoś z podwładnych dziecka? Osoba, która wołała je lekko nadąsany
 **Concerned Employee:** …A co to jest?
 **Rodion:** Co to jest? To, że trzymiesięczne pensje wszystkich tutaj właśnie wpłynęły mi na konto!
 **Rodion:** No~ Posłuchajcie wszyscy! Przed chwilą…
-Nikt w biurze nie słucha dziecka, ale ono się tym nie przejmuje.
+Nikt w biurze nie słucha Rodion, ale ona się tym nie przejmuje.
 …Podobnie jak osoba, której cierpliwość właśnie się wyczerpała.
 **Concerned Employee:** Szefowo! Bez podpisów robota stoi! Trzeba pracować!
 **Rodion:** Ojej, nie krzycz tak! O co ci w ogóle chodzi~
-Dopiero wtedy dziecko odwróciło się do kogoś, kto je tak poganiał.
+Dopiero wtedy Rodion odwróciła się do kogoś, kto ją tak poganiał.
 **Rodion:** No pokaż… Podpisy? Przecież wiesz, że prawie nigdy niczego nie odrzucam. Dałam ci pieczątkę, nie?
 **Concerned Employee:** Ale procedury…
 **Rodion:** Ech, jakie procedury w warsztaciku wielkości pudełka zapałek? I tak nie mamy gdzie pracować, to wszystko zlecamy na zewnątrz!
@@ -99,22 +99,22 @@ Dopiero wtedy dziecko odwróciło się do kogoś, kto je tak poganiał.
 **Rodion:** A poza tym nigdy nie spóźniłam się wam z wypłatą! To chyba wystarczy, nie?
 Mimo to, jeśli tak dalej pójdzie…
 **Rodion:** Ach, czas na robotę w terenie. No~ Z drogi~ Tak jak mówisz, złotko, szefowa idzie popracować!
-Zostawiwszy osłupiały personel samemu sobie, dziecko wybiegło za drzwi.
+Zostawiwszy osłupiały personel samemu sobie, Rodion wybiegła za drzwi.
 …Każdy ma inne wyobrażenie o tym, jak powinien wyglądać porządny szef.
-Ale przynajmniej w oczach tej jednej osoby dziecko jest szefem kompletnie do niczego.
+Ale przynajmniej w oczach tej jednej osoby Rodion jest szefową kompletnie do niczego.
 Ale…
 **Rodion:** Hop-siup~!
-Za to w “pracy w terenie” dziecko było naprawdę świetne.
-Od początku wielu ludzi szukało go ze względu na wyjątkowy talent do “ulepszania”…
-…a do tego miało dar zjednywania sobie ludzi bez cienia skrępowania, więc mnożyło kontrahentów i w końcu doszło aż do stanowiska szefa.
+Za to w “pracy w terenie” Rodion była naprawdę świetna.
+Od początku wielu ludzi szukało jej ze względu na wyjątkowy talent do “ulepszania”…
+…a do tego miała dar zjednywania sobie ludzi bez cienia skrępowania, więc mnożyła kontrahentów i w końcu doszła aż do stanowiska szefowej.
 Złoto i w błocie się świeci, jak to mówią.
 **Rodion:** No… z tym zleceniem koniec… Ech, nie ma czegoś, co lepiej płaci…
-Dziecko nie znosiło zawracać sobie głowy szczegółami, ale bardzo chciało, żeby jego biuro rosło…
-…więc pilnie wyszukiwało informacji o nowych zleceniach.
+Rodion nie znosiła zawracać sobie głowy szczegółami, ale bardzo chciała, żeby jej biuro rosło…
+…więc pilnie wyszukiwała informacji o nowych zleceniach.
 Może właśnie dzięki temu…
 **Rodion:** O? K Corp.… zlecenie z Gniazda?
 **Rodion:** …Ee, ale to nie zlecenie na ulepszenie, tylko na “złomowanie”… Hm, trzeba będzie się trochę rozruszać~
-Wygląda na to, że dziecko znalazło sobie nie lada robotę.
+Wygląda na to, że Rodion znalazła sobie nie lada robotę.
 
 ## Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion
 
@@ -123,30 +123,30 @@ Wygląda na to, że dziecko znalazło sobie nie lada robotę.
 **Rodion:** Do ciebie mówię, Heathcliff.
 **Heathcliff:** …Czego.
 Słoneczny dzień w Mieście.
-Dziecko siedziało na ławce w czarnych jak smoła okularach przeciwsłonecznych.
-A obok siedziało drugie dziecko, święcie przekonane, że w żadnym razie nie może wyglądać podejrzanie.
+Rodion siedziała na ławce w czarnych jak smoła okularach przeciwsłonecznych.
+A obok siedział Heathcliff, święcie przekonany, że w żadnym razie nie może wyglądać podejrzanie.
 **Rodion:** Naprawdę myślisz, że jak tak siedzisz, to nie wyglądasz podejrzanie?
 **Heathcliff:** …Gdybyś tylko do mnie nie gadała, to pewnie bym nie wyglądał. No co, nie pasuje ci?
 **Rodion:** No, nie pasuje. Kto dziś czyta gazetę, rozkładając ręce na całą szerokość?
 **Heathcliff:** …Ech.
 **Rodion:** Jakbyś jeszcze siedział z nosem w gazecie, to pół biedy. Ale czemu co chwila zerkasz zza niej?
 **Rodion:** Nasz szanowny VIP się wystraszy i zwieje, no?
-Dziecko zbeształo kolegę i westchnęło przeciągle.
-Dwoje dzieci wykonywało zadanie w ukryciu. Konkretnie tak zwaną ochronę osób wyznaczonych, jeden ze sposobów działania Stowarzyszenia Zwei.
+Rodion zbeształa kolegę i westchnęła przeciągle.
+Oboje wykonywali zadanie w ukryciu. Konkretnie tak zwaną ochronę osób wyznaczonych, jeden ze sposobów działania Stowarzyszenia Zwei.
 Powszechnie wiadomo, że Stowarzyszenie Zwei zajmuje się ochroną klientów, ale niewielu wie, w jakich dokładnie formach ta ochrona się odbywa.
 Ochrona z ukrycia to jedna z nich. Usługa, można powiedzieć, dla ludzi, którzy potrzebują ochrony, ale nie chcą, by ktoś wkraczał w ich codzienność.
 **Rodion:** Haa… Niech się coś wydarzy~ Takie kiszenie się w miejscu jest strasznie nudne.
-Ale dziecko wygląda, jakby było mu to nie w smak.
-Nic dziwnego, bo ochronę osób wyznaczonych powierzono mu tylko dlatego, że umie udawać i wszędzie się wkręcić…
-…a wcale nie dlatego, że samo tego chciało.
+Ale Rodion wygląda, jakby było jej to nie w smak.
+Nic dziwnego, bo ochronę osób wyznaczonych powierzono jej tylko dlatego, że umie udawać i wszędzie się wkręcić…
+…a wcale nie dlatego, że sama tego chciała.
 **Rodion:** Ech… Trzeba było wtedy powiedzieć, że wolę inną robotę. Wydawało się takie fajne…
-…Chyba jednak dziecko nie jest tu całkiem bez winy.
+…Chyba jednak Rodion nie jest tu całkiem bez winy.
 **Heathcliff:** …Zaraz, ten typ się rusza?
 **Rodion:** Co? Miał tam jeszcze z godzinę się obijać… O!
-Dziecko obok w mgnieniu oka zmięło gazetę i wstało.
+Heathcliff w mgnieniu oka zmiął gazetę i wstał.
 **Rodion:** Hura~ Wreszcie coś się dzieje!
 **Heathcliff:** Cholera, wykrakałaś, serio…
-Jedno dziecko podekscytowane, drugie poirytowane…
+Ona podekscytowana, on poirytowany…
 Oboje niepostrzeżenie przyspieszyli i przykleili się do VIP-a.
 **Shady Dealer** (*???*): …Ej.
 **Clumsy VIP** (*???*): E-ej?
@@ -164,7 +164,7 @@ W wąskim zaułku rozległo się potężne, głuche uderzenie.
 **Rodion:** Trudno się trzymać w pobliżu tak, żeby nikt nie zauważył…
 **Rodion:** W każdym razie! Od tej chwili ochronę zapewnia Zwei~
 **Rodion:** Heath! Sprzątnij mi tego bezczelnego zbója~
-Mówiąc to, dziecko stanęło przed klientem w charakterystycznej postawie obronnej.
+Mówiąc to, Rodion stanęła przed klientem w charakterystycznej postawie obronnej.
 **Rodion:** No, gdzie reszta? Wyłazić!
 Szczerząc się z radości, że wreszcie coś się dzieje.
 
@@ -1392,7 +1392,7 @@ There was a nail, made of bone, embedded in the scissors... and only then did I 
 | 10902 | Wakashu Klanu Kurokumo: historia Rodion | PL |
 | 10903 | Zastępca kierownika LCCB: historia Rodion | PL |
 | 10904 | Średni Młot N Corp.: historia Rodion | PL |
-| 10905 | Szefowa Warsztatu Różanego Klucza: historia Rodion | PL |
+| 10905 | Szefowa Warsztatu Różany Klucz: historia Rodion | PL |
 | 10906 | Południowa Sekcja 5 Stowarzyszenia Zwei: historia Rodion | PL |
 | 10907 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Rodion | PL |
 | 10908 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu: historia Rodion | EN (fallback) |

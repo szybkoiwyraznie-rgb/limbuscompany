@@ -765,7 +765,7 @@ Przy trafieniu, jeżeli cel ma [Rozerwanie], zyskuje 1 Talizmanu
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Biuro Trzonowca                                                       |
+| Przynależność             | Biuro Trzonowiec                                                      |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230727                                                              |
 
@@ -2090,7 +2090,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]
 
 *od ulepszenia 1*
 
-Przy uruchomieniu [Czcigodny Rozkaz], Wataha Heishou: Lord Hongyuan Hong Lu zyskuje poniższy efekt jako [Heishou - Zakażenie [黑獣丸染]]:  
+Przy uruchomieniu [Czcigodny Rozkaz], Wataha Heishou: Władca Hongyuan Hong Lu zyskuje poniższy efekt jako [Heishou - Zakażenie [黑獣丸染]]:  
 - Przy nakładaniu Mocy albo Licznika [Rozerwanie] Umiejętnością nakłada 1 [Oparzenie] (3 razy na turę)  
   
 Nie może zostać Przełamana ani spaść poniżej 1 HP z powodu obrażeń [Oparzenie].  
@@ -2101,7 +2101,7 @@ Zyskuje 3 [Krwawy Płomień [血炎]] w turze, w której Weszła z rezerwy albo 
 
 *od ulepszenia 2*
 
-Przy uruchomieniu [Czcigodny Rozkaz], Wataha Heishou: Lord Hongyuan Hong Lu zyskuje poniższy efekt jako [Heishou - Zakażenie [黑獣丸染]]:  
+Przy uruchomieniu [Czcigodny Rozkaz], Wataha Heishou: Władca Hongyuan Hong Lu zyskuje poniższy efekt jako [Heishou - Zakażenie [黑獣丸染]]:  
 - Przy nakładaniu Mocy albo Licznika [Rozerwanie] Umiejętnością nakłada 1 [Oparzenie] (3 razy na turę)  
   
 Nie może zostać Przełamana ani spaść poniżej 1 HP z powodu obrażeń [Oparzenie].  

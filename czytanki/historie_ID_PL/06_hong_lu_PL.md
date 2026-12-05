@@ -5,16 +5,16 @@
 ## Wakashu Klanu Kurokumo: historia Hong Lu
 
 **Kashira** (*Kurokumo Clan*): Ty mały…
-Dziecko, czerwone i sine ze złości, już miało wypluć przekleństwo, które podeszło mu do gardła, ale jakoś je przełknęło.
+Hong Lu, czerwony i siny ze złości, już miał wypluć przekleństwo, które podeszło mu do gardła, ale jakoś je przełknął.
 **Kashira:** Trochę już minęło, odkąd tu trafiłeś, gnojku.
 **Hong Lu** (*Kurokumo Wakashu*): Nie “gnojku”, tylko Hong Lu.
 **Kashira:** …Myślałem, że już przywykłem do twoich bezczelnych odzywek, a tu nadal mnie krew zalewa.
-Nic dziwnego, że to dziecko tak reaguje.
+Nic dziwnego, że kashira tak reaguje.
 Bo Klan Kurokumo to organizacja podległa ‘Palcowi’, i to samemu Kciukowi.
 A Kciuk ponad wszystko ceni dyscyplinę, zasady i hierarchię…
 Tak samo jest z rangami w jego Syndykatach.
 Kumicho, kashira, zastępca, wakashu… Im niżej, tym bardziej słowo przełożonego jest święte, a za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.
-A jednak, jeśli jest jakiś powód, dla którego dziecko zwane kashirą trzyma przy sobie dziecko zwane Hong Lu…
+A jednak, jeśli jest jakiś powód, dla którego kashira trzyma przy sobie Hong Lu…
 **Kashira:** Trzeba ci przyznać, że do ludzi to masz rękę jak nikt…
 Cóż, chyba nigdy nie odmawiał, kiedy mu coś zlecono.
 No tak, pewnie właśnie dzięki temu wciąż tu jest.
@@ -25,37 +25,37 @@ Bo jestem twoim szefem - powiedział kashira, prychając śmiechem.
 ## Szef gangu Tingtang: historia Hong Lu
 
 **Hong Lu** (*Tingtang Boss*): No to po kolei, po kolei~
-Ruchy rąk i ciała dziecka były tak szybkie, że wzrok ledwie za nimi nadążał.
+Ruchy rąk i ciała Hong Lu były tak szybkie, że wzrok ledwie za nimi nadążał.
 **Hong Lu:** O~ ty tam~ jak nie będziesz porządnie machać, to jak wrócimy, rozłupię ci łeb~
 **Disciplined Lackey** (*Gang Tingtang*): Tak jest! Przepraszam!
-Przy tym wszystkim dziecko nie zapomina o wydawaniu poleceń podwładnym.
+Przy tym wszystkim Hong Lu nie zapomina o wydawaniu poleceń podwładnym.
 **Hong Lu:** No dobrze, dobrze. To po co właściwie państwo tu przyszli?
-Tym razem dziecko zagadnęło wrogów, którzy wtargnęli na jego teren. Nie zapominając przy tym siekać tych, którzy na niego nacierali.
+Tym razem Hong Lu zagadnął wrogów, którzy wtargnęli na jego teren. Nie zapominając przy tym siekać tych, którzy na niego nacierali.
 **Wincing Intruder** (*???*): Ugh… Do w-wieży z samochodów…
 **Hong Lu:** Wieży z samochodów? A po co wam ona?
 **Wincing Intruder:** Plotka… ta plotka o J Corp. …
 **Hong Lu:** …Hej~ ktoś wie, co on tu bredzi?
-Dziecko zapytało podwładnych znudzonym głosem. Jakieś inne dziecko pospiesznie mu odpowiedziało.
+Hong Lu zapytał podwładnych znudzonym głosem. Któryś z nich pospiesznie mu odpowiedział.
 **Disciplined Lackey:** C-chyba chodzi o… to koło fortuny, szefie.
 **Hong Lu:** Koło…? To z kart tarota?
-Dziecko wciąż z niezrozumieniem patrzyło na wrogów.
+Hong Lu wciąż z niezrozumieniem patrzył na wrogów.
 **Hong Lu:** Czemu szukacie go u nas?
 **Wincing Intruder:** …Koła.
 **Hong Lu:** Słucham?
 **Wincing Intruder:** …Samochody… mają… dużo kół…
-Oczy dziecka się zwęziły, a twarz zaraz wykrzywiła się w rozdrażnieniu.
+Oczy Hong Lu się zwęziły, a twarz zaraz wykrzywiła się w rozdrażnieniu.
 A potem…
 **Hong Lu:** Trochę mi przeszła ochota… Może po prostu wszyscy zginiecie?
-…rzuciło lodowatym głosem, poprawiając chwyt na sztylecie.
+…rzucił lodowatym głosem, poprawiając chwyt na sztylecie.
 
 ## Południowa Sekcja 5 Stowarzyszenia Liu: historia Hong Lu
 
 **Hong Lu** (*Liu Section 5*): I jak, smakuje ci, Faust?
 **Faust** (*???*): …Hm. W porównaniu z aromatem smaku nie ma żadnego. …Czy to w ogóle fizycznie możliwe?
-Oko dziecka zalśniło nefrytową zielenią.
+Oko Hong Lu zalśniło nefrytową zielenią.
 Zawsze było nefrytowe… ale czasem, tak jak teraz, lśniło jeszcze mocniej.
 **Hong Lu:** No właśnie! Na tym polega urok tej leżakowanej herbaty.
-Dziecko trajkotało z wyraźnym zapałem.
+Hong Lu trajkotał z wyraźnym zapałem.
 **Hong Lu:** To najprzedniejsza pu-erh, dostarczana wyłącznie mojej rodzinie. Dojrzewała ponad dwadzieścia lat w idealnych warunkach… Wprost bezcenna~
 **Yi Sang** (*???*): Khem.
 Mężczyzna obok, który właśnie przechylał czarkę, zakrztusił się i odkaszlnął parę razy.
@@ -68,22 +68,22 @@ Choć herbata, rzecz jasna, nie wystygła.
 Atmosfera, która omal nie zamarzła, znów ożyła.
 **Hong Lu:** Ach, racja. Czyli… chodzi o to, co się stało na ostatniej misji, tak?
 **Faust:** Owszem. A ściślej… o pana lewe oko.
-Dziecko z rozbawioną miną przełknęło łyk herbaty.
-Na twarzy miało dziwną, nieodgadnioną mieszaninę uczuć.
+Hong Lu z rozbawioną miną przełknął łyk herbaty.
+Na twarzy miał dziwną, nieodgadnioną mieszaninę uczuć.
 **Hong Lu:** Moje oko faktycznie świeci jakoś szczególnie~ Nic dziwnego, że was to ciekawi.
 **Faust:** Ludzkie oko działa podobnie do obiektywu aparatu, ale gałka oczna nie zaczyna nagle świecić mocniej czy słabiej.
-Te wykręty dziecka chłodno ucięła osoba o białych włosach.
+Te wykręty Hong Lu chłodno ucięła osoba o białych włosach.
 **Yi Sang:** Nawet gdyby było sztuczne, i tak byłoby to dziwne. Czemuż panicz, który częstuje gości taką herbatą, miałby w tych czasach nosić oko tak ostentacyjnie mechaniczne?
 **Hong Lu:** Co poradzić, skoro taki się urodziłem~ Byłem… dzieckiem drogim jak klejnot.
-W głosie dziecka chyba pobrzmiewało lekkie drżenie, ale zebrani przy stole aż tyle nie zauważyli.
+W jego głosie chyba pobrzmiewało lekkie drżenie, ale zebrani przy stole aż tyle nie zauważyli.
 I całe szczęście.
-Bo dziecko… nigdy nie wiedziało, kiedy jego oko rozbłyśnie.
+Bo Hong Lu… nigdy nie wiedział, kiedy jego oko rozbłyśnie.
 
-## Pracownik wycinania 3. klasy K Corp.: historia Hong Lu — Pracownik ekscyzji 3. klasy K Corp.
+## Pracownik ekscyzji 3. klasy K Corp.: historia Hong Lu
 
-Dni i noce dziecka zawsze płynęły w tamtej szklanej kapsule.
-Pewnie po to, by bez przerwy utrzymywać je w “najbardziej stabilnym stanie”, jak to określiła K Corp.
-Ciało dziecka po prostu śpi w tej szklanej trumnie, bez końca.
+Dni i noce Hong Lu zawsze płynęły w tamtej szklanej kapsule.
+Pewnie po to, by bez przerwy utrzymywać go w “najbardziej stabilnym stanie”, jak to określiła K Corp.
+Jego ciało po prostu śpi w tej szklanej trumnie, bez końca.
 Dopóki ktoś z zewnątrz go nie obudzi.
 **Hong Lu** (*K Corp. Class 3 Excision Staff*): Ach~ Dzisiaj też tyle pracy~ Ci, co byli tu wcześniej, poszli chyba na obiad?
 **Excision Management Staff** (*K Corp.*): …
@@ -92,77 +92,77 @@ Dopóki ktoś z zewnątrz go nie obudzi.
 **Hong Lu:** Rozmowy o jedzeniu przestały bawić? To może…
 **Excision Management Staff:** Ty codziennie tak trajkoczesz i nie męczy cię to?
 **Hong Lu:** Ach~ Wreszcie patrzymy sobie w oczy~
-Kto wie, może ktoś tu przez chwilę żałował, że nacisnął guzik i obudził dziecko.
+Kto wie, może ktoś tu przez chwilę żałował, że nacisnął guzik i obudził Hong Lu.
 Spośród tak zwanych pracowników ekscyzji K Corp. ci z 3. klasy, kiedy nie są na akcji, zawsze żyją w takich szklanych kapsułach.
 Pracownikom 3. klasy ampułki podaje się w nadmiarze znacznie częściej niż innym, więc muszą żyć w kapsułach, by podnieść swoją zgodność. Wystarczy drobne odchylenie, a ampułka może zacząć prowadzić ich ku rozpadowi.
 **Excision Management Staff:** Ledwie się obudzisz, a już gadasz jak najęty… A to przecież nie zwykły sen, tylko wybudzenie z letargu.
 **Hong Lu:** No~ Jak się człowiek przyzwyczai, to i do tego da się przywyknąć.
 Ich sen to nie to, co zwykle nazywamy snem. Wprowadza się ich wprost w letarg.
 Bo nawet sama podświadomość, która zmienia się w snach, grozi rozpadem.
-Ale dziecko wygląda wręcz na wypoczęte, jakby nic z tego go nie dotyczyło.
+Ale Hong Lu wygląda wręcz na wypoczętego, jakby nic z tego go nie dotyczyło.
 **Hong Lu:** Ha, ha, przecież nie mogę wychodzić, kiedy zechcę. Co mam poradzić, że tak strasznie się nudzę?
 **Excision Management Staff:** No naprawdę… Jak ty w ogóle trafiłeś do ekscyzji? Gdybyś miał choć trochę niższą zgodność z ampułkami, siedziałbyś na innym stanowisku.
 **Hong Lu:** Hmm~ Chyba jednak nie. To babcia mnie tu przysłała.
 **Excision Management Staff:** Babcia?
 **Hong Lu:** Tak~ Kazała mi chodzić po różnych zakątkach Miasta i uczyć się świata.
 **Excision Management Staff:** Czyli… po znajomości, tak? Twoja… szanowna babka to ktoś ważny. Tylko czy kogoś po znajomości wysyła się zwykle do ekscyzji na pierwszą linię…?
-Zamiast się roześmiać, dziecko wypuściło z bulgotem bąbelki.
-Głowa po drugiej stronie szyby poderwała się gwałtownie w obawie, że coś się stało, ale dziecko tylko uśmiechało się z zamkniętymi oczami, unosząc kąciki ust.
+Zamiast się roześmiać, Hong Lu wypuścił z bulgotem bąbelki.
+Głowa po drugiej stronie szyby poderwała się gwałtownie w obawie, że coś się stało, ale Hong Lu tylko uśmiechał się z zamkniętymi oczami, unosząc kąciki ust.
 **Excision Management Staff:** Nie strasz mnie tak…
 **Hong Lu:** Hi, hi, po prostu było mi wesoło, to się zaśmiałem.
 **Hong Lu:** No~ Co sobie myśli babcia, tego nie wiem i mało mnie to obchodzi~
 **Hong Lu:** Ale spróbować takiej pracy to chyba nic złego.
 **Excision Management Staff:** …
-Przy nadgarstku osoby, która przyglądała się dziecku z niejednoznaczną miną, rozległ się jakiś alarm.
+Przy nadgarstku osoby, która przyglądała się Hong Lu z niejednoznaczną miną, rozległ się jakiś alarm.
 **Excision Management Staff:** Nudziło ci się, to masz szczęście. Akcja.
 **Hong Lu:** Och! A nie mówiłem!
-Dziecko…
-…już po chwili w mgnieniu oka dotarło na miejsce wskazane w rozkazie.
+Hong Lu…
+…już po chwili w mgnieniu oka dotarł na miejsce wskazane w rozkazie.
 **Hong Lu:** No to… przystępuję do ekscyzji.
-Dziecko, szczerząc się wesoło, chwyciło broń i rzuciło się na wroga.
-Jak na kogoś, kto jest w pracy, wyglądało na bezgranicznie szczęśliwe.
-Jakby cieszyło się, że może zdobyć nowe doświadczenie.
+Hong Lu, szczerząc się wesoło, chwycił broń i rzucił się na wroga.
+Jak na kogoś, kto jest w pracy, wyglądał na bezgranicznie szczęśliwego.
+Jakby cieszył się, że może zdobyć nowe doświadczenie.
 
 ## Agent porządkowy 2. poziomu W Corp.: historia Hong Lu
 
 **Hong Lu** (*W Corp. Cleanup Agent*): Ach~ Ale było pyszne! Gdzie pójdziemy następnym razem?
 **Ryōshū** (*W Corp. Cleanup Agent*): W.J. Dziś poszłam z tobą z kaprysu i tyle. Następnym razem radź sobie sam.
 **Hong Lu:** Szkoda~
-Dziecko powiedziało to nadąsanym głosem, ale drugie dziecko nic sobie z tego nie robiło i tylko wypuszczało dym z papierosa.
+Hong Lu powiedział to nadąsanym głosem, ale Ryōshū nic sobie z tego nie robiła i tylko wypuszczała dym z papierosa.
 **Hong Lu:** Ach, właśnie. Fajnie się szkoli nowych pracowników? To też ciekawa robota.
 **Ryōshū:** Ha. Nawet jedzenie z tobą jest mniej nudne. Każą mi prowadzać kurczaki, aż mnie krew zalewa.
 **Hong Lu:** Hę… Ale czy to nie jest choć trochę odświeżające? Każdy pewnie reaguje inaczej.
 **Ryōshū:** M.G.… Ha, ciebie takie rzeczy obchodzą? To może sam byś się tym zajął?
 **Hong Lu:** Chętnie bym~ Tylko że ktoś z 2. poziomu nie ma co marzyć o takiej robocie, prawda?
 **Ryōshū:** Tsk. Nie myślałam, że 3. poziom będą tak traktować. Wolałabym już spaść na 2. poziom.
-Dziecko z papierosem pstryknęło niedopałkiem, skrzywiło się i gdzieś przepadło.
+Ryōshū pstryknęła niedopałkiem, skrzywiła się i gdzieś przepadła.
 **Hong Lu:** No proszę… Od tego to się człowiekowi nie zachce przykładać do pracy…
-Dziecko, które zostało samo, cmoknęło i pociągnęło łyk napoju trzymanego w ręce.
-Odkąd tu przyszło, nie czerpało z pracy żadnej satysfakcji.
-A może trafniej byłoby powiedzieć, że w ogóle się nad nią nie zastanawiało.
-To przecież nie było miejsce, do którego samo chciało trafić.
-Robiło po prostu to, co kazała starszyzna rodu… i tak, robiąc, co mu kazano, trafiło do W Corp.
-Posada w Skrzydle to coś, czego zazdrości każdy mieszkaniec Miasta, ale starszyzna chyba nic sobie z tego nie robiła i bez najmniejszego trudu umieściła dziecko w W Corp.
-Choć do firmy trafiło po znajomości, umiejętności miało znakomite. Może dlatego, że jeszcze w rodzinnym domu wytrwale uczyło się sztuk walki.
+Hong Lu, który został sam, cmoknął i pociągnął łyk napoju trzymanego w ręce.
+Odkąd tu przyszedł, nie czerpał z pracy żadnej satysfakcji.
+A może trafniej byłoby powiedzieć, że w ogóle się nad nią nie zastanawiał.
+To przecież nie było miejsce, do którego sam chciał trafić.
+Robił po prostu to, co kazała starszyzna rodu… i tak, robiąc, co mu kazano, trafił do W Corp.
+Posada w Skrzydle to coś, czego zazdrości każdy mieszkaniec Miasta, ale starszyzna chyba nic sobie z tego nie robiła i bez najmniejszego trudu umieściła Hong Lu w W Corp.
+Choć do firmy trafił po znajomości, umiejętności miał znakomite. Może dlatego, że jeszcze w rodzinnym domu wytrwale uczył się sztuk walki.
 Dzięki temu praca w W Corp. nie sprawiała mu trudności, ale…
 **Hong Lu:** Ech~ Zazdroszczę ci, Ryōshū. Twoja robota wydaje się mniej nudna.
-Ponieważ za każdym razem musiało pracować w tych samych okolicznościach, nudziło się chyba jak nigdy.
-Ostatnio rozładowywało tę nudę tylko w ten sposób, że zwiedzało różne knajpki poza firmą.
-Osoba, która przyszła do firmy razem z dzieckiem, już zdobyła uznanie za swoje wybitne zdolności i została pracownicą 3. poziomu, a dziecko wciąż tkwiło na 2. poziomie.
+Ponieważ za każdym razem musiał pracować w tych samych okolicznościach, nudził się chyba jak nigdy.
+Ostatnio rozładowywał tę nudę tylko w ten sposób, że zwiedzał różne knajpki poza firmą.
+Osoba, która przyszła do firmy razem z nim, już zdobyła uznanie za swoje wybitne zdolności i została pracownicą 3. poziomu, a Hong Lu wciąż tkwił na 2. poziomie.
 **Hong Lu:** Haa~ Trudno. To może na kolację poszukam jakiegoś miejsca, gdzie dobrze się je w pojedynkę?
-Ale dziecka zdaje się to w ogóle nie obchodzić.
-Bo nie potrzebowało uznania ani go nie pragnęło… tak przynajmniej się wydaje.
+Ale Hong Lu zdaje się to w ogóle nie obchodzić.
+Bo nie potrzebował uznania ani go nie pragnął… tak przynajmniej się wydaje.
 
 ## Fikser Biura Haka: historia Hong Lu
 
 **Hong Lu** (*Hook Office*): Hmm~ Dziś też noc ma wspaniałe powietrze. Stęchłe i gęste, Zaułki jak się patrzy.
-Dziecko lekko zsunęło maskę z ust i wciągnęło powietrze głęboko do płuc.
-Zaułki aż kipią od woni nadgniłych śmieci, spalin nie wiadomo skąd i czegoś na kształt kadzidła z kurzu, który ani myśli opaść, ale dziecku te zapachy po prostu się podobają.
-Może dlatego, że jeszcze kilka lat temu w rodzinnym domu znało wyłącznie wykwintne, zbytkowne wonie? Zapachy, od których zwykłym mieszkańcom Miasta robi się niedobrze, dziecko lubiło, bo pachniały mu “prostym ludem”.
+Hong Lu lekko zsunął maskę z ust i wciągnął powietrze głęboko do płuc.
+Zaułki aż kipią od woni nadgniłych śmieci, spalin nie wiadomo skąd i czegoś na kształt kadzidła z kurzu, który ani myśli opaść, ale Hong Lu te zapachy po prostu się podobają.
+Może dlatego, że jeszcze kilka lat temu w rodzinnym domu znał wyłącznie wykwintne, zbytkowne wonie? Zapachy, od których zwykłym mieszkańcom Miasta robi się niedobrze, Hong Lu lubił, bo pachniały mu “prostym ludem”.
 **Ryōshū** (*Hook Office*): Sz.G.
 **Meursault** (*Hook Office*): Nie mogę się zgodzić, ale uważam, że można mieć takie odczucia.
-Wokół dziecka były jeszcze inne dzieci. Jedno w masce, z kapturem parki naciągniętym głęboko na głowę, i drugie w masce zasłaniającej całą twarz.
-Od kilku lat razem wałęsały się po Zaułkach i robiły swoje.
+Wokół Hong Lu kręcili się też inni. Ktoś w masce, z kapturem parki naciągniętym głęboko na głowę, i ktoś w masce zasłaniającej całą twarz.
+Od kilku lat razem wałęsali się po Zaułkach i robili swoje.
 **Hong Lu:** No cóż~ Nie musicie myśleć tak samo. Nam przecież wystarczy jedna wspólna rzecz.
 **Hong Lu:** Rozszarpywanie ludzi.
 **Ryōshū:** Uważaj, co mówisz. Mówiono nam, że Fikser nie może rozszarpywać ludzi bez powodu. Jak ktoś usłyszy i doniesie szefowi, będzie kłopot.
@@ -172,9 +172,9 @@ Od kilku lat razem wałęsały się po Zaułkach i robiły swoje.
 **Meursault:** Przez co ja nabawiłem się nieplanowanych zakwasów i nie dostałem dodatku za dodatkowe zabójstwa. Działanie nieefektywne.
 **Ryōshū:** Nieczęsto trafia się materiał na całą wystawę zbiorową… Pomyślę o tym, że mi przykro.
 **Hong Lu:** Czy to w ogóle są przeprosiny… Ha, ha.
-Dziecko wzruszyło ramionami i obróciło wszystko w lekki żart.
+Hong Lu wzruszył ramionami i obrócił wszystko w lekki żart.
 I tak rozciąganie tej rozmowy niczego by nie zmieniło…
-A poza tym samo też wczoraj świetnie się bawiło, więc udawanie niewiniątka zupełnie nie wchodziło w grę.
+A poza tym sam też wczoraj świetnie się bawił, więc udawanie niewiniątka zupełnie nie wchodziło w grę.
 **Hong Lu:** Fuu… Tak czy inaczej, to fajne, że można rozszarpywać ludzi i dostawać za to ustaloną pensję.
 **Hong Lu:** Kto by pomyślał, że my, z Syndykatu morderców, wyrobimy sobie wizytówki Fikserów i zarejestrują nas w biurze?
 **Ryōshū:** D.T. Zbierać ludzi, co się tarzali po Zaułkach. Jak na szefa biura - odważny ruch.
@@ -185,11 +185,11 @@ A poza tym samo też wczoraj świetnie się bawiło, więc udawanie niewiniątka
 **Hong Lu:** Jeśli korzystają z nas tylko jednodniowe Syndykaty i biedacy, którzy chcą kogoś nastraszyć… to raczej nie widać miejsca na innych klientów.
 **Meursault:** Zatem przedstawisz propozycję usprawnień?
 **Hong Lu:** Ja? A po co?
-Dziecko zrobiło okrągłe oczy, jakby usłyszało coś zupełnie od czapy, i przekrzywiło głowę.
+Hong Lu zrobił okrągłe oczy, jakby usłyszał coś zupełnie od czapy, i przekrzywił głowę.
 **Hong Lu:** No bo… Mamy się sumiennie wykazać i zostać Fikserami wysokiego stopnia albo wkraść się w łaski szefa i dostać jakiś stołek?
 **Hong Lu:** Pospijamy sobie tu trochę śmietanki… a jak się skończy, rzucimy to i wrócimy do Zaułków i po sprawie.
 **Meursault:** To też racjonalne.
-Prawda? - dziecko znów wzruszyło ramionami.
+Prawda? - Hong Lu znów wzruszył ramionami.
 Broń biologiczna na jego ramieniu też podskoczyła, jakby przytakiwała.
 **Ryōshū:** To z Warsztatu Union, mówiłeś?
 **Hong Lu:** Ach, tak! Tania, a nawet nieźle się rusza, fajna, nie? Też ją mam dzięki temu, że mam stały zarobek~
@@ -197,14 +197,14 @@ Broń biologiczna na jego ramieniu też podskoczyła, jakby przytakiwała.
 **Hong Lu:** Właśnie ta taniość ma swój urok… Choć wada jest taka, że za każdym razem wysysa ze mnie mnóstwo energii i szybko robię się głodny.
 **Meursault:** To nie problem. Wystarczy brać więcej zleceń i więcej jeść.
 **Ryōshū:** Potwierdzam. Porozszarpujmy więcej.
-Troje dzieci zachichotało, jakby coś je rozbawiło.
-Były pewne siebie, jakby w tym Mieście nie istniał nikt, kto mógłby je powstrzymać.
+Cała trójka zachichotała, jakby coś ich rozbawiło.
+Byli pewni siebie, jakby w tym Mieście nie istniał nikt, kto mógłby ich powstrzymać.
 **Meursault:** Przychodzi wiadomość. To szef.
 **Hong Lu:** O! To chyba nowa robota.
 **Meursault:** Zgadza się. Z tego, co widzę, chce nas wysłać do jakiejś… Biblioteki.
 **Hong Lu:** Świetnie. No to chodźmy szybko.
-Dzieci szły powoli przez Zaułki lekkim krokiem.
-Dokąd też te dzieci trafią?
+Szli powoli przez Zaułki lekkim krokiem.
+Dokąd też ta trójka trafi?
 …Tego na razie nie wiadomo.
 
 ## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu
@@ -1175,7 +1175,7 @@ But it didn't take long before I was able to decide on what to do with it.
 | 10602 | Wakashu Klanu Kurokumo: historia Hong Lu | PL |
 | 10603 | Szef gangu Tingtang: historia Hong Lu | PL |
 | 10604 | Południowa Sekcja 5 Stowarzyszenia Liu: historia Hong Lu | PL |
-| 10605 | Pracownik wycinania 3. klasy K Corp.: historia Hong Lu | PL |
+| 10605 | Pracownik ekscyzji 3. klasy K Corp.: historia Hong Lu | PL |
 | 10606 | Agent porządkowy 2. poziomu W Corp.: historia Hong Lu | PL |
 | 10607 | Fikser Biura Haka: historia Hong Lu | PL |
 | 10608 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu | EN (fallback) |

@@ -251,14 +251,14 @@ gdy pierwsza Moneta trafia Rewersem, zyskuje 1 Spadek Obrażeń w następnej tur
 
 *Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Zwinny Pirat Dwóch Haków, Krzepki Pirat Dwóch Haków.*
 
-### Etap 5-9 · Pierwsza Oficer
+### Etap 5-9 · Zastępca kapitana
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 36); Pirat Dwóch Haków w Bandanie ×1 (poz. 36); Zwinny Pirat Dwóch Haków ×1 (poz. 36); Krzepki Pirat Dwóch Haków ×1 (poz. 36)
 - **Fala 2:** Wąsaty Pirat Dwóch Haków ×1 (poz. 36); Pirat Dwóch Haków w Bandanie ×3 (poz. 36); Krzepki Pirat Dwóch Haków ×2 (poz. 36)
 
 *Opis przy wcześniejszym spotkaniu: Wąsaty Pirat Dwóch Haków, Pirat Dwóch Haków w Bandanie, Zwinny Pirat Dwóch Haków, Krzepki Pirat Dwóch Haków.*
 
-### Etap 5-10 · Pierwsza Oficer 2
+### Etap 5-10 · Zastępca kapitana 2
 
 - **Fala 1:** Wąsaty Pirat Dwóch Haków ×2 (poz. 37); Pirat Dwóch Haków w Bandanie ×2 (poz. 37); Wąsaty Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Pirat Dwóch Haków w Bandanie ×1 (poz. 37) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Zwinny Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Krzepki Pirat Dwóch Haków ×1 (poz. 37) (wsparcie); Zastępca kapitana Piratów Dwóch Haków Smee ×1 (poz. 37) (wsparcie)
 

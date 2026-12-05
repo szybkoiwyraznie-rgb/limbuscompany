@@ -1278,7 +1278,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozerwanie], nakłada
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Biuro Kropki                                                          |
+| Przynależność             | Biuro Kropka                                                          |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20250109                                                              |
 
@@ -1512,7 +1512,7 @@ Podczas rzutu monetą zużywającą [Amunicja]: nawet w braku [Amunicja] atak ni
 
 *od ulepszenia 2; posiadane 5× Pycha*
 
-Jeżeli Fikser Biura Kropka Heathcliff jest w stanie [Przydział Odwachu] albo przydzielony jako rezerwa, Umiejętności 2 i 3 Tożsamości Rep Biura Kropka Hong Lu zostają wzmocnione
+Jeżeli Fikser Biura Kropka Heathcliff jest w stanie [Przydział Odwachu] albo przydzielony jako rezerwa, Umiejętności 2 i 3 Tożsamości Szef Biura Kropka Hong Lu zostają wzmocnione
 
 #### Pasywka bojowa: Skupienie
 
@@ -1524,7 +1524,7 @@ Podczas rzutu monetą zużywającą [Amunicja]: nawet w braku [Amunicja] atak ni
 
 *od ulepszenia 4; posiadane 5× Pycha*
 
-Jeżeli Fikser Biura Kropka Heathcliff jest w stanie [Przydział Odwachu] albo przydzielony jako rezerwa, Umiejętności 2 i 3 Tożsamości Rep Biura Kropka Hong Lu zostają wzmocnione  
+Jeżeli Fikser Biura Kropka Heathcliff jest w stanie [Przydział Odwachu] albo przydzielony jako rezerwa, Umiejętności 2 i 3 Tożsamości Szef Biura Kropka Hong Lu zostają wzmocnione  
   
 Na początku walki przy 20+ Mocy [Oddech] zyskuje +1 Licznika [Oddech]
 
@@ -2203,7 +2203,7 @@ Moneta 2: [Przy Trafieniu] Nakłada [Teatr Ciał]
 - Moc Końcowa +2  
 - Zadaje +1% obrażeń za każde zużyte 1 Licznika [Materiał Biologiczny]  
 - Przy 3+/5+ [Materiał Biologiczny] Waga ataku +1/+2  
-[Koniec Ataku] Odzyskuje 10 Poczytalności dla Tożsamości frakcji Ringu i nakłada na nich [Melodia Drgającego Ciała]  
+[Koniec Ataku] Odzyskuje 10 Poczytalności dla Tożsamości frakcji Serdecznego Palca i nakłada na nich [Melodia Drgającego Ciała]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -2225,7 +2225,7 @@ Moneta 5: [Przy Trafieniu] Nakłada [Teatr Ciał]
 - Moc Końcowa +2  
 - Zadaje +1% obrażeń za każde zużyte 1 Licznika [Materiał Biologiczny]  
 - Przy 3+/5+ [Materiał Biologiczny] Waga ataku +1/+2  
-[Koniec Ataku] Odzyskuje 10 Poczytalności dla Tożsamości frakcji Ringu i nakłada na nich [Melodia Drgającego Ciała]  
+[Koniec Ataku] Odzyskuje 10 Poczytalności dla Tożsamości frakcji Serdecznego Palca i nakłada na nich [Melodia Drgającego Ciała]  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Krwawienie]  
 Moneta 2: [Moneta Niezniszczalna]  
@@ -2285,7 +2285,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 
 *od ulepszenia 1*
 
-Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [Materiał Biologiczny] za każdego sojusznika frakcji Ringu na polu (maks. 10)  
+Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [Materiał Biologiczny] za każdego sojusznika frakcji Serdecznego Palca na polu (maks. 10)  
   
 Na koniec Umiejętności: jeżeli ta Umiejętność zadała obrażenia HP lub Tarczy, zyskuje +5 Licznika [Materiał Biologiczny]  
 - Jeżeli cel zginął, zyskuje dodatkowo +3 Licznika [Materiał Biologiczny]  
@@ -2301,7 +2301,7 @@ Podstawowe Umiejętności ataku oraz Umiejętność Kontry mogącej stoczyć sta
 
 Przy pierwszym pojawieniu się na polu zyskuje 21 [Podziwianie Tableau]  
   
-Gdy sojusznicze Tożsamości frakcji Ringu używają Umiejętności, traci 1 [Podziwianie Tableau] (1 raz na turę per Tożsamość)  
+Gdy sojusznicze Tożsamości frakcji Serdecznego Palca używają Umiejętności, traci 1 [Podziwianie Tableau] (1 raz na turę per Tożsamość)  
   
 Na koniec tury, jeżeli nie ma [Podziwianie Tableau], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)  
 - Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt  
@@ -2312,7 +2312,7 @@ Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, do
 
 *od ulepszenia 2*
 
-Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [Materiał Biologiczny] za każdego sojusznika frakcji Ringu na polu (maks. 10)  
+Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [Materiał Biologiczny] za każdego sojusznika frakcji Serdecznego Palca na polu (maks. 10)  
   
 Na koniec Umiejętności: jeżeli ta Umiejętność zadała obrażenia HP lub Tarczy, zyskuje +5 Licznika [Materiał Biologiczny]  
 - Jeżeli cel zginął, zyskuje dodatkowo +3 Licznika [Materiał Biologiczny]  
@@ -2328,7 +2328,7 @@ Podstawowe Umiejętności ataku oraz Umiejętność Kontry mogącej stoczyć sta
 
 Przy pierwszym pojawieniu się na polu zyskuje 21 [Podziwianie Tableau]  
   
-Gdy sojusznicze Tożsamości frakcji Ringu używają Umiejętności, traci 1 [Podziwianie Tableau] (1 raz na turę per Tożsamość)  
+Gdy sojusznicze Tożsamości frakcji Serdecznego Palca używają Umiejętności, traci 1 [Podziwianie Tableau] (1 raz na turę per Tożsamość)  
   
 Na koniec tury, jeżeli nie ma [Podziwianie Tableau], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)  
 - Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt  
@@ -2339,7 +2339,7 @@ Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, do
 
 *od ulepszenia 2; posiadane 4× Żądza*
 
-Zanim Apprentis Ringu Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Abi Ringu Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)  
+Zanim Dom Pająków — Uczennica Serdecznego Palca Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Dom Pająków — Ojciec Serdecznego Palca Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)  
   
 Przy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)
 
@@ -2347,7 +2347,7 @@ Przy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje
 
 *od ulepszenia 3*
 
-Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [Materiał Biologiczny] za każdego sojusznika frakcji Ringu na polu (maks. 10)  
+Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [Materiał Biologiczny] za każdego sojusznika frakcji Serdecznego Palca na polu (maks. 10)  
   
 Na koniec Umiejętności: jeżeli ta Umiejętność zadała obrażenia HP lub Tarczy, zyskuje +5 Licznika [Materiał Biologiczny]  
 - Jeżeli cel zginął, zyskuje dodatkowo +3 Licznika [Materiał Biologiczny]  
@@ -2363,7 +2363,7 @@ Podstawowe Umiejętności ataku oraz Umiejętność Kontry mogącej stoczyć sta
 
 Przy pierwszym pojawieniu się na polu zyskuje 21 [Podziwianie Tableau]  
   
-Gdy sojusznicze Tożsamości frakcji Ringu używają Umiejętności, traci 1 [Podziwianie Tableau] (1 raz na turę per Tożsamość)  
+Gdy sojusznicze Tożsamości frakcji Serdecznego Palca używają Umiejętności, traci 1 [Podziwianie Tableau] (1 raz na turę per Tożsamość)  
   
 Na koniec tury, jeżeli nie ma [Podziwianie Tableau], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)  
 - Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt  
@@ -2374,7 +2374,7 @@ Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, do
 
 *od ulepszenia 3; posiadane 4× Żądza*
 
-Zanim Apprentis Ringu Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Abi Ringu Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)  
+Zanim Dom Pająków — Uczennica Serdecznego Palca Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Dom Pająków — Ojciec Serdecznego Palca Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)  
   
 Przy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)
 
@@ -2382,7 +2382,7 @@ Przy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje
 
 *od ulepszenia 4*
 
-Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [Materiał Biologiczny] za każdego sojusznika frakcji Ringu na polu (maks. 10)  
+Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [Materiał Biologiczny] za każdego sojusznika frakcji Serdecznego Palca na polu (maks. 10)  
   
 Na koniec Umiejętności: jeżeli ta Umiejętność zadała obrażenia HP lub Tarczy, zyskuje +5 Licznika [Materiał Biologiczny]  
 - Jeżeli cel zginął, zyskuje dodatkowo +3 Licznika [Materiał Biologiczny]  
@@ -2398,7 +2398,7 @@ Podstawowe Umiejętności ataku oraz Umiejętność Kontry mogącej stoczyć sta
 
 Przy pierwszym pojawieniu się na polu zyskuje 21 [Podziwianie Tableau]  
   
-Gdy sojusznicze Tożsamości frakcji Ringu używają Umiejętności, traci 1 [Podziwianie Tableau] (1 raz na turę per Tożsamość)  
+Gdy sojusznicze Tożsamości frakcji Serdecznego Palca używają Umiejętności, traci 1 [Podziwianie Tableau] (1 raz na turę per Tożsamość)  
   
 Na koniec tury, jeżeli nie ma [Podziwianie Tableau], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)  
 - Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt  
@@ -2409,7 +2409,7 @@ Na koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, do
 
 *od ulepszenia 4; posiadane 4× Żądza*
 
-Zanim Apprentis Ringu Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Abi Ringu Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)  
+Zanim Dom Pająków — Uczennica Serdecznego Palca Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Dom Pająków — Ojciec Serdecznego Palca Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)  
   
 Przy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)  
 - Jeżeli Poczytalność jest na maksimum w momencie tego odzysku, zyskuje 1 [Wzrost Obrażeń Cięcia] w następnej turze (1 raz na turę)

@@ -778,7 +778,7 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Oparzenia celu (maks. 30%)
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Biuro Trzonowca                                                       |
+| Przynależność             | Biuro Trzonowiec                                                      |
 | Słowa kluczowe            | Zatonięcie, Drżenie                                                   |
 | Data aktualizacji         | 20230727                                                              |
 

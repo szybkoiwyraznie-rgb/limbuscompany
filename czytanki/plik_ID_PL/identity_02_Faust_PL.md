@@ -1056,7 +1056,7 @@ Gdy sojusznik z pierwszą kolejnością przydziału trafi krytycznie Umiejętno�
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Wichrowe Wzgórza                                                      |
+| Przynależność             | Wuthering Heights                                                     |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240404                                                              |
 

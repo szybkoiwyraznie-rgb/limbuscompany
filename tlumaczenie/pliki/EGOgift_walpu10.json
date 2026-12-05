@@ -85,7 +85,7 @@
       "origin": "ai"
     },
     "dataList[id=9297].desc": {
-      "pl": "Wywołuje na początku tury, gdy jest co najmniej 3 Tożsamości frakcji <noparse>Biura Klin</noparse> (licząc Tożsamości w Rezerwie)\n\n[<noparse>Biuro Klin</noparse> — Efekt wyłącznie dla Rep Outis]\n- Na początku tury, gdy warunek powyżej zostanie spełniony po raz pierwszy, zyskuje 20 [ComboWedge]\n- Przy użyciu „Szyku klina”, „…Wszystkie jednostki, gotowość do zderzenia.” lub „Klin nadciągający za świtem” następna tura zyskuje 1 [ComboWedgeDawn] (2 razy na turę)\n- Jeżeli użyto „Szyku klina”, na początku następnej tury odzyskuje połowę [ComboWedge] zużytego przez tę Umiejętność (1 raz na turę, zaokrąglenie w dół)",
+      "pl": "Wywołuje na początku tury, gdy jest co najmniej 3 Tożsamości frakcji <noparse>Biura Klin</noparse> (licząc Tożsamości w Rezerwie)\n\n[<noparse>Biuro Klin</noparse> — Efekt wyłącznie dla Szefowej Outis]\n- Na początku tury, gdy warunek powyżej zostanie spełniony po raz pierwszy, zyskuje 20 [ComboWedge]\n- Przy użyciu „Szyku klina”, „…Wszystkie jednostki, gotowość do zderzenia.” lub „Klin nadciągający za świtem” następna tura zyskuje 1 [ComboWedgeDawn] (2 razy na turę)\n- Jeżeli użyto „Szyku klina”, na początku następnej tury odzyskuje połowę [ComboWedge] zużytego przez tę Umiejętność (1 raz na turę, zaokrąglenie w dół)",
       "kr_sha256": "ecc19b8007816dff878c2dd9d570fb1ae62309db8564eba9a79c818cf97e4e70",
       "en_sha256": "f97827d8bd769396409444587ccd947048e1f8ae14a460c199b3c8c65d7a6ca4",
       "origin": "ai"

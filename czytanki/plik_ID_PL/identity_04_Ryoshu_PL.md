@@ -931,17 +931,17 @@ Gdy 1 Sojusznik z najniższą Szybkością pokonuje wroga z [Oparzenie], nakład
 
 *Od ulepszenia 1:* [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 2  
 Moneta 1: [Przy Trafieniu] Zyskuje +2 Licznika [Oddech]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Butlera]
 
 *Od ulepszenia 2:* Jeżeli Szybkość tej jednostki jest większa od celu o 3 lub więcej, Moc Starcia +1  
 [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 2  
 Moneta 1: [Przy Trafieniu] Zyskuje +2 Licznika [Oddech]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Butlera]
 
 *Od ulepszenia 4:* Jeżeli Szybkość tej jednostki jest większa niż celu, Moc Starcia +1 za każde 2 różnicy Szybkości (maks. 3)  
 [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 2  
 Moneta 1: [Przy Trafieniu] Zyskuje +2 Licznika [Oddech]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Butlera]
 
 #### Umiejętność 2 (×2): Przyjmowanie, forma 7: Pojmanie
 
@@ -952,17 +952,17 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
 
 *Od ulepszenia 1:* [Początek Walki] Zużywa 6 Licznika [Oddech], aby nadać tej Umiejętności Wagę ataku +2  
 Moneta 1: [Przy Trafieniu] Zyskuje 2 [Oddech]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Butlera]
 
 *Od ulepszenia 2:* [Początek Walki] Zużywa 6 Licznika [Oddech], aby nadać tej Umiejętności Wagę ataku +2  
 Moneta 1: [Przy Trafieniu] Zyskuje 3 [Oddech]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Butlera]
 
 *Od ulepszenia 4:* Jeżeli Szybkość głównej jednostki jest większa niż celu, Moc Starcia +1 za każde 2 różnicy Szybkości (maks. 3)  
 [Początek Walki] Zużywa 6 Licznika [Oddech], aby nadać tej Umiejętności Wagę ataku +2  
 Moneta 1: [Przy Trafieniu] Zyskuje 3 [Oddech]  
-Moneta 1: [Trafienie Krytyczne] Nakłada 1 [Oznaczenie Kamerdynera]  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
+Moneta 1: [Trafienie Krytyczne] Nakłada 1 [Oznaczenie Butlera]  
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Butlera]
 
 #### Umiejętność 3 (×1): Przyjmowanie, forma 2: U.K.
 
@@ -970,25 +970,25 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          3 | Gniew  | Cięcie |          4 |         +7 |      2 |           +5 |    1 |
 
-*Od ulepszenia 3:* Jeżeli cel ma [Oznaczenie Kamerdynera], Moc Starcia +1  
+*Od ulepszenia 3:* Jeżeli cel ma [Oznaczenie Butlera], Moc Starcia +1  
 [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 7  
 Moneta 1: [Przy Trafieniu] Zyskuje 5 [Oddech]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
 Moneta 1: [Przy Trafieniu] podniesienie Progu Przełamania o 20% zadanych obrażeń  
 Moneta 2: [Przy Trafieniu] Jeżeli cel jest Przełamany, zadaje +20% obrażeń przy trafieniu krytycznym  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Butlera]
 
-*Od ulepszenia 4:* Jeżeli cel ma [Oznaczenie Kamerdynera], Moc Starcia +1  
+*Od ulepszenia 4:* Jeżeli cel ma [Oznaczenie Butlera], Moc Starcia +1  
 Jeżeli Szybkość tej jednostki jest większa niż celu, Moc Monet +1 za każde 2 różnicy Szybkości (maks. 2)  
 [Przy Użyciu] Zwiększa własny Licznik [Oddech] o 7  
 Moneta 1: [Przy Trafieniu] Zyskuje 5 [Oddech]  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 [Spętanie]  
 Moneta 1: [Przy Trafieniu] podniesienie Progu Przełamania o 30% zadanych obrażeń  
-Moneta 1: [Trafienie Krytyczne] Nakłada 1 [Oznaczenie Kamerdynera]  
+Moneta 1: [Trafienie Krytyczne] Nakłada 1 [Oznaczenie Butlera]  
 Moneta 2: [Przy Trafieniu] Jeżeli cel jest Przełamany, zadaje +40% obrażeń przy trafieniu krytycznym  
-Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Kamerdynera]  
-Moneta 2: [Przy Zabiciu] Używa Umiejętności ponownie na 1 losowym celu z [Oznaczenie Kamerdynera]  
-(Nie uruchamia się przy ponownym użyciu. Nie uruchamia się, gdy nie ma celów z [Oznaczenie Kamerdynera])
+Moneta 2: [Przy Trafieniu] Nakłada 2 [Oznaczenie Butlera]  
+Moneta 2: [Przy Zabiciu] Używa Umiejętności ponownie na 1 losowym celu z [Oznaczenie Butlera]  
+(Nie uruchamia się przy ponownym użyciu. Nie uruchamia się, gdy nie ma celów z [Oznaczenie Butlera])
 
 #### Obrona: Żałosne
 
@@ -1006,15 +1006,15 @@ Moneta 2: [Przy Zabiciu] Używa Umiejętności ponownie na 1 losowym celu z [Ozn
 
 *od ulepszenia 2; posiadane 3× Pycha*
 
-Przy trafieniu celu z [Oznaczenie Kamerdynera] zyskuje w następnej turze 1 [Pośpiech] (maks. 3 razy na turę)  
-Przy trafieniu krytycznym celu z [Oznaczenie Kamerdynera] usuwa jego [Oznaczenie Kamerdynera], a jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +5% obrażeń przy trafieniu krytycznym za każde 1 różnicy Szybkości (maks. 30%)
+Przy trafieniu celu z [Oznaczenie Butlera] zyskuje w następnej turze 1 [Pośpiech] (maks. 3 razy na turę)  
+Przy trafieniu krytycznym celu z [Oznaczenie Butlera] usuwa jego [Oznaczenie Butlera], a jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +5% obrażeń przy trafieniu krytycznym za każde 1 różnicy Szybkości (maks. 30%)
 
 #### Pasywka bojowa: Kończenie obowiązków domowych
 
 *od ulepszenia 4; posiadane 3× Pycha*
 
-Przy trafieniu celu z [Oznaczenie Kamerdynera] zwiększa Licznik [Oddech] o 1 i zyskuje w następnej turze 1 [Pośpiech] (maks. 3 razy na turę)  
-Przy trafieniu krytycznym celu z [Oznaczenie Kamerdynera] usuwa jego [Oznaczenie Kamerdynera], a jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +10% obrażeń przy trafieniu krytycznym za każde 1 różnicy Szybkości (maks. 60%)
+Przy trafieniu celu z [Oznaczenie Butlera] zwiększa Licznik [Oddech] o 1 i zyskuje w następnej turze 1 [Pośpiech] (maks. 3 razy na turę)  
+Przy trafieniu krytycznym celu z [Oznaczenie Butlera] usuwa jego [Oznaczenie Butlera], a jeżeli Szybkość tej jednostki jest większa niż celu, zadaje +10% obrażeń przy trafieniu krytycznym za każde 1 różnicy Szybkości (maks. 60%)
 
 #### Pasywka wsparcia: Kierowanie sprzątaniem
 
@@ -2542,12 +2542,12 @@ Gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poni
 Gdy sojusznicza Tożsamość Domu Pająków ginie, stosuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pająków została pokonana  
- · Wyroczni Abi Yi Sang Domu Pająków: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
- · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
- · Środkowego Uczeń Ishmael Domu Pająków: Poziom obrony +2. Nakłada o 1 więcej Mocy [Oparzenie] podstawowymi Umiejętnościami  
- · Ringu Abi Hong Lu Domu Pająków: zyskuje [Melodia Drgającego Ciała]  
- · Ringu Uczeń Faust Domu Pająków: na początku każdej tury zyskuje Tarczę równą 10% HP  
- · Wyroczni Mały Palec Uczeń Sinclair Domu Pająków: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
+ · Dom Pająków — Ojciec Wskaziciela Yi Sang: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
+ · Pełnomocnik Wskaziciela - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
+ · Dom Pająków — Uczennica Środkowego Palca Ishmael: Poziom obrony +2. Nakłada o 1 więcej Mocy [Oparzenie] podstawowymi Umiejętnościami  
+ · Dom Pająków — Ojciec Serdecznego Palca Hong Lu: zyskuje [Melodia Drgającego Ciała]  
+ · Dom Pająków — Uczennica Serdecznego Palca Faust: na początku każdej tury zyskuje Tarczę równą 10% HP  
+ · Dom Pająków — Uczeń Małego Palca Sinclair: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
   
 Gdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pająków Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pająków (maks. 3 razy)  
 - Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania  
@@ -2583,12 +2583,12 @@ Gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poni
 Gdy sojusznicza Tożsamość Domu Pająków ginie, stosuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pająków została pokonana  
- · Wyroczni Abi Yi Sang Domu Pająków: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
- · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
- · Środkowego Uczeń Ishmael Domu Pająków: Poziom obrony +2. Nakłada o 1 więcej Mocy [Oparzenie] podstawowymi Umiejętnościami  
- · Ringu Abi Hong Lu Domu Pająków: zyskuje [Melodia Drgającego Ciała]  
- · Ringu Uczeń Faust Domu Pająków: na początku każdej tury zyskuje Tarczę równą 10% HP  
- · Wyroczni Mały Palec Uczeń Sinclair Domu Pająków: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
+ · Dom Pająków — Ojciec Wskaziciela Yi Sang: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
+ · Pełnomocnik Wskaziciela - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
+ · Dom Pająków — Uczennica Środkowego Palca Ishmael: Poziom obrony +2. Nakłada o 1 więcej Mocy [Oparzenie] podstawowymi Umiejętnościami  
+ · Dom Pająków — Ojciec Serdecznego Palca Hong Lu: zyskuje [Melodia Drgającego Ciała]  
+ · Dom Pająków — Uczennica Serdecznego Palca Faust: na początku każdej tury zyskuje Tarczę równą 10% HP  
+ · Dom Pająków — Uczeń Małego Palca Sinclair: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
   
 Gdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pająków Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pająków (maks. 3 razy)  
 - Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania  
@@ -2633,12 +2633,12 @@ Gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poni
 Gdy sojusznicza Tożsamość Domu Pająków ginie, stosuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pająków została pokonana  
- · Wyroczni Abi Yi Sang Domu Pająków: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
- · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
- · Środkowego Uczeń Ishmael Domu Pająków: Poziom obrony +2. Nakłada o 1 więcej Mocy [Oparzenie] podstawowymi Umiejętnościami  
- · Ringu Abi Hong Lu Domu Pająków: zyskuje [Melodia Drgającego Ciała]  
- · Ringu Uczeń Faust Domu Pająków: na początku każdej tury zyskuje Tarczę równą 10% HP  
- · Wyroczni Mały Palec Uczeń Sinclair Domu Pająków: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
+ · Dom Pająków — Ojciec Wskaziciela Yi Sang: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [Moneta Niezniszczalna]. Zadaje +10% obrażeń monetami [Moneta Niezniszczalna] podstawowych Umiejętności ataku  
+ · Pełnomocnik Wskaziciela - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Oddech]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Zatonięcie]  
+ · Dom Pająków — Uczennica Środkowego Palca Ishmael: Poziom obrony +2. Nakłada o 1 więcej Mocy [Oparzenie] podstawowymi Umiejętnościami  
+ · Dom Pająków — Ojciec Serdecznego Palca Hong Lu: zyskuje [Melodia Drgającego Ciała]  
+ · Dom Pająków — Uczennica Serdecznego Palca Faust: na początku każdej tury zyskuje Tarczę równą 10% HP  
+ · Dom Pająków — Uczeń Małego Palca Sinclair: na początku każdej tury zyskuje +1 Licznika [Oddech] i 1 [Wzrost Obrażeń Krytycznych]  
   
 Gdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pająków Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pająków (maks. 3 razy)  
 - Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania  

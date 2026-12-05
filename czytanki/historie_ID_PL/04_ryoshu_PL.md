@@ -6,15 +6,15 @@
 
 **Curious Coworker** (*Seven Section 6*): …Po co ty w ogóle siedzisz w Seven?
 **Ryōshū** (*Seven Section 6*): Nic. Spec.
-Dziecko na każde pytanie odpowiadało chłodno.
-To też właściwie nic nie znaczyło, ale Stowarzyszenie Seven zwróciło uwagę właśnie na tę cechę dziecka.
+Ryōshū na każde pytanie odpowiadała chłodno.
+To też właściwie nic nie znaczyło, ale Stowarzyszenie Seven zwróciło uwagę właśnie na tę jej cechę.
 ‘Asymetria informacji’.
 Seven zbiera informacje, ale swoich nikomu nie oddaje. Taka panowała u nich zasada.
-A dziecko bardzo niechętnie dzieliło się z innymi czymkolwiek. Można by rzec: umiało trzymać język za zębami?
-Choć oczywiście wcale nie robiło tego celowo.
-Bardziej prawdopodobne, że dziecku po prostu potrzebne było miejsce, gdzie mogłoby pomachać mieczem.
+A ona bardzo niechętnie dzieliła się z innymi czymkolwiek. Można by rzec: umiała trzymać język za zębami?
+Choć oczywiście wcale nie robiła tego celowo.
+Bardziej prawdopodobne, że po prostu potrzebne jej było miejsce, gdzie mogłaby pomachać mieczem.
 **Ryōshū:** …Hm. Patrz uważnie.
-Dziecko uniosło miecz w dziwnej pozycji i w mgnieniu oka zaczęło nim śmigać.
+Ryōshū uniosła miecz w dziwnej pozycji i w mgnieniu oka zaczęła nim śmigać.
 Wszystko, czego dotknęło ostrze, zostawało obdarte, odcięte, poszatkowane, rozrzucone…
 **Ryōshū:** M.S.S.S…
 Mieczem stworzony szczyt sztuki.
@@ -22,59 +22,59 @@ I zgodnie z tymi słowami to, co miała przed sobą, zmieniło się w bryłę mi
 
 ## Wakashu Klanu Kurokumo: historia Ryōshū
 
-Dziecko rzuciło spojrzenie mówiące “patrz uważnie” i wypuściło kłąb dymu, którym miało wypełnione usta.
+Ryōshū rzuciła spojrzenie mówiące “patrz uważnie” i wypuściła kłąb dymu, którym miała wypełnione usta.
 **Ryōshū** (*Kurokumo Wakashu*): I co, zastępco? To już prawie sztuka, nie?
 Obłok papierosowego dymu przepłynął przez ostrze i równo rozszczepił się na dwie smugi.
 **Hosa** (*Kurokumo Clan*): Cóż, trzeba przyznać, że z mieczem to ty umiesz.
 **Hosa:** Zresztą, gdyby nie talent, za takie zachowanie wobec hosy nie skończyłoby się na obcięciu palca czy dwóch.
 **Ryōshū:** Jak przyjdzie co ciąć, to daj znać. Mam już obmyślone, jak to pociąć.
 Zastępca uśmiechnął się gorzko.
-Może to dziecko nie tyle było wyrozumiałe, ile po prostu nie umiało sobie poradzić z dzieckiem, które z czystego usposobienia tnie dym papierosowy.
+Może zastępca nie tyle był wyrozumiały, ile po prostu nie umiał sobie poradzić z kimś, kto z czystego usposobienia tnie dym papierosowy.
 **Hosa:** Mam dla ciebie dobrą wiadomość, Ryōshū.
 **Ryōshū:** Hmm.
 **Hosa:** Będzie wojna.
 **Ryōshū:** …Rzeczywiście dobra wiadomość.
-Oczy dziecka się zwęziły. Kąciki ust już się uniosły, a palce zaczęły niecierpliwie drgać.
+Oczy Ryōshū się zwęziły. Kąciki ust już się uniosły, a palce zaczęły niecierpliwie drgać.
 
 ## Szef kuchni R.P.M.: historia Ryōshū
 
 **Ryōshū** (*District 23 Backstreets*): O, pobudka.
-Dziecko mówi to spokojnym głosem.
+Ryōshū mówi to spokojnym głosem.
 Gdyby słuchać z zamkniętymi oczami, mogłoby to zabrzmieć jak powitanie kogoś, kto właśnie zbudził się ze słodkiego snu.
 **Ryōshū:** Dobrze, że w porę. Robota przy zbyt wolnym biciu serca psuje smak.
-Dziecko z cichym chichotem patrzy na kogoś leżącego na podłodze.
+Z cichym chichotem patrzy na kogoś leżącego na podłodze.
 Ten ktoś, żałośnie, jakby nie mógł pogodzić się ze swoim położeniem, wije się całym ciałem.
 **Ryōshū:** Ej, nie wierć się tak. Tsk, mówiłam temu gamoniowi, żeby porządnie skruszył mięso.
 Plask.
-Dziecko trzepnęło ofiarę w policzek i rzuciło bezdusznym tonem:
+Ryōshū trzepnęła ofiarę w policzek i rzuciła bezdusznym tonem:
 **Ryōshū:** Nie znoszę, jak materiał do dzieła sam się pcha na pierwszy plan. Leż spokojnie, zanim zrobię P.K.
 Ofiara nie mogła wiedzieć, że chodzi o połamanie kończyn…
 …ale szybko pojęła, że tylko leżąc spokojnie, pożyje choć trochę dłużej.
 **Ryōshū:** Za. Grzecz. Nagroda.
 Dźg.
-Dziecko wbiło leżącemu strzykawkę, którą od dłuższej chwili obracało w palcach.
+Ryōshū wbiła leżącemu strzykawkę, którą od dłuższej chwili obracała w palcach.
 **Ryōshū:** To zastrzyk ze środkiem znieczulającym i różnymi aromatami. Kosztowny dodatek, który zrobi z ciebie najlepszy eksponat Zaułków, kulinarny rarytas… i sztukę.
-Te ciągłe gadki dziecka o sztuce i dziełach mogą się wydawać niezrozumiałe…
+Te jej ciągłe gadki o sztuce i dziełach mogą się wydawać niezrozumiałe…
 Ale Zaułki Dystryktu 23 nazywa się też Zaułkami Smaku.
 Tak. To Zaułki wokół Gniazda, w którym mieści się W Corp.
 Zaułki, w których panuje kultura gonienia za smakiem i porównywania go do piękna.
 Stąd wywodzą się choćby Ośmiu Szefów Kuchni czy Dochelin Guide.
-To dziecko chce zostać jednym z tej ósemki. Przy pomocy człowieka, składnika, który nazywają kwiatem kuchni artystycznej.
-W tym celu otworzyło tu lokal o nazwie R.P.M. …Widać skróty to jego niezłomne upodobanie.
-Zgodnie z nazwą dziecko sprzedaje paszteciki mięsne, które szeptana reklama rozsławia wśród smakoszy.
+Ryōshū chce zostać jedną z tej ósemki. Przy pomocy człowieka, składnika, który nazywają kwiatem kuchni artystycznej.
+W tym celu otworzyła tu lokal o nazwie R.P.M. …Widać skróty to jej niezłomne upodobanie.
+Zgodnie z nazwą Ryōshū sprzedaje paszteciki mięsne, które szeptana reklama rozsławia wśród smakoszy.
 **Ryōshū:** No… zmysły coraz bardziej tępieją, co?
-Dziecko z radością przyglądało się ofierze, sprawdzając ostrze.
+Ryōshū z radością przyglądała się ofierze, sprawdzając ostrze.
 **Ryōshū:** Lepiej, żeby był z ciebie dobry materiał. Bo współpraca z Gregorem, tym tępym, niezgrabnym żółtodziobem do pomocy, zaczyna mnie już porządnie wkurzać.
-Dziecko cmoknęło z niezadowoleniem i zaczęło zrzędzić.
+Ryōshū cmoknęła z niezadowoleniem i zaczęła zrzędzić.
 Że on się guzdrze, że przynosi tylko kiepski materiał, że kroi tępym tasakiem i psuje towar…
 **Ryōshū:** Zresztą, nieważne. Wyleję go, jak tylko trafię do Ośmiu Szefów Kuchni.
-Kiedy dziecko się żali, oczy ofiary powoli się zamykają.
+Kiedy Ryōshū się żali, oczy ofiary powoli się zamykają.
 Czemu ona tak się złości, co teraz będzie… Myśli się rozpływają, a zmysły coraz bardziej mętnieją.
 **Ryōshū:** Phi. Dobra, skupmy się.
 **Ryōshū:** No… uśmiechnij się. Od teraz będziesz w samym środku dzieła sztuki.
-Patrząc na ofiarę, dziecko unosi ostrze.
+Patrząc na ofiarę, Ryōshū unosi ostrze.
 Czy to przypadek, że krew na ostrzu wyglądała jak namalowany uśmiech?
-…Sądząc po minie, jaką dziecko robi za ostrzem, chyba nie ma się nad czym zastanawiać.
+…Sądząc po minie, jaką Ryōshū robi za ostrzem, chyba nie ma się nad czym zastanawiać.
 
 ## Agent porządkowy 3. poziomu W Corp.: historia Ryōshū
 
@@ -197,7 +197,7 @@ I've heard some refer to the Liu Association as nothing more than a 'big group o
 Haah... if I'm being honest, I abhor even being mentioned in the same breath as those fools.
 Don't talk about me like I'm one of them. While they were wasting their weekends away on their 'gastro-adventures', I studied and honed myself.
 
-## Główna Kamerdynerka Rodu Edgarów: historia Ryōshū — Chief Butler Rodu Edgarów
+## Chief Butler Rodu Edgarów: historia Ryōshū
 
 Clack, clack.
 **Ryōshū** (*Chief Butler*): You there, third from the right. Yes, the one who just wiped the window sill.
@@ -1047,7 +1047,7 @@ And that means...
 | 10405 | Agent porządkowy 3. poziomu W Corp.: historia Ryōshū | PL |
 | 10406 | Zastępca kierownika LCCB: historia Ryōshū | EN (fallback) |
 | 10407 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ryōshū | EN (fallback) |
-| 10408 | Główna Kamerdynerka Rodu Edgarów: historia Ryōshū | EN (fallback) |
+| 10408 | Chief Butler Rodu Edgarów: historia Ryōshū | EN (fallback) |
 | 10409 | Jurodiwa z Dystryktu 20: historia Ryōshū | EN (fallback) |
 | 10410 | P10410 | EN (fallback) |
 | 10411 | P10411 | EN (fallback) |

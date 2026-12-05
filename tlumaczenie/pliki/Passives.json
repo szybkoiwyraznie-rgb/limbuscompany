@@ -1530,7 +1530,7 @@
       "origin": "ai"
     },
     "dataList[id=1021601].flavor": {
-      "pl": "Zasadą tej broni, wyglądającej jak walizka albo futerał na instrument, jest oczywista. Po pierwsze: pozwala wtapiać się w codzienność. Broń trudna do wykorzystania w boju i skomplikowana w obsłudze jest z reguły w ogóle niepostrzegana jako broń — właśnie przez swoją niepraktyczność.\nPo drugie: sam kształt walizki zapewnia pojemność przenośni. Dlatego broń o formie pojemnika aktywnie używają Fikserzy Stowarzyszenia Diewiat'.\n\nTe zalety nie zmieniają jednak faktu, że opinia o niej wśród użytkowników sprzętu warsztatowego jest zła. Często można usłyszeć, że gdyby czas poświęcony na opanowanie tej broni poświęcono na inną, ktoś byłby silniejszy; albo że to sprzęt dla współczesnych fikserów, którzy chcą tylko błyszczeć.\n\nKiedy spotkasz kogoś uzbrojonego w tak wybredny sprzęt, a jest nim wysokiej rangi fikser albo wysoko postawiony członek organizacji… paradoksalnie znaczy to co innego. Dlatego w warsztatach nazywa się tę broń nie walizką, lecz trumną. A trumnom zawsze towarzyszą motyle.",
+      "pl": "Zasadą tej broni, wyglądającej jak walizka albo futerał na instrument, jest oczywista. Po pierwsze: pozwala wtapiać się w codzienność. Broń trudna do wykorzystania w boju i skomplikowana w obsłudze jest z reguły w ogóle niepostrzegana jako broń — właśnie przez swoją niepraktyczność.\nPo drugie: sam kształt walizki zapewnia pojemność przenośni. Dlatego broń o formie pojemnika aktywnie używają Fikserzy Stowarzyszenia Devyat'.\n\nTe zalety nie zmieniają jednak faktu, że opinia o niej wśród użytkowników sprzętu warsztatowego jest zła. Często można usłyszeć, że gdyby czas poświęcony na opanowanie tej broni poświęcono na inną, ktoś byłby silniejszy; albo że to sprzęt dla współczesnych fikserów, którzy chcą tylko błyszczeć.\n\nKiedy spotkasz kogoś uzbrojonego w tak wybredny sprzęt, a jest nim wysokiej rangi fikser albo wysoko postawiony członek organizacji… paradoksalnie znaczy to co innego. Dlatego w warsztatach nazywa się tę broń nie walizką, lecz trumną. A trumnom zawsze towarzyszą motyle.",
       "kr_sha256": "3d90c66b83ecc389556f67492b26090d0de8aecc607d6a4305bb4fb83cd9ba7a",
       "en_sha256": "2af39fd29b7b540bb15f7968929ef5f44deae38824bd4df84a8d21604ffaf24a",
       "origin": "ai"
@@ -1587,7 +1587,7 @@
       "origin": "ai"
     },
     "dataList[id=1021611].flavor": {
-      "pl": "Zasadą tej broni, wyglądającej jak walizka albo futerał na instrument, jest oczywista. Po pierwsze: pozwala wtapiać się w codzienność. Broń trudna do wykorzystania w boju i skomplikowana w obsłudze jest z reguły w ogóle niepostrzegana jako broń — właśnie przez swoją niepraktyczność.\nPo drugie: sam kształt walizki zapewnia pojemność przenośni. Dlatego broń o formie pojemnika aktywnie używają Fikserzy Stowarzyszenia Diewiat'.\n\nTe zalety nie zmieniają jednak faktu, że opinia o niej wśród użytkowników sprzętu warsztatowego jest zła. Często można usłyszeć, że gdyby czas poświęcony na opanowanie tej broni poświęcono na inną, ktoś byłby silniejszy; albo że to sprzęt dla współczesnych fikserów, którzy chcą tylko błyszczeć.\n\nKiedy spotkasz kogoś uzbrojonego w tak wybredny sprzęt, a jest nim wysokiej rangi fikser albo wysoko postawiony członek organizacji… paradoksalnie znaczy to co innego. Dlatego w warsztatach nazywa się tę broń nie walizką, lecz trumną. A trumnom zawsze towarzyszą motyle.",
+      "pl": "Zasadą tej broni, wyglądającej jak walizka albo futerał na instrument, jest oczywista. Po pierwsze: pozwala wtapiać się w codzienność. Broń trudna do wykorzystania w boju i skomplikowana w obsłudze jest z reguły w ogóle niepostrzegana jako broń — właśnie przez swoją niepraktyczność.\nPo drugie: sam kształt walizki zapewnia pojemność przenośni. Dlatego broń o formie pojemnika aktywnie używają Fikserzy Stowarzyszenia Devyat'.\n\nTe zalety nie zmieniają jednak faktu, że opinia o niej wśród użytkowników sprzętu warsztatowego jest zła. Często można usłyszeć, że gdyby czas poświęcony na opanowanie tej broni poświęcono na inną, ktoś byłby silniejszy; albo że to sprzęt dla współczesnych fikserów, którzy chcą tylko błyszczeć.\n\nKiedy spotkasz kogoś uzbrojonego w tak wybredny sprzęt, a jest nim wysokiej rangi fikser albo wysoko postawiony członek organizacji… paradoksalnie znaczy to co innego. Dlatego w warsztatach nazywa się tę broń nie walizką, lecz trumną. A trumnom zawsze towarzyszą motyle.",
       "kr_sha256": "3d90c66b83ecc389556f67492b26090d0de8aecc607d6a4305bb4fb83cd9ba7a",
       "en_sha256": "2af39fd29b7b540bb15f7968929ef5f44deae38824bd4df84a8d21604ffaf24a",
       "origin": "ai"
@@ -1885,7 +1885,7 @@
       "en_sha256": "cf9136a9b13a7e14df15e39eae75ce74e860e431241fa8fe1a80bc223afb7591"
     },
     "dataList[id=1031002].desc": {
-      "pl": "Na początku tury, przy 15+ [BloodArmorPersonalityFirst], jeżeli każdy z poniższych jest pokonany albo uczestniczy w walce, umiejętność w skrajnie lewym slocie tej jednostki zostaje wzmocniona.\n- Ksiądz La Manchaland[TabExplain] Gregor: wzmacnia Umiejętność 1\n- Fryzjer La Manchaland[TabExplain] Outis: wzmacnia Umiejętność 2\n- Ta jednostka: wzmacnia Umiejętność 3\n- Księżniczka La Manchaland[TabExplain] Rodion: wzmacnia Umiejętność obrony[TabExplain]\n\nGdy inni sojusznicy otrzymają obrażenia [Laceration] albo zużyją [BloodDinner], zyskuje 2 [BloodArmorPersonalityFirst] (3 razy na turę)",
+      "pl": "Na początku tury, przy 15+ [BloodArmorPersonalityFirst], jeżeli każdy z poniższych jest pokonany albo uczestniczy w walce, umiejętność w skrajnie lewym slocie tej jednostki zostaje wzmocniona.\n- Ksiądz La Manchaland[TabExplain] Gregor: wzmacnia Umiejętność 1\n- Balwierz La Manchaland[TabExplain] Outis: wzmacnia Umiejętność 2\n- Ta jednostka: wzmacnia Umiejętność 3\n- Księżniczka La Manchaland[TabExplain] Rodion: wzmacnia Umiejętność obrony[TabExplain]\n\nGdy inni sojusznicy otrzymają obrażenia [Laceration] albo zużyją [BloodDinner], zyskuje 2 [BloodArmorPersonalityFirst] (3 razy na turę)",
       "kr_sha256": "c1fead831d051bb9ca19e6bdd06912b68f448cadfc3613b7e2703dd78508dc93",
       "en_sha256": "9a9d6b768f172c5546fa27a47efd551364f2c9f2cb5d375829fb1e03f65d3e07",
       "origin": "ai"
@@ -2995,7 +2995,7 @@
       "origin": "ai"
     },
     "dataList[id=1041502].desc": {
-      "pl": "Przy pierwszym pojawieniu się na polu zyskuje 0 [SojiRyoshuEchoPast] i 0 [SojiRyoshuEntangle]\n\nPrzy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pająków w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [SojiRyoshuEchoPast] o 1 (maks. 3)\n\nJeżeli jakakolwiek sojusznicza Tożsamość Domu Pająków jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pająków z najniższym obecnym procentem HP\n\nGdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poniżej 1 w tej turze (1 raz na spotkanie)\n\nGdy sojusznicza Tożsamość Domu Pająków ginie, stosuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pająków została pokonana\n · Wyroczni Abi Yi Sang Domu Pająków: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [SuperCoin]. Zadaje +10% obrażeń monetami [SuperCoin] podstawowych Umiejętności ataku\n · Pełnomocnik Wskaziciela - Rozkwita E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Breath]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Sinking]\n · Środkowego Uczeń Ishmael Domu Pająków: Poziom obrony +2. Nakłada o 1 więcej Mocy [Combustion] podstawowymi Umiejętnościami\n · Ringu Abi Hong Lu Domu Pająków: zyskuje [MelodyBodyArt]\n · Ringu Uczeń Faust Domu Pająków: na początku każdej tury zyskuje Tarczę równą 10% HP\n · Wyroczni Mały Palec Uczeń Sinclair Domu Pająków: na początku każdej tury zyskuje +1 Licznika [Breath] i 1 [CriticalDamageUp]\n\nGdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pająków Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pająków (maks. 3 razy)\n- Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania\n- Dla niektórych treści ten efekt może się uruchomić, ignorując ograniczenie zwiększania slotów Umiejętności tych treści\n\nTa Tożsamość liczy się wyłącznie jako „Tożsamość nakładająca [Combustion], [Laceration] i [Breath]”[TabExplain]\n\nPo spełnieniu warunków zmienia muzykę walki na czas tego spotkania (wyłączając niektóre walki)",
+      "pl": "Przy pierwszym pojawieniu się na polu zyskuje 0 [SojiRyoshuEchoPast] i 0 [SojiRyoshuEntangle]\n\nPrzy pierwszym pojawieniu się na polu, za każde 3 Tożsamości Domu Pająków w składzie (łącznie z tą jednostką), podnosi minimalny i maksymalny stos [SojiRyoshuEchoPast] o 1 (maks. 3)\n\nJeżeli jakakolwiek sojusznicza Tożsamość Domu Pająków jest na polu, przenosi otrzymane obrażenia HP na sojuszniczą Tożsamość Domu Pająków z najniższym obecnym procentem HP\n\nGdy ta jednostka otrzymuje obrażenia redukujące HP do 0, jej HP nie spada poniżej 1 w tej turze (1 raz na spotkanie)\n\nGdy sojusznicza Tożsamość Domu Pająków ginie, stosuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Na czas tego spotkania zyskuje dodatkowe efekty zależnie od tego, która Tożsamość Domu Pająków została pokonana\n · Dom Pająków — Ojciec Wskaziciela Yi Sang: przy użyciu podstawowej Umiejętności ataku ostatnia moneta zmienia się w [SuperCoin]. Zadaje +10% obrażeń monetami [SuperCoin] podstawowych Umiejętności ataku\n · Pełnomocnik Wskaziciela - Rozkwitłe E.G.O::Pełnomocnictwo Don Quixote: przy użyciu podstawowej Umiejętności ataku zyskuje 2 [Breath]. Przy trafieniu krytycznym podstawowymi Umiejętnościami ataku nakłada 1 [Sinking]\n · Dom Pająków — Uczennica Środkowego Palca Ishmael: Poziom obrony +2. Nakłada o 1 więcej Mocy [Combustion] podstawowymi Umiejętnościami\n · Dom Pająków — Ojciec Serdecznego Palca Hong Lu: zyskuje [MelodyBodyArt]\n · Dom Pająków — Uczennica Serdecznego Palca Faust: na początku każdej tury zyskuje Tarczę równą 10% HP\n · Dom Pająków — Uczeń Małego Palca Sinclair: na początku każdej tury zyskuje +1 Licznika [Breath] i 1 [CriticalDamageUp]\n\nGdy nie ma już Tożsamości do Wejścia z rezerwy lub Powrotu, Ostrze Domu Pająków Ryōshū zyskuje +1 slot Umiejętności za każde 3 pokonane sojusznicze Tożsamości Domu Pająków (maks. 3 razy)\n- Ten efekt nie może zwiększyć slotów Umiejętności ponad maksymalny limit slotów tego spotkania\n- Dla niektórych treści ten efekt może się uruchomić, ignorując ograniczenie zwiększania slotów Umiejętności tych treści\n\nTa Tożsamość liczy się wyłącznie jako „Tożsamość nakładająca [Combustion], [Laceration] i [Breath]”[TabExplain]\n\nPo spełnieniu warunków zmienia muzykę walki na czas tego spotkania (wyłączając niektóre walki)",
       "kr_sha256": "70ee4026a7db930d2f26fa9b2966b80ab51e8a20a04e0f251df5dee645370404",
       "en_sha256": "3f09841dac8202779553a6e0ab61d2951b0037c8daf1815f8f9d66fbc9c6f65e",
       "origin": "ai"
@@ -3962,7 +3962,7 @@
       "en_sha256": "c2cfec66629abd71488212efd5fbb8c6d88459318d65929dffc0e9d02ad26623"
     },
     "dataList[id=1061102].desc": {
-      "pl": "Jeżeli Fikser Biura Kropka Heathcliff jest w stanie [Retreat_FullStop] albo przydzielony jako rezerwa, Umiejętności 2 i 3 Tożsamości Rep Biura Kropka Hong Lu zostają wzmocnione",
+      "pl": "Jeżeli Fikser Biura Kropka Heathcliff jest w stanie [Retreat_FullStop] albo przydzielony jako rezerwa, Umiejętności 2 i 3 Tożsamości Szef Biura Kropka Hong Lu zostają wzmocnione",
       "kr_sha256": "e4dcfa68dd9ab6502da801eacbf41044ed4d2b345cbccbfa8113855d322f84fc",
       "en_sha256": "31dcb6c4fd8f48bd85748c9dd5056b366f18be0741c9b67d18a32a9f44a9db50",
       "origin": "ai"
@@ -3973,7 +3973,7 @@
       "en_sha256": "4fd4ba12441c86e681e25315f494dad86799c01a8a06ad4e33dc78e1bc0bf45a"
     },
     "dataList[id=1061111].desc": {
-      "pl": "Jeżeli Fikser Biura Kropka Heathcliff jest w stanie [Retreat_FullStop] albo przydzielony jako rezerwa, Umiejętności 2 i 3 Tożsamości Rep Biura Kropka Hong Lu zostają wzmocnione\n\nNa początku walki przy 20+ Mocy [Breath] zyskuje +1 Licznika [Breath]",
+      "pl": "Jeżeli Fikser Biura Kropka Heathcliff jest w stanie [Retreat_FullStop] albo przydzielony jako rezerwa, Umiejętności 2 i 3 Tożsamości Szef Biura Kropka Hong Lu zostają wzmocnione\n\nNa początku walki przy 20+ Mocy [Breath] zyskuje +1 Licznika [Breath]",
       "kr_sha256": "896582188d75d5bdeb9c301ff2dee9eb77926da216756db446b9c0ac3fc4274a",
       "en_sha256": "ba5c3a8a335393b238f84526f2e3684f5d3468ff48ee2d177ef2a79602edd47a",
       "origin": "ai"
@@ -4084,7 +4084,7 @@
       "en_sha256": "58be56c17217049fb5cb3ddf77da2527342ba4f30b34104e04030bf2f4f79066"
     },
     "dataList[id=1061401].desc": {
-      "pl": "Zanim Apprentis Ringu Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Abi Ringu Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)\n\nPrzy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)",
+      "pl": "Zanim Dom Pająków — Uczennica Serdecznego Palca Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Dom Pająków — Ojciec Serdecznego Palca Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)\n\nPrzy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)",
       "kr_sha256": "35035a99fbae15f680ff5ad981bef8c0f563e6067093b6ec01641102ab16d6ff",
       "en_sha256": "ed4169be23feafbd72100dd606de7e2d9916890cccb16f80d7ac0584f6ba32f3",
       "origin": "ai"
@@ -4101,7 +4101,7 @@
       "origin": "ai"
     },
     "dataList[id=1061404].desc": {
-      "pl": "Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [ChargeBodyArt] za każdego sojusznika frakcji Ringu na polu (maks. 10)\n\nNa koniec Umiejętności: jeżeli ta Umiejętność zadała obrażenia HP lub Tarczy, zyskuje +5 Licznika [ChargeBodyArt]\n- Jeżeli cel zginął, zyskuje dodatkowo +3 Licznika [ChargeBodyArt]\n\nZa każde łączne zużycie 10 własnego Licznika [ChargeBodyArt] podczas walki zyskuje 1 [ChargeBodyArt]\n- Jeżeli powyższy efekt podniesie Moc [ChargeBodyArt] do 2 lub wyżej, zyskuje [TibiaPersonality]\n\nPodstawowe Umiejętności ataku oraz Umiejętność Kontry mogącej stoczyć starcie liczą się jako Umiejętności zyskujące Licznik [Charge]",
+      "pl": "Przy pierwszym pojawieniu się na polu zyskuje +2 Licznika [ChargeBodyArt] za każdego sojusznika frakcji Serdecznego Palca na polu (maks. 10)\n\nNa koniec Umiejętności: jeżeli ta Umiejętność zadała obrażenia HP lub Tarczy, zyskuje +5 Licznika [ChargeBodyArt]\n- Jeżeli cel zginął, zyskuje dodatkowo +3 Licznika [ChargeBodyArt]\n\nZa każde łączne zużycie 10 własnego Licznika [ChargeBodyArt] podczas walki zyskuje 1 [ChargeBodyArt]\n- Jeżeli powyższy efekt podniesie Moc [ChargeBodyArt] do 2 lub wyżej, zyskuje [TibiaPersonality]\n\nPodstawowe Umiejętności ataku oraz Umiejętność Kontry mogącej stoczyć starcie liczą się jako Umiejętności zyskujące Licznik [Charge]",
       "kr_sha256": "5b0aef40415278b6aa73265d78fbc828db27b24a9ee297ec7876843f262c3ca0",
       "en_sha256": "b34e6c8c0b73e5977954af080151ac15c7c39660641d1ac576aedc4bd061dc99",
       "origin": "ai"
@@ -4118,7 +4118,7 @@
       "origin": "ai"
     },
     "dataList[id=1061405].desc": {
-      "pl": "Przy pierwszym pojawieniu się na polu zyskuje 21 [GoldenOpportunity]\n\nGdy sojusznicze Tożsamości frakcji Ringu używają Umiejętności, traci 1 [GoldenOpportunity] (1 raz na turę per Tożsamość)\n\nNa koniec tury, jeżeli nie ma [GoldenOpportunity], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)\n- Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt\n\nNa koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, doszodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)",
+      "pl": "Przy pierwszym pojawieniu się na polu zyskuje 21 [GoldenOpportunity]\n\nGdy sojusznicze Tożsamości frakcji Serdecznego Palca używają Umiejętności, traci 1 [GoldenOpportunity] (1 raz na turę per Tożsamość)\n\nNa koniec tury, jeżeli nie ma [GoldenOpportunity], na początku następnej tury podstawowa Umiejętność zostaje zamieniona na „Końcowa Godzina - Sztuka Instalacji nr 1: Twoje Ciało i Kości jako Fotele Galerii” (1 raz na spotkanie; najpierw Umiejętność lewego dolnego pola slotu po lewej stronie panelu)\n- Jeżeli zamieniona Umiejętność stanie się niedostępna, bo została zamieniona na inną, ponownie uruchamia powyższy efekt\n\nNa koniec tury, jeżeli po raz pierwszy w tym spotkaniu została Przełamana, doszodzi z Przełamania (z wyłączeniem wymuszonego Przełamania)",
       "kr_sha256": "15c4c9f74646f6f8c02d7501badbd5f42eb24565fe420e071f683b41e7aac96f",
       "en_sha256": "022e1cfe256576633777ffe75bfc52e5ef5d4a654fba179b4b6a77120b300fcb",
       "origin": "ai"
@@ -4135,7 +4135,7 @@
       "origin": "ai"
     },
     "dataList[id=1061411].desc": {
-      "pl": "Zanim Apprentis Ringu Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Abi Ringu Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)\n\nPrzy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)\n- Jeżeli Poczytalność jest na maksimum w momencie tego odzysku, zyskuje 1 [SlashDamageUp] w następnej turze (1 raz na turę)",
+      "pl": "Zanim Dom Pająków — Uczennica Serdecznego Palca Faust użyje Umiejętności 3 (poza Umiejętnościami E.G.O), Dom Pająków — Ojciec Serdecznego Palca Hong Lu używa na niej „Ach, jakże kochamy krew i ciało” (1 raz na turę)\n\nPrzy trafieniu, jeżeli Umiejętność ataku nakłada negatywny efekt, odzyskuje 4 Poczytalności na koniec ataku (3 razy na turę)\n- Jeżeli Poczytalność jest na maksimum w momencie tego odzysku, zyskuje 1 [SlashDamageUp] w następnej turze (1 raz na turę)",
       "kr_sha256": "3367ec0185f59cfb1eef172d3c01578cbae2ea0cb75b00f260ef969409f55eb2",
       "en_sha256": "910250e2c048a19528f091cf1c2434449b6e128f5771d922907238fe7800e6b2",
       "origin": "ai"
@@ -6177,7 +6177,7 @@
       "en_sha256": "00e525054d08decbcaea5742643bfc1a4a87c858167212b6979e2075dc4d2a98"
     },
     "dataList[id=1091502].desc": {
-      "pl": "Na początku tury zyskuje [ThankyouDocentRodion] równy liczbie Tożsamości Uczniów Ringu na polu (1 raz na spotkanie)\n\nNa początku tury losowo nakłada (liczba Tożsamości Uczniów Ringu na polu) [AttackUp] albo [DefenseUp] na 2 losowe Tożsamości Uczniów Ringu (maks. 2, 1 raz na spotkanie; najpierw Uczniowie Fowizmu Ringu)",
+      "pl": "Na początku tury zyskuje [ThankyouDocentRodion] równy liczbie Tożsamości Studentów Serdecznego Palca na polu (1 raz na spotkanie)\n\nNa początku tury losowo nakłada (liczba Tożsamości Studentów Serdecznego Palca na polu) [AttackUp] albo [DefenseUp] na 2 losowe Tożsamości Studentów Serdecznego Palca (maks. 2, 1 raz na spotkanie; najpierw Studenci fowizmu Serdecznego Palca)",
       "kr_sha256": "f74b1a0fc3c8de32aa5249d1d5d758086b941d27c098aea6be6e423b82415e2e",
       "en_sha256": "6cae3bc40c7ec72d72aebac8dd1d18f262a492a43b3934a8e34205c7e07d8d9b",
       "origin": "ai"
@@ -6199,7 +6199,7 @@
       "en_sha256": "c07f9de3fb84ee0712cd212e7e165033ef206851fa0b8d69a72f443749151672"
     },
     "dataList[id=1091521].desc": {
-      "pl": "Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji:\n- Jeżeli liczba Rezonansu Żądzy jest nieparzysta, nakłada o 1 więcej Mocy [Laceration]\n- Jeżeli liczba Rezonansu Żądzy jest parzysta, nakłada o 1 więcej Mocy [Sinking]\n- Jeżeli ta Tożsamość należy do frakcji Ringu, na początku walki zyskuje 1 [AttackUp] albo 1 [DefenseUp]",
+      "pl": "Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji:\n- Jeżeli liczba Rezonansu Żądzy jest nieparzysta, nakłada o 1 więcej Mocy [Laceration]\n- Jeżeli liczba Rezonansu Żądzy jest parzysta, nakłada o 1 więcej Mocy [Sinking]\n- Jeżeli ta Tożsamość należy do frakcji Serdecznego Palca, na początku walki zyskuje 1 [AttackUp] albo 1 [DefenseUp]",
       "kr_sha256": "40930c93f031c2de355f4d381a35af50dab54e49c3cfbec191d787283c1ae35a",
       "en_sha256": "64640ae8674db508f1d205d4f4927e358b2a44ef6ecbe79a4eabb405a83e23c2",
       "origin": "ai"
@@ -6747,7 +6747,7 @@
       "en_sha256": "f1ee1c1dfa809e3dddc0933fa631458f611fc2ba9a96ea1d9fafe506dbd5df92"
     },
     "dataList[id=1101402].desc": {
-      "pl": "Przy uruchomieniu [HeishouCombo], Wataha Heishou: Lord Hongyuan Hong Lu zyskuje poniższy efekt jako [HeishouComboCountHonglu]:\n- Przy nakładaniu Mocy albo Licznika [Burst] Umiejętnością nakłada 1 [Combustion] (3 razy na turę)\n\nNie może zostać Przełamana ani spaść poniżej 1 HP z powodu obrażeń [Combustion].\n\nZyskuje 3 [ChickenStance] w turze, w której Weszła z rezerwy albo Powróciła",
+      "pl": "Przy uruchomieniu [HeishouCombo], Wataha Heishou: Władca Hongyuan Hong Lu zyskuje poniższy efekt jako [HeishouComboCountHonglu]:\n- Przy nakładaniu Mocy albo Licznika [Burst] Umiejętnością nakłada 1 [Combustion] (3 razy na turę)\n\nNie może zostać Przełamana ani spaść poniżej 1 HP z powodu obrażeń [Combustion].\n\nZyskuje 3 [ChickenStance] w turze, w której Weszła z rezerwy albo Powróciła",
       "kr_sha256": "2933e220dcf901da5d71d201fb8b654326ed3261dc98213897f6f36d43873452",
       "en_sha256": "f581d97940ca224e88318d7cf5d0ccc1c6049fa68a2de64b45464e36075e45fe",
       "origin": "ai"
@@ -7591,7 +7591,7 @@
       "en_sha256": "f87f607ad34de5e513370b9494dd841cdf018ce2b1c1c1e227ab41f5edb5efba"
     },
     "dataList[id=1111505].desc": {
-      "pl": "Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pająków Ryōshū zyskuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Otrzymuje -20% obrażeń\n- Przy trafieniu zyskuje 1 [AttackUp] (2 razy na turę)",
+      "pl": "Jeżeli ginie na początku sceny albo podczas spotkania, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:\n- Zyskuje 1 [SojiRyoshuEchoPast]\n- Otrzymuje -20% obrażeń\n- Przy trafieniu zyskuje 1 [AttackUp] (2 razy na turę)",
       "kr_sha256": "862aed56412ce4ed8d1537e3da339ae50c1a9012fd1c18427f0138b77b49b3ce",
       "en_sha256": "a452fff7a9f035399a68ea505c3306df6f3ef585cdbcffbb57faa2ff6934cfcd",
       "origin": "ai"
@@ -7732,7 +7732,7 @@
       "origin": "ai"
     },
     "dataList[id=1111605].desc": {
-      "pl": "Gdy sojusznik Tożsamości Biura Jutrzenka[TabExplain] Rep Gregor używa Umiejętności „Brzask”, stosuje poniższe efekty:\n- [ComboSkill]: Biuro Klin[TabExplain] Rep Outis\n· [WhenUse] Zadaje +30% obrażeń\n· [WhenUse] Sojusznik Tożsamości Biura Klin[TabExplain] Rep Outis zyskuje 1 [ComboWedgeDawn]\n\nNa początku tury zamienia jedną podstawową Umiejętność według stosów [ComboWedgeDawn]\n· Przy 4 [ComboWedgeDawn] zamienia tę Umiejętność w „…Wszystkie jednostki, gotowość do zderzenia.”\n· Przy 5 [ComboWedgeDawn] zamienia tę Umiejętność w „Klin w Ślad za Brzaskiem”\n(najpierw dolna Umiejętność lewego slotu na panelu. Jeżeli jednostka posiada już jedną z tych Umiejętności, nie duplikuje jej; zamiast tego zamienia ją w Umiejętność zgodną z warunkiem stosów [ComboWedgeDawn])",
+      "pl": "Gdy sojusznik Tożsamości Biura Jutrzenka[TabExplain] Szef Gregor używa Umiejętności „Brzask”, stosuje poniższe efekty:\n- [ComboSkill]: Biuro Klin[TabExplain] Szefowa Outis\n· [WhenUse] Zadaje +30% obrażeń\n· [WhenUse] Sojusznik Tożsamości Biura Klin[TabExplain] Szefowa Outis zyskuje 1 [ComboWedgeDawn]\n\nNa początku tury zamienia jedną podstawową Umiejętność według stosów [ComboWedgeDawn]\n· Przy 4 [ComboWedgeDawn] zamienia tę Umiejętność w „…Wszystkie jednostki, gotowość do zderzenia.”\n· Przy 5 [ComboWedgeDawn] zamienia tę Umiejętność w „Klin w Ślad za Brzaskiem”\n(najpierw dolna Umiejętność lewego slotu na panelu. Jeżeli jednostka posiada już jedną z tych Umiejętności, nie duplikuje jej; zamiast tego zamienia ją w Umiejętność zgodną z warunkiem stosów [ComboWedgeDawn])",
       "kr_sha256": "61d704f4b1f2538242da682dc7aa7216f0552d0d51d5cd4078c70e51648059a1",
       "en_sha256": "3ac13a4418baf1e8cb441fa1a902d334e9fedbe9be5d791899cc560be45b29e0",
       "origin": "ai"
@@ -7743,7 +7743,7 @@
       "en_sha256": "6b82dc05e5e9d2d16900e4840c6aa51f34e825fa9a033eb853ef6bb836e69334"
     },
     "dataList[id=1111605].summary": {
-      "pl": "Wzmocnienie Umiejętności „Brzask” Biura Jutrzenka[TabExplain] Rep Gregor",
+      "pl": "Wzmocnienie Umiejętności „Brzask” Biura Jutrzenka[TabExplain] Szef Gregor",
       "kr_sha256": "5c5788b5879b2603aed37f17dd3c2db8cfb3922a3b24f8e29bbd46e87088de24",
       "en_sha256": "6752c9132e0b386c5c71f747520326aa2e4dfe6e5f14b058a759702cd270457c",
       "origin": "ai"
@@ -8307,7 +8307,7 @@
       "en_sha256": "19c8304db593e5dbdeb7af5fe6fa7c1ecf56c5a45d9d25cf7e059df8e9489fd6"
     },
     "dataList[id=1121601].desc": {
-      "pl": "Gdy inne Tożsamości Biura Jutrzenka[TabExplain] spełnią poniższe warunki, Biuro Jutrzenka[TabExplain] Rep Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi\n(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)\n- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit[TabExplain]” i „Rozczłonkowanie w samo południe[TabExplain]” Biura Jutrzenka[TabExplain] Fikser Faust albo „Stygmatyzacja” i „Płonący[TabExplain] Cios” Biura Jutrzenka[TabExplain] Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli Biuro Jutrzenka[TabExplain] Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka[TabExplain] Rep Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Combustion] wskazanego wroga (maks. 10, maks. 20 na turę)\n- Traktowane jako uruchomienie [Combustion]",
+      "pl": "Gdy inne Tożsamości Biura Jutrzenka[TabExplain] spełnią poniższe warunki, Biuro Jutrzenka[TabExplain] Szef Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi\n(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)\n- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit[TabExplain]” i „Rozczłonkowanie w samo południe[TabExplain]” Biura Jutrzenka[TabExplain] Fikser Faust albo „Stygmatyzacja” i „Płonący[TabExplain] Cios” Biura Jutrzenka[TabExplain] Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli Biuro Jutrzenka[TabExplain] Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka[TabExplain] Szef Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Combustion] wskazanego wroga (maks. 10, maks. 20 na turę)\n- Traktowane jako uruchomienie [Combustion]",
       "kr_sha256": "2db2dbad35297ef3f3fc6ce1b8f565f262214e303580d009cf5c3dd458ec37b0",
       "en_sha256": "2dcad2e95e988081375fdb5242aff47b9befc186345f70f1f474a30d8d4cf6c4",
       "origin": "ai"
@@ -8341,7 +8341,7 @@
       "en_sha256": "7e50f4d19aa899e994e9cbea4c72822271b8227e35e01dbf8dd6b859aedf8efb"
     },
     "dataList[id=1121603].desc": {
-      "pl": "Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości sojuszników z Biura Jutrzenka[TabExplain] (włącznie z tą jednostką), nakłada stosy [DawnTeam] na wszystkie Tożsamości Biura Jutrzenka[TabExplain] równy ich liczbie na polu\n\nJeżeli Biuro Jutrzenka[TabExplain] Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:\n- Biuro Jutrzenka[TabExplain] Fikser Sinclair zyskuje [DawnGregor]\n- Na początku tury, jeżeli Biuro Jutrzenka[TabExplain] Rep Gregor jest pokonane, zamienia [DawnGregor] Biura Jutrzenka[TabExplain] Fikser Sinclair w [DawnGregorDying]\n- Na początku tury, jeżeli HP Biura Jutrzenka[TabExplain] Fikser Sinclair jest poniżej 50%, nakłada na niego [RunSinclair] (1 raz na spotkanie)",
+      "pl": "Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości sojuszników z Biura Jutrzenka[TabExplain] (włącznie z tą jednostką), nakłada stosy [DawnTeam] na wszystkie Tożsamości Biura Jutrzenka[TabExplain] równy ich liczbie na polu\n\nJeżeli Biuro Jutrzenka[TabExplain] Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:\n- Biuro Jutrzenka[TabExplain] Fikser Sinclair zyskuje [DawnGregor]\n- Na początku tury, jeżeli Biuro Jutrzenka[TabExplain] Szef Gregor jest pokonane, zamienia [DawnGregor] Biura Jutrzenka[TabExplain] Fikser Sinclair w [DawnGregorDying]\n- Na początku tury, jeżeli HP Biura Jutrzenka[TabExplain] Fikser Sinclair jest poniżej 50%, nakłada na niego [RunSinclair] (1 raz na spotkanie)",
       "kr_sha256": "25a356dad13c4d63aa3b81272c3b5af073beb256a07148fc258ac6200bbf3733",
       "en_sha256": "bfc4e6ee8dd00644c3cc5d2f09391f2866953f6da9929d944126142c5422aef7",
       "origin": "ai"
@@ -8352,7 +8352,7 @@
       "en_sha256": "a91eb4b0f9898e739db1453e70a833cef94df8c299c897f8c8a0784ae8229fbe"
     },
     "dataList[id=1121611].desc": {
-      "pl": "Posiadając [DawnLight], przy trafieniu podstawową Umiejętnością ataku zyskuje 2 stosy [StigmaWorkshopHandStep1]\n\nGdy inne Tożsamości Biura Jutrzenka[TabExplain] spełnią poniższe warunki, Biuro Jutrzenka[TabExplain] Rep Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi\n(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)\n- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit[TabExplain]” i „Rozczłonkowanie w samo południe[TabExplain]” Biura Jutrzenka[TabExplain] Fikser Faust albo „Stygmatyzacja” i „Płonący[TabExplain] Cios” Biura Jutrzenka[TabExplain] Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli Biuro Jutrzenka[TabExplain] Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka[TabExplain] Rep Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Combustion] wskazanego wroga (maks. 10, maks. 20 na turę)\n- Traktowane jako uruchomienie [Combustion]",
+      "pl": "Posiadając [DawnLight], przy trafieniu podstawową Umiejętnością ataku zyskuje 2 stosy [StigmaWorkshopHandStep1]\n\nGdy inne Tożsamości Biura Jutrzenka[TabExplain] spełnią poniższe warunki, Biuro Jutrzenka[TabExplain] Szef Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)\n- Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi\n(nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)\n- Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit[TabExplain]” i „Rozczłonkowanie w samo południe[TabExplain]” Biura Jutrzenka[TabExplain] Fikser Faust albo „Stygmatyzacja” i „Płonący[TabExplain] Cios” Biura Jutrzenka[TabExplain] Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)\n\nJeżeli Biuro Jutrzenka[TabExplain] Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka[TabExplain] Szef Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Combustion] wskazanego wroga (maks. 10, maks. 20 na turę)\n- Traktowane jako uruchomienie [Combustion]",
       "kr_sha256": "721439d2c4188f32ee389902149b38b78c13105a5646eb62ae21acd8ef0f9a07",
       "en_sha256": "f2f1f9ce87bc4083fcc9926ad26cf6173857384b851c78b178e14ba7cedcb981",
       "origin": "ai"

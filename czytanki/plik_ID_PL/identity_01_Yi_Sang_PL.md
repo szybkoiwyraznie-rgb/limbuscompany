@@ -511,7 +511,7 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Biuro Trzonowca                                                       |
+| Przynależność             | Biuro Trzonowiec                                                      |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230920                                                              |
 

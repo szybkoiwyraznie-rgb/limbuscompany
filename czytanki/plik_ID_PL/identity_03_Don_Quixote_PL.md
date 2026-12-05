@@ -1449,7 +1449,7 @@ Podczas używania „Wariantowego Sancho Twardokrwistego Stylu 6 - Bicz” HP ni
 
 Na początku tury, przy 15+ [Twarda krew], jeżeli każdy z poniższych jest pokonany albo uczestniczy w walce, umiejętność w skrajnie lewym slocie tej jednostki zostaje wzmocniona.  
 - Ksiądz La Manchaland Gregor: wzmacnia Umiejętność 1  
-- Fryzjer La Manchaland Outis: wzmacnia Umiejętność 2  
+- Balwierz La Manchaland Outis: wzmacnia Umiejętność 2  
 - Ta jednostka: wzmacnia Umiejętność 3  
 - Księżniczka La Manchaland Rodion: wzmacnia Umiejętność obrony  
   
@@ -1480,7 +1480,7 @@ Podczas używania „Wariantowego Sancho Twardokrwistego Stylu 6 - Bicz” HP ni
 
 Na początku tury, przy 15+ [Twarda krew], jeżeli każdy z poniższych jest pokonany albo uczestniczy w walce, umiejętność w skrajnie lewym slocie tej jednostki zostaje wzmocniona.  
 - Ksiądz La Manchaland Gregor: wzmacnia Umiejętność 1  
-- Fryzjer La Manchaland Outis: wzmacnia Umiejętność 2  
+- Balwierz La Manchaland Outis: wzmacnia Umiejętność 2  
 - Ta jednostka: wzmacnia Umiejętność 3  
 - Księżniczka La Manchaland Rodion: wzmacnia Umiejętność obrony  
   

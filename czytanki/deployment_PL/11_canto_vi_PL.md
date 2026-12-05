@@ -457,13 +457,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **…** — po przegranej w Starciu cel otrzymuje 3 obrażeń SP
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 6-17 · Martwe Króliki
+### Etap 6-17 · Dead Rabbits
 
 - **Fala 1:** Zawzięty zbir Dead Rabbits ×3 (poz. 40); Bystry zbir Dead Rabbits ×2 (poz. 40); Zawzięty zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Bystry zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zawzięty zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Bystry zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zawzięty zbir Dead Rabbits ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zawzięty zbir Dead Rabbits, Bystry zbir Dead Rabbits.*
 
-### Etap 6-18 · Martwe Króliki 2
+### Etap 6-18 · Dead Rabbits 2
 
 - **Fala 1:** Zawzięty zbir Dead Rabbits ×2 (poz. 41); Bystry zbir Dead Rabbits ×3 (poz. 41); Zawzięty zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zawzięty zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Zawzięty zbir Dead Rabbits ×1 (poz. 41) (wsparcie); Bystry zbir Dead Rabbits ×1 (poz. 41) (wsparcie)
 

@@ -665,7 +665,7 @@ But I guess I wasn't in the mood.
 Ishmael swung her mace, shattering a nearby table to pieces...
 And that was more than enough for the clubbers to realize the seriousness of the situation. They quickly ran to the exit and vacated the club.
 
-### Etap 5-9 · Pierwsza Oficer
+### Etap 5-9 · Zastępca kapitana
 
 *Miejsce: Portowiec Marlin U Corp.*
 
@@ -691,11 +691,11 @@ And that was more than enough for the clubbers to realize the seriousness of the
 **Sinclair:** I don't want to get complimented for doing something like this...
 **Sinclair:** I just... I just think we have to get to the hostage as soon as possible.
 
-### Etap 5-10 · Pierwsza Oficer 2
+### Etap 5-10 · Zastępca kapitana 2
 
 *Miejsce: Portowiec Marlin U Corp.*
 
-> Dzięki Sinclairowi odnaleźliśmy właściwe drzwi. Czekająca w środku kobieta przedstawiła się jako pierwsza oficer Piratów Podwójnego Haka…
+> Dzięki Sinclairowi odnaleźliśmy właściwe drzwi. Czekająca w środku kobieta przedstawiła się jako zastępca kapitana Piratów Dwóch Haków…
 
 *— Przed walką —*
 
@@ -816,7 +816,7 @@ Heathcliff shook his head and walked away.
 
 *Miejsce: Portowiec Marlin U Corp.*
 
-> Smee, pierwsza oficer Piratów Podwójnego Haka, zdradziła nam miejsce przetrzymywania kierownika zespołu LCCB. Ishmael chciała wybić piratów co do nogi, lecz własnym ciałem zastąpiłem jej drogę. Nie potrafiłem jej tego logicznie wytłumaczyć, ale nie żałuję swojej decyzji.
+> Smee, zastępca kapitana Piratów Dwóch Haków, zdradziła nam miejsce przetrzymywania kierownika zespołu LCCB. Ishmael chciała wybić piratów co do nogi, lecz własnym ciałem zastąpiłem jej drogę. Nie potrafiłem jej tego logicznie wytłumaczyć, ale nie żałuję swojej decyzji.
 
 *— Przed walką —*
 
@@ -1171,7 +1171,7 @@ I was wondering if all the times I've spent thinking, hoping, and contemplating 
 
 *Miejsce: Autobus-Łódź Mephistopheles*
 
-> Na ogonie siedzieli nam Piraci Podwójnego Haka. Za radą Ishmael postanowiliśmy pierwsi wedrzeć się na ich pokład.
+> Na ogonie siedzieli nam Piraci Dwóch Haków. Za radą Ishmael postanowiliśmy pierwsi wedrzeć się na ich pokład.
 
 *— Po walce —*
 

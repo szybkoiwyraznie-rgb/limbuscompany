@@ -6,85 +6,85 @@
 
 **Clumsy Newcomer** (*Liu Section 6*): Ło?!
 Buchnął szkarłatny płomień.
-Dziecko z mieczem ze strachu klapnęło na tyłek, a dziecko w rękawicach bojowych podało mu rękę.
+Nowicjusz z mieczem ze strachu klapnął na tyłek, a Meursault w rękawicach bojowych podał mu rękę.
 **Clumsy Newcomer:** Panie Meursault…
 **Meursault** (*Liu Section 6*): Jeśli trafić we właściwy punkt we właściwej chwili, sprzęt Liu potrafi skrzesać ogień.
-Tak przemówiło małomówne dziecko, wyciągając ku leżącemu rękawicę, na której dogasał płomień.
+Tak przemówił małomówny Meursault, wyciągając ku leżącemu rękawicę, na której dogasał płomień.
 **Clumsy Newcomer:** …
 **Meursault:** Z drugiej strony, bez właściwej trajektorii i tarcia nic nie zapłonie. Żaden płomień nie wznieca się sam.
 **Clumsy Newcomer:** Eee…
 **Meursault:** Uczono mnie, że tak jest ze wszystkim w Liu. Dlatego to naturalne, że ogień się rozpala, i naturalne, że wciąż jestem w Sekcji 6.
-Dziecko, które zadało pytanie, wciąż przekrzywiało głowę, jakby nadal nic nie rozumiało, a to, które odpowiedziało, patrzyło na nie z bladym uśmiechem.
+Nowicjusz, który zadał pytanie, wciąż przekrzywiał głowę, jakby nadal nic nie rozumiał, a ten, który odpowiedział, patrzył na niego z bladym uśmiechem.
 **Meursault:** Ćwicz pilniej.
-I dziecko odeszło.
+I Meursault odszedł.
 
 ## Agent porządkowy 2. poziomu W Corp.: historia Meursaulta
 
 **Irked Teammate** (*W Corp.*): Popatrz na niego. Zawsze bez słowa robi swoje. Gdyby tak choć w połowie…
-Bierz z niego przykład - pewnie tak chciało dokończyć dziecko, ale zacisnęło usta.
+Bierz z niego przykład - pewnie tak chciał dokończyć kolega z zespołu, ale zacisnął usta.
 I zaczyna mówić o czymś innym.
 **Irked Teammate:** Nie, jednak nie bierz z niego przykładu. Szczerze mówiąc, z nim też nie jest przyjemnie.
 Mniejsza z tym.
-Dziecko, o którym mowa, w milczeniu robi swoje.
-Wysokie dziecko o chłodnym spojrzeniu nie miało niczego w uszach, a jednak było tak obojętne, jakby nikt o nim nie mówił.
+Ten, o którym mowa, w milczeniu robi swoje.
+Wysoki Meursault o chłodnym spojrzeniu nie miał niczego w uszach, a jednak był tak obojętny, jakby nikt o nim nie mówił.
 **Irked Teammate:** …Ej, jak mówią o tobie, to chociaż się odezwij.
-Marudzące dziecko najwyraźniej porządnie to zirytowało. Dopiero wtedy wyrośnięte dziecko spojrzało na nie i otworzyło usta.
+Marudzącego kolegę najwyraźniej porządnie to zirytowało. Dopiero wtedy wyrośnięty Meursault spojrzał na niego i otworzył usta.
 **Meursault** (*W Corp. Cleanup Agent*): Nie odniosłem wrażenia, by ktoś domagał się ode mnie odpowiedzi.
 **Irked Teammate:** No ale trzeba mieć jakieś wyczucie… Jakby cię obgadywali, też byś tak siedział?
 **Meursault:** Dopóki nikt nie robi mi krzywdy.
-Powiedziawszy to, dziecko w milczeniu wróciło do pracy.
-Marudzące dziecko wciąż wbijało w niego lodowate spojrzenie…
-…ale ono do niego nie dociera.
+Powiedziawszy to, Meursault w milczeniu wrócił do pracy.
+Marudzący kolega wciąż wbijał w niego lodowate spojrzenie…
+…ale ono do Meursaulta nie dociera.
 
 ## Wielki Młot N Corp.: historia Meursaulta
 
-Dziecko otaczało wielu ludzi w grubych, ciężkich zbrojach.
+Meursaulta otaczało wielu ludzi w grubych, ciężkich zbrojach.
 Każdy trzymał w jednej ręce gruby gwóźdź, a w drugiej młot tak ogromny, że aż człowiek się zastanawiał, czy da się go utrzymać jedną dłonią.
 **Faithful Inquisitor** (*N Corp. Mittelhammer*): O Wielki Młocie.
-Jeden z nich wystąpił naprzód i zwrócił się do dziecka.
+Jeden z nich wystąpił naprzód i zwrócił się do Meursaulta.
 **Faithful Inquisitor:** W tym rejonie nie widać już cienia herezji.
 **Meursault** (*N Corp. Großhammer*): …
-Dziecko, które nazwano Wielkim Młotem, cicho wypuściło powietrze. W tym oddechu było jakieś drżenie.
+Meursault, którego nazwano Wielkim Młotem, cicho wypuścił powietrze. W tym oddechu było jakieś drżenie.
 **Meursault:** Wolno wam już wracać.
-Głos dziecka zawsze brzmi nisko i wyniośle.
-A gdy odbił się od maski, którą zawsze nosiło na twarzy, rozbrzmiewał jeszcze bardziej świątobliwie.
+Jego głos zawsze brzmi nisko i wyniośle.
+A gdy odbił się od maski, którą zawsze nosił na twarzy, rozbrzmiewał jeszcze bardziej świątobliwie.
 **Faithful Inquisitor:** A Wielki Młot…
 **Meursault:** Ja mam obowiązek sprawdzić wszystko do końca. Tak rozkazała Dzierżąca.
 **Faithful Inquisitor:** Jeśli tak życzy sobie Dzierżąca.
 Brzęk, brzęk.
-Pozostali odeszli i na korytarzu, który zmienił się w grządkę trupów, zostało tylko dziecko.
+Pozostali odeszli i na korytarzu, który zmienił się w grządkę trupów, został tylko Meursault.
 **Meursault:** Uff…
-Dziecko z grzechotem zdejmuje maskę.
-Wtedy ukazało się to, co dotąd skrywało.
+Meursault z grzechotem zdejmuje maskę.
+Wtedy ukazało się to, co dotąd skrywał.
 Niewielkie urządzenie zakrywające usta i zielone rurki, groteskowo powbijane tu i ówdzie w skórę.
 No tak, to chyba sprzęt z K Corp.
 **Meursault:** Wiara… się wyczerpuje.
-Głos dziecka drży teraz znacznie mocniej. Ale nie ze strachu ani z przerażenia.
+Jego głos drży teraz znacznie mocniej. Ale nie ze strachu ani z przerażenia.
 To raczej wzbieranie, jakby coś uwięzionego szamotało się, chcąc wydostać się na powierzchnię.
 **Meursault:** Ugh!
 Szybko jednak drżenie ustaje.
-Pewnie dlatego, że dziecko pomajstrowało przy urządzeniu na ustach. Płyn z rurek w jednej chwili został wessany.
+Pewnie dlatego, że Meursault pomajstrował przy urządzeniu na ustach. Płyn z rurek w jednej chwili został wessany.
 **Meursault:** Jestem… czystością…
 Brzęk, brzęk.
 **Meursault:** Młotem… wiernym… Dzierżącej…
-Dziecko znów założyło maskę.
-I mamrocząc tak, odeszło gdzieś przed siebie.
+Meursault znów założył maskę.
+I mamrocząc tak, odszedł gdzieś przed siebie.
 
-## Fikser Warsztatu Różanego Klucza: historia Meursaulta — Fikser Warsztatu Różany Klucz
+## Fikser Warsztatu Różany Klucz: historia Meursaulta
 
 **Angry Employee** (*Warsztat Różany Klucz*): …Ej! Ta sprawa wciąż nieskończona?!
 **Meursault** (*Warsztat Różany Klucz*): W toku. Zakończenie planowane za około 3 godziny.
 **Mooching Employee** (*Warsztat Różany Klucz*): Słuchaj… Zrobisz dla mnie jeszcze jedną rzecz? Ha, ha, postawię ci coś do picia.
 **Meursault:** Proszę położyć na trzecim od prawej stosie dokumentów.
 W tym biurze Fikserów zawsze jest chyba gwarno.
-A już szczególnie przy biurku dziecka.
+A już szczególnie przy biurku Meursaulta.
 …Jak się zastanowić, to i większość stukotu klawiatur, który wypełnia biuro, dobiega chyba właśnie stąd.
 **Meursault:** Dzień dobry, biuro Warsztatu Różany Klucz, Meursault. Dzwonię z pewnym zapytaniem…
-Dziecko trzyma słuchawkę przy uchu, a mimo to nie zwalnia tempa pisania.
+Meursault trzyma słuchawkę przy uchu, a mimo to nie zwalnia tempa pisania.
 **Meursault:** Tak. Jak zwykle chcielibyśmy oddać do oceny Stowarzyszenia Tres nowe narzędzie wyprodukowane przez nasz Warsztat…
 A przy tym co jakiś czas nie zapomina nakreślić czegoś piórem na kartce leżącej z boku.
 Szanowne Stowarzyszenie Tres. 1. Życzymy Państwu nieustającej pomyślności.
-Dziecko z pewnością załatwia procedury potrzebne do sprzedaży sprzętu, który opracowało biuro Warsztatu.
+Meursault z pewnością załatwia procedury potrzebne do sprzedaży sprzętu, który opracowało biuro Warsztatu.
 Stowarzyszenie Tres… zwane też Stowarzyszeniem Warsztatów, ocenia działanie wszystkich wyrobów warsztatowych w Mieście.
 No, maszynek sklejanych w domu do szuflady nie sprawdzają… ale żeby coś sprzedawać, trzeba przejść ocenę i rejestrację.
 Bo nieautoryzowany obrót… to Tabu.
@@ -94,24 +94,24 @@ Bo nieautoryzowany obrót… to Tabu.
 **Meursault:** Do dodatkowego zatwierdzenia trzeba jeszcze wypełnić pisemnie dokumenty. Z wierzchu drugiego stosu…
 **Imploring Employee:** A ha ha… Przecież już ustaliliśmy, że takie rzeczy też możesz załatwiać według własnego uznania, no nie?
 **Meursault:** …Rozumiem.
-Dziecko nigdy nie odmawiało, gdy ktoś o coś prosił.
-Ściślej mówiąc, nie miało powodu odmawiać.
-Bo to ono było w tym biurze najbardziej kompetentne i ono pracowało najszybciej.
-Dziecko też o tym wiedziało…
+Meursault nigdy nie odmawiał, gdy ktoś o coś prosił.
+Ściślej mówiąc, nie miał powodu odmawiać.
+Bo to on był w tym biurze najbardziej kompetentny i on pracował najszybciej.
+Meursault też o tym wiedział…
 …dlatego zakorzeniło się w nim przekonanie, że to zupełnie oczywiste, że bierze całą pracę na siebie.
 **Meursault:** Hm!
-Choć więcej pracowało za biurkiem niż w terenie, nawet w terenie dziecko radziło sobie lepiej niż ktokolwiek,
-…i od kilku tygodni nawet nie myślało o powrocie do domu. Krążyło tylko między biurem a miejscem zleceń.
+Choć więcej pracował za biurkiem niż w terenie, nawet w terenie radził sobie lepiej niż ktokolwiek,
+…i od kilku tygodni nawet nie myślał o powrocie do domu. Krążył tylko między biurem a miejscem zleceń.
 **Meursault:** …Męczące.
-Dziecko przyłożyło palce do nasady nosa i westchnęło cicho.
+Meursault przyłożył palce do nasady nosa i westchnął cicho.
 Na monitorze widniał napis: \<Podany adres e-mail nie istnieje.>
 No tak, nie wszędzie w Mieście sięga sieć. Pewnie są i kontrahenci, z którymi da się porozumieć tylko na piśmie.
 **Meursault:** Trzeba… napisać jeszcze raz. Przewidywany czas ukończenia wydłużył się tym samym o 2 godziny 17 minut.
-Mrucząc pod nosem, dziecko sięgnęło po pióro.
+Mrucząc pod nosem, Meursault sięgnął po pióro.
 Fikser warsztatowy to zasadniczo… ktoś, kto jak kowal ma do czynienia raczej z młotem niż z piórem, raczej z blachą niż z papierem.
-Ale u tego jednego dziecka wygląda to zupełnie jak praca urzędnika zawalonego zaległą… papierkową robotą.
+Ale u Meursaulta wygląda to zupełnie jak praca urzędnika zawalonego zaległą… papierkową robotą.
 **Meursault:** …Tak, słucham. Biuro Warsztatu Różany Klucz, Meursault. Proszę mówić.
-A jednak, kto wie, może cały ten Warsztat w ogóle się kręci tylko dlatego, że dziecko bierze na siebie całą papierkową robotę.
+A jednak, kto wie, może cały ten Warsztat w ogóle się kręci tylko dlatego, że Meursault bierze na siebie całą papierkową robotę.
 
 ## Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta
 
@@ -138,7 +138,7 @@ Kto w walce nie osiągnie zakładanych wyników, trafia z powrotem do Wylęgarni
 Pewnie z tego samego powodu, w przeciwieństwie do towarzyszy, którzy idą naprzód z ciężką bronią, wciąż używam tego utwardzonego ostrza nadgarstkowego.
 Bo… to dzięki niemu przeżyłem.
 
-## Młodszy Brat Środkowego: historia Meursaulta — Młodszy Brat Środkowego Palca
+## Młodszy Brat Środkowego Palca: historia Meursaulta
 
 **Meursault** (*The Middle*): It has been carried out.
 **???:** ...... Gah!
@@ -286,7 +286,7 @@ The child left the Right State Councilor's echoing bellows behind and resolutely
 His persecuted fellows who were barely maintaining their status as feathers at S Corp.
 Those who wielded their blades under the banner of the Blade Lineage. He would one day return to this place with them by his side.
 
-## Szef Martwych Królików: historia Meursaulta — Szef Dead Rabbits
+## Szef Dead Rabbits: historia Meursaulta
 
 Starting the journal entry for today.
 It continues to rain in this alleyway. The rainfall has been continuing for precisely 135 hours.
@@ -803,11 +803,11 @@ If only the instruction manual specified that such a moment of passion could be 
 | 10502 | Południowa Sekcja 6 Stowarzyszenia Liu: historia Meursaulta | PL |
 | 10503 | Agent porządkowy 2. poziomu W Corp.: historia Meursaulta | PL |
 | 10504 | Wielki Młot N Corp.: historia Meursaulta | PL |
-| 10505 | Fikser Warsztatu Różanego Klucza: historia Meursaulta | PL |
+| 10505 | Fikser Warsztatu Różany Klucz: historia Meursaulta | PL |
 | 10506 | Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta | PL |
-| 10507 | Młodszy Brat Środkowego: historia Meursaulta | EN (fallback) |
+| 10507 | Młodszy Brat Środkowego Palca: historia Meursaulta | EN (fallback) |
 | 10508 | Przywódca Rodu Ostrza: historia Meursaulta | EN (fallback) |
-| 10509 | Szef Martwych Królików: historia Meursaulta | EN (fallback) |
+| 10509 | Szef Dead Rabbits: historia Meursaulta | EN (fallback) |
 | 10510 | P10510 | EN (fallback) |
 | 10511 | P10511 | EN (fallback) |
 | 10512 | P10512 | EN (fallback) |

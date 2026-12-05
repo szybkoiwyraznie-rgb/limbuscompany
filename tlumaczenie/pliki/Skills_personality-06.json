@@ -3076,7 +3076,7 @@
       "origin": "ai"
     },
     "dataList[id=1061406].levelList[level=3].desc": {
-      "pl": "[WhenUse] Zadaje +30% obrażeń za każdego nadmiarowego celu ataku poza Wagą ataku tej Umiejętności (w walkach skupionych sądzi się w Partach)\n- Przy ataku na jednego celu zadaje dodatkowo +100% obrażeń\n[WhenUse] Przy 10+ Licznika [ChargeBodyArt] zużywa do 20 Licznika [ChargeBodyArt], aby stosować poniższe efekty:\n- Moc Końcowa +2\n- Zadaje +1% obrażeń za każde zużyte 1 Licznika [ChargeBodyArt]\n- Przy 3+/5+ [ChargeBodyArt] Waga ataku +1/+2\n[EndSkill] Odzyskuje 10 Poczytalności dla Tożsamości frakcji Ringu i nakłada na nich [MelodyBodyArt]",
+      "pl": "[WhenUse] Zadaje +30% obrażeń za każdego nadmiarowego celu ataku poza Wagą ataku tej Umiejętności (w walkach skupionych sądzi się w Partach)\n- Przy ataku na jednego celu zadaje dodatkowo +100% obrażeń\n[WhenUse] Przy 10+ Licznika [ChargeBodyArt] zużywa do 20 Licznika [ChargeBodyArt], aby stosować poniższe efekty:\n- Moc Końcowa +2\n- Zadaje +1% obrażeń za każde zużyte 1 Licznika [ChargeBodyArt]\n- Przy 3+/5+ [ChargeBodyArt] Waga ataku +1/+2\n[EndSkill] Odzyskuje 10 Poczytalności dla Tożsamości frakcji Serdecznego Palca i nakłada na nich [MelodyBodyArt]",
       "kr_sha256": "fe7788c35d45b4673c2590e29dd95a0d6e7b934c9a18b56dc145ee4ef03f7454",
       "en_sha256": "ea763cde8ef50ff51ec71eeb80b0e24193612a72f4a7e5f7bf6440adba518684",
       "origin": "ai"
@@ -3171,7 +3171,7 @@
       "origin": "ai"
     },
     "dataList[id=1061406].levelList[level=4].desc": {
-      "pl": "[WhenUse] Zadaje +30% obrażeń za każdego nadmiarowego celu ataku poza Wagą ataku tej Umiejętności (w walkach skupionych sądzi się w Partach)\n- Przy ataku na jednego celu zadaje dodatkowo +100% obrażeń\n[WhenUse] Przy 10+ Licznika [ChargeBodyArt] zużywa do 20 Licznika [ChargeBodyArt], aby stosować poniższe efekty:\n- Moc Końcowa +2\n- Zadaje +1% obrażeń za każde zużyte 1 Licznika [ChargeBodyArt]\n- Przy 3+/5+ [ChargeBodyArt] Waga ataku +1/+2\n[EndSkill] Odzyskuje 10 Poczytalności dla Tożsamości frakcji Ringu i nakłada na nich [MelodyBodyArt]",
+      "pl": "[WhenUse] Zadaje +30% obrażeń za każdego nadmiarowego celu ataku poza Wagą ataku tej Umiejętności (w walkach skupionych sądzi się w Partach)\n- Przy ataku na jednego celu zadaje dodatkowo +100% obrażeń\n[WhenUse] Przy 10+ Licznika [ChargeBodyArt] zużywa do 20 Licznika [ChargeBodyArt], aby stosować poniższe efekty:\n- Moc Końcowa +2\n- Zadaje +1% obrażeń za każde zużyte 1 Licznika [ChargeBodyArt]\n- Przy 3+/5+ [ChargeBodyArt] Waga ataku +1/+2\n[EndSkill] Odzyskuje 10 Poczytalności dla Tożsamości frakcji Serdecznego Palca i nakłada na nich [MelodyBodyArt]",
       "kr_sha256": "fe7788c35d45b4673c2590e29dd95a0d6e7b934c9a18b56dc145ee4ef03f7454",
       "en_sha256": "ea763cde8ef50ff51ec71eeb80b0e24193612a72f4a7e5f7bf6440adba518684",
       "origin": "ai"

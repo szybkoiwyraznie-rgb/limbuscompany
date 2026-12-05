@@ -3744,13 +3744,13 @@
       "origin": "ai"
     },
     "dataList[id=1111603].levelList[level=3].coinlist[#0].coindescs[#7].desc": {
-      "pl": "[ComboSkill]: Biuro Jutrzenka[TabExplain] Rep Gregor\n- Zadaje +30% obrażeń\n- [OnSucceedAttack] Zwiększa Licznik [Vibration] o 2",
+      "pl": "[ComboSkill]: Biuro Jutrzenka[TabExplain] Szef Gregor\n- Zadaje +30% obrażeń\n- [OnSucceedAttack] Zwiększa Licznik [Vibration] o 2",
       "kr_sha256": "b3579c6eb349bd561c8682188e24aa0ceb38dcfa84815817162d300318a50d8b",
       "en_sha256": "55167e7ec408a9776f7ee2e210afc503471cbd67ed4d6ede54c7401f219ab717",
       "origin": "ai"
     },
     "dataList[id=1111603].levelList[level=3].desc": {
-      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] własnej i Mocy [Vibration] celu) (maks. 3)\n[WhenUse] Zyskuje 2 [Breath]\n[WhenUse] Zyskuje +3 Licznika [Breath]\n\n[ComboSkill]: Biuro Jutrzenka[TabExplain] Rep Gregor\n- [WhenUse] Zyskuje 1 [ComboWedgeDawn] (1 raz na Umiejętność)",
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] własnej i Mocy [Vibration] celu) (maks. 3)\n[WhenUse] Zyskuje 2 [Breath]\n[WhenUse] Zyskuje +3 Licznika [Breath]\n\n[ComboSkill]: Biuro Jutrzenka[TabExplain] Szef Gregor\n- [WhenUse] Zyskuje 1 [ComboWedgeDawn] (1 raz na Umiejętność)",
       "kr_sha256": "a396aff142de70ba0b257f5220a95f095d270c1bd8cd891172c7b38ff25d4cd4",
       "en_sha256": "12fbb2370605a71deab1c24ff1ab068b267336df2c281dbc773f9bdf69bd47dc",
       "origin": "ai"
@@ -3809,13 +3809,13 @@
       "origin": "ai"
     },
     "dataList[id=1111603].levelList[level=4].coinlist[#0].coindescs[#8].desc": {
-      "pl": "[ComboSkill]: Biuro Jutrzenka[TabExplain] Rep Gregor\n- Zadaje +30% obrażeń\n- [OnSucceedAttack] Zwiększa Licznik [Vibration] o 2<style=\"highlight\"></style>",
+      "pl": "[ComboSkill]: Biuro Jutrzenka[TabExplain] Szef Gregor\n- Zadaje +30% obrażeń\n- [OnSucceedAttack] Zwiększa Licznik [Vibration] o 2<style=\"highlight\"></style>",
       "kr_sha256": "c75382e6c974cee1e3b3aa5daf236f3f35061ad25a8324a98ec6f84abc86e635",
       "en_sha256": "905c785515405dc4c96a6b76d0180da97eae3a6f0938f3638c6d34bc52dbe07d",
       "origin": "ai"
     },
     "dataList[id=1111603].levelList[level=4].desc": {
-      "pl": "<style=\"highlight\">[WhenUse] Zadaje +(Moc [Vibration] celu x Licznik [Vibration] celu)% obrażeń (maks. 100%)</style>\n<style=\"highlight\">[WhenUse] Zadaje +(Moc [Breath] własna x Licznik [Breath])% obrażeń krytycznych (maks. 100%)</style>\n[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] własnej i Mocy [Vibration] celu) (maks. <style=\"highlight\">5</style>)\n<style=\"highlight\">[WhenUse] Przy 3 stosach [WedgeOffice] Moc Starcia +6</style>\n[WhenUse] Zyskuje 2 [Breath]\n[WhenUse] Zyskuje +3 Licznika [Breath]\n\n[ComboSkill]: Biuro Jutrzenka[TabExplain] Rep Gregor\n- [WhenUse] Zyskuje 1 [ComboWedgeDawn] (1 raz na Umiejętność)",
+      "pl": "<style=\"highlight\">[WhenUse] Zadaje +(Moc [Vibration] celu x Licznik [Vibration] celu)% obrażeń (maks. 100%)</style>\n<style=\"highlight\">[WhenUse] Zadaje +(Moc [Breath] własna x Licznik [Breath])% obrażeń krytycznych (maks. 100%)</style>\n[WhenUse] Moc Końcowa +1 za każde 4 (suma Mocy [Breath] własnej i Mocy [Vibration] celu) (maks. <style=\"highlight\">5</style>)\n<style=\"highlight\">[WhenUse] Przy 3 stosach [WedgeOffice] Moc Starcia +6</style>\n[WhenUse] Zyskuje 2 [Breath]\n[WhenUse] Zyskuje +3 Licznika [Breath]\n\n[ComboSkill]: Biuro Jutrzenka[TabExplain] Szef Gregor\n- [WhenUse] Zyskuje 1 [ComboWedgeDawn] (1 raz na Umiejętność)",
       "kr_sha256": "9e7be26f10add141c8454facf0f61d09f57402190e6c4eb64ed4f9b6fb8ab9a7",
       "en_sha256": "b368af9185ace41e451ea95ca65d232afeacb420666191ce7eb2c88fd93b433e",
       "origin": "ai"
@@ -3967,7 +3967,7 @@
       "origin": "ai"
     },
     "dataList[id=1111606].levelList[level=3].coinlist[#2].coindescs[#3].desc": {
-      "pl": "[ComboSkill]: Biuro Jutrzenka[TabExplain] Rep Gregor\n- Zadaje +20% obrażeń\n- [OnSucceedAttack] Nakłada 2 [Combustion]\n- [OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1\n- [OnSucceedAttack] Uruchamia [Combustion] celu. Cel traci 1 Licznika [Combustion]",
+      "pl": "[ComboSkill]: Biuro Jutrzenka[TabExplain] Szef Gregor\n- Zadaje +20% obrażeń\n- [OnSucceedAttack] Nakłada 2 [Combustion]\n- [OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1\n- [OnSucceedAttack] Uruchamia [Combustion] celu. Cel traci 1 Licznika [Combustion]",
       "kr_sha256": "88bca38e4b8a1e0039538216d4772ce8c4e937388057e99f2b622436b5e55743",
       "en_sha256": "c64709985bf794cb0814d96c98a07a5c56fd5fd7a105d00e275ce4135c7d13ce",
       "origin": "ai"
@@ -4049,7 +4049,7 @@
       "origin": "ai"
     },
     "dataList[id=1111608].levelList[level=3].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[ComboSkill]: Biuro Jutrzenka[TabExplain] Rep Gregor\n- Zadaje +20% obrażeń\n- [OnSucceedAttack] Nakłada 2 [Combustion]\n- [OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1\n- [OnSucceedAttack] Uruchamia [Combustion] celu. Cel traci 1 Licznika [Combustion]",
+      "pl": "[ComboSkill]: Biuro Jutrzenka[TabExplain] Szef Gregor\n- Zadaje +20% obrażeń\n- [OnSucceedAttack] Nakłada 2 [Combustion]\n- [OnSucceedAttack] Wywołuje [VibrationExplosion]. Zmniejsza Licznik [Vibration] celu o 1\n- [OnSucceedAttack] Uruchamia [Combustion] celu. Cel traci 1 Licznika [Combustion]",
       "kr_sha256": "88bca38e4b8a1e0039538216d4772ce8c4e937388057e99f2b622436b5e55743",
       "en_sha256": "c64709985bf794cb0814d96c98a07a5c56fd5fd7a105d00e275ce4135c7d13ce",
       "origin": "ai"

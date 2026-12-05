@@ -75,6 +75,15 @@
    "opis": "Zwrotka Tłumacza 7 (E-112; zbiorcza, z treścią LC_PL1–6: te same 88 plików co LC_PL6, 20 z nich uzupełnionych — historie Tożsamości 1, 2, 4, 6–12 i karty Tożsamości a tych Grzeszników; 864 nowe przekłady, 0 zmian w dotychczasowym przekładzie)."
   },
   {
+   "id": "LC_PL7.1",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL7.1"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Zwrotka Tłumacza 7.1 (E-113; korekta LC_PL7 z Dysku, LC_PL7.1.zip MD5 a76aa640…8308): w repozytorium tylko 12 zmienionych plików — sceny identity-01…12 (historie Tożsamości). 443 poprawione linie PL, głównie „dziecko” (아이) zastąpione imieniem lub zaimkiem Grzesznika z właściwym rodzajem; pozostałe 76 plików identyczne z LC_PL7."
+  },
+  {
    "id": "R01",
    "pochodzenie": "ai",
    "sciezki": [
@@ -256,6 +265,14 @@
     "zwrotki/ai/B04_aktualizacja_27030324"
    ],
    "opis": "Aktualizacja gry do buildu Steam 27030324 (E-111): przekład AI (z KR, wg kanonu Tłumacza i SŁOWNIKA) nowych i zmienionych tekstów bez wpisu w magazynie — Konstrukcja Schematów (LimtochessUI, SchemaCraftChoice: zakończenie z Le Rouge), boss Dyrektorka Marki Le Rouge (Enemies/Passives/Skills/Bufs/BattleKeywords -schema), MainUIText, SelectDUI, UiSkin, MirrorDungeonRentalName, Passives_Abnormality_Refraction6 955301, Passives 600201/600508 (nowy próg Poczytalności -15). BattleSpeechBubbleDlg battle_s3_10910_1_1-02 (nowy identyfikator zamiast -01) z brzmieniem Tłumacza. Eksport tools/export_zwrotka_ai.py --tryb puste zawężony do adresów zmienionych w 27030324. Wpisy origin: ai; Tłumacz dostaje te same pozycje w pakiecie przyrostowym."
+  },
+  {
+   "id": "K18",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K18_zgodnosc_z_LC_PL7"
+   ],
+   "opis": "Korekta (E-113): teksty AI ujednolicone z formami Tłumacza po LC_PL7 (polecenie Właściciela 5.12.2026: „tak, ujednolić co trzeba z wersją tłumacza”) — tytuły Tożsamości z Personalities (Tłumacz) i nazwy w tekstach AI: szyk „Południowa/Wschodnia/Zachodnia/Północna Sekcja N Stowarzyszenia X”, Kamerdyner(ka)/Główny kamerdyner → Butler/Chief Butler, Wichrowe Wzgórza → Wuthering Heights, Martwe Króliki → Dead Rabbits, Piraci Podwójnego Haka → Piraci Dwóch Haków, Pierwszy oficer → Zastępca kapitana, Salsu → Zabójca Rodu Ostrza, Rep → Szef/Szefowa, Kapitan → Wicedowódca Klanu Kurokumo, Adept → Przodownik Gałęzi (Wataha Heishou), Biura Kropki/Trzonowca/Ognistej Pięści, Warsztatu Różanego Klucza → nazwy nieodmienne jak u Tłumacza, Diewiat' → Devyat', La Manchalandy → La Manchalandu, Cyruliczka/Kapelan → Balwierz/Proboszcz, „… Serdecznego/Środkowego” → „… Palca”, angielskie resztki Domu Pająków (The Ring Nursefather, Apprentice, Ringu, Fauvist Student of the Ring) → Ojciec / Uczeń / Student … Serdecznego Palca; terminy: 지휘팀 팀장 Kapitan Zespołu Dowodzenia → Szef Zespołu Kontroli, Singularność → Osobliwość, pociąg WARP → Warp, 인격 osobowość → Tożsamość, Ryośu → Ryōshū, Próba Bursztynowego Świtu (여명), Zielony Świt. Interpunkcja i styl bez zmian; formy „Ojciec X” / „Uczeń X” i żeńskie formy tego samego słowa zostają, przy kobiecie forma żeńska słowa Tłumacza (Agentka porządkowa, Szefowa porządkowych, Poborczyni siłowa). 361 adresów w 65 plikach. Tabela paczki_ai/K18_spojnosc_reczne.tsv (ręczna, 113 reguł), tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
   }
  ]
 }

@@ -6,12 +6,12 @@
       "en_sha256": "f9a45f86ab11f4d3dd22f97e55eae58e5449cd665ae1960beb097bed3433e0a1"
     },
     "dataList[id=10].content": {
-      "pl": "Dziecko po prostu pożyczyło E.G.O pozostawione w podziemiach dawnego L Corp. i stoczyło w nim kilka walk. Nic więcej.",
+      "pl": "Sinclair po prostu pożyczył E.G.O pozostawione w podziemiach dawnego L Corp. i stoczył w nim kilka walk. Nic więcej.",
       "kr_sha256": "28451a3cbfba2f096be671d64b7abc4ed1eba71419460d9d3738f16e5015741f",
       "en_sha256": "ae69a1ec1e091eb302b8fae327524b500cb4e70e8bf13653792f25264b23ac26"
     },
     "dataList[id=11].content": {
-      "pl": "Ale wygląda na to, że dziecko zatraciło się w talizmanach i czarach.",
+      "pl": "Ale wygląda na to, że zatracił się w talizmanach i czarach.",
       "kr_sha256": "0c20dcfced8eb09118349dbdb67d3f9103d91be1034531507ebf7c5a2843f6d6",
       "en_sha256": "3623c9d04c1d19af306b0a75011647ccbf7c48cb0c8ad7e8acb4f447f906efd4"
     },
@@ -21,7 +21,7 @@
       "en_sha256": "fcb8cf6c079da8ebaff133b043acfe70d779043c173589f4f3f60d13b376ae6e"
     },
     "dataList[id=13].content": {
-      "pl": "…co jakby samo stało się E.G.O… albo wręcz Anomalią i jak w transie wcielało w czyn jej wolę.",
+      "pl": "…co jakby sam stał się E.G.O… albo wręcz Anomalią i jak w transie wcielał w czyn jej wolę.",
       "kr_sha256": "86887be0b5a1d353945282ab2b5a8d6cf6024be621ad987c20595c112454a770",
       "en_sha256": "3e8165525f5c009fcbd6e007ec3bd715e2f471b3e143c37075e68aef93b54019"
     },
@@ -46,17 +46,17 @@
       "en_sha256": "447282a349ada4030c63f4cb1afaf3543f48854a3b1bc55d3e630a305bd4b7df"
     },
     "dataList[id=18].content": {
-      "pl": "Lepiej by było, żeby ktoś zdjął z dziecka E.G.O, zanim korozja pójdzie dalej, ale skoro wykazuje tak dobrą zgodność i osiąga wyniki, to jego organizacja raczej nie pospieszy się z tym.",
+      "pl": "Lepiej by było, żeby ktoś zdjął z niego E.G.O, zanim korozja pójdzie dalej, ale skoro wykazuje tak dobrą zgodność i osiąga wyniki, to jego organizacja raczej nie pospieszy się z tym.",
       "kr_sha256": "e98dab62f26fc80686deec8b976f8314ba5a7b9ceb9b87b3390be10f3024577b",
       "en_sha256": "781559dc87c3217f2df6315ff44988c2bd9f83c5bd9d03b930dbb25882c5684a"
     },
     "dataList[id=1].content": {
-      "pl": "Migoczą płomienie świec, a w palcach dziecka chybocze się pędzel umaczany w czerwonej farbie.",
+      "pl": "Migoczą płomienie świec, a w palcach Sinclaira chybocze się pędzel umaczany w czerwonej farbie.",
       "kr_sha256": "8c4ec6e192eebc7fe01a00aae7102461bb4cea192b4467aa17bd1dea4ffe81d1",
       "en_sha256": "fff33b6bcc55cf23e59ef16402915ab40589c2b41066f5e6cda4d851c584b99e"
     },
     "dataList[id=2].content": {
-      "pl": "Dziecko bez wytchnienia zapisuje talizmany: czerwone znaki na żółtym tle.",
+      "pl": "Sinclair bez wytchnienia zapisuje talizmany: czerwone znaki na żółtym tle.",
       "kr_sha256": "b8780053cfef3b146acf8932f4b5553868dcd904340e91d145d64bb1472f669d",
       "en_sha256": "f1d0d490899ed2e8b68a0c3afa1933734beae1190130c62298858f3b17cad608"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "b92b3e86098994b5c0e7b6f49b8154d9492a216d13832f318bebf27bdbdc2629"
     },
     "dataList[id=4].content": {
-      "pl": "Czy dziecko gdzieś nauczyło się czarów?",
+      "pl": "Czy gdzieś nauczył się czarów?",
       "kr_sha256": "01386b451516e21ba02541df45b53a25400bfd3ce13a6be256e9bd898baeca0e",
       "en_sha256": "176a17dc5ce72eb52e1c6501c486313deaf52b535d4e52e94624c078314d406d"
     },

@@ -43,7 +43,7 @@
       "origin": "ai"
     },
     "dataList[id=17].name": {
-      "pl": "Biuro Trzonowca",
+      "pl": "Biuro Trzonowiec",
       "kr_sha256": "b19ac264bb14704fc198bca2d050e57f47bdb0a9e874a49ba2489f70930a7145",
       "en_sha256": "ce1b77c8deca421b64466666d8a478e846af8a6ab1af640b720f66628741de02",
       "origin": "ai"
@@ -97,7 +97,7 @@
       "origin": "ai"
     },
     "dataList[id=25].name": {
-      "pl": "Biuro Kropki",
+      "pl": "Biuro Kropka",
       "kr_sha256": "5050ca5ee8c12ed176ec53af225a67bb9d19191622b48deedb910818c7190b41",
       "en_sha256": "5df659a8f28cd95ab36cb8a90390b9425db8099fe79b372d132a1b272c2a15eb",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=38].name": {
-      "pl": "System Nagłośnienia Pociągu WARP W Corp.",
+      "pl": "System Nagłośnienia Pociągu Warp W Corp.",
       "kr_sha256": "6abd13550fe75f7d5fd26e44ec12da12f0f8279dc8b77591b069de81635eaa03",
       "en_sha256": "6c229db1cc68e68a453d5f6b6268bb58034442b31332953aab786ebee5a3c719",
       "origin": "ai"

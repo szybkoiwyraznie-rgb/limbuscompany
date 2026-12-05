@@ -7357,7 +7357,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_25_walpu2_04_desc_02].content": {
-      "pl": "Grzesznik wybrany jako nr 1 w ustawieniu drużyny otrzymuje efekt „Kapitana Zespołu Dowodzenia”. W walce Próby Zielonego Świtu zyskuje on dodatkowe sloty akcji, zmienioną pulę umiejętności oraz korzystne wzmocnienia.",
+      "pl": "Grzesznik wybrany jako nr 1 w ustawieniu drużyny otrzymuje efekt „Szefa Zespołu Kontroli”. W walce Próby Zielonego Świtu zyskuje on dodatkowe sloty akcji, zmienioną pulę umiejętności oraz korzystne wzmocnienia.",
       "kr_sha256": "46a2a52aceb819a676ace7acf778e682b23dd42eb5cac1ee43bb3bd99e5408d8",
       "en_sha256": "af670f7864812bd931b81540acc05c2b3858292813c4908792389c3668e6d445",
       "origin": "ai"
@@ -7369,7 +7369,7 @@
       "origin": "ai"
     },
     "dataList[id=tutorial_mainui_25_walpu2_04_title_02].content": {
-      "pl": "Efekty Kapitana Zespołu Dowodzenia",
+      "pl": "Efekty Szefa Zespołu Kontroli",
       "kr_sha256": "4b04eaab079357c3ab9a5522f664c3524155c39181710354ee10b3ddc5d94a07",
       "en_sha256": "c7af52b2e9470b3dd2a7f10ef6bcbfa637f72bd625d1f4f2c79432f1c4002f57",
       "origin": "ai"

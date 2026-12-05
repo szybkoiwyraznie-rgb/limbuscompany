@@ -6,7 +6,7 @@
       "en_sha256": "5b9611f94fd8fe3ef0d6bc2cb48e48804f3f29e2f8c75facced54267d5eeeac8"
     },
     "dataList[id=10].content": {
-      "pl": "Dziecko, które zadało pytanie, wciąż przekrzywiało głowę, jakby nadal nic nie rozumiało, a to, które odpowiedziało, patrzyło na nie z bladym uśmiechem.",
+      "pl": "Nowicjusz, który zadał pytanie, wciąż przekrzywiał głowę, jakby nadal nic nie rozumiał, a ten, który odpowiedział, patrzył na niego z bladym uśmiechem.",
       "kr_sha256": "9d8efe4d03869d9baba692942f3caaf746aa39681583d3b9af4918275368ba88",
       "en_sha256": "577902432999d45f854f800ca6cc251fe40379f47f8a64b5de5254583e4b1cb4"
     },
@@ -16,7 +16,7 @@
       "en_sha256": "2610389c857b02b5c3ae70f8f65ff2c937f4e083376cdd539697e3cb7a328a57"
     },
     "dataList[id=12].content": {
-      "pl": "I dziecko odeszło.",
+      "pl": "I Meursault odszedł.",
       "kr_sha256": "fdce2a7675741c635943b97301fa0b6ce84db3e1ce7a407203e73503d7691626",
       "en_sha256": "9d253436aebfd1cc58b5697415e6955e94317f1919655529a05c45cb2cfb29d7"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "3d16c1c5f2adf30ebbcf8590e87ae9342e33b56c4a3188503196bef0c0eb8d17"
     },
     "dataList[id=2].content": {
-      "pl": "Dziecko z mieczem ze strachu klapnęło na tyłek, a dziecko w rękawicach bojowych podało mu rękę.",
+      "pl": "Nowicjusz z mieczem ze strachu klapnął na tyłek, a Meursault w rękawicach bojowych podał mu rękę.",
       "kr_sha256": "1ec8a22d50d750a12acbca44046c74f783f9c28c50cdbb76ca640aca2b6f65ca",
       "en_sha256": "8dbb609541873f8bf4c10b38fb71d5612e814d22e6ad87025580c902587a9265"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "de1df136f2e58a741b7c4a4f320c30aa31d908b09b9ac034ee63d6ff930276eb"
     },
     "dataList[id=5].content": {
-      "pl": "Tak przemówiło małomówne dziecko, wyciągając ku leżącemu rękawicę, na której dogasał płomień.",
+      "pl": "Tak przemówił małomówny Meursault, wyciągając ku leżącemu rękawicę, na której dogasał płomień.",
       "kr_sha256": "1d973094b13cd298c36747f8d609db2d08ff786a2d6c56dfb5097bee418df606",
       "en_sha256": "c45695e19e518844ad00742f7d02502ccb5bbde0447d31789f73e170b66ce984"
     },

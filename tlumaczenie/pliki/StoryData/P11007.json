@@ -26,7 +26,7 @@
       "en_sha256": "4a9d52cbc4cc19152b53c11224ddcd7f2ba8d151c6ffef5b77591c45b02562d5"
     },
     "dataList[id=14].content": {
-      "pl": "Dym z lutowania był chyba dość gryzący, bo dziecko mocno marszczyło brwi.",
+      "pl": "Dym z lutowania był chyba dość gryzący, bo Sinclair mocno marszczył brwi.",
       "kr_sha256": "d4e34c6efac54acb06d5d5d5947a50c301fc438fdc5d50474d873dc36bfad331",
       "en_sha256": "d284139949e1c410eaa70afa55611dd3add33b81afd810472f55f493717d7fc8"
     },
@@ -41,7 +41,7 @@
       "en_sha256": "4051607dad838f61c0b9647a7cb211a1e153f5852e9403a9ea78e9f052e07919"
     },
     "dataList[id=17].content": {
-      "pl": "Dziecko z całego serca liczyło, że udało mu się przerobić broń jak należy.",
+      "pl": "Sinclair z całego serca liczył, że udało mu się przerobić broń jak należy.",
       "kr_sha256": "28414e93cf1c04b3baf1dc623ac57b3e70a020be72317ee3cfab333611bfd8bf",
       "en_sha256": "ebe00c737e05daf861a062f77c3f56772556b39f6297d9cab62dc2ac80f1ee25"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "e90d78e32f839a78449a0d2538d766be73aa6300fb0f7e7ffeb77d1b10770d18"
     },
     "dataList[id=24].content": {
-      "pl": "Dziecko z rozpaczliwą miną chwyciło pęsetę i zaczęło ostrożnie sprawdzać płytkę obwodu.",
+      "pl": "Sinclair z rozpaczliwą miną chwycił pęsetę i zaczął ostrożnie sprawdzać płytkę obwodu.",
       "kr_sha256": "9ee553418027661492cbdb87256118219e5b69dbc8324efed5850e9e8e22a81e",
       "en_sha256": "78e5266d0bec2fe8b25a4e49ecf184e600d9a39fc9cb1be47114132c59d42163"
     },
@@ -91,22 +91,22 @@
       "en_sha256": "5559a6715dde9d9f23dfbba6d38a212cdc3bc0200e788b855b78d55e58de9a45"
     },
     "dataList[id=26].content": {
-      "pl": "Samo wróciło z ksiąg jako ostatnie i odnaleziono je przed śmiercią głodową tylko dzięki szczęściu.",
+      "pl": "Sam wrócił z ksiąg jako ostatni i odnaleziono go przed śmiercią głodową tylko dzięki szczęściu.",
       "kr_sha256": "52eeccfc8fadfb2033e4ae2da4372ea854045285fef81150762dd447fff88dbe",
       "en_sha256": "d17ba0f80f0068741c04f16902bf720361164a65098584c408b94a0410df9152"
     },
     "dataList[id=27].content": {
-      "pl": "Jakoś tak wyszło, że zaczęło pracować w stoczni, ale umiejętności, które przydawały się w czasach Fiksera, nie były tu specjalnie potrzebne.",
+      "pl": "Jakoś tak wyszło, że zaczął pracować w stoczni, ale umiejętności, które przydawały się w czasach Fiksera, nie były tu specjalnie potrzebne.",
       "kr_sha256": "64be5be03f295414940fe2856c435f598272d18e0a899d35aed41653ab8bb825",
       "en_sha256": "59b0cba56c871eed5741c34718668ee8991b25f994045c6da7ca3639844248fe"
     },
     "dataList[id=28].content": {
-      "pl": "Kiedy chciało pomóc przy polowaniu… jego przywódczyni walczyła o wiele skuteczniej.",
+      "pl": "Kiedy chciał pomóc przy polowaniu… jego przywódczyni walczyła o wiele skuteczniej.",
       "kr_sha256": "af42329e6c9d1d0c08328618b5a8ef0336aa175d7b7feacfd9f8ecc43fad935e",
       "en_sha256": "636a037b17978871df8f1b1a6a3cc1f1d975f37d736f8a8bb93d51db46b70d60"
     },
     "dataList[id=29].content": {
-      "pl": "Kiedy chciało pomóc przy naprawach… ktoś inny z załogi miał o wiele zręczniejsze ręce.",
+      "pl": "Kiedy chciał pomóc przy naprawach… ktoś inny z załogi miał o wiele zręczniejsze ręce.",
       "kr_sha256": "69a1210d602af183e35d4d431c1248bb875e86ad272e13a1274e2d1651d10b61",
       "en_sha256": "5a2b37c70d4a618365bdb13384d2c7f7adf1346e162874aac7f801325ed2d5f1"
     },
@@ -116,7 +116,7 @@
       "en_sha256": "cc73d6d7ab5763932fbba87a478038a34366fa0441d226d5f6021e8ee8af1789"
     },
     "dataList[id=30].content": {
-      "pl": "Niepokój - czy ktoś, kto nie nadaje się ani do tego, ani do tamtego, w ogóle na coś się przydaje - wciąż nie dawał dziecku spokoju.",
+      "pl": "Niepokój - czy ktoś, kto nie nadaje się ani do tego, ani do tamtego, w ogóle na coś się przydaje - wciąż nie dawał mu spokoju.",
       "kr_sha256": "aca8cc7b4ec07195d355cd531935d78562d00edab8ecd3439308084438e38b7b",
       "en_sha256": "4b828395fc62359e423beaaf562870e69714fc18449a37270cc3631e156070bd"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "2d0e6426900d392d442073ad93bc66fe6d8f206c74dd2d67ca0116020e037976"
     },
     "dataList[id=32].content": {
-      "pl": "Dlatego dziecko jest zdesperowane.",
+      "pl": "Dlatego Sinclair jest zdesperowany.",
       "kr_sha256": "be172136f3d730a037db0bdad303bbcea1c405c4336d8599a6011bd690114b24",
       "en_sha256": "1fc9e6ea7cff648d3bf2c3e96f1b1016dfb86866fa204e75615cb6fbe2857216"
     },
@@ -171,12 +171,12 @@
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
     "dataList[id=40].content": {
-      "pl": "Broń najwyraźniej nie dała się przerobić tak, jak dziecko sobie wymyśliło.",
+      "pl": "Broń najwyraźniej nie dała się przerobić tak, jak Sinclair sobie wymyślił.",
       "kr_sha256": "cfaf0db50053f94319638c938579abf2791a5c2f90e5b5ba04b6a393b009a125",
       "en_sha256": "18c957b3503f404e09b7b7dea9f4d829f85626c7ac15d31feb506f01f3307b0c"
     },
     "dataList[id=41].content": {
-      "pl": "Z niezbyt zadowoloną miną dziecko z trudem cięło kolejne <size=110%>śmiecio</size>kraby.",
+      "pl": "Z niezbyt zadowoloną miną Sinclair z trudem ciął kolejne <size=110%>śmiecio</size>kraby.",
       "kr_sha256": "478f33e90dbdf1049b77bab00c6155ec997f37728a08c7eb52dbbf690ec861f2",
       "en_sha256": "133081ca5997f705329686e9a7e5d7ef7fc21c5010ef5c37145ca5870889af02"
     },
@@ -186,7 +186,7 @@
       "en_sha256": "a6041b25a090428441d9c2a1bcfb3397f3440a702343e2e89ce971dae4096da2"
     },
     "dataList[id=43].content": {
-      "pl": "A jednak dziecko się nie poddaje.",
+      "pl": "A jednak Sinclair się nie poddaje.",
       "kr_sha256": "753ddac387907af03bf7cde850934b7f7ef1867ea113349813a0e279ed5f460a",
       "en_sha256": "578f9c968dc8d33c4ff17feebf75ff65eea756266ce385e76ab99617f64307e3"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "5582ace4f9b98214df3243d707c0813d3b2cb2e3b44c38033dfede26c29a04ce"
     },
     "dataList[id=4].content": {
-      "pl": "Znalazłoby się dziecko, które rozbebeszyło wielką broń i raz po raz sypało iskrami spawania.",
+      "pl": "Trafiłoby się na kogoś, kto rozbebeszył wielką broń i raz po raz sypał iskrami spawania.",
       "kr_sha256": "a5266a4f4c2100a87e8cd11d691ee202e68ec1bab90a956a7007a2e20ac4c0af",
       "en_sha256": "82304a3fac2a0161edc1e692eb12d2394fe6d3e46449f2902d58f18168aa6493"
     },
@@ -221,7 +221,7 @@
       "en_sha256": "be2c15f7f39efb6bd70146dc3cd3bf493fd2ac0d9e0b86c187ea7d2486cf6f4e"
     },
     "dataList[id=9].content": {
-      "pl": "Dziecko zsuwa nieco gogle i przy wątłym świetle małej lampki czyta, co zapisano na karteczce.",
+      "pl": "Sinclair zsuwa nieco gogle i przy wątłym świetle małej lampki czyta, co zapisano na karteczce.",
       "kr_sha256": "b61f7ad6362ddde4c9e7db8e1d774776a56e0f5d8929b20f5f31d8d36ebe6aec",
       "en_sha256": "2c3fc9fdae412fbd4a8aa40b580f4a6286b5ebe26f85876bfdc6388c69daa5f4"
     }

@@ -902,7 +902,7 @@ After all we've been through in this journey... this kind of silence was all too
 **Heathcliff:** What do you mean she's not...?
 **Linton:** Catherine, she's... dead.
 
-### Etap 6-11 · Kamerdynerzy
+### Etap 6-11 · Butlerzy
 
 *— Przed walką —*
 
@@ -1360,7 +1360,7 @@ Some Sinners attempted to cheer Heathcliff up, who would normally be seething wi
 **Dante:** They all look a bit... no, they all look completely out of it, don't they?
 **Outis:** What a shame. I, Outis, would have loved to demonstrate my excellent negotiation skills to the Executive Manager.
 
-### Etap 6-17 · Martwe Króliki
+### Etap 6-17 · Dead Rabbits
 
 *— Przed walką —*
 
@@ -1386,7 +1386,7 @@ Things became even more puzzling once they were all unmasked.
 **Don Quixote:** Gah...!
 **Ishmael:** I don't think this is the best time to attempt the diplomatic approach...
 
-### Etap 6-18 · Martwe Króliki 2
+### Etap 6-18 · Dead Rabbits 2
 
 *— Przed walką —*
 

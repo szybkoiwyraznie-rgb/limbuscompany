@@ -11,7 +11,7 @@
       "en_sha256": "3db126fa968a36dd208d7d905e3c82916dab5a79f5bfc48ca27eaa1770c8bc93"
     },
     "dataList[id=11].content": {
-      "pl": "…Zanosi się na to, że dziecko długo nie skończy tego kazania, więc poczekajmy chwilę.",
+      "pl": "…Zanosi się na to, że Faust długo nie skończy tego kazania, więc poczekajmy chwilę.",
       "kr_sha256": "581024b3969d82ba56ccbffd2163f8583d7c4c71c4bf0adfbe45837368d8b0f4",
       "en_sha256": "fdad119cc424d1ef8f81444a938439b2930c9d34c26f19aa8ea229d396c65d1a"
     },
@@ -26,7 +26,7 @@
       "en_sha256": "f3292cfffe20a9e6378a7946bd78c4a982b683ddb4021198d537602868100f1f"
     },
     "dataList[id=14].content": {
-      "pl": "Przed dziecko, które wyglądało na mocno zmęczone, podeszła kolejna osoba.",
+      "pl": "Przed Faust, która wyglądała na mocno zmęczoną, podeszła kolejna osoba.",
       "kr_sha256": "3b1bc747a4f505b3410d30d309a8bf4adab10f503858c2f26e01faab112c17b5",
       "en_sha256": "89ca41fa6e08ee1d035b6d2bc67ec4ed3750eece35d08302211b83f96db0da8c"
     },
@@ -51,12 +51,12 @@
       "en_sha256": "2aa0af62da99f9f8ee7ac4e4463a07c3ff7b60d242b39cca96271b89598ae8b8"
     },
     "dataList[id=19].content": {
-      "pl": "Dziecko pracuje teraz w kafejce, ale tę kafejkę prowadzą wyłącznie ochotniczo ci spośród Fikserów Stowarzyszenia Seven, dla których herbata to głęboka pasja.",
+      "pl": "Faust pracuje teraz w kafejce, ale tę kafejkę prowadzą wyłącznie ochotniczo ci spośród Fikserów Stowarzyszenia Seven, dla których herbata to głęboka pasja.",
       "kr_sha256": "a2c1af32d6134f984979c62bcfef028384118a3cfe911040dca7f01af4633705",
       "en_sha256": "9f5db6d9a5b08f2b53c93229199d9cc160089ab6b249e544f3c4e57e1447c55c"
     },
     "dataList[id=1].content": {
-      "pl": "Mała, zatłoczona kafejka. Dziecko stanęło przy stoliku i odezwało się spokojnym głosem.",
+      "pl": "Mała, zatłoczona kafejka. Faust stanęła przy stoliku i odezwała się spokojnym głosem.",
       "kr_sha256": "6310cba0c627b15426db8642e374880481cdca31ebeadcc7bb722eff9c485be6",
       "en_sha256": "07abb4ee53e8c9e043793f2af21720d628ccd3688e5fc3cb32f5ca4404656f1b"
     },
@@ -66,7 +66,7 @@
       "en_sha256": "5676e88c92e82d62df1d7486b476418e7fcacec82cd9209f7241062b9f7e2615"
     },
     "dataList[id=21].content": {
-      "pl": "Główne zadanie dziecka to zbierać informacje od innych Fikserów, którzy prowadzili dochodzenia w zleceniach przyjętych przez Seven, i wyciągać z nich wnioski.",
+      "pl": "Jej główne zadanie to zbierać informacje od innych Fikserów, którzy prowadzili dochodzenia w zleceniach przyjętych przez Seven, i wyciągać z nich wnioski.",
       "kr_sha256": "e918e5223cb69f36bbeef54e057177ba474efda3a7857236cddeb3dbb11333ec",
       "en_sha256": "5b04a40d3d446396219899286a425e67d62715b4ef78c61daaa8c31d450eb5d5"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "369ef8a25705f2fa327e43b24d61578fd1653ea25e619b29e85a85d30d9103f5"
     },
     "dataList[id=28].content": {
-      "pl": "Drugim zadaniem dziecka są rozliczenia.",
+      "pl": "Drugim jej zadaniem są rozliczenia.",
       "kr_sha256": "d270b06706299517482a2e6c97bc82e3be2eb65d8cdb1ffeb14e1aa5051cd42f",
       "en_sha256": "8541180af61ad9e73714b95f73710b72e2e0744e9ece17fe025ee60d85fe75b5"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "5745943f02a824ecb59c14af725a32a60cee7f75fe75ce997fafa869fb722383"
     },
     "dataList[id=32].content": {
-      "pl": "Tak, dziecko to Fikserka, która w obu dziedzinach cieszy się uznaniem.",
+      "pl": "Tak, Faust to Fikserka, która w obu dziedzinach cieszy się uznaniem.",
       "kr_sha256": "df93fcbb50eb2bd50c92ec535f3839ca1de415b0223a17f1c9a1ef5b5e837cc2",
       "en_sha256": "d2b09a00cabd289bf77978e457004f6a7db33389cd6c20dd86d133e5bbf38f5a"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "6c9bc72c84d4667d4f4cff416756aed3bd3ab1c0c08f98a6f4d5ba2179163ff7"
     },
     "dataList[id=5].content": {
-      "pl": "Zawzięty stukot maszyn do pisania mógłby zagłuszyć głos dziecka, ale ono podnosi głos do jego poziomu i ani myśli zwalniać.",
+      "pl": "Zawzięty stukot maszyn do pisania mógłby zagłuszyć jej głos, ale ona podnosi głos do jego poziomu i ani myśli zwalniać.",
       "kr_sha256": "97502776408ac9f3aa7b75423928f30327f9135b8837fdc0fc60fed14cc1d4bc",
       "en_sha256": "676e3bd9c30bf72013b6cee8ee98ca3672a44f05d3241da72243c072be1ab6a1"
     },

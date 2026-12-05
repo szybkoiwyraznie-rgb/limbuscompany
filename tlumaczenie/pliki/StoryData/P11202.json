@@ -11,12 +11,12 @@
       "en_sha256": "1e83fce639531a966ab004dc358827d1cb3287d37c75d9dc662b79fbfcf0298d"
     },
     "dataList[id=11].content": {
-      "pl": "Na czole dziecka pojawiła się cienka zmarszczka, ale zaraz się wygładziła.",
+      "pl": "Na czole Gregora pojawiła się cienka zmarszczka, ale zaraz się wygładziła.",
       "kr_sha256": "c32ef0e3d653ce8934138eb484ebf813cddc8793abd55179d067144b54b800d7",
       "en_sha256": "74eef075c309d01be946233a65ad976bd268e5b8292a9beb9a1cc2e71f655d06"
     },
     "dataList[id=12].content": {
-      "pl": "No cóż, przez te wszystkie lata dziecko słyszało takie rzeczy nie raz i nie dwa.",
+      "pl": "No cóż, przez te wszystkie lata Gregor słyszał takie rzeczy nie raz i nie dwa.",
       "kr_sha256": "1d7506df51e8e25ce74300fcf93e065544c31c84d1fdd377f30a6326439cfada",
       "en_sha256": "656a6191f33d7a28f9f62d7843901cc296831fbb5eca70585862b2d945526055"
     },
@@ -56,17 +56,17 @@
       "en_sha256": "201fe54ba9baf0874be65dbff0c6d5488127139ebddeb91de475d9400330164e"
     },
     "dataList[id=1].content": {
-      "pl": "Dziecko lekko odrzuciło na bok tego, którym dotąd potrząsało za kołnierz, kucnęło przed tym, który to powiedział, i spojrzało mu w oczy.",
+      "pl": "Gregor lekko odrzucił na bok tego, którym dotąd potrząsał za kołnierz, kucnął przed tym, który to powiedział, i spojrzał mu w oczy.",
       "kr_sha256": "da3994041aae267c52f932b24cadb956abbe0a205503076915d1042a871ea2a8",
       "en_sha256": "aeeb1927d224983cfc095ac89705a1528ffd099886b34d28f9bb52d2291168fe"
     },
     "dataList[id=20].content": {
-      "pl": "Pięść, którą dziecko wymierzyło w leżącego, buchnęła płomieniem, a włosy zaczęły trzeszczeć w ogniu.",
+      "pl": "Pięść, którą Gregor wymierzył w leżącego, buchnęła płomieniem, a włosy zaczęły trzeszczeć w ogniu.",
       "kr_sha256": "9f7baa6474c0156ad4e9f104ee9668da327676d9791862b1b5ce1c1bda100589",
       "en_sha256": "5a60c5e72ca568a060a9622489549421e0769a024f8095950feb0d0d1defb870"
     },
     "dataList[id=21].content": {
-      "pl": "Dziecko wyjęło z kieszeni nieco pogniecionego papierosa, wsunęło go do ust i przytknęło końcówkę do pięści.",
+      "pl": "Gregor wyjął z kieszeni nieco pogniecionego papierosa, wsunął go do ust i przytknął końcówkę do pięści.",
       "kr_sha256": "ec89376ce679e6f00c3e92e11be037721c1b71982d3cf84082c26b67ce815b97",
       "en_sha256": "d482f571152ac49ac69e90a7de9576c771757836330e6b25c9f5097762519c77"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "0656dbb70587152ccff5f1ec42d2a6c1ad406602e34209b5bb00631a6c2717f3"
     },
     "dataList[id=8].content": {
-      "pl": "Dziecko, które właśnie poprawiało okulary, zrobiło minę w rodzaju “hę?”.",
+      "pl": "Gregor, który właśnie poprawiał okulary, zrobił minę w rodzaju “hę?”.",
       "kr_sha256": "599cb1c64ea741577552cea38a501448cdc413d82e0a5b872a28ee4026534b69",
       "en_sha256": "0f2e6b9fd752edaa411889a442abbb42c98743b03c58ea050e2b20c8f734baa0"
     },

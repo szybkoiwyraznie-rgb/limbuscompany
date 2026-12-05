@@ -509,7 +509,7 @@ Zwiększa leczenie pasywki „Improwizacja w kuchni” Szef Kuchni Ryōshū R.B.
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Warsztat Różanego Klucza                                              |
+| Przynależność             | Warsztat Różany Klucz                                                 |
 | Słowa kluczowe            | Ładunek, Drżenie, Rozerwanie                                          |
 | Data aktualizacji         | 20230608                                                              |
 
@@ -759,7 +759,7 @@ Jeżeli 1 Sojusznik z najwyższym Maks. HP jest celem 2 lub więcej ataków, zys
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Piraci Podwójnego Haka                                                |
+| Przynależność             | Piraci Dwóch Haków                                                    |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20231116                                                              |
 
@@ -865,7 +865,7 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Hooh... Tak, to ja. Pierwsza Oficer Piratów Podwójnego Haka. Co, chcesz autograf?
+- **Pozyskanie Tożsamości:** Hooh... Tak, to ja. Zastępca kapitana Piratów Dwóch Haków. Co, chcesz autograf?
 - **Poranne powitanie:** Hej~ Dzień dobry. Oh, gadanie będzie musiało poczekać. No, chłopaki! Chcę raport! Jak idzą nasze 'boczne fuchy'~?
 - **Popołudniowe powitanie:** Lunch? Na statku? Lunch nie jest rzeczą w życiu żeglarza, przyjacielu. Po prostu jedz, kiedy zaczynasz czuć głód. Jeśli jednak ukradniesz z naszej spiżarni... To już jest proszenie się o przywiązanie do masztu.
 - **Wieczorne powitanie:** Robi się późno... I czuję przywołanie alkoholu z zewnątrz. Hook, ty nędzniku. Gdzie ty, do diabła, jesteś? Chętnie wyszedłbym na chwilę, ale mam zobowiązania.
@@ -876,7 +876,7 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 - **Rozmowa po synchronizacji 2:** Teraz po prostu idź naprzód i odpocznij w tamtym kontenerze transportowym, okej? Czekaj~ Cz cz! Czemu dygoczesz? Będziesz miał mnóstwo czasu na to, kiedy przytulnie umieścimy cię w tamtej chłodni. Nie marnuj teraz sił~
 - **Bezczynność:** Wzdycham~ Robienie takiej nudnej biurkowej roboty na portowcu... Sprawia, że tęsknię za dniami, gdy Hook i ja żeglowaliśmy wielkie Jeziora, grabiąc skarby, statki...
 - **Synchronizacja:** Chcesz współpracować? Hmm~ No, jasne. Myślę, że się nadajesz. No więc... działajmy.
-- **Wybór do składu:** Potrzebujesz Pierwszej Oficer?
+- **Wybór do składu:** Potrzebujesz Zastępcy kapitana?
 - **Wejście na etap:** Dobrze, zrobię to sam.
 - **Wybór w walce:** Jestem zajęta. Idź zanudzać jednego z moich podwładnych.
 - **Rozpoczęcie ataku:** Wywierć ci nową dziurę do oddychania.
@@ -1385,7 +1385,7 @@ W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje 
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 0%                                                              |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Biuro Ognistej Pięści                                                 |
+| Przynależność             | Biuro Ognista Pięść                                                   |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20250306                                                              |
 
@@ -2720,7 +2720,7 @@ Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości so
   
 Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:  
 - Biuro Jutrzenka Fikser Sinclair zyskuje [Od Świtu do Zachodu Słońca]  
-- Na początku tury, jeżeli Biuro Jutrzenka Rep Gregor jest pokonane, zamienia [Od Świtu do Zachodu Słońca] Biura Jutrzenka Fikser Sinclair w [Płonący Zachód Słońca]  
+- Na początku tury, jeżeli Biuro Jutrzenka Szef Gregor jest pokonane, zamienia [Od Świtu do Zachodu Słońca] Biura Jutrzenka Fikser Sinclair w [Płonący Zachód Słońca]  
 - Na początku tury, jeżeli HP Biura Jutrzenka Fikser Sinclair jest poniżej 50%, nakłada na niego [Urządzenie Ucieczki] (1 raz na spotkanie)
 
 #### Pasywka bojowa: Fikser o brzasku
@@ -2741,19 +2741,19 @@ Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości so
   
 Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:  
 - Biuro Jutrzenka Fikser Sinclair zyskuje [Od Świtu do Zachodu Słońca]  
-- Na początku tury, jeżeli Biuro Jutrzenka Rep Gregor jest pokonane, zamienia [Od Świtu do Zachodu Słońca] Biura Jutrzenka Fikser Sinclair w [Płonący Zachód Słońca]  
+- Na początku tury, jeżeli Biuro Jutrzenka Szef Gregor jest pokonane, zamienia [Od Świtu do Zachodu Słońca] Biura Jutrzenka Fikser Sinclair w [Płonący Zachód Słońca]  
 - Na początku tury, jeżeli HP Biura Jutrzenka Fikser Sinclair jest poniżej 50%, nakłada na niego [Urządzenie Ucieczki] (1 raz na spotkanie)
 
 #### Pasywka bojowa: Morgenfeuer [Warsztat Stigma]
 
 *od ulepszenia 2; posiadane 2× Gniew, posiadane 2× Lenistwo*
 
-Gdy inne Tożsamości Biura Jutrzenka spełnią poniższe warunki, Biuro Jutrzenka Rep Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)  
+Gdy inne Tożsamości Biura Jutrzenka spełnią poniższe warunki, Biuro Jutrzenka Szef Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)  
 - Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi  
 (nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)  
 - Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit” i „Rozczłonkowanie w samo południe” Biura Jutrzenka Fikser Faust albo „Stygmatyzacja” i „Płonący Cios” Biura Jutrzenka Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)  
   
-Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka Rep Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Oparzenie] wskazanego wroga (maks. 10, maks. 20 na turę)  
+Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka Szef Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Oparzenie] wskazanego wroga (maks. 10, maks. 20 na turę)  
 - Traktowane jako uruchomienie [Oparzenie]
 
 #### Pasywka bojowa: Fikser o brzasku
@@ -2774,7 +2774,7 @@ Przy pierwszym wejściu na scenę, jeżeli na polu bitwy jest 2+ Tożsamości so
   
 Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, uruchamia poniższe efekty:  
 - Biuro Jutrzenka Fikser Sinclair zyskuje [Od Świtu do Zachodu Słońca]  
-- Na początku tury, jeżeli Biuro Jutrzenka Rep Gregor jest pokonane, zamienia [Od Świtu do Zachodu Słońca] Biura Jutrzenka Fikser Sinclair w [Płonący Zachód Słońca]  
+- Na początku tury, jeżeli Biuro Jutrzenka Szef Gregor jest pokonane, zamienia [Od Świtu do Zachodu Słońca] Biura Jutrzenka Fikser Sinclair w [Płonący Zachód Słońca]  
 - Na początku tury, jeżeli HP Biura Jutrzenka Fikser Sinclair jest poniżej 50%, nakłada na niego [Urządzenie Ucieczki] (1 raz na spotkanie)
 
 #### Pasywka bojowa: Morgenfeuer [Warsztat Stigma]
@@ -2783,12 +2783,12 @@ Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, uruchamia poniższe 
 
 Posiadając [Powitanie Świtu], przy trafieniu podstawową Umiejętnością ataku zyskuje 2 stosy [Płomień Świtu]  
   
-Gdy inne Tożsamości Biura Jutrzenka spełnią poniższe warunki, Biuro Jutrzenka Rep Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)  
+Gdy inne Tożsamości Biura Jutrzenka spełnią poniższe warunki, Biuro Jutrzenka Szef Gregor stosuje Umiejętność „Błysk świtu” przeciwko wskazanemu wrogowi (1 raz na turę na Tożsamość)  
 - Na koniec ataku podstawową Umiejętnością: jeżeli trafiony wróg został Przełamany, stosuje „Błysk świtu” przeciwko temu wrogowi  
 (nie uruchamia się, jeżeli ten wróg był już Przełamany przed rozpoczęciem ataku tej Umiejętności)  
 - Na koniec ataku Umiejętnościami „Wyrzut”, „Wyrzut - Zenit” i „Rozczłonkowanie w samo południe” Biura Jutrzenka Fikser Faust albo „Stygmatyzacja” i „Płonący Cios” Biura Jutrzenka Fikser Sinclair stosuje „Błysk świtu” na trafionym wrogu (najpierw Przełamani)  
   
-Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka Rep Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Oparzenie] wskazanego wroga (maks. 10, maks. 20 na turę)  
+Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodatkową monetą podstawowych Umiejętności Biura Jutrzenka Szef Gregor zadaje dodatkowo obrażenia Gniewu równe Mocy [Oparzenie] wskazanego wroga (maks. 10, maks. 20 na turę)  
 - Traktowane jako uruchomienie [Oparzenie]
 
 #### Pasywka wsparcia: Proteza Warsztatu Stigma

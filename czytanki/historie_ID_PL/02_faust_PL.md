@@ -22,14 +22,14 @@
 
 ## Ocalała pracownica Lobotomy Corporation: historia Faust
 
-Dziecku nie zostało nic. Za to straconych rzeczy miało aż nadto.
+Faust nie zostało nic. Za to straconych rzeczy miała aż nadto.
 Utracone prawe oko, utraceni koledzy, utracona praca, utracone zaufanie. I niezliczone inne straty, które krążyły jej po głowie.
 **Faust** (*Lobotomy Corp. Remnant*): Zadanie wykonane. Wracam.
-Po tym krótkim meldunku dziecko wsunęło nadajnik do kieszeni.
-Świat, na który dziecko spoglądało jednym okiem…
+Po tym krótkim meldunku Faust wsunęła nadajnik do kieszeni.
+Świat, na który spoglądała jednym okiem…
 …to były tylko zwłoki kogoś przeciętego na pół, zimny bruk Zaułków Miasta i dawno nienaprawiana niebieska lampa, mrugająca bez końca.
 **Faust:** Wiesz może?
-Dziecko zadało pytanie komuś, kto nie mógł odpowiedzieć.
+Faust zadała pytanie komuś, kto nie mógł odpowiedzieć.
 Nie czeka jednak na odpowiedź i mówi dalej.
 **Faust:** Kiedyż wreszcie Faust zostanie doceniona?
 Nikt nie słucha tego wyschniętego głosu. Nawet zwykły robak.
@@ -38,23 +38,23 @@ Jeśli czegoś nie straciła, to faktu, że pracowała w dawnym L Corp.… Tak, 
 **Faust:** Czy był jakiś powód, dla którego musiałam wyjść żywa z tego piekła na ziemi?
 **Faust:** Czy jest gdzieś miejsce, które mnie potrzebuje?
 **Faust:** Czy w tym zasypanym miejscu przeżył ktoś jeszcze? Czym były te białe noce i czarne jak smoła dni?
-Dziecko cicho westchnęło,
+Faust cicho westchnęła,
 **Faust:** Faust nie może wiedzieć niczego.
 Westchnienie nie wypełniło nawet kąta zaułka. Rozproszyło się i znikło.
 
 ## Dzierżąca: historia Faust
 
-Dziecko już trzeci dzień nie ruszało się z miejsca.
+Faust już trzeci dzień nie ruszała się z miejsca.
 Jakby monitor przed nią wchłonął wszystkie bodźce, a z nimi głód i senność.
-Dziecko zdaje się nie czuć zupełnie nic.
+Zdaje się nie czuć zupełnie nic.
 **Faust** (*The One Who Grips*): Tak… właśnie tak… i wciąż więcej…
 W pomieszczeniu nie słychać nic poza wybuchającym co jakiś czas upiornym chichotem, szeptanym mamrotaniem, stukotem klawiszy i klikaniem myszy.
 **Faust:** Mmm! Tylu ich drukuje protezy… Ohyda! Obrzydliwość!
-W komputerze przed dzieckiem tkwił nośnik danych, zdobyty nie wiadomo skąd.
+W komputerze przed nią tkwił nośnik danych, zdobyty nie wiadomo skąd.
 Drobne świecące litery układały się w słowo “Emil”. To pewnie ten klucz, który podobno dostała od Sinclaira.
 **Faust:** Sinclair… Sinclair…! Doprawdy, cóż za wspaniały człowiek… z pana!
 **Faust:** Khe, przecież całe to miasteczko to jedno gniazdo herezji…! Życie w takim miejscu musiało być dla pana bardzo przykre, Sinclairze!
-W głowie dziecka myśli wirują jak szalone.
+W jej głowie myśli wirują jak szalone.
 **Faust:** Jak oczyścić te nieczyste istoty?
 **Faust:** Nie, zastanówmy się spokojnie.
 **Faust:** Przecież w cielskach heretyków kryje się coś najczystszego, prawda?
@@ -65,9 +65,9 @@ W głowie dziecka myśli wirują jak szalone.
 **Faust:** Tak nie może być. Żal tego, co czyste. Sama ta sprzeczność jest odrażająca!
 **Faust:** Trzeba będzie rozedrzeć im łby, żeby nieczystość została tam, gdzie jej miejsce.
 **Faust:** Dobrze… Dobrze!
-Skończywszy wreszcie rozmyślać, dziecko wstało z krzesła i chwyciło wielki gwóźdź.
+Skończywszy wreszcie rozmyślać, Faust wstała z krzesła i chwyciła wielki gwóźdź.
 **Faust:** Hu, hu… Jest pan moim bohaterem, Sinclairze.
-Drugą ręką rozkładało przy tym mapę poplamioną krwią i smarem.
+Drugą ręką rozkładała przy tym mapę poplamioną krwią i smarem.
 **Faust:** Zupełnie jak odbicie w szybie, które widziałam w laboratorium tamtej firmy!
 **Faust:** Ten słuszny, płomienny gniew na plugastwo, który pan na chwilę zdradził… Wystarczyło go lekko trącić, a podarował mi pan ten skarb.
 Chrup. Zębami ściągnęła skuwkę czerwonego pisaka i ją wypluła. Wyglądała, jakby już coś w nią wstąpiło.
@@ -75,8 +75,8 @@ Chrup. Zębami ściągnęła skuwkę czerwonego pisaka i ją wypluła. Wygląda�
 **Faust:** Pan na pewno szybko zrozumie! Przyszłość, w której razem będziemy sądzić heretyków… jest już przesądzona!
 **Faust:** Do rychłego zobaczenia, Sinclairze.
 Płochy śmiech, obsesyjne gesty.
-Dziecko zanosiło się śmiechem…
-…i w kółko obrysowywało na mapie miejsce podpisane ‘Miasteczko Calw’.
+Faust zanosiła się śmiechem…
+…i w kółko obrysowywała na mapie miejsce podpisane ‘Miasteczko Calw’.
 **Faust:** Ramię w ramię będziemy oczyszczać to, co plugawe…
 Miasteczko na mapie barwiło się czerwienią, coraz głębszą i głębszą.
 Jakby zapowiadało, czym wkrótce się stanie.
@@ -85,8 +85,8 @@ Jakby zapowiadało, czym wkrótce się stanie.
 
 **Faust** (*Zwei Section 4*): …Tak, potwierdzam.
 **Faust:** Melduję: pan Gregor z ochrony osobistej skutecznie rozbił siły wroga.
-Dziecko najwyraźniej z kimś pospiesznie rozmawiało.
-A przy tym nie zapominało co chwila rozglądać się wokół.
+Faust najwyraźniej z kimś pospiesznie rozmawiała.
+A przy tym nie zapominała co chwila rozglądać się wokół.
 **Faust:** Rodion, panie Heathcliff, przekazuję: zdarzenie przy ochronie osobistej. Proszę dalej śledzić, czy nie nadciągają posiłki wroga.
 **Rodion** (*Zwei Section 5*): Ochrona osób wyznaczonych, przyjęłam~
 **Rodion:** Ej, chwila! Zostaw mi pączka!
@@ -96,13 +96,13 @@ A przy tym nie zapominało co chwila rozglądać się wokół.
 **Ishmael** (*Zwei Section 4*): Westchnęłaś właśnie, Faust?
 **Faust:** Nie. Faust po prostu na chwilę odetchnęła mocniej.
 **Ishmael:** Nie mam nic do zarzucenia… Po prostu dawno nie widziałam, żebyś na cokolwiek zareagowała.
-Drugie dziecko u boku dziecka zachichotało cicho i wyjęło notes.
+Ishmael, która stała obok, zachichotała cicho i wyjęła notes.
 **Faust:** …Chyba nie trzeba zapisywać nawet czegoś takiego, pani Ishmael.
 **Ishmael:** A czy to nie nasza robota: obserwować i zapisywać wszystko, co się dzieje podczas ochrony terenu?
 **Faust:** Ja nie jestem obiektem obserwacji…
 **Ishmael:** O, Don Quixote się rusza.
 **Faust:** …Hm.
-Kiedy drugie dziecko gryzmoliło w notesie, dziecko odetchnęło podejrzliwie i od razu zaczęło manipulować przy trzymanym w ręku terminalu.
+Kiedy Ishmael gryzmoliła w notesie, Faust odetchnęła podejrzliwie i od razu zaczęła manipulować przy trzymanym w ręku terminalu.
 **Faust:** Panie Sinclairze, czy wśród osób wchodzących na teren z zewnątrz był ktoś podejrzany?
 **Sinclair** (*Zwei Section 6*): Eee… no bo.
 **Faust:** Pani Don Quixote dokądś się przemieszcza, jak widzę.
@@ -118,55 +118,55 @@ Kiedy drugie dziecko gryzmoliło w notesie, dziecko odetchnęło podejrzliwie i 
 **Faust:** Na przykład…
 **Ishmael:** Ha, o wilku mowa.
 **Faust:** Tak. Na przykład coś takiego.
-Co takiego zobaczyło dwoje dzieci?
+Co takiego zobaczyły obie?
 Pewnie… całe mnóstwo sił wroga, które oblazły klienta, czy też, jak go nazywają, zleceniodawcę.
 **Faust:** Potwierdzam nadmierny przyrost sił wroga. Od tej chwili Faust przechodzi do ochrony bezpośredniej.
 **Faust:** Tak, dalsze meldunki proszę kierować do pani Ishmael.
-Dziecko się rozłączyło i narzuciło na siebie płaszcz Zwei.
-Dotarło do zaułka, w którym roiło się już od wrogów.
+Faust się rozłączyła i narzuciła na siebie płaszcz Zwei.
+Dotarła do zaułka, w którym roiło się już od wrogów.
 Pip.
 **Shady Dealer** (*???*): Ty… jesteś z Zwei?
 **Faust:** Tak. Jesteśmy tarczą klienta.
 **Shady Dealer:** Ale się was namnożyło… Rozwalić ją!
-Dziecko wprawnym ruchem chwyciło Zweihänder…
+Faust wprawnym ruchem chwyciła Zweihänder…
 **Faust:** Faust rozpoczyna zadanie ochrony.
-…i rzuciwszy sucho te słowa, jakby to była błahostka, ruszyło biegiem.
+…i rzuciwszy sucho te słowa, jakby to była błahostka, ruszyła biegiem.
 
 ## Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust
 
 **Faust** (*Seven Section 4*): Przepraszam za długie oczekiwanie. Zamówienie przyjmie Faust.
-Mała, zatłoczona kafejka. Dziecko stanęło przy stoliku i odezwało się spokojnym głosem.
+Mała, zatłoczona kafejka. Faust stanęła przy stoliku i odezwała się spokojnym głosem.
 **Faust:** Herbata z mlekiem, rozumiem. Czy liście cejlońskie będą odpowiednie? Jeśli nie ma szczególnych życzeń co do temperatury, przygotujemy ją w 94 stopniach Celsjusza.
 Wielkie szkła okularów pobrzękują, a cichy głos coraz bardziej przyspiesza.
 **Faust:** Jedna łyżeczka cukru, rozumiem. Czy pierwszą filiżankę mamy podać już nalaną? Możemy też podać ją bez wylewania wody, którą ogrzewamy naczynie.
-Zawzięty stukot maszyn do pisania mógłby zagłuszyć głos dziecka, ale ono podnosi głos do jego poziomu i ani myśli zwalniać.
+Zawzięty stukot maszyn do pisania mógłby zagłuszyć jej głos, ale ona podnosi głos do jego poziomu i ani myśli zwalniać.
 Aż tu nagle - stop.
 Jedno słowo, które padło z drugiej strony stolika, wszystko zatrzymało.
 **Faust:** …Czy wolno zapytać, w jakim celu potrzebny jest mlecznik?
 **Faust:** Jeśli preferowana jest większa ilość mleka, możemy to uwzględnić. Natomiast dolewania mleka po nalaniu herbaty wolałabym nie zalecać.
 **Faust:** Mleko dolane później powoduje szybką denaturację białek. Dochodzi przy tym do istotnej utraty walorów smakowych i aromatycznych, w związku z czym…
-…Zanosi się na to, że dziecko długo nie skończy tego kazania, więc poczekajmy chwilę.
+…Zanosi się na to, że Faust długo nie skończy tego kazania, więc poczekajmy chwilę.
 Chwilę później…
 **Faust:** …Tak, następne zamówienie, proszę.
-Przed dziecko, które wyglądało na mocno zmęczone, podeszła kolejna osoba.
+Przed Faust, która wyglądała na mocno zmęczoną, podeszła kolejna osoba.
 **The Client** (*???*): Ach, ja nie w sprawie zamówienia…
 **Faust:** Jeśli chodzi o sprawę Stowarzyszenia, to w tej chwili pracuję w kawiarni, więc nieco później…
 **The Client:** Ach! Nie, nie, w recepcji powiedzieli, że panią Faust znajdę tutaj. Chodzi o sprawę z niedawnego zlecenia… Ach, wizytówka…
 **Faust:** …Zatem chodzi o rozliczenie.
-Dziecko pracuje teraz w kafejce, ale tę kafejkę prowadzą wyłącznie ochotniczo ci spośród Fikserów Stowarzyszenia Seven, dla których herbata to głęboka pasja.
+Faust pracuje teraz w kafejce, ale tę kafejkę prowadzą wyłącznie ochotniczo ci spośród Fikserów Stowarzyszenia Seven, dla których herbata to głęboka pasja.
 Poza ustalonymi godzinami oczywiście wracają do roli Fikserów Seven i zajmują się swoją robotą.
-Główne zadanie dziecka to zbierać informacje od innych Fikserów, którzy prowadzili dochodzenia w zleceniach przyjętych przez Seven, i wyciągać z nich wnioski.
+Jej główne zadanie to zbierać informacje od innych Fikserów, którzy prowadzili dochodzenia w zleceniach przyjętych przez Seven, i wyciągać z nich wnioski.
 A poza tym…
 **Faust:** Jak zapewne wiadomo, jeśli rozliczenie także zostanie powierzone Seven, udzielamy pewnego rabatu na opłatę za zlecenie. Oczywiście, gdyby zależało komuś na tańszym wariancie, można też skorzystać z biur współpracujących.
 **The Client:** Jeśli dalej zostanę przy Seven… to rozliczeniem zajmie się pani?
 **Faust:** Tak jest.
 **The Client:** W takim razie… chcę dalej zlecać to Seven. Pani umiejętności są przecież sławne pod niejednym względem.
 **Faust:** …Mądry wybór.
-Drugim zadaniem dziecka są rozliczenia.
+Drugim jej zadaniem są rozliczenia.
 A rozliczenie to…
 **Faust:** To już wszyscy z listy. Teraz na drugie piętro, Heathcliff.
 Bezwzględna zemsta na sprawcach wykrytych w poprzednim zleceniu albo ich wytępienie. Takie rzeczy.
-Tak, dziecko to Fikserka, która w obu dziedzinach cieszy się uznaniem.
+Tak, Faust to Fikserka, która w obu dziedzinach cieszy się uznaniem.
 Czy chodzi o parzenie herbaty,
 czy o cięcie ludzi.
 
@@ -230,7 +230,7 @@ czy o cięcie ludzi.
 **Faust:** Zatem…
 **Faust:** Faust, koniec nagrania.
 
-## Salsu Rodu Ostrza: historia Faust — Zabójca Rodu Ostrza
+## Zabójca Rodu Ostrza: historia Faust
 
 The world is abound with things of beauty.
 The scattering moonlight. The blooming red plum blossoms.
@@ -275,7 +275,7 @@ Whoever it may be, the outcome is inevitable.
 The cloud shall scatter, and red plum blossoms shall bloom from our foes.
 As it all should be.
 
-## Kamerdynerka Wichrowych Wzgórz: historia Faust — Butler Wuthering Heights
+## Butler Wuthering Heights: historia Faust
 
 **Faust** (*Wuthering Heights*): I shall now take my leave. Please, enjoy your meal.
 Elegant music plays over an expensively lit dining hall.
@@ -881,8 +881,8 @@ With a question mark.
 | 10205 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust | PL |
 | 10206 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust | PL |
 | 10207 | Lobotomy E.G.O::Żal: historia Faust | PL |
-| 10208 | Salsu Rodu Ostrza: historia Faust | EN (fallback) |
-| 10209 | Kamerdynerka Wichrowych Wzgórz: historia Faust | PL |
+| 10208 | Zabójca Rodu Ostrza: historia Faust | EN (fallback) |
+| 10209 | Butler Wuthering Heights: historia Faust | PL |
 | 10210 | P10210 | EN (fallback) |
 | 10211 | P10211 | EN (fallback) |
 | 10212 | P10212 | EN (fallback) |

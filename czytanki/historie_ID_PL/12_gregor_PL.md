@@ -5,18 +5,18 @@
 ## Południowa Sekcja 6 Stowarzyszenia Liu: historia Gregora
 
 **Gregor** (*Liu Section 6*): Niesprawiedliwe? A co niby jest takie niesprawiedliwe, kolego? Aż mnie zaciekawiło.
-Dziecko lekko odrzuciło na bok tego, którym dotąd potrząsało za kołnierz, kucnęło przed tym, który to powiedział, i spojrzało mu w oczy.
+Gregor lekko odrzucił na bok tego, którym dotąd potrząsał za kołnierz, kucnął przed tym, który to powiedział, i spojrzał mu w oczy.
 **Wincing Ruffian** (*???*): Ugh… Przede wszystkim to dziwne, że z pięści leci ci ogień, nie?
 **Gregor:** W Mieście byle Fikser, na jakiego się nadepnie, nosi broń zamówioną w Warsztacie, a ciebie dziwi coś takiego?
 **Gregor:** Poza tym, jak was tłukłem, to żadnej magii ognia nie używałem. To o co chodzi?
 **Wincing Ruffian:** Jaka tam magia…
 **Gregor:** Kolego… po prostu jesteś słaby i tyle. To po co zaczepiasz faceta, który sobie spokojnie przechodzi? Hę?
 **Wincing Ruffian:** No właśnie! O to chodzi!
-Dziecko, które właśnie poprawiało okulary, zrobiło minę w rodzaju “hę?”.
+Gregor, który właśnie poprawiał okulary, zrobił minę w rodzaju “hę?”.
 **Wincing Ruffian:** Bo jak to możliwe, żeby taki stary dziad! Rozłożył na łopatki ośmiu młodziaków?!
 **Gregor:** Stary…
-Na czole dziecka pojawiła się cienka zmarszczka, ale zaraz się wygładziła.
-No cóż, przez te wszystkie lata dziecko słyszało takie rzeczy nie raz i nie dwa.
+Na czole Gregora pojawiła się cienka zmarszczka, ale zaraz się wygładziła.
+No cóż, przez te wszystkie lata Gregor słyszał takie rzeczy nie raz i nie dwa.
 **Gregor:** Doświadczony… Jest takie ładne słowo: doświadczony, młodzieńcze. Co?
 **Wincing Ruffian:** I-i do tego taki kurdupel!
 **Gregor:** Kurdupel…
@@ -24,22 +24,22 @@ No cóż, przez te wszystkie lata dziecko słyszało takie rzeczy nie raz i nie 
 **Gregor:** Nie… No bez przesady…
 **Wincing Ruffian:** Jaka tam przesada?! Nieogolony, włosy związane byle jak! Ty-
 Łup.
-Pięść, którą dziecko wymierzyło w leżącego, buchnęła płomieniem, a włosy zaczęły trzeszczeć w ogniu.
-Dziecko wyjęło z kieszeni nieco pogniecionego papierosa, wsunęło go do ust i przytknęło końcówkę do pięści.
+Pięść, którą Gregor wymierzył w leżącego, buchnęła płomieniem, a włosy zaczęły trzeszczeć w ogniu.
+Gregor wyjął z kieszeni nieco pogniecionego papierosa, wsunął go do ust i przytknął końcówkę do pięści.
 **Gregor:** No… przynajmniej nie trzeba szukać zapalniczki.
 
 ## Zastępca kierownika pierwszej klasy G Corp.: historia Gregora
 
-Dziecko po prostu uderzało.
-Może rąbało.
-A może wbijało.
+Gregor po prostu uderzał.
+Może rąbał.
+A może wbijał.
 Na jego piersi, jakby w uznaniu dotychczasowych trudów, widniała już odznaka o stopień wyższa.
-Ale jasne, śmiałe niegdyś oczy dziecka zdawały się zapaść gdzieś głęboko pod ziemię. Nie było w nich żadnej barwy.
+Ale jasne, śmiałe niegdyś oczy Gregora zdawały się zapaść gdzieś głęboko pod ziemię. Nie było w nich żadnej barwy.
 Czy ta wojna miała jakiś sens?
-Splątane spory Skrzydeł o wpływy? Pewnie i to, ale czy liczyły się w nich interesy wszystkich tych dzieci, które poszły do tej bitwy?
+Splątane spory Skrzydeł o wpływy? Pewnie i to, ale czy liczyły się w nich interesy wszystkich tych ludzi, którzy poszli do tej bitwy?
 Chciałoby się wierzyć, że tak.
-Bo to dziecko z twarzą, która niczego już nie pragnie, raz po raz przebija serca wrogów.
-Jeszcze niedawno salutowało komuś z niewinną twarzą, a ta krótka chwila zapisała mu się w pamięci jako czas wcale nie krótki.
+Bo on z twarzą, która niczego już nie pragnie, raz po raz przebija serca wrogów.
+Jeszcze niedawno salutował komuś z niewinną twarzą, a ta krótka chwila zapisała mu się w pamięci jako czas wcale nie krótki.
 A tak wytarte serce…
 …chyba w końcu doszło do odpowiedzi, że słusznie jest zabijać i dławić w sobie uczucia.
 Dobrze.
@@ -49,14 +49,14 @@ to i to jest na swój sposób słuszne.
 ## Pomoc kuchenna R.P.M.: historia Gregora
 
 **Daft Thug** (*???*): Haa, ha… Mam cię! Ty gnoju! Dawaj wszystko, co masz!
-Dziecko zostało zapędzone w ślepy zaułek. Naprzeciw stał ktoś, kto je ścigał.
-Poprawił chwyt na długim mieczu, trzymanym oburącz, i powoli wyrównywał oddech. Wyglądał, jakby lada chwila miał rozpłatać dziecko na dwoje.
+Gregor został zapędzony w ślepy zaułek. Naprzeciw stał ktoś, kto go ścigał.
+Poprawił chwyt na długim mieczu, trzymanym oburącz, i powoli wyrównywał oddech. Wyglądał, jakby lada chwila miał rozpłatać Gregora na dwoje.
 **Daft Thug:** Nie… nie masz już dokąd uciec. Ha, nie męcz mnie na darmo, tylko…
 …mówił coś tam ścigający, kiedy…
 **Daft Thug:** Ej! Gdzie…
-…dziecko z łoskotem zniknęło gdzieś na prawo.
-Ktoś, kto wyglądał na członka jakiegoś Syndykatu z Zaułków, rzuca przekleństwa i powoli rusza w głąb uliczki, tam, gdzie przed chwilą było dziecko.
-Żelazne drzwi oblepione czerwoną rdzą. Dziecko na pewno się tu schowało.
+…Gregor z łoskotem zniknął gdzieś na prawo.
+Ktoś, kto wyglądał na członka jakiegoś Syndykatu z Zaułków, rzuca przekleństwa i powoli rusza w głąb uliczki, tam, gdzie przed chwilą był Gregor.
+Żelazne drzwi oblepione czerwoną rdzą. Gregor na pewno się tu schował.
 **Daft Thug:** Cholera… Myślałeś, że w ciasnym pomieszczeniu długi miecz na nic się nie zda?
 Zachichotał, wsunął miecz za pas i wyjął drugi, krótszy.
 **Daft Thug:** Głupek. Noszę dwa miecze nie bez powodu… Khe, khe.
@@ -64,7 +64,7 @@ Z paskudnym śmieszkiem członek Syndykatu wchodzi za drzwi.
 Nie wiedział jednak, że to właśnie jest pułapka.
 **Gregor** (*District 23 Backstreets*): Mam… cię.
 **Daft Thug:** Ach?!
-Przecież przed chwilą, kiedy się rozglądał, dziecka nie było, a tu nagle wyrasta mu za plecami.
+Przecież przed chwilą, kiedy się rozglądał, Gregora nie było, a tu nagle wyrasta mu za plecami.
 Nie mógł w to uwierzyć.
 **Daft Thug:** J-jak…
 **Gregor:** Długi miecz czy krótki, nic mnie to nie obchodzi… Jeszcze żaden materiał, który sam wlazł do mojej ‘pracowni’, nie wyrwał mi się z rąk.
@@ -82,7 +82,7 @@ Nawet on, świeżo upieczony członek Syndykatu, który jeszcze słabo znał oko
 **Gregor:** Wiem, że doszedłem późno i dlatego zbieram po łbie i obelgi, ucząc się gotować… Haa, wszystko zniosę, ale tego jej talentu do nazw za nic nie pojmę.
 **Gregor:** Ej, ty też tak uważasz, nie? Od zbioru materiału przez krojenie po obróbkę wszystko robię ja, to chyba mogłaby chociaż poprawić nazwę lokalu?
 Stuk, stuk tępą stroną starego chińskiego tasaka.
-Postukując nim w ramię spiętej ofiary, dziecko wylewa swoje żale.
+Postukując nim w ramię spiętej ofiary, Gregor wylewa swoje żale.
 **Daft Thug:** O-oczywiście! Pana zdanie powinno się liczyć!
 **Gregor:** Oj, przestań. Przed chwilą było “ty gnoju” i tak dalej… a tu nagle “pan”, aż mnie ciarki przechodzą.
 **Daft Thug:** P-przepraszam!
@@ -93,51 +93,51 @@ Postukując nim w ramię spiętej ofiary, dziecko wylewa swoje żale.
 **Gregor:** Ech, ale hałasujesz.
 Na tym rozmowa się skończyła, a w pomieszczeniu słychać było już tylko krojenie i siekanie.
 **Gregor:** No… dzięki, że tak dobrze o mnie myślisz, kolego. Ale i tak nie umiem jeszcze robić pasztecików, że palce lizać, jak szefowa kuchni Ryōshū.
-Pracując rękami przy mlaszczącej masie, dziecko mamrocze dalej.
+Pracując rękami przy mlaszczącej masie, Gregor mamrocze dalej.
 Choć nikt go już nie słucha.
 **Gregor:** Ciągle mnie wkurza i co chwila grozi, że mnie wyleje, aż mnie szlag trafia… ale jako nauczycielka gotowania nie jest zła… więc na razie trzeba jej słuchać. Na razie.
 **Gregor:** Więc nie miej mi za złe, kolego. Gdybyś był wziętym kucharzem, może bym się zastanowił. Hm.
-Co zamierza zrobić, kiedy to “na razie” minie? Ciekawe, co dziecko ma w głowie, ale…
+Co zamierza zrobić, kiedy to “na razie” minie? Ciekawe, co Gregor ma w głowie, ale…
 Cóż, to chyba nie dość spokojna chwila, żeby się nad tym zastanawiać. Prawda?
 
-## Fikser Warsztatu Różanego Klucza: historia Gregora — Fikser Warsztatu Różany Klucz
+## Fikser Warsztatu Różany Klucz: historia Gregora
 
 **???:** Khagh!
 Terkot rozpędzającej się piły łańcuchowej.
 **???:** Ugh…
 Odgłos odcinanych rąk i nóg, tupot uciekających stóp i drugi tupot, który je ściga.
-Praca dziecka w terenie zawsze tak wygląda. Bierze na siebie najcięższą robotę biura i zaraz rusza w kolejne miejsce. I tak w kółko.
+Praca Gregora w terenie zawsze tak wygląda. Bierze na siebie najcięższą robotę biura i zaraz rusza w kolejne miejsce. I tak w kółko.
 **Gregor** (*Warsztat Różany Klucz*): Ech… czemu to tak opornie chodzi?
 **???:** R-ratun-
 **Gregor:** O, poszło.
 …Chyba nie jest to widok, na który przyjemnie się patrzy, prawda?
 **Kind Employee** (*Warsztat Różany Klucz*): Wujku~ Proszę, kawa.
 **Gregor:** O, o… Dziękówa!
-Kiedy po robocie wraca do biura, dziecko zawsze robi to samo w tym samym miejscu.
+Kiedy po robocie wraca do biura, Gregor zawsze robi to samo w tym samym miejscu.
 W jednej ręce tania kawa trzy w jednym, w drugiej papieros, którym się zaciąga, dopóki na siłę nie przegoni zmęczenia.
 **Gregor:** Bez śmietanki? No, dzięki…
 **Kind Employee:** Od miesięcy robię wujkowi kawę, to jak tu zapomnieć?
-Osoba, która przyniosła dziecku kawę, rzuciła jeszcze jakiś żart i odpaliła własnego papierosa.
+Osoba, która przyniosła Gregorowi kawę, rzuciła jeszcze jakiś żart i odpaliła własnego papierosa.
 **Kind Employee:** Na dziś już koniec?
 **Gregor:** Nie… zaraz, niech no po-li-czę.
 **Gregor:** Wcześniej skończyłem dwie roboty za jednym zamachem… to jeszcze raz nad ranem, raz o świcie i będzie można trochę odpocząć.
 **Kind Employee:** Ojejku… A nie lepiej by tak po troszeczku, co?
 **Gregor:** Daj spokój… Jak się haruje, to się zarabia. Jest przecież taki jeden, co codziennie siedzi po godzinach, nie?
 **Kind Employee:** No ale on to głównie przy biurku…
-Pfuu. Dziecko wypuszcza dym i uśmiecha się gorzko.
-Tak jak mówiono, dziecko jest w końcu tylko człowiekiem i samo wiedziało, że z każdym dniem coraz bardziej zżera je zmęczenie.
-Ale dziecko ma marzenie.
+Pfuu. Gregor wypuszcza dym i uśmiecha się gorzko.
+Tak jak mówiono, Gregor jest w końcu tylko człowiekiem i sam wiedział, że z każdym dniem coraz bardziej zżera go zmęczenie.
+Ale Gregor ma marzenie.
 **Gregor:** Żeby zbudować maszynę, którą zatwierdzi Tres… trzeba kupy forsy.
 **Kind Employee:** Wujek dalej nie odpuścił?
 **Gregor:** A czemu miałbym odpuszczać~ Nie będę przecież siedział w tym warsztacie wyzyskiwaczy, aż umrę ze starości.
 **Gregor:** Trzeba szybko zrobić własny warsztatowy wyrób i iść na swoje. Nie?
-Mówiąc to, dziecko pomachało ręką, w której trzymało kawę.
-Ręka, z której raz wysuwa się piła łańcuchowa, raz sztylet, a raz bucha ogień. To była “jego własna maszyna”, nad którą dziecko głowiło się w pocie czoła.
-Nie miało pieniędzy ani na zatwierdzenie w Stowarzyszeniu Tres, ani na produkcję seryjną, więc harowało jak wół, ale mimo wszystko czuło, że i tak ma szczęście.
-Bo gdyby nawet maszyny dłubane w pojedynkę wymagały zatwierdzenia, musiałoby bez gadania porzucić marzenie.
+Mówiąc to, Gregor pomachał ręką, w której trzymał kawę.
+Ręka, z której raz wysuwa się piła łańcuchowa, raz sztylet, a raz bucha ogień. To była “jego własna maszyna”, nad którą Gregor głowił się w pocie czoła.
+Nie miał pieniędzy ani na zatwierdzenie w Stowarzyszeniu Tres, ani na produkcję seryjną, więc harował jak wół, ale mimo wszystko czuł, że i tak ma szczęście.
+Bo gdyby nawet maszyny dłubane w pojedynkę wymagały zatwierdzenia, musiałby bez gadania porzucić marzenie.
 **Kind Employee:** …No dobrze. W każdym razie niech wujek na siebie uważa. Wie wujek, że bez wujka nasze biuro by się nie kręciło?
-Dziecko tylko zachichotało i zgasiło papierosa.
-Nie musiało odpowiadać. Czy to prawda, czy nie, i tak nic nie zmieni faktu, że teraz musi się zbierać do roboty.
+Gregor tylko zachichotał i zgasił papierosa.
+Nie musiał odpowiadać. Czy to prawda, czy nie, i tak nic nie zmieni faktu, że teraz musi się zbierać do roboty.
 
 ## Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora
 
@@ -146,16 +146,16 @@ Nie musiało odpowiadać. Czy to prawda, czy nie, i tak nic nie zmieni faktu, ż
 **Gregor:** Ojej, jak tu przejdziemy, to długo nie będzie gdzie zapalić, mówię ci. Jeszcze mi potem podziękujesz.
 **Troubled VIP:** Hm…
 **Gregor:** I tego… ogień by się znalazł…
-Dziecko ze śmiechem w głosie wyciągnęło jakby od niechcenia palce w stronę klienta.
+Gregor ze śmiechem w głosie wyciągnął jakby od niechcenia palce w stronę klienta.
 Z daleka można by bez trudu wziąć ich za starych kumpli.
 Zwei chroni klientów na wiele sposobów, ale jeśli wskazać najpowszechniejszy, to będzie nim pewnie ochrona osobista.
 Z najbliższej odległości panować nad nagłymi sytuacjami, które wyskakują znienacka.
-Dziecko od dawna zajmowało się wyłącznie ochroną osobistą.
+Gregor od dawna zajmował się wyłącznie ochroną osobistą.
 **Intense Bodyguard** (*???*): Dość. Zbyt bliski kontakt z VIP-em.
 **Gregor:** Ojej… Wielkoludzie, czemu taki sztywny? Pierwszy raz w tej robocie?
 **Intense Bodyguard:** Nie wiem, jak pracuje Zwei, ale nasze biuro nie toleruje takiego zachowania.
 **Gregor:** No wiesz… Jak tak wszystko robisz na pokaz, to jakby klient chodził i rozpowiadał: “Wiem, że napadniecie, wszystko gotowe, no dalej!”
-Dziecko wypuściło gęsty dym i ciągnęło dalej z westchnieniem w głosie.
+Gregor wypuścił gęsty dym i ciągnął dalej z westchnieniem w głosie.
 **Gregor:** Najlepiej, żeby żadna “sytuacja” w ogóle się nie wydarzyła. Siły się nie traci, a kasa leci. Fajnie, nie? Co?
 **Troubled VIP:** Eee… Nie wypada chyba mówić tak przy zleceniodawcy?
 **Gregor:** Hę? A, przepraszam, przepraszam. Ha, ha.
@@ -168,25 +168,25 @@ W oczach tej osoby, którą nazywano klientem, czaił się niepokój.
 **Troubled VIP:** Nie o to…
 **Gregor:** E tam, co za różnica, jak to wygląda z zewnątrz, byle robota była dobrze zrobiona? No więc…
 **Gregor:** Na przykład tak.
-Dziecko nagle uniosło nogę i jednym pchnięciem stopy przewróciło ochroniarza z drugiego biura.
+Gregor nagle uniósł nogę i jednym pchnięciem stopy przewrócił ochroniarza z drugiego biura.
 **Troubled VIP:** Ojej?!
 **Gregor:** Ach! Tylko bez nieporozumień, kliencie. To żadna zdrada…
 Chwilę później w miejsce, gdzie stał ochroniarz, wbiło się mnóstwo ostrzy.
 **Gregor:** Tylko ratunek. Wielkoludzie, mógłbyś okazać trochę wdzięczności~
-Rzucając żarcikami, dziecko zrzuciło wierzchnie okrycie i stanęło przed klientem.
+Rzucając żarcikami, Gregor zrzucił wierzchnie okrycie i stanął przed klientem.
 Bo właśnie w to miejsce spadało ostrze napastnika.
 **Gregor:** Hop!
 Pod zrzuconym okryciem ukazał się ten sam granatowy płaszcz Zwei, który podobno wyglądał tak sztywno.
 A spod rękawicy wyłoniła się stalowa proteza ręki.
 **Gregor:** Ojej, ale ich naciągnęli…
-Z Zweihändera, który zatrzymał ostrze, posypały się iskry jaśniejsze niż żar na końcu papierosa dziecka. Gdyby taki cios spadł na człowieka, przeciąłby go na pół i jeszcze by zostało.
-Ale dziecko przyjmuje go bez trudu.
-Jakby jedna ręka w zupełności wystarczała, by wytrzymać, dziecko wzięło lewą ręką palonego papierosa i strząsnęło popiół.
+Z Zweihändera, który zatrzymał ostrze, posypały się iskry jaśniejsze niż żar na końcu papierosa Gregora. Gdyby taki cios spadł na człowieka, przeciąłby go na pół i jeszcze by zostało.
+Ale Gregor przyjmuje go bez trudu.
+Jakby jedna ręka w zupełności wystarczała, by wytrzymać, Gregor wziął lewą ręką palonego papierosa i strząsnął popiół.
 I mówi tak:
 **Gregor:** No… kliencie? Skończę, zanim dopalę tego papierosa, więc spokojnie postój sobie z tyłu.
 **Gregor:** Bo Zwei jest twoją tarczą.
 
-## Pierwszy oficer Piratów Podwójnego Haka: historia Gregora — Zastępca kapitana Piratów Dwóch Haków
+## Zastępca kapitana Piratów Dwóch Haków: historia Gregora
 
 **Gregor** (*Twinhook Pirates First Mate*): Oh, man...
 Air sighed out of the sofa as the child rested on its cushion. He lifted his legs and placed his leather boot-wearing-feet on the desk.
@@ -247,7 +247,7 @@ With him doing this to every new guest in front of the whole crew, how could the
 Maybe this 'Captain Hook' knew this child's talents. Maybe that's why the child was left to take charge in the Captain's absence.
 Captain Hook didn't seem to mind how annoyed the child was, though. Probably didn't even care to find out.
 
-## Kapitan Klanu Kurokumo: historia Gregora — Wicedowódca Klanu Kurokumo
+## Wicedowódca Klanu Kurokumo: historia Gregora
 
 **Gregor** (*Kurokumo Clan Captain*): Y'know what's cool about alcohol? It makes people honest.
 **Gregor:** It kills your liver, makes you sloppy... lotsa downsides, sure. But I gotta say, it's got its uses.
@@ -1210,10 +1210,10 @@ I hadn't told him the first thing about the thread I wanted. Still, when he head
 | 11202 | Południowa Sekcja 6 Stowarzyszenia Liu: historia Gregora | PL |
 | 11203 | Zastępca kierownika pierwszej klasy G Corp.: historia Gregora | PL |
 | 11204 | Pomoc kuchenna R.P.M.: historia Gregora | PL |
-| 11205 | Fikser Warsztatu Różanego Klucza: historia Gregora | PL |
+| 11205 | Fikser Warsztatu Różany Klucz: historia Gregora | PL |
 | 11206 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora | PL |
-| 11207 | Pierwszy oficer Piratów Podwójnego Haka: historia Gregora | EN (fallback) |
-| 11208 | Kapitan Klanu Kurokumo: historia Gregora | EN (fallback) |
+| 11207 | Zastępca kapitana Piratów Dwóch Haków: historia Gregora | EN (fallback) |
+| 11208 | Wicedowódca Klanu Kurokumo: historia Gregora | EN (fallback) |
 | 11209 | Dziedzic Rodu Edgarów: historia Gregora | EN (fallback) |
 | 11210 | P11210 | EN (fallback) |
 | 11211 | P11211 | EN (fallback) |

@@ -236,7 +236,7 @@
       "en_sha256": "7ac10e204419f0e813ab78a3e686cfdfac008df49b16499a81ab2868d8d1b9f6"
     },
     "dataList[id=132603].desc": {
-      "pl": "od momentu, gdy The Thumb Nursefather wejdzie na pole bitwy, nie używa Pasywu „Znak łowcy”, a zamiast tego zyskuje następujące efekty:\n- przy mniej niż 30 SP przywraca SP do 30\n- na Początku tury zyskuje 3 [SupportProtect]\n<color=#ff6000><mark=#ff000040><b><u>- może stoczyć Starcie niezależnie od Szybkości\n- priorytet: Starcie z Vergiliusem</u></b></mark></color>\n- gdy The Thumb Nursefather wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako nieprzeciwstawiany atak na tego samego celu (2 razy na turę)",
+      "pl": "od momentu, gdy Ojciec Kciuka wejdzie na pole bitwy, nie używa Pasywu „Znak łowcy”, a zamiast tego zyskuje następujące efekty:\n- przy mniej niż 30 SP przywraca SP do 30\n- na Początku tury zyskuje 3 [SupportProtect]\n<color=#ff6000><mark=#ff000040><b><u>- może stoczyć Starcie niezależnie od Szybkości\n- priorytet: Starcie z Vergiliusem</u></b></mark></color>\n- gdy Ojciec Kciuka wygra Starcie i użyje Ataku na cel, następuje po nim „Colpi Sottani” jako nieprzeciwstawiany atak na tego samego celu (2 razy na turę)",
       "kr_sha256": "b57ced488f4101f95961f6b6b4a6837eacebaf1a33fa5f1c6ebed5acc42cfb07",
       "en_sha256": "6944b279c98ac1006cafc65f47373513a22d584d960dcfa32855645b2b528adf",
       "origin": "ai"
@@ -496,7 +496,7 @@
       "en_sha256": "e4ef69957068f1d7e4592b1df07700fc7f2033d2e2f80bf1f1a1303040eb6f7f"
     },
     "dataList[id=133202].desc": {
-      "pl": "jeżeli Teatr Ciał zostanie zniszczony przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce",
+      "pl": "jeżeli Teatr Ciał zostanie zniszczony przez Ojca Serdecznego Palca, powiązana jednostka staje się niedostępna w tej walce",
       "kr_sha256": "fd728a6807bdebfbfc11d4f5a17f70d9323bc286c93cd47ee333824cf6d03aef",
       "en_sha256": "52116575efe989c450d23fa6cbd01413918bf78212e69a2efc7b8db618174f29",
       "origin": "ai"
@@ -507,7 +507,7 @@
       "en_sha256": "ed0b1687fbb937531e3bfffdc76bd27c4658fc55115a6715909207a285f3a559"
     },
     "dataList[id=133203].desc": {
-      "pl": "jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:\n- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10\n- The Ring Nursefather i The Ring Apprentice tracą 10 SP\n- zyskuje po 2 zasobów E.G.O każdej Afinności",
+      "pl": "jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż Ojciec Serdecznego Palca, uruchamiają się następujące efekty:\n- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10\n- Ojciec Serdecznego Palca i Uczennica Serdecznego Palca tracą 10 SP\n- zyskuje po 2 zasobów E.G.O każdej Afinności",
       "kr_sha256": "3b4d7f2677fb05b92bccda1f2dabdf8a36b94fcccabc27dc1615c8f68005cc47",
       "en_sha256": "08e5a21768d5194795438efbe890e25d0c7a984ed8c6ba85d29d438528b9b28b",
       "origin": "ai"
@@ -590,7 +590,7 @@
       "en_sha256": "d593d833270c7afa712d37bf98d667902e4a5907a4a8f6de7f796ef348d37622"
     },
     "dataList[id=133606].desc": {
-      "pl": "jeżeli przy pojawieniu się The Ring Nursefather jednostka ma mniej niż 20 SP, przywraca SP do 20",
+      "pl": "jeżeli przy pojawieniu się Ojca Serdecznego Palca jednostka ma mniej niż 20 SP, przywraca SP do 20",
       "kr_sha256": "9d87a0ad1513e37e7c6cfdf5e76d5ea29cd7ea5cb882e48f47ab67bb70ab97ad",
       "en_sha256": "64879bc846c1340601077ea87a72e17e376de3713a5324ddc26b36daa9f3732c",
       "origin": "ai"
@@ -829,7 +829,7 @@
       "en_sha256": "48737ce10457bc8c7538c2197d0f72e2690a015fb9a4754bcf84f597bf7f9fdb"
     },
     "dataList[id=134202].desc": {
-      "pl": "jeżeli The Middle Nursefather ma [MiddleFatherSwordFour], nie wchodzi w stan [HeatingWireOffSpider]\n\nwskazuje jednostkę posiadającą [MosesRedBreathCharge]",
+      "pl": "jeżeli Ojciec Środkowego Palca ma [MiddleFatherSwordFour], nie wchodzi w stan [HeatingWireOffSpider]\n\nwskazuje jednostkę posiadającą [MosesRedBreathCharge]",
       "kr_sha256": "8afec253e47a3854eab6eb71a837da9467ab875a91e47369d7928738255c643f",
       "en_sha256": "098ecdc603ebc1e672d96c71c637d60a000ed79dc2f2b6fa70016ecc41c6361b",
       "origin": "ai"
@@ -970,7 +970,7 @@
       "origin": "ai"
     },
     "dataList[id=134702].flavor": {
-      "pl": "Wewnątrz urządzenia chlupocze ciecz jak płynny metal, zdolna zmieniać kształt i masę, niemal jak Singularności.\nForma, jaką przyjmuje ciecz, zależy od Prescriptu, który urządzenie otrzyma. Broń, którą produkuje, zależy od informacji o celu i limitu czasu na zabójstwo.\nPewnego dnia, gdy dostał sztylet zbyt mały do tego zadania, postanowił poczekać, aż urządzenie wyprodukuje inną broń. Mimo zbliżającego się terminu ta jednak nie dała mu porządnej broni — musiał więc zabić cel widelcem.",
+      "pl": "Wewnątrz urządzenia chlupocze ciecz jak płynny metal, zdolna zmieniać kształt i masę, niemal jak Osobliwości.\nForma, jaką przyjmuje ciecz, zależy od Prescriptu, który urządzenie otrzyma. Broń, którą produkuje, zależy od informacji o celu i limitu czasu na zabójstwo.\nPewnego dnia, gdy dostał sztylet zbyt mały do tego zadania, postanowił poczekać, aż urządzenie wyprodukuje inną broń. Mimo zbliżającego się terminu ta jednak nie dała mu porządnej broni — musiał więc zabić cel widelcem.",
       "kr_sha256": "6cb6d00065b522760095a60bf67f73ea9e251168a42f0288e81b23953b096f81",
       "en_sha256": "61c4fde0a53536d011301a657d8ed8217d793eb494cabb2872bec3f3a2b2ffa6",
       "origin": "ai"

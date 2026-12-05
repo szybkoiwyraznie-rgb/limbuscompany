@@ -14,12 +14,12 @@
 **Yi Sang:** Ja, na przykład, posługuję się techniką Cinq.
 **Preoccupied Coworker:** Co? Naprawdę? …A, w sumie coś w tym jest, trochę przypomina Stowarzyszenie Cinq.
 **Yi Sang:** Zapożyczyć wystarczy podstawy. Wierna kopia cudzego stylu to styl, który zna każdy, a taki łatwo przejrzeć.
-Dziecko wsunęło miecz do pochwy i mówiło dalej.
+Yi Sang wsunął miecz do pochwy i mówił dalej.
 **Yi Sang:** Nie zaniedbuj obserwacji.
 **Yi Sang:** Co jest ledwie podróbką czy odbiciem w lustrze, nigdy nie stanie się twoje. Radzę raz jeszcze przyjrzeć się innym i zgłębić podstawy.
 **Preoccupied Coworker:** D-dziękuję bardzo!
-Po tych słowach dziecko zeszło z placu i wyszło na zewnątrz.
-Czemu zarówno przypadkowi świadkowie, jak i dziecko, które przed chwilą pobierało nauki, zawsze mówili “pan Yi Sang” z takim uznaniem? Zwykle właśnie dlatego.
+Po tych słowach zszedł z placu i wyszedł na zewnątrz.
+Czemu zarówno przypadkowi świadkowie, jak i ten, kto przed chwilą pobierał nauki, zawsze mówili “pan Yi Sang” z takim uznaniem? Zwykle właśnie dlatego.
 Sprawiał wrażenie chłodnego i oschłego, ale kiedy trzeba było, nie skąpił cennych rad.
 **Yi Sang:** …Zacna ta kawa.
 Choć on sam, rzecz jasna, wcale się nad tym nie zastanawiał.
@@ -27,12 +27,12 @@ Choć on sam, rzecz jasna, wcale się nad tym nie zastanawiał.
 ## Zabójca Rodu Ostrza: historia Yi Sanga
 
 **Yi Sang** (*Blade Lineage Salsu*): Chciałbym ledwie popatrzeć przez okno, lecz tu blask księżyca rozmywa się na papierze i nie sięga serca.
-Dziecko, wciąż z niezadowoleniem mrużąc oczy na okno z papieru, zdawało się nie zwracać na rozmówczynię najmniejszej uwagi.
+Yi Sang, wciąż z niezadowoleniem mrużąc oczy na okno z papieru, zdawał się nie zwracać na rozmówczynię najmniejszej uwagi.
 **Outis** (*Blade Lineage Salsu*): Sam mówiłeś, że chcesz spać w domu krytym dachówką.
 Siorb. Odgłos picia herbaty brzmiał jak pieśń niezadowolenia.
 **Outis:** I to ty, Yi Sangu, chciałeś przenieść się na nowy teren, na południe.
 **Yi Sang:** Nie przeczę, lecz…
-Na ten przytyk dziecko zwane Yi Sangiem powoli opuściło wzrok i spojrzało na rozmówczynię.
+Na ten przytyk Yi Sang powoli opuścił wzrok i spojrzał na rozmówczynię.
 **Yi Sang:** Czyż nie musieliśmy znaleźć nowego miejsca, z którego można ściągać haracz? Sądzę, że wskazałem stosowne rozwiązanie.
 **Outis:** Ty to nigdy nie ustąpisz ani o słowo.
 **Yi Sang:** Ustępować to nie w mojej naturze.
@@ -40,43 +40,43 @@ Na ten przytyk dziecko zwane Yi Sangiem powoli opuściło wzrok i spojrzało na 
 **Yi Sang:** Trud i myślenie ponad potrzebę są dalekie od ideału.
 **Outis:** Mówi to ktoś, kogo nazywają zabójcą, bo zabija ponad potrzebę?
 **Yi Sang:** Przy pracy wolę skupić się bez reszty.
-Pytania i odpowiedzi padały miarowo, aż dziecko z cieniami pod oczami nagle coś sobie przypomniało i dodało:
+Pytania i odpowiedzi padały miarowo, aż Yi Sang, z cieniami pod oczami, nagle coś sobie przypomniał i dodał:
 **Yi Sang:** Ponadto, zda się, pytałaś mnie kiedyś: czemu na co dzień stroję błahe żarty, a gdy chwycę miecz, staję się zimny i twardy jak lód. Czy tak?
 **Outis:** Pytałam.
 **Yi Sang:** Sądzę, że i na to pytanie masz już odpowiedź.
 Siorb.
-Jak gdyby nigdy nic, dziecko przytknęło usta do czarki.
+Jak gdyby nigdy nic, Yi Sang przytknął usta do czarki.
 Mina po drugiej stronie stołu mówiła bardzo wiele, ale tłumaczenie jej byłoby chyba nie na miejscu.
 Prawda?
 
-## Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga — Rozkwitłe E.G.O:: Kamelia
+## Rozkwitłe E.G.O::Kamelia: historia Yi Sanga — Rozkwitłe E.G.O:: Kamelia
 
 **Yi Sang** (*Sojusz Wyzwolenia Techniki*): A zatem… to ta osoba?
-Głos dziecka był dość suchy.
-Z obojętną miną i takim samym głosem patrzyło z góry na kogoś, kogo przed nie przywleczono.
+Głos Yi Sanga był dość suchy.
+Z obojętną miną i takim samym głosem patrzył z góry na kogoś, kogo przed niego przywleczono.
 **Diligent Member** (*Sojusz Wyzwolenia Techniki*): Tak. Nie wiem, czy chodziło o kradzież Enkefaliny… Ta osoba zeszła w pojedynkę aż do podziemi filii.
 **Yi Sang:** …Rozumiem. Możesz odejść.
-Może to był podwładny dziecka. Ten, kto przywlókł skrępowaną osobę, skłonił się dziecku i zniknął gdzieś bez słowa.
+Może to był jego podwładny. Ten, kto przywlókł skrępowaną osobę, skłonił mu się i zniknął gdzieś bez słowa.
 **Yi Sang:** A teraz… mów. Cóż cię tam sprowadziło?
 Wachlarz złożył się z szelestem, a przywleczona osoba zaczęła mówić tonem protestu.
 **Captured Thief** (*???*): T-ty jesteś szefem tych ludzi?
 **Yi Sang:** …Na razie zajmuję takie stanowisko, owszem.
 **Captured Thief:** No weź… Nie wynajęliście sobie przecież tej filii na wyłączność. Ja też schodzę tam z narażeniem życia, żeby coś zarobić. Ubędzie wam, jak się podzielicie?
-Mina dziecka robi się jeszcze bardziej obojętna. Jakby się zastanawiało, o czym ta osoba w ogóle mówi.
+Mina Yi Sanga robi się jeszcze bardziej obojętna. Jakby się zastanawiał, o czym ta osoba w ogóle mówi.
 **Yi Sang:** Zda się, że zaszło tu jakieś nieporozumienie…
 **Captured Thief:** Jakie znowu nieporozumienie! Laboratorium sobie urządziliście, aż się błyszczy… Co, w tej filii nie zostało już Enkefaliny, którą dałoby się upchnąć po kieszeniach?
 **Yi Sang:** To nie jest urządzenie do pozyskiwania Enkefaliny…
 **Captured Thief:** To co niby?!
 Szast!
-Dziecko, jakby nie chciało już tego słuchać, rozpostarło wachlarz jednym zamachem.
+Yi Sang, jakby nie chciał już tego słuchać, rozpostarł wachlarz jednym zamachem.
 Osoba, która przed nim zrzędziła, chyba też była przytłoczona tym dźwiękiem i ostrą wonią, bo na moment połknęła słowa.
 **Captured Thief:** C-co jest? Teraz, jak patrzę, to ty jakiś dziwny jesteś. Z głowy wyrastają ci kwiaty…
 **Yi Sang:** To… rozkwitło.
 **Yi Sang:** Tęsknota mego serca za pewnym dawnym czasem, który pragnąłbym przywołać… przybrała kształt.
-Dziecko podnosi się i powoli podchodzi do osłupiałej twarzy.
+Yi Sang podnosi się i powoli podchodzi do osłupiałej twarzy.
 **Captured Thief:** Iii! N-nie podchodź!
 **Yi Sang:** Nie ma się czego lękać. Wszak, jak twierdzisz, i tak stawiasz życie na szali.
-Dziecko nie zdradza najmniejszej chęci ataku. Raczej zdawało się patrzeć na coś bardzo, bardzo dalekiego.
+Nie zdradza najmniejszej chęci ataku. Raczej zdawał się patrzeć na coś bardzo, bardzo dalekiego.
 **Yi Sang:** Czy… zdarzyło ci się ostatnio ujrzeć prawdziwy kwiat?
 **Captured Thief:** …Na żywo to chyba… nigdy. Za to sztucznych aż do obrzydzenia.
 **Yi Sang:** Tak… W końcu technika odebrała nam nawet to, co niegdyś nas cieszyło i budziło uśmiech.
@@ -87,9 +87,9 @@ Na te słowa przywleczona osoba zmieszała się i zaczęła wodzić oczami, ale�
 **Captured Thief:** Gdyby jej nie było, to w ogóle by mnie już nie było wśród żywych… chyba?
 **Captured Thief:** Słono kosztowała, ale raz uratowała mi życie jakaś ampułka czy coś tam od K Corp.…
 **Yi Sang:** …
-Dziecko na chwilę zamilkło, jakby coś sobie przypominało…
+Yi Sang na chwilę zamilkł, jakby coś sobie przypominał…
 **Yi Sang:** Tak… i w tym jest racja.
-…odpowiedziało, parskając cicho śmiechem.
+…odpowiedział, parskając cicho śmiechem.
 **Captured Thief:** Co?
 **Yi Sang:** Jakoś tak wyszło, że ogłosiłem się jednym z ich przywódców… lecz mój cel różni się nieco od tego, co oni wszyscy wykrzykują.
 **Yi Sang:** Kiedy po raz pierwszy zrobiono sztuczny kwiat, kiedy po raz pierwszy wymyślono fajerwerki…
@@ -98,10 +98,10 @@ Dziecko na chwilę zamilkło, jakby coś sobie przypominało…
 **Captured Thief:** …Ty chyba nie jesteś przy zdrowych zmysłach, co?
 **Yi Sang:** I w tym możesz mieć rację. Wszelako…
 **Yi Sang:** Mnie ta droga wydaje się wielce piękna. A mój duch, gdy o niej myślałem, zda się, rozkwitał pełniej niż kiedykolwiek.
-Duch dziecka był mocny i jasny.
+Duch Yi Sanga był mocny i jasny.
 Jakby nikt nie zdołał go złamać.
 
-## Fikser Biura Trzonowca: historia Yi Sanga — Fikser Biura Trzonowiec
+## Fikser Biura Trzonowiec: historia Yi Sanga
 
 **Yi Sang** (*Molar Office*): Znowu pani wychodzi?
 **Outis** (*Molar Office*): “Znowu”…? Nie podoba mi się ten ton. To wyjście służbowe. Zrozumiano?
@@ -109,29 +109,29 @@ Jakby nikt nie zdołał go złamać.
 **Outis:** To też praca! Żeby dograć sprawy z klientem, trzeba czasem odrobiny alkoholu!
 **Yi Sang:** …Rozumiem. Zatem proszę pić z umiarem.
 **Outis:** Tsk, nie ma pojęcia, ile ja się namęczę dla tego biura…
-Dziecko wyraźnie słyszało to zrzędzenie, ale celowo nie odpowiedziało.
-Po części dlatego, że wiedziało: każde słowo wywoła tylko długą, długą i jałową wojnę na wyczerpanie…
+Yi Sang wyraźnie słyszał to zrzędzenie, ale celowo nie odpowiedział.
+Po części dlatego, że wiedział: każde słowo wywoła tylko długą, długą i jałową wojnę na wyczerpanie…
 A po części dlatego, że dalsze przepychanki z własną przełożoną nie mogły przynieść nic dobrego.
 **Outis:** Ekhm. W każdym razie wychodzę i wrócę, przyjmij to do wiadomości.
 **Outis:** Yi Sang, “tamta sprawa”, którą przyniosłam przedwczoraj, też już niedługo, więc zanim się do niej zabierzemy, pozamykaj wszystkie zaległe zlecenia.
 **Yi Sang:** …Czyż mogłoby być inaczej?
 Trzask.
-Gdy przełożona wyszła, dziecko bez zwłoki wróciło na swoje miejsce i zaczęło porządkować dokumenty.
-W przeciwieństwie do przełożonej, z której rozmowy biła nieporadność w prowadzeniu spraw, dziecko słynęło z tego, że w godzinach pracy nie rozgląda się na boki, tylko pracuje.
-Czyli że cokolwiek dzieje się wokół, ono pilnie wykonuje powierzone mu zadania. Tyle że…
+Gdy przełożona wyszła, Yi Sang bez zwłoki wrócił na swoje miejsce i zaczął porządkować dokumenty.
+W przeciwieństwie do przełożonej, z której rozmowy biła nieporadność w prowadzeniu spraw, Yi Sang słynął z tego, że w godzinach pracy nie rozgląda się na boki, tylko pracuje.
+Czyli że cokolwiek dzieje się wokół, on pilnie wykonuje powierzone mu zadania. Tyle że…
 **Yi Sang:** …
 Do plotek pewnie nie przedostało się już to, że przez jego głowę przewijają się wtedy zawiłe myśli.
-Dziecko wspominało dni, w których odkąd przyszło do biura, z mozołem rozwiązywało kolejne zlecenia.
-Dni, gdy zaczynając od spraw, które niejeden nazwałby błahostkami, krok po kroku dokładało cegiełkę do cegiełki.
-Chwile, gdy omal nie przekroczyło terminu i drżało z niepokoju, albo gdy wrogów było więcej, niż się spodziewało, i życie wisiało na włosku.
-Skoro z tych cegiełek zbudowało w końcu tyle, że ostatnio udało się zdobyć zlecenie od Skrzydła, od samego R Corp., to znaczy pewnie, że biuro dziecka ma już spore uznanie.
-Ten fakt napawał je swoistą dumą, ale…
-Z drugiej strony wciąż nękały je niespokojne myśli.
+Yi Sang wspominał dni, w których odkąd przyszedł do biura, z mozołem rozwiązywał kolejne zlecenia.
+Dni, gdy zaczynając od spraw, które niejeden nazwałby błahostkami, krok po kroku dokładał cegiełkę do cegiełki.
+Chwile, gdy omal nie przekroczył terminu i drżał z niepokoju, albo gdy wrogów było więcej, niż się spodziewał, i życie wisiało na włosku.
+Skoro z tych cegiełek zbudował w końcu tyle, że ostatnio udało się zdobyć zlecenie od Skrzydła, od samego R Corp., to znaczy pewnie, że jego biuro ma już spore uznanie.
+Ten fakt napawał go swoistą dumą, ale…
+Z drugiej strony wciąż nękały go niespokojne myśli.
 Czy niezbyt godna zaufania przełożona sobie poradzi? Owszem, w walce jest świetna i zleceń też potrafi nanosić…
-A skoro samo nie uważa się za kogoś wybitnego, czy wolno tak z marszu brać na siebie wielką sprawę… Takie właśnie myśli.
+A skoro sam nie uważa się za kogoś wybitnego, czy wolno tak z marszu brać na siebie wielką sprawę… Takie właśnie myśli.
 **Yi Sang:** …Fuu. Trzeba by choć na chwilę zaczerpnąć powietrza.
-Dziecko zatrzymało pracowite ręce, wstało i ostrożnie uchyliło okno.
-A potem, słuchając szumu deszczu, odetchnęło głęboko, jakby chciało zmyć z serca ciężki niepokój.
+Yi Sang zatrzymał pracowite ręce, wstał i ostrożnie uchylił okno.
+A potem, słuchając szumu deszczu, odetchnął głęboko, jakby chciał zmyć z serca ciężki niepokój.
 …Choć mętny, podejrzliwy niepokój nie znikał i wciąż budził w nim wątpliwości.
 
 ## Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga
@@ -231,7 +231,7 @@ Thus completed is the mastery of the fist.
 The mastery of an art that, instead of the polymorphous fickleness of the Keys that unnecessarily destroys the outer layer, strikes at the core of the structure.
 Indubitably, that is why I, a structure myself, have selected these fists as my passion.
 
-## Student Pointylizmu Serdecznego: historia Yi Sanga — Student pointylizmu Serdecznego Palca
+## Student Pointylizmu Serdecznego Palca: historia Yi Sanga
 
 The nature of art is what shatters like diffuse reflection of radiance upon the irregular surfaces of fragmented mirror shards.
 It is labyrinthine, unpredictable, completely devoid of any plainly coherent pattern... and unfathomably beautiful.
@@ -932,12 +932,12 @@ Only then did I finally realize...
 |---|---|---|
 | 10102 | Południowa Sekcja 6 Stowarzyszenia Seven: historia Yi Sanga | PL |
 | 10103 | Zabójca Rodu Ostrza: historia Yi Sanga | PL |
-| 10104 | Rozkwitłe E.G.O::Krzew Korzenny: historia Yi Sanga | PL |
-| 10105 | Fikser Biura Trzonowca: historia Yi Sanga | PL |
+| 10104 | Rozkwitłe E.G.O::Kamelia: historia Yi Sanga | PL |
+| 10105 | Fikser Biura Trzonowiec: historia Yi Sanga | PL |
 | 10106 | Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga | PL |
 | 10107 | Pierwszy oficer Pequoda: historia Yi Sanga | EN (fallback) |
 | 10108 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Yi Sanga | EN (fallback) |
-| 10109 | Student Pointylizmu Serdecznego: historia Yi Sanga | EN (fallback) |
+| 10109 | Student Pointylizmu Serdecznego Palca: historia Yi Sanga | EN (fallback) |
 | 10110 | P10110 | PL |
 | 10111 | P10111 | PL |
 | 10112 | P10112 | EN (fallback) |

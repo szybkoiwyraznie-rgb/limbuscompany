@@ -1123,7 +1123,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10711].content": {
-      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy do Wsparcia dostępny jest Hong Lu z Biura Kropki, a nie masz Skupienia【Snajper】",
+      "pl": "Gdy jesteś celem ataku, użyj Umiejętności obrony, gdy do Wsparcia dostępny jest Hong Lu z Biura Kropka, a nie masz Skupienia【Snajper】",
       "kr_sha256": "e0d137ba87ab8257376c0bb3670204cf3e40a4e91778d8aff41bfcb92b63d4a8",
       "en_sha256": "7ff51e202c01d61aa10e002e3bdb7ab0f63482db6da00b46773d402645728cab",
       "origin": "ai"
@@ -2263,7 +2263,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_event_boss_name_jun].content": {
-      "pl": "Jun, Kapitan Klanu Kurokumo",
+      "pl": "Jun, Wicedowódca Klanu Kurokumo",
       "kr_sha256": "7fada5cf1e8cc71b09abbac973d1de3a0b45aec73283e8b2ec696e89572f94f2",
       "en_sha256": "213f8b2e3b071b6173431ec73f28c3ab405d738bc60cbec1eb896da1717a7285",
       "origin": "ai"
@@ -5803,7 +5803,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_black_beast_horse_family_ga].content": {
-      "pl": "Wataha Heishou - Adept Gałęzi Wu Yi Sang + Kandydatka na Głowę Rodu Ishmael",
+      "pl": "Wataha Heishou - Przodownik Gałęzi Wu Yi Sang + Kandydatka na Głowę Rodu Ishmael",
       "kr_sha256": "2f1ba141d77ffb102d39a71e6df9364b403ec7c50da6914e7cf2c5eb76d2ba2c",
       "en_sha256": "8bddef79bca28b0cd5a0c9464a7068de38ac69ff0ae568b9db6c694b066e3cf3",
       "origin": "ai"
@@ -5911,7 +5911,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_full_stop_office].content": {
-      "pl": "Biuro Kropki",
+      "pl": "Biuro Kropka",
       "kr_sha256": "5050ca5ee8c12ed176ec53af225a67bb9d19191622b48deedb910818c7190b41",
       "en_sha256": "a214a1f3b673875e22bec77b00f3642b48a2be4249a1d1525231491968cb358c",
       "origin": "ai"
@@ -6055,7 +6055,7 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_synergy_set_wuthering_heights].content": {
-      "pl": "Wichrowe Wzgórza",
+      "pl": "Wuthering Heights",
       "kr_sha256": "4597398437997bcde19b5a979b586f1d1580f1ffdb0bb588d8910d9bd897a97b",
       "en_sha256": "404fcf69f65aa086b9797b4b9794c128e8102b48b7ea4c5afba4a8363ecb63db",
       "origin": "ai"

@@ -21,7 +21,7 @@
       "en_sha256": "f51cf6d749041b8fc0c9c2d183c7328a79ae128c1ebb4a06c5e1db926903f048"
     },
     "dataList[id=13].content": {
-      "pl": "Drugie dziecko u boku dziecka zachichotało cicho i wyjęło notes.",
+      "pl": "Ishmael, która stała obok, zachichotała cicho i wyjęła notes.",
       "kr_sha256": "3574c5dcdbbb2a9d4d9aa2c69b1f163ce8fd284c2724a7342dc2f7b43244afd1",
       "en_sha256": "b2d463fc1479c34ec5cd7cc225aef76afcb04b114e1cb2b8a9c23613caffae81"
     },
@@ -51,7 +51,7 @@
       "en_sha256": "5a42fdbb93c9d9128e0a7fcb124207116de7b79683dfa4bb50175e1ad92d4a06"
     },
     "dataList[id=19].content": {
-      "pl": "Kiedy drugie dziecko gryzmoliło w notesie, dziecko odetchnęło podejrzliwie i od razu zaczęło manipulować przy trzymanym w ręku terminalu.",
+      "pl": "Kiedy Ishmael gryzmoliła w notesie, Faust odetchnęła podejrzliwie i od razu zaczęła manipulować przy trzymanym w ręku terminalu.",
       "kr_sha256": "0cef1d040a6d5520a7f1c547b5fc1d3c3a4e005228e72548211253f5a0b941b0",
       "en_sha256": "22ce6f3acb9cdbc8cab8fb0fdd5a522fac420569630c8d9c6cfdccade2e41793"
     },
@@ -111,7 +111,7 @@
       "en_sha256": "15d0bcea41fe8ca0eb0039a382e50bcca38bf537dfb17c4763d54c9b742923cf"
     },
     "dataList[id=2].content": {
-      "pl": "Dziecko najwyraźniej z kimś pospiesznie rozmawiało.",
+      "pl": "Faust najwyraźniej z kimś pospiesznie rozmawiała.",
       "kr_sha256": "09a7ab7683b0a93213a8aa577fed170210d95aa469f3c726cfaf11b1d9f7c68a",
       "en_sha256": "a7c230740a310c9f5c04d3259703376025b220a2e14aadf0c265db821758b9d0"
     },
@@ -141,7 +141,7 @@
       "en_sha256": "cb12a9a3076c4f727f2bab665cee29565aee06072ec43a475839dd91a9fa6b3e"
     },
     "dataList[id=35].content": {
-      "pl": "Co takiego zobaczyło dwoje dzieci?",
+      "pl": "Co takiego zobaczyły obie?",
       "kr_sha256": "78b68deb641afcd2f75efe95a4c5bcac6fe3436736bc688e8cd4470571708e0e",
       "en_sha256": "429108aeb14ecfee6baf5dc7d5011794363b30d701c0d6c4e4d9d4c92ebd99e3"
     },
@@ -161,17 +161,17 @@
       "en_sha256": "7043a2a669d4aa838deca157237eaefc12c5623891fd34a66cb5e859571f3789"
     },
     "dataList[id=39].content": {
-      "pl": "Dziecko się rozłączyło i narzuciło na siebie płaszcz Zwei.",
+      "pl": "Faust się rozłączyła i narzuciła na siebie płaszcz Zwei.",
       "kr_sha256": "3a5852e56a6ac6342895a861572c57753ab268bb6b7fe19e59586ef2a36698f3",
       "en_sha256": "2011a9afe562f7b3d7112117714aa146d97e6e5e5701ce64c8b1ede3635f233b"
     },
     "dataList[id=3].content": {
-      "pl": "A przy tym nie zapominało co chwila rozglądać się wokół.",
+      "pl": "A przy tym nie zapominała co chwila rozglądać się wokół.",
       "kr_sha256": "353b7bcc83f1d84ca377e7186a1d114b7a3effd317ceed344d633065ad424b9d",
       "en_sha256": "cd6bb0f07900181b94fe751be606d1c36ec47f60249fda2a7353568e3dcacd0b"
     },
     "dataList[id=40].content": {
-      "pl": "Dotarło do zaułka, w którym roiło się już od wrogów.",
+      "pl": "Dotarła do zaułka, w którym roiło się już od wrogów.",
       "kr_sha256": "725d877119202dc521f76783a60bf2d5de4b7843fd1a8ade0c453b173dd07b71",
       "en_sha256": "46992b2821cb48505d961d2b982fbca2563c9db99337857251e8c4bf5a8e9cc1"
     },
@@ -196,7 +196,7 @@
       "en_sha256": "5510ceff3a3ff4b19b186b5640c38ce91f2057c0f47a23fd2a5f566496d28d36"
     },
     "dataList[id=45].content": {
-      "pl": "Dziecko wprawnym ruchem chwyciło Zweihänder…",
+      "pl": "Faust wprawnym ruchem chwyciła Zweihänder…",
       "kr_sha256": "e41a611bdc899ab63a7b30b6a656b2bf02a8602847bd357135cc736f8b57c995",
       "en_sha256": "941f504185124feee8bd1f6ae99168b38a4e59f6d9113bce9d173bfb19a0d126"
     },
@@ -206,7 +206,7 @@
       "en_sha256": "280c0335df45adf341de397405fcbe84c9384a63f99f633cdba6a919ac65254a"
     },
     "dataList[id=47].content": {
-      "pl": "…i rzuciwszy sucho te słowa, jakby to była błahostka, ruszyło biegiem.",
+      "pl": "…i rzuciwszy sucho te słowa, jakby to była błahostka, ruszyła biegiem.",
       "kr_sha256": "ec6d1fe379c398bc4100d50c872319a5ddc518bfda7c26b3a806f182f9a8c4de",
       "en_sha256": "2bd461a9d41c1278acd567dd1d5cd712e13c911fac2f8179349c81f66c1dc4ea"
     },

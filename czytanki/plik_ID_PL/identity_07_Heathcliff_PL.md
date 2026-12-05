@@ -1181,7 +1181,7 @@ Licznik [Ładunek] Sojusznika przydzielonego na 1. pozycji +5
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 20%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Wild Hunt, Wichrowe Wzgórza                                           |
+| Przynależność             | Wild Hunt, Wuthering Heights                                          |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240822                                                              |
 
@@ -1481,7 +1481,7 @@ Dla celów bez Poczytalności ten sojusznik nakłada o 1 więcej Mocy i Licznika
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Biuro Kropki                                                          |
+| Przynależność             | Biuro Kropka                                                          |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20250109                                                              |
 
@@ -1594,11 +1594,11 @@ Moneta 1: [Trafienie Krytyczne] Przy Mocy [Oddech] powyżej 30 zużywa do 10 Moc
 |          4 | Pycha   | obrona: unik |          4 |        +10 |      1 |           +3 |    1 |
 
 *Od ulepszenia 1:* Na początku tury przy 0 amunicji stosuje się jako „Za osłoną”  
-[Przy Użyciu] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [Wsparcie w zwarciu] (1 raz na turę)  
+[Przy Użyciu] Jeżeli Tożsamość Szef Biura Kropka Hong Lu jest na polu, prosi ją o [Wsparcie w zwarciu] (1 raz na turę)  
 [Koniec Tury] Zyskuje 1 [Skupienie【Snajper】] w następnej turze (1 raz na turę)
 
 *Od ulepszenia 4:* Na początku tury przy 0 amunicji stosuje się jako „Za osłoną”  
-[Przy Użyciu] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [Wsparcie w zwarciu] (1 raz na turę)  
+[Przy Użyciu] Jeżeli Tożsamość Szef Biura Kropka Hong Lu jest na polu, prosi ją o [Wsparcie w zwarciu] (1 raz na turę)  
 [Udany Unik] Zyskuje 3 [Oddech] (maks. 3 razy na turę)  
 [Koniec Tury] Zyskuje 1 [Skupienie【Snajper】] w następnej turze (1 raz na turę)
 
@@ -1610,12 +1610,12 @@ Moneta 1: [Trafienie Krytyczne] Przy Mocy [Oddech] powyżej 30 zużywa do 10 Moc
 |          4 | Pycha   | obrona: blok |          2 |         +8 |      1 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Blok Zdatny do Starcia]  
-[Przy Użyciu] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [Wsparcie w zwarciu] (1 raz na turę)  
+[Przy Użyciu] Jeżeli Tożsamość Szef Biura Kropka Hong Lu jest na polu, prosi ją o [Wsparcie w zwarciu] (1 raz na turę)  
 [Koniec Tury] Zyskuje 1 [Skupienie【Snajper】] w następnej turze (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]
 
 *Od ulepszenia 4:* [Blok Zdatny do Starcia]  
-[Przy Użyciu] Jeżeli Tożsamość Rep Biura Kropka Hong Lu jest na polu, prosi ją o [Wsparcie w zwarciu] (1 raz na turę)  
+[Przy Użyciu] Jeżeli Tożsamość Szef Biura Kropka Hong Lu jest na polu, prosi ją o [Wsparcie w zwarciu] (1 raz na turę)  
 [Wygrane Starcie] Nakłada 1 [Osłabienie Odporności na Przebicie] (1 raz na turę)  
 [Koniec Tury] Zyskuje 1 [Skupienie【Snajper】] w następnej turze (1 raz na turę)  
 Moneta 1: [Moneta Niezniszczalna]
@@ -1845,7 +1845,7 @@ Moneta 1: [Przy Trafieniu] Jeżeli ma [Gotów do boju], ponownie używa monety 1
 |          1 | Żądza  | obrona: kontra |          4 |         +5 |      1 |           +4 |    1 |
 
 *Od ulepszenia 1:* [Kontra Starciowa]  
-Jeżeli Kapitan Klanu Kurokumo Ishmael jest na polu, stosują się poniższe efekty:  
+Jeżeli Wicedowódca Klanu Kurokumo Ishmael jest na polu, stosują się poniższe efekty:  
 - Wszystkie monety tej Umiejętności stają się [Moneta Niezniszczalna]ami  
 - Przy przegranej w starciu Moc Końcowa tej Umiejętności +3  
 [Przy Użyciu] Jeżeli ma [Mur z Chmur], uruchamia bezwarunkowo wszystkie efekty ponownego użycia monet tej Umiejętności  
@@ -1854,7 +1854,7 @@ Moneta 1: [Przy Trafieniu] Jeżeli ma [Kokuuntō], ponownie używa monety 1 raz 
 Moneta 1: [Przy Trafieniu] Jeżeli ma [Gotów do boju], ponownie używa monety 1 raz (1 raz na Umiejętność)
 
 *Od ulepszenia 4:* [Kontra Starciowa]  
-Jeżeli Kapitan Klanu Kurokumo Ishmael jest na polu, stosują się poniższe efekty:  
+Jeżeli Wicedowódca Klanu Kurokumo Ishmael jest na polu, stosują się poniższe efekty:  
 - Wszystkie monety tej Umiejętności stają się [Moneta Niezniszczalna]ami  
 - Przy przegranej w starciu Moc Końcowa tej Umiejętności +4  
 Zadaje +10% obrażeń za każdy 1 rodzaj negatywnego efektu na celu (maks. 100%)  

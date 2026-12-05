@@ -2681,3 +2681,55 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   Czytanki v38 `LCB_Czytanki_PL_2026-12-05_v38.zip` (112 MD, `3 135 044` B,
   SHA-256 `6dd8b008…feb0`; zmienione 21 plików: historie Tożsamości i pliki
   ID 10 Grzeszników, spis — historie z EN bez przekładu 123 → 105).
+
+## E-113 · 2026-12-05 · K18: teksty AI zgodne z formami Tłumacza + zwrotka LC_PL7.1 — patch v46, Czytanki v39
+
+- **Polecenie Właściciela** (po raporcie E-112): „tak, ujednolić co trzeba z
+  wersją tłumacza”, a przed produkcją paczek — zaimportować z Dysku
+  `LC_PL7.1.zip` („delikatne korekty”).
+- **LC_PL7.1:** `7 012 852` B, MD5 `a76aa640…8308` (zgodny z Dyskiem), te same
+  88 plików co `LC_PL7`; różni się 12 scen `identity-01…12` — 443 linie `PL:`,
+  głównie dosłowne „dziecko” (아이) zastąpione imieniem lub zaimkiem
+  Grzesznika z właściwym rodzajem („Yi Sang wsunął miecz…”, „Faust wsunęła
+  nadajnik…”). W repozytorium `zwrotki/tlumacz/LC_PL7.1/` tylko te 12 plików
+  (pakiet częściowy, jak `LC_PL1`), w `REJESTR.json` po `LC_PL7`
+  (`starszy_pakiet: true`). Magazyn: 443 wpisy Tłumacza w `StoryData`
+  zmieniły brzmienie, liczba wpisów bez zmian (`37 617`).
+- **K18 (AI):** ręczna tabela `paczki_ai/K18_spojnosc_reczne.tsv` (113
+  reguł, każda z KR i źródłem: tytuł Tożsamości z `Personalities` albo
+  tekst Tłumacza), `korekta_ai.py podmiany` → `zwrotki/ai/K18_zgodnosc_z_LC_PL7/`
+  (29 plików MD), w rejestrze po `B04`. Zmieniono 361 adresów AI w 65
+  plikach logicznych (469 podmian); wpisy Tłumacza nietknięte, `origin: ai`
+  zachowany. Większość rozbieżności to resztki sprzed LC_PL7 (tytuły
+  Tożsamości z LC_PL5/6). Największe grupy: 인격 osobowość → Tożsamość (64),
+  Kamerdyner → Butler (20), Salsu → Zabójca Rodu Ostrza (18), Rep →
+  Szef/Szefowa (18), Wichrowe Wzgórza → Wuthering Heights (14), Biuro
+  Trzonowca → Trzonowiec (12), szyk „Południowa/Wschodnia Sekcja N
+  Stowarzyszenia X” (16), Biura Kropki → Kropka (10), Chief Butler (10),
+  Kapitan → Wicedowódca Klanu Kurokumo (10), „… Serdecznego/Środkowego” →
+  „… Palca” (18), Różany Klucz (9), Ring → Serdeczny Palec (9), Ryośu →
+  Ryōshū (8), Kapitan Zespołu Dowodzenia → Szef Zespołu Kontroli (8), Piraci
+  Dwóch Haków (8), Heishou Przodownik Gałęzi (8), La Manchalandu (7), Ojciec
+  Serdecznego Palca (7), Zastępca kapitana, Dead Rabbits, Ognista Pięść (po 6),
+  Warp, Devyat' (po 5), Balwierz, Osobliwość, Awangarda Udjat (po 4) i
+  pojedyncze (Proboszcz, Kamelia, Łowca zbiegów, Pracownik ekscyzji, Zespół
+  Dedukcji Terenowej, Pomoc kuchenna, Zielony Świt, Próba Bursztynowego Świtu).
+- **Decyzje:** zgodnie z odpowiedziami Właściciela z E-107 — w tekstach AI
+  „Ojciec X” / „Uczeń X” / „Uczennica X” (pasywki Domu Pająków), interpunkcja
+  i styl bez zmian; przy kobiecie forma żeńska słowa Tłumacza (Agentka
+  porządkowa — Ryōshū, Szefowa porządkowych i Poborczyni siłowa — Outis,
+  Szefowa Outis); przy mężczyźnie forma Tłumacza („Agent porządkowy … Yi Sang”,
+  „Zastępca kapitana” zamiast „Pierwsza Oficer” u Gregora). Bez zmian:
+  „Kompendium Anomalii”, LobbyBGM „Cut Your Rings” / „Fallen Rings”, różnice
+  samego rodzaju, odmiany lub wielkości liter, „E.G.O::”, identyfikatory
+  `[…TheRings]`. `SLOWNIK_TERMINOW.md`: nowa notka i 19 wierszy „K18” w
+  tabeli form wycofanych.
+- **Kontrola:** testy 117/117, `check_repository` OK, `rebuild_store.py
+  --check` OK (bajt w bajt); w magazynie zmieniło się wyłącznie 443 wpisy
+  Tłumacza (StoryData) i 361 wpisów AI, 0 usuniętych.
+- **Wydanie:** patch v46 `LCB_PL_Polski_27030324.zip` (na Dysku
+  `LCB_PL_Polski_27030324_v46.zip`; `7 648 550` B, SHA-256 `504b448c…c887`,
+  `120 960 / 193 512` = `62,51%`); Czytanki v39
+  `LCB_Czytanki_PL_2026-12-05_v39.zip` (112 MD, `3 134 534` B, SHA-256
+  `d57a665b…be39`; zmienione 32 pliki: historie Tożsamości, pliki ID,
+  deploymenty i fabuła z tytułami Tożsamości). v45 i v38 przeniesione do kosza.

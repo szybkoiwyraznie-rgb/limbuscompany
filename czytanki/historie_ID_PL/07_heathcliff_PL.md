@@ -5,38 +5,38 @@
 ## Południowa Sekcja 5 Stowarzyszenia Shi: historia Heathcliffa
 
 **Ishmael** (*Shi Section 5*): Haa, mówiłam… już! Pchnięcia od przodu… nic nie dają!
-Rude dziecko - świst, świst - uchylało się przed ciosami dziecka z długim ostrzem.
+Rudowłosa Ishmael - świst, świst - uchylała się przed ciosami Heathcliffa z długim ostrzem.
 Wrogami nie byli, a jednak była żądza mordu; nie był to trening, a jednak padały rady.
-Te dzieci zawsze się tak biły, więc nikt nie widział powodu, żeby je rozdzielać.
+Tych dwoje zawsze się tak biło, więc nikt nie widział powodu, żeby ich rozdzielać.
 **Heathcliff** (*Shi Section 5*): Ała! Postoisz spokojnie?!
 **Ishmael:** Masz być skrytobójcą, skrytobójcą! Naprawdę nie wiem, jak ty się tu dostałeś!
 **Heathcliff:** Yyy… ty…!
 **Heathcliff:** Jak nikt nie widział, to jest skrytobójstwo, a co innego?!!!
-Oczy mniejszego dziecka zrobiły się wielkie jak spodki.
-Czy to głos, w którym brzmiało więcej żalu, niż się spodziewało, tak je zaskoczył, czy może…
+Oczy mniejszej z dwojga zrobiły się wielkie jak spodki.
+Czy to głos, w którym brzmiało więcej żalu, niż się spodziewała, tak ją zaskoczył, czy może…
 **Ishmael:** No nie. Nie sądziłam, że naprawdę powiesz to na głos.
-Ach, po prostu zatkało je od dziecinnego toku myślenia przeciwnika.
+Ach, po prostu zatkało ją od dziecinnego toku myślenia przeciwnika.
 **Ishmael:** Dość. Ja też już nie wytrzymam. Idę z tym do dyrektora!
 **Heathcliff:** Ej, czekaj… Ej!
-Wyrośnięte dziecko już szykowało się do pogoni, ale zaraz stanęło jak wryte, jakby machnęło na to ręką. Uznało pewnie, że i tak nic to nie da.
-Zamiast tego spojrzało w niebo, ciężko westchnęło i cicho wyrzuciło z siebie to, o czym myślało od zawsze.
+Wyrośnięty Heathcliff już szykował się do pogoni, ale zaraz stanął jak wryty, jakby machnął na to ręką. Uznał pewnie, że i tak nic to nie da.
+Zamiast tego spojrzał w niebo, ciężko westchnął i cicho wyrzucił z siebie to, o czym myślał od zawsze.
 **Heathcliff:** Tsk, jak trzeba zarabiać na życie, to nie ma wyjścia… Sam wiem, że to nie dla mnie.
-Widać to dziecko też nosi w sercu niejedno.
+Widać on też nosi w sercu niejedno.
 
 ## Zespół Królików 4. Stada R Corp.: historia Heathcliffa
 
 **Heathcliff** (*R Corp. 4th Pack Rabbit*): Khaa-ha-ha!
-Dziecko zanosiło się śmiechem radosnym, a zarazem cuchnącym krwią.
+Heathcliff zanosił się śmiechem radosnym, a zarazem cuchnącym krwią.
 **Heathcliff:** Następny! Strzelać dalej!
-Z broni dziecka bez przerwy buchał ogień.
-Jakby puszczenie spustu w ogóle nie wchodziło w grę: na twarzy dziecka rozlany uśmiech, a policzki i ubranie mokną tylko od tryskających raz po raz kropel wrogiej krwi.
+Z jego broni bez przerwy buchał ogień.
+Jakby puszczenie spustu w ogóle nie wchodziło w grę: na twarzy Heathcliffa rozlany uśmiech, a policzki i ubranie mokną tylko od tryskających raz po raz kropel wrogiej krwi.
 **Heathcliff:** Skończyły się naboje!
-Już się zdawało, że błyski wreszcie przygasną, gdy dziecko cisnęło pustą bronią we wroga.
+Już się zdawało, że błyski wreszcie przygasną, gdy Heathcliff cisnął pustą bronią we wroga.
 Rozgrzana do czerwoności broń trafiła prosto w cel, a ubranie przeciwnika w mig stanęło w płomieniach.
 **Heathcliff:** Jak łapami trawy nie rozgrzebiesz, to przegryziesz ją zębami i tyle!
-Dziecko dobywa sztyletu i rzuca się naprzód. Skacze przed siebie jak prawdziwy królik i szatkuje wrogów do ostatniego.
+Heathcliff dobywa sztyletu i rzuca się naprzód. Skacze przed siebie jak prawdziwy królik i szatkuje wrogów do ostatniego.
 **Heathcliff:** Ten kombinezon… cholera, ale mi się podoba! Im więcej zabijam, tym jestem silniejszy!
-Lśniące oczy dziecka wyglądały, jakby było czymś odurzone…
+Jego lśniące oczy wyglądały, jakby był czymś odurzony…
 Ale chyba dobrze się bawi, więc nie ma się czym przejmować. Prawda?
 
 ## Mały Młot N Corp.: historia Heathcliffa

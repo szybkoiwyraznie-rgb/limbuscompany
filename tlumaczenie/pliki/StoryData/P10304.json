@@ -6,7 +6,7 @@
       "en_sha256": "ea1a167924bb4b02a41cf37d720abbd01bf0253ab399fcebf52a61b27fe500f3"
     },
     "dataList[id=10].content": {
-      "pl": "Dziecko oparło o ziemię młot większy od siebie i podniosło się z rześką miną.",
+      "pl": "Don Quixote oparła o ziemię młot większy od siebie i podniosła się z rześką miną.",
       "kr_sha256": "2c4be808b61c7b960d0bdff4af77530f1eab41f2db06c0b87ed48a2ff35eb2de",
       "en_sha256": "11c186a2a1374a6146c3526391cb49c254af7bf95a47cd45ba4b62930290db73"
     },
@@ -21,12 +21,12 @@
       "en_sha256": "234061c654d292f3077b895694723f0e7dcdd89bb5e9a4fb125ac9e19af3906a"
     },
     "dataList[id=13].content": {
-      "pl": "Nawet Młoty z długim stażem były już zmęczone nieustannym ‘oczyszczaniem’, ale po dziecku nie było tego widać ani trochę.",
+      "pl": "Nawet Młoty z długim stażem były już zmęczone nieustannym ‘oczyszczaniem’, ale po niej nie było tego widać ani trochę.",
       "kr_sha256": "12eb2b533de7659d42b57a20d3861a41a21fa7ddf9803f2f87a643ff3f486514",
       "en_sha256": "cf3396679446dea58641837929d75fb26836732b43e16de53880891fdb6c5a6a"
     },
     "dataList[id=14].content": {
-      "pl": "Wręcz przeciwnie: ledwie padł rozkaz, puściło się przed siebie jak opętane.",
+      "pl": "Wręcz przeciwnie: ledwie padł rozkaz, puściła się przed siebie jak opętana.",
       "kr_sha256": "56a5d2fb261fee2eef9c76081a5d8958a42814a269bd4c2a41d6ecbc6e8aaf0b",
       "en_sha256": "de8b36c3baeea70283770e5ce55fc51903d3acf921867c1a054f7ddc66eae64f"
     },
@@ -46,7 +46,7 @@
       "en_sha256": "430bd5729ca2321094db2d2d6c2958b6d75637b28267e35e1bb804806821a462"
     },
     "dataList[id=18].content": {
-      "pl": "Patrząc za dzieckiem, po którym został tylko tuman kurzu, dwa Młoty wymieniały takie uwagi.",
+      "pl": "Patrząc za Don Quixote, po której został tylko tuman kurzu, dwa Młoty wymieniały takie uwagi.",
       "kr_sha256": "79ad345a0a14670a99f045cf1cbf39f42a895b0f08bd33826287b1b4d40846ce",
       "en_sha256": "2ef4efb4180054cdc26b721b64f54353c7d7f19381a8ab9aa3bb6f4928c71fbc"
     },
@@ -56,7 +56,7 @@
       "en_sha256": "d56baf6709b9e3d4c0cc35e3ccdc48bde1810cfae2636a28e0bc25a170888ab3"
     },
     "dataList[id=1].content": {
-      "pl": "Dziecko miało marzenie, jeszcze zanim przywdziało ciężką zbroję oblepioną zakrzepłą krwią.",
+      "pl": "Don Quixote miała marzenie, jeszcze zanim przywdziała ciężką zbroję oblepioną zakrzepłą krwią.",
       "kr_sha256": "9e991a361f6e5a372b8dd7bcd1b824da625d3cea6d480fa26c2cf93cd688c5a8",
       "en_sha256": "2bcbf9647c14bbc896f868aae9459024379b3ff18c655da37d53dd5d1ccf521d"
     },
@@ -96,7 +96,7 @@
       "en_sha256": "fffff78423bffa72c8cc366fafe44010e4b0e13696b4e4829f33bd91f41e6c86"
     },
     "dataList[id=27].content": {
-      "pl": "Bo tym, którzy stali przed dzieckiem, nie starczało już sił nawet na to, by zamarznąć ze strachu.",
+      "pl": "Bo tym, którzy stali przed nią, nie starczało już sił nawet na to, by zamarznąć ze strachu.",
       "kr_sha256": "22e194ccc9ecbd1ed051ca8d14e9f34682a912523c99cac87906935a70900165",
       "en_sha256": "e5d028199c8d484aacf33f67aeeeea5e58993b10bf2e1af83405043d322fdbf1"
     },
@@ -111,7 +111,7 @@
       "en_sha256": "9d9cad829dff68272be71b030361a35a9ffb8290a017f018a58daa36141c852b"
     },
     "dataList[id=2].content": {
-      "pl": "Gdyby gdzieś w Mieście istniał sąd, chciałoby spuszczać na zło młot sprawiedliwości… sędziowski młotek.",
+      "pl": "Gdyby gdzieś w Mieście istniał sąd, chciałaby spuszczać na zło młot sprawiedliwości… sędziowski młotek.",
       "kr_sha256": "f2205ac36532caa9ab1194d7f73833af8f442a8a7c52dd498b651b22ca09b406",
       "en_sha256": "449f646f20588553396e072539b6abe5434e9fdf7b4018f33408f04b2a72bdc8"
     },
@@ -171,17 +171,17 @@
       "en_sha256": "b8ffd717ea8b334a531093044c1db01d98d390546d15fa749c88aa11c5007481"
     },
     "dataList[id=40].content": {
-      "pl": "Kto wie, może dziecko po prostu chciało wierzyć tylko w to, w co chciało wierzyć.",
+      "pl": "Kto wie, może Don Quixote po prostu chciała wierzyć tylko w to, w co chciała wierzyć.",
       "kr_sha256": "c39b858803a0a3a8d0f5d7480b17e6566c6237c588eeceb7a5a20d01fd1ca750",
       "en_sha256": "69932eb92746d5ef985bb0abe7578a69ce57cf49e4ce111bdacead64e059f67f"
     },
     "dataList[id=4].content": {
-      "pl": "Dziecko miało też wielki talent do czytania w skupieniu.",
+      "pl": "Miała też wielki talent do czytania w skupieniu.",
       "kr_sha256": "03c298f1f85f28c62171c7799644502ac607e2f28fc5ae5bd97833bfc1cae676",
       "en_sha256": "94ad59da70cc8bb49042a72c6cdcd49ebb1ce551544d4007ff27498a818e7f75"
     },
     "dataList[id=5].content": {
-      "pl": "Choć przez to nabrało nawyku, że gdy w nic się akurat nie wpatruje, gada bez przerwy…",
+      "pl": "Choć przez to nabrała nawyku, że gdy w nic się akurat nie wpatruje, gada bez przerwy…",
       "kr_sha256": "965569156199009e908e9b2331b676cd2d9e4bd56a86548a41a8ebb762d82562",
       "en_sha256": "224b998d6c93e50bce7c8ccf964f1c913ed0f687d63f4d3ce5e580afeabd5ec4"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "896ab31c5fbb5c5285503b5203f4fdfd87cc867230e1b98478e7ab14bde14257"
     },
     "dataList[id=7].content": {
-      "pl": "Wraz z tym okrzykiem oczy dziecka rozbłysły. Blask był co prawda nieco mętny, ale jednak był.",
+      "pl": "Wraz z tym okrzykiem jej oczy rozbłysły. Blask był co prawda nieco mętny, ale jednak był.",
       "kr_sha256": "bafa586f461d6e3646814a835c270b0c061e64c5d8c964f924137516ec885c78",
       "en_sha256": "1ef181b62e571fa81f00ecddcb87fd38caa488d3e4c76bded64f79ecb4eaf820"
     },

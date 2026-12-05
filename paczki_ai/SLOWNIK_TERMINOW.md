@@ -9,6 +9,8 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 
 > **Aktualizacja 30.11.2026 (E-107, zwrotka Tłumacza `LC_PL5`):** decyzja Właściciela „Tłumacz decyduje — zmień wszystko na terminy Tłumacza” (interpunkcja AI bez zmian). Zwrotki `K15` (nazwy: ten sam KR co wpis Tłumacza → jego przekład; dawne nazwy AI w tekstach → nazwy Tłumacza z odmianą; `tools/spojnosc_tlumacza.py`) i `K16` (terminy statusów, E.G.O Gift, X Corp., opisy wyborów według wzoru Tłumacza; `tools/terminy_tlumacza.py`). Wiersze tabeli poniżej i §1–§3 uwzględniają `LC_PL5`; przy rozbieżności z dziennikiem paczek obowiązuje ta tabela.
 
+> **Aktualizacja 5.12.2026 (E-113, po zwrotce Tłumacza `LC_PL7`):** polecenie Właściciela „tak, ujednolić co trzeba z wersją tłumacza”. Zwrotka `K18` (`paczki_ai/K18_spojnosc_reczne.tsv`) dostosowała teksty AI do tytułów Tożsamości Tłumacza (`Personalities *.title`) i terminów z `LC_PL7` — tabela niżej (wiersze „K18”). Bez zmian: interpunkcja i styl, formy „Ojciec X” / „Uczeń X”, żeńskie formy tego samego słowa (Fikserka, Szefowa, Dowódczyni, Docentka, Zarządczyni), wielkość liter tam, gdzie była jedyną różnicą. „Kompendium Anomalii” (환상체 도감, UI) zostaje — Tłumacz użył „katalog Anomalii” tylko raz w opowiadaniu i „dziennik obserwacji” w notatkach Dantego.
+
 ### Formy wycofane → forma Tłumacza
 
 | Dawna forma AI | Forma Tłumacza (`LC_PL5`, E-107) | Źródło |
@@ -33,6 +35,26 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 | Impreza z piniatą (Umiejętność Tożsamości 1100403) | **Pañata Party** — tylko ta Umiejętność; Anomalia/wróg zostaje „Impreza z piniatą~!” jak u Tłumacza | LC_PL6 (bez wpisów AI do zmiany) |
 | Farbiarnia w statusie 염색실 (ThreadDye, EN Dyed Thread) | **Barwiona Nić**; „Farbiarnia” tylko lokacja RPG (Piętro -2) | homonim (K17, poprawka K15) |
 | Grand Magasin Sisyphe; Biuro Świtu; Biuro Klina; Szkoła Korporyzmu | **Dom Towarowy Sisyphe** (D. Domu Towarowego Sisyphe, Ms. Domu Towarowym Sisyphe — K17); **Biuro Jutrzenka**; **Biuro Klin**; **Korporyzm** | LC_PL5 (K15) |
+| Sekcja N Południowego / Wschodniego / Zachodniego / Północnego Stowarzyszenia X (협회 N과) | **Południowa / Wschodnia / Zachodnia / Północna Sekcja N Stowarzyszenia X**; dyrektor: **Dyrektor(ka) Południowej Sekcji N Stowarzyszenia X** (skróty „Stow.”, „Zach.” zostają tam, gdzie były) | tytuły Tożsamości Tłumacza (K18) |
+| Kamerdyner(ka), Główny kamerdyner / Główna Kamerdynerka (버틀러, 치프 버틀러) | **Butler**, **Chief Butler** (także dla kobiet: „Butler Wuthering Heights Faust”; Butlera, Butlerzy) | tytuły Tożsamości, LC_PL7 (K18) |
+| Wichrowe Wzgórza (워더링하이츠); Martwe Króliki (데드레빗츠) | **Wuthering Heights**; **Dead Rabbits** (nieodmienne) | Tłumacz (K18) |
+| Piraci Podwójnego Haka; Pierwszy oficer (쌍갈고리 해적단 부선장) | **Piraci Dwóch Haków**; **Zastępca kapitana** (także Smee) | Tłumacz (K18) |
+| Salsu Rodu Ostrza (검계 살수); Mentor Rodu Ostrza (검계 우두머리) | **Zabójca Rodu Ostrza** (살수 = zabójca); **Przywódca Rodu Ostrza** | tytuły Tożsamości (K18) |
+| Rep X (대표) | **Szef / Szefowa X** („Szef Biura Kropka Hong Lu”, „Szefowa Outis”) | Tłumacz (K18) |
+| Kapitan Klanu Kurokumo (흑운회 부조장) | **Wicedowódca Klanu Kurokumo** (także Jun) | tytuł Tożsamości (K18) |
+| Adept(ka) Watahy Heishou - Gałąź X, Sfora Heishou (흑수 - X 필두) | **Wataha Heishou - Przodownik Gałęzi X**; **Wataha Heishou - Gałąź X** (필두 = Przodownik) | tytuły Tożsamości (K18) |
+| Biuro Kropki, Biuro Trzonowca, Biuro Ognistej Pięści, Warsztat Różanego Klucza, Stocznia Trzonowca | nazwa nieodmienna jak u Tłumacza: **Biuro/Biura Kropka**, **Trzonowiec**, **Ognista Pięść**, **Warsztat/Warsztatu Różany Klucz**, **Stoczni Trzonowiec** | tytuły Tożsamości (K18) |
+| Diewiat'; La Manchalandy | **Devyat'**; **La Manchalandu** (D.) | Tłumacz (K18) |
+| Cyruliczka / Fryzjer, Kapelan / Ksiądz La Manchalandu (이발사, 신부) | **Balwierz**, **Proboszcz La Manchalandu** | tytuły Tożsamości (K18) |
+| Student / Docent Fowizmu Serdecznego, Młodszy Brat Środkowego | **… Serdecznego Palca**, **… Środkowego Palca** (tytuł pełny) | tytuły Tożsamości (K18) |
+| The Ring Nursefather, Apprentice, Ringu, Fauvist Student of the Ring (약지 아비/제자/스튜던트) | **Ojciec Serdecznego Palca**, **Uczeń / Uczennica …**, **Serdeczny Palec**, **Student fowizmu Serdecznego Palca** (decyzja Właściciela: „Ojciec X” / „Uczeń X”) | Tłumacz (K18) |
+| Kapitan Zespołu Dowodzenia (지휘팀 팀장) | **Szef Zespołu Kontroli** (지휘팀 = Zespół Kontroli) | LC_PL7 P10207 (K18) |
+| Singularność (특이점) | **Osobliwość** | Tłumacz (K18) |
+| pociąg WARP (워프 열차) | **pociąg Warp** | Tłumacz (K18) |
+| osobowość (인격, w opisach mechaniki) | **Tożsamość** | glossary 인격 (K18) |
+| Ryośu | **Ryōshū** | kanon (K18) |
+| Świt Zieleni (녹빛 여명); Próba Bursztynowego Zmierzchu dla 호박색 여명 | **Zielony Świt**; **Próba Bursztynowego Świtu** (여명 = Świt, 어스름 = Zmierzch) | Tłumacz (K18) |
+| Krzew Korzenny (개화 E.G.O:: 동백); Sous-chef R.P.M. (조수); Ch'unokkun; Pracownik wycinania; Egzekutorka T Corp.; Zespół Śledczy LCD; Zespół Szpicy Udjat; Agent Oczyszczania L3; Szef Wydziału G Corp. | **Kamelia**; **Pomoc kuchenna R.P.M.**; **Łowca zbiegów**; **Pracownik ekscyzji**; **Poborca siłowy**; **Zespół Dedukcji Terenowej LCD**; **Zespół N Awangardy Udjat LCA**; **Agent porządkowy N. poziomu W Corp.** / **Szef porządkowych** (przy kobiecie: Agentka porządkowa, Szefowa porządkowych, Poborczyni siłowa); **Dyrektor G Corp.** | tytuły Tożsamości (K18) |
 | inne nazwy jednostek, Umiejętności, Anomalii i efektów | forma Tłumacza z `LC_PL5`/`LC_PL6` (pełna lista: `paczki_ai/K15_spojnosc_z_tlumaczem.tsv`, część B; zmiany LC_PL6: `paczki_ai/K17_spojnosc_z_tlumaczem.tsv`) | K15, K17 |
 
 #### Wcześniejsze formy wycofane (E-090…E-104)

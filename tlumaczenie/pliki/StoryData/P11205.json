@@ -11,7 +11,7 @@
       "en_sha256": "aea6afa16437e03ff13136ae928c5e21428c60a848993c4fd57a8653f2648b3d"
     },
     "dataList[id=11].content": {
-      "pl": "Kiedy po robocie wraca do biura, dziecko zawsze robi to samo w tym samym miejscu.",
+      "pl": "Kiedy po robocie wraca do biura, Gregor zawsze robi to samo w tym samym miejscu.",
       "kr_sha256": "612c36567303ddcc0d2b38482ba5a5db4764977f5b6febe0cc04726376de43eb",
       "en_sha256": "ea470a283125c3687ae027bf9871ea34dc0a2c5879a9391c52dc6a34c3440137"
     },
@@ -31,7 +31,7 @@
       "en_sha256": "b3b54a600dcbae13c52dbbddce06f81a6869c5b3bc763792126940942e747093"
     },
     "dataList[id=15].content": {
-      "pl": "Osoba, która przyniosła dziecku kawę, rzuciła jeszcze jakiś żart i odpaliła własnego papierosa.",
+      "pl": "Osoba, która przyniosła Gregorowi kawę, rzuciła jeszcze jakiś żart i odpaliła własnego papierosa.",
       "kr_sha256": "1df24ed3baa66f7272ac03640c9fc909cac62eb4df2a501bc3319fb5412aaf74",
       "en_sha256": "39fd68bd03cadeb58f6f2ec99469ae0cb6779c78b0873b8072c42fff47442219"
     },
@@ -71,17 +71,17 @@
       "en_sha256": "21f551b69a3d7e0b58fc3568e6218573f1ddadf289d36849623616135e9a6c3c"
     },
     "dataList[id=22].content": {
-      "pl": "Pfuu. Dziecko wypuszcza dym i uśmiecha się gorzko.",
+      "pl": "Pfuu. Gregor wypuszcza dym i uśmiecha się gorzko.",
       "kr_sha256": "6b83e726db7553a33d5953d867861427a10a9ec62808755136c2e974800d2ac0",
       "en_sha256": "112a6b9cdff5f4aa2c4fcee32993ef6cc726522a25c2aa4b878b8b22a216edbd"
     },
     "dataList[id=23].content": {
-      "pl": "Tak jak mówiono, dziecko jest w końcu tylko człowiekiem i samo wiedziało, że z każdym dniem coraz bardziej zżera je zmęczenie.",
+      "pl": "Tak jak mówiono, Gregor jest w końcu tylko człowiekiem i sam wiedział, że z każdym dniem coraz bardziej zżera go zmęczenie.",
       "kr_sha256": "66e68261daa1fda9275f33fdfda706f075e292250afc1916977d4b99519d4043",
       "en_sha256": "2749840705fd0101f556a116f4f654f20f8904e7192341f9f141dc3aaf5ba4c7"
     },
     "dataList[id=24].content": {
-      "pl": "Ale dziecko ma marzenie.",
+      "pl": "Ale Gregor ma marzenie.",
       "kr_sha256": "3ba182b424e505d64ca99559c8be3cfdeb27ff084e3bded19b3828dee9393610",
       "en_sha256": "70c4d513cd0cc0d415990c95103aebd6cb91efdf5226b0d13e457e6723d0bf63"
     },
@@ -106,7 +106,7 @@
       "en_sha256": "27d46cad401fa2b0323bb445f3de07354cac9655c0baadb7f756d46d811f3fbd"
     },
     "dataList[id=29].content": {
-      "pl": "Mówiąc to, dziecko pomachało ręką, w której trzymało kawę.",
+      "pl": "Mówiąc to, Gregor pomachał ręką, w której trzymał kawę.",
       "kr_sha256": "d01272aeafc0e0c11bd17d0f7e1a26d9622a8e6dcbb9afdb9e53759057c129a3",
       "en_sha256": "21acc41665f97ca7988250cb5cbc0b79a7968075645c1b50f6ace5c74162abf0"
     },
@@ -116,17 +116,17 @@
       "en_sha256": "06291b224a144910230c82e405033b9c44430e653d65e3e83990a7a1576c2cdd"
     },
     "dataList[id=30].content": {
-      "pl": "Ręka, z której raz wysuwa się piła łańcuchowa, raz sztylet, a raz bucha ogień. To była “jego własna maszyna”, nad którą dziecko głowiło się w pocie czoła.",
+      "pl": "Ręka, z której raz wysuwa się piła łańcuchowa, raz sztylet, a raz bucha ogień. To była “jego własna maszyna”, nad którą Gregor głowił się w pocie czoła.",
       "kr_sha256": "00b6555ec919fba4331cb9993f4adeea220ede407c1c19500ce1f63212639bbd",
       "en_sha256": "3663f7a209f887f42446d36a2ce8b0a62f07a18415edcfcf6834effe9cc36171"
     },
     "dataList[id=31].content": {
-      "pl": "Nie miało pieniędzy ani na zatwierdzenie w Stowarzyszeniu Tres, ani na produkcję seryjną, więc harowało jak wół, ale mimo wszystko czuło, że i tak ma szczęście.",
+      "pl": "Nie miał pieniędzy ani na zatwierdzenie w Stowarzyszeniu Tres, ani na produkcję seryjną, więc harował jak wół, ale mimo wszystko czuł, że i tak ma szczęście.",
       "kr_sha256": "9f7cb6f2dfd7f5d2df8089ba5334c5d9459832d55133866f1259a85fbbc20cda",
       "en_sha256": "fff27022144e5faf66a2d09ebc9619357a27576a4e1eeb49ddbcf9feb032a68e"
     },
     "dataList[id=32].content": {
-      "pl": "Bo gdyby nawet maszyny dłubane w pojedynkę wymagały zatwierdzenia, musiałoby bez gadania porzucić marzenie.",
+      "pl": "Bo gdyby nawet maszyny dłubane w pojedynkę wymagały zatwierdzenia, musiałby bez gadania porzucić marzenie.",
       "kr_sha256": "03394b1c6dd3f0971d36ea7c2e32b7a5f7b8394984c041284e83cc3eabb3b0e4",
       "en_sha256": "75313d76ccd18ed8fab5c7527a8eb7b943960045c3bce0e42c335f401a8792e3"
     },
@@ -136,12 +136,12 @@
       "en_sha256": "e101b3e0b4a61de2973f8de618c5b1642b5e8c3a96d0dc22c37c9dfe13cf4602"
     },
     "dataList[id=34].content": {
-      "pl": "Dziecko tylko zachichotało i zgasiło papierosa.",
+      "pl": "Gregor tylko zachichotał i zgasił papierosa.",
       "kr_sha256": "b1855f8c5e2b725c6ebd3023736d786334652a3932aee31b7ace22a142d22a12",
       "en_sha256": "7b2832e68f6d46c5656dca5afdd2e690f662ae65829220e2af10213bd338c5c9"
     },
     "dataList[id=35].content": {
-      "pl": "Nie musiało odpowiadać. Czy to prawda, czy nie, i tak nic nie zmieni faktu, że teraz musi się zbierać do roboty.",
+      "pl": "Nie musiał odpowiadać. Czy to prawda, czy nie, i tak nic nie zmieni faktu, że teraz musi się zbierać do roboty.",
       "kr_sha256": "015183bdb303cefbb4edbe269271fbd9e6577dbbaafe4f13d8167158a0aa0d4e",
       "en_sha256": "2948475fb2530a3f6e01f4febebd2fcb1e99331ea4c410a21333d5776c86d702"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "91634ec0b1bceabebe2f6b9508e7c19b7be587d683d6879a7113ee07bdeb90c2"
     },
     "dataList[id=4].content": {
-      "pl": "Praca dziecka w terenie zawsze tak wygląda. Bierze na siebie najcięższą robotę biura i zaraz rusza w kolejne miejsce. I tak w kółko.",
+      "pl": "Praca Gregora w terenie zawsze tak wygląda. Bierze na siebie najcięższą robotę biura i zaraz rusza w kolejne miejsce. I tak w kółko.",
       "kr_sha256": "d1c23950a75dca12ca0d7cb89a896d1f65712eced42c648bd5e0263c3dee71e1",
       "en_sha256": "39a01853d34eda3bdaeb12cb1a1a9d00cd4d5fd4cef242191d875691e0127372"
     },

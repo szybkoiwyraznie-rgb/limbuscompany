@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=600405].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Juna, Kapitana Klanu Kurokumo:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- gdy HP jednostki po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy;\njeżeli na polu jest mniej niż 5 sojuszników z Klanu Kurokumo (poza tą jednostką), przywołuje do 5 sojuszników (łącznie Zdeterminowanych Członków Klanu Kurokumo i Spiętych Członków Klanu Kurokumo; nowo przywołane jednostki wchodzą na pole z 30 Poczytalności)",
+      "pl": "w tej walce stosuje następujące efekty na Juna, Wicedowódcy Klanu Kurokumo:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>\n- gdy HP jednostki po raz pierwszy spadnie do 50% lub mniej, tura natychmiast się kończy;\njeżeli na polu jest mniej niż 5 sojuszników z Klanu Kurokumo (poza tą jednostką), przywołuje do 5 sojuszników (łącznie Zdeterminowanych Członków Klanu Kurokumo i Spiętych Członków Klanu Kurokumo; nowo przywołane jednostki wchodzą na pole z 30 Poczytalności)",
       "kr_sha256": "6971d23c49db608430b4d3b8bed23c04e82a556aecfd1c80e80a24e6344aecbc",
       "en_sha256": "524ef6d46a883c8683762da9d021876fc8dc5b0197ae814484520c052b9c7826",
       "origin": "ai"
@@ -265,7 +265,7 @@
       "origin": "ai"
     },
     "dataList[id=601305].desc": {
-      "pl": "w tej walce stosuje następujące efekty na Juna, Kapitana Klanu Kurokumo:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
+      "pl": "w tej walce stosuje następujące efekty na Juna, Wicedowódcy Klanu Kurokumo:\n- Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)\n- <color=#ff6000><mark=#ff000040><b><u>otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)</u></b></mark></color>",
       "kr_sha256": "61bd5015dd3d8a9f9625e9ef3e7ae0a905fa7accad9082d09de7032821abd33e",
       "en_sha256": "a5e1ba0e5b09ba79dd3e753ed371e6f2647dda6547bccd1c9d9f55d289331d3d",
       "origin": "ai"

@@ -531,7 +531,7 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 
 ### Zapiski #2 - 985.2.24
 
-- Poznałem Moses, Liderki Zespołu Śledczych Rozumowań Na Miejscu LCD.
+- Poznałem Moses, Liderki Zespołu Dedukcji Terenowej LCD.
 
 - W przeciwieństwie do mnie, który może powiedzieć tylko, czy istota jest Zniekształceniem czy nie, przez mglisty odczut fal częstotliwości, tak to ująć… Ona zdaje się mieć zdolność jakiegoś bezpośredniego dostrzegania i bycia świadkiem potencjalnych Zniekształceń w innych ludziach. Naprawdę tajemnicza moc, przyznaję jej to.
 
@@ -1265,9 +1265,9 @@ Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia 
 
 - Jedną grupą byli ci, którzy marzyli o pewnego dnia powrocie do S Corp. — ludzie, którzy byli z Kim w Bambusowym Kapeluszu od czasów w S Corp.
 
-- Druga grupa była złożona z ludzi, którzy szukali wyłącznie wolności życia swoim mieczem. Kim powiedział, że powrót do S Corp. nie był wielkim priorytetem dla Salsusów, którzy zarabiali na życie wyznaczaniem miecza.
+- Druga grupa była złożona z ludzi, którzy szukali wyłącznie wolności życia swoim mieczem. Kim powiedział, że powrót do S Corp. nie był wielkim priorytetem dla Zabójców, którzy zarabiali na życie wyznaczaniem miecza.
 
-- I Kim przeszedł Zniekształcenie… w środku wszystkiego, tracąc obie strony. Ci, którzy wybrali pozostanie przy nim, zostali zabici przez własnego lidera, a gdy Ród Ostrza tak się przerzedził, Salsusi, którzy nie mieli jasnego celu, opuścili go i rozeszli się po świecie.
+- I Kim przeszedł Zniekształcenie… w środku wszystkiego, tracąc obie strony. Ci, którzy wybrali pozostanie przy nim, zostali zabici przez własnego lidera, a gdy Ród Ostrza tak się przerzedził, Zabójcy, którzy nie mieli jasnego celu, opuścili go i rozeszli się po świecie.
 
 - Aeng-du jest jedyną, która pozostała przy nim do końca. A teraz stała się oficjalną członkinią LCD.
 
@@ -1327,7 +1327,7 @@ Z tego, co usłyszałem od Grzeszników w Tożsamościach, Klan jest w jakimś k
 
 ### Zapiski #2 - 985.2.28
 
-- Podczas gdy pomagaliśmy Hohenheimowi z dochodzeniem Tylnej Drzwi, przypadkowo natknęliśmy się na jedną z galerii Serdecznego — konkretnie Fowistów. Jeśli liczyć Korytarz Callisto, Nursefathera Serdecznego, za „galerię”, to chyba jest to druga galeria Serdecznego, którą widzieliśmy.
+- Podczas gdy pomagaliśmy Hohenheimowi z dochodzeniem Tylnej Drzwi, przypadkowo natknęliśmy się na jedną z galerii Serdecznego — konkretnie Fowistów. Jeśli liczyć Korytarz Callisto, Ojca Serdecznego Palca, za „galerię”, to chyba jest to druga galeria Serdecznego, którą widzieliśmy.
 
 - Kira wydawała się strasznie pod wrażeniem niektórych wypchanych zwierząt tam, a… muszę przyznać, niektóre z nich były dość zjarane, nawet jak na mnie. Co do reszty… Cóż. Nie czuję, żeby musiały być tu opisywane.
 
@@ -1389,7 +1389,7 @@ Widziałem ich wyłamujących ludziom ramiona i wysadzających im szczęki tylko
 
 - Ich członkowie wykonują te tak zwane „Z-zlecenia” bez pytania. Zastanawiam się, kto wysyła te wiadomości…
 
-- Nursefather Wskaziciela i jego Apprentice, których spotkaliśmy, otrzymali swoje Z-zlecenia na urządzeniu, ale zdaje się, że inni członkowie Wskaziciela otrzymują swoje na papierowych karteczkach dostarczanych przez Messengersów — co rodzi pytanie: czy Z-zlecenia da się doręczać także innymi metodami? Maile… albo telefon, może?
+- Ojciec Wskaziciela i jego Uczennica, których spotkaliśmy, otrzymali swoje Z-zlecenia na urządzeniu, ale zdaje się, że inni członkowie Wskaziciela otrzymują swoje na papierowych karteczkach dostarczanych przez Messengersów — co rodzi pytanie: czy Z-zlecenia da się doręczać także innymi metodami? Maile… albo telefon, może?
 
 - Z tego, co widziałem i słyszałem do tej pory, zdaje się, że w Wskazicielem są stanowiska zwane „Proselytes”, „Proxies” i „Messengers”… ale informacje o ich hierarchii i dokładnych rolach wciąż są nieznane.
 
@@ -1399,7 +1399,7 @@ Widziałem ich wyłamujących ludziom ramiona i wysadzających im szczęki tylko
 
 - Dom Pająków podobno powstał przez pięć Palców ze wspólnym celem. Palce — przynajmniej te, które miałem okazję poznać — wcale nie wydają się tym typem, który mógłby kiedykolwiek zgodzić się co do czegoś… Dowiedzenie się, że faktycznie mogli się zebrać i współpracować, było trochę zaskakujące. Zastanawiam się, czy wspólnie działały już przy czymś innym za kulisami.
 
-- Organizacja składa się z pięciu „Nursefatherów”, wybranych po jednym z każdego Palca, i pięciu „Apprentice”, wciągniętych, by wypełnić lukę po odejściu Ryōshū.
+- Organizacja składa się z pięciu „Ojców”, wybranych po jednym z każdego Palca, i pięciu „Uczniów”, wciągniętych, by wypełnić lukę po odejściu Ryōshū.
 
 - Wymyślili grandilokwentne terminy dla tego, co zebrali się stworzyć — „najpotężniejszego zabójcę”, „ostrze tnące wszystko”… ale to były naprawdę tylko inne sposoby na przyodzianie prawdziwego celu ich organizacji: wychowanie i wytrenowanie kogoś z uzdolnieniem do władania Arayashiki i obróceniem go w coś w rodzaju żywego Spopielacza Pojęć. Tym kimś okazała się Ryōshū, nasza Grzesznica #4… i choć większość jej członków nie przeżyła, by tego zobaczyć, Dom i tak osiągnął swój cel — ostatecznie.
 
@@ -1721,11 +1721,11 @@ Czuję przy tym chyba coś podobnego do tego, co czuję, patrząc na gwiazdę i 
 
 ### Zapiski #1 - 984.12.14
 
-- Torby, które noszą Kamerdynerzy, zwą się „torbami wymiarowymi”, czyli dimension case. Wygląda to całkiem wygodnie — można przechowywać rzeczy większe, niż sugeruje ich zewnętrzny wygląd. Może to trochę jak Tylne Drzwi Mephistophelesa.
+- Torby, które noszą Butlerzy, zwą się „torbami wymiarowymi”, czyli dimension case. Wygląda to całkiem wygodnie — można przechowywać rzeczy większe, niż sugeruje ich zewnętrzny wygląd. Może to trochę jak Tylne Drzwi Mephistophelesa.
 
 - Rozmiar i pojemność każdej torby wymiarowej zależą od wykonania. Im droższa, tym większa pojemność i mniejszy zewnętrzny rozmiar.
 
-- W tych torbach wymiarowych podobno nie da się upchnąć człowieka. Może to jak pociągi WARP — muszą odróżniać ludzi od przedmiotów.
+- W tych torbach wymiarowych podobno nie da się upchnąć człowieka. Może to jak pociągi Warp — muszą odróżniać ludzi od przedmiotów.
 
 ## Lustrzane światy
 
@@ -1777,7 +1777,7 @@ Czuję przy tym chyba coś podobnego do tego, co czuję, patrząc na gwiazdę i 
 
 - Chciałem zapytać, czy mógłbym się też nauczyć jej używać, ale przegapiłem okazję, bo Kira zapytała pierwsza… Ale skoro Grzesznicy nie mogą używać, zdaje się, że dotyczyłoby to również mnie.
 
-- Zastanawiam się, czy mógłbym używać Shin (心) zanim straciłem wspomnienia. Vespa powiedziała, że ktoś, kto nigdy ani razu nie rozważał swoich grzechów — jak Nursefather Środkowego — byłby niezdolny nawet do pojęcia i użycia takiej mocy w pierwszej kolejności. Każe mi się zastanawiać, jakim człowiekiem byłem, zanim moja głowa została zamieniona na zegar.
+- Zastanawiam się, czy mógłbym używać Shin (心) zanim straciłem wspomnienia. Vespa powiedziała, że ktoś, kto nigdy ani razu nie rozważał swoich grzechów — jak Ojciec Środkowego Palca — byłby niezdolny nawet do pojęcia i użycia takiej mocy w pierwszej kolejności. Każe mi się zastanawiać, jakim człowiekiem byłem, zanim moja głowa została zamieniona na zegar.
 
 ### Zapiski #3 - 985.3.4
 
@@ -1895,7 +1895,7 @@ Tak jak mówiła Ishmael… zastanawiam się, czy nie za wcześnie na Wielkie Je
 
 - Wszyscy Krwiożercy mają czerwone oczy. Ale to nie najłatwiejsza metoda odróżnienia ich od ludzi, bo to też najczęstszy kolor bojowych wszczepień ocznych. I byłoby to całkowicie bezużyteczne, gdyby wymienili całą głowę na protezę, jak ja.
 
-- Mają silne zdolności regeneracyjne, więc zabicie ich jest strasznie trudne, jeśli mają dość krwi do skonsumowania. Jednym ze sposobów, by powstrzymać ich regenerację, jest jednak zmiażdżenie im głowy… Mieliśmy z tego piekło na pokładzie pociągu WARP, dzięki unikatowości środowiska pociągu, która czyniła to opcję nieosiągalną dla nas.
+- Mają silne zdolności regeneracyjne, więc zabicie ich jest strasznie trudne, jeśli mają dość krwi do skonsumowania. Jednym ze sposobów, by powstrzymać ich regenerację, jest jednak zmiażdżenie im głowy… Mieliśmy z tego piekło na pokładzie pociągu Warp, dzięki unikatowości środowiska pociągu, która czyniła to opcję nieosiągalną dla nas.
 
 - Głowa naprawdę zdaje się być kluczowym elementem sprawności tych metod „regeneracji”. Głowa musiała być nienaruszona, żeby Ubezpieczenie Na Życie działało, żeby ampułki K Corp. działały, i tak dalej. …No, konkretnie mózg.
 
@@ -2021,7 +2021,7 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 ### Zapiski #4 - 985.3.5
 
-- Moses, Liderka Zespołu Śledczych Rozumowań Na Miejscu (OSIR) LCD, przeprowadziła badania sugerujące, że zjawisko Zniekształcenia przechodzi przez trzy stadia: Wczesne, Środkowe i Późne, jak choroba. Hohenheim też kiedyś powiedział, że na końcu zjawiska Zniekształcenia czeka los Anomalii. Czy to znaczy, że gdy objawy pogorszą się poza późne stadium, Zniekształcenie zamienia się w Anomalię?
+- Moses, Liderka Zespołu Dedukcji Terenowej (OSIR) LCD, przeprowadziła badania sugerujące, że zjawisko Zniekształcenia przechodzi przez trzy stadia: Wczesne, Środkowe i Późne, jak choroba. Hohenheim też kiedyś powiedział, że na końcu zjawiska Zniekształcenia czeka los Anomalii. Czy to znaczy, że gdy objawy pogorszą się poza późne stadium, Zniekształcenie zamienia się w Anomalię?
 
 - Ezra wspomniała przy okazji, że jest też coś zwanego stadium „Inkubacji” — ale nie sądzę, żeby to rozróżnienie robiło wielką różnicę, jeśli nie można bezpośrednio zobaczyć albo poczuć znaków ostrzegawczych zjawiska Zniekształcenia.
 
@@ -2099,7 +2099,7 @@ Limbus Company chyba dzieli je według tych samych klas.
 
 - Jeśli coś dzielą między sobą wydobyte E.G.O i Rozkwitłe E.G.O, to to, że zdają się przyjmować formę broni, pancerzy albo narzędzi, bez wyjątku. To zdaje się być miejsce, gdzie różnią się najbardziej od Zniekształceń, które transformuje i zniekształca ludzkie ciało.
 
-- Sora, Apprentice Wskaziciela z Domu Pająków, powiedziała, że potrzeba „niechwiejnego przekonania o tym, co dobre i co złe”, żeby Rozkwitnąć swoim E.G.O. Kiedy jednak myślę o Ahab i Dongrangu… to przekonanie nie musi koniecznie być „właściwe”, przypuszczam.
+- Sora, Uczennica Wskaziciela z Domu Pająków, powiedziała, że potrzeba „niechwiejnego przekonania o tym, co dobre i co złe”, żeby Rozkwitnąć swoim E.G.O. Kiedy jednak myślę o Ahab i Dongrangu… to przekonanie nie musi koniecznie być „właściwe”, przypuszczam.
 
 - E.G.O, które Kim w Bambusowym Kapeluszu Rozkwitł na końcu, zdawało się być trochę niestabilne. Czy to znaczy, że wciąż brakuje mu przekonania? To jak mógł w ogóle przejawić jedno?
 

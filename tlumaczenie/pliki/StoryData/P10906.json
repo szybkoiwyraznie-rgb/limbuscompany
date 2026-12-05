@@ -21,12 +21,12 @@
       "en_sha256": "2775059f1be90012fcb10def39f4150afe7831f4288af3bf2b6a6e6a2ed582e3"
     },
     "dataList[id=13].content": {
-      "pl": "Dziecko zbeształo kolegę i westchnęło przeciągle.",
+      "pl": "Rodion zbeształa kolegę i westchnęła przeciągle.",
       "kr_sha256": "1d354c257b640b74dc99f6df7151e852f305901fbb37159cbd75cb5ed1db1945",
       "en_sha256": "30546f5128bf76e24a2639fbef6c090e6cd954132c96ad5eb8731fe4ecd885ff"
     },
     "dataList[id=14].content": {
-      "pl": "Dwoje dzieci wykonywało zadanie w ukryciu. Konkretnie tak zwaną ochronę osób wyznaczonych, jeden ze sposobów działania Stowarzyszenia Zwei.",
+      "pl": "Oboje wykonywali zadanie w ukryciu. Konkretnie tak zwaną ochronę osób wyznaczonych, jeden ze sposobów działania Stowarzyszenia Zwei.",
       "kr_sha256": "560805b969a2c6db17c0649f6a6079ffa006c75e3afbbb9ce281024f56bdb126",
       "en_sha256": "1d86451f81f04c338fc511d023835f7a7e83143278125b070a81c9fe3bf75215"
     },
@@ -46,12 +46,12 @@
       "en_sha256": "76bd6dc6f427514f9e4d37424bd8daa3b3b026860509bd9536024ba4085a45fa"
     },
     "dataList[id=18].content": {
-      "pl": "Ale dziecko wygląda, jakby było mu to nie w smak.",
+      "pl": "Ale Rodion wygląda, jakby było jej to nie w smak.",
       "kr_sha256": "06abaa27ab8de3ecdbb3f9aad99f4dbbf1776d9cb4713e8405d5f8912ec5d2ed",
       "en_sha256": "6c39f81fbbb8ce944296add5e74d435cfc6417a1b03b945938f1a318bf05d7e0"
     },
     "dataList[id=19].content": {
-      "pl": "Nic dziwnego, bo ochronę osób wyznaczonych powierzono mu tylko dlatego, że umie udawać i wszędzie się wkręcić…",
+      "pl": "Nic dziwnego, bo ochronę osób wyznaczonych powierzono jej tylko dlatego, że umie udawać i wszędzie się wkręcić…",
       "kr_sha256": "e72e0ccc00450797429cd07f2c0b7ca1501bb03b1a1c11f145ea5feb08a879d3",
       "en_sha256": "a3b82c9e7c5a4a0c113a0e6833a42acd2bff2fdb3c9e359c4822c9d27725d4d6"
     },
@@ -61,7 +61,7 @@
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
     },
     "dataList[id=20].content": {
-      "pl": "…a wcale nie dlatego, że samo tego chciało.",
+      "pl": "…a wcale nie dlatego, że sama tego chciała.",
       "kr_sha256": "4951cbf8cc02d48a0d187e356b0c707970cdf4c22dc795856f5afcdc8b60a247",
       "en_sha256": "15e001fc671e85817da7636245026ef63c81f3ffbef83d680a95806b8481cd35"
     },
@@ -71,7 +71,7 @@
       "en_sha256": "784c7376e2cf0f4ba2769d69fa7f996b174cfc63688ea62ff742a85c53875245"
     },
     "dataList[id=22].content": {
-      "pl": "…Chyba jednak dziecko nie jest tu całkiem bez winy.",
+      "pl": "…Chyba jednak Rodion nie jest tu całkiem bez winy.",
       "kr_sha256": "5e854269a04a0a5b66b0450fa04d944f25db0430a112a39b30a6ba44f663a4a9",
       "en_sha256": "cd58afc513bac8e6e16a1b63c37fc9080dd93dd9cbada6ea0ed66703da92cea4"
     },
@@ -86,7 +86,7 @@
       "en_sha256": "1f851b17d5432c021cda450e47d93f473a32b2ec83e1e1c9ef70ba175de03835"
     },
     "dataList[id=25].content": {
-      "pl": "Dziecko obok w mgnieniu oka zmięło gazetę i wstało.",
+      "pl": "Heathcliff w mgnieniu oka zmiął gazetę i wstał.",
       "kr_sha256": "a1fa0315b7d2b0e27ac2ed8a7d69f683de123cb559405c7f8f8e230395d80c80",
       "en_sha256": "b57365f8376ec208c0c9f0dfc665e32112dc9f7ca671b8b72b772052251b1cdb"
     },
@@ -101,7 +101,7 @@
       "en_sha256": "6ee25a2c7b3159d10fd32acd83bdb61aa7c85a3b7a5961257a03f4fd38e6ff97"
     },
     "dataList[id=28].content": {
-      "pl": "Jedno dziecko podekscytowane, drugie poirytowane…",
+      "pl": "Ona podekscytowana, on poirytowany…",
       "kr_sha256": "43c92a7c1b782786d339bb3d25080e51a7cafa9dfb49df4c88f7aee465e03390",
       "en_sha256": "62e0f37d549d5c78a298eb4ec39768625e7666ef2439808246bd0b1182b7b355"
     },
@@ -201,7 +201,7 @@
       "en_sha256": "c04888c86706e326bcd0a316caf8a9c0cbf9aad97a561183ba6a54d02cced992"
     },
     "dataList[id=46].content": {
-      "pl": "Mówiąc to, dziecko stanęło przed klientem w charakterystycznej postawie obronnej.",
+      "pl": "Mówiąc to, Rodion stanęła przed klientem w charakterystycznej postawie obronnej.",
       "kr_sha256": "c69e71f97ddc72afc1015e91d0ccb6483748cab6847a5a37b33f700bde0afa67",
       "en_sha256": "01450b5692b1ba76d796b30e69f7ada165c1e2cbfa103bd099a9718eb0f83ff5"
     },
@@ -221,12 +221,12 @@
       "en_sha256": "5e311caf6a0de18d052cd064ccab4aca8132980d6a1b89cd07fb9504ceb99174"
     },
     "dataList[id=5].content": {
-      "pl": "Dziecko siedziało na ławce w czarnych jak smoła okularach przeciwsłonecznych.",
+      "pl": "Rodion siedziała na ławce w czarnych jak smoła okularach przeciwsłonecznych.",
       "kr_sha256": "731e21ee2b620307f404c674a975d175fdae82b9581b406daafd779552f4ce1c",
       "en_sha256": "7ce211fdef17349c92d42f75df9b9a8973351fae0a548556cae49e6448c29521"
     },
     "dataList[id=6].content": {
-      "pl": "A obok siedziało drugie dziecko, święcie przekonane, że w żadnym razie nie może wyglądać podejrzanie.",
+      "pl": "A obok siedział Heathcliff, święcie przekonany, że w żadnym razie nie może wyglądać podejrzanie.",
       "kr_sha256": "e7928e61ad7e84beab2e8c20ff6094b113ffb2305c3d942e89f5f09eab281979",
       "en_sha256": "406b5055930aea32ef680dc8e44a4debbc03653b5c19b85bbfb3397baf69ae49"
     },

@@ -497,7 +497,7 @@ Przy ataku słabą lub śmiertelną dla celu stroną zadaje +10% obrażeń
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Biuro Trzonowca                                                       |
+| Przynależność             | Biuro Trzonowiec                                                      |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20231004                                                              |
 
@@ -923,7 +923,7 @@ Jeżeli Umiejętność E.G.O zużywa 7+ zasobów E.G.O, zadaje dodatkowo +5% obr
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Wichrowe Wzgórza                                                      |
+| Przynależność             | Wuthering Heights                                                     |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240328                                                              |
 
@@ -2438,7 +2438,7 @@ Jeżeli Dom Pająków: Uczeń ze Środkowego Palca Ishmael jest na polu bitwy wr
 
 *od ulepszenia 1*
 
-Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pająków Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku sceny albo podczas spotkania, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Otrzymuje -20% obrażeń  
 - Przy trafieniu zyskuje 1 [Wzrost Poziomu Ataku] (2 razy na turę)
@@ -2474,7 +2474,7 @@ Jeżeli Dom Pająków: Uczeń ze Środkowego Palca Ishmael jest na polu bitwy wr
 
 *od ulepszenia 2*
 
-Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pająków Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku sceny albo podczas spotkania, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Otrzymuje -20% obrażeń  
 - Przy trafieniu zyskuje 1 [Wzrost Poziomu Ataku] (2 razy na turę)
@@ -2554,7 +2554,7 @@ Jeżeli Dom Pająków: Uczeń ze Środkowego Palca Ishmael jest na polu bitwy wr
 
 *od ulepszenia 3*
 
-Jeżeli ginie na początku sceny albo podczas spotkania, Miecz Domu Pająków Ryōshū zyskuje poniższe efekty:  
+Jeżeli ginie na początku sceny albo podczas spotkania, Ostrze Domu Pająków Ryōshū zyskuje poniższe efekty:  
 - Zyskuje 1 [Splot]  
 - Otrzymuje -20% obrażeń  
 - Przy trafieniu zyskuje 1 [Wzrost Poziomu Ataku] (2 razy na turę)
@@ -2714,7 +2714,7 @@ Moneta 2: [Trafienie Krytyczne] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [
 [Przy Użyciu] Zyskuje 2 [Oddech]  
 [Przy Użyciu] Zyskuje +3 Licznika [Oddech]  
   
-[Więź]: Biuro Jutrzenka Rep Gregor  
+[Więź]: Biuro Jutrzenka Szef Gregor  
 - [Przy Użyciu] Zyskuje 1 [Braterstwo Świtu] (1 raz na Umiejętność)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: Jeżeli cel jest w stanie [Konwersja Amplitudy] lub [Splątanie Amplitudy], ta moneta zadaje +50% obrażeń  
@@ -2723,7 +2723,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 2 [Drżenie]
 Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]  
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 1: [Przy Trafieniu] Zadaje obrażenia Przebijające równe 100% końcowych obrażeń tej monety  
-Moneta 1: [Więź]: Biuro Jutrzenka Rep Gregor  
+Moneta 1: [Więź]: Biuro Jutrzenka Szef Gregor  
 - Zadaje +30% obrażeń  
 - [Przy Trafieniu] Zwiększa Licznik [Drżenie] o 2
 
@@ -2734,7 +2734,7 @@ Moneta 1: [Więź]: Biuro Jutrzenka Rep Gregor
 [Przy Użyciu] Zyskuje 2 [Oddech]  
 [Przy Użyciu] Zyskuje +3 Licznika [Oddech]  
   
-[Więź]: Biuro Jutrzenka Rep Gregor  
+[Więź]: Biuro Jutrzenka Szef Gregor  
 - [Przy Użyciu] Zyskuje 1 [Braterstwo Świtu] (1 raz na Umiejętność)  
 Moneta 1: [Moneta Niezniszczalna]  
 Moneta 1: Jeżeli cel jest w stanie [Konwersja Amplitudy] lub [Splątanie Amplitudy], ta moneta zadaje +50% obrażeń  
@@ -2744,7 +2744,7 @@ Moneta 1: [Przy Trafieniu] Nakłada +2 Licznika [Drżenie]
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Wrażliwość na Przebicie] (1 raz na turę)  
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 1: [Przy Trafieniu] Zadaje obrażenia Przebijające równe 100% końcowych obrażeń tej monety  
-Moneta 1: [Więź]: Biuro Jutrzenka Rep Gregor  
+Moneta 1: [Więź]: Biuro Jutrzenka Szef Gregor  
 - Zadaje +30% obrażeń  
 - [Przy Trafieniu] Zwiększa Licznik [Drżenie] o 2
 
@@ -2806,7 +2806,7 @@ Moneta 2: [Więź]: Biuro Klin Fikser Sinclair
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Drżenie]  
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 3: [Przy Trafieniu] Zadaje obrażenia Przebijające równe 15% końcowych obrażeń tej monety  
-Moneta 3: [Więź]: Biuro Jutrzenka Rep Gregor  
+Moneta 3: [Więź]: Biuro Jutrzenka Szef Gregor  
 - Zadaje +20% obrażeń  
 - [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 - [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
@@ -2833,7 +2833,7 @@ Moneta 1: [Więź]: Biuro Jutrzenka Fikser Faust
 - Zadaje +20% obrażeń  
 - [Przy Trafieniu] Nakłada 3 [Oparzenie]  
 - [Przy Trafieniu] Uruchamia [Konwersja Amplitudy] w [Drżenie - Żar]  
-Moneta 1: [Więź]: Biuro Jutrzenka Rep Gregor  
+Moneta 1: [Więź]: Biuro Jutrzenka Szef Gregor  
 - Zadaje +20% obrażeń  
 - [Przy Trafieniu] Nakłada 2 [Oparzenie]  
 - [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
@@ -2953,10 +2953,10 @@ Na koniec ataku, przy 25+ [Przewaga], stosuje „Szyk klina” (1 raz na turę)
 
 *od ulepszenia 3*
 
-Gdy sojusznik Tożsamości Biura Jutrzenka Rep Gregor używa Umiejętności „Brzask”, stosuje poniższe efekty:  
-- [Więź]: Biuro Klin Rep Outis  
+Gdy sojusznik Tożsamości Biura Jutrzenka Szef Gregor używa Umiejętności „Brzask”, stosuje poniższe efekty:  
+- [Więź]: Biuro Klin Szefowa Outis  
 · [Przy Użyciu] Zadaje +30% obrażeń  
-· [Przy Użyciu] Sojusznik Tożsamości Biura Klin Rep Outis zyskuje 1 [Braterstwo Świtu]  
+· [Przy Użyciu] Sojusznik Tożsamości Biura Klin Szefowa Outis zyskuje 1 [Braterstwo Świtu]  
   
 Na początku tury zamienia jedną podstawową Umiejętność według stosów [Braterstwo Świtu]  
 · Przy 4 [Braterstwo Świtu] zamienia tę Umiejętność w „…Wszystkie jednostki, gotowość do zderzenia.”  

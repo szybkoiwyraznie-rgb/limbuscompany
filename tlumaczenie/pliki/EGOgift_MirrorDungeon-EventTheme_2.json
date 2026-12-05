@@ -1261,7 +1261,7 @@
       "origin": "ai"
     },
     "dataList[id=9790].simpleDesc[abilityID=97901].simpleDesc": {
-      "pl": "Zadaje dodatkowe obrażenia, gdy zadaje obrażenia Talizmanem Sfory Heishou - Mao",
+      "pl": "Zadaje dodatkowe obrażenia, gdy zadaje obrażenia Talizmanem Watahy Heishou - Gałąź Mao",
       "kr_sha256": "65af3342b28f733ae47be5b069c2c4bf831cf9496956f3ae5eb57e2e688ea0c7",
       "en_sha256": "b3437c5f14790bcb5273fc7848a53e3a74dd3ba8e79ee954ace4c2633fd09c6e",
       "origin": "ai"
@@ -1273,7 +1273,7 @@
       "origin": "ai"
     },
     "dataList[id=9791].desc": {
-      "pl": "Na koniec tury Tożsamości Sfory Heishou - Odgałęzienie Mao zyskują w następnej turze 2 [Agility]\n\nJeżeli Szybkość jest wyższa niż celu lub podczas ataków nieopartych, zadaje +10% obrażeń Cięcia za każde (różnica Szybkości/3) (maks. 30%)\n\nJeżeli Szybkość jest wyższa niż celu, otrzymuje -10% obrażeń za każde (różnica Szybkości/3) (maks. 30%)",
+      "pl": "Na koniec tury Tożsamości Watahy Heishou - Gałąź Mao zyskują w następnej turze 2 [Agility]\n\nJeżeli Szybkość jest wyższa niż celu lub podczas ataków nieopartych, zadaje +10% obrażeń Cięcia za każde (różnica Szybkości/3) (maks. 30%)\n\nJeżeli Szybkość jest wyższa niż celu, otrzymuje -10% obrażeń za każde (różnica Szybkości/3) (maks. 30%)",
       "kr_sha256": "4049d3fd3b147b1426a742e6b6b1bb164db2e2227bf1866bd575ecad1d9bd962",
       "en_sha256": "bd7ee46aa3699dea426ccdd1d6edfc7da306d5c9a7b48a48cbd1e356b4b20258",
       "origin": "ai"
@@ -1357,7 +1357,7 @@
       "origin": "ai"
     },
     "dataList[id=9793].simpleDesc[abilityID=97933].simpleDesc": {
-      "pl": "Zadaje dodatkowe obrażenia, gdy zadaje obrażenia Talizmanem Sfory Heishou - Mao",
+      "pl": "Zadaje dodatkowe obrażenia, gdy zadaje obrażenia Talizmanem Watahy Heishou - Gałąź Mao",
       "kr_sha256": "65af3342b28f733ae47be5b069c2c4bf831cf9496956f3ae5eb57e2e688ea0c7",
       "en_sha256": "b3437c5f14790bcb5273fc7848a53e3a74dd3ba8e79ee954ace4c2633fd09c6e",
       "origin": "ai"

@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=0].content": {
-      "pl": "Dziecku nie zostało nic. Za to straconych rzeczy miało aż nadto.",
+      "pl": "Faust nie zostało nic. Za to straconych rzeczy miała aż nadto.",
       "kr_sha256": "52dc8b927d813a2d6fa157bc599133f856e53e6d9b4814c9175522c2047cc346",
       "en_sha256": "afabf56150db70806534c19ef5071c8d681154a31b8109ece3e17ea79a0552de"
     },
@@ -36,7 +36,7 @@
       "en_sha256": "8dfb2e81b496fbc239662d0fa3084abf9af00f80ba0a78bf0b68f3fd60a1efa1"
     },
     "dataList[id=16].content": {
-      "pl": "Dziecko cicho westchnęło,",
+      "pl": "Faust cicho westchnęła,",
       "kr_sha256": "06e4cb9b44be83243e5879a90aa4baf063df92474564b748f3bcd72b8e9a595a",
       "en_sha256": "86080603a99a8125e15d322dee08f5098e6d279ba65ed6891f3e2889586dc0c1"
     },
@@ -61,12 +61,12 @@
       "en_sha256": "f8102f206952434783da8c22386b66024efe41886af922d36c0087b0419fd02b"
     },
     "dataList[id=3].content": {
-      "pl": "Po tym krótkim meldunku dziecko wsunęło nadajnik do kieszeni.",
+      "pl": "Po tym krótkim meldunku Faust wsunęła nadajnik do kieszeni.",
       "kr_sha256": "dcd7a19bad558d937e0a8e27ac85e28ff43211d3c7dce4cd517c24088ebadac9",
       "en_sha256": "a3f42cb24e6f8968e2637e7b12cf93acbdb7f6557593b1515579222ea11ff088"
     },
     "dataList[id=4].content": {
-      "pl": "Świat, na który dziecko spoglądało jednym okiem…",
+      "pl": "Świat, na który spoglądała jednym okiem…",
       "kr_sha256": "7e5160a99cb7b2a62b82ba80e585ac572bdfb0924a4ede88c7578b56d9edee89",
       "en_sha256": "b5840271d19abfce7b881f2e9f98b6dc670fc8bd87b6db2d6508cd426f95d8f8"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "30f95d3e232d33dc393e32ee698769eb9212d600a3455b2486761c4f0c47b36f"
     },
     "dataList[id=7].content": {
-      "pl": "Dziecko zadało pytanie komuś, kto nie mógł odpowiedzieć.",
+      "pl": "Faust zadała pytanie komuś, kto nie mógł odpowiedzieć.",
       "kr_sha256": "c60b5802b4fbd7b51c9c561323c1b609cd0aa33f9232c44ef2d290a575451047",
       "en_sha256": "4b7ae0f9a7c7810230ab9e7161293be0d0ee04e90d37d80021b44a69505c4208"
     },

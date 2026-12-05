@@ -520,7 +520,7 @@ Gdy wróg ginie, Sojusznik z najwyższą Poczytalnością zyskuje w następnej t
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Warsztat Różanego Klucza                                              |
+| Przynależność             | Warsztat Różany Klucz                                                 |
 | Słowa kluczowe            | Drżenie, Ładunek                                                      |
 | Data aktualizacji         | 20230601                                                              |
 
@@ -2522,9 +2522,9 @@ Moneta 1: [Przy Trafieniu] Jeżeli ta moneta jest 3. używaną monetą, nakłada
 
 *od ulepszenia 1*
 
-Na początku tury zyskuje [L'Hommage] równy liczbie Tożsamości Uczniów Ringu na polu (1 raz na spotkanie)  
+Na początku tury zyskuje [L'Hommage] równy liczbie Tożsamości Studentów Serdecznego Palca na polu (1 raz na spotkanie)  
   
-Na początku tury losowo nakłada (liczba Tożsamości Uczniów Ringu na polu) [Wzrost Poziomu Ataku] albo [Wzrost Poziomu Obrony] na 2 losowe Tożsamości Uczniów Ringu (maks. 2, 1 raz na spotkanie; najpierw Uczniowie Fowizmu Ringu)
+Na początku tury losowo nakłada (liczba Tożsamości Studentów Serdecznego Palca na polu) [Wzrost Poziomu Ataku] albo [Wzrost Poziomu Obrony] na 2 losowe Tożsamości Studentów Serdecznego Palca (maks. 2, 1 raz na spotkanie; najpierw Studenci fowizmu Serdecznego Palca)
 
 #### Pasywka bojowa: Fowizm - Dzikie barwy
 
@@ -2542,9 +2542,9 @@ Po spełnieniu 1 z poniższych warunków, na koniec tury zyskuje 1 [Le Fauvisme 
 
 *od ulepszenia 2*
 
-Na początku tury zyskuje [L'Hommage] równy liczbie Tożsamości Uczniów Ringu na polu (1 raz na spotkanie)  
+Na początku tury zyskuje [L'Hommage] równy liczbie Tożsamości Studentów Serdecznego Palca na polu (1 raz na spotkanie)  
   
-Na początku tury losowo nakłada (liczba Tożsamości Uczniów Ringu na polu) [Wzrost Poziomu Ataku] albo [Wzrost Poziomu Obrony] na 2 losowe Tożsamości Uczniów Ringu (maks. 2, 1 raz na spotkanie; najpierw Uczniowie Fowizmu Ringu)
+Na początku tury losowo nakłada (liczba Tożsamości Studentów Serdecznego Palca na polu) [Wzrost Poziomu Ataku] albo [Wzrost Poziomu Obrony] na 2 losowe Tożsamości Studentów Serdecznego Palca (maks. 2, 1 raz na spotkanie; najpierw Studenci fowizmu Serdecznego Palca)
 
 #### Pasywka bojowa: Fowizm - Dzikie barwy
 
@@ -2571,7 +2571,7 @@ Nakłada o 1 więcej [Rwana Barwa [Rouge]], [Rwana Barwa [Bleu]] i [Touche Hardi
 Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji:  
 - Jeżeli liczba Rezonansu Żądzy jest nieparzysta, nakłada o 1 więcej Mocy [Krwawienie]  
 - Jeżeli liczba Rezonansu Żądzy jest parzysta, nakłada o 1 więcej Mocy [Zatonięcie]  
-- Jeżeli ta Tożsamość należy do frakcji Ringu, na początku walki zyskuje 1 [Wzrost Poziomu Ataku] albo 1 [Wzrost Poziomu Obrony]
+- Jeżeli ta Tożsamość należy do frakcji Serdecznego Palca, na początku walki zyskuje 1 [Wzrost Poziomu Ataku] albo 1 [Wzrost Poziomu Obrony]
 
 #### Kwestie
 

@@ -15,51 +15,51 @@
 **Don Quixote:** Zaiste!
 **Faust:** …Proszę na razie usiąść. I tak niedługo zobaczy pani pociąg na własne oczy.
 **Don Quixote:** Hu-haaa!!!!!! N-niechaj tak będzie!
-Tylko że dziecko nie mogło jeszcze wiedzieć,
-czemu starsza koleżanka przerwała mu właśnie w tym miejscu.
+Tylko że Don Quixote nie mogła jeszcze wiedzieć,
+czemu starsza koleżanka przerwała jej właśnie w tym miejscu.
 Czemu jej odpowiedzi były tak zwięzłe i jasne.
-Niedługo jednak dziecko poznało prawdę.
+Niedługo jednak poznała prawdę.
 **Faust:** …Fantazje fantazjami, nie mam nic przeciwko nim, pani Don Quixote.
 **Don Quixote:** T-to jest…
 **Faust:** Ale proszę pamiętać, że rzeczywistość może się od nich mocno różnić.
-Niedługo potem dziecko stanęło oko w oko z wnętrzem przybyłego pociągu i z twarzą pobladłą od konsternacji i wstrętu osunęło się na ziemię tam, gdzie stało.
+Niedługo potem Don Quixote stanęła oko w oko z wnętrzem przybyłego pociągu i z twarzą pobladłą od konsternacji i wstrętu osunęła się na ziemię tam, gdzie stała.
 Cóż, każdy by tak zareagował.
 Gdyby poznał… prawdziwą naturę tego pociągu.
 
 ## Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi: historia Don Quixote
 
-Dziecko zawsze wybuchało gromkim śmiechem i jak nikt lubiło głupie żarty, ale nie teraz.
-Prawdę mówiąc, wcale nie taka była jego natura.
-Może uśmiechy dla innych i zjednywanie sobie ludzi były tylko sposobem na życie, który dziecko obrało, żeby móc zabijać.
-Miecz dziecka jest szybki. W ułamku chwili, której nikt nie dostrzega, ostrze już przecina wroga na pół.
-Twarz dziecka nie wyraża przy tym niczego.
+Don Quixote zawsze wybuchała gromkim śmiechem i jak nikt lubiła głupie żarty, ale nie teraz.
+Prawdę mówiąc, wcale nie taka była jej natura.
+Może uśmiechy dla innych i zjednywanie sobie ludzi były tylko sposobem na życie, który obrała, żeby móc zabijać.
+Jej miecz jest szybki. W ułamku chwili, której nikt nie dostrzega, ostrze już przecina wroga na pół.
+Jej twarz nie wyraża przy tym niczego.
 Ani smutku, ani radości, ani uśmiechu, ani łez.
-Ale wystarczy, że zrobi kilka kroków i dołączy do towarzyszy, a jego twarz znów się odmieni.
+Ale wystarczy, że zrobi kilka kroków i dołączy do towarzyszy, a jej twarz znów się odmieni.
 Pojawi się szelmowski uśmiech i żarciki rzucane mimochodem.
 Pewnie nikt nie wie,
-jak to dziecko wygląda, kiedy wykonuje zadania w pojedynkę.
+jak ona wygląda, kiedy wykonuje zadania w pojedynkę.
 
 ## Średni Młot N Corp.: historia Don Quixote
 
 **Don Quixote** (*N Corp. Mittelhammer*): …Ale z tobą postanowię przymierze moje…
-Dziecko miało marzenie, jeszcze zanim przywdziało ciężką zbroję oblepioną zakrzepłą krwią.
-Gdyby gdzieś w Mieście istniał sąd, chciałoby spuszczać na zło młot sprawiedliwości… sędziowski młotek.
+Don Quixote miała marzenie, jeszcze zanim przywdziała ciężką zbroję oblepioną zakrzepłą krwią.
+Gdyby gdzieś w Mieście istniał sąd, chciałaby spuszczać na zło młot sprawiedliwości… sędziowski młotek.
 **Don Quixote:** …a nieczystych, co przyprawili sobie ohydne przyrządy, przywiedzie gwoźdźmi…
-Dziecko miało też wielki talent do czytania w skupieniu.
-Choć przez to nabrało nawyku, że gdy w nic się akurat nie wpatruje, gada bez przerwy…
+Miała też wielki talent do czytania w skupieniu.
+Choć przez to nabrała nawyku, że gdy w nic się akurat nie wpatruje, gada bez przerwy…
 **Don Quixote:** Aha. Przeto zło przebijamy gwoźdźmi, by Dzierżąca mogła się nim posłużyć jako narzędziem, co utoruje drogę sprawiedliwości… Hi, hi.
-Wraz z tym okrzykiem oczy dziecka rozbłysły. Blask był co prawda nieco mętny, ale jednak był.
+Wraz z tym okrzykiem jej oczy rozbłysły. Blask był co prawda nieco mętny, ale jednak był.
 **Stern Inquisitor** (*N Corp. Großhammer*): Koniec odpoczynku. Średnie i Małe Młoty, zbiórka w dotychczasowym szyku.
 **Don Quixote:** Kolejny owocny odpoczynek… Móc w przerwie od trudów chłonąć słowa Dzierżącej, czyż może być lepsze świadczenie socjalne?
-Dziecko oparło o ziemię młot większy od siebie i podniosło się z rześką miną.
+Don Quixote oparła o ziemię młot większy od siebie i podniosła się z rześką miną.
 **Stern Inquisitor:** Trzeci Młot, naprzód o dwie przecznice. Wyczyścić teren.
 **Don Quixote:** Nie zawiodę oczekiwań! Niechaj sprawiedliwości stanie się zadość!
-Nawet Młoty z długim stażem były już zmęczone nieustannym ‘oczyszczaniem’, ale po dziecku nie było tego widać ani trochę.
-Wręcz przeciwnie: ledwie padł rozkaz, puściło się przed siebie jak opętane.
+Nawet Młoty z długim stażem były już zmęczone nieustannym ‘oczyszczaniem’, ale po niej nie było tego widać ani trochę.
+Wręcz przeciwnie: ledwie padł rozkaz, puściła się przed siebie jak opętana.
 **Stern Inquisitor:** …To ten Młot? Ten, który podobno ani razu nie tknął konserwy?
 **Solemn Inquisitor** (*N Corp. Großhammer*): Gdyby tylko to. Odkąd była Małym Młotem, ani razu nie poddano jej ‘szkoleniu’.
 **Stern Inquisitor:** …To zdumiewające.
-Patrząc za dzieckiem, po którym został tylko tuman kurzu, dwa Młoty wymieniały takie uwagi.
+Patrząc za Don Quixote, po której został tylko tuman kurzu, dwa Młoty wymieniały takie uwagi.
 **Stern Inquisitor:** Wierność to cnota, owszem… ale dziwna z niej sztuka.
 **Solemn Inquisitor:** Nie mów. Wiesz, czemu w czasie przerw nie zdejmuje butów?
 **Stern Inquisitor:** Więc plotki są prawdziwe? …Że pod pancernymi butami nosi jeszcze trampki, więc nie chce jej się tego wszystkiego zdejmować…
@@ -68,7 +68,7 @@ Nic więcej nie przyszło im do głowy.
 Nigdy dotąd nie widzieli rekruta, który bez szkolenia i bez dni spędzonych na jedzeniu konserw z doświadczeniem od razu tak zatraciłby się w doktrynie. Pewnie ich to zmroziło.
 Może i dobrze, że zmroziło ich właśnie to.
 **Don Quixote:** Hu-ha-ha-ha! Ha, ha, ha!!
-Bo tym, którzy stali przed dzieckiem, nie starczało już sił nawet na to, by zamarznąć ze strachu.
+Bo tym, którzy stali przed nią, nie starczało już sił nawet na to, by zamarznąć ze strachu.
 **Captive Prosthesis** (*???*): R-ratun…
 **Don Quixote:** Blaszana puszka bez serca umie mówić! Ha, ha!
 Odgłos rozdzieranej skóry, odgłos olbrzymiego młota rozrywającego powietrze.
@@ -81,12 +81,12 @@ Jakby wszystkie rany i hałasy świata zgromadziły się w tym jednym miejscu.
 Tak właśnie musi wyglądać piekło na ziemi.
 Podobno najstraszniejsi są ci, którzy wierzą, że zawsze mają rację…
 No tak, pewnie coś w tym jest.
-Kto wie, może dziecko po prostu chciało wierzyć tylko w to, w co chciało wierzyć.
+Kto wie, może Don Quixote po prostu chciała wierzyć tylko w to, w co chciała wierzyć.
 
 ## Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote
 
 **Don Quixote** (*Cinq Section 5 Director*): Nuże! Tędy, prędko, chodźże!
-Dziecko z rozpromienioną miną wysforowało się naprzód zaułkiem. Tuż za nim szła osoba z małym notesem w ręku.
+Don Quixote z rozpromienioną miną wysforowała się naprzód zaułkiem. Tuż za nią szła osoba z małym notesem w ręku.
 **Interviewer** (*???*): Z-zaraz… Ten wywiad miał przecież pokazać, czym zajmuje się Stowarzyszenie Cinq?
 **Don Quixote:** Azaliż nie pokazuje? Właśnie teraz!
 **Interviewer:** Nie, teraz to my tylko spacerujemy po zaułkach…
@@ -94,7 +94,7 @@ Osoba mnąca notes robiła coraz bardziej nadąsaną minę.
 Jeszcze przy umawianiu wywiadu liczyła, że pozna mało znane od kulis warunki pracy w Stowarzyszeniu Cinq, ale…
 …pani dyrektor od pół godziny tylko kluczyła po zaułkach.
 **Don Quixote:** Tsk, tsk… Niewiele ty wiesz, jak widzę!
-Ale dziecko nic sobie z tego nie robiło, tylko kiwało palcem wskazującym i się uśmiechało.
+Ale Don Quixote nic sobie z tego nie robiła, tylko kiwała palcem wskazującym i się uśmiechała.
 **Don Quixote:** Pytam przeto! Cóż według ciebie jest główną powinnością Cinq?
 **Interviewer:** No… Cinq to przecież stowarzyszenie pojedynkowe.
 **Interviewer:** Stajecie do pojedynków w zastępstwie klientów… i tak dalej, prawda?
@@ -103,7 +103,7 @@ Ale dziecko nic sobie z tego nie robiło, tylko kiwało palcem wskazującym i si
 **Interviewer:** Jacy tam z was apostołowie sprawiedliwości… Były sygnały, że pani dyrektor ma takie urojenia, ale nikt nie brał ich na poważnie.
 **Interviewer:** Z takim dziecinnym podejściem jak niby można by dojść do stanowiska dyrektora, prawda?
 **Don Quixote:** Ekhm! Khm, khm…
-Zdawało się, że trafiono w czuły punkt, ale dziecko nie dało tego po sobie poznać.
+Zdawało się, że trafiono w czuły punkt, ale Don Quixote nie dała tego po sobie poznać.
 **Don Quixote:** Rzecz jasna… nie o to chodzi. Rzekłabym raczej, że powód jest nieco bardziej praktyczny.
 Z tymi słowami zaułek został za plecami…
 …a w hałaśliwym tłumie rzuciły się w oczy dwie osoby, które lada chwila miały skoczyć sobie do gardeł.
@@ -116,26 +116,26 @@ Z tymi słowami zaułek został za plecami…
 **Bullied Citizen** (*???*): W-w samą porę! Tutaj! Ja zlecam pojedynek w zastępstwie!
 **Agitated Citizen** (*???*): Ej, ty gnoju… J-ja też!
 **Don Quixote:** No, no~ Spokojnie, mości państwo! Posłuchajmyż, cóż tu zaszło?
-Dziecko wysłuchało obu stron, po czym zdjęło rękawicę…
+Don Quixote wysłuchała obu stron, po czym zdjęła rękawicę…
 **Don Quixote:** Hm, hm. Wiem już, z kim zawrę umowę!
-…i z rozmachem cisnęło nią w tego, kto stał naprzeciwko.
+…i z rozmachem cisnęła nią w tego, kto stał naprzeciwko.
 **Don Quixote:** I zlecenie pojedynku ma swoje procedury i etykietę!
 **Don Quixote:** Kto się pcha bez ładu i jeno gardło zdziera, temu przebaczyć nie mogę!
 **Agitated Citizen:** Kh… ty… psi…
 **Don Quixote:** Doprawdy. Czemuż to szlachetne wyzwanie zawsze przyjmuje się w takim gniewie?
 **Don Quixote:** Ach, ty, od wywiadu! Odstąp no nieco!
-Dziecko dobyło miecza zza pasa i przyjęło postawę,
+Don Quixote dobyła miecza zza pasa i przyjęła postawę,
 **Don Quixote:** Allez!
 …a wkrótce pojedynek skończył się porażką tego, kto oberwał rękawicą.
 **Interviewer:** Niesamowite… Tak błyskawicznie?
 **Don Quixote:** Nie ma się czym zachwycać. Ach, a należność za zlecenie uiść pod tym adresem.
-Dziecko wręczyło wizytówkę klientowi, który kłaniał się raz po raz, i wróciło do osoby z notesem.
+Don Quixote wręczyła wizytówkę klientowi, który kłaniał się raz po raz, i wróciła do osoby z notesem.
 **Don Quixote:** Apostoł sprawiedliwości… W Mieście może i uchodzi to za dziecinadę.
 **Don Quixote:** Lecz jeśli robi się to jako “pracę”, w ten oto sposób, wliczają to do wyników.
 **Don Quixote:** Taki to mój kompromis. I cóż, wciąż dziecinne?
 Z rześkim uśmiechem na twarzy.
 
-## Młodsza Siostra Środkowego: historia Don Quixote — Młodsza Siostra Środkowego Palca
+## Młodsza Siostra Środkowego Palca: historia Don Quixote
 
 **Don Quixote** (*The Middle*): 'Tis true honor that I was availed the chance...
 **Don Quixote:** ... to be a squire to none other than the Big Brother himself!
@@ -229,7 +229,7 @@ If a work hath been assigned... I shall meet it with gusto!
 And complete it with heart full of joy.
 Thus doth my daily journaling come to an end!
 
-## Salsu Rodu Ostrza: historia Don Quixote — Zabójca Rodu Ostrza
+## Zabójca Rodu Ostrza: historia Don Quixote
 
 **Outis** (*Blade Lineage Salsu*): Stop, STOP!
 The one seated opposite the child shouted indignantly. The child stopped just as she was about to chug the liquor straight from the bottle.
@@ -1169,9 +1169,9 @@ Ah yes, of course. *That* child would say...
 | 10303 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi: historia Don Quixote | PL |
 | 10304 | Średni Młot N Corp.: historia Don Quixote | PL |
 | 10305 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq: historia Don Quixote | PL |
-| 10306 | Młodsza Siostra Środkowego: historia Don Quixote | EN (fallback) |
+| 10306 | Młodsza Siostra Środkowego Palca: historia Don Quixote | EN (fallback) |
 | 10307 | Lobotomy E.G.O::Latarnia: historia Don Quixote | EN (fallback) |
-| 10308 | Salsu Rodu Ostrza: historia Don Quixote | EN (fallback) |
+| 10308 | Zabójca Rodu Ostrza: historia Don Quixote | EN (fallback) |
 | 10309 | P10309 | EN (fallback) |
 | 10310 | P10310 | EN (fallback) |
 | 10311 | P10311 | EN (fallback) |

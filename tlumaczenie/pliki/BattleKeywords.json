@@ -307,7 +307,7 @@
       "origin": "ai"
     },
     "dataList[id=ArrowInTheEyeFau].desc": {
-      "pl": "- Maks.: 4\n- Na początku tury zyskuje Moc Krwawienia równą wartości\n- Poziom Obrony maleje o wartość\n- Na koniec tury, przy wartości 2 lub wyższej, zyskuje 1 Wrażliwości w następnej turze (raz na turę)\n- Po śmierci, Odwrócie lub usunięciu efektu nadaje tyle Strzał - Shi, ile wynosiła wartość, osobowości Shi Wschodnia Sekcja 3 Faust",
+      "pl": "- Maks.: 4\n- Na początku tury zyskuje Moc Krwawienia równą wartości\n- Poziom Obrony maleje o wartość\n- Na koniec tury, przy wartości 2 lub wyższej, zyskuje 1 Wrażliwości w następnej turze (raz na turę)\n- Po śmierci, Odwrócie lub usunięciu efektu nadaje tyle Strzał - Shi, ile wynosiła wartość, Tożsamości Wschodnia Sekcja 3 Stowarzyszenia Shi Faust",
       "kr_sha256": "96b4f2b8be8424c908c6547b7d0d849a5afe77c430cd2542fe186eafa7d6d8e9",
       "en_sha256": "98b81ea4472b3c0a6be44f3bb3ea5f598692eff6b2adf53d95ce4aeb09338249",
       "origin": "ai"
@@ -715,7 +715,7 @@
       "origin": "ai"
     },
     "dataList[id=BladelineagePride].desc": {
-      "pl": "- Maks.: 3\n- Zyskuje Poziom Ataku równy wartości\n- Przy trafieniu Umiejętnością typu Cięcie zyskuje 1 Oddechu (2 razy na turę)\n- Maleje o 1, gdy polegnie sojusznicza osobowość Rodu Ostrza",
+      "pl": "- Maks.: 3\n- Zyskuje Poziom Ataku równy wartości\n- Przy trafieniu Umiejętnością typu Cięcie zyskuje 1 Oddechu (2 razy na turę)\n- Maleje o 1, gdy polegnie sojusznicza Tożsamość Rodu Ostrza",
       "kr_sha256": "f804bd565d5af86ac26404ac140271331d2e4cdbbd136d63548d59f98b15bb25",
       "en_sha256": "2897d1ea272bae3e5c9fb723184f087ca010a434bd91aef160e98ccde087ecba",
       "origin": "ai"
@@ -907,7 +907,7 @@
       "origin": "ai"
     },
     "dataList[id=BloomingThornsRodionFirst].desc": {
-      "pl": "- Maks.: 10\n- Kwitnące Ciernie, etap 1\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla osobowości Księżniczki La Manchalandy Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Mocy Krwawienia i Rozerwania\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
+      "pl": "- Maks.: 10\n- Kwitnące Ciernie, etap 1\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla Tożsamości Księżniczki La Manchalandu Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Mocy Krwawienia i Rozerwania\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
       "kr_sha256": "ae2845a0054112f4e60200125fea616bf3e5fc54adc382bd37ea3423be3f187f",
       "en_sha256": "aa2b1f26d10867e2f6ea0f62d001b0b853c7008d79038a938f422a4b767aa101",
       "origin": "ai"
@@ -919,7 +919,7 @@
       "origin": "ai"
     },
     "dataList[id=BloomingThornsRodionSecond].desc": {
-      "pl": "- Maks.: 20\n- Kwitnące Ciernie, etap 2\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla osobowości Księżniczki La Manchalandy Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Krwawienia i Rozerwania\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
+      "pl": "- Maks.: 20\n- Kwitnące Ciernie, etap 2\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla Tożsamości Księżniczki La Manchalandu Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Krwawienia i Rozerwania\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
       "kr_sha256": "3160889eaa927dffb872c1b131a682c6281da0fec70624df20f2237a217e8d62",
       "en_sha256": "2248c2702d07352ee52fb51a3e562d3f8cd4b9b99e7e158ba9552c9725f8dd40",
       "origin": "ai"
@@ -931,7 +931,7 @@
       "origin": "ai"
     },
     "dataList[id=BloomingThornsRodionThird].desc": {
-      "pl": "- Maks.: 30\n- Kwitnące Ciernie, etap 3\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla osobowości Księżniczki La Manchalandy Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Krwawienia i Rozerwania\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
+      "pl": "- Maks.: 30\n- Kwitnące Ciernie, etap 3\n- Za każde 2 wartości: Poziom Obrony +1 (maks. 5)\n- Przy trafieniu nadaje atakującemu 1 Krwawienia, po czym wartość maleje o 1\n- [Tylko dla Tożsamości Księżniczki La Manchalandu Rodion]\n· Przy maksymalnej wartości zamienia się w następny etap\n· Efekty monet Umiejętności bazowych nadają o (obecny etap - 1) więcej Krwawienia i Rozerwania\n· Po zużyciu stosów, gdy ich brakuje, wraca do poprzedniego etapu",
       "kr_sha256": "3d5b4b7301936e5aca333180b6489705b7cc2f4005314917c7b13580e89c0321",
       "en_sha256": "e38ff1e44bb758cb5a15c0ad86c8f78f143cfbb7985f0ca4bb573206bcfed0ae",
       "origin": "ai"
@@ -1003,7 +1003,7 @@
       "origin": "ai"
     },
     "dataList[id=BoneNailSinclair].desc": {
-      "pl": "- Szczególne Krwawienie\n- Maks.: 5\n- Otrzymuje +2% obrażeń od osobowości Le Rouge za każdą wartość (maks. 10%)\n- Na początku tury zyskuje 1 Licznik Krwawienia\n- Na koniec tury zyskuje w następnej turze (wartość / 2) Spętania (zaokrąglona w dół)\n- Na początku tury znika, jeśli na polu nie ma Haute Couture::Czerwony Bóg Le Rouge Sinclair",
+      "pl": "- Szczególne Krwawienie\n- Maks.: 5\n- Otrzymuje +2% obrażeń od Tożsamości Le Rouge za każdą wartość (maks. 10%)\n- Na początku tury zyskuje 1 Licznik Krwawienia\n- Na koniec tury zyskuje w następnej turze (wartość / 2) Spętania (zaokrąglona w dół)\n- Na początku tury znika, jeśli na polu nie ma Haute Couture::Czerwony Bóg Le Rouge Sinclair",
       "kr_sha256": "8a49ddb49da11d3031d7103db51cde066e05827e7e381acd83f5c4025e9cbd05",
       "en_sha256": "8830cf516df741d5d2e701fba545bbe851732de1c60825b8cabbaaad87a45e2b",
       "origin": "ai"
@@ -1627,7 +1627,7 @@
       "origin": "ai"
     },
     "dataList[id=ChoSuperCharge].desc": {
-      "pl": "- Maks.: 100\n- Zużywając Licznik Ładunku, dodaje zużytą ilość do stosów wzmocnienia\n- Limit Liczników Ładunku +10\n- Zyskuje 1 Licznika Ładunku, gdy sojusznicy zyskują Moc lub Licznik Ładunku\n- Zużywając Licznik Ładunku Umiejętnościami, zużywa tę samą ilość jeszcze raz (przy niedoborze zużywa maksymalnie tyle, ile jest dostępne)\n- Zadaje +10% obrażeń za każde 10 stosów\n- Wrogowie zyskują +0,1 Odporności na ataki tej jednostki za każde 20 stosów (maks. +0,5; nie działa na przełamanych)\n- Po śmierci osobowości z tym wzmocnieniem przechodzi na sojusznika następnego w kolejce składu, zachowując stosy\n- Działa także na Szczególny Ładunek",
+      "pl": "- Maks.: 100\n- Zużywając Licznik Ładunku, dodaje zużytą ilość do stosów wzmocnienia\n- Limit Liczników Ładunku +10\n- Zyskuje 1 Licznika Ładunku, gdy sojusznicy zyskują Moc lub Licznik Ładunku\n- Zużywając Licznik Ładunku Umiejętnościami, zużywa tę samą ilość jeszcze raz (przy niedoborze zużywa maksymalnie tyle, ile jest dostępne)\n- Zadaje +10% obrażeń za każde 10 stosów\n- Wrogowie zyskują +0,1 Odporności na ataki tej jednostki za każde 20 stosów (maks. +0,5; nie działa na przełamanych)\n- Po śmierci Tożsamości z tym wzmocnieniem przechodzi na sojusznika następnego w kolejce składu, zachowując stosy\n- Działa także na Szczególny Ładunek",
       "kr_sha256": "cc20f2529c78f999082634caf8df2435266bb1990ed4f4a97d516016ec5977b7",
       "en_sha256": "5c860bc2181cdee9d76c356370db437410da1dc0b10f4c59c342990d52575e2a",
       "origin": "ai"
@@ -1639,7 +1639,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_901001].desc": {
-      "pl": "Na początku walki osobowości bez podstawowego ataku atrybutu Gniewu otrzymują 5 obrażeń Gniewem",
+      "pl": "Na początku walki Tożsamości bez podstawowego ataku atrybutu Gniewu otrzymują 5 obrażeń Gniewem",
       "kr_sha256": "965039d90573f9e0d5d1b4f7a7fe49b8ab97cbf74d6192275884e6adaec04a66",
       "en_sha256": "a8f9fcba2bcff3e4341dd3d9501b80b5c4fb31b95e6aac5304d76783b0384dcd",
       "origin": "ai"
@@ -1687,7 +1687,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_901010].desc": {
-      "pl": "Na początku walki osobowości bez podstawowego ataku atrybutu Żądzy rozpoczynają walkę przełamane",
+      "pl": "Na początku walki Tożsamości bez podstawowego ataku atrybutu Żądzy rozpoczynają walkę przełamane",
       "kr_sha256": "663647bcd12e3bdb3da348dd228d999d4c2db29520ae18f89f69435aaded4fe0",
       "en_sha256": "911fb4cb8a2a33da90529a1aa1ce97cba5523bdf41bc91c51eb2249eebc1eb46",
       "origin": "ai"
@@ -1753,7 +1753,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_9010400101].desc": {
-      "pl": "W tej walce wszystkie osobowości zyskują Moc Końcową Umiejętności +2",
+      "pl": "W tej walce wszystkie Tożsamości zyskują Moc Końcową Umiejętności +2",
       "kr_sha256": "8f798edf94e2713d7f5bbf967ddadf07e78e2b1b238d2cc9b1d510a9acb7ffd8",
       "en_sha256": "18ee1953c28a759e0ecdc3631e76abffdc33d6958980304022a6c2b96cdfdbba",
       "origin": "ai"
@@ -1789,7 +1789,7 @@
       "origin": "ai"
     },
     "dataList[id=Choice_90104002].desc": {
-      "pl": "W tej walce wszystkie osobowości zyskują Moc Umiejętności +1",
+      "pl": "W tej walce wszystkie Tożsamości zyskują Moc Umiejętności +1",
       "kr_sha256": "6d5819b87097ef812994d925974e7bdfb4b978b26433bdcc4d821a7f8e5529aa",
       "en_sha256": "e0fc2a3c6c4498e24df0b768b6ca95e81c30239d152a9addc68602b102fce53e",
       "origin": "ai"
@@ -1873,7 +1873,7 @@
       "origin": "ai"
     },
     "dataList[id=ComboSkill].desc": {
-      "pl": "Jeśli odpowiednia osobowość jest na polu, żyje i może działać, aktywują się powiązane efekty (nie aktywują się, gdy odpowiednia osobowość jest w dowolnym stanie unieruchomienia, w Korozji E.G.O lub Przełamana)",
+      "pl": "Jeśli odpowiednia Tożsamość jest na polu, żyje i może działać, aktywują się powiązane efekty (nie aktywują się, gdy odpowiednia Tożsamość jest w dowolnym stanie unieruchomienia, w Korozji E.G.O lub Przełamana)",
       "kr_sha256": "c6f93f7ff144c3f771c52c8d67c76b477ef599b0b37469df265a5bca19476275",
       "en_sha256": "6b229d127f519cf4dd2a021e7ee5e6e7f492050a672ddb5dd6a237057df8ebc3",
       "origin": "ai"
@@ -1969,7 +1969,7 @@
       "origin": "ai"
     },
     "dataList[id=ContemptRyoshu].desc": {
-      "pl": "- Maks.: 1\n- Otrzymuje i zadaje -50% obrażeń od i przeciwko Ryośu\n- Cele z Pogardą nie mogą zyskać Spojrzenia\n- Po śmierci przenosi się na sojusznika (w walkach skupionych: na inną część) bez Pogardy lub Spojrzenia albo z ich najmniejszą liczbą (nie aktywuje się, gdy śmierć nastąpiła podczas ataku „Kaskadowe Spojrzenie Grozy pod Pogardą”)\n- Na koniec tury znika, a w następnej turze jednostka zyskuje 7 Spojrzeń",
+      "pl": "- Maks.: 1\n- Otrzymuje i zadaje -50% obrażeń od i przeciwko Ryōshū\n- Cele z Pogardą nie mogą zyskać Spojrzenia\n- Po śmierci przenosi się na sojusznika (w walkach skupionych: na inną część) bez Pogardy lub Spojrzenia albo z ich najmniejszą liczbą (nie aktywuje się, gdy śmierć nastąpiła podczas ataku „Kaskadowe Spojrzenie Grozy pod Pogardą”)\n- Na koniec tury znika, a w następnej turze jednostka zyskuje 7 Spojrzeń",
       "kr_sha256": "f240c7acbf6fe7eb99fbe38e9a4ddc7bddb567826a729daa65914ff635203b84",
       "en_sha256": "ad975abadc062b247fc10ed6244713ba1fd5f362bb12b4f511612cc477ab68da",
       "origin": "ai"
@@ -2203,7 +2203,7 @@
       "origin": "ai"
     },
     "dataList[id=CtrlTeamCaptain].name": {
-      "pl": "Kapitan Zespołu Dowodzenia",
+      "pl": "Szef Zespołu Kontroli",
       "kr_sha256": "0be759f50704c914eb8d93a8ee0d9ddca417ad8009b38d97945dcda40886e4fe",
       "en_sha256": "6fc8e9646f01981d389f444665c6ffd99f2493bf799c33dfe7abaaf5b4261abf",
       "origin": "ai"
@@ -2485,7 +2485,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnLight].desc": {
-      "pl": "- Maks.: 3\n- Zadaje +10% obrażeń bazowymi Umiejętnościami nadającymi Moc, Licznik lub Szczególne Oparzenie\n· Jeśli ta Umiejętność jest atrybutu Gniewu, zamiast tego zadaje +15% obrażeń\n- Bazowe Umiejętności nadające Moc, Licznik lub Szczególne Oparzenie zyskują Moc Starcia +1\n· Jeśli ta jednostka to osobowość Biura Jutrzenka, zamiast tego zyskuje Moc Bazową +1\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 3\n- Zadaje +10% obrażeń bazowymi Umiejętnościami nadającymi Moc, Licznik lub Szczególne Oparzenie\n· Jeśli ta Umiejętność jest atrybutu Gniewu, zamiast tego zadaje +15% obrażeń\n- Bazowe Umiejętności nadające Moc, Licznik lub Szczególne Oparzenie zyskują Moc Starcia +1\n· Jeśli ta jednostka to Tożsamość Biura Jutrzenka, zamiast tego zyskuje Moc Bazową +1\n- Na koniec tury maleje o 1",
       "kr_sha256": "190982b8a33b67bda973d164e7c192445865e87cf926d0ae8a2c82150904bc5f",
       "en_sha256": "a4a864a33acda80fe777dc5ed8eb538e977727fe05782acfad71f148037db542",
       "origin": "ai"
@@ -2503,7 +2503,7 @@
       "origin": "ai"
     },
     "dataList[id=DawnTeam].desc": {
-      "pl": "- Maks.: 3\n- Poziom Ataku +1 za każdą wartość\n- Przy 3 wartości na początku tury regeneruje 5 Poczytalności\n- Na początku tury znika, jeśli wszystkie inne sojusznicze osobowości z „Biurem Jutrzenka” poległy",
+      "pl": "- Maks.: 3\n- Poziom Ataku +1 za każdą wartość\n- Przy 3 wartości na początku tury regeneruje 5 Poczytalności\n- Na początku tury znika, jeśli wszystkie inne sojusznicze Tożsamości z „Biurem Jutrzenka” poległy",
       "kr_sha256": "4aacec1972d26aa2e96dc0b839c5e830ca52fb2c01862842d0d3ef1c42654c2d",
       "en_sha256": "844b22fb8586c0082dc6bc4086c524283cb1eb5f73018767750af918094b20e4",
       "origin": "ai"
@@ -3601,7 +3601,7 @@
       "origin": "ai"
     },
     "dataList[id=FocusOnActing].desc": {
-      "pl": "- Maks.: 3\n- Tylko dla osobowości <La Manchaland>, łącznie z Umiejętnościami Wzmocnionymi\n- Umiejętności 1 i 2: Moc Końcowa +1 oraz +5% obrażeń za stos (maks. 15%)\n- Umiejętność 3: Moc Końcowa +2 oraz +10% obrażeń za stos (maks. 30%)\n- Maleje o 1 po zakończeniu ataku Umiejętnością 3 albo na początku tury bez Pancerza Skondensowanej Krwi",
+      "pl": "- Maks.: 3\n- Tylko dla Tożsamości <La Manchaland>, łącznie z Umiejętnościami Wzmocnionymi\n- Umiejętności 1 i 2: Moc Końcowa +1 oraz +5% obrażeń za stos (maks. 15%)\n- Umiejętność 3: Moc Końcowa +2 oraz +10% obrażeń za stos (maks. 30%)\n- Maleje o 1 po zakończeniu ataku Umiejętnością 3 albo na początku tury bez Pancerza Skondensowanej Krwi",
       "kr_sha256": "98eefa5053930da9a83949274df9f1c6f06c30abc647eca3da341f5107f44e59",
       "en_sha256": "766e67b4cc7419dea0742508822037032f4f340f4b0d55722c5730d43ea80fee",
       "origin": "ai"
@@ -3691,7 +3691,7 @@
       "origin": "ai"
     },
     "dataList[id=FreischutzShotCount].desc": {
-      "pl": "- Maks.: 7\n- Wartość zmienia się pod wpływem określonych efektów Umiejętności.\n- [Lobotomy E.G.O::Zaczarowana Kula — tylko dla osobowości Outis]\n· Im wyższa wartość, tym wyższe Moc Bazowa i moc monet Umiejętności 3",
+      "pl": "- Maks.: 7\n- Wartość zmienia się pod wpływem określonych efektów Umiejętności.\n- [Lobotomy E.G.O::Zaczarowana Kula — tylko dla Tożsamości Outis]\n· Im wyższa wartość, tym wyższe Moc Bazowa i moc monet Umiejętności 3",
       "kr_sha256": "80521b7ad941008baac83fad45eff81d9bb634bf266f240b2054a1fe6dc8f853",
       "en_sha256": "20cf7987fe5d044dc52dc6074a8ef48e56dbb1c6bec743da7eb044b6bfd6a48f",
       "origin": "ai"
@@ -3859,7 +3859,7 @@
       "origin": "ai"
     },
     "dataList[id=GazeRyoshu].desc": {
-      "pl": "- Maks.: 7\n- Otrzymuje i zadaje +10% obrażeń od i przeciwko Ryośu za każdą wartość Spojrzenia\n- Po śmierci przenosi się na sojusznika (w walkach skupionych: na inną część) bez Pogardy lub Spojrzenia albo z ich najmniejszą liczbą (nie aktywuje się, gdy śmierć nastąpiła podczas ataku „Kaskadowe Spojrzenie Grozy pod Pogardą”)\n- Na koniec tury, przy wartości 7, w następnej turze zamienia się w Pogardę",
+      "pl": "- Maks.: 7\n- Otrzymuje i zadaje +10% obrażeń od i przeciwko Ryōshū za każdą wartość Spojrzenia\n- Po śmierci przenosi się na sojusznika (w walkach skupionych: na inną część) bez Pogardy lub Spojrzenia albo z ich najmniejszą liczbą (nie aktywuje się, gdy śmierć nastąpiła podczas ataku „Kaskadowe Spojrzenie Grozy pod Pogardą”)\n- Na koniec tury, przy wartości 7, w następnej turze zamienia się w Pogardę",
       "kr_sha256": "28a156f1eb010171e6dcb15e47197b3ffec1033492a69106e9801058b488f343",
       "en_sha256": "1dcf26e23c42c0c1968af854e6af68f163dd511dde697bbb8b14deb553b06a35",
       "origin": "ai"
@@ -4141,7 +4141,7 @@
       "origin": "ai"
     },
     "dataList[id=HeishouComboCountHonglu].desc": {
-      "pl": "- Maks.: 11\n- Władca Hongyuan Hong Lu zyskuje wzmocnienia zależnie od Heishou, z którym wykonał połączenie\n- Efekty się kumulują\n\n· Heishou - Mao Adept Faust: otrzymywane obrażenia od Umiejętności -5%\n· Heishou - Mao Ryośu: jeśli Szybkość przewyższa cel, zadawane obrażenia +5%\n· Heishou - Mao Outis: trafienie atakiem niekwestionowanym zwiększa Licznik Rozerwania o 1 (raz na turę)\n· Heishou - Si Rodion: trafienie krytyczne nadaje 1 Rozerwania (do 3 razy na turę)\n· Heishou - Si Gregor: zadanie obrażeń Rozerwaniem zyskuje 1 Licznik Oddechu (raz na turę)",
+      "pl": "- Maks.: 11\n- Władca Hongyuan Hong Lu zyskuje wzmocnienia zależnie od Heishou, z którym wykonał połączenie\n- Efekty się kumulują\n\n· Wataha Heishou - Przodownik Gałęzi Mao Faust: otrzymywane obrażenia od Umiejętności -5%\n· Wataha Heishou - Gałąź Mao Ryōshū: jeśli Szybkość przewyższa cel, zadawane obrażenia +5%\n· Wataha Heishou - Gałąź Mao Outis: trafienie atakiem niekwestionowanym zwiększa Licznik Rozerwania o 1 (raz na turę)\n· Wataha Heishou - Gałąź Si Rodion: trafienie krytyczne nadaje 1 Rozerwania (do 3 razy na turę)\n· Wataha Heishou - Gałąź Si Gregor: zadanie obrażeń Rozerwaniem zyskuje 1 Licznik Oddechu (raz na turę)",
       "kr_sha256": "e2e8b23ffb07d3341341e8626aa84339925ad2231a550667ae61540b2a128abc",
       "en_sha256": "f2f0c07d32db6f0dbbb3b0861f8735580b5d3fc142b7721b0a7e534d51c1c497",
       "origin": "ai"
@@ -4153,7 +4153,7 @@
       "origin": "ai"
     },
     "dataList[id=HeishouComboCount].desc": {
-      "pl": "- Liczba wykonanych połączeń z osobowością Władcy Hongyuan Hong Lu\n- Maks.: 2\n- Na początku tury za każdą wartość: 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony",
+      "pl": "- Liczba wykonanych połączeń z Tożsamością Władcy Hongyuan Hong Lu\n- Maks.: 2\n- Na początku tury za każdą wartość: 1 Wzrost Poziomu Ataku i 1 Wzrost Poziomu Obrony",
       "kr_sha256": "c46012fd04a705d90576a0862e35cee9cefbb142cedcb583618e37ddb0cd1a75",
       "en_sha256": "2bf3323186e4d0e027441a4be0b48f2f989e869a116415b29c7be406aa355ab3",
       "origin": "ai"
@@ -4189,7 +4189,7 @@
       "origin": "ai"
     },
     "dataList[id=HeishouSupportProtect].desc": {
-      "pl": "- Specjalna Obrona Wsparcia\n- Maks.: 1\n- Gdy Władca Hongyuan Hong Lu ma zostać zaatakowany atakiem niekwestionowanym wroga, zużywa 1 wartości, by przekierować cel ataku na siebie, i kopiuje Umiejętność „Straż” tej osobowości\n- Gdy Obrona Wsparcia jest u wielu sojuszników, pierwszeństwo ma ten z najwyższą wartością\n- Liczy się jako Obrona Wsparcia i jest wliczana do jej wartości\n- Znika na koniec tury",
+      "pl": "- Specjalna Obrona Wsparcia\n- Maks.: 1\n- Gdy Władca Hongyuan Hong Lu ma zostać zaatakowany atakiem niekwestionowanym wroga, zużywa 1 wartości, by przekierować cel ataku na siebie, i kopiuje Umiejętność „Straż” tej Tożsamości\n- Gdy Obrona Wsparcia jest u wielu sojuszników, pierwszeństwo ma ten z najwyższą wartością\n- Liczy się jako Obrona Wsparcia i jest wliczana do jej wartości\n- Znika na koniec tury",
       "kr_sha256": "dd9bd8a6975fb1f1bc8b7bade6af86f0ed74a4a6622128f1fc3131c2fc13226d",
       "en_sha256": "f8ce72ca0f1aa31041a5b605fe88e070a43a4c78204e0ff247358ad5e4a1445c",
       "origin": "ai"
@@ -4201,7 +4201,7 @@
       "origin": "ai"
     },
     "dataList[id=HeishouSynergy].desc": {
-      "pl": "- Maks.: 11\n- Na początku każdej tury zyskuje efekty zależnie od wartości:\n· Za każdą wartość: maksymalna Szybkość +1 (maks. 5) i zadawane obrażenia Umiejętnościami +1%\n· Za każde 2 wartości: minimalna Szybkość +1 (maks. 2) i 1 Wzrost Poziomu Obrony (maks. 5)\n· Za każde 3 wartości: 1 Wzrost Poziomu Ataku (maks. 3)\n· Przy 5 lub więcej: 1 Wzrost Obrażeń i 1 Wzrost Poziomu Ataku dla wszystkich osobowości Heishou",
+      "pl": "- Maks.: 11\n- Na początku każdej tury zyskuje efekty zależnie od wartości:\n· Za każdą wartość: maksymalna Szybkość +1 (maks. 5) i zadawane obrażenia Umiejętnościami +1%\n· Za każde 2 wartości: minimalna Szybkość +1 (maks. 2) i 1 Wzrost Poziomu Obrony (maks. 5)\n· Za każde 3 wartości: 1 Wzrost Poziomu Ataku (maks. 3)\n· Przy 5 lub więcej: 1 Wzrost Obrażeń i 1 Wzrost Poziomu Ataku dla wszystkich Tożsamości Heishou",
       "kr_sha256": "8214cca4a7211951e80172b6c9f4e438f87cec46118bae24f61378a6a74bab28",
       "en_sha256": "bc4c60a6d73e02594d5b0a94fcd384d6d692adffc3b22c900c6d8dd1d2d95bbb",
       "origin": "ai"
@@ -4627,7 +4627,7 @@
       "origin": "ai"
     },
     "dataList[id=IntenseColorsRodion].desc": {
-      "pl": "- Maks.: 4\n- Otrzymuje +(wartość x 2,5)% obrażeń od osobowości Stronnictwa Serdecznego\n· Jeśli atakujący należy zarówno do Stronnictwa Serdecznego, jak i do Szkoły Fowizmu, otrzymuje zamiast tego +(wartość x 5)% obrażeń\n- Na początku walki losowo zyskuje po 1 Krwawienia, Zatonięcia, Licznika Krwawienia lub Licznika Zatonięcia (tyle razy, ile wynosi wartość)\n- Po zakończeniu walki efekt znika, a stosy Rwanej Barwy [Rouge] i Rwanej Barwy [Bleu] maleją o połowę (zaokrąglona w dół)",
+      "pl": "- Maks.: 4\n- Otrzymuje +(wartość x 2,5)% obrażeń od Tożsamości Stronnictwa Serdecznego\n· Jeśli atakujący należy zarówno do Stronnictwa Serdecznego, jak i do Szkoły Fowizmu, otrzymuje zamiast tego +(wartość x 5)% obrażeń\n- Na początku walki losowo zyskuje po 1 Krwawienia, Zatonięcia, Licznika Krwawienia lub Licznika Zatonięcia (tyle razy, ile wynosi wartość)\n- Po zakończeniu walki efekt znika, a stosy Rwanej Barwy [Rouge] i Rwanej Barwy [Bleu] maleją o połowę (zaokrąglona w dół)",
       "kr_sha256": "22dd0200aab9d45ad6abc42d2ab7adcf45aec9735f60c216bd3b047324c12ee9",
       "en_sha256": "5a15d1d9b766ba80a8c17c0f6d18bf98b805ce6ae91ca780286375810dcaa962",
       "origin": "ai"
@@ -4855,13 +4855,13 @@
       "origin": "ai"
     },
     "dataList[id=MarkOfButler].desc": {
-      "pl": "Wzmacnia Umiejętności Ryośu, Głównej Kamerdynerki Rodziny Edgara, przeciwko celom z tym efektem.\nNa koniec tury maleje o 1",
+      "pl": "Wzmacnia Umiejętności Ryōshū, Chief Butler Rodu Edgarów, przeciwko celom z tym efektem.\nNa koniec tury maleje o 1",
       "kr_sha256": "b5e4f7a874f6bab2afadaaf7cf679e449438f063123e88eaba8a6f45622aaa6a",
       "en_sha256": "694da8d5e4bd7aa85cf0fe5b5df5b6f45918c0d8cea53bf95e2a3bfce74a9f36",
       "origin": "ai"
     },
     "dataList[id=MarkOfButler].name": {
-      "pl": "Oznaczenie Kamerdynera",
+      "pl": "Oznaczenie Butlera",
       "kr_sha256": "6dbd20d6da462d7f0a3fa35b19aba4d58a708c3207a5309434cd2868aeeb3078",
       "en_sha256": "e9928745016d05c49b39bff242258e3680e37d5a86f8405ebc26a1bf500e40be",
       "origin": "ai"
@@ -4951,7 +4951,7 @@
       "origin": "ai"
     },
     "dataList[id=MentalSystemResultDecrease_Typo].desc": {
-      "pl": "Ilość traconej Poczytalności z warunków bazowych zmniejszających Poczytalność osobowości",
+      "pl": "Ilość traconej Poczytalności z warunków bazowych zmniejszających Poczytalność Tożsamości",
       "kr_sha256": "04b131e11fd5f4fca9f877e26bbdb06bba21d1fb7a988d8cebf62f121db0dc35",
       "en_sha256": "4f64e8f28a75dc856671a6702612d221b2e594f4f1465ab90bbb91180afb4cb7",
       "origin": "ai"
@@ -4963,7 +4963,7 @@
       "origin": "ai"
     },
     "dataList[id=MentalSystemResultIncrease_Typo].desc": {
-      "pl": "Ilość regenerowanej Poczytalności z warunków bazowych zwiększających Poczytalność osobowości",
+      "pl": "Ilość regenerowanej Poczytalności z warunków bazowych zwiększających Poczytalność Tożsamości",
       "kr_sha256": "cb414afcc7ad5b1252a822d0fa54ef24aa899790f85c57bd2cc8070b2943877f",
       "en_sha256": "fa135ffe2681783b50f71477a2d9f6e9a67508696bea10a090b897fce22f07e3",
       "origin": "ai"
@@ -5353,7 +5353,7 @@
       "origin": "ai"
     },
     "dataList[id=NiddlePinAlly].desc": {
-      "pl": "- Szczególne Krwawienie\n- Maks.: 10\n- Na koniec tury maleje o 1\n\n- Przy utracie wartości tego efektu zyskuje 1 Mocy Krwawienia za każdą utraconą wartość i otrzymuje 3 obrażeń Żądzy\n\n- Jeśli na polu jest wroga osobowość Haute Couture::Czerwony Bóg Le Rouge Sinclair, na koniec tury posiadacz tego efektu zyskuje 1 L'Abject",
+      "pl": "- Szczególne Krwawienie\n- Maks.: 10\n- Na koniec tury maleje o 1\n\n- Przy utracie wartości tego efektu zyskuje 1 Mocy Krwawienia za każdą utraconą wartość i otrzymuje 3 obrażeń Żądzy\n\n- Jeśli na polu jest wroga Tożsamość Haute Couture::Czerwony Bóg Le Rouge Sinclair, na koniec tury posiadacz tego efektu zyskuje 1 L'Abject",
       "kr_sha256": "c9030ad433c624bbca0b4012cccefb512d5b22e0b826943e3a83bba17e9fceb6",
       "en_sha256": "44615e49fac80fceba6ea3d2c06a68b7c49a1d89d1d955f6bbcdbd51f9359de8",
       "origin": "ai"
@@ -5527,7 +5527,7 @@
       "origin": "ai"
     },
     "dataList[id=OathFieldDonQuixote].desc": {
-      "pl": "- Maks.: 5\n- Nadaje następujący efekt wszystkim sojuszniczym osobowościom:\n· Przy użyciu Umiejętności każdy sojusznik zyskuje Tarczę równą (Moc Zachowania Don Quixote x 2)% swojego maks. HP (raz na turę, maks. 10%)\n\n- Nadaje następujące efekty wszystkim sojuszniczym osobowościom Le Noir:\n· Poziom Ataku +(Moc Zachowania Don Quixote / 3) (zaokrąglona w dół, maks. 2)\n· Poziom Obrony +(Moc Zachowania Don Quixote / 2) (zaokrąglona w dół, maks. 3)\n\n- Nadaje następujące efekty wszystkim wrogom:\n· Minimalna i maksymalna Szybkość -1 (ten efekt nie obniża Minimalnej i maksymalnej Szybkości poniżej 1)\n· Przy Wybuchu Drżenia otrzymuje +10% obrażeń Przełamaniem\n· Otrzymuje +10% obrażeń od Umiejętności zużywających Liczniki Ładunku lub Szczególny Ładunek (z Umiejętności sojuszniczych osobowości Le Noir zamiast tego otrzymuje +20%)\n\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 5\n- Nadaje następujący efekt wszystkim sojuszniczym Tożsamościom:\n· Przy użyciu Umiejętności każdy sojusznik zyskuje Tarczę równą (Moc Zachowania Don Quixote x 2)% swojego maks. HP (raz na turę, maks. 10%)\n\n- Nadaje następujące efekty wszystkim sojuszniczym Tożsamościom Le Noir:\n· Poziom Ataku +(Moc Zachowania Don Quixote / 3) (zaokrąglona w dół, maks. 2)\n· Poziom Obrony +(Moc Zachowania Don Quixote / 2) (zaokrąglona w dół, maks. 3)\n\n- Nadaje następujące efekty wszystkim wrogom:\n· Minimalna i maksymalna Szybkość -1 (ten efekt nie obniża Minimalnej i maksymalnej Szybkości poniżej 1)\n· Przy Wybuchu Drżenia otrzymuje +10% obrażeń Przełamaniem\n· Otrzymuje +10% obrażeń od Umiejętności zużywających Liczniki Ładunku lub Szczególny Ładunek (z Umiejętności sojuszniczych Tożsamości Le Noir zamiast tego otrzymuje +20%)\n\n- Na koniec tury maleje o 1",
       "kr_sha256": "450dfeb86ff23886ec4c3199c56dfb454fa74a3387fdb4f5c011e293e9595d71",
       "en_sha256": "6fe1b2d9b39a44f2398da91852bcb60ead7f347484473f08d7f487de77b9b6bf",
       "origin": "ai"
@@ -5605,7 +5605,7 @@
       "origin": "ai"
     },
     "dataList[id=ParadeConcentration].desc": {
-      "pl": "- Maks.: 4\n- Otrzymuje +10% obrażeń od Umiejętności Żądzy\n• Jeśli atakującym jest osobowość <La Manchaland>, otrzymuje +20% obrażeń niezależnie od atrybutu Umiejętności\n• Przy maksymalnej wartości zadaje -20% obrażeń osobowościom <La Manchaland>\n- Maleje o 1 po trafieniu i zakończeniu własnej Umiejętności lub Umiejętności, która zaatakowała jednostkę",
+      "pl": "- Maks.: 4\n- Otrzymuje +10% obrażeń od Umiejętności Żądzy\n• Jeśli atakującym jest Tożsamość <La Manchaland>, otrzymuje +20% obrażeń niezależnie od atrybutu Umiejętności\n• Przy maksymalnej wartości zadaje -20% obrażeń Tożsamościom <La Manchaland>\n- Maleje o 1 po trafieniu i zakończeniu własnej Umiejętności lub Umiejętności, która zaatakowała jednostkę",
       "kr_sha256": "b5f2e61f40a2d4fbb56337fd657f825bf27c5e329a0267ab9d8c7592387e7b00",
       "en_sha256": "9d2ce747e45e9ec9bc1da1f8661c8bcebfe2c9afbe596fd6baf15cf2e8000e8d",
       "origin": "ai"
@@ -6247,7 +6247,7 @@
       "origin": "ai"
     },
     "dataList[id=RetaliationBookSpiderOutis].desc": {
-      "pl": "- Gdy Dom Pająków: Piastun ze Środkowego Palca Outis lub Dom Pająków: Uczeń ze Środkowego Palca Ishmael trafi Umiejętnością jednostkę z tym efektem, regeneruje 5 Poczytalności (raz na Umiejętność, 2 razy na turę)\n- Gdy ta jednostka trafi Umiejętnością Dom Pająków: Piastun ze Środkowego Palca Outis, zyskuje ona dodatkowo 1 wartości Środkowy - Uraza (raz na Umiejętność, 2 razy na turę, osobno dla każdej osobowości)\n- Gdy ta jednostka trafi Umiejętnością Dom Pająków: Uczeń ze Środkowego Palca Ishmael, zyskuje ona dodatkowo 1 wartości Środkowy - Uraza (raz na Umiejętność, 2 razy na turę, osobno dla każdej osobowości)\n- Znika na koniec tury",
+      "pl": "- Gdy Dom Pająków: Piastun ze Środkowego Palca Outis lub Dom Pająków: Uczeń ze Środkowego Palca Ishmael trafi Umiejętnością jednostkę z tym efektem, regeneruje 5 Poczytalności (raz na Umiejętność, 2 razy na turę)\n- Gdy ta jednostka trafi Umiejętnością Dom Pająków: Piastun ze Środkowego Palca Outis, zyskuje ona dodatkowo 1 wartości Środkowy - Uraza (raz na Umiejętność, 2 razy na turę, osobno dla każdej Tożsamości)\n- Gdy ta jednostka trafi Umiejętnością Dom Pająków: Uczeń ze Środkowego Palca Ishmael, zyskuje ona dodatkowo 1 wartości Środkowy - Uraza (raz na Umiejętność, 2 razy na turę, osobno dla każdej Tożsamości)\n- Znika na koniec tury",
       "kr_sha256": "0bdc68e33f09f90becf74b6e5bdd018d8e73c9c6339648c19c907a632f7b6715",
       "en_sha256": "99d5808f6ca769a7bdc4a8721b851444baf521f75dd6a77eccf7f7fffbbab7ff",
       "origin": "ai"
@@ -6307,7 +6307,7 @@
       "origin": "ai"
     },
     "dataList[id=RootSoupKimPersonal].desc": {
-      "pl": "- Gdy sojusznik, łącznie z tą jednostką, otrzyma obrażenia HP, zyskuje Narastający Żal równy otrzymanym obrażeniom\n- Pasyw Pamięci aktywuje się z pominięciem warunków, z pełnym efektem\n- Przy Rezonansie Pychy nadaje Szermierkę Ojczyzny - Prawdziwy Przekaz wszystkim sojusznikom Rodu Ostrza poza tą jednostką\n- Przy użyciu Umiejętności „Rzeź Ciała”, do końca tej Umiejętności:\n· HP tej jednostki nie spada poniżej 10 (raz na turę)\n· Traci Mocy Starcia równe (Moc Oddechu / 2) (zaokrąglona w dół)\n- Przy użyciu Umiejętności „Zmiażdżyć kości” zyskuje 4 Oddechu\n\n※ Efekty Szermierki Ojczyzny - Prawdziwego Przekazu\n- Moc Końcowa bazowych Umiejętności ataku rośnie o (liczba sojuszników Rodu Ostrza na polu / 3) (maks. 2, zaokrąglona w dół)\n- Jeśli ta jednostka to Salsu Rodu Ostrza, bazowe Umiejętności zyskują Moc Końcową +1 i zadają +(120 / liczba monet)% obrażeń\n- Na koniec tury zyskuje w następnej turze 1 Pośpiechu, po czym ten efekt znika",
+      "pl": "- Gdy sojusznik, łącznie z tą jednostką, otrzyma obrażenia HP, zyskuje Narastający Żal równy otrzymanym obrażeniom\n- Pasyw Pamięci aktywuje się z pominięciem warunków, z pełnym efektem\n- Przy Rezonansie Pychy nadaje Szermierkę Ojczyzny - Prawdziwy Przekaz wszystkim sojusznikom Rodu Ostrza poza tą jednostką\n- Przy użyciu Umiejętności „Rzeź Ciała”, do końca tej Umiejętności:\n· HP tej jednostki nie spada poniżej 10 (raz na turę)\n· Traci Mocy Starcia równe (Moc Oddechu / 2) (zaokrąglona w dół)\n- Przy użyciu Umiejętności „Zmiażdżyć kości” zyskuje 4 Oddechu\n\n※ Efekty Szermierki Ojczyzny - Prawdziwego Przekazu\n- Moc Końcowa bazowych Umiejętności ataku rośnie o (liczba sojuszników Rodu Ostrza na polu / 3) (maks. 2, zaokrąglona w dół)\n- Jeśli ta jednostka to Zabójca Rodu Ostrza, bazowe Umiejętności zyskują Moc Końcową +1 i zadają +(120 / liczba monet)% obrażeń\n- Na koniec tury zyskuje w następnej turze 1 Pośpiechu, po czym ten efekt znika",
       "kr_sha256": "eac4772cbc3f11a28b7c34aa2f5e91e005f20719c85dc71a84edfa9fb6cda76d",
       "en_sha256": "82d0b087a204711c79700d976259648bcda34b80dce3c7a00ba8ecf19aae1b14",
       "origin": "ai"
@@ -6319,7 +6319,7 @@
       "origin": "ai"
     },
     "dataList[id=RootSoupKimSatgat].desc": {
-      "pl": "- Moc Końcowa bazowych Umiejętności ataku rośnie o (liczba sojuszników Rodu Ostrza na polu / 3) (maks. 2, zaokrąglona w dół)\n- Jeśli ta jednostka to Salsu Rodu Ostrza, bazowe Umiejętności zyskują Moc Końcową +1 i zadają +(120 / liczba monet)% obrażeń\n- Na koniec tury zyskuje w następnej turze 1 Pośpiechu, po czym ten efekt znika",
+      "pl": "- Moc Końcowa bazowych Umiejętności ataku rośnie o (liczba sojuszników Rodu Ostrza na polu / 3) (maks. 2, zaokrąglona w dół)\n- Jeśli ta jednostka to Zabójca Rodu Ostrza, bazowe Umiejętności zyskują Moc Końcową +1 i zadają +(120 / liczba monet)% obrażeń\n- Na koniec tury zyskuje w następnej turze 1 Pośpiechu, po czym ten efekt znika",
       "kr_sha256": "eb154994b1b0b79a34aef404f1cdce2b79751bb669b42010d1d1a7a0e9820aa2",
       "en_sha256": "c4f5e1aa0ae5813426f4b1672039c2f79b31a4b90177169cc04903876cd56b86",
       "origin": "ai"
@@ -6787,7 +6787,7 @@
       "origin": "ai"
     },
     "dataList[id=SewingKingMark].desc": {
-      "pl": "- Maks.: 1\n- Otrzymuje +20% obrażeń od osobowości Sisyphe\n- Na koniec tury zyskuje w następnej turze 1 Spętania\n- Na koniec tury otrzymuje obrażenia stałe równe 5% obrażeń HP (łącznie z obrażeniami Tarczy) otrzymanych od Umiejętności więźniów\n- Po śmierci zadaje obrażenia stałe równe 10% własnego maks. HP 1 losowemu sojusznikowi (w walkach skupionych: części)",
+      "pl": "- Maks.: 1\n- Otrzymuje +20% obrażeń od Tożsamości Sisyphe\n- Na koniec tury zyskuje w następnej turze 1 Spętania\n- Na koniec tury otrzymuje obrażenia stałe równe 5% obrażeń HP (łącznie z obrażeniami Tarczy) otrzymanych od Umiejętności więźniów\n- Po śmierci zadaje obrażenia stałe równe 10% własnego maks. HP 1 losowemu sojusznikowi (w walkach skupionych: części)",
       "kr_sha256": "4f079a67666a6b50db31411c2d0b651bb8551b67e5ee1ddcc11ab5c3c5db1e5a",
       "en_sha256": "f85429be12e997be32e8ff10ab310d9f5b2ea10651e13c178770ca6c44eb1a5a",
       "origin": "ai"
@@ -6913,7 +6913,7 @@
       "origin": "ai"
     },
     "dataList[id=SheutFracture].desc": {
-      "pl": "- Szczególne Zatonięcie\n- Maks.: 10\n- Za każdą wartość: +1% otrzymywanych obrażeń od Umiejętności Lenistwa i Przygnębienia\n- Przy maksymalnej wartości zyskuje 1 Wrażliwości na Przygnębienie (raz na turę), otrzymuje obrażenia Przygnębieniem równe własnej Mocy Zatonięcia (traci 1 Licznik Zatonięcia), po czym znika\n- Po śmierci nosiciela przenosi połowę stosów (zaokrąglona w dół) na sojusznika z najwyższą Poczytalnością\n- Na początku tury znika, jeśli w składzie nie ma osobowości LCA",
+      "pl": "- Szczególne Zatonięcie\n- Maks.: 10\n- Za każdą wartość: +1% otrzymywanych obrażeń od Umiejętności Lenistwa i Przygnębienia\n- Przy maksymalnej wartości zyskuje 1 Wrażliwości na Przygnębienie (raz na turę), otrzymuje obrażenia Przygnębieniem równe własnej Mocy Zatonięcia (traci 1 Licznik Zatonięcia), po czym znika\n- Po śmierci nosiciela przenosi połowę stosów (zaokrąglona w dół) na sojusznika z najwyższą Poczytalnością\n- Na początku tury znika, jeśli w składzie nie ma Tożsamości LCA",
       "kr_sha256": "f593a0375ccc9697ace879cfcdfb3df531bab2587bd2f309cde5d90777614c8e",
       "en_sha256": "9e6236f8b9d9723e53640cd131f714b26a7edec04aff99da0bbf41bcbc3efbff",
       "origin": "ai"
@@ -7135,7 +7135,7 @@
       "origin": "ai"
     },
     "dataList[id=SojiRyoshuEchoFuture].desc": {
-      "pl": "- Maks.: 1\n- Otrzymuje +5% obrażeń od bazowych Umiejętności ataku Ostrza Domu Pająków Ryośu",
+      "pl": "- Maks.: 1\n- Otrzymuje +5% obrażeń od bazowych Umiejętności ataku Ostrza Domu Pająków Ryōshū",
       "kr_sha256": "9c1aa67aded143a0bf2018bd2dd30df17583f8993bf1f6d89ae1957d7a9948b6",
       "en_sha256": "aaf867e16ce92a41b6aa7080541bfc3ae9205af737b63374beda7e6f2485cb1c",
       "origin": "ai"
@@ -7171,7 +7171,7 @@
       "origin": "ai"
     },
     "dataList[id=SojiRyoshuEntangle].desc": {
-      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną osobowość sojuszniczego Ojca Domu Pająków\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza osobowość Domu Pająków poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
+      "pl": "- Maks.: 4\n- Zyskuje 1 wartości za każdą pokonaną Tożsamość sojuszniczego Ojca Domu Pająków\n- Zyskuje unikalny efekt zależnie od tego, która sojusznicza Tożsamość Domu Pająków poległa\n- Otrzymuje -7,5% obrażeń za każdą wartość",
       "kr_sha256": "67bf6a346b090fafa7ec53acee0188a87d67b51be9a975729ef05816032755d5",
       "en_sha256": "d83156b110fbb492078d7319af583212859fe9a25a749eb832fba15165bd9da9",
       "origin": "ai"
@@ -7429,7 +7429,7 @@
       "origin": "ai"
     },
     "dataList[id=SupportAlly].desc": {
-      "pl": "Umiejętności mogą namierzać sojusznicze osobowości\nPrzy automatycznym namierzaniu Umiejętności lub w zwykłych walkach priorytet ma sojusznik z najwcześniejszą kolejnością rozmieszczenia\n- Jeśli celem jest sojusznik, atak nie trafia i nie wywołuje Umiejętności Obrony (łącznie z obroną zdatną do Starcia)\nJeśli namierzono sojusznika, Umiejętność aktywuje się na początku walki",
+      "pl": "Umiejętności mogą namierzać sojusznicze Tożsamości\nPrzy automatycznym namierzaniu Umiejętności lub w zwykłych walkach priorytet ma sojusznik z najwcześniejszą kolejnością rozmieszczenia\n- Jeśli celem jest sojusznik, atak nie trafia i nie wywołuje Umiejętności Obrony (łącznie z obroną zdatną do Starcia)\nJeśli namierzono sojusznika, Umiejętność aktywuje się na początku walki",
       "kr_sha256": "46f424826a61c22c20798f89fc4fdc98278df7b78fd55665c193a54978cc97ee",
       "en_sha256": "dae128ff60e98029cd8c31038b6da1928a0d3d2eefa313dc8f60433fbaf86c11",
       "origin": "ai"
@@ -7591,7 +7591,7 @@
       "origin": "ai"
     },
     "dataList[id=TestWaitDocentRodion].desc": {
-      "pl": "- Maks.: 2\n- W turze posiadania tego efektu nie można użyć „Krytyki”\n- Na początku tury regeneruje 5 Poczytalności\n- Na koniec tury maleje o 1\n- Po zniknięciu wzmocnienia zyskuje w następnej turze tyle L'Hommage, ile osobowości Studentów Serdecznego jest na polu",
+      "pl": "- Maks.: 2\n- W turze posiadania tego efektu nie można użyć „Krytyki”\n- Na początku tury regeneruje 5 Poczytalności\n- Na koniec tury maleje o 1\n- Po zniknięciu wzmocnienia zyskuje w następnej turze tyle L'Hommage, ile Tożsamości Studentów Serdecznego jest na polu",
       "kr_sha256": "b38063d79a64be298dbf6f5a8283e6beb43a03fd25909b1aa7203c85e15dd45a",
       "en_sha256": "723d1a3fc684faef40ccef3472561f98c45648cfc02cc21b020aa6257c9d063c",
       "origin": "ai"
@@ -7603,7 +7603,7 @@
       "origin": "ai"
     },
     "dataList[id=TestWaitingMeursault].desc": {
-      "pl": "- Zadawane obrażenia +10%\n- Przy ponownym użyciu monety Umiejętności „Krytyka” Docentki Fowizmu Serdecznego Rodion regeneruje 3 Poczytalności (raz na turę)\n- Na początku tury znika, jeśli Docentka Fowizmu Serdecznego Rodion nie ma Réflexion",
+      "pl": "- Zadawane obrażenia +10%\n- Przy ponownym użyciu monety Umiejętności „Krytyka” Docentki Fowizmu Serdecznego Palca Rodion regeneruje 3 Poczytalności (raz na turę)\n- Na początku tury znika, jeśli Docentka Fowizmu Serdecznego Palca Rodion nie ma Réflexion",
       "kr_sha256": "1eab6b1cad83360aaa758f2bc1c7de154616fd9ced3d0e3cbd3c0a458bddff36",
       "en_sha256": "92996e69b57465543bfab84a1c2226c840685675e0fa049e052d3b81afd38898",
       "origin": "ai"
@@ -7765,7 +7765,7 @@
       "origin": "ai"
     },
     "dataList[id=TimeToListenHonglu].desc": {
-      "pl": "- Maks.: 2\n- Moc Bazowa własnych bazowych Umiejętności +1\n- Na początku walki regeneruje 4 Poczytalności osobowości z Umiejętnościami Monet Plus w skrajnie lewych slotach i odbiera 4 Poczytalności osobowości z Umiejętnościami Monet Minus (raz na turę na więźnia)\n· Ten efekt nie obniża Poczytalności celu poniżej -40\n- Na początku walki nadaje 1 Wzrostu Obrażeń Lenistwa następującym osobowościom (raz na turę na więźnia):\n· Tożsamości z Umiejętnościami Monet Plus, których Poczytalność wynosi 40 lub więcej; osobowości Le Noir zyskują dodatkowo 1 Wzrost Mocy Bazowej\n· Tożsamości z Umiejętnościami Monet Minus, których Poczytalność wynosi -40 lub mniej; osobowości Le Noir zyskują dodatkowo 1 Wzrost Mocy Bazowej\n- Na koniec tury maleje o 1",
+      "pl": "- Maks.: 2\n- Moc Bazowa własnych bazowych Umiejętności +1\n- Na początku walki regeneruje 4 Poczytalności Tożsamości z Umiejętnościami Monet Plus w skrajnie lewych slotach i odbiera 4 Poczytalności Tożsamości z Umiejętnościami Monet Minus (raz na turę na więźnia)\n· Ten efekt nie obniża Poczytalności celu poniżej -40\n- Na początku walki nadaje 1 Wzrostu Obrażeń Lenistwa następującym Tożsamościom (raz na turę na więźnia):\n· Tożsamości z Umiejętnościami Monet Plus, których Poczytalność wynosi 40 lub więcej; Tożsamości Le Noir zyskują dodatkowo 1 Wzrost Mocy Bazowej\n· Tożsamości z Umiejętnościami Monet Minus, których Poczytalność wynosi -40 lub mniej; Tożsamości Le Noir zyskują dodatkowo 1 Wzrost Mocy Bazowej\n- Na koniec tury maleje o 1",
       "kr_sha256": "e27d69aceda8734d1991ed40d7b5a3a0276bf34b9a3eba3d7454f67790e708ee",
       "en_sha256": "cd85405304285c757586baf0458d493c909bcab23d7d41c9ec62cb6f49b32b52",
       "origin": "ai"
@@ -7843,7 +7843,7 @@
       "origin": "ai"
     },
     "dataList[id=TransformSinclair].desc": {
-      "pl": "Zyskuje następujące efekty zależnie od własnej Mocy Pulsacji:\n- 2 lub więcej: otrzymuje -25% obrażeń od Krwawienia\n- 3 lub więcej: bazowe Umiejętności nadają o 1 więcej Mocy i Liczników Krwawienia\n- 4 lub więcej: Moc Bazowa bazowych Umiejętności +1\n\n- Minimalna i maksymalna Szybkość +1\n- Po otrzymaniu obrażeń, które obniżają HP do 0, HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n- Stosuje następujące efekty u sojuszniczych osobowości Le Rouge (łącznie z tą jednostką):\n· Minimalna i maksymalna Szybkość +1\n· Jeśli Liczników Ładunku jest za mało, by aktywować efekty Umiejętności je zużywających, zużywa 1 Bufetu za każdy brakujący Licznik Ładunku, zyskując 1 Licznik Ładunku",
+      "pl": "Zyskuje następujące efekty zależnie od własnej Mocy Pulsacji:\n- 2 lub więcej: otrzymuje -25% obrażeń od Krwawienia\n- 3 lub więcej: bazowe Umiejętności nadają o 1 więcej Mocy i Liczników Krwawienia\n- 4 lub więcej: Moc Bazowa bazowych Umiejętności +1\n\n- Minimalna i maksymalna Szybkość +1\n- Po otrzymaniu obrażeń, które obniżają HP do 0, HP nie spada poniżej 1 w tej turze (raz na walkę)\n\n- Stosuje następujące efekty u sojuszniczych Tożsamości Le Rouge (łącznie z tą jednostką):\n· Minimalna i maksymalna Szybkość +1\n· Jeśli Liczników Ładunku jest za mało, by aktywować efekty Umiejętności je zużywających, zużywa 1 Bufetu za każdy brakujący Licznik Ładunku, zyskując 1 Licznik Ładunku",
       "kr_sha256": "790b87a80fb23bca77c112aa0647f375699c48e17740d334bb947f5aed473314",
       "en_sha256": "4d332f6582ff85cc9c870d69581a1134170fb4cc4e8044f3608230a8294ca08e",
       "origin": "ai"
@@ -8263,7 +8263,7 @@
       "origin": "ai"
     },
     "dataList[id=WarinessHonglu].desc": {
-      "pl": "- Maks.: 2\n- Poziom Ataku -1 za wartość\n- Gdy istnieje osobowość posiadająca Czas Uważnego Słuchu, otrzymuje +(wartość x 10)% obrażeń od osobowości Le Noir\n- Gdy istnieje osobowość posiadająca Czas Uważnego Słuchu, na koniec tury maleje o 1 (znika, jeśli nadająca osobowość poległa lub się wycofała)",
+      "pl": "- Maks.: 2\n- Poziom Ataku -1 za wartość\n- Gdy istnieje Tożsamość posiadająca Czas Uważnego Słuchu, otrzymuje +(wartość x 10)% obrażeń od Tożsamości Le Noir\n- Gdy istnieje Tożsamość posiadająca Czas Uważnego Słuchu, na koniec tury maleje o 1 (znika, jeśli nadająca Tożsamość poległa lub się wycofała)",
       "kr_sha256": "05aa770a5231d77faa95b21a9082a0f6c8660d0f330dd4c10bcbefc803701022",
       "en_sha256": "68b7275abd91b4f744767674104cddf3b5acf89e0b1305428236c97a2e100bda",
       "origin": "ai"
@@ -8311,7 +8311,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeMarkGreen].desc": {
-      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klin Don Quixote\n- Na koniec tury zyskuje 1 Licznik Drżenia\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
+      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Fiksera Biura Klin Don Quixote\n- Na koniec tury zyskuje 1 Licznik Drżenia\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
       "kr_sha256": "3ac66d8927353a4b96d095b7743717d1d7d49df68c54737c0ab7a5de2930dae6",
       "en_sha256": "0d01b75b39dab8f46058f4be7d5b8126343940d37f4e5c16e4dc6bb13e38c95a",
       "origin": "ai"
@@ -8323,7 +8323,7 @@
       "origin": "ai"
     },
     "dataList[id=WedgeMarkYellow].desc": {
-      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Rozwiązującego Biura Klin Sinclaira\n- Na koniec tury zyskuje 1 Licznik Drżenia\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
+      "pl": "- Maks.: 8\n- Przy wystarczającej wartości wzmacnia określoną Umiejętność Fiksera Biura Klin Sinclaira\n- Na koniec tury zyskuje 1 Licznik Drżenia\n- Na początku tury znika, jeśli na polu nie ma wrogich jednostek Biura Klin",
       "kr_sha256": "f5522e335e308f9b41968857b9ad5d0fde730dadbc12863dc217b571de63a6bf",
       "en_sha256": "a67df9ace9e5dcc6942de9750801885712eb85fc60bdf17a4ceec5136631d06b",
       "origin": "ai"

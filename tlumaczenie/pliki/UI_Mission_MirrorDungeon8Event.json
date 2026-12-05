@@ -25,13 +25,13 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003045].content": {
-      "pl": "Pokonaj bossa Pakietu Tematycznego „Hell’s Chicken”, mając w składzie (bez liczenia rezerwy) 2 Tożsamości: „Szef kuchni R.P.M. Ryōshū” i „Sous-chef R.P.M. Gregor”",
+      "pl": "Pokonaj bossa Pakietu Tematycznego „Hell’s Chicken”, mając w składzie (bez liczenia rezerwy) 2 Tożsamości: „Szef kuchni R.P.M. Ryōshū” i „Pomoc kuchenna R.P.M. Gregor”",
       "kr_sha256": "fb1738560c963b4745cf8bfcd3653b7433c64fdd419f2b1a09ee0d22a6f05d6a",
       "en_sha256": "bc30e8693897f03c0244b7da89f2b77bb6a43e1bde89ac866dccda356424884f",
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003046].content": {
-      "pl": "Pokonaj bossa Pakietu Tematycznego „M.O.R.Z.E.”, mając w składzie (bez liczenia rezerwy) 4 Tożsamości Biura Trzonowca",
+      "pl": "Pokonaj bossa Pakietu Tematycznego „M.O.R.Z.E.”, mając w składzie (bez liczenia rezerwy) 4 Tożsamości Biura Trzonowiec",
       "kr_sha256": "d2e63f86bb94ff1f598409e5e4f5e5145e0d5d886129eeae89df0b50d79ce68d",
       "en_sha256": "128a006ef8b598bc8b9bb034f43f38683a09965f17717a011752aaa4fcf31393",
       "origin": "ai"
@@ -49,7 +49,7 @@
       "origin": "ai"
     },
     "dataList[id=mission_ui_condition_tags_201003049].content": {
-      "pl": "Pokonaj bossa Pakietu Tematycznego „Poświęcić ciało, by zmiażdżyć kości BokGak”, mając w składzie (bez liczenia rezerwy) co najmniej 6 Tożsamości Klanu Kurokumo, w tym „Kapitan Klanu Kurokumo Gregor”",
+      "pl": "Pokonaj bossa Pakietu Tematycznego „Poświęcić ciało, by zmiażdżyć kości BokGak”, mając w składzie (bez liczenia rezerwy) co najmniej 6 Tożsamości Klanu Kurokumo, w tym „Wicedowódca Klanu Kurokumo Gregor”",
       "kr_sha256": "41fd6018c3dfbcdf8cf1ed59fd68778933b810eb3164bde47af571bea31976ce",
       "en_sha256": "11cd888f913c5a8f16c5e7b900c4fb94696dc1bd0f7b8b80cfa9fc729b64e45f",
       "origin": "ai"

@@ -5,60 +5,60 @@
 ## Zabójca Rodu Ostrza: historia Sinclaira
 
 **Sinclair** (*Blade Lineage Salsu*): Która strona to w końcu prawdziwy ja…
-Dziecko bało się samego siebie.
-Nie umiało zapanować nad tym, jak się zmienia, a brakowało mu odwagi, by po prostu zdecydować.
-A jeśli jest tylko obłąkanym mordercą? Od takich myśli w głowie dziecka wszystko wirowało.
-Ludzie z Rodu Ostrza, których dziecko poznało, wychwalali taką naturę jako najlepiej pasującą do Rodu, najbliższą prawdziwemu zabójcy,
-ale za komplement może to uchodzić tylko wtedy, gdy samo dziecko tego chce.
-A dziecko takie słowa raczej przytłaczają.
+Sinclair bał się samego siebie.
+Nie umiał zapanować nad tym, jak się zmienia, a brakowało mu odwagi, by po prostu zdecydować.
+A jeśli jest tylko obłąkanym mordercą? Od takich myśli w głowie Sinclaira wszystko wirowało.
+Ludzie z Rodu Ostrza, których Sinclair poznał, wychwalali taką naturę jako najlepiej pasującą do Rodu, najbliższą prawdziwemu zabójcy,
+ale za komplement może to uchodzić tylko wtedy, gdy sam tego chce.
+A jego takie słowa raczej przytłaczają.
 Dlatego pewnie wciąż się zastanawia, gdzie stanąć: po stronie rozkoszy czy niepokoju.
 **Sinclair:** Jak jasno świeci księżyc…
-Dziecko westchnęło głęboko i spojrzało w niebo.
-Bo tylko patrząc samotnie na księżyc, mogło choć trochę ukoić serce.
+Sinclair westchnął głęboko i spojrzał w niebo.
+Bo tylko patrząc samotnie na księżyc, mógł choć trochę ukoić serce.
 
 ## Południowa Sekcja 6 Stowarzyszenia Zwei: historia Sinclaira
 
 **Don Quixote** (*Zwei Section 6*): O! Tuś się podział, mości druhu! Masz, to dla ciebie!
 **Sinclair** (*Zwei Section 6*): Ciii… Ciszej, proszę! …Herbata z mlekiem? D-dziękuję…
-Dziecko podchodziło do egzaminu wstępnego do Stowarzyszenia.
+Sinclair podchodził do egzaminu wstępnego do Stowarzyszenia.
 Najpierw przechodzi się szkolenie w Stowarzyszeniu, a potem na uproszczonym zleceniu sprawdza się, czy kandydat nadaje się na Fiksera pracującego bezpośrednio dla Stowarzyszenia.
 **Don Quixote:** A więc to ta ważna persona, której mamy strzec?
 …Wie o tym każdy w Mieście: stopniami i licencjami Fikserów zarządza Stowarzyszenie Hana.
 Co nie znaczy, że Hana sama przeprowadza wszystkie egzaminy.
 Każde Stowarzyszenie samo organizuje egzaminy, a wyniki zgłasza Hanie.
-I tak dziecko przystąpiło do egzaminu wstępnego w Stowarzyszeniu Zwei…
-…i nagle zobaczyło, jak ważna persona, której mieli strzec, wplątuje się w awanturę.
-Strach i niepokój kazały dziecku się zawahać…
+I tak Sinclair przystąpił do egzaminu wstępnego w Stowarzyszeniu Zwei…
+…i nagle zobaczył, jak ważna persona, której mieli strzec, wplątuje się w awanturę.
+Strach i niepokój kazały mu się zawahać…
 **Don Quixote:** Stać tak bezczynnie to wbrew credo Zwei!
-Na te słowa dziecku przypomniało się nagle to, co samo powiedziało na egzaminie.
-Skinęło więc cicho głową i powiedziało:
+Na te słowa Sinclairowi przypomniało się nagle to, co sam powiedział na egzaminie.
+Skinął więc cicho głową i powiedział:
 **Sinclair:** Tak… Przecież jesteśmy tarczą klienta.
 
 ## Szef Los Mariachis: historia Sinclaira
 
 **Mariachi Novato** (*Los Mariachis*): Mam to zrobić… ja?
-Źrenice dziecka zadrżały gwałtownie. Skóra pobladła, a elegancko wypielęgnowany wąsik zafalował.
+Źrenice nowego zadrżały gwałtownie. Skóra pobladła, a elegancko wypielęgnowany wąsik zafalował.
 **Mariachi Alegre** (*Los Mariachis*): Szef… się niepokoi. Trzeba mu poprawić humor, co, nowy?
-Inne dziecko łagodnym głosem uspokajało tamto.
-Wszystkie pozostałe dzieci patrzyły na to, które nazywano szefem, a które trzymało w dłoniach marakasy i trzęsło się jak osika.
+Ktoś inny łagodnym głosem uspokajał nowego.
+Wszyscy pozostali patrzyli na tego, którego nazywano szefem, a który trzymał w dłoniach marakasy i trząsł się jak osika.
 **Mariachi Vivaz** (*Los Mariachis*): Słuchaj, nowy… to jest taki… rytuał przejścia.
 **Mariachi Alegre:** No właśnie. Dopiero jak raz… przez to przejdziesz, możesz się nazwać prawdziwym wodzirejem mariachi.
-Twarz wskazanego dziecka zrobiła się już nie blada, ale niemal ołowiana.
+Twarz nowego, na którego padło, zrobiła się już nie blada, ale niemal ołowiana.
 **Mariachi Novato:** Ale… słyszałem. Jak się to powie szefowi Sinclairowi…
 **Mariachi Alegre:** No, łeb ci wybuchnie.
 **Mariachi Vivaz:** Jasne, łeb wybuchnie.
-No właśnie! - mówi dziecko niemal ze złością, ale pozostałe kręcą głowami i mówią zgodnym chórem:
+No właśnie! - mówi nowy niemal ze złością, ale pozostali kręcą głowami i mówią zgodnym chórem:
 **Mariachi Alegre:** …Nam wszystkim kiedyś wybuchł.
-Słysząc to, dziecko westchnęło.
-I… zrozumiało, że nie ma wyjścia.
-Dziecko ostrożnie zwróciło się do tego, którego nazywano szefem:
+Słysząc to, nowy westchnął.
+I… zrozumiał, że nie ma wyjścia.
+Nowy ostrożnie zwrócił się do tego, którego nazywano szefem:
 **Mariachi Novato:** S-szefie… może z-zrobimy imprezę z pi… piniatą-
-Nie zdążyło dokończyć.
+Nie zdążył dokończyć.
 Szaka.
-Z głowy dziecka, które wypowiedziało słowo “piniata”, trysnęła fontanna krwi.
+Z głowy nowego, który wypowiedział słowo “piniata”, trysnęła fontanna krwi.
 **Mariachi Alegre:** Hm. Dobra robota, nowy.
 **Mariachi Vivaz:** No, wreszcie szef… wszedł w tryb szefa.
-Szepczące między sobą dzieci z zadowoleniem patrzyły na leżącego i drapały się po głowach.
+Szepczący między sobą członkowie bandy z zadowoleniem patrzyli na leżącego i drapali się po głowach.
 Pewnie… każdemu przypomniały się dawne czasy.
 
 ## Ten, który będzie dzierżył: historia Sinclaira
@@ -69,17 +69,17 @@ Pewnie… każdemu przypomniały się dawne czasy.
 Głos, który zdawał się otulać, a może raczej oplatać.
 Ale.
 **Faust:** Khe, khe… Kha! Czyż to nie przepiękny widok?
-Śmiech osoby stojącej obok dziecka, podobny do ohydnego zgrzytu dwóch ostrych kawałków żelaza, które trą o siebie, aż w końcu odskakują z trzaskiem, zupełnie odmienił odczucie przestrzeni.
+Śmiech osoby stojącej obok Sinclaira, podobny do ohydnego zgrzytu dwóch ostrych kawałków żelaza, które trą o siebie, aż w końcu odskakują z trzaskiem, zupełnie odmienił odczucie przestrzeni.
 A gdyby przyjrzeć się z bliska, to miejsce…
 …otaczały ze wszystkich stron ostre, gorące płomienie.
 **Faust:** Jakie to uczucie, Sinclairze? Patrzeć na ten krajobraz w objęciach pożogi!
 Głos osoby o ustach wykrzywionych ostrzej niż płomienie można było śmiało nazwać obłąkanym.
 **Sinclair** (*The One Who Shall Grip*): …Ach.
-Wtedy dziecko otworzyło usta.
+Wtedy Sinclair otworzył usta.
 Wargi mu drżały, a oddech rwał się w krótkich sapnięciach.
 Czy to reakcja przygniecionego strachem? Tak, może się tak wydawać.
-Dziecko z pewnością miało coś, co można nazwać szansą.
-Mogło samo rozbić skorupkę jaja zwaną losem i wziąć we własne ręce wybór drogi, którą pójdzie.
+Sinclair z pewnością miał coś, co można nazwać szansą.
+Mógł sam rozbić skorupkę jaja zwaną losem i wziąć we własne ręce wybór drogi, którą pójdzie.
 Ale…
 **Sinclair:** To piękne… pani Faust. Patrzeć, jak to, co ohydne i odrażające, zostaje oczyszczone.
 Niełatwo odrzucić wygodę, jaką daje ktoś, kto rozbija jajo od zewnątrz.
@@ -88,33 +88,33 @@ Nawet jeśli ten ktoś chwyci twoją drogę i nią potrząśnie…
 Przy tym niepokojącym płomieniu, który łatwo wziąć za ciepło, rozluźniasz się bez reszty, jak przy przytulnym ognisku.
 **Sinclair:** Czemu nie zdałem się na panią wcześniej, pani Faust?
 **Sinclair:** Nie musiałbym sam się głowić ani zastanawiać, skoro tak pewna odpowiedź leżała tuż przed moimi oczami.
-Głos dziecka drży, pełen tłumionego płaczu.
+Głos Sinclaira drży, pełen tłumionego płaczu.
 Pisklę, które udaje pewność, choć nigdzie jej nie ma, dopiero co wypchnięte z gniazda…
 …które nawet skorupki nie rozbiło do końca.
-Takie określenie pasowałoby do dziecka najlepiej.
+Takie określenie pasowałoby do niego najlepiej.
 **Faust:** Nie każdy może być jak Faust, Sinclairze.
 **Faust:** Ale nic nie szkodzi… Hm.
-Dziecko o srebrnych włosach wskazało palcem niebo i przemówiło.
+Srebrnowłosa Faust wskazała palcem niebo i przemówiła.
 Tam, w górze, tkwiło nabite na gwóźdź coś, co trzeszczało i mamrotało niezrozumiałe mechaniczne dźwięki.
 **Sinclair:** A… Aaach!
-Źrenice dziecka jeszcze bardziej się kurczą. Drżenie za to tylko się nasila.
-To, co ujrzało na własne oczy, było skutkiem, jakiego każdy wolałby uniknąć.
-Dziecko też o tym wie, ale postanowiło po prostu nie wiedzieć.
-Samo podejrzewa, że to niesłuszne, ale pokarm przynoszony przez nieznaną ptasią matkę jest po prostu wygodny.
+Źrenice Sinclaira jeszcze bardziej się kurczą. Drżenie za to tylko się nasila.
+To, co ujrzał na własne oczy, było skutkiem, jakiego każdy wolałby uniknąć.
+Sinclair też o tym wie, ale postanowił po prostu nie wiedzieć.
+Sam podejrzewa, że to niesłuszne, ale pokarm przynoszony przez nieznaną ptasią matkę jest po prostu wygodny.
 Pisklę, które tylko w kółko otwiera dziób i połyka.
-Dziecko, które wskoczyło już do wrzącego oleju, nie miało innego wyboru niż trzepotać roztapiającymi się ramionami jak skrzydłami.
+Sinclair, który wskoczył już do wrzącego oleju, nie miał innego wyboru niż trzepotać roztapiającymi się ramionami jak skrzydłami.
 …Choć pewnie, kiedy płomienie przygasną, zostanie z niego popiół.
 **Sinclair:** Ha… Ha, ha.
-Dziecko się zaśmiało.
+Sinclair się zaśmiał.
 **Faust:** Gratuluję, Sinclairze. Stał się pan kimś, kto potrafi się śmiać na ten widok.
-Osoba stojąca obok składała dziecku szczere gratulacje.
-Choć jeszcze bardziej chciała uczcić własne osiągnięcie: jeśli w niezliczonych światach naprawdę istnieją możliwości… to ona sama ukształtowała dziecko, którego mógłby pozazdrościć któryś z tamtych światów.
-Kto wie, może w jakimś innym świecie ktoś już przyglądał się zmieniającemu się, płonącemu dziecku i był nim bez reszty oczarowany.
-Wkrótce i w tamtym świecie rozszaleje się ogień, olej i elektryczność, a tamtejsze dziecko stanie przed próbą podobną do tej, a zarazem inną.
+Osoba stojąca obok składała mu szczere gratulacje.
+Choć jeszcze bardziej chciała uczcić własne osiągnięcie: jeśli w niezliczonych światach naprawdę istnieją możliwości… to ona sama ukształtowała kogoś, kogo mógłby jej pozazdrościć któryś z tamtych światów.
+Kto wie, może w jakimś innym świecie ktoś już przyglądał się, jak on się zmienia i płonie, i był nim bez reszty oczarowany.
+Wkrótce i w tamtym świecie rozszaleje się ogień, olej i elektryczność, a tamtejszy Sinclair stanie przed próbą podobną do tej, a zarazem inną.
 **Faust:** No to zaczynajmy, Sinclairze. Oczyśćmy świat.
 **Sinclair:** …Dobrze.
-W pożodze rozbrzmiewa już tylko szloch dziecka, które bez końca wymachuje żelastwem w obu rękach, niczego nie potrafi pochwycić i nie umie nawet iść drogą, którą samo wybrało, aż w końcu zgaśnie w płomieniach.
-Czy samo rozbije skorupkę od środka, czy odda się wygodzie uścisku, który obiera skorupkę kawałek po kawałku?
+W pożodze rozbrzmiewa już tylko szloch Sinclaira, który bez końca wymachuje żelastwem w obu rękach, niczego nie potrafi pochwycić i nie umie nawet iść drogą, którą sam wybrał, aż w końcu zgaśnie w płomieniach.
+Czy sam rozbije skorupkę od środka, czy odda się wygodzie uścisku, który obiera skorupkę kawałek po kawałku?
 To już sprawa wyłącznie tamtego świata.
 Ale czy pierwszy będzie ten świat, czy tamten…
 Któż to może wiedzieć?
@@ -122,60 +122,60 @@ Któż to może wiedzieć?
 ## Lobotomy E.G.O::Szkarłatny Talizman: historia Sinclaira — Lobotomy E.G.O:: Czerwony Arkusz
 
 Ciche mamrotanie rozbrzmiewa słabo w ciasnym pokoju.
-Migoczą płomienie świec, a w palcach dziecka chybocze się pędzel umaczany w czerwonej farbie.
-Dziecko bez wytchnienia zapisuje talizmany: czerwone znaki na żółtym tle.
+Migoczą płomienie świec, a w palcach Sinclaira chybocze się pędzel umaczany w czerwonej farbie.
+Sinclair bez wytchnienia zapisuje talizmany: czerwone znaki na żółtym tle.
 Spod jego ręki spływają tylko niezrozumiałe zaklęcia, pełne pragnień i pretensji wobec kogoś.
-Czy dziecko gdzieś nauczyło się czarów?
+Czy gdzieś nauczył się czarów?
 Raczej nie.
 To może tam, gdzie należy… w “Sojuszu Wyzwolenia Techniki”, uczą pisania talizmanów?
 Raczej nie.
 A może robi papiery kryjące jakąś niesamowitą technologię, która ma pomóc w zamachu na laboratorium?
 Skądże, raczej nie.
-Dziecko po prostu pożyczyło E.G.O pozostawione w podziemiach dawnego L Corp. i stoczyło w nim kilka walk. Nic więcej.
-Ale wygląda na to, że dziecko zatraciło się w talizmanach i czarach.
+Sinclair po prostu pożyczył E.G.O pozostawione w podziemiach dawnego L Corp. i stoczył w nim kilka walk. Nic więcej.
+Ale wygląda na to, że zatracił się w talizmanach i czarach.
 Nie tyle nosi E.G.O, nie tyle używa go jak narzędzia…
-…co jakby samo stało się E.G.O… albo wręcz Anomalią i jak w transie wcielało w czyn jej wolę.
+…co jakby sam stał się E.G.O… albo wręcz Anomalią i jak w transie wcielał w czyn jej wolę.
 Tak. Większość E.G.O z natury próbuje skorodować użytkownika.
 Mówi się przecież, że kto bez pytania pożycza cudze słowa i wiernie naśladuje cudze zachowanie, w pewnej chwili staje się kimś podobnym do tamtej osoby, prawda?
 Jeśli więc bez końca używać cudzego serca jak narzędzia, upodobnienie się do niego to chyba naturalna kolej rzeczy.
 Zapomnieć o sobie… jakby to coś odebrało ci własne ja.
-Lepiej by było, żeby ktoś zdjął z dziecka E.G.O, zanim korozja pójdzie dalej, ale skoro wykazuje tak dobrą zgodność i osiąga wyniki, to jego organizacja raczej nie pospieszy się z tym.
+Lepiej by było, żeby ktoś zdjął z niego E.G.O, zanim korozja pójdzie dalej, ale skoro wykazuje tak dobrą zgodność i osiąga wyniki, to jego organizacja raczej nie pospieszy się z tym.
 
-## Fikser Stoczni Trzonowca: historia Sinclaira — Fikser Stoczni Trzonowiec
+## Fikser Stoczni Trzonowiec: historia Sinclaira
 
 Późna noc. Mielizna, na której nie pali się ani jedno światło.
 Gdzieś na niej co jakiś czas pojawiał się i znikał niebieski błysk.
 Jak na latarnię morską był zbyt jaskrawy, jak na pożar - zbyt łagodny. Gdyby pójść za tym światłem…
 **Sinclair** (*Molar Boatworks*): …
-Znalazłoby się dziecko, które rozbebeszyło wielką broń i raz po raz sypało iskrami spawania.
+Trafiłoby się na kogoś, kto rozbebeszył wielką broń i raz po raz sypał iskrami spawania.
 **Sinclair:** Hmm… Zobaczmy…
 **Sinclair:** Mówili, że jak spoina wyjdzie tu za gruba, to wpłynie na elektronikę… W-więc jak najmniej…
 Bzzt, bzzt.
 **Sinclair:** Fuu… A potem… co mówili, że mam zrobić?
-Dziecko zsuwa nieco gogle i przy wątłym świetle małej lampki czyta, co zapisano na karteczce.
+Sinclair zsuwa nieco gogle i przy wątłym świetle małej lampki czyta, co zapisano na karteczce.
 To pewnie schemat obwodu, który rozpisał mu ktoś z pracy.
 **Sinclair:** Dobra… Teraz połączenie obwodu…
 Trzzzt.
 Tym razem zamiast błyskających iskier unosi się cicho smużka dymu.
-Dym z lutowania był chyba dość gryzący, bo dziecko mocno marszczyło brwi.
+Dym z lutowania był chyba dość gryzący, bo Sinclair mocno marszczył brwi.
 **Sinclair:** Khe… Fuu, no to teraz…
 Kliknięcie i buczące drgania, jakby popłynął prąd.
-Dziecko z całego serca liczyło, że udało mu się przerobić broń jak należy.
+Sinclair z całego serca liczył, że udało mu się przerobić broń jak należy.
 Ale…
 Pfff.
 **Sinclair:** Ach! Ach… czemu… Przecież nie ma powodu, żeby nie działało…
 Ciche westchnienie wypełniło pogrążony w ciszy warsztat.
 Przez zgasły silnik broni ta cisza wydawała się dwa razy cięższa.
 **Sinclair:** No dobrze… S-spróbujmy jeszcze raz.
-Dziecko z rozpaczliwą miną chwyciło pęsetę i zaczęło ostrożnie sprawdzać płytkę obwodu.
+Sinclair z rozpaczliwą miną chwycił pęsetę i zaczął ostrożnie sprawdzać płytkę obwodu.
 A jednocześnie w jego sercu raz po raz budził się niepokój.
-Samo wróciło z ksiąg jako ostatnie i odnaleziono je przed śmiercią głodową tylko dzięki szczęściu.
-Jakoś tak wyszło, że zaczęło pracować w stoczni, ale umiejętności, które przydawały się w czasach Fiksera, nie były tu specjalnie potrzebne.
-Kiedy chciało pomóc przy polowaniu… jego przywódczyni walczyła o wiele skuteczniej.
-Kiedy chciało pomóc przy naprawach… ktoś inny z załogi miał o wiele zręczniejsze ręce.
-Niepokój - czy ktoś, kto nie nadaje się ani do tego, ani do tamtego, w ogóle na coś się przydaje - wciąż nie dawał dziecku spokoju.
+Sam wrócił z ksiąg jako ostatni i odnaleziono go przed śmiercią głodową tylko dzięki szczęściu.
+Jakoś tak wyszło, że zaczął pracować w stoczni, ale umiejętności, które przydawały się w czasach Fiksera, nie były tu specjalnie potrzebne.
+Kiedy chciał pomóc przy polowaniu… jego przywódczyni walczyła o wiele skuteczniej.
+Kiedy chciał pomóc przy naprawach… ktoś inny z załogi miał o wiele zręczniejsze ręce.
+Niepokój - czy ktoś, kto nie nadaje się ani do tego, ani do tamtego, w ogóle na coś się przydaje - wciąż nie dawał mu spokoju.
 **Sinclair:** …Ach, to tutaj!
-Dlatego dziecko jest zdesperowane.
+Dlatego Sinclair jest zdesperowany.
 Przerabiać swoją broń i przy tym uczyć się fachu od innych…
 I polować skuteczniej na śmieciokraby mocniejszą bronią.
 **Sinclair:** …Gotowe!
@@ -183,10 +183,10 @@ Bo tylko w ten sposób może się na coś przydać.
 **Sinclair:** Świetnie! Teraz jak jutro wypróbuję to na polowaniu…
 Ale nie wszystko idzie tak łatwo.
 **Sinclair:** Hm… Niby działa, ale jakoś tak średnio…
-Broń najwyraźniej nie dała się przerobić tak, jak dziecko sobie wymyśliło.
-Z niezbyt zadowoloną miną dziecko z trudem cięło kolejne śmieciokraby.
+Broń najwyraźniej nie dała się przerobić tak, jak Sinclair sobie wymyślił.
+Z niezbyt zadowoloną miną Sinclair z trudem ciął kolejne śmieciokraby.
 **Sinclair:** Może przełożenie tam, gdzie zaczepiony jest łańcuch, było złe… Dobra, jak wrócę, to zapytam.
-A jednak dziecko się nie poddaje.
+A jednak Sinclair się nie poddaje.
 Będzie się tego trzymać do końca, byle znaleźć lepszą drogę.
 
 ## Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq: historia Sinclaira
@@ -975,7 +975,7 @@ Ah yes, of course. *That* child would say...
 | 11004 | Szef Los Mariachis: historia Sinclaira | PL |
 | 11005 | Ten, który będzie dzierżył: historia Sinclaira | PL |
 | 11006 | Lobotomy E.G.O::Szkarłatny Talizman: historia Sinclaira | PL |
-| 11007 | Fikser Stoczni Trzonowca: historia Sinclaira | PL |
+| 11007 | Fikser Stoczni Trzonowiec: historia Sinclaira | PL |
 | 11008 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq: historia Sinclaira | EN (fallback) |
 | 11009 | Fikser Biura Jutrzenka: historia Sinclaira | EN (fallback) |
 | 11010 | P11010 | EN (fallback) |

@@ -11,7 +11,7 @@
       "en_sha256": "1857d4c75d3eac466b4dca77a3e839a2e0f471f374240ae6b10a7af5c02b94a9"
     },
     "dataList[id=11].content": {
-      "pl": "Może to ktoś z podwładnych dziecka? Osoba, która wołała je lekko nadąsanym głosem, trzymała w objęciach naręcze papierów.",
+      "pl": "Może to ktoś z jej podwładnych? Osoba, która wołała ją lekko nadąsanym głosem, trzymała w objęciach naręcze papierów.",
       "kr_sha256": "0280f4f9f00b56b275d2baecdec669eb8fb3d956155614fc8c6823b10de61f79",
       "en_sha256": "40d770642b8c2430e3d1b7928036ef51a714157cbbec24a527301cd3c6e74e05"
     },
@@ -61,7 +61,7 @@
       "en_sha256": "0c548c21843b30010368f6b1c6e6cedd8b0cacc114b0e773cbac76ca1770bbf2"
     },
     "dataList[id=20].content": {
-      "pl": "Nikt w biurze nie słucha dziecka, ale ono się tym nie przejmuje.",
+      "pl": "Nikt w biurze nie słucha Rodion, ale ona się tym nie przejmuje.",
       "kr_sha256": "133921d043f9a9ce657d317a7e703b01d59a95254bf96e024fcfa0a7de10e19a",
       "en_sha256": "3fe1b9455b49aef26218c2d1f3229feec49edb114a1b9b47c923dcf533869245"
     },
@@ -81,7 +81,7 @@
       "en_sha256": "ee69bfd33104979dee8b53934f613a1f99803be849a68efc082dc597cf11546c"
     },
     "dataList[id=24].content": {
-      "pl": "Dopiero wtedy dziecko odwróciło się do kogoś, kto je tak poganiał.",
+      "pl": "Dopiero wtedy Rodion odwróciła się do kogoś, kto ją tak poganiał.",
       "kr_sha256": "b69fc19cbcc6dd1674500f54effbc9c4763b5727862c24147eadfdd7e26906fa",
       "en_sha256": "733fc0073c64cf873f1c6f69e83be2b1b157bcb872fe086f6cb091ce10cc5728"
     },
@@ -141,7 +141,7 @@
       "en_sha256": "3fec4eb76e8c5f61156ea54ea485a70cb46cc6b26c4ff2922291c8c0d9b695cc"
     },
     "dataList[id=35].content": {
-      "pl": "Zostawiwszy osłupiały personel samemu sobie, dziecko wybiegło za drzwi.",
+      "pl": "Zostawiwszy osłupiały personel samemu sobie, Rodion wybiegła za drzwi.",
       "kr_sha256": "b178fe77717e303c65c8474d110b4551c21f430d97e8747c08898281376ffc55",
       "en_sha256": "60b057f05d0d3fb63462edcb427b3f9272194c5501a75ba57323b497713c9123"
     },
@@ -151,7 +151,7 @@
       "en_sha256": "ec4a917ba4102d4eb305cf79b66eb9e22ce81183aac23feac6a3d86b35e3b0a3"
     },
     "dataList[id=37].content": {
-      "pl": "Ale przynajmniej w oczach tej jednej osoby dziecko jest szefem kompletnie do niczego.",
+      "pl": "Ale przynajmniej w oczach tej jednej osoby Rodion jest szefową kompletnie do niczego.",
       "kr_sha256": "35daff91648e92224da3fde1d1a013be8047eb176e42c476edb384326634149a",
       "en_sha256": "83a8a9ba76df9d4970cfd0fe275eac462623da7955cf478cadaddb36eb6676d7"
     },
@@ -171,17 +171,17 @@
       "en_sha256": "dd8019aefa6b308d4c4f0078ce7b62cfc747ee1d8cf5b233895ae4e53fc15ae2"
     },
     "dataList[id=40].content": {
-      "pl": "Za to w “pracy w terenie” dziecko było naprawdę świetne.",
+      "pl": "Za to w “pracy w terenie” Rodion była naprawdę świetna.",
       "kr_sha256": "f8ac4289de6d4543562e9c7ce895d61c6dae5963b7147db236d9295d5bed28de",
       "en_sha256": "d66ebc2cd8bcec1666e887c6c9a5a9723ae34a758f47d4eaa1b707d1e3968460"
     },
     "dataList[id=41].content": {
-      "pl": "Od początku wielu ludzi szukało go ze względu na wyjątkowy talent do “ulepszania”…",
+      "pl": "Od początku wielu ludzi szukało jej ze względu na wyjątkowy talent do “ulepszania”…",
       "kr_sha256": "90e645513d1995e444ad182400500248a2920a6619683e36ac3a6033ee4a0eda",
       "en_sha256": "a919bfc7cdbb3f2a1e734d92b8dfbf0a01a9cab3370b8b2b31dd1fd35aa3227f"
     },
     "dataList[id=42].content": {
-      "pl": "…a do tego miało dar zjednywania sobie ludzi bez cienia skrępowania, więc mnożyło kontrahentów i w końcu doszło aż do stanowiska szefa.",
+      "pl": "…a do tego miała dar zjednywania sobie ludzi bez cienia skrępowania, więc mnożyła kontrahentów i w końcu doszła aż do stanowiska szefowej.",
       "kr_sha256": "9a598bb6f2a989e2c307592ca20b0da0de21b5979a5237e4648be251f87cbd03",
       "en_sha256": "7be04f9555c18aac3294d96ea45b9c1f6ad730faf9d27c40226a11495dc52e6d"
     },
@@ -196,12 +196,12 @@
       "en_sha256": "72f2f1e8bf197eac2ae97738a63aee2769b78bb5992572c93ce795838dae01f6"
     },
     "dataList[id=45].content": {
-      "pl": "Dziecko nie znosiło zawracać sobie głowy szczegółami, ale bardzo chciało, żeby jego biuro rosło…",
+      "pl": "Rodion nie znosiła zawracać sobie głowy szczegółami, ale bardzo chciała, żeby jej biuro rosło…",
       "kr_sha256": "7f7bed3c31a7f774de5e790c0f7da089f9dfd0a5fa2401d5429d9c85bf525343",
       "en_sha256": "3d6f945c1db031ae09c09e874020c3b6714546994d5caf28f84d084aa33ebd12"
     },
     "dataList[id=46].content": {
-      "pl": "…więc pilnie wyszukiwało informacji o nowych zleceniach.",
+      "pl": "…więc pilnie wyszukiwała informacji o nowych zleceniach.",
       "kr_sha256": "3e67c72effe428c3ce153f9fbda5200ca3f5c6ee5e40f8340bf334613e7e481a",
       "en_sha256": "f774a7e61b7ac441a9fa27a7ecaa195748d8c0224a05df8cef7d15dffd5b47e3"
     },
@@ -221,22 +221,22 @@
       "en_sha256": "8a77c1b425c5a96a9851967c687203ae90d0277f6495323cc460f2095793c7e1"
     },
     "dataList[id=4].content": {
-      "pl": "W przeciwieństwie do innych, którzy marszczą czoła, dziecko ma minę rozradowaną i podekscytowaną.",
+      "pl": "W przeciwieństwie do innych, którzy marszczą czoła, Rodion ma minę rozradowaną i podekscytowaną.",
       "kr_sha256": "862390a63de126ba3f152fe116ea13d9e3b1170de06095734ad0af4e41caad4c",
       "en_sha256": "397442f638938746c8ee2c7d00fc699617a000a7f028563c437c122025cbf0fc"
     },
     "dataList[id=50].content": {
-      "pl": "Wygląda na to, że dziecko znalazło sobie nie lada robotę.",
+      "pl": "Wygląda na to, że Rodion znalazła sobie nie lada robotę.",
       "kr_sha256": "3aaa1450512f0aba3155057ecb064bb286310f650c00713585a778cfbc48dbc2",
       "en_sha256": "25d8ea94530fe72c5492f146d40645916182cc4a08171869b3ea8d8957110a11"
     },
     "dataList[id=5].content": {
-      "pl": "Kasynowa gra online, która podobno jest ostatnio modna w Zaułkach, gdzie mieści się biuro dziecka.",
+      "pl": "Kasynowa gra online, która podobno jest ostatnio modna w Zaułkach, gdzie mieści się jej biuro.",
       "kr_sha256": "af589801e00b8f8f92fe4a42f8e68ff76441ed08790ebab00763ef41b0ff2323",
       "en_sha256": "53532b45aef67ab945d8feceb54a741c7828f8f82e6ebf8819a40f507c608de3"
     },
     "dataList[id=6].content": {
-      "pl": "Od jakiegoś czasu dziecko najwyraźniej całkiem w niej przepadło.",
+      "pl": "Od jakiegoś czasu Rodion najwyraźniej całkiem w niej przepadła.",
       "kr_sha256": "c73703df358a1e16746a0d81fd253af5a93c4a76698b49444b8dd69ff2315b76",
       "en_sha256": "a1c2082d8a1f5a9dc3f480fa5dd13db4f635390bb198bfb83ee9e366f28538bb"
     },

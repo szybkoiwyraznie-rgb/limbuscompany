@@ -138,7 +138,7 @@
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
     "dataList[id=formation_11207_1].dlg": {
-      "pl": "Potrzebujesz Pierwszej Oficer?",
+      "pl": "Potrzebujesz Zastępcy kapitana?",
       "kr_sha256": "a3a1fdd44443a6a85d115728cac6c5944622478cff85b40b4bdb07a4682de146",
       "en_sha256": "c2a68b97f5fbbfb2363481f8dd26e2d7e1b5b75502bd372a3f3b11f38e44e6f3",
       "origin": "ai"
@@ -160,7 +160,7 @@
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
     "dataList[id=get_11207_1].dlg": {
-      "pl": "Hooh... Tak, to ja. Pierwsza Oficer Piratów Podwójnego Haka. Co, chcesz autograf?",
+      "pl": "Hooh... Tak, to ja. Zastępca kapitana Piratów Dwóch Haków. Co, chcesz autograf?",
       "kr_sha256": "2ca67aec8220e9dbe5316879c847bee27acca45be5bcf8bb18db70690623abde",
       "en_sha256": "8684bd4e57c63781512d6df3c9aa2dc519a8d0283f380280c8f435f5b43b45d7",
       "origin": "ai"

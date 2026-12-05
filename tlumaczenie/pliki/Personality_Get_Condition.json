@@ -13,13 +13,13 @@
       "origin": "ai"
     },
     "dataList[id=10103_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Salsu Rodu Ostrza Yi Sang do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Zabójca Rodu Ostrza Yi Sang do 3. stopnia Synchronizacji",
       "kr_sha256": "893021361600775101e3892950bba754533e5695c10b378aba3388cf4dbd2ea8",
       "en_sha256": "8bec00635372c88dc95037f09c63858908b981d166a15829e4d875f0e1b194f3",
       "origin": "ai"
     },
     "dataList[id=10103_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Salsu Rodu Ostrza Yi Sang",
+      "pl": "Zdobądź Tożsamość Zabójca Rodu Ostrza Yi Sang",
       "kr_sha256": "cbd1ea6dc6c60cb3af3a62dbbabfbb7e69c310a4c8e058084a7427bdd5a60ab4",
       "en_sha256": "66d7778ad4d09ad0f148568b2befcea6f6362182c216a504a1c2e580403898b5",
       "origin": "ai"
@@ -265,25 +265,25 @@
       "origin": "ai"
     },
     "dataList[id=10208_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Salsu Rodu Ostrza Faust do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Zabójca Rodu Ostrza Faust do 3. stopnia Synchronizacji",
       "kr_sha256": "535c88ea68d8af7cb801ff23ddf86d3da9a0238265bec9009c6343a62a716d54",
       "en_sha256": "a87e9aab66c479204d388de2ecf44715c0701f49d435a46ca3f240d519456345",
       "origin": "ai"
     },
     "dataList[id=10208_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Salsu Rodu Ostrza Faust",
+      "pl": "Zdobądź Tożsamość Zabójca Rodu Ostrza Faust",
       "kr_sha256": "ba55e5cd6b63acc5e855d47ee9d6c7b7982bf1f03c1dd4cc4ef87703873aa66c",
       "en_sha256": "1f1ff0ee49ef9c81bf5b3be472a92a934b07cfcb0c6b7060eb2a48c60afea52f",
       "origin": "ai"
     },
     "dataList[id=10209_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Kamerdyner Wichrowych Wzgórz Faust do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Butler Wuthering Heights Faust do 3. stopnia Synchronizacji",
       "kr_sha256": "a4228196dd3247ceca70fea0db50f0ab235db625fbbcf8c10cf34d73c7e71a74",
       "en_sha256": "c3cd2128643db103dc7b97c1d2413a162ff760abd16c0cfc5bcb0c7caf993276",
       "origin": "ai"
     },
     "dataList[id=10209_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Kamerdyner Wichrowych Wzgórz Faust",
+      "pl": "Zdobądź Tożsamość Butler Wuthering Heights Faust",
       "kr_sha256": "6a06746cbc9010190e6f0033e1b6e367c5740c0b91ef47bdd5bb0b14aa342f9a",
       "en_sha256": "42debd58ac68d80f8539818a1566938d0c6303fc67fe112b09b6167888cc3259",
       "origin": "ai"
@@ -445,13 +445,13 @@
       "origin": "ai"
     },
     "dataList[id=10308_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Salsu Rodu Ostrza Don Quixote do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Zabójca Rodu Ostrza Don Quixote do 3. stopnia Synchronizacji",
       "kr_sha256": "91fdf74fbc4bdf694adbb1bd2f5cd59374afe837f53745afb86919450b8fe48c",
       "en_sha256": "b0235d8f2bf58f770ab17d959b843cbed3a594542f2aedcea439d9d0f3dcbe42",
       "origin": "ai"
     },
     "dataList[id=10308_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Salsu Rodu Ostrza Don Quixote",
+      "pl": "Zdobądź Tożsamość Zabójca Rodu Ostrza Don Quixote",
       "kr_sha256": "a341afd4f131ab46475f600f0deb7bff12d913e2e6ce72505f04bb1bf6b71eb3",
       "en_sha256": "d398f52b0e72e69ba42b417dfdb34ec2e3a0c7c4a271baec93a9932ff964eacc",
       "origin": "ai"
@@ -625,13 +625,13 @@
       "origin": "ai"
     },
     "dataList[id=10408_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Główny kamerdyner Rodu Edgarów Ryōshū do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Chief Butler Rodu Edgarów Ryōshū do 3. stopnia Synchronizacji",
       "kr_sha256": "67b0c625fb28c50bed6d16c9b0de3bea2ff6639872f4e830de8343575b6760ae",
       "en_sha256": "e25d74563ac7864a946e1c34e17af6acbe259bc0b5b0e74621665eeab9ec7ae1",
       "origin": "ai"
     },
     "dataList[id=10408_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Główny kamerdyner Rodu Edgarów Ryōshū",
+      "pl": "Zdobądź Tożsamość Chief Butler Rodu Edgarów Ryōshū",
       "kr_sha256": "3e370cf12d7a81ca76d7f076bcc4372130854edde6300da0b066c33140610dc8",
       "en_sha256": "ebb2a8d118186ed29f3c5190b0a7f619ba8e601bee6abd7fecb2b67452c5bdf1",
       "origin": "ai"
@@ -1057,13 +1057,13 @@
       "origin": "ai"
     },
     "dataList[id=10615_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Ch'unokkun S Corp. Hong Lu do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Łowca zbiegów S Corp. Hong Lu do 3. stopnia Synchronizacji",
       "kr_sha256": "fbf34e0d0a616a8106307e5b0900e5bf518cc016b81cd30c4dede5d3c5262237",
       "en_sha256": "87178d0e09795a642588bef99e6315835e22ad9b63e54ee7679d4f42c50c8542",
       "origin": "ai"
     },
     "dataList[id=10615_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Ch'unokkun S Corp. Hong Lu",
+      "pl": "Zdobądź Tożsamość Łowca zbiegów S Corp. Hong Lu",
       "kr_sha256": "f527203382221573ae8e7005d34939989d6ff522fc5c35a1cdfc5b3ca7ce518b",
       "en_sha256": "1def80df47090306ffeef16a8a7e7e3be7256d729b9dc3767574bdf150d635b1",
       "origin": "ai"
@@ -1369,13 +1369,13 @@
       "origin": "ai"
     },
     "dataList[id=10809_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Kamerdyner Rodu Edgarów Ishmael do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Butler Rodu Edgarów Ishmael do 3. stopnia Synchronizacji",
       "kr_sha256": "3446627e7369615a471359c9291812869bb51e9e889ab3148534d85823c45e9f",
       "en_sha256": "4cd202b6b9e59857e858e183a62733c30e9b0e42b8fba1093d7bc407857bcb7e",
       "origin": "ai"
     },
     "dataList[id=10809_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Kamerdyner Rodu Edgarów Ishmael",
+      "pl": "Zdobądź Tożsamość Butler Rodu Edgarów Ishmael",
       "kr_sha256": "782e0431980d2db2c8e8e8a1114f042e1142e2edf82f87690eafb220b8ae321e",
       "en_sha256": "f6f1ceea22a15408732c2e847160311e6f7a9e6e7788295389dfe60883774c6d",
       "origin": "ai"
@@ -1657,13 +1657,13 @@
       "origin": "ai"
     },
     "dataList[id=11002_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Salsu Rodu Ostrza Sinclair do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Zabójca Rodu Ostrza Sinclair do 3. stopnia Synchronizacji",
       "kr_sha256": "5991302c64a9683e2761fee9a895a9fd066d1f1cfc7abb5475240b8b1e78bc72",
       "en_sha256": "23897291e0b83fe7093d9163808cd7fb28f1e7e353da994be358bf88cc78360f",
       "origin": "ai"
     },
     "dataList[id=11002_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Salsu Rodu Ostrza Sinclair",
+      "pl": "Zdobądź Tożsamość Zabójca Rodu Ostrza Sinclair",
       "kr_sha256": "c76aad24a6de1f121f6b8eb456d51d1a7a612f310979eb1f7f1e86cdd6d5dde5",
       "en_sha256": "f84faeaaaf9d7b3ed664f4db1096098a66cfe83ffafbbc40402d54856f8f9674",
       "origin": "ai"
@@ -1849,13 +1849,13 @@
       "origin": "ai"
     },
     "dataList[id=11102_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Salsu Rodu Ostrza Outis do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Zabójca Rodu Ostrza Outis do 3. stopnia Synchronizacji",
       "kr_sha256": "f3725f342ecec2f7197fa3ace1e5c8ee24ec78e9d7f8d5f46e53c9faff4d1387",
       "en_sha256": "231846bb0c88910cc80ceda51e15b62723589550f67d4df76cf1d6662062336a",
       "origin": "ai"
     },
     "dataList[id=11102_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Salsu Rodu Ostrza Outis",
+      "pl": "Zdobądź Tożsamość Zabójca Rodu Ostrza Outis",
       "kr_sha256": "8e0f8be4a06cebdfb4ceee175b6fa05c4a7677e4ca969cfd77d56365155c594c",
       "en_sha256": "e6086354c1c1d594189cbb474a7eccd806ddeae760c82f288492ca9b54ea958c",
       "origin": "ai"
@@ -1921,13 +1921,13 @@
       "origin": "ai"
     },
     "dataList[id=11108_getCondition_gacksung].content": {
-      "pl": "Doprowadź Tożsamość Główny kamerdyner Wichrowych Wzgórz Outis do 3. stopnia Synchronizacji",
+      "pl": "Doprowadź Tożsamość Chief Butler Wuthering Heights Outis do 3. stopnia Synchronizacji",
       "kr_sha256": "220ac0ba3b6078eb804b7d1470afe65de7c5ce13d7805c71b849c9e26c0ef96c",
       "en_sha256": "58504ec18f2e01d45e4657ae3f2ee08ee12171b565f4e7f1281841b531f3ca3b",
       "origin": "ai"
     },
     "dataList[id=11108_getCondition_normal].content": {
-      "pl": "Zdobądź Tożsamość Główny kamerdyner Wichrowych Wzgórz Outis",
+      "pl": "Zdobądź Tożsamość Chief Butler Wuthering Heights Outis",
       "kr_sha256": "536479f97bc88ab23b58801b37cc3d9107ba752ab4cfb7f58f65844c0bfd7bfa",
       "en_sha256": "67b1fcc4a1eff6c6b74e7a8441a98c667d8bfece476f4862890a227c6d246cb4",
       "origin": "ai"

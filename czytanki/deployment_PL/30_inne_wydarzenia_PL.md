@@ -1289,7 +1289,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 jeżeli Szybkość tej jednostki jest mniejsza niż celu, zadaje 10% mniej obrażeń za każdy punkt różnicy Szybkości (maks. 30%)
 - **Natarcie** — Minimalna i Maksymalna Szybkość +1 za każde 5 [Oddech] (maks. 4)
 - **Przywołanie celów** — przy 75%- HP, zmienia wzorzec
-przy zmianie wzorca przywołuje Szefa Wydziału G Corp. i Posępnego weterana; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP
+przy zmianie wzorca przywołuje Dyrektora G Corp. i Posępnego weterana; następnie nakłada Napiętnowanego na cel z najniższym aktualnym HP
 - Minimalna i Maksymalna Szybkość tej jednostki wynosi 1.
 - zyskuje 300 HP Tarczy.
 - **Wyznaczenie celu** — przy użyciu Ostrzału wskazanego celu: wśród celów z najniższą Szybkością, nakłada [Napiętnowany] na cel z najniższym aktualnym HP
@@ -8062,7 +8062,7 @@ po zmianie wzoru zyskuje następujące efekty:
 
 **Pasywki:**
 
-- **Konstrukcja Schematów** — w tej walce stosuje następujące efekty na Juna, Kapitana Klanu Kurokumo:
+- **Konstrukcja Schematów** — w tej walce stosuje następujące efekty na Juna, Wicedowódcy Klanu Kurokumo:
 - Maks. HP +75%, usunięcie jednego Progu Przełamania (30%)
 - **otrzymuje +50% obrażeń od Umiejętności Cięcia (w przypadku Umiejętności E.G.O, zamiast tego +100% obrażeń)**
 

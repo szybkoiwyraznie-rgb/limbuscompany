@@ -3666,7 +3666,7 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 | Sloty akcji | start: 1 · maks. 1    |
 | Odporności  | wszystkie ×1 (Zwykła) |
 
-*Opis:* jednostka tworzona przez Umiejętność The Ring Nursefather
+*Opis:* jednostka tworzona przez Umiejętność Ojca Serdecznego Palca
 
 **Części (anatomia):**
 
@@ -3688,10 +3688,10 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 **Pasywki:**
 
-- **Zbiór materiału** — jeżeli Teatr Ciał zostanie zniszczony przez The Ring Nursefather, powiązana jednostka staje się niedostępna w tej walce
-- **Ocalenie przed sztuką** — jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż The Ring Nursefather, uruchamiają się następujące efekty:
+- **Zbiór materiału** — jeżeli Teatr Ciał zostanie zniszczony przez Ojca Serdecznego Palca, powiązana jednostka staje się niedostępna w tej walce
+- **Ocalenie przed sztuką** — jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż Ojciec Serdecznego Palca, uruchamiają się następujące efekty:
 - powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10
-- The Ring Nursefather i The Ring Apprentice tracą 10 SP
+- Ojciec Serdecznego Palca i Uczennica Serdecznego Palca tracą 10 SP
 - zyskuje po 2 zasobów E.G.O każdej Afinności
 - **Materiał łatwopalny** — otrzymuje 2x obrażeń od [Oparzenie]
 - **Więzy** — nakłada następujące efekty na jednostkę powiązaną z Teatrem Ciał:
@@ -3784,7 +3784,7 @@ na Początku tury, jeżeli ta jednostka ma [Dzieło: Fascia], używa w tej turze
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 [Oparzenie] jednostki (maks. 15)
-- **Dziełem dowiodę swej wartości przed Maestro** — jeżeli przy pojawieniu się The Ring Nursefather jednostka ma mniej niż 20 SP, przywraca SP do 20
+- **Dziełem dowiodę swej wartości przed Maestro** — jeżeli przy pojawieniu się Ojca Serdecznego Palca jednostka ma mniej niż 20 SP, przywraca SP do 20
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
@@ -4768,7 +4768,7 @@ wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
 na Początku tury, przy 3+ [Dostałam Pochwałę!], na czas tej tury zyskuje [Ostrza Termiczne - ON], a Umiejętności nakładające [Krwawienie] nakładają dodatkowo [Oparzenie]
 
 na koniec tury, przy mniej niż 3 [Dostałam Pochwałę!], [Ostrza Termiczne - ON] jednostki zmienia się w [Ostrza Termiczne - OFF]
-- **To… wygląda mega groźnie?** — jeżeli The Middle Nursefather ma [Lævateinn], nie wchodzi w stan [Ostrza Termiczne - OFF]
+- **To… wygląda mega groźnie?** — jeżeli Ojciec Środkowego Palca ma [Lævateinn], nie wchodzi w stan [Ostrza Termiczne - OFF]
 
 wskazuje jednostkę posiadającą [Głęboki Oddech - Czerwień]
 - **Tatuaże w stylu Środkowego Palca** — jeżeli w tej turze trafiono więcej niż 2 Umiejętnościami, zyskuje 1 [Wzmocnione Tatuaże Stylu Środkowego] w następnej turze za każdą nadwyżkową trafioną Umiejętność

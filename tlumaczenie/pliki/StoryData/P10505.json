@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[#39].content": {
-      "pl": "A jednak, kto wie, może cały ten Warsztat w ogóle się kręci tylko dlatego, że dziecko bierze na siebie całą papierkową robotę.",
+      "pl": "A jednak, kto wie, może cały ten Warsztat w ogóle się kręci tylko dlatego, że Meursault bierze na siebie całą papierkową robotę.",
       "kr_sha256": "99594e19b2bce1c079895b49f5aeef586cbe4eb9d6face405db17ca604e7f62b",
       "en_sha256": "8d60afe9cf7595fcd073f21f19446c86f5e62b85f1b0810120d17b7936a44fbd"
     },
@@ -21,7 +21,7 @@
       "en_sha256": "43554b96a7be1af98f95c3a26623220476130934e1883177c0a11ff7f5ee60c9"
     },
     "dataList[id=12].content": {
-      "pl": "Dziecko z pewnością załatwia procedury potrzebne do sprzedaży sprzętu, który opracowało biuro Warsztatu.",
+      "pl": "Meursault z pewnością załatwia procedury potrzebne do sprzedaży sprzętu, który opracowało biuro Warsztatu.",
       "kr_sha256": "323f215d20b78bbb5999afafb6651d2e5652283b30f9693612c2145d145d028a",
       "en_sha256": "77fd53cc911ac34ada9f00dcb919508f3e8d48a8325a35053526bf3321d2e635"
     },
@@ -76,22 +76,22 @@
       "en_sha256": "c3286136f2f56d99886c6938909a5e00650c1278c4fc28e1783fc5a97e694c51"
     },
     "dataList[id=22].content": {
-      "pl": "Dziecko nigdy nie odmawiało, gdy ktoś o coś prosił.",
+      "pl": "Meursault nigdy nie odmawiał, gdy ktoś o coś prosił.",
       "kr_sha256": "360a20146642c20714dbdaf937cdbdefa638b983466878658b949f51381504fa",
       "en_sha256": "a3ce8747ec57db7d67fd8a42cbdbd1bc9e2eddc564f3dbe9610608db9bd145ab"
     },
     "dataList[id=23].content": {
-      "pl": "Ściślej mówiąc, nie miało powodu odmawiać.",
+      "pl": "Ściślej mówiąc, nie miał powodu odmawiać.",
       "kr_sha256": "7405355cf96f138c138e36f44f92210659d32939e62d150d6da4563927aa512a",
       "en_sha256": "3b49dae72e429ec5bb2ff26e3b57392efb780904e48d5204ac85a9a767de653f"
     },
     "dataList[id=24].content": {
-      "pl": "Bo to ono było w tym biurze najbardziej kompetentne i ono pracowało najszybciej.",
+      "pl": "Bo to on był w tym biurze najbardziej kompetentny i on pracował najszybciej.",
       "kr_sha256": "43319b9b5b50ac31eba629983457fa27fa14eaeb2588bb84fd94504c0bbd1f74",
       "en_sha256": "ff1ead26f770ea66d9e4fa913c4c6acf0ef3e055acf0d2079710302b8a513f15"
     },
     "dataList[id=25].content": {
-      "pl": "Dziecko też o tym wiedziało…",
+      "pl": "Meursault też o tym wiedział…",
       "kr_sha256": "09a8a1b5708c2feb4474c7c805cb39619d4ddb12202c47aca8742c2e181e02df",
       "en_sha256": "185ae4bd1f7ebe2fd7df6f09bdcc24c6c22467e972ca1dd8c39633690da3b069"
     },
@@ -106,12 +106,12 @@
       "en_sha256": "f599606e4c6a49cf7624af549aef01c59efc9784bc7de55b36ea58eb93c3db2f"
     },
     "dataList[id=28].content": {
-      "pl": "Choć więcej pracowało za biurkiem niż w terenie, nawet w terenie dziecko radziło sobie lepiej niż ktokolwiek,",
+      "pl": "Choć więcej pracował za biurkiem niż w terenie, nawet w terenie radził sobie lepiej niż ktokolwiek,",
       "kr_sha256": "14dc9ec1816b2327a74f55781bbd905d28313168f8686b5931f3ca68c4578b2a",
       "en_sha256": "b9d9779c4e7cd74e01173830ebfc2b85bcc5245cfe32088073072749e5df0aaa"
     },
     "dataList[id=29].content": {
-      "pl": "…i od kilku tygodni nawet nie myślało o powrocie do domu. Krążyło tylko między biurem a miejscem zleceń.",
+      "pl": "…i od kilku tygodni nawet nie myślał o powrocie do domu. Krążył tylko między biurem a miejscem zleceń.",
       "kr_sha256": "6ad24dd9f60263b604b739d81070bb112b584718fd3545df58f24f1659121fcc",
       "en_sha256": "f53698d6e46fba5fcf07d1192def2825c20e17d050679a96109a16dbbc76420f"
     },
@@ -126,7 +126,7 @@
       "en_sha256": "4916ad1e4d3f30bc5da9a83ed447e4c555a6e83a05f7af1990f05c8395b9c86f"
     },
     "dataList[id=31].content": {
-      "pl": "Dziecko przyłożyło palce do nasady nosa i westchnęło cicho.",
+      "pl": "Meursault przyłożył palce do nasady nosa i westchnął cicho.",
       "kr_sha256": "45336cd4074b1715415292ea7fba9a58020fee43e232f25cd4ad96dae516ae3b",
       "en_sha256": "9d323ef7af06791fcce5b58136f55a984648cba1bf6caa84a91ee10f6669f6b0"
     },
@@ -146,7 +146,7 @@
       "en_sha256": "0cfae217fc7733a8df631244f549f6a70e52806b405a75c895c023e4032fd0a4"
     },
     "dataList[id=35].content": {
-      "pl": "Mrucząc pod nosem, dziecko sięgnęło po pióro.",
+      "pl": "Mrucząc pod nosem, Meursault sięgnął po pióro.",
       "kr_sha256": "c422f4029e07ca743610df36d75629e4f00386a7596dba3fa869fbd2a5ed4283",
       "en_sha256": "0629c69db9fda2067905b56dbee216432d5259c0e3d4a05b67d2999bc1a52b4b"
     },
@@ -156,7 +156,7 @@
       "en_sha256": "5c25d776045baad3fbfbee6763b5c21c6187ebd12518da888765bff68e671b87"
     },
     "dataList[id=37].content": {
-      "pl": "Ale u tego jednego dziecka wygląda to zupełnie jak praca urzędnika zawalonego zaległą… papierkową robotą.",
+      "pl": "Ale u Meursaulta wygląda to zupełnie jak praca urzędnika zawalonego zaległą… papierkową robotą.",
       "kr_sha256": "359d30c0ce09b67a74c52fd11a1c1be5b59d0b7a483bbf0b945e02e4ca02c3a1",
       "en_sha256": "381bbb41e0c07474754dca197d8d30ac91d20a3a749e5a1b3db4675c0da0cb18"
     },
@@ -176,7 +176,7 @@
       "en_sha256": "80e31ca9fca15567f8060e6cdd38210172455678c1c0f8a2690aea5fce3c75b8"
     },
     "dataList[id=5].content": {
-      "pl": "A już szczególnie przy biurku dziecka.",
+      "pl": "A już szczególnie przy biurku Meursaulta.",
       "kr_sha256": "0a087826dba88a23ffecd15b4cafb8d2a2c6307ce7bbaef69af1293e410946dc",
       "en_sha256": "e44ea7a66e039feb8452dce7b09f3036c2bcfbea753f2506cbb89e4c026d1940"
     },
@@ -191,7 +191,7 @@
       "en_sha256": "65fabb5e102dde2d353590fd41b9a991757a2a1e9e207144fd3b6352fca71811"
     },
     "dataList[id=8].content": {
-      "pl": "Dziecko trzyma słuchawkę przy uchu, a mimo to nie zwalnia tempa pisania.",
+      "pl": "Meursault trzyma słuchawkę przy uchu, a mimo to nie zwalnia tempa pisania.",
       "kr_sha256": "78b69eec76533646e008ab5dfd8a7d662c7f7ed5f9b7a19c1832b0fb7d215e85",
       "en_sha256": "f15b06cc77df91b540cb75a97b4f9d2fdaf8eb9cb697d2dbd44539c0207a67f3"
     },

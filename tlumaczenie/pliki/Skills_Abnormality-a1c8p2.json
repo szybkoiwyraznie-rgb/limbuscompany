@@ -1096,7 +1096,7 @@
       "origin": "ai"
     },
     "dataList[id=114110].levelList[level=1].desc": {
-      "pl": "[CantDuel]\n[CantChangeTarget]\nta Umiejętność atakuje cele inne niż Hong Lu\nw następnej turze używa Heishou Pack - Mao Branch, by Przełamać wszystkie Tożsamości poza Hong Lu; ta jednostka dochodzi do siebie z Przełamania\n[EndSkill] kończy turę",
+      "pl": "[CantDuel]\n[CantChangeTarget]\nta Umiejętność atakuje cele inne niż Hong Lu\nw następnej turze używa Watahy Heishou - Gałąź Mao, by Przełamać wszystkie Tożsamości poza Hong Lu; ta jednostka dochodzi do siebie z Przełamania\n[EndSkill] kończy turę",
       "kr_sha256": "2fab7a48e9a2223952b2816e5fa10e14eff3c6e688e7489fd783df2c4329df13",
       "en_sha256": "4a1257f855d99da00adb741d2de04d227cc2d8fb17ab621811f9f7ee3f24af8f",
       "origin": "ai"
