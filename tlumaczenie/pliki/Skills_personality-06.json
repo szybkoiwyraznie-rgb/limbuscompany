@@ -982,7 +982,7 @@
       "origin": "ai"
     },
     "dataList[id=1061002].levelList[level=4].desc": {
-      "pl": "Jeżeli cel ma 6+ [Burst], Moc Monet +1\n[WhenUse] Jeżeli cel ma 15+ [Burst] Mocy i 3+ Licznika [Burst], ta Umiejętność nie nakłada [Burst] ani Licznika [Burst]; zamiast tego zyskuje Moc Monet +1\n- Jeżeli cel jest <Krwiożercą> albo <Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1\n[WinDuel] Zwiększa Licznik [Burst] celu o 1",
+      "pl": "Jeżeli cel ma 6+ [Burst], Moc Monet +1\n[WhenUse] Jeżeli cel ma 15+ [Burst] Mocy i 3+ Licznika [Burst], ta Umiejętność nie nakłada [Burst] ani Licznika [Burst]; zamiast tego zyskuje Moc Monet +1\n- Jeżeli cel jest <Krwiopijcą> albo <Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1\n[WinDuel] Zwiększa Licznik [Burst] celu o 1",
       "kr_sha256": "056643de33d7e2f3058f68fc77de0c51565882c316514223afde2de98ffdfb38",
       "en_sha256": "fbeb4e3a04141db7f948683940a46603bc17805a08ef1c20d058acce4d1755ec",
       "origin": "ai"
@@ -1034,7 +1034,7 @@
       "origin": "ai"
     },
     "dataList[id=1061003].levelList[level=4].desc": {
-      "pl": "Jeżeli cel ma 6+ [Burst], Moc Monet +1\n[WhenUse] Jeżeli cel ma 15+ [Burst] Mocy i 3+ Licznika [Burst], ta Umiejętność nie nakłada [Burst] ani Licznika [Burst]; zamiast tego zyskuje Moc Monet +1\n- Jeżeli cel jest <Krwiożercą> albo <Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1\n[WinDuel] Zwiększa Licznik [Burst] celu o 2",
+      "pl": "Jeżeli cel ma 6+ [Burst], Moc Monet +1\n[WhenUse] Jeżeli cel ma 15+ [Burst] Mocy i 3+ Licznika [Burst], ta Umiejętność nie nakłada [Burst] ani Licznika [Burst]; zamiast tego zyskuje Moc Monet +1\n- Jeżeli cel jest <Krwiopijcą> albo <Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1\n[WinDuel] Zwiększa Licznik [Burst] celu o 2",
       "kr_sha256": "b0964314fe0a05dcac58692e9425c8c151636a6dc15c60d8b024b665a7cc8d5b",
       "en_sha256": "fa795acbdd23d05c2c88e78e7fe9e0b131bbfb5eda926a0d37e614c7e97f910f",
       "origin": "ai"

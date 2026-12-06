@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -21,25 +22,26 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Słowa kluczowe      |
-| -------: | ---------------------------------------- | --------------: | ----------------- | ------------------- |
-|        0 | Grzesznik LCB                            |               0 | Przygnębienie     | Zatonięcie          |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Seven |               0 | Przygnębienie     | Rozerwanie          |
-|      000 | Zabójca Rodu Ostrza                      |               0 | Pycha             | Oddech              |
-|      000 | Rozkwitłe E.G.O:: Kamelia                |               2 | Lenistwo          | Drżenie, Zatonięcie |
-|       00 | Fikser Biura Trzonowiec                  |               2 | Lenistwo          | Drżenie             |
-|      000 | Agent porządkowy 3. poziomu W Corp.      |               0 | Zazdrość          | Ładunek, Rozerwanie |
-|       00 | Pierwszy oficer Pequoda                  |               3 | Pycha             | Krwawienie, Oddech  |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Dieci |               0 | Obżar.            | Zatonięcie          |
-|      000 | Student pointylizmu Serdecznego Palca    |               0 | Żądza             | Krwawienie          |
-|      000 | Lobotomy E.G.O:: Uroczysta Żałoba        | wydarzenie 9104 | Przygnębienie     | Zatonięcie          |
-|       00 | LCE E.G.O:: Latarnia                     |               5 | Obżar.            | Rozerwanie          |
-|      000 | Południowa Sekcja 3 Stowarzyszenia Liu   |               0 | Lenistwo          | Oparzenie           |
-|      000 | N Corp. E.G.O:: Złowieszcza Kula         |               6 | Gniew             | Krwawienie, Oddech  |
-|      000 | Wataha Heishou - Przodownik Gałęzi Wu    |               6 | Lenistwo          | Rozerwanie, Drżenie |
-|      000 | Dom Pająków: Piastun ze Wskaziciela      |               7 | Obżar.            | Zatonięcie, Oddech  |
-|      000 | LCE E.G.O:: Rozdzieracz Wymiarów         |               7 | Pycha             | Ładunek, Rozerwanie |
-|      000 | Haute Couture:: Le Noir B3F Suszarnia    |               8 | Obżar.            | Ładunek, Drżenie    |
+| Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Tagi                                                                 | Słowa kluczowe      |
+| -------: | ---------------------------------------- | --------------: | ----------------- | -------------------------------------------------------------------- | ------------------- |
+|        0 | Grzesznik LCB                            |               0 | Przygnębienie     | Limbus Company, LCB                                                  | Zatonięcie          |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven |               0 | Przygnębienie     | Fikserzy, Stowarzyszenie Seven                                       | Rozerwanie          |
+|      000 | Zabójca Rodu Ostrza                      |               0 | Pycha             | Syndykat, Ród Ostrza                                                 | Oddech              |
+|      000 | Rozkwitłe E.G.O:: Kamelia                |               2 | Lenistwo          | Sojusz Wyzwolenia Techniki                                           | Drżenie, Zatonięcie |
+|       00 | Fikser Biura Trzonowiec                  |               2 | Lenistwo          | Fikserzy, Biuro Trzonowiec                                           | Drżenie             |
+|      000 | Agent porządkowy 3. poziomu W Corp.      |               0 | Zazdrość          | W Corp.                                                              | Ładunek, Rozerwanie |
+|       00 | Pierwszy oficer Pequoda                  |               3 | Pycha             | Pequod                                                               | Krwawienie, Oddech  |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Dieci |               0 | Obżar.            | Fikserzy, Stowarzyszenie Dieci                                       | Zatonięcie          |
+|      000 | Student pointylizmu Serdecznego Palca    |               0 | Żądza             | Palce, Student, Szkoła Pointylizmu, Serdeczny Palec                  | Krwawienie          |
+|      000 | Lobotomy E.G.O:: Uroczysta Żałoba        | wydarzenie 9104 | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                       | Zatonięcie          |
+|       00 | LCE E.G.O:: Latarnia                     |               5 | Obżar.            | Sprzęt E.G.O, Limbus Company, LCE                                    | Rozerwanie          |
+|      000 | Południowa Sekcja 3 Stowarzyszenia Liu   |               0 | Lenistwo          | Fikserzy, Stowarzyszenie Liu                                         | Oparzenie           |
+|      000 | N Corp. E.G.O:: Złowieszcza Kula         |               6 | Gniew             | Sprzęt E.G.O, N Corp.                                                | Krwawienie, Oddech  |
+|      000 | Wataha Heishou - Przodownik Gałęzi Wu    |               6 | Lenistwo          | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - | Rozerwanie, Drżenie |
+|          |                                          |                 |                   |   Gałąź Wu, H Corp.                                                  |                     |
+|      000 | Dom Pająków: Piastun ze Wskaziciela      |               7 | Obżar.            | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków                 | Zatonięcie, Oddech  |
+|      000 | LCE E.G.O:: Rozdzieracz Wymiarów         |               7 | Pycha             | Sprzęt E.G.O, Limbus Company, LCE                                    | Ładunek, Rozerwanie |
+|      000 | Haute Couture:: Le Noir B3F Suszarnia    |               8 | Obżar.            | Le Noir, Sisyphe                                                     | Ładunek, Drżenie    |
 
 ## Profile
 
@@ -55,7 +57,7 @@
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -154,7 +156,7 @@ Sojusznik z najniższą Poczytalnością: jeżeli w tej turze stracił Poczytaln
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Stowarzyszenie Seven                                                  |
+| Tagi                      | Fikserzy, Stowarzyszenie Seven                                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -261,7 +263,7 @@ Podczas Starcia Moc Starcia celu -2
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Ród Ostrza                                                            |
+| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -375,7 +377,7 @@ Moc Monet +1 za każde 5 Liczników [Oddech] (maks. 3)
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Sojusz Wyzwolenia Techniki                                            |
+| Tagi                      | Sojusz Wyzwolenia Techniki                                            |
 | Słowa kluczowe            | Drżenie, Zatonięcie                                                   |
 | Data aktualizacji         | 20230615                                                              |
 
@@ -501,7 +503,7 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Biuro Trzonowiec                                                      |
+| Tagi                      | Fikserzy, Biuro Trzonowiec                                            |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230920                                                              |
 
@@ -627,7 +629,7 @@ Przy wywołaniu Wybuchu Drżenia na wrogu nakłada 1 [Spadek Poziomu Obrony] za 
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | W Corp.                                                               |
+| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20231109                                                              |
 
@@ -767,7 +769,7 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Załoga Pequoda                                                        |
+| Tagi                      | Pequod                                                                |
 | Słowa kluczowe            | Krwawienie, Oddech                                                    |
 | Data aktualizacji         | 20231207                                                              |
 
@@ -888,7 +890,7 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Stowarzyszenie Dieci                                                  |
+| Tagi                      | Fikserzy, Stowarzyszenie Dieci                                        |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240125                                                              |
 
@@ -1031,7 +1033,7 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Szkoła Pointylizmu, Serdeczny                                         |
+| Tagi                      | Palce, Student, Szkoła Pointylizmu, Serdeczny Palec                   |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20240516                                                              |
 
@@ -1198,7 +1200,7 @@ Jeżeli cel ma [Krwawienie], odzyskuje dodatkowe 3 Poczytalności.
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240905                                                              |
 
@@ -1439,7 +1441,7 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Limbus Company, LCE                                                   |
+| Tagi                      | Sprzęt E.G.O, Limbus Company, LCE                                     |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20250123                                                              |
 
@@ -1605,7 +1607,7 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Stowarzyszenie Liu                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20250220                                                              |
 
@@ -1769,7 +1771,7 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością (poza tą jednostką o
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30% / 15%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | N Corp.                                                               |
+| Tagi                      | Sprzęt E.G.O, N Corp.                                                 |
 | Słowa kluczowe            | Krwawienie, Oddech                                                    |
 | Data aktualizacji         | 20250703                                                              |
 
@@ -1975,19 +1977,19 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Wu — Yi Sang
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
-| HP                        | 66 (+3,41 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
-| Poziom obrony             | poziom +5                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
-| Progi Przełamania (HP)    | 60% / 30%                                                             |
-| Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Ród Jia, Wataha Heishou - Gałąź Wu, H Corp.                           |
-| Słowa kluczowe            | Rozerwanie, Drżenie                                                   |
-| Data aktualizacji         | 20250828                                                              |
+| Parametr                  | Wartość bazowa                                                                         |
+| ------------------------- | -------------------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                                    |
+| Sezon                     | 6                                                                                      |
+| HP                        | 66 (+3,41 za poziom)                                                                   |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                                  |
+| Poziom obrony             | poziom +5                                                                              |
+| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła)                  |
+| Progi Przełamania (HP)    | 60% / 30%                                                                              |
+| Grzech wyróżniony         | Lenistwo                                                                               |
+| Tagi                      | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - Gałąź Wu, H Corp. |
+| Słowa kluczowe            | Rozerwanie, Drżenie                                                                    |
+| Data aktualizacji         | 20250828                                                                               |
 
 #### Umiejętność 1 (×3): Zetnę i stratuję
 
@@ -2272,7 +2274,7 @@ Nakłada następujący efekt na 1 sojusznika z najwyższym Maks. HP
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Wskaziciel, Dom Pająków                                               |
+| Tagi                      | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków                  |
 | Słowa kluczowe            | Zatonięcie, Oddech                                                    |
 | Data aktualizacji         | 20260219                                                              |
 
@@ -2686,7 +2688,7 @@ Umiejętności bazowe Cięcia, Przebicia i Uderzenia użyte po raz pierwszy w te
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Limbus Company, LCE                                                   |
+| Tagi                      | Sprzęt E.G.O, Limbus Company, LCE                                     |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20260805                                                              |
 
@@ -2899,7 +2901,7 @@ Gdy 1 sojusznik z najwyższą Szybkością użyje Umiejętności zyskującej lub
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Le Noir, Sisyphe                                                      |
+| Tagi                      | Le Noir, Sisyphe                                                      |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20261126                                                              |
 

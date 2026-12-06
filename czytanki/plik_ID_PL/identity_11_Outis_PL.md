@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,24 +23,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                           |           Sezon | Grzech wyróżniony | Słowa kluczowe        |
-| -------: | -------------------------------------------------- | --------------: | ----------------- | --------------------- |
-|        0 | Grzesznik LCB                                      |               0 | Lenistwo          | Rozerwanie            |
-|       00 | Zabójca Rodu Ostrza                                |               0 | Gniew             | Oddech                |
-|       00 | Dyrektor G Corp.                                   |               1 | Lenistwo          | Zatonięcie            |
-|      000 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven |               0 | Obżar.            | Rozerwanie            |
-|      000 | Fikser Biura Trzonowiec                            |               2 | Lenistwo          | Drżenie               |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Cinq            |               0 | Pycha             | Oddech                |
-|      000 | Lobotomy E.G.O:: Zaczarowana Kula                  | wydarzenie 9102 | Pycha             | Oparzenie             |
-|      000 | Chief Butler Wuthering Heights                     |               4 | Pycha             | Zatonięcie            |
-|       00 | Student pointylizmu Serdecznego Palca              |               0 | Żądza             | Krwawienie            |
-|      000 | Szef porządkowych 3. poziomu W Corp.               |               0 | Pycha             | Ładunek, Rozerwanie   |
-|      000 | Balwierz La Manchalandu                            |               5 | Obżar.            | Krwawienie            |
-|      000 | Wataha Heishou - Gałąź Mao                         |               5 | Lenistwo          | Rozerwanie            |
-|      000 | Poborca siłowy 3. klasy T Corp.                    |               6 | Pycha             | Drżenie               |
-|      000 | Dowódca Zespołu 3 Awangardy Udjat LCA              |               7 | Pycha             | Drżenie, Zatonięcie   |
-|      000 | Dom Pająków: Piastun ze Środkowego Palca           |               7 | Żądza             | Oparzenie, Krwawienie |
-|      000 | Szef Biura Klin                                    | wydarzenie 9110 | Żądza             | Drżenie, Oddech       |
+| Rzadkość | Identity                                           |           Sezon | Grzech wyróżniony | Tagi                                                | Słowa kluczowe        |
+| -------: | -------------------------------------------------- | --------------: | ----------------- | --------------------------------------------------- | --------------------- |
+|        0 | Grzesznik LCB                                      |               0 | Lenistwo          | Limbus Company, LCB                                 | Rozerwanie            |
+|       00 | Zabójca Rodu Ostrza                                |               0 | Gniew             | Syndykat, Ród Ostrza                                | Oddech                |
+|       00 | Dyrektor G Corp.                                   |               1 | Lenistwo          | G Corp.                                             | Zatonięcie            |
+|      000 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven |               0 | Obżar.            | Fikserzy, Stowarzyszenie Seven                      | Rozerwanie            |
+|      000 | Fikser Biura Trzonowiec                            |               2 | Lenistwo          | Fikserzy, Biuro Trzonowiec                          | Drżenie               |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Cinq            |               0 | Pycha             | Fikserzy, Stowarzyszenie Cinq                       | Oddech                |
+|      000 | Lobotomy E.G.O:: Zaczarowana Kula                  | wydarzenie 9102 | Pycha             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.      | Oparzenie             |
+|      000 | Chief Butler Wuthering Heights                     |               4 | Pycha             | Fikserzy, Wuthering Heights                         | Zatonięcie            |
+|       00 | Student pointylizmu Serdecznego Palca              |               0 | Żądza             | Palce, Student, Szkoła Pointylizmu, Serdeczny Palec | Krwawienie            |
+|      000 | Szef porządkowych 3. poziomu W Corp.               |               0 | Pycha             | W Corp.                                             | Ładunek, Rozerwanie   |
+|      000 | Balwierz La Manchalandu                            |               5 | Obżar.            | Krwiopijca, Trzeci krewniak, La Manchaland          | Krwawienie            |
+|      000 | Wataha Heishou - Gałąź Mao                         |               5 | Lenistwo          | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp. | Rozerwanie            |
+|      000 | Poborca siłowy 3. klasy T Corp.                    |               6 | Pycha             | T Corp.                                             | Drżenie               |
+|      000 | Dowódca Zespołu 3 Awangardy Udjat LCA              |               7 | Pycha             | Limbus Company, LCA                                 | Drżenie, Zatonięcie   |
+|      000 | Dom Pająków: Piastun ze Środkowego Palca           |               7 | Żądza             | Palce, Wielka Siostra, Dom Pająków, Środkowy Palec  | Oparzenie, Krwawienie |
+|      000 | Szef Biura Klin                                    | wydarzenie 9110 | Żądza             | Fikserzy, Biuro Klin                                | Drżenie, Oddech       |
 
 ## Profile
 
@@ -55,7 +56,7 @@
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -154,7 +155,7 @@ Gdy Poczytalność celu jest poniżej 0, zadaje +10% obrażeń
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Ród Ostrza                                                            |
+| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -259,7 +260,7 @@ Zadaje +20% obrażeń celom z HP poniżej 25%
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | G Corp.                                                               |
+| Tagi                      | G Corp.                                                               |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -364,7 +365,7 @@ W następnej turze nakłada 2 [Pośpiech] na siebie i Sojuszników przylegający
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Stowarzyszenie Seven                                                  |
+| Tagi                      | Fikserzy, Stowarzyszenie Seven                                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230406                                                              |
 
@@ -487,7 +488,7 @@ Przy ataku słabą lub śmiertelną dla celu stroną zadaje +10% obrażeń
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Biuro Trzonowiec                                                      |
+| Tagi                      | Fikserzy, Biuro Trzonowiec                                            |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20231004                                                              |
 
@@ -619,7 +620,7 @@ Przy wywołaniu Wybuchu Drżenia u wroga zadaje obrażenia Lenistwa równe 30% P
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Stowarzyszenie Cinq                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20231221                                                              |
 
@@ -762,7 +763,7 @@ Jeżeli ten sojusznik jest Fikserem Stowarzyszenia Cinq, zadaje +10% obrażeń P
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20240111                                                              |
 
@@ -907,7 +908,7 @@ Jeżeli Umiejętność E.G.O zużywa 7+ zasobów E.G.O, zadaje dodatkowo +5% obr
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Wuthering Heights                                                     |
+| Tagi                      | Fikserzy, Wuthering Heights                                           |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240328                                                              |
 
@@ -1033,7 +1034,7 @@ Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Echa Rezydencji], zadaje obrażenia P
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Szkoła Pointylizmu, Serdeczny                                         |
+| Tagi                      | Palce, Student, Szkoła Pointylizmu, Serdeczny Palec                   |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20240516                                                              |
 
@@ -1191,7 +1192,7 @@ Odzyskuje dodatkowo 1 za każdy rodzaj negatywnego efektu posiadanego przez cel.
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | W Corp.                                                               |
+| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20240725                                                              |
 
@@ -1336,7 +1337,7 @@ Na koniec tury nakłada 1 [Wzrost Mocy Starcia] w następnej turze na ([Ładunek
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | La Manchaland                                                         |
+| Tagi                      | Krwiopijca, Trzeci krewniak, La Manchaland                            |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20241017                                                              |
 
@@ -1536,7 +1537,7 @@ Przy trafieniu zadaje +0.5% obrażeń za każde 1 [Krwawienie] celu (maks. 10%)
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Wataha Heishou - Gałąź Mao, H Corp.                                   |
+| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20250320                                                              |
 
@@ -1683,7 +1684,7 @@ Zyskuje 1 [Pośpiech] w następnej turze (maks. 1 raz na turę)
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | T Corp.                                                               |
+| Tagi                      | T Corp.                                                               |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20250731                                                              |
 
@@ -1850,7 +1851,7 @@ Jeżeli ma [Pożyczony czas], jej Umiejętności zyskują Moc Końcowa +1
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Limbus Company, LCA                                                   |
+| Tagi                      | Limbus Company, LCA                                                   |
 | Słowa kluczowe            | Drżenie, Zatonięcie                                                   |
 | Data aktualizacji         | 20251231                                                              |
 
@@ -2054,7 +2055,7 @@ Na początku walki nakłada 1 [Ochrona] w następnej turze na 1 Sojusznika z naj
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 75%                                                                   |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Dom Pająków, Środkowy                                                 |
+| Tagi                      | Palce, Wielka Siostra, Dom Pająków, Środkowy Palec                    |
 | Słowa kluczowe            | Oparzenie, Krwawienie                                                 |
 | Data aktualizacji         | 20260528                                                              |
 
@@ -2610,7 +2611,7 @@ Na początku walki nakłada 1 [Wzrost Obrażeń] i 1 [Ochrona] na sojuszników w
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55%                                                                   |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Biuro Klin                                                            |
+| Tagi                      | Fikserzy, Biuro Klin                                                  |
 | Słowa kluczowe            | Drżenie, Oddech                                                       |
 | Data aktualizacji         | 20261112                                                              |
 

@@ -2561,7 +2561,7 @@ na Etapie 3 i 4 [Splot Powideł], **jeżeli jednostka straci wszystkie [Dysocjac
 
 otrzymuje o 30% mniej obrażeń HP i SP od [Oparzenie], [Krwawienie], [Rozerwanie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Drżenie]
 - **Dobycie Ostrza Gwiazdy Mądrości Ziemi** — używa potężnego wzorca ataku co 4 tury
-- przy 50+ [Ostrze Gwiazdy Dihui] powyższy wzorzec zostaje wzmocniony
+- przy 50+ [Ostrze Gwiazdy Mądrości Ziemi] powyższy wzorzec zostaje wzmocniony
 - **“Potraktuję cię łagodnie”** — Umiejętności tej jednostki zadają o 50% mniej końcowych obrażeń celom, które użyły Umiejętności obrony
 
 na koniec tury co 4 tury w tej walce zyskuje 2 [Wrażliwość] i 2 [Wzrost Obrażeń] (kumuluje się; maks. 2 razy na walkę)

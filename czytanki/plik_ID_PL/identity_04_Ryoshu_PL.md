@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,24 +23,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Słowa kluczowe                |
-| -------: | ---------------------------------------- | --------------: | ----------------- | ----------------------------- |
-|        0 | Grzesznik LCB                            |               0 | Obżar.            | Oddech                        |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Seven |               0 | Lenistwo          | Rozerwanie                    |
-|      000 | Wakashu Klanu Kurokumo                   |               0 | Obżar.            | Krwawienie                    |
-|      000 | Szef kuchni R.P.M.                       |               1 | Żądza             | Krwawienie                    |
-|      000 | Agent porządkowy 3. poziomu W Corp.      |               0 | Pycha             | Ładunek                       |
-|       00 | Zastępca kierownika LCCB                 |               3 | Żądza             | Oddech, Drżenie, Rozerwanie   |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Liu   |               0 | Obżar.            | Oparzenie                     |
-|      000 | Chief Butler Rodu Edgarów                |               4 | Pycha             | Oddech                        |
-|       00 | Jurodiwy z Dystryktu 20                  |               4 | Żądza             | Drżenie                       |
-|      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | wydarzenie 9104 | Przygnębienie     | Ładunek, Krwawienie           |
-|      000 | Wataha Heishou - Gałąź Mao               |               5 | Żądza             | Rozerwanie                    |
-|      000 | N Corp. E.G.O:: Pogarda, Bojaźń          |               6 | Zazdrość          | Krwawienie, Drżenie           |
-|      000 | Wędrowny szermierz z Hongyuan            |               6 | Przygnębienie     | Oddech, Rozerwanie            |
-|      000 | Lobotomy E.G.O:: Ulotna Woń i Samotność  | wydarzenie 9108 | Lenistwo          | Zatonięcie, Drżenie           |
-|      000 | Ostrze Domu Pająków                      |               7 | Obżar.            | Oparzenie, Krwawienie, Oddech |
-|      000 | Haute Couture:: Dział obuwia Le Noir     |               8 | Lenistwo          | Ładunek, Drżenie              |
+| Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Tagi                                                   | Słowa kluczowe                |
+| -------: | ---------------------------------------- | --------------: | ----------------- | ------------------------------------------------------ | ----------------------------- |
+|        0 | Grzesznik LCB                            |               0 | Obżar.            | Limbus Company, LCB                                    | Oddech                        |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven |               0 | Lenistwo          | Fikserzy, Stowarzyszenie Seven                         | Rozerwanie                    |
+|      000 | Wakashu Klanu Kurokumo                   |               0 | Obżar.            | Syndykat, Klan Kurokumo                                | Krwawienie                    |
+|      000 | Szef kuchni R.P.M.                       |               1 | Żądza             | Syndykat, Zaułki, R.P.M.                               | Krwawienie                    |
+|      000 | Agent porządkowy 3. poziomu W Corp.      |               0 | Pycha             | W Corp.                                                | Ładunek                       |
+|       00 | Zastępca kierownika LCCB                 |               3 | Żądza             | Limbus Company, LCC                                    | Oddech, Drżenie, Rozerwanie   |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Liu   |               0 | Obżar.            | Fikserzy, Stowarzyszenie Liu                           | Oparzenie                     |
+|      000 | Chief Butler Rodu Edgarów                |               4 | Pycha             | Fikserzy, Ród Edgarów                                  | Oddech                        |
+|       00 | Jurodiwy z Dystryktu 20                  |               4 | Żądza             | Syndykat, Jurodiwi                                     | Drżenie                       |
+|      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | wydarzenie 9104 | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.         | Ładunek, Krwawienie           |
+|      000 | Wataha Heishou - Gałąź Mao               |               5 | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.    | Rozerwanie                    |
+|      000 | N Corp. E.G.O:: Pogarda, Bojaźń          |               6 | Zazdrość          | Sprzęt E.G.O, N Corp.                                  | Krwawienie, Drżenie           |
+|      000 | Wędrowny szermierz z Hongyuan            |               6 | Przygnębienie     | H Corp.                                                | Oddech, Rozerwanie            |
+|      000 | Lobotomy E.G.O:: Ulotna Woń i Samotność  | wydarzenie 9108 | Lenistwo          | Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp.         | Zatonięcie, Drżenie           |
+|      000 | Ostrze Domu Pająków                      |               7 | Obżar.            | Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom Pająków | Oparzenie, Krwawienie, Oddech |
+|      000 | Haute Couture:: Dział obuwia Le Noir     |               8 | Lenistwo          | Le Noir, Sisyphe                                       | Ładunek, Drżenie              |
 
 ## Profile
 
@@ -55,7 +56,7 @@
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -152,7 +153,7 @@ Zadaje i otrzymuje +25% obrażeń.
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Stowarzyszenie Seven                                                  |
+| Tagi                      | Fikserzy, Stowarzyszenie Seven                                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -251,7 +252,7 @@ Zadaje +10% obrażeń Cięcia w tej turze.
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Klan Kurokumo                                                         |
+| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -361,7 +362,7 @@ Zadaje +10% obrażeń celom z [Krwawienie]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | R.P.M.                                                                |
+| Tagi                      | Syndykat, Zaułki, R.P.M.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230420                                                              |
 
@@ -473,7 +474,7 @@ Gdy wróg ginie, 1 Sojusznik z najmniejszym HP odzyskuje 15 HP. (1 raz na turę.
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | W Corp.                                                               |
+| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek                                                               |
 | Data aktualizacji         | 20230824                                                              |
 
@@ -618,7 +619,7 @@ gdy sojusznik z najniższym Maks. HP pokona wroga, zyskuje on +3 Liczniki Ładun
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Limbus Company, LCC                                                   |
+| Tagi                      | Limbus Company, LCC                                                   |
 | Słowa kluczowe            | Oddech, Drżenie, Rozerwanie                                           |
 | Data aktualizacji         | 20231116                                                              |
 
@@ -766,7 +767,7 @@ Gdy 1 Sojusznik z najmniejszym [Amunicja] zużyje ostatnią amunicję monetą, n
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Stowarzyszenie Liu                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20240307                                                              |
 
@@ -902,7 +903,7 @@ Gdy 1 Sojusznik z najniższą Szybkością pokonuje wroga z [Oparzenie], nakład
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Ród Edgarów                                                           |
+| Tagi                      | Fikserzy, Ród Edgarów                                                 |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20240418                                                              |
 
@@ -1051,7 +1052,7 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Jurodiwi                                                              |
+| Tagi                      | Syndykat, Jurodiwi                                                    |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240613                                                              |
 
@@ -1181,7 +1182,7 @@ Sojusznik przydzielony na 1. pozycji zyskuje o 1 więcej Licznika [Drżenie] z e
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Ładunek, Krwawienie                                                   |
 | Data aktualizacji         | 20240905                                                              |
 
@@ -1407,7 +1408,7 @@ Na początku walki:
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Wataha Heishou - Gałąź Mao, H Corp.                                   |
+| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20250320                                                              |
 
@@ -1569,7 +1570,7 @@ Na koniec tury 1 Sojusznik z najwyższą Szybkością zyskuje w następnej turze
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | N Corp.                                                               |
+| Tagi                      | Sprzęt E.G.O, N Corp.                                                 |
 | Słowa kluczowe            | Krwawienie, Drżenie                                                   |
 | Data aktualizacji         | 20250911                                                              |
 
@@ -1888,7 +1889,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej zostaje trafiona przez wroga, nakład
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 30%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | H Corp.                                                               |
+| Tagi                      | H Corp.                                                               |
 | Słowa kluczowe            | Oddech, Rozerwanie                                                    |
 | Data aktualizacji         | 20251204                                                              |
 
@@ -2069,7 +2070,7 @@ Na początku walki 1 Sojusznik przydzielony najwcześniej zyskuje 1 Tarczy za ka
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp.                        |
 | Słowa kluczowe            | Zatonięcie, Drżenie                                                   |
 | Data aktualizacji         | 20260305                                                              |
 
@@ -2289,7 +2290,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga Umiejętnością nakład
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Mały Palec, Dom Pająków                                               |
+| Tagi                      | Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom Pająków                |
 | Słowa kluczowe            | Oparzenie, Krwawienie, Oddech                                         |
 | Data aktualizacji         | 20260514                                                              |
 
@@ -2452,7 +2453,7 @@ Moneta 1: [Trafienie Krytyczne] Nakłada 1 [Wrażliwość na Cięcie]
 [Przy Użyciu] Moc ostatniej monety +1 za każde 1 [Splot]  
 [Przy Użyciu] Zadaje +50% obrażeń za każdego 1 nadmiarowego celu ataku ponad wagę ataku tej Umiejętności (w walce skupionej: części ciała)  
 [Koniec Ataku] Podnosi minimalny i maksymalny stos [Splot] o 1 i resetuje [Splot] do minimalnego stosu (maks. 2 razy na spotkanie)  
-[Koniec Ataku] Zużywa 50 [Ostrze Gwiazdy Dihui]  
+[Koniec Ataku] Zużywa 50 [Ostrze Gwiazdy Mądrości Ziemi]  
 Moneta 1: [Przy Trafieniu] Zyskuje +1 Licznika [Oddech]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Oparzenie]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
@@ -2633,10 +2634,10 @@ Na początku tury nakłada [Powidło] na 1 losowego wroga (w walce skupionej: na
 
 *od ulepszenia 3*
 
-Przy 50+ [Ostrze Gwiazdy Dihui] uruchamia „Rozprucie Przestrzeni - Połączenie” na 1 losowym wrogu na samym końcu tury (1 raz na spotkanie)  
+Przy 50+ [Ostrze Gwiazdy Mądrości Ziemi] uruchamia „Rozprucie Przestrzeni - Połączenie” na 1 losowym wrogu na samym końcu tury (1 raz na spotkanie)  
 - Po użyciu „Rozprucia Przestrzeni - Połączenie” tym efektem stosuje na sobie poniższe efekty:  
 · Na czas tego spotkania nie może się wycofać  
-· Na koniec tury przy 50+ [Ostrze Gwiazdy Dihui] zamienia podstawową Umiejętność w „Rozprucie Przestrzeni - Echoshear” na początku następnej tury (najpierw Umiejętność z lewego dolnego slotu Panelu Sterowania)
+· Na koniec tury przy 50+ [Ostrze Gwiazdy Mądrości Ziemi] zamienia podstawową Umiejętność w „Rozprucie Przestrzeni - Echoshear” na początku następnej tury (najpierw Umiejętność z lewego dolnego slotu Panelu Sterowania)
 
 #### Pasywka bojowa: Echo powidoku
 
@@ -2692,7 +2693,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej użyje podstawowej Umiejętności, zy
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Le Noir, Sisyphe                                                      |
+| Tagi                      | Le Noir, Sisyphe                                                      |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20260917                                                              |
 

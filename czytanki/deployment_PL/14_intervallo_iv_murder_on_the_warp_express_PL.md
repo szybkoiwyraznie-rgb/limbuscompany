@@ -179,7 +179,7 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych ob
 
 *Opis przy wcześniejszym spotkaniu: Łaknący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi.*
 
-### Etap 8 · Krwiożercy
+### Etap 8 · Krwiopijcy
 
 - **Fala 1:** Łaknący pasażer-Bukłak Krwi ×1 (poz. 45); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 

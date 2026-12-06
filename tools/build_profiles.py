@@ -129,14 +129,32 @@ class Library:
         return self.ui.get(ATTACK_UI.get(str(key), ""), "") or ATTACK_FALLBACK.get(str(key), str(key).title())
 
     def association(self, code: object) -> str:
-        """Kod przynależności → nazwa z ``UnitKeyword``; bez wpisu: ``X_CORP`` → „Korp. X” (EN/KR: „X Corp.”)."""
+        """Kod przynależności → nazwa z ``UnitKeyword``; bez wpisu: ``X_CORP`` → „X Corp.” (forma Tłumacza)."""
         name = self.associations.get(f"UnitKeyword_{code}")
         if name:
             return name
         match = re.fullmatch(r"([A-Z])_CORP", str(code))
         if match:
-            return f"Korp. {match[1]}" if self.texts.lang == "pl" else f"{match[1]} Corp."
+            return f"{match[1]} Corp."
         return str(code).replace("_", " ").title()
+
+    def tags(self, row: dict) -> str:
+        """Tagi Tożsamości jak w grze: ``unitKeywordList`` + ``associationList`` (E-117).
+
+        Nazwy z ``UnitKeyword_<KOD>``; kody bez nazwy w plikach gry (``SMALL``,
+        ``SALSOO``…) są techniczne i gra ich nie pokazuje — pomijane.
+        Przynależność bez wpisu: ``X_CORP`` → „X Corp.”."""
+        names: list[str] = []
+        for code in row.get("unitKeywordList", []) or []:
+            name = self.associations.get(f"UnitKeyword_{code}")
+            if name and name not in names:
+                names.append(name)
+        for code in row.get("associationList", []) or []:
+            name = self.associations.get(f"UnitKeyword_{code}") or (
+                self.association(code) if re.fullmatch(r"[A-Z]_CORP", str(code)) else "")
+            if name and name not in names:
+                names.append(name)
+        return ", ".join(names) or "—"
 
     def identity_name(self, pid: int) -> tuple[str, str]:
         row = self.names.get(str(pid), {})
@@ -205,7 +223,7 @@ class Library:
             ("Odporności", resist or "—"),
             ("Progi Przełamania (HP)", stagger or "—"),
             ("Grzech wyróżniony", self.sin(row.get("uniqueAttribute"))),
-            ("Przynależność", ", ".join(self.association(a) for a in row.get("associationList", [])) or "—"),
+            ("Tagi", self.tags(row)),
             ("Słowa kluczowe", ", ".join(self.texts.keywords.get(k, k) for k in row.get("skillKeywordList", []))
              or "—"),
             ("Data aktualizacji", str(row.get("updatedDate", "—"))),
@@ -245,6 +263,8 @@ class Library:
                "- **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których "
                "coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.",
                "- **Poziom ataku/obrony** to korekta względem poziomu postaci.",
+               "- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); "
+               "warunki niektórych umiejętności i pasywek odwołują się do nich.",
                f"- **Odporności**: mnożnik obrażeń danego typu (×2 = {resist_name(2.0, self.resists)}, "
                f"×0,5 = {resist_name(0.5, self.resists)}).",
                "- Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.", ""]
@@ -252,13 +272,13 @@ class Library:
         if intro.get("description"):
             out += ["## Akta więźnia", "", "\n".join("> " + l if l.strip() else ">"
                                                      for l in to_markdown(intro["description"]).splitlines()), ""]
-        out += ["## Katalog Identity", "", "| Rzadkość | Identity | Sezon | Grzech wyróżniony | Słowa kluczowe |",
-                "|---:|---|---:|---|---|"]
+        out += ["## Katalog Identity", "", "| Rzadkość | Identity | Sezon | Grzech wyróżniony | Tagi | Słowa kluczowe |",
+                "|---:|---|---:|---|---|---|"]
         for pid in ids:
             row = self.personalities[pid]
             title, _ = self.identity_name(pid)
             out.append(f"| {RANK.get(row.get('rank'), '?')} | {title} | {season(row.get('season'))} | "
-                       f"{self.sin(row.get('uniqueAttribute'))} | "
+                       f"{self.sin(row.get('uniqueAttribute'))} | {self.tags(row)} | "
                        f"{', '.join(self.texts.keywords.get(k, k) for k in row.get('skillKeywordList', [])) or '—'} |")
         out += ["", "## Profile", ""]
         for pid in ids:

@@ -121,13 +121,13 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DIHUI_STAR].content": {
-      "pl": "Gwiazda Dihui",
+      "pl": "Gwiazda Mądrości Ziemi",
       "kr_sha256": "37621c37dd0f952100388d9f6203f6d4fe3ad7c7a7303cf40a98b3c1c0d554e3",
       "en_sha256": "97e43816d0ff435b031f9e5805f07f2f90d498c048f134e5cceda7c39952621d",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DIHUI_STAR_CANCELED].content": {
-      "pl": "<color=#d40000><s>Gwiazda Dihui</s></color>",
+      "pl": "<color=#d40000><s>Gwiazda Mądrości Ziemi</s></color>",
       "kr_sha256": "6ee1e5d5b5ce7d740cdfd35fb7f3fd7d6ae9fee998bd414ed336c22ce30892cf",
       "en_sha256": "97d77f1d9e8e87fba3805c78f2206e6d69b252c07e802f9e8d610dd1ad5ecd3c",
       "origin": "ai"
@@ -139,7 +139,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_EGO_EQUIPMENT].content": {
-      "pl": "Rynsztunek E.G.O",
+      "pl": "Sprzęt E.G.O",
       "kr_sha256": "13e75100b98168e2aa809fb88c4bb7be2dd64dc4ce33f0363462522a3b52a8e4",
       "en_sha256": "75581a7d235cbd7e974bc7de85c3fd1f40b9cde9d6ee615d27f8942ea75c71f2",
       "origin": "ai"
@@ -181,7 +181,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_HOOK_OFFICE].content": {
-      "pl": "Biuro Haka",
+      "pl": "Biuro Hak",
       "kr_sha256": "a0d410433658a23f25425843f4529ff195be50d2bab19a3cdcb9114dcee22ebb",
       "en_sha256": "c8256a0167b36a77608d66faf239b187550ff0e8a5921a51bac8d978f7f58609",
       "origin": "ai"
@@ -295,13 +295,13 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_MIDDLE_FINGER].content": {
-      "pl": "Środkowy",
+      "pl": "Środkowy Palec",
       "kr_sha256": "92cdef3c5bc09f842a88991dc306d5fdcc015dcbadb3b675c19f7a3f7f6ccee5",
       "en_sha256": "f26dd6afe3cfc0d5692438a915403e3cfad32a4c8405bc337611716949fa3281",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_MIDDLE_FINGER_CANCELED].content": {
-      "pl": "<s>Środkowy</s>",
+      "pl": "<s>Środkowy Palec</s>",
       "kr_sha256": "bb264b238a28ba4316fac56b1f0645c01b16e3489a4d130805055b4ab0f3abf3",
       "en_sha256": "eff1e80774463cf4a34d1f7a0b66b85e24cf6ddc196d5adaf45a42b5efc69dd5",
       "origin": "ai"
@@ -355,13 +355,13 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_PEQUOD_CREW].content": {
-      "pl": "Załoga Pequoda",
+      "pl": "Pequod",
       "kr_sha256": "03fe5ef4b91a37f7372abe92556a5ec1d74cc0c4c9cc693ae2434c4ca28f9725",
       "en_sha256": "4f88d933e6b3b1e43c711ed8c7315c129814a6d36e0bea67288f2191c1ec665f",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_RING_FINGER].content": {
-      "pl": "Serdeczny",
+      "pl": "Serdeczny Palec",
       "kr_sha256": "d6048d1f5f3d6431def3ac8e4297de287e81e3d57350b827b211c40b11c5abe5",
       "en_sha256": "72cea89b509605b879a2f3d80837c59616467314fdfb113dcecb962e8d4f2ce2",
       "origin": "ai"
@@ -457,7 +457,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_TRUST_AGENT].content": {
-      "pl": "Pełnomocnik Wyroczni",
+      "pl": "Pełnomocnik wyroczni",
       "kr_sha256": "e5260b191fe0064c5ca0806e283e22ad95657c04c14798812434f1bf140e9e5c",
       "en_sha256": "6d4f27a612db1a2464a8dbe918a779c94a95b136e04eb75b627b9ce247aeb11d",
       "origin": "ai"

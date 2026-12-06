@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=IncompleteParade].desc": {
-      "pl": "- Maks. wartości: 50\n- Zyskuje 2, gdy ginie Bukłak Krwi\n- Zyskuje 3, gdy ginie Krwiożerca\n- Na początku tury za każde skumulowane zużycie 5 wartości zyskuje 1 Wrażliwości\n- Skumulowane zużycie: {0}",
+      "pl": "- Maks. wartości: 50\n- Zyskuje 2, gdy ginie Bukłak Krwi\n- Zyskuje 3, gdy ginie Krwiopijca\n- Na początku tury za każde skumulowane zużycie 5 wartości zyskuje 1 Wrażliwości\n- Skumulowane zużycie: {0}",
       "kr_sha256": "00a40b96dcd953cf4cca89c7615e1b819d047915dad80a5afcd5ceeeaff83a09",
       "en_sha256": "0e6127c82a3242ec9416c05ba3d1f46a6ea4f24eb37a2cb50d82024dd70d05bb",
       "origin": "ai"

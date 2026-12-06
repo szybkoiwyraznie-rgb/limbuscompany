@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,25 +23,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                     |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
-| -------: | -------------------------------------------- | --------------: | ----------------- | ---------------------- |
-|        0 | LCB Sinner                                   |               0 | Envy              | Tremor                 |
-|       00 | Shi Assoc. South Section 5                   |               0 | Lust              | Poise                  |
-|      000 | R Corp. 4th Pack Rabbit                      |               0 | Wrath             | Charge, Bleed, Rupture |
-|       00 | N Corp. Kleinhammer                          |               1 | Wrath             | Bleed                  |
-|      000 | Lobotomy E.G.O:: Sunshower                   |               2 | Envy              | Sinking, Rupture       |
-|       00 | Seven Assoc. South Section 4                 |               0 | Glut.             | Rupture                |
-|      000 | The Pequod Harpooneer                        |               3 | Envy              | Poise, Bleed           |
-|      000 | Öufi Assoc. South Section 3                  |               — | Envy              | Tremor                 |
-|       00 | MultiCrack Office Fixer                      |               4 | Envy              | Charge                 |
-|      000 | Wild Hunt                                    |               4 | Envy              | Sinking                |
-|      000 | Full-Stop Office Fixer                       | wydarzenie 9105 | Gloom             | Poise                  |
-|      000 | Kurokumo Clan Wakashu                        |               5 | Wrath             | Bleed                  |
-|      000 | W Corp. L4 Cleanup Agent - CCA               |               6 | Glut.             | Charge, Rupture        |
-|      000 | Heishou Pack - You Branch Adept              |               6 | Wrath             | Rupture, Burn          |
-|      000 | The Middle Big Brother                       |               7 | Envy              | Bleed, Burn            |
-|      000 | The House of Spiders: The Thumb Apprentice   |               7 | Wrath             | Tremor, Burn           |
-|      000 | Haute Couture:: Le Rouge King of Needleworks |               8 | Lust              | Bleed, Charge          |
+| Rzadkość | Identity                                     |           Sezon | Grzech wyróżniony | Tagi                                                                 | Słowa kluczowe         |
+| -------: | -------------------------------------------- | --------------: | ----------------- | -------------------------------------------------------------------- | ---------------------- |
+|        0 | LCB Sinner                                   |               0 | Envy              | Limbus Company, LCB                                                  | Tremor                 |
+|       00 | Shi Assoc. South Section 5                   |               0 | Lust              | Fixer, Shi Association                                               | Poise                  |
+|      000 | R Corp. 4th Pack Rabbit                      |               0 | Wrath             | R Corp.                                                              | Charge, Bleed, Rupture |
+|       00 | N Corp. Kleinhammer                          |               1 | Wrath             | N Corp., N Corp. Fanatic                                             | Bleed                  |
+|      000 | Lobotomy E.G.O:: Sunshower                   |               2 | Envy              | E.G.O Gear, Technology Liberation Alliance                           | Sinking, Rupture       |
+|       00 | Seven Assoc. South Section 4                 |               0 | Glut.             | Fixer, Seven Association                                             | Rupture                |
+|      000 | The Pequod Harpooneer                        |               3 | Envy              | The Pequod                                                           | Poise, Bleed           |
+|      000 | Öufi Assoc. South Section 3                  |               — | Envy              | Fixer, Öufi Association                                              | Tremor                 |
+|       00 | MultiCrack Office Fixer                      |               4 | Envy              | Fixer, Mechanical Amalgam, MultiCrack Office                         | Charge                 |
+|      000 | Wild Hunt                                    |               4 | Envy              | The Wild Hunt, Wuthering Heights                                     | Sinking                |
+|      000 | Full-Stop Office Fixer                       | wydarzenie 9105 | Gloom             | Fixer, Full-Stop Office                                              | Poise                  |
+|      000 | Kurokumo Clan Wakashu                        |               5 | Wrath             | Syndicate, Kurokumo Clan                                             | Bleed                  |
+|      000 | W Corp. L4 Cleanup Agent - CCA               |               6 | Glut.             | W Corp.                                                              | Charge, Rupture        |
+|      000 | Heishou Pack - You Branch Adept              |               6 | Wrath             | Heishou Pack, Heishou Pack Adept, H Corp., Heishou Pack - You Branch | Rupture, Burn          |
+|      000 | The Middle Big Brother                       |               7 | Envy              | The Fingers, The Middle                                              | Bleed, Burn            |
+|      000 | The House of Spiders: The Thumb Apprentice   |               7 | Wrath             | The Fingers, The Thumb, The House of Spiders                         | Tremor, Burn           |
+|      000 | Haute Couture:: Le Rouge King of Needleworks |               8 | Lust              | Le Rouge, Sisyphe                                                    | Bleed, Charge          |
 
 ## Profile
 
@@ -56,7 +57,7 @@
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Limbus Company, LCB                                       |
+| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -150,7 +151,7 @@ Deal +10% damage to targets that have higher Max HP.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 80% / 60%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Shi Association                                           |
+| Tagi                      | Fixer, Shi Association                                    |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -257,7 +258,7 @@ After taking damage from attacks this turn, deal +10% damage.
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | R Corp.                                                   |
+| Tagi                      | R Corp.                                                   |
 | Słowa kluczowe            | Charge, Bleed, Rupture                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -382,7 +383,7 @@ Always Activate: At the start of the stage, gain +3 Ammo.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | N Corp., N Corp. Fanatic                                  |
+| Tagi                      | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230323                                                  |
 
@@ -493,7 +494,7 @@ If 4 or more surviving units in the team, including this unit, are 'N Corp. Fana
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Technology Liberation Alliance                            |
+| Tagi                      | E.G.O Gear, Technology Liberation Alliance                |
 | Słowa kluczowe            | Sinking, Rupture                                          |
 | Data aktualizacji         | 20230608                                                  |
 
@@ -622,7 +623,7 @@ When hit, gain 1 Blunt DMG Up next turn. (3 per turn)
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Seven Association                                         |
+| Tagi                      | Fixer, Seven Association                                  |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230907                                                  |
 
@@ -754,7 +755,7 @@ If the ally is a Seven Association Fixer, additional +1 more Rupture
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 80%                                                       |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | The Pequod                                                |
+| Tagi                      | The Pequod                                                |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20231207                                                  |
 
@@ -902,7 +903,7 @@ Deal more damage the less HP this unit has.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Öufi Association                                          |
+| Tagi                      | Fixer, Öufi Association                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20240321                                                  |
 
@@ -1024,7 +1025,7 @@ To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply [Tremor] P
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | MultiCrack Office                                         |
+| Tagi                      | Fixer, Mechanical Amalgam, MultiCrack Office              |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20240808                                                  |
 
@@ -1161,7 +1162,7 @@ Turn End: At 3+ [Charge], gain 1 additional [Haste] and 1 [Clash Power Up] next 
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 20%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | The Wild Hunt, Wuthering Heights                          |
+| Tagi                      | The Wild Hunt, Wuthering Heights                          |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240822                                                  |
 
@@ -1463,7 +1464,7 @@ For targets that are Non-SP Units, the said ally inflicts +1 more [Sinking] Pote
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Full-Stop Office                                          |
+| Tagi                      | Fixer, Full-Stop Office                                   |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20250109                                                  |
 
@@ -1720,7 +1721,7 @@ Turn End: If this unit did not use any Attack Skills (including E.G.O Skills, ex
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Kurokumo Clan                                             |
+| Tagi                      | Syndicate, Kurokumo Clan                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20250206                                                  |
 
@@ -1934,7 +1935,7 @@ If the enemy killed another ally, or if the said ally's HP is at less than 25% a
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | W Corp.                                                   |
+| Tagi                      | W Corp.                                                   |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20251023                                                  |
 
@@ -2087,19 +2088,19 @@ Moneta 1: [Unbreakable Coin]
 
 ### 000 Heishou Pack - You Branch Adept — Heathcliff
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
-| HP                        | 92 (+2,51 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
-| Poziom obrony             | poziom −1                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 70%                                                       |
-| Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | H Corp., Heishou Pack - You Branch                        |
-| Słowa kluczowe            | Rupture, Burn                                             |
-| Data aktualizacji         | 20251120                                                  |
+| Parametr                  | Wartość bazowa                                                       |
+| ------------------------- | -------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                  |
+| Sezon                     | 6                                                                    |
+| HP                        | 92 (+2,51 za poziom)                                                 |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                |
+| Poziom obrony             | poziom −1                                                            |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)            |
+| Progi Przełamania (HP)    | 70%                                                                  |
+| Grzech wyróżniony         | Wrath                                                                |
+| Tagi                      | Heishou Pack, Heishou Pack Adept, H Corp., Heishou Pack - You Branch |
+| Słowa kluczowe            | Rupture, Burn                                                        |
+| Data aktualizacji         | 20251120                                                             |
 
 #### Umiejętność 1 (×3): Peck 'em
 
@@ -2349,7 +2350,7 @@ Turn End: if an ally with the lowest current HP percentage has less than 50% HP,
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | The Middle                                                |
+| Tagi                      | The Fingers, The Middle                                   |
 | Słowa kluczowe            | Bleed, Burn                                               |
 | Data aktualizacji         | 20260430                                                  |
 
@@ -2619,7 +2620,7 @@ If any of The Middle-faction allies are killed during combat this turn, all The 
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | The Thumb, The House of Spiders                           |
+| Tagi                      | The Fingers, The Thumb, The House of Spiders              |
 | Słowa kluczowe            | Tremor, Burn                                              |
 | Data aktualizacji         | 20260625                                                  |
 
@@ -2899,7 +2900,7 @@ Take -3% damage for every ([Maturing Textbook] on self + [The Duel Escalates] on
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 50% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Le Rouge, Sisyphe                                         |
+| Tagi                      | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Bleed, Charge                                             |
 | Data aktualizacji         | 20261029                                                  |
 

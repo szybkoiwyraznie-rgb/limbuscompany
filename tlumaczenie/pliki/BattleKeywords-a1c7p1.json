@@ -1,7 +1,7 @@
 {
   "entries": {
     "dataList[id=BloodDinner].desc": {
-      "pl": "- Maks. wartości: 999\n- Przechowuje obrażenia Krwawienia zadane w tym miejscu\n- Resetuje się przy zmianie miejsca walki\n- Wartość jest współdzielona przez wszystkie postacie\n- Jeżeli wśród sojuszników jest wyższy Pokrewny, który w tej samej turze zużywa Krwawą ucztę, ta jednostka nie może jej zużyć, dopóki nie zrobi tego tamten sojusznik",
+      "pl": "- Maks. wartości: 999\n- Przechowuje obrażenia Krwawienia zadane w tym miejscu\n- Resetuje się przy zmianie miejsca walki\n- Wartość jest współdzielona przez wszystkie postacie\n- Jeżeli wśród sojuszników jest wyższy krewniak, który w tej samej turze zużywa Krwawą ucztę, ta jednostka nie może jej zużyć, dopóki nie zrobi tego tamten sojusznik",
       "kr_sha256": "76feff4fdbf84cab97dac30adbc92657845f44117ec2f25b2b44f6b54b45a33f",
       "en_sha256": "e225526dc70f1da9edbba7afe33ae102ab9d6f25dfe2a6012d004b74b0fa1f11",
       "origin": "ai"
@@ -199,7 +199,7 @@
       "origin": "ai"
     },
     "dataList[id=FragmentOfHopeTwoSancho].name": {
-      "pl": "O pewnym Krwiożercy, który po zabiciu rodzica wziął całą winę na siebie,",
+      "pl": "O pewnym Krwiopijcy, który po zabiciu rodzica wziął całą winę na siebie,",
       "kr_sha256": "fd864022fd724f83d4ab8e7be5ae85350fd8088cd263f086300919f79560f65d",
       "en_sha256": "995614ecdb3bb1669dc9c3ee980c65941ec52746e3685b05c188a1d5bf1ab5c1",
       "origin": "ai"

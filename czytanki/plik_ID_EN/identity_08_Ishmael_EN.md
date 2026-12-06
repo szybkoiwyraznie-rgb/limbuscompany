@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,24 +23,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                    |           Sezon | Grzech wyróżniony | Słowa kluczowe     |
-| -------: | ------------------------------------------- | --------------: | ----------------- | ------------------ |
-|        0 | LCB Sinner                                  |               0 | Wrath             | Tremor             |
-|      000 | R Corp. 4th Pack Reindeer                   |               0 | Gloom             | Charge, Sinking    |
-|       00 | Shi Assoc. South Section 5                  |               0 | Envy              | Poise              |
-|       00 | LCCB Assistant Manager                      |               1 | Glut.             | Tremor, Rupture    |
-|       00 | Lobotomy E.G.O::Sloshing                    |               2 | Glut.             | Tremor, Rupture    |
-|      000 | Liu Assoc. South Section 4                  |               0 | Lust              | Burn               |
-|      000 | Molar Boatworks Fixer                       |               2 | Sloth             | Sinking, Tremor    |
-|      000 | The Pequod Captain                          |               3 | Pride             | Bleed, Burn, Poise |
-|       00 | Edgar Family Butler                         |               4 | Pride             | Poise, Sinking     |
-|      000 | Zwei Assoc. West Section 3                  |               0 | Pride             | Tremor             |
-|      000 | Kurokumo Clan Captain                       |               5 | Envy              | Bleed              |
-|      000 | Family Hierarch Candidate                   |               6 | Gloom             | Rupture, Poise     |
-|      000 | Jeong's Office Rep                          | wydarzenie 9107 | Wrath             | Tremor, Sinking    |
-|      000 | The House of Spiders: The Middle Apprentice |               7 | Lust              | Bleed, Burn        |
-|      000 | LCD OSIR Team                               |               7 | Wrath             | Bleed, Poise       |
-|      000 | Haute Couture:: Boutique du Rouge           |               8 | Wrath             | Bleed, Charge      |
+| Rzadkość | Identity                                    |           Sezon | Grzech wyróżniony | Tagi                                           | Słowa kluczowe     |
+| -------: | ------------------------------------------- | --------------: | ----------------- | ---------------------------------------------- | ------------------ |
+|        0 | LCB Sinner                                  |               0 | Wrath             | Limbus Company, LCB                            | Tremor             |
+|      000 | R Corp. 4th Pack Reindeer                   |               0 | Gloom             | R Corp.                                        | Charge, Sinking    |
+|       00 | Shi Assoc. South Section 5                  |               0 | Envy              | Fixer, Shi Association                         | Poise              |
+|       00 | LCCB Assistant Manager                      |               1 | Glut.             | Limbus Company, LCC                            | Tremor, Rupture    |
+|       00 | Lobotomy E.G.O::Sloshing                    |               2 | Glut.             | E.G.O Gear, Technology Liberation Alliance     | Tremor, Rupture    |
+|      000 | Liu Assoc. South Section 4                  |               0 | Lust              | Fixer, Liu Association                         | Burn               |
+|      000 | Molar Boatworks Fixer                       |               2 | Sloth             | Fixer, Molar Office                            | Sinking, Tremor    |
+|      000 | The Pequod Captain                          |               3 | Pride             | The Pequod                                     | Bleed, Burn, Poise |
+|       00 | Edgar Family Butler                         |               4 | Pride             | Fixer, Edgar Family                            | Poise, Sinking     |
+|      000 | Zwei Assoc. West Section 3                  |               0 | Pride             | Fixer, Zwei Association                        | Tremor             |
+|      000 | Kurokumo Clan Captain                       |               5 | Envy              | Syndicate, Kurokumo Clan                       | Bleed              |
+|      000 | Family Hierarch Candidate                   |               6 | Gloom             | Family Hierarch Candidate, Jia Family, H Corp. | Rupture, Poise     |
+|      000 | Jeong's Office Rep                          | wydarzenie 9107 | Wrath             | Fixer, Jeong's Office, Associate Office - Öufi | Tremor, Sinking    |
+|      000 | The House of Spiders: The Middle Apprentice |               7 | Lust              | The Fingers, The Middle, The House of Spiders  | Bleed, Burn        |
+|      000 | LCD OSIR Team                               |               7 | Wrath             | Syndicate, Limbus Company, LCD, Blade Lineage  | Bleed, Poise       |
+|      000 | Haute Couture:: Boutique du Rouge           |               8 | Wrath             | Le Rouge, Sisyphe                              | Bleed, Charge      |
 
 ## Profile
 
@@ -55,7 +56,7 @@
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Limbus Company, LCB                                       |
+| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -152,7 +153,7 @@ At less than 25% HP, gain +1 clash Power in a clash.
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | R Corp.                                                   |
+| Tagi                      | R Corp.                                                   |
 | Słowa kluczowe            | Charge, Sinking                                           |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -291,7 +292,7 @@ If this unit fails to deal damage this turn, lose 15 SP at the end of the turn.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 80% / 60%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Shi Association                                           |
+| Tagi                      | Fixer, Shi Association                                    |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -403,7 +404,7 @@ At less than 50% HP, gain 1 additional Poise from skills.
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Limbus Company, LCC                                       |
+| Tagi                      | Limbus Company, LCC                                       |
 | Słowa kluczowe            | Tremor, Rupture                                           |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -525,7 +526,7 @@ Attacks inflict 1 Tremor in a won clash.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Technology Liberation Alliance                            |
+| Tagi                      | E.G.O Gear, Technology Liberation Alliance                |
 | Słowa kluczowe            | Tremor, Rupture                                           |
 | Data aktualizacji         | 20230615                                                  |
 
@@ -644,7 +645,7 @@ When 1 ally with the fastest Speed triggers Tremor Burst, they inflict 2 Rupture
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Liu Association                                           |
+| Tagi                      | Fixer, Liu Association                                    |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20230706                                                  |
 
@@ -764,7 +765,7 @@ Deal +10% Blunt damage for every 3 Burn Count on target. (Max 30%)
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Molar Office                                              |
+| Tagi                      | Fixer, Molar Office                                       |
 | Słowa kluczowe            | Sinking, Tremor                                           |
 | Data aktualizacji         | 20230727                                                  |
 
@@ -891,7 +892,7 @@ When an ally that has the lowest Max HP hits with Heads Coins, they inflict +1 S
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | The Pequod                                                |
+| Tagi                      | The Pequod                                                |
 | Słowa kluczowe            | Bleed, Burn, Poise                                        |
 | Data aktualizacji         | 20240208                                                  |
 
@@ -1055,7 +1056,7 @@ Attack End: 1 ally with the highest SP gains 2 Poise and +2 Poise Count when the
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Edgar Family                                              |
+| Tagi                      | Fixer, Edgar Family                                       |
 | Słowa kluczowe            | Poise, Sinking                                            |
 | Data aktualizacji         | 20240418                                                  |
 
@@ -1192,7 +1193,7 @@ When 1 ally with the fastest Speed attacks a target that has [Sinking], deal +1%
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Zwei Association                                          |
+| Tagi                      | Fixer, Zwei Association                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20241003                                                  |
 
@@ -1367,7 +1368,7 @@ At Combat Start, compare each Identity's current HP to their HP at the start of 
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Kurokumo Clan                                             |
+| Tagi                      | Syndicate, Kurokumo Clan                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20250206                                                  |
 
@@ -1540,7 +1541,7 @@ Combat Start: apply 1 [Dark Cloud] to Kurokumo Clan Identities adjacent to this 
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Jia Family, H Corp.                                       |
+| Tagi                      | Family Hierarch Candidate, Jia Family, H Corp.            |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20250605                                                  |
 
@@ -1759,7 +1760,7 @@ In Chain Battles, if this unit is a Backup unit or has Retreated, activate the f
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Jeong's Office, Associate Office - Öufi                   |
+| Tagi                      | Fixer, Jeong's Office, Associate Office - Öufi            |
 | Słowa kluczowe            | Tremor, Sinking                                           |
 | Data aktualizacji         | 20251106                                                  |
 
@@ -1992,7 +1993,7 @@ Combat Start: when 1 ally that has the least SP uses a Base Attack Skill to Head
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | The Middle, The House of Spiders                          |
+| Tagi                      | The Fingers, The Middle, The House of Spiders             |
 | Słowa kluczowe            | Bleed, Burn                                               |
 | Data aktualizacji         | 20260122                                                  |
 
@@ -2187,7 +2188,7 @@ If the Dashboard has Envy A-Reson., #1 Deployed Identity deals +10% damage with 
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 40%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Limbus Company, LCD, Blade Lineage                        |
+| Tagi                      | Syndicate, Limbus Company, LCD, Blade Lineage             |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20260611                                                  |
 
@@ -2523,7 +2524,7 @@ Skill End: Gain 1 [Mook Workshop - Ye [銳] Type II Bladedraw / Thrust Force: Do
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Le Rouge, Sisyphe                                         |
+| Tagi                      | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Bleed, Charge                                             |
 | Data aktualizacji         | 20260917                                                  |
 

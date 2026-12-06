@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -23,25 +24,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                |           Sezon | Grzech wyróżniony | Słowa kluczowe          |
-| -------: | --------------------------------------- | --------------: | ----------------- | ----------------------- |
-|        0 | LCB Sinner                              |               0 | Gloom             | Rupture                 |
-|       00 | Liu Assoc. South Section 6              |               0 | Wrath             | Burn                    |
-|      000 | G Corp. Manager Corporal                |               1 | Glut.             | Rupture                 |
-|       00 | R.B. Sous-chef                          |               1 | Lust              | Bleed                   |
-|       00 | Rosespanner Workshop Fixer              |               2 | Glut.             | Charge, Tremor, Rupture |
-|      000 | Zwei Assoc. South Section 4             |               0 | Sloth             | —                       |
-|      000 | Twinhook Pirates First Mate             |               3 | Lust              | Poise, Bleed            |
-|       00 | Kurokumo Clan Captain                   |               3 | Lust              | Bleed                   |
-|      000 | Edgar Family Heir                       |               4 | Gloom             | Sinking                 |
-|      000 | The Priest of La Manchaland             |               5 | Gloom             | Bleed, Rupture          |
-|      000 | Firefist Office Survivor                |               5 | Lust              | Burn                    |
-|      000 | Heishou Pack - Si Branch                |               6 | Pride             | Rupture, Poise          |
-|      000 | Night Awls Capitano                     | wydarzenie 9107 | Sloth             | Tremor, Bleed           |
-|      000 | Lobotomy E.G.O::Lamp                    |               7 | Gloom             | Sinking, Burn           |
-|      000 | LCE E.G.O:: AEDD                        |               7 | Envy              | Charge, Rupture         |
-|      000 | Dawn Office Rep                         | wydarzenie 9109 | Wrath             | Burn, Tremor            |
-|      000 | Haute Couture:: Le Rouge B2F Skein Nest |               8 | Glut.             | Bleed, Charge           |
+| Rzadkość | Identity                                |           Sezon | Grzech wyróżniony | Tagi                                            | Słowa kluczowe          |
+| -------: | --------------------------------------- | --------------: | ----------------- | ----------------------------------------------- | ----------------------- |
+|        0 | LCB Sinner                              |               0 | Gloom             | Limbus Company, LCB                             | Rupture                 |
+|       00 | Liu Assoc. South Section 6              |               0 | Wrath             | Fixer, Liu Association                          | Burn                    |
+|      000 | G Corp. Manager Corporal                |               1 | Glut.             | G Corp.                                         | Rupture                 |
+|       00 | R.B. Sous-chef                          |               1 | Lust              | Syndicate, The Backstreets, R.B.                | Bleed                   |
+|       00 | Rosespanner Workshop Fixer              |               2 | Glut.             | Fixer, Rosespanner Workshop                     | Charge, Tremor, Rupture |
+|      000 | Zwei Assoc. South Section 4             |               0 | Sloth             | Fixer, Zwei Association                         | —                       |
+|      000 | Twinhook Pirates First Mate             |               3 | Lust              | Syndicate, Twinhook Pirates                     | Poise, Bleed            |
+|       00 | Kurokumo Clan Captain                   |               3 | Lust              | Syndicate, Kurokumo Clan                        | Bleed                   |
+|      000 | Edgar Family Heir                       |               4 | Gloom             | Edgar Family                                    | Sinking                 |
+|      000 | The Priest of La Manchaland             |               5 | Gloom             | Bloodfiend, Third Kindred, La Manchaland        | Bleed, Rupture          |
+|      000 | Firefist Office Survivor                |               5 | Lust              | Fixer, Firefist Office                          | Burn                    |
+|      000 | Heishou Pack - Si Branch                |               6 | Pride             | Heishou Pack, Heishou Pack - Si Branch, H Corp. | Rupture, Poise          |
+|      000 | Night Awls Capitano                     | wydarzenie 9107 | Sloth             | Syndicate, Night Awls                           | Tremor, Bleed           |
+|      000 | Lobotomy E.G.O::Lamp                    |               7 | Gloom             | E.G.O Gear, Limbus Company, LCE                 | Sinking, Burn           |
+|      000 | LCE E.G.O:: AEDD                        |               7 | Envy              | E.G.O Gear, Limbus Company, LCE                 | Charge, Rupture         |
+|      000 | Dawn Office Rep                         | wydarzenie 9109 | Wrath             | Fixer, Dawn Office                              | Burn, Tremor            |
+|      000 | Haute Couture:: Le Rouge B2F Skein Nest |               8 | Glut.             | Le Rouge, Sisyphe                               | Bleed, Charge           |
 
 ## Profile
 
@@ -57,7 +58,7 @@
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Limbus Company, LCB                                       |
+| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -158,7 +159,7 @@ At the start of the combat phase, the ally with the least HP heals 5 HP.
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Liu Association                                           |
+| Tagi                      | Fixer, Liu Association                                    |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -277,7 +278,7 @@ The 3rd and subsequent Coins of a skill inflict 1 Burn on hit.
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | G Corp.                                                   |
+| Tagi                      | G Corp.                                                   |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -389,7 +390,7 @@ The ally with the least HP heals 5 HP after winning a clash.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | R.B.                                                      |
+| Tagi                      | Syndicate, The Backstreets, R.B.                          |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230420                                                  |
 
@@ -500,7 +501,7 @@ Boost the healing of R.B. Chef de Cuisine Ryōshū’s Passive ‘Rustle Up’ b
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Rosespanner Workshop                                      |
+| Tagi                      | Fixer, Rosespanner Workshop                               |
 | Słowa kluczowe            | Charge, Tremor, Rupture                                   |
 | Data aktualizacji         | 20230608                                                  |
 
@@ -617,7 +618,7 @@ Inflict +1 Rupture to targets that have [Tremor]
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Zwei Association                                          |
+| Tagi                      | Fixer, Zwei Association                                   |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230810                                                  |
 
@@ -744,7 +745,7 @@ If 1 ally with the highest Max HP is targeted by 2 or more attacks, gain 3 Defen
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Twinhook Pirates                                          |
+| Tagi                      | Syndicate, Twinhook Pirates                               |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20231116                                                  |
 
@@ -887,7 +888,7 @@ If 1 ally that has the most Poise defeats an enemy, gain 1 Pierce DMG Up next tu
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Kurokumo Clan                                             |
+| Tagi                      | Syndicate, Kurokumo Clan                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20240222                                                  |
 
@@ -1020,7 +1021,7 @@ When 1 ally with the slowest Speed hits an enemy that has 7+ [Bleed], inflict 1 
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Edgar Family                                              |
+| Tagi                      | Edgar Family                                              |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240404                                                  |
 
@@ -1160,7 +1161,7 @@ Combat Start: 1 ally with the least SP loses 5 SP, then gains 1 [Gloom DMG Up]
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 80%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | La Manchaland                                             |
+| Tagi                      | Bloodfiend, Third Kindred, La Manchaland                  |
 | Słowa kluczowe            | Bleed, Rupture                                            |
 | Data aktualizacji         | 20241031                                                  |
 
@@ -1362,7 +1363,7 @@ In this Encounter, when this unit takes damage that brings their HP down to 0, n
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 0%                                                  |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Firefist Office                                           |
+| Tagi                      | Fixer, Firefist Office                                    |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20250306                                                  |
 
@@ -1527,7 +1528,7 @@ At 1+ [District 12 Fuel] or [Overheated Fuel], if this unit Staggers or defeats 
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Heishou Pack - Si Branch, H Corp.                         |
+| Tagi                      | Heishou Pack, Heishou Pack - Si Branch, H Corp.           |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20250515                                                  |
 
@@ -1684,7 +1685,7 @@ If this unit is killed in this Encounter: every turn, at Combat Start, apply 2 [
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Night Awls                                                |
+| Tagi                      | Syndicate, Night Awls                                     |
 | Słowa kluczowe            | Tremor, Bleed                                             |
 | Data aktualizacji         | 20251106                                                  |
 
@@ -1922,7 +1923,7 @@ After ally Attack using Base Attack Skills, if the enemy(Core) has 20%- HP, use 
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 40%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Limbus Company, LCE                                       |
+| Tagi                      | E.G.O Gear, Limbus Company, LCE                           |
 | Słowa kluczowe            | Sinking, Burn                                             |
 | Data aktualizacji         | 20260205                                                  |
 
@@ -2172,7 +2173,7 @@ Turn End: Apply the following to the ally with the earliest Deployment order amo
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Limbus Company, LCE                                       |
+| Tagi                      | E.G.O Gear, Limbus Company, LCE                           |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20260319                                                  |
 
@@ -2462,7 +2463,7 @@ Turn End: 3 allies with the earliest Deployment order each heal HP equal to (the
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Dawn Office                                               |
+| Tagi                      | Fixer, Dawn Office                                        |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20260709                                                  |
 
@@ -2811,7 +2812,7 @@ The ally who has the highest current HP inflicts 2 [Tremor] On Hit against enemi
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 50% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Le Rouge, Sisyphe                                         |
+| Tagi                      | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Bleed, Charge                                             |
 | Data aktualizacji         | 20261126                                                  |
 

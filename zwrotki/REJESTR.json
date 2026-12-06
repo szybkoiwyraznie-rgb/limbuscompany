@@ -298,6 +298,14 @@
     "zwrotki/ai/K20_odmiana_z_LC_PL8"
    ],
    "opis": "Korekta (E-116): opisy Tożsamości (Personalities desc) w tekstach AI z odmianą jak u Tłumacza w LC_PL8 — „N-ta Tożsamość Gregora / Sinclaira” zamiast nieodmiennego „Gregor / Sinclair” (34 wpisy; tabela `paczki_ai/K20_odmiana_desc.tsv`, `tools/korekta_ai.py podmiany`)."
+  },
+  {
+   "id": "K21",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K21_tagi_tozsamosci"
+   ],
+   "opis": "Korekta (E-117): tagi Tożsamości (UnitKeyword) i odwołania do nich w tekstach AI w formach Tłumacza — 혈귀 Krwiopijca (zamiast Krwiożerca), 권속 krewniak (zamiast Pokrewny), Środkowy/Serdeczny Palec, Biuro Hak, Gwiazda Mądrości Ziemi, Pełnomocnik wyroczni, Dawne G Corp., Pequod, Sprzęt E.G.O (72 wpisy; tabela `paczki_ai/K21_tagi_tozsamosci.tsv`, `tools/korekta_ai.py podmiany`)."
   }
  ]
 }

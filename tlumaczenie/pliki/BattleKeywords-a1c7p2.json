@@ -163,7 +163,7 @@
       "origin": "ai"
     },
     "dataList[id=IncompleteParade].desc": {
-      "pl": "- Maks. wartości: 50\n- Zyskuje 2, gdy ginie Bukłak Krwi\n- Zyskuje 3, gdy ginie Krwiożerca\n- Na początku tury zyskuje 1 Wrażliwości za każde 5 skonsumowanych stosów",
+      "pl": "- Maks. wartości: 50\n- Zyskuje 2, gdy ginie Bukłak Krwi\n- Zyskuje 3, gdy ginie Krwiopijca\n- Na początku tury zyskuje 1 Wrażliwości za każde 5 skonsumowanych stosów",
       "kr_sha256": "1e39736282e65191af9963a38e6af63399271b9cf939abe95ab02892371e9c01",
       "en_sha256": "29c4ae0cb8863dbd12032317ea4a94f077d130e45d6408c314d6543ecc6eed02",
       "origin": "ai"

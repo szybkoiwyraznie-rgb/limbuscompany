@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -24,24 +25,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                     |           Sezon | Grzech wyróżniony | Słowa kluczowe  |
-| -------: | -------------------------------------------- | --------------: | ----------------- | --------------- |
-|        0 | LCB Sinner                                   |               0 | Sloth             | Rupture         |
-|       00 | Blade Lineage Salsu                          |               0 | Wrath             | Poise           |
-|       00 | G Corp. Head Manager                         |               1 | Sloth             | Sinking         |
-|      000 | Seven Assoc. South Section 6 Director        |               0 | Glut.             | Rupture         |
-|      000 | Molar Office Fixer                           |               2 | Sloth             | Tremor          |
-|       00 | Cinq Assoc. South Section 4                  |               0 | Pride             | Poise           |
-|      000 | Lobotomy E.G.O::Magic Bullet                 | wydarzenie 9102 | Pride             | Burn            |
-|      000 | Wuthering Heights Chief Butler               |               4 | Pride             | Sinking         |
-|       00 | The Ring Pointillist Student                 |               0 | Lust              | Bleed           |
-|      000 | W Corp. L3 Cleanup Captain                   |               0 | Pride             | Charge, Rupture |
-|      000 | The Barber of La Manchaland                  |               5 | Glut.             | Bleed           |
-|      000 | Heishou Pack - Mao Branch                    |               5 | Sloth             | Rupture         |
-|      000 | T Corp. Class 3 VDCU Staff                   |               6 | Pride             | Tremor          |
-|      000 | LCA Udjat Vanguard Team 3 Leader             |               7 | Pride             | Tremor, Sinking |
-|      000 | The House of Spiders: The Middle Nursefather |               7 | Lust              | Burn, Bleed     |
-|      000 | Wedge Office Rep                             | wydarzenie 9110 | Lust              | Tremor, Poise   |
+| Rzadkość | Identity                                     |           Sezon | Grzech wyróżniony | Tagi                                                        | Słowa kluczowe  |
+| -------: | -------------------------------------------- | --------------: | ----------------- | ----------------------------------------------------------- | --------------- |
+|        0 | LCB Sinner                                   |               0 | Sloth             | Limbus Company, LCB                                         | Rupture         |
+|       00 | Blade Lineage Salsu                          |               0 | Wrath             | Syndicate, Blade Lineage                                    | Poise           |
+|       00 | G Corp. Head Manager                         |               1 | Sloth             | G Corp.                                                     | Sinking         |
+|      000 | Seven Assoc. South Section 6 Director        |               0 | Glut.             | Fixer, Seven Association                                    | Rupture         |
+|      000 | Molar Office Fixer                           |               2 | Sloth             | Fixer, Molar Office                                         | Tremor          |
+|       00 | Cinq Assoc. South Section 4                  |               0 | Pride             | Fixer, Cinq Association                                     | Poise           |
+|      000 | Lobotomy E.G.O::Magic Bullet                 | wydarzenie 9102 | Pride             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.            | Burn            |
+|      000 | Wuthering Heights Chief Butler               |               4 | Pride             | Fixer, Wuthering Heights                                    | Sinking         |
+|       00 | The Ring Pointillist Student                 |               0 | Lust              | The Fingers, Student, School of Pointillism, The Ring       | Bleed           |
+|      000 | W Corp. L3 Cleanup Captain                   |               0 | Pride             | W Corp.                                                     | Charge, Rupture |
+|      000 | The Barber of La Manchaland                  |               5 | Glut.             | Bloodfiend, Third Kindred, La Manchaland                    | Bleed           |
+|      000 | Heishou Pack - Mao Branch                    |               5 | Sloth             | Heishou Pack, Heishou Pack - Mao Branch, H Corp.            | Rupture         |
+|      000 | T Corp. Class 3 VDCU Staff                   |               6 | Pride             | T Corp.                                                     | Tremor          |
+|      000 | LCA Udjat Vanguard Team 3 Leader             |               7 | Pride             | Limbus Company, LCA                                         | Tremor, Sinking |
+|      000 | The House of Spiders: The Middle Nursefather |               7 | Lust              | The Fingers, Great Sister, The House of Spiders, The Middle | Burn, Bleed     |
+|      000 | Wedge Office Rep                             | wydarzenie 9110 | Lust              | Fixer, Wedge Office                                         | Tremor, Poise   |
 
 ## Profile
 
@@ -57,7 +58,7 @@
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Limbus Company, LCB                                       |
+| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -156,7 +157,7 @@ If target’s SP is below 0, deal +10% damage.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Blade Lineage                                             |
+| Tagi                      | Syndicate, Blade Lineage                                  |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -261,7 +262,7 @@ Deal +20% damage to targets below 25% HP.
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | G Corp.                                                   |
+| Tagi                      | G Corp.                                                   |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -366,7 +367,7 @@ Next turn, apply 2 [Haste] to self and allies who are adjacent to this unit on t
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 60%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Seven Association                                         |
+| Tagi                      | Fixer, Seven Association                                  |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230406                                                  |
 
@@ -489,7 +490,7 @@ When attacking a target with a damage type the target is “Weak” or “Fatal�
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Molar Office                                              |
+| Tagi                      | Fixer, Molar Office                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20231004                                                  |
 
@@ -621,7 +622,7 @@ Upon triggering Tremor Burst on an enemy, inflict 30% of Raised Stagger Threshol
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Cinq Association                                          |
+| Tagi                      | Fixer, Cinq Association                                   |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20231221                                                  |
 
@@ -764,7 +765,7 @@ If the said ally is a Cinq Association Fixer, the fastest ally deals +10% Pierce
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | L Corp.                                                   |
+| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20240111                                                  |
 
@@ -909,7 +910,7 @@ If the E.G.O Skill consumes 7+ E.G.O resources, deal additional +5% damage
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Wuthering Heights                                         |
+| Tagi                      | Fixer, Wuthering Heights                                  |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240328                                                  |
 
@@ -1035,7 +1036,7 @@ Clash Power +1 to 1 ally that has the most SP when Clashing against targets that
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | School of Pointillism, The Ring                           |
+| Tagi                      | The Fingers, Student, School of Pointillism, The Ring     |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20240516                                                  |
 
@@ -1193,7 +1194,7 @@ Heal 1 additional SP for every type of negative effect on the target. (max 4. 3 
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | W Corp.                                                   |
+| Tagi                      | W Corp.                                                   |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20240725                                                  |
 
@@ -1338,7 +1339,7 @@ Turn End: Apply 1 [Clash Power Up] next turn to ([Charge]) W Corp. employees, in
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | La Manchaland                                             |
+| Tagi                      | Bloodfiend, Third Kindred, La Manchaland                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20241017                                                  |
 
@@ -1538,7 +1539,7 @@ On Hit, deal +0.5% damage for every [Bleed] on the target (max 10%)
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Heishou Pack - Mao Branch, H Corp.                        |
+| Tagi                      | Heishou Pack, Heishou Pack - Mao Branch, H Corp.          |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20250320                                                  |
 
@@ -1685,7 +1686,7 @@ Gain 1 [Haste] next turn (once per turn)
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | T Corp.                                                   |
+| Tagi                      | T Corp.                                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20250731                                                  |
 
@@ -1852,7 +1853,7 @@ If this unit has [Borrowed Time], its Skills gain Final Power +1
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus Company, LCA                                       |
+| Tagi                      | Limbus Company, LCA                                       |
 | Słowa kluczowe            | Tremor, Sinking                                           |
 | Data aktualizacji         | 20251231                                                  |
 
@@ -2046,19 +2047,19 @@ Combat Start: apply 1 [Protection] next turn to 1 ally with the lowest HP percen
 
 ### 000 The House of Spiders: The Middle Nursefather — Outis
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
-| HP                        | 91 (+3,24 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
-| Poziom obrony             | poziom +5                                                 |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Przełamania (HP)    | 75%                                                       |
-| Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | The House of Spiders, The Middle                          |
-| Słowa kluczowe            | Burn, Bleed                                               |
-| Data aktualizacji         | 20260528                                                  |
+| Parametr                  | Wartość bazowa                                              |
+| ------------------------- | ----------------------------------------------------------- |
+| Rzadkość                  | 000                                                         |
+| Sezon                     | 7                                                           |
+| HP                        | 91 (+3,24 za poziom)                                        |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
+| Poziom obrony             | poziom +5                                                   |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure)   |
+| Progi Przełamania (HP)    | 75%                                                         |
+| Grzech wyróżniony         | Lust                                                        |
+| Tagi                      | The Fingers, Great Sister, The House of Spiders, The Middle |
+| Słowa kluczowe            | Burn, Bleed                                                 |
+| Data aktualizacji         | 20260528                                                    |
 
 #### Umiejętność 1 (×3): Stomping
 
@@ -2612,7 +2613,7 @@ Combat Start: Apply 1 [Damage Up] and 1 [Protection] on allies that equipped Cou
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Wedge Office                                              |
+| Tagi                      | Fixer, Wedge Office                                       |
 | Słowa kluczowe            | Tremor, Poise                                             |
 | Data aktualizacji         | 20261112                                                  |
 

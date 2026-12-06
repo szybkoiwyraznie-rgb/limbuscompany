@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,24 +23,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                                   |           Sezon | Grzech wyróżniony | Słowa kluczowe                  |
-| -------: | ---------------------------------------------------------- | --------------: | ----------------- | ------------------------------- |
-|        0 | Grzesznik LCB                                              |               0 | Żądza             | Krwawienie                      |
-|      000 | Agent porządkowy 3. poziomu W Corp.                        |               0 | Lenistwo          | Ładunek, Rozerwanie             |
-|       00 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi           |               0 | Gniew             | Oddech                          |
-|       00 | Średni Młot N Corp.                                        |               1 | Gniew             | Drżenie, Krwawienie             |
-|      000 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq          |               0 | Pycha             | —                               |
-|      000 | Młodsza Siostra Środkowego Palca                           |               3 | Zazdrość          | Krwawienie                      |
-|       00 | Lobotomy E.G.O:: Latarnia                                  | wydarzenie 9102 | Zazdrość          | Rozerwanie                      |
-|       00 | Zabójca Rodu Ostrza                                        |               3 | Lenistwo          | Oddech                          |
-|      000 | Poborca 3. klasy T Corp.                                   |               0 | Obżar.            | Drżenie                         |
-|      000 | Zarządca La Manchalandu                                    |               5 | Gniew             | Krwawienie                      |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq                     |               — | Obżar.            | Oddech, Oparzenie               |
-|      000 | Lobotomy E.G.O:: W Imię Miłości i Nienawiści               | wydarzenie 9106 | Zazdrość          | Ładunek, Rozerwanie, Zatonięcie |
-|      000 | Wataha Heishou - Gałąź Wei                                 |               6 | Żądza             | Rozerwanie, Zatonięcie          |
-|      000 | Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo |               7 | Żądza             | Oddech, Zatonięcie              |
-|      000 | Haute Couture:: Le Noir Menedżer marki                     |               8 | Pycha             | Ładunek, Drżenie                |
-|      000 | Fikser Biura Klin                                          | wydarzenie 9110 | Lenistwo          | Oddech, Drżenie                 |
+| Rzadkość | Identity                                                   |           Sezon | Grzech wyróżniony | Tagi                                                | Słowa kluczowe                  |
+| -------: | ---------------------------------------------------------- | --------------: | ----------------- | --------------------------------------------------- | ------------------------------- |
+|        0 | Grzesznik LCB                                              |               0 | Żądza             | Limbus Company, LCB                                 | Krwawienie                      |
+|      000 | Agent porządkowy 3. poziomu W Corp.                        |               0 | Lenistwo          | W Corp.                                             | Ładunek, Rozerwanie             |
+|       00 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi           |               0 | Gniew             | Fikserzy, Stowarzyszenie Shi                        | Oddech                          |
+|       00 | Średni Młot N Corp.                                        |               1 | Gniew             | N Corp., Fanatyk N Corp.                            | Drżenie, Krwawienie             |
+|      000 | Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq          |               0 | Pycha             | Fikserzy, Stowarzyszenie Cinq                       | —                               |
+|      000 | Młodsza Siostra Środkowego Palca                           |               3 | Zazdrość          | Palce, Środkowy Palec                               | Krwawienie                      |
+|       00 | Lobotomy E.G.O:: Latarnia                                  | wydarzenie 9102 | Zazdrość          | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.      | Rozerwanie                      |
+|       00 | Zabójca Rodu Ostrza                                        |               3 | Lenistwo          | Syndykat, Ród Ostrza                                | Oddech                          |
+|      000 | Poborca 3. klasy T Corp.                                   |               0 | Obżar.            | T Corp.                                             | Drżenie                         |
+|      000 | Zarządca La Manchalandu                                    |               5 | Gniew             | Krwiopijca, Drugi krewniak, La Manchaland           | Krwawienie                      |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq                     |               — | Obżar.            | Fikserzy, Stowarzyszenie Cinq                       | Oddech, Oparzenie               |
+|      000 | Lobotomy E.G.O:: W Imię Miłości i Nienawiści               | wydarzenie 9106 | Zazdrość          | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.      | Ładunek, Rozerwanie, Zatonięcie |
+|      000 | Wataha Heishou - Gałąź Wei                                 |               6 | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Wei, H Corp. | Rozerwanie, Zatonięcie          |
+|      000 | Pełnomocnik Wskaziciela - Rozkwitłe E.G.O:: Pełnomocnictwo |               7 | Żądza             | Palce, Wskaziciel, Dom Pająków                      | Oddech, Zatonięcie              |
+|      000 | Haute Couture:: Le Noir Menedżer marki                     |               8 | Pycha             | Le Noir, Sisyphe                                    | Ładunek, Drżenie                |
+|      000 | Fikser Biura Klin                                          | wydarzenie 9110 | Lenistwo          | Fikserzy, Biuro Klin                                | Oddech, Drżenie                 |
 
 ## Profile
 
@@ -55,7 +56,7 @@
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -154,7 +155,7 @@ Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | W Corp.                                                               |
+| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -260,7 +261,7 @@ Na początku walki zwiększa w tej turze Licznik Ładunku o (Rezonans Przygnębi
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80% / 60%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Stowarzyszenie Shi                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Shi                                          |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -365,7 +366,7 @@ Zyskuje w następnej turze [Pośpiech] w liczbie (Rezonans Gniewu / 3)
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | N Corp., Fanatyk N Corp.                                              |
+| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Drżenie, Krwawienie                                                   |
 | Data aktualizacji         | 20230504                                                              |
 
@@ -483,7 +484,7 @@ Sojusznik z najniższą Poczytalnością wśród posiadających Fanatyzm zadaje 
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Stowarzyszenie Cinq                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | —                                                                     |
 | Data aktualizacji         | 20230720                                                              |
 
@@ -599,7 +600,7 @@ Jeżeli Szybkość wszystkich sojuszników przewyższa Szybkość wszystkich wro
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Środkowy                                                              |
+| Tagi                      | Palce, Środkowy Palec                                                 |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20231123                                                              |
 
@@ -762,7 +763,7 @@ Moneta 4: [Koniec Ataku] Jeżeli cel ginie, 1 Sojusznik z najniższą Poczytalno
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20240111                                                              |
 
@@ -902,7 +903,7 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Ród Ostrza                                                            |
+| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20240222                                                              |
 
@@ -1038,7 +1039,7 @@ Sojusznik z najmniejszym [Oddech] zyskuje o 1 więcej Mocy [Oddech], gdy sam zys
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | T Corp.                                                               |
+| Tagi                      | T Corp.                                                               |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240627                                                              |
 
@@ -1179,7 +1180,7 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Dr
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | La Manchaland                                                         |
+| Tagi                      | Krwiopijca, Drugi krewniak, La Manchaland                             |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20241212                                                              |
 
@@ -1528,7 +1529,7 @@ Na początku walki 1 Sojusznik z najmniejszym HP zyskuje 1 [Wzrost Obrażeń] za
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Stowarzyszenie Cinq                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Oddech, Oparzenie                                                     |
 | Data aktualizacji         | 20250306                                                              |
 
@@ -1705,7 +1706,7 @@ Zadaje +(Moc [Oparzenie] celu)% obrażeń przy trafieniu krytycznym (maks. 15%)
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 15%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Ładunek, Rozerwanie, Zatonięcie                                       |
 | Data aktualizacji         | 20250717                                                              |
 
@@ -2021,7 +2022,7 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładunek] wśród zyskujących Liczni
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Wataha Heishou - Gałąź Wei, H Corp.                                   |
+| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Wei, H Corp.                   |
 | Słowa kluczowe            | Rozerwanie, Zatonięcie                                                |
 | Data aktualizacji         | 20251120                                                              |
 
@@ -2223,7 +2224,7 @@ Sojusznik z najwyższą Szybkością: przy trafieniu podstawową Umiejętności�
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Wskaziciel, Dom Pająków                                               |
+| Tagi                      | Palce, Wskaziciel, Dom Pająków                                        |
 | Słowa kluczowe            | Oddech, Zatonięcie                                                    |
 | Data aktualizacji         | 20260108                                                              |
 
@@ -2595,7 +2596,7 @@ Na początku walki odzyskuje 15 Poczytalności sojusznika z najniższą Poczytal
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Le Noir, Sisyphe                                                      |
+| Tagi                      | Le Noir, Sisyphe                                                      |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20261001                                                              |
 
@@ -2973,7 +2974,7 @@ Na początku walki za każdego 1 Sojusznika [Tożsamość Ładunku] na polu wszy
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Biuro Klin                                                            |
+| Tagi                      | Fikserzy, Biuro Klin                                                  |
 | Słowa kluczowe            | Oddech, Drżenie                                                       |
 | Data aktualizacji         | 20261112                                                              |
 

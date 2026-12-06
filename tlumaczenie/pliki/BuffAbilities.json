@@ -409,7 +409,7 @@
       "origin": "ai"
     },
     "dataList[id=MRR514].desc": {
-      "pl": "Gdy wzmocnienia wprowadzą nowych wrogów, na początku ich walki nakłada na nich 5 Krwawienia i 3 Licznika Krwawienia. Jeśli wśród sojuszników jest <Krwiożerca>, po spełnieniu powyższego warunku wywołuje Krwawienie wszystkich wrogów i maleje Licznik Krwawienia wszystkich wrogów o 1",
+      "pl": "Gdy wzmocnienia wprowadzą nowych wrogów, na początku ich walki nakłada na nich 5 Krwawienia i 3 Licznika Krwawienia. Jeśli wśród sojuszników jest <Krwiopijca>, po spełnieniu powyższego warunku wywołuje Krwawienie wszystkich wrogów i maleje Licznik Krwawienia wszystkich wrogów o 1",
       "kr_sha256": "7e1135f333bae3adca7c45deec0199e84bdebf4e8f355253c07a7dfbc95c39e9",
       "en_sha256": "d78732c6158416d9bbea63c28c5be30adf4cc1dae29de8727438b40ce72cacd9",
       "origin": "ai"

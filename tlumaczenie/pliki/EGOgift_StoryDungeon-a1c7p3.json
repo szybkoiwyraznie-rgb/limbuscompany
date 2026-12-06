@@ -145,7 +145,7 @@
       "origin": "ai"
     },
     "dataList[id=2054].desc": {
-      "pl": "Na początku 1. tury spotkania Poczytalność Tożsamości na polu maleje o 5, a ta Tożsamość zyskuje 1 [Enhancement] na 3 tury.\nJeżeli Tożsamość jest Krwiożercą, traci 10 Poczytalności; zyskuje 2 [Enhancement] na 3 tury, a przy nakładaniu Mocy [Laceration] i Liczników [Laceration] efektem Umiejętności lub Monety nakłada o 1 więcej",
+      "pl": "Na początku 1. tury spotkania Poczytalność Tożsamości na polu maleje o 5, a ta Tożsamość zyskuje 1 [Enhancement] na 3 tury.\nJeżeli Tożsamość jest Krwiopijcą, traci 10 Poczytalności; zyskuje 2 [Enhancement] na 3 tury, a przy nakładaniu Mocy [Laceration] i Liczników [Laceration] efektem Umiejętności lub Monety nakłada o 1 więcej",
       "kr_sha256": "32879db077ac7b9ad0cae6689fb8cfacd9dec23f78474b2537128e5a7ba402b8",
       "en_sha256": "67c85b3e6e6e3c587f3a483b90820150617f72ba23d5f01abbdd643bb22c8588",
       "origin": "ai"
@@ -157,7 +157,7 @@
       "origin": "ai"
     },
     "dataList[id=2054].simpleDesc[abilityID=205401].simpleDesc": {
-      "pl": "Jeżeli Tożsamość jest Krwiożercą, traci 10 Poczytalności; zyskuje 2 [Enhancement] na 3 tury, a przy nakładaniu Mocy i Liczników [Laceration] efektem Umiejętności lub Monety nakłada o 1 więcej",
+      "pl": "Jeżeli Tożsamość jest Krwiopijcą, traci 10 Poczytalności; zyskuje 2 [Enhancement] na 3 tury, a przy nakładaniu Mocy i Liczników [Laceration] efektem Umiejętności lub Monety nakłada o 1 więcej",
       "kr_sha256": "a0646afc3a30bbc9bcd8b0d5037d4af0cf8d36c3671115b15d923624347b777f",
       "en_sha256": "28ad33e08479f7d8313b1108858849f9c60311a4b31a3b95864151557317b429",
       "origin": "ai"

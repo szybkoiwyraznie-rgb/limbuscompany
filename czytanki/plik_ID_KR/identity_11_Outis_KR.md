@@ -7,6 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,24 +23,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                  |           Sezon | Grzech wyróżniony | Słowa kluczowe |
-| -------: | ------------------------- | --------------: | ----------------- | -------------- |
-|        0 | LCB 수감자                |               0 | 나태              | 파열           |
-|       00 | 검계 살수                 |               0 | 분노              | 호흡           |
-|       00 | G사 부장                  |               1 | 나태              | 침잠           |
-|      000 | 남부 세븐 협회 6과 부장   |               0 | 탐식              | 파열           |
-|      000 | 어금니 사무소 해결사      |               2 | 나태              | 진동           |
-|       00 | 남부 섕크 협회 4과        |               0 | 오만              | 호흡           |
-|      000 | 로보토미 E.G.O:: 마탄     | wydarzenie 9102 | 오만              | 화상           |
-|      000 | 워더링하이츠 치프 버틀러  |               4 | 오만              | 침잠           |
-|       00 | 약지 점묘파 스튜던트      |               0 | 색욕              | 출혈           |
-|      000 | W사 3등급 정리 요원 팀장  |               0 | 오만              | 충전, 파열     |
-|      000 | 라만차랜드 이발사         |               5 | 탐식              | 출혈           |
-|      000 | 흑수 - 묘                 |               5 | 나태              | 파열           |
-|      000 | T사 3등급 강력징수직 직원 |               6 | 오만              | 진동           |
-|      000 | LCA 우제트 선봉 3팀 팀장  |               7 | 오만              | 진동, 침잠     |
-|      000 | 거미집 중지 아비          |               7 | 색욕              | 화상, 출혈     |
-|      000 | 쐐기 사무소 대표          | wydarzenie 9110 | 색욕              | 진동, 호흡     |
+| Rzadkość | Identity                  |           Sezon | Grzech wyróżniony | Tagi                               | Słowa kluczowe |
+| -------: | ------------------------- | --------------: | ----------------- | ---------------------------------- | -------------- |
+|        0 | LCB 수감자                |               0 | 나태              | 림버스 컴퍼니, LCB                 | 파열           |
+|       00 | 검계 살수                 |               0 | 분노              | 조직, 검계                         | 호흡           |
+|       00 | G사 부장                  |               1 | 나태              | G사                                | 침잠           |
+|      000 | 남부 세븐 협회 6과 부장   |               0 | 탐식              | 해결사, 세븐 협회                  | 파열           |
+|      000 | 어금니 사무소 해결사      |               2 | 나태              | 해결사, 어금니 사무소              | 진동           |
+|       00 | 남부 섕크 협회 4과        |               0 | 오만              | 해결사, 섕크 협회                  | 호흡           |
+|      000 | 로보토미 E.G.O:: 마탄     | wydarzenie 9102 | 오만              | 로보토미 본사, E.G.O 장비, L Corp. | 화상           |
+|      000 | 워더링하이츠 치프 버틀러  |               4 | 오만              | 해결사, 워더링하이츠               | 침잠           |
+|       00 | 약지 점묘파 스튜던트      |               0 | 색욕              | 손가락, 스튜던트, 점묘파, 약지     | 출혈           |
+|      000 | W사 3등급 정리 요원 팀장  |               0 | 오만              | W사                                | 충전, 파열     |
+|      000 | 라만차랜드 이발사         |               5 | 탐식              | 혈귀, 제3권속, 라만차랜드          | 출혈           |
+|      000 | 흑수 - 묘                 |               5 | 나태              | 흑수, 흑수 - 묘, H사               | 파열           |
+|      000 | T사 3등급 강력징수직 직원 |               6 | 오만              | T사                                | 진동           |
+|      000 | LCA 우제트 선봉 3팀 팀장  |               7 | 오만              | 림버스 컴퍼니, LCA                 | 진동, 침잠     |
+|      000 | 거미집 중지 아비          |               7 | 색욕              | 손가락, 큰 누님, 거미집, 중지      | 화상, 출혈     |
+|      000 | 쐐기 사무소 대표          | wydarzenie 9110 | 색욕              | 해결사, 쐐기 사무소                | 진동, 호흡     |
 
 ## Profile
 
@@ -55,7 +56,7 @@
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | 림버스 컴퍼니, LCB                               |
+| Tagi                      | 림버스 컴퍼니, LCB                               |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -154,7 +155,7 @@ Moneta 1: [적중시] 파열 횟수 1 증가
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 분노                                             |
-| Przynależność             | 검계                                             |
+| Tagi                      | 조직, 검계                                       |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -259,7 +260,7 @@ Moneta 2: [크리티컬 적중 시] 피해량의 20%만큼 첫번째 흐트러�
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 65% / 35%                                        |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | G사                                              |
+| Tagi                      | G사                                              |
 | Słowa kluczowe            | 침잠                                             |
 | Data aktualizacji         | 20230227                                         |
 
@@ -364,7 +365,7 @@ Moneta 1: [앞면 적중시] 침잠 4 부여
 | Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 60%                                              |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | 세븐 협회                                        |
+| Tagi                      | 해결사, 세븐 협회                                |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20230406                                         |
 
@@ -487,7 +488,7 @@ Moneta 3: [적중시] 다음 턴에 약점 분석 부여
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | 어금니 사무소                                    |
+| Tagi                      | 해결사, 어금니 사무소                            |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20231004                                         |
 
@@ -619,7 +620,7 @@ Moneta 4: [적중시] 진동 폭발. 대상의 진동 횟수 1 감소
 | Odporności                | 참격 ×2 (취약), 관통 ×0,5 (견딤), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | 섕크 협회                                        |
+| Tagi                      | 해결사, 섕크 협회                                |
 | Słowa kluczowe            | 호흡                                             |
 | Data aktualizacji         | 20231221                                         |
 
@@ -762,7 +763,7 @@ Moneta 1: [크리티컬 적중 시] 크리티컬 피해량 +70%
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | L Corp.                                          |
+| Tagi                      | 로보토미 본사, E.G.O 장비, L Corp.               |
 | Słowa kluczowe            | 화상                                             |
 | Data aktualizacji         | 20240111                                         |
 
@@ -907,7 +908,7 @@ E.G.O 자원을 7개 이상 소모하는 E.G.O 스킬이면, 추가로 피해량
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | 워더링하이츠                                     |
+| Tagi                      | 해결사, 워더링하이츠                             |
 | Słowa kluczowe            | 침잠                                             |
 | Data aktualizacji         | 20240328                                         |
 
@@ -1033,7 +1034,7 @@ Moneta 4: [적중시] 대상에게 [저택의 메아리]가 있으면, 대상의
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | 점묘파, 약지                                     |
+| Tagi                      | 손가락, 스튜던트, 점묘파, 약지                   |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20240516                                         |
 
@@ -1191,7 +1192,7 @@ Moneta 2: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | W사                                              |
+| Tagi                      | W사                                              |
 | Słowa kluczowe            | 충전, 파열                                       |
 | Data aktualizacji         | 20240725                                         |
 
@@ -1336,7 +1337,7 @@ Moneta 4: [적중시] (5 - [충전])만큼 자신의 [충전] 횟수 증가 (최
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
 | Grzech wyróżniony         | 탐식                                             |
-| Przynależność             | 라만차랜드                                       |
+| Tagi                      | 혈귀, 제3권속, 라만차랜드                        |
 | Słowa kluczowe            | 출혈                                             |
 | Data aktualizacji         | 20241017                                         |
 
@@ -1536,7 +1537,7 @@ Moneta 1: [적중시] [출혈] 횟수 1 부여
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 나태                                             |
-| Przynależność             | 흑수 - 묘, H사                                   |
+| Tagi                      | 흑수, 흑수 - 묘, H사                             |
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20250320                                         |
 
@@ -1683,7 +1684,7 @@ Moneta 1: [적중시] [파열] 횟수 1 증가
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | T사                                              |
+| Tagi                      | T사                                              |
 | Słowa kluczowe            | 진동                                             |
 | Data aktualizacji         | 20250731                                         |
 
@@ -1850,7 +1851,7 @@ Moneta 1: [파괴 불가 코인]
 | Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 50%                                              |
 | Grzech wyróżniony         | 오만                                             |
-| Przynależność             | 림버스 컴퍼니, LCA                               |
+| Tagi                      | 림버스 컴퍼니, LCA                               |
 | Słowa kluczowe            | 진동, 침잠                                       |
 | Data aktualizacji         | 20251231                                         |
 
@@ -2054,7 +2055,7 @@ Moneta 3: [적중시] 정신력이 있는 대상이면, [진동 폭발]. [진동
 | Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
 | Progi Przełamania (HP)    | 75%                                              |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | 거미집, 중지                                     |
+| Tagi                      | 손가락, 큰 누님, 거미집, 중지                    |
 | Słowa kluczowe            | 화상, 출혈                                       |
 | Data aktualizacji         | 20260528                                         |
 
@@ -2610,7 +2611,7 @@ Moneta 2: [적중시] 흐트러짐 회복 10
 | Odporności                | 참격 ×1 (보통), 관통 ×0,5 (견딤), 타격 ×2 (취약) |
 | Progi Przełamania (HP)    | 55%                                              |
 | Grzech wyróżniony         | 색욕                                             |
-| Przynależność             | 쐐기 사무소                                      |
+| Tagi                      | 해결사, 쐐기 사무소                              |
 | Słowa kluczowe            | 진동, 호흡                                       |
 | Data aktualizacji         | 20261112                                         |
 

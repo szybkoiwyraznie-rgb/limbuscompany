@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,25 +23,26 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                  |           Sezon | Grzech wyróżniony | Słowa kluczowe                  |
-| -------: | ----------------------------------------- | --------------: | ----------------- | ------------------------------- |
-|        0 | Grzesznik LCB                             |               0 | Zazdrość          | Drżenie                         |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Shi    |               0 | Żądza             | Oddech                          |
-|      000 | Zespół Królików 4. Stada R Corp.          |               0 | Gniew             | Ładunek, Krwawienie, Rozerwanie |
-|       00 | Mały Młot N Corp.                         |               1 | Gniew             | Krwawienie                      |
-|      000 | Lobotomy E.G.O:: Ślepy Deszcz             |               2 | Zazdrość          | Zatonięcie, Rozerwanie          |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Seven  |               0 | Obżar.            | Rozerwanie                      |
-|      000 | Harpunnik Pequoda                         |               3 | Zazdrość          | Oddech, Krwawienie              |
-|      000 | Południowa Sekcja 3 Stowarzyszenia Öufi   |               — | Zazdrość          | Drżenie                         |
-|       00 | Fikser Biura MultiCrack                   |               4 | Zazdrość          | Ładunek                         |
-|      000 | Wild Hunt                                 |               4 | Zazdrość          | Zatonięcie                      |
-|      000 | Fikser Biura Kropka                       | wydarzenie 9105 | Przygnębienie     | Oddech                          |
-|      000 | Wakashu Klanu Kurokumo                    |               5 | Gniew             | Krwawienie                      |
-|      000 | Agent porządkowy 4. poziomu W Corp. - CCA |               6 | Obżar.            | Ładunek, Rozerwanie             |
-|      000 | Wataha Heishou - Przodownik Gałęzi You    |               6 | Gniew             | Rozerwanie, Oparzenie           |
-|      000 | Starszy Brat Środkowego Palca             |               7 | Zazdrość          | Krwawienie, Oparzenie           |
-|      000 | Dom Pająków: Uczeń z Kciuka               |               7 | Gniew             | Drżenie, Oparzenie              |
-|      000 | Haute Couture:: Król Szycia Le Rouge      |               8 | Żądza             | Krwawienie, Ładunek             |
+| Rzadkość | Identity                                  |           Sezon | Grzech wyróżniony | Tagi                                                                 | Słowa kluczowe                  |
+| -------: | ----------------------------------------- | --------------: | ----------------- | -------------------------------------------------------------------- | ------------------------------- |
+|        0 | Grzesznik LCB                             |               0 | Zazdrość          | Limbus Company, LCB                                                  | Drżenie                         |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Shi    |               0 | Żądza             | Fikserzy, Stowarzyszenie Shi                                         | Oddech                          |
+|      000 | Zespół Królików 4. Stada R Corp.          |               0 | Gniew             | R Corp.                                                              | Ładunek, Krwawienie, Rozerwanie |
+|       00 | Mały Młot N Corp.                         |               1 | Gniew             | N Corp., Fanatyk N Corp.                                             | Krwawienie                      |
+|      000 | Lobotomy E.G.O:: Ślepy Deszcz             |               2 | Zazdrość          | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                             | Zatonięcie, Rozerwanie          |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Seven  |               0 | Obżar.            | Fikserzy, Stowarzyszenie Seven                                       | Rozerwanie                      |
+|      000 | Harpunnik Pequoda                         |               3 | Zazdrość          | Pequod                                                               | Oddech, Krwawienie              |
+|      000 | Południowa Sekcja 3 Stowarzyszenia Öufi   |               — | Zazdrość          | Fikserzy, Stowarzyszenie Öufi                                        | Drżenie                         |
+|       00 | Fikser Biura MultiCrack                   |               4 | Zazdrość          | Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack                    | Ładunek                         |
+|      000 | Wild Hunt                                 |               4 | Zazdrość          | Wild Hunt, Wuthering Heights                                         | Zatonięcie                      |
+|      000 | Fikser Biura Kropka                       | wydarzenie 9105 | Przygnębienie     | Fikserzy, Biuro Kropka                                               | Oddech                          |
+|      000 | Wakashu Klanu Kurokumo                    |               5 | Gniew             | Syndykat, Klan Kurokumo                                              | Krwawienie                      |
+|      000 | Agent porządkowy 4. poziomu W Corp. - CCA |               6 | Obżar.            | W Corp.                                                              | Ładunek, Rozerwanie             |
+|      000 | Wataha Heishou - Przodownik Gałęzi You    |               6 | Gniew             | Wataha Heishou, Przodownik Watahy Heishou, H Corp., Wataha Heishou - | Rozerwanie, Oparzenie           |
+|          |                                           |                 |                   |   Gałąź You                                                          |                                 |
+|      000 | Starszy Brat Środkowego Palca             |               7 | Zazdrość          | Palce, Środkowy Palec                                                | Krwawienie, Oparzenie           |
+|      000 | Dom Pająków: Uczeń z Kciuka               |               7 | Gniew             | Palce, Kciuk, Dom Pająków                                            | Drżenie, Oparzenie              |
+|      000 | Haute Couture:: Król Szycia Le Rouge      |               8 | Żądza             | Le Rouge, Sisyphe                                                    | Krwawienie, Ładunek             |
 
 ## Profile
 
@@ -56,7 +58,7 @@
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -150,7 +152,7 @@ Jeżeli cel ma wyższe Maks. HP niż ta jednostka, zadaje +10% obrażeń
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80% / 60%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Stowarzyszenie Shi                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Shi                                          |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -257,7 +259,7 @@ Gdy w tej turze otrzyma obrażenia od ataku, zadaje +10% obrażeń.
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | R Corp.                                                               |
+| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Krwawienie, Rozerwanie                                       |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -382,7 +384,7 @@ Zawsze aktywne: na początku etapu, zyskuje +3 Amunicji.
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | N Corp., Fanatyk N Corp.                                              |
+| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230323                                                              |
 
@@ -493,7 +495,7 @@ jeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyk
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Sojusz Wyzwolenia Techniki                                            |
+| Tagi                      | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                              |
 | Słowa kluczowe            | Zatonięcie, Rozerwanie                                                |
 | Data aktualizacji         | 20230608                                                              |
 
@@ -622,7 +624,7 @@ Przy trafieniu zyskuje 1 Wzrostu Obrażeń Uderzenia w następnej turze (maks. 3
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Stowarzyszenie Seven                                                  |
+| Tagi                      | Fikserzy, Stowarzyszenie Seven                                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230907                                                              |
 
@@ -754,7 +756,7 @@ Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nak
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Załoga Pequoda                                                        |
+| Tagi                      | Pequod                                                                |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20231207                                                              |
 
@@ -902,7 +904,7 @@ Zadaje więcej obrażeń w zależności od brakującego HP.
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Stowarzyszenie Öufi                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Öufi                                         |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240321                                                              |
 
@@ -1024,7 +1026,7 @@ Gdy przekształca [Drżenie] w [Drżenie - Rozpad] efektami własnych Umiejętno
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Biuro MultiCrack                                                      |
+| Tagi                      | Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack                     |
 | Słowa kluczowe            | Ładunek                                                               |
 | Data aktualizacji         | 20240808                                                              |
 
@@ -1161,7 +1163,7 @@ Licznik [Ładunek] Sojusznika przydzielonego na 1. pozycji +5
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 20%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Wild Hunt, Wuthering Heights                                          |
+| Tagi                      | Wild Hunt, Wuthering Heights                                          |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240822                                                              |
 
@@ -1459,7 +1461,7 @@ Dla celów bez Poczytalności ten sojusznik nakłada o 1 więcej Mocy i Licznika
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Biuro Kropka                                                          |
+| Tagi                      | Fikserzy, Biuro Kropka                                                |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20250109                                                              |
 
@@ -1716,7 +1718,7 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Klan Kurokumo                                                         |
+| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20250206                                                              |
 
@@ -1930,7 +1932,7 @@ Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest pon
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | W Corp.                                                               |
+| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20251023                                                              |
 
@@ -2083,19 +2085,19 @@ Moneta 1: [Moneta Niezniszczalna]
 
 ### 000 Wataha Heishou - Przodownik Gałęzi You — Heathcliff
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
-| HP                        | 92 (+2,51 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
-| Poziom obrony             | poziom −1                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 70%                                                                   |
-| Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | H Corp., Wataha Heishou - Gałąź You                                   |
-| Słowa kluczowe            | Rozerwanie, Oparzenie                                                 |
-| Data aktualizacji         | 20251120                                                              |
+| Parametr                  | Wartość bazowa                                                                 |
+| ------------------------- | ------------------------------------------------------------------------------ |
+| Rzadkość                  | 000                                                                            |
+| Sezon                     | 6                                                                              |
+| HP                        | 92 (+2,51 za poziom)                                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                          |
+| Poziom obrony             | poziom −1                                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza)          |
+| Progi Przełamania (HP)    | 70%                                                                            |
+| Grzech wyróżniony         | Gniew                                                                          |
+| Tagi                      | Wataha Heishou, Przodownik Watahy Heishou, H Corp., Wataha Heishou - Gałąź You |
+| Słowa kluczowe            | Rozerwanie, Oparzenie                                                          |
+| Data aktualizacji         | 20251120                                                                       |
 
 #### Umiejętność 1 (×3): Wydziobię
 
@@ -2345,7 +2347,7 @@ Na koniec tury, jeżeli Sojusznik z najniższym procentem obecnego HP ma mniej n
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Środkowy                                                              |
+| Tagi                      | Palce, Środkowy Palec                                                 |
 | Słowa kluczowe            | Krwawienie, Oparzenie                                                 |
 | Data aktualizacji         | 20260430                                                              |
 
@@ -2615,7 +2617,7 @@ Gdy Tożsamość sojusznika frakcji Środkowego ginie podczas walki, wszystkie T
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Kciuk, Dom Pająków                                                    |
+| Tagi                      | Palce, Kciuk, Dom Pająków                                             |
 | Słowa kluczowe            | Drżenie, Oparzenie                                                    |
 | Data aktualizacji         | 20260625                                                              |
 
@@ -2893,7 +2895,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wygrywa starcie podstawową Umiejętn
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Le Rouge, Sisyphe                                                     |
+| Tagi                      | Le Rouge, Sisyphe                                                     |
 | Słowa kluczowe            | Krwawienie, Ładunek                                                   |
 | Data aktualizacji         | 20261029                                                              |
 

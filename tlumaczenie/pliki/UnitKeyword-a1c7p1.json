@@ -7,13 +7,13 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_BLOODFIEND].content": {
-      "pl": "Krwiożerca",
+      "pl": "Krwiopijca",
       "kr_sha256": "7983603bf6eb46b6231f871978bd9204ec568cb0b75ec0725fd565a67919cb5f",
       "en_sha256": "4887e2b67064bcb6c64deeb7ff8412e386128f0f7ea73c315b096ab541524b67",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_DEPENDENT].content": {
-      "pl": "Pokrewny",
+      "pl": "Krewniak",
       "kr_sha256": "e6d44463bc4b761ae721697744606b160970b24fd689b78edc33ea0ca6faac4e",
       "en_sha256": "213c649df845274f0590aae4a97f84eb72a8935662c6fb10c7a63bda2e69549f",
       "origin": "ai"
@@ -31,7 +31,7 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_THIRD_DEPENDENT].content": {
-      "pl": "Trzeci Pokrewny",
+      "pl": "Trzeci krewniak",
       "kr_sha256": "2c4ac8119028f3e878fc8b9a611addfcc1af624560b8158e36d57ac0a7fe6dc8",
       "en_sha256": "66261a68708f25ec057ffc1e505cc1e27b4cd460765de17b318dd16ec302b2cf",
       "origin": "ai"

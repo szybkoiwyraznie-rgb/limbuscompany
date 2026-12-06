@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,25 +23,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                       |           Sezon | Grzech wyróżniony | Słowa kluczowe               |
-| -------: | ---------------------------------------------- | --------------: | ----------------- | ---------------------------- |
-|        0 | Grzesznik LCB                                  |               0 | Przygnębienie     | Rozerwanie                   |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu         |               0 | Gniew             | Oparzenie                    |
-|      000 | Zastępca kierownika pierwszej klasy G Corp.    |               1 | Obżar.            | Rozerwanie                   |
-|       00 | Pomoc kuchenna R.P.M.                          |               1 | Żądza             | Krwawienie                   |
-|       00 | Fikser Warsztatu Różany Klucz                  |               2 | Obżar.            | Ładunek, Drżenie, Rozerwanie |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        |               0 | Lenistwo          | —                            |
-|      000 | Zastępca kapitana Piratów Dwóch Haków          |               3 | Żądza             | Oddech, Krwawienie           |
-|       00 | Wicedowódca Klanu Kurokumo                     |               3 | Żądza             | Krwawienie                   |
-|      000 | Dziedzic Rodu Edgarów                          |               4 | Przygnębienie     | Zatonięcie                   |
-|      000 | Proboszcz La Manchalandu                       |               5 | Przygnębienie     | Krwawienie, Rozerwanie       |
-|      000 | Ocalały z Biura Ognista Pięść                  |               5 | Żądza             | Oparzenie                    |
-|      000 | Wataha Heishou - Gałąź Si                      |               6 | Pycha             | Rozerwanie, Oddech           |
-|      000 | Capitano Nocnych Szydeł                        | wydarzenie 9107 | Lenistwo          | Drżenie, Krwawienie          |
-|      000 | Lobotomy E.G.O:: Lamp                          |               7 | Przygnębienie     | Zatonięcie, Oparzenie        |
-|      000 | LCE E.G.O:: AEDD                               |               7 | Zazdrość          | Ładunek, Rozerwanie          |
-|      000 | Szef Biura Jutrzenka                           | wydarzenie 9109 | Gniew             | Oparzenie, Drżenie           |
-|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek |               8 | Obżar.            | Krwawienie, Ładunek          |
+| Rzadkość | Identity                                       |           Sezon | Grzech wyróżniony | Tagi                                               | Słowa kluczowe               |
+| -------: | ---------------------------------------------- | --------------: | ----------------- | -------------------------------------------------- | ---------------------------- |
+|        0 | Grzesznik LCB                                  |               0 | Przygnębienie     | Limbus Company, LCB                                | Rozerwanie                   |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu         |               0 | Gniew             | Fikserzy, Stowarzyszenie Liu                       | Oparzenie                    |
+|      000 | Zastępca kierownika pierwszej klasy G Corp.    |               1 | Obżar.            | G Corp.                                            | Rozerwanie                   |
+|       00 | Pomoc kuchenna R.P.M.                          |               1 | Żądza             | Syndykat, Zaułki, R.P.M.                           | Krwawienie                   |
+|       00 | Fikser Warsztatu Różany Klucz                  |               2 | Obżar.            | Fikserzy, Warsztat Różany Klucz                    | Ładunek, Drżenie, Rozerwanie |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        |               0 | Lenistwo          | Fikserzy, Stowarzyszenie Zwei                      | —                            |
+|      000 | Zastępca kapitana Piratów Dwóch Haków          |               3 | Żądza             | Syndykat, Piraci Dwóch Haków                       | Oddech, Krwawienie           |
+|       00 | Wicedowódca Klanu Kurokumo                     |               3 | Żądza             | Syndykat, Klan Kurokumo                            | Krwawienie                   |
+|      000 | Dziedzic Rodu Edgarów                          |               4 | Przygnębienie     | Ród Edgarów                                        | Zatonięcie                   |
+|      000 | Proboszcz La Manchalandu                       |               5 | Przygnębienie     | Krwiopijca, Trzeci krewniak, La Manchaland         | Krwawienie, Rozerwanie       |
+|      000 | Ocalały z Biura Ognista Pięść                  |               5 | Żądza             | Fikserzy, Biuro Ognista Pięść                      | Oparzenie                    |
+|      000 | Wataha Heishou - Gałąź Si                      |               6 | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp. | Rozerwanie, Oddech           |
+|      000 | Capitano Nocnych Szydeł                        | wydarzenie 9107 | Lenistwo          | Syndykat, Nocne szydło                             | Drżenie, Krwawienie          |
+|      000 | Lobotomy E.G.O:: Lamp                          |               7 | Przygnębienie     | Sprzęt E.G.O, Limbus Company, LCE                  | Zatonięcie, Oparzenie        |
+|      000 | LCE E.G.O:: AEDD                               |               7 | Zazdrość          | Sprzęt E.G.O, Limbus Company, LCE                  | Ładunek, Rozerwanie          |
+|      000 | Szef Biura Jutrzenka                           | wydarzenie 9109 | Gniew             | Fikserzy, Biuro Jutrzenka                          | Oparzenie, Drżenie           |
+|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek |               8 | Obżar.            | Le Rouge, Sisyphe                                  | Krwawienie, Ładunek          |
 
 ## Profile
 
@@ -56,7 +57,7 @@
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -157,7 +158,7 @@ Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Stowarzyszenie Liu                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -276,7 +277,7 @@ Monety od 3. włącznie nakładają 1 Oparzenia przy trafieniu
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | G Corp.                                                               |
+| Tagi                      | G Corp.                                                               |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -388,7 +389,7 @@ Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | R.P.M.                                                                |
+| Tagi                      | Syndykat, Zaułki, R.P.M.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230420                                                              |
 
@@ -499,7 +500,7 @@ Zwiększa leczenie pasywki „Improwizacja w kuchni” Szef Kuchni Ryōshū R.B.
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Warsztat Różany Klucz                                                 |
+| Tagi                      | Fikserzy, Warsztat Różany Klucz                                       |
 | Słowa kluczowe            | Ładunek, Drżenie, Rozerwanie                                          |
 | Data aktualizacji         | 20230608                                                              |
 
@@ -618,7 +619,7 @@ Nakłada +1 Rozerwania na cele posiadające [Drżenie]
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Stowarzyszenie Zwei                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | —                                                                     |
 | Data aktualizacji         | 20230810                                                              |
 
@@ -745,7 +746,7 @@ Jeżeli 1 Sojusznik z najwyższym Maks. HP jest celem 2 lub więcej ataków, zys
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Piraci Dwóch Haków                                                    |
+| Tagi                      | Syndykat, Piraci Dwóch Haków                                          |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20231116                                                              |
 
@@ -888,7 +889,7 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Klan Kurokumo                                                         |
+| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20240222                                                              |
 
@@ -1021,7 +1022,7 @@ Gdy 1 Sojusznik z najniższą Szybkością trafi wroga z 7+ [Krwawienie], nakła
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Ród Edgarów                                                           |
+| Tagi                      | Ród Edgarów                                                           |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240404                                                              |
 
@@ -1161,7 +1162,7 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością traci 5 Poczytalno
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 80%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | La Manchaland                                                         |
+| Tagi                      | Krwiopijca, Trzeci krewniak, La Manchaland                            |
 | Słowa kluczowe            | Krwawienie, Rozerwanie                                                |
 | Data aktualizacji         | 20241031                                                              |
 
@@ -1363,7 +1364,7 @@ W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje 
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 0%                                                              |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Biuro Ognista Pięść                                                   |
+| Tagi                      | Fikserzy, Biuro Ognista Pięść                                         |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20250306                                                              |
 
@@ -1478,7 +1479,7 @@ Rozpoczyna spotkania ze 100 [Paliwo Dystryktu 12]
 *od ulepszenia 2; rezonans 3× Gniew*
 
 Zadaje +0.2% obrażeń za każde [Paliwo Dystryktu 12] i [Przegrzane Paliwo] zużyte w tym spotkaniu (maks. 40%)  
-- Jeżeli główny cel jest \<Krwiożercą>, \<Wornikiem Krwi> albo ma 30+ (suma [Oparzenie] i Licznika [Oparzenie]), zadaje zamiast tego +0.3% obrażeń (maks. 60%)  
+- Jeżeli główny cel jest \<Krwiopijcą>, \<Wornikiem Krwi> albo ma 30+ (suma [Oparzenie] i Licznika [Oparzenie]), zadaje zamiast tego +0.3% obrażeń (maks. 60%)  
   
 Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo pokonuje wrogów posiadających [Oparzenie], zwiększa Licznik [Oparzenie] o 2 u 2 losowych wrogów bez [Oparzenie] albo z najniższym Licznikiem [Oparzenie] (1 raz na turę)  
 - W walkach skupionych Party nakłada na Party
@@ -1528,7 +1529,7 @@ Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo poko
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Wataha Heishou - Gałąź Si, H Corp.                                    |
+| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp.                    |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20250515                                                              |
 
@@ -1685,7 +1686,7 @@ Jeżeli ginie w tym spotkaniu: każdej tury na początku walki nakłada 2 [Oddec
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Nocne szydło                                                          |
+| Tagi                      | Syndykat, Nocne szydło                                                |
 | Słowa kluczowe            | Drżenie, Krwawienie                                                   |
 | Data aktualizacji         | 20251106                                                              |
 
@@ -1923,7 +1924,7 @@ Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) 
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Limbus Company, LCE                                                   |
+| Tagi                      | Sprzęt E.G.O, Limbus Company, LCE                                     |
 | Słowa kluczowe            | Zatonięcie, Oparzenie                                                 |
 | Data aktualizacji         | 20260205                                                              |
 
@@ -2173,7 +2174,7 @@ Na koniec tury stosuje poniższe efekty na sojusznika z najwcześniejszą kolejn
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Limbus Company, LCE                                                   |
+| Tagi                      | Sprzęt E.G.O, Limbus Company, LCE                                     |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20260319                                                              |
 
@@ -2460,7 +2461,7 @@ Na koniec tury 3 sojuszników z najwcześniejszą kolejnością Przydziału każ
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Biuro Jutrzenka                                                       |
+| Tagi                      | Fikserzy, Biuro Jutrzenka                                             |
 | Słowa kluczowe            | Oparzenie, Drżenie                                                    |
 | Data aktualizacji         | 20260709                                                              |
 
@@ -2805,7 +2806,7 @@ Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodat
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Le Rouge, Sisyphe                                                     |
+| Tagi                      | Le Rouge, Sisyphe                                                     |
 | Słowa kluczowe            | Krwawienie, Ładunek                                                   |
 | Data aktualizacji         | 20261126                                                              |
 

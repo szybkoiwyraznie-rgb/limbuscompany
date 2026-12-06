@@ -79,7 +79,7 @@
       "origin": "ai"
     },
     "dataList[id=19440].desc": {
-      "pl": "Podstawowe Umiejętności wszystkich sojuszników Krwiożerców zyskują Moc Monet +1\n\nW potyczkach, w których wrogowie mają posiłki: gdy pojawi się nowy wróg, nakłada na niego na początku walki <style=\"upgradeHighlight\">5</style> [Laceration] i 3 Licznika [Laceration].\n\nJeżeli wśród sojuszników jest <Krwiożerca>: gdy pojawia się nowy wróg, wywołuje [Laceration] na wszystkich wrogach raz i zmniejsza Licznik [Laceration] wszystkich wrogów o 1",
+      "pl": "Podstawowe Umiejętności wszystkich sojuszników Krwiopijców zyskują Moc Monet +1\n\nW potyczkach, w których wrogowie mają posiłki: gdy pojawi się nowy wróg, nakłada na niego na początku walki <style=\"upgradeHighlight\">5</style> [Laceration] i 3 Licznika [Laceration].\n\nJeżeli wśród sojuszników jest <Krwiopijca>: gdy pojawia się nowy wróg, wywołuje [Laceration] na wszystkich wrogach raz i zmniejsza Licznik [Laceration] wszystkich wrogów o 1",
       "kr_sha256": "101a88083878957ced5c970710368dad303db83f8f13bd8aa7ae73c643122cf0",
       "en_sha256": "49c02bc882f256825f990107c5c0526608b61e584d03abddb9eb07ce01069600",
       "origin": "ai"
@@ -391,7 +391,7 @@
       "origin": "ai"
     },
     "dataList[id=9440].desc": {
-      "pl": "Podstawowe Umiejętności wszystkich sojuszników Krwiożerców zyskują Moc Monet +1\n\nW potyczkach, w których wrogowie mają posiłki: gdy pojawi się nowy wróg, nakłada na niego na początku walki 3 [Laceration] i 3 Licznika [Laceration].\n\nJeżeli wśród sojuszników jest <Krwiożerca>: gdy pojawia się nowy wróg, wywołuje [Laceration] na wszystkich wrogach raz i zmniejsza Licznik [Laceration] wszystkich wrogów o 1",
+      "pl": "Podstawowe Umiejętności wszystkich sojuszników Krwiopijców zyskują Moc Monet +1\n\nW potyczkach, w których wrogowie mają posiłki: gdy pojawi się nowy wróg, nakłada na niego na początku walki 3 [Laceration] i 3 Licznika [Laceration].\n\nJeżeli wśród sojuszników jest <Krwiopijca>: gdy pojawia się nowy wróg, wywołuje [Laceration] na wszystkich wrogach raz i zmniejsza Licznik [Laceration] wszystkich wrogów o 1",
       "kr_sha256": "d6a33a8d566ffbadcf8f537fd6587e3f1592abe7a93b5dac60fd1ff930dc7a08",
       "en_sha256": "f6e2760bde60750839761354526be5de28b5c93dfb20309a564f537a2e94f490",
       "origin": "ai"

@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -23,24 +24,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                  |           Sezon | Grzech wyróżniony | Słowa kluczowe |
-| -------: | ----------------------------------------- | --------------: | ----------------- | -------------- |
-|        0 | LCB Sinner                                |               0 | Pride             | —              |
-|       00 | W Corp. L2 Cleanup Agent                  |               0 | Envy              | Charge         |
-|       00 | Lobotomy Corp. Remnant                    |               1 | Lust              | Rupture, Poise |
-|      000 | The One Who Grips                         |               1 | Lust              | Bleed          |
-|       00 | Zwei Assoc. South Section 4               |               0 | Envy              | —              |
-|      000 | Seven Assoc. South Section 4              |               0 | Glut.             | Rupture        |
-|      000 | Lobotomy E.G.O::Regret                    | wydarzenie 9101 | Wrath             | Tremor         |
-|      000 | Blade Lineage Salsu                       |               3 | Pride             | Poise, Bleed   |
-|       00 | Wuthering Heights Butler                  |               4 | Pride             | Sinking        |
-|      000 | MultiCrack Office Rep                     |               4 | Gloom             | Charge         |
-|      000 | LCE E.G.O:: Ardor Blossom Star            |               5 | Wrath             | Burn           |
-|      000 | Heishou Pack - Mao Branch Adept           |               6 | Glut.             | Rupture        |
-|      000 | Shi Assoc. East Section 3                 |               0 | Wrath             | Bleed, Poise   |
-|      000 | The Index Proselyte: 【Paper Slip】       |               7 | Sloth             | Poise, Sinking |
-|      000 | The House of Spiders: The Ring Apprentice |               7 | Glut.             | Bleed, Charge  |
-|      000 | Dawn Office Fixer                         | wydarzenie 9109 | Pride             | Burn, Tremor   |
+| Rzadkość | Identity                                  |           Sezon | Grzech wyróżniony | Tagi                                                                 | Słowa kluczowe |
+| -------: | ----------------------------------------- | --------------: | ----------------- | -------------------------------------------------------------------- | -------------- |
+|        0 | LCB Sinner                                |               0 | Pride             | Limbus Company, LCB                                                  | —              |
+|       00 | W Corp. L2 Cleanup Agent                  |               0 | Envy              | W Corp.                                                              | Charge         |
+|       00 | Lobotomy Corp. Remnant                    |               1 | Lust              | Fixer, Lobotomy Corp. Branch, L Corp.                                | Rupture, Poise |
+|      000 | The One Who Grips                         |               1 | Lust              | N Corp., N Corp. Fanatic                                             | Bleed          |
+|       00 | Zwei Assoc. South Section 4               |               0 | Envy              | Fixer, Zwei Association                                              | —              |
+|      000 | Seven Assoc. South Section 4              |               0 | Glut.             | Fixer, Seven Association                                             | Rupture        |
+|      000 | Lobotomy E.G.O::Regret                    | wydarzenie 9101 | Wrath             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.                     | Tremor         |
+|      000 | Blade Lineage Salsu                       |               3 | Pride             | Syndicate, Blade Lineage                                             | Poise, Bleed   |
+|       00 | Wuthering Heights Butler                  |               4 | Pride             | Fixer, Wuthering Heights                                             | Sinking        |
+|      000 | MultiCrack Office Rep                     |               4 | Gloom             | Fixer, Mechanical Amalgam, MultiCrack Office                         | Charge         |
+|      000 | LCE E.G.O:: Ardor Blossom Star            |               5 | Wrath             | E.G.O Gear, Limbus Company, LCE                                      | Burn           |
+|      000 | Heishou Pack - Mao Branch Adept           |               6 | Glut.             | Heishou Pack, Heishou Pack Adept, Heishou Pack - Mao Branch, H Corp. | Rupture        |
+|      000 | Shi Assoc. East Section 3                 |               0 | Wrath             | Fixer, Shi Association                                               | Bleed, Poise   |
+|      000 | The Index Proselyte: 【Paper Slip】       |               7 | Sloth             | The Fingers, The Index                                               | Poise, Sinking |
+|      000 | The House of Spiders: The Ring Apprentice |               7 | Glut.             | Mechanical Amalgam, The Fingers, School of Corporism, The Ring, The  | Bleed, Charge  |
+|          |                                           |                 |                   |   House of Spiders                                                   |                |
+|      000 | Dawn Office Fixer                         | wydarzenie 9109 | Pride             | Fixer, Dawn Office                                                   | Burn, Tremor   |
 
 ## Profile
 
@@ -56,7 +58,7 @@
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 60% / 30% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus Company, LCB                                       |
+| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -149,7 +151,7 @@ Deal +10% damage to targets that have negative status effects
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | W Corp.                                                   |
+| Tagi                      | W Corp.                                                   |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -261,7 +263,7 @@ A random ally gains +1 [Charge] Count at Attack End
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | L Corp.                                                   |
+| Tagi                      | Fixer, Lobotomy Corp. Branch, L Corp.                     |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -368,7 +370,7 @@ At the next Turn Start, at 4+ [Poise] Count, gain 2 [Haste]
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | N Corp., N Corp. Fanatic                                  |
+| Tagi                      | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230323                                                  |
 
@@ -498,7 +500,7 @@ If the ally is an "N Corp. Fanatic", also apply 2 [Fanatic]
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Zwei Association                                          |
+| Tagi                      | Fixer, Zwei Association                                   |
 | Słowa kluczowe            | —                                                         |
 | Data aktualizacji         | 20230810                                                  |
 
@@ -628,7 +630,7 @@ If the ally has less than 50% HP, apply an additional 2 [Defense Level Up]
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Seven Association                                         |
+| Tagi                      | Fixer, Seven Association                                  |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230907                                                  |
 
@@ -752,7 +754,7 @@ If the ally is a Seven Association Fixer, deal additional damage (+0.5% for ever
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | L Corp.                                                   |
+| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20231026                                                  |
 
@@ -902,7 +904,7 @@ In a Clash, if the target of the ally with the slowest Speed has 3+ types of neg
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Blade Lineage                                             |
+| Tagi                      | Syndicate, Blade Lineage                                  |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20240222                                                  |
 
@@ -1038,7 +1040,7 @@ When the ally with the earliest Deployment order hits Critically using a Slash S
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Wuthering Heights                                         |
+| Tagi                      | Fixer, Wuthering Heights                                  |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240404                                                  |
 
@@ -1162,7 +1164,7 @@ When 1 ally that has the lowest SP hits an enemy that has 5+ [Sinking], the ally
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | MultiCrack Office                                         |
+| Tagi                      | Fixer, Mechanical Amalgam, MultiCrack Office              |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20240808                                                  |
 
@@ -1300,7 +1302,7 @@ When 1 ally that has the lowest [Charge] Count kills an enemy, the ally gains +3
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Limbus Company, LCE                                       |
+| Tagi                      | E.G.O Gear, Limbus Company, LCE                           |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20250123                                                  |
 
@@ -1503,19 +1505,19 @@ When 1 ally that has the lowest SP inflicts [Burn] with a Base Skill's On Hit ef
 
 ### 000 Heishou Pack - Mao Branch Adept — Faust
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
-| HP                        | 76 (+3,19 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                     |
-| Poziom obrony             | poziom +3                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 50%                                                       |
-| Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Heishou Pack - Mao Branch, H Corp.                        |
-| Słowa kluczowe            | Rupture                                                   |
-| Data aktualizacji         | 20250522                                                  |
+| Parametr                  | Wartość bazowa                                                       |
+| ------------------------- | -------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                  |
+| Sezon                     | 6                                                                    |
+| HP                        | 76 (+3,19 za poziom)                                                 |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                                |
+| Poziom obrony             | poziom +3                                                            |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)            |
+| Progi Przełamania (HP)    | 50%                                                                  |
+| Grzech wyróżniony         | Glut.                                                                |
+| Tagi                      | Heishou Pack, Heishou Pack Adept, Heishou Pack - Mao Branch, H Corp. |
+| Słowa kluczowe            | Rupture                                                              |
+| Data aktualizacji         | 20250522                                                             |
 
 #### Umiejętność 1 (×3): Blinkstep
 
@@ -1773,7 +1775,7 @@ When 1 ally with the fastest Speed inflicts [Rupture] damage, gain 1 [Offense Le
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 50% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | Shi Association                                           |
+| Tagi                      | Fixer, Shi Association                                    |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20251009                                                  |
 
@@ -2015,7 +2017,7 @@ Turn End: Apply 1 [Pierce DMG Up] next turn to the ally who inflicted the most [
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | The Index                                                 |
+| Tagi                      | The Fingers, The Index                                    |
 | Słowa kluczowe            | Poise, Sinking                                            |
 | Data aktualizacji         | 20251231                                                  |
 
@@ -2216,19 +2218,19 @@ Combat Start: If this unit's leftmost Skill on the Dashboard and other allies ta
 
 ### 000 The House of Spiders: The Ring Apprentice — Faust
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
-| HP                        | 92 (+3,19 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                     |
-| Poziom obrony             | poziom +2                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 50% / 30%                                                 |
-| Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | School of Corporism, The Ring, The House of Spiders       |
-| Słowa kluczowe            | Bleed, Charge                                             |
-| Data aktualizacji         | 20260402                                                  |
+| Parametr                  | Wartość bazowa                                                                       |
+| ------------------------- | ------------------------------------------------------------------------------------ |
+| Rzadkość                  | 000                                                                                  |
+| Sezon                     | 7                                                                                    |
+| HP                        | 92 (+3,19 za poziom)                                                                 |
+| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                                                |
+| Poziom obrony             | poziom +2                                                                            |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)                            |
+| Progi Przełamania (HP)    | 50% / 30%                                                                            |
+| Grzech wyróżniony         | Glut.                                                                                |
+| Tagi                      | Mechanical Amalgam, The Fingers, School of Corporism, The Ring, The House of Spiders |
+| Słowa kluczowe            | Bleed, Charge                                                                        |
+| Data aktualizacji         | 20260402                                                                             |
 
 #### Umiejętność 1 (×3): Butcher - Ribs
 
@@ -2616,7 +2618,7 @@ When hit, allies that equipped Defense Skill on their Slots this turn inflict 4 
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 55% / 25%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Dawn Office                                               |
+| Tagi                      | Fixer, Dawn Office                                        |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20260709                                                  |
 

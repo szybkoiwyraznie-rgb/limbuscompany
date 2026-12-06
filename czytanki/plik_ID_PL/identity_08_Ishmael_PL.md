@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,24 +23,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               |           Sezon | Grzech wyróżniony | Słowa kluczowe                |
-| -------: | -------------------------------------- | --------------: | ----------------- | ----------------------------- |
-|        0 | Grzesznik LCB                          |               0 | Gniew             | Drżenie                       |
-|      000 | Zespół Reniferów 4. Stada R Corp.      |               0 | Przygnębienie     | Ładunek, Zatonięcie           |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Shi |               0 | Zazdrość          | Oddech                        |
-|       00 | Zastępca kierownika LCCB               |               1 | Obżar.            | Drżenie, Rozerwanie           |
-|       00 | Lobotomy E.G.O:: Chlupot               |               2 | Obżar.            | Drżenie, Rozerwanie           |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Liu |               0 | Żądza             | Oparzenie                     |
-|      000 | Fikser Stoczni Trzonowiec              |               2 | Lenistwo          | Zatonięcie, Drżenie           |
-|      000 | Kapitan Pequoda                        |               3 | Pycha             | Krwawienie, Oparzenie, Oddech |
-|       00 | Butler Rodu Edgarów                    |               4 | Pycha             | Oddech, Zatonięcie            |
-|      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei |               0 | Pycha             | Drżenie                       |
-|      000 | Wicedowódca Klanu Kurokumo             |               5 | Zazdrość          | Krwawienie                    |
-|      000 | Kandydat na głowę rodu                 |               6 | Przygnębienie     | Rozerwanie, Oddech            |
-|      000 | Szef Biura Jeonga                      | wydarzenie 9107 | Gniew             | Drżenie, Zatonięcie           |
-|      000 | Dom Pająków: Uczeń ze Środkowego Palca |               7 | Żądza             | Krwawienie, Oparzenie         |
-|      000 | Zespół Dedukcji Terenowej LCD          |               7 | Gniew             | Krwawienie, Oddech            |
-|      000 | Haute Couture:: Boutique du Rouge      |               8 | Gniew             | Krwawienie, Ładunek           |
+| Rzadkość | Identity                               |           Sezon | Grzech wyróżniony | Tagi                                                | Słowa kluczowe                |
+| -------: | -------------------------------------- | --------------: | ----------------- | --------------------------------------------------- | ----------------------------- |
+|        0 | Grzesznik LCB                          |               0 | Gniew             | Limbus Company, LCB                                 | Drżenie                       |
+|      000 | Zespół Reniferów 4. Stada R Corp.      |               0 | Przygnębienie     | R Corp.                                             | Ładunek, Zatonięcie           |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Shi |               0 | Zazdrość          | Fikserzy, Stowarzyszenie Shi                        | Oddech                        |
+|       00 | Zastępca kierownika LCCB               |               1 | Obżar.            | Limbus Company, LCC                                 | Drżenie, Rozerwanie           |
+|       00 | Lobotomy E.G.O:: Chlupot               |               2 | Obżar.            | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki            | Drżenie, Rozerwanie           |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Liu |               0 | Żądza             | Fikserzy, Stowarzyszenie Liu                        | Oparzenie                     |
+|      000 | Fikser Stoczni Trzonowiec              |               2 | Lenistwo          | Fikserzy, Biuro Trzonowiec                          | Zatonięcie, Drżenie           |
+|      000 | Kapitan Pequoda                        |               3 | Pycha             | Pequod                                              | Krwawienie, Oparzenie, Oddech |
+|       00 | Butler Rodu Edgarów                    |               4 | Pycha             | Fikserzy, Ród Edgarów                               | Oddech, Zatonięcie            |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei |               0 | Pycha             | Fikserzy, Stowarzyszenie Zwei                       | Drżenie                       |
+|      000 | Wicedowódca Klanu Kurokumo             |               5 | Zazdrość          | Syndykat, Klan Kurokumo                             | Krwawienie                    |
+|      000 | Kandydat na głowę rodu                 |               6 | Przygnębienie     | Kandydat na głowę rodu, Ród Jia, H Corp.            | Rozerwanie, Oddech            |
+|      000 | Szef Biura Jeonga                      | wydarzenie 9107 | Gniew             | Fikserzy, Biuro Jeonga, Biuro Współpracujące - Öufi | Drżenie, Zatonięcie           |
+|      000 | Dom Pająków: Uczeń ze Środkowego Palca |               7 | Żądza             | Palce, Środkowy Palec, Dom Pająków                  | Krwawienie, Oparzenie         |
+|      000 | Zespół Dedukcji Terenowej LCD          |               7 | Gniew             | Syndykat, Limbus Company, LCD, Ród Ostrza           | Krwawienie, Oddech            |
+|      000 | Haute Couture:: Boutique du Rouge      |               8 | Gniew             | Le Rouge, Sisyphe                                   | Krwawienie, Ładunek           |
 
 ## Profile
 
@@ -55,7 +56,7 @@
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -152,7 +153,7 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | R Corp.                                                               |
+| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Zatonięcie                                                   |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -291,7 +292,7 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 80% / 60%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Stowarzyszenie Shi                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Shi                                          |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -403,7 +404,7 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Limbus Company, LCC                                                   |
+| Tagi                      | Limbus Company, LCC                                                   |
 | Słowa kluczowe            | Drżenie, Rozerwanie                                                   |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -525,7 +526,7 @@ Po wygranej w starciu każde trafienie nakłada 1 Drżenia
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Sojusz Wyzwolenia Techniki                                            |
+| Tagi                      | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                              |
 | Słowa kluczowe            | Drżenie, Rozerwanie                                                   |
 | Data aktualizacji         | 20230615                                                              |
 
@@ -644,7 +645,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Drżenia], nakłada
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Stowarzyszenie Liu                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230706                                                              |
 
@@ -764,7 +765,7 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Oparzenia celu (maks. 30%)
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Biuro Trzonowiec                                                      |
+| Tagi                      | Fikserzy, Biuro Trzonowiec                                            |
 | Słowa kluczowe            | Zatonięcie, Drżenie                                                   |
 | Data aktualizacji         | 20230727                                                              |
 
@@ -891,7 +892,7 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Załoga Pequoda                                                        |
+| Tagi                      | Pequod                                                                |
 | Słowa kluczowe            | Krwawienie, Oparzenie, Oddech                                         |
 | Data aktualizacji         | 20240208                                                              |
 
@@ -1055,7 +1056,7 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Ród Edgarów                                                           |
+| Tagi                      | Fikserzy, Ród Edgarów                                                 |
 | Słowa kluczowe            | Oddech, Zatonięcie                                                    |
 | Data aktualizacji         | 20240418                                                              |
 
@@ -1192,7 +1193,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55%                                                                   |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Stowarzyszenie Zwei                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20241003                                                              |
 
@@ -1367,7 +1368,7 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Klan Kurokumo                                                         |
+| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20250206                                                              |
 
@@ -1540,7 +1541,7 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Ród Jia, H Corp.                                                      |
+| Tagi                      | Kandydat na głowę rodu, Ród Jia, H Corp.                              |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20250605                                                              |
 
@@ -1759,7 +1760,7 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Biuro Jeonga, Biuro Współpracujące - Öufi                             |
+| Tagi                      | Fikserzy, Biuro Jeonga, Biuro Współpracujące - Öufi                   |
 | Słowa kluczowe            | Drżenie, Zatonięcie                                                   |
 | Data aktualizacji         | 20251106                                                              |
 
@@ -1992,7 +1993,7 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Środkowy, Dom Pająków                                                 |
+| Tagi                      | Palce, Środkowy Palec, Dom Pająków                                    |
 | Słowa kluczowe            | Krwawienie, Oparzenie                                                 |
 | Data aktualizacji         | 20260122                                                              |
 
@@ -2187,7 +2188,7 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Limbus Company, LCD, Ród Ostrza                                       |
+| Tagi                      | Syndykat, Limbus Company, LCD, Ród Ostrza                             |
 | Słowa kluczowe            | Krwawienie, Oddech                                                    |
 | Data aktualizacji         | 20260611                                                              |
 
@@ -2523,7 +2524,7 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Le Rouge, Sisyphe                                                     |
+| Tagi                      | Le Rouge, Sisyphe                                                     |
 | Słowa kluczowe            | Krwawienie, Ładunek                                                   |
 | Data aktualizacji         | 20260917                                                              |
 

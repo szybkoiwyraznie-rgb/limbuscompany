@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -21,25 +22,26 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                      |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
-| -------: | --------------------------------------------- | --------------: | ----------------- | ---------------------- |
-|        0 | Grzesznik LCB                                 |               0 | Pycha             | Zatonięcie, Rozerwanie |
-|       00 | Wakashu Klanu Kurokumo                        |               0 | Żądza             | Krwawienie             |
-|      000 | Szef gangu Tingtang                           |               1 | Zazdrość          | Krwawienie             |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Liu        |               0 | Przygnębienie     | Oparzenie              |
-|      000 | Pracownik ekscyzji 3. klasy K Corp.           |               2 | Obżar.            | Rozerwanie             |
-|       00 | Agent porządkowy 2. poziomu W Corp.           |               0 | Pycha             | Rozerwanie, Ładunek    |
-|       00 | Fikser Biura Hak                              | wydarzenie 9101 | Żądza             | Krwawienie             |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      |               0 | Lenistwo          | Zatonięcie             |
-|      000 | Jurodiwy z Dystryktu 20                       |               4 | Przygnębienie     | Drżenie                |
-|       00 | Fikser Biura Łowców Kłów                      |               5 | Obżar.            | Rozerwanie             |
-|      000 | Szef Biura Kropka                             | wydarzenie 9105 | Lenistwo          | Oddech                 |
-|      000 | Zespół Reniferów 4. Stada R Corp.             |               0 | Obżar.            | Ładunek, Zatonięcie    |
-|      000 | Władca Hongyuan                               |               6 | Przygnębienie     | Rozerwanie, Oddech     |
-|      000 | Dom Pająków: Piastun z Serdecznego Palca      |               7 | Pycha             | Krwawienie, Ładunek    |
-|      000 | Łowca zbiegów S Corp.                         |               7 | Obżar.            | Krwawienie, Oddech     |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        |               0 | Przygnębienie     | Oddech, Oparzenie      |
-|      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro |               8 | Przygnębienie     | Ładunek, Drżenie       |
+| Rzadkość | Identity                                      |           Sezon | Grzech wyróżniony | Tagi                                                                   | Słowa kluczowe         |
+| -------: | --------------------------------------------- | --------------: | ----------------- | ---------------------------------------------------------------------- | ---------------------- |
+|        0 | Grzesznik LCB                                 |               0 | Pycha             | Limbus Company, LCB                                                    | Zatonięcie, Rozerwanie |
+|       00 | Wakashu Klanu Kurokumo                        |               0 | Żądza             | Syndykat, Klan Kurokumo                                                | Krwawienie             |
+|      000 | Szef gangu Tingtang                           |               1 | Zazdrość          | Syndykat, Zaułki, Gang Tingtang                                        | Krwawienie             |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Liu        |               0 | Przygnębienie     | Fikserzy, Stowarzyszenie Liu                                           | Oparzenie              |
+|      000 | Pracownik ekscyzji 3. klasy K Corp.           |               2 | Obżar.            | K Corp.                                                                | Rozerwanie             |
+|       00 | Agent porządkowy 2. poziomu W Corp.           |               0 | Pycha             | W Corp.                                                                | Rozerwanie, Ładunek    |
+|       00 | Fikser Biura Hak                              | wydarzenie 9101 | Żądza             | Fikserzy, Zaułki, Biuro Hak                                            | Krwawienie             |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      |               0 | Lenistwo          | Fikserzy, Stowarzyszenie Dieci                                         | Zatonięcie             |
+|      000 | Jurodiwy z Dystryktu 20                       |               4 | Przygnębienie     | Syndykat, Jurodiwi                                                     | Drżenie                |
+|       00 | Fikser Biura Łowców Kłów                      |               5 | Obżar.            | Fikserzy, Biuro Łowców Kłów                                            | Rozerwanie             |
+|      000 | Szef Biura Kropka                             | wydarzenie 9105 | Lenistwo          | Fikserzy, Biuro Kropka                                                 | Oddech                 |
+|      000 | Zespół Reniferów 4. Stada R Corp.             |               0 | Obżar.            | R Corp.                                                                | Ładunek, Zatonięcie    |
+|      000 | Władca Hongyuan                               |               6 | Przygnębienie     | H Corp., Ród Jia                                                       | Rozerwanie, Oddech     |
+|      000 | Dom Pająków: Piastun z Serdecznego Palca      |               7 | Pycha             | Mechaniczny Amalgamat, Palce, Maestro, Korporyzm, Serdeczny Palec, Dom | Krwawienie, Ładunek    |
+|          |                                               |                 |                   |   Pająków                                                              |                        |
+|      000 | Łowca zbiegów S Corp.                         |               7 | Obżar.            | Fikserzy, S Corp.                                                      | Krwawienie, Oddech     |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        |               0 | Przygnębienie     | Fikserzy, Stowarzyszenie Cinq                                          | Oddech, Oparzenie      |
+|      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro |               8 | Przygnębienie     | Le Noir, Sisyphe                                                       | Ładunek, Drżenie       |
 
 ## Profile
 
@@ -55,7 +57,7 @@
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Zatonięcie, Rozerwanie                                                |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -159,7 +161,7 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczyt
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Klan Kurokumo                                                         |
+| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -265,7 +267,7 @@ Ostatnia moneta ostatniej Umiejętności w łańcuchu łączonej Winy nakłada 3
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Gang Tingtang                                                         |
+| Tagi                      | Syndykat, Zaułki, Gang Tingtang                                       |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -380,7 +382,7 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Stowarzyszenie Liu                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230406                                                              |
 
@@ -486,7 +488,7 @@ Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej 
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | K Corp.                                                               |
+| Tagi                      | K Corp.                                                               |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230629                                                              |
 
@@ -606,7 +608,7 @@ Na początku walki daje 2 Ampułki K Corp. 1 Sojusznikowi z najniższym procente
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | W Corp.                                                               |
+| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Rozerwanie, Ładunek                                                   |
 | Data aktualizacji         | 20230824                                                              |
 
@@ -734,7 +736,7 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Biuro Haka                                                            |
+| Tagi                      | Fikserzy, Zaułki, Biuro Hak                                           |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20231026                                                              |
 
@@ -859,7 +861,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Stowarzyszenie Dieci                                                  |
+| Tagi                      | Fikserzy, Stowarzyszenie Dieci                                        |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240125                                                              |
 
@@ -986,7 +988,7 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Przełamuje albo pokonuje cel na 
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Jurodiwi                                                              |
+| Tagi                      | Syndykat, Jurodiwi                                                    |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240613                                                              |
 
@@ -1120,7 +1122,7 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Drżenia] efektami
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Biuro Łowców Kłów                                                     |
+| Tagi                      | Fikserzy, Biuro Łowców Kłów                                           |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20241017                                                              |
 
@@ -1160,7 +1162,7 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Spadek Leczenia HP]
 
 *Od ulepszenia 4:* Jeżeli cel ma 6+ [Rozerwanie], Moc Monet +1  
 [Przy Użyciu] Jeżeli cel ma 15+ [Rozerwanie] Mocy i 3+ Licznika [Rozerwanie], ta Umiejętność nie nakłada [Rozerwanie] ani Licznika [Rozerwanie]; zamiast tego zyskuje Moc Monet +1  
-- Jeżeli cel jest \<Krwiożercą> albo \<Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1  
+- Jeżeli cel jest \<Krwiopijcą> albo \<Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1  
 [Wygrane Starcie] Zwiększa Licznik [Rozerwanie] celu o 1  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
 Moneta 1: [Trafienie Awersem] Zwiększa Licznik [Rozerwanie] celu o 1  
@@ -1181,7 +1183,7 @@ Moneta 2: [Trafienie Awersem] Nakłada 2 [Rozerwanie]
 
 *Od ulepszenia 4:* Jeżeli cel ma 6+ [Rozerwanie], Moc Monet +1  
 [Przy Użyciu] Jeżeli cel ma 15+ [Rozerwanie] Mocy i 3+ Licznika [Rozerwanie], ta Umiejętność nie nakłada [Rozerwanie] ani Licznika [Rozerwanie]; zamiast tego zyskuje Moc Monet +1  
-- Jeżeli cel jest \<Krwiożercą> albo \<Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1  
+- Jeżeli cel jest \<Krwiopijcą> albo \<Bukłakiem Krwi>, zyskuje dodatkowo Moc Monet +1  
 [Wygrane Starcie] Zwiększa Licznik [Rozerwanie] celu o 2  
 Moneta 1: [Trafienie Awersem] Nakłada 1 [Rozerwanie]  
 Moneta 2: [Trafienie Awersem] Nakłada 2 [Rozerwanie]  
@@ -1200,14 +1202,14 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel ma 15+ [Rozerwanie] albo mniej niż 30% H
 
 *od ulepszenia 2; posiadane 4× Obżar.*
 
-Jeżeli cel jest \<Krwiożercą> albo \<Bukłakiem Krwi>, zadaje +10% obrażeń  
+Jeżeli cel jest \<Krwiopijcą> albo \<Bukłakiem Krwi>, zadaje +10% obrażeń  
 Przy użyciu Umiejętności, jeżeli ma [Krwawienie], przy trafieniu nakłada 3 [Rozerwanie] (1 raz na turę)
 
 #### Pasywka bojowa: Jak wesoło polować
 
 *od ulepszenia 4; posiadane 4× Obżar.*
 
-Jeżeli cel jest \<Krwiożercą> albo \<Bukłakiem Krwi> albo ma 10+ [Rozerwanie], zadaje +10% obrażeń  
+Jeżeli cel jest \<Krwiopijcą> albo \<Bukłakiem Krwi> albo ma 10+ [Rozerwanie], zadaje +10% obrażeń  
 Przy użyciu Umiejętności, jeżeli ma [Krwawienie], przy trafieniu nakłada 3 [Rozerwanie] (2 razy na turę)
 
 #### Pasywka wsparcia: Podręcznik łowów na Krwiopijców - tamowanie
@@ -1256,7 +1258,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozerwanie], nakłada
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Biuro Kropka                                                          |
+| Tagi                      | Fikserzy, Biuro Kropka                                                |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20250109                                                              |
 
@@ -1552,7 +1554,7 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | R Corp.                                                               |
+| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Zatonięcie                                                   |
 | Data aktualizacji         | 20250430                                                              |
 
@@ -1732,7 +1734,7 @@ Gdy 1 Sojusznik z najwyższym [Ładunek] użyje podstawowej Umiejętności ataku
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | H Corp., Ród Jia                                                      |
+| Tagi                      | H Corp., Ród Jia                                                      |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20250814                                                              |
 
@@ -1996,19 +1998,19 @@ Tożsamość z najniższym procentem obecnego HP zadaje +(rodzaje Obrzędów Śm
 
 ### 000 Dom Pająków: Piastun z Serdecznego Palca — Hong Lu
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
-| HP                        | 66 (+3,03 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                 |
-| Poziom obrony             | poziom +2                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 50%                                                                   |
-| Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Korporyzm, Serdeczny, Dom Pająków                                     |
-| Słowa kluczowe            | Krwawienie, Ładunek                                                   |
-| Data aktualizacji         | 20260402                                                              |
+| Parametr                  | Wartość bazowa                                                                 |
+| ------------------------- | ------------------------------------------------------------------------------ |
+| Rzadkość                  | 000                                                                            |
+| Sezon                     | 7                                                                              |
+| HP                        | 66 (+3,03 za poziom)                                                           |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                          |
+| Poziom obrony             | poziom +2                                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza)          |
+| Progi Przełamania (HP)    | 50%                                                                            |
+| Grzech wyróżniony         | Pycha                                                                          |
+| Tagi                      | Mechaniczny Amalgamat, Palce, Maestro, Korporyzm, Serdeczny Palec, Dom Pająków |
+| Słowa kluczowe            | Krwawienie, Ładunek                                                            |
+| Data aktualizacji         | 20260402                                                                       |
 
 #### Umiejętność 1 (×3): Rozbiór
 
@@ -2431,7 +2433,7 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | S Corp.                                                               |
+| Tagi                      | Fikserzy, S Corp.                                                     |
 | Słowa kluczowe            | Krwawienie, Oddech                                                    |
 | Data aktualizacji         | 20260611                                                              |
 
@@ -2628,7 +2630,7 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Stowarzyszenie Cinq                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Oddech, Oparzenie                                                     |
 | Data aktualizacji         | 20260820                                                              |
 
@@ -2845,7 +2847,7 @@ Gdy Sojusznik z najwyższą Szybkością wygrywa starcie z wrogiem mającym [Opa
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 45%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Le Noir, Sisyphe                                                      |
+| Tagi                      | Le Noir, Sisyphe                                                      |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20261029                                                              |
 

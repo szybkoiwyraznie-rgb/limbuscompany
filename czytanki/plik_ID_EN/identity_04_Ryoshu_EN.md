@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,24 +23,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
-| -------: | --------------------------------------- | --------------: | ----------------- | ---------------------- |
-|        0 | LCB Sinner                              |               0 | Glut.             | Poise                  |
-|       00 | Seven Assoc. South Section 6            |               0 | Sloth             | Rupture                |
-|      000 | Kurokumo Clan Wakashu                   |               0 | Glut.             | Bleed                  |
-|      000 | R.B. Chef de Cuisine                    |               1 | Lust              | Bleed                  |
-|      000 | W Corp. L3 Cleanup Agent                |               0 | Pride             | Charge                 |
-|       00 | LCCB Assistant Manager                  |               3 | Lust              | Poise, Tremor, Rupture |
-|       00 | Liu Assoc. South Section 4              |               0 | Glut.             | Burn                   |
-|      000 | Edgar Family Chief Butler               |               4 | Pride             | Poise                  |
-|       00 | District 20 Yurodivy                    |               4 | Lust              | Tremor                 |
-|      000 | Lobotomy E.G.O:: Red Eyes & Penitence   | wydarzenie 9104 | Gloom             | Charge, Bleed          |
-|      000 | Heishou Pack - Mao Branch               |               5 | Lust              | Rupture                |
-|      000 | N Corp. E.G.O:: Contempt, Awe           |               6 | Envy              | Bleed, Tremor          |
-|      000 | Drifting Blade of Hongyuan              |               6 | Gloom             | Poise, Rupture         |
-|      000 | Lobotomy E.G.O:: Faint Aroma & Solitude | wydarzenie 9108 | Sloth             | Sinking, Tremor        |
-|      000 | Blade of the House of Spiders           |               7 | Glut.             | Burn, Bleed, Poise     |
-|      000 | Haute Couture:: Le Noir Footwear Hall   |               8 | Sloth             | Charge, Tremor         |
+| Rzadkość | Identity                                |           Sezon | Grzech wyróżniony | Tagi                                                     | Słowa kluczowe         |
+| -------: | --------------------------------------- | --------------: | ----------------- | -------------------------------------------------------- | ---------------------- |
+|        0 | LCB Sinner                              |               0 | Glut.             | Limbus Company, LCB                                      | Poise                  |
+|       00 | Seven Assoc. South Section 6            |               0 | Sloth             | Fixer, Seven Association                                 | Rupture                |
+|      000 | Kurokumo Clan Wakashu                   |               0 | Glut.             | Syndicate, Kurokumo Clan                                 | Bleed                  |
+|      000 | R.B. Chef de Cuisine                    |               1 | Lust              | Syndicate, The Backstreets, R.B.                         | Bleed                  |
+|      000 | W Corp. L3 Cleanup Agent                |               0 | Pride             | W Corp.                                                  | Charge                 |
+|       00 | LCCB Assistant Manager                  |               3 | Lust              | Limbus Company, LCC                                      | Poise, Tremor, Rupture |
+|       00 | Liu Assoc. South Section 4              |               0 | Glut.             | Fixer, Liu Association                                   | Burn                   |
+|      000 | Edgar Family Chief Butler               |               4 | Pride             | Fixer, Edgar Family                                      | Poise                  |
+|       00 | District 20 Yurodivy                    |               4 | Lust              | Syndicate, Yurodiviye                                    | Tremor                 |
+|      000 | Lobotomy E.G.O:: Red Eyes & Penitence   | wydarzenie 9104 | Gloom             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.         | Charge, Bleed          |
+|      000 | Heishou Pack - Mao Branch               |               5 | Lust              | Heishou Pack, Heishou Pack - Mao Branch, H Corp.         | Rupture                |
+|      000 | N Corp. E.G.O:: Contempt, Awe           |               6 | Envy              | E.G.O Gear, N Corp.                                      | Bleed, Tremor          |
+|      000 | Drifting Blade of Hongyuan              |               6 | Gloom             | H Corp.                                                  | Poise, Rupture         |
+|      000 | Lobotomy E.G.O:: Faint Aroma & Solitude | wydarzenie 9108 | Sloth             | E.G.O Gear, Lobotomy Corp. Headquarters, L Corp.         | Sinking, Tremor        |
+|      000 | Blade of the House of Spiders           |               7 | Glut.             | The Fingers, Dihui Star, The Pinky, The House of Spiders | Burn, Bleed, Poise     |
+|      000 | Haute Couture:: Le Noir Footwear Hall   |               8 | Sloth             | Le Noir, Sisyphe                                         | Charge, Tremor         |
 
 ## Profile
 
@@ -55,7 +56,7 @@
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Limbus Company, LCB                                       |
+| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -152,7 +153,7 @@ Deal and take +25% damage.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Seven Association                                         |
+| Tagi                      | Fixer, Seven Association                                  |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -251,7 +252,7 @@ Deal +10% Slash damage this turn.
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Kurokumo Clan                                             |
+| Tagi                      | Syndicate, Kurokumo Clan                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -361,7 +362,7 @@ Deal +10% damage to targets that have [Bleed]
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | R.B.                                                      |
+| Tagi                      | Syndicate, The Backstreets, R.B.                          |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230420                                                  |
 
@@ -473,7 +474,7 @@ When an enemy is defeated, the ally with the least HP heals 15 HP. (Once per tur
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | W Corp.                                                   |
+| Tagi                      | W Corp.                                                   |
 | Słowa kluczowe            | Charge                                                    |
 | Data aktualizacji         | 20230824                                                  |
 
@@ -618,7 +619,7 @@ When an ally with the lowest Max HP defeats an enemy, they gain +3 Charge Count 
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Limbus Company, LCC                                       |
+| Tagi                      | Limbus Company, LCC                                       |
 | Słowa kluczowe            | Poise, Tremor, Rupture                                    |
 | Data aktualizacji         | 20231116                                                  |
 
@@ -766,7 +767,7 @@ If 1 ally with the least Ammo uses up their last Ammo with a Coin, deal 50% of t
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Liu Association                                           |
+| Tagi                      | Fixer, Liu Association                                    |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20240307                                                  |
 
@@ -902,7 +903,7 @@ When 1 ally with the slowest Speed defeats an enemy that has [Burn], inflict 3 [
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Edgar Family                                              |
+| Tagi                      | Fixer, Edgar Family                                       |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20240418                                                  |
 
@@ -1051,7 +1052,7 @@ When the ally that was deployed last wins a Clash, gain +1 [Poise] Count (3 time
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Yurodiviye                                                |
+| Tagi                      | Syndicate, Yurodiviye                                     |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20240613                                                  |
 
@@ -1181,7 +1182,7 @@ Moneta 3: [On Hit] Trigger [Tremor Burst]; then, reduce target's [Tremor] Count 
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | L Corp.                                                   |
+| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
 | Słowa kluczowe            | Charge, Bleed                                             |
 | Data aktualizacji         | 20240905                                                  |
 
@@ -1407,7 +1408,7 @@ Combat Start:
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Heishou Pack - Mao Branch, H Corp.                        |
+| Tagi                      | Heishou Pack, Heishou Pack - Mao Branch, H Corp.          |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20250320                                                  |
 
@@ -1569,7 +1570,7 @@ Turn End: 1 ally with the fastest Speed gains 2 [Haste] next turn
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | N Corp.                                                   |
+| Tagi                      | E.G.O Gear, N Corp.                                       |
 | Słowa kluczowe            | Bleed, Tremor                                             |
 | Data aktualizacji         | 20250911                                                  |
 
@@ -1890,7 +1891,7 @@ If the ally with the earliest Deployment order is hit by an enemy, inflict 1 [Tr
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 30%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | H Corp.                                                   |
+| Tagi                      | H Corp.                                                   |
 | Słowa kluczowe            | Poise, Rupture                                            |
 | Data aktualizacji         | 20251204                                                  |
 
@@ -2071,7 +2072,7 @@ Combat Start: The ally with the earliest Deployment order gains 1 Shield for eve
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | L Corp.                                                   |
+| Tagi                      | E.G.O Gear, Lobotomy Corp. Headquarters, L Corp.          |
 | Słowa kluczowe            | Sinking, Tremor                                           |
 | Data aktualizacji         | 20260305                                                  |
 
@@ -2291,7 +2292,7 @@ When the ally with the fastest Speed hits an enemy using a Skill that inflicts [
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 40%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | The Pinky, The House of Spiders                           |
+| Tagi                      | The Fingers, Dihui Star, The Pinky, The House of Spiders  |
 | Słowa kluczowe            | Burn, Bleed, Poise                                        |
 | Data aktualizacji         | 20260514                                                  |
 
@@ -2694,7 +2695,7 @@ When the ally with the earliest Deployment order uses a Base Skill, the said all
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Le Noir, Sisyphe                                          |
+| Tagi                      | Le Noir, Sisyphe                                          |
 | Słowa kluczowe            | Charge, Tremor                                            |
 | Data aktualizacji         | 20260917                                                  |
 

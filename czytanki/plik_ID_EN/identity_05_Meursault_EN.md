@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -16,23 +17,23 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               |           Sezon | Grzech wyróżniony | Słowa kluczowe  |
-| -------: | -------------------------------------- | --------------: | ----------------- | --------------- |
-|        0 | LCB Sinner                             |               0 | Sloth             | Tremor          |
-|       00 | Liu Assoc. South Section 6             |               0 | Lust              | Burn            |
-|      000 | W Corp. L2 Cleanup Agent               |               0 | Envy              | Charge, Rupture |
-|      000 | N Corp. Großhammer                     |               1 | Wrath             | Bleed           |
-|       00 | Rosespanner Workshop Fixer             |               2 | Gloom             | Tremor, Charge  |
-|      000 | R Corp. 4th Pack Rhino                 |               0 | Envy              | Charge, Bleed   |
-|       00 | The Middle Little Brother              |               3 | Envy              | Bleed           |
-|      000 | Blade Lineage Mentor                   |               3 | Pride             | Poise           |
-|       00 | Dead Rabbits Boss                      |               4 | Glut.             | Rupture         |
-|      000 | Dieci Assoc. South Section 4 Director  |               0 | Glut.             | Sinking         |
-|      000 | Cinq Assoc. West Section 3             |               5 | Pride             | Rupture, Poise  |
-|      000 | The Thumb East Capo IIII               |               6 | Sloth             | Burn, Tremor    |
-|      000 | The Prince of La Manchaland            |               6 | Wrath             | Bleed, Rupture  |
-|      000 | Lobotomy E.G.O:: Hornet 【Alteration】 | wydarzenie 9108 | Lust              | Burn, Bleed     |
-|      000 | The Ring Fauvist Student               |               7 | Gloom             | Bleed, Sinking  |
+| Rzadkość | Identity                               |           Sezon | Grzech wyróżniony | Tagi                                              | Słowa kluczowe  |
+| -------: | -------------------------------------- | --------------: | ----------------- | ------------------------------------------------- | --------------- |
+|        0 | LCB Sinner                             |               0 | Sloth             | Limbus Company, LCB                               | Tremor          |
+|       00 | Liu Assoc. South Section 6             |               0 | Lust              | Fixer, Liu Association                            | Burn            |
+|      000 | W Corp. L2 Cleanup Agent               |               0 | Envy              | W Corp.                                           | Charge, Rupture |
+|      000 | N Corp. Großhammer                     |               1 | Wrath             | N Corp., N Corp. Fanatic                          | Bleed           |
+|       00 | Rosespanner Workshop Fixer             |               2 | Gloom             | Fixer, Rosespanner Workshop                       | Tremor, Charge  |
+|      000 | R Corp. 4th Pack Rhino                 |               0 | Envy              | R Corp.                                           | Charge, Bleed   |
+|       00 | The Middle Little Brother              |               3 | Envy              | The Fingers, The Middle                           | Bleed           |
+|      000 | Blade Lineage Mentor                   |               3 | Pride             | Syndicate, Blade Lineage                          | Poise           |
+|       00 | Dead Rabbits Boss                      |               4 | Glut.             | Syndicate, The Dead Rabbits                       | Rupture         |
+|      000 | Dieci Assoc. South Section 4 Director  |               0 | Glut.             | Fixer, Dieci Association                          | Sinking         |
+|      000 | Cinq Assoc. West Section 3             |               5 | Pride             | Fixer, Cinq Association                           | Rupture, Poise  |
+|      000 | The Thumb East Capo IIII               |               6 | Sloth             | The Fingers, Capo IIII, The Thumb                 | Burn, Tremor    |
+|      000 | The Prince of La Manchaland            |               6 | Wrath             | Bloodfiend, Third Kindred, La Manchaland          | Bleed, Rupture  |
+|      000 | Lobotomy E.G.O:: Hornet 【Alteration】 | wydarzenie 9108 | Lust              | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.  | Burn, Bleed     |
+|      000 | The Ring Fauvist Student               |               7 | Gloom             | The Fingers, Student, The Ring, School of Fauvism | Bleed, Sinking  |
 
 ## Profile
 
@@ -48,7 +49,7 @@
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Limbus Company, LCB                                       |
+| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -150,7 +151,7 @@ At less than 50% HP, gain 1 Protection at the start of the combat phase.
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Liu Association                                           |
+| Tagi                      | Fixer, Liu Association                                    |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -263,7 +264,7 @@ When attacked, inflict 1 Burn on a random enemy.
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | W Corp.                                                   |
+| Tagi                      | W Corp.                                                   |
 | Słowa kluczowe            | Charge, Rupture                                           |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -391,7 +392,7 @@ After losing a clash, gain +1 Charge Count. (Up 6 times, counted independently o
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | N Corp., N Corp. Fanatic                                  |
+| Tagi                      | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230309                                                  |
 
@@ -507,7 +508,7 @@ If the ally is an 'N Corp. Fanatic', also apply 1 Fanatic.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Rosespanner Workshop                                      |
+| Tagi                      | Fixer, Rosespanner Workshop                               |
 | Słowa kluczowe            | Tremor, Charge                                            |
 | Data aktualizacji         | 20230601                                                  |
 
@@ -630,7 +631,7 @@ When recovering from Stagger, heal 5% of Max HP.
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 40%                                                       |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | R Corp.                                                   |
+| Tagi                      | R Corp.                                                   |
 | Słowa kluczowe            | Charge, Bleed                                             |
 | Data aktualizacji         | 20230713                                                  |
 
@@ -767,7 +768,7 @@ At the end of the turn, 1 ally that has the highest Charge Count gains Max Speed
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | The Middle                                                |
+| Tagi                      | The Fingers, The Middle                                   |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20231123                                                  |
 
@@ -898,7 +899,7 @@ The 1 ally with the least SP heals 10 SP at Turn End if there is another ally fr
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 80% / 20%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Blade Lineage                                             |
+| Tagi                      | Syndicate, Blade Lineage                                  |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20240222                                                  |
 
@@ -1131,7 +1132,7 @@ Combat Start: 1 ally that has the most [Poise] deals +15% damage on Critical Hit
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | The Dead Rabbits                                          |
+| Tagi                      | Syndicate, The Dead Rabbits                               |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20240328                                                  |
 
@@ -1261,7 +1262,7 @@ When 1 ally with the fastest Speed hits an enemy that has 3+ [Rupture], inflict 
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Dieci Association                                         |
+| Tagi                      | Fixer, Dieci Association                                  |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240711                                                  |
 
@@ -1395,7 +1396,7 @@ If the unit has [Insight], multiply the above Shield value by 1.5
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Cinq Association                                          |
+| Tagi                      | Fixer, Cinq Association                                   |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20241010                                                  |
 
@@ -1565,7 +1566,7 @@ The fastest ally, on Clash Win, gains 1 [Haste] next turn (2 times per turn)
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65%                                                       |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | The Thumb                                                 |
+| Tagi                      | The Fingers, Capo IIII, The Thumb                         |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20250619                                                  |
 
@@ -1842,7 +1843,7 @@ When 1 ally with the fastest Speed uses a Skill that spends [Ammo], if their Spe
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65%                                                       |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | La Manchaland                                             |
+| Tagi                      | Bloodfiend, Third Kindred, La Manchaland                  |
 | Słowa kluczowe            | Bleed, Rupture                                            |
 | Data aktualizacji         | 20251030                                                  |
 
@@ -2129,7 +2130,7 @@ For the turn, multiply the amount of [Bloodfeast] generated by 1.5 (2 times per 
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | L Corp.                                                   |
+| Tagi                      | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.          |
 | Słowa kluczowe            | Burn, Bleed                                               |
 | Data aktualizacji         | 20260305                                                  |
 
@@ -2382,7 +2383,7 @@ Apply the following effects for this turn (2 times per Encounter)
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | The Ring, School of Fauvism                               |
+| Tagi                      | The Fingers, Student, The Ring, School of Fauvism         |
 | Słowa kluczowe            | Bleed, Sinking                                            |
 | Data aktualizacji         | 20260416                                                  |
 

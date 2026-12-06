@@ -685,7 +685,7 @@ With that, Faust turned around and faced the rest of the Sinners.
 **Faust:** It is very likely that the entity behind the incidents on this train, and by extension, every incident of the same nature that has occurred in previous WARP train trips...
 **Faust:** ... is a Bloodfiend.
 
-### Etap 8 · Krwiożercy
+### Etap 8 · Krwiopijcy
 
 *— Przed walką —*
 

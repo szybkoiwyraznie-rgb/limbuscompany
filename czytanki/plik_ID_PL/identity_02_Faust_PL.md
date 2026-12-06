@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,24 +23,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Słowa kluczowe      |
-| -------: | ---------------------------------------- | --------------: | ----------------- | ------------------- |
-|        0 | Grzesznik LCB                            |               0 | Pycha             | —                   |
-|       00 | Agent porządkowy 2. poziomu W Corp.      |               0 | Zazdrość          | Ładunek             |
-|       00 | Ocalała pracownica Lobotomy Corporation  |               1 | Żądza             | Rozerwanie, Oddech  |
-|      000 | Dzierżąca                                |               1 | Żądza             | Krwawienie          |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Zwei  |               0 | Zazdrość          | —                   |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Seven |               0 | Obżar.            | Rozerwanie          |
-|      000 | Lobotomy E.G.O:: Żal                     | wydarzenie 9101 | Gniew             | Drżenie             |
-|      000 | Zabójca Rodu Ostrza                      |               3 | Pycha             | Oddech, Krwawienie  |
-|       00 | Butler Wuthering Heights                 |               4 | Pycha             | Zatonięcie          |
-|      000 | Szef Biura MultiCrack                    |               4 | Przygnębienie     | Ładunek             |
-|      000 | LCE E.G.O:: Gwiazda Płomiennego Kwiatu   |               5 | Gniew             | Oparzenie           |
-|      000 | Wataha Heishou - Przodownik Gałęzi Mao   |               6 | Obżar.            | Rozerwanie          |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Shi    |               0 | Gniew             | Krwawienie, Oddech  |
-|      000 | Prozelita Wskaziciela: [Karteczka]       |               7 | Lenistwo          | Oddech, Zatonięcie  |
-|      000 | Dom Pająków: Uczeń z Serdecznego Palca   |               7 | Obżar.            | Krwawienie, Ładunek |
-|      000 | Fikser Biura Jutrzenka                   | wydarzenie 9109 | Pycha             | Oparzenie, Drżenie  |
+| Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Tagi                                                                   | Słowa kluczowe      |
+| -------: | ---------------------------------------- | --------------: | ----------------- | ---------------------------------------------------------------------- | ------------------- |
+|        0 | Grzesznik LCB                            |               0 | Pycha             | Limbus Company, LCB                                                    | —                   |
+|       00 | Agent porządkowy 2. poziomu W Corp.      |               0 | Zazdrość          | W Corp.                                                                | Ładunek             |
+|       00 | Ocalała pracownica Lobotomy Corporation  |               1 | Żądza             | Fikserzy, Oddział Lobotomy Corp., L Corp.                              | Rozerwanie, Oddech  |
+|      000 | Dzierżąca                                |               1 | Żądza             | N Corp., Fanatyk N Corp.                                               | Krwawienie          |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Zwei  |               0 | Zazdrość          | Fikserzy, Stowarzyszenie Zwei                                          | —                   |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Seven |               0 | Obżar.            | Fikserzy, Stowarzyszenie Seven                                         | Rozerwanie          |
+|      000 | Lobotomy E.G.O:: Żal                     | wydarzenie 9101 | Gniew             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                         | Drżenie             |
+|      000 | Zabójca Rodu Ostrza                      |               3 | Pycha             | Syndykat, Ród Ostrza                                                   | Oddech, Krwawienie  |
+|       00 | Butler Wuthering Heights                 |               4 | Pycha             | Fikserzy, Wuthering Heights                                            | Zatonięcie          |
+|      000 | Szef Biura MultiCrack                    |               4 | Przygnębienie     | Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack                      | Ładunek             |
+|      000 | LCE E.G.O:: Gwiazda Płomiennego Kwiatu   |               5 | Gniew             | Sprzęt E.G.O, Limbus Company, LCE                                      | Oparzenie           |
+|      000 | Wataha Heishou - Przodownik Gałęzi Mao   |               6 | Obżar.            | Wataha Heishou, Przodownik Watahy Heishou, Wataha Heishou - Gałąź Mao, | Rozerwanie          |
+|          |                                          |                 |                   |   H Corp.                                                              |                     |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Shi    |               0 | Gniew             | Fikserzy, Stowarzyszenie Shi                                           | Krwawienie, Oddech  |
+|      000 | Prozelita Wskaziciela: [Karteczka]       |               7 | Lenistwo          | Palce, Wskaziciel                                                      | Oddech, Zatonięcie  |
+|      000 | Dom Pająków: Uczeń z Serdecznego Palca   |               7 | Obżar.            | Mechaniczny Amalgamat, Palce, Korporyzm, Serdeczny Palec, Dom Pająków  | Krwawienie, Ładunek |
+|      000 | Fikser Biura Jutrzenka                   | wydarzenie 9109 | Pycha             | Fikserzy, Biuro Jutrzenka                                              | Oparzenie, Drżenie  |
 
 ## Profile
 
@@ -55,7 +57,7 @@
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 60% / 30% / 15%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | —                                                                     |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -148,7 +150,7 @@ Zadaje +10% obrażeń celom z negatywnymi efektami
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | W Corp.                                                               |
+| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -260,7 +262,7 @@ po zakończeniu ataku, losowy sojusznik zyskuje +1 Licznik [Ładunek]
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Fikserzy, Oddział Lobotomy Corp., L Corp.                             |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -367,7 +369,7 @@ Na początku następnej tury przy 4+ Liczniku Oddechu zyskuje 2 Pośpiechu
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | N Corp., Fanatyk N Corp.                                              |
+| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230323                                                              |
 
@@ -497,7 +499,7 @@ jeżeli sojusznik jest Fanatykiem N Corp., nakłada 2 [Fanatyzm]
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Stowarzyszenie Zwei                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | —                                                                     |
 | Data aktualizacji         | 20230810                                                              |
 
@@ -627,7 +629,7 @@ Jeżeli jego HP jest poniżej 50%, nakłada dodatkowo 2 Wzrosty Poziomu Obrony
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Stowarzyszenie Seven                                                  |
+| Tagi                      | Fikserzy, Stowarzyszenie Seven                                        |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230907                                                              |
 
@@ -753,7 +755,7 @@ Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seve
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20231026                                                              |
 
@@ -903,7 +905,7 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Ród Ostrza                                                            |
+| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20240222                                                              |
 
@@ -1038,7 +1040,7 @@ Gdy sojusznik z pierwszą kolejnością przydziału trafi krytycznie Umiejętno�
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Wuthering Heights                                                     |
+| Tagi                      | Fikserzy, Wuthering Heights                                           |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240404                                                              |
 
@@ -1162,7 +1164,7 @@ Gdy 1 Sojusznik z najniższą Poczytalnością trafi wroga z 5+ [Zatonięcie], o
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Biuro MultiCrack                                                      |
+| Tagi                      | Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack                     |
 | Słowa kluczowe            | Ładunek                                                               |
 | Data aktualizacji         | 20240808                                                              |
 
@@ -1300,7 +1302,7 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładunek] zabije wroga, zyskuje 3 Licz
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Limbus Company, LCE                                                   |
+| Tagi                      | Sprzęt E.G.O, Limbus Company, LCE                                     |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20250123                                                              |
 
@@ -1503,19 +1505,19 @@ Gdy 1 Sojusznik z najniższą Poczytalnością nakłada [Oparzenie] efektem traf
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Mao — Faust
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
-| HP                        | 76 (+3,19 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                                 |
-| Poziom obrony             | poziom +3                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 50%                                                                   |
-| Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Wataha Heishou - Gałąź Mao, H Corp.                                   |
-| Słowa kluczowe            | Rozerwanie                                                            |
-| Data aktualizacji         | 20250522                                                              |
+| Parametr                  | Wartość bazowa                                                                 |
+| ------------------------- | ------------------------------------------------------------------------------ |
+| Rzadkość                  | 000                                                                            |
+| Sezon                     | 6                                                                              |
+| HP                        | 76 (+3,19 za poziom)                                                           |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                                          |
+| Poziom obrony             | poziom +3                                                                      |
+| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza)          |
+| Progi Przełamania (HP)    | 50%                                                                            |
+| Grzech wyróżniony         | Obżar.                                                                         |
+| Tagi                      | Wataha Heishou, Przodownik Watahy Heishou, Wataha Heishou - Gałąź Mao, H Corp. |
+| Słowa kluczowe            | Rozerwanie                                                                     |
+| Data aktualizacji         | 20250522                                                                       |
 
 #### Umiejętność 1 (×3): Błyskawiczny krok
 
@@ -1773,7 +1775,7 @@ Gdy sojusznik z najwyższą Szybkością zadaje obrażenia [Rozerwanie], zyskuje
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 50% / 20%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Stowarzyszenie Shi                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Shi                                          |
 | Słowa kluczowe            | Krwawienie, Oddech                                                    |
 | Data aktualizacji         | 20251009                                                              |
 
@@ -2017,7 +2019,7 @@ Na koniec tury nakłada w następnej turze 1 [Wzrost Obrażeń Przebicia] na soj
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Wskaziciel                                                            |
+| Tagi                      | Palce, Wskaziciel                                                     |
 | Słowa kluczowe            | Oddech, Zatonięcie                                                    |
 | Data aktualizacji         | 20251231                                                              |
 
@@ -2229,7 +2231,7 @@ Na początku walki, jeżeli inni sojusznicy namierzyli ten sam slot wroga, co sk
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Korporyzm, Serdeczny, Dom Pająków                                     |
+| Tagi                      | Mechaniczny Amalgamat, Palce, Korporyzm, Serdeczny Palec, Dom Pająków |
 | Słowa kluczowe            | Krwawienie, Ładunek                                                   |
 | Data aktualizacji         | 20260402                                                              |
 
@@ -2619,7 +2621,7 @@ Gdy w tej turze sojusznik z wyposażoną Umiejętnością obrony zostanie trafio
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 55% / 25%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Biuro Jutrzenka                                                       |
+| Tagi                      | Fikserzy, Biuro Jutrzenka                                             |
 | Słowa kluczowe            | Oparzenie, Drżenie                                                    |
 | Data aktualizacji         | 20260709                                                              |
 

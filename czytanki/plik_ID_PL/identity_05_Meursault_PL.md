@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -16,23 +17,23 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                           |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
-| -------: | -------------------------------------------------- | --------------: | ----------------- | ---------------------- |
-|        0 | Grzesznik LCB                                      |               0 | Lenistwo          | Drżenie                |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu             |               0 | Żądza             | Oparzenie              |
-|      000 | Agent porządkowy 2. poziomu W Corp.                |               0 | Zazdrość          | Ładunek, Rozerwanie    |
-|      000 | Wielki Młot N Corp.                                |               1 | Gniew             | Krwawienie             |
-|       00 | Fikser Warsztatu Różany Klucz                      |               2 | Przygnębienie     | Drżenie, Ładunek       |
-|      000 | Zespół Nosorożców 4. Stada R Corp.                 |               0 | Zazdrość          | Ładunek, Krwawienie    |
-|       00 | Młodszy Brat Środkowego Palca                      |               3 | Zazdrość          | Krwawienie             |
-|      000 | Przywódca Rodu Ostrza                              |               3 | Pycha             | Oddech                 |
-|       00 | Szef Dead Rabbits                                  |               4 | Obżar.            | Rozerwanie             |
-|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci |               0 | Obżar.            | Zatonięcie             |
-|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq             |               5 | Pycha             | Rozerwanie, Oddech     |
-|      000 | Capo IIII Wschodniego Kciuka                       |               6 | Lenistwo          | Oparzenie, Drżenie     |
-|      000 | Książę La Manchalandu                              |               6 | Gniew             | Krwawienie, Rozerwanie |
-|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]              | wydarzenie 9108 | Żądza             | Oparzenie, Krwawienie  |
-|      000 | Student fowizmu Serdecznego Palca                  |               7 | Przygnębienie     | Krwawienie, Zatonięcie |
+| Rzadkość | Identity                                           |           Sezon | Grzech wyróżniony | Tagi                                            | Słowa kluczowe         |
+| -------: | -------------------------------------------------- | --------------: | ----------------- | ----------------------------------------------- | ---------------------- |
+|        0 | Grzesznik LCB                                      |               0 | Lenistwo          | Limbus Company, LCB                             | Drżenie                |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu             |               0 | Żądza             | Fikserzy, Stowarzyszenie Liu                    | Oparzenie              |
+|      000 | Agent porządkowy 2. poziomu W Corp.                |               0 | Zazdrość          | W Corp.                                         | Ładunek, Rozerwanie    |
+|      000 | Wielki Młot N Corp.                                |               1 | Gniew             | N Corp., Fanatyk N Corp.                        | Krwawienie             |
+|       00 | Fikser Warsztatu Różany Klucz                      |               2 | Przygnębienie     | Fikserzy, Warsztat Różany Klucz                 | Drżenie, Ładunek       |
+|      000 | Zespół Nosorożców 4. Stada R Corp.                 |               0 | Zazdrość          | R Corp.                                         | Ładunek, Krwawienie    |
+|       00 | Młodszy Brat Środkowego Palca                      |               3 | Zazdrość          | Palce, Środkowy Palec                           | Krwawienie             |
+|      000 | Przywódca Rodu Ostrza                              |               3 | Pycha             | Syndykat, Ród Ostrza                            | Oddech                 |
+|       00 | Szef Dead Rabbits                                  |               4 | Obżar.            | Syndykat, Dead Rabbits                          | Rozerwanie             |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci |               0 | Obżar.            | Fikserzy, Stowarzyszenie Dieci                  | Zatonięcie             |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq             |               5 | Pycha             | Fikserzy, Stowarzyszenie Cinq                   | Rozerwanie, Oddech     |
+|      000 | Capo IIII Wschodniego Kciuka                       |               6 | Lenistwo          | Palce, Capo IIII, Kciuk                         | Oparzenie, Drżenie     |
+|      000 | Książę La Manchalandu                              |               6 | Gniew             | Krwiopijca, Trzeci krewniak, La Manchaland      | Krwawienie, Rozerwanie |
+|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]              | wydarzenie 9108 | Żądza             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.  | Oparzenie, Krwawienie  |
+|      000 | Student fowizmu Serdecznego Palca                  |               7 | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła Fowizmu | Krwawienie, Zatonięcie |
 
 ## Profile
 
@@ -48,7 +49,7 @@
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -150,7 +151,7 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Stowarzyszenie Liu                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -262,7 +263,7 @@ Przy trafieniu nakłada 1 Oparzenia na losowego wroga. (maks. 4 razy)
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | W Corp.                                                               |
+| Tagi                      | W Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Rozerwanie                                                   |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -389,7 +390,7 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładunku. (do 6 razy, liczone niezal
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | N Corp., Fanatyk N Corp.                                              |
+| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230309                                                              |
 
@@ -504,7 +505,7 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Warsztat Różany Klucz                                                 |
+| Tagi                      | Fikserzy, Warsztat Różany Klucz                                       |
 | Słowa kluczowe            | Drżenie, Ładunek                                                      |
 | Data aktualizacji         | 20230601                                                              |
 
@@ -627,7 +628,7 @@ Gdy wydobywa się z Przełamania, odzyskuje 5% Maks. HP.
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 40%                                                                   |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | R Corp.                                                               |
+| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Krwawienie                                                   |
 | Data aktualizacji         | 20230713                                                              |
 
@@ -764,7 +765,7 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładunku zyskuje Maks. Szybk
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | Środkowy                                                              |
+| Tagi                      | Palce, Środkowy Palec                                                 |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20231123                                                              |
 
@@ -895,7 +896,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 80% / 20%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Ród Ostrza                                                            |
+| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20240222                                                              |
 
@@ -1128,7 +1129,7 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Dead Rabbits                                                          |
+| Tagi                      | Syndykat, Dead Rabbits                                                |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20240328                                                              |
 
@@ -1258,7 +1259,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozerwanie], nakła
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Stowarzyszenie Dieci                                                  |
+| Tagi                      | Fikserzy, Stowarzyszenie Dieci                                        |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20240711                                                              |
 
@@ -1392,7 +1393,7 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Stowarzyszenie Cinq                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20241010                                                              |
 
@@ -1562,7 +1563,7 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65%                                                                   |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Kciuk                                                                 |
+| Tagi                      | Palce, Capo IIII, Kciuk                                               |
 | Słowa kluczowe            | Oparzenie, Drżenie                                                    |
 | Data aktualizacji         | 20250619                                                              |
 
@@ -1839,7 +1840,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | La Manchaland                                                         |
+| Tagi                      | Krwiopijca, Trzeci krewniak, La Manchaland                            |
 | Słowa kluczowe            | Krwawienie, Rozerwanie                                                |
 | Data aktualizacji         | 20251030                                                              |
 
@@ -1851,14 +1852,14 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 |          3 | Zazdrość | Cięcie |          2 |         +3 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [Krwawa uczta], nakładając 1 [Pancerz Skondensowanej Krwi] za każde 5 zużytego [Krwawa uczta] (1 raz na turę; wyłączając sojuszników z maks. stosem)  
-- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiożerca>(Wyższy Pokrewny)  
+- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiopijca>(Wyższy krewniak)  
 - Jeżeli dotknięty sojusznik jest z frakcji \<La Manchaland>, nakłada dodatkowo 1 [Pancerz Skondensowanej Krwi]  
 - Jeżeli nie zdołała zużyć [Krwawa uczta], zyskuje 10 [Krwawienie]  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 *Od ulepszenia 2:* [Przy Użyciu] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [Krwawa uczta], nakładając 1 [Pancerz Skondensowanej Krwi] za każde 5 zużytego [Krwawa uczta] (1 raz na turę; wyłączając sojuszników z maks. stosem)  
-- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiożerca>(Wyższy Pokrewny)  
+- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiopijca>(Wyższy krewniak)  
 - Jeżeli dotknięty sojusznik jest z frakcji \<La Manchaland>, nakłada dodatkowo 1 [Pancerz Skondensowanej Krwi]  
 - Jeżeli nie zdołała zużyć [Krwawa uczta], zyskuje 10 [Krwawienie]  
 [Przy Użyciu] Jeżeli cel ma 4+ [Krwawienie], Moc Monet +1  
@@ -1867,7 +1868,7 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 1
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 *Od ulepszenia 4:* [Przy Użyciu] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [Krwawa uczta], nakładając 1 [Pancerz Skondensowanej Krwi] za każde 5 zużytego [Krwawa uczta] (1 raz na turę; wyłączając sojuszników z maks. stosem)  
-- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiożerca>(Wyższy Pokrewny)  
+- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiopijca>(Wyższy krewniak)  
 - Jeżeli dotknięty sojusznik jest z frakcji \<La Manchaland>, nakłada dodatkowo 1 [Pancerz Skondensowanej Krwi]  
 - Jeżeli nie zdołała zużyć [Krwawa uczta], zyskuje 10 [Krwawienie]  
 [Przy Użyciu] Jeżeli cel ma 4+ [Krwawienie], Moc Monet +1  
@@ -1884,7 +1885,7 @@ Moneta 3: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 |          3 | Pycha  | Cięcie |          4 |         +6 |      2 |           +3 |    1 |
 
 *Od ulepszenia 1:* [Przy Użyciu] Na sobie i 1 Sojuszniku z najwyższym Maks. HP zużywa do 10 [Krwawa uczta], nakładając 1 [Pancerz Skondensowanej Krwi] za każde 5 zużytego [Krwawa uczta] (1 raz na turę; wyłączając sojuszników z maks. stosem)  
-- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiożerca>(Wyższy Pokrewny)  
+- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiopijca>(Wyższy krewniak)  
 - Jeżeli dotknięty sojusznik jest z frakcji \<La Manchaland>, nakłada dodatkowo 1 [Pancerz Skondensowanej Krwi]  
 - Jeżeli nie zdołała zużyć [Krwawa uczta], zyskuje 10 [Krwawienie]  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]  
@@ -1892,7 +1893,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 
 *Od ulepszenia 2:* [Przy Użyciu] Na sobie i 1 Sojuszniku z najwyższym Maks. HP zużywa do 10 [Krwawa uczta], nakładając 1 [Pancerz Skondensowanej Krwi] za każde 5 zużytego [Krwawa uczta] (1 raz na turę; wyłączając sojuszników z maks. stosem)  
-- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiożerca>(Wyższy Pokrewny)  
+- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiopijca>(Wyższy krewniak)  
 - Jeżeli dotknięty sojusznik jest z frakcji \<La Manchaland>, nakłada dodatkowo 1 [Pancerz Skondensowanej Krwi]  
 - Jeżeli nie zdołała zużyć [Krwawa uczta], zyskuje 10 [Krwawienie]  
 [Przy Użyciu] Moc Monet +1 za każde 4 [Krwawienie] celu (maks. 2)  
@@ -1902,7 +1903,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Krwawienie]
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]
 
 *Od ulepszenia 4:* [Przy Użyciu] Na sobie i 1 Sojuszniku z najwyższym Maks. HP zużywa do 10 [Krwawa uczta], nakładając 1 [Pancerz Skondensowanej Krwi] za każde 5 zużytego [Krwawa uczta] (1 raz na turę; wyłączając sojuszników z maks. stosem)  
-- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiożerca>(Wyższy Pokrewny)  
+- Namierza najpierw sojuszników z frakcji \<La Manchaland> i \<Krwiopijca>(Wyższy krewniak)  
 - Jeżeli dotknięty sojusznik jest z frakcji \<La Manchaland>, nakłada dodatkowo 1 [Pancerz Skondensowanej Krwi]  
 - Jeżeli nie zdołała zużyć [Krwawa uczta], zyskuje 10 [Krwawienie]  
 [Przy Użyciu] Moc Monet +1 za każde 4 [Krwawienie] celu (maks. 2)  
@@ -1923,7 +1924,7 @@ Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 1 [Wrażliwość na Żąd
 *Od ulepszenia 3:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 40% zadanych obrażeń HP (maks. 50 na Umiejętność)  
 [Przed Użyciem] Przy 5 [Pancerz Skondensowanej Krwi] uruchamia się jako „Ouvertüre”  
 [Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
-[Przy Użyciu] Nakłada 1 [Pancerz Skondensowanej Krwi] na siebie i (najwyższy Rezonans / N) sojuszników (2 razy na turę; maks. 4 sojuszników; najpierw \<La Manchaland>, następnie \<Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)  
+[Przy Użyciu] Nakłada 1 [Pancerz Skondensowanej Krwi] na siebie i (najwyższy Rezonans / N) sojuszników (2 razy na turę; maks. 4 sojuszników; najpierw \<La Manchaland>, następnie \<Krwiopijca>(Wyżsi krewniacy); wyłączając sojuszników z maks. stosem)  
 [Koniec Ataku] Jeżeli cel zostanie pokonany, zwiększa [Krwawa uczta] dodatkowo o 20 (1 raz na turę)  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
@@ -1938,7 +1939,7 @@ Moneta 4: [Trafienie bez Pęknięcia] Nakłada w następnej turze 1 [Parada La M
 [Przed Użyciem] Przy 5 [Pancerz Skondensowanej Krwi] uruchamia się jako „Ouvertüre”  
 [Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
 [Przy Użyciu] Zadaje +10% obrażeń za każde 2 Licznika [Krwawienie] celu (maks. 40%)  
-[Przy Użyciu] Nakłada 1 [Pancerz Skondensowanej Krwi] na siebie i (najwyższy Rezonans / N) sojuszników (2 razy na turę; maks. 4 sojuszników; najpierw \<La Manchaland>, następnie \<Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)  
+[Przy Użyciu] Nakłada 1 [Pancerz Skondensowanej Krwi] na siebie i (najwyższy Rezonans / N) sojuszników (2 razy na turę; maks. 4 sojuszników; najpierw \<La Manchaland>, następnie \<Krwiopijca>(Wyżsi krewniacy); wyłączając sojuszników z maks. stosem)  
 - Jeżeli był to Rezonans Żądzy, nakłada dodatkowo 2 [Pancerz Skondensowanej Krwi] na 2 sojuszników z najniższym Maks. HP  
 [Koniec Ataku] Jeżeli cel zostanie pokonany, zwiększa [Krwawa uczta] dodatkowo o 20 (1 raz na turę)  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]  
@@ -1960,7 +1961,7 @@ Moneta 4: [Trafienie bez Pęknięcia] Nakłada w następnej turze 1 [Parada La M
 *Od ulepszenia 3:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 85 na Umiejętność)  
 [Przy Użyciu] Moc Starcia +2 za każde 3 [Krwawienie] głównego celu (maks. 8)  
 [Przy Użyciu] Zadaje +5% obrażeń za każde 2 Licznika [Krwawienie] głównego celu (maks. 20%)  
-[Przy Użyciu] Nakłada 2 [Pancerz Skondensowanej Krwi] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw \<La Manchaland>, następnie \<Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)  
+[Przy Użyciu] Nakłada 2 [Pancerz Skondensowanej Krwi] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw \<La Manchaland>, następnie \<Krwiopijca>(Wyżsi krewniacy); wyłączając sojuszników z maks. stosem)  
 [Koniec Ataku] Zużywa całe własne [Pancerz Skondensowanej Krwi]  
 [Koniec Ataku] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2  
@@ -1976,7 +1977,7 @@ Moneta 4: [Trafienie bez Pęknięcia] Jeżeli obrażenia tej Umiejętności Prze
 *Od ulepszenia 4:* Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 100 na Umiejętność)  
 [Przy Użyciu] Moc Starcia +2 za każde 3 [Krwawienie] głównego celu (maks. 8)  
 [Przy Użyciu] Zadaje +10% obrażeń za każde 2 Licznika [Krwawienie] głównego celu (maks. 40%)  
-[Przy Użyciu] Nakłada 2 [Pancerz Skondensowanej Krwi] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw \<La Manchaland>, następnie \<Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)  
+[Przy Użyciu] Nakłada 2 [Pancerz Skondensowanej Krwi] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw \<La Manchaland>, następnie \<Krwiopijca>(Wyżsi krewniacy); wyłączając sojuszników z maks. stosem)  
 - Jeżeli był to Rezonans Żądzy, nakłada dodatkowo 1 [Pancerz Skondensowanej Krwi]  
 [Koniec Ataku] Zużywa całe własne [Pancerz Skondensowanej Krwi]  
 [Koniec Ataku] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)  
@@ -2003,7 +2004,7 @@ Moneta 4: [Trafienie bez Pęknięcia] Jeżeli obrażenia tej Umiejętności Prze
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 *Od ulepszenia 4:* [Kontra Starciowa]  
-[Przy Użyciu] Nakłada 5 [Krwawienie] na 2 sojuszników, łącznie z tą jednostką, i aktywuje go 1 raz; następnie zmniejsza ich Licznik [Krwawienie] o 1 (1 raz na turę; najpierw sojusznicy z największą liczbą [Pancerz Skondensowanej Krwi]; nie uruchamia się u Wyższych Pokrewnych; te obrażenia nie obniżają HP sojuszników poniżej 1)  
+[Przy Użyciu] Nakłada 5 [Krwawienie] na 2 sojuszników, łącznie z tą jednostką, i aktywuje go 1 raz; następnie zmniejsza ich Licznik [Krwawienie] o 1 (1 raz na turę; najpierw sojusznicy z największą liczbą [Pancerz Skondensowanej Krwi]; nie uruchamia się u Wyższych krewniaków; te obrażenia nie obniżają HP sojuszników poniżej 1)  
 [Wygrane Starcie] Zyskuje 1 [Pancerz Skondensowanej Krwi] (2 razy na turę)  
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]
@@ -2126,7 +2127,7 @@ W tej turze [Krwawa uczta] tworzy się x 1.5 (2 razy na spotkanie; zaokrąglone 
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Oparzenie, Krwawienie                                                 |
 | Data aktualizacji         | 20260305                                                              |
 
@@ -2379,7 +2380,7 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Serdeczny, Szkoła Fowizmu                                             |
+| Tagi                      | Palce, Student, Serdeczny Palec, Szkoła Fowizmu                       |
 | Słowa kluczowe            | Krwawienie, Zatonięcie                                                |
 | Data aktualizacji         | 20260416                                                              |
 

@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,25 +23,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                          |           Sezon | Grzech wyróżniony | Słowa kluczowe        |
-| -------: | ------------------------------------------------- | --------------: | ----------------- | --------------------- |
-|        0 | Grzesznik LCB                                     |               0 | Pycha             | Rozerwanie            |
-|      000 | Zabójca Rodu Ostrza                               |               0 | Obżar.            | Oddech, Krwawienie    |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei           |               0 | Przygnębienie     | Drżenie               |
-|       00 | Szef Los Mariachis                                |               1 | Lenistwo          | Oddech, Zatonięcie    |
-|      000 | Ten, który będzie dzierżył                        |               1 | Gniew             | Krwawienie, Oparzenie |
-|       00 | Lobotomy E.G.O:: Czerwony Arkusz                  |               2 | Żądza             | Rozerwanie            |
-|       00 | Fikser Stoczni Trzonowiec                         |               2 | Przygnębienie     | Drżenie               |
-|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq |               0 | Obżar.            | Oddech                |
-|      000 | Fikser Biura Jutrzenka                            | wydarzenie 9103 | Przygnębienie     | Oparzenie             |
-|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei            |               5 | Żądza             | Drżenie               |
-|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'          |               0 | Obżar.            | Rozerwanie            |
-|      000 | Młodszy Brat Środkowego Palca                     |               0 | Obżar.            | Krwawienie            |
-|      000 | Soldato II Wschodniego Kciuka                     |               6 | Gniew             | Oparzenie, Drżenie    |
-|      000 | Wataha Heishou - Gałąź You                        |               6 | Żądza             | Rozerwanie, Oparzenie |
-|      000 | Dom Pająków: Uczeń z Małego Palca                 |               7 | Przygnębienie     | Oddech, Krwawienie    |
-|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge           |               8 | Obżar.            | Ładunek, Krwawienie   |
-|      000 | Fikser Biura Klin                                 | wydarzenie 9110 | Obżar.            | Oddech, Drżenie       |
+| Rzadkość | Identity                                          |           Sezon | Grzech wyróżniony | Tagi                                                | Słowa kluczowe        |
+| -------: | ------------------------------------------------- | --------------: | ----------------- | --------------------------------------------------- | --------------------- |
+|        0 | Grzesznik LCB                                     |               0 | Pycha             | Limbus Company, LCB                                 | Rozerwanie            |
+|      000 | Zabójca Rodu Ostrza                               |               0 | Obżar.            | Syndykat, Ród Ostrza                                | Oddech, Krwawienie    |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei           |               0 | Przygnębienie     | Fikserzy, Stowarzyszenie Zwei                       | Drżenie               |
+|       00 | Szef Los Mariachis                                |               1 | Lenistwo          | Syndykat, Zaułki, Los Mariachis                     | Oddech, Zatonięcie    |
+|      000 | Ten, który będzie dzierżył                        |               1 | Gniew             | N Corp., Fanatyk N Corp.                            | Krwawienie, Oparzenie |
+|       00 | Lobotomy E.G.O:: Czerwony Arkusz                  |               2 | Żądza             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki            | Rozerwanie            |
+|       00 | Fikser Stoczni Trzonowiec                         |               2 | Przygnębienie     | Fikserzy, Biuro Trzonowiec                          | Drżenie               |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq |               0 | Obżar.            | Fikserzy, Stowarzyszenie Cinq                       | Oddech                |
+|      000 | Fikser Biura Jutrzenka                            | wydarzenie 9103 | Przygnębienie     | Fikserzy, Biuro Jutrzenka                           | Oparzenie             |
+|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei            |               5 | Żądza             | Fikserzy, Stowarzyszenie Zwei                       | Drżenie               |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'          |               0 | Obżar.            | Fikserzy, Stowarzyszenie Devyat'                    | Rozerwanie            |
+|      000 | Młodszy Brat Środkowego Palca                     |               0 | Obżar.            | Palce, Środkowy Palec                               | Krwawienie            |
+|      000 | Soldato II Wschodniego Kciuka                     |               6 | Gniew             | Palce, Soldato II, Kciuk                            | Oparzenie, Drżenie    |
+|      000 | Wataha Heishou - Gałąź You                        |               6 | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, H Corp. | Rozerwanie, Oparzenie |
+|      000 | Dom Pająków: Uczeń z Małego Palca                 |               7 | Przygnębienie     | Dom Pająków                                         | Oddech, Krwawienie    |
+|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge           |               8 | Obżar.            | Le Rouge, Sisyphe                                   | Ładunek, Krwawienie   |
+|      000 | Fikser Biura Klin                                 | wydarzenie 9110 | Obżar.            | Fikserzy, Biuro Klin                                | Oddech, Drżenie       |
 
 ## Profile
 
@@ -56,7 +57,7 @@
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -153,7 +154,7 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Ród Ostrza                                                            |
+| Tagi                      | Syndykat, Ród Ostrza                                                  |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -278,7 +279,7 @@ za każdym razem, gdy sojusznik inny niż ta jednostka zyskuje Licznik Poise, ta
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Stowarzyszenie Zwei                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -391,7 +392,7 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Los Mariachis                                                         |
+| Tagi                      | Syndykat, Zaułki, Los Mariachis                                       |
 | Słowa kluczowe            | Oddech, Zatonięcie                                                    |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -506,7 +507,7 @@ Po skutecznym uniku, z szansą (Rezonans Przygnębienia x 5)%, Obniża Próg Prz
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | N Corp., Fanatyk N Corp.                                              |
+| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Krwawienie, Oparzenie                                                 |
 | Data aktualizacji         | 20230504                                                              |
 
@@ -637,7 +638,7 @@ Jeżeli Poczytalność tego sojusznika jest poniżej 0, im niższa Poczytalnoś�
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Sojusz Wyzwolenia Techniki                                            |
+| Tagi                      | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                              |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230629                                                              |
 
@@ -751,7 +752,7 @@ Przy trafieniu, jeżeli cel ma [Rozerwanie], zyskuje 1 Talizmanu
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Biuro Trzonowiec                                                      |
+| Tagi                      | Fikserzy, Biuro Trzonowiec                                            |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20230727                                                              |
 
@@ -867,7 +868,7 @@ Przy trafieniu awersem przy 10+ Licznika Drżenia, efekty monet nakładają o 1 
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Stowarzyszenie Cinq                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Cinq                                         |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20231221                                                              |
 
@@ -995,7 +996,7 @@ Na początku walki, jeżeli Szybkość wszystkich sojuszników jest wyższa niż
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Biuro Jutrzenka                                                       |
+| Tagi                      | Fikserzy, Biuro Jutrzenka                                             |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20240502                                                              |
 
@@ -1222,7 +1223,7 @@ Gdy Sojusznik przydzielony na 1. pozycji trafi awersem, nakłada 1 Licznika [Opa
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60%                                                                   |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Stowarzyszenie Zwei                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20241010                                                              |
 
@@ -1366,7 +1367,7 @@ Na koniec tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Obrony] w następnej t
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Stowarzyszenie Devyat'                                                |
+| Tagi                      | Fikserzy, Stowarzyszenie Devyat'                                      |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20241128                                                              |
 
@@ -1555,7 +1556,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozerwanie], nakłada 
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50% / 20%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Środkowy                                                              |
+| Tagi                      | Palce, Środkowy Palec                                                 |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20250403                                                              |
 
@@ -1738,7 +1739,7 @@ Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wz
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Kciuk                                                                 |
+| Tagi                      | Palce, Soldato II, Kciuk                                              |
 | Słowa kluczowe            | Oparzenie, Drżenie                                                    |
 | Data aktualizacji         | 20250619                                                              |
 
@@ -1951,7 +1952,7 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Wataha Heishou - Gałąź You, H Corp.                                   |
+| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź You, H Corp.                   |
 | Słowa kluczowe            | Rozerwanie, Oparzenie                                                 |
 | Data aktualizacji         | 20250828                                                              |
 
@@ -2135,7 +2136,7 @@ Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Oparzenie] albo [Rozerwan
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Dom Pająków                                                           |
+| Tagi                      | Dom Pająków                                                           |
 | Słowa kluczowe            | Oddech, Krwawienie                                                    |
 | Data aktualizacji         | 20260205                                                              |
 
@@ -2332,7 +2333,7 @@ Na koniec walki, przy Mocy [Oddech] 20+, zwiększa własny Licznik [Oddech] o 1
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 55%                                                                   |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Le Rouge, Sisyphe                                                     |
+| Tagi                      | Le Rouge, Sisyphe                                                     |
 | Słowa kluczowe            | Ładunek, Krwawienie                                                   |
 | Data aktualizacji         | 20261015                                                              |
 
@@ -2920,7 +2921,7 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Biuro Klin                                                            |
+| Tagi                      | Fikserzy, Biuro Klin                                                  |
 | Słowa kluczowe            | Oddech, Drżenie                                                       |
 | Data aktualizacji         | 20261112                                                              |
 

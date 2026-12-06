@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -22,25 +23,26 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                       |           Sezon | Grzech wyróżniony | Słowa kluczowe   |
-| -------: | ---------------------------------------------- | --------------: | ----------------- | ---------------- |
-|        0 | LCB Sinner                                     |               0 | Pride             | Sinking, Rupture |
-|       00 | Kurokumo Clan Wakashu                          |               0 | Lust              | Bleed            |
-|      000 | Tingtang Gang Gangleader                       |               1 | Envy              | Bleed            |
-|       00 | Liu Assoc. South Section 5                     |               0 | Gloom             | Burn             |
-|      000 | K Corp. Class 3 Excision Staff                 |               2 | Glut.             | Rupture          |
-|       00 | W Corp. L2 Cleanup Agent                       |               0 | Pride             | Rupture, Charge  |
-|       00 | Hook Office Fixer                              | wydarzenie 9101 | Lust              | Bleed            |
-|      000 | Dieci Assoc. South Section 4                   |               0 | Sloth             | Sinking          |
-|      000 | District 20 Yurodivy                           |               4 | Gloom             | Tremor           |
-|       00 | Fanghunt Office Fixer                          |               5 | Glut.             | Rupture          |
-|      000 | Full-Stop Office Rep                           | wydarzenie 9105 | Sloth             | Poise            |
-|      000 | R Corp. 4th Pack Reindeer                      |               0 | Glut.             | Charge, Sinking  |
-|      000 | The Lord of Hongyuan                           |               6 | Gloom             | Rupture, Poise   |
-|      000 | The House of Spiders: The Ring Nursefather     |               7 | Pride             | Bleed, Charge    |
-|      000 | S Corp. Ch'unokkun                             |               7 | Glut.             | Bleed, Poise     |
-|      000 | Cinq Assoc. East Section 3                     |               0 | Gloom             | Poise, Burn      |
-|      000 | Haute Couture:: Le Noir 3F Public Address Room |               8 | Gloom             | Charge, Tremor   |
+| Rzadkość | Identity                                       |           Sezon | Grzech wyróżniony | Tagi                                                               | Słowa kluczowe   |
+| -------: | ---------------------------------------------- | --------------: | ----------------- | ------------------------------------------------------------------ | ---------------- |
+|        0 | LCB Sinner                                     |               0 | Pride             | Limbus Company, LCB                                                | Sinking, Rupture |
+|       00 | Kurokumo Clan Wakashu                          |               0 | Lust              | Syndicate, Kurokumo Clan                                           | Bleed            |
+|      000 | Tingtang Gang Gangleader                       |               1 | Envy              | Syndicate, The Backstreets, Tingtang Gang                          | Bleed            |
+|       00 | Liu Assoc. South Section 5                     |               0 | Gloom             | Fixer, Liu Association                                             | Burn             |
+|      000 | K Corp. Class 3 Excision Staff                 |               2 | Glut.             | K Corp.                                                            | Rupture          |
+|       00 | W Corp. L2 Cleanup Agent                       |               0 | Pride             | W Corp.                                                            | Rupture, Charge  |
+|       00 | Hook Office Fixer                              | wydarzenie 9101 | Lust              | Fixer, The Backstreets, Hook Office                                | Bleed            |
+|      000 | Dieci Assoc. South Section 4                   |               0 | Sloth             | Fixer, Dieci Association                                           | Sinking          |
+|      000 | District 20 Yurodivy                           |               4 | Gloom             | Syndicate, Yurodiviye                                              | Tremor           |
+|       00 | Fanghunt Office Fixer                          |               5 | Glut.             | Fixer, Fanghunt Office                                             | Rupture          |
+|      000 | Full-Stop Office Rep                           | wydarzenie 9105 | Sloth             | Fixer, Full-Stop Office                                            | Poise            |
+|      000 | R Corp. 4th Pack Reindeer                      |               0 | Glut.             | R Corp.                                                            | Charge, Sinking  |
+|      000 | The Lord of Hongyuan                           |               6 | Gloom             | H Corp., Jia Family                                                | Rupture, Poise   |
+|      000 | The House of Spiders: The Ring Nursefather     |               7 | Pride             | Mechanical Amalgam, The Fingers, Maestro, School of Corporism, The | Bleed, Charge    |
+|          |                                                |                 |                   |   Ring, The House of Spiders                                       |                  |
+|      000 | S Corp. Ch'unokkun                             |               7 | Glut.             | Fixer, S Corp.                                                     | Bleed, Poise     |
+|      000 | Cinq Assoc. East Section 3                     |               0 | Gloom             | Fixer, Cinq Association                                            | Poise, Burn      |
+|      000 | Haute Couture:: Le Noir 3F Public Address Room |               8 | Gloom             | Le Noir, Sisyphe                                                   | Charge, Tremor   |
 
 ## Profile
 
@@ -56,7 +58,7 @@
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus Company, LCB                                       |
+| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Sinking, Rupture                                          |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -160,7 +162,7 @@ At the start of the combat phase, the ally with the least SP heals 6 SP.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Kurokumo Clan                                             |
+| Tagi                      | Syndicate, Kurokumo Clan                                  |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -266,7 +268,7 @@ The last Coin on the last skill in the chain inflicts 3 Bleed.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Envy                                                      |
-| Przynależność             | Tingtang Gang                                             |
+| Tagi                      | Syndicate, The Backstreets, Tingtang Gang                 |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -381,7 +383,7 @@ Heal (2x Gluttony Reson.) SP next turn.
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Liu Association                                           |
+| Tagi                      | Fixer, Liu Association                                    |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20230406                                                  |
 
@@ -487,7 +489,7 @@ At 30+ SP, inflict +1 Burn Count with the effects of attack skills/coins.
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | K Corp.                                                   |
+| Tagi                      | K Corp.                                                   |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230629                                                  |
 
@@ -607,7 +609,7 @@ At the start of the combat phase, give 2 K Corp Ampule to 1 ally with the lowest
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | W Corp.                                                   |
+| Tagi                      | W Corp.                                                   |
 | Słowa kluczowe            | Rupture, Charge                                           |
 | Data aktualizacji         | 20230824                                                  |
 
@@ -735,7 +737,7 @@ An ally with the slowest Speed gains 2 [Haste] next turn if at 5+ Charge Count a
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Hook Office                                               |
+| Tagi                      | Fixer, The Backstreets, Hook Office                       |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20231026                                                  |
 
@@ -860,7 +862,7 @@ When 1 ally with the fastest Speed defeats an enemy that has Bleed, gain 1 Attac
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Dieci Association                                         |
+| Tagi                      | Fixer, Dieci Association                                  |
 | Słowa kluczowe            | Sinking                                                   |
 | Data aktualizacji         | 20240125                                                  |
 
@@ -987,7 +989,7 @@ Attack End: If the target is in a staggered or defeated state by an attack from 
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Yurodiviye                                                |
+| Tagi                      | Syndicate, Yurodiviye                                     |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20240613                                                  |
 
@@ -1121,7 +1123,7 @@ When #1 Deployed Identity triggers Tremor Burst with Skill or Coin effects, 25% 
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Fanghunt Office                                           |
+| Tagi                      | Fixer, Fanghunt Office                                    |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20241017                                                  |
 
@@ -1257,7 +1259,7 @@ When 1 ally with the fastest Speed hits an enemy that has [Rupture], inflict 1 [
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Full-Stop Office                                          |
+| Tagi                      | Fixer, Full-Stop Office                                   |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20250109                                                  |
 
@@ -1553,7 +1555,7 @@ Ally Identity that has the most [Ammo] deals +10% damage using Skills that spend
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | R Corp.                                                   |
+| Tagi                      | R Corp.                                                   |
 | Słowa kluczowe            | Charge, Sinking                                           |
 | Data aktualizacji         | 20250430                                                  |
 
@@ -1733,7 +1735,7 @@ At 2+ [Charge]:
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | H Corp., Jia Family                                       |
+| Tagi                      | H Corp., Jia Family                                       |
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20250814                                                  |
 
@@ -1997,19 +1999,19 @@ Identity that has the least current HP percentage: Deal +(types of Deathrites on
 
 ### 000 The House of Spiders: The Ring Nursefather — Hong Lu
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
-| HP                        | 66 (+3,03 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
-| Poziom obrony             | poziom +2                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 50%                                                       |
-| Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | School of Corporism, The Ring, The House of Spiders       |
-| Słowa kluczowe            | Bleed, Charge                                             |
-| Data aktualizacji         | 20260402                                                  |
+| Parametr                  | Wartość bazowa                                                                                |
+| ------------------------- | --------------------------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                                           |
+| Sezon                     | 7                                                                                             |
+| HP                        | 66 (+3,03 za poziom)                                                                          |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                                         |
+| Poziom obrony             | poziom +2                                                                                     |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)                                     |
+| Progi Przełamania (HP)    | 50%                                                                                           |
+| Grzech wyróżniony         | Pride                                                                                         |
+| Tagi                      | Mechanical Amalgam, The Fingers, Maestro, School of Corporism, The Ring, The House of Spiders |
+| Słowa kluczowe            | Bleed, Charge                                                                                 |
+| Data aktualizacji         | 20260402                                                                                      |
 
 #### Umiejętność 1 (×3): Anatomize
 
@@ -2432,7 +2434,7 @@ Turn End: Inflict 2 [Offense Level Down] and +1 [Bleed] Count next turn on 1 ene
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | S Corp.                                                   |
+| Tagi                      | Fixer, S Corp.                                            |
 | Słowa kluczowe            | Bleed, Poise                                              |
 | Data aktualizacji         | 20260611                                                  |
 
@@ -2629,7 +2631,7 @@ When 1 ally with the earliest Deployment order attacks an enemy that has [Bind],
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Cinq Association                                          |
+| Tagi                      | Fixer, Cinq Association                                   |
 | Słowa kluczowe            | Poise, Burn                                               |
 | Data aktualizacji         | 20260820                                                  |
 
@@ -2846,7 +2848,7 @@ Deal +([Burn] Potency on target)% damage on Critical Hit (max 15%)
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 45%                                                       |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Le Noir, Sisyphe                                          |
+| Tagi                      | Le Noir, Sisyphe                                          |
 | Słowa kluczowe            | Charge, Tremor                                            |
 | Data aktualizacji         | 20261029                                                  |
 

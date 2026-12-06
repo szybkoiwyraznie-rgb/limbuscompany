@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -21,25 +22,26 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                         |           Sezon | Grzech wyróżniony | Słowa kluczowe         |
-| -------: | ------------------------------------------------ | --------------: | ----------------- | ---------------------- |
-|        0 | Grzesznik LCB                                    |               0 | Obżar.            | Krwawienie             |
-|      000 | Wakashu Klanu Kurokumo                           |               0 | Przygnębienie     | Krwawienie, Oddech     |
-|       00 | Zastępca kierownika LCCB                         |               1 | Pycha             | —                      |
-|       00 | Średni Młot N Corp.                              |               1 | Pycha             | Krwawienie             |
-|      000 | Szef Warsztatu Różany Klucz                      |               2 | Pycha             | Drżenie, Ładunek       |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Zwei          |               0 | Gniew             | Oddech                 |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci         |               0 | Gniew             | Zatonięcie             |
-|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu |               0 | Lenistwo          | Oparzenie              |
-|       00 | Poborca 2. klasy T Corp.                         |               0 | Zazdrość          | Drżenie                |
-|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'         |               0 | Żądza             | Rozerwanie             |
-|      000 | Księżniczka La Manchalandu                       |               5 | Pycha             | Krwawienie, Rozerwanie |
-|      000 | Wataha Heishou - Gałąź Si                        |               6 | Pycha             | Rozerwanie, Oddech     |
-|      000 | Lobotomy E.G.O:: Miecz Hartowany Łzami           | wydarzenie 9106 | Przygnębienie     | Ładunek, Zatonięcie    |
-|      000 | Zespół Reniferów 4. Stada R Corp.                |               0 | Przygnębienie     | Ładunek, Zatonięcie    |
-|      000 | Docent fowizmu Serdecznego Palca                 |               7 | Obżar.            | Krwawienie, Zatonięcie |
-|      000 | Dom Pająków: Piastun z Kciuka                    |               7 | Lenistwo          | Oparzenie, Drżenie     |
-|      000 | Haute Couture:: Pracownia przeróbek              |               8 | Pycha             | Ładunek, Drżenie       |
+| Rzadkość | Identity                                         |           Sezon | Grzech wyróżniony | Tagi                                                       | Słowa kluczowe         |
+| -------: | ------------------------------------------------ | --------------: | ----------------- | ---------------------------------------------------------- | ---------------------- |
+|        0 | Grzesznik LCB                                    |               0 | Obżar.            | Limbus Company, LCB                                        | Krwawienie             |
+|      000 | Wakashu Klanu Kurokumo                           |               0 | Przygnębienie     | Syndykat, Klan Kurokumo                                    | Krwawienie, Oddech     |
+|       00 | Zastępca kierownika LCCB                         |               1 | Pycha             | Limbus Company, LCC                                        | —                      |
+|       00 | Średni Młot N Corp.                              |               1 | Pycha             | N Corp., Fanatyk N Corp.                                   | Krwawienie             |
+|      000 | Szef Warsztatu Różany Klucz                      |               2 | Pycha             | Fikserzy, Warsztat Różany Klucz                            | Drżenie, Ładunek       |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Zwei          |               0 | Gniew             | Fikserzy, Stowarzyszenie Zwei                              | Oddech                 |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci         |               0 | Gniew             | Fikserzy, Stowarzyszenie Dieci                             | Zatonięcie             |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu |               0 | Lenistwo          | Fikserzy, Stowarzyszenie Liu                               | Oparzenie              |
+|       00 | Poborca 2. klasy T Corp.                         |               0 | Zazdrość          | T Corp.                                                    | Drżenie                |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'         |               0 | Żądza             | Fikserzy, Stowarzyszenie Devyat'                           | Rozerwanie             |
+|      000 | Księżniczka La Manchalandu                       |               5 | Pycha             | Krwiopijca, Drugi krewniak, La Manchaland                  | Krwawienie, Rozerwanie |
+|      000 | Wataha Heishou - Gałąź Si                        |               6 | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp.         | Rozerwanie, Oddech     |
+|      000 | Lobotomy E.G.O:: Miecz Hartowany Łzami           | wydarzenie 9106 | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.             | Ładunek, Zatonięcie    |
+|      000 | Zespół Reniferów 4. Stada R Corp.                |               0 | Przygnębienie     | R Corp.                                                    | Ładunek, Zatonięcie    |
+|      000 | Docent fowizmu Serdecznego Palca                 |               7 | Obżar.            | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu             | Krwawienie, Zatonięcie |
+|      000 | Dom Pająków: Piastun z Kciuka                    |               7 | Lenistwo          | Sottocapo, Palce, Wojna Dymna, Bohater Wojenny, Kciuk, Dom | Oparzenie, Drżenie     |
+|          |                                                  |                 |                   |   Pająków, Siedem Rodzin                                   |                        |
+|      000 | Haute Couture:: Pracownia przeróbek              |               8 | Pycha             | Sisyphe                                                    | Ładunek, Drżenie       |
 
 ## Profile
 
@@ -55,7 +57,7 @@
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Limbus Company, LCB                                                   |
+| Tagi                      | Limbus Company, LCB                                                   |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -160,7 +162,7 @@ Przy trafieniu 50% szansy na nałożenie 1 Krwawienia.
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Klan Kurokumo                                                         |
+| Tagi                      | Syndykat, Klan Kurokumo                                               |
 | Słowa kluczowe            | Krwawienie, Oddech                                                    |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -293,7 +295,7 @@ Przy 5+ [Oddech] Kontra używa Umiejętności 3
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Limbus Company, LCC                                                   |
+| Tagi                      | Limbus Company, LCC                                                   |
 | Słowa kluczowe            | —                                                                     |
 | Data aktualizacji         | 20230227                                                              |
 
@@ -400,7 +402,7 @@ Zadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | N Corp., Fanatyk N Corp.                                              |
+| Tagi                      | N Corp., Fanatyk N Corp.                                              |
 | Słowa kluczowe            | Krwawienie                                                            |
 | Data aktualizacji         | 20230309                                                              |
 
@@ -510,7 +512,7 @@ Gdy wróg ginie, Sojusznik z najwyższą Poczytalnością zyskuje w następnej t
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Warsztat Różany Klucz                                                 |
+| Tagi                      | Fikserzy, Warsztat Różany Klucz                                       |
 | Słowa kluczowe            | Drżenie, Ładunek                                                      |
 | Data aktualizacji         | 20230601                                                              |
 
@@ -638,7 +640,7 @@ Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Drżenia], zwiększ
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×1 (Zwykła), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 55% / 20%                                                             |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Stowarzyszenie Zwei                                                   |
+| Tagi                      | Fikserzy, Stowarzyszenie Zwei                                         |
 | Słowa kluczowe            | Oddech                                                                |
 | Data aktualizacji         | 20230713                                                              |
 
@@ -750,7 +752,7 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Gniew                                                                 |
-| Przynależność             | Stowarzyszenie Dieci                                                  |
+| Tagi                      | Fikserzy, Stowarzyszenie Dieci                                        |
 | Słowa kluczowe            | Zatonięcie                                                            |
 | Data aktualizacji         | 20230921                                                              |
 
@@ -881,7 +883,7 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Stowarzyszenie Liu                                                    |
+| Tagi                      | Fikserzy, Stowarzyszenie Liu                                          |
 | Słowa kluczowe            | Oparzenie                                                             |
 | Data aktualizacji         | 20240307                                                              |
 
@@ -1018,7 +1020,7 @@ Na początku walki, jeżeli wszyscy wrogowie mają 6+ Mocy [Oparzenie], nakłada
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                                       |
 | Grzech wyróżniony         | Zazdrość                                                              |
-| Przynależność             | T Corp.                                                               |
+| Tagi                      | T Corp.                                                               |
 | Słowa kluczowe            | Drżenie                                                               |
 | Data aktualizacji         | 20240627                                                              |
 
@@ -1161,7 +1163,7 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Żądza                                                                 |
-| Przynależność             | Stowarzyszenie Devyat'                                                |
+| Tagi                      | Fikserzy, Stowarzyszenie Devyat'                                      |
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20240919                                                              |
 
@@ -1348,7 +1350,7 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 | Odporności                | Cięcie ×2 (Zabójcza), Przebicie ×0,5 (Odporna), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | La Manchaland                                                         |
+| Tagi                      | Krwiopijca, Drugi krewniak, La Manchaland                             |
 | Słowa kluczowe            | Krwawienie, Rozerwanie                                                |
 | Data aktualizacji         | 20241114                                                              |
 
@@ -1360,23 +1362,23 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 |          3 | Pycha  | Przebicie |          3 |         +4 |      2 |           +1 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Sobie i Sojusznikowi z najwyższym Maks. HP zużywa do 20 [Krwawa uczta], nakłada 1 [Kwitnące Ciernie] za każde 10 zużytego [Krwawa uczta] (maks. 2 razy na turę)  
-- Najpierw sojusznikom \<Krwiożerca>  
-- Jeżeli objęty sojusznik to \<Krwiożerca>, dodatkowo nakłada 1 [Kwitnące Ciernie]  
+- Najpierw sojusznikom \<Krwiopijca>  
+- Jeżeli objęty sojusznik to \<Krwiopijca>, dodatkowo nakłada 1 [Kwitnące Ciernie]  
 - Jeżeli nie może zużyć [Krwawa uczta], zyskuje 5 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 
 *Od ulepszenia 2:* [Początek Walki] Sobie i Sojusznikowi z najwyższym Maks. HP zużywa do 20 [Krwawa uczta], nakłada 1 [Kwitnące Ciernie] za każde 10 zużytego [Krwawa uczta] (maks. 2 razy na turę)  
-- Najpierw sojusznikom \<Krwiożerca>  
-- Jeżeli objęty sojusznik to \<Krwiożerca>, dodatkowo nakłada 1 [Kwitnące Ciernie]  
+- Najpierw sojusznikom \<Krwiopijca>  
+- Jeżeli objęty sojusznik to \<Krwiopijca>, dodatkowo nakłada 1 [Kwitnące Ciernie]  
 - Jeżeli nie może zużyć [Krwawa uczta], zyskuje 5 [Krwawienie]  
 [Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 
 *Od ulepszenia 4:* [Początek Walki] Sobie i Sojusznikowi z najwyższym Maks. HP zużywa do 20 [Krwawa uczta], nakłada 1 [Kwitnące Ciernie] za każde 10 zużytego [Krwawa uczta] (maks. 2 razy na turę)  
-- Najpierw sojusznikom \<Krwiożerca>  
-- Jeżeli objęty sojusznik to \<Krwiożerca>, dodatkowo nakłada 1 [Kwitnące Ciernie]  
+- Najpierw sojusznikom \<Krwiopijca>  
+- Jeżeli objęty sojusznik to \<Krwiopijca>, dodatkowo nakłada 1 [Kwitnące Ciernie]  
 - Jeżeli nie może zużyć [Krwawa uczta], zyskuje 5 [Krwawienie]  
 [Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Krwawienie]  
@@ -1390,8 +1392,8 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 |          3 | Zazdrość | Przebicie |          4 |         +4 |      3 |           +2 |    1 |
 
 *Od ulepszenia 1:* [Początek Walki] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Wzrost Mocy Ataku], zużywa do 30 [Krwawa uczta], nakłada 1 [Kwitnące Ciernie] za każde 10 zużytego [Krwawa uczta] (maks. 2 razy na turę)  
-- Najpierw sojusznikom \<Krwiożerca>  
-- Jeżeli objęty sojusznik to \<Krwiożerca>, dodatkowo nakłada 1 [Wzrost Mocy Ataku] i 2 [Kwitnące Ciernie]  
+- Najpierw sojusznikom \<Krwiopijca>  
+- Jeżeli objęty sojusznik to \<Krwiopijca>, dodatkowo nakłada 1 [Wzrost Mocy Ataku] i 2 [Kwitnące Ciernie]  
 - Jeżeli nie może zużyć [Krwawa uczta], zyskuje 5 [Krwawienie]  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]  
@@ -1399,8 +1401,8 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 *Od ulepszenia 2:* [Początek Walki] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Wzrost Mocy Ataku], zużywa do 30 [Krwawa uczta], nakłada 1 [Kwitnące Ciernie] za każde 10 zużytego [Krwawa uczta] (maks. 2 razy na turę)  
-- Najpierw sojusznikom \<Krwiożerca>  
-- Jeżeli objęty sojusznik to \<Krwiożerca>, dodatkowo nakłada 1 [Wzrost Mocy Ataku] i 2 [Kwitnące Ciernie]  
+- Najpierw sojusznikom \<Krwiopijca>  
+- Jeżeli objęty sojusznik to \<Krwiopijca>, dodatkowo nakłada 1 [Wzrost Mocy Ataku] i 2 [Kwitnące Ciernie]  
 - Jeżeli nie może zużyć [Krwawa uczta], zyskuje 5 [Krwawienie]  
 [Przy Użyciu] Jeżeli cel ma 6+ [Krwawienie], Moc Monet +1  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Rozerwanie] celu o 2  
@@ -1409,8 +1411,8 @@ Moneta 3: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 Moneta 3: [Przy Trafieniu] Nakłada 1 [Krwawienie]
 
 *Od ulepszenia 4:* [Początek Walki] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Wzrost Mocy Ataku], zużywa do 30 [Krwawa uczta], nakłada 1 [Kwitnące Ciernie] za każde 10 zużytego [Krwawa uczta] (maks. 2 razy na turę)  
-- Najpierw sojusznikom \<Krwiożerca>  
-- Jeżeli objęty sojusznik to \<Krwiożerca>, dodatkowo nakłada 1 [Wzrost Mocy Ataku] i 2 [Kwitnące Ciernie]  
+- Najpierw sojusznikom \<Krwiopijca>  
+- Jeżeli objęty sojusznik to \<Krwiopijca>, dodatkowo nakłada 1 [Wzrost Mocy Ataku] i 2 [Kwitnące Ciernie]  
 - Jeżeli nie może zużyć [Krwawa uczta], zyskuje 5 [Krwawienie]  
 [Przy Użyciu] Moc Monet +1 za każde 6 [Krwawienie] celu (maks. 2)  
 Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Rozerwanie] celu o 2  
@@ -1493,7 +1495,7 @@ Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika [Krwawienie]
 *Od ulepszenia 4:* [Kontra Starciowa]  
 [Przy Użyciu] Zmniejsza Licznik [Krwawienie] o 3 u 2 Sojuszników (poza tą jednostką) z najwyższą wartością ([Krwawienie] x Licznik [Krwawienie]) i zwiększa [Krwawa uczta] o wartość (Moc [Krwawienie] przed zmniejszeniem x zmniejszony Licznik [Krwawienie])  
  - Jeżeli ten efekt zmniejszy Licznik [Krwawienie] do 0, [Krwawienie] wygasa  
- - Jeżeli objęty sojusznik to \<Krwiożerca>, zmniejsza jego Licznik [Krwawienie] o 2 więcej  
+ - Jeżeli objęty sojusznik to \<Krwiopijca>, zmniejsza jego Licznik [Krwawienie] o 2 więcej  
 [Wygrane Starcie] Zyskuje 4 [Kwitnące Ciernie]  
 Moneta 1: [Przy Trafieniu] Nakłada 2 [Krwawienie]  
 Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 1
@@ -1579,7 +1581,7 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                                       |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Wataha Heishou - Gałąź Si, H Corp.                                    |
+| Tagi                      | Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp.                    |
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20250515                                                              |
 
@@ -1731,7 +1733,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozerwanie],
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×0,5 (Odporna), Uderzenie ×2 (Zabójcza) |
 | Progi Przełamania (HP)    | 50%                                                                   |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | Korp. L                                                               |
+| Tagi                      | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                        |
 | Słowa kluczowe            | Ładunek, Zatonięcie                                                   |
 | Data aktualizacji         | 20250717                                                              |
 
@@ -2122,7 +2124,7 @@ Przy Poczytalności -30 lub niższej zamiast tego Monet Minus zyskują Moc Końc
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 70% / 35%                                                             |
 | Grzech wyróżniony         | Przygnębienie                                                         |
-| Przynależność             | R Corp.                                                               |
+| Tagi                      | R Corp.                                                               |
 | Słowa kluczowe            | Ładunek, Zatonięcie                                                   |
 | Data aktualizacji         | 20251218                                                              |
 
@@ -2292,7 +2294,7 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 | Odporności                | Cięcie ×1 (Zwykła), Przebicie ×2 (Zabójcza), Uderzenie ×0,5 (Odporna) |
 | Progi Przełamania (HP)    | 60% / 30%                                                             |
 | Grzech wyróżniony         | Obżar.                                                                |
-| Przynależność             | Serdeczny, Szkoła Fowizmu                                             |
+| Tagi                      | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu                        |
 | Słowa kluczowe            | Krwawienie, Zatonięcie                                                |
 | Data aktualizacji         | 20260416                                                              |
 
@@ -2572,19 +2574,19 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 
 ### 000 Dom Pająków: Piastun z Kciuka — Rodion
 
-| Parametr                  | Wartość bazowa                                                        |
-| ------------------------- | --------------------------------------------------------------------- |
-| Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
-| HP                        | 66 (+3,03 za poziom)                                                  |
-| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                 |
-| Poziom obrony             | poziom +0                                                             |
-| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza) |
-| Progi Przełamania (HP)    | 60%                                                                   |
-| Grzech wyróżniony         | Lenistwo                                                              |
-| Przynależność             | Kciuk, Dom Pająków, Siedem Rodzin                                     |
-| Słowa kluczowe            | Oparzenie, Drżenie                                                    |
-| Data aktualizacji         | 20260625                                                              |
+| Parametr                  | Wartość bazowa                                                                    |
+| ------------------------- | --------------------------------------------------------------------------------- |
+| Rzadkość                  | 000                                                                               |
+| Sezon                     | 7                                                                                 |
+| HP                        | 66 (+3,03 za poziom)                                                              |
+| Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                             |
+| Poziom obrony             | poziom +0                                                                         |
+| Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×1 (Zwykła), Uderzenie ×2 (Zabójcza)             |
+| Progi Przełamania (HP)    | 60%                                                                               |
+| Grzech wyróżniony         | Lenistwo                                                                          |
+| Tagi                      | Sottocapo, Palce, Wojna Dymna, Bohater Wojenny, Kciuk, Dom Pająków, Siedem Rodzin |
+| Słowa kluczowe            | Oparzenie, Drżenie                                                                |
+| Data aktualizacji         | 20260625                                                                          |
 
 #### Umiejętność 1 (×3): Colpi di Taglio
 
@@ -3039,7 +3041,7 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Drżenia] na wrogu,
 | Odporności                | Cięcie ×0,5 (Odporna), Przebicie ×2 (Zabójcza), Uderzenie ×1 (Zwykła) |
 | Progi Przełamania (HP)    | 70% / 30%                                                             |
 | Grzech wyróżniony         | Pycha                                                                 |
-| Przynależność             | Sisyphe                                                               |
+| Tagi                      | Sisyphe                                                               |
 | Słowa kluczowe            | Ładunek, Drżenie                                                      |
 | Data aktualizacji         | 20260924                                                              |
 

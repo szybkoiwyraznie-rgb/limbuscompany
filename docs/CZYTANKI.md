@@ -59,12 +59,12 @@ The chatter was what finally got me to open my eyes.      ← narracja: zwykły 
 # Limbus Company — Yi Sang: Identity
 ## Zakres i zasady odczytu        ← co znaczą liczby, czego nie ma (E.G.O, bonusy)
 ## Akta więźnia                   ← IntroduceCharacter
-## Katalog Identity               ← tabela: rzadkość, Identity, sezon, grzech, słowa kluczowe
+## Katalog Identity               ← tabela: rzadkość, Identity, sezon, grzech, tagi, słowa kluczowe
 ## Profile
 ### 00 Molar Office Fixer — Yi Sang
 | Parametr | Wartość bazowa |     ← rzadkość, sezon, HP (+za poziom), szybkość per ulepszenie,
                                     poziom obrony, odporności (×0,5 Endured…), progi Stagger,
-                                    grzech wyróżniony, przynależność, słowa kluczowe
+                                    grzech wyróżniony, tagi, słowa kluczowe
 #### Umiejętność 1 (×3): Stay Calm
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 *Od ulepszenia 2:* opis ze słowami kluczowymi ([Tremor], [On Use]) i opisy monet
@@ -77,9 +77,12 @@ Liczby pochodzą z tabel `StaticData` (lustro OpenLethe, tylko lokalnie — D-06
 opisy z `Localize`. Kolejne ulepszenia nadpisują tylko zmienione pola, więc
 narzędzie składa je kumulatywnie i pokazuje tylko wiersze, w których coś się
 zmienia.
-„Przynależność” to nazwy z `UnitKeyword_<KOD>` (np. Jurodiwi, Stowarzyszenie
-Seven) zamiast surowych kodów `associationList`; kod bez wpisu `X_CORP` →
-„Korp. X” (E-101).
+„Tagi” to cechy Tożsamości pokazywane w grze: `unitKeywordList` +
+`associationList` po nazwach z `UnitKeyword_<KOD>` (np. Meursault, Młodszy Brat
+Środkowego Palca: Palce, Środkowy Palec). Kody bez nazwy w plikach gry (`SMALL`,
+`SALSOO`, `BASE_APPEARANCE`…) są techniczne i gra ich nie pokazuje — pomijane;
+przynależność bez wpisu `X_CORP` → „X Corp.” (E-101, E-117). Tagi są też
+kolumną „Katalogu Identity”.
 
 ## Układ pliku E.G.O
 

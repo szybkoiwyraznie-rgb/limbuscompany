@@ -2835,3 +2835,37 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `3 133 879` B, SHA-256 `9a2a5ff3…1269`; zmienione 17 plików: historie i pliki
   ID 8 Grzeszników, spis). v47 i v41 przeniesione do kosza.
 
+## E-117 · 2026-12-05 · Tagi Tożsamości w plikach ID + K21 — patch v49, Czytanki v43
+
+- **Prośba Właściciela:** „Każda Tożsamość (ID) ma w grze tagi. Przykładowo
+  Meursault Młodszy Brat Środkowego Palca ma 'palce' 'środkowy' → chciałbym,
+  żebyś te tagi podawał w czytance w plikach identity*.”
+- **Źródło:** tagi w grze to `unitKeywordList` + `associationList` z tabeli
+  `personality` (StaticData), nazwy z `UnitKeyword_<KOD>` (wszystkie pliki
+  rodziny `UnitKeyword*`). Kody bez nazwy w plikach gry (`SMALL` — 195 z 197
+  Tożsamości, `BASE_APPEARANCE`, `SALSOO`, `BUTLER`, `SPIDER_HOUSE_FATHER`…)
+  są techniczne i gra ich nie pokazuje — pomijane. Przynależność bez wpisu
+  (`L_CORP`) → „L Corp.” (dawniej „Korp. L” — forma sprzed K16).
+- **`tools/build_profiles.py`:** wiersz „Tagi” w tabeli parametrów (zamiast
+  „Przynależność”, która jest jego częścią) i kolumna „Tagi” w „Katalogu
+  Identity”; objaśnienie w „Zakresie”. Test `test_story_tools.test_profile`.
+  `docs/CZYTANKI.md` zaktualizowane.
+- **K21 (AI):** nazwy tagów to wyłącznie teksty AI; część różniła się od form
+  Tłumacza. Tabela `paczki_ai/K21_tagi_tozsamosci.tsv`, `korekta_ai.py
+  podmiany` → `zwrotki/ai/K21_tagi_tozsamosci/` (72 wpisy): 혈귀 Krwiożerca →
+  **Krwiopijca** (z odmianą, także w umiejętnościach, nazwach wrogów, filtrze
+  składu i Notatkach Dantego; przymiotnik „krwiożerczy” = 살기/흡혈 갈망 bez
+  zmian), 권속 Pokrewny → **krewniak** („Drugi krewniak”, „(Wyższy krewniak)”),
+  중지/약지 Środkowy/Serdeczny → **Środkowy/Serdeczny Palec** (tylko tagi),
+  갈고리 사무소 Biuro Haka → **Biuro Hak**, 지혜성 Gwiazda Dihui → **Gwiazda
+  Mądrości Ziemi**, 신탁 대행자 → **Pełnomocnik wyroczni**, 구 G사 → **Dawne G
+  Corp.**, 피쿼드호 → **Pequod**, E.G.O 장비 → **Sprzęt E.G.O**. „Wołanie
+  Pokrewnych” (동족의 부름) to inne słowo — bez zmian.
+- **Nie zmienione (do decyzji):** angielskie „Bloodfiend”/„Kindred” w kilku
+  tekstach AI (przewodnik Anomalii a1c7p3/mowe, pasywki wrogów a1c7, ~25
+  wystąpień) — wymagają ręcznej odmiany.
+- **Kontrola:** `rebuild_store.py --check` OK, testy OK, `check_repository` OK.
+- **Wydanie:** patch v49 (`7 651 769` B, SHA-256 `31832a6e…fb90`, `131 360 /
+  193 512` = `67,88%` bez zmian — korekty, nie nowe przekłady); Czytanki v43
+  (112 MD, `3 138 121` B, SHA-256 `c4259662…9c96`). v48 i v42 do kosza.
+

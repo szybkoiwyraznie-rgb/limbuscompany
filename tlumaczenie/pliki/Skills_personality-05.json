@@ -1687,7 +1687,7 @@
       "origin": "ai"
     },
     "dataList[id=1051301].levelList[level=1].desc": {
-      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiożerca>(Wyższy Pokrewny)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]",
+      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiopijca>(Wyższy krewniak)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]",
       "kr_sha256": "a71f4754ea0b75fa225a3c1ea281343f7f3be7868ce1a06e4ea99722def4a3e4",
       "en_sha256": "5d57de40a945917f4d2a9060d222a0392dd3a7b605beb63655c96925eadebb0c",
       "origin": "ai"
@@ -1716,7 +1716,7 @@
       "origin": "ai"
     },
     "dataList[id=1051301].levelList[level=2].desc": {
-      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiożerca>(Wyższy Pokrewny)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 4+ [Laceration], Moc Monet +1</style>",
+      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiopijca>(Wyższy krewniak)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 4+ [Laceration], Moc Monet +1</style>",
       "kr_sha256": "fb5c1ec474ef6008b7e6ed18aa5c7545b3520161a09a8245684817e8197f1e28",
       "en_sha256": "8818a9ac4606c82b2c89b546cf13899130a8771ad70908ba361d90713fc37c97",
       "origin": "ai"
@@ -1745,7 +1745,7 @@
       "origin": "ai"
     },
     "dataList[id=1051301].levelList[level=4].desc": {
-      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiożerca>(Wyższy Pokrewny)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]\n[WhenUse] Jeżeli cel ma 4+ [Laceration], Moc Monet +1\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 3+ Licznika [Laceration], Moc Końcowa +1</style>",
+      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najniższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiopijca>(Wyższy krewniak)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]\n[WhenUse] Jeżeli cel ma 4+ [Laceration], Moc Monet +1\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 3+ Licznika [Laceration], Moc Końcowa +1</style>",
       "kr_sha256": "e6e2f21f35cbff481c1537b3f7109c0296063b04eff05555450b8de67dc26728",
       "en_sha256": "d91f5c1308ff5323a590f76dcf82c6913745c89cda11f2440f5d1e4605208ecc",
       "origin": "ai"
@@ -1774,7 +1774,7 @@
       "origin": "ai"
     },
     "dataList[id=1051302].levelList[level=1].desc": {
-      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najwyższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiożerca>(Wyższy Pokrewny)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]",
+      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najwyższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiopijca>(Wyższy krewniak)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]",
       "kr_sha256": "b0131c3fb81c7c080317db3a1df9bb3e6bb03d9ef23eff49502a6f2af951df9d",
       "en_sha256": "08273ab6729426f93833788f03f569c9e85af2c5ec2ae2e2bf66aa2b6ee30226",
       "origin": "ai"
@@ -1803,7 +1803,7 @@
       "origin": "ai"
     },
     "dataList[id=1051302].levelList[level=2].desc": {
-      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najwyższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiożerca>(Wyższy Pokrewny)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] Jeżeli cel ma 3+ Licznika [Laceration], Moc Końcowa +1</style>",
+      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najwyższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiopijca>(Wyższy krewniak)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] Jeżeli cel ma 3+ Licznika [Laceration], Moc Końcowa +1</style>",
       "kr_sha256": "40b2fc58a28264aad238906d99223f41032f3bfff87eaab263ce40ac97df1b8b",
       "en_sha256": "3e19928d78cf63f70bb8664b3a98e04fa9728aaf5e265c09c62502f72cd8007d",
       "origin": "ai"
@@ -1844,7 +1844,7 @@
       "origin": "ai"
     },
     "dataList[id=1051302].levelList[level=4].desc": {
-      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najwyższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiożerca>(Wyższy Pokrewny)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]\n[WhenUse] Moc Monet +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <style=\"highlight\">Moc Końcowa +1 za każde 3 Licznika [Laceration] celu (maks. 2)</style>\n<style=\"highlight\">[WhenUse] Zadaje +10% obrażeń za każde 1 [BloodArmorMeursault] (maks. 30%)</style>",
+      "pl": "[WhenUse] Na sobie i 1 Sojuszniku z najwyższym Maks. HP zużywa do 10 [BloodDinner], nakładając 1 [BloodArmorMeursault] za każde 5 zużytego [BloodDinner] (1 raz na turę; wyłączając sojuszników z maks. stosem)\n- Namierza najpierw sojuszników z frakcji <La Manchaland> i <Krwiopijca>(Wyższy krewniak)\n- Jeżeli dotknięty sojusznik jest z frakcji <La Manchaland>, nakłada dodatkowo 1 [BloodArmorMeursault]\n- Jeżeli nie zdołała zużyć [BloodDinner], zyskuje 10 [Laceration]\n[WhenUse] Moc Monet +1 za każde 4 [Laceration] celu (maks. 2)\n[WhenUse] <style=\"highlight\">Moc Końcowa +1 za każde 3 Licznika [Laceration] celu (maks. 2)</style>\n<style=\"highlight\">[WhenUse] Zadaje +10% obrażeń za każde 1 [BloodArmorMeursault] (maks. 30%)</style>",
       "kr_sha256": "bce614910b2dd3a9fcefca69f79b2308148160d0ebf7286897021735e5821c89",
       "en_sha256": "4273467ac58394b21e60a375b7af217348503628d025a9749686e3119045705f",
       "origin": "ai"
@@ -1903,7 +1903,7 @@
       "origin": "ai"
     },
     "dataList[id=1051303].levelList[level=3].desc": {
-      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 40% zadanych obrażeń HP (maks. 50 na Umiejętność)\n[BeforeUse] Przy 5 [BloodArmorMeursault] uruchamia się jako „Ouvertüre”\n[WhenUse] Moc Monet +1 za każde 6 [Laceration] celu (maks. 2)\n[WhenUse] Nakłada 1 [BloodArmorMeursault] na siebie i (najwyższy Rezonans / N) sojuszników (2 razy na turę; maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)\n[EndSkill] Jeżeli cel zostanie pokonany, zwiększa [BloodDinner] dodatkowo o 20 (1 raz na turę)",
+      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 40% zadanych obrażeń HP (maks. 50 na Umiejętność)\n[BeforeUse] Przy 5 [BloodArmorMeursault] uruchamia się jako „Ouvertüre”\n[WhenUse] Moc Monet +1 za każde 6 [Laceration] celu (maks. 2)\n[WhenUse] Nakłada 1 [BloodArmorMeursault] na siebie i (najwyższy Rezonans / N) sojuszników (2 razy na turę; maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiopijca>(Wyżsi krewniacy); wyłączając sojuszników z maks. stosem)\n[EndSkill] Jeżeli cel zostanie pokonany, zwiększa [BloodDinner] dodatkowo o 20 (1 raz na turę)",
       "kr_sha256": "5072b9d64cf9e5368cee0e3ba2d23ed4a423350d9345da96ecf5e663adad0d81",
       "en_sha256": "486e1f154bf1bf8dfd9687e0d2f97c91ec5ae8de07fb081eeed691387ed50db0",
       "origin": "ai"
@@ -1968,7 +1968,7 @@
       "origin": "ai"
     },
     "dataList[id=1051303].levelList[level=4].desc": {
-      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 40% zadanych obrażeń HP (maks. <style=\"highlight\">80</style> na Umiejętność)\n[BeforeUse] Przy 5 [BloodArmorMeursault] uruchamia się jako „Ouvertüre”\n[WhenUse] Moc Monet +1 za każde 6 [Laceration] celu (maks. 2)\n<style=\"highlight\">[WhenUse] Zadaje +10% obrażeń za każde 2 Licznika [Laceration] celu (maks. 40%)</style>\n[WhenUse] Nakłada 1 [BloodArmorMeursault] na siebie i (najwyższy Rezonans / N) sojuszników (2 razy na turę; maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)\n<style=\"highlight\">- Jeżeli był to Rezonans Żądzy, nakłada dodatkowo 2 [BloodArmorMeursault] na 2 sojuszników z najniższym Maks. HP</style>\n[EndSkill] Jeżeli cel zostanie pokonany, zwiększa [BloodDinner] dodatkowo o 20 (1 raz na turę)",
+      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 40% zadanych obrażeń HP (maks. <style=\"highlight\">80</style> na Umiejętność)\n[BeforeUse] Przy 5 [BloodArmorMeursault] uruchamia się jako „Ouvertüre”\n[WhenUse] Moc Monet +1 za każde 6 [Laceration] celu (maks. 2)\n<style=\"highlight\">[WhenUse] Zadaje +10% obrażeń za każde 2 Licznika [Laceration] celu (maks. 40%)</style>\n[WhenUse] Nakłada 1 [BloodArmorMeursault] na siebie i (najwyższy Rezonans / N) sojuszników (2 razy na turę; maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiopijca>(Wyżsi krewniacy); wyłączając sojuszników z maks. stosem)\n<style=\"highlight\">- Jeżeli był to Rezonans Żądzy, nakłada dodatkowo 2 [BloodArmorMeursault] na 2 sojuszników z najniższym Maks. HP</style>\n[EndSkill] Jeżeli cel zostanie pokonany, zwiększa [BloodDinner] dodatkowo o 20 (1 raz na turę)",
       "kr_sha256": "8cedd0655b4c55e433b2a4ed69f3d3e328ceb2c68b8315b44fe0ca185e673ff3",
       "en_sha256": "a53d6b0fc6a07a948f639c336707621281f97e8f47acae35b3be77d602b6ee43",
       "origin": "ai"
@@ -2008,7 +2008,7 @@
       "origin": "ai"
     },
     "dataList[id=1051304].levelList[level=4].desc": {
-      "pl": "[DuelCounter]\n<style=\"highlight\">[WhenUse] Nakłada 5 [Laceration] na 2 sojuszników, łącznie z tą jednostką, i aktywuje go 1 raz; następnie zmniejsza ich Licznik [Laceration] o 1 (1 raz na turę; najpierw sojusznicy z największą liczbą [BloodArmorMeursault]; nie uruchamia się u Wyższych Pokrewnych; te obrażenia nie obniżają HP sojuszników poniżej 1)</style>\n[WinDuel] Zyskuje 1 [BloodArmorMeursault] (2 razy na turę)",
+      "pl": "[DuelCounter]\n<style=\"highlight\">[WhenUse] Nakłada 5 [Laceration] na 2 sojuszników, łącznie z tą jednostką, i aktywuje go 1 raz; następnie zmniejsza ich Licznik [Laceration] o 1 (1 raz na turę; najpierw sojusznicy z największą liczbą [BloodArmorMeursault]; nie uruchamia się u Wyższych krewniaków; te obrażenia nie obniżają HP sojuszników poniżej 1)</style>\n[WinDuel] Zyskuje 1 [BloodArmorMeursault] (2 razy na turę)",
       "kr_sha256": "9a894cd03ffac28965f8e959ae03ef8246e3ca08906d25a46482dd9eeba1306c",
       "en_sha256": "86d92f55b7463b3b9c5fc71947a6e5dab933ce5058acf4e9d509bf67abc89f76",
       "origin": "ai"
@@ -2073,7 +2073,7 @@
       "origin": "ai"
     },
     "dataList[id=1051305].levelList[level=3].desc": {
-      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 85 na Umiejętność)\n[WhenUse] Moc Starcia +2 za każde 3 [Laceration] głównego celu (maks. 8)\n[WhenUse] Zadaje +5% obrażeń za każde 2 Licznika [Laceration] głównego celu (maks. 20%)\n[WhenUse] Nakłada 2 [BloodArmorMeursault] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)\n[EndSkill] Zużywa całe własne [BloodArmorMeursault]\n[EndSkill] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)",
+      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. 85 na Umiejętność)\n[WhenUse] Moc Starcia +2 za każde 3 [Laceration] głównego celu (maks. 8)\n[WhenUse] Zadaje +5% obrażeń za każde 2 Licznika [Laceration] głównego celu (maks. 20%)\n[WhenUse] Nakłada 2 [BloodArmorMeursault] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiopijca>(Wyżsi krewniacy); wyłączając sojuszników z maks. stosem)\n[EndSkill] Zużywa całe własne [BloodArmorMeursault]\n[EndSkill] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)",
       "kr_sha256": "ce1a615f379cf0a066ec4e233b1607b01a594edb9b7e63d7a5f1e2b604806a1b",
       "en_sha256": "ad34c3400f82b438c5e5ee09245a187904825f8374cd726f159bb5887a988410",
       "origin": "ai"
@@ -2144,7 +2144,7 @@
       "origin": "ai"
     },
     "dataList[id=1051305].levelList[level=4].desc": {
-      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. <style=\"highlight\">100</style> na Umiejętność)\n[WhenUse] Moc Starcia +2 za każde 3 [Laceration] głównego celu (maks. 8)\n[WhenUse] Zadaje +<style=\"highlight\">10</style>% obrażeń za każde 2 Licznika [Laceration] głównego celu (maks. <style=\"highlight\">40</style>%)\n[WhenUse] Nakłada 2 [BloodArmorMeursault] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiożerca>(Wyżsi Pokrewni); wyłączając sojuszników z maks. stosem)\n<style=\"highlight\">- Jeżeli był to Rezonans Żądzy, nakłada dodatkowo 1 [BloodArmorMeursault]</style>\n[EndSkill] Zużywa całe własne [BloodArmorMeursault]\n[EndSkill] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)",
+      "pl": "Przy trafieniu tą Umiejętnością odzyskuje HP równe 50% zadanych obrażeń HP (maks. <style=\"highlight\">100</style> na Umiejętność)\n[WhenUse] Moc Starcia +2 za każde 3 [Laceration] głównego celu (maks. 8)\n[WhenUse] Zadaje +<style=\"highlight\">10</style>% obrażeń za każde 2 Licznika [Laceration] głównego celu (maks. <style=\"highlight\">40</style>%)\n[WhenUse] Nakłada 2 [BloodArmorMeursault] na (najwyższy Rezonans / N) innych sojuszników (maks. 4 sojuszników; najpierw <La Manchaland>, następnie <Krwiopijca>(Wyżsi krewniacy); wyłączając sojuszników z maks. stosem)\n<style=\"highlight\">- Jeżeli był to Rezonans Żądzy, nakłada dodatkowo 1 [BloodArmorMeursault]</style>\n[EndSkill] Zużywa całe własne [BloodArmorMeursault]\n[EndSkill] Jeżeli ta Umiejętność pokonała cel, zwiększa Krwawą ucztę dodatkowo o 10 za każdego pokonanego (1 raz na turę)",
       "kr_sha256": "93ab8e6d0351919e189808b4ac76f5a365d04ed2201caa19240ba876273865dd",
       "en_sha256": "3d08eedc232829826d83c05b5dd9332542bb018fa8a976853b803255fee300ae",
       "origin": "ai"

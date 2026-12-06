@@ -73,7 +73,7 @@ class StoryToolsTests(unittest.TestCase):
              "breakSection": {"sectionList": [60, 30]},
              "resistInfo": {"atkResistList": [{"type": "SLASH", "value": 0.5}, {"type": "HIT", "value": 2}]},
              "attributeList": [{"skillId": 1000101, "number": 3}], "skillKeywordList": ["Burn"],
-             "associationList": ["SYNTH"]}]})
+             "unitKeywordList": ["FINGER", "SMALL"], "associationList": ["SYNTH", "Q_CORP"]}]})
         _write(sd / "personality-passive" / "pp.json", {"list": [
             {"personalityID": 10001, "battlePassiveList": [{"level": 2, "passiveIDList": [1000101]}]}]})
         _write(sd / "passive" / "passive.json", {"list": [
@@ -100,6 +100,8 @@ class StoryToolsTests(unittest.TestCase):
             _write(base / f"{p}Personalities.json", {"dataList": [
                 {"id": 10001, "title": f"Synthetic\\nOffice {lang}", "name": f"Hero {lang}", "desc": "Invented"}]})
             _write(base / f"{p}Characters.json", {"dataList": [{"id": 1, "name": f"Hero {lang}"}]})
+            _write(base / f"{p}UnitKeyword.json", {"dataList": [{"id": "UnitKeyword_SYNTH", "content": "Synth Office"}]})
+            _write(base / f"{p}UnitKeyword-a1c9p1.json", {"dataList": [{"id": "UnitKeyword_FINGER", "content": "The Fingers"}]})
             _write(base / f"{p}Skills_personality-01.json", {"dataList": [{"id": 1000101, "levelList": [
                 {"level": 1, "name": f"Cut {lang}", "desc": "[WhenUse] Inflict 1 [Burn]",
                  "coinlist": [{}, {"coindescs": [{"desc": "[OnSucceedAttack] Gain 1 [Burn]"}]}]}]}]})
@@ -171,6 +173,10 @@ class StoryToolsTests(unittest.TestCase):
         self.assertIn("| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 |", text)
         self.assertIn("Slash ×0,5 (Endured)", text)
         self.assertIn("| Sezon | wydarzenie 9104 |", text)
+        # tagi jak w grze: unitKeywordList + associationList; SMALL (bez nazwy) pomijany (E-117)
+        self.assertIn("| Tagi | The Fingers, Synth Office, Q Corp. |", text)
+        self.assertNotIn("Small", text)
+        self.assertIn("| Wrath | The Fingers, Synth Office, Q Corp. | Burn |", text)
         self.assertIn("| 1 | Wrath | Slash | 4 | +2 | 2 | +0 | 1 |", text)
         self.assertIn("| 3 | Wrath | Slash | 5 | +2 | 2 | +0 | 1 |", text)
         self.assertIn("[On Use] Inflict 1 [Burn]", text)

@@ -967,7 +967,7 @@
       "origin": "ai"
     },
     "dataList[id=1091101].levelList[level=1].desc": {
-      "pl": "[StartBattle] Sobie i Sojusznikowi z najwyższym Maks. HP zużywa do 20 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiożerca>\n- Jeżeli objęty sojusznik to <Krwiożerca>, dodatkowo nakłada 1 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]",
+      "pl": "[StartBattle] Sobie i Sojusznikowi z najwyższym Maks. HP zużywa do 20 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiopijca>\n- Jeżeli objęty sojusznik to <Krwiopijca>, dodatkowo nakłada 1 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]",
       "kr_sha256": "c3ece0b3a257ae7104e3787698c5e00424287fd93ff210b51c5e0a62a0125435",
       "en_sha256": "e1606557e4c7b30411d6ac8126bf11a5722867c31efcc41763f023c618c155ce",
       "origin": "ai"
@@ -990,7 +990,7 @@
       "origin": "ai"
     },
     "dataList[id=1091101].levelList[level=2].desc": {
-      "pl": "[StartBattle] Sobie i Sojusznikowi z najwyższym Maks. HP zużywa do 20 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiożerca>\n- Jeżeli objęty sojusznik to <Krwiożerca>, dodatkowo nakłada 1 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 6+ [Laceration], Moc Monet +1</style>",
+      "pl": "[StartBattle] Sobie i Sojusznikowi z najwyższym Maks. HP zużywa do 20 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiopijca>\n- Jeżeli objęty sojusznik to <Krwiopijca>, dodatkowo nakłada 1 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 6+ [Laceration], Moc Monet +1</style>",
       "kr_sha256": "bd9bd487f7806b490d47a7600d5244a631243d63120882266eb28a56abbe7f49",
       "en_sha256": "4df3e29d7201187374ed24e5dfbd4334b2bb18ceace9c3583e679b8fbf061ad7",
       "origin": "ai"
@@ -1013,7 +1013,7 @@
       "origin": "ai"
     },
     "dataList[id=1091101].levelList[level=4].desc": {
-      "pl": "[StartBattle] Sobie i Sojusznikowi z najwyższym Maks. HP zużywa do 20 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiożerca>\n- Jeżeli objęty sojusznik to <Krwiożerca>, dodatkowo nakłada 1 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 [Laceration] celu (maks. 2)</style>",
+      "pl": "[StartBattle] Sobie i Sojusznikowi z najwyższym Maks. HP zużywa do 20 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiopijca>\n- Jeżeli objęty sojusznik to <Krwiopijca>, dodatkowo nakłada 1 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 [Laceration] celu (maks. 2)</style>",
       "kr_sha256": "c3d24f7e6fd4c5e35a206c859c2cf5731e6d68d556e90ba58e672845cdf94a96",
       "en_sha256": "f82f8cd3669d285be70f62882c6ea8589146ff431ffd90de37670f23bbce619b",
       "origin": "ai"
@@ -1048,7 +1048,7 @@
       "origin": "ai"
     },
     "dataList[id=1091102].levelList[level=1].desc": {
-      "pl": "[StartBattle] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Enhancement], zużywa do 30 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiożerca>\n- Jeżeli objęty sojusznik to <Krwiożerca>, dodatkowo nakłada 1 [Enhancement] i 2 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]",
+      "pl": "[StartBattle] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Enhancement], zużywa do 30 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiopijca>\n- Jeżeli objęty sojusznik to <Krwiopijca>, dodatkowo nakłada 1 [Enhancement] i 2 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]",
       "kr_sha256": "b6ca0c962f0518cb1369716e4578a68482186fc27b9e8ab598f6afa064f926c3",
       "en_sha256": "8a9bd54f89cddc1d1fbd533e7089bd3b99a2d56b1e7026308499021a2c48b8aa",
       "origin": "ai"
@@ -1083,7 +1083,7 @@
       "origin": "ai"
     },
     "dataList[id=1091102].levelList[level=2].desc": {
-      "pl": "[StartBattle] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Enhancement], zużywa do 30 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiożerca>\n- Jeżeli objęty sojusznik to <Krwiożerca>, dodatkowo nakłada 1 [Enhancement] i 2 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 6+ [Laceration], Moc Monet +1</style>",
+      "pl": "[StartBattle] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Enhancement], zużywa do 30 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiopijca>\n- Jeżeli objęty sojusznik to <Krwiopijca>, dodatkowo nakłada 1 [Enhancement] i 2 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]\n<style=\"highlight\">[WhenUse] Jeżeli cel ma 6+ [Laceration], Moc Monet +1</style>",
       "kr_sha256": "55308530df0c9777e2c00e43d406623ec93a77279d6d9130559ecf82ab7555ef",
       "en_sha256": "61d084d0b3acbcdf7a630cf98ed4d66d3c2003694a1564427731a7d37afa347c",
       "origin": "ai"
@@ -1118,7 +1118,7 @@
       "origin": "ai"
     },
     "dataList[id=1091102].levelList[level=4].desc": {
-      "pl": "[StartBattle] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Enhancement], zużywa do 30 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiożerca>\n- Jeżeli objęty sojusznik to <Krwiożerca>, dodatkowo nakłada 1 [Enhancement] i 2 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 [Laceration] celu (maks. 2)</style>",
+      "pl": "[StartBattle] Sobie i Sojusznikowi z najniższym Maks. HP nakłada 1 [Enhancement], zużywa do 30 [BloodDinner], nakłada 1 [BloomingThornsRodionFirst] za każde 10 zużytego [BloodDinner] (maks. 2 razy na turę)\n- Najpierw sojusznikom <Krwiopijca>\n- Jeżeli objęty sojusznik to <Krwiopijca>, dodatkowo nakłada 1 [Enhancement] i 2 [BloomingThornsRodionFirst]\n- Jeżeli nie może zużyć [BloodDinner], zyskuje 5 [Laceration]\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 [Laceration] celu (maks. 2)</style>",
       "kr_sha256": "a7ee86c585846c7751249b1a18f39d836af6bd8496120c46f8fa242bf390b15d",
       "en_sha256": "ebc4e9d2b24a631afb19dad3cfa12fb4d837bbb87db4b26cd44ec98c299bef73",
       "origin": "ai"
@@ -1258,7 +1258,7 @@
       "origin": "ai"
     },
     "dataList[id=1091104].levelList[level=4].desc": {
-      "pl": "[DuelCounter]\n[WhenUse] Zmniejsza Licznik [Laceration] o 3 u 2 Sojuszników (poza tą jednostką) z najwyższą wartością ([Laceration] x Licznik [Laceration]) i zwiększa [BloodDinner] o wartość (Moc [Laceration] przed zmniejszeniem x zmniejszony Licznik [Laceration])\n - Jeżeli ten efekt zmniejszy Licznik [Laceration] do 0, [Laceration] wygasa\n<style=\"highlight\"> - Jeżeli objęty sojusznik to <Krwiożerca>, zmniejsza jego Licznik [Laceration] o 2 więcej</style>\n[WinDuel] Zyskuje 4 [BloomingThornsRodionFirst]",
+      "pl": "[DuelCounter]\n[WhenUse] Zmniejsza Licznik [Laceration] o 3 u 2 Sojuszników (poza tą jednostką) z najwyższą wartością ([Laceration] x Licznik [Laceration]) i zwiększa [BloodDinner] o wartość (Moc [Laceration] przed zmniejszeniem x zmniejszony Licznik [Laceration])\n - Jeżeli ten efekt zmniejszy Licznik [Laceration] do 0, [Laceration] wygasa\n<style=\"highlight\"> - Jeżeli objęty sojusznik to <Krwiopijca>, zmniejsza jego Licznik [Laceration] o 2 więcej</style>\n[WinDuel] Zyskuje 4 [BloomingThornsRodionFirst]",
       "kr_sha256": "f928b6cd4bd09b4419321f75d0cc76fc4ee0139f2542feb038ccb25ca6e6d06a",
       "en_sha256": "39bbe3f67b789261da20c3626790c75b2cdf83d075592315c2e992b1bbe6c15a",
       "origin": "ai"

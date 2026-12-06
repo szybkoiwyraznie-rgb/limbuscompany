@@ -105,7 +105,7 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 
 ### Hasła — zestaw 9
 
-- **Krwiożercy**
+- **Krwiopijcy**
 - **LCE**
 - **M Corp.**
 - **X Corp.**
@@ -1887,29 +1887,29 @@ Tak jak mówiła Ishmael… zastanawiam się, czy nie za wcześnie na Wielkie Je
 
 - Czyli potwory są i w Mieście, i poza nim; nie wiem, jak to sklasyfikować.
 
-## Krwiożercy
+## Krwiopijcy
 
 ### Zapiski #1 - 984.12.27
 
 - To nie Anomalie ani potwory. Gdybym miał ich opisać etykietą, powiedziałbym, że są najbliższe Zniekształceniom, ale to ledwie naciągane skojarzenie. Liderka Zespołu LCD Moses też powiedziała, że to fundamentalnie różne istoty, więc… no, chyba raczej nie.
 
-- Wszyscy Krwiożercy mają czerwone oczy. Ale to nie najłatwiejsza metoda odróżnienia ich od ludzi, bo to też najczęstszy kolor bojowych wszczepień ocznych. I byłoby to całkowicie bezużyteczne, gdyby wymienili całą głowę na protezę, jak ja.
+- Wszyscy Krwiopijcy mają czerwone oczy. Ale to nie najłatwiejsza metoda odróżnienia ich od ludzi, bo to też najczęstszy kolor bojowych wszczepień ocznych. I byłoby to całkowicie bezużyteczne, gdyby wymienili całą głowę na protezę, jak ja.
 
 - Mają silne zdolności regeneracyjne, więc zabicie ich jest strasznie trudne, jeśli mają dość krwi do skonsumowania. Jednym ze sposobów, by powstrzymać ich regenerację, jest jednak zmiażdżenie im głowy… Mieliśmy z tego piekło na pokładzie pociągu Warp, dzięki unikatowości środowiska pociągu, która czyniła to opcję nieosiągalną dla nas.
 
 - Głowa naprawdę zdaje się być kluczowym elementem sprawności tych metod „regeneracji”. Głowa musiała być nienaruszona, żeby Ubezpieczenie Na Życie działało, żeby ampułki K Corp. działały, i tak dalej. …No, konkretnie mózg.
 
-- Wszyscy mają przytłaczające pragnienie krwi. Krwiożercy z La Manchaland podobno próbowali konsumować Hemobary ze sztucznymi albo zwierzęcymi dodatkami krwi jako substytut, ale… wygląda na to, że tylko płynąca krew potrafi naprawdę zaspokoić ich głód i wyrzenie.
+- Wszyscy mają przytłaczające pragnienie krwi. Krwiopijcy z La Manchaland podobno próbowali konsumować Hemobary ze sztucznymi albo zwierzęcymi dodatkami krwi jako substytut, ale… wygląda na to, że tylko płynąca krew potrafi naprawdę zaspokoić ich głód i wyrzenie.
 
 - Mogliby to przezwyciężyć, gdyby samo pragnienie zostało zapomniane, ale… znalezienie wód rzeki Lethe, która służy dokładnie tej funkcji, nie zdaje się być najłatwiejszym zadaniem. Gdzie na świecie fikserka ze wspomnień Don Quixote, Bari, znalazła taką rzecz?
 
-- Obok tego pragnienia krwi zdają się mieć też silne pragnienie rozmnóżki swojej „Rodziny”. Zdaje się… „Sancho” była nietypowa tym, że nie stworzyła własnej Rodziny. Generacje Kindred różnicuje oddzielenie od First Kindred, a po przyjęciu w poczet Rodziny zaczynają naprawdę o siebie dbać i traktować się nawzajem jak… no, rodzina.
+- Obok tego pragnienia krwi zdają się mieć też silne pragnienie rozmnóżki swojej „Rodziny”. Zdaje się… „Sancho” była nietypowa tym, że nie stworzyła własnej Rodziny. Pokolenia krewniaków różnicuje oddzielenie od Pierwszego krewniaka, a po przyjęciu w poczet Rodziny zaczynają naprawdę o siebie dbać i traktować się nawzajem jak… no, rodzina.
 
-- Rosynant maskuje bardziej oczywiste rysy Krwiożerczej Don Quixote i częściowo tłumi jej pragnienie krwi. Ale o Rosynant wciąż dużo nie wiemy — jak działa albo czy ma coś wspólnego z ciałem „Don Quixote”, które wciąż jest w P Corp…
+- Rosynant maskuje bardziej oczywiste rysy Don Quixote jako Krwiopijcy i częściowo tłumi jej pragnienie krwi. Ale o Rosynant wciąż dużo nie wiemy — jak działa albo czy ma coś wspólnego z ciałem „Don Quixote”, które wciąż jest w P Corp…
 
-- Ale i tak nie może w pełni stłumić jej naturalnych instynktów, jak pragnienia krwi i rozmnóżki Rodziny, więc Don Quixote znosi to wszystko czystą siłą woli. Zastanawia mnie jednak… co takiego różni naszą Don Quixote od First Kindred Don Quixote, że mają tak silną odporność na pragnienie krwi w porównaniu z innymi Krwiożerczymi?
+- Ale i tak nie może w pełni stłumić jej naturalnych instynktów, jak pragnienia krwi i rozmnóżki Rodziny, więc Don Quixote znosi to wszystko czystą siłą woli. Zastanawia mnie jednak… co takiego różni naszą Don Quixote od Don Quixote — Pierwszego krewniaka, że mają tak silną odporność na pragnienie krwi w porównaniu z innymi Krwiopijcami?
 
-- Centrala Limbus Company wysyła Don Quixote stałe dostawy wysokiej jakości torebek z krwią. Kiedy zapytałem, czemu nie zrobili tego samego w La Manchaland, odpowiedziała, że to po prostu kwestia popytu ogromnie przewyższającego podaż — było po prostu za dużo Krwiożerczych do nakarmienia w porównaniu z ilością krwi, jaką mogli pobrać od chętnych odwiedzających. I właśnie dlatego musieli rozwinąć Hemobary, by zaspokoić popyt przy jak najmniejszej ilości krwi. Poza tym… mam przeczucie, że i tak pewnie by się nie udało… nawet gdyby mieli dość torebek z krwią…
+- Centrala Limbus Company wysyła Don Quixote stałe dostawy wysokiej jakości torebek z krwią. Kiedy zapytałem, czemu nie zrobili tego samego w La Manchaland, odpowiedziała, że to po prostu kwestia popytu ogromnie przewyższającego podaż — było po prostu za dużo Krwiopijców do nakarmienia w porównaniu z ilością krwi, jaką mogli pobrać od chętnych odwiedzających. I właśnie dlatego musieli rozwinąć Hemobary, by zaspokoić popyt przy jak najmniejszej ilości krwi. Poza tym… mam przeczucie, że i tak pewnie by się nie udało… nawet gdyby mieli dość torebek z krwią…
 
 ## Znak
 

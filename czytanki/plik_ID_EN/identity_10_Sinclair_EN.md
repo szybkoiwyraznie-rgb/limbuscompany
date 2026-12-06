@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -23,25 +24,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                    |           Sezon | Grzech wyróżniony | Słowa kluczowe |
-| -------: | ------------------------------------------- | --------------: | ----------------- | -------------- |
-|        0 | LCB Sinner                                  |               0 | Pride             | Rupture        |
-|      000 | Blade Lineage Salsu                         |               0 | Glut.             | Poise, Bleed   |
-|       00 | Zwei Assoc. South Section 6                 |               0 | Gloom             | Tremor         |
-|       00 | Los Mariachis Jefe                          |               1 | Sloth             | Poise, Sinking |
-|      000 | The One Who Shall Grip                      |               1 | Wrath             | Bleed, Burn    |
-|       00 | Lobotomy E.G.O::Red Sheet                   |               2 | Lust              | Rupture        |
-|       00 | Molar Boatworks Fixer                       |               2 | Gloom             | Tremor         |
-|      000 | Cinq Assoc. South Section 4 Director        |               0 | Glut.             | Poise          |
-|      000 | Dawn Office Fixer                           | wydarzenie 9103 | Gloom             | Burn           |
-|       00 | Zwei Assoc. West Section 3                  |               5 | Lust              | Tremor         |
-|      000 | Devyat' Assoc. North Section 3              |               0 | Glut.             | Rupture        |
-|      000 | The Middle Little Brother                   |               0 | Glut.             | Bleed          |
-|      000 | The Thumb East Soldato II                   |               6 | Wrath             | Burn, Tremor   |
-|      000 | Heishou Pack - You Branch                   |               6 | Lust              | Rupture, Burn  |
-|      000 | The House of Spiders: The Pinky Apprentice  |               7 | Gloom             | Poise, Bleed   |
-|      000 | Haute Couture:: The Crimson God of Le Rouge |               8 | Glut.             | Charge, Bleed  |
-|      000 | Wedge Office Fixer                          | wydarzenie 9110 | Glut.             | Poise, Tremor  |
+| Rzadkość | Identity                                    |           Sezon | Grzech wyróżniony | Tagi                                             | Słowa kluczowe |
+| -------: | ------------------------------------------- | --------------: | ----------------- | ------------------------------------------------ | -------------- |
+|        0 | LCB Sinner                                  |               0 | Pride             | Limbus Company, LCB                              | Rupture        |
+|      000 | Blade Lineage Salsu                         |               0 | Glut.             | Syndicate, Blade Lineage                         | Poise, Bleed   |
+|       00 | Zwei Assoc. South Section 6                 |               0 | Gloom             | Fixer, Zwei Association                          | Tremor         |
+|       00 | Los Mariachis Jefe                          |               1 | Sloth             | Syndicate, The Backstreets, Los Mariachis        | Poise, Sinking |
+|      000 | The One Who Shall Grip                      |               1 | Wrath             | N Corp., N Corp. Fanatic                         | Bleed, Burn    |
+|       00 | Lobotomy E.G.O::Red Sheet                   |               2 | Lust              | E.G.O Gear, Technology Liberation Alliance       | Rupture        |
+|       00 | Molar Boatworks Fixer                       |               2 | Gloom             | Fixer, Molar Office                              | Tremor         |
+|      000 | Cinq Assoc. South Section 4 Director        |               0 | Glut.             | Fixer, Cinq Association                          | Poise          |
+|      000 | Dawn Office Fixer                           | wydarzenie 9103 | Gloom             | Fixer, Dawn Office                               | Burn           |
+|       00 | Zwei Assoc. West Section 3                  |               5 | Lust              | Fixer, Zwei Association                          | Tremor         |
+|      000 | Devyat' Assoc. North Section 3              |               0 | Glut.             | Fixer, Devyat' Association                       | Rupture        |
+|      000 | The Middle Little Brother                   |               0 | Glut.             | The Fingers, The Middle                          | Bleed          |
+|      000 | The Thumb East Soldato II                   |               6 | Wrath             | The Fingers, Soldato II, The Thumb               | Burn, Tremor   |
+|      000 | Heishou Pack - You Branch                   |               6 | Lust              | Heishou Pack, Heishou Pack - You Branch, H Corp. | Rupture, Burn  |
+|      000 | The House of Spiders: The Pinky Apprentice  |               7 | Gloom             | The House of Spiders                             | Poise, Bleed   |
+|      000 | Haute Couture:: The Crimson God of Le Rouge |               8 | Glut.             | Le Rouge, Sisyphe                                | Charge, Bleed  |
+|      000 | Wedge Office Fixer                          | wydarzenie 9110 | Glut.             | Fixer, Wedge Office                              | Poise, Tremor  |
 
 ## Profile
 
@@ -57,7 +58,7 @@
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Pride                                                     |
-| Przynależność             | Limbus Company, LCB                                       |
+| Tagi                      | Limbus Company, LCB                                       |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -154,7 +155,7 @@ When an ally is defeated, gain 1 Attack Power Up next turn.
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Blade Lineage                                             |
+| Tagi                      | Syndicate, Blade Lineage                                  |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -279,7 +280,7 @@ Whenever an ally other than this unit gains Poise Count, this unit gains +1 Pois
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 55% / 20%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Zwei Association                                          |
+| Tagi                      | Fixer, Zwei Association                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -392,7 +393,7 @@ At the start of the combat phase, apply 2 Defense Power Up and 1 Protection to a
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50%                                                       |
 | Grzech wyróżniony         | Sloth                                                     |
-| Przynależność             | Los Mariachis                                             |
+| Tagi                      | Syndicate, The Backstreets, Los Mariachis                 |
 | Słowa kluczowe            | Poise, Sinking                                            |
 | Data aktualizacji         | 20230227                                                  |
 
@@ -507,7 +508,7 @@ After a successful evade, lower Stagger Threshold by the evade skill’s Power a
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | N Corp., N Corp. Fanatic                                  |
+| Tagi                      | N Corp., N Corp. Fanatic                                  |
 | Słowa kluczowe            | Bleed, Burn                                               |
 | Data aktualizacji         | 20230504                                                  |
 
@@ -638,7 +639,7 @@ If said ally is below 0 SP, further boost their Blunt damage the lower their SP 
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 30%                                                 |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Technology Liberation Alliance                            |
+| Tagi                      | E.G.O Gear, Technology Liberation Alliance                |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20230629                                                  |
 
@@ -752,7 +753,7 @@ On hit, if the target had [Rupture], gain 1 Talisman.
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Molar Office                                              |
+| Tagi                      | Fixer, Molar Office                                       |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20230727                                                  |
 
@@ -868,7 +869,7 @@ On hit with Heads Coins at 10+ Tremor Count on self, Inflict +1 Tremor and Tremo
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Cinq Association                                          |
+| Tagi                      | Fixer, Cinq Association                                   |
 | Słowa kluczowe            | Poise                                                     |
 | Data aktualizacji         | 20231221                                                  |
 
@@ -996,7 +997,7 @@ The fastest ally, On Evade, gains 1 [Haste] next turn (Max 5)
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | Dawn Office                                               |
+| Tagi                      | Fixer, Dawn Office                                        |
 | Słowa kluczowe            | Burn                                                      |
 | Data aktualizacji         | 20240502                                                  |
 
@@ -1226,7 +1227,7 @@ When the #1 Sinner to be Deployed Heads Hits, inflict +1 [Burn] Count (4 times p
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 60%                                                       |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Zwei Association                                          |
+| Tagi                      | Fixer, Zwei Association                                   |
 | Słowa kluczowe            | Tremor                                                    |
 | Data aktualizacji         | 20241010                                                  |
 
@@ -1370,7 +1371,7 @@ Turn End: apply 1 [Haste] and 3 [Defense Level Up] to 1 ally with the lowest HP 
 | Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Devyat' Association                                       |
+| Tagi                      | Fixer, Devyat' Association                                |
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20241128                                                  |
 
@@ -1559,7 +1560,7 @@ When 1 ally with the fastest Speed hits an enemy with [Rupture], inflict 1 [Defe
 | Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
 | Progi Przełamania (HP)    | 50% / 20%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | The Middle                                                |
+| Tagi                      | The Fingers, The Middle                                   |
 | Słowa kluczowe            | Bleed                                                     |
 | Data aktualizacji         | 20250403                                                  |
 
@@ -1742,7 +1743,7 @@ Combat Start: 1 ally with the least current HP percentage gains 2 [Defense Level
 | Odporności                | Slash ×2 (Fatal), Pierce ×0,5 (Endure), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
 | Grzech wyróżniony         | Wrath                                                     |
-| Przynależność             | The Thumb                                                 |
+| Tagi                      | The Fingers, Soldato II, The Thumb                        |
 | Słowa kluczowe            | Burn, Tremor                                              |
 | Data aktualizacji         | 20250619                                                  |
 
@@ -1955,7 +1956,7 @@ When the 1 ally Identity with the earliest Deployment order among those using [A
 | Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
 | Grzech wyróżniony         | Lust                                                      |
-| Przynależność             | Heishou Pack - You Branch, H Corp.                        |
+| Tagi                      | Heishou Pack, Heishou Pack - You Branch, H Corp.          |
 | Słowa kluczowe            | Rupture, Burn                                             |
 | Data aktualizacji         | 20250828                                                  |
 
@@ -2139,7 +2140,7 @@ When an ally with the fastest Speed inflicts [Burn] or [Rupture] Potency with th
 | Odporności                | Slash ×0,5 (Endure), Pierce ×2 (Fatal), Blunt ×1 (Normal) |
 | Progi Przełamania (HP)    | 65% / 35%                                                 |
 | Grzech wyróżniony         | Gloom                                                     |
-| Przynależność             | The House of Spiders                                      |
+| Tagi                      | The House of Spiders                                      |
 | Słowa kluczowe            | Poise, Bleed                                              |
 | Data aktualizacji         | 20260205                                                  |
 
@@ -2336,7 +2337,7 @@ The ally with the fastest Speed heals 5 SP and gains 5 Shield when starting comb
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 55%                                                       |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Le Rouge, Sisyphe                                         |
+| Tagi                      | Le Rouge, Sisyphe                                         |
 | Słowa kluczowe            | Charge, Bleed                                             |
 | Data aktualizacji         | 20261015                                                  |
 
@@ -2928,7 +2929,7 @@ The said ally heals 5% HP at Attack Skill End (min 1, once per turn)
 | Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
 | Progi Przełamania (HP)    | 60% / 30%                                                 |
 | Grzech wyróżniony         | Glut.                                                     |
-| Przynależność             | Wedge Office                                              |
+| Tagi                      | Fixer, Wedge Office                                       |
 | Słowa kluczowe            | Poise, Tremor                                             |
 | Data aktualizacji         | 20261112                                                  |
 

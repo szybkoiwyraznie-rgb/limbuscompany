@@ -3024,7 +3024,7 @@
       "origin": "ai"
     },
     "dataList[id=1041503].flavor": {
-      "pl": "„Miecz Gwiazdy Dihui i Miecz Gwiazdy Tiansha. Skoro nie jedno, lecz <i>dwa</i> ostrza wykute w gwiazdy spoczęły w Twoich dłoniach, kuszę się spytać: czyje imię Gwiazdy mogłoby Cię godnie przedstawić?”\n„Twoja Wyrocznia niechybnie też opowiedziała Ci historię — o Gwiazdach, które u kresu zaborczości zostały połamane i ścięte. Tak więc wybierz spośród tych dwóch mieczów jeden jedyny”",
+      "pl": "„Miecz Gwiazdy Mądrości Ziemi i Miecz Gwiazdy Tiansha. Skoro nie jedno, lecz <i>dwa</i> ostrza wykute w gwiazdy spoczęły w Twoich dłoniach, kuszę się spytać: czyje imię Gwiazdy mogłoby Cię godnie przedstawić?”\n„Twoja Wyrocznia niechybnie też opowiedziała Ci historię — o Gwiazdach, które u kresu zaborczości zostały połamane i ścięte. Tak więc wybierz spośród tych dwóch mieczów jeden jedyny”",
       "kr_sha256": "6b487611a3cd0f22f687a183f29ce503c0dd7fdfe36584f258bbc338c195d139",
       "en_sha256": "adadff4ee9b96683349b96ff356e57e1a70b445d630bd29f2e4d935f3a562e9a",
       "origin": "ai"
@@ -3918,7 +3918,7 @@
       "en_sha256": "a54cb46f70fbda61e49a934c561d8cdaf4698cbdda993d45c4a6970e8105c67a"
     },
     "dataList[id=1061001].desc": {
-      "pl": "Jeżeli cel jest <Krwiożercą> albo <Bukłakiem Krwi>, zadaje +10% obrażeń\nPrzy użyciu Umiejętności, jeżeli ma [Laceration], przy trafieniu nakłada 3 [Burst] (1 raz na turę)",
+      "pl": "Jeżeli cel jest <Krwiopijcą> albo <Bukłakiem Krwi>, zadaje +10% obrażeń\nPrzy użyciu Umiejętności, jeżeli ma [Laceration], przy trafieniu nakłada 3 [Burst] (1 raz na turę)",
       "kr_sha256": "ed10212cde6baeb30874386357513e345764037416e67de59bc7a1ff22051fa1",
       "en_sha256": "839158852b8ccf8415e3403577adbcc3dd6439300287ec0e77d33c7df6d176fc",
       "origin": "ai"
@@ -3929,7 +3929,7 @@
       "en_sha256": "711d96d9ab12bb300d42251bdde397e479f4cb39c6a04d9fc6f7f7fa4996fbf6"
     },
     "dataList[id=1061011].desc": {
-      "pl": "Jeżeli cel jest <Krwiożercą> albo <Bukłakiem Krwi> albo ma 10+ [Burst], zadaje +10% obrażeń\nPrzy użyciu Umiejętności, jeżeli ma [Laceration], przy trafieniu nakłada 3 [Burst] (2 razy na turę)",
+      "pl": "Jeżeli cel jest <Krwiopijcą> albo <Bukłakiem Krwi> albo ma 10+ [Burst], zadaje +10% obrażeń\nPrzy użyciu Umiejętności, jeżeli ma [Laceration], przy trafieniu nakłada 3 [Burst] (2 razy na turę)",
       "kr_sha256": "43f9870b9cead451e88a50449a7d857dad729acf92e007553f01f704b0e5c4fa",
       "en_sha256": "7c9311e6bfb11cf737c628d2b22d1d93959de116ecbe17279e0e0e5091ca3f9f",
       "origin": "ai"
@@ -8057,7 +8057,7 @@
       "en_sha256": "e2a5668c71a3b6672d1764084ba2f44470c59231e876e30da9a0ac97eee576dc"
     },
     "dataList[id=1121101].desc": {
-      "pl": "Zadaje +0.2% obrażeń za każde [FirePunchFuel] i [FirePunchFuelOverheated] zużyte w tym spotkaniu (maks. 40%)\n- Jeżeli główny cel jest <Krwiożercą>, <Wornikiem Krwi> albo ma 30+ (suma [Combustion] i Licznika [Combustion]), zadaje zamiast tego +0.3% obrażeń (maks. 60%)\n\nPrzy 1+ [FirePunchFuel] lub [FirePunchFuelOverheated], gdy Przełamuje albo pokonuje wrogów posiadających [Combustion], zwiększa Licznik [Combustion] o 2 u 2 losowych wrogów bez [Combustion] albo z najniższym Licznikiem [Combustion] (1 raz na turę)\n- W walkach skupionych Party nakłada na Party",
+      "pl": "Zadaje +0.2% obrażeń za każde [FirePunchFuel] i [FirePunchFuelOverheated] zużyte w tym spotkaniu (maks. 40%)\n- Jeżeli główny cel jest <Krwiopijcą>, <Wornikiem Krwi> albo ma 30+ (suma [Combustion] i Licznika [Combustion]), zadaje zamiast tego +0.3% obrażeń (maks. 60%)\n\nPrzy 1+ [FirePunchFuel] lub [FirePunchFuelOverheated], gdy Przełamuje albo pokonuje wrogów posiadających [Combustion], zwiększa Licznik [Combustion] o 2 u 2 losowych wrogów bez [Combustion] albo z najniższym Licznikiem [Combustion] (1 raz na turę)\n- W walkach skupionych Party nakłada na Party",
       "kr_sha256": "16a8968634c038995fb78b36c844b9fd8b57e6e76b92302485eddb5044f4be6e",
       "en_sha256": "3666e8b5eacb7e5956808b6d698046a1dbbcd5545dd597b80903819907864526",
       "origin": "ai"

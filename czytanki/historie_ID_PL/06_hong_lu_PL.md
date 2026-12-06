@@ -153,7 +153,7 @@ Osoba, która przyszła do firmy razem z nim, już zdobyła uznanie za swoje wyb
 Ale Hong Lu zdaje się to w ogóle nie obchodzić.
 Bo nie potrzebował uznania ani go nie pragnął… tak przynajmniej się wydaje.
 
-## Fikser Biura Haka: historia Hong Lu
+## Fikser Biura Hak: historia Hong Lu
 
 **Hong Lu** (*Biuro Hak*): Hmm~ Dziś też noc ma wspaniałe powietrze. Stęchłe i gęste, Zaułki jak się patrzy.
 Hong Lu lekko zsunął maskę z ust i wciągnął powietrze głęboko do płuc.
@@ -1177,7 +1177,7 @@ But it didn't take long before I was able to decide on what to do with it.
 | 10604 | Południowa Sekcja 5 Stowarzyszenia Liu: historia Hong Lu | PL |
 | 10605 | Pracownik ekscyzji 3. klasy K Corp.: historia Hong Lu | PL |
 | 10606 | Agent porządkowy 2. poziomu W Corp.: historia Hong Lu | PL |
-| 10607 | Fikser Biura Haka: historia Hong Lu | PL |
+| 10607 | Fikser Biura Hak: historia Hong Lu | PL |
 | 10608 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu | PL |
 | 10609 | Jurodiwy z Dystryktu 20: historia Hong Lu | PL |
 | 10610 | P10610 | PL |
