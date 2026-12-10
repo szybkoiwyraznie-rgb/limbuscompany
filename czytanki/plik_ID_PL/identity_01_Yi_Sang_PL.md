@@ -996,30 +996,30 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** I am Yi Sang. Please remain silent, as you find yourself at the temple of knowledge.
-- **Poranne powitanie:** Ah, so the sun has risen... Mmhm. I feel a scintilla of fatigue setting in. I must rest a little...
-- **Popołudniowe powitanie:** You seek sustenance...? Consuming a meal within these premises is prohibited. If you find yourself growing peckish, turn right at that exit over yonder. There, you shall find a cafeteria.
-- **Wieczorne powitanie:** Mm. Indeed, I noticed on my stroll here that the sun had sunk beyond the horizon. Yet, it is said that erudition comes more naturally under the pale moonlight. I suppose I shall read now, then.
-- **Rozmowa 1:** Knowledge must always be amassed to the full capacity. Occasions in which they may have to be burned for strength... arise with nary a forewarning.
-- **Rozmowa 2:** A decem millennium of knowledge is stored here. What better place to delve deep into an unfamiliar subject? If you would allow me to speak in hyperbole... I would like nothing more than to spend an eternity in here.
-- **Rozmowa 3:** This Association also takes in those without places to go. One by one, the number of knowledge-seekers grows. Is it not a boon to all, to have more of those who simply enjoy the act of learning and understanding?
-- **Rozmowa po synchronizacji 1:** I seem out of place as a member of the Fists, you say? Hm, one may wonder. Yet I maintain that there is a direct correlation—to learn is to write with my hands. To neutralize my enemies is to smite them with my hands. The distinction is paper-thin, indeed.
-- **Rozmowa po synchronizacji 2:** To use my powers is to burn my amassed knowledge... yet I care not. Are you aware that reviewing is the most engrossing part of the learning process?
-- **Bezczynność:** Hmm...
-- **Synchronizacja:** Is that so... Then I must not grow complacent with my studies. I shall persevere.
-- **Wybór do składu:** Let us take our leave.
-- **Wejście na etap:** To reach the understanding of knowledge.
-- **Wybór w walce:** Is there aught you would like to ask?
-- **Rozpoczęcie ataku:** Pain paves the road to understanding!
-- **Przełamanie wroga:** The path to enlightenment is an excruciating one.
-- **Przełamanie:** Ekhm…
-- **Pokonanie wroga:** Let us finish this.
-- **Własna śmierć:** I must have forgotten... the knowledge that would have been my salvation from death...
-- **Udana próba:** As I have read in my books.
-- **Nieudana próba:** Hm... I must review my materials.
-- **Zwycięstwo:** We were victorious. Yet... these new gaps in my knowledge are rather vexing. I must return and review my materials.
-- **Zwycięstwo EX CLEAR:** The hand is mightier than the key. I am certain that I have smote that understanding into them. And... Hm. I do not recall what I had planned to say hereafter.
-- **Porażka:** You must be disappointed. It appears that my studies were not enough... I must delve deeper in my erudition.
+- **Pozyskanie Tożsamości:** Yi Sang. Proszę zachować nieco ciszy, wszak to świątynia wiedzy.
+- **Poranne powitanie:** Ach, słońce już wzeszło? Hmmm… Gdy to słyszę, zda się, że ogarnia mnie znużenie. Pora odpocząć…
+- **Popołudniowe powitanie:** Posiłek…? Ach, tu, w środku, jeść nie wolno. Jeśli pan głodny, proszę wyjść tamtym wyjściem i skręcić w prawo. Tam powinna być stołówka.
+- **Wieczorne powitanie:** Hm, widziałem po drodze. Słońce zaszło. Pod osłoną nocy litery czyta się o wiele łatwiej. Zamierzam teraz spokojnie poczytać.
+- **Rozmowa 1:** Wiedzę trzeba gromadzić, ile się da, póki się da. Nie wiadomo bowiem, kiedy i gdzie się ulotni.
+- **Rozmowa 2:** Zgromadzono tu wiedzę wszystkich wieków. Czyż jest lepsze miejsce, by zgłębiać rzeczy nowe? Przesadzając nieco, rzekłbym, że chciałbym tu zostać na wieki.
+- **Rozmowa 3:** To miejsce przygarnia też tych, którzy nie mają dokąd pójść. A gdy przybywa kolejna osoba, co smakuje i gromadzi wiedzę, czyż nie jest to radość dla wszystkich?
+- **Rozmowa po synchronizacji 1:** Że nie pasuję do frakcji Walki… Hm, czy ja wiem. Wiedzę zdobywa się, spisując ją własną ręką. Nie widzę różnicy w tym, że tą samą ręką powala się przeciwnika.
+- **Rozmowa po synchronizacji 2:** Niech wiedza nieco się ściera, mniejsza z tym. Czy wie pan, że powtórka to najprzyjemniejsza część gromadzenia wiedzy?
+- **Bezczynność:** Hm…
+- **Synchronizacja:** Ach tak. Tym bardziej nie wolno mi zaniedbywać nauki. Będę się doskonalił.
+- **Wybór do składu:** Ruszajmy.
+- **Wejście na etap:** By dojść do zrozumienia.
+- **Wybór w walce:** Czy chce pan o coś zapytać?
+- **Rozpoczęcie ataku:** Wiedza boli!
+- **Przełamanie wroga:** Oświecenie jest bolesne.
+- **Przełamanie:** Khm…
+- **Pokonanie wroga:** Pora skończyć.
+- **Własna śmierć:** Ach… wiedzę, jak uniknąć śmierci… musiałem zapomnieć…
+- **Udana próba:** Tak, jak pisano w księgach.
+- **Nieudana próba:** Hm… Trzeba będzie powtórzyć materiał.
+- **Zwycięstwo:** Zwycięstwo jest nasze. Wszelako to i owo… luki w głowie po ulotnionych słowach nie dają mi spokoju. Muszę iść powtórzyć materiał.
+- **Zwycięstwo EX CLEAR:** Ręka jest silniejsza od klucza. Wbiłem im to wyraźnie do głowy. A dalej… hm, co ja chciałem dodać.
+- **Porażka:** Zawiodłem pana, zda się. Widać moja nauka nie wystarczyła. Muszę przyłożyć się do studiów jeszcze bardziej…
 
 ### 000 Student pointylizmu Serdecznego Palca — Yi Sang
 
@@ -1163,30 +1163,30 @@ Jeżeli cel ma [Krwawienie], odzyskuje dodatkowe 3 Poczytalności.
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Will you rekindle the inspiration within me anew? If not... then I can't say that I am terribly interested.
-- **Poranne powitanie:** Open not the curtains; I fear that a sudden light of dawn may disturb the density of this dot I have been pouring my focus in.
-- **Popołudniowe powitanie:** Oh, how I wish there was a meal that could be consumed in five seconds. To waste so much time I could have used to create... on something so pointless yet vital at the exact bisection of a full day... How regrettable.
-- **Wieczorne powitanie:** Sleep shall claim me only when it knocks with death as its companion. Understand that cessation of life is, in turn, a complete elimination of any potential to create. Thus every waking moment must be fully devoted to the creation of art.
-- **Rozmowa 1:** Though I am but an apprentice with a single coil of a ring, there is much that requires my attention. The Maestro's assignments to be completed, the civilians' drab 'artwork' to be evaluated...
-- **Rozmowa 2:** Any disgruntlements, you ask...? Mm, I do find it regrettable that my freedom in wielding the brush extends not to critiquing the artistic merit of works created by Docents. Oft am I compelled to compliment their pieces, when no such sentiment could be found in my heart. This is but a very, very miniscule disgruntlement, mind.
-- **Rozmowa 3:** The past deserves very little care. The art and the surrounding insight must always remain in a constant state of transformative improvement; capricious like quicksilver, if you will. Oh, hm... Reinterpreting past works to remake them could prove interesting, indeed.
-- **Rozmowa po synchronizacji 1:** F. Hm... another F. ... Ah! B+ for you, my friend; your work is like a solitary lotus, blooming its budded beauty in a mud pit of mediocrity.
-- **Rozmowa po synchronizacji 2:** I find your entire artistic process—from conceptualization to production—quite satisfactory. Please surprise me further with another creation of yours. I shall do my best to complement your work, should aught need touching up.
-- **Bezczynność:** Hm. I shall not disturb you as you meditate on your next project. Well do I understand the import of such hours.
-- **Synchronizacja:** Aha, you wished to watch as I evaluated them? Come hither; allow me to guide you to those that are worth viewing.
-- **Wybór do składu:** I suppose the ingredients are ready?
-- **Wejście na etap:** My, this is quite exciting.
-- **Wybór w walce:** Have you aught to say about my work?
-- **Rozpoczęcie ataku:** Quite the pointed critique!
-- **Przełamanie wroga:** Mm, this piece is off-balance.
-- **Przełamanie:** Kngh...
-- **Pokonanie wroga:** Finally... it is complete.
-- **Własna śmierć:** To perish in the process of artistic creation... Truly, there is no... death... more ideal...
-- **Udana próba:** That is a passing grade.
-- **Nieudana próba:** Mm... that may be a failing grade.
-- **Zwycięstwo:** It is... passable. Though I very much wish that I had more opportunity to wield this brush...
-- **Zwycięstwo EX CLEAR:** Quite the artistic tour de force we have produced... Ah, I cannot help but be overcome with anticipation for the Maestro's critique of this piece.
-- **Porażka:** How dreadful... The ingredients lay broken, and not an ounce of inspiration remains. I have not felt such shame in a long time.
+- **Pozyskanie Tożsamości:** Czy Kierownik zechce przynieść mi nowe natchnienie? Jeśli nie… szczególnie mnie to nie zajmuje.
+- **Poranne powitanie:** Proszę nie rozsuwać zasłon. Nie chcę, by nagły blask poranka odebrał gęstość punktowi, na którym przed chwilą się skupiałem.
+- **Popołudniowe powitanie:** Jakże byłoby dobrze, gdyby istniał posiłek, który odżywia w pięć sekund. W tej chwili, co dzieli dzień na połowy, marna czynność zwana jedzeniem kradnie czas przeznaczony na tworzenie…
+- **Wieczorne powitanie:** Wyśpię się po śmierci. Gdy życie ustaje, w tej samej chwili rozwiewa się i sposobność tworzenia. Toteż każdą chwilę należy w całości oddać dziełu.
+- **Rozmowa 1:** Choć jestem ledwie praktykantem z jednym zwojem pierścienia, obowiązków mam niemało. Sumiennie wykonywać zadania zlecone przez Maestra i oceniać błahe dzieła, które przynoszą mieszkańcy.
+- **Rozmowa 2:** Czy jestem niezadowolony… W przeciwieństwie do swobody, z jaką mogę wodzić pędzlem, nieco mi doskwiera, że muszę wbrew sobie chwalić dzieła Docentów, z których wartością trudno mi się zgodzić. To wszakże ledwie drobna skaza, niczym pyłek.
+- **Rozmowa 3:** O przeszłość nie trzeba zbytnio dbać. Dzieła i wgląd nieustannie się rozwijają. Ach, cóż… stworzyć coś na nowo, reinterpretując dawne dzieło, mogłoby być wielce zajmujące.
+- **Rozmowa po synchronizacji 1:** To oblane, hm… to też oblane. …Ach! Ty, B+. Jedyny lotos, co lśni w tej brudnej wodzie.
+- **Rozmowa po synchronizacji 2:** Twoje dzieło i to, jak chwytasz natchnienie, całkiem przypadły mi do gustu. Tym razem sam domaluję to, czego brakuje… więc następnym razem przynieś coś, co zdumi mnie jeszcze bardziej.
+- **Bezczynność:** Hm. Nie będę przeszkadzał w czasie namysłu. Dobrze wiem, jak jest cenny.
+- **Synchronizacja:** Ach, pan także był ciekaw chwili oceny? Proszę tu podejść. Wskażę kilka rzeczy wartych obejrzenia.
+- **Wybór do składu:** Czy tworzywo gotowe?
+- **Wejście na etap:** Doprawdy, cóż za podniecenie.
+- **Wybór w walce:** Ma pan jakieś zdanie o moim dziele?
+- **Rozpoczęcie ataku:** W punkt!
+- **Przełamanie wroga:** Krzywe.
+- **Przełamanie:** Khh…
+- **Pokonanie wroga:** Czyżby wreszcie ukończone?
+- **Własna śmierć:** Umrzeć, tworząc dzieło… to dopiero… śmierć… idealna…
+- **Udana próba:** Zaliczone, jak widzę.
+- **Nieudana próba:** Hm… czyżby oblane…
+- **Zwycięstwo:** Nie było źle. Choć wolałbym mieć jeszcze kilka okazji, by powodzić pędzlem…
+- **Zwycięstwo EX CLEAR:** Czyżby powstało arcydzieło… Uff, aż drżę z niecierpliwości, jaką ocenę wystawi mu pan Maestro.
+- **Porażka:** Fatalnie… Tworzywo zniszczone, natchnienie dawno uleciało. Od dawna nie czułem się tak upokorzony…
 
 ### 000 Lobotomy E.G.O:: Uroczysta Żałoba — Yi Sang
 
@@ -1404,30 +1404,30 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Well do I understand your sentiment on death. Why not lay rest to the impulses in your heart for a moment and converse with me more?
-- **Poranne powitanie:** I apologize for bothering you in such early hours of the morning. I hope I did not wrest you from a dream.
-- **Popołudniowe powitanie:** I did not lunch, for my contemplation upon our earlier conversation consumed most of the noon away. I suppose you had done the same as you mourned for others, and rightly so.
-- **Wieczorne powitanie:** This will be the last management work of the day. You appear rather spent yourself; why not leave behind the bitter ruminations and seek the sweetness of a brief slumber?
-- **Rozmowa 1:** Where do humans go upon the final egress from life? You ask a rather stimulating question. I have once written my reflections on the end of life; perhaps we may have a chance to discuss it later.
-- **Rozmowa 2:** Even as I wrote my thirteen wills, I could not help but believe that no one would mourn me upon the event of my death. It would have been nice to have those who would lament my passing, yet the remembrance of the dead has no place in the hearts of those who live here.
-- **Rozmowa 3:** The barrel of the gun does not fire bullets of butterflies; it is merely that butterflies, both living and dead, bloom from where the gun points.
-- **Rozmowa po synchronizacji 1:** This coffin, this gift you have given me to shoulder—it carries quite the weight. The butterflies that have nested in me, those that have been once yours, are also not to be fired with a light heart. I fear letting even the lightest wisp of frivolity upon this lament. ... Thus, it is only right that I wreath solemness upon my heart as I pull their triggers.
-- **Rozmowa po synchronizacji 2:** There is no need for showy, purple prose in expressing condolences. Some say that the mourner shouldering this coffin is the long-awaited savior to all, yet... ... I am but a feather stuck upon a Wing; the worth of my being, otherwise, nil; for I am also fluttering the path to becoming a butterfly that pollinates no more.
-- **Bezczynność:** I intend to shut the speech-hole beyond the window tight if I were to meet my demise. Only then will the butterfly who rests upon me flutter away.
-- **Synchronizacja:** It is a heavy gift that I shoulder; a twain of wayward souls in each of my palms, fingers held ever-closer. Where lies our destination now?
-- **Wybór do składu:** Is it management or lamentation?
-- **Wejście na etap:** Death urges suppressed; concept sealed.
-- **Wybór w walce:** Idle chatter is ill-advised in mourning.
-- **Rozpoczęcie ataku:** Please, step forth.
-- **Przełamanie wroga:** Go into the night without worry.
+- **Pozyskanie Tożsamości:** Twój pogląd na śmierć dobrze już poznałem. Może odłożysz na chwilę porywy serca i porozmawiamy jeszcze trochę?
+- **Poranne powitanie:** Przykro mi, że niepokoję cię od samego rana. Obym nie wyrwał cię ze snu.
+- **Popołudniowe powitanie:** Nie poszedłem na obiad. Nasza rozmowa jest bowiem tematem nazbyt sposobnym do rozmyślań. Ty zapewne też tak czyniłeś, opłakując kogoś, i słusznie.
+- **Wieczorne powitanie:** Dzisiejsza praca to już ostatnia. Zda się, że i ty jesteś znużony. Odłóż więc na chwilę gorzkie rozważania i spróbuj zażyć słodkiego snu.
+- **Rozmowa 1:** Dokąd idzie człowiek, gdy umrze? Zaiste, temat godny rozważań. Spisałem kiedyś myśli o kresie życia; kiedyś pogawędzimy o tym nad tymi zapiskami.
+- **Rozmowa 2:** Choć spisałem aż trzynaście testamentów, zdawało mi się, że nie będzie nikogo, kto opłakiwałby moją śmierć. Dobrze byłoby, gdyby tacy byli. Tutaj jednak żyją sami ci, którym brak chwili, by wspomnieć odeszłych.
+- **Rozmowa 3:** Z lufy nie wylatują pociski z motyli. To tylko w punkcie, w który mierzy broń, rozkwitają motyle, żywe i martwe.
+- **Rozmowa po synchronizacji 1:** Trumna, którą dałeś mi dźwigać, nazywając ją darem, jest niemała wagą. A motyli, które gościły w twych myślach, a teraz zamieszkały we mnie, także niełatwo wystrzelić lekką ręką. Lękam się jeno, by na żałobę nie spadła znienacka choć jedna nitka lekkomyślności. …Toteż za spust trzeba pociągać w uroczystym skupieniu.
+- **Rozmowa po synchronizacji 2:** Żałoba nie potrzebuje kwiecistych słów. Powiadają, że żałobnik, który dźwiga tę trumnę, jest wysłannikiem zbawienia… Ja jednak jestem tylko piórem tkwiącym w Skrzydle, bez żadnej innej wartości. Bo i ja stanę się kiedyś motylem, który nie szuka już pyłku.
+- **Bezczynność:** Jeśli przyjdzie mi umrzeć, chcę umierając zatkać tamten otwór do rozmów za szybą. Tylko wtedy odleci motyl, który na mnie przysiadł.
+- **Synchronizacja:** Dźwigam na plecach nadmiar daru. Dusze, które nie mają dokąd pójść, ściskam mocno w obu dłoniach. Dokąd mamy teraz zmierzać?
+- **Wybór do składu:** Praca z Anomalią czy żałoba?
+- **Wejście na etap:** Popęd śmierci stłumiony, idea zapieczętowana.
+- **Wybór w walce:** Nie godzi się przerywać żałoby pogawędką.
+- **Rozpoczęcie ataku:** Proszę, ruszajmy.
+- **Przełamanie wroga:** Zaśnij i ty.
 - **Przełamanie:** Hm…
-- **Pokonanie wroga:** For your remembrance shall be mine as you sleep.
-- **Własna śmierć:** Could the small wings... of a butterfly have... fluttered away from this... place...?
-- **Udana próba:** Repression work yielded a more preferable result.
-- **Nieudana próba:** Attachment work was quite... the incongruent choice.
-- **Zwycięstwo:** A willing flower, for those who slumber. May they bloom the butterflies within.
-- **Zwycięstwo EX CLEAR:** One handgun, a congratulation for the departed dead; the other, a lamentation for the life-bound in living stead. Thus yield into solemnity, all; now grieve them nevermore.
-- **Porażka:** At the heart of a broken mirror, I see the fading butterfly. A wandering butterfly I cannot bloom, yet the duty of lamentation is mine; thus, it is also mine, this melancholy.
+- **Pokonanie wroga:** Będę czcił twą pamięć, gdy śpisz.
+- **Własna śmierć:** Choćby skrzydła małego motyla… zdołały mnie stąd… wynieść…
+- **Udana próba:** Praca Represji zakończyła się sukcesem.
+- **Nieudana próba:** Praca Przywiązania była niewłaściwa…
+- **Zwycięstwo:** Na śpiących chętnie złożę po kwiecie. By mogły w nich rozkwitnąć motyle.
+- **Zwycięstwo EX CLEAR:** Jeden pistolet: by uczcić tych, co umarli i odeszli. Drugi: by uroczyście opłakać tych, co uwiązani przy życiu żyć muszą. Ten pogrzeb zamyka Yi Sang.
+- **Porażka:** Widzę konającego motyla pośród rozbitego lustra. Powinność żałoby spoczywa na mnie, a nie umiem sprawić, by błądzący motyl rozkwitł. Doprawdy żal.
 
 ### 00 LCE E.G.O:: Latarnia — Yi Sang
 

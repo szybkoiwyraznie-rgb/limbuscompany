@@ -1,0 +1,79 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "D-dopóki… proszę po dobroci… lepiej powiedzcie, w którym pokoju jest wasz szef.",
+      "kr_sha256": "e9ddd8b63ba44c219e44f9668e9f5eb942629cf7a98f62c9383d2f809f960785",
+      "en_sha256": "a980f28521bb11be872acc2a910f7aec4a80bac3c8f02cb4397bf647be7e28aa"
+    },
+    "dataList[id=10].content": {
+      "pl": "Nie tam…! Do wyjścia, proszę.",
+      "kr_sha256": "5dbd7fded22f4941da2ac0107da74a7d7d25c82fdb12a908fc4d2ab06549ed39",
+      "en_sha256": "2b97c091f9d91f0e53e5f2bee1fb283e82d1f1ae5034f95fdc2cd352887f6e58"
+    },
+    "dataList[id=11].content": {
+      "pl": "Uaaa?! D-dobra! Przepraszam!!",
+      "kr_sha256": "97aa9c80820345670e55a28540329ff70890ff1e24d037c5cc1153732bde04c8",
+      "en_sha256": "afee40b55e4595d1e01ca8ad0c0ccc8b2b0190720d55bff28b22be5581b2e3e3"
+    },
+    "dataList[id=12].content": {
+      "pl": "…Ej, ty, coś ci się… poprawiło, co?",
+      "kr_sha256": "60f33861b2027dcad5b383c46efe55923e37b3d5f32131c760d01dc4e966a635",
+      "en_sha256": "e6c0ca905965bbd38901d55510f2ca70de05307bc51e01c5795167b0299dcfd0"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie chcę, żeby mnie za coś takiego chwalono…",
+      "kr_sha256": "8fefef58fd084fd24160474bd3a52379ef78b4eadee712658408d7b7c7c55cbb",
+      "en_sha256": "996efd589aa091d29590ea9f0ddae91cc198319fbcf3d187551914339111fd8b"
+    },
+    "dataList[id=14].content": {
+      "pl": "Po prostu… pomyślałem, że trzeba go uratować jak najszybciej.",
+      "kr_sha256": "85282a485fe3a0bbe73bbbfdeab60375cfe5059226a304f3600882c86895eafd",
+      "en_sha256": "fdfa493c0c75738e9e29eeaac0285cbf27e95eb222d4685333f2bcd800348e41"
+    },
+    "dataList[id=1].content": {
+      "pl": "Hmf… Nie pasują ci takie teksty, smarkaczu.",
+      "kr_sha256": "24874cd7559d2addf8c044b2b2ab7521e71ff3faf7c944b083eeaa1e49b48f16",
+      "en_sha256": "5514f8eb88e4adea53df5cee78e16ed3deccfb40fe3b4f2bedc5233eeff0dd47"
+    },
+    "dataList[id=2].content": {
+      "pl": "T-to nie są żarty! Jak znowu się nie dogadamy, to następny pęknie wasz ł… ł…",
+      "kr_sha256": "46927b311977b624a560b82e8ab3751972c397a3b741de141aa2ccf1c359b7b1",
+      "en_sha256": "4086ccc747834abdfd1ba78610373d217254951c1bd9a3307f7c9c148e441951"
+    },
+    "dataList[id=3].content": {
+      "pl": "Łeb.",
+      "kr_sha256": "9b02d31507bf951578a23bc73e49b5428e726b903477a880b44243acede7144d",
+      "en_sha256": "16b38628701230b965ecd4762cbb7063f00c9000acbb9fbbb432a17fb31016dc"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ahaha… D-dobra, dobra. Spokojnie.",
+      "kr_sha256": "e8fa5273c4c5674ae3078e4b769904ee730a356cb7df78c9314c4fea591e5d18",
+      "en_sha256": "0f15b547910528e00ae55bef20eb2ffee891f66525feaf19389f82f16f9ba2e6"
+    },
+    "dataList[id=5].content": {
+      "pl": "Kapitana tu nie ma… Ale jest pani zastępczyni kapitana, ona będzie wiedzieć.",
+      "kr_sha256": "695117af2a879282eae741b67948635433ff27657cbc4ea7ce1ef72f0e1ccf53",
+      "en_sha256": "a1b8ecbb746cc0a2d6bb030afb56851c935578c5879c7ef0e1caab7f75a5452a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Gdzie.",
+      "kr_sha256": "2acd694fe17464aea97531aebd8a72b74c251d85f5b36d95c573d4c3e9ef36a4",
+      "en_sha256": "34ce46b3cdaaea5b128d4a8dda6ecbfb5ef21fa86840b3d6309f12504ce85af9"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tamtym korytarzem… ostatni pokój…",
+      "kr_sha256": "a03a699d83ba5d4c1637105c6d3eafdc390be11b5117d2b9be1841ec7188e27e",
+      "en_sha256": "c93a56c135c4ac327b9005f4c15b98c6bf8310786c6da956251b386587dd3748"
+    },
+    "dataList[id=8].content": {
+      "pl": "…Proszę iść.",
+      "kr_sha256": "727b9e919ca6d68e9b13df8eaf2d23051059294282df6cae7fd016ade1b96be2",
+      "en_sha256": "7c5ef918aa9eaaa7c3c6f8d66baffdc2e643edf54fc93727faa8343a0758a6c6"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ijeee…",
+      "kr_sha256": "9d34a2d1b011e2ec8c7e4bd0dedbb0436362a6915e2412b6e02394d033fc5753",
+      "en_sha256": "2fbc8056a6debaa56b5961d025437a6acd5413cabbd31d810de7034e6b7584a3"
+    }
+  }
+}

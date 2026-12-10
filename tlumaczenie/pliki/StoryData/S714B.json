@@ -1,0 +1,34 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "I tak wszyscy niedobrzy Krwiopijcy, którzy krzywdzili ludzi, zostali przegnani pod ziemię.",
+      "kr_sha256": "fbb7bfa6c4ebac4672e2d027abe64ae9e09c59b7d1dad50f111500deaac93603",
+      "en_sha256": "f332f369cf68b4811bccda9813bad1c9b6d578e42b57d1ea49936c446d520aca"
+    },
+    "dataList[id=1].content": {
+      "pl": "Na powierzchni zostali tylko dobrzy i prawi Krwiopijcy.",
+      "kr_sha256": "6a704b233fb342d40bd1c21686ff91944d6100e73e8e792e4922e5a22d96734d",
+      "en_sha256": "561bfd3b2514f7ec9de4d6b44f0c248dc677ad58958416b488e0116eba81585e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Obiecali ludziom na mały paluszek, że nie będą się łakomić na ludzką krew i że będą żyć w zgodzie! Bo nie ma nic lepszego niż pokój!",
+      "kr_sha256": "f03f9c8c32954e946f18f461209d15b140237807d1201db3c57f36a5dd39bd4a",
+      "en_sha256": "6b7f9e578ebeb1e7749f88efb7460498917b759bb15b8dda6d0c74ca8b38ab92"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ojej…? Ale popatrzcie tylko!",
+      "kr_sha256": "3b3c63398e281d14adb7ba154a55f4085c2edd1e209f71580930ce346125beb5",
+      "en_sha256": "3a1da25c408c7846205983390ce0c958283bbfc300c13a0617c1413611919962"
+    },
+    "dataList[id=4].content": {
+      "pl": "Krwiopijcy przegnani pod ziemię chyłkiem próbują wrócić na powierzchnię.",
+      "kr_sha256": "0d506323d8ab53f5d5f4062838e3433ab202fa7bbb8d64b2b0caea8d0447dfa5",
+      "en_sha256": "64aec9fbe7702bae851fb7b827128ec64c037054de1c289900de86164c856930"
+    },
+    "dataList[id=5].content": {
+      "pl": "Żeby po kryjomu pić ludzką krew!",
+      "kr_sha256": "c0f9cca02b3a93ece5c51e76e9905f8365fdf0320adf6edcc509c17a758d32a0",
+      "en_sha256": "cf87324960896079f48a9a9bffcdf63fe2919786813faaf0758155305aa88196"
+    }
+  }
+}

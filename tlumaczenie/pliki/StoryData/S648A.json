@@ -1,0 +1,334 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Na dachu została tylko jedna Złota Gałąź w trumnie, całkiem wypalona.",
+      "kr_sha256": "8cbcb3dd6c91c001cfd8a9ebfe1feb5d2bba403db032176f294ab7be34ac420e",
+      "en_sha256": "46bbabad08ad68481709c7163fa4920ceafb49804e123940c09595851bf08d2d"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak jak nawet w tym świecie, w którym Catherine i ja nie żyliśmy.",
+      "kr_sha256": "c111f9f27a98c88bef4258620859130de39bbc4c3689f97f8b79f6ab60f25196",
+      "en_sha256": "cb3d341bd9226d6bd4371e7208713367f5c6dc44fa53a24523ca8a42c54be456"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czy osoba w tej trumnie… nazywa się Catherine?",
+      "kr_sha256": "9330db80628b89adf54c10feef7fe3d8d2554ef41bed9580efd9cf31a5140310",
+      "en_sha256": "80206280a4c24f6b535e9b5ccfecb654faf7fde96862a2ef30aed2442605c953"
+    },
+    "dataList[id=12].content": {
+      "pl": "Przepraszam, wszystko mi się rozmywa, jak we mgle…",
+      "kr_sha256": "04a3691ef49b0a60ccc557b1414684bf76c6c3e19144882b790bce73896e5b4a",
+      "en_sha256": "d808bbb68d248b4d4dbc098e771a2943ec561a2a31103418f14e5139a6f687b4"
+    },
+    "dataList[id=13].content": {
+      "pl": "Trumnę razem z osobą, która w niej spoczywa, zespół LCCA niezwłocznie zabierze i przekaże do centrali.",
+      "kr_sha256": "f09b0a01b590c15fc2ca38737ac7d06546ffe88fccb721e39c399400957c1478",
+      "en_sha256": "ad3fb20e6180633689d3ca7172de6d23607486ec8a0f72b1aff7680bf37775a6"
+    },
+    "dataList[id=14].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=15].content": {
+      "pl": "Zbyt wiele się rozminęło, by pytać, czy wszystko w porządku.",
+      "kr_sha256": "028d14389623a5165380fe19db3a9c3b18545b5cce01cc0b61914645b2564a3a",
+      "en_sha256": "690dfb7426b22ca832da98fd05a19cd72e871ad8cc4b01df16d6f0a28ad74420"
+    },
+    "dataList[id=16].content": {
+      "pl": "Dalej… nie jest w porządku.",
+      "kr_sha256": "14bda79a6ac23e12ca4b2046d613dff0ace57b75afe302fcba232d5ea5289c1e",
+      "en_sha256": "952f76fc1b0e7cbbeb522286aad611cffd332cc8162da4079f01022bef34d2b7"
+    },
+    "dataList[id=17].content": {
+      "pl": "Zniknął jedyny cel Heathcliffa.",
+      "kr_sha256": "bd33eb1e3217d5b9efc7a1cd18315eb088a3ce2ab395165521265b27339d2024",
+      "en_sha256": "4c7cff58f062df8a6fbf8c88da7eb57c4651269ed4027a276563a9ef3c33e8da"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ale właśnie dlatego zniknął też Heathcliff, który żył zamknięty we śnie…",
+      "kr_sha256": "50619b3af47f10e8e07db93fb0b1cfd301898dbf0541911ebb486318a4b6536c",
+      "en_sha256": "5c65979d6506424498ec959bf87e71fc29f6664f01b9d957a7c9c164ca51c699"
+    },
+    "dataList[id=19].content": {
+      "pl": "…i właśnie dlatego być może Heathcliff zdoła otworzyć drzwi i zobaczyć szerszy świat.",
+      "kr_sha256": "53aeca1f9db291fd28409e5b41de5f41dd316f5f64e53c8b88dfc347a6deaf08",
+      "en_sha256": "f3b15f9a348c013b52a313f90a461efbb93aa4798378fdd22c40e0f0fbf7ca44"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wypaliła się do białości. Drugą najwyraźniej ktoś już zabrał.",
+      "kr_sha256": "e577720e8b71bbfa658b0b4ddd68ade98b2f31098cfb6f1821fb1a74c3774f5a",
+      "en_sha256": "1cf1e2790899b195c15b52ff20922a5541accf71a9bbba406edf20e849c108d3"
+    },
+    "dataList[id=20].content": {
+      "pl": "Burza minęła, a w ucichłym Wuthering Heights nie został żaden kolor.",
+      "kr_sha256": "ed6612f6d8740cec37c047698faba8192c2cf6a1bebb2f1fb5fa0d0b15327ebe",
+      "en_sha256": "ae7324acdef3c3662d8b73d5dcd657cf0bfd970678099ed6fa08fddf8903d176"
+    },
+    "dataList[id=21].content": {
+      "pl": "Zamiast tego…",
+      "kr_sha256": "a631151d0001e3d8c496f8c91ba549b95f7254c1a57bd19949c35c7bea5eeb66",
+      "en_sha256": "b41842b81ec4a0821c6962f0fa3a7b1bf3c62b3e40ee96c2c018b72ddead04e2"
+    },
+    "dataList[id=22].content": {
+      "pl": "…jedyne, co miało kolor…",
+      "kr_sha256": "0c36ab066ff1ceda8e085de799b123cb02f8fcc3dd28811cd758ff0d6c4b7bb4",
+      "en_sha256": "eff7d40b4d8df27c24c903996a4a568a02658f124fc4f0c51099952019310503"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ten kwiat… nazywa się heath. Wrzos.",
+      "kr_sha256": "5e24e906b47a5ea9ddb9fe03501014e217de8cf694ede1e96ef74d780ad9f087",
+      "en_sha256": "acc877b878332defc6bb287881bc0c35e99eddfc338edc539af2761747a495d2"
+    },
+    "dataList[id=24].content": {
+      "pl": "Kwitnie samotnie na wrzosowiskach… ale uparcie przetrwa każdą burzę… i czeka.",
+      "kr_sha256": "06dcdc0ab66c6ef4981d8a2cf0c070dd4dfff6c1f416520be5a5b43051e3f153",
+      "en_sha256": "deff0e925e5315f750fbe05969ad13e77062159b65fd58124acd3339825c6051"
+    },
+    "dataList[id=25].content": {
+      "pl": "<Na co?>",
+      "kr_sha256": "c3b14f4471d4697ddecf2990b8ca59586004797e08140ccb83d0c9abf543e205",
+      "en_sha256": "295d08d8501c873b3ebe00e4dd64a51087c39b1fc771131fa357be9c72d818f3"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie wiem, po prostu… na czas.",
+      "kr_sha256": "bf158a03dbd045292e1455320ea3afb175b76dfcf4247013b5db7696b637beb3",
+      "en_sha256": "207a3a17eed8d62c308c519dff834fd6a1e28a938d8bf63e1c66ada9f9e495ef"
+    },
+    "dataList[id=27].content": {
+      "pl": "Dopiero wtedy Heathcliff powiedział nam, jak nazywa się ten kwiat.",
+      "kr_sha256": "ce585c508c14a06ee03f64ec691c3c284d7f0cfaa030cc0d8dd0434f3f655329",
+      "en_sha256": "95c7e58be8df84aa6b7d26228693c5beb3fa6cd89194b27a735bbe0a7fd57efd"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ooo? Za nim! Łapać!",
+      "kr_sha256": "5114b68d8228b18a3eee46c0f0cf47c8402b83fcd15142e60e876e69a035e6fb",
+      "en_sha256": "645b7edad16b1c164d1e59deb655b24884e643cb8b7efbe84b23af2b28aa8765"
+    },
+    "dataList[id=2].content": {
+      "pl": "<Tę nienaruszoną… zabrała Nelly.>",
+      "kr_sha256": "77a402b931d0b3df6f08a3d135e0eb90e54e0a68520f302fe49e22144dd68ea3",
+      "en_sha256": "0b6e3cbe9faf6576b9edebbedd3e084b4409677d69e2deec45076d69a0df60d7"
+    },
+    "dataList[id=30].content": {
+      "pl": "Nie, tam zniknęło. Gdzie ty się gapisz?!",
+      "kr_sha256": "5cf1fbed3e5137a7218fbbea52480e9d4a3555b673405c36278f31170d00ca5b",
+      "en_sha256": "08527a0356725551890250f259bc2cd3a009541662bb146185b9a0cfb7d8abd4"
+    },
+    "dataList[id=31].content": {
+      "pl": "Trzeba było od razu to powiedzieć!",
+      "kr_sha256": "18e61ab672a09c247bdddd88a1c7392ca5803332e46ff54403a33ea24539d663",
+      "en_sha256": "4c0754d08bb8258ab3f24136a988d0cc0af4e6b8827b2d7fb3fc466a1eed9b3d"
+    },
+    "dataList[id=32].content": {
+      "pl": "Przemierzając T Corp., jak poprzednio, na polecenie z LCD ścigaliśmy wskazane Zniekształcenie.",
+      "kr_sha256": "c93a40ad29562dff74e8f579fa2a989f7711ec7e2ba36cf80c2c50ec6721abac",
+      "en_sha256": "2824a8df7fd8b707bea98ccf53b67d763dabdd77eb25b4b847f82020ed3c1047"
+    },
+    "dataList[id=33].content": {
+      "pl": "Heathcliff na szczęście chyba szybko odzyskał wigor…",
+      "kr_sha256": "9cf2ba8bf53654e00ccb89e143a4dbbfdd3e85065fe33ed562c49c347862ba27",
+      "en_sha256": "e236f65c12a3dcb9b782929b874302e3b278e386adcfb8f43f880194d8d72a4f"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ej! Zdechnąć ci się chce? Na mnie je pędź, mówiłem!",
+      "kr_sha256": "8e48fd8e57de484d0d414ab81103c97412f7d51b83e87fec2c0e827ab25d2d92",
+      "en_sha256": "fd5ea50bfcc12f698fa6b512a57febc067cf7fa1e6533ecb3b06350b4a377cac"
+    },
+    "dataList[id=35].content": {
+      "pl": "…a nawet zrobił się bardziej zapalony niż zwykle.",
+      "kr_sha256": "b41bfd55e2725f182c42f8bdf6e078888d20d382f1fd07bbe0219e503a74b2e1",
+      "en_sha256": "3ec757f0805c56bcb8ed76541b4064e8189feedb9037ac962733f9dc2d16b45e"
+    },
+    "dataList[id=36].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=37].content": {
+      "pl": "<Dawno się nie… Chwila, czemu ty… masz wszystkie kolory?>",
+      "kr_sha256": "6bdc6205bf3d7df8ff7abe283eaee724ebb55cb62e8c16bbdd2c069d34f55bf5",
+      "en_sha256": "075605d5ebccf47542bfdcc9adac6bfd01ec4cbf9c6eb066ee825112c0ff1900"
+    },
+    "dataList[id=38].content": {
+      "pl": "Światło jeszcze do mnie nie dotarło.",
+      "kr_sha256": "4d61267115a0bd1e5b77657c1fafbd04b1ca8cd5400e56a0b5df3888aca861ca",
+      "en_sha256": "801b5d57a2943e6ee3261e7470c73dfb2c16a003016c678de88a9c295e92ccf2"
+    },
+    "dataList[id=39].content": {
+      "pl": "Bo gwiazda jest bardzo, bardzo daleko.",
+      "kr_sha256": "0aa39ad21aef3175abd0206cb9293ca97885a9776988ae284621712104afa4ff",
+      "en_sha256": "e57c8e3aefa4ca4c61f46a2ca9022a927f6f455485887ff0df62b349e672ec9d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Pewnie zaniosła ją tamtej…",
+      "kr_sha256": "ac42e335b06daca2416e1e8b45aa0d0f11cee908ba84b96c76ca7d48d7c97217",
+      "en_sha256": "eba73dc9083910ca116914cb3b1810dbe40ae94baa5012cdb7b3ccd6fc627621"
+    },
+    "dataList[id=40].content": {
+      "pl": "Dante, ty też lubisz kwiaty?",
+      "kr_sha256": "83a9e8be6a14b65c2a987eaa7db13132266e78a18e9dfeaa8df749271c4b605e",
+      "en_sha256": "d8ac27f71e5a6b6b74fe5b3edf23c5fbb9a8391b42a4840c3680c907d8dab6d5"
+    },
+    "dataList[id=41].content": {
+      "pl": "<Ee…>",
+      "kr_sha256": "4148a23ee6e0fcfa99f11ac79866745af22c4cc53a0c514cf94df91ecdc9a664",
+      "en_sha256": "9ccbf6cf36b3e6844ecd065fe62afb0a935a83b738e750d2b4ea4e476829e96d"
+    },
+    "dataList[id=42].content": {
+      "pl": "<Chyba… polubiłem.>",
+      "kr_sha256": "f33385ffe94ec2a827403ee4d28dbda45d828fa1ff07d98a546164c2c717f0bb",
+      "en_sha256": "17f5e1d90b76af5563af323ce44e63b48c78f93b56caa8d650f71f6bc91e1274"
+    },
+    "dataList[id=43].content": {
+      "pl": "Miałeś jedną różę, o którą troskliwie dbałeś.",
+      "kr_sha256": "4e20d50a9a6d40e93286406b8930dcbf2fd3f0e8731bab988a6384005c5b1d55",
+      "en_sha256": "ff67404fecccb17b9699e9f3d660534ae22c9aa17eab17ad79b57f0e1d7270b0"
+    },
+    "dataList[id=44].content": {
+      "pl": "Twój pokój wypełniał jej zapach.",
+      "kr_sha256": "b93342cf884ce13cb619496913884493c838c04314c0c0b094ec827c21686c6d",
+      "en_sha256": "f8cafbebee1bf742e8d77ed0556ae91a9f6d93bc91e806ce21b93f6c097905b7"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ale pewnego dnia wyruszasz w długą podróż i zostawiasz tę różę.",
+      "kr_sha256": "7765e51c74aaf386b4e4cfcefd7b54cd8ba604b7a1a8b6d904e90d5a3a782b9c",
+      "en_sha256": "85a0679f238fe79cec0eca950b26a3e79c501d0227e403b3ebfb227e5bc2528f"
+    },
+    "dataList[id=46].content": {
+      "pl": "Docierasz tam do wielkiego ogrodu… i widzisz tysiące kwitnących róż, takich samych jak ta, o którą dbałeś… Na ten widok łzy napływają ci do oczu i osuwasz się na ziemię.",
+      "kr_sha256": "a8c7128a19d1eb875cd814c887bceed7220ea0c3acf8817f891ef10668045d80",
+      "en_sha256": "f76fcf74300deeb0de27594f662bd5e562f562d034109cbf62dd34c0dbc95e55"
+    },
+    "dataList[id=47].content": {
+      "pl": "Jak myślisz, dlaczego?",
+      "kr_sha256": "562a22c569a13c6a4ff35928235e31d5462f114263ca21a662237fb5379ad9b0",
+      "en_sha256": "9832c812b8414b112ef6def1b8fa4e0a54ae8040ddd6602bb86f0d4e69ddab73"
+    },
+    "dataList[id=48].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=49].content": {
+      "pl": "Demian, który już kiedyś na chwilę mi się pojawił i zniknął, wciąż zadawał mi jakieś zagadki.",
+      "kr_sha256": "03d9f408f603d2dc1eae9ba6d328e5325565302466d5fdc843ce5075c9cd7baf",
+      "en_sha256": "8b8f9a007bc4894db5d4b7aa988d5d2659c7f00a8461acd872053000db6eb1ba"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Hermann.",
+      "kr_sha256": "a7763eb2bd86c922475f4263eb547c82194551cc4d22ac80537efa70f567fade",
+      "en_sha256": "730c7ec497f86e38e300c30761da35ef0a69179101b5328c6290d3914961b98a"
+    },
+    "dataList[id=50].content": {
+      "pl": "Chyba bardzo mgliście zaczynałem rozumieć, co mają oznaczać.",
+      "kr_sha256": "8ec0ccd5fbceb5421dbaf665a9580fee04aead9b2760507309d7c0c90cb8d82e",
+      "en_sha256": "f873fa65bb742c994ab7d140dc8b91a8adcb075115973b2db698053f2ad61833"
+    },
+    "dataList[id=51].content": {
+      "pl": "<Bo zrozumiałem…>",
+      "kr_sha256": "e2e6b1dcbdbb385d951471b34da14a14746dee3d0ed12245992c2d1a5def19c2",
+      "en_sha256": "f6688a532854aca39e5fd1fac89e764ddecc88d9b38ab8190a40c5f909b8e134"
+    },
+    "dataList[id=52].content": {
+      "pl": "<…że kocham tę różę, którą zostawiłem.>",
+      "kr_sha256": "62fca6eb2f9baffbb552bf58d2146b89753eb5f234b6eef14e9038f5b8e5b055",
+      "en_sha256": "39e12bf5d2cfd28cccdb066670a52133c23d0e003e5e441110b94106d8c497b9"
+    },
+    "dataList[id=53].content": {
+      "pl": "Tak.",
+      "kr_sha256": "ee90d69ce404d47b1db13d966e96c79018e78353cdebf00ec627fc21a6dd4498",
+      "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1"
+    },
+    "dataList[id=54].content": {
+      "pl": "Choć na świecie są tysiące róż, moja róża jest tylko jedna.",
+      "kr_sha256": "34715be48d2e5e7a65ac42b0e275dc158ef711ef0082a1b1de6a8cac71ff0d3c",
+      "en_sha256": "1301c80fab75dc855ef1221204e2b71f7b7df06b88b68abfce276e71264adde4"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ta, którą podlewasz i pielęgnujesz, choć czasem ukłujesz się o jej kolce. Ta, która pachnie dzięki twojej troskliwości.",
+      "kr_sha256": "a31c9678d002cf1a9812a96fc51df67c30ecf944efe10d450889a309bb4b30b0",
+      "en_sha256": "db5773f3ded3ad8482bf87f8ef751af6fc77f7bf9d1985edadf10128dcf7236f"
+    },
+    "dataList[id=56].content": {
+      "pl": "Czy z Heathcliffem i Catherine nie było tak samo? Wiedzieli, że w każdym świecie jest wiele Catherine i wielu Heathcliffów… ale zamiast życzyć szczęścia Heathcliffom i Catherine, którzy są wszędzie, uważali, że wyjątkowi i drodzy są ci, którzy stoją przed nimi.",
+      "kr_sha256": "9efacbb331b9a6f24216767c0ff515dd127cf0f181c434d1149e415163a0583e",
+      "en_sha256": "6c177e3e4d02a7bc533c0f63372b607c40c2dca83d29f6312ce1a59ca53f46ca"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ale większość ludzi jest głupia i bardzo długo będzie do tego dochodzić.",
+      "kr_sha256": "50ef574c7cb394ab12d985837b42b42318c9dfc55f26c2764284ef9a7d3b9f74",
+      "en_sha256": "b979dca58a5153130c806ea3181dce945b5599d28cb61670c22331a50617eacb"
+    },
+    "dataList[id=58].content": {
+      "pl": "Rozumiesz? Wystarczy umieć kochać swój kwiat, ten, który masz przed sobą…",
+      "kr_sha256": "8e16cf4a09866717965f28164f7d2812d01d15a7a9cdacb68b93ee0c28aef02a",
+      "en_sha256": "20dd66259fa33742e01a12357c56557ce02ff72a59b9792d5857a92b0d6ad341"
+    },
+    "dataList[id=59].content": {
+      "pl": "…i od tej chwili nie trzeba już strzec tysięcy róż.",
+      "kr_sha256": "c7223944967a4c19c2b637a699306c0bb623ce1c0390392c7da0de6c18498333",
+      "en_sha256": "b8b862a07b83d097f41be6f629ac58e0387154b9cf1cdc96cbe7b03cc7f4ee66"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ludzie z tej planety hodują tysiące róż, żeby tylko upiększyć swoje ogrody, a nie umieją znaleźć tego, czego naprawdę chcą.",
+      "kr_sha256": "c891a188b81e462d6038eac43e353ad77e57e431809086c4feb4389b9a521aba",
+      "en_sha256": "308c8227f005bf7fb6d0846d7c21c625903f6881dffb600c46511615b53d2372"
+    },
+    "dataList[id=61].content": {
+      "pl": "<…Ale co z resztą kwiatów, które już zakwitły?>",
+      "kr_sha256": "6007ab5fd9df7af92d162096d4bc4afc0c2ab8eb3ce00ed6367d8b0201358660",
+      "en_sha256": "53e7b1315e55913e41eb3e23b668e75f6cff079a1d94b60b5ce131542136977a"
+    },
+    "dataList[id=62].content": {
+      "pl": "<Co się z nimi stanie?>",
+      "kr_sha256": "68d0c4bf0d6db1f67bafb8f36ea7e1cd83e510afff8831458a79b21c0013ceda",
+      "en_sha256": "695cb018b45927be5d360f470075c0d55ddeb9f4082dccd4068a0d9513d696c3"
+    },
+    "dataList[id=63].content": {
+      "pl": "Kiedy o to zapytałem, Demian uśmiechnął się łagodnie.",
+      "kr_sha256": "d0f5e5bce50266c3f3f05e8729cc4b8c03ef9fc466ed7a8bfa656ee5a9988904",
+      "en_sha256": "6e3d13cce6f268259bf30266ef3c62118a1f0b9edaabda59a39df9160fd0cb36"
+    },
+    "dataList[id=64].content": {
+      "pl": "To się okaże, kiedy będziesz umiał narysować mi baranka.",
+      "kr_sha256": "707d7ac902db40cd51f235a7614d7ac4f7c66dfd8a0db6e5c2e5aa281b6d0f59",
+      "en_sha256": "4c110d594a38b2fb252568eb50f36fc348feb6f481067b45dc96e31455d78aae"
+    },
+    "dataList[id=65].content": {
+      "pl": "Wtedy sam znajdziesz odpowiedź.",
+      "kr_sha256": "52ff60df2c7a410fb948fda7691d2726c82490a08fd6920918a8b3490486fa88",
+      "en_sha256": "87f942ac9feac444238f3f88e7fd9299cf986cbcd7053ac0bbd1bba10caf1724"
+    },
+    "dataList[id=66].content": {
+      "pl": "Po tych słowach Demian zniknął.",
+      "kr_sha256": "6204c6a23de7da471c022c61ba65da766b4d1ad664119d2eb08c75047628961b",
+      "en_sha256": "064856b3dd94b95e29f7da7ef5b8a4290d0799d45a2cad0c433fd09a3123dfb8"
+    },
+    "dataList[id=67].content": {
+      "pl": "…Gdzieś z oddali słabo dobiegało beczenie baranka.",
+      "kr_sha256": "17c530d07538b6d5051b369cb0fe0ad44813b37e5641c2a2154c566ec9f7ae2b",
+      "en_sha256": "f5a54e6a759085af3a176f838e229b87ca2ddbe0f620bf40b282a63b0da44983"
+    },
+    "dataList[id=6].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=7].content": {
+      "pl": "To nie porażka.",
+      "kr_sha256": "9cb647ff4160e1d0779c3c158d08b03927e2f49d09d7319a3103b2dc89c85f15",
+      "en_sha256": "3e3d089ea0c8cb192020c110a317059fd68e386c76cb9e4ba05bb41f323bbf53"
+    },
+    "dataList[id=8].content": {
+      "pl": "Odzyskamy ją.",
+      "kr_sha256": "645ff5e0d24e6b15a52b29b6c79afbc07dad337584a74cc58d7fbb65ddc29ca0",
+      "en_sha256": "38c95c30d62ac9c86f5ec45ccafc6eb9be517300564e5a6e3d7bf1ac0e65fcec"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nawet jeśli nasze serca się rozminą… jak się z całych sił postaram, znów się złączą.",
+      "kr_sha256": "930b1c0f9742f135a25bcc1b8cdba4a3bbd34a05de2dbb29c14e3c64519e5f62",
+      "en_sha256": "667dd237bcad30d87a4d16911fc67022ea9d9fc95855eb99297509fb419e40cc"
+    }
+  }
+}

@@ -4,7 +4,7 @@
 
 ## Południowa Sekcja 6 Stowarzyszenia Seven: historia Ryōshū
 
-**Ciekawski kolega** (*Sekcja 6 Stowarzyszenia Seven*): …Po co ty w ogóle siedzisz w Seven?
+**Zaciekawiony kolega** (*Sekcja 6 Stowarzyszenia Seven*): …Po co ty w ogóle siedzisz w Seven?
 **Ryōshū** (*Sekcja 6 Stowarzyszenia Seven*): Nic. Spec.
 Ryōshū na każde pytanie odpowiadała chłodno.
 To też właściwie nic nie znaczyło, ale Stowarzyszenie Seven zwróciło uwagę właśnie na tę jej cechę.
@@ -25,14 +25,14 @@ I zgodnie z tymi słowami to, co miała przed sobą, zmieniło się w bryłę mi
 Ryōshū rzuciła spojrzenie mówiące “patrz uważnie” i wypuściła kłąb dymu, którym miała wypełnione usta.
 **Ryōshū** (*Wakashu Klanu Kurokumo*): I co, zastępco? To już prawie sztuka, nie?
 Obłok papierosowego dymu przepłynął przez ostrze i równo rozszczepił się na dwie smugi.
-**Adiutant** (*Klan Kurokumo*): Cóż, trzeba przyznać, że z mieczem to ty umiesz.
-**Adiutant:** Zresztą, gdyby nie talent, za takie zachowanie wobec hosy nie skończyłoby się na obcięciu palca czy dwóch.
+**Zastępca** (*Klan Kurokumo*): Cóż, trzeba przyznać, że z mieczem to ty umiesz.
+**Zastępca:** Zresztą, gdyby nie talent, za takie zachowanie wobec hosy nie skończyłoby się na obcięciu palca czy dwóch.
 **Ryōshū:** Jak przyjdzie co ciąć, to daj znać. Mam już obmyślone, jak to pociąć.
 Zastępca uśmiechnął się gorzko.
 Może zastępca nie tyle był wyrozumiały, ile po prostu nie umiał sobie poradzić z kimś, kto z czystego usposobienia tnie dym papierosowy.
-**Adiutant:** Mam dla ciebie dobrą wiadomość, Ryōshū.
+**Zastępca:** Mam dla ciebie dobrą wiadomość, Ryōshū.
 **Ryōshū:** Hmm.
-**Adiutant:** Będzie wojna.
+**Zastępca:** Będzie wojna.
 **Ryōshū:** …Rzeczywiście dobra wiadomość.
 Oczy Ryōshū się zwęziły. Kąciki ust już się uniosły, a palce zaczęły niecierpliwie drgać.
 
@@ -118,14 +118,14 @@ Cholera. A przez ten czas przechodzą mi koło nosa dzieła, które mogłabym ob
 
 ## Zastępca kierownika LCCB: historia Ryōshū
 
-**Instruktor** (*LCCB*): Proszę państwa, nowi pracownicy. Powtarzam to już któryś raz, ale…
-**Instruktor:** Celem tego szkolenia jest wzmocnienie gotowości psychicznej do walki, więc bardzo proszę o współpracę.
+**Prowadzący szkolenie** (*LCCB*): Proszę państwa, nowi pracownicy. Powtarzam to już któryś raz, ale…
+**Prowadzący szkolenie:** Celem tego szkolenia jest wzmocnienie gotowości psychicznej do walki, więc bardzo proszę o współpracę.
 **Ryōshū** (*Zastępca kierownika LCCB*): …
 Klik. Klik.
 Ledwie wyczuwalne drżenie, bo Ryōshū machała nerwowo nogą, i szelest nogawek.
 A w bezładnym klikaniu długopisu aż kipiało od nudy i irytacji.
-**Instruktor:** Wiem, że jest trochę sennie i nudno… ale przeczytajmy to na głos.
-**Instruktor:** Podręcznik szkoleniowy, strona trzecia, pierwszy akapit.
+**Prowadzący szkolenie:** Wiem, że jest trochę sennie i nudno… ale przeczytajmy to na głos.
+**Prowadzący szkolenie:** Podręcznik szkoleniowy, strona trzecia, pierwszy akapit.
 **Nowi pracownicy** (*LCCB*): … Przypominamy wszystkim pracownikom LCCB: my, zespół Before, mamy ważne zadanie torowania drogi w imieniu wszystkich. Wy…
 **Ryōshū:** S. C.
 Powiedziała to z ciężkim westchnieniem. Najwyraźniej nie w smak jej było takie wyrzucanie czasu w błoto.
@@ -139,8 +139,8 @@ Obok niej siedziała jeszcze jedna dziewczyna. Też wyglądała na śmiertelnie 
 **Ishmael:** … Aha. No to baw się dobrze. Tak.
 Dziewczyna obok, najwyraźniej oniemiała, zmarszczyła brwi, otworzyła i zamknęła usta, a potem westchnęła i odwróciła głowę.
 **Ryōshū:** Hmf.
-**Instruktor:** A, i jeszcze… Amunicję dostajecie, ale że jest droga, lepiej ją jak najbardziej oszczędzać.
-**Instruktor:** I nie zapominajcie, że to, co zaoszczędzicie, wlicza się do dodatku.
+**Prowadzący szkolenie:** A, i jeszcze… Amunicję dostajecie, ale że jest droga, lepiej ją jak najbardziej oszczędzać.
+**Prowadzący szkolenie:** I nie zapominajcie, że to, co zaoszczędzicie, wlicza się do dodatku.
 Ryōshū parsknęła pogardliwie, ale dobrze wiedziała, że w tym, co usłyszała od sąsiadki, było trochę racji.
 Żeby dostawać “zabawną robotę”, tak czy inaczej musiała się tu utrzymać i nie wylecieć z pracy.
 Wsadziła do ust wydany jej długopis, żeby nie wyrwało się z nich westchnienie ani narzekanie, i gryząc go z chrzęstem, czekała, aż ten czas jak najszybciej minie.
@@ -156,7 +156,7 @@ Zarazem był to też dym prochowy, który sączył się z lufy strzelby w jej r�
 Zgrzyt metalu o metal i lekki stuk plastikowej łuski spadającej na ziemię.
 I stukanie jej wojskowych butów.
 Poza tym nie zostało już nic. Ani nowych pracowników, ani jej kolegów…
-**Cherlawy pirat** (*Piraci Dwóch Haków*): …!
+**Chuderlawy pirat** (*Piraci Dwóch Haków*): …!
 Ani życia tego, kto jeszcze przed chwilą oddychał.
 Coś zabrała ona, coś zabrano jej, a Ryōshū z zadowoloną miną zaciągnęła się papierosem.
 **Ryōshū:** Słabsi, niż myślałam… ci cali starsi koledzy.
@@ -168,281 +168,281 @@ Uśmiechnęła się szeroko, jakby wszystko poszło po jej myśli, wypluła dopa
 
 ## Południowa Sekcja 4 Stowarzyszenia Liu: historia Ryōshū
 
-Liu Association's crest is a spark of flame.
-Most ignorant laymen believe that it symbolizes the shape of flames bursting forth from our fists and feet...
-But they're wrong.
-The flames are but byproducts of the weapons crafted and supplied to us by workshops. They're hardly fit to represent the true spirit of Liu.
-The core value of Liu that I've learned through my time here is that we scorch and burn everything to ashes.
-That we should always be ready to burn even our hearts and bodies like the very flames. That is how I've come to understand it.
-Most Fixers are always looking for all kinds of ways to gain power.
-Minor augmentation procedures, unsightly and pointless enhancement tattoos... pouring every bit of Ahn they make into those useless things just to survive in the City.
-How pointless of an endeavor it is. Such things are not the factors deciding who lives and who dies in a battle.
-Augmented body in lieu of the experienced mind to properly use them is no different from an automated training dummy.
-In other words... experience built up through endless training is an augmentation unique only to yourself, something that cannot be bought simply by shelling out money.
-... Of course, expensive weaponry and a augmented body would certainly aid me in my quest for strength.
-But I don't like having everything handed to me on a silver platter like that.
-Doesn't the idea of martial arts and experience honed to their extremes, to the point of becoming weapons on their own, set your heart on fire?
-To train is to carve the shape of my strength, to endlessly feed the flames of self-improvement.
-And...
-... sometimes, I get the chance to taste the fruits of my labor. To prove to myself that it has been worth it.
-Flame burns from my fist. What a sensual production this is.
-But it's nothing but garnish, a side dish, or seasoning supplementing the main dish.
-What I truly appreciate is how much deeper my knife-hand penetrates my foes.
-How much more powerful the speed and weight behind my strikes have become.
-I measure them by fighting these moving flesh dummies.
-And I begin to understand, that...
-My fiery blaze of training burns still.
-And that it's burning up every 'training dummy' that dares to get anywhere near me without preparation.
-I've heard some refer to the Liu Association as nothing more than a 'big group of foodies'...
-Haah... if I'm being honest, I abhor even being mentioned in the same breath as those fools.
-Don't talk about me like I'm one of them. While they were wasting their weekends away on their 'gastro-adventures', I studied and honed myself.
+Herbem Stowarzyszenia Liu jest płomień.
+Byle kto, co nic nie wie, myśli, że to obraz ognia buchającego z pięści i stóp.
+Błąd.
+Ten ogień to tylko produkt uboczny broni z Warsztatów. Nie może reprezentować Liu.
+Zasada Liu, jaką mi wpojono: spalić wszystko, jak płomień.
+Zrozumiałam to tak: serce i ciało trzeba mieć zawsze gotowe, by spłonęły jak ogień.
+Wielu Fikserów próbuje wszystkiego, byle stać się silniejszymi.
+Byle jakie zabiegi augmentacji, dziwaczne i ulotne tatuaże wzmacniające… Każdy zarobiony grosz w to pakują i szarpią się, żeby jakoś przetrwać w Mieście.
+Na nic. Gdy ważą się zwycięstwo i życie, takie rzeczy nie mają żadnego znaczenia.
+Wzmocnienie bez doświadczenia to tylko automatyczna drewniana kukła z sali treningowej.
+Odwracając to… niekończenie piętrzone doświadczenie, czyli trening powtarzany bez końca, to jak zabieg, którego nikt inny nie może mieć.
+…No, z drogą bronią i wzmocnionym ciałem dałoby się być jeszcze silniejszą.
+Tylko że mieć wszystko podane jak na tacy nie leży w moim charakterze.
+Sztuka walki i doświadczenie oszlifowane do granic, tak że same stają się bronią. Czy to nie rozpala?
+Rzeźbić ciało bez końca, żeby nie zgasł płomień ćwiczeń. To przyjemność.
+A czasem…
+Czasem trafia się okazja, żeby sprawdzić wynik.
+Z pięści bucha ogień. Też efektowna oprawa.
+Ale dla mnie to ledwie przybranie obok dania głównego… Przyprawa i tyle.
+Prawdziwą wartość ma dla mnie to, o ile głębiej niż przedtem moje palce wchodzą w ciało wroga.
+I o ile szybsze i cięższe są moje ciosy.
+Sprawdzam to na tych ruchomych… nieco wilgotnych kukłach.
+I zawsze dochodzę do tego samego.
+Płomień ćwiczeń, który wybrałam, wciąż płonie gorąco…
+i doszczętnie trawi nieprzygotowane kukły.
+Podobno niektórzy rozpowiadają, że Stowarzyszenie Liu to banda, która łazi tylko razem na obiadki…
+Ha. Szczerze? Wkurza mnie samo to, że ktoś wrzuca mnie z nimi do jednego worka.
+Kiedy oni spędzają wolne dni na jakichś kulinarnych wycieczkach… ja zamykam się i rzeźbię siebie. Niech mnie nie mierzą tą samą miarą.
 
 ## Chief Butler Rodu Edgarów: historia Ryōshū
 
-Clack, clack.
-**Ryōshū** (*Chief Butler*): You there, third from the right. Yes, the one who just wiped the window sill.
-**Nieśmiały młodszy Butler** (*Ród Edgarów*): Y-yes ma'am?!
-**Ryōshū:** Look at where the frames meet. Mold residue.
-**Ryōshū:** Remember. No second chances.
-**Nieśmiały młodszy Butler:** A-apologies, ma'am!!!
-Clack, clack again.
-**Ryōshū:** You there. Yes, the new hire from 23 days ago. Do you not see what's wrong with your broach?
-**Ryōshū:** I suppose it'll look proper once I S.Y.N.C. Is that what you want?
-**Wystraszony młodszy Butler** (*Ród Edgarów*): I-I-I-I-I'll wear it right, ma'am...
-The child pays no mind to the fearful voices.
-She leaves nothing behind but the sound of her low-heeled boots clacking against the wooden flooring.
-There is less than a day to go until the wolven hunt begins.
-Thus begins the morning of the Chief Butler.
-She was never too nice to her subordinates to begin with, but...
-... clearly, she was much more on edge than usual, and that was clear in her attitude.
-**Ishmael** (*Ród Edgarów*): Lady Ryōshū.
-**Ryōshū:** ... What.
-Another child, one of her subordinates, walked up behind the Chief Butler.
-Her expression is grim. She's obviously gearing up to bring up a rather serious subject.
-**Ishmael:** The other Butlers are... rather anxious. They're saying that you are quite different from your usual self, that the upcoming—
-**Ryōshū:** "Quite different" from my usual self? Me?
-**Ishmael:** ... This is not to say that you normally do a sloppy job of overseeing our work. But you're much less lax than usual as of late.
-**Ryōshū:** Hah, B.S. I would never let such imperfections slide.
-**Ishmael:** Certainly. But usually, you often took it upon yourself to take care of such 'imperfections' because ordering someone else to do it for you was too bothersome.
-**Ryōshū:** ... Tsk.
-The child was quite self-aware of her own behavior.
-In fact, this newfound attitude was a deliberate one.
-**Ishmael:** ... I'll keep my guard up. I won't weigh you down once the hunt begins.
-**Ryōshū:** Hm. I don't appreciate you trying to read me.
-The child sighs as she leaves the hallway. Something didn't go according to plan.
-She was merely trying to keep everyone on edge, so that...
-... when the wolf would inevitably come to besiege the manor, they could at least save their own skin.
-But her uncharacteristic actions were immediately obvious to those around her.
-**Ryōshū:** Right... I suppose I'll stick to what I'm good at.
-**Ryōshū:** Because...
-**Ryōshū:** ... I'm the best there is at housekeeping.
-A tenebrous night descends.
-The 'Wolf', the target of this hunt...
-... was much more powerful than anyone had anticipated. He emerged, imposing his intimidating strength before the child and the rest of her subordinates.
-The child instinctively knew.
-That no matter how much her subordinates mentally prepared themselves... there was no possible future in which they will survive this encounter.
-So she had but one choice. There never was an alternative.
-**Ryōshū:** All of you. Get out of here.
-**Ishmael:** Lady Ryōshū...?
-**Ryōshū:** He is beyond all of you. You and your pathetic skills won't even leave a scratch on him.
-**Ryōshū:** There's much work to be done back at the manor. You haven't even started your morning duties, have you? Run along, get to work.
-The child glared at the formidable wolf before her as she slowly drew her long knife.
-And that was the end of discussion.
-She didn't have any more words to impart to her subordinates. She needed every strength she could conserve...
-... to even have a chance at defeating this foe.
-**Ryōshū:** R.U.D.E.
-**???:** Indeed. I am making a rather unfortunate, destructive entrance.
-The child's voice was as low and collected as it always was.
-**Ryōshū:** Back when I raised you like your nanny... I hardly imagined that this is where we'd end up.
-**???:** …….
-But there was an odd shudder at the tip of the dagger she held. A little fear. Or perhaps, regret.
-**???:** I see that you now have much you must protect, Ryōshū.
-**???:** While I, as always, bring nothing but ruination. I only see what I must maul and destroy.
-**Ryōshū:** ... Hmph.
-The child fell silent.
-She wondered, for a moment, if things could have been different. If she had done something differently then.
-But they both knew very well that there was no point to such contemplations.
-At this point of no return, when nothing could possibly change... there was only one option left for the child.
-**Ryōshū:** Hmph. I'm just taking care of an unfinished housekeeping chore.
-... To hunt the wolf that bares its teeth at the one who raised him.
+Stuk, stuk.
+**Ryōshū** (*Chief Butler*): Trzeci z prawej. Ty, co przed chwilą przecierałeś parapet.
+**Lękliwy młodszy Butler** (*Ród Edgarów*): T-tak?!
+**Ryōshū:** Na samej górze, tam, gdzie stykają się ramy. Ślad pleśni.
+**Ryōshū:** Szansa. Drugiej nie ma.
+**Lękliwy młodszy Butler:** P-p-przepraszam!!!
+I znowu: stuk, stuk.
+**Ryōshū:** Ty. Ten, co jest tu od dwudziestu trzech dni. Tak się przypina broszkę?
+**Ryōshū:** Po U.K. szyja się skróci i broszka trafi na miejsce. Chcesz?
+**Wystraszony młodszy Butler** (*Ród Edgarów*): P-p-p-p-przypnę jeszcze raz…
+Ryōshū nie zaszczyca spojrzeniem tych głosów drżących przed nią ze strachu.
+Idzie tylko przed siebie, a za nią zostaje jedynie stuk, stuk niskich obcasów uderzających o parkiet.
+Do polowania na wilka nie zostało nawet pół dnia.
+Tak właśnie zaczynał się poranek Chief Butler Ryōshū.
+Co prawda nigdy nie była dla podwładnych serdeczna…
+ale nie byłoby przesadą powiedzieć, że teraz była zimniejsza i ostrzejsza niż zwykle.
+**Ishmael** (*Ród Edgarów*): Pani Ryōshū.
+**Ryōshū:** …Czego.
+Za plecami Chief Butler nie wiadomo kiedy wyrosła kolejna podwładna.
+Ishmael miała ponurą minę; najwyraźniej chciała poruszyć coś ważnego.
+**Ishmael:** Pozostali Butlerzy się niepokoją… Mówią, że pani nie jest sobą, że zbliżające się…
+**Ryōshū:** Nie jestem sobą? Ja?
+**Ishmael:** …Nie twierdzę, że pani niedokładnie dogląda domu, ale zwykle trzymała nas pani na luźniejszej smyczy.
+**Ryōshū:** Ha. B.Z.D.U.R.Y. Żadna skaza nie umknęłaby mojemu oku.
+**Ishmael:** Owszem. Tyle że jeśli jakąś pani zauważyła, załatwiała ją pani w mgnieniu oka sama. Bo pouczanie podwładnych było pani zwyczajnie nie w smak.
+**Ryōshū:** …Tsk.
+Prawdę mówiąc, Ryōshū sama o tym wiedziała.
+Zachowywała się tak całkiem celowo.
+**Ishmael:** …Będę bardziej czujna, żeby nie przysporzyć kłopotów, kiedy zacznie się polowanie.
+**Ryōshū:** Domyślasz się rzeczy, których nie powiedziałam. Wkurzające.
+Ryōshū westchnęła ciężko, jakby coś nie poszło po jej myśli, i ruszyła dalej korytarzem.
+Chciała, żeby wszyscy byli czujniejsi niż zwykle, żeby…
+żeby dzięki temu choć trochę osłonić życie domowników przed tym wilkiem.
+Ale kiedy ktoś zachowuje się nie po swojemu, od razu to widać.
+**Ryōshū:** Dobra… Lepiej robić, jak zawsze.
+**Ryōshū:** I tak…
+**Ryōshū:** w domowych obowiązkach nikt tu mi nie dorówna.
+Noc czarna jak smoła.
+W samym środku polowania ukazał się wreszcie jego cel… “wilk”…
+który stanął przed Ryōshū i jej podwładnymi, uzbrojony w siłę daleko przekraczającą wszelkie przewidywania.
+Ryōshū wyczuła to instynktownie.
+Choćby podwładni nie wiem jak się przygotowali, nie istniała przyszłość, w której wyszliby z tego z życiem.
+Od samego początku miała więc tylko jedno wyjście.
+**Ryōshū:** Wycofać się.
+**Ishmael:** Pani Ryōshū…?
+**Ryōshū:** Myślicie, że z tymi umiejętnościami, marniejszymi od robactwa, sobie z tym poradzicie?
+**Ryōshū:** W rezydencji zostało mnóstwo roboty. Nawet porannych obowiązków jeszcze nie ruszyliście. Idźcie i róbcie swoje.
+Ryōshū wyjęła długi nóż i w milczeniu wbiła wzrok w ogromnego wilka.
+Na tym rozmowa się skończyła.
+Nie miała już nic do powiedzenia podwładnym, a każdą resztkę sił należało zachować…
+bo tylko tak mogła choć odrobinę zwiększyć znikome szanse w tej walce.
+**Ryōshū:** K. L.
+**???:** Tak, kopę lat.
+Jej głos był niski i równy jak zawsze.
+**Ryōshū:** Kiedy robiłam za twoją niańkę, nie wyobrażałam sobie takiej przyszłości.
+**???:** …
+Lecz na czubku ostrza, które trzymała podchwytem, widać było ledwie dostrzegalne, dziwne drżenie: może strach, może żal.
+**???:** Widzę, że masz teraz wiele do ochrony, Ryōshū.
+**???:** A ja, tak jak wtedy, tak i teraz… mam tylko to, co trzeba rozbić i rozszarpać.
+**Ryōshū:** …Hmf.
+Ryōshū nic więcej nie powiedziała.
+Przez głowę przemknęło jej, co by było, gdyby kiedyś, w którymś momencie przeszłości, postąpiła tak jak dziś.
+Ale stojący naprzeciw siebie zbyt dobrze wiedzieli, że takie rozważania są na nic.
+W tej chwili, której nic już nie zmieni, mogła zrobić tylko jedno…
+**Ryōshū:** Hmf. Dokończę po prostu niezałatwione domowe obowiązki.
+Zapolować na wilka, którego wychowała własnymi rękami, a który teraz szczerzy kły na swoją panią.
 
-## Jurodiwa z Dystryktu 20: historia Ryōshū — Jurodiwy z Dystryktu 20
+## Jurodiwy z Dystryktu 20: historia Ryōshū
 
-T Corp. Staff standard issue weaponry. A rice cooker that doubles as a slow cooker for hearty beef stew. Cute, chicken-shaped plush. Lollipop candies of various flavor, too.
-All kinds of items are on display in each stall...
-... at this famous Bartering Market of the Yurodiviye underground hideouts.
-The child came here to trade for an item of great importance.
-That is why she scrounged for every single leftover screw she could find after building her invention.
-**Ryōshū** (*Jurodiwy z Dystryktu 20*): Four screws for a box of cigs. Aren't they of equivalent worth?
-**Kupiec** (*Jurodiwy z Dystryktu 20*): Hah, nonsense.
-**Kupiec:** This box is packed to the brim with cigs, I'll have you know. Seven screws.
-The Yurodivy merchant shakes his head, but the child wasn't going to back down just yet.
-She shoved the screws on her palm closer to his face and declared.
-**Ryōshū:** Four.
-**Kupiec:** Six. And that's with the discount for bein' one of us, lass.
-**Ryōshū:** Four.
-**Kupiec:** F-five. I won't go any lower than that, alright?!
-**Ryōshū:** Four. Refuse again and I'll S.Y.N.C.
-Perhaps the child's glare intimidated him.
-His eyes began to wander in search of something he needed, something she would be happy to take care of in return for the box of cigs.
-They came to a sudden stop on his radio that broke down some time ago. His attachment radio.
-**Kupiec:** W-wait. Just hold on a moment.
-**Kupiec:** How about this? No need to pay me with screws, yeah? Just get this broken radio workin' again and I'll give you the whole box.
-**Ryōshū:** Oho.
-**Kupiec:** Great. So I did try my hand at fixing it, and from what I can tell it's a wiring problem down he— AAGH!
-Just as the merchant was starting to explain what was wrong with his radio...
-... the child pulled out a massive spanner from somewhere and began smashing the merchant's radio with it.
-Clang. Clang. Clang. The heavy sound of metal slamming into metal, something one wouldn't expect to hear outside places like the Workshops, was more than enough to freak out the merchant. He jumped from his seat screaming and tried to stop the child, but...
-... it was too late.
-**Kupiec:** What the hell, lass?! Look, it's completely busted!
-**Ryōshū:** Look harder.
-The merchant, after a moment of silence for his crushed radio, dejectedly reached out and pressed its buttons.
-... And exclaimed with joy.
-**Kupiec:** Whuh... huh? That... that worked?!
-**Ryōshū:** Hmph. You can always trust percussive maintenance to do its job.
-The child was no longer interested in conversing further with the merchant, no matter how happy he looked as he tinkered with the radio. She was now looking at the other child, who was eyeing the sundry lollipops on display at some other stall. She took a box of cigarettes from the merchant before kicking the other child in the shin.
-**Ryōshū:** No more lollipops. Time to give me a job. Now.
-**Hong Lu** (*Jurodiwy z Dystryktu 20*): You know I'm technically your captain, right? How come you're always kicking me to get my attention? You're so mean~
-The child protested with a lollipop in his mouth and rubbed his shin in pain, but his expression made it quite clear that he didn't really mind this small violence.
-In fact, it appeared that the other child was used to such treatments from her; he nonchalantly produced a bundle of paper from his overcoat and placed it in her hand.
-**Hong Lu:** I would appreciate it a lot if you could come to our hideout to pick up your next assignment. Anyways... I trust that you'll take care of this list just as well, right?
-**Ryōshū:** Your appreciation is N.O.M.B. The targets you gave me last time were too bland. I barely felt anything from bashing in their skulls.
-**Hong Lu:** Then you'll like this one. Your next target is a bigwig, an actual industrialist, the proprietor of the biggest factory in the area. He's...
-The child's lips slowly curled into a smile as the other child continued to explain her target.
-The child, now outside the Yurodiviye hideout and weapon in hand, slowly stalks her target.
-The look of unsuppressed elation is clear on her face.
-**Ryōshū:** Hong Lu, that brat. He finally fished up something exciting.
-In her hands is a piece of paper they called the List.
-Names of those who exploited the weak and the downtrodden filled the paper from corner to corner, barely leaving any white paper to be seen under all that ink.
-The child's current target was on the List.
-**Ryōshū:** It's such an artistic ecstasy to watch the look of someone who's never experienced shortened time... have their time taken from them.
-This child didn't have some grand, just purpose in mind when she picked up this list.
-She doesn't really care about redistribution of wealth or making sure that no one goes hungry, either.
-The heinous acts of evil men was none of her business, either.
-In fact, even the Yurodiviye ideology was none of her business.
-She just enjoyed cutting the haves short. Whether it was cutting their time short... or their lives.
-**Ryōshū:** R.O.W. is the A.O.S.
-The child suddenly breaks into a sprint after passing the flickering streetlight.
-The child swings the spanner, albeit at an oddly slow speed.
-If someone with a lot of time were to see it, they would even be able to tell the exact trajectory of that swing.
-But the rich man still failed to dodge her assault...
-... as she swung it at a meticulously calculated angle that left no room for him to move.
-A weighty, blunt noise briefly echoes through the alley.
-The child grins satisfactorily as she places the cigarette she traded for between her lips. She'd extracted quite a bit of time from the target.
-That's when she noticed a brief, flashing light next to the streetlight.
-A T Corp. surveillance camera.
-**Ryōshū:** Tsk, that recording won't do this piece of art justice.
-The child furrowed her brows and swung her spanner again, this time at the camera.
-The surveillance camera promptly drops to the ground.
-**Ryōshū:** Now, isn't this a much better angle?
+Broń pracowników T Corp., garnek do ryżu, w którym wygotujesz rosół na mięsie, uroczy pluszowy kurczak, a do tego lizaki o najróżniejszych smakach.
+Miejsce, gdzie każdy sprzedaje mnóstwo przeróżnych rzeczy…
+to targ wymienny, chluba podziemnej kryjówki Jurodiwych.
+Przyszła tu, żeby wymienić coś, czego bardzo potrzebuje.
+Dlatego zgarnęła wszystkie śrubki, które zostały jej wczoraj w nocy przy składaniu wynalazku.
+**Ryōshū** (*Jurodiwy z Dystryktu 20*): Twoja paczka papierosów i moje cztery śrubki. Wartość podobna, nie?
+**Handlarz** (*Jurodiwy z Dystryktu 20*): Ha, co za bzdury.
+**Handlarz:** Za taką pełniutką paczkę papierosów trzeba dać co najmniej siedem śrubek.
+Handlarz z Jurodiwych macha rękami, ale ona nie zamierza ustąpić ani na krok.
+Wyciągnęła tylko pewniej dłoń ze śrubkami i powiedziała:
+**Ryōshū:** Cztery.
+**Handlarz:** …Dla towarzyszki robię specjalny rabat. Sześć.
+**Ryōshū:** Cztery.
+**Handlarz:** P-pięć! Mniej się naprawdę nie da!
+**Ryōshū:** Cztery. Odmówisz jeszcze raz - U.K.
+Może przestraszył się jej spojrzenia, jakby zaraz miała go zabić?
+Handlarz powoli przyglądał się temu, co miała ona, i temu, co miał on, jakby się zastanawiał, czego jeszcze mu brakuje.
+Aż jego wzrok zatrzymał się na ukochanym radiu, które niedawno mu się zepsuło.
+**Handlarz:** C-chwila, zaczekaj.
+**Handlarz:** To może tak? Zamiast śrubek naprawisz mi zepsute radio?
+**Ryōshū:** Ho, ho.
+**Handlarz:** No więc, myślę, że to problem z kablami tutaj… Aaaa!
+W chwili, gdy handlarz zaczął opowiadać, co się zepsuło,
+ona bez wahania wyciągnęła ogromny klucz francuski i zaczęła okładać nim radio.
+Na brzęk, brzęk, brzęk, jakiego można by się spodziewać raczej w Warsztacie, handlarz zbladł i próbował ją powstrzymać, ale…
+było już za późno.
+**Handlarz:** Coś ty narobiła?! Całe powgniatane…
+**Ryōshū:** Patrz uważnie.
+Handlarz z płaczliwą miną wpatrywał się w pogniecione radio, aż na jej słowa nacisnął kilka przycisków…
+i krzyknął z zachwytu.
+**Handlarz:** Co, co?! Działa?
+**Ryōshū:** Phi. Złom słucha się dopiero, jak dostanie w łeb.
+Nie zwracając uwagi na uradowanego handlarza, który obracał radio na wszystkie strony, zgarnęła ze stołu paczkę papierosów. A potem kopnęła w nogę drugiego, który z tyłu oglądał lizaki.
+**Ryōshū:** Koniec z lizakami. Pora dać mi robotę.
+**Hong Lu** (*Jurodiwy z Dystryktu 20*): Ale to ja jestem twoim szefem, Ryōshū, a ty mnie za każdym razem wołasz kopniakiem. To okrutne~
+Chłopak z lizakiem w ustach rozcierał kopniętą goleń i narzekał, ale wcale się tym nie przejął.
+Jakby zdarzało się to nie pierwszy i nie drugi raz, jak gdyby nigdy nic wyjął zza pazuchy plik papierów i podał jej.
+**Hong Lu:** Następnym razem odbierz to w kryjówce. Liczę, że z tym spisem też sobie poradzisz.
+**Ryōshū:** G.M.O. Ostatnie typy były do niczego. Nawet nie było frajdy ich walić.
+**Hong Lu:** Tym razem to gruba ryba, możesz sobie sporo obiecywać~ Szef największej fabryki w okolicy…
+Na dalsze słowa chłopaka z lizakiem jej kąciki ust uniosły się w szerokim uśmiechu.
+Późną nocą, wyszedłszy z kryjówki Jurodiwych, z bronią w ręku powoli śledzi kogoś.
+Wygląda na rozgorączkowaną, jakby nie mogła opanować podniecenia.
+**Ryōshū:** Ten gnojek Hong Lu. Pierwszy raz od dawna przyniósł coś, z czego jest pożytek.
+W ręce ma kartkę zwaną Spisem.
+Roi się na niej od nazwisk ludzi, którzy stanęli po stronie Gniazda i wyzyskiwali innych.
+Ten, którego teraz śledzi, też trafił do Spisu.
+**Ryōshū:** Mina tych, którzy nigdy nie żyli w skróconym czasie, kiedy odebrać im czas… to dzieło sztuki.
+Nie wzięła tego spisu z żadnych szlachetnych pobudek.
+Nie obchodzi jej dzielenie się tym, co się ma, żeby nikt nie chodził głodny.
+Ani zło, które wyrządzili inni.
+Nie porwały jej myśli i hasła Jurodiwych.
+Po prostu spodobało jej się to, czym się zajmują: przycinanie czasu i życia tym, którzy mają.
+**Ryōshū:** P.B.T.S.
+Przy mrugającej latarni bez wahania rzuca się naprzód z bronią w ręku.
+Klucz, którym macha, wcale nie jest taki szybki.
+Jest tak powolny, że ktoś, kto ma dużo czasu, zobaczyłby cały tor zamachu.
+Ale bogacz, który przechadzał się uliczką, nie zdołał uniknąć ciosu.
+Bo zamachnęła się podstępnie, pod wyjątkowo przemyślnym kątem.
+Głuche łup rozniosło się po uliczce.
+Wyciągnęła czas z powalonego bogacza, uśmiechnęła się z zadowoleniem i wsadziła do ust papierosa wymienionego za dnia.
+Wtedy przy latarni krótko mrugnęło maleńkie światełko.
+Kamera monitoringu, zamontowana w uliczkach T Corp. dla bezpieczeństwa.
+**Ryōshū:** Tsk, pod takim kątem nie odda się tej sztuki jak należy.
+Zmarszczyła brwi i znów zamachnęła się kluczem, tym razem w tamtą stronę.
+Pogięta kamera spadła z łoskotem na ziemię.
+**Ryōshū:** No, teraz kąt jest jak należy.
 
 ## P10410 — Lobotomy E.G.O:: Czerwone Oczy i Skrucha
 
-The interior of the containment unit is submerged in utter darkness, with not a hint of its walls or ceilings visible to the naked eye.
-Yet the child confidently strode through the tense, thick, swirling darkness that seemed to oppress the very air itself.
-**Ryōshū** (*Szefowa Zespołu Bezpieczeństwa*): The pencil-pushers in fancy suits like to lecture us that Instinct Work will be most efficient against this one, but...
-**Ryōshū:** ... tossing them feed from a safe distance is not my style.
-They pulsate like feebly beating hearts.
-The white cocoons, each an approximate size of an adult human, hang low to the floor.
-The child's gaze rises, following the strand that the cocoons descended from, as red eyes light up the ceiling like a midnight forest fire shredding through the dark.
-**Ryōshū:** Hah. Even with this cursed instinct so deeply rooted in your origins... you managed to transcend this drab containment unit into a form of art.
-Within the shadowy containment unit lies an even darker place, trapped amidst the tightly woven cocoons.
-Entombed in the cell where only the sounds of one's own heartbeat, the skittering noise of tiny spiders, and the cold brushing of threads could be heard.
-Such tragic horror the deceased employees suffered, this painting of hell, was enough to sate the child's artistic interest.
-**Ryōshū:** Yes... I've never seen art like this so up close in my life.
-**Ryōshū:** ... Or maybe the ones I did see were not worth remembering.
-The swarm of baby spiders was already starting to climb up the child's leg...
-... and after crawling to and fro between the child's arms and neck for a while, as though searching for something, they began digging into her flesh with their sharp teeth.
-However...
-**Ryōshū:** …….
-The child did not wince or blink even as the painful bites began slowly devouring her, and instead glared straight back at the ominous eyes observing her every move.
-**Ryōshū:** I'll admit. This little installation was worth a view.
-**Ryōshū:** But no more than that.
-**Ryōshū:** As raw as this piece is... your instinct is far from beautiful or pure.
-With that, the child slowly raised her leg.
-A provocation. That she was about to crush the baby spiders, the entity's children, under her feet.
-**Ryōshū:** One does not choose their birth parent. Yet, they are born with, and saddled with the responsibility to live within their bounds.
-**Ryōshū:** Unless you're merely a pathetic, fallen shell of a thing, who can do nothing but grandstand... if you really consider these baby spiders your family...
-**Ryōshū:** ... shouldn't you be attacking me by now?
-Spider Bud and the child exchanged an unblinking glare.
-After a standoff that felt like an eternity...
-And only after the Work was complete did she pull back her threatening feet. There wasn't an ounce of emotion in her eyes when she looked over the baby spiders.
-**Ryōshū:** They seem used to tearing through skin and burrowing into the raw flesh. You've let them feast on my men often, hm?
-**Ryōshū:** Is that how a mother educates her children?
-There was no reply from the Abnormality, just as she'd expected.
-But the child seemed to have decided that it was an answer enough. Or, perhaps, the child decided that the fault of the parent was not of its children.
-She carefully pulled the baby spiders, who were still busily chomping away at her flesh, off her body and placed them gently on the ground.
-**Ryōshū:** I suppose my question was a waste of breath.
-**Ryōshū:** ... Hmph. Parents. Fools who can't stand even a moment not spent injecting their children with their own prejudices.
-When the child left, silence once again rushed into the dark of the containment chamber like water flowing into a void.
-**Ryōshū:** Tsk. You look so miserable that I won't be surprised if you were to drop dead at any moment.
-**Yi Sang** (*Pracownik Zespołu Bezpieczeństwa*): …….
-The corridor was full of employees from Teams other than the Safety Team that the child was a part of.
-The child seemed to have noticed something after a quick sweep of the hallway; she grabbed her two E.G.O weapons.
-**Ryōshū:** The rookies are all huddled together... N.O.V., is it?
-**Yi Sang:** This is no "Night of Violet, by which I presume you are referring to a Midnight, that we must contend with; it is the Noon.
-**Ryōshū:** What I meant by N.O.V. was— Are you hard of hearing?
-**Yi Sang:** Ah, if it indeed was the Noon of Violet you were referring to, then you would be correct. Your men are all gathered abreast one anoth— Captain?
-The other child's explanation was cut short by the sudden sensation of something heavy tapping against his head.
-Well, of course. The child had raised her cross-shaped blunt weapon with a skull emblem on it...
-... and was lightly yet repeatedly smacking the coffin-carrying child's head.
-**Yi Sang:** ... I am not... panicked. It is merely that I did not gain the benefits of last night's rest on account of the shortness of my slumber.
-**Yi Sang:** Thus... would you mind ceasing this continued drumming of my head with your Penitence?
-**Ryōshū:** Consider yourself lucky that it's not S.H. that's hitting your head, gloomface.
-One could mistake this for a mere workplace banter between two coworkers on an average day, but...
-... the rookie employees were all shuddering with fearful anticipation. Clearly, something terrible was afoot.
-And not even a minute later... an eardrum-shattering alarm blared all across the building.
-**Ryōshū:** We've a D.O.V. in our hands, but *this* is the level of trumpets we're getting?
-**Yi Sang:** I would like to repeat myself that this is not an Ordeal of Midnight, Captain. I ask that you refer to it as the "Noon" of—
-**Ryōshū:** T.N.W.I.M.
-**Ryōshū:** At any case, I am suspicious. It's almost like the manager already knows what's coming...
-**Ryōshū:** Got any guesses?
-**Yi Sang:** Mm. I have none in particular. It may be as simple as mere competency, for I have heard that the manager was as foresighted from the day he started. Metaphorically speaking, of course.
-**Ryōshū:** Tsk, how unhelpful.
-**Ryōshū:** Where did all the pencil-pushers go?
-The child looked around, realizing that there weren't any clerks around.
-Indeed, there were none.
-**Yi Sang:** All were immediately executed on sight. Certain Abnormalities are motivated to breach containment upon a certain amount of deaths, after all...
-**Ryōshū:** Hah... what an uninteresting way to do art.
-**Netzach** (*Sephirah Zespołu Bezpieczeństwa*): Uhh... everybody in the Safety Team... Training Team needs reinforcement, so head over there, please...
-**Netzach:** Try to stay focused, okay...? Well... everything goes downhill soon anyway, so it's not like it'll matter in the grand scheme of things, but...
-**Ryōshū:** That green tin can with brain pickled in Enkephalin's prattling again.
-**Ryōshū:** We're missing two men... Hm, are they getting high on Enkephalin like that G.T.C.?
-**Yi Sang:** How did you know...? Tiffany, a colleague of ours who recently moved here from the Training Team is currently in an unresponsive state due to over-medication.
-**Ryōshū:** ... N.F.W.
-The child drops the cigarette, her mouth briefly opening from exasperation. She stared at the group of Safety Team Agents...
-... before turning away and lighting a new one.
-**Ryōshū:** What about the other Agent? The... bald one?
-**Yi Sang:** It is most likely that they are handling the stele that has fallen within the Safety Team's premises.
-**Ryōshū:** You'd be better off with them. Ignore what the G.T.C. said, he's hopped up top to bottom on E.
-**Yi Sang:** Patently... that is the manager's wish as well.
-**Ryōshū:** I'll be the reinforcement for the Training team.
-After confirming the exhausted child's affirmative nod, she began rushing through the hallway at a breakneck speed.
-As soon as she reached the Training Team area, however, she spoke as if she was answering someone.
-**Ryōshū:** Enough crying and fussing.
-It wasn't like there were other employees following her.
-She wasn't talking to the two members of the Training Team, who were already fighting off the entities, either.
-**Ryōshū:** There's a big plate of meal waiting just for you. Can't you see?
-At those words, spoken with a grin, the terrible Red Eyes all opened wide and began tremoring like a roar.
-**Don Quixote** (*Pracownica Zespołu Szkoleniowego*): Hooh! These footsteps are... Lady Outis! Forsooth, 'tis reinforcements from the Safety Team!
-**Outis** (*Szefowa Zespołu Szkoleniowego*): It's 'Captain Outis', not 'Lady'!
-**Outis:** Ahm. You couldn't have come at a better time—I just fired my sixth shot. Is anyone else coming with you, Captain of the Safety Team?
-**Ryōshū:** …….
-**Outis:** Listen, I'm talking to—
-**Ryōshū:** The will to spill blood for goodness? We don't need to hold ourselves back with such fancy restrictions just to see some blood, S.F.
-**Outis:** ... Busy chatting with her E.G.O, huh.
-**Outis:** Like her, some employees seem to... resonate with certain E.G.Os.
-**Don Quixote:** T-then! Perchance we shall be availed the opportunity to see Lady Ryōshū's fabled E.G.O dual-wielding?!
-**Outis:** There's no time to sit here and gawk. Prepare yourself. Moments before we take down the threat, the Qliphoth counters will tick down with a flash of li—
-A bright violet light imbued the stele, just as the Training Team Captain said, but...
-... before it even had the time to explode, the child leaped into the air, both of her E.G.Os raised high above her head.
-Movements of her muscles, not steeped in training, but in instinct.
-An E.G.O-wielding technique not bound by form.
-While she certainly pales in comparison... her style reminds me of a certain someone.
-Yes. The one who shielded me then... she who spoke of the pain of the Backstreets...
-**Ryōshū:** Now burst.
-The child perfectly wields both E.G.O weapons and effortlessly shatters the violet, colossal stele to pieces.
-Perhaps she is quite like her, at least in this regard.
+Wnętrze izolatki, w którym ściany i sufit toną w gęstym mroku.
+Ryōshū bez wahania stawia krok w ciemność, w której kłębi się napięte jak struna wyczekiwanie i przygniatający powietrze ciężar.
+**Ryōshū** (*Szefowa Zespołu Bezpieczeństwa*): Gryzipiórki w garniturach gadały, że praca Instynktu jest wydajniejsza, ale…
+**Ryōshū:** grzeczne rzucanie żarcia to nie w moim guście.
+Wszystko to wije się jak słabo bijące serca.
+Zwisające nisko śnieżnobiałe kokony wielkości człowieka.
+Kiedy Ryōshū wiedzie wzrokiem w górę po pajęczych niciach, pod sufitem, rozświetlając mrok niczym pożar lasu rozpełzły w środku nocy, wyłaniają się czerwone oczy.
+**Ryōshū:** Ha. Z tą przeklętą naturą w samym korzeniu, a jednak potrafisz wynieść tę ponurą izolatkę do rangi sztuki?
+Ciemna izolatka, a w niej, w gęsto utkanych kokonach, nie przenika ani odrobina światła.
+Więzienie z nici, w którym słychać tylko bicie własnego serca i złowrogi szelest przemykających małych pająków.
+Przed oczami Ryōshū rozpościera się obraz piekła, w którym marnie przepadło życie wielu pracowników, obraz zdolny nasycić jej zmysł piękna.
+**Ryōshū:** Tak… To dzieło, którego przez całe życie ani razu nie widziałam z bliska.
+**Ryōshū:** …A może nigdy nie było dość wyraziste, bym miała powód je zapamiętać?
+Roje pajęczych młodych, które kłębiły się na podłodze, zdążyły już wspiąć się po nogach Ryōshū…
+Przez chwilę przebiegały badawczo po jej rękach i szyi, a potem wpiły ostre zęby w jej ciało.
+Jednak.
+**Ryōshū:** …
+Choć to ból, którego niełatwo zignorować, Ryōshū nawet nie mrugnie i nieprzerwanie patrzy prosto w złowrogie ślepia.
+**Ryōshū:** Przyznaję. To miejsce jest warte obejrzenia.
+**Ryōshū:** Ale na tym koniec.
+**Ryōshū:** To dzieło w stanie surowym, a jednak twoja natura nie jest ani piękna, ani czysta.
+Rzekłszy to, Ryōshū powoli uniosła stopę.
+Rzuca wyzwanie: zaraz nadepnę na twoje młode.
+**Ryōshū:** Kto się rodzi, nie ma prawa wybrać rodziców. Zostaje mu tylko obowiązek, żeby jakoś w tym żyć.
+**Ryōshū:** Jeśli nie zgrywasz się tylko, choć sama podupadłaś i siedzisz tu zamknięta… jeśli naprawdę uważasz te pajęcze młode za rodzinę…
+**Ryōshū:** to czy nie powinnaś mnie teraz zaatakować?
+Pajęczy Pąk i Ryōshū ani na moment nie spuszczały z siebie wzroku.
+Upłynął tak czas zarazem długi i krótki…
+Dopiero gdy praca dobiegła końca, Ryōshū cofnęła stopę i obojętnym wzrokiem spojrzała na pajęcze młode.
+**Ryōshū:** Sądząc po tym, jak zgrabnie wgryzają się w żywe mięso, nieźle się nażarłaś podwładnymi.
+**Ryōshū:** Matczyne wychowanie?
+Rzuciła pytanie, ale Anomalia, rzecz jasna, nie odpowiedziała.
+Mimo to Ryōshū, jakby ta odpowiedź jej wystarczyła. Albo jakby te pająki na podłodze były niewinne…
+ostrożnie odczepiała po kolei pajęcze młode, które ją obgryzały, i odkładała je na podłogę.
+**Ryōshū:** Szkoda było nawet pytać.
+**Ryōshū:** …W sumie rodzice to istoty, które chorują, jeśli nie wtłoczą dzieciom własnych uprzedzeń.
+Gdy sylwetka Ryōshū całkiem znikła, ciemną izolatkę znów spowiła głęboka cisza, w której został tylko złowrogi szelest.
+**Ryōshū:** Tsk, ty i dzisiaj masz gębę jak ktoś, kto zaraz wyciągnie kopyta?
+**Yi Sang** (*Agent Zespołu Bezpieczeństwa*): …
+Korytarz, w którym zebrali się pracownicy nie tylko z Zespołu Bezpieczeństwa Ryōshū, ale i z innych zespołów.
+Ryōshū rozejrzała się, a potem, jakby coś zrozumiała, poprawiła chwyt na E.G.O i się odezwała.
+**Ryōshū:** Skoro wszystkie żółtodzioby zbiły się w kupę, to pewnie F.P.
+**Yi Sang:** Nie nadejdzie Północ, lecz Południe.
+**Ryōshū:** No przecież mówię: F.P.… Nie dociera?
+**Yi Sang:** Ach. Jeśli chodziło o Fioletowe Południe, to słusznie. Wszyscy zebrani w jednym miejscu czekają… szefowo.
+Yi Sang, który to tłumaczył, zbity z tropu ciężarem, który poczuł na głowie, nie zdołał dokończyć.
+Nic dziwnego, bo Ryōshū uniosła krzyżowy obuch, którego znakiem rozpoznawczym jest czaszka…
+…i stukała nim w głowę Yi Sanga, który dźwiga na plecach trumnę.
+**Yi Sang:** …Nie wpadłem w panikę, jestem po prostu zmęczony, bo spałem krótko.
+**Yi Sang:** Zatem… może by pani przestała okładać mnie Skruchą po głowie…
+**Ryōshū:** Ciesz się, że nie walę cię P.Ł., ponuraku.
+Gdyby słuchać tylko ich rozmowy, można by pomyśleć, że to zwyczajny, spokojny dzień…
+ale wystarczy spojrzeć na drżących nowych pracowników, którzy przyszli tu niedawno, by łatwo zrozumieć, że sytuacja nie jest zwyczajna.
+I rzeczywiście, nie minęła nawet minuta, a w całej firmie zaczął wyć głośny alarm.
+**Ryōshū:** Przyszło F.P., a trąbi ledwie takim alarmem…
+**Yi Sang:** Powtarzam, szefowo, ta Próba to nie Północ. Nazywa się ją Południem…
+**Ryōshū:** N. W.
+**Ryōshū:** Swoją drogą, ten gnojek Kierownik. Podejrzanie dobrze sobie radzi, jakby wiedział, co się stanie.
+**Ryōshū:** Masz jakieś przypuszczenia?
+**Yi Sang:** Hm. Nic szczególnego. Słyszałem, że tak było od pierwszego dnia, więc pewnie jest po prostu zdolny…
+**Ryōshū:** Tsk, nic z ciebie nie ma.
+**Ryōshū:** A gdzie się podziały gryzipiórki?
+Ryōshū zauważyła, że nigdzie nie widać personelu biurowego, i rozejrzała się wokół.
+Ale nigdzie nie było ani jednego urzędnika.
+**Yi Sang:** Wszystkich, ilu było, zlikwidowano. Są Anomalie, które wyrywają się, gdy dużo ludzi ginie…
+**Ryōshū:** Ha… Nudna to sztuka.
+**Netzach** (*Sephirah Zespołu Bezpieczeństwa*): Eee… Cały Zespół Bezpieczeństwa… proszę iść na wsparcie do Zespołu Szkoleniowego…
+**Netzach:** Trzeba by tam chyba zwrócić trochę uwagi… No… i tak zaraz znowu się wszystko pogorszy, więc to nie ma większego sensu, ale…
+**Ryōshū:** Już się zaczęło żałosne gadanie puszki zamarynowanej w Enkefalinie.
+**Ryōshū:** Brakuje dwóch moich ludzi… Może jak Z.P. gdzieś się naćpali Enkefaliną?
+**Yi Sang:** Skąd pani wiedziała…? Niejaka Tiffany, która niedawno przeniosła się z Zespołu Szkoleniowego, właśnie zemdlała przez środki.
+**Ryōshū:** …Ż.S.?
+Ryōshū upuściła papierosa, którego trzymała w ustach, i przez chwilę patrzyła z niedowierzaniem w stronę Zespołu Bezpieczeństwa…
+…po czym gwałtownie odwróciła głowę, wyjęła z kieszeni nowego papierosa i go zapaliła.
+**Ryōshū:** A ten drugi… ten łysy?
+**Yi Sang:** Pewnie… zajmuje się stelą, która spadła w Zespole Bezpieczeństwa.
+**Ryōshū:** Ty też lepiej się tam dołącz. To, co Z.P. gadała naćpana En.Fa., ignorujemy.
+**Yi Sang:** Zaiste… zdaje się, że i Kierownik tego sobie życzy.
+**Ryōshū:** Na wsparcie pójdę sama.
+Gdy przesiąknięty zmęczeniem Yi Sang przytaknął, Ryōshū szybciej niż ktokolwiek inny ruszyła przez korytarz.
+A gdy tylko dotarła do Zespołu Szkoleniowego… komuś odpowiedziała.
+**Ryōshū:** Dość już tego skomlenia, że jesteś głodny.
+Nie, nie gonił jej żaden inny pracownik.
+Nie rozmawiała też z dwiema osobami z Zespołu Szkoleniowego, które już tu walczyły.
+**Ryōshū:** Nie widzisz żeru przed oczami?
+Na te słowa, wypowiedziane z uśmiechem, Czerwone Oczy otworzyły wszystkie zamknięte dotąd ślepia i zadrżały, jakby ryczały.
+**Don Quixote** (*Agentka Zespołu Szkoleniowego*): Ooo! To poruszenie… Mościa pani Outis! Zespół Bezpieczeństwa przybył z odsieczą!
+**Outis** (*Szefowa Zespołu Szkoleniowego*): Nie mościa pani, tylko szefowa!
+**Outis:** Khm. W samą porę, właśnie oddałam szósty strzał. Odsiecz to tylko ty, szefowo Zespołu Bezpieczeństwa?
+**Ryōshū:** …
+**Outis:** Jak ktoś pyta, to się odpowiada…
+**Ryōshū:** Wola przelania krwi dla dobra? Krew można zobaczyć i bez takich zbędnych ozdóbek, T.Cz.
+**Outis:** …Gada z E.G.O, więc nie słyszy.
+**Outis:** Zdarzają się tacy… pracownicy, którzy rezonują z konkretnym E.G.O.
+**Don Quixote:** T-tedy azaliż ujrzymy styl dwóch E.G.O mościej pani Ryōshū, o którym jeno pogłoski chodziły?!
+**Outis:** Nie ma czasu na gapienie się. Zanim się z nią uporamy, raz jeszcze błyśnie światło i spadnie licznik Qliphoth, więc przygotować się…
+Tak jak mówiła szefowa Zespołu Szkoleniowego, stela nabrała fioletowego blasku.
+Ale zanim zdążył się rozlać, Ryōshū wyskoczyła w powietrze i uniosła oba E.G.O.
+Ruchy, które zdają się zawdzięczać więcej wyczuciu niż porządnej nauce.
+Sposób władania E.G.O, który nie krępuje się żadną formą.
+Daleko mu jeszcze do ideału, ale to styl walki, który, jeśli się zastanowić, dobrze znam.
+Tak… jak tamta, która mnie chroniła… która mówiła o bólu Zaułków…
+**Ryōshū:** Pęknij.
+Ryōshū, władając bezbłędnie dwoma E.G.O Weapon, roztrzaskała ogromną fioletową stelę w drobny mak.
+…To jest chyba całkiem podobne do tamtej.
 
 ## P10411 — Wataha Heishou - Gałąź Mao
 
@@ -459,7 +459,7 @@ Perhaps the child's behavior was already infamous among them.
 The other beast of this Heishou Pack has never met this child before, but they don't seem at all surprised by this child's apparent extra-mission obsession with finding entertainment in assassinations.
 In fact, they appear rather fascinated as the child continues to draw something in her own bamboo scroll.
 **Ryōshū:** Hmph, none of your business.
-**Inny Królik:** …….
+**Inny Królik:** …
 The Heishou goes back to reading the mission scroll without question. A silent accord.
 While the other one reads and summarizes the mission scroll, let's see what this child is writing.
 [How unbelievably dull. It is somehow more entertaining to write a record about myself.]
@@ -567,7 +567,7 @@ The only times when they'd ever exchange words with one another was when the swo
 **Ryōshū:** Whatever it ends up becoming... I hope they won't proudly present some unimaginative metamorphosis as their idea of a final product.
 **Ryōshū:** I'd like to see them try and make things like rats and mutts, non-human subjects, wear them. Yes, that'd make for a passable sight.
 **Yi Sang:** Hm... indeed, if Identities could be projected upon organisms with a high population and very little individual value... they could be utilized as weapons. Perhaps that is the director's vision.
-…….
+…
 **Ryōshū:** So much for your "I.D.C" attitude. Your mind's racing.
 **Yi Sang:** ... A drivel, no more.
 **Yi Sang:** Were military enhancement the purpose of this endeavor, would not one find the use of mass-produced N Corp. armors and augmentations... or prosthetics significantly more practical?
@@ -711,7 +711,7 @@ Alriune. That sorrowful child slips out of containment when the Work Result is "
 It's never content to remain confined. It would much rather wander outside, suffusing the company's musty corridors with the fresh scent of the forest.
 Haha... Things must look quite unfair, from where it stands.
 And, of course, from where the manager stands too.
-**Stara kobieta** (*Anomalia*): …….
+**Stara kobieta** (*Anomalia*): …
 **Ryōshū:** Tsk. No flower-viewing today. Just stuck hearing the old hag droning on all day.
 **Ryōshū:** It's become pitch-black, this room. The curse must've seeped into the walls—been a while since I last did some work here.
 **Stara kobieta:** *Dearie, dearie... would you like to hear a story?*
@@ -893,7 +893,7 @@ Some things cannot be lost merely by forgetting. There are things that can only 
 I must sever away every thread wrapped around me.
 I must cut the Nursefathers down...
 ... so that not a single strand may surface again, nor look up at the sky. So that no one and nothing at all may call my name.
-**Yoshihide:** …….
+**Yoshihide:** …
 My head feels light.
 I no longer sense the omnipresence of the horrible memories that had taken up residence on the countless strands of time,
 as though swinging the blade—Arayashiki—has severed the binding thread that had been weighing me down.
@@ -1046,9 +1046,9 @@ And that means...
 | 10404 | Szef kuchni R.P.M.: historia Ryōshū | PL |
 | 10405 | Agent porządkowy 3. poziomu W Corp.: historia Ryōshū | PL |
 | 10406 | Zastępca kierownika LCCB: historia Ryōshū | PL |
-| 10407 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ryōshū | EN (fallback) |
+| 10407 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ryōshū | PL |
 | 10408 | Chief Butler Rodu Edgarów: historia Ryōshū | PL |
-| 10409 | Jurodiwa z Dystryktu 20: historia Ryōshū | PL |
+| 10409 | Jurodiwy z Dystryktu 20: historia Ryōshū | PL |
 | 10410 | P10410 | PL |
 | 10411 | P10411 | PL |
 | 10412 | P10412 | PL |

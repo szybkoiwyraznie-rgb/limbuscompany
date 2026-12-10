@@ -2869,3 +2869,57 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   193 512` = `67,88%` bez zmian — korekty, nie nowe przekłady); Czytanki v43
   (112 MD, `3 138 121` B, SHA-256 `c4259662…9c96`). v48 i v42 do kosza.
 
+## E-118 · 2026-12-10 · Zwrotka Tłumacza LC_PL9 + K22 — patch v50, Czytanki v44
+
+- **Polecenie Właściciela:** „na drive znajdziesz nową paczkę od Tłumacza
+  LC_PL9.zip — poproszę o integrację, statystyki zmiany oraz patch i czytankę
+  na drive”.
+- **LC_PL9:** `8 847 104` B, MD5 `0aec80f8…05b8` (zgodny z Dyskiem); 107
+  plików = 88 z LC_PL8 + 19 nowych plików scen fabuły. Porównanie z
+  efektywnym stanem LC_PL7 + LC_PL7.1 + LC_PL8: w 33 dotychczasowych plikach
+  różnią się wyłącznie linie `PL:` (te same liczby linii, 0 zmian struktury).
+  W repozytorium `zwrotki/tlumacz/LC_PL9/` tylko 52 pliki (33 zmienione + 19
+  nowych, 17 MB; największy 552 KB); w `REJESTR.json` po `LC_PL8`
+  (`starszy_pakiet: true`).
+- **Nowe sceny (linie PL):** Intervallo II „S.E.A.” 722, opowiadanie „Rooms
+  Past the Backdoor” 207, Canto V a/b/c 1 648/1 691/246, „A Notable Change”
+  80, Intervallo III „Miracle in District 20” 838, „The 2nd Walpurgis Night”
+  130, „Back to the Bus” 96, Intervallo III „Yield My Flesh…” 836, „Risk
+  Levels & Classifications” 158, Canto VI a/b 1 691/1 350, „The 3rd Walpurgis
+  Night” 103, Intervallo IV „Timekilling Time” 1 267, „A Familiar Siren” 164,
+  „Murder on the Warp Express” 1 246, „The 4th Walpurgis Night” 154, Canto VII
+  a 1 254 z 1 667 (413 pustych) — razem 13 881 linii.
+- **Uzupełnienia w dotychczasowych plikach (4 241 linii):** historie
+  Tożsamości identity-01…12 (2 033), karty kwestii 02_tozsamosc_*_a (1 051),
+  mówcy i miejsca (533), Notatki Dantego i teatr (470), rozdziały/etapy a/b
+  (54/275).
+- **7 poprawek:** „katalog Anomalii” → „dziennik obserwacji Anomalii”
+  (identity-02, P10205), „pozostanie Ahabem” → „Ahab” (EGOVoiceDig), „Pokuta
+  Queequega” → „Queequeg” (Passives a1c5p3), „Porzucona, gnijąca La
+  Manchaland” → „Porzucony, gnijący” (r. męski), „N.N.G.K. … Głównego
+  Kamerdynera” → „N.N.C.B. … Chief Butler”, „Fantasy Blood Shooting” →
+  „Fantasy Blood-shooting” (2×).
+- **Import:** 0 błędów, 5 ostrzeżeń (znane z LC_PL7: tytuł 11203 43 > 40
+  znaków; usunięty adres BattleSpeechBubbleDlg; 3 elementy ze zmienionym KR
+  w `27030324` — ActionEvents-walpu10 ×2, StageChapterText — pominięte).
+- **Magazyn:** wpisy Tłumacza `38 221` → `56 814` (+18 593: 17 456 nowych —
+  StoryData 16 593, PersonalityVoiceDlg 819, StoryTheaterPersonality 44 —
+  1 137 zastąpionych tekstów AI — StageNode/StageNode91 349, tytuły historii
+  i teatru, Notatki Dantego, Personalities `desc` 34 — oraz 7 zmienionych);
+  AI `73 991` → `72 854`; 0 usuniętych. Historie Tożsamości w przekładzie
+  Tłumacza: 93 → 140 ze 186. Słownik fabuły (mówcy/tytuły/miejsca/modele):
+  Tłumacz 275 → 808, AI (K19) 414 → 226. K18/K20/K21 obejmują teraz 275/31/67
+  adresów (resztę przejął Tłumacz).
+- **K22 (AI):** Tłumacz pisze Ahab (86×) i Queequeg (59×) zawsze nieodmiennie
+  — 5 wpisów AI („Ahaba”, „Queequega”) dostosowanych
+  (`paczki_ai/K22_nieodmienne_z_LC_PL9.tsv`). Chief Butler, Fantasy
+  Blood-shooting, „dziennik obserwacji” i La Manchaland nie wymagały zmian w
+  tekstach AI.
+- **Kontrola:** `rebuild_store.py --check` OK, testy OK, `check_repository` OK.
+- **Wydanie:** patch v50 (`7 610 840` B, SHA-256 `a54e369d…2587`, `151 832 /
+  193 512` = `78,46%`, wcześniej `67,88%`; Tłumacz `74 198` = `38,34%`,
+  wcześniej `24,64%`); Czytanki v44 `LCB_Czytanki_PL_2026-12-10_v44.zip` (112
+  MD, `3 087 386` B, SHA-256 `1442b51b…975a`; zmienione: fabuła 29 plików,
+  historie Tożsamości 13, deploymenty 8, pliki ID 12, Notatki Dantego). v49 i
+  v43 do kosza.
+

@@ -2,13 +2,13 @@
 
 *rok 985-03 · N Corp. · Dystrykt 14*
 
-> Szare łańcuchy szczękają głucho.
-> Spętany człowiek wciąż milczy.
-> Czując nagły zawrót głowy,
-> spojrzałem w niebo.
-> Słońce paliło niemiłosiernie.
+> Szare łańcuchy szczękają.
+> Skuty wciąż milczy.
+> Nagle zakręciło mi się w głowie
+> i spojrzałem w niebo.
+> Słońce paliło.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). Rozdział ma rozgałęzienia (trasy A/B/C); sceny tras podano w kolejności plików. Brak tekstu 5 scen w tej wersji danych. 57 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). Rozdział ma rozgałęzienia (trasy A/B/C); sceny tras podano w kolejności plików. Brak tekstu 5 scen w tej wersji danych. 55 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -234,7 +234,7 @@ What, in this life, could be the proof of "me"?
 Memory? Experience?
 And if neither...
 
-#### Aboard Mephistopheles, Past
+#### Na pokładzie Mephistophelesa: przeszłość
 
 **Vergilius:** Yet another peculiar question, I see.
 **Vergilius:** Has a single mission ever gone precisely as you expected, Dante? Why should this one be any different?
@@ -597,7 +597,7 @@ The way Heathcliff and Rodya told their stories reminded us, once again, of the 
 
 Faust spoke without a hint of emotion. Her words rang in my ears as though they were spoken in a dream.
 
-#### Aboard Mephistopheles, Past
+#### Na pokładzie Mephistophelesa: przeszłość
 
 Murdering his mother, getting exiled, the risk of trial—Meursault never told us about any of this when Vergilius announced that the Bus was bound for District 14. He could have chosen to; there were ears that would've listened, but he never did.
 Was it because nobody asked him anything? Obviously. But...

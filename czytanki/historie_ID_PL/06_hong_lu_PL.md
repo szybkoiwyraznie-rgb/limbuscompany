@@ -86,35 +86,35 @@ Pewnie po to, by bez przerwy utrzymywać go w “najbardziej stabilnym stanie”
 Jego ciało po prostu śpi w tej szklanej trumnie, bez końca.
 Dopóki ktoś z zewnątrz go nie obudzi.
 **Hong Lu** (*Pracownik ekscyzji 3. klasy K Corp.*): Ach~ Dzisiaj też tyle pracy~ Ci, co byli tu wcześniej, poszli chyba na obiad?
-**Nadzorca ekscyzji** (*K Corp.*): …
+**Pracownik nadzoru ekscyzji** (*K Corp.*): …
 **Hong Lu:** A obiad już był? Co dzisiaj było dobrego?
-**Nadzorca ekscyzji:** …
+**Pracownik nadzoru ekscyzji:** …
 **Hong Lu:** Rozmowy o jedzeniu przestały bawić? To może…
-**Nadzorca ekscyzji:** Ty codziennie tak trajkoczesz i nie męczy cię to?
+**Pracownik nadzoru ekscyzji:** Ty codziennie tak trajkoczesz i nie męczy cię to?
 **Hong Lu:** Ach~ Wreszcie patrzymy sobie w oczy~
 Kto wie, może ktoś tu przez chwilę żałował, że nacisnął guzik i obudził Hong Lu.
 Spośród tak zwanych pracowników ekscyzji K Corp. ci z 3. klasy, kiedy nie są na akcji, zawsze żyją w takich szklanych kapsułach.
 Pracownikom 3. klasy ampułki podaje się w nadmiarze znacznie częściej niż innym, więc muszą żyć w kapsułach, by podnieść swoją zgodność. Wystarczy drobne odchylenie, a ampułka może zacząć prowadzić ich ku rozpadowi.
-**Nadzorca ekscyzji:** Ledwie się obudzisz, a już gadasz jak najęty… A to przecież nie zwykły sen, tylko wybudzenie z letargu.
+**Pracownik nadzoru ekscyzji:** Ledwie się obudzisz, a już gadasz jak najęty… A to przecież nie zwykły sen, tylko wybudzenie z letargu.
 **Hong Lu:** No~ Jak się człowiek przyzwyczai, to i do tego da się przywyknąć.
 Ich sen to nie to, co zwykle nazywamy snem. Wprowadza się ich wprost w letarg.
 Bo nawet sama podświadomość, która zmienia się w snach, grozi rozpadem.
 Ale Hong Lu wygląda wręcz na wypoczętego, jakby nic z tego go nie dotyczyło.
 **Hong Lu:** Ha, ha, przecież nie mogę wychodzić, kiedy zechcę. Co mam poradzić, że tak strasznie się nudzę?
-**Nadzorca ekscyzji:** No naprawdę… Jak ty w ogóle trafiłeś do ekscyzji? Gdybyś miał choć trochę niższą zgodność z ampułkami, siedziałbyś na innym stanowisku.
+**Pracownik nadzoru ekscyzji:** No naprawdę… Jak ty w ogóle trafiłeś do ekscyzji? Gdybyś miał choć trochę niższą zgodność z ampułkami, siedziałbyś na innym stanowisku.
 **Hong Lu:** Hmm~ Chyba jednak nie. To babcia mnie tu przysłała.
-**Nadzorca ekscyzji:** Babcia?
+**Pracownik nadzoru ekscyzji:** Babcia?
 **Hong Lu:** Tak~ Kazała mi chodzić po różnych zakątkach Miasta i uczyć się świata.
-**Nadzorca ekscyzji:** Czyli… po znajomości, tak? Twoja… szanowna babka to ktoś ważny. Tylko czy kogoś po znajomości wysyła się zwykle do ekscyzji na pierwszą linię…?
+**Pracownik nadzoru ekscyzji:** Czyli… po znajomości, tak? Twoja… szanowna babka to ktoś ważny. Tylko czy kogoś po znajomości wysyła się zwykle do ekscyzji na pierwszą linię…?
 Zamiast się roześmiać, Hong Lu wypuścił z bulgotem bąbelki.
 Głowa po drugiej stronie szyby poderwała się gwałtownie w obawie, że coś się stało, ale Hong Lu tylko uśmiechał się z zamkniętymi oczami, unosząc kąciki ust.
-**Nadzorca ekscyzji:** Nie strasz mnie tak…
+**Pracownik nadzoru ekscyzji:** Nie strasz mnie tak…
 **Hong Lu:** Hi, hi, po prostu było mi wesoło, to się zaśmiałem.
 **Hong Lu:** No~ Co sobie myśli babcia, tego nie wiem i mało mnie to obchodzi~
 **Hong Lu:** Ale spróbować takiej pracy to chyba nic złego.
-**Nadzorca ekscyzji:** …
+**Pracownik nadzoru ekscyzji:** …
 Przy nadgarstku osoby, która przyglądała się Hong Lu z niejednoznaczną miną, rozległ się jakiś alarm.
-**Nadzorca ekscyzji:** Nudziło ci się, to masz szczęście. Akcja.
+**Pracownik nadzoru ekscyzji:** Nudziło ci się, to masz szczęście. Akcja.
 **Hong Lu:** Och! A nie mówiłem!
 Hong Lu…
 …już po chwili w mgnieniu oka dotarł na miejsce wskazane w rozkazie.
@@ -209,98 +209,98 @@ Dokąd też ta trójka trafi?
 
 ## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Hong Lu
 
-**Hong Lu** (*Sekcja 4 Stowarzyszenia Dieci*): Aha~ I see! So that's how you read this word.
-The child was reading a book through a ring on his key, muttering to himself.
-The book was so ancient that holding it at a slightly wrong angle could completely unbind it. Its pages were filled with numerous, indecipherable, and squiggly letters.
-The child didn't know exactly what each of those letters meant, but...
-**Hong Lu:** I see... linguistic forms other than the 13 common languages existed~
-... he continued to stare into the ring on his key with his calm, unblinking eye. Perhaps looking through it revealed something different.
-**Hong Lu:** Hm... I'll have to shrink the ring a bit here—
-The child expertly fiddled with the ring on his key as though he was playing with a rubber band. He shrunk the key to a smaller size, and returned to peering at the texts through its hole.
-**Hong Lu:** I knew it~ I see that someone's erased something back here, hmm?
-**Hong Lu:** There's nothing like this key when it comes to finding hidden or redacted records~
-It is a publicly known fact that there are two sects within the Dieci Association.
-The Fists, who directly collect and grasp knowledge with their own hands.
-The Keys, who use their tools to study something indirectly through a lens, from a distance.
-The Fists naturally veered toward hand-to-hand combat, encouraged by the essence of their main mode of knowledge acquisition.
-And the Keys naturally veered toward using their very tools of observing and acquiring knowledge—thus charging their strength—as weapons.
-**Rodion** (*Sekcja 4 Stowarzyszenia Dieci*): Umm... We're not allowed to touch this book, right?
-**Yi Sang** (*Sekcja 4 Stowarzyszenia Dieci*): Indeed. This is an ancient document—a slight contamination from the sebum on the surface of our skin could alter it irrevocably.
-**Rodion:** Tsk... how am I supposed to really understand this without touching it?
-**Yi Sang:** Physical contact isn't always necessary. Sufficient information can be garnered from simply taking in the texts using this comparison chart that I have prepared. Now, observe this part where...
-Though the difference between the two sects merely boils down to the personal tastes and the upbringing of each child...
-... perhaps they would have enjoyed the convenience of a key in situations like these.
-And there's more.
-**Hong Lu:** Hyah!
-The Keys have the advantage of being able to use their tools to strike their enemies from afar, but the Fists have no choice but to get up close and personal with them.
-**???:** Kagh...
-**???:** W-what the hell, slapping people around with a key like that...!
-**Hong Lu:** Oh my, now where did you come from?
-And since it's no common knowledge that the tiny key, small enough to be used as a pendant for his necklace, can grow so large like that...
-... It's pretty obvious why some enemies are caught completely off guard when facing off against the Keys.
-**Hong Lu:** Whew... I guess that's all there was to do for today.
-Now, one may wonder why anyone would ever choose the alternative over using a key, but it has its own downsides.
-**Hong Lu:** Uh... so where in the world am I?
-To peer into a key for knowledge... means that knowledge gained from sources other than the key will not be stored as strength.
-Enlarging the key, giving it a proper mass... it all costs 'knowledge' gained specifically through the key.
-Of course, swinging about a huge key like that will inevitably burn a large quantity of knowledge.
-**Hong Lu:** Haha, I guess I forgot!
-And that's how these missions usually end.
+**Hong Lu** (*Sekcja 4 Stowarzyszenia Dieci*): Och~ Rozumiem. To się czyta w ten sposób, tak?
+Mrucząc tak do siebie, Hong Lu oglądał książkę przez okrągły otwór w kluczu.
+W tym starodawnym tomie, który wyglądał, jakby miał się rozsypać przy jednym złym chwycie za kartkę, ciągnęły się szeregi powyginanych liter, zawiłych jak szyfr…
+Hong Lu sam nie wiedział, co dokładnie znaczą.
+**Hong Lu:** Oprócz trzynastu języków wspólnych… istniały więc i takie sposoby zapisu~
+Może przez otwór w kluczu, który trzymał, widać było coś innego, bo Hong Lu wpatrywał się w niego spokojnie… ale nie mrugając ani razu.
+**Hong Lu:** Hm… Tu trzeba by trochę zmniejszyć~
+Mało tego: zręcznie, jakby rozciągał i ściągał gumkę, pomajstrował przy kluczu, zmniejszył go i znów zajrzał w książkę.
+**Hong Lu:** No proszę~ Z tyłu są ślady wymazywania, prawda?
+**Hong Lu:** Kiedy szuka się ukrytych albo utraconych zapisów, nie ma to jak klucz~
+Powszechnie wiadomo, że Stowarzyszenie Dieci dzieli się na dwa odłamy.
+Jeden to pięść: ci, którzy własnymi rękami zbierają i chwytają, by czuć i analizować rzeczy takimi, jakie są.
+A drugi… to klucz: ci, którzy przyglądają się czemuś i badają to pośrednio, przez soczewkę.
+Różnią się tylko tym, że frakcja Walki, poznająca wiedzę po omacku, rękami, z natury rzeczy poszła w stronę walki wręcz.
+A frakcja Klucza obserwuje wiedzę, zaglądając przez klucz, i z tej wiedzy czerpie siłę, więc po prostu zaczęła używać klucza wprost jako broni.
+**Rodia** (*Sekcja 4 Stowarzyszenia Dieci*): Yyy… Tego tu nie wolno dotykać przy czytaniu, tak?
+**Yi Sang** (*Sekcja 4 Stowarzyszenia Dieci*): W rzeczy samej. Rzekomo to stary dokument i najmniejszy wstrząs może go odkształcić.
+**Rodia:** Tsk… A jak się dotknie, to łatwiej się połapać…
+**Yi Sang:** Przepisywanie z patrzenia też wiele daje. Proszę, oto tabela porównawcza, którą sporządziłem…
+Który odłam kto wybierze, zależy tylko od upodobań i od tego, jak kto dorastał.
+Ale w takiej sytuacji trudno oprzeć się wrażeniu, że frakcja Klucza ma trochę łatwiej.
+Zresztą nie tylko w takiej…
+**Hong Lu:** Hop!
+Frakcja Walki, żeby walczyć, musi koniecznie podejść blisko, a frakcja Klucza może dzięki narzędziu walczyć na dystans.
+**???:** Khh…
+**???:** Co jest, kluczem w człowieka…
+**Hong Lu:** Ojej, był jeszcze jeden?
+Mało kto wie, że klucz tak mały, że można go nosić na szyi, potrafi aż tak urosnąć…
+więc nic dziwnego, że wrogowie są wobec niego bezradni.
+**Hong Lu:** Uff~ Na dziś to chyba wszystko, co miałem do zrobienia…
+Z tego, co widać, to narzędzie po prostu nie może nie być skuteczne, ale wad też mu nie brakuje.
+**Hong Lu:** Eee… A właściwie gdzie ja jestem…
+Skoro wiedzę zdobywa się, patrząc przez klucz, to na odwrót: czego się przez klucz nie oglądało, to nie odkłada się jako siła.
+Powiększanie klucza, nadawanie mu masy… wszystko to kosztuje wiedzę zgromadzoną przez klucz.
+A kiedy wymachuje się na oślep tak wielkim kluczem, ulatnia się oczywiście mnóstwo wiedzy.
+**Hong Lu:** Ha, ha, znowu zapomniałem?
+I w końcu tak to się właśnie kończy.
 
 ## Jurodiwy z Dystryktu 20: historia Hong Lu
 
-**Hong Lu** (*Jurodiwy z Dystryktu 20*): Hm, I guess I'll start by taking a quick look around.
-The child leisurely strolls into a dark and stuffy basement.
-He has a casual look on his face, as though all was right in the world.
-In his mouth is a sweet lollipop, and his gait is relaxed and gentle.
-There was something different about this child; though he wore the very same scarf that others in his organization wore, he did not share their perpetual sense of urgency.
-**Hong Lu:** It's not a rare sight to see a Yurodivy fight a Yurodivy, but... this one's a bit different.
-The Yurodiviye.
-An organization established with the spirit of bringing a new world to life, a world in which the few do not hoard the riches; a world of equality. But not all those who call themselves a Yurodivy share the same sentiment.
-Now that the Yurodiviye was widespread enough to establish themselves as a real presence even in some Nests...
-... some of their new recruits did not share that ideal. Some of them joined only because they were down on their lucks, or only because they simply disliked the way things were under the Wings' reign.
-Such disaccord often leads to internal conflict. Sometimes, their opinions of the Wings and the Nests just don't always see eye-to-eye... and sometimes, violence becomes the preferred conflict resolution method. But that's just the way things are in the City, isn't it?
-And that is where the child comes in; he has been working as a Yurodiviye detective of sorts, investigating instances of such violence.
-**Hong Lu:** My, blood splatters all over the place... all those broken cups... that'll fetch quite the compensation.
-**Przewrażliwiony kolega** (*Jurodiwy z Dystryktu 20*): Hey, you're finally here.
-**Hong Lu:** Yes, I am. Can I get a low-down on what we're dealing with?
-His colleague extends his greetings as the child bends down to traverse under several layers of tapes outlining the crime scene.
-**Przewrażliwiony kolega:** Well, like always... can't say I've got a 'low-down' to give ya.
-**Przewrażliwiony kolega:** But I'm sure this mess is nothing more than one of 'em brawls that break out after a potent mix of too many shots of liquor and overly-passionate debates.
-**Przewrażliwiony kolega:** I've got confirmation from the witnesses and the owner, too. One of 'em just glassed the other one outta nowhere, right in the forehead!
-**Hong Lu:** Ouch... With a glass cup? Sounds painful.
-**Przewrażliwiony kolega:** Yeah, ouch is right. And that was probably the last straw. The moment of no return where all hopes of resolving the situation without a casualty were lost.
-The partner muttered bitterly before letting out a deep sigh.
-**Przewrażliwiony kolega:** Sigh... Lad, I can't understand how people gathered under the same banner and the same cause could hate one another so much. I just don't.
-**Hong Lu:** It's easy to bring people together for something happy because everyone wants the same thing.
-**Hong Lu:** But bringing angry people together for something unhappy is hard. Because once you really look into it, you'll notice that not everyone wants the same thing.
-**Hong Lu:** People all have different reasons for feeling unhappy about the Wings... right?
-**Przewrażliwiony kolega:** ... Sometimes I can't help but wonder how you can act so aloof, like you're above all this.
-**Przewrażliwiony kolega:** If you decided to join the Yurodiviye, I bet you had your own reasons too. Am I wrong?
-**Hong Lu:** Oh, I'm just here to expand my horizons. It's certainly given me an 'eye' for picking up clues and getting a better picture of each case, fuhu.
-**Przewrażliwiony kolega:** Hmmh...
-The colleague simply could not understand the child, nor could he share in his casualness. But perhaps, he thought, that was precisely why the child could be trusted to resolve these cases with a fair eye and swift feet.
-Besides, it was more fitting for the Yurodiviye to settle their own problems rather than to rely on a Wing or the Associations.
-**Przewrażliwiony kolega:** Right... What do you see? Give me something to work with here.
-**Hong Lu:** Of course~ Let's reconstruct the crime scene!
-The child adjusted the dial on his clockwork monocle as he replied. His voice suggested that he was in high spirits.
-The monocle, crafted by a skilled artificer who once worked for a famous Workshop, highlighted various points of interest. Adjusting the dials would play various scenes that could help with the viewer's deductions.
-**Hong Lu:** Look, the blood splatters all dried at different rates. This one's dried and viscous, and it's halfway permeated into the wood. The other splatter's a bit fresh, though.
-**Przewrażliwiony kolega:** Not sure how much that info's worth. Like, how dried the blood splatters are doesn't help us much if one of them was living eight-hour-days and the other one six-hour-days. Can't tell who bled first from that.
-**Hong Lu:** Hmm, let's reconstruct the broken pieces of the glass. ... Wait, this was a light bulb, not a glass cup. Then above us must be...?
-**Przewrażliwiony kolega:** Huh. One of the lights is missing.
-**Hong Lu:** Mm, this could be interesting. Let's check the register, shall we?
-The child sang a cheerful hum as he sauntered up to the register.
-**Hong Lu:** The owner of this shop organizes his daily earnings by collecting the receipts. I remember how he was always so proud to show off his collection of receipts whenever we came here for a meal.
-**Hong Lu:** Hm, looks like he's been deep in the red as of late. ... Replacing a precariously hanging light must've been the last thing on his mind.
-**Przewrażliwiony kolega:** Wait, that means...
-**Hong Lu:** Yep.
-**Hong Lu:** Ah, that explains the confused look on the victim's face I saw through my monocle~
-**Przewrażliwiony kolega:** Haah... So all that was over a misunderstanding...?
-The colleague sighed and ran his hand through his hair with a bitter expression.
-It must have pained him to see the Yurodiviye's name, to which people flocked under the same cause of revolution, degrade in the public eye.
-It's tragic, but... maybe all this was inevitable.
-Expecting everything to go right in a world of ever-shifting chaos is to slumber in a dream of excessive idealism.
+**Hong Lu** (*Jurodiwy z Dystryktu 20*): Hm~ To może najpierw się rozejrzymy?
+Mroczne, zatęchłe pomieszczenie. Pewnie gdzieś w podziemiach.
+Szedł przez nie powoli, krok za krokiem, z beztroską miną.
+W ustach słodki lizak. Swobodny, spokojny chód.
+Ludzie, którzy nosili szaliki z tym samym wzorem, jaki on miał na szyi, co do jednego byli zaaferowani albo zabiegani, więc bardzo się od nich różnił.
+**Hong Lu:** To nie pierwszyzna, że Jurodiwi okładają się nawzajem… ale tym razem sprawa wygląda dość nietypowo.
+Jurodiwi.
+Ruch powstał po to, żeby nie pozwolić garstce zgarniać wszystkiego i zbudować sprawiedliwy świat, ale nie wszyscy jego członkowie marzą o takim ideale.
+Odkąd ruch Jurodiwych rozplenił się tak, że można go spotkać nawet w niektórych Gniazdach…
+schodzą się do nich także ludzie, którzy po prostu biadolą nad własnym losem albo zwyczajnie są niezadowoleni ze Skrzydeł.
+A potem, gdy nie zgadzają się w sprawie Skrzydeł i Gniazd, dochodzi do rękoczynów… No cóż, jak to zwykle w Mieście bywa, ktoś przy tym ginie albo zostaje ranny.
+W takich sytuacjach to on bada sprawę… z własnej woli pełni wśród Jurodiwych rolę swego rodzaju detektywa.
+**Hong Lu:** Ojej, wszędzie pełno krwi… i wszystkie kubki potłuczone. Ciężko będzie za to zapłacić.
+**Drażliwy kolega** (*Jurodiwy z Dystryktu 20*): O, jesteś już?
+**Hong Lu:** Tak. Opowiesz mi, jak to wygląda?
+Kiedy przeszedł pod kilkoma warstwami taśmy, przywitał się z nim kolega, który był na miejscu wcześniej.
+**Drażliwy kolega:** Jak to wygląda… W sumie nie ma czego opowiadać. Jak zawsze…
+**Drażliwy kolega:** Pewnie znowu przy wódce zaczęli podnosić głos i żarli się, kto ma rację.
+**Drażliwy kolega:** Sprawdziłem u mieszkańców, którzy pili obok, i u właściciela lokalu. Podobno w pewnej chwili jeden zdzielił drugiego szklanką prosto w czoło!
+**Hong Lu:** Auć… To musiało boleć.
+**Drażliwy kolega:** Pewnie, że bolało, a pewnie i krew go zalała… No to chyba nic dziwnego, że skoczyli sobie do gardeł na śmierć i życie?
+Kolega wyrzucił to z siebie jednym tchem i ciężko westchnął.
+**Drażliwy kolega:** Ech… Nie rozumiem, czemu tak się palą, żeby się nawzajem pozagryzać. Przecież zebraliśmy się dla wspólnej sprawy, nie?
+**Hong Lu:** Ludzi, którzy zbierają się dla przyjemności, zwykle łączy ten sam cel…
+**Hong Lu:** Ale ci, którzy zbierają się w gniewie, z niewesołego powodu, mają cele o wiele bardziej różne, niż by się zdawało.
+**Hong Lu:** Każdy ma swój powód, żeby być niezadowolonym ze Skrzydeł~ Prawda?
+**Drażliwy kolega:** …Czasem gadasz tak, jakbyś już wszystkie rozumy pozjadał.
+**Drażliwy kolega:** Skoro wstąpiłeś do Jurodiwych, to chyba nie różnisz się od innych, co?
+**Hong Lu:** Ach, mnie po prostu bardzo zależało na tym, żeby poszerzyć horyzonty… Dzięki temu poszerzyło mi się też ‘pole widzenia’ przy sprawach, hi, hi.
+**Drażliwy kolega:** Hmm…
+Kolega pomyślał, że nigdy go nie zrozumie, a zarazem że właśnie dlatego, że jest taki, potrafi rozwiązywać te sprawy szybko i bezstronnie.
+A poza tym bardziej przystoi ideałom Jurodiwych, żeby członkowie rozwiązywali takie sprawy między sobą, niż żeby badało je Skrzydło albo Stowarzyszenie.
+**Drażliwy kolega:** No więc… co tym razem widzisz? Mów.
+**Hong Lu:** Dobrze~ Zrekonstruujmy przebieg zdarzeń.
+Odpowiedział wyraźnie zadowolony i z cichym zgrzytem przekręcił nakręcany monokl na oku.
+Monokl, zrobiony przez rzemieślnika, który wywodził się ze słynnego Warsztatu w szeregach Jurodiwych, miał taką funkcję, że gdy patrzyło się przez niego z ciekawością na przedmiot i manipulowało pokrętłem, ukazywał różne sceny pomocne w snuciu domysłów.
+**Hong Lu:** Plamy krwi zaschły każda inaczej. Ta wsiąkła głęboko i przywarła, a ta prysnęła chyba trochę później.
+**Drażliwy kolega:** A to w ogóle coś daje? Jeśli jeden żył w dobie ośmiogodzinnej, a drugi w sześciogodzinnej, to po plamach krwi trudno będzie ustalić kolejność.
+**Hong Lu:** Ślady potłuczonego szkła… Jak je poskładać, to nie szklanka, tylko żarówka. A jeśli spojrzeć w górę…
+**Drażliwy kolega:** Jednej… żarówki brakuje?
+**Hong Lu:** Chyba wyjdzie z tego coś ciekawego. Zajrzymy na chwilę za ladę?
+Jakby sprawa sprawiała mu frajdę, nucąc pod nosem, lekkim krokiem podszedł do kasy.
+**Hong Lu:** Właściciel tego lokalu miał zwyczaj zbierać dzienny utarg na paragonach i odkładać je na bok. Często się tym chwalił, kiedy przychodziliśmy tu coś zjeść…
+**Hong Lu:** Ostatnie utargi wszystkie wpisane na czerwono… Nic dziwnego, że nie miał za co naprawić starej żarówki.
+**Drażliwy kolega:** Czyli…
+**Hong Lu:** Właśnie tak.
+**Hong Lu:** Coś mi się zdawało… że ofiara, którą widziałem przez monokl, miała strasznie zdezorientowaną minę~
+**Drażliwy kolega:** Haa… Czyli wszystko przez pomyłkę…
+Kolega z gorzką miną przeczesał włosy i westchnął tak, że omal ziemia się nie zapadła.
+Pewnie bolało go serce, że Jurodiwi, którzy zbierali się pod hasłami w rodzaju ‘obalić’ i ‘zburzyć’, z dnia na dzień tracą dobre imię.
+To smutne… ale może po prostu nie da się tego uniknąć.
+Bo wierzyć, że w świecie, który zmienia się jak w kalejdoskopie, wszystko potoczy się jak należy, to śnić o świecie aż nazbyt idealnym.
 
 ## P10610 — Fikser Biura Łowców Kłów
 
@@ -928,20 +928,20 @@ What that smile carried...
 ## P10616 — Wschodnia Sekcja 3 Stowarzyszenia Cinq
 
 **Hong Lu** (*Wschodnia Sekcja 3 Stowarzyszenia Cinq*): Ohh, I see, I see~
-**Prowadzący wywiad** (*???*): Yeah, guess that's the way it is. Things haven't really changed much since then.
-**Prowadzący wywiad:** What's more important, though, was finding new material for my next artic—whoa! Watch your head!
+**Dziennikarka** (*???*): Yeah, guess that's the way it is. Things haven't really changed much since then.
+**Dziennikarka:** What's more important, though, was finding new material for my next artic—whoa! Watch your head!
 **Hong Lu:** Fuhu, I appreciate your concern, but it really is unnecessary~
 **Hong Lu:** You should be watching out for yourself, actually. I sure hope a stray utensil from all the fighting going on around us doesn't come flying straight at you.
-**Prowadzący wywiad:** *cough* I mentioned this in my last article, but growing up, I used to work out a lot at the Association gym, so...
+**Dziennikarka:** *cough* I mentioned this in my last article, but growing up, I used to work out a lot at the Association gym, so...
 **Hong Lu:** ... Phew! That one almost got you.
-**Prowadzący wywiad:** Th-thanks.
+**Dziennikarka:** Th-thanks.
 It wasn't rare to see utensils, insults, and—with rare but meaningful frequency—bits and bowls of food flying across the hall in this particularly pugnacious kezhan located in the eastern part of the City.
 Amidst the chaos sat two people with a table between them, both looking quite unbothered by the perpetual chaos that surrounded them.
 On one side of the table was, an audio recorder in tow, a reporter who had once interviewed a child under the Cinq Association Eastern branch's employ.
 On the other was once again a Fixer under the same employer, though it was a different child this time.
 The two continued to chat, sipping cheap tea between each exchange.
 **Hong Lu:** Speaking of, I thought you'd already conducted an interview with a member of the Cinq East? Miss Don Quixote, I believe. Hard to forget, since she'd been shoving that particular issue of the magazine in my face until I read your article in front of her.
-**Prowadzący wywiad:** Oh yeah, I did. Um, the article actually did much better than any of us could have expected, and... well, I'm sure you know what followed, haha.
+**Dziennikarka:** Oh yeah, I did. Um, the article actually did much better than any of us could have expected, and... well, I'm sure you know what followed, haha.
 **Hong Lu:** Aha... They wanted you to do a follow-up story because of its popularity.
 With a deep sigh and a shake of the head, the interviewer raised her arms in a gesture of exasperation before taking a long sip from her teacup.
 She'd already written a story about this branch in her last article—made it a special feature, even. Everything she thought people might want to know about the Cinq East, she'd crammed into the feature page. But instructions from the higher-ups being what they are, her job today wasn't to write a journalistic masterpiece, but to squeeze this subject dry for anything that could be even remotely interesting to the readers.
@@ -949,53 +949,53 @@ Now she was mulling over one miserable question: where should she even begin? Th
 **Hong Lu:** Hmm... That must be troublesome.
 **Hong Lu:** Well, I've an idea, then.
 The child didn't appear offended, however. He smiled gently as though he had expected the interviewer's dilemma, and reached into his belongings—and produced a magazine issue.
-**Prowadzący wywiad:** Ah! That's our magazine!
+**Dziennikarka:** Ah! That's our magazine!
 **Hong Lu:** I just thought it was only polite to get an idea of the person who'll be interviewing me.
-**Prowadzący wywiad:** That's very considerate of you...
+**Dziennikarka:** That's very considerate of you...
 **Hong Lu:** It's... this page here, right? "The Cinq as the Cultural Lodestone: A Journey Through the East and the West."
-**Prowadzący wywiad:** ... You know, I never thought about it, but it's a little more embarrassing than I thought it'd be to have someone read my title out loud.
+**Dziennikarka:** ... You know, I never thought about it, but it's a little more embarrassing than I thought it'd be to have someone read my title out loud.
 **Hong Lu:** Your article really went in-depth about us, but... some of these might not be entirely correct.
-**Prowadzący wywiad:** Really?! Oh, that's not good. We're gonna have to print a retraction—
+**Dziennikarka:** Really?! Oh, that's not good. We're gonna have to print a retraction—
 **Hong Lu:** Oh, no, it's not like that. Just parts that might seem like a bit of a generalization about my Section and colleagues.
 **Hong Lu:** Maybe elaborating on some of those finer points could enrich the article as a whole *and* satisfy your readers at the same time?
 The interviewer barely managed to hold her arms back from propelling forward and vigorously shaking the child's hand.
 The circumstances of her journalistic career may indeed be dire today, but her pride as a reporter simply would not allow her to rely so shamelessly upon the very interviewee she had come to interview.
-**Prowadzący wywiad:** I know this is kind of out of the blue, but... have you ever considered working in journalism? Some way down the line, if you ever want to retire from Association work, we'd be happy to have you.
-**Prowadzący wywiad:** I've... I've got to admit, you certainly have the talent, haha...
+**Dziennikarka:** I know this is kind of out of the blue, but... have you ever considered working in journalism? Some way down the line, if you ever want to retire from Association work, we'd be happy to have you.
+**Dziennikarka:** I've... I've got to admit, you certainly have the talent, haha...
 **Hong Lu:** Fuhu, I don't know. Maybe. Who knows what the future holds?
-**Prowadzący wywiad:** Hey, I'm gonna hold you to that "maybe," when that future comes, okay?
+**Dziennikarka:** Hey, I'm gonna hold you to that "maybe," when that future comes, okay?
 Laughing off her half-joking, half-serious recruitment effort, she hit the record button on her device.
-**Prowadzący wywiad:** Okay, then. Let's start from the parts you thought weren't entirely correct.
+**Dziennikarka:** Okay, then. Let's start from the parts you thought weren't entirely correct.
 **Hong Lu:** Sure thing~ Let's see...
 **Hong Lu:** So, about the part where you wrote "Cinq Fixers, the Battle Fiends: Blood Boiling, Body Itching to Duel at the Sight of Violence!"... It kind of leaves a lot of room for misunderstanding, doesn't it~?
-**Prowadzący wywiad:** Oh! That's, uhm. The editor's office asked me to give them something eye-catching as the subheading...
-**Prowadzący wywiad:** If you read a little further, you can see that I also wrote something about how the Cinq Fixers have the, the soul of the East, burning with the flame of justice... Quenched only by its enactment and so and so...!
+**Dziennikarka:** Oh! That's, uhm. The editor's office asked me to give them something eye-catching as the subheading...
+**Dziennikarka:** If you read a little further, you can see that I also wrote something about how the Cinq Fixers have the, the soul of the East, burning with the flame of justice... Quenched only by its enactment and so and so...!
 **Hong Lu:** Ohh~ Of course, I've read that part, too.
 **Hong Lu:** But I'd like to clarify that the "burning with the flame of justice" part is... uniquely applicable to Miss Don Quixote.
-**Prowadzący wywiad:** Ah.
+**Dziennikarka:** Ah.
 **Hong Lu:** Let's see... Oh, here it is. "At the end of each duel, a Cinq Fixer must raise their right arm and strike a victorious pose..."
-**Prowadzący wywiad:** I'm gonna go out on a limb and guess that's another thing uniquely applicable to—
+**Dziennikarka:** I'm gonna go out on a limb and guess that's another thing uniquely applicable to—
 **Hong Lu:** Mmhmm~
-**Prowadzący wywiad:** Ah.
+**Dziennikarka:** Ah.
 **Hong Lu:** Of course, it's basic dueling etiquette to state your name and affiliation at the beginning of each match. That one's universally applicable.
 Scratch, scritch.
 As the minutes crawled by, more and more strikethroughs began filling the poor reporter's notebook.
 Yes, the reporter had suspected that some of Don Quixote's claims might have been a tad exaggerated, given her uncannily overenthusiastic demeanor. But it was also true that the Fixer had showcased a duel nothing short of spectacular, and answered every interview question with unwavering confidence...
 The reporter pressed the tip of her pen into her furrowed brow. Quite the understandable reaction, as she'd just realized that a good chunk of the answers her past interviewee had given were, in fact, mere exaggerations. She pressed down the urge to sigh in frustration—she was a professional, after all, and couldn't be seen getting emotional in the presence of an interviewee.
-**Prowadzący wywiad:** I'm getting a feeling that this won't be a follow-up story so much as an entire special feature for a public apology...
+**Dziennikarka:** I'm getting a feeling that this won't be a follow-up story so much as an entire special feature for a public apology...
 **Hong Lu:** Oh, but technically, you didn't write any lies in your story~
 **Hong Lu:** You need only add one sentence to the bottom of your article: "Disclaimer: Some details may apply only to Miss Don Quixote." There, problem solved!
-**Prowadzący wywiad:** ... Thank you. I'll make sure to do that.
+**Dziennikarka:** ... Thank you. I'll make sure to do that.
 **Hong Lu:** Um, and regarding the part about our fees...
 **Hong Lu:** Don Quixote charges twice the usual rate for emergency contracts, doesn't she?
-**Prowadzący wywiad:** Oh, come on... She's got her own rules about fees, too? I mean, passion for justice notwithstanding, she seemed really strict about "matters of coin." I took that as proof of her professionalism, separating business from personal conviction...
+**Dziennikarka:** Oh, come on... She's got her own rules about fees, too? I mean, passion for justice notwithstanding, she seemed really strict about "matters of coin." I took that as proof of her professionalism, separating business from personal conviction...
 **Hong Lu:** It puts us in a rather difficult position when she...
-**Prowadzący wywiad:** Wait, don't tell me she's been embezzling contract fees with nonexistent surcharges...?
+**Dziennikarka:** Wait, don't tell me she's been embezzling contract fees with nonexistent surcharges...?
 **Hong Lu:** ... charges the clients so little.
-**Prowadzący wywiad:** Oh.
+**Dziennikarka:** Oh.
 **Hong Lu:** Sometimes, she even handles contracts free of charge just because she feels sorry for the client... And as the stand-in accountant, I'm the one who has to deal with that~
 **Hong Lu:** Ever since your story came out, we've been receiving multiple complaints about overcharging, so... I'd really appreciate it if you could, um, clear that up!
-**Prowadzący wywiad:** I'm so sorry about that. I'll amend that part and have the new article published ASAP.
+**Dziennikarka:** I'm so sorry about that. I'll amend that part and have the new article published ASAP.
 **Hong Lu:** Fuhu... There's no need to apologize!
 The child raised his teacup without a care in the world, then tipped it back and drained it in one easy gulp.
 Then he said:
@@ -1003,33 +1003,33 @@ Then he said:
 And rose from his seat in a graceful motion.
 **Hong Lu:** All right, that's quite enough~
 **???:** Gah...!
-**Prowadzący wywiad:** Huh...? You had a contract here?
+**Dziennikarka:** Huh...? You had a contract here?
 **Hong Lu:** Yup~ Look over there. Do you see that person signaling to me with his palm?
 **Hong Lu:** For clients who find it difficult to state their requests verbally, Cinq Association's East Section also accepts contracts via hand signals.
-**Prowadzący wywiad:** Oh! This'll be an interesting bit of trivia to add to the article. It could prove useful to quite a lot of readers!
+**Dziennikarka:** Oh! This'll be an interesting bit of trivia to add to the article. It could prove useful to quite a lot of readers!
 **Hong Lu:** Please don't forget to add that hand-signal commissions incur a surcharge of 1.5 times the usual rate~
-**Prowadzący wywiad:** ... Ah.
+**Dziennikarka:** ... Ah.
 **???:** Y-you little... Ngh! What the hell...?! Coward, you can't just start whaling away without even stating your name and affiliation!
 **Hong Lu:** Oh, do excuse me for that. Hand-signal commissions carry an additional fee, so dueling etiquette can be dispensed with for a single clash~
 **Hong Lu:** Now that the first blow has been traded... Allow me to introduce myself. Hong Lu of Cinq East Section 3, here to act as proxy for the duel.
 **Hong Lu:** I look forward to facing you!
-**Zleceniodawca** (*???*): M-my thanks to you. I'll pay whatever you ask—teach that insolent cur a lesson...!
+**Klient** (*???*): M-my thanks to you. I'll pay whatever you ask—teach that insolent cur a lesson...!
 **Hong Lu:** Happy to receive the contract~ Rush fee is 3.7 times the base contract fee.
-**Zleceniodawca:** Kgh... F-fine! I came prepared. The pamphlet did mention that rush fees are a standard surcharge.
+**Klient:** Kgh... F-fine! I came prepared. The pamphlet did mention that rush fees are a standard surcharge.
 **Hong Lu:** What else... Right, you called upon me while I was on break, so...
 **Hong Lu:** That's an off-duty commission fee added!
-**Zleceniodawca:** Th-there's more...?
+**Klient:** Th-there's more...?
 **Hong Lu:** Mmhmm! And it just so happens, this is a Category-3 Commercial Establishment, so there's a surcharge for compensation. I mean, it's only natural, isn't it? The Cinq Association will compensate the proprietor for anything broken during the fight, and that fund has to come from the client who commissioned the duel in the first place.
-**Zleceniodawca:** Ah... Aaaah...!
+**Klient:** Ah... Aaaah...!
 **Hong Lu:** It's not as bad as it sounds. First-time clients get a 50% discount!
 **Hong Lu:** Though only up to a maximum of 10,000 Ahn, of course.
-**Zleceniodawca:** Don't call it 50%, then!!
+**Klient:** Don't call it 50%, then!!
 **???:** Kehe... Kehehe... Joke's on you for picking a fight in here...
 **???:** Hey, Master Fixer... Emptying that whoreson's pockets is good enough a comeback from me.
 **???:** I won't fight back, so just make it quick, will you?
 **Hong Lu:** Why, thank you! That'll make things so much simpler for the both of us~
 **Hong Lu:** Before we begin, please note that the client may choose to apply a rider to the contract and extend the duration of the duel. That'll, of course, subject you to an additional hour-long beating at max.
-**Zleceniodawca:** I didn't know there was an option like that...
+**Klient:** I didn't know there was an option like that...
 **Hong Lu:** Are you interested?
 This kezhan was quickly becoming a site of cutthroat bargaining with surcharges of positively staggering proportions.
 The interviewer, who had caught herself watching the spectacle unfold with her mouth agape, sat herself upright at her table and began to write.

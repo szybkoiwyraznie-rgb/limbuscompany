@@ -985,30 +985,30 @@ Gdy 1 Sojusznik z najniższą Szybkością trafi wroga z 7+ [Krwawienie], nakła
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Man, this is some good wine~ Anotha bottle, please... Heheheh.
-- **Poranne powitanie:** Hangover? What hangover~? As long as I never sober up, I can be on cloud nine all day, eh? Eh?
-- **Popołudniowe powitanie:** C'mon, you're off duty today, ain'tcha? Day drinking on off hours is a-ok! C'mere, sit down. 'Scuse me! Can we get a pair of chopsticks and a shot glass here?
-- **Wieczorne powitanie:** Ngh... It gets pretty rowdy out there at night, eh? Oh, hey! All good out there? Then c'mere and join me~ Been a while since I got ya a drink, huh?
-- **Rozmowa 1:** There ain't much to being a part of a Syndicate~ Just do as you're told and kill as you're told! Keep doin' that, get yourself some underlings, and so on. Know what I mean?
-- **Rozmowa 2:** Oh, those, uh... Blade Rummage... no. Blunder Lineage... was it? Huh, we're attacking them tonight? Whew... time sure does fly, huh?
-- **Rozmowa 3:** Hey, hey! Are ya really about to go into battle without a shot of pre-battle drink? Come on, we'll share a liquor bowl and do some team buildin' before a big fight! Can't have ya going in there dry, huh?
-- **Rozmowa po synchronizacji 1:** Gotcha. So they're the vagrants from S Corp.? Are the boys ready? Good, let's remind 'em whose turf they're treading on. Charge!
-- **Rozmowa po synchronizacji 2:** Are you seriously still blitzed? What'd I say? What do I always say? Drink when you gotta drink, and sober up when you gotta sober up. Haah... I'll keep this short. Just do double your usual numbers, and I won't get mad. C'mon, go!
-- **Bezczynność:** Mmhm~ Man, I'm already starting to sober up. You don't mind if I get started first, do ya?
-- **Synchronizacja:** Hooah... My mind's clearer than ever, man. And with this delicious cig... I'd say I'm in peak physical shape... to wreck shop.
-- **Wybór do składu:** Huh? We're leaving? Now?
-- **Wejście na etap:** Ahm, hah! Right, now I'm all sobered up!
-- **Wybór w walce:** I told you, I don't talk and fight! ... So what is it?
-- **Rozpoczęcie ataku:** First try!
-- **Przełamanie wroga:** What got you all wobbly?
-- **Przełamanie:** Agh...
-- **Pokonanie wroga:** Man, what a letdown.
-- **Własna śmierć:** Is my last thought... really gonna be... about... that drink I left back home...?
-- **Udana próba:** Oh! Hey, that worked! Do I get a prize?
-- **Nieudana próba:** My bad, my bad... I've got a shaky hand, you know~
-- **Zwycięstwo:** Well, at least that wasn't a complete disaster... Guys. Yeah, you guys. Was this really, really the best you could do?
-- **Zwycięstwo EX CLEAR:** Hm~ Now that's what I call a satisfying result! Perfect, then tonight's a team drinking night! Wait 'till I come back with the Patriarch's card. None of you are allowed to sit this one out, got it?
-- **Porażka:** ... No dinner for anyone tonight. Go back to the office and remain on standby because I'm going to teach you all a lesson. Prepare to see some shit, you useless bastards...!
+- **Pozyskanie Tożsamości:** Ech, to jest. Pyszne~ Jeszcze jedną flaszeczkę… Hy, hy.
+- **Poranne powitanie:** Kac z rana? Nie ma czegoś takiego~ Jak się pije cały dzień, to człowiek ciągle buja w obłokach, nie? Co?
+- **Popołudniowe powitanie:** Dziś masz wolne, nie~? Ty też walnij sobie kielicha za dnia! No, chodź tu, siadaj. Hej! Pałeczki i kieliszek dla kolegi!
+- **Wieczorne powitanie:** Mhm~ W nocy robi się tu gwarno. O! Na zewnątrz wszystko gra, co? No? To chodź tu, siadaj~ Dawno nie piłeś gorzały ode mnie, nie?
+- **Rozmowa 1:** W Syndykacie żyje się prosto~ Robisz dobrze, co ci każą, siekasz, kogo trzeba! I tak masz potem młodszych braci pod sobą~ Tak to idzie!
+- **Rozmowa 2:** Aa… Ci, no, jak im tam, Rój Ostrza czy Ród Oszczepa? Dziś w nocy na nich idziemy? Uff… To już ten dzień?
+- **Rozmowa 3:** Ej! Strzemienny, strzemienny! Takie coś to się pije, puszczając kolejkę w koło, i idzie w bój z prawdziwą przyjaźnią! Czemu jesteś taki sztywny~ Co?
+- **Rozmowa po synchronizacji 1:** No. Czyli to te przybłędy z S Corp. Chłopcy gotowi? Wbijemy im porządnie do łbów, czyj to teren. Naprzód!
+- **Rozmowa po synchronizacji 2:** Dalej nie wytrzeźwiałeś? Nie mówiłem, że jak pijemy, to pijemy, a jak robota, to robota? Ha… Nie będę się rozwodził. Zrób za dwóch, to ci daruję. Jazda!
+- **Bezczynność:** Mhm~ Ojej, już mi schodzi. Eee, to ja zaczynam pierwszy, co?
+- **Synchronizacja:** Uff… Łeb mam jaśniejszy niż kiedykolwiek. I fajka smakuje jak nigdy. Do rozróby… forma idealna.
+- **Wybór do składu:** Hę? Teraz mamy iść?
+- **Wejście na etap:** Khm, ha! No, klin zaliczony!
+- **Wybór w walce:** Mówiłem, żeby nie gadać do mnie w walce! …Co jest?
+- **Rozpoczęcie ataku:** Jednym cięciem!
+- **Przełamanie wroga:** Czego się tak chwiejesz?
+- **Przełamanie:** Agh…
+- **Pokonanie wroga:** No ja nie mogę, nudy.
+- **Własna śmierć:** Że też… akurat… o niedopitej gorzale… myślę…
+- **Udana próba:** O! Udało się! Nie ma nagrody?
+- **Nieudana próba:** Ech, ręce mi się trzęsą… Wybacz~
+- **Zwycięstwo:** No, jakoś tam twarz uratowaliśmy… Ej, wy. Tylko na tyle was stać?
+- **Zwycięstwo EX CLEAR:** Hm~ No, bardzo zadowalające! Dobra, dziś popijawa firmowa! Przyniosę kartę dowódcy, co? Nikt się nie wymiguje!
+- **Porażka:** …Nasz oddział. Dziś nikt nie je. Wszyscy do biura i czekać. Dziś wyduszę z was krew do ostatniej kropli…!
 
 ### 000 Dziedzic Rodu Edgarów — Gregor
 
@@ -1125,30 +1125,30 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością traci 5 Poczytalno
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Are you here to join the hunt for that bastard as well? Or are you merely here to... take in this desolation?
-- **Poranne powitanie:** Close the window, will you? I had the misfortune of being born in a body that goes into coughing fits at the slightest breeze.
-- **Popołudniowe powitanie:** Don't expect to see the sun anytime soon as long as you are here. It hides forevermore beyond the overcast sky. It is as distant as the notion of peace is to us.
-- **Wieczorne powitanie:** The rushing gale wakes me from my already shallow sleep. Perhaps my nightmares have returned from oblivion to rap at my windows again.
-- **Rozmowa 1:** Ah, it's you. A... rather disagreeable guest visits me from time to time. Though I have made an alliance with him as I had no alternative... I know that he is always ready to stab me in the back.
-- **Rozmowa 2:** A sharper blade leads to a sharper mind? It's a load of crap. My blade is sharper than anything... because I paid good money for it. But... every night... every time I stir awake, I am trapped in a world of endless doubt... wondering if all this had been nothing but a terrible nightmare.
-- **Rozmowa 3:** Have you seen that manor yourself? That desolate place visited only by the wuthering winds and lightning. It inspires nothing but despair... which is, ironically, what keeps me going.
-- **Rozmowa po synchronizacji 1:** Sometimes, when I see a gravestone without a name... my heart begins racing like it's about to explode. Now... do you know why that may be?
-- **Rozmowa po synchronizacji 2:** That bastard deliberately cut off only one of my arms. I didn't escape; I was let go. He tells me that we should partake in a game of hide-and-seek that we could not as children. We will see who hunts who in the end.
-- **Bezczynność:** Don't worry. I'm used to being forgotten.
-- **Synchronizacja:** Yes... it's about time I sharpened the blade of my sword.
-- **Wybór do składu:** Have we found our prey?
-- **Wejście na etap:** This is the time for lamentation.
-- **Wybór w walce:** Have you something to say to me?
-- **Rozpoczęcie ataku:** I dedicate this blade to you.
-- **Przełamanie wroga:** I hope you weren't expecting to find honor in this battle.
-- **Przełamanie:** If I were to fall here... he would... mock me so savagely.
-- **Pokonanie wroga:** I have struck but one of your vital points...
-- **Własna śmierć:** Ah, the mist fades... I can finally see the face of the one I so longed to see in my dreams...
-- **Udana próba:** Compared to what I have cut down in my path, this was... easy.
-- **Nieudana próba:** It slipped my sight.
-- **Zwycięstwo:** The final battle lies beyond still. There is hardly any time to celebrate.
-- **Zwycięstwo EX CLEAR:** Let this blade find its way into his black heart.
-- **Porażka:** It was simply not the time.
+- **Pozyskanie Tożsamości:** Ty też przyszedłeś go złapać? Czy może tylko… popatrzeć na ten upadek?
+- **Poranne powitanie:** Mógłbyś zamknąć okno? Urodziłem się z takim zdrowiem, że jeden podmuch zimnego wiatru i całą noc wykasłuję płuca.
+- **Popołudniowe powitanie:** Nie licz tu na słońce. Chmury się nie rozejdą. Tak samo jak nigdy nie nadejdzie dzień, w którym zagości tu pokój.
+- **Wieczorne powitanie:** Ledwie zasnę, budzi mnie szum burzy. Kto wie, może to łomoczą koszmary, które zapomniałem.
+- **Rozmowa 1:** Ach, to ty. Czasem odwiedzają mnie niemili goście. Zawarłem chwilowy pakt z kimś, komu na razie muszę powierzyć plecy, choć w każdej chwili możemy znów nawzajem się dźgnąć.
+- **Rozmowa 2:** Nie wierzę w te bajki, że im ostrzejszy miecz, tym jaśniejszy umysł. Mój miecz, słono opłacony, jest ostrzejszy niż cokolwiek. A jednak… co noc budzę się i muszę bez końca się zastanawiać, czy to wszystko nie było tylko koszmarem.
+- **Rozmowa 3:** Widziałeś kiedyś tamtą rezydencję? Tę, której jedynymi gośćmi zostały burza i pioruny. Daje tylko rozpacz, a jednak, jak na ironię, to właśnie dzięki temu wciąż się trzymam.
+- **Rozmowa po synchronizacji 1:** Czasem, gdy widzę bezimienny nagrobek, serce wali mi tak, jakby miało pęknąć. Jeśli domyślasz się dlaczego, powiesz mi?
+- **Rozmowa po synchronizacji 2:** Zostawił mi jedną rękę, jakby na pokaz. Wypuścił mnie celowo. Powiedział, że chce dokończyć zabawę w berka, której nie skończyliśmy w dzieciństwie. Wkrótce się okaże, kto kogo złapie.
+- **Bezczynność:** Nic nie szkodzi. Przywykłem, że się o mnie zapomina.
+- **Synchronizacja:** Tak, pora naostrzyć ostrze.
+- **Wybór do składu:** Znalazłeś zwierzynę?
+- **Wejście na etap:** Czas żałoby.
+- **Wybór w walce:** Chcesz mi coś powiedzieć?
+- **Rozpoczęcie ataku:** Ofiaruję ci moje ostrze.
+- **Przełamanie wroga:** Chyba nie oczekujesz, że w tej walce będzie choć trochę honoru.
+- **Przełamanie:** Nie… Gdybym padł już tutaj, jakże by się ze mnie naśmiewał.
+- **Pokonanie wroga:** To dopiero jedno pchnięcie…
+- **Własna śmierć:** Czyżby… mgła wreszcie się rozwiała i zobaczę tę osobę, za którą tęskniłem tylko we śnie…
+- **Udana próba:** W porównaniu z tym, co dotąd ciąłem… to było łatwe.
+- **Nieudana próba:** Nie zdążyłem tego zauważyć.
+- **Zwycięstwo:** Do ostatniego pojedynku jeszcze daleko. Nie czas wznosić toasty.
+- **Zwycięstwo EX CLEAR:** Oby to ostrze w końcu utkwiło i w jego czarnym sercu.
+- **Porażka:** Widać to jeszcze nie był ten czas.
 
 ### 000 Proboszcz La Manchalandu — Gregor
 

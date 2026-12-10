@@ -1,0 +1,254 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "My i pozostali Fikserzy dostaliśmy przydziały do poszczególnych stref.",
+      "kr_sha256": "852fe6455bad002bd6e82c4aa4b8ddf5575eef8e3621969e866bd74f30fcc8ce",
+      "en_sha256": "2884550dd0b228210769358e0d52966be6fa19e318d186bf40d50105a095c0a0"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jak to było, Biuro Limbus Company, tak?",
+      "kr_sha256": "a87c6a34383f5451d34c2d3e696a939ebb25f96eae9673038ac33c4e44471ae9",
+      "en_sha256": "f216bb2ab524ce21742d1d1281c56cd0e7e7d03733f43bd4d122b8ca9b9f705a"
+    },
+    "dataList[id=11].content": {
+      "pl": "Najwyraźniej wziął nas za jakieś nieznane biuro Fikserów, ale chyba nie było potrzeby wyprowadzać go z błędu.",
+      "kr_sha256": "b685d62efd0daf04ff6afc81e552691e7d39bdb41ce660e55c2a763157acfb47",
+      "en_sha256": "e6f79f8174cbc9929315c10b610ad3260da8ea869c8e4d9eab4fd6f6b8c53b30"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ech… Takie bezimienne biura jak nasze zawsze są piątym kołem u wozu.",
+      "kr_sha256": "78362e058a3a65226e34fe91d628153171847e9a274f3bae035d29c0324fa574",
+      "en_sha256": "ae94ff3b0b7d37675eee6b7cd57b126b223b423bd083aacbcc1063c6d5dacb76"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie to co biura podległe wprost Stowarzyszeniom, jak Cinq czy Zwei, które biją się o miejsca w rankingach popularności.",
+      "kr_sha256": "e678927fbe1a85ef8144ffe3dc044d83a3b299af3c247016fa8a3761cb12c415",
+      "en_sha256": "4ceb888fadafb694dd81cefca7acdd58913ecf1e3e2c11c279b1880da2e39750"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ależ bynajmniej. Wszyscy Fikserzy są prawi i godni szacunku.",
+      "kr_sha256": "d66fd709652b8923a1e60f09565d27ec359fe66220b050f4410727787ebc9c56",
+      "en_sha256": "8c36c70a97f3b30c326f3327c238a481a2d678ef9f68ac95db561b4aed112cf0"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ja zaś od dawien dawna marzyłam, by zostać Fikserką.",
+      "kr_sha256": "231c698e3bbb87ca275939684dd32c3aa1ff5bb7cbf19a7e2f213fbdc4625bac",
+      "en_sha256": "7c489ac665544857877c66646d3adae2ae3c08a32bf869649edfdde778ddbdc8"
+    },
+    "dataList[id=16].content": {
+      "pl": "Fikser to wszak ten, kto rozwiązuje problemy, kto w zastępstwie innych rozprawia się ze wszystkim, co za problem uchodzi, czyż nie?!",
+      "kr_sha256": "0ef359659290d9fd42aeb87ee2e614a217a4ec87e42d4e863962dbfa1f3b9171",
+      "en_sha256": "08ddac99c4de777b31e67ad5253a9bc5daddeb213f98d3d3fa90e03db4e6e32e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Przeto jeśli ty i my wspólnie rozprawimy się z tym miejscem i wrócimy w glorii, wszyscy na nowo docenią fach Fiksera!",
+      "kr_sha256": "11157e81f6e94a2398abc8abd461f70e26170314b2ce8d19918ac941cc74b2f2",
+      "en_sha256": "ae183da3b74cf3f57df80579191f89773742e52a7779233a7fec1723fe134ca4"
+    },
+    "dataList[id=18].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=19].content": {
+      "pl": "Czemuż… czemuż wszyscy macie takie miny?",
+      "kr_sha256": "ef539f4c04fd80bdb76b841a70597d2bb708b96964f5ae55c709c211f38a3da9",
+      "en_sha256": "f9c4cae421de81c5ab576c2488cd5596ec3354c575747b2b9664d6481af90ee5"
+    },
+    "dataList[id=1].content": {
+      "pl": "Mamy różne strefy.",
+      "kr_sha256": "d463f3df9b3b82c13becd49cd542f0d806fb40dd67e3f0723726623353aa37e1",
+      "en_sha256": "f4eb2c8ffda0baa3b59ca3f0621e5b62aaab6693be1ab6bb717eadcbb0c052a2"
+    },
+    "dataList[id=20].content": {
+      "pl": "Mała… ty właśnie wykrakałaś coś strasznego… zresztą nieważne…",
+      "kr_sha256": "2a26886afa8315a0776e1144f7d1f54198a84c17363988d68cdb262ad260bad2",
+      "en_sha256": "78d2ef0f12155c862e38110a3409b5c2f8f4367d3494fda53dc44c67000f2b8a"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tamci ocaleni…",
+      "kr_sha256": "25573ccc6f4144d37c6b537ebdd5fa65320ce76765ee00d2f89baaf7d06831fe",
+      "en_sha256": "d4d29fe5652bd038acef3028d874ac0efc8f7aa1cd487246f30226c2b9a35985"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Na początek musimy znaleźć to kluczowe urządzenie w Strefie 1.>",
+      "kr_sha256": "062405857bfeb05cc9b7473e6160c2bddea17ec8444820473f01b8c08613fc25",
+      "en_sha256": "57ccb4124e1168c47c5a1bd026c6630da3993c29386fea63e2c07243871a3cfe"
+    },
+    "dataList[id=23].content": {
+      "pl": "Z broszury wynika, iż urządzeń jest tu wiele rozmaitych. Ta zaś strefa zwie się Pre… tty and Won… derful. Jest urządzenie “To ja jestem Fikserem”, jest i “Pokaz mody dla elegantów”…",
+      "kr_sha256": "71b47e1762d362f444b0016d048c0fe6fe74e80eb209f0e69f9f6511112256ac",
+      "en_sha256": "75d3406f98af442b79b77675986be10ae2850db502a348b37650d6abfac08aad"
+    },
+    "dataList[id=24].content": {
+      "pl": "Z samych nazw to brzmi jak całkiem porządny park rozrywki. Nawet tematyczny.",
+      "kr_sha256": "f34a0c4d28b2f83c5b2d007e84c12b5a35b0581c4118bfa42aab665bb2c48e59",
+      "en_sha256": "3a426c7d777ee5627d1c451c46792571ae24573cfb9b00efc5c948cdec2e4b5b"
+    },
+    "dataList[id=25].content": {
+      "pl": "Cóż za przyczyna… powołała to miejsce do istnienia?",
+      "kr_sha256": "8d6e393046a92787966583e17d79711cf9282b5b104d81eb5e75c32ad74a278b",
+      "en_sha256": "77041c6dbe84abefaba238e047178a09ec0b38745ab9f33a6344503e3fb80606"
+    },
+    "dataList[id=26].content": {
+      "pl": "A bo ja wiem. Musimy to wiedzieć?",
+      "kr_sha256": "ade464ec71e042baac78d0532e0299d7e900cfd4561223554b65b0843deeb542",
+      "en_sha256": "2b84b9b3f5c9c1b17d3f6b0090d1444bc79e48e340720ad8d271db41bb3cbc45"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ząb czasu zda się wiele tu odmienił…",
+      "kr_sha256": "32856260a7ebb547a7fc10f4039562a1a57d392a8e04f829b8f60cf8c5ebb7b3",
+      "en_sha256": "cfe058e42cdbe7d9db060f5d75a9a9cbac6d0207f065a04d1007928e3cca7c42"
+    },
+    "dataList[id=28].content": {
+      "pl": "…lecz przychodzi mi na myśl, że dawniej mogło to być miejsce radosne.",
+      "kr_sha256": "fbe708a20a9eda252dc5a43a186cb9f2b6a7e6a2c1be8d9b33fedc7e41b4e451",
+      "en_sha256": "f5ba726b9748e4297623a368d04c51d45642e725c78a0427e1afabffec9242e0"
+    },
+    "dataList[id=29].content": {
+      "pl": "Pełne szczerego śmiechu…",
+      "kr_sha256": "c4657a2f3368c6207ca48fed4fd061b64cb2aa6ba05bc7630408bafd8e83168a",
+      "en_sha256": "f95ff9d1a860c5bcb912a28a70aad6f80f3428707e4b6556af86e688e9789deb"
+    },
+    "dataList[id=2].content": {
+      "pl": "Obyśmy się jeszcze spotkali żywi~",
+      "kr_sha256": "607fe99cb4b79b3568418006dd0b6a9ebbf9025511c0d2747a8e60da99578acd",
+      "en_sha256": "8df33a97607a332eaddba22cc354fdb0d5926228aab99bea035753472689adc3"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ha… ha… ha…!",
+      "kr_sha256": "dddb6c9a44b3310ed47ecc3641d66bffb26df98f533151a9b1b2ac30e3503c7d",
+      "en_sha256": "e4b22431dbce2b46b83efddc7f1aa73b88623ca83b5c6c8c602fb81d08b430f9"
+    },
+    "dataList[id=31].content": {
+      "pl": "Zaczęło się! Znowu impreza obławowa, co nie?",
+      "kr_sha256": "314671ca6819ce00ceee2d843ca30552d0339c91fbba001f7ca3737394d9070f",
+      "en_sha256": "c7f9d6498bcc0abb69a73f377253920ceb386e0ab547f95d57d3743c3696ccbd"
+    },
+    "dataList[id=32].content": {
+      "pl": "Znowu przylazła cała kupa rozbrykanych ludzi.",
+      "kr_sha256": "22849cbf34fd940792872a7528d863c77d6f379bc79d635d3657e5ce7eb076e2",
+      "en_sha256": "368c0f047e441ee5eeca289f50943fd187b92ef21caf0acc193cbad0b27fe8c5"
+    },
+    "dataList[id=33].content": {
+      "pl": "Szkoda, że nie częściej, najlepiej trzy razy dziennie! Dlatego jednego z was odeślę w takim stanie, żeby pożył jeszcze najwyżej dwa dni.",
+      "kr_sha256": "295e7a5a44e39caef7880820588f8f2654c1db0ad4aa13804ed98f0b368d6bf7",
+      "en_sha256": "e458235eb26d04d1829cea62629fac70f295417c40c065c155a56c5dc410737e"
+    },
+    "dataList[id=34].content": {
+      "pl": "Przekaż szefowi, który was tu przysłał, żeby przychodzili częściej.",
+      "kr_sha256": "8fe86d0e4b5821766a3b0028b70ed8421475d472787805daa8ff08093f680ee3",
+      "en_sha256": "dc3b8606f1fd8f1cace0d644b7fa689ae53ec1d291450f705390c09cc46e8b29"
+    },
+    "dataList[id=35].content": {
+      "pl": "A może tak? Powiesz nam, gdzie jest urządzenie, a załatwię cię bezboleśnie.",
+      "kr_sha256": "879eccbef88b8df73424b9abb1b8d2c967ef11b9f9d4e999a6b5d6b7a909552a",
+      "en_sha256": "d508c2364b32cc566086b61559bcab0d66e57901cfe2bb617ac81d96313e3cee"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ach… cudnie, cudnie! Im paskudniej gada, tym smaczniej się go zjada!",
+      "kr_sha256": "6b5c55663eed65b0cf1593c10c9ce7d18ccdbfdd5792f59577449e67c0baf706",
+      "en_sha256": "89031d58b76808f2646d1514e4882fd0d782903b96ecd11d131a969ee0d4929c"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nie poganiaj, atrakcji zostało jeszcze mnóstwo. Będzie pokaz mody, będzie plebiscyt popularności. Już się nie możecie doczekać, co? Prawda?",
+      "kr_sha256": "7d4314edb9ae61fcea7b0e02be4451e66c76b324ef25fa1e987002d0a032f066",
+      "en_sha256": "b5cb694e7878aa6906409afb6de272096a1f4e87536ccd64dedefdcf8c2a9b31"
+    },
+    "dataList[id=38].content": {
+      "pl": "Więc w taki sposób… igraliście sobie z gośćmi i z tymi, co przybyli na obławę.",
+      "kr_sha256": "1d7fb01e01cf333cf2d5533c35cdfc299d4853450ce4016770a319a3b62ff12e",
+      "en_sha256": "2b88b91369354f3b71d1fb84b4e379e484bd8d89b0a48225f6c2e3ea099ad2d4"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ach, najważniejsze wyleciało mi z głowy.",
+      "kr_sha256": "bb0a091cdce78ac274ad4a4534213cdea3b7e407269a4dbc6d6986a206f03432",
+      "en_sha256": "75d37eb854b1a2e42235eef9690022da0ae3d5fff2ad370b50c3bcb65e16fe9c"
+    },
+    "dataList[id=3].content": {
+      "pl": "Łowców Krwiopijców przydzielono najwyraźniej do Strefy 3, Jia Xichun i jej ludzi do Strefy 2. A nas… do Strefy 1.",
+      "kr_sha256": "b89f6254be2023d3c5f5a9279e6783403f28419afe28b880e412c3eaf3ee0ef2",
+      "en_sha256": "1627c4f3f1820c02a69daece26772bf22071515cace9dfca84ea243e541693c3"
+    },
+    "dataList[id=40].content": {
+      "pl": "Nie wolno się tu włóczyć w takich łachmanach. Wiecie o tym, prawda? Jak ktoś zobaczy, że pozwalam wam łazić tu jak szczurom, to i mnie się oberwie.",
+      "kr_sha256": "8546bb5387876c3ee14595157005f3dff9e3a2d8b4955feaddd58028161435dd",
+      "en_sha256": "96cc3df273410886f11b28944b252355adb75d446c4b012c619d48814927fb63"
+    },
+    "dataList[id=41].content": {
+      "pl": "N… nas? Ej. Przyjrzyj się dobrze, ja chyba aż tak marnie nie wyglądam!",
+      "kr_sha256": "45df3318aeb27443f8815e79033efacffda7e3e758053da27a3edbd890f29a29",
+      "en_sha256": "0b902193ea92e92d86d07f0274ff6df9d9cc33530ee59a2e4c4d1887eae6b0e3"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ubierzemy was w śliczne, wystrzałowe stroje…",
+      "kr_sha256": "b4a40a1e038da00454e8c00f9d6393843097aa24eb67309424f69852912a9895",
+      "en_sha256": "4ddf138e5f3dfb331aaae7d693c741d4d46801b175f3526fd5157bc1319974ca"
+    },
+    "dataList[id=43].content": {
+      "pl": "…wystawimy w pracowni krawieckiej i przez tydzień będziemy sobie wybierać, kogo podjeść.",
+      "kr_sha256": "79b2653cc61e87d7160da9194db637bffcb4cf9c037ed1ca023d555be7ddb292",
+      "en_sha256": "5bc9e7f02649dd445735f706671336a7537e2be4ed72458b0bdb1ce767e3faaa"
+    },
+    "dataList[id=44].content": {
+      "pl": "Mmmm~ Już się nie mogę doczekać, od czego zacznę!",
+      "kr_sha256": "5b7feae7b9f9ea6c24f10b1e883979e33ecda6aa6ed95da4652d6fe774f5589f",
+      "en_sha256": "afa16bf6582c59a6f25ad54a0bd3d3143c71a12569f48147c6b99080ef4916e4"
+    },
+    "dataList[id=45].content": {
+      "pl": "<Krwiopijców jest tu cała masa, na pewno dacie radę?>",
+      "kr_sha256": "6f541401ab9e65231ae3f6f1a559ac17d99257de970241fe2df033c41165a586",
+      "en_sha256": "0c9a1e0233926f5482b2311ce02fc2d3931c13a13b3717f8ab5bdf6ac7e61a3d"
+    },
+    "dataList[id=46].content": {
+      "pl": "Bez obaw. Tutaj nikt ich śmierci nie odroczy.",
+      "kr_sha256": "e232cbf6b898d171a7803a600ca9dd3a6d0000740dbfa1624f6d643fda5020bf",
+      "en_sha256": "edd78854a022e251a3a35696d002c87259d87c88898807ea40fc14816b49ced8"
+    },
+    "dataList[id=47].content": {
+      "pl": "Wydają się słabsi od tamtego w pociągu. W najlepszym razie dorównują tamtej Fikserce z protezami, a raczej są od niej słabsi.",
+      "kr_sha256": "311fff44f85d5fca0218ff09105214dacbedac3dfc216bbf8952eaf5125f54c7",
+      "en_sha256": "5a45e9355b455a46ad3eebcada8e31936ccdc40e13b76bded9d9e796125a65c9"
+    },
+    "dataList[id=48].content": {
+      "pl": "Tak mówisz? To nie ma się czym martwić!",
+      "kr_sha256": "64eeb80990daff10aff4c3e46047f30ab2c403a84128e50ffcce6da4e4882722",
+      "en_sha256": "3a4c94951db28c947b654c3677e7375ca15c342ebf619b4efbd5ac4a7c83b813"
+    },
+    "dataList[id=49].content": {
+      "pl": "Za Heathcliffem, który z pałką wyskoczył naprzód, Grzesznicy starli się z hordą Krwiopijców.",
+      "kr_sha256": "c1f5bdf8bcdc349e3fb4624f37a59bddcc9896f308000d5e0543d515236cdbaf",
+      "en_sha256": "ec832bf121e4d9d87663e0bc034679192253b42ef9c736cb648bec55230fdd64"
+    },
+    "dataList[id=4].content": {
+      "pl": "Hehe… Liczę na was. A, jestem Hugo.",
+      "kr_sha256": "73f7fea20ecfb860739a0ca814f3b0cfcbbb2af5d7cf5136da4a1f082ca32b8d",
+      "en_sha256": "b564a09fbf43e740553ab9daddc181de066c743e88b49c2cbcb87b84c8325f4b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Fikser imieniem Hugo wyglądał na wyraźnie uspokojonego, że trafił do tej samej strefy co my.",
+      "kr_sha256": "421437222f0db551758b1ff9ae25b44a327e6567a0b4eec97746ffb8b1a4fa0b",
+      "en_sha256": "deee76a4916fcb135e47ec7d121196f766f09fad70600063e16d94d1ca49b584"
+    },
+    "dataList[id=6].content": {
+      "pl": "A przed chwilą znalazłem na ziemi coś takiego. Mapa La Manchalandu. Ja to będę przydatny kolega, co?",
+      "kr_sha256": "0fbe18534f89c7709c95478ff8c0d3e892edf243bd3d454d562ee052d905ba1f",
+      "en_sha256": "4cc04f1eacf69984f0e7474d365f5905b1d0494e2a24dbbf66461c58628fe4bc"
+    },
+    "dataList[id=7].content": {
+      "pl": "Przydatny? Po prostu podniósł pan jedną z wielu, które walają się tu wszędzie.",
+      "kr_sha256": "88e91e215736c015755fdebf1f1352b6b6544da2606617c8daa93dacbbd51b08",
+      "en_sha256": "049595fd5963bfaf0b8c68e04b3631817b08c09eba390520f4659f7c19cca536"
+    },
+    "dataList[id=8].content": {
+      "pl": "Hm, to broszura parku rozrywki z mapą…",
+      "kr_sha256": "a7ef13735d0e6c61066fa22dca197bbf9c1d4e69efbe38f824ad5c21ed8887ec",
+      "en_sha256": "fa0f8deae39951b0e5b8879ef303ce921e0ee1d489b11282affc945a542276a9"
+    },
+    "dataList[id=9].content": {
+      "pl": "Gdybym trafił do jednej grupy z tamtymi z biura… brr, pewnie bym zginął, zanim w ogóle weszlibyśmy do strefy. I to nie od Krwiopijców, tylko od nich… Nie załapałbym się nawet na podział nagrody. Najgorzej, nie?",
+      "kr_sha256": "e597c62c1ddcadb8cd339943c1bc3a37175f35e11449f6deb19823d846ecad45",
+      "en_sha256": "137f81e12b139079f483633fe461542f37a5d4b3a481ad3ac89114213af1fdab"
+    }
+  }
+}

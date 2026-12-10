@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Część `91-5`
 
-### Etap 3 · Nieoczekiwana Wyprawa
+### Etap 3 · Nieoczekiwana podróż
 
 - **Fala 1:** Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40)
 - **Fala 2:** Zielony Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40); Czerwony Gnom ×1 (poz. 40)
@@ -189,25 +189,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-### Etap 4 · Prezenty Potworów
+### Etap 4 · Prezenty potworów
 
 - **Fala 1:** Zielony Gnom ×3 (poz. 40); Czerwony Gnom ×2 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom.*
 
-### Etap 5 · Wzruszające Spotkanie
+### Etap 5 · Wzruszające spotkanie
 
 - **Fala 1:** Czerwony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Czerwony Gnom, Czarny Gnom.*
 
-### Etap 6 · W Poszukiwaniu Dwójki
+### Etap 6 · W poszukiwaniu tych dwojga
 
 - **Fala 1:** Zielony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czarny Gnom, Czerwony Gnom.*
 
-### Etap 7 · W Poszukiwaniu Dwójki
+### Etap 7 · W poszukiwaniu tych dwojga
 
 - **Fala 1:** Czerwony Gnom ×3 (poz. 40); Czarny Gnom ×2 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Czarny Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
@@ -262,25 +262,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Świeży człowiek-um** — każdy żyjący wróg daje tej jednostce +2% szansy na wyrzucenie Orła. (maks. 95%)
 - **Moje-um** — Koniec tury: gdy żyjących wrogów jest więcej niż żyjących sojuszników, zyskuje 1 [Pośpiech] i 1 [Wzrost Mocy Ataku] w następnej turze.
 
-### Etap 8 · Komu Pakują Prezenty
+### Etap 8 · Komu gnomy pakują prezenty
 
 - **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×2 (poz. 40); Czarny Gnom ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
-### Etap 9 · Komu Pakują Prezenty
+### Etap 9 · Komu gnomy pakują prezenty
 
 - **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom-Zarządca ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
-### Etap 10 · Prezent Wykuty z Nienawiści
+### Etap 10 · Prezenty wytłoczone z nienawiści
 
 - **Fala 1:** Zielony Gnom ×2 (poz. 40); Czerwony Gnom ×1 (poz. 40); Czarny Gnom ×1 (poz. 40); Gnom-Zarządca ×1 (poz. 40); Zielony Gnom ×1 (poz. 40) (wsparcie); Zielony Gnom ×1 (poz. 40) (wsparcie); Czerwony Gnom ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie); Gnom-Zarządca ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zielony Gnom, Czerwony Gnom, Czarny Gnom, Gnom-Zarządca.*
 
-### Etap 11 · Olbrzym Rozwożący Prezenty
+### Etap 11 · Olbrzym roznoszący prezenty
 
 - **Fala 1:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Czarny Gnom (wariant 2) ×1 (poz. 40)
 - **Fala 2:** Zielony Gnom (wariant 2) ×1 (poz. 40); Czerwony Gnom (wariant 2) ×1 (poz. 40); Gnom-Zarządca (wariant 2) ×2 (poz. 40)

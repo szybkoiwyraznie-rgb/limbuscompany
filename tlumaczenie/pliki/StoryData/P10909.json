@@ -1,9 +1,394 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "Pewna restauracja w T Corp.",
+      "kr_sha256": "5f7456d6f72462ea31eb0a1da9039432ccd93e1147ec7b53bae71e14fcfa5953",
+      "en_sha256": "0fb45694db2cec6cc82bcd098da39b897dd187a4c652edec2bc947c0a42f9afd"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ten odebrany kolor budził wręcz obrzydzenie…",
+      "kr_sha256": "43fabff4d31812121183c88f514bb8f1bf42fe313c72d5c5744ba1189d8d007a",
+      "en_sha256": "28e759aef7b17276be76133a0e4bf6671e6f437cf5c108d35ad45d601ced11c5"
+    },
+    "dataList[id=11].content": {
+      "pl": "i tylko mroził jej minę.",
+      "kr_sha256": "911b053e85823764e205f1091d92d4611131834c41a0ef209b3793133c15c696",
+      "en_sha256": "413d2c667f9eb17fb81891710a379e45a390ab7b77bb8538b596903b6068d6f0"
+    },
+    "dataList[id=12].content": {
+      "pl": "Pogrzebała niechętnie kilka razy w kawałku steku, po czym z głębokim westchnieniem odłożyła widelec.",
+      "kr_sha256": "8f1abb0089e9d0e40b6122d6f6a3bd81ac8ece4dc5192d7447a74407c3eb6101",
+      "en_sha256": "2676c68c76cd683ac51747121567797144ef75b363833b1ed7464dffbacc11a5"
+    },
+    "dataList[id=13].content": {
+      "pl": "Waćpanno Rodio, cóż się stało? Zda się, żeś dziś nie w humorze…",
+      "kr_sha256": "ee8981b84a0e751e9dcb7977725258f7a76186bb4b6260a06da355779568dd05",
+      "en_sha256": "4e31c93b685133ae3d85ded7949aa15a795b8a0a7c647b8f5d39905b23797633"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nic takiego. Po prostu… nie mam apetytu.",
+      "kr_sha256": "68ee81a503b8478220098b14193051867d3cf2b9c316fc14316f39926c7b5b98",
+      "en_sha256": "7d406832861bf0c1a8abfd50451b663fdf2c54f77dd12283c2e8b3d133ceacd6"
+    },
+    "dataList[id=15].content": {
+      "pl": "Hmm~ Niedobrze! Wszak stres po ciężkiej pracy trzeba rozładować właśnie takim smakowitym posiłkiem!",
+      "kr_sha256": "4b5eceece520046aa3d76a87c2bbf5d62ad033a3c44f16f895ed9b5ae8b225d5",
+      "en_sha256": "f2ef06ed5af0c48883834a5f43bdabd29ad74bbee307257dfca533581035be03"
+    },
+    "dataList[id=16].content": {
+      "pl": "No już, wznieśmy toast tym winem!",
+      "kr_sha256": "30b020a7c6f39509b81ada2f834a592eeabc188e1ce7d3ff015ca144dd56fb93",
+      "en_sha256": "38b886b187521900381ebdb786f9035e828b03d23d8fba458b26f764fe816971"
+    },
+    "dataList[id=17].content": {
+      "pl": "…Już? Przecież to dopiero przerwa obiadowa?",
+      "kr_sha256": "3560edf566bc781865d80d201fdfbbf7809fd3312f0b496ddc5b6b088f65a9a0",
+      "en_sha256": "5b35f647da6b5045cb62fb916f36caed69e3054a087acd34f3ab1f64e996eba6"
+    },
+    "dataList[id=18].content": {
+      "pl": "Odrobina alkoholu pomaga w wydajności pracy!",
+      "kr_sha256": "4ee8bd00b0551c1a85aba0727ad3b152448e62c77414c7fef8d1a2db966e9c60",
+      "en_sha256": "79a81392f903b5e8397180956fa4ad36ae5a8660c3d07f90bed9392359b80b34"
+    },
+    "dataList[id=19].content": {
+      "pl": "Racja. Przecież nie robimy tak często…",
+      "kr_sha256": "4ce5b4652888cef6073ce431273299dd1027c1473f8cc58df180c9d423a10f6e",
+      "en_sha256": "e5a3548702f08c3a1996de47ce774319cea6871b08fca8f7844cea156632b81a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Na Boga… Patrzajcie jeno, jak z tego steku cieknie sok!",
+      "kr_sha256": "2cbdb2c6882c9e3217021a383073b688623a3250f1d0adfcebffad512683d7d4",
+      "en_sha256": "1ae41e4cfd277551bc213ebaf5381048f135dd0624a2647c3809c0417bbe6225"
+    },
+    "dataList[id=20].content": {
+      "pl": "Kolega ma rację: rzadko się zdarza, żeby pracownicy różnych klas jedli razem w takiej restauracji.",
+      "kr_sha256": "3eee4e603187f17719b23c4cef550105e313e243e6ea8c730cf55f0f5b861f47",
+      "en_sha256": "08ea7cbfd139835dbdb2506796e4a495edde67eba8a6a6404168c4adf9329ca0"
+    },
+    "dataList[id=21].content": {
+      "pl": "Każdy żyje w innym czasie, więc w T Corp. pracownicy przeważnie jadają z tymi, z którymi zgrywa im się czas.",
+      "kr_sha256": "f91e7712fe990acfde71a730eae013286ad3bafce2e63fecfe30711376ce4979",
+      "en_sha256": "169736a760922ce82b96370b49280d56492ee0e12313967bb285f6c728b46351"
+    },
+    "dataList[id=22].content": {
+      "pl": "Żeby naprawdę poczuć, że jedzą razem, musieliby pójść do lokalu, w którym obowiązuje Protokół TT4…",
+      "kr_sha256": "a94e162a1be194e9d1e964381ff7ac9a47613031baa213ad6727a87571d21478",
+      "en_sha256": "fe31211a71d4699e5ea10ce8b9d68091f9a43c9679f879e04c4e6f9512a21319"
+    },
+    "dataList[id=23].content": {
+      "pl": "a na takie miejsca nie stać pracowników niższych klas, którzy nie mają zbyt wiele czasu.",
+      "kr_sha256": "8f4e4eed9e4bd1ec508fdf48e62d258a9e282e9f0041f4ac343ee06ba578bfd5",
+      "en_sha256": "24f12c73505ab2a144373fd8e9d09fcb8cc7ce26eb3e3b592aca81ea18270a8b"
+    },
+    "dataList[id=24].content": {
+      "pl": "Dlatego, żeby choć trochę zaoszczędzić, przyszli zjeść bezbarwne jedzenie.",
+      "kr_sha256": "6425ac2083671f732e65c92806d8a4b59c1523e539ff8283d042d172824bf4f6",
+      "en_sha256": "303d662ea5c698e8019960793ce39ce681166360579a22c6f991823486f92aee"
+    },
+    "dataList[id=25].content": {
+      "pl": "W tej restauracji nie ma lamp przywracających kolor, więc jest tu przynajmniej tanio.",
+      "kr_sha256": "b310c383c0b808c37108fbe3800219c19e2ea062fb504eaa07dbbd8ae0b07cd6",
+      "en_sha256": "191b0e8ade3db10c39a34461db55571d45fc4001c49910b88491553f5ec0da6a"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ech, no dobra. Wypijmy, wypijmy.",
+      "kr_sha256": "49e13e81ad90e86800fa124a6b8bebe3d15410d3d743bbe0793f7ad9a5da56fa",
+      "en_sha256": "3ab88f488f0d11fe4ec9ede9dfd50858e824abd445ada93fe4b363101a2cc2dc"
+    },
+    "dataList[id=27].content": {
+      "pl": "Nie chcąc psuć atmosfery, niechętnie stuknęła się kieliszkiem.",
+      "kr_sha256": "48b360c1bb81c3a2ca250e300f1a60495c77caa76a53acb7fb547816064660c4",
+      "en_sha256": "87ad04c03126d8c13a3bd515d5bcbf72ccbcace29122d2329dd6bb1d666c96b2"
+    },
+    "dataList[id=28].content": {
+      "pl": "Oczywiście, kiedy zobaczyła kolor wina w kieliszku, poczuła wstręt.",
+      "kr_sha256": "e38916b5c59bad6010549d1e9b8096fd1902c682a6deff239f5cb3e62a3be0b2",
+      "en_sha256": "e2679d8ea7e6c2c3348b79e2e7654feeec0d488f6aee0653522d593fc532b9f6"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ale ze wszystkich sił starała się, żeby nie było tego widać po jej twarzy.",
+      "kr_sha256": "60d8b4f004bf0990871cff78c2cd1c3899576df3abed336d36a1a409f8571cfd",
+      "en_sha256": "7525be8559babef6ddc5322f0315e1a668bafe4fb64ebd0eb6843012043a6930"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jedna z jej koleżanek z pracy z pełnymi ustami przeżuwa stek, z którego aż kapie sok.",
+      "kr_sha256": "bd5139f4344e41cddcbd247a41433c3f111e64aaf9cb81a43a12741b18a78d2c",
+      "en_sha256": "bb2ba09e3714eb61149cf4b2d4b50624820c26ae9590187a7d57e33c2dd1e68f"
+    },
+    "dataList[id=30].content": {
+      "pl": "Rzecz jasna, utrzymanie takiej miny nie przychodziło łatwo…",
+      "kr_sha256": "3fd74200e0e0295d371e6dbd654aaafe1ef5d07b11ea1950ecd4fdb4d751ac83",
+      "en_sha256": "737f811276f7e079785cd28aaaa09fd372b60603f1a252ff20f957e5c0e93ccb"
+    },
+    "dataList[id=31].content": {
+      "pl": "i wkrótce wstała od stołu.",
+      "kr_sha256": "4c82901492dc80c1a57f101496affa6de5b2c9242e25b1d387cd23c7052a99c1",
+      "en_sha256": "68719e098d6b1b0e6cbe1be424ba96269ead6bd2bb73419aa03eca5be2e08a5c"
+    },
+    "dataList[id=32].content": {
+      "pl": "Nawet nie tknąwszy jedzenia.",
+      "kr_sha256": "a38b4d9c68dc25fa6d566b7ea00e4900f3e2726c1f26050e29c8e2400f4938aa",
+      "en_sha256": "247e92b31c844661d3ca0463baec29df5f47f4cd62c0549b6e0b08dee2e8ead2"
+    },
+    "dataList[id=33].content": {
+      "pl": "Już się zbierasz?",
+      "kr_sha256": "16c01d1a7e71ec1d579c34f91a226b688fc359ba0dc18ec8d76dc47c85765ac3",
+      "en_sha256": "d6851be57f8cbdab146922d1b9531eb904539e4c5adb80ac718d2f9dd6c9db69"
+    },
+    "dataList[id=34].content": {
+      "pl": "Teraz jest akurat okres kontroli nielegalnych wynalazków~ Pora się ruszyć, bo nie wyrobię normy czasu.",
+      "kr_sha256": "9c4c9fe0a89ee305c2ec2abfd6b8ea45830774a63d3e8f246d8dc8002435efc2",
+      "en_sha256": "2c04375e87adeea8500fd41a1f6b7ee98e2c2fe6a5518d59e3532a6f9e8ac060"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ostatnio przybyło tych kontroli. Wielki trud cię czeka!",
+      "kr_sha256": "99912e01171d904091336d6d52f72c9278b8917894a9135f550113d56f5c572c",
+      "en_sha256": "93f0f3643ae643a206e640ebdeef1e198eeaa5925b50ddc241ba5deebd94faa0"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ha, ha… Kto wie, może przez to szybko awansuję?",
+      "kr_sha256": "60f7fc79fb41dac2aa9527b6c074bc82e2331dcb6c4005ac6448593789a76083",
+      "en_sha256": "bc3305875e02bc2f9b9b4d0801c73e8bf132cb2c3a57ecc730cd2011642eb417"
+    },
+    "dataList[id=37].content": {
+      "pl": "W każdym razie lecę pierwsza.",
+      "kr_sha256": "d0eecb4251e7951f39abbaf6cfc235eb4c0ccc0c9f84c49d80faf5ceb8269826",
+      "en_sha256": "6c26848cde6a1e6362d3b58b77fab0a8b5e097dd433cccfd9da2a3d93966e96d"
+    },
+    "dataList[id=38].content": {
+      "pl": "Yyy… no dobra.",
+      "kr_sha256": "b8b4dfba2f88d8ce79f7e9a77401895c29ca0cb7e9811d921cb232305a4d4b93",
+      "en_sha256": "1eef7c9f7001f2ef965293dcfe757934fe1f168a4ab9116a69b732a08ae7bcf3"
+    },
+    "dataList[id=39].content": {
+      "pl": "Po posiłku skierowała się do Zaułków T Corp.",
+      "kr_sha256": "dcb21bd8d6e92c60fa56f69925bd69c64fb78bf16386697cc1c159be327894e8",
+      "en_sha256": "150581793f26c8e856b0e18058a866725453e6a399cd5257d2477ab399e8c7b8"
+    },
+    "dataList[id=3].content": {
+      "pl": "Jednak dobrze, że tu przyszliśmy.",
+      "kr_sha256": "13a448819cf1a2b29a4cd3054c2b639a7cd92ce176c41d38bfe0f082f2e2a823",
+      "en_sha256": "080d2d6efb4b4d71e6ece6d0afbe20c5f6c63c3d6a3567383b2994726dce0ec9"
+    },
+    "dataList[id=40].content": {
+      "pl": "Jej dzisiejsze zadanie to sprawdzić zgłoszone miejsca, skontaktować się z Agencją Techniki i zabrać niezarejestrowane wynalazki.",
+      "kr_sha256": "d66b19d2a149a9f3561f0511f6066d11ee925c64968d872f409191189dc4d22c",
+      "en_sha256": "4d0980b8ba8d5341fac4ffb7b19f7f8178ba90b80300f02f28f59afe1d2f10d5"
+    },
+    "dataList[id=41].content": {
+      "pl": "Wszystkie niezarejestrowane wynalazki do konfiskaty. A jeśli chodzi o grzywnę…",
+      "kr_sha256": "7947ee8c7b935883c52a992de8e1f2b846c9abef0a6aa195b279a135d4eba2dc",
+      "en_sha256": "ce2625e544d0ee1d5b0d42807c282147956eea52acd9ce3e42fc6933ad8e9ea4"
+    },
+    "dataList[id=42].content": {
+      "pl": "Według zaktualizowanego regulaminu ściągam po osiem godzin za sztukę, razem czterdzieści godzin. Jakieś zastrzeżenia?",
+      "kr_sha256": "ff1f38955e71f2b77c895c1aca76ecdddbc60c4d1d175a04c684c223325695d7",
+      "en_sha256": "43a913635037a60b323d77158c84c953305b790aff6dd5946009cd01dc2058b3"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Czterdzieści godzin?! Przecież ostatnio za to samo ściągnęliście siedem godzin.",
+      "kr_sha256": "aede9c74a4876bc6370fc929d8b78dbe5e4d29436dc211b703496ae5722033dc",
+      "en_sha256": "16cecefb497023a66c60f2bf0d92eb3d0a129d3c452435875715a46ef4d1469a"
+    },
+    "dataList[id=44].content": {
+      "pl": "Grzywny ostatnio poszły w górę~ Nie podoba się? Wolisz pójść do punktu poboru i przerzucać się argumentami o każdą sztukę z osobna?",
+      "kr_sha256": "82ce331d7e5a907a6f26a1fdceb58ad508ae7f80cef18599b1db447fd9855502",
+      "en_sha256": "fed5ba2c08decb3dc0e66c386a6a9552f544e079c9e8552570b08bcc00991f70"
+    },
+    "dataList[id=45].content": {
+      "pl": "Tego… nie, ale…",
+      "kr_sha256": "c977195a75d1d23494679e4dbebc1841403e48fb552666bc0ec96fd53be5c4b0",
+      "en_sha256": "f68e99aa15873ac2cf65eadbcaa7f9d955ebb30639c2b6b8c392afa1a8a6ab07"
+    },
+    "dataList[id=46].content": {
+      "pl": "Tak naprawdę podatek od czasu wcale nie wzrósł.",
+      "kr_sha256": "a6a9dc3ff6935b40469d6fbcc304bbb1ad51eb126036389fa47bd4ca6823d001",
+      "en_sha256": "159ab1e3f888458d8a0d296ac0181a5c951edaff5bb75fe344566c6a6e748ecc"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ona po prostu zawyżyła kwotę, żeby zarobić trochę czasu dla siebie.",
+      "kr_sha256": "889c0df4a963300b06d5fa8111a4762cc57afcaccf78b6e41c217e12d09448c8",
+      "en_sha256": "10791cef0d4297d525ad3e6910fab952358dd360e0371d57f3617f4a9cff7195"
+    },
+    "dataList[id=48].content": {
+      "pl": "To częsta praktyka wśród poborców niższych klas T Corp., którzy dostają niewiele czasu.",
+      "kr_sha256": "f59d9c75bb4b54b45c9d185092516f98e434e629fef850b7c06694888b47eb2b",
+      "en_sha256": "c4fe686948e342e5674b4262cf44e45447ac6984259e1419d5150f3c9273ad54"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ściągają więcej czasu, niż wynosi należność, a różnicę zużywają jako własny czas.",
+      "kr_sha256": "917ec40c1eaf4ecd54ae8b5ac546deefee6f6038e95dce3c146c0d68cb300269",
+      "en_sha256": "43d1489b2fb6c464cb648aee4a4317180ee1387baca2f3ec4366c11c04e3fdc4"
+    },
+    "dataList[id=4].content": {
+      "pl": "Drugi kolega, siedzący naprzeciwko, z zadowoloną miną ociera usta.",
+      "kr_sha256": "dd37d036bb3c21263c02c78964307df7b426ef55e8fa056b7f5ab08cd4c9e89c",
+      "en_sha256": "cdd25b9307d8645013c7739e870aea8aaa84603ac40d142a18bbb8e6afb32e48"
+    },
+    "dataList[id=50].content": {
+      "pl": "Kto się narazi, temu mogą się przyczepić i kazać zapłacić jeszcze więcej, więc mieszkańcy T Corp. wiedzą o tym, ale przymykają oko.",
+      "kr_sha256": "c93c1f9d9ee0f786ad999b9b514f90a90eb804fa5c1e70a4febc2d1867bd5537",
+      "en_sha256": "8240d2e39f4861b3c3a5ccf7cbe0af4caafded04ec5ec14eb723a81ae521d8b4"
+    },
+    "dataList[id=51].content": {
+      "pl": "Biorę tylko tyle, bo to ja~ Gdyby przyszedł inny poborca czasu, płaciłbyś pewnie po dziesięć godzin za sztukę.",
+      "kr_sha256": "fc3928264115f0bf54bf75cb8bc2c3c0f97ddd0aa74c2c5fd1a923833e40d5b9",
+      "en_sha256": "bfca661fec3eb9d7e75269037e5056cdb10582e7f739570ae7626ae0f6ca94ab"
+    },
     "dataList[id=52].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=53].content": {
+      "pl": "I łapy precz od zegarka.",
+      "kr_sha256": "8c376a64f107d2fad1f4a4f0d9370530f817cacd1bb8e2abd4ae9b1fa988ec4c",
+      "en_sha256": "03d6aa9e8ea06e6a6ff40878e86be645c7c574b782ee6722beb1bc326133c673"
+    },
+    "dataList[id=54].content": {
+      "pl": "Gdy wynalazca sięgnął do zegarka przy pasie, szybko go powstrzymała.",
+      "kr_sha256": "face2ea45232119fd9ef65b4f027c036cc7bc8d8907e27a8e49854148ca9653b",
+      "en_sha256": "5899f8d0cb52b9e9003d8491021fb9a1e0303119be716852113f595a2d3d9540"
+    },
+    "dataList[id=55].content": {
+      "pl": "Choćby ktoś miał mnóstwo czasu, nie da się od razu wykorzystać czasu, który ma się na bieżący dzień, ale…",
+      "kr_sha256": "7af252a42e96115a68d9c6a9ac934ab54553844ae65a48485d5f2351570d73d3",
+      "en_sha256": "9727e328607af579aedcdd6e0053bd23394ee6784f550cb97b2bb059f444612d"
+    },
+    "dataList[id=56].content": {
+      "pl": "jeśli dzień wcześniej nakręcił sobie zapas, wystarczy dotknąć zegarka, by się przyspieszyć.",
+      "kr_sha256": "a501f4246231603e42c648b102513c343469c0b8cfeda535d733f11b8b014a79",
+      "en_sha256": "26f6b69235cdc09945e2aeb3a84aefd887f3a174c89bfa6820155a55cf14e0f3"
+    },
+    "dataList[id=57].content": {
+      "pl": "Tyle że to, po co sięgał, nie było zegarkiem.",
+      "kr_sha256": "92a6f0ec4b3df8f11b9a4c3e54f90c3b295a8d07ab191988f54ff450ba2b39d3",
+      "en_sha256": "30a418158e06db6587ee7608a480f64fa2d5ff995b489c906c72c80441145553"
+    },
+    "dataList[id=58].content": {
+      "pl": "Narzędzie?!",
+      "kr_sha256": "8fafe6cf2f15ea7d7740ac8433e643dfcea9872aa5c3c072247d22189f28fc63",
+      "en_sha256": "61cf2c5f0f0f2a7f1aaf8b842dd5c16c872ee7e2c38ae0bd691657f1895392d4"
+    },
+    "dataList[id=59].content": {
+      "pl": "Eee tam, nieważne. I tak nie mam czasu do oddania żadnemu poborcy.",
+      "kr_sha256": "51762ef24e8d46589a929f1d803a99cba30d9533ec8efaba3e892618421874eb",
+      "en_sha256": "01c622b271cf1735221d0577a4e4585d89d1b6e65635cf3d86166382cb1ffc94"
+    },
+    "dataList[id=5].content": {
+      "pl": "Skoro wszyscy jedzą ze smakiem, to musi być całkiem niezła restauracja.",
+      "kr_sha256": "0b329b32046c7ab078e44bf9c7061bffacdb1a6704c17289feacf51ff320317b",
+      "en_sha256": "af1a528e5b63f6dde238f58b470dd878909fa613217b943e22bdcb26e8f67dc4"
+    },
+    "dataList[id=60].content": {
+      "pl": "Gdy tylko uniósł narzędzie zza pasa, ze wszystkich zakamarków Zaułków wyszli ludzie z narzędziami w rękach.",
+      "kr_sha256": "238ff6f670d23611190e4da2c03e340ffce06337d1905be8b676c3f8fa51fe98",
+      "en_sha256": "8880beb6d276973c905ffe7fd905d26753cb2aeac476d64b1e594819b46344d5"
+    },
+    "dataList[id=61].content": {
+      "pl": "Od początku nie zamierzał płacić grzywny.",
+      "kr_sha256": "1722c2d69437441f8c7fbbf29f615c8ccc7216f3a1b6e2b0f635ae4cfc85ff53",
+      "en_sha256": "01793ea8aab55eccb97ffcc974b0a24f0c58d8a4825ac49dbd3ddcb8134b94bb"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ojej, kiedy zdążyłeś zwołać tylu kolegów?",
+      "kr_sha256": "d639e5ca064a70127e3e9676d0728cf56e34b2fe92fb4c84c049c4e10149b4cd",
+      "en_sha256": "df9282c41e02ed646a9786afc163d02a4c08b58abcd03e230f896fa166ca5521"
+    },
+    "dataList[id=63].content": {
+      "pl": "Jak mi zedrzesz czterdzieści godzin, przez tydzień będę żył w dobie czterogodzinnej. Czy to jest ludzkie życie?",
+      "kr_sha256": "6c003e81e5fb23612d42af8fe69f860b9e896d36ba2bd67186b0cc8f4f9ddb8c",
+      "en_sha256": "924da9eeffafe7c1574bdfb5f18b229ff629e86edd4022a3c94fb21ab6decf22"
+    },
+    "dataList[id=64].content": {
+      "pl": "Dobrze, że w ogóle masz zagwarantowane cztery godziny.",
+      "kr_sha256": "5905549057ba0f2a7b3927de3c7e243876be769829a18cc0b3846b8123ee05e5",
+      "en_sha256": "630d3121dc66e2c68d7943ec0953b3ff12e020f6ecfcf0f07f7afc52b77e224f"
+    },
+    "dataList[id=65].content": {
+      "pl": "Na widok ludzi, którzy pojawili się znienacka, drgnęła, ale zaraz spokojnie zaczęła nakręcać mechanizm zegarka.",
+      "kr_sha256": "b5993497e836266ba5ecbca7b733fa78c93fbe760e310e039b132eaa4a1c76e9",
+      "en_sha256": "e1f545765628a1b30f9fd253b718736c27ce2b9f73f2d2b33c8968413ba32344"
+    },
+    "dataList[id=66].content": {
+      "pl": "Wraz z terkotem mechanizmu jej ciało zaczęło migotać, jakby zostawiało za sobą powidoki.",
+      "kr_sha256": "86d111798a7131b9878aa4d4156e884c3cb1e6c2ddad168ee5e77065a64e07ad",
+      "en_sha256": "331fcf297d7bab5c826b4f49402d098e555ea0ed44d4784d253f30155d9054ce"
+    },
+    "dataList[id=67].content": {
+      "pl": "Służbowy zegarek wydawany poborcom T Corp.",
+      "kr_sha256": "3f20bc6b8d4ee4941822dc15aad339b15bf43854e860b109dd880fc1e9dead7e",
+      "en_sha256": "6e88759623cd2d205fc0c2fbab9137e9c2f1417a1e993d891ce2d6039c73f5c6"
+    },
+    "dataList[id=68].content": {
+      "pl": "Kiedy wyczerpie się czas przeznaczony na wykonanie zadania, trzeba będzie sięgnąć po własny czas, a mimo to…",
+      "kr_sha256": "dc386a6584f89f9cc2cc9e34cc606010b01f1363113c48f227f8b83429497813",
+      "en_sha256": "b8e6bd22fa971959713952edd660b29cf3ff6bdcc9b797897c00744e0a43b24c"
+    },
+    "dataList[id=69].content": {
+      "pl": "postanowiła wziąć czas w pożyczkę.",
+      "kr_sha256": "360d1a1c09a9ee508f80b03ea931b676292946df0e742ceb07a6973c10611317",
+      "en_sha256": "a0f5aad54dcf9d4ccb5e2f62b097a2ca32c2443601b1319c6d2c0ee5bd386aee"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ale… ona nie tknęła ani kęsa, tylko wpatruje się w kawałek steku nabity na widelec.",
+      "kr_sha256": "158ed09f16bdadf52f7f7b26f67e089981779273d3f48c0b737fbbcef3f9fc12",
+      "en_sha256": "7e35b2a617eb74fc1918cddd950a6f3fbe83ba2b64c96be926391901a7f52c43"
+    },
+    "dataList[id=70].content": {
+      "pl": "Szkoda marnować na was tyle czasu, ale… no trudno, nie mam wyboru.",
+      "kr_sha256": "f86e9640084187a640af232049343b2ed8118304fcc3a5a263aebd27735495cc",
+      "en_sha256": "7f17a61413245a10595049d7464b95d34c92c3dbb3c87eb9305bb5706bdc6350"
+    },
+    "dataList[id=71].content": {
+      "pl": "Odpowiedzi brak.",
+      "kr_sha256": "06dbc83bfe095228870edf983c11afed2f8cae740ffe7c2f48e6aef31109f529",
+      "en_sha256": "da4c444400a6b15cd367da3465371f216e77547eab461912caaee865b687a556"
+    },
+    "dataList[id=72].content": {
+      "pl": "A ściślej, odpowiedź przychodzi zbyt wolno.",
+      "kr_sha256": "94f0342e697a72efeb80cee9628c4e60cc948ef26e70240738c3d285d05e015d",
+      "en_sha256": "6799e20ecfba49a6888d1363fe8bd260468369294be4cb65a6ada8ffaca48391"
+    },
+    "dataList[id=73].content": {
+      "pl": "Ludzie raz za razem wymachują bronią i narzędziami, ale na nic się to nie zda.",
+      "kr_sha256": "a9fc9ac659663021f368bd641f86d3441f739b55a78dcfb98b4c145b414b1cac",
+      "en_sha256": "ffa9d11f2304b51989d992d8ad9afc384675402c79837e1673ee47b0452cd784"
+    },
+    "dataList[id=74].content": {
+      "pl": "Bo choćby atakowali z dowolnej strony i na dowolny sposób, dla niej, która przez chwilę żyła w dłuższym czasie, wszystko działo się zbyt wolno.",
+      "kr_sha256": "72a4ab3800fc1e2a55eb3b83f1f5aca4dcf89cbd08639858a4bbb7590a85cebf",
+      "en_sha256": "094266d0ea72086211d241a889658625a9a6bb31f8568bbf934d1c0aac5d4017"
+    },
+    "dataList[id=75].content": {
+      "pl": "Z każdym krokiem, przyspieszona o tyle, o ile wydłużył się jej czas, na twarze przeciwników powoli wpełza strach.",
+      "kr_sha256": "bc10056f5e57092316626cf4e5b9611d8d75ebba25ca4795cf663addd87db00b",
+      "en_sha256": "e8687d9fee822abfd71a119a99f11845f5d9a3f1e3ffd3dfd3f752aefb3d9403"
+    },
+    "dataList[id=76].content": {
+      "pl": "Wiem, że i tak mnie nie słyszycie, ale powiem to dla porządku.",
+      "kr_sha256": "77e7eff9c9be6de9fec23be1780ef3423a2f50a885c368e33b2c29a6b617b5e7",
+      "en_sha256": "a02a5971f93cdc6e0db3ee07345683819fc5adec8f5613e619f7f743d147b103"
+    },
+    "dataList[id=77].content": {
+      "pl": "Za zmarnowanie mojego czasu. Porządnie was oskubię, nastawcie się.",
+      "kr_sha256": "be73a6631f2c588136506159c0bc1dbcb3719a0f072056dde623a27d67640a49",
+      "en_sha256": "a7049e070d47f2b137485a8bbc0300cf712290b3216854ddeb3c6f17424a9e19"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale paskudztwo…",
+      "kr_sha256": "c31af210746ba22692131800430336acc4c719bc1fafcd1c01af8553991e9433",
+      "en_sha256": "544484b330f991abd87fd420a0d672e62598ea204121bec91e668f7d0e4c9022"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie jest tak, że nie wie, że pokrojony stek jest smaczny.",
+      "kr_sha256": "d88c85a19744740aad0ae0cbfdf3f6cda67b187a193d09d6d0a9ecc623bf1aff",
+      "en_sha256": "c6cef77734f68d4190db28f09e92df5647e219280ba857c91f39f87d6a807802"
+    },
+    "dataList[id=9].content": {
+      "pl": "Po prostu stek, z którego wyssano kolor i który zrobił się żółtawy, wcale nie pobudzał jej apetytu.",
+      "kr_sha256": "45c5e655af63addfb91362a4a3b49a168433a5f005d9fcdcb59b984c67292e64",
+      "en_sha256": "ce7feb0e0fc90b30e35da0bcdfe3e745dd888d9f452d254ff770cb2ab20143a8"
     }
   }
 }

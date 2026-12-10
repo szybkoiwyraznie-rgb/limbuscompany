@@ -51,24 +51,24 @@ Z takimi myślami Ishmael…
 
 ## Zastępca kierownika LCCB: historia Ishmael
 
-**Gorączkowy kolega** (*LCCB*): Wróg na wprost! 100 m!
+**Spanikowany kolega** (*LCCB*): Wróg na wprost! 100 m!
 **Niespokojny kolega** (*LCCB*): “Kh… a nam już skończyła się amunicja…”
 Sytuacja była krytyczna, to widział każdy. Ludzie spowici w czerń od stóp do głów miotali się, nie wiedząc, jak poradzić sobie z wrogiem.
 **Niespokojny kolega:** Cholera… trzeba było nie brać mniej amunicji tylko po to, żeby oszczędzać firmie!
-**Gorączkowy kolega:** I tak by ci za to nie podnieśli oceny okresowej, to czemu… A.
+**Spanikowany kolega:** I tak by ci za to nie podnieśli oceny okresowej, to czemu… A.
 Zdanie urwało się w pół. Bo choć ciągnięto za spust, kule już nie wylatywały.
-**Gorączkowy kolega:** …25 m.
+**Spanikowany kolega:** …25 m.
 **Niespokojny kolega:** Czyli to koniec…
 I właśnie wtedy zjawiła się ona, a jej włosy barwy zachodzącego słońca powiewały na wietrze.
 **Ishmael** (*Zastępca kierownika LCCB*): Spokojnie. Dalej ja się tym zajmę.
-**Gorączkowy kolega:** …Pani Ishmael!
+**Spanikowany kolega:** …Pani Ishmael!
 Ishmael uniosła wielką tarczę i przeszyła wroga niewzruszonym spojrzeniem,
 **Ishmael:** Tu Ishmael, dołączam w strefie operacyjnej BA21. Pomogę wytępić Szczury. Bez odbioru.
 …a z lufy trysnęły błyski niczym zbawcze światło.
 **Ishmael:** A… i mamy za sobą gigantyczne źródło pieniędzy, więc proszę mi więcej nie wyskakiwać z idiotycznymi pomysłami oszczędzania amunicji w LCC.
 …Posypała się też zjadliwa reprymenda.
 
-## Lobotomy E.G.O::Chlupot: historia Ishmael — Lobotomy E.G.O:: Chlupot
+## Lobotomy E.G.O:: Chlupot: historia Ishmael
 
 **Ishmael** (*Sojusz Wyzwolenia Techniki*): …Nie śmiejcie się, serio.
 Całe ciało Ishmael oblepiało coś zielonego i lepkiego.
@@ -80,9 +80,9 @@ W Lobotomy Corporation dzielono je na E.G.O Weapon i E.G.O Suit.
 Pracownicy, którzy zarządzali Anomaliami, w razie potrzeby wkładali je albo brali do ręki, by radzić sobie w różnych niebezpiecznych sytuacjach, a…
 Ha, ha, zeszło się na długą opowieść.
 **Ishmael:** No ale czemu tylko ja muszę nosić coś takiego? Nie mogę włożyć czegoś z tymi… talizmanami?
-**Rodion** (*Sojusz Wyzwolenia Techniki*): Trzeba było szybciej wybierać~ Zostały tylko trzy komplety, to co poradzić?
+**Rodia** (*Sojusz Wyzwolenia Techniki*): Trzeba było szybciej wybierać~ Zostały tylko trzy komplety, to co poradzić?
 **Sinclair** (*Sojusz Wyzwolenia Techniki*): Z dokumentów, które tu zostały, wynika… że liczba egzemplarzy każdego rodzaju od początku była ograniczona…
-**Rodion:** No to~ można by rzec, że było ci pisane to włożyć, złotko? Hi, hi.
+**Rodia:** No to~ można by rzec, że było ci pisane to włożyć, złotko? Hi, hi.
 **Ishmael:** Cholera…
 Skoro Anomalii było wiele rodzajów, to i E.G.O dało się wydobywać w różnych postaciach.
 Ta filia przed zasypaniem zarządzała chyba tylko kilkoma Anomaliami. Może była nową, świeżo zatwierdzoną filią.
@@ -90,12 +90,12 @@ Może zarządzała nimi zbyt krótko, żeby zdążyć wydobyć E.G.O.
 **Ishmael:** Czyli… naprawdę musimy walczyć, używając nawet tego?
 Ishmael mówiła to, otrzepując włosy ze śluzu.
 **Ishmael:** Ci z K Corp.… pracownicy ekscyzji, tak? Wróg, owszem, uciążliwy, ale żeby aż tak…
-**Rodion:** Nie chcesz? Jak nie chcesz… to walcz gołymi rękami, co~
+**Rodia:** Nie chcesz? Jak nie chcesz… to walcz gołymi rękami, co~
 **Ishmael:** Yyy…
 Ishmael wciąż nie potrafiła zetrzeć z twarzy wyrazu niezadowolenia.
 Ale kiedy poczuła tę moc, chyba trochę zmieniła zdanie.
 **Ishmael:** Rany… Taka ciężka z wyglądu broń, a tak lekko się nią wywija?
-**Rodion:** Hej… Mówić takie rzeczy, kiedy się kogoś tłucze, to trochę… niezręczne, nie?
+**Rodia:** Hej… Mówić takie rzeczy, kiedy się kogoś tłucze, to trochę… niezręczne, nie?
 **Ishmael:** Ale zobacz, o tak!
 Z tymi słowami Ishmael wymachuje w poprzek nabrzmiałą zieloną pałką. Ruchem tak wprawnym, jakby władała tą bronią od lat.
 **Ishmael:** …Aż miło! Ho, ho, po powrocie grog dla całej zało…
@@ -116,9 +116,9 @@ Mogłaby się pewnie wcisnąć między nich i jakoś się z nimi przepychać, al
 **Ishmael:** Teraz…? Właśnie jem, może później…
 **Ishmael:** Rozumiem…
 No tak, może to wszystko przez pracę.
-**Życzliwy właściciel restauracji** (*Jadłodajnia z zupą wołową*): Ojejku, znowu nie dojedzone i lecisz?
+**Życzliwy właściciel baru** (*Bar z zupą wołową z makaronem*): Ojejku, znowu nie dojedzone i lecisz?
 **Ishmael:** Ach… Przepraszam. Proszę zrobić tak jak ostatnio.
-**Życzliwy właściciel restauracji:** Zapakować i przechować, tak? Ano dobrze~
+**Życzliwy właściciel baru:** Zapakować i przechować, tak? Ano dobrze~
 Najwyraźniej nie pierwszy i nie drugi raz Ishmael zostawiała jedzenie przez wezwanie.
 **Ishmael:** Tak, jestem na zewnątrz. W którą stronę?
 **Ishmael:** Haa… I jeszcze jedno. Owszem, sama prosiłam o takie rozwiązanie, bo trudno mi się zgrać z innymi, ale chciałabym mieć zagwarantowany chociaż czas na posiłek.
@@ -143,7 +143,7 @@ A kiedy pozostali wrogowie zawahali się przed nią…
 …Ishmael kiwnęła na nich ręką i powiedziała:
 **Ishmael:** Zapraszam, wszyscy naraz. Makaron mi rozmókł, więc jestem w podłym nastroju.
 
-## Fikserka Stoczni Trzonowiec: historia Ishmael — Fikser Stoczni Trzonowiec
+## Fikser Stoczni Trzonowiec: historia Ishmael
 
 **Ishmael** (*Stocznia Trzonowiec*): Ech… Ależ tu duchota, naprawdę.
 Nad lepką, zielono połyskującą mielizną roiło się od odgłosów cichego miażdżenia krabich pancerzy i westchnień tak ciężkich, że błoto mogłoby się zapaść.
@@ -178,215 +178,215 @@ A potem, celując bronią w śmieciokraba ukrytego w głębinie, wymamrotała:
 
 ## Kapitan Pequoda: historia Ishmael
 
-**Ishmael** (*Kapitan Pequoda*): ALL HANDS!
-The child thundered, slamming her giant harpoon upon the ship's deck.
-The Captain stands tall in the middle of a wild and calamitous Lake, on top of her precariously swaying ship.
-**Ishmael:** The Captain wishes to hear your voices! Answers, you dogs! ALL HANDS!
-**Harpunnik:** AYE!!!
-First of the crew to roar was the one covered head to toe in tattoos.
-**Ishmael:** What about the rest of you?! Cat got your tongues? ALL HANDS!!!
-**Marynarze** (*Pequod*): AYE!!!
-The crew, their hearts united as one, screams their reply from the top of their lungs to the child's thunders like the roaring waves.
-**Ishmael:** All of you here must already know where this ship has set course to.
-**Ishmael:** Indeed! We have set course to brave the Waves head on!
-But no sailor shows any signs of fear or anxiety.
-They merely look up to the child with conviction in their eyes. As though this was what they had been expecting all along.
-**Ishmael:** You must also know what the Waves bring.
-**Ishmael:** Yes!
-**Ishmael:** Tonight, we will fell a Whale!
-**Ishmael:** What Whale is that, men?!
-**Marynarze:** THE ALL-WITHERING CRIMSON WHALE!!!
-It's a rather long name, but they have no trouble chanting it in unison.
-But that wasn't the answer this child was looking for. The child slowly but emphatically shakes her head before shouting.
-**Ishmael:** WRONG!
-**Ishmael:** That Whale is a culmination of our goals, our tenacity! It is our purpose!
-**Marynarze:** AYE!!!
-**Ishmael:** Its terrible limbs will constrict around us, strangle us!
-**Ishmael:** Its nightmarish suction cups will attempt to latch onto our ship! Onto the flesh of our dearest crew!
-**Marynarze:** …….
-There is no reply. But this silence is not one of fear.
-Instead, they...
-... smile.
-They all wear a giddy, toothy grin as though a long-awaited present had arrived at their doorsteps.
-**Ishmael:** I like the looks on your mugs!
-**Ishmael:** Just as I expected. The crew of the Pequod has no fear for such insignificant things.
-**Ishmael:** Concern yourself with naught but following your Captain's compass! Captain Ishmael's compass!
-**Ishmael:** At the end of that path lies all of our victories! The purpose of this voyage!
-**Marynarze:** AYE, CAPTAIN!!!
-**Pierwszy oficer:** Captain, I see a storm ahead! Thunder and lightning strike at the wild sea!
-Another child barges out of the cabins.
-There is a look of urgency in his eyes, yes; but there is no fear. In fact, he wears a slight smile.
-**Ishmael:** The time is upon us!
-Blinding strikes of lightning and heavy rainstorm rage over the Pequod and its crew.
-Yet no one moves. No one hides. Not even their eyebrows twitch.
-**Ishmael:** First mate!
-**Pierwszy oficer:** I await your orders, Captain.
-**Ishmael:** Leave the wheel to the second mate! Give the order to stay on course toward the Crimson Whale!
-**Ishmael:** As soon as the second mate has the wheel, grab your harpoon and join me by my side!
-**Pierwszy oficer:** I shall relay it posthaste!
-**Ishmael:** Harpooneer!
-**Ishmael:** Wait for an opening at the stern of the ship, then make your strike count! Skewer the beast with all your might!
-**Harpunnik:** AYE!!!
-As the crew exchanges rousing speeches with one another, something crimson begins emerging from the depths of the Lake. It begins to approach the water's surface.
-**Donośny marynarz** (*Pequod*): There's the bastard! The Whale's tail opens!
-**Ishmael:** Welcome to my ship...
-The child calmly watches as the Whale's gargantuan body breaks through the Lake's surface.
-**Ishmael:** SAY MY NAME!
-**Marynarze:** ISHMAEL, CAPTAIN OF THE PEQUOD!
-**Ishmael:** INDEED!
-The child twirls her massive harpoon before aiming it straight toward the Whale's tail.
-**Ishmael:** Crimson Whale, you shall know and call my name as well.
-**Ishmael:** You shall call me... Ishmael.
-The gaslight inside her harpoon burned brighter and hotter as though it was responding to the crew's passion.
-**Ishmael:** Let the flames of my harpoon be your guiding light!
-**Ishmael:** And everything shall come to be! My purpose awaits! Your purpose awaits!
-**Marynarze:** AYE!!!
-There is burning fervor in the eyes of the crew. But their gaze is fixed onward, clear and focused.
-The child takes a sweeping look at her crew and their conviction...
-**Ishmael:** ALL HANDS!
-... before leaping head-on against the advancing Whale.
-**Ishmael:** CHARGE!
+**Ishmael** (*Kapitan Pequoda*): Załoga!
+Ishmael z hukiem wbiła w pokład ogromny harpun i krzyknęła donośnie.
+Na jeziorze, gdzie fale kołysały się gwałtownie, na statku, który chybotał się niebezpiecznie.
+**Ishmael:** Wasza kapitan chce słyszeć wasze głosy, psy! Załoga!
+**Harpunnik:** Tak jest!!!
+Pierwszy wrzasnął ten z marynarzy, którego całe ciało pokrywały potężne tatuaże.
+**Ishmael:** A reszta to gęby nie ma? Załoga!!!
+**Marynarze** (*Pequod*): Tak jest!!!
+Gdy Ishmael ryknęła na całe gardło, cała załoga jak jeden mąż odkrzyknęła głośno.
+**Ishmael:** Każdy, kto tu stoi, wie, dokąd płynie ten statek.
+**Ishmael:** Tak! Płyniemy prosto na fale!
+Żaden z marynarzy nie szemrze ani nie traci głowy.
+Patrzyli w górę na Ishmael z determinacją w oczach, jakby usłyszeli rzecz najoczywistszą pod słońcem, a zarazem wzięli na serce wielkie postanowienie.
+**Ishmael:** Co przyniosą te fale? To też jest oczywiste.
+**Ishmael:** Właśnie tak!
+**Ishmael:** Dziś w nocy upolujemy wieloryba!
+**Ishmael:** Co to za wieloryb?!
+**Marynarze:** Szkarłatny Wieloryb, co wszystko wysusza!!!
+Wszyscy razem, jakby to przećwiczyli, wyrzucają z siebie tę długą nazwę.
+Ale Ishmael chyba nie była zadowolona, bo powoli… ale wyraźnie pokręciła głową i krzyczy.
+**Ishmael:** Nie!
+**Ishmael:** Ten wieloryb! To cały nasz cel! Nasza obsesja! Nasza racja bytu!
+**Marynarze:** Tak jest!!!
+**Ishmael:** Oplecie nas swymi olbrzymimi ramionami!
+**Ishmael:** Koszmarne przyssawki z całych sił będą próbowały przywrzeć do tego statku i do jego załogi!
+**Marynarze:** …
+Nikt nie odpowiada, ale nikt też nie wygląda na wystraszonego.
+Przeciwnie…
+śmieją się.
+Szczerzą zęby i śmieją się, jakby przyszedł wreszcie prezent, na który wszyscy czekali.
+**Ishmael:** Dobre miny!
+**Ishmael:** Tak jest, załoga naszego Pequoda nie boi się takich rzeczy.
+**Ishmael:** Wy macie tylko jedno: iść za kompasem waszej kapitan, Ishmael!
+**Ishmael:** Tam czeka sukces nas wszystkich! Tam jest cel, dla którego weszliśmy na ten pokład!
+**Marynarze:** Tak jest!!!
+**Pierwszy oficer:** Pani kapitan! Nadciąga grzmot i sztorm!
+Wtedy z kajuty wypadł pospiesznie kolejny marynarz.
+Twarz miał wprawdzie naglącą, ale i on się nie bał. Przeciwnie, zdawało się, że lekko się uśmiecha.
+**Ishmael:** Pora nadeszła!
+Na wszystkich spadają oślepiające błyski i ulewa, która nadciągnęła nie wiadomo skąd.
+Ale nikt nie próbuje się przed nią chować, nikomu nawet brew nie drgnie.
+**Ishmael:** Pierwszy oficer!
+**Pierwszy oficer:** Słucham.
+**Ishmael:** Ster przekazać drugiemu oficerowi! Cel bez zmian: ten szkarłatny wieloryb!
+**Ishmael:** Jak tylko przekażesz ster, bierz harpun i do mnie!
+**Pierwszy oficer:** Przekażę!
+**Ishmael:** Harpunnik!
+**Ishmael:** Na rufie czekaj na rozstrzygający moment! Ze wszystkich sił!
+**Harpunnik:** Tak jest!!!
+Padały gorące słowa, aż w końcu w jeziorze zaczęło falować coś szkarłatnego.
+**Marynarz o tubalnym głosie** (*Pequod*): To on! Wieloryb w końcu rozkłada ogon!
+**Ishmael:** Miło cię widzieć…
+Patrząc na ogromne cielsko, które wyłania się z jeziora, Ishmael mruczy nisko.
+**Ishmael:** Kim jestem?!
+**Marynarze:** Kapitan Pequoda, Ishmael!
+**Ishmael:** Tak jest!
+Ishmael zakręciła z rozmachem ogromnym harpunem i wycelowała jego ostrze w ogon.
+**Ishmael:** Szkarłatny wielorybie, i ty wymów moje imię.
+**Ishmael:** Mów mi… Ishmael.
+Lampa gazowa w harpunie zapłonęła jasno i olśniewająco, jakby odpowiadała na ten zapał.
+**Ishmael:** Naprzód! Za płomieniem tego harpuna!
+**Ishmael:** A wtedy sięgniecie! Mojego celu! Waszego celu!
+**Marynarze:** Tak jest!!!
+Wszyscy mają w oczach zawziętość, ale nie opętanie: to spojrzenie ludzi, którzy prą naprzód.
+Ishmael omiotła wzrokiem te spojrzenia…
+**Ishmael:** Wszyscy!
+odbiła się od pokładu i skoczyła na wieloryba.
+**Ishmael:** Do ataku!
 
 ## Butler Rodu Edgarów: historia Ishmael
 
-The Edgar Manor, wreathed in the ambient sunlight, is full of sounds of brooms and Butler boots moving about its premises.
-Butlers of the Edgar Family are busy with their last-minute deep cleaning of the manor before the wolven hunt.
-Brooms brushing against the floor. Dishes clattering against one another. Loud, bustling footsteps.
-The child is quietly and impassively dusting the window frames amidst that clamor.
-**Ishmael** (*Ród Edgarów*): Come on, let's try not to neglect these out-of-the-way corners.
-The child would normally have quietly taken care of it herself without telling anyone, but...
-... now that they're all busily preparing for the hunt, she decided to give them a warning to avoid drawing the ire of her Master or the Chief Butler.
-It may have sounded a tad nosy, but... it was her own way of caring for the other Butlers.
-**Ishmael:** Even a pinch of dust particles could be dangerous for our Master, you know.
-**Kolega Butler** (*Ród Edgarów*): S-sorry. I'll be more careful from now on.
-**Ishmael:** C'mon. The hunt's coming up, so let's keep ourselves in tip-top shape, alright?
-Of course, she wasn't just worried for her fellow Butlers.
-It was clear from the way she spoke that she cared terribly for her Master.
-Perhaps that was an obvious outcome.
-The child used to be a Fixer drifting through the Backstreets. And she wandered for a long, long time, unable to find her purpose in life.
-The Edgar Family took her in, gave her a roof over her head, and gave her a definite purpose to live for.
-Perhaps that is why...
-... the child does not tell the Chief Butler whenever the other child—her Master—indulges in alcoholic drinks.
-That is why the child does not even dare open the window when her Master is home—for fear of letting chill winds into the manor.
-Her devotion to her Master almost appears like a blind obsession.
-**Kolega Butler:** Do you think Master would've been... less ill, had he not been hunting for the wolf?
-**Ishmael:** I doubt it. Master had already lost his arm and Miss Isabella even before the hunt started.
-**Kolega Butler:** Yeah, but...
-**Ishmael:** Besides, it doesn't matter whether our Master gives up his hunt or not. Because that wolf won't.
-**Ishmael:** ... He won't stop until he's taken everything that our Master has.
-**Ishmael:** ... Oh, speaking of which, didn't that wolf love... uh, um...
-**Kolega Butler:** Huh? Love? What are you talking about?
-**Ishmael:** ... Uh, what was it again...? Haah, it's nothing. Sorry, I have no idea where that came from.
-There was a large hole where that child once stood. The child who was likely the cause of all this misery.
-This child grew puzzled as she suddenly felt the fog of memory from this casual conversation.
-But she ignored this odd sense of deja-vu.
-It would be much more reasonable for her to focus on the hunt rather than to get hung up on such details.
-**Ishmael:** Is it already time...?
-The sun hangs over the horizon.
-The terrible wailings of those pulled from the other side begin to echo from nearby.
-The great rumbling begins to intensify within the halls of the manor.
-Past the window were the forces of the dead, wreathed under the orange light of the eventide, swarming up toward the manor.
-**Gregor** (*Ród Edgarów*): Even as I remain awake does that endless nightmare seek to claim me...
-**Ryōshū** (*Chief Butler*): They're nothing but weaklings. An advance party... I see. The wolf caught wind of our hunt, I suppose.
-The other child—her Master—draws his sabre and readies himself. But the child shakes her head.
-**Ishmael:** Master. Lady Ryōshū. Leave them to me.
-**Ryōshū:** D.B.S. Me and this fool of a Master can take them out in the blink of an eye.
-The child waits until the warm light of the eventide, the color of her hair, reflects off the floorboards of the manor's hallway. She looks into the eyes of the Chief Butler and her Master.
-**Ishmael:** The two of you have a wolf to hunt.
-**Ishmael:** Don't let the dead waste your energy.
-**Gregor:** …….
-Perhaps the two believed that this child's words had merit.
-Her Master lowers his sabre. The Chief Butler grumbles for a moment before sheathing her knives and crossing her arms.
-Only then does the child pull an oddly engraved broom and a sharp knife from the dimensional attache case issued to Butlers.
-**Ishmael:** ... Hunting cutlery's at the ready.
-**Ryōshū:** ... Tsk. Don't get yourself killed like an idiot.
-The child lives up to her confidence.
-The well-sharpened knife cuts through the army of the dead like butter...
-... and the generations-old broom of the Edgar Family Butlers keeps her enemies at bay.
-She routed the forces of the dead with every knife throw and broom swing, handily knocking them down like she was dusting a particularly stubborn corner.
-The advance force that assailed the manor is already looking rather thin; the intense light of the sunset shines through the windows still.
-Doesn't seem like housekeeping will cause them to run late to the hunt.
+Rezydencja Edgarów, w którą łagodnie zagląda słońce, aż huczy od szurania mioteł i kroków uwijających się Butlerów.
+Butlerzy Rodu Edgarów ostatni raz przed polowaniem na wilka przeglądają i sprzątają rezydencję.
+Szuranie mioteł, brzęk zastawy, krzątanina kroków.
+Pośród tego zgiełku Ishmael z obojętną miną po cichu strzepuje kurz z ramy okiennej.
+**Ishmael** (*Ród Edgarów*): Takie miejsca, gdzie nikt nie zagląda, też trzeba porządnie sprzątać.
+Zwykle nikomu nic by nie powiedziała, tylko sama po cichu by to uprzątnęła, ale…
+teraz, gdy trwały przygotowania do polowania, ostrzegła kolegę, żeby nie zaleźć za skórę panu i Chief Butler, którzy zrobili się wyjątkowo drażliwi.
+Mogło to zabrzmieć jak zrzędliwa uwaga, ale na swój sposób troszczyła się w ten sposób o innych Butlerów.
+**Ishmael:** Dla pana nawet drobinka kurzu może się okazać zabójcza.
+**Kolega Butler** (*Ród Edgarów*): P-przepraszam, będę uważać.
+**Ishmael:** Polowanie tuż-tuż, więc bądźmy ostrożniejsi.
+Oczywiście Ishmael troszczy się nie tylko o kolegów Butlerów.
+W każdym jej słowie aż kipi zmartwienie o pana.
+Może to nic dziwnego.
+Kiedyś była Fikserką błąkającą się po Zaułkach. Długo tułała się bez celu w życiu.
+To Ród Edgarów dał jej jasny cel i dach nad głową.
+Może właśnie dlatego…
+Ishmael nie donosi Chief Butler, kiedy ten chorowity, godny litości panicz… nie, jej pan… sięga po alkohol.
+A gdy pan jest w domu, nie otworzy lekkomyślnie ani jednego okna, żeby do rezydencji nie wkradł się nawet podmuch zimnego wiatru.
+Jest mu oddana niemal ślepo.
+**Kolega Butler:** Myślisz, że gdyby pan nie zaczął polować na wilka… byłby zdrowszy niż teraz?
+**Ishmael:** Gdzie tam. Pan stracił rękę i panienkę Isabellę, jeszcze zanim to się zaczęło.
+**Kolega Butler:** No niby tak, ale…
+**Ishmael:** Poza tym… czy ten wilk by się zatrzymał, gdyby pan się poddał?
+**Ishmael:** …Nie spocznie, dopóki nie odbierze panu wszystkiego. Na pewno.
+**Ishmael:** …Ach, skoro o tym mowa, ten wilk… tę, którą kochał… hm…
+**Kolega Butler:** Co? Kochał? O czym ty mówisz?
+**Ishmael:** …Co to było… Ha, nic takiego. Sama nie wiem, czemu mi się to wyrwało…
+Tam, gdzie zniknęła ta, która zapewne była przyczyną wszystkich tragedii, została wielka dziura.
+Ta drobna rozmowa sprawiła, że Ishmael zdziwiła się własnym wspomnieniom, jakby zasnutym mgłą.
+Mimo to odegnała dziwne wrażenie, że już kiedyś to przeżyła.
+Rozsądniej było myśleć o zbliżającym się polowaniu, niż roztrząsać takie rzeczy.
+**Ishmael:** Już tak późno…
+Gdy słońce z wolna chyliło się ku zachodowi,
+niedaleko rozległo się rozpaczliwe zawodzenie tych, których wyciągnięto z zaświatów.
+Ogromny łoskot, jakby tupało w nim mnóstwo stóp, wypełnił rezydencję.
+Za oknem armia umarłych, zabarwiona barwami zmierzchu, nadciągała ku rezydencji niczym nawałnica.
+**Gregor** (*Ród Edgarów*): Choć nie śpię, ten koszmar bez końca do mnie wraca…
+**Ryōshū** (*Chief Butler*): To dopiero płotki. Zwęszyły polowanie tuż przed czasem. Upiorny węch.
+Kiedy jej pan uniósł szablę i przyjął postawę, Ishmael ostrożnie pokręciła głową.
+**Ishmael:** Panie, pani Ryōshū, proszę to zostawić mnie.
+**Ryōshū:** G.B.S. Jak ja i ten nasz jaśniepanek się weźmiemy, pójdzie szybko.
+Kiedy korytarz rezydencji, skąpany w blasku zachodu, nabrał barwy jej włosów, Ishmael spojrzała im obojgu prosto w oczy.
+**Ishmael:** Państwo muszą zapolować na wilka.
+**Ishmael:** Szkoda sił na takich umarlaków.
+**Gregor:** …
+Może uznali, że ma rację?
+Na te słowa jej pan opuścił szablę, a Chief Butler, która zdążyła już wyjąć nóż, burknęła coś i z założonymi rękami przyglądała się z boku.
+Dopiero wtedy Ishmael wyjęła z teczki wymiarowej, którą wydawano Butlerom, miotłę z wygrawerowanym dziwnym wzorem i ostro wyostrzony nóż.
+**Ishmael:** …Hunting Cutlery w gotowości.
+**Ryōshū:** …Tsk. Tylko nie daj się głupio zabić.
+Ishmael wystąpiła pewna siebie i nie bez powodu.
+Ostry nóż, chyba ostrzony codziennie bez wyjątku, przebijał skórę żołnierzy tej armii,
+a przekazywana z pokolenia na pokolenie miotła Butlerów Edgarów zgrabnymi ruchami zmiatała nadciągające szeregi.
+Z każdym rzuconym nożem, z każdym zamachem miotłą armia umarłych sypała się jak kurz z ramy okiennej.
+Z armii, która przyszła pod rezydencję, zostało już niewielu, a przez okna wciąż padał pod światło blask zachodzącego słońca.
+Zdaje się, że przez sprzątanie Ishmael polowanie na wilka się nie opóźni.
 
 ## P10810 — Zachodnia Sekcja 3 Stowarzyszenia Zwei
 
-**Fikser na mównicy** (*Dyrektor Sekcji 3 Zwei Zachód*): ... This contract lasts three days. Any non-Nest residents during this period will not be a priority protection target.
-**Ishmael** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): Three-day contract... priority protection targets... Nest residents...
-Dozens of people are lined up in rows and columns in an empty lot. The hot sun blazes over their shoulders.
-The child quietly whispers, repeating the information listed in the briefing by the Association. Her eyes are full of fervor.
-After spending several years living under the punitive and ambiguous laws of the Great Lake, this behavior naturally became something of a habit to her.
-She repeated and memorized whatever information was given to her like it was her duty to do so.
-**Fikser na mównicy:** X Corp. has requested the help of the adjacent M Corp.'s Order of the Lunar Visage, but they will not be a part of this contract; they are currently absent on an expedition.
-**Fikser na mównicy:** Even so, the alloy excavation site we are responsible for is comparable to the size of this village in District 24. Therefore, it can be said that the difficulty of this mission isn't too—
-**Ishmael:** No assistance from a Wing... If it's in an alloy excavation site, then it's gotta be pretty risky... and the size of the area we're responsible for is... huh?
-She is always like this whenever they are about to depart on a new contract.
-Most other fixers are yawning or zoning out, staring at the clouds go by, but she is fully focused on the briefing.
-Then...
-**Fikser na mównicy:** You are recognized, Knight Ishmael of Section 3.
-... she'd ask a question whenever she grew curious about something, just like she's doing now.
-**Ishmael:** Isn't the protection of that excavation site currently managed by District 24 Advanced Excavation Fellowship and X Corp. Alloy Guardians? I know it's near the border, but it's still within a Nest, isn't it?
-**Fikser na mównicy:** X Corp. sent us a notice of cooperation request. They will be absent from the site for about three days, apparently.
-**Fikser na mównicy:** That is why the Zwei were contracted to protect that designated area, normally under their jurisdiction, within District 24. Does that answer your question, or do you have any further questions?
-**Ishmael:** No, that does answer my question.
-The child shook her head before standing with her hands behind her back. She tried to focus on the briefing again.
-... If it weren't for the annoying chatter coming from behind her row, that is.
-**Niezadowolony kolega** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): More territory protection contracts? It's starting to get old.
-**Marudny kolega** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): Should've applied for the Order of the Land's End. At least the expeditions into the Ruins would've kept things interesting.
-**Niezadowolony kolega:** M Corp.'s right next door anyway. This whole endeavor is pointless...
-**Ishmael:** Ahem.
-The child coughed lightly then whipped around in hopes of putting a stop to that incessant chatter once and for all.
-Of course, the child's every word was dripping with barely-suppressed annoyance.
-**Ishmael:** Can you zip it and pay attention to the briefing, please?
-**Niezadowolony kolega:** We're paying attention.
-**Ishmael:** Oh yeah? Are you though?
-**Ishmael:** Four minutes ago, the director already answered your complaints by explaining that M Corp.'s Order of the Lunar Visage doesn't have the time or resources to help us out because they're busy with an expedition.
-**Marudny kolega:** Eh, he's probably just saying that to keep us on our toes. Remember our last contract when they said that there wouldn't be any reinforcements... and there were?
-**Ishmael:** You know what they call X Corp.'s excavation sites, right? Hellholes. Literal hellholes. We *do* have to stay on our toes, because who knows what kind of monster might come crawling out of that dungeon? Seriously, it's—
-The child curled her fists and let out a frustrated sigh.
-**Ishmael:** Haah... nevermind. You do you, I guess. Keep going like that and you'll eventually find yourselves up shit creek without a paddle.
-**Marudny kolega:** F-fine. Why don't you quit staring at us and pay attention to the podium?
-Perhaps her threats worked. The child was allowed to focus fully on the director's briefing...
-... but it wasn't long before the chatter resumed.
-The child had given up on lecturing them, however.
-It was better to tune them out and focus on the briefing, rather than trying to get them to shut up.
-And the wisdom of her choice became apparent not long after the briefing.
-**Przerażony obywatel** (*Dystrykt 24*): H-help! Monsters, from the tunnels...!
-A terrified civilian is shuddering, cornered at a dead end of a tunnel.
-Next to the civilian are two dead bodies in armors, sprawled unceremoniously on the floor.
-It was clear what happened here.
-**Przerażony obywatel:** Nngh... I knew that things were too good to be true when I excavated a superalloy microwave from this tunnel...
-The various types of the excavation site's monsters and their environs had been explained in detail during the briefing, but these two Fixers, who neglected to pay attention, did not know what to do in case of an emergency and met their demise.
-This was the consequence of even the briefest moment of laxity in the City.
-One of the monsters picked up a spiked bat it found in the excavation site and charged the miner...
-**Przerażony obywatel:** Gah...!
-The civilian closed his eyes, realizing that this was to be his final few seconds on earth.
-**Ishmael:** I knew it. Glad I got to you in time.
-But a greatsword that appeared from outside his line of sight stopped the spiked bat dead in its striking arc.
-Instead of the crushing sensation of the spiked bat to his face, however, the civilian heard the sound of metal striking against metal. He carefully opened his eyes.
-**Przerażony obywatel:** Y...you're... a Fixer...? But I was told that this excavation zone was assigned only two of you guys...?
-**Ishmael:** I was doing some extra patrols in this area. Had a bad feeling that something might've gone wrong.
-**Przerażony obywatel:** P-please be careful! They already killed two of your colleagues... If they kill you too, I'm really done for!
-**Przerażony obywatel:** Gah, what can one Fixer do what two of 'em couldn't...?!
-**Ishmael:** Yeah, I can see that. Wish I could tell them 'I told you so' right about now.
-Despite the civilian's worry, the child had no problem repelling the monsters' attacks from all directions.
-At first, the monsters attacked her with abandon, emboldened by her passive, defensive stance...
-**Potwór z Tuneli** (*???*): Keeh...!?
-... But they all soon found themselves rolling on the ground, gripping their arms, and howling in pain.
-The recoil from striking her greatsword was actually hurting them.
-**Ishmael:** Now sit tight behind me until the reinforcements get here.
-**Przerażony obywatel:** H-how long can you hold out for?
-**Ishmael:** Well, let's see...
-**Ishmael:** Three days should be a piece of cake.
-The serenity of her dry statement heavily contrasted with the peril that surrounded her.
-The child stood her ground the entire time she waited for the reinforcements to come.
-When the Zwei Fixers arrived few hours later, they found...
-... the civilian, completely untouched and surrounded by bodies of unconscious monsters holding their broken weapons.
-**Ishmael:** ... Hey, you're here.
-And the child, who was polishing her greatsword to get the dirt off its blade.
+**Fikser na podium** (*Dyrektor Zachodniej Sekcji 3 Zwei*): …Zlecenie potrwa trzy dni. Osoby, które w tym czasie nie zamieszkają w Gnieździe, nie zostaną objęte obowiązkową ochroną.
+**Ishmael** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): Okres ochrony: trzy dni… Objęci ochroną: mieszkańcy Gniazda…
+Pusty plac w palącym słońcu, na którym zebrało się kilkadziesiąt osób.
+Ishmael z zapałem w oczach powtarza cicho pod nosem komunikaty Stowarzyszenia.
+Po latach życia według reguł Wielkiego Jeziora to nawyk, którego nie potrafi się pozbyć.
+Zdania powtarzane jak przez maszynę wkuwa na pamięć z całych sił, jakby to był jej obowiązek.
+**Fikser na podium:** X Corp. zwróciło się o wsparcie także do sąsiedniego Zakonu Księżycowego Oblicza z M Corp., ale z powodu wyprawy nie weźmie on udziału w zleceniu.
+**Fikser na podium:** Mimo to obszar wydobycia stopów, który mamy chronić, jest mniej więcej wielkości wioski w Dystrykcie 24, w której się teraz znajdujemy. Zlecenie nie jest więc ponad siły…
+**Ishmael:** Brak wsparcia ze strony Skrzydła… Skoro to obszar wydobycia stopów, ryzyko jest wysokie… Strefa ochrony… Hm?
+W dniu, w którym przychodzi nowe zlecenie, Ishmael zawsze tak wygląda.
+Większość Fikserów ziewa albo bezmyślnie gapi się w niebo, a ona skupia się na odprawie.
+Aż w końcu…
+**Fikser na podium:** Proszę zadać pytanie, rycerko Ishmael z Sekcji 3.
+…gdy, tak jak teraz, coś budzi jej wątpliwości, podnosi rękę i pyta.
+**Ishmael:** Czy wskazanego obszaru nie nadzorują Wyższa Kompania Wydobywcza Dystryktu 24 i Gwardia Stopowa X Corp.? Leży trochę na skraju, ale to przecież wciąż wnętrze Gniazda.
+**Fikser na podium:** Od X Corp. przyszło oficjalne pismo z prośbą o współpracę. Podobno na trzy dni opuszczą posterunki.
+**Fikser na podium:** Zwei zawarło umowę na ochronę wyznaczonego obszaru w Dystrykcie 24, którym dotąd zarządzali. Są jeszcze pytania?
+**Ishmael:** Nie. Odpowiedź wystarczy.
+Ishmael pokręciła głową, znów założyła ręce za plecy i spróbowała skupić się na odprawie.
+Wytrwałaby tak dłuższą chwilę, gdyby nie głośne pogaduszki dobiegające zza pleców.
+**Niezadowolony kolega** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): Znowu zlecenie ochrony terenu? Mam już tego po dziurki w nosie.
+**Marudny kolega** (*Zachodnia Sekcja 3 Stowarzyszenia Zwei*): Trzeba było się zapisać choćby do Zakonu Krańca Ziemi. Oni przynajmniej badają ruiny pod Miastem, nudno by nie było.
+**Niezadowolony kolega:** I tak M Corp. jest tuż obok, więc raczej nic się nie stanie…
+**Ishmael:** Khm.
+Żeby przerwać pogaduszki, którym nie było końca, Ishmael cicho odchrząknęła i gwałtownie odwróciła głowę.
+Nic dziwnego, że w jej głosie, w którym tłumiła irytację, zabrzmiała ostra nuta.
+**Ishmael:** Może byście się uciszyli i porządnie wysłuchali komunikatów?
+**Niezadowolony kolega:** Słuchamy porządnie.
+**Ishmael:** I ktoś, kto porządnie słuchał, mówi takie rzeczy?
+**Ishmael:** Dyrektor powiedział cztery minuty temu, że Zakon Księżycowego Oblicza z M Corp. jest teraz zajęty wyprawą i nie ma czasu się tym zajmować.
+**Marudny kolega:** E tam… pewnie tylko straszy. No co, ostatnio też mówili, że wsparcia nie będzie, a było.
+**Ishmael:** Przecież wszyscy wiedzą, że na obszary wydobycia X Corp. mówi się “diabelskie nory”… Wiecie w ogóle, co może wyleźć z takiego lochu? To nie straszenie, tam naprawdę może być niebezpiecznie…!
+Ishmael zacisnęła mocno pięści i westchnęła, jakby dawała upust frustracji.
+**Ishmael:** Haa… Nieważne. Myślcie, co chcecie. Wszyscy oprzytomnieją dopiero wtedy, gdy raz stanie się coś poważnego.
+**Marudny kolega:** D-dobra, rozumiem. Ty też przestań się gapić i patrz przed siebie.
+Może groźba podziałała, bo przez kilka minut Ishmael mogła się w pełni skupić na wskazówkach dyrektora…
+…ale niedługo potem gwar pogaduszek znów zaczął się powoli sączyć.
+Tyle że Ishmael już ich nie ucisza.
+Uznała, że lepiej ich zignorować i zapamiętać treść odprawy, niż próbować uciszyć tych dwóch Fikserów.
+Owoce tej decyzji ukazały się wkrótce.
+**Przerażony cywil** (*Dystrykt 24*): R-ratunku! Z nory wyszły potwory…!
+Ślepy koniec jaskini. Drżący ze strachu cywil.
+Obok niego leżą porzucone dwa trupy w zbrojach.
+Nawet bez niczyich wyjaśnień sytuacja jest oczywista.
+**Przerażony cywil:** Ugh… Wiedziałem, że coś jest nie tak, kiedy dziś szczęśliwie wykopałem kuchenkę mikrofalową z nadstopu…
+O różnych potworach zamieszkujących obszar wydobycia i o ich siedliskach wszystkich poinformowano na apelu… Ale tych dwóch Fikserów, którzy gadali i co chwilę przegapiali ważne fragmenty, nie zdołało ocalić życia.
+Zapewne skutek chwili rozprężenia i nieuwagi w Mieście.
+Jeden z potworów, które się pojawiły, z kijem nabijanym gwoździami, zdobytym na obszarze wydobycia, rzucił się na górnika…
+**Przerażony cywil:** Hyk…
+Cywil, czując nadciągającą śmierć, na świst zamachu kija mocno zacisnął powieki.
+**Ishmael:** Tak myślałam. Dobrze, że zdążyłam.
+Kij zatrzymał wielki miecz Ishmael, która pojawiła się znienacka.
+Na zgrzyt żelaza o żelazo cywil, zaskoczony, spojrzał przed siebie.
+**Przerażony cywil:** Pani… Fikserka? Przecież mówili, że do tego wyrobiska przydzielono tylko dwie osoby…
+**Ishmael:** …Miałam złe przeczucie, więc zrobiłam jeszcze jeden obchód tej okolicy.
+**Przerażony cywil:** P-proszę uważać. Już dwóch zginęło, a jak i pani coś się stanie, to ja naprawdę po mnie!
+**Przerażony cywil:** Dwóch już padło, mówię!
+**Ishmael:** No. Na to wygląda. A mówiłam, żeby na apelu nie gadać, tylko się skupić.
+Wbrew obawom cywila Ishmael odbija jeden po drugim ataki potworów, które wyskakują ze wszystkich stron.
+Potwory, które z początku lekceważyły ją, bo tylko się broniła, i z pewnością siebie wymachiwały bronią…
+**Potwór z jaskini** (*???*): Kiieek…?!
+…wkrótce jeden po drugim chwytały się za ręce i wrzeszczały.
+Od odrzutu przy zderzeniu broni większe obrażenia odnosiły raczej atakujące potwory.
+**Ishmael:** Proszę trzymać się tuż za mną, dopóki nie przyjdą posiłki.
+**Przerażony cywil:** A d-długo pani wytrzyma?
+**Ishmael:** Jak tak dalej pójdzie, to…
+**Ishmael:** wytrzymam chyba wszystkie trzy dni.
+Głos spokojny aż do suchości, całkiem nie na miarę zażartej sytuacji.
+Dopóki nie nadeszło wsparcie Zwei, Ishmael nie cofnęła się ani o krok.
+Kilka godzin później Fikserzy Zwei, którzy przybiegli z pomocą, zastali…
+zemdlone potwory z połamaną bronią i cywila bez jednego zadrapania.
+**Ishmael:** …O, już jesteście?
+A także Ishmael, która pilnie wycierała szmatką rysy na swoim wielkim mieczu.
 
 ## P10811 — Wicedowódca Klanu Kurokumo
 
 **Podwładny** (*Klan Kurokumo*): Captain, about the— uh...
-**Ishmael** (*Wicedowódca Klanu Kurokumo*): …….
+**Ishmael** (*Wicedowódca Klanu Kurokumo*): …
 **Podwładny:** My deepest apologies. I did not realize that you were cleaning the Kokuuntō...
 **Ishmael:** Don't worry about it. You must have something important to report.
 **Ishmael:** ... If you don't, then I suppose I might delay cleaning my blade until later.
@@ -645,7 +645,7 @@ What...? How long has this guy been sitting here?
 **Ishmael:** You hid...?
 **???:** Well, I only stopped by to see how Gold-tier games are played nowadays... I see very little has changed.
 **???:** So, you're the Representative of Jeong's Office, yes?
-**Ishmael:** …….
+**Ishmael:** …
 **???:** You still have more techniques to learn to recognize, but... you've got good intuition.
 **???:** But what really stood out to me is how you managed to clean up the mess afterward.
 **???:** Very intriguing.
@@ -721,7 +721,7 @@ It was just as the Big Brother said. The child was, indeed, part of The Middle, 
 She was wearing the Chains of Loyalty, but was not granted the Vengeance Tattoos the Brothers and Sisters shared—which meant she had no choice but to use The Middle *Styled* Augmentation Tattoos.
 On top of that, she never received a title. She was Sister to no one in The Middle.
 In any serious discussion of the child's affiliation, it would be more accurate to say she belonged to the House of Spiders rather than The Middle.
-**Starszy Brat:** …….
+**Starszy Brat:** …
 Still, the Big Brother needed to ensure the survival of his younger Siblings and carry out the Vengeance.
 And for that purpose, there were clear benefits to having someone of her strength join the fight.
 The Middle's Big Brother decided to make an exception just for today.
@@ -911,9 +911,9 @@ I've probably found enough eyeballs here to afford that coat without a discount.
 | 10802 | Zespół Reniferów 4. Stada R Corp.: historia Ishmael | PL |
 | 10803 | Południowa Sekcja 5 Stowarzyszenia Shi: historia Ishmael | PL |
 | 10804 | Zastępca kierownika LCCB: historia Ishmael | PL |
-| 10805 | Lobotomy E.G.O::Chlupot: historia Ishmael | PL |
+| 10805 | Lobotomy E.G.O:: Chlupot: historia Ishmael | PL |
 | 10806 | Południowa Sekcja 4 Stowarzyszenia Liu: historia Ishmael | PL |
-| 10807 | Fikserka Stoczni Trzonowiec: historia Ishmael | PL |
+| 10807 | Fikser Stoczni Trzonowiec: historia Ishmael | PL |
 | 10808 | Kapitan Pequoda: historia Ishmael | PL |
 | 10809 | Butler Rodu Edgarów: historia Ishmael | PL |
 | 10810 | P10810 | PL |

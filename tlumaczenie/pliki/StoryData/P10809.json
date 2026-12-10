@@ -1,0 +1,289 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Rezydencja Edgarów, w którą łagodnie zagląda słońce, aż huczy od szurania mioteł i kroków uwijających się Butlerów.",
+      "kr_sha256": "69f17bb88645d2d77f78e474d0a0a401f97706845befeea88f2e4da944722a6c",
+      "en_sha256": "8f55c29071ce8e8e8013e336557bf2c442d4b6af2c5fee09e74c9d6d6ebe01ff"
+    },
+    "dataList[id=10].content": {
+      "pl": "Polowanie tuż-tuż, więc bądźmy ostrożniejsi.",
+      "kr_sha256": "aacfde25bb6b20354700abb5543b253512e1650930a9ee368c85c9060cff5949",
+      "en_sha256": "dc959bbe51667b7d3e97754d1ec04e8c57f6bed18d9d49e9c7661784106b6763"
+    },
+    "dataList[id=11].content": {
+      "pl": "Oczywiście Ishmael troszczy się nie tylko o kolegów Butlerów.",
+      "kr_sha256": "49a16741bb18ca9ea3abe4adc085ddc22635fc07054a688a4542035362f7335a",
+      "en_sha256": "1e8314be8179118942569d8296fb78dfe8ed07505c126e5908e64d77f3cbbb11"
+    },
+    "dataList[id=12].content": {
+      "pl": "W każdym jej słowie aż kipi zmartwienie o pana.",
+      "kr_sha256": "a8ec661a73cd8334cc3e83a8331c57c04c46056800e634d557b578ecbe32c527",
+      "en_sha256": "8f33bdbcd585f63526f16fc60dfd797e3d1ff059632b03a8a72a5753b0fe15dc"
+    },
+    "dataList[id=13].content": {
+      "pl": "Może to nic dziwnego.",
+      "kr_sha256": "8eee30e848ce7a6ebb93c9a4513af09046553a9b4169f8deb3ae4cb680047fe5",
+      "en_sha256": "00a05024f540aa08b113836a61655cfbc9a3c7affa026ef0df49ac2b2c6026e8"
+    },
+    "dataList[id=14].content": {
+      "pl": "Kiedyś była Fikserką błąkającą się po Zaułkach. Długo tułała się bez celu w życiu.",
+      "kr_sha256": "9013af613bb66bb16cc0231b889b228f456ed5921a8c08ddebd887a6e9493b5d",
+      "en_sha256": "a1a533c9442c66764ee9a1ea313124f4ca9674852d5f375124bf987dd5c2c679"
+    },
+    "dataList[id=15].content": {
+      "pl": "To Ród Edgarów dał jej jasny cel i dach nad głową.",
+      "kr_sha256": "140f09187fd912b60d820d10480e940cd7129a26d876b097050cd6a8a5524364",
+      "en_sha256": "97cadcea26df5a6c6899b56750d3035bf3442e947e23fb4b71562dd0cc5d2601"
+    },
+    "dataList[id=16].content": {
+      "pl": "Może właśnie dlatego…",
+      "kr_sha256": "4639b820e930b81c0a11959bc3e5487fa7006701da215b58f3658f36481021c8",
+      "en_sha256": "f8c5b2016c3f9776243cdfd83004cf98b2ee96a104e859254a0c24938cb5534a"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ishmael nie donosi Chief Butler, kiedy ten chorowity, godny litości panicz… nie, jej pan… sięga po alkohol.",
+      "kr_sha256": "8f49a1acf3a8bc20bd32a425458cc4d118fd40a8e88996dda983aa0444b01239",
+      "en_sha256": "3ba9c75858e2940cac4133a24041b41262b643d5edf69d40d4072ca098a8b4d0"
+    },
+    "dataList[id=18].content": {
+      "pl": "A gdy pan jest w domu, nie otworzy lekkomyślnie ani jednego okna, żeby do rezydencji nie wkradł się nawet podmuch zimnego wiatru.",
+      "kr_sha256": "76f764cc7cf9ff8a152f835ecb075c1d4f5f1c5dc745268dce3caaf10211ef9d",
+      "en_sha256": "98363d4f7ac43e0ac23cf921392e524e56094be5af1309348dce6b886380b6c7"
+    },
+    "dataList[id=19].content": {
+      "pl": "Jest mu oddana niemal ślepo.",
+      "kr_sha256": "76e49e7b6b66e3430cc718f9fcf3d5c579c557f44c7e72c2e7837cfa3a939bad",
+      "en_sha256": "27c7f9d9403466a984ad8a2e1a7c421d88016cac44fc8ff9b46cf16c33358430"
+    },
+    "dataList[id=1].content": {
+      "pl": "Butlerzy Rodu Edgarów ostatni raz przed polowaniem na wilka przeglądają i sprzątają rezydencję.",
+      "kr_sha256": "bf36ed7ec0d4847785ca1e35094a40f47921746b37bb650996d4389b1b7f79da",
+      "en_sha256": "3ad91f48ee4684d96e88a62d1f98c66ca216d4342765f908d66065efa4dae8c6"
+    },
+    "dataList[id=20].content": {
+      "pl": "Myślisz, że gdyby pan nie zaczął polować na wilka… byłby zdrowszy niż teraz?",
+      "kr_sha256": "a41895e2fc328d854424f321782169d8daee2486b916b1b81cfa1b822f1cc38d",
+      "en_sha256": "242d1f70319f0ed0d1d7c00e1ab262ad793b9d4609432d93d41697108549b2dd"
+    },
+    "dataList[id=21].content": {
+      "pl": "Gdzie tam. Pan stracił rękę i panienkę Isabellę, jeszcze zanim to się zaczęło.",
+      "kr_sha256": "36109a5207feb94059b9af241bced795e6379d75ee9a2a2a0295f9bb0a2e5cd4",
+      "en_sha256": "e56f494818324b32a1c888d1ffaa32c30aa8341a4e77f8ad5ad487ec1a233a38"
+    },
+    "dataList[id=22].content": {
+      "pl": "No niby tak, ale…",
+      "kr_sha256": "c32f9568f00b62a717d7d966f070f82c18d0fc1cf412cf35fdb0e6be7b46b0a2",
+      "en_sha256": "d0ce7f10edcca92ce0d3053d86c7676c5a69ff39b3584a920888f7d129dd3047"
+    },
+    "dataList[id=23].content": {
+      "pl": "Poza tym… czy ten wilk by się zatrzymał, gdyby pan się poddał?",
+      "kr_sha256": "dfad9db9e7b98e540c4c0d639eca5ff696efd36163ac5d0512ea05db328fcd39",
+      "en_sha256": "d42355775313d95310cc1147e6ad456d649a0f33fa603fae9f2bb2f8ac600afc"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Nie spocznie, dopóki nie odbierze panu wszystkiego. Na pewno.",
+      "kr_sha256": "bfaea97b2ca3c75066e157757714df665a91bd2c11913ceb7383d6aec1775ecd",
+      "en_sha256": "d2dce59750253a9a01ded71c76c9b3c53c6a8e4e594c59fa9abec66c98bc7de7"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Ach, skoro o tym mowa, ten wilk… tę, którą kochał… hm…",
+      "kr_sha256": "96ada425bc1d7cdf0c2a76824f4f6384bed7c88ea01edbfec13ed2559493d43c",
+      "en_sha256": "73d67aff59b82f43a233ade612bd7c3ddb09c2636722e6a854f2f8ab7fce5d88"
+    },
+    "dataList[id=26].content": {
+      "pl": "Co? Kochał? O czym ty mówisz?",
+      "kr_sha256": "8f01969e79de3d6d75efe2672c7a345e115d5674ae77b63ff7d0a3e708cdee55",
+      "en_sha256": "209e96d33c58a1356caf6b5ad03226592f30ccf250f716a0dee04d90d0d393b5"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Co to było… Ha, nic takiego. Sama nie wiem, czemu mi się to wyrwało…",
+      "kr_sha256": "916a044d3976b9f95e4346b6a35c37b120c477a93bb74f25d77b904df0a3ced0",
+      "en_sha256": "b48d33e875d12c9a852f94020bb64a2a497a7523a0323c97e9e86b0065295845"
+    },
+    "dataList[id=28].content": {
+      "pl": "Tam, gdzie zniknęła ta, która zapewne była przyczyną wszystkich tragedii, została wielka dziura.",
+      "kr_sha256": "3a425ecaee06ccb52f35605f214cbf57763a12e0999ce3bbb63fccdba500cae9",
+      "en_sha256": "d2c01690a0f6376f922e0b40fe8333e0ae37a6df2d7ed572cbfd81e6584c326c"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ta drobna rozmowa sprawiła, że Ishmael zdziwiła się własnym wspomnieniom, jakby zasnutym mgłą.",
+      "kr_sha256": "72ff6de8c5316cb0dfef25881a1e625604b787d8426fc1000fdc4cb3b669c5a7",
+      "en_sha256": "1d1b21e77b2d37ca8e6dbac7b7c7e9c4be101c35e5a9c29a8b4533774aea9a7e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Szuranie mioteł, brzęk zastawy, krzątanina kroków.",
+      "kr_sha256": "e9c7efe16c996d3fba9539a6e415e89f4a6fe3f8a009f103e3a811860aef0687",
+      "en_sha256": "5fb023e49f7c1b670bc91168e012bd160be7af5229acd36d24a51d485703b164"
+    },
+    "dataList[id=30].content": {
+      "pl": "Mimo to odegnała dziwne wrażenie, że już kiedyś to przeżyła.",
+      "kr_sha256": "7ed67670111c9614ae66c07bba9e3d1c3df841d4182036d24b3385c3c8c8ef6a",
+      "en_sha256": "062923456d514ee463084fc642282d1a5ad1b95fc663962cf46de1d7106a1fb2"
+    },
+    "dataList[id=31].content": {
+      "pl": "Rozsądniej było myśleć o zbliżającym się polowaniu, niż roztrząsać takie rzeczy.",
+      "kr_sha256": "b65436cae57b7ffaa857531a0f9fd6576ab54a5a744706b24f086218138e286a",
+      "en_sha256": "5436dd4aa1433be55c3359d26d7f23d5cca975fd17fe807f381aff731e0a23dc"
+    },
+    "dataList[id=32].content": {
+      "pl": "Już tak późno…",
+      "kr_sha256": "52d5213264192e24ae7acab8a9d340a1447a79a2e9af5d81734e026e38e37248",
+      "en_sha256": "3afe924081aff5ff832a9c0f83afd0ff92ebc5c3979a14a8dce302faf38488d7"
+    },
+    "dataList[id=33].content": {
+      "pl": "Gdy słońce z wolna chyliło się ku zachodowi,",
+      "kr_sha256": "19dfe83cad4627d2b4d42009ade1bc00cc36d0b13fa1042826ad3b84f8613f08",
+      "en_sha256": "63b91ff7d52f67a68fafa80b0dcf8c35f4fe0502c1f5f68fd071a9107193ef0a"
+    },
+    "dataList[id=34].content": {
+      "pl": "niedaleko rozległo się rozpaczliwe zawodzenie tych, których wyciągnięto z zaświatów.",
+      "kr_sha256": "8e09ab50543d571ef66217461490ec56e6243bee874eb232994e6b74573abac2",
+      "en_sha256": "39878e6aadd2cc0b95922c79021b167d8ecf4d71adae2b3af468b32719ee2e39"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ogromny łoskot, jakby tupało w nim mnóstwo stóp, wypełnił rezydencję.",
+      "kr_sha256": "51624d959455848aa6e6537b024515f4e24d6bcc6c8c87a8a359eae584eebc64",
+      "en_sha256": "cc0a0456620aac53470231e6857e83fa8c06eb6b027f452bbd06e53fd25364db"
+    },
+    "dataList[id=36].content": {
+      "pl": "Za oknem armia umarłych, zabarwiona barwami zmierzchu, nadciągała ku rezydencji niczym nawałnica.",
+      "kr_sha256": "e9d3378923eb2a456ec59635ac20625951bb053f4ed2ced2240985b7156a0fdd",
+      "en_sha256": "bbd166284390680c91653d73a6f67fbe4299f3cbf15876d5d89f4014dba40dd9"
+    },
+    "dataList[id=37].content": {
+      "pl": "Choć nie śpię, ten koszmar bez końca do mnie wraca…",
+      "kr_sha256": "f36d43cec63d5eadb705be0dfbb491c4a31e8c0dbe1f37339cfd0e43048054e1",
+      "en_sha256": "83e52f22f99655a5f17bad58384a3c9bc0000f86fed0ef4800dfa6b2fcee69c6"
+    },
+    "dataList[id=38].content": {
+      "pl": "To dopiero płotki. Zwęszyły polowanie tuż przed czasem. Upiorny węch.",
+      "kr_sha256": "a364671143e3e076bf2a32c1e5899caa64f1e2dba6d45cb5414e2ad792d66dab",
+      "en_sha256": "844b59751bb9051dcfa9eb168d4e6eb3533dc67ff4cb245e2ca575c79ff4a1b9"
+    },
+    "dataList[id=39].content": {
+      "pl": "Kiedy jej pan uniósł szablę i przyjął postawę, Ishmael ostrożnie pokręciła głową.",
+      "kr_sha256": "c4d0f0184bdf7df9c391a1c739fce157ee8d582347a8b6e1196c7c80bd55de75",
+      "en_sha256": "091d12808d2f86d9bed85780163ee914e721b3554894dc2d483d568360749bf4"
+    },
+    "dataList[id=3].content": {
+      "pl": "Pośród tego zgiełku Ishmael z obojętną miną po cichu strzepuje kurz z ramy okiennej.",
+      "kr_sha256": "1abe5e60bbdd3c24e1b1e85a07fee6fda2c8d4616e22fd3748caa1e474d38cac",
+      "en_sha256": "49448df54c14b304dc56ed362e0e0b660ca146780b88e0010c18ebc3eacf448e"
+    },
+    "dataList[id=40].content": {
+      "pl": "Panie, pani Ryōshū, proszę to zostawić mnie.",
+      "kr_sha256": "4d6bbe8c1b9eb8a9b4cd4cbfdef622c04709af883b2c949ab7568395e8f3a23a",
+      "en_sha256": "985730bc8cd05a41580ef82a5932526822c4995caf7f0965acaf0fb119e149d8"
+    },
+    "dataList[id=41].content": {
+      "pl": "G.B.S. Jak ja i ten nasz jaśniepanek się weźmiemy, pójdzie szybko.",
+      "kr_sha256": "f3bfc2c826a95de042b94f92b615da0370e9286038adc27180feaac80aa48bf7",
+      "en_sha256": "806050ed97509eb140c1e62f3282ba952f83c8f20c1b6e0766107a3708c523a6"
+    },
+    "dataList[id=42].content": {
+      "pl": "Kiedy korytarz rezydencji, skąpany w blasku zachodu, nabrał barwy jej włosów, Ishmael spojrzała im obojgu prosto w oczy.",
+      "kr_sha256": "3a66fc2a3c7474b85035033456909c7cc19da5025ca3f7633a7c7f2c263fa53b",
+      "en_sha256": "973babc5f311358776b87b69f68c2d2b101b659cb11c3f97b8a128571c0e50e6"
+    },
+    "dataList[id=43].content": {
+      "pl": "Państwo muszą zapolować na wilka.",
+      "kr_sha256": "125792e881c50a4eea1d67463d61e0def3b424bde3b250ffbb1a93922fcca40f",
+      "en_sha256": "9dababbe617b99d5d7d75dbdb74229df8708b551ca07573dc9e38659afed5c62"
+    },
+    "dataList[id=44].content": {
+      "pl": "Szkoda sił na takich umarlaków.",
+      "kr_sha256": "e976a99c1abc031fbb6da8bd5aa396acbaf83f9c5afa09f6bb78b529d39fe51f",
+      "en_sha256": "0e9b41d13584ae7b6620ec1ff6307511cbf136c59c48cf3c91ebbc426330f3b9"
+    },
+    "dataList[id=45].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=46].content": {
+      "pl": "Może uznali, że ma rację?",
+      "kr_sha256": "37b566b8b595312974ce3bdc380da35ba4b4289aa199f2ac630cefbcdab2df3c",
+      "en_sha256": "c2d31a4c7415581a00e96a7e55fdb695a5cfb556f362461d770eab32aca385b2"
+    },
+    "dataList[id=47].content": {
+      "pl": "Na te słowa jej pan opuścił szablę, a Chief Butler, która zdążyła już wyjąć nóż, burknęła coś i z założonymi rękami przyglądała się z boku.",
+      "kr_sha256": "812eae93ccdb3b32d170574e3f3d9226658f2bb09cb7ab1eb043e2508eac03f4",
+      "en_sha256": "73e8224e8c3bf9219b8b4236ce3675e977912f9fcc810dc3c38d877c668a92cf"
+    },
+    "dataList[id=48].content": {
+      "pl": "Dopiero wtedy Ishmael wyjęła z teczki wymiarowej, którą wydawano Butlerom, miotłę z wygrawerowanym dziwnym wzorem i ostro wyostrzony nóż.",
+      "kr_sha256": "93bfffc43b0b44211823f2302d0906544d1ed11d73d5d736db539293d1cfe7de",
+      "en_sha256": "97e2b91e04b7b721b54fb8e3d81bce7cbd01f5e466eecda152e14f978c1d77f5"
+    },
+    "dataList[id=49].content": {
+      "pl": "…Hunting Cutlery w gotowości.",
+      "kr_sha256": "4c2f8d6647366c8e29f6cfa3ba000bf4b7c5be7c38f93cb95c56012293b9ce14",
+      "en_sha256": "556eb4549e30252fa3a174c0b2ba8d607374d14b96531b727ca8c86b8754a55f"
+    },
+    "dataList[id=4].content": {
+      "pl": "Takie miejsca, gdzie nikt nie zagląda, też trzeba porządnie sprzątać.",
+      "kr_sha256": "f79075847b54a6143ad9b2bfdc7bb20baadafbf6950a1b4126e41f4f249689f9",
+      "en_sha256": "e5a5d77da4151047a920d473c73feeca73f99990019b97ff9aa9d1267065e4e5"
+    },
+    "dataList[id=50].content": {
+      "pl": "…Tsk. Tylko nie daj się głupio zabić.",
+      "kr_sha256": "3a5183b060fcdaffd4f8955c563e607f64542014e5ba991181691ef3452ebac2",
+      "en_sha256": "c9eae07b1ce8e75b49f8569c00db2aba845e6a3f19c4422a5bdbdb200a88f248"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ishmael wystąpiła pewna siebie i nie bez powodu.",
+      "kr_sha256": "7ab2f26beef10f929a73664cea8cd9be33585541b5b65ed081412919663eca69",
+      "en_sha256": "2895bc2f8db504b8d6c28766ffaf1229b417a0c10d6bf6cba409d24293f3030a"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ostry nóż, chyba ostrzony codziennie bez wyjątku, przebijał skórę żołnierzy tej armii,",
+      "kr_sha256": "3b1873ea17ed67f24118a2e89f08d93a96fe56e076d51a281d275355b3764864",
+      "en_sha256": "6b9d37920f61bb868f7effea3868a7822f1733aa56f13524adff9cc925c564a7"
+    },
+    "dataList[id=53].content": {
+      "pl": "a przekazywana z pokolenia na pokolenie miotła Butlerów Edgarów zgrabnymi ruchami zmiatała nadciągające szeregi.",
+      "kr_sha256": "33feebcbd52c81340f6cddabc26d4c409ffa1497d95a7608a8bdd3818d9acedc",
+      "en_sha256": "b747b0a71d609391567592bc620f3c0136cd1b9a25d8feea8aa766db7b5c41ed"
+    },
+    "dataList[id=54].content": {
+      "pl": "Z każdym rzuconym nożem, z każdym zamachem miotłą armia umarłych sypała się jak kurz z ramy okiennej.",
+      "kr_sha256": "69f76cbe170d74727e977179f788b30e30431c5fad6dffe938f3d340908847db",
+      "en_sha256": "ac74ec86ffa5b81615e3b65b8d128f086848be14e56ffae98aff40f9c317c864"
+    },
+    "dataList[id=55].content": {
+      "pl": "Z armii, która przyszła pod rezydencję, zostało już niewielu, a przez okna wciąż padał pod światło blask zachodzącego słońca.",
+      "kr_sha256": "e3a4f50805ced326a63d6ad45952be97662fa2f376f3677caa387b2578ee8f2a",
+      "en_sha256": "fdcdd376977cea22990ea6e37e09fb7d6cd589db838467666af80bdab6233d5e"
+    },
+    "dataList[id=56].content": {
+      "pl": "Zdaje się, że przez sprzątanie Ishmael polowanie na wilka się nie opóźni.",
+      "kr_sha256": "6d2171c2f340e69298e997e16a806b116e7e3d690ac6d811bf020c3b25b2e7dd",
+      "en_sha256": "2f4026a39f3a27a0740a1230dafce85aa38f2157427d0e85f670b5002575d361"
+    },
+    "dataList[id=5].content": {
+      "pl": "Zwykle nikomu nic by nie powiedziała, tylko sama po cichu by to uprzątnęła, ale…",
+      "kr_sha256": "57a533e126f758742ef7c68cc344576866572cdf920badc35dfc300a96638170",
+      "en_sha256": "3bc1d57959a3e312d55ed5042a45a83e58945674601aa91797420032fa5ba813"
+    },
+    "dataList[id=6].content": {
+      "pl": "teraz, gdy trwały przygotowania do polowania, ostrzegła kolegę, żeby nie zaleźć za skórę panu i Chief Butler, którzy zrobili się wyjątkowo drażliwi.",
+      "kr_sha256": "57c4bd5e3b5ff2bb7c1db3fb3adfc390a6186c350862abeda6bb201b531ad81a",
+      "en_sha256": "ad45651c73d67a6ac578d607538a0a5ffecdb2b810798d307709ffc980115796"
+    },
+    "dataList[id=7].content": {
+      "pl": "Mogło to zabrzmieć jak zrzędliwa uwaga, ale na swój sposób troszczyła się w ten sposób o innych Butlerów.",
+      "kr_sha256": "4926d2127bae1abae34452138de1dc041a75f54b1520a81b0dc7fd26d2f5a0ae",
+      "en_sha256": "684516b60eb0cbf447839fd433d256033070db62331a0bf23b28575c07e27092"
+    },
+    "dataList[id=8].content": {
+      "pl": "Dla pana nawet drobinka kurzu może się okazać zabójcza.",
+      "kr_sha256": "3e497021fa85edf82ff575ecd36d2c8baec69462b612c2abb835dfe2eb428904",
+      "en_sha256": "55c4ce04aa8419808d7dc2fa2b5e0fac119f789d02d9857109461a77250eb645"
+    },
+    "dataList[id=9].content": {
+      "pl": "P-przepraszam, będę uważać.",
+      "kr_sha256": "54be69df714406815b167724b8e68805c3be904d4846af13940e276e4444c9be",
+      "en_sha256": "8199e1091acb60aa7a531141e731bb371e587929716d13a020a43046271e4a20"
+    }
+  }
+}

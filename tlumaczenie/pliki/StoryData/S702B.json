@@ -1,0 +1,704 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "To ta osoba… z którą umówiliśmy się na tym peronie…",
+      "kr_sha256": "59625f8be9d156c87553361b932f41c0d612d23123fdd6120386c502b28c68cf",
+      "en_sha256": "b77d806a6ed1f080167b79971962a8388e2071973e9fef3868d2376f5d8594ea"
+    },
+    "dataList[id=100].content": {
+      "pl": "Czyli poza nami jest wielu chętnych na obławę na La Manchaland?",
+      "kr_sha256": "5caa3d3b46eeaa9b8b037518233e9506ced59cb765c97cc97df6f876733e5f8b",
+      "en_sha256": "3a69fa3474e1e0dffb78099a53fd0458df31c2a997dee2c43f5a305bd04260b2"
+    },
+    "dataList[id=101].content": {
+      "pl": "Ludzi łasych na pieniądze i sławę nigdy nie brakuje.",
+      "kr_sha256": "07a1fe338ac4179136d08ae05533aa97835031d85982c8373509dea92015810c",
+      "en_sha256": "af3b46015cbd3819d6bc1fdfac010d194ec70c4e7a8379e7832cb30b09b04e91"
+    },
+    "dataList[id=102].content": {
+      "pl": "Ach, może i ci Fikserzy niedługo zainteresują się tą całą Złotą Gałęzią. Gdzie jest coś cennego, tam zaraz czuć słodki zapach.",
+      "kr_sha256": "d0085290008329a8d95a2d786030156b4712092e42c58a50ea6dc4784bc136cc",
+      "en_sha256": "f78c63cfa3642fa9a6329bdc84b9528c2c77532fa7cd0e8c81905a00675c7848"
+    },
+    "dataList[id=103].content": {
+      "pl": "…Czyli chodzi o to, żeby dobić targu po cichu, zanim połakomią się inne siły albo Fikserzy.",
+      "kr_sha256": "55a591fdb3897012a732e791a2ef72490642d70fb48486852515008a3db406c2",
+      "en_sha256": "286d57978303311d8ece2a05dc5ff5d04673206db9619cc3128196776e6ba46e"
+    },
+    "dataList[id=104].content": {
+      "pl": "Znów trafia pani w samo sedno!",
+      "kr_sha256": "f45b192764de6ecc4a3c2898fc3cefde5d57f0d6814266fa092b8620fc08997c",
+      "en_sha256": "9d895f7cb6be00fffaebbdd7894e46deac542f8308d1800499061edd188a20d4"
+    },
+    "dataList[id=105].content": {
+      "pl": "Zgadza się. Na szczęście to, czego każda ze stron szuka, ‘na razie’ przedstawia wartość tylko dla nas.",
+      "kr_sha256": "f77e15d04676533cc2d46217dcacad86a33c5bd3176b380974adb7af2a698e7f",
+      "en_sha256": "a5efb4cf61de11dfed2ad859a42e88c5739ee6ba5ca3982bbeaf299e11e13e8e"
+    },
+    "dataList[id=106].content": {
+      "pl": "Dlatego państwo nie rozpowiadają o Złotej Gałęzi, a my trzymamy język za zębami w sprawie tego czegoś, co stworzyło La Manchaland.",
+      "kr_sha256": "ebff2be82b40b55a082abc97f4c1fa357421458fcdd252554a64def0458adf5f",
+      "en_sha256": "13e3dcbae0554b868f38d4726d2a8193e8145d902dd7fffbc31a57ebe0b43cd6"
+    },
+    "dataList[id=107].content": {
+      "pl": "Zasadne. Im więcej typów wie, tym mniej warta informacja. Jak tani towar z taśmy.",
+      "kr_sha256": "e06733526f5935166cdbf2e852aa998ca7059ee6c2251d84aea5e3fe971ee816",
+      "en_sha256": "6855bc1fe7f043811b2600d7b764d1d950172f0afcf34041b2ffef009c1b23b0"
+    },
+    "dataList[id=108].content": {
+      "pl": "No tak… A ja myślałam, że dostaniemy jakieś pamiątki. Nie bez powodu wezwała nas osobno.",
+      "kr_sha256": "faa9ca452d5833b17701c2008c3a147bffba301e8be5d7ea91e0e8e0848e5f71",
+      "en_sha256": "0ca18f7762318a4aadf4af382adc77443282f18955b3d49a70097556355afe47"
+    },
+    "dataList[id=109].content": {
+      "pl": "Wiele sobie po państwu obiecuję.",
+      "kr_sha256": "f824a23f24b09f44e9ae315552725675a8afb0887372b8438b0c06945e3f911d",
+      "en_sha256": "cd9c0c386564e5f0b2bd40381f5bca5fb0d0ed0d7ac7ccfd9a3d490ab03df03d"
+    },
+    "dataList[id=10].content": {
+      "pl": "Doookładnie tak! Ja i moi towarzysze! Gotowi na niezliczone przeciwności, a nawet śmierć, wytępiliśmy bez liku zła!",
+      "kr_sha256": "a8beba8aba9f690ed65235406e0ca3b404b01ef2cd131ec571e8ad66e6b56543",
+      "en_sha256": "b2b92c53e37d536cfc7e907ba4490bc168a2aca111420970b14b757cd27cfa51"
+    },
+    "dataList[id=110].content": {
+      "pl": "Przecież państwo nie cofają się nawet przed śmiercią.",
+      "kr_sha256": "097ae260cc2a602ea833e8ffcd4b86daa02cfdc7ba1042b1f32f226272851a43",
+      "en_sha256": "60bdf0e4286d4f48560af38ab2f259ea74530d80f63cdec8f747093ad97cfea0"
+    },
+    "dataList[id=111].content": {
+      "pl": "<Znowu to powtarza…>",
+      "kr_sha256": "5fde7092a641666a8b2fe3a805c7684107e71332cd6786f2e7d82cd7584f3f56",
+      "en_sha256": "2502c1c4948889193fbe8ba929aa86648178e78a5b883928048b60ee75361c7b"
+    },
+    "dataList[id=112].content": {
+      "pl": "Chyba z każdym zleceniem było tak samo.",
+      "kr_sha256": "7fd3a9d34c99cf47fba870c2841b6046f31e2689c1bfe3cc46e769a920c3f7a0",
+      "en_sha256": "77e73da4e88cf225513c890a86aaa0e40dcd70e49eb542bd10e42af0a9c8d2ac"
+    },
+    "dataList[id=113].content": {
+      "pl": "Od początku bezpieczeństwo i spokój wszystkich schodziły na dalszy plan.",
+      "kr_sha256": "a1f6b4f372378de148f2c3f01d623dfbeeecfc510fdfa4b305bf34f61714b8ab",
+      "en_sha256": "d38512ea8934abb44b8befcb3187bdf2fe39df6187a405492d2203fca8263233"
+    },
+    "dataList[id=114].content": {
+      "pl": "Każdy wysuwa swoje żądania, a prawdziwych zamiarów nie ujawnia.",
+      "kr_sha256": "99358c111f2eae7b9450752db008e825b7b8820e18f28eda12add399ffcce187",
+      "en_sha256": "27f40bd5ae24143a5dc72cc473b7ea8728d995a25bfc38895ab2e58d8c1c1bc0"
+    },
+    "dataList[id=115].content": {
+      "pl": "W jakimś zakątku serca już się z tym pogodziłem, ale…",
+      "kr_sha256": "3fb33e8fdabf7b43b9991ca54cdca932b7e3991a1670040b4aebf8076abd1f6e",
+      "en_sha256": "1f3111307c206b06a97a367cb9ddf5ae8248c8547f8e7c09a387953140bbe404"
+    },
+    "dataList[id=116].content": {
+      "pl": "…wiem, że to może być niewłaściwa droga.",
+      "kr_sha256": "bbb66c4db3a032c7853f709e5db073365bdcc4fbaf4594bb27bd92ff4875c6ce",
+      "en_sha256": "a8c3ff03567ab931efae3df6ad870a68871dc691d7021998e4083d94a8782b78"
+    },
+    "dataList[id=117].content": {
+      "pl": "Hmhm!",
+      "kr_sha256": "fce6e6915f96509f3659e5ad4ab6028710253628dd647de0ac7455a68efb67d6",
+      "en_sha256": "1b7360e140afa6ae57817b987d33bd3ed29ea51596fc71a9213a4644d1689caa"
+    },
+    "dataList[id=118].content": {
+      "pl": "Wśród obojętnych spojrzeń pozostałych Grzeszników, mówiących ‘no tak, jak zawsze’, tylko oczy Don Quixote płonęły jak ogień.",
+      "kr_sha256": "5765af91d61dd84ccfd124790a44be2297d9d2ee9e594a0a77b85f43be41705f",
+      "en_sha256": "a7644b2da0ed9766986d3f491cd6fa6ae4b7d0b1749e77848d7423c51dce5e61"
+    },
+    "dataList[id=119].content": {
+      "pl": "Dostojna pani dyrektor Cesaro, zaufaj nam!",
+      "kr_sha256": "f9e217010216c450912d64541077f7807af953832f30b7a0b8d8450c7bf4675a",
+      "en_sha256": "4f2abfbd8e6f3926ccd77d700a4146bb8e280f0b55fdf8d98abc1fa822d06410"
+    },
+    "dataList[id=11].content": {
+      "pl": "Choć pozostali Grzesznicy byli nieco skołowani, Don Quixote najwyraźniej zachwyciła się tą prezentacją, bo jej oczy błyszczały dwa razy jaśniej niż zwykle.",
+      "kr_sha256": "b3b837340fbfdc243a4ef36288e0e588aff7fb8362a49b40717a75a0c3786a4c",
+      "en_sha256": "a25b0546bd9f238879eee163ec8443c1b2b93893db1bac0cd6657265fa4561e2"
+    },
+    "dataList[id=120].content": {
+      "pl": "Ja, Don Quixote, i moi towarzysze z Limbus Company bez wątpienia usuniemy La Manchaland i ocalimy zaginionych!",
+      "kr_sha256": "b5a37b5412f327f4bb12121fad3ca69c8ca6a5d0552e6062d47fa3e16363b1bc",
+      "en_sha256": "d753c492d6b86b21ef21211531507ac8d56cb354f8763899bfbc63a84e15adce"
+    },
+    "dataList[id=121].content": {
+      "pl": "Przyprowadzimy także nikczemnego twórcę La Manchalandu, przeto wymierz mu, proszę, surową karę w imieniu wszystkich.",
+      "kr_sha256": "faa51f0ac450c8a32eff57e26ba543c642f2966f6da0c52df135fa8f256a46d9",
+      "en_sha256": "1ff08e46a0b00351a6745fa6eaa5af3f45bd64fbfc1a4715f17ca321f8900f19"
+    },
+    "dataList[id=122].content": {
+      "pl": "Ojej… Bardzo mnie to uspokaja. Brzmi pani bardziej wiarygodnie niż niejeden Fikser.",
+      "kr_sha256": "f5c67f8579e886157bd7e414fd29ada594505247bbf962228ea1a7434fdc8f6f",
+      "en_sha256": "8f5cd7c895bf0e6e973ce1d391a667b682e26918fb3c6f51b46b4aae37c8be7a"
+    },
+    "dataList[id=123].content": {
+      "pl": "Chlip… Ja, Don Quixote, będę walczyć dla ciebie mężnie i z honorem, by me imię zapisano w annałach P Corp….",
+      "kr_sha256": "4e40979a2c981de57929d1bc3e1ccbceb529a7e69f25c85845536e1f8a6bfaa1",
+      "en_sha256": "9dabf55c41c5e5ec5d06f0173769658b097192eeb043307671e79e033346163e"
+    },
+    "dataList[id=124].content": {
+      "pl": "Don Quixote podskakiwała jak ktoś, kto gotów jest spełnić każdą prośbę, jaka padnie z ust Cesary.",
+      "kr_sha256": "c9761c69190e4bbf702b12cef71fbf7bdf04ff92f73b08e55c2b913eccdd5e2e",
+      "en_sha256": "2801f98e4c4fd3cb5c947a0e0cead48b5841ea578be3d38aa942d2baf6584d34"
+    },
+    "dataList[id=125].content": {
+      "pl": "Przestań…",
+      "kr_sha256": "38702ba5393065bb448f83e1855aae2a401eff8a226861aec855fb552479cc7f",
+      "en_sha256": "0794063a7e19d40ac5346d3084a11bc8d702a843271c1477796876b6e9989c6d"
+    },
+    "dataList[id=126].content": {
+      "pl": "W tak krótkim czasie bezbłędnie rozgryzła, jak sobie z nią radzić…",
+      "kr_sha256": "e2d8d84f691b07e64a8036d0cb3949f1e8e9511b072c0bc0b74f41f4ebfa7fa6",
+      "en_sha256": "c6ef38b441294f6bf7dec5cfcbdd7ba27dc1b913ffe8fe88c99fe4543c8e59e3"
+    },
+    "dataList[id=127].content": {
+      "pl": "Może to po prostu ona za łatwo daje się podejść…",
+      "kr_sha256": "0d1ced2f857da24029a1bdbc8d2c2f90d2617fe52c77e1119b701bc8cebf3be0",
+      "en_sha256": "a36d3e36f21e8750be71583d051c5354e823d6be2bb359cf891947bdf67b6d94"
+    },
+    "dataList[id=128].content": {
+      "pl": "A zatem, ruszamy?",
+      "kr_sha256": "cb183249576aac83e1cbd69c218459f03613acb9aa0daac36ce6d6cebafac888",
+      "en_sha256": "18a49e9f74e6ec2eb4dddb2b5ba379b1dab5dd6802df5373013615c4b41ffa53"
+    },
+    "dataList[id=129].content": {
+      "pl": "Ruszajmy. Prowadź, łaskawa pani!",
+      "kr_sha256": "43b2fb9da2161c5d3403f2f86a97f23d6c189560af7bebc3e85f0b2fe5c96a1d",
+      "en_sha256": "c314aae9a66adce96f214377d81834854c77bf86ff159933c70cd5b84b287bcd"
+    },
+    "dataList[id=12].content": {
+      "pl": "My również otrzymaliśmy ogólne informacje o tym zleceniu.",
+      "kr_sha256": "407178b1aa20c4881590484f8480bbe66d6640c9721166db43685b23375b0715",
+      "en_sha256": "8794c15778a0ecccdab1d27725499f7580ae77bbafc89e6eaaae70d98fa7caef"
+    },
+    "dataList[id=130].content": {
+      "pl": "Niestety, nie poprowadzę. Nie mogę iść razem z państwem.",
+      "kr_sha256": "fc3706e6f66eb71a5b3d1c711fc4716b85542fb57e5723960a96b4fa751029de",
+      "en_sha256": "b00ed1270ed0d011915954f94a8406842e3209e7b601f47a5314a37896cc6ad8"
+    },
+    "dataList[id=131].content": {
+      "pl": "Proszę udać się do miejsca zapisanego na tej kartce.",
+      "kr_sha256": "fea1b3182e9933136ceefa8616a38215fd7979b96bb07390ad85e4c173c80eff",
+      "en_sha256": "05f39f0cc5629102d64e1eb3048cf124eab93cad54dce2fcc166465eb3b690f9"
+    },
+    "dataList[id=132].content": {
+      "pl": "Czemuż?! Gdy pójdziesz sama, przygoda będzie samotna…",
+      "kr_sha256": "a22f814db90250fd1f045a81e6eaa21717bd3caf846ba7bc7632db0a54d01b45",
+      "en_sha256": "2871aa7b4fa9780717217edd36f90169cff18229b6405235db44cab7017c95b9"
+    },
+    "dataList[id=133].content": {
+      "pl": "To chyba jasne. Gdybyśmy weszli z panią dyrektor tam, gdzie zebrali się Fikserzy wszelkiej maści, od razu zrobilibyśmy furorę…",
+      "kr_sha256": "d33173038030298879f751ab617d25837e5c339335e871bf997f30b43da553b0",
+      "en_sha256": "a58249bbad39d6a7adc8a8d726ce70a88b776a51f4f0cf5a665f21c2ef25f2c0"
+    },
+    "dataList[id=134].content": {
+      "pl": "No, od razu by zwęszyli, że coś nas łączy z P Corp.",
+      "kr_sha256": "b8b6251d41fea02994db4372fbede56260fa221e1487b29361cb1c0c1ef6de23",
+      "en_sha256": "a0cfac7ad36f6f1455a0879a779affc246dcfe864cbb73bd588a6af7e61345ef"
+    },
+    "dataList[id=135].content": {
+      "pl": "Furorę… a cóż w tym złego…",
+      "kr_sha256": "b4f2d3f30d46deffd7df4c320bfe1b0f7251e0eef5a6605ac4f6b484f3805828",
+      "en_sha256": "37d6849c800de344dd9c04775769b7facf20a37151e94643b8edc9691d05fcff"
+    },
+    "dataList[id=136].content": {
+      "pl": "Don Quixote… pora już chyba zrozumieć, że słowa nie zawsze znaczą tylko jedno…",
+      "kr_sha256": "a75da92b7c7c03cf63ab505abea5bf6dbe1444a9e09963230118447a09daf6d3",
+      "en_sha256": "c17b469408d515b17aa942548c1c1ef42b3f7a28b008dd3a31c7efd0f03fd159"
+    },
+    "dataList[id=137].content": {
+      "pl": "Teren akcji jest w Zaułkach, więc rozdam przepustki. To specjalne wizy służbowe, dzięki którym przez jakiś czas mogą się państwo swobodnie poruszać między Zaułkami a Gniazdem P Corp.",
+      "kr_sha256": "82a6d260c92343c6b72451a287ccb43fbd81db9bcf11becf3df0a885de3bd7ec",
+      "en_sha256": "bfd70fddc847f1a3be879ab3a5bb2c85cfc3de4bc8e5000b1e1fec85be1b228a"
+    },
+    "dataList[id=138].content": {
+      "pl": "Jednak… skoro może rozdawać takie rzeczy, to chyba nie jest to mały ani słaby dział…",
+      "kr_sha256": "5bd8f4362283854bbbd54cde6a2985315904d5ba3f86e34839e2efdcbb3c017f",
+      "en_sha256": "58bdd4206ad674234dd50aa0495a26d94d36af188f6f1d10a29cbd4d63c367e3"
+    },
+    "dataList[id=139].content": {
+      "pl": "Sinclaira wciąż chyba coś gryzło, ale Grzesznicy hałaśliwie kręcili się, odbierając wizy, i jego ciche zmartwienie wkrótce rozmyło się w zgiełku.",
+      "kr_sha256": "db45e4e33eabd4ad0ef1523c1d7dfb80e4576fb9fdb02cda1c3f31994fe92846",
+      "en_sha256": "220b368238a0b92a2d4541fcb88e09cdf51dc622acff4dae32107747c5d35dd3"
+    },
+    "dataList[id=13].content": {
+      "pl": "Że jest sprawa klasy Koszmaru Miasta, którą próbowało już wielokrotnie zlikwidować wielu zebranych Fikserów.",
+      "kr_sha256": "21b83611542265b5aab6e1da1cd0c10c592778ec110faf6cceca6355838f0936",
+      "en_sha256": "804b661f14a87a6c5bbe39bea34dbe7dd02e763a2bbc77b4b98c3310973ff321"
+    },
+    "dataList[id=14].content": {
+      "pl": "Zgadza się.",
+      "kr_sha256": "cc1a52c282b055540ea9794df5fb9498600ac09d08f8e358c6a66b149a2d58e9",
+      "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1"
+    },
+    "dataList[id=15].content": {
+      "pl": "I że ktoś na stanowisku dyrektora, jak pani, nie wychodziłby osobiście na powitanie każdej grupy Fikserów.",
+      "kr_sha256": "e14380664cdd97aa66154f1ec7e8fe0ab9fa20daf633b342dc749f7a3bece390",
+      "en_sha256": "1bd3451ab53aca04791f9fe60ecaf2304f685822edc55a6e6612ac5dbb7634d5"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak, to również się zgadza.",
+      "kr_sha256": "2439bd8314d7afd162a9b6d5968b46d8219ab6775c46d69b1559e22b89aabb03",
+      "en_sha256": "4484f839b22c63198465e1ace62e3e112ab358289c30a8d02a57e04ba999f0d1"
+    },
+    "dataList[id=17].content": {
+      "pl": "Co więcej, skoro przekazuje nam pani zlecenie poza oficjalnymi kanałami…",
+      "kr_sha256": "70ed86a05933ad82ac4485f91a93e81930423eba73f702af2cbc4700edfe0b9f",
+      "en_sha256": "c1d252ae10c3a4ab9e2708ab4170fa4efa85b5debc5e4ce8715ae3c5fe17207b"
+    },
+    "dataList[id=18].content": {
+      "pl": "…to wyczuwam, że oczekuje pani od nas nie tylko likwidacji Koszmaru Miasta,",
+      "kr_sha256": "b3e66170cc638500bb484093a73c8e4900fd1e131dd89483b98b37c5926062c6",
+      "en_sha256": "b8c5809de24040d9292902cf6b9baa538fa5a9f2ed652fff9fcc5167a717171f"
+    },
+    "dataList[id=19].content": {
+      "pl": "ale czegoś więcej.",
+      "kr_sha256": "c10b3485d819375d7cbffd5182c841179a2f3e9a6c1a3280756956774f02adeb",
+      "en_sha256": "1b6fba151e51b74271e762dbe6ec507548a9abdf895a07b86ba6dd950a049a50"
+    },
+    "dataList[id=1].content": {
+      "pl": "No proszę… cóż za zaszczyt poznać Barwnego Fiksera Szkarłatne Spojrzenie.",
+      "kr_sha256": "dae327aa48fd19f05741e1c508deb2acaf271f89ef34838f02ff843b08c625e1",
+      "en_sha256": "568e30be49e268a6b4fc8a513291c7fc9daf91da242ca22c1fbbe5ae79273df6"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jak pani wcześniej ujęła, oczekuje pani, że coś dla pani zrobimy, ‘gotowi iść na śmierć…’.",
+      "kr_sha256": "cf22e3b96120bfccd5109b994977039f974d9ac68fc7e1f4a1cd7ed234ebd1d5",
+      "en_sha256": "af7beee89400e6eab43ad9c217b4bc9ab1c8bf4616aafaaa4c26f18df9770df6"
+    },
+    "dataList[id=21].content": {
+      "pl": "…Dziwne uczucie. Nie zamierzałam tego ukrywać, a mimo to czuję się przejrzana na wylot.",
+      "kr_sha256": "268d5b035d09f024137bdceb1fc5874755a6582afdc435d1d6825b8a8b9abd0e",
+      "en_sha256": "dfd87b18f85b9e89b213f653ad74b98a5a0bca48b89db05410c7d7175b7c9d5e"
+    },
+    "dataList[id=22].content": {
+      "pl": "Razem z Grzesznikami patrzyłem tylko w osłupieniu, jak gładko Vergilius wydobywa sedno zlecenia.",
+      "kr_sha256": "de13de6f94ce462556d3e95e73d60b879852479dcd25aea06a6690ef58a6bd6f",
+      "en_sha256": "35f1385b5938c2903ecaa54e4a805ccba9697517bfdcf93c6d0bc465b335c50c"
+    },
+    "dataList[id=23].content": {
+      "pl": "Zgadza się. Gdzieś tam, gdzie jest cel obławy, ma się znajdować tak zwana Złota Gałąź. To informacja, którą to państwo przekazali nam pierwsi.",
+      "kr_sha256": "646784a9e28e81fd7bee5b9effaff191e3a1bd151cc8ebe02734b49a6d7cc390",
+      "en_sha256": "70ad889e2640dda6245503793266a0fdde0ab3e5749f5b87fbe3f7d5ae179d1d"
+    },
+    "dataList[id=24].content": {
+      "pl": "Kiedy dostałam ten telefon, nie wiedziałam, co o tym myśleć… Na pytanie, czym jest Złota Gałąź, nie dostałam jasnej odpowiedzi, a dokładne współrzędne podobno można poznać tylko wtedy, gdy wasi ludzie sami wejdą na miejsce… Myślałam, że to głupi żart.",
+      "kr_sha256": "7c9cb0fded5f978b3918caa48032878c2bb185aa09f503c12ba60b41606b0bbd",
+      "en_sha256": "22d9855566b3dc2a7a80ca55fb922fc45d73c310d7551c5f2e649d801ce05a69"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ale zarazem dostała pani propozycję, której nie sposób było odrzucić, nieprawdaż?",
+      "kr_sha256": "345535748d9fae5cb3e43564df176109bcb19ad518cf5821f3a084f0a827e459",
+      "en_sha256": "d3f187fddba58e898216ae9d44c478fe9662f4e18a78532a738f7f18db7635d2"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Haa. Głowę dam, że w waszej firmie jest jakiś informator albo dział wywiadu o niewiarygodnych możliwościach.",
+      "kr_sha256": "e2cfa89b1a2d0d4eaa4019ad116d5d4d2eba55057dd6dba8a3b3da3541f12e30",
+      "en_sha256": "b34c55ba9b2ee8f998d8a098f0fdee7bbe0f82b70eccc04df5fb48cb46089235"
+    },
+    "dataList[id=27].content": {
+      "pl": "Cesara westchnęła przeciągle, opuściła ramiona i oparła się o ścianę.",
+      "kr_sha256": "ebd2699ddd0f008a1b27ddc1ebbbf05164a139f75efd2762607f85e429fe99c8",
+      "en_sha256": "cff1b4b6ae10445117c51bc08a6d3e4b3e11a0e9f74596e5c4e9dab88ff40d1a"
+    },
+    "dataList[id=28].content": {
+      "pl": "To co dokładnie mamy zlikwidować?",
+      "kr_sha256": "67fcb2ee6efd2df4c98c8215e68f17fe524282c135224b1d47c06988b812ee1e",
+      "en_sha256": "a76d4ff016d62e7f95d8e39e6ec7f2a8eaf2d5669b89ceae738543da24a2c964"
+    },
+    "dataList[id=29].content": {
+      "pl": "Skoro zebrało się tylu Fikserów… to co, gdzieś się szwenda Anomalia, która uciekła z filii, jak ostatnio? Albo Zniekształcenie…",
+      "kr_sha256": "830712079622c8ccf8025063bb91941029719242a9ca3a36a21ef34bf49e15f4",
+      "en_sha256": "d578714c338cb5b5fd7c321cde90a2b74ad6871804f844aaeccb5799870c6b09"
+    },
+    "dataList[id=2].content": {
+      "pl": "Witam także wszystkich pozostałych. Jestem Cesara, dyrektor Działu Archiwizacji P Corp.",
+      "kr_sha256": "cddad258c62559f6e50ad59b9b3af7e40c2ba1cb5d99b88824e813ded0cc968e",
+      "en_sha256": "e9063efe9bec794b7e14de43aad2722917c605c9d4463dcb7792909b54c2b1b2"
+    },
+    "dataList[id=30].content": {
+      "pl": "Cesara przyglądała się w milczeniu trajkoczącej Ishmael.",
+      "kr_sha256": "3107f6474cb06b592ef9ce6462c0b163cd371ae71cec542a1f5cfa71e5b2aa93",
+      "en_sha256": "089855f6dd045a0004176e5b1f54139309e010050b2bfe2b8c0369a1e910440d"
+    },
+    "dataList[id=31].content": {
+      "pl": "Eee, ach… wyjaśniam. Anomalie i Zniekształcenia to takie… jakby potwory.",
+      "kr_sha256": "b39708acb99996cb94810ebbd41e159d372337b3f568054ed7cbb0f8be0ad67b",
+      "en_sha256": "62ad6fe0ccbcb15fb69021aa06ca745911fb78f6c847030c6242aea77c7a143a"
+    },
+    "dataList[id=32].content": {
+      "pl": "…Wolałabym już, żeby to było coś takiego.",
+      "kr_sha256": "dc7ecd32a22faf1a567eb32a061e02e7703d045e2ef34ccfa56409e41c178e65",
+      "en_sha256": "34a1488fedfe6d6682d5c81cc761a7dee994eb00d414f777efa1135a4c003542"
+    },
+    "dataList[id=33].content": {
+      "pl": "Od chwili przyjazdu nie dawała mi spokoju jedna rzecz.",
+      "kr_sha256": "7a378542419d9f7719d5195d965e716f4e337f07b34b36a96d68a2c44baff180",
+      "en_sha256": "f70396ed4cfb760d3fb6bc4095fa73672250e7b02524ff2ba63d224822e5a26d"
+    },
+    "dataList[id=34].content": {
+      "pl": "<Ulotki o zaginionych…>",
+      "kr_sha256": "db11e9d841bca16122e51d068702219b2d636fd1746058e2390321c066c9727c",
+      "en_sha256": "69cc7fe3014bb86d0a5fb8d93d970ee8ae1bb2e6cd246bdbeee507d48eaca796"
+    },
+    "dataList[id=35].content": {
+      "pl": "Mnóstwo ulotek o zaginionych, poprzyklejanych na wszystkich kolumnach stacji.",
+      "kr_sha256": "9c8c939dfacaee76fc634675aabd73d94e159069373bf8254305793107623b13",
+      "en_sha256": "358bf4b74a5769ed06c6051bc80c8c608cecb77bb3036472c8559de5fd098fc7"
+    },
+    "dataList[id=36].content": {
+      "pl": "Różny wiek, różna płeć. Wygląda na to, że w P Corp. przepadło mnóstwo przypadkowych ludzi.",
+      "kr_sha256": "3e1d3093a08a37ae5059854a683a0db67fdcc320d547c4e9673a55da2ae4329b",
+      "en_sha256": "2cba78917f80d0362fadeb1627b9122920c8d6274f8356e0821ed717a7608e13"
+    },
+    "dataList[id=37].content": {
+      "pl": "Cesara spostrzegła, że patrzymy na ulotki, i mówiła dalej.",
+      "kr_sha256": "e6ac2d0e93c51ea7c135e09df3f5f63cc50ba318396c1dd1965124aa5cb74926",
+      "en_sha256": "27d52d038cd4a2481c05b0264ada401b329d0baa253403bf659fb56a27562441"
+    },
+    "dataList[id=38].content": {
+      "pl": "Skoro nikt ich nie zrywa, skoro wiszą, aż papier zamieni się w strzępy…",
+      "kr_sha256": "888912b57bf6075f3b02253dfba526e77204c958448690d929a97ae4437e554b",
+      "en_sha256": "83773be3fddadb15bc497bfed661358b7467a86b379bf419366c3ccaf731f590"
+    },
+    "dataList[id=39].content": {
+      "pl": "…to znaczy, że ci ludzie wciąż nie wrócili cali do domu.",
+      "kr_sha256": "67d83b626d8ea25a3b12d52b01717a095c7898b5a248c66d9d2f49f65f1ece4a",
+      "en_sha256": "c8fac015420e96252105eb5ba5fe97d30e5ccdb584294ee6f263b2fd0a6223cd"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dział Archiwizacji? Zajmujecie się jakimś spisywaniem?",
+      "kr_sha256": "6f19c8fd3a7ece41c22ae2ce39c848936b8adc2876638f983df0e0e2bf168b68",
+      "en_sha256": "881092d2af3f02ebe4d946d331405279222e3bf2abe79b4efd367cf0c7ea8449"
+    },
+    "dataList[id=40].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=41].content": {
+      "pl": "To, co mamy zlikwidować… to nie jakaś istota…",
+      "kr_sha256": "bcbe7d4a753392c055fb057a28eb43bfae0214f8a88d64c9abe1b7987bcd99c7",
+      "en_sha256": "0ee198a10cd70a6530f68fcee583d10b3a3ac29f6f97b17413558b49cb7cee40"
+    },
+    "dataList[id=42].content": {
+      "pl": "…tylko zjawisko?",
+      "kr_sha256": "39fff9fd0902ce6f57230c85adff58495a03c977e504f191e72e4bf9339f804b",
+      "en_sha256": "196d84702f53f9d55d1ada25f79f1b6c002177950b55179d731392979d2dcb07"
+    },
+    "dataList[id=43].content": {
+      "pl": "Tam, gdzie rozkwitają uśmiechy szczęścia.",
+      "kr_sha256": "84c508dbaf285d2eabab90ec4d6a448e1e58c68a92675125852dceccc166e885",
+      "en_sha256": "554953337566bf9574c6ff85ad53b9176820f00854393d6bf36616015499c7ed"
+    },
+    "dataList[id=44].content": {
+      "pl": "Park rozrywki ze starych opowieści, La Manchaland.",
+      "kr_sha256": "852786e782005cab1962e290dd3f7cb9c6ef888aed822e25a9f272858efc8233",
+      "en_sha256": "8c2a9dad2d2a80f94a7827880ef0f3f9c7099f3c7221b50e00b2a9df826d530a"
+    },
+    "dataList[id=45].content": {
+      "pl": "La Manchaland…",
+      "kr_sha256": "ef7d57b4ffe7998c7af80e717e33f3779bcbc4bfbf9e6de706f8db37494851bf",
+      "en_sha256": "f5640e9afedc112c59cc0ee7f46cd5813fb2d316d661f9103aec132616432d92"
+    },
+    "dataList[id=46].content": {
+      "pl": "Samych zarejestrowanych zaginionych jest obecnie kilkadziesiąt osób, a w rzeczywistości pewnie więcej.",
+      "kr_sha256": "d8b9deb87dc0fc37a4a0f93d4956e5243f484e0e36fb6cfb43580f5331de0d9f",
+      "en_sha256": "814c25f5405356a5b829ba964b8da91c344d5444bb31d95e56506b0a9c7fefa2"
+    },
+    "dataList[id=47].content": {
+      "pl": "Dwa miesiące temu w Zaułkach P Corp. pojawił się La Manchaland… i większość gości, którzy do niego weszli, do dziś z niego nie wyszła.",
+      "kr_sha256": "4acda5cce897213df80e24f64b9512ddccb53c7dd8ec9c5251a533035fc87ef9",
+      "en_sha256": "aac318bd83e7c87b07ac5b07132958a97967dd2aee3753538bd2b159eee49e2c"
+    },
+    "dataList[id=48].content": {
+      "pl": "Zaginięcia? Jakże w wesołym miasteczku, gdzie winna panować jeno radość, mogło dojść do czegoś takiego…",
+      "kr_sha256": "d60a42e36334d3038a711522dcc9e8d0d5469813a6b00522b3bfd4ca37ec2f24",
+      "en_sha256": "49d0f528043545491f786e65c2788adfecf17caa4c078969a7490edc64acb40d"
+    },
+    "dataList[id=49].content": {
+      "pl": "Ludzie, których mi przydzielono, nie byli w stanie sobie z tym poradzić. Trzy dni po pojawieniu się dostał klasę Plagi Miasta, a teraz jest już Koszmarem Miasta.",
+      "kr_sha256": "4840ad55366197febb8b466515fc40732d72c4368c1ca61e24096e000717dcd4",
+      "en_sha256": "ea872e72de8cd9edfd370ba58a88e9141437841d3a90bc95dec924550f618e60"
+    },
+    "dataList[id=4].content": {
+      "pl": "Można tak powiedzieć. Nie wiem jak w innych Skrzydłach, ale w P Corp. to dość ważny dział.",
+      "kr_sha256": "7d23b0adab0f3723a4f486713e43b2b9c7cca2d6c0b3891726090cc9930db6e1",
+      "en_sha256": "9485f8a9c7922abaa98b062c4a76ae88e0853bec6670f2d18b6b10ec20c08522"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ale to nie Gwiazda Miasta. Sądziłbym, że Koszmar Miasta P Corp. jest w stanie załatwić własnymi siłami.",
+      "kr_sha256": "6aca72d42cab8e6daaa60435d0dbc9b8576b242358494adf9503a6125219edc2",
+      "en_sha256": "6b4d4eabd05b61cd68b63ad23cba1ec9003db014228ddd5cf9e1ecfadde36ae3"
+    },
+    "dataList[id=51].content": {
+      "pl": "Hm… Rzecz w tym, że inne działy nie poświęcają temu zjawisku większej uwagi, więc nie skierowano do niego etatowych pracowników działów bojowych.",
+      "kr_sha256": "58caf4c780f14db53bc0bf55e98ac78f00f23621f5763b62e1b32d3686fa1ff0",
+      "en_sha256": "41133adb870ac7715c7aa8029b7365acbe3e4ecebc3d9766d9ae49f48ee4cbbd"
+    },
+    "dataList[id=52].content": {
+      "pl": "Czemu… czemuż P Corp. nie posłała ich do boju?!",
+      "kr_sha256": "406a1eb613f10fca363a6c117945badcb0d6bc45e9098f8403b3c5f8103d6b3b",
+      "en_sha256": "0bfa7ff108d55979c993264851694ffd2e78ebe0aa7f9b1e61a37e4b64daf216"
+    },
+    "dataList[id=53].content": {
+      "pl": "Don Quixote tak się wciągnęła w słowa zleceniodawczyni, że aż kipiała z oburzenia.",
+      "kr_sha256": "7d05f8bc9e91f2f0df9bea6cf61d2e92f74b024465a7582e5625b1249cfe4d74",
+      "en_sha256": "45892a433d6fdef71d79dae564e0cf4c978311f15ae9b5f6916cbac4c9b878dc"
+    },
+    "dataList[id=54].content": {
+      "pl": "…Cesara zdawała się wręcz czerpać przyjemność z jej nieco przesadnych reakcji.",
+      "kr_sha256": "5aabf01c5fd375c78532db5aa051d170878bc50e7409624079a21ed0d644a6ec",
+      "en_sha256": "19da8a13261e5ddc3ea3d535cf18994a1cdc325d8ce3551f6449c0d6bb9b3c77"
+    },
+    "dataList[id=55].content": {
+      "pl": "Bo to zjawisko pojawiło się w Zaułkach.",
+      "kr_sha256": "24ef9ee41db6e3aa44d254ae1ce382e1e1850434a664076c360b086d759988cd",
+      "en_sha256": "6e0cd4585754dda77302b2d000a34eb40cfd05491db614b4fc249815f364561d"
+    },
+    "dataList[id=56].content": {
+      "pl": "Gdyby chodziło o Gniazdo, od razu wysłano by elitarnych agentów Działu Kompresji.",
+      "kr_sha256": "a520d906f5eb7d87805955cb1cc4eef69e04b5738853d838f56ed9c2f984f949",
+      "en_sha256": "163b52f2b0f9cd6e5d911fe0ecd46f9c542e255c506c1869f15412522632a7bf"
+    },
+    "dataList[id=57].content": {
+      "pl": "Wystarczy, pani dyrektor Cesaro. To przecież nie wszystko.",
+      "kr_sha256": "ba71384611ca02772cb7171edbcf8d09a78a91a229abe0b56357024b7c1a2404",
+      "en_sha256": "1b41c9d3804672514434d659656d64a6001bc8ddd9eb9ca88d763e4d38111dd3"
+    },
+    "dataList[id=58].content": {
+      "pl": "Na pani stanowisku poproszenie o przydział pracowników z innych działów nie stanowiłoby żadnego problemu.",
+      "kr_sha256": "5403d898309b0735211b604384496dd13949fb71b4e8ac87d09102f0314d0e80",
+      "en_sha256": "5306b204d22d6c62a804ea0d3048a0964c9a086e4bbba153efbd25a3b4388df1"
+    },
+    "dataList[id=59].content": {
+      "pl": "Limbus Company wybrała pani z zupełnie innego powodu, prawda?",
+      "kr_sha256": "4c519b3f0177027f463d4c599b1e068cf0928dc118b3c4ea84cc46aafcd4b2a0",
+      "en_sha256": "9ac8a44741ccf8a700fe45c7b40ab27c5502d7d242d3a5be17b4ef2a09de1d87"
+    },
+    "dataList[id=5].content": {
+      "pl": "Skoro przyszła do nas sama dyrektor takiego ważnego działu… to co, nasza firma naprawdę zrobiła się sławna?",
+      "kr_sha256": "8029022c695fb494f62be3e85f00dac068d606f6243f05a3af23c19dfedbd0cc",
+      "en_sha256": "3c89f6fe2a2eb6091d02fb95e4ed68291cf93a756d994951d2c08cf9b136229b"
+    },
+    "dataList[id=60].content": {
+      "pl": "Tak, tak, no proszę. Z panem nie sposób wygrać.",
+      "kr_sha256": "2373cef1af87ae82064f909e27dfd6e5c414ba5ebdcff8d9c72da52acfad81a7",
+      "en_sha256": "80009d97ad2d193fa00df51b8058bd69b8940296c354e57aefcc536db0eaa036"
+    },
+    "dataList[id=61].content": {
+      "pl": "Dobrze, przyznam się. Celem mojego działu nie jest…",
+      "kr_sha256": "f662d5f64ccd4623a3ca373d11d1280fcdc0bde215a6682575c3412485ac58b6",
+      "en_sha256": "adca9f91d76a19453af8e9351575d4102ff4deb98a9742ddf9517708eb54c125"
+    },
+    "dataList[id=62].content": {
+      "pl": "…usunięcie La Manchalandu.",
+      "kr_sha256": "030fbaf6e656b6a550e16f14991b35223cb0f5c26a3926c0acb9a6ed5d7e96a6",
+      "en_sha256": "e09e02c76b3cc173a18e91256822e1cba1e2020358eebdb7ebb96bf42725ba1b"
+    },
+    "dataList[id=63].content": {
+      "pl": "<…Hm?>",
+      "kr_sha256": "6d1d447372a08d93181415efcb7dc9a5445371f53a67eccf44fda07438509072",
+      "en_sha256": "42d19ddde903c81198c283f5c41d1d18dfe5006cd0ed62dfd2e0ac790b3a0ff7"
+    },
+    "dataList[id=64].content": {
+      "pl": "A więc państwo wkrótce wyruszą razem z innymi Fikserami do La Manchalandu.",
+      "kr_sha256": "acde6500a8be9d4a9b3d9190bae388aae25c6503488272751059a9fec48e8527",
+      "en_sha256": "06fc3ab199153f56429f04d5556da206edb57382320b3995207276d450093cf3"
+    },
+    "dataList[id=65].content": {
+      "pl": "Jedna rada: proszę nie dopuścić, żeby inni Fikserzy dowiedzieli się, że przyszli państwo po Złotą Gałąź.",
+      "kr_sha256": "eeaf0d021b3046485e67033c9797f964189839f2794c5e557b82a7498856a370",
+      "en_sha256": "5ada5c3c777972e47bded5d5f0fcc05f0945f8239c2b8b1bd44b08aa92a6de62"
+    },
+    "dataList[id=66].content": {
+      "pl": "Jeśli zdradzą państwo pochopnie, że gdzieś tam ukryto coś nieznanego, zwanego Złotą Gałęzią…",
+      "kr_sha256": "f7d5f231beac2c0ba7784d69dfa3c35cfeee1a0b8a6954ae5ef298298684a6cf",
+      "en_sha256": "6070c469ad76d9c4e9ce2a933bdafb314e885ef3666e06718e4ef14d8abc33e3"
+    },
+    "dataList[id=67].content": {
+      "pl": "…Fikserzy mogą to uznać za kolejną nagrodę. Krótko mówiąc, nie ma co ich niepotrzebnie podjudzać.",
+      "kr_sha256": "12dce8d0ce233bf1614735b97d18373d3eeee82f496ab30837537b71ae6b145e",
+      "en_sha256": "e09a8a026b6f64afa222fcd4115460a411cb95805e11d0db99511b6e5f1d9c6a"
+    },
+    "dataList[id=68].content": {
+      "pl": "Oczywiście, przezornie lepiej byłoby też przemilczeć, że celem mojego działu nie jest likwidacja La Manchalandu, nieprawdaż?",
+      "kr_sha256": "e20876cf45d18d2218be76eaf4510c1374e6501aee0c494740d3f1a342d69586",
+      "en_sha256": "937f9ba5019141cadb6c5873ab5f81fac854f0c309e6576943b6322f58e93c6a"
+    },
+    "dataList[id=69].content": {
+      "pl": "Jednym słowem… chodzi o to, żeby P Corp. i Limbus Company po cichu zdobyły i załatwiły to, czego każda chce.",
+      "kr_sha256": "12f2945ea606ff033bf0acaebe991d16dd80df4c9ef209c0b393aa70764ae540",
+      "en_sha256": "fb3f62802fcfb2623494143f0dc11928a1fc3b2fe4bbd91f8ed494edf54cbfd4"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nie jest to dalekie od prawdy. O państwa, o Limbus Company, słyszy się to i owo z drugiej, trzeciej ręki.",
+      "kr_sha256": "efc13f028d8104786a045e5bc2e622af8d552049640a55825bc1942f32adb856",
+      "en_sha256": "dba952441b454cb960302e34e8cab773b675df2af063649bcbb035a1f9c3c666"
+    },
+    "dataList[id=70].content": {
+      "pl": "Zgrabne podsumowanie.",
+      "kr_sha256": "681c89c9af83b6128af1718dd8dd21a06252bbca997af9e3825a1a551dfcecf1",
+      "en_sha256": "806647cc5914cad9134fef3d672166729bc01b54aeee7ce7fbc46307bf03aee8"
+    },
+    "dataList[id=71].content": {
+      "pl": "Proszę nas tak nie lekceważyć. Wśród nas nie ma nikogo tak głupiego, żeby wypaplać tajemnicę…",
+      "kr_sha256": "73fdb9c1f5423952ea8445760ef898a02635e6b9aba96a39c2cc947277533d66",
+      "en_sha256": "d91c30f113e48860f2e81c15fcf83e6b815b353edb5ade1f97111e9cca45a8e8"
+    },
+    "dataList[id=72].content": {
+      "pl": "…a może jednak jest.",
+      "kr_sha256": "28b5487e9eeacefacba66e3d2ffa2e0c3df998d03757fd94012f41130dce9f8a",
+      "en_sha256": "d231fab38759c9fad89a8476e634f2ace1abf5485d9f20737a62796e106248e9"
+    },
+    "dataList[id=73].content": {
+      "pl": "Może przejdziemy wreszcie do rzeczy? Im dłużej tu stoimy, tym więcej ściągamy spojrzeń.",
+      "kr_sha256": "cbdb47c0ca910ad9fc314a08cfb392274f10c8f2e7c8f717e248d94eeed42d47",
+      "en_sha256": "8c18a5248c1ef3715b1594646d4a62ca3c1923df61a371e90ca8cc1289f33138"
+    },
+    "dataList[id=74].content": {
+      "pl": "…Racja.",
+      "kr_sha256": "93c5b8af9c1aadeb6d2bca432f3228ce9978073413f3d0e6d3a5cd80ed535418",
+      "en_sha256": "dc00d1e44388938c174a97c68241bb0379fe4d39d22c7b4a57fff59537e1b053"
+    },
+    "dataList[id=75].content": {
+      "pl": "Proszę wejść do La Manchalandu, odnaleźć coś albo kogoś… co go pierwotnie stworzyło, i przyprowadzić to do mnie.",
+      "kr_sha256": "6c47e89ba5ecec3b7a4df21f4e7ddf53b3c739224117395e0369ffac6572a185",
+      "en_sha256": "cf0ef448ead3ed46c0eee4070da3b1dae966bbff725e2597c09a6fcbd2489ae2"
+    },
+    "dataList[id=76].content": {
+      "pl": "Kogoś…?",
+      "kr_sha256": "05415d5f69814fa98b53e01667e6df12ee7be0a01c06aad5f6686d54f661e87a",
+      "en_sha256": "7aaf94911ca4768719f3b8fb87c86b8f29c43007f5c6075a519727143b3e8875"
+    },
+    "dataList[id=77].content": {
+      "pl": "Albo coś. Informacji jest za mało. Nie wiadomo nawet, czy to istota żywa, czy przedmiot.",
+      "kr_sha256": "b423428bd17aaf3799f43f52b8e8e1a13fd6059e2eb3716806a15b2b0afa26e0",
+      "en_sha256": "affba298e5e9cbb34141456f1c79a39720b9b900ebc1aab1328367252528f229"
+    },
+    "dataList[id=78].content": {
+      "pl": "Dlaczego nie wystarczy po prostu usunąć La Manchalandu… i potrzebna jest osoba, która go stworzyła…?",
+      "kr_sha256": "9adf72b1bfda6a610284a0a5428739d047e3711151f750bc9ddef977215303a5",
+      "en_sha256": "8144b4c98285dbb0ad02486639b48c45ef470497ceb0371762d0519f9e770a30"
+    },
+    "dataList[id=79].content": {
+      "pl": "…Ho.",
+      "kr_sha256": "73a9629fee734b9c8248c58b74a9495c2e03d2982ede4a3af1b7bece1f02cdfa",
+      "en_sha256": "5ac661d06e2f813b8a6eeaa812ceea664216fdf011b34ae4582692233679a7bd"
+    },
+    "dataList[id=7].content": {
+      "pl": "Jak to szło… Że to średnia firma, której ludzie, byle zdobyć tak zwaną Złotą Gałąź, są gotowi iść na śmierć, ale zlecenie wykonają.",
+      "kr_sha256": "93c7d4a1fb15ad36ad6b0be40f8fccfe895a00253b9a2895cf4a32ddcb687a57",
+      "en_sha256": "b381ed50ef470f4e77ecec47394642aa16c557ffc9ceeb9a968eb2e475593477"
+    },
+    "dataList[id=80].content": {
+      "pl": "Cesara przysłuchiwała się reakcjom Grzeszników, aż nagle jej oczy błysnęły i spoczęły na Sinclairze.",
+      "kr_sha256": "de7b884d18ee1701d517f84c9458fd1dc3b91e053b23648ae48581c661963c30",
+      "en_sha256": "bf91be0f46d36fc79670ca9aff3df9c0454f783139b5463fed44d03c35f74914"
+    },
+    "dataList[id=81].content": {
+      "pl": "Co… co się stało…?",
+      "kr_sha256": "695c919f22a3dec97a8a9789ad771fc7467690be3b93d6bfaa4f2f8265dfe6fa",
+      "en_sha256": "c0ac5d25b5ddcd0b2e08df2ba0490701115eb965ef2df6fb1a11f99527efa419"
+    },
+    "dataList[id=82].content": {
+      "pl": "Nie spodziewałam się, że ktoś w ogóle ośmieli się zadać takie pytanie, więc aż mnie zatkało.",
+      "kr_sha256": "5c909bdad97db34b42483cdd64a9c4445e2ea2560ecd90827ab202495fa61499",
+      "en_sha256": "e8d48b09748798ddd13a8e0b004fc892bd8e5d08f7616eba473b82b4aaabb5b2"
+    },
+    "dataList[id=83].content": {
+      "pl": "Tak samo jak ja nie pytałam państwa, dlaczego szukają państwo Złotej Gałęzi.",
+      "kr_sha256": "4abcc6846b37c2b2761e68210b11fd2ceb42254960bb4133a80a56e6fcad6cdb",
+      "en_sha256": "07c3a5b41c65f0a2ddc99ba3597133a49f45aef3c2874571d34fee40cb79d363"
+    },
+    "dataList[id=84].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "1ba3ef51dc98bea7e87d2daa73283c55dd005c8c9ec414162e921bac9b9ad0dd"
+    },
+    "dataList[id=85].content": {
+      "pl": "Cóż, nie jest to nic, co trzeba by ukrywać.",
+      "kr_sha256": "eea7158e14fdfc91c806f34bfdc77254f033edc92d86711469b00a658c13d9c5",
+      "en_sha256": "a87d376b43cd15e7e5b79c30cad7f2277754c72fdfb626547917a2a094dd3fd3"
+    },
+    "dataList[id=86].content": {
+      "pl": "Skoro już pan pyta… chodzi o to, by pociągnąć kogoś do odpowiedzialności za te szkody.",
+      "kr_sha256": "ff6d0b8edd3a24cff4688aed5881f6dae1d67bb510c4b444587cf405a57b49bd",
+      "en_sha256": "561d400812eb7164fd0a3e19b1ca316d41ad9426a4e32a68a02a3dbac057dd68"
+    },
+    "dataList[id=87].content": {
+      "pl": "Hm, hm, słusznie prawisz. Kto dopuścił się tak niegodziwych czynów, ten winien ponieść zasłużoną karę!",
+      "kr_sha256": "c03a76f9b2001124a4b78fcf3c4f9b967f44073a246dda53d0f6f5ee67f299f6",
+      "en_sha256": "d2ce3645e541fc497745f3a7ffcb62052de8c1522e464d20505f2eea1a37a04c"
+    },
+    "dataList[id=88].content": {
+      "pl": "A przy okazji, jeśli osiągnę wynik, który pozwoli mi prześcignąć inne działy, i po długiej przerwie dostanę awans, to tym lepiej.",
+      "kr_sha256": "bb33fec86f77e1fd26c000d131284b89b2d1737e2c12d06f947fc0b483d78092",
+      "en_sha256": "b78e68ad8d6b6147085f1e900df90c4d590f71568ff9cbee443d6ce768313617"
+    },
+    "dataList[id=89].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=8].content": {
+      "pl": "Niby prawda, ale…",
+      "kr_sha256": "47f87a2034ff455a48f906f629cd31e952254581f9a934a49522f21ad10ffdc5",
+      "en_sha256": "e0bc340ab2d311f1669975b1fbd8483bb3048c764c9e1c372ad34ba999e71467"
+    },
+    "dataList[id=90].content": {
+      "pl": "…Tak czy owak, niezależnie od tego, czy się zgodzimy, z górą wszystko już uzgodniono.",
+      "kr_sha256": "7fc2470c42b30dcbde14bd4210b83fedd76e78b7734053f647fffd7774666793",
+      "en_sha256": "568f0a94406b343ec361a97801ba2d1237b58dd1af12bfc8862afcaa9303b3b8"
+    },
+    "dataList[id=91].content": {
+      "pl": "…Powiedzmy, że uda nam się rozwalić to miejsce, ale nie przyprowadzimy wam gościa, który postawił ten pokręcony park.",
+      "kr_sha256": "54e2615c784660d7c0dbcfafecbec781a03554ec62385297bb215cdb3b9f28b6",
+      "en_sha256": "da668b907a4128fb63a0750348c51f9307ab2554b0f281328d49c5964b146804"
+    },
+    "dataList[id=92].content": {
+      "pl": "Co wtedy?",
+      "kr_sha256": "812df2bb49d516576da7171a8461e87a6e7a9978fdfea0d721fe2bc348194c6d",
+      "en_sha256": "5635924427a7f3af7014b957406cbb6092faacda035c4f9f137a4e1fa0538be8"
+    },
+    "dataList[id=93].content": {
+      "pl": "Heathcliff ujął to dość szorstko, ale wątpliwość była całkiem zasadna.",
+      "kr_sha256": "13b373d6b49a41b6ddc2ee1835bc61054dac263f04f4f4b0ccacbf00e293d1e0",
+      "en_sha256": "f37f544f706a7da43e06337e2125c674c8ff42f40c6ccb7e70b361d65cd9251f"
+    },
+    "dataList[id=94].content": {
+      "pl": "Bo nie chodzi nawet o to, że nie przyprowadzimy, tylko że może się zdarzyć, że nie zdołamy.",
+      "kr_sha256": "893ad7913ca2fa1d1294b047bca9456538e082e0f717192443deb290b8c72a97",
+      "en_sha256": "7f6e215be5ce3685266881609e22cb0aad58005200039cac59a2e0fb687565db"
+    },
+    "dataList[id=95].content": {
+      "pl": "Nie od razu wejdziemy w jej posiadanie, ale z czasem i my zaczniemy badać tę całą Złotą Gałąź.",
+      "kr_sha256": "976b71822735fbf84e3aa542f61152dd7380dd04e281fe128e08e987f8e96844",
+      "en_sha256": "1151d5727aca182cd9995984bfd0e2cfe52cfa152cd292eeb555b876bbd0c6a3"
+    },
+    "dataList[id=96].content": {
+      "pl": "Ha. Czyli jeśli go nie przyprowadzimy, możecie nam w przyszłości odebrać to, co nasze.",
+      "kr_sha256": "39fe9936657cb8ccadbb6cfef9a1fa6ffc26d8b5cdd7c53c83812221081450a9",
+      "en_sha256": "a34b0e2516e6f0aa5c6d22f9f3bfa748e1168d014780186a8ab4c3e735c3d73d"
+    },
+    "dataList[id=97].content": {
+      "pl": "Oczywiście, jeśli państwo przyprowadzą, nie będzie potrzeby badać czegoś tak niepewnego.",
+      "kr_sha256": "e9fa977061ff2e60d90244c168e17e9b389286566a3eb1d08e3ed8fcdb44cc86",
+      "en_sha256": "a0042b98a4e4ede85fbbcb8e2b3559467d27db8b664107e31c62b1314f3fbc71"
+    },
+    "dataList[id=98].content": {
+      "pl": "Poza tym… choć La Manchaland pozostaje na razie Koszmarem Miasta, poziom zagrożenia rośnie tak szybko, że w różnych zakątkach Miasta zaczyna się nim interesować coraz więcej osób.",
+      "kr_sha256": "c49a3c968f45b15f6cf5964c63db5b18699204eba21d3af2982d8a021d659fa6",
+      "en_sha256": "63bf189ae49b0a3106d4a1f9d246437d11ddfaf4c25d2fc51dcc7a65e0ff4276"
+    },
+    "dataList[id=99].content": {
+      "pl": "Nawet w tej chwili z całego Miasta zjeżdżają się Fikserzy, żeby go zlikwidować.",
+      "kr_sha256": "81a2dff914c8a3727bbb7b3d825fdb519cd22a7dd50f875434df61d3d2c97e4d",
+      "en_sha256": "068290584b93c9f165b7115a191927741b7c9532c3506a9c84a3f95e124ce155"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Jak się tak tego słucha, to brzmi strasznie imponująco…?>",
+      "kr_sha256": "42f778402f3fd5c5875017642b60f43f60dd209766d559f5d1863ecc102814da",
+      "en_sha256": "38b809430dfff0465dc2dc36696d34546d04810aa9fe856e5f933f684c47ce89"
+    }
+  }
+}

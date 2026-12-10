@@ -1,0 +1,559 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Do pojawienia się La Manchalandu zostało mniej więcej trzydzieści minut.",
+      "kr_sha256": "d4e7a8e1f06cc376421aab0ef64c94e3702173213a0816e075416736733b6cd9",
+      "en_sha256": "24d79aacef4fed4c71cb04d9f88bee0134625e50be2e76dc99a8cd353902501b"
+    },
+    "dataList[id=100].content": {
+      "pl": "<Pewnie mają też dużo innych fajnych atrakcji…? Chyba.>",
+      "kr_sha256": "ad2c74aa9c3fb66c694d3079588e56e4a0049eb031be87015b07739ee0d98f34",
+      "en_sha256": "e5dce54fcf8f36f01feb7f6be8dc55b3fbad582ed1c7f4c75f80684e53d36aeb"
+    },
+    "dataList[id=101].content": {
+      "pl": "…Możliwe.",
+      "kr_sha256": "c9b25519caca8a1bfa14c14bf81cfb5ccd5366572705ae93f82679fbb9c321ea",
+      "en_sha256": "8ea0010c5e2ed43d9582447eb389c06e03989d08a52313995e5803845495d0c5"
+    },
+    "dataList[id=102].content": {
+      "pl": "<Chodźmy kiedyś razem… do prawdziwego parku rozrywki…>",
+      "kr_sha256": "e39f4c4b0ee6c9a4540df32fa817a51aaf921e5c453cbe26b6ec79640bc514ff",
+      "en_sha256": "3479d5c4be4500f0e8d875c0057e2c4bb094a0f7d4d9c33c6c3a0d6db901ca13"
+    },
+    "dataList[id=103].content": {
+      "pl": "<Jak jest coś, na co masz ochotę, to pomyśl o tym zawczasu.>",
+      "kr_sha256": "cbd6467e60652c9c393d91d70dda107277d70fa24b1784afc3d939b7d7f85e6f",
+      "en_sha256": "2f8666cb6be464ce3750c5362cb1cecc84686ed7261ba30298d76325fa4838c1"
+    },
+    "dataList[id=104].content": {
+      "pl": "Charon, Dante chciałby wiedzieć, na co masz ochotę.",
+      "kr_sha256": "382e86f348827a67f40653f0ebd508d32bebbc3281f2b37a7bb53e8264d7b7cd",
+      "en_sha256": "a8a9823f7494862b38bc831e6384675be7698a20df740fce620f531c34fd8510"
+    },
+    "dataList[id=105].content": {
+      "pl": "Kiedy, gdzie?",
+      "kr_sha256": "9731b7c887275ea259a6fea01ba11392834cae0a2d8c6fec6e96b021c417e2d6",
+      "en_sha256": "cc6a9be95e7197836cc36b5eefeb8254915f17279b0622d2bd2c511b9110e014"
+    },
+    "dataList[id=106].content": {
+      "pl": "Kiedy już będziesz mogła chodzić z nami gdzieś poza autobusem… Pyta, co chciałabyś robić w parku rozrywki.",
+      "kr_sha256": "945751f159017cf63699c694094163ba429560a31dda70e93114ebdfe4636550",
+      "en_sha256": "77b860bab430fe1eb961deefcab35401c69c5f0e67096c266fa22c4090d8a53d"
+    },
+    "dataList[id=107].content": {
+      "pl": "Cisza trwała dość długo. Spojrzenie Charon na chwilę zamigotało, jakby uciekło gdzieś daleko.",
+      "kr_sha256": "93a4f3e8b3aab840c022417f4503c5bf48006a5d205425943b2353c1f4b1158a",
+      "en_sha256": "ebc41dcf6b0d2d50f64afe5cd81ad3ab24e06b21ca5cb39ce31a922a156167cc"
+    },
+    "dataList[id=108].content": {
+      "pl": "Tam… Charon…",
+      "kr_sha256": "9de0955aed66c4ff8c2e6fae6507f5e4404343a650930a61e5917c89599568be",
+      "en_sha256": "7d317302c15766d8a476deea8dbcb9a2cd520d58050f3a9df1683c2cab099a69"
+    },
+    "dataList[id=109].content": {
+      "pl": "…chce zjeść cukierka.",
+      "kr_sha256": "1deec74ef3dff98466c91486cefb9f91cd4e5db72a3df67607a316b87bfb221e",
+      "en_sha256": "233dae93f4d5569ced3320aee88155578cc4b2a4d3f3d091572ea4a40ac50c17"
+    },
+    "dataList[id=10].content": {
+      "pl": "Zostało około trzydziestu minut, Dante.",
+      "kr_sha256": "9b5a5eb01ae5b198b856f3553de7c6ae174231030d1f8401cb138444660c76e8",
+      "en_sha256": "b1f683ed6dd54f03990ef4ac003635f3939329dd48ef57b3a9158c59c32d4470"
+    },
+    "dataList[id=110].content": {
+      "pl": "…Myślę sobie, że może dziś był taki dzień, kiedy oczy każdego z nas odrobinę błyszczały.",
+      "kr_sha256": "4624f3d928bb32578fc06ed8259804f0a9e9b25ca1dc0d4bc06c549c8709807b",
+      "en_sha256": "00372189e662d2cb43c7398ce21901a62ea9709de9807cf865e9876a3b510d50"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Pytań zawsze mam mnóstwo, ale kiedy staję przed tym człowiekiem, mam w głowie pustkę i sam już nie wiem, o co właściwie pytać.",
+      "kr_sha256": "b35683bc7df907965b8ccc8152089190d00616fa7faae50c5343028314e6fd1e",
+      "en_sha256": "61baf981acca2a5d1712723f7874ff574464a0e3e115393c349b49bd60614c41"
+    },
+    "dataList[id=12].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Vergilius, czemu jej wcześniej nie powstrzymałeś? Kiedy Don Quixote wyzwała tego Camille’a na pojedynek…>",
+      "kr_sha256": "dead3a15946efb71478fb51d8618872a2b4dd5aec003ccd37297e87894b0d7fa",
+      "en_sha256": "7ceeae2347b6db6c0bb6c7d218d305288c8655a53534b7bd0db6e9bbea8134cf"
+    },
+    "dataList[id=14].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=15].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ach, miałem tłumaczyć.",
+      "kr_sha256": "72d1140d773244227b1538f9ed413ec6c5606fed608cf82de0faa09254bcd664",
+      "en_sha256": "ba321430c11c1a386cbe9f6b28eeb5b7f1accdf7001b318877d6c786a6598a9e"
+    },
+    "dataList[id=17].content": {
+      "pl": "Pan Dante pyta, czemu pan jej wcześniej nie powstrzymał.",
+      "kr_sha256": "8a38e52ac1366ab5464d47e3e275dd21eb12ff0698f0f441b6251f6cc779e246",
+      "en_sha256": "89dd0b666258a90ca635ec968b2dee8708393347c623b8d9388ef851ead6371d"
+    },
+    "dataList[id=18].content": {
+      "pl": "Aha. Czyli to była mina pełna wyrzutu. …Rozumiem.",
+      "kr_sha256": "42019fb380dc180c4db88727352ddf880dadfb010e5339903078307c12c71a97",
+      "en_sha256": "f147563ca2bd2b5619219badb667c58917ede1d006c502772061fc811e817e23"
+    },
+    "dataList[id=19].content": {
+      "pl": "Stowarzyszenie Cinq słynie z tego, że spory rozstrzyga właśnie tak jak przed chwilą: pojedynkiem.",
+      "kr_sha256": "4ad8a645a135a9111e3aa08fe97d2ec8b6dbab2acdcde6a73726837c3d256363",
+      "en_sha256": "fc71e733a483c4838c23560ab465859d259168afe62f6a3cddb65800b4952559"
+    },
+    "dataList[id=1].content": {
+      "pl": "Postanowiliśmy, że do tego czasu każdy zajmie się sobą.",
+      "kr_sha256": "ba7d4f3fbe9d6248113d2d3b24064c7f13428dbb32540924c751ccdd29f4a031",
+      "en_sha256": "fc0096dff4523a42b6b3a3ae5a6bfdcc0c647eef2f3546147d8f8e1f1131f101"
+    },
+    "dataList[id=20].content": {
+      "pl": "Najwyraźniej wbili sobie do głowy coś w rodzaju rycerskiego ducha, bo przynajmniej w pojedynkach słyną z tego, że walczą uczciwie i nie chowają urazy.",
+      "kr_sha256": "ead62b6204d04a8f030925233f2297c09c998ed4e4d74037ea7ccf61846e8ba2",
+      "en_sha256": "212c289efd473f6b852c83333b2cd40b36a2cfbee18faf2c203528fd3bc2e700"
+    },
+    "dataList[id=21].content": {
+      "pl": "<Czyli z kimś z innej organizacji mogłyby być kłopoty, ale że to Cinq, tylko się przyglądałeś…>",
+      "kr_sha256": "63a26f66a094d02fe7c2ce98f3a0b708323b07b9e4840f32733ed25938b512c0",
+      "en_sha256": "5b869be079d8bf076a38379ee1232b0b6856fea4b9b3aebd29524d182f332dda"
+    },
+    "dataList[id=22].content": {
+      "pl": "W tej sytuacji powstrzymywanie Don Quixote przed wyzwaniem tylko by ją bardziej rozjuszyło. Poza tym…",
+      "kr_sha256": "b8b94912002325ad6e7cccba75f9bca311ae6a2f3d4a75fdd62c2babe32aec94",
+      "en_sha256": "2ee1686b2ae10d142b6f118fac97272f159758b67392855495036f742b5c09bf"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wydało mi się, że Vergilius milczał wyjątkowo długo.",
+      "kr_sha256": "d849919b6584bb37c147c6f2a2d73948f8652e184f374e618675247858efd758",
+      "en_sha256": "5464f2717a774e2db0f111575de570a0bbdbef5b99b6c2d8342f35a56ac7417b"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Grzesznica numer 3 też powinna już wreszcie oprzytomnieć.",
+      "kr_sha256": "190d91501de4ab9d6fd776f9833510d83462931d46bf0858453ea309d96d0aa6",
+      "en_sha256": "9d76372665191f27a2079e1751d02b0fdb8b5bae8d9fca97a28a615874bb0a4c"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ojej…",
+      "kr_sha256": "cc64e3363460518decd0e48d7407616b53bec3fa6eb94219c781ac5cabbcd4af",
+      "en_sha256": "0312bd156bc3cad7e8969e4ba0a3e09ba9cf9838a104e88151d5cdf0dea0d7e0"
+    },
+    "dataList[id=26].content": {
+      "pl": "Czy Don Quixote nie jest z nas wszystkich najprzytomniejsza?",
+      "kr_sha256": "91b5296263384b122b3d921e1dc2021edfc00e09724fe028d4fcc8e1cfbc9421",
+      "en_sha256": "c71a4d865e1bf05218178c08514674c4026e45142425405031bcaf4b63aaffaa"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ta niespodziewana uwaga Hong Lu sprawiła, że przez moment pomyślałem, że pomylił osoby…",
+      "kr_sha256": "59fb67deb5082252ff38d0151165793433f60d658235718057480e9fa4832e98",
+      "en_sha256": "3ef87a4665dd7dcb13dbe8f6fa74d49b0cfb127b9f7adb2d4b8d96cc9dfd349e"
+    },
+    "dataList[id=28].content": {
+      "pl": "<Czemu…?>",
+      "kr_sha256": "f10dde833e2e6c72b676d796c22d3001ee99cd948a56ad4bb46d7694c2bb6649",
+      "en_sha256": "42941907f98a2835ba78a002e0a783bdde66b5de13b65156a977f9eb8bfa6a91"
+    },
+    "dataList[id=29].content": {
+      "pl": "…ale Hong Lu, jakby był pewien swego, wskazał palcem własne oko.",
+      "kr_sha256": "3287775361474ac8690ff8956b31002648ee99bf0b90762645c82fb6fb8c54b7",
+      "en_sha256": "3b930123b0b49cca4412f7cdbf47feed705193b939af93785a888b9332a10cb3"
+    },
+    "dataList[id=2].content": {
+      "pl": "A ja tymczasem…",
+      "kr_sha256": "b008100b67557347b6e8420a29eb8636d318f65a39fa14fc4aab9e197ca6d678",
+      "en_sha256": "ec5186fe7c8fd1d72a441a55493a1534dfc572e67dcce36fd405213b49b3ebb2"
+    },
+    "dataList[id=30].content": {
+      "pl": "Oczy, panie Dante. Zawsze błyszczą jak gwiazdy. Dlatego to takie ciekawe.",
+      "kr_sha256": "2bd26d2be92ba8b5edd324f3e7959122c034cfa86ae51bed0de33849ce48838c",
+      "en_sha256": "ace6985b2ec7125d4cc2b44b5cd130d5c86ad11658cd2a42190a450e8ec353da"
+    },
+    "dataList[id=31].content": {
+      "pl": "<Oczy…>",
+      "kr_sha256": "7c3c5afc0a63e20219cbc2e6fa3f42251104c1487606d7bea6ade7a30b21767f",
+      "en_sha256": "77af585b83b385b2c1ebe6eb014788b6c8ac8a86858caf545725935ee6b135d1"
+    },
+    "dataList[id=32].content": {
+      "pl": "Kiedy to mówił, blask w jego lewym oku przygasał, jakby tonął w głębinie.",
+      "kr_sha256": "894dd8f34f16b31542fef07e4ec0aad6818c3d23b88425433f84987b6ae65eb9",
+      "en_sha256": "2e6e25f822ab50405cb08ec6b5715e06556425bd8316ce679ec04327e0ce4aab"
+    },
+    "dataList[id=33].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=34].content": {
+      "pl": "<Ach, czekaj, czekaj… Nie o to chciałem zapytać…>",
+      "kr_sha256": "8826958c270a2ef60b262109281af7ba0a11e39e3a9ca13fd6596ae4a298cd70",
+      "en_sha256": "50ec80735204b3b3cd26dcd38be26ff423a8919f140aed29163d3ffde103a9b4"
+    },
+    "dataList[id=35].content": {
+      "pl": "Tak naprawdę najbardziej chciałem zapytać Vergiliusa o to, co się wydarzyło w pociągu…",
+      "kr_sha256": "56a4da843dd2d57eafae28feacd9d186047d2ccb2f5b93d18afb9e41b46bb259",
+      "en_sha256": "851e4ef05b040a1b7a8b10bdddf75b4faad62dfb1906a115c0a4268d46b1a391"
+    },
+    "dataList[id=36].content": {
+      "pl": "…ale czy to rozsądne, żeby poruszać ten temat przy Hong Lu, a nie przy Faust?",
+      "kr_sha256": "fb27707680b99db06f633ceb294f478c9beed83d945169bdd54a721315700239",
+      "en_sha256": "db769532e39884e2033d4dd4127071d250968334b793858ec17065c952f5fc8a"
+    },
+    "dataList[id=37].content": {
+      "pl": "Co się stało, panie Dante? Jest pan jakiś niespokojny.",
+      "kr_sha256": "65eaa88e060132ca82ebb4866140c5517235d4f2cc872a38e38133d570688d33",
+      "en_sha256": "d5a39b80e2fd3a6fc3b77b311566154736e772aa133d100851baad65a853f13d"
+    },
+    "dataList[id=38].content": {
+      "pl": "<Hm…>",
+      "kr_sha256": "58b3ca248899e553c67871b9d15fa9925f3cc663ebd3a3f67f3b318ce5fffa92",
+      "en_sha256": "d846d7c40b40190b8ccf063014a62cd462309ce3f8d171b7ac1f686e0ac2d83a"
+    },
+    "dataList[id=39].content": {
+      "pl": "Nie musi pan tak nerwowo drżeć wskazówkami, Dante.",
+      "kr_sha256": "38b850cf61620e4d0b5717c0cd17917b64a0e73ef17f51f88e792314eb91303f",
+      "en_sha256": "f0c7d8d0da24d130c54a27bb1edc85def878bcd7e6cd2cda3bca4454b1d839c4"
+    },
+    "dataList[id=3].content": {
+      "pl": "…chciałem przed wyruszeniem o coś zapytać Vergiliusa.",
+      "kr_sha256": "dd89bf0f18e227aea240db0d531004a8c324c4b20367dc68920c68cd0fa7cb68",
+      "en_sha256": "2590c7ee03083c19d09ace7fd9b1950bbee1f09e89c797d5c9964ec99dff08a8"
+    },
+    "dataList[id=40].content": {
+      "pl": "Czy pan myśli, że nie wiem, co się wydarzyło w pociągu?",
+      "kr_sha256": "d9823f1bf89c9c4bf0acbd14b1f1ccb26aee00f61304457d64ad702e4d5c9fff",
+      "en_sha256": "32de7e158084e39566e058c58b5f025128268cee8dd2db79ed0c45c54b36f7e7"
+    },
+    "dataList[id=41].content": {
+      "pl": "…Czyli już rozmawiał z Faust.",
+      "kr_sha256": "e2641a0c026a892deda87bcbb7f2c1399a997a0c1f55a6821097b202f20468f3",
+      "en_sha256": "f608467593739e537ef4382fcf4d7c7f4b853b06584a6baf0f0a62a2c0175ed9"
+    },
+    "dataList[id=42].content": {
+      "pl": "<To powiedz mi, co się wtedy działo z Don Quixote?>",
+      "kr_sha256": "95f25083147c6952e58cbd6129565a0c7d23b5a3e8808c575af338f84d9560a1",
+      "en_sha256": "a50fa54c9884a65ab1f7b83685f91a575b8c23a706fc55d3fe3e79037f93345b"
+    },
+    "dataList[id=43].content": {
+      "pl": "<Nie… kim ona naprawdę jest?>",
+      "kr_sha256": "3eebf5992466993c2e6971a3fde838573accd2ac67d2a7a9d1c8917fcc9edefa",
+      "en_sha256": "aea6601b3ac60ecac22efc8706d7289bf2a9c6f014a6abedbc408ce35e99b940"
+    },
+    "dataList[id=44].content": {
+      "pl": "Eee… Pan Dante pyta… kim naprawdę jest Don Quixote.",
+      "kr_sha256": "b6fa623bd9ded7fbe99cacb9059ce14d4b8b4bb9d7bbf0201c95f345ef86dd4d",
+      "en_sha256": "25f5319c1c51fae23609fa88504ceff313b245b21c8041079c24966578e3598a"
+    },
+    "dataList[id=45].content": {
+      "pl": "Dopytywanie o odpowiedź, którą można znaleźć samemu, nie jest zbyt praktycznym wyborem.",
+      "kr_sha256": "2c1d14ad3357ed2b3f2253123a0449730a1da258fa121d2331fb835529b50f64",
+      "en_sha256": "882c31505042b941818bd8160028b4850eb58fc75b4e07e2ca970e59efaaa10e"
+    },
+    "dataList[id=46].content": {
+      "pl": "Zwłaszcza że są pytania ważniejsze.",
+      "kr_sha256": "88c890fbff60841790f4479d5ffbffe58c4ef098c4b81078acf30a80fdb0ab37",
+      "en_sha256": "8d80f96cbf08e8ecf51156f30e0fc14ceab340d4ac7d2517ba6ba14e3e676712"
+    },
+    "dataList[id=47].content": {
+      "pl": "Na przykład… co dalej stanie się z Grzesznicą numer 3.",
+      "kr_sha256": "33726434c0ddee061024ac7a03f82ac14e823dd7036835e66194ce88d594ea50",
+      "en_sha256": "ba8582ec6d086879c467a052e2c087c45e4034fcb91bc16ac538caedf640ec0a"
+    },
+    "dataList[id=48].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=49].content": {
+      "pl": "<No tak, tym razem kolej na Don Quixote.>",
+      "kr_sha256": "88e06bd7f40f0aeb8d0b2a45f893cc128adb4c66e440e80b2905b1eca3d99491",
+      "en_sha256": "a481b9f63a98c7f66dc262be7bdbe08b9fc9cd2a72bfe829e9fb51ef0022008a"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ale do tego najpierw…",
+      "kr_sha256": "b76096c13aa741aba6a39cc78bb44f17bb87ab791fca442f7a819ad44b6a3a9a",
+      "en_sha256": "4c3bee4a011b8409d1ffff7fc3eab79f7df49676e428c7e31f4bddc05ef4ec5f"
+    },
+    "dataList[id=50].content": {
+      "pl": "<W takim razie na to pytanie też nie odpowiesz… bo i tak poznam odpowiedź, jeśli dam się nieść biegowi wydarzeń.>",
+      "kr_sha256": "ee8e0d0b0666e9e534897e327e8ee9b76142174463a34c615db053fe2f32bb9c",
+      "en_sha256": "01cd614cd3889520c6facc38cc90f8297de17302d578a37be36c0f7530f9f427"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Skoro przestał pan drżeć, uznam, że zrozumiał pan, o co mi chodzi.",
+      "kr_sha256": "953f7ed13b74064d2e4c9ee53282ff0e2f41e8b4a62380541b86e1e16a4e370f",
+      "en_sha256": "76d03f8ce4ccda22eef49d8261fc8dc7bac943dbc71c415611306ac54213bdbe"
+    },
+    "dataList[id=52].content": {
+      "pl": "Jeżeli w La Manchalandzie coś nie pójdzie po pana myśli i ogarnie pana niepokój…",
+      "kr_sha256": "426381cf1558b5b839b439a0aefc48a268ee24b043834638b31ce0f47db1f1fb",
+      "en_sha256": "e0e2f1cea46ebec6181da3e157becac9d9abb05facdfda86e212d30706648f5a"
+    },
+    "dataList[id=53].content": {
+      "pl": "…proszę przypomnieć sobie te słowa.",
+      "kr_sha256": "d4db1c70bf9aae9c40e37d8b95540272a1fd38ed5b7a432a711c27158ae2553d",
+      "en_sha256": "188886cfdb1c7938ddcdfa7ac4223e2f5053859ef99dc1e438491d2134bf348a"
+    },
+    "dataList[id=54].content": {
+      "pl": "Odtąd, cokolwiek się wydarzy…",
+      "kr_sha256": "4e46914e41a56b71cef16045e6a10682aed1b4661bfbac21f174144f8a56c2fb",
+      "en_sha256": "d19251b49fee10dc99691912424fc963eb385b94748f7627bf1dd8fbde1caea8"
+    },
+    "dataList[id=55].content": {
+      "pl": "…Don Quixote będzie pamiętać o obietnicy, Dante.",
+      "kr_sha256": "956fb9f03a37cf3e29bd5111bbcd63b1fb91a362da04bf5a942cb19e26d9a8d0",
+      "en_sha256": "1f4cde0ee0047c2c17630ab6a55ddfd1f624bf162f7923d61447235b24d8e049"
+    },
+    "dataList[id=56].content": {
+      "pl": "Obietnica.",
+      "kr_sha256": "de732d3afea75c6c58656b5dbd0b6e8cde5fffa05ead500e77adc684bf6a633b",
+      "en_sha256": "7788051e4903c5a95867dbd44185c7f80989c22ec7b62c544f49fc775a30a7f3"
+    },
+    "dataList[id=57].content": {
+      "pl": "Nie mam pojęcia, jak to słowo miałoby rozwiać moje obawy.",
+      "kr_sha256": "97cf122d92710afc86964b2f41098628be9af4ca845f7195e2b0eeb6dceed4fa",
+      "en_sha256": "aba45051a6417ea25ab0a17828d62d50acf300f4ac17c5083373d6b51a9a359a"
+    },
+    "dataList[id=58].content": {
+      "pl": "Ale Vergilius raczej nie rzuca słów na wiatr.",
+      "kr_sha256": "dcea34963c42c46b07d3fb3b1283270972e99a380a96158a73cc680957ac3889",
+      "en_sha256": "b94402f75701418cff44158df31e488385d2cb0c52c02af60f28c644714212cc"
+    },
+    "dataList[id=59].content": {
+      "pl": "Tylko tyle… mogłem na razie z tego wyczytać.",
+      "kr_sha256": "c08518187bacb8db1f9503caccdd7a4275612943c51f0eff2a82625ef279a2a7",
+      "en_sha256": "9d49f26905ac228cf216a671f472a5a9142b65890126fd6c251f50c983813396"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Widział ktoś Faust?>",
+      "kr_sha256": "c4aa2d8823fbc9cb7bf0546e71f2bc4f3326fafb88dde638604f1d6652835f61",
+      "en_sha256": "cb11c80389598402449595f29a848385354f2e464254f28b90b550e6f669932c"
+    },
+    "dataList[id=60].content": {
+      "pl": "Chwilę później, na placu, gdzie zebrali się Grzesznicy.",
+      "kr_sha256": "e82b20d6e40a4b644b05efa9087ade17de0c9756859ff2c88fe04607df198318",
+      "en_sha256": "513341d5ee7f8e960c64f59010b8cadf502d12c686b77f23676bcc7b27f4b265"
+    },
+    "dataList[id=61].content": {
+      "pl": "<Don Quixote, wcześniej…>",
+      "kr_sha256": "133bd19f6eeb50a39f8a919acedf30fbe04cb9459d702c9e97a3ba00edd97e5b",
+      "en_sha256": "11c4c1acb6d92ff96fdcc5d69e23004d7193a4d18acee916a974f49d0507b78f"
+    },
+    "dataList[id=62].content": {
+      "pl": "Czyż nie był to dzień zaiste wspaniały, Mości Kierowniku?",
+      "kr_sha256": "0ae2d6115fbe1056d8319ad80a03bc4ce28690d5f214aaae3739f51fd6f4315e",
+      "en_sha256": "b1b6144424734a3cdbde9563ed08736abdf4b88b117d0ac4d14d54fbae457513"
+    },
+    "dataList[id=63].content": {
+      "pl": "<Eee… był?>",
+      "kr_sha256": "16402618707a1d2f19dda596c3e8751d327818cf48748b9005c1a3ef6f364a90",
+      "en_sha256": "737cb9d041c9a7be2640afff3e8bc7d4e37c081349b0810b440181bd722ef817"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ujrzałam na własne oczy Stowarzyszenie Hana, skrzyżowałam oręż z mości Camille’em z Cinq… Ach, na streamach mości Camille jest Fikserem, który ponad wszystkich pała rycerskim duchem i męstwem. Bez wątpienia zaszło między nami nieporozumienie.",
+      "kr_sha256": "a35ffaab3c600452f9392c084da4571a0b6d5599a7709e670c81ce2eabd71d8d",
+      "en_sha256": "a37470b752997b57e02011a6b0e479c2925e699994749b5fba1f0bf6ffec191b"
+    },
+    "dataList[id=65].content": {
+      "pl": "<Jak ty w ogóle oglądałaś streamy w autobusie…>",
+      "kr_sha256": "9c6dc988159906900169cd530550d9dd13bfe534f8515bf6703c288f92decdd3",
+      "en_sha256": "2ab2403a4292499771125e55280899f5ce35e4a26fd930bd42976d4f216bf7ff"
+    },
+    "dataList[id=66].content": {
+      "pl": "Mości Kierowniku, wiedz, że ja! Dopiero teraz czuję, że idziemy wykonać zlecenie godne prawdziwych Fikserów.",
+      "kr_sha256": "3e6c1a44e462a5db1daee4da8198e94a438dcde7a5e8f7ee952d9e853ac83553",
+      "en_sha256": "2bca8f2399925b4f5698640d27935868819fbdc7eb1c8eb8f5c16e9d7bcf250d"
+    },
+    "dataList[id=67].content": {
+      "pl": "Karać złoczyńców i ratować cierpiących - oto marzenie całego mego życia!",
+      "kr_sha256": "f777edef8e7b723f25d9e58207ba3786312a416a7a1d205fe42fc9d56031a15b",
+      "en_sha256": "f0ec0504ccdb3bb7ada01f7071bc67cca02b323469a9c326eaacaebfa1b3b8d1"
+    },
+    "dataList[id=68].content": {
+      "pl": "Mości Vergilius z pewnością rzeknie, że najważniejszym celem jest zdobycie Złotej Gałęzi, jednakowoż…",
+      "kr_sha256": "1a7594a794f9dc8ec4d9d1db0d5aaf799b41313bed585edf7894767439b3560a",
+      "en_sha256": "df0bbc65c13a79ca1ad828a839ba0dd5510f23029512f3813b6b71394871e778"
+    },
+    "dataList[id=69].content": {
+      "pl": "Choćbym miała to odłożyć na bok, rozprawię się z La Manchalandem!",
+      "kr_sha256": "f926a2925070c08225339bc6ecb35de947cec6ba16c2ad7f2d944273e940cd25",
+      "en_sha256": "ce09416e4dc7b916042197cb0c50a17b8944b68f00f176320a505c6d6c1df544"
+    },
+    "dataList[id=6].content": {
+      "pl": "Od dłuższej chwili jej nie widać. Ja panu pomogę. O co chodzi?",
+      "kr_sha256": "18d55a154b8d2c44a08abda6dfbebdcd1217864cecbe17c1aaa5bb080c7edd60",
+      "en_sha256": "0ba12a8c8af74b95bdf61a10e471cee755173251549e87b6608bdc90a1a619c1"
+    },
+    "dataList[id=70].content": {
+      "pl": "I uratuję wszystkich gości, co są w nim uwięzieni.",
+      "kr_sha256": "a3efeb1d09ae2cc62247d6b64b09d113c203718d533322b3058e6817a9ce35e0",
+      "en_sha256": "a482ed352d53f0fba0d289ade660b99f304d533350275a36d647e6f38d93361e"
+    },
+    "dataList[id=71].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=72].content": {
+      "pl": "Patrzę w milczeniu na Don Quixote, gdy to mówi.",
+      "kr_sha256": "ee6b27e1a23c29092a0f4bcda4cd279e07bb9babd8252d5326e9c36091a6604b",
+      "en_sha256": "70eabbd1299ee1061101071442a692bf412a973af41d49458374f5afad474421"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Tak jak mówił Hong Lu, zdawało mi się, że widzę w jej oczach błyszczące gwiazdy.",
+      "kr_sha256": "3f63f3e465edd109ea007713c74bc8647b1fdacf79f524af3db4f686e94caafd",
+      "en_sha256": "d9780654cb41740313222492198c07ba89c7557267cb5da005930d52ff59d320"
+    },
+    "dataList[id=74].content": {
+      "pl": "O. Tik-tak, tik-tak.",
+      "kr_sha256": "c352c0a98a3c60ed2ceec13c8c987fc2746fa75a6b48f7560a9d9755b45a2768",
+      "en_sha256": "20e8c6dfde6d8c1dd11b94ec7120b8f5fe4a2fe7e9fbb06a27a5ae9e9c5e37f3"
+    },
+    "dataList[id=75].content": {
+      "pl": "…Dante.",
+      "kr_sha256": "a5ca3fe321f84e11bad6af1cead13e2a3adfe06cdb5c446a80ff43174fb0154b",
+      "en_sha256": "8628cbc54bc0115a5dc650c4c565b95e769b3bb97ba9711a4d9f10f384858f74"
+    },
+    "dataList[id=76].content": {
+      "pl": "<Faust, szukałem cię.>",
+      "kr_sha256": "b10839d25934a686c9a66033172d07038e257f709edd72f801c783ee6a258b73",
+      "en_sha256": "5d18f2bc2c704568fbfe1ae096874acc555990f1488a13f25927eb9b716d3b63"
+    },
+    "dataList[id=77].content": {
+      "pl": "Zapewne musiał pan porozmawiać z panem Vergiliusem, jak widzę.",
+      "kr_sha256": "610405868cd3531ac3c21ef1a707e3b9cc99c5280536fb769b0c05549eaf6683",
+      "en_sha256": "3d03c23f7d7a95b91f4ca771d55d06e74ba0712ca7ba8d2a6fc0cd7d5943cdce"
+    },
+    "dataList[id=78].content": {
+      "pl": "<Hm…>",
+      "kr_sha256": "58b3ca248899e553c67871b9d15fa9925f3cc663ebd3a3f67f3b318ce5fffa92",
+      "en_sha256": "d846d7c40b40190b8ccf063014a62cd462309ce3f8d171b7ac1f686e0ac2d83a"
+    },
+    "dataList[id=79].content": {
+      "pl": "Brzmiało to tak, jakby nie mogło być innego powodu, żeby jej szukać, więc nie potrafiłem od razu przytaknąć.",
+      "kr_sha256": "684e34e34528f72c5437499c8d8422fa5ff106f433d4d2731851822eaad35991",
+      "en_sha256": "84fa433a18495611d649974e8b5c6207c416f454ca1b79b328876d7515de2e39"
+    },
+    "dataList[id=7].content": {
+      "pl": "<Hm…>",
+      "kr_sha256": "58b3ca248899e553c67871b9d15fa9925f3cc663ebd3a3f67f3b318ce5fffa92",
+      "en_sha256": "b477ef3ef15bb12edc1dfdb4ed4eb115b57307fb0e4b7cd1d413f882c6a67aa5"
+    },
+    "dataList[id=80].content": {
+      "pl": "…Swoją drogą, rzadko widuję ją sam na sam z Charon.",
+      "kr_sha256": "5343a4a50c71e84341494bdee9d78c861812bbd9cf9a390b10e72a6e093adaaf",
+      "en_sha256": "1ae3d22821b5c10e3392a1ec546fe32cfb409f860256e636c2a5505b3633c061"
+    },
+    "dataList[id=81].content": {
+      "pl": "<Co robiłyście?>",
+      "kr_sha256": "eb2649828b3050fdded2f8075ee716450cf2873d5236a7c660b5f0204d7ec2a1",
+      "en_sha256": "92f157588faff824f7e966ecdc40b5d7df8d6e0ab7f5fbba2aa5ab4005655b9f"
+    },
+    "dataList[id=82].content": {
+      "pl": "Wykonywałyśmy z Charon rutynową procedurę.",
+      "kr_sha256": "ce23f584eaa6a28feb55e2568b50b30ff0c69bdfe38ed371d2795cb693ac8333",
+      "en_sha256": "586e1202bad8969b6360abfdddfa5aa23bbd1f65f001aa18d63c79cc21f19875"
+    },
+    "dataList[id=83].content": {
+      "pl": "Jest pewne badanie, które należy przeprowadzać regularnie.",
+      "kr_sha256": "11be60456a1ae977d6862c6519d353524b4611e5c32cc214a5912717a787dc6b",
+      "en_sha256": "f4137e9e5d20efba582ff41a6e1bb06deea02b7c0aa959a7e27ee1a7b8d34588"
+    },
+    "dataList[id=84].content": {
+      "pl": "<Jakie badanie?>",
+      "kr_sha256": "86f4ea1b065c2450056b8a1ec891677828782574479fd93574abe9c23ff81dc1",
+      "en_sha256": "ee68a6c4d1b86ceabff30f62d3e6166de1d017a28816ef906e6fa9e34f4da187"
+    },
+    "dataList[id=85].content": {
+      "pl": "…Obejmujące przede wszystkim sprawdzenie normatywnej skali wiązań organicznych istoty szarej oraz jej aktywności w reakcji na stymulację elektryczną. Ponadto wahania ciśnienia śródczaszkowego pod wpływem bodźców zewnętrznych, utrzymanie prawidłowego rozkładu przepływu krwi…",
+      "kr_sha256": "8ceb9c6f2c2248944e4d9032e904659bcbd7eb87a82ead12f336a03ea2512e6d",
+      "en_sha256": "2c8d1396bb3d067333d063f3c6b05773da3f199af2bb46a7d24839823107df72"
+    },
+    "dataList[id=86].content": {
+      "pl": "<Ach…>",
+      "kr_sha256": "4ca396cbb7c43df3ee8a754101fe981afbbef925971c52f5bb59c17d018a0bfd",
+      "en_sha256": "fe70ea120f886a5a498001e0a7fda2b6ff00b741c9673c89380793bcaa0eda2f"
+    },
+    "dataList[id=87].content": {
+      "pl": "…Na tym poprzestanę.",
+      "kr_sha256": "46c740e657a6293a7fd403e505b18f28770c79d4668ea4a910f0fddc24cf14ab",
+      "en_sha256": "0135aab42fb40e2376ed92e22be51fb1e49108ed22fb624828987ba558ac00b9"
+    },
+    "dataList[id=88].content": {
+      "pl": "…Ja sam nie jestem w tym mistrzem, ale znów sobie uświadamiam, że i Faust nie należy do osób, którym rozmowa przychodzi z łatwością.",
+      "kr_sha256": "376c3ea3cde901542cf17ad24602cab17d020b9905569da7d958a270e66f2eca",
+      "en_sha256": "6151c94ca49b3a0e116b36b9550d9844632590d9f977804e5a98511c4b201b2f"
+    },
+    "dataList[id=89].content": {
+      "pl": "Moi pasażerowie mówili, że idą do parku rozrywki.",
+      "kr_sha256": "9ae5518ab0d8b6b96500858dc1854c754d30d07301480c7a862f3fc4d330d238",
+      "en_sha256": "65afd6143298bc3cf3f1edb9059458618382226d2d7167ae44b227fd9dd43d03"
+    },
+    "dataList[id=8].content": {
+      "pl": "Szukałem Faust, żeby przekazała moje słowa, ale nigdzie jej nie było…",
+      "kr_sha256": "b0d538b2d2707650c43e448e1d5bf03d5fb4742c8e4c222d95ead78315cba2ab",
+      "en_sha256": "9e26ebbf28f0b84bc3103843cedebb763a35ed3a2566bb4a086e9e772062b86e"
+    },
+    "dataList[id=90].content": {
+      "pl": "Park rozrywki. Fajniejszy niż autobus?",
+      "kr_sha256": "8d38d3b6c55e1975a24711a7806d8e654d88e976cde9c1d5765d1d192a63dcd9",
+      "en_sha256": "9f72154f7ce7ec699ce9d5fb91280d5a77bdc4d6e7278aaa015a7966cd05b2cc"
+    },
+    "dataList[id=91].content": {
+      "pl": "<Nigdy w żadnym nie byłem, ale chyba tak.>",
+      "kr_sha256": "e74573b2dc6ca981c3a4250d6c93c276bb1725490abc4b6bd2ceef82c705a9f6",
+      "en_sha256": "203a1f7b6d0c087497f4672bf07d9173a23ab88bbe45d76cbd6d21863c7716fa"
+    },
+    "dataList[id=92].content": {
+      "pl": "Przyjmuje się, że u osób przebywających w parku rozrywki tętno wzrasta średnio około półtora raza.",
+      "kr_sha256": "baadd94578c9809bc09853ddd1da571cea2744e7209e95660bd7a9f1f5878c7d",
+      "en_sha256": "3e15fc3b0a6efdd95884cc55439bd63e614f726c9a8bba75cc7c72de356f43d1"
+    },
+    "dataList[id=93].content": {
+      "pl": "Czemu?",
+      "kr_sha256": "fd7b0d2da76a76ea02c72a4e18e7490fc8a851a07f870761de786b99af42eeac",
+      "en_sha256": "5d8a995a6fa7cf7c577cc9d49ca9e00d4aee4d0bcd5e2ad5caff27e2a8097276"
+    },
+    "dataList[id=94].content": {
+      "pl": "Ponieważ jeżdżą one urządzeniami zaprojektowanymi celowo, by wzbudzać podekscytowanie.",
+      "kr_sha256": "be93a73b9eb6f94f1fe9b977e3ac5566069daaaea3da7985c505a02c0c0bc7fe",
+      "en_sha256": "89a3446e8c1aea39f47217584dc23246c308bca12a0c6a3a14b3b9f8e9a1e3d4"
+    },
+    "dataList[id=95].content": {
+      "pl": "Do najbardziej typowych należą podobno urządzenie, które unieruchamia pasażerom ręce i opuszcza ich o sto metrów w trzy sekundy, oraz urządzenie naśladujące pociąg, który gwałtownie zjeżdża po stromych spadkach.",
+      "kr_sha256": "e08c5d60c2e32ac4e878b5d5e16f8570f4bf1cc0bdddfa532d0d3bebd1d4f1ba",
+      "en_sha256": "47e5cdaa010fba7603816fdb2f8acc419e7b7e810d5ef087ef005410832dc92d"
+    },
+    "dataList[id=96].content": {
+      "pl": "To. Brawurowa jazda.",
+      "kr_sha256": "a22833cf2a492f696680b0f4390559f31a6bd7e6497aec2b4c6cb3f2547a3ed4",
+      "en_sha256": "5795d1370034d29d14d2a61717d19c14cce216413e0c12950391cd5f586c8d1d"
+    },
+    "dataList[id=97].content": {
+      "pl": "Kierowca jeździ gorzej niż Charon. Na pewno.",
+      "kr_sha256": "3fd3beb6290a3998c8c4d1d4f999a0cdaf924f0c9fe3ad09eea468fe9c2a87d7",
+      "en_sha256": "49d9eeda92f8148dfcbb6e08665feac8d30f61e53b7a65342475dc1910037973"
+    },
+    "dataList[id=98].content": {
+      "pl": "Możliwe.",
+      "kr_sha256": "1dfece151a169e9c01a9afdb479ffa593d5fda8f3749d101b9ac8e7111926764",
+      "en_sha256": "a627919d78ec4cce6252b297f0ffb7f02eeadb3fdd6767d973b2e0b936c5efd0"
+    },
+    "dataList[id=99].content": {
+      "pl": "Czy akurat Charon może komuś wytykać brawurową jazdę…",
+      "kr_sha256": "0ad1275a34d1d3a5fe57ce767779cebb9cf203212307d072a0d135e3bfb165f7",
+      "en_sha256": "a1addf039f8d35c99b3f5686264a49b6614314beae1badc0f7c03743b5e7387a"
+    },
+    "dataList[id=9].content": {
+      "pl": "…a że Hong Lu, który akurat nigdzie się nie oddalił, życzliwie mnie zagadnął, postanowiłem poprosić o pomoc jego.",
+      "kr_sha256": "54492da6dd97e14e3739f8a0a3011eb2d9a9c239ec8bec7412e7fd301f564262",
+      "en_sha256": "e9667924788cddd064923ca142700d93ff9da97ec95c4e761c6aae50f8d48981"
+    }
+  }
+}

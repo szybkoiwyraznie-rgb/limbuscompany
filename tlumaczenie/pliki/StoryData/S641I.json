@@ -1,0 +1,44 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<…Vergilius?>",
+      "kr_sha256": "7769b145cbb3e17157576aeabb495e8634c5b45dded3ec4c029bf1d2334bbb73",
+      "en_sha256": "ac9f9550e7ee58957005d0af0ef99018f4b9baa4d701c9884604055d778a9b1d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Co jest… Chyba nie mam jakichś zwidów, co?",
+      "kr_sha256": "2fae870becadb55ffb45466ec1a7d682651e077ff8ee89e3cd3b8c1f555d52bf",
+      "en_sha256": "0d852eb05d4ac4c4f1a0a7a2b05b77b9caefa1d494cac5211ade6b16b6858bfd"
+    },
+    "dataList[id=2].content": {
+      "pl": "To był ten sam Vergilius, któremu dotąd było zupełnie obojętne, co nas spotyka, i który nigdy się nie wtrącał…",
+      "kr_sha256": "c730a579fc0e173b3b33c82f272a16cb2b4a3a82cb29ed61a80b78aca8003ed2",
+      "en_sha256": "14d7616a2a8ca6aa79ce187ee5a5da83a92d0eab963b43a28bb58d6c830d439d"
+    },
+    "dataList[id=3].content": {
+      "pl": "…a teraz szedł przez cały ten chaos w głąb piwnicy.",
+      "kr_sha256": "b161dac9c7ad63baf51f9701751eed07c2fb4038c19466b2f1603a1f98bb5372",
+      "en_sha256": "26b23e44db15cbba5044d0a630f4d1af610394be6d3a0aef959d948575586b13"
+    },
+    "dataList[id=4].content": {
+      "pl": "M… mości Barwny Fikserzeeee…",
+      "kr_sha256": "97e3a52b7657416031fd87e3a5cf337696e2e25b520c35c133a5769eb95f97e6",
+      "en_sha256": "6d3ce031e8febad517f1fd7175aad005509060abd2dddb1a400d1f1ee7fe5cc0"
+    },
+    "dataList[id=5].content": {
+      "pl": "Zda mi się, iż zmysły mi się mącą i śnię… Czy to zaiste ty, mości panie? Czy mogę choć raz uszczypnąć cię w policzek?",
+      "kr_sha256": "b6049b41d839974f11fb8eb2f5e817a7b98fd548e0847d10331eecaf8d7cd6ce",
+      "en_sha256": "e206bc96d7258c50a5f0edbe748a0fa9a7d0dee51544e1d45ef3a821ed7cd037"
+    },
+    "dataList[id=6].content": {
+      "pl": "Widzę, że jeszcze się trzymasz. Masz nawet siłę gadać bzdury.",
+      "kr_sha256": "e683fdc7e53f0eb1b7a26e46fe86c18ca44218f65caa81b40df2d46994cabee1",
+      "en_sha256": "469f5f4bb2ce46c97989f9647527385c7250996998585c3457d533b95d0131ca"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ooo… Skoro tak lekko rzucasz kąśliwe słowa, toś zaiste nasz Barwny Fikser!",
+      "kr_sha256": "c0d90264b4be0a4c5fe494484f596518ba08ab1e0e6dc84255b6d4371e502f11",
+      "en_sha256": "ebd83f04c3ccede2be5aa8f93d375883588e439c295987ccb3474dd8399f9098"
+    }
+  }
+}

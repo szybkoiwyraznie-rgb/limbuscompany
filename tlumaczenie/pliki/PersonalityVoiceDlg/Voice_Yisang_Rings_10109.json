@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10109_1].dlg": {
+      "pl": "Khh…",
+      "kr_sha256": "838384a0d1b765f8ed31a4172fd6fb547fcbd1b44e805df3957de939ef8f06a1",
+      "en_sha256": "f4015e5f87ea8c70d4fb09837bbf7d5b6d8b824d228d20e8fefd3e1aec6b5790"
+    },
     "dataList[id=battle_clear_10109_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10109_1].dlg": {
+      "pl": "Nie było źle. Choć wolałbym mieć jeszcze kilka okazji, by powodzić pędzlem…",
+      "kr_sha256": "534e4c39b89b0fb6b6343b9b2832b5aee5604887033096f3c39a4e0ab335368d",
+      "en_sha256": "b2557da59bdfc27ff035a060c11e3244bc1764a8ddea03c1a4b2c177f1318ab4"
     },
     "dataList[id=battle_clear_ex_10109_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10109_1].dlg": {
+      "pl": "Czyżby powstało arcydzieło… Uff, aż drżę z niecierpliwości, jaką ocenę wystawi mu pan Maestro.",
+      "kr_sha256": "ceb761be024471f8c0a151155dde2b65407179b57da599c2583596a4da46a57a",
+      "en_sha256": "15765329cf1c68a21f10ea4b5484e7c2757a85b1e34ee172e158cec8e5678f06"
+    },
     "dataList[id=battle_dead_10109_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10109_1].dlg": {
+      "pl": "Umrzeć, tworząc dzieło… to dopiero… śmierć… idealna…",
+      "kr_sha256": "70b77d3e721cffe40b6c068129cd08e044edb82173c4daec19ae0203f6ca4b62",
+      "en_sha256": "bc3f566e3bfc12c867a3b1a051c5696d3e4f588c77205ffb1877daa13e8d06ed"
     },
     "dataList[id=battle_defeat_10109_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10109_1].dlg": {
+      "pl": "Fatalnie… Tworzywo zniszczone, natchnienie dawno uleciało. Od dawna nie czułem się tak upokorzony…",
+      "kr_sha256": "0ab12a86f3de9a04f8d5b7d49a8777a09ac287ef3b3ccdc492ce9b19cdadbbbd",
+      "en_sha256": "33829452870fa290c3716d25e4efc02952fff8e3dcc0c2bb2eb9514b6c1e85ff"
+    },
     "dataList[id=battle_endcommand_10109_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10109_1].dlg": {
+      "pl": "W punkt!",
+      "kr_sha256": "b47b0bac8defa8eac9810662babb2bb2c493f779a689d83f511b3e08514b38ba",
+      "en_sha256": "c225a63edce8d48a3bd4cb11e409f8705241b27853a1cdc5d73f185161ecc3ed"
     },
     "dataList[id=battle_enemy_break_10109_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10109_1].dlg": {
+      "pl": "Krzywe.",
+      "kr_sha256": "992297615f762af25ffbe482a4b58205faff727858138659a4671afe9c6db541",
+      "en_sha256": "47f75d21ab7f8ac3c54ac43e29af3b616abae2e03872621223e0da211d2f06b3"
+    },
     "dataList[id=battle_kill_10109_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10109_1].dlg": {
+      "pl": "Czyżby wreszcie ukończone?",
+      "kr_sha256": "4801e9815fec158659ce452affe25976669bdf6b771ed0df8d6e9b05c3e20ba4",
+      "en_sha256": "0f2b79a356e4cd42c31c85b2e0ed3b43602c52c94bdace6ed256545d31576b07"
     },
     "dataList[id=battle_select_10109_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10109_1].dlg": {
+      "pl": "Ma pan jakieś zdanie o moim dziele?",
+      "kr_sha256": "588dab36c48e7cba4d76aff949ed44e3d869bbb6f5c3a30a6337589570596195",
+      "en_sha256": "6f18b33fa926c079bae974e0d9220c7825344d74b4af90c1fee0bff31274621f"
+    },
     "dataList[id=battleentry_10109_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10109_1].dlg": {
+      "pl": "Doprawdy, cóż za podniecenie.",
+      "kr_sha256": "62fd95bedbcdbafcec2c689d35a1c21a3c962e1577b94e16fa566118b092e2bf",
+      "en_sha256": "4d660cd9f6627d0cf8c94cf0eadef1a4abb9eafcdea9bf191813ca3060c56677"
     },
     "dataList[id=choice_fail_n_10109_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10109_1].dlg": {
+      "pl": "Hm… czyżby oblane…",
+      "kr_sha256": "e833597347ead455533a7665741adca93fe6a6f415bd0287a8d8ad04d7c69241",
+      "en_sha256": "eb0f3ad4a83b0dac671334e3f7cb1968c25fced3de63e59cefee292539f25bad"
+    },
     "dataList[id=choice_success_p_10109_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10109_2].dlg": {
+      "pl": "Zaliczone, jak widzę.",
+      "kr_sha256": "2660c0c1cbae2b55775e053e834ff0d2a38f533a2b0ccb287d80e81b7e23ffde",
+      "en_sha256": "2f2901e14e20184657ae8e60979930011ebde9d132fdcd79e7f662ed39a1248d"
     },
     "dataList[id=formation_10109_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10109_1].dlg": {
+      "pl": "Czy tworzywo gotowe?",
+      "kr_sha256": "544b945cf954c78f8592e03518966fc26aa07d354069225b7e60f56f2e4d4071",
+      "en_sha256": "12e9f830d4e387693176658951de9463c16c83c78e164af6589bb0fcd0ba646c"
+    },
     "dataList[id=gacksung_10109_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10109_1].dlg": {
+      "pl": "Ach, pan także był ciekaw chwili oceny? Proszę tu podejść. Wskażę kilka rzeczy wartych obejrzenia.",
+      "kr_sha256": "74d522b04fb99307acd4793a80aaa292a28e0ef1519d59eb853a0bbc964ba068",
+      "en_sha256": "296e3c68191a60b23f97ffdf0b2fa937e2951507bf56361bf0bd475cfb86252e"
     },
     "dataList[id=get_10109_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10109_1].dlg": {
+      "pl": "Czy Kierownik zechce przynieść mi nowe natchnienie? Jeśli nie… szczególnie mnie to nie zajmuje.",
+      "kr_sha256": "72f1970d63913c512ad3f91b41ba24da19c8fab5ea4ce3ac2983e55f79df8a39",
+      "en_sha256": "d5481db9f4bc95b9859da4690647be2c73a08640ca83cc4a3ff8307781aa093d"
+    },
     "dataList[id=lobby_morning_10109_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10109_1].dlg": {
+      "pl": "Proszę nie rozsuwać zasłon. Nie chcę, by nagły blask poranka odebrał gęstość punktowi, na którym przed chwilą się skupiałem.",
+      "kr_sha256": "8e65913ee55e2a3c0e1e1a3a99cdff7ef5b507b3ec10ac8d1e86949602acd603",
+      "en_sha256": "8b0419baecbe99d9e2848bd67bd89dc5bac232c7cdc3dda185fb0766c554e6e6"
     },
     "dataList[id=lobby_night_10109_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10109_1].dlg": {
+      "pl": "Wyśpię się po śmierci. Gdy życie ustaje, w tej samej chwili rozwiewa się i sposobność tworzenia. Toteż każdą chwilę należy w całości oddać dziełu.",
+      "kr_sha256": "e7b63c9d0a6489e181a5a422d0b475f924ed354a51b7d9dd80a0b202ffcb8661",
+      "en_sha256": "737e4aa97f363cd5c57767f193c48acaa7e39afd4f1e95dca9fa964ab53356c1"
+    },
     "dataList[id=lobby_noon_10109_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10109_1].dlg": {
+      "pl": "Jakże byłoby dobrze, gdyby istniał posiłek, który odżywia w pięć sekund. W tej chwili, co dzieli dzień na połowy, marna czynność zwana jedzeniem kradnie czas przeznaczony na tworzenie…",
+      "kr_sha256": "0e3df8ebf317f76aae78323e9947eade2bbb491a780b6f3f6d2e4253187abe64",
+      "en_sha256": "98c28f47e1557bf0a1702a7e3d5322b184180eb36ca032ce300c611528e5e075"
     },
     "dataList[id=neglect_10109_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10109_1].dlg": {
+      "pl": "Hm. Nie będę przeszkadzał w czasie namysłu. Dobrze wiem, jak jest cenny.",
+      "kr_sha256": "9420b5ccf0c9778b1ebef94f636027370d28b164347aa8eda53ed61fbab57fb8",
+      "en_sha256": "46e6af8b2af1bc5428b211903cb173765ffff9d83fe7c7a0e4b0a957e8bb88b4"
+    },
     "dataList[id=smalltalk_10109_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10109_1].dlg": {
+      "pl": "Choć jestem ledwie praktykantem z jednym zwojem pierścienia, obowiązków mam niemało.\nSumiennie wykonywać zadania zlecone przez Maestra i oceniać błahe dzieła, które przynoszą mieszkańcy.",
+      "kr_sha256": "d35935bdaa89725f6c54dd62c820c885ae152af3f7e55f05ffa0eaefd27011d1",
+      "en_sha256": "f4d670e1fd87c6139c701f8adff4fb039e9f1ee44954bf8f292acca6f990460a"
     },
     "dataList[id=smalltalk_10109_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10109_2].dlg": {
+      "pl": "Czy jestem niezadowolony… W przeciwieństwie do swobody, z jaką mogę wodzić pędzlem, nieco mi doskwiera, że muszę wbrew sobie chwalić dzieła Docentów, z których wartością trudno mi się zgodzić.\nTo wszakże ledwie drobna skaza, niczym pyłek.",
+      "kr_sha256": "6ed76be87069990701e7a6d8401881e69ff505c3484f37aafb65d16cebcef5b5",
+      "en_sha256": "b24628c61ba91e68cb68aac3f379fe4c05d42a9bb4742e76e2486c9bed7c7ab8"
+    },
     "dataList[id=smalltalk_10109_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10109_3].dlg": {
+      "pl": "O przeszłość nie trzeba zbytnio dbać. Dzieła i wgląd nieustannie się rozwijają.\nAch, cóż… stworzyć coś na nowo, reinterpretując dawne dzieło, mogłoby być wielce zajmujące.",
+      "kr_sha256": "eb23d3ff98a6ba74d2fab309b5ffbee533c23f6ab3adec9e948dcc76896b854d",
+      "en_sha256": "a5fafce0af61fd2cc9f2be2f104326acf87c5d3e557715ef4d47320be4964f83"
     },
     "dataList[id=smalltalk_10109_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10109_4].dlg": {
+      "pl": "To oblane, hm… to też oblane. …Ach! Ty, B+. Jedyny lotos, co lśni w tej brudnej wodzie.",
+      "kr_sha256": "322e74e4490f3b0d63fdb34308ae83995285823095960178ad4f8f238573fc8a",
+      "en_sha256": "99d3ea39641c0cf8bbed544de1ab4a3877b17705ac9e595909f76b097e06a33e"
+    },
     "dataList[id=smalltalk_10109_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10109_5].dlg": {
+      "pl": "Twoje dzieło i to, jak chwytasz natchnienie, całkiem przypadły mi do gustu. Tym razem sam domaluję to, czego brakuje… więc następnym razem przynieś coś, co zdumi mnie jeszcze bardziej.",
+      "kr_sha256": "415018bda0f363e316e79164bffb8c19c870060a4fee051a9b54bfa230e1caaf",
+      "en_sha256": "019dca37fa9fa01054b81c3895627178470028a06c267b685a3a8226239b4653"
     }
   }
 }

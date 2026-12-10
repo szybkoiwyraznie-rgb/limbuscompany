@@ -989,30 +989,30 @@ Gdy przekształca [Drżenie] w [Drżenie - Rozpad] efektami własnych Umiejętno
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Now, we will proceed to review the contract with mutual attendance of both parties. Let's not do anything stupid and waste each other's time, yeah?
-- **Poranne powitanie:** Quit naggin' me... it's only the morn. I've got five different contract attendances lined up today, so let me rest the morning away at least.
-- **Popołudniowe powitanie:** Next.. we will review... Please, as a participating intermediary, I cannot permit the attendees to consume food in the middle of a contract write-up. Get somethin' to eat later.
-- **Wieczorne powitanie:** You there, wake up. We haven't even gone over the most important clauses yet. Yeah, yeah. I want to head home as much as you do, so cooperate. Yeah?
-- **Rozmowa 1:** The Öufi's primary field is mediating and observing contracts. If any poor sod refuses to carry out the terms, or obstructs the contract fulfillment... hmph, then we'll be forced to make them comply.
-- **Rozmowa 2:** Can't say I enjoy this overly posh, uncomfortable clothing, but... these apparently represent the authority of the executors of a contract, or something along those lines. Well, since I can't be caught out of uniform... I suppose I'll have to get used to it. And it *is* quite posh.
-- **Rozmowa 3:** Weapons of the Öufi specialize in amputation. It is an important part of our job to execute those that have failed to carry out the contract, or those who have broken any relevant regulations. Or so they say.
-- **Rozmowa po synchronizacji 1:** Well... I suppose it is what it is. You should have submitted a formal complaint instead of screamin' and throwin' a tantrum before everyone else during the contract. That's obstruction.
-- **Rozmowa po synchronizacji 2:** A contract overseen by the Öufi, no matter the conditions, must be fulfilled. It cannot, and should not, fall through. ...Even if it means that there must be blood.
-- **Bezczynność:** ... Total silence may also count under negligence to properly review the contract. Say something.
-- **Synchronizacja:** That was your final warning. Now, as obstruction of contract execution has been observed, I am compelled to... beat the shite out of you all!
-- **Wybór do składu:** Another broken contract, eh?
-- **Wejście na etap:** I am in attendance.
-- **Wybór w walce:** An unauthorized involvement of a third party is also prohibited.
-- **Rozpoczęcie ataku:** I told you to watch yourself!
-- **Przełamanie wroga:** You better start listening now.
-- **Przełamanie:** Agh...
-- **Pokonanie wroga:** Now that's one less obstacle in our way.
-- **Własna śmierć:** You can kill me... but the Öufi will ensure that... the contract is executed to its full extent..
-- **Udana próba:** As stipulated in the contract.
-- **Nieudana próba:** ... Did I misunderstand the terms of the contract?
-- **Zwycięstwo:** The consequences for an obstruction of contract execution will be carried out no matter what. There will be another from the Öufi... so look forward to it, hmph.
-- **Zwycięstwo EX CLEAR:** Attendance completed. Since the contract's been carried out to the letter... there ain't much else for me to do here!
-- **Porażka:** Another contract fell through. Haah... this doesn't even get reflected in the performance reviews. Tsk, I suppose I should move on to the next case soon.
+- **Pozyskanie Tożsamości:** No to przystępujemy do przeglądu umowy w obecności obu stron. Nie odwalajmy żadnych numerów, co?
+- **Poranne powitanie:** Nie marudź od rana… Mam dziś pięć umów do nadzorowania. Daj mi chociaż rano odpocząć.
+- **Popołudniowe powitanie:** Następny punkt do przeglądu… Przykro mi, ale jako pośrednik nie mogę zezwolić na spożywanie posiłków w trakcie zawierania umowy. Obiad zjesz potem.
+- **Wieczorne powitanie:** Ej, ty, nie przysypiaj. Jeszcze nie sprawdziliśmy najważniejszego punktu. Też chcę szybko skończyć i iść spać, więc współpracuj…
+- **Rozmowa 1:** Robota Öufi to pośrednictwo i nadzór przy umowach. A tych, co nie chcą ich wykonać albo w ogóle w nich mieszają… phi, uczymy posłuchu i tyle.
+- **Rozmowa 2:** Te powłóczyste, duszne ciuchy specjalnie mi się nie podobają… ale podobno symbolizują autorytet tego, kto egzekwuje umowę, czy coś w tym stylu. Zdjąć ich po swojemu nie można, więc trzeba przywyknąć… Fakt, że wyglądają szykownie.
+- **Rozmowa 3:** Broń Öufi jest przystosowana do odcinania. Podobno najważniejsze jest wykonywanie egzekucji na tych, co nie wypełnili umowy albo złamali regulamin.
+- **Rozmowa po synchronizacji 1:** No… wyszło, jak wyszło. Jak coś ci się nie podoba, to się składa pisemną skargę, a nie wrzeszczy i przeszkadza w umowie.
+- **Rozmowa po synchronizacji 2:** Umowa nadzorowana przez Öufi musi zostać wykonana. Nie ma prawa się rozjechać. Żadna umowa. …Nawet jeśli to obietnica, przez którą ktoś przeleje krew.
+- **Bezczynność:** …Milczenie również uznaje się za nierzetelny udział w przeglądzie umowy. Powiedz coś.
+- **Synchronizacja:** To było ostatnie ostrzeżenie. Od teraz, za utrudnianie egzekucji umowy… wszystkich was spiorę!
+- **Wybór do składu:** Znowu jakaś umowa się rozjechała?
+- **Wejście na etap:** Przystępuję do nadzoru.
+- **Wybór w walce:** Wtrącanie się osób trzecich w trakcie egzekucji też jest zabronione.
+- **Rozpoczęcie ataku:** Mówiłem, żebyś uważał!
+- **Przełamanie wroga:** Lepiej się posłuchaj, póki czas.
+- **Przełamanie:** Kh…
+- **Pokonanie wroga:** Jeden mąciciel mniej.
+- **Własna śmierć:** Nawet jak… zginę. Uff, Öufi i tak… dokończy egzekucję.
+- **Udana próba:** Zgodnie z umową.
+- **Nieudana próba:** …Źle zinterpretowałem umowę?
+- **Zwycięstwo:** Kara za utrudnianie raz rozpoczętej egzekucji… zostanie wykonana przez Öufi, choćby nie przeze mnie. …Wyczekujcie, phi.
+- **Zwycięstwo EX CLEAR:** Nadzór zakończony. Wykonanie zobowiązań zgodnie z umową potwierdzone. No, wszystko załatwione!
+- **Porażka:** Znowu jedna umowa zerwana. Ha… Tego nawet nie wpiszą do wyników. Tsk, trzeba lecieć do następnej sprawy.
 
 ### 00 Fikser Biura MultiCrack — Heathcliff
 
@@ -1126,30 +1126,30 @@ Licznik [Ładunek] Sojusznika przydzielonego na 1. pozycji +5
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Today's slow as shite, innit...?
-- **Poranne powitanie:** Hopefully there's a field contract waitin' for us at the Office. Beats having to sit on my arse all morning in there.
-- **Popołudniowe powitanie:** Enjoy your lunches, lads. I think I'll get a little shut-eye in the office.
-- **Wieczorne powitanie:** You wanna know why I've the long face when it's time to clock out? 'Cuz clockin' in again tomorrow sounds downright dreadful, that's why.
-- **Rozmowa 1:** X Corp. alloy upper crust excavation contract? Well, I suppose that's alright for some mindless grindin'... Are they renting us their excavation gear?
-- **Rozmowa 2:** I equipped something to expand my eardrums' audible frequency or what have you, but they amplify all kinds of noise... it's gettin' real irritating. Maybe I should swap 'em out for something else? But the cost... tsk, I suppose it'll work out somehow.
-- **Rozmowa 3:** Oi, clock. Wanna see something as neat as that burning head of yours? I can move my forearms on a vertical axis. Human elbows can't do that, yeah? Have a gander, look~!
-- **Rozmowa po synchronizacji 1:** The MultiCrack Office accepts applications only from Fixers with prosthetics. Somethin' about how having prosthetic bodies helps dull the fear in combat, I think. Well, that's exactly how a lot of 'em bite the dust. How are they to know where they're hurt without pain?
-- **Rozmowa po synchronizacji 2:** Our business trip is to... huh, T Corp.? That's where that manor is. Well well well, now that I've found me a respectable career, I should— ... Haah, ain't worth it. Why the hell did I even think about going back to that bloody dreadful manor? There's... absolutely no reason for me to crawl back into that hole.
-- **Bezczynność:** ... Yaaawn.
-- **Synchronizacja:** Oi, hey... This one's dead! Really, did you seriously kick the bucket from getting a few holes punctured on your torso?
-- **Wybór do składu:** Ooh...! Is it a field contract?
-- **Wejście na etap:** Woah, hang on... I ain't fully charged yet.
-- **Wybór w walce:** Come on, out with it.
-- **Rozpoczęcie ataku:** Outta my way! Let me at 'em first!
-- **Przełamanie wroga:** Now sit tight, you...
-- **Przełamanie:** Huh...?
-- **Pokonanie wroga:** Oi, you dead already?
-- **Własna śmierć:** Huh, didn't think this would kill me...
-- **Udana próba:** I think this is how it's 'sposed to work... ah, I did it.
-- **Nieudana próba:** Oh bollocks, I fried my circuitry. Why'd you make me do this?
-- **Zwycięstwo:** We did finish the contract but... hm, how should I put this? It ain't very... fulfilling...
-- **Zwycięstwo EX CLEAR:** Right-o, I think our clients'll be right chuffed to see how much we've wrecked'em. Let's head back.
-- **Porażka:** If you ain't sure if it's okay to say something, then say nothing. I'm already irritated as it is from this botched contract...
+- **Pozyskanie Tożsamości:** No… ależ ten czas cholernie zasuwa…
+- **Poranne powitanie:** Oby w biurze od razu czekało jakieś zlecenie w terenie. Wszystko lepsze niż kiszenie się tam przez całe przedpołudnie.
+- **Popołudniowe powitanie:** Idźcie sami na lunch. Ja tam… się zdrzemnę.
+- **Wieczorne powitanie:** Czemu mam minę jak na pogrzebie, skoro już fajrant? Bo jak pomyślę, że jutro znowu tu przyjdę, to mi się rzygać chce.
+- **Rozmowa 1:** Zlecenie na wydobycie stopu dla X Corp.? Jak tylko górne pokłady, to niezła robota, przy której nie trzeba myśleć… Sprzęt do kopania pożyczą?
+- **Rozmowa 2:** Rozszerzyłem sobie ten zakres słyszalności bębenków czy jak mu tam, ale tylko jest głośno, a pożytku żadnego, żadnego. Wymienić na coś innego? Koszty… tsk, jakoś to będzie.
+- **Rozmowa 3:** Ej, zegarku. Pokazać ci coś równie dziwnego jak ten twój płonący łeb? Ręka-proteza, nie to co ludzka, ma przedramię, co lata w górę i w dół! Patrz~ O, tak!
+- **Rozmowa po synchronizacji 1:** To całe Biuro MultiCrack przyjmuje tylko Fikserów z protezami. Że niby ci z protezami nie pękają w walce czy coś. No i sporo z nich przez to zdycha. Rany nie bolą, więc nie wiedzą nawet, że coś im się w ciele popsuło, aż tu nagle leżą martwi.
+- **Rozmowa po synchronizacji 2:** Wyjazd mamy do… Co jest, do T Corp.? To przecież niedaleko tej rezydencji. Skoro znalazłem sobie całkiem porządną robotę… Ha, nie, nieważne. Że też w ogóle przyszło mi do głowy wracać do tej przeklętej nory. Nie mam… żadnego powodu, żeby tam znowu iść.
+- **Bezczynność:** …Aaach.
+- **Synchronizacja:** Co jest… Gnojek dostał parę dziur na przewiew i już się przeniósł na tamten świat?
+- **Wybór do składu:** O…! Zlecenie w terenie?
+- **Wejście na etap:** Ej, ej, czekaj… Jeszcze się nie naładowałem.
+- **Wybór w walce:** No co, masz jakąś sprawę?
+- **Rozpoczęcie ataku:** Z drogi! Ja pierwszy!
+- **Przełamanie wroga:** Siedź grzecznie…
+- **Przełamanie:** Hę…?
+- **Pokonanie wroga:** Ej, chyba już nie zdechłeś?
+- **Własna śmierć:** Ha, to mnie zabiło…
+- **Udana próba:** Chyba to była ta funkcja… O, poszło.
+- **Nieudana próba:** Cholera, obwody się spaliły. Po co mi każesz robić takie bzdety?
+- **Zwycięstwo:** Zlecenie niby wykonane, ale jak by to powiedzieć… nudy…
+- **Zwycięstwo EX CLEAR:** Chyba rozwaliliśmy mniej więcej wszystko, to wracajmy, szybciutko. Zleceniodawca powinien być zadowolony.
+- **Porażka:** Nie dorzucaj gadania, bez którego można się obejść, bo mnie tylko wkurzasz. I bez tego wkurza mnie, że zawaliliśmy zlecenie…
 
 ### 000 Wild Hunt — Heathcliff
 
@@ -1420,34 +1420,34 @@ Dla celów bez Poczytalności ten sojusznik nakłada o 1 więcej Mocy i Licznika
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** I have returned once again. To face Catherine... and the accursed wretches of the manor.
-- **Poranne powitanie:** I stir awake early to the morning of the forest. Especially as the sun rises over a nightmare; in that nightmare, Catherine... fades away. And always, I...
-- **Popołudniowe powitanie:** They must be serving that milksop 'Young Master' a cup of luncheon black tea by now. Heh heh... I'm sure the stump of his arm I mauled off his torso... aches.
-- **Wieczorne powitanie:** Though they have never once invited me to their dinner banquets, Catherine would always visit me with food she took from the kitchen. ... All meaningless recollections of the bygone days, now.
-- **Rozmowa 1:** A timepiece, is it? Good. The 'promised' hour is nigh... I shall keep you in my sight. Patience was never Catherine's strong suit, after all. ... Yet I do not know if she could bring herself to welcome me when I have changed so much.
-- **Rozmowa 2:** This place is rather silent for a forest, isn't it...? That is because I have made all living things here mine. In that silence, memories of Catherine return... and I begin to sink like a rock.
-- **Rozmowa 3:** There once was a woman who cared for me in my youth. Yet here I stand, soon to test my blade against her own. But this time, I shall take her under my fold as she had done for me.
-- **Rozmowa po synchronizacji 1:** Hah, do you feel the intense rapture of letting the fury take hold?! Ruminations of all kinds have no purpose here; not for you, not for me. All that remains is to settle this once and for all here, atop the storm-broken heights! Who shall remain standing here once it passes, I wonder.
-- **Rozmowa po synchronizacji 2:** The keen end of my wrath-blade aims true. It is the greatest fuel to my flame of existence. I shall bring utter ruination to you, who have broken my heart... and Wuthering Heights, the cradle of our meeting!
-- **Bezczynność:** ... My life ended the day my Catherine departed the world.
-- **Synchronizacja:** The dawn of the promised banquet, the day of the hunt rises. I can feel it even at the tip of my hair... that the destruction of Wuthering Heights is nigh.
-- **Wybór do składu:** This howling noise... must be the tempest. Catherine, she weeps...
-- **Wejście na etap:** O Wild Hunt...
-- **Wybór w walce 1:** (Mad Laughter)
-- **Wybór w walce 2:** (Mad Laughter)
-- **Wybór w walce 3:** (Mad Laughter)
-- **Rozpoczęcie ataku:** ... Prepare for your execution...!
-- **Przełamanie wroga:** In the tempest...
-- **Przełamanie:** Again! Again and again, until the storm sleeps!
-- **Pokonanie wroga 1:** ... You shall slumber in burial.
-- **Pokonanie wroga 2:** ... You shall scream.
-- **Pokonanie wroga 3:** ... You shall be torn apart.
-- **Własna śmierć:** Even in death... I... shall...
-- **Udana próba:** For the hunt...
-- **Nieudana próba:** The hunt has failed... no matter. This pain will only hone my claws.
-- **Zwycięstwo:** No, it is yet incomplete. My Wild Hunt, march forth! Until my cry of love reaches Catherine...!
-- **Zwycięstwo EX CLEAR:** It is done! I will no longer tremble in the wuthering storm, no longer suffer Catherine's dream to suffocate me in grief, nevermore! I have...! I... I ended it... didn't I?
-- **Porażka:** What a sorry mess this is... no matter. I will return. I will return again and again until the day I crush Wuthering Heights between my teeth.
+- **Pozyskanie Tożsamości:** Wróciłem. Aby stanąć przed Catherine… i przed tymi z rezydencji, których rozszarpię na strzępy.
+- **Poranne powitanie:** Poranek w lesie zaczyna się wcześnie… zwłaszcza gdy budzę się z koszmaru. Zawsze śni mi się, że Catherine znika. A ja, zawsze…
+- **Popołudniowe powitanie:** To pewnie ta pora… Temu wątłemu paniczykowi podają popołudniową herbatę. He, he… Bez odgryzionej ręki musi mu być dość niewygodnie, co?
+- **Wieczorne powitanie:** Nikt nigdy nie zaprosił mnie na wystawną kolację, ale Catherine przynosiła mi jedzenie z sali bankietowej. …Teraz to już tylko daremne, dawne wspomnienia.
+- **Rozmowa 1:** Dobrze się składa, zegar… Wkrótce wybije “umówiona” godzina, będzie jak znalazł. Catherine od zawsze nie znosiła czekać. …Choć nie wiem, czy naprawdę przyjmie mnie serdecznie, takiego, jakim się stałem.
+- **Rozmowa 2:** Jak na las, panuje tu cisza… bo pożarłem wszystko, co żyło w okolicy. W takiej ciszy nagle… wraca Catherine… a potem tonę i nie umiem tego zatrzymać.
+- **Rozmowa 3:** W dzieciństwie ktoś się mną opiekował… I zawsze kończy się na tym, że stajemy naprzeciw siebie. Ale na koniec, odwrotnie niż na początku, to ja przygarnę ją.
+- **Rozmowa po synchronizacji 1:** Ha, czyż to nie graniczy z rozkoszą?! Chwila, w której oddaję się gniewowi! Ani ty, ani ja nie musimy o niczym myśleć. Rozstrzygniemy wszystko tu, na tym wzgórzu, nad którym szaleje burza! Ciekawe, kto na końcu będzie stał nad urwiskiem.
+- **Rozmowa po synchronizacji 2:** Wiem dobrze, dokąd mierzy mój gniew. To mój najsilniejszy powód, by żyć, moja siła napędowa. Zobaczę doszczętny upadek ciebie, która rozdarła mi nawet serce… i Wuthering Heights, w którym zaczęła się nasza historia!
+- **Bezczynność:** …W dniu, w którym moja Catherine odeszła z tego świata, ja także umarłem.
+- **Synchronizacja:** Nadszedł dzień obiecanej kolacji, a zarazem dzień polowania. Czuję to w koniuszkach włosów. Dziś… Wuthering Heights zostanie rozszarpane na strzępy.
+- **Wybór do składu:** Ten dźwięk… to burza?… Jakby Catherine zawodziła…
+- **Wejście na etap:** O, Wild Hunt…
+- **Wybór w walce 1:** (obłąkany śmiech)
+- **Wybór w walce 2:** (obłąkany śmiech)
+- **Wybór w walce 3:** (obłąkany śmiech)
+- **Rozpoczęcie ataku:** Nadstaw szyję…!
+- **Przełamanie wroga:** W burzy…
+- **Przełamanie:** Dalej! Aż ta burza ucichnie!
+- **Pokonanie wroga 1:** Śpij w grobie.
+- **Pokonanie wroga 2:** Krzycz.
+- **Pokonanie wroga 3:** Rozszarpię cię.
+- **Własna śmierć:** Choćbym zginął… ja… znowu…
+- **Udana próba:** Jeśli to dla polowania…
+- **Nieudana próba:** Polowanie się nie powiodło… Pozostaje tylko znów naostrzyć szpony.
+- **Zwycięstwo:** Jeszcze nie, to jeszcze nie wszystko. Wild Hunt, naprzód! Aż mój krzyk miłości dotrze do Catherine…!
+- **Zwycięstwo EX CLEAR:** Załatwione! Już nie muszę drżeć na odgłos burzy ani pogrążać się w smutku przez sny o Catherine! Wszystko, wszystko… skończone… prawda?
+- **Porażka:** Żałosny widok… Nieważne. Wrócę. Aż nadejdzie chwila, w której przeżuję całe Wuthering Heights.
 
 ### 000 Fikser Biura Kropka — Heathcliff
 

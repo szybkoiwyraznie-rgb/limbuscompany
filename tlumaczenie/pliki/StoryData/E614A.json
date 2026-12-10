@@ -1,0 +1,89 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czy zdarzyło się wam kiedyś wyć z żalu nad każdą minutą i sekundą, która przepływa wam przed oczami?",
+      "kr_sha256": "017fdef73067c16bf9331d0921228d0f0bcc24667f4ad131ed386f79bbabe070",
+      "en_sha256": "00850d3e32bc4ef8244ba8d09b446dccc7dbefd6769ea85ec4621c8ed04da1a9"
+    },
+    "dataList[id=10].content": {
+      "pl": "Myślałem tylko o tym, że cofam zegar. Skąd ten czas pochodzi, tego nie wiem.",
+      "kr_sha256": "0efe85a5bbc3380c49d010782185194bd98a7670e0b261fa27cbc3517a62c893",
+      "en_sha256": "2df2993116226a9948b602bc9f0b7b26124a524b1ee2e6cd93802748fb845202"
+    },
+    "dataList[id=11].content": {
+      "pl": "G. M. O.",
+      "kr_sha256": "c241036541b379615c43f81c06e45255808f306b2da22a20b8c3daa009f6d2fd",
+      "en_sha256": "e6e74d22e95a09322fe47dbe9fbdcf9862b9cabbafbdb4bb262e69137d396823"
+    },
+    "dataList[id=12].content": {
+      "pl": "…No tak. Guzik nas to obchodzi, nie?",
+      "kr_sha256": "ab37e8c0f2fc97bce265fbd6aedab6c4a9254be71f2dc6540fd03118fc18b3d1",
+      "en_sha256": "eb8e1630fe9aed3a9beff560b9ef5d54a11e265fa5124765afdb425ce71cf5c2"
+    },
+    "dataList[id=13].content": {
+      "pl": "Chciałem jej coś odpowiedzieć, ale przecież sam tego nie wiem…",
+      "kr_sha256": "d5e1f76d008ab0498bbbdd2701b96f2a8e8fec0ab6dc0a4ece30185db75aad9b",
+      "en_sha256": "5745c127b1d12d39ecb3bf5c29942ff2d4ef1c5a32c87b67c0f1cb2b680a6b07"
+    },
+    "dataList[id=14].content": {
+      "pl": "Krótkie podsumowanie Ryōshū uciszyło pytanie, na które i tak nie było jak znaleźć odpowiedzi.",
+      "kr_sha256": "0983a21750764c106b28fa0201119ce341bb9e2bb123a91059e8b05982b8d7d5",
+      "en_sha256": "9e064895d796f179a8abaa7cce526e8142dd393b465f023844328bc7c36805e4"
+    },
+    "dataList[id=15].content": {
+      "pl": "Loch Lustra wyobrażeń…",
+      "kr_sha256": "9d0aff95ec6f0c912ed6231ac26d26cf739f866203019afed3c1a78820e707d7",
+      "en_sha256": "e43274174fab99f9cefd33fe8b1e987094be6586cef024a22959126f3a04ec2a"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ruszamy.",
+      "kr_sha256": "ad92e383abf7aeeaf228840a132a64bb14f0e0b4881a37b62e0164672894390e",
+      "en_sha256": "ccc169c81f4cb9aa4b92af33267b7b5bde09c8861e91786c64b47aa18f36b1b8"
+    },
+    "dataList[id=1].content": {
+      "pl": "Czy zdarzyło się wam pragnąć, żeby serce raczej stanęło, bo jego bicie, wtórujące każdemu ruchowi wskazówki sekundowej, było nie do zniesienia?",
+      "kr_sha256": "b531cf66ba70286bc6eee0abdeae5fa471a1b6210364f1c68fc6ef4af3a8fc95",
+      "en_sha256": "6869108c9b659265edeb6322da1e1695ff65297bcc026f9e997a58207420c2c6"
+    },
+    "dataList[id=2].content": {
+      "pl": "Oczywiście, że nie… Przecież wasz czas aż się przelewa…",
+      "kr_sha256": "9b81900966fc5342f7452c3f707d32df427d7b46e0dddb5db24cd852aa22468d",
+      "en_sha256": "05a05d960bb308d3a940bf1f792ad931769be16563fc712c5d53a336b4b65017"
+    },
+    "dataList[id=3].content": {
+      "pl": "Rozpruwacz Czasu ucieka w falującą przestrzeń, która w końcu się otwiera.",
+      "kr_sha256": "d26fdad60f03aa577b3418b60d9509905cf92fc0009d23737630a3ee2a454279",
+      "en_sha256": "3eb87b64714b3daa9372e1b3f9b5dbeebd2e4c60b64da9788c930af84dd43269"
+    },
+    "dataList[id=4].content": {
+      "pl": "Najwyraźniej przestrzeń identyczna z widzianym wcześniej Lochem Lustra wyobrażeń.",
+      "kr_sha256": "d1ea833c06cb37b99d1af3002f3edccdb8b27ab1d98642bded91d22b399e0e6b",
+      "en_sha256": "dccd15ca8f97b3d75b3ad43c276c62e0e94b6e3d1d935f1c1a56449edb2d694b"
+    },
+    "dataList[id=5].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dante, wiesz… właśnie pierwszy raz się nad tym zastanowiłam…",
+      "kr_sha256": "0a1230ae8bd0ff390919a7f5f9d3152a8f5d22d157e6a4179f5e2d809801387e",
+      "en_sha256": "b36cbe48850105002156912ac4b3e83463bf4a9a4fbd733d4ef3b2544272eb54"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ten czas, którego używamy… twój czas…",
+      "kr_sha256": "a63ef14e14208f6436cb4af303fce331bfec2439e4771914fa29d9fcfde5b532",
+      "en_sha256": "c33a0805257a9837ad6f81b71772d7c676a9053aba40d302442a47485cd30707"
+    },
+    "dataList[id=8].content": {
+      "pl": "…skąd on się bierze?",
+      "kr_sha256": "488f898055b8a2e951bb6df0cd1fd7da4cd0757d53fafc95473b75496980157f",
+      "en_sha256": "ad372c11a3179963d9dda09b5f6aeecf215646fda73dc8ecb4616bac3012bd4f"
+    },
+    "dataList[id=9].content": {
+      "pl": "<To…>",
+      "kr_sha256": "850ad13bc06926e91b3499e0e5060381ad43c65b2d3c81250809db12ef91f915",
+      "en_sha256": "15339c1ad8b24fb18ca257bcdd69264860e30ea57f6de4444428112d7f6077c9"
+    }
+  }
+}

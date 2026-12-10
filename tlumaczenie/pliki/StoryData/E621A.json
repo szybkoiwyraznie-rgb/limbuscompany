@@ -1,0 +1,199 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Haa… Walka w ciasnym miejscu jest chyba dość męcząca…",
+      "kr_sha256": "7888848be0f132ea1d651f8c633de5a38b6fec6fbe9471dc13b9396af16cb4aa",
+      "en_sha256": "a1a18794c70af5337208bd8983e4152ec34b3d9ed131b483227a4be525fba339"
+    },
+    "dataList[id=10].content": {
+      "pl": "Prze-przecież właśnie o to zapytałem…?",
+      "kr_sha256": "8b4f43ad305c9387f02f600ff2122fd44a9b1b203c5c295186628a311168af11",
+      "en_sha256": "0b660a04d4f8ab9cdd08b73953f286c650ed4eeed1dd654ac62d4bee23f997e9"
+    },
+    "dataList[id=11].content": {
+      "pl": "A, chyba że…",
+      "kr_sha256": "78b2c80ceffce7633df9e58d831a1c055c2426890a16af77a4f03e8c242c3835",
+      "en_sha256": "272a7c88eee0fa329e419db176fe8aaa4224ee58af6c2b5d300cee14540a8cba"
+    },
+    "dataList[id=12].content": {
+      "pl": "Daje nam pani szansę, żebyśmy sami najpierw pomyśleli?!",
+      "kr_sha256": "2a029ebe3d1155e71fbd18ffcf165195de5b38c461b6c766d389272fe4873950",
+      "en_sha256": "91e803214e06eab92e4aa44102a795308da07c81ce08a97e5aeec1c6d6ddb139"
+    },
+    "dataList[id=13].content": {
+      "pl": "Faust, rzecz jasna, ani nie potwierdziła, ani nie zaprzeczyła, ale Sinclair zrozumiał to po swojemu.",
+      "kr_sha256": "d5b252475f08132a4a5a789c6de889b53eaf472a194a067e342e0b18d5f625c3",
+      "en_sha256": "210a1631be85294805d0d0bf8df7510999d1692725f10a70323c43fa843cc250"
+    },
+    "dataList[id=14].content": {
+      "pl": "Hm… Po kilku walkach chyba coś zrozumiałem.",
+      "kr_sha256": "82984a9aa79b5bb8014b9863fa2bd04fc441418c4456b704931f3b2997fa11f9",
+      "en_sha256": "f719756bb6d0b2b24b050416ce70db493b1b4950989600c9bc73871970535be3"
+    },
+    "dataList[id=15].content": {
+      "pl": "Te potwory… nie rzucają się na nas dlatego, że są na nas wściekłe albo że im zawadzamy.",
+      "kr_sha256": "c9f6d126645e3e51a85a83c1f622362b830406253f97b571fbd5a75e996fa27d",
+      "en_sha256": "8e8b05a289b7840a2f1844d74f79ba419cd5b655b7eb15a0cfb11bb67b45aa9f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Racja! Pędziły ku czemuś zajadle, jakby je głód trawił!",
+      "kr_sha256": "c4ad590dfde543f883ad5e3fc243b13cabadcbaff3dccacff3b36e0c7e92f8b5",
+      "en_sha256": "6d14ccc33b45db1a13b852bac47b291403931800b0bd910bd99e90d8dd0ff708"
+    },
+    "dataList[id=17].content": {
+      "pl": "Właśnie… a przecież w tym pociągu nie czuje się ani głodu, ani pragnienia…",
+      "kr_sha256": "cd3714fcd39a5f1ed716c9a6d8bf49ece7c0db47283865138ed8d07f3c56895d",
+      "en_sha256": "fdf9577e62c782ee6526fa3e20421c13d6432daf66a6c92230539ae572bb8c9a"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ich sposób ataku nie opierał się na racjonalnej ocenie. Można to zinterpretować wyłącznie jako instynktowną agresję, którą kierują na nas.",
+      "kr_sha256": "3bf6c2f85d30d317d584605ad836a8a57df1c017e44d9824058deb9cafef67bc",
+      "en_sha256": "11450cf785842e0b8d6657ab0679081faa744846ce934d51ed8179dda6373e93"
+    },
+    "dataList[id=19].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "08c98305c29c08718861a85c328e63913f352678099bafa876f8b532b3f3d0b1"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nic się nie poradzi~ Tacy jak my, co walczą długą bronią, w ciasnocie szybko się męczą.",
+      "kr_sha256": "9765207383f6ab1ba3d334ec17db861eea2c6d67e87ba8e50a72d47665fce68a",
+      "en_sha256": "a60efebbb2bf3aa7b34e3b31ab5f9d1c7808ceb3f88e3ae3b073e4cb9ca3712a"
+    },
+    "dataList[id=20].content": {
+      "pl": "I? Co jeszcze?",
+      "kr_sha256": "63550cc4d126dfd047ad1637da9f6a9416fea456ac90e8992c78793e0a5b48ed",
+      "en_sha256": "ccd454bca7b08f1d95af103dc23ef8ec6c99b6f1c34d976f3b68a12fb3f2a6de"
+    },
+    "dataList[id=21].content": {
+      "pl": "I…? I… jeszcze… hm… chyba wszystkie miały czerwone oczy…",
+      "kr_sha256": "c2a57dc34184605cf1240ae545102e5188134674ad0a13dec5f99fe0ffd0df51",
+      "en_sha256": "f443cfc34bc3d5f9e8cf05dbe1a965b58fe2f7f02f051262241515b9a936d6b5"
+    },
+    "dataList[id=22].content": {
+      "pl": "Na ich ciałach nie było niemal miejsca, które nie byłoby czerwone.",
+      "kr_sha256": "b4e4e8547432a502cdb03506a2eff4558cade9d62a096b9e48529617a1670b65",
+      "en_sha256": "edb97898c338649236ef0843fa3caf9ad1e36867ae7b88f041cf833f004edd08"
+    },
+    "dataList[id=23].content": {
+      "pl": "Pachną krwią. Pewnie są z krwi.",
+      "kr_sha256": "776c85f3f045a4d9bbb176327ad8ffec168b6ba785b371191693bf86f3d01810",
+      "en_sha256": "ffd6f13260bbf80a5fcb711b4ddc0358cae59a0f14e55a94c7602b8d17698d8f"
+    },
+    "dataList[id=24].content": {
+      "pl": "Jeśli tak, należałoby rzec, że to krew skrzepła… niejako skrystalizowana.",
+      "kr_sha256": "312b8ef9ec83a8fce274cb1e82d39eb49c7f59c2df47d3ecc078a3c8ee6eff10",
+      "en_sha256": "7d38bb40986bf3d3e96f952711dc0853818ce2f3ce87e66934bd0f1fcb41c6a1"
+    },
+    "dataList[id=25].content": {
+      "pl": "Tak, dziękuję. Wszystko to były cenne informacje.",
+      "kr_sha256": "c9e7d419389fd244e9c1b99b15a6fa9f29f6c458dd68b1c7e18d075b43caf9af",
+      "en_sha256": "780bb255d13bc1c2fdd4ccd5c1057246d732c80507b029e595cce56a6b0659d4"
+    },
+    "dataList[id=26].content": {
+      "pl": "Tym razem to ja podszedłem do niej i zacząłem szeptać.",
+      "kr_sha256": "66e646d1ad2fdd8b9d5839a4a9c464139d3c541d2188e0ac07e5cff2ab6acd6e",
+      "en_sha256": "4c4ca57b1b11aacbb05daf5237d5c0c082ef03858006f86baba00aec59f48e45"
+    },
+    "dataList[id=27].content": {
+      "pl": "<C… co z tego wynika?>",
+      "kr_sha256": "356bb91792c09749c3cd7ab5bd6a255e8be38de9644c5eba46d4789b9a6a4f97",
+      "en_sha256": "18eade82bcdbf0deb88381378811f0d190d2b3ce54983c5aa73d648eed91b2d9"
+    },
+    "dataList[id=28].content": {
+      "pl": "Tym razem mieliśmy szczęście, Dante.",
+      "kr_sha256": "51006ce23468455d390fa61a844f56b403e98ae8d36aa6a139ece368d695807c",
+      "en_sha256": "d84d93b62dd0434cd0b298d9c3205bb7bb78f0dcd9ba011e733e2711a79fb0b3"
+    },
+    "dataList[id=29].content": {
+      "pl": "Przed wejściem do pociągu… kiedy przeglądałam informacje o naszym następnym celu, przy okazji przeczytałam coś, co okazało się przydatnym kluczem, ale…",
+      "kr_sha256": "267182b1e857b8f89a286fa70136c903a10723539269842c4e8cd692ba431604",
+      "en_sha256": "9cbf70277a61986bb331ca809bfba53bcb164cbf7b53b67a581545674598a69c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Przeciwnicy byli podobni do tych, których spotkaliśmy na samym początku, ale trzeba ich było pokonywać o wiele więcej, jednego za drugim, więc nic dziwnego, że Grzesznicy opadali z sił.",
+      "kr_sha256": "3f3d91c29c7bf00d0dd8254b0f056906b4631b184afc4de5be285ff5b293ce64",
+      "en_sha256": "def0697ff6f06303c35e709ada6429c24cd363a3e24920590fde6ed8d72ceac5"
+    },
+    "dataList[id=30].content": {
+      "pl": "…zgodnie z pańską radą, Dante… Grzesznicy również bardzo pomogli mi wyłuskać przydatne informacje.",
+      "kr_sha256": "48e6b4bef22cf7805b07007f07238caae29a8b63a28fd4a891c56cdb4de0df83",
+      "en_sha256": "caf36d61ede16a49ba358807acbaaa2139896196449ac941c1f7c30bfcb2436d"
+    },
+    "dataList[id=31].content": {
+      "pl": "<Czyli… wiesz już, jak całkiem rozwiązać tę sytuację?!>",
+      "kr_sha256": "016deae9097578cd83862d2d5fd38a27e2b4ca175b2cd0d8761dd950fcaac76e",
+      "en_sha256": "9c715a2420d9c6177d4f8682c716079e5f7959c0c71b84b7fab854dc7e9d7e80"
+    },
+    "dataList[id=32].content": {
+      "pl": "Nie mogę tego zagwarantować… ale przynajmniej będzie to punkt wyjścia.",
+      "kr_sha256": "0c72b7fe556dac7c335d55ad9615e818e033c7f2b2537b80df7ad264b2e1f68a",
+      "en_sha256": "81588b99f17988828ec5e4a1ec352a8829250f4bad360f661e381e15b6ca38cd"
+    },
+    "dataList[id=33].content": {
+      "pl": "Z tymi słowami Faust znów odwróciła się do Grzeszników i zaczęła mówić.",
+      "kr_sha256": "60a843c8e8ac4a555a77c57a7414e5694439bcab2c4c8ff18d8e782ca0a58b29",
+      "en_sha256": "2815b17fdd6e040923cc2e2a35b0706fbbc734221de463263d3056991870cd84"
+    },
+    "dataList[id=34].content": {
+      "pl": "…Teraz przedstawię państwu sposób na wyjście z tej sytuacji.",
+      "kr_sha256": "95b6b5b0dfda78b1c89e17c293f397d8c85b74a7078dd383c920694b597a8571",
+      "en_sha256": "1733948816d835455777c3d20b504d61a9ba64e0713e03853513efb4563856de"
+    },
+    "dataList[id=35].content": {
+      "pl": "Hę? Jest coś innego niż po prostu przebijać się dalej?",
+      "kr_sha256": "c969ffa5546cae49951431a715beacfb92cb0eda1f4383cc49fd89bf19690014",
+      "en_sha256": "9b164e7cc3636d190f14f9df5e81598078850076d0e3deb1ae682e915b676f73"
+    },
+    "dataList[id=36].content": {
+      "pl": "Tego to nie zmieni, ale w rezultacie zrozumiemy, jaki jest cel tego zlecenia… i będziemy wiedzieć, od czego zacząć, żeby wykonać zlecenie W Corp.",
+      "kr_sha256": "33ba52bf5ac24934e3fef18753e18cbc6b7dd32e10ad75f396fc7712086fe1b7",
+      "en_sha256": "88811f01e4f8a2484ba5557af251c9cfa4b8b2dde80d6162950fd248faefdb92"
+    },
+    "dataList[id=37].content": {
+      "pl": "Istota, która stoi za tym, co dzieje się w tym pociągu… i która raz po raz wywołuje podobne zdarzenia w pociągach Warp, to…",
+      "kr_sha256": "2ba8714e2ceaf30e392aaf0c1dfc3ad5949c0f616882fbdcd9e3d73783db066c",
+      "en_sha256": "d90b803ceb9243859876969cca256e355ef124a308ab4c6949f2e6f48c7c8943"
+    },
+    "dataList[id=38].content": {
+      "pl": "…z bardzo dużym prawdopodobieństwem Krwiopijca.",
+      "kr_sha256": "e4a52af3e81d4f179951e67c5f116f0e8b9f9c391a607a492a7aabdd5e5cbe03",
+      "en_sha256": "8c8cd64f024517a9cf80e62c0677db143a2d2aa691c5289a1bb8c08e524206d6"
+    },
+    "dataList[id=3].content": {
+      "pl": "Pani Faust, czym właściwie… są… ci tutaj?",
+      "kr_sha256": "0e54dc803d45e5419fed53c52a32922bd3e483cbf61df5126d2f8229874de56f",
+      "en_sha256": "40656a23aea2e93ebbeb91feafee64ddb150356c3eeeff1b1c9d51c03178bbf9"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=5].content": {
+      "pl": "No właśnie, mnie też to od dawna ciekawi. Czemu nam nie mówisz?",
+      "kr_sha256": "1f9dfde0bc4f4d45efc66ee10c667d180e471ec81aa0f5492954b77ff30bbd08",
+      "en_sha256": "4f5f600cf60fac7258a54a2d7e5f5d82088a12876ccf54aa2d09bbaa31fcec78"
+    },
+    "dataList[id=6].content": {
+      "pl": "To są…",
+      "kr_sha256": "086be77d90a74174ddaa3ce1827e3f2d1685651e406bac4c3f4032d9af892700",
+      "en_sha256": "31b903db7484d1e2c8218240ff624d8d03751a59c2e7c472c63af1ce41a308a2"
+    },
+    "dataList[id=7].content": {
+      "pl": "To są…?",
+      "kr_sha256": "a751d99093def505331246a36ca183cb3f56a66c0b5fc05b5d07f73b755efb9f",
+      "en_sha256": "ed48025b1ea17adeebac3c79bf13ed47d1b696f4dddacf0c14475d531ab8dd2f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Jak państwo sądzą, czym są?",
+      "kr_sha256": "d18b9506c339a0729043c1a3cc4b8d83c5313592ec710231ed7bca55d394ee7b",
+      "en_sha256": "bb38b7c406e955e8b747602eb42c2f7162510d8572311d523c6eba018b0fddf3"
+    },
+    "dataList[id=9].content": {
+      "pl": "Słucham?",
+      "kr_sha256": "e90774397330b356f02b6151396edc31d5a7be718de0c4a01f9a2248aa98da3f",
+      "en_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e"
+    }
+  }
+}

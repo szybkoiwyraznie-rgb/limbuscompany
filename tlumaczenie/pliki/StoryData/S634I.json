@@ -1,0 +1,24 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Każda… Catherine… musiała stać się nieszczęśliwa.",
+      "kr_sha256": "b16f84f8f3e902c953f1aea71856823930947aa0cb990620ed4cae9aba6e197d",
+      "en_sha256": "531c456a6ade2f7535776a3e37b44477dcfd388dda545ca323f6720027017919"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przez Heathcliffa.",
+      "kr_sha256": "d2e2e979d589974564d9c85d55ea36de0fa21c8e8553a5a9492fe9d7a240d48f",
+      "en_sha256": "61ebbe1bbb57559f1ba7cee7452e622e6d2f9a3321f8827a9204e4cbadf2b309"
+    },
+    "dataList[id=2].content": {
+      "pl": "Dlatego… muszę zabić każdego Heathcliffa.",
+      "kr_sha256": "e9311df873c6943e495e34ab335e69c9aa471bab2e15c5691b41d5ac29dbb233",
+      "en_sha256": "b1dbf1243d9f2bf74928e2488522d90155f28e00c18ed1e440f2093a3e342b1b"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ty… zrobiłbyś to samo.",
+      "kr_sha256": "750ff6a29dc38dd59009f2cb96c940dbf56d5f3c51ecce0545e3b184fb33f89f",
+      "en_sha256": "854039abe5724d24b222e97e393f7dfa1fecb8fd1a1b7da180a1baebc346d5af"
+    }
+  }
+}

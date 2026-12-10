@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Khhh…",
+      "kr_sha256": "e9836eb39fcb44831d125be3ef731fba2e4b7ea1c057501f91ae880f0e92a499",
+      "en_sha256": "b03e1b44233320d726ed54f3759491d1840f42bc14c918cdcad333662e7eb488"
+    },
+    "dataList[id=10].content": {
+      "pl": "…Wygląda na to, że wchłaniając krew, jeszcze bardziej urósł w siłę.",
+      "kr_sha256": "5db89cc273649468e202a6e70fede83b7ed4846416379242f2fcc7d06ecaef38",
+      "en_sha256": "ba7f324e2f2f13c328d78dba44df8d7d588ca51c37b58ecd9b9bfbdc85adaa8e"
+    },
+    "dataList[id=11].content": {
+      "pl": "Siły jeszcze w pełni nie wróciły… ale tyle wystarczy, by uświetnić pochód mnie, króla… prawda, że tak?!",
+      "kr_sha256": "95c268361321ab66ded9a85049d39568fae4f618809aa476b902cfbd112e6473",
+      "en_sha256": "a1a38064caf868081430281620acc4a49fe6b38a3ca585f1b47c2c9ef3c1fe79"
+    },
+    "dataList[id=12].content": {
+      "pl": "No! Dalej, zmierzcie się ze mną! Wy, buntownicy, co podnosicie rękę na króla!",
+      "kr_sha256": "8f98ff93ccfb3ee80337b0783f8d18e0c317f8e77893536df369c04680bbbaa3",
+      "en_sha256": "90c15d74d8e9804dfadb7a98c8c3560c63c5e4dc9de4b7bddcb14e9879c13c19"
+    },
+    "dataList[id=1].content": {
+      "pl": "Mierzi mnie to… Moja pierwsza krewniaczka, którą stworzyłem bez pozwolenia, to taka niedorajda…",
+      "kr_sha256": "955a26d29f77b68464f30d41bd160afbe235c0a41509907d5fade6ca6f6652f7",
+      "en_sha256": "3d3a3e4384b7aab9ad3a390c16d12ce0fd3c3bbe90d90185a9a39ff0b73c492a"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wybacz mi… Ojcze…",
+      "kr_sha256": "692b906a8e3a0adba0433b00013d7f0489892ba6be21f230f86a5e42b286f081",
+      "en_sha256": "f046402f9df98ba275edb93c1ac8368917f63bdbe040f04e50cf97967bb84e45"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Precz. Dobrze chociaż, że przyniosłaś Bukłaki Krwi na chleb powszedni…",
+      "kr_sha256": "62f61fa14dcc5d7504c7e066e25413a75c18e788706fcb599e3a90b19bb4a593",
+      "en_sha256": "4709653f10054cdf8f23bab81758f557ef2d4e354687fffcc58306449f912ee0"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wybryki dziecka musi naprawić Ojciec…",
+      "kr_sha256": "a4f29ab88e48d9f4ef15d68500ce94940bab3aa108cf0b658ff4e04151ecd89b",
+      "en_sha256": "6286c84d10d3f941567bbfa4c8b661b319588c415c8f1c4f9e09242b37732b16"
+    },
+    "dataList[id=5].content": {
+      "pl": "Psie brednie.",
+      "kr_sha256": "249c22efa04680dd2859024a1a21bb2e3fa12802b4f20f2fec678704e9d40fb7",
+      "en_sha256": "38a622e40c96b9901d5ef95699ada50ccfcc3c75e5f6878b860a5f26af6d93d8"
+    },
+    "dataList[id=6].content": {
+      "pl": "Z tymi słowami Cassetti wyciągnął rękę ku leżącym pokotem Bukłakom Krwi…",
+      "kr_sha256": "3ededd706ca785c33b2cf2f119fe80a90b4a726a421787ff73d14456ad6d1238",
+      "en_sha256": "343bf8b59083d44d9705f602d69bd1215012a6e809918dfc32dbcdd0d53c7aa2"
+    },
+    "dataList[id=8].content": {
+      "pl": "Uff… zapomniałem już, jak to jest być sytym…",
+      "kr_sha256": "04a40972207dd2475a45c334891a54297315efda27bdc6107430bb1b210e020b",
+      "en_sha256": "e9b1a99e82d9b45968f824735b9eaa38142f6870c2bb35174053b15d53813164"
+    },
+    "dataList[id=9].content": {
+      "pl": "Okrył się cały zbroją ze skrzepłej krwi i okazał nam wrogość tak silną, że aż ścierpła nam skóra.",
+      "kr_sha256": "dbbf4bc4c9fcf6360487f9cf0bae4eca86aac324783a1fc557c4a61f9f825409",
+      "en_sha256": "7927d8ac96124b1120836f2b67d35886b81e002ff0d8b7e05d7421cccbb0823d"
+    }
+  }
+}

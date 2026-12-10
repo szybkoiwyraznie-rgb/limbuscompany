@@ -1,0 +1,89 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…W takim stanie dalej chcesz z nami walczyć?",
+      "kr_sha256": "0b1d09d9fee33a7758bac78948205cff24add3765acf14522fe8070525c435b3",
+      "en_sha256": "a1b48bb927cdbefe6df90a1e522e26be5517c00e80e75bbe3a5d45fa1bbac0e9"
+    },
+    "dataList[id=10].content": {
+      "pl": "Piorun jest zatem dowodem, jak drogi był jej ten człowiek…",
+      "kr_sha256": "bce11bdcc5cb471bcefa3f6d023d16e0938d024fe4b8f678b04ff282dc18cda2",
+      "en_sha256": "dce54f34ae97a43855345d59a6791ba7404b280750205803d1ff10b27e37daac"
+    },
+    "dataList[id=11].content": {
+      "pl": "<Heathcliff, wygląda na to…>",
+      "kr_sha256": "c0947210044aa6090e96588b24046e6e2e8af88c5003ee4b7ff4bd428a9c31d5",
+      "en_sha256": "11a0f3d47e333345bf0f313b7a2b2995960c06a88131566a654b0ab24411e0da"
+    },
+    "dataList[id=12].content": {
+      "pl": "<…że Nelly miała rację.>",
+      "kr_sha256": "817172d3d349773cc0aef68e43a5a84342e46d69ee7f38e0c81ef9ddf7d53f3c",
+      "en_sha256": "cc8bf876ab586b8b5c76bb1cbf0229625e9af0df7487157a3e1d8f8a22970a87"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Catherine nie jest martwa…>",
+      "kr_sha256": "7a594f781d272f55f23bf13860b3059b93fc264841d308773792a232ef940edf",
+      "en_sha256": "8e8a22d388b179c48eda6bb2a2d2f7d68890ea9197db47b6aabba72bf9cd0b28"
+    },
+    "dataList[id=14].content": {
+      "pl": "Nie potrafiłem tego dokładnie wytłumaczyć, ale…",
+      "kr_sha256": "8e53a39fcd3cfce9084de058ab8fb1da4a55b7577b51934cee54c43fc390dfd1",
+      "en_sha256": "2f041d3b4905c837d67607a013f7dbdaa576a0155ce1ff15e8658478b832f113"
+    },
+    "dataList[id=15].content": {
+      "pl": "…w całej rezydencji czułem na sobie czyjś wzrok.",
+      "kr_sha256": "64830970c1d145f9ce8c7213925c83992b8d3cf9e5ad2c79a6227f7597a7203b",
+      "en_sha256": "c6ae22de5c109a058661b42ba96d742bcba3ec694b5b4302b454a520cdd1771c"
+    },
+    "dataList[id=16].content": {
+      "pl": "Nie wrogi, tylko… uporczywie wpatrzony.",
+      "kr_sha256": "b6c19629ba108e14588e6c66d4d523cd0c263a64dd1f1adfa254245ec49d1751",
+      "en_sha256": "ad2fe8fdd4bb37314fbb46d1190781e3e7cb40a849c932589d660d1246150387"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jeśli zamierzacie wprost przeszkodzić w tym eksperymencie… moim obowiązkiem jest was powstrzymać.",
+      "kr_sha256": "608c0842a87a96140e7839465f3250a34a4bc0349bdad7953197c7a86179e72a",
+      "en_sha256": "35cecd253f0a1f04cf210c8a7a622064110f0eb94f801ecea6f66202df937326"
+    },
+    "dataList[id=2].content": {
+      "pl": "Po co to wszystko… Czego ty właściwie chcesz?",
+      "kr_sha256": "ea1b8bd66e4cf8132d6bb343cf122185dcf266bbdfabcea870e09b896c91f75a",
+      "en_sha256": "5f4b7463b5a44a3fcb79b24334aaae50130d3ff502800e5306ad92f205ceff69"
+    },
+    "dataList[id=3].content": {
+      "pl": "Zawsze tego samego. Kocham Catherine, więc robię to, czego ona chce.",
+      "kr_sha256": "8d2662ae786ebc5f6e81f8f32867a7f4fab01514f45f38b1b9aca5deea1728f3",
+      "en_sha256": "3131b4dea53df7481dae9826d259616e8934119911290dcc95c2d455f363b230"
+    },
+    "dataList[id=4].content": {
+      "pl": "Żebym mógł wejść do jej serca, do tego pokoju. Nie marzyłem, by być jego panem. Gdyby tylko mnie wpuściła…",
+      "kr_sha256": "553e22405c4bc94ad0c976c587981d6f617052d8a87652599558fd037d46e20d",
+      "en_sha256": "ea3dbbb1dc73fb063f5d206eccb70f02957e87559bd3f74418c167b97694d17b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Myślę… że wystarczyłoby mi już samo to, by te drzwi się otworzyły.",
+      "kr_sha256": "cf36a0cde8a66372a9243450ac24bb2727f3e26d5518cd15b6313d4aad4db7c2",
+      "en_sha256": "7e6f49f7a9d5aa2aebe10790ee56b1137c40266136cbc8160af19a5b77cacd1b"
+    },
+    "dataList[id=6].content": {
+      "pl": "Każdy grzmot pioruna, który dotąd uderzył w rezydencję…",
+      "kr_sha256": "e0485158535d0de4de79b9ef4866e369bcb7dc41a94a36db81b0c5cf7e522f25",
+      "en_sha256": "e266ce054c3b9269a2baa78d51f32b270459d5ec227fdc9f9ed749f72c4af487"
+    },
+    "dataList[id=7].content": {
+      "pl": "…był odgłosem rozdzieranego serca Catherine.",
+      "kr_sha256": "9d66a0b99ea0e906c494e2b7d80e6fa4b0e91289c7826c647eb1280a56cc02df",
+      "en_sha256": "bf1efd20c210dd3f854c2947b1e56bc091f45fbbdbed7b98b43555c174580d28"
+    },
+    "dataList[id=8].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ilekroć serce Catherine się rozdziera, uderza piorun… Tak wielki ból i wstrząs po stracie przybiera postać piorunu i ciemności…",
+      "kr_sha256": "7571c7304ce61c8a8014e9bcbc6f0c529e20a561edb2f3f42a6762b3c678864c",
+      "en_sha256": "31d8acb68d5fd115e7472ba3e89c90d1146b6f979892fe94a3cbc4b40fb05316"
+    }
+  }
+}

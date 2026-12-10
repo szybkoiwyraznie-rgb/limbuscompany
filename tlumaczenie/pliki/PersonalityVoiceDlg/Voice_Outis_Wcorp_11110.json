@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_11110_1].dlg": {
+      "pl": "Hp…",
+      "kr_sha256": "e7b0af932be912f553c5a12ffb92615c804b388c0dec980f50eb4ed28148e796",
+      "en_sha256": "6168b3992edc1e7b41e9f296e75f3a310f47ecb39c21bebfae065ce500f985b8"
+    },
     "dataList[id=battle_clear_11110_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_11110_1].dlg": {
+      "pl": "Sprzątanie zakończone. Od tej chwili wobec pasażerów zachowujemy się, jakby nic się nie stało. O wszystkim, co widzieliście i słyszeliście, milczeć.",
+      "kr_sha256": "ea3ddcff18da2ff92faaa388b3f250e504366b4d1716074768ae539ace98b6b7",
+      "en_sha256": "3a87bdd3787866e70706137e79c751ef340f2b42a22306f9f23d6b749e9285dc"
     },
     "dataList[id=battle_clear_ex_11110_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_11110_1].dlg": {
+      "pl": "Sprzątanie skończyło się wcześniej, niż przewidywano. Raport napiszę sama, a wy odpocznijcie przed następnym sprzątaniem.",
+      "kr_sha256": "10c2606ccb8309e5df3c6680ff3541e1fbad507a939abe3f6c29ec8f2e484654",
+      "en_sha256": "4139b22a8bbcdd6d8d41d2f70c0f96e844705a5ce61366c0e2335978e255b726"
+    },
     "dataList[id=battle_dead_11110_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_11110_1].dlg": {
+      "pl": "W końcu, na tej tułaczej drodze… tak…",
+      "kr_sha256": "f85442a91712c974b4bcc659814087e1ba648ad5f88831f3bd623eaeae83ca41",
+      "en_sha256": "4c52b409b59943012ca371a0e9cfb9f3cfad5d14f86b8c2cbc0f3087594c5658"
     },
     "dataList[id=battle_defeat_11110_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_11110_1].dlg": {
+      "pl": "…Sprzątanie nieudane, ładunek sprzętu na zerze. Nie ma… jak wrócić…",
+      "kr_sha256": "4f6f74c3854c2e6e89f491ace9986a44e8752bc584ec4878dae0bc2079e37c86",
+      "en_sha256": "3e32cade3543222d9ea1cb8a42fd6af0f919dccca355a800ff09ff539f0f7950"
+    },
     "dataList[id=battle_endcommand_11110_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_11110_1].dlg": {
+      "pl": "Kontrola ładunku. Sprzątnąć ich za jednym zamachem.",
+      "kr_sha256": "ca5e022476184a3eb014038e83e532f63f4526c10f1874254ad5c29ddc97c37a",
+      "en_sha256": "907de2fb194f4917da523b0a2ad4174af8e0206511c8738c6bcfb747cb6c5b80"
     },
     "dataList[id=battle_enemy_break_11110_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_11110_1].dlg": {
+      "pl": "Pasażer unieszkodliwiony.",
+      "kr_sha256": "b9e127943936f34abe2d454b4506eceb9a4e9430cfab784a56d003cfcff503a7",
+      "en_sha256": "dbcc3e9080c2b17e89ff8135d5e98f4b9e62f1be3de7e9ecfc86fa81d52bb2c3"
+    },
     "dataList[id=battle_kill_11110_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_11110_1].dlg": {
+      "pl": "Obezwładnianie zakończone. Przygotować odtwarzanie pasażera.",
+      "kr_sha256": "234aa74c7225329ca9be480f35cb7c718e2cf9c261b3a433abe72f5d68df7f57",
+      "en_sha256": "fef5d3009763212acba88cb4c8ffb0fd3c8143046907ff80d6cb49f354182d31"
     },
     "dataList[id=battle_select_11110_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_11110_1].dlg": {
+      "pl": "Odpowiem po uporządkowaniu tego wagonu.",
+      "kr_sha256": "e9154734da1258f4f183ecd585b60b0ee4a19196db24c651839dac6eda209efd",
+      "en_sha256": "61a8622f16e32c2ee645f05e0da4b46b53416722eee4f872508e2d7685593b24"
+    },
     "dataList[id=battleentry_11110_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_11110_1].dlg": {
+      "pl": "Rękawice fali wymiarowej naładowane.",
+      "kr_sha256": "20090bfef068699e80c31ad4adf0f4abdec4e47fba0a307d4fb142b54c67722c",
+      "en_sha256": "185ec8c11beb23af10db71b602ecf84d46831915ea4856fa9d684b8f53fe7a54"
     },
     "dataList[id=choice_fail_n_11110_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_11110_1].dlg": {
+      "pl": "…Regulamin wymaga poprawek.",
+      "kr_sha256": "71802ae70d6245e4713768367f91d856039f17cc0c6174e2eea9f9d089e1be86",
+      "en_sha256": "470c2ff92b80aeaffbb343a8bb3dbd7b12f3c1566312da0c3a27c6c3d50af27b"
+    },
     "dataList[id=choice_success_p_11110_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_11110_2].dlg": {
+      "pl": "Każdemu osobiście kazałam przyswoić regulamin… Taki wynik to oczywistość.",
+      "kr_sha256": "c4f3486d2f715a0307a3efacd59e27371de71c6448e45071902a9c3d00b17e80",
+      "en_sha256": "c1f5bb009b407a3343700e6e0336101fbea19cd6444bdaefcba6f24c50c98fe7"
     },
     "dataList[id=formation_11110_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_11110_1].dlg": {
+      "pl": "Agenci porządkowi, na pozycje. Zaraz zaczynamy sprzątanie pociągu.",
+      "kr_sha256": "55dc3903b19169c6167351dee262d55e43928c3e2cf6f2cbf18c278c900432a2",
+      "en_sha256": "12816c4dbad2650be4bec65151d7053b8d504e8f5968652ec6e05a9cc6803f12"
+    },
     "dataList[id=gacksung_11110_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_11110_1].dlg": {
+      "pl": "Droga powrotna…! Kh… wciąż jest wyboista.",
+      "kr_sha256": "1ed044db026fcb653466282ffef353c63bd8a6d97d91530eb77d19e118c7ad02",
+      "en_sha256": "ea0a4d25ae9c253f41ee6c66da2eb243901545148fe363f16a669c29f8f5980f"
     },
     "dataList[id=get_11110_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_11110_1].dlg": {
+      "pl": "Rozpoczynam porządkowanie pociągu. Wszyscy pasażerowie mają wrócić na swoje miejsca.",
+      "kr_sha256": "93eae8fa5994fdf0a74d604a6789dc8846cc9b924da3274f735d429e0af25237",
+      "en_sha256": "7d648d1c213cdec5a30a3f836a5e24adfaad9a5247b315b4042259f742097296"
+    },
     "dataList[id=lobby_morning_11110_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_11110_1].dlg": {
+      "pl": "Do pracy przychodzę zwykle na czczo. Do widoku pasażerów można przywyknąć, ale do zapachu w pociągu jakoś nie sposób…",
+      "kr_sha256": "f1a1d3a6dab35dff5606784fd22232c4c6f077db2844e055cdba7dbd22b84295",
+      "en_sha256": "9cc353fd9949430169eea4fe0c63f57ab8fea644887dfa605cfb591ab8baaa11"
     },
     "dataList[id=lobby_night_11110_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_11110_1].dlg": {
+      "pl": "Może pan już iść, Kierowniku…\nJa dziś znów pracuję do ostatniego… nie, do pierwszego porannego pociągu…",
+      "kr_sha256": "1c0a2c98c88b8d8ff77bd2289a2bf00b48a118f4e39c588f0d1edcd5efafbe4a",
+      "en_sha256": "9f01193fb75bd698cd1484981715e4b5319bcb5725c4a125f9a25228512a64d7"
+    },
     "dataList[id=lobby_noon_11110_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_11110_1].dlg": {
+      "pl": "Na obiad jadam zwykle firmowy lunchbox sprzedawany na stacjach pociągu Warp.\nPodobno najlepsze są te z peronu przy centrali. Jeśli nadarzy się okazja, gorąco polecam.",
+      "kr_sha256": "6a28be825dd4ed652131424455bcddfb3e7dc7ab056f7650f620ecf7333413e9",
+      "en_sha256": "69178e079884fe756bdf562a91f69dca746100638ef6efa52f235216923b1799"
     },
     "dataList[id=neglect_11110_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_11110_1].dlg": {
+      "pl": "…Codziennie wsiadam do pociągu, a wrócić wciąż nie mogę.",
+      "kr_sha256": "deab5fd3d74075a8e59a4107f2fb061f7b32d69b47fd36b497e41074998eaaf7",
+      "en_sha256": "586afbc6a9ab135fa61b0904a1f7fa9378182c7afd2bb4dfc60ed72eaa536331"
+    },
     "dataList[id=smalltalk_11110_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_11110_1].dlg": {
+      "pl": "Po niedawnych niefortunnych wypadkach obniżono ceny biletów i zwiększono liczbę zwykłych pasażerów… a przy okazji do sprzątania jest kilka razy więcej.",
+      "kr_sha256": "927c4e0eb2cfd6d2512f02051f21e460670962c1ee90c42b18c9888898bd628d",
+      "en_sha256": "66ecc9f891699f3477fc1998122fe24d225e24f32c4d4bcf6806f59294a99fdd"
     },
     "dataList[id=smalltalk_11110_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_11110_2].dlg": {
+      "pl": "Patrzcie uważnie. Gdy w pociągu, który przyjechał, pasażerowie zabarykadują drzwi i się okopią… skutecznie jest wyrwać drzwi rozdarciem przestrzeni i wejść. Ale rozdarcia przestrzeni używać tylko wtedy, gdy pociąg stoi.",
+      "kr_sha256": "d8b5049a745c3df91158995f3012949fc81043afa75f666f5558423b9112430b",
+      "en_sha256": "71a926dc39e0c3532a8b716c7404ee91ec0b916e4d15aba00f2e91fd365e601e"
+    },
     "dataList[id=smalltalk_11110_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_11110_3].dlg": {
+      "pl": "Nasza robota to dokładnie rozpoznać materiał genetyczny, zebrać kawałki i odstawić pasażerów na miejsca.\nObezwładnianie pasażerów to tylko czynność dodatkowa.",
+      "kr_sha256": "b72f7cd1de2af9e5827d1a535298822ed7cbcbcd38f04bd95b923fa66556b4bc",
+      "en_sha256": "cb1746d3b66c802a3d0846143cf2c94e29a9217c6f38a892f0d6ca5dc1d6ebbb"
     },
     "dataList[id=smalltalk_11110_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_11110_4].dlg": {
+      "pl": "Zdarzają się agenci porządkowi, którzy uważają, że nie nadają się do tej pracy… Ale przywódca musi umieć poprowadzić także takich, którym brak zapału.\nZwłaszcza że tacy nie mają niepotrzebnych myśli, więc później często okazują się przydatni.",
+      "kr_sha256": "94b5bac986588cfa06c57ae75320b5cacb95e34db2f9a38983ed5246d4adfec6",
+      "en_sha256": "45801426090af6428d4c988956609a62fbab22b3d6ef26f161042549b91b2d48"
+    },
     "dataList[id=smalltalk_11110_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_11110_5].dlg": {
+      "pl": "Nie musi pan tak się brzydzić tym, co widać w pociągu. Praca Skrzydła… zwykle tak właśnie wygląda.\nJeśli trudno panu patrzeć, lepiej przejść się gdzie indziej. Podczas sprzątania nie zobaczy pan nic poza kawałkami mięsa.",
+      "kr_sha256": "ac110a2161723b92178206f8979958e3a676a4e2b10aae2e543c3919e784a562",
+      "en_sha256": "6b6fa913bcc16415b512fed8453592534e5b6e20fa758ebb52a2cc698451417c"
     }
   }
 }

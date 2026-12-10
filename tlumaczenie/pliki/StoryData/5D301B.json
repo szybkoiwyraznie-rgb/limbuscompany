@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Nareszcie… będziemy mogli stąd wyjść.",
+      "kr_sha256": "996d3fc36a78afc13a4b635bb8eca0a4d8d25269d95acd2f9de52ff45869b7eb",
+      "en_sha256": "700bd2344f0aea16270bbc889e56f22adc7a7596165435438e970f2b2b61488b"
+    },
+    "dataList[id=1].content": {
+      "pl": "<Ahab jeszcze nie dotarła…?>",
+      "kr_sha256": "a9bf1b29f59ce9a6b082640ce0f3ed038bf4948b61bd1b164e156fd4192d289f",
+      "en_sha256": "373e4089c6215abb8395130d377226c6daace869a1a0ba029ef963ac1c5629bb"
+    },
+    "dataList[id=2].content": {
+      "pl": "Tsk… Anomalia?",
+      "kr_sha256": "72c7871b874da720677c8ad9b752d28f2e1d94a1e2dc84c2f83bbdbd61e8e6ad",
+      "en_sha256": "46e2a0a35675b675e7242f46f95dfa0f227cea17d7e9b3245b5bb0ae02d2f10d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tak jak powiedziała Ishmael, przed nami drgało coś przebite na wylot fluorescencyjnymi prętami.",
+      "kr_sha256": "ab09629722ba224c6f73d2a3cf55fc187685dfad9c3c2834556848e194373842",
+      "en_sha256": "dbd65e88395ae51992d42fc41a2f57b5813b74b4ab32051f64668e0de5192d00"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Z drogi.",
+      "kr_sha256": "f88121dbba911ed1f48580a10d7b97203ffb8059627c34c50498c3004c0dbf1d",
+      "en_sha256": "fe6be63de9aa5c2105b8730292a85d92dc1de662e3bc0a530fb9abb26c03cedb"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Szarżuje!>",
+      "kr_sha256": "15d2ecef2a08515d321c0e95e82d40bd612e1dfb2046136e45f83fe6a8bee204",
+      "en_sha256": "4a04c514dc4c8f786c7e3beb52eb4f6f45e03026db6c6c33b28c8c38befe0852"
+    },
+    "dataList[id=6].content": {
+      "pl": "Może sprowokowało go to, że Ishmael poprawiła chwyt na harpunie, dość że skoczyło na nas, jakby wyskakiwało z jeziora.",
+      "kr_sha256": "78698407739d6ef82b883990dd6d7e6c70196790762746a3eca00b466bec1cbc",
+      "en_sha256": "0ea2eea616cb7a4cb9849d3e330574244ff865a9055d6360feef83a3710b5ce3"
+    }
+  }
+}

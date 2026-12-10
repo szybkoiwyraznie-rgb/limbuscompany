@@ -217,7 +217,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBs].desc": {
-      "pl": "Umiejętności atakujące Ahaba przenoszą celowanie na slot tej jednostki.\nWaga Slotu jednostki z tym efektem rośnie bez limitu.",
+      "pl": "Umiejętności atakujące Ahab przenoszą celowanie na slot tej jednostki.\nWaga Slotu jednostki z tym efektem rośnie bez limitu.",
       "kr_sha256": "2eb317e4d350f821d19bb336368c25c4be84e860d23c5c99592710d2ff21a882",
       "en_sha256": "b14edcec9da342cdd310251c5582df9c9a424dc79bf6c12a5162ad1a504e081b",
       "origin": "ai"
@@ -229,7 +229,7 @@
       "origin": "ai"
     },
     "dataList[id=AaCePcBt].desc": {
-      "pl": "Po zakończeniu Umiejętności ataku Ahaba jednostka wykonuje 1 Atak Jednostronny na cel, którego Ahab zaatakował.\nUmiejętność użyta w ten sposób ma takie same wartości i efekty Monet oraz Poziom Ataku jak Umiejętność „Z rozkazu...” tej jednostki.",
+      "pl": "Po zakończeniu Umiejętności ataku Ahab jednostka wykonuje 1 Atak Jednostronny na cel, którego Ahab zaatakował.\nUmiejętność użyta w ten sposób ma takie same wartości i efekty Monet oraz Poziom Ataku jak Umiejętność „Z rozkazu...” tej jednostki.",
       "kr_sha256": "a082d2f003e795d1b7ca3ec77f1ddb3be851e3754b52d9d7fa090c05f24fd693",
       "en_sha256": "3df5857d103d69694dce01348a554afac91091bbb0940fe7ddf2c4c912a8f882",
       "origin": "ai"

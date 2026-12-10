@@ -1,0 +1,529 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wnętrze izolatki, w którym ściany i sufit toną w gęstym mroku.",
+      "kr_sha256": "db394cce1b252b03d17ab6f1146e27c04f98d00576bf84ca4d6051d97e97d7a4",
+      "en_sha256": "e8da16f51281859b0ecf59237e53f2524564ed9ba11adadd206fc725c4fcf317"
+    },
+    "dataList[id=100].content": {
+      "pl": "Daleko mu jeszcze do ideału, ale to styl walki, który, jeśli się zastanowić, dobrze znam.",
+      "kr_sha256": "caffe995185dcbcad9b970285c8547f53383d76d4591357b648d5e070109eef2",
+      "en_sha256": "d348db1aeedab11fadf13fff0525e99bea3ccb5cb37168b267c935dca07e56e6"
+    },
+    "dataList[id=101].content": {
+      "pl": "Tak… jak tamta, która mnie chroniła… która mówiła o bólu Zaułków…",
+      "kr_sha256": "7205b7416ab319bad4778431d9492e501d1c07c90feb8f4c762157580150d19f",
+      "en_sha256": "e3d570d8b5ed58715d5db20d7f64ff7073a14c70bcec82f5d54a3ce334fad7d2"
+    },
+    "dataList[id=102].content": {
+      "pl": "Pęknij.",
+      "kr_sha256": "43664a159b54564769c56eefa9110f497f87b539ebb66714c40023cbe9f6b290",
+      "en_sha256": "f2d5dba36c73d7de5a765cbc1d9250226b9b42e1f19e6cd91873a1d05bf76980"
+    },
+    "dataList[id=103].content": {
+      "pl": "Ryōshū, władając bezbłędnie dwoma E.G.O Weapon, roztrzaskała ogromną fioletową stelę w drobny mak.",
+      "kr_sha256": "4f3f93818950a52ef47b0ee673c801e05bb7fbeae9a8f825cb4ca5f1f6a7153e",
+      "en_sha256": "ede4f34be691ceda5164562a1516dab999b7020a50afd1d342421828e564b1e6"
+    },
+    "dataList[id=104].content": {
+      "pl": "…To jest chyba całkiem podobne do tamtej.",
+      "kr_sha256": "82f67609aaa485eb7f0a51e5a9a2bc69f1aad3e6f5e5b8c6dbe9b8d7e4c29d89",
+      "en_sha256": "8634132ecc4ed373a2c3089c94a9fd0ad320752b462372101c66f759fcb07772"
+    },
+    "dataList[id=10].content": {
+      "pl": "Przed oczami Ryōshū rozpościera się obraz piekła, w którym marnie przepadło życie wielu pracowników, obraz zdolny nasycić jej zmysł piękna.",
+      "kr_sha256": "eaab2e4db62a906e594982cb92e2bf76a389ba00b5e11d3edc16d0de0ad35432",
+      "en_sha256": "280ed6910f3e1ba7160f6ec6267a45dd545c86dc0535bbe725950f7aba88275b"
+    },
+    "dataList[id=11].content": {
+      "pl": "Tak… To dzieło, którego przez całe życie ani razu nie widziałam z bliska.",
+      "kr_sha256": "53312ae6bc6fb898d1edc5c4490f64028d96f53dabb22e70c727717e3c8ed4c8",
+      "en_sha256": "05ed9440ad06935957239a7243146937ef03e7d7728f534130856040748a1991"
+    },
+    "dataList[id=12].content": {
+      "pl": "…A może nigdy nie było dość wyraziste, bym miała powód je zapamiętać?",
+      "kr_sha256": "7659895b4dad31a5dc577c10985f2dd2992e3cedb3c668033e7d5d50bc51ab7a",
+      "en_sha256": "7581f77b8625be3a6a11980271d333d9861a9f51dbe2b915058d0383d6ffd628"
+    },
+    "dataList[id=13].content": {
+      "pl": "Roje pajęczych młodych, które kłębiły się na podłodze, zdążyły już wspiąć się po nogach Ryōshū…",
+      "kr_sha256": "d170992b1149f642c1d1f418700fa7bd32331256960ad2584ef4b220e2153ea7",
+      "en_sha256": "2799b1a31d31560c8d078ce0b3c64b01030285ee30ba17a34c654147c405ff63"
+    },
+    "dataList[id=14].content": {
+      "pl": "Przez chwilę przebiegały badawczo po jej rękach i szyi, a potem wpiły ostre zęby w jej ciało.",
+      "kr_sha256": "9f23623f77a41b20d7e9d2b6fb77335cee46907e0ce77583efce0412191b84b0",
+      "en_sha256": "1f1254213294ee0e0268f64e180cb9ee01124da4e87161df8384ef7336769153"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jednak.",
+      "kr_sha256": "08383eab4b26596774de467fbe4a0a433313d70ad2adfca9e72814b4278ebf46",
+      "en_sha256": "9da4c08f2c9d94f93f7090740a0b0dcaf087b7532629d6a1968bed765eeadc54"
+    },
+    "dataList[id=16].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=17].content": {
+      "pl": "Choć to ból, którego niełatwo zignorować, Ryōshū nawet nie mrugnie i nieprzerwanie patrzy prosto w złowrogie ślepia.",
+      "kr_sha256": "0750846264b710ece8dc7ed588f06d593eecf48d1e1b2711a675215a56702aa8",
+      "en_sha256": "a83793f24587a8f0191a5ca6fd8c828885076eb50db7fd1be47caa1b2215fd66"
+    },
+    "dataList[id=18].content": {
+      "pl": "Przyznaję. To miejsce jest warte obejrzenia.",
+      "kr_sha256": "ca7f4c1712b5a79f2f17ac10913547193180f8c5cefe1d8ca3dc17c4768f564a",
+      "en_sha256": "194a3f84661ed54257d7d1fc556c6aa0017c5e87607adeacd187a52b34cf7135"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ale na tym koniec.",
+      "kr_sha256": "7ec16c2a8c308f4b4b9c3a8783bed48f8a695fee9b67a0abb8295a68c7e50332",
+      "en_sha256": "75b4a1572730d73266267f6906920dbb52eed9a1f3b3b5e63b644ad7a549c5d1"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ryōshū bez wahania stawia krok w ciemność, w której kłębi się napięte jak struna wyczekiwanie i przygniatający powietrze ciężar.",
+      "kr_sha256": "721866f4624d20335be1a23dfa3e7a7d0e8c73c9b1217ce0367d134b5e0af923",
+      "en_sha256": "9dd127b6929d385ed9044b5a9363652a8b9db4bcc33856c42af475f8ccd7045f"
+    },
+    "dataList[id=20].content": {
+      "pl": "To dzieło w stanie surowym, a jednak twoja natura nie jest ani piękna, ani czysta.",
+      "kr_sha256": "33dcc580ea779f18c92b57524557cfa230459a2bcf52ca761fc186043358687c",
+      "en_sha256": "156a8cc37ffd3eb4e77fb9e7f0f2d5dc2c13fb18e1c6d3632d69826f7f6a7f9e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Rzekłszy to, Ryōshū powoli uniosła stopę.",
+      "kr_sha256": "0305a87a334ff66b4172291971851cf7b019f9446ee0361cd5ea2dda995dc4b1",
+      "en_sha256": "190702dce18ec828e7e339026eca344aa6a00c0d3a8bf05b66afd76bcee805ca"
+    },
+    "dataList[id=22].content": {
+      "pl": "Rzuca wyzwanie: zaraz nadepnę na twoje młode.",
+      "kr_sha256": "497461050b08795f5eeb263554e77e42565043035ed46fb4f623735970f1f22f",
+      "en_sha256": "f8b375bc093220eb01477b4aa65b2ef6eefc3300052595f6abb61082608839a1"
+    },
+    "dataList[id=23].content": {
+      "pl": "Kto się rodzi, nie ma prawa wybrać rodziców. Zostaje mu tylko obowiązek, żeby jakoś w tym żyć.",
+      "kr_sha256": "55ef4491b600679d688a590264eae96f2db0e27c248ae863adb7c5b15094fca9",
+      "en_sha256": "d8a8e4896054ca485db9de51b735c473b91ee20a930a213eeccf5363b755a34a"
+    },
+    "dataList[id=24].content": {
+      "pl": "Jeśli nie zgrywasz się tylko, choć sama podupadłaś i siedzisz tu zamknięta… jeśli naprawdę uważasz te pajęcze młode za rodzinę…",
+      "kr_sha256": "f0728d3fdb981d5ca3b8a9c2824c8d04c8089a01bbd148e904d5e2a835c23f1c",
+      "en_sha256": "4e8cc4bad52d1da3d1b5f1f361790581fd922876b23598b1d17bdbc3f2b0bbab"
+    },
+    "dataList[id=25].content": {
+      "pl": "to czy nie powinnaś mnie teraz zaatakować?",
+      "kr_sha256": "666c53dfc969a94169b536f808bfd50745cd9c857fe959d1be28e243c0be7d87",
+      "en_sha256": "48994a2ff8ee6c132c4fdf77682d27f2ffb87d0d298669bb5b4c0fec5ae94be9"
+    },
+    "dataList[id=26].content": {
+      "pl": "Pajęczy Pąk i Ryōshū ani na moment nie spuszczały z siebie wzroku.",
+      "kr_sha256": "1fd254dfa69701fdc5b06efe7d3787032d1825122c7b783e2fcdbccfb64d4074",
+      "en_sha256": "21ae754311b912cfe5a32cce315d47b90968c92ec27356d6a98f0b99ac84dfd5"
+    },
+    "dataList[id=27].content": {
+      "pl": "Upłynął tak czas zarazem długi i krótki…",
+      "kr_sha256": "80a1c7baa896d1cb8141c112417142e2fa53f0e3d5c1801a85971471d8014077",
+      "en_sha256": "13d89f7a67127cd61eb753b94582227b6e04ccaa396043f2ec5fe76f5f2d54ad"
+    },
+    "dataList[id=28].content": {
+      "pl": "Dopiero gdy praca dobiegła końca, Ryōshū cofnęła stopę i obojętnym wzrokiem spojrzała na pajęcze młode.",
+      "kr_sha256": "0a353d2f4de43fc247a5371ff2e5a60de9c0a5a3329ecb65e359994b865346de",
+      "en_sha256": "bb59276275258cfa77ea56e5b031de9c4bac6ea86210a2cffb3e0ed02cd2a994"
+    },
+    "dataList[id=29].content": {
+      "pl": "Sądząc po tym, jak zgrabnie wgryzają się w żywe mięso, nieźle się nażarłaś podwładnymi.",
+      "kr_sha256": "a810f83a25dc4a324b3a472d8fae36ea971d6259a4bf65f12b8557ee166cf358",
+      "en_sha256": "1f6a87f162a786d27f7539a5db91a0369dce1a0fb3bcbb6ee6dc98cf1773567f"
+    },
+    "dataList[id=2].content": {
+      "pl": "Gryzipiórki w garniturach gadały, że praca Instynktu jest wydajniejsza, ale…",
+      "kr_sha256": "5ee8f30dc1a2cdd58d216ad949ef947d9d983cf6e5ac44d3472fd4a3922dc99b",
+      "en_sha256": "a8346a0b9464f0cad4b1689f26fef414d6b560b5a2477eef0e35eb349448f780"
+    },
+    "dataList[id=30].content": {
+      "pl": "Matczyne wychowanie?",
+      "kr_sha256": "19876bfdbecafed9407f14988cc72a93e06eee4d4b0793f939e2137fc999086f",
+      "en_sha256": "1e3cb6792d95e97bfa5d6cdf2a4d58412259fb9bc46e83712ee338f78dc84429"
+    },
+    "dataList[id=31].content": {
+      "pl": "Rzuciła pytanie, ale Anomalia, rzecz jasna, nie odpowiedziała.",
+      "kr_sha256": "faa8d09e2199a7eefd7f85be0a92f705331711f6351108cf730e4c4cb574ce45",
+      "en_sha256": "7dcc8268e63002a86934e7bcfe050313e7993ee8ab790a4659ef114199f03465"
+    },
+    "dataList[id=32].content": {
+      "pl": "Mimo to Ryōshū, jakby ta odpowiedź jej wystarczyła. Albo jakby te pająki na podłodze były niewinne…",
+      "kr_sha256": "39e86f512a81dfc9bc6fe741437680d3e4aee130525259b0aa1f132a2577c183",
+      "en_sha256": "2fa7557c26ba4d43e63967a9052f6e1038add6fd83babe6836d4911602d6c720"
+    },
+    "dataList[id=33].content": {
+      "pl": "ostrożnie odczepiała po kolei pajęcze młode, które ją obgryzały, i odkładała je na podłogę.",
+      "kr_sha256": "c742b870456c2edd83886656a94e4bda6e803363f235448e7019e6a459204537",
+      "en_sha256": "00b07a4a44315231ea0f824b30cbc4dd000fde83585022af7d62314394984702"
+    },
+    "dataList[id=34].content": {
+      "pl": "Szkoda było nawet pytać.",
+      "kr_sha256": "4f938eec573f51f4e775a29b41dcd76e577bc4e77fc5287865d7e84d4b942951",
+      "en_sha256": "ce559e3cc2c892a828da2b3c9f13a9c547a7897f904095b9367968d0bf5bd8c4"
+    },
+    "dataList[id=35].content": {
+      "pl": "…W sumie rodzice to istoty, które chorują, jeśli nie wtłoczą dzieciom własnych uprzedzeń.",
+      "kr_sha256": "cba1230ef9fd47af280252f5367f3ac2937f2d51146d45c6cb8d1d391a289f4b",
+      "en_sha256": "173f5518d4efbfd1a4df40f21aa4e7fad8aa5975b018eb91602953aeb3d1e99f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Gdy sylwetka Ryōshū całkiem znikła, ciemną izolatkę znów spowiła głęboka cisza, w której został tylko złowrogi szelest.",
+      "kr_sha256": "6098a3b656a36065663cc608a0a1334c825c4a20b2ae4f4dd5f8f6f018385acd",
+      "en_sha256": "786b075121807f2a02e3220f97656c7a9a60ef48f4ea1be437291dcc8af5af29"
+    },
+    "dataList[id=37].content": {
+      "pl": "Tsk, ty i dzisiaj masz gębę jak ktoś, kto zaraz wyciągnie kopyta?",
+      "kr_sha256": "7d5843eeabe08b2d0f2f1c97744d80909dd0b5c72033d6f7f1c7d3896b2ffc9d",
+      "en_sha256": "c9f3027904fcdc1742fa8d3742a73ee4c3ec7e1f0722601659e920965c614ef4"
+    },
+    "dataList[id=38].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=39].content": {
+      "pl": "Korytarz, w którym zebrali się pracownicy nie tylko z Zespołu Bezpieczeństwa Ryōshū, ale i z innych zespołów.",
+      "kr_sha256": "140bf8c79a6de4cddd7b48b11641755a0eebd75c79140b7cc00f9e08a1e1e775",
+      "en_sha256": "6e84a153cb0cdc873a604d86ab2b41e1d064ba64149fcb4c19bbe970139ba91d"
+    },
+    "dataList[id=3].content": {
+      "pl": "grzeczne rzucanie żarcia to nie w moim guście.",
+      "kr_sha256": "d8c09f2a844fbf05f83105219806b97f1d999a250b414266a697c1c8d8634f5a",
+      "en_sha256": "ef6de133ff5e1c3c39f0a4963a941aa1454c8ca650b2c23101bec23f44cb46ff"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ryōshū rozejrzała się, a potem, jakby coś zrozumiała, poprawiła chwyt na E.G.O i się odezwała.",
+      "kr_sha256": "a83768c4b27dba7acaebfc0d74779a5b8ade22eb4a7787b8c95c1b2117d3f5e6",
+      "en_sha256": "9e3f81b9d1e6ae30b7cb1a9dac139a40a2155df5d77f94ea87a419122a25f695"
+    },
+    "dataList[id=41].content": {
+      "pl": "Skoro wszystkie żółtodzioby zbiły się w kupę, to pewnie F.P.",
+      "kr_sha256": "5252e493367106a08e82a3e31bcc2af9457997e02f2eb611d12343adc7a765e3",
+      "en_sha256": "918d76d0e55c2bf736ad8f28c5747022de03615f2ef99faef8189aae9428b512"
+    },
+    "dataList[id=42].content": {
+      "pl": "Nie nadejdzie Północ, lecz Południe.",
+      "kr_sha256": "4e67850da7571bcc9cc89f2b9e6163315ccb5a28f5f995e0f865463744099f24",
+      "en_sha256": "1abbec0d50264e8a821607e924467c507ef48a856f0b8aeef9ebf83739246e65"
+    },
+    "dataList[id=43].content": {
+      "pl": "No przecież mówię: F.P.… Nie dociera?",
+      "kr_sha256": "4aa571a76011ba97c14d2b39e44326f3a34eb1c9dece955c652e0057165c775f",
+      "en_sha256": "7dcd55582c26494c036d2adb187bffba4249983dda46fff0d40bf3b83ccad3c1"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ach. Jeśli chodziło o Fioletowe Południe, to słusznie. Wszyscy zebrani w jednym miejscu czekają… szefowo.",
+      "kr_sha256": "545deb09ea8be8ec3e1270c4fdffa7a5db79bfcde5f3e7bb7f7c06236678c1c8",
+      "en_sha256": "eae6bb262ed161e82ce7895c594ebb887a15259744a5c845ed92001c76fce1f0"
+    },
+    "dataList[id=45].content": {
+      "pl": "Yi Sang, który to tłumaczył, zbity z tropu ciężarem, który poczuł na głowie, nie zdołał dokończyć.",
+      "kr_sha256": "08f633af2ae9e815ebfe0c28e91978951c22d11a8629c6c222d8990e88fb7e25",
+      "en_sha256": "5aec81242c6b8b36e2018ff985eb62f64aa786b036456733c569dcacfcb47137"
+    },
+    "dataList[id=46].content": {
+      "pl": "Nic dziwnego, bo Ryōshū uniosła krzyżowy obuch, którego znakiem rozpoznawczym jest czaszka…",
+      "kr_sha256": "0d045c9e04b605d5cc768820dbd646d01afa80408fcd4af1823490b642bcdf92",
+      "en_sha256": "ec5e728d9dc00924bdaf3f03522ae91f8ef96f6b33d4c9a32fe2bcba29fe18a8"
+    },
+    "dataList[id=47].content": {
+      "pl": "…i stukała nim w głowę Yi Sanga, który dźwiga na plecach trumnę.",
+      "kr_sha256": "e2b5872a0b526a433cc904ad61c287493cb89b0bfa253fca3b4bf554ddd56bc4",
+      "en_sha256": "2bf8730a0722e448e84ca9ca5f89e8e45c6c15c7e1404b36f6d109d17ac5a221"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Nie wpadłem w panikę, jestem po prostu zmęczony, bo spałem krótko.",
+      "kr_sha256": "41bcce6f51db640cdc299a765a10b1875a0fca0fbd7e49de6e4c2b9218be9907",
+      "en_sha256": "ee7d8fcce78d235ab96e3c3adf3be52b97000ad5f492319cdd31937beeaaadbb"
+    },
+    "dataList[id=49].content": {
+      "pl": "Zatem… może by pani przestała okładać mnie Skruchą po głowie…",
+      "kr_sha256": "ba03009310939494755dedc420c786cab85992e70f07bd6f0453f21466502cea",
+      "en_sha256": "d76f9a9e5c439e11894644272e253027115a4225596af808dd8c011d37fe45f0"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wszystko to wije się jak słabo bijące serca.",
+      "kr_sha256": "d6d92f53c6338079176a49dfbe3d1afe6fb84c3c3412243a0ae689ebbae6811f",
+      "en_sha256": "7680cae50fece71c8d445a7a2a3ea217fd91c1273c52cf1d453f0a02cca7143b"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ciesz się, że nie walę cię P.Ł., ponuraku.",
+      "kr_sha256": "381831c3adfbd3eda6065158a4c43f6b8ed7d1641d3dd99fcf370e7cc9d8440d",
+      "en_sha256": "ad16a1548d90bff3eebba013053b5e20460b59ce056f46aa40d881f704631ece"
+    },
+    "dataList[id=51].content": {
+      "pl": "Gdyby słuchać tylko ich rozmowy, można by pomyśleć, że to zwyczajny, spokojny dzień…",
+      "kr_sha256": "a2ecc11a5f293414e747204f60a6b18ef7c90d62be2c2f30b81bb04c4fdeee9b",
+      "en_sha256": "6ce89ad6f639e6d689563a6ec57c0f00149600e0b30f316cbdb734d2f516f2a6"
+    },
+    "dataList[id=52].content": {
+      "pl": "ale wystarczy spojrzeć na drżących nowych pracowników, którzy przyszli tu niedawno, by łatwo zrozumieć, że sytuacja nie jest zwyczajna.",
+      "kr_sha256": "0b1485852fcb48bb3b1c78986535121f48bb4416f82193cd662aff1b2985e138",
+      "en_sha256": "06792d3a5bd0ad1e49975fa21321d45940c0085723257a83d48fa24f0a3eaf89"
+    },
+    "dataList[id=53].content": {
+      "pl": "I rzeczywiście, nie minęła nawet minuta, a w całej firmie zaczął wyć głośny alarm.",
+      "kr_sha256": "e613d30bd424f22d92797d8f3c70c648060ebd3f42ed8c301f2e4c9b063a6119",
+      "en_sha256": "7881475c58aa43471035ceac110440bddd3c52389dd0ab509f80909dc6f67153"
+    },
+    "dataList[id=54].content": {
+      "pl": "Przyszło F.P., a trąbi ledwie takim alarmem…",
+      "kr_sha256": "5b42ee4b8778c15c609207d6747239bc526d4c170297f9fff2dda0124a82cd33",
+      "en_sha256": "be685439bab463c8688f31b341b631568ec95475a40988fb245ad6f925324c6d"
+    },
+    "dataList[id=55].content": {
+      "pl": "Powtarzam, szefowo, ta Próba to nie Północ. Nazywa się ją Południem…",
+      "kr_sha256": "1d100a28290062b53b100a5e9275c6520801855f7905cb8451d2c7e911f20ab2",
+      "en_sha256": "81e6467a8431542a34ed38a3eb2f7fb9b8a1095bb8a28a84ac3621440fec5e41"
+    },
+    "dataList[id=56].content": {
+      "pl": "N. W.",
+      "kr_sha256": "760b7e12aaa8105ee0055d9303db6e7cca7afbfecd1ed1f82893b87a58c980cd",
+      "en_sha256": "49ce4399a9e1e26cd27e93580e5444965bab49f104de0870efc5dcde679766be"
+    },
+    "dataList[id=57].content": {
+      "pl": "Swoją drogą, ten gnojek Kierownik. Podejrzanie dobrze sobie radzi, jakby wiedział, co się stanie.",
+      "kr_sha256": "c8923f11ec10b144bd3c4462a21684866458160df7de61a453c61bd504c9327e",
+      "en_sha256": "85bb7bbd0772065d8f1a21dd8e0fe2d41a048d569b0a1385b6de51cf7295d1bc"
+    },
+    "dataList[id=58].content": {
+      "pl": "Masz jakieś przypuszczenia?",
+      "kr_sha256": "5a2a836cecd9c8af13ab81e7f099c64c60de8a55beaa668f4ed86fe5def535c9",
+      "en_sha256": "46fb54873d3f2b10c7b077adecde9274d1c7991b05caf5d9c5119886021cc69a"
+    },
+    "dataList[id=59].content": {
+      "pl": "Hm. Nic szczególnego. Słyszałem, że tak było od pierwszego dnia, więc pewnie jest po prostu zdolny…",
+      "kr_sha256": "7f37f3b6ee7e93ffef14c8b3fdc4bbd291b208f603b9e9be88c06728037ee14e",
+      "en_sha256": "b0e7f9440dc0ca17b534e7d84d98a6d421ba2ba4bf7a1af04fc9050d6d90db0f"
+    },
+    "dataList[id=5].content": {
+      "pl": "Zwisające nisko śnieżnobiałe kokony wielkości człowieka.",
+      "kr_sha256": "1399783a10a60e6c7ab7a8bb7dec725c82ed5efef073f445f54dad4d9adbc9f3",
+      "en_sha256": "7457a0b79e73092e21a7145ebea0c876eef44a058c7ff4c2c5fa7c90e5e3f7f4"
+    },
+    "dataList[id=60].content": {
+      "pl": "Tsk, nic z ciebie nie ma.",
+      "kr_sha256": "61d1eaaf09027e53c7ce7067411a48965f16c7f4a885e863de55cb3ce2ff651e",
+      "en_sha256": "bdc9e02e624aea8bd8e19b79009c4ded5b0e41d0ade7346116275ae460989d5b"
+    },
+    "dataList[id=61].content": {
+      "pl": "A gdzie się podziały gryzipiórki?",
+      "kr_sha256": "ce8ed6f56492a359f0753fd12bc790f3017316cb8076af18b561c970a9660f84",
+      "en_sha256": "0e9d73838c1f2be42c6be7cc41d59f0d8253244ca668c430a9fb44b513c9d38c"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ryōshū zauważyła, że nigdzie nie widać personelu biurowego, i rozejrzała się wokół.",
+      "kr_sha256": "b69a69c222878e10cc1936642cb89ffa85e75ff18984aca881fa22f521258add",
+      "en_sha256": "a2180a334e2bf77bb10979986eaa84c2b6ae5fc8ab29296d3ad194b555063ff4"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ale nigdzie nie było ani jednego urzędnika.",
+      "kr_sha256": "3989d14ae301cf9d141f29c9bd4456c56d25120b8414bd7068b605a6e37d9b22",
+      "en_sha256": "41f86f5c44aa593756ebc2a44659dd9f4a120cc76644d4965b220c9643a90409"
+    },
+    "dataList[id=64].content": {
+      "pl": "Wszystkich, ilu było, zlikwidowano. Są Anomalie, które wyrywają się, gdy dużo ludzi ginie…",
+      "kr_sha256": "0929637cf6e0b3a2af2bd62b0f1c606725e635b8f32d149be692015df8f70e13",
+      "en_sha256": "1ef0112f627536cf75fc3655b179cee4cf6ed5e48da6fa00e4c9902b7a309f2c"
+    },
+    "dataList[id=65].content": {
+      "pl": "Ha… Nudna to sztuka.",
+      "kr_sha256": "3a7bfec8c7a487bf4219bc9cb293dab2e153fd309f8bc757c4e3fa5fd020d238",
+      "en_sha256": "6fe40941171e8222535d499bc2f31adf989940713bae1a9f50a5c819e78dfa4e"
+    },
+    "dataList[id=66].content": {
+      "pl": "Eee… Cały Zespół Bezpieczeństwa… proszę iść na wsparcie do Zespołu Szkoleniowego…",
+      "kr_sha256": "f6a95fb57ab2e3b54b720eb5525616fe634c646a1ae1280ba7db88a0d4d3bf63",
+      "en_sha256": "44c3572ce407732474bdeae296bdfe8863107f4ca20920e28b6464d2c06125f8"
+    },
+    "dataList[id=67].content": {
+      "pl": "Trzeba by tam chyba zwrócić trochę uwagi… No… i tak zaraz znowu się wszystko pogorszy, więc to nie ma większego sensu, ale…",
+      "kr_sha256": "a9eba3f6ac73f94bc7ae2e85046cda2e875f247115f18137971bbe23d4a325bb",
+      "en_sha256": "e102d32237210e9835a8b659a9e2757e98a6489fa8cc1d51e66f0bbbbf7b1fe8"
+    },
+    "dataList[id=68].content": {
+      "pl": "Już się zaczęło żałosne gadanie puszki zamarynowanej w Enkefalinie.",
+      "kr_sha256": "b2cbb033000dfa6041783288f7e64bf322f3191d7dc754d50cb4945d39fcd21a",
+      "en_sha256": "ce23b8da9ff2682a8453e7441c9a9c62118dc954213a2bbb98f51179abefeaad"
+    },
+    "dataList[id=69].content": {
+      "pl": "Brakuje dwóch moich ludzi… Może jak Z.P. gdzieś się naćpali Enkefaliną?",
+      "kr_sha256": "db3c1c75649df32ab877323e6f02281d2c77517980d0a3edc28c3e9b03d4db6a",
+      "en_sha256": "07470a404b78ad75a7d24addb25dfb41e94235820a6805b32404eb878ddedbdd"
+    },
+    "dataList[id=6].content": {
+      "pl": "Kiedy Ryōshū wiedzie wzrokiem w górę po pajęczych niciach, pod sufitem, rozświetlając mrok niczym pożar lasu rozpełzły w środku nocy, wyłaniają się czerwone oczy.",
+      "kr_sha256": "54386705ef7926fb1cbc6bb34d99a02aee89d277d6659d0327a2d51f9ef324d9",
+      "en_sha256": "0550b5d49de5a6ddb0ae5f2d449d25ede701e2c2f22fb145ec6a024def44b6e2"
+    },
+    "dataList[id=70].content": {
+      "pl": "Skąd pani wiedziała…? Niejaka Tiffany, która niedawno przeniosła się z Zespołu Szkoleniowego, właśnie zemdlała przez środki.",
+      "kr_sha256": "07f75c3a34c596f8547d935a79653d6efb82f98a064dc4e11d8f7ffeb0eb8719",
+      "en_sha256": "e2fc18ea1b906e2925027190a373fd30327c23f24c316a46a5119199dd81fd73"
+    },
+    "dataList[id=71].content": {
+      "pl": "…Ż.S.?",
+      "kr_sha256": "e56675efb049f47efe4de2773a3f5f2904753f737d4411843c1bc6be7d094eea",
+      "en_sha256": "eb3eea755891bb6ae345da7b5bc256aabb1632a1a0bc9a297418c99891a92c53"
+    },
+    "dataList[id=72].content": {
+      "pl": "Ryōshū upuściła papierosa, którego trzymała w ustach, i przez chwilę patrzyła z niedowierzaniem w stronę Zespołu Bezpieczeństwa…",
+      "kr_sha256": "8f5da6c3e7a5ae255b429290454627008b8bb5bbe6cf1a584497b83bac3d226c",
+      "en_sha256": "13527f078046c3d4eadcedb2624148bdd37986fc8e1cecb86b1bfeea26e2dfea"
+    },
+    "dataList[id=73].content": {
+      "pl": "…po czym gwałtownie odwróciła głowę, wyjęła z kieszeni nowego papierosa i go zapaliła.",
+      "kr_sha256": "5bcf10300605a820912895bcf4d00a11d6786611b68844cfd55d47df3fb2b8b7",
+      "en_sha256": "167d78ba021a06adff3b2d2b4149be0b9c54b3217852854019d209beedfd8e11"
+    },
+    "dataList[id=74].content": {
+      "pl": "A ten drugi… ten łysy?",
+      "kr_sha256": "22d5f0a66da409de94979c7cf8e3b0bd24f3f37e8172ae5bfd5bdc2db6ae6c30",
+      "en_sha256": "8dfc9f41c0791e17ce2a3426fbc498677bd85156a78945b1f7615b3b5f0097b5"
+    },
+    "dataList[id=75].content": {
+      "pl": "Pewnie… zajmuje się stelą, która spadła w Zespole Bezpieczeństwa.",
+      "kr_sha256": "03020dfeddca2f9c840ccb93972bfa55b0d315143149c56385147046663fb7eb",
+      "en_sha256": "1d2ae904accb1fd949b9143540c46a6bcdd36bfea8a3cee0d5fbf8f5e40ec083"
+    },
+    "dataList[id=76].content": {
+      "pl": "Ty też lepiej się tam dołącz. To, co Z.P. gadała naćpana En.Fa., ignorujemy.",
+      "kr_sha256": "0d48675ff5867e6e09ab85b36c8599ef5ae9da8bed8aa8edb82275269412a42a",
+      "en_sha256": "d83f7f8f5926455f0ef52660dbbc903efda92e7cf3288b02fe3ab2696c28a649"
+    },
+    "dataList[id=77].content": {
+      "pl": "Zaiste… zdaje się, że i Kierownik tego sobie życzy.",
+      "kr_sha256": "282fef39fb8677a4ac5f802d3ffd7b1eed05bc826935fb3f08012aa75ccc884f",
+      "en_sha256": "7f101c0f5d39e83a9f612e0432988bd1d728ba40c562d6c8f581eeaebce0afba"
+    },
+    "dataList[id=78].content": {
+      "pl": "Na wsparcie pójdę sama.",
+      "kr_sha256": "dde1084b983d661195ac43378c410d85fb467d007f7706e2a246073c99dbcfd9",
+      "en_sha256": "997241bc1a08b4485baaacd8a5da7fcf6f02e8451e4d9bfe2531f1a3c225a36c"
+    },
+    "dataList[id=79].content": {
+      "pl": "Gdy przesiąknięty zmęczeniem Yi Sang przytaknął, Ryōshū szybciej niż ktokolwiek inny ruszyła przez korytarz.",
+      "kr_sha256": "071c0d3d37ba4f2f71ca94e6066946b91ef90d6e66ca6e0ac2b494ceabbd53bb",
+      "en_sha256": "7386c65458751daae073332aabd3533331fd8213535ef7dc0c8aadb25b055854"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ha. Z tą przeklętą naturą w samym korzeniu, a jednak potrafisz wynieść tę ponurą izolatkę do rangi sztuki?",
+      "kr_sha256": "3947cbce56fed1d3040d94715f9ecda4d4397f0d68a7e74c1a3126e3f2dba240",
+      "en_sha256": "e5a571e34adae8c3ae2a6611b98cc2c8c395e00d1b1a7b45e1328717aaf73516"
+    },
+    "dataList[id=80].content": {
+      "pl": "A gdy tylko dotarła do Zespołu Szkoleniowego… komuś odpowiedziała.",
+      "kr_sha256": "c9b55dd6f5649e0c25b88ce057284a94b9e3f0e6ae5a3c8b3c7466fafd6926d2",
+      "en_sha256": "3448d0e53bb297dde2c7d00fd7ee3d5c001c5a87b040abbd18c1baff0b62f0a7"
+    },
+    "dataList[id=81].content": {
+      "pl": "Dość już tego skomlenia, że jesteś głodny.",
+      "kr_sha256": "787814dcf9fdaaab06f4dbc4ceadc926d10b453cee2d10c70074d404e6896963",
+      "en_sha256": "223407dde0d1235e8374dc67e5734b321fb2d713e16a6d1eff64fd4aaa398d49"
+    },
+    "dataList[id=82].content": {
+      "pl": "Nie, nie gonił jej żaden inny pracownik.",
+      "kr_sha256": "4a5cebe67121f0e48d5909112d67ae33e13233f5b25e98630e8a6565a6f30f7e",
+      "en_sha256": "07c7ebafdb96b254f2a375e52dd1a8ca0bc006c3a53f1924078c00da2bd540bd"
+    },
+    "dataList[id=83].content": {
+      "pl": "Nie rozmawiała też z dwiema osobami z Zespołu Szkoleniowego, które już tu walczyły.",
+      "kr_sha256": "fbc0bdb43a1dfce7ba502c9d86ceb3dd9e3a69ba74dbdfecd6deeac1bd9ac463",
+      "en_sha256": "bafbe03b21d1f4645125f35b1d1406da1e91466e5732b8e0255ac3a9164e6155"
+    },
+    "dataList[id=84].content": {
+      "pl": "Nie widzisz żeru przed oczami?",
+      "kr_sha256": "a504651f3bd7d93bafbb9723735435726cc02a9326db1b6321205b4471650f73",
+      "en_sha256": "2c65fa09c46ef939eefe6329606a3998ba3d86c59d563dad2ec1fbde485aa0c7"
+    },
+    "dataList[id=85].content": {
+      "pl": "Na te słowa, wypowiedziane z uśmiechem, Czerwone Oczy otworzyły wszystkie zamknięte dotąd ślepia i zadrżały, jakby ryczały.",
+      "kr_sha256": "0cc05c7261d527e1bd0974394f372e3effc69d8d25dd04ecb0e0805fc879d16a",
+      "en_sha256": "548d6186e697fd2ab7c4ef54e1ee432af9287472a3bcee01fb1dddc11d7c34b8"
+    },
+    "dataList[id=86].content": {
+      "pl": "Ooo! To poruszenie… Mościa pani Outis! Zespół Bezpieczeństwa przybył z odsieczą!",
+      "kr_sha256": "37b51585050749961bde7107b4bdd01a563e3f2c87b9f6646de94ab65f54e4b2",
+      "en_sha256": "e56ab79c7f199c2ab8948bbc95d6ab2b3bf7d3fa9897165ce9d6e08f27646119"
+    },
+    "dataList[id=87].content": {
+      "pl": "Nie mościa pani, tylko szefowa!",
+      "kr_sha256": "8ff96991e1fb6fa41722d81cdf6e8d1ee0ee9251abf40c76e6b59ddf24a3f8de",
+      "en_sha256": "e3d93dafdf07530ce72d62c72c35863928eab0a364d5113e6fb0f7c2e43b095e"
+    },
+    "dataList[id=88].content": {
+      "pl": "Khm. W samą porę, właśnie oddałam szósty strzał. Odsiecz to tylko ty, szefowo Zespołu Bezpieczeństwa?",
+      "kr_sha256": "bd15683a4203a49eb221fd004c1f5452bc698adb4249731cf91b6a6f387e46d8",
+      "en_sha256": "4a9ff97d4433ad86a5452e85c358f63d5cd91891cf03287235ece9a5a1d176aa"
+    },
+    "dataList[id=89].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ciemna izolatka, a w niej, w gęsto utkanych kokonach, nie przenika ani odrobina światła.",
+      "kr_sha256": "b9e8034f00bb9e7056229bb709f54f2ea122bc19f98594a8ab194d6b97f06573",
+      "en_sha256": "549890f99d82624222d2b075622a8ae1f14726c905ff9294b6c38084355085c7"
+    },
+    "dataList[id=90].content": {
+      "pl": "Jak ktoś pyta, to się odpowiada…",
+      "kr_sha256": "bceabef54082595b6ced2f447cd16d7ddebd1c60cb5b502fc5a8e7b7cfaefba8",
+      "en_sha256": "2b56adb80ca79767656f5db9b1b7b3b2e6bc4ac862b59a49b4ebf75b507969a1"
+    },
+    "dataList[id=91].content": {
+      "pl": "Wola przelania krwi dla dobra? Krew można zobaczyć i bez takich zbędnych ozdóbek, T.Cz.",
+      "kr_sha256": "d622de9cd75a9ed9559e0913235892bb3131367932c022f512fed0302bae9c92",
+      "en_sha256": "d846fc9dae52213087cd8cd7436afc22fbe5f1afa9bb9b193b4976689d0d3a71"
+    },
+    "dataList[id=92].content": {
+      "pl": "…Gada z E.G.O, więc nie słyszy.",
+      "kr_sha256": "9c4f73beae87b9be09af9a8d321606f0e2046d81593b50a0232720a532d9639d",
+      "en_sha256": "b31e89fdde55c13396ca821dd1f9ec23b1652bf80b978caa1f2311f463bc7ac1"
+    },
+    "dataList[id=93].content": {
+      "pl": "Zdarzają się tacy… pracownicy, którzy rezonują z konkretnym E.G.O.",
+      "kr_sha256": "929db6a538f1832386da6963cca5769c2d82d3609cd1e2b4bbc3e9a06e76a6ad",
+      "en_sha256": "1a91d653516a727772c37adfc5f92baf00472c6dfb40c3dde51eccefcb1e4dcb"
+    },
+    "dataList[id=94].content": {
+      "pl": "T-tedy azaliż ujrzymy styl dwóch E.G.O mościej pani Ryōshū, o którym jeno pogłoski chodziły?!",
+      "kr_sha256": "b796a910cf330c375a302a44ebe66a943b1fab3f3220684c98db28df12213553",
+      "en_sha256": "9ee3403e966c94a61a2b6f791b2d10c487ab8c02b739056ca9af56fe0f34228a"
+    },
+    "dataList[id=95].content": {
+      "pl": "Nie ma czasu na gapienie się. Zanim się z nią uporamy, raz jeszcze błyśnie światło i spadnie licznik Qliphoth, więc przygotować się…",
+      "kr_sha256": "529d1f16b268fbb3288eb3326eff39de9a88223a1c02381949c61e64fc55324f",
+      "en_sha256": "ccc329f43a056d0d897b11bc9f665578de1ee80fd5041c884a43859a97e79acf"
+    },
+    "dataList[id=96].content": {
+      "pl": "Tak jak mówiła szefowa Zespołu Szkoleniowego, stela nabrała fioletowego blasku.",
+      "kr_sha256": "f8c5d64d1d550f48c9850077d5c50e7bf06b1e64c1d3a126316f95115a31236a",
+      "en_sha256": "be6d81ec61b121a61915b6138ecf2518bea4efb48da10e4ff90b20346dbaac3b"
+    },
+    "dataList[id=97].content": {
+      "pl": "Ale zanim zdążył się rozlać, Ryōshū wyskoczyła w powietrze i uniosła oba E.G.O.",
+      "kr_sha256": "92c7f9f262c682e95e4c14f9acb1419df4c5056b6b9915d2d7d0f230ba8afff8",
+      "en_sha256": "24271874b535f8b1ce79373133cba689e2e162866a51b8e6b123c83a0979fbde"
+    },
+    "dataList[id=98].content": {
+      "pl": "Ruchy, które zdają się zawdzięczać więcej wyczuciu niż porządnej nauce.",
+      "kr_sha256": "356c1127188a6c302516d2f9875d2bbb7c1819804355c40b3d323058b7a5adb5",
+      "en_sha256": "f8a7e3d87aa337bb9b768de24ebb22eef747671512a6f12da13d160fe08c6cf5"
+    },
+    "dataList[id=99].content": {
+      "pl": "Sposób władania E.G.O, który nie krępuje się żadną formą.",
+      "kr_sha256": "ac790c942e96644d91f28ad9118e287b49220b8b089bbd534b697d188d7a4b50",
+      "en_sha256": "aac60a30b6b2436af4d750da818d7322415ff47bb22008480ab3ffd4beea8a51"
+    },
+    "dataList[id=9].content": {
+      "pl": "Więzienie z nici, w którym słychać tylko bicie własnego serca i złowrogi szelest przemykających małych pająków.",
+      "kr_sha256": "f90f20c0b2e8622d917ad0ebb77f6319b69b49e822678a8a77f70f98edfd867b",
+      "en_sha256": "36ca746aeee7efae8f5123b7e46174d6d68863890017220229baadac0986e476"
+    }
+  }
+}

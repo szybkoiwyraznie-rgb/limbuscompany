@@ -1,0 +1,689 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ofiarą w tej sprawie jest właściciel tej fabryki zegarków…",
+      "kr_sha256": "3b24a2447444da885d13c55f43a174cc3a13b1b22d85db47ce3bb3f90fdcbc18",
+      "en_sha256": "54cc70196a6dc782668ca25c44d607aef7bc2ed652f1cf7d2faabdd00a58abf4"
+    },
+    "dataList[id=100].content": {
+      "pl": "W książce pani Agathy jest napisane… że sprawca zawsze jest gdzieś blisko!",
+      "kr_sha256": "4198070bebbe770249d256810de19a972930802b68daaa3b3553f0a429739421",
+      "en_sha256": "270d7117d7c2958e856e2c6ac4ef3d60e588435cf8be511d0c337755a4e45964"
+    },
+    "dataList[id=101].content": {
+      "pl": "Nie wiem, czy ta książka od Don Quixote naprawdę się przydaje, ale skoro Hong Lu od dłuższego czasu co chwila ją wyjmuje i czyta, chyba jest ciekawa.",
+      "kr_sha256": "f90c03b0572d67609f2bc45857610051ab0916448a658daab2ad2608c0ce5aa5",
+      "en_sha256": "73bfb2a48c95746f2fc93ae2e54b8dab7a98c2e6f35ed7c46994f956684abb01"
+    },
+    "dataList[id=102].content": {
+      "pl": "…Może poczytam, jak wrócimy do autobusu.",
+      "kr_sha256": "669f89d5dbe7ecc282ca35970889308c15ad0586f39679a72c8e4f20706a5c44",
+      "en_sha256": "65a0e990681ca2315252930e1a673f2210a19ee0d1245063f5750be7c6821890"
+    },
+    "dataList[id=103].content": {
+      "pl": "To możliwe…!",
+      "kr_sha256": "1c6bbe54be3fa4301936b2ece78a1f6f1fe23e13a3d965d4c0e17c970dbe4dd4",
+      "en_sha256": "3eedf210fd41be22f02278faca70efd14c4ca5a4c1ce5526ee4e76da57934566"
+    },
+    "dataList[id=104].content": {
+      "pl": "W takim razie sprawcą jest…!",
+      "kr_sha256": "522131e8baba3541648e924e885456b2ef2a482c5238bebf33663d692a6aba60",
+      "en_sha256": "e7c317dcd408ee747f09d92868cc09e4b322cb59c39192bf1a60389a9ca4982a"
+    },
+    "dataList[id=105].content": {
+      "pl": "…ktoś, kto tak nienawidził prezesa, że chciał mu odebrać czas!",
+      "kr_sha256": "346cfeb79eca71e82744857feb7b5a03e53a591c4c46182bb7a0cbe9c250867c",
+      "en_sha256": "65f4579c4ded4b9efa3ef65c49c8eeceeb4c9dd15ab37ed6e251f6b1dd051865"
+    },
+    "dataList[id=106].content": {
+      "pl": "Nie-ęę, to wykluczone-ąą. Jak państwo widzą…",
+      "kr_sha256": "2a550221cdfe6c4524d36fa4897fd9406a14b9c8e45457b8961e5f11bfeaea3d",
+      "en_sha256": "8489989303d68675a8475207673ea1006380f0188a3ed24223be88430fa565da"
+    },
+    "dataList[id=107].content": {
+      "pl": "C… co jest? Ci ludzie…",
+      "kr_sha256": "c028eae63dc01e509af2b1ca6e2fd5b8326baaac7d6d8c1b977ba0f6b2b34dec",
+      "en_sha256": "419bc665ad5a0ae2a4057c1e63ea05a456f6d8ea7d319924797b9b52a2dcee94"
+    },
+    "dataList[id=108].content": {
+      "pl": "…pracują… strasznie wolno.",
+      "kr_sha256": "ae51d4684cc3e1dc5dd1f94665151200ec8f74e3e4917f714c9d15f807822f23",
+      "en_sha256": "d6bf1d8679d227efc7081034c33a3870446eff7aeb3452c73afd218440f3fe2d"
+    },
+    "dataList[id=109].content": {
+      "pl": "Ach, tacy robotnicy żyją w mniej więcej 10-godzinnej dobie. I większość z niej spędzają w fabryce.",
+      "kr_sha256": "400289d9ad1d3ba76b5f52c051d901db6af916904a92b90c361f2ac09ea15dcd",
+      "en_sha256": "c9232e8b54148afaa13cae2de5578df0e2ff2509298168491e83a91889cdda06"
+    },
+    "dataList[id=10].content": {
+      "pl": "Strasznie szybko mówi. O wiele szybciej niż Meursault, kiedy kiedyś recenzował dla nas kurczaki.",
+      "kr_sha256": "5c0716c6700bcbe21179e5f584d8791942d67983f27a0eb042667e7385a86c7a",
+      "en_sha256": "7e98243230d977bf553320f4e6f385dfe23029adcd92e8c463c81e369be7961c"
+    },
+    "dataList[id=110].content": {
+      "pl": "…Co?",
+      "kr_sha256": "a69190400ff25db9babd62e85a52280f400ca790b9348dd22c067efbb855b249",
+      "en_sha256": "5d61069c530ca7eeceae3aafb9b0507b4bb29438f122c9fac78b8e0f3aeaa5e7"
+    },
+    "dataList[id=111].content": {
+      "pl": "Moi drodzy, produkcja w tym miesiącu wzrosła w porównaniu z poprzednim zaledwie o 13 procent-ęę! Ileż razy mam powtarzać, że w ten sposób nie wypracujemy dość zysku-ęę!",
+      "kr_sha256": "3f2a3e09ee5a5bcfe63774ba8953f09d1eedf85fa9d516f194a26ff9ca62ba9f",
+      "en_sha256": "f64f4cb6c43a28d8d72cb0bc24d978eddf5bdd0c184e3474828d19d6c5ed7e35"
+    },
+    "dataList[id=112].content": {
+      "pl": "Bumble wrzeszczy zniecierpliwiony. Robotnicy muszą długo podnosić głowy, by wykonać tak prostą czynność jak spojrzenie na niego.",
+      "kr_sha256": "e8bbd46b3d172651b0da624cc33057aead2ab1662af90b30209076ee71838cbb",
+      "en_sha256": "b1338b1edb820ed845bc9675d88b6a47bdd51ea73898203351663e1dad963419"
+    },
+    "dataList[id=113].content": {
+      "pl": "A… le… pa… nie… pre… ze… sie… żeby… dor… ów… nać… ze… szłe… mu…",
+      "kr_sha256": "ae9076618aeabd52c78ef46ad1fff93ea775dd934c085c97d93abc5c74f0c011",
+      "en_sha256": "968342a5bb5f89304f4e43a1d3102ce5787c7fb74b158b0d50639356ce823e09"
+    },
+    "dataList[id=114].content": {
+      "pl": "Ech, co za męka-ęę! Zamiast pyskować, złóżcie choć jedną sztukę więcej-ęę!",
+      "kr_sha256": "ebf7f1594d6f76841d2037c73499d53bb14f98a9edcf6f45e080a72744f89567",
+      "en_sha256": "f3591270723b0b64d39463fd4945748dc76c77f2a800146a946a4da8bcddc09b"
+    },
+    "dataList[id=115].content": {
+      "pl": "$#%%><*()(&*&^(&%*(&$#^$^%!",
+      "kr_sha256": "02bbeae56e5bed1e81f398c93fb3d1548a0eb512c424457ad8a339067b4107cf",
+      "en_sha256": "02bbeae56e5bed1e81f398c93fb3d1548a0eb512c424457ad8a339067b4107cf"
+    },
+    "dataList[id=116].content": {
+      "pl": "A ja i tak umieram ze zgryzoty, bo nagle przestały przychodzić dostawy zębatek-ęę!",
+      "kr_sha256": "a04fdb2a78277df70f1b10f170df6657534ba6b2f9b20a9d131870b5642a01ea",
+      "en_sha256": "4979abfd1179da7fb1465792c6c83c62d1e6e67340ad60c9314507c874c3dc08"
+    },
+    "dataList[id=117].content": {
+      "pl": "$#%#$^$#^$$#(&*^%$&^*(&&><%#^!",
+      "kr_sha256": "82c8052db068ca8a2132e9c6e4505852d7ac6abf57228990b3be6ac19c033db1",
+      "en_sha256": "82c8052db068ca8a2132e9c6e4505852d7ac6abf57228990b3be6ac19c033db1"
+    },
+    "dataList[id=118].content": {
+      "pl": "My słyszeliśmy go z dyktafonu obok, ale w rzeczywistości nikt nie zrozumiałby tego słowotoku.",
+      "kr_sha256": "de4a29d8661f6b5882e6a07f8716a22c89d212c5da5feb68f3f02bd3b05005f1",
+      "en_sha256": "0bbfd235c534f235355ea77372f2e71af5b24642d4dc3eb1c94c0e9428c36b05"
+    },
+    "dataList[id=119].content": {
+      "pl": "Słuchaj… panie Bumble.",
+      "kr_sha256": "188b33dcff7b5974192147ffde6343f800a8c17da009c46a1e8b4bcd0890ff78",
+      "en_sha256": "84e34ae8175a7e72f1aa1acfc652d2cc8e7f8adc80f17e9037a3e11d4d68daf8"
+    },
+    "dataList[id=11].content": {
+      "pl": "#@$@$#!%!#%#@!@#$#%^!#$@#@#!@$#@$!!!",
+      "kr_sha256": "7d2776ac58a5c1cd829101d99585aab427db44023911825e36345c0239cd0aff",
+      "en_sha256": "7d2776ac58a5c1cd829101d99585aab427db44023911825e36345c0239cd0aff"
+    },
+    "dataList[id=120].content": {
+      "pl": "Wiesz o tym? Dla nich to, co mówisz, brzmi o wiele… za szybko. Jak niby mają cię zrozumieć?",
+      "kr_sha256": "d25d83e670dd2ba484377f076e3ef1c59db5c42108a95334f5b6c8e26b9be186",
+      "en_sha256": "38d1f212ddf2080e73ee1104fd39a56bc4a84947ec7822400aa9dff4793f9527"
+    },
+    "dataList[id=121].content": {
+      "pl": "Ależ skąd, to oni są za wolni-ęę. W tym zabieganym, zwariowanym Mieście sukces osiągają tylko ludzie szybcy i rzutcy-ąą!",
+      "kr_sha256": "bfea0ab8ed56a4a0adb76bf816b2f6320756a1b616e819361c49aba86ef7b031",
+      "en_sha256": "208e0bcd53e8cd5de855baf3da273916b10b74e49ddec3302f5d1025b64f9989"
+    },
+    "dataList[id=122].content": {
+      "pl": "Nie… przecież to od początku nie ma sensu…",
+      "kr_sha256": "41a8345ed2e27ea38b20cde2ba1a5ac227b5cc8b94a356c36133e60dbce6d630",
+      "en_sha256": "d0ff55e0d0bb8204c78d5fcd9665126c844d805d0b8444133adca1c741bf8d27"
+    },
+    "dataList[id=123].content": {
+      "pl": "Jak ludzie, którzy są tacy powolni, bo brakuje im czasu… mają być szybcy i rzutcy?",
+      "kr_sha256": "3a3fd70de62756ef21b5423b97053940828ef12cc81f48f2cb38840d62376f85",
+      "en_sha256": "1e78a47e285c51dd786ec1916ed26ae038f387b4d5e56916e21451d8b861fc3a"
+    },
+    "dataList[id=124].content": {
+      "pl": "<Rodia, chyba…>",
+      "kr_sha256": "ee02f60007751e3ef141243b69210452201128e180204b737a86b44466b6ba01",
+      "en_sha256": "8ce1aa60969e5b92e12b56464b613a0ad1226339c11cb11ccc4699d9767f2517"
+    },
+    "dataList[id=125].content": {
+      "pl": "<On nie zrozumie twojego pytania. Ktoś, kto urodził się i wychował w T Corp.…>",
+      "kr_sha256": "196ecca267e07783b447c96fb51f810f19cbb96f66ac824db8d9159fbe91d65c",
+      "en_sha256": "c5e269746c0c128f26a80a26d3db7049463258c4a890efe072d5126b19384ae4"
+    },
+    "dataList[id=126].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=127].content": {
+      "pl": "Pomocniku, przecież jesteś pracownikiem aż 5. klasy. Uważasz, że to jest normalne?",
+      "kr_sha256": "8ef0ba5e857c345eab7d66a4c484c6a03275047725b24a3ddd83aa3547591db6",
+      "en_sha256": "be3031ce6f88a2ca4a139e2fd97584c35b03beaf4ff7d7efbda94d2a4a9f7ab4"
+    },
+    "dataList[id=128].content": {
+      "pl": "Normalne?",
+      "kr_sha256": "2d8bb904c2bf6d0b607cc24161b6acc3627ec62b67f28eee9ed484ebdb14da23",
+      "en_sha256": "7862ee47e7e8a5ef329ab6baeafe581a60601e6e9cb958d841764854494444fb"
+    },
+    "dataList[id=129].content": {
+      "pl": "Czy państwo detektywi przypadkiem objechali wszystkie Gniazda Miasta? Od Gniazda A Corp. po Z Corp.?",
+      "kr_sha256": "86e492c2a679b83c80945d5b5d3985b454b0f358fd8285e5450a915a986768fd",
+      "en_sha256": "f0144bee61b0df115624ac6cbfdc6828ee2f3057b78da26197b5500e46b1e306"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jak można tak szybko mówić…? Jakby ktoś go przewinął do przodu. Nie rozumiem ani słowa.",
+      "kr_sha256": "10688c3713fd5b10956821d304cc6c97a53b0cec8b097f8a81b44003990c9d64",
+      "en_sha256": "13c0e6700166e7720f1d1a8389c4e15733ae37fac5cfe594e21e6e5d752bcd30"
+    },
+    "dataList[id=130].content": {
+      "pl": "No… nie, ale…",
+      "kr_sha256": "c977195a75d1d23494679e4dbebc1841403e48fb552666bc0ec96fd53be5c4b0",
+      "en_sha256": "f53433684f1e9cc26c5b0df20abf30ba5b797c4b6c9b148bd6416b29f7898b4b"
+    },
+    "dataList[id=131].content": {
+      "pl": "Nie przyszło wam do głowy, że normalność może być złudzeniem wymyślonym przez tych, którym jest ciężko?",
+      "kr_sha256": "4d008a07bbe2b4017407cf35d6966e292cc535a38237e2bb4b7a9db73faae6fd",
+      "en_sha256": "d06d48054ec38b25ee7a3cdfbd9e93ef4a3fa8ab7d38bde6d30800489a53b40f"
+    },
+    "dataList[id=132].content": {
+      "pl": "Chodzi o to, że cierpienie istnieje w każdym Gnieździe.",
+      "kr_sha256": "f462c0b720e9954504398cb4ffc052fc91c153a8bcff7bc990b8c43a6b576c05",
+      "en_sha256": "10f098224a3b4c5e283189422e077e766a12bd838b0d959bcc26b4f000c75ccc"
+    },
+    "dataList[id=133].content": {
+      "pl": "Ha. Ale tutejszy pan Bumble z pięćdziesięciogodzinną dobą jakoś nie wygląda, jakby cierpiał.",
+      "kr_sha256": "f57d208b5e392daa2ac72fd4abf2388f804e9afb6e14618f0a96267d52e1c609",
+      "en_sha256": "844cb945ec39f3c52405e91166f6d908bd9bcc2b085d3f17f59a7bd55b06babd"
+    },
+    "dataList[id=134].content": {
+      "pl": "Okrutne słowa, ja też cierpię-ęę.",
+      "kr_sha256": "be0ad7b25a71f1691f66733eb19a646484f972f7531910366662526970b533f6",
+      "en_sha256": "1295da54083fee72abe69e1e9721d4e8d2efa7a2754fe7bc9126241522908cd1"
+    },
+    "dataList[id=135].content": {
+      "pl": "Na coś niecierpliwie czekam, a czas mi się tak stra-a-asznie dłuży, że aż mnie skręca-ęę.",
+      "kr_sha256": "4fe5407cbb5e98cd9eeb5da0e630540c43061a4708c92cc4505c1794c618391f",
+      "en_sha256": "e744e9621540e9c63b7b6c866f63421997503a8165e80e8b7159a4dc8161ba92"
+    },
+    "dataList[id=136].content": {
+      "pl": "Po czym Bumble starannie przygładził wąsy i włosy, a potem czule pogładził swój płaszcz.",
+      "kr_sha256": "9ec6f201c6616e9fa64118d361d3e97d0428aa549bd88ad1edf966a874b028ea",
+      "en_sha256": "37f93034f9b69c0f25f5cb2ddebb7cb712c9d310dde68e4675923cd0644e68e2"
+    },
+    "dataList[id=13].content": {
+      "pl": "On po prostu ma dużo czasu.",
+      "kr_sha256": "4464327720906b1cf110fcd1a0b981bc24a155bc328f893f089939ad7f7eb8bd",
+      "en_sha256": "e8d38b57ad122620ccb33546e81aa1466168cd42e29530b8621069597e6a533f"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ma dużo czasu?",
+      "kr_sha256": "6be3b1f33485e5eac5939618bb109acb5ef7a2743193fca78b7342c3bc67ce69",
+      "en_sha256": "17ab07e434eaea15064c345b5436e947ffb3b8632c8a1cc1f5967714c09752ce"
+    },
+    "dataList[id=15].content": {
+      "pl": "Przeciętny obywatel T Corp. ma dobę długości od 20 do 28 godzin, ale zdarzają się tacy bogacze jak on. Mają mnóstwo czasu, więc ich doba trwa 40, 50 godzin… A dla ludzi, którzy mają mało czasu, taki ktoś siłą rzeczy wygląda na bardzo szybkiego. Mógłby udawać, że drapie się w nos, i niepostrzeżenie w nim podłubać.",
+      "kr_sha256": "1393d67995d2160d2db37cf1821ed40970be3771a7e7004edeb08da0d361a0e9",
+      "en_sha256": "d5dfd2bfdcc1056e27bb33fe205a0a7578596bd1d49f6329ca06199684955674"
+    },
+    "dataList[id=16].content": {
+      "pl": "Fuj…",
+      "kr_sha256": "93254eabd2eb35a41a01d22de6c2d902e6c3d616e75c8f2656b54649a87eb0e9",
+      "en_sha256": "313b3efefaf420d1d2e49a7df0d387b1987056bd6e49b59fbc97e8c833efcf49"
+    },
+    "dataList[id=17].content": {
+      "pl": "#@$@(*%(*#^@))$&*^@%<@$!!!",
+      "kr_sha256": "4efc08f8c4df4d23ea876a49d29d158f8cba8ba1bf1fa51ca4f4bee73241d807",
+      "en_sha256": "4efc08f8c4df4d23ea876a49d29d158f8cba8ba1bf1fa51ca4f4bee73241d807"
+    },
+    "dataList[id=18].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=19].content": {
+      "pl": "Szybko dałem Rodion znak. Jeszcze chwila tej rozmowy, a Ryōshū może zrobić temu prezesowi U.K.",
+      "kr_sha256": "f73aeb099904e7d7b90a7376388d54024f9d94caa798e91fb1f7aac8094e488b",
+      "en_sha256": "27ffb92c22250b39f5529a234a9bd51954ef8d54a88d334b63d7ceb8c628fbb8"
+    },
+    "dataList[id=1].content": {
+      "pl": "Chwila…!",
+      "kr_sha256": "57aa93449c80cda46631b8e761f7f4eed003608bff8d3d06bcc418f66a3e9c9a",
+      "en_sha256": "75b2b707a2e7113f982a8f35c79fb282bce6a0ddc9f5730b6cadfc6137a5cb2c"
+    },
+    "dataList[id=20].content": {
+      "pl": "Choć taki znak to pewnie najwyżej zamigotanie płomienia na mojej głowie.",
+      "kr_sha256": "4a6238d9bf9ddecdc71db95156d36fe78020cb21f620ce46f63b16b395221628",
+      "en_sha256": "566180601244a3d5e5f5240cd4ea4fe56b3e315f927c08d9ad4acf91fa04e0a8"
+    },
+    "dataList[id=21].content": {
+      "pl": "Słuchaj, możesz mówić trochę wolniej? Bo inaczej mogą cię znaleźć jako kolejną ofiarę… Tym razem może już bez oddechu…",
+      "kr_sha256": "588d4605e8e0a397076d34a90303c37dc1ffadc6d3907c07089ffb57ece722bf",
+      "en_sha256": "5bde80be8325f6f2fa33ddda9126921e4a0b1f91101959d0773bc2f0c464efa8"
+    },
+    "dataList[id=22].content": {
+      "pl": "Pokręcił głową z niesamowitą szybkością, jakby nas nie mógł znieść, po czym włączył dyktafon i zaczął odtwarzać swoje słowa.",
+      "kr_sha256": "6e3f971057a1b278fa029e3853ff5623ec82657e7a6336a568ca409979c50986",
+      "en_sha256": "8b5198d3ef206d533acf77bddc89ad4959d5e986b882a4a30ed952a4df4b254a"
+    },
+    "dataList[id=23].content": {
+      "pl": "Miło mi-ąą. Nazywam się Bumble i prowadzę tę fabrykę zegarków w T Corp.-ąą.",
+      "kr_sha256": "b4658ecc87f2c74225e79b05dc938ded0cae9d64fc7c4d484a309f83e21f8a66",
+      "en_sha256": "c4252963bb55dc21a4f04be0c5fa65d68231f3393975356b8e27ac4c547eabde"
+    },
+    "dataList[id=24].content": {
+      "pl": "Proszę wybaczyć, że porozumiewamy się w ten sposób-ąą.",
+      "kr_sha256": "efe32626c06c9ef71c739095a7bf7b0e47c0cc9d77e1a071c428f1dc364cabff",
+      "en_sha256": "fb034384f1fa5792cef4f29715af95cf7666287b30b03072b23b832103b6bb93"
+    },
+    "dataList[id=25].content": {
+      "pl": "Bo widzą państwo, moja doba ma 52 godziny-ęę. W szczytowym okresie żyłem nawet w stugodzinnej, ale ostatnio w fabryce trochę się pogorszyło-ęę.",
+      "kr_sha256": "cea17dd57c329e9aa969d51f6f3e59e4365c9fbe65fcfa2fee2ffb9e5ca288bc",
+      "en_sha256": "bb5e989e7e90afa8e5f28cc2574eed16bf744a1435218b8da0e9bdead568b9ef"
+    },
+    "dataList[id=26].content": {
+      "pl": "P… pięćdziesiąt dwie godziny?",
+      "kr_sha256": "6a2db982d9a9c7624549577705d98997152b9345a1d2c221281e28ce23e26e81",
+      "en_sha256": "c72bbfec181932668ea5445c48c8acfb3ea056f35d70b3aa43be32ec1cafd94b"
+    },
+    "dataList[id=27].content": {
+      "pl": "Dla mnie mówią państwo strasznie powoli-ąą. To męczące, ale skoro to detektywi, którzy rozwiążą tę sprawę, wyrozumiale znoszę-ąą.",
+      "kr_sha256": "157339419920585af26c6b4f514628a85f6dac5941a4259f64f3115820fef80b",
+      "en_sha256": "2b360f9e853e00fbd5fa842b1c25b944db36d0641aab7fe5b18984e8164fc242"
+    },
+    "dataList[id=28].content": {
+      "pl": "Nie no, jak się żyje w 52-godzinnej dobie, to co to w ogóle za życie?",
+      "kr_sha256": "02a135db849c176e108443f4cfdd92c75a422e00b9981b8a128b1e8c0598a10c",
+      "en_sha256": "520cdc1e13ef9d0e422bc8b6a998accf5c37cc883b636e05c69812da7339e5d1"
+    },
+    "dataList[id=29].content": {
+      "pl": "Dostatnie i pełne, rzekłbym-ęę. Mogę zrobić więcej niż państwo-ąą. Na przykład porządnie się wysypiam, więc mam gładszą skórę… Chcą państwo dotknąć-ęę?",
+      "kr_sha256": "7e6e7c3210c47d906546822be5936239d84d29cfc2afd12269007eec1f595c29",
+      "en_sha256": "bd92c482a79e929af4c11b85bb667bd111d657555d69ed38576bebd7010283c2"
+    },
+    "dataList[id=2].content": {
+      "pl": "Sądząc po tym wymyślnym stroju i wąsach, nad którymi ktoś się bardzo napracował… to musi być właściciel tej fabryki. Prawda, Pomocniku?",
+      "kr_sha256": "6a23365ccbe6c97feb71ababc386605b6f970ed8b90a9bc7c5eeaacb889ebdb5",
+      "en_sha256": "62306c2ccdb6547cc1afc30840382fbe19b9086f433000336477454d85301e08"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jakby na dowód, że może zrobić więcej, podczas gdy my słuchaliśmy nagrań albo mówiliśmy, Bumble zdążył przejrzeć dokumenty, odbyć rozmowę telefoniczną… a nawet umyć zęby.",
+      "kr_sha256": "98995afaea6a0bafe59ac59b7cf8404a3a07857105b38d5396f896db00c91b19",
+      "en_sha256": "426eece50ebb5d081405e40e97ae02d4b90fdddb2ff5901046710f920121500f"
+    },
+    "dataList[id=31].content": {
+      "pl": "M.T.G. Do rzeczy.",
+      "kr_sha256": "051a84be365f4bf5fab04539af5aed848db998fa0851c08dcb85880aadd29f13",
+      "en_sha256": "80c6814028a831f2dae37abb139f4542404d3f01046d4f3f5dcc07ffd876ac90"
+    },
+    "dataList[id=32].content": {
+      "pl": "Był wczesny wieczór-ąą.",
+      "kr_sha256": "e249b3d004e5df69b6a2c4dd0288de7c45b345ce2aaebfd165864da6fb669aba",
+      "en_sha256": "ad821d8ce2c3a9edca5266d7e5aaa4ea8e4167228c15c6579ee5e8798039eb30"
+    },
+    "dataList[id=33].content": {
+      "pl": "Tego dnia jak zwykle szedłem zabieganym krokiem ulicą-ąą. Miałem ważne spotkanie-ęę.",
+      "kr_sha256": "cb0f03d266128e524547ab93dcdb1f1ade073cea494783fb46258fa1942e4f38",
+      "en_sha256": "245e4115888ce5d49790b496de76677a9dd25868e5eba06c66c2ab26af47cb17"
+    },
+    "dataList[id=34].content": {
+      "pl": "A wtedy nagle…!",
+      "kr_sha256": "470764d6e1c90ba0cd0fa28f8c4ca9adc699e66c18412bd3cfef216f9cca42c2",
+      "en_sha256": "46e01610c1b024df05331d3ff88a71756930d5e7257fc8fb5291eddd281f0364"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ktoś cię napadł?!",
+      "kr_sha256": "9a9f5fab0960609dc111239936714046f654b512c6ed6093818d46987462f457",
+      "en_sha256": "9cf733e01ca5f72060bf1efaa60d1536d40aa322f8ab119687aa12da84027a00"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ależ skąd-ęę. Przypomniałem sobie, że pokrojony boczek zostawiłem w domu na stole-ęę~ A powinienem był go zapeklować fioletową solą z Dystryktu 23-ęę~!",
+      "kr_sha256": "e4988d0dde113dd8825770d6ba2f77fbc9a4d68a4b3948309b9c8835e7733596",
+      "en_sha256": "1917611d636a30aaad33ab0bc32594e830792cc7698cbf805f9f8cfc98a84747"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ach~ Moja druga ciocia często używała tej soli.",
+      "kr_sha256": "7358f593be05d6460d6fb70fe5d4623b6c0a38c478e3203da653fd3dc59d2164",
+      "en_sha256": "f5dae79c251273f27d597ed89a85e73499e37dca096d51e687b77327f1d431d6"
+    },
+    "dataList[id=38].content": {
+      "pl": "Do rzeczy.",
+      "kr_sha256": "8d75840745a2baba11a8bff833c3848bf438b90a95c6c8f82ea949736c529327",
+      "en_sha256": "546301a639823ac78abefd4ad2febfc3005941a4c40433a31182569185ce886a"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ach, no więc patrzyłem na godzinę na wieży zegarowej i zastanawiałem się, czy nie wrócić do domu, gdy wtem…",
+      "kr_sha256": "6920fe4047f8a0eb0e18b9c175f8981712519cde06db49efbf4d236f82023c16",
+      "en_sha256": "7bcb0c6f1157922f623d4f165de7eb3e1313cc51066a45c42d88383139e9a433"
+    },
+    "dataList[id=3].content": {
+      "pl": "Zgadza się, pani detektyw.",
+      "kr_sha256": "9e6f57f2b127836adb8b79497d0f53e648dbbe3021005d346ff9ea0cb067d45d",
+      "en_sha256": "8c481eb20edc352bf5260fd7c73e03444c41c71c2045b82daf4be9e91cc100e2"
+    },
+    "dataList[id=40].content": {
+      "pl": "…nagle napadł mnie Rozpruwacz Czasu-ąą.",
+      "kr_sha256": "2f95d2873c477d57ace2216357544ced9c0cd3515362291cc0fe908c3d1f7aa0",
+      "en_sha256": "a29c23d8dcdca9ea9aa157cc0fde7916dc3c2a0003f3addbc751570dd58c3010"
+    },
+    "dataList[id=41].content": {
+      "pl": "Wieża zegarowa?",
+      "kr_sha256": "436482d7ae7d44061b90f37a492c46fb1c7f981fcf0a751e60b62f2fa9b7a2bf",
+      "en_sha256": "61e96b6e85dd9d9fe35e49af6a78fa69dd3d587d83695a6294703c9a8cd5ffaa"
+    },
+    "dataList[id=42].content": {
+      "pl": "W każdej strefie T Corp. stoi wieża zegarowa, która pokazuje czas wzorcowy według A Corp., w sumie dwanaście. Każdy spędza inną ilość czasu, więc zegarki dostosowują się do doby danej osoby. Żeby poznać prawdziwą godzinę, trzeba spojrzeć na wieżę.",
+      "kr_sha256": "e98e3012467b4d1b7385e4ec8f068252a65ad111ecfce50e15a1e2d651b69661",
+      "en_sha256": "c9eb271ff4b690ea2970abc9debdcd152b4d8cd2f8533e7b9f49d63ec472030a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Hoho…",
+      "kr_sha256": "16636844c6f3533a7cfa1c465182535106b49334cf41f59bd0ccbd4521b56028",
+      "en_sha256": "2fec1346527797c77a2157c7414dd99b7b83f2b647e94a146f1c1497610d298f"
+    },
+    "dataList[id=44].content": {
+      "pl": "Jakie to ciekawe~",
+      "kr_sha256": "630f8db8e3ae4c03a8622be26f12244fdc4dddff3c3d1800bf341e55163e8e67",
+      "en_sha256": "d4e2b1a58a860478ad4ac111e568d4829ee8abd5b4ed8ddf2d5af15c6ef72f66"
+    },
+    "dataList[id=45].content": {
+      "pl": "Czy to teraz ważne? Dobra, na początek… możesz opisać, jak wyglądał?",
+      "kr_sha256": "1a06f5a3d452dc3a57dfa47fcf917dc5a75e812c4dc2443b200856a7b0d9f2d0",
+      "en_sha256": "d473b4cec3d4a5a6d3a0e5d8b08a04818dacf0265f317718f3b47941fad9ed64"
+    },
+    "dataList[id=46].content": {
+      "pl": "Hmm, chyba… miał na sobie garnitur…",
+      "kr_sha256": "fbd5e7eb6ff3f4ccbbaa84589bbaf5128dac164f95162a6dcc7d18519b8bfa99",
+      "en_sha256": "84225e8950db2a57ce76e95dbcbbe801738ae0499e8484be5216dd391db0dff6"
+    },
+    "dataList[id=47].content": {
+      "pl": "Hmm… garnitur… Jak na kogoś z przezwiskiem ‘Rozpruwacz Czasu’, całkiem się wystroił…",
+      "kr_sha256": "6a5d58d31c34ca63749ea31080d6a7edf625b76be8aedffb29ae75834acc26c0",
+      "en_sha256": "19094d4001236fa534f301245f4ecec3353f2c7ee89469da00f62c9d521f868a"
+    },
+    "dataList[id=48].content": {
+      "pl": "Garnitur był wart chyba 58 milionów ahn-ęę. Szyty na miarę, nosiło się go wyśmienicie-ęę.",
+      "kr_sha256": "2b6acbc4b793da154bac1e8bc8584edce9786950232baf3af13b11ab3b2d1e5c",
+      "en_sha256": "91b3b05e6cc470e5ddf2703d85909ecf3ef5171731da9c7bb7376099e85287ad"
+    },
+    "dataList[id=49].content": {
+      "pl": "Hmm…?",
+      "kr_sha256": "24aeda370d4e3bd4a6a70c55612cf60e3a3461c4a485f6980d01fc2231793025",
+      "en_sha256": "38efae8e53b1a4c827c520b0f9efc59c031f6aabbf2aca0c2f5fa481a4b54091"
+    },
+    "dataList[id=4].content": {
+      "pl": "Dobry początek.",
+      "kr_sha256": "7daffbc8ab5cde3f35e1ecdbe2864b01a133ec5b641c270ea5486c029afafb45",
+      "en_sha256": "72d3b7caccab9af72abac977ee3442dbe70a8b089984029a4056022107e385c2"
+    },
+    "dataList[id=50].content": {
+      "pl": "I miał wspaniałe, zgrabne wąsy-ęę.",
+      "kr_sha256": "f00987ea35a40d6862abe1175ab5789e41202b848a0803e8b49297f636ed9778",
+      "en_sha256": "c3e297c7b5bc5f31b868a6e1563ad9c5e461bd3fd0e28d036e3b86ee7eb3b4da"
+    },
+    "dataList[id=51].content": {
+      "pl": "Nie, nie prosiłam o twój własny rysopis.",
+      "kr_sha256": "4b5cd03d0c9e879b2631dc3bd4f4e60dc072aba10d066e148f4052812ac441c9",
+      "en_sha256": "e15c56636bdc37eedb8409ad2a7c39145b7640f8ec71bbc919ca3149c84d0434"
+    },
+    "dataList[id=52].content": {
+      "pl": "Jeszcze raz i U.K.",
+      "kr_sha256": "b34ac3637dec2fc83b9c1973f392ea4f5275a144d6e864c4f84baa16276b7788",
+      "en_sha256": "fa399e06864bc76a1793d53ac3be1542624ff31892e53303a0dd542ceecf4c70"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ach~ Tamten…",
+      "kr_sha256": "85c9ea2232ce6aa4c4ee98517e7b48bcac444382553b3508df2e092e402ee686",
+      "en_sha256": "f724c0ffcadf0c73f2b883ee2fcf77c11d30913ed4a1899f91a930c1737822cb"
+    },
+    "dataList[id=54].content": {
+      "pl": "Nie bardzo pamiętam-ęę. Napadł tak znienacka…",
+      "kr_sha256": "21b2aae28e89432d24c83a1581187e2917ad6732cf911220301e498c51a1c6c0",
+      "en_sha256": "9de3ab09a1eb6086084da5bd1ce3762f496d6375aa9cf40d66ee18d3192465e9"
+    },
+    "dataList[id=55].content": {
+      "pl": "Jak było w chwili, gdy zabito twój czas? Czułeś ból?",
+      "kr_sha256": "42f7d9fa0dddfb9790ad2734a6fdf811356a67234d92a6164c10f9bfafbfd172",
+      "en_sha256": "0c7035edd1dfe7c062761a08f7cc94013a2c16e76f362dd06733f004b75641af"
+    },
+    "dataList[id=56].content": {
+      "pl": "<Nie pytaj o takie rzeczy z uśmiechem…>",
+      "kr_sha256": "909b892fe89127813a5ae44d687609c53a7ee5dcebd1a6faa818e5b064ef331a",
+      "en_sha256": "679a2b7bda8a909c0a5f4a6dfbda445e4760374f46776e6d770a4ef4e9384a94"
+    },
+    "dataList[id=57].content": {
+      "pl": "Nie-ęę. Po prostu…",
+      "kr_sha256": "bedc36bb3d1b0327d06d9336f511218a6223c62c4a95249ab32ebbf0c4ef00ea",
+      "en_sha256": "e97fda4749f5b607c2f209ba49170d0476541f3e47b34e356ea56fab6305060e"
+    },
+    "dataList[id=58].content": {
+      "pl": "Zamknąłem oczy, otworzyłem, a sto godzin zniknęło-ęę. Przez to straciłem ważne spotkanie i poniosłem ogromne straty-ęę!",
+      "kr_sha256": "ee012238334c6e7a0dbc9caa944e34835021c9a1217b09d4d27e5536a1cad152",
+      "en_sha256": "5976226f6f81d02ecadf9d8300292d0855ac42a89bce350b3afc2f3e98aa32d0"
+    },
+    "dataList[id=59].content": {
+      "pl": "Ech! Sto godzin to przecież cały tydzień?",
+      "kr_sha256": "93b4d4c376a59b38cfcf0db0e592deecc32c9eb242a262f562f4ca164d2f53cb",
+      "en_sha256": "7c7fd868df637bbe7a07c7579cabae97cf4295ecc50917489079dc28fa851cb7"
+    },
+    "dataList[id=5].content": {
+      "pl": "Hi, hi.",
+      "kr_sha256": "dfc4062db286c6e8c0faa6d31a4a59dd548d129129bc38dc2e07eddc3d2dc825",
+      "en_sha256": "ae83f964df7ac231ce174325f80f7bc915a5ee00f2ca72e2ed88dca96ff41b09"
+    },
+    "dataList[id=60].content": {
+      "pl": "Hę? Gdzież tam-ęę. Dla mnie sto godzin to mniej więcej dwa dni-ąą. Ale i tak straty są olbrzymie-ęę.",
+      "kr_sha256": "ee4a1508edd2a00eea4011e4261a9184e7c287082c543d9c73ab6df003572eb0",
+      "en_sha256": "74939506fe8846023516954e4e71774e1ee57799e6018fb0d2818a7306c00dc9"
+    },
+    "dataList[id=61].content": {
+      "pl": "Wycinać czas… Taki wynalazek z miejsca dostałby nagrodę Wynalazcy Roku, a twórca pewnie zbiłby fortunę. Nagroda jest całkiem sowita. T Corp. bardzo hojnie wspiera wynalazców.",
+      "kr_sha256": "77bc216527173b2afdd9c5fe3baab2b126105a9d556acb8fc1dba7947078abaa",
+      "en_sha256": "ed47eb2268d070f1f9b62bbecf79094e827cdb285ebce29712d54b360d469a22"
+    },
+    "dataList[id=62].content": {
+      "pl": "Podobno dawniej sam prezes T Corp. przychodził wręczać nagrody. Sam jest z wykształcenia wynalazcą, więc pewnie chciał, żeby inni podtrzymywali tego ducha. Raz go widziałem, nawet autografy rozdawał!",
+      "kr_sha256": "f4eda9e72158ca62bfbe37a849d0e51096f57d285f6c834daf183497d7c7dccf",
+      "en_sha256": "e19fb6fe210927cd83fe578fa134986c156f1e789e6ce7ecee0a3869cc2e4e46"
+    },
+    "dataList[id=63].content": {
+      "pl": "Pomocniku, to może… sprawcą jest któryś z nagrodzonych wynalazców?",
+      "kr_sha256": "a0f1144be534e4b35cdc607f9d7a8b674a13844d3fa3ba98ebac0a225076090b",
+      "en_sha256": "8c4e03100523c7367512fa1323735a487dce8dbed1b448e7a4adc01c816be9bc"
+    },
+    "dataList[id=64].content": {
+      "pl": "Tyle że każdy wynalazek trzeba obowiązkowo zarejestrować w Agencji Techniki T Corp. Ach, zdarzyło się kilka wyjątków. Swego czasu taka grupa, Koło Dziewięciu, miała niezarejestrowane wynalazki. Całe T Corp. stanęło na głowie~ Wszyscy latali, żeby ich aresztować, zwoływali zebrania, a ja…",
+      "kr_sha256": "fd154cd5aaf59155778cf797b9bacfcab8bc6fd26d62604c9066bc479bc4a4cb",
+      "en_sha256": "5b0a5f4b6c4ec0137c42c3518cac3b6a86e0453db5dad5fe717121e2af2a829d"
+    },
+    "dataList[id=65].content": {
+      "pl": "Aż takie zamieszanie? Yi Sang… naprawdę musiał się wtedy nacierpieć.",
+      "kr_sha256": "8449c5ba0faadd5c7f97c8cfb9d333e7520540b63495defd3379757ada55a5a2",
+      "en_sha256": "71924cc2ae0e949e93aae15cf9a28eb544f87ce0982cc3aa21251b5a885704cf"
+    },
+    "dataList[id=66].content": {
+      "pl": "Chwila, i co? Taki wynalazek był zarejestrowany w Agencji Techniki?",
+      "kr_sha256": "075d6d383ebb46fb9d913c805ad2feceea09a5a52b02f0ea5c6ab93dbd060e1d",
+      "en_sha256": "b2049742c655a15dd50f4fa6bd0d891567746f41e0697b6689837931e1f37f2b"
+    },
+    "dataList[id=67].content": {
+      "pl": "Nie. Pierwszy raz o czymś takim słyszę.",
+      "kr_sha256": "5cc3c7aa158c20f42a5f93f9d1d97dc98c4dc7a9eda5314e70c21010762bd438",
+      "en_sha256": "d7055ca0dfc10b3e8d1dc3b363ac3fdfa34807d8756eead1506e286a6a4f99a7"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ech… Trzeba było tak od razu…",
+      "kr_sha256": "06f58a1408967051d58e3109a2ec72476803a385194e8be92f3c9672255870b8",
+      "en_sha256": "9c0dac982464152e80369e0de7f0e44fbc37ca54392cc6e01b5da2dfd2daadb8"
+    },
+    "dataList[id=69].content": {
+      "pl": "<A może to po prostu moc Zniekształcenia…>",
+      "kr_sha256": "971d994ebd6330be1d88e2524d76551789903de1d19e3177a4eebf169246190c",
+      "en_sha256": "f917f3e075ade07586e893722dec4abf4d2d909c4778d0ed6630ae641c31448b"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ehem, ehem, jesteśmy detektywami, którzy mają rozwiązać sprawę ‘Czasu zabijania czasu’…",
+      "kr_sha256": "f1383e0cacf6b04c4764e2b04dc29cf320ee12c947c8e2b1cbe36863423b63d9",
+      "en_sha256": "98b49f6582e27647dc28dc02dea57c9f2a75275c4f71fd07349c454c2e566888"
+    },
+    "dataList[id=70].content": {
+      "pl": "Tymczasem Ryōshū wcale nie słuchała naszej rozmowy. Wyglądała tylko przez okno fabryki, paląc papierosa za papierosem, aż w końcu rzuciła od niechcenia:",
+      "kr_sha256": "4a78112551327cbc4dfe6377f26befcdfe0079ebb7cad2fd8f768fa11bce4b17",
+      "en_sha256": "d1f5255122496c09c7d33c4c14bf6fe05607576c016a273c67a45197f22ecbab"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ani mordercy, ani trupa.",
+      "kr_sha256": "8282e103a979a8458a028c41860201b1d45b0ea4225847f11d792938a7ae8f27",
+      "en_sha256": "11166be47ec2e0ae026441e91335874d6682ccf8c7f1d13c9e68974956b15eae"
+    },
+    "dataList[id=72].content": {
+      "pl": "<No jasne… Nikt nie zginął, a mordercę dopiero musimy znaleźć.>",
+      "kr_sha256": "219618e97d9c96d2bfc25951e79f14d231a9b58b79d9996b352a17d75b261fee",
+      "en_sha256": "79327176a3d76f00ea2e832ca0a7fa96e5dfc7f44d835821045d1899da696bf2"
+    },
+    "dataList[id=73].content": {
+      "pl": "Kto może być sprawcą?",
+      "kr_sha256": "0f9cb8b898c19e57297ebfadab840753c2d9506dfe06472a6525bf86132ef18c",
+      "en_sha256": "3a078a6dc9a9422c8b2458717c69c984580a2f3d4fdc01dd7d1b038481ba36f7"
+    },
+    "dataList[id=74].content": {
+      "pl": "Mówię, że ktoś, komu spodobał się mój garnitur-ęę!",
+      "kr_sha256": "9a9213fa8bf13cb512c69d69fcc568157c45c584ca9b3761027d5d6aba493206",
+      "en_sha256": "5e2ccbbcba3aae5c82455638d67f5a58d617e7e0c276a5cb097303d7def55d27"
+    },
+    "dataList[id=75].content": {
+      "pl": "Pas. Garnitur obciachowy.",
+      "kr_sha256": "8347ddd98c272759f638d1cfd82aba0bfb84a43cdb15a900794398d51f78fd68",
+      "en_sha256": "b7cb8820bdf58a16eb69e07f0bf3427d2f0b29667aebec03d25c3659c7340969"
+    },
+    "dataList[id=76].content": {
+      "pl": "Ochch…",
+      "kr_sha256": "fc3865fe03075cc029397210d4bcb747a8ddda2d8aec20ca065c883147b2e339",
+      "en_sha256": "fb60c0717159a8947f90cbcbbd5743caf66f354633ad1bb586a3f95ec52917b7"
+    },
+    "dataList[id=77].content": {
+      "pl": "I jeszcze… gdybym chciała cię zabić…",
+      "kr_sha256": "744ae34ce215040ab66173d13be6116658ef2d966ea5f63a2adb83a6aebae0a4",
+      "en_sha256": "1adb7f970bf8ad6e74bc6c42ef2c9bfc8fe1cb58ed6451513724545f9a961dff"
+    },
+    "dataList[id=78].content": {
+      "pl": "M… mnie-ęę? Czemu-ęę?",
+      "kr_sha256": "e0af1b9831f537c169f821a6328c11fb7119f6abfefc6f3816e83cc4252f9333",
+      "en_sha256": "15262d8a73a6e2f64e3b42364470dd88e3ee16bf836cb41d4b68a8e285a5ec54"
+    },
+    "dataList[id=79].content": {
+      "pl": "…musiałabym poruszać się tak szybko jak ty.",
+      "kr_sha256": "f77a70e7170191ea9f2505b72c6208149b611f7c677a4bcb332f2e262a763e4a",
+      "en_sha256": "40cd9d332d2f43ee68755bea202246697ae10e8d8ff5d863d28bd23c90ef6cb6"
+    },
+    "dataList[id=7].content": {
+      "pl": "#@$@$#(*&$^&*#&*^@!!@@$#@$?",
+      "kr_sha256": "aedb88771132a710c9027446d404ffefa5f0e83304657ff6a95c2cb462698b3f",
+      "en_sha256": "aedb88771132a710c9027446d404ffefa5f0e83304657ff6a95c2cb462698b3f"
+    },
+    "dataList[id=80].content": {
+      "pl": "Inaczej nie trafiłabym dokładnie w czuły punkt.",
+      "kr_sha256": "048b85636d457ab97a01fa4963786e4df572c8cf1a2a8af42f5a040d0eff510c",
+      "en_sha256": "da75c9e4cfde191634ed72c6dc8577a6d8afd7dfb351069d09449e0fc3497696"
+    },
+    "dataList[id=81].content": {
+      "pl": "Ryōshū ruszyła wielkimi krokami, po czym nagle przyspieszyła i rzuciła się na niego.",
+      "kr_sha256": "6f22bff152fcadf59c73db8c7251e9585b4b5208a59f1c42bdb2fdb5ea639efc",
+      "en_sha256": "217d30f6457de024bb975d8feaeb2d69f2fd61b8f3d19eceff7a71f8cbc9345a"
+    },
+    "dataList[id=82].content": {
+      "pl": "Przerażony Bumble błyskawicznie odskoczył, ale mimo przewagi w czasie Ryōshū była szybsza: machnęła pochwą i przyłożyła mu ją do szyi.",
+      "kr_sha256": "a7db8f1edc785e8c266992c1051d87658f80322b3cfc3fd6d53a74e508d44e8b",
+      "en_sha256": "954c214e0143664da5cbce5edab137bc402d3f8340558027cdab05d8ca664ff4"
+    },
+    "dataList[id=83].content": {
+      "pl": "Ojej!",
+      "kr_sha256": "701526c19ee8e1d14c2eb54f9a3086b76ca1177a5cf9a1e25832c3366d0293ac",
+      "en_sha256": "d895a9b0ef257a8ea18ff1dff17452fced8ab6131413b50e648198c770914d22"
+    },
+    "dataList[id=84].content": {
+      "pl": "…O tak.",
+      "kr_sha256": "9f27e71eccd41f83263ac244264f6c1066b2f5a09950c82cda3122daf902f5d6",
+      "en_sha256": "58666b95e913df45ef44050b3f560101dbf0cbd8bb6ada95c19d58345ab80517"
+    },
+    "dataList[id=85].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=86].content": {
+      "pl": "Ojej… Myślałam, że serio go spierze tą pochwą…",
+      "kr_sha256": "d6f8d67ab2b9742bd7cbc3eafb099b2b5868b4c47e50fb3739d358e0c11ab82e",
+      "en_sha256": "6f0ae470955d3e5d751ea60dc6ce2e60a59f8816be9c61276545f92196fa0276"
+    },
+    "dataList[id=87].content": {
+      "pl": "Wtedy sprawa byłaby zamknięta, a sprawczynią okazałaby się Ryōshū~",
+      "kr_sha256": "54dbb4d12b3274d986a33a9ddea5d42b03d0553c38c2554d11ed564a2f7eda67",
+      "en_sha256": "a33e2b50ab96529ccf6cd42cd43ce812cded1622abfd76cb1877c88368144bcb"
+    },
+    "dataList[id=88].content": {
+      "pl": "Ale… ale się przestraszyłem-ęę!",
+      "kr_sha256": "7f26412f64faf07f26957fbf63f16b339e79571d1372985c6e32c00e09583490",
+      "en_sha256": "2c2b010e05cd7629712b16dbae1a9a8d485f6b6d723b81884a5fbeb3d5445246"
+    },
+    "dataList[id=89].content": {
+      "pl": "Jak tak teraz myślę… tamten nie trafił mnie wprawdzie w czuły punkt…",
+      "kr_sha256": "b03c4d22f8c05fdc95337419460fc97fd57977cb59ff477327f9cc1c1eaabfd5",
+      "en_sha256": "1a1466ecd2b7c25ae4f5811172d8d860faa3b801039c64cf3288ccb433f23dfd"
+    },
+    "dataList[id=8].content": {
+      "pl": "Co… co on gada?",
+      "kr_sha256": "bc301b1f5a6a04769a87f4d2ba4f8d18d7bbca28948029b373fe313931633787",
+      "en_sha256": "04ee2ef29512b4552ea7f8a66af4044aa6368490a9fafa5a024485fc42421c53"
+    },
+    "dataList[id=90].content": {
+      "pl": "…ale też chyba pojawił się tak nagle-ęę…",
+      "kr_sha256": "de229cecef12e01107c83966e43e0f0a82907cfb76ba51ba7e2da4d253c8ef9e",
+      "en_sha256": "0833bd8d8be17f70d81a218f20403ad2d0d98fcdd1f1f0d29e98de373c28b8dd"
+    },
+    "dataList[id=91].content": {
+      "pl": "Rozumiem. Czyli nie chodziło o przypadkową osobę.",
+      "kr_sha256": "7945f49fa2c9cc9a7b83c76b20325dccb3a2b39d66dc02920b657187413f9516",
+      "en_sha256": "d190c753791c22cfdcbf44fc39294390e8c0bec1c63f0372d326026aeec46c56"
+    },
+    "dataList[id=92].content": {
+      "pl": "Od początku mierzył w te O.W.",
+      "kr_sha256": "e3618470a0cb3f85d8e3cb07fb7065eea50abf04cdee2f9f06b2bdd111e97ab3",
+      "en_sha256": "fd892e7a9b73f0c3307ce9d041dcb8972711b42651caf866b396e10611129f47"
+    },
+    "dataList[id=93].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=94].content": {
+      "pl": "Bardzo brakuje tu Sinclaira.",
+      "kr_sha256": "b2cb6cee54ba909e840deb504a9c5eacd3d0e52c2f6f02a8f79d289b55383dbe",
+      "en_sha256": "9ed909dc023964f1d17efad9993d28debc6be1a1b3cac19b8b1df0cc978b4455"
+    },
+    "dataList[id=95].content": {
+      "pl": "Obleśne wąsiska… tyle znaczy. Tsk, bez niego to strasznie niewygodne.",
+      "kr_sha256": "4dc837eaa2e90d1bfe622bbad9e4732e77e03b35bb07c77e2f60f923076171e2",
+      "en_sha256": "3116f93b045dfa8b5561ab895fca3ebd8981b6c5ab8d5b5248c86f0b45eefd8b"
+    },
+    "dataList[id=96].content": {
+      "pl": "Niemożliwe-ęę… Kto w ogóle mógłby mnie nienawidzić-ęę…",
+      "kr_sha256": "523a5aa0abd3b538528f66505fe63a680b9fb8b3004795f2f20cf19d3d816116",
+      "en_sha256": "9baebaaa892010117e2dc7f5c74914a199a788dfab7a25dbe095af5b1aaebfd6"
+    },
+    "dataList[id=97].content": {
+      "pl": "<Myślę, że całkiem sporo osób…>",
+      "kr_sha256": "4237744974e640dda2dc28c52a58f369335a87080af8b1f8c5a6b5f4360b3af7",
+      "en_sha256": "2ab0ece1e7b8a741c3c2d798db603eb0bb3b7a48bfe1adae5dc1a1886e0573ac"
+    },
+    "dataList[id=98].content": {
+      "pl": "A może komuś spodobał się mój garnitur i chciał go raz przymierzyć-ęę!",
+      "kr_sha256": "6ed6ef4e5031ef43a25558cade28fe0f894655121429da47840bf3798dceea5a",
+      "en_sha256": "93275c9ccbe004ab726f6e8668b1d7c41cf9cf3b4752dadee73240c6fbaeb5c7"
+    },
+    "dataList[id=99].content": {
+      "pl": "A może to ktoś z tych pracowników?",
+      "kr_sha256": "c9c9bf2925c6e3b56078d211e2ad34487987906921142d38eebc577e147e5627",
+      "en_sha256": "266301a8934bef24122c6d927593a239e39aa0e156a567c415d47133b34fe36c"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ryōshū. Detektyw.",
+      "kr_sha256": "cba7b67a8b774dba5846041033f7d47f4fc26cfca6084733caaafb3ec2586814",
+      "en_sha256": "c54993cf59e9cf956ada30697a72e888199d4f53fd15a2c6c1f93bf26209cf90"
+    }
+  }
+}

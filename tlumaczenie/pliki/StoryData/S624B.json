@@ -1,0 +1,204 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=10].content": {
+      "pl": "T-tam! Czy to… ta Złota Gałąź, której państwo szukali?",
+      "kr_sha256": "12be1a90bba42bf1fc007cc6b969f6d34ff18497e40034041d3a5379a331f8df",
+      "en_sha256": "46417b6913fe3f15a321fcb00c435789be1e0dba68dfbc27b51df4b7a365fa88"
+    },
+    "dataList[id=11].content": {
+      "pl": "Na samym końcu w trumnie leżała kobieta…",
+      "kr_sha256": "fea7ec50415c2475909c1c271d9994c6353d4ab235ab00f91140f36d650548c7",
+      "en_sha256": "8905326988c314fa87bc8ff4c575cd6be1a560f74f4722a3bb3b884415387ec3"
+    },
+    "dataList[id=12].content": {
+      "pl": "Cathy!!!",
+      "kr_sha256": "88f5cf29447137b2e9dcd98960fa48edfcc488557b6183184bb164086bc739a3",
+      "en_sha256": "168a462942bea2a8c1fb9f0285194a43cf2be54870d8326b950b5d0a0fb8d793"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tylko Heathcliff rozpoznał z daleka tę spokojną, jakby rozmarzoną twarz.",
+      "kr_sha256": "f5264b8878da30bc62b3029b74b14028341a57f0bdee36e85cae1bb4a409c5af",
+      "en_sha256": "88e408b75f58ebc8e800d08b649c2dc02e7e51b6d7694fc75eaaac215cfa5da9"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Widzicie? Te mechanizmy podłączone do trumny.",
+      "kr_sha256": "566967acfbea88968173074abcda4b2ca418bff3fc4b056287623b915545dde2",
+      "en_sha256": "a73a60e5f1c150e37e55cae159fb1265c983a56199e8fac010a444e93e5dcdb9"
+    },
+    "dataList[id=15].content": {
+      "pl": "Hm. Widzę dwie dźwignie skierowane w dół.",
+      "kr_sha256": "076d882f472b05c8c3b3fe8e942ce8121acd494430ebd9081066da4c560d325d",
+      "en_sha256": "25960cf4422b6fef2f533270e111c5d248cfdff9b89c1c0751a86d38e27de9ca"
+    },
+    "dataList[id=16].content": {
+      "pl": "Złota Gałąź zamontowana w trumnie lśniła znajomym blaskiem.",
+      "kr_sha256": "d43445c4d17109591207e517a199726d274e7fb27c40c11e732694e4d8a16cd7",
+      "en_sha256": "0ba3a8159b64414553f8ea813c2aa7c16fd8d1154df6161c0020447cd6588b61"
+    },
+    "dataList[id=17].content": {
+      "pl": "Cathy… Cathy, zaczekaj!",
+      "kr_sha256": "d90c9d38e5fd12a4bf1067032b429d8d6de0825dde0140f189b9e5050d9e4865",
+      "en_sha256": "029c53939d893c9bcb60f2447b8b62de53122b4873812e5be037f13e666848d2"
+    },
+    "dataList[id=18].content": {
+      "pl": "Heathcliff, jakby nie docierało do niego nic z tego, co widział i słyszał… rzucił się jak szaleniec w stronę trumny.",
+      "kr_sha256": "3285529cb525e9e89cc7e5e2850c9e497bab867db22cbacad745b3ac41ee0f7a",
+      "en_sha256": "a32989cdf383bbfaeaf601444e3ea3a20a6944e4d8adbecb78fb9cab5fbefa32"
+    },
+    "dataList[id=19].content": {
+      "pl": "<…Don Quixote?>",
+      "kr_sha256": "59672d83ca0e1113c1cedccb8a3a3c2d5b13c6e990ec7802bfe9a3b708ff9203",
+      "en_sha256": "cb71a09d5c63be797407a2d5f195f78d79734744a8f41dcb16f55ede76ee738f"
+    },
+    "dataList[id=1].content": {
+      "pl": "Z rozmachem to urządzili.",
+      "kr_sha256": "4b92aadd3210128176da39f1aa1c9073896293967f5546ca220086fb18f2f726",
+      "en_sha256": "d7d87bb6a9bde5d23fe6b6e29ff05c442a69565dfde61d585f5b503c254bac1d"
+    },
+    "dataList[id=20].content": {
+      "pl": "Tymczasem Don Quixote, która z pewnością powinna popędzić za nim, stoi osłupiała i coś mamrocze.",
+      "kr_sha256": "933d2e3db0a3d8a89e79a3f9d149701807a4be34e0391baf3004d1ebfc107ed4",
+      "en_sha256": "32d6176880bd9547b7e9440aeb2c83130e10e87dc0cbbf76eaf0c8fed365f1c0"
+    },
+    "dataList[id=21].content": {
+      "pl": "To… to musi być jakieś wielkie nieporozumienie…",
+      "kr_sha256": "7bcfe56a57f7665aab78c34b89a6e4cced27a5659a620271731209f32d67a0aa",
+      "en_sha256": "4e80c118fe660760b8d28ca897f198e37eee90c231fe034edd80aedf300c578a"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Nieporozumienie?>",
+      "kr_sha256": "6f8074561f543a5301b2bd05c143446a8596c160fa59e0ec38daf8fbfcd09a43",
+      "en_sha256": "e072092aa2ae5eb2fc400944cb3b8f00a484ae181537946d41fc7821e3565cc3"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ludzie, którzy zaginęli w T Corp., najwyraźniej są uwięzieni tu, w piwnicy. Jakie znowu nieporozumienie?",
+      "kr_sha256": "e78b25bbd87e027db939962855983f0a4e57b43b06d92380345ada8f8b6fe7c2",
+      "en_sha256": "fae353599e6d2741ef56e6a6e22e0b31a2ad6ea597372f37f7ce065ef3a2e8dd"
+    },
+    "dataList[id=24].content": {
+      "pl": "Spójrzcie, ci, co stoją przy maszynach…",
+      "kr_sha256": "ccecae156cdee46b0d14d17f9c7dc7369453412004848dcbf8c3ee01b78d16e8",
+      "en_sha256": "25ed74f47dcd38df44caa61a49ad938e192ba9d68dc0ec60da816eab0bea02b7"
+    },
+    "dataList[id=25].content": {
+      "pl": "…czyż nie widzieliśmy ich w rezydencji?",
+      "kr_sha256": "cee5f5e3bfad71d3cf36b7fc654b2bfc0fa9bf86bb993522fa451be6e079844d",
+      "en_sha256": "8c2958f88e8c0069d0e1c5b9cf241b5d05d47d7fc7ef16740382e288f86084d6"
+    },
+    "dataList[id=26].content": {
+      "pl": "Mości państwo… ze Stowarzyszenia Öufi.",
+      "kr_sha256": "d0f460ec72cc1c447c5322097a5965d6531fbf12a39fa0beb4a2597b991cb209",
+      "en_sha256": "e4f9f6fc6bd06e7b1f7e11cebff647f9d367bf6e9a0d6fc75f7768d4fb4a9ed0"
+    },
+    "dataList[id=27].content": {
+      "pl": "M… mości państwo.",
+      "kr_sha256": "3bfc9dc1575065b25a8b2d630ab63d9b19f2ab92903a0440aa7b57f40ef65bbf",
+      "en_sha256": "a0f409c9b326f7b83acf5e33a119c891636b4ad854c66e8ef4d0529678df09cd"
+    },
+    "dataList[id=28].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ja… nieraz słyszałam, że nie znam się na świecie i nie umiem czytać między wierszami. Przeto nie chcę pochopnie niczego źle zrozumieć…",
+      "kr_sha256": "495cf8ec79fb60909bda52e74ab491b193700dca675c7b26a737ba7574ea373f",
+      "en_sha256": "412ab77e18b5365f6032b36111f4f5baa8939cb26bee1305c56d8a7cc30f3378"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Widzicie to wszyscy?",
+      "kr_sha256": "c00c935a22107cac94a734d25d087772eea31e5769eea73d1729e2a104939c93",
+      "en_sha256": "05fd61c609983c712c264b7350d6d7fc67b2d74a23d0831019e8745839ca3e5c"
+    },
+    "dataList[id=30].content": {
+      "pl": "Toteż raczcie… raczcie mi, proszę, odpowiedzieć.",
+      "kr_sha256": "40b40400a4647da756636ef117c9dd51c29dac4ad1bd5ecd375cd0667f9b3a2c",
+      "en_sha256": "88b394b8b72fddfcbf604100ea403539d9be053f85e0a414fdc7ca83f9872888"
+    },
+    "dataList[id=31].content": {
+      "pl": "Wy, co mi tam zagradzacie drogę… z drogi, już.",
+      "kr_sha256": "3865d0f0e7ff39c53e94fa55f525082d1206519d3cf4f0ec5b47d2cf5f2fc8a6",
+      "en_sha256": "7853aa52b687f98a6171f81623159ed4cff7a5b63b48f5a92660c1395488d245"
+    },
+    "dataList[id=32].content": {
+      "pl": "Wstęp tutaj jest zabroniony.",
+      "kr_sha256": "19d4e55a88e10c74cbf4c4d787817c4fe9139b42288b6259d8a01692bf25bca4",
+      "en_sha256": "23581b6d2faa2b9bd63dbf1232b6f31e4870e5aa95eebdc171e60c4fdc1ba07d"
+    },
+    "dataList[id=33].content": {
+      "pl": "Zabroniony…?",
+      "kr_sha256": "c16b7a3f57382cc3abfa099f6cfa6cf350e09fa4ab9d7d68ef6191b5f38e098e",
+      "en_sha256": "cac77cdc2624c47b3538ab69a405c4f84a7a9dc12f6c687b91134211ba6039d8"
+    },
+    "dataList[id=34].content": {
+      "pl": "Tam, tuż przede mną… widzę Catherine.",
+      "kr_sha256": "fc8bbb50aaf5ad92c9a646d39486521b7585031fd7ddd21310f68454f8e17e0f",
+      "en_sha256": "4ae65b03842e223421aca0308daeeacafa3b5a428d42e627168cbbb1ff572bf1"
+    },
+    "dataList[id=35].content": {
+      "pl": "Myślicie, że wy, gnoje, zabronicie mi iść do Cathy?",
+      "kr_sha256": "73904a8f34eefbe8ce5d581d420f1540097332c9c250c06c3d3b367296f44815",
+      "en_sha256": "4f98f8a11fa24e39fd7e5bcff16277aff910e24de23cb60cbb30570441b46a1d"
+    },
+    "dataList[id=36].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nie spodziewaliśmy się, że tak szybko tu dotrą… No cóż, jeszcze nie czas.",
+      "kr_sha256": "64e697cc79fe88ab28d39701a14e1a5f1b68e637ada09253e381ab0a7ba8903c",
+      "en_sha256": "c1524f59f98a99fc2b82dcf2c3dbba1f8f26a9357a45376dbce6170a97ec7d59"
+    },
+    "dataList[id=38].content": {
+      "pl": "Wypuścić produkty uboczne.",
+      "kr_sha256": "55577453e242e8559feca06536818aa027ff455f5691fdfcb2fd104bb3141627",
+      "en_sha256": "f1ab459009fae77b60185bb48a963cab45d598912ffe77847d86d671b7dd68be"
+    },
+    "dataList[id=39].content": {
+      "pl": "Kiedy zaczęli przestawiać coś w aparaturze laboratorium…",
+      "kr_sha256": "136fab11db327c0189efa0642ec7ae34414a52e96340f5be690ad743ed750738",
+      "en_sha256": "02d065f7d42d447def36a0350263a33918179d2d16f13235a62d95c795549838"
+    },
+    "dataList[id=3].content": {
+      "pl": "W tych szklanych kapsułach… są ludzie… z zamkniętymi… albo otwartymi oczami…",
+      "kr_sha256": "842b3235c72eb904bb5e0ca5f594677d1ec1d85107d8a399bc8727c585361955",
+      "en_sha256": "ba21e0420744298be415cbdf53eace5703dc7c59ec7b23ae4da5e603fe6c16ae"
+    },
+    "dataList[id=4].content": {
+      "pl": "Czy oni… nie żyją?",
+      "kr_sha256": "0ddcd3ce20372946a84857e432099b699fea94d383c433bf6609144cadea8624",
+      "en_sha256": "c4b0fe41bbc67dd5024b3918f2a0fbcbefde8f2770e05d5f39f8d31dc3504143"
+    },
+    "dataList[id=5].content": {
+      "pl": "Żywi czy martwi, jedno i drugie nie ma sensu. Po co w rezydencji coś takiego…",
+      "kr_sha256": "d3fbf46f07c49298cad2310d17f45e69bbdb8edba5c0339bca45bd3a740b9732",
+      "en_sha256": "ce70eb6a5c2ec5ad68d40099a12c44913cff0ef3bce68c0219bac4369c58eaad"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ciasno ustawione, nie wiadomo do czego służące kapsuły. W środku leżeli bez ruchu zupełnie obcy ludzie.",
+      "kr_sha256": "a1bb8150059fdd935bb1b5a98fc09664c0943d01236c292c9e9bfdcc496b40f1",
+      "en_sha256": "ea60cf5196b10e322523e25ec1e1a56050736ebab76754a577c68b545c7756f9"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Każdy ubrany inaczej, wiek i płeć również różne.",
+      "kr_sha256": "087c1d5c326893381a90383f09c8d5d9c72f538cd4eb1c5606d1849df5d1e771",
+      "en_sha256": "f65b1b7a33eec4daf506def8031673218e0efb34c4773ddaa0aaf826824918a7"
+    },
+    "dataList[id=8].content": {
+      "pl": "Słyszałem też, że w T Corp. dochodzi do masowych zaginięć.",
+      "kr_sha256": "b36db1a0d7383d576ea856ec79101ffdbe465b2f142905e3fc1165e48142b110",
+      "en_sha256": "f0abb95c2b96cdf73fdfeccaaec6d077fcaf6d4eee5557e38e68348b5d3c5e15"
+    },
+    "dataList[id=9].content": {
+      "pl": "W takim razie…",
+      "kr_sha256": "f20d25765edea86c45b39d06475fb28ae58f8cba46aae60857b2972b64864422",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    }
+  }
+}

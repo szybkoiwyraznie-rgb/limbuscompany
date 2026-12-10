@@ -1,9 +1,384 @@
 {
   "entries": {
+    "dataList[id=0].content": {
+      "pl": "…To niezbyt trudne pytanie.",
+      "kr_sha256": "2a2e8f33891a2a3e6f327b00328341fd0d4bdf72a90f74884ff338c89a2d7dec",
+      "en_sha256": "6776fd92c39b80f1f4c0dc5447f189604a5ce414882f5add4030d5e1241bf519"
+    },
+    "dataList[id=10].content": {
+      "pl": "Istnieje i taki punkt widzenia. Zapewne nie jest błędny. Po prostu są jeszcze inne powody.",
+      "kr_sha256": "226469669faeb0f1921ed510f0a086a32d3507231adb8cd244fcd275e9f82792",
+      "en_sha256": "92e585c7440acec205748ff78550eaf25e25baa40d16b3fd57c2c592397a46f7"
+    },
+    "dataList[id=11].content": {
+      "pl": "Inne powody, czyli…",
+      "kr_sha256": "47feba6dca5ef76ef14191cd6bf26a45d445932e44581bf4af7213a9c490c114",
+      "en_sha256": "bdf2a0d71d872aa34b4f73096d05705232db0fa849fd289f414498153e8a08fd"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nocne samokształcenie służy zarazem nauce wyrównawczej. To czas, by po wykonaniu zlecenia uzupełnić wiedzę, która się ulotniła.",
+      "kr_sha256": "3b424c5740ac74a869ac4dacad58553189106af48d421200dfb2ac81e286c36d",
+      "en_sha256": "45a26e341a88bea95bc6fb876bee78ca803a9183b58adb739da1e4cfd80f8fa4"
+    },
+    "dataList[id=13].content": {
+      "pl": "Powtarzać ulotnioną wiedzę, a przy okazji zdobywać nową. Tym jest nocne samokształcenie w Stowarzyszeniu Dieci.",
+      "kr_sha256": "e9ae69423c1f270fdc2f17e716ceb6f1dbf1a82f6a656e03e617291cb939aceb",
+      "en_sha256": "7fa9e284a6c7bf5f1c693cac7ea0881e70f99572f6d9d420a3ef54baa023cd22"
+    },
+    "dataList[id=14].content": {
+      "pl": "Powtórki są ważne, ale nie wolno też zaniedbywać zdobywania nowej wiedzy… Mądre słowa.",
+      "kr_sha256": "8fe837b08f43edfcff3b480ef659110b8fd415a309da0b6e489fd7cdc18d09ce",
+      "en_sha256": "64a5e9a2319fc307ba3c7754759949d8a6e2726586a7ef2d62de538b35eec89b"
+    },
+    "dataList[id=15].content": {
+      "pl": "A czy to się sprawdza w praktyce?",
+      "kr_sha256": "d9ef2205244d2d32cb42ce4a13499a3f7bd1a3d5f9df3beda299bf9bc3323920",
+      "en_sha256": "374421386506ab6405cc6db04d337bd9d8e2811c9b2fda7a74a06661a53090b3"
+    },
+    "dataList[id=16].content": {
+      "pl": "W tej samej chwili nieopodal rozległ się szelest torebki z przekąskami.",
+      "kr_sha256": "4af8f2b1c448e087829809be87fbf1dd538b25938758837560fa98aa9ca217a8",
+      "en_sha256": "d7c60f3ed45ed8c7a9c12f19ce9099d8310343824a039a33d5746b2f71b17868"
+    },
+    "dataList[id=17].content": {
+      "pl": "Jego brwi drgnęły ledwie dostrzegalnie, a dziennikarka zasłoniła usta, z trudem tłumiąc śmiech.",
+      "kr_sha256": "66ae35fa51ba00685fc49f994e29d213321613a0fc58c24bd7ada0b461dc7af7",
+      "en_sha256": "7981b39591bbaac605aa34de7503093b53b2f5055b84321f3ab8ab5aba7324e0"
+    },
+    "dataList[id=18].content": {
+      "pl": "Przeczesał wzrokiem salę, jakby szukał winowajcy, po czym z cichym westchnieniem odpowiedział dziennikarce.",
+      "kr_sha256": "8cbc5d1166f31beb3ee3cdcbd8e7f637e283f7cb6903ee60408c15f18862af81",
+      "en_sha256": "01eb068c669b59cca309977ccf2bef3f326bf976eb76836b65711ce36ed4c6e4"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Nie bez braków, lecz zamierzone rezultaty są osiągane.",
+      "kr_sha256": "2ec7f934b5cbad9f3d861f6dc09ef99f82d44f46763831d1c966ee2473daf845",
+      "en_sha256": "747f23b326824f49fdcc3f34d0c27b84a0b9fa4ce9bf9e11a6e3f11a4a264775"
+    },
+    "dataList[id=1].content": {
+      "pl": "W odróżnieniu od informacji wiedza wymaga procesu poznania i zrozumienia. Informacja staje się wiedzą dopiero wtedy, gdy przetrawi się ją samemu i przemyśli z wielu własnych punktów widzenia.",
+      "kr_sha256": "4e765282a384d32266b3ea25a88d40cc176e4fba10996c16a99d40abf9a552e7",
+      "en_sha256": "4dee591684f3b725d5c2a3d7090cfa6c66d88059cd497debfe524ca95bfd6de2"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ha, ha, ciężką ma pan pracę~",
+      "kr_sha256": "2f0ade4d820a88e9735e54d48887150d36a635055ad81ed659ab7c9e2982bc40",
+      "en_sha256": "8793b12dc9319412fda3f0aa5b5681d4c005ededd295bc835a4f0e3efb0b1508"
+    },
+    "dataList[id=21].content": {
+      "pl": "Rozbawiona całą sytuacją, dziennikarka zapisała w notesie: ‘Sztywny, ale mniej surowy, niż myślałam.’ I cicho parsknęła śmiechem.",
+      "kr_sha256": "c6a29f59caf0c665fdaff3cfd9a7b6574462b58cf85bca65e37ae2ca0b5bd67a",
+      "en_sha256": "aaaf541ea07c496777ff8a289855e91422f1ebef1fb6d782e68ec74398fc771a"
+    },
+    "dataList[id=22].content": {
+      "pl": "Następne pytanie… W Mieście Stowarzyszenie Dieci kojarzy się raczej z ekspertami od zleceń związanych z Reliktami i Ruinami. Czy ma pan osobiste zdanie o takich zleceniach?",
+      "kr_sha256": "d4f8c53785529b6569dbe13b095d5c57ec01eb2fb3737de0f9a1cad2570ebaad",
+      "en_sha256": "ebcdaa69b0c775bba221dea3587ca7029f85cee26c1d96ba6680c99f5756f88e"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wykonuję zlecenia, bo życzy sobie tego Stowarzyszenie Dieci, które mnie przygarnęło.",
+      "kr_sha256": "70be1a103dddd9250a04928fe6cb4970404941797a59d81e9c08d29a8e1b25cd",
+      "en_sha256": "0f2c8e9cb776a5897d9e16117d44471704dc43e29942ffdd04bf45a34a6a3683"
+    },
+    "dataList[id=24].content": {
+      "pl": "Jeśli mimo to pyta się o zdanie… Hm. Mogę udzielić odpowiedzi opartej na informacjach.",
+      "kr_sha256": "a422ee3aea184b3d618e8ce7b4cdee77602c379ea840b8b21790fb4f3ff3c2e5",
+      "en_sha256": "458ee5b8464ccf3c33f9992f271a5edb6d8af88c8bcfbe52a1ada17b41d3e923"
+    },
+    "dataList[id=25].content": {
+      "pl": "Relikty działają w nietypowy sposób i na nietypowych zasadach, więc nieodłącznie wymagają analizy i badań. W tym procesie można zdobyć wiedzę wysokiej jakości…",
+      "kr_sha256": "18e44cd5d5e6ae9e05f323d916fbc217609dd681edef60aec91bb96f7e1de4ea",
+      "en_sha256": "16a69b10fc634b042be69d4c6ed3de44cd3cbf51cc4a11635764907aac72cbd0"
+    },
+    "dataList[id=26].content": {
+      "pl": "A zarazem doświadczyć na własnej skórze rzadkich warunków panujących w Ruinach. Uważam je za jedno z najlepszych miejsc nauki.",
+      "kr_sha256": "46995589d7848b07151b95e767388ea89b76de4579f971e13a184786fd86d48b",
+      "en_sha256": "5c0336fa23008cd4e268d1d48531233704a0fed3d1fd7988c56e36f8387ff2be"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ruiny miejscem nauki… Oryginalne spojrzenie, ale robi wrażenie!",
+      "kr_sha256": "13b11847bc93c3cf3c08609d1ef35b8d979746c4028c6ad41b55b502e1854eb0",
+      "en_sha256": "51db6ddd10eaace7db9b859505e3c7c2604eb96832e8fa1eb38cf014fa7ec9eb"
+    },
+    "dataList[id=28].content": {
+      "pl": "W notesie zapisywała akurat zdanie: ‘Nie bardzo rozumiem, ale brzmi mądrze i fajnie’, a mimo to zrobiła rozpromienioną minę, jakby wszystko zrozumiała.",
+      "kr_sha256": "acf2370682e804b81e84f27e16b382ffe2b151d5222c7afa983f177b1f9890b6",
+      "en_sha256": "a28113193d68a47f5e258a0f8637309adfa6f223df6623d7f7311e0c138a8a22"
+    },
+    "dataList[id=29].content": {
+      "pl": "To na koniec… Czy jako Fikser ma pan jakiś cel długoterminowy, panie dyrektorze? Na przykład chce pan zdobyć jakąś szczególną wiedzę…",
+      "kr_sha256": "cc4ed66224230581ef0b8491eaf687491de3c7dbd7a2efa52ba060e3dc1a8eb9",
+      "en_sha256": "42a45372c1272128ce7549f296265d2d1c9381e9c56f5776e81c8e194bc141a0"
+    },
+    "dataList[id=2].content": {
+      "pl": "Czytelnia, w której słychać tylko szelest przewracanych kartek.",
+      "kr_sha256": "5a388d1553987fb66997755e8f00d1c292abd4fa19725e02964879581a484c26",
+      "en_sha256": "8013d5c3f54b608ac3c60da87d3aed8287922101b5b32b63ac9ab28aa54986be"
+    },
+    "dataList[id=30].content": {
+      "pl": "Moim celem jest stanąć przed obliczem Świętego.",
+      "kr_sha256": "f39cecdf9c1c9976224db4bf9e510b2d67618ccbb45b7af5ead864b46333ea2b",
+      "en_sha256": "0f5d12fa132571213d5278ff9a56ae453bdd3a0d2d4c5a41a37b6b62cccbf924"
+    },
+    "dataList[id=31].content": {
+      "pl": "Świętego… A kto to taki?",
+      "kr_sha256": "b54b54c65120f09b20c56a14e009abf21938bf8fc495f405a8128f9a589be96a",
+      "en_sha256": "369238acd9221fdca27eb12bce67e1334b7abb716b584466063432f4aeb9ce37"
+    },
+    "dataList[id=32].content": {
+      "pl": "Zachód, wschód, północ, południe. Stowarzyszenie Dieci ma w każdym regionie jednego Świętego. To mędrcy, którzy posiedli ogrom wiedzy.",
+      "kr_sha256": "24c394681e776167ac06db86132b0e085ecf99c18883ba22b0dd8ecfe489d46c",
+      "en_sha256": "15daf7cd19e6d67759b626a29957fe428e2b12173ba6301c15f14c2601f6531d"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ooo… Idol, do którego się wzdycha! Świetny materiał~ Skoro celem jest samo spotkanie, to Święci muszą być bardzo zajęci?",
+      "kr_sha256": "599b3e286a40abe35ecba5b04438d9dda74085d25f786d6cb0479ca80a35b98e",
+      "en_sha256": "948e8008c27416146c4f9af7e70bdd6260e16a22e167f079022cb07fa88cbbf8"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hm. Słuszniej będzie powiedzieć, że w obecnym stanie nie mogę się z nimi spotkać.",
+      "kr_sha256": "ed06ca7bb28c5c5b657c95aea27f4932605bddae2353e42da25c577d3c05db31",
+      "en_sha256": "ecbc057285cb388d5c7c88161e17b3481e3d5b1b067fffe74de00a928cb8e24d"
+    },
+    "dataList[id=35].content": {
+      "pl": "Trzeba spełnić jakieś warunki…?",
+      "kr_sha256": "69313c9ffe06dbfb5da1dd9e4556d63703dd93f96913ca4db469ca73dd5a41e4",
+      "en_sha256": "4a4e5997b98f47125d42d434fabce786ca0aa6638fb669b979a5e29807849646"
+    },
+    "dataList[id=36].content": {
+      "pl": "Trzeba bez wytchnienia oddawać się nauce… i gromadzić więcej wiedzy.",
+      "kr_sha256": "722346af50b73b9d41ff5b602ef547796723417df2e72b63a166b534c5d609d7",
+      "en_sha256": "656a74952dada0b963d7c8a3abc45d6428aebf5a4aea70f7d8b60db5d54f9299"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ha, ha, jeśli o to chodzi, to pan dyrektor chyba lada chwila spotka się ze Świętymi.",
+      "kr_sha256": "126d67e2f3f0f917cc6380d6c69c9a1368c009c6769306594a6bc240aeb34b5d",
+      "en_sha256": "ab45f71d0fb138fa00c210ac69c35cd35f76ec7d072a2fe750b29e3aba728391"
+    },
+    "dataList[id=38].content": {
+      "pl": "To na tym zakończymy wywiad…",
+      "kr_sha256": "52f3b335cff95cdaf37f3da585cf5a3efd12870e644dcb23c42fd5b487bb06a0",
+      "en_sha256": "bb3e0f836888e721740beb14e4342780258d1183e638095514a8f66ab3348c70"
+    },
+    "dataList[id=39].content": {
+      "pl": "Kiedy dziennikarka chowała notes za pazuchę, nagle rozległ się głośny alarm.",
+      "kr_sha256": "1bcec59af611db0387466f3a226e6d131dbc142897e0e21a9f6087aec85324c2",
+      "en_sha256": "0a9e293661dbc87f3329dfe50eaad77488bb2fc7a448b6173af013d4adf75c4c"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nie odrywając wzroku od książki, ściszonym głosem odpowiada na kolejne pytania osoby z notesem.",
+      "kr_sha256": "940e56b107a6eb60645efdd019e61493b135acf80611e2ad7700095932c8cc8b",
+      "en_sha256": "91f71754850897224ae3905e4882da91322f85c57be14d745e3bbe0a5891741c"
+    },
+    "dataList[id=40].content": {
+      "pl": "Wysłuchał bibliotekarki, która do niego przybiegła, i spokojnie pokiwał głową.",
+      "kr_sha256": "a50c8220436be1c8acb4a18e70857a8f08c6fd2e6492c8646a791d9263ce67fb",
+      "en_sha256": "7b7063dafaa49d2e27563591e2ec4f89a69db6c3135634fe5edde0d90ced0020"
+    },
+    "dataList[id=41].content": {
+      "pl": "W przeciwieństwie do przestraszonej dziennikarki spokojnie przedstawił sytuację.",
+      "kr_sha256": "7beb0d2987047633458ae0d0fd2567e9533e76e1a47ef59a97692dcd27938a29",
+      "en_sha256": "c6ce9aaf0a037a5877c05d97b47c56bf9574d66c948b6a2eb3f3df63db0da34a"
+    },
+    "dataList[id=42].content": {
+      "pl": "Wygląda na to, że ktoś się włamał w poszukiwaniu relikwii.",
+      "kr_sha256": "8ee4e597464656485719d7ec5cf9b61c7c9c0f35dea10518bf7a1381043a9030",
+      "en_sha256": "75f9aa7bb588ea56d414c4f91c27be9eb26b5a86e38fa39eb406b89ff44e6f9d"
+    },
+    "dataList[id=43].content": {
+      "pl": "Relikwii…?",
+      "kr_sha256": "44967fa8b610e2e47a312f4e3ae404d0f01b35b34d3ab864d41beef4911a2268",
+      "en_sha256": "7447c54812c20ae700bbc09aaef7558b3b9b23f23ea6365990242615fde60009"
+    },
+    "dataList[id=44].content": {
+      "pl": "Fikserzy wysokiego stopnia mogą coś wiedzieć o relikwiach Stowarzyszenia Dieci, ale…",
+      "kr_sha256": "b46a74a3ea8ae8781511c844c3a933726c677545f3920fff5c47f7449c7a9b69",
+      "en_sha256": "87cba21ba1517bcb66a8c44d00832356a6159d67c80450823b58f03848249505"
+    },
+    "dataList[id=45].content": {
+      "pl": "dziennikarka słyszała o nich tylko z plotek, więc ma pytającą minę.",
+      "kr_sha256": "8cc8f7812bf47d0aaf974fcb379184bcc47487008b176043930cc916caa40db2",
+      "en_sha256": "dfc0dc13b86ace0388f0e568e36ce1b63f1b0d6616ae0012d77450641cabbc2a"
+    },
+    "dataList[id=46].content": {
+      "pl": "Widząc, że nie zamierza jej odpowiedzieć, zadała inne pytanie.",
+      "kr_sha256": "1f1cd43ca8cb83687d5021c42717a88d01d60780ea0aed66888f0cafec371b08",
+      "en_sha256": "af82c1bb06e8b7c0150799619625770e8d520586b17caa69e24ba498a8cb0959"
+    },
+    "dataList[id=47].content": {
+      "pl": "Kto mógł się włamać…? Napaść na Stowarzyszenie…",
+      "kr_sha256": "46e8ab6f516db08e8609780c65bc2c3e70d313f809d240cf30a10c5ecefe73d4",
+      "en_sha256": "18174fed949c1d43d7a66aa88925c0875eb32861e483e0355c58e89f6e1bdce5"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ostatnio przybyła jeszcze jedna organizacja, która ostrzy sobie zęby na relikwię. Zapewne to oni.",
+      "kr_sha256": "4535399a5d8d67696541abffb55e92f7f26676319158a96ea739e550f56409a9",
+      "en_sha256": "31768de1aa36779d23eb701b20bfdfcca6370c03156a72bd07b61c6679544eb1"
+    },
+    "dataList[id=49].content": {
+      "pl": "Wszyscy noszą charakterystyczne czerwone maski, więc na szczęście nietrudno będzie ich wypatrzyć.",
+      "kr_sha256": "9867fd17e535b495db6f2ec8ad4b3a28931086a5793114088e3ee94062c73198",
+      "en_sha256": "b036dd9c063d7c74ca8f3eb1c6470351083fcaaecbfb570f0aa78c040492c7a3"
+    },
+    "dataList[id=4].content": {
+      "pl": "Samo patrzenie czy słuchanie nie wystarczy… Hm! Trudne, ale chyba trochę rozumiem!",
+      "kr_sha256": "552d5af89a7602bc3bb3cb1bfab63133bb7383e045b7f9f02b72f8e65d9640c0",
+      "en_sha256": "58c3b2f633920445b3628d885cd76800499eba3389068b805b4b067ae81f9508"
+    },
+    "dataList[id=50].content": {
+      "pl": "Wstał z miejsca i owinął pięść stułą.",
+      "kr_sha256": "881c3e3af2df3518ae02318ab4c854a57d813ffbd5e47a6adaf03e6cc6e1aa51",
+      "en_sha256": "ceda0c24402747be4be1b7c595ffa8a58dba10860029a55c9613d7dfe770bce2"
+    },
+    "dataList[id=51].content": {
+      "pl": "Dziennikarka, która w osłupieniu się temu przyglądała, patrzy na niego z niepokojem.",
+      "kr_sha256": "c647cabdb5c6f7e9e56264b6a52dc03f890c6db59853e8778c608c28b0a3af74",
+      "en_sha256": "41c55ad029ba634252a68216b717dadeb085d7a2ee02e75f8be198b10c69fd6c"
+    },
+    "dataList[id=52].content": {
+      "pl": "Skoro ktoś poważył się na relikt Stowarzyszenia, to pewnie nie zwykłe zbiry z Zaułków.",
+      "kr_sha256": "8abd8278089d38c913aafe31eba846fc5b4afd43a10a7354aefd269614ef45ce",
+      "en_sha256": "1b32803f8312b3dd14ef304a1784c76f293663794122c0b84cdb39aa4b7f3d14"
+    },
+    "dataList[id=53].content": {
+      "pl": "P-proszę uważać.",
+      "kr_sha256": "06b68950f99cc7b5b785a2d82d4478277ffe6654773350ab4520c48af92c19ca",
+      "en_sha256": "2b9644aea38e0643562dc0338a74070446767bc3f4d3d51e67ddad784c0acf7a"
+    },
+    "dataList[id=54].content": {
+      "pl": "Nie ma powodu do obaw. Nie brakowało mi pilności w nauce.",
+      "kr_sha256": "81916a120e58ea01be76152cf49bd90b35d35c369c21b9371c5935f96daeb6ba",
+      "en_sha256": "9eaf51fae8a00094e1f9ecfeea7075b74bd9d42d3b278770756a6e3721663438"
+    },
+    "dataList[id=55].content": {
+      "pl": "Tymczasem zbir, który włamał się do Stowarzyszenia, przestępuje nerwowo z nogi na nogę z kluczem, który skądś ukradł.",
+      "kr_sha256": "b40c9702a904bdf22bbdd44e1a456339cdbadbbee0f63f8faf953de920521dce",
+      "en_sha256": "28f7e7c843ead23c6b3ddc5152d3f9f6379d73730198fd8e55b183314ca1719e"
+    },
+    "dataList[id=56].content": {
+      "pl": "Cholera, mówili, że to relikwia… a to nawet nie relikt!",
+      "kr_sha256": "21bd7212ad38ee88c5af390852a27edcf99a4e178cfef5fdac7119592d05c301",
+      "en_sha256": "7d9f2518e6e42a75a48934d68f6a784da22ab52c8f37a6cfed63e55774bbf106"
+    },
+    "dataList[id=57].content": {
+      "pl": "Nic dziwnego, bo prawdziwe relikwie mają tylko Święci Stowarzyszenia Dieci.",
+      "kr_sha256": "6aeeb2819b8257f135928bbca07baadc0484e4c03acaf8cb5776f9d1660f9c07",
+      "en_sha256": "e72251df9425d2d7d19285b2dd87298abda956681f4f388f04fb5e59dcc8fdc5"
+    },
+    "dataList[id=58].content": {
+      "pl": "Stuły i klucze, które trzymają pozostali bibliotekarze… to jedynie ich pośledniejsze odpowiedniki.",
+      "kr_sha256": "c10090f0f54c0c483e7cc9651d92469ecc6674a837faef3ffb7fcbee4aa37149",
+      "en_sha256": "90eed9b5186df8fe20385a43208564e69e6b6271a595510d95871ff0caf401c0"
+    },
+    "dataList[id=59].content": {
+      "pl": "Pomyliłeś błogosławieństwo relikwii z samą relikwią. Zawierzyłeś błędnym informacjom.",
+      "kr_sha256": "045fc8d96a583c684cde9f2906917d1e5ae2b104f432e2eb34deed2865e2e213",
+      "en_sha256": "51f9b30cfaa59946d8e726903cf83396190534de524f9cf811dd364c08b4629a"
+    },
+    "dataList[id=5].content": {
+      "pl": "To w takim razie celem nocnego samokształcenia jest… więcej rozumieć… yyy, to znaczy gromadzić więcej wiedzy?",
+      "kr_sha256": "2abfdbad840955a2d238b465eb696d82c39603a0a7953c0c132af12ac5b9cecc",
+      "en_sha256": "39859127828c68561a15da5db72379cd55b08d5785771ef222dc97018de0a2a3"
+    },
+    "dataList[id=60].content": {
+      "pl": "Skoro tak wyszło… to choćby i tym…",
+      "kr_sha256": "e9ed5178aa84fdd599daf002613b1dfda20bfb8533d975b84280dbc7baa1eed7",
+      "en_sha256": "1aed83249c437f4f9b472f1c668031b103f90f059970a5ae45bb8d70684d1d1c"
+    },
+    "dataList[id=61].content": {
+      "pl": "Zbir rzuca się na niego z kluczem, ale on nawet nie mrugnie.",
+      "kr_sha256": "cf3ce08f995b8dc07b00b9973dc7ed30aa899b30e77fda0717554f92e39ee3b8",
+      "en_sha256": "130083142f08071909ec44c5d51eb2af559f03a1e42ee283a8a26036e396a7bd"
+    },
+    "dataList[id=62].content": {
+      "pl": "Mozolnie zdobyta wiedza rozbłysła jasnym światłem i otuliła mu pięść…",
+      "kr_sha256": "4130515cda1c2d887928ee5ad324f41091450630ce8568903d5d12d3c2b0a710",
+      "en_sha256": "d8d046d8c38a17ec38f5710f415c870a83b2f898acfbc3048eefb68a30b9d977"
+    },
+    "dataList[id=63].content": {
+      "pl": "a zaraz potem rozległ się złowrogi trzask zapadającej się posadzki.",
+      "kr_sha256": "f032d59a22bab1c35ffd802540d014b248857ffb073375c3431e0d421e41eda0",
+      "en_sha256": "11dffbff1f5fea79150fa81b68fabd622e73eee63125de866a300cfc4f074557"
+    },
+    "dataList[id=64].content": {
+      "pl": "Gdy było już po wszystkim…",
+      "kr_sha256": "f959492f8edc04d713efeaeef2c6f82936d01be2eab79ada8b750144536c0175",
+      "en_sha256": "47aeb93337969510b75222c3a95ef31188454e3470ef832533cf0998b48fd782"
+    },
+    "dataList[id=65].content": {
+      "pl": "Dziennikarka, która wyszła dopiero na koniec, zrobiła wielkie oczy, pełne zdumienia.",
+      "kr_sha256": "b91098f71ddca0081a10754b07e9b00de1978d079173890cdacbeff4fdfce7ad",
+      "en_sha256": "d03259c7986d400b8a6fef8d6a2bea5ec57c2b4e136c7c8281cba27917704e1d"
+    },
     "dataList[id=66].content": {
       "pl": "…",
       "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
       "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=67].content": {
+      "pl": "Powalone zbiry, popękana posadzka i on bez jednego zadrapania. Pióro dziennikarki śmiga po kartce.",
+      "kr_sha256": "89930e86fcd4646a9e2fd44dfcb07de7c312a879431914d5ada7278da27295c5",
+      "en_sha256": "baf4e9afa0287cab441fa94d1ab145f7dec82c8735a75ae8d2cb9c0eaaa2adbd"
+    },
+    "dataList[id=68].content": {
+      "pl": "Wcześniej co prawda słyszała od tej, która tak lubi jeść, że Stowarzyszenie Dieci to nie tylko miejsce, gdzie gromadzi się wiedzę…",
+      "kr_sha256": "15d82c45b9a468396e94b84b91c5b67eaee9fb1bdee92d2187bb0a7436bd4087",
+      "en_sha256": "7c2420e5eef6c43d83217290579be475882a77468734d6d53bdefeb6f869cd43"
+    },
+    "dataList[id=69].content": {
+      "pl": "Ale słyszeć a zobaczyć na własne oczy to najwyraźniej co innego.",
+      "kr_sha256": "cd45fa0396f16e6ff00b201b8e451a269d3bf66ffba173dd31294429404b94f8",
+      "en_sha256": "00a642d124822adc8e4a61e902d1ecbc240cbac59fb1d32ae40d140f67f83312"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dziennikarka skrupulatnie notowała jego słowa, a przy tym zadawała pytania jak żądna wiedzy uczennica.",
+      "kr_sha256": "1dd67fdd5b9e09d43f4d30faa24de8e104b16916986241ef976f498e1863307b",
+      "en_sha256": "7b249a1a9e3eba1512e5d29d174ff4a2d8f467f8c631b69385f4f95953e69a0f"
+    },
+    "dataList[id=70].content": {
+      "pl": "I to samo… dotyczyło zbirów, którzy napadli na Stowarzyszenie.",
+      "kr_sha256": "f5b67f598e245bd7f2da7cb1c4cc8b06fd19b6ff2b31656cf5ee7e64026cf07a",
+      "en_sha256": "7ecb514c27e289d1cf34f8f07047cd48c87f6a2c66cc9874f85df273d810c96c"
+    },
+    "dataList[id=71].content": {
+      "pl": "Dziennikarka myślała, że skoro polują na relikt Stowarzyszenia, muszą mieć coś w zanadrzu, ale…",
+      "kr_sha256": "2bfaf5d87a1fb16dcc02622f288dcfa4d39c8e0ca4e864bf3d26b791a6439607",
+      "en_sha256": "0bbfe1c9a53527103afa484797bd5c09186cdc353f8e592f389ceca9a936d7fa"
+    },
+    "dataList[id=72].content": {
+      "pl": "Zbiry po prostu nie wiedziały,",
+      "kr_sha256": "51bd46e7fd825cf6a2eb96e98adc6e8b9e05c7e3e736ee0404e51c441bf9f7d9",
+      "en_sha256": "1c2741283fbb77304ee3e3adbb40b8bf55b1629a1ea2cca230eb25f4b3e0e268"
+    },
+    "dataList[id=73].content": {
+      "pl": "że Stowarzyszenie Dieci i on to nie mole książkowe, które tylko gromadzą wiedzę…",
+      "kr_sha256": "e43e6cf38841e288d9cf0ba95fff06d837a318aa17e99260a55a286f295f5a8e",
+      "en_sha256": "901ab4d7fa4cef9bd02523f20cc722ae502d8abed2a4ce94a8bfe0f5ce19ae44"
+    },
+    "dataList[id=74].content": {
+      "pl": "Skoro stanąłeś naprzeciw mnie, raz jeszcze wbiłem ci tą pięścią wiedzę do głowy.",
+      "kr_sha256": "cb68661f185bf3fe57c9e00158b7e1ced0a9107b9d47930fb67aaf42d9317815",
+      "en_sha256": "555147c8b1dc402505324245f90b3bb0d0a6b1dde623274e9385de55fcad754c"
+    },
+    "dataList[id=75].content": {
+      "pl": "…lecz silna pięść, wykuta w nieustannych poszukiwaniach i doświadczeniu.",
+      "kr_sha256": "31209c6b148809d359f4587d83213bcfc906d509f7027814bd9598e368e494fa",
+      "en_sha256": "e0014cd917eb96af034732ccf8ceebf2994390bd0d2f1d2c7efd0bef1fe8f166"
+    },
+    "dataList[id=7].content": {
+      "pl": "Na każde pytanie dostawała odpowiedź szczegółowszą, niż się spodziewała, więc najwyraźniej wpadła w zapał.",
+      "kr_sha256": "7abca2115f1e2f2bfc71acfc4b92021355be87a2d53f5c90413bc89b173116c8",
+      "en_sha256": "70e0d92131e84e8f21e10ac9c9c29863881de0d7dd7e210be785d662065ddc8e"
+    },
+    "dataList[id=8].content": {
+      "pl": "Bo kiedy przeprowadzała wywiady z innymi, rzadko trafiały się równie treściwe odpowiedzi…",
+      "kr_sha256": "74e8921894330c76d81b9335b8f9a5b9a258378e395eefbcc0ee4c9aa6b3f93a",
+      "en_sha256": "a9f7307965026b8b5fbc4bf03418f12fce104eeb1de01a122637d5e305ea2562"
+    },
+    "dataList[id=9].content": {
+      "pl": "Może nawet w duchu ocierała łzy wzruszenia.",
+      "kr_sha256": "53e52d9c3fd39542fe60e477ec0c0cfc53163fe56368a46f6c51f9351ac64b24",
+      "en_sha256": "38560d71ac462c4c05a26fcd0bffd930feb757bd8425ca11754ed72a8ac69442"
     }
   }
 }

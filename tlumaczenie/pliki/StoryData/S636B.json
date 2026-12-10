@@ -1,0 +1,574 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Chyba powinniście na to spojrzeć…",
+      "kr_sha256": "4a3f430d75f9dfe86cb6fe889636e91434b92fb2f4ecdbc81d5761bf7c1708c8",
+      "en_sha256": "bb489985274e65bc39d8aee9421f7aa9cacd8b6f5d8f57be6075e8301e700142"
+    },
+    "dataList[id=100].content": {
+      "pl": "“Czemu nie widać Heathcliffa? Chciałabym wiedzieć, gdzie się podział.”",
+      "kr_sha256": "6a35bcb33fc1c2636ef9122237af4acbe1f0d1602e5c04eda07fa630caad4e1e",
+      "en_sha256": "7e79890026bf778b027207304be518629918511e4d9ac90714b8a86678d42d14"
+    },
+    "dataList[id=101].content": {
+      "pl": "Ty oczywiście specjalnie chowałeś się tam, gdzie cię nie było widać, bo nie mogłeś na nas patrzeć…",
+      "kr_sha256": "6c48093507539ee17d1f8b48cfc9831f91f635fc3a421e520e9b23d665e80d2d",
+      "en_sha256": "4f5c5a8e517046b129da270c01f7ce0b9edbf76aaa2fdd3a898161ad2585164c"
+    },
+    "dataList[id=102].content": {
+      "pl": "I choć nie dbam, czy uwierzysz, czy nie: to nie ja paliłem twoje listy.",
+      "kr_sha256": "351dcc7f102ee4343de95c980e136618588fdf1d087d4996c9fed06ebf8c3e3b",
+      "en_sha256": "fd86330f5cbd3bacedd46cc984542e1eca40d27d56cab68e56637da507c39036"
+    },
+    "dataList[id=103].content": {
+      "pl": "Przeciwnie, gdyby trafiły w moje ręce, od razu bym je jej oddał. Catherine przecież wyczekiwała wieści tylko od ciebie.",
+      "kr_sha256": "c9f54a0e635b31b0b545e0fa5fdefd8911b5eea33d753131605aac074e6e944f",
+      "en_sha256": "bb3f449c91dba2b86b4adbaef36a32ccd6e13a3bb9220b1ce4bfbdda4a83887f"
+    },
+    "dataList[id=104].content": {
+      "pl": "Kiedy odszedłeś, Catherine zamknęła się w pokoju… nie jadła, zaniedbywała się…",
+      "kr_sha256": "fe5ff9d976e4ea1b7d925ec26a18c36ad53b140941703cd69bd39b8d1aa98f98",
+      "en_sha256": "6494b7d8c7ff12a926f95179ac9fe627e10391f7bec035b7889d5f2ab090850f"
+    },
+    "dataList[id=105].content": {
+      "pl": "Tylko wpatrywała się w lustro… aż pewnego dnia jak gdyby nigdy nic otworzyła drzwi i powiedziała, żebyśmy się pobrali.",
+      "kr_sha256": "e8b5da831eead79f0d2ff9d88afc2bf10a9352c3aaada8228ace8ff8315afd2e",
+      "en_sha256": "ac572e6a87b4074afb4ea0116108bd63fb92d7072b90e1df3e6a15bb700cddb7"
+    },
+    "dataList[id=106].content": {
+      "pl": "Lustro…",
+      "kr_sha256": "0be4a5ced436cede50b1d0c12ece978cc73c4430567ee3dc9fc6642673a61e1d",
+      "en_sha256": "1b9b0c1398f1ed494cedc23c2ee042fa38a0f9653459af88694adb8dc88406b0"
+    },
+    "dataList[id=107].content": {
+      "pl": "W pamiętniku też o tym pisała. Że zobaczyła siebie w lustrze.",
+      "kr_sha256": "956ebd5d94b331213304b12f92f7b5272aae965250489ef00aa70fc62f32d4c7",
+      "en_sha256": "96a08393f6caa032b2dbbf20462dcb83eb4099ae0a903abf36d135aee7f8c445"
+    },
+    "dataList[id=108].content": {
+      "pl": "A przecież w rezydencji, w której mieszkaliśmy, nie trzymaliśmy luster.",
+      "kr_sha256": "034064cac737d3316a5f76b035d29c9e52118b7faed588d01e418090b131311b",
+      "en_sha256": "97919922262020b4ec6c73789b485620cf25fe993ca2e9155f9731d5905e1d04"
+    },
+    "dataList[id=109].content": {
+      "pl": "Mówiła, że ktoś jej je podarował.",
+      "kr_sha256": "afe13d64d5c410f9aeed8fe85e364cc1ad4344be9dc3ea4d993babc161b0f194",
+      "en_sha256": "44d5b635b6847ffbea0af0de68b1d703567fedf31de0b36635ae91d221915ed8"
+    },
+    "dataList[id=10].content": {
+      "pl": "<…Ta technologia, której używają… to chyba naprawdę ta sama technologia Tożsamości, co nasza.>",
+      "kr_sha256": "2a5e512fdbeeb8babf561a7edee6ff78394a0c8bbb315bef144ad3b64eb369a5",
+      "en_sha256": "fd4e2efe5ed21fa8002d46ae174146d420c3b11ee4d1f5168ea5b1dc91d5461d"
+    },
+    "dataList[id=110].content": {
+      "pl": "…Ktoś?",
+      "kr_sha256": "f5901e0139f513c1c0589c16af0b67f9d947bd391d6127607e201d0dedc66e67",
+      "en_sha256": "b72d42812da5bc778296ad49bca452ee0cd65afbafd83b6047e2b8ebef72f32f"
+    },
+    "dataList[id=111].content": {
+      "pl": "Co takiego Catherine zobaczyła w tym lustrze, że otworzyła drzwi i zaproponowała mi małżeństwo…",
+      "kr_sha256": "6de986c540b6d5ff8af8b1711257572767c6045d84b8881cd8e5658df16f603c",
+      "en_sha256": "bf1eaa3d98aec766f64b1a8012449e00422c7a2c6a222a01cb272255cac3dce0"
+    },
+    "dataList[id=112].content": {
+      "pl": "…może sam zapytasz pamiętnik?",
+      "kr_sha256": "00b18020634479c782ead934076abf4b8fac968da2618eeb192ed2330aa0cf43",
+      "en_sha256": "4653e41b6b92fa8d5fea1962b8f6a82907f07daf62269725611bd0b9fa75f284"
+    },
+    "dataList[id=113].content": {
+      "pl": "Ten wytarty pamiętnik, który mnie nie raczy ani słowem…",
+      "kr_sha256": "9dd1de643741e1554d60e1a44fed544e1b082815487074e71fd5d1e75deeb845",
+      "en_sha256": "b987f7826560db781685e7e40d6a7c1cdf264342cd16bf42f82d7045102b9550"
+    },
+    "dataList[id=11].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=12].content": {
+      "pl": "Do tej pory uderzyły w sumie cztery pioruny.",
+      "kr_sha256": "980a528160f9c6bd253dcea555179a1ef5243129e37024d50b4086e7e20c7ecf",
+      "en_sha256": "a3b6e735b64bd2a9446a146ef8b890530d676d07fd8f24c66366ff6d53774108"
+    },
+    "dataList[id=13].content": {
+      "pl": "Pierwszy przerwał ciszę Meursault.",
+      "kr_sha256": "71d0521a5069b87c4dfbda96dd6cb636c6a26064c413cde3bac04f5b8b9db06d",
+      "en_sha256": "187052a50204141c55100779a80ab99b50b210a69953f4b0bea1cbc7dd6e53a3"
+    },
+    "dataList[id=14].content": {
+      "pl": "Gdyby oceniać, jakie działanie jest najrozsądniejsze z punktu widzenia firmy…",
+      "kr_sha256": "62305085af615a08fdaa8464e2e2c1823c06fc52fb0a9ff7f134c2c22c6d4104",
+      "en_sha256": "93efed25fd8e22d632c81d9a0fe70827f6094b370bfd333df281382ad276fbf2"
+    },
+    "dataList[id=15].content": {
+      "pl": "…rację miałby Linton, który kazał nam jedynie zabrać Złotą Gałąź.",
+      "kr_sha256": "24dfd0f1989527673663a6bb0e9984103b8d22bcd95228ecfdffee9f72622051",
+      "en_sha256": "6efb91b0ae7fe935cf0d9690a0491eda846e6fccaa1af8785368c9c20d43af6f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ach… czyli jak tchórze schować się w stodole i czekać, aż uderzy piorun?",
+      "kr_sha256": "ac2b10261f7257a2a0f1c680a1894c66127f0633a48296fc318f02b385f03f29",
+      "en_sha256": "270e8cd404dc4f54ee70e418e8268742cadf6587eccad60cdba1117b1c6f1209"
+    },
+    "dataList[id=17].content": {
+      "pl": "No, wielkie dzięki, bardzo mi pomogłeś. Trzeba było tak od początku. Skąd taki jak ja wziął w ogóle śmiałość, żeby…",
+      "kr_sha256": "1a798ef45e6cb2b09af833e85c4a61c6bceaa7528323f8a44d54ea17ea1dd32a",
+      "en_sha256": "bddf44b4a34c689102b27ed4a62d3de4b003d0723fb82c250d06b013046ab480"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nie. Jeszcze nie skończyłem, Heathcliff. Zaczynam odczuwać potrzebę ćwiczenia szybszego mówienia.",
+      "kr_sha256": "f2604166de1639a768f90e6341194f5aa78d5538c035beb20e022d07267baeb6",
+      "en_sha256": "6fc546da09b50caa309621c33781317009478d4350553230653a689d2eaec19b"
+    },
+    "dataList[id=19].content": {
+      "pl": "Samo poruszanie się po tej rezydencji nieustannie zwiększa ryzyko, a przede wszystkim coraz bardziej wątpliwe staje się bezpieczeństwo Heathcliffa.",
+      "kr_sha256": "05f52d73d9d8464087154563aff1378647e519149720cb2e0d3a58eb0406c53f",
+      "en_sha256": "f8084d13f793706f611eab503b40d08f6abf82ac2e120e1c08ac649e02ed0372"
+    },
+    "dataList[id=1].content": {
+      "pl": "Popatrzcie na ciało Szefa Dead Rabbits, którego przed chwilą pokonaliśmy.",
+      "kr_sha256": "9446a8f35eb91bf217311078205de83f53ff6cf41b574caa0e1ba0c16253f730",
+      "en_sha256": "890275748cb26d47e4e17b66684d7c0a2f6d34310fa81fb74fd5beb7f60a16af"
+    },
+    "dataList[id=20].content": {
+      "pl": "Dlatego ostatecznie…",
+      "kr_sha256": "c62bff215c72e8ebc2279d9ec0add7b06766beb9939ad58ccafac3cc4094a142",
+      "en_sha256": "2c4f2d608ff3bbaba0bba90aa317ef35d6434c9f4d5f7e8c25cfd6f06f64e186"
+    },
+    "dataList[id=21].content": {
+      "pl": "Meursault na chwilę zamilkł.",
+      "kr_sha256": "b4e70cd9f57d0f620e068b3f2f82a9057dffe362520e347c766b135766d0f479",
+      "en_sha256": "afd27163464d863010bd7f2dc2fc91352a97305c3d471cbee4e7e305860542da"
+    },
+    "dataList[id=22].content": {
+      "pl": "…uznałem, że należy powstrzymać uderzenia piorunów.",
+      "kr_sha256": "be0de5da6b01234422d8eb525d96f91b729063028e7e0ca2a3ff66078baf2cb9",
+      "en_sha256": "f49d8a97c14a4d2ed8ae5883cccab83e68f41c2d99059708810ff822b7051042"
+    },
+    "dataList[id=23].content": {
+      "pl": "Nawet jeśli w efekcie nie zdobędziemy Złotej Gałęzi.",
+      "kr_sha256": "091698bc31a5c724ab250b040974dc4a42323cf46ecdee9319d1d0d6e169a60c",
+      "en_sha256": "9f7dc349e06f281d8e2d0b45d4338ffb75264674d5b3c11bf4150301ba0357c5"
+    },
+    "dataList[id=24].content": {
+      "pl": "Meursault, który zdawał się wyłączać uczucia i mówić wyłącznie o faktach, wydał tak nieoczekiwany werdykt, że wszyscy się zamyślili.",
+      "kr_sha256": "baf083d41e0e80607a13f71bb87e7fb41fdb7b6a9b0fb5ef9b8bb86912010025",
+      "en_sha256": "fdeabed676f7649ea527ad017fc83d05f69fee180d38c13485bfeaca9bc36d2f"
+    },
+    "dataList[id=25].content": {
+      "pl": "Rzeczywiście…",
+      "kr_sha256": "77e4bba9850821c994f13a41562b3f9fe44bf7e41bd842e93e2ad76e0db4b257",
+      "en_sha256": "860135c7e3a1292edbf3f296c4a7a90a17d082b1670a938600ccb95d59fea5e3"
+    },
+    "dataList[id=26].content": {
+      "pl": "Pioruny nie wyglądały na zwykłe zjawisko naturalne. Były bardziej dramatyczne… Piorun i zanik prądu przychodziły zawsze wtedy, gdy wydarzyło się coś konkretnego.",
+      "kr_sha256": "26008cc8ceae96e00b2159b2d3ad52371e9b024fddbd272005ee44b9a3f624a4",
+      "en_sha256": "f09b918b603208191edf2554d598e9ccbdb9aaf475bda3308a31ea58b9d5dd3b"
+    },
+    "dataList[id=27].content": {
+      "pl": "Do tej pory… odkąd przyjechaliśmy do tej rezydencji…",
+      "kr_sha256": "194d1011f6174227e2fe3e5ed32ce68454c685e96d2e26ab82d52b1a0714d4c8",
+      "en_sha256": "901851266eb93417aeaf4d8cf88706706998a0e34ece4e55bffa95071c7eba80"
+    },
+    "dataList[id=28].content": {
+      "pl": "…kiedy biły pioruny?",
+      "kr_sha256": "18bcd2b8ffe12184b6362dae44b82b83c330266d3b9bc0488d0bf5ba665e8f2c",
+      "en_sha256": "680309e67261bb580c2ca36fd8d7bae4d1f16faa230b1adb8a2a7d6bbb17476d"
+    },
+    "dataList[id=29].content": {
+      "pl": "Pierwszy piorun… to było wtedy.",
+      "kr_sha256": "a5d6186cc01066f5de0cf96c1a19c006d0cd390dd3607a9bba4cf3acde5107ce",
+      "en_sha256": "11aa709281ca92c1902170a1f2db38cef959ebec852305b1da50ec1c63218652"
+    },
+    "dataList[id=2].content": {
+      "pl": "To nie… Heathcliff z innego świata zginął. To… ciało kogoś, kogo nigdy nie widzieliśmy.",
+      "kr_sha256": "10417eb01b05c78bbc48978bf60e2c141795341c5cfa9fc668a0fb5bb25e89c6",
+      "en_sha256": "cf4383811fc69efe82b09b26e9c7e5ed8601eb10f8afb7e2fc82a164e5643c6c"
+    },
+    "dataList[id=30].content": {
+      "pl": "Kiedy tamci odczytywali testament Catherine…",
+      "kr_sha256": "7a891460f823c0732e55ff7b9177358530f67a755ad201dee4cbb495a5cdc762",
+      "en_sha256": "a176f4334e09902c7ddf7a92b7da12e07a9b26e85b238262bd21fb1ded6cce2f"
+    },
+    "dataList[id=31].content": {
+      "pl": "Nie, dokładniej to było…",
+      "kr_sha256": "ef2bbf923c2d51acb1a2bbfe93f6ea4f88839532628f20a2de176c7611adc0d5",
+      "en_sha256": "101509f4a742c4e84b974464d3a7499b309bd3bee06b04d294cfab4af1354800"
+    },
+    "dataList[id=32].content": {
+      "pl": "…kiedy Heath wykrzyczał imię Catherine.",
+      "kr_sha256": "461c014d09cf1984a99d39df4b448151cfbcef5bc2cca90fe150a444dc39f2c7",
+      "en_sha256": "c5ec88b5ed2958b0bcfc8737bb030eec9009586d8cce7dad394946ff9afaca2a"
+    },
+    "dataList[id=33].content": {
+      "pl": "Drugi piorun…",
+      "kr_sha256": "9961dea5cc95b2bab62d082a5a55f6d14bef1d6904b4e4def2e842ee813c766d",
+      "en_sha256": "e9b6c9790d6c92df751081d08c11d990bf3f8385505f8e45e900cbae3f33396d"
+    },
+    "dataList[id=34].content": {
+      "pl": "…uderzył, kiedy pan Linton rzucił panu Heathcliffowi coś bardzo raniącego.",
+      "kr_sha256": "31b0eb398561c1a5a7282f43631b9e32d4df0d5fea7a9f1b51b88e07f11eedfd",
+      "en_sha256": "407cc397c690514f07b67cf0012c52145a4d2de310e81349b9d9146d42ae8e3a"
+    },
+    "dataList[id=35].content": {
+      "pl": "Trzeci, gdy Hindley wyzionął ducha. A potem…",
+      "kr_sha256": "b5d9178e8fb2b6c419a6456cef3af9538f412d7fa59d2b8d24a20d44e92d8886",
+      "en_sha256": "1619418a5e9c224ff37f79f5effc190b4c5859e0a5015685f77d8a8d5b2fd990"
+    },
+    "dataList[id=36].content": {
+      "pl": "Wszystko zostało całkowicie… zniszczone.",
+      "kr_sha256": "f7fd1c0d488879eb885cfe3585c8fecca900d59c7d5346325d0eb23ed71eac07",
+      "en_sha256": "923b55251b83de6ac1b187196e2538a64867bd46ca8d79d33d0b70c9fada18ee"
+    },
+    "dataList[id=37].content": {
+      "pl": "Wtedy rozległ się słaby głos Lintona.",
+      "kr_sha256": "b2cb8345c4df1022379caf5593ffaab17b58dcf5c4e8b3e904e98946432bb6d0",
+      "en_sha256": "0dbad02e5f1800268beec5606312a70fc6a6c007134d831e7ed8c1c65d2e2248"
+    },
+    "dataList[id=38].content": {
+      "pl": "Linton wodził pustym wzrokiem po zdemolowanym laboratorium, po trupach i skorupach Peccatula.",
+      "kr_sha256": "95c0882a6f69087d672cc3fbecbe3df0a10b5efa71628b81d39fd8279bcea8dc",
+      "en_sha256": "61773958d524698c1e0b1ee092ca996ef5ad9622ec5001cc7486323ae1826a45"
+    },
+    "dataList[id=39].content": {
+      "pl": "Jego i tak blada twarz pobladła jeszcze bardziej, ale stał wyprostowany.",
+      "kr_sha256": "46d0fee397fa4e3879b5aa7d7449029fcc36d965c3d4a5cce3e0701e75f523e8",
+      "en_sha256": "39df8ff3483dce9e6d66fffd2f7874f377f175efde077d407f1a1f61d93b3b6b"
+    },
+    "dataList[id=3].content": {
+      "pl": "Mój Boże… to przecież…",
+      "kr_sha256": "681515378dfab38b5a722674bf88a294e06480be38f1a70264465ba3b2abc716",
+      "en_sha256": "a30b090046ef31c23b66f7c649bc023a8aaefea42eddaf9e5724d9ae41f7f584"
+    },
+    "dataList[id=40].content": {
+      "pl": "Jego spojrzenie przesunęło się po laboratorium, zatrzymało na makabrycznie okaleczonym ciele siostry… i wreszcie spoczęło na Catherine leżącej w trumnie.",
+      "kr_sha256": "ae2faadd4a29d4043ec4834d1628a5f5581a02e0756b9d7f9c44e141e6cd0655",
+      "en_sha256": "9e0d05407b50910d02ffcc02c39e37e05f2fa7e80829a0bd24cfffc2d64e49c5"
+    },
+    "dataList[id=41].content": {
+      "pl": "Moja siostra… Isabella.",
+      "kr_sha256": "419fc2c1e9f351597dd60c250512f2d77c3b8b2028963f003093ef483f96313b",
+      "en_sha256": "039f55606d0fdf58a02b808109ddbd67104be78067c31d69556215835364a14c"
+    },
+    "dataList[id=42].content": {
+      "pl": "Zdaje się, że ledwie co odeszłaś z domu bez słowa, a tu takie spotkanie…",
+      "kr_sha256": "ab3c1108336aa818bbd540776bf1ee376829304153c6ec568bb6ced763783c7a",
+      "en_sha256": "fad0f10295a22fd05d1f45509b801648c3aad9e16f7c2ecec15db36d87f47785"
+    },
+    "dataList[id=43].content": {
+      "pl": "Nie mieliście ze sobą żadnego kontaktu?",
+      "kr_sha256": "351366d6062594037b4bc4580fb190947d023ba75364c716238e954f795a5c15",
+      "en_sha256": "4f9b2d2021cc239dbc3abc3da24c6447cc164e8cf7191c13b8c8c3bcb01584ca"
+    },
+    "dataList[id=44].content": {
+      "pl": "Przysyłała mi czasem niemądre listy. Że spotkała swoje przeznaczenie… że znalazła prawdziwą miłość… ale nie może mi go przedstawić, bo na pewno bym się sprzeciwił…",
+      "kr_sha256": "ee20cbf6f3ad7f346035294c1c53cdd2d1e00b83ca5426d9fd4868cc42b37675",
+      "en_sha256": "c9c76fb08a29135125e606ec038ca8fb5a2b7fefe377c2c35ce7679a11ef6284"
+    },
+    "dataList[id=45].content": {
+      "pl": "Ty…",
+      "kr_sha256": "21de7a50ff3ecdc378bf92b1205747e0cdea35ff7a64139bc3010ad9bde35e13",
+      "en_sha256": "14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ty w ogóle wiesz, coś ty narobił…",
+      "kr_sha256": "d5f27432f3bca0350911dab715376c60126b4b38114d06a353c8a39675331e79",
+      "en_sha256": "3fad5e48b50a07fefa44589f4bf763a1e444cbcbf20e42fbe0d2de763a1b0fc4"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ja tylko postępuję zgodnie z ustalonym planem.",
+      "kr_sha256": "b72c6e129eb2545b98fe08c9378de75a5e1f897b545f8f81ac54b9b807170204",
+      "en_sha256": "1920a77950d26a22433dc54c1d146b67e7990241950d3117cce1f14b8ea2d3a8"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Uderzyły już cztery pioruny.",
+      "kr_sha256": "992936d50222c60fcdd7252c1a7de728a398abd0df73d8560a7631ff4d095218",
+      "en_sha256": "86a985270442a7d09b27b1be8f695f278d5e45aa8817bf043a8b6c22b8fd10a9"
+    },
+    "dataList[id=49].content": {
+      "pl": "No, wiemy. Liczyć też umiemy…",
+      "kr_sha256": "b2c014e5bdd0c5302c09a624b1c98fa34073a2693b2cc346280504c6a75346fb",
+      "en_sha256": "464fdfe93a55d1d4480e8bbe06b455c0f1b296dfb26cd4a347833b141389fb0e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Znam tę twarz.",
+      "kr_sha256": "3513e90ededca8cdaee061f9e6a06db980ec485c45664a1eff6a4d045b2673c1",
+      "en_sha256": "13d913c719a839de583d6fbb668b8969e470f1d1b9c6238e8c797492eb4d63ae"
+    },
+    "dataList[id=50].content": {
+      "pl": "Kierowniku… sądząc po tonie…",
+      "kr_sha256": "2cb74037006ae9d2243bef866388df3e8e4b5ad73c4ad64cfd77da3eef59fd5c",
+      "en_sha256": "edb06cb36d48934bf7ec73200d2265c4030373881b1cf2bfcb9a77a02aa5b27f"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Linton, ten człowiek, chyba wie, kiedy uderzają pioruny.",
+      "kr_sha256": "8362d8e837b81c9d90fc25dcfcc585630bc0c556a3b2130e576f34f00b3a972e",
+      "en_sha256": "b84b24960af698c0873477e0477305912c2e1fd1efbd4bdc80af8b7e5ad3b1b8"
+    },
+    "dataList[id=52].content": {
+      "pl": "Outis powiedziała to, nawet nie próbując ściszyć głosu.",
+      "kr_sha256": "279c5077f9a568e19987c759d6e18f56572f1debe50aa2e60ad2c0894971fe0b",
+      "en_sha256": "632c46f3abfd7cbe84ca228db769905168a277aee412d1ca5521b4238c8ca3dd"
+    },
+    "dataList[id=53].content": {
+      "pl": "Pioruny…",
+      "kr_sha256": "e18069c83dc591080a8c6169334c5fb0b94fc82e56c26be476aaf4305410e8b7",
+      "en_sha256": "73a96302c8490cfffae2d39ce73621490aa44b23a095157aac462259bd67ac50"
+    },
+    "dataList[id=54].content": {
+      "pl": "Piorun to błogosławieństwo…",
+      "kr_sha256": "365e7f8b3b97650dbcfa410d7e251c2d2e1a9495b27fa7515a165f88b8f904d3",
+      "en_sha256": "847e8bd75674e176692b07fdd11e9b766067c800d5a3b3542902614f3e0dd087"
+    },
+    "dataList[id=55].content": {
+      "pl": "Znaczy bowiem, że jest się w jej sercu.",
+      "kr_sha256": "a8e100f22a9597fb8fd52dfcb14b16a8cfff111828d50f1aba8e037e5fed16a5",
+      "en_sha256": "75db49ee81bab7bc627a36f5c5dec0f9cbd6de99eade13d2594ce7842b9302e2"
+    },
+    "dataList[id=56].content": {
+      "pl": "Linton spojrzał prosto na Heathcliffa i dopiero wtedy wyraźnie zobaczyłem jego twarz.",
+      "kr_sha256": "4f5cfb1dd283dd62f2ec030b50b6723c9e2a25e190b8661632bcbc4404812b36",
+      "en_sha256": "62048c7cbed570c73b9075ee89dbe1aa0590fba6782b9fa16a227232f0b071b7"
+    },
+    "dataList[id=57].content": {
+      "pl": "Malował się na niej głęboki, bezbrzeżny smutek, z którego nie umiał się wydobyć…",
+      "kr_sha256": "ff050d1c0e2759eb13fcaf679ade913ab3dec89746679495d5176950ea311c22",
+      "en_sha256": "5c4cfe26d94f3436b70d9bf0f428b27e785a225431fa2bb112b040f5e2ef835c"
+    },
+    "dataList[id=58].content": {
+      "pl": "Był podejrzany jak nikt inny i miał bardzo wiele do wyjaśnienia… ale patrząc na tę twarz…",
+      "kr_sha256": "9ff7d48cf0b6f279b8f633642c986e99d5c288dee86fb4b977e97ef259ef2bd6",
+      "en_sha256": "103b859db6881d58e350a793326a00e1291b94b554a489681a17d1c90f3de73f"
+    },
+    "dataList[id=59].content": {
+      "pl": "…dopiero teraz naprawdę do mnie dotarło, że on też stracił ukochaną osobę.",
+      "kr_sha256": "26d8b76a7ba984bb439be3c5164c8a2618dfc2dd60abf5985e9ef4535f276d4b",
+      "en_sha256": "e4f6103d8cc005d072ce3add49e9c07efe362bbf335f2314ed01e3706b02e2b0"
+    },
+    "dataList[id=5].content": {
+      "pl": "Panienka Isabella… jak to w ogóle…",
+      "kr_sha256": "f84343330243d6fa104a6846db98069d229d1d4c99fd553e5f2558159347b6d7",
+      "en_sha256": "abdba5bb3d446c3363eb6a424aaa28504270d92f607f214165e36bc40d2f17da"
+    },
+    "dataList[id=60].content": {
+      "pl": "Okłamałem cię, Heathcliffie.",
+      "kr_sha256": "4dc9ff1c03ce19dcf1e1eb61ae33ebf64cd2b7c1d9e3a913c501daddbd2bf1ce",
+      "en_sha256": "8584f023c7102b2a667d6aee925cf12a7bca3033b3343bde74ea105e617aba8b"
+    },
+    "dataList[id=61].content": {
+      "pl": "Nasze małżeństwo… nie było szczęśliwe.",
+      "kr_sha256": "bfcfcf87473b7a60e79cb8701ac58e12eaa7b725a7f53bc52286f0bb565476ab",
+      "en_sha256": "4066c348e5e651904be89dada68e0348b6aa5c2722857f310a81ab77974ef750"
+    },
+    "dataList[id=62].content": {
+      "pl": "A jednak… chyba całe życie niestrudzenie starałem się znaleźć miejsce w jej sercu.",
+      "kr_sha256": "15fc97a49d6333a261a5b7aa2b9f6acb539436d82117dd8a217a2c78cac5d2ce",
+      "en_sha256": "8ca322de5b535e8b1ac8756890d5d231486fa714d90bc968dcf757227a63e3ba"
+    },
+    "dataList[id=63].content": {
+      "pl": "Pukałem i pukałem do drzwi tego pokoju, żeby mnie wpuściła.",
+      "kr_sha256": "d3e89547d11409c7496278548ba3715b08a566d041135bd19012963f678cbc34",
+      "en_sha256": "15a74bd49bd9b07c845e3475184344e2fa44515871adfa663692590f67d28302"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ale odpowiedzią wciąż było milczenie. Dawniej. I teraz.",
+      "kr_sha256": "e8a14280873a963d98c0f7e48a01d71467dbaae89fec653668a6f878aeaafe71",
+      "en_sha256": "030162b8a97be6e07cefcf1809717964fb3ad3ad0e35eeb2b451cac22dff9503"
+    },
+    "dataList[id=65].content": {
+      "pl": "Lintonie.",
+      "kr_sha256": "40f23b19c90fea6b485d790e546dd90828ad578a6d068816051e5f3237352971",
+      "en_sha256": "d7c0fced874513042b32ca1f0005c64f1ded1e1e1ece9614de1358d0de2c28b0"
+    },
+    "dataList[id=66].content": {
+      "pl": "To nie może być odpowiedzią… na to straszliwe laboratorium.",
+      "kr_sha256": "b5516e8839ddbadf27c5cb6a92f0c8480c8d5d6207b6ca6a7c8816d72bd0fce0",
+      "en_sha256": "f6f877d81f4dbe49d1f3c4a5f9c96b662b0e64f375d59bfc0df721bbfac680c0"
+    },
+    "dataList[id=67].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=68].content": {
+      "pl": "Zastanawiałem się, jak tak wielu ludzi mogło zostać porwanych, tak żeby nikt się nie zorientował.",
+      "kr_sha256": "abee9635827f673034c6bfd3d16088f66e6871f75ba1a234492e793371cbb827",
+      "en_sha256": "3173a250270d280516cae4f9871e620004cac110a7420b5e77fdc5ac05355eb9"
+    },
+    "dataList[id=69].content": {
+      "pl": "Trudno uznać, że to po prostu sprawka kilku gangów, bo nigdzie nie było śladów oporu,",
+      "kr_sha256": "35036271c35f963a95c89ec17f85c06c646062bd79a9e6ee86df5e7857a7a133",
+      "en_sha256": "ee9d88fe2e88f40d4faf8cb616e4a7cc3704cbfac33d4ee0fea54b22022d6884"
+    },
+    "dataList[id=6].content": {
+      "pl": "<Isabella?>",
+      "kr_sha256": "1e684e3c0786ef6b7547dca8eb24842eb3b9635526b7867327f27b38d35e018b",
+      "en_sha256": "73c23748c49fe4bc651ba85a64fae14ee658c821b30f728f372a979cedd92739"
+    },
+    "dataList[id=70].content": {
+      "pl": "a do tego, jak pisano, często znikało wiele osób naraz, czasem całe rodziny.",
+      "kr_sha256": "a807607cb86bc669698c6bb38f1aa17183f1c3da962e46f92f37864a51de435c",
+      "en_sha256": "d149337fdefb6412c2da10aaaa4325e01dde6eeaa514fe36c8b983e20f5488c1"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ty… przeczytałeś cały ten artykuł?",
+      "kr_sha256": "55b0c7b750788d67e2b672252220f0bed7328c6fcce90d2f160cc7087d6cfc83",
+      "en_sha256": "b8ea31f1e2a346dcc03fa1b2ae30f5569bfc869981d3182c511e073b7fd7a071"
+    },
+    "dataList[id=72].content": {
+      "pl": "Skoro tak… bardziej prawdopodobne jest, że nikt ich nie wlókł siłą, tylko sami poszli.",
+      "kr_sha256": "a9b648defedbc2ea3dd09ce16492cea5fe58d5ce8544bcfb5849caf67c9ead7f",
+      "en_sha256": "4a726bbac09f118f799628c3e94e7ce937e8790db08ef6f85613ee370c893522"
+    },
+    "dataList[id=73].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=74].content": {
+      "pl": "Czyli porywacz musiał się cieszyć jakimś społecznym zaufaniem.",
+      "kr_sha256": "b55c632ee06802c0fb5bbdc18a89cd66696aa4712a091a642aa64d56b9652cf7",
+      "en_sha256": "5152e19468f7471e620b375218d6e4f9cdf53d94a864654c3125b3d261bb3c84"
+    },
+    "dataList[id=75].content": {
+      "pl": "Co pan im obiecywał? Posadę w rezydencji? Wystawny obiad?",
+      "kr_sha256": "6bced3af97a162a586e0a7b55c4bf70bf85fe50e560f5fb845204c1f792c3bf2",
+      "en_sha256": "e4001423fc40f3cb64956432a6eb60706b4d512e7b4353f4003687d3cdc7237b"
+    },
+    "dataList[id=76].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=77].content": {
+      "pl": "Mówiono, że to eksperyment, który ma stworzyć człowieka.",
+      "kr_sha256": "5aef78abfff0526005fc8993d19cdf4a97ab3737cb85b5d40560bc81fffac853",
+      "en_sha256": "ce90aa48b99165f7ed091ec767accbad20ac0362ffc3b9af1d7ebb5ee4f85e2c"
+    },
+    "dataList[id=78].content": {
+      "pl": "Lecz jak bym nie myślał, nie da się stworzyć człowieka tyle wartego, by usprawiedliwić wszystkie te ofiary.",
+      "kr_sha256": "cc20fd6a7e2d1486f89b7d1c660dbf2107f7f4a61eea7f648fd03869b723683c",
+      "en_sha256": "8a4f27e3fa97d8b59053a3694e66d72cd1c2546816c1a83b59e7c437f0c35db3"
+    },
+    "dataList[id=79].content": {
+      "pl": "Panie Lintonie… choćby nawet panienka Catherine o to prosiła… to…",
+      "kr_sha256": "43a648aaf4cd08326d62973098ae93a44c5b6c00d50dfbd25c34889e037ab461",
+      "en_sha256": "9178edab1b18949365a21373117ce9e617e34744605e4dbfe914449ea27066f7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Isabella Edgar… młodsza siostra Lintona. Kilka razy przyjeżdżała tu z nim w odwiedziny.",
+      "kr_sha256": "4a7fc8653ff822a00424c9b6a6e6f382485b694729c1087a3ca4fa8cfc64ec76",
+      "en_sha256": "6bb898ce92b051ef0ed7cc013ba86b45ebe1d7217ad8774c755b3236838ab56c"
+    },
+    "dataList[id=80].content": {
+      "pl": "…Co?",
+      "kr_sha256": "a69190400ff25db9babd62e85a52280f400ca790b9348dd22c067efbb855b249",
+      "en_sha256": "b4073d09df116b624c57fc9e76d807f375ce558a67cb68603a66104bf2510dc9"
+    },
+    "dataList[id=81].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a90ef560548a29c5bd5141267db4e87ba1d2a82c4a8c3cd4eeeacccd21364f5e",
+      "en_sha256": "2954dd0273f1554dc2c0ffc9d441510779151e085e24b43ef349237ccb08f64b"
+    },
+    "dataList[id=82].content": {
+      "pl": "Catherine o to prosiła, choć o tym wszystkim wiedziała? To niemożliwe… Przecież to niemożliwe.",
+      "kr_sha256": "62315bd9203f2ec6c77e8519898e05ec3efb84688bca6245f464ebef2d42f267",
+      "en_sha256": "529b2fda7cfb700862c5ea6bd21d304045c3184c049567e4b1409b20faae8ff4"
+    },
+    "dataList[id=83].content": {
+      "pl": "Choć przyjął w milczeniu cały ten potok żalów i pytań, Linton nie zdradzał najmniejszego poruszenia.",
+      "kr_sha256": "a92f50e290f27a417d4c3d82cf34ba79db7094d8b222e9cf908c001a42d76d1a",
+      "en_sha256": "4efc94a5b11fbd65acb29bd6fbc11684fb8e1bd762ccec47cff997a6ad032e83"
+    },
+    "dataList[id=84].content": {
+      "pl": "Owszem, nie zaprzeczę, że prosiła o to Catherine. Ale decyzja, by wykonać to co do joty, była wyłącznie moja.",
+      "kr_sha256": "244cfbc029310d570dfa33997ad3700d0ada6e0fea91c80266b89b72d7c834bf",
+      "en_sha256": "1aac6cd988ad9d93f9d5af1bfd82a5c6ae72e0ac7443d79ee2b7b1c481a13516"
+    },
+    "dataList[id=85].content": {
+      "pl": "To czemu niby Catherine…",
+      "kr_sha256": "b25b518f67c0f57318b92132c0043093499076e43f87e9c3edcd06d301fb81dd",
+      "en_sha256": "8a1bafbd7305288fda7c6fe131c731976d976efea77a4aa6fce52a1445332fdd"
+    },
+    "dataList[id=86].content": {
+      "pl": "Nigdy nie zapytałem jej o powód.",
+      "kr_sha256": "9594cc2336f003a1f4f681b0f99760314d014441d3e3a3e587267c58ea0d6723",
+      "en_sha256": "129596e4b271ef8cc385acba994534e9772d2242b4ec655fc5005e9bbc9991a5"
+    },
+    "dataList[id=87].content": {
+      "pl": "Starałem się jedynie bez wytchnienia spełnić to, o co prosiła, i to bez skazy.",
+      "kr_sha256": "7a70dab9721872f0dc280f33e96b43825cb865d87392360f1fc9a918c578ddde",
+      "en_sha256": "f27a4d431c770b016d0bc385e62910582b7540682eff2b7a63082d46cd68d9af"
+    },
+    "dataList[id=88].content": {
+      "pl": "Ale… dlaczego? Z pozycją pańskiego rodu… mógłby pan spokojnie wieść wygodne życie… a pan…",
+      "kr_sha256": "e56791c7dc10def1da3b765619d8351eda54732abcf7e7ddbcd74ecc4df0e2fc",
+      "en_sha256": "18c5e937dd32a207434c0d1b1078fa67a07bcefe932fff3e3987b1e22ac71d05"
+    },
+    "dataList[id=89].content": {
+      "pl": "Myślisz, że T Corp., gdy się o tym dowie, zostawi cię w spokoju…",
+      "kr_sha256": "58c980ca21247ed31fd22c4557324e99f6626e2cc2a0df91ff5ede3a3a7df7a3",
+      "en_sha256": "a81e4c9ccdf613f74a49b5e211959853ac61bd97cd2d1ba07619de5fcf6a4a1d"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Na siostrę Lintona… nałożono Tożsamość Heathcliffa?>",
+      "kr_sha256": "dfd0b749b9b8af3f4febde74aaf0c5dc8ecd6c47b1b9abe320824645e1b26826",
+      "en_sha256": "bed7b4d7c66d9e72b295f3dccd9d64ca965b5721cc96cce74efc8b32b03a351f"
+    },
+    "dataList[id=90].content": {
+      "pl": "Nawet z twoim rodem za plecami nie unikniesz surowej kary.",
+      "kr_sha256": "d3bcad376a3d48b1b161dc6a60bf818a52e353b0e0fc1c3b6ce889b4414b23c0",
+      "en_sha256": "894a9e4c21de73b02345090095eb11fb3776d34086e3e27e3709e367a84175c9"
+    },
+    "dataList[id=91].content": {
+      "pl": "Powód… Czyż nie jest oczywisty?",
+      "kr_sha256": "1211740f7f6177110418155b567fc837a6e89de7183eb2b310f38788a3a47d55",
+      "en_sha256": "9b0474ea8facbf61312ebcc0588040f30c19d7766e573ab97ca9f91c15971d34"
+    },
+    "dataList[id=92].content": {
+      "pl": "Kochałem Catherine. Od pierwszego wejrzenia aż po dziś dzień. Nie było chwili, bym jej nie kochał.",
+      "kr_sha256": "c15b3cec9bff8b02433ed64966dac93c9eb07df26af60719216b7b9e7f920a97",
+      "en_sha256": "6a4b5e830b14d5f9465706cfde85ddda505a3d789b154d75760fbd1853c8cf52"
+    },
+    "dataList[id=93].content": {
+      "pl": "Czy to nie jest po prostu… ślepe żebranie?",
+      "kr_sha256": "e4e80a958cbf36669250f5c8c5e251e6be315f75b019cf94018fdf99302ac8e1",
+      "en_sha256": "140bde512a17500fe6f611446c82db4af2b8411d8367d3f0703c3e7144284fb5"
+    },
+    "dataList[id=94].content": {
+      "pl": "Mówcie, co chcecie.",
+      "kr_sha256": "674310efeb677e853612503f75bbcdd1d9729ded5c4cb80aa066fc92ea053a78",
+      "en_sha256": "6bc062fea4d4f8ab4af199e3c5e9fdbf02a1460b3679f81481e089cb8f4a4ed0"
+    },
+    "dataList[id=95].content": {
+      "pl": "Moje szczęście bierze się z jałmużny, którą wyżebrzę.",
+      "kr_sha256": "9f8129742dd75751552a9a0307604301b901a1e280898f8524bad04957fec2d5",
+      "en_sha256": "1a432750d218a2dfcc8c03a69971fb783b0bc655bd9e761e77e622d7b2861076"
+    },
+    "dataList[id=96].content": {
+      "pl": "Więc nigdy się nie dowiesz… jak bardzo ci zazdrościłem, Heathcliffie.",
+      "kr_sha256": "fc487536cf30104f0a3d301b3ea114a20431caca049109540914f8a595dd599f",
+      "en_sha256": "5d1cc8bb03e33824cf0bb289129fcc23bd7757b5c1f3462bafbe44ec71801f8a"
+    },
+    "dataList[id=97].content": {
+      "pl": "Zazdrościłeś… mnie? Ty?",
+      "kr_sha256": "d726c08b48ffbbccc82011cc2f7aeb810ed36aeb2b090f2bfa2731a9e5208c7a",
+      "en_sha256": "578260f58fb5d3d20464e581d3c0ee856d7eb659222eec2f30177e1b48bf680f"
+    },
+    "dataList[id=98].content": {
+      "pl": "Odkąd Catherine była mała… ilekroć przyjeżdżałem do tej rezydencji i byliśmy razem…",
+      "kr_sha256": "905124dc3c3d0208384b509da4fb33fb6f483b0dff7adf82141b06a4542c2011",
+      "en_sha256": "06a8ef6cee19e541dd7e8cd424b3a2ed16db61303cd235d4749bbbcbe4188581"
+    },
+    "dataList[id=99].content": {
+      "pl": "…ciągle pytała:",
+      "kr_sha256": "ecec1eededbf10981148806f788711d5bfb1d7a61460e59504bc8e13056fc905",
+      "en_sha256": "de30b8f0f228ba3b05e49a4c3d9e21270a583dcf1a4265826be3bfa862fa5081"
+    },
+    "dataList[id=9].content": {
+      "pl": "To nie był naprawdę on… Wymknął się nam…",
+      "kr_sha256": "8b1d9a7e715ca1010c0f9c09cdec14006a892cafe7b997c8b1558c036298138c",
+      "en_sha256": "b663200615c0d64f0a91939577ae3efcd0a31e8ee3f85b0424611b044146fdb6"
+    }
+  }
+}

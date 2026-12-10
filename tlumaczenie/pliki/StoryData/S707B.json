@@ -1,0 +1,399 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "T-to może pójdziemy się trochę rozejrzeć…",
+      "kr_sha256": "8db0632293901734eb7f13eb49c2920021545455f86b94fda400d3d60b41785a",
+      "en_sha256": "8bd34eb6d1f6c17f2749fa8db851c0bb4eb8586f7a229c14f3e05a2b60ff6630"
+    },
+    "dataList[id=10].content": {
+      "pl": "Prosiła o wyrozumiałość, że z konieczności zrobi to przez urządzenie.",
+      "kr_sha256": "12ba3ed79953a07adc5c1e8dd0f57809aaba62e715bdf9bf4090afba989a1f0a",
+      "en_sha256": "03fff4b2d08572f98aa6560019d3a3420f9f564738203075b394231a04d37c03"
+    },
+    "dataList[id=11].content": {
+      "pl": "Halo, halo, słychać mnie?",
+      "kr_sha256": "15b4ec710e3f894133a85ce866599155e26690eec66d3ae7707aa73e3328a436",
+      "en_sha256": "ff3e4e5e1b755c45935554c5fcb5205c56ab5abc79606314bc76dc9098a1ffb8"
+    },
+    "dataList[id=12].content": {
+      "pl": "Hę? Przecież wcześniej mówiono, że wszelkie nagrania bez oficjalnej zgody…",
+      "kr_sha256": "36500f555d7e372e6d25c94ceb50bdbb7c7f9c70ac4eb8e1fab5ad24f12c6f5e",
+      "en_sha256": "e7725fe9cb7c65ff30df2cc0374f0e0a9ea072b6dbfb4d55f53edb5c0a478d59"
+    },
+    "dataList[id=13].content": {
+      "pl": "Oczywiście mamy zgodę. Co więcej, P Corp. nagrywa wszystkie rozmowy uczestników, jakie da się tu usłyszeć.",
+      "kr_sha256": "b22d4d55c067b31d3513a14d4c3552cad6e1bfb06aa4edc6d5147122f07648e3",
+      "en_sha256": "cba854aed9b7a0cb1ac7b32a6f26d1a19b37cabf2e3da2f2af1e85e4d430eab8"
+    },
+    "dataList[id=14].content": {
+      "pl": "To już nie nagrywanie, tylko podsłuch…",
+      "kr_sha256": "6f1dc18d13c50cc811ae5bba55cfc8e1db2a982db6d4db2012eea68b2bc30c81",
+      "en_sha256": "f81831645da36ef0b80d8bc757bb8ce0198fe2f6c9532ae0cadd72ebfbcfdaf5"
+    },
+    "dataList[id=15].content": {
+      "pl": "Rzecz jasna, nie zrobili nam tej uprzejmości za darmo. Musieliśmy ich przekonać, że te informacje pomogą schwytać winowajcę, który stworzył La Manchaland.",
+      "kr_sha256": "634b02bafb83c13c807ed38072659f06a356ffa99e68dba646dff68c0c2c74ca",
+      "en_sha256": "16d2c5736c0d7d3038592332009176457c148ee52e2ea0d41c0cd66d75c9f8c1"
+    },
+    "dataList[id=16].content": {
+      "pl": "Moses, szefowa Zespołu Dedukcji Terenowej z działu LCD Limbus Company. Od dawna śledzę zjawisko Zniekształceń i zbieram o nim informacje. A ponadto…",
+      "kr_sha256": "298114e86ea2ef66ba18450c86293ed650062213c35a98f34ee3ddee4fc54d2a",
+      "en_sha256": "0af5aa681b6756c65b55ab4025f951e810ace60de09a26942a344d56d73d1683"
+    },
+    "dataList[id=17].content": {
+      "pl": "Przypomniało mi się, że już kiedyś przywitaliśmy się z kimś z LCD. Hałaśliwy głos… a imię… jak to było…",
+      "kr_sha256": "e393891c23af4f48e489558037c4aa8f2832b33c343fda4f30f9b30b2ecd17e8",
+      "en_sha256": "c7e2ac9286961321439bdd3d3da2ebcea3ad979a352878e884f984e3a4cd8fe1"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ja też tu jestem, ja też! Kopę lat! Tu Ezra!",
+      "kr_sha256": "5d6ceb21fb37067ccc7d347402494da563b778eb0903869266b9dfd464dda98f",
+      "en_sha256": "f8b7588ac2bf6caa059f7e5e49f457876f7b385cd3b150cdad4d9fc896c4a40d"
+    },
+    "dataList[id=19].content": {
+      "pl": "Podobno idziecie łapać Krwiopijców? I co, chcieliście tak po prostu iść bez porady pani detektyw… to znaczy pani szefowej? Nasza szefowa w swoich najlepszych latach rozprawiła się z niejednym Krwiopijcą, żebyście wiedzieli.",
+      "kr_sha256": "ccd51379be766d648e2a47ca29b8415368d924f3e03a739e04d0f9090b210f30",
+      "en_sha256": "9988e1495652146caa83ce2cd5bb1e2ef8d878b407b7749946cfa726feefe675"
+    },
+    "dataList[id=1].content": {
+      "pl": "Rodion, zerkając niepewnie na resztę, chciała chyłkiem wymknąć się z namiotu, ale Vergilius ją zatrzymał.",
+      "kr_sha256": "35c09654375b3b369128fae747597cb149e0e6eb1e0b1e3494c00c86cd64d0c6",
+      "en_sha256": "c7ead4898b3150e6332226cf813bf18ce95115e5c66c08c8052814d9b30c08e4"
+    },
+    "dataList[id=20].content": {
+      "pl": "Niech pani im opowie~ Szefowo, jak pani wtedy tak: ffff… haa. A potem fiu-fiu, ciach-ciach…!",
+      "kr_sha256": "56f1a9aa99b995ecef17b3f197273484e2e1315c621748bdedc545f9ac3baa00",
+      "en_sha256": "3d6a253dab02c3a5df2fb12cdae9cf0ebac81c1c223bdaad36707547e64f8c00"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tak, dawniej zdarzało mi się badać Krwiopijców i z nimi walczyć. Spotkałam wtedy nawet jednego ze Starszych… to znaczy Pierwszego krewniaka.",
+      "kr_sha256": "5e9a39801c55135cb5c9d0b6eedd4a4ace13687448b2ac26df4b6a45a0d8f813",
+      "en_sha256": "1f0cbd59c649e560ad2cbf30967fe1bc53973c1cf69b6a9e4454d1c3fcc192eb"
+    },
+    "dataList[id=22].content": {
+      "pl": "Eee, chwileczkę… Pierwszy krewniak to…",
+      "kr_sha256": "bc7fcc770d304adf20789100322e24ae39122ad5c049318acd87df6e0ea12a3e",
+      "en_sha256": "9f34b35ef045f2ae9d0d65104f17d9f0cb213b14adb0664c2113a00eaa593ee7"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ostatnio był Szósty krewniak… i Siódma krewniaczka, czyli…",
+      "kr_sha256": "74ac0aa5de11c8593334894f1db55a8cfac00e6134060d9713c263dbcab07553",
+      "en_sha256": "8777dbb5803f101078d3e63a46a8f3c2d29ea7092f619d6cedb4ebb30ab7c5a5"
+    },
+    "dataList[id=24].content": {
+      "pl": "Cóż, szczegółowa opowieść o tamtym dniu zajęłaby za dużo czasu, więc ją pominę.",
+      "kr_sha256": "7e448fca9be025cd27fa60d563039e9e9ff42d534a0073656463629aa8251412",
+      "en_sha256": "39322ab8474348f084bec85d16349e8b74f6dc1961d91bd1d4998716ca8df9cb"
+    },
+    "dataList[id=25].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=26].content": {
+      "pl": "Czyżeś… ubiła Pierwszego krewniaka?",
+      "kr_sha256": "c893823c3b58d1a71040b61eef19aa700b706829c42f66f1b71be498c92889c1",
+      "en_sha256": "b74e030fdd96a5f7cd7e6e331b6f1158c2872af5fa5191ede6cdf302e47b7cdf"
+    },
+    "dataList[id=27].content": {
+      "pl": "Skądże.",
+      "kr_sha256": "ac89109aac3c6899bf8680ae5dc2365edc078fd60d3731b8420108047cf862f7",
+      "en_sha256": "a03739fa4952c2cd33d52098da05e2f668b5584af4ca7f0ef1f97d9d999ea5bb"
+    },
+    "dataList[id=28].content": {
+      "pl": "Szefowa dała fory, ot co!",
+      "kr_sha256": "4655665807339db67159bee0fc063003955fb09083147a541e67e4f6865da5ee",
+      "en_sha256": "be3c1c61db625b9caf1ebfbc056c9ad199eb3670c66c2f1486b8f3807f4a9a0c"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ściślej byłoby powiedzieć, że to ja dostałam fory. Nie wydarzyło się nic tak krwawego, jak sobie wyobrażacie.",
+      "kr_sha256": "e71d1e3994f95befc55ca7f8a611d5e3fbe4c815f725d24605f6c5798abdc1ce",
+      "en_sha256": "02aac15cf3237c5a4cf742323e325472e74853669739fcb5d53c7d711b64ca6d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zostań. Mam jeszcze ostatni komunikat.",
+      "kr_sha256": "64b4c2bbd04e6d87861665b6da12df2583e602216539537287ba12255c10319a",
+      "en_sha256": "0996ae2dcf7f9e16bd91d858e57e0705f165e989eef1427cbaef42c8121eb617"
+    },
+    "dataList[id=30].content": {
+      "pl": "Wręcz przeciwnie: Krwiopijca podsunął mi krzesło i przez krótką chwilę mogłam z nim porozmawiać.",
+      "kr_sha256": "484a730601a0399be142b6bd7c968697c5bb49cce2da23b5dc6e951ff0d7b779",
+      "en_sha256": "9275cbe2b31efecda7cee4ad7cd349e8c09e5516f80ccc000fc322b55cb811f0"
+    },
+    "dataList[id=31].content": {
+      "pl": "Że co? Krwiopijca podsunął ci krzesło? I ja mam w to uwierzyć?!",
+      "kr_sha256": "c9f1c27c58112a1af770630165fe75e0236ead0d1761fb3529ce8a3b2513cd45",
+      "en_sha256": "bb8ce243a90f71445c6220494eb584ba27ba0fce720d3012535ac233862cd82b"
+    },
+    "dataList[id=32].content": {
+      "pl": "Ej ty! Co to za maniery wobec pani detek… znaczy pani szefowej?!",
+      "kr_sha256": "f915d9a72af9ce332a7fdac4ac7a640254feabe68da8bc5ae68a3ff3eae8d52c",
+      "en_sha256": "d07ebee9dd4b6b47c42af1558f0b3e99c1b9dd81e2eb41d142a62bdf0ac55ebc"
+    },
+    "dataList[id=33].content": {
+      "pl": "Cóż, wiem, że Krwiopijcy nie kojarzą się wam zbyt przyjemnie. Ale przynajmniej niektórzy z nich, w tym tamten, pragnęli spokojnych dni bez konfliktów z ludźmi.",
+      "kr_sha256": "cd470ff416dc3bfb3584a7465b1ea71a70dcaff6a022496d3e38c8ff5b8205c0",
+      "en_sha256": "750d49f763dcef9d9ec1b277232276a29c5f77b68b1df10b64482038c467bb3f"
+    },
+    "dataList[id=34].content": {
+      "pl": "Do tamtej pory twierdziłam stanowczo, że Krwiopijcy to to samo, co Zniekształcenia, które widywałam wcześniej. Oczy, w których falowała i chlupotała krew, wydawały mi się podobne do Zniekształceń. Mój rozmówca ani nie zaprzeczył, ani nie przytaknął.",
+      "kr_sha256": "69ede32de61ec08bbc1a29df5e7c55fb89359b8a6d9622e1686e372a26dfe58e",
+      "en_sha256": "1fc893bb3972d464481168971c9373e28d02d12f5fd10e6970500b54824b1565"
+    },
+    "dataList[id=35].content": {
+      "pl": "Chcę to jednak sprostować. Krwiopijców nie da się wyjaśnić wyłącznie jako zjawiska Zniekształcenia.",
+      "kr_sha256": "c580580be90f6d87e052fffa7f11ec1175a07d1d2f29a740c6d8045a2d4d46cc",
+      "en_sha256": "5241c9ef6d3bbca7cd82741f3ccc3917a66b19cf47f45a86be0c139098e4669e"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ich natura przypomina Zniekształcenie, ale ostatecznie nim nie jest. Próbowaliśmy rozwiązać Krwiopijcę tak, jak rozwiązuje się Zniekształcenia, i ponieśliśmy porażkę.",
+      "kr_sha256": "f4b569d2e6713919ee8690cf86d1258b2acb1b06fa13b3bbd9dcb3e0de462dfb",
+      "en_sha256": "99584af37f0388012f7332409ee5b9fd2a9197e1cba185e81be0bf936e82d67d"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nad ich źródłem prowadzimy osobne badania.",
+      "kr_sha256": "0a3fe987ecafd87f978668cc811d6398175f61f1b99388a89d7ee9b7066233ea",
+      "en_sha256": "a4a9bdcf42c56d4dbd029b10fef10b87a92991919019ce41d53a15e109ab79d2"
+    },
+    "dataList[id=38].content": {
+      "pl": "Skoro prowadzicie badania, zapewne możecie nam przekazać informacje, których ogół nie zna.",
+      "kr_sha256": "7434f3a8c6862298bb7cba5aa4915495bde2429a825b7d8e343f333f89102b2b",
+      "en_sha256": "8d7bb31c359b0b9cf061945921d14c213cf5d31f0832a3894b5407bb8f93592b"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Można tak powiedzieć.",
+      "kr_sha256": "78eba6d1005ab3853253db73c72f92d291810f201c9bf55f7ea164efc0af2655",
+      "en_sha256": "ffdac60448995d7d2c3266bebfe3a61a4a29fb4e7c43669ffa0f8eabcef4f9dc"
+    },
+    "dataList[id=3].content": {
+      "pl": "No weź, te pogadanki nie mogą poczekać, aż skończymy? Mała nawaliła, fakt, ale nic się przecież nie stało, nie?",
+      "kr_sha256": "f012945cfdffb18ee36e464903056839d51da9b3629e0c93d017703784aee80f",
+      "en_sha256": "1a06451cd21a88969d039d7e7599ca3ea52b2175f0a034f564d7e30b1a05dabb"
+    },
+    "dataList[id=40].content": {
+      "pl": "Moses przez chwilę wpatrywała się w Outis, jakby się znały, po czym podjęła wątek.",
+      "kr_sha256": "cee855be859ce40e48a22cd366609f223430f07a9fdb1288b463a63645373f3c",
+      "en_sha256": "64c128bc0f4d132b9ccd4fd0be56badbcc53c80d112cca597a59b459b9e54668"
+    },
+    "dataList[id=41].content": {
+      "pl": "Skoro już o tym mowa… Nie chodzi mi o Krwiopijców, którzy po Białych Nocach i Ciemnych Dniach powstają ze Zniekształceń, ale o prawdziwych, takich, jakich spotkaliście. Według ich zasad objaśnię wam, czym są krewniacy.",
+      "kr_sha256": "ea4f47831b12f7ed7f7771693b0fd8759e576e085030ec8e6e57130f90b219e4",
+      "en_sha256": "411e191e5630fa32f566ef1443ca0566aeeee260c9331dc9671a0e8dff23b4ba"
+    },
+    "dataList[id=42].content": {
+      "pl": "Podobno pierwotny Krwiopijca miał ogromną moc i uczynił swoimi krewniakami mnóstwo ludzi… Ale już zrodzeni z niego Pierwsi krewniacy przez całe swoje długie życie mogą stworzyć zaledwie dwóch krewniaków.",
+      "kr_sha256": "ec2b68274ac7fcba72566e5a1e3eb297e1f2504754e0fd5966d17f7bca62ba77",
+      "en_sha256": "bddecb61d98cdad03a8e7fd85c18fb22f58da60bbb983d77cf027752a058d17a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Podobno dlatego, że rodziny nie wolno robić tak na łapu-capu~ To ja narysowałam, ładne, nie?",
+      "kr_sha256": "47bceba2ef1e11ff1f85e9eed6705a9afb71da92e50c7c5c8ed1ec00922df2b8",
+      "en_sha256": "126ef4887b759eddc06f7d917a5819493ee121576fd78441e7605f933eebfc58"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ach, no tak, ten cały Kaseta. Chyba mocno żałował, że zrobił sobie krewniaczkę z Szaszy.",
+      "kr_sha256": "b64c7207887c9e155fcce2f8a17570334480d5ede3f8afb84eb32b2b1eeb0a46",
+      "en_sha256": "30879b556a36c0ac36e9d57793b7d305b139fc4054d8aac1b3e3bece4eeba518"
+    },
+    "dataList[id=45].content": {
+      "pl": "…Faust nie bardzo wie nawet, od czego zacząć poprawianie tej wypowiedzi.",
+      "kr_sha256": "20f50a47a6407c4d592138af2f91d41ae780d3d92edc4bc84edc2c8003a40ca9",
+      "en_sha256": "44d60d4862b474d2093552d878768045d0d75d1da05211996a7303988da0b470"
+    },
+    "dataList[id=46].content": {
+      "pl": "Krwiopijcę stworzonego w ten sposób nazywamy niższym krewniakiem, a tego, który go stworzył, wyższym krewniakiem. Każdy kolejny numer przed słowem “krewniak” często oznacza wyraźną różnicę w sile i zdolnościach.",
+      "kr_sha256": "60e9b68530e0bef6b96a1c8da464151753f4c589fd55deffae564d1e803cf38f",
+      "en_sha256": "d37ae431bb6da175ad1421e5aa2352cf35c52a53e2f3069e2baeae46758e2fad"
+    },
+    "dataList[id=47].content": {
+      "pl": "“Często” sugeruje, że bywa też inaczej.",
+      "kr_sha256": "9dfe8a3225c9cf56a992d224db86969f4b2f91da43d0124a74079c88df6142cd",
+      "en_sha256": "7989edaefcdae782e0cdf855cd35284ff9c36b3e8b240fd3d2699ff0d09392da"
+    },
+    "dataList[id=48].content": {
+      "pl": "Dobrze słyszysz! Tak jak każde Zniekształcenie jest inne, tak i Krwiopijcy…",
+      "kr_sha256": "deb91163c11cb855813b5e14aeb8a66e81817dcbaabb2f443afb03e92df58d7a",
+      "en_sha256": "fd04f33a8b06ae95a96082a01fd620eeb8315ffb8d37bef15e641a6628903b5d"
+    },
+    "dataList[id=49].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=4].content": {
+      "pl": "Kazałem wam zostać tylko dlatego, że firma ma dla nas informacje na wyłączność.",
+      "kr_sha256": "19ce3adffb46fb1fdec0a45d184cd94c51ddc459f8d12a155d4972936dbc5cfe",
+      "en_sha256": "86a2028e7426a02cfcc22db606093dbf51394c0f4b9269286657d4df9a96d91f"
+    },
+    "dataList[id=50].content": {
+      "pl": "Resztę wyjaśni szefowa!",
+      "kr_sha256": "66cb625af5d545127fe3b743131d56be88bf68ea69b04f3791a7d5d86eb0c169",
+      "en_sha256": "de37d8ccfcbfbcebae8c7a7730e4e66fab315f1162c731ae04113cdbc4ec75d8"
+    },
+    "dataList[id=51].content": {
+      "pl": "Haa… Bo zdolności Krwiopijców różnią się w zależności od wyższego krewniaka. Bunt jest jednak zazwyczaj niemożliwy. Fizycznie dałoby się, ale opór psychiczny jest większy, niż można sobie wyobrazić.",
+      "kr_sha256": "514191942eb05f440064fd5d7213ebb06727b97ebb43f2049ced2b3572bb0e60",
+      "en_sha256": "cbf57edcb4dff12e9a11766ac028584feb67fe1f069ce05b1eb2568b189e95e1"
+    },
+    "dataList[id=52].content": {
+      "pl": "…Jak między rodzicem a dzieckiem?",
+      "kr_sha256": "75cdecb8729c4d4c03e3ea3772391b834be87c071630bf1b5b87bfb5d5f6ba23",
+      "en_sha256": "141055e9b4f28bb452a7e405f5661cde41b4d5c15fd5a65532e05e9c8d5d51a5"
+    },
+    "dataList[id=53].content": {
+      "pl": "Tak. Skoro w górę i w dół zwracają się do siebie per “Ojcze” i “Dziecko”… to nie metafora: wyższy i niższy krewniak są ze sobą jak rodzic i posłuszne mu dziecko. Dlatego taki bunt uważają za wyrodność.",
+      "kr_sha256": "2ad72b7061e40ddb7091df021669df4e39de476a6c0b5829c14798d1362834fd",
+      "en_sha256": "cdd91f15e7e6282ed7523e7e4bfaedf9da74af60ed65d2665e73145bc533524d"
+    },
+    "dataList[id=54].content": {
+      "pl": "Tak jak krew staje się dla nich najwyższą wartością, tak samo nakłada się na nich pojęcie rodziny, której nie wolno się sprzeciwić. W ich głowach miara dobra i zła zostaje ustalona zupełnie od nowa.",
+      "kr_sha256": "147586be11d09e1da7f9d145db23f12aab5813f46720c1be1f1dad38fb1bfde4",
+      "en_sha256": "aaec0cd62eae8976685fd22660118c18e83c68ffe31d8177df625b7ea1018974"
+    },
+    "dataList[id=55].content": {
+      "pl": "Czyli te Bukłaki Krwi na samym dole też dlatego…",
+      "kr_sha256": "d88e235a5a9fcd37eaa02373763d86bb1bc56517efd93f0fa6deb84454e8c988",
+      "en_sha256": "7835daafe46a53ec462c83217bed286cd42a123777d0ae337195bee610a9869e"
+    },
+    "dataList[id=56].content": {
+      "pl": "One… to co innego. Między Bukłakiem Krwi a Krwiopijcą nie ma więzi, którą dałoby się nazwać tak ciepłym słowem jak rodzina.",
+      "kr_sha256": "18b383d0607d5192eee8052b5a962372cef3ebbfabde8ca7118e9f84af187e06",
+      "en_sha256": "0a3ba54d1306c2e173096c4090de8c2ce9b3f3495f25823d20fbd035a151c0de"
+    },
+    "dataList[id=57].content": {
+      "pl": "Odpadki, z których nie wyszli krewniacy. Przenośny prowiant do uzupełniania krwi. Tyle są warte.",
+      "kr_sha256": "6e6d62c6288a953084babf13c054993c8f9c40ad34e845a7833322488450e8dc",
+      "en_sha256": "a0d124f4260368c9f0c609454aa58a33e1497a87c2407f9c83d0fbcb714a8bbf"
+    },
+    "dataList[id=58].content": {
+      "pl": "Pani detektyw, znaczy szefowo. Niech pani opowie i o tym. No wie pani, jak ja im skręciłam karki i chlup do wody…",
+      "kr_sha256": "4ff9786099e318864e856322fa1913a5aec2772d16b3aad338bcdcd92764cdbc",
+      "en_sha256": "7be3af4a304ef765ccbae72731c80a66d946e3927d7ecc39f36c18ea59b069d7"
+    },
+    "dataList[id=59].content": {
+      "pl": "Tak, Krwiopijcy panicznie boją się wody. Woda nie robi im żadnej fizycznej krzywdy, a jednak każdy Krwiopijca, jakiego widziałam, się jej bał.",
+      "kr_sha256": "1f06410aee4a1cb06381636dbcf2fb5877fda6321db03c7c33ba4dee7d3f88dd",
+      "en_sha256": "dbc18feb701a9babb2577aa52f3185af2b9baeaf12b39d57cdec8e0f4f3053f7"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ehm… m-m-mości… Szkarłatne Spojrzenie. W-wcześniej…",
+      "kr_sha256": "e8cda7f240762af8eca08553531be97498a630b4d2ab72276ed4129614e00b18",
+      "en_sha256": "bb3554cc0a18a287da6aee4359b7c987e39716ca938ce33e0ce37258f02171fc"
+    },
+    "dataList[id=60].content": {
+      "pl": "Hę? To wystarczy wziąć ze sobą dużo wody i po kłopocie, nie?",
+      "kr_sha256": "171fb345b6d24cec3b03624b7964317174264c1766621f6cf21bc73d0cadb484",
+      "en_sha256": "b8ce2774ea3f92e79edccc4f3430bb56d26642890701b0a057b5d37df656f89c"
+    },
+    "dataList[id=61].content": {
+      "pl": "Tyle że tam, dokąd się zaraz wybieracie, w miejscu należącym wyłącznie do Krwiopijców, wody pewnie nie będzie wcale.",
+      "kr_sha256": "9bc329898129e9002746a344b3f3379d27c55b49d6860e5100ef3905e6be32b3",
+      "en_sha256": "f39781dda68ecedf84893b9ac4035b174df95f52bd26e569fc2d12d938512e9c"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ach, przekazano mi, że jest wśród was ktoś, kto potrafi wyczuwać Zniekształcenia. Nieoficjalnie, co prawda.",
+      "kr_sha256": "484c6cc1c95e075a38acc6c542ec76b56255faeda4eab97f6a752de258566bb1",
+      "en_sha256": "0cdfa828fcccf1679e981eb33e37ec0aac776317f4eb0d558b440129d84efa82"
+    },
+    "dataList[id=63].content": {
+      "pl": "<Eee…>",
+      "kr_sha256": "4148a23ee6e0fcfa99f11ac79866745af22c4cc53a0c514cf94df91ecdc9a664",
+      "en_sha256": "d846d7c40b40190b8ccf063014a62cd462309ce3f8d171b7ac1f686e0ac2d83a"
+    },
+    "dataList[id=64].content": {
+      "pl": "Miło to słyszeć. Dobrze mieć kogoś, kto może to zrozumieć.",
+      "kr_sha256": "b964f9b72ce815c7c79d6510fe780a026eb9864c991c6a6e8e1bdc7bb22f7889",
+      "en_sha256": "2800a0265e9077e5ee54d0da6282540ec7bef0afc94596012afe95bc64833006"
+    },
+    "dataList[id=65].content": {
+      "pl": "Mam nadzieję, że kiedyś spotkamy się osobiście.",
+      "kr_sha256": "f703e8134ac1f1cec3d41adb9ee10e13e5a74275808b7b2021cecd703af9b20c",
+      "en_sha256": "6665d219c25604fc88dee7f68f45ef96cffef92717571decd386004680fbb0fc"
+    },
+    "dataList[id=66].content": {
+      "pl": "Szkoda, że nas tam nie ma, byłoby super. A jacy Fikserzy przyszli? Słyszałam, że ma być ten wredny Camille. Jak go spotkacie, dajcie mu ode mnie w łeb! Chciałam mu dowalić na streamie, a ten gnojek mnie zablokował!!",
+      "kr_sha256": "f757ae7fb28312baf9c30951b8771ff77df2a9ffb6e29423c6ee8cbab91fca38",
+      "en_sha256": "39b4bbaefa4c9117e4b93a65ef919520c01ca37fa3d1a1a7f9b14463d1840827"
+    },
+    "dataList[id=67].content": {
+      "pl": "To raczej on już nam dowalił…",
+      "kr_sha256": "48a8c18b0c9a0ff2b18b3b8666f1730f29f1516b723c3d5f56bbff9179033363",
+      "en_sha256": "7fcc4d8537f263aae1283f1ec837ad95ab4db6f5c661302a7e714150023df6fd"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ach, Vespa! Mówiłam, żeby trzymać to porządnie!",
+      "kr_sha256": "306908ae5c02fb52254454b2524bb3c3d573767d037392b3bc18a744a6d2caf8",
+      "en_sha256": "360c3b240b8ca8fec84075162f3b1e413a087a9d9204ddaa9f6b0eb1b1d97b5b"
+    },
+    "dataList[id=69].content": {
+      "pl": "Zda się, że i tam dzieje się coś… niecodziennego.",
+      "kr_sha256": "531e7e18f70690ec619181f49b3efcd14466b9a2586186670b537f19c816f57a",
+      "en_sha256": "d2c52ac1d50fdcebd36d74d90260c32107828ffadd06fe5c527e067793607c9b"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nie zamierzam robić z tego problemu, więc po prostu słuchaj w milczeniu.",
+      "kr_sha256": "3a22063ac259605e47d38d96583d1fcfbbe258cbf429015fc99210e94bf83a3f",
+      "en_sha256": "a7136b8fd7c67cc9ae6e1c4efe04d5b3831c1d28cfb170e279b95ea94fe3e408"
+    },
+    "dataList[id=70].content": {
+      "pl": "Moses. Na tym zakończmy połączenie.",
+      "kr_sha256": "13e5545696b593508690a42390f760a083e178c7140e52267d03741e5d06356f",
+      "en_sha256": "5e2b5174346717fea934fd64c419d2729abb5c9ce1788c586f1e1e2f41535d05"
+    },
+    "dataList[id=71].content": {
+      "pl": "Dobrze.",
+      "kr_sha256": "ea0b8afe53a2c7bf5a0362e516a8923e26880276cfd4841808d1c9b5c7d416de",
+      "en_sha256": "eeb30bc5aecdf0ad89ca3621aad2cf20ad8d582d2043be9fb405330d99952ca3"
+    },
+    "dataList[id=72].content": {
+      "pl": "Nic więcej nam nie powiesz?",
+      "kr_sha256": "58bd66777576ccbbc7e1e78f747e052db4ff9cf5e70d4d7f1ffe8e75075b39f0",
+      "en_sha256": "c8afced1431d1113cb26365f2701f9cb513e6c14cdceb585d7c06dd841ccbdda"
+    },
+    "dataList[id=73].content": {
+      "pl": "Więcej… Hm.",
+      "kr_sha256": "1c5816fd2d1284ae64462c7f685a8b2ecb4406c005c8d454435ce2e48314ef5f",
+      "en_sha256": "ed13e872f3e068904cefb66d19f516f195f79060bd7988f8c8fc1aa7b54d754c"
+    },
+    "dataList[id=74].content": {
+      "pl": "Słyszałam, że niektórzy wyżsi krewniacy przezwyciężyli strach przed wodą. Krew prędzej czy później okazuje się gęstsza od wody. Poza tym nie mam już nic do…",
+      "kr_sha256": "8dc3a1b6b5d6a616dd5b24828c168075849972bec53184f30c094514280d041f",
+      "en_sha256": "7e122a272d79344ec7fa0a1d96c0e270bf75b51d04a929bd741f3f5dc55b274a"
+    },
+    "dataList[id=75].content": {
+      "pl": "Ach, to akurat warto wam powiedzieć. Oni pragną krwi bardziej, niż myślicie…",
+      "kr_sha256": "1c1fae24492152d0b45ef5242bcb307c2ea905577f751a290cf3201cd3b5fec1",
+      "en_sha256": "59922397a474a5ff15166b7d9ebffe8286ceaa76fd8974c4beff149c45da8eaf"
+    },
+    "dataList[id=76].content": {
+      "pl": "Rozpaczliwie.",
+      "kr_sha256": "8b4775d063638e8fe6f02f868f6722ed34b072e13f5ac949f49ca587ed993a86",
+      "en_sha256": "e676efb1068d5d093e4832183fa8dcddb43daf8554f05cdbe0b38fc699848e7a"
+    },
+    "dataList[id=77].content": {
+      "pl": "Co to niby ma znaczyć…",
+      "kr_sha256": "c5403b4e2b3c9bc4c2d32d446b208c166554201541bc9c30ab0df9d1c74d5b15",
+      "en_sha256": "5b24fece0dc06d4c041f7b59fdf27c4b304e8ac5b6899c1f773e132b4923b5de"
+    },
+    "dataList[id=78].content": {
+      "pl": "I na tych niezbyt zrozumiałych słowach połączenie się zakończyło.",
+      "kr_sha256": "1ae9f805021c487a14e30c8d874643de0aceb36f36314d5ea35cbf7fe7e45e5c",
+      "en_sha256": "7dcc1a885473b43dec24bfa70758ed66f5d91fef250a78b49260d96d1c12e9d1"
+    },
+    "dataList[id=7].content": {
+      "pl": "Chlip… O, przesławne Szkarłatne Spojrzenie… Przysięgam, że po wsze czasy tobie jednemu oddam swą wierność…",
+      "kr_sha256": "059e0bf54c61d628477921931f953f53645b475f49e7a2bcc91c23747a89f714",
+      "en_sha256": "b4f927a8595cb7b3b2629c9e0c68ed1cccc843d6798b23f9683acf97051d3e7d"
+    },
+    "dataList[id=8].content": {
+      "pl": "Vergilius wyjął mały tablet i zaczął coś na nim ustawiać.",
+      "kr_sha256": "3b0569807b649de1aabcf8d65f44e287a5aef3edc26337807a67a17998d85129",
+      "en_sha256": "15f6e107e4812f009fffdd08890089706096f92cbe0620d4ab4ced1d559efc71"
+    },
+    "dataList[id=9].content": {
+      "pl": "Osoba, która przekaże nam informacje, z przyczyn osobistych nie może być tu obecna.",
+      "kr_sha256": "9e9434ce93d17f02ef86121cbefc2f3e1ac4862855afb73718673847830df878",
+      "en_sha256": "2c22deaf69c2494b19f9a96278e23aec2439abf5eea025c844ff31f818527726"
+    }
+  }
+}

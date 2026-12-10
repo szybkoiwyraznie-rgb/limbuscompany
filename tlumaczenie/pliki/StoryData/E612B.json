@@ -1,0 +1,384 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Spóźniłeś się, Zegarze.",
+      "kr_sha256": "c3a6cfb02a935f5123b14af3ff192e3fc608558e2c7dc6859f6bfd41f93f9f4b",
+      "en_sha256": "649c1be8f6dc82bdf1db40f6cd8071791d9c5685cfd7a4ad0d774043c052d8ea"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ach, samo czekanie jest takie nudne~ A przydałoby się aresztować go z klasą.",
+      "kr_sha256": "e24c5d7ba368e4052bcd2ebe8f12bebb12cb6707071a14b817912aa988d8dd94",
+      "en_sha256": "d3f5020fd0d514a17720d4573da3470751ed4748a5c215ebdfabad44aa9fb874"
+    },
+    "dataList[id=11].content": {
+      "pl": "Szybko dochodzisz do siebie. Dobre nastawienie.",
+      "kr_sha256": "ba688707054eeddf2aa903cee11e71eac3bd5f7454444ed3d189919512840000",
+      "en_sha256": "d3fd040f30ac3a035c02e1155efbd2b4d5e65fecde963966f4f113e3387936a4"
+    },
+    "dataList[id=12].content": {
+      "pl": "Przecież uczucia już takie są~ Zmieniają się co chwila i tyle.",
+      "kr_sha256": "2cf5809eb706a50b6a274d4406822a5984cd09ca5e38054bdd32876a78e8da2b",
+      "en_sha256": "7fae8fd53020dd5d92e0f95995310ea2a750b2e3c8825974fec1f032359f028e"
+    },
+    "dataList[id=13].content": {
+      "pl": "Tak? Ja uważam inaczej. To nie uczucia zmieniają się z czasem.",
+      "kr_sha256": "27f3c6394bd5b3a620eda3a512b0baf102f831aab3aa427675df27e2680b7b7d",
+      "en_sha256": "47309fd2829da714623902b15e4060e1f8c0b3ff0abb2ce4a4d3e5648605f067"
+    },
+    "dataList[id=14].content": {
+      "pl": "To dlatego, że uczucia się zmieniają, czas w ogóle płynie.",
+      "kr_sha256": "d657b3deb7225f2f5274b3a34c9857c015470c2ce1a1e0304b2994cbcb122715",
+      "en_sha256": "9573c6ffaf18cec3e68f2f85ec18d76b3bc8efe668a24b2a6dd7128efdfefae9"
+    },
+    "dataList[id=15].content": {
+      "pl": "Hmm~ Ale to zawiłe.",
+      "kr_sha256": "2b6f4a35ab572d835f3576d91c81757aff37f09e4e128926760c103c899f2255",
+      "en_sha256": "c39f5a0ca37288670c1f84ec4d6b2332c5dc5a591ce03d443a5753e1fce6fb7f"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ja tam teraz chcę tylko… cap! złapać sprawcę od Jurodiwych i usłyszeć parę pochwał~",
+      "kr_sha256": "902fb6020920fec0b6adaecc3dfa10bcd40d4ea65fcf92c98846b1d1472a532f",
+      "en_sha256": "ec3ff673e39d2fddacd6372203c4c15822aa9d5ee9a8a4a6abfa6e5aeb5cdb73"
+    },
+    "dataList[id=17].content": {
+      "pl": "Bo ja… chcę być wielkim detektywem.",
+      "kr_sha256": "7497b2c9f235a3225fd9a1a52472838dc5e194888883c654af80aa87cb3f97bf",
+      "en_sha256": "422554b7ca3cdd773b10e41d445e5e5be76068668f16707b9b1c40f4d0559920"
+    },
+    "dataList[id=18].content": {
+      "pl": "Dam ci szansę.",
+      "kr_sha256": "edc1ad04696274a192afaa61359a0a45090cb47aa5b47bd331370d0ea92d362c",
+      "en_sha256": "301cb45671efa5d420a6dc8a20c2c8ad0b9c7ecabf8301d1354511156428fffd"
+    },
+    "dataList[id=19].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=1].content": {
+      "pl": "Kiedy dołączyliśmy do dwojga Grzeszników, którzy poszli przodem, oni najwyraźniej znaleźli już miejsce na zasadzkę: przyczaili się nisko i wstrzymywali oddech.",
+      "kr_sha256": "0690fe734c8b7c9054e5929f6e4104f0ad959298ff813724cc15c444f3453b59",
+      "en_sha256": "1c775c07f1d6613d771736432c8867c9e1661cb9e89de92b6620fe12af26e637"
+    },
+    "dataList[id=20].content": {
+      "pl": "Szansę, żeby wszystkie pochwały spadły tylko na ciebie.",
+      "kr_sha256": "021bff7a78f2cb48060f103872ee19008eea3a1b70c408eb77014ffeba784eb5",
+      "en_sha256": "20ebc7230b273765bc965c14e4a2c1518faddf27454245beb58a77003c1ecb47"
+    },
+    "dataList[id=21].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=22].content": {
+      "pl": "Powiewający płaszcz… kapelusz…",
+      "kr_sha256": "2b158818546688a74659235ef5419e5d8d4a628b0b0489010b6c5618e7c33860",
+      "en_sha256": "5b18d66254f4d34affc9efc2d2f8a5ef25218bc4aacb4bd3535dd26369af24ac"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ty jesteś…",
+      "kr_sha256": "79e8fce20dc769bbb965847e67f8b6034e95fa258649990f00f9a859df64a352",
+      "en_sha256": "0c137b35abd3f637b93dfdccee5345f954c0d8d9fe7ce0a039cddc0bf02040ee"
+    },
+    "dataList[id=24].content": {
+      "pl": "Rodion~ Panie Dante~ Pobiegł w waszą stronę!",
+      "kr_sha256": "12fb78bc11db1e436f0c78401b984dd239f9aceba8b9dcd80d5323ee2eed5238",
+      "en_sha256": "cf516783fbcea466fce885cf2e99fe846d995af4fc7aab3ff49a71c795857eba"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Rozpruwacz Czasu.",
+      "kr_sha256": "5a63cd2c5e189457646fefb1c376ca051f9e29476e5a80c488cffe8c3b21da23",
+      "en_sha256": "d12167875272830a6ba0803b0439788d07ecfdc75726885f41219fa51168b6e9"
+    },
+    "dataList[id=26].content": {
+      "pl": "Zgadza się.",
+      "kr_sha256": "ee90d69ce404d47b1db13d966e96c79018e78353cdebf00ec627fc21a6dd4498",
+      "en_sha256": "f6c1472e9afbf083ea771ea9e015424f580d1cebc7a2d70185559afcf5e9aef1"
+    },
+    "dataList[id=27].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=28].content": {
+      "pl": "<Musiał się tu zjawić akurat wtedy, kiedy Hong Lu i Ryōshū są daleko…>",
+      "kr_sha256": "1719e43f29e364b40fdc3001155cf78724ab13e1062a32ce805ea14e5e0f86d6",
+      "en_sha256": "5686d0f623872071dd0b3fdb11e6b528b1c1f358a1c834b5ef5eb8abf0f4ccad"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tyle że są dwie rzeczy… które chciałbym poprawić.",
+      "kr_sha256": "68ac109302c091e149d441534e576c6f87ca3f02c9d4bf54d994f23fa85029ea",
+      "en_sha256": "847cbd1a4ed87fe985446a8b68cd4357493fbcbb3dabfec01d726e2eebd5d20f"
+    },
+    "dataList[id=2].content": {
+      "pl": "My pójdziemy pierwsi i odwrócimy jego uwagę! Uda nam się zagonić go w tę stronę.",
+      "kr_sha256": "ee089530a96e884b8f44014efe0d1704d6c3c7fcbd5d789154083f4f9904b0b8",
+      "en_sha256": "e575546c8acd69923d430d378a30924999f87703c6876f7bf2dca7a2dbde21cc"
+    },
+    "dataList[id=30].content": {
+      "pl": "Po pierwsze. Ja… nie jestem już związany z czymś takim jak Jurodiwi.",
+      "kr_sha256": "0ea63f305f6f2c6a60a326726f7534d8ff4907c6a93b0489505239045788bd12",
+      "en_sha256": "8e8869357fb081d68e5d0eddded1829db2b0121831fedcacdbd16eedf5e8a2ff"
+    },
+    "dataList[id=31].content": {
+      "pl": "Przeciwnie, nie podobało mi się, że nawet oni dzielą czas niesprawiedliwie. Oto powód moich działań.",
+      "kr_sha256": "4540109bbd67e2acbcad5e9bf6e25b0d5a3ec6c9474e1e1a4524daa51fff9cfe",
+      "en_sha256": "82315115bc887553d22a96ffa5288168e291737f9cc87cfe72a5fcd83442bed1"
+    },
+    "dataList[id=32].content": {
+      "pl": "Po drugie. Ja nie zabijam czasu, nie robię czegoś tak bezsensownego.",
+      "kr_sha256": "ad1bfca31666f6dea8cd88567f5673b9e269711992bfb8f1a98e869101f94918",
+      "en_sha256": "5aca3a04d0ddb41a71dfbb7f71bb33dd4f3be760f4f64210c03fd75afbfd4051"
+    },
+    "dataList[id=33].content": {
+      "pl": "Zabieram umierający czas… i oddaję go tym, którzy go rozpaczliwie potrzebują.",
+      "kr_sha256": "f1d545692b47b356c48e5f0f67095a5d2fade65db43194dd7f1a56f5bad40e96",
+      "en_sha256": "4b6edf92eda90936c82050e7c680815f7aadec484ab10c62ea5b529724def3e4"
+    },
+    "dataList[id=34].content": {
+      "pl": "Słuszniej byłoby nazywać mnie Świętym Czasu.",
+      "kr_sha256": "8bd75b5325dd48d5e584093853ea921721e43ce7cc0397de9d3fdce8448da07c",
+      "en_sha256": "3beb4008c57ec0e36b5b5c4968954e34dc9ab2c754465944a92c890f78cb0fe6"
+    },
+    "dataList[id=35].content": {
+      "pl": "Co ty… wygadujesz? Daruj sobie te bzdury i…",
+      "kr_sha256": "0d2017a26bf2b22ada36c747d708d2c39c04a13078a4ea53c48c266741688490",
+      "en_sha256": "2f6d916c9851173a017ccc1fed8055619544ec680befe3152763753423befc4b"
+    },
+    "dataList[id=36].content": {
+      "pl": "Nic a nic nie rozumiesz moich zamiarów, biedactwo spragnione pochwał.",
+      "kr_sha256": "b4fa457c7c4a2279c1a3002f5ca4a1a9362069c0c4ead4f42e14a1f5fe729c6a",
+      "en_sha256": "f23d973e0e5e7ac9a9548514cfff2232932d957c9d4446959e8d5ff5fd016884"
+    },
+    "dataList[id=37].content": {
+      "pl": "To poprawka waszej ignorancji, a zarazem nasze ostatnie ostrzeżenie.",
+      "kr_sha256": "56127c2ffddff8a93229585be3b1dac83d91b21b9e84da8479a49deeb258ac9f",
+      "en_sha256": "928906b6213fbf1581b1c6644416a544c6120c693f1e8809a2f9680003f14232"
+    },
+    "dataList[id=38].content": {
+      "pl": "Ostrzeżenie, że jeśli chcecie złapać mnie… nie, nas… musicie zapłacić za to równowartość w czasie.",
+      "kr_sha256": "11fd1def891b5eb2850f4817492b6113e8b2aa4695f9f295cd9a3aa91ce61368",
+      "en_sha256": "4eb83cf172e4c605777e6cc54fe24fe4282bd638c6254d85c7044758c3c4327b"
+    },
+    "dataList[id=39].content": {
+      "pl": "Grozisz mi? Ha, myślisz, że się takich rzeczy przestraszę?",
+      "kr_sha256": "2380a3b096131dec6e3cf39755191861a9ba7694239dfc9b6df30a371353c7ce",
+      "en_sha256": "d8162b7e58566de6487daf6edcfc108daf177e736de13f01ee44ba56dc8c1d3e"
+    },
+    "dataList[id=3].content": {
+      "pl": "<Ryōshū i Hong Lu poszli tam… więc jeśli tylko porządnie go zaskoczymy, będzie po sprawie.>",
+      "kr_sha256": "45bc6a0e9fc5cf48880ca86f8c2037819c2da246754b3412f071c25d6cbbe1a3",
+      "en_sha256": "ddf97286ba0bf0d943ecb4fa1168ab5a9d487382d26d101cfe8cb8ecd93473c6"
+    },
+    "dataList[id=40].content": {
+      "pl": "Choćbyś był nie wiem jak szalonym rozpruwaczem… w tym, co robiłeś do tej pory, był pewien wzór. Czy to twoje przekonania, czy słabość twojej broni, mojego czasu zabić nie dasz rady.",
+      "kr_sha256": "a82dde70bdb5bf64f5bdf6a8bb74e7cfafd4a9247168111a565d09124a149758",
+      "en_sha256": "5038e39f37bf49b1c9eed50db4fb066ad58614bb79ac1a6f4b5ca15008ce6557"
+    },
+    "dataList[id=41].content": {
+      "pl": "Oto przenikliwa dedukcja wielkiego detektywa! Hi, hi.",
+      "kr_sha256": "9bd9d908b6dbec9f16d67aaf1ec0a18440283b0b523db55a76407a1787e1473c",
+      "en_sha256": "2887de3095e59096ebda8f28c816bd93fc8d3a791ecf43688b0de6a89b55d0c6"
+    },
+    "dataList[id=42].content": {
+      "pl": "W połowie trafnie. Ale dałaś mi dwie kolejne rzeczy do poprawienia.",
+      "kr_sha256": "9532250d07ed3f25fd948beb54e4987504ed3f848ad8b69b392b3e7ee570302e",
+      "en_sha256": "0cfd221565c0952e22be1bdeef37fdad82930b9af62c3b97da846cca206d5208"
+    },
+    "dataList[id=43].content": {
+      "pl": "Po pierwsze. To nie ja zabijam czas, tylko wy.",
+      "kr_sha256": "983f09baed1c2018b3b33a1b446c66de364aa9ccd7064bdfeda3f94b9a2599f6",
+      "en_sha256": "e31d128422589e177b0f1332d3c32d6dde2fe3b61240366b2f275a2988135595"
+    },
+    "dataList[id=44].content": {
+      "pl": "I po drugie. Nie możemy wyciąć czasu byle komu… ale twój wyciąć możemy.",
+      "kr_sha256": "060e82eed99df800fd4d78d0c2c1a47354bf264dd29c7b6e3946481bad6dab24",
+      "en_sha256": "f3f21c45a90e185cf781086bd205a44eaed4ef6db2ec7b4a8ecc44ce34919526"
+    },
+    "dataList[id=45].content": {
+      "pl": "Bo ty teraz…",
+      "kr_sha256": "517213148ad76e09d823506d8a399010561b165ebafb188bc82ca8e0a34551d6",
+      "en_sha256": "590da73d3e0eba0c16ae7a2e05350e80bd011bef19d7603b6649f45b2e88fc28"
+    },
+    "dataList[id=46].content": {
+      "pl": "…się nudzisz.",
+      "kr_sha256": "5ea6a5355bff1cc80d46125a11930e8cc2561331b182b8baefce7669351765ad",
+      "en_sha256": "23e2140b90826c12ef7b44fa8c786b100243738897ed4696de2dbe23f805c9ea"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Co?",
+      "kr_sha256": "a69190400ff25db9babd62e85a52280f400ca790b9348dd22c067efbb855b249",
+      "en_sha256": "139bd1fdc8ec7bb92c77db0720956363665e3250ae3ef1a867d206445b803a61"
+    },
+    "dataList[id=48].content": {
+      "pl": "Czekasz na swój moment, prawda? Zabijając czas.",
+      "kr_sha256": "4f09585ee8bb29569d9bb69393d026d323999ba0594ba3af24a193acb73b1779",
+      "en_sha256": "5c7d29efa9e43483c095d3eb28c0fa1719f91985b1e7f08f049c58bf80eef6f7"
+    },
+    "dataList[id=49].content": {
+      "pl": "My zabieramy właśnie taki umierający czas.",
+      "kr_sha256": "5ff7184cd0988e33e2e9a99bfbe6a96a786ed1d0105fe44d948ed53c4b7fc8c2",
+      "en_sha256": "19dfacffeabb40b4a919ac3a4d71569635a1a761137a917a46aa6bbd1363749d"
+    },
+    "dataList[id=4].content": {
+      "pl": "No…",
+      "kr_sha256": "0f2ddafc661c11103d59b6ebee399cddc238bcfd68e6a01323ade1f6f8bf222b",
+      "en_sha256": "08a70054f59e703ae5ee2bb185ba6951a0ee7e3798cd17e527fbf15e8bc6a586"
+    },
+    "dataList[id=50].content": {
+      "pl": "Ha… ha, ha…",
+      "kr_sha256": "54a96eae953d0c65764454de29c53c8ce4f3bce91e1add2e2902ee35edffbf2d",
+      "en_sha256": "4de3b76efdbd652aa2f615b95d430bcf1ca6fd18fc0a8e297fa5639c0a1d775f"
+    },
+    "dataList[id=51].content": {
+      "pl": "Jeśli zamachniesz się tą siekierą… może zdołasz odrąbać z nas kawałek. Ale…",
+      "kr_sha256": "e3320a957aab0c0b43822f051ca3908c8a2aa7c89be7a7a46f01ee0945bdcc0f",
+      "en_sha256": "a0774f996e8cb309688c5a647b6d885728219d8663cf55d92037d1c0265acf11"
+    },
+    "dataList[id=52].content": {
+      "pl": "…my także… możemy wyciąć kawał twojego życia.",
+      "kr_sha256": "db8fbc582584e95f2e82620b90cff87e5bd6751b49d9651ce7d58f0de0ba779a",
+      "en_sha256": "9b4cd5db989a6bbab1aae755f776d6e6e28d0b2e8dd72299c36d1102d9e744a7"
+    },
+    "dataList[id=53].content": {
+      "pl": "Obudzisz się za pół wieku, gdy zegar wybije czwartą po południu, jakby nic się nie stało.",
+      "kr_sha256": "873d8b1791f48032e4d3f6fc306843cd905f8fff4383a38f7346897a3474e632",
+      "en_sha256": "da74cf8d36026e0dfce36b03dc92deac0a89a5e4bf52db2a39ec58b63102acc3"
+    },
+    "dataList[id=54].content": {
+      "pl": "A potem, czując w pełni napływający żal za zabitym czasem i całą tę przepaść… będziesz powoli popadać w rozpacz.",
+      "kr_sha256": "2be9ad7d0f09d3694aac0c3f12709d1d708bd34a7448be16be3b7dbc1beba588",
+      "en_sha256": "92e524b24defe4759d09cae8279245d652479d92a9571c885fb1f83fca6e9be7"
+    },
+    "dataList[id=55].content": {
+      "pl": "Przypominając sobie każdą chwilę… w której się nudziłaś.",
+      "kr_sha256": "21a09574f5fe20b36a52d11025d91ad468f61dc626b00bf8cb8712f70dc6caed",
+      "en_sha256": "a849e22bb1454d9125f21587e7b2b3a9f7ceb92effc6a1c428d22a339fe6d4c6"
+    },
+    "dataList[id=56].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=57].content": {
+      "pl": "Masz przestraszoną minę. Taki wzrok lubię ja… i lubimy my.",
+      "kr_sha256": "f5127c441c575d251df5b4911ad4c4e7d5c3a5b713fbf076bfb4761fb8e0fd5c",
+      "en_sha256": "db5e4a0446d3879a18ba193fb6200ffa02a036deb04c162c79f2b9f9e2b9ffbe"
+    },
+    "dataList[id=58].content": {
+      "pl": "Zostaliśmy tylko my: skamieniała Rodion i ja, który nic nie mógł zrobić. Nikt nie był w stanie zatrzymać wymykającego się Rozpruwacza Czasu.",
+      "kr_sha256": "6482f26f9f32b3b8726415c4847c49bbcc92ba9d36b82afaffc8fb4107655708",
+      "en_sha256": "f15a04f846fd43d4a25bd4ea5aec1f598e7b3a23e0b8a793e9d99b23f3936ef9"
+    },
+    "dataList[id=59].content": {
+      "pl": "Gdzie ten typ?",
+      "kr_sha256": "28346d2df66f0d458b2835e06a50c4d7758998df34c41b95bc915eabff8236ec",
+      "en_sha256": "0778064513da17d4b96baa24e670f67b4985a0931071f382292d72413cf62c43"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Rodia, co się dzieje?>",
+      "kr_sha256": "a7cf9d5dff686e0097896057afb5c7631f6dbc53bfa84bfbaa79e25a85241c68",
+      "en_sha256": "3ac64c11b39f8f7430b908cbd9ca5eaeff2d0859cfd91ab61f6301f91c94716f"
+    },
+    "dataList[id=60].content": {
+      "pl": "Ja… myślałam, że sama go złapię… ale kiedy stanęłam z nim twarzą w twarz…",
+      "kr_sha256": "0c0144862c406a78ba1e871da92650eca1a8d71b86219cf3789be8bb38a14177",
+      "en_sha256": "9094502388e9004ebf1f49b92e5652c8e2fe200bdd0a5cf47f541b1c57e46b0a"
+    },
+    "dataList[id=61].content": {
+      "pl": "Tsk. Wypuściłaś go?",
+      "kr_sha256": "6f8d4c7ddf3e7ec925e4d418c9896e94642c94726339e105659fbb53fb3ba1e4",
+      "en_sha256": "c38ca1e96c51e99db64fc96c7e2c6913ae321642230b28aeac66e2c7327c277e"
+    },
+    "dataList[id=62].content": {
+      "pl": "<Groził jej. Że zabierze jej czas…>",
+      "kr_sha256": "2da0738a615646c71c156c9786e234b741755e9dc9379bf9e7b94ea9a090333a",
+      "en_sha256": "ed178d02d0b755e229ca8dc83fb98918cd9b08e7a359b84c8334b96f88ad496a"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ojej…",
+      "kr_sha256": "a8bbf03cc16bc6aeb02aad1a3648c1359e330bd32db41afab372298ebaeeda11",
+      "en_sha256": "b7f171afa1a909261aa1514f0ad7790d41bd32872630743453b56707f5f26fcf"
+    },
+    "dataList[id=64].content": {
+      "pl": "I… wiedział. O tym, co ja…",
+      "kr_sha256": "f3b70042d573f7ca415ea382f78a777286a422d5bd10a95fac0400452549adb3",
+      "en_sha256": "c099b41b90abc404032523093dfcd2354c56c6806361018a93c5e4fbc68969b8"
+    },
+    "dataList[id=65].content": {
+      "pl": "…Nieważne.",
+      "kr_sha256": "68673f48a326bfbb58abb63d9bb0a7802dcb9d68175918ec3c4df014230e15b3",
+      "en_sha256": "11b5242bfa67e51b579282d87ebcdd6e65228e80daf90a116dac69a7b0cf7e53"
+    },
+    "dataList[id=66].content": {
+      "pl": "…Rodion najwyraźniej postanowiła nie wypowiadać słowa ‘nuda’, tylko je przełknąć.",
+      "kr_sha256": "dbe537a0d39dc76c7481a59dc8a8598263a796994ad390698adb61d01f73ed7d",
+      "en_sha256": "044632da594779a59f340c22128b923c33b394616942a03416de692a2266aa8a"
+    },
+    "dataList[id=67].content": {
+      "pl": "Żałosne.",
+      "kr_sha256": "cd18f185d9bdac5a9dd4c96729c9758dd0fff5616b21d93168fab4a5ab7f381b",
+      "en_sha256": "c84ba45f366b2deb69079f848940d66aa174da7bcb9337aa2d5c2a35e5ea9e5c"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ryōshū… W przeciwieństwie do twojego mój czas jest… cenny.",
+      "kr_sha256": "34fe9d20297ffee6bc6a2071ae5c3b51d5aa99a975663a122d426b3257d0230f",
+      "en_sha256": "4eb7e4e4e7066aad05718bab324c117a23b91fdb0aface3f88acc4e41fd34cde"
+    },
+    "dataList[id=69].content": {
+      "pl": "Nie przyszłam tu, żeby tylko oceniać tę sprawę na wszystkie strony, ani dlatego, że ktoś mnie wypchnął. Zgłosiłam się, bo naprawdę chcę ją rozwiązać. Nie jestem taka jak wy.",
+      "kr_sha256": "52245557f7950bebeb1154ab4006e220db8de8fa6bc04f0a63f530970b01e832",
+      "en_sha256": "3735b00cfea27ff9ef22130522768f9ea2feebce68e5887fc8703e4d7d61be2e"
+    },
+    "dataList[id=6].content": {
+      "pl": "Jak myślę o Sonyi…",
+      "kr_sha256": "0c6592b235e13366bcf15884108f623bf759e129ce68822c1c6c36570e1ae3bb",
+      "en_sha256": "e649f388364a78f18292b0c6159e92d404203883136b389bb7809a76c6edf6d4"
+    },
+    "dataList[id=70].content": {
+      "pl": "Bałem się, że Ryōshū zaraz zamachnie się na nią pochwą, ale ona chyba w ogóle jej nie słuchała…",
+      "kr_sha256": "53d5eb30a3dfae46c66ed38787b380db947464cfb373ff41797d894707d1dc64",
+      "en_sha256": "f04331ed2d962be028719ecf75d89c0a7dd3613d7de49ed7069f34eedd021587"
+    },
+    "dataList[id=71].content": {
+      "pl": "…Banał.",
+      "kr_sha256": "82ad1523dc42ea786af6375d99af7ac1ea55a222e7ccca13f9f39461b1b5dc34",
+      "en_sha256": "10f529785b7202e9a5d05caae93be36abc651b1b199f5256b4021107296d6666"
+    },
+    "dataList[id=72].content": {
+      "pl": "Zapaliła tylko papierosa i wpatrywała się w wieżę zegarową.",
+      "kr_sha256": "87d2cff7b998966a4e0a2cc3a58988f3a51922b38a548d77d004731fabd727e0",
+      "en_sha256": "3ed6c7f9df547411f0dfa448d952e30bdeabb4d5b404edb028ed55da2ef6f49d"
+    },
+    "dataList[id=73].content": {
+      "pl": "Czy można to nazwać szczęściem w nieszczęściu…",
+      "kr_sha256": "5d8a9904f7f77b96bd452581ee763b5c0bf69715ecb970b489a56fbab7bcf349",
+      "en_sha256": "dfc2364ba5538b86d8130e055653904aa96285cc5526fe678318e343d3591ab0"
+    },
+    "dataList[id=74].content": {
+      "pl": "Rodion…",
+      "kr_sha256": "2887de6d3847f27bc1b8b302337438529c750486bcaaae6a21447e740c6dc766",
+      "en_sha256": "84d1046d02e5047a788458887ea5ca3abdaf7634f8d211c168182bde59fb5330"
+    },
+    "dataList[id=75].content": {
+      "pl": "Przepraszam. Chyba mam już dość udawania tego głupawego uśmiechu…",
+      "kr_sha256": "64fdd43b588ef47aa7c673f687518747a69edbfce1e35855bcd90f973beccbe8",
+      "en_sha256": "99f96fdb6e3c3d81f0f9b05ab039b83da2dce98265dd843b09ad72d8ad123076"
+    },
+    "dataList[id=7].content": {
+      "pl": "…przypominają mi się rzeczy, których nie dałam rady zrobić. Dlatego.",
+      "kr_sha256": "842e57621296388cda3dc9e20864ec0e1350942d80b65f85297f77fb91a988f9",
+      "en_sha256": "9563201559fe8ec5e7b694fffff5d0039d88e96b568c9d7fb6093d2ccede0cca"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Rodia…>",
+      "kr_sha256": "33b98ed9e972f795dd8e730cfe8a907136ad685112423d5cd66f6f52d36af9a0",
+      "en_sha256": "567d566fff4c76d694ca943dc07103eaa86ade9c8a8d1bbbd8038cfbff0a9b2a"
+    },
+    "dataList[id=9].content": {
+      "pl": "Aaa~ eee, nie, nie! Przecież mogę to jeszcze nadrobić. Ale by było, gdybym tak tu, raz-dwa, capnęła sprawcę.",
+      "kr_sha256": "da7de48b7f1adbdecee13986cff2dcef644a37e31afa6d2ff08f70330614df53",
+      "en_sha256": "e5fb4800138599533238519b2de1ed6e0367c29aedd8eb148310949fcee77503"
+    }
+  }
+}

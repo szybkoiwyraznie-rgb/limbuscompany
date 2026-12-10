@@ -1,0 +1,139 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tak jak mówił ten Rim, Złotej Gałęzi tu chyba nie ma.",
+      "kr_sha256": "76b72b5735623976ef5a4852041c53fe9ceb0741ee1a5dfa19190bcfd1a95e19",
+      "en_sha256": "5eb6f349adcd99a86de0e1cb9737cf6a9e85c4b9e28ea78bb21914b695fbab53"
+    },
+    "dataList[id=10].content": {
+      "pl": "No, może do ciebie jednego nie miał.",
+      "kr_sha256": "ec47889cfab31d3217677e5df57b008bfe608378fe6a5e5160928f5e83e4a159",
+      "en_sha256": "9bf6c418cc474ce5f9d00336f179a294e492551d3b4126fa0064c11231e8ca2c"
+    },
+    "dataList[id=11].content": {
+      "pl": "Kierowniku, nie ma żadnego dowodu, że temu człowiekowi można ufać.",
+      "kr_sha256": "b3749f992662d7abef3f3bee2445f3f4135cd908c2443d11e50cf659e7b50494",
+      "en_sha256": "b9a26b2af0a6e448a472cb605692078d1db02d798de6dcd7e8a7d676a5384556"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ostatecznie umknął, nie mówiąc jasno, jaki jest ich cel.",
+      "kr_sha256": "6f24c9e77cf0b07a5c760891873f0ce82c81c062bd821d950319ce2ae2a0061e",
+      "en_sha256": "cd23d846fcc5cd2d5949e77b2d34c089d7675cedf2c7cb40af4cc698d9389b6c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ej, przecież się znacie, coś tam musisz wiedzieć. Nic?",
+      "kr_sha256": "d000a02c20c705e64ae9185fde542ff9c5931058bcce9e407985c8b2a5319b28",
+      "en_sha256": "2964cc272214ae6de3d1b581e0fa2f9bed11ac771d4960e1feb17bf148e6ba5f"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tak bardzo się zmienił od czasu, gdy go znałem… że nie umiem się w tym połapać.",
+      "kr_sha256": "6ed5c26dfe3885a1bcf8ec6fa27bffed2cc21916c3b378497c3df5729be6ceb0",
+      "en_sha256": "c37cf94694c59029775dda38366caf815d7913702dcd336ea4445d732416d279"
+    },
+    "dataList[id=15].content": {
+      "pl": "<Na razie… wynośmy się stąd.>",
+      "kr_sha256": "6eea4c46e94605df11d51ddce558aa44a6d1e42766285c42a04050941844ea4e",
+      "en_sha256": "5bde46e2866233d593890397f321069cae906b7704ca6cdf76d2a411a05c84de"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Wygląda na to, że Złotej Gałęzi tu nie ma, to pewne…>",
+      "kr_sha256": "612f68916ae4dd7eb756815699eb6ff133a33be28da98217733603137f94eb16",
+      "en_sha256": "f643b68be4be31fd05ac9a88bcc7f71818ea9d48afeae2acfdf9e1f6fadfea6d"
+    },
+    "dataList[id=17].content": {
+      "pl": "…A co się stanie z tymi, którzy tu zostaną?",
+      "kr_sha256": "3a597e3ce1e97cb68c8005fca81c86c2492bc4f44eba756af9026353a91662a7",
+      "en_sha256": "0f5bb01e29e84106acfd4e29422fc693a4903cc1cf72205b24d268e8e52f837f"
+    },
+    "dataList[id=18].content": {
+      "pl": "Nic na to nie poradzimy.",
+      "kr_sha256": "97b8414212a34c619dce78125d99036196beeef893a292942d0b1005ab98f4ee",
+      "en_sha256": "01a79da9ec65842e8ebda374c4f687487c30f79085ea54640fc015671c4225cb"
+    },
+    "dataList[id=19].content": {
+      "pl": "Wiem o tym, ale…",
+      "kr_sha256": "b252fb313a44b51893abc503c53a92c4e8a1129478a247fb58887185832743ff",
+      "en_sha256": "d85cb5cb8607a1aca29db0667dafc0e9aa65bfc4edc672ec705089e8a88bb2b9"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ja też niczego nie wyczułam.",
+      "kr_sha256": "38cf05d8660db6f158d212020bc5340b51813d042d354f6cdd5aeec34b425a40",
+      "en_sha256": "e5c2a9d74cdcc2e784a90cb0a16db270d0439aeae5fe08f8bc6ef247e6d4f086"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Mniej więcej wiem, co myślisz, ale z czego trzeba zrezygnować, z tego się rezygnuje.",
+      "kr_sha256": "890669e5901e1c7fbf8216f40b59102dc2ff0e0d7d24d5f97761c7c7623169ea",
+      "en_sha256": "4f9861ee8a9d1e8260d6a2d41149e4f5630515e4b02e4b92a70a8bc26be455a4"
+    },
+    "dataList[id=21].content": {
+      "pl": "Na niektóre rzeczy jest już za późno. Tego mnie nauczyło życie.",
+      "kr_sha256": "912194aa94483f08f2b19934705d24c7eba556af6fab9e6d5b7e8a8d547aa358",
+      "en_sha256": "5bd70230588e56859fd0578dcc37e3e7866f8e31342ae120b2299bfd881d5aec"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Pojmuję.",
+      "kr_sha256": "2bdf3a9b19a902dfa70df327396cf4446f97143e76452f1258f21fafd36aec2c",
+      "en_sha256": "acc22abe4b488b875b55f8fe5fa5a975a91171f4f9f0525759a49cfa13f8e92b"
+    },
+    "dataList[id=23].content": {
+      "pl": "A to dopiero! Kto by pomyślał, że umiesz kogoś pocieszyć?",
+      "kr_sha256": "1d2be64bc1b8c8f71eb15333fd7a52d58624ca5b3fe8682575c50bbf1e1cd7d3",
+      "en_sha256": "d8164d46a4901b2f912ef4272bf28b394979287f54c5edc100fd8bbe4fb3a573"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Kh. Lepsze to, niż patrzeć na tę jej minę.",
+      "kr_sha256": "f854d99e8aede0a4ab5c34d0e5ee463849356af2e96b48868b03e56232c82e2d",
+      "en_sha256": "19e112a3fa47da5a6f2e576e64dda77351da25dff09fa3750f3a92c687651a99"
+    },
+    "dataList[id=25].content": {
+      "pl": "Nie zważając na ich sygnały, których pewnie nigdy nie zrozumiemy…",
+      "kr_sha256": "76a0c6bc49976212c03d968bbd3243605764bf171de149205e3317e247a18ba6",
+      "en_sha256": "f1a542cc6b612f220c832921bbb6cdcb719a3c0090a45dc7fd1680fa2d90dd58"
+    },
+    "dataList[id=26].content": {
+      "pl": "…wyszliśmy przez wejście z filii.",
+      "kr_sha256": "f0a2502d62b1131f7c1399b8c777b3a5adcd54a1f5f92260b8590efd16aa5ba5",
+      "en_sha256": "eef5172b8615eef48740e7c53d5899eb308bb26ffef57064dfd12fcd85a51440"
+    },
+    "dataList[id=2].content": {
+      "pl": "I co teraz… pan zrobi?",
+      "kr_sha256": "a2741db460f29b04f3a0244b59309e3e9b2fd41bcb00a7db3229172739d0151d",
+      "en_sha256": "2df67b46af1001a53148e776ffcd6b8d558cee83e544902ab1026a79835600c9"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wszyscy w filii poza nami wydają się skażeni.",
+      "kr_sha256": "b59c388a97cd1f4bd3ccfb79fadafae69988cbae03748b84564bd410ffca32b2",
+      "en_sha256": "d8cbccafa46614ff033d9bf6aff08900630007fe96fdaceea28a826e7117bdbc"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ten cały Rim… skoro ma ten znak…",
+      "kr_sha256": "c629649f5d701c67d49560d57fd5e278d5039233d4a1fcf5409ef97b633314c9",
+      "en_sha256": "1d8d1be4ae9e5b74951e3936ee6db64d66ecad029a1e37be5867c70724620a84"
+    },
+    "dataList[id=5].content": {
+      "pl": "…to jest kimś podobnym do tego latającego niebieskiego smyka, którego spotkaliśmy ostatnio… Czy to aby dobrze?",
+      "kr_sha256": "36443ed35f8fccb546bab7ec59ff9af69025e387cc86d06f63cd20a04ce0816d",
+      "en_sha256": "a27df9d1b1d3e6c5745c4fd166694f34d235c0e98b98f8a46d4e48fd850f0959"
+    },
+    "dataList[id=6].content": {
+      "pl": "Faktycznie… jak spojrzeć na skutki, to nam pomógł. Choć podszedł bardzo cicho.",
+      "kr_sha256": "956141ea2ab7f7139ff6b0628ea4922c595ac4d499c4bfc2bfdd219efc6b1253",
+      "en_sha256": "b9eeb3a2939ed61e74cfb1e1bc73ec68d22afc04bcc4fd3ddbfd03543876f9e6"
+    },
+    "dataList[id=7].content": {
+      "pl": "N. D. Z. Co niby mogliśmy zrobić?",
+      "kr_sha256": "40b1a5231a1f6dc0d74b837072f293208eecad01d9b68863cf9c4fedaa871d9a",
+      "en_sha256": "13ba4fc78a7d92487144ae903ab4958b839e9a0d85220a8d4b51173ebaf3a909"
+    },
+    "dataList[id=8].content": {
+      "pl": "Racja. Pewnie i tak nic byśmy nie poradzili.",
+      "kr_sha256": "d63f98b94dba5932fa8573495e8e81198f80afef4701290fc6f03e3528f16a08",
+      "en_sha256": "2be6eb5051952554ec7e2ab393f8a7760f1b69f4429dffbf3d561896354dfd9c"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ale… Demian chyba nie miał wobec nas złych zamiarów.",
+      "kr_sha256": "72c61503ee14015eb142a2df2177f2ee5cd278cb5ff2b17da147cc77bbb9be68",
+      "en_sha256": "3b90d9f467bafe609d2c34799aa477a8d8df7722877de77c52160b4b93e40352"
+    }
+  }
+}

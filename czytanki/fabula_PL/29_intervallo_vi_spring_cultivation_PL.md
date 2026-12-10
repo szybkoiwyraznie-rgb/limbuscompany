@@ -2,7 +2,7 @@
 
 *rok 985-01 · H Corp. · Dystrykt 8*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 44 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 43 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -910,7 +910,7 @@ It seemed that Wei's rather funereal voice wasn't just out of his concern for Xi
 **Ishmael:** ... that exploring isn't always limited to adventures in the physical space.
 A few weeks ago...
 
-#### Aboard Mephistopheles, Past
+#### Na pokładzie Mephistophelesa: przeszłość
 
 **Ishmael:** So I'm just here to fill in, since this game needs a certain number of players, but...
 **Ishmael:** Really? Can you really call this tabletop game an "adventure"...?
@@ -1850,7 +1850,7 @@ Unfortunately, the plot thickens...
 I hurriedly unfurled the paper.
 **Sinner #1:** —the truth of what transpired.
 
-#### Aboard Mephistopheles, Past
+#### Na pokładzie Mephistophelesa: przeszłość
 
 **???:** You ever find yourself wondering?
 **???:** Wondering if that crackling fire-like thing on top of the manager's head...

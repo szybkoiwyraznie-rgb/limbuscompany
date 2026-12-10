@@ -1,0 +1,314 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Miejsce zapisane na kartce od Cesary okazało się czymś w rodzaju pustego placu w Zaułkach.",
+      "kr_sha256": "a2d877ccd3ea5666b378c130a575fde3683009aa098ee56063fc728ca0edc3c0",
+      "en_sha256": "d87e1526fc770173f81c07dbcb03c0c79c5d2b1a4c11b7686184ef0db4985063"
+    },
+    "dataList[id=10].content": {
+      "pl": "No to co… zajrzymy do środka…",
+      "kr_sha256": "33743d9b1b782be255f370b1b3e7ed8c0c7a98862b39736b706797306f41c3fc",
+      "en_sha256": "6498d1ae3633e9e95c3df03d0c99a92ce860695fdc44e8c94ca43e5a8e09429d"
+    },
+    "dataList[id=11].content": {
+      "pl": "Plac był oblepiony taśmami i tabliczkami ostrzegającymi, żeby się nie zbliżać…",
+      "kr_sha256": "b8439d36beae450892a37a6c05f00a2f5b7e0fe3d4bf13928a5b4c3d20eab5a6",
+      "en_sha256": "bde7e87d8f56fbeb821282a17832fca7774752ba53fb1f680cc75f56ceabe422"
+    },
+    "dataList[id=12].content": {
+      "pl": "…a gdy wyciągnęliśmy ręce, żeby przejść pod taśmą…",
+      "kr_sha256": "e2427f9b9d4ab1e222e67c84a24249c44651c469206fc84ec452834828cfa496",
+      "en_sha256": "a663fda5045d9c082082ca9adfa3cd2c23ea18793410bbbb0285181d33cafcf9"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ej, ej, ej!!!",
+      "kr_sha256": "166161434894d1f5a6069716349b82563c0bf1500f39aeb9a6b328b20b6171ec",
+      "en_sha256": "bca8105c4e2ac9334ba9262bcdd7dc1083cc179c9937d95d5470011ee15e8eb1"
+    },
+    "dataList[id=14].content": {
+      "pl": "…od razu powstrzymał nas czyjś głos.",
+      "kr_sha256": "1cc9e80e092638aad240dc154e2498712e535f482c0b1258658314a1f0015093",
+      "en_sha256": "826d1827ef400a389b701b2d0f4f36b8714019c4d2c9cdfd8d938820aa5fe8c1"
+    },
+    "dataList[id=15].content": {
+      "pl": "T… tak?",
+      "kr_sha256": "baeab7c6229d493bb2f044864cbfb33dc83d7fd774b13800a6732ac7df10a497",
+      "en_sha256": "3d2dd920bf44688d1c2c69a9e34ce132846ffd70bb72d89ff2209e2e8a1cf3d0"
+    },
+    "dataList[id=16].content": {
+      "pl": "Słuchajcie, mówię, bo chyba nie wiecie, co jest grane. Tu nie wolno tak sobie wchodzić, nie wolno!",
+      "kr_sha256": "9ff6199f192d00a8099fa64cd0699c6d2343f95911c0f3d7b0cdbf0d060c9ed6",
+      "en_sha256": "92b3f2845512d85adb2fbd216508cc234a1e10a6c1f2a8b3b8026884f8f2b988"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ja i wszyscy, którzy się tu zebrali, jesteśmy Fikserami, kapujecie? F-I-K-S-E-R-A-M-I. To strefa operacyjna, cywile nie mają tu wstępu! No ja nie mogę, jak ta P Corp. tego pilnuje.",
+      "kr_sha256": "bc80c74d23ac5ff154553cc1069e7a262b81806089ed4cee74300378ea25f6e0",
+      "en_sha256": "6ba838f96d57019bdf075c3e2c83c900c50139ff28982f58adc3a389c6fb6898"
+    },
+    "dataList[id=18].content": {
+      "pl": "Chwileczkę, co jest? Czemu patrzy pan tylko na mnie…",
+      "kr_sha256": "ac82158fe9e2961479008f70924e9b697f841620b6b4c9622b40e2df777028ca",
+      "en_sha256": "fbaf0acb95d0a41a6ab4a83d18c888a8b18201b66080bd2bb213011ca8ba8a7e"
+    },
+    "dataList[id=19].content": {
+      "pl": "O, czyżbyś się o nas troskał? Nic to, nic to!",
+      "kr_sha256": "ee25a2f25664bc482316d080b5228190ec3386d807fd84e8b585d229e4193e6a",
+      "en_sha256": "680bec9ef606e36b429969c0a8589696b09475ce51573d5a3b4bf062df58e438"
+    },
+    "dataList[id=1].content": {
+      "pl": "…A to co znowu?",
+      "kr_sha256": "6d6a3bbda82bb03c300eab1377e30b8d1259eeebf98182a7f184f9cd78516a02",
+      "en_sha256": "9e1edd2518c65cda070ce6dc963d337678a9552b668a600b1e3e47659943947d"
+    },
+    "dataList[id=20].content": {
+      "pl": "Choć Fikserami jeszcze nie jesteśmy, sercem, co gotowe jest walczyć za sprawiedliwość choćby za cenę życia, nie różnimy się od was ani na jotę!",
+      "kr_sha256": "7d1ed2e29afd23fe35bdff46c192dd86f2226d896d64fe3f08f4a2c7044ff8a4",
+      "en_sha256": "8b3af2c7a926bd8831cca9ff033121d0b28a649d34a989bb50c9ae83b7a20e6b"
+    },
+    "dataList[id=21].content": {
+      "pl": "Don Quixote przekracza zamaszystym krokiem taśmę i wchodzi na plac.",
+      "kr_sha256": "9f8ae12252fcfbb2ea89aa689c3e16730245e069367698ce35c72d1dbbbaa901",
+      "en_sha256": "fc12aa649bea5fb3980dc1acbf09278ddf09cdc0e13c9064280ac5279975e9c0"
+    },
+    "dataList[id=22].content": {
+      "pl": "Eee…? Wiesz w ogóle, co to za miejsce, że tak wła…",
+      "kr_sha256": "9f9d819da2c5b266caa84c015833e758a7dfa3999c3f309c95ac47f07f23b4d9",
+      "en_sha256": "d951bef184fc6ffe57e4a715057bd8afdcb0bb86ee44523bf17b0243a6cfa09a"
+    },
+    "dataList[id=23].content": {
+      "pl": "Tak jak wy, i my przyjęliśmy zlecenie! Zlecenie na obławę na La Manchaland!",
+      "kr_sha256": "9b13ff3b30179eb106b2edfb63bd533edcf3ad10e0fc06294959fc7c49329e25",
+      "en_sha256": "96ae09d3f2fe87571b39c04df6beb6cb01d222f4b7be6a268a96efc73845c780"
+    },
+    "dataList[id=24].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=25].content": {
+      "pl": "Na donośny okrzyk Don Quixote nawet Fikserzy w głębi placu jak jeden mąż spojrzeli w stronę wejścia.",
+      "kr_sha256": "035b95b0f6c76641befe5c3a12b72b8400cc18694c8f12fecd7b39b83e68a490",
+      "en_sha256": "eef708977fc817c6b67cd73c141d98ba846ef52f2b6ce5a888d82034de2c44ed"
+    },
+    "dataList[id=26].content": {
+      "pl": "Patrzyli uważnie i zupełnie bez ogródek, więc Grzesznicy, czujnie się rozglądając, po kolei weszli na plac.",
+      "kr_sha256": "691b8cdeb068257dfae4fd670f3ec3d8c1931b438b9f8d051a1edf599cd895db",
+      "en_sha256": "d440d569525d7c6179a9046bf48d63776ac4b774cff1045b45ab6adf2282068b"
+    },
+    "dataList[id=27].content": {
+      "pl": "Wtedy w naszą stronę ruszył wielkimi krokami jakiś Fikser z ogromną bronią.",
+      "kr_sha256": "93992ebf8013b61c9001f2bfb6d91b291e61a2c94f9eab75c47eac56ca792dac",
+      "en_sha256": "8caeaad1c0e6859896180d682893c480504f5437528f003488b9547e31c36d0c"
+    },
+    "dataList[id=28].content": {
+      "pl": "Wy też… przyszliście na polowanie?",
+      "kr_sha256": "57540d7e25264c1a90680eb16b9695756e58e4e12ed17ad91918dd7c23f97a5f",
+      "en_sha256": "9a91cc7675d6e6bfd2cb96d7941ceac554eae274776163ba3d8bf1aced6a5d60"
+    },
+    "dataList[id=29].content": {
+      "pl": "Eee… eee… o rany! Przecież zapomniałem przejrzeć broń, nie ma czasu na pogaduszki, lecę ją dokończyć!",
+      "kr_sha256": "3dd15793fe3ac67b03744915f528eda88622bc7635c147ea413fdf973b8bf2da",
+      "en_sha256": "b2fc19aee1cdee3ace44b958e57f01567f90164ceef06733924dc20620ac5d24"
+    },
+    "dataList[id=2].content": {
+      "pl": "W Zaułkach budynki stoją zwykle cholernie ciasno, to czemu akurat tu jest pusto?",
+      "kr_sha256": "7739f28249c72b80191f5f2b856551c9d9178803b794a56023dd56d619c85a2f",
+      "en_sha256": "8a1da03f8e42847b937cf36eba7535d32642c16e7897f3fe9ecb787e9cdfe2bc"
+    },
+    "dataList[id=30].content": {
+      "pl": "Delikwent, który przed chwilą tak się wydzierał i puszył, czmychnął, ledwie wtrącił się inny Fikser…",
+      "kr_sha256": "a204b3fe60042a235c737efefd4c79e707ed0fdb5baae70806fb6fc45e063836",
+      "en_sha256": "dce5163e105b14a1ad6f11ae1d7f9d5a52bb9bbaf18ba76094ee461615ecfae3"
+    },
+    "dataList[id=31].content": {
+      "pl": "…a pozostali Fikserzy pokręcili głowami i odwrócili się od nas, jakby wiedzieli, co zaraz nastąpi.",
+      "kr_sha256": "6b224bfa4945b58e806c63827e7d033bc9ad546e6d950c72551d6b3c0b5d4011",
+      "en_sha256": "62854a80cb29753629d9bd5a04eaea4354a92cf1a456b6732895cd9ed95b55b8"
+    },
+    "dataList[id=32].content": {
+      "pl": "Na pierwszy rzut oka nie jesteście ze Stowarzyszenia, tylko z jakiegoś przeciętnego biura, o którym nikt nie słyszał…",
+      "kr_sha256": "f62a6bfbf3d85d68ddc85f138140b29b9e2c0eae4ecfae678595625743a8c9fb",
+      "en_sha256": "07d7090271aa62d6fa935a9f894b89b9b37fc579bbf79a75d314ee1169f178ef"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ilu was tu jeszcze napełznie? Jak tak dalej pójdzie i ta zbieranina będzie rosnąć, to boję się, że z nagrody za obławę zostanie wam w garści najwyżej reszta drobnych.",
+      "kr_sha256": "414b0a36a6d42977d5ceffa3d88f906de213543ec41979dc58b6f7cdd29c4e4b",
+      "en_sha256": "14e98e27a32b2295e4387d8e71a59ffb38461c5cb101e1358730261f28fb8555"
+    },
+    "dataList[id=34].content": {
+      "pl": "…Ledwie przyszliśmy, a już drugi typ się nas czepia?",
+      "kr_sha256": "6969ea20325888b7ad3e0d27fb8a49c9af6abf3152e5b62ff6a664565165a7f7",
+      "en_sha256": "90ed9337e51e26a5625a878f2fbffa5262dc0f102ba6b52b890885291762cdf3"
+    },
+    "dataList[id=35].content": {
+      "pl": "Na odzieniu stoi wprawdzie ‘Biuro Łowców Kłów’, ale łowy na kły oznaczają przecie…",
+      "kr_sha256": "3d41557b1af61f1c3a0a0528785fd9d7df1a10bd498c3124fe23ab74e17263da",
+      "en_sha256": "96fbb8522874591ec27f1971d25ce093a77a530a78ea86778e5043c313c12e3f"
+    },
+    "dataList[id=36].content": {
+      "pl": "Widzieliście kiedyś choć jednego na własne oczy?",
+      "kr_sha256": "628df112cf8b558f49d6424802d60fb41d6533be8516eafc15eed0977aa68ed8",
+      "en_sha256": "41ff743dec15a71bc9e6e54abd8d074578d82a28db47efbf8f693fa51f612535"
+    },
+    "dataList[id=37].content": {
+      "pl": "Czegoż to?",
+      "kr_sha256": "9b6247d195b6695e90335f377a5a9f81f886de3e72ab188bb2cb821dca14e72a",
+      "en_sha256": "1954304f90640d26ea53f3b475f960847716ff51376f7ac3b3dce178ddc21a6f"
+    },
+    "dataList[id=38].content": {
+      "pl": "Krwiopijcę.",
+      "kr_sha256": "cf5813edfa1c57c922f919936c0ee9557dddfb0fdee92626db42ffa1628976b0",
+      "en_sha256": "fce875bd8cbc13e5bd059ca4421a4b0f6c0a17973f5aeae880f038ea3176cc99"
+    },
+    "dataList[id=39].content": {
+      "pl": "Krwiopijcę? To miejsce ma coś wspólnego z Krwiopijcami?",
+      "kr_sha256": "b44b651f7609b668d7788c290b6c0adf8e2a1a695ef43550225efbc6470bdb54",
+      "en_sha256": "0bd7e5409b2834bdaef2bb8b2700f8b51061f768d39507ad059b9bba1fbfa8f3"
+    },
+    "dataList[id=3].content": {
+      "pl": "No właśnie, w Zaułkach rzadko kto marnuje tyle ziemi…",
+      "kr_sha256": "665d0891ce4979d4e6aecf6cc1de2f09be6f2c07d2dab8d6d12ebfbd17047e50",
+      "en_sha256": "cef2b6c6bf9d6f93174edb75d2897fb76fdf94754e0c65d7fb97be76ccab2e9a"
+    },
+    "dataList[id=40].content": {
+      "pl": "Nie przekazano nam, że w tę misję zamieszani są Krwiopijcy.",
+      "kr_sha256": "78942e8d08a190f2a4c2c7a50a6d7d217181feaae6dc599cdff6435f649ebdeb",
+      "en_sha256": "014128f2587f48b7839f74bd569bce321e6ffd6103fc87dfdf9f80bd87b2efd0"
+    },
+    "dataList[id=41].content": {
+      "pl": "No proszę. Ci też wleźli tu, nie mając o niczym pojęcia.",
+      "kr_sha256": "567e9eb899fdf31f7952f554b22198e856a5d91d0d76c92ac91c5f419b77bc8c",
+      "en_sha256": "235ee66c8266e4f0930ca12f6c0555866ee8781f991daadd90072e7916155e1c"
+    },
+    "dataList[id=42].content": {
+      "pl": "Krew mnie zalewa, jak widzę takich jak wy, co lecą na łeb na szyję, bo widzą tylko forsę, a o niczym nie mają pojęcia. Nie dość, że przeszkadzacie w polowaniu na Krwiopijców, to jeszcze psujecie mi całą frajdę.",
+      "kr_sha256": "d77c3c70f10c0272cf4c1bf02a10b854e1bde7a977bcf9501ba6f9c44d276333",
+      "en_sha256": "5166013ac3857474d1d3682958524556225d9540557122ee40d8eb8858fc466d"
+    },
+    "dataList[id=43].content": {
+      "pl": "Ej, a co? Źle jest przychodzić dla forsy?",
+      "kr_sha256": "282fea61293905db0d8940526b24826d061cd66e21d8151628feb30b9d530769",
+      "en_sha256": "eac0d7adec6de978398131f873bb0b3891b52ff5ae63ab73b771147b44cb6251"
+    },
+    "dataList[id=44].content": {
+      "pl": "Rodion, chyba tym ludziom nie chodzi o nagrodę za obławę, tylko…",
+      "kr_sha256": "d13066712565a08e68b9c279f2c929a133618340080cd719e7f8e8f32ad80bea",
+      "en_sha256": "629541bf189f94d1e85be9742ead82c778948bd9539f4ff47d2f89bf3690e6a8"
+    },
+    "dataList[id=45].content": {
+      "pl": "Tak, to ludzie, którzy nadają tej sprawie szczególne znaczenie. Z takimi jest więcej kłopotu niż z tymi, którymi kierują same pieniądze.",
+      "kr_sha256": "37e0a9e4a6a75c6ea7f98baf759eeb5c0ecf22326a6791c7ce060eb269934d7a",
+      "en_sha256": "ea245371c28886a7e500b0e7a6ab1cd6396501e0f4c5125e943fd1102962a68c"
+    },
+    "dataList[id=46].content": {
+      "pl": "Nie zamierzam wykonywać zadania z bandą, która nie ma pojęcia, co znaczy stawić czoła Krwiopijcom.",
+      "kr_sha256": "091826002c435fb47534cc4ee22080b47ebcee2e139809f76c0f9ee47ddf2486",
+      "en_sha256": "cef58d78fe9e1de962ba634efaffd4cda2631a54196ec7f83171b1f06589bb75"
+    },
+    "dataList[id=47].content": {
+      "pl": "Z.P.",
+      "kr_sha256": "8029fd0184d0b928b622c5baaeff1ff5fa72efc824c67e4e395b03d4ae564f59",
+      "en_sha256": "b6e439f155deace5d3e0c6bc8aed260adef59280f0f7fcee82a98d6ea88f7784"
+    },
+    "dataList[id=48].content": {
+      "pl": "…Chciałem to zignorować, ale ciekawość bierze górę. Co powiedziałaś?",
+      "kr_sha256": "4ae8bfbefa009b701e28bbb943fc690960b4437af5b4c579e4cab10faf8a5b87",
+      "en_sha256": "8b04a65ff563c3fb3b01f94cf9837332d1ab08a5858798d3e8730d874068e92c"
+    },
+    "dataList[id=49].content": {
+      "pl": "Zamknij pysk, ty pozerski gnoju…!",
+      "kr_sha256": "064da8f9beb503d417b2b00b5fdc17ccd3754800e696571f31e7b9e0710f89d0",
+      "en_sha256": "26efa44b55a65c6af5cdccff26d6fa2d5025b7abd4956e37b0e938542385d5e9"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nie wiem czemu, ale na budynkach wiszą też tu i ówdzie transparenty.",
+      "kr_sha256": "4417e2b39005cb06818916b67b8c9c50dfcced1dbd283b88fd3f5792745d1090",
+      "en_sha256": "b379e34df2313cdac39d2e3da9a0e008c52174846d7ec580cc3f2b658b2002b6"
+    },
+    "dataList[id=50].content": {
+      "pl": "…‘Zamilcz, płotko.’ Tak było.",
+      "kr_sha256": "dad62e233da0102a49214fc4788d5f79df4fb3670c4546a1ae04d005ec6d7ad9",
+      "en_sha256": "fc1e8857a2ad06b4a28a80758a176c05a84fda2e314a24ee5c31bc468bc8559b"
+    },
+    "dataList[id=51].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a90ef560548a29c5bd5141267db4e87ba1d2a82c4a8c3cd4eeeacccd21364f5e",
+      "en_sha256": "2954dd0273f1554dc2c0ffc9d441510779151e085e24b43ef349237ccb08f64b"
+    },
+    "dataList[id=52].content": {
+      "pl": "Tym razem chyba dorzucił pan trochę własnych uczuć~",
+      "kr_sha256": "52f92819fb95f7b435a691124f72923f34bdbd5546edb467659ed96dc8652433",
+      "en_sha256": "b8eccd8182618dc320fa4ba682f3b73d7d127f5432a121b125fc947c6917e393"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ale i taki skrót mi się podoba. Hmf.",
+      "kr_sha256": "2e0c8c02aac71b1fccc4d1079525d7cfdc1591044d6950945cd0a38fad49845e",
+      "en_sha256": "c5acd5659c81b93d26a06d2b8d72a6472393e61625f42a2a76e9c84fd4602892"
+    },
+    "dataList[id=54].content": {
+      "pl": "W-w każdym razie, my też, może nie tak wiele razy, ale mieliśmy już do czynienia z Krwiopijcami… i nikt z nas nie zasługuje, żeby nas tak lekceważyć!",
+      "kr_sha256": "7e9afbccf0b8cf2565c62091e52f81f02a0c0e8b071f2a64f22131057a0f8cb3",
+      "en_sha256": "537516d992f0dd493b1a8065d3bfac0ed7a107d05353011141acc7854ed43997"
+    },
+    "dataList[id=55].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=56].content": {
+      "pl": "Przynajmniej jeśli chodzi o walkę…",
+      "kr_sha256": "c00c33746f22057374ac290238e78d53a3e1bf5030d0809c6ffaf2076c80b080",
+      "en_sha256": "ad990d3a113b6b1693513b51ad119803ffa8b9db1e7a1ada3f4f11a261755d2a"
+    },
+    "dataList[id=57].content": {
+      "pl": "Było świetnie, ale musiałeś akurat zrobić tę pauzę…?",
+      "kr_sha256": "cf52f13ce1fd00b107fc078141c883d20ba3ed693f3c829dfd1684c2e71a1699",
+      "en_sha256": "0d0efd467db900659b20e33593d27bbe64aad080e42d69ce267193ec5092f04e"
+    },
+    "dataList[id=58].content": {
+      "pl": "Czyli macie doświadczenie w walce z Krwiopijcami. To zobaczmy, co potraficie. Czy jesteście marnymi amatorami, czy ‘prawdziwymi łowcami’.",
+      "kr_sha256": "8613316e71423a4f77fe3c4c2abd4f0403a9ccc29da4abb403b9799008d1cf65",
+      "en_sha256": "359f569ca81c01e7a16d1ca4e380aa8b5b190ad33d8085f78a603afc0ce106b2"
+    },
+    "dataList[id=59].content": {
+      "pl": "Co, haa… Mamy się wykosztować, zanim w ogóle wejdziemy na obławę? Mówię ci, że mamy wszystkie pozwolenia!",
+      "kr_sha256": "8547595ddacd064acc004fbf06e0a16ac7c0a1fe17f6b12c907435fc127557bd",
+      "en_sha256": "a58452a3b3710594c30d0a7b9bc8bc581ffc2d3918fce4935571f83a77c175ec"
+    },
+    "dataList[id=5].content": {
+      "pl": "Wy rozejrzyjcie się po terenie. Ja tymczasem pójdę z panią Faust spotkać się z osobą odpowiedzialną.",
+      "kr_sha256": "d585d89ec05deb170283ff9f391346db5c11c494033d7072430b8a089148f843",
+      "en_sha256": "163adf7fa9af3674e17ea37eabf8438045134c97e1e41ee3bb9dabe66bd1deb1"
+    },
+    "dataList[id=60].content": {
+      "pl": "Nie martw się za bardzo. Połamię wam tylko trochę rąk i nóg. Akurat tyle, żeby się wam zachciało do domu.",
+      "kr_sha256": "c26009b1acf37a28a70dfde72ace81f9c5e4ddce32ddf711cf52039531f96d08",
+      "en_sha256": "ae8f2bab2accd7761633a3860ffe1da7df010410cc7ac4945c555c7e05e04e1c"
+    },
+    "dataList[id=61].content": {
+      "pl": "Wsiadając do pociągu do domu, podziękujcie nam. To lepsze niż dać się żałośnie wyssać Krwiopijcy…",
+      "kr_sha256": "2d0e866327dd7d52f39231df910d3c040a48520e2a116edefb5ad8021f0b4367",
+      "en_sha256": "97244c6650e7ef9a46c822db524fa17f58eb8a6018a581f44902736c15154235"
+    },
+    "dataList[id=6].content": {
+      "pl": "Do tego czasu bądźcie grzeczni…",
+      "kr_sha256": "4febf24b460edd850c31df73428278ca08ba102392162aafb7ab4fee4a7f2177",
+      "en_sha256": "e1ee16809442590ccfdb3661f242d2cd9605479bde6de63fa89338404f09277c"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Nie, po prostu nie naróbcie wielkich szkód.",
+      "kr_sha256": "f37857012e21bf1ad43cb3ea2c57f1c575b1759241adb3ead2a3e6f8e614cf15",
+      "en_sha256": "b85a542d1f1efed2f6f5cc87078f47dd2097f52971b4c81a05ee449b7e836f49"
+    },
+    "dataList[id=8].content": {
+      "pl": "Jakżeby inaczej!",
+      "kr_sha256": "27ad36571dd55420b3f82f233dd420beb4a8ea38a591a043780e7a0e269ba8c6",
+      "en_sha256": "a02521a85caa7c1d8279d0ec3352d07f21650cd4274f880be742d5c6679f0fd2"
+    },
+    "dataList[id=9].content": {
+      "pl": "…Już nawet nie liczy, że niczego nie nabroimy.",
+      "kr_sha256": "56295f7ff00441e5a1318caf26b17987566d6b0b52ac78e48268906f44c6acc5",
+      "en_sha256": "0f228a197a6b939f3ac9814a249c5e2617e01de615665fb917c07e9d487d3701"
+    }
+  }
+}

@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Część `91-10`
 
-### Etap 4 · Brak Dostępu
+### Etap 4 · Brak dostępu
 
 - **Fala 1:** Łaknący pasażer-Bukłak Krwi ×3 (poz. 40); Brutalny pasażer-Bukłak Krwi ×2 (poz. 40)
 
@@ -114,7 +114,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 - **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
-### Etap 6 · Obraz Piekła
+### Etap 6 · Obraz piekła
 
 - **Fala 1:** Brutalny pasażer-Bukłak Krwi ×2 (poz. 42); Szarżujący pasażer-Bukłak Krwi ×3 (poz. 42)
 
@@ -173,13 +173,13 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 - **Wysysanie krwi** — otrzymuje o 10% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 10% zadanych obrażeń
 
-### Etap 7 · Obraz Piekła 2
+### Etap 7 · Obraz piekła 2
 
 - **Fala 1:** Łaknący pasażer-Bukłak Krwi ×2 (poz. 44); Brutalny pasażer-Bukłak Krwi ×3 (poz. 44); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 44) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Łaknący pasażer-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi.*
 
-### Etap 8 · Krwiopijcy
+### Etap 8 · Krwiopijca
 
 - **Fala 1:** Łaknący pasażer-Bukłak Krwi ×1 (poz. 45); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
@@ -347,13 +347,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 (1 raz na Umiejętność. nie uruchamia się, jeżeli jednostka nie ma [Ładunek])
 - **Nieustępliwość** — obrażenia samozadawane przez Umiejętności tej jednostki nie obniżają HP tej jednostki poniżej 1
 
-### Etap 10 · Do Następnego Wagonu
+### Etap 10 · Do następnego wagonu
 
 - **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×2 (poz. 45); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Bezlitosny agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Wygłodniały agent porządkowy-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi, Bezlitosny agent porządkowy-Bukłak Krwi, Brutalny pasażer-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Łaknący pasażer-Bukłak Krwi.*
 
-### Etap 11 · Do Następnego Wagonu 2
+### Etap 11 · Do następnego wagonu 2
 
 - **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45); Bezlitosny agent porządkowy-Bukłak Krwi ×2 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie); Brutalny pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
@@ -413,13 +413,13 @@ przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 15% zadanych ob
 - **Proteza model L37** — Na początku tury: jeżeli Licznik [Ładunek] jest niższy niż 5, nakłada 1 [Spadek Mocy Ataku]
 Na początku tury: przy 5+ Licznikach [Ładunek], zyskuje 2 [Wzrost Mocy Starcia]
 
-### Etap 12 · Fikserzy z Protezami
+### Etap 12 · Fikserzy z protezami
 
 - **Fala 1:** Wygłodniały agent porządkowy-Bukłak Krwi ×2 (poz. 45); Fikser z protezą-Bukłak Krwi ×3 (poz. 45); Szarżujący pasażer-Bukłak Krwi ×1 (poz. 45); Wygłodniały agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Zażarty agent porządkowy-Bukłak Krwi ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi ×1 (poz. 45) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Wygłodniały agent porządkowy-Bukłak Krwi, Fikser z protezą-Bukłak Krwi, Szarżujący pasażer-Bukłak Krwi, Zażarty agent porządkowy-Bukłak Krwi.*
 
-### Etap 13 · Władca Orszaku
+### Etap 13 · Ten, który włada
 
 - **Fala 1:** Łaknący pasażer-Bukłak Krwi (wariant 2) ×5 (poz. 45); Wygłodniały agent porządkowy-Bukłak Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Fikser z protezą-Bukłak Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Łaknący pasażer-Bukłak Krwi (wariant 2) ×1 (poz. 45) (wsparcie); Sasha ×1 (poz. 45) (wsparcie)
 - **Fala 2:** Cassetti ×1 (poz. 45)

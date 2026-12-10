@@ -1019,30 +1019,30 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Welcome aboard, greenhorn! You are able-bodied and ready for the voyage, I trust?
-- **Poranne powitanie:** Do not dilly-dally! If I see one slacker among you, I'll tie them to the mast myself! It's a morning, not a mourning; look alive, men!
-- **Popołudniowe powitanie:** How do you like the taste of that Mermaid fin jerky? You better enjoy it. It'll be our main source of sustenance for a good while. Heh.
-- **Wieczorne powitanie:** The hour may be late, but do not let your guard down. The Waves can come crashing in at any moment—day or night. Keep your eyes wide open, am I clear?
-- **Rozmowa 1:** We do not fear the unfathomable horrors of the sea! Stand tall! Give them a toothy grin and a wild guffaw! That is what it means to be a crew of the Pequod!
-- **Rozmowa 2:** None shall enter the Captain's quarters! If you have something to share—share it with the navigator. I grow tired of listening to fools whining, cowering at the Waves of the Great Lake.
-- **Rozmowa 3:** Whales are... magnificent yet mysterious monsters. Consider it a great honor that you are allowed to hunt them beside me... Hah, I daresay that my fervor for Whaling is unmatched!
-- **Rozmowa po synchronizacji 1:** Harpooneers! Fasten your harpoons! Helmsmen, right hard rudder! OARSMEN!! Pull yourselves together and ROW!!!
-- **Rozmowa po synchronizacji 2:** All hands, heed my command! ... Our finest hour is upon us! Tonight, we hunt the Whale! Tonight, we hunt the All-Withering Crimson Whale!
-- **Synchronizacja:** Thunder and lightning... Yes, the battle of our lifetimes will soon be upon us! We will hunt the Whale of all evils! Hahahahahaha!
-- **Bezczynność:** Haah... These are good winds. I enjoy this particular calm before the storm.
-- **Wybór do składu:** Set course toward the Whale.
-- **Wejście na etap:** Light the gases and fire up the engines!
-- **Wybór w walce:** Focus on the Whale if you have the time to flap your gums!
-- **Rozpoczęcie ataku:** All hands! CHARGE!
-- **Przełamanie wroga:** Our foes cower! This is our opportunity to turn the tide!
-- **Przełamanie:** Hngh...! Hold your stations! The foe has its eyes on me—use this opportunity to strike them!
-- **Pokonanie wroga:** Good! Do not stop until we have slaughtered every last one of them! We shall seek no respite until it is done!
-- **Własna śmierć:** I-I am Captain Ishmael! I will not fall... here...!
-- **Udana próba:** Of course. Has my compass ever led you astray?
-- **Nieudana próba:** Dammit... The fault lies with you, Manager!
-- **Zwycięstwo:** Hail not at this mediocre outcome! Set your sights beyond this puerile victory; our Whale is greater, more evil than this!
-- **Zwycięstwo EX CLEAR:** Not bad, not bad at all... But we are still yet to reach the Whale! Fire the gas turbines again, men! And—
-- **Porażka:** You useless wretches! You dare fall to your knees here? I do not recall ordering any of you to be defeated!
+- **Pozyskanie Tożsamości:** Witaj na pokładzie, nowy. Mam nadzieję, że przyniosłeś krzepkie cielsko!
+- **Poranne powitanie:** Kto się guzdrze, ten pierwszy zawiśnie na maszcie! Że rano, to nie powód do ociągania się!
+- **Popołudniowe powitanie:** Smakuje suszone mięso z płetwy syreny? Lepiej, żeby smakowało. Przez jakiś czas nic innego nie będzie. Hm.
+- **Wieczorne powitanie:** Nie rozluźniać się, bo wszyscy poszli spać. Fale nie wybierają między dniem a nocą… więc oczy szeroko otwarte i pilnować.
+- **Rozmowa 1:** Myślisz, że boimy się, kiedy dopada nas nie wiadomo co? Patrz temu w oczy i szczerz zęby w uśmiechu. Taki jest marynarz z Pequoda!
+- **Rozmowa 2:** Do kajuty kapitańskiej! Nikt nie ma wstępu. Masz coś do powiedzenia, mów oficerowi. Nie znoszę patrzeć, jak ktoś jęczy, że boi się fal na jeziorze.
+- **Rozmowa 3:** Wieloryb… to potwór cudowny i tajemniczy. Polować na nie razem ze mną to wielki zaszczyt w życiu… Ha, bo na tym jeziorze nikt nie ma na ich punkcie takiej obsesji jak ja!
+- **Rozmowa po synchronizacji 1:** Harpunnik! Mocno przywiąż harpun! Sternik, ster prawo na burt! Wioślarze!! Ocknąć się i wiosłować!!
+- **Rozmowa po synchronizacji 2:** Załoga, słuchać! …Nadeszła pora! Dziś w nocy dopadniemy tego wieloryba, na którego czekaliśmy! …Szkarłatnego Wieloryba, co wszystko wysusza… upolujemy!
+- **Synchronizacja:** Grzmot zaczyna huczeć… Lada chwila nadejdzie czas polowania na tego złego wieloryba, na które tak czekaliśmy! Ha, ha!
+- **Bezczynność:** Uff… Dobry wiatr. Czasem nie zaszkodzi nacieszyć się taką ciszą przed burzą.
+- **Wybór do składu:** Kurs na wieloryba.
+- **Wejście na etap:** Zapalić gaz! Uruchomić silniki!
+- **Wybór w walce:** Masz czas gadać? Skup się na wielorybie!
+- **Rozpoczęcie ataku:** Załoga, do ataku!
+- **Przełamanie wroga:** Słabną! Czas na kontratak!
+- **Przełamanie:** Khh…! Trzymać szyk! Skupili się na mnie, więc wy macie tym więcej okazji do ataku!
+- **Pokonanie wroga:** Dobra robota! Powtarzać to, aż nie zostanie ani jeden! Nie ma czasu na odpoczynek!
+- **Własna śmierć:** Ja, ja jestem… Ishmael! Nie mogę… tutaj…!
+- **Udana próba:** Oczywiście. Czy mój kompas kiedykolwiek się mylił?
+- **Nieudana próba:** Cholera… To twoja wina, Kierowniku!
+- **Zwycięstwo:** Nie podniecać się byle wynikiem! Wieloryb, na którego polujemy, jest większy i bardziej zły!
+- **Zwycięstwo EX CLEAR:** Tym razem wynik dobry… Ale żeby dosięgnąć dalekiego wieloryba, to wciąż za mało! Znów zapalamy turbiny gazowe! A potem…
+- **Porażka:** Wy niedołęgi! Paść w takim miejscu! Czy ja wam rozkazałam przegrać?!
 
 ### 00 Butler Rodu Edgarów — Ishmael
 
@@ -1156,30 +1156,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Oh, there's some dust left here. Remember. Our Master has respiratory issues, so... No, I'll do it myself.
-- **Poranne powitanie:** Good morning, Master. I hope you had a restful sleep. Remember, you have an appointment to attend to after breakfast. Make sure to partake in every meal to keep yourself energized.
-- **Popołudniowe powitanie:** As per your orders, we focused on cleaning the front gate in anticipation of the guests arriving for the luncheon. Oh, that red stain on the gravel are just leftover marks from dealing with last night's uninvited gue— I'll take care of it right away.
-- **Wieczorne powitanie:** I'm on the night watch duty tonight. I can assure you that any issues that may arise will be quickly and silently taken care of. I will try my utmost so that you may have a restful night, Master.
-- **Rozmowa 1:** Perhaps you could indulge less... in drinking. Should Lady Ryōshū find out about this, she'll confiscate every bottle of liquor in the manor. If you're having trouble with going to sleep, I will give word to the kitchen staff to prepare a hearty late night snack.
-- **Rozmowa 2:** Lady Ryōshū's been on edge as of late... probably because the hunt is coming up so soon. I've polished my knives and forks so many times that I can practically use them like mirrors.
-- **Rozmowa 3:** I know it's pretty cold outside, but do keep your windows open when the winds aren't as wild. You need as much fresh air as you can get, Master. Your health won't ever improve otherwise. ... If it is all right with you, would you mind spending a short while in the reception room? I will warm the room in your absence.
-- **Rozmowa po synchronizacji 1:** They won't even have the time to look away. Any interloper who dares to tread our Master's land... I'll slice & dice them to pieces like a nice plate of steak bites.
-- **Rozmowa po synchronizacji 2:** We're gathering for the hunt, huh... Of course, I'll join. For our Master's safety, for the success of the hunt... I will see my mission to the end through the wuthering storm.
-- **Synchronizacja:** I am a Butler in the employment of your household. What else could I possibly provide other than the utmost competence? I will clean up every fool who seeks to take advantage of your sickness.
-- **Bezczynność:** ... Master? Would you please consider standing elsewhere? It's... difficult to clean the room with you standing in the middle. This way, please...
-- **Wybór do składu:** Housekeeping time.
-- **Wejście na etap:** Butler dimensional attache case at the ready.
-- **Wybór w walce:** Yes? Is there anything I can help you with?
-- **Rozpoczęcie ataku:** I'll dust them.
-- **Przełamanie wroga:** Even the old, crusty dirt...
-- **Przełamanie:** Hah...!
-- **Pokonanie wroga:** ... Gets dusted in the end.
-- **Własna śmierć:** Apolo...gies... Master. I failed... my mission...
-- **Udana próba:** But of course. I am a competent Butler.
-- **Nieudana próba:** T-this is... my apologies.
-- **Zwycięstwo:** We made a bit of a ruckus, but we put them all in the bin. Though I'm not sure if this will be to Lady Ryōshū's satisfaction.
-- **Zwycięstwo EX CLEAR:** Didn't even leave a speck of dust behind. I'm sure Master won't even notice what happened overnight.
-- **Porażka:** Guess I'm due for another scolding from Lady Ryōshū. Well, what can I do?
+- **Pozyskanie Tożsamości:** Tu jeszcze został kurz. Pan ma słabe oskrzela, więc trzeba dokładniej… Dobra, sama to zrobię.
+- **Poranne powitanie:** Dzień dobry, panie. Czy noc minęła spokojnie? Po śniadaniu ma pan zaplanowane obowiązki. Proszę porządnie zjeść, żeby się pan w ciągu dnia nie przemęczył.
+- **Popołudniowe powitanie:** Zgodnie z poleceniem posprzątałam przede wszystkim przy głównej bramie, z myślą o gościu, który przyjdzie na lunch.  …Ach, ta czerwona plama na ziemi to ślad po nieproszonym gościu, którego w nocy trzeba było… Zaraz to uprzątnę.
+- **Wieczorne powitanie:** Dziś mam nocną wartę. Jeśli pojawi się problem, załatwię go szybko i po cichu. Żeby pan zawsze mógł spać spokojnie.
+- **Rozmowa 1:** Może lepiej byłoby ograniczyć alkohol? Gdyby pani Ryōshū się dowiedziała, skonfiskowałaby cały zapas trunków w rezydencji. …Jeśli nie może pan zasnąć, szepnę słówko kuchni, żeby przygotowała coś ciepłego na przekąskę.
+- **Rozmowa 2:** Może to przez to, że dzień polowania tuż-tuż, ale pani Ryōshū zrobiła się dużo bardziej cięta niż zwykle. Noże i widelce polerowałam już tyle razy, że widzę w nich własną twarz.
+- **Rozmowa 3:** Nawet jeśli będzie trochę chłodno, lepiej uchylić okno, kiedy wiatr jest łagodny. Bez regularnego wietrzenia pana zdrowie się nie poprawi… Jeśli to nie kłopot, czy mógłby pan na chwilę przejść do salonu? Przywrócę tu warunki sprzed ochłodzenia.
+- **Rozmowa po synchronizacji 1:** Nie dam im nawet mrugnąć. Nieproszonych gości na ziemi pana pokroję na kawałki jak stek do jedzenia.
+- **Rozmowa po synchronizacji 2:** Zbieramy się na polowanie… Tak, ja też na pewno wezmę udział. Dla ochrony pana i powodzenia polowania… na tym wzgórzu smaganym burzą zrobię wszystko, co w mojej mocy.
+- **Synchronizacja:** Butler zatrudniony w domu pana nie może być nieudolny. Tych, którzy chcą wykorzystać pana słabość dla nieuczciwych korzyści, sama sprzątnę.
+- **Bezczynność:** …Panie? Jeśli będzie pan tam stał, trudno mi będzie posprzątać. Proszę na chwilę tutaj…
+- **Wybór do składu:** Pora sprzątania.
+- **Wejście na etap:** Teczka wymiarowa Butlera gotowa.
+- **Wybór w walce:** Tak, w czym mogę pomóc?
+- **Rozpoczęcie ataku:** Strzepnijmy kurz.
+- **Przełamanie wroga:** Nawet stary kurz…
+- **Przełamanie:** Hah…
+- **Pokonanie wroga:** W końcu i tak wszystko opada.
+- **Własna śmierć:** Prze… praszam. Panie… nie zdołałam… wypełnić…
+- **Udana próba:** Jestem przecież zdolnym Butlerem.
+- **Nieudana próba:** T-to… Przepraszam.
+- **Zwycięstwo:** Trochę hałasu było, ale efekt sprzątania niezły. Choć nie wiem, czy pani Ryōshū będzie zadowolona.
+- **Zwycięstwo EX CLEAR:** Idealne sprzątanie, ani pyłku. Pan nawet się nie dowie, co tu w nocy było.
+- **Porażka:** Znów usłyszę parę słów od pani Ryōshū. Trudno.
 
 ### 000 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Ishmael
 
@@ -1331,30 +1331,30 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Zip it and get in line. I'd prefer it if we didn't have to sit through a scolding in the morning assembly.
-- **Poranne powitanie:** ... Why aren't morning jogs optional? I don't mind the running, but... I don't like running in a group. Especially through the streets...
-- **Popołudniowe powitanie:** Maybe we can use these greatswords as tables or chairs during lunch break. How's that for an idea?
-- **Wieczorne powitanie:** Of course, we're always keeping up our patrols in each of our designated zones even during nighttime... but you should still be careful. Even the shield's shadow grows dim under the moonlight.
-- **Rozmowa 1:** Wow... Do you seriously think this greatsword and a full suit of armor are heavy, unwieldy, and clunky? You know that misconception was debunked forever ago, right? These things are lighter than they look. They're workshop-made, so it should be obvious.
-- **Rozmowa 2:** Chivalry, really...? Take that to one of those Knight-errant troublemakers. We're just shields working for the Zwei Association, not noble knights from your fairy tales.
-- **Rozmowa 3:** This is more fulfilling than that insanity that was Whaling, and more exciting than working for a Wing, but... I don't think I'll be here forever. I can't stand the irony of making my living by protecting people... when I live to get my revenge on that bastard.
-- **Rozmowa po synchronizacji 1:** Low-key protection job, pretending like they're not even there... now that's how the southern branch does it. Our job is to stand imposingly next to our clients with these huge swords and intimidate any assailants before they even dare to attack.
-- **Rozmowa po synchronizacji 2:** Don't put too much faith in those 'Knight Orders' of the west unless they're part of a Wing like M Corp.'s Order of the Lunar Visage. Otherwise, they're no different from your usual Fixer Offices, so don't get your hopes up. If you want a proper protection job, always hire experts like the Zwei and stay away from those amateurs.
-- **Synchronizacja:** Don't worry. Not even a single arrow will get through as long as I stand between you and your enemies.
-- **Bezczynność:** Hey, where are you slinking off to? Not thinking of skipping the morning assembly, are you?
-- **Wybór do składu:** Disruption in the territory protection zone confirmed.
-- **Wejście na etap:** Advancing to the target location.
-- **Wybór w walce:** We're mid-battle. Keep it short.
-- **Rozpoczęcie ataku:** Potentially dangerous individual identified. Moving in to suppress.
-- **Przełamanie wroga:** Should've contracted the Zwei...
-- **Przełamanie:** Wh— huh...?
-- **Pokonanie wroga:** ... or your head wouldn't have been crushed by my greatsword.
-- **Własna śmierć:** Dammit, they got us... We need to call for reinforcements...
-- **Udana próba:** Ahem, ahem. I'd say our performance might just warrant a bonus for going above and beyond.
-- **Nieudana próba:** Not my client anyway.
-- **Zwycięstwo:** We had some collateral damage... I guess it'll get deducted from the performance review. Hey, at least we managed to protect our client.
-- **Zwycięstwo EX CLEAR:** No casualties, minimum collateral damage... that was perfect. Hey, if this story gets out, who knows? Maybe some important folks of the City might be hiring us for those dominion protection jobs.
-- **Porażka:** Territory protection failed... Haah... looks like I'll be leaving a mark on the honor of the Zwei.
+- **Pozyskanie Tożsamości:** Bez gadania, proszę ustawić się w równym szeregu. Nie znoszę, jak już na porannym apelu jest opieprz.
+- **Poranne powitanie:** …Czemu poranny bieg nie jest dobrowolny? Biegać to ja mogę, ale… biegać całą grupą po ulicach to już trochę nie to.
+- **Popołudniowe powitanie:** Używać wielkiego miecza w przerwie obiadowej jako stołu albo krzesła to chyba całkiem niezły pomysł, nie?
+- **Wieczorne powitanie:** Wyznaczone strefy patrolujemy też nocą, ale mimo to proszę uważać. Nocą cień tarczy też blednie.
+- **Rozmowa 1:** No proszę… nadal są ludzie z tym przestarzałym przekonaniem, że w zbroi i z wielkim mieczem człowiek musi być powolny. To jest lżejsze, niż się wydaje. Sprzęt z Warsztatu, to chyba oczywiste?
+- **Rozmowa 2:** Rycerskość, serio… Tego szybciej poszukać u błędnych rycerzy, co łażą tylko i narobią bigosu. My jesteśmy tarczą ze Stowarzyszenia Zwei, a nie rycerzami z bajek.
+- **Rozmowa 3:** To bardziej satysfakcjonujące niż na statku opętanym polowaniem na wieloryby… i mniej nudne niż w Skrzydle… ale nie zostanę tu na zawsze. Żeby żyć, uznając ochronę innych za swoje powołanie… muszę się jeszcze zemścić na jednym człowieku.
+- **Rozmowa po synchronizacji 1:** Ochrona, przy której ochroniarz niepostrzeżenie wtapia się w otoczenie klienta… to specjalność sekcji z południa. A my jesteśmy od tego, żeby stać obok z takim wielkim mieczem… w stylu “no, chodź tu, jak masz odwagę”.
+- **Rozmowa po synchronizacji 2:** Niech pan zbytnio nie ufa tym na zachodzie, co sami nazywają się zakonami rycerskimi. Chyba że należą do Skrzydła, jak Zakon Księżycowego Oblicza z M Corp., bo zwykle niewiele się różnią od biur Fikserów. Proszę nie podchodzić do nich z romantycznymi wyobrażeniami, bo poleje się krew… Zlecenia ochrony lepiej powierzać nam, Zwei, którzy rzetelnie odpracowują to, co dostali.
+- **Synchronizacja:** Spokojnie. Dopóki jest pan za mną, nie dosięgnie pana ani jedna strzała.
+- **Bezczynność:** Dokąd się pan tak chyłkiem wymyka? Chyba nie chce pan opuścić apelu?
+- **Wybór do składu:** Potwierdzam zamieszki w wyznaczonej strefie ochrony.
+- **Wejście na etap:** Szarżuję na pozycję celu.
+- **Wybór w walce:** Jesteśmy w trakcie walki, więc proszę krótko.
+- **Rozpoczęcie ataku:** Wykryto osobę niebezpieczną. Tłumię.
+- **Przełamanie wroga:** Gdyby zlecić to Zwei…
+- **Przełamanie:** C-co, co…?
+- **Pokonanie wroga:** …wielki miecz nie rozłupałby ci łba.
+- **Własna śmierć:** Dorwali mnie… Szybko, wezwać wsparcie…
+- **Udana próba:** Khm, khm. To chyba wynik, przy którym można by porozmawiać o podwyżce stawki za zlecenie?
+- **Nieudana próba:** Przecież tego nie musiałam chronić.
+- **Zwycięstwo:** Trochę szkód w otoczeniu. Odejmą to od wyników, ale… przynajmniej ludzi ochroniliśmy, więc dobrze.
+- **Zwycięstwo EX CLEAR:** Brak ofiar w ludziach. Szkody w mieniu niewielkie… Idealnie, nie? Jak się rozniesie… przez jakiś czas nie będzie końca zleceniom ochrony włości jaśnie państwa.
+- **Porażka:** Ochrona terenu nieudana… Haa… Przez mój błąd honor Zwei legnie w gruzach…
 
 ### 000 Wicedowódca Klanu Kurokumo — Ishmael
 

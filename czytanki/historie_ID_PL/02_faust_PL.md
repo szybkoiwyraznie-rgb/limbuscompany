@@ -88,10 +88,10 @@ Jakby zapowiadało, czym wkrótce się stanie.
 Faust najwyraźniej z kimś pospiesznie rozmawiała.
 A przy tym nie zapominała co chwila rozglądać się wokół.
 **Faust:** Rodion, panie Heathcliff, przekazuję: zdarzenie przy ochronie osobistej. Proszę dalej śledzić, czy nie nadciągają posiłki wroga.
-**Rodion** (*Sekcja 5 Stowarzyszenia Zwei*): Ochrona osób wyznaczonych, przyjęłam~
-**Rodion:** Ej, chwila! Zostaw mi pączka!
+**Rodia** (*Sekcja 5 Stowarzyszenia Zwei*): Ochrona osób wyznaczonych, przyjęłam~
+**Rodia:** Ej, chwila! Zostaw mi pączka!
 **Faust:** …Jeśli potrzebny jest dodatkowy posiłek, można go wpisać w koszty.
-**Rodion:** O! Serio? Dobra~ Rozłączam się!
+**Rodia:** O! Serio? Dobra~ Rozłączam się!
 **Faust:** …
 **Ishmael** (*Sekcja 4 Stowarzyszenia Zwei*): Westchnęłaś właśnie, Faust?
 **Faust:** Nie. Faust po prostu na chwilę odetchnęła mocniej.
@@ -149,18 +149,18 @@ Jedno słowo, które padło z drugiej strony stolika, wszystko zatrzymało.
 Chwilę później…
 **Faust:** …Tak, następne zamówienie, proszę.
 Przed Faust, która wyglądała na mocno zmęczoną, podeszła kolejna osoba.
-**Zleceniodawca** (*???*): Ach, ja nie w sprawie zamówienia…
+**Klient** (*???*): Ach, ja nie w sprawie zamówienia…
 **Faust:** Jeśli chodzi o sprawę Stowarzyszenia, to w tej chwili pracuję w kawiarni, więc nieco później…
-**Zleceniodawca:** Ach! Nie, nie, w recepcji powiedzieli, że panią Faust znajdę tutaj. Chodzi o sprawę z niedawnego zlecenia… Ach, wizytówka…
+**Klient:** Ach! Nie, nie, w recepcji powiedzieli, że panią Faust znajdę tutaj. Chodzi o sprawę z niedawnego zlecenia… Ach, wizytówka…
 **Faust:** …Zatem chodzi o rozliczenie.
 Faust pracuje teraz w kafejce, ale tę kafejkę prowadzą wyłącznie ochotniczo ci spośród Fikserów Stowarzyszenia Seven, dla których herbata to głęboka pasja.
 Poza ustalonymi godzinami oczywiście wracają do roli Fikserów Seven i zajmują się swoją robotą.
 Jej główne zadanie to zbierać informacje od innych Fikserów, którzy prowadzili dochodzenia w zleceniach przyjętych przez Seven, i wyciągać z nich wnioski.
 A poza tym…
 **Faust:** Jak zapewne wiadomo, jeśli rozliczenie także zostanie powierzone Seven, udzielamy pewnego rabatu na opłatę za zlecenie. Oczywiście, gdyby zależało komuś na tańszym wariancie, można też skorzystać z biur współpracujących.
-**Zleceniodawca:** Jeśli dalej zostanę przy Seven… to rozliczeniem zajmie się pani?
+**Klient:** Jeśli dalej zostanę przy Seven… to rozliczeniem zajmie się pani?
 **Faust:** Tak jest.
-**Zleceniodawca:** W takim razie… chcę dalej zlecać to Seven. Pani umiejętności są przecież sławne pod niejednym względem.
+**Klient:** W takim razie… chcę dalej zlecać to Seven. Pani umiejętności są przecież sławne pod niejednym względem.
 **Faust:** …Mądry wybór.
 Drugim jej zadaniem są rozliczenia.
 A rozliczenie to…
@@ -170,7 +170,7 @@ Tak, Faust to Fikserka, która w obu dziedzinach cieszy się uznaniem.
 Czy chodzi o parzenie herbaty,
 czy o cięcie ludzi.
 
-## Lobotomy E.G.O::Żal: historia Faust — Lobotomy E.G.O:: Żal
+## Lobotomy E.G.O:: Żal: historia Faust
 
 **Faust** (*Szefowa Zespołu Kontroli*): Rozpoczynam nagranie.
 **Faust:** Faust, szefowa Zespołu Kontroli, kadra kierownicza. Rozpoczynam dziennik z dzisiejszych godzin pracy.
@@ -184,13 +184,13 @@ czy o cięcie ludzi.
 **Faust:** Zdaje się, że przyjęto jeszcze jednego nowego pracownika…
 **Faust:** Ach, momencik… (szelest)
 **Faust:** Jacob, to pan. Czemu się pan waha przed izolatką…
-**Jacob** (*Pracownik kadry kierowniczej 1. klasy*): Ach, pani szefowo… T-to mój pierwszy przydział… i trochę… się boję…
+**Jacob** (*Agent 1. poziomu*): Ach, pani szefowo… T-to mój pierwszy przydział… i trochę… się boję…
 **Faust:** Może pan być spokojny, Jacob. W całej tej filii nie ma chyba Anomalii bezpieczniejszej od tej, którą pan się zajmie.
 **Jacob:** Ale… ta nazwa w dokumentach brzmi tak strasznie…
 **Jacob:** Jedno Zło i Setki Dobrych Uczynków…
 **Jacob:** Pani szefowo! A co, jeśli to jedno zło spadnie na mnie? J-ja jeszcze…
 **Faust:** Proszę się uspokoić. Ta Anomalia tak się nie zachowuje.
-**Faust:** Jeśli przeprowadzi pan pracę Wglądu albo Przywiązania, jak podaje katalog Anomalii, nic się nie stanie.
+**Faust:** Jeśli przeprowadzi pan pracę Wglądu albo Przywiązania, jak podaje dziennik obserwacji Anomalii, nic się nie stanie.
 **Jacob:** N-naprawdę…
 **Faust:** Faust nie kłamie.
 **Jacob:** D-dobrze… Dziękuję, pani szefowo.
@@ -232,167 +232,167 @@ czy o cięcie ludzi.
 
 ## Zabójca Rodu Ostrza: historia Faust
 
-The world is abound with things of beauty.
-The scattering moonlight. The blooming red plum blossoms.
-Among all that is beautiful in this world... Faust considers these two the finest of them all.
-... Faust is confident that she has read nearly every book in existence; no knowledge may escape Faust's grasp.
-Even still, to me... nothing else comes close to these two.
-Regardless...
-I am okay. I can create new things with the strokes of my brush, put my thoughts to paper.
-... We are to leave this home behind soon.
-S Corp. can no longer be redeemed.
-The deluge of corruption, pouring from the headwaters and perverting every strand of the waterways of this river, cannot be stemmed.
-We are but scholars of the martial arts; we cannot be a levee, let alone a dam to stop that flow.
-Yet, there are virtuous ones who seek to purify the rivers of these putrefactions.
-We... or, at least our mentor... felt that we must help them.
-It may have been his personal sense of justice. Perhaps it was his own way of providing us with a last bastion to save our homeland.
-I have not inquired him, for he is a man of few words.
-I suppose his intentions behind this action matters not when we have already failed. We could not stop the levee from leaking.
-The flood took us, who stood next to the levee to defend it... and it left us no choice but to abandon our home.
-It was no easy decision to leave the Nest behind.
-The Blade Lineage under our mentor's guidance were all small feathers, each minor officials of their own.
-S Corp. sent the Ch'unokkun after the mentor...
-We have lost many fellows in the process. Yet I must consider ourselves lucky; though our forces have dwindled, we were allowed to convene under the same banner once again.
-... One day, I would like to pen a letter under the moonlight again.
-Mm. Before my brush with death does memories of the past return to me.
-So I wield this blade to protect my fellows, to prepare a new home for us.
-Though the red plum blossoms wilt with time and lose their beauty, I shall bloom them nonetheless. So that this fleeting moment may be treasured.
-... How long has it been since we have departed our Nest?
-Though I write not under the moonlight, I had a brief moment to write with my brush.
-My fellows have diligently sought a new home for us and led us to the Backstreets of T Corp....
-... Yet it was already occupied by a different Syndicate.
-It need not be said that conflict was inevitable.
-Mm.
-Something casts its shadow over the moon.
-They call themselves the Heug-un... Dark cloud.
-The cloud may eclipse the moon for a brief moment, indeed.
-But...
-When the wind blows, and when time passes, the cloud will scatter like any other.
-And before the majesty of the moon, the cloud is as insignificant as a speck of dust.
-This cloud shall be cast from the skies like the splendid shower of plum blossom petals.
-It may be by my hands, our mentor's... or another Salsu's.
-Whoever it may be, the outcome is inevitable.
-The cloud shall scatter, and red plum blossoms shall bloom from our foes.
-As it all should be.
+Na świecie jest doprawdy wiele pięknych rzeczy.
+Światło księżyca, które spływa z nieba. Czerwone kwiaty śliwy, rozkwitłe w pełni.
+Spośród wszystkich pięknych rzeczy Faust te dwie uznałaby za najpiękniejsze.
+…Śmiem twierdzić, że niewiele jest ksiąg, których Faust nie przeczytała, i nie ma wiedzy, która byłaby Faust obca.
+A mimo to nie znam niczego piękniejszego od tych dwóch.
+Mniejsza z tym.
+Mogę zapisywać pędzlem to, co myślę, i tworzyć w ten sposób coś nowego… Na razie to mi wystarcza.
+…Wkrótce będziemy musieli opuścić to miejsce.
+S Corp. upadło już tak nisko, że nie ma dla niego ratunku.
+Fala zepsucia spływa z góry jak trucizna w nurcie rzeki i nie sposób jej powstrzymać.
+My, którzy ledwie zgłębialiśmy sztukę walki, nie mogliśmy i nie mieliśmy szans stać się choćby najmniejszą tamą na jej drodze.
+Byli jednak ludzie prawi, którzy wciąż próbowali jakoś oczyścić tę wodę…
+My, a przynajmniej Przywódca, uznaliśmy, że najlepiej będzie im pomóc.
+Może kierowało nim osobiste poczucie sprawiedliwości. A może chciał podeprzeć ostatni bastion, który chronił nasz dom przed odebraniem.
+To człowiek tak małomówny, że nigdy go o to nie zapytałam.
+Jakiekolwiek jednak miał zamiary, nie zdołaliśmy ocalić tamy, która kruszyła się i zaczynała przeciekać.
+Zatruta fala musiała w końcu zalać i nas, którzy jej strzegliśmy… I tak nie pozostało nam nic innego, jak porzucić dom.
+Decyzja o opuszczeniu Gniazda nie przyszła łatwo.
+Obecny Ród Ostrza pod wodzą Przywódcy to przecież dawne Pióra, z których każde piastowało niegdyś jakiś urząd, choćby skromny.
+S Corp. wysłało za Przywódcą łowców zbiegów…
+W pościgu wielu towarzyszy się rozproszyło i straciło życie, toteż samo to, że choć w niewielkiej garstce możemy znów się spotkać i działać wspólnie, trzeba nazwać szczęściem.
+…Chciałabym kiedyś znów pisać list w świetle księżyca.
+Hm. Dopiero w obliczu śmierci zaczynam przeżuwać dawne sprawy.
+Dlatego dziś mój miecz tnie, by chronić druhów u mego boku i zbudować nam nowy dom.
+Choćby czerwone kwiaty śliwy, które rozkwitają w powietrzu, miały wyczerpać swe piękno i opaść, będę wciąż na nowo przywoływać je do rozkwitu, by ocalić cenność tej ulotnej chwili.
+…Ile czasu minęło, odkąd opuściliśmy Gniazdo?
+Nie w świetle księżyca, ale nadarzyła mi się chwila, by znów ująć pędzel.
+Długo szukaliśmy nowego miejsca do osiedlenia, idąc za wieściami od zwiadowców spośród druhów, i najlepszą możliwością okazały się Zaułki T Corp…
+Tyle że rządził już tam inny Syndykat.
+Starcie było nieuniknione.
+Hm.
+Zdaje się, że coś zasłoni księżyc.
+Nazywają się Kurokumo… Czarna Chmura, o ile dobrze pamiętam.
+Chmura istotnie może na chwilę zasłonić księżyc.
+Jednak…
+Gdy zawieje wiatr i upłynie czas, chmura po prostu się rozwiewa.
+W porównaniu z ogromem księżyca jest zresztą zaledwie drobiną pyłu.
+Ta chmura… rozproszy się jak płatki kwiatów śliwy, które tak pięknie wirują w powietrzu.
+Może to się stać za sprawą mojej dłoni, dłoni Przywódcy… albo innego z zabójców.
+Ktokolwiek to będzie, skutek będzie ten sam.
+Chmura się rozwieje, a w objęciach wrogów zakwitną kwiaty śliwy.
+Bo wszystko to jest jedynie naturalnym biegiem rzeczy.
 
 ## Butler Wuthering Heights: historia Faust
 
-**Faust** (*Wuthering Heights*): I shall now take my leave. Please, enjoy your meal.
-Elegant music plays over an expensively lit dining hall.
-The child nods politely at the group of people dressed in noticeably expensive clothes before walking backward and silently leaving the room, just as the Chief Butler did.
-**Faust:** ... Whew.
-The child finally allowed herself to sigh after she made sure that the door was fully shut, and that she was far enough distance away from that room.
-She knew what kind of discussions would be exchanged in that place.
-The wolven hunt.
-That is what one could call this battle. The battle that Butlers from both the Edgar Family and Wuthering Heights, the heir of the Edgar Family, and his Chief Butler were currently discussing.
-What prompted this discussion? It would be the knowledge that the child once taken in by Wuthering Heights was returning home... leading a deadly march of overwhelming, shambling forces, bringing ruin and desolation to his old home.
-That would be exactly why these factions of such complicated and conflicting interests decided to come together for once.
-**Faust:** ... The two are now in talks.
-**Outis** (*Wuthering Heights*): Mm.
-**Outis:** I trust that your service was... exceptional. I suppose asking you is unnecessary; as you have not once disappointed me.
-**Faust:** Thank you for your high commendation.
-**Outis:** I merely made an appropriate appraisal of your performances. However...
-The Chief Butler walked toward one of the doors, her eyes like those of a hawk...
-... and slowly but deliberately wiped the narrow opening of the door frame with the tip of her fingers.
-**Outis:** It appears that other Butlers are in need of some... additional education.
-Her fingers were wet with blood, yet to be cleaned.
-It appears that the clean-up for the battle they conducted against the uninvited guests earlier wasn't as thorough as it should've been.
-**Faust:** My deepest apologies.
-**Outis:** You are a Butler responsible for the kitchen; there is no need for you to apologize.
-**Outis:** I do believe that it may become your responsibility to relay my opinion to the Butlers tasked with cleaning, however.
-**Faust:** Understood, ma'am.
-**Outis:** Very good. Now head downstairs. They are still training hard for the hunt, yes?
-**Faust:** Indeed. Everything is proceeding as you have ordered.
-The child nodded politely before leaving the Chief Butler.
-After a long walk, she finds a door leading downstairs. She descends.
-**???:** Ah, Lady Faust.
-The staircase led to a dark, blood-splattered basement.
-But it seemed that the child was already expecting this sight. She does not even flinch her brows.
-**Faust:** Is the combat training using our previous uninvited guests going well?
-**Sinclair** (*Wuthering Heights*): Yes. I think I've almost got the hang of the strategy Lady Outis told me about.
-**Faust:** Very well. Please, continue.
-**Faust:** Oh, and another thing...
-**Faust:** Chief Butler Lady Outis had a comment regarding your 'cleanup' performance.
-**Sinclair:** O-oh...
-**Faust:** Please pay attention to the areas that are not normally observed as well. So that our guests may not be inconvenienced.
-**Sinclair:** Yes, ma'am... I will put greater care in my work.
+**Faust** (*Wuthering Heights*): W takim razie pozwolę sobie się oddalić. Smacznego.
+Jadalnia pełna wytwornej muzyki i kosztownego światła.
+Faust skłoniła się lekko ludziom, których stroje już na pierwszy rzut oka zdradzały drogie materiały, i bezszelestnie, tyłem, wycofała się z sali, dokładnie tak, jak robiła to Chief Butler, za którą podążała.
+**Faust:** …Uff.
+Dopiero kiedy szczelnie zamknęła drzwi i odeszła od nich na kilka kroków, pozwoliła sobie na ciche westchnienie.
+Wiedziała bowiem, o czym będzie się tam rozmawiać.
+O polowaniu na wilka.
+Tak można by nazwać bitwę, którą knuli Butlerzy Rodu Edgarów i Wuthering Heights… a także dziedzic Rodu Edgarów i jego Chief Butler.
+Początkiem całego planu była zapewne wieść, że ktoś, kogo niegdyś przygarnięto i wychowano w Wuthering Heights, wraca teraz do domu na czele armii jakby z samych umarłych, niosąc ze sobą upadek i zagładę.
+Pewnie właśnie dlatego ci, których łączyły tak zawikłane interesy, tym razem podali sobie ręce.
+**Faust:** …Państwo rozpoczęli już rozmowy.
+**Outis** (*Wuthering Heights*): Hm.
+**Outis:** Gościna była… bez zarzutu, jak sądzę. Nie muszę nawet pytać: jeszcze nigdy mnie nie zawiodłaś.
+**Faust:** Dziękuję za tak wysoką ocenę.
+**Outis:** Oceniłam cię tylko tak, jak należało. Ale…
+Chief Butler podeszła do jednych z drzwi, mierząc je bystrym spojrzeniem…
+i powoli, chłodno i bez cienia emocji przesunęła opuszkami palców po wąskiej szczelinie we framudze.
+**Outis:** …Najwyraźniej pozostali Butlerzy wciąż wymagają szkolenia.
+Na jej palcach została krew, której ktoś nie zdążył zetrzeć.
+Ślady potyczki z nieproszonymi gośćmi, których “przyjęto” przed przybyciem zaproszonych, najwyraźniej nie zostały jeszcze do końca uprzątnięte.
+**Faust:** …Przepraszam.
+**Outis:** Odpowiadasz za kuchnię, więc nie sądzę, byś musiała przepraszać.
+**Outis:** Uważam jednak, że trzeba ci powierzyć dopilnowanie, by Butlerzy odpowiedzialni za czystość dobrze zrozumieli moje uwagi.
+**Faust:** Zrozumiałam, proszę pani.
+**Outis:** Dobrze. Może zejdziesz teraz na dół? Trening przed polowaniem zapewne trwa.
+**Faust:** Tak, wszystko przebiega tak, jak pani poleciła.
+Faust skłoniła się krótko i ruszyła w swoją stronę.
+Po długim kluczeniu otworzyła drzwi w ustronnym miejscu i powoli zeszła po schodach…
+**???:** Ach, pani Faust.
+Powitała ją mroczna piwnica, cała zbryzgana krwią.
+Faust jednak przyjęła to jak coś zwyczajnego; nawet nie drgnęła jej brew, gdy spokojnie odezwała się:
+**Faust:** Czy trening bojowy z udziałem nieproszonych gości przebiega bez zakłóceń?
+**Sinclair** (*Wuthering Heights*): Tak. Prawie opanowałem już taktykę, o której mówiła pani Outis.
+**Faust:** Rozumiem. Proszę kontynuować.
+**Faust:** Ach, i jeszcze jedno…
+**Faust:** Pani Outis zwróciła uwagę na “sprzątanie po”.
+**Sinclair:** Och, ja…
+**Faust:** Proszę zwracać uwagę również na krew w niewidocznych szczelinach. Tak, by goście, którzy nas odwiedzają, nie doznali żadnej przykrości.
+**Sinclair:** Tak… Będę uważał.
 **Faust:** Zatem…
-After the brief warning, she wrapped her fist with her serviette and joined the ranks of other Butlers in the dark.
-The dark where sounds of leaping, throwing, tearing, and ripping continued to echo from.
-... A new sound joined the fray, continuing to echo through the basement.
+Po krótkim upomnieniu Faust owinęła pięść serwetką i, jakby dołączenie do szeregu było rzeczą oczywistą, weszła w ciemną głąb piwnicy.
+Stamtąd bez przerwy dobiegały odgłosy skoków i rzutów, cięcia i rozdzierania.
+…Wkrótce dołączyły do nich nowe dźwięki, inne w tonie, i wszystkie razem niosły się dalej, bez końca.
 
 ## P10210 — Szef Biura MultiCrack
 
-Several noises are present at this child's desk. Sounds of fingers tapping on a keyboard and a pen tip scratching against the paper among them.
-A Fixer, armed with prosthetics, nervously approached the child and presented a set of documents before her. The child took them with one hand, barely paying any attention to the Fixer.
-**Faust** (*Biuro MultiCrack*): Your budget proposal has been reviewed, but several points of necessary adjustments have also been identified.
-**Fikser z protezami** (*Biuro MultiCrack*): Yes, ma'am...
-The Fixer shuddered a little, dreading her next words.
-While this child was generally of a gentle disposition, she was very strict when it came to documents and numbers.
-It barely mattered how many times the Office employees reviewed, proofread, and meticulously checked every little detail in their reports for typos and miscalculations; they could never stand proudly in front of this perfectionist child as they presented their reports to her.
-And just as the Fixer had dreaded, the child stops and loads up numerous data graphics on her monitor even before moving past the first few pages of the document.
-**Faust:** It feels necessary to note that the purposes of this contract expedition extend beyond the contract itself; a part of it is to expand the Office's partnership via business meetings with T Corp., and the other is to attend inventors' conferences to establish partnerships with new trading workshops.
-**Fikser z protezami:** Ah, yes! Actually, I did take that part into account when setting our budget. I made sure to prepare more than enough funds to—
-**Faust:** Mm. It appears that each participant in this expedition is universally assigned a twenty-four-hour-day budget. However, each participant must be assigned hours specifically tailored toward their roles in this expedition; please note that we will be meeting with Workshops of varying wealth brackets, some located within Nests, some located in the Backstreets.
-**Fikser z protezami:** Oh...
-**Faust:** Research the average daily hours for T Corp. upper class and Backstreets inventors. Oh, and you have neglected to include a list of Workshops that the Office seeks to visit.
-The Fixer froze in place. If it weren't for his prosthetic eye, he would've been constantly squeezing his eyes shut, cringing at each pointed criticism she made.
-**Faust:** Most of the Office's contracts have been with P Corp., so your ignorance of T Corp.'s idiosyncrasies is understandable and expected. What is impressive is Faust's knowledge, which lies far beyond any average metric.
-The child briefly glances at the Fixer before saying some very un-reassuring words of reassurance. But she also pointed to a part of the document before complimenting his work.
-It was her own way of giving him a carrot after the series of sticks she just delivered.
-**Faust:** Using the WARP train is an acceptable suggestion, however. Set apart a week of our schedule and contact the Seven Association to conduct on-site surveys. Do not forget to verify that information yourself, of course.
-Just as the Fixer was about to respond, she motioned him to stop.
-And after a long contemplation, she began.
-**Faust:** ... Expand the WARP train budget.
-**Fikser z protezami:** Um, ma'am, that budget is more than enough. W Corp. is running a promotion for economy class tickets, so...
-**Faust:** That would normally be the case, indeed. However...
-The child gazes into the air for a moment, before closing her eyes to think.
-She does that often when she's trying to understand something that's not so easily understood.
-**Faust:** ... I may be traveling in a first class seat instead.
-**Fikser z protezami:** Seriously?
-The Fixer raised all four of his hands, surprised by her request.
-The child looked away from the documents at the Fixer's overreaction. She glared at him, her eyebrows lowered, with a look of perplexed disdain.
-**Faust:** Is there a problem with that?
-**Fikser z protezami:** N-no, it's just... unexpected.
-**Fikser z protezami:** I just thought you would consider a first class seat a waste of money. Like, what's the use of all that luxury and the immense budget if you only get to enjoy it for just ten seconds? That's horribly inefficient.
-**Faust:** On that, I do agree. However...
-**Faust:** Oh, well. It is how it is. I do not quite understand what the Gesellschaft is thinking.
-**Fikser z protezami:** S-shaft? Are you feeling shafted by something, boss?
-**Faust:** No, it's nothing.
-**Faust:** In any case... update the proposal as per my requests and place it on this desk by tomorrow morning. If you believe that is too much workload for you to handle within a day, wake up Mister Heathcliff from his workday nap and ask him to assist you in proofreading the document.
-**Fikser z protezami:** H-heathcliff! Wake up!
-**Heathcliff** (*Biuro MultiCrack*): Yaaaawn... Guh? Yeah, what?
-**Faust:** And please, tell him to get himself a cup of coffee or any substance of the like from the break room.
-**Fikser z protezami:** Yes... ma'am...
-As the Fixer dragged the sleepy child to the break room, this child rose from her seat and slowly walked to the windows.
-Past the full-glass window is a view of numerous tall-buildings emblematic of the northern architecture. On the streets are people, so far and so small, almost ant-like in the child's eyes, busily walking through their daily lives.
-The child sips on her cup of coffee as she reviews the adjusted plan, taking in the view.
-So that she could perfect the plan even further using Faust's knowledge.
-And the meticulously crafted plan began paying off almost as soon as the contract began in earnest.
-**Zbir** (*???*): H-how's that arm still intact?! We hit 'em with the explosives!
-**Faust:** We have been informed that the T Corp. Backstreets Syndicates often make use of inventions of more explosive variety.
-**Faust:** Model 40Y-3, specifically crafted to withstand high levels of heat and shock, was indeed a good choice of gear for this contract.
-The child's prosthetic eye had already finished mapping out the interiors of the dark warehouse.
-Just as she identified the trajectory of the bomb, and where it flew from, she rushed forward and casually swung the two greatswords attached to her prosthetic arms.
-And in a slash, their supposed leader's head was separated from his body.
-The henchmen began charging toward her and the prosthetic Fixers with swords and spears, but it was all a useless struggle. Whenever they managed to break their arms, the Fixers would simply replace them with new ones.
-**Faust:** Let us move a little faster. We have a business meeting scheduled in two hours.
-It wasn't long before every single one of the Syndicate's henchmen were on the ground.
-However, the child did not even spare a moment to celebrate, and instead walked toward one of the doors of the massive warehouse that the Syndicate was guarding.
-**Faust:** A lamp that returns colors... I have never seen one this bright and large. Now the impressive magnitude of the contract sum seems more reasonable.
-Just as soon as the door swings open, the sepia-toned room immediately begins filling with brilliantly varied colors.
-That spectacular scene was enough to catch the attention of other Fixers as well, who were finishing off the remaining Syndicate henchmen.
-**Fikser z protezami:** This thing is massive. I don't know if we have enough collective horsepower to... you know...
-**Heathcliff:** Oi, boss lady. Do we really have to deliver this ourselves?
-**Faust:** Of course not. The Devyat' Association has already been contacted and informed that we would like for them to deliver this item to our client.
-**Heathcliff:** When the hell did you... mm, nevermind.
-**Heathcliff:** Huh, this scuffle wasn't as exciting as I thought it'd be.
-**Fikser z protezami:** Right? I thought we'd struggle because we're all out of our elements here at T Corp. Backstreets.
-A grin, of a nigh-unnoticeably slight arc, appeared on her lips as she proudly crossed her arms together. The Office Fixers' response was that of unmitigated respect.
-**Faust:** This can all be attributed to Faust's meticulous and flawless plan that eliminates all uncertainties and variables.
-And...
-**Faust:** Your contributions were also of some help, however minuscule they may have been.
-... she did not forget to impart a few words of encouragement, fashioned in her very own unique way of delivering them.
+Biurko Faust tonęło w stukocie klawiatury i skrobaniu pióra.
+Jeden z Fikserów z protezami podszedł, wyraźnie spięty, i podał jej dokumenty; Faust przyjęła je obojętnie i zaczęła przeglądać.
+**Faust** (*Biuro MultiCrack*): Przejrzałam przedłożony projekt budżetu. Wymaga kilku poprawek.
+**Fikser z protezami** (*Biuro MultiCrack*): Tak…
+Fikser z protezami zadrżał lekko, jakby się bał.
+Trudno się dziwić… Na co dzień Faust bywa łagodna, ale przy dokumentach i liczbach robi się bardzo wymagająca.
+Literówki, błędy w rachunkach… Choćby sprawdzili wszystko dziesiątki razy, pracownicy biura zawsze sztywnieją przed perfekcjonistką Faust.
+Jak można się było spodziewać, nie przewróciła nawet kilku stron, a już wyświetliła na monitorze kilka zestawień i zaczęła wytykać błędy.
+**Faust:** W przypadku tego zlecenia wyjazdowego celem jest poszerzenie partnerstwa z T Corp. podczas spotkań biznesowych, a także pozyskanie nowych Warsztatów-kontrahentów dzięki udziałowi w konferencji wynalazców.
+**Fikser z protezami:** Ach, tak! Właśnie dlatego budżet jest z zapasem…
+**Faust:** Hm. Wszystkie pozycje budżetu policzono tu dla doby trwającej 24 godziny. Skoro mamy odwiedzić najróżniejsze Warsztaty, od Gniazda po Zaułki, czas należy rozliczyć osobno dla każdej osoby.
+**Fikser z protezami:** Ach…
+**Faust:** Proszę obliczyć średnią długość doby wyższych sfer T Corp. i wynalazców z Zaułków i dołączyć to jako załącznik. Ach, brakuje też listy Warsztatów, które odwiedzimy.
+Poprawka goniła poprawkę, a podwładny Faust zesztywniał tak, że gdyby nie sztuczne oczy, pewnie zacisnąłby mocno powieki.
+**Faust:** Zlecenia przychodzą do pana głównie z P Corp., więc nic dziwnego, że nie zna pan realiów T Corp. To raczej Faust jest wyjątkowa, że je zna.
+Faust zerknęła na niego i z pocieszeniem, które wcale nie brzmiało jak pocieszenie, wskazała jeden fragment dokumentu, po czym go pochwaliła.
+Na swój sposób to była marchewka i troska zarazem.
+**Faust:** Pociąg Warp to dobry pomysł. Proszę zaplanować tydzień i wcześniej zlecić Stowarzyszeniu Seven rozpoznanie na miejscu. Oczywiście proszę też nie zapomnieć o weryfikacji krzyżowej.
+Faust, która mówiła płynnie i bez zająknięcia, nagle powstrzymała urzędnika, gotowego już odpowiedzieć, i gestem kazała mu zaczekać.
+Potem długo coś rozważała w milczeniu, aż w końcu się odezwała.
+**Faust:** Proszę trochę zwiększyć budżet na pociąg Warp.
+**Fikser z protezami:** Eee, szefowo. W Corp. ma teraz promocję na drugą klasę, więc ta kwota w zupełności wystarczy…
+**Faust:** Normalnie tak by było, ale…
+Faust zapatrzyła się w przestrzeń, a potem na chwilę zamknęła oczy i się zamyśliła.
+Tak zwykle robi, kiedy próbuje zrozumieć coś, co nie chce się dać zrozumieć.
+**Faust:** Wygląda na to, że muszę pojechać pierwszą klasą.
+**Fikser z protezami:** Naprawdę?
+Na te słowa Fikser podniósł ze zdumienia wszystkie cztery ręce…
+Na takie przesadne poruszenie Faust oderwała wzrok od dokumentów i spojrzała na niego z lekko opuszczonymi brwiami, jakby nie wierzyła własnym oczom.
+**Faust:** O co chodzi?
+**Fikser z protezami:** Ach, nie, nic. Po prostu się nie spodziewałem.
+**Fikser z protezami:** Myślałem, że pani nie znosi pierwszej klasy w pociągach Warp, bo to nieefektywne. Jazda trwa dokładnie 10 sekund, a kosztuje nieporównanie więcej niż druga klasa.
+**Faust:** Co do tego się zgadzam, ale…
+**Faust:** Tak, cóż. Tak wyszło… Ciekawe, co Gesellschaft sobie myśli.
+**Fikser z protezami:** Sz-szafkę? Mam coś pani przynieść z szafki?
+**Faust:** Nie, nic takiego.
+**Faust:** Tak czy inaczej, proszę do jutra rana dopracować to, o czym mówiłam, i położyć mi na biurku… A jeśli będzie tego za dużo, podwójne sprawdzenie można zlecić panu Heathcliffowi, który tam przysypia.
+**Fikser z protezami:** H-Heathcliff! Wstawaj, szybko!
+**Heathcliff** (*Biuro MultiCrack*): Aaach… Hę? Wołał ktoś?
+**Faust:** Niech pójdzie do aneksu kuchennego na kawę, przy okazji się rozbudzi.
+**Fikser z protezami:** Tak… Rozumiem…
+Kiedy Fikser z protezami zaprowadził zaspanego Heathcliffa do aneksu, Faust wstała powoli od biurka i podeszła do okna.
+Za szklaną ścianą widać mnóstwo wieżowców Północy i ludzi małych jak mrówki.
+Podziwiając ten widok, Faust popija kawę i raz po raz przegląda poprawiony plan.
+Korzysta przy tym z wiedzy “Faust”, żeby wykonać zlecenie jeszcze doskonalej.
+A plan, nad którym spędziła tyle czasu, zaczął się sprawdzać, gdy tylko zlecenie się rozpoczęło.
+**Zbir** (*???*): C-czemu tym rękom i tej broni nic się nie stało, choć dostały bombą?!
+**Faust:** Słyszałam, że w Zaułkach T Corp. działa wiele organizacji używających wynalazków wybuchowych.
+**Faust:** Model 40Y-3, odporny na wysoką temperaturę i wstrząsy, okazał się trafnym wyborem.
+W magazynie panował mrok, ale Faust dzięki sztucznemu oku miała doskonały obraz wnętrza.
+Gdy tylko namierzyła, skąd przeciwnik rzucił bombę, lekko machnęła dwoma wielkimi mieczami połączonymi z ręką-protezą.
+W mgnieniu oka głowa kogoś, kto wyglądał na herszta organizacji, poleciała w powietrze.
+Widząc to, pozostali członkowie organizacji rzucili się do ataku z nożami i włóczniami, ale nie dorównali impetem Fikserom z protezami, którzy walczyli zawzięcie, wymieniając na bieżąco strzaskane ręce.
+**Faust:** Przyspieszmy trochę. Za dwie godziny mam spotkanie biznesowe.
+Nie minęło wiele czasu, a wszyscy członkowie organizacji leżeli na ziemi…
+Gdy tylko Faust to sprawdziła, otworzyła cel zlecenia: drzwi do ogromnego magazynu, którego strzegła organizacja.
+**Faust:** Lampa przywracająca kolor. Jeszcze nie widziałam tak jasnej i tak ogromnej. Teraz rozumiem, czemu zapłata za zlecenie była tak wysoka.
+Gdy otworzyła drzwi, otoczenie, dotąd przygaszone w sepii, w jednej chwili zaczęło się mienić wieloma barwami.
+Na ten niezwykły widok pozostali Fikserzy z protezami, kończąc po kolei walkę, zebrali się wokół lampy.
+**Fikser z protezami:** Ale wielka. Przy mocy modeli, które przywieźliśmy, przeniesienie jej będzie trochę…
+**Heathcliff:** Ej, szefowa. Mamy to dźwigać?
+**Faust:** Ależ skąd. Uzgodniłam już wszystko ze Stowarzyszeniem Devyat'. Wkrótce tu przyjadą, odbiorą towar i przekażą go zleceniodawcy.
+**Heathcliff:** Kiedy ty to… A, nieważne.
+**Heathcliff:** Skończyło się nudniej, niż myślałem.
+**Fikser z protezami:** No właśnie. Myślałem, że będzie ciężko, bo mało wiedzieliśmy o Zaułkach T Corp.
+Słysząc reakcje członków biura, Faust uniosła lekko kąciki ust i z dumą skrzyżowała ręce na piersi.
+**Faust:** To zasługa skrupulatnych przygotowań Faust, które wykluczyły wszystkie niepewne zmienne.
+A także…
+**Faust:** Oczywiście państwa wysiłki również odrobinę się do tego przyczyniły.
+Nie zapomniała też o swoim sposobie na podniesienie morale.
 
 ## P10211 — LCE E.G.O:: Gwiazda Płomiennego Kwiatu
 
@@ -571,100 +571,100 @@ Failing to see the misfortune that the burning embers of his passion will one da
 
 ## P10213 — Wschodnia Sekcja 3 Stowarzyszenia Shi
 
-**Prowadzący wywiad** (*???*): Thank you so much for making time for this interview. I—
+**Dziennikarka** (*???*): Thank you so much for making time for this interview. I—
 **Faust** (*Wschodnia Sekcja 3 Stowarzyszenia Shi*): Do not worry. It is a shame that it had to happen under such inclement weather.
-**Prowadzący wywiad:** No, no. It's alright. I nearly froze my ass off during my dispatch up north, and I gotta tell you, that was way, way worse than some drizzle.
+**Dziennikarka:** No, no. It's alright. I nearly froze my ass off during my dispatch up north, and I gotta tell you, that was way, way worse than some drizzle.
 The interviewer quips lightly before taking a seat.
 The place was dark, smelled of mold, and was coated in a thick layer of dust, but as far as the interviewer's pre-investigation could tell, the child often rented places like these—she was in no position to complain.
 **Faust:** It is more efficient to stand by in a small, low-profile building such as this when multiple contracts are lined up. Especially for operations beyond a reasonable distance from the headquarters.
-**Prowadzący wywiad:** Oh, then is the target near this—
+**Dziennikarka:** Oh, then is the target near this—
 **Faust:** ... As far as Faust remembers, this interview was to exclude any details regarding our contracts.
-**Prowadzący wywiad:** Ah, right. Apologies...
+**Dziennikarka:** Ah, right. Apologies...
 The child knew that the interviewer didn't really have any ulterior motives in asking that question. So, she did not press the matter beyond a brief warning reminder, and left to check her shelves.
 **Faust:** Would you like a cup of hōji tea?
-**Prowadzący wywiad:** Of course! I'd appreciate that, thank you.
-**Prowadzący wywiad:** You've brought tea with you to this temporary hideout?
+**Dziennikarka:** Of course! I'd appreciate that, thank you.
+**Dziennikarka:** You've brought tea with you to this temporary hideout?
 **Faust:** Indeed. There is no better medicine to still one's heart than a warm cup of tea. An archer must always calibrate their emotions and avoid letting it distract their aim.
-**Prowadzący wywiad:** Oh...!
+**Dziennikarka:** Oh...!
 The interviewer pulled out her notepad and flipped through its pages.
 "Interview goals: learn more about the unique weaponry used by the Shi Association's eastern branch!"
 The interviewer realized that this was her chance. She continued as she accepted the warm cup of tea.
-**Prowadzący wywiad:** That reminds me—the eastern branch of the Shi Association is unique in that it has chosen archery as its primary approach, right?
+**Dziennikarka:** That reminds me—the eastern branch of the Shi Association is unique in that it has chosen archery as its primary approach, right?
 **Faust:** Taking into account the various Fixer Offices and other Associations, it can hardly be said that we are the only Fixers who employ archery... however, if you are asking regarding the Shi Association branches, then yes.
 The City was teeming with all kinds of demands and business opportunities to meet them, but the business with the most demand has to be "assassinations."
 And the motivations for it were quite diverse, too. Straightforward revenge, manipulation to come out on top of a deal, removal of a rival Syndicate's leadership...
 As the purpose of assassinations was to pursue a much cleaner approach to getting things done that does not draw too much attention to the contractor, only a few individuals were capable enough to carry out the tasks to satisfaction.
 So, many people seek out the Shi Association and its associate Offices...
-**Prowadzący wywiad:** As far as I'm aware, the Shi association has always been rather short on manpower—which makes me wonder, why does your branch primarily use bows, which are notoriously difficult to use?
-**Prowadzący wywiad:** From what I hear, the southern branch is still trying to rebuild from the devastating blow it suffered...
+**Dziennikarka:** As far as I'm aware, the Shi association has always been rather short on manpower—which makes me wonder, why does your branch primarily use bows, which are notoriously difficult to use?
+**Dziennikarka:** From what I hear, the southern branch is still trying to rebuild from the devastating blow it suffered...
 It's true. While the Shi Association has always had more than enough contracts, they never had enough Fixers under their employment to carry them out.
 **Faust:** You ask many questions.
 After that curt reply, the child walked up toward the wide-open terrace of the building.
 The rain had grown into a torrential downpour.
 **Faust:** I am aware of what occurred in the southern branch. That many of them were turned into books by the Library, and that the entire branch is at the risk of falling apart for... internal reasons that cannot be made public record.
-**Prowadzący wywiad:** …
+**Dziennikarka:** …
 **Faust:** Let us explore a different subject.
 **Faust:** What thoughts come to mind when you hear the... rain?
-**Prowadzący wywiad:** Hm? Rain?
+**Dziennikarka:** Hm? Rain?
 The interviewer put down her teacup and stood next to the child.
-**Prowadzący wywiad:** Well, it's... loud. I can't hear a thing over the downpour, even though we're right next to a busy market street.
+**Dziennikarka:** Well, it's... loud. I can't hear a thing over the downpour, even though we're right next to a busy market street.
 **Faust:** That would normally be the case.
 **Faust:** But focus. Does it not sound as though the din of this downpour is consolidating into a single thread?
-**Prowadzący wywiad:** Uh... a single... thread?
+**Dziennikarka:** Uh... a single... thread?
 **Faust:** While it may sound as though the patterns in which raindrops fall are completely random, one can find the rules that connect them. Connect and tie those rules with one another, and eventually... they consolidate into one sound.
-**Prowadzący wywiad:** Um...
+**Dziennikarka:** Um...
 **Faust:** Once that sound has been isolated, the other sounds come alive—pattering footsteps as people hurriedly flee from the rain, rustling of unfurling umbrellas, irate drunkards picking a fight...
 The interviewer wasn't sure what the child was talking about, but it was clear that the child's eyes had narrowed into a cold, focused glare.
 Then…
 ... she eventually picked up that the child had drawn the long bow's string, testing the weapon's elasticity.
-**Prowadzący wywiad:** …!
+**Dziennikarka:** …!
 **Faust:** Full draw.
 There was a faint whistle of an arrow, but it went buried and unnoticed in the downpour.
 If anything did change, it was that the downpour had grown even louder.
 And that the arrow had left the child's hand.
 **Faust:** Contract fulfilled.
-**Prowadzący wywiad:** Wait, did... did that just kill somebody?
+**Dziennikarka:** Wait, did... did that just kill somebody?
 **Faust:** Indeed. The target designated by this contract is dead.
-**Prowadzący wywiad:** But, uh... I don't see anything or anyone out there. Oops, my tea—
+**Dziennikarka:** But, uh... I don't see anything or anyone out there. Oops, my tea—
 The interviewer leans outside the window and into the rain, searching for the supposed target, but nothing comes into her view.
 **Faust:** In the extremely narrow, liminal space between buildings...
 **Faust:** ... was the target, kneeling and hiding with bated breath.
-**Prowadzący wywiad:** And you... found this person in the rain, and... hit them?
+**Dziennikarka:** And you... found this person in the rain, and... hit them?
 The child paid no mind to the flabbergasted interviewer and sipped on her cup of tea, which had cooled and become rather tepid.
 **Faust:** Indeed, the bow must be a rather difficult weapon to use.
 **Faust:** Just as it is difficult to walk a long distance without spilling the contents of a full teacup...
 **Faust:** So, this tool and occupation does not make for a particularly popular career path. In fact, most hardly even consider this line of work.
 **Faust:** And Shi Association seeks to exploit that very gap in imagination.
-**Prowadzący wywiad:** …
+**Dziennikarka:** …
 The interviewer admires the child from behind, her eyes full of awe.
 The child's quiver was filled with numerous arrows, which, given the rumors of how lower-ranking Fixers were issued fewer arrows, implied that the child must be a Fixer recognized as an expert even among those in the Association.
 **Faust:** Yes, it is difficult to use. However, once mastered, this will make every contract a success.
 **Faust:** The Shi Association does not have many Fixers, because...
 **Faust:** ... only those who master the difficult techniques can remain here.
 The interviewer's hand moved hurriedly over her notepad.
-**Prowadzący wywiad:** Amazing...! Impressively done with just a single arrow.
-**Prowadzący wywiad:** Oh, that reminds me—I once heard there was this legendary archer who only ever carries a single arrow for their contracts!
+**Dziennikarka:** Amazing...! Impressively done with just a single arrow.
+**Dziennikarka:** Oh, that reminds me—I once heard there was this legendary archer who only ever carries a single arrow for their contracts!
 **Faust:** ... Faust is also quite interested in learning the truthfulness of that story.
 The child's words would make for rather nice quotes, yes, but... what filled the interviewer's notepad was the vivid depiction of the child's remarkable feat of dexterity and precision that cleared the contract in one fell swoop.
-**Prowadzący wywiad:** Whew... wow. I never thought I'd get to witness something this awesome with my own two eyes. This'll make for an excellent article.
+**Dziennikarka:** Whew... wow. I never thought I'd get to witness something this awesome with my own two eyes. This'll make for an excellent article.
 **Faust:** Detailed descriptions are fine. However, please note that recording of exact locations, times, and behaviors is—
-**Prowadzący wywiad:** Oh, of course! Of course, I wouldn't dare write them down.
+**Dziennikarka:** Oh, of course! Of course, I wouldn't dare write them down.
 **Faust:** ... Very well.
 **Faust:** With these bows, Fixers at the Shi Association's eastern branch train their hearts to maintain the perfect balance, and employ that tranquility out in the field.
 **Faust:** Those who cannot find and maintain that balance are bound to be easily swayed by emotions, which is what may lead one to commit a singular mistake that will cost them their life.
 **Faust:** Avoiding that is the purpose of our training.
-**Prowadzący wywiad:** Mmhm, mmhm. Yes...
+**Dziennikarka:** Mmhm, mmhm. Yes...
 **Faust:** Also, it must be said that Shi Association Fixers enjoy a higher rate on average than Fixers of other specializations.
-**Prowadzący wywiad:** ... Come again?
+**Dziennikarka:** ... Come again?
 **Faust:** Please write a good article to promote our recruitment rates.
-**Prowadzący wywiad:** U-uh, where are you going?
+**Dziennikarka:** U-uh, where are you going?
 **Faust:** To retrieve the arrow and confirm the target's status.
 **Faust:** The cost of bowblade arrows is non-negligible.
 ... With that, the child left the interviewer in the abandoned building.
-**Prowadzący wywiad:** ... Wait, this whole thing was for a recruitment promotion fluff piece?!
+**Dziennikarka:** ... Wait, this whole thing was for a recruitment promotion fluff piece?!
 The interviewer grumbled upon realizing why she had been called here to begin with, but all that annoyance evaporated when she looked down at her notepad.
 The child used her for a fluff piece, yes... but what she saw today was certainly valuable.
-**Prowadzący wywiad:** Well, I guess that's the admission fee, then.
+**Dziennikarka:** Well, I guess that's the admission fee, then.
 She smiles wryly as she chugs the rest of her tea,
 already formulating what the first hook for the article would be.
 
@@ -880,8 +880,8 @@ With a question mark.
 | 10204 | Dzierżąca: historia Faust | PL |
 | 10205 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Faust | PL |
 | 10206 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Faust | PL |
-| 10207 | Lobotomy E.G.O::Żal: historia Faust | PL |
-| 10208 | Zabójca Rodu Ostrza: historia Faust | EN (fallback) |
+| 10207 | Lobotomy E.G.O:: Żal: historia Faust | PL |
+| 10208 | Zabójca Rodu Ostrza: historia Faust | PL |
 | 10209 | Butler Wuthering Heights: historia Faust | PL |
 | 10210 | P10210 | PL |
 | 10211 | P10211 | PL |

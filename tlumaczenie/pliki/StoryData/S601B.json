@@ -1,0 +1,429 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<color=#4e3076>Wróć, Heath.</color>",
+      "kr_sha256": "985625f0e806c0d21122d4bd92307225882eafbf919e2b153a6b584f1a5e0990",
+      "en_sha256": "251a26219f8f5b6de26638d2ad390fde5ff91d0bf5d9af9b0fb54e6dbcf39a61"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ehem, ehem… Toż to drobnostka… Ależ! Mówiłam wszak, że pochwały są zbędne~",
+      "kr_sha256": "b65993253a7d9de329738a141eae41c21d5ab94fb8da74ec8331f6d96bcee0db",
+      "en_sha256": "95d0b0951dde4ee320511879ac976fd640ed311bf19229b13ae82923ed59c1c7"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nikt cię nie chwalił…",
+      "kr_sha256": "74448e9ae3f8e154157163984df8f814119d8edebe916c64f102b0c509968860",
+      "en_sha256": "810b2588891c35454983d0cf0005c22bc09ee3a2fba3300078321d134033caa9"
+    },
+    "dataList[id=12].content": {
+      "pl": "Dorosła nam, oj, dorosła…",
+      "kr_sha256": "fe15e1c22f62b8016840c41586fe540d4e33ef75107b2f12ca5b02b52cf55b02",
+      "en_sha256": "9ae06dd3e4d140904009d91a9be6d39d8df434582f8bfb116538118483d3d28a"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jak na to, że właśnie wjechaliśmy do innego Gniazda, wszyscy wydają się zaskakująco rozluźnieni…",
+      "kr_sha256": "f178c3fed2d032cf7538bd85f9d7934f76f8f76fe6f2c2870b88aefb5ec39f6b",
+      "en_sha256": "9abfb4a5f575d76c7a63be07d462276c4052bf417b56df9bc37598d0037491d0"
+    },
+    "dataList[id=14].content": {
+      "pl": "Może po prostu przywykli. “Jak zwykle”, “codzienność”… Pomyślałem, że właśnie takie słowa przychodzą do głowy w takich chwilach.",
+      "kr_sha256": "bce06996f9e153aaf07d9f6c2d7f4fbe537c71bc6b16cc74dcc756b9ca8aef5c",
+      "en_sha256": "aa77b6f8e4cdb05569206fbeb89447bbda97116adaf0792fc9776ce43e286035"
+    },
+    "dataList[id=15].content": {
+      "pl": "Tak było ze wszystkimi. Poza jednym.",
+      "kr_sha256": "eb6abcba856e75d393529e9728a838b896bcfab2ad5c6721d9a2fa76b4c31d8a",
+      "en_sha256": "eac11edf71c40fcbacb239ef7180fd0f832980edcb55af7fecd962bad1e731f7"
+    },
+    "dataList[id=16].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Mówiłeś, że teraz jedziemy do rezydencji, która nazywa się Wuthering Heights, tak?>",
+      "kr_sha256": "f1f6089a4a36e72d727e37c52b79b36abef892c96a4a8c460409a203e074d741",
+      "en_sha256": "9354c430f74dee9215ad5c85a3ad2d8e213809ef6c0efad4a1d64a7637f8ccd3"
+    },
+    "dataList[id=18].content": {
+      "pl": "Pociemniała twarz Heathcliffa zdradzała mętlik uczuć.",
+      "kr_sha256": "5646659f30f17b3aaec247f17c67deab61a23a0262a815cee11eee6696bb0868",
+      "en_sha256": "be253d6cb9c37d7ad09cd44f31a0db76ee4b4ef875e08eab61189dc968ab4e01"
+    },
+    "dataList[id=19].content": {
+      "pl": "Hę? A… no tak.",
+      "kr_sha256": "a7b0683cae95cb1916357d9d738bbe6f95e26ae029b0f14836d2f410c1a838dd",
+      "en_sha256": "704917c3efbee313de3ae5215c4770d299689c7a70371b0caa2616feb7d227e1"
+    },
+    "dataList[id=1].content": {
+      "pl": "<color=#4e3076>Do rezydencji, w której z całego piękna zostały już tylko fioletowe kwiaty.</color>",
+      "kr_sha256": "931f8e410638c941b331f693a4cecad8fb577491ae55922abe8193663b602cf4",
+      "en_sha256": "ca87d5a6e6e36cf976f789ee74b2b90d2245f3f84d5e0066469c23ea52e91577"
+    },
+    "dataList[id=20].content": {
+      "pl": "Niby patrzył na krajobraz za oknem, ale w jego oczach uparcie kłębiły się myśli, jakby chciały dosięgnąć czegoś, co leży jeszcze dalej.",
+      "kr_sha256": "db05e7d49e6bafb153e1af58dd19fa69170db2fca16673b33c3c11845f7c0255",
+      "en_sha256": "20bbfabb3d629b30beef6dbca55d65f3868bfccc8afa2c41a270d611e5f7132c"
+    },
+    "dataList[id=21].content": {
+      "pl": "Wuthering… Heights, tak?",
+      "kr_sha256": "ffe03b133453d78624819a77398383c3180293b5732c174c82e0c142839c2d41",
+      "en_sha256": "2d900874f6788b2edbd8855df726074801b0c4a13261b455c73a0bddd671703c"
+    },
+    "dataList[id=22].content": {
+      "pl": "Musiało tam nieźle wiać, co?",
+      "kr_sha256": "fa2e0b71eaa9ddd88e770bea5fc965ca4a87f7fa6d3404a01f0c547c26594f87",
+      "en_sha256": "d8beae8e9fa5764146022eef197de811b5d76e60ffafd66823854abc410f7910"
+    },
+    "dataList[id=23].content": {
+      "pl": "No, w tej rezydencji wiało jak cholera.",
+      "kr_sha256": "8ad1c096588da98da514b8095ae2a846eac852ecd85ec78359550a697d842e88",
+      "en_sha256": "3d7b052e0601540973e65c1acdfa85b13581122f5962834c0508ed55f93e588f"
+    },
+    "dataList[id=24].content": {
+      "pl": "…Nie było tam ani jednego przytulnego kąta.",
+      "kr_sha256": "e323040359c70c9ec34a11e94decd82d449d566afd612a5e33075106b2dbc3cb",
+      "en_sha256": "62a40cb9e2c1027c13048831d7047e8f9fa982c0855fe2783ee31f55346fa44a"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ten posępny głos, zupełnie do Heathcliffa niepodobny, powoli przyciąga uwagę pozostałych Grzeszników w autobusie.",
+      "kr_sha256": "ba1097080f1ab9db4c32b76972413d1f7df59d32f751f79b5c191856315ddf07",
+      "en_sha256": "0f19919a111d63bb5af80a1bc377035faf1e04779e4cd8fa1afb044ba72a3966"
+    },
+    "dataList[id=26].content": {
+      "pl": "Powrót w rodzinne strony… Zapewne niełatwo panu na sercu.",
+      "kr_sha256": "6b3ab89c7a628c8e372aa0924a7fd6898ce1bba8efbb16045510f0735e67ff1c",
+      "en_sha256": "5220422cdee8382a30142428d400c182afbbb9a25a11cb0e1ebb170e5e63be92"
+    },
+    "dataList[id=27].content": {
+      "pl": "Rodzinne strony, no…",
+      "kr_sha256": "f798a28bf95c6158239fbf0904511aa854af848ef51952fe54d49d9c119498c7",
+      "en_sha256": "d05dc708c7cf8745c321b9d524091deb6ec686a78406376a142e0a9e09f27847"
+    },
+    "dataList[id=28].content": {
+      "pl": "Nie urodziłem się tu, tylko wychowałem… Ale w sumie to chyba też się liczy jako rodzinne strony.",
+      "kr_sha256": "060d3e204fb3e528bd1f13bb17b99b3dcd7e4fcfec167882967cf105174f8a94",
+      "en_sha256": "bd3b8ae400e3c956665d1e3d35e08f396bd3f480c70a0b2c26108ae2251c16d8"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tylko że nie czuję tego, co ludzie zwykle czują na myśl o rodzinnych stronach.",
+      "kr_sha256": "f2c20fd6181d9a97e8d8a4548d43f3bf1c00ed0f1f7c2acf2497d1bdf34a014f",
+      "en_sha256": "d25d05a6ed017b944c07534c28eb0412ffea7ff21027d7e2a677ec58369f660a"
+    },
+    "dataList[id=2].content": {
+      "pl": "<color=#4e3076>Do rezydencji, z której przez wyrwę wybitą przez burzę uleciało całe ciepło.</color>",
+      "kr_sha256": "d8e65014027265889b8822a6e29009b706f6624ee0add435ae4032d78f979c49",
+      "en_sha256": "66058a901ed1a6474b735496acf9fda5301ee988142f4cf9789a80e2a4e4e1cb"
+    },
+    "dataList[id=30].content": {
+      "pl": "…Zatem?",
+      "kr_sha256": "d2c45af1e3d507c0a1b6caba50dc533ff6d14e3315d17562c3fc69c95d9c9789",
+      "en_sha256": "cc0c04455e92af5185b280e93570d62e86dc5ba93345f502e347774a0f260d34"
+    },
+    "dataList[id=31].content": {
+      "pl": "W głowie przerabiałem to z tysiąc razy. Jak wracam do tego… cholernego domu… i rozwalam wszystko, do ostatniego gratu…",
+      "kr_sha256": "f43f3385adf3ad28652eab58479fec8c3e85ed4ca7f0c26d1f41468cb55c6b3a",
+      "en_sha256": "74cd4b57a244f488d6f5926fdae4216ff257ea38e622c137249524d6feb7b83b"
+    },
+    "dataList[id=32].content": {
+      "pl": "Rozwalisz wszystko, a potem co?",
+      "kr_sha256": "466ceb19a537572ae6619620ce84efc506f8a3d54c6295d7d25206adab3fd4dd",
+      "en_sha256": "2fcd0f737cce5024222bb6d88d5057a082aa56379e660e072ae471c52fce0c00"
+    },
+    "dataList[id=33].content": {
+      "pl": "Patrzyłeś na mnie i niczego się nie nauczyłeś?",
+      "kr_sha256": "15515b30d4ed5cc39886693bbd4be4b626e3242e3365832def159db2ff028f60",
+      "en_sha256": "d2417561ecdd6f78e431f21932f7ccc47d5bf5ef24dc5f7a02d445b3ac87c383"
+    },
+    "dataList[id=34].content": {
+      "pl": "…Nauczyłem się.",
+      "kr_sha256": "371582a037b2ef94077363dcdb5069c4dc572ea527e4171471ee8dcc17122cff",
+      "en_sha256": "37ea2bc58b972df717c9b84ee297c423524b4fc465324aa7a1ce24eda5ab968e"
+    },
+    "dataList[id=35].content": {
+      "pl": "Że nawet jak mi odbije i dojdę do tego, że już prawie zdechnę, to ktoś z was jakoś mnie z tego wyciągnie.",
+      "kr_sha256": "c8006d2454f4091323852fe8ac4e578d7dbe779be2535823b35c6fcbc5209895",
+      "en_sha256": "869aebedfafd1875949eaf565900bf09baee0ae04f73464b0e624fa43e2b50fd"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Czyli mamy cię wyciągnąć, nawet jeśli trzeba będzie cię sprać?",
+      "kr_sha256": "f2a5034fa598b934ff993d7b195ebc572804e19a15bd75cbd9515e20ffc7eb62",
+      "en_sha256": "d9823c7ac624789c7e35b4f8d72674651ff938e549b601788419e2a3ec134197"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nawet jeśli trzeba będzie mnie sprać. Jeśli będzie trzeba.",
+      "kr_sha256": "0f2e07db80732f043b560dc36b574523771c27232f2b20652434fb0ee11a21c6",
+      "en_sha256": "bab84bf07f45b56045679b706823e43f2e9f59f88df9f6403f910809ff0b4264"
+    },
+    "dataList[id=38].content": {
+      "pl": "Na ile nam pozwalasz? Amputacja kończyn czy uszkodzenie tkanki nerwowej…",
+      "kr_sha256": "648428dba590792fd0005992706ecf0c4cc89f8c2abfc4feb0c869e526586efb",
+      "en_sha256": "65effde4cd045a41f556b2ebdd32fd16830a985772a49626ce147fd6a0710a7a"
+    },
+    "dataList[id=39].content": {
+      "pl": "A tak porządnie przyłożyć mu w głowę chyba wolno?",
+      "kr_sha256": "a35ca33d61508ecdd5ce1022c4935720dfd8a95fb32e1483338cc7f1db9b2e2b",
+      "en_sha256": "e8c98294f79db384b1cb223e43a913522a499d964fc34de3d84476a569962141"
+    },
+    "dataList[id=3].content": {
+      "pl": "<color=#4e3076>Do rezydencji, która dała ci życie, a w zamian okryła cię wzgardą i złamała.</color>",
+      "kr_sha256": "2530778b1e48e69dfff0e10407726bb99c65b9c90fd69608a7e2825b6d2ef554",
+      "en_sha256": "13d6b3200039b0ecb5db521a130d2f9aaac3fa6fb8d63d457f74c7ff238b0eea"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ej, wy gnoje…",
+      "kr_sha256": "2c2603b3b9132f4d600ee300a4198c460a0c592a94614b18f2b1347edb7ae516",
+      "en_sha256": "76c0d2951ad131c72007f520d0164190acb53c3a9b98a03f5333c599cce2b163"
+    },
+    "dataList[id=41].content": {
+      "pl": "Nie mówiłem, że możecie się na mnie wyżyć. Ja tu na serio…",
+      "kr_sha256": "e4a6b91cc0b158cad12c6147f9fcc5bc207e5961f6431639d0d2d96244164489",
+      "en_sha256": "0c9ec148c895bd3efc9b8083d824e3e53f5187d748444f6ec032a31b7b91f50e"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ale wydaje mi się, że taki Heathcliff, jaki jesteś teraz, da sobie radę.",
+      "kr_sha256": "464f5625e677e0b211934c9a35cb3bba5fa3a542d543701aa692285679c34245",
+      "en_sha256": "977970ca34e75f9b38c8a86c8ed380fd6cdc1fa417fc2a65d97ccd3008e6f14a"
+    },
+    "dataList[id=43].content": {
+      "pl": "Co ty gadasz, jakie “teraz”?",
+      "kr_sha256": "e68eb9be6e0bdb60dfc7eebcec0f0205135b4d7e5f5fed7e9c8349ad4eee00d3",
+      "en_sha256": "cb0c1934c6c3e59951c39bb8de497da74fd38ab2ef4ba8e5f31e7ada9a207af7"
+    },
+    "dataList[id=44].content": {
+      "pl": "No bo teraz jesteś biedny i nic ci nie zostało.",
+      "kr_sha256": "356a20c46158ed254a7809449977728fad93f4d15edd612c1ce1b791d237db67",
+      "en_sha256": "c009863f74074ae21d200cde43052ce410c4235c66fda35e140e59c2eba550fa"
+    },
+    "dataList[id=45].content": {
+      "pl": "Co? Biedny…?",
+      "kr_sha256": "4a3150bebcb8904b5f25435d8b5bc31019469b4a9f146fb2b77df17d89de3e64",
+      "en_sha256": "a12eddca672ef5de9d17640cc5b8775b205db7a20962148f1ca096b5f18d63c6"
+    },
+    "dataList[id=46].content": {
+      "pl": "Postanowiłeś się już otwarcie czepiać, tak? Ja…",
+      "kr_sha256": "a63e69ceb53ef3dd77992ea0e9af94c567af7eebead2aede3d2ca038ea987851",
+      "en_sha256": "40811d67bc3c7b999734ede859b37bb4b2952e90b435fb7b86fc2a226ad3bb1a"
+    },
+    "dataList[id=47].content": {
+      "pl": "Ach, ha, ha… Nie, chyba źle mnie zrozumiałeś.",
+      "kr_sha256": "eda0eab00ae992bfea49d2a43c253bc6b97b5bdc54cb8eaafaf0d3300df03d65",
+      "en_sha256": "fe41093255c3042cd8283b803c73bc2a82996e40ce339185047f710cda9f4d02"
+    },
+    "dataList[id=48].content": {
+      "pl": "Hong Lu na ogół nie mówi wiele, ale od czasu do czasu rzuca zdania, które zdają się kryć głęboki sens.",
+      "kr_sha256": "a4b7cdb2aaad467ed63b21a8d0ab66da34968601e47abdb7c52a27007729fc36",
+      "en_sha256": "139c0855573e2063c0baf0bbfa1ac386326ee342d81e750e2400f2b386132dea"
+    },
+    "dataList[id=49].content": {
+      "pl": "Tyle że zwykle ujmuje je tak, że łatwo je opacznie zrozumieć, więc rzadko mają okazję zabłysnąć…",
+      "kr_sha256": "f057117b4f22241067489c8e92bf0574d984d0a03a1c1d391e4744024c40cdcc",
+      "en_sha256": "c1dc7f1bc3e1f55573d8929d26be0b14fe50410eadf2f4155302fb82bcbd5af4"
+    },
+    "dataList[id=4].content": {
+      "pl": "<color=#4e3076>Do rezydencji, w której twoim miejscem nigdy nie był blask kominka, tylko zimny kąt.</color>",
+      "kr_sha256": "6a388b3698de5f21067544865ec487b2db410b15bcf110124012d96b5918a889",
+      "en_sha256": "d2dc03042a3138019990a7e17905ef745a100b46237ec798cdc5bba5d0abe78e"
+    },
+    "dataList[id=50].content": {
+      "pl": "Wszyscy jesteśmy biedni. Więc pewnie wiele się zmieniło w porównaniu z dawnymi czasami. Może dopiero kiedy nic się nie ma, można zrozumieć to, czego się wcześniej nie rozumiało.",
+      "kr_sha256": "89d987d7a95014ed268d338e768e4b8f934cf910c904761a91d6762924afede3",
+      "en_sha256": "2b4befd1bbe53d351605c5aa6917be51dddbfe002525daff153e45032a4c2cb3"
+    },
+    "dataList[id=51].content": {
+      "pl": "Czyż przez to ubóstwo… musimy wciąż nosić na sobie te bure, zatęchłe barwy?",
+      "kr_sha256": "306dd91181f1e6559cf4ad5d1e2f1c358cbc71acd805b143fdc4ee1f28e4cbd7",
+      "en_sha256": "a06e105dba02d961886ddbab17a1b1ffb9ba4573e1be6795a04a4f0629f0ed88"
+    },
+    "dataList[id=52].content": {
+      "pl": "Don Quixote, bliska płaczu, spoglądała na przemian na widok za oknem, na wnętrze autobusu i na samą siebie.",
+      "kr_sha256": "9d5e3a52dd71156b72376de518f465a48978f185377052056c09d64fb3a57be5",
+      "en_sha256": "640473ba46fd34859e11cbca1766951f741da898bb9708ad71f00aa4b4c9d711"
+    },
+    "dataList[id=53].content": {
+      "pl": "Odkąd przez Zaułki dotarliśmy do T Corp., wszystko wokół wyblakło.",
+      "kr_sha256": "99c284286a6d3110039728f21eae094ac4d251ce9c95740f720501786d22b977",
+      "en_sha256": "6b666836d45aa5e8b19e108213d4340354c503352000ad1d8b9ec546e5344425"
+    },
+    "dataList[id=54].content": {
+      "pl": "A może… od tamtej pory zrobiło się jeszcze gorzej.",
+      "kr_sha256": "dddac0a2449db2aa4ddec0d50a009708471c592d8b998c0e7c21cbb8c9ab8af3",
+      "en_sha256": "69f08378bf018abe498e5e2547a6a9ceb2b4b9b215b64a7f387232dbd4a08dc5"
+    },
+    "dataList[id=55].content": {
+      "pl": "Ciekawe, kiedy ktoś to wreszcie poruszy, myślałam sobie~",
+      "kr_sha256": "9b58f3dad3d1e1bb478fca099fe4282eb1a57e19494ee11e50b6dbefb02d321f",
+      "en_sha256": "cb7e0ed2888bc3fa70a6a555a8691ef920d2a86282986a468e0cc0d45ba35987"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ech, jak długo jeszcze mamy chodzić w takich kolorach?",
+      "kr_sha256": "a6ba2a77a2836ae1bf73ec7462d85a26d337c145ddbc45ee161b402f067fbd44",
+      "en_sha256": "c62d85842eed6d6235e3988105caa502a1e26341932914579b80819c63f2df67"
+    },
+    "dataList[id=57].content": {
+      "pl": "…pomyślałam sobie ledwie dziesięć godzin temu…",
+      "kr_sha256": "71223f7adc960e88d369e02f6ba842207aa9441e3224923266bea31adb01f457",
+      "en_sha256": "96cf246c1e585d5b8799f745e434fb1e39beb53edc791d28828d2e6528280017"
+    },
+    "dataList[id=58].content": {
+      "pl": "A tu jedziemy i jedziemy, i nic nie wraca! Mamy tak całe życie przeżyć w tej szarzyźnie? Od tego człowiekowi przechodzi apetyt i odechciewa się żyć…",
+      "kr_sha256": "204699a748bba11fd56577c2b13a973676609507dfa3bf03fb9fe3db387735b5",
+      "en_sha256": "6046da25b7090c1ffe23cc970362aa82c73a85c1eebdee594efa9303810efd57"
+    },
+    "dataList[id=59].content": {
+      "pl": "Nawet jak jem mięso! To mięso! Wygląda na zepsute!",
+      "kr_sha256": "a6b6dc166eff30fdc0663f7650ddda0dc934ab44c0f1c7a89f1f1a994f9633f9",
+      "en_sha256": "f7de293be9fc79f062eb588ee75a6f932be15a497b777a2cab8df5976e34d9d2"
+    },
+    "dataList[id=5].content": {
+      "pl": "<color=#4e3076>Wróć z wrzosowisk.</color>",
+      "kr_sha256": "66779f0edba34386727f94b7914ce3323332fe9ef96cbc0ac9b7f8c3989f9687",
+      "en_sha256": "edb712f6ef7e648d36af9d3098badd2d0ea88b1e0eb403e0e2d4e7765eff7558"
+    },
+    "dataList[id=60].content": {
+      "pl": "…Nie za duży przeskok?",
+      "kr_sha256": "ece25d908dc83f798b762036f3000f72039d6b5217d2003d4c89afeb27315085",
+      "en_sha256": "fff08eb0243a4ede5bac0f2bd7a1707975b4b43bfa690515eeeaf3927ca03a9a"
+    },
+    "dataList[id=61].content": {
+      "pl": "A tamci…? Przecież oni mają kolorowe ubrania!",
+      "kr_sha256": "fc042701cebac740ce4aae8852432575264cd90b5161e06be1a4512d79497646",
+      "en_sha256": "40ace3b3f4292bcee622f3b52d9df8eeb604de820bbc2568d359609bce970d82"
+    },
+    "dataList[id=62].content": {
+      "pl": "Rodion z nadąsaną miną wskazała coś za oknem.",
+      "kr_sha256": "cb7b1d71645bc739b9f76182ee3738eee781d0c1bdeb3cc68668db0cf68b0d03",
+      "en_sha256": "faaa517425752bf9b777a3c63108b2bba51d14d8b156813f29035d93cb43ee06"
+    },
+    "dataList[id=63].content": {
+      "pl": "Licząc odpowiedzi udzielone poszczególnym osobom, to już dwudziesta trzecia, ale powtórzę: aby odzyskać kolory, należy uiścić odpowiednią opłatę.",
+      "kr_sha256": "ab7676ca59450a9c909fc359588aa3e2b422d9f523e4c1b5cb1c0640014336d8",
+      "en_sha256": "4ea921a35208dadac5e4b47d2c5d077767f13610d0dcc429dc416464fc0b4804"
+    },
+    "dataList[id=64].content": {
+      "pl": "Skoro tyle kolorów odzyskał… płaszcz… spodnie…",
+      "kr_sha256": "b18356c60b5c5890c3b1ade869afd5dfa8686c927003fff4607d70da0a0d2b57",
+      "en_sha256": "aee2d9665ee9cb13c13fa1f048529e2b8b7b85793d5516b8f323e34c4407191b"
+    },
+    "dataList[id=65].content": {
+      "pl": "Ha, ten gnój wcale nie jest taki nadziany, tylko szpanuje. Prawdziwi bogacze odzyskują kolor nawet w oprawkach okularów i błyskotkach.",
+      "kr_sha256": "6d02e671f933c7aa8d32299371050ea18a8d493ee05bd50e4481cf554a3dfd7a",
+      "en_sha256": "8e86572f3ac10a8dd2d668aab827fdd3c0ed569f8efcd63e8b4653061438fe1a"
+    },
+    "dataList[id=66].content": {
+      "pl": "Heathcliff, a kiedy tu mieszkałeś, też przez cały czas nie widziałeś kolorów?",
+      "kr_sha256": "83ba08015fc677c78ff7930999f77df890270f2223f6bac82b427a3cbbc304ef",
+      "en_sha256": "4000d49a237fc7b70f4575fe99b50e38daad25432a962516db10f9f6f0c2708d"
+    },
+    "dataList[id=67].content": {
+      "pl": "Nie, rezydencja była po części wyjątkiem. …Chociaż i tak kolory były tam lipne.",
+      "kr_sha256": "29cd49565b6f68084499869b30ce56d3a546744ae6ffe2ae5eb5f81bb947511d",
+      "en_sha256": "56aa58b4c7a712e592af1e15a1ebb90fdd01f84a2380b94771710edc193d507b"
+    },
+    "dataList[id=68].content": {
+      "pl": "Zgoda. Lipne. Mogliby chociaż oddać kolor krwi.",
+      "kr_sha256": "eaf50dcae7d8aaaa986bd44acb1f66b714bcb4305b346c5697fe13e401d68d65",
+      "en_sha256": "4ba1cb733ae00686ecbdbe1f3af3d21b64a0170bf8daba6620cff58c38761ab7"
+    },
+    "dataList[id=69].content": {
+      "pl": "Ale ten typ… jak będzie tak łaził z tymi połowicznymi kolorami, to zaraz ktoś mu przyłoży w potylicę.",
+      "kr_sha256": "e91880da26adf8631a26bcdc43702c463ed25bad82f32e1e652cb886e517fddd",
+      "en_sha256": "cdabed9cd0634e1bf0324e38ad4683c007fb6b1b935d517cc98a3016e704fdda"
+    },
+    "dataList[id=6].content": {
+      "pl": "<color=#4e3076>Czas wracać do domu.</color>",
+      "kr_sha256": "d37b23acee7e485d8f40c300a537207b8ed6731770967c55755414c2dfba137e",
+      "en_sha256": "0eb97bcae9ac240f43bfeba99885572ff6325b0a1779104b9d38d861fae6669d"
+    },
+    "dataList[id=70].content": {
+      "pl": "Czy to przepowiednia Heathcliffa się sprawdziła, czy co, w każdym razie ten, który “wcale nie jest taki nadziany, tylko szpanuje”, wkrótce został otoczony przez kilku zbirów i oberwał w potylicę.",
+      "kr_sha256": "6e34b33e0edf6b03fce02b6fa74ad83abdf0e1efb1a60324555dcbd2f80c2d0d",
+      "en_sha256": "3dcd6e447899744830a3607af07ec72d661abd8877556d77c7d3cead843d07cf"
+    },
+    "dataList[id=71].content": {
+      "pl": "Cóż za nikczemni, bezwstydni łotrzy!",
+      "kr_sha256": "6acc7cdf573067bf1c4f5491360599749b6e1a8c8ce2a69b3e722aa9a31d4603",
+      "en_sha256": "c0b994542bbb5b47d6e5a3c6a0ec8266d1a151b52ddd837310dca5bde549798f"
+    },
+    "dataList[id=72].content": {
+      "pl": "Całą zgrają napastują niewinnego przechodnia, co szedł samotnie!",
+      "kr_sha256": "3a15859d067e5d9c4524d3eba286ff5ba41953a06eb355451b15b19cc1bf6899",
+      "en_sha256": "9255e51b12b842acaa8356ef37617f5ed952e277406743952008317fed1a35af"
+    },
+    "dataList[id=73].content": {
+      "pl": "To są… ci, których nazywa się gangiem?",
+      "kr_sha256": "64371aa511073ca7e423fbfbdaea79975f1ff36a2cf8a38117c2f2842054d2ba",
+      "en_sha256": "05f628b99f28ce1305dc977ce0408a329ed88ea552413329ee8f5cbe17127acb"
+    },
+    "dataList[id=74].content": {
+      "pl": "Tsk, wszystko tu zeszło na psy. Tego nawet gangiem nazwać nie można. Zwykłe męty, którym nie starcza czasu.",
+      "kr_sha256": "b63f39049022d9365343633f257ba0ecfdf12a59119273526039e3ec7aeb3f1c",
+      "en_sha256": "52b811c14587d074d1b1d3a8034edb4a9546f38499f3e3b538acf1f6c276e7f9"
+    },
+    "dataList[id=75].content": {
+      "pl": "Kiedy stąd odchodziłem, takie robactwo nie łaziło sobie po ulicach w biały dzień.",
+      "kr_sha256": "d6e4698fd2acac4169984f42bc4451b39366573cfb41f93d31eda1887c2138d7",
+      "en_sha256": "4a1e7716e3974caa4bcec7cb694d654a13d0b3a784389318099f6e4313b9d282"
+    },
+    "dataList[id=76].content": {
+      "pl": "<A są gangi, które nie są robactwem?>",
+      "kr_sha256": "e7490b3dee7d83cafb561f12c1d4e7a0c05d2abb624719abdd05c0164ceeab64",
+      "en_sha256": "a5f447a93949f53df6c989668f11b48d914345a47cd6faf1164666e388d242cb"
+    },
+    "dataList[id=77].content": {
+      "pl": "Jasne, że są! Mój gang nie rzucał się całą bandą na byle słabeusza!",
+      "kr_sha256": "b5a4e1908f25799030c5144622da6dac2c3a499c11c236f70d2b20ff5bbeab43",
+      "en_sha256": "70899d4cbcc43fb3ca1d5272416d685dedef6eeffc0057b7f24dacac92652a89"
+    },
+    "dataList[id=78].content": {
+      "pl": "Charon chce pędzić. Droga zatkana, nie ma brum-brum.",
+      "kr_sha256": "9ccb54927fb468973f8c0ef06facfe449c84b5cb2a0908742c65fd7e1de343cd",
+      "en_sha256": "13da9c431e2a571a948a4d5d8159a4aec9d95cb15d517e494933f82f66f952c0"
+    },
+    "dataList[id=79].content": {
+      "pl": "Cóż, nie ma sensu tracić tu czasu.",
+      "kr_sha256": "8c307d752aa5367ec92975073ba53cc652cdbb0a538df00231bdc635193dfdf5",
+      "en_sha256": "00b593f4bcc601ef1c1cf8eb434134fc7abf6ded0e22fe7333abc5d090dc5270"
+    },
+    "dataList[id=7].content": {
+      "pl": "<A więc tak wygląda Gniazdo T Corp.…>",
+      "kr_sha256": "90466a7eac3a46f2b495a83aecbfe0e6c343f3fdc90966e1a2efe8df7875975c",
+      "en_sha256": "506b9d6657292ed8df98871ecfcae98a1282561de8898e32a12cb3476e91f9fb"
+    },
+    "dataList[id=80].content": {
+      "pl": "Odezwał się Vergilius, który dotąd tylko słuchał rozmowy, rozparty w fotelu.",
+      "kr_sha256": "739707c7a527ea349164d04592ace5070798b2f0fb3fee3232e9220f06c0ebb4",
+      "en_sha256": "39dbdd5b03c8696dcb1d36cd9e13914ef6a9f0da0049ff27621cde4822e0ce25"
+    },
+    "dataList[id=81].content": {
+      "pl": "Wysiądźcie i załatwcie to, zanim Don Quixote zacznie robić hałas.",
+      "kr_sha256": "677b9753b1b39eeb2dbd6137c9651f5ef748847b030edca92915161513ca5224",
+      "en_sha256": "f75dbfaeeb0045e20807e6cc2c1a83eef0ae4721373693a88bd67fa806a5f419"
+    },
+    "dataList[id=82].content": {
+      "pl": "Ooo! Wymierzanie sprawiedliwości! Dzięki ci!",
+      "kr_sha256": "72b34329599ba9e461816f1c1954a9a382172b5ec90b54e3a6a086dd5cf87c5f",
+      "en_sha256": "048ed9a456b0028b437844d8186de1389bd0a603c4b775401f704b4565b43673"
+    },
+    "dataList[id=83].content": {
+      "pl": "Pan przewodnik chyba też już przywykł…",
+      "kr_sha256": "9cd8615046ad3551276348b1d53c70521cdff6eea9e7ddc3f64c4e63bc665b1f",
+      "en_sha256": "f8ec3f4f928ff99b20e42e0e126a9f7a4ebfc557b9a8c63003765eb52ec8fe1b"
+    },
+    "dataList[id=84].content": {
+      "pl": "…Haa.",
+      "kr_sha256": "99d3df3e9d3dc42998572851bcffbb2a7a345117408e467fd42fea4c94a94e80",
+      "en_sha256": "1b49c0992a4b74e49cc7126e053f32261a4b9d7658b896435ab8cf49a1c49c67"
+    },
+    "dataList[id=8].content": {
+      "pl": "Granicę Gniazda przekroczyliśmy bez najmniejszego kłopotu, aż głupio mi się zrobiło, że tak się denerwowałem.",
+      "kr_sha256": "86e0bf20b39ab25adbd47266d96f326044229551db90392e28cb4bef276181aa",
+      "en_sha256": "aaf12dd9451449333b746f257dfe03067874707892e0fecc5a50d6b79db9ff36"
+    },
+    "dataList[id=9].content": {
+      "pl": "No… na szczęście tym razem kontrola na wjeździe do Gniazda poszła gładko.",
+      "kr_sha256": "8f0f8afc8702f5549899071a1013144e303b364a146df2c3f64d74a64fb4099d",
+      "en_sha256": "37138b065fba3059e83e9698562eaa4d1be304ddc56763f8d137499b70bf9306"
+    }
+  }
+}

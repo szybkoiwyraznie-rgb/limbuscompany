@@ -1682,7 +1682,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ## Część: Canto V · część 2 (`a1c5p2`)
 
-### Etap 5-22 · Przyjęcie na Wycieczkowcu 3
+### Etap 5-22 · Rejs wycieczkowy 3
 
 - **Fala 1:** Syrena Wieloryba Tysiąca Pasm ×5 (poz. 35)
 - **Fala 2:** Syrena Wieloryba Tysiąca Pasm ×5 (poz. 35)
@@ -1731,7 +1731,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 - **Nieopisany kształt** — gdy zostaje pokonana w walce, zadaje 10 obrażeń SP jednostce, która atakowała ją jako ostatnia
 
-### Etap 5-23 · Przyjęcie na Wycieczkowcu 4
+### Etap 5-23 · Rejs wycieczkowy 4
 
 - **Fala 1:** Syrena Wieloryba Tysiąca Pasm ×5 (poz. 35)
 - **Fala 2:** Syrena Wieloryba Tysiąca Pasm ×5 (poz. 35)
@@ -1882,7 +1882,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Nadciągająca nieczystość** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Szerzący się brud** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy wrogowie z 20 lub więcej SP tracą 1 SP za każdego żyjącego Zbielałego sojusznika (nie licząc tej jednostki)
 
-### Etap 5-26 · Jezioro i Motyl
+### Etap 5-26 · Jezioro i motyl
 
 - **Fala 1:** Zblakły Stwór-Tarcza ×3 (poz. 36); Blada Biała Syrena ×2 (poz. 36); Zblakły Stwór-Tarcza ×1 (poz. 36) (wsparcie); Zblakły Stwór-Pałka ×1 (poz. 36) (wsparcie); Blada Biała Syrena ×1 (poz. 36) (wsparcie); Zblakły Stwór-Tarcza ×1 (poz. 36) (wsparcie); Zblakły Stwór-Pałka ×1 (poz. 36) (wsparcie); Blada Biała Syrena ×1 (poz. 36) (wsparcie)
 
@@ -1984,7 +1984,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Splątana materia organiczna** — Poziom Ataku +1 za każdego żyjącego sojusznika (nie licząc tej jednostki)
 - **Rozproszona materia nieorganiczna** — jeżeli ginie sojusznik, zyskuje 1 Spadek Mocy Ataku w następnej turze
 
-### Etap 5-27 · Jezioro i Motyl 2
+### Etap 5-27 · Jezioro i motyl 2
 
 - **Fala 1:** Blada Biała Syrena ×3 (poz. 37); Blada Splątana Syrena ×2 (poz. 37); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Splątana Syrena ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Splątana Syrena ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie)
 
@@ -2030,7 +2030,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Nadciągająca nieczystość** — przy 10% Maks. HP, przy trafieniu zadaje 20 obrażeń SP, nakłada 1 Bladego Szumu w następnej turze, po czym umiera.
 - **Ukojenie zadry** — Koniec tury: jeżeli żyją Zbielali sojusznicy, wszyscy pozostali Zbielali sojusznicy przywracają (liczba pozostałych Zbielałych sojuszników x 3) HP
 
-### Etap 5-29 · Jezioro i Motyl 3
+### Etap 5-29 · Jezioro i motyl 3
 
 - **Fala 1:** Zblakły Stwór-Tarcza ×2 (poz. 37); Zblakły Stwór-Pirat ×2 (poz. 37); Zblakły Stwór-Pałka ×1 (poz. 37) (wsparcie); Zblakły Stwór-Hak ×1 (poz. 37) (wsparcie); Zblakły Stwór-Pałka ×1 (poz. 37) (wsparcie); Zblakły Stwór-Hak ×1 (poz. 37) (wsparcie); Zblakły Stwór-Hak ×1 (poz. 37) (wsparcie); Zblakły Stwór-Tarcza ×1 (poz. 37) (wsparcie); Zblakły Stwór-Pałka ×1 (poz. 37) (wsparcie); Zblakły Stwór-Pirat ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Splątana Syrena ×1 (poz. 37) (wsparcie); Zblakły Stwór-Hak ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Splątana Syrena ×1 (poz. 37) (wsparcie); Zblakły Stwór-Hak ×1 (poz. 37) (wsparcie); Blada Biała Syrena ×1 (poz. 37) (wsparcie); Blada Splątana Syrena ×1 (poz. 37) (wsparcie)
 
@@ -2279,7 +2279,7 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 - **Spierzchnięta czupryna** — po 3 przegranych Starciach zyskuje 6 Spadek Poziomu Obrony w następnej turze
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 5-35 · Rafy
+### Etap 5-35 · Skały
 
 - **Fala 1:** Blada Niebieska Syrena ×4 (poz. 37); Blada Niebieska Syrena ×1 (poz. 37) (wsparcie); Blada Niebieska Syrena ×1 (poz. 37) (wsparcie); Blada Niebieska Syrena ×1 (poz. 37) (wsparcie); Blada Niebieska Syrena ×1 (poz. 37) (wsparcie); Blada i Niebieska Syrena ×1 (poz. 37) (wsparcie)
 
@@ -2813,25 +2813,25 @@ przy mniej niż 50% HP, dodatkowo przywraca 15 HP.
 
 ## Część: Canto V · część 3 (`a1c5p3`)
 
-### Etap 5-39 · W Kruczą Czerń
+### Etap 5-39 · W ciemność
 
 **Loch — walki i wydarzenia**
 
 *Walki i wydarzenia lochu wg mapy gry: piętra i sektory po kolei. „Ścieżka i z n” = sektor z kilkoma węzłami do wyboru (gracz wybiera jeden). Wydarzenia — sama narracja z wyborami; walki, które mogą z nich wyniknąć, z falami. Pod każdą walką karty przeciwników, którzy pojawiają się w tej części po raz pierwszy.*
 
-**Spotkanie 1 · Walka** (piętro 1, sektor 1) — *Długa Rzeka*
+**Spotkanie 1 · Walka** (piętro 1, sektor 1) — *Długa rzeka*
 
 - **Fala 1:** Blada Biała Syrena ×2 (poz. 36); Blada Niebieska Syrena ×2 (poz. 36)
 
 *Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Niebieska Syrena.*
 
-**Spotkanie 2 · Walka** (piętro 1, sektor 1) — *Długa Rzeka 2*
+**Spotkanie 2 · Walka** (piętro 1, sektor 1) — *Długa rzeka 2*
 
 - **Fala 1:** Zblakły Stwór-Tarcza ×3 (poz. 36); Zblakły Stwór-Pałka ×2 (poz. 36)
 
 *Opis przy wcześniejszym spotkaniu: Zblakły Stwór-Tarcza, Zblakły Stwór-Pałka.*
 
-**Spotkanie 3 · Walka** (piętro 1, sektor 1) — *Długa Rzeka 3*
+**Spotkanie 3 · Walka** (piętro 1, sektor 1) — *Długa rzeka 3*
 
 - **Fala 1:** Blada Biała Syrena ×2 (poz. 36); Blada Niebieska Syrena ×1 (poz. 36); Blada Splątana Syrena ×2 (poz. 36)
 
@@ -3486,7 +3486,7 @@ Czyli do samego końca trzeba szykować się do walki.
 
 *Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Splątana Syrena.*
 
-**Spotkanie 9 · Walka z bossem** (piętro 2, sektor 1) — *Prawy Przedsionek*
+**Spotkanie 9 · Walka z bossem** (piętro 2, sektor 1) — *Prawy przedsionek*
 
 - **Fala 1:** Wędrowna Perła ×1 (poz. 39); Zielony Śluz ×1 (poz. 39) (wsparcie)
 
@@ -3654,7 +3654,7 @@ gdy dochodzi do siebie z Przełamania, zyskuje 10 Zielonego Śluzu.
 - **Zielony Śluz** — gdy zostaje pokonana przez Wędrowną Perłę, Wędrowna Perła zyskuje 3 Zielonego Śluzu.
 - **Skażający śluz** — Koniec tury: nakłada (2 + liczba żyjących Zielonych Śluzów) Zatrucia wszystkim wrogom.
 
-**Wydarzenie · Ku tętnicy** (piętro 2, sektor 1) — *Prawy Przedsionek 3*
+**Wydarzenie · Ku tętnicy** (piętro 2, sektor 1) — *Prawy przedsionek 3*
 
 Po walce z Anomalią płynęliśmy dłuższą chwilę, aż w końcu…
 
@@ -3720,7 +3720,7 @@ Wszyscy są wyczerpani, a niektórzy odnieśli niespodziewane rany.
 
 …Na razie pozostaje płynąć dalej do tętnicy.
 
-**Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1) — *Prawa Komora*
+**Spotkanie 10 · Walka z Anomalią** (piętro 2, sektor 1) — *Prawa komora*
 
 - **Fala 1:** Peccatulum Gulae ×2 (poz. 38); Peccatulum Morositatis ×2 (poz. 38); Peccatulum Irae ×1 (poz. 38)
 
@@ -3841,13 +3841,13 @@ Wszyscy są wyczerpani, a niektórzy odnieśli niespodziewane rany.
 | ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | Przebicie |          5 |        +10 |      1 |    1 |
 
-**Spotkanie 11 · Walka** (piętro 2, sektor 1) — *Prawa Komora 2*
+**Spotkanie 11 · Walka** (piętro 2, sektor 1) — *Prawa komora 2*
 
 - **Fala 1:** Blada Biała Syrena ×1 (poz. 38); Blada Niebieska Syrena ×1 (poz. 38); Blada Splątana Syrena ×1 (poz. 38); Zblakły Stwór-Pałka ×1 (poz. 38); Zblakły Stwór-Tarcza ×1 (poz. 38)
 
 *Opis przy wcześniejszym spotkaniu: Blada Biała Syrena, Blada Niebieska Syrena, Blada Splątana Syrena, Zblakły Stwór-Pałka, Zblakły Stwór-Tarcza.*
 
-**Spotkanie 12 · Walka z bossem** (piętro 2, sektor 1) — *Most ze Ścięgien*
+**Spotkanie 12 · Walka z bossem** (piętro 2, sektor 1) — *Most ze ścięgien*
 
 - **Fala 1:** Prorok ze Skóry ×1 (poz. 39); Świeca ×4 (poz. 39)
 
@@ -4013,7 +4013,7 @@ przy 1 HP zapala Candle i używa Umiejętności ataku.
 - **Opadająca ciemność** — gdy wszystkie Candle są zapalone, używa Umiejętności obrony.
 gdy Tarcza się wyczerpie, Candle gasną w następnej turze.
 
-**Wydarzenie · Tętnica** (piętro 2, sektor 1) — *Echo Bicia Serca*
+**Wydarzenie · Tętnica** (piętro 2, sektor 1) — *Tam, skąd dobiega bicie serca*
 
 To musi być tętnica, o której mówiła Ahab. Jeśli ją przetniemy, otworzy się droga do samego środka serca.
 
@@ -4061,7 +4061,7 @@ Krew bucha, a droga, zamknięta szczelnie jak ściana, powoli się otwiera.
 
 …Płyńmy do serca.
 
-**Spotkanie 13 · Walka z Anomalią** (piętro 2, sektor 1) — *Echo Bicia Serca 2*
+**Spotkanie 13 · Walka z Anomalią** (piętro 2, sektor 1) — *Tam, skąd dobiega bicie serca 2*
 
 - **Fala 1:** Peccatulum Pigritiae ×2 (poz. 39); Peccatulum Morositatis ×1 (poz. 39); Peccatulum Superbiae ×2 (poz. 39)
 
@@ -4145,7 +4145,7 @@ Krew bucha, a droga, zamknięta szczelnie jak ściana, powoli się otwiera.
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +2 |      2 |    1 |
 
-**Wydarzenie · Zabrać zaopatrzenie** (piętro 2, sektor 1) — *Echo Bicia Serca 3*
+**Wydarzenie · Zabrać zaopatrzenie** (piętro 2, sektor 1) — *Tam, skąd dobiega bicie serca 3*
 
 “To… drewniana skrzynia?”
 
@@ -4255,7 +4255,7 @@ Szkoda, ale nie wygląda na skrzynię, którą dałoby się rozbić. Trzeba ją 
 
 Więcej skrzyń wartych obejrzenia chyba nie ma, więc postanowiliśmy ruszyć do następnego obszaru.
 
-**Spotkanie 14 · Walka z bossem** (piętro 3, sektor 1) — *Miejsce Zbiórki przed Sercem*
+**Spotkanie 14 · Walka z bossem** (piętro 3, sektor 1) — *Miejsce zbiórki przed sercem*
 
 - **Fala 1:** Mętny Nurt Pożerający Sny ×1 (poz. 40); Rozbitek ×1 (poz. 40) (wsparcie)
 
@@ -4433,7 +4433,7 @@ obrażenia poniżej 12 są zerowane.
 - **Zniszczone szczątki** — przy śmierci HP nie spada poniżej 1.
 staje się Zniszczonymi szczątkami.
 
-**Spotkanie 15 · Walka z bossem** (piętro 3, sektor 1) — *Serce Wieloryba*
+**Spotkanie 15 · Walka z bossem** (piętro 3, sektor 1) — *Serce wieloryba*
 
 - **Fala 1:** Ahab ×1 (poz. 40); Queequeg ×1 (poz. 40); Starbuck ×1 (poz. 40)
 
@@ -4708,7 +4708,7 @@ Początek tury: przy SP równym -45, na koniec tury dochodzi do siebie z Paniki 
 - **Wyryta nienawiść i wrogość** — Koniec tury: przy 50% HP lub mniej zyskuje 2 Pośpiechu i 2 Wzrost Mocy Ataku w następnej turze. (1 raz na walkę)
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-**Spotkanie 16 · Walka z bossem** (piętro 3, sektor 1) — *Serce Wieloryba 3*
+**Spotkanie 16 · Walka z bossem** (piętro 3, sektor 1) — *Serce wieloryba 3*
 
 - **Fala 1:** Rozkwitłe E.G.O::Harpun Gazowy ×1 (poz. 40)
 
@@ -5218,7 +5218,7 @@ Koniec tury: jeżeli [Ego Starbucka] wynosi 0, przechodzi w Przełamanie w nast�
 po przegranej w Starciu z określoną Umiejętnością traci SP
 - **Ahab** — Początek tury: przy SP innym niż -45 przywraca 15 SP.
 Koniec tury: jeżeli jest w Panice, dochodzi do siebie, SP wraca do 0, a w następnej turze zyskuje 2 Wzrost Mocy Ataku i 2 Wzrost Mocy Obrony.
-- **Pokuta Queequega** — Początek fazy: zyskuje 30 Ego Queequeg.
+- **Pokuta Queequeg** — Początek fazy: zyskuje 30 Ego Queequeg.
 Koniec tury: jeżeli ta jednostka ma pozostałą Tarczę, odzyskuje 5 Ego Queequeg; jeżeli Tarczy nie ma, traci 10 [Ego Queequeg].
 Koniec tury: jeżeli [Ego Queequeg] wynosi 0, przechodzi w Przełamanie w następnej turze.
 - **Niezłomny harpunnik** — w tej fazie im niższe HP tej jednostki, tym więcej obrażeń zadaje jej Umiejętnościami.

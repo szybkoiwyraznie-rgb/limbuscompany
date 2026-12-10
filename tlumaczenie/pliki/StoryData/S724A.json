@@ -1,0 +1,14 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ach…",
+      "kr_sha256": "402ab7bc5694b6338fcabc47098ab649d9a4852978acb1fa803f2614fb429577",
+      "en_sha256": "1ba3ef51dc98bea7e87d2daa73283c55dd005c8c9ec414162e921bac9b9ad0dd"
+    },
+    "dataList[id=11].content": {
+      "pl": "<…!>",
+      "kr_sha256": "28660ffb9120e67eb6384c34f600f71ef60e9ceefa5316c58f5a43d583ab618c",
+      "en_sha256": "739eda908ab2cd598389f055bde3d56e15e144a65058e20fa3b1fb8d04f9ae3c"
+    }
+  }
+}

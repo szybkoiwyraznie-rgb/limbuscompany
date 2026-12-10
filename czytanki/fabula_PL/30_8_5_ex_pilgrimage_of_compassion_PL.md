@@ -2,7 +2,7 @@
 
 *rok 985-01 · H Corp. · Dystrykt 8*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 19 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 18 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -2275,8 +2275,8 @@ So it’s my responsibility to provide help, as someone who is better off than t
 **Mayors:** ... was the bottomless hostility against the Ægir.
 **Mayors:** They denied my—an Ægir's—offer for help, for the sole reason that I came from the sea.
 **Mayors:** They denied my compassion. My research.
-**Townsfolk** (*Iberia*): Get lost!
-**Townsfolk:** We don’t need your stupid research… You’re from the same place as that calamity, aren’t you? Do you really think we’re so stupid that we’d trust you?
+**Mieszkaniec wioski** (*Iberia*): Get lost!
+**Mieszkaniec wioski:** We don’t need your stupid research… You’re from the same place as that calamity, aren’t you? Do you really think we’re so stupid that we’d trust you?
 **Mayors:** They confiscated my catalysts and tore my research apart.
 **Mayors:** My wish to stand with them against the calamity was devoured by the hatred born of the same calamity.
 **Mayors:** Any kindness, any compassion I gave them was repaid twofold in hatred and suspicion.

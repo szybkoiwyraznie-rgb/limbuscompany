@@ -1,0 +1,39 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Starbuck, przecież ty… byłeś jedynym na statku, kto potrafił się postawić Ahab.",
+      "kr_sha256": "0a0029444f9ad1d97d2888bbc390b76050a4d05bc3d8612b6a64b38f5ec0d4fa",
+      "en_sha256": "f7d8f82017902d5b6d37401819b2c5c3cb0ae4c4e0c47d3db2fa1ae2712fd147"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jak mogłeś…",
+      "kr_sha256": "40ce2a9ebda250a5e6567de82b334aae726e0383eb93b8d27f18df3f5b51245d",
+      "en_sha256": "b78c075457da938e0046ae974543e07ca803ed117296adaa7135d4221519359c"
+    },
+    "dataList[id=2].content": {
+      "pl": "Głupia, głupia… Ishmael!",
+      "kr_sha256": "75e85fc666354623905165cb7c39918da33737e04c69c08f103b1c4dbbc66b5d",
+      "en_sha256": "62d48b64070ba25e234b5a6c119aa45d980aee501b03184dc09e6bb68004d971"
+    },
+    "dataList[id=3].content": {
+      "pl": "Starbuck pierwszy padł na kolana. Bo pierwszy oficer koniec końców zawsze stoi niżej niż kapitan…",
+      "kr_sha256": "a0d35d53128423058dc693dc63a6df93de0497139df061020747ead6733a2a56",
+      "en_sha256": "7e97ec95681f77f0173512f5672eb023471e3026a9168a3eb81cb30031e74f85"
+    },
+    "dataList[id=4].content": {
+      "pl": "Sam sobie zasłonił oczy wygodną wiarą, że tak czy inaczej kapitan doprowadzi nas do celu!",
+      "kr_sha256": "48c0d3aa37efcf1cae6597750f37ed723ce4a7d89b0f3de9fde98046c8dff111",
+      "en_sha256": "c46b126b24abfd4c504d2597b67db8bb6d78ae0698c077a8634ec41eae4c84ac"
+    },
+    "dataList[id=5].content": {
+      "pl": "Skoro wiedziałaś, że on chce patrzeć jasno, trzeba było mu wtedy pomóc, żeby się nie złamał!",
+      "kr_sha256": "ae48748ad8cb38e6c7fda631d4ea6c1f81a6ada21ec1ed5f90eedb09cb578ecb",
+      "en_sha256": "2b8c841713b064a4de1361b8f2a82e7a5f2cd4dee196fff3b9a895ed10b39f8f"
+    },
+    "dataList[id=6].content": {
+      "pl": "To twoja wina, Ishmael!",
+      "kr_sha256": "ab428a3581719ea1db526eaf298f8f14cb1a7e4fdb28b09c25a7df9f9df46cd5",
+      "en_sha256": "7f236ad643b28124bb6f7eb5cebbac6edc551d560996e32d4a9f130743984956"
+    }
+  }
+}

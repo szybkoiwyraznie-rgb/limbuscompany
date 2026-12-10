@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tego jednego jestem pewien…",
+      "kr_sha256": "d87fec50bf25363fc9abdf691c8a6f71700fd978b10e32e31456f485b0db4112",
+      "en_sha256": "5c7049606664f3682106fcf5460bb30dee2fc9b07d7557eafa80acb9903770cc"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ty… psi synu…",
+      "kr_sha256": "f367f4f22951fe966c0eca1ee82b11a953398f68140b4a8d1495fb96de8c6999",
+      "en_sha256": "ad60aa79715d78fe2aa500b7f68b0531374abb47663e1aa69ad830f5aa332871"
+    },
+    "dataList[id=11].content": {
+      "pl": "No to bij, jak chcesz.",
+      "kr_sha256": "f13fbb26039d4ac6d57c4ebf19552cc42efef2a39d8c624d36fd59a669aa159b",
+      "en_sha256": "b26d1c8977a7df5c1f558e76a913bf7f186830f5c6dac323ba8abb397d824483"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jak myślisz, co pomyśli twój ojciec, kiedy zobaczy na mnie siniaki?",
+      "kr_sha256": "ad58b03f76be5fbe61bcdc4ca92e228c0c22498a035cc2f53628ed79dfa35e32",
+      "en_sha256": "085f87ea42fb246a2d6aae342ed14e2d57e3a02ad86b986b4d89d40823cf3166"
+    },
+    "dataList[id=13].content": {
+      "pl": "Choćby bił Heathcliffa, ile dusza zapragnie, choćby i ojciec dawno już nie żył, te słowa pewnie na zawsze zostaną głęboko zakorzenione w sercu mojego brata.",
+      "kr_sha256": "57687fd3c94ff4fde7f429a05a6f4220f06af7c8db2604a7722d8e4877952819",
+      "en_sha256": "cbb3e9056d1e303613df461b742f3824b32d02fbb661e101302809b0882fc2b7"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tak, to wtedy Hindley…",
+      "kr_sha256": "132888d07c07b11e18e9128cfaf5cdf0f3c8323eb66191cdbda2130b466d71e9",
+      "en_sha256": "08810aa17724b02be4346cae913cf1c8cbba5e4c5f0d6ed3593827d94c7b2e36"
+    },
+    "dataList[id=15].content": {
+      "pl": "…uwierzył, że Heathcliff na pewno odbierze mu wszystko, co ma.",
+      "kr_sha256": "1acce7189cfb479295856e6dc7ac6f535e83015b52519099037a7397997eb2da",
+      "en_sha256": "0926eebba5c990577f89644903a8312242c97c605813dbd73695edf34b16fab2"
+    },
+    "dataList[id=16].content": {
+      "pl": "Oddaj…",
+      "kr_sha256": "88d400e753e94e88689d60b086a089656e81fa4d356b555a24520c58b33421af",
+      "en_sha256": "60ff4c02f8e239f2532dd6b52523d9454c5e13985ac6c391ca7909a1cd8bf0b3"
+    },
+    "dataList[id=17].content": {
+      "pl": "Oddaj! Mój dom! Skrzypce! Moją przyszłość! Aaaaaaa!",
+      "kr_sha256": "07de43857d23f89fa6113bc00ce8b15dd6dd62bdff9ecea58831b309e85106c1",
+      "en_sha256": "5f9ab8595a3fe6cef4f952a10833c214ff329d94e4b26e9bfc54407733649f8d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Catherine umarła… bo ty przywlokłeś się do tej rezydencji.",
+      "kr_sha256": "6b5a8779618d52e546f5eb122d7aed7bb1adcf36496634a50c3532053fdf18bd",
+      "en_sha256": "8df02d76419761bc8cdcc3fbafa5213404c74419642e0ecb485c5f56412deffb"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wiedziałem… że ty… nigdy nie powinieneś był przychodzić do tego domu…",
+      "kr_sha256": "d7d07c1f12a25c2e49b4853c09c8735247ba45e983b06a1ce7b26e56760e834a",
+      "en_sha256": "a50ea3cda7157296348042e72cf5a4c671178246d0b0084fc289fb6a5dc5610e"
+    },
+    "dataList[id=3].content": {
+      "pl": "…ty diabelski… pomiocie…",
+      "kr_sha256": "550c5bf9d6cbdbb7c17095e9d0ad99e24a4aa341b7a0a45d1dba517a1848be44",
+      "en_sha256": "8dc49aecc095631a6c4236f99b0033d93aac9c635c40487bba41eac262c82feb"
+    },
+    "dataList[id=4].content": {
+      "pl": "I co z tego…",
+      "kr_sha256": "5e5bbdc86aeb445684ddbfce679c71a4b73ce8e816490306314ea0957deb31f4",
+      "en_sha256": "5af35db6f8fe39ad7419a02803f002172cf4eb9530b21188e2c81497136783d2"
+    },
+    "dataList[id=5].content": {
+      "pl": "Twój ojciec bardziej lubi mnie.",
+      "kr_sha256": "61f25a038da1fd6d98fa936eb40e2111286e1bdefdb42d5a0b4f0c381e49f860",
+      "en_sha256": "cb6a7e17d6d3f3a603c89beccb53c5533e4fb792a8014c98e0565a85367c904b"
+    },
+    "dataList[id=6].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=7].content": {
+      "pl": "Teraz to ty stoisz przy ciepłym kominku, ale…",
+      "kr_sha256": "3fe7e6b2c0671ba4bd77c1b6c1021fdde13c83a4bfa871085aa72691779b451c",
+      "en_sha256": "6b84f62efc7ef2befb10a91669855bb5f7a588a546e9d8456fbc29f0b696c4c6"
+    },
+    "dataList[id=8].content": {
+      "pl": "…w sercu twojego ojca stoję ja. Ja, przygarnięty z brudnych Zaułków.",
+      "kr_sha256": "b44ba112897d73301b71d95f5888386494d3bf9bfff73cb7e884548cb7644557",
+      "en_sha256": "aecd88c51d3a95ea384d9ed889d8fdff624ed865d479573f01ce5de09c4ffbf2"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ach… biedny Heathcliff. Tego jednego nie powinien był mówić.",
+      "kr_sha256": "eacda618a512659da12900cb74a4c971e7ffdb407da9b70b51d4ba52a5244073",
+      "en_sha256": "dff81a0872fbaaeb199c81ba7e50ec356db64d0c5898b726de367c37004e8729"
+    }
+  }
+}

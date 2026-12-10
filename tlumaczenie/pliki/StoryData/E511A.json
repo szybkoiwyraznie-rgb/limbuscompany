@@ -1,0 +1,189 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "S. Ł. A. B. O. Nic sobą nie reprezentowali, tylko tupetu mieli w bród.",
+      "kr_sha256": "ec77320852239d6fd40f5a65f4d815bae0e781dfc81d5e3d75896d2856609199",
+      "en_sha256": "9db3d949f1d9abfee1eddbf722efa8ba2728aacdf935fe27a6b0dd0efae8644c"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=11].content": {
+      "pl": "Widać było nawet to, jak Don Quixote, badając puls kolejnych leżących, ze smutkiem kręci głową.",
+      "kr_sha256": "06d35701fe0285ddeac0337433ae55b1d9b52be39a6f7426da1db123593b0a16",
+      "en_sha256": "22e80ac7012613b7a4e563f3b3690e2e763b43e3fbca325913fe8715cc488620"
+    },
+    "dataList[id=12].content": {
+      "pl": "Kierowniku. Podczas walki przesłuchałam kilku członków Klanu Kurokumo, ale nie uzyskałam żadnych godnych uwagi informacji.",
+      "kr_sha256": "742db590001cc592dea1534cc6e46958b76ad9ef7ad43b30e1f55057f52d11ad",
+      "en_sha256": "94a1bbef3b492b34a3f726b07d4762edbd82c18cf2bd3a5cbb022b10fa0e10e5"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Zostaje tylko ona… Oby przeczucie mnie nie myliło.>",
+      "kr_sha256": "ec546605aff6d5c4baefe428a7919b0260a4033e57b3fefe286f7d3500c48d8f",
+      "en_sha256": "a54cccd83835e71491b1fa49fb924d813e75ce7863f389a94b7ac36a963d254d"
+    },
+    "dataList[id=14].content": {
+      "pl": "Zda się, że żywa jest jeno ona… Może przeniesiemy ją wpierw do autobusu i udzielimy jej pierwszej pomocy?",
+      "kr_sha256": "1c205b9274db9fcba8ae12bd5bb5633085f053dd875842a1eff1a9f73a81097d",
+      "en_sha256": "8fc00135a98ee97e4e23efc5fbf4017c13a30fd9ad02bd09a880d180d11bd1e4"
+    },
+    "dataList[id=15].content": {
+      "pl": "<…Tak. To chyba najlepsze wyjście.>",
+      "kr_sha256": "da5300ab4371043737efcdefa10334e8de4f3c381c2ac9ffa3e239fd11dd365b",
+      "en_sha256": "76821837cdac7c74b481dd24b4181918f3e648d17591ebe0c6762d93f0e0f671"
+    },
+    "dataList[id=16].content": {
+      "pl": "Nikt nie ma przy sobie apteczki, a ja nie mogę dla niej cofnąć zegara.",
+      "kr_sha256": "91cdfa2404c493a87bd7d91f9145677e92eb6f0cfb5ab6b0385933da2176ad67",
+      "en_sha256": "c6baca53fa31875c93d65d601e4006ec51a6387ac7c38affcc6ccb99f150bfeb"
+    },
+    "dataList[id=17].content": {
+      "pl": "<Meursault, zanieś ją do autobusu. Proszę.>",
+      "kr_sha256": "6b2945e59d2c2566e9328096680fe76fee864153fc754ef2117a4900a6974508",
+      "en_sha256": "5c8934abe7d0d759b64d693ce064f81a3e77d18664b2ed35e461d1cd5ea0e22c"
+    },
+    "dataList[id=18].content": {
+      "pl": "Tak jest.",
+      "kr_sha256": "31ed163142377e5da9a129edb7c078710db5f96062f71485607a1f8aa0b9d91b",
+      "en_sha256": "f72dd5625e57ab27b85c0e85c66915ed5a8fdab557f89591d4b902b8c72445c5"
+    },
+    "dataList[id=19].content": {
+      "pl": "I tak wróciliśmy do autobusu, zabierając ze sobą konającą członkinię Rodu Ostrza.",
+      "kr_sha256": "8a3673f0d26c8052a9ebebeeb5dad2f0fd0f209ad9ca6776477b56f10beb4403",
+      "en_sha256": "ae4c1beb33af280707d53b5c96a10fd5c03e578dd374e90921b2522babdcb1cd"
+    },
+    "dataList[id=1].content": {
+      "pl": "Grzesznicy po walce zbierali się w sobie, a Don Quixote jak pocisk wystrzeliła w stronę leżącej osoby.",
+      "kr_sha256": "8d0c0cd6189b5aa89170dca86e0853484d23b87ebb4c5aef9e6658656439f35f",
+      "en_sha256": "62270dfcc7b5a7758c6b5ad213c0691f672da38cb41dcd555cb4f87c886ed578"
+    },
+    "dataList[id=20].content": {
+      "pl": "Znów przywlekliście jakiś bagaż.",
+      "kr_sha256": "a3797af6624847398821050fc78138ddfaf2c3347387403e9622e96991c22312",
+      "en_sha256": "a45a179ceacfe07c9fd07cb5704cbfe2a76efaaa4a64695aa46200722742d697"
+    },
+    "dataList[id=21].content": {
+      "pl": "…powiedział Vergilius z wyraźnym niezadowoleniem.",
+      "kr_sha256": "6a8e4574ba838aec2480ab38bacb170ec0419071c8fbd2372c68b4f458258eeb",
+      "en_sha256": "e26005bbe6a95d3ce6ddb975d684bb79a3b8ae6d2eae7d9d52f8d3508da4d72a"
+    },
+    "dataList[id=22].content": {
+      "pl": "Kierowniku… czy wpuszczanie nieuprawnionych gości stało się już czymś oczywistym?",
+      "kr_sha256": "1951bcd80a29cf74880e261232f1a2a0e42579a376820a1b4ada22dc41ba2b05",
+      "en_sha256": "f0931c525b246e123914a9d60261756db426e1fb462b60caa295be9925c75090"
+    },
+    "dataList[id=23].content": {
+      "pl": "<Nie było wyjścia… Pomyślałem, że najpierw trzeba ją uratować, bo inaczej nic z tego nie będzie.>",
+      "kr_sha256": "c9563caf2f9029514555ec1fa32af53616c4353d7a51fea2b0eee8e97a1f6d31",
+      "en_sha256": "f5104bab960418151acbeb263d258b031f1e89b9937bcfe0a6452bb2650cb672"
+    },
+    "dataList[id=24].content": {
+      "pl": "Mówi, że uznał za konieczne najpierw ocalić osobę, która prawdopodobnie ma informacje.",
+      "kr_sha256": "f1d86c36cadddc17b969e6a1e968a9443947d0306f1eca72489043e90ad28beb",
+      "en_sha256": "8b1544f1a4b00f742a446a9910811a49829d2ada57118b1ec02d705f3291a7bb"
+    },
+    "dataList[id=25].content": {
+      "pl": "Faust również się z tym zgadza.",
+      "kr_sha256": "249378b372b0929e18e26cf582b7091398824746286ca3fea4a06d7946235aa2",
+      "en_sha256": "d6e64307509998e1d04b39a209be8c3ee365a320f6161709a6e3077e7c3a3145"
+    },
+    "dataList[id=26].content": {
+      "pl": "Hm…",
+      "kr_sha256": "bcd5ceaa52b48ff5436d730ef5261c7e11d0c7bbf936c66aef4462c37670fd19",
+      "en_sha256": "08c98305c29c08718861a85c328e63913f352678099bafa876f8b532b3f3d0b1"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ha, co się stało, to się nie odstanie. Ale proszę nadal zachować ostrożność, Dante.",
+      "kr_sha256": "8e8bef506ea5a72406068507143d1ec326ea48acc58924b8b4d45276049bdf60",
+      "en_sha256": "e06c52af406134c71dba9478ac36d1118d9b17c85aa11acac8dcb57508e590f9"
+    },
+    "dataList[id=28].content": {
+      "pl": "Wyglądał, jakby chciał powiedzieć coś jeszcze, ale tylko raz westchnął i nie ciągnął tematu.",
+      "kr_sha256": "4e41c3812158ac033b4abc1dbaa11f9d01ea8d463e88aa06a5b8122481fadc70",
+      "en_sha256": "07f92edeae3d89a3ae790213c41202d9bd51c55760bb23f08aa8eae358404c0e"
+    },
+    "dataList[id=29].content": {
+      "pl": "<…No cóż.>",
+      "kr_sha256": "72103291ce0e7ddbd880a5580901c6272244089b39d6c0a182d6e0023f6ad0d9",
+      "en_sha256": "9c3f9c5c96516694a67c301ad428bd5906239547a89ee1d95b88bcc6d7aeb5b6"
+    },
+    "dataList[id=2].content": {
+      "pl": "Hejże! Ach, trzeba zbadać puls…",
+      "kr_sha256": "39993c189f3885688c527ac50859605ce36b9f08ab0d971fbd7b2c2aa8af5888",
+      "en_sha256": "59699bb76ab89a2a49f4ebadf0afa182743b7c3ef8374eabb6f838f6e1e591e7"
+    },
+    "dataList[id=30].content": {
+      "pl": "J-jam zdania, że Mości Kierownik postąpił słusznie.",
+      "kr_sha256": "5b472a555e7c4240d151c07c6cfc5d7ffcca407879226f888dfc34fb7b4f0995",
+      "en_sha256": "1c83470d823cfc1ec8ded17320093da20e9177dfa21209a438073ed8bc243201"
+    },
+    "dataList[id=31].content": {
+      "pl": "<Tak, dzięki…>",
+      "kr_sha256": "2422da4fdb0d02910bd82c208a3d8c75881e1038e1d2c15d67fd0c23c592b681",
+      "en_sha256": "a37af26dad1acdcd3861a565d1d6d33aa02ead1579683dd9b51ca6ea3da9383f"
+    },
+    "dataList[id=32].content": {
+      "pl": "Kiedy już myślałem, że niezręczna atmosfera nigdy nie opuści autobusu, od strony Tylnych Drzwi powoli nadszedł Yi Sang.",
+      "kr_sha256": "85ec1c8537767009060381d715aca37c38a8ab485baf6972f7fcdb78614a8c2a",
+      "en_sha256": "b23d862c31e3269f2ad9e46f12cff729d0d7e073732e266b05d2523cc0652f56"
+    },
+    "dataList[id=33].content": {
+      "pl": "Wszystkie zabiegi ukończone. Teraz…",
+      "kr_sha256": "54cc835e6dbfd870a4830d6abfc40bced2ff6ffcb736b101282959220a254e1d",
+      "en_sha256": "6c9520b9b0e58062038990397a75b708f1e858a61291c25d972fde3670134246"
+    },
+    "dataList[id=34].content": {
+      "pl": "I zanim zdążył dokończyć…",
+      "kr_sha256": "802b823de59795d16abe81c034bfdd147c4a18c98605f0b83a833a4c19d5fc6b",
+      "en_sha256": "fb022de38bce81fa32cc5a52c9be7792a2d168f294d10c02be5fb2f2ee792d7d"
+    },
+    "dataList[id=35].content": {
+      "pl": "Mmm…",
+      "kr_sha256": "88753503014213187cfc8ded22db9bff637036c76abece7fa77d88cf95e79af1",
+      "en_sha256": "0e7dcab7ea592425b827d8f48aed291bc5338a5a233fc0619cb99ab952ca0077"
+    },
+    "dataList[id=36].content": {
+      "pl": "…nasza ranna się ocknęła.",
+      "kr_sha256": "2e4fcf8d1a6b88a7f67402522c478c6a5e7862ce3715a039295e45eab1be8324",
+      "en_sha256": "fe31ba9840dc664044d55c7d5aa68cded7af067f8bdceeb695f76c5bb60e299a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Och~ Puls bada się na czole? Tak też można?",
+      "kr_sha256": "54b5894a979cf25731bcde2208cad82fddbdccfd1b86fd2193039b533afb9c3c",
+      "en_sha256": "af758a2c21a5427d8f26e61d2e84d6ca6a95ab077cc550f18dc0fb12f934b014"
+    },
+    "dataList[id=4].content": {
+      "pl": "Hm! Żywa!",
+      "kr_sha256": "604351c67af718ef4a931276091406344aa1f38e49ac04fbc435c6b170ea683f",
+      "en_sha256": "52ebabd6588aedd668d3454708fc137e9b0184637c9311985027cda4e4a957c9"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ech… Czyli ta tu niby ma jakieś informacje?",
+      "kr_sha256": "657677733267cd25c3626a757effe4332e4eef51989672cafaca637204efe1ce",
+      "en_sha256": "83ed29c9190177c98c5dc3b492ee31fed72a7474a4df780476df65f5e869c5fa"
+    },
+    "dataList[id=6].content": {
+      "pl": "Grzesznicy jeden po drugim gromadzą się przy leżącej.",
+      "kr_sha256": "bbb1cc7abd0db18825669ea61a6953c5dfd1425dbc0d8fb94506d9c5a19aa4ac",
+      "en_sha256": "aea563aa6f6797d02b7a3fc109184f067590ce52ba3c9e5db8b5c63bde29920b"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czarny strój od stóp do głów niczym nie różnił się od strojów Klanu Kurokumo… ale broń i krój ubrania były subtelnie inne.",
+      "kr_sha256": "880207d873ab392cd23efe0c7b8b38d378633fb07656d95e6e853870284e4457",
+      "en_sha256": "3af23a8ab20d9d54b809d5a8e58b4dba203ba2b57111973bb5d57dffa16c31eb"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Ród Ostrza, tak mówili…>",
+      "kr_sha256": "7f7405da2f63b91985e03ce9332f0b5ac2c4b29470476e580c3e9cc8f32a289c",
+      "en_sha256": "c82d818d3f2438fd982e950eb6b1b83a7af7aa00109cc8177532cf00cebe0676"
+    },
+    "dataList[id=9].content": {
+      "pl": "Kiedy rozejrzałem się wokół, różnice stały się jeszcze wyraźniejsze.",
+      "kr_sha256": "35ca57c444414ec821dc528f669fbacf2112e77339b7ee5cee6a03cc590cc182",
+      "en_sha256": "e097a2c620f86318fa3a1ae9dbb43104a13d318713b9308dd98809807f2d4025"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ej, tego tu my pierwsi upatrzyliśmy.",
+      "kr_sha256": "beb897f40c14e9169154cf771d0b186b7da462033c50e89c7891b636cb93679e",
+      "en_sha256": "fd0265790a98c25eb53ff16506056374abf5b945dbadd63efc9ab12a9b9fa479"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wam pewnie też brakuje czasu… ale nam zostało ledwie trzydzieści minut!",
+      "kr_sha256": "e2a19d8bc6bdb7d7510d329a994cc740dac7df6aa93d8a89c41cf34368fcdfc9",
+      "en_sha256": "3bafbd5d48fbad34ca7618badb91a715d47e7d1e9c437f09aa4ffb5a63f4a9e8"
+    },
+    "dataList[id=2].content": {
+      "pl": "A może to jacyś z gangu w stylu Dead Rabbits?",
+      "kr_sha256": "081378af0cd86d9b2d07f3ccffdd9e8a63562afd6432235df36af54014f3807a",
+      "en_sha256": "7ccb5ec0c90c6ca6a3d3c2e6488760c8a0044b0a7875807111c03097375eeb4a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Trzydzieści minut? Czasu? O czym ty gadasz?",
+      "kr_sha256": "8e323e06b98c344ae4e11770d94eb8727e570eed11d9c5be974a790720151549",
+      "en_sha256": "1b2fcd60cae1819971471cd21d186c30dbeea25042e996e9a79236973741370e"
+    },
+    "dataList[id=4].content": {
+      "pl": "Gdzie tam. Dead Rabbits, co kiedyś bawili się w straż obywatelską, już nie ma. Teraz tylko łażą w tych dziwacznych maskach i gapią się pustym wzrokiem…",
+      "kr_sha256": "5a862d8fc9c45f714c577e0ea8657531432ee760f0c892402000bb87e5d1fc2f",
+      "en_sha256": "e02dc995519f7e90f5c4258cd473ca2c7616bd58e94a8ab0bf46505bea4f792a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Co? W maskach? Co ty…",
+      "kr_sha256": "126cf95827e823583414d66ad0333b7e770528a88fe48304c5b658a652081d2b",
+      "en_sha256": "0791877f3641345e5f99236d42b8ef6bf3fcca2b4c67c6e74bccbcd7bf665e53"
+    },
+    "dataList[id=6].content": {
+      "pl": "I tak nie mamy czasu, cholera… Załatwmy ich migiem!",
+      "kr_sha256": "234e190086b5252e8b8a7a1464b323f79d81d0cee5b4a5d2460f92d4ec356f5e",
+      "en_sha256": "a18d3e81b674d897a5ab98c95eb3b96b1c5d93fe790af3b70b196e37483f1f2d"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zanim Heathcliff zdążył skończyć, rzucili się na nas w pośpiechu, z przekrwionymi oczami.",
+      "kr_sha256": "722df936e7463e6a24aad1dae0ac61146015a06341fce9e976210f8e7a632cef",
+      "en_sha256": "c9d8deb8bd48e085f7add681c3e69aab7b960ba76bbf7f8eab3f102e478a3215"
+    }
+  }
+}

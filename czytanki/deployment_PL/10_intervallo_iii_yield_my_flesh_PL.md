@@ -100,7 +100,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-### Etap 3 · Ród Władający Ostrzem
+### Etap 3 · Ród, który włada ostrzem
 
 - **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 40); Wprawna członkini Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
@@ -152,7 +152,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-### Etap 4 · Nieproszony Gość
+### Etap 4 · Nieproszony gość
 
 - **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 40); Znużona członkini Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
@@ -204,31 +204,31 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-### Etap 5 · W Stronę Budynku Yong-jin
+### Etap 5 · Do budynku Yong-jin
 
 - **Fala 1:** Spięty członek Klanu Kurokumo ×3 (poz. 40); Wprawna członkini Klanu Kurokumo ×2 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Zdeterminowany członek Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-### Etap 6 · W Stronę Budynku Yong-jin 2
+### Etap 6 · Do budynku Yong-jin 2
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×2 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-### Etap 7 · Kim w Bambusowym Kapeluszu i Towarzysze
+### Etap 7 · Kim w Kapeluszu i druhowie
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-### Etap 8 · Kim w Bambusowym Kapeluszu i Towarzysze 2
+### Etap 8 · Kim w Kapeluszu i druhowie 2
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zdeterminowany członek Klanu Kurokumo, Spięty członek Klanu Kurokumo, Wprawna członkini Klanu Kurokumo, Znużona członkini Klanu Kurokumo.*
 
-### Etap 9 · Źródło Grzechu
+### Etap 9 · Źródło grzechu
 
 - **Fala 1:** Peccatulum Irae ×2 (poz. 40); Peccatulum Morositatis ×2 (poz. 40)
 - **Fala 2:** Peccatulum Irae ×1 (poz. 40); Peccatulum Morositatis ×1 (poz. 40); Peccatulum Irae? ×2 (poz. 40); Peccatulum Morositatis? ×2 (poz. 40)
@@ -413,7 +413,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
-### Etap 10 · Czarna Chmura
+### Etap 10 · Czarna chmura
 
 - **Fala 1:** Zdeterminowany członek Klanu Kurokumo ×2 (poz. 40); Spięty członek Klanu Kurokumo ×1 (poz. 40); Wprawna członkini Klanu Kurokumo ×1 (poz. 40); Znużona członkini Klanu Kurokumo ×1 (poz. 40); Zdeterminowany członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Spięty członek Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wprawna członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Znużona członkini Klanu Kurokumo ×1 (poz. 40) (wsparcie); Wicedowódca Klanu Kurokumo Jun ×1 (poz. 40) (wsparcie)
 
@@ -477,7 +477,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:** *(przypisane pasywki bez danych lokalizacji)*
 
-### Etap 11 · Kim w Bambusowym Kapeluszu
+### Etap 11 · Kim w Kapeluszu
 
 - **Fala 1:** Zniekształcający się Kim w Kapeluszu ×1 (poz. 40)
 
@@ -559,7 +559,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Pochwa przesiąknięta żalem** — gdy „To Claim Your Bones" znajduje się w slocie Umiejętności, zyskuje [Narastająca uraza] na początku tury. Usuwa [Narastająca uraza] na koniec tury
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 12 · Głębia Demona Miecza
+### Etap 12 · Wyobrażenia upiora ostrza
 
 **Rozdz. 5.5 — Loch „Poświęcić ciało, by zmiażdżyć kości” — walki i wydarzenia**
 

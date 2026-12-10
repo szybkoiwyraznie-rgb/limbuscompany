@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Canto VI · część 1 (`a1c6p1`)
 
-### Etap 6-2 · Nie ma CZASU
+### Etap 6-2 · Nie ma czasu
 
 - **Fala 1:** Ponaglony gangster T Corp. ×2 (poz. 25); Przestraszony gangster T Corp. ×3 (poz. 25); Ponaglony gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony gangster T Corp. ×1 (poz. 25) (wsparcie); Ponaglony gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony gangster T Corp. ×1 (poz. 25) (wsparcie); Ponaglony gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony gangster T Corp. ×1 (poz. 25) (wsparcie)
 
@@ -92,7 +92,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | obrona: blok |          5 |         +5 |      1 |    1 |
 
-### Etap 6-3 · Nie ma CZASU 2
+### Etap 6-3 · Nie ma czasu 2
 
 - **Fala 1:** Ponaglony gangster T Corp. ×2 (poz. 25); Przestraszony gangster T Corp. ×3 (poz. 25); Ponaglony gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony gangster T Corp. ×1 (poz. 25) (wsparcie); Ponaglony gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony gangster T Corp. ×1 (poz. 25) (wsparcie); Ponaglony gangster T Corp. ×1 (poz. 25) (wsparcie); Przestraszony gangster T Corp. ×1 (poz. 25) (wsparcie)
 
@@ -783,7 +783,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Canto VI · część 2 (`a1c6p2`)
 
-### Etap 6-22 · Bezgłębna Piwnica
+### Etap 6-22 · Głęboka, głęboka piwnica
 
 - **Fala 1:** Peccatulum Morositatis ×2 (poz. 39); Peccatulum Irae ×1 (poz. 39); Peccatulum Luxuriae ×1 (poz. 39); Peccatulum Morositatis? ×1 (poz. 39) (wsparcie); Peccatulum Irae ×1 (poz. 39) (wsparcie); Peccatulum Luxuriae ×1 (poz. 39) (wsparcie); Peccatulum Luxuriae ×1 (poz. 39) (wsparcie)
 
@@ -955,7 +955,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Przygnębienie | obrona: unik |          4 |         +8 |      1 |    1 |
 
-### Etap 6-23 · Bezgłębna Piwnica 2
+### Etap 6-23 · Głęboka, głęboka piwnica 2
 
 - **Fala 1:** Peccatulum Gulae ×2 (poz. 39); Peccatulum Luxuriae ×2 (poz. 39); Peccatulum Superbiae ×1 (poz. 39); Peccatulum Gulae? ×1 (poz. 39) (wsparcie); Peccatulum Luxuriae ×1 (poz. 39) (wsparcie); Peccatulum Irae ×1 (poz. 39) (wsparcie); Peccatulum Luxuriae ×1 (poz. 39) (wsparcie); Peccatulum Irae ×1 (poz. 39) (wsparcie)
 
@@ -1088,7 +1088,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Obżar. | obrona: kontra |          2 |         +2 |      2 |    1 |
 
-### Etap 6-24 · Szklane Kapsuły
+### Etap 6-24 · Szklane kapsuły
 
 - **Fala 1:** Peccatulum Irae? ×1 (poz. 39); Peccatulum Pigritiae ×2 (poz. 39); Peccatulum Morositatis ×3 (poz. 39); Peccatulum Irae? ×1 (poz. 39) (wsparcie); Peccatulum Pigritiae? ×1 (poz. 39) (wsparcie); Peccatulum Irae ×1 (poz. 39) (wsparcie); Peccatulum Irae ×1 (poz. 39) (wsparcie); Peccatulum Morositatis ×1 (poz. 39) (wsparcie)
 
@@ -1233,7 +1233,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | -------- | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Lenistwo | obrona: blok |         10 |        +15 |      1 |    1 |
 
-### Etap 6-25 · Imitacje
+### Etap 6-25 · Podróbki
 
 - **Fala 1:** Zauroczony badacz Serdecznego Palca? ×3 (poz. 40); Opętany badacz Serdecznego Palca? ×1 (poz. 40); Zauroczony badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Opętany badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Zauroczony badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Opętany badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie)
 
@@ -1331,25 +1331,25 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Naturalny styl** — podczas Starcia, Moc Starcia +1
 - **Krwawy pointylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
-### Etap 6-26 · Imitacje 2
+### Etap 6-26 · Podróbki 2
 
 - **Fala 1:** Peccatulum Pigritiae? ×1 (poz. 40); Peccatulum Gulae? ×1 (poz. 40); Peccatulum Irae? ×1 (poz. 40); Peccatulum Morositatis? ×1 (poz. 40)
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?, Peccatulum Gulae?, Peccatulum Irae?, Peccatulum Morositatis?.*
 
-### Etap 6-27 · Imitacje 3
+### Etap 6-27 · Podróbki 3
 
 - **Fala 1:** Zauroczony badacz Serdecznego Palca? ×3 (poz. 40); Opętany badacz Serdecznego Palca? ×2 (poz. 40); Zauroczony badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Opętany badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Zauroczony badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Opętany badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie); Opętany badacz Serdecznego Palca? ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zauroczony badacz Serdecznego Palca?, Opętany badacz Serdecznego Palca?.*
 
-### Etap 6-28 · Stęskniona Twarz
+### Etap 6-28 · Utęskniona twarz
 
 - **Fala 1:** Zauroczony badacz Serdecznego Palca? ×3 (poz. 42); Opętany badacz Serdecznego Palca? ×2 (poz. 42); Zauroczony badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Opętany badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Zauroczony badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Opętany badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie); Opętany badacz Serdecznego Palca? ×1 (poz. 42) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zauroczony badacz Serdecznego Palca?, Opętany badacz Serdecznego Palca?.*
 
-### Etap 6-29 · Imitacje 4
+### Etap 6-29 · Podróbki 4
 
 - **Fala 1:** Pointylista Serdecznego Palca? ×1 (poz. 43); Zauroczony badacz Serdecznego Palca? (wariant 2) ×1 (poz. 43); Opętany badacz Serdecznego Palca? (wariant 2) ×1 (poz. 43)
 
@@ -1538,13 +1538,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Naturalny styl** — podczas Starcia, Moc Starcia +1
 - **Krwawy pointylizm** — przy trafieniu w cel z [Krwawienie] przywraca 2 SP
 
-### Etap 6-30 · Źle Zapięty Guzik
+### Etap 6-30 · Źle zapięty guzik
 
 - **Fala 1:** Zawzięty zbir Dead Rabbits ×3 (poz. 40); Bystry zbir Dead Rabbits ×1 (poz. 40); Zawzięty zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zawzięty zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Zawzięty zbir Dead Rabbits ×1 (poz. 40) (wsparcie); Bystry zbir Dead Rabbits ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zawzięty zbir Dead Rabbits, Bystry zbir Dead Rabbits.*
 
-### Etap 6-31 · Czarna Trawa
+### Etap 6-31 · Czarna trawa
 
 - **Fala 1:** Zawzięty zbir Dead Rabbits ×2 (poz. 42); Bystry zbir Dead Rabbits ×3 (poz. 42); Zawzięty zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Bystry zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Zawzięty zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Bystry zbir Dead Rabbits ×1 (poz. 42) (wsparcie); Hindley ×1 (poz. 42) (wsparcie)
 
@@ -2364,7 +2364,7 @@ Koniec tury: jeżeli dochodzi do siebie z Paniki, na początku następnej tury z
 
 ## Część: Canto VI · część 3 (`a1c6p3`)
 
-### Etap 6-35 · Tykanie Zegara
+### Etap 6-35 · Tykanie zegara
 
 - **Fala 1:** Heathcliff o Rozdartym Sercu ×1 (poz. 45)
 
@@ -2702,7 +2702,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 
 *Opis przy wcześniejszym spotkaniu: Peccatulum Pigritiae?, Peccatulum Gulae?.*
 
-### Etap 6-41 · Droga bez Przejścia
+### Etap 6-41 · Droga bez wyjścia
 
 - **Fala 1:** Peccatulum Pigritiae? ×2 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Linton z Wild Hunt ×1 (poz. 44)
 - **Fala 2:** Peccatulum Irae?? ×1 (poz. 44)
@@ -3103,7 +3103,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 | ---: | ------ | -------------- | ---------: | ---------: | -----: | ---: |
 |    1 | Gniew  | obrona: kontra |          8 |         +4 |      1 |    1 |
 
-### Etap 6-42 · Na Dach
+### Etap 6-42 · Na dach
 
 - **Fala 1:** Peccatulum Pigritiae? ×1 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Dziwaczny zbir Dead Rabbits ×2 (poz. 44)
 - **Fala 2:** Peccatulum Pigritiae? ×1 (poz. 44); Peccatulum Gulae? ×1 (poz. 44); Peccatulum Irae? ×1 (poz. 44); Dziwaczny zbir Dead Rabbits ×2 (poz. 44)
@@ -3528,7 +3528,7 @@ Koniec Tury: zyskaj 2 [Pośpiech] w następnej turze
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 6-45 · Skradzione Życie
+### Etap 6-45 · Skradzione życie
 
 - **Fala 1:** Nelly ×1 (poz. 45)
 
@@ -3732,7 +3732,7 @@ przy trafieniu w wroga w Przełamaniu zadaje +20% obrażeń
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 
-### Etap 6-48 · Każdy ze Światów
+### Etap 6-48 · Wszystkie światy
 
 - **Fala 1:** Król Olch Heathcliff (wariant 2) ×1 (poz. 45); Król Olch Heathcliff (wariant 2) ×1 (poz. 45) (wsparcie); Każda Catherine ×1 (poz. 45) (wsparcie); Lewa dłoń Każdej Catherine ×1 (poz. 45) (wsparcie); Prawa dłoń Każdej Catherine ×1 (poz. 45) (wsparcie); Lewa dłoń Każdej Catherine (wariant 2) ×1 (poz. 45) (wsparcie); Prawa dłoń Każdej Catherine (wariant 2) ×1 (poz. 45) (wsparcie); Linton z Wild Hunt (wariant 3) ×1 (poz. 45) (wsparcie); Josephine z Wild Hunt (wariant 5) ×1 (poz. 45) (wsparcie); Hindley z Wild Hunt (wariant 4) ×1 (poz. 45) (wsparcie); Lamentujący Ograbiony z Wild Hunt (wariant 3) ×1 (poz. 45) (wsparcie)
 

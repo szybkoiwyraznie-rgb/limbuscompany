@@ -1,0 +1,94 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czemu… czemu przyszedłeś? Znaczy, wcale nie mówię, że to źle, ale… i tak…",
+      "kr_sha256": "50732e1835e5407f1a54e9f18c79643ab3170f9441422e3c10c42ac8361853bd",
+      "en_sha256": "e7eae7b3f599ec058214f5e3989e80851c159db490280b63a3157aa9cabc6835"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tych, których droga dobiegła kresu…? Chodzi ci o te… Peccatula?",
+      "kr_sha256": "a2fdd385ab99629bcedebefb8afeded626adf35091930fb631a586bd623bc729",
+      "en_sha256": "f2660f9801b8c1da3f4af10ad75c38b07bc16cd05a1c6add0ee30e1d104fc9e3"
+    },
+    "dataList[id=11].content": {
+      "pl": "Tak.",
+      "kr_sha256": "47dd1707211c7354d813fcd6c66319369aef44dca3d28aedf2278035f5fb055c",
+      "en_sha256": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da"
+    },
+    "dataList[id=12].content": {
+      "pl": "Wszystkimi Peccatula, które rodzą się w piwnicy, i tym czymś, co nazywacie Wild Hunt, zajmę się ja.",
+      "kr_sha256": "f83ca0b96627c4d8a8890cea7ab444c843a9a8e08606e4353afae4540d53e50f",
+      "en_sha256": "b56f7915a3b9b2af81b25e418810416dc378546d7b025d07502e3e70a62ccd84"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ale one rodzą się… bez przerwy. Czy mimo to…",
+      "kr_sha256": "f0dec02cf92f63af6eb2358368e677455b1e8ba9a86f265da2042ec30de2ffdc",
+      "en_sha256": "054d39fb38a998f4ba4b397ccda1e55166dbed2c995fed5604520e45e9d5d3f6"
+    },
+    "dataList[id=14].content": {
+      "pl": "Grzesznicy sami byli w zbyt ciężkim położeniu, by pytać: “Czy pan da radę?”.",
+      "kr_sha256": "96308963e020652ebbb97d2897eaf58a45ad3bf03b225eb04e2345579a615271",
+      "en_sha256": "8e0e0f18aac05be0df78762eeb2e880f271330df38ce5ec1d715e27d7e616fa3"
+    },
+    "dataList[id=15].content": {
+      "pl": "Sinclair z trudem przełknął resztę pytania, jakby nie potrafił go dokończyć.",
+      "kr_sha256": "7eb2844fae99412a843f00d0539c5f9ef53f85227f5c8278c5e4bfb43ec67a2b",
+      "en_sha256": "74eb93c994ed4a298061b6e04bde603a055f28a313d76665c8060c70f1866f9e"
+    },
+    "dataList[id=16].content": {
+      "pl": "Vergilius chyba zrozumiał to przemilczenie.",
+      "kr_sha256": "a963f16a305b009e484ae33f0c1242cb89ae6b1a2ca9bb333224c28175d2a655",
+      "en_sha256": "58d53a5f264e8787ca539a87169ccaee776d74a99e7e68b16bb99583fed0c90c"
+    },
+    "dataList[id=17].content": {
+      "pl": "Tak. Dlatego mówię, że ja się tym zajmę.",
+      "kr_sha256": "d808cdd75ec3809820f83b83fb3f3408b622a70cc847c54fd70e78faffb2898a",
+      "en_sha256": "528fd12a43acbf8e78731450e2b6a055ebba4bc1a3d92eec4e1a586247ebd1da"
+    },
+    "dataList[id=1].content": {
+      "pl": "Spod rezydencji dochodziło coś znajomego. Nie mogłem tego zignorować.",
+      "kr_sha256": "c8db149f41e746f8b31f19c43069d32305d5bc8e968a0206ba3c2bc028e5c9be",
+      "en_sha256": "5455cc4c976cdee6610ea452cca00c528017a9315b85bac575629eac00c261af"
+    },
+    "dataList[id=2].content": {
+      "pl": "Gęsty zapach skorup…",
+      "kr_sha256": "b653081d6982e6c6b3c24dc62416d40487bfe26d7a46bd13cddc7ffbd1733ec7",
+      "en_sha256": "d3138069335306d24e9014ed7cd9f3e6fcc43776fd5d22c31aca346e16174e45"
+    },
+    "dataList[id=3].content": {
+      "pl": "…i rozdzierające zawodzenie.",
+      "kr_sha256": "397ce7c955ba6084b4b6dcb6cd4903af8c7ca770fc3bf225f100c404e06989c0",
+      "en_sha256": "be4f1cbd66ce5cad59be260e64a250ff71c382fab0806756d4f40e1133932cac"
+    },
+    "dataList[id=4].content": {
+      "pl": "Vergilius patrzy na zrównane z ziemią laboratorium i na pochód, nie okazując ani poruszenia, ani zdziwienia.",
+      "kr_sha256": "7d08ee41934dbf08191d54abe687874ce90af4b90049e01d87aa0db1724f88e2",
+      "en_sha256": "c9ac7fc1e2e735eb24edce444dfbab1e3df47bd0c30260141e68d4df546c1c38"
+    },
+    "dataList[id=5].content": {
+      "pl": "Choć nie mogłem wiedzieć wszystkiego o drodze, którą przeszedł…",
+      "kr_sha256": "2c302f2ee252605d2c52fd03a3798c74ff02f4f0983f9a30ee3861a5aa01d06e",
+      "en_sha256": "9b971ff2fbc934d10e08c63f4b15b047ae063fe604d16c1b95971dee9fda882d"
+    },
+    "dataList[id=6].content": {
+      "pl": "…miałem wrażenie, że zobaczyłem choćby jej skrawek.",
+      "kr_sha256": "d08958c49402b596ae09ab15de8977db7035cfb39c30dad66d60dd707b2d3d73",
+      "en_sha256": "3c1a6b8a35acd6ae73134f0a0465b0208d7c62cd0e6fd749dafa1d9be4bf8155"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ale pan… do tej pory ani razu…",
+      "kr_sha256": "1c6aa74c51382806d037e6d356248f94946c5d844e38ed6b5582cf60bad3b07e",
+      "en_sha256": "169a76a2e7b741bd8dc4ab0eec4cefd109fe5fe7456992f95b17b28640c2d45b"
+    },
+    "dataList[id=8].content": {
+      "pl": "Nie wtrącałem się. I nie powinienem był. Także teraz nie powinienem.",
+      "kr_sha256": "fdfdaa52763bae74eb63b881e8c4ff92a673c661ea24f1115384bdf9bcf47623",
+      "en_sha256": "e9a588f190d0ec0801f20812e52e40d442fb2c96711d523f0c33f47433eca1b5"
+    },
+    "dataList[id=9].content": {
+      "pl": "Tracenie czasu na tych, których droga dobiegła kresu, jest bezcelowe.",
+      "kr_sha256": "a79068a6d825e51b06e4c5b947924aa5a32f54a2fba3806c834076ebb4f958ae",
+      "en_sha256": "099a6c70331ede57d52a0b5e03dc01206de81d79141f292511ac15158886470c"
+    }
+  }
+}

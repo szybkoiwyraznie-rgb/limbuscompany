@@ -1,0 +1,124 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "W końcu wszystkie maszyny legły na podłodze w kawałkach.",
+      "kr_sha256": "6ca3f200cbe1a267dcb33f469682a79b27c9d1637a19a303094de6478f941cd8",
+      "en_sha256": "5cbcb9b6c1f885aa05672ccb856d7cddfe30228b36df6c8da662bbbfac477fe1"
+    },
+    "dataList[id=10].content": {
+      "pl": "<Potwory? Takie jak te, które widzieliśmy na Peryferiach?>",
+      "kr_sha256": "0ad1fce4045f237c99310290f5c31672a3421382f96f4e0dbb666f5fed49b70f",
+      "en_sha256": "7f0eeefbad83dd91d9b853a356a82079b14389ff502962693b53a248e294a9fe"
+    },
+    "dataList[id=11].content": {
+      "pl": "Można by tak to ująć… hm, choć w ścisłym sensie może nie. Mogę panu jedynie powiedzieć, że kiedyś się pan dowie, Dante.",
+      "kr_sha256": "972da99b2be21ba3383c3255b132c1310f15d9d0e22b69f7d61c44fdbd783c5a",
+      "en_sha256": "fad078946cd96432eae1f7ad47ed924c8629145fa035bb998c457716759306f5"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nocny pochód stu demonów. Hm. Ma to swój urok.",
+      "kr_sha256": "159b0641e4b79764213e8cbbf199e7b8c7d71dff4d61766dc6fa66a54a1123c5",
+      "en_sha256": "6cea75d7c1486f2869c921d9fddb584d67792f542c511a36a41aeffeddfd9872"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ach. Uprzedzam od razu, Dante.",
+      "kr_sha256": "b155bf91cfb00a4705bb2454bf3773734ce646e6dc59931885e7f8485f6f3fcb",
+      "en_sha256": "a31aabfe2f87a2de5f196148c54d8185629e27f6cf0ee5a14ab8e56b645f0557"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Hę?>",
+      "kr_sha256": "50a4ae5341b8a014bc38c2d56a3605ce504929d5e6fe31bfbe457add76c0915b",
+      "en_sha256": "c9042572ebaaf79bf403d608272329003c1013fcee154b392c81b15deb7d5d06"
+    },
+    "dataList[id=15].content": {
+      "pl": "W kolejnych fluktuacjach jest duże prawdopodobieństwo, że pojawią się takie ‘Próby’ albo sytuacje podobnej wagi.",
+      "kr_sha256": "a28c8a7252cc7489bf91aed8e6586febadf3e47cae4ca2a5b30c464771d4838e",
+      "en_sha256": "ed8ceef637ec6642dd7206059ac3f6863d5903ec41e80b96a427378372d0483e"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zalecałabym podejmować wyzwanie za każdym razem.",
+      "kr_sha256": "08978a0a923aa0afa027ec4c0287c89bd4940cce50640037e3ca883b2cdd36ab",
+      "en_sha256": "1953225b21b99ae06a32873d6349cd1623e88e64ec84f94d965bd8df99c3c4de"
+    },
+    "dataList[id=17].content": {
+      "pl": "<…Tak mówi, ludzie.>",
+      "kr_sha256": "de86d970a2fd90e2239c9295da1ad670afebbd38dd0cb5a20fac1880891fe1a7",
+      "en_sha256": "ebd18be26d182045bb40f61ea1cffcd2d53929bf5e842add8cc2550207b4cd59"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ech… Mówiłem, że nie znoszę tego światła…",
+      "kr_sha256": "b384145c298b0b13fc46d3627fc3b3796298554af96d19673ae9c1cd438f5bd3",
+      "en_sha256": "fc68f2669ecce89e8ff28430ab215e46ba11c4212af3ce49ab4ecfe5fad894e8"
+    },
+    "dataList[id=19].content": {
+      "pl": "Tym lepiej! I nuda nam nie grozi, i ćwiczenie bojowe jakoweś będzie!",
+      "kr_sha256": "b443b75ee62a905a87006779ad87811ba834bf563d7f1c0b22638875c72c57b4",
+      "en_sha256": "43289dd988a4849721bba8532e64e543ecdbb15998c39787979d5b36a5ff722f"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Uff. No to, pani Faust. Skoro tak się z nimi męczyliśmy, to chyba był jakiś powód?",
+      "kr_sha256": "d30e68efa1e07db7461b209dabddc28b14d2d6cfb1b83ac4111da525e3e8e0fa",
+      "en_sha256": "19e2ec346330a4e7f3fb7e427752cd56c09d195756910f234ae647032018bad6"
+    },
+    "dataList[id=20].content": {
+      "pl": "Grzesznicy hałaśliwie dzielili się wrażeniami, tylko Faust z Yi Sangiem rozmawiali ze sobą, jakby zamierzali zbadać coś jeszcze.",
+      "kr_sha256": "771571031373f42b0eebbb08ea14863e8e37c06106c20e0198f33ea6588a198b",
+      "en_sha256": "717dc4816441e14f721d4f8f556ed54a495c7dcf9d64a2cb5d0c3b1ec3a16595"
+    },
+    "dataList[id=21].content": {
+      "pl": "Cóż… to chyba rozsądniejsze niż bezczynne dryfowanie po jeziorze.",
+      "kr_sha256": "cc7b9d2e67b25412930c02432cf087641fa6c8e0e7503227c0733389eb6e383a",
+      "en_sha256": "888e468ad2331020d9894ac3fb100cc929928ffdb837c6de97e388646d48e348"
+    },
+    "dataList[id=22].content": {
+      "pl": "Z nikłą nadzieją, że Faust albo Yi Sang wyjaśnią mi kiedyś, czego się dowiedzieli…",
+      "kr_sha256": "1d78b55616886ce4a9b33eb0900b846ca53762ce8467988b034201dfa381b115",
+      "en_sha256": "6e04f01e7839481b42965b8de6ce3be548deca34557691c17266e2c485de73dd"
+    },
+    "dataList[id=23].content": {
+      "pl": "ruszyłem w stronę Grzeszników, żeby uciszyć ich gwar.",
+      "kr_sha256": "2562fbdf23eaceaf79544be41a093ff4e9c11aee375b4fd162c67832a3fb4d12",
+      "en_sha256": "5590f34c019044fab0f85de3887d604337ccdb161407a360718fac47607ed859"
+    },
+    "dataList[id=2].content": {
+      "pl": "Tak. Nagroda, która nam za to przypadnie, jest wyjątkowo opłacalna.",
+      "kr_sha256": "527bf513dd5b38be2719454ce9cbcc99146be53b3ad2f40ecb600266bb5cb89b",
+      "en_sha256": "7c317e8a722988fdc68ccfd522292ac6a72f8f9b340d696d6ffc0e49a1e43f54"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Nagroda?",
+      "kr_sha256": "b3270a9697a42023615eb62b7e67dfb14f6b1ac6ec9caa8a09eacedc0947f89f",
+      "en_sha256": "3c1f125e3390dbaebb56c6a84a9784fc9d8fed891f650cfaee4520ebf7405674"
+    },
+    "dataList[id=4].content": {
+      "pl": "Gregor powiedział to tonem, który domagał się dalszych wyjaśnień, ale Faust najwyraźniej nie zamierzała nic dodawać, bo zajęła się oglądaniem ścian i sprzętów dookoła.",
+      "kr_sha256": "4564c4268810c87e7a60be0f3cb86cb776188f51a862f25f5a57bf4d69e20a56",
+      "en_sha256": "700040a001f6f1500d588a17fecd046afcb41a5eb48d59a9f600d9e67aac7726"
+    },
+    "dataList[id=5].content": {
+      "pl": "Czymże… były w gruncie rzeczy owe istoty?",
+      "kr_sha256": "a79ad574c474cd046ef3b3cc8a49373cd575fef777b7bdd089fe1a0a20ab6e67",
+      "en_sha256": "1058049e82088b4354a1eab6d6a560bc8f81a5bf3e36e050406fe2ad0b8bd4ba"
+    },
+    "dataList[id=6].content": {
+      "pl": "Yi Sang stanął obok Faust, oglądał wszystko razem z nią i zadał pytanie.",
+      "kr_sha256": "97e3fa7f463cc91f7e58fe6dbabd9622de6dc95548d53f341c11cd73cef48e8e",
+      "en_sha256": "f5cb053f77e5fff2dd5d91e14d451a1b00dc643e5a803dde9e64d23fa637c030"
+    },
+    "dataList[id=7].content": {
+      "pl": "Istotami, które niegdyś pojawiały się w centrali: podobnymi do Anomalii, a jednak innymi… bytami. W centrali Lobotomy nazywano takie potwory Próbami.",
+      "kr_sha256": "1dfcb49e2e35d5de5631a3d0cf9f2c42b90fa0cbf9d77891423ce18bf4b1489d",
+      "en_sha256": "4ba32241ad2a78b88929ef6d2dd7f41a770db285eadfb85527648555414b4c2f"
+    },
+    "dataList[id=8].content": {
+      "pl": "Próby. Ach tak. Hm, zda się, że choć to korytarz, a nie izolatka Anomalii, używano go niczym izolatki.",
+      "kr_sha256": "0fc1cccc947070279706291178e09cc4e6055a50476827f884679fe1ef261701",
+      "en_sha256": "55eca6bd7793180be97c71b88300f72882161448e128b0409345e1e5fd46dae1"
+    },
+    "dataList[id=9].content": {
+      "pl": "Te potwory miały tę właściwość, że pojawiały się nagle w określonych porach.",
+      "kr_sha256": "3ea0f7a8969819bad53045f468a0d9c40d973fddedb30b153d62b0df33ae79ed",
+      "en_sha256": "6baa9eabf0d30231d195be85a093cb82bb58ee164094b69cd1d41a14c35abc69"
+    }
+  }
+}

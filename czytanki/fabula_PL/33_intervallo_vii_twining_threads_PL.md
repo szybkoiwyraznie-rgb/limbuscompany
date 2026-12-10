@@ -2,7 +2,7 @@
 
 *rok 985-02 · ?? · ??*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 12 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 11 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -540,7 +540,7 @@ In that case...
 As soon as I call out to the Sinners, their voices come through Hohenheim's radio one after another.
 **Ishmael** (*Radio*): Huh? Uh... I guess so?
 **Outis** (*Radio*): Ready for your order, Executive Manager! I, Outis, am prepared to answer your call whenever and wherever—
-**Rodion** (*Radio*): Eh?! H-hang on, I just need to finish this bite...!
+**Rodia** (*Radio*): Eh?! H-hang on, I just need to finish this bite...!
 **Dante:** Everyone to me.
 
 *— Po walce —*
@@ -1216,10 +1216,10 @@ Then, after a brief moment, she turned toward me with an astounded scoff and a l
 
 #### The Ring's Subsidiary Art Academy
 
-**Instructor** (*The Ring*): Our lesson today will focus on Corporist techniques.
+**Instructor** (*Serdeczny Palec*): Our lesson today will focus on Corporist techniques.
 **Instructor:** Now, take a good look at the diagram here, then the manikins before you. Weave the blood vessels in the same pattern as the diagram, and...
-**Miffed Child** (*The Ring*): I dunno why we're even learning about Corporist stuff in this day and age.
-**Picky Child** (*The Ring*): Right? I don't get what the point of this slog is, tying and shaping blood vessels to make a color that a drop of ink can do better. I read that in a book.
+**Miffed Child** (*Serdeczny Palec*): I dunno why we're even learning about Corporist stuff in this day and age.
+**Picky Child** (*Serdeczny Palec*): Right? I don't get what the point of this slog is, tying and shaping blood vessels to make a color that a drop of ink can do better. I read that in a book.
 **Yoshihide:** .......
 **Miffed Child:** *sigh* I'm more excited to learn about Cubist technique than this crap...
 **Miffed Child:** Honestly, why's this washed-up movement even a part of the curriculum? It's just boring, shallow gore stuff—
@@ -1533,7 +1533,7 @@ Can I really trust Gregor not to crumble under that inevitable pressure?
 **Valencina:** Ha... I'm fine. You know I don't break easy.
 **Valencina:** You should've been there to see me tear the head off that G Corp. vermin, Ticket.
 **Yoshihide:** But Mom, you're... your leg's bleeding a lot...
-**Radio** (*???*): *tzzt*
+**Krótkofalówka** (*???*): *tzzt*
 **Valencina:** Here comes another mission. Boy, they really can't do shit without me, huh? So much for a break.
 **Valencina:** The fuck is this?
 **Yoshihide:** B-bandages... for you...
@@ -2301,7 +2301,7 @@ Vergilius gave me a faint, knowing smile as though to confirm Ishmael's pessimis
 **Vergilius:** Hm. "Downright bizarre," is it? ... Well, let me just say that it's high time we faced such a sight.
 **Vergilius:** Our next destination is District 14.
 **Vergilius:** In other words, Manager Dante, we are now en route to N Corp.
-**Sinners** (*LCB*): .......
+**Grzesznicy** (*LCB*): .......
 **Sinclair:** So we *are* going there, after all. N Corp.
 **Gregor:** ... Plenty of faces there I'd rather not see.
 As the rest of the Sinners voiced their various gripes and discontent with N Corp.,

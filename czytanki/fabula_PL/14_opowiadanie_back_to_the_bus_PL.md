@@ -1,108 +1,110 @@
-# Limbus Company — Opowiadanie: Z powrotem do autobusu.
+# Limbus Company — Opowiadanie: Znowu do autobusu.
 
 > **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
-### Etap 1 · Z powrotem do autobusu.
+### Etap 1 · Znowu do autobusu.
 
-#### Cabins of Mephistopheles
+#### Kajuta Mephistophelesa
 
-**Charon:** Warning, warning. Land ahoy.
-Charon, who had been quietly holding the helm for a while, suddenly spoke up. As if on cue, everyone in the cabin simultaneously jumped up from their seats. The crew's joy at the end of this long journey was palpable.
-**Rodion:** Finally! Is it over?!
-**Yi Sang:** My eyes well with tears of relief...
-**Gregor:** Haah... If they ever let us go on a vacation, remind me to preclude any seafaring options. I think I've had enough of the Great Lake for one lifetime...
-Some Sinners began to visibly relax with the realization that the long Lake voyage had finally come to an end. Others rushed to the windows as if they were expecting anything to have changed while we were away from the shores.
-**Ishmael:** You guys are being so overdramatic. Back in my sailor days, setting sail in the Great Lake meant that you'd have to spend—
-**Heathcliff:** —at least three years at the treacherous sea, out of any landsmen's sight. Right. I think I've heard that exact sentence a few dozen times by now. So...
-**Outis:** ... Agreed. You have made your point, Ishmael. I found it difficult to tolerate when you began sharing that story for the fourth time.
-**Ishmael:** Khm... Y-you guys were the ones who complained that no one had any fun stories to tell.
-Just as we were exchanging a few meaningless jabs at each other...
-BOOM!
-... Mephistopheles suddenly jerked violently as though something had exploded.
-Of course, we were all promptly thrown about the busboat like ragdolls.
-**Rodion:** Augh...
-**Dante:** I-is everyone okay?!
+**Charon:** Uwaga, uwaga. Ląd coraz bliżej.
+Kiedy Charon, która dotąd w milczeniu trzymała ster, nagle to oznajmiła, wszyscy w kajucie z radosnym westchnieniem zerwali się z miejsc.
+**Rodion:** Nareszcie! Koniec?!
+**Yi Sang:** Zda się, że łzy mi napłyną…
+**Gregor:** Haa… Jak kiedyś będziemy gdzieś jechać na wycieczkę, to statki od razu skreślam. Napływałem się na całe życie…
+Niektórym rozpogodziły się twarze, bo życie na jeziorze wreszcie dobiegło końca, inni przykleili się do okien i wpatrywali się na zewnątrz, jakby sprawdzali, czy na lądzie coś się w tym czasie nie zmieniło.
+**Ishmael:** Też mi coś, jakby to było nie wiadomo jak długo… W moich czasach, jak się już weszło na pokład, to na trzy lata co najmniej…
+**Heathcliff:** Tę historię słyszałem chyba z kilkadziesiąt razy, odkąd dryfujemy po tym jeziorze, więc może już wystarczy…
+**Outis:** Przesadziłaś, Ishmael. Trzy razy to aż nadto.
+**Ishmael:** Ekhm… P-przecież opowiadałam tylko dlatego, że narzekaliście, że nie ma o czym gadać…
+Kiedy rozmowa o niczym miała się toczyć dalej…
+ŁUUP!
+Mephistophelesem nagle szarpnął potężny wstrząs.
+Oczywiście… wszyscy ładnie się poprzewracaliśmy i potoczyliśmy po podłodze.
+**Rodion:** Uuuch…
+**Dante:** W-wszyscy cali?
 
 #### Na pokładzie Mephistophelesa
 
-**Heathcliff:** Oww... Can this bloody bus come to a smooth stop for once...?
-**Heathcliff:** Wait, bus?
-Heathcliff was right. I took a quick look around...
-... and realized that the cabins had transformed back to the shape of the bus we'd grown so used to.
-**Charon:** Charon hit the transform button. Click clack.
-**Rodion:** Charon... can you give us a warning for once? At least a turn signal or something? Please!
-**Gregor:** Yeah, Charon. Please...
-**Charon:** Busboat don't have turn signals. Too bad, Bug Guy.
-**Gregor:** Haaaaah...
-**Sinclair:** I thought we'd have to stop by a workshop or a boatworks office again...
-**Faust:** One of many functions of Mephistopheles is that it can remember every form or property it once possessed.
-**Faust:** Therefore, it follows that once it takes a certain form, it can revert to it or any of its previous forms at any time.
-**Sinclair:** I-I see...
-**Hong Lu:** Anyways~ We're finally back on land! Aren't you glad, Heathcliff? You've been so looking forward to this!
-**Heathcliff:** Huh? OH! Ohh...
-Heathcliff's face lit up for a brief second before a vortex of complicated feelings overcame him.
-**Heathcliff:** Then... Oi, vroom-vroom lass. Are we at... T Corp.?
-Heathcliff was talking to Charon, but she did not reply. Maybe it was because he didn't call her by her name—or maybe it was that she didn't really know where we were either. She always drives wherever her whims take her, after all.
-**Yi Sang:** This monochromatic, grey hue is reminiscent of that place, indeed. Yet... there is a disparity.
-**Heathcliff:** Hm... Yeah? I suppose it was of a different monochromatic hue than whatever this is.
-T Corp... District 20... I've never been there myself, but I've tangentially experienced it via Yi Sang's Fathoms of Ego.
-Yeah... that place was supposed to take our colors away, wasn't it?
-**Vergilius:** Have some patience, Heathcliff. We are still in the Backstreets.
-**Vergilius:** We are getting quite close to the place you know so well... aren't we?
-**Heathcliff:** …….
-**Dante:** Vergilius, you had no reason to provoke him like that...
-**Ishmael:** Is there a reason we're going through the Backstreets instead of heading straight to the Nest?
-**Dante:** Huh, you're right. Why are we going through the Backstreets anyway?
-**Outis:** I am curious as well. The Backstreets roads are rife with danger and winding, roundabout paths. This carries an unnecessary risk, does it not?
-**Meursault:** I would also like to highlight that the immigration process is significantly more lenient when one is migrating from a Nest to a Nest than it is when migrating from the Backstreets to a Nest territory.
-Ishmael's question to Vergilius had opened a whole new floodgate of questions from other Sinners.
-**Vergilius:** Hm... Looks like you have all grown rather chatty since we first met.
-**Vergilius:** You must know that it won't change how I choose to answer your questions. Ask me all you want, but I will not spare the time to give you a comprehensible explanation for your convenience.
-**Ishmael:** What's wrong with asking for some explanations if we're being led through a questionable path?
-**Ishmael:** It is your job as our guide to tell us where to go, isn't it?
-**Vergilius:** ... Hm.
-**Ishmael:** Don't tell me that we haven't been authorized to enter T Corp.'s Nest yet? And here I thought Limbus Company was a proper business.
-**Ishmael:** Sure, it's relatively new. But I thought we had a rather 'substantial backing'?
-**Faust:** We can receive proper authorization to enter most Nests should we request it.
-**Ishmael:** Then why—
-**Vergilius:** It's the company's will.
-Vergilius silenced the entire hubbub on the bus with a short but low growl.
-**Vergilius:** My job as your guide is to plan a path toward the destination as requested by the company.
-**Vergilius:** Selecting this path was also a part of accommodating that request. So... please, know your place and shut your mouth.
-Perhaps the commotion was getting to him. I could tell that Vergilius was rubbing his ear out of frustration.
-**Ishmael:** Well, if that's the case...
-While doubt was still apparent on Ishmael's face, she nodded affirmatively. She was acknowledging that there was little we could do about the orders from the company itself.
-**Dante:** ...! Alarms...?
-**Rodion:** ... Huh. That alarm again... Is someone listening in on us or something? That was one conveniently timed alarm, don'tcha think?
-**Faust:** That is unlikely.
+**Heathcliff:** Auuu… Ten cholerny autobus choć raz mógłby się zatrzymać łagodnie…
+**Heathcliff:** Hę? Autobus?
+Tak jak powiedział Heathcliff: kiedy przyjrzałem się otoczeniu…
+zobaczyłem, że kajuta znów przybrała dobrze nam znany kształt autobusu.
+**Charon:** Charon wcisnęła guzik przemiany. Klik-klak.
+**Rodion:** Mówiłam, żeby włączać kierunkowskaz… no błagam!
+**Gregor:** Charon, proszę cię…
+**Charon:** Autobusołódź nie ma kierunkowskazu. Nic się nie poradzi, robaczy jegomościu.
+**Gregor:** Haaaa…
+**Dante:** Myślałem, że będzie jakaś skomplikowana procedura, a to po prostu tak się przemienia…
+**Sinclair:** A ja myślałem, że znowu trzeba będzie zajechać do warsztatu albo do stoczni…
+**Faust:** Mephistopheles ma funkcję, dzięki której raz utrwaloną właściwość pamięta już na stałe.
+**Faust:** Jeśli raz przybrał dany kształt, może od razu zmienić się w inny i równie łatwo do niego wrócić.
+**Sinclair:** A, t-to tak…
+**Hong Lu:** W każdym razie~ jak dobrze, że dotarliśmy szczęśliwie na ląd, za którym tak tęskniłeś, Heathcliff!
+**Heathcliff:** Hę? A! Aha…
+Twarz Heathcliffa na moment się rozjaśniła, ale zaraz przybrała złożony, trudny do odczytania wyraz.
+**Heathcliff:** To znaczy… ej, Brum-brum. To już… T Corp.?
+Heathcliff zapytał o to Charon, ale ta nie odpowiedziała: może dlatego, że nie zawołał jej po imieniu, a może dlatego, że jak zawsze jechała po prostu na wyczucie.
+**Yi Sang:** Ta szarość przypomina ową krainę, co odbiera barwy… lecz nieco się różni.
+**Heathcliff:** Hm… Tak? W sumie to chyba nie był taki odcień.
+T Corp.… Dystrykt 20… Nigdy tam nie byłem, ale z całą pewnością widziałem to miejsce w Głębi Jaźni Yi Sanga.
+To chyba było miejsce, które odbiera kolory…
+**Vergilius:** Nie gorączkuj się, Heathcliff. To wciąż tylko Zaułki.
+**Vergilius:** Zaledwie przedsionek miejsca, w którym spędziłeś kawał życia.
+**Heathcliff:** …
+**Dante:** Nie musiałeś go tak niepotrzebnie prowokować…
+**Ishmael:** Jest jakiś powód, dla którego nie wjeżdżamy prosto do Gniazda, tylko jedziemy przez Zaułki?
+**Dante:** Ach, no właśnie. Też jestem ciekaw.
+**Outis:** Mnie również to ciekawi. Drogi przez Zaułki to mnóstwo objazdów, a taka trasa wydłuża czas i zwiększa ryzyko.
+**Meursault:** Ponadto zezwolenie na przejazd bezpośrednio z Gniazda do Gniazda ma nieporównanie łagodniejsze warunki niż przejazd przez Zaułki.
+Po pytaniu Ishmael Grzesznicy, których najwyraźniej też to ciekawiło, jeden po drugim zaczynają się odzywać.
+**Vergilius:** No proszę… Wszystkim nagle przybyło pytań.
+**Vergilius:** A przecież to, że nie tłumaczę niczego uprzejmie, raczej się nie zmieniło.
+**Ishmael:** Jeśli kierunek budzi wątpliwości, chyba wypada zapytać.
+**Ishmael:** Zadaniem przewodnika jest przecież wskazywać kierunek.
+**Vergilius:** …Hm.
+**Ishmael:** Chyba nie chce pan powiedzieć, że nie dostaliśmy zezwolenia na bezpośredni wjazd do T Corp.? Firma takiego formatu jak Limbus Company?
+**Ishmael:** Niech to nawet będzie młoda firma, ale czy nie ma solidnych pleców?
+**Faust:** Oczywiście możemy otrzymać zezwolenie na wjazd do większości Gniazd.
+**Ishmael:** To czemu…
+**Vergilius:** Taka jest wola firmy.
+Niski, chropawy głos Vergiliusa uciszył szmer rozmów.
+**Vergilius:** Zadaniem przewodnika jest ustalić, jak dotrzeć do celu wskazanego przez firmę.
+**Vergilius:** Ta trasa to również wynik tej woli, więc… ha. Byłoby miło, gdybyście wreszcie zamilkli.
+Vergilius mówił to z rozdrażnioną miną i pocierał ucho, jakby hałas działał mu na nerwy.
+**Ishmael:** Cóż… skoro tak.
+Ishmael, choć nieprzekonana, też pokiwała głową, jakby uznała, że z rozkazem firmy nie ma dyskusji, i wtedy…
+**Dante:** …! Alarm…
+**Rodion:** …Ha, ten alarm… Czy on aby nie podsłuchuje, o czym gadamy? Co za wyczucie chwili!
+**Faust:** Raczej nie sądzę.
 **Faust:** Dante.
-Like always, Faust looked into the bus' terminal before giving me a look that I've come to recognize.
-**Dante:** Yep... another volatility to take care of, huh?
-**Faust:** Yes, it is.
-**Rodion:** Another one? Didn't we JUST wrap up a Backdoor volatility?
-**Gregor:** Oh... I think I know what this is.
-**Gregor:** First were the Mirror Dungeons and the Luxcavation Dungeons.
-**Gregor:** So it's gotta be...
-**Faust:** Faust considers Herr Gregor's growing aptitude for deductions to be a positive development.
-**Gregor:** Haah... it's the Refraction Railway, isn't it.
-The bus soon fills with the Sinners' exasperated sighs.
-**Heathcliff:** Sod it... it's that bloody subway tracks again.
-**Rodion:** Aww... Railways really wear me out every time we enter.
-**Sinclair:** Well, since the last one was called 'Line 2'... is this going to be 'Line 3'?
-**Faust:** That is likely, yes. Though we cannot say for certain before observing it for ourselves.
+Faust jak zwykle zerknęła na terminal autobusu, a potem spojrzała na mnie.
+**Dante:** Mhm… Znowu trzeba iść, tak?
+**Faust:** Tak, zgadza się.
+**Rodion:** Znowu? Przecież niedawno łaziliśmy tam i z powrotem, bo coś się zmieniło za Tylnymi Drzwiami.
+**Gregor:** Ach… chyba wiem, o co chodzi.
+**Gregor:** Ostatnio zmieniły się Lochy Lustra… i Lochy Wydobywcze.
+**Gregor:** To zostało już tylko…
+**Faust:** Faust z zadowoleniem odnotowuje, że zdolności dedukcyjne pana Gregora z dnia na dzień rosną.
+**Gregor:** Haa… Kolej refrakcyjna, co?
+Grzesznicy jeden po drugim wzdychają.
+**Heathcliff:** Szlag… znowu to parszywe metro.
+**Rodion:** Ech~ tam zawsze się człowiek tak męczy…
+**Sinclair:** Ostatnio była linia 2… to teraz będzie linia 3?
+**Faust:** Najpewniej tak. Choć pewności nie będzie, dopóki sami tam nie pójdziemy.
 **Faust:** Dante.
-Going through the Refraction Railways takes a lot out of me, too.
-So far, each Refraction Railway has had new and different patterns, and enemies we faced in there were all much more powerful than any other enemies we'd faced before.
-... But...
-... it's also true that I see a noticeable improvement in most Sinners' combat prowess once we've had a run through the Railway.
-Not to mention the copious amount of rewards.
-I don't remember exactly when it was, but Faust once took the time to explain the Railways' Abnormalities to me.
-That the Abnormalities we battle in the Railways are probably not the same ones that exist in the world that we live in.
-So... it's not like we'll be able to capture them and bring them back, but they're perfect for practice just in case we run into their real versions.
-Well, whichever is the case... going through the Railway will be a net positive for us.
-So...
-**Dante:** Let's get going, then.
-I took a quick glance at the Sinners...
-... then opened the door to the Backdoor.
+**Dante:** Wiem…
+Lustrzana Kolej Refrakcyjna to miejsce, które i mnie porządnie męczy.
+Za każdym razem kolej ma inne cechy, a roi się tam od przeciwników o wiele silniejszych niż wszyscy, których spotkaliśmy do tej pory.
+Ale…
+prawdą jest też, że po każdym przejeździe koleją sposób walki i wprawa Grzeszników wyraźnie się poprawiają.
+Nie mówiąc już o ogromnych nagrodach.
+Nie pamiętam dokładnie kiedy, ale Faust wyjaśniła mi kiedyś coś o Anomaliach, które spotykamy na kolei.
+Że to, z czym się tam mierzymy, raczej nie jest oryginałem istniejącym w świecie, w którym teraz jesteśmy.
+Czyli… nawet jeśli je pokonamy, nie zyskamy niczego, co dałoby się odzyskać, ale za to idealnie nadają się do przećwiczenia, jak sobie z nimi radzić, gdy staniemy przed prawdziwymi.
+Tak czy inaczej, przejazd koleją naprawdę bardziej nam się opłaca.
+Więc…
+**Dante:** Ruszamy?
+Zerknąłem na Grzeszników…
+i otworzyłem drogę do Tylnych Drzwi.

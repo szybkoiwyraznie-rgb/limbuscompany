@@ -1,0 +1,124 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Witamy wszystkich w głównej atrakcji Strefy 1: Fantasy Blood-shooting!",
+      "kr_sha256": "dff279cc8f7151a0d6cd0583c812874951cef16152455f8978ba76015c426b6f",
+      "en_sha256": "623797c4fbe4b214820594592821e4b7fedd33de5285b4e390e80396c179fd75"
+    },
+    "dataList[id=10].content": {
+      "pl": "Kiedy się spotykali, tylko się obgadywali i kłócili. Krwiopijcy chcieli polować na ludzi… a ludzie zaczęli Krwiopijców nienawidzić.",
+      "kr_sha256": "6b7088fcf5c126eafbc45d4c795e539879b070462491b39455a9c530f261418b",
+      "en_sha256": "386b6524980b941a29c38802346acb29645d41db87cbb071d34e76111645cc2e"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ojej? A co to? To niedobrzy Krwiopijcy, którzy chcą zjeść ludzi! Co robić?",
+      "kr_sha256": "1050711121f2e8839e3086bad80982e3ac1bdece8fdd7bbf46c15b3e63872348",
+      "en_sha256": "56c5011caaea6c8a7b02c241aa6dc0dbe28de60ed977c9575c553e5f2938c32f"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "…Co robić?",
+      "kr_sha256": "624826b505734233812679610067974e175d4a432462b185b4a5d6f533b78653",
+      "en_sha256": "cb4b4c69c0809a2ec50ba9697e707bcefe88ca9c6f965ae31d39822a79b6256f"
+    },
+    "dataList[id=14].content": {
+      "pl": "…Eee… P-powstrzymać ich?",
+      "kr_sha256": "bafd58dc09dee5b7e30c2a92d6c66bd40b2ba54f4173415021d494785a041f73",
+      "en_sha256": "c01446c646b55c9a55e2b0676b3ddbb01e11ee67796631f54ff2aade5f013d05"
+    },
+    "dataList[id=15].content": {
+      "pl": "Bzzt! Pomyślimy jeszcze troszkę? Kto następny?",
+      "kr_sha256": "e0e37ef9839e09ef3f57dea0944b7db49936b4a94e212bec393e18bfb9615986",
+      "en_sha256": "2318c1c8df38b6afd293d6500b4837384868438443a02dfc35b690d868741762"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ja wieeeem!!!",
+      "kr_sha256": "0016336bdaf9b20e0179bedd82275408b1b0f4bf670bb9b96eb22eac66ad2ad9",
+      "en_sha256": "b585845ab4b3ca9ed385e77e18a4594324ce94efc994dc7396228e2286f0d145"
+    },
+    "dataList[id=17].content": {
+      "pl": "Trzeba ich ukarać, by już nigdy nie skrzywdzili ludzi!",
+      "kr_sha256": "5698adf782a9befd3c39b4525ca4dbb09809770ffda8f57c0215cb4aed6be9fc",
+      "en_sha256": "a21ffef0ff63ba394f8d8f50a6009a53a7d293b487eb74ce24f5882381d28e50"
+    },
+    "dataList[id=18].content": {
+      "pl": "Dobra odpowiedź!",
+      "kr_sha256": "9751510b9d4a52bed2e8bd6d6c1bdff7d8f45f506f6e34a514dee3d29e984fa8",
+      "en_sha256": "e2581a9d7d0cfa15120953a55e59d0d1cb77c89a287d32f9e1fa51fafa5a9975"
+    },
+    "dataList[id=19].content": {
+      "pl": "Kh… khh… kiik…",
+      "kr_sha256": "ad9a20a1048e4fdbc54357b4fa1a8ab1630ace9680cde1d653391e0d134c8138",
+      "en_sha256": "9ad6c385e81f9a28010b2095b1cf62a694c6edd3558b75845f46ae88acf58406"
+    },
+    "dataList[id=1].content": {
+      "pl": "W tej atrakcji mogą się pojawić nieco straszne sceny, więc dzieci niech mocno trzymają mamę i tatę za ręce!",
+      "kr_sha256": "6e63a23b314ccc88eab69aeee9195ecc03885674bd02596a2fca33f6744cbf45",
+      "en_sha256": "37144f259c91a76e933e570164f885980226ca20d9a405bd8850614648c4859d"
+    },
+    "dataList[id=20].content": {
+      "pl": "A teraz świetna okazja, by przegonić niedobrych Krwiopijców! Czy to nie suuuper zabawa? Ha, ha, ha! Ha, ha, ha, ha!",
+      "kr_sha256": "d6358fdad48063eb51d0b2485aac282b3466b8b927abc9a670a1b10d2bede957",
+      "en_sha256": "3213a229052e5bca85d5a7b3cd2330c2a549d19194ef485b0e4fcf2a36630a05"
+    },
+    "dataList[id=21].content": {
+      "pl": "<color=#cc2424>Tam, widzisz…</color>",
+      "kr_sha256": "8c79caee5a28afc1278d4a500f3118d3e0202c6e106d27367b11950e4e6ac1a1",
+      "en_sha256": "a70edc1e757a07d6f38c431dfed4bec32dddd90eb55f13f18c76bef40dc2d088"
+    },
+    "dataList[id=22].content": {
+      "pl": "<color=#cc2424>nie będzie ani męczących walk, ani strachu, że w każdej chwili ktoś cię pożre…</color>",
+      "kr_sha256": "b78cb57d94369c47b8181e811a60a263a28b73b7907028ad028be2856e32d09c",
+      "en_sha256": "1af69b5616473f6e5f65fc6822bb8378bb1c1342b2c033a325883a18ad86e2a6"
+    },
+    "dataList[id=23].content": {
+      "pl": "<color=#cc2424>Będzie tylko śmiech.</color>",
+      "kr_sha256": "f483ac6b4f0738ef19dea1620fafc9f96866c26aa2fff1e1e17b33e8260846fe",
+      "en_sha256": "34d512276b9833e1d48dfc8f61c1fc3d12fecb7de5e0cf1af047eec335726f3d"
+    },
+    "dataList[id=2].content": {
+      "pl": "A obok tej atrakcji jest jeszcze “Pokaz mody dla elegantów”, nad którym naprawdę bardzo się napracowaliśmy, wiecie? W ramach niespodzianki każdy, kto go odwiedzi, dostaje pamiątkę.",
+      "kr_sha256": "42abe8b5e4ec8d484f43be34861ebdf0ccbf35a7d781dd8794c0565d169d3bc9",
+      "en_sha256": "9ecb8f78affa66558469911dcdfb582188b8bb54ef5580f43c6ddba51855d13b"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ach… jaśnie panienko Sancho! Ileż razy prosić, żeby tak nie patrzeć, aż serce staje~ No bo… pani Dulcynea ciągle docina, że nikt tu nie przychodzi, to chociaż pamiątki porozdaję…",
+      "kr_sha256": "21c8366614a8e94c179d6cc4af27198bdba222e687e19f37b5ce72331261f8dd",
+      "en_sha256": "fe5a88ff825922920798d37c08a0c3773648ffcdfe3ac1731d3cbc526e9b2338"
+    },
+    "dataList[id=4].content": {
+      "pl": "Co… co jest?",
+      "kr_sha256": "4a5ed01ef549cd6e3cc2a53fe7cf043465481ce7dbdc8236d8a9fb4b18f31990",
+      "en_sha256": "ec5a041d97ff9cf7e4298a01248bc5a5839d76a92d0dcbd9518c785cafd6c6b7"
+    },
+    "dataList[id=5].content": {
+      "pl": "Co to za fuszerka…?",
+      "kr_sha256": "54ab093627e353147da4279adb75ca405cfcebf9f37e0950f4ec9246b45b0e34",
+      "en_sha256": "415c24ff07342332dc632467f3fdb10247bc5ff784bd2e9582bc71e285831e3d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wiecie co?",
+      "kr_sha256": "c8122d7d38b2afc4474b3e149c8e71b288bdc64e94f86c08a20f9c68863b9776",
+      "en_sha256": "a70dc07a93cf0c8bb89a08820ea102ddd21bb1b43a15c2b183ca2a4781dd4453"
+    },
+    "dataList[id=7].content": {
+      "pl": "Hm. Tym razem dźwięk jest wielce czysty.",
+      "kr_sha256": "2a1fac14c7b34e59457c4a53a252429dd1ba3b7670a5984d6a68f0bafa42a8af",
+      "en_sha256": "7f99f2da5de5e3e6be9c9e824d92a3cc595f52969f5ec0bed6671d03d8fee03c"
+    },
+    "dataList[id=8].content": {
+      "pl": "Dawno, dawno temu… choć to bardzo smutne i przykre, Krwiopijcy i ludzie nie żyli ze sobą tak dobrze jak dziś.",
+      "kr_sha256": "546f03fe551f6ed7320b9b8e7d943e3c6d71886592a745337d02b217c056265e",
+      "en_sha256": "b66b16c749ab2f388d16e8a02fbdde43844cf28cd6905e8b45de36ffae7bb6ea"
+    },
+    "dataList[id=9].content": {
+      "pl": "<…Jak dziś?>",
+      "kr_sha256": "d713b87fb1de01e63b7fb2e24318828094aa79560ad5e7cc531ed7f479fac250",
+      "en_sha256": "6626476ef325514dcb24ce556b4dcde9699ce4ca3290628f7f1c7418e5213ed2"
+    }
+  }
+}

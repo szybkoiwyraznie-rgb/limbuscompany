@@ -1,179 +1,179 @@
-# Limbus Company — Opowiadanie: Znajomy Alarm
+# Limbus Company — Opowiadanie: Znajomy alarm
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 1 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
-### Etap 1 · Znajomy Alarm
+### Etap 1 · Znajomy alarm
 
-#### Dante's Room
+#### Pokój Dantego
 
-**Dante:** ... Right, I think we can conclude our consultation session here.
-I've been holding regular consultations with the Sinners for a while now.
-My session with Heathcliff ended earlier than I'd expected.
-**Dante:** So... what are you writing in that notebook?
-**Heathcliff:** Oh, this?
-**Heathcliff:** I thought writing 'em down could come in handy later. In case I have to remember something.
-Heathcliff's been holding that notebook in his hands ever since this session started...
-It didn't seem like he was making a full record of our entire conversation; it was more like he was writing things down if they seemed worthy of remembering.
-**Dante:** Are you writing about... Catherine?
-**Heathcliff:** Won't deny that that's a part of it.
-His expression becomes inscrutably complex upon hearing her name; he breathes in a lungful of air and lets out a deep sigh.
-He smiles awkwardly before sliding his notebook across the desk in my direction.
-I take a quick glance at the pages. Its contents are as disorganized and chaotic as his handwriting...
-But...
-I also notice that several of those disorganized notes are records of his memories with Catherine, scribbled next to notes of significant moments in our journey. Records of memories he doesn't want to lose.
-**Heathcliff:** ... Well, it ain't nothing important.
-**Heathcliff:** Right, if we're done here, I'm off.
-Heathcliff takes the notebook and leaves the room. I catch a glimpse of his bitter expression as he steps through the doorway.
-... It isn't long before Rodya practically bursts through the door.
-**Rodion:** Hey, saw Heathcliff leaving the room just now and thought it was my turn. That was a pretty quick meeting, huh?
-**Dante:** Yeah, we didn't really talk about much.
-**Rodion:** I dunno what's gotten into him lately. He's been so... tame?
-**Dante:** Well, I'm not complaining... Why don't you take a seat, Rodya?
-Rodya hummed cheerfully as she sat down. She really didn't seem too different from her usual self.
-Our 'consultations' usually consisted of some minor chitchat and watching her munch on some snacks, but...
-**Dante:** Hey, so... I think there's something we have to talk about today.
-**Rodion:** Y-yeah? Ooh, you're so serious today. What's up~?
-**Dante:** Do you remember what you asked me when we were dealing with the Case of Timekilling Time, Rodya?
-**Rodion:** ... I dunno, what'd I say?
-A *lot*.
-Rodya carefully looks away, her fingers fiddling with the snacks prepared for these consultations. I'm starting to grow uncertain whether this is a good time to bring this up when she's still so obviously evasive about it.
-I really don't want the mood to get as frosty as it did during the investigation...
-... but this overly chipper, chatty attitude is just a bandage haphazardly pulled over a scar that still hurts, isn't it?
-I sit there, looking at Rodya and her fabricated smile. I have to ask.
-Yeah. This is exactly what these consultations are for. What better time to do this than now?
-**Dante:** I'm talking about the time you asked me about Sonya. About what would've happened if you—
-... The alarm had to choose this precise moment, when I finally gathered enough courage to bring this up... to go off.
+**Dante:** …Myślę, że na dziś wystarczy tej rozmowy.
+Regularne rozmowy z Grzesznikami.
+Rozmowa z Heathcliffem skończyła się wcześniej, niż myślałem.
+**Dante:** A co ty właściwie zapisujesz?
+**Heathcliff:** A, to.
+**Heathcliff:** Tak sobie… Pomyślałem, że jak coś zapiszę, to potem łatwiej będzie sobie przypomnieć.
+To zeszyt, którego Heathcliff nie wypuszczał z rąk od początku rozmowy.
+Nie wyglądało na to, żeby zapisywał wszystko, co mówię; raczej notował to, co trzeba zapamiętać.
+**Dante:** O… Catherine?
+**Heathcliff:** Też.
+Na dźwięk imienia Catherine Heathcliff z nieodgadnioną miną powoli bierze wdech i wypuszcza powietrze.
+Uśmiechnął się z zakłopotaniem i podsunął mi zeszyt po biurku.
+Kilka stron, które przeczytałem, było równie nieuporządkowanych jak jego charakter pisma.
+Tyle że…
+…w oczy rzucają się wspomnienia z Catherine, zapisane chyba po to, by ich nie zapomnieć… i ważniejsze wydarzenia z czasów, odkąd jest Grzesznikiem.
+**Heathcliff:** …E, nic takiego.
+**Heathcliff:** W każdym razie, jak skończyliśmy, to idę.
+Heathcliff z gorzkim uśmiechem zabrał zeszyt i wyszedł z pokoju…
+Niedługo potem drzwi z impetem otworzyła Rodion.
+**Rodion:** Zobaczyłam, że Heath wychodzi, i od razu weszłam… Szybko poszło, co?
+**Dante:** Krótko pogadaliśmy i tyle.
+**Rodion:** Nie wiem, co się stało, ale Heath ostatnio jakoś złagodniał.
+Rodion usiadła, nucąc coś pod nosem, i wyglądała w zasadzie tak jak zawsze.
+Zwykle rozmowy z Rodion polegały na pogaduszkach o drobiazgach i przyglądaniu się, jak pałaszuje przekąski, ale…
+**Dante:** Dzisiaj mam do ciebie kilka pytań. Może być?
+**Rodion:** C-co jest, czemu robisz taki poważny nastrój~
+**Dante:** Pamiętasz, co mi powiedziałaś przy sprawie “Czasu zabijania czasu”?
+**Rodion:** …A co ja takiego powiedziałam?
+Co powiedziała… Całkiem sporo.
+Rodion bawi się przekąskami leżącymi na biurku i ukradkiem odwraca wzrok, a ja nie jestem pewien, czy to dobry pomysł, żeby znów poruszać ten temat.
+Jeszcze zrobi się tak lodowato jak wtedy…
+Ale czy ta beztroska paplanina nie jest tylko prowizorycznym opatrunkiem na ranę?
+Patrząc na udawany uśmiech Rodion, podjąłem decyzję.
+Tak, przecież to rozmowa. Jeśli nie powiem tego teraz, to kiedy?
+**Dante:** W T Corp. zapytałaś mnie… co by było, gdybyś wtedy za Sonyą…
+…Ledwie zebrałem się na odwagę i zacząłem mówić, z korytarza dobiegł głuchy dźwięk alarmu.
 **Dante:** …!
-**Dante:** Wait, that was...!
-I reflexively get to my feet at the blaring alarm.
-A few seconds later, I hear someone tapping on the bus PA system.
-And not long after that, a brief *bzzt* plays from the speaker installed in my room.
-**Outis:** Aa-ah. Aa-ah. Testing. Announcing from the driver's seat: all units taking R&R on the bus must assemble in the hallway ASAP.
-**Outis:** I repeat. All units taking R&R on the bus—
-**Charon:** ... Driver's seat, Charon's seat.
-**Outis:** Augh, stop pulling me! I am in the process of relaying a very important announcement!
-**Charon:** Stop getting in the way between Charon and Mephi.
-**Vergilius:** Haaah...
-Vergilius' deep sigh was the last thing we heard from the bus' PA system before Charon and Outis' brief squabble came to an abrupt end.
-**Rodion:** My, a new Backdoors thingie? That's what the alarm usually means, right?
-**Dante:** Let's see... I'm gonna guess that this one's for a Refraction Railway...?
-**Rodion:** Bleh, not a fan of those Railways. They're so exhausting...
-Rodya grumbles for a moment before rising from her seat.
-Kinda seems like she's trying to smoothly maneuver away from answering my question...
-**Rodion:** Whatcha standing around for, Dante? C'mon, aren'tcha going to see what's going on?
-**Dante:** Um... Yeah, I'm coming.
-I leave my empty consultation notes behind and follow Rodya out to the hallway.
+**Dante:** Ten dźwięk…
+Na dźwięk alarmu odruchowo wstałem.
+Zaraz potem z głośnika w pokoju dobiega odgłos testowania mikrofonu.
+A chwilę później z głośnika dobiega krótki szum.
+**Outis:** Raz, dwa. Komunikat z fotela kierowcy. Cały stan osobowy odpoczywający w autobusie: zbiórka na korytarzu.
+**Outis:** Powtarzam. Cały stan osobowy odpoczywający w…
+**Charon:** …Fotel kierowcy to miejsce Charon.
+**Outis:** Agh, nie szarp mnie! Przekazuję właśnie komunikat najwyższej wagi!
+**Charon:** Nie wtrącaj się ciągle między Charon a Mefi.
+**Vergilius:** Haa…
+Kiedy Charon i Outis zaczęły się przepychać, głośnik ucichł, a ostatnim, co z niego dobiegło, było westchnienie Vergiliusa.
+**Rodion:** Ojej, ten alarm przed chwilą… Czyli za Tylnymi Drzwiami znów pojawiło się coś nowego?
+**Dante:** Jeśli trzymać się dotychczasowych reguł… to pewnie kolej refrakcyjna…
+**Rodion:** Bleee, jeśli tak, to nie bardzo mi się chce. Tam jest strasznie ciężko…
+Marudząc, Rodion jak gdyby nigdy nic wstała z miejsca.
+Miałem wrażenie, że zgrabnie wymyka się od mojego pytania, ale…
+**Rodion:** Czemu tak stoisz jak słup, Dante? Nie idziesz?
+**Dante:** A… idę.
+Odłożyłem niewypełnione notatki z rozmowy i wyszedłem za Rodion.
 
-#### Bus’s Backdoor
+#### Tylne drzwi autobusu
 
-Out to a very crowded hallway.
-The murmur rises and rises; the Sinners were each sharing their ideas as to what this alarm might be for.
-**Sinclair:** I-it's got to be the Refraction Railway this time, right?
-**Gregor:** Yep. Line 4, most likely... huh. This is gonna suck, isn't it?
-**Outis:** Atten-tion! The Executive Manager has arrived!
-**Outis:** Ahem. I have assembled your forces already in a timely manner.
-**Dante:** T-thanks.
-**Faust:** Welcome, Dante.
-**Faust:** Yes. The fourth line of the Refraction Railway, to be exact.
-**Rodion:** Hey, I think they're getting used to this.
-**Ryōshū:** ... W.T.H.A.W.G.I.
-**Don Quixote:** "Woe! 'Tis a Hearkening At—"
-**Gregor:** "When... The Hell..."
-**Yi Sang:** It appears that she is requesting information pertinent to our schedule regarding our entry to the Railway.
-**Sinclair:** To be exact, I think she's asking... "When the hell are we going in?"
-Ryōshū, who had been listening with a knitted brow as each Sinner hazarded their guesses, appeared to have finally found peace.
-Sinclair was right on the money.
-Hey, at least Gregor and Yi Sang got half of that right, too...
-The bus alarms weren't the only things growing increasingly familiar to us. The Sinners were really getting to know one another as well.
-**Dante:** Well, let's go check it out right now.
-**Don Quixote:** Then I shall open the gates!
+Ledwie otwieram drzwi, a tu korytarz pełen ludzi.
+Chyba wszyscy wymieniają się zdaniami, bo im bliżej podchodzę, tym głośniejszy gwar.
+**Sinclair:** Z-zgodnie z kolejnością teraz chyba kolej refrakcyjna, prawda?
+**Gregor:** Najpewniej następna w kolejce, linia 4… Ech. Znowu będzie się trzeba nieźle namęczyć.
+**Outis:** Wszyscy cisza. Przybył Kierownik!
+**Outis:** Ekhm, zawczasu zarządziłam zbiórkę personelu.
+**Dante:** D-dzięki.
+**Faust:** Jest pan, Dante.
+**Dante:** Przyszedłem, jak tylko usłyszałem komunikat. …Znowu kolej refrakcyjna?
+**Faust:** Tak. Ściśle mówiąc, Lustrzana Kolej Refrakcyjna.
+**Rodion:** Chyba już się do tego przyzwyczailiśmy.
+**Ryōshū:** …K. W. W.
+**Don Quixote:** Kronika… Wielkich Wypraw…?
+**Gregor:** Kiedy wreszcie…
+**Yi Sang:** Zda się, że pyta, kiedy wreszcie pójdziemy do środka.
+**Sinclair:** Ściśle mówiąc, chyba chce wiedzieć, kiedy wreszcie wchodzimy.
+Przez cały czas, gdy Grzesznicy zgadywali, Ryōshū marszczyła brwi, ale teraz jej twarz się wypogodziła.
+Czyli Sinclair trafił.
+Gregor i Yi Sang też chyba trafili do połowy…
+Grzesznicy przyzwyczajają się nie tylko do alarmów autobusu, ale do wielu rzeczy.
+**Dante:** Wchodźmy od razu.
+**Don Quixote:** Tedy otwieram wrota!
 
-#### Refraction Railway Platform
+#### Peron Lustrzanej Kolei Refrakcyjnej
 
-The door opens with a creak, and a bright blue light fills my vision.
-The blue ambiance almost seems to drop the temperature of the entire room.
-Another Railway Line, completely different from Line 3 and its orange hue.
-**Don Quixote:** Manager Esquire, behold! These curtains, these masks... I say, visions of par-tay lay before us, forsooth!
-**Dante:** Masks?
-I follow Don Quixote, who had run off on her own again, with my eyes. It was as she said; the walls were lined with various masks, each wearing different expressions.
-I wonder if this has something to do with the theme of enemies we're about to meet here...
-**Don Quixote:** Ooooh?! Hie thee hither, one and all! Here is a woman, her appearance a spitting image of Lady Outis!
-**Outis:** ... What?
-There was urgency in her voice. I quickly ran to where Don Quixote was with the other Sinners in tow.
-And there she was, an exact copy of Outis, standing before us.
-... I hope this isn't anything serious...
-**Gregor:** Woah... she wasn't kidding.
-**Sinclair:** I-I hope this isn't a lure left behind by an Abnormality or something like that...
-**Heathcliff:** Oi. How about we don't tempt fate, lad?
-**Hong Lu:** Hm. But she's quiet, unlike Outis. And shrouded in a weird shadow.
-**Hong Lu:** Woaah~ Look, here's one that looks just like me~!
-Hong Lu stood next to a humanoid shape that mimicked every move he made.
-When he raised his hands, the shape raised its hands. When he closed his eyes, the shape closed its eyes.
-Right, almost like a shadow with the darkness and its mimicry...
-**Dante:** Wait, that... that looks like one of Hong Lu's Identities.
-I notice two, three more humanoid shadows standing nearby.
-What on earth is going on?
-**Outis:** We'd be much better off if they were some byproduct of an Abnormality. However, if they are clones...
-**Outis:** We must move swiftly to exterminate them, Executive Manager.
-**Outis:** I request that you immediately order us to prepare for battle.
-**Dante:** Gimme a sec, I'll ask Faust first if—
-**Outis:** No! You must make a judgment call at this instant! If they are indeed clones, then the Head will—!
-This isn't the first time she's asked to make a decision like this, but...
-... she's never been this serious or adamant about it before.
-Yi Sang noticed the tension and quickly stepped in between the two of us.
-**Yi Sang:** Miss Faust... would you kindly share what you know of this phenomenon?
-**Faust:** Yes. This entity is not a clone.
-**Faust:** Therefore, even if a week were to pass, the Head will not mobilize.
-Faust nodded sagely as though she had just learned something new, before looking in my direction.
-Right, she probably wants me to explain what this is. I quickly blurted out the first thing that came to my mind.
-**Dante:** ... That one feels like a Peccatulum.
-... I wasn't completely sure, but that's the feeling I've so grown used to sensing whenever we encountered the Peccatula.
-**Outis:** A Peccatulum...
-**Ishmael:** It's blindly mimicking whatever Hong Lu is doing. I'm not sure if it has much, or anything, in the way of consciousness or ego. It doesn't look like a one-to-one copy of him, either.
-**Yi Sang:** Please becalm yourself, Miss Outis. It appears that aught has unnerved you.
-Outis bows, embarrassment apparent but her head cleared with relief.
-**Outis:** My deepest apologies, Executive Manager. I should not have acted in such an unsightly manner before you.
-Clearly, I still have a lot to learn about the Sinners. Every instance of these moments seem to unveil something new.
-I was trying to get a better read on Outis' expression when Heathcliff suddenly asked a question out loud.
-**Heathcliff:** Uh... I thought them 'Peccatula' are supposed to look like monsters, innit?
-**Faust:** Distortions and the Peccatula must not be judged on a reference based on 'common sense', such as their physical appearance.
-**Sinclair:** B-but do you think we can handle them?
-**Ishmael:** Oh, yeah. If they're going to swarm us like they did at the manor, or if they manage to somehow copy Vergilius... that's going to be a problem.
-**Yi Sang:** Recall the Railways of Refraction we have suffered ere this one's arrival. It should not present before us a foe we cannot defeat. Yet the process shall be as grueling as it always has been, I suspect.
-**Faust:** Faust is aware that this entity is a Peccatulum of Envy... Peccatulum Invidiae. Considering the strengths of the Peccatula we have faced thus far, it is unlikely that we will encounter enemies too far beyond our ability to defeat.
-**Meursault:** Mm. The lack of precise tiered labeling system means that it is difficult for one to make a subjective judgment.
-**Ishmael:** Speaking of which, what's the ETA on the new Risk Levels and Classifications for the Peccatula and Distortions?
-**Faust:** The LCD has informed us that they have made significant progress regarding that project. It is likely that further details will be shared once they become more concrete.
-**Hong Lu:** Ah, that's good to know~
-**Hong Lu:** Oops! Looks like the Peccatula are running away all of a sudden.
-As we stood there talking to one another, a Peccatulum that resembles Hong Lu suddenly shoved him to the side and began sprinting elsewhere.
-**Heathcliff:** What the hell, mate?! Don't just sit there and gawk at 'em when they're all leggin' it!
-Heathcliff also sprinted after the figure, but he soon came to a sudden stop before starting to slowly back away.
-**Heathcliff:** Oh, blimey...
-A subway train slides into the platform with a loud horn.
-Past the windows I see... a subway car filled to the brim with purple shadows.
-... Shadows in the shape of the Sinners.
-**Gregor:** Huh... That's... that's a lot of 'em.
-**Sinclair:** Ugh... I think I recognized like three shadows that look just like me...
-That ridiculous sight was enough to stop us all dead in our tracks, allowing the Peccatulum to board the subway car...
-And the door shut behind him.
-**Yi Sang:** I sense... aught in the way of disquietude from this Refraction Railway.
-**Gregor:** Fellas, there's another one coming this way!
-As soon as the subway train carrying the Peccatula leave the station, a new one begins to roll in.
-To my relief, this one doesn't look like it's packed to the brim with shadow people.
-**Dante:** But... what is that?
-**Dante:** There are curtains, and... masks? I don't remember seeing anything like that on the last Railways we challenged.
-**Ryōshū:** How uninspired.
-**Rodion:** Hey, I didn't notice it earlier 'cuz of all that mess with clones and everything, but... doesn't that train look much more elaborate than what we've seen before?
-**Hong Lu:** Right~ It's adorned with all kinds of decorations.
-Just as the Sinners were gawking at the ostentatiousness that was this train, something burst forth from the train car door.
-**Sinclair:** Aah-woagh! H-huh, did that thing just roll out a carpet for us...?
-**Dante:** It's like something's inviting us in there...
-**Yi Sang:** I ill like such manner of invitation...
-I agreed with Yi Sang. This isn't an invitation I'm happy to jump at, but...
-... I'm sure we'll face even worse things in our journey. I'll take every chance we get to strengthen the Sinners.
-**Dante:** ... Let's go.
-I took my first steps onto the carpet...
-... and boarded the subway train.
+Wraz z odgłosem otwieranych drzwi niebieskie światło wypełnia całe pole widzenia.
+Wnętrze jest tak przesycone błękitem, że aż robi się zimno.
+To zupełnie inne miejsce niż linia 3, cała w pomarańczowym blasku.
+**Don Quixote:** Mości Kierowniku! Spójrz no! Kurtyny, a nawet maski… Toż to atmosfera prawdziwej im-pre-zy!
+**Dante:** Maski?
+Podążyłem wzrokiem za Don Quixote, która pobiegła przodem, i zobaczyłem na ścianach maski o rozmaitych wyrazach twarzy.
+Czy to ma coś wspólnego z wrogiem, którego tu spotkamy…
+**Don Quixote:** Ooo?! Chodźcież tu wszyscy! Jest tu ktoś kropka w kropkę jak mościa pani Outis!
+**Outis:** …Co?
+W jej głosie było coś naglącego, więc razem z resztą Grzeszników pobiegłem tam, gdzie stała Don Quixote.
+Naprawdę stał tam ktoś, kto wyglądał zupełnie jak Outis.
+…Oby to nie było nic poważnego.
+**Gregor:** Matko jedyna… Naprawdę?
+**Sinclair:** T-to chyba nie jest jakaś przynęta Anomalii?
+**Heathcliff:** Ej, smarkaczu. Nie wywołuj wilka z lasu.
+**Hong Lu:** Ale w przeciwieństwie do Outis nic nie mówi i jest o wiele ciemniejsza, prawda?
+**Hong Lu:** Ojej~ A tu jest ktoś, kto wygląda zupełnie jak ja~
+Obok Hong Lu stała postać, która poruszała się dokładnie tak jak on.
+Gdy Hong Lu podnosił rękę, ona też podnosiła rękę; gdy zamykał oczy, ona też zamykała oczy…
+Przez swój kolor i to zachowanie wyglądała jak cień.
+**Dante:** To… wygląda jak Hong Lu w innej Tożsamości…
+Niedaleko widać jeszcze dwie, trzy postacie-cienie.
+Co tu się, u licha, dzieje?
+**Outis:** Jeśli to Anomalie, to jeszcze pół biedy, ale jeśli z jakiegoś powodu to sklonowani ludzie…
+**Outis:** Kierowniku, trzeba ich jak najszybciej zlikwidować.
+**Outis:** Proszę natychmiast wydać rozkaz do walki.
+**Dante:** Chwileczkę, najpierw zapytam Faust…
+**Outis:** Musi pan zdecydować szybko! Jeśli to naprawdę klony, Głowa…
+Słyszałem już wiele razy, jak Outis prosi mnie o decyzję, ale…
+…pierwszy raz zrobiła to z tak poważną miną i tak stanowczym głosem.
+Yi Sang, jakby to zauważył, stanął między mną a Outis.
+**Yi Sang:** Panno Faust… czy mogę prosić o wyjaśnienie?
+**Faust:** Tak. Ten osobnik nie jest klonem człowieka.
+**Faust:** Zatem nawet gdyby tak minął tydzień, Głowa nie podejmie działań.
+Mówiąc to, Faust pokiwała głową, jakby dowiedziała się czegoś nowego, i spojrzała na mnie.
+Jej mina zdawała się domagać ode mnie wyjaśnień, więc szybko zwróciłem się do Outis.
+**Dante:** …To chyba Peccatulum…
+…Oczywiście nie mam pewności, ale to wrażenie podobne do tego, które zawsze czułem w pobliżu Peccatula.
+**Outis:** Peccatulum…
+**Ishmael:** Skoro na ślepo naśladuje Hong Lu, to i świadomość ma chyba nikłą. Wygląda też trochę inaczej.
+**Yi Sang:** Proszę się na chwilę uspokoić, panno Outis. Zda się, że poniosło panią wzburzenie.
+Ochłonąwszy, Outis z mieszaniną ulgi i wstydu skłoniła się nisko.
+**Outis:** Przepraszam. Że też dopuściłam się takiej kompromitacji przy Kierowniku…
+Ile razy dowiaduję się czegoś o Grzesznikach, tyle razy widzę ich kolejne, nieznane oblicze.
+Próbowałem uważnie przyjrzeć się minie Outis, kiedy Heathcliff rzucił pytanie.
+**Heathcliff:** Eee… Ale te całe Peccatula to nie wyglądały bardziej, no… jak potwory?
+**Faust:** Ani Zniekształceń, ani Peccatula… nie należy oceniać według dotychczasowych przyzwyczajeń, choćby po wyglądzie.
+**Sinclair:** A-ale to chyba takie Peccatula, z którymi damy sobie radę…?
+**Ishmael:** A, faktycznie. Gdyby zaczęły nadciągać hurmem jak w rezydencji albo skopiowały pana Vergiliusa, byłby kłopot.
+**Yi Sang:** Sądząc po dotychczasowych kolejach refrakcyjnych, nie przyjdzie nam stanąć przed wrogiem, którego nie zdołamy pokonać. Tyle że droga ku temu będzie, jak zwykle, mozolna.
+**Faust:** Faust wie, że to Peccatula Zazdrości. Sądząc po dotychczasowych Peccatula, różnica sił nie będzie aż tak duża, by walka w ogóle nie wchodziła w grę.
+**Meursault:** Hm. Skoro Peccatula nie są oznaczane dokładnymi klasami, mniej jest informacji, na podstawie których można ocenić je samemu.
+**Ishmael:** Skoro o tym mowa, jak postępuje zmiana klas zagrożenia Peccatula i Zniekształceń?
+**Faust:** Dział LCD jeszcze tego nie ukończył, ale przekazano nam, że prace są dość zaawansowane. Dokładny termin poznamy, kiedy zostanie ustalony.
+**Hong Lu:** Jak dobrze~
+**Hong Lu:** Ojej! A te Peccatula nagle uciekają!
+W trakcie rozmowy Peccatulum podobne do Hong Lu nagle go odepchnęło i zaczęło gdzieś biec.
+**Heathcliff:** Ej, szlag! Co tak stoicie i się gapicie?!
+Heathcliff rzucił się w pościg, ale zaraz coś zobaczył, wzdrygnął się i cofnął.
+**Heathcliff:** Co za cholerne…
+Z głośnym ‘tuuut’ na peron wtacza się pociąg.
+Za jego oknami widać ciasno stłoczone fioletowe cienie.
+…Wszystkie wyglądają jak Grzesznicy.
+**Gregor:** Ho, ho… ilu ich tam, do licha, jest?
+**Sinclair:** Uch… Chyba widziałem trzech, którzy wyglądali dokładnie jak ja…
+Kiedy ja i Grzesznicy staliśmy jak wryci na ten szokujący widok, uciekające Peccatulum wsiadło do pociągu…
+…i drzwi się zamknęły.
+**Yi Sang:** Ta kolej refrakcyjna… zda się nadzwyczaj niepokojąca.
+**Gregor:** Ej…! Stamtąd jedzie następny!
+Ledwie pociąg z Peccatula odjechał ze stacji, zaczął wjeżdżać nowy.
+Na szczęście, inaczej niż poprzednio, nie widać w nim tłumu postaci-cieni.
+**Dante:** Ale… co to jest?
+**Dante:** Jakieś… kurtyny i to… to maski? W tych pociągach wcześniej czegoś takiego nie było…
+**Ryōshū:** Banalna sztuka.
+**Rodion:** Wcześniej byłam zbyt skołowana, żeby się przyjrzeć, ale ten pociąg jest całkiem… bogato przystrojony, nie?
+**Hong Lu:** Prawda~ Aż się ugina od ozdób.
+Kiedy niektórzy Grzesznicy podziwiali nowy pociąg, z drzwi zatrzymanego składu coś wyskoczyło.
+**Sinclair:** A… aaa! C-co? To dywan…?
+**Dante:** Jakby nas zapraszał do środka.
+**Yi Sang:** Niezbyt miłe to zaproszenie.
+Jak powiedział Yi Sang, zaproszenie niezbyt miłe, ale…
+…myśląc o czekającej nas podróży, nie mogę przepuścić okazji, by Grzesznicy stali się silniejsi.
+**Dante:** …Idziemy.
+Postawiłem pierwszy krok na rozwiniętym dywanie i…
+…razem z Grzesznikami wsiadłem do pociągu.

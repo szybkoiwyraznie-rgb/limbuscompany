@@ -1,0 +1,114 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wszyscy! Oczy szeroko otwarte, skupić się na szukaniu łodzi.",
+      "kr_sha256": "d68a2d05353b9e10610c00b313717582e31e4232e76b452a5f5b45bf9522cfe7",
+      "en_sha256": "c68c4d29b92344aeb0d94cb91d3cb6357960f4fc314f81b4fe4d8f8633940674"
+    },
+    "dataList[id=10].content": {
+      "pl": "Wyzionęła wreszcie ducha…",
+      "kr_sha256": "525e5a3d2c4bb8f4222d69a36afa1f30749349f7b5d56599e0a899133f1d332a",
+      "en_sha256": "6df4fc7db9c93a806cfa15061d01d6f2af22c96d16af62d90ae262c7ffafa3b8"
+    },
+    "dataList[id=11].content": {
+      "pl": "Gdyby panna Mika i pan Rain ujrzeli ten widok, wielce by się zasmucili.",
+      "kr_sha256": "fcabdf14df00d389ede8b28c701f3d2908c12091104af27cf55b02fc52ec190a",
+      "en_sha256": "3d6a77d02e5ecf09b4f8ca65b89c21716a54ecccaffee96af55149f3050b742a"
+    },
+    "dataList[id=12].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Najbardziej zasmuceni to jesteśmy chyba my…>",
+      "kr_sha256": "e3bc625cc0ef49bf4832ea3b148d00aefa0deeb60ac5b8b642e8d04bd76dba15",
+      "en_sha256": "4ec38ae4021766e6d526940c22066dc7be09ddb0df41a41737b78be857c8fdb2"
+    },
+    "dataList[id=14].content": {
+      "pl": "Co my teraz…",
+      "kr_sha256": "cb75f33a29546825b1ac33479c6ab297b15a9263a8a486093be162c05d7a2948",
+      "en_sha256": "f8927f6426b6c187cdf2394057d2b987794e4c7c2826bb17731199b149e4656e"
+    },
+    "dataList[id=15].content": {
+      "pl": "Kierowniku, nadal pan wyczuwa, gdzie jest Złota Gałąź?",
+      "kr_sha256": "2b7c0d1e66bc151772f5136adc8748877d2cd7558347907e801cecd1a99144a7",
+      "en_sha256": "af41f63244e9f4ff0df02dd147030c27e05ac8965f061a02a314fc31c387699b"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Tak, tu jest inaczej niż w tamtej filii. Na pewno jest gdzieś ‘w środku’. Ale daleko. Dokładnego kierunku nie…>",
+      "kr_sha256": "f6f249b79794c990bed769bcb3bfa2f39957578f657ba35e15cb0cd59f8c88bc",
+      "en_sha256": "8dc1bb7e62364e03a025741b5c1dbee5afa2c854c41d5c9808fecca7132cdb9b"
+    },
+    "dataList[id=17].content": {
+      "pl": "…A jest pan gotów nakręcać zegar?",
+      "kr_sha256": "35ab5e74725cb4ad67181bbc93c173d2734bb4a7e186534aaacaa25f618b0137",
+      "en_sha256": "bade5ebb101787ccbf024afab7cd9836183e8a315dbb2d5c80f49525bd75ae13"
+    },
+    "dataList[id=18].content": {
+      "pl": "<A czemu nagle zegar…>",
+      "kr_sha256": "736bedbc632b11f73c7a32853fdef5b7e930004f2b818059afaeb0b3d49803d0",
+      "en_sha256": "6519683534281eab40bf149c0c930658d0863d0a80ac8280192a927ac3a61d62"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Ach…>",
+      "kr_sha256": "bb0dc21d7702fae55a86953f60b19b6403c1489ac9ccaf52173efe52b832706e",
+      "en_sha256": "df738ecd53d91efede8c86c1c21784f610aefced9b30f10e7c01adbcdf3eed3e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nie, nie trzeba szeroko otwierać oczu.",
+      "kr_sha256": "40d134f713492905f35a7f6486870b80b4fba0dc45a870407d474f68fd7b6b71",
+      "en_sha256": "edf2ff0178e56fa6422b047741242de6005fed25b4d11c506ca608507e2834cc"
+    },
+    "dataList[id=20].content": {
+      "pl": "Istoty, których ciała i umysły pod wpływem tego wieloryba zbielały i zmętniały.",
+      "kr_sha256": "a01a261c1d74198a6b7bc3e7d2f8c9a75b9603943b41fa11c1ae8d9eabad7402",
+      "en_sha256": "311e4e28d267e0f981eb9b19ba07615dcf42cd7d68a675291df84130d5e18ce9"
+    },
+    "dataList[id=21].content": {
+      "pl": "No tak, to oczywiste, że to miejsce… musi się roić od syren.",
+      "kr_sha256": "cad7ca6b860f207f3de9066d8507d81fcf39cea224fe31414655713eb4ac0511",
+      "en_sha256": "d539722c477fe454336c0b2a0600b91854af0e504b7aa05c8537b98de69dcb8d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Po prawej, mniej więcej czterysta metrów stąd. Tam jest łódź, którą przypłynęliśmy…",
+      "kr_sha256": "f190e59ec8bf6c1ce8378c7300f46965b9af88ae4187747daae9665ff3110f2d",
+      "en_sha256": "00cf7e3bd7e856458815fe5f6c7d66a5e49c22dce82803953b06e36fe48420bb"
+    },
+    "dataList[id=3].content": {
+      "pl": "Niezła spostrzegawczość. Ruszamy natychmiast.",
+      "kr_sha256": "6e39e5ac5405b02cb48e1b14fc67ea689d6c1632870951d99e24bf94d9279edf",
+      "en_sha256": "0a874b9ecf2c686207b636f9d48e193504fd1922ba86dc1935f364fc66bef1c6"
+    },
+    "dataList[id=4].content": {
+      "pl": "Trzeba wysłuchać do końca. Łódź jest zniszczona w ponad 75% i leży rozrzucona na dnie.",
+      "kr_sha256": "e79b2cd704ab3ba47d79ad06155495ddeba1d674fc79968af84837456f6fecb9",
+      "en_sha256": "372dae31aa29d282a2003abf0800a1cbff666d024f181f1a97d208f8ba58e560"
+    },
+    "dataList[id=5].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=6].content": {
+      "pl": "O, czyli to jest kawałek naszej łodzi.",
+      "kr_sha256": "07b6ce51a3998e3f75e007ef9ca8948459e2b4f84f7df6d344d0e1f191155ece",
+      "en_sha256": "61e0edc742ad4458315d6d49ecee1b0dc8cfdc12ba25c1ff8b545538fcb68a6b"
+    },
+    "dataList[id=7].content": {
+      "pl": "…A przecież budowano ją z myślą o wielokrotnym użyciu.",
+      "kr_sha256": "e5b1666bbbb196b09ef936486ef3674e2311f76cd454ee4a5d6a77cb558bede7",
+      "en_sha256": "0bb0f325fe96f8534696392f9783e81900ed08c41fc99b2ae93c71513f050725"
+    },
+    "dataList[id=8].content": {
+      "pl": "Tam, gdzie wskazał Hong Lu, poniewierało się żałośnie roztrzaskane na kawałki śmigło…",
+      "kr_sha256": "c8bff05b263e28d0b61994095fee434531ecd217a50a7723a85c30a3b4667bc5",
+      "en_sha256": "88502be09ba75531a823874e773238021b706b200d35c9c9140b3aa339c87ddc"
+    },
+    "dataList[id=9].content": {
+      "pl": "…a ściślej mówiąc, część, która kiedyś była zapewne silnikiem łodzi, zamiera z rzężeniem.",
+      "kr_sha256": "460d0420fcae2e02591c4fac53213fbcfeb770e74f4911a15f22c56915e82126",
+      "en_sha256": "af583482eb04b88990b4b44980f093aa1cdc9553ae4d3a8d13f6141d780ab3a9"
+    }
+  }
+}

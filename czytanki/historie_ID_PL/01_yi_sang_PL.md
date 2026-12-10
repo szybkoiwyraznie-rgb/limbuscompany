@@ -49,53 +49,53 @@ Jak gdyby nigdy nic, Yi Sang przytknął usta do czarki.
 Mina po drugiej stronie stołu mówiła bardzo wiele, ale tłumaczenie jej byłoby chyba nie na miejscu.
 Prawda?
 
-## Rozkwitłe E.G.O::Kamelia: historia Yi Sanga — Rozkwitłe E.G.O:: Kamelia
+## Rozkwitłe E.G.O:: Kamelia: historia Yi Sanga
 
 **Yi Sang** (*Sojusz Wyzwolenia Techniki*): A zatem… to ta osoba?
 Głos Yi Sanga był dość suchy.
 Z obojętną miną i takim samym głosem patrzył z góry na kogoś, kogo przed niego przywleczono.
-**Pracowity członek oddziału** (*Sojusz Wyzwolenia Techniki*): Tak. Nie wiem, czy chodziło o kradzież Enkefaliny… Ta osoba zeszła w pojedynkę aż do podziemi filii.
+**Pilny członek oddziału** (*Sojusz Wyzwolenia Techniki*): Tak. Nie wiem, czy chodziło o kradzież Enkefaliny… Ta osoba zeszła w pojedynkę aż do podziemi filii.
 **Yi Sang:** …Rozumiem. Możesz odejść.
 Może to był jego podwładny. Ten, kto przywlókł skrępowaną osobę, skłonił mu się i zniknął gdzieś bez słowa.
 **Yi Sang:** A teraz… mów. Cóż cię tam sprowadziło?
 Wachlarz złożył się z szelestem, a przywleczona osoba zaczęła mówić tonem protestu.
-**Schwytany złodziej** (*???*): T-ty jesteś szefem tych ludzi?
+**Przywleczony złodziej** (*???*): T-ty jesteś szefem tych ludzi?
 **Yi Sang:** …Na razie zajmuję takie stanowisko, owszem.
-**Schwytany złodziej:** No weź… Nie wynajęliście sobie przecież tej filii na wyłączność. Ja też schodzę tam z narażeniem życia, żeby coś zarobić. Ubędzie wam, jak się podzielicie?
+**Przywleczony złodziej:** No weź… Nie wynajęliście sobie przecież tej filii na wyłączność. Ja też schodzę tam z narażeniem życia, żeby coś zarobić. Ubędzie wam, jak się podzielicie?
 Mina Yi Sanga robi się jeszcze bardziej obojętna. Jakby się zastanawiał, o czym ta osoba w ogóle mówi.
 **Yi Sang:** Zda się, że zaszło tu jakieś nieporozumienie…
-**Schwytany złodziej:** Jakie znowu nieporozumienie! Laboratorium sobie urządziliście, aż się błyszczy… Co, w tej filii nie zostało już Enkefaliny, którą dałoby się upchnąć po kieszeniach?
+**Przywleczony złodziej:** Jakie znowu nieporozumienie! Laboratorium sobie urządziliście, aż się błyszczy… Co, w tej filii nie zostało już Enkefaliny, którą dałoby się upchnąć po kieszeniach?
 **Yi Sang:** To nie jest urządzenie do pozyskiwania Enkefaliny…
-**Schwytany złodziej:** To co niby?!
+**Przywleczony złodziej:** To co niby?!
 Szast!
 Yi Sang, jakby nie chciał już tego słuchać, rozpostarł wachlarz jednym zamachem.
 Osoba, która przed nim zrzędziła, chyba też była przytłoczona tym dźwiękiem i ostrą wonią, bo na moment połknęła słowa.
-**Schwytany złodziej:** C-co jest? Teraz, jak patrzę, to ty jakiś dziwny jesteś. Z głowy wyrastają ci kwiaty…
+**Przywleczony złodziej:** C-co jest? Teraz, jak patrzę, to ty jakiś dziwny jesteś. Z głowy wyrastają ci kwiaty…
 **Yi Sang:** To… rozkwitło.
 **Yi Sang:** Tęsknota mego serca za pewnym dawnym czasem, który pragnąłbym przywołać… przybrała kształt.
 Yi Sang podnosi się i powoli podchodzi do osłupiałej twarzy.
-**Schwytany złodziej:** Iii! N-nie podchodź!
+**Przywleczony złodziej:** Iii! N-nie podchodź!
 **Yi Sang:** Nie ma się czego lękać. Wszak, jak twierdzisz, i tak stawiasz życie na szali.
 Nie zdradza najmniejszej chęci ataku. Raczej zdawał się patrzeć na coś bardzo, bardzo dalekiego.
 **Yi Sang:** Czy… zdarzyło ci się ostatnio ujrzeć prawdziwy kwiat?
-**Schwytany złodziej:** …Na żywo to chyba… nigdy. Za to sztucznych aż do obrzydzenia.
+**Przywleczony złodziej:** …Na żywo to chyba… nigdy. Za to sztucznych aż do obrzydzenia.
 **Yi Sang:** Tak… W końcu technika odebrała nam nawet to, co niegdyś nas cieszyło i budziło uśmiech.
 **Yi Sang:** Pewnego dnia… zgubiliśmy to. Goniąc za wygodą i poręcznością, zgubiliśmy coś ważniejszego niż technika.
 **Yi Sang:** Gdyby nie ta cała technika, czyż trzeba by ci teraz żyć z kradzieży Enkefaliny?
 Na te słowa przywleczona osoba zmieszała się i zaczęła wodzić oczami, ale…
-**Schwytany złodziej:** No, ale jednak…
-**Schwytany złodziej:** Gdyby jej nie było, to w ogóle by mnie już nie było wśród żywych… chyba?
-**Schwytany złodziej:** Słono kosztowała, ale raz uratowała mi życie jakaś ampułka czy coś tam od K Corp.…
+**Przywleczony złodziej:** No, ale jednak…
+**Przywleczony złodziej:** Gdyby jej nie było, to w ogóle by mnie już nie było wśród żywych… chyba?
+**Przywleczony złodziej:** Słono kosztowała, ale raz uratowała mi życie jakaś ampułka czy coś tam od K Corp.…
 **Yi Sang:** …
 Yi Sang na chwilę zamilkł, jakby coś sobie przypominał…
 **Yi Sang:** Tak… i w tym jest racja.
 …odpowiedział, parskając cicho śmiechem.
-**Schwytany złodziej:** Co?
+**Przywleczony złodziej:** Co?
 **Yi Sang:** Jakoś tak wyszło, że ogłosiłem się jednym z ich przywódców… lecz mój cel różni się nieco od tego, co oni wszyscy wykrzykują.
 **Yi Sang:** Kiedy po raz pierwszy zrobiono sztuczny kwiat, kiedy po raz pierwszy wymyślono fajerwerki…
 **Yi Sang:** Czysta radość i zachwyt, gdy coś, czego dotąd nie było, nagle zjawia się na świecie.
 **Yi Sang:** Czyż i tobie nie marzy się zakosztować tego uczucia?
-**Schwytany złodziej:** …Ty chyba nie jesteś przy zdrowych zmysłach, co?
+**Przywleczony złodziej:** …Ty chyba nie jesteś przy zdrowych zmysłach, co?
 **Yi Sang:** I w tym możesz mieć rację. Wszelako…
 **Yi Sang:** Mnie ta droga wydaje się wielce piękna. A mój duch, gdy o niej myślałem, zda się, rozkwitał pełniej niż kiedykolwiek.
 Duch Yi Sanga był mocny i jasny.
@@ -205,151 +205,151 @@ Kapitana Pequoda, Ishmael.
 
 ## Południowa Sekcja 4 Stowarzyszenia Dieci: historia Yi Sanga
 
-It is paramount in the mastery of the fist that I remain fully aware of the structure of the human anatomy.
-Sparring, basic cardiovascular fitness training, striking at punching bags... The ways of improving one's body are truly numerous. However...
-... one must spend a significant amount of time before a desk, pen in hand, to truly grasp what constitutes the mastery of the fist.
-Have you ever experienced fatigue so extreme that each step feels as though you are wading through a quaggy mire? Yet, in that exhaustion, my mind is cleared like the reflective surface of a freshly minted coin.
-I grow rather joyous on such occasions. To gaze upon the blueprint of a human body in solitude is to train my brain as one does body, to fortify the threads of my mind as one does the threads of musculature.
-I imagine the human anatomy in equivalence to an architecture.
-In the Association library's knowledge repository, those countless bundles of paper, I have found most interesting the subject of architecture.
-Considering that the young child lifted from a terrible fate by the Association found the sections under 'Architecture' and 'Human Anatomy' most interesting as he perused from 'A' row to 'H' row of the Library...
-... it would be no hyperbole to say that these two subjects have much in common.
-Shear wall structure. Trusses design. Flat-slab construction.
-I soon came to understand that, as I took notes on these words too electrifying to even vocalize, each and every one of these techniques was an outcome of an extended meditation on the pursuit of utmost stability.
-However, after a long contemplation of such designs, I have also come to understand that even the most robust of architectures have load-bearing walls that will crumble the entire construction should they be properly damaged.
-I find the study of such vulnerabilities quite intriguing.
-If one were to ask me whyever, then I may answer that such study permits one to demolish and reconstruct defective construction with a newly invented structure closer to perfection, to tear down the architecture with ease once its flaws have been identified and eliminated.
-Such ideation came to me in the wake of my adulthood, as I began undertaking tasks for the Association. It was around that time when I reached the 'H' section of the library.
-I began to muse that perhaps flawed structures are ambling about in the name of 'human anatomy'.
-I had a sudden thought that I wished to correct these flaws. Not only by the Association's orders, but compelled by my nature as a researcher.
-Indeed, the human anatomy, though it may initially appear rather consistent across every individual, transfigurates into different 'structures' as the body grows.
-Certain structures grow to be increasingly unstable in their physical blueprints, yet are reinforced by the cement and steel frame of a powerful mind that allows them to stand steadfast...
-... whereas certain other structures have firm physical balance yet have built themselves an incredibly flawed internal design.
-The more flawed a structure is, the more obvious their vulnerabilities become.
-With my research, I may demolish them with a mighty and precise strike so that they may be rebuilt to a proper shape.
-Thus completed is the mastery of the fist.
-The mastery of an art that, instead of the polymorphous fickleness of the Keys that unnecessarily destroys the outer layer, strikes at the core of the structure.
-Indubitably, that is why I, a structure myself, have selected these fists as my passion.
+W walce na pięści, rzekłbym, sednem jest drobiazgowa znajomość budowy ludzkiego ciała.
+Sparingi, ćwiczenia kondycyjne, uderzanie w worek… Sposobów hartowania ciała jest bez liku, zda się.
+Lecz dopiero gdy potem zasiądzie się przy stole i poskrobie piórem, można prawdziwie pojąć, czym jest walka na pięści.
+Czy zdarzyło się komu, że gdy ciało słabło ze zmęczenia aż do bezwładu, umysł stawał się jasny niczym błyszcząca moneta?
+W takich chwilach bywam dość rad. Gdy w skupieniu wpatruję się w plany ludzkiego ciała, zda mi się, że i w mym mózgu rosną mięśnie, coraz mocniej splatając jego włókna.
+Wedle mnie ciało jest jak budowla.
+Pośród niezliczonych plików papieru, w które obfituje biblioteka Stowarzyszenia, najbardziej rozbudziła mą ciekawość architektura.
+Jeśli przypomnieć, że gdy jako ocalony przez Stowarzyszenie malec szedłem przez bibliotekę od działu “A” aż do “C”, najsilniej poruszyły mnie dwa hasła: architektura i ciało…
+nie trzeba chyba dłużej tłumaczyć, jak bliskimi biegną torami.
+Konstrukcja ścianowa, konstrukcja kratownicowa, konstrukcja płytowo-słupowa.
+Spisując w notesie owe metody, od których brzmienia samego przechodzi dreszcz, zrozumiałem, że każda z nich była owocem namysłu nad tym, jak niewzruszenie zdoła stać.
+A wpatrując się w te projekty, pojąłem również, że i najtęższa konstrukcja pięknie się wali i kruszy, jeśli trafić w sedno jej słabości.
+Badanie owych słabości sprawiało mi niemałą przyjemność.
+Przyczyną było to, rzekłbym, iż gdyby kiedyś wynaleziono konstrukcję słuszniejszą, łatwo można by zburzyć tę błędną i wznieść na jej miejscu nową.
+Myśl ta przyszła mi do głowy, gdy z wiekiem zacząłem podejmować się kolejnych zadań Stowarzyszenia i dobiegałem do działu “C” w bibliotece.
+Czy aby błędne konstrukcje nie przechadzają się ulicami pod mianem ciał?
+Zapragnąłem owe błędy prostować. Nie tylko z rozkazu Stowarzyszenia; słuszniej będzie rzec, że przemówiła przez to moja natura badacza.
+Ciała, choć na pierwszy rzut oka zdają się mieć tę samą budowę, wraz ze wzrostem przeistaczają się w odmienne konstrukcje.
+Jedne miały konstrukcję fizyczną coraz chwiejniejszą, lecz wzmacniały ją cementem i stalowym szkieletem silnego ducha…
+Inne, choć fizycznie stabilne, wznosiły wnętrze krzywe i niesłuszne.
+A im taka konstrukcja wadliwsza, tym wyraźniej widać jej słabe punkty.
+Owocem mych dawnych badań było odkrycie, że jednym potężnym, celnym ciosem można taką konstrukcję zburzyć i postawić prosto.
+Stąd właśnie frakcja Walki. Frakcja pięści.
+Nie kształt Klucza, który przeistacza się na wszelkie sposoby i bez potrzeby rozbija fasadę, lecz pięść, co burzy, uderzając w sam rdzeń konstrukcji.
+Oto dlaczego konstrukcja, którą jestem ja, wybrała romantyzm zwany walką na pięści.
 
-## Student Pointylizmu Serdecznego Palca: historia Yi Sanga
+## Student pointylizmu Serdecznego Palca: historia Yi Sanga
 
-The nature of art is what shatters like diffuse reflection of radiance upon the irregular surfaces of fragmented mirror shards.
-It is labyrinthine, unpredictable, completely devoid of any plainly coherent pattern... and unfathomably beautiful.
-Because anything can be painted, and any sense of imagination brought forth to reality...
-... even things beyond our ken may be conceived and be used as inspiration through the lens of art created by others.
-Thus, choosing the Ring and the path of art was a decision most wise.
-Perhaps my life itself has been a living artistry from its incipience.
-My interests were as diverse as the seven colors of the light spectrum, fanning and radiating in all directions like shattering rays of diffuse reflection upon an irregular surface.
-Yet, the life of fixation with a single subject, technology... Sitting in conferences after conferences of mediocre, predictable 'discoveries'... That was never the kind of life I deserved.
-Thus it was by great fortune that the Pointillists approached me and thought to offer a place among their ranks.
-A universe of infinity held within a singular dot. Thus a collection of dots a collection of infinities does it become, a concentration of dots a concentration of universes; then birthed anew is yet another ineffably vast universe...
-The Pointillists create art I could behold and ponder for all eternity. My attraction to it must have been written afore it came to be.
-The graceful title of 'Student of the Ring' gave me fabricated wings of freedom and unbound my potential.
-What laughably witless days I have endured! My wings were there all along, only waiting to be painted into existence by my hands. My infantine, childish self could never have reached this understanding with his juvenile fascination with tinkering frivolous machine parts together.
-Ah... how regrettable they are, the days I have wasted in utter inanity.
-The days I have wasted away in a heedless haze, believing every mired hour I had spent there to be my fate.
-Thus wielded in my palms is my great brush; a tool with which I shall mold and transform my past.
-The pointless past is burned as sacrifice for art; what was once perceived to be of no worth is molded into beauty in an instant.
-I am but a Student of the Ring; yet, should I trace the steps of the Maestros who have created countless masterpieces... my very own skills shall grow to its apex ere long.
-Ah, my heart is now lightened. I should be able to participate in this 'assignment evaluation' with a mind unburdened.
-... It takes little time before I find myself at the evaluation site.
-A group of people stand uneasily among various revolting 'artwork' that inspire nothing but utter confusion.
-They plead and plead, knocking fervently at my heart so that their voices may be heard. Yet, to my ears, they are merely inaudible murmurs, nothing more than bothersome noise.
-The noise is likely an amalgamation of desperate attempts at receiving a passing grade...
-But they each receive a failing grade nonetheless.
-It is all pointless.
-Yet...
-Indeed, the lack of meaning signifies not the lack of answers.
-I gather the terrified civilians. Inform them that I shall now bequeath upon them a holistic critique of their works.
-Indeed. A critique of this 'collaborative' effort.
-Of course, each of their work is a result of individual effort. Yet, should their work be assisted by my artistic eye, unripe as it is, then...
-... it shall make for quite the excellent collaborative piece of art.
-Some of their faces contort with a clear look of bewilderment. Ah, a moment of utter ideality. A universally shared look of shock would have been so... plain.
-And with such joy, such delight...
-I wield my great paintbrush and rapidly pierce it into my ingredients, marking each of them with dots.
-Explosive splashes of red paint.
-Shock. Fear. Panic and desperation. I behold so, so many final sentiments fade as they drop to the cold floor in all of its unconscious amorphousness, with no more mind to guide the flesh.
-My heart swells with this excellent presentation; they have prepared for me such a beautiful collaborate effort where even I, as a mere spectator, was allowed to partake in its beauty.
-How could I give them anything else but a review most glowing?
-Thus I rate this artwork...
+Sztuka jest jak barwy rozszczepione w odbiciach na odłamkach rozbitego lustra.
+Zawiła, nieprzewidywalna, nieregularna, a jednak piękna.
+Skoro wolno namalować cokolwiek, to wolno też stworzyć wszystko, co się wyśniło.
+A nawet to, co dotąd nie mieściło się w wyobraźni, można pojąć i zaczerpnąć z tego natchnienie, patrząc na czyjeś dzieło.
+Dlatego Serdeczny Palec i sztuka były najprzedniejszym wyborem mego życia.
+Kto wie, może moje życie było sztuką od samego początku.
+Wszak tak wiele rzeczy mnie zajmowało. Niczym siedem barw rozszczepionego światła…
+Żywot, w którym zatraca się człowiek w jednej umiejętności… i przechodzi przez byle jakie, przewidywalne pokazy, od początku nie był dla mnie.
+Także zaproszenie od pointylistów było dla mnie wspaniałą sposobnością.
+Nieskończony wszechświat zamknięty w jednym punkcie. A gdy punktów przybywa, tworzy się zbiór wszechświatów, a ten zbiór sam staje się kolejnym wszechświatem…
+Dzieła pointylistów, nad którymi można by rozmyślać bez końca, choćby tylko na nie patrząc, przyciągały mnie z nieuchronną siłą.
+Gdy otrzymałem szlachetny tytuł Studenta, jak gdyby wyrosły mi sztuczne skrzydła, rozkoszowałem się wolnością i możliwościami.
+Śmiechu warte były tamte głupie dni. Że skrzydła wystarczy po prostu namalować samemu… tego ja z lat dziatwy, co majstrował przy drobnych częściach maszyn, nie pojąłby choćby za cenę życia.
+Ach… ileż zmarnowanego czasu.
+O, dni, gdy mgliście przemijający czas uznawałem za przeznaczenie i trwałem w samozadowoleniu.
+Ująć pędzel i własną ręką odmienić ich postać.
+Tak oto bezużyteczna przeszłość wznosi się do rangi sztuki. To, co zdawało się bezwartościowe, w okamgnieniu staje się piękne.
+Jestem dopiero Studentem, lecz gdy pójdę śladem Maestrów, spod których rąk wyszło tyle wybitnych dzieł, i moja twórczość wkrótce wzbije się w górę, rosnąc z dnia na dzień.
+Na sercu zrobiło mi się lżej i myślę, że tę “ocenę zadań” zdołam przeprowadzić z jeszcze swobodniejszym duchem.
+…Niedługo potem docieram na miejsce oceny.
+Odrażające, bezsensowne dzieła i ludzie ogarnięci skrajnym niepokojem.
+Zda się, że krąży wokół mnie wiele nakładających się głosów, które o coś żebrzą i błagają, ja jednak słyszę jedynie mamrotliwy szum.
+Zapewne błagają, bym ocenił je łagodnie, by mogli ocalić życie.
+Odpowiedź brzmi: oblane.
+Wszystko to na nic.
+Wszelako…
+Tak, rozwiązanie zapewne się znajdzie.
+Zbieram roztrzęsionych mieszkańców w jednym miejscu. Mówię, że ocenię ich dzieła.
+Tak jest. Mówię, że ocenię to dzieło zbiorowe.
+Rzecz jasna, każde z ich dzieł to praca indywidualna. Lecz jeśli przejdą przez moje ręce, choćby jeszcze niewprawne, lecz o lepszym od nich oku…
+…powstanie z tego wspaniałe dzieło zbiorowe.
+Na niektórych twarzach maluje się konsternacja. Stan doskonale idealny. Gdyby malowała się na wszystkich, byłoby to aż nazbyt proste.
+A ja z radością…
+…niczym stawiając punkty, raz po raz szybko wbijam mój wielki pędzel w liczne tworzywa.
+Tryska czerwona farba.
+Twarze, w których zastygło zdumienie i konsternacja, lęk i rozpaczliwy wysiłek, osuwają się bezładnie, w nieregularnym kształcie.
+To, że przygotowali zbiorowe dzieło z udziałem widza w taki sposób, wzrusza mnie aż do głębi.
+Nie pozostaje mi zatem nic innego, jak wystawić im dobrą ocenę.
+Ocena tego dzieła brzmi…
 A+.
 
 ## P10110 — Lobotomy E.G.O:: Uroczysta Żałoba
 
-**Yi Sang** (*Pracownik Zespołu Bezpieczeństwa*): Nay, I have rested well enough. Oft I am summoned for work, yet I despise it not; thus there is no need for you to worry.
-An invisible bell resounds two pleasant, high-pitched rings.
-The only sounds within the containment unit are the child's voice and the bell.
-**Yi Sang:** You worry that I may be overstraining myself...? Perhaps I would say that, were the current workload much worse than usual. Yet it is as burdensome as it always has been, thus familiar; which in turn makes it rather... passable.
-But the child replies as though he is engaged in a mutual conversation with something.
-It is likely that the Abnormality with the head of a butterfly is directly transmitting its voice to this Agent.
-**Yi Sang:** In fact, I find this work—this dialogue—rather pleasant. A conversation with you seems to broaden my perspective on things.
-The Abnormality chatting with the child is a rather difficult entity to manage.
-T-01-68, also known as Funeral of the Dead Butterflies.
-This Abnormality is rather choosy about which employee gets to manage it.
-Those with an unjust heart find nothing but a waste of time conversing with it...
-... and those that are rash of heart will quickly find themselves exhausted.
-That is what makes this child a most fitting employee to manage this Abnormality.
-He has an appropriate amount of both a sense of justice and patience; and despite the fact that he is suppressing the Abnormality's impulses, he does it through a gentle method of engaging in a mutual dialogue, not by force.
-The Abnormality is probably intelligent enough to recognize that it is an attempt to manage it, but it does not allow it to bother him.
-Whichever was the case, it was rare to find an Agent whose mind does not immediately crumble upon conversing with it.
-**Yi Sang:** Hm...
-A dull sound of a bell echoes once.
-**Yi Sang:** Ah, I was merely watching the butterfly resting upon the back of your hand.
-**Yi Sang:** They are... those with no place to return, thus are bound to rest upon you. Is that correct?
-Instead of a bell, the large butterfly atop the Abnormality's head slowly flutters its wings.
-A behavior equivalent to a nod, perhaps.
-**Yi Sang:** Should you perish... will the butterflies flutter away again?
-**Yi Sang:** As one sits, only to rise again.
-There is no easy way to comprehend what this child is saying.
-It is rather difficult to understand what he means— He should know that 'death' is not a concept applicable to the Abnormalities.
-But...
-... the clear, almost refreshing sound of the bell conveyed that this Work session yielded a positive result.
-The Abnormality quite enjoyed that response. Probably.
-**Yi Sang:** Mm. Then I shall take my leave. Until next time, fare well.
-With that, the child exited the containment unit.
-He stands there for a moment, gladly enjoying that brief moment of respite...
-**Ryōshū** (*Szefowa Zespołu Bezpieczeństwa*): Still trapped in a daydream?
-**Yi Sang:** ... Captain Ryōshū.
-... only to be awoken from his ruminations by the child with a cigarette in her mouth: Captain of the Safety Team.
-**Ryōshū:** Treating Abnormalities like they're people will only complicate things.
-**Ryōshū:** Don't make me S.I.T.
-**Yi Sang:** ... I am only giving it the impression of it. As you are well aware, this Abnormality is—
-**Ryōshū:** At least try to hide your grin when— Tsk. We don't have time for this.
-**Komunikat** (*Lobotomy Corporation*): [Warning. Dawn of Violet Warning. First Warning Trumpet Activated. All Suppression units in each department—]
-**Yi Sang:** An Ordeal descends.
-**Ryōshū:** Yes, it does. You're coming with me.
-**Yi Sang:** ... I don't suppose there is any need for that.
-The child wields the guns imbued with butterflies and stands back-to-back with the Captain.
-**Ryōshū:** Tsk. Things aren't going according to plan.
-**Yi Sang:** What, pray tell, does in this company?
-**Ryōshū:** ... Stay here and hold the line.
-**Ryōshū:** If you survive but every single containment unit of this department falls, I'll kill you myself. Got that?
-**Yi Sang:** Ah, that is a manner of death I would very much prefer to avoid...
-The child mutters with an exasperated frown while the butterfly bullets continue to blast from his guns.
-He'd grown into a very skilled employee over his time here, enough so that he could exchange a few banters with his colleague as he engaged in combat.
-**Yi Sang:** Will you not assist, Captain?
-**Ryōshū:** I'm heading to visit the Information Team to pick up the 'bullets' they moved from the middle layer.
-**Yi Sang:** The bullets... I see. The bullets must be the Shield-type bullets the manager and the Sephirot fire to protect us, then.
-**Ryōshū:** Hmph. I prefer the bullet that bursts everything it touches. Isn't there true beauty in blasting an annoying coworker's head apart?
-**Ryōshū:** But I suppose the useful ones get to live.
-**Ryōshū:** The Control Team Captain ordered her men to move the bullet stock from the middle to the upper layer. For some 'information training purposes', she says.
-**Yi Sang:** Ah. Is it Captain Faust of whom you speak?
-**Yi Sang:** Then the training cannot have been her 'purpose'... only an 'excuse' to ensure we have access to the bullets.
-**Yi Sang:** As that level of preparation appears rather unnecessary for Ordeals of Dawn... patently, a calamity of greater magnitude is nigh to unfold.
-**Ryōshū:** It'll be a waste to use the bursting bullet on someone useful like you.
-**Yi Sang:** I heard tale that the Sephirah in charge of Captain Faust's department maintains quite the... dangerously high standard for her subordinates.
-**Malkuth** (*Sephirah Zespołu Kontroli*): Testing, testing! Can you hear me, upper layer employees? I will be in charge of the operations for this Ordeal, so please follow my directions!
-**Ryōshū:** She can try to come up with something airtight, but she's not smart enough for that. The Captain must have prepared those countermeasures for such emergencies.
-**Yi Sang:** Ah, yet the more complicated the structure of a thing is, the greater the room it is for holes to go unnoticed.
-**Malkuth:** And I mean all of you, Training Team, Information Team, and Safety Team! I know that our employees can handle this!
-**Ryōshū:** Hmph. I suppose she's not lying. Considering that an employee who 'can't handle it' is no employee at all in her eyes.
-With that, the Captain spun around and disappeared into the other side of the hallway.
-**Yi Sang:** Haah...
-Left alone, the child turns the muzzles of his handguns toward the violet creatures.
-**Yi Sang:** Fruits of Understanding... have you not lost your ways?
-He carries out his duty, firing butterflies as lost as his foes.
-**Yi Sang:** I mourn you... bloom, and be the path for one another to follow.
-In solemn silence.
+**Yi Sang** (*Agent Zespołu Bezpieczeństwa*): Nie, wypocząłem dostatecznie. Wprawdzie często wzywają mnie do pracy, lecz nie jest mi to bynajmniej niemiłe, nie frasuj się więc.
+Dwa radosne dźwięki dzwonu.
+W izolatce z pewnością rozbrzmiewają tylko głos Yi Sanga i dzwon.
+**Yi Sang:** Przepracowanie… Tak czuje się ten, kto na co dzień ma niewiele pracy. Żyję tak już dość długo, więc nie ma w tym nic złego.
+A jednak Yi Sang odpowiada tak, jakby naprawdę coś słyszał.
+Zapewne ta Anomalia z głową podobną do motyla potrafi wtłaczać słowa wprost do głowy pracownika.
+**Yi Sang:** Przeciwnie, rozmowa z tobą często sprawia mi radość, zda się bowiem, że poszerza moje horyzonty.
+…Anomalia, z którą rozmawia Yi Sang, należy do tych na swój sposób kłopotliwych.
+T-01-68, Pogrzeb Martwych Motyli.
+Ta Anomalia sama wybiera pracownika, który ma się nią zajmować.
+Jeśli ktoś ma w sobie za mało prawości, rozmowa z nim nie przedstawia dla niej wartości…
+A pracownik w gorącej wodzie kąpany szybko opada z sił i skarży się na zmęczenie.
+Pod tym względem Yi Sang to wręcz idealny człowiek do pracy z tą Anomalią.
+Obie te cechy ma w sam raz, a choć tłumi popędy Anomalii, nie robi tego zwykłym przymusem, tylko niepostrzeżenie panuje nad nią przez rozmowę.
+Anomalia wydaje się dość inteligentna, by wiedzieć, że to jeden ze sposobów postępowania z nią, ale nie pozwala, by zepsuło jej to humor.
+Tak czy inaczej, pracownik, którego umysł nie kruszy się i nie rozpada w rozmowie z nią, to rzadkość.
+**Yi Sang:** Hm…
+Jeden, nieco głuchy dźwięk dzwonu.
+**Yi Sang:** Ach. Patrzyłem na motyla, który przysiadł na grzbiecie twej dłoni.
+**Yi Sang:** Zdaje się… osiadają na tobie ci, którzy nie mają dokąd wrócić. Czy tak to szło?
+Zamiast dzwonu lekko poruszają się skrzydła wielkiego motyla, który zdobi głowę Anomalii.
+U człowieka odpowiadałoby to pewnie skinieniu głową.
+**Yi Sang:** Gdy ty umrzesz… czy te motyle znów zechcą odlecieć?
+**Yi Sang:** Jak ktoś, kto usiadł, a potem znowu wstaje.
+Słowa Yi Sanga niełatwo pojąć tak od razu.
+Trudno też odgadnąć, co ma na myśli, mówiąc tak, choć wie przecież, że Anomalie nie umierają.
+Ale…
+Jeden czysty, dźwięczny dzwon wyraźnie oznajmił, że i ta praca zakończyła się pomyślnie.
+Najwidoczniej te słowa bardzo przypadły jej do gustu. Chyba.
+**Yi Sang:** Hm. Zatem będę się zbierał. Bywaj. Do następnego razu.
+Pożegnawszy się krótko, Yi Sang wyszedł z izolatki.
+Chwila wytchnienia, pomyślał, a tuż obok niego…
+**Ryōshū** (*Szefowa Zespołu Bezpieczeństwa*): Wciąż nie możesz się otrząsnąć?
+**Yi Sang:** …Szefowo Ryōshū.
+…stała szefowa Zespołu Bezpieczeństwa z papierosem w ustach i przyglądała mu się nieruchomo.
+**Ryōshū:** Traktowanie Anomalii jak osób przynosi same kłopoty.
+**Ryōshū:** Mówiłam: N.K.P.
+**Yi Sang:** …Daję jej jedynie poczuć, że ją tak traktuję. Jak wiesz, ta Anomalia…
+**Ryōshū:** Ukryj chociaż te kąciki ust… Tsk, nie czas na to.
+**Komunikat** (*Lobotomy Corporation*): [Uwaga, pojawiła się Próba Fioletowego Świtu. Uruchomiono Trumpet 1. stopnia. Personel ds. tłumienia ze wszystkich działów…]
+**Yi Sang:** Oto Próba.
+**Ryōshū:** Tak. Idziesz ze mną.
+**Yi Sang:** …Nie, zda się, że nie będzie takiej potrzeby.
+Yi Sang poprawił w dłoniach pistolety, w których kryją się motyle, i stanął plecami do szefowej.
+**Ryōshū:** Tsk. Plany ciągle się sypią.
+**Yi Sang:** Czyż w tej firmie cokolwiek kiedykolwiek szło po myśli?
+**Ryōshū:** …Ty powstrzymasz je tutaj.
+**Ryōshū:** Jeśli wszystkie izolatki w tym dziale wylecą w powietrze, to nawet jak przeżyjesz, sama cię zabiję. Zrozumiano?
+**Yi Sang:** Takiej śmierci wolałbym uniknąć…
+Yi Sang z miną pełną niesmaku wystrzeliwuje pociski z motyli.
+Nabrał już takiego doświadczenia, że potrafi atakować, nie przerywając rozmowy.
+**Yi Sang:** Czy pani szefowa nie pomoże?
+**Ryōshū:** Idę do Zespołu Informacji po ‘pociski’, które podobno przenieśli ze Środkowej Warstwy.
+**Yi Sang:** Pociski… Rozumiem. Te, które Kierownik i Sephirot wystrzeliwują, by zadbać o nasze bezpieczeństwo.
+**Ryōshū:** Phi. Piękniejsze byłyby pociski, od których po prostu pęka ten, kogo nie lubię.
+**Ryōshū:** Ale przydatnych trzeba zostawić przy życiu.
+**Ryōshū:** Szefowa Zespołu Kontroli kazała podwładnym przenieść zapasy ze Środkowej Warstwy na górę. Niby w celach szkolenia informacyjnego.
+**Yi Sang:** Ach, mówi pani o szefowej Faust?
+**Yi Sang:** W takim razie… to nie cel, a pretekst.
+**Yi Sang:** Przy Próbie Świtu nikt by się tak nie przygotowywał… Niechybnie zanosi się na zdarzenie spoza wszelkich norm.
+**Ryōshū:** Ciebie szkoda by było na pocisk rozrywający. Do czegoś się nadajesz.
+**Yi Sang:** Sephirah, która nadzoruje jej dział, to ktoś, komu charakter nie wykrzywia się jedynie wtedy, gdy sama zawsze błyszczy…
+**Malkuth** (*Sephirah Zespołu Kontroli*): Halo, halo! Słyszycie mnie? Górna Warstwa! Tu Malkuth! Dzisiejszą Próbą kieruję osobiście, wszyscy wykonujcie moje polecenia!
+**Ryōshū:** Plany układa drobiazgowe, ale brakuje jej paru śrubek, więc tamta szefowa na pewno przewidziała sytuację awaryjną.
+**Yi Sang:** Cóż, im misterniejsza konstrukcja, tym pewniej znajdzie się w niej dziura czy dwie, których nikt nie dostrzeże.
+**Malkuth:** Zespół Szkoleniowy, Zespół Informacji, Zespół Bezpieczeństwa! Was też to dotyczy! Jasne? Wierzę, że wszyscy świetnie sobie poradzicie!
+**Ryōshū:** Phi, kto sobie nie radzi, tego nawet za pracownika nie uważa, więc w sumie ma rację.
+Z tymi słowami szefowa zwinnie obróciła się na pięcie i zniknęła po drugiej stronie korytarza.
+**Yi Sang:** Haa…
+Teraz, zostawszy sam, Yi Sang kieruje lufy na fioletowe stwory.
+**Yi Sang:** Owoce Zrozumienia… czyż i wy nie macie dokąd pójść?
+Strzelając motylami, które także nie mają dokąd odlecieć, Yi Sang robi po prostu to, co do niego należy.
+**Yi Sang:** Opłakuję was… rozkwitnijcie więc same i stańcie się dla siebie nawzajem przystanią.
+W milczeniu i z powagą.
 
 ## P10111 — LCE E.G.O:: Latarnia
 
@@ -433,7 +433,7 @@ To complete this tragic Abnormality suppression, so commonplace in all companies
 
 ## P10112 — Południowa Sekcja 3 Stowarzyszenia Liu
 
-Hm...
+Hm…
 A stroll in the City streets is a rare affair indeed.
 This walk, the sun shining on my shoulders, conveys an unfamiliar sensation; days upon days I have spent in the archives, poring over volumes of books—the last time I saw any semblance of proper sunlight was on the day of my move up to Section 3, when my personal belongings were to be transferred to the new quarters.
 If it were not for my colleagues pushing me outside in hopes of allowing me to bathe in the breeze and the sun, today would not have been a day of any significance.
@@ -932,15 +932,15 @@ Only then did I finally realize...
 |---|---|---|
 | 10102 | Południowa Sekcja 6 Stowarzyszenia Seven: historia Yi Sanga | PL |
 | 10103 | Zabójca Rodu Ostrza: historia Yi Sanga | PL |
-| 10104 | Rozkwitłe E.G.O::Kamelia: historia Yi Sanga | PL |
+| 10104 | Rozkwitłe E.G.O:: Kamelia: historia Yi Sanga | PL |
 | 10105 | Fikser Biura Trzonowiec: historia Yi Sanga | PL |
 | 10106 | Agent porządkowy 3. poziomu W Corp.: historia Yi Sanga | PL |
 | 10107 | Pierwszy oficer Pequoda: historia Yi Sanga | PL |
-| 10108 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Yi Sanga | EN (fallback) |
-| 10109 | Student Pointylizmu Serdecznego Palca: historia Yi Sanga | EN (fallback) |
+| 10108 | Południowa Sekcja 4 Stowarzyszenia Dieci: historia Yi Sanga | PL |
+| 10109 | Student pointylizmu Serdecznego Palca: historia Yi Sanga | PL |
 | 10110 | P10110 | PL |
 | 10111 | P10111 | PL |
-| 10112 | P10112 | EN (fallback) |
+| 10112 | P10112 | PL |
 | 10113 | P10113 | PL |
 | 10114 | P10114 | EN (fallback) |
 | 10115 | P10115 | PL |

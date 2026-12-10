@@ -1,0 +1,124 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Catherine, której Heathcliff tak bardzo pragnął, wychodziła z trumny z otwartymi oczami.",
+      "kr_sha256": "1cc343dafcc5d8416b343ff5a54244c82fa383f5575a77904cfd4310afdc66d3",
+      "en_sha256": "93739c1d097bccd7a9d69a0c6a03f697bb39c169f0a93a7706e0f6f86865a6e2"
+    },
+    "dataList[id=10].content": {
+      "pl": "Catherine!",
+      "kr_sha256": "59d977d21b817cd778b33d2bfcf0c41030143340be317a58a6309d87798d4304",
+      "en_sha256": "afac73ba2ee8b05a9a44f54af4509d055fe0317923d8763430f9b6048ee5a204"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czemu samowolnie zmieniasz zdanie? Zapomniałaś o naszym życzeniu?",
+      "kr_sha256": "3bab120455f8be806258241135a35925a77b9b14c1604467b4cbe103a487e032",
+      "en_sha256": "9f23b655c529937fa9d68e0c487b27222740fe291a9ef5bb1102719d14265cad"
+    },
+    "dataList[id=12].content": {
+      "pl": "Przez niezliczone dnie i noce patrzyłaś, jak przez nas Heathcliff staje się nędzny i nieszczęśliwy!",
+      "kr_sha256": "791f9707381f6f0e9fcf3b8fe989244a0e3b5bf0daa4244e34f0cbab3122bd05",
+      "en_sha256": "b27588f264d48d5e06541df8a8cbee08b0a805eb9c0595c6d349aa07f44342ab"
+    },
+    "dataList[id=13].content": {
+      "pl": "Nie…",
+      "kr_sha256": "6b7e195ec790f142e7717d54915508d9c093c808aa6da083542e8b2015e736e5",
+      "en_sha256": "2d5e8b40a728cdea272c2e372deb61ef6cc2f7e0a747bdf45a68acf8939969cd"
+    },
+    "dataList[id=14].content": {
+      "pl": "To co innego…",
+      "kr_sha256": "025ddd30fc9d21e851eafd56a050e37c30363b388209f8089bf09dc29112db0a",
+      "en_sha256": "887c2f029181a88775bd74ea81e65023989424bfbff38fef2cc1253e8e6ef544"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jedyny, kto może mi powiedzieć coś takiego…",
+      "kr_sha256": "827ae01954bf0663176eb3f71eb0b0d15465b5b5296f120553b4dac5a401d1c1",
+      "en_sha256": "ca5104a85c46986b8815d1c16628861178b6b94c3e464dfaccfd511726e1e288"
+    },
+    "dataList[id=16].content": {
+      "pl": "Myślisz, że to, co się stanie z każdym Heathcliffem z tego świata, nic cię nie obchodzi?",
+      "kr_sha256": "b48ab1338f084e9e5e9e0541047e96e50d76fc88e43688ae79dfe278ef4e738c",
+      "en_sha256": "54a153fec28c4510ffc4fc173d7a1db8fae02a9ed5812602356f9204e813f8ad"
+    },
+    "dataList[id=17].content": {
+      "pl": "Heathcliff to ja. Największym cierpieniem, jakie zaznałam na świecie, było cierpienie Heathcliffa, a tym, o czym najwięcej myślałam przez całe życie, jest Heathcliff!",
+      "kr_sha256": "f49faec6bd3eeec5fdbb373156084cc1ed608b271d3ea0da9f1c7b0603862ea9",
+      "en_sha256": "ff4c2663bcc72fd02199b4821c39023efd7d80b27d49b7b54034a915b37f9e34"
+    },
+    "dataList[id=18].content": {
+      "pl": "Jeśli ma nastać świat, w którym zostanie wszystko inne, a jego zabraknie, to Catherine też nie ma prawa istnieć!",
+      "kr_sha256": "1b2c838885e2c074ffeea12c209cc02b7197b6cfa889123854162dfb8357a1e9",
+      "en_sha256": "d729073cacca0d028fc533b1a1189532a9d3c08c592d162593230393ec7dbe86"
+    },
+    "dataList[id=19].content": {
+      "pl": "Cathy! Czuję cię gdzieś tutaj. Gdzie jesteś?",
+      "kr_sha256": "d24c19d0de1792881ead944d90a1c8c164685496b6b5cd4e8fe995f39e2a9802",
+      "en_sha256": "d94285c55176334cef12bf945e911f4c81f4ee62fd1ee2ac45e44b1d7af6cdb2"
+    },
+    "dataList[id=1].content": {
+      "pl": "A jednak…",
+      "kr_sha256": "f8f7171e81ee55227099bfbd7f3e7318d32f4b304a3aa80bee0aaee5e4dce974",
+      "en_sha256": "92a0dbb280941b71f5a39919b5ee0ed30e54849e08077e735535b7ff41c31534"
+    },
+    "dataList[id=20].content": {
+      "pl": "<Przywołanie Tożsamości… chyba się nie udaje.>",
+      "kr_sha256": "0ee9e03bcf936216b8e41489e8543d5f155b57db6c76a8ded81853dfee0b8a62",
+      "en_sha256": "63afba673f1df6d3fadbbbedb7097bdef0a641589d41bb5768b2b19242702971"
+    },
+    "dataList[id=21].content": {
+      "pl": "Główną przyczyną jest, jak się wydaje, ingerencja woli pani Catherine.",
+      "kr_sha256": "ecebb48d9e935347652c2851ebff1a380ad2f9906b007815d7e57f39b13c2602",
+      "en_sha256": "5a28da919266dfe32fbb9c4813ae534337b96757c610293a1befda7a1895fe0e"
+    },
+    "dataList[id=22].content": {
+      "pl": "Czyli Catherine sprzeciwia się przywołaniu?",
+      "kr_sha256": "860cab7fbf9b5cceab39d80907ca0a36b2d781626e7ed023d6b9db8f7d9124aa",
+      "en_sha256": "fe92c6e01185c1bc79bb27c0d442f7785c34cf0a7d93e572601b7f79d2acf0cd"
+    },
+    "dataList[id=23].content": {
+      "pl": "Nie przeszkadzaj mi! Przywołaj mnie! Jeśli naprawdę kochasz Heathcliffa!",
+      "kr_sha256": "378d0623c943623a3f90614e0916c416ec146b51a772c763acb029f776d843bb",
+      "en_sha256": "d5ce518460478ec69724e41c1c3c50321b065bb67c613496cb68870c48343fd7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie.",
+      "kr_sha256": "d2c923192ea641eaffa6908f73bbbaf7130158071af1778ad98bc4a5b1f09180",
+      "en_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    "dataList[id=3].content": {
+      "pl": "<Uderzył siódmy piorun…>",
+      "kr_sha256": "d7392a7bd4e9dee89d139a9b87fa51ead911beb7ab3ea43b0171884d9ac90123",
+      "en_sha256": "7b2277649fd033b48eb7065229306ff27f9d765241d979267197d950c7989251"
+    },
+    "dataList[id=4].content": {
+      "pl": "<Catherine z innego świata… nakłada się na nią…>",
+      "kr_sha256": "66b786d5959d8f834648a4745f73039b2983b9b58eceee76024b6fa62643ac9f",
+      "en_sha256": "ced34bdc686f013790086d86ddd319d84ae747943045e6ad014f0f1d01201d67"
+    },
+    "dataList[id=5].content": {
+      "pl": "Catherine, nie rób mi tego.",
+      "kr_sha256": "3cee2971a304548c3b4fde960c15c576b68e83c06b1d524e8c72f2f02e3e7d6f",
+      "en_sha256": "3de287f6ad02441ef0fc75f963b19828775ce4611363ab687811c533bf9c7787"
+    },
+    "dataList[id=6].content": {
+      "pl": "Wszystko, co znosiłem w tej rezydencji i poza nią, znosiłem dla ciebie.",
+      "kr_sha256": "bba74df8d1588ae90fc79f34d6297fa7f8264490c2bc591c8635152e31bf3246",
+      "en_sha256": "44a40afb7929d015dfb3c18e5269e9f727ae89d04f1381f7f485fabd7e8f6f30"
+    },
+    "dataList[id=7].content": {
+      "pl": "Chciałem tylko wrócić do tej rezydencji… i zobaczyć się z tobą. Nic więcej…",
+      "kr_sha256": "f07e376155c92be500ac81e587a76c1fd65d7023b17cbb7f8b26328ce0bb4ed6",
+      "en_sha256": "8812ae24c071b2d432ccb8936c0073b2ba850a5f0b9a008eb69efba39a7b0dbc"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wokół krzyczącej i zawodzącej Catherine przestrzeń zaczyna się wykrzywiać, jakby coś było nie tak.",
+      "kr_sha256": "97f03772b55e4fb56209fde124d2f2497d39130ee349a7355cb55658fabcaca2",
+      "en_sha256": "1f3b29341311f9e116a424eb44a602138b4ab7fda40f699f1fe84d0fd70203a0"
+    },
+    "dataList[id=9].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Hej-hola, ekhm! Zastałam gospodarza~?",
+      "kr_sha256": "e13ed1f0eade01e0a315d941a6de35916c3c3045563a6fc66be4b9f6637999b9",
+      "en_sha256": "baba9baae0428628b8eb2edeca2bf3d962018097dc024fe2391a4131ff46110c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Baczność! Jam jest pracownica 3. klasy T Corp., upoważniona do poboru czasu!",
+      "kr_sha256": "ec1333537a8fe9c4f1352210a736c4f79644eac4437e1ec91577921acf5d78e3",
+      "en_sha256": "2992e2f331ada8d963473bf16d1ca5bfb57932fbdad991e494a943bdc74e8636"
+    },
+    "dataList[id=11].content": {
+      "pl": "Zgodnie z procedurą odczekałam pięć minut od pierwszego wezwania, a w ostatecznym upomnieniu okazałam ci oto ten zegarek służbowy na dowód mej tożsamości…",
+      "kr_sha256": "f554947dcfb5b4f56c89151edbb78c3bb45692e141edf4814e3837cca37c5072",
+      "en_sha256": "5ef745994f7321323363537fdf2642f115ede168ef121bdd1ea534548e7f1364"
+    },
+    "dataList[id=12].content": {
+      "pl": "Przeto oznajmiam: jeśli i tym razem nie odpowiesz, za uchylanie się od podatku przeprowadzę egzekucję przymusową!",
+      "kr_sha256": "41c60fd8ba074c1358909b990d96b9d2a4e3e8296408a0db7c0d8abdd3a9c266",
+      "en_sha256": "6d5859366ca59bfa6d41b6c5c1fa2c4e1d164d34d8cf89562110344eb9510d0c"
+    },
+    "dataList[id=13].content": {
+      "pl": "Pobór czasu.",
+      "kr_sha256": "64079f34cca514577cbef0c81c3aef08788a9b44f76b3e3304010c8d3a453254",
+      "en_sha256": "a9008da9680af4a87ce9f7c740ce201e88934a6a4715cf3eccc5fff2ab94e628"
+    },
+    "dataList[id=14].content": {
+      "pl": "Osobliwy zawód, który istnieje tylko w T Corp.",
+      "kr_sha256": "b5748e8fcf9935e01e355bb24234438dfdeb4885599bf003aa5602dffc9fc683",
+      "en_sha256": "d6d666c1b7869fa9bf78d91886fde61ec9c97d1cc8467fad444e9d08239b8ee6"
+    },
+    "dataList[id=15].content": {
+      "pl": "W tym rejonie czas, którym ludzie żyją, można spowolnić albo przyspieszyć, więc nadaje mu się wartość i nakłada na niego podatek.",
+      "kr_sha256": "1cf628be5d90d750308679171879b5a632b4edd7ce4efb16ba25b0bc1bc87b69",
+      "en_sha256": "cc78829f41b7d3060a48c680ac1634a6c9f676e922637968c10d26b95dd0d602"
+    },
+    "dataList[id=16].content": {
+      "pl": "Większość tych, którzy wzięli czas na kredyt, rzetelnie go spłaca, a kto pracuje w porządnej firmie, temu firma zwykle wszystko rozlicza albo daje czas za darmo, więc żyje się bez kłopotów…",
+      "kr_sha256": "df06cd1de6a80ac8289632768650c27be546197452623601a816dc0fa89da663",
+      "en_sha256": "25ecccb4b574b7b6ec22e3554477479bc8a3915f76c8cc5b9d3455dce66fcfcf"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ale są dwa rodzaje ludzi, którzy zawsze zalegają z czasem.",
+      "kr_sha256": "868a33e612e57b815fc42d542883c4ffe5d966e8264cda7b5136e91a60801438",
+      "en_sha256": "afbb0f5cafbd53a13335016695c0ca4b05422969013d481b79819a06688f7cd4"
+    },
+    "dataList[id=18].content": {
+      "pl": "Pierwsi zgromadzili przytłaczający majątek, a mimo to celowo uchylają się od podatku, żeby jeszcze więcej zaoszczędzić.",
+      "kr_sha256": "a98c2f8f7e90af0a15b7fbc980de155d61659316831a0f628a638cc4c7ce17f2",
+      "en_sha256": "83f19819ea371b231a8cb3bdf9b06e1b648f1169330c4589301e3b170992ab66"
+    },
+    "dataList[id=19].content": {
+      "pl": "Drudzy to biedacy, tak skrajnie ubodzy, że nie nadążają z podatkiem od czasu, który rośnie jak procent składany, im więcej czasu zużyją.",
+      "kr_sha256": "ee0633d7b9e0c8be4256cfec9a29b5677024d81be6f4ad898eac00924269705d",
+      "en_sha256": "ecc75b7664d327724deb51d1c45abc2eab7538383416d95346945a2774f81d6a"
+    },
+    "dataList[id=1].content": {
+      "pl": "Woła kogoś głosem pełnym dumy.",
+      "kr_sha256": "b8fff04d57f8c145c7d9064758fb05bfbc7c8a46d0da9a839b025f31e3b0e656",
+      "en_sha256": "959483c1ef3ea2a73117a011079f0f947a811b31a90dda227a40b38efa2adace"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ktoś potępi pierwszych, a nad drugimi się użali…",
+      "kr_sha256": "e1851da4ea5eb57052e30ddce81e65116d0707efd0419264eeafebfe44b83222",
+      "en_sha256": "0d49db0531a50f86c27f8e0a34e4e022485ffa19250964813e3c2ba08a229683"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ale skoro pobór czasu budzi strach w każdym, system wydaje się całkiem sprawiedliwy, więc koniec końców wszyscy wolą milczeć.",
+      "kr_sha256": "fca7dac8873c3f4335a81deb594fc94980760619764f917d5ab0a76cb5370a45",
+      "en_sha256": "d3b23b4f1c25b9fb84f6801758a77359b8741ba73e03c67a8f508d7ae1c2f7db"
+    },
+    "dataList[id=22].content": {
+      "pl": "Tyle że to pewnie złudzenie.",
+      "kr_sha256": "80c12f4817ed5ea7df9b4682cfc6667a706480ed2dcd5198309e14fef96e4a65",
+      "en_sha256": "7d4d1108f03cbaa228a346ae7acf217e43d77dc13ddc470b8c8350a790e3565d"
+    },
+    "dataList[id=23].content": {
+      "pl": "Bo czas bogacza i czas nędzarza, nawet jeśli to ta sama godzina, mają zupełnie inną wartość…",
+      "kr_sha256": "0bb70badaf647630fc6647cab5ff1f0cdd2fde1bca1df503fa286c3dc0738a51",
+      "en_sha256": "ac5abd43893077951eb40c9e60a1312cbfeea2dc8812b1ab46d1f3f63ccea94a"
+    },
+    "dataList[id=24].content": {
+      "pl": "W gruncie rzeczy to niesprawiedliwe prawo.",
+      "kr_sha256": "331fa4892b73b34ec55df5c234c8059e2f564f3c944556f33c9da681f812c8dd",
+      "en_sha256": "1fbe73dad01135613b077ede12c838bb3ae08abf0ba8cda0c1df4f3a52c2eb84"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ona wie o tym wszystkim, ale skoro mówi tak pewnym siebie tonem… tym razem do poboru wyznaczono chyba kogoś z pierwszej grupy.",
+      "kr_sha256": "0c557c9b047347d5dedba9642cba636caa548e9ad3245f954d1675c9973a66f4",
+      "en_sha256": "b3e0302a86959ccda32511a456bfee5f778a67294d36fb871a2feff04d0082b6"
+    },
+    "dataList[id=26].content": {
+      "pl": "Brak odpowiedzi… Cóż za niegodziwiec!",
+      "kr_sha256": "6c4a75058f95264ff406dc81603420b4d981ee4709652957632bbdc9e89fe378",
+      "en_sha256": "200246792c971c8b333fd24b2352563135f5995b919df31188c3f2c5a5a8ed90"
+    },
+    "dataList[id=27].content": {
+      "pl": "Z jej usposobieniem, gdyby przyszło ściągać czas od kogoś z drugiej grupy, uszłoby z niej całe powietrze i pracowałaby bez cienia zapału.",
+      "kr_sha256": "71ed1599d40ef2ebbb85bbabdf340b599132eca63cc3ad069cc77054dcab12f8",
+      "en_sha256": "103e433a75d0cc6f8d455692b8bc48afaf6016628680f3fae0ab924b2ff40b51"
+    },
+    "dataList[id=28].content": {
+      "pl": "A może po prostu nie ma go w domu…?",
+      "kr_sha256": "7c7ba4928f474123ec0da34fddeda21e23fbde69520b1f5da6dd33add099d856",
+      "en_sha256": "ca2f07031f4fb49c618805f7ab7010df00dea41d38f1c79cc997581fa797e688"
+    },
+    "dataList[id=29].content": {
+      "pl": "Wykluczone! Przejrzałam już cały rejestr czasu tego długoletniego dłużnika… numer ewidencyjny 9730015307!",
+      "kr_sha256": "b9a2882f8e8b2590ee78c216185adc60287aec0343c7f06e2fa91d6698aae028",
+      "en_sha256": "b841a1d9fa70cb4980c84cf15080381e3ad000ad371d4c8dc28fe4f8955cf4c6"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zwyczajna dzielnica domków w Gnieździe T Corp. Przed szczelnie zamkniętymi drzwiami stoją trzy osoby, wliczając ją samą, wszystkie w jednakowych mundurach.",
+      "kr_sha256": "0b819678cf312d69380e012aa41ebfe189b1174eda73bb3574895455590367c6",
+      "en_sha256": "342c681c9ab39d708cf294a593ab83f0f328ef2109c7c90d2866fd8bea856e77"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jakieś trzy godziny temu wywołał w środku przyspieszenie czasu, a pole przyspieszenia wciąż stoi nad tym domem.",
+      "kr_sha256": "e4c2bdce44e16ef7c748a356a06240b67930efa7c9767f61260108367b1478e4",
+      "en_sha256": "aa7eea6b8550c34c546b19098aa9cbc59d7288411a9cb2060a8fa4b6ede8be17"
+    },
+    "dataList[id=31].content": {
+      "pl": "Co znaczy! Że ów łotr przyczaił się w środku, słyszy każde nasze słowo i nic sobie z tego nie robi!",
+      "kr_sha256": "42feec4484f4b0f6844fb848cf4da0a47bac69a7504ae6868fc369e4c943e675",
+      "en_sha256": "17c0581954ea17c96590e52e3ff627799ba371ad7e92d98cf6e67008c9d58d76"
+    },
+    "dataList[id=32].content": {
+      "pl": "Coś dziś jesteś wyjątkowo przygotowana… Ostatnio w Zaułkach co pięćdziesiąt kroków jęczałaś, że jesteś głodna.",
+      "kr_sha256": "3f22f49174cbf962fbe406b77c3d2faedec96984e95a39f364c66a5820e4b935",
+      "en_sha256": "ea9866caaf0af366b3b9307d9fe6fcbbc125d85582f524ad5dc595aff5f3c587"
+    },
+    "dataList[id=33].content": {
+      "pl": "Ekhm! Tak czy owak, brak odpowiedzi stwierdzony, przystępuję do egzekucji! Waćpanno Rodio, wyważ bramę!",
+      "kr_sha256": "fe6439e53aa1a5e749ec673899cefe1081ec1d2c4bcee9bd96837bf146136238",
+      "en_sha256": "2bff22385ebdad7eede751117d758bbf2f254a8582f9190389d36d46e94a2cdb"
+    },
+    "dataList[id=34].content": {
+      "pl": "Się robi… hi. Przyznam, że takie walenie butem w drzwi to całkiem niezła frajda.",
+      "kr_sha256": "dcf61b7e054695ce9f794d4c310a2fb4e27d7e5e9c87904808f6424da72d2fdf",
+      "en_sha256": "404dddf40b0306a6a025922621ccaa71dfab4994689d8868d8b6dd3052d17098"
+    },
+    "dataList[id=35].content": {
+      "pl": "Łup! Drzwi stają otworem, a w środku…",
+      "kr_sha256": "931a4a4264c2fd9d06efe167eed95cd851716bcfadaf8f87c39d95066ba8e99c",
+      "en_sha256": "30dacc0cd07abcd1596ca91a21034516a5f4a1fca93b2bc1cd922d3822b6b5db"
+    },
+    "dataList[id=36].content": {
+      "pl": "Uuu… To naruszenie miru domowego! Jak można wyłamywać ludziom drzwi?!",
+      "kr_sha256": "ff61e01effb74fb8ec11c1bd4cd7c3a29d4849d35bd3793622acf573aec2945c",
+      "en_sha256": "98d1da3f0cf83ac8204efa7e22d640673edc14ff004c91f35f4b2d081c2f3481"
+    },
+    "dataList[id=37].content": {
+      "pl": "Mówisz, nie wiedząc, co mówisz. W trakcie procedury poboru, jeśli zachodzi uzasadniona przyczyna, wolno wkroczyć do prywatnej przestrzeni dłużnika bez nakazu!",
+      "kr_sha256": "89c3cac105fffe6076be439747a491e1ff1fa6a8306de533d5349a99e7474d2a",
+      "en_sha256": "d9f0bfb52a0fdacb6c4a347b5e6e8e380bd409942e3cd6e7df6d8c13f8af1362"
+    },
+    "dataList[id=38].content": {
+      "pl": "Cholera…",
+      "kr_sha256": "616d1d3a865ace28f7ed582b0b46c2acf716ddbe4ca7e446c9c4f7138cb44119",
+      "en_sha256": "cc04aa91aa52698b2bd96e3fc10ecc96af573108f0ce15ae79f6f978689e9203"
+    },
+    "dataList[id=39].content": {
+      "pl": "Jak można nakładać taki gigantyczny podatek na porządnego, ubogiego człowieka?! Przecież to…",
+      "kr_sha256": "aa52bd736852afbea54a6bfecd1e035a80e1ed87e6ae17eb599594da6e42768c",
+      "en_sha256": "9a594b022d892e102691c80474aaf18ac678de5e853387e5222f326a3c97c72f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Hm… Nie raczy się odezwać.",
+      "kr_sha256": "f9bae566c56866ff281ef76abd0e32c49bf9b56f680587d27af35f180bdefa64",
+      "en_sha256": "27f9a3b7b03dc021c3d4094ad53afd60f4d2f64a484b2a6a498925d2ed7a903e"
+    },
+    "dataList[id=40].content": {
+      "pl": "…Przyspieszam.",
+      "kr_sha256": "da5426a439fbe045540e89f70771f06f5e8e812dfa22cab8c7393f53cc012ace",
+      "en_sha256": "08a3c5d7b4c9d60b74ff557e8710a3e1a3177c19fe03c1551ca9f7b80922a5c4"
+    },
+    "dataList[id=41].content": {
+      "pl": "Dłużnik wypowiedział chyba słowa, których nie powinien był mówić.",
+      "kr_sha256": "15f057d48a6eccf07d8864ae1e9afa9f3e58082d2575f167dae45bd26ba1f502",
+      "en_sha256": "198bed7ceff6998fbbaff75b3480711771d728f984284a47194a1cca30be33c1"
+    },
+    "dataList[id=42].content": {
+      "pl": "Bo jej głos, przed chwilą jeszcze dobrodusznie jowialny, nagle zrobił się zimny jak lód, a zegarowy mechanizm zachrzęścił i przyspieszył jej czas do zawrotnej prędkości.",
+      "kr_sha256": "1051a208ea0104df073139bb16a8161ce827f1ae071756291fbc5ff3d3d5f6a4",
+      "en_sha256": "a758923685d81faf6f63f02a2072b3186a28d9287f7a7f24bceebbbc67866207"
+    },
+    "dataList[id=43].content": {
+      "pl": "Khh…",
+      "kr_sha256": "ba72434d5a064b6354c48027a5a02a57f923c3973e64e3a9913cdb08fc4757c6",
+      "en_sha256": "9997a6d2ea797590ee544a6299099ac5c02f1e19e939da16fe249e1c5af6f941"
+    },
+    "dataList[id=44].content": {
+      "pl": "Zegarek mówi mi, że czasu przydzielonego do służby nie zostało wiele… lecz dla kogoś twego pokroju nie poskąpię ani chwili.",
+      "kr_sha256": "2eb0270db5cb739190291a76dc5aff60e52310b7c2c828dd73b1deb35355faa1",
+      "en_sha256": "557caf4175d9c2b1f9a458fb0210a2f696d4baff083ee0748ed49b6fd08bcfa8"
+    },
+    "dataList[id=45].content": {
+      "pl": "W ciele dłużnika tkwi ogromny kilof.",
+      "kr_sha256": "2cf99628c6397e665dbffa81ebee2b738a46b3060beb75b38b35e62752ec462d",
+      "en_sha256": "84a4f451b2ff57df26002398af6129e39927e63f698ff9bb1b7991df6786f52d"
+    },
+    "dataList[id=46].content": {
+      "pl": "Bądź spokojny. Choć wielce mnie to martwi, ten kilof poborczy nie wyrządzi szkody twemu ciału.",
+      "kr_sha256": "73e052201d67832d2487b91a1ff3d8f826f3fd34fbcd48e57f58b2fe42b90afe",
+      "en_sha256": "02be8b50d210fb471412410b218578c9693c82945f916161e4f08e1aa9af44ad"
+    },
+    "dataList[id=47].content": {
+      "pl": "Tak jak powiedziała, kilof nie dotyka dłużnika, tylko unosi się tuż nad jego ciałem.",
+      "kr_sha256": "62535665a1c6c5e82dd4c57d033ce635c7d4fe9af5c08c1f3e11a9778fc59f72",
+      "en_sha256": "b061c827dc4dc88976c33b48b65f0343b5ba64086955591ae62618ed4fb4b8cd"
+    },
+    "dataList[id=48].content": {
+      "pl": "Ustawiony jest na tryb odzyskiwania czasu, więc nie zadaje fizycznych ran…",
+      "kr_sha256": "8ed303bd64ef784f90934ff4a1c81154991646512f98b073a815b95dc279b65a",
+      "en_sha256": "d8be9cc8b8cf3ece618385145595735f41f0bfe44e5c3aa6f4cbda12f504bdf9"
+    },
+    "dataList[id=49].content": {
+      "pl": "Szczelina nad skórą. Przez tę maleńką szparę, powoli, jak płyn zasysany do strzykawki… uciekał z niego czas.",
+      "kr_sha256": "523caaf03f8c53cc95013fb2ff885920f4c182185c4e9cc09ac104676b877e2b",
+      "en_sha256": "51606ffae209d620ecaa876b4a4face12dd7c396072d99e9e935d12b4007f269"
+    },
+    "dataList[id=4].content": {
+      "pl": "Zbiegliśmy się tu całą gromadą i od paru minut każemy mu wyjść. Ja bym nie wyszła, choćby dlatego, że to podejrzane…",
+      "kr_sha256": "9c2e23add7ff9e2da772a375a6f3ba339a1aaf2423d70a47dc83dc8a214ecfbf",
+      "en_sha256": "5dd76816e8a365ede2ffc1062008f2029e5ea3435b5886c04c95abab634dcca9"
+    },
+    "dataList[id=50].content": {
+      "pl": "Hm. Porządny i ubogi, powiadasz.",
+      "kr_sha256": "da00a20e9c19a92c92411e73aca61f873b91bb7d90c9771bb784b8af9f808b16",
+      "en_sha256": "aee3f23019ebced45fb83450e4d5f68194e0cd527eaec0bcbbf62937c1d8bd4b"
+    },
+    "dataList[id=51].content": {
+      "pl": "Czekając, aż czas zostanie wyssany do końca, rozgląda się po wnętrzu. Widzi kilka przedmiotów, które wypatrzyła już w progu, jednym spojrzeniem.",
+      "kr_sha256": "6c236721cbe9bae8e0610c6a361600b12077bdc6c2c0345e10c5542cf4960e57",
+      "en_sha256": "30e27c10f526d100be04246c5300e26b51e6b52d785e0e3be06acb1fc029acda"
+    },
+    "dataList[id=52].content": {
+      "pl": "Oto ozdoba z limitowanej serii słynnego rzemieślnika, który wyrabia bibeloty na wschodzie Gniazda.",
+      "kr_sha256": "1f02a3f2085c1c476cab6534b485fa9201b6ea4d92f9aa6e3ce1a83385cca93e",
+      "en_sha256": "9411dc796c88f4f14901b0cf2316660b74b0b833e40b5d35ad61714238f33035"
+    },
+    "dataList[id=53].content": {
+      "pl": "Podobno, aby kupić mogli ją jeno najzamożniejsi, sprzedawał ją przy najwyższym stopniu przyspieszenia czasu.",
+      "kr_sha256": "f9da1eb8bf9a2fb210bcf13113c2f94acd488ca939fef70ab2d521d975f3a234",
+      "en_sha256": "dcdce23e4dc2ad114042dc63c0c9798b41c6606db62914fddd0fe91e36c10184"
+    },
+    "dataList[id=54].content": {
+      "pl": "Aha… Ten sklep? Dla zwykłego człowieka drzwi otwierają się i zamykają w mgnieniu oka.",
+      "kr_sha256": "26f7100a27f0edfe09ddc563d58e715477a31ae596b246ac1ecb4f1a979a7b54",
+      "en_sha256": "154af828efe93c996b87b4f92d76ff12d73fc6dc806c9be5b4ec804a6dd63d17"
+    },
+    "dataList[id=55].content": {
+      "pl": "Niechybnie człek ubogi posiada takie cudeńko… nieprawdaż?",
+      "kr_sha256": "fb9f9d4b80dc8348b54982a3982cfade3c8ede66e6dc1b6bde85dab8b62da19d",
+      "en_sha256": "68701a212691db7c64cba4bb2aa3c729b645cda4ceea1ca4e2ca961a780d0c65"
+    },
+    "dataList[id=56].content": {
+      "pl": "?!>@!#$@!?!>#!#!",
+      "kr_sha256": "829ea823b2854272eede9ce8ac6ad6c3c264afc8a8f7d01c1267ff976c566b13",
+      "en_sha256": "829ea823b2854272eede9ce8ac6ad6c3c264afc8a8f7d01c1267ff976c566b13"
+    },
+    "dataList[id=57].content": {
+      "pl": "…Jest tego więcej, lecz czas już z niego uchodzi i nasze rozmowy przestały się zgrywać w czasie.",
+      "kr_sha256": "06ab8fa7853a9444a3188a472a48b5521026d4cd5c46e7ce21ded51e4f28996e",
+      "en_sha256": "6b35deb0be11c74154f4fca719b432d35f6722d3630cd3a25bcc2cebad29dad4"
+    },
+    "dataList[id=58].content": {
+      "pl": "Rzekła to z udawaną powagą, wyjęła kilof, skoro pobór dobiegł końca, i odwróciła się.",
+      "kr_sha256": "c06e57d03c77cb606b9bafebe5334e1d108352022617a32e9bedfce5adbaa672",
+      "en_sha256": "f26c24314fe7c57f43756cc8ccd932068c330c9b66cb5e237a4a3bdfc976fd99"
+    },
+    "dataList[id=59].content": {
+      "pl": "Obyś, patrząc, jak świat na zewnątrz przemyka w okamgnieniu, wreszcie pojął,",
+      "kr_sha256": "093b7785bdb53e86578297c92b72ceeec63bf49f06767a4a386f1745c8051cc9",
+      "en_sha256": "d0abc9d97a475ca66c77c471aae5fee1efe732c34d878237abac154f9ed41d07"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ha, mówisz, nie wiedząc, co mówisz!",
+      "kr_sha256": "f0cd45322e3562a1362c7a78ae2c78019b8c1226e81e8af81e0da7b2b7206359",
+      "en_sha256": "ce5c053ae8882dd2450e3f6b4ceaac416ab5fd8007a64d1d99281dea0ae38316"
+    },
+    "dataList[id=60].content": {
+      "pl": "jak ogromną stratę przyniósł czas wyzyskany od prawdziwych biedaków, gdy zsumować go z czasem, który winieneś był rzetelnie zapłacić.",
+      "kr_sha256": "89f941cf11192b697013ec8b0db827d2452ad3c2f4539d1d718cfb220d2cf587",
+      "en_sha256": "7404e40523465c62b94935307750e28470fd92855b06a6c61a62b19ab0beac30"
+    },
+    "dataList[id=61].content": {
+      "pl": "Numer ewidencyjny 9730015307, pobór zakończony.",
+      "kr_sha256": "3ab09cd6d77dc737dbb59272befa3f30799b468b48ee956bc2af9809580c6faf",
+      "en_sha256": "4f5ee4f611e24003dc95bf26a2938e2ae5a7ff0f48c81926f72193fe1e14c959"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ha, ha. Jak te nadziane czasem typki po ciosie kilofem robią jeden krok na pół godziny, to zawsze jest widok~",
+      "kr_sha256": "d1c3e6c816cbf5ec4415c610d126d15611c34eb6d54d9738569d9661e9ca9934",
+      "en_sha256": "f99b6265c5cae42e4542bcd19322f782e9fd76cb6cec5183705e683d86f3cf27"
+    },
+    "dataList[id=63].content": {
+      "pl": "Zostawiwszy za sobą dłużnika, który w jednej chwili zamienił się w leniwca, ona i jej koledzy ruszyli z powrotem ku wyważonym drzwiom.",
+      "kr_sha256": "e182c4aaa01d5882b3ec2be8f13533880bf722706a769abd27df8021a2a9c913",
+      "en_sha256": "bc720f24b566914fb068b0aa2f69e42d83ac540ecce070a96e40c2c011fbbffa"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ile czasu ten dłużnik będzie musiał jeszcze wydać, żeby naprawić drzwi wejściowe?",
+      "kr_sha256": "b47b251982e3f3eca4de9660860b9d06434287489de7ac3154f1a55ea089cac7",
+      "en_sha256": "03ce8c9564d6b7d7b4cf356374af77916306a2658cdb714f85f4eaf53d5f6162"
+    },
+    "dataList[id=65].content": {
+      "pl": "…O ile w ogóle dowlecze się do nich przed zmrokiem.",
+      "kr_sha256": "d506c60847d4d23e303b5129ba8cf0d7e02bed2b35bc0898fa3a3741f8ab439a",
+      "en_sha256": "8eb03c4439a6ad5880653ad7524aa85e1438841693688942baaef26cbe5949fd"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nie wychodzi, bo sumienie go gryzie, wszak sam wie, co ma na koncie! Zaiste, nawet gdybym przyszła tu sama, rzecz skończyłaby się tak samo.",
+      "kr_sha256": "f7be90633d3ac96f65a33069b8d9c880cab0959e1ec757c2c3d4b95c3dba516d",
+      "en_sha256": "d8df6e156c1706ce6a52abd2c0f300b103bfc244f2475781d4d4ad9c744c0bc7"
+    },
+    "dataList[id=7].content": {
+      "pl": "To może trzeba by zmienić sposób odwiedzin…",
+      "kr_sha256": "384d52809b89c283f666e2675afcf189a870eb452e3fb396b40259b903b9534e",
+      "en_sha256": "4616314ca74b5ace88e4a9d13c9a5820ade6fc7c4c69ce4546d778de69c22d1a"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wszak są procedury, procedury…",
+      "kr_sha256": "a97df72cefb0be1b1d7b255b575db744e2aad80383426e6fdeddcfce9a004688",
+      "en_sha256": "012b131a910665b2d6cb0fd795ba6a2d1682249a3d2f8f6399482db7fe371ee4"
+    },
+    "dataList[id=9].content": {
+      "pl": "Szepnęła coś do drugiej, stojącej za nią, po czym znów odchrząknęła: ekhm.",
+      "kr_sha256": "f5e7d93244a853c10ca1e94c5c7a0d6d8c3683c0b2bd7a2962f247bc69890e8b",
+      "en_sha256": "86fc5e204f9614ae10ecfc98d3d30aadfc2fd64288ce74639af5c134e156614a"
+    }
+  }
+}

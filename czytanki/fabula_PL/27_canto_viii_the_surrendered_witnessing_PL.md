@@ -2,12 +2,12 @@
 
 *rok 985-01 · H Corp. · Dystrykt 8*
 
-> Jego nefrytowe oko
-> spoglądało nieco dalej niż nasz wzrok.
-> Wciąż nie wiedząc, dokąd biegnie to spojrzenie,
-> wkroczyłem w gęsty las budowli.
+> Jego nefrytowe oczy
+> patrzyły nieco dalej niż my.
+> A ja, wciąż nie wiedząc, dokąd sięga to spojrzenie,
+> wchodzę w las budynków.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 54 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 53 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -1513,7 +1513,7 @@ And with that, they turned around and left us. It seemed that they were here onl
 **Outis:** Hmmh...
 **Outis:** What unbelievable impudence.
 **Outis:** Did you notice how they did not even glance at the rest of us through that entire exchange?
-**Sinners** (*LCB*): …….
+**Grzesznicy** (*LCB*): …….
 Xue Baochai peeked out from a pillar before walking up to Hong Lu.
 **Xue Baochai:** You passed the first round! I'm so happy for you, Baoyu. Seriously, what's going on here? I didn't imagine even in my wildest dreams that you'd be participating in the Family Hierarch war!
 **Hong Lu:** Congrats to you too, big sister Baochai. For passing the first round.
@@ -2470,7 +2470,7 @@ The air between us had become palpably awkward with impressive rapidity.
 **Jia Baoyu:** Because I...
 **Jia Baoyu:** I want Daguanyuan to...
 **Jia Baoyu:** ...! Oh...!
-**Falling Villager** (*Hongyuan*): Agh... Nngh...
+**Spadający mieszkaniec** (*Hongyuan*): Agh... Nngh...
 **Jia Baoyu:** A-are you okay?
 **Jia Baoyu:** Stop the palanquin!
 **Jia Baoyu:** Please... please, help me pull him up! He's gonna fall!
@@ -4374,7 +4374,7 @@ Even Ishmael joined in to impart a sheepish 'congrats'.
 But...
 **Dante:** Guys... uh...
 **Dante:** Xichun's not here...
-**Sinners** (*LCB*): …….
+**Grzesznicy** (*LCB*): …….
 ... it seemed that, in their excitement, they all failed to realize that Xichun herself was nowhere to be seen.
 **Hong Lu:** Ah, Xichun’s left for the Tiekan Temple (Iron Threshold)(鐵檻寺) to have her ascension to the Hierarchdom confirmed by the elders.
 **Heathcliff:** ... Huh, hold on. I know that bloke...

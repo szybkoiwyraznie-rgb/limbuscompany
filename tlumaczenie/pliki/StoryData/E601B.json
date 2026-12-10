@@ -1,0 +1,494 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "He. He. He. He.",
+      "kr_sha256": "b9b0e5dcc0cd6cea23715acf4b72f152bf8f4869e664b86a366fbe7209dcb802",
+      "en_sha256": "62534cea151283da6fe9b6925080ae1b1d447226e14454340bc8e6ef430250b7"
+    },
+    "dataList[id=10].content": {
+      "pl": "<Aha, ten, w którym wstaje skoro świt, zakłada nogę na nogę i rozkłada gazetę pod idealnie prostym kątem?>",
+      "kr_sha256": "1dd191393da36850145a9e7cbc0f9c8b42901575e98277c5071fbe50dbfe0a1e",
+      "en_sha256": "afca1713c983a8b5b4fa4618abf9f2193e53379d909566ea96c33985289b654a"
+    },
+    "dataList[id=11].content": {
+      "pl": "No, ten. Widać zrobił na niej wrażenie. E tam, tym razem pewnie z tydzień jej to potrwa.",
+      "kr_sha256": "fc314eccef1320065a3e2ebaf42d6ab781c196981584d1cf6a10258dfbb6c4c9",
+      "en_sha256": "71caee4589cb77f6524954c0835a5be37e40fce02d17ff8829cf4babe0711287"
+    },
+    "dataList[id=12].content": {
+      "pl": "Słuchaszże mnie?!",
+      "kr_sha256": "2ed531d744ee062141dbdeb1ee55b3de5d3e1f4d8e86cc6a96f8ed9e7737fdb5",
+      "en_sha256": "94cc81322601610bf6fe07f8e5abe7a78a63fba718867cdad28933268010ea09"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Y, tak, tak… To co tam nowego? Napisali coś w gazecie o Limbus Company?>",
+      "kr_sha256": "3d1f491010ecec8e8e34144010697894acf05ea65ff2501bfd6fd97575500915",
+      "en_sha256": "b708d062f2552f5a73a8d26f3cdf48582e3aa2c3ab22799e2b49fe5259e6450d"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ależ tak! Skądżeś wiedział?!",
+      "kr_sha256": "e14021172c970a18ddf7eaafc0286d0953c3b4766b82709b19f61e6d14cd3920",
+      "en_sha256": "759721912ecbef24fe1968376a6964b279c173c7a653f001e25e139d6dbfa0aa"
+    },
+    "dataList[id=15].content": {
+      "pl": "<Serio?>",
+      "kr_sha256": "e82dc02066749b2d9e5e23f274b5323306e52d84ede7bae649075e5862c6e0b0",
+      "en_sha256": "b440099dd025bf403d5d2550b5e39bd66afc86f6e5ac8be5f83f52ddbf45f042"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ano, ano, ano. Racz spojrzeć na stronę trzecią! Szkoda co prawda tro-o-chę, że pierwszą nam odebrano…",
+      "kr_sha256": "59e35f5fbc8212cfe24bb54c973cbde5b3b405066700279dfc0304e3183e2ae8",
+      "en_sha256": "c8efbbeda5270dff5df59d9e503d20167dc474b55802087a64ac47640bfbb2d4"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ee? Trzecia strona?! Aż tak jesteśmy sławni?!",
+      "kr_sha256": "5991dea548751cc9cdc0c4e8a585c973f8170dc6e550d8bd2b0959da9f03268d",
+      "en_sha256": "3e252d47172b132c5d904b09bc12365ba8bec8f3174b0f3172f3694239d0d2cc"
+    },
+    "dataList[id=18].content": {
+      "pl": "Donośne głosy Rodion i Don Quixote jak nic przyciągają uwagę, więc Grzesznicy szybko zebrali się wokół, szemrząc z ciekawości.",
+      "kr_sha256": "7ecdb1bcdb9c515714da10c511d5d372b3fd818b0cd41367d63c2da5fab1d9aa",
+      "en_sha256": "c8fda98800355fcc4f42e3960e270065f091a6bb8ea626e805ba7ffca593f215"
+    },
+    "dataList[id=19].content": {
+      "pl": "A więc… Tajemnicze zaginięcia w T Corp. dramatycznie wyjaśnione!",
+      "kr_sha256": "4ba3bd39c9ecd3d64dd9f267b0358f88148c374eb44bab3616aa719b8be92b72",
+      "en_sha256": "754e3918ad0eef8217c67489661d8a2f583e082aa76d3ff919913fa269bded4e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Don Quixote szeleści gazetą tak głośno, że aż drażni, i co chwila wybucha znaczącym śmiechem.",
+      "kr_sha256": "1077710c68692c7f907524d7cf52aa69ecf43fef6abc4a396e8cdb4ad8c8b6d5",
+      "en_sha256": "b92ed51a33474aa43fb61addf0854c6cd65663c6a61d3584934adae77764da04"
+    },
+    "dataList[id=20].content": {
+      "pl": "Sprawcami okazał się Ród Edgarów, co wywołało ogromny wstrząs w opinii…",
+      "kr_sha256": "abc0539625608ed1700345945e739f83d6e517bd7ae7f230b4d071873be7c544",
+      "en_sha256": "b76f0fe6a321b58d3492867934d578ae7e4b46c595eb0374c763145be9978641"
+    },
+    "dataList[id=21].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=22].content": {
+      "pl": "<T-to… to przeskoczmy szybciej.>",
+      "kr_sha256": "edc3ee6c43d94a36fd8ca79fc325924a872065a972459246e84c7c109fe4debc",
+      "en_sha256": "783a9a11de75002f9a5d31b3660288f8c9e6b7993faf2f23d47097770721115b"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ehem… Sprawa wyjaśniona dramatycznie dzięki drobnej pomocy osób przypadkowo przechodzących w pobliżu oraz brawurowej akcji Poborców 3. klasy z T Corp.…",
+      "kr_sha256": "c034f009392de2758e3215969851b55d4824f9fcffd66c50aceaf6e1936c5fe1",
+      "en_sha256": "327757fa7e09434fe11c1ffedaeae4408d4b576d9ca11c36d44775a78bd44f3a"
+    },
+    "dataList[id=24].content": {
+      "pl": "Hm, osoby przypadkowo przechodzące w pobliżu… czyżby chodziło o nas?",
+      "kr_sha256": "d686188752df4b14483c5e103646ddfccfd9ee121a1b58161fb7c1ee203004f9",
+      "en_sha256": "d63ca96b5e6613e35bb02b699fc2f71b34c7c6bf40f3ef269380acf79755a1f6"
+    },
+    "dataList[id=25].content": {
+      "pl": "Zrobili z nas statystów…",
+      "kr_sha256": "e7c421f3457e94bdb2bfdf44d2f040e8fab5e3ecf648131a042c231a590b0f19",
+      "en_sha256": "bf3bac08d16af7cde7937fa8664a48eab55b8ee94c4d3946d32de084ecb0223f"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nawet nazwy firmy nie podali…",
+      "kr_sha256": "a3db8589ba0f28e3c8540056863f2930ff1a201fa1d2197ad6f694a787084c17",
+      "en_sha256": "30de67c0d4f455c6e14491f3b8bebd3e068c8c0f14d2de7d0562f342152f300f"
+    },
+    "dataList[id=27].content": {
+      "pl": "No weź… A ci poborcy czasu? Przecież oni nawet nosa tam nie pokazali!",
+      "kr_sha256": "b3cd220212eb1225293394aa60ed270cd6204d5545ad3243c14c30d243b88cc9",
+      "en_sha256": "addafac333cc344045795b32274e15dcb1ba18d49557e77943bddcafe9685516"
+    },
+    "dataList[id=28].content": {
+      "pl": "Prasa zwykle tak działa.",
+      "kr_sha256": "b0bf71b63125bd2c0b2abf4e15c6a86f7f5da190d44e7ed3def44afb0c985c35",
+      "en_sha256": "0eb0c38200ea6bcd85c5a59b7b191e15e487884845ecf79c71904f350263724a"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ale… ale kto wie! Może po tej nowince ktoś przyjdzie przeprowadzić z nami wywiad…",
+      "kr_sha256": "2632c20c4fc4ba5d2c8aba6f4068a4db1fc9a8bc532cab98e020c402b43c5a19",
+      "en_sha256": "3611f7a918f935aa0e5e4de03d338f426ced4770dfcd604be9c705bc3c781e9e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Teraz już wiem, co ten śmiech oznacza.",
+      "kr_sha256": "7ead01b7ba56c0230ef2c6d85d39edecd17e424425102d655eef0c158f9be32a",
+      "en_sha256": "5c813cb2aa59c54fa71b577f89d6edabe27cef71e10090e7345a908b987faffb"
+    },
+    "dataList[id=30].content": {
+      "pl": "Musieliby najpierw wiedzieć, gdzie nas szukać, żeby przyjść z tym wywiadem…",
+      "kr_sha256": "e0a357b9f67fdaa1d75b5ee2b93986f5d3f097b49549b38cd6536c3b85d5063b",
+      "en_sha256": "e2205de5530b4c641ea9a2e8ab86f58fcb8adbd9c82f4e8ae12caa3fa7caaf78"
+    },
+    "dataList[id=31].content": {
+      "pl": "<Don Quixote… raczej nikt się nami tak bardzo nie zainteresuje. Zanim się jeszcze bardziej rozczarujesz…>",
+      "kr_sha256": "1889588b319d7776fbecd0fd5f844b35e0b7d7c17e125986d552d5ac08f4dda8",
+      "en_sha256": "6c86c51b32ef6fc3c6212b6d5b793594ab2635fe8388ee79ea9c850d57c2bb1a"
+    },
+    "dataList[id=32].content": {
+      "pl": "Wtedy między nas, zbitych w gwarną gromadkę, ktoś wśliznął się gładko jak woda.",
+      "kr_sha256": "000e08778bdfb3f3e6470fa83b0beb6a4c7eb6fa471b16dc7568f2b425684082",
+      "en_sha256": "3ef5ad749074f6512384d8fc4d2afddf5ca8c517be7cee7e6fcd663c6c7b8463"
+    },
+    "dataList[id=33].content": {
+      "pl": "Czy państwo są pracownikami Limbus Company?",
+      "kr_sha256": "c1cd6953ff97a5e3b3897a34369f2c1d9723874dd1e389b16782fcbac12d7b8c",
+      "en_sha256": "e186b4e1448b59fb982d22684a8e413d4b13ec70f6c165bde63bbb5765df2e07"
+    },
+    "dataList[id=34].content": {
+      "pl": "…Wy jesteście…",
+      "kr_sha256": "6d4b8122cdd4075e42d3964a10522a6524d0488ec684032d7bd01d3b1731e0ec",
+      "en_sha256": "157c13f2a0c6331fef6a02135cd1144454656a509283520f02d54a16aa0bbd5e"
+    },
+    "dataList[id=35].content": {
+      "pl": "Zakładam, że państwo już wiedzą, w jakiej sprawie przyszliśmy.",
+      "kr_sha256": "c830218e970b4395029b0a1d691d38b950fa6bfb7d8a7a0b4dfa550c7d873662",
+      "en_sha256": "0fbb00705c3127049ea4228e6336e0b73a52c6415e665c0d7263c3d2733af53e"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ooo! A jakże, wyczekiwałam was, aż mi włosy z głowy lecą!",
+      "kr_sha256": "488144551782b82f6a3a16453f437834d2644f04cdaf921a31b25ba8157c2f86",
+      "en_sha256": "ffa81e4568dde6c7dbccb2529f0c9e9fc04429d3a075b6c41e99eb73b9e33f97"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nuże, od czego zaczniemy?",
+      "kr_sha256": "d8d298686d5b1883582bdf22a225cf758f6b19fed8312cc89a21263349e5633f",
+      "en_sha256": "ac45ebfac912b2394fba6b0f05d877c299437d50097290f9074225e9af7becd0"
+    },
+    "dataList[id=38].content": {
+      "pl": "Co jest, oni serio przyszli z wywiadem?",
+      "kr_sha256": "fe6e3f2b8c7df4307eb429df3466c2cd5396c6d4a97d2fdf719f985ab8aff803",
+      "en_sha256": "b09bcccb21a14cdc77a0391a0e564e07ca174ff9e338fa9419e6167d96ab3084"
+    },
+    "dataList[id=39].content": {
+      "pl": "<Don Quixote miała rację z tym całym szumem…?>",
+      "kr_sha256": "a981a7f20f46c4a2553eeb9c28cc2a4b7d7e072c82961f7ac3ff5e9886f5e57a",
+      "en_sha256": "f481f1227f40b6ee04e8b7f30fdadd65d9df6fbfab16dd515a44498e80feb614"
+    },
+    "dataList[id=3].content": {
+      "pl": "I wiem też…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=40].content": {
+      "pl": "O żadnym… wywiadzie… mnie również nie poinformowano…",
+      "kr_sha256": "657bd73ca0a8b48b9824fc7828840c1fb0a89f717f9a8c16abcc1ac772a6c96c",
+      "en_sha256": "d07de5b0bbadc2f38e03721f82429c979d04eaa3149c7e7b2c8e87ac6d974622"
+    },
+    "dataList[id=41].content": {
+      "pl": "No pięknie, gdzie się podziewa Werg, kiedy jest potrzebny~ Gdzie ja miałam tę piankę do włosów, co Heathowi została…",
+      "kr_sha256": "2efa7f9b772b8fd2b69bb2e8baac872af5c986b6ac5196a7b60f65504085ccf4",
+      "en_sha256": "ad77a00a038e8a5ebf1eb98829cbd2de45295a8cef454672a5a6fb36d4f21581"
+    },
+    "dataList[id=42].content": {
+      "pl": "Ehem, ehem… Nuże, zaczynajcie.",
+      "kr_sha256": "29336b197bc1d119d7d9e7f78e8330d2bbeac85fcce7ce6eca4d1af23131066b",
+      "en_sha256": "0583f81e81bfafa252d14897e115511aaf7332c3bfe84977fe216d04842e7aeb"
+    },
+    "dataList[id=43].content": {
+      "pl": "A zatem…",
+      "kr_sha256": "a9475b2603fe4c669a480908c3e77772dd4c40ae6ae3e20ebd3b78fb7873153c",
+      "en_sha256": "c3bf5d2f28f0bd125ac2d6c2d17970dc1cf75e33d8f8111bf2e2ff2831bd1cf0"
+    },
+    "dataList[id=44].content": {
+      "pl": "Wszak nie mogę rzec, że wszystko to tylko ja-a-a uczyniłam!\nCzy podatek zostanie uiszczony w ratach?",
+      "kr_sha256": "48993d714d75b0318a4dbcbbb2fd8eabeb2215ef3c1be85f8df2d5d9c6e0ecfd",
+      "en_sha256": "f567730807ad736627fed760a1aa575878f73cb9a1c7d18b2575ef8404235306"
+    },
+    "dataList[id=45].content": {
+      "pl": "Słucham?",
+      "kr_sha256": "cf78b8a07c45f356a259ab2e0f6f86f729d64d6d68b4a611f00a99c84ebff26e",
+      "en_sha256": "b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228"
+    },
+    "dataList[id=46].content": {
+      "pl": "Hę?",
+      "kr_sha256": "c018113bd1f37a17c51d240738c386b8c6ff1e938a949c9390a4396fb9d77c2d",
+      "en_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e"
+    },
+    "dataList[id=47].content": {
+      "pl": "Chyba doszło do jakiegoś nieporozumienia…",
+      "kr_sha256": "896f68a387cd47b10b9ac268d567e179e4a78d5885babf5799e0b6e16ecc9bf2",
+      "en_sha256": "01acb4f7077512eab2362188e9dc4228aea7c333435ea4a9c2b5411a7655387a"
+    },
+    "dataList[id=48].content": {
+      "pl": "Jesteśmy poborcami z Agencji Poboru Czasu T Corp. i przyszliśmy odebrać zaległy podatek od czasu.",
+      "kr_sha256": "5c852e87b661a7a206dd006c7f2aaab4c72e4c00f6e9862178210132be91921f",
+      "en_sha256": "9c765837571bc66d8480f989e03ec113548d3453ca48f23702ae6a562ce47e1e"
+    },
+    "dataList[id=49].content": {
+      "pl": "Jak zawsze… tacy nigdy nie zjawiają się w dobrej sprawie…",
+      "kr_sha256": "af364b573dcdfa592ce7baccaf52e2097c21637e93a16f94fc2c53f03ae9fd71",
+      "en_sha256": "6b8cdb9ec39b8fb35c6ef20a314c40a7e257cc9b929800fc7d3a3867044a7599"
+    },
+    "dataList[id=4].content": {
+      "pl": "Uhu, he, he, he…!",
+      "kr_sha256": "4e57b18961dee1f447f3e5a3a64b6ace0d8c9d31ff98f32c1269c89221e1e143",
+      "en_sha256": "a025d9b27a0743cf4bac18e1031d57239071e60e334735504c9360aceeb6e611"
+    },
+    "dataList[id=50].content": {
+      "pl": "Podatek od czasu…? Niemożliwe…",
+      "kr_sha256": "b5171960908a87e443499c15eb66f5491483105fd4225ea4cc1dd852e82e7da0",
+      "en_sha256": "d1d2c71ed5a6fbcd4186e2fd6e573c69a52a9c2501c4d4806b2d53ffd68f7afd"
+    },
+    "dataList[id=51].content": {
+      "pl": "Zapłaciliśmy podatek od czasu już przy kontroli wjazdowej do Gniazda T Corp. Vergilius przecież wyraźnie…",
+      "kr_sha256": "f0284c35140b782e9367441e36aebbfa6c8d9ebee4b5507e5907d242f52e283a",
+      "en_sha256": "6b444654be9601a2c72c213155dcd3714adc8da55d16b934fe54f918e337c758"
+    },
+    "dataList[id=52].content": {
+      "pl": "Kilka dni wcześniej, na pokładzie Mephistophelesa.",
+      "kr_sha256": "7bfac582cb2347846048f48d7334cf8243a97d1c663646b9d67ac0de588c0000",
+      "en_sha256": "4e407a7d1dea24a5f1404748fffbe2b3676f9cde2e79b020c14f401178311a09"
+    },
+    "dataList[id=53].content": {
+      "pl": "Ale na pewno nic się nie stanie? Że będziemy tu chodzić bez zegarków…",
+      "kr_sha256": "333ff8d3c61a650ba96da1221e9626c0530e387340c00be2fa1efc5edf904c8a",
+      "en_sha256": "4fed49ec0771bbd06177b2cb4bfadfb48784c27effab88eaac85c8892cfff6fd"
+    },
+    "dataList[id=54].content": {
+      "pl": "Bo w T Corp. każdy…",
+      "kr_sha256": "bae6fecad6e8eab8a3a2bd6ea07780ca3940bd3812c30d60c04feebc9c07d27f",
+      "en_sha256": "a8d4d4444aed5b7bf76f6f79490e6719dec843d0958f2bf12ece7f88fcca4095"
+    },
+    "dataList[id=55].content": {
+      "pl": "…musi mieć przy sobie zegarek. Znam tę zasadę.",
+      "kr_sha256": "b98163528507d9a633b64401a51d07d37242beaa14524e00a47030ca3cc67b8c",
+      "en_sha256": "654ad6c2c809945ec21f6fd0f1e327d2f39324d569a3e5a9d532fee8b5ba2a50"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ale zawsze i wszędzie istnieje jakieś elastyczne wyjście. Tyle że w tej broszurze raczej go nie opisano…",
+      "kr_sha256": "23c1fa7fdd518206cdcbe546798f6bd1345bef0fea8b496efad8e8fe31a7a2c0",
+      "en_sha256": "1e8c2f3d36fbec5f63218d76c82967cc8f457bba8aebe4a8af28b34b8caf1ee2"
+    },
+    "dataList[id=57].content": {
+      "pl": "Przyjezdni, którzy chcą zostać krótko, mogą zamiast nabywać zegarek z góry uiścić odpowiedni podatek od czasu. Wtedy zasady T Corp. ich nie obowiązują.",
+      "kr_sha256": "03f64117b728feea8d5e88c01ea42d675a9d02fb733601838092b3056d4cf4f9",
+      "en_sha256": "791d276df51b458820740d89b3a49a8ac39d1e340d5ca3de44a75de6e024e21e"
+    },
+    "dataList[id=58].content": {
+      "pl": "Uzyskanie zegarka przez kogoś, kto nie urodził się w Dystrykcie 20, to zwykle niełatwa sprawa.",
+      "kr_sha256": "1579cef4a51e3686fe4917387c9e435f5b4008c44d6e442fc0dfd95ac6f0b8f1",
+      "en_sha256": "53c3eed62397620b2ce5c62facb42222d42fd054706e68cfd781ae8660b91e96"
+    },
+    "dataList[id=59].content": {
+      "pl": "Dlatego przed wjazdem zapłaciliśmy od ręki za trzydzieści dni.",
+      "kr_sha256": "63b05bc286bd13a14fcb9a79817530c533f3887f8afac5c7d4567951fcc96516",
+      "en_sha256": "a29baded112a4dece32e7aeea586f631582acea21650b7a43056a2e09f4219df"
+    },
+    "dataList[id=5].content": {
+      "pl": "…że nie ucichnie, dopóki we właściwej chwili nie zareaguję.",
+      "kr_sha256": "17b719dd9204b3cb1a2beed339c047478cc228edb06b03b376c39250f3286876",
+      "en_sha256": "3a9d0fa7be957f1094dfbea99010e26a3504500ff760d336f203ef13753b012a"
+    },
+    "dataList[id=60].content": {
+      "pl": "No proszę… To musiała być spora suma.",
+      "kr_sha256": "6145e7d203636d9f582912c4bb00a9c9d2c4d78b1ae3f2c4c428342b3b5e429b",
+      "en_sha256": "08e03070c515b02ed507e8d44ad65dfd9b5d75dad92eb12267cb87a4b0cca8d8"
+    },
+    "dataList[id=61].content": {
+      "pl": "A tak chciałam mieć zegarek… Jak mościa pani Outis…",
+      "kr_sha256": "cdd9691cff7120fa5aa582a40e1055bfafd047a6bd3ba9100679c350ddbe4e46",
+      "en_sha256": "e84dbbdf466340c3c4b8d008b7cd53e9d58c8ce1866577fe55fdb83c709a2999"
+    },
+    "dataList[id=62].content": {
+      "pl": "Nie noszę zegarka dla ozdoby!",
+      "kr_sha256": "d0fd3e6f7dd2ba01212bb89762aabc19bdd87f70d8495fd527b9a151789cc946",
+      "en_sha256": "1cf05ed15d0e8c8693b076d5ccae4330c933db7127f48a14c0cfc5254f3bcb6b"
+    },
+    "dataList[id=63].content": {
+      "pl": "Jak już mówiłem, firma nie ma kłopotów finansowych. Takie wydatki to oczywistość.",
+      "kr_sha256": "56af7592f27ea44d8b8a7e7db4a2059e19bce1be17f3f43f93af2746b1882b03",
+      "en_sha256": "a15fad70fc7b6571433ed9d4e869615bcd068096b89c98649391d6e2f35683a5"
+    },
+    "dataList[id=64].content": {
+      "pl": "Hm… Nareszcie zaczynamy działać jak prawdziwa firma.",
+      "kr_sha256": "5d93ad67d5c05b8111d3862d97ec4d66ec9d58a9371473d005d80d4cd2c90c12",
+      "en_sha256": "c52159ada4ab0cb8db95fc076611a8f5db6c2864434965b39b92961306ece635"
+    },
+    "dataList[id=65].content": {
+      "pl": "<No właśnie, musiała zajść jakaś pomyłka… Albo minimalnie przekroczyliśmy kwotę, którą zapłaciliśmy z góry.>",
+      "kr_sha256": "e0ae9667e6c989370055559851fee61521934e1542e2d0fff105e1cff727e170",
+      "en_sha256": "d6ea2812b805be5c69ddc985549516f17c1d631c0183f1170dcef2567bbd186a"
+    },
+    "dataList[id=66].content": {
+      "pl": "Poza tym nie jesteśmy tu nawet od trzydziestu dni.",
+      "kr_sha256": "c4bd105adff7b14155b3f9b5fe126af563d9db798621d107bcf4eea69816744a",
+      "en_sha256": "ed86e3e34ec0e0a80939346d2156e64cda63bc2e6a546ca6069c2c480263be7d"
+    },
+    "dataList[id=67].content": {
+      "pl": "Ech… Nawet jak trzeba będzie zabulić, to się sprzeda co nieco z ich gratów i jakoś się uzbiera.",
+      "kr_sha256": "9b8a25aed08ac8445724a05969148a33d7d854d01e90197216b1377758c5ab57",
+      "en_sha256": "639f8507fb5fb52699f36bb393b3a626291c9914b92d3de6acf29d8adb6e0af7"
+    },
+    "dataList[id=68].content": {
+      "pl": "Heathcliff wskazał brodą Sinclaira i Hong Lu.",
+      "kr_sha256": "3b81a0ab15f2f8684c769d8e1f186d61d59bbdbcee92bb2640692af42d5768bd",
+      "en_sha256": "eb29ce31f05c07d730681ebdd8ecdb940362739d8f29b57129d047057c17494f"
+    },
+    "dataList[id=69].content": {
+      "pl": "Hm… jeśli to coś pomoże…",
+      "kr_sha256": "ad4b2c3901ecdc8857d48bfb9200f85533bc5b98c191c64a83c3902909462f21",
+      "en_sha256": "9ad6db53d1ecf18d840843328bc7971fa17d59d63114cd962bbe7728d032ac37"
+    },
+    "dataList[id=6].content": {
+      "pl": "<Dobra. Don Quixote… o co chodzi?>",
+      "kr_sha256": "b2cfe6345323aca5f0788002804c39a04480ba9b410e7396f2bf7e607f44aeb6",
+      "en_sha256": "46472684e67ed81a722f27bd4f19db9ee0208614b09bf905effa3e16f71d139d"
+    },
+    "dataList[id=70].content": {
+      "pl": "Ach, tak sądzisz? Niewiele ze sobą zabrałem, ale…",
+      "kr_sha256": "a36c66bcdda7ee37cb4472ab5ff07289569d07e416b8e77c1e2b53ec82751bd7",
+      "en_sha256": "0642068184f8468eb5c5cf3e0ea2c30e132397fc899b0acd0b280d20dc107aee"
+    },
+    "dataList[id=71].content": {
+      "pl": "No to ile wynosi ten zaległy podatek od czasu?",
+      "kr_sha256": "c0cb2a313dfaa0ce76e24847dbc013747fd9aeb111e9c30417aacaa5ca7a032a",
+      "en_sha256": "78ed8bbeb2bf0f73ddb2c99743dc1ec2d1ab1299374199b233dd675dc82cacf0"
+    },
+    "dataList[id=72].content": {
+      "pl": "…Ehem.",
+      "kr_sha256": "80a612ea7ae745ff1c04ba3791b5347a0d09d6fc178431e1573fc13ad416741c",
+      "en_sha256": "c44ae4165e1183b4982002819bbc35ca9e977054656da7427cea59fee2a0256d"
+    },
+    "dataList[id=73].content": {
+      "pl": "Należny podatek od czasu…",
+      "kr_sha256": "04139159208add2093b14caa7aca5319d2fc1e71325d0e2d980b6f70bae2aaa9",
+      "en_sha256": "ff7969776ec103947e8476e27f0932f5b89f32c0644647505576a668d3327056"
+    },
+    "dataList[id=74].content": {
+      "pl": "…wynosi łącznie dziesięć miliardów czterdzieści milionów ahn.",
+      "kr_sha256": "67db9430c7d913acb1d84bce4ee77eb962a9f46e69f6deb3164deaff0e8a2404",
+      "en_sha256": "c43cfed2a1e5a595935181a287a48c8740c389343ddeb11dc7e7187742ca838e"
+    },
+    "dataList[id=75].content": {
+      "pl": "<Co?!>",
+      "kr_sha256": "b5b17e9859fa9d6fe90af79ca80014ca5b37b5d94b579eb9bc80ede3d3e630b1",
+      "en_sha256": "77f264a7ee1e787cfbedd9dbe8a13dacd5000996be4bddca25d4bf4a142cdf61"
+    },
+    "dataList[id=76].content": {
+      "pl": "A, ha, ha… Chyba coś mi się porobiło ze słuchem? Usłyszałam ‘dziesięć’… a co było potem?",
+      "kr_sha256": "347c493076d081d403a77278bcf89cc81d8806a49b4a5345ebc2b60d57058d0c",
+      "en_sha256": "6737f4767d6611a2d62bcb58199fffcb3e25d28c87a25e79bbed60e94589c399"
+    },
+    "dataList[id=77].content": {
+      "pl": "Przy takiej kwocie… chyba będziemy musieli zajrzeć do mojego domu, nie?",
+      "kr_sha256": "088113c6d7848722f63d33975f9f8ddf347d72dd90bf23b1e8564307c114650f",
+      "en_sha256": "ed6a494b98262a3991630a4f8c9f6aaaacf5aca4a61b651a0dbe5a59812ea8c4"
+    },
+    "dataList[id=78].content": {
+      "pl": "…A jeśli nie zapłacimy… to znaczy, jeśli nie będziemy w stanie… co wtedy?",
+      "kr_sha256": "932784ceecae66ccb408a0c5212d1db8ba4ef9d29e8aac3a744c367a086ba8f3",
+      "en_sha256": "689ee51bacabd68306c1417452e2355dbd7982f2458015e43e7f637ebde269b2"
+    },
+    "dataList[id=79].content": {
+      "pl": "Taka możliwość nie istnieje. Należność musi zostać uiszczona albo w czasie, albo w pieniądzu, wraz z odsetkami.",
+      "kr_sha256": "00a7ef6e47cf624f509e813d82b6e6af361570e60df9e901ffda275b39afc28f",
+      "en_sha256": "503d9397cc1dde59b09c4452f82c1c2f2157d873d07f0d203e4b30df18c3c60c"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ach… Mości Kierowniku, kompania tak prężnie rosnąca w Mieście jak nasza Limbus Company winna bezustannie baczyć na wszelkie wieści z wielkiego świata.",
+      "kr_sha256": "bf5e6f1226813d6b80c73bb80dfb85d8a44cf6278c5fca39e7f157ee6d4690e8",
+      "en_sha256": "b6377cadf546dfa237350a4761c397a6ae324f94af469f18cb6f7a72060288a9"
+    },
+    "dataList[id=80].content": {
+      "pl": "Co to w ogóle znaczy, zapłacić czasem…",
+      "kr_sha256": "d4fdcc9ca3e9c49c0e19c603dbda19f11694b13a90b1f3a6b6fb09b4c437588d",
+      "en_sha256": "dc1c99928d147c2a398ddb2a2ad44410fc5e45141317c0aff3d97a731c5eefad"
+    },
+    "dataList[id=81].content": {
+      "pl": "Właściwie już wcześniej ktoś na ulicy rzucił mimochodem coś o płaceniu czasem, ale nigdy nie słyszałem, co to dokładnie znaczy…",
+      "kr_sha256": "15e5e76d22c7116d35712a1cd080390cbea881b6912aa80c269370fe478e437c",
+      "en_sha256": "32212ca08ef7f33c6614f061131fc88d4a7dc45533a44ce3ca1360aa1bd39167"
+    },
+    "dataList[id=82].content": {
+      "pl": "<Wiecie coś o tym…? Yi Sang, Heathcliff?>",
+      "kr_sha256": "f4414521b28bd253b957c3c79a0ef8f2db1c0a0f29ac88ef9336639f5cee2b4f",
+      "en_sha256": "b447c004cf7027079d4ffbd6ecd0128fba3aa741b254c20a26d99b96a2f45096"
+    },
+    "dataList[id=83].content": {
+      "pl": "Hm…",
+      "kr_sha256": "88753503014213187cfc8ded22db9bff637036c76abece7fa77d88cf95e79af1",
+      "en_sha256": "08c98305c29c08718861a85c328e63913f352678099bafa876f8b532b3f3d0b1"
+    },
+    "dataList[id=84].content": {
+      "pl": "Gdy mieszkałem w T Corp., nie zdarzyło mi się nie uiścić podatku od czasu…",
+      "kr_sha256": "e2ce247f27a9fbdfce6ad4fd5d2c2999c47008dce9ec137281354acb319e60f1",
+      "en_sha256": "aa2b5b4b06e9496bdb7510cd11a89f04e07bfbf97fa9d2a49f8b8bbcaeb24478"
+    },
+    "dataList[id=85].content": {
+      "pl": "Przeto nie wiem, co spotyka tych, którzy go nie uiszczą.",
+      "kr_sha256": "8aac3b75d1860991357e29159cce96265c99fe910e578e34772174b32529a4cb",
+      "en_sha256": "9e877f2d59a917fe0cfab329afff6b27dd35a1f4d3c245b4235dd0346ce22555"
+    },
+    "dataList[id=86].content": {
+      "pl": "Ja też w rezydencji nie miałem do czynienia z czymś tak zakręconym jak podatek od czasu… A w Zaułkach wszystkim zajmował się szef. No, widziałem paru, co ich zawlekli, bo nie zapłacili…",
+      "kr_sha256": "b05dd10ea05d096f418f6a789b143ed1ec70abd5910f6216e45f387e4b078aec",
+      "en_sha256": "8f261991996565c8f9bdb31bf2bebb6f3a9ca558bc80be1ce6bdc2a4189fb5e8"
+    },
+    "dataList[id=87].content": {
+      "pl": "<To…>",
+      "kr_sha256": "1a1bd99c8dad9358b8ed8b50311e9b994bcb045cfa0a96b0fc1d1c2ad8e16251",
+      "en_sha256": "841294199b62246283ce7005aeac0c16b0560e72783f6c796e7ddf2529671631"
+    },
+    "dataList[id=88].content": {
+      "pl": "Po tak letnich odpowiedziach obu zacząłem kombinować, czy nie zapytać Faust, ale wtedy Outis nagle wystąpiła naprzód.",
+      "kr_sha256": "44d81334bbe2851e6616af26f08dfe96cc645ef73a9fa2d9e39c9815036fa9ad",
+      "en_sha256": "83977b45e497b688bb85fade7b5c3701c59e7a885d4f214408988d1e6bf15245"
+    },
+    "dataList[id=89].content": {
+      "pl": "To się w ogóle nie trzyma kupy. Jakim rachunkiem doszliście do tak niedorzecznej kwoty?",
+      "kr_sha256": "4ca777a7c6e535c341fe6659c0aeccd713df35595ffc1ab7ecd4b3a033b7243b",
+      "en_sha256": "a2b3ba2ef38c9ec1d241cb30c899a2fdaae48f9ca64627443f0b7754b1b9cd77"
+    },
+    "dataList[id=8].content": {
+      "pl": "O, tu, tu! Co rano czytać gazetę, jako czyni mości Meursault i ta oto Don Quixote! No?! Baczyć, co się w Mieście dzieje! No?!",
+      "kr_sha256": "18ad5910cbfad9adaca4355ce350224865ac0b8a25ef1e0c53518c3ba31bba84",
+      "en_sha256": "245a1e3789e78bc10f842dc6ebf4024384bf0eb0d2614c7e96a5a0bbac32e587"
+    },
+    "dataList[id=90].content": {
+      "pl": "Obliczenia podatkowe T Corp. są zawsze racjonalne.",
+      "kr_sha256": "59d1c6e60e6edeadbc1e743bd31c7e94d72969b8d995b9415a8a5777c213c042",
+      "en_sha256": "3f5fecad3503b80d94db2ec08144ee8c3ef2ac129a9c4d41413c04dc07fdc6cd"
+    },
+    "dataList[id=91].content": {
+      "pl": "Bezużyteczny czas wciąż upływa. Czy mogę uznać, że nie mają państwo ani możliwości, ani woli spłaty?",
+      "kr_sha256": "25fbd621081605ce3c40bac98eae20cd2c15c532cb961502f43981133d02c8c4",
+      "en_sha256": "9344000e64607062e7731b1b3d1ed8fef479df7470d2f4b9b2eac1cff3748085"
+    },
+    "dataList[id=92].content": {
+      "pl": "Zaraz, chwileczkę… Robi się nieprzyjemnie.",
+      "kr_sha256": "c1cc8fd5843c50cd32c12a3c55a0566cdfda1733fe96ac6ea8297c102dc56b9f",
+      "en_sha256": "e6f2ec1418149fd657482ccc8fa03987f327698eb5957c66934f6208ce9809a6"
+    },
+    "dataList[id=93].content": {
+      "pl": "Nie wydaje mi się, by było to rozsądne słowo…",
+      "kr_sha256": "81f0f5fb1474da07a3ac1a51cd630843b610803a6fbac5a5620596121f061c65",
+      "en_sha256": "08bb86bc403923d694e660b19fd113233bac82d2b2a83d0f72139d2c405d3260"
+    },
+    "dataList[id=94].content": {
+      "pl": "Dobrze, wy, którzy tam pomrukujecie z niezadowolenia. Prawo sprzeciwu mają tylko ci, którzy mają teraz w kieszeni dziesięć miliardów ahn.",
+      "kr_sha256": "f612c3aa58ac043f284520730d4e8c177c6cc52cf342e28c1fe1f3f3c00efe62",
+      "en_sha256": "ff1686a56d1800a3175dddb48643db6256b28dc641a5ff4aec3d5323c422fca1"
+    },
+    "dataList[id=95].content": {
+      "pl": "Jeśli nie macie… to stulić dzioby, a my usuniemy z drogi każdego, kto blokuje nasz marsz.",
+      "kr_sha256": "9b270b1f36fc444c1db10088d70e823f916b1faba8651da9194999bfc84775de",
+      "en_sha256": "34bdb23e59f13dd86f6435dad6599659bd0eee7333bdc7ff4aaa64a8c473501b"
+    },
+    "dataList[id=96].content": {
+      "pl": "Ciekawie się zapowiada. Śmierć warta dziesięć miliardów ahn…",
+      "kr_sha256": "6ed594c8f88e07da39fcc6e587323991a3e0e5e0302d2825626097b50350f3b0",
+      "en_sha256": "dc42072df0342b7aa8d2accc06989f5ff0dd556421ceef9a414ff012d704ec95"
+    },
+    "dataList[id=97].content": {
+      "pl": "…Dokładnie dziesięć miliardów czterdzieści milionów ahn.",
+      "kr_sha256": "8cb6b907f9d645c0b72ca3c918ad4be4863d146b524ed7b6065478a04e2bcffc",
+      "en_sha256": "ea96a737a56af7532aae3ecd0ec2744d5886514638ea7278d9519b7584176d6e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ej, pograj z nią trochę… No wiesz, Meursault ma ten swój rytuał z gazetą co rano.",
+      "kr_sha256": "76f3529fbf222762a50430ccf1cde4da9f237c0f8ef2641c5de9f70d36187d5b",
+      "en_sha256": "9c216817ec746459073573664fed4225d3a884899a2e51131971237282728ad4"
+    }
+  }
+}

@@ -2,12 +2,12 @@
 
 *rok 984-11 · T Corp. · Dystrykt 20*
 
-> Barwy powoli bledną,
-> a naprzeciw wychodzi nam porywisty wiatr i nawałnica.
-> Za szybami autobusu
-> majaczą wichrowe wzgórza.
+> Barwy z wolna płowieją,
+> nadciąga porywisty wiatr i niepogoda.
+> Za szybą
+> widać wzgórze, nad którym zawisła burza.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 53 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
@@ -15,189 +15,189 @@
 
 *— Przed walką —*
 
-Come back, Heath.
-To the manor where the last vestiges of its beauty remain in its violet flowers.
-To the manor where its storm-broken breach has siphoned all that was once warm.
-To the manor that gave you not only life... but also scorn and desolation.
-To the manor where your place was the frozen corner that couldn't be further from the hearth.
-Return from the moors.
-It’s time for you to come home.
+Wróć, Heath.
+Do rezydencji, w której z całego piękna zostały już tylko fioletowe kwiaty.
+Do rezydencji, z której przez wyrwę wybitą przez burzę uleciało całe ciepło.
+Do rezydencji, która dała ci życie, a w zamian okryła cię wzgardą i złamała.
+Do rezydencji, w której twoim miejscem nigdy nie był blask kominka, tylko zimny kąt.
+Wróć z wrzosowisk.
+Czas wracać do domu.
 
 #### Na pokładzie Mephistophelesa
 
-**Dante:** So this is what T Corp.’s Nest looks like...
-We had surprisingly little trouble making it past the Nest’s borders. I guess my concerns were unfounded.
-**Ishmael:** Well... Somehow, we made it through this Nest checkpoint without any trouble.
-**Don Quixote:** Ahem, ahem...! 'Tis nothing! Forsooth, such wild compliments are unnecessary, says I~
-**Gregor:** But... we... didn't say anything...?
-**Rodion:** She's grown so much...
-Everyone seems awfully relaxed for having just entered a different Nest.
-I guess everyone's gotten used to this by now. Humdrum, routine... I guess they'd be the words to describe the general sentiment among the Sinners.
-Except for one, that is.
-**Heathcliff:** …….
-**Dante:** We’re headed to this place called ‘Wuthering Heights’ next, right?
-I could tell from Heathcliff's glum expression that his mind was weighed down by all kinds of complicated concerns.
-**Heathcliff:** Huh? Uh… yeah.
-Though his eyes were staring at the moving scenery past the windows, his mind was affixed on something that his eyes couldn't see. Something that lay beyond the building walls.
-**Ishmael:** 'Wuthering' Heights...
-**Ishmael:** That manor must’ve been built on one windy hill, huh?
-**Heathcliff:** Yeah. Bloody 'wuthering', like its namesake.
-**Heathcliff:** ... Not a single corner of that place gave any comfort.
-Heathcliff’s voice carried an unusually dark tone. The other Sinners on the bus noticed this and began chatting him up.
-**Yi Sang:** A return to one’s homeland must bring forth quite the tangled mass of emotions.
-**Heathcliff:** Homeland? Well...
-**Heathcliff:** I wasn’t born here, I was raised here… I suppose that could still count as a ‘homeland’, in a way.
-**Heathcliff:** But it doesn’t conjure in me the same feeling that a ‘homeland’ is supposed to.
-**Yi Sang:** ... That is to say...?
-**Heathcliff:** You’ve no idea how many times I imagined it, played it out in my head. Returning to that bloody manor, smashing every little thing in that place to bits until there is nothing left...
-**Ishmael:** Okay, so you’ll smash everything to bits. Then what?
-**Ishmael:** Did you really learn nothing from watching what I went through at the Lake?
-**Heathcliff:** ... I did learn something.
-**Heathcliff:** If I ever lose the plot and push myself to the brink of no return, I trust that one of you louts will pull me right out of it.
-**Ishmael:** ... Are you giving us permission to beat the sense back into you?
-**Heathcliff:** Yeah. If that’s what it takes.
-**Ryōshū:** Interesting. How far are we allowed to go with bodily harm? Amputation? Nerve mutilation?
-**Sinclair:** Maybe we can at least smack his head really hard?
-**Heathcliff:** All right, you cheeky bastards...
-**Heathcliff:** Seriously, this ain't an invitation to use me as your emotional punching bag. I’m not in the mood to—
-**Hong Lu:** Still, I think your present self can do this, Heathcliff.
-**Heathcliff:** Huh? What do you mean my ‘present self’?
-**Hong Lu:** Heathcliff, your present self is… deprived. You're poor, and you don’t have anything left...
-**Heathcliff:** What? ‘Poor’…?
-**Heathcliff:** Right, now you’re skipping past the pleasantries and going straight into personal insults, yeah? I’m—
-**Hong Lu:** Oh, ha ha… I think you took my words the wrong way.
-Hong Lu is far from the most talkative Sinner, but when he does speak… he usually has something insightful to say.
-Though since he never says it in a way that’s immediately obvious, his words are very prone to misunderstandings…
-**Hong Lu:** In a way, we’re all ‘deprived’... and that can change a lot of things. Maybe there are things that we can understand only when we’re left with nothing.
-**Don Quixote:** Doth that poverty explain our current unsightly lack of colorfulness…?
-Don Quixote looked mournfully at everything around her, then at herself. She sounded like she was about to cry.
-Everything had been drained of color since the moment we entered T Corp. through the Backstreets.
-It feels like even more of our colors have been taken away since then.
-**Rodion:** I was wondering when we’d bring that up~
-**Rodion:** Haah, maybe we’ll get our colors back soon...
-**Rodion:** … or so I thought, like ten hours ago...
-**Rodion:** Are we gonna be colorless forever? Are we gonna be stuck in this gloomy hue for the rest of our lives? Seriously, nothing looks tasty in this sepia hue… I'm starting to lose even my will to live...
-**Rodion:** Everything’s in that sickly brown hue! Guys, even meat looks downright rotten in this color!
-**Gregor:** ... That's a bit of an overreaction, isn't it?
-**Rodion:** Oh, and what about those guys? They’ve got color in their clothes!
-With an annoyed look, Rodya gestured toward the people outside the bus.
-**Faust:** A sufficient amount of payment must be made in order to retrieve your colors. It must be emphasized that this question has been repeatedly answered on twenty-three separate occasions.
-**Heathcliff:** Well, let me have a gander. His coat, his trousers...
-**Heathcliff:** Hah, That bloke’s not even that loaded. He’s only trying to come off as though he is. Real toffs spare no cash to get every single colour back, even to their trivial trinkets like the rims of their glasses.
-**Hong Lu:** Did you also have to live without color when you lived here, Heathcliff?
-**Heathcliff:** No. The manor had some colour, yeah. … Though it was still far from vibrant.
-**Ryōshū:** Agreed. This is the color of shit. Blood should've remained red.
-**Heathcliff:** That poor sod’s going to get himself jumped wanderin’ about with that look. That's just enough colour to invite the bandits, but not enough to keep ‘em away.
-Heathcliff’s predictions came true soon enough; several thieves surrounded the ‘bloke who’s only trying to come off as though he’s loaded’ and bashed him on the back of his head.
-**Don Quixote:** Fie, a bunch of shameless villains they are!
-**Don Quixote:** Preying on a weak civilian like a pack of hyenas...!
-**Hong Lu:** Are they... what you would call a 'gang'?
-**Heathcliff:** Tsk, the gangs of T Corp. have certainly seen better days. I wouldn’t even call ‘em a gang… they’re just lowlives running out of ‘time’.
-**Heathcliff:** The last time I was here, scum like ‘em couldn't even dare to infest the streets so brazenly.
-**Dante:** … There are gangs that aren’t scummy?
-**Heathcliff:** ‘Course! The gang I was in would never dogpile on some poor, unarmed bloke like that.
-**Charon:** Charon wants to vroom-vroom. Can’t vroom-vroom with a roadblock.
-**Vergilius:** Well, there isn’t much point in waiting for the situation to resolve itself.
-Vergilius finally spoke up after quietly listening in on our discussion for the last few minutes.
-**Vergilius:** Take care of them before Don Quixote starts making a fuss about it.
-**Don Quixote:** Ooh! An enactment of justice! I thank thee!
-**Rodion:** He’s really starting to get the hang of this, huh...
-**Vergilius:** ... Haah.
+**Dante:** A więc tak wygląda Gniazdo T Corp.…
+Granicę Gniazda przekroczyliśmy bez najmniejszego kłopotu, aż głupio mi się zrobiło, że tak się denerwowałem.
+**Ishmael:** No… na szczęście tym razem kontrola na wjeździe do Gniazda poszła gładko.
+**Don Quixote:** Ehem, ehem… Toż to drobnostka… Ależ! Mówiłam wszak, że pochwały są zbędne~
+**Gregor:** Nikt cię nie chwalił…
+**Rodion:** Dorosła nam, oj, dorosła…
+Jak na to, że właśnie wjechaliśmy do innego Gniazda, wszyscy wydają się zaskakująco rozluźnieni…
+Może po prostu przywykli. “Jak zwykle”, “codzienność”… Pomyślałem, że właśnie takie słowa przychodzą do głowy w takich chwilach.
+Tak było ze wszystkimi. Poza jednym.
+**Heathcliff:** …
+**Dante:** Mówiłeś, że teraz jedziemy do rezydencji, która nazywa się Wuthering Heights, tak?
+Pociemniała twarz Heathcliffa zdradzała mętlik uczuć.
+**Heathcliff:** Hę? A… no tak.
+Niby patrzył na krajobraz za oknem, ale w jego oczach uparcie kłębiły się myśli, jakby chciały dosięgnąć czegoś, co leży jeszcze dalej.
+**Ishmael:** Wuthering… Heights, tak?
+**Ishmael:** Musiało tam nieźle wiać, co?
+**Heathcliff:** No, w tej rezydencji wiało jak cholera.
+**Heathcliff:** …Nie było tam ani jednego przytulnego kąta.
+Ten posępny głos, zupełnie do Heathcliffa niepodobny, powoli przyciąga uwagę pozostałych Grzeszników w autobusie.
+**Yi Sang:** Powrót w rodzinne strony… Zapewne niełatwo panu na sercu.
+**Heathcliff:** Rodzinne strony, no…
+**Heathcliff:** Nie urodziłem się tu, tylko wychowałem… Ale w sumie to chyba też się liczy jako rodzinne strony.
+**Heathcliff:** Tylko że nie czuję tego, co ludzie zwykle czują na myśl o rodzinnych stronach.
+**Yi Sang:** …Zatem?
+**Heathcliff:** W głowie przerabiałem to z tysiąc razy. Jak wracam do tego… cholernego domu… i rozwalam wszystko, do ostatniego gratu…
+**Ishmael:** Rozwalisz wszystko, a potem co?
+**Ishmael:** Patrzyłeś na mnie i niczego się nie nauczyłeś?
+**Heathcliff:** …Nauczyłem się.
+**Heathcliff:** Że nawet jak mi odbije i dojdę do tego, że już prawie zdechnę, to ktoś z was jakoś mnie z tego wyciągnie.
+**Ishmael:** …Czyli mamy cię wyciągnąć, nawet jeśli trzeba będzie cię sprać?
+**Heathcliff:** Nawet jeśli trzeba będzie mnie sprać. Jeśli będzie trzeba.
+**Ryōshū:** Na ile nam pozwalasz? Amputacja kończyn czy uszkodzenie tkanki nerwowej…
+**Sinclair:** A tak porządnie przyłożyć mu w głowę chyba wolno?
+**Heathcliff:** Ej, wy gnoje…
+**Heathcliff:** Nie mówiłem, że możecie się na mnie wyżyć. Ja tu na serio…
+**Hong Lu:** Ale wydaje mi się, że taki Heathcliff, jaki jesteś teraz, da sobie radę.
+**Heathcliff:** Co ty gadasz, jakie “teraz”?
+**Hong Lu:** No bo teraz jesteś biedny i nic ci nie zostało.
+**Heathcliff:** Co? Biedny…?
+**Heathcliff:** Postanowiłeś się już otwarcie czepiać, tak? Ja…
+**Hong Lu:** Ach, ha, ha… Nie, chyba źle mnie zrozumiałeś.
+Hong Lu na ogół nie mówi wiele, ale od czasu do czasu rzuca zdania, które zdają się kryć głęboki sens.
+Tyle że zwykle ujmuje je tak, że łatwo je opacznie zrozumieć, więc rzadko mają okazję zabłysnąć…
+**Hong Lu:** Wszyscy jesteśmy biedni. Więc pewnie wiele się zmieniło w porównaniu z dawnymi czasami. Może dopiero kiedy nic się nie ma, można zrozumieć to, czego się wcześniej nie rozumiało.
+**Don Quixote:** Czyż przez to ubóstwo… musimy wciąż nosić na sobie te bure, zatęchłe barwy?
+Don Quixote, bliska płaczu, spoglądała na przemian na widok za oknem, na wnętrze autobusu i na samą siebie.
+Odkąd przez Zaułki dotarliśmy do T Corp., wszystko wokół wyblakło.
+A może… od tamtej pory zrobiło się jeszcze gorzej.
+**Rodion:** Ciekawe, kiedy ktoś to wreszcie poruszy, myślałam sobie~
+**Rodion:** Ech, jak długo jeszcze mamy chodzić w takich kolorach?
+**Rodion:** …pomyślałam sobie ledwie dziesięć godzin temu…
+**Rodion:** A tu jedziemy i jedziemy, i nic nie wraca! Mamy tak całe życie przeżyć w tej szarzyźnie? Od tego człowiekowi przechodzi apetyt i odechciewa się żyć…
+**Rodion:** Nawet jak jem mięso! To mięso! Wygląda na zepsute!
+**Gregor:** …Nie za duży przeskok?
+**Rodion:** A tamci…? Przecież oni mają kolorowe ubrania!
+Rodion z nadąsaną miną wskazała coś za oknem.
+**Faust:** Licząc odpowiedzi udzielone poszczególnym osobom, to już dwudziesta trzecia, ale powtórzę: aby odzyskać kolory, należy uiścić odpowiednią opłatę.
+**Heathcliff:** Skoro tyle kolorów odzyskał… płaszcz… spodnie…
+**Heathcliff:** Ha, ten gnój wcale nie jest taki nadziany, tylko szpanuje. Prawdziwi bogacze odzyskują kolor nawet w oprawkach okularów i błyskotkach.
+**Hong Lu:** Heathcliff, a kiedy tu mieszkałeś, też przez cały czas nie widziałeś kolorów?
+**Heathcliff:** Nie, rezydencja była po części wyjątkiem. …Chociaż i tak kolory były tam lipne.
+**Ryōshū:** Zgoda. Lipne. Mogliby chociaż oddać kolor krwi.
+**Heathcliff:** Ale ten typ… jak będzie tak łaził z tymi połowicznymi kolorami, to zaraz ktoś mu przyłoży w potylicę.
+Czy to przepowiednia Heathcliffa się sprawdziła, czy co, w każdym razie ten, który “wcale nie jest taki nadziany, tylko szpanuje”, wkrótce został otoczony przez kilku zbirów i oberwał w potylicę.
+**Don Quixote:** Cóż za nikczemni, bezwstydni łotrzy!
+**Don Quixote:** Całą zgrają napastują niewinnego przechodnia, co szedł samotnie!
+**Hong Lu:** To są… ci, których nazywa się gangiem?
+**Heathcliff:** Tsk, wszystko tu zeszło na psy. Tego nawet gangiem nazwać nie można. Zwykłe męty, którym nie starcza czasu.
+**Heathcliff:** Kiedy stąd odchodziłem, takie robactwo nie łaziło sobie po ulicach w biały dzień.
+**Dante:** A są gangi, które nie są robactwem?
+**Heathcliff:** Jasne, że są! Mój gang nie rzucał się całą bandą na byle słabeusza!
+**Charon:** Charon chce pędzić. Droga zatkana, nie ma brum-brum.
+**Vergilius:** Cóż, nie ma sensu tracić tu czasu.
+Odezwał się Vergilius, który dotąd tylko słuchał rozmowy, rozparty w fotelu.
+**Vergilius:** Wysiądźcie i załatwcie to, zanim Don Quixote zacznie robić hałas.
+**Don Quixote:** Ooo! Wymierzanie sprawiedliwości! Dzięki ci!
+**Rodion:** Pan przewodnik chyba też już przywykł…
+**Vergilius:** …Haa.
 
-### Etap 6-2 · Nie ma CZASU
-
-*— Przed walką —*
-
-#### T Corp.’s Streets
-
-**Urgent T Corp. Gangster** (*T Corp.*): Away, ya gits. This one’s ours!
-**Urgent T Corp. Gangster:** Looks like you lot are running low on time as well… tough luck! We’ve only got thirty minutes ourselves!
-**Scared T Corp. Gangster** (*T Corp.*): Oi, maybe they’re one of the Dead Rabbits or somethin’.
-**Gregor:** Thirty minutes? Thirty minutes for what?
-**Urgent T Corp. Gangster:** Ain’t possible. The old Dead Rabbits and their vigilante ways are no more… All they do nowadays is starin’ at ya funny from behind those odd masks.
-**Heathcliff:** Masks? What? What are you—
-**Scared T Corp. Gangster:** Bollocks, we don’t got time for this… let’s kill 'em quick!
-They began rushing at us with bloodshot eyes, not giving Heathcliff time to even finish his sentence.
-
-### Etap 6-3 · Nie ma CZASU 2
+### Etap 6-2 · Nie ma czasu
 
 *— Przed walką —*
 
-#### T Corp.’s Streets
+#### Gdzieś na ulicach T Corp.
 
-**Heathcliff:** Oi.
-**Heathcliff:** ... Nice hat you've got there. Where'd ya get it?
-**Overdramatic Civilian** (*T Corp.*): EEEK!! I-I’m sorry! Please, take everything! Take as much time as you want! H-here’s my watch!
-**Don Quixote:** SIR HEATHCLIFF…!!!
-Heathcliff was looming over the man and growling threateningly... He certainly fit the look of a ‘villain’ from this particular angle.
-**Heathcliff:** Lass, I was just complimenting him for his sharp fashion choices! The lad’s overreacting!
-**Overdramatic Civilian:** T-this is literally everything I have…! I don’t got any money for ransom even if you were to kidnap me!
-**Overdramatic Civilian:** P-please, please don’t kidnap me! I’ve got family… they're all waiting for me to come home…!!!
-The man we inadvertently saved from the hands of thieves was shuddering and screaming incoherently, almost to an unnatural degree.
-… And we were still not out of the dark alleyways where other thieves might be waiting to get the jump on us...
-**Overdue T Corp. Gang** (*T Corp.*): The hell is this racket… Oh?
-**Overdue T Corp. Gang:** Well, well, well. What do we have ‘ere? I think I'm seein' loads of time rolling in right before us!
-**Overdue T Corp. Gang:** Ten minutes! No, we’ll take five minutes, too! Hand it over, now!
-**Gregor:** Why the hell is every fella here so obsessed with time?!
-**Overdue T Corp. Gang:** If you won’t give it up willingly, we’ll have to kill you all and take that clock for ourselves!
-**Dante:** Huh? Clock?
-**Dante:** … Wait, me?
+**Spieszący się gangster T Corp.** (*T Corp.*): Ej, tego tu my pierwsi upatrzyliśmy.
+**Spieszący się gangster T Corp.:** Wam pewnie też brakuje czasu… ale nam zostało ledwie trzydzieści minut!
+**Wystraszony gangster T Corp.** (*T Corp.*): A może to jacyś z gangu w stylu Dead Rabbits?
+**Gregor:** Trzydzieści minut? Czasu? O czym ty gadasz?
+**Spieszący się gangster T Corp.:** Gdzie tam. Dead Rabbits, co kiedyś bawili się w straż obywatelską, już nie ma. Teraz tylko łażą w tych dziwacznych maskach i gapią się pustym wzrokiem…
+**Heathcliff:** Co? W maskach? Co ty…
+**Wystraszony gangster T Corp.:** I tak nie mamy czasu, cholera… Załatwmy ich migiem!
+Zanim Heathcliff zdążył skończyć, rzucili się na nas w pośpiechu, z przekrwionymi oczami.
+
+### Etap 6-3 · Nie ma czasu 2
+
+*— Przed walką —*
+
+#### Gdzieś na ulicach T Corp.
+
+**Heathcliff:** Ej, ty.
+**Heathcliff:** …Fajny kapelusz. Gdzie kupiłeś?
+**Histeryzujący obywatel** (*T Corp.*): Iiiiii!! Przepraszam! Proszę brać wszystko! Może pan wziąć z mojego zegarka tyle czasu, ile pan chce!
+**Don Quixote:** Mości Heathcliffieee…!!!!
+Heathcliff, który pochylał się nad leżącym i mówił do niego niskim głosem, wyglądał, trzeba przyznać, jak rasowy złoczyńca…
+**Heathcliff:** Ej, przecież ja go tylko pochwaliłem! To on tak przesadza!
+**Histeryzujący obywatel:** J-ja poza tym nie mam kompletnie nic… Nawet gdyby mnie państwo porwali, nic się z tego nie wyciśnie…!
+**Histeryzujący obywatel:** Tylko nie porwanie… W domu czeka na mnie rodzina…!!!
+Człowiek, któremu mimochodem pomogliśmy, trząsł się i wrzeszczał w jakiś zupełnie przesadny sposób.
+…I to w ciemnym, ustronnym miejscu, gdzie lada chwila mogli wyskoczyć następni.
+**Gang T Corp. bez czasu** (*T Corp.*): Co to za hałasy… O?
+**Gang T Corp. bez czasu:** A to co za jedni? Czas sam nam się pcha w ręce?
+**Gang T Corp. bez czasu:** Dziesięć minut, a choćby i pięć, dawać, szybko!!
+**Gregor:** Co jest z wami… Ten i tamten, każdy tylko czas i czas!
+**Gang T Corp. bez czasu:** A jak nie… to zostaje tylko was wszystkich wykończyć i zabrać ten zegar!
+**Dante:** Zegar?
+**Dante:** …Mnie?
 
 *— Po walce —*
 
-**Heathcliff:** You...
-**Overdramatic Civilian** (*T Corp.*): EEEEK!!!
-**Heathcliff:** Quiet… Or you’ll attract even more of ‘em to us.
-**Heathcliff:** Shut your gob right now or we’ll feed you to the meat grinder back at our rickety, cannibal bus. Is that clear?
-**Overdramatic Civilian:** T-then...
-**Overdramatic Civilian:** You’re not here to kidnap me?
-**Gregor:** No. For the… I don’t even know how many times we’ve told you.
-**Don Quixote:** Of course not, indeed! For we are the Limbu— Fix— Justi—
-… She is trying so, so hard not to say it.
-**Don Quixote:** … the passers-by. Of justice. Sir Heathcliff here can be rather brutish in his manner of speech, that is all...
-**Overdramatic Civilian:** R-right… Passers-by of justice...
-**Hong Lu:** So why are they asking us for time, not money?
-**Rodion:** … Maybe time’s just another commodity to be sold and bought here.
-**Ishmael:** Guys… is it just me again…? The T Corp. pamphlet guide... did no one really...?
-…Ishmael’s eyes start to glaze over. Once again, she may have been the only Sinner who bothered to read up on our destination…
-**Yi Sang:** In T Corp… also known as TimeTrack Corporation...
-**Yi Sang:** … its citizenry utilizes timepieces as personal identification. They oft trade with ‘time’ instead of physical currency; their means of transaction done via the timepieces they carry. Most laborers in these lands are rewarded for their efforts with time.
-**Ishmael:** Haah… thanks for the explanation, Yi Sang. I’ll let it slide this time.
-**Dante:** So… is this going to be a problem? Outis is the only one of us who carries a watch.
-**Hong Lu:** Ohh~ you mean her broken wristwatch? I always thought that wearing a stopped watch was a neat fashion statement—
-**Outis:** … It’s not a fashion item. It never was. How insolent of you to assume.
-**Gregor:** Right, I’ve been meaning to ask… what got ya so freaked out about a kidnapping earlier?
-**Overdramatic Civilian:** Oh… There’s a pretty scary rumor of indiscriminate kidnappings going around these T Corp. streets.
-**Overdramatic Civilian:** These are abandoned streets, so when I saw a dozen or so people running around together, I was scared that you guys might be the infamous kidnapping Syndicate or something...
-**Outis:** We need more details. I want the who, when, where, what, how, and why. Proceed.
-**Overdramatic Civilian:** P-people have been going missing around here.
-**Overdramatic Civilian:** This kinda became the last known location for a bunch of missing people. Everyone becomes a shut-in during the foggy days ‘cause they don’t wanna get kidnapped.
-**Overdramatic Civilian:** L-look, it’s even on the front page of this T-Times newspaper here. Mysterious Kidnapping Fear Sweeps District.… Not Even A Single Body Found… I can keep reading, if you want...?
-Meursault, Rodya, and Don Quixote began enthusiastically reading the sensationalized titles and the attached articles on the newspaper he showed us.
-**Meursault:** Hm...
-**Rodion:** Oh… Ohoho… I gotta check out that award-winning eatery… it's not so far from where we are...
-**Don Quixote:** Aha, so the time retrieval Fixers have said as such in these interviews...
-**Dante:** Are you guys even reading the same article?
-**Heathcliff:** ... Lad’s right. There’s a lot less people around here than I remember.
-**Heathcliff:** This street used to be packed with workers headed to their factory jobs and inventors selling their useless trinkets… It’s never been this... empty.
-This empty street of T Corp. was thick with fog, the bustling crowd from Heathcliff's memories nowhere to be seen.
-Maybe the lack of color made the fog appear even thicker.
-**Outis:** This reminds me of the kidnapping ‘rumor’ we heard when we were working on the Blade Lineage case.
-**Ishmael:** Missing people… Maybe there really is a messed-up kidnapping, human trafficking Syndicate roaming this area.
-**Heathcliff:** I’ve never heard of such Syndicate strutting about this place. Back when I lived here, at least.
-**Meursault:** It is a statistical impossibility for a human trafficking Syndicate to leave zero evidence behind. There is bound to be one or two they let slip between their fingers.
-**Meursault:** Especially if this 'Syndicate' is so prolific to the point of indirectly discouraging the public from leaving their homes, a body or two will invariably be found.
-**Sinclair:** If they really didn’t leave any bodies, then maybe it’s worse than just your usual murders...
-**Hong Lu:** Maybe it’ll be more dangerous the more we look into it?
-**Dante:** If it’s not just another violent tragedy… then maybe there’s more to this than we think. Maybe there's some powerful organization pulling the strings...
-**Rodion:** Y’know, that’s a lot of conjecture to make just from the fact that no bodies have been found.
-**Sinclair:** I'm sorry?
-**Rodion:** Guys. The Night in the Backstreets.
-**Rodion:** A single sweep from those Sweepers leaves nothing behind. Every trash in the Backstreets, including corpses, is completely cleaned up.
-**Gregor:** Right… They'd clean up even the corpses, yeah.
-**Rodion:** 'Course, it's kinda scary that they clean up more than just trash~
-**Dante:** Yeah… The idea of Sweepers really freaked Sinclair out for a while.
-**Sinclair:** … That’s because Rodya kept making funny noises and Sweeper impressions at me every night…!
+**Heathcliff:** Ty…
+**Histeryzujący obywatel** (*T Corp.*): Iiiiii!!!
+**Heathcliff:** Zamknij się… Przez to twoje durne wrzeszczenie wszystko się ciągle sypie.
+**Heathcliff:** Jak się zaraz nie zamkniesz, to zawlokę cię do autobusu-ludożercy i dam na pożarcie tej kupie złomu, kapujesz?
+**Histeryzujący obywatel:** T… to…
+**Histeryzujący obywatel:** To państwo nie przyszli mnie porwać…?
+**Gregor:** No nie, mówiliśmy ci to już chyba ze sto razy…
+**Don Quixote:** Ależ skądże!! Jesteśmy przypadkiem przechodzącymi… sprawiedliwymi… Limb… Fik…
+…Dzielnie się trzymasz, Don Quixote.
+**Don Quixote:** Nie, wędrowcami jesteśmy. Ten oto mości Heathcliff ma jeno nieco opryskliwy sposób mówienia…
+**Histeryzujący obywatel:** A… rozumiem. Wędrowcy…
+**Hong Lu:** Ale czemu oni żądają czasu, a nie pieniędzy?
+**Rodion:** Czas też… można kupić i sprzedać?
+**Ishmael:** Przewodnik po T Corp.… znowu… dalej nikt…?
+Wzrok Ishmael błądzi. Jak zwykle wygląda na to, że tylko ona poczytała cokolwiek o celu naszej podróży…
+**Yi Sang:** W T Corp.… czyli w TimeTrack Corporation…
+**Yi Sang:** …zegarki służą za dowód tożsamości. Za ich pośrednictwem handluje się też czasem zamiast pieniędzmi. Większość robotników otrzymuje za swą pracę zapłatę w czasie.
+**Ishmael:** Uff… Przez wzgląd na Yi Sanga tym razem odpuszczę.
+**Dante:** Ale z nas wszystkich zegarek ma tylko Outis. Nic nam nie będzie?
+**Hong Lu:** Ach~ Chodzi o ten zatrzymany zegarek na rękę? Który nosisz dla ozdoby…
+**Outis:** …Nigdy nie był ozdobą. Co za impertynencja.
+**Gregor:** A co to było z tym porwaniem, o którym mówiłeś?
+**Histeryzujący obywatel:** Ach… Po ulicach T Corp. krążą złowrogie plotki, że ludzi porywa się na prawo i lewo.
+**Histeryzujący obywatel:** Teraz nikt już tędy nie chodzi, a państwo szli taką gromadą, więc pomyślałem, że to może ta banda porywaczy z plotek…
+**Outis:** Konkretnie. Najlepiej: kto, co, gdzie, kiedy, jak i dlaczego.
+**Histeryzujący obywatel:** Z… zaginieni, o to chodzi.
+**Histeryzujący obywatel:** Podobno ostatnio ludzie znikają tu bez śladu. Teraz wystarczy, że zgęstnieje mgła, a wszyscy ze strachu siedzą zamknięci w domach.
+**Histeryzujący obywatel:** O, n-na pierwszej stronie tej T-Times, co się tu akurat poniewiera, też o tym piszą. Tajemnicze porwania, szok, przerażenie, groza… Nie odnaleziono ani jednego ciała… Czytać dalej?
+Meursault, Rodion i Don Quixote z zapałem rzucili się do lektury gazety z krzykliwymi nagłówkami.
+**Meursault:** Hm…
+**Rodion:** O… Oho… Nagrodzona knajpka gdzieś w pobliżu…
+**Don Quixote:** Hmm… Fikserzy od odzyskiwania czasu udzielili takiego wywiadu…
+**Dante:** Wy… na pewno czytacie tę samą gazetę?
+**Heathcliff:** …Fakt. Ludzi chodzi tu dużo mniej niż kiedyś.
+**Heathcliff:** Tu zawsze był tłok: robotnicy szli do fabryk, wynalazcy wystawiali swój tandetny sprzęt… Nigdy nie było tu tak pusto… a jednak.
+Na opustoszałej ulicy T Corp. zamiast tłumów, o których mówił Heathcliff, kłębiła się gęsta mgła.
+Może wydawała się tak gęsta przez to, że to miejsce zabrało nam kolory.
+**Outis:** Przypomina to upiorną historię, którą słyszeliśmy przy niedawnej awanturze z Rodem Ostrza.
+**Ishmael:** Zaginięcia… Czyli jednak działa tu jakaś podła organizacja, która porywa i sprzedaje ludzi?
+**Heathcliff:** …Nie słyszałem, żeby takie gnoje panoszyły się tu otwarcie. Przynajmniej… za moich czasów.
+**Meursault:** Jeśli istnieje organizacja trudniąca się handlem ludźmi, musi zostawić ślad. Albo dwa.
+**Meursault:** Tym bardziej przy działalności na skalę, która tak wyludniła ulice. Ciało lub dwa zawsze się znajduje.
+**Sinclair:** Skoro nie zostają nawet ciała… to nie chodzi tylko o to, że ktoś ginie albo zabija…
+**Hong Lu:** Czyli im głębiej będziemy kopać, tym może być niebezpieczniej?
+**Dante:** Jeśli to nie jest po prostu okrutna historia… to może trzeba założyć, że działa tu jakaś wielka siła.
+**Rodion:** Nie no. Po samym braku ciał trudno tak wyrokować~
+**Sinclair:** Słucham?
+**Rodion:** Przecież jest Noc w Zaułkach.
+**Rodion:** Jak przejdą Zamiatacze, to wszystkie śmieci, razem z trupami, są sprzątnięte do czysta.
+**Gregor:** No tak… Mogą uprzątnąć nawet ciała.
+**Rodion:** Pewnie, to straszne, że sprzątają nie tylko śmieci~
+**Dante:** Zamiatacze… Sinclair przez jakiś czas strasznie się ich bał.
+**Sinclair:** …Bo pani Rodion co noc robiła jakieś dziwne odgłosy i tylko mnie…!
 
 ### Etap 6-4 · List
 
@@ -205,3501 +205,3511 @@ Maybe the lack of color made the fog appear even thicker.
 
 #### Na pokładzie Mephistophelesa
 
-**Sinclair:** A mysterious case of missing persons in a street shrouded in thick, heavy fog...
-**Sinclair:** It's... almost as if we're in the middle of some scary urban legend. Not that I’m scared... Not at all. Ha. Ha. Ha. Ha. Ha.
-**Gregor:** Don’t force yourself to laugh, Sinclair.
-**Rodion:** I don't like this at all~ We're this scared so soon after entering the nest?
-Everyone seems to be on edge, thanks to the unsettling story we heard earlier.
-... I know what to do.
-**Dante:** Hey, Heathcliff. That invitation… can you read it out loud for us again?
-It'll be a good idea to remind ourselves of our current mission. Besides, I could use a refresher myself.
-**Heathcliff:** Hmph… It’s just an invitation. There ain't anything special about it.
-The neatly folded invitation Heathcliff produced from his pockets completely betrayed his attempt at appearing aloof. It was folded with such tender care that it almost resembled a neat paper craft. He cleared his throat.
-**Heathcliff:** Ahem.
-Some time later...
-**Heathcliff:** "... Please, honour this occasion with your presence."
-**Heathcliff:** "… With great respect, Nelly."
-**Rodion:** And…? And…?
-**Heathcliff:** … Bollocks.
-**Heathcliff:** "Y-you have to be here, Heath. I’ll be waiting. - Cathy".
-**Gregor:** Daaamn...
+**Sinclair:** Tajemnicze zaginięcia na spowitych mgłą ulicach…
+**Sinclair:** Brzmi jak jakaś… upiorna miejska legenda. Ale ja się wcale nie boję… Ha. Ha. Ha.
+**Gregor:** Nie musisz się zmuszać do śmiechu, Sinclair.
+**Rodion:** Złowróżbnie~ Niedobrze, jak już na samym starcie tracimy rezon.
+Po tej ponurej opowieści w autobusie panuje nerwowa atmosfera.
+W takiej chwili…
+**Dante:** Heathcliff, to… zaproszenie. Możesz je przeczytać jeszcze raz?
+Dobrze będzie przypomnieć sobie, po co tu jesteśmy. Zresztą sam mam w tym trochę mętliku.
+**Heathcliff:** Phi… Głupie zaproszenie. Po co je czytać.
+…powiedział i wyjął zza pazuchy zaproszenie, złożone tak starannie i schludnie, jakby zamierzał zrobić z niego origami.
+**Heathcliff:** Ekhm.
+Chwilę później…
+**Heathcliff:** …Będziemy wdzięczni, jeśli zechce Pan zaszczycić nas swoją obecnością.
+**Heathcliff:** …Z wyrazami szacunku, Nelly.
+**Rodion:** I… i co dalej?
+**Heathcliff:** …A niech to.
+**Heathcliff:** M-musisz przyjść, Heath. Będę czekać. …Cathy.
+**Gregor:** Uuu…
 **Rodion:** Oho~!
-… This wasn’t exactly what I had in mind when I asked him to read that letter.
-**Ishmael:** Ugh... What are we, a party crowd at some dive bar?
-**Rodion:** Oh, that wasn't what we were going for?
-**Heathcliff:** I knew that this would happen… I ain't even mad.
-**Heathcliff:** Besides… all she said is that she’d be waiting. She never said she missed me or 'wanted' to see me.
-**Gregor:** C’mon, bud. Just look at the way she wrote it. Here...
-**Rodion:** Lemme see, lemme see~
-Some Sinners gather in a circle like they’re doing a literary analysis of the invitation letter. Maybe I was worrying too much.
-**Sinclair:** Haha… they’re like school kids opening their first love letters.
-**Rodion:** What, were ya never ever interested in those things, Sinclair?
-**Sinclair:** I was…! I was… a good, diligent student. The only things I ever cared about were my textbooks and the school lectures!
-**Don Quixote:** Sinclair, thy countenance appeareth to be turning rosy agai—
-**Sinclair:** For the last time, I said! It’s! Genetics!!!
-**Rodion:** What about you, Dante?!
-**Rodion:** O-oh, nevermind...
-**Dante:** Hey, what’s with that oddly sorry look on your face…?
-**Meursault:** The manager has no need for your sympathy. I am certain that there are those who appreciate their unique appearance.
-**Dante:** …….
-**Yi Sang:** Is it not… odd?
-**Ishmael:** What, that someone actually wrote Heathcliff a love letter?
-**Hong Lu:** Oh my, Yi Sang… that is such a rude thing to say...
-**Yi Sang:** N-no, I had no intention of relaying such crass sentiments to... I—
-**Ishmael:** Just kidding, Yi Sang. Just kidding. I was actually thinking the same thing.
-**Ishmael:** Since we’re not looking for a Lobotomy Corp. branch of T Corp., since we’re heading to this 'Wuthering Heights' manor instead...
-**Ishmael:** … I suppose that that’s where we’ll find the Golden Bough.
-**Yi Sang:** That was precisely what I had intended to convey, Miss Ishmael.
-**Vergilius:** Thank you for bringing that up. I was starting to get tired of being the bringer of unpleasant news.
-**Vergilius:** Hopefully, none of you are under the impression that we're headed to Wuthering Heights just because of some invitation Heathcliff received. Because if you are... you'll be sorely disappointed.
-**Heathcliff:** Right, so if we're lookin' at the context she wrote this in, what she's really tryin' to say here is...
-**Gregor:** No, no. Bud, you gotta look at the tone she used here.
-**Ishmael:** … Sure. Moving on.
-**Faust:** There was a report from the LCCB that a Golden Bough has been observed.
-**Faust:** They narrowed its location down to somewhere within the Wuthering Heights manor...
-**Faust:** But there was a significant risk, on account of the manor's unique security system, that prevented the Before Team from conducting their on-site preliminary survey. The exact location of the Bough is yet to be identified.
-**Heathcliff:** Unique… security measures? Not sure if I remember anything like that.
-**Ishmael:** Right, then it’s even more… odd. No other ways to put it.
-**Yi Sang:** Indeed. Though I remain ignorant of the monetary value and the public perception of its worth...
-**Yi Sang:** … I do know that the Golden Bough is not an item so easily obtainable that it may be housed in a normal, private manor.
-**Faust:** It can be shared that the Golden Bough wasn’t… always located inside the manor.
-**Yi Sang:** I see. Then, the Golden Bough, its previous location in an unknown area within the T Corp.’s Lobotomy Corp. branch, has been transferred to the manor for a reason we are yet to be aware of.
-**Ishmael:** Right. Then... this ‘Catherine’ person will be a major part of this operation.
-**Ishmael:** To have a Golden Bough all to herself in that manor...
-**Ishmael:** And she’s gotta be one confident woman, too. Confident enough to believe that Heathcliff will come to the manor just to see her face, even if it wasn’t for the Golden Bough.
-None of this conversation seemed to even register to Heathcliff, however.
-**Heathcliff:** Oi, lemme know if you see a barbershop or a boutique nearby.
-**Vergilius:** ... This isn't a tour bus, Heathcliff. We will not make unnecessary stops like the ones you suggest.
-**Heathcliff:** Right, I get it. Then why don’t you just leave me behind and go on ahead? I’ll catch up...
-**Hong Lu:** So Heathcliff… I’ve been watching the shops very closely...
-**Hong Lu:** … but I haven't noticed a single open shop. It might be because of the rumors from earlier, and the fog...
-**Hong Lu:** Why don’t you just leave it to us? Rodya and I...
-**Heathcliff:** What the hell are you... Wait, WAIT!
+…Nie o taki nastrój mi chodziło.
+**Ishmael:** Uch… Co to ma być, osiedlowa knajpa?
+**Rodion:** A, to nie o taki nastrój chodziło?
+**Heathcliff:** Wiedziałem, że tak będzie… Nawet nie chce mi się wściekać.
+**Heathcliff:** Zresztą… napisała tylko, że będzie czekać, a nie… że chce się ze mną zobaczyć.
+**Gregor:** No nie, ale słuchaj, jak się przyjrzeć temu sformułowaniu…
+**Rodion:** Pokaż, pokaż~
+Patrząc, jak kilkoro Grzeszników zbiło się w kółko, głowa przy głowie, i rozbiera list na czynniki pierwsze, czuję, że trochę ze mnie uchodzi powietrze.
+**Sinclair:** Ha, ha… Zupełnie jak uczniaki, które pierwszy raz dostały liścik miłosny.
+**Rodion:** Co, Sinclair, ciebie takie rzeczy nie interesowały?
+**Sinclair:** Ja…! Ja… się po prostu pilnie uczyłem. Żyłem sumiennie, z nosem w książkach i oczami w tablicy.
+**Don Quixote:** Mości Sinclairze, znowuś się zarumienił!
+**Sinclair:** Mówiłem już ostatnio, że to wrodzone!!!
+**Rodion:** A… Dante?!
+**Rodion:** A, nieważne…
+**Dante:** …Czemu robisz taką współczującą minę i urywasz w pół zdania…
+**Meursault:** Współczucie jest zbędne. Na świecie istnieje wiele gustów.
+**Dante:** …
+**Yi Sang:** …Lecz czyż nie jest to dziwne?
+**Ishmael:** Że Heathcliff dostał liścik miłosny?
+**Hong Lu:** Yi Sang… tak to już nie wypada…
+**Yi Sang:** N-nie, nie miałem na myśli niczego tak nieuprzejmego, ja…
+**Ishmael:** Żartuję, żartuję. Mnie też to uderzyło, tak jak Yi Sanga.
+**Ishmael:** Skoro jedziemy wszyscy razem nie do którejś filii L Corp. w T Corp., tylko do rezydencji o nazwie Wuthering Heights…
+**Ishmael:** …to pewnie znaczy, że Złotą Gałąź zdobędziemy dopiero tam.
+**Yi Sang:** Trafnie to pani ujęła, panno Ishmael.
+**Vergilius:** Milczałem, bo powoli nużyła mnie rola tego, kto wylewa wam kubeł zimnej wody na głowy, ale w samą porę padła trafna uwaga.
+**Vergilius:** Gdybyście myśleli, że jedziemy do Wuthering Heights z powodu jednego listu, srodze byście się zawiedli.
+**Heathcliff:** No więc jak się weźmie pod uwagę kontekst… to w sumie chodzi jej o to, że…
+**Gregor:** Nie, nie, raczej trzeba spojrzeć na ton…
+**Ishmael:** No… na razie to pomińmy.
+**Faust:** Od LCCB wpłynął raport o zaobserwowaniu Złotej Gałęzi.
+**Faust:** Lokalizacja: gdzieś w rezydencji Wuthering Heights…
+**Faust:** Jednakże ze względu na szczególny system zabezpieczeń infiltracja wiązała się dla zespołu LCCB ze zbyt dużym ryzykiem, toteż dokładnego położenia Złotej Gałęzi nie ustalono.
+**Heathcliff:** Szczególny system zabezpieczeń…? Było tam coś takiego?
+**Ishmael:** Tym bardziej… Tak, to można nazwać tylko… dziwnym.
+**Yi Sang:** Zgadzam się. Choć nie wiem dokładnie, jaka jest wartość i ranga Złotej Gałęzi…
+**Yi Sang:** …niepodobna, by coś takiego spoczywało w zwykłej rezydencji.
+**Faust:** Powiem tylko tyle, że Złota Gałąź… nie znajdowała się tam od początku.
+**Yi Sang:** Czyli Złota Gałąź, która była… gdzieś w filii L Corp. na terenie T Corp., z jakiejś przyczyny trafiła do rezydencji.
+**Ishmael:** Kluczem do tej operacji będzie pewnie ta cała Catherine.
+**Ishmael:** Ktoś, kto trzyma Złotą Gałąź u siebie w rezydencji…
+**Ishmael:** A do tego… to musi być bardzo pewna siebie osoba, skoro ani przez chwilę nie wątpi, że Heathcliff przyjedzie się z nią zobaczyć, i to nawet bez żadnej Złotej Gałęzi.
+Tymczasem Heathcliff, który był przecież w samym środku tej sprawy, zdawał się w ogóle tym nie przejmować.
+**Heathcliff:** Jakbyście gdzieś zobaczyli fryzjera albo sklep z ciuchami, to dajcie znać.
+**Vergilius:** …Chyba nie bierzesz tego za autokar wycieczkowy, który staje przy każdej atrakcji.
+**Heathcliff:** To wysadźcie mnie i jedźcie przodem. Dogonię was…
+**Hong Lu:** Patrzę cały czas, Heathcliff, i to bardzo uważnie…
+**Hong Lu:** …ale o tej porze nie widzę na ulicach ani jednego otwartego sklepu. Nie wiem, czy to przez tamte plotki. Może też przez tę gęstą mgłę.
+**Hong Lu:** Chyba najlepiej zostawić to mnie i Rodion…
+**Heathcliff:** A niech to… Chwila, chwila!
 
-### Etap 6-5 · Barwy
+### Etap 6-5 · Kolory
 
 *— Przed walką —*
 
 #### Na pokładzie Mephistophelesa
 
-The bus emerged from the Backstreets into a rather quiet looking village.
-The fog was still thick, and everything was still in that faded hue...
-Even the occasional sightings of pedestrians had ceased. The very idea of color variation seemed like an alien concept here.
-All I see are orange-hued lights coming through the windows of misty, grey buildings. It was as though everyone decided to stay indoors for the day.
-I can’t even tell where we are, or how close we are from our destination anymore.
-**Dante:** Have you been here by any chance, Yi Sang?
-He was the only other Sinner who had spent a while in T Corp., so I decided to ask if he recognized anything. But it was evident that this scenery was unfamiliar to him.
-**Yi Sang:** Though I have resided here for some time, most of my hours were spent earning a living and conducting my research when I could afford to do so. Thus I have not ventured freely the streets of T Corp.
-**Yi Sang:** It is quite manageable once one grows accustomed to this monochromatic sight. The presence of variance in color itself is a concept alien to those who are born and raised in these lands.
-**Yi Sang:** And I had shoulders of those that I could… lean on, even for a fleeting moment. It helps to have such support when acclimating to a place as foreign as this.
-Yi Sang looks away to a place far beyond from here. Memories of his past, most likely.
-**Ishmael:** … Did you ever hear anything about what T Corp.’s Singularity is?
-**Yi Sang:** … As all Singularities are, its true nature, its mechanisms, and function are all something of an enigma. Yet...
-Yi Sang paused, and carefully began to speak.
-**Yi Sang:** I am aware is that it has aught to do with time. Though I am unsure of its use...
-**Yi Sang:** Well, I suppose all this is but meaningless conjecture, and only Miss Faust among us must be aware of the answers.
-**Faust:** …….
-**Faust:** Its singularity is one of the reasons T Corp. constantly drains colors from its inhabitants.
-**Rodion:** What’s time got to do with… color?
-**Faust:** If the control of time is so imperative to T Corp.'s operations... then they must also control the realm of ‘light’.
-**Faust:** As light inherently has much to do with the spectrum of colors, these two subjects eventually overlap.
-**Faust:** That is as far as I could deduce regarding the concept of time that I am aware of. Yet, it must also be said that it takes time for me to reach Faust’s specific knowledge regarding T Corp.’s Singularity.
-Faust, known among us for her ‘Hm.’, ‘Maybe.’, and ‘Perhaps.’… rarely ever gave us answers this detailed.
-Then now’s the time to ask her all my questions…!
-**Yi Sang:** Miss Faust, as we discuss the subject of time—
-**Faust:** Indeed. It would be safe for us to move on from the subject of T Corp. at this time.
-**Dante:** Aw...
-**Rodion:** There she goes again, teasing us with stuff she’s not going to tell us anyway...
-Well, I guess I should be glad that she decided to tell us this much. I doubt she'll tell us more no matter how much we pry.
-**Sinclair:** That’s… kinda sad.
-**Sinclair:** That there are people who’s never seen color their whole lives, all because of this Singularity.
-**Rodion:** Well, that’s just how it goes, isn't it. In the eyes of a stranger, we’d be just another one of those poor, miserable people who’s never seen color.
-**Rodion:** That's the danger in trying your very first bite of the 'meat'. You taste it once, and you’ll never un-know the flavor. And in the end, you’ll start to wish you never tried it.
-**Ishmael:** Hm… It is pretty disappointing that even the sun loses its vibrancy here.
-**Yi Sang:** Oft did I long to see the colors of the sky. Especially the sky that looms over a light shower of rain.
-**Rodion:** Yeah. Things like the color of the sky, too. You long to see it only because you've seen its beauty. If you were born here, never to escape its borders to the last of your days without ever seeing the blue sky... then I'd hardly call that death miserable.
-**Rodion:** Calling even that miserable... is nothing but sheltered arrogance.
-**Sinclair:** I guess that could also be true...
-The atmosphere in the bus suddenly became incredibly frosty.
-**Rodion:** Oh! Hey, speaking of color, I got something to ask ya. Have you guys ever heard of the ‘colors game’? Apparently, each type of personality has a corresponding color!
-Rodya, who was the one to chill the bus in the first place, was also the first to break the ice.
-**Rodion:** If Yi Sang enjoys the light blue color of the sky, then… Let’s see. You must be a thinker and a philosopher who prefers the calm and quiet.
-**Yi Sang:** Ooh… How did you come to know that? That is quite the remarkable talent you have.
-**Don Quixote:** Hark, hark! I wish my favorite color to be rated as well! Forsooth, I quite fancy the color red! Nay, yellow! Nay, red! Nay—
-**Rodion:** Now, wait your turn. Next in the order is… Faust.
-**Faust:** I—
-**Rodion:** Wait up, wait up. I know exactly what you’re about to say. You were about to say, ‘Faust does not hold much belief in such ideations~’ or something like that, right?
-**Rodion:** Which is exactly what people who like the color white would say. I'm right, aren't I? Like, your hair’s white, too!
-**Faust:** I will not comment further on this subject.
-**Heathcliff:** … Me? My favourite colour…?
-**Heathcliff:** Tsk, what a stupid question. That's naff, lass.
-**Heathcliff:** But I like…
-He pauses.
-A great manor begins to emerge into our view from a distance. I could immediately tell that this was the ‘Wuthering Heights’ manor Heathcliff had mentioned.
-**Heathcliff:** ... black.
-**Heathcliff:** It’s the colour you get when you dump an entire set of paint into a bucket, innit?
-**Heathcliff:** And that’s exactly why I tolerate it. Keep throwing paint over paint over paint… and you get black. Simple.
-I can clearly hear that Heathcliff is muttering through gritted teeth.
-I have a feeling that black wasn’t always his favorite color.
+Autobus powoli wyjeżdżał z Zaułków i wtaczał się w cichą z pozoru okolicę.
+Wciąż w gęstej mgle i wyblakłych barwach…
+Nieliczni przechodnie, których dotąd jeszcze widywaliśmy, zniknęli zupełnie i teraz trudno było dostrzec cokolwiek, co zasługiwałoby na miano koloru.
+Mijamy tylko pomarańczowe światła w oknach szarych, zamglonych budynków. Jakby każdy po cichu, niczym martwy, przeczekiwał czas we własnym domu.
+W takich warunkach trudno nawet stwierdzić, gdzie jesteśmy i jak daleko zajechaliśmy.
+**Dante:** Znasz może to miejsce, Yi Sang?
+Zapytałem mimochodem, bo Yi Sang jako jedyny z Grzeszników mieszkał kiedyś w T Corp., ale on tylko wodził obcym spojrzeniem po ponurym krajobrazie.
+**Yi Sang:** Starałem się możliwie nie zwracać na siebie uwagi i oddawać się badaniom oraz pracy zarobkowej. Toteż nie bywałem swobodnie w różnych zakątkach T Corp.
+**Dante:** Musiało być ciężko prowadzić badania w takim miejscu.
+**Yi Sang:** Można przywyknąć. Dla tych, którzy się tu urodzili i wychowali, to raczej barwy są czymś osobliwym.
+**Yi Sang:** A ja… miałem tych, na których mogłem się choć przez chwilę oprzeć. To niemało pomaga oswoić się z obcym miejscem.
+Czuję, jak wzrok Yi Sanga odpływa gdzieś daleko. Pewnie wspomina przeszłość.
+**Ishmael:** …A wiesz coś o tym, jaka jest Osobliwość T Corp.?
+**Yi Sang:** Co do tego… jak to z Osobliwościami bywa, zasady jej działania nie umiem ściśle wywieść. Wszelako…
+Yi Sang ostrożnie zaczął mówić.
+**Yi Sang:** Wiedziałem jedynie, że wiąże się z czasem. Jakim czasem i w jaki sposób nim władają, nie wiem…
+**Yi Sang:** Ot, czcze to domysły, a odpowiedź zna zapewne tylko panna Faust.
+**Faust:** …
+**Faust:** To jeden z powodów, dla których T Corp. nieustannie odbiera mieszkańcom kolory.
+**Rodion:** A co to ma wspólnego… z kolorami?
+**Faust:** Jeśli gdzieś z konieczności trzeba panować nad czasem… to wkracza się w dziedzinę światła.
+**Faust:** A światło jest ściśle związane z barwą, ergo w ostatecznym rozrachunku wszystko splata się z kolorami.
+**Faust:** …Tyle zdołałam wywnioskować na podstawie tego, co sama wiem o czasie. Muszę jednak dodać, że dotarcie do wiedzy, jaką Faust ma o Osobliwości T Corp., zajmie mi jeszcze trochę czasu.
+Faust, która zwykle zbywała nas odpowiedziami w rodzaju “Hm”, “Kto wie” czy “Można i tak na to spojrzeć”, rzadko mówiła tak szczegółowo.
+Skoro tak, to korzystając z okazji…
+**Yi Sang:** Panno Faust, skoro mowa o czasie…
+**Faust:** Tak, bezpieczniej będzie na tym zakończyć rozmowę o T Corp.
+**Dante:** Ech…
+**Rodion:** Znowu zrobiła minę, jakby miała coś powiedzieć, i zamknęła buzię…
+Cóż, choćbym się uczepił, i tak by nic nie powiedziała… Trzeba się cieszyć, że usłyszeliśmy chociaż tyle.
+**Sinclair:** Ale… to trochę smutne.
+**Sinclair:** Czyli są ludzie, którzy przez Osobliwość przeżywają całe życie, nie znając kolorów…
+**Rodion:** No~ tak to już jest. Może i my w czyichś oczach jesteśmy biedakami, którzy żyją i o niczym nie mają pojęcia.
+**Rodion:** Tak czy siak, najgorsze jest to, że raz się posmakowało mięsa. Lepiej by było nigdy go nie znać… Ale jak już raz spróbujesz, nie da się wrócić do tego, co było przedtem.
+**Ishmael:** Hm… Szkoda, że nie widać nawet koloru słońca.
+**Yi Sang:** Często tęskniłem za barwą nieba. Zwłaszcza gdy siąpił deszcz.
+**Rodion:** No właśnie, takie rzeczy też… Tęskni się, bo każdy znał jakiś kolor nieba. Ale jak ktoś od urodzenia do śmierci widzi tylko tutejsze niebo, to dla niego żadne nieszczęście.
+**Rodion:** Nazywać nieszczęściem nawet to… to już raczej pycha.
+**Sinclair:** Można i tak na to spojrzeć…
+Na moment atmosfera w autobusie zamarzła.
+**Rodion:** O! Zagrajmy w coś. Podobno po ulubionym kolorze można poznać, jaki kto ma charakter.
+I ta sama Rodion, która zamroziła atmosferę, od razu przełamała lody.
+**Rodion:** Jeśli Yi Sang lubi błękit nieba… zobaczmy… Jesteś osobą cichą i spokojną… Lubisz zatapiać się w rozmyślaniach.
+**Yi Sang:** Och… Skąd pani to wie? Zaiste osobliwy talent.
+**Don Quixote:** Mnie też! Mnie też zrób! Ja, wiesz, lubię czerwień! Nie, nie, żółć! Nie, czerwień! Nie, nie…
+**Rodion:** No, poczekaj na swoją kolej. Następna jest Faust…
+**Faust:** Ja…
+**Rodion:** Czekaj, czekaj. Wiem, co powiesz. “Faust na ogół w takie rzeczy nie wierzy~”, tak?
+**Rodion:** Tacy ludzie zwykle lubią biel. Prawda? Tak jak kolor twoich włosów.
+**Faust:** Wstrzymam się od komentarza.
+**Heathcliff:** …Ja? Ulubiony… kolor?
+**Heathcliff:** Też coś, o co ty pytasz. Obciach.
+**Heathcliff:** Ja…
+Heathcliff na chwilę zamiera.
+W oddali zaczyna majaczyć ogromna rezydencja. Od razu widać, że to ta, którą Heathcliff nazywał “Wuthering Heights”.
+**Heathcliff:** Czarny.
+**Heathcliff:** To chyba ten kolor, który wychodzi, jak się zmiesza wszystkie farby, nie?
+**Heathcliff:** Dlatego najlepiej się na niego patrzy. Wystarczy w kółko zamalowywać jedno drugim.
+Słyszę, jak Heathcliff zgrzyta zębami.
+…Myślę sobie, że Heathcliff nie od zawsze lubił czerń.
 
-### Etap 6-6 · Przemiana
+### Etap 6-6 · Metamorfoza
 
 *— Przed walką —*
 
-#### Wuthering Heights Approach
+#### Droga do Wuthering Heights
 
-Two things changed the moment the Wuthering Heights manor appeared over the horizon.
-**Heathcliff:** Mirror… I need a mirror. Anyone got a mirror? Come on, anyone?
-**Yi Sang:** What has gotten into you, Heathcliff… T-this mirror isn't—
-One was Heathcliff, who was suddenly overcome with intense anxiety…
-And the other was the weather that grew dark and tempestuous all of a sudden.
+Kiedy w oddali zaczęła majaczyć rezydencja Wuthering Heights, od razu rzuciły się w oczy dwie zmiany.
+**Heathcliff:** Lusterko… Ma ktoś lusterko? Ej, dawajcie cokolwiek.
+**Yi Sang:** Co… co panu jest, panie Heathcliffie… To lustro…
+Pierwszą był Heathcliff, którego nagle ogarnęły nerwy i niepokój…
+…a drugą pogoda, która zepsuła się w dziwnie nagły sposób.
 
 #### Na pokładzie Mephistophelesa
 
-**Dante:** … What a terrifying noise.
-**Hong Lu:** Was the weather here always this awful?
-**Heathcliff:** It was always this… windy, yeah. Almost like a constant tempest.
-**Heathcliff:** But this thunder and lightning...?
-**Heathcliff:** Well, the weather at Wuthering Heights was always this awful, thunder or not.
-**Ishmael:** That really is one massive manor if it looks that big from this far away.
-**Charon:** Charon can’t see well. Not sure if this is the right place. But we're here.
-**Charon:** Lightning goes boom. Eyes go ow.
-This manor looked as though it came straight out of a dark, gothic tale full of mysteries. I was half expecting to hear a haunting cry echoing from its windows.
-**Dante:** So are we just waiting for Vergilius to go ‘off the bus’ again?
-**Gregor:** When hasn’t that been the case, manager bud...?
-**Ishmael:** I mean, it's not like we're digging into a Lobotomy Corp. Branch or entering one of the Wings, right? It's just a manor, so I don't see what's stopping him from coming with us.
-**Vergilius:** Now, off the bus.
-**Vergilius:** Charon and I—
-**Rodion:** —will wait outside until we're done with our mission?
-**Vergilius:** …….
-None of the Sinners were hiding their dissatisfaction with Vergilius. Some of them were even standing with their arms crossed.
-**Vergilius:** By the looks on your faces… clearly, you all collectively have something to say.
-**Don Quixote:** I… of course not. Ahem. I... I would hardly ever dare to challenge thee.
-Well, maybe not every Sinner.
-We’ve gone through a lot of things, survived various trials and tribulations. Tribulations that could’ve been easily handled had Vergilius been there with us.
-So...
+**Dante:** …Ależ to brzmi groźnie.
+**Hong Lu:** Czy tu zawsze była taka paskudna pogoda?
+**Heathcliff:** Wiatr… zawsze tu dął jak szalony. Prawie jak w czasie burzy.
+**Heathcliff:** Ale takie grzmoty… i błyskawice…
+**Heathcliff:** Zresztą pogoda w Wuthering Heights tak czy siak była parszywa.
+**Ishmael:** Nawet z daleka widać… że ta rezydencja jest naprawdę ogromna.
+**Charon:** Charon, mętne oczy. Mętnie dojechała.
+**Charon:** Błysk-błysk. Oczy bolą.
+Gdyby w jakiejś mrocznej, staroświeckiej opowieści pełnej krzyków i zagadek miała się pojawić rezydencja, wyglądałaby właśnie tak.
+**Dante:** Vergilius znowu każe nam tu wysiąść?
+**Gregor:** A kiedy było inaczej…
+**Ishmael:** No ale dotąd to były filie albo korporacje. A tym razem to zwykła rezydencja…
+**Vergilius:** No, wysiadać.
+**Vergilius:** Ja i Charon…
+**Rodion:** …znowu zaczekacie na zewnątrz?
+**Vergilius:** …
+Grzesznicy ze skrzyżowanymi rękami patrzyli na Vergiliusa z wyraźnym niezadowoleniem.
+**Vergilius:** Sądząc po minach, macie mi coś do powiedzenia. Zbiorowo.
+**Don Quixote:** J… ja nie. Jakżebym śmiała… Ekhm. W-w każdym razie o niczym takim nie myślałam.
+…No, może nie wszyscy Grzesznicy.
+Prawdą jest, że w tym wszystkim, co przeszliśmy, było mnóstwo chwil, z których z Vergiliusem u boku wyszlibyśmy bez trudu.
+…I właśnie dlatego.
 **Ishmael:** Vergilius.
-Looks like Ishmael decided to step up as our representative.
-**Ishmael:** You introduced yourself to us as our ‘guide’, didn’t you?
-**Ishmael:** So what kind of 'guide' just tosses everyone at the start of the journey and goes off on their own with the bus driver? Where are you guys even going?
-**Vergilius:** …….
-**Ishmael:** I want to make it clear that I’m not being a hardass for no good reason.
-**Ishmael:** I’m asking you, because I want to trust you.
-**Ishmael:** After all, we’re technically all in the same boat. We're coworkers. I’d say the least you could do is to tell us where we’re headed.
-Vergilius held his silence for a moment. His brows were not as furrowed as they usually are… which was the only indicator to me that he wasn’t as offended to hear this as I thought he’d be.
-**Vergilius:** … Just like you Sinners who joined this company via your individual contracts…
-**Vergilius:** I also signed a contract. With specific clauses and conditions I must abide by.
-**Don Quixote:** Huh? The company made thee, a color most illustrious, sign a contract as well?
-**Vergilius:** Of course I did. Why would I be babysitting you children on this bus otherwise? I'm not one to work for free.
-**Vergilius:** I don’t want to bother detailing each and every clause of my contract to you, nor should I…
-**Vergilius:** ... But Ishmael, I quite liked that you used the word 'trust' in your speech. So I believe that you deserve at least a brief explanation.
-**Vergilius:** I am not supposed to retrieve the Golden Boughs myself, nor am I allowed to provide you with any direct support. The contract stipulates that I must leave everything to the manager and the Sinners.
-**Gregor:** Why… the hell would you sign a contract like that…?
-**Vergilius:** As always, it's meaningless to ask me 'why'.
-**Vergilius:** Contracts are rarely ever fully understood by those that are not a part of it.
-**Vergilius:** But...
-**Vergilius:** What I can tell you is that… when I ask you Sinners to leave this bus for a mission...
-**Vergilius:** ... I suppose, in a way, I... say it with a lighter heart than I used to.
-**Vergilius:** I am no longer concerned that, in my desire to fulfill the conditions for every clause in my contract, the manager might be irreversibly... hurt. I would be left with nothing if such a thing were to happen.
-**Dante:** …….
-**Dante:** Did he just admit to trusting us more than he used to…?
-**Rodion:** Don't make him repeat something like that, Dante~
-**Rodion:** Especially when someone went through the trouble of expressing their true, hidden feelings.
-**Rodion:** Besides...
-**Heathcliff:** W-wait...
-**Heathcliff:** I am NOT going in there like this.
-**Heathcliff:** Nope, can’t do this. Oi, turn the bus around!
-**Charon:** Mephi doesn’t do U-turns.
-**Heathcliff:** Bollocks… I ain’t going back to the manor in these wrinkly rags!
-Oh yeah, right… every single one of our elaborate plans to dress him up in fancy clothes fell through.
-**Dante:** Hey, you don’t look *that* bad...
-**Heathcliff:** If I go back in these rags, those bastards will—
-**Ishmael:** ... Those 'bastards'? Who are they?
-**Heathcliff:** Bastards that'd always eye me up and down, trying to find a speck of dust, a single flaw, something to latch onto just to humiliate me…
-**Ryōshū:** Then gouge out their eyes.
-**Outis:** Oho, that would be quite the clever solution.
-**Heathcliff:** What are you even…
-Looks like Heathcliff is the only one who’s taking this seriously.
-**Rodion:** Fuhu...
-**Hong Lu:** Huhu...
-**Heathcliff:** The hell is wrong with the pair of you? Quit gigglin’ like that!
-**Rodion:** Good thing we came prepared exactly for this occasion~!
-**Rodion:** I just couldn’t imagine Heath managing to pull off this makeover on his own.
-**Hong Lu:** Rodya and I did some shopping in the Backstreets before we entered the Nest.
-**Rodion:** We were waiting to reveal these just in case there was anything more impressive in the Nest, but thanks to the disappointing lack of anything even remotely interesting… we’ll just make do with what we picked up earlier.
-**Heathcliff:** Wait a bloody second. When the two of you went off on your own… No. All you brought back was a whole basket of cookies, wasn't it?
-**Rodion:** Those cookies were decoy cookies, Heath! Though some of ‘em did end up as a part of my daily sustenance, of course… heh.
-**Hong Lu:** While I couldn’t find the particular brands I used back home… these should be more than enough for a proper fashion makeover.
+Wygląda na to, że tym razem na odwagę zdobyła się Ishmael.
+**Ishmael:** Czy na początku nie przedstawił się nam pan jako “przewodnik”?
+**Ishmael:** A tu zamiast nas prowadzić, za każdym razem wysadza nas pan na linii startu i odjeżdża gdzieś z Charon. Co wy właściwie robicie?
+**Vergilius:** …
+**Ishmael:** Nie czepiam się bez powodu. Żeby było jasne.
+**Ishmael:** Pytam, bo chcę panu ufać.
+**Ishmael:** Skoro jesteśmy współpracownikami z jednego działu, to dzielmy się chociaż tym, dokąd się wybieramy w sprawach służbowych.
+Vergilius przez chwilę milczał. Brwi, zmarszczone mniej niż zwykle, świadczyły, że przynajmniej nie słucha tego w złym humorze.
+**Vergilius:** …Tak jak wy trafiliście do tej firmy na mocy określonych umów…
+**Vergilius:** …tak i mnie zatrudniono tu na podstawie umowy z określonymi warunkami.
+**Don Quixote:** Hę? Toż i ty, mości Barwny Fikserze, podpisałeś umowę?
+**Vergilius:** Oczywiście. Myślisz, że niańczyłbym bandę smarkaczy w tym autobusie bez żadnego rachunku zysków i strat?
+**Vergilius:** Nie zamierzam wam zdradzać szczegółów umowy i zresztą nie powinienem…
+**Vergilius:** …ale, Ishmael, spodobało mi się to słowo, “zaufanie”. Dlatego powiem w skrócie.
+**Vergilius:** Nie wolno mi samemu odzyskiwać Złotych Gałęzi ani udzielać wam bezpośredniej pomocy. Wszystko muszę zostawić obecnemu tu Kierownikowi i wam, Grzesznikom.
+**Gregor:** Po co… taka umowa…
+**Vergilius:** Jak zawsze, pytanie “dlaczego” nie ma sensu.
+**Vergilius:** Umowy zawiera się w formie, której nikt poza stronami nie jest w stanie w pełni pojąć.
+**Vergilius:** Mogę jednak powiedzieć…
+**Vergilius:** …że kiedy na miejscu każę wam wysiadać z autobusu…
+**Vergilius:** …to teraz mogę was wypuszczać z nieco spokojniejszą głową.
+**Vergilius:** Przestałem się obawiać, że w pogoni za tym, by zyskać wszystko, będę się kurczowo trzymał umowy, a Kierownik dojdzie do punktu, z którego nie ma powrotu, i wszystko stracę.
+**Dante:** …
+**Dante:** Czyli… teraz bardziej nam ufa?
+**Rodion:** Dante~ O takie rzeczy lepiej drugi raz nie pytać.
+**Rodion:** Zwłaszcza kiedy ktoś z trudem zdobył się na to, żeby powiedzieć, co naprawdę czuje.
+**Rodion:** A poza tym…
+**Heathcliff:** Z-zaraz…
+**Heathcliff:** Nie mogę tak wysiąść.
+**Heathcliff:** Nie da rady. Wracajmy. Zawróćmy i po sprawie.
+**Charon:** Mefi nie ma zawracania.
+**Heathcliff:** Kghh… Jak ja mam w takim stanie wrócić do rezydencji!
+No tak, przecież wszystkie plany, żeby jakoś Heathcliffa wystroić, spełzły na niczym…
+**Dante:** No, nie wyglądasz aż tak strasznie…
+**Heathcliff:** Jak przyjdę w takim stanie, to te gnoje znowu…
+**Ishmael:** …Jakie gnoje?
+**Heathcliff:** …Są tacy. Od zawsze, jak tylko mnie widzieli, łypali, czy nie ma się do czego przyczepić…
+**Ryōshū:** Wydłub im gały.
+**Outis:** O, błyskotliwy pomysł.
+**Heathcliff:** Co wy…
+…Chyba jedyną osobą, która bierze tę rozmowę na serio, jest Heathcliff.
+**Rodion:** Hi, hi…
+**Hong Lu:** Hi, hi, hi…
+**Heathcliff:** Co jest? Czemu tak chytrze się szczerzycie?
+**Rodion:** Wiedzieliśmy, że tak będzie~ Więc przygotowaliśmy się zawczasu~
+**Rodion:** Jak by nie patrzeć… nasz Heath sam z siebie nie da rady się porządnie wystroić.
+**Hong Lu:** Jakiś czas temu, jeszcze przed wjazdem do Gniazda, wyskoczyliśmy z Rodion na małe zakupy w Zaułkach.
+**Rodion:** Czekaliśmy, bo w Gnieździe mogło się trafić coś lepszego niż w Zaułkach, ale nie ma tu gdzie kupić niczego porządnego, więc z braku laku użyjemy tego, co mamy.
+**Heathcliff:** Co, czyżby wtedy, jak mówiliście, że gdzieś skoczycie… Ale przecież przynieśliście tylko koszyk ciastek…
+**Rodion:** Ciastka były dla zmyłki, Heath. Chociaż parę z nich oczywiście posłużyło mi za chleb powszedni, hm.
+**Hong Lu:** Wprawdzie nie znalazłem marek, których używałem w domu… ale i z tym da się całkiem nieźle wystroić.
 **Vergilius:** Hm.
-**Rodion:** Verg, c’mon. Can't we keep things nice and happy for once, hmm? Let him wear something else other than his uniform. Just for today.
-**Rodion:** Like, no one wants to meet their old flame while wearing their work clothes, right?
-**Vergilius:** …….
-**Heathcliff:** W-well, I doubt the guide’ll ever let anything like that sli—
-**Vergilius:** Fine.
-**Heathcliff:** What...!
-**Vergilius:** I would prefer it if we didn’t have to encourage another rogue incident with the Backdoor.
-**Heathcliff:** Seriously?! Guide…!!!
-Heathcliff trembled like he was about to give Vergilius a big hug.
-**Hong Lu:** Now, Heathcliff, close your eyes...
-**Hong Lu:** Relax… and let us take care of everything. Pretend you’re at the proverbial peach blossom spring.
-**Heathcliff:** Wait, don’t touch my hair like—
-**Heathcliff:** …….
-**Heathcliff:** Woah...
-**Heathcliff:** Oi, you ain’t half bad...
-…….
-**Hong Lu** (*Sinner #6*): Shh~ Heathcliff’s getting a makeover!
-Some time later...
-**Heathcliff:** Ahem...
-**Dante:** …….
-**Heathcliff:** Um… I think you might’ve overdone it with the hair.
-**Rodion:** Don’t touch it! Do you even have any idea how hard Hong Lu worked on that?
-**Ishmael:** ... Where'd his bat go?
-**Rodion:** It’s a reunion of the century! We can’t possibly let him say hello to his old flame with a big brutish club in his hand~
-**Don Quixote:** Sir Heathcliff appeareth... a tad more merciful than usual. Mayhaps he shall accept my request should I implore him to purchase me a pint of ice-crrream...
-**Sinclair:** And he no longer looks like he's on the verge of punching me when I make the smallest noises!
-**Heathcliff:** …….
-**Heathcliff:** Lad, please... please don't bring up anything even remotely like that in front of Catherine…
-**Vergilius:** Well, I'll be. Clothes really do make the man. Do let me know how this reunion goes; I’ll be looking forward to hearing that tale.
-**Heathcliff:** Ahm… s-sure.
-**Dante:** So, Heathcliff?
-I’ve been meaning to ask this question for a while. I wanted to know the answer… but I couldn’t bring myself to ask him.
-**Dante:** Why’d you leave Wuthering Heights? It's where the love of your life lives, isn't it?
-Heathcliff, who’d been busily moving about and preparing to leave the bus, suddenly comes to a halt.
-**Heathcliff:** ... I didn’t mind it. The thrashings, the starvings, the abuse, them treatin' me like a servant, like I'm something beneath them...
-**Heathcliff:** I didn’t mind being treated like I’m nothing more than an afterthought, like I'm some impure trash to be discarded.
-**Heathcliff:** But when I heard what… Catherine said...
-**Heathcliff:** … I realized that I no longer had any reason to remain in that manor.
-Heathcliff did not elaborate further.
-Perhaps it wasn't that he didn't, but that he couldn't bring himself to...
-I didn't dare ask him what he was about to say, so I simply nodded in response.
-**Charon:** …….
-**Rodion:** Ooh, looks like Charon’s got something to say about your new fit!
-**Charon:** Mhm, Charon has something to say. Something big.
-**Rodion:** Great, awesome! Now, Charon! What do ya think~?
-**Charon:** Looks oily and greasy. Charon doesn't like greasy.
-**Heathcliff:** …….
-**Rodion:** Oh… This… isn’t how I thought it’d go… ha ha…
-Charon’s words must’ve hit him hard.
-It took quite a bit of convincing for Heathcliff, who was severely discouraged by Charon’s remark, to exit the bus.
+**Rodion:** Werg, przymknij oko ten jeden raz, żeby nie psuć miłej atmosfery, dobrze? Chodzi o mundur.
+**Rodion:** Kto by chciał po latach spotkać się z ukochaną w służbowym mundurze, no nie?
+**Vergilius:** …
+**Heathcliff:** A-ale ten przewodnik w życiu na to nie po…
+**Vergilius:** Dobrze.
+**Heathcliff:** Co…
+**Vergilius:** Wolę uniknąć sytuacji, w której znowu na własną rękę knujecie i łazicie przez Tylne Drzwi.
+**Heathcliff:** Serio?! Przewodniku!!!
+Heathcliff wyglądał, jakby zaraz miał rzucić się Vergiliusowi na szyję.
+**Hong Lu:** No, Heathcliff, a teraz zamknij oczy…
+**Hong Lu:** Wyobraź sobie, że jesteś w rajskiej krainie kwitnących brzoskwiń, i zdaj się na nas ciałem i duszą.
+**Heathcliff:** Zaraz, nie ruszajcie tak moich włosów…
+**Heathcliff:** …
+**Heathcliff:** O…
+**Heathcliff:** Ej, nie byle jaką macie rękę.
+…
+**Hong Lu** (*Grzesznik nr 6*): Ćśś~ Heathcliff jest teraz w trakcie metamorfozy.
+Chwilę później…
+**Heathcliff:** Ekhm…
+**Dante:** …
+**Heathcliff:** Nie… za dużo tego na włosach?
+**Rodion:** Nie ruszaj, Hong Lu tak się nad tym napracował, a ty tak macasz~
+**Ishmael:** …A gdzie się podziała jego pałka?
+**Rodion:** Nie może przecież przyjść na spotkanie po tylu latach z pałką~!
+**Don Quixote:** Mości Heathcliff… jakoś tak dobrotliwie wygląda. Jakby… gdybym go poprosiła o lo-dy śmie-tan-ko-we, kupiłby mi od ręki…
+**Sinclair:** I chyba by nie bił, nawet jak się hałasuje!
+**Heathcliff:** …
+**Heathcliff:** Ej, błagam, jak coś takiego chlapniecie przy Catherine…
+**Vergilius:** Ha, szata zdobi człowieka. Czekam na relację z tego spotkania.
+**Heathcliff:** Ekhm… N-no dobra.
+**Dante:** Słuchaj, Heathcliff.
+Było pytanie, które od dawna miałem na końcu języka, ale jakoś nie mogłem się zdobyć, żeby je zadać.
+**Dante:** Czemu odszedłeś z Wuthering Heights? Przecież była tam osoba, którą kochałeś.
+Czuję, jak Heathcliff, który dotąd krzątał się nerwowo, nagle sztywnieje.
+**Heathcliff:** …Wszystko mogłem znieść. Bicie, głodzenie, to, że mnie poniewierali i gonili do roboty.
+**Heathcliff:** Nawet to, że traktowali mnie jak piąte koło u wozu, jak jakiś brud w czystym domu, dało się wytrzymać.
+**Heathcliff:** Ale… kiedy z ust Catherine… padły te słowa…
+**Heathcliff:** …w tej jednej chwili zniknął powód, dla którego miałbym zostać w rezydencji.
+Heathcliff, który mamrotał to pod nosem, nie powiedział już nic więcej.
+A może raczej: nie był w stanie…
+Nie mogłem dopytywać, jakie to słowa przełknął, więc tylko pokiwałem głową.
+**Dante:** Rozumiem…
+**Charon:** …
+**Rodion:** O, Charon chyba ma coś do powiedzenia o tym, jak teraz wygląda Heath?
+**Charon:** Mhm. Charon ma. Ogłoszenie ważne.
+**Rodion:** Super, super! No to! Poprosimy o parę słów komentarza~
+**Charon:** Charon nie lubi masła. Za tłuste.
+**Heathcliff:** …
+**Rodion:** Ahaha… Nie tak miało być…
+Heathcliffa najwyraźniej mocno to zabolało.
+…Udobruchanie go i wyciągnięcie z autobusu zajęło nam niemało czasu.
 
-### Etap 6-7 · Brama Główna
+### Etap 6-7 · Brama
 
 *— Przed walką —*
 
-#### Wuthering Heights Front Gate
+#### Wuthering Heights - brama
 
-**Heathcliff:** Tsk… this is uncomfortable.
-**Heathcliff:** Oi, is it normal for these clothes to squeeze harder with every step I take?
-**Hong Lu:** That is what it means to maintain an air of dignity~ Once you get used to that feeling, you'll feel like you're missing something whenever you're dressed casually!
-**Yi Sang:** So this must be the front… gate to your former place of abode, Heathcliff.
-The massive gate alone feels downright intimidating.
-**Dante:** That's one big front door.
-**Meursault:** It is known that, in certain regions of the City, the size of the front gate is an indicator of one's social standing. The magnitude of this front gate indicates that... the owner of this home is very affluent.
-**Ishmael:** Heathcliff, you picked on Hong Lu for being a rich kid when you were raised at some huge mansion yourself?
-**Hong Lu:** Heh heh, I don't mind it at all~
-**Rodion:** ... I'm feeling a bit betrayed, actually.
-**Don Quixote:** Sir Heathcliff, thou appeareth quite different today...
-**Heathcliff:** ... Keep your stupid comments to yourselves.
-Some were teasing him, and some were genuinely surprised, but... it didn't matter to Heathcliff. Every word he spat out was dripping with venomous spite.
-**Heathcliff:** I wasn't even remotely close to being rich.
-**Heathcliff:** I was never once 'rich' in this manor. I wasn't even allowed to be content. Not even for a moment.
-**Heathcliff:** And this manor. This manor never accepted me, not even for a—
+**Heathcliff:** Tsk… Niewygodne to.
+**Heathcliff:** Przy każdym kroku to ubranie mnie ciśnie.
+**Hong Lu:** Taka już jest elegancja~ Jak przywykniesz, to w innych ubraniach będzie ci czegoś brakować.
+**Yi Sang:** Panie Heathcliffie… Więc to jest brama… domu, w którym pan mieszkał.
+Aż przytłaczają… te ogromne wrota.
+**Dante:** Sama brama jest gigantyczna.
+**Meursault:** W niektórych rejonach wielkość bramy świadczy o pozycji społecznej. Przy takich rozmiarach… właściciela można uznać za bardzo zamożnego.
+**Ishmael:** Mieszkałeś w takim miejscu… i jeszcze tak dokuczałeś Hong Lu, że jest bogaty, Heathcliff?
+**Hong Lu:** Hi, hi, mnie to wcale nie przeszkadza~
+**Rodion:** …A ja się nagle czuję wręcz zdradzona.
+**Don Quixote:** Mości Heathcliffie… jakoś dziwnie obco dziś wyglądasz…
+**Heathcliff:** …Dajcie sobie spokój z tymi bzdurami.
+Jedni żartem, inni całkiem serio dziwili się jego pochodzeniu, ale Heathcliff tylko cedził słowa, nie kryjąc głębokiej złości.
+**Heathcliff:** To nie ja byłem bogaty.
+**Heathcliff:** Ani przez chwilę, kiedy byłem w tej rezydencji… nie zaznałem dostatku.
+**Heathcliff:** A ta rezydencja też ani przez chwilę mnie nie przyjęła…
 **Gregor:** …!
-**Heathcliff:** W-what the hell...
-**Outis:** A lightning strike. It seems to have struck an area near the forest.
-**Dante:** That was so loud...
-**Sinclair:** It's okay. I-I heard that it's extremely rare for lightning to actually hit people.
-**Yi Sang:** ... A momentary musing reveals that a strike of levin brings about a sensation that is not unlike the joy of fireworks.
-**Yi Sang:** It fills the dark and cold void of the night sky with its incandescent brilliance, even for a brief moment, before fading away into oblivion.
-**Heathcliff:** … Right. And in exchange, it loses everything it has, burning and leaving nothing but ash behind.
-**Heathcliff:** What joy is there to be found?
-I could hear some forest critters fleeing, spooked by the thunderstrike.
-**Don Quixote:** Ooh! Behold, a tiny squirrel over yonder!
-**Hong Lu:** Woah… such nature so close to home? I didn't know you used to live at such an eco-friendly place. I suppose I wouldn't have to go through the trouble of building a private zoo if I lived at a place like this!
-**Outis:** To have a garden or a forest so near their home… Even if we were to ignore everything else, that alone indicates that its owner is someone of unimaginable affluence.
-**Rodion:** Hmm~ Right! I remember that Sinclair's home was in the middle of a forest, too.
-**Heathcliff:** Squirrels, sure. There were other animals roaming about, too.
-**Heathcliff:** Sometimes, when I was so miserable that I could hardly bear to even be in that manor... I’d go to the forest and not return for a long, long time.
-**Don Quixote:** Ooh, then this tiny forest friend, little Sir Squirrel, must have been quite the jolly companion for thee!
-**Don Quixote:** LITTLE SIR SQUIRRELLLLLL!!!!!!!!!!!
-The little squirrel that may once have been Heathcliff’s tiny forest friend…
-… was immediately scorched down to a pile of ash the moment it crossed over into the manor’s front gate.
-**Gregor:** That was… a weird lightning strike. Did it just curve midair?
-**Faust:** The chance of such an occurrence is extraordinarily low.
-**Gregor:** Um… it might just be that I’m overreacting, but it looked as though that lightning was curving itself to strike exactly where that squirrel was standing.
-**Ishmael:** Woah… Heathcliff, I had no idea you grew up at such a dangerous place. I’m impressed you even survived…
-**Heathcliff:** … No. Blimey… I’ve not seen anything like it.
-**Dante:** Right, Heathcliff. Ready to knock on the front gate?
-**Heathcliff:** The front gate…
-He stared blankly at the front gate of the manor.
-**Heathcliff:** I've... not knocked on this gate in good many years.
-**Heathcliff:** I once had to wait out here for hours because they all refused to let me in. Everyone... except Catherine. She snuck out of the manor to open it for me.
-**Heathcliff:** Walking through the heavy rain.
-**Ishmael:** Well, then... I’m sure it won’t be different this time.
-**Heathcliff:** So if I knock... Catherine will come out to let me in?
-**Dante:** …….
-**Heathcliff:** ... Hup.
-Heathcliff takes a deep breath before knocking on the front door.
-**Heathcliff:** …….
-**Ishmael:** Huh, nothing. That’s not what I meant when I said it won't be different this time…
-**Ishmael:** Oh, we can try climbing over the fence. I think we can clear that height as long as we’re okay with breaking our ankles…
-**Heathcliff:** No.
-Heathcliff was a whole bundle of anxiety before he knocked on the front gate, but…
-… perhaps this perceived slight reverted Heathcliff into his usual, angry self.
-**Heathcliff:** I was invited to this manor! This invitation would be meaningless if I were to leap over the fence.
-**Heathcliff:** CATHERINE! I’M BACK!
-**Outis:** They’ve ignored you once. Continuing to shout won’t—
-**Heathcliff:** CATHERINE!
-Despite his efforts, not even a soul stirred beyond the front gate. None of us really believed that anyone would come out to greet him.
-But…
-**Heathcliff:** CATH—
-The front gate began to creak open as though someone was answering his pleas.
-**Hong Lu:** … The makeover was worth it, hmm?
+**Heathcliff:** C-co to ma być…
+**Outis:** Piorun. Wygląda na to, że uderzył w pobliżu lasu na tyłach.
+**Dante:** Ale huk…
+**Sinclair:** Spokojnie. P-podobno prawdopodobieństwo, że piorun trafi człowieka, jest znikome…
+**Yi Sang:** Gdy się przyjrzeć… błyskawica przypomina sztuczne ognie, tę igraszkę światła.
+**Yi Sang:** Czyż nie wypełnia pustego nocnego nieba blaskiem jednej chwili, nim zgaśnie?
+**Heathcliff:** …Tyle że w zamian wyrzuca z siebie wszystko, co ma, i wszystko spala.
+**Heathcliff:** To żadna igraszka.
+Pewnie przez ten piorun słychać było, jak spłoszone zwierzęta uciekają z lasu.
+**Don Quixote:** O! Patrzcie no! Maleńka wiewiórka!
+**Hong Lu:** Ojej, las tuż przy domu… Mieszkałeś blisko natury. Nie trzeba było budować osobnego zoo!
+**Outis:** Własny ogród czy las w Mieście, jakkolwiek by na to patrzeć, oznacza ogromną fortunę.
+**Rodion:** Mhm~ No tak, u Sinclaira w domu też tak było.
+**Heathcliff:** Wiewiórki były, a i inne zwierzaki często się trafiały.
+**Heathcliff:** Czasem, jak już mi było tak podle, że nie szło wytrzymać, potrafiłem siedzieć w tym lesie godzinami.
+**Don Quixote:** Ooo… Wtenczas ten oto mości wiewiórek był ci zapewne niemałą pociechą…!
+**Don Quixote:** Mości Wiewióóóórku!!!!!!!!!!!!
+Wiewiórka, która być może była niegdyś małym przyjacielem Heathcliffa,
+w chwili, gdy przeskoczyła bramę, dostała piorunem i zwęgliła się na czarno.
+**Gregor:** Czy pioruny zwykle… tak walą? Jeszcze się wyginają…
+**Faust:** W normalnych warunkach prawdopodobieństwo takiego zdarzenia jest znikome.
+**Gregor:** Eee… może przesadzam, ale jak dla mnie ten piorun walnął dokładnie w tę wiewiórkę…
+**Ishmael:** Że też przeżyłeś w tak niebezpiecznym miejscu, Heathcliff…
+**Heathcliff:** …Nie, cholera… Ja też… pierwszy raz widzę taki piorun.
+**Dante:** No, Heathcliff. Gotowy, żeby zapukać do bramy?
+**Heathcliff:** Zapukać…
+Heathcliff patrzył nieobecnym wzrokiem na bramę rezydencji.
+**Heathcliff:** Dawno… nie pukałem do tych drzwi.
+**Heathcliff:** Raz… nikt mi nie chciał otworzyć, więc Catherine wymknęła się po kryjomu z rezydencji i sama mi otworzyła.
+**Heathcliff:** W deszczu.
+**Ishmael:** To teraz pewnie będzie tak samo.
+**Heathcliff:** Jak zapukam do tej bramy… to przyjdzie Catherine?
+**Dante:** …
+**Heathcliff:** …Hhh.
+Heathcliff nabrał tchu i zapukał do bramy.
+**Heathcliff:** …
+**Ishmael:** Nie sądziłam, że naprawdę będzie tak samo…
+**Ishmael:** …Może przejdziemy przez mur? Sądząc po wysokości, jeśli tylko jesteśmy gotowi na skręcone kostki…
+**Heathcliff:** Nie.
+Jeszcze przed zapukaniem Heathcliff był wyraźnie spięty, ale…
+…może dlatego, że uznał, że już go zlekceważono, znów stał się zwykłym, kipiącym złością Heathcliffem.
+**Heathcliff:** Do tej rezydencji mnie zaproszono. Jak przelezę przez mur, wszystko straci sens.
+**Heathcliff:** Catherine! Jestem!
+**Outis:** Raz cię zignorowano, a ty znowu krzyczysz…
+**Heathcliff:** Catherine!
+Mało kto z Grzeszników wierzył, że brama, za którą nie widać żywej duszy, otworzy się, bo Heathcliff krzyczy. Ja zresztą też nie.
+Ale…
+**Heathcliff:** Cather…
+Brama otworzyła się, jakby naprawdę odpowiadała na jego wołanie.
+**Hong Lu:** …Opłaciło się wystroić, prawda?
 
 ### Etap 6-8 · Nelly
 
 *— Przed walką —*
 
-#### Wuthering Heights Gardens
+#### Wuthering Heights - ogród
 
-The heavy rain and the tempest only grew harsher the closer we got to the manor.
-**Don Quixote:** Though we have long made it past the front gate, not a soul doth appear...
-The bubbling excitement of the Sinners when they disembarked the bus had all but disappeared. Silent air of apprehension surrounded them as they gingerly took their hesitant steps toward the manor.
-**Heathcliff:** Cathy! Have you been well? No… Catherine, it has been a while, hasn’t it? No, this ain't it either…
-In the midst of this aura of uneasiness, only Heathcliff seemed to be preoccupied by something else. The rest of the Sinners were—
-**Rodion:** Didya catch that…?
-**Meursault:** A bird. A subspecies of sparrows, to be exact.
-**Outis:** Lightning continues to strike aggressively… even this far past the front gate.
-**Sinclair:** We would’ve been burnt to a crisp had it struck even a little closer…
-Lightning continued to blast the earth, as though it wouldn't be satisfied until it's reduced every living thing in the manor grounds to a pile of ashes.
-**Rodion:** Is it gonna hit us if we walk faster? Or maybe it hits things that are moving too slowly? Maybe we should speed up? I don’t know…
-**Outis:** Our walking speed seems irrelevant. Instead, it's almost as if this lightning has a will of its own, striking with intent.  ... This brings back some... unpleasant memories.
-**Hong Lu:** Ohh~ Maybe it’s like this house’s defense system?
-**Yi Sang:** Defense system… Do you imply that this may be a part of the manor's security measures?
-**Hong Lu:** Maybe it only targets things that enter the manor grounds without permission.
-**Hong Lu:** I've seen security measures that are more precise and more... conclusive than this.
-**Hong Lu:** Larger manors often do install more effective security systems, after all.
-**Sinclair:** Ohh… I think our family talked about installing a defense system at our home, too. It was one of those topics that kept coming up during dinner.
-**Ishmael:** ... That would make sense. Not that I’ll ever understand the thought process behind these… systems…
-**Yi Sang:** Perhaps the ‘security measures’ that prevented the Before Team from approaching the manor may be…
-**Hong Lu:** Yeah… But we have the invitation with us! I think we’ll be just fine.
-**Dante:** …….
-Is that really all this is?
-Is this just one of those normal security measures that every rich family supposedly has?
-**Hong Lu:** This is pretty interesting, though. I heard that the technology to change the weather itself is really, really expensive to the point of being inefficient. So expensive that I’ve not seen it myself.
-I remained silent because I didn't want to concern the Sinners with something I wasn't sure about...
-But the closer we got to the manor, the more confident I became that something was off.
-That this extremely abnormal weather… isn’t the work of some security system.
-This absolutely has something to do with a Golden Bough.
-But...
-This Golden Bough feels different from the ones we've encountered before.
-It's a bit more... chaotic...?
-**Sinclair:** Oh? Huh, these flowers...
-**Sinclair:** ... they've got color!
-Sinclair was right. The manor’s garden was lightly littered with flowers; they were the only things of color in this dreary sight.
-**Sinclair:** I wonder what these flowers are called?
-**Rodion:** Huh, I guess you can return the colors even to flowers if you cough up enough cash?
-**Faust:** Indeed.
-**Yi Sang:** Then the proprietor of this manor must have held a particular love for these flowers.
-**Yi Sang:** To return the colors to such transient things as flowers...
-**Yi Sang:** Or, perhaps, it may simply be that they are preposterously affluent.
-Heathcliff quietly gazed at the patches of violet flowers as Yi Sang mused out loud.
-**Heathcliff:** …….
-**Heathcliff:** You're wrong.
-**Heathcliff:** There was no particular love for these flowers.
-**Heathcliff:** There was no room, no warmth in that heart to spare for mere flowers.
-Heathcliff appeared so doleful that I felt as though he had built a tall, opaque wall between himself and the world. I could not bring myself to ask further.
-He did not tell us the name of those flowers.
-**???:** My, oh my!!! Please, come this way!!!!
-Someone hurriedly runs this way from the manor's front door, holding a lantern.
-**???:** What an awful weather, hmm? Well, T Corp. is… the Wuthering Heights manor is rarely ever sunny, but this is quite the storm!
-**Heathcliff:** ... Long...
-**Heathcliff:** … Long time no see, Nelly.
-**Nelly:** ... My word, Heathcliff? Is that you? It really is you!
-**Heathcliff:** Y-yeah...
-**Nelly:** You haven't the slightest idea how worried I was since you left! Have you been eating well? You’ve not been bullied by a rough crowd, have you?
-**Dante:** Bullied by a what…?
-**Nelly:** We’ve wanted to hear from you for so long!!
-**Heathcliff:** …….
-**Nelly:** Do come in now, come in!
-**Nelly:** …….
+Im bliżej rezydencji, tym gwałtowniej siecze wiatr i deszcz.
+**Don Quixote:** Choć przekroczyliśmy bramę, żywej duszy ani widu, ani słychu…
+W przeciwieństwie do chwili, gdy wysiadali z autobusu, Grzesznicy szli w napięciu przed siebie, nie odzywając się.
+**Heathcliff:** Cathy, co słychać? Nie… Catherine, kopę lat, nie, to też nie…
+Tylko Heathcliff był spięty z zupełnie innego powodu, a reszta…
+**Rodion:** Widzieliście…?
+**Meursault:** Tak. Ptak. Ściślej: jakiś gatunek wróbla.
+**Outis:** Choć minęliśmy bramę, te agresywne pioruny nie ustają.
+**Sinclair:** Gdybyśmy byli odrobinę bliżej, skończylibyśmy tak samo…
+Pioruny zdawały się nie spocząć, dopóki nie spalą do cna każdej żywej istoty, która przekroczy bramę Wuthering Heights.
+**Rodion:** Jak pójdziemy szybko, to chyba trafi nas piorun, a jak powoli, to też chyba trafi…
+**Outis:** To raczej nie zależy od prędkości. Wygląda to tak, jakby sam piorun miał wolę i celował. Błyskawica z własną wolą… Przypomina mi się coś paskudnego…
+**Hong Lu:** Ach~ Może… to system obronny tego domu?
+**Yi Sang:** Obronny… Ma pan na myśli zabezpieczenia?
+**Hong Lu:** Może piorun bije tylko w to, co wchodzi do rezydencji bez pozwolenia.
+**Hong Lu:** Widywałem dużo bardziej wyrafinowane i niezawodne zabezpieczenia.
+**Hong Lu:** Im większa rezydencja, tym skuteczniejsze zabezpieczenia się w niej instaluje.
+**Sinclair:** Ach… U nas w domu chyba też przy kolacji rozmawiało się o zabezpieczeniach.
+**Ishmael:** …To nawet ma sens. Choć nie twierdzę, że rozumiem taki sposób myślenia…
+**Yi Sang:** Czyżby system zabezpieczeń, przez który zespół LCCB nie zdołał się zbliżyć…
+**Hong Lu:** Tak, ale… my mamy zaproszenie. Czyli chyba możemy iść spokojnie.
+**Dante:** …
+Czy aby na pewno?
+Czy to naprawdę tylko… najzwyklejszy w świecie system zabezpieczeń bogatego rodu?
+**Hong Lu:** Ale to trochę ciekawe. Podobno systemy sterowania pogodą kosztują tak niebotycznie dużo, że to aż nieopłacalne, więc żadnego nie widziałem na własne oczy.
+Nie mówiłem o tym nikomu, bo nie byłem pewien.
+Ale im bliżej byliśmy rezydencji, tym wyraźniejsze stawało się we mnie pewne odczucie.
+Ta nienaturalna pogoda… to nie jest zwykły system zabezpieczeń.
+To bez wątpienia wpływ Złotej Gałęzi.
+Ale…
+To odczucie jest inne niż to, które zwykle budzi we mnie Złota Gałąź.
+Trochę bardziej… chaotyczne…
+**Sinclair:** O, te kwiaty…
+**Sinclair:** …mają kolor?
+Tak jak mówił Sinclair, w całym ogrodzie rezydencji kwitły kwiaty, jedyne, które zachowały kolor.
+**Sinclair:** Ciekawe, jak się nazywają.
+**Rodion:** Czyli jak się zapłaci… to i kwiatom można przywrócić kolor?
+**Faust:** Owszem.
+**Yi Sang:** Zatem ktoś w tym domu musiał nader kochać kwiaty.
+**Yi Sang:** Skoro barwę przywrócono nawet kwiatom, które wnet uwiędną…
+**Yi Sang:** Albo też jest to ktoś niebotycznie bogaty…
+Kiedy Yi Sang snuł głośno swoje domysły, Heathcliff w milczeniu patrzył na fioletowe kwiaty.
+**Heathcliff:** …
+**Heathcliff:** Mylisz się.
+**Heathcliff:** Nikt tu chyba nie kochał tych kwiatów aż tak bardzo.
+**Heathcliff:** To serce nie było tak wielkie i ciepłe, żeby starczyło go jeszcze dla kwiatów.
+Na jego posępnej twarzy wyczuwałem coś jakby mur, przez który trudno było przebić się kolejnym pytaniem.
+Heathcliff ostatecznie nie powiedział nam, jak się nazywają te kwiaty.
+**???:** Ojej!!! Witamy, witamy!!!!
+Zobaczyłem, że od strony drzwi biegnie ku nam ktoś z latarnią.
+**???:** Paskudna pogoda, prawda? Choć w T Corp.… w Wuthering Heights rzadko kiedy świeci słońce.
+**Heathcliff:** …Ko…
+**Heathcliff:** Kopę lat, Nelly.
+**Nelly:** Matko jedyna, Heathcliff? To naprawdę ty!
+**Heathcliff:** Mhm…
+**Nelly:** Jak ty sobie radziłeś, odkąd tak odszedłeś… Jadasz porządnie? Nikt cię nie bije…?
+**Dante:** Nikt go nie bije…?
+**Nelly:** A myśmy tak wyglądali choć słówka od ciebie!!
+**Heathcliff:** …
+**Nelly:** No! Wchodź, wchodź.
+**Nelly:** …
 **Dante:** …?
-This ‘Nelly’ regarded us with a curious look, as though she didn’t quite understand what we were supposed to be…
-**Nelly:** If I may be so bold as to presume…
-**Nelly:** Would you be our dear Heathcliff’s friends?!
-**Heathcliff:** Ahem...
-**Ishmael:** Yeah, uh, well...
-**Sinclair:** Friends...? Are we?
-**Meursault:** The answer to that question hinges on the range of affinity one would define as a delineation that separates friends from acquaintances.
-**Rodion:** ‘Course we’re friends~ Precious friendship, forged in fire! Multiple fires, actually!
-**Outis:** Your dear Heathcliff’s precious friends are about to freeze to their deaths in the rain, woman.
-**Nelly:** My, what honourable guests I welcome to this place today! I must be all over the place to leave you all standing in the rain! Come in now, come in! It’s a tad warmer in here than it is outside.
-The interiors of Wuthering Heights was rather dark, yet...
+Kobieta, którą Heathcliff nazwał Nelly, przyjrzała się nam jak jakimś osobliwościom…
+**Nelly:** Czyżby państwo…
+**Nelly:** Czy państwo to przyjaciele naszego Heathcliffa?!
+**Heathcliff:** Ekhm…
+**Ishmael:** No, tak jakby…
+**Sinclair:** Przyjaciele… Możemy tak o sobie mówić?
+**Meursault:** Odpowiedź zależy od tego, jak szeroko definiuje się zakres pojęcia “przyjaciel”.
+**Rodion:** Pewnie, pewnie~ Drodzy przyjaciele, z którymi nieraz ledwo uszło się z życiem~
+**Outis:** Drodzy przyjaciele Heathcliffa zaraz przemokną do suchej nitki i zamarzną na śmierć.
+**Nelly:** Jacy dostojni goście! Ojej, gdzie ja mam głowę. Proszę szybko wchodzić. Szybciutko! W rezydencji będzie państwu ciepło.
+We wnętrzu Wuthering Heights panował półmrok, ale z drugiej strony…
 
-#### Wuthering Heights Entrance
+#### Wuthering Heights - sień
 
-**Don Quixote:** This manor… doth have color.
-Its hue appeared a tad faded from its original vibrancy, but...
-… there was color in this manor.
-**Heathcliff:** What’d I tell you? I could see colour inside this manor.
-**Heathcliff:** Well... it's all bought by money, anyway.
-**Heathcliff:** Believe it or not, there's something about these lanterns hanging about the manor that brings back colours.
-**Yi Sang:** Ah, the lanterns that return the objects' original saturation. These are quite the expensive luxuries, are they not?
-**Heathcliff:** It still doesn’t bring all the colours back. Things still remain a tad gloomy.
-**Heathcliff:** So where’s Cathy—
-**Nelly:** Heathcliff! Please, tell me of your life since you have left us, hmm? Where have you been staying? Have you been eating well? My, have you lost weight?
-**Heathcliff:** Huh? Uh… I…
-**Nelly:** I’m glad your delay wasn’t too substantial. We have all been waiting for your arrival.
-**Heathcliff:** We…?
-**Nelly:** Now let me get a better look at you. The refined dress clothes, the hair... My, you’ve certainly grown into a right proper gentleman, haven't you? Quite the popular lad you are, with a posse of friends and all.
-**Heathcliff:** Well… Hm… D-did I?
-**Nelly:** But of course! I would not have recognized you from a distance.
-Nelly was talking so fast that Heathcliff wasn't spared even a second to get in a single word.
-**Outis:** Nelly… was it?
-**Outis:** What is your precise relation to Heathcliff? As his precious friend, colleague, and comrade in arms, I cannot help but be curious as to how you two know each other.
-Outis, who was conspicuously scanning the interiors of the manor, suddenly asked Nelly the most transparently suspicious question that I’ve ever heard.
-**Nelly:** Oh, I’m… let’s see… Heathcliff’s... hm, how should I put this?
-**Nelly:** ... Nanny, I suppose?
-**Ishmael:** Nanny...?
-**Ishmael:** What, like… you wiped Heathcliff's snot, changed his baby clothes, and... am I thinking of the right 'nanny'?
-**Hong Lu:** And when the baby’s fussy about the food, nannies spoon-feed it to them.
-**Heathcliff:** Oi, Nelly! Quit teasin’ me like that.
-**Heathcliff:** You weren’t exactly my ‘nanny’, and you know that.
-**Heathcliff:** We’ve known each other since we were both young.
-**Heathcliff:** And I did not treat her like a servant or follow her around like she was my nanny.
-**Nelly:** Fuhu. Mind you, I am now the Chief Butler of the house. You must see the other Butlers moving about like soldiers when I give a word!
-**Heathcliff:** … Well, you were the best at your job.
-**Heathcliff:** Nelly, I’m… getting quite impatient. So I’ve got to ask…
-Heathcliff must have wanted so badly to ask her where Cathy was.
-**Heathcliff:** So when’s the… banquet starting?
-Instead, he hid his true question behind a mask of aloofness.
-But...
-**Nelly:** …….
-Nelly's expression became somewhat odd upon hearing Heathcliff's query.
-**Nelly:** The banquet...
-**???:** Oi! When’s that witless brigand coming? Is he even on his way?
-**???:** You can’t just leave after gathering us all down here! If I have to sit any second longer next to these mugs, I’m going to lose it!
-There was a furious voice echoing from down the halls.
-**Heathcliff:** Nelly, wait… I recognize that voice…!
-**Nelly:** My, don’t rush! He just arrived, mind you!
-**Nelly:** Let's join the others, Heathcliff. Like I said, we've all been waiting for your arrival.
-Heathcliff bit his lips anxiously and followed Nelly.
-**Rodion:** This… doesn’t feel at all like a manor that’s about to throw a party...
-**Sinclair:** Yeah, that cruise ship party, this manor…
-**Sinclair:** You can’t hide the rising sense of dread from places like these. Doesn’t matter how hard you try.
-**Meursault:** This manor does not appear to have been a place where liveliness is an expected element.
-**Meursault:** I see signs of rushed cleaning, conducted immediately before the guests arrived. Several cracks and areas in need of repair have been identified as well.
-**Meursault:** Also…
-**Don Quixote:** I was scant expecting a raucous par-tay, yet… this is quite the depressing presentation...
-I followed Don Quixote to the halls. She appeared terribly disappointed.
+**Don Quixote:** Doprawdy… w rezydencji są… kolory.
+Wyglądały na nieco bardziej wyblakłe niż w naturze,
+ale w tej rezydencji kolory bez wątpienia istniały.
+**Heathcliff:** Mówiłem przecież. W rezydencji było widać kolory.
+**Heathcliff:** Chociaż to też… kupione za pieniądze.
+**Heathcliff:** Podobno to dzięki tym latarniom, co tu wiszą, odzyskuje się kolory.
+**Yi Sang:** Latarnie, które przywracają pierwotne barwy. To zapewne niezwykle kosztowne urządzenia.
+**Heathcliff:** Ale kolorów i tak nie oddają w całości. Wszystko jest jakieś przybrudzone.
+**Heathcliff:** A gdzie jest Cathy…
+**Nelly:** Heathcliff! Co się z tobą działo przez cały ten czas? Hm? Gdzie spałeś? Na pewno jadłeś jak należy? Coś mi zmizerniałeś.
+**Heathcliff:** Hę? Eee… ja…
+**Nelly:** Dobrze chociaż, że nie spóźniłeś się za bardzo. Wszyscy na ciebie czekali.
+**Heathcliff:** Wszyscy…?
+**Nelly:** A jak się przez ten czas wyelegantowałeś, prawdziwy dżentelmen z ciebie. I ilu przyjaciół sobie znalazłeś!
+**Heathcliff:** No… hm… t-tak myślisz?
+**Nelly:** A jakże! Z daleka bym cię nie poznała.
+Ta cała Nelly zasypywała go potokiem słów, zanim Heathcliff zdążył wykrztusić choć jedno porządne słowo.
+**Outis:** Nelly… tak?
+**Outis:** Kim pani dokładnie dla niego jest? Jesteśmy jego drogimi przyjaciółmi, kolegami i towarzyszami broni, więc niezmiernie nas to ciekawi.
+Outis, która ostentacyjnie lustrowała wnętrze rezydencji, rzuciła pytanie aż nazbyt wyraźnie podszyte zamiarem.
+**Nelly:** Ach, ja jestem dla Heathcliffa… że tak powiem…
+**Nelly:** Niańką, tak by to chyba trzeba nazwać.
+**Ishmael:** Niańką…?
+**Ishmael:** Taką… co nos wyciera, jak cieknie… przebiera… taką niańką? Heathcliffa?
+**Hong Lu:** A jak nie chce jeść… to karmi łyżeczką.
+**Heathcliff:** Ach, Nelly! Nie przedstawiaj się tak.
+**Heathcliff:** Niańka to nie była… to było trochę co innego.
+**Heathcliff:** Znamy się od dziecka.
+**Heathcliff:** I nie pomiatałem Nelly jak służącą ani nie łaziłem za nią jak za niańką.
+**Nelly:** Hi, hi, a teraz jestem, proszę ja ciebie, Chief Butler. Ilu Butlerów staje na baczność na jedno moje słowo!
+**Heathcliff:** …No, zawsze najlepiej się sprawiałaś.
+**Heathcliff:** Ale wiesz… zaraz mi się skończy cierpliwość, Nelly.
+Heathcliff, który zapewne do bólu pragnął zapytać “Gdzie jest Cathy?”…
+**Heathcliff:** Kiedy… zaczyna się przyjęcie?
+…zapytał opryskliwie, połykając pytanie, które naprawdę chciał zadać.
+Ale…
+**Nelly:** …
+Wyraz twarzy Nelly był jakiś dziwny.
+**Nelly:** Przyjęcie…
+**???:** Ej, ten obwieś w ogóle przyjdzie czy co?
+**???:** Zwołać ludzi i zniknąć, co to ma być?! Jak długo mam się jeszcze gapić na te obmierzłe gęby?!
+Z głębi domu dobiegł gniewny wrzask.
+**Heathcliff:** Nelly, chwila… Ten głos…
+**Nelly:** Ależ proszę się nie gorączkować. Właśnie przyszedł!
+**Nelly:** Heathcliff, chodźmy. Mówiłam przecież, że wszyscy na ciebie czekają.
+Heathcliff, mocno zagryzając wargi, ruszył za Nelly.
+**Rodion:** …To chyba nie jest atmosfera przyjęcia, co…?
+**Sinclair:** No właśnie, tamto przyjęcie na wycieczkowcu… i tutaj…
+**Sinclair:** Jakby się nie starać to ukryć… ponurej aury, która bije z samego miejsca… nie da się zamaskować.
+**Meursault:** Ta rezydencja i na co dzień nie wydaje się tętnić życiem.
+**Meursault:** Posprzątano w pośpiechu, jednak wyłącznie na przyjęcie gości. Wszędzie widać pęknięcia i elementy wymagające naprawy.
+**Meursault:** Ponadto…
+**Don Quixote:** …Nie spodziewałam się wesołej im-pre-zy, ale… smutno mi na sercu…
+Razem z Don Quixote, która wyglądała na bardziej przybitą niż ktokolwiek, wszedłem do holu.
 
 ### Etap 6-9 · Powitanie
 
 *— Przed walką —*
 
-#### Wuthering Heights Hall
+#### Wuthering Heights - hol
 
-Two people sat by a dying hearth, surrounded by their respective posse. It was quite apparent from the way they sat opposite of one another that their relationship was far from amicable.
-On one end was a group of people dressed in mysterious masks, surrounding a jumpy-looking man who looked like he was one little nudge away from hollering foul insults at everyone.
-On the other end was a group of people dressed in identical uniforms (Sinclair told me that they were wearing the outfit that most manor employees wear) to each other.
-One of them stood out, as he was the only one among them in a black suit. He appeared somewhat uncomfortable; it seemed as though he was in a great deal of pain merely by being here.
-And between the two groups were…
-**Don Quixote:** Fixers…! I recognize their outfits! Forsooth, they must be Fixers from the O-Ou-Öufi Association!
-**Don Quixote:** ‘Tis quite rare to even get a sighting of a single Öufi Fixer…! They requireth quite the momentous occasion to even grace us with their presence!!!!!!
-**Dante:** Shh, shh… We’ll have time to ask for autographs later. Later, all right?
-I had to coax Don Quixote, who was practically quivering, from immediately running to them for signatures.
-… Because we had unintentionally become the center of attention from the entire room.
-The center of a very negative attention.
-**Josephine:** By gum, that vagabond 'as returned. The bloody shame o' Wuthering Heights...
-**Heathcliff:** … Same old Josephine, huh…
-**Josephine:** Look at 'im, struttin' about like he owns this place... If our Mistress were to witness this travesty…
-**Nelly:** Gosh, Josephine! That is quite enough!
-**Nelly:** Don’t mind her, Heathcliff.
-**Josephine:** This blessed land o' Wuthering Heights, reduced to an asylum for vagrants and drifters… if the Mistress had been here to witness this tragic, deplorable state o' affairs…
-There was an old woman in the room who was muttering some choice words at us while staring with eyes full of hatred...
-**Hindley:** Ah, the witless brigand returns, and quite delayed at that! How dare you show your face—
-**Linton:** ... Hindley, please. Exercise some restraint.
-**Linton:** Heathcliff. I hardly did expect your return.
-**Linton:** ... You have yet to let Catherine go, still?
-It was clear that the two had both been acquainted with Heathcliff for a while.
-But the nature of that acquaintance was more of a longstanding hatred stemming from the deep history of contention they shared.
-One of the two was hardly hiding his hatred, allowing it to fully seize control of his words and actions. But the other one’s hatred had sunk deep into his heart, boiling and writhing underneath.
-**Heathcliff:** ... Hah.
-**Heathcliff:** Right. I wasn’t exactly expecting a grand welcome upon my return.
-**Heathcliff:** But I ain’t here to see your ugly mugs. It's like you always said: my base nature's just incapable of change.
-Heathcliff shoots back with just as much vitriol.
-As though he was always used to this kind of scorn and humiliation.
-**Linton:** …….
-The man in a black suit turns away, as though it would degrade him to even entertain him with an answer. But this man they called Hindley...
-**Hindley:** You unscrupulous shite! You bloody animal— No, a thing lesser than a savage beast!
-… jumped up from his seat, his face turning bright red from anger.
-**Hindley:** By the looks of it, you’ve found yourself a band of vagrants and vagabonds just like you, eh? Crawling back to see if there is something worth pilfering from this place?
-**Hindley:** You lot! Beat his arse and teach him a lesson. Break a bone or two!
-**Hindley's Lackey** (*???*): … No orders… from… boss…
-**Hindley:** Shut it! I’m your boss’ boss! I hired him and the rest of you!
-**Hindley:** I don’t expect these boneheaded fools to give you much trouble anyway.
-**Yi Sang:** Head... of bone? What on earth is that fellow speaking of?
-**Ishmael:** He’s just expressing his explicit desire to get his ass beat. Well, since he asked for it....
+W holu, przy kominku, w którym ledwie tlił się ogień, siedziały dwie osoby, a na pierwszy rzut oka było widać, że nie darzą się sympatią. Każdej towarzyszyła jej własna świta.
+Po jednej stronie stali ludzie w tajemniczych maskach, a pośrodku nich siedział ktoś nerwowy, kto wyglądał, jakby lada chwila miał zacząć wrzeszczeć…
+Na kanapie naprzeciwko siedzieli ludzie w identycznych, nienagannych strojach (Sinclair wyjaśnił mi, że tak ubiera się służba w rezydencjach).
+Jedyny z nich w czarnym garniturze miał minę kogoś wyjątkowo nie w humorze, jakby już samo przebywanie w tym domu sprawiało mu ogromną przykrość.
+A pośrodku…
+**Don Quixote:** To Fikserzy…! Te stroje to bez wątpienia przybysze ze Stowarzyszenia Ö-, Ö-… Öufi!
+**Don Quixote:** Fikserzy Öufi rzadko komu się ukazują, chyba że w sprawie najwyższej wagi! Cóż oni czynią w takim miejscu…!
+**Dante:** Ćśś… ćśś… O autografy poprosimy później. Później.
+Musiałem bez przerwy uspokajać Don Quixote, która nie mogła usiedzieć w miejscu.
+Wszyscy obecni jak jeden mąż patrzyli bowiem w naszą stronę.
+I to wzrokiem, z którego biło bezbrzeżne niezadowolenie.
+**Josephine:** Mój Boże. Wrócił jednak. Hańba Wuthering Heights, ten przeklęty łajdak…
+**Heathcliff:** …Nic się nie zmieniłaś, Josephine…
+**Josephine:** Patrzcie no, jak się bezczelnie pakuje do środka… Gdyby nasza jaśnie pani to widziała, ależ by się przelękła…
+**Nelly:** Ech, Josephine! Przestańże wreszcie!
+**Nelly:** Nie przejmuj się nią, Heathcliff.
+**Josephine:** Jaśnie pani w grobie by się przewróciła… Święte Wuthering Heights w rękach włóczęgów… Woła to o pomstę do nieba… Ano właśnie…
+Ktoś, mamrocząc pod nosem paskudne słowa, piorunował wzrokiem Heathcliffa i nas,
+**Hindley:** A jakże, jaśnie wielmożny obwieś raczył przyczołgać się ostatni. Skąd w tobie tyle tupetu, żeby tu…
+**Linton:** …Proszę zachować spokój, Hindley.
+**Linton:** Heathcliff. Doprawdy nie sądziłem, że wrócisz.
+**Linton:** …Nie zdołałeś zapomnieć o Catherine? Nadal?
+Ci, którzy najwyraźniej znali Heathcliffa od dawna, okazywali mu…
+…nie radość z ponownego spotkania, tylko nienawiść, której korzenie sięgały dawnych, złych czasów.
+Tyle że jeden nawet nie próbował jej ukrywać, a u drugiego nienawiść opadła już głęboko na dno i tylko kołysała się pod powierzchnią.
+**Heathcliff:** …Ha.
+**Heathcliff:** Nie wracałem do tej rezydencji w nadziei na huczne powitanie.
+**Heathcliff:** Ale na pewno nie przyszedłem oglądać waszych gęb. Tak jak mówisz, w środku wcale się nie zmieniłem.
+Heathcliff odpowiada równie ostro.
+Jakby taka pogarda i drwiny dawno weszły mu w krew.
+**Linton:** …
+Mężczyzna w czarnym garniturze bez słowa odwrócił głowę, jakby nawet odpowiedź była poniżej jego godności, za to ten, którego nazywano Hindleyem…
+**Hindley:** Ty przeklęty draniu! Gorszy od bydlęcia sukinsynu…
+…poczerwieniał na twarzy i, nie mogąc opanować złości, zerwał się z kanapy.
+**Hindley:** Znowu przywlokłeś skądś podobną sobie hołotę i węszysz, co by tu można zgarnąć…
+**Hindley:** Hej, wy! Sprać mi go, niech oprzytomnieje. A jak mu coś połamiecie, to jeszcze lepiej.
+**Pachołek Hindleya** (*???*): …Szef… nie… kazał…
+**Hindley:** Nie gadaj, tylko rób! To ja wynająłem i tego waszego szefa, i was!
+**Hindley:** Zresztą i tak nie są warci nawet psiej kości, co się tu przyturlała nie wiadomo skąd.
+**Yi Sang:** Psiej… kości? Cóż ten człowiek prawi?
+**Ishmael:** Że ma ochotę porządnie oberwać, ot co. No cóż… skoro tak bardzo chce.
 
 *— Po walce —*
 
-**Hindley's Lackey** (*???*): …….
-**Ryōshū:** Good. Now I’ll separate the bones from your flesh and personally introduce you to your own skull.
-**???:** Oiiii, lads.
-A casual yet powerful voice booms across the hall, immediately breaking the tension in the room.
-**???:** I was gone just for a minute to get some water… what the hell happened 'ere?
-**???:** This is one big feckin’ manor, eh? Would’ve been faster to go bucket a cup of water from the well meself.
-**Hindley's Lackey:** Boss… we have… a guest…
-**Dante:** So that's their boss…
-**Outis:** Yes, Executive Manager. It is immediately obvious from the way he walks and from the way he carries himself that he is someone quite experienced in combat.
-**Hindley:** Right on time. Your lackeys are… lacking. How could they let these group of no-name hooligans knock them on their arses?
-**Hindley:** Go on. Show them the meaning of pain!
-**???:** …….
-**???:** Looks like I’ve got to give my men some proper demonstration.
-The ‘boss’ confidently strode toward Heathcliff.
-Then…
+**Pachołek Hindleya** (*???*): …
+**Ryōshū:** Dobra. Teraz obedrę was z mięsa. Do psiej. Kości.
+**???:** Heeej~~.
+Rozlega się leniwy, a zarazem tubalny głos, który w mgnieniu oka rozwiewa ciężką atmosferę.
+**???:** Wyszedłem na chwilę napić się wody, a tu taki bajzel?
+**???:** Ta rezydencja jest tak cholernie wielka, że szybciej byłoby nabrać wody ze studni.
+**Pachołek Hindleya:** Szefie… gość… przy…szedł…
+**Dante:** To on jest… ich szefem…
+**Outis:** Tak. Sądząc po chodzie i postawie, to ktoś o sporym doświadczeniu bojowym.
+**Hindley:** W samą porę. Twoje płotki są do niczego. Dały się sprać takiej ulicznej hołocie i siedzą na tyłkach.
+**Hindley:** No, pokaż im, gdzie raki zimują.
+**???:** …
+**???:** Chyba źle wyszkoliłem swoich chłopaków.
+Ten cały szef bez wahania podszedł do Heathcliffa.
+A potem…
 **Heathcliff:** …!
-… gave him a playful smack on the back of his head.
-**???:** Oi, lad! Ain’t the first thing to do when crawlin’ back into yer neighbourhood to give a quick "'ello!" to yer dear old boss? Where’d ya leave yer manners?
-**Dante:** … Huh?
-**???:** You lot, wipe that stupefied look from yer faces and bow before 'im. C'mon, hurry up. Show some bloody respect.
-**Hindley's Lackey:** …….
-**Heathcliff:** W-what? No, it can’t be…
-The man waded past both the aftermath of the brawl and the heavy tension that filled the manor like he was out on a stroll.
-He just walked into the middle of it all, then put his arm around Heathcliff’s shoulder.
-It was the kind of friendly gesture that only someone who's known Heathcliff for a long, long time could do.
+…lekko trzepnął go w potylicę.
+**???:** Ej, młody, jak się po latach wraca w rodzinne strony, to najpierw biegiem do szefa się przywitać.
+**Dante:** …Hm?
+**???:** A wy co? Ukłon, jak się należy. Migiem.
+**Pachołek Hindleya:** …
+**Heathcliff:** C-co jest? Chyba nie…
+Jakby bójka, która przed chwilą się tu rozegrała, i napięcie wiszące w rezydencji nic dla niego nie znaczyły.
+Wszedł swobodnym krokiem i jakby z przyzwyczajenia zarzucił Heathcliffowi rękę na ramię.
+Taki niedbały gest mógł sobie pozwolić tylko ktoś, kto od dawna był z nim za pan brat.
 
 ### Etap 6-10 · Catherine
 
 *— Przed walką —*
 
-#### Wuthering Heights Hall
+#### Wuthering Heights - hol
 
-**Heathcliff:** Boss…? Matthew…?
-**???:** Right on, you muppet! You’ve been gone for so long that people don’t even recognize the infamous Mad Coney!
-**Rodion:** Mad... Coney?
-**Hindley:** Y-you’ve known that vagrant for long? Why haven’t you told me so?
-**???:** Well, I hardly imagined you'd be interested in hearin' about every little friend I made back when we were just another gang rollin' in the sweaty, muddy streets.
-**Heathcliff:** Boss, why are you working with this blighter… Wait, no. But…
-**Heathcliff:** That mask… those rabbit ears…
-**Heathcliff:** Wait, you're still with the Dead Rabbits?!
-**Dead Rabbits Boss** (*T Corp. Gang*): Yeah, we’ve uh, changed a tad, eh?
-**Dead Rabbits Boss:** Remember, lad? Back in the day, all we needed to crack some Addams Family 'eads was some tattered scarf 'round one arm and bottles of beer on tab.
-**Dead Rabbits Boss:** We even named one of them beers after you, didn't we? The pub that used to sell that beer closed shop a few weeks ago. Ain’t got much business around with that dreadful rumour keepin’ everyone home nowadays.
-**Heathcliff:** What?! The Wolf’s Fall closed? Bloody hell...
-**Sinners** (*Limbus Company*): …….
-**Heathcliff:** Oh… I suppose I’m leaving you all out the loop, eh?
-**Heathcliff:** Well, allow me to introduce the gaffer.
-**Heathcliff:** He was a boss of the old Syndicate I used to run with.
-**Dead Rabbits Boss:** They all friends of yours, eh? Joined some posh proper company after running out on us outta nowhere, did you?
-**Heathcliff:** Well… things just worked out that way.
-**Dead Rabbits Boss:** Are all them lads and lasses your lackeys? Blimey, got a walking timepiece with you too... You daft bastard, you’ve certainly moved up in the world, eh?
-**Heathcliff:** Heheh...
-**Ishmael:** Lackeys…?
-Ishmael glared at Heathcliff with a look that could kill… but she decided to hold her silence and merely shook her head in disbelief. She probably decided that it was not worth the trouble.
-**Heathcliff:** So what’s up with the masks, boss?
-**Dead Rabbits Boss:** What, is it odd? Trends change with time, lad! The time for scarves with rabbit embroidery is long past!
-**Heathcliff:** Uh, is that so? It looks a bit…
-**Dead Rabbits Boss:** ‘Course not! Who do you think we are? We the Dead Rabbits ain’t a bookish rabble that follows the coattails of some naff trend.
-**Dead Rabbits Boss:** You’ve… really not once returned to this place since you left, have you?
-**Heathcliff:** No. When I left this manor… and eventually, the Dead Rabbits…
-**Heathcliff:** ... I made a promise to myself that I’d not return.
-**Heathcliff:** Not even a step closer to this place until I’ve made something of myself. Not until I can return as a successful man.
-**Dead Rabbits Boss:** Well, you’ve always hated this place. Even when you were one of us.
-**Heathcliff:** …….
-**Dead Rabbits Boss:** I’ve got news for ya, Heathcliff. We’re no longer the same lowly Backstreets gang yer familiar with.
-**Dead Rabbits Boss:** I ‘spose we’ve also ‘moved up in the world’. Someone from the Ring who'd been keeping their eyes on us plucked us right off the streets and into their fold. We’re bigger now; we’re one of the up-and-coming Syndicates.
-**Rodion:** T-the Ring? One of the Fingers?
-**Ryōshū:** … Must be the Fauvists of the Ring, then. They’re the only ones who’d outfit their underlings with these cheap, tacky animal masks.
-**Heathcliff:** Then you’re…
-**Dead Rabbits Boss:** Yeah, ya little shite. I’m the top boss of the Dead Rabbits now.
-**Heathcliff:** Boss...
-**Heathcliff:** Remember what you always used to say when we’ve each filled up with more than three bottles of beer?
-**Dead Rabbits Boss:** What we drank were some lousy beer made from halfway rotten wheat, Heathcliff.
-**Dead Rabbits Boss:** All that I remembered come the next morn was a poundin’ headache and the light feeling of our emptied pockets.
-**Heathcliff:** You used to tell me that it hurt like hell every time one of your own men came back to us hurt. Even the recruits.
-**Heathcliff:** Like they hurt not just any underling, but an extension of you.
-**Heathcliff:** I knew you’d make it big one day, boss.
-**Dead Rabbits Boss:** Well, I 'spose drunk me knew how to wax poetic.
-**Heathcliff:** I knew it was you, Matthew. The mask threw me off for a moment, boss.
-**Hindley:** What a sorry sight this is.
-**Hindley:** I sincerely apologize to you two sweethearts for crashing your tearful reunion…
-**Hindley:** But the point is, while you were wandering the streets, wasting away the best years of your life on the road…
-**Hindley:** Matt’s made something of himself. Which is why I hired him as my bodyguard. You hear me?
-**Hindley:** Not like you and your merry band of no-name, second-rate hooligans!
-I could think of more than a few Sinners who would've gotten angry enough to brandish their weapons at such an insult...
-... but they all seemed to remember that responding to such insults with violence only begot pointless turmoil. So, instead, they all began sighing heavily in an attempt to vent some of their pent-up anger.
-**Heathcliff:** ... Hindley. You seem to be sorely mistaken. This isn't the same winter you thrashed me, treated me like an indentured servant, and abused me like a hound.
-**Heathcliff:** I won't deny that I spent many days and nights imagining tearing that foul tongue from your gob.
-**Heathcliff:** But…
-Heathcliff glanced briefly in our direction.
-**Heathcliff:** Even a poor sod like myself found a place to belong. Went on adventures to places you couldn't even imagine. Learned a thing or two from 'em.
-**Heathcliff:** So I just… feel bad for you, mate.
-**Hindley:** What…?
-**Heathcliff:** Because you really haven’t changed one bit.
-**Heathcliff:** Besides…
-**Heathcliff:** The hell is that rag you’re wearing? You look more like a drifting vagabond than I do.
-**Hindley:** What? ...WHAT? Y-you insolent fool…!
-**Ishmael:** That man’s been saying some pretty nasty stuff about us…
-**Ishmael:** But he doesn't even look like someone that's worth arguing with...
-**Heathcliff:** Haah… mate, did you even check yourself in the mirror in the last week?
-**Heathcliff:** I can’t bear to look at you so down in the dumps, Hindley.
-Of course, we had no way of knowing what Hindley looked like in the past. But…
-We could pretty easily tell that he was far from the most stable person in the room.
-**Hindley:** You… you fucking bastard…!
-**Dead Rabbits Boss:** Now, now. Mister Hindley, why don't ye seat yerself on this sofa and calm down?
-**Dead Rabbits Boss:** Be more considerate of our boys standin' in that corner, watching the whole thing go down, huh? They don’t even get these comfy-looking leather sofas.
-**Hindley:** Tsk…
-Hindley grumbled for a moment before slumping down on a sofa.
-And even that simple action was stumbling and pathetic.
-**Gregor:** I see what happened.
-**Gregor:** He let the alcohol consume him, and not the other way around. Fell into a big, nasty barrel with no way out.
-**Ishmael:** I’ve seen the same look on some sailors. Failing to pull themselves out of that habit… would lead them straight into the merciless maws of the Lake. Not even a trace of them would be left.
-**Dead Rabbits Boss:** Well, this man’s still my client.
-**Dead Rabbits Boss:** Mister Hindley hired me for some job, which is why I’m here at Wuthering Heights.
-**Heathcliff:** Job?
-**Heathcliff:** Catherine's hosting this banquet, ain't she? What kind of job could possibly need the Dead Rabbits’ help here?
-**Linton:** … What?
-**Hindley:** … Hah. A banquet?
-**Hindley:** Well, I suppose there is one thing that hasn't changed with time. It's that witless, useless idiot brain of yours, you absolute dullard.
+**Heathcliff:** Matthew… szefie?
+**???:** No pewnie, młody. Tak długo cię nie było w ekipie, że nikt tu nie poznaje osławionego Wściekłego Króliczka.
+**Rodion:** Wściekłego… Króliczka…?
+**Hindley:** T-ty znasz tego typa od dawna? Czemu nic nie mówiłeś?
+**???:** No bo kto by pomyślał, że będzie pan chciał słuchać starych, lepkich i przepoconych historyjek.
+**Heathcliff:** Szefie, czemu ty z tym gnojem… Nie, czekaj, to znaczy…
+**Heathcliff:** Ten kształt maski… królicze uszy…?
+**Heathcliff:** Dead Rabbits?!
+**Szef Dead Rabbits** (*Gang T Corp.*): Trochę się… zmieniliśmy, co?
+**Szef Dead Rabbits:** Wystarczył szalik zarzucony byle jak na ramię i flaszka piwa na krechę, i ta cała cholerna Addams Family była nam niestraszna.
+**Szef Dead Rabbits:** Było nawet piwo nazwane twoim przezwiskiem. Ech, ta knajpa padła parę tygodni temu. Przez te ponure plotki nikt już nie łazi po ulicach. No powiedz, czy to normalne?
+**Heathcliff:** Co?! Zamknęli pub Upadek Wilka?
+**Grzesznicy** (*Limbus Company*): …
+**Heathcliff:** Ach, gadam o czymś, o czym tylko ja wiem…
+**Heathcliff:** No… to was przedstawię.
+**Heathcliff:** To szef Syndykatu, w którym kiedyś byłem.
+**Szef Dead Rabbits:** No proszę, koledzy? Zniknąłeś jak kamfora, a tu co, robotę w porządnej firmie złapałeś?
+**Heathcliff:** No… tak jakoś wyszło…
+**Szef Dead Rabbits:** Ilu ty masz podwładnych! I chodzący zegar do tego. No, szczylu, wybiłeś się.
+**Heathcliff:** He, he…
+**Ishmael:** Podwładnych…?
+Ishmael miała minę pełną irytacji, ale chyba uznała, że złość nic nie da, bo tylko coś cicho burknęła pod nosem i pokręciła głową.
+**Heathcliff:** A czemu właściwie łazicie w takich maskach, szefie?
+**Szef Dead Rabbits:** Co, dziwne? Moda zmienia się z dnia na dzień. Czasy szalików z królikiem na ramieniu minęły.
+**Heathcliff:** Tak… uważasz? Jak dla mnie to trochę…
+**Szef Dead Rabbits:** No jasne, że nie! Dead Rabbits to przecież nie jakaś lalusiowata ferajna, co leci za każdą modą.
+**Szef Dead Rabbits:** Ty… naprawdę ani razu tu nie wróciłeś?
+**Heathcliff:** Odkąd odszedłem z tej rezydencji… a potem i z Dead Rabbits.
+**Heathcliff:** Dopóki nie wyjdę na ludzi i nie wrócę tu na własnych nogach…
+**Heathcliff:** …postanowiłem, że nawet kroku w tę stronę nie zrobię.
+**Szef Dead Rabbits:** W sumie ty nawet wtedy, kiedy z nami trzymałeś, brzydziłeś się tym miejscem.
+**Heathcliff:** …
+**Szef Dead Rabbits:** Wiesz co, Heathcliff? Nie jesteśmy już byle gangiem, co się szwenda po Zaułkach. To zupełnie inna liga.
+**Szef Dead Rabbits:** Można powiedzieć, że w końcu i my wyszliśmy na ludzi. Wypatrzył nas ktoś, kto był kiedyś w Serdecznym Palcu. Dzięki temu urośliśmy i zrobiła się z nas całkiem prężna organizacja.
+**Rodion:** S-Serdeczny Palec? Jeden z Palców?
+**Ryōshū:** …Pewnie ktoś od fowizmu Serdecznego Palca. Tylko oni wciskają ludziom takie tandetne zwierzęce maski.
+**Heathcliff:** To ty, szefie…
+**Szef Dead Rabbits:** No, młody. Najwyższy szef Dead Rabbits we własnej osobie.
+**Heathcliff:** Szefie…
+**Heathcliff:** Jak przechodziliśmy za trzecią flaszkę, zawsze coś mamrotałeś. Pamiętasz?
+**Szef Dead Rabbits:** To było tanie piwo z gnijącej pszenicy, Heathcliff.
+**Szef Dead Rabbits:** Pamiętam tylko łeb, co pękał następnego dnia, i puste kieszenie.
+**Heathcliff:** Mówiłeś, że jak któregoś z twoich ludzi, obojętnie kogo, choćby świeżaka, co dopiero przyszedł…
+**Heathcliff:** …ktoś gdzieś pobije, to boli cię i wściekasz się, jakbyś sam oberwał.
+**Heathcliff:** Wiedziałem, że kiedyś naprawdę ci się uda, szefie.
+**Szef Dead Rabbits:** …No, po kilku piwach zawsze gadałem ładne rzeczy.
+**Heathcliff:** Czyli to naprawdę ty, Matthew. Przez tę maskę myślałem, że to ktoś inny.
+**Hindley:** Patrzeć na to nie mogę, aż mnie mdli.
+**Hindley:** Najmocniej przepraszam, że ośmielam się wylać kubeł zimnej wody na tak wzruszające spotkanie, ale…
+**Hindley:** …kiedy ty przez te lata włóczyłeś się po ulicach jak żebrak…
+**Hindley:** …Matt wyszedł na ludzi. A teraz jest jeszcze moim ochroniarzem. Kapujesz?
+**Hindley:** Nie to, co ta twoja zgraja tanich chuliganów, o których nikt nie słyszał!
+Normalnie w tym momencie część Grzeszników powinna była wybuchnąć gniewem i sięgnąć po broń, ale…
+…Grzesznicy pamiętali, że ilekroć w takiej sytuacji dawali się ponieść złości i robili awanturę, kończyło się to źle, więc tylko tłumili emocje solidnymi westchnieniami.
+**Heathcliff:** Hindley, chyba ci się wydaje, że to wciąż ta sama zima, kiedy mogłeś mnie deptać, wyśmiewać i pomiatać mną jak psem.
+**Heathcliff:** Jasne, kiedyś niezliczoną ilość razy wyobrażałem sobie, jak ci obcinam ten plugawy ozór.
+**Heathcliff:** Ale…
+Heathcliff zerknął w naszą stronę.
+**Heathcliff:** Ale nawet taki ktoś jak ja gdzieś się przyłączył, trochę się powłóczył tu i tam… i nauczył się co nieco, patrząc na innych.
+**Heathcliff:** Teraz jest mi cię po prostu… żal.
+**Hindley:** Co…?
+**Heathcliff:** Bo ty się w ogóle nie zmieniłeś.
+**Heathcliff:** I jeszcze…
+**Heathcliff:** Co ty masz na sobie? Wygląda na to, że to ty się przywlokłeś z ulicy, a nie ja.
+**Hindley:** Co?… Co? Ty… ty bezczelny gnoju…
+**Ishmael:** Ten człowiek od początku tylko obrzuca nas wyzwiskami, ale…
+**Ishmael:** …jakoś nawet nie mam ochoty mu się odciąć…
+**Heathcliff:** Ha… Ej, ty w ogóle spojrzałeś w lustro choć raz w tym tygodniu?
+**Heathcliff:** Przecież patrzeć się na ciebie nie da, Hindley.
+Oczywiście nie mamy pojęcia, jak ten cały Hindley wyglądał dawniej. Ale…
+…na pierwszy rzut oka było widać, że nikt w tej sali nie jest dalej od normalnego życia niż on.
+**Hindley:** …Ty… ty sukinsynu…!
+**Szef Dead Rabbits:** Panie Hindley, niech pan się uspokoi i usiądzie na kanapie.
+**Szef Dead Rabbits:** Moi chłopcy nie mają nawet na czym usiąść, a ta skórzana kanapa wygląda na taką mięciutką.
+**Hindley:** …Tch…
+Hindley, burcząc pod nosem, z powrotem usiadł na kanapie.
+Nawet przy tak prostej czynności żałośnie się zachwiał.
+**Gregor:** Jasna sprawa.
+**Gregor:** Wóda go zjadła. I to cała wielka beczka mocnej wódy.
+**Ishmael:** Widywałam to na statku. Jak się z tego nie wygrzebiesz, w końcu po prostu wpadasz do Jeziora. I znikasz bez śladu.
+**Szef Dead Rabbits:** No, w końcu to mój pracodawca.
+**Szef Dead Rabbits:** Tak się złożyło, że pracuję teraz z panem Hindleyem. Na jego prośbę przyjechałem do rezydencji.
+**Heathcliff:** Prośbę?
+**Heathcliff:** Przecież to przyjęcie wydaje Catherine. O co tu w ogóle prosić?
+**Linton:** …Co?
+**Hindley:** …Ha, przyjęcie?
+**Hindley:** Patrzcie, jedno się tu z czasem nie zmienia. Ten twój tępy, bezużyteczny łeb.
 **Linton:** Hindley…!
-**Linton:** Please, cease this at once. I implore you.
-**Linton:** I do not wish to see my manor sullied by such... foul obscenities.
-**Hindley:** This is not your home, Linton. It's mine. It’s my manor!
-**Hindley:** You’re the one who sullied this noble Wuthering Heights, MY birthright bestowed upon me by my father, by taking it from me by the means of trickery!
-**Hindley:** Was your own family manor too small for you, Linton Edgar? Your oh-so-noble Edgar Family?
-**Don Quixote:** … Edgar Family?
-**Linton:** The time for whining, crying, and throwing a tantrum to get what you want is… long past. Cough.
-**Hindley:** Bold words for some milksop who’s about to choke himself to death on air!
-**Discreet Butler** (*Ród Edgarów*): Please maintain your distance, Mister Hindley.
-**Hindley:** I’ve seen mongrels more loyal than you lot! I was your master only a few years ago! Have you cast aside your memories as well when you did your loyalty?
-**Nelly:** Cease this at once, Master Hindley. The Butlers have all left Hindley Earnshaw behind, as you are very well aware yourself.
-**Nelly:** And you too, Butlers. We do not want to make further trouble here, hmm?
-**Discreet Butler:** Understood, Chief Butler Nelly.
-**Heathcliff:** …….
-After a brief silence, Heathcliff finally brought up the question he'd been stewing for so long.
-**Heathcliff:** Nelly, where is Catherine?
-**Heathcliff:** You must know, Nelly, that Catherine never did like these commotions. So many guests making so much noise in her home... she won't be pleased.
-**Nelly:** ... I suppose she never did.
-**Heathcliff:** I've been... keeping my volume in check because I didn't want to offend her. But it's getting harder and harder to keep it down.
-**Nelly:** …….
-There was a look of unfathomable, immeasurable grief on both Linton and Nelly.
-Hindley was absentmindedly mumbling some foul language at the ceiling...
-... and Heathcliff probably sensed from this ineffably dark and ominous silence that something was terribly wrong.
-It was setting in for us as well.
-After all we've been through in this journey... this kind of silence was all too familiar.
-**Heathcliff:** Where is Catherine? What's with this dour look on everyone?
-**Nelly:** I'm terribly sorry, Heathcliff. I...
-**Heathcliff:** Why... why are you sorry? What the hell are you sorry about?!
-**Nelly:** …….
+**Linton:** Przestań, proszę cię.
+**Linton:** W mojej rezydencji… nie życzę sobie słuchać takich plugastw.
+**Hindley:** To nie twoja rezydencja, Linton, tylko moja. Moja!
+**Hindley:** Moja rezydencja, którą ukradłeś mi tymi swoimi nędznymi sztuczkami. Szlachetne, sławne Wuthering Heights, które zostawił mi ojciec!
+**Hindley:** Mało ci było rezydencji, którą dał ci ten twój wspaniały Ród Edgarów?
+**Don Quixote:** Ród Edgarów?
+**Linton:** Wiek, w którym krzykiem i dąsami wymusza się zabawki, minął… Khe, khe.
+**Hindley:** Patrzcie go, ledwo zipie, gnojek, a pyskuje…
+**Ostrożny Butler** (*Ród Edgarów*): Panie Hindley. Proszę się odsunąć.
+**Hindley:** Psy są wierniejsze od was! Jeszcze parę lat temu to ja byłem waszym panem… Pamiętacie?
+**Nelly:** Dość już, panie Hindley. Przecież pan wie, że przy Hindleyu Earnshawie nie został już ani jeden Butler.
+**Nelly:** No, wy też. Chyba nie chcecie robić tu jeszcze większego zamieszania?
+**Ostrożny Butler:** …Rozumiem, pani Nelly.
+**Heathcliff:** …
+I wtedy Heathcliff wreszcie zadał to rozpaczliwe pytanie, które dotąd nosił w sercu.
+**Heathcliff:** Gdzie jest Catherine, Nelly?
+**Heathcliff:** Wiesz przecież, Catherine… nie znosiła hałasu. Jak tylu gości będzie się darło w samym środku jej domu…
+**Nelly:** …Nie znosiła.
+**Heathcliff:** Od samego początku… mówię ciszej, żeby nie zepsuć Catherine humoru. Coraz trudniej mi się powstrzymać.
+**Nelly:** …
+Twarze Lintona i Nelly były tak posępne, że trudno to opisać słowami.
+Hindley, wpatrzony w pustkę, mamrotał niezrozumiałe przekleństwa…
+Heathcliff musiał wyczuć, choćby niejasno, ten niezgłębiony, mroczny i złowieszczy nastrój, który między nimi wisiał.
+My zresztą też…
+Podczas tej podróży nieraz już trafialiśmy na taki nastrój.
+**Heathcliff:** Czemu Catherine w końcu nie przychodzi? I co wy wszyscy macie takie miny?
+**Nelly:** Przepraszam, Heathcliff… ja…
+**Heathcliff:** Za co… za co ty przepraszasz?!
+**Nelly:** …
 **Meursault:** Heathcliff.
-**Meursault:** I may have a correct assumption as to what this silence indicates.
-**Meursault:** So I have no other choice but to tell you, as it is common courtesy to do so, that I am very sorry to hear that.
-**Heathcliff:** What the fu— aagh!
-**Heathcliff:** Can't you talk normally for once?!
-**Nelly:** I hardly know how to tell you this, but...
-**Nelly:** Miss Catherine... isn't here anymore.
-**Heathcliff:** What do you mean she's not...?
-**Linton:** Catherine, she's... dead.
+**Meursault:** Jestem w stanie wywnioskować, jaki fakt kryje się za tym nastrojem.
+**Meursault:** W związku z tym pozostaje mi jedynie, zgodnie z przyjętą formułą, złożyć ci wyrazy głębokiego współczucia.
+**Heathcliff:** No do jasnej… ach!
+**Heathcliff:** Mów po ludzku, no!
+**Nelly:** Nie wiem, jak ci to powiedzieć…
+**Nelly:** Panienki Catherine… tu nie ma.
+**Heathcliff:** Co to znaczy, że jej nie ma…
+**Linton:** Catherine… nie żyje.
 
 ### Etap 6-11 · Butlerzy
 
 *— Przed walką —*
 
-#### Wuthering Heights Hall
+#### Wuthering Heights - hol
 
-**Heathcliff:** …….
-Linton looked up at Heathcliff. His eyes were bloodshot.
-**Linton:** As you said earlier... none of us are here to see each other's 'ugly mugs'. What other reason could we possibly have to reconvene like this?
-**Heathcliff:** …….
-**Heathcliff:** That... can't be real. What kind of insane—
-**Öufi Assoc. Director** (*Öufi Association*): Now.
-Fixers of the Öufi Association, who have remained silent throughout the entire commotion, suddenly spoke up.
-**Öufi Assoc. Director:** The promised hour is come.
-**Öufi Assoc. Director:** Mister Hindley Earnshaw, a blood-relative of the deceased.
-**Öufi Assoc. Director:** Mister Linton Edgar, the spouse of the deceased.
-**Öufi Assoc. Director:** And Mister Heathcliff, an individual mentioned by name in the will.
-**Öufi Assoc. Director:** Now that the three relevant parties are all present, we, as the executors of the deceased's will, may begin the ceremony.
-**Öufi Assoc. Director:** The first order of business will be the execution of Miss Catherine's will.
-**Öufi Assoc. Director:** Thus commences this solemn occasion of Miss Catherine's funeral rites. As per the deceased's wishes, the will shall be read out aloud here, at Miss Catherine's manor, in attendance of all those present. Then—
-**Heathcliff:** No.
-**Heathcliff:** You... stop. Shut up for a second.
-**Heathcliff:** Whose funeral rites?
-**Heathcliff:** And...
-**Heathcliff:** What... what was that about her 'spouse'?
-The man they called Linton rose from his seat for the first time since we arrived here.
-**Linton:** After you abandoned this place with nary a word to her...
-**Linton:** ... Catherine immediately turned to me.
-**Linton:** Then we married. Every waking hour we spent together were filled with happiness and joy. We were happy to the very last day, to her very last breath...
-**Heathcliff:** Shut your stupid gob.
-**Heathcliff:** The moment I set my foot in this manor...
-**Heathcliff:** ... I heard her voice. I *felt* her presence. So what the bloody hell are you even talking about?!
-**Heathcliff:** This has to be some ploy. These fucking bastards, they must've... This... This can't...
-Heathcliff paused for a moment, struggling to find the words.
-**Heathcliff:** ... This can't be how it ends.
-**Heathcliff:** I won't believe a single shite coming out of your mouths until I see her body with my own eyes! Where is she?! Bring her here, now!
-**Linton:** What a repulsive sight. The least you could have done was to show some proper respect for the dead, but I suppose even the bare minimum was too much to expect from someone like— cough.
-**Nelly:** I understand how you feel, Heathcliff. So please, calm yourself and take a seat—
-**Heathcliff:** Get your hands off me! You can't just decide for me that she's dead! I won't accept any of this, not until I see Cathy with my own—
-**Öufi Assoc. Director:** Warning. Should this interruption to the will-reading continue, we may have to resort to use of force to ensure the full execution of this will.
-**Heathcliff:** Shut up! You don't know shite, so shut your fucking mouth!
-Heathcliff was gasping. The sheer momentousness of the emotion overwhelmed him; it looked as though he was about to lunge at anyone who even dared to get close.
-I could hardly tell whether it was sorrow or wrath that came over him.
-**Hindley:** Ha! Ha! Heathcliff, why don't you go have a look in the mirror yourself? What a pathetic mess you've become.
-**Hindley:** It doesn't matter what posh garb plebs like you wrap yourselves in; that filth from your low birth seeps right through the fabric at the slightest provocation!
-**Hindley:** You'll eventually see Catherine's corpse all right. It's all part of the funeral process, so don't be in such a hurry to get there. I can't wait to see how well she's resting after what she's done to me.
-**Öufi Assoc. Director:** Mister Hindley Earnshaw. Mister Heathcliff. We order that both of you immediately return to your seats. This is your final warning.
-**Don Quixote:** Manager Esquire...! We must do aught anon...! Fixers of the Öufi Association may even execute those involved should there be a breach of contract!
-**Don Quixote:** I ill wish to see Sir Heathcliff be executed, nor do I wish to have to battle the honorable Fixers of the Öufi Association...
-I agree with Don Quixote. There is... no need for us to get involved in an unnecessary conflict, but...
-I don't even know if there's anyone who can talk Heathcliff down when he's that agitated.
-**Öufi Assoc. Director:** You have refused to comply.
-**Heathcliff:** Kah, gahh...
-We had no choice but to watch as Fixers of the Öufi Association struck Heathcliff with their weapons. He fell to his knees with a painful cry.
-**Ryōshū:** ... Y.S.
-**Yi Sang:** Do speak.
-**Ryōshū:** Not you.
-**Yi Sang:** ... Speak still, your intentions notwithstanding.
-**Ryōshū:** You, Stop. All of you. Something's off about this whole thing.
-**Öufi Assoc. Director:** Would you like to speak for this individual?
-**Gregor:** ... Was what she was going to say, but she decided to remain silent in favor of not getting in trouble, ha ha ha ha ha... ... Right?
-**Ryōshū:** Haah? What are you doing, B.G.?
-**Gregor:** Ryōshū, I understand that seeing our fellow Sinner get smacked around like that can be pretty aggravating, but…
-**Gregor:** ... once you get involved, peace will simply no longer be an option...
-**Dante:** …….
-**Dante:** ... Didn’t know you cared so much about Heathcliff, Ryōshū…
-**Ryōshū:** ... N.C.
-Ryōshū flicked her cigarette indifferently as though she was no longer interested. No comment.
-**Heathcliff:** You... you bastards...
-**Heathcliff:** Fine. Let's crack some skulls then, shall we?
-Heathcliff stumbled to his feet with the club in his hand, glaring at everyone that stood before him.
-**Öufi Assoc. Director:** I see that you are still refusing to comply, despite our initial attempt.
-**Öufi Assoc. Director:** Should you refuse to let go of your weapon within the next minute, we will have no choice but to escalate to our next steps.
-**Heathcliff:** I couldn't care less about your 'steps'. Give me Catherine, or...
-**Heathcliff:** ... none of us are leaving this manor alive. You lot, me... we're all goin' six feet under.
+**Heathcliff:** …
+Linton spojrzał na Heathcliffa przekrwionymi oczami.
+**Linton:** Sam to powiedziałeś… Jak myślisz, czemu my, którym wstrętny jest nawet widok własnych twarzy, zebraliśmy się tu wszyscy?
+**Heathcliff:** …
+**Heathcliff:** Co ty… bredzisz…
+**Dyrektor Stowarzyszenia Öufi** (*Stowarzyszenie Öufi*): A zatem.
+Ludzie, których nazywano Fikserami Öufi, a którzy dotąd nie odezwali się ani słowem, po raz pierwszy przemówili.
+**Dyrektor Stowarzyszenia Öufi:** Nadeszła umówiona godzina.
+**Dyrektor Stowarzyszenia Öufi:** Pan Hindley Earnshaw, krewny zmarłej pani Catherine.
+**Dyrektor Stowarzyszenia Öufi:** Pan Linton Edgar, mąż zmarłej pani Catherine.
+**Dyrektor Stowarzyszenia Öufi:** I wreszcie pan Heathcliff, wymieniony w testamencie.
+**Dyrektor Stowarzyszenia Öufi:** Skoro wszyscy zebrali się w jednym miejscu, warunki rozpoczęcia wykonania testamentu zostały spełnione.
+**Dyrektor Stowarzyszenia Öufi:** Przystępujemy zatem do wykonania testamentu zleceniodawczyni, pani Catherine.
+**Dyrektor Stowarzyszenia Öufi:** Zgodnie z życzeniem zmarłej podczas uroczystości pogrzebowej pani Catherine odczytamy testament w należącej do niej rezydencji, a następnie…
+**Heathcliff:** Chwila.
+**Heathcliff:** Ty… przestań kłapać dziobem i zamknij się na moment.
+**Heathcliff:** Czyj to pogrzeb?
+**Heathcliff:** I…
+**Heathcliff:** Kto… jest czyim mężem?
+Ten cały Linton po raz pierwszy wstał z miejsca.
+**Linton:** Po tym, jak bez słowa stąd zniknąłeś…
+**Linton:** …Catherine od razu przyszła do mnie.
+**Linton:** Byliśmy małżeństwem. Każdy dzień był szczęśliwy i pełny. Aż do ostatniego, w którym wydała ostatnie tchnienie…
+**Heathcliff:** Gówno prawda.
+**Heathcliff:** Od chwili, gdy postawiłem nogę w tej rezydencji…
+**Heathcliff:** …słyszałem, jak Catherine mnie woła. Czułem, że ona tu jest. Więc co ty za bzdury wygadujesz?
+**Heathcliff:** Te sukinsyny na pewno wszystko ukartowały. Inaczej nie byłoby…
+Heathcliff, któremu z trudem przychodziło sklecić zdanie, na chwilę wstrzymał oddech.
+**Heathcliff:** …To nie może się tak skończyć.
+**Heathcliff:** Połóżcie przede mną chociaż jej trupa. Wtedy może udam, że wierzę!
+**Linton:** Żałosny widok. Zamiast okazać zmarłej choć odrobinę szacunku i ją opłakiwać… Khe, khe.
+**Nelly:** Heathcliff, rozumiem, co czujesz, więc uspokój się i usiądź…
+**Heathcliff:** Puść. Kto niby zdecydował, że ona nie żyje? Dopóki nie zobaczę Cathy…
+**Dyrektor Stowarzyszenia Öufi:** Ostrzegam. W razie dalszego utrudniania wykonania testamentu będziemy zmuszeni przeprowadzić je nawet z użyciem siły.
+**Heathcliff:** Zamknij się! Nic nie wiesz, gnoju, to nie kłap dziobem!
+Heathcliff, rozpaczliwie niezdolny zapanować nad emocjami, dyszał ciężko, jakby nie zamierzał darować nikomu, kto go tknie.
+Nie dało się nawet rozróżnić, czy to smutek, czy gniew, nad którym nie panuje.
+**Hindley:** Ha! Ha! Heathcliff, to ty sobie popatrz w lustro, co? Wyglądasz żałośnie.
+**Hindley:** Jak się ktoś urodził zepsuty, to choćby nie wiem jakie łachy na siebie wciągnął, i tak w końcu wyjdzie, kim jest!
+**Hindley:** A trupa Catherine zobaczysz zaraz, czy chcesz, czy nie, tak każe ceremoniał pogrzebowy, więc nie poganiaj. Ja też muszę na własne oczy zobaczyć, jak spokojnie sobie spoczywa, kiedy mnie doprowadziła do takiego stanu!
+**Dyrektor Stowarzyszenia Öufi:** Panie Hindley, panie Heathcliff. Nakazujemy obu panom natychmiast zająć miejsca. To ostatnie ostrzeżenie.
+**Don Quixote:** Mości Kierowniku! Cóż nam czynić…! Fikserzy Stowarzyszenia Öufi, gdy umowa nie zostaje dotrzymana, mogą w razie potrzeby nawet wykonać egzekucję!
+**Don Quixote:** Nie chcę, by mości Heathcliffa stracono, ale nie chcę też walczyć z szanownymi Fikserami Öufi…
+Ja też nie. Nie ma potrzeby wdawać się w niepotrzebną walkę… tylko że.
+**Dante:** Chyba nic do niego nie dociera…
+Czy jest w ogóle ktoś, kto zdołałby powstrzymać Heathcliffa w takim stanie?
+**Dyrektor Stowarzyszenia Öufi:** Na tym kończymy ostrzeżenia.
+**Heathcliff:** Kgh… khaa…
+Nie mogliśmy nic zrobić. Fikserzy Stowarzyszenia Öufi zamachnęli się na Heathcliffa bronią… a on z krzykiem runął na kolana.
+**Ryōshū:** …Sęk.
+**Yi Sang:** Proszę mówić.
+**Ryōshū:** Nie Sang. Sęk.
+**Yi Sang:** …Mimo to proszę mówić.
+**Ryōshū:** Sęk w tym, że coś tu śmierdzi. Wy, stać.
+**Dyrektor Stowarzyszenia Öufi:** Czy ma pani coś do powiedzenia w imieniu tego człowieka?
+**Gregor:** …tak by właśnie powiedziała, ale zmieniła zdanie i uznała, że lepiej siedzieć cicho. Ha, ha… Prawda?
+**Ryōshū:** Hę? Co ty wyprawiasz, R.J.?
+**Gregor:** Ryōshū. Rozumiem, że masz prawo się wściec, kiedy na twoich oczach ktoś tak tłucze innego Grzesznika. Ale…
+**Gregor:** …jak jeszcze ty się w to włączysz, to sprawa wymknie się spod kontroli…
+**Dante:** …
+**Dante:** Ale żeby Ryōshū… aż tak przejmowała się Heathcliffem?
+**Ryōshū:** …B.K.
+Ryōshū, jakby straciła zainteresowanie, tylko strzepnęła popiół z papierosa. Bez komentarza.
+**Heathcliff:** Wy… sukinsyny…
+**Heathcliff:** Dobra. Chodźcie wszyscy naraz.
+Heathcliff, chwiejnie podnosząc się z pałką w ręku, wbił wściekły wzrok w stojących przed nim ludzi.
+**Dyrektor Stowarzyszenia Öufi:** Pierwsza interwencja nie skłoniła pana do współpracy.
+**Dyrektor Stowarzyszenia Öufi:** Jeśli w ciągu minuty nie odłoży pan broni, przejdziemy do kolejnego etapu procedury.
+**Heathcliff:** Gdzieś mam te wasze procedury… Jak mi jej nie pokażecie…
+**Heathcliff:** …to zdechniecie tu razem ze mną.
 **Dante:** Heathcliff!
-**Heathcliff:** SHUT IT, CLOCKHEAD! This ain't the time to bring up shite like the company rules. Stay out of my way.
-**Dante:** Ah...
-**Sinclair:** I... I don't have anything to say. If someone that important to me died... I'd be blinded and deafened to all reason, too...
-**Rodion:** Hey, Heath... I understand how angry and frustrated you must be. But you can't—
-**Heathcliff:** Shut your trap! All of you, don't you dare touch me unless you want your faces caved in too...
-**Nelly:** ... It's nap time, Heathcliff.
-**Heathcliff:** Gah!
-**Ishmael:** Woah...
-**Rodion:** D-did she just knock him out cold with her bare hands?
-**Rodion:** And it wasn't even a punch! It was just a light tap...!
-**Meursault:** His breathing is stable. It appears that she gave the nerve on the back of his head a precise, focused strike, which led to his loss of consciousness.
-**Hong Lu:** What a flawless execution of that move... I can certainly say that I've seen something like that before. Reminds me of my family's—
-**Don Quixote:** S-Sir Heathcliff hath been defeated with a single fell strike...
-**Nelly:** Every self-respecting Butler has to be equipped with one such move. What other choice have we got when the child fusses and fusses for twenty hours instead of going to sleep?
-**Don Quixote:** F-forsooth, I can say with quite the confidence that I can immediately slumber to the dreamlands upon tucking myself in bed! F-for truth!
-**Öufi Assoc. Director:** Though it was not by his own volition, we have confirmed that he is no longer in possession of a weapon, and has been... subdued.
-**Öufi Assoc. Director:** We will allow for a ten-minute recess to let things calm down for a moment, then we will proceed as planned.
-**Sinclair:** Um, excuse me, Lady Nelly...?
-**Nelly:** Lady Nelly?! No need for such honorifics! Please, just call me Nelly~
-**Sinclair:** The contractors that Mister... Linton Edgar brought... they once worked at this manor, right?
-**Nelly:** Yes, indeed. Some Butlers from the Earnshaws, like myself, followed Miss Catherine to Master Linton's. Of course, most of Master Linton's Butlers are from his own Edgar Family.
-**Sinclair:** So... if he gives the order to... attack us, Lady Nelly would...
-**Nelly:** Oh, pish posh! Ridiculous!
-**Nelly:** I was a Butler in direct service of Miss Catherine.
-**Nelly:** Young Master Linton could plead and beg all he wants, but I won't always be taking his side.
-**Gregor:** So, uh...
-**Gregor:** What exactly are the Butlers?
-**Don Quixote:** Butlers? Forsooth, I am quite well-acquainted with this matter! They are—
-**Ryōshū:** House dogs on tight leash, groveling before their masters.
-**Hong Lu:** The most trustworthy and loyal people I've ever known, I'd say.
-**Don Quixote:** —Fixers bound to families!
-**Gregor:** ... Nice. Gotcha. Some great help you fellas are.
-**Dante:** Well, I'm glad that I'm not the only one out of the loop for once.
-**Nelly:** At least some of you know who we Butlers are. It is a rather rare occupation, so not many people even know that we exist.
-**Rodion:** Mm~ doesn't sound like most normal folk would have a reason to know anything about 'em.
-**Rodion:** ... Unless they're in a position where they have no choice but to work at the rich folks' homes.
-**Gregor:** Well, one of us is quite... a passionate fan of Fixers.
-**Nelly:** Quite. Oh, I'm very pleased to know that our dear Heathcliff made some very intelligent friends!
-**Don Quixote:** Lady Nelly...!
-**Don Quixote:** I promise thee that, once I make my return to the bus, I shall have my hands on the Butler figurine I had given up on acquiring! It shall stand tall and proud on the front-most row of my display shelf...!
-Don Quixote's eyes were practically exploding with joy at having her Fixer obsession positively acknowledged and accepted for once.
-**Don Quixote:** Allow me to explain! Butlers are Fixers, indeed; yet they are raaather distinct from most Fixers thou hast encountered thus far.
-**Don Quixote:** A 'Fixer' oft refers to those who accept contracts as a part of an Association or an Office! Alas, there exists a distinction when it comes to Butlers!
-**Don Quixote:** Butlers join families or manors to serve them, and only them, on long-term contracts! Forsooth, like any other Fixers, Butlers may be hired by a single person to serve them and only them as well!
-**Nelly:** Do note that our service is not limited to combat; we also conduct household management and care as well.
-**Nelly:** It must also be mentioned that proficiency in many fields is a necessity to be a respected Butler~ This is no easy occupation, mind you!
-**Don Quixote:** Yet from what I have learned... to hire a Butler is to pay an inordinate amount of salary...
-**Nelly:** Indeed. While Butlers are always oh-so busy, we are promised expensive compensation at every contract extension, with stable bonuses such as pensions.
-**Nelly:** Many famous Association Fixers also retire to serve as Butlers as well.
-**Nelly:** I was once a Butler in service of Miss Catherine's family, and was transferred to Master Linton Edgar's family to join their ranks when she married him.
-**Nelly:** Still, after a rather peaceful, mutual 'debate' we came to the conclusion that I would be assuming the position of the Chief Butler... leader of the Butlers in that household.
-**Gregor:** Gotcha... totally peaceful. Mhm... I'm sure it really was one peaceful transfer of power.
-**Don Quixote:** Ooh... 'tis quite fascinating to imagine that even Sir Heathcliff once had been a tiny bairn... How was he as a youth?
-**Nelly:** Mm, he was... quite the special child. I do not believe that I would have become a Chief Butler had it not been for him.
-**Nelly:** Oh, what a lovely boy he was~
-**Don Quixote:** Umm... lovely... quite...
+**Heathcliff:** Zamknij się! Zegarowy Łbie. Co mnie teraz obchodzi firma i jej zasady? Nawet nie próbuj mnie powstrzymywać.
+**Dante:** Ach…
+**Sinclair:** Ja… nie potrafię nic powiedzieć. Kiedy się nagle dowiadujesz, że umarł ktoś drogi… człowiek nic nie widzi i nic nie słyszy…
+**Rodion:** Słuchaj, Heath. Wiem, że strasznie cię to wkurza i dusi. Ale jak tak dalej pójdzie, to my…
+**Heathcliff:** Zamknij się! Wszyscy stulcie pyski i łapy przy sobie. Chyba że też chcecie oberwać…
+**Nelly:** …Heathcliff, pora na małą drzemkę.
+**Heathcliff:** Agh!
+**Ishmael:** Ojoj…
+**Rodion:** C-czy ona właśnie gołymi rękami położyła Heathcliffa?
+**Rodion:** I to jednym kuksańcem?
+**Meursault:** Oddech w normie. Wygląda na to, że precyzyjnym uderzeniem w punkt na potylicy pozbawiła go na chwilę przytomności.
+**Hong Lu:** Ani jednego zbędnego ruchu… Wyćwiczony, rzekłbym. Zupełnie jak w naszym rodzie…
+**Don Quixote:** M-mości Heathcliff padł za jednym zamachem… bęc!
+**Nelly:** Prawdziwy Butler musi opanować przynajmniej taką technikę. Jak dziecko przez dwadzieścia godzin upiera się, że nie pójdzie spać, ktoś przecież musi je uśpić, prawda?
+**Don Quixote:** Ja… ja zasypiam, ledwie się położę! N-naprawdę!
+**Dyrektor Stowarzyszenia Öufi:** Choć nie z własnej woli, broń została odłożona i stwierdzamy, że nastąpiło… uspokojenie.
+**Dyrektor Stowarzyszenia Öufi:** Ogłaszamy dziesięciominutową przerwę na uspokojenie, po czym będziemy kontynuować.
+**Sinclair:** Eee… pani Nelly…?
+**Nelly:** Pani Nelly! Proszę mówić po prostu Nelly~
+**Sinclair:** Ci ludzie ze służby, których przyprowadził ten… pan Linton… kiedyś pracowali w tej rezydencji, tak?
+**Nelly:** Zgadza się, zgadza. Jest wśród nich kilku Butlerów Earnshawów, którzy razem ze mną poszli za panienką Catherine. Choć oczywiście Butlerzy, którymi rozporządza pan Linton, to w większości dawni Butlerzy Rodu Edgarów.
+**Sinclair:** To znaczy, że gdyby pan Linton wydał rozkaz… pani Nelly… też by nas…
+**Nelly:** Co też pan wygaduje…!
+**Nelly:** Byłam osobistym Butlerem panienki Catherine.
+**Nelly:** Choćby panicz Linton uczepił się mojego fartucha i błagał na wszystkie świętości, nie mogę stać wyłącznie po jego stronie.
+**Gregor:** Ee, słuchajcie…
+**Gregor:** Kim właściwie są ci… Butlerzy?
+**Don Quixote:** Butlerzy?! Otóż rzec by można, iż oni…
+**Ryōshū:** Psy w budzie, które pan trzyma na smyczy.
+**Hong Lu:** Ludzie bardziej godni zaufania i wierni niż ktokolwiek?
+**Don Quixote:** …to Fikserzy rodów!
+**Gregor:** …Ha. Teraz wszystko jasne. Dzięki wam za piękne podsumowanie, serio.
+**Dante:** Dobrze, że tym razem nie tylko ja nic nie wiem.
+**Nelly:** Ale proszę, są tu tacy, którzy od razu wiedzą, kim są Butlerzy. To dość mało znane pojęcie i wielu ludzi w ogóle nie słyszało o Butlerach.
+**Rodion:** Hm~ Skoro trzymają ich tylko w bogatych domach, to zwykły człowiek raczej o nich nie wie.
+**Rodion:** …Chyba że jest w takim położeniu, że musi się najmować do bogatych domów.
+**Gregor:** No, jest wśród nas ktoś, kto… bardzo… lubi Fikserów.
+**Nelly:** Ach tak. Nasz Heathcliff ma takich bystrych przyjaciół!
+**Don Quixote:** Waćpanno Nelly…!
+**Don Quixote:** Gdy wrócę do autobusu, zdobędę wreszcie figurkę Butlera, z której zakupu już zrezygnowałam, i postawię ją na samym przedzie półki…!
+Oczy Don Quixote, która zapewne od dawna czuła, że nikt nie docenia jej wiedzy o Fikserach, dosłownie falowały ze wzruszenia.
+**Don Quixote:** Otóż Butlerzy to Fikserzy nieco inni od zwykłych.
+**Don Quixote:** Zwykle! Fikser należy do Stowarzyszenia lub biura i za każdym razem przyjmuje inne zlecenie, lecz z nimi jest inaczej!
+**Don Quixote:** Należą bowiem do rodu lub rezydencji i służą jako Fikserzy stale, przez długie lata! Rzecz jasna, jak inni Fikserzy, bywają też najmowani na służbę u jednej osoby!
+**Nelly:** I zajmują się wieloma rzeczami naraz: prowadzeniem domu, walką, a nawet opieką.
+**Nelly:** To bardzo, bardzo trudny i rzadki zawód Fiksera, potrzeba w nim wszelakich talentów~
+**Don Quixote:** Wszelako słyszałam, że zatrudnienie Butlera jest niezwykle… niebotycznie… kosztowne.
+**Nelly:** Zgadza się. Pracy jest mnóstwo, ale przy każdym przedłużeniu kontraktu dostaje się niebotyczne wynagrodzenie, a do tego stałe świadczenia, na przykład emeryturę.
+**Nelly:** Zdarza się nawet, że renomowani Fikserzy odchodzą ze Stowarzyszenia i zostają Butlerami.
+**Nelly:** Służyłam jako Butler w rodzie panienki Catherine, a kiedy wyszła za panicza Lintona, połączyliśmy się z Butlerami Rodu Edgarów, ale…
+**Nelly:** …w drodze bardzo “pokojowych” negocjacji to ja zostałam Chief Butler, czyli kimś w rodzaju dowódcy Butlerów.
+**Gregor:** Rozumiem… Już po samym opisie widać, jak bardzo to było pokojowe…
+**Don Quixote:** Ooo… Pomyśleć, że i mości Heathcliff był kiedyś malutki, w głowie się nie mieści… Jakim był dzieckiem?
+**Nelly:** Hm… Można powiedzieć, że to w dużej mierze dzięki temu złotemu dziecku zostałam Chief Butler.
+**Nelly:** Taki był kochany~
+**Don Quixote:** Yyyhm… Kochany… Ach tak…
 
-### Etap 6-12 · Zjawa
+### Etap 6-12 · Duch
 
 *— Przed walką —*
 
-#### Wuthering Heights Hall
+#### Wuthering Heights - hol
 
-**Heathcliff:** Ugh...
-**Dante:** Are you okay, Heathcliff?
-**Heathcliff:** ... It's that classic Nelly technique, eh... Her secret technique to send us hurtlin' into the dreamlands. ... Been a while.
-**Nelly:** I am terribly sorry, Heathcliff. I was hoping to avoid having to use the 'sleepy smack' on you, and not after a reunion like this...
-**Heathcliff:** …….
-**Heathcliff:** Is it true, Nelly...?
-**Heathcliff:** Is Catherine really... gone?
-**Nelly:** Yes.
-**Nelly:** And Miss Catherine...
-**Nelly:** ... wrote your name into her will.
-**Heathcliff:** …….
-**Ishmael:** ... Her will, huh? We should at least give it a listen to hear why she mentioned Heathcliff.
-Heathcliff sat down wordlessly.
-**Hong Lu:** So... was this manor Miss Catherine's?
-**Nelly:** Well, it used to be Young Master Hindley's, once. Then...
-**Hindley:** ... Catherine, that shrew. She stabbed me in the back.
-**Hindley:** Why don't you elaborate on that injustice, Linton? Share the tale of how Catherine and Linton Edgar stabbed me in the back! How the pair of you destroyed me!
-**Linton:** There was no injustice. It was done in a perfectly legal manner; bring the case to T Corp. courts if you wish. It will change absolutely nothing.
-An Öufi Association Fixer carrying a piece of paper stepped in between Hindley and Linton as two men continued to growl at each other.
-**Öufi Assoc. Director** (*Öufi Association*): The allotted recess has expired. We will now proceed to the inheritance bequeathment will-reading.
-**Öufi Assoc. Director:** This is the will of the deceased. It has been verified via multiple tests and screenings that no counterfeiting or tampering of a similar nature has occurred.
-**Rodion:** If they're verifying if it's a counterfeit or not, who verifies if they're not just straight-up lying about it?
-**Ryōshū:** Good question.
-**Hong Lu:** Maybe it's just a standard industry practice?
-**Öufi Assoc. Director:** Miss Catherine has requested that this letter be read in audience of the three attendees...
-**Öufi Assoc. Director:** ... before the bequeathment of personal property commences.
-**Öufi Assoc. Director:** I will now read the full contents of her will.
-At last.
-You are all gathered here.
-My only wish is that my words will be met with respect, without hostility among you.
-I hope that none of you become incensed during this occasion. It's my one and only funeral, after all.
-I am at peace; there is no pain, no suffering where I am.
-So do not consider my death a tragic one.
-Because by the time you are hearing this, I must have reached my own heaven.
-This is not to say that you mustn't let sorrow into your hearts.
-Weep, if you will.
-So that I may feel your grief and know that you have all truly loved me.
-Wuthering Heights. An old and desolate manor.
-I have always been afraid of this place. Fear and nightmares would consume me every night.
-... But now that I stand before the end of my life, I have come to accept this manor for what it is.
-This manor, which I will leave...
-... to my husband, Linton Edgar.
-Keep this manor, and remember me by its presence.
-**Linton:** …….
-**Hindley:** What the fu— Dammit...!
-And my brother, Hindley. My one and only brother.
-**Hindley:** Right...! I knew I'd be in there somewhere...!
-Hindley's legs began to shake nervously. So did his voice.
-I heard that you are mired in quite the heavy debt.
-And that you have been spending most of your days drinking and gambling.
-So I...
-**Hindley:** Come on, Catherine. Give me something, anything...
-... signed you up for the 'Abyss Trauma Correctional Facility' at M Corp.
-If you don't visit the facility within 1 week after attending this will-reading...
-... they will come to take you in.
-**Hindley:** Wha... what?
-I truly hope that your heart will be healed, dear brother.
-**Hindley:** NO! That's absolute nonsense...! How the hell am I even supposed to get to M Corp. in a week?!
-Of course, I have already prepared a WARP train ticket to M Corp. for you, so please don't worry about the travel fees.
-**Hindley:** No, this is a load of shite!!!
-**Öufi Assoc. Director:** Should another instance of disturbance to the execution of this will occur...
-**Öufi Assoc. Director:** ... we will take forceful action without warning.
-**Hindley:** H-how dare you, you plebs...
-And you, Heathcliff.
-**Heathcliff:** …….
-Welcome home.
-**Heathcliff:** Cathy, I'm...
-**Linton:** …….
-Once the seventh strike of lightning falls upon this manor...
-... my Golden Bough shall be yours.
-**Ishmael:** ... Huh?
-The mere mention of the Golden Bough...
-... suddenly intensified the sensation I felt earlier. I definitely sensed that the Golden Bough was located somewhere within this manor.
-**Dante:** …….
-But I already figured that the Golden Bough was somewhere in here. I've known that ever since we stepped foot into this manor.
-Yet, I couldn't quite pinpoint its exact location, because...
-I will leave my Golden Bough to you, Heathcliff.
-**Ishmael:** The Golden Bough... was her personal property? Not even her estate's or her family's? Just her?
-**Sinclair:** Seventh strike of lightning? What do you think that means?
-**Dante:** It's not 'a' Golden Bough...
-**Hindley:** What the bloody hell is that supposed to mean? What...!
-There's more than one here.
-**Faust:** Dante. Are you all right?
-**Dante:** There is... a second Golden Bough in this manor.
-**Heathcliff:** No... this isn't at all what I... I...
-**Heathcliff:** Come back, Cathy. Please...
-**Heathcliff:** Hear my voice just this once, Cathy!!!
-**Catherine:** I'm serious! Oh Nelly, this room is haunted! I saw a ghost!
-**Nelly:** Again with this, Miss Cathy? What did I say? I told you I would thrash that evil ghost and hang them to dry on the rack.
-**Hindley:** Ghosts aren't real. She's such a big liar.
-**Catherine:** I'm not lying!
-**Mr. Earnshaw** (*Wuthering Heights*): I'm sorry, children. Have you been waiting long?
-**Hindley:** Dad, where's my violin?
-**Catherine:** What about my X Corp. all-purpose wrench?!
-**Mr. Earnshaw:** Again, I'm sorry. I did not have the room for the violin or the wrench.
-**Hindley:** What room...? Ugh, what's that?
-**Catherine:** What's that dirty rag? Eww...
-**Mr. Earnshaw:** I found this child dying alone in the streets. He was without parents or a home... the boy would surely have died in a weather like this.
-**Catherine:** So what? I don't want that gross, dirty kid living here.
-**Hindley:** Yeah! I want my violin! Throw that thing out...
-**Heathcliff** (*???*): ... What are you gawkin' at?
-**Catherine:** …….
-**Hindley:** Violin! I want! My violin!
-**Catherine:** ... Papa, why was he all alone? In the streets?
-**Mr. Earnshaw:** Because there wasn't anyone to take care of him. Poor child...
-**Mr. Earnshaw:** There are other children like him in the Backstreets. No parents or relatives to look after them, no homes to shelter them...
-**Catherine:** Then... what does he have now?
-**Mr. Earnshaw:** Well, Cathy, now he's got us to look after him. And this place as his home.
-**Hindley:** NO! I don't want that ugly thing.
-**Catherine:** So you're saying that you don't wanna have him... right?
-**Catherine:** Wind's howling. I can hear something wailing; its cry is echoing through the manor halls.
-**Nelly:** I hear it too, miss. Close the windows; there is a nip in the air outside.
-**Nelly:** Do you remember still? As a child, you were terribly afraid of these howling winds...
-**Nelly:** That you're seeing ghosts...
-**Catherine:** Nelly. I see them still.
-**Nelly:** Miss. You've grown far too weak ever since Heathcliff departed the manor. That is why you are seeing things.
-**Catherine:** That is all right, Nelly.
-**Catherine:** I no longer fear the ghosts.
-**Catherine:** Because all fear stems from the ignorance of its origin.
-**Catherine:** ... Where do you suppose he is? Heathcliff.
-**Nelly:** Miss...
-**Catherine:** He doesn't have anything left. I am everything he has...
+**Heathcliff:** Yhh…
+**Dante:** Heathcliff, ocknąłeś się?
+**Heathcliff:** …Ten tajny sposób Nelly na wysyłanie do krainy snów, o którym kiedyś opowiadała… Dawno go nie czułem…
+**Nelly:** Naprawdę przepraszam, Heathcliff. Po tylu latach rozłąki wolałam nie częstować cię akurat sennym kuksańcem…
+**Heathcliff:** …
+**Heathcliff:** To… prawda, Nelly?
+**Heathcliff:** Catherine naprawdę… nie żyje?
+**Nelly:** Tak…
+**Nelly:** A w testamencie panienki Catherine…
+**Nelly:** …było twoje imię, Heathcliff.
+**Heathcliff:** …
+**Ishmael:** …Testament. Może powinniśmy go wysłuchać? Choćby po to, żeby wiedzieć, co w nim jest.
+Heathcliff bez słowa usiadł na krześle.
+**Hong Lu:** A… czy ta rezydencja należała do pani Catherine?
+**Nelly:** Początkowo… należała do panicza Hindleya. Ale…
+**Hindley:** Catherine, ta żmija, wbiła mi nóż w plecy.
+**Hindley:** Linton, może sam opowiesz ze szczegółami? Jak wy dwoje, mąż i żona, zmówiliście się i wepchnęliście mnie w to bagno?
+**Linton:** Wszystko odbyło się uczciwie. Pod względem prawnym bez zarzutu. Możesz choćby zaraz pobiec do sądu T Corp., niczego to nie zmieni.
+Kiedy Hindley i Linton warczeli na siebie, mierząc się wzrokiem, Fikser Stowarzyszenia Öufi stanął między nimi, szeleszcząc papierem.
+**Dyrektor Stowarzyszenia Öufi** (*Stowarzyszenie Öufi*): Przerwa na uspokojenie dobiegła końca, kontynuujemy zatem wykonanie testamentu w sprawie dziedziczenia majątku.
+**Dyrektor Stowarzyszenia Öufi:** Oto testament zmarłej pani Catherine. Jego autentyczność potwierdzono w toku wielokrotnych procedur.
+**Rodion:** Skoro oni sprawdzają, czy coś nie jest podrobione, to kto sprawdza ich?
+**Ryōshū:** Popieram.
+**Hong Lu:** Może to taka praktyka w branży?
+**Dyrektor Stowarzyszenia Öufi:** Ponadto pani Catherine poleciła, by przed ogłoszeniem podziału majątku ten list…
+**Dyrektor Stowarzyszenia Öufi:** …odczytać przy wszystkich.
+**Dyrektor Stowarzyszenia Öufi:** Przystępujemy do odczytania testamentu.
+Nareszcie.
+Wszyscy zebraliście się w jednym miejscu.
+Proszę, choć ten jeden raz uszanujcie moje słowa i nie kłóćcie się.
+Wolałabym, żeby nikt się nie złościł. To przecież mój jedyny pogrzeb.
+A ja teraz ani trochę nie cierpię i nic mnie nie boli.
+Dlatego nie żałujcie, że umarłam.
+Bo pewnie dotarłam już do mojego własnego nieba.
+Ale to nie znaczy, że macie się nie smucić.
+Płaczcie, ile tylko chcecie.
+Tylko wtedy poczuję, że naprawdę mnie kochacie.
+Wuthering Heights. Stara, opuszczona rezydencja.
+Bardzo się jej bałam. Co noc miewałam koszmary i drżałam ze strachu, ale…
+dopiero teraz… u kresu życia postanowiłam przyjąć ją taką, jaka jest.
+Tę rezydencję…
+…zostawiam mojemu mężowi, Lintonowi Edgarowi.
+Zatrzymaj ją, Lintonie, i pamiętaj o mnie.
+**Linton:** …
+**Hindley:** Niech to szl… kh, psiakrew…
+A ty, Hindley, mój jedyny bracie.
+**Hindley:** No…! Wiedziałem, że o mnie też wspomni…
+Nogi i głos Hindleya drżały.
+Słyszałam, że masz mnóstwo długów.
+I że dzień w dzień pijesz i grasz.
+Dlatego…
+**Hindley:** Błagam… daj mi cokolwiek, Catherine…
+…zapisałam cię do Gabinetu Korekcji Traumy Abyss w M Corp.
+Jeśli w ciągu tygodnia od usłyszenia tych słów nie zgłosisz się tam i nie złożysz dokumentów…
+…sami po ciebie przyjdą.
+**Hindley:** Co… co?
+Z całego serca życzę ci, bracie, żeby twoja dusza wróciła do zdrowia.
+**Hindley:** To jakiś absurd! Ty przeklęta… Jak ja mam w tej sytuacji w tydzień dostać się do M Corp…
+Oczywiście przygotowałam dla ciebie bilet na pociąg Warp do M Corp., więc się nie martw.
+**Hindley:** Dość tego pieprzenia!!!
+**Dyrektor Stowarzyszenia Öufi:** Jeżeli ponownie dojdzie do zakłócenia i wykonanie testamentu zostanie przerwane…
+**Dyrektor Stowarzyszenia Öufi:** …tym razem użyjemy siły bez ostrzeżenia.
+**Hindley:** Kh… wy… jak śmiecie…
+A ty, Heathcliffie.
+**Heathcliff:** …
+Witaj w domu.
+**Heathcliff:** Cathy, ja…
+**Linton:** …
+Kiedy w tę rezydencję… uderzy siódmy piorun,
+Złota Gałąź będzie twoja.
+**Ishmael:** Hę?
+Ledwie usłyszałem słowa “Złota Gałąź”…
+…Złota Gałąź w tej rezydencji dała o sobie znać wyraźniej niż wtedy, na zewnątrz.
+**Dante:** …
+Że Złota Gałąź jest gdzieś w tej rezydencji, czułem od chwili, gdy przekroczyliśmy bramę. Ale…
+…trudno mi było określić, gdzie dokładnie, bo…
+Złotą Gałąź, która należy do mnie, oddaję tobie, Heathcliffie.
+**Ishmael:** Złota Gałąź… należała do osoby prywatnej? Nie do rezydencji ani do rodu?
+**Sinclair:** Pioruny? Siedem? Co to może znaczyć?
+**Dante:** Nie jedna…
+**Hindley:** Co to ma znaczyć? Co, do diabła…!
+Nie jedna.
+**Faust:** Dante, dobrze się pan czuje?
+**Dante:** Złota Gałąź… jest jeszcze jedna. W tej rezydencji.
+**Heathcliff:** Nie… nie o to mi… kh…
+**Heathcliff:** Wróć, Cathy. Błagam…
+**Heathcliff:** Posłuchaj mnie choć ten jeden raz. Cathy!!!
+**Catherine:** Naprawdę, Nelly! Naprawdę widziałam ducha!
+**Nelly:** Znowu to samo. Przecież mówiłam panience, że jak się jakiś duch pokaże, to go spiorę i rozwieszę na suszarce, panienko Cathy.
+**Hindley:** Nie ma żadnych duchów. Ona ciągle tylko kłamie.
+**Catherine:** Wcale nie kłamię!
+**Pan Earnshaw** (*Wuthering Heights*): Przepraszam, dzieci. Długo czekaliście?
+**Hindley:** Tato, a moje skrzypce?
+**Catherine:** I mój uniwersalny klucz X Corp.!
+**Pan Earnshaw:** Nie kupiłem ani skrzypiec, ani klucza. Nie miałem wolnych rąk.
+**Hindley:** Wolnych rąk…? Fuj, co to jest?
+**Catherine:** Co to za brudny worek trzymasz? Fuj.
+**Pan Earnshaw:** Umierał na ulicy w taką pogodę. Chyba nie ma ani rodziców, ani domu.
+**Catherine:** No i co? Nie chcę, żeby takie obdartusy mieszkały w naszym domu.
+**Hindley:** No właśnie. Miałeś kupić skrzypce. A to wyrzuć…
+**Heathcliff** (*???*): …Czego się gapisz?
+**Catherine:** …
+**Hindley:** Daj mi skrzypce! Chcę skrzypce!
+**Catherine:** Tato, a czemu on był na ulicy?
+**Pan Earnshaw:** Bo ten biedak nie ma nikogo.
+**Pan Earnshaw:** W Zaułkach trafiają się takie dzieci. Bez rodziców, bez krewnych, bez domu.
+**Catherine:** To co on teraz ma?
+**Pan Earnshaw:** Od dziś ma nas, Cathy. I ten dom.
+**Hindley:** Nie chcę! Ja tego nie wezmę.
+**Catherine:** Czyli ty go wyrzucasz, braciszku. Tak?
+**Catherine:** Chyba wieje wiatr. Znowu słychać płacz w rezydencji.
+**Nelly:** Rzeczywiście. Niech panienka zamknie okno, bo zmarznie.
+**Nelly:** Pamięta panienka? Jak panienka była mała, zawsze marudziła, że się boi, ledwie usłyszała ten wiatr…
+**Nelly:** …albo że widzi duchy…
+**Catherine:** Nelly. Ja je wciąż widzę.
+**Nelly:** Panienko. Odkąd Heathcliff odszedł z rezydencji, panienka strasznie osłabła. Dlatego nawet jako dorosła widzi panienka przywidzenia.
+**Catherine:** Nie martw się, Nelly.
+**Catherine:** Już się nie boję duchów.
+**Catherine:** Bo każdy strach bierze się z niewiedzy.
+**Catherine:** …Gdzie też może być teraz Heathcliff?
+**Nelly:** Panienko…
+**Catherine:** Przecież teraz zostałam mu już tylko ja…
 
 ### Etap 6-13 · Zagadki
 
 *— Przed walką —*
 
-#### Wuthering Heights Corridors
+#### Wuthering Heights - korytarz
 
-**Rodion:** What just happened? Everything went dark for a sec...
-**Sinclair:** I think the lightning caused a brief power outage... the power's back now, though.
-**Ishmael:** What we just saw were...
-**Ishmael:** ... Catherine's memories, right?
-**Heathcliff:** ... I think so.
-**Faust:** As it has been in the past, such occurrences can be attributed to the influence of the Golden Bough.
-**Ishmael:** Hold on. This is...
-**Ishmael:** ... This is the corridor we walked through earlier, isn't it? This isn't where we were before the power outage.
-**Nelly:** Oh my word... what just happened...?
-**Rodion:** But... we didn't, like, take a step or anything, did we?
-**Yi Sang:** Mm. I do not believe that any of our fellows have moved.
-**Hong Lu:** If we were all standing still, then I suppose this means that it's the house that moved!
-**Gregor:** What the... Know anything about this, Nelly?
-**Nelly:** I-I haven't the slightest idea.
-**Nelly:** I have been away from this manor for many years myself. I seldom had any reason to return ever since Miss Catherine married Master Linton and left this place to live with him.
-**Outis:** Catherine, the deceased... didn't someone mention that she purchased this manor, Wuthering Heights?
-**Nelly:** Yes, indeed. But she did not immediately move here after the purchase.
-**Nelly:** Oh! Now that you mention it... I see that some changes have been made to this manor since I was gone.
-Nelly was probably referring to the numerous exposed cables, holes, and cracks that seemed to have been painted over.
-**Nelly:** Had I been the Chief Butler of this manor... I would not have let such slovenliness slide.
-**Nelly:** But...
-**Hong Lu:** Maybe she was trying to make modifications to the manor?
-**Rodion:** Is it normal for rich folks to just buy a whole manor and modify it to their liking?
-**Hong Lu:** Mm... I'd say it's kinda like changing your hairstyle once in a while!
-**Hong Lu:** Maintaining the exact same style of hair for too long gets pretty boring, you know~
-**Rodion:** Uh-huh. So that's how, uh, casual a full-on house remodeling is like for rich folks. I see.
-**Nelly:** Heathcliff...
-**Heathcliff:** …….
-**Nelly:** I hardly know what to tell you. I do not know what words could possibly comfort you now.
-**Nelly:** But what you said about Miss Catherine's death... and how you didn't believe that she was truly dead...
-**Heathcliff:** ... What.
-**Nelly:** ... I gave that idea some thought.
-**Nelly:** And I agree. To an extent.
-**Heathcliff:** ... What?
-Heathcliff's pupils suddenly dilated.
-**Nelly:** Even I... haven't seen Miss Catherine's body.
-**Nelly:** I was so beside myself when Master Linton told me of Miss Catherine's passing... that I did not even care to verify it with my own eyes.
-**Heathcliff:** So what you're trying to say here is...
-**Heathcliff:** Uh... is it really what I think it is? You're saying that Cathy might... still be alive?
-**Nelly:** Nothing but a suspicion at this point. ... Besides, you know how Miss Catherine can be.
-**Nelly:** Stubborn as a mule, sometimes doing things so unexpected that they're almost frightening...
-**Nelly:** Honestly, I even wondered if this whole funeral business was but an awful, elaborate jest from the Miss.
-**Heathcliff:** …….
-**Nelly:** What's certain is, however, that the will was undeniably in her own handwriting.
-**Nelly:** And Master Linton, he... never once stopped making modifications to the manor...
-**Nelly:** ... even after Miss Catherine passed.
-**Heathcliff:** That bastard Linton made these modifications to the manor?
-**Nelly:** Yes. I haven't gotten a good look at this place, nor did I personally ask him of his motives, but...
-**Nelly:** ... it is quite evident that something is to transpire here, isn't it? ... Or that something had already happened.
-**Heathcliff:** Bollocks... I don't understand any of this.
-**Sinclair:** What do you think the 'lightning' in her will is talking about?
-**Ishmael:** Maybe she meant it literally. Seven lightning strikes.
-**Outis:** Are you suggesting that she knew we would arrive precisely under this weather, on the day of her funeral? Unless she moonlighted as a renowned prophet, I don't see that happening.
-**Gregor:** Who knows? I don't even understand what Miss Catherine was trying to do here with that will.
-**Rodion:** Right... We can't... ever know the will of the dead.
-**Nelly:** Oh...!
-**Nelly:** Perhaps there is something, a clue, to be found in Miss Catherine's room?
-**Nelly:** She did visit Wuthering Heights from time to time, even after her marriage to Master Linton.
-**Nelly:** Don't you remember, Heathcliff? Miss Catherine...
-**Heathcliff:** ... Yeah. She always liked riddles.
-**Nelly:** Not like you, who preferred a more... direct approach. Which involved smashing everything to pieces.
-**Heathcliff:** Got me in plenty of trouble for trying to brute force problems without even trying to think about the intent.
-A faint smile appeared on Heathcliff's face as he seemed to recall a fond memory...
-**Heathcliff:** ... I don't know if I've gotten any better at it since.
-But the heavy, somber expression soon returned.
+**Rodion:** Co się stało? Przez chwilę zrobiło się strasznie czarno…
+**Sinclair:** Chyba przez piorun na chwilę zabrakło prądu… Już wrócił.
+**Ishmael:** A ta scena, którą przed chwilą widzieliśmy, to znowu…
+**Ishmael:** …wspomnienia pani Catherine, prawda?
+**Heathcliff:** …Chyba tak.
+**Faust:** Można to przypisać wpływowi Złotej Gałęzi, jak poprzednio.
+**Ishmael:** I chwileczkę… to jest…
+**Ishmael:** …korytarz, którym tu przyszliśmy, prawda? A nie miejsce, w którym byliśmy przed chwilą.
+**Dante:** Nie widzę też Hindleya ani Lintona.
+**Nelly:** Jak to możliwe… Co tu się stało…?
+**Rodion:** Ale… przecież nie ruszyliśmy się ani o krok. No nie?
+**Yi Sang:** Hm. Nikt nie postąpił ani kroku.
+**Hong Lu:** Czyli to nie my się ruszyliśmy, tylko ten dom?
+**Gregor:** No… wiesz coś o tym, Nelly?
+**Nelly:** J-ja też zupełnie nie wiem, co się dzieje.
+**Nelly:** Bardzo dawno nie byłam w tej rezydencji. Odkąd panienka Catherine wyszła za pana Lintona i stąd wyjechała, prawie nie miałam tu po co przychodzić.
+**Outis:** Czy nie mówiono, że ta zmarła Catherine kupiła rezydencję Wuthering Heights?
+**Nelly:** Tak, ale tylko ją kupiła, nie przeprowadziła się tu od razu.
+**Nelly:** Ach! Teraz widzę… w całej rezydencji sporo się pozmieniało, odkąd stąd wyjechałam.
+Tak jak mówiła Nelly, tu i ówdzie w rezydencji widać było splątane przewody i ślady łatania.
+**Nelly:** Gdybym zobaczyła coś takiego, kiedy byłam tu Chief Butler, na pewno dostałabym szału i krzyczała, kto tak dba o dom.
+**Nelly:** Ale…
+**Hong Lu:** Może chciała przebudować rezydencję?
+**Rodion:** Bogacze często tak kupują rezydencje i przerabiają je pod siebie?
+**Hong Lu:** Hm… To chyba coś jak zmiana fryzury?
+**Hong Lu:** Jak się ciągle chodzi z tą samą, to w końcu się nudzi.
+**Rodion:** Aha~ Czyli dla bogatych to mniej więcej tyle co nowa fryzura.
+**Nelly:** Heathcliff…
+**Heathcliff:** …
+**Nelly:** Nie wiem nawet, jak cię pocieszyć, ale…
+**Nelly:** …to, co mówiłeś, że nie wierzysz w śmierć panienki Catherine…
+**Heathcliff:** …No.
+**Nelly:** Kiedy to usłyszałam, jeszcze raz wszystko przemyślałam…
+**Nelly:** …i po części się z tobą zgadzam.
+**Heathcliff:** …Co?
+Oczy Heathcliffa na moment się rozszerzyły.
+**Nelly:** Ja też… nie widziałam jeszcze ciała panienki Catherine.
+**Nelly:** Kiedy pan Linton powiedział mi, że panienka odeszła, byłam tak wstrząśnięta, że nawet nie przyszło mi do głowy, żeby to sprawdzić.
+**Heathcliff:** Czyli chcesz powiedzieć…
+**Heathcliff:** Eee, czyli. Tak? Że Cathy może wcale… n-nie umarła…
+**Nelly:** Tak tylko… sobie myślę. A charakter panienki Catherine przecież znasz.
+**Nelly:** W uporze nikt jej nie dorówna… a czasem potrafi zrobić coś tak nieprzewidywalnego, że aż ciarki przechodzą…
+**Nelly:** Szczerze mówiąc, pomyślałam nawet, że cały ten pogrzeb to może jakiś okropny żart panienki.
+**Heathcliff:** …
+**Nelly:** Ale jedno jest pewne: testament na pewno napisała ręka panienki.
+**Nelly:** A pan Linton… nawet po śmierci panienki Catherine…
+**Nelly:** …nie przestawał przebudowywać tej rezydencji.
+**Heathcliff:** Linton, ten gnój, to wszystko porobił?
+**Nelly:** Tak. Choć nie przyglądałam się temu z bliska… ani nie pytałam go, po co to robi.
+**Nelly:** Ale chyba jasne jest przynajmniej, że coś się tu dzieje… albo że coś się tu wydarzyło.
+**Heathcliff:** Cholera… Co tu się, do diabła, dzieje.
+**Sinclair:** Co mogą znaczyć te… pioruny z testamentu?
+**Ishmael:** Może dosłownie to, że piorun uderzy kilka razy?
+**Outis:** Skąd miałaby wiedzieć, kiedy i przy jakiej pogodzie przybędziemy? Jeśli nie była słynną wieszczką, nie mogła zapisać czegoś takiego jako warunku.
+**Gregor:** Kto to wie… Nawet nie rozumiem, czego ta cała Catherine właściwie chciała…
+**Rodion:** No właśnie… skąd… można znać zamiary zmarłych.
+**Nelly:** Ach…!
+**Nelly:** Może poszukamy pokoju panienki Catherine?
+**Nelly:** Panienka nawet po ślubie często odwiedzała Wuthering Heights. Mogła coś zostawić w swoim pokoju.
+**Nelly:** Pamiętasz przecież, Heathcliff? Panienka Catherine…
+**Heathcliff:** Tak, lubiła zadawać zagadki.
+**Nelly:** A ty nie lubiłeś główkować, więc najpierw próbowałeś wszystko rozwalić.
+**Heathcliff:** Potem nieźle mi się dostawało. Że niby wszystko chcę załatwić pięściami, a nawet nie pomyślę, o co chodzi.
+Heathcliff przez chwilę uśmiechał się, jakby wspominał dawne czasy, ale…
+**Heathcliff:** Tylko czy… teraz umiałbym je rozwiązać.
+…zaraz z powrotem przybrał smutną, ciężką minę.
+**Dante:** Na razie… trzeba znaleźć ten pokój.
 
 ### Etap 6-14 · Korytarz
 
 *— Przed walką —*
 
-#### Wuthering Heights Corridors
+#### Wuthering Heights - korytarz
 
-**Don Quixote:** I espy blood, everywhere on the floor...
-**Rodion:** I doubt anything nice went down here, that's for sure...
-**Gregor:** And I doubt there's anyone nice down here, either. Look.
-**Hindley:** Get back! Back off, you dogs! Have you even an inkling of who I am?!
-**Josephine:** Speak plainly, Hindley. What have ye done to this manor?
-**Hindley:** Hells, I do not know! I'm just as lost as you are!
-**Hindley:** Nelly, get these brutes off me!
-**Nelly:** What are you all doing here?
-**Josephine:** My, my. If it isn't Nelly, the vagabond child, and his gang o' uninvited guests.
-**Rodion:** ... Is... is she talking about us?
-**Nelly:** Josephine. Something is terribly wrong with the manor. Is there anything you know about this?
-**Josephine:** Wuthering Heights has always been like this. More importantly... how dare ye bring those louts to this place! Mistress would have had ye whipped, had she been here to witness this desecration!
-**Nelly:** We are in the dark as much as you are! Everyone was displaced when the lights flickered. Besides... what is this noise?
-**Josephine:** How are you still unaware? The Dead Rabbits louts and the Butlers are battling in all corners o' this manor! Ripping, tearing, biting... Oh, what I wouldn't give to have them kill each other until they all lay dead!
-**Nelly:** They're fighting...? But why?
-**Josephine:** After the lightning struck, after the lights flickered...
-**Josephine:** The Dead Rabbits suddenly charged us.
-**Josephine:** Hindley... that fool must be scheming to take over our manor.
-**Nelly:** What in the blazes...
-**Josephine:** Do you fail to heed the voice of Wuthering Heights... the voice of the Mistress?!
-**Hindley:** What the bloody hell do these out-of-control Dead Rabbits have got to do with me?! I haven't even given them any orders!
-**Nelly:** …….
-**Gregor:** Nelly, is there something you can do to deescalate this? We'd rather not get involved in something like this...
-**Rodion:** Josephine and those Butlers... Didn't they serve Hindley once?
-**Nelly:** Their service is to Wuthering Heights, and Wuthering Heights only.
-**Nelly:** Strictly speaking, Josephine and her Butlers are bound to a contract different from mine.
-**Nelly:** I am contracted with a specific person within the family, while they are contracted with the manor and the estate itself...
-**Rodion:** Wow, okay. I get wanting to work for a rich family to make yourself some dough, but... is such a complicated contract worth it for Butlers who are bound to the manor and its land?
-**Faust:** That depends on the terms of their contracts.
-**Faust:** Once they have completed their duties as Butlers, which may be over a set period of time or over specific conditions stipulated in the contract...
-**Faust:** ... they may be able to raise their Fixer grades or gain the rights to certain valuable assets tied to the land itself.
-**Nelly:** Therein lies the irony... Butlers bound to manors and estates often inherit their parents' careers and contracts. Sometimes, it continues for generations upon generations...
-**Nelly:** ... until the initial contract is eventually forgotten.
-**Rodion:** Ugh, really? What if they forget what the contract was even about?
-**Nelly:** Ha ha... Still, the contract isn't voided merely because people stop remembering it. Breaking it may invite the Taboo Hunters from an unexpected Nest or Fixers from the Öufi Association we had the pleasure of meeting earlier.
-**Nelly:** And that Josephine is obsessed with following the long-dead Mistress' orders and won't listen to anyone else.
-**Josephine:** Ye know me well, Nelly. Well enough to get out of my way while I remain courteous.
-**Josephine:** Do not get in my way of punishing this rat that dared to scheme, to take our Wuthering Heights from us.
-**Rodion:** S-sure thing~ We'll just go, 'kay? Let's just pretend we didn't see anything.
-**Heathcliff:** …….
-**Hindley:** I'm locking the door now, Heathcliff. You don't deserve to come indoors.
-**Hindley:** Do you really think that a thing like you deserve to sit next to our family? To dine alongside us?
-**Hindley:** Stay put in the barn. If I see you wandering in the living rooms without my permission, I'll...
-I hear Hindley's voice echoing from Heathcliff's memories.
-**Dante:** …….
-This revenge may not be so difficult after all.
-We just had to pretend we didn't see anything, leave Hindley behind, and have Josephine and her Butlers take care of him for us.
-Even if he does put up a fight, there is no telling how long he could hold out against all of them without backup.
-**Heathcliff:** Haah...
-I can feel Heathcliff turning slightly to look in my direction.
-I'm sure he's thinking the same thing as I am.
-**Heathcliff:** ... No, Clockface. I won't leave him to die.
-**Dante:** ... You won't?
-**Heathcliff:** I won't...
-**Heathcliff:** Because Cathy... wouldn't have wanted me to abandon that sod to die by their hands. Not like this.
+**Don Quixote:** Krwią zbroczona posadzka, gdzie okiem sięgnąć…
+**Rodion:** Na pewno nie działo się tu nic dobrego…
+**Gregor:** I raczej nie ma tu samych dobrych ludzi. Wystarczy popatrzeć…
+**Hindley:** Odsunąć się, odsunąć, wy psie syny! Wiecie w ogóle, komu zastępujecie drogę?
+**Josephine:** Niech Hindley lepiej wszystko wyśpiewa. Co Hindley zrobił z tą rezydencją?
+**Hindley:** Cholera, sam nie wiem, co się stało!
+**Hindley:** Nelly! Zabierz ode mnie te typy!
+**Nelly:** Co wy tu wyprawiacie?
+**Josephine:** Ach… a to ci, Nelly. I ten obwieś z rezydencji z nieproszonymi gośćmi, których przywlókł.
+**Rodion:** T-to o nas?
+**Nelly:** Josephine, z rezydencją dzieje się coś dziwnego. Wiesz coś o tym?
+**Josephine:** Wuthering Heights zawsze takie było. I jak śmiesz przyprowadzać tu tę hołotę. Gdyby jaśnie pani wiedziała, kazałaby cię wychłostać, ot co!
+**Nelly:** Nic nie wiemy! Zgasło światło, a jak się zapaliło, ludzie zniknęli nam sprzed oczu. I… co to za odgłosy dochodzą z okolicy?
+**Josephine:** Nie wiesz? W całej rezydencji Butlerzy biją się z tymi z Dead Rabbits. Gryzą się, szarpią, drapią. Żeby się tak jeszcze wyrżnęli nawzajem do nogi!
+**Nelly:** Biją się? Ale… czemu?
+**Josephine:** Uderzył piorun… na chwilę zrobiło się ciemno, potem światło wróciło…
+**Josephine:** …i ci z Dead Rabbits nagle się na nas rzucili.
+**Josephine:** Hindley… Ten tu na pewno ostrzy sobie zęby na naszą rezydencję.
+**Nelly:** Co ty…
+**Josephine:** To Wuthering Heights… to jaśnie pani tak mówi, nie słyszysz?!
+**Hindley:** A co ja mam wspólnego z tym, co wyprawiają ci z Dead Rabbits?! Nie wydałem im żadnego rozkazu!
+**Nelly:** …
+**Gregor:** Nelly, nie możesz ich jakoś powstrzymać? Bo zaraz i nam się oberwie…
+**Rodion:** Josephine i ci Butlerzy to przecież ci, co kiedyś służyli Hindleyowi?
+**Nelly:** Oni są Butlerami samego Wuthering Heights.
+**Nelly:** Ściśle mówiąc… wiąże ich zupełnie inny kontrakt niż mnie.
+**Nelly:** Ja zawarłam kontrakt z konkretną osobą z rodu, a oni są przypisani do samej rezydencji i ziemi, więc…
+**Rodion:** No dobra, rozumiem, że chcą zarabiać jako Fikserzy u bogaczy, ale co mają z tego, że są tak zawile przywiązani do domu czy ziemi?
+**Faust:** To zależy od warunków kontraktu.
+**Faust:** Kiedy Butler odsłuży określony czas albo spełni określone warunki…
+**Faust:** …może podnieść swój stopień Fiksera albo uzyskać prawo do przejęcia czegoś cennego, co wiąże się z tą ziemią.
+**Nelly:** Ironia polega na tym… że Butlerzy przypisani do rezydencji i ziemi, tacy jak oni, często dziedziczą ten fach z pokolenia na pokolenie. Trochę siłą rozpędu…
+**Nelly:** …aż w końcu nikt już nie pamięta, od jakiego kontraktu wszystko się zaczęło.
+**Rodion:** Ech, to po takim czasie pewnie wszyscy zapomnieli, co było w kontrakcie!
+**Nelly:** Ha, ha… Ale kontrakt nadal obowiązuje. Jak się go złamie, jakieś nieznane Gniazdo może przysłać łowców Tabu albo zjawi się Stowarzyszenie Öufi, które przed chwilą widzieliśmy.
+**Nelly:** A ta Josephine od dawna nie słucha nikogo poza świętej pamięci jaśnie panią.
+**Josephine:** Dobrze mnie znasz. To wynoś się stąd, póki jeszcze mówię z uśmiechem, Nelly.
+**Josephine:** Muszę dać nauczkę temu wielmożnemu szczurowi, co knuje nędzne intrygi, żeby nam odebrać Wuthering Heights.
+**Rodion:** J-jasne~ To my sobie przejdziemy, jakby nic się nie stało.
+**Heathcliff:** …
+**Hindley:** Zamykam drzwi, Heathcliff. Nie zasługujesz, żeby tu wejść.
+**Hindley:** Myślisz, że ktoś taki jak ty ma prawo siadać przy jednym stole z moją rodziną?
+**Hindley:** Siedź grzecznie w stodole. Jak cię przyłapię, że bez pozwolenia zszedłeś do salonu…
+Od Heathcliffa niczym echo dobiega dawny głos Hindleya.
+**Dante:** …
+Może zemsta przyjdzie łatwiej, niż się wydaje.
+Jeśli udamy, że nie widzimy tu Hindleya, i po prostu przejdziemy obok, Josephine i Butlerzy nie zostawią go w spokoju,
+a choćby Hindley trochę umiał się bić, kto wie, jak długo wytrzyma bez swoich ludzi.
+**Heathcliff:** Ha…
+Poczułem, że Heathcliff odwraca się lekko i na mnie patrzy.
+Pewnie… myśli o tym samym.
+**Heathcliff:** …Zegarowy Łbie. Nie zrobię tak, jak myślisz.
+**Dante:** …Nie zrobisz?
+**Heathcliff:** Nie…
+**Heathcliff:** Cathy… nie chciałaby, żebym zostawił tego gnoja na pastwę losu.
 
 ### Etap 6-16 · Korytarz 3
 
 *— Przed walką —*
 
-#### Wuthering Heights Corridors
+#### Wuthering Heights - korytarz
 
-**Josephine:** ... Understood, Mistress. I shall do as you command.
-**Josephine:** We will not waste any more time here. Let's go and clear out the Dead Rabbits rabble.
-**Josephine:** ... We'll put the rest of you in the bin should our paths cross again.
-**Hindley:** Tsk...
-Hindley didn't show even a hint of gratitude.
-**Hindley:** Well… I could’ve handled them all on my own. I didn't need your help to beat up some insane old hag and her pawns…
-**Dante:** ... Maybe we should’ve just left him behind.
-**Hindley:** And that ‘Boss’ of yours… you don't even remember his name properly, do you? So much for your loyalty.
-Rage slowly returns to Heathcliff's face and draws a deep crease between his brows.
-**Heathcliff:** … What dodgy nonsense are you blathering about?
-**Hindley:** He goes by 'Matt'. Not Matthew, or whatever you decided to call him.
-**Heathcliff:** What? What are you... have you finally gone mad? I've known the gaffer for years, and you think I'd get his name wrong?
-**Faust:** …….
-**Hindley:** Besides...
-**Hindley:** That insane old hag still has some of her wits about. Because I do intend to take this manor back. No matter what.
-**Hindley:** I almost had it! If only I hadn't gotten that confounded card in that round...!
-**Hindley:** No, the game must've been rigged. That’s the only way this makes sense. Nothing else explains how Catherine could have had the funds so ready to purchase Wuthering Heights the moment it was put up for sale at the auction.
-**Heathcliff:** You lost this manor in a gamble? And Catherine bought it back?
-**Hindley:** Yes! That girl was always as insane as Josephine.
-**Hindley:** But mark my words, Wuthering Heights shall be mine again.
-**Hindley:** Matt's made a deal with me.
-**Hindley:** He promised to help me retrieve this manor, as long as I let him and his Dead Rabbits into Wuthering Heights.
-**Nelly:** Master Hindley, wait. Where are you going?
-**Hindley:** You didn't seriously expect me to be cosy with you lot after that, did you?
-**Hindley:** I'll find Matt. And I'll do everything I can to make this place mine again.
-**Hindley:** ... And don't be so quick to assume that you've really changed, Heathcliff.
-**Hindley:** You haven't. You simply can't change.
-**Hindley:** You're nothing but a ragged sack of waste. Don't you forget that.
-**Gregor:** What an asshole...
-**Don Quixote:** Ahem, Sir Heathcliff... I am quite unsure as to how much of my words may reach thine ears, given thy fury, but...
-**Heathcliff:** Hah.
-Some Sinners attempted to cheer Heathcliff up, who would normally be seething with anger upon hearing abuse like that, but...
-... this was different. It wasn't anger.
-**Heathcliff:** Back then... whenever I heard that kind of contemptuous shite from that bastard...
-**Heathcliff:** ... it felt as though every word he spat out rang true. That I really was just a useless lowlife who deserved nothing but the rags.
-**Heathcliff:** I've spent days and nights coming up with all kinds of ways I'd exact my revenge on 'im. But now it's...
-**Heathcliff:** Hah, bloody hell. I can't even put this feeling to words.
-**Ishmael:** He's the one that couldn't change, not you. Look at him, clinging desperately to his past like it's the only thing he's got.
-**Ishmael:** He's just... he's just like an immature kid who never grew up past ten.
-**Outis:** Where is Catherine's room? We would do well to be on our guard in this manor. We must always be wary of our surroundings in this field of battle.
-**Nelly:** It should be there once we turn right here. Odd... I don't recall the corridor being this long.
-**Nelly:** Heavens! There...
-**Outis:** Dead Rabbits. At the end of the corridor.
-**Rodion:** Is it just me, or do they look a bit different from earlier? I'll take "it's just you" for an answer, by the way.
-**Nelly:** That reminds me... I have heard tales from the streets about those strange, wandering Dead Rabbits.
-**Nelly:** Word on the street is that we should steer clear of the Dead Rabbits with red eyes... Just... like... the ones they have...
-**Strange Dead Rabbits Henchman** (*The Dead Rabbits*): …….
-**Nelly:** Excuse me, are you looking for something... or someone?
-**Gregor:** Just for your information, that 'Linton' fella ain't here! Those 'Butlers' of Wuthering Heights ain't here either. They all went that way, past the hallway. Clearly, you've got no beef with us, right? Ha ha ha.
-**Strange Dead Rabbits Henchman:** …….
-**Ryōshū:** Looks like they've got plenty of beef with us.
-**Outis:** Can they even hear what we are saying? If you have demands, then state them. If there is room for negotiation—
-**Strange Dead Rabbits Henchman:** …….
-**Dante:** They all look a bit... no, they all look completely out of it, don't they?
-**Outis:** What a shame. I, Outis, would have loved to demonstrate my excellent negotiation skills to the Executive Manager.
+**Josephine:** …Tak, dobrze. Jaśnie pani. Uczynię, jak jaśnie pani każe.
+**Josephine:** Nie będziemy tu dłużej marnować czasu. Idziemy wymieść tę hołotę z Dead Rabbits.
+**Josephine:** …A jak się znów spotkamy, was też wymieciemy.
+**Hindley:** Tch…
+Za to od samego Hindleya nie dało się doczekać ani krztyny wdzięczności.
+**Hindley:** No… właściwie sam też bym sobie spokojnie poradził. Z tą pomyloną Josephine i jej popychadłami…
+**Dante:** …Trzeba było go zostawić.
+**Hindley:** A ten, za którym łazisz jak piesek i mówisz mu “szefie”… Nawet imienia porządnie nie pamiętasz, a zgrywasz serdecznego kumpla.
+Na twarzy Heathcliffa, która zdawała się na chwilę złagodnieć, pojawia się głęboka zmarszczka.
+**Heathcliff:** …Co ty za psie brednie gadasz?
+**Hindley:** Ten typ nazywa się Matt. Nie Matthew.
+**Heathcliff:** Co? Jak… Rozum ci odjęło? Myślisz, że pomyliłbym imię szefa, którego znam od lat?
+**Faust:** …
+**Hindley:** A poza tym…
+**Hindley:** Ta pomylona Josephine jednak szybko łapie, w czym rzecz! Wie, że zamierzam odebrać tę rezydencję, choćby nie wiem co.
+**Hindley:** Kh… Już prawie wszystko było wygrane… Gdyby tylko nie przyszła mi wtedy ta karta…
+**Hindley:** Nie, to na pewno była ustawiona gra. Jasne, że tak. Inaczej Catherine nie kupiłaby Wuthering Heights od razu, kiedy poszło na licytację.
+**Heathcliff:** Przegrałeś tę rezydencję w karty, a Catherine ją odkupiła?
+**Hindley:** Tak! Ona też, jak Josephine, nigdy nie była przy zdrowych zmysłach.
+**Hindley:** Ale wkrótce Wuthering Heights do mnie wróci.
+**Hindley:** Matt zawarł ze mną umowę.
+**Hindley:** Jeśli wprowadzę jego i Dead Rabbits do Wuthering Heights… pomoże mi odzyskać tę rezydencję.
+**Nelly:** Chwileczkę, dokąd pan idzie, panie Hindley?
+**Hindley:** Chyba nie myśleliście, że pójdę z wami pod rączkę?
+**Hindley:** Jak tylko znowu znajdę Matta, użyję wszelkich sposobów, jakie mam.
+**Hindley:** I… nie wbijaj się w dumę, Heathcliff. Nie łudź się, że jesteś teraz kimś innym.
+**Hindley:** Nie zmieniłeś się. I nigdy się nie zmienisz.
+**Hindley:** Jesteś wart tyle co wór łachmanów. Zapamiętaj to sobie dobrze.
+**Gregor:** Ale charakterek…
+**Don Quixote:** Ekhm, mości Heathcliffie… nie wiem, czy w gniewie pomogą ci takie słowa, ale…
+**Heathcliff:** Ha.
+Grzesznicy, zerkając ostrożnie na Heathcliffa, który zwykle w takiej chwili wpadłby w szał, chcieli dorzucić kilka słów otuchy, ale…
+…Heathcliff zdawał się czuć coś zupełnie innego.
+**Heathcliff:** Kiedyś… ilekroć widziałem tego gnoja, który co dzień tylko czekał, żeby mnie zdeptać…
+**Heathcliff:** …czułem się, jakbym naprawdę był tym, kim mnie nazywał. Bezużytecznym śmieciem z samego dna.
+**Heathcliff:** Codziennie tylko kombinowałem, jak mu się odpłacić. A teraz…
+**Heathcliff:** Ha, no nie. Co to za uczucie… Sam nie wiem…
+**Ishmael:** To on się nie zmienił. Kurczowo trzyma się przeszłości, aż żal patrzeć.
+**Ishmael:** Jest po prostu… jak dziesięcioletni dzieciak, który nigdy nie dorósł.
+**Outis:** Gdzie mniej więcej jest pokój tej Catherine? Trudno będzie swobodnie przemierzać rezydencję, w której toczą się walki.
+**Nelly:** Tutaj trzeba skręcić w prawo. Dziwne, czy ten korytarz zawsze był taki długi…
+**Nelly:** Ojej! Tam…
+**Outis:** Koniec korytarza. Dead Rabbits.
+**Rodion:** Wyglądają trochę inaczej niż przedtem. Ktoś mi powie, że mi się tylko wydaje?
+**Nelly:** Skoro o tym mowa… słyszałam plotki o takich Dead Rabbits, co się czasem tak włóczą po ulicach…
+**Nelly:** Że jak się zobaczy taki… czerwony błysk w oczach… to lepiej pod żadnym pozorem nie wchodzić im w drogę…
+**Dziwny członek Dead Rabbits** (*Dead Rabbits*): …
+**Nelly:** Wy… czego… albo kogo szukacie?
+**Gregor:** Tak dla jasności! Tego całego Lintona z nami nie ma. A Butlerzy z Wuthering Heights… też poszli tam, za korytarz. Więc chyba nie macie z nami żadnych porachunków? Ha, ha.
+**Dziwny członek Dead Rabbits:** …
+**Ryōshū:** Porachunki. Mają, jak widać.
+**Outis:** Czy oni w ogóle nas słyszą? Jeśli czegoś chcecie, odpowiedzcie wyraźnie. Jeśli jest pole do negocjacji…
+**Dziwny członek Dead Rabbits:** …
+**Dante:** Zachowują się, jakby zupełnie postradali zmysły.
+**Outis:** Trochę szkoda. Ilekroć Outis ma okazję zaprezentować Kierownikowi swój kunszt negocjacyjny, wszystko się tak rozsypuje.
 
 ### Etap 6-17 · Dead Rabbits
 
 *— Przed walką —*
 
-#### Wuthering Heights Corridors
+#### Wuthering Heights - korytarz
 
-**Ishmael:** You all heard that too... right?
-**Ishmael:** That noise every time we killed one of them. That noise from beyond their masks...
-**Yi Sang:** ... The sound of mirrors.
-**Yi Sang:** They made a sound not unlike a shattering mirror.
-**Ishmael:** ... Wait.
-Ishmael approached the Dead Rabbits henchman's corpse and unmasked him.
-**Ishmael:** ...!
-**Sinclair:** ... Wait, something's wrong...
-**Outis:** ... We should unmask the rest of them to get a better picture of what is happening here.
-Things became even more puzzling once they were all unmasked.
-**Sinclair:** I don't want to judge a book by its cover, but...
-**Don Quixote:** ... Hardly do they appear to be members of a violent Backstreets Syndicate.
-**Outis:** I can tell from their build that none of them were ever part of a Syndicate. They look more like… civilians.
-**Sinclair:** But... they attacked us first, right? We were just…
-**Outis:** Eyes up. More Dead Rabbits... Red eyes, all of them.
-**Don Quixote:** Hark! Heed mine words! Whatever is thy—
-**Strange Dead Rabbits Henchman** (*The Dead Rabbits*): …….
-**Don Quixote:** Gah...!
-**Ishmael:** I don't think this is the best time to attempt the diplomatic approach...
+**Ishmael:** Wszyscy… słyszeliście?
+**Ishmael:** Za każdym razem, kiedy któryś z nich ginął, rozlegał się taki dźwięk. Zza maski…
+**Yi Sang:** Dźwięk lustra…
+**Yi Sang:** Brzmiało to jak pękające lustro.
+**Ishmael:** …Chwileczkę.
+Ishmael zdjęła maskę z trupa członka Dead Rabbits.
+**Ishmael:** …!
+**Sinclair:** …Eee. Coś tu jest nie tak…
+**Outis:** …Dla pewności lepiej zdjąć maski także pozostałym.
+Kiedy po kolei zdjęliśmy im maski… poczucie, że coś tu nie gra, jeszcze się pogłębiło.
+**Sinclair:** Wiem, że ocenianie ludzi po wyglądzie to nic dobrego, ale…
+**Don Quixote:** …Ci tu… nie wyglądają mi na zbirów z brutalnych Syndykatów Zaułków.
+**Outis:** Sądząc po samych mięśniach, to raczej… cywile niż ludzie, którzy żyli w Syndykacie.
+**Sinclair:** Przecież… to oni zaatakowali pierwsi. My tylko…
+**Outis:** Naprzeciwko. Znowu idą Dead Rabbits… Wciąż z czerwonym błyskiem w oczach.
+**Don Quixote:** Hej, opamiętajcie się! Powiedzcie, co się z wami…!
+**Dziwny członek Dead Rabbits** (*Dead Rabbits*): …
+**Don Quixote:** Agh…
+**Ishmael:** To chyba nie czas, by roztrząsać, co i jak…
 
 ### Etap 6-18 · Dead Rabbits 2
 
 *— Przed walką —*
 
-#### Wuthering Heights Corridors
+#### Wuthering Heights - korytarz
 
-Heathcliff was digging through the deceased Dead Rabbits' pockets.
-**Dante:** What are you looking for, Heathcliff?
-**Heathcliff:** They don't have 'em.
-**Dante:** The timepieces that Yi Sang mentioned earlier?
-**Heathcliff:** Yeah. Everyone born and raised in T Corp. carries a watch. They have to.
-Right... the Kurokumo Clan officer we fought in Yong-jin building was looking for a timepiece, too.
-**Heathcliff:** It's... like a form of personal identification. It's something you carry around to show others that you are who you are.
-**Heathcliff:** I abandoned my watch when I left T Corp., but...
-**Nelly:** I see... They don't even have their pocket watch chains with them.
-**Nelly:** If they did carry a watch, we would have been able to learn at least where they were coming from.
-**Rodion:** So someone either doesn't want people finding out who they are... or they're simply not from around here. Right?
-**Yi Sang:** I have witnessed such garb commonly worn about within the T Corp. territory. I have no doubts that they must be locals...
-**Outis:** There are many unanswered questions... but let us save that discussion for later.
-**Heathcliff:** ... Here it is.
-**Nelly:** Whew... Now that was quite the journey, wasn't it? Shall we enter?
-**Heathcliff:** ... Nelly. Tell me.
-**Heathcliff:** After I... left without a word... how did Catherine fare?
-**Nelly:** …….
-**Heathcliff:** Of course, I already know that she lived happily ever after with that sod, Linton. But...
-**Nelly:** Are you sure you want to know?
-**Heathcliff:** Dammit, I do. But... I also don't.
-**Heathcliff:** I must look so... pathetic. If Cathy was here, she would've mocked me mercilessly.
-**Nelly:** I would have brought you a mirror so you can see that priceless look on your face...
-**Nelly:** ... if I hadn't removed them all from the premises... Ha ha.
-**Heathcliff:** Tsk, I'm not interested in your stupid jests.
-**Heathcliff:** But has Catherine ever, even once, talked about me at all since I left?
-**Nelly:** ... No.
-**Heathcliff:** …….
-**Heathcliff:** Of course she didn’t. A witless brigand, a scoundrel like me… I’m sure it didn’t matter to Catherine whether I—
-**Nelly:** I wouldn't be so sure, Heathcliff.
-**Nelly:** That is not what I meant.
-**Nelly:** When you left, Miss Catherine… she began withering away. She skulked in her room for days upon days, refusing to eat or even speak.
-**Nelly:** Then she’d suddenly grow lachrymose, scream, cry, whisper things to herself… Master Linton would come by to coax her, but it hardly helped matters.
-**Nelly:** She was so ill that I was worried that we might have to start making arrangements with a mortician in advance.
-**Heathcliff:** Really? I... Catherine… she was in that much pain?
-Heathcliff asked, incredulously.
-**Nelly:** Yes. It pained us to even watch her suffer. And one day, she…
-**Catherine:** Nelly, look. Linton’s left a flower on my pillow.
-**Catherine:** Oh, it’s golden. I didn’t know that spring had come to Wuthering Heights already. I suppose the snow has all but thawed, too.
-**Nelly:** Is that not so romantic of him, miss?
-**Catherine:** I suppose it could appear that way. He must have paid quite the fortune for this.
-**Catherine:** But if Linton truly cared for me, truly wished to return a color to a flower for my sake...
-**Catherine:** ... then he should have brought me a violet flower.
-**Nelly:** …….
-**Catherine:** So... he did not bring this flower for my sake. This was only for his own satisfaction.
-**Nelly:** Are you... okay, Miss?
-**Catherine:** Whatever do you mean? I have never felt better than I do today.
-**Catherine:** Walk with me, won't you? I would like to see which flowers have weathered the wintery cold and bloomed.
-**Nelly:** After that day, Miss Catherine truly appeared convalescent.
-**Nelly:** We were all happy to see Miss Catherine be herself again, but...
-**Nelly:** ... now that I think about it, it was a tad strange. She suffered for months upon months from fever; how could anyone so suddenly recover from all that after a single night's repose?
-**Nelly:** That is also when she purchased Wuthering Heights from Mister Hindley Earnshaw...
-**Nelly:** ... and started making sweeping modifications to this place.
-**Nelly:** I thought the two of them had intended to return to Wuthering Heights, so I asked them what exactly they planned to do with it… but they never gave me a straight answer.
-**Nelly:** Haah. I'm just as in the dark as you are. I've not the slightest clue as to what she was thinking...
-**Heathcliff:** What about... my letters?
-**Heathcliff:** I sent her letters. I haven't been able to since I joined this company, but... when I was a part of that gang...
-**Heathcliff:** ... I wrote her letters. Though I didn't sign my name on 'em.
-**Heathcliff:** I... just wanted to let her know that I was doing fine.
-**Nelly:** Well, I don't recall her ever opening a letter.
-**Nelly:** Seriously, once she has her mind set on something, no one could convince her otherwise. No one...
+Heathcliff przeszukiwał trupy zabitych Dead Rabbits.
+**Dante:** Czego szukasz, Heathcliff?
+**Heathcliff:** Nie ma.
+**Dante:** Tego… zegarka, o którym mówił Yi Sang?
+**Heathcliff:** No. Każdy, kto się urodził i wychował w T Corp., musi mieć zegarek.
+Skoro o tym mowa… dowódca z Klanu Kurokumo, z którym walczyliśmy niedawno w budynku Yong-jin, mówił coś podobnego.
+**Heathcliff:** Bo… to coś, co mówi innym, kim jesteś.
+**Heathcliff:** Ja, jak odchodziłem z T Corp., wyrzuciłem swój, ale…
+**Nelly:** No właśnie… Ci tu nie mają nawet dewizki.
+**Nelly:** Gdyby mieli zegarki, dałoby się przynajmniej ustalić, skąd przyszli.
+**Rodion:** Ktoś celowo wymazał, kim byli… albo to nie są miejscowi?
+**Yi Sang:** Strój jest w stylu, jaki często widywałem w T Corp. Bez wątpienia to tutejsi…
+**Outis:** Pytań jest więcej niż jedno czy dwa… ale na razie idźmy dalej.
+**Heathcliff:** …To tutaj.
+**Nelly:** Jeszcze nigdy droga do tego pokoju nie była tak trudna jak dziś. Uff… To co, wchodzimy?
+**Heathcliff:** …Powiedz mi, Nelly.
+**Heathcliff:** Kiedy ja… stąd odszedłem bez słowa… co się działo z Catherine?
+**Nelly:** …
+**Heathcliff:** Jasne… w końcu wyszła za tego Lintona… i żyła szczęśliwie, tyle to wiem. Ale…
+**Nelly:** Mam ci powiedzieć?
+**Heathcliff:** Cholera… Chcę to usłyszeć i nie chcę.
+**Heathcliff:** Na pewno mam teraz… żałosną minę. Jakby Cathy mnie teraz zobaczyła, toby mi dogadała.
+**Nelly:** Taką minę, że aż chciałoby się podsunąć ci lustro.
+**Nelly:** Tyle że wszystkie uprzątnęłam i żadnego nie zostało… Ha, ha.
+**Heathcliff:** Tch, daruj sobie te głupie żarty.
+**Heathcliff:** W ogóle… czy po tym, jak odszedłem, Catherine choć raz… o mnie wspomniała?
+**Nelly:** …Nie.
+**Heathcliff:** …
+**Heathcliff:** No, tak myślałem. Taki obwieś jak ja… czy odejdzie, czy nie, Catherine to…
+**Nelly:** Nie byłabym taka pewna, Heathcliff.
+**Nelly:** Nie to miałam na myśli.
+**Nelly:** Kiedy odszedłeś, panienka Catherine… zaczęła bardzo powoli umierać. Zamykała się w pokoju na całe dnie, nie jadła i nie odzywała się.
+**Nelly:** Potem krzyczała, płakała, mówiła do siebie… Nawet kiedy przychodził pan Linton i ją uspokajał, nic się nie zmieniało.
+**Nelly:** Naprawdę… panienka była w takim stanie, że zastanawiałam się, czy nie wezwać zawczasu przedsiębiorcy pogrzebowego…
+**Heathcliff:** Naprawdę? Catherine… tak cierpiała?
+Heathcliff dopytywał, jakby nie mógł w to uwierzyć.
+**Nelly:** Tak. Tak bardzo, że cierpieli wszyscy, którzy na nią patrzyli. Aż pewnego dnia…
+**Catherine:** Nelly, popatrz. Linton zostawił mi kwiat na poduszce.
+**Catherine:** Złocisty. Nie wiedziałam, że do Wuthering Heights przyszła już wiosna. Śnieg też już stopniał.
+**Nelly:** Ale romantycznie, prawda, panienko?
+**Catherine:** Może tak to wygląda. Pewnie znowu zapłacił za to krocie.
+**Catherine:** Ale gdyby Linton naprawdę chciał dla mnie przywrócić kwiatu kolor…
+**Catherine:** …byłby to kwiat fioletowy.
+**Nelly:** …
+**Catherine:** Czyli… to nie dla mnie. Linton zrobił to dla samego siebie.
+**Nelly:** Panienko… czy wszystko w porządku?
+**Catherine:** Co ty mówisz. Rzadko kiedy czuję się tak dobrze jak dziś.
+**Catherine:** Pójdziesz ze mną na spacer? Chcę zobaczyć, jakie kwiaty przetrwały zimę i zakwitły. Każdy po kolei.
+**Nelly:** Od tamtej pory panienka naprawdę odzyskała siły.
+**Nelly:** Wszyscy się cieszyli, że panienka Catherine znowu odżyła, ale…
+**Nelly:** …teraz, kiedy o tym myślę, było w tym coś dziwnego. Czy ktoś, kto męczył się miesiącami, może z dnia na dzień otrząsnąć się z gorączki?
+**Nelly:** Wtedy właśnie odkupiła Wuthering Heights od pana Hindleya…
+**Nelly:** …i zaczęła tu na dobre przebudowywać dom. Wszystko zaczęło się wtedy.
+**Nelly:** Myślałam, że oboje zamierzają wrócić i zamieszkać w Wuthering Heights. Z ciekawości ciągle pytałam, ale nigdy mi nie powiedzieli, co zmieniają w rezydencji.
+**Nelly:** Ha. Też chciałabym wiedzieć, Heathcliff. Co też panienka sobie myślała…
+**Heathcliff:** A listy…
+**Heathcliff:** Wysyłałem jej listy. Odkąd tu pracuję, już nie, ale… jeszcze kiedy byłem w gangu…
+**Heathcliff:** Nie podpisywałem kopert swoim imieniem, ale…
+**Heathcliff:** Chciałem jej tylko… dać znać, że jakoś sobie radzę.
+**Nelly:** No cóż, żadnego listu nawet nie otworzyła.
+**Nelly:** Tego uporu nikt nie złamie. Nikt…
 
 ### Etap 6-19 · Pamiętnik
 
 *— Przed walką —*
 
-#### Catherine's Room
+#### Pokój Catherine
 
-**Nelly:** You... What are you doing?
-The room, now without its master, was completely turned upside-down.
-And in the center of all that mess were Butlers, awkwardly standing, frozen mid-movement as though they'd all been caught red-handed.
-**Discreet Butler** (*Ród Edgarów*): ... We were cleaning the room, as per Master Linton's orders.
-**Nelly:** You lot were clearly ransacking the room!
-**Firm Butler** (*Ród Edgarów*): ... Chief Butler Nelly, have you seen any of the Dead Rabbits or the Wuthering Heights Butlers on your way here?
-**Firm Butler:** We have good reason to believe that the Wuthering Heights Butlers are scheming with that villain Hindley to harm Master Linton.
-**Heathcliff:** ... The Dead Rabbits ain’t the type of gang to kill people for no reason.
-**Gregor:** Okay, but they did try to kill us for no reason.
-**Heathcliff:** I know, dammit! The boss can't be doing all this for nothing. He must have a good explanation for this.
-**Heathcliff:** Just tell us what dodgy shite you were up to in Catherine's room.
-**Discreet Butler:** We told you, Heathcliff. We were... cleaning the room.
-**Discreet Butler:** Or have you sided yourself with the rest of those lowlives, the Dead Rabbits?
-**Heathcliff:** Like Master, like Butlers, eh? Just as stupid and soft as Linton himself.
-**Discreet Butler:** That was uncalled for.
-**Heathcliff:** No. This dodgy shite you're trying to pull here is what's uncalled for. You've crossed the line.
-**Heathcliff:** I’m the only one who can tell you what to do with this room. Not that posh wanker.
+**Nelly:** Co wy… tu wyprawiacie?
+Pokój, który stracił swoją panią, był wywrócony do góry nogami.
+Pośrodku stali Butlerzy, zastygli jak ktoś przyłapany na czymś, czego robić nie wolno.
+**Ostrożny Butler** (*Ród Edgarów*): …Sprzątamy pokój na polecenie pana Lintona.
+**Nelly:** Przecież widać gołym okiem, że go przetrząsacie!
+**Surowy Butler** (*Ród Edgarów*): …Czy nie widziała pani po drodze tych łotrów z Dead Rabbits albo Butlerów z Wuthering Heights, pani Nelly?
+**Surowy Butler:** Wygląda na to, że zmówili się z Hindleyem… z tym łajdakiem, żeby skrzywdzić pana Lintona.
+**Heathcliff:** …Dead Rabbits to nie banda, co się rzuca na ludzi bez żadnego powodu.
+**Gregor:** Tyle że ci twoi kumple napadli na nas tak z marszu.
+**Heathcliff:** Wiem! Szef na pewno miał jakiś powód.
+**Heathcliff:** Gadaj lepiej, co kombinowaliście w pokoju Catherine.
+**Ostrożny Butler:** Już było powiedziane… że sprzątamy pokój, Heathcliff.
+**Ostrożny Butler:** Chyba że i ty zbratałeś się z Dead Rabbits, z tą hołotą.
+**Heathcliff:** Od razu widać, że służycie temu wychuchanemu, lalusiowatemu Lintonowi. Tak samo nie łapiecie, co się do was mówi.
+**Ostrożny Butler:** Za daleko się posuwasz.
+**Heathcliff:** Nie. To wy posunęliście się za daleko, i to bezczelnie.
+**Heathcliff:** Jedyny, kto może wam pozwolić robić z tym pokojem, co chcecie, to ja. Nie ten gnój.
 
 *— Po walce —*
 
-**Nelly:** That's enough, Heathcliff!
-**Discreet Butler** (*Ród Edgarów*): Gaah... Cough...
-**Ishmael:** We can't kill her. Otherwise we won’t know what they were looking for, or why.
-**Heathcliff:** ... Speak.
-**Heathcliff:** I am going to take your utensils and cut off your fingers one by one with each dodgy answer you give me.
-**Heathcliff:** You must know how sharp your own blades are.
-**Nelly:** ... Please cooperate, won't you? I don't want to have to use the sleepy smack on my own subordinates.
-**Discreet Butler:** The... diary.
-**Discreet Butler:** Master Linton told us that we must find the diary in Mistress Catherine's room.
-**Discreet Butler:** That she must have hidden her diary somewhere in here as they were making modifications to the manor...
-**Nelly:** I see. So why do you think Master Linton's looking for that diary?
-**Discreet Butler:** Master Linton told us that it was to find... a way.
-**Nelly:** Please, do keep up your mysterious attitude. A few more answers like that and I will personally demonstrate how I managed to become the Chief Butler.
-**Discreet Butler:** It's the truth. He did not let us in on what this... 'way' is. I have told you all that I know.
-**Heathcliff:** That's it. Looks like I'll have to—
-**Nelly:** That's enough, Heathcliff. I believe that she is telling the truth. All of you, leave us. Now.
-**Discreet Butler:** …….
-**Nelly:** And please, do stay out of my sight.
-**Discreet Butler:** Chief Butler Nelly...
-**Discreet Butler:** According to what intelligence we could gather...
-**Discreet Butler:** The 'Dead Rabbits', the Syndicate of an Urban Plague classification, had long been obliterated from the T Corp. Backstreets.
-**Heathcliff:** … What?
+**Nelly:** Przestań! Heathcliff!
+**Ostrożny Butler** (*Ród Edgarów*): Kha… Khe, khe…
+**Ishmael:** Ten Butler musi przeżyć. Inaczej się nie dowiemy, czego szukali i po co.
+**Heathcliff:** …Gadaj.
+**Heathcliff:** Jak mnie nie przekonacie, utnę wam po kolei palce. Waszymi własnymi sztućcami.
+**Heathcliff:** Sami najlepiej wiecie, jak dobrze tną.
+**Nelly:** …Powiesz nam? Nie chciałabym własną ręką posyłać i was do krainy snów…
+**Ostrożny Butler:** …Pamiętnik.
+**Ostrożny Butler:** Pan Linton kazał… znaleźć pamiętnik w pokoju pani Catherine.
+**Ostrożny Butler:** Mówił, że kiedy przebudowywano rezydencję… pani Catherine musiała go gdzieś schować…
+**Nelly:** No proszę. A po co paniczowi Lintonowi ten pamiętnik?
+**Ostrożny Butler:** Mówił, że musi… znaleźć sposób.
+**Nelly:** Dalej będziecie mówić tak mgliście? Mam wam odegrać, w jaki sposób zdobyłam stanowisko Chief Butler?
+**Ostrożny Butler:** To prawda. Nie powiedział… sposób na co. Więcej nie wiemy.
+**Heathcliff:** Jak będziesz tylko powtarzać, że nie wiesz…
+**Nelly:** Dość, Heathcliff. Chyba naprawdę nie wiedzą. A wy już idźcie.
+**Ostrożny Butler:** …
+**Nelly:** I nie pokazujcie mi się więcej na oczy. Bardzo proszę…
+**Ostrożny Butler:** Pani Nelly…
+**Ostrożny Butler:** Według naszych informacji…
+**Ostrożny Butler:** …Dead Rabbits, Syndykat klasy Plagi Miasta, już dawno temu zostali rozbici w Zaułkach T Corp.
+**Heathcliff:** …Co?
 **Nelly:** …!
-**Discreet Butler:** They have been inactive for a long, long time—in other words, they have already been vanquished. Other gangs have not seen the Dead Rabbits in the Backstreets in a while, either.
-**Discreet Butler:** We have no way of verifying their identities. Please, do be careful.
-**Nelly:** Who in the blazes did Mister Hindley let into this manor...? And that diary...
-**Dante:** A diary, huh... I'm not sure what to expect from it, but...
-**Ishmael:** If we do find it, it'll at least clue us in as to what kind of situation we've just walked into.
-**Outis:** A small container, a space to hide such a thing as a diary... would be these bookshelves or drawers.
-**Outis:** But it appears that the Butlers have combed this room clean already.
-**Don Quixote:** Hm hm...! I have once beheld such a sight.
-**Don Quixote:** Forsooth, 'tis oft the case that a hidden button exists somewhere! We ought to scour this room from corner to corner with magnifying glasses much larger than even Gregor's...!
-**Gregor:** These are glasses for my myopia...
-**Catherine:** There are a thousand feathers of so many birds in this pillow.
-**Catherine:** Other people of means like to collect rare bird feathers and stuff their pillows with them. But... I don't like that.
-**Catherine:** Do you know... why?
-**Heathcliff:** …….
-**Heathcliff:** Because birds are meant to fly. Not to be killed like that.
-**Catherine:** Yes. Birds do not belong in their cages; they are beings born to soar the skies.
-**Catherine:** So I am going to empty this pillow of their feathers.
-**Catherine:** Instead, I will fill it with my secret.
-**Catherine:** So that I will always have it at an arm's reach.
-**Hong Lu:** Heathcliff...? Why are you tearing that pillow open...?
-**Heathcliff:** This is where... Cathy would have...!
-**Outis:** ... A diary. Hidden within the pillow.
-**Hong Lu:** Hm... it's stained by ink. Even the cover, too.
-**Rodion:** I wonder why anyone would do this to their own diary...?
-**Hong Lu:** Mm... when I would hold my pen against the paper for a long, long time, because I'm not sure what to write...
-**Hong Lu:** ... the ink will start to pool and spread, leaving big stains like these.
-**Faust:** These ink stains appear to have been made from nonstandard, special ink. A pool of ink that stained this page has left no marks on the subsequent page.
-**Faust:** Perhaps...
-**Faust:** ... these stains were made on purpose to hide the words under them.
-**Ishmael:** If that Linton guy's trying so hard to find this diary, then...
-**Ishmael:** ... I'm willing to bet that it's something important.
-**Heathcliff:** Most of these pages are stained.
-True. Most of the pages were stained, and their contents were rather difficult to read.
-**Heathcliff:** ... I would have liked to read them. Even a little bit.
-That's when...
-... the pages suddenly began to flip rapidly, until it came to a stop at a page with actually legible words.
-It couldn't have been the wind. There weren't any open windows.
+**Ostrożny Butler:** Od dawna nie działali… Krótko mówiąc, to organizacja zlikwidowana. Inne gangi też od dawna nie widziały Dead Rabbits w Zaułkach.
+**Ostrożny Butler:** Nie wiadomo, kim są ci ludzie. Proszę bardzo uważać.
+**Nelly:** Kogo ten pan Hindley wpuścił do tego domu… I jeszcze ten pamiętnik…
+**Dante:** Pamiętnik… Nie wiem, co w nim jest, ale…
+**Ishmael:** Jeśli go znajdziemy… da nam przynajmniej jakiś trop, jak się z tego wyplątać.
+**Outis:** Pamiętnik… tak mały przedmiot dałoby się schować najwyżej na półkach z książkami albo w szufladach…
+**Outis:** Ale, jak widać, oni już przetrząsnęli je najstaranniej, jak umieli.
+**Don Quixote:** Hm, hm…! Widziałam już coś takiego.
+**Don Quixote:** Zwykle jest gdzieś ukryty przycisk! Wystarczy przez lupę, o wiele większą niż ta mości Gregora, wnikliwie przyjrzeć się takim zakamarkom…!
+**Gregor:** To są okulary na krótkowzroczność…
+**Catherine:** W tej poduszce jest pełno piór najróżniejszych ptaków. Chyba z tysiąc.
+**Catherine:** Inni bogacze zbierają podobno pióra rzadkich ptaków i wypychają nimi poduszki… ale ja tego nie lubię.
+**Catherine:** Wiesz… dlaczego?
+**Heathcliff:** …
+**Heathcliff:** Bo ptaków… nie powinno się zabijać. Mają latać.
+**Catherine:** Właśnie. Ptaki rodzą się po to, żeby uciec z klatki i latać po niebie.
+**Catherine:** Dlatego wyciągnę z niej wszystkie pióra.
+**Catherine:** A w środek, w to puste miejsce, włożę swój sekret.
+**Catherine:** Żebym mogła go zawsze otworzyć, tuż przy głowie.
+**Hong Lu:** …Heathcliff? Czemu nagle rozdzierasz poduszkę…
+**Heathcliff:** Cathy na pewno… na pewno…!
+**Outis:** …Pamiętnik. W poduszce.
+**Hong Lu:** Hm… Ogromne plamy. Już na okładce.
+**Rodion:** Skąd na nim takie plamy…
+**Hong Lu:** Hm… Kiedy człowiek bardzo długo nie wie, co napisać, i cały czas przyciska pióro do kartki…
+**Hong Lu:** …kałuża atramentu rozlewa się i rozlewa~ i zostają właśnie takie wielkie kleksy.
+**Faust:** To nie wygląda na zwykły atrament. Plama na jednej stronie nie pozostawia żadnego śladu na następnej…
+**Faust:** A przede wszystkim.
+**Faust:** Można by pomyśleć, że celowo zasłania litery.
+**Ishmael:** Jeśli ten cały Linton tak zawzięcie szuka właśnie tego pamiętnika…
+**Ishmael:** …to na pewno jest w nim coś ważnego.
+**Heathcliff:** …Plamy są prawie na każdej stronie.
+Tak jak mówił Heathcliff, niewiele stron dawało się przeczytać w całości.
+**Heathcliff:** …Chciałbym to przeczytać. Choć trochę.
+I wtedy.
+Kartki pamiętnika zaczęły nagle szybko się przewracać, aż zatrzymały się na stronie, na której widać było litery.
+Gdyby to był wiatr… tyle że okno było szczelnie zamknięte…
 XX/XX
-Heathcliff left me. Without a word.
-A terrible thunderstorm rages outside.
-Will he cease to pain my heart and return home once the rain passes? Like Nelly said?
+Heathcliff mnie zostawił. Odszedł bez słowa.
+Na dworze szaleje burza, grzmi i leje.
+Czy kiedy ta ulewa przejdzie, jak mówi Nelly, on przestanie mnie dręczyć i wróci do domu?
 XX/XX
-Fine. Don't come back.
-I don't want to see your face ever again, either.
+Dobrze, nie wracaj.
+Ja też nie chcę cię więcej widzieć.
 XX/XX
-This manor and me... we're all you have. You don't have anything else.
-Will you truly abandon what is everything to you?
-**Gregor:** Boy, this all feels extremely private. Should we...?
-**Sinclair:** Why don't we leave Heathcliff alone so he can...
-**Heathcliff:** ... No. This entry seems... off.
+Przecież masz tylko tę rezydencję i mnie.
+A może naprawdę chcesz porzucić wszystko, co masz?
+**Gregor:** Oj, czy my w ogóle powinniśmy to dalej czytać?
+**Sinclair:** Może Heathcliff powinien przeczytać to sam…
+**Heathcliff:** …Nie. Chyba jest tu coś dziwnego.
 XX/XX
-A guest paid me a visit. The first in a long time.
-Conversing with someone new... really cleared my head.
-And I saw my shape in the mirror before me.
-I know what to do now.
-The basement.
-We... must descend there.
-**Sinclair:** Who do you think this 'we' is?
-**Nelly:** The basement... the basement...?
-**Heathcliff:** From what I remember, Nelly...
-**Nelly:** I agree, Heathcliff.
-**Nelly:** Everyone, it appears that our next destination lies at the basement of this manor.
-**Outis:** What makes you say that?
-**Nelly:** The old Mistress, who passed many years ago, ordered us to seal the entrance to the basement.
-**Heathcliff:** …….
-**Nelly:** Which means that the basement was unsealed when the modifications were made to the manor.
-**Heathcliff:** But why... why the basement...?
-**Heathcliff:** Cathy hated the dark. Enough to keep her room always lit with several lanterns.
-**Nelly:** Indeed. I recall having to purchase an entire set of lanterns whenever I left the manor to procure the groceries.
-**Outis:** That is certainly suspicious.
-**Gregor:** Got any idea as to where we might find the basement, Nelly?
-**Nelly:** Well~ It's usually by the kitchen, isn't it? Let us investigate that place first, shall we?
+Po długim czasie do rezydencji zawitał gość.
+Rozmowa z kimś nowym rozjaśniła mi w głowie, wyobraź sobie.
+I nagle zobaczyłam swoje odbicie w lustrze przed sobą.
+Chyba wreszcie wiem, co mam zrobić.
+Piwnica.
+Musimy… tam zejść.
+**Sinclair:** ‘My’… czyli kto?
+**Nelly:** Piwnica… piwnica…
+**Heathcliff:** Nelly… jeśli dobrze pamiętam…
+**Nelly:** Tak, Heathcliff.
+**Nelly:** Proszę państwa, wygląda na to, że teraz musimy zejść do piwnicy.
+**Outis:** Skąd taki wniosek?
+**Nelly:** Dawno temu, na polecenie świętej pamięci jaśnie pani, piwnicę w tej rezydencji zamurowano.
+**Heathcliff:** …
+**Nelly:** Czyli otworzono ją na nowo przy przebudowie.
+**Heathcliff:** Czemu… do piwnicy…
+**Heathcliff:** Cathy nie znosiła ciemności. Zawsze chciała mieć w pokoju kilka latarni.
+**Nelly:** Przez to za każdym razem, jak szłam na targ, musiałam kupować całe naręcze latarni.
+**Outis:** Rzeczywiście, to podejrzane.
+**Gregor:** Masz pomysł, gdzie może być wejście do piwnicy, Nelly?
+**Nelly:** Ech~ w każdym domu jest mniej więcej tak samo. Zacznijmy od kuchni.
 
 ### Etap 6-20 · Pamiętnik 2
 
 *— Przed walką —*
 
-#### Wuthering Heights Corridors
+#### Wuthering Heights - korytarz
 
-We had a rather spirited start to this investigation, but our journey to the kitchen was far from straightforward.
-**Nelly:** Odd... from what I recall, turning right here should have led us to the first floor.
-**Heathcliff:** No. We should have found the kitchen ages ago.
-**Heathcliff:** And Nelly, it makes absolutely no sense that you of all people would be lost here.
-**Nelly:** Indeed. You could blindfold me and I would still know where everything in this house is.
-**Yi Sang:** This feels quite familiar. It is like...
-**Ryōshū:** The corridor.
-**Yi Sang:** ... Indeed, like the corridors of the Backdoor.
-**Faust:** Yes. Considering the exterior of the manor and comparing it to its internal map, its shape and size is far from being even remotely reasonable.
-**Heathcliff:** …….
-**Dante:** What's on your mind, Heathcliff?
-**Heathcliff:** This feels familiar. Like it's all just one big riddle Cathy used to give me.
-**Heathcliff:** I'd sometimes get the right answer early in the game. And every time I did, she kept making the answer more and more convoluted, annoyed that I actually managed to get it right.
-**Heathcliff:** This... is exactly what that felt like. Like she's cross with me, hiding the basement from us, making us go in circles...
-**Rodion:** Darnit, lemme see the diary. I wanna see if it says anything else about the basement.
-**Rodion:** This is like the third time we're walking through this hallway, 'kay? I'm starting to lose my cool.
-**Rodion:** Look! That picture frame again! Oh, I could recognize you from anywhere now!
-**Heathcliff:** There wasn't anything else in the diary, lass.
-**Rodion:** Just lemme have a look, Heath. What if you missed something?
-**Don Quixote:** EEAAUGH!
-**Sinclair:** ... Was that overreaction really necessary, Don Quixote...?
-**Rodion:** …….
-**Rodion:** What... the heck... was that?
-**Meursault:** Hm. A window shattered, quite literally, out of nowhere.
-**Rodion:** Aww, my bad, Heath. I dropped the diary. That noise really got me.
-**Heathcliff:** Don't bother. I just need to dust it lightly...
-**Heathcliff:** ... Huh?
-**Heathcliff:** Wait. This page wasn't here earlier.
-**Rodion:** Huh, you're right. That page was one of those ink stained pages, wasn't it?
+Wyruszyliśmy raźno, ale droga do kuchni wcale nie okazała się łatwa.
+**Nelly:** Dziwne… żeby zejść na parter, trzeba było tu skręcić w prawo.
+**Heathcliff:** Nie. Do kuchni powinniśmy byli dojść już dawno.
+**Heathcliff:** A to, że ty, Nelly, gubisz się w tym domu… to w ogóle nie ma sensu.
+**Nelly:** Właśnie. Z zamkniętymi oczami umiałam trafić do każdego pokoju.
+**Yi Sang:** Znajome uczucie. Zupełnie jak…
+**Ryōshū:** Korytarz.
+**Yi Sang:** To samo uczucie, że już to kiedyś widziałem, co przy korytarzu Tylnych Drzwi.
+**Faust:** Tak. Sądząc po wyglądzie rezydencji z zewnątrz, dawno już wykroczyliśmy poza jakikolwiek logiczny układ.
+**Heathcliff:** …
+**Dante:** O czym myślisz, Heathcliff?
+**Heathcliff:** To uczucie jest podobne. Jak dawniej, kiedy Cathy zadawała mi zagadki…
+**Heathcliff:** Czasem zgadywałem odpowiedź za wcześnie, a ona za każdym razem się złościła i tak wszystko plątała, żeby było inaczej.
+**Heathcliff:** Teraz też… zupełnie jakby się specjalnie dąsała. Żebyśmy nie znaleźli piwnicy… żebyśmy kręcili się w kółko…
+**Rodion:** Eee tam! Daj mi ten pamiętnik. Zobaczę, czy nie ma tam czegoś więcej o piwnicy.
+**Rodion:** Bo chyba kręcimy się tu już trzeci raz, nie? Zaraz mi odbije.
+**Rodion:** Ten obraz! Już się z nim zaprzyjaźniłam…
+**Heathcliff:** Nie było tam nic więcej.
+**Rodion:** Tylko zerknę, Heath. Może coś przeoczyłeś.
+**Don Quixote:** Uaaaach!
+**Sinclair:** Chyba nie trzeba było aż tak krzyczeć? Pani Don Quixote…
+**Rodion:** …
+**Rodion:** Co to… było?
+**Meursault:** Hm. Pękła szyba. Bez żadnych wcześniejszych oznak.
+**Rodion:** Ojej… wybacz, Heath. Z wrażenia upuściłam pamiętnik.
+**Heathcliff:** Nieważne. Wystarczy otrzepać z kurzu…
+**Heathcliff:** …Hę?
+**Heathcliff:** Tej strony chyba wcześniej nie widziałem.
+**Rodion:** No właśnie, chyba była cała zalana plamami…
 XX/XX
-The basement.
-We... must descend there.
-In a not so far future, I would like to hang my portrait at the entrance of that basement.
-A portrait of my most beautiful, most spirited... yet fleeting present self.
-In those rare days when Josephine wasn't haunting that area of the manor, I'd sit there for hours with him by my side. Just chatting our day away...
-Do you remember those days?
-**Rodion:** This is a riddle, isn't it...? So where could this be?
-**Nelly:** If this is her riddle, then the only one who can solve it has to be...
-**Heathcliff:** The entrance of that basement... just chatting our day away...
-Heathcliff briefly closed his eyes as if to recall what these could be referring to... then squinted them open.
-**Heathcliff:** …….
-**Heathcliff:** The fireplace in the dining hall.
-**Heathcliff:** Catherine enjoyed chatting with me before the fireplace.
-**Hong Lu:** ... I see.
-**Hong Lu:** Those moments must have been very precious to her.
-**Hong Lu:** Precious enough to write about them in her diary, so that she will always remember them.
-**Heathcliff:** …….
-**Heathcliff:** You lot again.
-**Strange Dead Rabbits Henchman** (*The Dead Rabbits*): …….
-**Heathcliff:** Where is he? Where's... boss?
-**Strange Dead Rabbits Henchman:** …….
-**Outis:** Any further attempts to communicate with them appear futile. They're clearly—
-**Heathcliff:** No... the Dead Rabbits, they...
-Heathcliff stopped himself, then scratched his head. He sighed deeply.
-**Heathcliff:** Dammit... I suppose it doesn't matter what I've got to say.
-**Heathcliff:** I don't know. None of this feels real.
-**Heathcliff:** They're saying that Cathy is dead... the Dead Rabbits have changed... and this bloody maze of a manor...
+Piwnica.
+Musimy… tam zejść.
+Kiedyś, niedługo, chciałabym powiesić swój portret przy wejściu do piwnicy.
+Taki, na którym będę najpiękniejsza i najpełniejsza życia. Taka jak w tej chwili.
+Czasem, kiedy w rezydencji nie było widać Josephine, zajmowałam to miejsce tylko dla siebie i długo, długo z nim gadałam…
+Pamiętasz te dni?
+**Rodion:** Zagadka…? To gdzie to w końcu jest?
+**Nelly:** Zagadka… Rozwiązać ją może chyba tylko…
+**Heathcliff:** Wejście do piwnicy… tam, gdzie gadaliśmy…
+Heathcliff jakby na coś wpadł: przymknął na chwilę oczy, a potem zmrużył je i spojrzał w dół.
+**Heathcliff:** …
+**Heathcliff:** Kominek w jadalni.
+**Heathcliff:** Catherine lubiła rozmawiać przed kominkiem.
+**Hong Lu:** …Ach, tak.
+**Hong Lu:** Te chwile musiały być dla niej naprawdę cenne.
+**Hong Lu:** Tak bardzo, że zapisała je w pamiętniku, żeby nie zapomnieć.
+**Heathcliff:** …
+**Heathcliff:** Znowu wy…
+**Dziwny członek Dead Rabbits** (*Dead Rabbits*): …
+**Heathcliff:** Gdzie jest… szef?
+**Dziwny członek Dead Rabbits:** …
+**Outis:** Najwyraźniej nie da się z nimi porozumieć. Dalsza rozmowa nie ma sensu…
+**Heathcliff:** Nie… Dead Rabbits nie…
+Heathcliff chciał coś jeszcze powiedzieć, ale tylko zaczął drapać się po głowie i ciężko westchnął.
+**Heathcliff:** Cholera… cokolwiek powiem… i tak nic to nie da.
+**Heathcliff:** Nie wiem. Dalej nie mogę w to wszystko uwierzyć.
+**Heathcliff:** Cathy niby nie żyje… Dead Rabbits nie są już sobą… i jeszcze to przeklęte Wuthering Heights, w którym wszystko się miesza…
 
 ### Etap 6-21 · Kominek
 
 *— Przed walką —*
 
-#### Wuthering Heights Fireplace
+#### Wuthering Heights - kominek
 
-There already was a group of people by the fireplace.
-**Nelly:** Master Linton...
-**Linton:** So you've arrived...
-**Heathcliff:** This can't be a coincidence, can it? I suppose you're also trying to enter the basement.
-**Linton:** …….
-**Nelly:** Master Linton, what are you hiding in the basement?
-**Linton:** ... I see that they have gotten their hands on it first. Despite the fact that you had the head start.
-**Discreet Butler** (*Ród Edgarów*): Our most profound apologies, Master Linton...
-**Linton:** ... Return that diary to me.
-**Outis:** Why must we?
-**Linton:** ... Is it that unreasonable for a husband to request that you return his loving wife's memento to his hands?
-**Heathcliff:** Don't provoke me.
-**Heathcliff:** Tell me why Catherine died.
-**Heathcliff:** And like I said earlier... I won't believe a word from your gob until I see her body for myself.
-**Heathcliff:** Even your claim that she married you.
-**Linton:** How desperate.
-**Linton:** Allow me to offer you an alternative. Go hide in some corner of this manor. Wait until the lightning strikes seven times... Then take the Golden Bough Catherine left you, leave, and never return to this place ever again.
-**Linton:** It is what you do best, Heathcliff—turning tail and hiding. Shrouding your shameful, tear-soaked face from the world, fleeing from the beatings, abandoning Catherine... because you were too busy running away from the gnawing hounds.
-**Heathcliff:** ... Keep talking, 'Young Master' Edgar. And you'll find that I'm no longer that weak child you once knew.
-**Linton:** Well... I'm not so sure what has really changed about you since then, Heathcliff.
-**Linton:** And those... cheap, tacky letters you sent...?
-**Linton:** All burned with the rest of the trash in the incinerator.
-**Heathcliff:** …….
+Przy kominku byli już inni.
+**Nelly:** Panie Lintonie…
+**Linton:** A więc jednak… tu dotarliście…
+**Heathcliff:** To raczej nie przypadkowe spotkanie… Ty też idziesz do piwnicy, co?
+**Linton:** …
+**Nelly:** Panie Lintonie, co pan właściwie ukrył w tej piwnicy?
+**Linton:** …Choć weszliście pierwsi, to, co trzeba było znaleźć, znaleźli, jak widać, oni.
+**Ostrożny Butler** (*Ród Edgarów*): Przepraszamy, panie Lintonie…
+**Linton:** …Oddajcie mi ten pamiętnik.
+**Outis:** A dlaczego mielibyśmy to zrobić?
+**Linton:** …Czy to tak nierozsądna prośba, gdy mąż chce odzyskać pamiątkę po ukochanej żonie?
+**Heathcliff:** Nie prowokuj mnie.
+**Heathcliff:** Gadaj lepiej, czemu Catherine umarła.
+**Heathcliff:** Mówiłem już… dopóki nie zobaczę ciała, nie uwierzę w ani jedno twoje słowo.
+**Heathcliff:** Ani w to, że się pobraliście… w nic.
+**Linton:** Żałosne.
+**Linton:** Mam propozycję. Może po prostu siedź cicho w jakimś kącie, aż w rezydencję uderzą wszystkie pioruny… zabierz Złotą Gałąź, jak chciała Catherine, i odejdź stąd na zawsze?
+**Linton:** Przecież to umiesz najlepiej, Heathcliffie. Żeby nikt nie zobaczył, jak płaczesz, żeby uniknąć lania albo ze strachu przed psimi zębami… Porzucić Catherine i uciec.
+**Heathcliff:** …Otwórz szerzej oczy, paniczu Edgar, i dobrze się przyjrzyj. Czy dalej wyglądam na tamtego bezsilnego smarkacza?
+**Linton:** Cóż. Moim zdaniem… nic się nie zmieniłeś, Heathcliffie.
+**Linton:** Te twoje… tandetne listy wciąż…
+**Linton:** …trafiają tylko do spalarni. Razem ze śmieciami.
+**Heathcliff:** …
 
 *— Po walce —*
 
-**Outis:** What have you done to this manor?
-**Linton:** I did not... tamper with the manor myself. I have not once been anywhere near the subject of workshops or engineering in my life; I am but a sheltered child of the esteemed Edgar Family. How would I have the capacity to do the modifications myself?
-**Linton:** All I have done is... make a few investments in a separate organization that worked on the construction.
-**Linton:** They were introduced to me as a group that was once a part of this... Syndicate called 'the Ring'.
-**Ryōshū:** ... Hah.
-**Rodion:** The Ring...? Didn't the Dead Rabbits guy say something about being plucked by the Ring?
-**Heathcliff:** What the hell are you doing... bringing those blighters here...?
-**Linton:** I don't know... I never really cared much about the details of how this manor was modified. If my brother found out what I was doing, he would have tried to kill me... but I cared not.
-**Ishmael:** How did you even come across the Golden Bough? It's...
-**Linton:** ... impossible for a private individual to acquire the Golden Boughs? Indeed. But the Edgar Family is a family of vast means.
-**Linton:** When my eldest brother left, most of the family fortune became mine. I quite enjoyed the affluence. One could say that it's the only thing of my possession that I liked. Though I have spent most of it... procuring... the Golden Bough... Cough...
-Linton was coughing harshly between every couple of words. It seemed as though he was pushing himself just to finish a sentence.
-It wasn't that the battles had been grueling; it was merely that he was someone of a frailer constitution.
-**Don Quixote:** The Edgar Family... I believe that I have once espied that name in the Fixers Monthly magazines... Mayhaps...?
-**Heathcliff:** Haah... what have I got to say to a bloke who looks like he belongs in the infirmary?
-**Heathcliff:** Just tell me what happened to... Catherine. That's all I'm asking.
-**Linton:** Do you really think that you even deserve to meddle in my family's affairs...? To meddle in this business between me and... my wife?
-**Heathcliff:** Don't talk like that to me, dammit! What, are you trying to flaunt those words at me or something...?!
-**Linton:** We were married. De facto, de jure.
-**Linton:** I was Catherine's lawfully wedded husband, and we lived under the same roof. We built a family together.
-**Heathcliff:** …….
-**Linton:** Right, 'husband'. I suppose you will never know how it feels to be called that... am I wrong?
-**Linton:** It's only expected at this point, is it not? Who in their right mind would leave everything behind just to be with some... poor Backstreets vagrant... like you...? Cough.
-**Heathcliff:** ... I told you to stop provoking me.
-**Heathcliff:** It's... Agh. Dammit...
-Heathcliff fell silent for a moment. What Linton said hurt him so much that he could not even come up with a rebuttal.
-Linton continued, somewhat emboldened by his silence.
-**Linton:** You were the first to leave her, yes... but I assure you, it was certainly for the better.
-**Linton:** Because she would have... left you first if you hadn't. Because she would have grown tired of you!
-**Heathcliff:** Tired... of me...?
-**Catherine:** Linton. You said that on purpose, didn't you?
-**Linton:** What do you mean?
-**Catherine:** Just now. You provoked Heathcliff. So that you'll anger that boy, so that he'll attack you first.
-**Linton:** No! I never said anything to him. You see, I was just talking to Hindley.
-**Linton:** Besides, let's be honest. Just look at him. His unkempt hair, the rags he's wearing... He's laughable, isn't he?
-**Catherine:** Do you even know what you've done? Hindley will thrash that boy once you leave! Do you understand?
-**Linton:** No, no!
-**Catherine:** Quit your weeping, Linton! You have no idea how unhappy your tears make me.
-Linton tortures Heathcliff like that on purpose.
-Every time my brother speaks ill of Heathcliff, he giggles with him or mutters in agreement. As if he wants Heathcliff to hear.
-And Heathcliff would always attack Linton. Because he is an impulsive child.
-Why can't the people I love... also love one another?
-**Catherine:** Linton. You love me, don't you?
-**Linton:** Of course, dear Catherine.
-Then how far are you willing to go for love?
-What does 'love' mean to you?
-... If you truly love me, then...
-... perhaps you could bring Heathcliff back to me?
-**Linton:** ... That... diary...!
-**Linton:** You can... read it...?
-Linton looked downright pathetic. He was gasping for air with every breath, trying to read the open diary.
-It was a wretched sight; the rapier in his hand clattered pitifully to the floor.
-**Heathcliff:** Yeah. As you can plainly see yourself.
-**Linton:** When I tried to read it, it was full of nothing but pages upon pages of ink stains...
-**Linton:** So why does it refuse me but not...
-**Linton:** ... Hah.
-**Linton:** Catherine... this is your answer, then?
-**Linton:** I no longer know if I even have the right to stand in your way.
-Linton closes his eyes for a moment, and backs away from us.
-He activates a button somewhere within the fireplace, and...
-... the fireplace opens, loud with the sound of moving mechanical parts. Before us appears a long staircase leading downstairs.
-**Linton:** …….
-He is watching us with a hollow, dejected look.
-**Nelly:** Master Linton...
-**Ishmael:** This staircase leads to the basement...? What the hell were you doing down there...?
-**Linton:** All I can say is that... I have been preparing to invite a new guest.
-**Linton:** Descend. Whatever appears before you, whatever transpires...
-**Linton:** ... it shall all be as Catherine willed.
+**Outis:** Coś ty zrobił z tą rezydencją?
+**Linton:** To nie ja… osobiście przy niej majstrowałem. Myślisz, że panicz z Rodu Edgarów, który całe życie trzymał się z dala od warsztatów i inżynierii, wiedziałby, jak przebudować dom?
+**Linton:** Ja… tylko ją sfinansowałem. Przebudową zajmował się ktoś inny.
+**Linton:** Przedstawili mi się jako ludzie, którzy kiedyś należeli do organizacji zwanej… Serdecznym Palcem.
+**Ryōshū:** …Ha.
+**Rodion:** Serdeczny Palec…? Czy nie mówili, że Dead Rabbits też przeciągnął na swoją stronę Serdeczny Palec?
+**Heathcliff:** Sprowadziłeś tu tych typów… i co ty, do cholery, kombinujesz?
+**Linton:** Nie wiem… Ja… nie przejmowałem się zbytnio, jak dokładnie przebudowują rezydencję. Gdyby brat się dowiedział, od razu próbowałby mnie zabić… ale było mi wszystko jedno.
+**Ishmael:** A jak zdobyłeś Złotą Gałąź? Zwykły człowiek nie ma szans, żeby…
+**Linton:** Żadnych. Ale nasz Ród Edgarów ma sporo odłożonych pieniędzy.
+**Linton:** Kiedy najstarszy brat odszedł z rodu, większość majątku przypadła mnie. To jedyna z moich rzeczy, która mi się podobała. Choć na Złotą Gałąź… prawie wszystko… wydałem… Khe, khe…
+Linton raz po raz zanosił się kaszlem i z trudem kończył zdania.
+Wyglądało na to, że dręczy go nie tyle dotychczasowa walka, ile wątła z natury konstytucja.
+**Don Quixote:** Nazwisko Edgar… wydaje mi się, żem je widziała w tym magazynie o Fikserach… Czyżby…
+**Heathcliff:** Ha… Takiemu cherlakowi to nawet nie ma co więcej mówić.
+**Heathcliff:** Co się stało… z Catherine. Tylko to mi powiedz.
+**Linton:** Myślisz… że masz prawo wtrącać się w sprawy między mną a moją żoną?
+**Heathcliff:** Nie gadaj tak. Cholera, i nie używaj tego słowa, jakbyś się nim popisywał…!
+**Linton:** Byliśmy małżeństwem. De facto i de iure.
+**Linton:** Byłem mężem Catherine, mieszkaliśmy pod jednym dachem i wspólnie prowadziliśmy dom.
+**Heathcliff:** …
+**Linton:** Tak, mąż. Ty nigdy w życiu nie usłyszysz, jak ktoś tak o tobie mówi… prawda?
+**Linton:** Trudno się dziwić. Kto oddałby wszystko… jakiemuś obdartusowi przygarniętemu z Zaułków… Khe, khe.
+**Heathcliff:** …Mówiłem wyraźnie, żebyś mnie nie prowokował.
+**Heathcliff:** Wyraźnie… Kh, cholera…
+Heathcliff przez chwilę milczał; zranił go tak mocno, że chyba nawet nie miał siły się porządnie odgryźć.
+Milczenie Heathcliffa jakby dodało Lintonowi odwagi, bo mówił dalej.
+**Linton:** To ty pierwszy ją zostawiłeś… ale może i dobrze się stało.
+**Linton:** Gdyby nie to… Catherine zostawiłaby cię pierwsza. Na pewno by się tobą znudziła!
+**Heathcliff:** Że niby… znudziłaby się mną?
+**Catherine:** Zrobiłeś to celowo, Lintonie?
+**Linton:** Ale co?
+**Catherine:** Specjalnie zaczepiłeś przed chwilą Heathcliffa. Żeby go tak rozjuszyć, że nie wytrzyma i się na ciebie rzuci.
+**Linton:** Nie! Wcale go nie zaczepiałem. Tylko coś tam mruknąłem do Hindleya.
+**Linton:** Zresztą, przyznaj, to śmieszne. Spójrz na te kudły. A ten strój?
+**Catherine:** Jak sobie pójdziesz, on dostanie lanie. I co teraz?!
+**Linton:** Nie, wcale nie!
+**Catherine:** Nie płacz, Lintonie! Wiesz, jak mi przykro, kiedy płaczesz?
+Linton celowo dręczy Heathcliffa.
+Kiedy brat obrzuca Heathcliffa wyzwiskami, Linton śmieje się za jego plecami, żeby było słychać, albo mruczy pod nosem, jakby się z nim zgadzał.
+A wtedy Heathcliff się na niego rzuca. Zawsze brakuje mu cierpliwości.
+Czemu ci, których kocham, nie mogą pokochać siebie nawzajem?
+**Catherine:** Lintonie, kochasz mnie, prawda?
+**Linton:** Oczywiście, Catherine.
+Skoro tak, to jak daleko jesteś w stanie się posunąć?
+Czym jest dla ciebie miłość?
+Skoro tak… skoro mnie kochasz.
+To może sprowadzisz z powrotem Heathcliffa?
+**Linton:** …Przed chwilą… ten pamiętnik…
+**Linton:** …dało się go przeczytać?
+Linton patrzył na otwarty pamiętnik i dyszał tak, że aż żal było patrzeć.
+Rapier wysunął mu się z dłoni i upadł na podłogę; widok był po prostu żałosny.
+**Heathcliff:** …No, jak widać.
+**Linton:** Kiedy sam go kartkowałem, były tam tylko plamy, nic więcej…
+**Linton:** Czemu ja nic nie widzę, a ty…
+**Linton:** …Ha.
+**Linton:** Czy to… twoja odpowiedź dla mnie, Catherine…
+**Linton:** Sam już nie wiem, czy mam jeszcze prawo was zatrzymywać…
+Linton na chwilę zamyka oczy i się cofa…
+Naciska gdzieś w kominku jakiś przycisk…
+Słychać szczęk uruchamianego mechanizmu, kominek się otwiera, a za nim widać schody, które zdają się prowadzić w dół.
+**Linton:** …
+Patrzy na nas z twarzą pustą, jakby się już ze wszystkim pogodził.
+**Nelly:** Panie Lintonie…
+**Ishmael:** Te schody prowadzą… do piwnicy? Co wy tam właściwie…
+**Linton:** Powiedzmy tylko… że przygotowuję zaproszenie dla nowego gościa.
+**Linton:** Schodźcie. Cokolwiek zobaczycie… cokolwiek was spotka…
+**Linton:** …wszystko będzie wolą Catherine.
 
-### Etap 6-22 · Bezgłębna Piwnica
+### Etap 6-22 · Głęboka, głęboka piwnica
 
 *— Przed walką —*
 
-#### Wuthering Heights Basement Stairs
+#### Wuthering Heights - schody do piwnicy
 
-This staircase descended for much longer than we had anticipated. We couldn't even guess how far we were from the bottom.
-**Rodion:** Is there even an end to these stairs...?
-**Hong Lu:** I wonder if this depth was really that necessary? The servants must've had quite the hard time putting these stairs together.
-**Yi Sang:** If they operate under the identical mechanisms as our corridor, then there is a chance that they may not have been installed by hand.
-**Sinclair:** …….
-There is a dark look on Sinclair's face.
-... This is a grim reminder of our experience back in the basement of his mansion.
-**Sinclair:** This is... exactly what the basement at my home felt like.
-**Dante:** Sinclair, what happened back then... it still haunts you, doesn't it?
-**Sinclair:** Can't say that I've completely moved on from it...
-**Sinclair:** But... I'm moving forward, little... by little.
-**Dante:** ... Yeah. I can clearly see that.
-**Sinclair:** ... That's good. Sometimes, I'm not sure if I'm just imagining that I'm getting better.
-**Dante:** …….
-A sudden yet familiar sensation tickles my head.
-It is soon followed by a noise just as familiar.
-The unpleasant sound of something approaching, dragging itself across the floor...
-No... crawling...
-**Gregor:** Something's crawling this way... It can't be an Abnormality, can it? At a place like this?
-**Dante:** No, this is... it's gotta be...
+Schody, które miały się skończyć po paru krokach, ciągnęły się w dół bez końca.
+**Rodion:** Te schody nie mają końca…
+**Hong Lu:** Po co było kopać aż tak głęboko? Służba musiała się nieźle namęczyć.
+**Yi Sang:** Możliwe, że nikt nie budował ich stopień po stopniu. Jeśli działa tu ta sama zasada co w korytarzu…
+**Sinclair:** …
+Sinclair nie ma zbyt pogodnej miny.
+…Pewnie przez wspomnienie, jak schodziliśmy i szliśmy przez podobne miejsce.
+**Sinclair:** W piwnicy u mnie w domu… była dokładnie taka atmosfera.
+**Dante:** Dalej ci ciężko przez to, co się wtedy stało, prawda? …Sinclair.
+**Sinclair:** Nie mogę powiedzieć, że nie…
+**Sinclair:** Ale chyba powoli… bardzo powoli idę do przodu.
+**Dante:** …Tak. Też to widzę.
+**Sinclair:** …To dobrze. Bałem się, że tylko mnie się tak wydaje.
+**Dante:** …
+Skądś znajome wrażenie drażni mi wprost mózg.
+Zaraz potem słyszę dźwięk, który na pewno już kiedyś słyszałem.
+Coś się zbliża, szurając nieprzyjemnie po podłodze…
+Nie, pełznąc…
+**Gregor:** Chyba coś tu pełznie… Tylko nie mów, że Anomalia? W takim miejscu?
+**Dante:** Nie… to pewnie…
 **Sinclair:** …!
-**Faust:** The Peccatula.
-**Meursault:** However, this place does not appear to be the Lobotomy Corp. branch, nor does it appear to be connected to one as Sinclair's mansion was.
-**Faust:** Correct. The L Corp. branch in T Corp. is a fair distance away from this manor.
-**Meursault:** Causeless effects. I fail to see why this is happening.
-**Faust:** As always, even in seemingly inexplicable circumstances such as this, laws of causality remain constant. There is always a cause to an effect.
-**Meursault:** ... Understood.
-**Ishmael:** Well...
-**Ishmael:** I guess we'll find out what that 'cause' is at the end of this stairwell.
+**Faust:** Peccatula.
+**Meursault:** To miejsce nie jest filią Lobotomy ani, jak rezydencja Sinclaira, przejściem połączonym z filią.
+**Faust:** Zgadza się. Filia w T Corp. leży daleko stąd.
+**Meursault:** Skutek bez przyczyny. Nie rozumiem, czemu tak się dzieje.
+**Faust:** Jak zawsze, nawet w sytuacjach niezrozumiałych przyczyna zawsze się znajdowała.
+**Meursault:** …Przyjąłem.
+**Ishmael:** No…
+**Ishmael:** Przyczynę pewnie poznamy, jak zejdziemy na sam dół piwnicy.
 
-### Etap 6-23 · Bezgłębna Piwnica 2
+### Etap 6-23 · Głęboka, głęboka piwnica 2
 
 *— Po walce —*
 
-#### Wuthering Heights Basement Entrance
+#### Wuthering Heights - wejście do piwnicy
 
-**Gregor:** I haven't the faintest idea as to who might be behind this, but...
-**Gregor:** ... man, someone really doesn't want us reaching the basement.
-**Gregor:** We're finding more and more Peccatula the closer we get to the entrance.
-**Sinclair:** Since we haven't come across any other entrances on our way down... I guess the only place they could be coming from is the basement.
-**Rodion:** What... the heck are they keeping in this basement...?
-**Gregor:** Don't the rich families with big mansions usually keep basements for...
-**Gregor:** ... fancy, classy stuff like fermenting some good whiskey?
-**Rodion:** They also use 'em for storing treasures... Hehe, I have many fond memories of raiding their basements.
-**Hong Lu:** Hmm... It probably depends on the family, but if a rich family wanted to hide something they're doing, they'd do it in the basement.
-**Rodion:** Can you check the diary again, Heath? Maybe something new appeared on the pages like it did earlier.
-**Heathcliff:** It can't possibly be that easy. This is just a diary, nothing more. You can ask these papers all you want, but—
-**Heathcliff:** …….
-**Dante:** ... Is there something wrong with the diary, Heathcliff?
-**Heathcliff:** I felt an odd sensation earlier. I dismissed it, thought it was just the chills.
-**Heathcliff:** But I just felt it again.
-**Heathcliff:** This diary... I ain't even sure how to put it... haah. The point is, I just had the strangest sensation.
-**Heathcliff:** The same feeling I felt earlier when that glass window suddenly shattered all on its own.
-**Faust:** …….
-**Faust:** Heathcliff, if I may...
-**Heathcliff:** I know! I know I must sound like I've gone barmy. But...
-**Faust:** No, Heathcliff. It appears rather obvious that the ink used to write the entries was not an ordinary ink.
-**Faust:** There is a small chance that your 'suspicions' may be true. That is what I believe.
-**Ishmael:** What are you two even talking about...?
-**Faust:** I would like to recommend that you open the diary yourself, Heathcliff.
-**Heathcliff:** …….
-Heathcliff opened the diary with a somber expression...
-... and once again, the ink stains on the page had transformed into a series of legible alphabets.
+**Gregor:** Nie wiem, kto to urządził…
+**Gregor:** Uch, ale chyba za wszelką cenę nie chce nas wpuścić do piwnicy…
+**Gregor:** Im bliżej wejścia, tym więcej tych Peccatula.
+**Sinclair:** Innego przejścia tu nie ma… więc trzeba założyć, że cały czas ciągną z piwnicy.
+**Rodion:** Co oni… w tej piwnicy ukrywają…
+**Gregor:** Ale zwykle… jak się w takiej wielkiej rezydencji… robi piwnicę…
+**Gregor:** To chyba po to, nie? Żeby pędzić dobrą whisky i ją leżakować…
+**Rodion:** Albo trzymać tam cenne rzeczy, taki skarbczyk… Hi, hi, nieźle się je czyściło.
+**Hong Lu:** Hm… w każdym bogatym domu pewnie jest inaczej… ale do tworzenia czegoś, co chce się ukryć, piwnica nadaje się najlepiej.
+**Rodion:** Heath. Otwórz jeszcze raz ten pamiętnik. Może znowu pokazało się coś, czego wcześniej nie było widać?
+**Heathcliff:** To nie może być takie proste! To tylko pamiętnik. Możesz go pytać do woli, czemu mamy iść do piwnicy, a i tak…
+**Heathcliff:** …
+**Dante:** Heathcliff, czemu nagle tak się wpatrujesz w ten pamiętnik?
+**Heathcliff:** Wcześniej… machnąłem na to ręką, bo myślałem, że mi się wydaje.
+**Heathcliff:** Ale znowu to poczułem.
+**Heathcliff:** Ten pamiętnik, co go trzymam. Jak to powiedzieć… Ha, w każdym razie poczułem coś dziwnego.
+**Heathcliff:** Podobnie było wtedy, jak pękła ta szyba i się przestraszyliśmy.
+**Faust:** …
+**Faust:** Heathcliff, czy przypadkiem.
+**Heathcliff:** Wiem! Brzmi, jakbym zwariował, nie?! Ale…
+**Faust:** Nie, Heathcliff. Ten pamiętnik nie został po prostu zapisany zwykłym atramentem.
+**Faust:** Uważam, że to ‘przypuszczenie’, o którym pan myśli, może być prawdą.
+**Ishmael:** O czym wy w ogóle mówicie, oboje…
+**Faust:** Radziłabym, żeby otworzył go pan sam, Heathcliff.
+**Heathcliff:** …
+Heathcliff z zaciętą twarzą otworzył pamiętnik…
+…i znowu strona pokryta plamami, jakby nigdy nic, zamieniła się w rzędy liter.
 XX/XX
-I once had a dream.
-A dream of my own death, or an eternal slumber.
-I found myself in heaven upon my waking.
-It was just as it was described in the books. I was surrounded by angels who sang a song for me.
-But at that moment, I also understood that I belonged elsewhere.
-I cried and pleaded with the angels to send me back...
-And the angels were so furious that they cast me out from heaven back into the middle of the violet flowers on top of Wuthering Heights.
-Only then did I truly awake in this world, sobbing for joy.
-Now that I reminisce upon that memory...
-... I no longer believe that it was a mere dream.
-It was just as real as the ghost from my youth that I have seen haunting this very manor...
-Yes. If we were in heaven, we shall be eternally miserable.
-Thus we must embrace the encroaching sins and descend into the world beneath.
-**Sinclair:** Here it is again. The 'we'...
-**Ishmael:** Most diaries are written in first person. Do you know anything about this, Heathcliff?
-**Heathcliff:** No... She's never once mentioned this dream to me.
-**Yi Sang:** Though it may be baseless conjecture...
-**Yi Sang:** But to say that we must "embrace the encroaching sins and descend into the world beneath"...
-**Yi Sang:** ... Perhaps the diary means to instruct us to face the Peccatula and continue to descend into the basement.
-**Heathcliff:** You're saying that Catherine... planned all this?
-**Yi Sang:** Mm. Though I remain uncertain if this is what Miss Faust had implied earlier, yet...
-**Yi Sang:** ... Heathcliff, did it not appear to you that the diary is answering directly to your beckoning?
-**Heathcliff:** ... Right, it's not just me who felt that, then?
-**Sinclair:** Miss Catherine, she...
-**Sinclair:** I don't want to speak so ill of the dead, but she seems a bit...
-**Nelly:** Yes, she was quite the character. And she could be a tad frightening, from time to time.
-**Heathcliff:** ... Nelly. Linton said... something about my letters being burned at the incinerator, didn't he?
-**Heathcliff:** You think he's really the prick who nicked all my letters before they reached Cathy?
-**Nelly:** Well... I wouldn't put such behavior beyond Master Linton.
-**Heathcliff:** …….
+Miałam kiedyś sen.
+Że nagle umarłam albo zapadłam w wieczny sen…
+…i kiedy otworzyłam oczy, byłam w niebie.
+Dokładnie takim jak w książkach. Wokół mnie śpiewały anioły.
+Ale zaraz też zrozumiałam, że to nie jest moje miejsce.
+Szlochałam i błagałam anioły, żeby odesłały mnie z powrotem…
+…a anioły rozgniewały się okropnie i strąciły mnie na sam szczyt Wuthering Heights, porośnięty fioletowymi kwiatami.
+Dopiero wtedy obudziłam się, płacząc z radości.
+I… teraz, kiedy to wspominam…
+…nie myślę już, że to był tylko sen.
+Tak samo jak to, że od dziecka widywałam w tej rezydencji ducha, wcale nie było moim wymysłem…
+Tak, w niebie bylibyśmy bezgranicznie nieszczęśliwi.
+Dlatego nie pozostaje nic innego, jak przyjąć nadciągające grzechy i schodzić coraz niżej, na samo dno.
+**Sinclair:** Tu też to jest. ‘My’…
+**Ishmael:** W pamiętnikach zwykle pisze się w pierwszej osobie. Nic ci to nie mówi, Heathcliff?
+**Heathcliff:** Nie wiem… Pierwszy raz słyszę o tym śnie.
+**Yi Sang:** Może to czcze domysły…
+**Yi Sang:** …lecz słowa “przyjąć nadciągające grzechy i schodzić coraz niżej, na samo dno”…
+**Yi Sang:** …brzmią dla mnie, jakby kazano nam pokonać wszystkie te Peccatula i iść dalej, do piwnicy.
+**Heathcliff:** Chcesz powiedzieć, że Catherine… przygotowała to wszystko?
+**Yi Sang:** Hmm. Nie wiem też, czy to właśnie miała na myśli panna Faust, lecz…
+**Yi Sang:** Panie Heathcliffie… czyż nie wydaje się panu, że pamiętnik odpowiedział, bo pan go wezwał?
+**Heathcliff:** …Czyli nie tylko mnie się tak wydaje, co?
+**Sinclair:** Ta pani Catherine…
+**Sinclair:** Nie wiem, czy wypada tak mówić o zmarłej, ale była trochę…
+**Nelly:** Tak, czasem bywała zwariowana, a przy tym aż ciarki przechodziły.
+**Heathcliff:** …Nelly, przecież ten… Linton mówił, że widział moje listy w spalarni.
+**Heathcliff:** Myślisz, że to ten gnój… przechwytywał wszystkie moje listy?
+**Nelly:** Tak, pan Linton… mógł coś takiego zrobić, nie zdziwiłabym się.
+**Heathcliff:** …
 
-### Etap 6-24 · Szklane Kapsuły
-
-*— Przed walką —*
-
-#### Wuthering Heights Basement
-
-**Yi Sang:** …….
-**Ryōshū:** What an ostentatious production.
-**Sinclair:** ... Is everyone seeing this?
-**Sinclair:** There are people... in those glass tubes. Their eyes are closed... no, some of them are open...
-**Sinclair:** Are they... dead?
-**Rodion:** Dead or alive, it doesn't make sense either way. I just don't understand why there's something like this under this manor...?
-The room was filled with rows upon rows of mysterious glass pods, each housing a completely still person inside.
-**Meursault:** ... They are all dressed in different garbs. I don't see any recognizable age or gender patterns among them.
-**Meursault:** Recall that large-scale cases of missing persons have been sweeping T Corp. lately.
-**Meursault:** Then...
-**Nelly:** T-there! Is that the Golden Bough you were searching for...?
-At the end of the basement was a woman lying inside a coffin...
-**Heathcliff:** CATHY!!!
-... and Heathcliff was the only one who immediately recognized her face. She appeared to be at peace, as though in a pleasant dream.
-**Outis:** ... Look. There are machines attached to her coffin.
-**Meursault:** Mm. I see two levers, both pointed downward.
-Attached to the coffin was a Golden Bough, shimmering with the golden light we'd grown familiar with.
-**Heathcliff:** Cathy... Cathy, wait for me!
-The room, the glass pods, the chaos... none of it seemed to register for Heathcliff. He began sprinting toward the coffin like a madman.
-**Dante:** ... Don Quixote?
-Don Quixote, who I was ready to see sprinting alongside Heathcliff, was standing still, aghast.
-**Don Quixote:** There... there ought to have been a misunderstanding...
-**Dante:** A misunderstanding?
-**Ishmael:** What misunderstanding? Those people in the pods are clearly the same people who were kidnapped at T Corp.
-**Don Quixote:** Lo, at those who stand flanking the machines...
-**Don Quixote:** We have seen them afore at the manor, have we not?
-**Don Quixote:** ... Fixers of the Öufi Association.
-**Don Quixote:** H-honorable sirs and ladies.
-**Öufi Assoc. Director** (*Öufi*): …….
-**Don Quixote:** Oft was I told that I am rather ignorant with the goings of the world and my surroundings, so I wish not to so carelessly assume...
-**Don Quixote:** Thus I must implore thee to answer us.
-**Heathcliff:** All of you... out of my way. Now.
-**Öufi Assoc. Director:** This area is off limits.
-**Heathcliff:** Off limits...?
-**Heathcliff:** She's there. I can see Catherine right there, before my eyes.
-**Heathcliff:** I won't let you fucks stand between us.
-**Öufi Assoc. Director:** …….
-**Öufi Assoc. Director:** Didn't expect them to get here so soon... well, we need to buy some more time.
-**Öufi Assoc. Director:** Unlease the dregs.
-The Fixers began fiddling with the lab machines...
-
-### Etap 6-25 · Imitacje
+### Etap 6-24 · Szklane kapsuły
 
 *— Przed walką —*
 
-#### Wuthering Heights Basement
+#### Wuthering Heights - piwnica
 
-**Faust:** This is...
+**Yi Sang:** …
+**Ryōshū:** Z rozmachem to urządzili.
+**Sinclair:** …Widzicie to wszyscy?
+**Sinclair:** W tych szklanych kapsułach… są ludzie… z zamkniętymi… albo otwartymi oczami…
+**Sinclair:** Czy oni… nie żyją?
+**Rodion:** Żywi czy martwi, jedno i drugie nie ma sensu. Po co w rezydencji coś takiego…
+Ciasno ustawione, nie wiadomo do czego służące kapsuły. W środku leżeli bez ruchu zupełnie obcy ludzie.
+**Meursault:** …Każdy ubrany inaczej, wiek i płeć również różne.
+**Meursault:** Słyszałem też, że w T Corp. dochodzi do masowych zaginięć.
+**Meursault:** W takim razie…
+**Nelly:** T-tam! Czy to… ta Złota Gałąź, której państwo szukali?
+Na samym końcu w trumnie leżała kobieta…
+**Heathcliff:** Cathy!!!
+Tylko Heathcliff rozpoznał z daleka tę spokojną, jakby rozmarzoną twarz.
+**Outis:** …Widzicie? Te mechanizmy podłączone do trumny.
+**Meursault:** Hm. Widzę dwie dźwignie skierowane w dół.
+Złota Gałąź zamontowana w trumnie lśniła znajomym blaskiem.
+**Heathcliff:** Cathy… Cathy, zaczekaj!
+Heathcliff, jakby nie docierało do niego nic z tego, co widział i słyszał… rzucił się jak szaleniec w stronę trumny.
+**Dante:** …Don Quixote?
+Tymczasem Don Quixote, która z pewnością powinna popędzić za nim, stoi osłupiała i coś mamrocze.
+**Don Quixote:** To… to musi być jakieś wielkie nieporozumienie…
+**Dante:** Nieporozumienie?
+**Ishmael:** Ludzie, którzy zaginęli w T Corp., najwyraźniej są uwięzieni tu, w piwnicy. Jakie znowu nieporozumienie?
+**Don Quixote:** Spójrzcie, ci, co stoją przy maszynach…
+**Don Quixote:** …czyż nie widzieliśmy ich w rezydencji?
+**Don Quixote:** Mości państwo… ze Stowarzyszenia Öufi.
+**Don Quixote:** M… mości państwo.
+**Dyrektor Stowarzyszenia Öufi** (*Öufi*): …
+**Don Quixote:** Ja… nieraz słyszałam, że nie znam się na świecie i nie umiem czytać między wierszami. Przeto nie chcę pochopnie niczego źle zrozumieć…
+**Don Quixote:** Toteż raczcie… raczcie mi, proszę, odpowiedzieć.
+**Heathcliff:** Wy, co mi tam zagradzacie drogę… z drogi, już.
+**Dyrektor Stowarzyszenia Öufi:** Wstęp tutaj jest zabroniony.
+**Heathcliff:** Zabroniony…?
+**Heathcliff:** Tam, tuż przede mną… widzę Catherine.
+**Heathcliff:** Myślicie, że wy, gnoje, zabronicie mi iść do Cathy?
+**Dyrektor Stowarzyszenia Öufi:** …
+**Dyrektor Stowarzyszenia Öufi:** Nie spodziewaliśmy się, że tak szybko tu dotrą… No cóż, jeszcze nie czas.
+**Dyrektor Stowarzyszenia Öufi:** Wypuścić produkty uboczne.
+Kiedy zaczęli przestawiać coś w aparaturze laboratorium…
+
+### Etap 6-25 · Podróbki
+
+*— Przed walką —*
+
+#### Wuthering Heights - piwnica
+
+**Faust:** To…
 **Sinclair:** …!
-**Sinclair:** They're crawling out of the pods! The pods that people are trapped in...!
-**Sinclair:** N-no...! This shouldn't be happening...! Why are the Peccatula...!
-**Yi Sang:** ... Miss Faust.
-**Faust:** Speak.
-**Yi Sang:** I am certain that you, with your gift of omniscience and brilliance... already hold the knowledge the rest are not privy to.
-**Yi Sang:** Yet you have deemed that there must be some things better left unuttered, thus you have not shared with us all that you know.
-**Yi Sang:** So allow me to ask first.
-**Yi Sang:** As this sight is all too familiar to my eyes.
-**Faust:** …….
-**Yi Sang:** I wish to hear your opinion on my conjecture, in case that I am found to be incorrect.
-**Yi Sang:** This is an experiment on the subject of 'humanity', is it not?
-**Faust:** ... Faust explains that the purpose of this experiment is to use the energy stored within the Golden Bough to utilize every strand of possibility. It is but one of many experiments made possible using the Golden Bough's powers.
-**Faust:** To be more precise, it is... it is an experiment to birth a human...? It is an experiment to create a certain kind of human.
-**Faust:** If we were to cast a wider net of possibilities... it can be assumed that this basement is merely an engine room where the power source is activated...
-**Faust:** ... and that the entire manor itself has become a laboratory of its own.
-**Dante:** ... Sometimes, Faust looks like she's pausing to look at something before speaking.
-**Yi Sang:** …….
-**Hong Lu:** Does any of this resemble what you've seen before, Yi Sang?
-**Yi Sang:** Resemble? Nay... they lie plainly before me.
-**Yi Sang:** The machines of my very own design, my very research.
-**Yi Sang:** This... is not what I had hoped my research would be used for. Not for such hideous purposes, not to exploit humans... not to 'produce' them...
-**Ishmael:** ... You're turning pale.
-**Ishmael:** ... The fact that your research is being misused... isn't the only problem, is it?
-**Hong Lu:** Oh... is there something that you fear, Yi Sang?
-**Yi Sang:** …….
-**Yi Sang:** What I fear...
-**Yi Sang:** Though parts of these machines are of my design, none of these could have been... Nay, I could not have, not without the assistance from my fellows...
-**Yi Sang:** Not without...
-Yi Sang falls silent, unable to finish his sentence. He faces forward.
-**Dante:** That man is…
-**???:** …….
-**Yi Sang:** ... You have recognized me long ago, have you not?
-**Yi Sang:** Do not stand there in silence; utter aught to me.
-**???:** What better response is there for you than my utter silence...
-**???:** ... when the customary greetings, words of antagonism, and inquiries about your well-being all feel so inappropriate?
-**???:** This is no different from how you had always remained a close fellow of silence then... no?
-**Yi Sang:** If you can speak so placidly, surrounded betwixt these abominable horrors...
-**Yi Sang:** ... then you must have always been a part of this.
+**Sinclair:** Wypełzają z kapsuł, w których są uwięzieni ludzie…!
+**Sinclair:** T-to przecież nie może tak być… Czemu Peccatula…
+**Yi Sang:** …Panno Faust.
+**Faust:** Słucham.
+**Yi Sang:** Pani, najzdolniejsza z nas, przenikająca wszystko na wskroś… zapewne wie to doskonale.
+**Yi Sang:** Lecz wiele jest rzeczy, które, choć się je zna, nie godzi się wypowiadać, toteż pani nie mówiła o nich pierwsza.
+**Yi Sang:** Pozwolę więc sobie zacząć.
+**Yi Sang:** Albowiem ten widok wcale nie jest mi obcy.
+**Faust:** …
+**Yi Sang:** Chciałbym usłyszeć pani zdanie… na wypadek, gdybym się mylił.
+**Yi Sang:** Czyż przedmiotem tego eksperymentu nie jest człowiek?
+**Faust:** …Według Faust ten eksperyment ma zaprząc wszystkie możliwości spośród niezliczonych sposobów, na jakie da się wykorzystać moc Złotej Gałęzi.
+**Faust:** Eksperyment, który ma… zrodzić człowieka? Podobno ma stworzyć pewien rodzaj człowieka.
+**Faust:** A gdyby rozważyć jeszcze szerszy wachlarz możliwości… ta piwnica to tylko miejsce, w którym uruchamia się zasilanie…
+**Faust:** …a sama rezydencja stała się jednym wielkim laboratorium.
+**Dante:** …Czasem mam wrażenie, że Faust, zanim coś powie, najpierw coś sobie podgląda.
+**Yi Sang:** …
+**Hong Lu:** Co wydaje się panu znajome, panie Yi Sang?
+**Yi Sang:** Nie wydaje się… Ja to widzę.
+**Yi Sang:** Urządzenia, które sam projektowałem i badałem.
+**Yi Sang:** Nie po to je badałem, by służyły czemuś takiemu. Nie po to, by zużywać ludzi… a tym bardziej ich wytwarzać… nie dla tak potwornych celów.
+**Ishmael:** …Jest pan bardzo blady.
+**Ishmael:** Czyli… problem nie polega tylko na tym, że ktoś tak wykorzystuje pana badania?
+**Hong Lu:** Ach… jest coś jeszcze straszniejszego, panie Yi Sang?
+**Yi Sang:** …
+**Yi Sang:** Lękam się tego, że…
+**Yi Sang:** …choć część z nich zaprojektowałem sam… nigdy nie zdołałbym tego dokonać bez pomocy moich ówczesnych przyjaciół…
+**Yi Sang:** Nigdy…
+Nie kończąc zdania, Yi Sang patrzy przed siebie.
+**Dante:** Ten człowiek…
+**???:** …
+**Yi Sang:** …Czyż nie poznałeś mnie już dawno?
+**Yi Sang:** Powiedz cokolwiek.
+**???:** Że miło cię widzieć, że niemiło, pytanie, jak ci się wiedzie…
+**???:** Wszystko to nieznośnie niezręczne. Nie ma więc lepszej odpowiedzi niż milczenie.
+**???:** Tak jak ty w tamtych czasach trzymałeś się blisko milczenia… prawda?
+**Yi Sang:** Jeśli patrząc na to wszystko, potrafisz mówić tak spokojnie…
+**Yi Sang:** …to musiałeś przyglądać się temu od dawna.
 **Yi Sang:** Aseah.
-**Aseah** (*???*): Well... it was not by my sole volition.
-**Aseah:** You must already know that I am not one for such grandiose ambition.
-**???** (*Öufi? The Ring?*): Hey, you shouldn't reveal yourself just like—!
-**Aseah:** They are already all aware of who we are. To hurriedly hide in the shadows when the light has already shined upon us is an unsightly cowardice.
-**???:** We are getting tired of playing by your whims. We will make sure that they will hear of everything that has happened—
-**Ryōshū:** Oh, 'they'? Interesting, who might this 'they' be? Docents? Or Maestros?
-**Rodion:** What are you talking about, Ryōshū? They're...
-**Ryōshū:** I did say that there was something off about them.
-I remember Ryōshū telling the Öufi Association Fixers to stop. That there was something off about them.
-Then...
-**Ryōshū:** They're not Öufi.
-**Ryōshū:** They're nothing but cheap imitations.
-**Don Quixote:** Huh?!
+**Aseah** (*???*): Cóż… nie wynikło to wyłącznie z mojej decyzji.
+**Aseah:** Przecież wiesz. Nigdy nie byłem człowiekiem aż takich ambicji.
+**???** (*Öufi? Serdeczny Palec?*): Hej, nie pokazuj tak twarzy…!
+**Aseah:** Skoro wszystko już wyszło na jaw, po co tak gorączkowo się chować? To żałosne.
+**???:** Mamy cię już serdecznie dość. Tym razem na pewno złożymy im pełny raport…
+**Ryōshū:** Im, powiadasz. Ciekawe. Docentom? Czy może Maestro?
+**Rodion:** Co ty mówisz, Ryōshū? Przecież te nazwy…
+**Ryōshū:** Mówiłam. Coś z nimi jest nie tak.
+Przypomniało mi się, jak Ryōshū nabrała podejrzeń na widok Fikserów Öufi w rezydencji.
+Czyli…
+**Ryōshū:** To nie Öufi.
+**Ryōshū:** Tanie podróbki.
+**Don Quixote:** Ehę?!
 
-### Etap 6-28 · Stęskniona Twarz
+### Etap 6-28 · Utęskniona twarz
 
 *— Przed walką —*
 
-#### Wuthering Heights Basement
+#### Wuthering Heights - piwnica
 
-**Researcher?** (*Öufi? The Ring?*): You... you were to be sacrificed for the ritual in this laboratory. You should never have been down here...
-**Researcher?:** You are ruining our plans. Who sent you down here?
-**Rodion:** Well, I don't know if you guys will believe what we've got to say, but it was a diary.
-**Yi Sang:** Aseah... stop. Please.
-**Yi Sang:** Why do the faces of those I once longed to see... appear at such unexpected times, only to depart in such a hurry? I...
-**Aseah** (*???*): You do remember, do you not?
-**Aseah:** That I never had any talent in fisticuffs. Well, perhaps I may one day allow myself to use the Mirror as you do.
-**Aseah:** ... This experiment would have been a tad more entertaining had you been here beside me all along.
-**Aseah:** Do not be so sorry for the brevity of this reunion, dear old friend. We shall see one another again in due time.
-**Aseah:** Regrettably, I must make my exit. I rarely ever leave work on time, for I wear so many hats.
+**Badacz?** (*Öufi? Serdeczny Palec?*): Mieliście przecież… posłużyć jako materiał do rytuału w tym laboratorium. Rozsądnie byłoby siedzieć grzecznie na górze, w rezydencji.
+**Badacz?:** Psujecie nam plany. Kto was tu przysłał?
+**Rodion:** Jak powiem, że pamiętnik… to uwierzycie?
+**Yi Sang:** Przestań… Aseah.
+**Yi Sang:** Czemu twarze, za którymi tęskniłem… zawsze zjawiają się, gdy się ich nie spodziewam, i pierwsze rzucają się do ucieczki… Ja…
+**Aseah** (*???*): Przecież wiesz.
+**Aseah:** Do bijatyki nigdy się nie nadawałem. Choć może kiedyś i ja spróbuję używać Lustra, jak ty…
+**Aseah:** Gdybyś był tu ze mną od początku… może byłoby nieco zabawniej.
+**Aseah:** Nie żałuj, stary przyjacielu. Wkrótce znów się zobaczymy.
+**Aseah:** Na mnie już czas. Odpowiadam za robotę wielu ludzi, rzadko wychodzę z pracy o czasie.
 
-### Etap 6-29 · Imitacje 4
+### Etap 6-29 · Podróbki 4
 
 *— Po walce —*
 
-#### Wuthering Heights Basement
+#### Wuthering Heights - piwnica
 
-Ryōshū stops one of the fleeing enemies with a swift swing of her scabbard.
-**Badacz** (*Öufi? The Ring?*): Ugh...
-**Ryōshū:** I normally couldn't give any less of a crap about what kind of art the Ring makes.
-**Ryōshū:** But this one... I find this one quite interesting.
-**Ryōshū:** The Ring playing at being the Öufi... What is this, some kind of pop art?
-**Rodion:** They're... the Ring?
-**Dante:** What's the Ring? The Middle's neighbor, or something?
-**Rodion:** Neighbor... ha ha. Yeah, I don't really know much about them. What I do know is that they are all at least halfway insane. Obsessed with what's beautiful and all that...
-**Ryōshū:** They run their own gallery and display their own art, but none of their work is quite to my taste.
-**Badacz:** How... pitiful... you... do not understand the true philosophical beauty of Pointillism...
-**Ryōshū:** Is a Maestro involved in this? Where are they?
-**Badacz:** A Maestro wouldn't bother to be in a place like this, would they...? Besides, we're not even a part of the Ring anymore.
-**Ryōshū:** Then what are you?
-**Badacz:** Ahahahahaha! You think I'd tell you that so easi—
-Heathcliff tore the man's head clean off with a full swing of his club.
-None of this chaos mattered to him.
-Only the coffin he was walking toward mattered.
-Catherine's coffin.
+Ryōshū błyskawicznie wymachuje pochwą miecza i bez trudu powala jednego z uciekających.
+**Badacz** (*Öufi? Serdeczny Palec?*): Ugh…
+**Ryōshū:** Nie obchodziło mnie, jaką sztukę na co dzień uprawiacie.
+**Ryōshū:** Ale to dzieło trochę mnie zainteresowało.
+**Ryōshū:** Serdeczny Palec udający Öufi. Pop-art w roli tematu?
+**Rodion:** Oni… są z Serdecznego Palca?
+**Dante:** Serdeczny Palec to co? Sąsiad… Środkowego?
+**Rodion:** Sąsiad… ha, ha. Sama za wiele nie wiem, ale to banda na wpół szalona. Dla wszystkiego, co piękne, tracą głowę…
+**Ryōshū:** Prowadzą własne galerie, wystawiają własne dzieła, ale nic z tego nie jest w moim guście.
+**Badacz:** Żało…sne… Nie pojmować… estetyki pointylizmu…
+**Ryōshū:** Maczał w tym palce Maestro? Gdzie?
+**Badacz:** Myślisz, że ktoś taki bywałby w takim miejscu… Zresztą my już nie należymy do Serdecznego Palca.
+**Ryōshū:** To do czego?
+**Badacz:** Myślisz, że ci tak po prostu…
+Heathcliff uderzył go w łeb, aż ten w pół słowa poleciał do tyłu.
+Nie zwracał najmniejszej uwagi na całe to zamieszanie.
+Szedł tylko przed siebie, w stronę trumny.
+Trumny, w której leżała Catherine.
 
-### Etap 6-30 · Źle Zapięty Guzik
+### Etap 6-30 · Źle zapięty guzik
 
 *— Przed walką —*
 
-#### Wuthering Heights Basement
+#### Wuthering Heights - piwnica
 
 **Nelly:** Heathcliff!
-**Ryōshū:** Tsk... and it was just starting to get interesting.
-**Dante:** ... What are you going to do, Heathcliff?!
-**Heathcliff:** Obvious, innit? I'm going to get Cathy out of there. Out of that experiment pod, a machine, a coffin... whatever it is.
-**Dante:** But what about...
-**Heathcliff:** But what about all those people in the glass pods...?
-**Heathcliff:** ... Don't think you can stop me with your meaningless pleas.
-**Heathcliff:** You already know what a heartless bastard I am. You know how much I've been waiting for this moment.
-**Nelly:** Heathcliff...
-**Ishmael:** W-wait. Give us some time. There has to be a way to shut down the power supply.
-**Ishmael:** Then we'll pick up the Golden Bough from this coffin, then—
-**Heathcliff:** DON'T! Don't lecture me! Don't you even try. Do you really think you can change my mind?
-**Ishmael:** …….
-... Maybe this is the time to beat the sense back into him, like we discussed earlier on the bus.
-And that's when...
-**Hindley:** I knew it... You were all nothing but a band of thieves, eh...? Coming to pilfer my home...
-**Nelly:** Mister Hindley...!
-**Nelly:** You. What order did you give to the Dead Rabbits?
-**Heathcliff:** ... Boss.
-**Heathcliff:** Where have you been this whole time? Do you even have any idea the state the Dead Rabbits are in?
-**Heathcliff:** Not to mention the rumor I heard. They said that the Dead Rabbits were long—
-**Dead Rabbits Boss** (*T Corp. Gang*): Woah, Heathcliff. Take it easy, lad.
-**Hindley:** This was my home, dammit...
-**Hindley:** I nearly had that game. It was mine! If only that bloody bastard hadn't gotten that card...
-**Dead Rabbits Boss:** But... Mister Hindley.
-**Dead Rabbits Boss:** I did advise you that such problems require a deeper consideration.
-**Dead Rabbits Boss:** When everything suddenly starts going wrong in your life...
-**Dead Rabbits Boss:** ... the cause has got to be lurkin' somewhere, hidin' out of your sight.
-**Hindley:** ... Right. I've given it some thought.
-**Hindley:** I've given some thought to when or where everything went wrong.
-**Hindley:** And I see it now. The cause of all this misery...
-**Hindley:** It's because of that thing that everything went wrong.
-**Heathcliff:** …….
-**Hindley:** That day... that one bloody windy winter night.
-**Hindley:** When some lowlife, vagrant child arrived at my home, before my eyes, with the broken pieces of my violin.
-**Hindley:** That's when everything went wrong.
-**Hindley:** He should've died that day. Succumbed to frostbite, all alone...
-**Hindley:** ... in some colourless Backstreets shithole.
-**Dead Rabbits Boss:** ... Calm yourself, Mister Hindley.
-**Dead Rabbits Boss:** I've got to tell ya that I am runnin' rather low on manpower. There is no need to waste our strength against 'em.
-**Hindley:** No! I can handle them! I'll have you know that I—
-**Dead Rabbits Boss:** —have gone through several augmentation procedures and was sent to a boarding school by your father where you learned how to fight?
-Hindley glared at Matthew with a look of reproach for a moment, as though he was about to lash out at him for cutting his sentence short... then scoffed.
-**Hindley:** Haah... I was once... the master of this manor. Not like you lowlife hooligans who crawled in here, looking to reave what does not belong to you.
-**Hindley:** Stay out of my way, then.
-**Hindley:** I'm going to kill that mangy dog... I should've killed him when I had the chance.
+**Ryōshū:** Tch… akurat jak zaczynało się robić ciekawie.
+**Dante:** …Co zamierzasz, Heathcliff?
+**Heathcliff:** Chyba jasne. Wyciągnę Cathy. Z tej maszyny, czy to trumna, czy aparatura do eksperymentów…
+**Dante:** Ale…
+**Heathcliff:** Jak myślisz, że te brednie w stylu ‘a co z ludźmi w kapsułach’…
+**Heathcliff:** …coś na mnie podziałają, to się mylisz.
+**Heathcliff:** Chyba już wiesz, co ze mnie za typ i jak długo zaciskałem zęby.
+**Nelly:** Heathcliff…
+**Ishmael:** Z-zaraz. Jak dobrze poszukamy, na pewno znajdzie się sposób, żeby odciąć zasilanie.
+**Ishmael:** A potem zabierzemy Złotą Gałąź z tej trumny i…
+**Heathcliff:** …Nie tłumacz mi. Myślisz, że tym mnie przekonasz?
+**Ishmael:** …
+…Może to właśnie ta chwila, o której była mowa w autobusie: kiedy trzeba go powstrzymać, choćby rozbijając mu łeb.
+Kiedy tak myślałem…
+**Hindley:** No tak… wy też jesteście tylko bandą rabusiów, co przyszli ograbić ten dom…
+**Nelly:** Panie Hindley…!
+**Nelly:** Co pan każe wyprawiać tym Dead Rabbits?
+**Heathcliff:** …Szefie.
+**Heathcliff:** Gdzieś ty się podziewał? Wiesz, w jakim stanie łażą twoi Dead Rabbits?
+**Heathcliff:** Słyszałem nawet coś dziwnego. Że Dead Rabbits już dawno temu…
+**Szef Dead Rabbits** (*Gang T Corp.*): Hola, hola. Spokojnie, Heathcliff.
+**Hindley:** To był mój dom. Niech to szlag…
+**Hindley:** Gra była prawie wygrana. Gdyby ten cholerny gnój nie wyłożył nagle tej karty…
+**Szef Dead Rabbits:** Ale, panie Hindley…
+**Szef Dead Rabbits:** Przecież mówiłem panu, że takie sprawy trzeba głębiej przemyśleć.
+**Szef Dead Rabbits:** Jak życie nagle zaczyna się dziwnie sypać…
+**Szef Dead Rabbits:** …to przyczyna na pewno gdzieś się zaszyła i siedzi cichutko.
+**Hindley:** …Racja. Dobrze to sobie przemyślałem.
+**Hindley:** Kiedy i gdzie wszystko poszło nie tak.
+**Hindley:** Jeden guzik źle zapięty od samego początku… i przez niego jednego…
+**Hindley:** …wszystko się pokręciło.
+**Heathcliff:** …
+**Hindley:** Tamtego dnia… zimą, kiedy wiało jak diabli.
+**Hindley:** Kiedy przede mną zjawił się jakiś obdartus razem z kawałkami połamanych skrzypiec.
+**Hindley:** To był mój źle zapięty guzik.
+**Hindley:** Ten gnój powinien był wtedy po prostu zamarznąć na ulicy.
+**Hindley:** W tych Zaułkach bez żadnego koloru…
+**Szef Dead Rabbits:** …Proszę się uspokoić, panie Hindley.
+**Szef Dead Rabbits:** Mówię panu, mam teraz mało ludzi, nic dobrego nie wyjdzie z niepotrzebnej bijatyki z nimi.
+**Hindley:** Nie! Ktoś taki jak ja…!
+**Szef Dead Rabbits:** Nawet jeśli przeszedł pan kiedyś augmentacje, a ojciec wysłał pana do szkoły z internatem, gdzie wyszkolono pana do walki.
+Hindley spojrzał z wyrzutem na Matthew, jakby ten odebrał mu słowa z ust, a potem prychnął śmiechem.
+**Hindley:** Ha… Ja… byłem panem tej rezydencji. Nie jestem jak wy, hołota, co tu wpełzła, żeby się dobrać do tego domu.
+**Hindley:** Trzymajcie się za mną i tyle.
+**Hindley:** Bo tego gnoja muszę zabić sam… Dawno już powinienem był to zrobić.
 
-### Etap 6-31 · Czarna Trawa
+### Etap 6-31 · Czarna trawa
 
 *— Po walce —*
 
-#### Wuthering Heights Basement
+#### Wuthering Heights - piwnica
 
-**Hindley:** Gah... Agh... Shite...
-**Dead Rabbits Boss** (*T Corp. Gang*): Haha. What did I tell you, Mister Hindley? Again and again?
-**Dead Rabbits Boss:** Beware the obsidian grass.
-**Hindley:** ...!
-**Hindley:** You... You...!
-**Ishmael:** …….
-**Ishmael:** Wait, wasn't the Dead Rabbits boss supposed to be working for Hindley?
-**Ishmael:** So why...
-**Ishmael:** ... why does it look like he is provoking Hindley to fight us? Why is he trying to rile him up...?
-**Gregor:** And what's that about the obsidian grass?
-**Rodion:** Haha... Don'tcha get it?
-**Rodion:** He's talking about black clovers...
-**Rodion:** Like playing cards for poker. The shape and the color...
+**Hindley:** Kh… Khh… Cholera…
+**Szef Dead Rabbits** (*Gang T Corp.*): Ha, ha, panie Hindley. A nie mówiłem panu ile razy?
+**Szef Dead Rabbits:** Że trzeba uważać na czarną trawę.
+**Hindley:** …!
+**Hindley:** Ty… ty…
+**Ishmael:** …
+**Ishmael:** Czy szefa Dead Rabbits nie wynajął przypadkiem Hindley?
+**Ishmael:** To czemu wygląda to tak…
+**Ishmael:** …jakby podjudzał Hindleya, żeby walczył z nami i jeszcze bardziej się wściekał…
+**Gregor:** A ta czarna trawa to co ma niby znaczyć?
+**Rodion:** Ha, ha. Nie łapiesz?
+**Rodion:** Chodzi o czarną koniczynkę…
+**Rodion:** Jak w kartach do pokera. Trefl, jego kształt i kolor.
 
 ### Etap 6-32 · Skrzypce
 
 *— Przed walką —*
 
-#### Wuthering Heights Basement
+#### Wuthering Heights - piwnica
 
-**Hindley:** The obsidian grass...? Ha... hahaha...
-**Hindley:** Dammit, I see now. It was you. It was you all along!
-**Hindley:** No, it was always like this.
-**Hindley:** I was surrounded by those opportunistic, backstabbing fuckers whose only goals were to suck my fortune dry...
-**Hindley:** There never was a place for me.
-**Hindley:** Not even in here, this vast manor of Wuthering Heights.
-**Hindley:** WHY? It's that bloody vagabond who invaded our home! Why... why should I be subject to such—
-**Hindley:** ... Huh? Who's that...?!
+**Hindley:** Czarna trawa… Ha… ha, ha…
+**Hindley:** Cholera, no tak, to ty. To też byłeś ty!
+**Hindley:** Nie, zawsze tak było.
+**Hindley:** Wokół mnie zawsze tylko gnoje, co chcieli mnie oskubać i tylko czyhali, żeby wbić mi nóż w plecy…
+**Hindley:** Nie było dla mnie miejsca.
+**Hindley:** Nawet w Wuthering Heights… w tym ogromnym domu.
+**Hindley:** Dlaczego? Przecież intruzem jest ten przeklęty przybłęda! Kh… Czemu to mnie tak traktowano…
+**Hindley:** …Co? Kto tam…?
 **Dante:** …?
-Hindley begins flailing his arms at nothing, then speaks into the void.
-**Hindley:** Yes, exactly, you understand...! All I wanted...
-**Hindley:** ... all I wanted was a small, fancy violin. That's all it was. But he tossed me to the mud pits in the rain like I was a rabid dog...
-**Hindley:** Yes! I remember every single word of what my father told me! OF COURSE I DO! I can even recite it from the top of my head!
-**Dante:** He's distorting...
-**Hindley:** Hindley!!! I regret that I cannot bring myself to consider a reprobate like you as my own child. That boy, Heathcliff, is more like my son than you shall ever be! HAHAHAHA!!!
-**Yi Sang:** All those who found themselves at the edge of suffering, as my old fellow Dongrang had...
-**Yi Sang:** ... muttered aught to themselves. As though they were conversing with an invisible partner.
-**Yi Sang:** Then...
-**Dante:** Meursault, can you stop this, like you did last time?
-**Meursault:** It is impossible. I am attempting to approach him, yet I feel an equal force pushing me in the opposite direction.
-**Faust:** ... Unlike the case with the Monolith, this is a Distortion occurring as it normally should. Faust explains that such Distortions occur as though it has been ordained by fate itself. Once the sequence has started, it cannot be stopped without a strong will from the subject of Distortion.
-**Dante:** Then...
-**Faust:** ... Yes. He will Distort.
-**Hindley:** Yes. Yes... Of course.
-**Hindley:** I have no reason to protect Wuthering Heights anymore. Not a single one!
-**Hindley:** This place that never once welcomed me... This 'home'...
-**Hindley:** Can't you see? Wuthering Heights is rotting away.
-**Hindley:** This sickening, rotting stench that penetrates your nostrils! Gah... Can't you feel it? This rot?!
-**Heathcliff:** You...
-**Hindley:** Hahaha... this isn't much of a surprise, is it? It has absorbed so much hatred over the years.
-**Hindley:** Even Catherine must have hated me as she expired.
-**Hindley:** So...
-**Hindley:** Wuthering Heights, this decaying manor... must crumble.
-**Hindley:** It is simply as it should be... haha!
+Hindley zaczyna nagle wymachiwać rękami w powietrzu i mówi do pustego miejsca.
+**Hindley:** Tak, masz rację… Ja tylko…
+**Hindley:** …chciałem dostać małe… piękne skrzypce… a mnie wyrzucono w deszcz, w błoto, jak parszywego psa…
+**Hindley:** Tak, dobrze pamiętam, co powiedział ojciec! A jakże! Mam wykrzyczeć?
+**Dante:** Zniekształcenie…
+**Hindley:** Hindley!!! Przykro mi, ale nie potrafię uważać cię za syna. Ten Heathcliff jest mi bardziej synem niż ty! Ha, ha, ha!!!
+**Yi Sang:** Jak mój dawny przyjaciel, Dongrang… każdy, kto docierał do kresu swej męki…
+**Yi Sang:** …mamrotał, jakby rozmawiał z kimś niewidzialnym.
+**Yi Sang:** A potem…
+**Dante:** Meursault, dasz radę to powstrzymać, jak ostatnio?
+**Meursault:** Niemożliwe. Gdy próbuję się do niego zbliżyć, coś odpycha mnie o tyle samo.
+**Faust:** …W odróżnieniu od przypadku Monolithu, to klasyczne Zniekształcenie. Według Faust Zniekształcenie, gdy się zacznie, postępuje nieuchronnie. Bez silnej woli osoby, która mu ulega, samą fizyczną interwencją nie da się go zawczasu powstrzymać.
+**Dante:** Czyli…
+**Faust:** …Dojdzie do Zniekształcenia.
+**Hindley:** Tak, tak… tak właśnie trzeba.
+**Hindley:** Nie mam żadnego powodu, żeby bronić Wuthering Heights. Ani jednego!
+**Hindley:** Tego domu… który nigdy mnie nie przyjął z otwartymi ramionami…
+**Hindley:** Nie widzisz? Wuthering Heights gnije.
+**Hindley:** Ten okropny smród, aż nos odpada! Khh… Nie czujesz? Tego!
+**Heathcliff:** Ty…
+**Hindley:** Ha, ha… Wsiąkła w nie nienawiść wszystkich, nic dziwnego. No tak.
+**Hindley:** Catherine pewnie nawet umierając, mnie nienawidziła.
+**Hindley:** No to…
+**Hindley:** Od teraz Wuthering Heights zgnije i się rozsypie.
+**Hindley:** Nic dziwnego… Ha, ha!
 
 *— W trakcie walki —*
 
-#### Wuthering Heights Fireplace
+#### Wuthering Heights - przy kominku
 
-**Catherine:** Where is Heathcliff?
-**Hindley:** I haven't a clue. Most likely dozing off in some corner, like the lazy bum he is. Oi, Heathcliff! Where the hell are you? 'Lady Catherine' has finally returned!
-**Hindley:** Chop chop, come on out and bid her welcome like the other servants have.
+**Catherine:** Gdzie jest Heathcliff?
+**Hindley:** A bo ja wiem, pewnie gdzieś leniwie chrapie. Hej, Heathcliff! Gdzieś ty się zaszył? Panienka Catherine raczyła wreszcie zawitać do domu.
+**Hindley:** Może byś tak wyskoczył migiem i się przywitał, jak reszta służby?
 **Catherine:** …!
-**Catherine:** Heathcliff! What are you sulking for...? Have you forgotten me?
-**Heathcliff:** …….
-**Hindley:** How insolent, Heathcliff. I don't recall ever permitting you to act so disrespectfully before my dear sister.
-**Heathcliff:** Why... are you... laughing at me?
-**Catherine:** Huh?
-**Catherine:** Why... would you say a thing like that? I... never laughed at you.
-**Catherine:** I simply wanted to know why you don't appear very happy to see me. It's been so long since we've last met.
-**Catherine:** And... my, you are so dirty!
-**Heathcliff:** ... Hah. Dirty?
-**Heathcliff:** You're right. That's just the way I was born.
-**Heathcliff:** I like to be dirty, and I'll be as dirty as I want to be!
-**Catherine:** What are you... Heathcliff!
-The day when Heathcliff denied me for the first time...
-I've never seen a prouder smile on my brother than when he watched it happen.
-I wonder if Heathcliff, who stormed off to the barn...
-... was weeping.
-**Hindley:** Catherine, you shrew... You dare conspire with your husband to take my home away from me?
-**Hindley:** The only thing my father ever... ever gave me...!
-I did not want the pain from your youth to hold you back from living your life, dear brother.
-The same pain you wielded like a cudgel to thrash Heathcliff. To hurt me.
-I will try all I can so that you may recover.
-**Catherine:** …….
-But if you would rather choose to abandon every opportunity that was ever given to you... if you would rather walk yourself into that abyss...
+**Catherine:** Heathcliff! Czemu masz taką nadąsaną minę? Zapomniałeś o mnie?
+**Heathcliff:** …
+**Hindley:** Co za bezczelność, Heathcliff. Kto ci pozwolił być niegrzecznym wobec mojej siostry?
+**Heathcliff:** Czemu… się ze mnie śmiejesz?
+**Catherine:** Co?
+**Catherine:** Czemu… tak mówisz? Ja… wcale nie chciałam się z ciebie śmiać.
+**Catherine:** To ty jesteś taki naburmuszony, chociaż tak dawno mnie nie widziałeś.
+**Catherine:** I… czemu jesteś taki brudny?
+**Heathcliff:** …Ha, brudny?
+**Heathcliff:** No tak, pewnie. Taki się urodziłem.
+**Heathcliff:** Lubię być brudny i dalej będę tak żył.
+**Catherine:** Co ty… Heathcliff!
+Dzień, w którym Heathcliff pierwszy raz mnie odtrącił…
+Brat patrzył na to wszystko z taką miną, jakby miał cały świat u stóp.
+Czy Heathcliff, kiedy poszedł do stodoły…
+…płakał?
+**Hindley:** Catherine… ty przebiegła żmijo… Zmówiłaś się z mężem, żeby odebrać mi dom?
+**Hindley:** Nawet to jedno… jedyne, co zostawił mi ojciec…!
+Nie chciałam, żebyś żył tak, jakby rany z dzieciństwa trzymały cię za nogi, bracie.
+Wymachiwałeś tymi ranami jak bronią: biłeś Heathcliffa i raniłeś mnie.
+Zrobię wszystko, co w mojej mocy, żebyś wrócił do zdrowia, bracie.
+**Catherine:** …
+Ale jeśli odtrącisz każdą szansę i sam wybierzesz drogę w tę przepaść…
 
 *— Po walce —*
 
-**Hindley:** I know this for certain...
-**Hindley:** That Catherine died... because you dared to set foot in our manor, interloper.
-**Hindley:** You... you are but a wretched devil...
-**Hindley:** ... that never should have come to our home...
-**Heathcliff:** Well...
-**Heathcliff:** Your father likes me more than he likes you.
-**Hindley:** ...!
-**Heathcliff:** You might be the one warming yourself by the fireplace now, but...
-**Heathcliff:** I'm the one your father truly cares about. Me, a poor child from the filthy Backstreets.
-Oh... poor Heathcliff. He should never have said such a thing.
-**Hindley:** You... you fucking mutt...!
-**Heathcliff:** Come on, hit me if you wanna. I can take it.
-**Heathcliff:** What do you think your father will have to say when he sees the wounds you've inflicted on me?
-His words would turn into thorny roots and bury themselves in my brother's heart as long as he lived. No matter how many times he thrashed Heathcliff to exhaustion, no matter how much time passed after our father's death, they remained.
-Yes. That is when Hindley began to believe...
-... that Heathcliff was here to take everything he ever had.
-**Hindley:** Give it back...
-**Hindley:** Give it back...! My home! My violin! My future! Aaaahhhhhh!
+**Hindley:** Tego jednego jestem pewien…
+**Hindley:** Catherine umarła… bo ty przywlokłeś się do tej rezydencji.
+**Hindley:** Wiedziałem… że ty… nigdy nie powinieneś był przychodzić do tego domu…
+**Hindley:** …ty diabelski… pomiocie…
+**Heathcliff:** I co z tego…
+**Heathcliff:** Twój ojciec bardziej lubi mnie.
+**Hindley:** …!
+**Heathcliff:** Teraz to ty stoisz przy ciepłym kominku, ale…
+**Heathcliff:** …w sercu twojego ojca stoję ja. Ja, przygarnięty z brudnych Zaułków.
+Ach… biedny Heathcliff. Tego jednego nie powinien był mówić.
+**Hindley:** Ty… psi synu…
+**Heathcliff:** No to bij, jak chcesz.
+**Heathcliff:** Jak myślisz, co pomyśli twój ojciec, kiedy zobaczy na mnie siniaki?
+Choćby bił Heathcliffa, ile dusza zapragnie, choćby i ojciec dawno już nie żył, te słowa pewnie na zawsze zostaną głęboko zakorzenione w sercu mojego brata.
+Tak, to wtedy Hindley…
+…uwierzył, że Heathcliff na pewno odbierze mu wszystko, co ma.
+**Hindley:** Oddaj…
+**Hindley:** Oddaj! Mój dom! Skrzypce! Moją przyszłość! Aaaaaaa!
 
 ### Etap 6-33 · Matt
 
 *— Przed walką —*
 
-**Dead Rabbits Boss** (*T Corp. Gang*): Ha ha...
-**Dead Rabbits Boss:** Ahahahahahahaha...
-He did not seem to mind at all that his client had died right before him.
-**Heathcliff:** What are you laughing at, boss...?
-**Sinclair:** What's he doing there... right next to the coffin...?
-**Meursault:** His motives are unknown. But I see that an additional lever has attached itself to the coffin.
-**Ishmael:** When did it...?
-**Meursault:** Immediately after the power outage.
-**Dead Rabbits Boss:** What's...
-**Dead Rabbits Boss:** What's there to not laugh about?
-**Dead Rabbits Boss:** Oh, how I've spent days upon days wishin' he'd survive no matter how long I had to wait. That he'd survive until I could be there to watch him die with me own eyes.
-**Dead Rabbits Boss:** I imagined it every single day. Wonderin' what kind of death would befit a prick like him.
-**Dead Rabbits Boss:** Yet every time, there was something so unsatisfying about the way he went out. There was always something... missing.
-**Ryōshū:** "Every time"?
-**Faust:** …….
-**Dead Rabbits Boss:** But this one... oh yes. I quite enjoyed this one. A dog's death, stinking with that hideous stench of defeatism...
-**Heathcliff:** ... So pulling that lever kills the power. But I doubt that's the only thing it does. Am I right?
-**Heathcliff:** ... Are you going to pull it?
-**Dead Rabbits Boss:** Yes, I am.
-Before anyone had the chance to stop him, Heathcliff bolted up to the machine and grabbed the Dead Rabbits boss by his collars.
-**Heathcliff:** I knew that something was off about you earlier.
-**Heathcliff:** Now, I can think of two possibilities.
-**Heathcliff:** One. The gaffer's lost it while I was gone, and it's going to be up to me to beat the sense back into 'im.
-**Dead Rabbits Boss:** …….
-**Heathcliff:** ... Two.
-**Heathcliff:** He's some deranged lunatic who's only pretending to be the boss. Some mental fuck who should never be allowed anywhere near Catherine.
-**Heathcliff:** If you're really him, you must know at least know your own name. What is it?!
-**Dead Rabbits Boss:** Matt.
-**???:** ... I suppose he didn't go by 'Matt' here, then?
-**Heathcliff:** What...?
-**???:** ... I've grown complacent. I wasted quite a lot of time and effort in an attempt to learn his mannerisms.
-**???:** Just like this.
-**???:** Seat your arse down and pour me a pint, Heathcliff. What a bloody gloomy day it is.
-**Heathcliff:** You... You!!!
+**Szef Dead Rabbits** (*Gang T Corp.*): Hę, hę…
+**Szef Dead Rabbits:** Kha, ha, ha, ha, ha…
+Jego zleceniodawca umarł mu na oczach, a on nic sobie z tego nie robił, tylko się śmiał.
+**Heathcliff:** Szefie… z czego się śmiejesz?
+**Sinclair:** Ten człowiek… czemu stoi przy trumnie?
+**Meursault:** Jego zamiary są nieznane. Natomiast przy trumnie jest teraz o jedną dźwignię więcej.
+**Ishmael:** Od kiedy…?
+**Meursault:** Od chwili, gdy zgasło światło.
+**Szef Dead Rabbits:** Jak…
+**Szef Dead Rabbits:** Jak tu się nie śmiać?
+**Szef Dead Rabbits:** Codziennie o tym marzyłem. Mogłem czekać choćby i wieczność, byle tylko nie zdechł, zanim do niego dotrę.
+**Szef Dead Rabbits:** Codziennie się zastanawiałem, jaka śmierć najbardziej pasuje do takiego gnoja.
+**Szef Dead Rabbits:** Za każdym razem coś mi nie leżało, żadna scena nie dała prawdziwej satysfakcji, ale…
+**Ryōshū:** Za każdym razem?
+**Faust:** …
+**Szef Dead Rabbits:** Tak, taka śmierć… też nie jest zła. Plugawa, cuchnąca klęską…
+**Heathcliff:** Jak pociągniesz tę dźwignię, zgaśnie tu światło i coś się wydarzy…
+**Heathcliff:** …Zamierzasz ją pociągnąć?
+**Szef Dead Rabbits:** Tak.
+Zanim ktokolwiek zdążył go powstrzymać, Heathcliff skoczył na maszynę i chwycił Szefa Dead Rabbits za kołnierz.
+**Heathcliff:** Od początku coś mi tu nie grało.
+**Heathcliff:** Jedno z dwojga.
+**Heathcliff:** Albo szefowi, kiedy mnie nie było, odbiło tak, że trzeba go stłuc na kwaśne jabłko, żeby oprzytomniał…
+**Szef Dead Rabbits:** …
+**Heathcliff:** Albo…
+**Heathcliff:** …jesteś wściekłym sukinsynem, który śmie udawać szefa i do Catherine nie powinien się nawet zbliżać…
+**Heathcliff:** Jeśli naprawdę jesteś szefem, to powiedz, jak się nazywasz.
+**Szef Dead Rabbits:** Matt.
+**???:** …Tutaj chyba nie mówili na niego Matt, co?
+**Heathcliff:** Co…
+**???:** …Zrobiłem się nieostrożny. A tyle czasu straciłem, żeby się nauczyć naśladować tego łajdaka.
+**???:** O, choćby tak.
+**???:** Siadaj i nalej piwa, Heathcliff. Znowu cholernie paskudna pogoda.
+**Heathcliff:** Ty… Ty!!!
 
 ### Etap 6-34 · Bestia
 
 *— Przed walką —*
 
-**Heathcliff:** What the hell do you want?
-**Heathcliff:** Hindley, you, and your mysteries... everything. I'm tired of it.
-**Heathcliff:** If you won't talk, then I'll...
-**???:** Ahaha...
-**???:** What, kill me?
-**???:** You're going to kill... *me*?
-**Heathcliff:** ...!
-**Heathcliff?** (*???*): I suppose introductions are unnecessary.
-**Heathcliff?:** I am you, as it is plain to see. And I have clawed my way back from hell.
-**Sinclair:** ... H-how can there be two of the same person...?
-**Faust:** They are... not the same people.
-**Faust:** This one is an Identity.
-**Outis:** Identity...? He's an Identity?
-**Sinclair:** So he's a Heathcliff... from one of the Mirror Worlds?
-**Heathcliff?:** All those who challenged me, stood in my way. All those who humiliated me.
-**Heathcliff?:** I intended to find them one by one, to give them deaths that befit their crimes.
-**Heathcliff?:** And in the end...
-**Heathcliff?:** I would kill... the one who killed my Cathy... with my own hands.
-**Heathcliff:** My Cathy? The one who— Who... no, what the bloody hell are you talking about?!
-**Heathcliff?:** Obvious, is it not?
-**Heathcliff?:** It's you. And... me.
-**Heathcliff?:** Do you still fail to understand? We are her murderers.
-**Heathcliff:** What a load of rubbish... talk like a normal person or...
-**Heathcliff:** ... Wait.
-**Heathcliff:** How much do you know about Cathy's death?
-**Heathcliff?:** I have no love left for anyone in this world. This world has none to spare for me, either.
-**Heathcliff?:** I had but two paths before me. Death, or inferno... because I was already cast into the depths of hell upon Cathy's demise.
-**Heathcliff?:** But you...
-**Heathcliff?:** I watched you going on your puerile adventures, dreaming of some saccharine, heartfelt reunion with her.
-**Heathcliff?:** Thus, I have journeyed to this world. To devour every one of those hours.
-**Heathcliff?:** So that you may be stained with the same despair that painted me...
-**Heathcliff:** Stop talking in circles!
-**Heathcliff:** Are you saying that you're the one who killed Cathy?
-**Heathcliff?:** Us, Heathcliff. It's us.
-**Heathcliff?:** That's what we are. How we were born to this world.
-**Heathcliff?:** A witless brigand. A vagrant. A thing wrapped in a filthy, stinking rag of a sack.
-**Heathcliff:** A witless brigand...
-**Heathcliff:** ... Yeah.
-**Heathcliff:** That's what I always was.
-**Heathcliff?:** Tell me, Heathcliff.
-**Heathcliff?:** What was your first thought...
-**Heathcliff?:** ... when you first heard the news of her death?
-**Heathcliff:** If she was killed... I would pursue her murderers to the ends of this earth...
-**Heathcliff:** ... and kill every last one of them. Whoever that may be.
-**Heathcliff?:** YES!
-**Heathcliff?:** A bloody wretch like 'em! ... Should not be allowed to live. ... Don't you agree?
-**Heathcliff?:** You could kill them and tear their corpses from limb to limb a hundred times, but it still wouldn't be enough.
-**Heathcliff?:** Because it won't even compare... to the terrible suffering that awaits you.
-**Heathcliff:** And I... I am Catherine's murderer... I am the wretch that killed her...
-**Heathcliff?:** Endless, excruciatingly sleepless nights lie await in your future.
-**Heathcliff?:** Though you will not see her, her beckoning voice shall haunt and torment you until you draw your last agonising breath.
-**Heathcliff?:** Can you not hear her? Cathy, she weeps!
-**Heathcliff?:** You would not know this, but it snowed the day they buried Cathy. I stood there alone by her grave, nothing but the cold, wintery gust to accompany my vigil.
-**Heathcliff?:** Ah... I hear the howling blizzard still.
-**Heathcliff?:** Where are you, dear Cathy?
-**Heathcliff?:** Resenting me still, from whence I shall never reach?
-**Heathcliff?:** You are beside me, are you not? Not under me—but with me, upon this very earth!!!
-Though he looks just like Heathcliff, he appears beaten down, distraught, and insane. Heathcliff from another world mournfully roars Catherine's name.
-**Heathcliff?:** Yes, Cathy... torment me. So that I may never rest until my very last breath!
-**Heathcliff:** Cathy... You... no, we...!
-**Heathcliff?:** Yes. Break me to a thousand shards.
-**Heathcliff?:** So that I may be driven mad with suffering!
-**Heathcliff?:** So that Cathy may forgive me... even a little.
-**Heathcliff:** STOP!!!
+**Heathcliff:** Mów, o co ci chodzi.
+**Heathcliff:** Bo mam już tego serdecznie dość… Hindleya… i ciebie, cholera wie kim jesteś…
+**Heathcliff:** Jak nie powiesz…
+**???:** Hhh, hhh…
+**???:** To mnie zabijesz?
+**???:** Ty… mnie?
+**Heathcliff:** …!
+**Heathcliff?** (*???*): Darujemy sobie prezentacje?
+**Heathcliff?:** Jak widać, jestem tobą. Tobą, który wyszedł żywy z piekła.
+**Sinclair:** …Jak to możliwe, ten sam człowiek naraz…
+**Faust:** To nie… ten sam człowiek.
+**Faust:** To Tożsamość.
+**Outis:** Tożsamość…? Mówisz, że to Tożsamość?
+**Sinclair:** Ten człowiek to Heathcliff… z któregoś z lustrzanych światów?
+**Heathcliff?:** Ci, którzy stawali mi na drodze. Ci, którzy mnie poniżyli.
+**Heathcliff?:** Zamierzałem odnaleźć ich jednego po drugim i każdemu dać koniec na miarę jego winy.
+**Heathcliff?:** A na samym końcu…
+**Heathcliff?:** …tego, przez kogo umarła moja Cathy… miałem wykończyć własnymi rękami.
+**Heathcliff:** Moja Cathy? …Przez kogo umarła? Kto… nie, o czym ty w ogóle gadasz!
+**Heathcliff?:** To chyba oczywiste.
+**Heathcliff?:** Ty… i ja.
+**Heathcliff?:** Jeszcze nie rozumiesz? To my zabiliśmy Cathy.
+**Heathcliff:** Co za bzdury, cho… Mów po ludzku…
+**Heathcliff:** Zaraz.
+**Heathcliff:** Co ty wiesz o śmierci Cathy?
+**Heathcliff?:** Na tym świecie nie ma nikogo, kogo bym kochał, ani nikogo, kto kochałby mnie.
+**Heathcliff?:** Moja przyszłość miała tylko dwie drogi: śmierć i piekło. Bo kiedy Cathy umarła, strącono mnie do piekła.
+**Heathcliff?:** A ty.
+**Heathcliff?:** Ty marzyłeś o słodkim spotkaniu z nią i przeżywałeś jakieś żałosne przygody.
+**Heathcliff?:** Więc przeszedłem i tutaj. Żeby pożreć cały ten twój czas, co do godziny.
+**Heathcliff?:** Żeby i ciebie zabarwić moją rozpaczą…
+**Heathcliff:** Mów jaśniej.
+**Heathcliff:** Że to ty. Ty zabiłeś Cathy?
+**Heathcliff?:** Powinieneś powiedzieć “my”, Heathcliffie.
+**Heathcliff?:** Bo przecież tacy się urodziliśmy, ty i ja.
+**Heathcliff?:** Jako beznadziejni obwiesie owinięci w łachmany ze starego worka.
+**Heathcliff:** Obwiesie…
+**Heathcliff:** …No tak.
+**Heathcliff:** Takim właśnie gnojem byłem.
+**Heathcliff?:** Powiedz mi, Heathcliffie.
+**Heathcliff?:** W chwili, gdy usłyszałeś, że umarła…
+**Heathcliff?:** …co pomyślałeś?
+**Heathcliff:** Że jeśli ktoś zabił Cathy… to znajdę tych, którzy wpędzili ją w grób…
+**Heathcliff:** …i pozabijam ich wszystkich, co do jednego… Kimkolwiek by byli.
+**Heathcliff?:** Tak!
+**Heathcliff?:** Taki łajdak! Nie może sobie żyć! Cały i zdrowy! Chodzić po świecie… czyż nie?
+**Heathcliff?:** Choćbyś go sto razy rozszarpał, nie przyniesie ci to ulgi.
+**Heathcliff?:** Bo w porównaniu z cierpieniem, które cię czeka… to nic.
+**Heathcliff:** I że… tym łajdakiem, którego trzeba rozszarpać za śmierć Catherine… jestem ja…
+**Heathcliff?:** Czekają cię noce bez końca, pełne męki.
+**Heathcliff?:** Nie zobaczysz jej, ale będziesz słyszał, jak gdzieś cię woła.
+**Heathcliff?:** No, nie słyszysz? Jak Cathy szlocha!
+**Heathcliff?:** Nie wiesz tego, ale w dniu, w którym chowano Cathy, padał śnieg. Wiał wiatr zimny jak w środku zimy, a wokół nie było nikogo.
+**Heathcliff?:** Ach… słyszę zawieję.
+**Heathcliff?:** Gdzie jesteś, Cathy?
+**Heathcliff?:** Przeklinasz mnie gdzieś, dokąd nigdy nie dosięgnę?
+**Heathcliff?:** Jesteś przy mnie, prawda? Prawda? Nie pode mną! Na tej samej ziemi co ja!!!
+Wygląda zupełnie jak Heathcliff, ale jest od niego o wiele żałośniejszy i wydaje się szalony. Ten drugi Heathcliff wykrzykuje imię Catherine.
+**Heathcliff?:** Tak, Cathy, dręcz mnie. Nie daj mi zaznać spokoju, póki żyję!
+**Heathcliff:** Cathy… ty… my…
+**Heathcliff?:** Tak, rozbij mnie na kawałki.
+**Heathcliff?:** Niech oszaleję z bólu!
+**Heathcliff?:** Żeby Cathy choć trochę mi wybaczyła…
+**Heathcliff:** Dość!!!
 
 *— W trakcie walki —*
 
-**Heathcliff?** (*???*): Every Catherine... was destined... to be miserable.
-**Heathcliff?:** Because of Heathcliff.
-**Heathcliff?:** That is why... I must kill... every Heathcliff, in every world.
-**Heathcliff?:** You would have... done the same.
+**Heathcliff?** (*???*): Każda… Catherine… musiała stać się nieszczęśliwa.
+**Heathcliff?:** Przez Heathcliffa.
+**Heathcliff?:** Dlatego… muszę zabić każdego Heathcliffa.
+**Heathcliff?:** Ty… zrobiłbyś to samo.
 
 *— Po walce —*
 
-#### Wuthering Heights of a Distant World
+#### Wuthering Heights z innego świata
 
-**Heathcliff** (*???*): Is she... dead?
-**Heathcliff:** Tell me everything. Please, give me a true history of the event. How did... How did C-Cathy die? Did she pass away with the same kind smile on her face?
-**Nelly:** Quietly, as a lamb.
-**Heathcliff:** And—did she ever mention me?
-**Nelly:** She could not; for her senses never returned. She lay with a sweet smile on her face. Her life closed in a gentle dream... may her final slumber be a peaceful one.
-**Heathcliff:** No...
-**Heathcliff:** No... May her... May Cathy...
-**Heathcliff:** ... May she wake in torment!
-**Nelly:** Wha... what?
-**Heathcliff:** I... I-I... I... I killed Cathy, didn't I? I am her murderer, aren't I?
-**Heathcliff:** Haunt me then, Cathy! Be a ghost and haunt me, be with me always! Only do not leave me in this abyss, where I cannot find you. I cannot live without you!
-**Nelly:** H-Heathcliff?
-**Heathcliff:** Cathy, you... may you not rest as long as I am living! And nor shall I!
+**Heathcliff** (*???*): Ona… umarła?
+**Heathcliff:** Opowiedz mi, jak umarła. Tylko prawdę. To znaczy… jak C… Cathy… umarła. Zamknęła oczy z tą swoją łagodną twarzą, jak zawsze?
+**Nelly:** Odeszła cicho, jak baranek.
+**Heathcliff:** Ona… nic o mnie nie mówiła?
+**Nelly:** Nie mogła. Panienka Catherine odeszła we śnie. Leżała z łagodnym uśmiechem na twarzy. Musiała zaznać ukojenia w spokojnym śnie. Niech śpi w pokoju.
+**Heathcliff:** Nie…
+**Heathcliff:** Nie… Oby… Cathy…
+**Heathcliff:** …obudziła się w męce i rozpaczy!
+**Nelly:** C… co takiego?
+**Heathcliff:** T-to, to ja… to ja zabiłem Cathy. Prawda?
+**Heathcliff:** Więc przyjdź do mnie, Cathy, jako duch. Tylko nie zostawiaj mnie w otchłani, gdzie cię nie ma! Bez ciebie nie umiem żyć!
+**Nelly:** H… Heathcliff?
+**Heathcliff:** Cathy, ty… nie zaznasz spokoju, póki ja żyję! I ja też nie!
 
 #### Na pokładzie Mephistophelesa
 
-**Dante:** Why’d you leave Wuthering Heights? It's where the love of your life lives, isn't it?
+**Dante:** Czemu odszedłeś z Wuthering Heights? Przecież tam była osoba, którą kochałeś.
 
-#### Abo*#d Mep@istopheles
+#### Na pok*#dzie Mephisto@helesa
 
-**Heathcliff:** Yeah, Clockhead. You've asked me that question once.
-**Heathcliff:** But that was a wrong question to ask. ... You should've asked me why I endured, not why I left.
+**Heathcliff:** No tak, Zegarowy Łbie. Pytałeś mnie o to.
+**Heathcliff:** Tylko że zamiast pytać, czemu odszedłem… trzeba było zapytać, czemu wytrzymywałem.
 
-#### Ab&#$* M#$%ito@#eles
+#### Na po&#$(dzie M#$%isto@#elesa
 
-**Heathcliff:** The thrashings, the humiliation, the scorn, the pain, the starvings... I could endure it all. I just had to weather it, let it pass over me. That's what I always did, anyway.
-**Heathcliff:** Despite all that, I decided to leave Wuthering Heights behind because...
+**Heathcliff:** Cięgi, drwiny, pogardę… cały ten ból i głód umiałem znieść. Wystarczyło zacisnąć zęby. Tak jak zawsze.
+**Heathcliff:** A mimo to postanowiłem odejść z Wuthering Heights, gdzie tyle wytrzymałem, bo…
 
-#### &*@#!#$ @#%&@@&#^%les
+#### &*%@#!#$% @#lesa
 
-**Heathcliff:** ... because I finally realized something.
+**Heathcliff:** …coś zrozumiałem.
 
-#### Wuthering Heights Past
+#### Wuthering Heights: przeszłość
 
-**Catherine:** ... So Linton will be made quite affluent soon. If I were to marry him... I shall be the greatest inventor of the neighborhood, no? Perhaps I shall be awarded the 'Inventor of the Year' award from T Corp!
-**Nelly:** Then... what of Heathcliff, Miss Catherine?
-**Catherine:** Nelly, please! Don't say such foolish things. It would degrade me if I were to marry Heathcliff.
-**Catherine:** We'd both be destitute if such a thing were to happen.
-Tell me. Tell me why you couldn't bear to remain at Wuthering Heights anymore.
+**Catherine:** …Więc Linton niedługo będzie bogaty, a jak za niego wyjdę, zostanę najlepszą wynalazczynią w okolicy, prawda? Może nawet dostanę od T Corp. nagrodę Wynalazcy Roku!
+**Nelly:** A Heathcliff, panienko?
+**Catherine:** Nelly, co ty wygadujesz? Gdybym związała się z Heathcliffem, poniżyłabym się.
+**Catherine:** Bo przecież oboje skończylibyśmy jak żebracy.
+Powiesz mi? Dlaczego nie mogłeś tego znieść inaczej, niż odchodząc z Wuthering Heights?
 
 #### &*%@#!#$% @#~*
 
-**Heathcliff:** Because I finally understood that Catherine...
-**Heathcliff:** ... did not love me.
-**Heathcliff:** And if I had to stay here and watch her marry Linton, right before my eyes...
-**Heathcliff:** ... I would have done something so violent, so brutal against Linton... or even against Cathy.
-**Heathcliff:** I could not stand that. Not even the idea of it.
-**Heathcliff:** So I ran.
-**Heathcliff:** From this manor that degraded me, made me a wretch.
-**Heathcliff:** From this manor that taught me love, only to deprive me of it.
-**Heathcliff:** ... No. I was always a wretch. From the moment I was born.
-**Heathcliff:** A lowly thing like me should not have been allowed to be here in the first place. That's why I tore myself from it.
-**Heathcliff:** But... I've never given up on Cathy.
-**Heathcliff:** I only wanted her to realize that she was wrong. To regret what she's done. So that she'll one day return to me.
-But... what about now?
-**Heathcliff:** Pointless. It's all pointless.
-Then... what can you do now?
-**Öufi Assoc. Director** (*Öufi*): 'As per the deceased's wishes, the will shall be read out aloud here, at Miss Catherine's manor...'
-**Linton:** ‘Catherine, she's... dead.’
-**Linton:** 'We were married.'
-**Heathcliff?** (*???*): ‘Catherine lies dead... because of you.'
-**Heathcliff?:** ‘Do you still fail to understand? We are her murderers.’
-**Heathcliff?:** ‘Every Catherine... was destined... to be miserable.’
-**Heathcliff?:** ‘Because of Heathcliff.’
-**Heathcliff?:** Behold! The fragments of every possible world!
-**Heathcliff?:** In every world, in every single strand of infinite possibilities... Heathcliff breaks her heart, condemning her to a death most wretched.
-**Heathcliff:** My head hurts.
-**Heathcliff:** I'm bleeding. And this...
-**Heathcliff:** ... this is the sound of my... distant self bashing his head against the tree trunk.
-**Heathcliff:** I'm back...
-**Heathcliff:** I said I'm back, Cathy...
-Look at him. What do you feel?
-**Heathcliff:** ... Is that even a human?
-**Heathcliff:** Isn't that thing just a bundle of waste, wrapped in a filthy rag that only resembles human flesh?
-**Heathcliff:** I've changed? That I'll show her how I've grown as a person?
-**Heathcliff:** No. Of course not. It never could have worked from the start.
-**Heathcliff:** How could it, when I'm not even a person?
-What do you think of yourself, Heathcliff?
-**Heathcliff:** Do I even deserve to speak as humans do?
-**Heathcliff:** I, who killed Catherine...
-**Heathcliff:** You, who deprived me of Catherine...
-**Heathcliff:** ... Must be a thing lesser than a savage beast.
-**Heathcliff:** Then...
-**Heathcliff:** ... why should I even keep pretending to be human when I am not?
-**Heathcliff:** If they were right... that if I really were to become nothing more than a howling, savage beast...
-A wild, heartbroken hound, abandoned by his master...
-... that is the shape of your heart and its desire, isn't it?
-**Heathcliff:** Yes. I shall become an infernal hound; snarling, tearing at the fabric of the City... And I will shove its remnants into this sack... and grate it across the broken earth.
-**Heathcliff:** I curse myself... and everything that did this to me and Cathy...
-Then it can be as you wish.
-**Catherine:** Run, Heathcliff!
-**Catherine:** Run!
-**Heathcliff:** Cathy, your ankle...!
-**Catherine:** Go! I said go!
-**Heathcliff:** I... I promise I'll...!
-**Heathcliff:** I promise I'll come back for you.
-Welcome home, Heathcliff.
+**Heathcliff:** Że Catherine mnie nie kocha…
+**Heathcliff:** …to zrozumiałem.
+**Heathcliff:** I że jeśli zobaczę na własne oczy, jak wychodzi za Lintona…
+**Heathcliff:** …to na pewno zrobię coś strasznego Lintonowi… a może nawet Cathy.
+**Heathcliff:** Nie mogłem tego znieść, nawet wyobrazić sobie nie chciałem.
+**Heathcliff:** Więc uciekłem.
+**Heathcliff:** Z tej rezydencji, która zrobiła ze mnie nędznika.
+**Heathcliff:** Z tej rezydencji, która nauczyła mnie miłości i zarazem mi ją odebrała.
+**Heathcliff:** …Nie. Zawsze byłem nędzny i podły.
+**Heathcliff:** Więc sam wyrwałem się z rezydencji, w której nie powinno być miejsca dla nędznika.
+**Heathcliff:** Ale… nigdy nie zrezygnowałem z Cathy.
+**Heathcliff:** Chciałem tylko, żeby kiedyś zmieniła zdanie, pożałowała tego, co zrobiła, i do mnie wróciła.
+Ale… a teraz?
+**Heathcliff:** Na nic. Wszystko na nic.
+W takim razie… co ci jeszcze zostało?
+**Dyrektor Stowarzyszenia Öufi** (*Öufi*): ‘Zgodnie z życzeniem zmarłej, na uroczystym pogrzebie pani Catherine…’
+**Linton:** ‘Catherine… nie żyje’
+**Linton:** ‘Byliśmy małżeństwem’
+**Heathcliff?** (*???*): ‘Catherine umarła przez ciebie’
+**Heathcliff?:** ‘Jeszcze nie rozumiesz? To my zabiliśmy Cathy’
+**Heathcliff?:** ‘Każda… Catherine… musiała stać się nieszczęśliwa’
+**Heathcliff?:** ‘Przez Heathcliffa’
+**Heathcliff?:** No, patrz! Odłamki wszystkich możliwych światów!
+**Heathcliff?:** W każdym z tych światów Heathcliff rozdziera serce Catherine i skazuje ją na żałosną śmierć.
+**Heathcliff:** Głowa mnie boli.
+**Heathcliff:** Leje się krew. A to…
+**Heathcliff:** …to odgłos, z jakim gdzieś tam ja walę głową w drzewo.
+**Heathcliff:** Wróciłem…
+**Heathcliff:** Mówię, że wróciłem, Cathy…
+Co myślisz, kiedy na to patrzysz?
+**Heathcliff:** Czy tak zachowuje się człowiek?
+**Heathcliff:** To tylko wór z łachmanów pełen śmieci, obleczony w skórę o ludzkim kształcie.
+**Heathcliff:** Że się zmieniłem? Że pokażę jej, jaki się stałem?
+**Heathcliff:** Gdzie tam. To od początku nie miało sensu.
+**Heathcliff:** Skoro nawet człowiekiem nie zdołałem się stać.
+Heathcliffie. Co myślisz o sobie?
+**Heathcliff:** Po co mi w ogóle ludzka mowa?
+**Heathcliff:** Ja, przez którego umarła Catherine,
+**Heathcliff:** ty, który mi ją odebrałeś,
+**Heathcliff:** jesteśmy chyba gorsi od zwierząt.
+**Heathcliff:** W takim razie…
+**Heathcliff:** Po co się silić na człowieczeństwo?
+**Heathcliff:** Jak mówiły te gnoje… jeśli stanę się bestią, do której nie dotrze żadne słowo…
+Smutnym ogarem porzuconym przez pana, który wyje i szaleje…
+Takie jest teraz twoje serce i taki chcesz się stać.
+**Heathcliff:** Tak. Stanę się piekielnym ogarem, będę ujadał na Miasto, rozszarpię wszystko na strzępy, wpakuję do worka i będę go wlókł za sobą.
+**Heathcliff:** Przeklinając… wszystko, co zrobiło to ze mną… ze mną i z Cathy…
+Może być tak, jak chcesz.
+**Catherine:** Uciekaj, Heathcliff!
+**Catherine:** Biegnij!
+**Heathcliff:** Cathy… twoja kostka…
+**Catherine:** Idź! No biegnij!
+**Heathcliff:** Ja… ja na pewno…
+**Heathcliff:** …wrócę.
+Witaj w domu, Heathcliffie.
 
-### Etap 6-35 · Tykanie Zegara
+### Etap 6-35 · Tykanie zegara
 
 *— Przed walką —*
 
-#### Wuthering Heights Basement
+#### Wuthering Heights - piwnica
 
-**Badacz** (*The Ring*): W-we gotta run!
-**Heathcliff, The Heartbroken** (*Zniekształcenie*): …….
-I see Distorted Heathcliff before me.
-He mauls, rips, and tears into everything before him...
-... but his mournful howling is tinged with so much pain that it hurts me to even listen.
-**Ishmael:** He's killing everyone... the researchers, the Dead Rabbits, even people trapped in the glass pods...
-**Dante:** If we were to get in his way...
-**Outis:** Yes, Executive Manager. He will not hesitate to attack us as well.
-This will be a difficult battle for everyone.
-And it will leave nothing but deep gashes in our hearts.
-But...
-**Dante:** Even so...
-**Dante:** We have to bring him back.
-The clock turns.
+**Badacz** (*Serdeczny Palec*): U… uciekajcie!
+**Heathcliff o Rozdartym Sercu** (*Zniekształcenie*): …
+Zobaczyłem przed sobą Heathcliffa, który uległ Zniekształceniu.
+Kąsa i rozszarpuje wszystko, co ma przed sobą, ale…
+…jego wycie jest tak żałosne, że trudno go słuchać.
+**Ishmael:** Zabija wszystkich jak leci: ludzi w kapsułach, badaczy, Dead Rabbits…
+**Dante:** Jeśli staniemy Heathcliffowi na drodze…
+**Outis:** Tak, zaatakuje nawet nas, Kierowniku.
+Ta walka nie będzie łatwa dla nikogo.
+I wszyscy wyjdą z niej głęboko zranieni.
+Ale…
+**Dante:** A jednak…
+**Dante:** Musimy go przywrócić.
+Zegar się kręci.
 
 *— W trakcie walki —*
 
-#### Wuthering Heights Gardens of an Uncertain Time
+#### Wuthering Heights - ogród, kiedyś
 
-**Catherine:** ... So if she catches us red-handed, Nelly might give us the super sleepy smack.
-**Catherine:** Besides, the front gate has got to be closed and locked by now.
-**Heathcliff:** …….
-**Heathcliff:** This is...
-**Catherine:** Now, ready?
-**Heathcliff:** Ready for... what?
-**Catherine:** My, Heathcliff! Didn't I tell you to pay attention when I'm speaking?
-**Catherine:** Ready to race from the top of that hill to the gardens?
-**Catherine:** I'll win this time, I'm sure of it.
-**Heathcliff:** But Cathy... you don't have your shoes.
-**Catherine:** Heh, I suppose Nelly will have to lecture me, then. Doesn't matter, though!
-**Catherine:** Oh! See that magnificent house over there?! Why don't we head over there and peek through its windows? I want to see who lives in such a big house.
-**Heathcliff:** …….
-**Heathcliff:** Cathy, we can't...
-**Catherine:** Why not?
-**Heathcliff:** Because...
-**Heathcliff:** If we go there now... they'll spot us...
-**Heathcliff:** ... and sic their monstrously large hounds on us.
-**Heathcliff:** One of them will bite your ankle. You won't scream, but...
-**Heathcliff:** ... you'll bleed a lot. Enough to keep your wound bandaged for weeks. I regretted it, day and night, that it should've been me who was mauled in your place.
-**Catherine:** ... And?
-**Heathcliff:** The people in that house will take you inside to dress your wounds...
-**Heathcliff:** ... and there, you'll meet... Linton...
-**Catherine:** How did you feel about that?
-**Heathcliff:** Everyone was entranced the moment they saw you... Of course they were. Because you are the most beautiful person in the world.
-**Catherine:** But... Heathcliff.
-**Catherine:** You left me behind in that manor.
-**Heathcliff:** My heart sank to its deepest depths. Then, instead of hitting rock bottom, it kept sinking.
-**Heathcliff:** Now that I think about it, I felt... wretched. Miserable.
-**Heathcliff:** I was angry that you hurt your ankles. I hated that I wasn't a part of that posh picture with you and the others. But more than anything, I...
-**Heathcliff:** ... felt that we could no longer be together... ever again.
-**Catherine:** That incident really drew Hindley's ire. So he ordered Nelly to completely neglect your care.
-**Catherine:** I stayed at this manor for five weeks... grew closer to Linton and his little sister Isabella...
-**Catherine:** ... It was the stay which, eventually, became the reason you denied me for the first time.
-**Heathcliff:** My life until this moment... they were the happiest times of my life. It was all I ever wanted.
-**Catherine:** But I must leave now. Because this is but a diary of mine.
-**Catherine:** You can't change the past.
-**Heathcliff:** I... I still cherished this day. The day I could run so freely across the gardens by your side...
-**Catherine:** I did too, Heathcliff.
-**Catherine:** That is why I wrote my diary. So that I will hold these memories to eternity's end.
-**Catherine:** My... most precious memories...
+**Catherine:** …Więc jak Nelly nas przyłapie, tym razem naprawdę możemy dostać superkuksańca na sen.
+**Catherine:** Poza tym pewnie już zamknęła bramę na klucz.
+**Heathcliff:** …
+**Heathcliff:** To…
+**Catherine:** No, gotowy?
+**Heathcliff:** Na co… gotowy?
+**Catherine:** Ojej, Heathcliff, mówiłam ci, żebyś się skupił, kiedy mówię!
+**Catherine:** Pościgamy się, kto pierwszy dobiegnie z samej góry tamtego wzgórza do ogrodu.
+**Catherine:** Tym razem na pewno wygram.
+**Heathcliff:** Cathy… ty… zgubiłaś buty.
+**Catherine:** Ojej, znowu Nelly na mnie nakrzyczy. A tam, wszystko jedno.
+**Catherine:** Och! Widzisz ten ogromny dom? Chodźmy po cichu zajrzeć przez okno, kto tam jest.
+**Heathcliff:** …
+**Heathcliff:** Nie… Cathy…
+**Catherine:** Czemu?
+**Heathcliff:** Bo…
+**Heathcliff:** Jak teraz pójdziemy do tego domu… na pewno nas przyłapią…
+**Heathcliff:** …i poszczują nas wielkimi psami.
+**Heathcliff:** Jeden z nich ugryzie cię w kostkę… i choć nie krzykniesz…
+**Heathcliff:** …będzie się lała krew. Tak, że przez parę tygodni będziesz musiała nosić bandaż. Dniami i nocami żałowałem, że to nie mnie pogryzły.
+**Catherine:** …I co dalej?
+**Heathcliff:** Ludzie z tego domu zabiorą cię do środka, żeby cię opatrzyć…
+**Heathcliff:** …i tam poznasz… Lintona…
+**Catherine:** A jak ty się wtedy czułeś?
+**Heathcliff:** Wszyscy patrzyli na ciebie jak urzeczeni… Nic dziwnego. Jesteś przecież najpiękniejsza na świecie.
+**Catherine:** Ale… Heathcliff.
+**Catherine:** To ty pierwszy uciekłeś z tamtej rezydencji i mnie zostawiłeś.
+**Heathcliff:** Serce mi spadło gdzieś w bezdenną przepaść.
+**Heathcliff:** Dopiero później zrozumiałem, że to było najbliższe uczuciu nędzy.
+**Heathcliff:** Wściekałem się, że zraniłaś sobie kostkę, nie znosiłem tego, że nie pasuję do tej sceny jak z drogiego obrazu… a przede wszystkim…
+**Heathcliff:** …pierwszy raz poczułem, że ty i ja… już nie możemy… być razem.
+**Catherine:** Brat Hindley tak się wtedy na ciebie wściekł, że kazał Nelly zupełnie przestać się tobą zajmować.
+**Catherine:** A ja przez pięć tygodni zostałam w tej rezydencji… zaprzyjaźniłam się z Lintonem… i z jego młodszą siostrą, Isabellą…
+**Catherine:** I w końcu… przez to pierwszy raz mnie odtrąciłeś.
+**Heathcliff:** Aż do tej chwili… byłem szczęśliwy jak nigdy.
+**Catherine:** Ale teraz muszę już iść. Bo to przecież mój pamiętnik.
+**Catherine:** Tego, co się już stało, nie da się zmienić.
+**Heathcliff:** Mimo to… lubiłem ten dzień. Dzień, kiedy mogłem biegać z tobą po ogrodzie, ile dusza zapragnie…
+**Catherine:** Ja też, Heathcliff.
+**Catherine:** Dlatego zapisałam go w pamiętniku, linijka po linijce, żeby zapamiętać go na zawsze.
+**Catherine:** Moje… najcenniejsze wspomnienie…
 
 *— Po walce —*
 
-#### Wuthering Heights Basement
+#### Wuthering Heights - piwnica
 
-**Dante:** Are you okay, Heathcliff?
-**Heathcliff:** …….
-**Ishmael:** ... How are you feeling?
-**Heathcliff:** Like shite.
-**Heathcliff:** And miserable.
-**Heathcliff:** These bodies... your wounds... I did that, didn't I?
-Heathcliff muttered, looking around at the mutilated, mauled corpses of the researchers.
-**Heathcliff:** Strange.
-**Heathcliff:** I thought... if I went wild, smashed everything to pieces...
-**Heathcliff:** ... the weight in my heart would be lifted.
-**Heathcliff:** But no. Not this time. Not at all. This... this feels awful.
-**Heathcliff:** How am I any different from that prick, Hindley?
-**Heathcliff:** Full of blind hatred against everything in front of me, desiring nothin' but destruction...
-**Heathcliff:** But the worst thing is... that I wanted to be like that forever.
-**Heathcliff:** Because...
-**Heathcliff:** I couldn't bear to simply sit there and do nothing.
-**Dante:** No. You're not like him.
-**Dante:** Because you came back.
-**Heathcliff:** …….
-**Heathcliff:** This time, sure. But what if it happens again? Who's to say that there won't be a next time?
-**Heathcliff:** Maybe Hindley, that prick, was right.
-**Heathcliff:** I'm unsalvageable. Did I change? No. I deluded myself into believing that I did, like the dullard I am.
-**Heathcliff:** This is what I do, what I am. A destroyer who brings ruin to everything until there isn't anything left to pulverise.
-**Dante:** …….
-**Dante:** If it happens again... I can't guarantee that I'll succeed, but I will try again.
-**Heathcliff:** Hah...
-**Heathcliff:** Oi, Clockhead.
-**Heathcliff:** You wouldn't know this, but... Well, everyone but you would know.
-**Heathcliff:** When I'm starting to lose my mind, when I'm completely blinded and deafened...
-**Heathcliff:** When I feel my sense of self, my very being, slowly fading away into the dark...
-**Heathcliff:** ... I hear that faint noise.
-**Heathcliff:** That damned noise of a clock.
-**Heathcliff:** It opens my eyes. Drags me back to reality.
-**Dante:** Well, that's...
-**Dante:** Because I'm your manager. Bringing you back to your paths is what I do.
-Things became a lot clearer when I said that out loud.
-The sound of my clock awakens them, steers them back to their paths.
-I don't really know what their 'paths' really are, or how we'd go about following them, but...
-... we're forging on anyway.
-Like feeling our way through a dark maze, learning its shape with every step we take.
+**Dante:** Ocknąłeś się, Heathcliff?
+**Heathcliff:** …
+**Ishmael:** …Jak się czujesz?
+**Heathcliff:** Paskudnie.
+**Heathcliff:** I podle.
+**Heathcliff:** Te trupy i wy… to moja robota, co?
+Heathcliff mruknął to, patrząc na okrutnie zmasakrowane ciała badaczy.
+**Heathcliff:** Dziwne.
+**Heathcliff:** Myślałem, że jak tym razem wszystko rozwalę…
+**Heathcliff:** …to mi ulży.
+**Heathcliff:** A tym razem nie. Wręcz przeciwnie, jest mi parszywie.
+**Heathcliff:** Niczym się nie różnię od tego gnoja, Hindleya.
+**Heathcliff:** W głowie miałem tylko to, żeby rozwalić wszystko, co mam przed sobą…
+**Heathcliff:** A najgorsze było to… że chciałem w tym stanie zostać.
+**Heathcliff:** Bo…
+**Heathcliff:** Bo nie mogłem znieść tego, żeby po prostu stać w miejscu.
+**Dante:** Różnisz się.
+**Dante:** Bo w końcu wróciłeś.
+**Heathcliff:** …
+**Heathcliff:** Tym razem wróciłem, ale co następnym razem? Kto da gwarancję, że to się nie powtórzy?
+**Heathcliff:** Może ten gnój Hindley miał rację.
+**Heathcliff:** Jestem do niczego, a to, że się zmieniłem, to tylko śmieszne złudzenie…
+**Heathcliff:** Taki jestem naprawdę: jak mi odbije, przestaję dopiero, gdy wszystko rozwalę.
+**Dante:** …
+**Dante:** Nie dam ci gwarancji. Ale… znowu cię przywrócę.
+**Heathcliff:** Ha…
+**Heathcliff:** Ej, Zegarowy Łbie.
+**Heathcliff:** Ty sam pewnie nie wiesz… ale chyba wszyscy oprócz ciebie wiedzą.
+**Heathcliff:** Kiedy odbija mi, ciemnieje mi w oczach czy tam cokolwiek… nic nie widzę, nic nie słyszę…
+**Heathcliff:** Kiedy czuję, że to, kim jestem, coraz bardziej znika w ciemności…
+**Heathcliff:** …to słyszę bardzo cichy dźwięk.
+**Heathcliff:** To cholerne tykanie zegara.
+**Heathcliff:** Przez nie otwieram oczy. I ono wyciąga mnie z powrotem tutaj.
+**Dante:** To dlatego, że…
+**Dante:** …moją rolą jako Kierownika jest sprowadzać was na właściwą drogę.
+Dopiero kiedy to powiedziałem, nabrało to dla mnie wyrazistości.
+Tykanie mojego zegara budzi ich i sprowadza z powrotem na ich drogę.
+Nie wiem dokładnie, czym jest ta ich właściwa droga ani jak nią iść, ale…
+…mimo to idziemy naprzód.
+Jak ktoś, kto po omacku sunie dłonią po ścianie i powoli zaczyna rozpoznawać kształt korytarza.
 
 ### Etap 6-36 · Isabella
 
 *— Przed walką —*
 
-#### Wuthering Heights Laboratory
+#### Wuthering Heights - laboratorium
 
-**Ishmael:** You guys might want to come take a look at this...
-**Ishmael:** Look at the corpse of the Dead Rabbits boss we defeated earlier.
-**Ishmael:** This... isn't Heathcliff from the other world. I don't think we've ever seen this person before.
-**Nelly:** Heavens, this is...!
-**Heathcliff:** I know her.
-**Nelly:** Miss Isabella, how... how could this...!
+**Ishmael:** Chyba powinniście na to spojrzeć…
+**Ishmael:** Popatrzcie na ciało Szefa Dead Rabbits, którego przed chwilą pokonaliśmy.
+**Ishmael:** To nie… Heathcliff z innego świata zginął. To… ciało kogoś, kogo nigdy nie widzieliśmy.
+**Nelly:** Mój Boże… to przecież…
+**Heathcliff:** Znam tę twarz.
+**Nelly:** Panienka Isabella… jak to w ogóle…
 **Dante:** Isabella?
-**Heathcliff:** Isabella Edgar... Linton's younger sister. She came by this manor a few times along with Linton.
-**Dante:** They overwrote Linton's sister... with Heathcliff's Identity...?
-**Heathcliff:** He wasn't even real... We lost him.
-**Dante:** ... This technology they're using to summon Identities... it's definitely a lot like our own.
-**Yi Sang:** …….
-**Meursault:** There have been a total of four separate instances of lightning strikes.
-Meursault was the first to break the silence.
-**Meursault:** The most logical course of action, from the perspective of our company...
-**Meursault:** ... would have been to wait until the Golden Bough becomes available to us. Just as Linton had suggested earlier.
-**Heathcliff:** What, hide in the barn and wait for the seventh strike of lightning like cowards?
-**Heathcliff:** What a helpful lot you are. Thank you kindly for your words of encouragement. You know what? We should've done that from the start... It was foolish of me to even—
-**Meursault:** ... Allow me to finish, Heathcliff. I am beginning to feel the need to practice hastening my speech.
-**Meursault:** We have experienced consistent escalation of risk merely by moving about the manor. Moreover, it is growing increasingly difficult to ensure Heathcliff's safety.
-**Meursault:** Therefore, in conclusion...
-Meursault paused for a moment.
-**Meursault:** ... I judged that we may have to stop the lightning from striking.
-**Meursault:** Even if that decision leads to our failure to obtain the Golden Bough.
-Everyone fell silent, deep in thought after hearing Meursault's judgment. It wasn't a decision based on cold, hard facts that we had come to expect from him.
-**Outis:** Agreed...
-**Outis:** It never appeared that the lightning strikes were a result of natural phenomena. It always struck at the most dramatic moments. Always on a certain trigger, killing the manor's power without fail.
-**Gregor:** Okay, let's think about this. Let's think about the circumstances...
-**Gregor:** ... surrounding each strike of lightning.
-**Ishmael:** First one was... yeah, at the funeral.
-**Ishmael:** When they were reading Catherine's will...
-**Rodion:** No, we can get a bit more specific than that.
-**Rodion:** It was when Heath called out Catherine's name.
-**Sinclair:** The second one...
-**Sinclair:** ... was when Linton said something hurtful to Heathcliff. All that verbal abuse...
-**Yi Sang:** The third was when Hindley drew his last breath. And...
-**Linton:** Thus all is ruined...
-Linton's exhausted voice broke through our musings.
-He looks around at the destroyed laboratory, the corpses, and the husks of dead Peccatula. There was a hollow look in his eyes.
-His face, already so sallow, had lost even more of its color. But he stood tall.
-Linton's gaze lingers for a moment on his sister's mangled corpse before moving toward Catherine in the coffin.
-**Linton:** Isabella... my dearest sister.
-**Linton:** So this is how our reunion was to be. It feels like it was just yesterday that you left our home without a word...
-**Ishmael:** You didn't even write to each other?
-**Linton:** She did send me a few childish letters. That she'd met her fated partner... That she's found true love. But she couldn't possibly introduce me to this person, as I would surely refuse to give my blessings...
-**Heathcliff:** You...
-**Heathcliff:** Do you even understand what you've done?
-**Linton:** I merely follow the path laid before me.
-**Linton:** ... The lightning has struck four times.
-**Gregor:** Yeah, we know. We know how to count, y'know...
-**Outis:** Executive Manager... I can tell from the way that man is speaking...
-**Outis:** ... that he may know the conditions that trigger the lightning strikes.
-Outis spoke plainly without even trying to lower her voice.
-**Linton:** Lightning strikes...
-**Linton:** Each strike of lightning is a blessing...
-**Linton:** For it signifies that you have a place in her heart.
-Linton looked straight toward Heathcliff, and I could finally see his face clearly for the first time.
-He wore the expression of deep, bottomless pain...
-It didn't change the fact that Linton was still extremely suspicious, and had quite a lot of things to answer for, but...
-... it began to sink in that he was also a man who was grieving for someone he loved.
-**Linton:** I lied to you, Heathcliff.
-**Linton:** Our marriage... was never happy.
-**Linton:** But I have spent my entire life struggling to earn a place in her heart.
-**Linton:** Knocking and knocking so that she would let me in.
-**Linton:** Yet there was nothing. She never once gave me an answer. Even now, she remains silent.
-**Yi Sang:** Linton.
-**Yi Sang:** Nothing... none of that justifies the atrocity that you have committed in building this abominable laboratory.
-**Linton:** …….
-**Meursault:** I have given some thought as to how so many people could disappear without leaving a shred of evidence.
-**Meursault:** It cannot be said that gangs kidnapped them by force, for there were no signs of resistance.
-**Meursault:** There have also been cases of simultaneous disappearances. Sometimes, even entire families would disappear all at once.
-**Rodion:** You actually read... the whole article?
-**Meursault:** Then, it can be reasoned that they weren't taken against their will. It would be more believable to say that they followed their would-be kidnappers willingly.
-**Linton:** …….
-**Ishmael:** Which means... the kidnapper was someone well-known. Someone with a decent reputation.
-**Ishmael:** What, did you offer them a job at the manor? Promise to treat them to a nice meal or something?
-**Linton:** …….
-**Yi Sang:** An experiment to 'produce a human', or so it was called.
-**Yi Sang:** Yet I cannot imagine a single human being for whom these heinous experimentations, all this sacrifice, this suffering... would have been worth it for.
-**Nelly:** Master Linton, even if it was Miss Catherine who asked you to do this, this is too—
-**Heathcliff:** ... What?
-**Nelly:** Oh...!
-**Heathcliff:** Catherine... she asked you to do all this? No, that's... impossible.
-Linton receives the Sinner's deluge of resentful accusations with an unstirring expression.
-**Linton:** Yes. I will not deny that everything was by Catherine's request. But it was by my will that every one of her requests were carried out to the letter.
-**Heathcliff:** I'm asking you why—
-**Linton:** The 'why' never mattered to me. So I never asked her.
-**Linton:** All I ever cared about was endlessly endeavouring to carry out her wishes, to do as I was told.
-**Ishmael:** Yeah, still... why? With your family's wealth, you could've just lived out the rest of your days in complete luxury with money to spare. So why...
-**Yi Sang:** Should T Corp. be made aware of what has transpired here...
-**Yi Sang:** ... you may be subject to a high degree of punishment, even if your family name were to mitigate it.
-**Linton:** You ask me why? Is it not obvious?
-**Linton:** Because I loved Catherine. Ever since the moment I laid my eyes upon her, to this very day. I have spent every single moment of my life pining for her.
-**Ishmael:** You're just desperately begging for her affection, blinded by your own obsession...
-**Linton:** Speak ill of me as you will. I care not.
-**Linton:** Because my joy comes from what morsel of affection she spared me.
-**Linton:** So... you have no idea how much I envied you, Heathcliff.
-**Heathcliff:** You envied... me? You?
-**Linton:** Even in her youth, when I would come to spend time with Catherine at this manor...
-**Linton:** She would always ask me the same question.
-**Linton:** "I wonder where Heathcliff has gone to? I wish he was here."
-**Linton:** Of course, you must have been hiding from her. For you could not bear the sight of us.
-**Linton:** And believe it or not, it was not I who burned your letters.
-**Linton:** In truth, I would have delivered them to her myself had I had my hands on your letters. Because that was how desperately Catherine was waiting for your news.
-**Linton:** Once you left, Catherine... she shut herself off in her room, refused to eat, and withered away.
-**Linton:** Gazing into a mirror, day and night... until one day, she calmly emerged from that very room and asked me for my hand.
-**Heathcliff:** A mirror...
-**Heathcliff:** ... She mentioned the same thing in the diary. That she saw herself in the mirror.
-**Linton:** Yet we kept no mirrors at the manor we lived.
-**Linton:** The mirror she looked into was, according to her, a gift.
-**Heathcliff:** ... A gift from who?
-**Linton:** If you would like to know what she saw in that mirror, what it was that she saw that prompted her to ask to marry me...
-**Linton:** ... Why don't you ask the diary yourself?
-**Linton:** Ask that old diary that remains in obstinate silence before me.
+**Heathcliff:** Isabella Edgar… młodsza siostra Lintona. Kilka razy przyjeżdżała tu z nim w odwiedziny.
+**Dante:** Na siostrę Lintona… nałożono Tożsamość Heathcliffa?
+**Heathcliff:** To nie był naprawdę on… Wymknął się nam…
+**Dante:** …Ta technologia, której używają… to chyba naprawdę ta sama technologia Tożsamości, co nasza.
+**Yi Sang:** …
+**Meursault:** Do tej pory uderzyły w sumie cztery pioruny.
+Pierwszy przerwał ciszę Meursault.
+**Meursault:** Gdyby oceniać, jakie działanie jest najrozsądniejsze z punktu widzenia firmy…
+**Meursault:** …rację miałby Linton, który kazał nam jedynie zabrać Złotą Gałąź.
+**Heathcliff:** Ach… czyli jak tchórze schować się w stodole i czekać, aż uderzy piorun?
+**Heathcliff:** No, wielkie dzięki, bardzo mi pomogłeś. Trzeba było tak od początku. Skąd taki jak ja wziął w ogóle śmiałość, żeby…
+**Meursault:** Nie. Jeszcze nie skończyłem, Heathcliff. Zaczynam odczuwać potrzebę ćwiczenia szybszego mówienia.
+**Meursault:** Samo poruszanie się po tej rezydencji nieustannie zwiększa ryzyko, a przede wszystkim coraz bardziej wątpliwe staje się bezpieczeństwo Heathcliffa.
+**Meursault:** Dlatego ostatecznie…
+Meursault na chwilę zamilkł.
+**Meursault:** …uznałem, że należy powstrzymać uderzenia piorunów.
+**Meursault:** Nawet jeśli w efekcie nie zdobędziemy Złotej Gałęzi.
+Meursault, który zdawał się wyłączać uczucia i mówić wyłącznie o faktach, wydał tak nieoczekiwany werdykt, że wszyscy się zamyślili.
+**Outis:** Rzeczywiście…
+**Outis:** Pioruny nie wyglądały na zwykłe zjawisko naturalne. Były bardziej dramatyczne… Piorun i zanik prądu przychodziły zawsze wtedy, gdy wydarzyło się coś konkretnego.
+**Gregor:** Do tej pory… odkąd przyjechaliśmy do tej rezydencji…
+**Gregor:** …kiedy biły pioruny?
+**Ishmael:** Pierwszy piorun… to było wtedy.
+**Ishmael:** Kiedy tamci odczytywali testament Catherine…
+**Rodion:** Nie, dokładniej to było…
+**Rodion:** …kiedy Heath wykrzyczał imię Catherine.
+**Sinclair:** Drugi piorun…
+**Sinclair:** …uderzył, kiedy pan Linton rzucił panu Heathcliffowi coś bardzo raniącego.
+**Yi Sang:** Trzeci, gdy Hindley wyzionął ducha. A potem…
+**Linton:** Wszystko zostało całkowicie… zniszczone.
+Wtedy rozległ się słaby głos Lintona.
+Linton wodził pustym wzrokiem po zdemolowanym laboratorium, po trupach i skorupach Peccatula.
+Jego i tak blada twarz pobladła jeszcze bardziej, ale stał wyprostowany.
+Jego spojrzenie przesunęło się po laboratorium, zatrzymało na makabrycznie okaleczonym ciele siostry… i wreszcie spoczęło na Catherine leżącej w trumnie.
+**Linton:** Moja siostra… Isabella.
+**Linton:** Zdaje się, że ledwie co odeszłaś z domu bez słowa, a tu takie spotkanie…
+**Ishmael:** Nie mieliście ze sobą żadnego kontaktu?
+**Linton:** Przysyłała mi czasem niemądre listy. Że spotkała swoje przeznaczenie… że znalazła prawdziwą miłość… ale nie może mi go przedstawić, bo na pewno bym się sprzeciwił…
+**Heathcliff:** Ty…
+**Heathcliff:** Ty w ogóle wiesz, coś ty narobił…
+**Linton:** Ja tylko postępuję zgodnie z ustalonym planem.
+**Linton:** …Uderzyły już cztery pioruny.
+**Gregor:** No, wiemy. Liczyć też umiemy…
+**Outis:** Kierowniku… sądząc po tonie…
+**Outis:** …Linton, ten człowiek, chyba wie, kiedy uderzają pioruny.
+Outis powiedziała to, nawet nie próbując ściszyć głosu.
+**Linton:** Pioruny…
+**Linton:** Piorun to błogosławieństwo…
+**Linton:** Znaczy bowiem, że jest się w jej sercu.
+Linton spojrzał prosto na Heathcliffa i dopiero wtedy wyraźnie zobaczyłem jego twarz.
+Malował się na niej głęboki, bezbrzeżny smutek, z którego nie umiał się wydobyć…
+Był podejrzany jak nikt inny i miał bardzo wiele do wyjaśnienia… ale patrząc na tę twarz…
+…dopiero teraz naprawdę do mnie dotarło, że on też stracił ukochaną osobę.
+**Linton:** Okłamałem cię, Heathcliffie.
+**Linton:** Nasze małżeństwo… nie było szczęśliwe.
+**Linton:** A jednak… chyba całe życie niestrudzenie starałem się znaleźć miejsce w jej sercu.
+**Linton:** Pukałem i pukałem do drzwi tego pokoju, żeby mnie wpuściła.
+**Linton:** Ale odpowiedzią wciąż było milczenie. Dawniej. I teraz.
+**Yi Sang:** Lintonie.
+**Yi Sang:** To nie może być odpowiedzią… na to straszliwe laboratorium.
+**Linton:** …
+**Meursault:** Zastanawiałem się, jak tak wielu ludzi mogło zostać porwanych, tak żeby nikt się nie zorientował.
+**Meursault:** Trudno uznać, że to po prostu sprawka kilku gangów, bo nigdzie nie było śladów oporu,
+**Meursault:** a do tego, jak pisano, często znikało wiele osób naraz, czasem całe rodziny.
+**Rodion:** Ty… przeczytałeś cały ten artykuł?
+**Meursault:** Skoro tak… bardziej prawdopodobne jest, że nikt ich nie wlókł siłą, tylko sami poszli.
+**Linton:** …
+**Ishmael:** Czyli porywacz musiał się cieszyć jakimś społecznym zaufaniem.
+**Ishmael:** Co pan im obiecywał? Posadę w rezydencji? Wystawny obiad?
+**Linton:** …
+**Yi Sang:** Mówiono, że to eksperyment, który ma stworzyć człowieka.
+**Yi Sang:** Lecz jak bym nie myślał, nie da się stworzyć człowieka tyle wartego, by usprawiedliwić wszystkie te ofiary.
+**Nelly:** Panie Lintonie… choćby nawet panienka Catherine o to prosiła… to…
+**Heathcliff:** …Co?
+**Nelly:** Ach…
+**Heathcliff:** Catherine o to prosiła, choć o tym wszystkim wiedziała? To niemożliwe… Przecież to niemożliwe.
+Choć przyjął w milczeniu cały ten potok żalów i pytań, Linton nie zdradzał najmniejszego poruszenia.
+**Linton:** Owszem, nie zaprzeczę, że prosiła o to Catherine. Ale decyzja, by wykonać to co do joty, była wyłącznie moja.
+**Heathcliff:** To czemu niby Catherine…
+**Linton:** Nigdy nie zapytałem jej o powód.
+**Linton:** Starałem się jedynie bez wytchnienia spełnić to, o co prosiła, i to bez skazy.
+**Ishmael:** Ale… dlaczego? Z pozycją pańskiego rodu… mógłby pan spokojnie wieść wygodne życie… a pan…
+**Yi Sang:** Myślisz, że T Corp., gdy się o tym dowie, zostawi cię w spokoju…
+**Yi Sang:** Nawet z twoim rodem za plecami nie unikniesz surowej kary.
+**Linton:** Powód… Czyż nie jest oczywisty?
+**Linton:** Kochałem Catherine. Od pierwszego wejrzenia aż po dziś dzień. Nie było chwili, bym jej nie kochał.
+**Ishmael:** Czy to nie jest po prostu… ślepe żebranie?
+**Linton:** Mówcie, co chcecie.
+**Linton:** Moje szczęście bierze się z jałmużny, którą wyżebrzę.
+**Linton:** Więc nigdy się nie dowiesz… jak bardzo ci zazdrościłem, Heathcliffie.
+**Heathcliff:** Zazdrościłeś… mnie? Ty?
+**Linton:** Odkąd Catherine była mała… ilekroć przyjeżdżałem do tej rezydencji i byliśmy razem…
+**Linton:** …ciągle pytała:
+**Linton:** “Czemu nie widać Heathcliffa? Chciałabym wiedzieć, gdzie się podział.”
+**Linton:** Ty oczywiście specjalnie chowałeś się tam, gdzie cię nie było widać, bo nie mogłeś na nas patrzeć…
+**Linton:** I choć nie dbam, czy uwierzysz, czy nie: to nie ja paliłem twoje listy.
+**Linton:** Przeciwnie, gdyby trafiły w moje ręce, od razu bym je jej oddał. Catherine przecież wyczekiwała wieści tylko od ciebie.
+**Linton:** Kiedy odszedłeś, Catherine zamknęła się w pokoju… nie jadła, zaniedbywała się…
+**Linton:** Tylko wpatrywała się w lustro… aż pewnego dnia jak gdyby nigdy nic otworzyła drzwi i powiedziała, żebyśmy się pobrali.
+**Heathcliff:** Lustro…
+**Heathcliff:** W pamiętniku też o tym pisała. Że zobaczyła siebie w lustrze.
+**Linton:** A przecież w rezydencji, w której mieszkaliśmy, nie trzymaliśmy luster.
+**Linton:** Mówiła, że ktoś jej je podarował.
+**Heathcliff:** …Ktoś?
+**Linton:** Co takiego Catherine zobaczyła w tym lustrze, że otworzyła drzwi i zaproponowała mi małżeństwo…
+**Linton:** …może sam zapytasz pamiętnik?
+**Linton:** Ten wytarty pamiętnik, który mnie nie raczy ani słowem…
 
 ### Etap 6-37 · Piorunochron
 
 *— Przed walką —*
 
-#### Wuthering Heights Laboratory
+#### Wuthering Heights - laboratorium
 
-**Gregor:** ... You're going to fight us? In your state?
-**Linton:** If you seek to disturb this experiment... then it falls to me to stop you.
-**Heathcliff:** What are you even looking to gain from this? By going this far?
-**Linton:** The same thing as always. I love Catherine, so I shall do as she wills me to.
-**Linton:** So that I may enter her room. I dare not wish to become a master of it; I merely wish that she would let me in...
-**Linton:** I wish that the sight of an opened door, that little gesture, would be more than enough.
-**Linton:** The thunder of every lightning that struck the manor...
-**Linton:** ... was the sound of her breaking heart.
+**Gregor:** …W takim stanie dalej chcesz z nami walczyć?
+**Linton:** Jeśli zamierzacie wprost przeszkodzić w tym eksperymencie… moim obowiązkiem jest was powstrzymać.
+**Heathcliff:** Po co to wszystko… Czego ty właściwie chcesz?
+**Linton:** Zawsze tego samego. Kocham Catherine, więc robię to, czego ona chce.
+**Linton:** Żebym mógł wejść do jej serca, do tego pokoju. Nie marzyłem, by być jego panem. Gdyby tylko mnie wpuściła…
+**Linton:** Myślę… że wystarczyłoby mi już samo to, by te drzwi się otworzyły.
+**Linton:** Każdy grzmot pioruna, który dotąd uderzył w rezydencję…
+**Linton:** …był odgłosem rozdzieranego serca Catherine.
 **Heathcliff:** …!
-**Linton:** With every heartbreak, the lightning strikes. The pain, the bereavement, the shock... are all manifest as lightning, then darkness...
-**Linton:** Thus, the lightning only indicates that the person in question was so important to her...
-**Dante:** Heathcliff, I think...
-**Dante:** Nelly was right.
-**Dante:** Catherine's still alive...
-It wasn't exact science or anything like that, but...
-... I've been feeling that gaze, coming from somewhere within the manor.
-Not an aggressive gaze, no. But it was certainly stubborn and lingering.
+**Linton:** Ilekroć serce Catherine się rozdziera, uderza piorun… Tak wielki ból i wstrząs po stracie przybiera postać piorunu i ciemności…
+**Linton:** Piorun jest zatem dowodem, jak drogi był jej ten człowiek…
+**Dante:** Heathcliff, wygląda na to…
+**Dante:** …że Nelly miała rację.
+**Dante:** Catherine nie jest martwa…
+Nie potrafiłem tego dokładnie wytłumaczyć, ale…
+…w całej rezydencji czułem na sobie czyjś wzrok.
+Nie wrogi, tylko… uporczywie wpatrzony.
 
 *— Po walce —*
 
-**Linton:** So there isn't anyone left...
-**Linton:** I won't last much longer.
-**Linton:** This is how I was born. How I've lived my entire life.
-**Gregor:** Yeah. Glad you know that. So why don't you—
-**Linton:** What... admit my sins and... surrender...?
-**Linton:** Ha ha... why would any of that ever matter to me?
-Linton looks up with a lighter expression, as though a burden has been lifted from his shoulders.
-**Linton:** This is as far as I will go.
-Then, with the gentlest voice, he begins speaking to... someone.
-His voice was overflowing with intense, fervent affection.
-**Linton:** As I have always told you... I have no regrets.
-**Linton:** I merely think that... we were both walking in different paces.
-**Linton:** And you always happened to walk ahead of me.
-**Linton:** Yet, even a sight of you from behind summoned butterflies in my stomach.
-**Meursault:** This man will die without immediate and appropriate medical attention from a professional doctor. He is extremely weakened.
-**Linton:** Still...
-**Linton:** Catherine, I wish you would...
-**Linton:** ... I wish my death would bring you even a trace of sorrow.
-**Catherine:** Even before I first laid my eyes upon that child, Linton...
-**Catherine:** ... he was watching me.
-**Catherine:** Unable to look away, even for a moment.
-**Catherine:** That child is wealthy. He looks like the prince charming from fairy tales of my childhood.
-**Catherine:** And he loves me so, so much.
-**Catherine:** See? His eyes glimmer like the very stars of the night sky with every second he lays them upon me.
-**Catherine:** I love Linton who loves me.
-**Catherine:** His eyes that twinkle for no one else but me.
-**Catherine:** His flaxen locks that flow for no one else but me.
-**Catherine:** His radiant smile that flashes for no one else but me.
-**Catherine:** Linton, who finds happiness through nothing else but me.
-When light returned to the manor, when I could finally see again...
-There stood Linton, wearing the brightest, happiest smile I had ever seen.
-... The machines of the laboratory were linked to his body.
-**Linton:** Ah... did you hear... the thunder...?
+**Linton:** Nikt już nie został.
+**Linton:** Pewnie długo nie wytrzymam.
+**Linton:** Tak się urodziłem. I tak przeżyłem całe życie.
+**Gregor:** No, skoro wiesz, to teraz grzecznie…
+**Linton:** Przyznać się do wszystkich win i… się poddać… o to ci chodzi?
+**Linton:** Ha, ha… Myślisz, że to ma dla mnie jakiekolwiek znaczenie?
+Linton z wyraźną ulgą na twarzy podniósł wzrok.
+**Linton:** Na mnie chyba już tu koniec.
+A potem zaczął mówić czułym głosem do kogoś.
+Jego głos przepełniała czułość, która aż się przelewała.
+**Linton:** Jak zawsze ci mówiłem, niczego nie żałuję.
+**Linton:** Myślę tylko, że nie szliśmy tym samym tempem.
+**Linton:** Ty po prostu zawsze byłaś szybsza.
+**Linton:** A ja tak bardzo kochałem nawet sam widok twoich pleców, że aż brakowało mi tchu.
+**Meursault:** Bez odpowiedniej pomocy lekarza ten człowiek wkrótce umrze. Jest skrajnie wyczerpany.
+**Linton:** A jednak…
+**Linton:** Catherine… chciałbym…
+**Linton:** …żebyś choć troszkę przeze mnie posmutniała.
+**Catherine:** Zanim po raz pierwszy spotkałam się wzrokiem z tym chłopcem, Lintonem…
+**Catherine:** …on już na mnie patrzył.
+**Catherine:** Długo nie mógł oderwać ode mnie oczu.
+**Catherine:** Ten chłopiec jest bogaty i wygląda jak królewicz z bajki.
+**Catherine:** I bardzo mnie lubi.
+**Catherine:** Popatrz. Ilekroć na mnie patrzy, jego oczy błyszczą jak gwiazdy.
+**Catherine:** Kocham Lintona, który kocha mnie.
+**Catherine:** Ten wzrok, który błyszczy tylko dla mnie.
+**Catherine:** Te złote włosy, które rozwiewają się tylko dla mnie.
+**Catherine:** Ten promienny uśmiech, który jaśnieje tylko dla mnie.
+**Catherine:** Lintona, który jest szczęśliwy tylko dzięki mnie.
+Kiedy do rezydencji wróciło światło i znów coś widziałem…
+…Linton uśmiechał się w zachwycie jak nikt inny.
+Z aparaturą laboratorium podłączoną do własnego ciała.
+**Linton:** Ach… słyszałeś? Wreszcie uderzył piorun.
 **Heathcliff:** …!
-**Linton:** Catherine weeps for me.
-**Linton:** Oh... Catherine!
-Linton musters every strength in his body and reaches out toward Catherine's coffin.
-**Heathcliff:** Wait, what are you—
-**Linton:** So now... is the right moment to...
-**Heathcliff:** ... STOP!
-I thought I saw tears of joy rolling down his cheeks, but...
+**Linton:** Catherine cierpi z mojego powodu.
+**Linton:** Ach… Catherine!
+Linton z całych sił wyciąga rękę w stronę trumny Catherine.
+**Heathcliff:** Zaraz… co ty…
+**Linton:** Więc teraz… nadeszła właściwa chwila…
+**Heathcliff:** …Przestań!
+Zdawało się, że po policzkach Lintona płyną łzy radości, ale…
 **Dante:** …!
-... they were his flesh beginning to melt off his face.
-**Linton:** Even if you will not permit me into your chambers... It's all right.
-**Linton:** I will await you within its walls forevermore.
-**Aseah** (*N Corp.*): To bring forth the pure form of humanity that once existed... was quite the simple task.
-**Yi Sang:** …….
-**Aseah:** You never had any talent in the culinary arts, Yi Sang. So you wouldn't understand.
-**Aseah:** Any kind of Identity could safely and securely be applied to it, as long as the 'dough' is in its purest form.
-**Ishmael:** What happened to... Linton?
-**Aseah:** Can't you see? He's become a dough, a batter; a pure being free of dregs.
-**Aseah:** So that it would always yield the finest results, regardless of what other ingredients you mix into it.
-**Heathcliff:** You call that mass of flesh... human?
-**Faust:** ... No. Creation of a new human is but a stepping stone in that process.
-**Faust:** Their ultimate goal must be to go even further beyond that 'dough'; they seek to reach the very origin... the primordial human. This is but a part of that process, merely an experiment along the way.
-**Aseah:** Oh…
-**Aseah:** Consider yourself fortunate that there aren't any other surviving researchers here other than myself.
-**Aseah:** If Director Hermann or any of the other higher-ups heard what you said, I'm sure they would be pulling all kinds of strings to take you in.
-**Gregor:** Mother... dammit, I knew that woman would be...!
-**Yi Sang:** The 'dough', the being you refer to as a human... I presume that one could apply any Identity from any possibility, no matter how distant and irrelevant the world, to that being...
-**Aseah:** Yes, Yi Sang. I knew that you would be most overjoyed to hear of this breakthrough.
-**Aseah:** This is the apex of what the Mirror technology is capable of.
-**Aseah:** Now all we have left to do is to leap from that apex, to soar beyond its limits.
-**Faust:** From what we know, there is... another Golden Bough located inside the manor.
-**Faust:** This 'dough' is a part of an experiment that can be conducted only with a preposterous magnitude of energy output.
-**Faust:** So the Golden Bough to accumulate that much energy...
-**Faust:** ... must be located on the rooftop of this manor.
-**Aseah:** …….
-**Aseah:** Correct. The Golden Bough acts as a lightning rod, draws the merciless strikes of lightning, then harnesses it into a form of energy for itself. Your breadth of knowledge is starting to get unsettling.
-**Aseah:** Well, now that everything is in order... I must really make my exit.
-**Gregor:** Not so fast! I'll get you and find out everything you know about what mother is planning—
-**Aseah:** Please, let us not waste each other's time by playing this pointless game of cat and mouse.
-**Aseah:** When the perfected Identity is applied over a dough, one such opaque, murky mist emerges. What a picturesque moment, most apt to bid you all farewell, is it not?
-**Aseah:** Director Hermann's son, was it? I hear that you are a veteran of the Smoke War. Then perhaps this may be a familiar sight to you, if a tad different in a few places.
-**Aseah:** And Yi Sang, my dear fellow.
-**Aseah:** Live. So that I may have aught to look forward to in the time I have left.
+…gdy przyjrzałem się bliżej, okazało się, że to topnieje mu twarz.
+**Linton:** Nawet jeśli nie możesz wpuścić mnie do swego pokoju… nic nie szkodzi.
+**Linton:** Będę czekał na ciebie, zamknięty w jego ścianach.
+**Aseah** (*N Corp.*): Sposób na stworzenie człowieka czystego jak niegdyś… był prosty.
+**Yi Sang:** …
+**Aseah:** Choć ty, który do gotowania nie miałeś za grosz talentu, pewnie tego nie zrozumiesz, Yi Sangu.
+**Aseah:** Jeśli istnieje ciasto bez żadnych domieszek… to każda Tożsamość, jaką się na nie nałoży, bezpiecznie się z nim zrośnie.
+**Ishmael:** Co się… stało z panem Lintonem?
+**Aseah:** Nie widać? Stał się idealnym ciastem bez domieszek.
+**Aseah:** Takim, które z czymkolwiek się zmiesza, da najlepszy wynik.
+**Heathcliff:** Tę marną bryłę mięsa… nazywacie człowiekiem?
+**Faust:** …Nie, stworzenie nowego człowieka to tylko etap…
+**Faust:** Ostatecznym celem jest zapewne coś poza tym ciastem, o którym pan mówi: pierwszy człowiek, który był przed nim. Ta sytuacja była dla nich zapewne tylko etapem i eksperymentem.
+**Aseah:** Och…
+**Aseah:** Powinnaś się cieszyć, że z badaczy przeżyłem tu tylko ja.
+**Aseah:** Gdyby to usłyszała dyrektorka Hermann albo ktoś inny z góry, staraliby się za wszelką cenę cię dopaść.
+**Gregor:** Matka… cholera, wiedziałem, że ona…
+**Yi Sang:** To… wytworzone ciasto, ta istota, którą nazywacie człowiekiem… Znaczy to, że może w nim zamieszkać pełna Tożsamość z możliwości dowolnego świata, choćby nic nas z nim nie łączyło…
+**Aseah:** Tak, myślałem, że ucieszy to ciebie bardziej niż kogokolwiek, Yi Sangu.
+**Aseah:** Dotarliśmy bowiem do samego krańca technologii lustrzanej.
+**Aseah:** Zostaje już tylko ostatni skok poza ten kraniec.
+**Faust:** Ustaliłam, że w rezydencji… znajduje się jeszcze jedna Złota Gałąź.
+**Faust:** To, co nazywacie “ciastem”, to eksperyment, który da się przeprowadzić tylko przy ogromnym nagromadzeniu energii.
+**Faust:** A Złota Gałąź… która ma tę energię gromadzić…
+**Faust:** …znajduje się na szczycie tej rezydencji.
+**Aseah:** …
+**Aseah:** Tak, służy za piorunochron: przyciąga bezlitośnie bijące wokół rezydencji pioruny i skupia moc Złotej Gałęzi. Zaczyna mnie to już trochę przerażać.
+**Aseah:** No, skoro wszystko gotowe… pora się wycofać ze sceny.
+**Gregor:** A dokąd to? Tym razem cię złapię i wyciągnę wszystko o planach matki…!
+**Aseah:** Oby żaden z nas nie tracił niepotrzebnie czasu na próby złapania mnie.
+**Aseah:** Kiedy nakłada się Tożsamość w idealnym stanie, wszystko dokoła spowija taki mleczny dym. Czyż to nie wspaniała chwila na pożegnanie?
+**Aseah:** Syn dyrektorki Hermann, prawda? Ponoć brałeś udział w Wojnie Dymnej. Może to ci się wyda znajome. Choć to trochę co innego.
+**Aseah:** A ty… Yi Sangu. Mój przyjacielu.
+**Aseah:** Przeżyj. Wtedy będę miał na co czekać w tym, co mi zostało.
 
 ### Etap 6-38 · Wild Hunt
 
 *— Przed walką —*
 
-#### Wuthering Heights Laboratory
+#### Wuthering Heights - laboratorium
 
-**Ishmael:** A perfected Identity...?
-**Hong Lu:** ... Who is he talking about?
-**Nelly:** He's... coming back.
-**Nelly:** Heathcliff... now fully primed...
+**Ishmael:** Tożsamość w idealnym stanie?
+**Hong Lu:** …O kim on mówi?
+**Nelly:** Wreszcie… znowu przyjdzie.
+**Nelly:** W pełni gotowy… tamten Heathcliff…
 **Dante:** …!
-**Heathcliff?** (*A Distant World*): Yes. I have returned.
-**Heathcliff?:** I, whose existence itself has become a sin... have returned to put an end to us all.
-**Heathcliff:** ... You...
+**Heathcliff?** (*Inny świat*): Tak, wróciłem.
+**Heathcliff?:** Ja, którego samo istnienie stało się grzechem, wróciłem, by z nami skończyć.
+**Heathcliff:** …Ty…
 **Josephine:** …!
-**Josephine:** ... You accursed beast...! Infernal demon... you've finally come to take our manor, 'ave you...?
-**Josephine:** Mistress, I shall not let that interloper... who dared to stain the honour of our manor...
-**Josephine:** Gah, kaugh...!
-**Heathcliff?:** HAHAHAHAHA!
-**Heathcliff?:** Every Wuthering Heights, at the end of all things in every world, eventually became mine!
-**Heathcliff?:** Every single death Hindley and Linton suffered was pathetic and writhing. And that shall be an immutable truth for all eternity to come.
-**Heathcliff?:** Thus Josephine, it is only right that you are mine as well.
-**Heathcliff?:** You are bound to heed my commands.
-**Josephine:** M-Mistress, this vagabond... he's...!
-**Heathcliff?:** I tire of your ramblings of your 'Mistress'. She is nothing but a rotting corpse, her flesh decayed and bones desiccated.
-**Josephine:** …….
-Josephine fell limp and motionless in Heathcliff's grasp.
-**Heathcliff?:** Ah! Josephine, Hindley, Linton! All of their pitiful souls tangled and fettered to this accursed destiny in every world! I have seen you far too many times in far too many worlds.
-**Heathcliff?:** I shall take you away from here, you pitiful souls who remain bound to Wuthering Heights even in death.
-The husks of dead Peccatula, Lintons, Hindleys, Josephines... all began to materialize and rise. They begin to form a procession.
-The countless bodies, husks, the wailing things in their wake...
-... all join the march.
-**Heathcliff?:** Thus approaches the final chapter of this tale.
-The other Heathcliff stands on the vanguard of the march, and lifts Catherine's Coffin onto his back.
-**Heathcliff:** You... you can't do that to Catherine—!
-**Heathcliff?:** Fine. I suppose we could play a game. It has been a while, hasn't it?
-**Heathcliff?:** Remember? We used to play games with Catherine on the rooftop of this manor. Why not reminisce upon that sweet memory, hm?
-**Heathcliff?:** If you wish to join us, pursue me. Pursue me and rise through the stairwell until your strength fails, Heathcliff.
-Heathcliff takes a step forward to seize him, but...
-... the endless march stands in his way.
-**Heathcliff?:** Oh, but it will not be that easy. Nor should it be.
-**Heathcliff?:** Your heart toward Catherine shan't be realized so painlessly.
-**Heathcliff?:** You must suffer more. Let desperation consume you. Become frenzied in your pursuit.
-**Dante:** The rooftop...
-**Faust:** Indeed, the roof houses the Golden Bough. When the two Golden Boughs come into physical contact with one another, they...
-**Outis:** ... I can think of a thousand different outcomes.
-**Heathcliff:** I don't know what he's planning to do with Catherine, but...
-**Heathcliff:** We have to stop him... we have to...!
-**Gregor:** Our retreat's been cut off. No way forward, no way back.
-**Dante:** Are they... Hindley, Linton, and Josephine from other worlds?
-**Faust:** They appear to be imperfect Identities, summoned from worlds chosen at random. It is the fate that awaits all those who become thralls to that Heathcliff.
-**Faust:** A phenomenon in which a Mirror World entity wreaks havoc across the dimensions in pursuit of every Heathcliff... In other words, the 'Wild Hunt'.
-**Ryōshū:** Like the Nocturnal March of a Hundred Demons.
-**Dante:** So... there's no end to them?
-**Faust:** He is the conduit that has brought them all to this world. He leads this army at its vanguard, as its Erlkönig... or the Erlking.
-**Faust:** This army will never stop until the Erlking's orders are withdrawn.
-**Nelly:** A brutal tempest... descends...
+**Josephine:** Ten przeklęty łajdak… ten pomiot z piekła… jednak naszą rezydencję…
+**Josephine:** Jaśnie pani, Josephine na pewno… tego, który splugawił naszą rezydencję…
+**Josephine:** Kh… khh…
+**Heathcliff?:** Ha, ha, ha, ha, ha!
+**Heathcliff?:** Każde Wuthering Heights, w każdym świecie, na samym końcu końców zawsze stawało się moje.
+**Heathcliff?:** Hindley i Linton zawsze umierali nędznie, wijąc się w męce, i zawsze tak będzie.
+**Heathcliff?:** Dlatego, Josephine, ty także jesteś moją własnością.
+**Heathcliff?:** Musisz iść za mną.
+**Josephine:** J… jaśnie pani, on… on nas…
+**Heathcliff?:** Mam dość tego zawodzenia o jaśnie pani, która dawno zgniła i się rozpadła.
+**Josephine:** …
+Josephine zwisła bezwładnie w uścisku Heathcliffa, bez najmniejszego ruchu.
+**Heathcliff?:** No! Josephine, Hindley, a także Linton! Wy, zaplątani w ten przeklęty los, byliście wszędzie.
+**Heathcliff?:** Was wszystkich, nieszczęśni, którzy nawet po śmierci nie możecie opuścić Wuthering Heights, zabiorę ze sobą.
+Skorupy Peccatula, które leżały porozrzucane, Lintonowie, Hindleyowie, Josephine… powoli podnosili się i formowali pochód.
+Niezliczone trupy, skorupy, wszystko, co wyło na podłodze tam, którędy przechodzili…
+…stawało się częścią pochodu i ruszało razem z nim.
+**Heathcliff?:** Ruszajmy ku ostatniemu rozdziałowi.
+Heathcliff na czele pochodu bierze na plecy trumnę z Catherine.
+**Heathcliff:** Ty… nie waż się tknąć Catherine…!
+**Heathcliff?:** Tak, po latach może nie zaszkodzi się trochę pobawić.
+**Heathcliff?:** Na dachu, gdzie bawiliśmy się z Catherine we dwoje, powspominajmy dawne czasy, co?
+**Heathcliff?:** Jeśli chcesz do nas dołączyć, goń mnie ze wszystkich sił i wejdź na górę, Heathcliffie.
+Heathcliff chciał ruszyć naprzód, by go pochwycić, ale…
+…niezliczony pochód zastępuje mu drogę.
+**Heathcliff?:** Ale nie pozwolę ci przejść tak łatwo.
+**Heathcliff?:** Twoje uczucie do Catherine nie może się spełnić tak bez trudu.
+**Heathcliff?:** Musi być bardziej bolesne, bardziej nędzne, bardziej rozpaczliwe.
+**Dante:** Na dachu jest…
+**Faust:** Tak, Złota Gałąź. Jeśli obie Złote Gałęzie się zetkną…
+**Outis:** Mogę sobie wyobrazić tysiąc różnych skutków.
+**Heathcliff:** Nie wiem, co on zamierza zrobić z Catherine…
+**Heathcliff:** …ale trzeba go powstrzymać… koniecznie…
+**Gregor:** Nie ma odwrotu ani w przód, ani w tył.
+**Dante:** Czy to… Hindley, Linton i Josephine z innych światów?
+**Faust:** Przypuszczalnie to niepełne Tożsamości przywołane z losowych światów. A zarazem koniec tych, którzy podporządkowali się wpływowi tamtego Heathcliffa.
+**Faust:** Zjawisko, w którym ktoś przetacza się przez wymiary, by zabić Heathcliffa z każdego lustrzanego świata… Można by je nazwać Wild Hunt.
+**Ryōshū:** Nocny pochód stu demonów.
+**Dante:** Czyli… będą się pojawiać bez końca?
+**Faust:** …To on ich przywołał, a sposób, w jaki prowadzi te zastępy, przywodzi na myśl Króla Olch.
+**Faust:** Będą się pojawiać, dopóki rozkaz Króla Olch nie zostanie odwołany.
+**Nelly:** Burza… nadciąga…
 
 ### Etap 6-39 · Wild Hunt 2
 
 *— Przed walką —*
 
-#### Wuthering Heights Laboratory
+#### Wuthering Heights - laboratorium
 
-Heathcliff was heavily wounded. It looked as though he could hardly stand, let alone wield a weapon.
-**Heathcliff:** Fuck... fuck!
-The club clattered to the floor and rolled away as the last vestiges of strength left him.
-**Heathcliff:** When I left this manor by my own volition, I...
-**Heathcliff:** ... I promised to myself that I would return a changed man.
-**Heathcliff:** So that I could at least stand proud before Catherine. So that she won't be embarrassed of me.
-**Heathcliff:** But... look at me. I couldn't protect her in the end. I can't even get nearer to her or hold my weapons proper, like an idiot.
-**Dante:** Heathcliff...
-**Heathcliff:** I know. I know that I don't... I know that I don't have anything to show for in my life.
-**Heathcliff:** I ain't educated. I've got a short fuse and a brutish personality.
-**Heathcliff:** Tell me, Clockhead... no, Manager.
-**Heathcliff:** This endless, overwhelming flood... Is this what it's like to face my sins?
-**Heathcliff:** Was my life so wretched that I deserve to suffer this endless swarm of sins?
-That can't be true.
-I wanted to believe that it can't be true.
-That, with the will and the determination to forge on...
-... the mist that once seemed impenetrable will one day part, and we will see the light at the end of the tunnel.
-That every struggle he endured, every lesson he's learned in this journey... couldn't have been for nothing.
-So please, please don't doubt the path I'm showing you.
-But...
-**Meursault:** There's... more of them.
-**Meursault:** They number greater than the last.
-But when I've led you into such absolute darkness... without even a hint of light...
-**Dante:** What should I...
-When even I'm starting to feel lost... What should I... do...?
+Heathcliff, cały poharatany, nie był w stanie nawet porządnie utrzymać broni.
+**Heathcliff:** Cholera… cholera!
+Jakby opuściły go resztki sił, pałka wysuwa mu się z ręki i toczy po podłodze.
+**Heathcliff:** Kiedy sam, z własnej woli, wywaliłem kopniakiem drzwi tej rezydencji i odszedłem…
+**Heathcliff:** …postanowiłem, że wrócę jako ktoś inny.
+**Heathcliff:** Żeby przynajmniej, kiedy stanę przed Catherine, nie musiała się mnie wstydzić…
+**Heathcliff:** Ale… sam zobacz. W końcu nie obroniłem Catherine, nie mogę się nawet do niej zbliżyć. Jak ostatni kretyn nie umiem nawet porządnie trzymać broni.
+**Dante:** Heathcliff…
+**Heathcliff:** Wiem. Wiem, że… nie przeżyłem porządnego życia.
+**Heathcliff:** Nieuk ze mnie, do tego mam paskudny charakter i często mnie ponosi.
+**Heathcliff:** Powiedz mi, Zegarowy Łbie… Nie. Kierowniku.
+**Heathcliff:** Czy grzech zawsze tak przytłacza i spada na człowieka bez końca?
+**Heathcliff:** Aż tak źle żyłem, że choćbym się przebijał i przebijał, to i tak napiera dalej?
+To niemożliwe.
+Tak chciałem wierzyć.
+Że jeśli ktoś chce iść dalej i naprawdę ma w sobie tę wolę…
+…to kiedyś na pewno nieprzenikniona mgła się rozstąpi i ujrzy światło.
+Że cały jego dotychczasowy wysiłek i to, co zrozumiał, nie poszły na marne.
+I żeby nie zwątpił choć w drogę, którą mu wskazuję.
+Ale…
+**Meursault:** Znowu… nadciągają.
+**Meursault:** Jest ich więcej niż poprzednio.
+Ale jeśli na tej drodze nie ma nic prócz ciemności, nie widać nawet na krok…
+**Dante:** Co…
+Kiedy nawet ja zaczynam błądzić… co mam zrobić…
 
-### Etap 6-41 · Droga bez Przejścia
+### Etap 6-41 · Droga bez wyjścia
 
 *— W trakcie walki —*
 
-#### Wuthering Heights Laboratory
+#### Wuthering Heights - laboratorium
 
 **Dante:** …Vergilius?
-**Rodion:** Woah... Am I seeing things? Guys, is it just me, or is that...?
-It was that very same Vergilius, who's never once seemed to care about what's happened to us, who never once took part in our journey...
-... wading through the Wild Hunt, into the basement.
-**Don Quixote:** S-Sir Vergilius... Most illustrious Color...!
-**Don Quixote:** My deepest apologies, for mine alertness is not as keen as it oft is. Could this be a dream...? Is it truly thee? May I pinch thy cheek, to ascertain my suspicions?
-**Vergilius:** Sounds like you've got enough energy to flap your gums.
-**Don Quixote:** Ooh...! What biting words! Forsooth, our very own Color has arrived indeed...!
+**Rodion:** Co jest… Chyba nie mam jakichś zwidów, co?
+To był ten sam Vergilius, któremu dotąd było zupełnie obojętne, co nas spotyka, i który nigdy się nie wtrącał…
+…a teraz szedł przez cały ten chaos w głąb piwnicy.
+**Don Quixote:** M… mości Barwny Fikserzeeee…
+**Don Quixote:** Zda mi się, iż zmysły mi się mącą i śnię… Czy to zaiste ty, mości panie? Czy mogę choć raz uszczypnąć cię w policzek?
+**Vergilius:** Widzę, że jeszcze się trzymasz. Masz nawet siłę gadać bzdury.
+**Don Quixote:** Ooo… Skoro tak lekko rzucasz kąśliwe słowa, toś zaiste nasz Barwny Fikser!
 
 *— W trakcie walki —*
 
-**Rodion:** Why... why are you here? I mean, I'm not saying that you shouldn't be here, but still...
-**Vergilius:** I simply could not bear to walk past this familiar sensation emanating from underneath the manor.
-**Vergilius:** The thick stench of the husks...
-**Vergilius:** ... and the terrible wailings.
-Vergilius gazes at the destroyed laboratory and the march of the Wild Hunt in collected, assured silence.
-Though I couldn't know everything about the path he walked...
-I could see the smallest glimpse of it.
-**Ishmael:** But you... you've never...
-**Vergilius:** ... involved myself? No, I haven't. And I shouldn't have.
-**Vergilius:** But it is pointless to waste your time on those whose path has ended.
-**Gregor:** On those whose path has ended...? You mean the Peccatula?
-**Vergilius:** Yes.
-**Vergilius:** I will handle this 'Wild Hunt' and the Peccatula born from the basement.
-**Sinclair:** But... there's literally no end to them. Can you...
-... handle it? But we were in no shape to deny his help out of worry.
-Sinclair barely stops himself. He couldn't bring himself to finish his sentence.
-Yet Vergilius understood the meaning of that silence.
-**Vergilius:** Yes. That is why I am handling this.
+**Rodion:** Czemu… czemu przyszedłeś? Znaczy, wcale nie mówię, że to źle, ale… i tak…
+**Vergilius:** Spod rezydencji dochodziło coś znajomego. Nie mogłem tego zignorować.
+**Vergilius:** Gęsty zapach skorup…
+**Vergilius:** …i rozdzierające zawodzenie.
+Vergilius patrzy na zrównane z ziemią laboratorium i na pochód, nie okazując ani poruszenia, ani zdziwienia.
+Choć nie mogłem wiedzieć wszystkiego o drodze, którą przeszedł…
+…miałem wrażenie, że zobaczyłem choćby jej skrawek.
+**Ishmael:** Ale pan… do tej pory ani razu…
+**Vergilius:** Nie wtrącałem się. I nie powinienem był. Także teraz nie powinienem.
+**Vergilius:** Tracenie czasu na tych, których droga dobiegła kresu, jest bezcelowe.
+**Gregor:** Tych, których droga dobiegła kresu…? Chodzi ci o te… Peccatula?
+**Vergilius:** Tak.
+**Vergilius:** Wszystkimi Peccatula, które rodzą się w piwnicy, i tym czymś, co nazywacie Wild Hunt, zajmę się ja.
+**Sinclair:** Ale one rodzą się… bez przerwy. Czy mimo to…
+Grzesznicy sami byli w zbyt ciężkim położeniu, by pytać: “Czy pan da radę?”.
+Sinclair z trudem przełknął resztę pytania, jakby nie potrafił go dokończyć.
+Vergilius chyba zrozumiał to przemilczenie.
+**Vergilius:** Tak. Dlatego mówię, że ja się tym zajmę.
 
 *— W trakcie walki —*
 
-**Faust:** …….
-Faust is looking at Vergilius with an inscrutable expression.
-**Faust:** ... Vergilius.
-**Vergilius:** Yes, I am aware. I won't be receiving everything I wanted from the contract. I will have to forgo my avarice, make compromises, or even give up a few clauses. I suppose I'll also be summoned to some bothersome meetings.
-**Vergilius:** Yet I was compelled to come here nonetheless.
-**Vergilius:** Ah, so much for my determination to follow the great flow. ... But I simply could not permit this stench, this sight to exist any longer. Even if it meant that I must swim against the flow.
-**Faust:** Very well.
-**Heathcliff:** …….
-**Heathcliff:** Oi, I...
-**Heathcliff:** ... I don't do shite like leaving a family behind.
-**Heathcliff:** At least, not... usually...
-**Vergilius:** You are all awfully talkative today. Whatever happened to following orders without questions?
-**Vergilius:** As you can see, I am not so weak that you must concern yourself with my well-being when there are much more pressing concerns. Besides, I know a more effective way of taking care of them.
-**Vergilius:** And...
-Vergilius looked down at the sword in his hand.
-**Vergilius:** I once left this weapon in the care of a kid I knew. When I returned, he... who should have returned this weapon to my hands... was no more. This blade was all that remained, abandoned on the ground.
-**Ryōshū:** The Gladius.
-**Vergilius:** My wish is that...
-**Vergilius:** ... no one will ever have to understand the meaning of that sight.
-The endless onslaught of the Peccatula and the Wild Hunt began swarming toward Vergilius.
-**Vergilius:** Family...
-**Vergilius:** A word I haven't heard in such a long time. What a... blood-drenched word it is.
-Blood poured from Vergilius' head like sweat and tears, seeping from where the crown dug under his skin.
-And a mantle began to ripple into existence once again.
-A mantle of blood.
-**Dante:** ... Let's leave this to Vergilius. We have to keep moving.
+**Faust:** …
+Faust wciąż patrzyła na Vergiliusa wzrokiem, z którego nie dało się nic wyczytać.
+**Faust:** …Vergiliusie.
+**Vergilius:** Wiem. Pewnie będę musiał zrezygnować z części warunków umowy. Odłożyć własne ambicje, iść na kompromis albo z czegoś zrezygnować. I pewnie kilka razy wezwą mnie na jakieś uciążliwe zebranie.
+**Vergilius:** A jednak. Musiałem tu przyjść.
+**Vergilius:** Pierwszy raz od bardzo dawna postanowiłem popłynąć z wielkim nurtem… ale nawet jeśli przyjdzie mi płynąć pod prąd, tego smrodu i tego widoku nie mogę ścierpieć.
+**Faust:** Rozumiem.
+**Heathcliff:** …
+**Heathcliff:** Słuchaj, ja…
+**Heathcliff:** …nie zostawiam rodziny za plecami, żeby samemu iść dalej.
+**Heathcliff:** Przynajmniej… zwykle…
+**Vergilius:** Ci, którzy zwykle odchodzą bez słowa, dziś wyjątkowo długo się żegnają.
+**Vergilius:** Jak widzisz, nie jestem taki słaby, żebyś musiał się wahać. Poza tym wiem, jak skuteczniej się ich pozbyć.
+**Vergilius:** I…
+Vergilius w milczeniu popatrzył na miecz, który trzymał w ręku.
+**Vergilius:** Był kiedyś taki dzień, kiedy nie zobaczyłem dzieciaka, który miał mi oddać pożyczoną broń… tylko ta pożyczona broń poniewierała się po ziemi…
+**Ryōshū:** Gladius.
+**Vergilius:** Co to znaczy…
+**Vergilius:** …oby nikt więcej nie musiał tego poczuć.
+Niezliczone Peccatula i Wild Hunt, które rodziły się w piwnicy, nadciągały w stronę Vergiliusa…
+**Vergilius:** Rodzina…
+**Vergilius:** Naprawdę… dawno nie słyszałem tego słowa. Trąci krwią.
+Korona na głowie Vergiliusa wpijała się w nią, a krew spływała po nim jak pot i łzy.
+Zarazem jakby załopotał płaszcz.
+Płaszcz z krwi.
+**Dante:** …Zostawmy to Vergiliusowi i chodźmy dalej.
 
-### Etap 6-43 · Złote Gałęzie
+### Etap 6-43 · Złota Gałąź
 
 *— Przed walką —*
 
-#### Wuthering Heights Hall
+#### Wuthering Heights - hol
 
-**Ishmael:** ... So how are there two Golden Boughs here? I mean, it's a rich family manor, but it's not like they're a corporation or a Syndicate.
-**Hong Lu:** Mm... One was acquired by Linton, who spent nearly all of his fortune on it, and...
-**Hong Lu:** I wonder how he got his hands on the second one?
-**Meursault:** It is possible that there may have been an involvement of a third party that helped Linton and Catherine.
-**Outis:** With what information we gathered from this Aseah... all evidence seems to point to Director Hermann of N Corp. being our 'third party'.
-**Rodion:** Right... hiring former Ring researchers of all people? That's not something you see every day.
-**Nelly:** So you have all been traveling with Heathcliff, collecting the Golden Boughs... Yes?
-**Outis:** ... Yes.
-**Nelly:** Then you must have had to fight so many people in your journey.
-**Gregor:** Hm. I suppose every day's been like a battlefield. We've all seen more than enough of our share of battles.
-**Outis:** Can't say I disagree with that comparison. Except we have tasted nothing but victory so far.
-**Nelly:** I see.
-**Nelly:** So... why are you looking for the Golden Boughs?
-**Ryōshū:** Boredom.
-**Rodion:** Well... maybe it'll lead us to loads of money?
-**Don Quixote:** Aha! Because that! Is an act of justice!
-**Ishmael:** It's all just a part of our contracts. I don't know what they're planning to do with the Golden Boughs, though.
-**Nelly:** So none of you even know why you are collecting the Golden Boughs.
-**Nelly:** ... Aren't you scared, Heathcliff?
-**Nelly:** Doing everything the company asks you to do, without asking a single question...
-**Nelly:** Do you ever worry about... what comes next...?
-**Heathcliff:** Nelly. I've always had a singular goal.
-**Heathcliff:** We all do. Because Clockhead keeps reminding us of our individual goals.
-**Heathcliff:** So... no. I've never been afraid.
-I could hear the faint sound of horse hooves echoing from above us.
-**Heathcliff:** And now, I have but one goal.
-**Heathcliff:** We have to go after that git. We can't let him take Catherine to the rooftops where the Golden Bough is.
-**Nelly:** But...
-**Nelly:** Isn't it too late now...? We are slow, yet he is swift.
-... Vergilius bought us this opportunity.
-He must have had to sacrifice something of his to get here. He made that decision for our sake.
-I will not waste this chance.
-**Ishmael:** This is the only way to the rooftops, right?
-**Nelly:** Yes.
-**Outis:** Agh... that bastard keeps sending those dregs after us...
-What we need...
-... isn't the strength to defeat them.
-What we need is a little time.
-**Dante:** …….
-**Dante:** Faust. I'm asking this out of pure curiosity, but...
-**Faust:** Do ask.
-**Dante:** There's gotta be a good reason my head is, of all things, in the shape of...
-**Dante:** ... a clock, right?
-**Faust:** It can be said that its shape was not determined randomly and without intent.
-**Faust:** As every shape is followed by concepts and symbols adherent to the laws of causality.
-**Dante:** And the Golden Bough has powers that I am yet to be aware of.
-**Faust:** You are not asking a question. You are asking for a confirmation.
-**Faust:** If that is the case...
-**Faust:** Simply do as you will, as one seeks the stars in the night sky.
-If I can... I mean, my clock or the Golden Bough... or whichever it is... can turn back time...
-... then what's there to say that I can't accelerate it or shorten it?
-Besides, I...
-... I did not want my Heathcliff to be tied down to his past like the Heathcliff from the other world was.
+**Ishmael:** …Tylko jak w rezydencji, która nie jest ani korporacją, ani Syndykatem, mogą być aż dwie Złote Gałęzie?
+**Hong Lu:** Hm… Jedną pan Linton zdobył, wydając na nią prawie cały majątek…
+**Hong Lu:** A skąd się wzięła ta druga?
+**Meursault:** Można przypuszczać, że istniała trzecia strona, która pomagała Lintonowi i Catherine.
+**Outis:** Sądząc po słowach tego Aseah… to pewnie dyrektorka Hermann z N Corp.
+**Rodion:** No tak… Już samo to, że zwerbowała byłych członków Serdecznego Palca… to była gruba sprawa.
+**Nelly:** Czyli państwo… cały czas zbierali Złote Gałęzie? Razem z Heathcliffem?
+**Outis:** …Tak.
+**Nelly:** To państwo pewnie musieli walczyć z mnóstwem ludzi.
+**Gregor:** Hm, można powiedzieć, że ciągle byliśmy na froncie. Bijatyk mieliśmy aż za dużo.
+**Outis:** Trafne porównanie. Pomijając fakt, że zawsze odnosiliśmy same zwycięstwa.
+**Nelly:** Rozumiem.
+**Nelly:** A… po co państwo szukają Złotych Gałęzi?
+**Ryōshū:** Z nudów.
+**Rodion:** No… może jak dobrze pójdzie, zbijemy na tym fortunę?
+**Don Quixote:** Ponieważ! Jest to czyn sprawiedliwy.
+**Ishmael:** Bo każdy z nas ma taką umowę. Chociaż nie wiem, co potem zrobią z tymi Gałęziami.
+**Nelly:** Czyli nikt z państwa nie wie dokładnie, po co zbiera Złote Gałęzie.
+**Nelly:** …Nie boisz się, Heathcliff?
+**Nelly:** Robić tylko to, co każe firma, nie wiedząc nawet po co…
+**Nelly:** I co będzie… potem…
+**Heathcliff:** Nelly, ja zawsze miałem tylko jeden cel.
+**Heathcliff:** Pewnie my wszyscy. Dzięki temu Zegarowemu Łbu, jak tylko zaczynamy zapominać, zaraz nam przypomina.
+**Heathcliff:** Więc… no tak. Chyba nigdy się nie bałem.
+Z góry dochodził cichy, ale wyraźny tętent kopyt.
+**Heathcliff:** Teraz mam jeden cel.
+**Heathcliff:** Trzeba gonić tego drania. Nie można pozwolić, żeby zabrał Catherine na dach, gdzie jest Złota Gałąź…
+**Nelly:** Ale…
+**Nelly:** Czy to nie za daleko…? My jesteśmy powolni, a on taki szybki.
+…Vergilius z trudem zdobył dla nas tę szansę.
+Żeby nam pomóc, on także musiał zrezygnować z części tego, co ma.
+Nie mogę… pozwolić, by ta szansa przepadła.
+**Ishmael:** Na dach prowadzi tylko ta droga, prawda?
+**Nelly:** Tak.
+**Outis:** Khh… Ten przeklęty łajdak bez przerwy wypuszcza te odpadki…
+Potrzebowaliśmy tylko jednego.
+Nie siły, żeby ich pokonać i się przebić…
+…tylko odrobiny czasu.
+**Dante:** …
+**Dante:** Faust, pytam z czystej ciekawości…
+**Faust:** Proszę mówić.
+**Dante:** To, że moja głowa… spośród tylu możliwych kształtów… ma akurat kształt zegara…
+**Dante:** …ma jakiś powód, prawda?
+**Faust:** Mogę jedynie powiedzieć, że przynajmniej nie wybrano go dowolnie spośród przypadkowych kształtów.
+**Faust:** Każdy kształt ma bowiem swoje wyobrażenie i symbol, wynikające z przyczyny i skutku.
+**Dante:** A Złota Gałąź ma pewnie moce, których jeszcze nie rozpoznałem.
+**Faust:** Odnoszę wrażenie, że Kierownik nie tyle pyta, ile chce uzyskać potwierdzenie.
+**Faust:** W takim razie wystarczy…
+**Faust:** …postąpić wedle własnej woli, tak jak szuka się gwiazd na nocnym niebie.
+Skoro ja… nie, mój zegar… nie, Złota Gałąź… cokolwiek to jest, ma moc cofania czasu…
+…to czy nie dałoby się też skrócić czasu albo go przyspieszyć i w ten sposób go zyskać?
+Poza tym nie chciałem, żeby Heathcliff…
+…jak ten Heathcliff z innego świata… pozostał uwięziony w przeszłości.
 **Dante:** …!
-**Sinclair:** Woah...! Do you feel that?
-**Sinclair:** We're... faster. Fast enough to outrun our enemies.
-**Faust:** This is not temporal acceleration, to be precise. It would be more accurate to say we are in a temporal deceleration field that slows everything except us within a certain radius.
-**Rodion:** Whatever it is, we'll catch up to him in no time!
-**Heathcliff:** Oi, Clockhead. ... Is this your doing?
-**Dante:** I... think so.
-The Sinners could've complained that 'this would've been very helpful a while ago!'... but I had nothing to say to them.
-Even I didn't know that I had access to such power. I just began to feel the possibility out of nowhere.
-**Heathcliff:** Everyone I've gone through in my life...
-**Heathcliff:** Either ignored me, scorned me, or I simply lost the plot before we even had the chance to build anything. It was always a mess.
-**Heathcliff:** But you, Clockhead...
-**Heathcliff:** What is wrong with you...? Why do you still hold any hope for me?
-**Heathcliff:** You needn't go this far for my sake. The company won't give two shites about any of this. The other Sinners won't, either. So why are you... why are you trying so hard?
-**Heathcliff:** I don't deserve any of it. I ain't worth—
-**Dante:** Because...
-**Król Olch Heathcliff** (*A Distant World*): …….
-**Ishmael:** Heathcliff, focus! He's getting away!
-**Heathcliff:** Bollocks...
-**Heathcliff:** Let's crack on for now.
+**Sinclair:** Ooo? Czujecie to?
+**Sinclair:** Jesteśmy… szybsi. Tak, że możemy zgubić wrogów i wbiec na górę.
+**Faust:** Ściśle mówiąc, nie przyspieszyliśmy czasu, tylko raczej spowolniliśmy na pewnym obszarze wszystko oprócz nas.
+**Rodion:** Nieważne, co to jest, w tym tempie zaraz go dogonimy, nie?
+**Heathcliff:** Zegarowy Łbie. To… twoja robota?
+**Dante:** Chyba… tak.
+Gdyby krzyknęli “Trzeba było tak od razu, skoro to umiesz!”, nie miałbym nic na swoją obronę.
+Bo nawet ja nie miałem pojęcia, że coś takiego potrafię. Po prostu nagle poczułem, że to możliwe.
+**Heathcliff:** Prawie wszystkie znajomości, przez które dotąd przeszedłem…
+**Heathcliff:** …zawsze kończyły się źle. Bo albo mnie olewali, albo mną gardzili, albo to mnie pierwszemu puszczały nerwy i wybuchałem.
+**Heathcliff:** Ale ty, Zegarowy Łbie…
+**Heathcliff:** Co z tobą jest? Czemu ciągle się mnie trzymasz?
+**Heathcliff:** Wystarczyłoby mieć mnie jako tako na oku… i nikt by słowa nie powiedział, ani firma, ani oni. Musisz się aż tak starać?
+**Heathcliff:** Przecież nie jestem tego wart, więc po prostu…
+**Dante:** Bo…
+**Król Olch Heathcliff** (*Inny świat*): …
+**Ishmael:** Heathcliff! Trzeba go złapać!
+**Heathcliff:** Cholera…
+**Heathcliff:** Na razie trzeba go gonić.
 
 ### Etap 6-44 · Król Olch
 
 *— Przed walką —*
 
-#### Wuthering Heights Hall
+#### Wuthering Heights - hol
 
-**Erlking Heathcliff** (*A Distant World*): …!
-**Heathcliff:** Stop...
-**Heathcliff:** I won't let you get away this time.
-**Heathcliff:** Give my Catherine back, you git.
-**Erlking Heathcliff:** ... Even if you were to pursue me, even if you were to grab me...
-**Erlking Heathcliff:** It will change nothing. Catherine has already left you.
-**Erlking Heathcliff:** That is the most undeniable truth, isn't it? Shovel up the soil and exhume her body for all you want. But this is an immutable truth.
-**Erlking Heathcliff:** There she lies, wearing an ineffable, ethereal smile. She always is.
-**Heathcliff:** I know. But I am trying my damnest to change it. So shut up and—
-**Erlking Heathcliff:** Hahaha! Change it?
-**Erlking Heathcliff:** Allow me to relieve you of the struggle. You will suffer, longing for her for as much as eternity permits... Searching for Catherine, who is long gone from this world...
-**Erlking Heathcliff:** ... until your heart finds peace.
-**Erlking Heathcliff:** Every strand of despair leads to the same answer. At the end of every path, you will mutter to yourself.
-**Erlking Heathcliff:** That once your repentance is complete, you shall lie beside her in that coffin with your cold, still heart.
-**Erlking Heathcliff:** I merely mean to lift the years of that suffering from your shoulders. Join the other Heathcliffs in their trail of penitence, and I shall grant you the early peace of your heart that you so deserve!
-**Heathcliff:** Sod off! I don't need your shite idea of 'peace'...
-**Heathcliff:** That's... not how I want to find my peace.
-**Erlking Heathcliff:** I wonder if you would say the same thing, even with the revelation that all of this... is exactly what Catherine wanted?
+**Król Olch Heathcliff** (*Inny świat*): …!
+**Heathcliff:** Stój…
+**Heathcliff:** Tym razem nie pozwolę ci uciec.
+**Heathcliff:** Oddaj mi moją Catherine, sukinsynu.
+**Król Olch Heathcliff:** …Choćbyś gonił mnie ile sił w nogach, choćbyś mnie dopadł…
+**Król Olch Heathcliff:** Cóż to zmieni? Catherine już cię opuściła.
+**Król Olch Heathcliff:** Tego jednego możesz być pewien. Odgarniaj ziemię, podnoś wieko trumny i patrz, ile zechcesz, a tego nie zmienisz.
+**Król Olch Heathcliff:** Ona leży tam zawsze tak samo, obojętna, z tym nieodgadnionym uśmiechem na ustach.
+**Heathcliff:** Wiem. Ale i tak spróbuję to zmienić. Więc zamknij się i…
+**Król Olch Heathcliff:** Ha, ha, ha! Zmienić?
+**Król Olch Heathcliff:** Mam ci powiedzieć, jak będzie? Przez czas bliski wieczności będziesz tęsknił za Catherine i tęsknił… błąkał się w poszukiwaniu Catherine, której nie ma…
+**Król Olch Heathcliff:** …aż pewnego dnia twoje serce wreszcie zazna spokoju.
+**Król Olch Heathcliff:** Każda rozpacz kończy się tą samą odpowiedzią. A wtedy zaczniesz mamrotać sam do siebie…
+**Król Olch Heathcliff:** …że gdy dopełnisz pokuty, położysz się w tej trumnie z zatrzymanym sercem i zaśniesz obok niej.
+**Król Olch Heathcliff:** Dlatego chcę ci oszczędzić tej męki. Dołącz do pochodu pokutnych Heathcliffów, a odpoczynek i spokój przyjdą do ciebie wcześniej!
+**Heathcliff:** Wsadź go sobie! Taki spokój…
+**Heathcliff:** Nie chcę… takiego spokoju.
+**Król Olch Heathcliff:** Czy powiesz to samo, kiedy poznasz całą prawdę? Nawet jeśli cała ta droga… była tym, czego pragnęła Catherine?
 
 *— W trakcie walki —*
 
-**Heathcliff:** Give Catherine... back.
-**Król Olch Heathcliff** (*A Distant World*): ... She is forever lost. Her consciousness is broken, scattered to a thousand places.
-**Heathcliff:** Shut up! You'll have to do much worse to make me give up!
-**Król Olch Heathcliff:** Gah...!
-Heathcliff the Erlking falls to his knees.
-We were less than ten paces from the rooftop; we had to stop him from going up the stairs no matter what.
-**Meursault:** He is bound. I cannot hold him with these chains for much longer; neutralize the target as soon as possible.
+**Heathcliff:** Oddaj… Catherine.
+**Król Olch Heathcliff** (*Inny świat*): …Catherine się nie obudzi. Jej świadomość rozprysła się już na wszystkie strony!
+**Heathcliff:** Zamknij się! Myślisz, że takim gadaniem zmusisz mnie, żebym odpuścił?
+**Król Olch Heathcliff:** Khh…
+Król Olch Heathcliff z bolesnym jękiem pada na kolana.
+Do dachu zostało nam niespełna dziesięć kroków, a my musieliśmy go zatrzymać za wszelką cenę.
+**Meursault:** Unieruchomiłem go. Dłużej tych łańcuchów nie utrzymam, cel należy szybko obezwładnić.
 
 *— Po walce —*
 
-#### Stairwell to the Rooftop
+#### Schody na dach
 
-**Nelly:** I'll knock that wretch unconscious! It is one of many lesser-known skills of Butlers to keep their foes neutralized.
-**Faust:** Dante. Our foremost priority should be...
-**Faust:** ... finding out who it was that showed the Erlking Heathcliff about Heathcliffs and Catherines in every world. The one who opened his eyes to the Mirror Worlds.
-**Dante:** ... I see now. Faust, you only have the potential to know all things... not the knowledge of all things.
-**Faust:** ... If that statement pertains to me, then yes. But that is—
-**Faust:** Understood. The very first question we must ask is how Catherine suddenly gained a keen interest in studying the Mirror Worlds. Considering that she had led a relatively normal life before Heathcliff's departure, this behavior seems highly irregular.
-**Ishmael:** So it's pretty much a given that there was someone acting behind the scenes, egging her on...
-**Faust:** Indeed. Someone who handed the mirror to Catherine, leading her to create the laboratory. Someone who had to have invited Erlking Heathcliff to this manor.
-**Meursault:** It must be someone close to Catherine. Someone who she heavily relied on.
-**Outis:** …….
-**Outis:** Executive Manager. If you would allow me to voice a few suspicions.
-**Outis:** Do you recall what Nelly said, when we first discovered the Golden Bough in the basement?
-**Nelly:** T-there! Is that the Golden Bough you were looking for...?
-**Dante:** Right... she did say that.
-**Outis:** Executive Manager. She couldn't have known that we were actively seeking the Golden Boughs. We never shared that information with her. The only thing she should have known at that stage is what Catherine's will stated: that she was leaving the Golden Bough to Heathcliff.
-**Outis:** And...
-**Outis:** When we encountered the Dead Rabbits in the corridor...
-**Outis:** She claimed that the 'word on the street' is that we must be wary of Dead Rabbits with red eyes, but... as you are well aware yourself, in the 'streets', their eyes would not have had any color.
-**Rodion:** Right? She wasn't even at an angle where she could see their eyes.
-**Outis:** It can only mean that she was already aware of that fact before we encountered them.
-**Dante:** Nelly...
-**Dante:** Don't let Nelly anywhere near Heathcliff...!
-But we were too late.
-**Nelly:** Now ascend to the rooftops... Heathcliff.
-**Heathcliff:** ... Nelly? Why are you talking to him...?
-**Król Olch Heathcliff** (*A Distant World*): Do you still not understand?
-**Król Olch Heathcliff:** It was Nelly who invited me to this manor!
-**Król Olch Heathcliff:** She summoned me here, gave me information I needed to utterly destroy that fool Hindley.
-**Król Olch Heathcliff:** Oh, and it was Nelly who introduced me to that girl, Isabella.
-**Król Olch Heathcliff:** Do not ask me why, for the answer is quite plain. Because we were both tired of enduring!
-Erlking Heathcliff, now freed by Nelly's hand...
-**Dante:** NO!
-Disappeared to the rooftop of the manor.
+**Nelly:** Ja go ogłuszę! Obezwładnianie przeciwnika to jedna z ukrytych specjalności Butlerów.
+**Faust:** Dante, najpierw musimy ustalić…
+**Faust:** …kto pokazał Królowi Olch Heathcliffy i Catherine ze wszystkich światów… Innymi słowy, kto pokazał mu lustrzane światy.
+**Dante:** Faust, ty jednak możesz poznać wszystko, ale nie wszystko wiesz.
+**Faust:** …Co do mnie, owszem. A to…
+**Dante:** Dowiem się kiedyś, kiedy przyjdzie twoja kolej. Na razie po kolei: ustalmy to, co trzeba ustalić teraz.
+**Faust:** Rozumiem. Idąc dalej tym tropem: trudno pojąć, jak kobieta, która aż do ucieczki pana Heathcliffa z domu wiodła zwyczajne życie, w pewnej chwili zaplanowała zakrojone na całość badania nad lustrzanymi światami.
+**Ishmael:** Czyli… ktoś musiał jej pomagać z ukrycia. To pewne.
+**Faust:** Ktoś, kto dał Catherine lustro, nakłonił ją do zbudowania laboratorium, a potem musiał jeszcze zaprosić do rezydencji Króla Olch Heathcliffa.
+**Meursault:** Ktoś bliski Catherine, na kim bardzo się wspierała.
+**Outis:** …
+**Outis:** Kierowniku. Kilka rzeczy wydało mi się podejrzanych.
+**Outis:** Czy pamięta Kierownik, co krzyknęła do nas Nelly, kiedy po raz pierwszy znaleźliśmy w piwnicy Złotą Gałąź?
+**Nelly:** T-tam! Czy to… ta Złota Gałąź, której państwo szukali?
+**Dante:** Rzeczywiście… tak powiedziała.
+**Outis:** Kierowniku. Testament mówił jedynie, że Złota Gałąź przypada Heathcliffowi. Ani razu nie zdradziliśmy Nelly, że szukamy Złotych Gałęzi.
+**Outis:** I…
+**Outis:** Kiedy w korytarzu natknęliśmy się na Dead Rabbits…
+**Outis:** …powiedziała też, że słyszała na ulicach o Dead Rabbits z czerwonym błyskiem w oczach… A jak wiadomo, na ulicach nie widać kolorów.
+**Rodion:** I stała pod takim kątem, że nawet nie mogła zobaczyć ich oczu…
+**Outis:** Musiała wiedzieć o tym wcześniej.
+**Dante:** …Nelly…
+**Dante:** Nie dopuśćcie Nelly do Heathcliffa…
+Ale było za późno.
+**Nelly:** No, a teraz szybko na dach… Heathcliff.
+**Heathcliff:** …Nelly? Czemu mówisz, patrząc na niego?
+**Król Olch Heathcliff** (*Inny świat*): Wciąż nie rozumiesz?
+**Król Olch Heathcliff:** To Nelly od początku zaprosiła mnie do tej rezydencji!
+**Król Olch Heathcliff:** To Nelly mnie tu sprowadziła i dostarczyła mi wiadomości, dzięki którym ten łajdak Hindley poszedł z kretesem na dno.
+**Król Olch Heathcliff:** Nawet z Isabellą, z tą dziewczyną, poznała mnie Nelly.
+**Król Olch Heathcliff:** Nie pytaj dlaczego. Czyż to nie oczywiste? Oboje mamy już dość znoszenia wszystkiego w milczeniu!
+Uwolniony przez Nelly Król Olch Heathcliff…
+**Dante:** Nie!
+…zniknął na dachu.
 
-### Etap 6-45 · Skradzione Życie
+### Etap 6-45 · Skradzione życie
 
 *— Przed walką —*
 
-#### Stairwell to the Rooftop
+#### Schody na dach
 
-**Heathcliff:** Nelly...
-**Heathcliff:** You... betrayed me?
-**Nelly:** This manor has never been on your side. Not even once.
-**Nelly:** And Heathcliff, I find it rather vexing that you would use the expression 'betrayal'.
-Heathcliff slowly approaches Nelly.
-I can't imagine the level of betrayal he must be feeling.
-**Heathcliff:** …….
-**Heathcliff:** Tell me... tell me why.
-**Nelly:** You've really changed, Heathcliff.
-**Nelly:** The old you wouldn't have bothered to ask even a single question before swinging that big club at my skull.
-**Heathcliff:** I'm asking, because it's you!
-**Heathcliff:** Do I really have to destroy... even our childhood?
-**Nelly:** …….
-**Nelly:** Heathcliff... what are you most afraid of?
-**Nelly:** I... wasn't afraid of the ghost that Miss Catherine claimed to have seen. I wasn't afraid of the tempest that sometimes shook this manor. Or how violent Mister Hindley would get when he was drunk.
-**Nelly:** Until one day... I became afraid.
-**Nelly:** I became afraid of an old woman whose heart and body were aged beyond their years.
-**Nelly:** I was that old woman. An old woman who suffered because of you, Heathcliff, and Miss Catherine in every world.
-**Nelly:** Round and round you and Miss Catherine went, both plagued by the hatred, the misunderstandings, the terrible obsessions...
-**Nelly:** And I, in every world, was always dragged under that wheel of destruction, suffering and struggling to my last haggardly breath. Again, and again, and again...
-**Nelly:** The worst thing...
-**Nelly:** ... was that all of us were ignorant of our doomed fates. I hadn't even an inkling that the two of you were consuming every minute of my life, little by little.
-**Nelly:** So... I showed it to her, too.
-**Nelly:** I told her that... it was a mirror shard that showed the beholder whatever their heart wished to see.
-**Faust:** The glass shards can make countless cracks in the hearts of humans.
-**Faust:** It shakes the very foundation of one's existence.
-**Faust:** The knowledge of Mirror Worlds can suck the meaning out of every struggle, everything that one has worked for their entire life...
-**Faust:** ... and plants the seeds of doubt in their heart.
-**Faust:** Doubts about the very path one seeks to take in their life. It's...
-**Faust:** ... enough to make them attempt to meddle with the selves in other worlds. Believing that it is the right thing to do.
-**Faust:** If someone has shown Nelly that mirror... then that must have been precisely their intended outcome.
-**Yi Sang:** ... Yet, a mirror technology that allows for such high degree of interactivity must be...
-**Nelly:** Then... everything began to unravel all on its own.
-**Nelly:** She conversed with someone on the other end of the mirror for a long time. Someone who was suffering as much as she was.
-**Nelly:** Then the laboratory began to take shape.
-**Nelly:** Oh, she mustn't have known even in her wildest dreams. She never once doubted me, even as she closed her eyes forevermore in that coffin! As naive as any other sheltered child, a caged bird.
-**Nelly:** I suppose it wasn't only naïveté, but also her own temperament. She was the kind of person who always had to be the center of everything.
-**Heathcliff:** …….
-**Nelly:** But please, do not deny every memory we've shared together.
-**Nelly:** The pity I felt for you as they abused you, wishing that you would live your best life, a life better than anyone else's... were all my honest feelings.
+**Heathcliff:** Nelly…
+**Heathcliff:** Ty… zdradziłaś?
+**Nelly:** Ta rezydencja nigdy nie była po twojej stronie. Ani razu.
+**Nelly:** A to słowo, “zdrada”, Heathcliff… trochę mi przykro, że go używasz.
+Heathcliff podchodzi do Nelly.
+Nie potrafię sobie wyobrazić, jak bardzo czuje się zdradzony.
+**Heathcliff:** …
+**Heathcliff:** Powiedz… powiedz mi dlaczego.
+**Nelly:** Naprawdę się zmieniłeś, Heathcliff.
+**Nelly:** Kiedyś nawet byś nie zapytał dlaczego.
+**Heathcliff:** Pytam, bo to ty!
+**Heathcliff:** Mam… własnymi rękami zniszczyć nawet nasze dzieciństwo?
+**Nelly:** …
+**Nelly:** Heathcliff… czego ty się boisz najbardziej?
+**Nelly:** Ja… nie bałam się ani ducha, którego podobno widziała panienka Catherine… ani burz, które czasem szalały nad tą rezydencją… ani pana Hindleya, który ledwie wypił, zaczynał się awanturować… Ha, niczego się nie bałam, ale…
+**Nelly:** Aż pewnego dnia… jednak znalazło się coś, czego się bałam.
+**Nelly:** Pewna osoba… która starzała się, wyniszczona na ciele i duszy.
+**Nelly:** To byłam ja. W każdym świecie cierpiałam przez ciebie, Heathcliff, i przez panienkę Catherine.
+**Nelly:** Między tobą a panienką Catherine zawsze krążyła nienawiść, nieporozumienia i straszliwe obsesje…
+**Nelly:** A ja, wszędzie, wpadałam pod szprychy tego koła, wciągało mnie i toczyłam się z nim aż do śmierci ze starości. I tak w kółko… w kółko…
+**Nelly:** Najstraszniejsze było to…
+**Nelly:** …że w żadnym z tych światów aż do końca nie wiedziałam nawet, że przez całe życie kradliście mi je po kawałeczku.
+**Nelly:** Więc… pokazałam to i panience.
+**Nelly:** Powiedziałam jej tylko… tylko tyle, że to odłamek lustra, w którym można zobaczyć to, co się pragnie zobaczyć.
+**Faust:** Odłamek lustra wywołuje w ludzkim sercu niezliczone pęknięcia.
+**Faust:** Bo wstrząsa wszystkim, czym człowiek był przez całe życie.
+**Faust:** Sprawia, że wszystkie dotychczasowe starania wydają się niczym…
+**Faust:** …a co więcej, zasiewa wątpliwość.
+**Faust:** Wątpliwość co do samego kierunku, w którym się zmierza, a jednocześnie…
+**Faust:** …każe ingerować nawet w siebie z innych światów. W niezachwianym przekonaniu, że to słuszne wtrącanie się.
+**Faust:** Jeżeli ktoś pokazał Nelly to lustro… to zapewne właśnie tego chciał.
+**Yi Sang:** Ale technologia lustrzana, która pozwala na tak daleko idącą interakcję, to z pewnością…
+**Nelly:** Potem… wszystko już poszło gładko.
+**Nelly:** Całymi godzinami nie wychodziła z pokoju, rozmawiając z kimś po drugiej stronie lustra, kto cierpiał tak samo jak ona…
+**Nelly:** …i tak zaczęło powstawać to laboratorium.
+**Nelly:** Nawet jej się nie śniło. Aż do chwili, gdy zasnęła w trumnie, ufała mi bez cienia wątpliwości! Dziecko wychowane w klatce jest takie naiwne.
+**Nelly:** Albo nie, to nie naiwność, tylko rzecz oczywista? Panienka zawsze musiała mieć wszystko kręcące się wokół siebie, inaczej nie była zadowolona.
+**Heathcliff:** …
+**Nelly:** Ale nie przekreślaj wszystkich naszych wspólnych lat.
+**Nelly:** Litość, którą czułam, kiedy się nad tobą znęcali, i to, że modliłam się, żeby kiedyś los obszedł się z tobą lepiej niż z kimkolwiek… to wszystko było szczere.
 
 *— Po walce —*
 
-**Nelly:** Miss Catherine was... difficult from time to time, but I do not wish to deny even the times we've spent together.
-**Nelly:** I even miss the late Mister Earnshaw Senior from time to time.
-**Nelly:** No... I never lived a life full of hate, animosity. I am just struggling desperately to change my destiny.
-**Nelly:** To get here, I worked myself to the bone... trained and worked harder than anyone else to become a Chief Butler...
-**Heathcliff:** ... Move...
-**Nelly:** ... You still endeavour to reach the rooftops? I must tell you that it is a fruitless effort. That other Heathcliff is already there.
-**Nelly:** And that is how this tale shall end.
-**Nelly:** This is the better ending, isn't it? You two couldn't even summon the smallest courage to talk to one another.
-**Heathcliff:** ... Stop it...
-**Nelly:** You two always believed everything I told you, without even one iota of doubt. Every little twist, every little nudge I made in my tales... taken as truth.
+**Nelly:** Panienka Catherine nieraz dawała mi się we znaki, ale nie chcę przekreślać lat, które przeżyłyśmy razem.
+**Nelly:** Czasem tęsknię nawet za świętej pamięci panem Earnshawem.
+**Nelly:** Tak… nie żyłam w nienawiści do całego świata. Po prostu z całych sił starałam się zmienić swoją przyszłość.
+**Nelly:** Żeby tu dojść… żeby zostać Chief Butler… harowałam bardziej niż ktokolwiek…
+**Heathcliff:** …Z drogi…
+**Nelly:** …Nadal chcesz iść dalej? Na nic się to zda. Tamten Heathcliff na pewno już dawno dotarł na dach.
+**Nelly:** I na tym ta opowieść się skończy.
+**Nelly:** Tak będzie lepiej. Prawda? Skoro nawet nie macie odwagi ze sobą porozmawiać.
+**Heathcliff:** …Przestań…
+**Nelly:** Wystarczyło, że trochę coś przekręciłam… albo powtórzyłam inaczej, a wy we wszystko wierzyliście.
 
-#### Catherine's Room
+#### Pokój Catherine
 
-**Nelly:** ... No, Miss. He hasn't sent you any letters. Though I am quite certain that he must be living a good life somewhere out there.
-**Nelly:** I'll send the invitation, Miss. It's still that same Heathcliff who didn't even bother to write you, but... when he sees this, he will have no choice but to return to this manor.
+**Nelly:** …Nie, panienko, żadnego listu nie było. Na pewno gdzieś mu się dobrze wiedzie.
+**Nelly:** Zaproszenie wyślę sama. Ten Heathcliff nie przysłał panience ani jednego listu, ale… zrobię tak, żeby musiał wrócić do tej rezydencji.
 
-#### Wuthering Heights Corridors
+#### Wuthering Heights - korytarz
 
-**Nelly:** Well, I don't recall her ever opening a letter.
-**Nelly:** Seriously, once she has her mind set on something, no one could convince her otherwise. No one...
+**Nelly:** Panienka nawet ich nie otworzyła.
+**Nelly:** Tego uporu nikt nie złamie. Nikt…
 
-#### Wuthering Heights Fireplace
+#### Wuthering Heights - kominek
 
-**Nelly:** You two have mired more people than you could imagine into your business. Yet you do not even talk to one another, nor do you ask questions.
-**Nelly:** Do you really believe that you even deserve to move on? With such slothfulness?
+**Nelly:** Pomiataliście mną i innymi jak nikt, a ze sobą nawet nie porozmawiacie, o nic się nie zapytacie.
+**Nelly:** Przy takim lenistwie uważasz, że masz prawo iść dalej?
 
-#### Stairwell to the Rooftop
+#### Schody na dach
 
-**Nelly:** No more. This tale ends here.
+**Nelly:** Koniec. Ta opowieść tu się kończy.
 
-### Etap 6-46 · Wyznanie Miłości
-
-*— Przed walką —*
-
-#### Stairwell to the Rooftop
-
-Nelly was right. Heathcliff the Erlking had already disappeared into the rooftops.
-The only chance Vergilius gave us... the awakening I managed with my clock...
-The very last of Heathcliff's hopes...
-**Heathcliff:** Yeah... It's...
-**Heathcliff:** ... over.
-**Heathcliff:** Endless vortex of colours, mixing into a sludge.
-**Heathcliff:** A splash of grey paint over the heart that once gleamed violet.
-**Heathcliff:** A splash of bloody red paint. Splashes of faded colours.
-**Heathcliff:** Again and again... until there was nothing but blackness.
-**Heathcliff:** Unseen by all. Unnecessary to anyone. The colour of the pitch-black night.
-**Heathcliff:** The colour of the Backstreets.
-**Sinclair:** Another power outage...
-**Dante:** ... Huh? Where did Heathcliff go...?
-**Hong Lu:** Yeah, he disappeared all of a sudden...
-**Heathcliff:** What are you talking about? I'm right here.
-**Nelly:** A predictable ending, is it not? He returned to the Backstreets. The place where our dear Heathcliff belongs.
-**Nelly:** Poor Heathcliff. Once again he turns his tail, tasting nothing but defeat and despair.
-**Heathcliff:** Stop... stop it. I don't want to hear any more of it!
-**Nelly:** Pitiful... isn't he? He would not have changed one bit, no matter how much time he spent in your company.
-**Nelly:** Look at Heathcliff the Erlking. Heathcliff the devil.
-**Nelly:** The very same end that awaits Heathcliff.
-**Dante:** Because...
-**Heathcliff:** I'm hurting. I don't want to be here anymore.
-
-#### Wuthering Heights Past
-
-**Catherine:** ... So I must marry Linton in the end.
-**Catherine:** Because it would degrade me to marry Heathcliff now.
-**Heathcliff:** Oh... bloody hell. It's this memory again.
-**Heathcliff:** Cathy and Nelly must be talking about me in that room.
-**Heathcliff:** Haah... I have to get out of here. If I had to stay and listen... my heart will crack and fall apart... until it completely shatters.
-
-#### Wuthering Heights Past?
-
-**Heathcliff:** And this bloody clock noise is back...
-**Heathcliff:** ... It could only mean that time's passing, no matter how much I suffer.
-**Heathcliff:** But... would waiting, letting time pass, change anything?
-**Heathcliff:** What difference would it...
-**Heathcliff:** Fine. I'll wait a little. So shut up and—
-**Catherine:** Marrying Linton would give me the means to help Heathcliff. I could make him a better person.
-**Catherine:** So he must never know the immense love I have for him.
-**Heathcliff:** …….
-**Heathcliff:** No. This time...
-**Heathcliff:** I don't want to shut this open door.
-**Heathcliff:** I'm still scared. Terrified, even. But...
-**Heathcliff:** Cathy, I'm sorry.
-**Heathcliff:** I've disappointed you.
-**Heathcliff:** Because I was too afraid to hear your true feelings.
-**Heathcliff:** I know. This future... is a future that will never come true. Not for us.
-**Heathcliff:** I wrecked everything with my hesitation.
-**Heathcliff:** I hurt more than just us; I hurt Nelly, too.
-**Heathcliff:** I have to start... fixing the things I've wrecked.
-**Catherine:** …….
-
-#### Wuthering Heights Hall
-
-**Dante:** Because...
-**Dante:** ... I don't want my Heathcliff...
-**Dante:** ... to live the rest of his life in regret.
-**Dante:** That is why... despite everything...
-**Heathcliff:** …….
-
-#### Wuthering Heights Past
-
-**Catherine:** Those flowers bloom in places like desolate moors or steep cliffsides.
-**Catherine:** So they may appear more lonely than anything else in the world.
-**Heathcliff** (*???*): …….
-**Catherine:** Do you want to know why I still love this flower the most?
-**Catherine:** All other flowers lose their colours and fade as they wither away.
-**Catherine:** But this flower... even as it withers and wilts...
-**Catherine:** ... remains the same colour.
-**Catherine:** So when you're gone, I will dry these flowers and decorate my room with them.
-**Heathcliff:** Uh... what, like make rings of them flowers? Don't say something so foolish.
-**Heathcliff:** Why would I ever leave you?
-**Heathcliff:** So stupid...
-**Heathcliff:** I never once realized what she meant by those words.
-**Heathcliff:** Everything you've ever said, Catherine... was an expression of love.
-**Heathcliff:** Oi, I'm back.
-
-#### Wuthering Heights Hall
-
-**Dante:** Heathcliff!
-**Ishmael:** Where the hell did you go? You blipped out of existence when the lightning struck, and...
-**Hong Lu:** Are you okay, Heathcliff?
-**Heathcliff:** No. It hurts. It still hurts like hell. But...
-**Heathcliff:** I will move past you and make my way to the rooftop, Nelly.
-**Nelly:** ... You're... what?
-**Heathcliff:** Heathcliff the Erlking will not be my future.
-**Heathcliff:** You, him... you both had access to every knowledge, but made the same choices anyway.
-**Heathcliff:** Not me. I'm going to make a different choice.
-**Heathcliff:** ... Thank you so much for looking after us, Nelly. It must have been very hard.
-**Faust:** Among the three individuals mentioned in Miss Catherine's will...
-**Faust:** Since Hindley and Linton are now both clearly deceased...
-**Faust:** ... it can be said that, at least on paper, the ownership of Wuthering Heights has been transferred to Heathcliff.
-**Heathcliff:** I'll give you a new future, Nelly. I'll give you freedom.
-**Heathcliff:** So start writing as you will.
-**Heathcliff:** Write your own tale. Or whatever else it is that you wish to do.
-With that, Heathcliff left Nelly behind and began making his way to the rooftop.
-Nelly collapsed to the floor, making an odd noise that sounded like a mixture of laughter and sobbing.
-**Nelly:** I'm... free to go...? I've been... freed? Then I... I can finally...
-**Heathcliff:** The hell are you lot doing down there, faffin' about? Come on up.
-**Dante:** …….
-**Dante:** For the first time... I really have no idea what you're thinking right now.
-**Heathcliff:** Thinking?
-**Heathcliff:** I don't really 'think' that hard, mate.
-**Heathcliff:** I just clearly know what I have to do.
-**Heathcliff:** That's all.
-
-### Etap 6-47 · Jedno Serce
+### Etap 6-46 · Słowo “kocham”
 
 *— Przed walką —*
 
-#### Wuthering Heights Rooftop
+#### Schody na dach
 
-Erlking Heathcliff awaits us on the rooftop. Just as Faust expected, the powerful and oppressive energy that surrounded him had only grown more ferocious since our last encounter.
-This must be because of the Golden Bough and the 'pure' form of humanity.
-Heathcliff watches us stumbling up the stairs through our exhaustion. He lowers Catherine's coffin to the rooftop floor.
-**Erlking Heathcliff** (*A Distant World*): What a sorry ending to this tale, is it not?
-**Król Olch Heathcliff** (*A Distant World*): You have no idea of the lengths I've gone to destroy both Hindley and Linton. How much I have pushed myself to the brink again and again.
-**Król Olch Heathcliff:** This is my own heaven. It is finally within my reach.
-**Heathcliff:** ... Heaven? This shite is your idea of a heaven?
-**Heathcliff:** Look again. You're in hell. Right in the middle of it.
-**Król Olch Heathcliff:** When I heard the news of Catherine's passing, I... began to see her face in all things.
-**Król Olch Heathcliff:** Even my very own face brought back her memories. Everything in the world became an unending reminder of who Catherine once was.
-**Król Olch Heathcliff:** A reminder of the fact that she once existed, only to be forever lost because of me...
-**Król Olch Heathcliff:** So... to breathe, to let my heart beat... I had to think of nothing but that singular wish.
-**Król Olch Heathcliff:** That burning, unchanging desire. My wish.
-**Heathcliff:** …….
-**Heathcliff:** To kill every Heathcliff in every world.
-**Król Olch Heathcliff:** Yes. That singular wish is the ultimate proof of my love.
-**Król Olch Heathcliff:** Through my campaign, I have seen so many versions of Heathcliff. Some grew wrathful. Some begged for mercy, for their lives...
-**Król Olch Heathcliff:** But in the end... they all admitted that they all had to perish for the good of Catherine, and willingly forfeited their lives.
-**Król Olch Heathcliff:** I found no pleasure in my work.
-**Król Olch Heathcliff:** How could I, when I made it my mission to slay those poor, wretched souls? When all of them died so alone, unloved by all that is living, by the world?
-**Król Olch Heathcliff:** Did you know that no one ever weeps for Heathcliff's death? So, the task falls to me to bury them. To shed my tears for them. Yet, only silence shall attend my own demise.
-**Heathcliff:** No. Your method's all wrong.
-**Heathcliff:** Of course, I would have given anything to make Catherine happy. Anything. But...
-**Heathcliff:** ... even you, who saw the possibilities of every world... missed something.
-**Król Olch Heathcliff:** What do you mean?
-**Heathcliff:** You said that in every world... Catherine and Heathcliff were destined to be miserable, didn't you?
-**Heathcliff:** But we could have been happy. We just missed that smallest key to happiness.
-**Król Olch Heathcliff:** No. No such world exists.
-**Król Olch Heathcliff:** Because of me— No, us! Because of our existence, Catherine will...!
-**Heathcliff:** Haaah... Bloody hell. I'm telling you that it's got nothing to do with our existence. The problem was that I wanted to believe that it was.
-**Heathcliff:** All I had to do...
-**Heathcliff:** All I had to do was to get over my embarrassment. That little fear. I just had to scrounge up the smallest morsel of courage to open the door... and talk to her.
-**Król Olch Heathcliff:** …….
-**Król Olch Heathcliff:** ... But how will you prove your theory when we have nothing left to prove it with?
-**Król Olch Heathcliff:** When my Catherine is long gone?!
-**Heathcliff:** Right.
-**Heathcliff:** I can't change the past, like you said. I can't prove it to you, either. Maybe none of this matters in the end, and Catherine might never wake up again no matter what I do. But...
-**Heathcliff:** ... I'm here anyway. On this rooftop.
-**Heathcliff:** Do... you understand what that means?
-**Król Olch Heathcliff:** …….
-**Heathcliff:** You, me... we're both wretches. I understand that...
-**Heathcliff:** But... I refuse to break like you did. Leaping from world to world, seeking to kill everyone that you deemed to be the cause of that misery...
-**Heathcliff:** ... No matter how broken my heart has become.
-**Król Olch Heathcliff:** Your speech rings hollow, Heathcliff, for the outcome is already decided. I will end your life and leap over to the next world to do the same.
-**Heathcliff:** Then what the hell are you waiting for?
-Heathcliff pulled the Golden Bough from the roof of the manor, where it was installed as a lightning rod.
-**Król Olch Heathcliff:** Haah... your struggle is meaningless. You cannot destroy the Golden Bough.
-**Heathcliff:** I can't destroy it, no... but I can stop it from working.
-**Król Olch Heathcliff:** You mean to kill me? You?
-**Heathcliff:** No. I will stab myself, just as you wished.
-**Król Olch Heathcliff:** ... You're... what?
-**Heathcliff:** I see.
-**Heathcliff:** I don't exactly understand why, but this Golden Bough bein' imbued with lightning is a necessary part of your plan, innit?
-**Heathcliff:** What if I just... drained its powers? That'd cock up your grand scheme, won't it?
-**Dante:** Wait... how do you even know that, Heathcliff?
-**Heathcliff:** I ain't educated, but you know I'm good at sniffing these things out.
+Tak jak mówiła Nelly, Król Olch Heathcliff zniknął na dachu.
+Jedyna szansa, którą dał nam Vergilius, to, czego dokonał mój zegar…
+…nawet jedyna nadzieja Heathcliffa…
+**Heathcliff:** Tak… to naprawdę…
+**Heathcliff:** …koniec.
+**Heathcliff:** Kolory bez końca się ze sobą mieszają.
+**Heathcliff:** Serce, które przez chwilę lśniło fioletem, pokrywa szarość.
+**Heathcliff:** Potem znowu kolor krwi, a na nim jeszcze warstwa wyblakłych barw…
+**Heathcliff:** I tak oto, nie wiadomo kiedy, mój kolor stał się czarny.
+**Heathcliff:** Kolor, którego nikt nie widzi. Którego nikt nawet nie musi widzieć. Kolor czarnej jak smoła nocy.
+**Heathcliff:** Kolor Zaułków.
+**Sinclair:** Znowu zgasło światło…
+**Dante:** …Hę? Nie widzę Heathcliffa.
+**Hong Lu:** Właśnie, gdzie się nagle podział Heathcliff…
+**Heathcliff:** O czym ty mówisz? Przecież tu jestem.
+**Nelly:** Przewidywalny koniec. Pewnie znowu wrócił do Zaułków. Nie ma miejsca, które pasowałoby do naszego Heathcliffa lepiej.
+**Nelly:** Biedny Heathcliff. I tym razem wraca tylko z goryczą porażki i zawodu.
+**Heathcliff:** Przestań… przestań. Nie chcę tego słuchać!
+**Nelly:** Żal go… nawet z wami nic by się w nim nie zmieniło.
+**Nelly:** Spójrzcie na Heathcliffa, który wrócił jako Król Olch, jako diabeł.
+**Nelly:** Oto koniec Heathcliffa.
+**Dante:** Chyba nie. Zresztą ty i tak słyszysz tylko tykanie.
+**Dante:** Bo…
+**Heathcliff:** Boli. Nie chcę tu dłużej być.
+
+#### Wuthering Heights: przeszłość
+
+**Catherine:** …W końcu chyba będę musiała wyjść za Lintona.
+**Catherine:** Bo gdybym teraz wyszła za Heathcliffa, poniżyłabym się.
+**Heathcliff:** Ach… do cholery jasnej. Znowu to wspomnienie.
+**Heathcliff:** Pewnie Cathy i Nelly właśnie gadają tam w pokoju o mnie.
+**Heathcliff:** Ha… muszę szybko stąd iść. Jeśli posłucham dłużej, serce na pewno pęknie mi na kawałki, a potem w ogóle rozleci się w drzazgi.
+
+#### Wuthering Heights: przeszłość?
+
+**Heathcliff:** Ale… to cholerne tykanie zegara wciąż słychać.
+**Heathcliff:** Czyli choćbym nie wiem jak cierpiał… czas płynie dalej…
+**Heathcliff:** Tylko… co zmieni, jak poczekam dłużej?
+**Heathcliff:** Co zmieni, jak poczekam…
+**Heathcliff:** Dobra. Poczekam. Więc przestań już…
+**Catherine:** Jeśli wyjdę za Lintona, będę mogła zrobić z Heathcliffa lepszego człowieka.
+**Catherine:** Dlatego on nie może się dowiedzieć, jak bardzo go kocham.
+**Heathcliff:** …
+**Heathcliff:** Nie, tym razem…
+**Heathcliff:** …nie chcę z powrotem zamykać tych otwartych drzwi.
+**Heathcliff:** Dalej się boję. Jestem przerażony. A jednak…
+**Heathcliff:** Przepraszam, Cathy.
+**Heathcliff:** Zawiodłem cię.
+**Heathcliff:** Bo bałem się usłyszeć, co naprawdę czujesz.
+**Heathcliff:** Wiem. Ta przyszłość… już nigdy do nas nie wróci.
+**Heathcliff:** Moje wahanie wszystko nam zniszczyło.
+**Heathcliff:** I nie tylko nam… Nelly też.
+**Heathcliff:** Teraz pora… naprawić to, co zniszczyłem.
+**Catherine:** …
+
+#### Wuthering Heights - hol
+
+**Dante:** Bo…
+**Dante:** …bo przynajmniej ja nie chcę, żeby Heathcliff…
+**Dante:** …przez resztę życia czegoś żałował.
+**Dante:** Dlatego… mimo wszystko…
+**Dante:** …chcę, żeby Heathcliff szedł dalej, na dach.
+**Heathcliff:** …
+
+#### Wuthering Heights: przeszłość
+
+**Catherine:** Te kwiaty kwitną na jałowych pustkowiach albo na stromych urwiskach.
+**Catherine:** Dlatego zawsze wyglądają tak samotnie i smutno.
+**Heathcliff** (*???*): …
+**Catherine:** Chcesz wiedzieć, czemu mimo to najbardziej lubię właśnie ten kwiat?
+**Catherine:** Wszystkie inne kwiaty usychają i płowieją.
+**Catherine:** A ten, nawet kiedy więdnie i schnie…
+**Catherine:** …ma ten sam kolor co na początku.
+**Catherine:** Więc kiedy ciebie nie będzie, ususzę te kwiaty i powieszę je w moim pokoju.
+**Heathcliff:** Ee… pierścionek? …Nie gadaj głupot.
+**Heathcliff:** Czemu niby miałbym od ciebie odejść?
+**Heathcliff:** Głupi byłem…
+**Heathcliff:** Do tej pory żyłem i nie rozumiałem, co znaczą te słowa.
+**Heathcliff:** Catherine, wszystko, co do mnie mówiłaś… znaczyło “kocham cię”.
+**Heathcliff:** Wróciłem.
+
+#### Wuthering Heights - hol
+
 **Dante:** Heathcliff!
-**Heathcliff:** Catherine...
-**Heathcliff:** I'm back.
-**Heathcliff:** Please, open the door.
-**Ishmael:** Why... why did you stab yourself? Is this how you wanted this to end?
-**Heathcliff:** Because I need Cathy in every corner of this manor to hear my call.
-**Heathcliff:** From what I've seen, the Golden Bough...
-**Heathcliff:** ... connects the hearts... together. Look, I'm flying by the seat of my trousers here.
-**Sinclair:** What are you...
-**Heathcliff:** Catherine... has become Wuthering Heights itself.
-**Heathcliff:** I don't understand how that happened.
-**Heathcliff:** But if Cathy... if she saw the same mirror that Nelly and this git peered into...
-**Heathcliff:** And if her heart was the same as mine all along...
-**Heathcliff:** ... I feel like I'd know what kind of choice she made.
-**Heathcliff:** Now that I think back on it... from the moment we set our foot upon this manor, Wuthering Heights kept pushing me away while the diary continued to soothe me.
-**Heathcliff:** We were never honest. Cathy, I... both of us.
-**Sinclair:** Heathcliff, what are you talking about...?
-The diary flips through its pages until it comes to a stop on the last page.
-**Catherine:** Would you like to hear a story, Heathcliff?
-**Catherine:** Long, long time ago, Josephine told me a little tale.
-**Catherine:** She said that there is a deep, ancient river flowing beneath this manor.
-**Catherine:** Every architect said that this was not a good place to build anything, let alone a house. That nothing should ever be built atop this hill.
-**Catherine:** Wuthering Heights was built here nonetheless. Over the unseen, hypogean river.
-**Catherine:** Ever since I was a child, I saw... the ghost of my late mother, wandering the halls of this manor.
+**Ishmael:** Gdzie się podziałeś? Jak uderzył piorun, nagle zniknąłeś bez śladu…
+**Hong Lu:** Wszystko w porządku, Heathcliff?
+**Heathcliff:** Nie. Dalej mi ciężko… dalej boli. Ale…
+**Heathcliff:** Zostawię cię tu i pójdę na dach, Nelly.
+**Nelly:** …Co?
+**Heathcliff:** Król Olch Heathcliff nie jest moją przyszłością.
+**Heathcliff:** Ty i on wiedzieliście wszystko, a mimo to wybraliście tak samo.
+**Heathcliff:** Ja jestem inny. Wybiorę inaczej.
+**Heathcliff:** …Dzięki, że tyle lat nas niańczyłaś, Nelly.
+**Faust:** Trzy osoby wymienione przez panią Catherine w testamencie.
+**Faust:** Skoro zgon pana Hindleya i pana Edgara można uznać za bezsporny…
+**Faust:** …to na papierze prawowitym właścicielem Wuthering Heights może zostać pan Heathcliff.
+**Heathcliff:** Dam ci przyszłość, jakiej chciałaś: wolność.
+**Heathcliff:** Więc pisz ją sobie, jak chcesz.
+**Heathcliff:** Swoją własną opowieść albo cokolwiek innego.
+Po tych słowach Heathcliff zostawił osuniętą na ziemię Nelly i ruszył na dach.
+Za naszymi plecami Nelly siedziała na podłodze i wydawała z siebie dźwięk, w którym nie dało się odróżnić śmiechu od płaczu.
+**Nelly:** Wolna… Jestem wolna? To teraz… teraz ja też…
+**Heathcliff:** Co tak stoicie? Szybciej, za mną.
+**Dante:** …
+**Dante:** Chyba pierwszy raz czuję, że nie wiem, o czym myślisz.
+**Heathcliff:** O czym myślę?
+**Heathcliff:** A kiedy ja w ogóle nad czymś głęboko myślałem?
+**Heathcliff:** Po prostu… chyba wyraźnie wiem, co mam robić.
+**Heathcliff:** I tyle.
 
-#### Catherine's Room
+### Etap 6-47 · To samo serce
 
-**Catherine:** Nelly... can't you see that ghost?
-**Nelly:** I told you, Miss! There are no such things as ghosts!
-**Nelly:** Why didn't you take your nap like I asked you to?!
-**Catherine:** …….
+*— Przed walką —*
 
-#### Wuthering Heights Fireplace
+#### Wuthering Heights - dach
 
-**Josephine:** Ooh... Mistress...
-**Catherine:** Thankfully, I wasn't the only one who was seeing ghosts.
-**Josephine:** I, Josephine, knew that you would one day return to our side.
-**Josephine:** That the river flowing beneath these lands would bring your grace back to this manor...
-**Josephine:** That, should my duties at this manor be complete, you would allow me to drink the river's waters...
-**Catherine:** And I've repeatedly seen that vision as I grew up.
-**Catherine:** After Heathcliff left me, after I'd lost every will to live...
-**Catherine:** ... Nelly brought me a mirror.
+Tamten Heathcliff, który czekał na nas na dachu, tak jak przewidziała Faust, roztaczał wokół siebie aurę jeszcze potężniejszą i groźniejszą niż przedtem.
+Najwyraźniej to sprawka materiału na czystą Tożsamość i Złotej Gałęzi.
+Patrząc, jak wdrapujemy się na górę, zataczając się, Heathcliff zdjął z ramion trumnę Catherine i postawił ją na dachu.
+**Król Olch Heathcliff** (*Inny świat*): Żałosny koniec tej opowieści, nie sądzisz?
+**Król Olch Heathcliff:** Ze wszystkich sił starałem się zniszczyć Hindleya i Lintona, nie oszczędzając samego siebie.
+**Król Olch Heathcliff:** Oto mój własny raj. Już prawie go osiągnąłem.
+**Heathcliff:** …Raj? Widzisz ten syf i jeszcze tak mówisz?
+**Heathcliff:** Przyjrzyj się dobrze. Jesteś w samym środku piekła.
+**Król Olch Heathcliff:** Kiedy się dowiedziałem, że Catherine nie żyje, ja… widziałem ją we wszystkim.
+**Król Olch Heathcliff:** Nawet gdy patrzyłem na własną twarz, przypominała mi się Catherine. Jakby cały świat bez końca mi przypominał, raz za razem…
+**Król Olch Heathcliff:** …że Catherine na pewno istniała na tym świecie, ale przeze mnie umarła na zawsze.
+**Król Olch Heathcliff:** Dlatego… żeby móc oddychać, żeby serce mogło mi bić… muszę myśleć tylko o jednym pragnieniu.
+**Król Olch Heathcliff:** O pragnieniu, które niezmiennie mnie trawi.
+**Heathcliff:** …
+**Heathcliff:** Trzeba zabić Heathcliffa w każdym świecie.
+**Król Olch Heathcliff:** Tak. I właśnie ta jedna rzecz była dowodem mojej miłości.
+**Król Olch Heathcliff:** Wielu Heathcliffów z początku też wpadało w gniew albo błagało o życie…
+**Król Olch Heathcliff:** …ale w końcu przyznawali, że ich śmierć służy Catherine, i oddawali życie z własnej woli.
+**Król Olch Heathcliff:** Nie sprawiało mi to przyjemności.
+**Król Olch Heathcliff:** Chodzić od świata do świata i zabijać Heathcliffów własnymi rękami, wiedząc, że nie został już nikt, kto by Heathcliffa kochał.
+**Król Olch Heathcliff:** Wiesz o tym? Kiedy Heathcliff umiera, nikt po nim nie płacze. Więc to ja go grzebię i opłakuję. Choć kiedy ja umrę, otoczy mnie tylko cisza.
+**Heathcliff:** Nie. Twój sposób jest zły.
+**Heathcliff:** Jasne, żeby Catherine była szczęśliwa, oddałbym wszystko. Ale…
+**Heathcliff:** …nawet ty, choć widziałeś wszystkie światy… jednej rzeczy do końca nie zrozumiałeś.
+**Król Olch Heathcliff:** Co masz na myśli?
+**Heathcliff:** Mówiłeś, że w każdym świecie Catherine i Heathcliff zawsze kończą żałośnie i nieszczęśliwie, tak?
+**Heathcliff:** A wystarczył jeden malutki klucz, żebyśmy byli szczęśliwi.
+**Król Olch Heathcliff:** Nie. Nie ma takiego świata.
+**Król Olch Heathcliff:** Ja! Nie, nasze istnienie sprawia, że Catherine zawsze…!
+**Heathcliff:** Ha… szlag mnie trafia. Mówię ci, że problemem nie było samo nasze istnienie. Problemem byłem ja, bo chciałem w to wierzyć.
+**Heathcliff:** Wystarczyło…
+**Heathcliff:** Wystarczyło otworzyć te drzwi, wejść… choćby ze strachem… choćby ze wstydem… zebrać odrobinę odwagi i się odezwać.
+**Król Olch Heathcliff:** …
+**Król Olch Heathcliff:** A jak… tego dowiedziesz? Nic nam przecież nie zostało.
+**Król Olch Heathcliff:** Moja Catherine dawno już zamknęła oczy!
+**Heathcliff:** Racja.
+**Heathcliff:** Tak jak mówisz, nie dowiodę tego, zmieniając przeszłość. Cokolwiek zrobię, Catherine może już nigdy nie otworzyć oczu. Ale…
+**Heathcliff:** …mimo to przyszedłem na dach.
+**Heathcliff:** Rozumiesz… co to znaczy?
+**Król Olch Heathcliff:** …
+**Heathcliff:** Obaj jesteśmy zmarnowanymi gnojami, to prawda, ale…
+**Heathcliff:** …ja nie będę jak ty łapał i zabijał wszystkich dookoła, żeby wytępić każdą przyczynę.
+**Heathcliff:** Choćby nie wiem jak mi się rozsypało serce.
+**Król Olch Heathcliff:** Cokolwiek powiesz, nic się nie zmieni, Heathcliffie. Zabiję cię… i przejdę do następnego świata.
+**Heathcliff:** To na co jeszcze czekasz?
+Heathcliff wyrwał Złotą Gałąź wbitą w dach jako piorunochron.
+**Król Olch Heathcliff:** Ha… Na nic to. Choćbyś nie wiem jak się starał, nie zniszczysz Złotej Gałęzi.
+**Heathcliff:** Zniszczyć nie zniszczę… ale zepsuć mogę.
+**Król Olch Heathcliff:** Zabić? Mnie? Ty?
+**Heathcliff:** Nie. Przebiję siebie, tak jak chciałeś.
+**Król Olch Heathcliff:** …Co?
+**Heathcliff:** Tak myślałem.
+**Heathcliff:** Nie bardzo wiem czemu, ale potrzebujesz tej Złotej Gałęzi naładowanej piorunami, nie?
+**Heathcliff:** To jak wyssę z niej tę moc, cały twój plan się wykrzywi, co?
+**Dante:** Chwila… skąd ty to wiesz, Heathcliff?
+**Heathcliff:** Wiesz przecież… z nauką u mnie krucho, ale nosa zawsze miałem dobrego.
+**Dante:** Heathcliff!
+**Heathcliff:** Catherine…
+**Heathcliff:** Wróciłem.
+**Heathcliff:** Otwórz mi drzwi.
+**Ishmael:** Czemu… czemu się przebiłeś? Takiego zakończenia chcesz?
+**Heathcliff:** Bo mój głos musi dotrzeć do Cathy w każdym kącie tego domu.
+**Heathcliff:** Z tego, co widziałem, Złota Gałąź…
+**Heathcliff:** …chyba łączy serce… z sercem… Robię po prostu to, co mi podpowiada przeczucie.
+**Sinclair:** Co ty…
+**Heathcliff:** Catherine… stała się samym Wuthering Heights.
+**Heathcliff:** Jak… to nie wiem.
+**Heathcliff:** Ale jeśli Cathy… zobaczyła to samo lustro co Nelly i ten tu…
+**Heathcliff:** …i jeśli przez cały czas czuła to samo co ja…
+**Heathcliff:** …to chyba wiem, co wybrała.
+**Heathcliff:** Jak się zastanowić, odkąd tu przyszliśmy, Wuthering Heights wciąż mnie odpychało, a pamiętnik wciąż mnie pocieszał.
+**Heathcliff:** Nigdy nie byliśmy szczerzy. Ani Cathy, ani ja…
+**Sinclair:** Heathcliff, o czym ty…
+Pamiętnik zatrzymuje się na ostatniej stronie.
+**Catherine:** Heathcliff, wiesz co?
+**Catherine:** Bardzo dawno temu Josephine opowiedziała mi pewną historię.
+**Catherine:** Mówiła, że pod tą rezydencją płynie bardzo stara, głęboka rzeka.
+**Catherine:** Że to złe miejsce i nie wolno tu niczego stawiać. Tak jednogłośnie twierdzili wszyscy architekci.
+**Catherine:** A mimo to Wuthering Heights stanęło. Nad tą niewidoczną, głęboką podziemną rzeką.
+**Catherine:** A ja od dziecka widywałam w tej rezydencji ducha mojej zmarłej mamy.
 
-#### Catherine's Room
+#### Pokój Catherine
 
-**Nelly:** Miss, I... found an interesting mirror.
-**Nelly:** It shows you some fascinating things; I suppose it is a magic mirror of sorts?
-**Nelly:** I thought you might enjoy such an invention.
+**Catherine:** Nelly… widzisz tego ducha?
+**Nelly:** Co panienka wygaduje? Nie ma żadnych duchów!
+**Nelly:** Trzeba było grzecznie zasnąć, kiedy kazałam panience się zdrzemnąć!
+**Catherine:** …
+
+#### Wuthering Heights - kominek
+
+**Josephine:** Och… jaśnie pani…
+**Catherine:** Na szczęście chyba nie tylko ja go widziałam.
+**Josephine:** Josephine wiedziała, że jaśnie pani wróci.
+**Josephine:** Że ta rzeka, co płynie w dole, przyniesie jaśnie panią z powrotem do tej rezydencji…
+**Josephine:** I że kiedy Josephine wypełni swoją służbę w tym domu, jaśnie pani pozwoli jej napić się z tej rzeki…
+**Catherine:** I widywałam go dalej, aż dorosłam.
+**Catherine:** Kiedy Heathcliff odszedł, a mnie odechciało się wszystkiego…
+**Catherine:** …Nelly pokazała mi odłamek lustra.
+
+#### Pokój Catherine
+
+**Nelly:** Panienko, zdobyłam… takie jedno niezwykłe lusterko.
+**Nelly:** Widać w nim różne ciekawe rzeczy. Chyba jest zaczarowane.
+**Nelly:** Pomyślałam, że panience spodobałby się taki wynalazek.
 **Catherine:** …!
-**Catherine:** In that mirror, I saw the infinite variations of Heathcliff and I.
-**Catherine:** I pulled Heathcliff to the utter abyss of desolation. He grew cold and unhappy... mired in an endless cycle of misfortune.
-**Catherine:** It was as though his fate was already written to be miserable. No matter what he did, he would always meet a wretched end.
-**Catherine:** Do you see that? I see... another ghost.
-**Nelly:** Miss, you are still very ill. Please do not let the chill winds sicken you further.
-**Catherine:** Why does that ghost weep so tragically? And why does she appear so... familiar?
-**Catherine:** I... I must gaze into the mirror again, Nelly...
-**Catherine:** I wished to find that single strand of possibility where Heathcliff can be happy...
-**Catherine:** So I gazed into that mirror night after night, night after night...
-**Catherine:** Until blood began to stream down my cheeks in place of tears...
-**Catherine:** At the end of the ceaseless wailings...
-**Catherine:** I found the Catherines who tasted the deepest despair.
-**Catherine:** You are... No other Catherine weeps as terribly as you do. Not in any of the worlds I have seen.
-**Every Catherine** (*A Certain Every World*): Because in this world... I am Heathcliff's murderer...!
-**Every Catherine:** We were just like you... desperately searching through every world we peered past the mirror...
-**Every Catherine:** But in no world are Heathcliff and I together in happiness. Our tale always ends in tragedy.
-**Every Catherine:** Thus suffering is all that remains! I have nothing to live for alone. I have no reason to go on. Ahhh...
-**Catherine:** Why can't Heathcliff be happy? Why can't *any* Heathcliff be allowed even an ounce of happiness?
-**Every Catherine:** There is but one answer.
-**Every Catherine:** That we are the cause of his misery. Because Catherine's existence is what brings misfortune to Heathcliff...!
-**Catherine:** …….
-**Catherine:** Every Heathcliff is miserable... because of me...
-**Catherine:** If I were to no longer exist in any world...
-**Catherine:** ... will every Heathcliff in every world find happiness?
-**Every Catherine:** Yes, he will. So... it's not too late. For the sake of every remaining Heathcliff in every world...
-**Every Catherine:** Please, invite us to your world beyond.
-**Every Catherine:** So that we may kill you first...
-**Every Catherine:** ... and move on to the next, to kill the Catherine of a different world. Again, and again...
-**Catherine:** Then...
-**Catherine:** ... only then can every Heathcliff reach his own heaven. The heaven where I no longer exist...
-**Catherine:** It felt as though I was freed from a heavy yoke.
-**Catherine:** It felt as though this was precisely what I was meant to do.
-**Catherine:** Because I love every Heathcliff.
-**Catherine:** Because he deserves to be happy.
-**Nelly:** I have done as you ordered. I have used some of my... connections in the Backstreets...
-**Nelly:** ... to bankrupt Mister Hindley. Last I heard, he gambled everything he had away.
-**Catherine:** I used Nelly, who asked her acquaintance to bankrupt my brother. Then I took the ownership of Wuthering Heights from him...
+**Catherine:** W tym lustrze zobaczyłam niezliczonych Heathcliffów i niezliczone siebie.
+**Catherine:** Heathcliff przeze mnie marniał, stawał się bezwzględny, popadał w przygnębienie… i bez końca pogrążał się w nieszczęściu.
+**Catherine:** Wyglądało to jak los utkany od samego początku. Tak czy inaczej, zawsze kończył w nędzy.
+**Catherine:** Widzisz tam? Znowu widzę innego ducha…
+**Nelly:** Panienka jest bardzo słaba. Niech panienka nie stoi na zimnym wietrze, tylko wejdzie do środka i odpocznie.
+**Catherine:** Czemu ten duch tak żałośnie płacze? I czemu wydaje mi się znajomy?
+**Catherine:** Muszę… dalej patrzeć w lustro… Nelly…
+**Catherine:** Chciałam znaleźć jedyną drogę, na której Heathcliff mógłby być szczęśliwy…
+**Catherine:** …więc całymi nocami patrzyłam w to lustro, i patrzyłam, i patrzyłam…
+**Catherine:** …aż z oczu popłynęły mi krwawe łzy…
+**Catherine:** Aż w końcu, na końcu tych nieustających krzyków…
+**Catherine:** …spotkałam Catherine pogrążone w najgłębszej rozpaczy.
+**Catherine:** Ty… jesteś Catherine, która ze wszystkich światów krzyczy najboleśniej.
+**Każda Catherine** (*Jeden ze wszystkich światów*): Bo w tym świecie Heathcliff umarł pierwszy, przeze mnie…!
+**Każda Catherine:** My też, tak jak ty, błąkałyśmy się po wszystkich światach za lustrem i patrzyłyśmy…
+**Każda Catherine:** Ale w żadnym świecie nie ma zakończenia, w którym Heathcliff i ja żylibyśmy razem szczęśliwie.
+**Każda Catherine:** Więc zostało nam tylko cierpienie! Sama nie mam po co żyć. Aaaaaach…
+**Catherine:** Dlaczego żaden Heathcliff nie może być szczęśliwy? Dlaczego?
+**Każda Catherine:** Odpowiedź jest jedna.
+**Każda Catherine:** To nasza wina. Skoro jest Catherine, Heathcliff musi być nieszczęśliwy!
+**Catherine:** …
+**Catherine:** Każdy Heathcliff jest nieszczęśliwy przeze mnie…
+**Catherine:** Jeśli zniknę we wszystkich światach…
+**Catherine:** …to każdy Heathcliff będzie mógł być szczęśliwy?
+**Każda Catherine:** Tak, więc… jeszcze nie jest za późno. Dla Heathcliffów z pozostałych światów…
+**Każda Catherine:** …zaproś nas do swojego świata.
+**Każda Catherine:** Najpierw zabiję tutaj ciebie…
+**Każda Catherine:** …a potem przejdę do następnego świata i znowu zabiję siebie… i znowu… i znowu…
+**Catherine:** Wtedy…
+**Catherine:** Wtedy Heathcliffowie dojdą do raju. Do raju, w którym nie ma mnie…
+**Catherine:** Dopiero wtedy poczułam, że spadają ze mnie wszystkie kajdany.
+**Catherine:** Wydawało mi się to czymś najzupełniej oczywistym, co muszę zrobić.
+**Catherine:** Bo kocham każdego Heathcliffa.
+**Catherine:** Bo on zasługuje na to, żeby być szczęśliwym.
+**Nelly:** Tak jak panienka kazała, wykorzystałam pewne… znajomości w Zaułkach.
+**Nelly:** Pan Hindley zbankrutował. Podobno przegrał w hazard cały majątek.
+**Catherine:** Z pomocą znajomego Nelly doprowadziłam brata do bankructwa i odebrałam mu Wuthering Heights…
 
-#### Wuthering Heights Basement
+#### Wuthering Heights - piwnica
 
-**Former Ring Researcher** (*N Corp.*): Don't worry about the results. We've done similar experiments in the past.
-**Former Ring Researcher:** It'll all work out as long as the laboratory is ready.
-**Catherine:** Certainly. The laboratory will be completed as you have requested. The price is not a matter of concern.
-**Former Ring Researcher:** And... like I've told you repeatedly...
-**Former Ring Researcher:** This method will overwrite your identity with that of another.
-**Former Ring Researcher:** Which is to say that your body should be free of consciousness.
-**Former Ring Researcher:** We've learned from one of our previous experiments that full, complete Identities can be summoned only when the body is empty.
-**Catherine:** I installed a massive laboratory in our basement to invite Catherine to our world.
-**Catherine:** I acquired the Golden Bough with Linton's help. However...
-**Hermann** (*N Corp.*): To summon a fully intact Identity... is an incredibly power-consuming procedure.
-**Hermann:** A single Golden Bough won't be enough to power it.
-**Hermann:** Lucky for you, we have recently procured ourselves a Golden Bough.
-**Hermann:** This Golden Bough, once installed on the roof of your manor, will collect all the necessary energy and relay it to the Golden Bough installed in the laboratory.
-**Catherine:** You are so kind.
-**Catherine:** What kind of payment do you ask in return?
-**Hermann:** Not monetary, that's for certain. Instead...
-**Hermann:** ... allow us to make a 'dough'. That is all I ask.
-**Catherine:** A 'dough'?
-**Hermann:** Yes. A pure, uncontaminated dough.
-**Every Catherine:** Invite me, please... please...
-**Catherine:** Mmhm. The experiment should be complete soon.
+**Badacz z Serdecznego Palca** (*N Corp.*): O wyniki proszę się nie martwić. Robiliśmy już kilka podobnych eksperymentów.
+**Badacz z Serdecznego Palca:** Byle tylko laboratorium zostało dobrze przygotowane.
+**Catherine:** Tak, przygotuję laboratorium dokładnie tak, jak mówiliście. Nieważne, ile to będzie kosztować.
+**Badacz z Serdecznego Palca:** I… powtarzam to po raz kolejny, ale…
+**Badacz z Serdecznego Palca:** …ta metoda polega na tym, że na ciało zostaje nałożona nowa Tożsamość.
+**Badacz z Serdecznego Palca:** A do tego w ciele nie może pozostać żadna świadomość.
+**Badacz z Serdecznego Palca:** Wcześniejsze eksperymenty dowiodły, że tylko wtedy możliwe jest przywołanie Tożsamości w pełnej postaci.
+**Catherine:** Żeby zaprosić Catherine, urządziłam w piwnicy ogromne laboratorium.
+**Catherine:** Z pomocą Lintona zdobyłam Złotą Gałąź. Ale…
+**Hermann** (*N Corp.*): Przywołanie Tożsamości w nienaruszonej postaci wymaga ogromnej ilości energii.
+**Hermann:** Jedna Złota Gałąź to za mało.
+**Hermann:** Ale na szczęście my też mamy jedną Złotą Gałąź.
+**Hermann:** Ta Złota Gałąź, wbita w dach, będzie zbierać energię i przesyłać ją do Złotej Gałęzi w laboratorium.
+**Catherine:** Jest pani naprawdę uprzejma.
+**Catherine:** Czym mam pani zapłacić?
+**Hermann:** Pieniędzy nie potrzebujemy. W zamian…
+**Hermann:** …pozwolisz nam zrobić ciasto? Taki mam warunek.
+**Catherine:** Ciasto?
+**Hermann:** Tak, ciasto bez żadnych domieszek, czyste i rafinowane.
+**Każda Catherine:** Prędko… prędko mnie zaproś…
+**Catherine:** Tak, wkrótce eksperyment będzie gotowy.
 **Catherine:** Nelly.
-**Catherine:** I no longer fear the ghosts.
-**Catherine:** Because all fear stems from the ignorance of its origin.
-**Catherine:** Maybe that is why I was so afraid of talking to Heathcliff.
-**Catherine:** Because I could not know, nor could I understand his ever-distant heart.
-**Catherine:** What I had thought to be ghosts... were just us from the other worlds.
-**Catherine:** Suffering, in wretched pain, yet wandering the manor still, determined to end my life.
-**Hermann:** Now, after the lightning strikes seven times upon your coffin...
-**Hermann:** ... the path to the other world will open, summoning the Catherine you want from the other world here.
-**Catherine:** I am certain that Linton will be happy.
-**Catherine:** Because you are doing this for me, whom you love so much.
-**Linton:** Once this coffin closes, that is it. You won't ever open your eyes again.
-**Catherine:** I know.
-**Catherine:** But this is not the end. I will always be watching over you, wherever you may be.
-**Linton:** ... Your word is my command. Everything shall be as you willed.
-**Linton:** Sweet dreams, my love...
-**Hermann:** Oh, a 'dough' of such high purity can become pretty much anything.
-**Hermann:** What I seek lies beyond that dough, however. It's something more primordial, something at the far beginning of all things...
-**Hermann:** But for you, I present a different Heathcliff...
-**Hermann:** Not your Heathcliff who left you without a word, and doesn't even care to return. A Heathcliff who exists for Catherine... and only Catherine.
-**Hermann:** And the river that flows beneath your manor... will be of great help to the both of us.
-**Hermann:** It may be that your consciousness isn't lost forever. Because the deepest river... arrests them from moving on.
-**Hermann:** Perhaps you would have a front seat to everything that is to transpire.
-**Catherine:** Heathcliff who exists just for me...? What are you talking about?
-**Catherine:** And... why am I watching all this happen?
-**Catherine:** Where am I?
-**Catherine:** Can anyone hear me?
-**Hermann:** Don't you worry. We will make sure that this summoning ritual is a resounding success.
-**Hermann:** And just in case you forget... remember to hold steadfast. Remember that all of this is for the good of Heathcliff whom you love so much.
+**Catherine:** Już się nie boję duchów.
+**Catherine:** Bo każdy strach bierze się z niewiedzy.
+**Catherine:** Pewnie dlatego tak bardzo bałam się rozmawiać z Heathcliffem.
+**Catherine:** Bo nie umiałam poznać jego serca, tak dalekiego i nieprzeniknionego.
+**Catherine:** To, co brałam za duchy… to byłyśmy my, z innych światów.
+**Catherine:** To byłam ja, nieszczęśliwa i udręczona, która błąkała się po tej rezydencji, żeby zabić mnie.
+**Hermann:** No więc, kiedy w twoją trumnę uderzy siedem piorunów…
+**Hermann:** …otworzy się przejście z innego świata… i będzie można przywołać Catherine, jakiej pragniesz.
+**Catherine:** Linton też będzie szczęśliwy.
+**Catherine:** Bo robisz to dla mnie, a przecież mnie kochasz.
+**Linton:** Jeśli zamkniemy trumnę, już nigdy nie otworzysz oczu.
+**Catherine:** Wiem.
+**Catherine:** Ale to nie koniec. Zawsze i wszędzie będę na ciebie patrzeć.
+**Linton:** …Spełnię wszystko, czego pragniesz.
+**Linton:** Śpij słodko, ukochana…
+**Hermann:** Ach, to ciasto będzie bardzo czyste, więc da się z niego zrobić cokolwiek.
+**Hermann:** Choć mnie bardziej niż samo ciasto interesuje to, co jest dalej. To, co było na samym początku…
+**Hermann:** Ale zamiast jakiegoś Heathcliffa, który ani myśli wracać…
+**Hermann:** …zrobię ci Heathcliffa, który będzie tylko dla Catherine. Innymi słowy… Heathcliffa tylko dla ciebie.
+**Hermann:** A poza tym ta rzeka, co płynie pod twoją rezydencją… może bardzo pomóc i tobie, i mnie.
+**Hermann:** Twoja świadomość może wcale nie zniknąć na zawsze. Ta rzeka, płynąca na samym dnie świata… zatrzymuje świadomość.
+**Hermann:** Może nawet nieźle będzie przyglądać się temu wszystkiemu z jakiegoś miejsca.
+**Catherine:** Heathcliff tylko dla mnie? Co to ma znaczyć?
+**Catherine:** I… czemu ja na to wszystko patrzę?
+**Catherine:** Gdzie ja w ogóle jestem?
+**Catherine:** Czy ktoś w ogóle mnie słyszy?
+**Hermann:** O nic się nie martw. Przywołanie na pewno się powiedzie.
+**Hermann:** I tak na wszelki wypadek: bądź dzielna i pamiętaj. To wszystko dla Heathcliffa, którego kochasz.
 
-#### Wuthering Heights Rooftop
+#### Wuthering Heights - dach
 
-**Every Catherine:** …….
-... The clock turns to revive Heathcliff, who stabbed himself with the Golden Bough...
-**Heathcliff:** ... Catherine.
-Eventually... Catherine from a distant world is slowly pulled from the Coffin the other Heathcliff is carrying.
-The Golden Bough that impaled Heathcliff began to return to whence it came...
-... Back to where Heathcliff first tore it from, like it was meant to be.
+**Każda Catherine:** …
+…żeby przywrócić Heathcliffa przebitego Złotą Gałęzią, zegar się obrócił…
+**Heathcliff:** …Catherine.
+Wreszcie… Catherine z innego świata, niczym duch, zostaje wyciągnięta z trumny, którą dźwigał tamten drugi Heathcliff.
+Złota Gałąź, która przebiła Heathcliffa… jakby szukała miejsca, w którym powinna być…
+…powoli wracała tam, skąd Heathcliff ją wyrwał.
 
-### Etap 6-48 · Każdy ze Światów
+### Etap 6-48 · Wszystkie światy
 
 *— Przed walką —*
 
-#### Wuthering Heights Rooftop
+#### Wuthering Heights - dach
 
-Catherine, who Heathcliff desired so desperately to reach... she was walking out of the coffin, her eyes opened.
-Yet...
-**Heathcliff:** No.
-**Dante:** The seventh lightning has struck...
-**Dante:** She's... being overwritten by a Catherine from a different world...
-**Heathcliff:** Please don't do this, Catherine.
-**Heathcliff:** I endured everything for you. Everything at the manor. Everything I suffered out there.
-**Heathcliff:** All I ever wanted was to see you again... to return to this manor, to meet you...
-The space surrounding Catherine, who is screaming and wailing... begins to bend and refract as though something has gone wrong.
-**Every Catherine** (*A Certain Every World*): …….
-**Every Catherine:** Catherine!
-**Every Catherine:** Why have you changed your mind?! Have you forgotten our wish?
-**Every Catherine:** You have spent countless days and nights watching how Heathcliff suffers! The suffering that we have inflicted upon him!
-**Catherine:** No...
-**Catherine:** It's... different.
-**Catherine:** The only person who can tell me this is...
-**Every Catherine:** Does it not matter to you, what happens to every Heathcliff in every world? Are you truly so selfish that you feel detached from its consequences?
-**Every Catherine:** I am Heathcliff. My greatest miseries in this world have been Heathcliff's miseries, and I have watched and felt each from the beginning: my great thought in living is himself!
-**Every Catherine:** If all else remained, and he were annihilated... no Catherine should seem a part of that world any longer!
-**Król Olch Heathcliff** (*A Distant World*): Cathy! You are here, somewhere...! Where are you?!
-**Dante:** The Identity... something's gone wrong with the summoning.
-**Faust:** It is likely that Miss Catherine's will is intervening in the summoning.
-**Ishmael:** She's... refusing the summoning?
-**Every Catherine:** Do not obstruct me! Summon me, if your love for Heathcliff is true!
+Catherine, której Heathcliff tak bardzo pragnął, wychodziła z trumny z otwartymi oczami.
+A jednak…
+**Heathcliff:** Nie.
+**Dante:** Uderzył siódmy piorun…
+**Dante:** Catherine z innego świata… nakłada się na nią…
+**Heathcliff:** Catherine, nie rób mi tego.
+**Heathcliff:** Wszystko, co znosiłem w tej rezydencji i poza nią, znosiłem dla ciebie.
+**Heathcliff:** Chciałem tylko wrócić do tej rezydencji… i zobaczyć się z tobą. Nic więcej…
+Wokół krzyczącej i zawodzącej Catherine przestrzeń zaczyna się wykrzywiać, jakby coś było nie tak.
+**Każda Catherine** (*Jeden ze wszystkich światów*): …
+**Każda Catherine:** Catherine!
+**Każda Catherine:** Czemu samowolnie zmieniasz zdanie? Zapomniałaś o naszym życzeniu?
+**Każda Catherine:** Przez niezliczone dnie i noce patrzyłaś, jak przez nas Heathcliff staje się nędzny i nieszczęśliwy!
+**Catherine:** Nie…
+**Catherine:** To co innego…
+**Catherine:** Jedyny, kto może mi powiedzieć coś takiego…
+**Każda Catherine:** Myślisz, że to, co się stanie z każdym Heathcliffem z tego świata, nic cię nie obchodzi?
+**Każda Catherine:** Heathcliff to ja. Największym cierpieniem, jakie zaznałam na świecie, było cierpienie Heathcliffa, a tym, o czym najwięcej myślałam przez całe życie, jest Heathcliff!
+**Każda Catherine:** Jeśli ma nastać świat, w którym zostanie wszystko inne, a jego zabraknie, to Catherine też nie ma prawa istnieć!
+**Król Olch Heathcliff** (*Inny świat*): Cathy! Czuję cię gdzieś tutaj. Gdzie jesteś?
+**Dante:** Przywołanie Tożsamości… chyba się nie udaje.
+**Faust:** Główną przyczyną jest, jak się wydaje, ingerencja woli pani Catherine.
+**Ishmael:** Czyli Catherine sprzeciwia się przywołaniu?
+**Każda Catherine:** Nie przeszkadzaj mi! Przywołaj mnie! Jeśli naprawdę kochasz Heathcliffa!
 
 *— W trakcie walki —*
 
-**Dante:** Faust. If... if things don't get any better...
-**Dante:** What will happen to them?
-**Faust:** Erlking Heathcliff, once he kills Heathcliff of this world for good... will leap over to other worlds to slay other versions of Heathcliff.
-**Faust:** If Catherine's summoning succeeds... she will become another Catherine who leaps between every world, creating more Catherines like herself.
-**Dante:** ... To what end?
-**Ishmael:** ... To an end where there is nothing but the silence and the lamentation of both Heathcliff and Catherine. Wouldn't you agree?
-**Dante:** ...Huh?
-**Dante:** There's a sound... coming from my device...
+**Dante:** Faust, jeśli tutaj nic się nie poprawi…
+**Dante:** …co się z nimi stanie?
+**Faust:** Król Olch Heathcliff, gdy już unicestwi pana Heathcliffa, będzie przechodził przez wszystkie światy i unicestwiał kolejnych Heathcliffów…
+**Faust:** …a jeśli przywołanie Catherine się powiedzie, ona również będzie wędrować przez wszystkie światy i powoływać do życia kolejne Catherine.
+**Dante:** A na końcu…?
+**Ishmael:** Na końcu… zostanie chyba tylko krzyk tych dwojga, Heathcliffa i Catherine.
+**Dante:** …Hę?
+**Dante:** Z terminalu… dochodzi jakiś dźwięk…
 **Catherine:** Dante.
-**Catherine:** I see that you write a diary of your own.
-**Dante:** …….
-**Dante:** I wouldn't call it a diary. It's not like I record what happens every day in here...
-**Catherine:** That counts as a diary still.
-**Catherine:** It is a record of your life.
-**Dante:** Then... I suppose it is.
+**Catherine:** Ty też piszesz pamiętnik.
+**Dante:** …
+**Dante:** Ściśle mówiąc, to nie pamiętnik. Nie zapisuję w nim, co robiłem każdego dnia…
+**Catherine:** To też pamiętnik.
+**Catherine:** Zapis życia.
+**Dante:** W takim razie… można chyba tak powiedzieć.
 **Dante:** Catherine.
-**Catherine:** Just before the break of dawn, during the quietest hours of the day... I would write in my diary.
-**Catherine:** Especially on days when I suffered from fevers. I could not bear to keep going without vomiting every fault of mine on a piece of paper.
-**Catherine:** I was always honest with my diary.
-**Catherine:** But...
-**Catherine:** It seems that I could never be honest anywhere else.
-**Catherine:** While I hid my true feelings from the ones I loved... while refusing to communicate myself... I became angry at those who couldn't understand me.
-**Catherine:** Heathcliff shall never know.
-**Catherine:** He will never know how much I...
-**Catherine:** How much I...
-**Heathcliff:** No. I have to know.
-**Catherine:** Heathcliff? How did you...?
-**Heathcliff:** I needed a lot of courage to get here.
+**Catherine:** Pamiętnik pisałam o świcie, w najcichszej porze dnia.
+**Catherine:** Zwłaszcza kiedy trawiła mnie gorączka. Nie mogłam wytrzymać, dopóki nie wyrzuciłam z siebie na papier wszystkich swoich przewin.
+**Catherine:** W pamiętniku pisałam o wszystkim szczerze.
+**Catherine:** Ale…
+**Catherine:** Za to poza pamiętnikiem byłam chyba najmniej szczera ze wszystkich.
+**Catherine:** Sama ukrywałam przed tymi, których kochałam, co naprawdę czuję, i nic nie mówiłam… a i tak zawsze się złościłam, że nie rozumieją mojego serca.
+**Catherine:** Heathcliff nigdy się nie dowie.
+**Catherine:** Jak bardzo ja…
+**Catherine:** Jak bardzo…
+**Heathcliff:** Nie, ja muszę wiedzieć.
+**Catherine:** Heathcliff? Jak się tu dostałeś?
+**Heathcliff:** Żeby tu dojść, potrzebowałem mnóstwo odwagi.
 **Heathcliff:** Catherine.
-**Heathcliff:** It’s all so easy for you. For you to topple me...
-**Heathcliff:** For you to ground me up until I'm nothing.
-**Heathcliff:** I was so happy whenever you came to visit me. A single glance from you in my direction could brighten my entire day. You were almost like a calamity.
-**Heathcliff:** And I have always, always...
-**Heathcliff:** ... always loved that very calamity that swept over me like the tempest, Catherine.
-**Catherine:** …….
-**Catherine:** Thank you. For having the courage.
-**Catherine:** Finally, our hearts...
-**Catherine:** ... are no longer broken apart.
-**Catherine:** Dante. May I borrow your diary for a moment?
-**Catherine:** The Golden Bough has far more impressive powers than any of us could have ever imagined.
-**Dante:** What powers...?
-**Catherine:** It has been bringing your own wishes to reality, has it not?
-**Catherine:** So...
-**Catherine:** The key to my Heathcliff's happiness...
-**Catherine:** …….
-**Catherine:** ... is in your diary.
-So I...
-... looked down at the screen of the device I carried. Something I used to think was nothing but a tool for recording things.
-**Catherine:** Thank you so much for being the first one to talk, Heathcliff.
-**Catherine:** I don't love every Heathcliff in every world.
-**Catherine:** I love you. As you are now.
+**Heathcliff:** Tak łatwo mnie powalasz…
+**Heathcliff:** …i sprawiasz, że jestem niczym.
+**Heathcliff:** Kiedy przychodziłaś, szalałem z radości, a kiedy na mnie spojrzałaś, cały dzień był szczęśliwy. Jak klęska żywiołowa.
+**Heathcliff:** A ja tę klęskę, gwałtowną jak burza…
+**Heathcliff:** …ani przez chwilę nie przestałem kochać, Catherine.
+**Catherine:** …
+**Catherine:** Dziękuję, że zebrałeś się na odwagę.
+**Catherine:** Nasze serca…
+**Catherine:** …wreszcie przestały się rozmijać.
+**Catherine:** Dante, mogę na chwilę pożyczyć twój pamiętnik?
+**Catherine:** Złota Gałąź ma o wiele większą moc, niż myślałam.
+**Dante:** Jaką…?
+**Catherine:** Przecież dotąd spełniała twoje życzenia.
+**Catherine:** Więc…
+**Catherine:** …sposób, żeby mój Heathcliff był szczęśliwy…
+**Catherine:** …
+**Catherine:** …znajdzie się w twoim pamiętniku.
+Więc ja…
+…spojrzałem na ekran mojego terminalu, który uważałem za zwykłe urządzenie do zapisywania.
+**Catherine:** Dziękuję, że powiedziałeś to pierwszy, Heathcliffie.
+**Catherine:** Ja też kocham nie Heathcliffa ze wszystkich światów…
+**Catherine:** …tylko ciebie. Takiego, jaki jesteś teraz.
 
 ### Scena
 
 **Catherine:** Dante.
-**Catherine:** I see that you write a diary of your own.
-**Dante:** …….
-**Catherine:** That counts as a diary still.
-**Catherine:** It is a record of your life.
-**Dante:** Then... I suppose it is.
+**Catherine:** Ty też piszesz pamiętnik.
+**Dante:** …
+**Dante:** Ściśle mówiąc, to nie pamiętnik. Nie zapisuję w nim, co robiłem każdego dnia…
+**Catherine:** To też pamiętnik.
+**Catherine:** Zapis życia.
+**Dante:** W takim razie… można chyba tak powiedzieć.
 **Dante:** Catherine.
-**Catherine:** Just before the break of dawn, during the quietest hours of the day... I would write in my diary.
-**Catherine:** Especially on days when I suffered from fevers. I could not bear to keep going without vomiting every fault of mine on a piece of paper.
-**Catherine:** I was always honest with my diary.
-**Catherine:** But...
-**Catherine:** It seems that I could never be honest otherwise.
-**Catherine:** While I hid my true feelings from the ones I loved... while I refused to communicate... I became angry at those who couldn't understand me.
-**Catherine:** Heathcliff shall never know.
-**Catherine:** He will never know how much I...
-**Catherine:** How much I...
-**Heathcliff:** No. I must know.
-**Catherine:** Heathcliff? How did you...?
-**Heathcliff:** I needed a lot of courage to get here.
+**Catherine:** Pamiętnik pisałam o świcie, w najcichszej porze dnia.
+**Catherine:** Zwłaszcza kiedy trawiła mnie gorączka. Nie mogłam wytrzymać, dopóki nie wyrzuciłam z siebie na papier wszystkich swoich przewin.
+**Catherine:** W pamiętniku pisałam o wszystkim szczerze.
+**Catherine:** Ale…
+**Catherine:** Za to poza pamiętnikiem byłam chyba najmniej szczera ze wszystkich.
+**Catherine:** Sama ukrywałam przed tymi, których kochałam, co naprawdę czuję, i nic nie mówiłam… a i tak zawsze się złościłam, że nie rozumieją mojego serca.
+**Catherine:** Heathcliff nigdy się nie dowie.
+**Catherine:** Jak bardzo ja…
+**Catherine:** Jak bardzo…
+**Heathcliff:** Nie, ja muszę wiedzieć.
+**Catherine:** Heathcliff? Jak się tu dostałeś?
+**Heathcliff:** Żeby tu dojść, potrzebowałem mnóstwo odwagi.
 **Heathcliff:** Catherine.
-**Heathcliff:** It’s all so easy for you. For you to topple me...
-**Heathcliff:** For you to ground me up to oblivion.
-**Heathcliff:** I was so happy whenever you came to visit me. A single glance from you in my direction could brighten my entire day. You were almost like a calamity.
-**Heathcliff:** And I have always, always...
-**Heathcliff:** ... always loved that very calamity that swept over me like the tempest, Catherine.
-**Catherine:** …….
-**Catherine:** Thank you. For having the courage.
-**Catherine:** Finally, our hearts...
-**Catherine:** ... are no longer broken.
-**Catherine:** Dante. May I borrow your diary for a moment?
-**Catherine:** The Golden Bough has far more impressive powers than any of us could have ever imagined.
-**Dante:** What powers...?
-**Catherine:** It has been bringing your own wishes to reality, has it not?
-**Catherine:** So...
-**Catherine:** The key to my Heathcliff's happiness...
-**Catherine:** …….
-**Catherine:** ... is in your diary.
-So I...
-... looked down at the screen of the device I carried. Something I used to think was nothing but a tool to record things.
-**Catherine:** Thank you so much for being the first one to talk.
-**Catherine:** I don't love every Heathcliff in every world.
-**Catherine:** I love you. As you are now.
+**Heathcliff:** Tak łatwo mnie powalasz…
+**Heathcliff:** …i sprawiasz, że jestem niczym.
+**Heathcliff:** Kiedy przychodziłaś, szalałem z radości, a kiedy na mnie spojrzałaś, cały dzień był szczęśliwy. Jak klęska żywiołowa.
+**Heathcliff:** A ja tę klęskę, gwałtowną jak burza…
+**Heathcliff:** …ani przez chwilę nie przestałem kochać, Catherine.
+**Catherine:** …
+**Catherine:** Dziękuję, że zebrałeś się na odwagę.
+**Catherine:** Nasze serca…
+**Catherine:** …wreszcie przestały się rozmijać.
+**Catherine:** Dante, mogę na chwilę pożyczyć twój pamiętnik?
+**Catherine:** Złota Gałąź ma o wiele większą moc, niż myślałam.
+**Dante:** Jaką…?
+**Catherine:** Przecież dotąd spełniała twoje życzenia.
+**Catherine:** Więc…
+**Catherine:** …sposób, żeby mój Heathcliff był szczęśliwy…
+**Catherine:** …
+**Catherine:** …znajdzie się w twoim pamiętniku.
+Więc ja…
+…spojrzałem na ekran mojego terminalu, który uważałem za zwykłe urządzenie do zapisywania.
+**Catherine:** Dziękuję, że powiedziałeś to pierwszy, Heathcliffie.
+**Catherine:** Ja też kocham nie Heathcliffa ze wszystkich światów…
+**Catherine:** …tylko ciebie. Takiego, jaki jesteś teraz.
 
-In every world of possibilities that may or may not have been.
-Every Catherine and Heathcliff of all worlds call out to each other, feeling the echoes of their partners.
-They struggle for the one last unseen embrace.
+We wszystkich światach, które mogły zaistnieć, a może i nie…
+…Catherine i Heathcliffowie wszystkich światów wołali się nawzajem, ledwie wyczuwając swoją obecność,
+i próbowali objąć tych, których nie widzieli.
 
-#### Wuthering Heights Rooftop
+#### Wuthering Heights - dach
 
-**Król Olch Heathcliff** (*A Distant World*): Where are you, Cathy?! I wish to have you in my embrace again.
-**Król Olch Heathcliff:** I have felt your presence all along. I knew for certain that you have been haunting me.
-**Król Olch Heathcliff:** You lie not beneath the cold earth; you are beside me, are you not?
-**Every Catherine** (*A Certain Every World*): Heathcliff! Why do you refuse to embrace me?
-**Król Olch Heathcliff:** I have not broken your heart—you have broken it; and in breaking it, you have broken mine...!
-**Every Catherine:** Do come to me, Heathcliff! Whisk me away and embrace me in your heart—the gust here is too cold; my body is turning into ice. Only by your warmth shall the frost thaw!
-Millions of worlds made real by Catherine and Heathcliff begin speeding by before us.
-Every possibility of Heathcliff and Catherine.
-Most end in a tragedy, full of suffering and lamentation...
+**Król Olch Heathcliff** (*Inny świat*): Cathy! Gdzie jesteś? Muszę cię znów wziąć w ramiona.
+**Król Olch Heathcliff:** Przez cały czas cię czułem. Wiedziałem na pewno, że krążysz wokół mnie.
+**Król Olch Heathcliff:** Nie jesteś pod ziemią, tylko gdzieś tutaj. Prawda?
+**Każda Catherine** (*Jeden ze wszystkich światów*): Heathcliff! Czemu nie przychodzisz do mnie?
+**Król Olch Heathcliff:** To nie ja złamałem ci serce. Ty je złamałaś, a łamiąc swoje, złamałaś i moje!
+**Każda Catherine:** Chodź do mnie, Heathcliff! Przyciągnij mnie i weź w ramiona! Tutejszy wiatr jest tak zimny, że ja też już cała stygnę, a ogrzać mnie możesz tylko ty!
+Przed naszymi oczami zaczynają przesuwać się jeden za drugim światy zrodzone przez Catherine i Heathcliffa.
+Wszystkie możliwości Heathcliffa i Catherine.
+Większość kończyła się krzykiem i rozpaczą,
 
-#### Wuthering Heights of a Certain Future
+#### Wuthering Heights w pewnej przyszłości
 
-But among the infinity, I catch a glimpse of tranquility.
-Outside the manor, there are two gravestones marking Heathcliff and Catherine's final resting places.
-And in the desolate, forlorn moorlands of Wuthering Heights...
-... are two youths who each resemble Heathcliff and Catherine. They gaze deeply into each other's eyes; their mouths drawn into the sweetest, happiest smiles.
-Their hearts connected. Despite everything.
+ale pośród tego mnóstwa widzę scenę pełną bezgranicznego spokoju.
+Na zewnątrz widać nagrobki Heathcliffa i Catherine, nie wiadomo kiedy postawione…
+…a w Wuthering Heights, pośród pustkowia, na którym nic nie zostało,
+dwoje dzieci podobnych do Heathcliffa i Catherine patrzy sobie w oczy na podwórzu Wuthering Heights i śmieje się radośnie.
+Mimo wszystko ich serca wciąż były ze sobą złączone.
 
-#### Wuthering Heights Rooftop
+#### Wuthering Heights - dach
 
-**Król Olch Heathcliff:** They were...
-**Król Olch Heathcliff:** I see... I let my conviction... blind myself to the other possibilities...
-Erlking Heathcliff's last words are hollow and bittersweet. Its echoes scatter into nothingness.
-Catherine begins to disappear from every world.
-As though she was never there.
-And when Every Catherine eventually disappeared...
-Millions of changing possibilities appeared before us.
-Mr. Earnshaw brings Heathcliff from the Backstreets.
-Hindley's scorn and hatred for Heathcliff remained the same...
-... but without Catherine, Heathcliff had no reason to endure the suffering in Wuthering Heights.
-So he quickly moves on from Wuthering Heights. Each Heathcliff...
-... lives a different life, meets all kinds of different people...
-... and lives on without Catherine.
-**Heathcliff:** …….
-Our Heathcliff watched as the worlds transformed.
-Each Heathcliff living a life of his own, and Catherine's existence slowly fading away from him.
-**Dante:** …….
-I would have understood if Heathcliff were to curse me with weeping, cruel words. I would have understood if he were to grab and shake me by the collar.
-To erase someone's entire existence... is an unimaginably terrible thing.
-But Heathcliff was watching all of it in silence. As if he wished to carve each and every single one of them into his memory.
-And...
-**Nelly:** Finally, there isn't anything left.
-**Heathcliff:** Nelly... are you taking the Golden Bough?
-Nelly stood atop the railings of the rooftop and gazed down at us.
-Most Sinners had fallen or were unconscious.
-In her hands she held the Golden Bough that appeared to have been pried from the rooftop.
-**Nelly:** But Heathcliff...
-**Nelly:** You are a good, kindhearted boy, aren't you? I'm certain you understand.
-**Nelly:** I suppose I will bring this to the one who first showed me the mirror shard.
-**Heathcliff:** …….
-**Nelly:** You know it's futile.
-**Nelly:** You and your friends... have fought battle after battle, pushed yourselves past the brink of exhaustion. How will you stop a Chief Butler who has waited for this precise moment?
-**Nelly:** They can turn the clock, but I will no longer be here once the hands turn once.
-**Heathcliff:** …….
-**Heathcliff:** Sure. I can't stop you now. But...
-**Heathcliff:** But I'll get it all back.
-**Heathcliff:** The Golden Bough. My Catherine.
-**Nelly:** …….
-**Nelly:** Catherine? Who are you talking about?
-**Nelly:** I can't say I understand what you are talking about, Heathcliff.
-**Heathcliff:** ... I know.
-**Heathcliff:** That name no longer means anything to you or anyone else. Nothing but an ink stain remains where she once stood.
-**Heathcliff:** But she's never been clearer to me. So, so clear that it can never be erased.
-**Nelly:** Well, if you are that desperate... then I hope your wish shall come true one day.
-**Nelly:** It is said that the Golden Bough can make any wish... any heart... come true.
+**Król Olch Heathcliff:** …Te dzieci…
+**Król Olch Heathcliff:** Czyżbym patrzył… z góry wszystko przesądziwszy…?
+Ostatnie słowa, które z goryczą wymamrotał znikający Król Olch Heathcliff, rozwiewają się w powietrzu.
+Catherine zaczęła znikać ze wszystkich światów.
+Jakby w ogóle nigdy jej nie było.
+A kiedy Każda Catherine zniknęła całkowicie…
+…znów zaczęły się przed nami rozpościerać zmieniające się możliwości.
+Pan Earnshaw przyprowadził Heathcliffa z Zaułków.
+Hindley nadal gardził Heathcliffem,
+ale w Wuthering Heights bez Catherine Heathcliff nie miał już żadnego powodu, żeby to znosić.
+Heathcliffowie, którzy potem wcześnie opuścili Wuthering Heights…
+…każdy żyje innym życiem, spotyka innych ludzi…
+…i żyje bez Catherine.
+**Heathcliff:** …
+Na wszystkie te sceny patrzył razem z nami także tutejszy Heathcliff.
+Na Heathcliffów, z których każdy żył innym życiem, i na znikającą przy nich Catherine.
+**Dante:** …
+Zrozumiałbym, gdyby Heathcliff obrzucił mnie przekleństwami przez łzy albo złapał za kołnierz i zażądał wyjaśnień.
+Wymazać na zawsze czyjeś istnienie to okropność, jakiej nie sposób sobie wyobrazić.
+Ale Heathcliff patrzył na to wszystko spokojnie. Jakby chciał zachować w oczach każdy szczegół.
+I…
+**Nelly:** No i wreszcie nic nie zostało.
+**Heathcliff:** Zabierasz… Złotą Gałąź, Nelly?
+Nelly stała na balustradzie dachu i patrzyła na nas,
+a większość Grzeszników leżała powalona albo nieprzytomna.
+…W rękach Nelly tkwi Złota Gałąź, wyrwana chyba z dachu.
+**Nelly:** Ale, Heathcliff…
+**Nelly:** …dobry z ciebie chłopak, więc rozumiesz, prawda?
+**Nelly:** Zaniosę ją chyba tej osobie, która pierwsza pokazała mi odłamek lustra.
+**Heathcliff:** …
+**Nelly:** Wiesz przecież, że to na nic.
+**Nelly:** Walczyliście ze wszystkich sił, padacie z nóg. Jak zamierzacie powstrzymać Chief Butler, która czekała właśnie na tę chwilę?
+**Nelly:** Zanim ten zegar zrobi jeden obrót, już mnie tu nie będzie.
+**Heathcliff:** …
+**Heathcliff:** Tak, teraz cię nie powstrzymam. Ale…
+**Heathcliff:** …odzyskam.
+**Heathcliff:** Złotą Gałąź i moją Catherine…
+**Nelly:** …
+**Nelly:** Catherine? O kim ty mówisz?
+**Nelly:** Gadasz coś, czego nie rozumiem, Heathcliff.
+**Heathcliff:** …Wiem.
+**Heathcliff:** Dla ciebie i dla innych to już tylko plama w pamięci.
+**Heathcliff:** Ale ja widzę ją tak wyraźnie, że nigdy jej nie wymażę.
+**Nelly:** Skoro tak bardzo ci zależy, to życzę ci, żeby nadszedł dzień, kiedy to odzyskasz.
+**Nelly:** Podobno ze Złotą Gałęzią spełni się każde życzenie… każde pragnienie serca.
 
-**Erlking Heathcliff** (*A Distant World*): Where are you? Come to me, Catherine!
-**Every Catherine** (*A Certain Every World*): Heathcliff!
+**Król Olch Heathcliff** (*Inny świat*): Gdzie jesteś? Chodź do mnie, Catherine!
+**Każda Catherine** (*Jeden ze wszystkich światów*): Heathcliff!
 
-### Etap 6-48 · Każdy ze Światów
+### Etap 6-48 · Wszystkie światy
 
 *— Po walce —*
 
-#### Wuthering Heights Rooftop
+#### Wuthering Heights - dach
 
-All that remained on the rooftop was a burnt Golden Bough inside the coffin.
-**Faust:** The Golden Bough is burnt white. It appears that someone has made off with the other.
-**Dante:** Nelly... took the other one. The one that's intact.
-**Gregor:** She must've taken it to her.
-**Gregor:** ... Hermann.
-**Heathcliff:** …….
-**Heathcliff:** This isn't a failure.
-**Heathcliff:** We'll get it back.
-**Heathcliff:** Even if our hearts may be broken apart, if I give it my all... we'll be connected once again.
-**Heathcliff:** As they did, even in the world where Catherine and I were both dead.
-**Sinclair:** Is Catherine... the name of the person in this coffin?
-**Sinclair:** I'm sorry, everything feels so... foggy...
-**Faust:** The coffin and the person that lies within will be taken back to the headquarters by the After Team.
-**Dante:** …….
-I wanted to ask him if he was okay, but... I already knew the answer. So many things had gone wrong.
-**Heathcliff:** No. I'm still... not okay.
-Heathcliff's one and only goal... was gone.
-But Heathcliff was no longer trapped in a living dream.
-... Perhaps that is precisely why he could open the door to see a new, wider world.
-Not a single color remained in the silent Wuthering Heights once the tempest passed.
-All monochromatic, save for...
-... patches of color...
-**Heathcliff:** Those flowers... are called heath.
-**Heathcliff:** The loneliest flowers that take root and bloom in the wild moorlands... But they're also flowers that survive no matter what devastating tempest comes their way. They endure it all and wait.
-**Dante:** Wait for... what?
-**Heathcliff:** I don't know. The time, I suppose.
-That is when Heathcliff finally told us the name of the flowers.
+Na dachu została tylko jedna Złota Gałąź w trumnie, całkiem wypalona.
+**Faust:** Wypaliła się do białości. Drugą najwyraźniej ktoś już zabrał.
+**Dante:** Tę nienaruszoną… zabrała Nelly.
+**Gregor:** Pewnie zaniosła ją tamtej…
+**Gregor:** …Hermann.
+**Heathcliff:** …
+**Heathcliff:** To nie porażka.
+**Heathcliff:** Odzyskamy ją.
+**Heathcliff:** Nawet jeśli nasze serca się rozminą… jak się z całych sił postaram, znów się złączą.
+**Heathcliff:** Tak jak nawet w tym świecie, w którym Catherine i ja nie żyliśmy.
+**Sinclair:** Czy osoba w tej trumnie… nazywa się Catherine?
+**Sinclair:** Przepraszam, wszystko mi się rozmywa, jak we mgle…
+**Faust:** Trumnę razem z osobą, która w niej spoczywa, zespół LCCA niezwłocznie zabierze i przekaże do centrali.
+**Dante:** …
+Zbyt wiele się rozminęło, by pytać, czy wszystko w porządku.
+**Heathcliff:** Dalej… nie jest w porządku.
+Zniknął jedyny cel Heathcliffa.
+Ale właśnie dlatego zniknął też Heathcliff, który żył zamknięty we śnie…
+…i właśnie dlatego być może Heathcliff zdoła otworzyć drzwi i zobaczyć szerszy świat.
+Burza minęła, a w ucichłym Wuthering Heights nie został żaden kolor.
+Zamiast tego…
+…jedyne, co miało kolor…
+**Heathcliff:** Ten kwiat… nazywa się heath. Wrzos.
+**Heathcliff:** Kwitnie samotnie na wrzosowiskach… ale uparcie przetrwa każdą burzę… i czeka.
+**Dante:** Na co?
+**Heathcliff:** Nie wiem, po prostu… na czas.
+Dopiero wtedy Heathcliff powiedział nam, jak nazywa się ten kwiat.
 
-#### Backstreets of T Corp.
+#### Gdzieś w Zaułkach T Corp.
 
-**Gregor:** Woahh! Go after it! GO!
-**Heathcliff:** Oi, it took off. Where the bloody hell are you lookin' at?!
-**Sinclair:** Well, maybe you should've told me that first?!
-Another day, another Distortion hunting in the streets of T Corp. as per LCD's orders.
-Looks like it didn't take too long for Heathcliff to be his usual energetic self once agai—
-**Heathcliff:** Oi, I told you to send 'em this way! I'll smash your head in once this is over!
-... Maybe he's gotten too passionate.
-**Dante:** …….
-**Dante:** Long time no— Wait. Why are you... how do you still have color?
-**Demian** (*???*): Because the light is yet to reach me.
-**Demian:** Because a star is an unfathomable distance away.
-**Demian:** Do you like flowers too, Dante?
-**Dante:** Um...
-**Demian:** Imagine that there was a single rose you've taken care of for a long time.
-**Demian:** Your room was always brimming from the sweet aroma of that flower.
-**Demian:** But one day, you leave the rose behind to go on a long, long journey.
-**Demian:** In your journey, you come across a large garden... and there, you see thousands of the very same rose you once cared for. That sight... brings you to tears, and you drop to your knees.
-**Demian:** ... Why do you suppose that is?
-**Dante:** …….
-Demian... he's appeared before me in the past. He would always leave me with these cryptic riddles.
-But I'm starting to understand what his riddles are supposed to represent.
-**Dante:** Because I've finally come to understand.
-**Dante:** That the one I truly loved was the rose I'd left behind.
-**Demian:** Correct.
-**Demian:** Even though there are thousands of roses in this world, there is but one rose that is mine.
-**Demian:** You've watered it diligently, cared for it, even as its thorns pricked your fingers. So that your care makes its aroma bloom.
-**Demian:** I suppose that's how it was for Heathcliff and Catherine as well. Knowing that there are infinite Catherines and Heathcliffs in countless worlds... they wished not for the happiness of infinite Catherines and Heathcliffs but for the happiness of each other. Because to them, each other was the one that truly mattered.
-**Demian:** But it would take most people a long, long time to understand that. Because most people are foolish.
-**Demian:** Do you understand? Once I learn to properly love my very own flower...
-**Demian:** I no longer need to protect the thousands of other roses in the world.
-**Demian:** People of this star care for thousands of rose blossoms in their own gardens... but still fail to find what they really desire.
-**Dante:** ... But what of the other flowers that have already bloomed?
-**Dante:** What happens to them?
-Demian smiled at my question.
-**Demian:** You will find the answer to that question yourself...
-**Demian:** ... when you can draw me a sheep.
-With that, Demian disappeared.
-... I hear the faint cry of a distant lamb.
+**Gregor:** Ooo? Za nim! Łapać!
+**Heathcliff:** Nie, tam zniknęło. Gdzie ty się gapisz?!
+**Sinclair:** Trzeba było od razu to powiedzieć!
+Przemierzając T Corp., jak poprzednio, na polecenie z LCD ścigaliśmy wskazane Zniekształcenie.
+Heathcliff na szczęście chyba szybko odzyskał wigor…
+**Heathcliff:** Ej! Zdechnąć ci się chce? Na mnie je pędź, mówiłem!
+…a nawet zrobił się bardziej zapalony niż zwykle.
+**Dante:** …
+**Dante:** Dawno się nie… Chwila, czemu ty… masz wszystkie kolory?
+**Demian** (*???*): Światło jeszcze do mnie nie dotarło.
+**Demian:** Bo gwiazda jest bardzo, bardzo daleko.
+**Demian:** Dante, ty też lubisz kwiaty?
+**Dante:** Ee…
+**Dante:** Chyba… polubiłem.
+**Demian:** Miałeś jedną różę, o którą troskliwie dbałeś.
+**Demian:** Twój pokój wypełniał jej zapach.
+**Demian:** Ale pewnego dnia wyruszasz w długą podróż i zostawiasz tę różę.
+**Demian:** Docierasz tam do wielkiego ogrodu… i widzisz tysiące kwitnących róż, takich samych jak ta, o którą dbałeś… Na ten widok łzy napływają ci do oczu i osuwasz się na ziemię.
+**Demian:** Jak myślisz, dlaczego?
+**Dante:** …
+Demian, który już kiedyś na chwilę mi się pojawił i zniknął, wciąż zadawał mi jakieś zagadki.
+Chyba bardzo mgliście zaczynałem rozumieć, co mają oznaczać.
+**Dante:** Bo zrozumiałem…
+**Dante:** …że kocham tę różę, którą zostawiłem.
+**Demian:** Tak.
+**Demian:** Choć na świecie są tysiące róż, moja róża jest tylko jedna.
+**Demian:** Ta, którą podlewasz i pielęgnujesz, choć czasem ukłujesz się o jej kolce. Ta, która pachnie dzięki twojej troskliwości.
+**Demian:** Czy z Heathcliffem i Catherine nie było tak samo? Wiedzieli, że w każdym świecie jest wiele Catherine i wielu Heathcliffów… ale zamiast życzyć szczęścia Heathcliffom i Catherine, którzy są wszędzie, uważali, że wyjątkowi i drodzy są ci, którzy stoją przed nimi.
+**Demian:** Ale większość ludzi jest głupia i bardzo długo będzie do tego dochodzić.
+**Demian:** Rozumiesz? Wystarczy umieć kochać swój kwiat, ten, który masz przed sobą…
+**Demian:** …i od tej chwili nie trzeba już strzec tysięcy róż.
+**Demian:** Ludzie z tej planety hodują tysiące róż, żeby tylko upiększyć swoje ogrody, a nie umieją znaleźć tego, czego naprawdę chcą.
+**Dante:** …Ale co z resztą kwiatów, które już zakwitły?
+**Dante:** Co się z nimi stanie?
+Kiedy o to zapytałem, Demian uśmiechnął się łagodnie.
+**Demian:** To się okaże, kiedy będziesz umiał narysować mi baranka.
+**Demian:** Wtedy sam znajdziesz odpowiedź.
+Po tych słowach Demian zniknął.
+…Gdzieś z oddali słabo dobiegało beczenie baranka.

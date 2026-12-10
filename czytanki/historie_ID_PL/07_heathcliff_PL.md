@@ -46,27 +46,27 @@ Nie wiedziałem, że przyjdzie mi robić takie rzeczy.
 Chciałem tylko… żeby mi się udało.
 Akurat tego dnia to, co rzuciła Cathy, tak mnie zabolało…
 …że wybiegłem, przysięgając, że nigdy nie wrócę. Tylko tyle.
-**Inkwizytor prowadzący** (*Wielki Młot N Corp.*): Wystarczy. Wracamy.
+**Dowodzący inkwizytor** (*Wielki Młot N Corp.*): Wystarczy. Wracamy.
 Jak ja się w to wszystko wplątałem?
-**Inkwizytor prowadzący:** Ty tam, Mały Młocie.
+**Dowodzący inkwizytor:** Ty tam, Mały Młocie.
 **Heathcliff** (*Mały Młot N Corp.*): …A! Tak jest!
-**Inkwizytor prowadzący:** Nie słyszałeś, że wracamy? Za mną.
+**Dowodzący inkwizytor:** Nie słyszałeś, że wracamy? Za mną.
 Co to w ogóle za dziwaczny gwóźdź?
 W środku ma chyba przezroczyste okienko, a jak się go wbije w człowieka, to coś się w nim zbiera i zbiera.
 Zupełnie jak ludzka…
-**Inkwizytor prowadzący:** O czym myślisz?
+**Dowodzący inkwizytor:** O czym myślisz?
 **Heathcliff:** N-nic takiego.
-**Inkwizytor prowadzący:** Dziś jest dzień obrzędu. Jeśli masz w głowie zbędne myśli, pozbądź się ich teraz.
+**Dowodzący inkwizytor:** Dziś jest dzień obrzędu. Jeśli masz w głowie zbędne myśli, pozbądź się ich teraz.
 Kh… Znowu ten ich obrzęd!
 Znowu każą mi wkuwać na pamięć z tej książki, od której łeb pęka.
 A potem otworzą jakąś puszkę i będą mnie w kółko karmić taką białawą papką…
 I za każdym razem wspomnienia jakby powoli się topią…
-**Inkwizytor prowadzący:** Hasło. Heretycy…
+**Dowodzący inkwizytor:** Hasło. Heretycy…
 **Heathcliff:** …zostaną oczyszczeni.
 Co?
 Co ja… przed chwilą powiedziałem?
 
-## Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa — Lobotomy E.G.O:: Ślepy Deszcz
+## Lobotomy E.G.O:: Ślepy Deszcz: historia Heathcliffa
 
 **Heathcliff** (*Sojusz Wyzwolenia Techniki*): Moi kumple nie żyją.
 **Heathcliff:** Trzech, pięciu? Może i sześciu.
@@ -165,251 +165,251 @@ również dziś rozdziera skórę na tatuażach i przebija wieloryby.
 
 ## Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa
 
-The contract chamber is cold and silent as a freezer.
-There are two people sitting across one another in this cold room. One appears extremely anxious, while the other appears rather angry. But the room is silent.
-This silence could be attributed to...
-**Heathcliff** (*Sekcja 3 Stowarzyszenia Öufi*): …….
-... the child slowly marching his way between the two of them.
-**Heathcliff:** ... Right on, you two. Oh, I mean... Commencing attendance and observation of the mutually-agreed upon contract.
-**Heathcliff:** The proceedings will be observed upon by the Öufi Association South Section 3 Fixer, Heathcliff.
-**Heathcliff:** Every spoken and written word exchanged in these proceedings will be observed by me, the attendee, and can be used for and against the two parties.
-**Heathcliff:** This contract has been put into effect the moment it was submitted to the Öufi Association. Any disturbance to the execution of this contract, or any behavior that may be considered a breach of contract will...
-BOOM.
-The child slammed the floor with the tip of his polearm.
-**Heathcliff:** ... as it has been stipulated in the Öufi Association's duties as an attendee and an observer, result in execution of the involved parties as per the terms of the contract.
-**Heathcliff:** Reply if you confirm that this clause has been fully understood.
-Every resident of the City has heard the stories about the Öufi Association at least once.
-Fixers dressed in gaudy hats and cloaks, carrying weapons resembling axe blades...
-... they're not the kind to go around brandishing their weapons in the streets or get involved in street brawls.
-Instead, they follow the contracts.
-If someone fails to fulfill a contract, they will chase them to the ends of the earth to make sure that the contract is executed. Of course, since they're Fixers at the end of the day, the extent they are willing to go depends on how much they're getting paid, but...
-... that is exactly what makes the Öufi even more reliable.
-**Przestraszony kontrahent** (*???*): ... Yes sir, understood.
-**Wściekły kontrahent** (*???*): ... Tsk. Sure.
-**Heathcliff:** Jolly good. Let's not do anything stupid and waste each other's time, yeah?
-**Heathcliff:** Right. First order of things is the contract summary.
-The child begins reading the document out loud with a rather annoyed expression.
-Going by his frowning face and his irritated tone, one may assume that this is not the kind of work that this child is cut out for...
-... but he was rather skillfully maneuvering through the contract, his expertise clearly shining through.
-**Heathcliff:** ... And that's the gist of this clause. Is this clause mutually agreed upon and fully understood by both parties present?
-**Przestraszony kontrahent:** Yes sir, No objections.
-**Wściekły kontrahent:** Yeah, sure.
-He was also covering every corner of the contract to verify that neither party had any issues with its clauses.
-**Wściekły kontrahent:** ... Wait. You bastard, this ain't what we agreed upon!
-Until one of the two parties suddenly slammed the table before jumping to his feet, that is.
-**Heathcliff:** ... Oh?
-**Wściekły kontrahent:** You said you'd take that burden yourself! What the hell do you think you're doing here, pulling this kind of—
-**Przestraszony kontrahent:** W-what are you talking about? Our initial agreement was that—
-**Heathcliff:** …….
-The child's face begins to twist into a scowl.
-The more polite of the two knew exactly what that scowl indicated.
-**Przestraszony kontrahent:** P-please, you have to calm down...
-The polite one was trying to appease the angry party...
-... But the child isn't a very patient person.
-**Heathcliff:** ... This is your first and final warning. No more.
-**Heathcliff:** I was told that this contract had already been mutually verified and agreed upon. I am here only to observe and thereby ensure that it goes into effect.
-**Heathcliff:** If you're about to pull some shite that'll void the contract at this stage...
-**Heathcliff:** ... then the next contract with your name on it will be the one for your coffin.
-**Przestraszony kontrahent:** Y-you heard him! Let's all take it easy, calm ourselves, and...
-**Wściekły kontrahent:** SHUT UP! Are you seriously—
-Oh, if only he took but a second to calm himself. If only he took a second to think things through.
-But there are people who can never calm down, no matter how dire things might get from that anger.
-**Heathcliff:** I already gave you your final warning.
-**Heathcliff:** This contract clause stipulates that, should one of the party refuse to comply with the clauses, any following refusal after the first and final warning will result in an execution of the concerned parties.
-The child was a Fixer of the Association that acts as the legal enforcer for contracts. The Öufi Association always ensured that contracts are carried out, even if it meant resorting to the use of force.
-It was his duty to see a contract, approved and observed by the Association, through to the end.
-The contract chamber, which was supposed to remain silent save for the voice of the observer, fills with clamor and sounds of something wet getting chopped into pieces.
+W sali kontraktowej panowała cisza i przenikliwy, lodowaty chłód.
+Dwaj ludzie siedzieli naprzeciw siebie, jeden wyraźnie przerażony, drugi zły jak osa, ale żaden nie otwierał ust.
+Pewnie przez…
+**Heathcliff** (*Sekcja 3 Stowarzyszenia Öufi*): …
+Heathcliffa, który powoli wchodził między nich.
+**Heathcliff:** …Od tej chwili wy dwaj. Nie, zaraz… Rozpoczynam nadzór nad umową zawieraną przez obie strony.
+**Heathcliff:** Nadzorujący: Heathcliff, Południowa Sekcja 3 Stowarzyszenia Öufi.
+**Heathcliff:** Od tej chwili każde słowo, które usłyszę, i każda litera, którą wymienicie, może działać na korzyść albo na szkodę którejkolwiek ze stron.
+**Heathcliff:** Niniejsza umowa, złożona uprzednio w Stowarzyszeniu Öufi, wchodzi w życie ze skutkiem natychmiastowym, a za niewykonanie umowy lub utrudnianie jej realizacji…
+ŁUP.
+Ostrze jego broni grzmotnęło w podłogę.
+**Heathcliff:** …w ramach nadzoru sprawowanego przez Öufi zgodnie z umową zostanie wykonana egzekucja w sposób opisany w umowie, o czym niniejszym pouczam.
+**Heathcliff:** Zrozumieliście, to potwierdzić.
+Krążące o Stowarzyszeniu Öufi plotki każdy mieszkaniec Miasta słyszał przynajmniej raz.
+Ci, którzy chodzą zawsze w powłóczystych, rzucających się w oczy strojach i noszą broń z czymś w rodzaju ostrza topora…
+rzadko, w przeciwieństwie do Fikserów z innych Stowarzyszeń, wymachują nią otwarcie na ulicach Miasta czy wszczynają burdy.
+Ale niech tylko pojawi się jakiś problem z umową…
+a na pewno znajdą tego człowieka i zmuszą go do jej wypełnienia. Rzecz jasna, to wciąż Fikserzy, którzy pracują za pieniądze, więc ruszają się tylko w granicach zapłaty…
+Ale właśnie to, jak się zdaje, dodatkowo zwiększa zaufanie do Stowarzyszenia Öufi.
+**Przestraszony kontrahent** (*???*): …Zrozumiałem.
+**Rozzłoszczony kontrahent** (*???*): …Tsk, no zrozumiałem.
+**Heathcliff:** No. To nie odwalajmy żadnych numerów i miejmy to z głowy.
+**Heathcliff:** Dobra, zaczynam. Punkt pierwszy. Przedmiot umowy…
+Heathcliff zaczyna odczytywać dokument opryskliwym, znudzonym tonem.
+Szorstki sposób mówienia i wiecznie skrzywiona mina każą się zastanowić, czy on w ogóle nadaje się do tej roboty…
+Ale wbrew temu wrażeniu prowadzi całą rzecz całkiem zgodnie z procedurą.
+**Heathcliff:** …i tyle. Obie strony, są jakieś zastrzeżenia?
+**Przestraszony kontrahent:** Brak zastrzeżeń.
+**Rozzłoszczony kontrahent:** No.
+Dopytywał dokładnie, czy co do danego punktu nie ma zastrzeżeń, zanim przeszedł dalej, i prowadził zawieranie umowy bez zarzutu.
+**Rozzłoszczony kontrahent:** …Chwila, przecież tak nie było!
+Przynajmniej dopóki jeden z kontrahentów nie walnął pięścią w stół i nie zerwał się z miejsca.
+**Heathcliff:** …Hę?
+**Rozzłoszczony kontrahent:** Przecież to ty miałeś to wziąć na siebie! A teraz mi tu odstawiasz takie sztuczki…
+**Przestraszony kontrahent:** C-co pan mówi? Od początku przecież…
+**Heathcliff:** …
+Twarz Heathcliffa zaczęła się marszczyć.
+Ten, który mówił grzecznie, aż za dobrze wiedział, co ta mina oznacza.
+**Przestraszony kontrahent:** P-proszę się uspokoić…
+Starał się jakoś ugłaskać rozzłoszczonego, ale…
+Heathcliff nie ma zbyt wiele cierpliwości.
+**Heathcliff:** …Ostrzegam. Tylko raz.
+**Heathcliff:** Słyszałem już, że co do tej umowy obie strony potwierdziły jasno, że ‘nie mają zastrzeżeń’. Ja tu tylko siedzę, żeby ta umowa weszła w życie.
+**Heathcliff:** A jeśli teraz zaczniesz kombinować, żeby wszystko rozwalić w chwili wykonania…
+**Heathcliff:** to następna umowa, jaką podpiszesz, będzie zamówieniem na trumnę.
+**Przestraszony kontrahent:** S-słyszał pan? Niech pan na razie usiądzie…
+**Rozzłoszczony kontrahent:** Zamknij się! Ty teraz…
+Gdyby choć trochę ochłonął i pomyślał rozsądnie, jak by to się potoczyło?
+Ale… bywają ludzie, którzy w żadnej sytuacji nie potrafią opanować złości.
+**Heathcliff:** Ostrzeżenie jest tylko jedno.
+**Heathcliff:** Według tej umowy za drugie i każde kolejne niewykonanie odbiera się życie.
+Heathcliff… to Fikser ze Stowarzyszenia, które siłą wymusza dotrzymywanie umów i obietnic.
+A egzekucji umowy, którą Stowarzyszenie zatwierdziło i kazało mu nadzorować, zawsze dopilnuje.
+Sala kontraktowa, w której miał rozbrzmiewać tylko jeden głos, w mgnieniu oka wypełniła się łomotem i odgłosem czegoś, co jest cięte.
 **Heathcliff:** Haa…
-The child slumped onto the pile of bloodied flesh that was once one of the clients.
-**Heathcliff:** Not sure if I like starting off today's schedule with a massacre when I've got four more of these to go through...
-The child crumbled up the now-useless contract and tossed it behind him. He produced a different contract and began slowly reading through its contents.
-**Heathcliff:** Well, no use crying over spilt milk.
-**Heathcliff:** At least this one doesn't have any deadly clauses.
-**Heathcliff:** Hopefully these sods are better about keeping their words.
-The child lightly dusted his clothes, slowly came to his feet, then left the chamber.
-It was as though nothing had happened.
+Na zakrwawionym czymś, co było kiedyś kontrahentem, przysiadł Heathcliff, a razem z nim długie westchnienie.
+**Heathcliff:** Dzisiaj mam pięć nadzorów, a tu już od pierwszego trupy jeden za drugim…
+Zmiął bezużyteczną już umowę, odrzucił ją, wyjął nowy dokument i zaczął go przeglądać.
+**Heathcliff:** Co się stało, to się nie odstanie…
+**Heathcliff:** Dobra chociaż, że w następnych nikt nie stawia w umowie życia.
+**Heathcliff:** Oby następne typy umiały choć trochę dotrzymać słowa.
+Potem otrzepał ubranie, powoli wstał i wyszedł za drzwi.
+Jakby nic się nie stało.
 
 ## P10709 — Fikser Biura MultiCrack
 
-**Kolega fikser** (*Biuro MultiCrack*): ... liff.
-**Kolega fikser:** Heathcliff!
-It is one peaceful afternoon.
-The child slowly turns his head to the side at the voice calling his name. He's been staring blankly at the ceiling for a while.
-**Kolega fikser:** Heathcliff, come on... Are you planning to zone out for the rest of the day, too? It's lunch already.
-**Heathcliff** (*Biuro MultiCrack*): It's only lunch...? Bloody hell, mate... What a slow day...
-The Office fills with amused laughter as the child begins pulling his hair with all four of his hands.
-Maybe the laughter made the child feel a bit self-conscious. He quickly attempted to change the subject.
-**Heathcliff:** Ahm. So, what is it? Why'd you call me?
-**Kolega fikser:** We're going out for lunch at HamHamPangPang just 'round the corner. Are you coming with?
-**Heathcliff:** ... Nah. I ain't goin'. Enjoy your lunches, lads.
-**Kolega fikser:** Huh? Really? I thought you loved fish and chips, their new seasonal menu. I've seen you go for that every lunch for a while.
-**Heathcliff:** I ain't hungry.
-**Kolega fikser:** Oh, don't tell me. Did you replace your digestive tract with a prosthetic, too? Eugh, I could never bring myself to do that.
-**Heathcliff:** Oi, that ain't it either, yeah?!
-He raises his voice in a burst of frustration before dousing it with a heavy sigh.
-**Heathcliff:** I just... I've a lot on my mind today, that's all.
-**Kolega fikser:** Welp, then... Give us a call if you change your mind. I don't mind picking one up to-go for you.
-The coworkers left the building, leaving the child all on his own.
-With no one left inside the building other than the child himself, the room was completely silent save for the sound of ticking clock hands. No noise of tapping on typewriters, calculators, or even pens scratching against the paper.
-**Heathcliff:** Tsk, now ain't that a bother. Maybe I should've left my eardrums intact.
-He absentmindedly rubbed his ears, which had been recently replaced with a prosthetic. Then he went back to staring blankly at the ceiling.
-The child's been having funny thoughts as of late.
-**Heathcliff:** It ain't there anymore. The fun of battle... it's gone.
-Violence was an old friend of the child, ever since his Backstreets days. But it's never felt this dull.
-A good, singular strike used to make him laugh with exhilaration. Facing down a powerful enemy used to make his competitive spirit burn brightly, even as he grumbled.
-Of course, when he cooled from the heat of the battle, he'd go back to his usual self. Thinking things that an average person might think. Not wanting to go so far as to kill someone, for example. Or maybe that he might've gone a punch too far.
-... But he's been getting less and less of those thoughts as of late.
-The same was true for the day he participated in a contract expedition.
-**Zbir** (*???*): Y-you crazy son of a... you almost lost your arm just there...!
-**Heathcliff:** Yeah, whatever, mate.
-**Heathcliff:** I'll just replace it if that happens. Boss lady's got dozens of backup arms at the ready.
-**Zbir:** You... you must've lost your mind—
-The child was, as per the terms of the contract, battling a Syndicate of the Backstreets.
-Some among them were using prosthetics as well, but most of them had them installed at Workshops of dodgy quality. And there weren't that many of them anyway.
-Most Syndicate henchmen reacted with the same horror as they faced the child.
-Attacks that other Fixers would back away from, the kind of sweeping attacks that would help make room for them to momentarily regroup...
-**Heathcliff:** You daft? Keep stabbin' at my arm, and you won't ever hit my circuitry where it matters.
-None of them even fazed the child. Instead, he gladly took the hit and continued to advance closer to his enemies.
-A destroyed arm, a punctured shoulder... none of that was that critical. He could simply replace them within minutes.
-The child, a fixer with prosthetics, did not care no matter how much damage he took as long as he had enough cash.
-The battle was easy, of course. But the child was bored.
-Even after a grueling battle, all he could think was "oh, we won".
-Even as he stabbed his enemies forcefully with his spear, all he could think was "oh, there he goes".
-The fact that none of the violence inspired anything other than the simplest, most surface-level observations was mind-numbingly boring to him.
-**Kolega fikser:** Still zoning out, Heathcliff?
-The child snapped out of his dry reminiscence of the expedition when his coworker called over to him.
-The child was about to thank his coworker for so kindly bringing him a sandwich, but...
-... he looked down, noticing his coworker wildly swinging all four of his arms while pointing at the table.
-He'd spilled his cup of coffee all over the table, drenching the report he'd spent the morning writing.
-**Heathcliff:** Huh. Did I spill that?
-**Kolega fikser:** Who else, man?
-**Heathcliff:** How should I know? I don't feel heat.
-**Kolega fikser:** Okay, but... isn't that report due today? How are you so okay with losing your entire morning's work?
-**Heathcliff:** Crackin'. More things to waste my afternoon time on.
-But the child's face was contorted into a frown.
-Seeing that, the coworker quickly pushed the child away from the desk, swiftly cleaned up any surviving documents, removed the cup, and wiped down the table.
-All that task was rather quickly and competently done, once all four arms of the coworker got to work. And only when the table was squeaky clean did he return to his seat.
-The child watched all of it in flabbergasted silence, let out a hollow chuckle, and then leaned back in his chair.
-**Heathcliff:** Hah. Maybe I should quit.
-An utterance full of emptiness.
-He's been spending days upon days sitting in the office, save for the days when they'd go work on a contract.
-He'd only planned to work here for a little while before quitting, but he's been unable to bring himself to get to the last part of this plan.
-**Heathcliff:** Where else would I work or go...? Tsk, what a bother.
-The MultiCrack Office, which was composed only of Fixers with prosthetics, was a comfortable space for the child.
-Spilling hot coffee at someone was no big deal here. He could also hold conversations about replacing his arms and legs without making things awkward.
-Maybe it was that sense of camaraderie within this group that made him feel awkward every time he left the premises of the building.
-Grabbing piping-hot items without hesitation. Walking for hours upon hours without ever getting tired.
-It was those little things, those minor details, that have been making the child feel a sense of alienation ever since he replaced most of his body with prosthetic parts.
-**Heathcliff:** ... Well. I suppose I ain't goin' anywhere without my family. Hmmh... wonder if we'll pick up any interesting contracts today...
-Waiting and waiting for a small pebble to make the tiniest ripple in his tedious, uneventful life, the child looked back up at the ever-so familiar ceiling.
-Days rolling, clicking by like cogs in a machine.
-The child was merely growing used to that kind of life. The life in the City.
+**Kolega z biura** (*Biuro MultiCrack*): …liff.
+**Kolega z biura:** Heathcliff!
+Spokojna pora, słońce w zenicie.
+Słysząc, że ktoś go woła, Heathcliff zerknął w bok, odrywając wzrok od sufitu, w który się wpatrywał.
+**Kolega z biura:** Heathcliff… Jak długo jeszcze zamierzasz się gapić w próżnię? Już przerwa na lunch.
+**Heathcliff** (*Biuro MultiCrack*): Co… Dopiero tyle minęło? Szlag mnie trafia…
+Heathcliff złapał się za głowę wszystkimi czterema rękami, a całe biuro parsknęło śmiechem.
+Zawstydził się? Odchrząknął krótko i zmienił temat.
+**Heathcliff:** No dobra, to po co wołałeś?
+**Kolega z biura:** Idziemy do HamHamPangPang tu w Zaułkach, kawałek dalej. Idziesz z nami?
+**Heathcliff:** …Nie trzeba. Idźcie sami.
+**Kolega z biura:** Hę? Co się stało? Przecież codziennie jadłeś tę nową sezonową rybę z frytkami, tak ci smakowała.
+**Heathcliff:** Nie jestem głodny.
+**Kolega z biura:** Co jest, wstawiłeś sobie protezę układu pokarmowego? Fuj, ja tam bym się na takie coś nie skusił.
+**Heathcliff:** Cholera, wcale nie!
+Heathcliff wrzasnął, po czym westchnął ciężko i dodał:
+**Heathcliff:** Po prostu… dzisiaj coś za dużo myślę i nie mam apetytu.
+**Kolega z biura:** No, dobra. Jak zmienisz zdanie, to daj znać. Kupię ci coś po drodze.
+Kolega z pracy wyszedł z resztą biura.
+W cichym biurze zamilkł nawet stukot maszyn do pisania i kalkulatorów, a także skrobanie piór; uszy Heathcliffa łaskotało już tylko tykanie wskazówek zegara.
+**Heathcliff:** Tsk, ależ to wkurza. Trzeba było zostawić sobie stare bębenki.
+Heathcliff pomacał ucho po niedawnym zabiegu i znów wbił wzrok w Bogu ducha winny sufit, pogrążając się w myślach.
+Najwyraźniej ostatnio dużo go gryzło.
+**Heathcliff:** Jakoś ta walka przestała mnie bawić.
+Heathcliff często wdawał się w bijatyki w Zaułkach, ale nigdy nie był wobec walki obojętny.
+Kiedy porządnie przyłożył, śmiał się z zadowoleniem, a gdy trafiał na silnego przeciwnika, burczał z niezadowoleniem, ale płonął żądzą zwycięstwa.
+A potem, kiedy już ostygł, łapał się na zupełnie zwyczajnych myślach: że przesadził albo że jednak nie chce mu się aż zabijać ludzi…
+Tyle że ostatnio takie uczucia rzadko się pojawiały.
+Tak było i tego dnia, kiedy pojechał na zlecenie wyjazdowe.
+**Zbir** (*???*): T-ty… Gdybyś wszedł choć trochę inaczej, odcięłoby ci rękę…
+**Heathcliff:** Odcięłoby, to odcięłoby.
+**Heathcliff:** Najwyżej się wymieni. Nasza szefowa przywiozła kilkadziesiąt rąk.
+**Zbir:** Pogięło was?! Co to za jedni…!
+Zgodnie z treścią zlecenia Heathcliff walczy z organizacją z Zaułków.
+W organizacji też trafiali się ludzie z protezami, ale większość zrobiła je sobie w podrzędnych Warsztatach albo w ogóle ich nie miała.
+Członkowie organizacji z Zaułków, którzy stawali naprzeciw Heathcliffa, reagowali mniej więcej tak samo.
+Ciosy, przed którymi zwykły Fikser by się skulił albo uskoczył…
+**Heathcliff:** Głupi jesteś? Dźgając w rękę, obwodów nie uszkodzisz.
+Heathcliff nie unikał ich, tylko wręcz wchodził w zwarcie.
+Dla niego odcięta ręka czy przebity bark to nie śmiertelne rany, tylko drobne obrażenia, które da się naprawić w kilka minut.
+Dopóki starcza pieniędzy, Heathcliff, Fikser z protezami, nie oszczędza własnego ciała.
+Walka szła gładko, ale w duchu Heathcliff uważał ją za nudną.
+Wygrywał ciężką walkę, a myślał tylko: no, wygrałem.
+Pchnął z rozmachem włócznią, a myślał tylko: no, trafiłem.
+Skoro przychodziły mu do głowy tylko takie proste myśli, nic dziwnego, że się nudził.
+**Kolega z biura:** Heathcliff, wciąż się gapisz w próżnię?
+Głos kolegi wyrwał Heathcliffa z dawnego pola bitwy, które właśnie wspominał, i z ówczesnych uczuć.
+Kolega był na tyle uprzejmy, że przyniósł mu kanapkę. Heathcliff chciał podziękować, ale…
+kolega nagle wskazał biurko i zaczął wymachiwać wszystkimi czterema rękami, więc Heathcliff spuścił wzrok.
+A tam rozpościerał się żałosny widok: kawa rozlana na dokumentach, które spisał przed południem.
+**Heathcliff:** A. To ja rozlałem?
+**Kolega z biura:** A kto niby?
+**Heathcliff:** Ha, nic nie parzyło, to skąd miałem wiedzieć.
+**Kolega z biura:** Nieważne, te dokumenty… To nie jest przypadkiem raport, który trzeba oddać dzisiaj? Cała praca z przedpołudnia poszła się paść, a ty taki spokojny?!
+**Heathcliff:** No i dobrze, przynajmniej po południu też będę miał co robić.
+Ale mówiąc to, Heathcliff miał minę mocno skrzywioną.
+Widząc to, kolega szybko go odsunął, posprzątał dokumenty, zabrał kubek i wytarł mu biurko.
+Cztery ręce śmigały w zawrotnym tempie i kolega wrócił na swoje miejsce dopiero wtedy, gdy biurko Heathcliffa lśniło czystością.
+Heathcliff przyglądał się temu z niedowierzaniem, po czym parsknął krótkim śmiechem, odchylił krzesło do tyłu…
+**Heathcliff:** Ha, rzucić to wszystko?
+…mruknął głosem pełnym poczucia bezsensu.
+Nudna codzienność: poza wyjazdami na zlecenia cały dzień siedzenia w biurze.
+Zamierzał popracować tu trochę i odejść, ale jakoś nie potrafi.
+**Heathcliff:** W innej firmie, tsk… tylko by mnie wszystko wkurzało.
+Biuro MultiCrack, w którym pracują wyłącznie Fikserzy z protezami, stało się dla Heathcliffa miejscem, w którym czuje się swobodnie.
+Tutaj nikt się nie przejmuje, kiedy wyleje sobie na rękę gorącą kawę, i można sobie spokojnie pogadać o tym, jak wymienić ręce i nogi.
+Przywykł do płynącego stąd poczucia wspólnoty, więc chyba za każdym razem, gdy wychodzi na zewnątrz, czuje się dziwnie obco.
+Bo chwyta gołą ręką gorące rzeczy albo nie męczy się, choćby nie wiem ile szedł.
+Odkąd zastąpił protezami większą część ciała, w takich drobiazgach, jeśli to w ogóle drobiazgi, ma pewnie wrażenie, że czymś się od innych różni.
+**Heathcliff:** …No tak, gdzie ja pójdę, rodzinę zostawię? Ech… Może dziś wpadnie jakieś ciekawe zlecenie…
+Licząc, że w nudnej codzienności zmarszczy się choć trochę wody, Heathcliff znów przykleił wzrok do sufitu.
+Dzień, który toczy się jak maszyna, jak koła zębate.
+On też przywyka do takiego życia w Mieście.
 
 ## P10710 — Wild Hunt
 
-The drizzling rain tears through my heart, shearing it painfully like cold shards of glass.
-The rain holds memories of the past, each droplet a memory of that manor carved into my very being from the day I was taken from the streets.
-So I stand in the rain, the thundering monsoon.
-Every cold sensation a painful reminder that I must become retribution itself, a vengeance to tear those accursed bastards apart.
-... Yet there was a shelter there, an umbrella, at the manor.
-It gave me reprieve from the rain, for however brief a moment, as the droplets were about to tear through my skin.
-Her name was Catherine.
-I began to think that this life, this existence, may be worth enduring between those moments of reprieve. As long as I could wait out the rain and dry my drenched clothes.
-Such were the delusions this umbrella gave me.
-Hah. Ridiculous. She never should have even existed in my life to begin with.
-The umbrella was destined for others; the shelter she gave me was inspired by nothing more than a short-lived pity, like tossing a coin for a beggar...
-What shame, what humiliation is it that I deluded myself into believing that she truly cared for me, that she loved me?
-I shall never long for such shelter, such umbrella again. Nevermore.
-To those bastards at the manor who so ruthlessly pelted me with cruel, heavy rain: I bring you flesh-rending, bone-shattering tempest of ruin.
-And that is now the sole reason my life continues.
-... This forest is on a high, silent hill.
-The damnably grand manor remains in my sight still, past the overgrown forest, even as the storm makes its landing upon the skies beneath which I stand.
-A clear sight of my target is good fuel for my rage. Like a funnel for this boiling hatred within me.
-I see the Butlers come out to dry the manor's dirty laundries. I see guests coming and going from the manor, arriving to enjoy the occasional banquet. And I recall the fleeting pockets of joy.
-I recall my caretaker, that Chief Butler, who cared for me more than anyone else despite her brusque and surly attitude.
-... No. Illusions, all.
-Hellish pain fades away into the fog of memories past, twisting them into sentimental reminiscences. This is nothing but a feeble trick of the mind, beguiling me; an attempt to paint over the hurt with joy.
-I'll obliviate them all. Once I excise them... my past, my memories... then my mind will no longer play such tricks on me.
-Catherine, the pitying umbrella... is already dead.
-There is nothing left for me in that manor, no repose, no momentary reprieve.
-When was it? Was it the day I first wielded this blade, or was it the day I met and observed my countless selves across the endless worlds?
-Or was it the day of my assault upon the Young Master's mansion, when I tore through countless Butlers and made a mountain of their corpses?
-Though its origin is a mystery to me still, I came to learn how to command loyalty of the dead.
-Yet I had no teacher. I suppose my transformation was inevitable, as it was for my countless other selves in the infinite worlds.
-I am perpetually surrounded by the screeching, pouring hatred of the dead; yet I find quite amusing the unfair, illogical nature of the world, that they have no choice but to bid me their loyalty despite it all.
-I led the procession of the Wild Hunt. I mauled the Young Master's useless arm off his torso.
-... And I declared from the top of my lungs that I shall soon host a banquet of my own at that accursed manor.
-I'll give them more than enough time to prepare.
-The Young Master, whose arm I mauled, will temper and whet his saber keen with hatred as his flame.
-The Chief Butler, who still seeks the long-dead Mistress, will be brutal with her serviette.
-My old caretaker, her heart gashed by betrayal, will strike me with thunderous rebuke.
-They will join my banquet with utter preparation. And only then shall I exact a revenge truly meaningful.
-I shall await them with my procession. I wish to see them charge into us, their eyes bloodshot with all kinds of emotions, their veins pulsating with tension.
-Yet, in the end, I will crush them all.
-And atop the wuthering heights, in the crumbling ruins of the manor, I will be reunited with Catherine once again.
-There, I will release my endlessly festering woe and rage at...
-... the broken umbrella, bellowing, pouring my heart out before her.
-There, I will declare my vengeance complete, my regret behind me.
-That I have finally brought ruin to Wuthering Heights, the cradle of all miseries.
-That you, me... both of us...
-... we could've been happy had this accursed manor never existed.
+Padający deszcz boli tak, że aż mrozi.
+Bo w kroplach deszczu kryją się wspomnienia. Te, które od dnia, gdy tamten człowiek mnie przygarnął, rezydencja dzień w dzień wyryła we mnie każdym swoim zakamarkiem.
+Dlatego nigdy nie próbowałem osłonić się przed zacinającą ulewą.
+Bo za każdym razem, gdy wspomnienia się odzywały, mogłem w kółko sobie przypominać, że muszę się zemścić na tych gnojach, których chętnie rozszarpałbym na strzępy.
+…Nie żeby w tej rezydencji nie było parasola.
+Parasol, który dawał chwilę wytchnienia i szczęścia, kiedy deszcz chciał się wedrzeć pod skórę.
+Ten parasol nazywał się Catherine.
+Może i nie da się uniknąć całego tego deszczu, ale gdyby choć wysuszyć przemoczone ubranie, warto by jeszcze pożyć?
+Takie złudzenie dawał ten parasol.
+Ha. Śmiechu warte. Lepiej, żeby go w ogóle nie było.
+Ostatecznie to był parasol, który miał się rozkładać nad kimś innym, a mnie użyczono go na chwilę jak jałmużnę…
+A ja się łudziłem, że chodzi o mnie, że ona mnie kocha. To było upokarzające i haniebne.
+Postanowiłem, że nigdy więcej nie zapragnę parasola.
+Pokażę tylko… ludziom z tej rezydencji, którzy lali na mnie ulewą, ostrą burzę, od której tryśnie krew i pękną kości.
+W tamtej chwili tylko to zostało mi jako powód do życia.
+…Ten las jest wysoki i cichy.
+Gęsty las, z którego nawet w szalejącą burzę widać jak na dłoni tę cholernie wielką rezydencję.
+Kiedy mam przed sobą jasny cel, nienawiść się nie rozprasza, tylko w całości we mnie wzbiera.
+Czasem, gdy widzę, jak Butlerzy rozwieszają pranie albo jak goście z zewnątrz przychodzą na wystawną kolację i wychodzą, przypominam sobie przelotne chwile, kiedy bywało mi wesoło.
+Często wspominam też Chief Butler, która na wszystko zrzędziła, a troszczyła się o mnie bardziej niż ktokolwiek w rezydencji.
+…Nie, to złudzenia.
+To sztuczka słabego, nędznie słabego serca: piekielny czas staje się przeszłością, przeszłość wspomnieniem, a w końcu serce wmawia sobie, że to było coś miłego.
+Wystarczy wszystko wymazać, wszystko wymazać… Jeśli wymażę przeszłość i wspomnienia do cna, to i to chwianie się skończy.
+Zresztą… parasol, który nazywał się Catherine, umarł.
+Bo teraz w tamtej rezydencji naprawdę nie ma już dla mnie miejsca, gdzie mógłbym odpocząć choć przez chwilę.
+Czy to było w dniu, w którym zdobyłem ten miecz? A może w dniu, w którym spotkałem niezliczonych siebie albo w nich zajrzałem?
+A może w dniu, gdy napadłem na rezydencję paniczyka i cięciem i rozdzieraniem robiłem trupy z całej rzeszy Butlerów?
+Pojąłem, jak przykuć do siebie dusze tych, których powaliłem, i zmusić je do posłuszeństwa.
+Nikt mnie tego nie uczył, ale skoro ja z niezliczonych światów zwykle prowadzę za sobą takich jak oni, to pewnie i ja się do nich upodobniłem.
+Słyszę ich nieustanną nienawiść i skargi. A zarazem ta niedorzeczność, że nie mają wyjścia i muszą mi być wierni, jest całkiem zabawna.
+Prowadząc pochód Wild Hunt, odgryzając paniczowi tę jego bezużyteczną rękę.
+Wykrzyczałem, że wkrótce w tej rezydencji odbędzie się wystawna kolacja, którą wydam ja sam.
+Dam im dość czasu na przygotowania.
+Jak ostry będzie rapier paniczyka, który za utraconą rękę nazbierał do mnie tyle nienawiści.
+Jak twarda stanie się serwetka Chief Butler, która całymi dniami szuka jaśnie pani, choć ta dawno nie żyje.
+Jak mocno wrzask dawnej niańki, która czuje się zdradzona, wstrząśnie mi czerepem.
+Bo moja zemsta zabłyśnie dopiero wtedy, gdy przyjmą zaproszenie na kolację po wszystkich możliwych przygotowaniach.
+Chcę, żeby rzucili się na mnie i mój pochód z przekrwionymi oczami i nabrzmiałymi żyłami.
+A ja w końcu zmiażdżę ich wszystkich…
+i na tym wzgórzu, gdzie szaleje burza, kiedy wszystko legnie w gruzach, znów spotkam Catherine, która tam zostanie.
+A potem cały mój żal… i gniew…
+wyrzucę z siebie z całego serca i wykrzyczę przed złamanym parasolem.
+Wykrzyczę też niespełnioną tęsknotę i to, że zemsta się udała.
+Że wreszcie zburzyłem Wuthering Heights, od którego zaczęła się cała tragedia.
+Że ty też… ty też.
+Mogłabyś być szczęśliwa, gdyby nie ta przeklęta rezydencja, prawda?
 
 ## P10710A — Wild Hunt
 
-The drizzling rain tears through my heart, shearing it painfully like cold shards of glass.
-The rain holds memories of the past. Each droplet a memory of that manor carved into my very being from the day I was taken from the streets.
-So I stand in the rain, the thundering monsoon.
-Every cold sensation a painful reminder that I must become retribution itself, a vengeance to tear those accursed bastards apart.
-... There wasn't even a shelter, an umbrella to shield me from the rain.
-Nothing gave me reprieve from the rain, not even the thinnest layer of fabric to stop it from tearing into my skin.
-A delusional thought that this life, this existence, may be worth enduring if I could have those moments of relief.... that, as long as I could wait out the rain and dry my drenched clothes...
-I did not have even the faintest mirage of such hopes. I knew this life was not to be one of relief.
-Hah. Good. I don't need anything like that holding back my rage, my vengeance.
-I have already lost my recollection of a few things that set me off on my path of revenge.
-There was something there, something that kindled this rage within me, something that set me on this path of destruction the moment I left the manor. But...
-No. These are but meaningless ruminations. There is no straying from the path of retribution.
-To those bastards at the manor who so ruthlessly pelted me with cruel, heavy rain: I bring you flesh-rending, bone-shattering tempest of ruin.
-And that is all I need to perpetuate this existence. That is more than enough reason to live on.
-... This forest is on a high, silent hill.
-The damnably grand manor remains in my sight still, past the overgrown forest, even as the storm makes its landing upon the skies beneath which I stand.
-A clear sight of my target is good fuel for my rage. Like a funnel for this boiling hatred within me.
-I see the Butlers come out to dry the manor's dirty laundries. I see guests coming and going from the manor, arriving to enjoy the occasional banquet. And I recall the fleeting pockets of joy.
-I recall my caretaker, the Chief Butler, who cared for me more than anyone else despite her brusque and surly disposition.
-... No. Illusions, all.
-Hellish pain fades away into the fog of memories past, twisting them into sentimental reminiscences. This is nothing but a feeble trick of the mind, beguiling me; an attempt to paint over the hurt with joy.
-After all, my memories with her have now long faded past the opaque mist.
-Yet I wasn't alone in those memories. There was... there was a...
-No. I'll obliviate them all. Once I excise them... my past, my memories... then my mind will no longer play such tricks on me.
-Nothing but pointless memories, nothing but hurt painted over with false joy of reminiscence.
-There is nothing left for me in that manor, no repose, no momentary reprieve.
-When was it? Was it the day I first wielded this blade, or was it the day I met and observed my countless selves across the endless worlds?
-Or was it the day of my assault upon the Young Master's mansion, when I tore through countless Butlers and made a mountain of their corpses?
-Though its origin is a mystery to me still, I came to learn how to command loyalty of the dead.
-Yet I had no teacher. I suppose my transformation was inevitable, as it was for my countless other selves in the infinite worlds.
-I am perpetually surrounded by the screeching, pouring hatred of the dead; yet I find quite amusing the unfair, illogical nature of the world, that they have no choice but to bid me their loyalty despite it all.
-I led the march of the Wild Hunt. I mauled the Young Master's useless arm off his torso.
-... And I declared from the top of my lungs that I shall soon host a banquet of my own at that accursed manor.
-I'll give them more than enough time to prepare.
-The Young Master, whose arm I mauled, will temper and whet his saber keen with hatred as his flame.
-The Chief Butler, who still seeks the long-dead Mistress, will be brutal with her serviette.
-My old caretaker, her heart gashed by betrayal, will strike me with thunderous rebuke.
-They will join my banquet with utter preparation. And only then shall I exact a revenge truly meaningful.
-I shall await them with my march. I wish to see them charge into us, their eyes bloodshot with all kinds of emotions, their veins pulsating with tension.
-Yet, in the end, I will crush them all.
-And atop the wuthering heights, in the crumbling ruins of the manor, I will stand alone.
-There, I will release my endlessly festering woe and rage at...
-... At...
-Who... was to hear my cry? To whom was I to pour my heart out...?
-No, that's... There's...
-Everything I've done has hinged on... It was all to...
-... Ah, it's raining again...
-If, even the cutting raindrops fail to summon this memory, then...
-... it cannot have been more important than the culmination of pain that I endured.
-Thus, the lost memory signifies nothing to me.
-Perhaps it will return once I raze this manor to ashes.
-... Then I will have reached my destination, my vengeance complete, however lost my memories may have become.
-... Perhaps the mirror is full of lies.
-All that remains in the fog of my memories... are these words someone had once conveyed to me.
+Padający deszcz boli tak, że aż mrozi.
+Bo w kroplach deszczu kryją się wspomnienia. Te, które od dnia, gdy tamten człowiek mnie przygarnął, rezydencja dzień w dzień wyryła we mnie każdym swoim zakamarkiem.
+Dlatego nigdy nie próbowałem osłonić się przed zacinającą ulewą.
+Bo za każdym razem, gdy wspomnienia się odzywały, mogłem w kółko sobie przypominać, że muszę się zemścić na tych gnojach, których chętnie rozszarpałbym na strzępy.
+…W tej rezydencji nie było nawet niczego, co dałoby się nazwać parasolem.
+Kiedy deszcz chciał się wedrzeć pod skórę, nie miałem nawet cienkiego skrawka materiału, by go nad sobą rozpiąć.
+Może i nie da się uniknąć całego tego deszczu, ale gdyby choć wysuszyć przemoczone ubranie, warto by jeszcze pożyć?
+Jakby ktoś chciał, żeby w tym życiu nie zrodziło się we mnie ani źdźbło takiego złudzenia.
+Ha. I dobrze. Bez czegoś takiego ta moja żądza zemsty może być jeszcze wyraźniejsza.
+Część wspomnień, przez które postanowiłem się zemścić, już przepadła.
+Na pewno był jakiś decydujący powód, dla którego uznałem, że wyjdę z rezydencji i obrócę to miejsce w okropną ruinę, ale…
+Nie, nie ma sensu dalej o tym myśleć. Skoro już postanowiłem, zemsta to cel, który trzeba osiągnąć.
+Pokażę tylko… ludziom z tej rezydencji, którzy lali na mnie ulewą, ostrą burzę, od której tryśnie krew i pękną kości.
+To wystarczy. Za powód do życia wystarczy mi tylko to.
+…Ten las jest wysoki i cichy.
+Gęsty las, z którego nawet w szalejącą burzę widać jak na dłoni tę cholernie wielką rezydencję.
+Kiedy mam przed sobą jasny cel, nienawiść się nie rozprasza, tylko w całości we mnie wzbiera.
+Czasem, gdy widzę, jak Butlerzy rozwieszają pranie albo jak goście z zewnątrz przychodzą na wystawną kolację i wychodzą, przypominam sobie przelotne chwile, kiedy bywało mi wesoło.
+Często wspominam też Chief Butler, która na wszystko zrzędziła, a troszczyła się o mnie bardziej niż ktokolwiek w rezydencji.
+…Nie, to złudzenia.
+To sztuczka słabego, nędznie słabego serca: piekielny czas staje się przeszłością, przeszłość wspomnieniem, a w końcu serce wmawia sobie, że to było coś miłego.
+Zresztą wspomnienia z tamtym człowiekiem są już mętne jak mleczna mgła.
+Mam wrażenie, że w tych wspomnieniach nie byłem sam… Na pewno…
+Nie, dość. Wystarczy wszystko wymazać, wszystko wymazać… Jeśli wymażę przeszłość i wspomnienia do cna, to i to chwianie się skończy.
+Zresztą… to pewnie były bezużyteczne wspomnienia. Wszystko pewnie upiększone.
+Bo teraz w tamtej rezydencji naprawdę nie ma już dla mnie miejsca, gdzie mógłbym odpocząć choć przez chwilę.
+Czy to było w dniu, w którym zdobyłem ten miecz? A może w dniu, w którym spotkałem niezliczonych siebie albo w nich zajrzałem?
+A może w dniu, gdy napadłem na rezydencję paniczyka i cięciem i rozdzieraniem robiłem trupy z całej rzeszy Butlerów?
+Pojąłem, jak przykuć do siebie dusze tych, których powaliłem, i zmusić je do posłuszeństwa.
+Nikt mnie tego nie uczył, ale skoro ja z niezliczonych światów zwykle prowadzę za sobą takich jak oni, to pewnie i ja się do nich upodobniłem.
+Słyszę ich nieustanną nienawiść i skargi. A zarazem ta niedorzeczność, że nie mają wyjścia i muszą mi być wierni, jest całkiem zabawna.
+Prowadząc pochód Wild Hunt, odgryzając paniczowi tę jego bezużyteczną rękę.
+Wykrzyczałem, że wkrótce w tej rezydencji odbędzie się wystawna kolacja, którą wydam ja sam.
+Dam im dość czasu na przygotowania.
+Jak ostry będzie rapier paniczyka, który za utraconą rękę nazbierał do mnie tyle nienawiści.
+Jak twarda stanie się serwetka Chief Butler, która całymi dniami szuka jaśnie pani, choć ta dawno nie żyje.
+Jak mocno wrzask dawnej niańki, która czuje się zdradzona, wstrząśnie mi czerepem.
+Bo moja zemsta zabłyśnie dopiero wtedy, gdy przyjmą zaproszenie na kolację po wszystkich możliwych przygotowaniach.
+Chcę, żeby rzucili się na mnie i mój pochód z przekrwionymi oczami i nabrzmiałymi żyłami.
+A ja w końcu zmiażdżę ich wszystkich…
+i na tym wzgórzu, gdzie szaleje burza, kiedy wszystko legnie w gruzach, stanę na ziemi, na której nic nie zostanie.
+A potem cały mój żal… i gniew…
+…Na pewno.
+Chyba miałem to komuś… wykrzyczeć.
+I to nie wszystko…
+To, co robiłem rozpaczliwie dla czegoś…
+Deszcz… znów zacina.
+Tak, skoro nie przypominam sobie tego nawet pod tak ostrymi kroplami deszczu…
+to musiało być coś o wiele mniej ważnego niż ból z przeszłości, który teraz wspominam.
+Więc nie będę się tym przejmował.
+Może przypomnę sobie, kiedy obrócę rezydencję w garść popiołu.
+…A nawet jeśli nie, dokonam zemsty i osiągnę swój cel.
+…Może lustro jest pełne kłamstw.
+Z tego wszystkiego w pamięci zostało mi już tylko… jedno zdanie, które ktoś kiedyś powiedział.
 
 ## P10711 — Fikser Biura Kropka
 
@@ -684,7 +684,7 @@ Unfortunately for the child, looks like it's overtime again for him today.
 Why aren't they fighting back? A good fight would've given me a chance to let off some of this pent-up steam.
 That bloody coney won't put up a fight! I've drilled a hole in his gut, but the bloke's busy scamperin' away.
 **Heathcliff** (*Wataha Heishou - Przodownik Gałęzi You*): Sneaky little shites slinkin' through the night. Think you've got the guts to take us on?
-**???** (*Wataha Heishou - Przodownik Gałęzi Mao*): …….
+**???** (*Wataha Heishou - Przodownik Gałęzi Mao*): …
 We gave all kinds of excuses to pass on that other mission because we were promised a fight against the best of the best that the Jialan Guards had to offer...
 ... and wouldn't you know it, the bloody coneys came and nicked it right under our noses. Slipped in at night, did they? Got 'em to surrender by grabbin' hostages, did they?
 And they were so proud of that accomplishment that they felt the need to walk up to me and rub it in... The gall!
@@ -720,7 +720,7 @@ Well, let's just say he knows how to party. I've faith he's about to get us a ni
 **Heathcliff:** ... Oi, you sure you've come to the right address? Any Jialan Guards worth fighting either surrendered or were executed already!
 **Heathcliff:** The lord gave us, the gamefowls, an errand to take out the stragglers? Really now? We're talkin' about the same lord here, yeah?
 **Królik:** He also added that you were free to refuse this mission. Should you refuse, the mission would fall to... us, the Mao branch.
-**Heathcliff:** …….
+**Heathcliff:** …
 Usually... Defying the leash-holder's command isn't the kind of luxury we have.
 We have to do what we're told, even if that command sends us to our doom.
 But he's giving *us* a choice...?
@@ -748,10 +748,10 @@ Hah. The point is, he's multiplied to the point where the entire alleyway is swa
 **Heathcliff:** Bloodtalons...! Conflagrate...!
 I cut them, burn them, and stab them...
 I thrash my wings and wield the bloodflame blade until my shoulders dislocate.
-…….
+…
 I think I'm getting a bit thirsty...
 But I've got more than enough gas left in me. As long as I can wield the bloodflame blade... a rooster like me ain't ever gettin' exhausted in bloody battles like these.
-…….
+…
 How many more have I got to go through?
 Oh, a shiteload!
 *splatter*
@@ -841,7 +841,7 @@ Because whichever excuse he had to give, it would end in his execution.
 **Heathcliff:** Hmm... goin' off Great Brother's advice, either way's decent enough...
 **Heathcliff:** What's your take, Sinclair?
 **Sinclair:** Um... How about tenderizing him half-dead first? You'll have an easier time deciding what to do with him once he's too busy swallowing teeth to talk back.
-**Heathcliff:** …….
+**Heathcliff:** …
 **Heathcliff:** ... Hah! I like the sound of that!
 **Sinclair:** Oh! Th-that's...!
 Perhaps the child was pleased with the suggestion,
@@ -1170,13 +1170,13 @@ And I'd be another step closer to the "runway."
 | 10702 | Południowa Sekcja 5 Stowarzyszenia Shi: historia Heathcliffa | PL |
 | 10703 | Zespół Królików 4. Stada R Corp.: historia Heathcliffa | PL |
 | 10704 | Mały Młot N Corp.: historia Heathcliffa | PL |
-| 10705 | Lobotomy E.G.O::Ślepy Deszcz: historia Heathcliffa | PL |
+| 10705 | Lobotomy E.G.O:: Ślepy Deszcz: historia Heathcliffa | PL |
 | 10706 | Południowa Sekcja 4 Stowarzyszenia Seven: historia Heathcliffa | PL |
 | 10707 | Harpunnik Pequoda: historia Heathcliffa | PL |
 | 10708 | Południowa Sekcja 3 Stowarzyszenia Öufi: historia Heathcliffa | PL |
 | 10709 | P10709 | PL |
-| 10710 | P10710 | EN (fallback) |
-| 10710 | P10710A | EN (fallback) |
+| 10710 | P10710 | PL |
+| 10710 | P10710A | PL |
 | 10711 | P10711 | PL |
 | 10712 | P10712 | PL |
 | 10713 | P10713 | PL |

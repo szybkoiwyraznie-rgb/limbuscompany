@@ -1,0 +1,174 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ja go ogłuszę! Obezwładnianie przeciwnika to jedna z ukrytych specjalności Butlerów.",
+      "kr_sha256": "b5b22b85c69f82b2d9b4d550fb3fd2ad8c04d2e3ba1da5e24eaa97d49bc956da",
+      "en_sha256": "a591752526dcee6808fc9475fc584814896ed3e0ca1835a2ef89318d7a697c14"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=11].content": {
+      "pl": "Kierowniku. Kilka rzeczy wydało mi się podejrzanych.",
+      "kr_sha256": "a79f83ece9342700c53436e2365cb5ae4789221d986b4cb89fdc689847346dec",
+      "en_sha256": "f8ff1a2158d4500ac12c50e3226fac1a021d25cb98831758e739259227db59f7"
+    },
+    "dataList[id=12].content": {
+      "pl": "Czy pamięta Kierownik, co krzyknęła do nas Nelly, kiedy po raz pierwszy znaleźliśmy w piwnicy Złotą Gałąź?",
+      "kr_sha256": "450769a4944d40971b13d005827d790b4d329013590a845748405471de77bdb4",
+      "en_sha256": "c476162e5ca1b3d065f3869bc57459b4050d438e57ab1a0c6ef0546e7cd1514a"
+    },
+    "dataList[id=13].content": {
+      "pl": "T-tam! Czy to… ta Złota Gałąź, której państwo szukali?",
+      "kr_sha256": "12be1a90bba42bf1fc007cc6b969f6d34ff18497e40034041d3a5379a331f8df",
+      "en_sha256": "e83f4a6529d1c4addc5143d5ccbed8fc04d39fdab135ba27e2389b7ac8378e15"
+    },
+    "dataList[id=14].content": {
+      "pl": "<Rzeczywiście… tak powiedziała.>",
+      "kr_sha256": "1dcf3e7d46e296356b2418c1c895d2bfb19337a52a1ed6a25ff3fe5a74f71ddc",
+      "en_sha256": "72823b25f0df7ed7bc00e079e8b0ad57c90550ea51c2c99ee4d74c8509527d64"
+    },
+    "dataList[id=15].content": {
+      "pl": "Kierowniku. Testament mówił jedynie, że Złota Gałąź przypada Heathcliffowi. Ani razu nie zdradziliśmy Nelly, że szukamy Złotych Gałęzi.",
+      "kr_sha256": "6fa892eb5b4f8798d06bfe154c5767aae563afa67806cca13a9cfc338cc85f47",
+      "en_sha256": "360d3c72a8d0c55bb9739a7bb9e5be06e98c9f23070de4ab52fea82932e45d49"
+    },
+    "dataList[id=16].content": {
+      "pl": "I…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=17].content": {
+      "pl": "Kiedy w korytarzu natknęliśmy się na Dead Rabbits…",
+      "kr_sha256": "d1705d99337ec60556e487704bb16a37ef3167f3f9b15a95982985bcaa164a91",
+      "en_sha256": "0e8d7e593a9d018a2c7ed541174e97565d86a788e56648201f1b0fe4c975617d"
+    },
+    "dataList[id=18].content": {
+      "pl": "…powiedziała też, że słyszała na ulicach o Dead Rabbits z czerwonym błyskiem w oczach… A jak wiadomo, na ulicach nie widać kolorów.",
+      "kr_sha256": "0b6cfc4d62ebe644844ce67916bb3c02c9b5206cb8a8cbae6db874f485f81069",
+      "en_sha256": "c860b82a3ec740aec1c87b1b5c88f9726ce3ad8245fab7b22a2c4d18a490376f"
+    },
+    "dataList[id=19].content": {
+      "pl": "I stała pod takim kątem, że nawet nie mogła zobaczyć ich oczu…",
+      "kr_sha256": "06fbdb5caf7ed721ae07180a7138ea195ebc8b435ffc88c6d8434e148a37109f",
+      "en_sha256": "b8a78f3007e5c4eb07aa126972b457e8dea9d02f2be777f0d2c6f556ca3390a7"
+    },
+    "dataList[id=1].content": {
+      "pl": "Dante, najpierw musimy ustalić…",
+      "kr_sha256": "bce1f49a6c4c2adc8db45b8f7502a046cf9fbd2e02f0f2811011906aa5eeff6b",
+      "en_sha256": "ea78f371b55bf8405cea3ad99ecaf8f20057da6b7e512aef3c95c3e4e7612688"
+    },
+    "dataList[id=20].content": {
+      "pl": "Musiała wiedzieć o tym wcześniej.",
+      "kr_sha256": "445cea9e2f162af94a1a000ba3d62bd497dbbf356c253d125064bfa7f9fb9c9e",
+      "en_sha256": "3caa077afeffb96ec78412a5c33d8ee4aca5f360e3eac4976d448e3f70e863bd"
+    },
+    "dataList[id=21].content": {
+      "pl": "<…Nelly…>",
+      "kr_sha256": "e8c2f3ae6e69fab495bf0ff041e56442cfbdc366684eaf680dbd984fc8d3ba92",
+      "en_sha256": "6ed530530a3734ccc6fa97950a2473ac51dd0bebf8b87e0126f23cd355734a08"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Nie dopuśćcie Nelly do Heathcliffa…>",
+      "kr_sha256": "33a45edadee844bf4e816fa7d34f3f4576c3f2070adb65e2bf7768cc43fe2b61",
+      "en_sha256": "320fa9de0f839204bfd9fc5f425c70cb75184ac2c59e74d47ae7bceeccfaa83a"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ale było za późno.",
+      "kr_sha256": "c9d79f6009f0ca60f777d49e18da59bc46de63991bbb2dcc137114fe1b408c4f",
+      "en_sha256": "1b34a8be2e62d1f0f0e4e8c49eb738c43b13eb3a07259fe2f1bc5386e9b2a5b5"
+    },
+    "dataList[id=24].content": {
+      "pl": "No, a teraz szybko na dach… Heathcliff.",
+      "kr_sha256": "6b0fec95964dd4853f7514cb7f67a85abedd6234f3c464bcb232a8c147523ed7",
+      "en_sha256": "9ea72cc9181a39bdd7a74cf9013b88fea87cf77f0d22ad2ad7d6e576e0be682a"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Nelly? Czemu mówisz, patrząc na niego?",
+      "kr_sha256": "4c712b8b79bb79aee6a58614b68c6b5b46979be923ffb6615637e9ca2b4c4025",
+      "en_sha256": "3c951820a52b3701b78b379e8954c3145136b818aedcc5f7b3c0129421e24d95"
+    },
+    "dataList[id=26].content": {
+      "pl": "Wciąż nie rozumiesz?",
+      "kr_sha256": "7149e2fc7ac0aff8f58b812c6a7a9479bcdf42bb2f2b344c3168675a76cddb39",
+      "en_sha256": "8615143e7553a0522693799e4317952537adc09c5c261082866bf4fa762c1720"
+    },
+    "dataList[id=27].content": {
+      "pl": "To Nelly od początku zaprosiła mnie do tej rezydencji!",
+      "kr_sha256": "fe04cc0d65ed92e4fc3eb065bdd0d699a425a9aa5e93fe1c96683ba4e196c97d",
+      "en_sha256": "0fac530fcab2c3f984c4fbc6df5a23b38444a4b4bf30f08aff55a8a249489648"
+    },
+    "dataList[id=28].content": {
+      "pl": "To Nelly mnie tu sprowadziła i dostarczyła mi wiadomości, dzięki którym ten łajdak Hindley poszedł z kretesem na dno.",
+      "kr_sha256": "2003ce76ab5091fb1017f411dce449132ce0a60befa9ada19971690741fe4d57",
+      "en_sha256": "09876fa9ee1832c143da55ada7c69d63e0d67de82aff647eb6bb9fc5b88bfa8b"
+    },
+    "dataList[id=29].content": {
+      "pl": "Nawet z Isabellą, z tą dziewczyną, poznała mnie Nelly.",
+      "kr_sha256": "399c9743370f6ba4888008d6b5f51a6462d9199ff531874e54f751a24ede22a2",
+      "en_sha256": "63e805fdd6697d68714010f0d94eba4b3f92179ff40901737e1ba74c4dc1ff39"
+    },
+    "dataList[id=2].content": {
+      "pl": "…kto pokazał Królowi Olch Heathcliffy i Catherine ze wszystkich światów… Innymi słowy, kto pokazał mu lustrzane światy.",
+      "kr_sha256": "fd7257155702f48665d5a92cf26c402e79586d990a7d07a92163f6e2f5e9836f",
+      "en_sha256": "733898d919dbd3e58c3c97aeedcafeeb878366641ebe713ff82abc833269041f"
+    },
+    "dataList[id=30].content": {
+      "pl": "Nie pytaj dlaczego. Czyż to nie oczywiste? Oboje mamy już dość znoszenia wszystkiego w milczeniu!",
+      "kr_sha256": "45e00b532cc997e60bf99954843550e86a57df7373938bcb54ba041ead488331",
+      "en_sha256": "192f16c337de0aa17c34555e58a18dad873ab04e8203dcb11c47fa32abff74d3"
+    },
+    "dataList[id=31].content": {
+      "pl": "Uwolniony przez Nelly Król Olch Heathcliff…",
+      "kr_sha256": "400ac6a53a8a21dd620efe8dc84b03e7eda41ac3570126f36569fffb0d4d2a19",
+      "en_sha256": "57a048a32491d8741afda0b4502c8e37cd5de31e58db444fae4cde8996d19dd8"
+    },
+    "dataList[id=32].content": {
+      "pl": "<Nie!>",
+      "kr_sha256": "85c01bda05ed4650b415c19ccc79c101f1b2d95a4a0ec08cc380c136e82b7c0c",
+      "en_sha256": "71ea56e548e09505f4dc604d44302fcabd163cc904bd21592cce68986e14962a"
+    },
+    "dataList[id=33].content": {
+      "pl": "…zniknął na dachu.",
+      "kr_sha256": "940f5664d505c9e7a3c572317519f356fe468c0164b36bf061947db092dca383",
+      "en_sha256": "2fd32e65de5318c50fbe5bfcd147a79b33b665d37e0892e90500f5113903ad1b"
+    },
+    "dataList[id=3].content": {
+      "pl": "<Faust, ty jednak możesz poznać wszystko, ale nie wszystko wiesz.>",
+      "kr_sha256": "c251af6524da662cb1ca10b69e5c043bdefecd04ba431235c7c0746f2e239fd2",
+      "en_sha256": "a8b877f7dcaaca6bdd2b29102cac1ab750b993fd16cd8cf8d171a64116c7ed4f"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Co do mnie, owszem. A to…",
+      "kr_sha256": "952ebecbf1a165a0d60ea53012c810a1401a08b470eece01a1fc31a6289ef0b3",
+      "en_sha256": "e65adc4b5873da582ca568e16c9c741c451b3bd14c15c4804b4128635bdbf006"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Dowiem się kiedyś, kiedy przyjdzie twoja kolej. Na razie po kolei: ustalmy to, co trzeba ustalić teraz.>",
+      "kr_sha256": "58cedaa97941f05e18a0622565705edeab3a12309876bd2873b3649543cd0b4a",
+      "en_sha256": "b35f28a1f0802b0c33f69a9726a574e2ef8b570d606322a31219d1f1e39bcd2a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Rozumiem. Idąc dalej tym tropem: trudno pojąć, jak kobieta, która aż do ucieczki pana Heathcliffa z domu wiodła zwyczajne życie, w pewnej chwili zaplanowała zakrojone na całość badania nad lustrzanymi światami.",
+      "kr_sha256": "70d602a2fa8392f2fd319155eb9c19ba42d68581e5e2672b9f61a683a43df440",
+      "en_sha256": "29c3d4e9a6c01f91998b87582356772e75c8c1ea37b43a618bc5b93fd339a9bb"
+    },
+    "dataList[id=7].content": {
+      "pl": "Czyli… ktoś musiał jej pomagać z ukrycia. To pewne.",
+      "kr_sha256": "822cde8f996bf1db65634dc5d9ed723996ddb857fc51067476254ca017be6794",
+      "en_sha256": "b471f44e5036719d949c19196ef41c7d4720fd21a1814775f8de0d7722829eff"
+    },
+    "dataList[id=8].content": {
+      "pl": "Ktoś, kto dał Catherine lustro, nakłonił ją do zbudowania laboratorium, a potem musiał jeszcze zaprosić do rezydencji Króla Olch Heathcliffa.",
+      "kr_sha256": "286051ede55f1d97375bfef478ceda9a1e587714aee0d8d170efc6961f5cae1f",
+      "en_sha256": "e262f1abecc1243cacc6ad7db1275a047d21493e6077b7310e29c249ba8b08ba"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ktoś bliski Catherine, na kim bardzo się wspierała.",
+      "kr_sha256": "0ab4aff11f961d9357e65c0a6ae4dbb8f365985705016673811f6fd87376f135",
+      "en_sha256": "198dcb40affafaa890317fb292f7cc231795b75d0ba3ed21243fb6cc44c2d085"
+    }
+  }
+}

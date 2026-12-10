@@ -2,13 +2,13 @@
 
 *rok 985-02 · H Corp. · Dystrykt 8*
 
-> Zamiast autobusu, po którym zaginął słuch,
-> nadeszła wieść o napaści na miejsce zdawałoby się nietykalne.
-> Pośród tego zamętu
-> w milczeniu patrzę na to, co zawisło nad nami:
-> pajęczą sieć utkaną z czerwonej nici.
+> Zamiast autobusu, który nie dał znaku życia,
+> nadeszła wieść o napaści tam, gdzie nikt nie miał prawa wtargnąć.
+> Pośród zamętu
+> widzę coś, co cicho zawisło.
+> Pajęczynę utkaną z czerwonej nici.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 54 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 43 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -141,15 +141,15 @@ It was a far cry from her usual, collected self.
 A sudden buzz of white noise breaks through the truck's silence.
 **Saude:** ...!
 **Saude:** Ah...
-**Radio:** Any station, respond... respond...
+**Krótkofalówka:** Any station, respond... respond...
 Saude froze up, staring at the radio's speaker.
 Gregor was the first to act in her place.
 **Gregor:** This is LCB, I read you. What's your situation? Over.
-**Radio:** HQ Research Facility—
+**Krótkofalówka:** HQ Research Facility—
 **Gregor:** Research Facility?
-**Radio:** U-und-under-attack—
-**Radio** (*???*): My darling daughter. I hope you've been doing well for yourself out there.
-**Radio:** But don't you think it's about time you stopped playing and came home?
+**Krótkofalówka:** U-und-under-attack—
+**Krótkofalówka** (*???*): My darling daughter. I hope you've been doing well for yourself out there.
+**Krótkofalówka:** But don't you think it's about time you stopped playing and came home?
 Utter silence descends as a kindly calling cuts off the bloodcurdling scream from the other side.
 The voice that came through the radio was nothing short of affectionate.
 And... it was easy to guess who the "daughter"... was.
@@ -1259,18 +1259,18 @@ They immediately began hacking and shooting down anything that got in their way.
 From the way they never failed to deliver a killing blow to any target that so much as twitched, even when it was already mangled beyond recognition, I could tell they were seasoned veterans with years of combat experience.
 I began to grow certain that these fighters could brush aside any obstacle we faced with ease.
 **Gregor:** LCA special operations unit, was it? They sure know how to clear a room.
-**Radio:** Testing... come in.
-**Radio:** Oi, gimme that. Oi! OI! YOU ALRIGHT, MATE?
+**Krótkofalówka:** Testing... come in.
+**Krótkofalówka:** Oi, gimme that. Oi! OI! YOU ALRIGHT, MATE?
 **Gregor:** Agh, the heck— No need to shout into the mic, Heathcliff. We can hear you just fine.
-**Radio:** Ah, apologies. My assistant's temperament leans on the more impatient side.
-**Radio:** Sinner Outis's conjecture was correct. After arriving at the Facility Management Room, we have been observing the hallways through the device here. The video feed's quality... well, it leaves much to be desired, but...
-**Radio:** ... the LCA has arrived at this sector.
+**Krótkofalówka:** Ah, apologies. My assistant's temperament leans on the more impatient side.
+**Krótkofalówka:** Sinner Outis's conjecture was correct. After arriving at the Facility Management Room, we have been observing the hallways through the device here. The video feed's quality... well, it leaves much to be desired, but...
+**Krótkofalówka:** ... the LCA has arrived at this sector.
 **Gregor:** Can confirm that on this end as well. We have visual on the LCA units past the lockdown shutters.
-**Radio:** But... all I've managed so far is to remove one security wall in your path. It has nothing to do with restoring the internal elevators leading to other departments.
+**Krótkofalówka:** But... all I've managed so far is to remove one security wall in your path. It has nothing to do with restoring the internal elevators leading to other departments.
 **Yi Sang:** Whichever may be the case... does this mean that the wounded can now be transported to safety?
-**Radio:** ... Not quite. While they managed to send the LCA down here via unknown means, the entire facility has to be restored in order to return upstairs.
-**Radio:** It is indeed a relief, however. It seems that the agents have been deployed to each sector... they should be able to secure the rest of the survivors.
-**Radio:** Though I've never been one to be interested in the art of killing and battling, particularly those without even a tangential relation to research... I have heard that they are a rather formidable combat force even by the standards of the City as a whole.
+**Krótkofalówka:** ... Not quite. While they managed to send the LCA down here via unknown means, the entire facility has to be restored in order to return upstairs.
+**Krótkofalówka:** It is indeed a relief, however. It seems that the agents have been deployed to each sector... they should be able to secure the rest of the survivors.
+**Krótkofalówka:** Though I've never been one to be interested in the art of killing and battling, particularly those without even a tangential relation to research... I have heard that they are a rather formidable combat force even by the standards of the City as a whole.
 **Ryōshū:** …….
 **Ryōshū:** ... Eyes forward.
 The lights flickered, and...
@@ -1280,17 +1280,17 @@ Like a broken lamp, the light past the security wall continues to flicker.
 Between each flicker of the malfunctioning light, the outline of the intruder's weapon seemed to shift into a different shape.
 At first, the shadow stretched into the sharp tip of a pick...
 ... then after several more flickers, it took on the familiar outline of an axe, very much resembling Rodya's own.
-**Radio:** Judging by their appearance and gear, it is likely that they are the LCA's reconnaissance-specialized unit.
-**Radio:** Most likely in the same vein as the team that arrived at the Monolith retrieval mission.
+**Krótkofalówka:** Judging by their appearance and gear, it is likely that they are the LCA's reconnaissance-specialized unit.
+**Krótkofalówka:** Most likely in the same vein as the team that arrived at the Monolith retrieval mission.
 **Gregor:** Recon team or not, how did the intruder manage to wipe out such a well-trained team... all on his own...?
 **Yi Sang:** Hohenheim, do you hear us?
-**Radio:** Mm, indeed. Has the LCA taken care of the situation already on your end?
+**Krótkofalówka:** Mm, indeed. Has the LCA taken care of the situation already on your end?
 **Yi Sang:** ... You mustn't step foot out into the hallway.
-**Radio:** ... Why might that be? Ah, I've just watched the LCA agents take down an Abnormality with quite impressive precision. To suppress such a tricky entity in mere minutes... fascinating. This calls for an additional comment on its observation log.
+**Krótkofalówka:** ... Why might that be? Ah, I've just watched the LCA agents take down an Abnormality with quite impressive precision. To suppress such a tricky entity in mere minutes... fascinating. This calls for an additional comment on its observation log.
 **Gregor:** The LCA reinforcement sent to our sector... They're all dead.
-**Radio:** ... What?
-**Radio:** Were this battle fought in an open field... even the LCA's reconnaissance team alone would have sufficed to avoid defeat.
-**Radio:** However...
+**Krótkofalówka:** ... What?
+**Krótkofalówka:** Were this battle fought in an open field... even the LCA's reconnaissance team alone would have sufficed to avoid defeat.
+**Krótkofalówka:** However...
 **Ryōshū:** This is what happens to prey who forget that they've been snared in a spider's web.
 **Ryōshū:** ... They'll never fight on even ground, always drawing their prey to locations where they have the absolute advantage. They wouldn't have lost in an open field, you say...?
 **Ryōshū:** ... It's meaningless to speculate over what'll never happen.
@@ -1733,7 +1733,7 @@ With the Sinners' help, the two employees who'd been trapped under the rubble ma
 **Gregor:** Oh, right. We're looking for the elevator. I think it's somewhere in this direction... but I'm not sure.
 **Muszla:** Oh, th-the elevator...! I... I know where it is. Could I come with you?
 **Ryōshū:** ... Lead the way.
-**Radio:** *bzzt*... these components... *bzzt*...
+**Krótkofalówka:** *bzzt*... these components... *bzzt*...
 **Muszla:** I... I hear voices from the other end of the radio... Is it your team?
 **Dante:** The call's breaking up...
 **Gregor:** Hmm, it seems we've gone past the transmission radius... I wonder how the others are faring.
@@ -1747,7 +1747,7 @@ The two LCE researchers sighed anxiously as we hurried in the elevator's directi
 
 #### LCE Research Team Components Storage
 
-**Radio:** *tzzzt*... how... *bzzt* the others...
+**Krótkofalówka:** *tzzzt*... how... *bzzt* the others...
 **Hohenheim:** ... These components should cover what we need for the repair.
 **Don Quixote:** ... The transmissions are getting harder to make out...
 **Hohenheim:** Not surprising, considering how far the distance between the teams have grown.
@@ -2091,21 +2091,21 @@ As though layers of thin walls were blocking it...
 **Gwiazda Mądrości Ziemi:** .......
 The Pinky Nursefather stood in front of the elevator, holding the container full of Golden Boughs.
 And just like before, she stood there without so much as a twitch, almost like she'd been expecting us.
-**Radio:** *tzzt* Ah—can you hear me? I would rather this not serve as my eleventh monologue broadcast. I've even activated the signal amplifier for this.
+**Krótkofalówka:** *tzzt* Ah—can you hear me? I would rather this not serve as my eleventh monologue broadcast. I've even activated the signal amplifier for this.
 **Gregor:** ... Yeah, we read you.
-**Radio:** ... Good. Power will be fully restored on our side soon.
-**Radio:** The Golden Boughs... have you found them?
+**Krótkofalówka:** ... Good. Power will be fully restored on our side soon.
+**Krótkofalówka:** The Golden Boughs... have you found them?
 **Gregor:** ... Yeah. They're right in front of us.
 **Gregor:** Problem is, they're not in our hands... We just found the woman who swiped the container, waiting in front of the elevator.
-**Radio:** ... I see.
-**Radio:** Can you keep her from taking the elevator? Once the power's back on... she might escape to another floor.
+**Krótkofalówka:** ... I see.
+**Krótkofalówka:** Can you keep her from taking the elevator? Once the power's back on... she might escape to another floor.
 Hohenheim's voice sounded off...
 Trembling just a bit—like he was holding something back.
 **Yi Sang:** Hohenheim.
 **Yi Sang:** Your voice... Are you all right?
-**Radio:** I doubt things are any more pleasant on your side than they are here.
+**Krótkofalówka:** I doubt things are any more pleasant on your side than they are here.
 **Gregor:** Sure, but still... How's the situation there?
-**Radio:** ... Best focus on your own situation than mine.
+**Krótkofalówka:** ... Best focus on your own situation than mine.
 **Gregor:** Right... At least it's just a single enemy here—we'll manage.
 **Ryōshū:** Don't drop your guard. She's a Nursefather...
 **Ryōshū:** Which means she's on a whole different level from her lackey.
@@ -2524,14 +2524,14 @@ The heat dissipates, and my head cools once again...
 **Faust:** ...!
 **Faust:** No, you must wait. This is—
 **Heathcliff:** Whassit? If we don't deal with that git right this instant, he'll—
-**Radio:** Assistant...?
+**Krótkofalówka:** Assistant...?
 **Faust:** This is...
 **Faust:** Hohenheim...!
 
 #### LCE Research Team Facility Management Room
 
-**Radio** (*???*): .......
-**Radio:** .......
+**Krótkofalówka** (*???*): .......
+**Krótkofalówka:** .......
 **Marton:** W-what is going on?!
 **Hohenheim:** ... I think she was about to ask for forgiveness.
 **Hohenheim:** This situation is certainly... an outlier, isn't it?
@@ -2927,7 +2927,7 @@ But before we could ask her more about Araya...
 
 **Sinclair:** I don't see...
 **Sinclair:** ... anyone in here.
-**Radio:** All teams have entered the House of Spiders according to plan. All stations, remain on alert for any movements.
+**Krótkofalówka:** All teams have entered the House of Spiders according to plan. All stations, remain on alert for any movements.
 **Sinclair:** Is everyone... okay?
 **Alyssa:** .......
 **Alyssa:** Not really. Doc said I'll be facing some challenges in my daily life for the next few months.
@@ -2936,10 +2936,10 @@ But before we could ask her more about Araya...
 **Alyssa:** What I'm doing may seem completely crazy, but I assure you my sanity's still intact.
 **Alyssa:** I would've gone truly insane if I weren't allowed to be a part of this mission, though.
 **Sinclair:** ... What did they do with Mister Marton?
-**Radio:** ... His remains have been retrieved.
+**Krótkofalówka:** ... His remains have been retrieved.
 **Hohenheim:** Retrieved? Since when did we become part of District 14?
 **Hohenheim:** Or has Limbus Company suddenly found the scintilla of conscience to give him a proper funeral?
-**Radio:** ... Maybe they will, should the two of you return safely.
+**Krótkofalówka:** ... Maybe they will, should the two of you return safely.
 Some time ago, prior to entering the Backdoor
 
 #### Limbus Company Portal Monitoring Room, some time ago
@@ -2980,7 +2980,7 @@ Sinclair paused for a moment, then...
 **Sinclair:** .......
 **Sinclair:** ... All those Golden Boughs we've gone through so much to collect... gone. We've lost people, too. Even worse, we're separated from our manager... so we can't even immediately know how the others are doing.
 **Sinclair:** This isn't the first time we've been in this much danger, but... every time it happens, I can't help but—
-**Radio:** —get nervous, right? Anxious, even.
+**Krótkofalówka:** —get nervous, right? Anxious, even.
 **Sinclair:** ... Yeah.
 **Sinclair:** Do you guys... ever get this nervous, too...? Like I do?
 **Ishmael:** Well...
@@ -3016,10 +3016,10 @@ Sinclair paused for a moment, then...
 **Hohenheim:** My third request to have me included in this mission was accompanied by a resignation letter. A binary option, if you will—they had to choose one over the other.
 **Ishmael:** Uh... you can do that?
 **Hohenheim:** Who's to say that I can't?
-**Radio:** That last subject wasn't much about anxiety at all, but... has that helped calm your nerves at least, Sinclair?
+**Krótkofalówka:** That last subject wasn't much about anxiety at all, but... has that helped calm your nerves at least, Sinclair?
 **Sinclair:** ... I'm a bit better, I think.
-**Radio:** That's good. Then let's all take a deep breath, and... commence operation.
-**Radio:** Enemy incoming.
+**Krótkofalówka:** That's good. Then let's all take a deep breath, and... commence operation.
+**Krótkofalówka:** Enemy incoming.
 **Albina:** Sorry I'm late. Fascia was enjoying a nice nap, so I had to wake her up first.
 **Albina:** She was heartbroken by how far behind schedule we were in her completion.
 **Albina:** It's because of Zenon's Tortoise Spiral.
@@ -3044,7 +3044,7 @@ Sinclair paused for a moment, then...
 
 *— W trakcie walki —*
 
-**Radio:** Miss Alyssa! Now's not—!
+**Krótkofalówka:** Miss Alyssa! Now's not—!
 **Callisto:** .......
 
 *— W trakcie etapu —*
@@ -3078,14 +3078,14 @@ Sinclair paused for a moment, then...
 **Don Quixote:** Mine experience hath taught me that this... this Workshop here, featured in none other than *Fixers Monthly*, would be best for thy merchandising opportunities! Quite the clean, flawless finish did they boast! And about this Workshop on the side—while it doth produce figurines of passing quality, thou must practice caution! For they merely run mass-production lines of generic products with nary a spark of creativity!
 **Vespa:** ... Thank you for the advice.
 **Don Quixote:** Aw, thou needst not thank me! ... Ahem. As for Fixer "merch," I must recommend thou beginnest with button badges, for there is aaaaabsolutely zero concern that a Color Fixer's button badge meeteth the fate of becoming deceased stock, plunging thy revenues to the negatives—
-**Radio:** The excitement of accompanying such a... distinguished figure is quite well understood, but perhaps such discussions could be tabled for later in a mission such as this...
+**Krótkofalówka:** The excitement of accompanying such a... distinguished figure is quite well understood, but perhaps such discussions could be tabled for later in a mission such as this...
 **Don Quixote:** Ah... Ahaha... quite. 'Tis an unimaginable glory, to partake in an epochal moment such as the new Color Fixer's very first mission...
 **Hong Lu:** Don Quixote, breathe.
 **Ezra:** So, junior... how's Color Fixer life? Ya got a fan and everything already.
 **Vespa:** .......
 **Ezra:** *sigh* Not even gonna pretend ya heard me? Ah, well. He gets like that when he's nervous, so ya guys better get used to it now. You have no idea how many times we bickered until I finally got used to him sulking...
 **Ezra:** Anyhow... is this really the "House of Spiders?" It's a lot different from... what I'd expected.
-**Radio:** Fret not, for this is indeed the correct destination. A swift observation did I make with this gear labeled "multi-angle camera," and saw all paths in your surroundings lead to infinity in all directions. Indeed, there is no doubt that you have entered the assailants' den.
+**Krótkofalówka:** Fret not, for this is indeed the correct destination. A swift observation did I make with this gear labeled "multi-angle camera," and saw all paths in your surroundings lead to infinity in all directions. Indeed, there is no doubt that you have entered the assailants' den.
 **Yi Sang:** This place is...
 
 #### Corridor of the Middle
@@ -3104,7 +3104,7 @@ Sinclair paused for a moment, then...
 **Don Quixote:** Th-this song...!
 **Ezra:** Huh? Is this some kind of twisted song that breaks your mind when you hear it?
 **Don Quixote:** The OP of "Let's go, Poludnitsa!", a biographical show of the eminent Federico, a Grade 1 Fixer of the Devyat' Association...
-**Radio:** ... Allow me to investigate the veracity of her claim.
+**Krótkofalówka:** ... Allow me to investigate the veracity of her claim.
 **Moses:** ... No, there is no need to concern yourself with that kind of research.
 **Moses:** The song alone shouldn't cause us any concern. Let us head toward the source of the sound.
 **Kira:** Ooooh... Ohhhhhh...!!
@@ -3914,20 +3914,20 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 **Sinclair:** ... It's about whether... all of their senses are alive...
 **Callisto:** Precisely.
 **Callisto:** I suppose you have had the opportunity to enjoy a similar piece of artwork elsewhere? I'll admit, this approach is rather archetypal.
-**Radio:** Ah...
-**Radio:** Apologies, everyone. Let me continue.
-**Radio:** ... More manikins incoming. Prepare for battle.
+**Krótkofalówka:** Ah...
+**Krótkofalówka:** Apologies, everyone. Let me continue.
+**Krótkofalówka:** ... More manikins incoming. Prepare for battle.
 **Ishmael:** Dammit...
-**Radio:** Sinclair, listen. Let's just... focus on the mission, okay?
-**Radio:** Don't look down, don't look away—look ahead.
+**Krótkofalówka:** Sinclair, listen. Let's just... focus on the mission, okay?
+**Krótkofalówka:** Don't look down, don't look away—look ahead.
 **Sinclair:** B-but...
-**Radio:** I know exactly what you're reliving. I was right there with you, in that village where that horrible carol was playing, where Effie was...
-**Radio:** But... that's behind us now. It's over—what's done is done. There's no undoing it like the way Dante rewinds the clock.
+**Krótkofalówka:** I know exactly what you're reliving. I was right there with you, in that village where that horrible carol was playing, where Effie was...
+**Krótkofalówka:** But... that's behind us now. It's over—what's done is done. There's no undoing it like the way Dante rewinds the clock.
 **Albina:** Maestro, may I share some of the remaining ingredient with Fascia? She'll be happy.
 **Callisto:** You may, Albina.
 **Alyssa:** Hnngh...
-**Radio:** It's time... to leave that burning village, Sinclair.
-**Radio:** Let's leave that painful memory in the past.
+**Krótkofalówka:** It's time... to leave that burning village, Sinclair.
+**Krótkofalówka:** Let's leave that painful memory in the past.
 **Sinclair:** The past...
 **Callisto:** What sparked your wrath?
 **Callisto:** Please, do tell. What caused you to run headlong into this premature death?
@@ -4146,7 +4146,7 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 **Moses:** I may need some time, but... it's nothing to worry about.
 **Kira:** ...!
 **Kira:** .......
-**Radio:** The Apprentice's signal has been lost in an instant! You must brace for a strike from a blind point!
+**Krótkofalówka:** The Apprentice's signal has been lost in an instant! You must brace for a strike from a blind point!
 **Moses:** ... Can you locate her, Vespa?
 **Vespa:** Her presence disappeared the instant she put on whatever it is she's wearing now. It could be the Veil, or a Workshop-made gear built on similar technology.
 **Kira:** Using environmental obstacles to hold enemies down... sure looked badass!
@@ -4187,7 +4187,7 @@ And I see a face that much resembles Ryōshū's, only wrinkled and older.
 **Moses:** *puff* I've got one more Crimson Point in me.
 **Kira:** *cough* *gurgle*
 **Ezra:** What do we do about the kid?
-**Radio:** The Department of LCC has requested that she be captured alive. They have many queries for which she may hold answers to...
+**Krótkofalówka:** The Department of LCC has requested that she be captured alive. They have many queries for which she may hold answers to...
 **Hong Lu:** ... I'll use a healing medicine on her.
 **Kira:** ... Papa... why would you... Why me...?
 **Don Quixote:** .......

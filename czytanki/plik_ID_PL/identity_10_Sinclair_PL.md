@@ -1185,31 +1185,31 @@ Gdy Sojusznik przydzielony na 1. pozycji trafi awersem, nakłada 1 Licznika [Opa
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Sometimes I get hand tremors... I hope that doesn't make me look like a coward.
-- **Poranne powitanie:** Oh! You're back early. As always, I placed any and all contract requests we received today on your desk.
-- **Popołudniowe powitanie:** We should get to work soon. Or our Office might not make our next month's rent.
-- **Wieczorne powitanie:** It's pretty cold tonight. How about a warm cup of ssanghwa-cha?
-- **Rozmowa 1:** Do you listen to music from time to time? I enjoy the sound of cello myself. One day, I hope to have a chance to try my hand at learning it. I'm sure creating music with my own hands feels different.
-- **Rozmowa 2:** Weapons from Stigma Workshop brand their victims with their unique 'stigma'. Even if they were to survive the fight, they'll have to live with that mark for the rest of their lives.
-- **Rozmowa 3:** Oh, did you enjoy the ssanghwa-cha? Huh? They'd call me 'The Yellow Ssanghwa' if I ever became a Color...? I mean, I guess my blonde hair does resemble an egg yolk, but... Come on, don't tease me like that.
-- **Rozmowa po synchronizacji 1:** Are people of the City... not allowed to do anything on behalf of others?
-- **Rozmowa po synchronizacji 2:** "For them". "For the others". "For someone else's sake"... You know, they were all just... selfish disguises to hide my true self. Have you ever pretended to be something you're not?
-- **Bezczynność:** Everyone... needs the time to collect their thoughts.
-- **Synchronizacja:** No one's going to shed their tears on behalf of my sorrow.
-- **Wybór do składu:** Do we have... a contract? Okay, I'll go get ready.
-- **Wejście na etap:** I'll try my best not to hold you back.
-- **Wybór w walce:** Give me the courage to stand up to something...
-- **Rozpoczęcie ataku:** I will follow your judgment.
-- **Rozpoczęcie ataku 2:** I'm just as scared as I was before. But... despite everything, I don't want to stop.
-- **Przełamanie wroga:** I shouldn't hesitate...
-- **Przełamanie:** I feel like I'm just causing you concern...
-- **Pokonanie wroga:** ... I have to be bold!
-- **Własna śmierć:** I thought... I'd be there for you all the way...
-- **Udana próba:** It was for everyone's sake.
-- **Nieudana próba:** I didn't want to be a baggage... to you all...
-- **Zwycięstwo:** We did suffer some losses, but... only the outcome matters in the end.
-- **Zwycięstwo EX CLEAR:** That was certainly a perfect victory. How about we throw a house party like we did last time?
-- **Porażka:** Not yet... I've got to, I've got to go ask for help...!
+- **Pozyskanie Tożsamości:** Czasem drżą mi ręce… Mam nadzieję, że nie wyglądam przez to na tchórza.
+- **Poranne powitanie:** Ach! Wcześnie pan przyszedł. Dzisiejsze zlecenia położyłem jak zwykle na biurku.
+- **Popołudniowe powitanie:** Jeśli zaraz nie weźmiemy się do pracy, może nie starczyć na czynsz za biuro.
+- **Wieczorne powitanie:** Wieczorem chłodno. Może zaparzyć panu ciepłej ziołowej herbaty?
+- **Rozmowa 1:** Lubi pan muzykę? Ja bardzo lubię słuchać wiolonczeli. Chciałbym się kiedyś nauczyć grać. Muzyka, którą tworzy się samemu, to pewnie zupełnie co innego.
+- **Rozmowa 2:** Rozgrzana broń z Warsztatu Stigma wypala na przeciwniku charakterystyczny, nieusuwalny wzór. Nawet jeśli ktoś przeżyje, to piętno zostaje z nim do końca życia.
+- **Rozmowa 3:** Ach, smakowała panu herbata? Że jako Barwny Fikser byłbym “Żółtkową Herbatką”…? No, włosy mam rzeczywiście w kolorze żółtka z tej herbaty, ale… proszę, niech pan przestanie się tak ze mnie nabijać…
+- **Rozmowa po synchronizacji 1:** Czy ludzie w Mieście… nie powinni robić niczego dla innych?
+- **Rozmowa po synchronizacji 2:** Dla nich… dla innych… dla kogoś… Owijałem się w te samolubne słowa. A pan nigdy nie owijał siebie w coś, co nie było panem?
+- **Bezczynność:** Każdy… potrzebuje czasu, żeby uporządkować myśli.
+- **Synchronizacja:** Nikt nie zapłacze za mnie, gdy jest mi smutno.
+- **Wybór do składu:** Zlecenie…? To ja pójdę się przygotować.
+- **Wejście na etap:** Zrobię wszystko, żeby nie być kulą u nogi.
+- **Wybór w walce:** Niech i mnie starczy odwagi, by czemuś stawić czoła…
+- **Rozpoczęcie ataku:** Zrobię, jak pan uzna.
+- **Rozpoczęcie ataku 2:** Wciąż się boję i drżę, a jednak… nie chcę się zatrzymać.
+- **Przełamanie wroga:** Bez wahania…
+- **Przełamanie:** W ten sposób tylko przysparzam zmartwień…
+- **Pokonanie wroga:** Odważniej!
+- **Własna śmierć:** Myślałem… że będę mógł walczyć z wami do końca…
+- **Udana próba:** Zrobiłem to dla was wszystkich.
+- **Nieudana próba:** Nie chciałem… być przeszkodą…
+- **Zwycięstwo:** Nie obyło się bez strat, ale… liczy się wynik.
+- **Zwycięstwo EX CLEAR:** To było pewne zwycięstwo. Może po powrocie zrobimy przyjęcie, jak ostatnio?
+- **Porażka:** To jeszcze nie czas… Muszę wezwać pomoc…
 
 ### 00 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Sinclair
 

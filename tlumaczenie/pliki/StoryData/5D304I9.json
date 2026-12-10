@@ -1,0 +1,24 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ty… co ty…",
+      "kr_sha256": "4618a62b1f00724d76c4f3e5d82ecccfb451fd5d50da42914ae2c7d7b1513e93",
+      "en_sha256": "9a1d670d1eb58d52355217bbaf55e3458994bcb994d9aefbe9d69571ceb9a0fb"
+    },
+    "dataList[id=1].content": {
+      "pl": "Przyjrzyj się dobrze.",
+      "kr_sha256": "db415fbb157d034be4b8ba85b65670ee69458b55e789b72e199d9f01a9b3c43d",
+      "en_sha256": "ac93367e634cf5b5f29df4b94e4baef2d712a3a4094bf60f502c6d0de266e81d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Czy wciąż jestem taka jak ty.",
+      "kr_sha256": "f0599446838a2e8c130e17478cc2774e45bd2603fa03158c5e82bd6028c2d4d3",
+      "en_sha256": "48259a8db805b8685b9160619627f6aaa79087c7e97b0e5605e1c9e70ee577f0"
+    },
+    "dataList[id=3].content": {
+      "pl": "Dlaczego… dlaczego…!",
+      "kr_sha256": "b0fc50838d70bce5d916724139d6d43e58dba21d452d528c0a1c0e449b1b55c5",
+      "en_sha256": "b636d167179d793620200d724f7c6a027b2a1071167cf2c4c4e5fce81c13481f"
+    }
+  }
+}

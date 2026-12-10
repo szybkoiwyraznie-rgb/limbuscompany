@@ -1,0 +1,214 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Na świecie jest doprawdy wiele pięknych rzeczy.",
+      "kr_sha256": "6e94bc2243ac6fe53e0a0b48fc9bddcf5017cce3ea0a380341b5934e00e69177",
+      "en_sha256": "67451c423c1c4ae6dcfdec6452b9bbe44f0fd40383388e5a7d611efcc692c6ba"
+    },
+    "dataList[id=10].content": {
+      "pl": "My, którzy ledwie zgłębialiśmy sztukę walki, nie mogliśmy i nie mieliśmy szans stać się choćby najmniejszą tamą na jej drodze.",
+      "kr_sha256": "7696921004b6aa4c9676985774b7756872db9ea95fee7edbb3c5e4e7b88419e8",
+      "en_sha256": "bc70f22a085d3f4d4ba53af1b7ef2018998c0bf11f16d92b77bd6500fd9a6483"
+    },
+    "dataList[id=11].content": {
+      "pl": "Byli jednak ludzie prawi, którzy wciąż próbowali jakoś oczyścić tę wodę…",
+      "kr_sha256": "ca02688beb805009232f5f327ab49b097645e83165f0c69ba046ebef5a927342",
+      "en_sha256": "201b36b79bb4a309be3d71162f5a05fb757d363b5df9a9e9a590896aaf7ff1a4"
+    },
+    "dataList[id=12].content": {
+      "pl": "My, a przynajmniej Przywódca, uznaliśmy, że najlepiej będzie im pomóc.",
+      "kr_sha256": "0cbf8f0fee33dc285e77131b1f1014f2a93ed452f6d902157cf2396110fd584d",
+      "en_sha256": "650e4a59a647873f1826b2c4f549c5d93e5e76a49d81ae0124603b5ff213cf47"
+    },
+    "dataList[id=13].content": {
+      "pl": "Może kierowało nim osobiste poczucie sprawiedliwości. A może chciał podeprzeć ostatni bastion, który chronił nasz dom przed odebraniem.",
+      "kr_sha256": "de77f38f9bc8f2c5a1c51d31be48882481fa92940afcc63d0a0750d52e18b03c",
+      "en_sha256": "d1dd354148071273f4a107e58d67f39ef219c2adecbe560c93d4fd21a2adddfd"
+    },
+    "dataList[id=14].content": {
+      "pl": "To człowiek tak małomówny, że nigdy go o to nie zapytałam.",
+      "kr_sha256": "00390eb90520a67f833a791b53d011d82dbe764dc7dfb95b8153424b8b8c4e29",
+      "en_sha256": "0babec90600b1417b1fe67190d0f17020816403c3ddb258d376d8b9d2c7d7837"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jakiekolwiek jednak miał zamiary, nie zdołaliśmy ocalić tamy, która kruszyła się i zaczynała przeciekać.",
+      "kr_sha256": "dc64ccea080ad13e1aed96c9af688ce4c1c2727a481d55f1c0b9a8884eb57096",
+      "en_sha256": "60a527fa2aef51742f2157bb3ee50c42f8249783cab3d49f8a58c66fb077cc73"
+    },
+    "dataList[id=16].content": {
+      "pl": "Zatruta fala musiała w końcu zalać i nas, którzy jej strzegliśmy… I tak nie pozostało nam nic innego, jak porzucić dom.",
+      "kr_sha256": "ce17a76e735c813a03153e417f9c73977100ce53671409ae6c09556893798c02",
+      "en_sha256": "745ea93fe04306988c10f97d09b4eb493b17ad0add811c20654f8da6a9c96bb6"
+    },
+    "dataList[id=17].content": {
+      "pl": "Decyzja o opuszczeniu Gniazda nie przyszła łatwo.",
+      "kr_sha256": "291da2bc27c1cb84a59f99ce6d39c25428aee0914ebe9b6c1c23b943f33dbd8e",
+      "en_sha256": "c262688b1df4ddaa21cb9a42a5713f6846993da34d09dea6b30ebb1e2aa48e53"
+    },
+    "dataList[id=18].content": {
+      "pl": "Obecny Ród Ostrza pod wodzą Przywódcy to przecież dawne Pióra, z których każde piastowało niegdyś jakiś urząd, choćby skromny.",
+      "kr_sha256": "89c56709d14c19720e7d5046576d41acf88541c735eb0a2a7241a1b6dcbc1bc0",
+      "en_sha256": "f123b78411cc361a6f7f52fe30beabf7c466f2ba563f60db6164598a79252b2e"
+    },
+    "dataList[id=19].content": {
+      "pl": "S Corp. wysłało za Przywódcą łowców zbiegów…",
+      "kr_sha256": "5819b26277d31ad36097a851ca6c748e79f7f1a4975753654fe668820122d987",
+      "en_sha256": "935dc24b5cb23c90d5b4512f8ae1aa3816024e43d422b509cde698c3afe1c6cd"
+    },
+    "dataList[id=1].content": {
+      "pl": "Światło księżyca, które spływa z nieba. Czerwone kwiaty śliwy, rozkwitłe w pełni.",
+      "kr_sha256": "b25c5969c530c4f4ac82d9a5bd0067279bbacf5df83999c95c6563a845a3e568",
+      "en_sha256": "1c10e3f8e9bdff2ac5f5e612baac704e5cf16fb7c3c85122536f2e76e7de6b7d"
+    },
+    "dataList[id=20].content": {
+      "pl": "W pościgu wielu towarzyszy się rozproszyło i straciło życie, toteż samo to, że choć w niewielkiej garstce możemy znów się spotkać i działać wspólnie, trzeba nazwać szczęściem.",
+      "kr_sha256": "bc533d0daff02697906edc2ae7c65e41fb958a0fb354916ac45b1edc40cc3bee",
+      "en_sha256": "85f280f6032182073a0f648eacb4aaa7cb7cf43bff6a2a654373c7f4bb734ed0"
+    },
+    "dataList[id=21].content": {
+      "pl": "…Chciałabym kiedyś znów pisać list w świetle księżyca.",
+      "kr_sha256": "c8737407c62311547bf68503d65df1d11ed2c8699f37a97eee5eb0ef0a679201",
+      "en_sha256": "ad5c709785d7c51b6a32269cd4f9cbd3259dc46e2b6e5728c982e4e083144785"
+    },
+    "dataList[id=22].content": {
+      "pl": "Hm. Dopiero w obliczu śmierci zaczynam przeżuwać dawne sprawy.",
+      "kr_sha256": "3dd7a594590fd7c18cc145b513c3168e2508c359b5990abaeea8818f93db2bee",
+      "en_sha256": "556cc18aacd2c4ca9cb878ca4d6faae6deef45f0beb50811869352c2ba41a038"
+    },
+    "dataList[id=23].content": {
+      "pl": "Dlatego dziś mój miecz tnie, by chronić druhów u mego boku i zbudować nam nowy dom.",
+      "kr_sha256": "d3204a4158a957b78863ea0bef610133c79a13b677bfc9013c375fae1dacb576",
+      "en_sha256": "088a9c839b665dcd9dba2b8893810929b313c4179e30fb7f71ade1a6030d9d1e"
+    },
+    "dataList[id=24].content": {
+      "pl": "Choćby czerwone kwiaty śliwy, które rozkwitają w powietrzu, miały wyczerpać swe piękno i opaść, będę wciąż na nowo przywoływać je do rozkwitu, by ocalić cenność tej ulotnej chwili.",
+      "kr_sha256": "cd591a39d734628fc3486e0995b73df97c909fe84563033d2cd13cc16f705bfb",
+      "en_sha256": "86bba9e3a2f430a734770c8988f1f5b052eee451b46a0a551faa130ab8f1ac49"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Ile czasu minęło, odkąd opuściliśmy Gniazdo?",
+      "kr_sha256": "ddc59a8ab3810f222c00fa51eb8794787deccfa5f0e946d60a50e512ee365c10",
+      "en_sha256": "7b574665b7f236143f037d2d79bc18ba40dda0ad861459e23b28484e47ad7da8"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie w świetle księżyca, ale nadarzyła mi się chwila, by znów ująć pędzel.",
+      "kr_sha256": "1081705863b404f0c2164967d42fd6ac981adeb65fe85baafc0a3793f68d51af",
+      "en_sha256": "f631dcc2baf33b210351f53752a4a3043fa4896e522cb70725956388a3779738"
+    },
+    "dataList[id=27].content": {
+      "pl": "Długo szukaliśmy nowego miejsca do osiedlenia, idąc za wieściami od zwiadowców spośród druhów, i najlepszą możliwością okazały się Zaułki T Corp…",
+      "kr_sha256": "cd6186f1b8155f3b4a25873f250817bd5daf865af23647f9f13d4d9fb2adb460",
+      "en_sha256": "041043daec38d2e826c9b23c063b8f75e26b5af27d162f0a979fa5c876bac791"
+    },
+    "dataList[id=28].content": {
+      "pl": "Tyle że rządził już tam inny Syndykat.",
+      "kr_sha256": "9fd049d09bd34650ac6723fd7917b4a7cdbd7a918d76cf96344cceba46896725",
+      "en_sha256": "d8202a49d7f41fbd7e6159d2023e541c3692481d28f12b79f6f3a7b3a06576aa"
+    },
+    "dataList[id=29].content": {
+      "pl": "Starcie było nieuniknione.",
+      "kr_sha256": "ff973682bf0a73140053be39e5c86ba034a3901622f175bb4ea1ebeaf0996529",
+      "en_sha256": "505374b61ccc6590193de7c02a76e40589091493eea90485cc8ef301ff9d21d1"
+    },
+    "dataList[id=2].content": {
+      "pl": "Spośród wszystkich pięknych rzeczy Faust te dwie uznałaby za najpiękniejsze.",
+      "kr_sha256": "b1ba65e302dcc65426d32f8ccb97cfd695707f79ac4946c76bda27522710b58d",
+      "en_sha256": "fd57289c003ce08fabab6cc2177e70e689df9bcd80e3cef742921637d9f748c2"
+    },
+    "dataList[id=30].content": {
+      "pl": "Hm.",
+      "kr_sha256": "b7f972781643cdb47b8a724b953dc255d428c8a3b5d9fed94eb8e28e2ec0f693",
+      "en_sha256": "f8de5235a137907cc0adb5acf022c750af46981e5b286f2a0116f59d6a810b95"
+    },
+    "dataList[id=31].content": {
+      "pl": "Zdaje się, że coś zasłoni księżyc.",
+      "kr_sha256": "4a2dd262e643804db849684a836494c866c49e0d8ba0535e9f58d6e93b1d27ca",
+      "en_sha256": "2e2c7bb56af24fdc51f9417061c5d3f627a2682688a4e1f626ce64850a0906e5"
+    },
+    "dataList[id=32].content": {
+      "pl": "Nazywają się Kurokumo… Czarna Chmura, o ile dobrze pamiętam.",
+      "kr_sha256": "0269f0734b7214ae7f533e0ec3e986778fdb381f5138620cbea5814b42e0fcbc",
+      "en_sha256": "12fb84cc65371c4a53fbb9665caba0e25783edb7e0457996ab8bb0ef72b99eaf"
+    },
+    "dataList[id=33].content": {
+      "pl": "Chmura istotnie może na chwilę zasłonić księżyc.",
+      "kr_sha256": "809845a8477ac80cbe7839c7e851e3de0d72f6726a4fbb88395b2bd455b7ac3d",
+      "en_sha256": "9cbe4bd5c33ff151216a5f41d96926eccf66ef875aec134d5fb7723e8196fa91"
+    },
+    "dataList[id=34].content": {
+      "pl": "Jednak…",
+      "kr_sha256": "9ce1e359485c43aa8c497e4c05e8b8961c314c040449910ba827b9fea1a515b5",
+      "en_sha256": "3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac"
+    },
+    "dataList[id=35].content": {
+      "pl": "Gdy zawieje wiatr i upłynie czas, chmura po prostu się rozwiewa.",
+      "kr_sha256": "637ae9560381623b92a851e0f1be660b59d876a074c8a58707011f1cee84954c",
+      "en_sha256": "d3870e7cfc50bb05762fa88477b751ff1af4821cab04f47253337acd77a42f8b"
+    },
+    "dataList[id=36].content": {
+      "pl": "W porównaniu z ogromem księżyca jest zresztą zaledwie drobiną pyłu.",
+      "kr_sha256": "c5e0e93cd01377dd90052f28e5bff4a6977889ec8b6e09bd19b86e1ed4b71520",
+      "en_sha256": "14e6ee85744c1680474ce63faa110cb150444990d6f97a5c1e1df8a28a471cdb"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ta chmura… rozproszy się jak płatki kwiatów śliwy, które tak pięknie wirują w powietrzu.",
+      "kr_sha256": "15ece497700c9391c9095dc1c2d4fde2c4f7a4dcc9cac4e05c7140170062e0e1",
+      "en_sha256": "c6e0176ad31c73142b2278ec0010c7dd833a11455e24f873688a6df2300e4131"
+    },
+    "dataList[id=38].content": {
+      "pl": "Może to się stać za sprawą mojej dłoni, dłoni Przywódcy… albo innego z zabójców.",
+      "kr_sha256": "4d9cf5263399ebf2fb91f3b539a998b3816f3c65e391a2cf028a79f394e5916b",
+      "en_sha256": "883a2dcc13d83f85168cbabd33633dd0a78592a48ed86a83b69f7d3aa8ea075f"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ktokolwiek to będzie, skutek będzie ten sam.",
+      "kr_sha256": "9d941a46f245fc3dda48d77c7b6c887d28621574e944f0fdb31849dc3dd67ec2",
+      "en_sha256": "4f6c06387d04d6dc592046bd73d76189951a7f080ad2d5fdf8f108a8949ac8a2"
+    },
+    "dataList[id=3].content": {
+      "pl": "…Śmiem twierdzić, że niewiele jest ksiąg, których Faust nie przeczytała, i nie ma wiedzy, która byłaby Faust obca.",
+      "kr_sha256": "d760319b5c7a88a3cc8aff41a40a7baffe6da9d86e05b7eaeecdf877363cb88a",
+      "en_sha256": "dd110fe58aff1de0e71de8d3690ce70f095a00366443cc851f827345d828ac85"
+    },
+    "dataList[id=40].content": {
+      "pl": "Chmura się rozwieje, a w objęciach wrogów zakwitną kwiaty śliwy.",
+      "kr_sha256": "1f43ebff43a28e4675cfcc1060a7c5751661edbeb1c00f984ac801664644b91d",
+      "en_sha256": "5cffce3af0acbc1afb3188ab9b6d144152bdefc36d93313d0e1ef6cf8f81c674"
+    },
+    "dataList[id=41].content": {
+      "pl": "Bo wszystko to jest jedynie naturalnym biegiem rzeczy.",
+      "kr_sha256": "e4bbddd3dbc967c775ce9d94cb8f6dbda043bb6c56bef71b2a99c2ad005690b6",
+      "en_sha256": "12cb45596fae1d8bda91f4fb5bd96e363f069fc01d6f3da1c5a260fe7aab3a59"
+    },
+    "dataList[id=4].content": {
+      "pl": "A mimo to nie znam niczego piękniejszego od tych dwóch.",
+      "kr_sha256": "b59f9fc627127c19cbc8d9a5ed937785060632dcfa37dea9c4ace8517a35c46c",
+      "en_sha256": "460a8db03efba9473a7c45943ac4adcb783bbd5bfac247d4d3ef84ca828a5f2c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Mniejsza z tym.",
+      "kr_sha256": "5bde9bcb49aa76876d980f38e683b378ae12800b2bf68cc757a2c44180d1a7d1",
+      "en_sha256": "bb850fc8a0c7cb6462971e30e5770c5fc154ff8f57851ca3b227c3fc4c7bb260"
+    },
+    "dataList[id=6].content": {
+      "pl": "Mogę zapisywać pędzlem to, co myślę, i tworzyć w ten sposób coś nowego… Na razie to mi wystarcza.",
+      "kr_sha256": "dac1f6857a1cd1ef08cd4fc3b91aafa561b631906620f5b161a486f70b14a4ac",
+      "en_sha256": "e5605f499a12ad72c1c044a3038457be7f772e5b0831830c08811a3a4b42c299"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Wkrótce będziemy musieli opuścić to miejsce.",
+      "kr_sha256": "bf755549e65e2e59bad546f8e9c2fe08e55eab877b358f76b20747da2caab773",
+      "en_sha256": "75d5ac6f11b58c68e4a2288132f99154582f1fa26d75ff9996237214ff4d5a74"
+    },
+    "dataList[id=8].content": {
+      "pl": "S Corp. upadło już tak nisko, że nie ma dla niego ratunku.",
+      "kr_sha256": "a69e95b496f262b15ab4093fc9f69a2c90a6dc05c602e86d0db6eb7370f61b9d",
+      "en_sha256": "9b21a262961f1fede8c2f78df800dbc78710e4739a57bb05fdf10cc33ac32062"
+    },
+    "dataList[id=9].content": {
+      "pl": "Fala zepsucia spływa z góry jak trucizna w nurcie rzeki i nie sposób jej powstrzymać.",
+      "kr_sha256": "fabe8566364b01ad02ceef6a2667a73c687a143b80060a50165a85bee5f2f043",
+      "en_sha256": "398cf664776f64d8923eefa4ca6e51bac9dc33737b60aa8dda30d74d9c0633da"
+    }
+  }
+}

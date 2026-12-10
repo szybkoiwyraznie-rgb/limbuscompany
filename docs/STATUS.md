@@ -1,28 +1,28 @@
 # Status
 
-Stan na **2026-12-05** (E-117).
+Stan na **2026-12-10** (E-118).
 
 ## Gdzie jesteśmy
 
-- **Paczka do gry — patch v49:** `LCB_PL_Polski_27030324.zip` (na Dysku
-  `…_v49.zip`; `7 651 769` B, SHA-256 `31832a6e…fb90`, build Steam
-  **`27030324`**): `2 423` pliki JSON, **`131 360 / 193 512` = `67,88%`**
-  liści po polsku (z tego przekład Tłumacza `47 683` = `24,64%`), fallback EN
+- **Paczka do gry — patch v50:** `LCB_PL_Polski_27030324.zip` (na Dysku
+  `…_v50.zip`; `7 610 840` B, SHA-256 `a54e369d…2587`, build Steam
+  **`27030324`**): `2 423` pliki JSON, **`151 832 / 193 512` = `78,46%`**
+  liści po polsku (z tego przekład Tłumacza `74 198` = `38,34%`), fallback EN
   dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
-- **Czytanki PL v43:** `LCB_Czytanki_PL_2026-12-05_v43.zip` — 112 plików MD w
+- **Czytanki PL v44:** `LCB_Czytanki_PL_2026-12-10_v44.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
-- **Magazyn przekładów (`tlumaczenie/`):** `1 653` pliki, **`38 221` wpisów
-  Tłumacza** (zwrotki `LC_PL1`–`LC_PL8`: Prolog, Canto I–IV, Intervallo I,
-  opowiadanie Notatek Dantego, 50 historii Tożsamości Sezonu 1, akta
+- **Magazyn przekładów (`tlumaczenie/`):** `1 962` pliki, **`56 814` wpisów
+  Tłumacza** (zwrotki `LC_PL1`–`LC_PL9`: fabuła od Prologu do Canto VII a
+  — w tym Intervalla I–IV i opowiadania, 140 ze 186 historii Tożsamości, akta
   Grzeszników, widoki rozdziałów/interfejsu, kwestie i karty Tożsamości,
   umiejętności i pasywki Tożsamości, E.G.O, wrogów i Anomalii, przewodnik
   Anomalii, mówcy, wydarzenia interaktywne i wydarzenia Anomalii,
-  komentatorzy bitwy, dymki wrogów) i **`73 991` wpisów AI**
-  (`"origin": "ai"`), `275` mówców/tytułów/miejsc.
-  Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`7`, `LC_PL7.1`, `LC_PL8`,
-  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K21`) — CI sprawdza zgodność bajt w bajt (D-13).
+  komentatorzy bitwy, dymki wrogów) i **`72 854` wpisów AI**
+  (`"origin": "ai"`), `808` mówców/tytułów/miejsc Tłumacza (+ `226` AI).
+  Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`7`, `LC_PL7.1`, `LC_PL8`, `LC_PL9`,
+  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K22`) — CI sprawdza zgodność bajt w bajt (D-13).
 - **Nomenklatura Tłumacza (E-090):** wpisy AI ujednolicone z jego archiwum
   roboczym `stan_pracy.zip` — `K03` nazwy R1 (882 adresy), `K04` przecieki
   etykiet (1 587), `K05` terminy (3 549: Przełamanie, Przygnębienie,
@@ -160,6 +160,12 @@ Stan na **2026-12-05** (E-117).
   Trzonowiec, Rodion Dieci, Outis Trzonowiec, Gregor Zwei — 545 kwestii) i
   kwestie tych 14 Tożsamości (336 tekstów AI zastąpionych). Wpisy Tłumacza
   `36 736` → `37 617`, AI `74 392` → `74 056`.
+- **LC_PL9 (E-118):** fabuła od Intervallo II „S.E.A.” do Canto VII „The
+  Dream-Ending” a (19 nowych plików scen, Canto VII a w ok. 75%), historie
+  wszystkich 12 Grzeszników (47 nowych historii Tożsamości), karty kwestii,
+  mówcy i miejsca, Notatki Dantego, rozdziały i etapy — 18 593 wpisy (17 456
+  nowych, 1 137 zastąpionych tekstów AI), 7 poprawek. K22: Ahab i Queequeg
+  nieodmienne także w tekstach AI.
 - **Tagi Tożsamości (E-117):** pliki ID (Czytanki) podają w profilu i w
   katalogu tagi Tożsamości jak w grze (np. Meursault, Młodszy Brat Środkowego
   Palca: Palce, Środkowy Palec). K21: nazwy tagów i odwołania do nich w
@@ -186,7 +192,7 @@ Stan na **2026-12-05** (E-117).
   piosenki, dymki, dzienniki obserwacji, zdarzenia Anomalii, kwestie E.G.O,
   lore Notatek Dantego, RPGSystem 6 742/6 742, kwestie 76 Tożsamości do
   Canto V) — zakończone. Fabuła (`StoryData/`) ma 0 wpisów AI; fabuła
-  Canto V+ jest wyłącznie dla Tłumacza.
+  jest wyłącznie dla Tłumacza (od LC_PL9 przełożona do Canto VII a).
 - **Dane gry (`index/`):** Localize `kr`/`en` z paczki zbieracza (build
   `27030324`, `2 465`/`2 422` plików, E-111); StaticData z OpenLethe
   `281f0bf9` (2026-11-27, build `26917622` — nowszego commitu lustra nie ma;
@@ -202,13 +208,13 @@ Stan na **2026-12-05** (E-117).
 ## Następny krok
 
 1. **Właściciel:**
-   - zainstalować i przetestować w grze patch v49 (wobec v48: nazwy tagów Tożsamości w formach Tłumacza — K21, E-117; wobec v47: zwrotka Tłumacza LC_PL8 — 8 historii i kart Tożsamości — E-116; wobec v46: imiona mówców i tytuły w historiach Tożsamości po polsku — E-114; wobec v45: korekty Tłumacza LC_PL7.1 w historiach Tożsamości i teksty AI z jego tytułami Tożsamości i terminami — E-113; wobec v44: zwrotka Tłumacza LC_PL7 — 14 historii Tożsamości i ich kwestie — E-112; v44 dla buildu `27030324`, wobec v43: nowe teksty aktualizacji — Konstrukcja Schematów, walka z Dyrektorką Marki Le Rouge, skórka UI — E-111; wobec v42: teksty AI z kanonem Tłumacza z LC_PL6 — Sea Terror, Różowe Trzewiki, Sojusz Wyzwolenia Techniki, „Poświęcić ciało”, Ampułka rozpadu — E-109; wobec v41: zwrotka Tłumacza LC_PL6 — fabuła Canto IV, komentatorzy, dymki wrogów, wydarzenia interaktywne i Anomalii, kwestie E.G.O — E-108; wobec v40: teksty AI zgodne z Tłumaczem — jego nazwy jednostek i Umiejętności z odmianą, Oparzenie / Drżenie / Rozerwanie / Przebicie / Uderzenie, E.G.O Gift, X Corp., Ojciec / Uczeń Kciuka — E-107; wobec v39: zwrotka Tłumacza LC_PL5 — 12 770 tekstów AI zastąpionych jego przekładem: umiejętności, pasywki, nazwy wrogów, karty Tożsamości i E.G.O, mówcy — E-106; wobec v38: polskie nazwy jednostek i Umiejętności zamiast angielskich w pasywkach, umiejętnościach i przewodnikach — E-104; wobec v37: Lalka z Gliny Zagłady i Kalendarz Zagłady zamiast Clay Doll / Doomsday Calendar w pasywkach i umiejętnościach — E-103; wobec v36: Jurodiwi/Jurodiwy zamiast Yurodiviye/Yurodivy, opisy bossów Canto X po polsku — E-101; wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
+   - zainstalować i przetestować w grze patch v50 (wobec v49: zwrotka Tłumacza LC_PL9 — fabuła Intervallo II–Canto VII a, 47 historii Tożsamości — E-118; wobec v48: nazwy tagów Tożsamości w formach Tłumacza — K21, E-117; wobec v47: zwrotka Tłumacza LC_PL8 — 8 historii i kart Tożsamości — E-116; wobec v46: imiona mówców i tytuły w historiach Tożsamości po polsku — E-114; wobec v45: korekty Tłumacza LC_PL7.1 w historiach Tożsamości i teksty AI z jego tytułami Tożsamości i terminami — E-113; wobec v44: zwrotka Tłumacza LC_PL7 — 14 historii Tożsamości i ich kwestie — E-112; v44 dla buildu `27030324`, wobec v43: nowe teksty aktualizacji — Konstrukcja Schematów, walka z Dyrektorką Marki Le Rouge, skórka UI — E-111; wobec v42: teksty AI z kanonem Tłumacza z LC_PL6 — Sea Terror, Różowe Trzewiki, Sojusz Wyzwolenia Techniki, „Poświęcić ciało”, Ampułka rozpadu — E-109; wobec v41: zwrotka Tłumacza LC_PL6 — fabuła Canto IV, komentatorzy, dymki wrogów, wydarzenia interaktywne i Anomalii, kwestie E.G.O — E-108; wobec v40: teksty AI zgodne z Tłumaczem — jego nazwy jednostek i Umiejętności z odmianą, Oparzenie / Drżenie / Rozerwanie / Przebicie / Uderzenie, E.G.O Gift, X Corp., Ojciec / Uczeń Kciuka — E-107; wobec v39: zwrotka Tłumacza LC_PL5 — 12 770 tekstów AI zastąpionych jego przekładem: umiejętności, pasywki, nazwy wrogów, karty Tożsamości i E.G.O, mówcy — E-106; wobec v38: polskie nazwy jednostek i Umiejętności zamiast angielskich w pasywkach, umiejętnościach i przewodnikach — E-104; wobec v37: Lalka z Gliny Zagłady i Kalendarz Zagłady zamiast Clay Doll / Doomsday Calendar w pasywkach i umiejętnościach — E-103; wobec v36: Jurodiwi/Jurodiwy zamiast Yurodiviye/Yurodivy, opisy bossów Canto X po polsku — E-101; wobec v35: nazwy ustalone z koreańskiego według zasad a/b/c — Sea Terror, Atrybut, Pomocnik, Postawa Dobycia… — E-098;
      wobec v34: polskie nazwy własne w tekstach wydarzeń i pasywek — E-097;
      wobec v33: polskie nazwy Anomalii w Kompendium — E-096;
      wobec v32 kwestie komentatorów bez nadmiarowego „ — E-094; wobec v31 także 1 199
      nazw i opisów przeciwników i umiejętności po polsku — E-092, 1 937
      tekstów AI z formami Tłumacza i bez przecieków etykiet — E-093) i
-     przeczytać Czytanki v43 (nowości: tagi Tożsamości w plikach ID — E-117; 8 historii Tożsamości i karty z LC_PL8 — E-116; pliki ID bez licznika „N-ta Tożsamość X” — E-115; imiona mówców i tytuły w historiach Tożsamości po polsku — E-114; historie Tożsamości z korektą LC_PL7.1 i tytuły Tożsamości Tłumacza w tekstach AI — E-113; 14 historii Tożsamości i karty kwestii w przekładzie Tłumacza — E-112; poprawki EN aktualizacji `27030324` w historiach Tożsamości i pasywki Konstrukcji Schematów — E-111; Sea Terror i Różowe Trzewiki także w tekstach AI — E-109; Canto IV w przekładzie Tłumacza, wydarzenia i dymki w deploymentach — E-108; nazwy i terminy Tłumacza także w tekstach AI — E-107; przekład Tłumacza z LC_PL5 w kartach Tożsamości, E.G.O i przeciwników — E-106; deploymenty chronologicznie — pod każdym spotkaniem karty przeciwników przy ich pierwszym wystąpieniu w Canto — E-105; polskie nazwy jednostek w opisach walk — E-104; Lalka z Gliny Zagłady w pasywce Kalendarza — E-103; wszystkie wydarzenia Anomalii w walkach, także zwykłe wybory z `ActionEvents` z ciągami dalszymi, np. Kalendarz Zagłady — E-102; Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
+     przeczytać Czytanki v44 (nowości: fabuła Intervallo II–Canto VII a i 47 historii Tożsamości w przekładzie Tłumacza — E-118; tagi Tożsamości w plikach ID — E-117; 8 historii Tożsamości i karty z LC_PL8 — E-116; pliki ID bez licznika „N-ta Tożsamość X” — E-115; imiona mówców i tytuły w historiach Tożsamości po polsku — E-114; historie Tożsamości z korektą LC_PL7.1 i tytuły Tożsamości Tłumacza w tekstach AI — E-113; 14 historii Tożsamości i karty kwestii w przekładzie Tłumacza — E-112; poprawki EN aktualizacji `27030324` w historiach Tożsamości i pasywki Konstrukcji Schematów — E-111; Sea Terror i Różowe Trzewiki także w tekstach AI — E-109; Canto IV w przekładzie Tłumacza, wydarzenia i dymki w deploymentach — E-108; nazwy i terminy Tłumacza także w tekstach AI — E-107; przekład Tłumacza z LC_PL5 w kartach Tożsamości, E.G.O i przeciwników — E-106; deploymenty chronologicznie — pod każdym spotkaniem karty przeciwników przy ich pierwszym wystąpieniu w Canto — E-105; polskie nazwy jednostek w opisach walk — E-104; Lalka z Gliny Zagłady w pasywce Kalendarza — E-103; wszystkie wydarzenia Anomalii w walkach, także zwykłe wybory z `ActionEvents` z ciągami dalszymi, np. Kalendarz Zagłady — E-102; Jurodiwi, bez koreańskich notatek z danych gry, przynależność Tożsamości po polsku — E-101; wydarzenia fabularne lochów w miejscu
      na mapie — E-100; wszystkie walki lochów ze zwykłymi
      przeciwnikami i ich karty, wydarzenia Anomalii jako sama narracja — E-099;
      tutoriale lochu 1-11 w „Tekstach z misji” — E-095);

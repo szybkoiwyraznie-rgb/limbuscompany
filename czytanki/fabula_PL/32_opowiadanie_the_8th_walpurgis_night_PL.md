@@ -150,7 +150,7 @@ While I was still mulling over what Faust had just said, Rodya—who seemed to h
 **Dante:** ... Right. There's no need to rush.
 If we can just make sure to move faster than those things do... We should be fine.
 
-### Etap 2 · Sposób Produkcji Pewnego Napoju
+### Etap 2 · Jak powstaje pewien napój
 
 *— Po walce —*
 

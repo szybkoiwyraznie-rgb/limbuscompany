@@ -1,0 +1,134 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=10].content": {
+      "pl": "Przynajmniej… zwykle…",
+      "kr_sha256": "fa2cb046b324f6378da2ef9eb2f1f3f65a787f995a30d320808d9a49b0cc5fe9",
+      "en_sha256": "f3ca4339cc6c4bb3a0135acee5c0c622d074f05bb7d54469187d89327a4ff2e2"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ci, którzy zwykle odchodzą bez słowa, dziś wyjątkowo długo się żegnają.",
+      "kr_sha256": "2c4aebaf2ec6a4e60d311bb3d04a341593619aae5eb9fd1d3e0f56b229ef537e",
+      "en_sha256": "e7936b14d17d80577654c5d1117435e237aa5ec1bbc57f58ee828a4512dd918e"
+    },
+    "dataList[id=12].content": {
+      "pl": "Jak widzisz, nie jestem taki słaby, żebyś musiał się wahać. Poza tym wiem, jak skuteczniej się ich pozbyć.",
+      "kr_sha256": "2ca29597d2e84be69f33d6a2ea860c84901631bd6e034f292a98dbb07e3c4ebb",
+      "en_sha256": "a502ae98f4ffa4e30ecd3371f613c19610796f3b9a33434cd68386de7147b62b"
+    },
+    "dataList[id=13].content": {
+      "pl": "I…",
+      "kr_sha256": "f098bf054ea052b125b48dab1684066445a5e2dec3bfde57bf2f29f9ea6aca09",
+      "en_sha256": "b7f232d0fcf86ab4b7710e46e254049b3c5a0788ea55f9fdc8aca40b1bc5bd48"
+    },
+    "dataList[id=14].content": {
+      "pl": "Vergilius w milczeniu popatrzył na miecz, który trzymał w ręku.",
+      "kr_sha256": "cb9ecc60d05bbdc81d0f62b8142dd5cf85c7bd12b4433994d120c5992ac0ef80",
+      "en_sha256": "01bb71b0db687d34a6ec882228b014f3b679e3693af75ebcb75f9b68aa46246e"
+    },
+    "dataList[id=15].content": {
+      "pl": "Był kiedyś taki dzień, kiedy nie zobaczyłem dzieciaka, który miał mi oddać pożyczoną broń… tylko ta pożyczona broń poniewierała się po ziemi…",
+      "kr_sha256": "cac23901c83e0dfb0587188a0ff4023a25e1a1877e19ded9eeb8ca32027afe3a",
+      "en_sha256": "8089dfa5d47eb51f2ee69ca2d6debbccd30dc912740f5eb27bd38b54c4f6ba4e"
+    },
+    "dataList[id=16].content": {
+      "pl": "Gladius.",
+      "kr_sha256": "cfc92ce9bfac24e9e2e325ab89137835acd9a1e17635cff96cdb0618fa495eef",
+      "en_sha256": "e4121d1ce8650387ba2ed9e641bdef0926e0e8cd29c97fd7a77206d8c49b224d"
+    },
+    "dataList[id=17].content": {
+      "pl": "Co to znaczy…",
+      "kr_sha256": "b4aed456ded312dcedb055152478dc8c288eef4af150e1069c7677e60ad7aa31",
+      "en_sha256": "8893edf5407e6c2d4b9b61c9afb2a27504db1c3334d420a47c2775432537222a"
+    },
+    "dataList[id=18].content": {
+      "pl": "…oby nikt więcej nie musiał tego poczuć.",
+      "kr_sha256": "79b5182d417875a34715f5b83549403dfcd0bb0436f5e01c28cdc79fba8aa10a",
+      "en_sha256": "07bb1e99eb31fdcf6e9f4ca1af8bc83dd42c1f1e128a3e65543b72775d992f89"
+    },
+    "dataList[id=19].content": {
+      "pl": "Niezliczone Peccatula i Wild Hunt, które rodziły się w piwnicy, nadciągały w stronę Vergiliusa…",
+      "kr_sha256": "995bc696a1633076f7874dc6675c145f9b56d720a2f3d056ff9ad4f69364776e",
+      "en_sha256": "a0cd56d368e56589e3bde3edf1969e54e4ed23738a68b4dcd4cf2b2d3748405b"
+    },
+    "dataList[id=1].content": {
+      "pl": "Faust wciąż patrzyła na Vergiliusa wzrokiem, z którego nie dało się nic wyczytać.",
+      "kr_sha256": "3be354b7a240f1f9f46a5e3d91deb4de87c438e0a4204b7d03160f82a765a6ab",
+      "en_sha256": "fceff952781b2882b37bb325fd74dc4a73091c649088ed9ca8b5136b99b21810"
+    },
+    "dataList[id=20].content": {
+      "pl": "Rodzina…",
+      "kr_sha256": "3ce91fa2bc3426d51a7a4b60d9c0f4608cbcc4aa240a5c9c054f46a3f8a9704c",
+      "en_sha256": "9bb63240dc7a06d28914803979af612f977a65eab318e539f1efeef3737b6da1"
+    },
+    "dataList[id=21].content": {
+      "pl": "Naprawdę… dawno nie słyszałem tego słowa. Trąci krwią.",
+      "kr_sha256": "42e72d3183d1d8d49129a83f075e1343fa0d300d8812bc14fcc9be2d8f6f6fed",
+      "en_sha256": "ec95f74a568283df8d365eb40eb9ad31781468fd3408773bf236fd42e0e97c38"
+    },
+    "dataList[id=22].content": {
+      "pl": "Korona na głowie Vergiliusa wpijała się w nią, a krew spływała po nim jak pot i łzy.",
+      "kr_sha256": "abfaf1871b540e5154eb041362f019964585fbf55109a47fb8cee9b5a60c2df7",
+      "en_sha256": "271b86c5923e5ca8bc797427feefd83af806a836c6c9b3b25dfa58b89e569f6a"
+    },
+    "dataList[id=23].content": {
+      "pl": "Zarazem jakby załopotał płaszcz.",
+      "kr_sha256": "816e8e67f11584a238f9095622bb58b11149f6091ea6f043486e37776903a564",
+      "en_sha256": "5559e892df7c9f8ec2ae61a6a7a15428cc21372d651bcf36789f5d277d77ec88"
+    },
+    "dataList[id=24].content": {
+      "pl": "Płaszcz z krwi.",
+      "kr_sha256": "498c71d7eff38ebf2dfa871c72458f10220a60b5dbb62fb0a70bc519a9f3cfdc",
+      "en_sha256": "607f1fe1430615e2004a8bcc8a2eebd9053f8a188c773375d39e7dc09b171501"
+    },
+    "dataList[id=25].content": {
+      "pl": "<…Zostawmy to Vergiliusowi i chodźmy dalej.>",
+      "kr_sha256": "049b04f056a003e382f3cfff074fe8d04aa045d0803fb44d43e658a55e60dafb",
+      "en_sha256": "26691c4d3c806766c30f127e32954b7f35bf90060d5a3fd2d91a692434d469ca"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Vergiliusie.",
+      "kr_sha256": "6394bae082d14d07532672c604719975ee5d2ce2d7ef0dde8c716eaaab6816e7",
+      "en_sha256": "95126ec8b5fd7cfc7d1e76ca9b9dc83c7d533e4ef7db46505d5425c6e123c41a"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wiem. Pewnie będę musiał zrezygnować z części warunków umowy. Odłożyć własne ambicje, iść na kompromis albo z czegoś zrezygnować. I pewnie kilka razy wezwą mnie na jakieś uciążliwe zebranie.",
+      "kr_sha256": "26e8cab196ffee25a48cdd0822f33992a186c66e8c350a305bbd95e2ee0174ba",
+      "en_sha256": "93ad3009a5c31d1b17a2c01ae5781ea7ed340c126f5eabad07933c85bc505891"
+    },
+    "dataList[id=4].content": {
+      "pl": "A jednak. Musiałem tu przyjść.",
+      "kr_sha256": "a06affb8d41bea0619343897eb9c67b3ea7cd8374698998192c6499b4d60c81f",
+      "en_sha256": "ab35ad809de70696aa15c1965a26bba3a852dd13075bde2d0e0b6d76934b1953"
+    },
+    "dataList[id=5].content": {
+      "pl": "Pierwszy raz od bardzo dawna postanowiłem popłynąć z wielkim nurtem… ale nawet jeśli przyjdzie mi płynąć pod prąd, tego smrodu i tego widoku nie mogę ścierpieć.",
+      "kr_sha256": "790cf99e00a3085f59ddc144cedbf5a3e499029edd9163150ad3359e238ff97e",
+      "en_sha256": "105bc244aef9b9d12482dec28dcd12d91c9ba7e4643c0a01211ddd46a346573a"
+    },
+    "dataList[id=6].content": {
+      "pl": "Rozumiem.",
+      "kr_sha256": "31ed163142377e5da9a129edb7c078710db5f96062f71485607a1f8aa0b9d91b",
+      "en_sha256": "eeb30bc5aecdf0ad89ca3621aad2cf20ad8d582d2043be9fb405330d99952ca3"
+    },
+    "dataList[id=7].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=8].content": {
+      "pl": "Słuchaj, ja…",
+      "kr_sha256": "fcfc9d8be2aa6288ee505a9ef44943db781a4593732a86319780ca19a741b191",
+      "en_sha256": "e4d2642d417cf09ef19956c56edb59f659ac8d04fd50f5760dfaab58bbd94d65"
+    },
+    "dataList[id=9].content": {
+      "pl": "…nie zostawiam rodziny za plecami, żeby samemu iść dalej.",
+      "kr_sha256": "e3f06b6b38610d01f9d6f691314e85aecac5160b16593bb76238c25a1b10e58c",
+      "en_sha256": "150f350a1acfed507fd7ec45d7f27be13143644e7dbc94a2858ff2fd707b3121"
+    }
+  }
+}

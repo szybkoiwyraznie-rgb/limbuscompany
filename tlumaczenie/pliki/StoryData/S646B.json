@@ -1,0 +1,474 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Tak jak mówiła Nelly, Król Olch Heathcliff zniknął na dachu.",
+      "kr_sha256": "f3e47535c9411d6804244f0f7c57b695fcab8c2a4a1598a3ec328efd7cea773f",
+      "en_sha256": "409bb5ff80449331e52a9f19fed4e07a2806426ae0b681fe80886e65ca45e49c"
+    },
+    "dataList[id=10].content": {
+      "pl": "Kolor Zaułków.",
+      "kr_sha256": "cd08826cca2883d39d9826128f4e103fc5b5085caab30ab9b1738fabd7b5813c",
+      "en_sha256": "b1f6b637feae02d71107b0d9ecaa2d21df1ed2feb00562bf6e148e59af8e2c74"
+    },
+    "dataList[id=11].content": {
+      "pl": "Znowu zgasło światło…",
+      "kr_sha256": "9c54e17fbfefbfac3c25055522672721597b92f864524a68184ee0c2809a5f6e",
+      "en_sha256": "b7d93c77c8ea58b852e698f53a2c018de2efc9c4485228742b8cddbbd460f609"
+    },
+    "dataList[id=12].content": {
+      "pl": "<…Hę? Nie widzę Heathcliffa.>",
+      "kr_sha256": "528c405989e476dc53b2152a36122bdf9ff0da2ba22b41974bf66ce9b17544b9",
+      "en_sha256": "ef8857af78d468bf9608ea79560c88a5acddfe089b86d1122a6c342861e63e62"
+    },
+    "dataList[id=13].content": {
+      "pl": "Właśnie, gdzie się nagle podział Heathcliff…",
+      "kr_sha256": "b4ef59777b8fff02793161b251f64560a2ee1f5a9f1bd62e4f5e95d6f5a438a6",
+      "en_sha256": "27bf6a04b540300a517fb4d44ae5858d6238ea76f1b84ae1a097962e6af9da01"
+    },
+    "dataList[id=14].content": {
+      "pl": "O czym ty mówisz? Przecież tu jestem.",
+      "kr_sha256": "d8d8d81ac394d8c3f8d5db3b45a0888ceedf22c13f5240ec27ef760b80a486b2",
+      "en_sha256": "575f1cdd34ca3de89a8c974216bc52da1c703fe40abcba95fffdc262f6e7aed1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Przewidywalny koniec. Pewnie znowu wrócił do Zaułków. Nie ma miejsca, które pasowałoby do naszego Heathcliffa lepiej.",
+      "kr_sha256": "3a84d62d8fb88c18159da6d47a5709e48238947ec3a031fbd7eb0701393dae70",
+      "en_sha256": "0007aee5f268fbbdef2ab2e5b65be5ca73c761142b039efc28dc0b82f585edd5"
+    },
+    "dataList[id=16].content": {
+      "pl": "Biedny Heathcliff. I tym razem wraca tylko z goryczą porażki i zawodu.",
+      "kr_sha256": "d2ea059bfd02f68238ff66f181e34002da17fa1ea6fc74df533eb066d400d6e3",
+      "en_sha256": "656f1d9ba4ab965df858c08ea310385bcd50d694f499519bcc26732386ff10d9"
+    },
+    "dataList[id=17].content": {
+      "pl": "Przestań… przestań. Nie chcę tego słuchać!",
+      "kr_sha256": "0b84a0de362254c2e2f4b21f867c0ee864e4ef976522d8e3e323184e03f08281",
+      "en_sha256": "32da686cfa8572c076adeec8f4d5a9d584cb54140aa71dc7f00f4f03f3e56e99"
+    },
+    "dataList[id=18].content": {
+      "pl": "Żal go… nawet z wami nic by się w nim nie zmieniło.",
+      "kr_sha256": "c8845fb118a59c577975bc6d1dee844b5c56fc2ff590d1d02d2d573cb6409100",
+      "en_sha256": "75fd950df0d066a2918d2f597064427bb1011ff7599e316fd25a02ed2430bdd0"
+    },
+    "dataList[id=19].content": {
+      "pl": "Spójrzcie na Heathcliffa, który wrócił jako Król Olch, jako diabeł.",
+      "kr_sha256": "ce8b0a0cbbdb099e2c001cb415942a05d86df27efba8df0a03c7ec846575a89b",
+      "en_sha256": "1480ddee32a0fa0b31fd8883f958a7b9be7c6fdef5ace3cd689fd4cf1f07f5cf"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jedyna szansa, którą dał nam Vergilius, to, czego dokonał mój zegar…",
+      "kr_sha256": "abb125703ae6e36709c582e4cd6e87d95fcc3866753909989cc3e7d4bc020322",
+      "en_sha256": "4dce1c20665a9c9226c750edd35ff7e535b3587d5eeb7ab66e80e87df693a5c8"
+    },
+    "dataList[id=20].content": {
+      "pl": "Oto koniec Heathcliffa.",
+      "kr_sha256": "e282fef3a52ff534a8a688a2665a8df3bef449fce8fb968a535e922128ce993f",
+      "en_sha256": "b10086a85a732b36c4d4c572321cff09c075f81208b24b25aba13dc78a737d57"
+    },
+    "dataList[id=21].content": {
+      "pl": "<Chyba nie. Zresztą ty i tak słyszysz tylko tykanie.>",
+      "kr_sha256": "c880e43b80024ec92b957e1f0f7c6d078dd978006de9561f5447b455fb695aa8",
+      "en_sha256": "feffb568222d5c81a42442e684162752f616bb04a622d67776c7998c250475b7"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Bo…>",
+      "kr_sha256": "6f3eccd489bf915d0524fc68a1210acb65b9aea22864df9ac3b322c6127824bc",
+      "en_sha256": "b69299b269e9983002de34adfd4d76d249ece56891ff93a1c6134660a7b8f0c8"
+    },
+    "dataList[id=23].content": {
+      "pl": "Boli. Nie chcę tu dłużej być.",
+      "kr_sha256": "23915a3a126f27943ba1b7092ce0766c3fbdd541fc19600dbc7c3242c73af432",
+      "en_sha256": "9f9aae2297c3488cfedaa9e2be4bf89baae2e7ac2a116530319bcda43308b050"
+    },
+    "dataList[id=24].content": {
+      "pl": "…W końcu chyba będę musiała wyjść za Lintona.",
+      "kr_sha256": "0acd628a1e03c291c887ec823ea36a249c9c5c1cf9745f57f4aec1ac3b3f77ad",
+      "en_sha256": "d75faaf573b807a6d49cc131002d9c705eb2799aaf34351c89568567a55bd4f6"
+    },
+    "dataList[id=25].content": {
+      "pl": "Bo gdybym teraz wyszła za Heathcliffa, poniżyłabym się.",
+      "kr_sha256": "2cdd3fce06121a62ed73b195fda4f15b8c3e5ca4b4993b58b83b40b489101514",
+      "en_sha256": "7429a3cb6f40829e31178d69f5a26d9b157136c1afa8498919db09359bbfe51c"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ach… do cholery jasnej. Znowu to wspomnienie.",
+      "kr_sha256": "d346e45c0be5495da8546b39b62155ee447197fad7020d8cf24baead453d1446",
+      "en_sha256": "f2f28b2b28af0e910c0d806999a1cfcca77a13c5ea2acc3f69d9b62682538e48"
+    },
+    "dataList[id=27].content": {
+      "pl": "Pewnie Cathy i Nelly właśnie gadają tam w pokoju o mnie.",
+      "kr_sha256": "2c1962f21d67b3f2b9a163400341dc928afbdc781ef4bb4844e091cb975b93aa",
+      "en_sha256": "55c307cce0dadb90e197c3992375bce5eefe9af1acd2d7b890ecc7f3ecd4f187"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ha… muszę szybko stąd iść. Jeśli posłucham dłużej, serce na pewno pęknie mi na kawałki, a potem w ogóle rozleci się w drzazgi.",
+      "kr_sha256": "4891f8c590fb2bbf733019bc69c0684d93401eb35b5910216ad94603345e4b46",
+      "en_sha256": "fb3a3961720ae5958eefef97bf9785744a21f961c01385c1783c5e0a1c2e36c8"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ale… to cholerne tykanie zegara wciąż słychać.",
+      "kr_sha256": "572346c97b112dda74987ad3695a3cc8218d832468c77ce4918f6d4b92e2eaf2",
+      "en_sha256": "aeb90f585d25660f9fe00f1f90e424735ea3a4c4fdd3afded3c18be221b2c375"
+    },
+    "dataList[id=2].content": {
+      "pl": "…nawet jedyna nadzieja Heathcliffa…",
+      "kr_sha256": "8bfef4013e7f9a6fa43c04cc8d311a0992e8b1278b7c5dd5d228ae9879fcd069",
+      "en_sha256": "2beb161e6eece3c1c49b88aa38c1aa976723264989e1f9754b171c3a544d9387"
+    },
+    "dataList[id=30].content": {
+      "pl": "Czyli choćbym nie wiem jak cierpiał… czas płynie dalej…",
+      "kr_sha256": "7046cc10f389b50a49ffd1c5e321619e35ac2bc4284004b4cbb93f00be5428c5",
+      "en_sha256": "aacda69c234404f10de762087620ee511ba3ed7d7d1319360c2a5931ed14e115"
+    },
+    "dataList[id=31].content": {
+      "pl": "Tylko… co zmieni, jak poczekam dłużej?",
+      "kr_sha256": "03dc6dbc2fe8dc4261a7820c5772ff9967310eba92bbaa9d08ee44096296909c",
+      "en_sha256": "85783b92c3584ed11e91eb95bb2ddfa243f35f34fc6d23d5a841105aba97becd"
+    },
+    "dataList[id=32].content": {
+      "pl": "Co zmieni, jak poczekam…",
+      "kr_sha256": "d8365fa05447126a3676e21e0fc13fb4dd018b7157da423589dacc1f37488f5a",
+      "en_sha256": "d4037c5374e989746873e9504e67f0e13e5563dcf22a6780c654edb95c08b59e"
+    },
+    "dataList[id=33].content": {
+      "pl": "Dobra. Poczekam. Więc przestań już…",
+      "kr_sha256": "edfc4ade12f188291b3e15631576c7dcf90eafe9aecb7c3c5d98eb451fd3133c",
+      "en_sha256": "817cbfad41402980d204903f2f16959e99313f1a8ca5cf62544390fba13676be"
+    },
+    "dataList[id=34].content": {
+      "pl": "Jeśli wyjdę za Lintona, będę mogła zrobić z Heathcliffa lepszego człowieka.",
+      "kr_sha256": "864a029149258b4ead3744baef36771a1a7722686544801ddb20fa65a1db489b",
+      "en_sha256": "193f5c4870bf1c094e489f3be617ac42f31673745a98705983c6a8eb24f38959"
+    },
+    "dataList[id=35].content": {
+      "pl": "Dlatego on nie może się dowiedzieć, jak bardzo go kocham.",
+      "kr_sha256": "f1ebe333cb039edcd16c271076d298bfcfec1569a1c2a11b00b5e5037a8c9218",
+      "en_sha256": "85fb3d7c0aa4c265853a63ae8b155e58a1f219313a848a7e93046eb77c24fb7c"
+    },
+    "dataList[id=36].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nie, tym razem…",
+      "kr_sha256": "deeab4d7197bcdb559e06a4e64334f61be3235cea1ade9ebbc0d3dad0bec9954",
+      "en_sha256": "51ce2786cc7d9c4b54a2a2b2fd2cbf96eb32f4257ca3d8edecddd0401b1d2d9a"
+    },
+    "dataList[id=38].content": {
+      "pl": "…nie chcę z powrotem zamykać tych otwartych drzwi.",
+      "kr_sha256": "210eca3cb3bf07368df9408bc397705f0c317546b46200c6c7ac928258a15695",
+      "en_sha256": "e597f61689e67d615d24fbb0f8401178f3afc2c020903e313ce517d7a9665cfa"
+    },
+    "dataList[id=39].content": {
+      "pl": "Dalej się boję. Jestem przerażony. A jednak…",
+      "kr_sha256": "d2c0ee519ffaa86e5105ad714333b90c7e1c9eddd8c2976f9d3ef4e5cf932382",
+      "en_sha256": "6e0a1a16f717edb02877e7bda494f9fa26391eb70371d9bd1aa9cf0b931946d0"
+    },
+    "dataList[id=3].content": {
+      "pl": "Tak… to naprawdę…",
+      "kr_sha256": "0feb05cd729833f7308e52ff93f317fcf71ed0e4f674e5ca22a7dbbd44117a99",
+      "en_sha256": "7cd9ade13b9bb8b2137110f40a723167ca168aecf496454dd019b221b81d4daa"
+    },
+    "dataList[id=40].content": {
+      "pl": "Przepraszam, Cathy.",
+      "kr_sha256": "af4b1c39d6da984e16a2517747d652c8cc097e44907b473b37d74527fd929636",
+      "en_sha256": "0d3dba13eccd8275a46cfdb7594aa559e2d3195b9c602de4ad95d168e56251e7"
+    },
+    "dataList[id=41].content": {
+      "pl": "Zawiodłem cię.",
+      "kr_sha256": "02366e9b2593013f02eeb7710edae5cdcfee9e924242ed377140de2e1dfafb8f",
+      "en_sha256": "28978598e2385179cbfbf4f754d76bb42e5ae70d269a5320b8bb3e5ee7821f11"
+    },
+    "dataList[id=42].content": {
+      "pl": "Bo bałem się usłyszeć, co naprawdę czujesz.",
+      "kr_sha256": "0cce458e87534caa1edfbc26cef70e4a8cb1b159d88a68b2e9faf85fc936d714",
+      "en_sha256": "7e34682b1faa3dc855c20864bb037cb32b6bdaf6da5676b186152e58bd973164"
+    },
+    "dataList[id=43].content": {
+      "pl": "Wiem. Ta przyszłość… już nigdy do nas nie wróci.",
+      "kr_sha256": "ea96c587475262b0b69eb4268829af50c7cdef23273736dad16ec364dd94dbed",
+      "en_sha256": "a299fa5e717f79029833e3c1fd6c9864f11cea644367c041ec1284951df2f7b0"
+    },
+    "dataList[id=44].content": {
+      "pl": "Moje wahanie wszystko nam zniszczyło.",
+      "kr_sha256": "892e5a1dedb96f4b8474317f0c26bb5374b6a90d42da2f3d0a03cd1ff31099df",
+      "en_sha256": "42cee3b44bba23d89185bbdd58bf74d0834c5984f0989bac60485a8cabd6683a"
+    },
+    "dataList[id=45].content": {
+      "pl": "I nie tylko nam… Nelly też.",
+      "kr_sha256": "bd8991a9dd70f98f9bf069d665a27e9180ce37abebc9c7cf76a4cf56b926e211",
+      "en_sha256": "756b26b181fc3262c2b9add24f03aa9bd7a3b5e1e3ee33642a37c18f0a3435f1"
+    },
+    "dataList[id=46].content": {
+      "pl": "Teraz pora… naprawić to, co zniszczyłem.",
+      "kr_sha256": "4af2bf780f22d83da101e7eb04a320f11d7789625878a2d7a6c9edf20f495dc8",
+      "en_sha256": "0ad69dff41558eb7fab506564bf292f1ef7e492fd1b5d65d65112cba1ffd1e62"
+    },
+    "dataList[id=47].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=48].content": {
+      "pl": "<Bo…>",
+      "kr_sha256": "6f3eccd489bf915d0524fc68a1210acb65b9aea22864df9ac3b322c6127824bc",
+      "en_sha256": "b69299b269e9983002de34adfd4d76d249ece56891ff93a1c6134660a7b8f0c8"
+    },
+    "dataList[id=49].content": {
+      "pl": "<…bo przynajmniej ja nie chcę, żeby Heathcliff…>",
+      "kr_sha256": "ffe4c66d3ccb5d6bcdeb8a611df706ea1f2bf52c96a94a0258187173a31da6cf",
+      "en_sha256": "cf90d8ae0a7890fb913159dcb2c6a6de3737a6a23c0460c398a0e15952b16b28"
+    },
+    "dataList[id=4].content": {
+      "pl": "…koniec.",
+      "kr_sha256": "6845fb1d724394eb51755816bafcbe816f78c2cf33a274a61559057dbea8b5e0",
+      "en_sha256": "de4a92ecc125a0018b7988a862e8978d401e9becd28f47220349e356d7291eab"
+    },
+    "dataList[id=50].content": {
+      "pl": "<…przez resztę życia czegoś żałował.>",
+      "kr_sha256": "64da47b66f5fdd28f6e40cb5e7ab8166c33a88eaacbb332290f5f4d5abb4b01e",
+      "en_sha256": "2b9496d68fece6b424e57190cac9cf37834b247477a8de70ef4ac96c1b94e934"
+    },
+    "dataList[id=51].content": {
+      "pl": "<Dlatego… mimo wszystko…>",
+      "kr_sha256": "8f94a31fadce4748f148577c658abc361d1c0ecf2bc3d55d8d8f215c69702f1a",
+      "en_sha256": "4ef61cb1b22ad40cdd2f4d11b3a13bdd25dd45c64784a2b1a9803bad50a28f45"
+    },
+    "dataList[id=52].content": {
+      "pl": "<…chcę, żeby Heathcliff szedł dalej, na dach.>",
+      "kr_sha256": "60d727c9e6f986a2c207a42edaf285cf7701b39150c0ed5ca0f5f8e90a2b649e",
+      "en_sha256": "52049237e5b60253856c3ddca1b5b7b992655d843eec04bfae055281ac5cb517"
+    },
+    "dataList[id=53].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=54].content": {
+      "pl": "Te kwiaty kwitną na jałowych pustkowiach albo na stromych urwiskach.",
+      "kr_sha256": "1876fec68edc281f7c32d775cd4277983cab725b4e8240795ea9c4ce20d35187",
+      "en_sha256": "ccced733044dc8a4b4e5fb9864a5b1061503159a2da3fde70048c4455b200e8d"
+    },
+    "dataList[id=55].content": {
+      "pl": "Dlatego zawsze wyglądają tak samotnie i smutno.",
+      "kr_sha256": "268ffdf0adcaa87c8ee6f5593dc0a5c112b656b87896aeb112c20953aa06c1f9",
+      "en_sha256": "bd5f5e5e0641d1c2df3909fd1392c3b9d68fc70131b87e16715e1806f76def11"
+    },
+    "dataList[id=56].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=57].content": {
+      "pl": "Chcesz wiedzieć, czemu mimo to najbardziej lubię właśnie ten kwiat?",
+      "kr_sha256": "e22f0d08acdee71a38c5cce5a65dd79309ccc085e9ea711e283f0d95f44427d9",
+      "en_sha256": "79d9f61c5adc3a0e51938d0d60d71e69c5a8d814b7bb65f85d5268ee70176b08"
+    },
+    "dataList[id=58].content": {
+      "pl": "Wszystkie inne kwiaty usychają i płowieją.",
+      "kr_sha256": "af386031a359c52222d752e2c6a129e719a8af0906c295c204a2cb2cf7511f78",
+      "en_sha256": "9fa52f6106977cc835dd4833d571a2017da5ee9d7402eb5f01f1709a67f6e5db"
+    },
+    "dataList[id=59].content": {
+      "pl": "A ten, nawet kiedy więdnie i schnie…",
+      "kr_sha256": "d39eef5b5e9236b47f6a6d6018c2b217aae4f5910714a28db9b794c06b200cc6",
+      "en_sha256": "5a51336fbbeeb628ce904bfcf38886efcdfa538c51f28c837abf0d5511a6c025"
+    },
+    "dataList[id=5].content": {
+      "pl": "Kolory bez końca się ze sobą mieszają.",
+      "kr_sha256": "d4ad0890c98bd4824c4303176b3e4bc0dd591b09525298cb6565e768685aa080",
+      "en_sha256": "44a1256e2a2ab3f99b8b3bd59e27f09801f944846cd0fd9a7b8e5fc68a588318"
+    },
+    "dataList[id=60].content": {
+      "pl": "…ma ten sam kolor co na początku.",
+      "kr_sha256": "f1988d273a4b12e5223899fc65a69d1790bcb90b2127a01a0c99677133201178",
+      "en_sha256": "8b066c64213f9b871b886b721c7702336d2d9d2c2c94b520a69f07040d3cb7bc"
+    },
+    "dataList[id=61].content": {
+      "pl": "Więc kiedy ciebie nie będzie, ususzę te kwiaty i powieszę je w moim pokoju.",
+      "kr_sha256": "9334e46266a5a0e6271596bfa9d6587169e58ec3df0655c3e01252f98ffc7320",
+      "en_sha256": "bbec2bb29d4089678b6101aa3c4c446d05915368803531a56282f564aab47eef"
+    },
+    "dataList[id=62].content": {
+      "pl": "Ee… pierścionek? …Nie gadaj głupot.",
+      "kr_sha256": "e4db9bc3eee80f0f743508cf86650b841c1a70faa571b87e4d403f83dd7782ff",
+      "en_sha256": "c344da1c8dda17bc3fe2103f878ad00894b00b4d26f4b3cc9e484cce10aa4d10"
+    },
+    "dataList[id=63].content": {
+      "pl": "Czemu niby miałbym od ciebie odejść?",
+      "kr_sha256": "e86022489e6f828c5e323722452c784ef1a9e2c97b19d89d0f17626589f7eadd",
+      "en_sha256": "fe109a373238fb269fe6f3240fa6a194100e765c6da92c0c50b4747da1f9a434"
+    },
+    "dataList[id=64].content": {
+      "pl": "Głupi byłem…",
+      "kr_sha256": "3b3868627377e31780e9646efbb9112601aaa18bcd52f10a5ff7089ecf039065",
+      "en_sha256": "97f6fcc3f0d5ac411632bb69c99cf5bdd796f07ccc691789251105c37e42cd38"
+    },
+    "dataList[id=65].content": {
+      "pl": "Do tej pory żyłem i nie rozumiałem, co znaczą te słowa.",
+      "kr_sha256": "b9a875a491cbaa9ed1be78add283cf7e98e5e175504c03cad0a8b27624a72a54",
+      "en_sha256": "01acd04d6da4d25a03aadc40cb3e5ef2110f639a0e6c41eeeeb9aa4262e0b259"
+    },
+    "dataList[id=66].content": {
+      "pl": "Catherine, wszystko, co do mnie mówiłaś… znaczyło “kocham cię”.",
+      "kr_sha256": "d6a3679592128512e12aa736fb4f9251e868a023ee3c52d292b2891e7babcec8",
+      "en_sha256": "7a5e95916340003e21efb5838f4048fb1e961aea1dbf71be6bd77eacf1b209cb"
+    },
+    "dataList[id=67].content": {
+      "pl": "Wróciłem.",
+      "kr_sha256": "5afa2a0edd56514756d6e26c670c9efc5c54dc3bbd39140c7bc92c53fe9579ee",
+      "en_sha256": "bd07c8699bec9448c13f70d919b1733a73976034485525025188271f6a04e07c"
+    },
+    "dataList[id=68].content": {
+      "pl": "<Heathcliff!>",
+      "kr_sha256": "62b626d22ff215297b9bb45528098c66b0c3618c143cc6e3d85c5fd4b67e5aaa",
+      "en_sha256": "8c71fe7d6385b85a7cd1a0a37c3b8267741bb978015296ef1b205bf799d92078"
+    },
+    "dataList[id=69].content": {
+      "pl": "Gdzie się podziałeś? Jak uderzył piorun, nagle zniknąłeś bez śladu…",
+      "kr_sha256": "f28d28a2c5d78ad0fa7cf5ebc5bdf2c97a91f998420340151e913720a6bc4266",
+      "en_sha256": "07001e87f795c0995f1f39f0e22193cda3833f0792569130e38c29667abf849f"
+    },
+    "dataList[id=6].content": {
+      "pl": "Serce, które przez chwilę lśniło fioletem, pokrywa szarość.",
+      "kr_sha256": "0aab87e09e5c7dbc8cd37d62e149ddfbb3eb8c7d55b5dd96419b73f87d88a8c5",
+      "en_sha256": "6aadda6c5fec0606a7e21bcb5e8dd9c5e1a917271714e8c7f5ec356825c7c7cb"
+    },
+    "dataList[id=70].content": {
+      "pl": "Wszystko w porządku, Heathcliff?",
+      "kr_sha256": "376db2da5ea9ed47035babbc157965161097c898c44f66fbadd17214be2a2d6f",
+      "en_sha256": "c98c3150fd54161d50f99919a7985450afa631af372883c0846830b427c53a5e"
+    },
+    "dataList[id=71].content": {
+      "pl": "Nie. Dalej mi ciężko… dalej boli. Ale…",
+      "kr_sha256": "02f373c1729136115057547935a4188b3cb30d9fca8e1d117cae2db26784d43b",
+      "en_sha256": "d54d457fc778ed668928ab15786ee1cc53351d1ee24e806e94f61da037c802a5"
+    },
+    "dataList[id=72].content": {
+      "pl": "Zostawię cię tu i pójdę na dach, Nelly.",
+      "kr_sha256": "615a0364ceff8d97f4b869bfbee57a04e0d77816aa9c8f9fd9a36721129367ca",
+      "en_sha256": "b6777fe95481798f1c6abbb9ed3a88802f2722a6857bae834f35a91238ab5424"
+    },
+    "dataList[id=73].content": {
+      "pl": "…Co?",
+      "kr_sha256": "a69190400ff25db9babd62e85a52280f400ca790b9348dd22c067efbb855b249",
+      "en_sha256": "92ffce76534f4f8d3266130770c399220a57cdd16dd4d446710ee77e6d3581bc"
+    },
+    "dataList[id=74].content": {
+      "pl": "Król Olch Heathcliff nie jest moją przyszłością.",
+      "kr_sha256": "9b141970a21317087c9f93753ae53e0a75a986f10492722ad18670101c008f63",
+      "en_sha256": "e3c141fbc286dfdff3d1d54a4000a78a7bf84d3c6eaa74983e75f36ca9c79339"
+    },
+    "dataList[id=75].content": {
+      "pl": "Ty i on wiedzieliście wszystko, a mimo to wybraliście tak samo.",
+      "kr_sha256": "893841212ca14accbf5e218912a1e4920cc24b0047842e59e5a3efd3a0363554",
+      "en_sha256": "dbb87c3215ca1f0f4c38496ae5fd6406a50e622fbea1958b763669f924134f4b"
+    },
+    "dataList[id=76].content": {
+      "pl": "Ja jestem inny. Wybiorę inaczej.",
+      "kr_sha256": "67579cf7c21a7ced93038ba4a8ad2fa11ed3a141282eface896d401046421884",
+      "en_sha256": "af163496f5ea5cc70aaa8f0e0827e7331044f46692397ef368b751e13cd9e466"
+    },
+    "dataList[id=77].content": {
+      "pl": "…Dzięki, że tyle lat nas niańczyłaś, Nelly.",
+      "kr_sha256": "8124ecf0fece40fa897e006dc887b3bbff09c8925cb4d6d4416cae7b339362d7",
+      "en_sha256": "a342240b4dfd1ab40a1639dee3020de12323603152f6f767d096e3c031bb0ef8"
+    },
+    "dataList[id=78].content": {
+      "pl": "Trzy osoby wymienione przez panią Catherine w testamencie.",
+      "kr_sha256": "472c176b132e208a7704feed32ad988f960838d56e0acba156bfd6053a1822d5",
+      "en_sha256": "008a96b70a5925b3d904379dca74fce85caed6c04cca8f5743b9448dc4a6d6e9"
+    },
+    "dataList[id=79].content": {
+      "pl": "Skoro zgon pana Hindleya i pana Edgara można uznać za bezsporny…",
+      "kr_sha256": "2e37796e020989a2efd704326c80e2dab799d11ba56e25858221bb5ff8a350a0",
+      "en_sha256": "6eb6f1bf5f0cccf58aa0577cc535b060db13affeefa370089da6b635ee2df938"
+    },
+    "dataList[id=7].content": {
+      "pl": "Potem znowu kolor krwi, a na nim jeszcze warstwa wyblakłych barw…",
+      "kr_sha256": "6c18eaaa0edea3311fe388fa8abbdda4ebc8ef16348fef0743854447bb8606d4",
+      "en_sha256": "1449e6eb83e48b9ebdb5b1da9543ec7297131a762d072816ee9e659fc4bbb77f"
+    },
+    "dataList[id=80].content": {
+      "pl": "…to na papierze prawowitym właścicielem Wuthering Heights może zostać pan Heathcliff.",
+      "kr_sha256": "8e7b583e85e46861dc95dadd2b38ec9cf3d4a055b7992eb76f5f95e2fc7b62c6",
+      "en_sha256": "4c7bb818de9c174b2884a0d139a5dcb90a3d5dc84e73e8a8d49289b193cee6a0"
+    },
+    "dataList[id=81].content": {
+      "pl": "Dam ci przyszłość, jakiej chciałaś: wolność.",
+      "kr_sha256": "4e6c62236388822f20b65c6ef6d7a22b39884e4ef357d4f5214979484adf567a",
+      "en_sha256": "f312ba69e48acd3399f2232cada338c7b0d401df4bbeb6934bcbfaffcbbb7e60"
+    },
+    "dataList[id=82].content": {
+      "pl": "Więc pisz ją sobie, jak chcesz.",
+      "kr_sha256": "86e3116445287c532b3c5cf106196b75a448b90886e22b2a54539316cf6a55ec",
+      "en_sha256": "e54e9ae244bf47ad67bf1466642416bb51499e19ed6f6a7af10895228e18eae4"
+    },
+    "dataList[id=83].content": {
+      "pl": "Swoją własną opowieść albo cokolwiek innego.",
+      "kr_sha256": "ae42881f7332d02a795ba8a66880d7248d91931c1dc304fb6f2659982e07efe8",
+      "en_sha256": "fe86d9f4ed2139ec3de1277283822198355e7dccec74e66c9cc7178fb97239a7"
+    },
+    "dataList[id=84].content": {
+      "pl": "Po tych słowach Heathcliff zostawił osuniętą na ziemię Nelly i ruszył na dach.",
+      "kr_sha256": "b463deb883043855b113afcb298bb7b22386bbff78e9d4adf1f9c93eb065c107",
+      "en_sha256": "31398004e605ec4f464bc6d199b2b2e632792edf9092a7a81550ad49bff7e17d"
+    },
+    "dataList[id=85].content": {
+      "pl": "Za naszymi plecami Nelly siedziała na podłodze i wydawała z siebie dźwięk, w którym nie dało się odróżnić śmiechu od płaczu.",
+      "kr_sha256": "a5b5a467fe3a0b5708b1ac6e44c114d111953b0b5b0301702aca477ec2e4a502",
+      "en_sha256": "1f21cfcb7b832686e5339a7e7da11b6062889637ef4bde9c09ff104c8a29d9d0"
+    },
+    "dataList[id=86].content": {
+      "pl": "Wolna… Jestem wolna? To teraz… teraz ja też…",
+      "kr_sha256": "fa4808f2d3593e2d4bddb163de2c21ac297a6235a3f184cba5e3bd0aa7e32fab",
+      "en_sha256": "a3c510602bada2c4938c95843738742d3c26cf31f3e83ec8028e3d9630d595a3"
+    },
+    "dataList[id=87].content": {
+      "pl": "Co tak stoicie? Szybciej, za mną.",
+      "kr_sha256": "b6edca9538f5b35c945732c46ee047a4cac55d05368ad7280e907f8765c1b264",
+      "en_sha256": "b6c6573cda48ec7a62abc4b3e3ad9d479276a5186cfa35841bdd1d01cc5c4c54"
+    },
+    "dataList[id=88].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=89].content": {
+      "pl": "<Chyba pierwszy raz czuję, że nie wiem, o czym myślisz.>",
+      "kr_sha256": "88077555334b89cf47c412671429415d8b61f776b1b779d5ee21987d484ab384",
+      "en_sha256": "eca8538e14d546abd6dfb8e8f434692fd22f3e15a3e55b936c621127ffe839cf"
+    },
+    "dataList[id=8].content": {
+      "pl": "I tak oto, nie wiadomo kiedy, mój kolor stał się czarny.",
+      "kr_sha256": "f942f5411d14c4ff3be3d736bbdb24a06a633b26eadcab1fa993491a5cf8332b",
+      "en_sha256": "162b72e16feacfb090444fd8d907e07cc28b370d9951ecb83554a3b86a176163"
+    },
+    "dataList[id=90].content": {
+      "pl": "O czym myślę?",
+      "kr_sha256": "ee1aa4500ceeb040eb5f2cb7aaa216d03dbb10275c836a447ea5c9bf9bc5c824",
+      "en_sha256": "7fddee8b6fc890a44ece9ade5a69554957432c1c5d8f4bf9525214e88a5b4466"
+    },
+    "dataList[id=91].content": {
+      "pl": "A kiedy ja w ogóle nad czymś głęboko myślałem?",
+      "kr_sha256": "3099dd98d8e90afddd94ef4ab933f4218f057a3bc12885c056055c9b2c310f57",
+      "en_sha256": "b19cb0383fff64e10145b4fc191e76b1b2c89c03bf59868980a5f6c9afa5f9a0"
+    },
+    "dataList[id=92].content": {
+      "pl": "Po prostu… chyba wyraźnie wiem, co mam robić.",
+      "kr_sha256": "021bee5142521d34833912f9f3cd00b5f37d34e1548f813fa57feff3e34e4f53",
+      "en_sha256": "49f14c4f4027aed6a7ad6defb2b44434734f1ab4dcaeee93a150bc1789641b7f"
+    },
+    "dataList[id=93].content": {
+      "pl": "I tyle.",
+      "kr_sha256": "e55e764df3f9d15827cf2bdc264ab52a761b4ad614b791b6bdfe64c8acaa6463",
+      "en_sha256": "d9cea145f00dcf4829d0da97149f38237bbe8bd376754f07ea874211d00a470e"
+    },
+    "dataList[id=9].content": {
+      "pl": "Kolor, którego nikt nie widzi. Którego nikt nawet nie musi widzieć. Kolor czarnej jak smoła nocy.",
+      "kr_sha256": "3c320daa83748e3db456126b94f074e573c45536caf8b0b3854c42847c1c2080",
+      "en_sha256": "aedb519cdcc7ea83425a0addb1f7468b49aa141a2da0aee65b95ae022bea7bc1"
+    }
+  }
+}

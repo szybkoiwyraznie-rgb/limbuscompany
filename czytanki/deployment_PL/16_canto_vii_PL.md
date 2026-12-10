@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Canto VII · część 1 (`a1c7p1`)
 
-### Etap 7-3 · O TYM, JAK GRZESZNICY OBYCZAJEM MIASTA UZNANIE WŚRÓD FIKSERÓW ZDOBYWAJĄ
+### Etap 7-3 · O tym, jak Grzesznicy zyskują uznanie Fikserów na sposób Miasta
 
 - **Fala 1:** Zadziorny Fikser z Biura Łowców Kłów ×3 (poz. 40); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie)
 
@@ -112,13 +112,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Środki hemostatyczne** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 7-4 · O TYM, CO NAS SPOTKAŁO PO OPUSZCZENIU PIECZY CZERWONEGO SPOJRZENIA
+### Etap 7-4 · O tym, co nas spotkało, gdyśmy opuścili opiekuńcze ramiona Szkarłatnego Spojrzenia
 
 - **Fala 1:** Zadziorny Fikser z Biura Łowców Kłów ×3 (poz. 40); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Zadziorny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie); Dumny Fikser z Biura Łowców Kłów ×1 (poz. 40) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Zadziorny Fikser z Biura Łowców Kłów, Dumny Fikser z Biura Łowców Kłów.*
 
-### Etap 7-6 · O STRASZLIWYM POJEDYNKU, KTÓRY CINQ Z NASZĄ FIKSERKĄ STOCZYŁO
+### Etap 7-6 · O straszliwym pojedynku, jaki Cinq wydał naszej Fikserce
 
 - **Fala 1:** Camille z Sekcji 3 Cinq Zachód ×1 (poz. 45)
 
@@ -190,7 +190,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 | ---: | ------ | ------------ | ---------: | ---------: | -----: | ---: |
 |    1 | Żądza  | obrona: unik |          3 |        +10 |      1 |    1 |
 
-### Etap 7-9 · W KTÓRYM ROZSTRZYGA SIĘ SPOSÓB PRZEPROWADZENIA WYPRAWY DZIELNYCH FIKSERÓW
+### Etap 7-9 · Gdzie zapada rozstrzygnięcie w sprawie obławy nieustraszonych Fikserów
 
 - **Fala 1:** Wystrojony Bukłak Krwi ×3 (poz. 41); Przyozdobiony Bukłak Krwi ×1 (poz. 41); Wystrojony Bukłak Krwi ×1 (poz. 41) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 41) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 41) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 41) (wsparcie)
 
@@ -304,7 +304,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
 jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
-### Etap 7-10 · O NIEBEZPIECZEŃSTWACH W LA MANCHALANDZIE I SPOTKANIU Z KRWIOŻERCAMI
+### Etap 7-10 · O sprawie La Manchalandu i niebezpieczeństwach, jakie zrodziło spotkanie z Krwiopijcami
 
 - **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 42); Przyozdobiony Bukłak Krwi ×2 (poz. 42); Wystrojony Bukłak Krwi ×1 (poz. 42) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 42) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 42) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
@@ -373,7 +373,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Krwawe ostrza nożyc** — przy 2+ [Krwawe ostrza nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 7-11 · O BITWIE, KTÓRA STAŁA SIĘ UDZIAŁEM LIMBUS COMPANY I DON QUIXOTE
+### Etap 7-11 · O bitwie, jaka przytrafiła się Limbus Company i Don Quixote
 
 - **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 43); Przyozdobiony Bukłak Krwi ×1 (poz. 43); Oszalały Krwiopijca Elegant ×1 (poz. 60); Wystrojony Bukłak Krwi ×1 (poz. 43) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 43) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
@@ -442,31 +442,31 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Krwawe ostrza nożyc** — przy 2+ [Krwawe ostrza nożyc], ostrza nożyc są wzmocnione.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 7-12 · O OPOWIEŚCI, KTÓREJ POLEGLI KRWIOŻERCY MIMO STARAŃ DOKOŃCZYĆ NIE ZDOŁALI
+### Etap 7-12 · O opowieści, którą powaleni Krwiopijcy chcieli snuć, lecz nie zdołali
 
 - **Fala 1:** Wystrojony Bukłak Krwi ×1 (poz. 44); Przyozdobiony Bukłak Krwi ×2 (poz. 44); Obłąkany Krwiopijca Elegant ×1 (poz. 60); Przyozdobiony Bukłak Krwi ×1 (poz. 44) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 44) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Obłąkany Krwiopijca Elegant, Oszalały Krwiopijca Elegant.*
 
-### Etap 7-13 · W KTÓRYM TRWAJĄ DALEJ NARRACJA ATRAKCJI ORAZ ZAGADKI
+### Etap 7-13 · Gdzie lektor atrakcji dalej snuje opowieść i zadaje zagadki
 
 - **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 45); Przyozdobiony Bukłak Krwi ×2 (poz. 45); Oszalały Krwiopijca Elegant ×2 (poz. 60); Wystrojony Bukłak Krwi ×1 (poz. 45) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 45) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 45) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 45) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Oszalały Krwiopijca Elegant, Obłąkany Krwiopijca Elegant.*
 
-### Etap 7-14 · W KTÓRYM MOWA O NIESPODZIEWANYCH FAKTACH DOTYCZĄCYCH KRWIOŻERCÓW
+### Etap 7-14 · Gdzie się opowiada o niespodziewanych prawdach o Krwiopijcach
 
 - **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 46); Przyozdobiony Bukłak Krwi ×1 (poz. 46); Oszalały Krwiopijca Elegant ×3 (poz. 60); Wystrojony Bukłak Krwi ×1 (poz. 46) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 46) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 46) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 46) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Przyozdobiony Bukłak Krwi, Oszalały Krwiopijca Elegant, Obłąkany Krwiopijca Elegant.*
 
-### Etap 7-15 · W KTÓRYM GRZESZNICY DZIELĄ SIĘ WRAŻENIAMI Z LA MANCHALANDU
+### Etap 7-15 · Gdzie Grzesznicy dzielą się wrażeniami z La Manchalandu
 
 - **Fala 1:** Wystrojony Bukłak Krwi ×2 (poz. 47); Oszalały Krwiopijca Elegant ×2 (poz. 60); Obłąkany Krwiopijca Elegant ×2 (poz. 60); Wystrojony Bukłak Krwi ×1 (poz. 47) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Wystrojony Bukłak Krwi ×1 (poz. 47) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 47) (wsparcie); Przyozdobiony Bukłak Krwi ×1 (poz. 47) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Oszalały Krwiopijca Elegant ×1 (poz. 60) (wsparcie); Obłąkany Krwiopijca Elegant ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Wystrojony Bukłak Krwi, Oszalały Krwiopijca Elegant, Obłąkany Krwiopijca Elegant, Przyozdobiony Bukłak Krwi.*
 
-### Etap 7-16 · O CZYNACH TEJ, KTÓRĄ FIKSERKA DON QUIXOTE ZA TOWARZYSZKĘ UWAŻAŁA
+### Etap 7-16 · O uczynkach człowieka, którego Fikserka Don Quixote miała za towarzysza
 
 - **Fala 1:** ??? ×1 (poz. 70)
 
@@ -564,7 +564,7 @@ po zmianie wzorca zyskuje co turę 10 [Krwawienie] i 2 [Krwawe ostrza nożyc].
 - **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki.
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypływa na powierzchnię.
 
-### Etap 7-17 · W KTÓRYM CIĄGNĄ SIĘ LICZNE DAWNE PRZYGODY DON QUIXOTE
+### Etap 7-17 · Gdzie ciągnie się dalej opowieść o licznych dawnych przygodach Don Quixote
 
 - **Fala 1:** Niecny Zbój ×6 (poz. 44); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie); Niecny Zbój ×1 (poz. 44) (wsparcie)
 
@@ -602,7 +602,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Banda nikczemników** — uwielbia znęcać się nad słabszymi
 - **Podłość** — Moc Starcia +1 przy atakowaniu wroga z debuffem [Słabeusz]
 
-### Etap 7-18 · O WYPRAWIE PO HEŁM MAMBRINA ORAZ ROZDANYCH ROLACH
+### Etap 7-18 · O przygodzie zdobycia hełmu Mambryna i o rozdanych rolach
 
 - **Fala 1:** Wielki, Straszny Niedźwiedź ×1 (poz. 46)
 
@@ -660,7 +660,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ## Część: Canto VII · część 2 (`a1c7p2`)
 
-### Etap 7-21 · O PRZYGODZIE GRZESZNIKÓW W PRZYBYTKU „NAWIEDZONA KRWAWA MARY”, CO DO KTÓREGO NIE WIADOMO, CZY JEST DOMEM DUCHÓW, CZY SIEDLISKIEM KRWIOŻERCÓW
+### Etap 7-21 · O przygodzie Grzeszników, którzy natknęli się na ‘Haunted: Bloody Mary’, nie wiedząc, czy to nawiedzony dom, czy siedziba Krwiopijców
 
 - **Fala 1:** Upiorny Bukłak Krwi ×3 (poz. 44); Upiorny Bukłak Krwi ×1 (poz. 44); Upiorny Bukłak Krwi ×1 (poz. 44) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 44) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 44) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 44) (wsparcie)
 
@@ -768,25 +768,25 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wynurza się na powierzchnię.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 7-22 · O UKRYTYCH KRWIOŻERCACH ORAZ FIKSERACH, KTÓRZY PRZESZLI TĘDY PIERWSI
+### Etap 7-22 · O ukrytych Krwiopijcach i Fikserach, którzy przeszli tędy przed nami
 
 - **Fala 1:** Upiorny Bukłak Krwi ×3 (poz. 45); Upiorny Bukłak Krwi ×1 (poz. 45); Upiorny Bukłak Krwi ×1 (poz. 45) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Upiorny Bukłak Krwi, Krwiopijca “Duch” Bez Skruchy.*
 
-### Etap 7-23 · W KTÓRYM OPOWIEDZIANA ZOSTAJE HISTORIA „SAMOTNY KRÓL I NIEGDYŚ SZCZĘŚLIWA RODZINA”
+### Etap 7-23 · Gdzie się opowiada \<O królu, co był samotny, i rodzinie, co była szczęśliwa>
 
 - **Fala 1:** Upiorny Bukłak Krwi ×2 (poz. 46); Upiorny Bukłak Krwi ×1 (poz. 46); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60); Upiorny Bukłak Krwi ×1 (poz. 46) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 46) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Upiorny Bukłak Krwi, Krwiopijca “Duch” Bez Skruchy.*
 
-### Etap 7-24 · O KAJĄCYCH SIĘ KRWIOŻERCACH I OSOBLIWEJ ANKIECIE
+### Etap 7-24 · O skruszonych Krwiopijcach i dziwacznej ankiecie
 
 - **Fala 1:** Upiorny Bukłak Krwi ×1 (poz. 47); Upiorny Bukłak Krwi ×1 (poz. 47); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60); Krwiopijca “Duch” Bez Skruchy ×2 (poz. 60); Upiorny Bukłak Krwi ×1 (poz. 47) (wsparcie); Upiorny Bukłak Krwi ×1 (poz. 47) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie); Krwiopijca “Duch” Bez Skruchy ×1 (poz. 60) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Upiorny Bukłak Krwi, Krwiopijca “Duch” Bez Skruchy.*
 
-### Etap 7-26 · O ZAŻARTYM BOJU MIĘDZY RYCERZEM BIAŁEGO KSIĘŻYCA A DZIELNĄ DON QUIXOTE
+### Etap 7-26 · O zaciętym boju Rycerza Białego Księżyca z dzielną Don Quixote
 
 - **Fala 1:** Rycerz Białego Księżyca ×1 (poz. 50)
 
@@ -875,7 +875,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 | ---: | ------- | --------- | ---------: | ---------: | -----: | ---: |
 |    1 | Neutral | Przebicie |         15 |        +18 |      1 |    1 |
 
-### Etap 7-31 · O WALKACH GRZESZNIKÓW W DRODZE NA CZOŁO PARADY
+### Etap 7-31 · O bojach, jakie Grzesznicy stoczyli w drodze na czoło pochodu
 
 - **Fala 1:** Bukłak Krwi z Bolesnego Pochodu ×2 (poz. 46); Bukłak Krwi z Ogona Pochodu ×2 (poz. 46); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63); Krwiopijca z Radosnego Pochodu ×1 (poz. 63); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 46) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 46) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 46) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 46) (wsparcie)
 
@@ -1113,25 +1113,25 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 - **Głód i zgrzybiałość** — Początek walki: zyskuje [Zgrzybiałość]
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 7-32 · W KTÓRYM OPOWIEDZIANO O NIEWDZIĘCZNOŚCI CASSETTIEGO I ŻAŁOSNYCH SŁOWACH PIEŚNI
+### Etap 7-32 · Gdzie się opowiada o wyrodności Cassettiego i żałosnych słowach piosenki
 
 - **Fala 1:** Bukłak Krwi z Bolesnego Pochodu ×2 (poz. 47); Bukłak Krwi z Ogona Pochodu ×2 (poz. 47); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63); Krwiopijca z Radosnego Pochodu ×1 (poz. 63); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 47) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 47) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 47) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 47) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Bukłak Krwi z Bolesnego Pochodu, Bukłak Krwi z Ogona Pochodu, Krwiopijca ze Szczęśliwego Pochodu, Krwiopijca z Radosnego Pochodu.*
 
-### Etap 7-33 · W KTÓRYM TRWA DALEJ PARADA ROZPACZY
+### Etap 7-33 · Gdzie dalej ciągnie pochód pogrążony w rozpaczy
 
 - **Fala 1:** Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 48); Bukłak Krwi z Ogona Pochodu ×2 (poz. 48); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63); Krwiopijca z Radosnego Pochodu ×2 (poz. 63); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 48) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 48) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 48) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 48) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Bukłak Krwi z Bolesnego Pochodu, Bukłak Krwi z Ogona Pochodu, Krwiopijca ze Szczęśliwego Pochodu, Krwiopijca z Radosnego Pochodu.*
 
-### Etap 7-34 · O TYM, CO PRZYTRAFIŁO SIĘ PIĘKNEJ DULCYNEI I DON QUIXOTE
+### Etap 7-34 · O tym, co przytrafiło się pięknej Dulcynei i Don Quixote
 
 - **Fala 1:** Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 49); Bukłak Krwi z Ogona Pochodu ×1 (poz. 49); Krwiopijca ze Szczęśliwego Pochodu ×2 (poz. 63); Krwiopijca z Radosnego Pochodu ×2 (poz. 63); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 49) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 49) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Bukłak Krwi z Ogona Pochodu ×1 (poz. 49) (wsparcie); Bukłak Krwi z Bolesnego Pochodu ×1 (poz. 49) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu ×1 (poz. 63) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Bukłak Krwi z Bolesnego Pochodu, Bukłak Krwi z Ogona Pochodu, Krwiopijca ze Szczęśliwego Pochodu, Krwiopijca z Radosnego Pochodu.*
 
-### Etap 7-35 · CIĄG DALSZY, W KTÓRYM MOWA O WSPOMNIENIACH NIEZBĘDNYCH DO WYJAŚNIENIA TEJ OPOWIEŚCI PRZYGODOWEJ
+### Etap 7-35 · Ciąg dalszy, czyli o wspomnieniu niezbędnym, by ta opowieść o przygodach stała się jasna
 
 - **Fala 1:** Dulcynea ×1 (poz. 85); Krwiopijca z Radosnego Pochodu (wariant 2) ×1 (poz. 63); Upadły Bukłak Krwi ×1 (poz. 50); Bukłak Krwi z Bolesnego Pochodu (wariant 2) ×1 (poz. 50); Upadły Bukłak Krwi ×1 (poz. 50) (wsparcie); Zrozpaczony Bukłak Krwi ×1 (poz. 50) (wsparcie); Bukłak Krwi z Bolesnego Pochodu (wariant 2) ×1 (poz. 50) (wsparcie); Bukłak Krwi z Ogona Pochodu (wariant 2) ×1 (poz. 50) (wsparcie); Krwiopijca ze Szczęśliwego Pochodu (wariant 2) ×1 (poz. 63) (wsparcie); Krwiopijca z Radosnego Pochodu (wariant 2) ×1 (poz. 63) (wsparcie)
 
@@ -2808,7 +2808,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 
 ## Część: Canto VII · część 3 (`a1c7p3`)
 
-### Etap 7-36 · Opowieść o Wielkim Fikserze, Który Sięgnął po Marzenie
+### Etap 7-36 · Opowieść o wielkim Fikserze, który chciał sięgnąć marzenia
 
 **Loch — walki i wydarzenia**
 
@@ -3039,11 +3039,11 @@ Minęliśmy wejście i znaleźliśmy się w La Manchalandzie.
 
 Do której strefy pójść, żeby wydostać się z tego wesołego miasteczka przypominającego labirynt?
 
-**Wybór 1:** Spróbować sił w Fantasy Blood Shooting.
+**Wybór 1:** Spróbować sił w Fantasy Blood-shooting.
 
 Może jeśli ubijemy jak najwięcej Krwiopijców, otworzy się droga wyjścia?
 
-Za radą kilku Grzeszników postanowiliśmy jeszcze raz spróbować sił w Fantasy Blood Shooting.
+Za radą kilku Grzeszników postanowiliśmy jeszcze raz spróbować sił w Fantasy Blood-shooting.
 
 “Poszukiwacze przygód, którzy dotrą do samego końca, otrzymają Dowód Zwycięstwa!”
 
@@ -4623,7 +4623,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 - **Głód i zgrzybiałość** — Początek walki: zyskuje [Głód i zgrzybiałość]
 - **Wymuszony arbitraż Złotej Gałęzi** — Początek walki: zyskuje [Wymuszony arbitraż Złotej Gałęzi].
 - **HP rdzenia nie spada poniżej 1** — HP Korpusu nie spada poniżej 1.
-- **Porzucona, gnijąca La Manchaland** — generuje Gondole wypełnione Bloodfiendami i Bloodbagami w stałych odstępach. gdy Gondola się generuje, określona liczba Bloodfiendów i Bloodbagów może pojawić się na polu bitwy.
+- **Porzucony, gnijący La Manchaland** — generuje Gondole wypełnione Bloodfiendami i Bloodbagami w stałych odstępach. gdy Gondola się generuje, określona liczba Bloodfiendów i Bloodbagów może pojawić się na polu bitwy.
 - **Znów… znów się kręcimy.** — jeżeli [Wieczny Diabelski Młyn] wynosi 0 i nie ma wrogów do pojawienia się w następnej turze — na koniec tury lub podczas fazy walki — przechodzi do następnej Fazy.
 
 #### Gondola

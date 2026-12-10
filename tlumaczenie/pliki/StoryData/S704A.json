@@ -1,0 +1,229 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Co to za techniki przemiany… Pierwszy raz widzę coś takiego.",
+      "kr_sha256": "7512a19d53796f977b2f2ceec4ef9d0478fde85d9d81ee42247fea05f940dd2b",
+      "en_sha256": "3e5c6a30873d381bdd03ee98892e40092b932600f1a7d8d0b1281a4baa26fbef"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ja na ich miejscu nie obniżałbym tak wymagań przy naborze.",
+      "kr_sha256": "86ccf85007934ba0c45121598bf96cc71e61ba5027cd8a31ef056978a9e37389",
+      "en_sha256": "a090d38db82101fce8edb30b0932ee2aaff531cc7199a5562bb70f532ea2f4a8"
+    },
+    "dataList[id=11].content": {
+      "pl": "Gdy mówił dalej, z jego twarzy zniknął ślad uśmiechu.",
+      "kr_sha256": "d9effbaae4579543c3983f8870fdab4fed3d01ab64ed1cc9f175f8ba27640087",
+      "en_sha256": "44d4e43b0154c89cd01cbac1e7330a6d7cdecab225c824fba78fc8087c3e7ba6"
+    },
+    "dataList[id=12].content": {
+      "pl": "Rozejrzyjcie się wokół tamtego namiotu. Czy jest tam ktoś, kto przyszedł, wiedząc, co robi? Najbezpieczniej byłoby zostawić to fachowcom.",
+      "kr_sha256": "63d28d8b31fda11b7851102a659ddb9e0b425b36f3c257176488b6811b30cd42",
+      "en_sha256": "f2cd801c794f12f0eb79cf492770dae0211a0acb3537943a9e2ec60446402560"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Wokół namiotu… powiadasz.>",
+      "kr_sha256": "889a63418339a382e44a099920d81f179e88e734dbbbdf74a41897060aaefa44",
+      "en_sha256": "6a7b05281b1a8268091b05b572aa82ccd7e3eaf3eed0588128e9b6869aa728b5"
+    },
+    "dataList[id=14].content": {
+      "pl": "Wzrok mój i Grzeszników powędrował ku hałaśliwemu miejscu, które od dawna nie dawało nam spokoju.",
+      "kr_sha256": "b7554713472b0edf8313d12c4c1bf3876e281155ec572b01f4580ec1549e2caf",
+      "en_sha256": "975296b51a201c08110c72b7c758c38d3e613c741dcd5304fa47a0da21e7ccd3"
+    },
+    "dataList[id=15].content": {
+      "pl": "Widzieliście to, kochani? Tę bójkę przy wejściu? Totalny cyrk, nie? Ja nie mogę~ I ja mam się przepychać z takimi typami przy jednym zleceniu…",
+      "kr_sha256": "4ebe50c212714c51f28448ec055cd4c1950bd6ec68c9202972b61a4e39eb4898",
+      "en_sha256": "3aee24c753e32dd40af145f54ea0a25a0ae38f5ed14761c98b0c8d4a90036842"
+    },
+    "dataList[id=16].content": {
+      "pl": "A ten tam… to co znowu?",
+      "kr_sha256": "78c9139192bff4d18cb995a8c2e2abe591ab8232830b029e8459aa197b64fa92",
+      "en_sha256": "68243ae02448247e3b74728c968138e7b3a3b4479fe713c0c8e19f43e83a1237"
+    },
+    "dataList[id=17].content": {
+      "pl": "Zobaczyliśmy kogoś, kto trzymał małe urządzenie, zapewne kamerę, i przemawiał do nie wiadomo jakich słuchaczy.",
+      "kr_sha256": "581aa0c71e9a35b13ca9e1a0ad62a14b2d9ae78f2ba0edf6cd689e8863695c7a",
+      "en_sha256": "9f94312e39f1de202a20faf430511204a73179c13de55e200f035989463fdf15"
+    },
+    "dataList[id=18].content": {
+      "pl": "…Ja, my wszyscy, mieliśmy już gdzieś podobne doświadczenie.",
+      "kr_sha256": "3ee6ea6c357ab36f6234b7a6754cb274a93f6ffa8e1c49550012ea7b3ee1f9f0",
+      "en_sha256": "deec410bbe383b5c8a46cc17a604f20dab60c1196febb88f0dda9a726a15696f"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Podobny…>",
+      "kr_sha256": "348ed2791fdcf2feb10471aa4f06f07b7ca4dc646783855eb8b0dcea28c11647",
+      "en_sha256": "ba316317bf98f8b87bcfd92cf8fba4ebb73e4d29fec14d17e1a598d9c9271059"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ej, wystarczy, żeby zrobić miazgę z Krwiopijców czy czegokolwiek?",
+      "kr_sha256": "f76e684cd9d0bf4dd12c76215bb8cdb6787fb0f03a65f6529507fdca69a98816",
+      "en_sha256": "a4db8879786b1595177e3dfe01a0ee8c6fd46d07cbb9402ad308c8b19af2a310"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Robi zdjęcia jak ten Siegfried.",
+      "kr_sha256": "c875f4ead448c6c690bb59928d924cf89261e3b527e3757cbc3b5c9cc4e75d43",
+      "en_sha256": "957be59f7169b89b8cc30350f57802464fdcc1287b21a21c9bf9a66711f1fed3"
+    },
+    "dataList[id=21].content": {
+      "pl": "Najwyraźniej chciał pokazać całą okolicę, bo krążył z kamerą po placu…",
+      "kr_sha256": "6eb246b7143d9c66b9e3140d58d9b6b38a868d5117602ea280379c3adf3765ae",
+      "en_sha256": "df90f37c84518bfd1cf9f092e1c36bbbae3e19457b1ae871273bb28bea249d38"
+    },
+    "dataList[id=22].content": {
+      "pl": "…aż w końcu, widać coś mu się nie spodobało, ruszył w naszą stronę.",
+      "kr_sha256": "f0beb2b33a926712e072ce67814c83b5cf1306a0120ed8d8c45180f87668af0a",
+      "en_sha256": "87a7abb37a25c49ea7de64cbe98a32c792299f7d366e2f4d9b48bb72d381ecca"
+    },
+    "dataList[id=23].content": {
+      "pl": "Hej, wy!",
+      "kr_sha256": "a0a4d0eaaaf731fe68f48720513df8ce12bc5d12243aa7a4802d99c8be3c65a0",
+      "en_sha256": "3c4f86f5016cc76b2e5ffc0a10f73c4ffc29a4c66eb44544c8a89af4f37b5323"
+    },
+    "dataList[id=24].content": {
+      "pl": "C-czy to mnie wołasz?!",
+      "kr_sha256": "69d1db57d54a1e2839bf30e73ea8466d5af6779a3decf8dc3f21e1a1aad5ee61",
+      "en_sha256": "afb2a7caefd48de42814483d6c31598de54c0f9270ce15d48cf05cd40bbe86a8"
+    },
+    "dataList[id=25].content": {
+      "pl": "Możecie się przesunąć gdzie indziej? Przeszkadzacie widzom.",
+      "kr_sha256": "d8ccefe5f65a4b6108bd4e316055e50555ec42be429783ecfb6c7c97752d7399",
+      "en_sha256": "0303f4eb320c5b8534e3714bb8411bbe008999146ef51b32750fca73bc3a2729"
+    },
+    "dataList[id=26].content": {
+      "pl": "To pan przeszkadza nam przejść… jeśli już.",
+      "kr_sha256": "936464f557f30cd9938d44ad209f8d60dbd90a3a911b3b2bde5a3acfc7afc2f1",
+      "en_sha256": "6febb826027700251c35e2e6d2a7cd72e38b2b056df3891971b21d051a236d3f"
+    },
+    "dataList[id=27].content": {
+      "pl": "Udał, że nie słyszy, a może uznał, że nie warto słuchać, bo patrząc w kamerę, ciągnął dalej.",
+      "kr_sha256": "4dca0a2b6457af0b3ae5f338ea66e89cbb31067a624f7829f0983986d770ca1b",
+      "en_sha256": "f7fcf63218bfc93943339f444221d7060863df7897e09a1a11cd2e00353bd0c6"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ach, pytacie, gdzie jestem? Tylko się nie przewróćcie z wrażenia. Uwaga, uwaga: tam, gdzie mieści się P Corp.! W Zaułkach Dystryktu 16.",
+      "kr_sha256": "caf138d48d1b888219873626b5b9f1caa4d8964a99228d320765da75724b183a",
+      "en_sha256": "7482b28c333e484e3a0b2d871cdb56d77a539c992efb4a0489e1fd43be85fe8b"
+    },
+    "dataList[id=29].content": {
+      "pl": "Właśnie tak. Pamiętacie wszyscy mój ostatni stream z recenzją wiecznotrwałych lodów w puszce od P Corp., rocznik sprzed stu pięćdziesięciu lat? Ale niestety, dziś nie przyjechałem tu jeść lodów.",
+      "kr_sha256": "2f960fee2d305740232c324806a4afdc047060f73d5b0ed4047289f9fbcb11b1",
+      "en_sha256": "b42e2e9c568fd5e56ce2ac9fd696d70a881ca0972ea88f08d158dac0de87fec0"
+    },
+    "dataList[id=2].content": {
+      "pl": "Tak, przy takim pokazie… nie pozostaje mi nic innego, jak to przyznać.",
+      "kr_sha256": "9bb90dabb99b860bd8f25471e9d6d0832d2a44dbac4865e1f43510e31473df60",
+      "en_sha256": "b8c5382fc0f125dd40f6b03704d63d8a3441fac6e63f05b41fc93118f52ffbdc"
+    },
+    "dataList[id=30].content": {
+      "pl": "Co ten jegomość tak cały czas robi? Do kogo on gada?",
+      "kr_sha256": "b7ace5ed97e95b303d06f3656ed881b3a055df75c6975074a386bc707d017926",
+      "en_sha256": "88d325e9ae9731a5269065e0aaeef5c3724dc4a93fd0888025ec77251a119059"
+    },
+    "dataList[id=31].content": {
+      "pl": "Chyba mówi do swoich widzów, którzy oglądają jego program…",
+      "kr_sha256": "e302c79226591173848c1b2d49f9a8a12314439928fa17d9043ea0090025fa53",
+      "en_sha256": "d7fd7957002a3941c705dc52113333b4d6d97374f94bb75c531fc6f945eb25ff"
+    },
+    "dataList[id=32].content": {
+      "pl": "Sprawia wrażenie prowadzącego jakiegoś programu. Podobno w niektórych częściach Miasta modne stało się ostatnio nadawanie prostych transmisji przez kamerę.",
+      "kr_sha256": "962b788fc851003f9d7fbc04b6e03563a1684c2a4dc8ce88f14ac12749fb5ab1",
+      "en_sha256": "16b93312c1ab18345204ffc68c2c186cb32c68b141b962418360a5456bee3257"
+    },
+    "dataList[id=33].content": {
+      "pl": "Co za cham. Mała, nie przejmuj się nim~",
+      "kr_sha256": "c2511ecc2442b5419a2fc6c952c9ce0721ff783740f2fa5bcf946d95f6dd62db",
+      "en_sha256": "46a6dce592bdde0cf5a3cfac05089aac24f02904ca0040e7c4accb31198162ff"
+    },
+    "dataList[id=34].content": {
+      "pl": "Dzisiaj… doprawdy…",
+      "kr_sha256": "8f693402b54d9da333b5a3e7e8f8297e2e8ccc2c5854c7c9744532f276ae4a76",
+      "en_sha256": "42953d096501e052a99912c9520e56c98087ca4c00e0ae459fa5a4b5a88d9721"
+    },
+    "dataList[id=35].content": {
+      "pl": "Y… yhm?",
+      "kr_sha256": "7860f0477358098e1e548c712d08bb8450231482d72b0df5bff44b7033adec34",
+      "en_sha256": "c5ccfcd2d4f76034aea227b01915207d757be18c3b8940602edab29dcb010886"
+    },
+    "dataList[id=36].content": {
+      "pl": "Chlip, chlip… dzień to zaiste radosny…",
+      "kr_sha256": "edd7f7e86bb26ca74439e523d6588a6fde02caaab1ad3747ae39a04ec4d56b0f",
+      "en_sha256": "791c54b7d8446d9a81bb79e974f63da2cc435eacb845422565d82490c7d010aa"
+    },
+    "dataList[id=37].content": {
+      "pl": "Toż to mości Camille z Zachodniej Sekcji 3 Stowarzyszenia Cinq, wybrany do grona ‘10 nowych Fikserów, których trzeba obserwować’ w październikowym numerze ‘Miesięcznika Fikserów’, jednego z trzech największych czasopism o Fikserach!",
+      "kr_sha256": "6f7cc00c5b98a9ab2e9e081be1552647ecfa54d191b089845f480056b8a2e36f",
+      "en_sha256": "19705f2a3413af8dd7564c1d2da20384b2c1ed26c71faab3602d99a09928d061"
+    },
+    "dataList[id=38].content": {
+      "pl": "Powtarzam to do znudzenia, ale kto by takie rzeczy… Haa. Nieważne.",
+      "kr_sha256": "6f8f1a5f75661ae9e87a53bf0e23473068dee359513928ded5a80a5c7d70e09c",
+      "en_sha256": "884e0ae528d38e93fd58fd7cff881532ce82498b69405c5ab3be4b36198d6d59"
+    },
+    "dataList[id=39].content": {
+      "pl": "Przecież pokazywałam wam w autobusie! Nikt mnie nie słuchał?!",
+      "kr_sha256": "f6061f1c340fb2e59099048873b76877d6854886eb0d682df45ef784000b160c",
+      "en_sha256": "513473ae0012ae39be6461e3b65b5033f6d030706d983bfac656ee244ee308c8"
+    },
+    "dataList[id=3].content": {
+      "pl": "O… przyszli lepsi, niż myślałem, co? Fikserzy, którzy potrafią odwalić swoją robotę, są zawsze mile widziani.",
+      "kr_sha256": "d5e101e128779854ea7e729a2da634f7b6ff630c7c21f42b4f1d487da603c25c",
+      "en_sha256": "60a6280bcea0159a14671283f879648e2d8b7d1d90e0dfaafb767790afc31c31"
+    },
+    "dataList[id=40].content": {
+      "pl": "Zgłupiałaś, żeby tego słuchać? Jasne, że nie słuchałem, tylko spałem.",
+      "kr_sha256": "ffc2f6fecb990655ee592c8abbf8f14be64065ea74011e9b4aa1d70a8263a276",
+      "en_sha256": "ba4aed501191d81c09417c4bfac0f7dfff1233569aee7e2f574e23e25a447d1e"
+    },
+    "dataList[id=41].content": {
+      "pl": "Tak długie przemowy na krętej drodze… przyprawiają o chorobę lokomocyjną, panno Don Quixote.",
+      "kr_sha256": "7fa0a49d0ff252ed8b96627292b66a29d46e25639f7c38ba85c4f0922490b137",
+      "en_sha256": "82a4969b0700db7fce81b91cb3d2c253caa9e309005eda2c4c130bc54153ffea"
+    },
+    "dataList[id=42].content": {
+      "pl": "Don Quixote chyba już nawet nie słyszała utyskiwań Grzeszników; dyszała tylko ciężko z twarzą pełną wzruszenia.",
+      "kr_sha256": "9f3ab5743206afcafcc305d7fa46089e90980e4d10d81420b9b558bedf49194a",
+      "en_sha256": "d7fdbf01c955b0d45964dae04a355fcbb17f7bbf396b4a64c5646cc2a56d1cba"
+    },
+    "dataList[id=43].content": {
+      "pl": "Chlip… Kto by pomyślał, że dane mi będzie przywitać się osobiście z mości Camille’em…",
+      "kr_sha256": "2f359ac19301c6b9eb068c721a2ea10b3921ac4582a7bafb5b1900b6cf05c584",
+      "en_sha256": "f0a0b482ea40316a9ec52855ee64ebdfd09affb149c7beea1e35ba665667a8e6"
+    },
+    "dataList[id=44].content": {
+      "pl": "…Oczywiście nikt jeszcze oficjalnie nie przywitał się z tym całym Camille’em.",
+      "kr_sha256": "f176a898bbd5430e54ae0070e9a39ace37e9775ae4f54d19806b20d67a672227",
+      "en_sha256": "f86d292839a831fa333d48341839dcc841ca0bdf6f27773f560f3a18a7c2f280"
+    },
+    "dataList[id=4].content": {
+      "pl": "Teraz poznaję, to wy tak gadaliście wcześniej przed peronem Warp? Wyglądaliście na strasznie zajętych. Ach, jestem Romero.",
+      "kr_sha256": "738e9196280c4463d5bd87ba6cc2191af06bc4c1a0e5dc58f87ead6786800543",
+      "en_sha256": "5e0afdcebf072ed7c284eaf93ebf4bd785a60ee767ec6808e8e7506df25f2c3b"
+    },
+    "dataList[id=5].content": {
+      "pl": "Twoi ludzie walczyli, a ty przyglądałeś się z tyłu?",
+      "kr_sha256": "128b7bf0440eeace12998671d5e59f0c60dcf6335dd872c9eddd7132b31fb4a6",
+      "en_sha256": "7927b4932e3a794b55be95003be89dfc1c5658876cacc5d9118745fb6161cf4d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Nie od samego początku, oglądałem od połowy. I tak nie słuchają, kiedy próbuję ich powstrzymać. Poza tym wcześniej widziałem, że nie dacie się tak łatwo załatwić…",
+      "kr_sha256": "a6473400b3cf35b97cd226f6a6ca2c735b267b1c3175722bb90b8eede532ed6f",
+      "en_sha256": "4e760cecc4b63d78b26905fad956f1a692cf25921c42ae48074fcc37ee7f835f"
+    },
+    "dataList[id=7].content": {
+      "pl": "Zrozumcie ich. To nie są źli ludzie. Przy polowaniu na Krwiopijców przeszli niejedno, więc są trochę przewrażliwieni.",
+      "kr_sha256": "dacb2926885cef124d93da544dbdad2c7c1e491e5e53c07ad69672721ba7d0b3",
+      "en_sha256": "837e53cea871c2f92ee8937fffd94de244fbe7a2fd4a511000aac41024485a4a"
+    },
+    "dataList[id=8].content": {
+      "pl": "Rozumiem. Kto poluje na takie istoty, ten musi żywić wątpliwości wobec wielu rzeczy.",
+      "kr_sha256": "78b57b5a49a5e375b53643e3251d52afb92784568b0953c1f53331d470a18d44",
+      "en_sha256": "3a69f7884449e258e4b304d468987a6cebfdc3b51b4352f5e5ff48285ddfa986"
+    },
+    "dataList[id=9].content": {
+      "pl": "Właściwie po części się z nimi zgadzam. Jak na to, z czym mamy się zmierzyć, warunki udziału w obławie, które wystawiły P Corp. i Stowarzyszenie Hana, są skrajnie nierozważne.",
+      "kr_sha256": "5f8b56b8b9f44e204081639ea3f9767f3e8aa0fffc3ad0ac7a9cb5e8c0bd135b",
+      "en_sha256": "bf0ec663667d770df011ea0ca85a174c6ed8ffb1120ea70c4f0c3bf06ad6f464"
+    }
+  }
+}

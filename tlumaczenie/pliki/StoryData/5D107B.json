@@ -1,0 +1,424 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Widzę, że i między sobą nie umiecie łatwo podjąć decyzji.",
+      "kr_sha256": "2b3275f90bb147d6c709fa87d85214dd5323d100e43752e7c5cbe9738f723f29",
+      "en_sha256": "d261942328f8f8473e0d00f78a5ed4479e35d3cc48395b0d69d4b2d9ea1eafb5"
+    },
+    "dataList[id=10].content": {
+      "pl": "Nie łudź się. Nie zamierzam z tobą współpracować. Nawet teraz mam ochotę przeżuć cię powoli na miazgę.",
+      "kr_sha256": "74a334524b901852c44d7d193e225ca3d32c8bb869bbdabe84b9232f07e6b97f",
+      "en_sha256": "551f2649ef113d79a22fbbd5f120d927e5641117e08f78511a14649d40819970"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ha, ha, ha! Cóż za wspaniała mina! Nauczyłaś się wreszcie mówić jak prawdziwy wilk morski, Ishmael!",
+      "kr_sha256": "56df8597fe675932937236dd16b859896835f6a31690cf02fba8a205b24ad2e6",
+      "en_sha256": "15636632143d01be7f231a4619723b8f5f226548fe1c65eb24a1a8e7f212baa3"
+    },
+    "dataList[id=12].content": {
+      "pl": "Nie sądziłam, że zapamiętasz moje imię.",
+      "kr_sha256": "dd32608916144ed169eca03e30721ae6cc27a4a25dbd4f9a7e4b8db6eda17725",
+      "en_sha256": "27d528694c143742ca2b2cce7d08b23b35a6c8f63bd6a72a09fa07b772b63c6b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jakżebym mogła zapomnieć.",
+      "kr_sha256": "755912ba29bb6e22eb92bc95f2592162273d2dfcf4668408dc1bf61de3e96234",
+      "en_sha256": "6674998679f641d048433831765877852112cdab8d3f1a71c91b39efd3fa9c74"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tuż zanim połknął mnie ten wieloryb… wykrzykiwałaś moje imię spośród szczątków rozbitego statku. Ha. Słyszę to tak wyraźnie, jakby to było wczoraj.",
+      "kr_sha256": "c61dd105e5ecb90cef4cb3c1636bb8b7bc24bc224aed5bc39e6203e94b473b3f",
+      "en_sha256": "7109536a40efa5d3f90810b9667e8fa005a8a10a526756fab74f489e9c03210b"
+    },
+    "dataList[id=15].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=16].content": {
+      "pl": "Spojrzałam ci wtedy w oczy i choć trwało to mgnienie, wyczytałam wszystko, co miałaś w sercu.",
+      "kr_sha256": "6ef3a07428b662eaa2b1e7b00c3299a8e65771ff18b739f8184b2cc9f60b1b76",
+      "en_sha256": "b15586a50fcc809519b50e2a3e95e6c11cf0a8bc1e7fc9be1647e2ff6787b09a"
+    },
+    "dataList[id=17].content": {
+      "pl": "Czego tak bardzo pragniesz.",
+      "kr_sha256": "f0fb851063af8c7a4ff9165420a83ce29540e47d2a01f0f20fe5b5e68d241f2f",
+      "en_sha256": "16864bac64b240698e7d23606fdbfedea37e40be6fa4d6c8aedf620ca5e6994e"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ahab wielkimi krokami podchodzi do Ishmael.",
+      "kr_sha256": "04e48a62117ac577c83355279f6c26e39ed1b1ea0233c6ccca3e9cc2f2a55861",
+      "en_sha256": "67af3f52979843f02510ce33281801f695db6b43223aae5f70a0dafe5a1fb2a3"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ishmael ani myśli się uchylić. Wpatruje się w nią przekrwionymi oczami.",
+      "kr_sha256": "720fcd51e6b92c984a581892ceb9c4a77cc114858cc7e82e7a40e5da397d665d",
+      "en_sha256": "97308a26979221a505e3801e1e93b2ffc4b975463e3cd33f540de2f5f13b9ea2"
+    },
+    "dataList[id=1].content": {
+      "pl": "Nic dziwnego. Wystarczy chwila namysłu, by pojąć, że każdy mój warunek jest wam rozpaczliwie potrzebny i pasuje jak ulał.",
+      "kr_sha256": "c14e99389fc0542d8caa24d59d3dba2bccbd1f5f787918a6ddf60280d033baed",
+      "en_sha256": "367c28530469e8b8a543e10384ef996e27ac7e8a35ceb6a0344ab1538df68eca"
+    },
+    "dataList[id=20].content": {
+      "pl": "Dlatego dam ci to, czego pragniesz.",
+      "kr_sha256": "361896cd14302c9106c2c4265a5da08f6de4476258c1a1436d56368780c504a7",
+      "en_sha256": "57fae2bdfc8663f27eccdafcfcca27f280bb87c047b4e315a24461afcc738446"
+    },
+    "dataList[id=21].content": {
+      "pl": "Mówiła cicho, poufnie… i szczerze.",
+      "kr_sha256": "af1bc5a73ef69d6237265c5da8cf6a62cf18a231207897f7a67cb4c1cda2f2f5",
+      "en_sha256": "7e0ba6a23a5e836e68b23bb20543d24589f2d30ad749aa52684e77e7509dd634"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ha, ciekawe, jakie bzdury znowu wymyślisz.",
+      "kr_sha256": "55e6ebcc6a96a8d60ffd9fac67fe7b40df82ba952bced87a0af3711af61b85d5",
+      "en_sha256": "42742cc0cf0be87916caf77154cd424682e5b27177239453ef085ae9c50282e1"
+    },
+    "dataList[id=23].content": {
+      "pl": "Bo ja chcę…",
+      "kr_sha256": "cfca65b8f1e2eeb50ee741a5909e4843f8d7ca89f2575fe05a29fdf2b29eb26c",
+      "en_sha256": "530fd6edb13f3361e43154bf6360611f3c7c0e57aeec02b2730ca39cbf2b52da"
+    },
+    "dataList[id=24].content": {
+      "pl": "…mojego serca.",
+      "kr_sha256": "2a38df39829f1b685fe1966ba3b86cc5fc968ea4dd39f8ee3b39c6874a1dab3d",
+      "en_sha256": "316e66676a8fe02ab059dfd5cd40674fdb61e4de455aac5305e81165e08cb9a5"
+    },
+    "dataList[id=25].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=26].content": {
+      "pl": "Wiesz, Ishmael… Byłam pierwszą i jedyną, która widziała, jak rodzi się największe pragnienie twojego życia.",
+      "kr_sha256": "d71b1ce5510259e1d93e101292b45472c0af9a09ddd200cb4920717b38b2e6ce",
+      "en_sha256": "ffbfd2c559adf114a1fc191b79eebe96f5fb4e9d15c776f2a86163a1e9ec2edf"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ta jedna jedyna obsesja, która się wtedy w tobie przebudziła, bez litości dźgała mnie zawziętym spojrzeniem i krzykiem.",
+      "kr_sha256": "aaba96cd290b830dc5cf60ce6dd371fd05b4bf9551763e25e5696e5a235d94c3",
+      "en_sha256": "38fe682d1052d8e487a9a67beff3ffa3c8e4d54a0e970f577d002dfb72d63751"
+    },
+    "dataList[id=28].content": {
+      "pl": "Pewnie tylko dzięki niej przetrwałaś i doszłaś aż tutaj, co?",
+      "kr_sha256": "f22d958fe574d7f40c3ff6b69ff584a7021df04806031de9c90618977173a37a",
+      "en_sha256": "a15ba01f1b80e39062b970db35d4daf997c97f40945f23d97ac5e212b0d9c059"
+    },
+    "dataList[id=29].content": {
+      "pl": "Złota Gałąź, której oni szukają? Ty nawet o niej nie myślisz. Ależ skąd.",
+      "kr_sha256": "f7356252a582531069201c5b5866e9c3c96fa1a9eaebeff8e3d322b884a28279",
+      "en_sha256": "5c7b28fe9857c199665b77c9e20c72940e6ee8305e247f9d18c2d8e59adc7ac7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ale właśnie takie zdumiewające, przypadkowe sposobności zwie się przeznaczeniem!",
+      "kr_sha256": "3a214d2a1333ec48dd7fd1369324b3d2b8bcd1f3c494f86af343f3ba269debd3",
+      "en_sha256": "528bcbc5889ab75a6a1d86aef83797f69b45085a8baa58bd261cbc9a8b6d697d"
+    },
+    "dataList[id=30].content": {
+      "pl": "Bo dla ciebie to moje serce jest Złotą Gałęzią, skrzynią skarbów i złotą monetą.",
+      "kr_sha256": "68fa794cdb9d42118237ba14536396ec46b384536c6a3bd23261c058e68d6464",
+      "en_sha256": "8d02f2f1b4524731ab64127cae0f58a1061bec00185b8361bbb1d22abfe5ba58"
+    },
+    "dataList[id=31].content": {
+      "pl": "Wiedziałam. Wciąż jesteś wspaniałym marynarzem i harpunniczką.",
+      "kr_sha256": "52ed8b33efb9aabab4cb95c2aaedc9dfb19fac6f519a5cee6574e7a0a8d65853",
+      "en_sha256": "2796ef3149cb17ec04e31a8711f9b6309ac21416b56fbc4c59e0255efc7b1638"
+    },
+    "dataList[id=32].content": {
+      "pl": "Od pierwszej chwili, gdy spotkały się nasze oczy, dźgałaś mnie spojrzeniem pełnym żarliwej nienawiści, prawda? Ani na moment nie odwracając wzroku.",
+      "kr_sha256": "db6ae31b6377f03eda9e79a8b376be75ab1621c232d91eb685ea166a824d6ee8",
+      "en_sha256": "9e53d25d86ed10e7f210124a9e1c19964721c4dcad2bd5674c5e591f482fd788"
+    },
+    "dataList[id=33].content": {
+      "pl": "Doprawdy, harpun pasuje do ciebie jak do nikogo! Gdybym była wielorybem, sama oddałabym ci serce!",
+      "kr_sha256": "b4febdfdb21a4bc97c060f6ebba7dfc09a6dce95429bc51cbf24cbdd9e86efea",
+      "en_sha256": "f280ec7d9daf4eab4527753887a6d76d78ff5f54fd7df1e3302f46bf68be0b2a"
+    },
+    "dataList[id=34].content": {
+      "pl": "Oddasz mi… serce.",
+      "kr_sha256": "cce7e520b53d77f2d8f72540b133183c1a5c67840930e9c01d6e128889394380",
+      "en_sha256": "655e601753398ca1aa4df175f8b2af0368214adcb302d3b3b1d76d0a0c20c06a"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ty najlepiej wiesz, że to nie przechwałki, Ishmael! Wiesz dobrze, dokąd zmierza cała ta nagromadzona we mnie żądza!",
+      "kr_sha256": "865c0dc59aa6a4a60a0d559eeee091ad082f63a1e9132a4aa9a25082add90ae8",
+      "en_sha256": "529bce344a366cf53a0e7c5e60db009c5f0e4e98ded4a9d2fd0941698b02b083"
+    },
+    "dataList[id=36].content": {
+      "pl": "Jeśli tylko pomożesz mi rozerwać serce tego wieloryba…!",
+      "kr_sha256": "8cacfe3370f3c0fc60064ef70d8fd03ada5494bfad7b359907c3913c77615184",
+      "en_sha256": "e1359216159614498df77839a794d8a63fddb1d1a73a216165c1a1a81c3d078f"
+    },
+    "dataList[id=37].content": {
+      "pl": "…wtedy z ochotą. Oddam ci swoje życie.",
+      "kr_sha256": "d2cb59ad2f957d90c0a71ea36c65950b67468071b4bd71ea1ef760e8c3a55f5b",
+      "en_sha256": "6afeb2803bd323634e44a6800b52d2ecbc3e2c35adf73757fa4687b950756c73"
+    },
+    "dataList[id=38].content": {
+      "pl": "Wszystko jedno, jak mnie zabijesz. Przyjmę to bez słowa.",
+      "kr_sha256": "94252fa0dcc733fce1678982ebec11d93c97f43f7530a7e3f36655c04b9e0f6a",
+      "en_sha256": "0e103de9758dd74ba6f2a3a59c63d7145f000727a21a0851644a726476ae5a44"
+    },
+    "dataList[id=39].content": {
+      "pl": "Haa…",
+      "kr_sha256": "857c694ed026b201906f4fb2d4688566f720d7d3834e1d02d00e3bcabc68d8e1",
+      "en_sha256": "cbfccd52d8c040fd2d38ed55a6c0db7723fe60368c70e55c5dbf6ede13774808"
+    },
+    "dataList[id=3].content": {
+      "pl": "Najpierw musicie się nauczyć chwytać los, kiedy nadchodzi. Każdy tutejszy marynarz to wie.",
+      "kr_sha256": "8fabd37826aab27cb952f872540b69abd84e60278a710b2b5f01f91698571500",
+      "en_sha256": "e72942a7f8aec62378a32548457fb4f2391a3b0079bdbed8cd93a354415f28be"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ahab bierze harpun Ishmael i przykłada go sobie do szyi.",
+      "kr_sha256": "5022e2159a0d49e56ff6ed0efa9b8c1099996546d67cd31fa3c8c2dcdf9d50dd",
+      "en_sha256": "a39275161d775f667effa780835b4ab6395a919346f61a460e2f111de8d66025"
+    },
+    "dataList[id=41].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=42].content": {
+      "pl": "No! Nie chcesz mi przeciąć tętnicy choćby teraz?",
+      "kr_sha256": "06380b1b3c31a9e646bdf69c1d5b2f60debee5980a8185da3bdbb724afbdf797",
+      "en_sha256": "d61ff1d4e3f3d5d7f7a02bdb076b1d7ea4824ca95e330c31bd86310b1a80d3db"
+    },
+    "dataList[id=43].content": {
+      "pl": "Jeśli osiągnę cel, to proszę, o tak! Mogę ci nawet uprzejmie przekrzywić szyję, żeby tętnica była dobrze widoczna i wystawała.",
+      "kr_sha256": "0638602f72324bfa34bdc1c14bfa270512cbcf4e9737e1b1ce54e68870244793",
+      "en_sha256": "be130941c8124a13192934e205859bb8f94aaf0802d17849bf6696e9722d6539"
+    },
+    "dataList[id=44].content": {
+      "pl": "Ten ostro wyszlifowany harpun! Pewnie ostrzyłaś go co noc, myśląc, jak zabić mnie w męczarniach! Czułaś, że to twoja misja i twoje przeznaczenie! Zupełnie jak ja!!!",
+      "kr_sha256": "7a356978245df221f750f52f012a5fb13b7bc7b4af10c81c58ca5c3c7cf596d3",
+      "en_sha256": "55cf7786baea0b9930bf6e664e00fda91c9dbd92d377e29a7a35ceb6a79d575a"
+    },
+    "dataList[id=45].content": {
+      "pl": "Nikt nie rozumie cię lepiej niż ja! Tej rozdzierającej tęsknoty, tych dni pełnych nienawiści!",
+      "kr_sha256": "947883da5578a00874b239c9cfed0727f578f2c5030ea20662b19d35f01d28b3",
+      "en_sha256": "5f493f5a926129d663ae04b13790d018033ad97b322021faf17f4b51fe7f8f64"
+    },
+    "dataList[id=46].content": {
+      "pl": "Tak… Ledwo się powstrzymuję, żeby cię tu i teraz nie rozszarpać.",
+      "kr_sha256": "66faed85380a72920f03ecd000a7123ad1ffefe0a702596768c01876c3be7b71",
+      "en_sha256": "c0dea2a7aabda6423427ab4a0791e2f6b1709121ee9a12bffb7e25c2719c1c83"
+    },
+    "dataList[id=47].content": {
+      "pl": "A jednak tego nie robisz.",
+      "kr_sha256": "03b3544d732f62765d7fd39e8c182e1675ab5a27218b6349070db1ea7a8b91b7",
+      "en_sha256": "e218dd2167df5cbcb3772be6dbd27cfd8ae882d011e979e6d4e116be5a2494ad"
+    },
+    "dataList[id=48].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=49].content": {
+      "pl": "Bo za dobrze wiesz. Nawet teraz, gdy ostrze harpuna drapie meszek na mojej szyi!",
+      "kr_sha256": "da6b6fe00f0b822d200dc11daa528f784dafa0f9d66ebc4ee637c5c3cf4a4825",
+      "en_sha256": "aa956d205fd13e30368c6addd6ddcccaac145be5d1c32924ca830d437bfb1892"
+    },
+    "dataList[id=4].content": {
+      "pl": "Uch…",
+      "kr_sha256": "d77446cc87f8c55bae06a71624ad15a218c4ee4adea0b46cad10e46d1e290c6b",
+      "en_sha256": "06291b224a144910230c82e405033b9c44430e653d65e3e83990a7a1576c2cdd"
+    },
+    "dataList[id=50].content": {
+      "pl": "Wiesz, że jesteś za słaba, żeby mnie zabić.",
+      "kr_sha256": "a1581405887654f22c318bcb012a189b679cc4654777f7439c8b378b6cdfa974",
+      "en_sha256": "1df462d7c9da2f7e99df63ccb98fdc5c9a83250278aecac720b1886841b2948f"
+    },
+    "dataList[id=51].content": {
+      "pl": "Biedna, a do tego bystra… Za dobrze znasz swoje miejsce.",
+      "kr_sha256": "b50f48fc8317e87a7e8a2be9fafcb867a68a59e3e0af9cb12253ef37dbc6af3e",
+      "en_sha256": "f3b9c3275691b38ef4d9d79bf3b33e169a4a43b1df873f57331b954ad7ccf171"
+    },
+    "dataList[id=52].content": {
+      "pl": "Całe szczęście, że nie jesteś żałosnym marynarzem, który przez głupotę odtrąca okazję, co sama wpada mu w ręce.",
+      "kr_sha256": "2b9875b5b805e971d1b488154ebf3c8ca68fbbfe083d8b56cfbe1420054c5cc8",
+      "en_sha256": "2edfc3f4a393aadba8a703fec9e6b8fd587d0b70f315d3fcf0f99ce5070d0e9b"
+    },
+    "dataList[id=53].content": {
+      "pl": "Byle tylko zabić Bladego Wieloryba, byle skończyć z nim własnymi rękami… co będzie ze mną potem, nie ma znaczenia.",
+      "kr_sha256": "5970e4c77e027fea662ad6ddee245ed55dc15b755895f01644ef971ecc5ac405",
+      "en_sha256": "f391247d3e417bfb9d043b3006f9871ad394e90eec2ee019444228576f038b5f"
+    },
+    "dataList[id=54].content": {
+      "pl": "Przebij serce, które samo wpada ci w ręce, Ishmael.",
+      "kr_sha256": "79c7e9aba637b9f68e3a98063750f4f31503fab907d2d68da07fc11be5d5a727",
+      "en_sha256": "1654fd265adbad7618eaaf558976b82b1b52f06c9c765cba8118abbb197a9198"
+    },
+    "dataList[id=55].content": {
+      "pl": "Wtedy wszystko we mnie się dopełni. Co potem, nie ma znaczenia.",
+      "kr_sha256": "1492aa0e596f0040cc5b8a8f4915bee66e6cd84710d4f1a216c372ef6e3c8854",
+      "en_sha256": "022e16e84b8cf25b7a9de11ac197c38088bf9371334defe5107b184acf249202"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ha… ha, ha… ha…",
+      "kr_sha256": "8ac04134c5716592678b335f449f871967ddea1557c50ef58073a85acdf9538c",
+      "en_sha256": "a585c0695cb9df5ba6bc498445b0e081c014a4c6a9dadf270cc2dc5acdc47612"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ishmael śmiała się i śmiała.",
+      "kr_sha256": "2e907eaa0cafa03b2396652e9c57540482585f3351b6734573ecb4db6a1944f7",
+      "en_sha256": "8c021793eaf9505d2b8251dac44d816e47bdb65f3670fe1204d692cd4206fbb2"
+    },
+    "dataList[id=58].content": {
+      "pl": "Nie ciskała jadowitymi docinkami, jak wobec nas, ani nie odpowiadała chłodną, rozsądną krytyką.",
+      "kr_sha256": "67b57801520df3366f42744e5303d132cbfab4a174a565b4e74262c5eb76dc2a",
+      "en_sha256": "72db099f858db6eb49ab6c5806cdefe615aff9f82b21f4d7a2138ee258ec87c4"
+    },
+    "dataList[id=59].content": {
+      "pl": "Tylko śmiała się z szeroko otwartymi ustami, nie odrywając wzroku od źrenic Ahab.",
+      "kr_sha256": "5056de3ead0d02d04e1f6470855ed088c1a3dda571dad5b23c5c8b5e93a166f3",
+      "en_sha256": "4216672ace82dc1d389d51bbdb48edaa3736e379ffc5f077b35b2b285560b208"
+    },
+    "dataList[id=5].content": {
+      "pl": "Sinclair lekko się wzdrygnął.",
+      "kr_sha256": "f0a7a8764554de755ad5131110b3e11f4376edbc4e611b405c30b9a1d2df62e6",
+      "en_sha256": "565a9f249da29496c0987faf8671822c58a554f804f674a6642e72e6891bb983"
+    },
+    "dataList[id=60].content": {
+      "pl": "Tak, dobre spojrzenie…",
+      "kr_sha256": "0d9521fa81bdd1a62aeef0fe6e8ad5e8a0ca789394fb305fc9d6faf69a498440",
+      "en_sha256": "9cec5a8a6cf580ef16f52f515505964238796c9199dc3a75ff8d5e637e82f33f"
+    },
+    "dataList[id=61].content": {
+      "pl": "Już widzę twoją odpowiedź. W głowie już ją usłyszałam.",
+      "kr_sha256": "f48282e8c0c1811d689f4d7a41429a3471cddd5604eb00c28fd112db0d4027d0",
+      "en_sha256": "7f176c3f6538171ea3054c700388020a3b5ad61ba5686cec4cdff60338ce0d02"
+    },
+    "dataList[id=62].content": {
+      "pl": "Tak… Miłego ostatniego rejsu, Ahab.",
+      "kr_sha256": "365b7db04358441e51885bcd9a21caee0f1aaafa4eb20a310514c2f9ce9ddd50",
+      "en_sha256": "42ffa191d1ed3b489b284f2328fadfa8417a0a5be3a2c80c15768ab8595209a1"
+    },
+    "dataList[id=63].content": {
+      "pl": "I przeżyj, choćby za cenę wszystkiego, aż to serce pęknie.",
+      "kr_sha256": "ddc87e1f83eaf0387639bb76f24f3112cefd79ff72e2590babd563a88e07a884",
+      "en_sha256": "b51a18d17c25bbb6db2d857c9ba6dd078e38dbc4be8eea14e134e260b1a382ba"
+    },
+    "dataList[id=64].content": {
+      "pl": "A kiedy już się tak dopełnisz, z radością cię zatłukę.",
+      "kr_sha256": "9afc1a5539ba60106073114bff3aa19bd4b0d29b4bb71db8e6f54241800131a5",
+      "en_sha256": "aff7b93bd753bc72b397ce60e770c0721aba5533c5e8542823070b454689d056"
+    },
+    "dataList[id=65].content": {
+      "pl": "Ha! Ha, ha, ha, ha!!",
+      "kr_sha256": "a317090b0d15e369fda889c614e3748679417571efaca541cb0061814e16ac58",
+      "en_sha256": "0303b097dfc38a28966f73e5e812fc6e0cf27d81c3ab949bc87a31838b51340f"
+    },
+    "dataList[id=66].content": {
+      "pl": "Tak, właśnie tak powinien patrzeć wilk morski, który ma cel!",
+      "kr_sha256": "38e470b754a9b5e595d0560af1f481e67553ba84be4b536d3f75d7e8709a3bf4",
+      "en_sha256": "9b2bec662b7accdf7bad1bbab19bbdb7b025bbeee05e63bd21bd2f652e27200a"
+    },
+    "dataList[id=67].content": {
+      "pl": "Nie zawiodę cię, Ishmael. Będę sercem, które warto przebić: trzepoczącym i plującym krwią gorętszą niż u wieloryba lawowego.",
+      "kr_sha256": "09a6590d6d39df838e29bc586798377d518a4b025f59422e3bd032db8d2babb6",
+      "en_sha256": "14cba0b136c6322dd23841596008114ecb4ed0d5c846a06724646e72129fc252"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ha, ha, ha, ha!!",
+      "kr_sha256": "dca50701e46d4b40d6593760158fb555adc075323e8580c1dff694452e02dbf8",
+      "en_sha256": "5592965efb8780b7ac01bfacd0c6c22ebc3a2c3e6b231d2b564f8b0b9994b50d"
+    },
+    "dataList[id=69].content": {
+      "pl": "W ich śmiechu było coś tak przerażającego, że ani Grzesznicy, ani ja nie śmieliśmy się wtrącić.",
+      "kr_sha256": "1d4bd2692978f4fab28ceddda46ec8900971783173142b45c7fdd89e4322ce92",
+      "en_sha256": "69cf8971bb35e469c496d598424618606d71c04d4b3addfaf58b02f9bc083294"
+    },
+    "dataList[id=6].content": {
+      "pl": "Przypadkiem omal nie zmiażdżyły nas na naszych oczach inne statki.",
+      "kr_sha256": "e20fe35d739a4b757500a50f43af7ff3f0e8aec8c275800f88d8738937ce66d7",
+      "en_sha256": "3ca3276b5d0c3da9018446c8985108e0b3f2a4815cb16e17f834ce5fccf15dbc"
+    },
+    "dataList[id=70].content": {
+      "pl": "Pomyślałem też, że te dwa śmiechy są do siebie bardzo podobne.",
+      "kr_sha256": "c1d94e229919f0135d6d952133f2000dcffdc3857f09829c3be4486bfb89b39e",
+      "en_sha256": "ee35f423cacd8dc252c927e9269f42a0fe9e92cd4a20075d106a3ac353cae711"
+    },
+    "dataList[id=71].content": {
+      "pl": "Tak bardzo, że nie dało się rozróżnić, który głos należy do Ishmael, a który do Ahab.",
+      "kr_sha256": "b39f235dceaf356d2239b52ff13e6817ab6a5bf31070f07e675a5824da2d76ce",
+      "en_sha256": "a311c0eea911538a4ecea9300c1aa3b4408ea31331f9c63c7cd469a520f45a70"
+    },
+    "dataList[id=72].content": {
+      "pl": "Co wtedy pomyślałem… sam dokładnie nie wiem.",
+      "kr_sha256": "ba6568c3b312f38d94443a51245ce7188f83ff436597bb9b45cdbda3e07e2684",
+      "en_sha256": "ab8d070b9ab0f22719580bdc2255e01b48a6629c84e5ab1e31ecbbefeaf7ac1d"
+    },
+    "dataList[id=73].content": {
+      "pl": "Nie mieliśmy żadnego sensownego wyjścia, ale może ja…",
+      "kr_sha256": "abf021d48401389fe2e789b789ce1dd203652ceacc55599dda45076c52d11847",
+      "en_sha256": "e316d89cf93741c38e2266304396ba6d7e35fbf405df8028a01e1fc4e832e5e5"
+    },
+    "dataList[id=74].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=75].content": {
+      "pl": "…miałem nadzieję, że Ishmael tę propozycję odrzuci.",
+      "kr_sha256": "69f2a0db3dbc3d85ccd2fac308342db950110fc94422c70e5ea728b7d7e27323",
+      "en_sha256": "fe376afedb4d7658dba9c141fee1975b97a1536b5a4c3b0de053e6b97af5c150"
+    },
+    "dataList[id=76].content": {
+      "pl": "Podobno płyniecie z nami do serca?",
+      "kr_sha256": "df8751d32a234cbea05b9f9a678ba6f5cd673937016f9741254cc2627047a69e",
+      "en_sha256": "4fdb64d540b55ce0c9a25120886836ae80847a9ce75b3918237d96f890f26244"
+    },
+    "dataList[id=77].content": {
+      "pl": "To dodaje otuchy. Tacy żwawi ludzie, bez śladu bieli, z nami na pokładzie.",
+      "kr_sha256": "1df01bc32385a760bac2809c6473f88b10709a0eb16b7380aa3e36d363c230cd",
+      "en_sha256": "be0f78b6f61e4f4d80e00c18caad3f7a1f0941208fbe55640cc1ee1e23024ee0"
+    },
+    "dataList[id=78].content": {
+      "pl": "A… właśnie, czemu wam nic nie jest?",
+      "kr_sha256": "dcff1bab273d2bf64170bb065a2b02e47cbbc4f8a6f03a89c13a9799f7ac4d61",
+      "en_sha256": "bef9ef96d019448fb14de5bd2a158bbf03837ae504e1d248503a967439671fdb"
+    },
+    "dataList[id=79].content": {
+      "pl": "Jak to możliwe, że ten Blady Wieloryb nic wam nie robi?",
+      "kr_sha256": "0082cab8b692187809b7caf981365dbfbef69da280ca4f78ff0cad639c809fc1",
+      "en_sha256": "a381a0f6e27c987fc760a4b06c572d1a8588398d3938217bfc38ae733742570e"
+    },
+    "dataList[id=7].content": {
+      "pl": "Przypadkiem trafiliśmy na statek z powieszonymi syrenami, przypadkiem fala przyniosła wieloryba i jego produkty uboczne…",
+      "kr_sha256": "82631c6a98c1885455b10fe31c7d7950cea59767c446522a22a6bc97172882f2",
+      "en_sha256": "2ac0d8e5ffe3486648a5439f630605968ff33b6e5026683dd63909b8a982bb49"
+    },
+    "dataList[id=80].content": {
+      "pl": "Starbuck pytał z wyraźnym zaciekawieniem.",
+      "kr_sha256": "72ae7e2a4927256798dda7030f2d7413998574c368c16f55edac93ddb0409ff4",
+      "en_sha256": "d91d702260b4ff950e166c4415221d5b95e4f2727e4031e2cd14e14610dfd4c5"
+    },
+    "dataList[id=81].content": {
+      "pl": "Otóż! Mmf…?!",
+      "kr_sha256": "b2563d610e775b1a75b1b36359a770c9f245c4d9036f5f41c8dc56e5a085e5ac",
+      "en_sha256": "ae3dce817447e788ccefe999277471d5b5e1456576e237d26a7b823af1571b99"
+    },
+    "dataList[id=82].content": {
+      "pl": "…Tak jakoś wyszło. Mieliśmy szczęście, powiedzmy.",
+      "kr_sha256": "ef24c7d97cd6742e939287f6bd2566b15a70c72eaecc261fdb3f8f8935aa3890",
+      "en_sha256": "eae55e7c7169b2ca2a2f1239d13ac5ad82cf3febb5c539b329c471b2da4fdab9"
+    },
+    "dataList[id=83].content": {
+      "pl": "Gregor jakoś to zbył. I przy okazji zatkał usta Don Quixote.",
+      "kr_sha256": "cf439f5c51dcdf0d0d14cbe04dcda2c95d699982136dc02437dcc0cd96f84586",
+      "en_sha256": "2b4ea2d13f2c61aa68a0d490294e4d52fc5c5e443f3ffe2814e4b8c1565ef511"
+    },
+    "dataList[id=8].content": {
+      "pl": "Wszystkie te przypadkowe chwile musiały mignąć Grzesznikom przed oczami.",
+      "kr_sha256": "d3dbb964eb9f2f9fbac388441214b9170381927e1260de64d31a4572d9e49119",
+      "en_sha256": "526f45777d5c18415a10d62f4aea957b92a7baa04e89eaf880a5798696390a1d"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ten twój ton, jakbyś wszystkich przenikała na wylot, wcale się nie zmienił.",
+      "kr_sha256": "d4766347038a4277854e4cf50fcf902f2a03be19b642c913f9ed6ec77800a3ba",
+      "en_sha256": "5495d1c0ce5fbcb6e6b637caa4127948edbe38128fc0db357d024ce16a4a438f"
+    }
+  }
+}

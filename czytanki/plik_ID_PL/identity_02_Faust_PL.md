@@ -1003,30 +1003,30 @@ Gdy sojusznik z pierwszą kolejnością przydziału trafi krytycznie Umiejętno�
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** A night before a battle is always so silent. Ah, and the moon has waxed full tonight, too.
-- **Poranne powitanie:** Good morning. This is an opportune time for a modest meal and a warm cup of tea. There is no need for urgency.
-- **Popołudniowe powitanie:** I plan to postpone my noon training until next time. I... believe that it is best that I review my book of techniques to ensure that I have not left anything behind.
-- **Wieczorne powitanie:** The pale moon glimmers white. With no trace of shadows, bright. Now is the time most apt.
-- **Rozmowa 1:** I once trained my precision by casting the red plum petals under the starry sky... and rending them before they hit the floor. The sight of scattering red petals was... I daresay that it was quite beautiful. I witness that beauty still, from time to time. The only difference is that the petals are more liquid than solid.
-- **Rozmowa 2:** Obsession with the blade is a shared passion among those who are a part of the Lineage. But I believe that I am past the stage of learning via muscle memory. Now, I train with my mind.
-- **Rozmowa 3:** Witness the whirling arc of the blade. Does it not resemble art beyond the realms of martial techniques? Let the sky be the paper upon which my blade draws an arc that breaks not... Ah, I seem to have lost myself for a moment.
-- **Rozmowa po synchronizacji 1:** After going through so much trouble to advance before our gates under the cover of night... is this all you could muster, Kurokumo Clan? You scatter so helplessly.
-- **Rozmowa po synchronizacji 2:** They will not, to their last moments of consciousness, understand that they have become naught but red petals blowing in the wind. Though our tools are much alike, I remain a step above them still.
-- **Bezczynność:** You may remain still all day. I shall converse with the moon.
-- **Synchronizacja:** This is a good night to engage in a dance of blades. Particularly exquisite are the flowers blossoming from the tip of a moon-dipped blade. Why not go and appreciate the petals?
-- **Wybór do składu:** So we march.
-- **Wejście na etap:** Let the flowers bloom.
-- **Wybór w walce:** Are you enjoying yourself?
-- **Rozpoczęcie ataku:** Scoundrels.
-- **Przełamanie wroga:** Let it blossom.
-- **Przełamanie:** Mmm.
-- **Pokonanie wroga:** Like a bed of flowers.
-- **Własna śmierć:** So... the red plum blossom... blooms from me all the same...
-- **Udana próba:** No cause for it to be amiss.
-- **Nieudana próba:** It was fated to be amiss.
-- **Zwycięstwo:** I have cast the unsightly flowers from here. Let us see where we will now reside.
-- **Zwycięstwo EX CLEAR:** When the flowers wither, a new tree shall take root here. It will grow to be a pillar that will protect our home. I am certain of that.
-- **Porażka:** We are... wanderers without destinations. Seeds without soil to take root in... When will our home be found?
+- **Pozyskanie Tożsamości:** Noc przed wyprawą zawsze jest cicha. A w dodatku… księżyc właśnie wezbrał w pełni.
+- **Poranne powitanie:** Dzień dobry. Dobra pora na skromny posiłek i filiżankę ciepłej herbaty. Nie ma potrzeby się spieszyć.
+- **Popołudniowe powitanie:** Południowy trening odłożę na później. Lepiej teraz… przejrzeć księgę technik miecza i sprawdzić, czy czegoś nie pominęłam.
+- **Wieczorne powitanie:** Księżyc lśni bielą. Jasno, bez cienia. Teraz jest właściwa pora.
+- **Rozmowa 1:** Ćwiczyłam kiedyś sztukę cięcia płatków czerwonej śliwy rzuconych w powietrze. Czerwone płatki wirujące na wszystkie strony były doprawdy piękne. I dziś nieraz oglądam ten piękny widok. Choć jest nieco bardziej płynny.
+- **Rozmowa 2:** Obsesja na punkcie miecza łączy każdego, kto należy do Rodu… Ale czas nauki ciałem mam już za sobą, więc teraz ćwiczę umysłem.
+- **Rozmowa 3:** Czy patrząc na bieg ostrza, nie ma pan czasem wrażenia, że to bardziej dzieło sztuki niż technika walki? Płynnie, bez przerwy, na niebie jak na płótnie… Ach, no proszę. Na chwilę dałam się ponieść wyobraźni.
+- **Rozmowa po synchronizacji 1:** To wszystko, Kurokumo? Jak na hołotę, która pod osłoną nocy zajęła teren pod samym naszym progiem, rozpraszacie się nader niedbale.
+- **Rozmowa po synchronizacji 2:** Nawet nie pojmą, że sami stali się płatkami na wietrze. Wszyscy używamy tego samego narzędzia, “miecza”, a różnica klasy jest aż tak wyraźna.
+- **Bezczynność:** Może pan nie ruszać się cały dzień. Porozmawiam jeszcze z księżycem.
+- **Synchronizacja:** Dzisiejsza noc sprzyja tańcowi mieczy. Kwiaty rozkwitające na czubku ostrza, w którym odbija się księżyc, to widok przedni. Może pójdziemy podziwiać kwiaty?
+- **Wybór do składu:** Wyruszamy, jak widzę.
+- **Wejście na etap:** Pozwólmy kwiatom rozkwitnąć.
+- **Wybór w walce:** Dobrze się pan bawi?
+- **Rozpoczęcie ataku:** Hołota.
+- **Przełamanie wroga:** W pełnym rozkwicie.
+- **Przełamanie:** Hm.
+- **Pokonanie wroga:** Niech zakwitnie.
+- **Własna śmierć:** Czerwona śliwa… i we mnie… zakwita… jak widać.
+- **Udana próba:** Nie było powodu, by coś poszło nie tak.
+- **Nieudana próba:** To, że coś się psuje, też jest nieuniknione.
+- **Zwycięstwo:** Rozproszyłam niesforne kwiaty. Rozejrzyjmy się teraz za miejscem, gdzie zamieszkamy.
+- **Zwycięstwo EX CLEAR:** Kwiaty przekwitną, a w tym miejscu wykiełkuje nowe drzewo. Nie ulega wątpliwości, że wyrośnie z niego pień, który obroni nasz dom.
+- **Porażka:** Jesteśmy… tułaczami bez celu, nasionami, które nie spadły na ziemię… Kiedy wreszcie zapuścimy korzenie?
 
 ### 00 Butler Wuthering Heights — Faust
 
@@ -1127,30 +1127,30 @@ Gdy 1 Sojusznik z najniższą Poczytalnością trafi wroga z 5+ [Zatonięcie], o
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Excuse me. Here is a cup of afternoon tea, courtesy of this house. Please, enjoy your time here.
-- **Poranne powitanie:** We have prepared a simple spread of custard and a glass of wine for your breakfast. Please relax and enjoy; a cup of black tea will be provided after this meal.
-- **Popołudniowe powitanie:** This manor rarely gets any sunlight. Fuel has been added to the wood stove as per Chief Butler Outis' orders. Warm yourself by the flame, if you will.
-- **Wieczorne powitanie:** A warm, thick duck-down bedding has been prepared in anticipation of the cold. Please have a restful night. We must depart to join a meeting regarding a hunt.
-- **Rozmowa 1:** Chief Butler Outis converses day and night with the Mistress in our stead. Some nights, her communication with the mistress lasts until sunrise.
-- **Rozmowa 2:** You may hear some... commotion coming from the basement. The Butlers are training in preparation for the hunt; please do not allow the sounds of clashing metal to worry your mind.
-- **Rozmowa 3:** This tea is prepared using leaves delivered to this location by the Devyat' Association, which are then infused directly without being broken. It would be no hyperbole to say that this tea variety represents the utmost excellence of Wuthering Heights that has been passed down through the generations.
-- **Rozmowa po synchronizacji 1:** Ah, has the noise disturbed you? Our sincere apologies. An uninvited guest had appeared on the premises... and it took the Butlers quite the effort to persuade them to leave the premises. Please, do understand.
-- **Rozmowa po synchronizacji 2:** Naturally, any and all damages or stains incurred in response to the uninvited guests will be taken care of by the excellent cleaning-expert Butlers of this manor. There is no need for the Master to worry; it will all be returned to as it was before.
-- **Bezczynność:** ... If my presence disturbs your deliberation, then the room will be vacated for your sole use.
-- **Synchronizacja:** ... Come this way, dear guests. For any and all uninvited guests, though we sincerely apologize for this impudence, we must ask you to immediately vacate the premises.
-- **Wybór do składu:** Always ready to be summoned.
-- **Wejście na etap:** Faust will receive the guests.
-- **Wybór w walce:** Is something not to your liking?
-- **Rozpoczęcie ataku:** ... This way, please.
-- **Przełamanie wroga:** How ill-mannered.
-- **Przełamanie:** Hup...
-- **Pokonanie wroga:** Please vacate the premises. Immediately.
-- **Własna śmierć:** My deepest apologies, Lady Outis, Mistress. I have failed to complete my... duties...
-- **Udana próba:** Effortless.
-- **Nieudana próba:** These deficiencies were unexpected...
-- **Zwycięstwo:** The uninvited guests have been properly taken care of. A few possible points of failure for the hunt have been identified. They will be addressed.
-- **Zwycięstwo EX CLEAR:** A perfect response. Let this success inspire us to lead the Chief Butler's hunt to victory.
-- **Porażka:** My most sincere apologies; our response was far from acceptable. ... I shall try my utmost to not disappoint you.
+- **Pozyskanie Tożsamości:** Pozwolę sobie przeszkodzić. Oto popołudniowa herbata przygotowana przez nasz dom. Życzę miłego odpoczynku.
+- **Poranne powitanie:** Na śniadanie przygotowaliśmy skromny krem custard i wino do niego. Po posiłku podamy także czarną herbatę, proszę więc delektować się spokojnie.
+- **Popołudniowe powitanie:** Do tej rezydencji rzadko zagląda słońce. Zgodnie z poleceniem pani Outis mocniej rozpaliłam w piecu. Proszę podejść bliżej i się ogrzać.
+- **Wieczorne powitanie:** Polecono przygotować pościel z kaczym puchem, która dobrze chroni przed chłodem. Zatem życzę spokojnej nocy. Nas wezwano na naradę w sprawie polowania.
+- **Rozmowa 1:** Pani Outis wiele rozmawia z jaśnie panią w naszym imieniu. Bywa, że ta rozmowa ciągnie się bez przerwy aż do następnego dnia.
+- **Rozmowa 2:** W piwnicy może być dziś… nieco głośno. Butlerzy będą zgrywać się przed polowaniem, proszę więc się nie niepokoić, gdyby dobiegał stamtąd szczęk ostrzy.
+- **Rozmowa 3:** Herbatę parzymy z liści najwyższej klasy, dostarczanych przez Stowarzyszenie Devyat', w sposób, który ich zupełnie nie kruszy. To gatunek, który od pokoleń, nieprzerwanie, reprezentuje Wuthering Heights.
+- **Rozmowa po synchronizacji 1:** Ach, czy było nieco głośno? Przepraszam. Tym razem nieproszony gość okazał się dość krewki… więc wyprowadzenie go sprawiło nam pewną trudność. Proszę o wyrozumiałość.
+- **Rozmowa po synchronizacji 2:** Rzecz jasna, wszelkie zniszczenia i plamy powstałe przy przyjmowaniu nieproszonych gości usuną znakomici Butlerzy tej rezydencji, którzy odpowiadają wyłącznie za czystość. Pan nie musi się niczym martwić. Wszystko wróci do stanu sprzed zdarzenia.
+- **Bezczynność:** …Jeśli przeszkadzam panu w rozmyślaniach, oddalę się na chwilę.
+- **Synchronizacja:** …Goście, proszę tędy. Z całym szacunkiem, ci, których nie zaproszono… muszą niezwłocznie przejść procedurę opuszczenia terenu.
+- **Wybór do składu:** Zawsze na wezwanie.
+- **Wejście na etap:** Faust przyjmie gości.
+- **Wybór w walce:** Czy coś panu nie odpowiada?
+- **Rozpoczęcie ataku:** …Proszę tędy.
+- **Przełamanie wroga:** Cóż za brak manier.
+- **Przełamanie:** Hp…
+- **Pokonanie wroga:** Proszę niezwłocznie opuścić teren.
+- **Własna śmierć:** Przepraszam… pani Outis, jaśnie pani. Powierzonego mi zadania…
+- **Udana próba:** To proste.
+- **Nieudana próba:** Nie sądziłam, że wciąż mam braki…
+- **Zwycięstwo:** Nieproszeni goście zostali obsłużeni. Do polowania w tamten dzień wciąż jednak czegoś brakuje. Uzupełnię to.
+- **Zwycięstwo EX CLEAR:** Przyjęcie bez zarzutu. Z takim rozpędem… doprowadzimy do sukcesu także polowanie, które planuje Chief Butler.
+- **Porażka:** Przepraszam. Wygląda na to, że w obsłudze wystąpił problem. …Następnym razem dołożę wszelkich starań, by nie przysparzać panu zmartwień.
 
 ### 000 Szef Biura MultiCrack — Faust
 
@@ -1265,30 +1265,30 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładunek] zabije wroga, zyskuje 3 Licz
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** While there are numerous deficiencies and points of failure to this plan, Faust will hone it into utter, unfailing perfection.
-- **Poranne powitanie:** An arm can always be spared for a cup of coffee in the morning. There are three more arms to utilize, after all.
-- **Popołudniowe powitanie:** Please remember to submit the receipts after using a corporate credit card. This Office may no longer provide a lunch budget should the employees continuously fail to submit their receipts.
-- **Wieczorne powitanie:** The prosthetic body does not feel muscular pain, even if it were to be put to work from sunrise to sunset. ... However, a regular maintenance may be needed to prevent creaking.
-- **Rozmowa 1:** If you would ever consider replacing more parts of your body than your head with prostheses, a good recommendation would be the Tres Association certified G10 model prosthetic legs. A high-performance ambulatory apparatus is very useful for making oneself scarce from high-risk situations.
-- **Rozmowa 2:** The WARP train round trip ticket has been purchased via private funds, with Faust reserving a first class seat. I do not yet know why the first class ticket has been purchased instead of the economy class ticket; however, Faust must know of the reason.
-- **Rozmowa 3:** A whole-body prosthetic has been considered, yes. ... However, the upgrade budget for higher-quality prosthetics and the related risks were too significant to be followed through. Faust believed it would be more efficient to slowly upgrade this body toward an increasingly stronger partial prosthetic.
-- **Rozmowa po synchronizacji 1:** A greatsword of this size can be wielded by any individual as long as they possess sufficient budget, enough time to acclimatize, and the work of a trusted workshop. Of course, it is up to each individual as to what kind of combat style they wish to employ.
-- **Rozmowa po synchronizacji 2:** Prosthetic bodies are rarely installed with pain receptors. Therefore, Fixers such as ourselves who utilize prosthetic bodies do not fear pain or injury. ... It is much more expensive to fix a prosthetic than it is to heal flesh, however.
-- **Bezczynność:** To summon someone and not address them is a highly inefficient action.
-- **Synchronizacja:** The contract target has been taken care of. The meticulous preparation for this contract expedition has certainly borne fruit.
-- **Wybór do składu:** All preparations have been made. Let us depart.
-- **Wejście na etap:** Model 40Y-3 fully charged. Ready for deployment.
-- **Wybór w walce:** Have you forgotten the plan?
-- **Rozpoczęcie ataku:** Attack range confirmed.
-- **Przełamanie wroga:** Efficiently...
-- **Przełamanie:** Eee…
-- **Pokonanie wroga:** ... dispatched.
-- **Własna śmierć:** I have... insurance...
-- **Udana próba:** As per Faust's calculations.
-- **Nieudana próba:** There was an error.
-- **Zwycięstwo:** A predictable victory, guided by Faust's knowledge.
-- **Zwycięstwo EX CLEAR:** This contract was completed far ahead of schedule. A majority of credit would go to Faust and my expertise, but your effort was at an acceptable level as well.
-- **Porażka:** This expedition was a failure. Expeditious retreat and prosthetic replacement are necessary before we prepare for the expedition once again.
+- **Pozyskanie Tożsamości:** Ten plan ma liczne wady, ale Faust sprawi, że z dziurawego jak sito stanie się bez skazy.
+- **Poranne powitanie:** Na poranną kawę zawsze mogę wygospodarować jedną rękę. W końcu zostają mi jeszcze trzy…
+- **Popołudniowe powitanie:** Jeśli płacili państwo kartą biura, proszę koniecznie oddawać paragony. Jeśli nadal będą ginąć, zmienię zasady i lunch będą państwo opłacać z własnej kieszeni.
+- **Wieczorne powitanie:** Proteza nie boli, choćby pracować do zmierzchu. …Choć gdy zacznie skrzypieć, trzeba będzie oddać ją do serwisu.
+- **Rozmowa 1:** Jeśli rozważa pan protezę jeszcze czegoś poza głową, polecam protezy nóg model G10 z certyfikatem Stowarzyszenia Tres. Z dobrymi nogami i pan zdoła szybko uciec, gdy zrobi się niebezpiecznie.
+- **Rozmowa 2:** Bilety na pociąg Warp w obie strony opłaciłam z własnych pieniędzy. “Faust” zarezerwowała pierwszą klasę. Nadal nie wiem, czemu pierwszą, a nie drugą. Ale “Faust” zapewne wie.
+- **Rozmowa 3:** Rozważałam też protezę całego ciała… ale nie byłam w stanie udźwignąć kosztów i ryzyka wymiany na lepszą, więc z niej zrezygnowałam. Zdaniem Faust bardziej efektywne jest stopniowe ulepszanie protez częściowych, które łatwo wymienić.
+- **Rozmowa po synchronizacji 1:** Wielkim mieczem tych rozmiarów może władać każdy. Wystarczą pieniądze, trochę czasu na oswojenie i zaufany Warsztat, a można nim wywijać z dnia na dzień. Oczywiście jaki styl walki się z nim obierze, to już sprawa indywidualna.
+- **Rozmowa po synchronizacji 2:** Ciało zastąpione protezami w większości nie czuje bólu. Dlatego my, Fikserzy z protezami, nie boimy się cierpienia ani ran. Choć kosztuje to więcej niż zwykłe leczenie.
+- **Bezczynność:** Zawołać, a potem bez słowa zniknąć. Nieefektywne zachowanie.
+- **Synchronizacja:** Cel zlecenia zneutralizowany. Skrupulatne przygotowania do tego zlecenia wyjazdowego znów się opłaciły.
+- **Wybór do składu:** Przygotowania zakończone. Ruszajmy.
+- **Wejście na etap:** Model 40Y-3 naładowany. Gotowa do walki.
+- **Wybór w walce:** Zapomniał pan o planie?
+- **Rozpoczęcie ataku:** Zasięg ataku potwierdzony.
+- **Przełamanie wroga:** Efektywnie…
+- **Przełamanie:** Ech…
+- **Pokonanie wroga:** …Zneutralizowany.
+- **Własna śmierć:** Jestem… ubezpieczona…
+- **Udana próba:** Zgodnie z obliczeniami Faust.
+- **Nieudana próba:** Wkradł się błąd, jak widzę.
+- **Zwycięstwo:** Takie zwycięstwo to rzecz oczywista. Działaliśmy przecież zgodnie z wiedzą Faust.
+- **Zwycięstwo EX CLEAR:** Zlecenie wykonane przed terminem. To zasługa wybitnych zdolności moich i “Faust”, ale i państwa wysiłki nie były najgorsze.
+- **Porażka:** Wyprawa zakończyła się porażką. Po odwrocie trzeba wymienić uszkodzone protezy i przygotować się od nowa.
 
 ### 000 LCE E.G.O:: Gwiazda Płomiennego Kwiatu — Faust
 

@@ -1,0 +1,614 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Yhh…",
+      "kr_sha256": "dc3eb6a000b381c6d2804d01bb47d1ac435846917fdee8f132f3867c73498942",
+      "en_sha256": "06291b224a144910230c82e405033b9c44430e653d65e3e83990a7a1576c2cdd"
+    },
+    "dataList[id=100].content": {
+      "pl": "…Czego się gapisz?",
+      "kr_sha256": "9cc0f1efd2fc22a6b603600703d59bf15dfed9f7a564a63b64bca4be0d55d3e0",
+      "en_sha256": "1666503b522c5729884f125738bffd45b4132043a1cbbef65eab979d25fb6dcd"
+    },
+    "dataList[id=101].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=102].content": {
+      "pl": "Daj mi skrzypce! Chcę skrzypce!",
+      "kr_sha256": "814e1fdcda5ede71f5fa5ba1e1e0c03c7fffd76271b99c3a83a795dc9bc511ce",
+      "en_sha256": "947491fbbb7b050d53e4b2b45f416b6fe9047edd5404cde9e24bec2fc39e0fc9"
+    },
+    "dataList[id=103].content": {
+      "pl": "Tato, a czemu on był na ulicy?",
+      "kr_sha256": "9ad25ca2919ac8f3d959cce37a9a352e8bb7feff0bb522a21cd5bae465667196",
+      "en_sha256": "f679fffcd6364362cb77d3da1541163069c2eb95523c8465b20d3b8341446c69"
+    },
+    "dataList[id=104].content": {
+      "pl": "Bo ten biedak nie ma nikogo.",
+      "kr_sha256": "9f77f73816bfa6ac5323c6b103bfc620442908af8873e1a36434e68787279c0a",
+      "en_sha256": "4c7981b8a94ae8b02789a7edb7f55296fc0093bcef2858cdcaa304d8cddba0f7"
+    },
+    "dataList[id=105].content": {
+      "pl": "W Zaułkach trafiają się takie dzieci. Bez rodziców, bez krewnych, bez domu.",
+      "kr_sha256": "5d7dd3d8c678f994b43ff9a45fc0574980eb72efc4ac9e738925b2f6b9b16fb2",
+      "en_sha256": "8fc9c480e19fe8afcc81c5e149b78fc31ae9f70f3f6a29e48f505497f3177ca0"
+    },
+    "dataList[id=106].content": {
+      "pl": "To co on teraz ma?",
+      "kr_sha256": "97a7d50539413e5e4cc6b5860389191174cd4dbf73bf747585d71e074aa00274",
+      "en_sha256": "455dddfc752da13f2ecefc1bd2f518faffd8ca8dfd572ca38295ca88ad1422d3"
+    },
+    "dataList[id=107].content": {
+      "pl": "Od dziś ma nas, Cathy. I ten dom.",
+      "kr_sha256": "b36a65c5b7d9e752722450d571596c68086a764349bf34ea3f8e0c7777524457",
+      "en_sha256": "378afc746afdf6b2c639fde2b5ed2dd5018fd6667f4e84fff9d0657604e52854"
+    },
+    "dataList[id=108].content": {
+      "pl": "Nie chcę! Ja tego nie wezmę.",
+      "kr_sha256": "55938bc2e499af17c8e68f5de4faafcb3f2dee83097c531472d54b4fb8123669",
+      "en_sha256": "7cf75ba9111f4d6009ad7e804ce893b7beb800377462f7de6ce556e1a4353e61"
+    },
+    "dataList[id=109].content": {
+      "pl": "Czyli ty go wyrzucasz, braciszku. Tak?",
+      "kr_sha256": "f0b8ee9617ed6175dadd5d4515c241eb843ddd5c6519e47c804ff77cb24ea217",
+      "en_sha256": "31df81e2085671cbe30f867bf688c3b0f35407336874cea265f2f6789bc36829"
+    },
+    "dataList[id=10].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=110].content": {
+      "pl": "Chyba wieje wiatr. Znowu słychać płacz w rezydencji.",
+      "kr_sha256": "6ca063cab6eadf54940d732f76df55c11b661ebf3281d44e61217ae03833d0b8",
+      "en_sha256": "3b8f9438e41af74c83ca3c3ad773996dbd8780434bc6281a2c5e02cd1112a2c9"
+    },
+    "dataList[id=111].content": {
+      "pl": "Rzeczywiście. Niech panienka zamknie okno, bo zmarznie.",
+      "kr_sha256": "328b4c018caf896bd926a97932bfa0c51ca7a2c5f05ed884819b1a3bf971fc6b",
+      "en_sha256": "e7af59e09d53aa59423b760293702cf5e76b17a1bcfe41bc3c66eceb17d4f398"
+    },
+    "dataList[id=112].content": {
+      "pl": "Pamięta panienka? Jak panienka była mała, zawsze marudziła, że się boi, ledwie usłyszała ten wiatr…",
+      "kr_sha256": "8572ce9244e42b55309e0010244aafe3c2cf67a05f6ab5e1c843ab6f633e632d",
+      "en_sha256": "2b2f5e6eb5580af5b7f1a69721d8ae729c8c1920b6709b0ffec3ac339e1511d2"
+    },
+    "dataList[id=113].content": {
+      "pl": "…albo że widzi duchy…",
+      "kr_sha256": "fc499bed42a71c1a55df85d390f759a524f807f8ee1b434a6b3534ed68e7e77d",
+      "en_sha256": "db274416bad8d548437e837d2989882665ebfc63399344077c7a1901e6375ba4"
+    },
+    "dataList[id=114].content": {
+      "pl": "Nelly. Ja je wciąż widzę.",
+      "kr_sha256": "fadb371ca11ae503d2567b7a07ad12a781cb512041c73b3c1f9bae8a16567742",
+      "en_sha256": "5273b5a149dbf7cb43edf3b44614738a43a1b8311a0bdc830497e64ba113e9e3"
+    },
+    "dataList[id=115].content": {
+      "pl": "Panienko. Odkąd Heathcliff odszedł z rezydencji, panienka strasznie osłabła. Dlatego nawet jako dorosła widzi panienka przywidzenia.",
+      "kr_sha256": "99e7d953e89dd241017bec7bce6207e4453cf97324891e9f0112e46bb168604e",
+      "en_sha256": "4bd7b997aeb93f376c66427d6b035e114a51c30e8e3599f30653f8b3acbd8594"
+    },
+    "dataList[id=116].content": {
+      "pl": "Nie martw się, Nelly.",
+      "kr_sha256": "96b53c7fe5c3eb15b3d3b54fe30d849330a14a26b54c28dcf15e8100fff0c2bc",
+      "en_sha256": "77de1fcbb39a833d9b70f0df5ce5735d706c30cdac4c6ddd654e752eec0420c4"
+    },
+    "dataList[id=117].content": {
+      "pl": "Już się nie boję duchów.",
+      "kr_sha256": "460e9e282ea3555fadfbf5b7ea596e3df5e3354500b4d22bff3f9517eed6e496",
+      "en_sha256": "6ae9d4caa967e987dd2eda066e5c234344a0d36a64e7bd942d8f802383c59732"
+    },
+    "dataList[id=118].content": {
+      "pl": "Bo każdy strach bierze się z niewiedzy.",
+      "kr_sha256": "324ebfdeb80c8157de13c76c6884d5ae011d323409ee87f9039e76d1bd5594a4",
+      "en_sha256": "a2dff4bec54a25237aeedbb8bd0cfbce6b24fe7ec762780a48542d37a6c5825b"
+    },
+    "dataList[id=119].content": {
+      "pl": "…Gdzie też może być teraz Heathcliff?",
+      "kr_sha256": "722d9cb940efe8e1b8e00b2e11c6fb51ff4d9dfe13080bd642d62c678a618ceb",
+      "en_sha256": "9649cac3d07141324f0e810d1b5a9a3c5a54c71ab55c18d5832441d56c66a18d"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Testament. Może powinniśmy go wysłuchać? Choćby po to, żeby wiedzieć, co w nim jest.",
+      "kr_sha256": "04d70b9697aad3f7c5c5a1875bbedd672d1c06040019e983aa7c8768a7665b13",
+      "en_sha256": "f8296ae91c108898a15f2be94e7efd4c8ecb1127f6c247ec9ee60ffa6c7b84ff"
+    },
+    "dataList[id=120].content": {
+      "pl": "Panienko…",
+      "kr_sha256": "fbc532b6f30ddcc2bd99fce5163f175b9dce51e58f87c0f55388215c2a365a7e",
+      "en_sha256": "fdbcc065a5b8ae21a77d0a0e901f7fab32d515c0af9e353beff9d3afa79427ce"
+    },
+    "dataList[id=121].content": {
+      "pl": "Przecież teraz zostałam mu już tylko ja…",
+      "kr_sha256": "1622f6772cff541bdd6eab8ef3ff47c447c7cab6ef40223ff9b8db13133fb480",
+      "en_sha256": "83f4bf0e145f8712524e4b79b3ff569bef87e02cbfc1ddce928a923a2d116c99"
+    },
+    "dataList[id=12].content": {
+      "pl": "Heathcliff bez słowa usiadł na krześle.",
+      "kr_sha256": "e4a9bc52e3def625f3548d16bb0ffa1752d5d2c3ac518bcda3811716f0e8ba89",
+      "en_sha256": "c7af664894a2fcf5ef94cea93528dcef1b85bbbd0ab89b8f52e32adc1c6fe228"
+    },
+    "dataList[id=13].content": {
+      "pl": "A… czy ta rezydencja należała do pani Catherine?",
+      "kr_sha256": "05a47c4b5f16325e1f260872f99fdb6924327579d5cc32f666fe268548bf1e22",
+      "en_sha256": "65cd2430f36cedfa6066f12f0d0550e4f04768b52bed1982906183e254d59262"
+    },
+    "dataList[id=14].content": {
+      "pl": "Początkowo… należała do panicza Hindleya. Ale…",
+      "kr_sha256": "f0f251cf953c7a062fa3da87fd1a333373d63e82f92afdaa636fd9ef192bfe84",
+      "en_sha256": "70f9c9c662b1724c350b8d6eec28ddefce40be01eac2c183c852ab26519b0df1"
+    },
+    "dataList[id=15].content": {
+      "pl": "Catherine, ta żmija, wbiła mi nóż w plecy.",
+      "kr_sha256": "a73854f0da2aa6d110e0eb861b1f76ca17332b9bf95744d46c66a594e0cefdb3",
+      "en_sha256": "3568cf1f58b4e7afd5e5725bca5860dec4878e4a52b1083b7666bf903e9ad64a"
+    },
+    "dataList[id=16].content": {
+      "pl": "Linton, może sam opowiesz ze szczegółami? Jak wy dwoje, mąż i żona, zmówiliście się i wepchnęliście mnie w to bagno?",
+      "kr_sha256": "52e8473671d16a0fe4fd0b23e9f759d29f96646e89a49da5f7fcc144b8a3a496",
+      "en_sha256": "21b442071e5191dc4ec25bc8b9ae41feac42323f5cefc36992134fe3d2c4833f"
+    },
+    "dataList[id=17].content": {
+      "pl": "Wszystko odbyło się uczciwie. Pod względem prawnym bez zarzutu. Możesz choćby zaraz pobiec do sądu T Corp., niczego to nie zmieni.",
+      "kr_sha256": "722e8c77f3346f8bdb030d052bf2d12ae297d4b18587cd5c06284ab0e96990f6",
+      "en_sha256": "2b293de3894a2dc6cb9f81d56f31376e3760d2cb363b28dc2d668980ee6ca2af"
+    },
+    "dataList[id=18].content": {
+      "pl": "Kiedy Hindley i Linton warczeli na siebie, mierząc się wzrokiem, Fikser Stowarzyszenia Öufi stanął między nimi, szeleszcząc papierem.",
+      "kr_sha256": "188aa77d85d017aa6d1556fb593815f0b176de67e4cc28feeeacbd5350ee8154",
+      "en_sha256": "09ad7df7e4cfd848e6e567bb0ca463c592f9b417e38f27a5c4d8fd06c7068fb2"
+    },
+    "dataList[id=19].content": {
+      "pl": "Przerwa na uspokojenie dobiegła końca, kontynuujemy zatem wykonanie testamentu w sprawie dziedziczenia majątku.",
+      "kr_sha256": "2442b5ffe374fa14a7efb477e2298a40013691a9c2278348a4ce5aeab7bc960e",
+      "en_sha256": "3cfd251e0224edbcad3cd9b3c275c4864e406c44f93abae0f373a79a905326d1"
+    },
+    "dataList[id=1].content": {
+      "pl": "<Heathcliff, ocknąłeś się?>",
+      "kr_sha256": "4ec39afac948f70f93988d982aaf37e02fa9f03ad7da274ee4a64c75441f2e53",
+      "en_sha256": "6949fbfb3775a490c163d9d90535dcb1976cecafde9a4d5d9567343bb30c992a"
+    },
+    "dataList[id=20].content": {
+      "pl": "Oto testament zmarłej pani Catherine. Jego autentyczność potwierdzono w toku wielokrotnych procedur.",
+      "kr_sha256": "da00e8040060cf46a926ef1c9efe978f96b377fb9e0cc280d3b7efe3c2cf927f",
+      "en_sha256": "10ababa432c987c18474fefd5892fd295ee7694cd200c7b88b97c14c63b7a450"
+    },
+    "dataList[id=21].content": {
+      "pl": "Skoro oni sprawdzają, czy coś nie jest podrobione, to kto sprawdza ich?",
+      "kr_sha256": "7c2cc9f9dd86e959bef8a5ac0a012eb4d9657fb9785be20ce7e82a6d17307347",
+      "en_sha256": "4dc780cd0c08a239686df956b7ba7a2ce8fcc0e73da638b435c5e39bc7150a1b"
+    },
+    "dataList[id=22].content": {
+      "pl": "Popieram.",
+      "kr_sha256": "493979e9d3e16fe24faca05de34f8ea2def62f697a813d8fde4f8c67370509c9",
+      "en_sha256": "31aeb312f325d99a8c3b5d0c553d2c21a17699ab8fd7e6573e5500ed5ee39a1e"
+    },
+    "dataList[id=23].content": {
+      "pl": "Może to taka praktyka w branży?",
+      "kr_sha256": "a3541d2fe0f12e5b0bc41fed50c8b8e183aa2af1028fd7a186539aef66330744",
+      "en_sha256": "7d9ed08b3fa9304f21914980cbd42b3b61ce396034c401cc9d596f9cf11dd120"
+    },
+    "dataList[id=24].content": {
+      "pl": "Ponadto pani Catherine poleciła, by przed ogłoszeniem podziału majątku ten list…",
+      "kr_sha256": "5bca5ce576b7420ee2124efc4c5f7bb5d8c483bc80cb7e2590d407fa686380b6",
+      "en_sha256": "5f2e22979589319e460fe25b161a416e340920dc696a99a2ca89a358cad844d5"
+    },
+    "dataList[id=25].content": {
+      "pl": "…odczytać przy wszystkich.",
+      "kr_sha256": "e705f04e8d6ef254030f9b2ad7a18ef053a5d87ae006ada9a8984d4d8e0ad51a",
+      "en_sha256": "b795dbf0663c5c139ffabee46e1ab755ecacf843a581cd2269ce3ffcc9c506b7"
+    },
+    "dataList[id=26].content": {
+      "pl": "Przystępujemy do odczytania testamentu.",
+      "kr_sha256": "f1992cfdda41fce0a140da669b40270896c49a93660403bd3563242c683f784e",
+      "en_sha256": "52a4c4f12e8432492a1aa78d493a35b6af2e44b7b5ef0d06d3b3999a4f2bc1e0"
+    },
+    "dataList[id=27].content": {
+      "pl": "<color=#c29a5f>Nareszcie.</color>",
+      "kr_sha256": "4f59c11a50590f6295eeaf5ea2587c705ca6f21993ad2a662d37dcbb7ef299f1",
+      "en_sha256": "3ad36e899b5a258bbaedae8a7641a5cc12ad34cc8faba739a8c07cf95c9694d0"
+    },
+    "dataList[id=28].content": {
+      "pl": "<color=#c29a5f>Wszyscy zebraliście się w jednym miejscu.</color>",
+      "kr_sha256": "ee07d0f49087167e46bba9c0975e6832577155acb9a1f60522d6c0bb62bcc74e",
+      "en_sha256": "5171d6fad5c1e7facb748940202c8d57758ab6e071449f273f09526bbba1401a"
+    },
+    "dataList[id=29].content": {
+      "pl": "<color=#c29a5f>Proszę, choć ten jeden raz uszanujcie moje słowa i nie kłóćcie się.</color>",
+      "kr_sha256": "cae7b11083f45b28d5eae247678e9fd10ba29bfca5c2ab31258cb1fde923d416",
+      "en_sha256": "dee7953fc96aeac988cf3ed22e01dad22f48469c374d74d8ac58412e430a511b"
+    },
+    "dataList[id=2].content": {
+      "pl": "…Ten tajny sposób Nelly na wysyłanie do krainy snów, o którym kiedyś opowiadała… Dawno go nie czułem…",
+      "kr_sha256": "0360cfce4772a0e0671d85e4bd83515b38a041de30e06fadb0dda2b5850aefba",
+      "en_sha256": "ccf9195cbd173ca0937de81cb852cbcbadb8c19962f12ba4f7be5ed54a1f1ad1"
+    },
+    "dataList[id=30].content": {
+      "pl": "<color=#c29a5f>Wolałabym, żeby nikt się nie złościł. To przecież mój jedyny pogrzeb.</color>",
+      "kr_sha256": "aed0cfcb29835bf87c2a02569914d247de3434794a108aac947b00c8db900ec7",
+      "en_sha256": "c84093330f6d82ac3b1ac9b3914446b318cd567f6782cd84e5652d474e056bff"
+    },
+    "dataList[id=31].content": {
+      "pl": "<color=#c29a5f>A ja teraz ani trochę nie cierpię i nic mnie nie boli.</color>",
+      "kr_sha256": "f46002ed1d1f5b2e37ad165a454617539078015b69cc32291ac6e8a720a21efd",
+      "en_sha256": "1f84c7bca908af9ffcf6e7884a0f7803dd8efa6cda6b8238a5eb45a05a2e69e5"
+    },
+    "dataList[id=32].content": {
+      "pl": "<color=#c29a5f>Dlatego nie żałujcie, że umarłam.</color>",
+      "kr_sha256": "fd1b0b6701bc2d30adc8686250087aa6d129b522a9eafc6a135ebe630fb2bfe2",
+      "en_sha256": "8a3dd508188b6880e8a6548e4aa0e3abef6ba5a9c36e0bc61f531cb602888ea3"
+    },
+    "dataList[id=33].content": {
+      "pl": "<color=#c29a5f>Bo pewnie dotarłam już do mojego własnego nieba.</color>",
+      "kr_sha256": "860aa36e2100a2fdeaaf0df73a4140d7b5164ddd9958bb8fc2b5950a49842744",
+      "en_sha256": "91efae4f3e85c580da61cf93e746c8d7d42e9bdd626749bc7467769dcd3c807b"
+    },
+    "dataList[id=34].content": {
+      "pl": "<color=#c29a5f>Ale to nie znaczy, że macie się nie smucić.</color>",
+      "kr_sha256": "90691500c9cf6a4c47be1f79604731ae37c50a2568ca9464619c1d10395f8858",
+      "en_sha256": "38ea3f44c0eea80530384a25134ebac60a58c40df2da9528893e02d95611cf28"
+    },
+    "dataList[id=35].content": {
+      "pl": "<color=#c29a5f>Płaczcie, ile tylko chcecie.</color>",
+      "kr_sha256": "7d92450ffc5d806f8219e48df7df6847ffc4de6d3a2051e4997548cbdcca719a",
+      "en_sha256": "383f4bcbd38cf29b7a5ecce70ee7e6dcd73b97b6e299325eaf6f196f8ab0bef9"
+    },
+    "dataList[id=36].content": {
+      "pl": "<color=#c29a5f>Tylko wtedy poczuję, że naprawdę mnie kochacie.</color>",
+      "kr_sha256": "491accfbbf1ff9b8500162aeae799b282209b7f8680ff972cdb8380990125e21",
+      "en_sha256": "723031938ae52f72b3a11e68de2e25f822364f0cedcc6b007cc4681f27692c2b"
+    },
+    "dataList[id=37].content": {
+      "pl": "<color=#c29a5f>Wuthering Heights. Stara, opuszczona rezydencja.</color>",
+      "kr_sha256": "dd7b4e11624f3943ce3ad2496e80fb490f79d8944ec49c714ccdeafeb58fc9bf",
+      "en_sha256": "3c597f22e25c9fa15079d9e42c88a5054e6b09c13dd9c2a6c5a44f2342402528"
+    },
+    "dataList[id=38].content": {
+      "pl": "<color=#c29a5f>Bardzo się jej bałam. Co noc miewałam koszmary i drżałam ze strachu, ale…</color>",
+      "kr_sha256": "c558da568e8a6a354376699fe6ddb3da0618e8dc6d1a0ffb00e693da4d039c52",
+      "en_sha256": "9da0db2ab7661474e16183c2738c3fa0af049de0b9395a5849dc7e09d3bc7ebf"
+    },
+    "dataList[id=39].content": {
+      "pl": "<color=#c29a5f>dopiero teraz… u kresu życia postanowiłam przyjąć ją taką, jaka jest.</color>",
+      "kr_sha256": "527cbc9364a602914133f223e87e65df7c110654449cd8033dcaad24d9ec8108",
+      "en_sha256": "23d56e31471448a1cbbb5d092691414024ae3986e90099bb59c371f4c508b96d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Naprawdę przepraszam, Heathcliff. Po tylu latach rozłąki wolałam nie częstować cię akurat sennym kuksańcem…",
+      "kr_sha256": "84c86188470fb3ae802732da4c61b3bcc3d60daad987da7b60d04c8bce27cb29",
+      "en_sha256": "403e07c55337769ba2ce522a1b7f9a355dac5fe8bd4b4d8c2fc9ea8de318ca9f"
+    },
+    "dataList[id=40].content": {
+      "pl": "<color=#c29a5f>Tę rezydencję…</color>",
+      "kr_sha256": "90abbdbf5f604a2652a0ff919ca869738d1057c7c95e416b6e5b076841977421",
+      "en_sha256": "8db39b19476a31bb6c01eee3d7ad4e3b1083cb34d4d6a41d20547026304fad8f"
+    },
+    "dataList[id=41].content": {
+      "pl": "<color=#c29a5f>…zostawiam mojemu mężowi, Lintonowi Edgarowi.</color>",
+      "kr_sha256": "cdbe8b72cc16df3be2c43a786de2fec4457aff389962a30802eb0dc20c92d8aa",
+      "en_sha256": "da2dc7a1848edb49799dbe87862051f6518afb3cf7e2db4f9e036dfc0b719ee6"
+    },
+    "dataList[id=42].content": {
+      "pl": "<color=#c29a5f>Zatrzymaj ją, Lintonie, i pamiętaj o mnie.</color>",
+      "kr_sha256": "85ce2c78d7dc87b86054dd90d280ea674d58cfde39f1f1c402d533934c6d095f",
+      "en_sha256": "0d8b61c2779320b5cb0b1628c64aeb3cb6443d9700ebf98193d602dcdc41e314"
+    },
+    "dataList[id=43].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=44].content": {
+      "pl": "Niech to szl… kh, psiakrew…",
+      "kr_sha256": "e1da379ffc497e8eb34954d0b1236a0c01094785bda5b5da654d7f5655ca440b",
+      "en_sha256": "3f332506482c0ea1a836c3a85b8d20193be3c7082706bc05da272fdcdf840713"
+    },
+    "dataList[id=45].content": {
+      "pl": "<color=#c29a5f>A ty, Hindley, mój jedyny bracie.</color>",
+      "kr_sha256": "9bc4ed382586de12f8676ad82f9630c8954107df39b001d9ca435cc671c59589",
+      "en_sha256": "d8c91eec8545d628024ad2384e244a9ea7172890da37c94f3158a6a0d07924a5"
+    },
+    "dataList[id=46].content": {
+      "pl": "No…! Wiedziałem, że o mnie też wspomni…",
+      "kr_sha256": "8fe2bfc2f6bed5b768a174f449d679078665cd7a119566f3103b9645337fff77",
+      "en_sha256": "ab5753636d25fbc8d70314e2d790b89c9dbdc5e2040881926666400fd2e94a77"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nogi i głos Hindleya drżały.",
+      "kr_sha256": "568bc4b2cace4353424d444c4cea2cb01bf86382106ee4318684044ddb086b01",
+      "en_sha256": "6e02fb7949cad45ce8d001a903bfc3bc6e7cbb8ff923963fe7e3cb2933ae540e"
+    },
+    "dataList[id=48].content": {
+      "pl": "<color=#c29a5f>Słyszałam, że masz mnóstwo długów.</color>",
+      "kr_sha256": "0033ef76c2f7aa188e2ee0afd5ce843a5148196533d280353dae04277d7b00fa",
+      "en_sha256": "6f38757a2660e30d75a8e2a34b8e33eb9c688fb41efeb9297aa17135d878293b"
+    },
+    "dataList[id=49].content": {
+      "pl": "<color=#c29a5f>I że dzień w dzień pijesz i grasz.</color>",
+      "kr_sha256": "a9e86767e05c3ed0127da3c299632aa4f7c39dd192b5514c6324dcd468e32468",
+      "en_sha256": "c4e3d08168f8323ef08eb2e0d2e15123cd20a5b197d69d4f08ecc05d904b7ddb"
+    },
+    "dataList[id=4].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=50].content": {
+      "pl": "<color=#c29a5f>Dlatego…</color>",
+      "kr_sha256": "953f74f1a322c279fb873e81db5a4f0016e219850208e97519a0884aabd83da8",
+      "en_sha256": "1dbefdbb686d5c5a4c54709357c649557516e5771d0851d093e50f0a4862fd82"
+    },
+    "dataList[id=51].content": {
+      "pl": "Błagam… daj mi cokolwiek, Catherine…",
+      "kr_sha256": "6782273fffb2f0ebae90579a362c143be0259cb693139529385c324c85c8f3ad",
+      "en_sha256": "056eb81ce7d89686babe965b14d338358b88f92b405e9b336d110afc24ccf12c"
+    },
+    "dataList[id=52].content": {
+      "pl": "<color=#c29a5f>…zapisałam cię do Gabinetu Korekcji Traumy Abyss w M Corp.</color>",
+      "kr_sha256": "4b9e3d45dcdecc660b5568e33efac4ffdc59264c38b3c197eff5b4e7088a8a74",
+      "en_sha256": "2af26a5cc54e3bbcb8b711be58263458a37b2738ff57d08b87135c8230dcebf3"
+    },
+    "dataList[id=53].content": {
+      "pl": "<color=#c29a5f>Jeśli w ciągu tygodnia od usłyszenia tych słów nie zgłosisz się tam i nie złożysz dokumentów…</color>",
+      "kr_sha256": "810fae76d7dff1aa29495055ecb8b8dff9d0d6d95ab464388ddd8059c29c3a7e",
+      "en_sha256": "8f4425e27de6bd340bfeb20b173aec256f971b0b6544026ae7ef75376657a543"
+    },
+    "dataList[id=54].content": {
+      "pl": "<color=#c29a5f>…sami po ciebie przyjdą.</color>",
+      "kr_sha256": "1f5f6367326f4f7404c9cbdea5510e01c41ff08254bb39e71b700ce5236ee220",
+      "en_sha256": "8dcde0700986b4bda9594a00c50a295923824138328fcc2bc9955ea51ccfe85f"
+    },
+    "dataList[id=55].content": {
+      "pl": "Co… co?",
+      "kr_sha256": "f97635f2746b135e856a1a93a0fcb3c675a64f03a42ae96e33a30e5450a9eb72",
+      "en_sha256": "4d003805d233e9c4a59b254b7bc1473dd0522651bd789c7ecb8d99f96602418f"
+    },
+    "dataList[id=56].content": {
+      "pl": "<color=#c29a5f>Z całego serca życzę ci, bracie, żeby twoja dusza wróciła do zdrowia.</color>",
+      "kr_sha256": "8c9325d402938715ffd4ac9869894fa3d23f2ec7af9e6b014e8cde2c5d70ba38",
+      "en_sha256": "20be7d636cd14ed004f539007b17ef8f8c1c6dbdd66d02943471574b20c57a36"
+    },
+    "dataList[id=57].content": {
+      "pl": "To jakiś absurd! Ty przeklęta… Jak ja mam w tej sytuacji w tydzień dostać się do M Corp…",
+      "kr_sha256": "5b92d8db44d101bf6ce92ac9d787527a1274d367d8585ce970f8085ac1cbc2fb",
+      "en_sha256": "55048b0ddcb201664f5f6a6548f9f8400c5825622fe276f0c4f4f518703fc277"
+    },
+    "dataList[id=58].content": {
+      "pl": "<color=#c29a5f>Oczywiście przygotowałam dla ciebie bilet na pociąg Warp do M Corp., więc się nie martw.</color>",
+      "kr_sha256": "c22464b9eddd1c07bd0a180addc7617ab52b4d432fa427daaeeb71059de06de2",
+      "en_sha256": "cbe1a1adf60e69c0e934ee577584361e087c1972c9dd57192d80537f49fade26"
+    },
+    "dataList[id=59].content": {
+      "pl": "Dość tego pieprzenia!!!",
+      "kr_sha256": "d7de0f88997b602105769c07f6af6526f3109d653f179d9eb8dc7b956d0bdd2d",
+      "en_sha256": "3330d2f9b70cba20334dce874a5f4fc106e65decd050fe28a7854be8d51144d4"
+    },
+    "dataList[id=5].content": {
+      "pl": "To… prawda, Nelly?",
+      "kr_sha256": "709ec32e7b4af70732be459a2b67f647752deb4fa3f8bff53d3321fb0cb51c43",
+      "en_sha256": "1525b30be46475657bae57695cf8556b528e3563480e48071cf2da718c33eed2"
+    },
+    "dataList[id=60].content": {
+      "pl": "Jeżeli ponownie dojdzie do zakłócenia i wykonanie testamentu zostanie przerwane…",
+      "kr_sha256": "b7adee50118dabf46f9f817e98b4f67e1d4ddd4a479a9857f50b457653915c10",
+      "en_sha256": "0799db0edd3d04b1543ce6380db55c3d6f99272644fa61b1a41c6943e2bb0ac2"
+    },
+    "dataList[id=61].content": {
+      "pl": "…tym razem użyjemy siły bez ostrzeżenia.",
+      "kr_sha256": "ec0e5a9a58ea334eddabba5f3018e2eba42dc539dfcd3d84f749f47934892c2b",
+      "en_sha256": "cc69779bce2f470a36988198d377cd88a33f133593e4cb1af38b274604eafa66"
+    },
+    "dataList[id=62].content": {
+      "pl": "Kh… wy… jak śmiecie…",
+      "kr_sha256": "e7d8252a7f0a646673e89b565de2c8c7d771adacdbf08945b4cebc5f383cdd3c",
+      "en_sha256": "645d8e11739656b376751838050e0687590344ef3ad81fa4db0e68ab7b935777"
+    },
+    "dataList[id=63].content": {
+      "pl": "<color=#c29a5f>A ty, Heathcliffie.</color>",
+      "kr_sha256": "9588a040b3785bedc28293f4f39995cd8b02a0b3a55d758d0dedfe3947eed7cd",
+      "en_sha256": "d62dc6f185c015d8524870231b097dff32a99d44fa22304ef242d300b4d4c861"
+    },
+    "dataList[id=64].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=65].content": {
+      "pl": "<color=#c29a5f>Witaj w domu.</color>",
+      "kr_sha256": "4ae5d6c341804a3843f96e2b00827cf492942d2ee96ea578acddc88b5c128274",
+      "en_sha256": "33bc7fd65c7c0ad3e14eac52e731397def005a0c50627756d2c931bec58a2783"
+    },
+    "dataList[id=66].content": {
+      "pl": "Cathy, ja…",
+      "kr_sha256": "a3a1cbbdac2f550127d6a74d94fd9294662e2725d2b3ade5837fe4a560c092d5",
+      "en_sha256": "40a1f9350e27e86051c0f4e2bd7d02b6a112bd6f4227a80f0ca18ada60cb1a3a"
+    },
+    "dataList[id=67].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=68].content": {
+      "pl": "<color=#c29a5f>Kiedy w tę rezydencję… uderzy siódmy piorun,</color>",
+      "kr_sha256": "159e18e22ad6367da4e436fa8c397943883630a88ab3117b8be2158623ba68ef",
+      "en_sha256": "0537f8922229aebe1f234cf5d47a769b7c29780de40f8d45526cb04270b252b5"
+    },
+    "dataList[id=69].content": {
+      "pl": "<color=#c29a5f>Złota Gałąź będzie twoja.</color>",
+      "kr_sha256": "a5f32d76cedfa1129981073254ce993b66aa62b3a6728881364113cd25fbc630",
+      "en_sha256": "29cd76f2f82f41df739e9198c69f4881d2b329869f2a4ad1896a4f2605bd7b83"
+    },
+    "dataList[id=6].content": {
+      "pl": "Catherine naprawdę… nie żyje?",
+      "kr_sha256": "622124e901580eb581fb9757ca8b2d624c8ab12a4fb114d824e7e71eb039e1d1",
+      "en_sha256": "5bb8f1cd8b6e882b70a80d33096824367a5c4e28d431f7a45de6fd05e2af8da6"
+    },
+    "dataList[id=70].content": {
+      "pl": "Hę?",
+      "kr_sha256": "3591e5439b1d2e05500126145688d17338074e45a643a8215e47d2b7bcb9c4c7",
+      "en_sha256": "eb0691f8a199ab18c3be17dc91f20f4a9026ad5c2a3c04b37edaf1b2d3c8b902"
+    },
+    "dataList[id=71].content": {
+      "pl": "Ledwie usłyszałem słowa “Złota Gałąź”…",
+      "kr_sha256": "ab8eb3a3dd684d2b15ea52ec963c56bd7eed891a332e8575c71eb322c23d6a8c",
+      "en_sha256": "92ac8fcb8630dc56c1b05a4a9825e899187bfc654a1565cfc0643d82cc17e5f5"
+    },
+    "dataList[id=72].content": {
+      "pl": "…Złota Gałąź w tej rezydencji dała o sobie znać wyraźniej niż wtedy, na zewnątrz.",
+      "kr_sha256": "625fa91064760c5fa6fb49cb20acfea6b1b215525296d8c3d5bd49a24a43453a",
+      "en_sha256": "569e8cb1e7ab5bad8d6f6f38779f116695a3537063ac040d2df0bea63eabc66d"
+    },
+    "dataList[id=73].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea"
+    },
+    "dataList[id=74].content": {
+      "pl": "Że Złota Gałąź jest gdzieś w tej rezydencji, czułem od chwili, gdy przekroczyliśmy bramę. Ale…",
+      "kr_sha256": "2a2c6e70b1f1eb4a8c6b8bee2288da4d115e767767206b92e2d23387d163eb25",
+      "en_sha256": "5ba8734f76452e9ab861184c29705b6e8fd1d39a89101fe94fcb78a5e9282e6f"
+    },
+    "dataList[id=75].content": {
+      "pl": "…trudno mi było określić, gdzie dokładnie, bo…",
+      "kr_sha256": "253698a7188ae0251c6a3d8616839d72a46637f9703b97779e8b030dfdde7be4",
+      "en_sha256": "f97092ad06b2e1d72baf2161ef1d63e970590f72efc4d7ccc98bdd44740a2385"
+    },
+    "dataList[id=76].content": {
+      "pl": "<color=#c29a5f>Złotą Gałąź, która należy do mnie, oddaję tobie, Heathcliffie.</color>",
+      "kr_sha256": "9afadaf2ea3f82e3618dc969118992f90b0f30d4ccd3a60acdb3f2a4274dbc36",
+      "en_sha256": "fbb31bd9d101d0515e9af0b509b34f7d6550a5c1919681ab2041233fd73055b8"
+    },
+    "dataList[id=77].content": {
+      "pl": "Złota Gałąź… należała do osoby prywatnej? Nie do rezydencji ani do rodu?",
+      "kr_sha256": "8b4173b9edafb9a3b26388f0e14a88ceb91cf227740fcf92175d923e5535f868",
+      "en_sha256": "84c35bd8df37cfa38ff8c07d7b3bbc0d245a467687eb657f258e1cfb67264910"
+    },
+    "dataList[id=78].content": {
+      "pl": "Pioruny? Siedem? Co to może znaczyć?",
+      "kr_sha256": "39e65a7beafd46f18684f6d27c278c867c39a14a1bd1d57df8ee9c404613a8ef",
+      "en_sha256": "ea2ebd86a00f09289fce8c10740e0ad4f44b64f7d722d35a011924543e2b828b"
+    },
+    "dataList[id=79].content": {
+      "pl": "<Nie jedna…>",
+      "kr_sha256": "ddd0ea31ae366be986af8e7b836e5435495950a7cc79503821793b4d98456f89",
+      "en_sha256": "6bc7284ef2447204ccf2b3ca62d97fcf17e7231c320b32c28b81606c53af531b"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tak…",
+      "kr_sha256": "9180cab9e0e462baf6f403c382a076db4dffd40fdb8cbed49d56e8795f4d62fc",
+      "en_sha256": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da"
+    },
+    "dataList[id=80].content": {
+      "pl": "Co to ma znaczyć? Co, do diabła…!",
+      "kr_sha256": "fb7f48b9f9226ad6e209cd2b71e93ef656c5eedaaca8b634ed73b1ab3fabf680",
+      "en_sha256": "ef8e729bfb660011ed43219a2b1a28a8ac63086d66031ab928440c20bd5b6058"
+    },
+    "dataList[id=81].content": {
+      "pl": "Nie jedna.",
+      "kr_sha256": "99fbde0a98c2d98921958b4fe4a2f105f1cf75eb84b266164e2d51f842e5f007",
+      "en_sha256": "f2bdcdf2cd2024491b5adbb4b473b7a00eb293b825356e8083a05a293d6e2e54"
+    },
+    "dataList[id=82].content": {
+      "pl": "Dante, dobrze się pan czuje?",
+      "kr_sha256": "2328213e8d4847f5ef256afcee392b31514aa0b664d027dabdb5157bbb0725da",
+      "en_sha256": "4aea5bf4a7e39c31a2d901521dfc7d9313d4208abe0cc624601bd6be27e2ef1b"
+    },
+    "dataList[id=83].content": {
+      "pl": "<Złota Gałąź… jest jeszcze jedna. W tej rezydencji.>",
+      "kr_sha256": "609e8b4c8cdf9c0196e37f86ae854f8ba5e679e2db4244e6cdc44f66669c5c96",
+      "en_sha256": "7f2a3cb9820cbcc4f5a59b7fdcb414f64dd4999a65e9f55214aec5a40ad10580"
+    },
+    "dataList[id=84].content": {
+      "pl": "Nie… nie o to mi… kh…",
+      "kr_sha256": "1d0891735c735660426096f694126c6f9c295b22dfa0c9ce57d92e5496e4aa61",
+      "en_sha256": "06ab8d255fe973c88ca28d3caae659efe75f6f38b0a6e4d9f2813fca6c83ec0a"
+    },
+    "dataList[id=85].content": {
+      "pl": "Wróć, Cathy. Błagam…",
+      "kr_sha256": "44e2e8031ecec13465f34cc87c72b8c36007175405ae7a05373e4ea4d2a6129d",
+      "en_sha256": "9ec03074343cfc39ad791e0a04fa529cf7b4157b455effab5cc792bbb9050e24"
+    },
+    "dataList[id=86].content": {
+      "pl": "Posłuchaj mnie choć ten jeden raz. Cathy!!!",
+      "kr_sha256": "5c0a9dc35d28eca5a7f1057ad227f4853ee900ce7a0deaaf14e02040660d3d9c",
+      "en_sha256": "f600bcce22f077cd8bd18c32bcf088c1e8995ef5e5e81dcb2fa34f27551ca279"
+    },
+    "dataList[id=87].content": {
+      "pl": "Naprawdę, Nelly! Naprawdę widziałam ducha!",
+      "kr_sha256": "5c4baee4840ad801cd19f07cf44b0629f2967b25f1a7e94a7a03ab3ade6163d1",
+      "en_sha256": "9eceeb149f59a347f08b26d86ac144882a3bed978b442ca189fe131a51d489f2"
+    },
+    "dataList[id=88].content": {
+      "pl": "Znowu to samo. Przecież mówiłam panience, że jak się jakiś duch pokaże, to go spiorę i rozwieszę na suszarce, panienko Cathy.",
+      "kr_sha256": "a8e3a24e1b670b86de63681cd8ff9324f97d49a8f3f989d9996dbe68d391b858",
+      "en_sha256": "5bba24754025b7e4de3df929c048303a88a358a5a55258d462fb072d1bd03d1c"
+    },
+    "dataList[id=89].content": {
+      "pl": "Nie ma żadnych duchów. Ona ciągle tylko kłamie.",
+      "kr_sha256": "2290f45e035d798b3d4bab39f5e3be8d0bf91fc151b8038fea29d6a6e2fb636c",
+      "en_sha256": "10e2063fae79b90bc84826ae332a33eca1e74c3bf4a7ab23caae6d5b62f4b532"
+    },
+    "dataList[id=8].content": {
+      "pl": "A w testamencie panienki Catherine…",
+      "kr_sha256": "b554eb2df9ccc2f205c5d879b1f6004470bd7ad736acb7e97c920c77b5a29689",
+      "en_sha256": "7d4c0b3ecd26216fee80d060112ec8750b0adbd02afe3ecf207f5498597a5983"
+    },
+    "dataList[id=90].content": {
+      "pl": "Wcale nie kłamię!",
+      "kr_sha256": "ea2f7ab7b43cfce0cfe805cb5ba52d894c7d320b655026220e5c827d3f47eae9",
+      "en_sha256": "de2ac618997e7de1af248ee6607e26a9e82b7c86e555727c6f1a0a21f4246f59"
+    },
+    "dataList[id=91].content": {
+      "pl": "Przepraszam, dzieci. Długo czekaliście?",
+      "kr_sha256": "c139dffa7544c6d48fd9c556406ea5d61bb50af6ee0a48e3a17ae414745c980a",
+      "en_sha256": "933cb69485c73f9fb8557b6c239a84ee3a1ec438a67ef05913304ed7c3090a07"
+    },
+    "dataList[id=92].content": {
+      "pl": "Tato, a moje skrzypce?",
+      "kr_sha256": "cc7d039d38e611b3b7c3a526dda39e4dbed33869734dbf5d99abcd0803481c26",
+      "en_sha256": "d6765f9f943f899ab3dd9c7c0da744dca8b015c829b7c0b2310fe92addc5e850"
+    },
+    "dataList[id=93].content": {
+      "pl": "I mój uniwersalny klucz X Corp.!",
+      "kr_sha256": "e387e33700a4ab27f3a516db7708258082b5c79ea51114abf3e0bc194c374697",
+      "en_sha256": "94900266fccf86a747f4c15ba9bffce7288525e02ecf4061ede15ff0076a3dbb"
+    },
+    "dataList[id=94].content": {
+      "pl": "Nie kupiłem ani skrzypiec, ani klucza. Nie miałem wolnych rąk.",
+      "kr_sha256": "de575ec412f5a65add3ea631cd80fc2954a1b61404946dc3406dbdb8dc50dfc6",
+      "en_sha256": "677e55b677913e9a16084ceb4548cfe14b96710df91392830630cf3475c3b7ab"
+    },
+    "dataList[id=95].content": {
+      "pl": "Wolnych rąk…? Fuj, co to jest?",
+      "kr_sha256": "3d08b7603e90379efe4c3b0733602cbf5db5f5a60a07af3b31e8c395a6f46614",
+      "en_sha256": "2c5d16e257597f532040809dfb05b09575e50541935bc9d61c269ddc312fa441"
+    },
+    "dataList[id=96].content": {
+      "pl": "Co to za brudny worek trzymasz? Fuj.",
+      "kr_sha256": "b128e44f362dccb89aa664fdca9f02636deae6380482dbec5901dd6daff480f1",
+      "en_sha256": "4534651cc276af804cec8aeb5a2fd3326af266451241ab967e2b669a2a375350"
+    },
+    "dataList[id=97].content": {
+      "pl": "Umierał na ulicy w taką pogodę. Chyba nie ma ani rodziców, ani domu.",
+      "kr_sha256": "d2bdefb1df633c5100ee96e792b747d22a788067c9922a0a871f5e83702678e1",
+      "en_sha256": "aa83654929ed88f4b84697a84f1c67dd6a103b5703a52b7482534da996c5a986"
+    },
+    "dataList[id=98].content": {
+      "pl": "No i co? Nie chcę, żeby takie obdartusy mieszkały w naszym domu.",
+      "kr_sha256": "1da6f6f94f7c644da6f7c2db7ce0ea94d4c9c54ccd7ec822b9966edcea4e80fc",
+      "en_sha256": "99a1fa718a47c4c544b76bade5511b26a1109ce2793870f7fd56639735121d80"
+    },
+    "dataList[id=99].content": {
+      "pl": "No właśnie. Miałeś kupić skrzypce. A to wyrzuć…",
+      "kr_sha256": "bada68ae08f357b4bb5b4118fedb71bc3b4ce85a924aa7d32b7ec49148ac2a9c",
+      "en_sha256": "5b7eafb6a7ec49314adda7f2158507e24da8fc7717669efdfff9d4853caf1729"
+    },
+    "dataList[id=9].content": {
+      "pl": "…było twoje imię, Heathcliff.",
+      "kr_sha256": "3e429362eaa00eda518d64abdccede957e8e070bf4fda53171e04c406de22687",
+      "en_sha256": "c158cd536e8e625b7f4764c3c239e5a57270499e8f4be9f73a303344efc50751"
+    }
+  }
+}

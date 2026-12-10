@@ -1,0 +1,179 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Słuchaj, Ishmael… do filii Lobotomy jeszcze kawał drogi, może lepiej się zdrzemnij, jak zwykle?",
+      "kr_sha256": "83e6ee1cb7d599651f5eb84d6a84250217b5c674699f1ff508685b9a507a9360",
+      "en_sha256": "01a5e07297d9d3280a75a9bf7e3894525732f85f6f9fb35b5bff6061cdda481d"
+    },
+    "dataList[id=10].content": {
+      "pl": "Hmm… ale jesteśmy na statku…",
+      "kr_sha256": "71677560ff6ee7bad2f0e89cc02306d5d52b38d88ed5f506f3c5a21e3f10a3f4",
+      "en_sha256": "a2caf001cc70fbc4c56c38b8751263f7c3546340c72e1c58df1026741221f941"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jak tylko się trzymamy, no, tych zasad Wielkiego Jeziora, jak wcześniej, to nikt nas tu nagle nie napadnie…",
+      "kr_sha256": "c61d388e2e36acc41daf1620b671eccf3b5067a17ca06b84dd6e8c537a60a5e5",
+      "en_sha256": "a9f26414098f1dde5b3dc5a666ff3837a29289618d07f98fda10f4b309a79485"
+    },
+    "dataList[id=12].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "10069c101bcc95c1e9d82d15bfa09c57f4d2d732534878c2195b5f3a83764abe"
+    },
+    "dataList[id=13].content": {
+      "pl": "Przed nami…",
+      "kr_sha256": "7c9073ab51a142043fb05926e443e7c2e8e16c3b9b5adeea3277de4d9d0ba2a0",
+      "en_sha256": "3a8760439c86d0af3b06b4eb0e89efed012e43229e9f2bf0e4c192372b031a60"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ishmael, jakby coś wyczuła z pokładu, z naglącą miną otworzyła z rozmachem drzwi kajuty i wpadła do środka.",
+      "kr_sha256": "7aa52134607e4fd889a050de8ef12e6c7760759b75a8f1ed2a99f6e095452fe5",
+      "en_sha256": "dfd62a686ef87981d3f01b52556a1de92d9fe830ca2771cb0852853c54ab7765"
+    },
+    "dataList[id=15].content": {
+      "pl": "…A jednak napadnie. No, wybaczcie, wykrakałem.",
+      "kr_sha256": "48b468d4c1111708d781579861a34f2cf6bb57a20bdcbc858127e444b63fe0ce",
+      "en_sha256": "f608bf9671931f77be40e04ff6128083316d11d92b974e0f1d4f23c7b619ed22"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ruda, znowu pokażesz drift?",
+      "kr_sha256": "89abcb3947f8f93dc94fd1b9f422cf35bd64b644f0a5094c9f53c7746d1d8474",
+      "en_sha256": "63472d6b25df4dcdadd6a54c763de348e77da4302d80287bea9f3da45c9d918a"
+    },
+    "dataList[id=17].content": {
+      "pl": "Za późno na zmianę kursu. Tamten numer tu nie przejdzie.",
+      "kr_sha256": "1cc9f149dd6da6f8b8585b2d43c140c43f968c2b3a4b2fdc23b79024f06bffaa",
+      "en_sha256": "22f2d21fcae9454362ffd7f63febeb8e0779beb9fc7a605858f1cb7dc8d36885"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ukrywali się celowo w mgle z generatora i nagle wyskoczyli… Czyli na pewno polują na nas.",
+      "kr_sha256": "20f0677c0151aad62247bb975db2350e0ad955dfd4b597026d7d4acfd98e4c5d",
+      "en_sha256": "24b2e9382b86a8120c7f8480ebd95fde3d9b0dab14e989d6855a891bddf978ed"
+    },
+    "dataList[id=19].content": {
+      "pl": "Skoro znają nasze położenie, dogonienie nas to kwestia czasu.",
+      "kr_sha256": "1d5f998755ce99c5c806da459ce5c703a017f7bf1ff3661c132ec5e6188ff752",
+      "en_sha256": "1161206ef8817508a634d1c7b5da692f501e543a8545c567f4edf25e10f5771e"
+    },
+    "dataList[id=1].content": {
+      "pl": "Albo ja cię zmienię. Do nocnej warty mam, uaaa… smykałkę.",
+      "kr_sha256": "44a42d58a8c330962cbc2840de316bdbb1ddddfc1ea60f70cc5d4952fb76acc1",
+      "en_sha256": "82e4ec7ab431b6a91056090c0dbd60c7c5a1594f75b7445b5056d9253d183393"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jak się z nimi rozprawić, zdecydujcie sami.",
+      "kr_sha256": "ab86dc52e6078a05e3b86d2950689b3107fee5d6b63f98f489278d068eb581f4",
+      "en_sha256": "15846cf463b9b31355f45407af365730d4d6cca565d029cb4c587a5706343dcf"
+    },
+    "dataList[id=21].content": {
+      "pl": "Proszę pozwolić nam przejść na ich statek, Kierowniku.",
+      "kr_sha256": "4dd37fc755d4274925949e37372a8ff39b3a284c24939297536232d57696f300",
+      "en_sha256": "d74260c22698e796b7dc458ef34e82123ccc5221e3bd5f608743407fc3b46ec4"
+    },
+    "dataList[id=22].content": {
+      "pl": "<Twierdzisz, że to najlepszy sposób, żeby ocalić statek?>",
+      "kr_sha256": "886a8147bb2f086b81670a1ae5c55a6d25e77afbeff7fe7bf3e030791df0556e",
+      "en_sha256": "91e17b295b7707f40176b0da845699201a5fbaa68a3a0eca0c38ef81ef95bb25"
+    },
+    "dataList[id=23].content": {
+      "pl": "Przynajmniej z mojego doświadczenia.",
+      "kr_sha256": "75846f06f9ea25d48d8e7f3095853ef0b26fc17f0d763f617602aede0f4570a9",
+      "en_sha256": "ddf322c152c98884c32679a3f16cfe416598d1b2538cb86f5174079fe67d5a57"
+    },
+    "dataList[id=24].content": {
+      "pl": "<…Dobra. Liczę na ciebie.>",
+      "kr_sha256": "522b7e4eb016501028a0085b7b8ef6884af12979efba599afa0a90e0ebfa35b3",
+      "en_sha256": "13412f8b3ae45fe5858507856bada4d533e470ffceaefefaecb917add2803890"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Oby pan dalej był taki rozsądny.",
+      "kr_sha256": "c3eeb1ba0675cb5d06ff9257657a1ab18cf4683bd4cd3b5a0410d0bead5e3ca5",
+      "en_sha256": "7c69616c35a262aa04ada868b81e7b079ca326e46222dc497e422b678d4a5407"
+    },
+    "dataList[id=26].content": {
+      "pl": "Widząc, że wysłuchała mnie i zrobiła, jak mówię, odetchnąłem z ulgą…",
+      "kr_sha256": "7bec0a5e77470a50c5ff63bb60d3379fe10217b1f4630c02a6832fc1281ba1cf",
+      "en_sha256": "e286d13bda4ad19f1b9efa709c51ca45aae054630daa22dbae8087b0babbfb97"
+    },
+    "dataList[id=27].content": {
+      "pl": "i cofnąłem się dwa, trzy kroki za plecy Grzeszników, patrząc w zamyśleniu na Ishmael.",
+      "kr_sha256": "de67dd1fb5d42cd72f8f658a117bf9137eafefd3507c7d6b7cbd8e4c436ee535",
+      "en_sha256": "959ffa520629dc67db6d481ef7514e982831246cd24d3a8e52385e6182c96d3b"
+    },
+    "dataList[id=28].content": {
+      "pl": "Wbijemy harpuny i przyciągniemy ich statek na siłę! Ktoś musi złapać ster i skręcić na mój znak!",
+      "kr_sha256": "930d47889b11d679bc787d68b0d398635e372a6e986adf39691338ac82878187",
+      "en_sha256": "945f42b60f4a28410764c4a9160eb06c7a34bec9a4d2f0cef86fdf82212b1f01"
+    },
+    "dataList[id=29].content": {
+      "pl": "Hm. Silnik też trzeba będzie wyłączyć w odpowiednim momencie.",
+      "kr_sha256": "54de4e1ffc526080662d3226affdaa8c15a6fdd0aab91c3f0d1a0b008f91a324",
+      "en_sha256": "059806a27157950bca0e0f880b1b79ab6b90fa9757dc7070080dc0e64c4fdea7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jak na tak pewną siebie deklarację, ziewnięcie trochę psuło efekt, ale Ishmael nie zwróciła na to uwagi i nie ruszyła się z miejsca.",
+      "kr_sha256": "2aa11fc6f0644d6b569c3797bbbb5118110e18c39eb8fc43996ede3e9d642b1b",
+      "en_sha256": "70d5bf5e880c0ac0d42dead962ed61ffb3bf6669a011ac82526f1641530121aa"
+    },
+    "dataList[id=30].content": {
+      "pl": "Hej, ty tam! Przynieś zapasową linę! A ty idź do sterówki i czekaj!",
+      "kr_sha256": "b00146e1b0cc82b6faa8adfb5bf53b4c284d7ffa93b34572be191ee88369cea7",
+      "en_sha256": "ec7cf45a8f213d2a592d23931064878e0d13b013ac7baa101083a9b909e4f493"
+    },
+    "dataList[id=31].content": {
+      "pl": "Patrzyłem na szybkie i pewne objaśnienia, na przytakującą Outis, na uwijających się Grzeszników.",
+      "kr_sha256": "72854f61ef7d6d93e17d8861777609c95d8d838a24b7de106e550ada1eda7463",
+      "en_sha256": "5cfd708667f04a6bdabbb85af683b33bb9a97829f96aaf412bd7c085a6746248"
+    },
+    "dataList[id=32].content": {
+      "pl": "I patrząc, jak Ishmael ciska w stronę pirackiego statku harpun, który tak starannie naostrzyła, uświadomiłem sobie, że nie mogę pozbyć się wrażenia rozdźwięku.",
+      "kr_sha256": "44946ff9d14642879377751fe1c183ffac5844f843ccbbf43ffa2fc808b0a530",
+      "en_sha256": "b962e447c8140efdde0f2e55c66c1e4fdc69296f95fcde512d2f266814d046ea"
+    },
+    "dataList[id=33].content": {
+      "pl": "Wrażenia, że Grzesznicy, którzy wyglądają na tak zgranych, może tak naprawdę dbają tylko każde o swój cel.",
+      "kr_sha256": "7df125fbde651e5ffb19c6e5b9e57c58e0c51ed82b6636e3912480ac2ba2c54c",
+      "en_sha256": "7ad5c537b7a8c50bc88312b2c6eae6f12cdd9ae0f32f9f9cdd27e291d2dc149f"
+    },
+    "dataList[id=34].content": {
+      "pl": "Po głowie bez przerwy krążyła mi myśl, czy te chwile, w których martwię się o naszą wspólną przyszłość\ni coś proponuję, nie idą na marne.",
+      "kr_sha256": "fa10443da295da51a65fbe709d9d9fd5061884a4aadf88e65b59527e72610a85",
+      "en_sha256": "bf76ee45815f8d2c699865024366a60e1ee18b7a0f6c4cb4af7264455e236267"
+    },
+    "dataList[id=3].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jak ktoś, kto bez przerwy czegoś się boi albo na coś czeka…",
+      "kr_sha256": "58321470d76e207d65d218be8940fe0e81a3937203d4f98910f9b861c04761cf",
+      "en_sha256": "f57e6423c3845a39df3c42cd96eca8ab598408ce2b36a87ba524e572bd42365a"
+    },
+    "dataList[id=5].content": {
+      "pl": "nie odchodziła ani na chwilę od lunety zamontowanej na przerobionym Mephistophelesie (zapewne pomysł Rain).",
+      "kr_sha256": "d194a8d478a0be90fcdd6eb5c2fe19904ba78b759154540719042a0eb4993219",
+      "en_sha256": "c768aeb994a41c2b08d9ec562759dae322c464a2f584d0fabca72cbb0073b338"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dobra postawa, foko. Zawiedziona czujność to upadek oddziału. Nigdy nie zaniedbywać czujności - to od dawna moja dewiza.",
+      "kr_sha256": "c8cbbe85cec3f4feb1cf6c3da5e43338880e2e813d92228660059dfd79b95e06",
+      "en_sha256": "a5e2e6b46689bb40721e19bbf94dcaada36906f936d5846e3546358a773db89f"
+    },
+    "dataList[id=7].content": {
+      "pl": "Rozmawiałem z Outis, ciekaw, co myśli, ale odparła, że Vergilius już się tym zajął, a skoro Kierownik nie zamierza nic więcej robić, ona po prostu to przyjmuje.",
+      "kr_sha256": "d77aaee1346a6cdf31f3c24c8f1a45d243157346e560bd5c80a8670afd747752",
+      "en_sha256": "ffacae0a010adecd3d88a3503505ba4fe4f254d527bea868b271fbb485fcb488"
+    },
+    "dataList[id=8].content": {
+      "pl": "Dodała, że jeśli znów dojdzie do starcia, nie będzie się hamować, ale gdy nie ma potrzeby, nie zamierza toczyć przepychanek, które tylko psują wszystkim morale.",
+      "kr_sha256": "c9e758c78202156bf0b041c6ee7ab17046ba9d0c1ad6560a07b6b6acaaa652d5",
+      "en_sha256": "a7a1d6fb6e336f34a36d190a379a3c088cb3d14d010c5c9575f9b8cfc0f8592c"
+    },
+    "dataList[id=9].content": {
+      "pl": "<Z Outis… chyba mogę odetchnąć.>",
+      "kr_sha256": "8395cc652a66f9c203e2881dec1ce1ea8de9c27203289a8378fc811bed136625",
+      "en_sha256": "37bee38c7dbc924d12193bac2e3da342ff4a208af973f0653c9f03c513fecc22"
+    }
+  }
+}

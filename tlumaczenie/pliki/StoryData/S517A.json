@@ -1,0 +1,134 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "M-my mieliśmy wejść na wasz statek! Wy podłe gnoje…",
+      "kr_sha256": "ef24d04aced98b4437ac42886550e0b0f27e479a5a3aa9d3c4c91f21454b823c",
+      "en_sha256": "ee1e2cc59a15c8f7a0e90e2fce35ea36578f09124392212c828d075b34071fa2"
+    },
+    "dataList[id=10].content": {
+      "pl": "Smee… o to jej chodziło? Że jak ją tkniemy, to będzie źle…",
+      "kr_sha256": "093f268f8bdb68878b1bf46e66a774ff053376397d8ecff3c13280c902cfd56d",
+      "en_sha256": "7494ab86e86d540667e0874dfffbc57dba525dec302841f0d3773ccb1bb7a273"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie.",
+      "kr_sha256": "d2c923192ea641eaffa6908f73bbbaf7130158071af1778ad98bc4a5b1f09180",
+      "en_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Wstyd… to nie jest coś, co się czuje… przy takich drobiazgach.",
+      "kr_sha256": "8d539a8f513dfaa82b03a2e203d972e2cd1b8f40b51181fcb23031318af166cc",
+      "en_sha256": "e39402b448f23e48d70320ed4a9d3a383d3eaab510703adb9fe03c5f47519545"
+    },
+    "dataList[id=13].content": {
+      "pl": "Co?",
+      "kr_sha256": "ad515411f8355b6183c96154ec9514f8daa2a114beedbd128930008eb202d731",
+      "en_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e"
+    },
+    "dataList[id=14].content": {
+      "pl": "Kiedy wszyscy, z którymi płynęłaś, giną psią śmiercią, porwani obłąkańczym podżeganiem… a jedyny dźwięk, jaki słyszysz… to bicie twojego serca, które jedno zostało.",
+      "kr_sha256": "dc9cee68fd36fc124c32bdb7e7dee3c1e2adf3fcf05dcdf7f4d1c8bde931bcce",
+      "en_sha256": "03746532a1b1ca859034cee29c1bbc9e399712c54957114bd7881a8eff6a9771"
+    },
+    "dataList[id=15].content": {
+      "pl": "Za… zaczekaj.",
+      "kr_sha256": "dc5f5375682498fc9a2b7747feeb045f4a4183b224831b760ae93eb46abf1e28",
+      "en_sha256": "a7cf3cbaebca6ba71f099119bdd9f37fb9db86f7b1b340eb8021cb0d037da0c7"
+    },
+    "dataList[id=16].content": {
+      "pl": "I kiedy pojmujesz, że nawet w tym całym nędznym położeniu… to serce bije, bo chce przeżyć…",
+      "kr_sha256": "0c23c8015d238f7939b7f752d32e0c097b485f2a2de0875f0a9744797cd80680",
+      "en_sha256": "71a0d37e105ba41d63124c41fdaaede6f56f786c721e7306733e581307de56a7"
+    },
+    "dataList[id=17].content": {
+      "pl": "Wtedy się go czuje. Wstyd.",
+      "kr_sha256": "0cd3c9c55152cb61e759c2ac0ad2bfd90b6163d14b1441b8ab5b82b5b55887fc",
+      "en_sha256": "e3d7c22e545c90a3b3a09bf34c429ecb1fe8aee282500858c90b52bc67df1154"
+    },
+    "dataList[id=18].content": {
+      "pl": "Czekaj no. Jak patrzę na wasz statek, to chyba naprawdę nic nie wiecie…",
+      "kr_sha256": "2a21fb752cdffdf90f9d7ac073180247ecf81c35f2d17f9b78cd27eea64b4c1e",
+      "en_sha256": "f728a829ac5ae56b96ca102d623bffc0c88bab2f1dd9893f77391eef0438b718"
+    },
+    "dataList[id=19].content": {
+      "pl": "Jak mnie oszczędzisz, wszystko wam powiem. I wstawię się za wami u szefa.",
+      "kr_sha256": "35d06be5be62bb44b09dfba6dbf42c13a2010a0957ec63e3003b68ff9ec5778d",
+      "en_sha256": "94461d27fdcb432f939f054d16abac4e714844624900f3e4a6e8b8aa41e7d189"
+    },
+    "dataList[id=1].content": {
+      "pl": "Trochę nam się śpieszy~",
+      "kr_sha256": "3092bb8c536a405ed9cfa4cb1a04d95a2b9a58f4927f55523a028425c39ea7a7",
+      "en_sha256": "8010321eb5ce925c759c74e5dd9633e6d096f4868428b8d5b4dd6a7103cb91ab"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie wyjdziecie na tym stratnie, nie? Jak i mnie zabijecie, to szef może… opacznie! to zrozumieć.",
+      "kr_sha256": "6314a39f8c15d3ea07f5e95b01b2b673682c8cacd58790c8b23708b1af6315a8",
+      "en_sha256": "d921658c1f485061422bb8c1f6f8749e46fe2e00c2112d1c5900f2274336b58a"
+    },
+    "dataList[id=21].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "895361ffbf88d5a8c40d47f8dd3d03df2042ca9360d08738bcbb4faa39495404"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ha, ha…! No nie? Kusi, co? Jak tak zrobicie, to może cudem wydostaniecie się z jeziora…",
+      "kr_sha256": "c18988ff5c87c98ce6a6d620698959867d0bcf8a3a6861965e7fd98d52c05333",
+      "en_sha256": "c8f159f7865963a564b8cffad0a48f0cbb610ee98f91c4e9a3318753e7b658a3"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Haa, aż żałosne jest wysłuchiwać po kolei tych pustych, oczywistych gadek.",
+      "kr_sha256": "4b00c7b2fbfa4064f469d7206f7f7ac7f5ec6ec8898dc5a59eac0fb7f6418008",
+      "en_sha256": "24001bdeab0fd21f21693b13e83a4523aaa71cb053515454c2a5c37e8365e0d7"
+    },
+    "dataList[id=24].content": {
+      "pl": "To był ostatni, tak? Możemy wracać na statek.",
+      "kr_sha256": "c040fc9b8cfa5100b2f192a6896dde1c573038ede0a6468a95bc1a933573ba3b",
+      "en_sha256": "89babaa5ae72cda1b8fe0294f3898d97950157f26bf536228547de454661c7f2"
+    },
+    "dataList[id=25].content": {
+      "pl": "…Na statku, na którym nie został nikt, łopotały już tylko żagle.",
+      "kr_sha256": "53ff35f2781df80bb379afdbdbd0511aedeccff4e82fd742d3c824786192194b",
+      "en_sha256": "51e4917a2ad99e5c3fe897c1107df44482a675e843a805e7727f90ea5f9d5bb3"
+    },
+    "dataList[id=2].content": {
+      "pl": "Zamiast mielić ozorem, lepiej gadaj prawdę, dla własnego zdrowia.",
+      "kr_sha256": "4fe36a32696a1b1c7656fc480a07a149e65cba6b5ec5cab6e89117f2ea8d7a07",
+      "en_sha256": "9a3cde8ad17f7000d4b3b44769e279eea735e14e12d6b60629cae2f1d550dbc8"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wyśpiewaj. Skąd jesteście?",
+      "kr_sha256": "9c03b7503d65db0e6b3829ef99a046530c84d2a5a16d4e0e55d30230f29a9224",
+      "en_sha256": "4010b73bb81fc3023c67a28c52fee8bdf1894111b93da6e429fff25fcb402dbe"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nikt, kto tknął naszą zastępczynię kapitana, nie odpłynie stąd w jednym kawałku.",
+      "kr_sha256": "2ef37829b9cac54a26b4c8f9d8a27945139ca322bea914c6a2298a11cb7fe191",
+      "en_sha256": "09323387eb302cf663dec4a4e23ab9a01ee2accd4679c9baa13d9c4cddb57b4c"
+    },
+    "dataList[id=5].content": {
+      "pl": "To wstyd dla naszej bandy! Kapitan Hook kazał was nie oszczędzać!",
+      "kr_sha256": "5b7b64b1990206705527af00d59d2763279a4c3f4fcf89f896edde106b61ab6c",
+      "en_sha256": "7536186ff6c983c36acf4705ec10014923bbd6e835860c03e9a1d389770cd84d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Heh, piękna lojalność, nie ma co. Nawet mi się podoba.",
+      "kr_sha256": "34132480cef2595454bc13ed74d05a78fedbf9d21ef667bf6d0592ef3f54d076",
+      "en_sha256": "8a220abed3362800f6331c25f280a560188d305f886e7c9eac6a59c9c54c8473"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Ale kto ci kazał mielić ozorem?",
+      "kr_sha256": "39ac607725bf148b2516d7d8e4b25fd4569b48648c84f8c86972373e443ac767",
+      "en_sha256": "b88e7be95ae724dffc0bfba818b536b601e52674f4b4d0289fe3279df7e3e3e5"
+    },
+    "dataList[id=8].content": {
+      "pl": "Cha! Myślisz, że takie groźby na nas podziałają? Wyglądamy ci na jakieś ciepłe kluchy?",
+      "kr_sha256": "9127a421d0816de867f524528e2081e874b83f4e0cc1fecdf1460eb887a4f559",
+      "en_sha256": "49df25a197cb87122d9a61936bb82b9f87cdfb5bba1398c64f7cf6eed0bae1b5"
+    },
+    "dataList[id=9].content": {
+      "pl": "Uparte są te typy… Darowaliśmy życie ich zastępczyni kapitana, a ci nawet nie podziękują…",
+      "kr_sha256": "e0c93eb1e9a5b8513b2d84e12d1ced4e10eeffdb6d84d99417a853eb37d09637",
+      "en_sha256": "73384b0fefa28225bcd1f2cb5b11bd2b55bb09f25104bdfbee10e17f36af247b"
+    }
+  }
+}

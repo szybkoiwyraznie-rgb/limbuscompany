@@ -2,1462 +2,1467 @@
 
 *rok 984-12 · P Corp. · Dystrykt 16*
 
-> Z ciężkimi sercami
-> wysiadamy z pociągu.
-> Skrywam w sobie pewną prawdę,
-> zapomnianą nawet przez tę, której dotyczy.
+> Z ciężkim sercem
+> wysiedliśmy z pociągu.
+> Ukrywam pewną prawdę,
+> którą zapomniał nawet ten, do kogo należy.
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 58 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 5 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
-### Etap 7-1 · O CODZIENNOŚCI I ZLECENIACH NIEZBYT SŁAWNEJ, LECZ DZIELNEJ DON QUIXOTE
+### Etap 7-1 · O codziennym żywocie i zleceniach mało sławnej, lecz dzielnej Don Quixote
 
 *— Przed walką —*
 
-The night approacheth with great haste;
-Yet thou shalt hew open a path, cleaving the shadows in twain,
-With the blessings and approval of thy family of which there is no equal,
-Challenge and vanquish all things perilous,
-And at last—reach true happiness;
-Thus how indubitable,
-The magnificence with which mine ingenious adventures of to-day shall shine.
-Which is... our adventure, as well.
-You remember the words, right? A Fixer must maintain a head clear of corruption, speech free of deceit, and conduct guided by clemency.
-Show courage in adventure, and bear pain in suffering.
-And pray, forget not the mercy for the downtrodden...
-... and last but not least...
-... Pursue your dream, even if it means wagering your life in the chase.
-Should you ever fail to stand by even one of these tenets...
-I’ll smack you guys upside the head myself.
-Steel yourself and always, always keep moving forward.
-Is that not...
-... a threat most unfair?
+Choćby noc nadciągała w pośpiechu,
+przetnę ten mrok i ruszę naprzód,
+z błogosławieństwem i łaskawym przyzwoleniem rodziny, jakiej drugiej nie ma na świecie,
+wszelkie niebezpieczeństwa przemogę
+i szczęścia dosięgnę;
+przeto nie masz wątpliwości,
+że i dziś czeka mnie przygoda nad przygodami.
+I… że to także nasza przygoda.
+Pamiętacie, prawda? Fikser ma mieć czyste myśli, szczerą mowę i wielkoduszne czyny.
+W przygodzie odwagę, w trudach wytrwałość.
+Dla potrzebujących miłosierdzie…
+A na koniec.
+Choćby za cenę życia, gonić za marzeniem.
+Jeśli nie dotrzymacie choćby jednej z tych zasad,
+przyjdę i osobiście dam wam po łbie.
+Bądźcie zawsze czujni i idźcie prosto przed siebie.
+Toż to…
+…groźba zaiste nieuczciwa.
 
-#### P Corp. WARP train platform
+#### Peron pociągów Warp P Corp.
 
-**Don Quixote:** Manager Esquire... how unfair of thee...!
-**Dante:** …….
-**Don Quixote:** Most unfair, I say...!!!
-**Dante:** What is it this time...?
-**Don Quixote:** For once have I believed that 'twas my time to shine...!!
-**Don Quixote:** Much did I wish to be the one to pull off the final flourish in its deserved splendor...!
-**Don Quixote:** 'Twas my chance to mark my name in the newspapersuhuuhhh...!!!
-**Dante:** …….
-Returning to P Corp.'s WARP train Station seemed to always remind Don Quixote of our last misadventure. She'd repeated that exact same complaint a few times by now.
-**Don Quixote:** Hooh...? Wherefore dost thou make an expression of such great dourness, Manager Esquire...?
-**Don Quixote:** How untrue, how untrue! Dost thou not see?
-**Don Quixote:** All things blessed with existence has heart! Even the little critters, and indeed, even the blades of grass which most people bother not to linger even a fleeting thought upon! Forsooth, an existence of a heart necessitates an 'expression' wouldst thou not say?
-**Don Quixote:** That is to say, we mustn't let the strength of the body be the scale with which we judge one's measure; thus persevere, let only thy unbending heart be the tool with which thou dispensest justice! Hark, hark!
-**Heathcliff:** Ugh... Right, out with it. Who encouraged the lass this time?
-**Don Quixote:** Hearken unto me, Manager Esquiiiiiiiiiirrrrreeeehhhh?
-Some time ago, in the freight car of the WARP train...
+**Don Quixote:** Mości Kierowniku… to nieuczciwe…
+**Dante:** …
+**Don Quixote:** Nieuczciwe, powiadam…!!!
+**Dante:** O co znowu chodzi…
+**Don Quixote:** Myślałam, że wreszcie nadeszła moja kolej…!!
+**Don Quixote:** Przeto chciałam choć tym razem dokonać wspaniałego finału…!
+**Don Quixote:** A była to przednia okazja, by me imię zagrzmiało w gazetach…!!!
+**Dante:** …
+Don Quixote… najwyraźniej za każdym razem, gdy trafiała na peron P Corp., przypominała sobie niedawne wydarzenia, bo powtarzała te same słowa już nie wiem który raz.
+**Don Quixote:** Hę… Ale czemuż masz taką skwaszoną minę, Mości Kierowniku…?
+**Dante:** Przecież ja nie mam żadnej miny…
+**Don Quixote:** Nieprawda, Mości Kierowniku. Azaliż tego nie widzisz?
+**Don Quixote:** Nawet małe zwierzątko, nawet źdźbło trawy, które inni mają za nic, ma serce. A skoro ma serce, to i minę mieć musi.
+**Don Quixote:** Przeto niczego nie wolno nam lekceważyć tylko dlatego, że jest słabe! Zawsze trzeba czynić sprawiedliwość z prawym sercem, oto com chciała rzec!
+**Heathcliff:** Ech… Kto jej znowu pozwolił otworzyć gębę?
+**Don Quixote:** Słuchasz mnie, Mości Kierownikuuuuu?
+Niedawno, w wagonie towarowym pociągu Warp.
 
-#### Aboard Mephistopheles, Past
+#### Na pokładzie Mephistophelesa: przeszłość
 
-**Don Quixote?** (*???*): …….
-**Dante:** D-Don Quixote, hey? Can you hear me? S-say something...
-Don Quixote regards me silently.
-... No. That's... some eldritch being, who I can't help but wish is Don Quixote... gazing at me.
-She opens her mouth. My instinct is screaming at me to not listen to her. But...
-**Don Quixote?:** …….
-**Dante:** D-Don Quixote...
-**Don Quixote?:** …….
-**Don Quixote?:** ... Has the... ... ended?
-**Dante:** …….
-**Dante:** No...
-**Don Quixote?:** ... Is that so.
-**Don Quixote?:** Rocinante, to me...
-**Don Quixote?:** ... I beseech you.
-I don't know if I gave her the right answer.
-Though my answer was an almost instinctual relay of a thought that manifested in my head, Don Quixote closes her eyes upon hearing my reply.
-As though drifting away into a gentle, pleasant dream.
-And I carefully slip the ragged pair of running shoes she called Rocinante onto her feet.
-And I make a silent wish.
-Let her blood-red eyes never, ever open again.
+**Don Quixote?** (*???*): …
+**Dante:** D… Don Quixote? Słyszysz mnie? Powiedz coś…
+…Don Quixote wpatruje się we mnie.
+Nie, wpatruje się we mnie nieznana istota, o której chciałbym myśleć, że to Don Quixote.
+Ta istota chce coś powiedzieć. Instynkt podpowiadał mi, że nie powinienem tego słuchać, ale…
+**Don Quixote?:** …
+**Dante:** D-Don Quixote…
+**Don Quixote?:** …
+**Don Quixote?:** …czy… już się… skończyło?
+**Dante:** …
+**Dante:** Nie…
+**Dante:** Chyba… jeszcze się nie skończyło…
+**Don Quixote?:** …Rozumiem.
+**Don Quixote?:** Podaj mi… Rosynanta…
+**Don Quixote?:** …proszę.
+Nie wiem, czy moja odpowiedź była właściwa.
+Mówię po prostu szczerze to, co przychodzi mi do głowy, a wtedy oczy Don Quixote się zamykają.
+Spokojnie, jakby śniła dobry sen.
+Potem wkładam jej na stopy stare trampki imieniem Rosynant.
+W duchu pragnę jednego.
+Żeby te czerwone oczy już nigdy się nie otworzyły.
 
-#### P Corp. WARP train platform Past
+#### Peron pociągów Warp P Corp.: przeszłość
 
-**Don Quixote:** …….
+**Don Quixote:** …
 **Don Quixote:** …Hm?
-**Don Quixote:** Arriv... have we arrived?
-**Don Quixote:** Hunnhhh... FIE!!! What devilry is this?! Whither hath the villainous Bloodfiend gone?
+**Don Quixote:** Czyżbyśmy… już dojechali?
+**Don Quixote:** Cooo… cóż to?! Co się tu stało?! Jakim cudem ów nikczemny Krwiopijca, którego ścigaliśmy, przepadł bez śladu?!
 **Dante:** Don Quixote…
-**Don Quixote:** ... Didst thou strike down the cur?!?!
+**Don Quixote:** Czyżbyś to ty, Mości Kierowniku, go pojmał?!!
 
-#### P Corp. WARP train platform
+#### Peron pociągów Warp P Corp.
 
-And, back to present...
-**Rodion:** I kinda feel like we all missed out on something cool. Wish I was there with Faust and Dante when it all went down to see how you guys managed to kill that guy, y'know?
-**Outis:** Let's not leave a certain someone out of the story, hmm? She was there as well, though she embarrassingly passed out like a coward in front of that Bloodfiend. The shame of Limbus company, I say.
-**Ryōshū:** S.O.L.C. Pathetic...
-**Heathcliff:** ... C'mon. We all passed out too, didn't we?
-**Don Quixote:** Hnnnnngggghhhh...!
-**Outis:** I suppose I should have been there to take the reins of the Sinners.
-**Sinclair:** Were you that scared of that Bloodfiend, Don Quixote...? That's okay. I understand how you feel.
-**Don Quixote:** Hooah... A true hero standeth still and calm, unmoving in the face of such base mockery...!
-**Ishmael:** I agree, Rodya. I do feel like we missed out on something big.
-**Ishmael:** Because when we got there in the aftermath, all we saw was a very confused-looking Dante standing over the Bloodfiend's... exploded... melted... parts.
-**Dante:** Huh? I-I was...? Standing? Confused? Was I?
-**Don Quixote:** Forsooth! Why didst thou not wake me?! I would have even forgiven thee for slapping my cheeks upside-down—
-**Sinclair:** So... what actually happened in there?
-**Dante:** I-I already told you guys earlier, didn't I?
-**Ishmael:** What?
-**Ishmael:** You just trailed off with a "That's... uh... Y'know..." until we changed the subject. What are you talking about?
-**Outis:** Executive Manager, perhaps you were in a similar state of explosive delirium to the one you experienced earlier?! I am referring to the time when your head burst into flames!
-**Dante:** Oh, n-no, it's, uh...
-Outis began glaring at me warily as though my clock—head—was about to explode at any moment.
-**Dante:** That... didn't happen.
-**Rodion:** "That didn't happen", huh...?
-**Rodion:** Well, if ya won't talk, then~ I turn to Miss Faust, our second eyewitness! Can I get some statements from you, madam?
-Rodya asks confidently, still in the mood to play detective.
-**Faust:** Faust does not have any information she deems necessary to share at the moment.
-**Rodion:** Gotcha, then right back to you, witness Dante—
-**Vergilius:** Listen up. I have an important announcement to make, so pay close attention.
-... I have no idea if it was a coincidence or not, but...
-... Vergilius stepped in at just the right moment to divert the Sinners' away from me.
-**Vergilius:** As you are all well aware, we have been contracted by P Corp to work on a case here.
-**Vergilius:** ... Hm. I suppose we've done this song and dance enough times for you to know what's coming.
-**Heathcliff:** Right, right. I 'spose we'll be havin' a scuffle, song, dance, whatever the higher-up toffs want with Distortions or Abnormalities or what have you. Did I get that right?
-**Don Quixote:** Aha! And 'tis a quest that leads us to lay claim upon another Golden Bough in our hands, is it not?!
-Don Quixote replies, brimming with excitement.
-**Vergilius:** Yes. Well, if the two of you were able to catch on that quick, then I don't suppose any further elaboration is necessary.
-**Vergilius:** However, this operation will be somewhat...
-**Vergilius:** ... No, let me correct myself. This operation will be 'drastically' different from anything you have done so far. It may be one of our most... bothersome missions.
-**Ishmael:** Well... when hasn't it been like that?
-**Ishmael:** I guess it would be pretty 'bothersome' to have to tag along with a group that's two, three times larger than our own, though. But...
-**Faust:** The Sinners' intuition appears to be growing sharper by the day.
-**Ishmael:** Oh... are we... actually?
-**Ishmael:** You know what? I think I'm just going to... keep these guesses to myself from now on.
-**Vergilius:** It's not something that can be negotiated. Well, isn't it better to join a group three times our size rather than to oppose it?
-**Outis:** Will this be a joint operation, then? Who will we be working with?
-**Gregor:** Mmm... can't say I have the fondest memories of... joint operations.
-**Yi Sang:** Memories of pain, if you will.
-**Dante:** …….
-Our mission at K Corp. was our first and last experience with a 'joint operation'.
-**Rodion:** Eugh, I still vividly remember watching Meursault's arm flyin' off, smacking against a pillar, and squelching onto the floor...
-**Meursault:** A more accurate recounting of the event would have included the fact that my scapula was also forcibly separated from my torso.
-**Rodion:** Can't we just keep this between us? The other guys'll just get in our way and screw everything up...
-**Outis:** I can't believe I'm saying this, but... I strongly agree with that one.
-**Vergilius:** How presumptuous of you all.
-**Vergilius:** You'd do well to remember that you are not the only team coming into this operation harboring such arrogant thoughts.
-**Vergilius:** This contract is, after all, an Open Contract posted by the Hana Association, the Association overlooking the operations of Fixers—
-Vergilius stopped himself, noticing an ominous aura from one of the Sinners.
-**Don Quixote:** HAAH—
-There stood Don Quixote, practically vibrating with excitement...
-**Vergilius:** ... Someone, gag Don Quixote. At your earliest convenience.
-**Outis:** Allow me.
-**Don Quixote:** Uoogh! Outi—mmph! Mmph!
-**Vergilius:** ... Anyway. This means that our colleagues joining this operation won't be any ragtag bands of Fixers from some alleyway Office no one's ever heard of. It is very likely that Fixers from somewhat established Associations will be joining us.
-**Don Quixote:** MMMPH!! MMH! MMH! MMH! MMH!
-**Outis:** You...! Stop wriggling your lips!
-I am so glad that Outis was here to stop Don Quixote from exploding into joy.
-Because if she hadn't, we'd be drawing the attention of every single person in a sizable radius around us.
-**Heathcliff:** Right. So what kind of monster are we dealin' with this time?
-**Ryōshū:** More than that— How do they want it done?
-**Sinclair:** You're talking like some shady Backstreets Fixer...
-Vergilius looked up just as Heathcliff asked his question.
-**Vergilius:** Further details...
-**Vergilius:** ... will be shared by our client, who graces us with her timely arrival.
+I z powrotem w teraźniejszości…
+**Rodion:** Szkoda trochę, że nikt z nas poza Faust i Dantem nie widział ostatniej sceny.
+**Outis:** Ściśle biorąc, ta tutaj też była na miejscu. Zemdleć sromotnie z Krwiopijcą przed nosem - oto żywa hańba Limbus Company.
+**Ryōshū:** H.L.C. Żałosne…
+**Heathcliff:** …Przecież my też zemdleliśmy, nie?
+**Don Quixote:** Gggrrrhhh…
+**Outis:** Mimo wszystko przynajmniej ja powinnam była zostać na nogach.
+**Sinclair:** Aż tak bała się pani Krwiopijcy, pani Don Quixote…? Nic nie szkodzi, ja to rozumiem.
+**Don Quixote:** Fuuu… Prawdziwy bohater winien znosić wszelkie zniewagi ze stoickim spokojem…
+**Ishmael:** Faktycznie, jak mówi Rodion, trochę szkoda, że przegapiliśmy decydujący moment.
+**Ishmael:** Bo zobaczyliśmy tylko porozrywane po wagonie… szczątki tego Krwiopijcy i Dantego, od którego aż biło ‘nie mam pojęcia, co z tym zrobić’.
+**Dante:** Hę? Ja… tak wyglądałem? Byłem aż tak skołowany?
+**Don Quixote:** Właśnie! Czemuż mnie nie obudziliście! Choćby trzeba mnie było wytrzaskać po obu policzkach, plask, plask…
+**Sinclair:** To… co się właściwie stało?
+**Dante:** P-przecież już mówiłem…
+**Ishmael:** Słucham?
+**Ishmael:** Powtarzał pan tylko ‘Eee… hm, no bo? Eee… hm, hm.’ Co niby nam pan powiedział?
+**Outis:** Czyżby Kierownik znów dostał napadu obłędu, jak wtedy, gdy z głowy buchały panu płomienie i mówił pan od rzeczy?!
+**Dante:** N-nie, to…
+Outis wpatruje się we mnie groźnie, jakby mój zegar, to znaczy moja głowa, miał lada chwila wybuchnąć.
+**Dante:** To… nie było nic takiego…
+**Rodion:** Hmm, czyli nie…
+**Rodion:** To zmieniamy świadka~ Druga naoczna świadkini, pani Faust! Ma pani coś do powiedzenia?
+Rodion, wciąż najwyraźniej pochłonięta zabawą w detektywa, pyta z zapałem.
+**Faust:** Faust nie ma chyba w tej sprawie nic do przekazania.
+**Rodion:** No to z powrotem do Dantego…!
+**Vergilius:** Dobrze. Mam dla was komunikat i macie go uważnie wysłuchać.
+…Czy to przypadek, czy też wiedział, w jakim jestem położeniu…
+…Vergilius wtrącił się w samą porę i odwrócił uwagę Grzeszników.
+**Vergilius:** Jak wiecie, dostaliśmy zlecenie od P Corp.
+**Vergilius:** …Hm, skoro za każdym razem jest tak samo, chyba nie muszę już nic tłumaczyć.
+**Heathcliff:** Taa, taa, znowu trzeba ubić jakieś Zniekształcenie czy Anomalię, oddać, upiec, usmażyć i tak dalej?
+**Don Quixote:** A na koniec! Wiem także, że to zlecenie, dzięki któremu zdobędziemy Złotą Gałąź!
+Don Quixote odpowiada z werwą.
+**Vergilius:** Tak. Skoro nawet tych dwoje to wie, reszta z pewnością też.
+**Vergilius:** Jednak… tym razem operacja będzie wyglądać nieco…
+**Vergilius:** Nie, poprawię się: ‘znacznie’ inaczej. Może się okazać najbardziej kłopotliwa ze wszystkich dotychczasowych.
+**Ishmael:** Cóż… a była jakaś, która nie była?
+**Ishmael:** Chyba że nagle mamy działać w grupie trzy razy większej od nas… to faktycznie byłoby kłopotliwe, ale…
+**Faust:** Intuicja Grzeszników z dnia na dzień jest coraz lepsza.
+**Ishmael:** Ach… naprawdę… tak?
+**Ishmael:** To ja może… na przyszłość przestanę zgadywać na ślepo…
+**Vergilius:** To przesądzone. Cóż, chyba lepiej, żeby trzy razy więcej silnych przeciwników było jednak sojusznikami, prawda?
+**Outis:** Operacja łączona? Z kim?
+**Gregor:** Uhm… Wiesz, ja wciąż mam… nie najlepsze wspomnienia z operacji łączonych.
+**Yi Sang:** Bolesne to było wspomnienie.
+**Dante:** …
+Pierwszą operację łączoną przeprowadziliśmy w K Corp. i od razu okazała się ostatnią.
+**Rodion:** Do dziś pamiętam jak żywo, jak Meursaultowi odfrunęła ręka, grzmotnęła w kolumnę i spadła…
+**Meursault:** Ściśle mówiąc, razem z łopatką.
+**Rodion:** Nie możemy i tym razem zrobić tego sami? Inni nic nam nie pomogą, będą się tylko plątać pod nogami…
+**Outis:** Dawno nie zgadzałam się z nią tak gorąco.
+**Vergilius:** Arogancka uwaga.
+**Vergilius:** Lepiej zapamiętajcie… że nie tylko wy przyjdziecie na tę operację z takim nastawieniem.
+**Vergilius:** To zlecenie jest zarazem otwartym zleceniem wystawionym przez Stowarzyszenie Hana, które zarządza wszystkimi Fikserami…
+Vergilius urwał w pół zdania i zerknął spode łba w kąt, jakby wyczuł coś niepokojącego.
+**Don Quixote:** Ha…!
+Stała tam Don Quixote, cała rozdygotana, o krok od wybuchu entuzjazmu.
+**Vergilius:** …W tym miejscu niech ktoś łaskawie zatka Don Quixote usta.
+**Outis:** Ja się tym zajmę.
+**Don Quixote:** Uooch! Outis… mmf! Mmmf!
+**Vergilius:** …To może być zgromadzenie nie Fikserów z biur wielkości mysiej nory, lecz Fikserów ze Stowarzyszeń, którzy mają jaką taką renomę.
+**Don Quixote:** Mmmmf!! Mmf mmf mmf mmf!!!!
+**Outis:** Ty… możesz choć na chwilę zostawić tę jadaczkę w spokoju?!
+Dobrze, że Outis zatkała jej usta z odpowiednią siłą…
+…inaczej Don Quixote mogłaby ściągnąć na siebie uwagę wszystkich dookoła.
+**Heathcliff:** No to co niby mamy załatwić?
+**Ryōshū:** Nie. Mnie ciekawi, jak to załatwimy.
+**Sinclair:** Mówi pani jak Fikserka z Zaułków…
+W tej samej chwili, gdy Heathcliff zadał pytanie, Vergilius spojrzał przed siebie.
+**Vergilius:** Szczegóły…
+**Vergilius:** …usłyszymy od zleceniodawczyni, która akurat do nas idzie.
 
-### Etap 7-2 · O TYM, JAK LIMBUS COMPANY PO RAZ NIEZUPEŁNIE PIERWSZY ZE SKRZYDŁEM WSPÓŁPRACUJE
-
-*— Przed walką —*
-
-#### P Corp. WARP train platform
-
-So she's the one we were supposed to meet here at the station...
-**???** (*Zleceniodawca*): My, my... what an honor this is, to meet the Red Gaze himself in the flesh.
-**Cesara:** Everyone, I am pleased to meet you all. I am Cesara, Head Manager of P Corp. Archival Department.
-**Outis:** Archival Department? So you are... bookkeepers, then?
-**Cesara:** In a manner of speaking, yes. It is a rather significant department within P Corp., regardless of how other Wings treat their own archivists.
-**Gregor:** If a bigwig like the Head Manager of such an important Department is here to see us herself, then... boy, I guess we really are putting our names out there.
-**Cesara:** Not an entirely incorrect assessment. I did hear some things about you and Limbus Company through the word of mouth.
-**Cesara:** What was it...? Ah, yes. A medium-sized enterprise with its employees gladly braving death to see a contract to its end. All just to obtain these... 'Golden Boughs'.
-**Gregor:** That's true, I guess, but...
-**Dante:** Hey, she's actually making us sound pretty impressive, huh...?
-**Don Quixote:** For-sooth! I, and my dearest compatriots, have vanquished countless evils through all kinds of hardships and deadly foes! Braved death, indeed.
-The other Sinners were more confused than impressed by her description, but it was clear from Don Quixote's practically twinkling eyes that she was immensely infatuated by it.
-**Vergilius:** We did receive a brief of this contract.
-**Vergilius:** A particularly stubborn Urban Nightmare case, which all kinds of Fixers have failed to rout despite their repeated attempts.
-**Cesara:** Correct.
-**Vergilius:** I doubt it is customary for the Head Manager of an entire department to greet every no-name Fixer Office looking to make a name for themselves.
-**Cesara:** Correct again.
-**Vergilius:** And seeing how you've gone to the lengths to privately deliver this particular contract to our hands...
-**Vergilius:** ... this isn't a simple Urban Nightmare eradication contract, is it?
-**Vergilius:** I sense that your expectations of us extend beyond simply defeating it.
-**Vergilius:** There must be a particular task you're expecting us to 'brave death' for, given your emphasis.
-**Cesara:** ... Hm. What an odd feeling. I wasn't going to hide it from you anyway, but... it feels as though you're reading me like an open book.
-We stared in dumbfounded silence as Vergilius effortlessly cut through the hoops to get to the core of the contract.
-**Cesara:** Yes. Your people were quite blunt about this when you contacted us first. That there's this 'Golden Bough' somewhere near our eradication target.
-**Cesara:** My, I was so astonished when I picked up that call. Your people refused to answer our questions, refused to tell us what those 'Golden Boughs' are, insisted that we let your people inside the zone to confirm the exact coordinates... I almost thought it was a prank call or something.
-**Vergilius:** I believe we also made you an offer you couldn't refuse.
-**Cesara:** ... Haah. I don't know if it's a particularly versatile agent or a very proactive intelligence department, but your company has some serious intel gathering capabilities.
-Cesara let out a deep sigh and leaned against a wall, her shoulders slumping slightly.
-**Ishmael:** So what exactly are we eradicating this time?
-**Ishmael:** Given that we have hopeful Fixers queuing up to join the mission... what, is an escaped Abnormality wreaking havoc somewhere like last time? Or is it a Distortion, because if it is—
-Cesara wordlessly stared at Ishmael as she began to rapid-fire her list of questions.
-**Ishmael:** Oh, uh... ah, right. Forgot to explain. So Abnormalities and Distortions are the kind of 'monsters' that may look similar at first glance—
-**Cesara:** ... If only our problem was just another monster to deal with.
-Something had caught my eye immediately after we arrived at this place.
-**Dante:** The missing persons flyers...
-Countless flyers, each in search of a different person, were taped to the pillars inside the station.
-Looks like people of P Corp. are randomly going missing in no discernible age or gender patterns.
-Cesara, realizing that we were staring at the wall of missing person flyers, began.
-**Cesara:** As you can see, the flyers are all old, faded, and tattered to the point where the papers are starting to peel off.
-**Cesara:** ... Which means that none of them have returned home safely.
-**Outis:** …….
-**Outis:** So we're not dealing with an entity, then...
-**Outis:** ... It is a phenomenon.
-**Cesara:** The land where the happiest smiles bloom.
-**Cesara:** The 'amusement park' of fables and legends, La Manchaland.
-**Sinclair:** La Manchaland...
-**Cesara:** More than several dozen people have been reported missing. But the real number is likely much higher.
-**Cesara:** Most of the guests who visited La Manchaland, which mysteriously materialized two months ago at the Backstreets of P Corp... are still trapped within.
-**Don Quixote:** They have gone 'missing', thou sayest? Yet how can that be? 'Tis against the nature of amusement parks to be so full of horror, not joy...!
-**Cesara:** I simply did not have enough manpower under my authority to deal with this. It was designated an Urban Plague three days after its first appearance, and now it's been escalated to an Urban Nightmare.
-**Vergilius:** Curious. If it is a mere Urban Nightmare, not even a Star of the City, then shouldn't P Corp. be able to easily handle this on its own?
-**Cesara:** Mm... that's the thing. The other departments aren't really interested in this phenomenon, which means that the Martial Department won't be sending their elite employees to handle this case.
-**Don Quixote:** Wha— Yet wherefore? Wherefore doth P Corp. not deploy their elite forces to swiftly vanquish this risk to the lives of the innocent?!
-Don Quixote was now completely and emotionally invested in this gripping tale of tragedy that our client was sharing.
-... Cesara seemed to be enjoying Don Quixote's excessive, almost theatrical reaction.
-**Cesara:** Because the phenomenon only affects the Backstreets.
-**Cesara:** Imagine if it happened somewhere within the Nest; squadrons of elite agents from the Compression Department would've descended the moment it manifested.
-**Vergilius:** That's enough beating around the bush, Head Manager Cesara. What more are you hiding?
-**Vergilius:** It would've been a walk in the park for someone of your status and station to requisition agents from a different department.
-**Vergilius:** So, explain. Why did you really go through the trouble of hiring Limbus Company?
-**Cesara:** Yes, yes. My, you really are unrelenting.
-**Cesara:** Fine. I confess. The goal of our department...
-**Cesara:** ... isn't the eradication of La Manchaland.
-**Dante:** ... Huh?
-**Cesara:** Now, you will soon be heading into La Manchaland with the other Fixers.
-**Cesara:** A piece of advice, if you will; do not let the other Fixers know that you are here to find the Golden Bough.
-**Cesara:** If they were to somehow find out that there is this mysterious artifact called the 'Golden Bough' hidden somewhere within that zone...
-**Cesara:** ... it could start attracting unwanted attention from Fixers who consider it a bounty separate from the eradication reward. No need to stir the pot, hm?
-**Cesara:** And I'm sure you are all savvy enough to know that it would be wise to keep quiet about the true objective of our department... if you know what I mean.
-**Ishmael:** I hear you loud and clear. Let's keep this hush-hush between P Corp. and Limbus Company, we both get what we want, and we can go our separate ways once this business is over. No fuss, no muss. Did I get that right?
-**Cesara:** That's a pretty good summary.
-**Outis:** Who do you think we are? I can tell you right now that, when it comes to OPSEC—
-**Outis:** ... some of us might fall slightly behind.
-**Vergilius:** It's about time we got to the point. We're only attracting more unwanted eyes by lingering here.
-**Cesara:** ... That's true.
-**Cesara:** Here is your mission. Enter La Manchaland. Find the thing—or someone—that created La Manchaland, and bring it to me.
-**Outis:** Or someone...?
-**Meursault:** "The thing—or someone" is too insufficient a description. We do not even know if what we seek is made of organic or inorganic material.
-**Sinclair:** So why do you need the... thing... person... who created La Manchaland? Shouldn't eradicating it be enough?
-**Cesara:** ... Hah.
-Cesara's eyes twinkled for a brief moment as they lingered on Sinclair.
-**Sinclair:** D-did I say something wrong...?
-**Cesara:** I don't know. I suppose I was flabbergasted by your boldness of daring to ask a question like that.
-**Cesara:** Notice how I'm not asking you why you're looking for the Golden Boughs?
-**Sinclair:** Ahh...
-**Cesara:** Well, it's not like a big secret or anything.
-**Cesara:** If you really do want to know, here it is. I just want whoever, or whatever it is behind this case to be held responsible for the damages they've caused.
-**Don Quixote:** Mm, forsooth! A villain who hath committed such wicked atrocity deserveth a punishment most fitting!
-**Cesara:** And as a little bonus, I get to put some achievements under my belt to give my department a little push to rise above the others. I could use some promotion right about now, you know.
-**Dante:** …….
-**Outis:** ... I suppose it doesn't matter whether we accept your proposition or not. You must have already reached an agreement with the top brass of our company.
-**Heathcliff:** ... Right. But what if, after kickin' the phenomenon's arse, we don't bother bringin' in the bloke who made that bizarre amusement park?
-**Heathcliff:** What'll you do then?
-Heathcliff spoke crassly, but it was a reasonable question.
-After all, there was also a chance that we could *fail* to bring the culprit here, even if we wanted to.
-**Cesara:** Well, then I suppose we'll start looking into what these 'Golden Boughs' are, even if we won't get our hands on them immediately.
-**Outis:** Hah. So you'll start getting in our way if we don't bring you what you want, is that it?
-**Cesara:** It would be a rather unnecessary and cost-ineffective research investment, of course, but you just might force our hand if you don't do as we requested.
-**Cesara:** Besides... While La Manchaland is only an Urban Nightmare at the moment, its threat level is rising exponentially. This means that more and more people in the City are beginning to catch wind of this case.
-**Cesara:** Numerous Fixers from all over the City are gathering here at this very moment to eradicate La Manchaland, to demonstrate my point.
-**Ishmael:** So, you're saying that we're not your only option.
-**Cesara:** Mhm, who doesn't love fame and fortune? We could always get a truckload of willing participants if we wanted to.
-**Cesara:** Oh, and maybe, just maybe, some Fixers among them may find themselves becoming particularly interested in these Golden Boughs. I swear, these precious artifacts must have a particular smell that attracts Fixers like bees to honey.
-**Ishmael:** ... Got it. You want this mission taken care of before the phenomenon attracts too much attention.
-**Cesara:** Oh, you're cutting right through the fluff again!
-**Cesara:** Anyways, you got that right. Isn't it so fortunate how we both seem to be under the impression that what each of us is looking for won't be of much use to the other? For now, at least?
-**Cesara:** I suppose that is why you're keeping the nature of those Golden Boughs discreet, and that is why we're keeping it on the down low about what created La Manchaland.
-**Ryōshū:** Agreed. The more eyes observe an info, the less value it has. Like run-of-the-mill mass-produced products.
-**Rodion:** Haah... of course it's all work talk. I got excited for a sec thinkin' we were about to get some nice souvenirs.
-**Cesara:** We have very high expectations for every single one of you.
-**Cesara:** After all, you're all willing to die for this, aren't you?
-**Dante:** She keeps saying that...
-This is what every single one of our contracts has been like.
-Our stability and safety go out the window the moment a mission begins in earnest.
-We share nothing but our cold goals and objectives, not exchanging anything deeper than the shallowest transactions.
-I'd grown to accept this as an inevitability, but...
-... I do know that this is... probably not the right way.
-**Don Quixote:** AHEM!
-Amidst the dull and resigned eyes of the other Sinners, Don Quixote's eyes alone burned with passionate fire.
-**Don Quixote:** Thou mayest put thy faith in us, Head Manager Cesara!
-**Don Quixote:** I, Don Quixote, and my compatriots here at Limbus Company shall put an end to the terrible reign of this 'La Manchaland', and rescue every single victim it hath claimed!
-**Don Quixote:** And mark my words; we shall pinch this vile rascal who created La Manchaland by the collar and present them before thee! Prithee, smite them with the hammer of justice in everyone's stead.
-**Cesara:** My, my...! You certainly know how to inspire confidence. That's more than I could say for the vast majority of Fixers I've known!
-**Don Quixote:** Sniff... I, Don Quixote, shall battle valiantly and honorably; thus shall my name be forever etched in the halls of P Corp....!
-Don Quixote was bouncing up and down like she was prepared to stand at Cesara's beck and call.
-**Heathcliff:** Please stop...
-**Outis:** This woman certainly wasted no time figuring out how to turn her into putty in her hands...
-**Heathcliff:** It really ain't that difficult to see how the lass works, to be fair...
-**Cesara:** Well, then! Shall we get a move on?
-**Don Quixote:** Let us depart! Lead the way, Lady Cesara!
-**Cesara:** Oh, I'm sorry. Sadly, I can't go there with you.
-**Cesara:** Please head to the location marked on this piece of paper.
-**Don Quixote:** Yet wherefore?! A journey on thy lonesome shall be so dreary, no?
-**Ishmael:** Isn't it obvious? If we show up at the Fixers' gathering with the Head Manager of a whole department in tow, we'll attract more eyes than superstars on a red carpet.
-**Rodion:** Yep. I'm sure they'll sniff out our connection to P Corp. at a glance...
-**Don Quixote:** Yet... are not stars of... super variety a good goal to strive for?
-**Gregor:** Don Quixote... this might come as news to you, but sometimes words can mean more than one thing at a time...
-**Cesara:** Here's a pass that'll let you move freely between the Backstreets and the Nest of P Corp. Do note that it's a work visa, however, so it won't last forever.
-**Sinclair:** Hmm... If they can just hand out something so important this easily, I can't imagine why her department won't be able to handle it themselves...
-Sinclair was still quietly suspicious, but that small doubt was practically buried in the brief commotion that followed as Sinners gathered in front of Cesara to receive their visa.
-
-### Etap 7-3 · O TYM, JAK GRZESZNICY OBYCZAJEM MIASTA UZNANIE WŚRÓD FIKSERÓW ZDOBYWAJĄ
+### Etap 7-2 · O tym, jak Limbus Company, choć nie pierwszy raz, łączy siły ze Skrzydłem
 
 *— Przed walką —*
 
-#### Backstreets of P Corp., Outside the Tent
+#### Peron pociągów Warp P Corp.
 
-Cesara's directions led us to an empty lot in the Backstreets.
-**Heathcliff:** ... The hell is this now?
-**Heathcliff:** This ain't like the tight alleyways of the Backstreets I know. What's this huge empty lot doin' here?
-**Rodion:** Right? Weird, it's rare to see this much real estate go unused in the Backstreets.
-**Sinclair:** There are a bunch of banners hanging by the buildings for some reason, too.
-**Vergilius:** Miss Faust and I will converse with the person in charge. The rest of you, assess the situation in the meantime.
-**Vergilius:** Don't start any troub...
-**Vergilius:** ... Don't start too much trouble until we return.
-**Don Quixote:** Thou mayest place thy faith in us!
-... He's given up on the slim hope that we won't be getting into any trouble without him.
-**Gregor:** Well, let's see what we're working with here...
-The empty lot was surrounded by all kinds of warning signs and perimeter tapes, deterring anyone from haphazardly wandering inside...
-... And when we reached out to grab the tapes to duck under them...
-**???:** Dude, hey! Dude!!!
-... a voice rang out, stopping us in our tracks.
-**Sinclair:** Yeah? ... I mean, what?
-**Overdramatic Fixer** (*???*): Alright, I'll be nice since it doesn't seem like you guys know what you just walked into. This place is off-limits, okay? Off-limits!
-**Overdramatic Fixer:** Fixers only, like me and the rest of the people gathered here, yeah? F-I-X-E-R-S. Civvies aren't allowed on the operation grounds! Jeez, these P Corp. folks sure are sloppy with their perimeter job.
-**Sinclair:** Wait, why did you look at me when you said that? Why—
-**Don Quixote:** Ooh, thou art concerned for our safety? No worries, good man! No worries!
-**Don Quixote:** Fixers we may not be, but the daring heart of justice that burns within thee is just as bright in our own! Forsooth, we are prepared to brave death to see it!
-Don Quixote confidently leaps over the warning tape and scampers into the empty lot.
-**Overdramatic Fixer:** H-hey...! Do you have any idea what you're walking into—
-**Don Quixote:** Hark! We arrive here on a contract, just as you! The contract for the eradication of La Manchaland!
-**Crowd of Fixers** (*???*): …….
-I could practically hear everyone in the empty lot turning around to look at us.
-The looks on their eyes could hardly be described as friendly; in fact, their alarm at our arrival was palpable.
-That's when one of the Fixers, wielding a massive weapon, strode in our direction.
-**Intimidating Fixer** (*???*): You're here for the hunt? You twerps?
-**Overdramatic Fixer:** Uh... uhm... Oh, oh man! Silly me, I forgot to do maintenance for my weapons. I don't have time for this! I guess I'll, uh, go take care of that now! Bye!
-The obnoxious guy, who was clearly way in over his head, hurried away when the giant of a Fixer stomped his way into the conversation...
-... and the other Fixers shook their heads as though they knew what was about to happen.
-**Intimidating Fixer:** You're clearly not Fixers from an Association, obviously not anyone from an Office of even passing renown...
-**Intimidating Fixer:** How many more of these small-time freeloaders are we going to take on? Accept any more of them, and we'd end up having to split an Ahn of that reward money between us.
-**Heathcliff:** ... We're already gettin' these bloody tossers rearin' for a fight, eh?
-**Don Quixote:** Emblems on their garbs patently say "Fanghunt Office", yet... to hunt fangs has to mean...
-**Intimidating Fixer:** You even seen one of 'em in person before?
-**Don Quixote:** Prithee, seen what?
-**Intimidating Fixer:** Bloodfiends.
-**Ishmael:** Bloodfiends? Wait, we're dealing with Bloodfiends in this contract?
-**Meursault:** We were not informed of any Bloodfiend involvement in this contract.
-**Intimidating Fixer:** Would you look at that. Know-nothing amateurs, all of 'em.
-**Intimidating Fixer:** It makes my blood boil to watch idiots like you rushing to nab a contract just for the promise of some cash and fame. Not only do you get in the way of the hunt, but you also really spoil the fun out of this activity.
-**Rodion:** Say, what? What's so wrong with keeping your eye on the money?
-**Sinclair:** Rodya, I don't think they're here just for the contract reward...
-**Outis:** Hm, yes. This case seems to hold a special meaning to them. Fools driven by their creed are much more troublesome to deal with than simpletons motivated by money.
-**Łowca Krwiopijców:** I refuse to take part in an operation alongside these idiots who don't even know what it's like to deal with Bloodfiends.
-**Ryōshū:** S.T.F.U.
-**Łowca Krwiopijców:** As much as I would like to avoid entertaining you amateurs, I'll admit that curiosity has gotten the better of me. What did she just say to me?
-**Sinclair:** Shut the fuck up, you arrogant son of—!
-**Ryōshū:** ... It was "Shut that flaphole, ugly".
-**Sinclair:** Oh...!
-**Hong Lu:** Looks like you let a bit of your personal feelings bleed into that interpretation~
-**Ryōshū:** But yours wasn't half bad. Heh.
-**Sinclair:** A-anyways! This isn't our first Bloodfiend contract, you know? It may not be much, but we've dealt with them before! W-we don't deserve to get talked down to by you like that! Not one of us!
-**Sinclair:** …….
-**Sinclair:** ... At least when it comes to fighting...
-**Rodion:** Great comeback, but I'm docking a few points for that hesitation there...
-**Łowca Krwiopijców:** So this ain't your first rodeo, eh? Then show me what you've got. Let's see if you're all talk or if you're 'real hunters' ready for the real deal.
-**Heathcliff:** Wha— Haah... Mate, are we really doin' this? Here? Before we even set foot in there? I'm tellin' you, we've got permits and everything!
-**Łowca Krwiopijców:** Don't be a baby. I'll hurt you just enough to send you home crying. Will a broken arm and a leg convince you?
-**Łowca Krwiopijców:** You'll thank us on your train home. I'd say an arm and a leg are much more acceptable losses than getting your blood brutally drained by a Bloodfiend.
+To ta osoba… z którą umówiliśmy się na tym peronie…
+**???** (*Zleceniodawczyni*): No proszę… cóż za zaszczyt poznać Barwnego Fiksera Szkarłatne Spojrzenie.
+**Cesara:** Witam także wszystkich pozostałych. Jestem Cesara, dyrektor Działu Archiwizacji P Corp.
+**Outis:** Dział Archiwizacji? Zajmujecie się jakimś spisywaniem?
+**Cesara:** Można tak powiedzieć. Nie wiem jak w innych Skrzydłach, ale w P Corp. to dość ważny dział.
+**Gregor:** Skoro przyszła do nas sama dyrektor takiego ważnego działu… to co, nasza firma naprawdę zrobiła się sławna?
+**Cesara:** Nie jest to dalekie od prawdy. O państwa, o Limbus Company, słyszy się to i owo z drugiej, trzeciej ręki.
+**Cesara:** Jak to szło… Że to średnia firma, której ludzie, byle zdobyć tak zwaną Złotą Gałąź, są gotowi iść na śmierć, ale zlecenie wykonają.
+**Gregor:** Niby prawda, ale…
+**Dante:** Jak się tak tego słucha, to brzmi strasznie imponująco…?
+**Don Quixote:** Doookładnie tak! Ja i moi towarzysze! Gotowi na niezliczone przeciwności, a nawet śmierć, wytępiliśmy bez liku zła!
+Choć pozostali Grzesznicy byli nieco skołowani, Don Quixote najwyraźniej zachwyciła się tą prezentacją, bo jej oczy błyszczały dwa razy jaśniej niż zwykle.
+**Vergilius:** My również otrzymaliśmy ogólne informacje o tym zleceniu.
+**Vergilius:** Że jest sprawa klasy Koszmaru Miasta, którą próbowało już wielokrotnie zlikwidować wielu zebranych Fikserów.
+**Cesara:** Zgadza się.
+**Vergilius:** I że ktoś na stanowisku dyrektora, jak pani, nie wychodziłby osobiście na powitanie każdej grupy Fikserów.
+**Cesara:** Tak, to również się zgadza.
+**Vergilius:** Co więcej, skoro przekazuje nam pani zlecenie poza oficjalnymi kanałami…
+**Vergilius:** …to wyczuwam, że oczekuje pani od nas nie tylko likwidacji Koszmaru Miasta,
+**Vergilius:** ale czegoś więcej.
+**Vergilius:** Jak pani wcześniej ujęła, oczekuje pani, że coś dla pani zrobimy, ‘gotowi iść na śmierć…’.
+**Cesara:** …Dziwne uczucie. Nie zamierzałam tego ukrywać, a mimo to czuję się przejrzana na wylot.
+Razem z Grzesznikami patrzyłem tylko w osłupieniu, jak gładko Vergilius wydobywa sedno zlecenia.
+**Cesara:** Zgadza się. Gdzieś tam, gdzie jest cel obławy, ma się znajdować tak zwana Złota Gałąź. To informacja, którą to państwo przekazali nam pierwsi.
+**Cesara:** Kiedy dostałam ten telefon, nie wiedziałam, co o tym myśleć… Na pytanie, czym jest Złota Gałąź, nie dostałam jasnej odpowiedzi, a dokładne współrzędne podobno można poznać tylko wtedy, gdy wasi ludzie sami wejdą na miejsce… Myślałam, że to głupi żart.
+**Vergilius:** Ale zarazem dostała pani propozycję, której nie sposób było odrzucić, nieprawdaż?
+**Cesara:** …Haa. Głowę dam, że w waszej firmie jest jakiś informator albo dział wywiadu o niewiarygodnych możliwościach.
+Cesara westchnęła przeciągle, opuściła ramiona i oparła się o ścianę.
+**Ishmael:** To co dokładnie mamy zlikwidować?
+**Ishmael:** Skoro zebrało się tylu Fikserów… to co, gdzieś się szwenda Anomalia, która uciekła z filii, jak ostatnio? Albo Zniekształcenie…
+Cesara przyglądała się w milczeniu trajkoczącej Ishmael.
+**Ishmael:** Eee, ach… wyjaśniam. Anomalie i Zniekształcenia to takie… jakby potwory.
+**Cesara:** …Wolałabym już, żeby to było coś takiego.
+Od chwili przyjazdu nie dawała mi spokoju jedna rzecz.
+**Dante:** Ulotki o zaginionych…
+Mnóstwo ulotek o zaginionych, poprzyklejanych na wszystkich kolumnach stacji.
+Różny wiek, różna płeć. Wygląda na to, że w P Corp. przepadło mnóstwo przypadkowych ludzi.
+Cesara spostrzegła, że patrzymy na ulotki, i mówiła dalej.
+**Cesara:** Skoro nikt ich nie zrywa, skoro wiszą, aż papier zamieni się w strzępy…
+**Cesara:** …to znaczy, że ci ludzie wciąż nie wrócili cali do domu.
+**Outis:** …
+**Outis:** To, co mamy zlikwidować… to nie jakaś istota…
+**Outis:** …tylko zjawisko?
+**Cesara:** Tam, gdzie rozkwitają uśmiechy szczęścia.
+**Cesara:** Park rozrywki ze starych opowieści, La Manchaland.
+**Sinclair:** La Manchaland…
+**Cesara:** Samych zarejestrowanych zaginionych jest obecnie kilkadziesiąt osób, a w rzeczywistości pewnie więcej.
+**Cesara:** Dwa miesiące temu w Zaułkach P Corp. pojawił się La Manchaland… i większość gości, którzy do niego weszli, do dziś z niego nie wyszła.
+**Don Quixote:** Zaginięcia? Jakże w wesołym miasteczku, gdzie winna panować jeno radość, mogło dojść do czegoś takiego…
+**Cesara:** Ludzie, których mi przydzielono, nie byli w stanie sobie z tym poradzić. Trzy dni po pojawieniu się dostał klasę Plagi Miasta, a teraz jest już Koszmarem Miasta.
+**Vergilius:** Ale to nie Gwiazda Miasta. Sądziłbym, że Koszmar Miasta P Corp. jest w stanie załatwić własnymi siłami.
+**Cesara:** Hm… Rzecz w tym, że inne działy nie poświęcają temu zjawisku większej uwagi, więc nie skierowano do niego etatowych pracowników działów bojowych.
+**Don Quixote:** Czemu… czemuż P Corp. nie posłała ich do boju?!
+Don Quixote tak się wciągnęła w słowa zleceniodawczyni, że aż kipiała z oburzenia.
+…Cesara zdawała się wręcz czerpać przyjemność z jej nieco przesadnych reakcji.
+**Cesara:** Bo to zjawisko pojawiło się w Zaułkach.
+**Cesara:** Gdyby chodziło o Gniazdo, od razu wysłano by elitarnych agentów Działu Kompresji.
+**Vergilius:** Wystarczy, pani dyrektor Cesaro. To przecież nie wszystko.
+**Vergilius:** Na pani stanowisku poproszenie o przydział pracowników z innych działów nie stanowiłoby żadnego problemu.
+**Vergilius:** Limbus Company wybrała pani z zupełnie innego powodu, prawda?
+**Cesara:** Tak, tak, no proszę. Z panem nie sposób wygrać.
+**Cesara:** Dobrze, przyznam się. Celem mojego działu nie jest…
+**Cesara:** …usunięcie La Manchalandu.
+**Dante:** …Hm?
+**Cesara:** A więc państwo wkrótce wyruszą razem z innymi Fikserami do La Manchalandu.
+**Cesara:** Jedna rada: proszę nie dopuścić, żeby inni Fikserzy dowiedzieli się, że przyszli państwo po Złotą Gałąź.
+**Cesara:** Jeśli zdradzą państwo pochopnie, że gdzieś tam ukryto coś nieznanego, zwanego Złotą Gałęzią…
+**Cesara:** …Fikserzy mogą to uznać za kolejną nagrodę. Krótko mówiąc, nie ma co ich niepotrzebnie podjudzać.
+**Cesara:** Oczywiście, przezornie lepiej byłoby też przemilczeć, że celem mojego działu nie jest likwidacja La Manchalandu, nieprawdaż?
+**Ishmael:** Jednym słowem… chodzi o to, żeby P Corp. i Limbus Company po cichu zdobyły i załatwiły to, czego każda chce.
+**Cesara:** Zgrabne podsumowanie.
+**Outis:** Proszę nas tak nie lekceważyć. Wśród nas nie ma nikogo tak głupiego, żeby wypaplać tajemnicę…
+**Outis:** …a może jednak jest.
+**Vergilius:** Może przejdziemy wreszcie do rzeczy? Im dłużej tu stoimy, tym więcej ściągamy spojrzeń.
+**Cesara:** …Racja.
+**Cesara:** Proszę wejść do La Manchalandu, odnaleźć coś albo kogoś… co go pierwotnie stworzyło, i przyprowadzić to do mnie.
+**Outis:** Kogoś…?
+**Meursault:** Albo coś. Informacji jest za mało. Nie wiadomo nawet, czy to istota żywa, czy przedmiot.
+**Sinclair:** Dlaczego nie wystarczy po prostu usunąć La Manchalandu… i potrzebna jest osoba, która go stworzyła…?
+**Cesara:** …Ho.
+Cesara przysłuchiwała się reakcjom Grzeszników, aż nagle jej oczy błysnęły i spoczęły na Sinclairze.
+**Sinclair:** Co… co się stało…?
+**Cesara:** Nie spodziewałam się, że ktoś w ogóle ośmieli się zadać takie pytanie, więc aż mnie zatkało.
+**Cesara:** Tak samo jak ja nie pytałam państwa, dlaczego szukają państwo Złotej Gałęzi.
+**Sinclair:** Ach…
+**Cesara:** Cóż, nie jest to nic, co trzeba by ukrywać.
+**Cesara:** Skoro już pan pyta… chodzi o to, by pociągnąć kogoś do odpowiedzialności za te szkody.
+**Don Quixote:** Hm, hm, słusznie prawisz. Kto dopuścił się tak niegodziwych czynów, ten winien ponieść zasłużoną karę!
+**Cesara:** A przy okazji, jeśli osiągnę wynik, który pozwoli mi prześcignąć inne działy, i po długiej przerwie dostanę awans, to tym lepiej.
+**Dante:** …
+**Outis:** …Tak czy owak, niezależnie od tego, czy się zgodzimy, z górą wszystko już uzgodniono.
+**Heathcliff:** …Powiedzmy, że uda nam się rozwalić to miejsce, ale nie przyprowadzimy wam gościa, który postawił ten pokręcony park.
+**Heathcliff:** Co wtedy?
+Heathcliff ujął to dość szorstko, ale wątpliwość była całkiem zasadna.
+Bo nie chodzi nawet o to, że nie przyprowadzimy, tylko że może się zdarzyć, że nie zdołamy.
+**Cesara:** Nie od razu wejdziemy w jej posiadanie, ale z czasem i my zaczniemy badać tę całą Złotą Gałąź.
+**Outis:** Ha. Czyli jeśli go nie przyprowadzimy, możecie nam w przyszłości odebrać to, co nasze.
+**Cesara:** Oczywiście, jeśli państwo przyprowadzą, nie będzie potrzeby badać czegoś tak niepewnego.
+**Cesara:** Poza tym… choć La Manchaland pozostaje na razie Koszmarem Miasta, poziom zagrożenia rośnie tak szybko, że w różnych zakątkach Miasta zaczyna się nim interesować coraz więcej osób.
+**Cesara:** Nawet w tej chwili z całego Miasta zjeżdżają się Fikserzy, żeby go zlikwidować.
+**Ishmael:** Czyli poza nami jest wielu chętnych na obławę na La Manchaland?
+**Cesara:** Ludzi łasych na pieniądze i sławę nigdy nie brakuje.
+**Cesara:** Ach, może i ci Fikserzy niedługo zainteresują się tą całą Złotą Gałęzią. Gdzie jest coś cennego, tam zaraz czuć słodki zapach.
+**Ishmael:** …Czyli chodzi o to, żeby dobić targu po cichu, zanim połakomią się inne siły albo Fikserzy.
+**Cesara:** Znów trafia pani w samo sedno!
+**Cesara:** Zgadza się. Na szczęście to, czego każda ze stron szuka, ‘na razie’ przedstawia wartość tylko dla nas.
+**Cesara:** Dlatego państwo nie rozpowiadają o Złotej Gałęzi, a my trzymamy język za zębami w sprawie tego czegoś, co stworzyło La Manchaland.
+**Ryōshū:** Zasadne. Im więcej typów wie, tym mniej warta informacja. Jak tani towar z taśmy.
+**Rodion:** No tak… A ja myślałam, że dostaniemy jakieś pamiątki. Nie bez powodu wezwała nas osobno.
+**Cesara:** Wiele sobie po państwu obiecuję.
+**Cesara:** Przecież państwo nie cofają się nawet przed śmiercią.
+**Dante:** Znowu to powtarza…
+Chyba z każdym zleceniem było tak samo.
+Od początku bezpieczeństwo i spokój wszystkich schodziły na dalszy plan.
+Każdy wysuwa swoje żądania, a prawdziwych zamiarów nie ujawnia.
+W jakimś zakątku serca już się z tym pogodziłem, ale…
+…wiem, że to może być niewłaściwa droga.
+**Don Quixote:** Hmhm!
+Wśród obojętnych spojrzeń pozostałych Grzeszników, mówiących ‘no tak, jak zawsze’, tylko oczy Don Quixote płonęły jak ogień.
+**Don Quixote:** Dostojna pani dyrektor Cesaro, zaufaj nam!
+**Don Quixote:** Ja, Don Quixote, i moi towarzysze z Limbus Company bez wątpienia usuniemy La Manchaland i ocalimy zaginionych!
+**Don Quixote:** Przyprowadzimy także nikczemnego twórcę La Manchalandu, przeto wymierz mu, proszę, surową karę w imieniu wszystkich.
+**Cesara:** Ojej… Bardzo mnie to uspokaja. Brzmi pani bardziej wiarygodnie niż niejeden Fikser.
+**Don Quixote:** Chlip… Ja, Don Quixote, będę walczyć dla ciebie mężnie i z honorem, by me imię zapisano w annałach P Corp….
+Don Quixote podskakiwała jak ktoś, kto gotów jest spełnić każdą prośbę, jaka padnie z ust Cesary.
+**Heathcliff:** Przestań…
+**Outis:** W tak krótkim czasie bezbłędnie rozgryzła, jak sobie z nią radzić…
+**Heathcliff:** Może to po prostu ona za łatwo daje się podejść…
+**Cesara:** A zatem, ruszamy?
+**Don Quixote:** Ruszajmy. Prowadź, łaskawa pani!
+**Cesara:** Niestety, nie poprowadzę. Nie mogę iść razem z państwem.
+**Cesara:** Proszę udać się do miejsca zapisanego na tej kartce.
+**Don Quixote:** Czemuż?! Gdy pójdziesz sama, przygoda będzie samotna…
+**Ishmael:** To chyba jasne. Gdybyśmy weszli z panią dyrektor tam, gdzie zebrali się Fikserzy wszelkiej maści, od razu zrobilibyśmy furorę…
+**Rodion:** No, od razu by zwęszyli, że coś nas łączy z P Corp.
+**Don Quixote:** Furorę… a cóż w tym złego…
+**Gregor:** Don Quixote… pora już chyba zrozumieć, że słowa nie zawsze znaczą tylko jedno…
+**Cesara:** Teren akcji jest w Zaułkach, więc rozdam przepustki. To specjalne wizy służbowe, dzięki którym przez jakiś czas mogą się państwo swobodnie poruszać między Zaułkami a Gniazdem P Corp.
+**Sinclair:** Jednak… skoro może rozdawać takie rzeczy, to chyba nie jest to mały ani słaby dział…
+Sinclaira wciąż chyba coś gryzło, ale Grzesznicy hałaśliwie kręcili się, odbierając wizy, i jego ciche zmartwienie wkrótce rozmyło się w zgiełku.
 
-### Etap 7-4 · O TYM, CO NAS SPOTKAŁO PO OPUSZCZENIU PIECZY CZERWONEGO SPOJRZENIA
+### Etap 7-3 · O tym, jak Grzesznicy zyskują uznanie Fikserów na sposób Miasta
+
+*— Przed walką —*
+
+#### Zaułki P Corp., przed namiotem
+
+Miejsce zapisane na kartce od Cesary okazało się czymś w rodzaju pustego placu w Zaułkach.
+**Heathcliff:** …A to co znowu?
+**Heathcliff:** W Zaułkach budynki stoją zwykle cholernie ciasno, to czemu akurat tu jest pusto?
+**Rodion:** No właśnie, w Zaułkach rzadko kto marnuje tyle ziemi…
+**Sinclair:** Nie wiem czemu, ale na budynkach wiszą też tu i ówdzie transparenty.
+**Vergilius:** Wy rozejrzyjcie się po terenie. Ja tymczasem pójdę z panią Faust spotkać się z osobą odpowiedzialną.
+**Vergilius:** Do tego czasu bądźcie grzeczni…
+**Vergilius:** …Nie, po prostu nie naróbcie wielkich szkód.
+**Don Quixote:** Jakżeby inaczej!
+…Już nawet nie liczy, że niczego nie nabroimy.
+**Gregor:** No to co… zajrzymy do środka…
+Plac był oblepiony taśmami i tabliczkami ostrzegającymi, żeby się nie zbliżać…
+…a gdy wyciągnęliśmy ręce, żeby przejść pod taśmą…
+**???:** Ej, ej, ej!!!
+…od razu powstrzymał nas czyjś głos.
+**Sinclair:** T… tak?
+**Histeryzujący Fikser** (*???*): Słuchajcie, mówię, bo chyba nie wiecie, co jest grane. Tu nie wolno tak sobie wchodzić, nie wolno!
+**Histeryzujący Fikser:** Ja i wszyscy, którzy się tu zebrali, jesteśmy Fikserami, kapujecie? F-I-K-S-E-R-A-M-I. To strefa operacyjna, cywile nie mają tu wstępu! No ja nie mogę, jak ta P Corp. tego pilnuje.
+**Sinclair:** Chwileczkę, co jest? Czemu patrzy pan tylko na mnie…
+**Don Quixote:** O, czyżbyś się o nas troskał? Nic to, nic to!
+**Don Quixote:** Choć Fikserami jeszcze nie jesteśmy, sercem, co gotowe jest walczyć za sprawiedliwość choćby za cenę życia, nie różnimy się od was ani na jotę!
+Don Quixote przekracza zamaszystym krokiem taśmę i wchodzi na plac.
+**Histeryzujący Fikser:** Eee…? Wiesz w ogóle, co to za miejsce, że tak wła…
+**Don Quixote:** Tak jak wy, i my przyjęliśmy zlecenie! Zlecenie na obławę na La Manchaland!
+**Zgromadzeni Fikserzy** (*???*): …
+Na donośny okrzyk Don Quixote nawet Fikserzy w głębi placu jak jeden mąż spojrzeli w stronę wejścia.
+Patrzyli uważnie i zupełnie bez ogródek, więc Grzesznicy, czujnie się rozglądając, po kolei weszli na plac.
+Wtedy w naszą stronę ruszył wielkimi krokami jakiś Fikser z ogromną bronią.
+**Groźny Fikser** (*???*): Wy też… przyszliście na polowanie?
+**Histeryzujący Fikser:** Eee… eee… o rany! Przecież zapomniałem przejrzeć broń, nie ma czasu na pogaduszki, lecę ją dokończyć!
+Delikwent, który przed chwilą tak się wydzierał i puszył, czmychnął, ledwie wtrącił się inny Fikser…
+…a pozostali Fikserzy pokręcili głowami i odwrócili się od nas, jakby wiedzieli, co zaraz nastąpi.
+**Groźny Fikser:** Na pierwszy rzut oka nie jesteście ze Stowarzyszenia, tylko z jakiegoś przeciętnego biura, o którym nikt nie słyszał…
+**Groźny Fikser:** Ilu was tu jeszcze napełznie? Jak tak dalej pójdzie i ta zbieranina będzie rosnąć, to boję się, że z nagrody za obławę zostanie wam w garści najwyżej reszta drobnych.
+**Heathcliff:** …Ledwie przyszliśmy, a już drugi typ się nas czepia?
+**Don Quixote:** Na odzieniu stoi wprawdzie ‘Biuro Łowców Kłów’, ale łowy na kły oznaczają przecie…
+**Groźny Fikser:** Widzieliście kiedyś choć jednego na własne oczy?
+**Don Quixote:** Czegoż to?
+**Groźny Fikser:** Krwiopijcę.
+**Ishmael:** Krwiopijcę? To miejsce ma coś wspólnego z Krwiopijcami?
+**Meursault:** Nie przekazano nam, że w tę misję zamieszani są Krwiopijcy.
+**Groźny Fikser:** No proszę. Ci też wleźli tu, nie mając o niczym pojęcia.
+**Groźny Fikser:** Krew mnie zalewa, jak widzę takich jak wy, co lecą na łeb na szyję, bo widzą tylko forsę, a o niczym nie mają pojęcia. Nie dość, że przeszkadzacie w polowaniu na Krwiopijców, to jeszcze psujecie mi całą frajdę.
+**Rodion:** Ej, a co? Źle jest przychodzić dla forsy?
+**Sinclair:** Rodion, chyba tym ludziom nie chodzi o nagrodę za obławę, tylko…
+**Outis:** Tak, to ludzie, którzy nadają tej sprawie szczególne znaczenie. Z takimi jest więcej kłopotu niż z tymi, którymi kierują same pieniądze.
+**Łowca Krwiopijców:** Nie zamierzam wykonywać zadania z bandą, która nie ma pojęcia, co znaczy stawić czoła Krwiopijcom.
+**Ryōshū:** Z.P.
+**Łowca Krwiopijców:** …Chciałem to zignorować, ale ciekawość bierze górę. Co powiedziałaś?
+**Sinclair:** Zamknij pysk, ty pozerski gnoju…!
+**Ryōshū:** …‘Zamilcz, płotko.’ Tak było.
+**Sinclair:** Ach…
+**Hong Lu:** Tym razem chyba dorzucił pan trochę własnych uczuć~
+**Ryōshū:** Ale i taki skrót mi się podoba. Hmf.
+**Sinclair:** W-w każdym razie, my też, może nie tak wiele razy, ale mieliśmy już do czynienia z Krwiopijcami… i nikt z nas nie zasługuje, żeby nas tak lekceważyć!
+**Sinclair:** …
+**Sinclair:** Przynajmniej jeśli chodzi o walkę…
+**Rodion:** Było świetnie, ale musiałeś akurat zrobić tę pauzę…?
+**Łowca Krwiopijców:** Czyli macie doświadczenie w walce z Krwiopijcami. To zobaczmy, co potraficie. Czy jesteście marnymi amatorami, czy ‘prawdziwymi łowcami’.
+**Heathcliff:** Co, haa… Mamy się wykosztować, zanim w ogóle wejdziemy na obławę? Mówię ci, że mamy wszystkie pozwolenia!
+**Łowca Krwiopijców:** Nie martw się za bardzo. Połamię wam tylko trochę rąk i nóg. Akurat tyle, żeby się wam zachciało do domu.
+**Łowca Krwiopijców:** Wsiadając do pociągu do domu, podziękujcie nam. To lepsze niż dać się żałośnie wyssać Krwiopijcy…
+
+### Etap 7-4 · O tym, co nas spotkało, gdyśmy opuścili opiekuńcze ramiona Szkarłatnego Spojrzenia
 
 *— Po walce —*
 
-#### Backstreets of P Corp., Outside the Tent
+#### Zaułki P Corp., przed namiotem
 
-**Łowca Krwiopijców** (*Biuro Łowców Kłów*): Your... transformations... I must say, I haven't seen anything like it before.
-**Heathcliff:** That enough demonstration for you, you twit?
-**Łowca Krwiopijców:** ... Fine. I'll admit, you've got some skill.
-**???:** Ooh, they're not half bad! We always welcome cooperation with fellow Fixers who can carry their own weight.
-**Romero:** Hey, I recognize you. I saw you guys busily chatting away back at the WARP train platform. My name's Romero, by the way.
-**Outis:** You just sat there and watched as your men were out here fighting?
-**Romero:** Yeah, but the fight was already underway when I got here. And I doubt I would've been able to talk them out of it. Besides, I had a feeling that you guys could hold your own against my men.
-**Romero:** So please allow me to ask for your understanding. They're not bad people; they're just on edge. Anyone would be after what they've gone through in their struggles against the Bloodfiends.
-**Yi Sang:** You have my understanding. Hunting entities such as those who lie beyond the ken must plant seeds of doubt in many a heart of men.
-**Romero:** Right. And I do agree with them, at least partially. The bar set by P Corp. and the Hana Association for Fixers participating in this contract is... shockingly low and indiscriminate.
-**Romero:** If it were up to me, I would've set a more strict set of conditions.
-His friendly smile faltered slightly as he gestured around the empty lot.
-**Romero:** Look around, over there by the command tent. Just one look at who we're working with, and I'm sure it'll become plenty clear that they don't know what they're walking into. They should've hired only the professionals to take on this contract.
-**Dante:** Around the command tent...?
-We all simultaneously turned to look at the large, noisy tent.
-**???:** Wow. Chat, is this for real? There was a huge brawl by the entrance! It's real amateur hour out here, guys. Can you believe that I gotta stand shoulder-to-shoulder with these idiots for the contract...?
-**Outis:** What... the hell is he doing?
-In the distance, we saw some guy running his mouth and striking several exaggerated, dramatic poses at a tiny device—most likely a camera of sorts.
-... I... no, we have all had experience with someone like him in the past.
-**Dante:** That guy reminds me of a certain someone...
-**Ishmael:** ... He's taking pics like that guy, Siegfried.
-He ran around for a while, visiting every corner of the empty lot, trying to get every detail in the frame...
-... and suddenly started striding toward us in an annoyed gait.
-**???:** Hello, yes, you guys over there!
-**Don Quixote:** H-hast thou called upon us?!
-**???:** Do you mind loitering around somewhere else? Shoo, you're getting in the way of my viewers, guys.
-**Ishmael:** But... you're literally in our way. Guy.
-He whipped his attention back to the camera as though he was pretending not to hear what Ishmael said, or as if he decided that her words weren't worth entertaining.
-**???:** Oh, you wanna know where I am? Hold onto your seats, guys. I'm at the Backstreets of District 16. Yep, where P Corp. is!
-**???:** Oh yeah. Remember the P Corp. 150 Vintage Semi-permanent Canned Ice Cream unboxing & review livestream? Yep, the very same. Unfortunately, I'm not here to eat ice cream today.
-**Gregor:** So I've been meaning to ask... who's that fella even talking to? The heck's he doing?
-**Sinclair:** I think he's talking to his 'viewers' who are watching his show...
-**Meursault:** It appears that he is the host of a certain show. It has been reported that, in certain parts of the City, a new culture of "livestreaming" via those cameras has been on the rise.
-**Rodion:** What a rude piece of work. Don't let him get ya down, kiddo~
-**Don Quixote:** What... what a...
-**Rodion:** H-huh...?
-**Don Quixote:** Sob... what a glorious day it is...
-**Don Quixote:** Behold! This man is Sir Camille of Cinq Association West, his name honored as one of the 'Top Ten Up-and-coming New Generation Fixers' featured in the October issue of 'Fixers Monthly', one of the big three Fixer Magazines of the City!
-**Ishmael:** I know we say this every single time, but most people don't know what— Haah, nevermind.
-**Don Quixote:** How?! Have ye not hearken'd when I shared this news of grave significance aboard the bus?! Hath none of you heeded mine words!?
-**Heathcliff:** Are you mad? Why would I listen to you when I can nap instead?
-**Yi Sang:** Such haranguing over a winding path... is oft a cause for sickness on the road, Miss Don Quixote.
-The grumbling Sinners clearly existed outside Don Quixote's world; she was breathing very heavily, a look of admiration clear on her face.
-**Don Quixote:** Heeugh... I for one did not imagine even in mine wildest dreams that I should be shaking hands with Sir Camille in person...
-... Of course, no one 'shook hands' or exchanged the simplest pleasantries with Camille just yet.
+**Łowca Krwiopijców** (*Biuro Łowców Kłów*): Co to za techniki przemiany… Pierwszy raz widzę coś takiego.
+**Heathcliff:** Ej, wystarczy, żeby zrobić miazgę z Krwiopijców czy czegokolwiek?
+**Łowca Krwiopijców:** Tak, przy takim pokazie… nie pozostaje mi nic innego, jak to przyznać.
+**???:** O… przyszli lepsi, niż myślałem, co? Fikserzy, którzy potrafią odwalić swoją robotę, są zawsze mile widziani.
+**Romero:** Teraz poznaję, to wy tak gadaliście wcześniej przed peronem Warp? Wyglądaliście na strasznie zajętych. Ach, jestem Romero.
+**Outis:** Twoi ludzie walczyli, a ty przyglądałeś się z tyłu?
+**Romero:** Nie od samego początku, oglądałem od połowy. I tak nie słuchają, kiedy próbuję ich powstrzymać. Poza tym wcześniej widziałem, że nie dacie się tak łatwo załatwić…
+**Romero:** Zrozumcie ich. To nie są źli ludzie. Przy polowaniu na Krwiopijców przeszli niejedno, więc są trochę przewrażliwieni.
+**Yi Sang:** Rozumiem. Kto poluje na takie istoty, ten musi żywić wątpliwości wobec wielu rzeczy.
+**Romero:** Właściwie po części się z nimi zgadzam. Jak na to, z czym mamy się zmierzyć, warunki udziału w obławie, które wystawiły P Corp. i Stowarzyszenie Hana, są skrajnie nierozważne.
+**Romero:** Ja na ich miejscu nie obniżałbym tak wymagań przy naborze.
+Gdy mówił dalej, z jego twarzy zniknął ślad uśmiechu.
+**Romero:** Rozejrzyjcie się wokół tamtego namiotu. Czy jest tam ktoś, kto przyszedł, wiedząc, co robi? Najbezpieczniej byłoby zostawić to fachowcom.
+**Dante:** Wokół namiotu… powiadasz.
+Wzrok mój i Grzeszników powędrował ku hałaśliwemu miejscu, które od dawna nie dawało nam spokoju.
+**???:** Widzieliście to, kochani? Tę bójkę przy wejściu? Totalny cyrk, nie? Ja nie mogę~ I ja mam się przepychać z takimi typami przy jednym zleceniu…
+**Outis:** A ten tam… to co znowu?
+Zobaczyliśmy kogoś, kto trzymał małe urządzenie, zapewne kamerę, i przemawiał do nie wiadomo jakich słuchaczy.
+…Ja, my wszyscy, mieliśmy już gdzieś podobne doświadczenie.
+**Dante:** Podobny…
+**Ishmael:** …Robi zdjęcia jak ten Siegfried.
+Najwyraźniej chciał pokazać całą okolicę, bo krążył z kamerą po placu…
+…aż w końcu, widać coś mu się nie spodobało, ruszył w naszą stronę.
+**???:** Hej, wy!
+**Don Quixote:** C-czy to mnie wołasz?!
+**???:** Możecie się przesunąć gdzie indziej? Przeszkadzacie widzom.
+**Ishmael:** To pan przeszkadza nam przejść… jeśli już.
+Udał, że nie słyszy, a może uznał, że nie warto słuchać, bo patrząc w kamerę, ciągnął dalej.
+**???:** Ach, pytacie, gdzie jestem? Tylko się nie przewróćcie z wrażenia. Uwaga, uwaga: tam, gdzie mieści się P Corp.! W Zaułkach Dystryktu 16.
+**???:** Właśnie tak. Pamiętacie wszyscy mój ostatni stream z recenzją wiecznotrwałych lodów w puszce od P Corp., rocznik sprzed stu pięćdziesięciu lat? Ale niestety, dziś nie przyjechałem tu jeść lodów.
+**Gregor:** Co ten jegomość tak cały czas robi? Do kogo on gada?
+**Sinclair:** Chyba mówi do swoich widzów, którzy oglądają jego program…
+**Meursault:** Sprawia wrażenie prowadzącego jakiegoś programu. Podobno w niektórych częściach Miasta modne stało się ostatnio nadawanie prostych transmisji przez kamerę.
+**Rodion:** Co za cham. Mała, nie przejmuj się nim~
+**Don Quixote:** Dzisiaj… doprawdy…
+**Rodion:** Y… yhm?
+**Don Quixote:** Chlip, chlip… dzień to zaiste radosny…
+**Don Quixote:** Toż to mości Camille z Zachodniej Sekcji 3 Stowarzyszenia Cinq, wybrany do grona ‘10 nowych Fikserów, których trzeba obserwować’ w październikowym numerze ‘Miesięcznika Fikserów’, jednego z trzech największych czasopism o Fikserach!
+**Ishmael:** Powtarzam to do znudzenia, ale kto by takie rzeczy… Haa. Nieważne.
+**Don Quixote:** Przecież pokazywałam wam w autobusie! Nikt mnie nie słuchał?!
+**Heathcliff:** Zgłupiałaś, żeby tego słuchać? Jasne, że nie słuchałem, tylko spałem.
+**Yi Sang:** Tak długie przemowy na krętej drodze… przyprawiają o chorobę lokomocyjną, panno Don Quixote.
+Don Quixote chyba już nawet nie słyszała utyskiwań Grzeszników; dyszała tylko ciężko z twarzą pełną wzruszenia.
+**Don Quixote:** Chlip… Kto by pomyślał, że dane mi będzie przywitać się osobiście z mości Camille’em…
+…Oczywiście nikt jeszcze oficjalnie nie przywitał się z tym całym Camille’em.
 
-### Etap 7-5 · W KTÓRYM WYJAWIONA ZOSTAJE PRZESZŁOŚĆ NASZEGO PANICZA
-
-*— Przed walką —*
-
-#### Backstreets of P Corp., Outside the Tent
-
-**???:** So embarrassing... Do you really have to clown around with that thing while on a mission?
-**Camille:** Wow! Hey chat, look! Allow me to introduce you all to Paula from the Zwei Association. She'll be my sidekick in this mission.
-**Paula:** Listen, I'm not your sidekick—
-**Camille:** As you can probably tell from her outfit, she's a Fixer from the west, just like myself.
-**Camille:** The Association sometimes sticks me with sidekicks like her against my will for some contracts. A joint operation, you know? Hm? Oh yeah, totally. I know I really shine when I work alone~ But what can I do? Gotta do what the higher-ups tell me to do. You get it, right~?
-**Camille:** Well, why don't you say hello to my dear fans anyway, Miss Paula?
-**Paula:** …….
-**Don Quixote:** Oooh...! A collaboration of the Cinq and the Zwei, two formidable forces together as one...!
-I think she's tearing up...
-**Don Quixote:** What... great... glorious... grand... blood-pumping feeling this is...! My heart pounds madly, as though its explosion nigh...!
-**Don Quixote:** The great figures I had previously seen only through recordings, through books, through figurines... are here before me in the flesh...! Conversing, ambling, right before mine eyes...!
-**Dante:** Do you know most of the Fixers here then, Don Quixote?
-**Don Quixote:** If a Fixer hath been featured in one of the magazines I am subscribed to, then verily! Heh heh heh.
-... Right. If that's the case... and if everyone here really are all Fixers...
-... then she probably knows who that person is too, right? That person who's been staring daggers at us this whole time.
-**Dante:** Then... who are they over there? That group of Fixers who's been staring at us for a while.
-**Don Quixote:** Ah, allow me to observe!
-**Don Quixote:** Hath our reputation already preceded us?! To be recognized by mere sight... Muahaha, 'tis a joyous conundrum, indeed! Eheh, 'tis precisely why I had said that I must graciously bow out from that special feature on the front page of a newspaper!
-**Don Quixote:** Umm...
-**Don Quixote:** Uhmmm...
-**Don Quixote:** Hmm...?
-**Don Quixote:** Hm, I may have a few gaps in my knowledge. 'Tis probable that they are from a small, upstart Office that hath only recently registered itself. But 'tis clear from the fashion in which they are garbed that they hail from the east...
-**Hong Lu:** What a relief.
-**Hong Lu:** Conveniently, I recognize who they are.
-**Don Quixote:** Hoyday?!?! Thou recognizest a Fixer whom I do not? For truth?!
-Don Quixote stares at Hong Lu in utter disbelief.
-**Gregor:** ... Meursault. C'mon, man. Don't look back at them.
-**Meursault:** We have been looking at each other for a while. There is no reason for me to avert my eyes.
-**Gregor:** My man, that's what most people call a staring contest, and it's rude. So let's just—
-**Sinclair:** Uhh, they're all walking toward us. S-should we wave at them or something?
-**Gregor:** Crap. Then, uh... yeah, let's stare right back at them again. Let's at least not come off like we're scared of 'em. Yeah. Confidence.
-**Dante:** You know they're within hearing distance, right...?
-**Sinclair:** Yep, they're right in front of us...
-**Heathcliff:** Bloody hell, don't look away, lad! Eyeball 'em right back, we don't wanna get caught unawares if we're about to get into fisticuffs. Oi, lass! Have you got business with us or what?
-**Heathcliff:** Huh? What's with that grin on your face?
-**Hong Lu:** Ha ha, I didn't know I'd be introducing her to everyone so soon...
-**Hong Lu:** Please say hello...
-**Hong Lu:** ... to my little sister, Jia Xichun.
-**Dante:** Little sister?
-**Ishmael:** Little sister?
-**Hong Lu:** I almost didn't recognize you. Last I remember, you were only up to my knees in height.
-**Jia Xichun** (*???*): That's because I was a child the last time you saw me.
-**Jia Xichun:** And here I was, wondering what kind of impressive shenanigans you were preparing for since you left home...
-**Jia Xichun:** This is it? Is this all you've managed to build of your own faction?
-**Hong Lu:** Ha ha, they're not my 'faction', Xichun. Come on, let me introduce you to them. I'll start here: this is Mr. Gregor. Say hello~
-**Gregor:** Y-yo...
-**Rodion:** Pfft, don't be shy! My name's Ro—
-**Jia Xichun:** Forget it. I don't have time for this.
-Jia Xichun gave us a side-eye before dismissively cutting us off.
-**Gregor:** Welp...
-**Hong Lu:** ... Okay. Oh! Hey, you've not only grown in height, Xichun...
-**Hong Lu:** ... I see that your circle of friends has been growing too, just like mine. Are they new?
-To call them 'friends' was a very optimistic assessment on Hong Lu's part.
-Because...
-The people who accompanied Jia Xichun were all threateningly sizing us up like they were getting ready for a fight.
-**Jia Xichun:** You don't really think they're my 'friends', do you?
-**Jia Xichun:** I'm still far behind my older siblings, anyway.
-**Hong Lu:** ... Mhm, I see.
-**Jia Xichun:** Do you know that some of us are still out here, looking for you?
-**Hong Lu:** I do. Oh, that reminds me... I ran into Jia Huan earlier and had a quick chat with him.
-**Jia Xichun:** Huh, and you're still in one piece after a run-in with that asshole? Still lucky as always, huh?
-I think back to the time we first met this... Jia Huan.
-His venomous words. That contemptuous look he gave us as we lay there dying. It seems that moment was embellished into a pleasant 'quick chat' in Hong Lu's memory.
-... Either that, or that interaction was what counts as a 'quick chat' for Hong Lu.
-**Hong Lu:** Xichun, I overheard that this is a pretty dangerous place. People have been going missing around here. Why don't you and your friends go find somewhere safe to take refuge in?
-**Jia Xichun:** Ha ha ha... I still can't tell if you're trying to be funny, or if you're genuinely worried for me.
-**Jia Xichun:** Listen, my naive brother. I got here first, okay? Earlier than you and your 'faction'... I mean, your second-rate minions.
-**Jia Xichun:** Is this making sense to you? I'm here to take part in the eradication of La Manchaland. I'm pretty sure I have better intel on this place than you do.
-**Hong Lu:** You are...? But why would you take part in something like this? It's not like you need the reward money, right?
-**Jia Xichun:** Yeah, you don't say. And I doubt you're in it for some pocket money, either.
-**Rodion:** Pocket money, huh... Sure, whatever. 'Pocket money'...
-**Hong Lu:** Oh, then is it... Ah, nevermind. I don't think you or Mister Wei are going to answer that question anyway.
-Hong Lu's eyes momentarily diverted from his younger sister to her posse.
-There stood a long-haired man, who looked toward Jia Xichun as though he was asking for her permission, then...
-... walked toward us and bowed deeply and politely toward Hong Lu.
-**Wei** (*???*): ... It has been a while, young master.
-**Hong Lu:** Wow~ It's been so long, Mister Wei! Still escorting Xichun, I see?
-**Wei:** Yes, I am still in her service, despite my shortcomings.
-**Hong Lu:** Hm... I'm worried that it might be too dangerous in there...
-**Hong Lu:** Aha! Why don't you tag along with us, Xichun? Let's do this together.
-**Wei:** Young master... I see that you are still yourself.
-**Jia Xichun:** Forget that. Why don't you mind your own business, and we go our separate ways?
-**Jia Xichun:** I can see that you and your friends have some real talent for attracting attention... but I prefer to keep things discreet.
-**Jia Xichun:** And I'd prefer it if you didn't embarrass me in there by talking to me or something.
-**Hong Lu:** Okay. If that's... what you want, Xichun.
-**Jia Xichun:** ... I thought you'd have gotten better after all this time, brother. At least better than you were the last time we met.
-**Hong Lu:** I see. I suppose I haven't improved at all in your eyes.
-**Jia Xichun:** You should consider yourself lucky that it's me who you ran into. If it was one of our other older siblings, your pretty head would already be rolling in the dirt.
-**Hong Lu:** Mmhm, thank you. I appreciate that.
-**Jia Xichun:** …….
-Jia Xichun scowled and opened her lips as though she was about to shoot something back... but she thought better of it, turned around, and left with her posse.
-**Gregor:** Well... They say it's rarer to see a happy family than it is to see an unhappy one.
-**Heathcliff:** ... Don't look at me. I never considered that dog my family.
-**Gregor:** N-no. Bud, that's not what I—
-**Ryōshū:** What are you looking at? Do you expect me to back you up or something?
-**Gregor:** Oh, man...
-**Hong Lu:** Just like old times.
-**Rodion:** Huh, so she was always that spiteful?
-**Hong Lu:** Spiteful? No, no. Xichun has always been, and still is, my most amicable sibling.
-**Yi Sang:** Mmm... I must ask, for I have cause to believe that I may have misheard. 'Still is', was it?
-**Hong Lu:** Yes.
-**Yi Sang:** Hmmh... That was...? Mmm.
-Yi Sang's expression grew into a complicated mess of emotions as he looked to the ground, unable to speak further.
-**Sinclair:** Uh... looks like they're holding some kind of meeting in there.
-**Sinclair:** We should probably join them.
-I looked to where Sinclair was pointing at, and saw a line of Fixers walking into what appeared to be a makeshift command tent.
-**Dante:** ... Yeah, we should.
-
-### Etap 7-6 · O STRASZLIWYM POJEDYNKU, KTÓRY CINQ Z NASZĄ FIKSERKĄ STOCZYŁO
+### Etap 7-5 · Gdzie wychodzi na jaw historia naszego panicza
 
 *— Przed walką —*
 
-#### Makeshift Command Tent
+#### Zaułki P Corp., przed namiotem
 
-**Dante:** Hm? Who are those people accompanying Vergilius and Charon?
-**Rodion:** Damn, not even a wave back, huh?
-No, this wasn't about Vergilius...
-**Don Quixote:** Hoooagh... Hooah...!
-Don Quixote, who stood next to me, was very gradually starting to hyperventilate.
-**Dante:** You... you okay, Don Quixote?
-**Meursault:** The gradual acceleration of her breathing patterns was first observed ten minutes ago. I did not report it, as it posed no real risk to her health and well-being.
-**Ryōshū:** I know a good way of dealing with a case of hyperventilation.
-Ryōshū regarded me with a look that clearly and concisely communicated that she wanted to choke out Don Quixote. I tried my best to look away.
-**Don Quixote:** HA... HAA...
-**Don Quixote:** HAAA... HA... HAAAGGHHHHH...
-**Ryōshū:** Haah....
-Ishmael sighed and stepped forward, sensing that Ryōshū was about to do something we would rather not have her do.
-**Ishmael:** Sigh, I can tell you what's going on. That Fixer's from the Hana Association.
-**Dante:** Uhh, the 'Hana Association' is the one that's overseeing all Fixer Association activities, right?
-I guess all the times Don Quixote went on impromptu Fixer-related lectures weren't all for naught.
-I never paid much attention to it, but once you hear something enough times... those lectures just have a way of lodging themselves into your brain.
-**Muttering Fixer** (*???*): A Fixer from the Hana Association...?
-That name alone clearly carried a lot of weight among other Fixers. As the Hana Association Fixer, dressed in pure white, walked into the room, they all slowly turned around to gaze upon her.
-And...
-**Amazed Fixer** (*???*): The Red Gaze, too...?
-**Amazed Fixer:** Holy crap, a Color Fixer? Here...?
-**Rodion:** Hey... looks like we've got another superstar here...
-Vergilius, who we'd somehow grown used to seeing after such a long period of traveling together, was commanding the attention of everyone in the room merely by his presence.
-That reminds me. I heard that Don Quixote was overwhelmed by sheer excitement when she saw Vergilius on the bus. I'm pretty sure she was on the verge of passing out from the sheer joy of getting to work next to a Color Fixer.
-**Ishmael:** I guess this was to be expected. Vergilius is one of the very few Fixers who has the honor of getting bestowed with the title of a Color.
-**Camille:** Chat, are you seeing this? Crazy, right? Look, that's none other than the Color Fixer Red Gaze himself, in the flesh. This is no mere backwaters, Backstreets operation we're talking about.
-**Camille:** Remember my pregame stream? I told you guys that this had to be more than an Urban Nightmare! Oh, you're worried about me? Guys. Listen. All I need is your support to...
-**Outis:** Tsk, tsk... youngsters these days...
-Between Camille's nonstop jabbering and Outis' tongue clicking in even, 3-second intervals, I wasn't sure which one of the two was more annoying.
-... Thankfully, we weren't the only ones getting increasingly tired of Camille's antics.
-**???** (*Hana Assoc. North*): From this point onward, any recording activity, save for official work-related recordings with prior authorization from the Hana Association, will no longer be permitted.
-**???:** Should you be caught in violation of this decree, the Fixer Association will be levying penalty points to your name. And we who are gathered here must be well aware of the consequences of accumulating too many penalty points. Fixer License suspension, grade demotion...
-**Camille:** Well, chat... seems like it's the curtain call for tonight's show. I'll give them a valorous, noble fight, and I'll see you guys next time. Oh, and don't forget about casting your votes for the 'Fixer I want to have dinner with' contest. It closes at midnight!
-The Hana Fixer's cold declaration fell upon Camille and the Fixers inside the command tent like a heavy layer of snow. They all begin hurriedly fidgeting with their devices, trying to put them back in their respective cases and bags.
-With that, the commotion inside the tent rapidly simmered down.
-**Ishmael:** Serves them right.
-**???:** You there. That woman with... an apparently dislocated jaw... appears to be a part of your group. Is she alright?
-The Fixer from the Hana Association asks in our direction, glancing at Don Quixote.
-**Vergilius:** ... Don't mind her. It's easier that way.
-Soon, a P Corp. employee walked out in front of the Fixers.
-**???** (*P Corp. Staff*): Right. Round four against La Manchaland, huh?
-**???:** I am very glad to be here. Happy to see you all.
-For someone who's very happy to see us... he didn't so much as glance up in our direction.
-**Alessio:** I am a Class 3 Documentation Staff Manager at P Corp. Archival Department. My name is Alessio.
-**Alessio:** And she is...
-**Han-ul:** Han-ul.
-**Sinclair:** So... Head Manager Cesara isn't here to brief us herself.
-**Outis:** Not willing to dirty her boots by coming all the way out here, I see.
-**Alessio:** Right, then. Let's get on with the briefing, shall we?
-As we were all standing here and sharing our predictions, the employee, who introduced himself as Alessio, started loading up various images on the monitor.
-**Heathcliff:** Yaaaaawn... Mate, do we really gotta go through all this bureaucracy?
-**Yi Sang:** T-the briefing is yet to even commence, however...
-Heathcliff lets out a loud, exaggerated yawn. The reproachful glares of other Fixers were so palpable that I could almost feel them prickling at my skin...
-**Ishmael:** Can we pretend we don't know him...?
-**Dante:** Huh, it makes me feel like I'm something of a Fixer myself, sitting here with all these people...
-**Outis:** Heh. Executive Manager, I have been a leader of numerous operations that would dwarf this little skirmish—
-**Dante:** Numerous...?
-I wanted to hear more about her story, but the mission briefing was actually getting started; I decided to table my curiosity until later.
-**Alessio:** La Manchaland, which will manifest here within the next three hours, is an officially-recognized Urban Nightmare class phenomenon. Dozens of Fixers have attempted and failed to take it down.
-**Alessio:** ... We will now hold a moment of silence for its victims.
-Don Quixote immediately cast her gaze downward with a graven expression, but... I could count with my ten fingers the number of people who seemed to be taking it even remotely seriously.
-Some Fixers muttered amongst themselves that the victims were just fools who were in over their heads.
-Even I, with my endless naïveté, could tell that none of the Fixers really considered them 'victims'.
-A light buzz of murmurs and idle chatter fills the silence, a look of boredom clear on the Fixers' face as though they've heard it all before.
-**Alessio:** Now, if I may direct your attention to this screen.
-Several low-resolution images began to load on the display.
-**Alessio:** It is speculated that the origin of La Manchaland dates back two-hundred years in the past, by a conservative estimation.
-**Alessio:** This has been determined based on photographic evidence, and the level of decay of the buildings and materials retrieved and analyzed from the phenomenon.
-**Alessio:** However, La Manchaland was largely unknown and invisible to the public until two months ago. And the raw material that makes up this 'amusement park' is—
-**Muttering Fixer:** Tsk, we know all this already. Just get on with it.
-**Alessio:** Ah, mm... P Corp. has the responsibility to share sufficient information to all participants of this mission.
-**Muttering Fixer:** And like I said, we all have more than sufficient information, got that?! Let's stop wasting time and—
-**Han-ul:** You seem to be under a rather severe misconception.
-**Han-ul:** Of course, I'm sure some of my present company are consummate professionals with the skill and grit most people wouldn't dare scoff at.
-**Muttering Fixer:** Heh...
-**Outis:** Heh...
-**Han-ul:** But the truth is, most of you are... fodder. Common as muck, painfully average, garden variety, bargain bin Fixers who are most likely going to meet their dirt-filled miserable ends while stuck on Urban Nightmare duty their whole careers. That's all you'll ever be.
-**Han-ul:** ... Most of you will fall by the wayside before this path leads to you anywhere of even passing significance, let alone joining the ranks of Grade 1 Fixers like myself.
-**Han-ul:** Some, maybe one or two of you, may make it to Grade 1, sure. But I can guarantee that you won't even dare dream of getting anywhere near The Red Gaze's greatness.
-**Han-ul:** Hm, maybe your best will be the honor of dying next to him. Feeling the disparity between yourselves and those who are at the top of the City.
-The grin on the Fixers' faces quickly faded away as the boisterous Fixer fell dead silent.
-**Heathcliff:** Blimey. So that Hana Fixer is... almost right up there with the guide, eh? Or at least somewhere right beneath his level?
-**Don Quixote:** Aha, yet the Red Gaze shan't be outdone by a mere Grade 1 Fixer!
-**Han-ul:** So, know your places and pay attention to the briefing.
-**Alessio:** Thank you for your cooperation. Now, let's see...
-**Alessio:** The reason for La Manchaland's sudden appearance here is yet to be explained.
-**Alessio:** Though its influence is still confined to the Backstreets, the uniqueness of La Manchaland poses a tangible threat to P Corp. merely by its existence.
-**Overdramatic Fixer** (*???*): Yeah, totally, dude. The local housing market hit rock bottom and continued to crash, didn't it~?
-The Fixer from earlier, the one who tried to stop us from entering the scene before scuttling away, slowly sidled up to us and began chatting us up.
-Most of us ignored him, but Hong Lu responds to him in a kindly voice.
-**Hong Lu:** Oh, is that right?
-**Overdramatic Fixer:** Yeah. It was insane when that thing showed up here for the first time.
-**Overdramatic Fixer:** It appeared in the middle of a dense population center. It was like two hells in one. All that screaming, all that blood and...
-**Ryōshū:** Two hells in one, hm? What a beautiful phrasing.
-**Overdramatic Fixer:** Well, P Corp. buildings are well-known for their elasticity, so while they all got bent along the newly manifested phenomenon, they didn't like, crumble or anything.
-**Overdramatic Fixer:** Anyways... when La Manchaland suddenly appeared there, pulsing and pushing away all the buildings that used to be there, people got crushed and a bunch of buildings got bent.
-**Overdramatic Fixer:** There were really a lot of survivors for something so devastating. All thanks to P Corp.'s Singularity, which kept the people inside the buildings safe.
-**Overdramatic Fixer:** They set up a three-kilometer radius buffer zone to limit any construction in the Area where it manifests, but~
-**Gregor:** ... Just three kilometers?
-**Faust:** Buildings utilizing P Corp.'s Singularity have a very high level of elasticity, meaning that buildings made using their technology are very unlikely to collapse or fall apart in response to shock. It is probable that they have decided that it would be safe enough to let the periphery of La Manchaland slightly overlap with the residential zone.
-**Overdramatic Fixer:** Well, you know what they say. P Corp. can make a safe home anywhere.
-**Overdramatic Fixer:** So imagine the shock when all that disaster happened. Their only claim to fame crumbled, the faith in their technology growing shaky... no wonder the real estate market crashed through rock bottom around here.
-**Overdramatic Fixer:** I mean, it was so bad that the locals banded together and stormed La Manchaland. Pickets and all.
-**Dante:** So that's what those banners were about, huh...
-**Han-ul:** As you can all see, La Manchaland presents itself as an extravagantly decorated amusement park.
-**Han-ul:** One of the most commonly heard testimonies from the reports state that there is an eight-kilometer range radius from the epicenter in which people have been hearing a disembodied music of sorts. Several curious civilians, drawn by the music, approached it. Most of them are yet to return.
-**Paula:** Is it possible that the 'music' holds hypnogenic qualities?
-**Alessio:** Hm, that is indeed a possibility we won't be ruling out. Too many visitors have ignored the obvious warning signs and perimeter tapes to call it a coincidence. Possibly erring on the side of caution, we and the relevant individuals will be equipping ourselves with earplugs.
-**Łowca Krwiopijców:** What must we do once this 'La Manchaland' materializes?
-**Han-ul:** Once you enter its perimeters, you will have to ready yourselves for imminent combat.
-**Han-ul:** There aren't any kindly pierrots giving away balloons, no amusement park employees popping popcorns, no staff members greeting you with a welcoming song.
-**Romero:** …….
-**Romero:** ... Only Bloodfiends.
-**Muttering Fixer:** Huh? Bloodfiends...? They're real?
-**Amazed Fixer:** Haven't you heard about the Blood-red Night, that infamous Star of the City? Some people say that the Blood-red Night was actually a really powerful Bloodfiend.
-**Muttering Fixer:** Yeah, and people say a lot of stuff. You know how rumors spread in the City. I bet it wasn't anything too crazy once you got down to it.
-**Łowca Krwiopijców:** ... Hah, rumors? You'll never know how resilient, how devastatingly powerful and stubborn the Blood-red Night was. You ignoramuses do not have the right to talk about that thing so lightly.
-**Han-ul:** …….
-**Han-ul:** Yes, the only things you'll find in there...
-**Han-ul:** ... are Bloodbags and the Bloodfiends that turned them, sharpening their fangs to fill their ravenous hunger with your blood.
-**Alessio:** Oh, here's a detail I was going to share earlier before I was cut off. The raw material that makes up every structure within La Manchaland... is human blood. Human blood dating back over two-hundred years in the past.
-**Sinclair:** ... Bloodfiends can make amusement parks out of blood?
-**Romero:** Oh, now I'm looking forward to this. If it's only Bloodfiends we'll find in there, I'm sure they'll waste no time making mincemeat out of the greenhorns.
-**Rodion:** Is that how all Fixers talk? The way that guy's talking about Bloodfiends reminds me a lot of how Ishy used to talk about the Great Lake...
-**Ishmael:** ... Hey, you can't blame us for being on edge all the time when the smallest mistake could cost us our lives. Not to mention how irritating it is when others, who don't even understand the dangers, are dozing off like there's no tomorrow...
-**Heathcliff:** Uhnn. Didn't doze. Thanks to some sod who's been constantly stepping on my foot...
-**Sinclair:** ... Mm. Mm... What a nice weather today, huh?
-It was Sinclair who was stepping on his foot, at the rather forcible behest of Ishmael, but I held my silence. The last thing I wanted was to have the two of them bickering again...
-**Han-ul:** ... Anyway. If you manage to survive for six hours within La Manchaland, the music announcing the closure of the park will start playing. We were able to cross-reference this fact from testimonies of every Fixer and civilian who managed to make it out alive.
-**Han-ul:** Once the exit song starts playing, you will have thirty minutes to exit La Manchaland. Should you fail to do so... you'll be trapped inside La Manchaland until it manifests here again. Effectively putting you in an endless battle against the Bloodfiends.
-**Łowca Krwiopijców:** If anyone even survives that long...
-**Alessio:** There also were eyewitness reports where some Fixers identified missing people aboard certain amusement park rides, but that's not an important detail for those who are present.
-**Han-ul:** Based on testimonies and reports from the survivors, we have been able to establish a map of La Manchaland, comprised of four separate 'Areas'.
-**Han-ul:** No one has yet to make it to the final Area, which is located here.
-**Han-ul:** However, we were able to identify that a certain device in each Area... Area 1, 2, and 3 respectively, had to be activated first in order to unlock the final Area.
-**Han-ul:** The devices within Area 1 and 2 have been activated in the past, but no one has managed to activate the one in Area 3 just yet.
-**Łowca Krwiopijców:** Understood. I suppose we should beeline it to Area 3 to save some time, then?
-**Han-ul:** No. It appears that the devices reset when La Manchaland disappears.
-**Alessio:** In other words, we will have to divide and conquer. Team up with other Fixers, choose an Area to tackle.
-**Romero:** Hm, I see. Split up, activate our respective devices, and rendezvous at the final Area.
-**Romero:** ... assuming that every team successfully activates the device they're responsible for.
-**Alessio:** Correct. We suspect that the key to solving the La Manchaland problem lies within its final Area.
-**Romero:** Pfft...
-**Han-ul:** Is there something you'd like to share?
-**Romero:** Isn't it funny? That we have to go activate some kind of device in each section of La Manchaland to unlock the final Area...
-**Romero:** It's kind of like a game, isn't it? Like they're giving those who dare to challenge the might of La Manchaland stages to beat, conditions to fulfill.
-**Łowca Krwiopijców:** How should we know what the Bloodfiends are thinking? Those monsters are born twisted.
-**Paula:** Hana, we have something we'd like to confirm.
-**Paula:** The Zwei Association is here to rescue our client, not for the eradication reward.
-**Camille:** Mm~ Don't you mean the Zwei and the Cinq? Don't leave me out~
-**Paula:** ... Therefore, the Zwei and the Cinq have no reason to enter the three Areas to activate those devices.
-**Han-ul:** ... I suppose you could take over from here for the sake of accuracy.
-**Alessio:** Oh, sure.
-**Alessio:** Right. I'm sure you all have your own reasons for being here, yes?
-**Alessio:** Therefore, we at P Corp. set up an eradication dividend fund, which means that we will be giving out the reward money based on how much you have contributed to the eradication of La Manchaland.
-**Romero:** ... Assuming a successful outcome, that is.
-**Alessio:** If your goal isn't the eradication of La Manchaland, then feel free to roam on your own to fulfill your respective contracts. As long as you acknowledge that you won't be receiving any payout from that fund upon the successful completion of this expedition, you are free to do as you will.
-**Alessio:** However, we would also like to request that you submit a copy of that contract so that we are aware of its details.
-**Paula:** Understood. I will hand it over as soon as this meeting adjourns.
-**Łowca Krwiopijców:** Speaking of which, I'd like to take this opportunity to declare something. If you... and I mean if any of you intend to ride our coattails to pilfer more of that reward than you deserve... I'll hunt you down, too. Got that?
-**Romero:** Ladies and gents, I can attest that he isn't one for empty threats. Can't promise I'll be able to stop him, hmm?
-**Sinclair:** He sure is intense...
-**Han-ul:** ... I understand that a lot of money hinges on this contract. However, remember that our primary objective remains to minimize casualties and to prevent further disappearances. Leave some of that selfishness behind and cooperate for the greater good.
-**Łowca Krwiopijców:** ... Fine, I'll cooperate. If that's even possible.
-**Han-ul:** …….
-The Hana Fixer did not contradict him.
-She was the kind of person who wouldn't hesitate to put her foot down... she could've easily forced us into cooperating. But it seemed that she wouldn't keep us from infighting, if it did come to that.
-... Don Quixote was the only one passionately nodding along to her advice.
-**Jia Xichun** (*???*): So, who's going with who? And to which Area?
-Xichun, Hong Lu's little sister who'd been listening quietly to the briefing, raised her hand with a question.
-**Han-ul:** You will be assigned to teams and Areas based on our internal data analyses of your individual capabilities, potential, and alignment.
-**Jia Xichun:** So we should probably avoid overcrowding, huh.
-**Jia Xichun:** Such as saddling us a group of dozen or so people, for example...
-**Han-ul:** ... We intend to avoid bottlenecking too many people in the same Area.
-**Rodion:** She's not hiding her disdain at all, huh?
-**Sinclair:** W-well, i-it's not like we wanted her to tag along...
-**Hong Lu:** …….
-**Alessio:** If there are no further questions, I will be assigning you all to teams and Area pairs—
-**Don Quixote:** HOOOOLD!
-Every single Fixer in the room whipped around to look at Don Quixote at her bellowing roar. Perhaps it was the sheer fervor in her voice... or perhaps, they were simply annoyed by her asking that 'one last question' when the boring briefing was almost over.
-**Ishmael:** Oh please... don't tell me this is actually happening.
-**Heathcliff:** Ooh. Oi, that actually woke me up this time.
-**Gregor:** No, no. This might be the best time to go back to sleep, bud.
-**Outis:** Would've resulted in a summary execution back in the day...
-**Alessio:** Okay... And the question is...?
-**Don Quixote:** Hark, it appeareth that the information of the greatest import is missing from thy briefing.
-**Alessio:** It... is...? Um, a moment, please.
-Alessio began flipping through the briefing, flustered.
-**Don Quixote:** When shall the rescue operation for the victims of this terrible amusement park commence?
-**Don Quixote:** I believe that an operation of such a grand scale may be difficult to accomplish only with the help of Sirs and Ladies from the Zwei and the Cinq Association.
-**Paula:** …….
-**Overdramatic Fixer:** Uhh...
-**Camille:** Hey, is that like, a character you're playing or something?
-**Camille:** That's not mainstream at all, I like it. Though I gotta say, playing a character's a bit old-fashioned. At least I know that my viewers won't enjoy something like that.
-**Paula:** It appears that there has been some misunderstanding. Our contract has nothing to do with rescuing the visitors, let alone all of them. Our contract is a search-and-rescue operation for a specific visitor requested to us by our client.
-**Don Quixote:** Then...
-**Don Quixote:** ... whoever shall make up the rescue party for the rest of its victims?
-**Camille:** Hah, is she for real?
-**Muttering Fixer:** Where'd these idiots come from?
-**Amazed Fixer:** Dude, lemme see.
-**Ishmael:** …….
-**Paula:** Unless you have been specifically contracted to rescue someone, I recommend that you peruse the missing persons' flyers for the rewards.
-**Don Quixote:** Yet... it is not the promise of rewards that I desire.
-**Don Quixote:** So many valiant Fixers are gathered here, yet not one taketh up the role of a rescuer? Prithee, Fixer of the Zwei. Art thou not one of the Zwei, one of those who call themselves "Your Shield"—
-**Camille:** Yeah, they're shields all right. The iron shield of whoever enters an official contractual agreement with them.
-**Don Quixote:** Fie, yet a Fixer mustn't wager their own life on shallow promise of capital! Pray tell, when did the Fixers of Associations abandon honor for greed?!
-**Camille:** ... Oh, jeez. Okay, that's enough playing around. Do you even have any idea who you're talking to—
-**Don Quixote:** I am very well aware, young Camille of Cinq Association, Section 3. Frequent feature of the Fixers Monthly magazine. Currently #7 in the 'Fixers I want to have dinner with' contest.
-**Camille:** H-huh, so you know your... wait, I'm only #7?
-**Camille:** Well, that's not important right now. If you're so knowledgeable about the Fixers, then I'm sure you know this as well.
-**Camille:** That I, as a Fixer of the Cinq Association, am not one to waste breath on mere words. When we want to settle something or make a statement, we duel. An official duel to the death.
-**Don Quixote:** Then...
-**Don Quixote:** Wilt thou heed mine words should I best thee in a duel?
-**Camille:** What?
-**Don Quixote:** Should I best thee in a duel...
-**Don Quixote:** ... wilt thou swear on thine honor that thou shalt assist us in our rescue mission... for those who have gone missing?
-**Camille:** Wait. Are you seriously challenging me to a...
-**Dante:** No...
-**Don Quixote:** I, Don Quixote, perforce, shall not so lightly forsake my creed! I hereby challenge thee to a duel!
-Things were quickly starting to spiral out of control.
-Almost panicking, I glanced toward Vergilius...
-**Vergilius:** …….
-... but I couldn't read his expression. He was simply staring at us in that inscrutable silence.
-... Silence that almost felt like... warmth...?
-Somehow, I found myself getting more intimidated by this than outright anger.
-**Alessio:** ... Okay, then. I'll end the briefing here.
-**Meursault:** It can be determined from prior experience that it will be impossible to stop the presently developing situation.
-**Meursault:** Pupils, dilated. Brows, furrowed at a steep angle. Clear refusal to heed any external input. Our attempts to coax her will not be met with any meaningful response.
-**Dante:** So she's lost it...
-**Faust:** I neglected to mention this earlier at the empty lot, Dante, on account of the lack of prying eyes...
-**Faust:** ... I recommend against turning your clock when the eyes of every Fixer participating in this case are watching us intently. Especially for a duel in which there is very little benefit to be gained.
-**Faust:** This includes summoning Identities from different worlds or the use of E.G.O.
-**Dante:** W-well, yeah. But... it's not like we won't be using them once we get inside, right? I don't see what's wrong with—
-Just as I was trying to convince Faust otherwise, Don Quixote stepped in and resolutely shook her head.
-**Don Quixote:** Nay, worry not. 'Tis an unnecessary crutch.
-**Dante:** Wha... seriously?!
-**Don Quixote:** A duel against a member of the Cinq Association must be fair and just! Never did I intend to borrow thy strength, Manager Esquire, for this hallowed battle of mine!
-**Dante:** …….
-**Camille:** ... Fine.
-**Camille:** Sucks that I don't have my fans here to watch me wipe the floor with you... But I'm sure someone here will spread the story by word of mouth.
-**Camille:** I won't throw my gauntlet out of pity. En garde, petit nouveau!
+**???:** Żałosne. Żeby aż tutaj robić z siebie widowisko.
+**Camille:** Ooo! Widzicie, kochani? To Paula ze Stowarzyszenia Zwei, moja asystentka przy tej misji.
+**Paula:** Nie żadna asystentka…
+**Camille:** Jak widać po stroju, to Fikserzy z zachodu, tak samo jak ja.
+**Camille:** Czasem Stowarzyszenie tak sobie, samowolnie, przydziela mi asystentów i wykonujemy zlecenie we współpracy. Co? No tak. Racja, racja, ja błyszczę jaśniej w pojedynkę~ Ale skoro góra tak każe, to co poradzić~
+**Camille:** Ale i tak~ No, Paulo? Powiesz słówko naszym kochanym fanom?
+**Paula:** …
+**Don Quixote:** Że też dane mi ujrzeć Stowarzyszenie Cinq i Stowarzyszenie Zwei działające ramię w ramię…!!!
+Zdawało mi się nawet, że w oczach Don Quixote zakręciły się łzy…
+**Don Quixote:** Nie… ma… słów… na to wzruszenie, które mnie wypełnia. Serce… aż mi łomocze.
+**Don Quixote:** Ci, których co dzień oglądałam jeno na filmach… jeno w gazetach… jeno jako figurki… chodzą i rozmawiają tuż przed mymi oczami…!
+**Dante:** Don Quixote, to znasz większość zebranych tu Fikserów?
+**Don Quixote:** Fikserów z czasopism, które prenumeruję, znam niemal wszystkich, prawie wszystkich, co do jednego! Hi, hi.
+…No tak. Skoro wszyscy tutaj to Fikserzy.
+To i tę osobę, która od dłuższego czasu świdruje nas wzrokiem… też pewnie zna?
+**Dante:** To… kim są tamci, co tak się na nas od dawna gapią?
+**Don Quixote:** Gdzie, pokaż, gdzie!
+**Don Quixote:** Są już Fikserzy, którzy rozpoznają Limbus Company?! Ha, ha, cóż za kłopot… Ech! Mówiłam przecie, że celowo dawać moje zdjęcie na pierwszą stronę to przesada!
+**Don Quixote:** Hmmm…
+**Don Quixote:** Hmm…
+**Don Quixote:** Hm…?
+**Don Quixote:** Hmm, skoro nie figurują w mej wiedzy, to zapewne jakieś małe, świeżo zarejestrowane biuro. Z wyglądu wszelako zdają się pochodzić ze wschodu…
+**Hong Lu:** Całe szczęście.
+**Hong Lu:** Bo tak się składa, że ja wiem, kim oni są.
+**Don Quixote:** Cooo?!! Znasz Fikserów, których nawet ja nie znam? Ty?!
+Don Quixote spojrzała na Hong Lu, jakby to było niemożliwe.
+**Gregor:** …Meursault. Spuść głowę, szybko. Nie patrz na nich.
+**Meursault:** Od dłuższego czasu patrzymy sobie w oczy. Nie miałem powodu odwracać wzroku.
+**Gregor:** Wiesz, że ludzie nazywają to pojedynkiem na spojrzenia…? Więc po prostu…
+**Sinclair:** Eee…? Teraz idą w naszą stronę. Mo-może im pomachać?
+**Gregor:** No pięknie… Skoro tak, to patrzmy im prosto w oczy, żeby nie myśleli, że łatwo nas zastraszyć. Hardo.
+**Dante:** Choćbyś mówił jak brzuchomówca, wszystko i tak słychać…
+**Sinclair:** Już są tuż przed nami…
+**Heathcliff:** A niech to… szlag mnie trafia. Czemu uciekacie wzrokiem! Jak coś pójdzie nie tak, to od razu mordobicie. Ej, masz jakiś interes?
+**Heathcliff:** Hę? A ty czemu się szczerzysz, nawet teraz?
+**Hong Lu:** Ha, ha, po prostu nie sądziłem, że tak szybko będę mógł was sobie przedstawić…
+**Hong Lu:** Pozwólcie, że was zapoznam.
+**Hong Lu:** To moja siostra, Jia Xichun.
+**Dante:** Siostra?
+**Ishmael:** Siostra?
+**Hong Lu:** Mało brakowało, a bym cię nie poznał. Kiedy cię ostatnio widziałem, sięgałaś mi do kolan.
+**Jia Xichun** (*???*): Bo byłam mała.
+**Jia Xichun:** Zastanawiałam się, co takiego wielkiego szykujesz, że odszedłeś z domu…
+**Jia Xichun:** To wszystko? To ma być twoja frakcja, bracie?
+**Hong Lu:** Ha, ha. To żadna frakcja, Xichun. Przedstawię ci wszystkich. Po kolei, od tej strony: Gregor…
+**Gregor:** Cz… cze…
+**Rodion:** Pff, czego się tak krępujesz? Mam na imię Ro…
+**Jia Xichun:** Daruj sobie. Nie mam na to czasu.
+Jia Xichun przemknęła wzrokiem po naszej grupie i ucięła z wyraźnym zniecierpliwieniem.
+**Gregor:** Cmok…
+**Hong Lu:** …No tak. Ach! Teraz widzę, że nie tylko urosłaś, Xichun…
+**Hong Lu:** …ale i masz teraz wielu przyjaciół, tak jak ja. Nowych poznałaś?
+‘Przyjaciele’ to była wielce optymistyczna ocena Hong Lu.
+…A to dlatego…
+…że towarzysze Jia Xichun od samego początku mierzyli nas od stóp do głów groźnym wzrokiem.
+**Jia Xichun:** Naprawdę pytasz, bo myślisz, że to przyjaciele?
+**Jia Xichun:** A poza tym w porównaniu z resztą rodzeństwa wypadasz bardzo blado.
+**Hong Lu:** …Tak, rozumiem.
+**Jia Xichun:** I jeszcze jedno. Wiesz, że kilka osób z rodziny wciąż cię szuka?
+**Hong Lu:** Tak, zresztą ostatnio spotkałem się z bratem Jia Huanem i chwilę porozmawialiśmy.
+**Jia Xichun:** Ho. Skoro spotkałeś tego narwańca i wyszedłeś z tego cało, to szczęście nadal ci dopisuje, i to jak.
+Przypominam sobie chwilę, gdy po raz pierwszy spotkaliśmy tego całego… Jia Huana.
+Tamta chwila, gdy doprowadził nas wszystkich na skraj śmierci i syczał jadowitym głosem, patrząc na nas z pogardą, w pamięci Hong Lu najwyraźniej przybrała postać miłej pogawędki.
+…A może dla Hong Lu to naprawdę była zwyczajna rozmowa.
+**Hong Lu:** Xichun, słyszałem przed chwilą, że w całej tej okolicy jest niebezpiecznie. Ludzie nawet znikają. Może ty i twoi towarzysze ewakuujecie się w bezpieczne miejsce?
+**Jia Xichun:** Ha, ha, ha… No naprawdę. Nie wiem, czy to żart, czy troska.
+**Jia Xichun:** Słuchaj no. Dotarłam tu przed moim gapowatym bratem i jego frakcją… phi, nie, przed jego hołotą.
+**Jia Xichun:** Rozumiesz? Ja też biorę udział w obławie na La Manchaland. Jakie to miejsce, czym ono jest, wiem chyba lepiej niż ty.
+**Hong Lu:** Bierzesz… udział? Xichun, przecież nie musisz brać udziału w czymś takim, prawda? Nagroda za obławę nie może ci być potrzebna.
+**Jia Xichun:** Jasne, że nie. Ty też chyba nie przyczołgałeś się tu po takie grosze, co?
+**Rodion:** Grosze… no tak, grosze…
+**Hong Lu:** Ach, to w takim razie… nieważne. Ani ty, ani pan Wei raczej mi nie odpowiecie.
+Wzrok Hong Lu, utkwiony dotąd tylko w siostrze, zatrzymał się na chwilę na jej świcie.
+Stał tam ktoś z długimi włosami; spojrzał na Jia Xichun, jakby prosił o pozwolenie…
+…po czym zaraz podszedł bliżej, skłonił się nisko i przywitał Hong Lu.
+**Wei** (*???*): …Witam, paniczu.
+**Hong Lu:** Ojej~ Dawno się nie widzieliśmy, panie Wei. Nadal strzeże pan Xichun?
+**Wei:** Choć nieudolnie, wciąż służę panience.
+**Hong Lu:** Hm… w środku może być niebezpiecznie…
+**Hong Lu:** Ach! Xichun. Może pójdziesz z nami?
+**Wei:** Panicz… wcale się nie zmienił.
+**Jia Xichun:** Nie. Może skupmy się każde na swoim celu i rozstańmy się tutaj?
+**Jia Xichun:** Jak tak patrzę, macie talent do ściągania na siebie niepotrzebnej uwagi… a ja wolę działać po cichu.
+**Jia Xichun:** A najlepiej, żebyście w środku nie udawali, że mnie znacie.
+**Hong Lu:** Dobrze, Xichun, skoro tego chcesz… niech tak będzie.
+**Jia Xichun:** …Myślałam, że jak się znów spotkamy, będziesz się prezentował choć trochę lepiej niż dawniej.
+**Hong Lu:** Rozumiem. W twoich oczach chyba tak nie jest.
+**Jia Xichun:** Ciesz się, że spotkałeś akurat mnie. Gdyby to był ktoś inny z rodzeństwa, ta twoja śliczna główka już turlałaby się po ziemi.
+**Hong Lu:** Tak, dziękuję.
+**Jia Xichun:** …
+Jia Xichun skrzywiła się mocno na pożegnanie Hong Lu i otworzyła usta, jakby chciała jeszcze coś rzucić, ale w końcu odeszła ze swoją świtą.
+**Gregor:** Cóż… zgodna rodzina to wcale nie taka częsta rzecz, nie?
+**Heathcliff:** …Czemu patrzysz na mnie? Ja tego sukinsyna nigdy nie uważałem za rodzinę.
+**Gregor:** A, nie, chodziło mi…
+**Ryōshū:** Na co się gapisz? Liczysz, że przytaknę?
+**Gregor:** Ojejku…
+**Hong Lu:** Nic a nic się nie zmieniła.
+**Rodion:** Czyli kiedyś też była taka opryskliwa?
+**Hong Lu:** Nie, Xichun już kiedyś też lgnęła do mnie bardziej niż do reszty rodzeństwa.
+**Yi Sang:** Hmm… Nie ‘kiedyś’, lecz ‘kiedyś też’… dobrze usłyszałem?
+**Hong Lu:** Zgadza się.
+**Yi Sang:** Ech… a zatem to… hmm.
+Yi Sang nie zdołał nic więcej dodać; spuścił głowę z twarzą, na której mieszało się wiele uczuć.
+**Sinclair:** Eee… Chyba narada będzie tam w środku?
+**Sinclair:** Chyba też powinniśmy już wejść.
+Gdy odwróciłem głowę tam, gdzie wskazywał palec Sinclaira, zobaczyłem Fikserów wchodzących do czegoś w rodzaju prowizorycznego namiotu.
+**Dante:** …To co, też wchodzimy?
+
+### Etap 7-6 · O straszliwym pojedynku, jaki Cinq wydał naszej Fikserce
+
+*— Przed walką —*
+
+#### Prowizoryczny namiot dowodzenia
+
+**Dante:** Hm? Czemu Vergilius i Charon idą razem z tamtymi ludźmi? Kim oni są…
+**Rodion:** Machałam z radości jak szalona, a on nawet nie spojrzał~
+Nie, w tej chwili Vergilius nie jest najważniejszy…
+**Don Quixote:** Haa… haa…!
+…bo Don Quixote obok mnie oddychała coraz szybciej.
+**Dante:** Don Quixote… na pewno wszystko w porządku?
+**Meursault:** Nienaturalny wzrost częstości oddechów obserwuję od dziesięciu minut. Nie zagraża to życiu, więc nie zgłaszałem.
+**Ryōshū:** Dobrze wiem, jak skończyć z oddychaniem.
+Usilnie zignorowałem spojrzenie Ryōshū, które pytało, czy nie można by jej po prostu ogłuszyć.
+**Don Quixote:** Ha… ha…
+**Don Quixote:** Ha… ha… hhh…
+**Ryōshū:** Haa…
+Ishmael wyczuła, że jeśli usta Ryōshū poruszą się choć odrobinę, stanie się coś złego, więc z westchnieniem wystąpiła naprzód.
+**Ishmael:** Ech, powiem za nią. To chyba Fikserzy ze Stowarzyszenia Hana.
+**Dante:** Eee, Stowarzyszenie Hana to ta grupa, która stoi najwyżej ze wszystkich Stowarzyszeń Fikserów, tak?
+Najwyraźniej intensywne wykłady o Fikserach, którymi Don Quixote raczyła nas w autobusie przy każdej okazji, jednak trochę się przydały.
+Choć niby wpadało to jednym uchem, a wypadało drugim, wciąż żywo pamiętam, jak wykrzykiwała to tak, że musiało się wbić do głowy…
+**Mamroczący Fikser** (*???*): Stowarzyszenie Hana…
+Dla innych Fikserów ta nazwa najwyraźniej też nie była byle jaka, bo szemrali między sobą i zerkali ukradkiem na ludzi ze Stowarzyszenia Hana w śnieżnobiałych strojach.
+A do tego…
+**Zachwycony Fikser** (*???*): Szkarłatne Spojrzenie też…?
+**Zachwycony Fikser:** Rany, żeby zobaczyć Barwnego Fiksera…
+**Rodion:** Nie tylko… Stowarzyszenie Hana ściąga na siebie uwagę?
+Vergilius, do którego tak bardzo już przywykliśmy… samą swoją obecnością przyciąga ogromną uwagę.
+Skoro o tym mowa, słyszałem, że Don Quixote, kiedy po raz pierwszy spotkała Vergiliusa w autobusie, omal nie zemdlała. Jakby możliwość pracy z Barwnym Fikserem była szczęściem, jakie zdarza się raz w życiu…
+**Ishmael:** To całkiem normalna reakcja. Pan Vergilius jest jednym z nielicznych Barwnych Fikserów, którym nadano kolor.
+**Camille:** Widzicie to wszyscy? No właśnie, niesamowite, nie? Przyjechał nawet ten Barwny Fikser, Szkarłatne Spojrzenie. To znaczy, że ta operacja to nie byle co.
+**Camille:** Pamiętacie mój stream zapowiadający? Wyszło dokładnie tak, jak przewidywałem! Mówiłem, że to zlecenie będzie powyżej klasy Koszmaru Miasta. Ach, martwicie się, że coś mi się stanie? Dopóki mam was…
+**Outis:** Fuu… Ostatnie czasy, ostatnie czasy. Ta dzisiejsza młodzież…
+Nie dało się jednoznacznie rozstrzygnąć, kto jest głośniejszy: trajkoczący bez ładu Camille czy Outis, która co trzy sekundy cmokała z dezaprobatą.
+…Ale na szczęście nie tylko nam nie podobało się zachowanie Camille’a.
+**???** (*Północny oddział Stowarzyszenia Hana*): Od tej chwili na sali narad zabrania się wszelkiego filmowania z wyjątkiem oficjalnej dokumentacji misji zatwierdzonej przez Stowarzyszenie Hana.
+**???:** W razie wykrycia Stowarzyszenie Fikserów nałoży punkty karne. Każdy z was zapewne wie, że zależnie od ich liczby grozi to zawieszeniem uprawnień Fiksera, a nawet obniżeniem stopnia.
+**Camille:** Kochani… chyba muszę się tu z wami pożegnać. Wrócę po szlachetnej walce. Ach, i nie zapomnijcie zagłosować na Fiksera, z którym chcielibyście zjeść kolację. Głosowanie do dzisiejszej północy.
+Chłodny głos zawisł ciężko w namiocie, a wielu Fikserów, z Camille’em włącznie, w pośpiechu wyłączało lub chowało rozmaite urządzenia.
+Przy okazji w szemrzącym namiocie zapanował spokój.
+**Ishmael:** Dobrze mu tak.
+**???:** To chyba ktoś od was. Szczęka jej opadła do samej ziemi. Wszystko z nią w porządku?
+Fikserka ze Stowarzyszenia Hana zadała to pytanie, zerkając na Don Quixote.
+**Vergilius:** …Lepiej nie zwracać na nią uwagi.
+Wkrótce przed Fikserów wyszedł miarowym krokiem pracownik P Corp.
+**???** (*Pracownik P Corp.*): To już czwarta operacja obławy na La Manchaland.
+**???:** Wszystkich tu zebranych witam. Bardzo. Serdecznie.
+Jak na kogoś, kto dodał ‘bardzo’, ani razu nie spojrzał na twarze zebranych tu Fikserów.
+**Alessio:** Nazywam się Alessio, naczelnik ewidencji 3. stopnia w Dziale Archiwizacji P Corp. A to…
+**Alessio:** …jest…
+**Han-ul:** Han-ul. Tak.
+**Sinclair:** To nie ta dyrektor, którą spotkaliśmy wcześniej… ta cała Cesara.
+**Outis:** Czyli to nie jest spotkanie, na które dyrektor raczyłaby przyjść osobiście.
+**Alessio:** A zatem, zaczynamy odprawę przed operacją.
+Podczas gdy padały rozmaite domysły, pracownik, który przedstawił się jako Alessio, wstał i zaczął wyświetlać na monitorze różne obrazy.
+**Heathcliff:** Uaaaach, po co ta cała uroczysta narada…
+**Yi Sang:** Ależ… jeszcze nawet się nie zaczęła…
+Kiedy Heathcliff ziewa szeroko, czuję zewsząd kłujące spojrzenia.
+**Ishmael:** Wolałabym siedzieć osobno…
+**Dante:** Kiedy biorę udział w naradzie wśród Fikserów, czuję się, jakbym sam był niesamowitym Fikserem…
+**Outis:** Hmf, ja, Kierowniku, wielokrotnie dowodziłam operacjami tak wielkimi, że szkoda je porównywać z tym tutaj…
+**Dante:** Wielokrotnie…?
+Chciałem jeszcze o coś zapytać Outis, ale wyglądało na to, że wystąpienie Fiksera z przodu na dobre się zaczyna, więc dałem spokój.
+**Alessio:** La Manchaland, który pojawi się tutaj w ciągu najbliższych trzech godzin, to oficjalny Koszmar Miasta, którego nie zdołało zlikwidować kilkudziesięciu Fikserów.
+**Alessio:** …Uczcijmy chwilą ciszy pamięć ofiar.
+Don Quixote natychmiast pochyliła głowę… ale gdy się rozejrzeć, tych, którzy naprawdę oddają hołd w milczeniu, można policzyć na palcach.
+Są nawet Fikserzy, którzy szepczą, że tamtym po prostu brakowało umiejętności.
+Nawet ja, choć wiem niewiele, widziałem, że nikt tu nie uważa ich za ofiary…
+…Większość robiła coś innego albo cicho plotkowała, z minami ludzi, którzy umierają z nudów, słuchając tego, co już dawno wiedzą.
+**Alessio:** Proszę teraz skupić uwagę na tym ekranie.
+Na ekranie pojawiały się dość niewyraźne zdjęcia.
+**Alessio:** Szacuje się, że La Manchaland powstał co najmniej dwieście lat temu.
+**Alessio:** Wniosek ten wysnuto na podstawie stopnia zużycia materiałów widocznych na zgłoszonych zdjęciach i nagraniach.
+**Alessio:** Jednak szerzej znany zaczął się stawać dopiero dwa miesiące temu. A materiały, z których zbudowano ten park rozrywki…
+**Mamroczący Fikser:** Tsk, przecież wszyscy to już wiedzą, po co to wyklepywać?
+**Alessio:** P Corp. ma obowiązek przekazać wyczerpujące informacje wszystkim uczestnikom obławy.
+**Mamroczący Fikser:** Mówię przecież, że to wszyscy już wiedzą! Zamiast tracić czas, lepiej…
+**Han-ul:** …Coś wam się grubo pomyliło.
+**Han-ul:** Oczywiście, wśród zebranych mogą się znaleźć osoby zdolne, o całkiem przyzwoitych umiejętnościach.
+**Mamroczący Fikser:** Hmf…
+**Outis:** Hmf…
+**Han-ul:** Ale mimo to większość z was to tylko… jedni z wielu Fikserów, którzy giną przy takich sprawach klasy Koszmaru Miasta, a na ich miejsce przychodzą następni.
+**Han-ul:** …Odpadniecie po drodze, nie dochodząc nawet do mojej pozycji, do 1. stopnia.
+**Han-ul:** A nawet jeśli komuś z was poszczęści się i zostanie Fikserem 1. stopnia, o poziomie obecnego tu Szkarłatnego Spojrzenia nie może nawet marzyć.
+**Han-ul:** Większość z was po prostu będzie leżeć na ziemi, patrzeć na walkę takich jak oni, czuć tę przepaść i konać.
+Z twarzy uśmiechniętych znikały uśmiechy, a Fikser, który przed chwilą tak się wydzierał, też zacisnął usta.
+**Heathcliff:** Czyli ta Fikserka ze Stowarzyszenia Hana… jest mniej więcej na poziomie naszego przewodnika albo o stopień niżej?
+**Don Quixote:** Ale i tak to Szkarłatne Spojrzenie jest najwspanialszy!
+**Han-ul:** …Więc przestańcie się żałośnie puszyć i skupcie się dalej.
+**Alessio:** Dziękuję za współpracę. Kontynuujmy.
+**Alessio:** Przyczyna nagłego pojawienia się La Manchalandu w tym miejscu jest nadal nieznana.
+**Alessio:** Choć to Zaułki, ze względu na szczególne właściwości La Manchalandu samo jego istnienie stanowi zagrożenie, którego P Corp. nie może zignorować.
+**Histeryzujący Fikser** (*???*): No i właśnie… ceny ziemi tutaj spadły na łeb na szyję~
+Fikser, który wcześniej zaczepił nas tak hardo, a potem uciekł, znów zaczyna nas ukradkiem zagadywać.
+Większość go ignoruje, tylko Hong Lu odpowiada mu uprzejmie.
+**Hong Lu:** Ach, naprawdę?
+**Histeryzujący Fikser:** No jasne, jak to się pierwszy raz pojawiło, to był dopiero numer, mówię wam.
+**Histeryzujący Fikser:** Wyskoczyło w samym środku gęstej zabudowy, rozumie pan, istne piekło.
+**Ryōshū:** Istne piekło. Piękne określenie.
+**Histeryzujący Fikser:** Budynki P Corp. są przeważnie bardzo sprężyste, więc wygięły się, żeby zrobić miejsce, ale się nie zawaliły.
+**Histeryzujący Fikser:** Ale kiedy La Manchaland się tworzył, w mgnieniu oka rozlał się na wszystkie strony, więc ludzie, którzy tam byli, zostali poranieni, a budynki pogięte, wie pan?
+**Histeryzujący Fikser:** Jak na wypadek takiej skali ocalało całkiem sporo ludzi, bo ci w budynkach postawionych dzięki Osobliwości P Corp. wyszli z tego bez szwanku.
+**Histeryzujący Fikser:** Teraz ustalono, że w promieniu trzech kilometrów od miejsca pojawienia się nie wolno stawiać żadnych budynków, ale~
+**Gregor:** …Tylko trzy kilometry?
+**Faust:** Budynki wykorzystujące Osobliwość P Corp. są bardzo elastyczne, więc póki ktoś jest w środku, raczej nic się nie zawali ani nie zapadnie. Uznano zapewne, że jeśli peryferia La Manchalandu zahaczą o osiedle, to nic wielkiego.
+**Histeryzujący Fikser:** Podobno hasło P Corp. to tworzyć bezpieczne schronienie wszędzie, gdzie się da.
+**Histeryzujący Fikser:** Tylko że po takiej awanturze nikt nie chce się tu wprowadzać, więc ceny ziemi nie dość, że spadły na samo dno, to jeszcze przebiły się do piwnicy, słyszał pan?
+**Histeryzujący Fikser:** Kiedyś miejscowi nie wytrzymali, chwycili transparenty, zebrali straż obywatelską i sami ruszyli szturmem na La Manchaland, mówię panu.
+**Dante:** Czyli o tym były te transparenty, które widzieliśmy…
+**Han-ul:** Jak widać na zgłoszonych zdjęciach, z zewnątrz La Manchaland wygląda jak okazały park rozrywki.
+**Han-ul:** Wspólny element wielu raportów: muzykę słychać w promieniu ośmiu kilometrów. Dlatego zaciekawieni mieszkańcy podchodzili nieopatrznie bliżej i większość z nich nie wróciła.
+**Paula:** Czy możliwe, że ta muzyka działa hipnotycznie na ludzi?
+**Alessio:** Hm… Tej możliwości również nie można pominąć. Bo choć wszędzie poustawiano tabliczki z zakazem wstępu, wielu gości i tak je zignorowało i weszło do środka. Na wszelki wypadek wszyscy przedstawiciele, łącznie ze mną, będą nosić zatyczki do uszu.
+**Łowca Krwiopijców:** Kiedy pojawi się ten cały La Manchaland, co mamy zrobić najpierw?
+**Han-ul:** Gdy tylko wejdziecie do La Manchalandu, macie natychmiast przyjąć gotowość bojową.
+**Han-ul:** Nie spotkacie tam… ani uprzejmych klaunów rozdających baloniki, ani pracowników prażących popcorn, ani nikogo, kto by wam radośnie machał i śpiewał piosenki.
+**Romero:** …
+**Romero:** Tylko Krwiopijców, co?
+**Mamroczący Fikser:** Co? Krwiopijców? To Krwiopijcy naprawdę istnieją?
+**Zachwycony Fikser:** Nie słyszałeś o Krwawej Nocy, która dawno temu była słynną Gwiazdą Miasta? Krążyły słuchy, że to był potężny Krwiopijca.
+**Mamroczący Fikser:** A kto wie, czy te plotki są prawdziwe? Ile to było plotek, które obrosły w piórka, a w rzeczywistości okazały się niczym.
+**Łowca Krwiopijców:** …Ha, plotki? Wy, którzy do końca życia nie dowiecie się, jak nieustępliwa i straszliwie silna była Krwawa Noc… nie macie prawa tak lekko o niej mówić.
+**Han-ul:** …
+**Han-ul:** Tak, tam przywitają was…
+**Han-ul:** …wyłącznie ci, których Krwiopijcy zmienili w Bukłaki Krwi, i wygłodniali Krwiopijcy, którzy ostrzą zęby, żeby ugasić pragnienie waszą krwią.
+**Alessio:** Nie zdążyłem tego wcześniej przekazać, ale materiałem, z którego zbudowany jest La Manchaland, jest ludzka krew. Sprzed mniej więcej dwustu lat.
+**Sinclair:** …Krwiopijcy potrafią zbudować park rozrywki z krwi?
+**Romero:** Że będą tam sami Krwiopijcy, to mi się nawet podoba… Byle jakie płotki szybko popadają jedna po drugiej.
+**Rodion:** Wszyscy Fikserzy tak gadają? Isia też chyba tak mówiła wtedy nad jeziorem…
+**Ishmael:** …Jak człowiekowi w każdej chwili grozi utrata życia, a tu niektórzy w najlepsze ucinają sobie drzemkę, to można się zrobić nieprzyjemnym…
+**Heathcliff:** Yhm, nie drzemałem. Jakiś gnój przed chwilą deptał mi z całej siły po stopie.
+**Sinclair:** …Hm. Hm… Ładna dziś pogoda…
+To była sprawka Sinclaira, zmuszonego przez Ishmael, ale nie chciałem robić zamieszania, więc udałem, że nic nie wiem…
+**Han-ul:** …Ciągnąc dalej, po mniej więcej sześciu godzinach w La Manchalandzie zacznie grać muzyka zapowiadająca zamknięcie. To również zgodne zeznania Fikserów i gości, którzy przeżyli i wrócili.
+**Han-ul:** Jeśli w ciągu mniej więcej trzydziestu minut od usłyszenia muzyki na wyjście nie opuścicie La Manchalandu… zostaniecie w nim uwięzieni do następnej obławy. W praktyce oznacza to nocowanie z Krwiopijcami bez końca.
+**Łowca Krwiopijców:** O ile ktoś dożyje do tego czasu…
+**Alessio:** Według niektórych zeznań w określonych urządzeniach siedzą zaginieni, ale nie jest to czynnik, którym musieliby się państwo przejmować.
+**Han-ul:** Na podstawie dotychczasowych zeznań… La Manchaland dzieli się w sumie na cztery strefy. Pokażę wam mapę sporządzoną z informacji od ocalałych.
+**Han-ul:** Do tej pory nikt nie dotarł do ostatniej strefy.
+**Han-ul:** Ustalono jedynie, że do ostatniej strefy można wejść dopiero wtedy, gdy uruchomi się określone urządzenia w Strefach 1, 2 i 3.
+**Han-ul:** Dla informacji: do tej pory uruchomiono urządzenia tylko w Strefie 1 i Strefie 2. Strefy 3 jeszcze nigdy nie uruchomiono.
+**Łowca Krwiopijców:** Dobra. To po prostu biegniemy prosto do Strefy 3?
+**Han-ul:** Nie. Wszystkie urządzenia resetują się, gdy La Manchaland znika.
+**Alessio:** Innymi słowy, należy podzielić obecnych tu ludzi na grupy, które wejdą osobno do Stref od 1 do 3.
+**Romero:** Hmm, rozumiem. Każdy idzie do swojej strefy, uruchamia urządzenie, a potem wszyscy zbierają się w ostatniej strefie.
+**Romero:** …Zakładając, że wszystkie urządzenia w Strefach 1, 2 i 3 zostaną uruchomione.
+**Alessio:** Zgadza się. Przypuszczamy, że klucz do obławy na La Manchaland znajduje się w ostatniej strefie.
+**Romero:** Pff…
+**Han-ul:** Chcesz coś powiedzieć?
+**Romero:** Zabawne, nie sądzi pani? Ta zasada, że ostatnia strefa otwiera się dopiero wtedy, kiedy uruchomi się wszystkie urządzenia w Strefach 1, 2 i 3…
+**Romero:** …brzmi jak zabawa, prawda? Jakby celowo stawiano warunki nam, którzy przychodzimy zlikwidować La Manchaland.
+**Łowca Krwiopijców:** Skąd mamy wiedzieć, co Krwiopijcy mają w głowach. To plemię, które rodzi się złe…
+**Paula:** Jest jedna sprawa, którą należy wyjaśnić.
+**Paula:** Nasze Stowarzyszenie nie przybyło tu dla nagrody za obławę, tylko po to, by ratować swoich klientów.
+**Camille:** Mmm~ Nie mów tak oschle ‘nasze Stowarzyszenie’, wspomnisz też o Stowarzyszeniu Cinq?
+**Paula:** …Zatem Stowarzyszenie Zwei i Stowarzyszenie Cinq nie mają powodu wchodzić do Stref 1, 2 i 3 i uruchamiać urządzeń.
+**Han-ul:** …W tej kwestii najdokładniej wypowie się pan.
+**Alessio:** Ach, oczywiście.
+**Alessio:** Przypuszczam, że każdy z tu zebranych przybył z innych powodów.
+**Alessio:** Dlatego P Corp. ustaliła tak zwaną dywidendę z obławy: obliczymy, ile każdy wniósł do likwidacji La Manchalandu, i według tego dokonamy wypłaty.
+**Romero:** No, zakładając, że obława się powiedzie.
+**Alessio:** Zatem osoby, których celem nie jest obława, mogą opuścić strefę, by wykonać osobne zlecenie, o ile przyjmą do wiadomości, że zostaną wyłączone z rozliczenia.
+**Alessio:** Muszą jednak państwo złożyć kopię umowy, z której jasno wynika, czego dotyczy zlecenie.
+**Paula:** Przyjęłam. Złożę ją zaraz po naradzie.
+**Łowca Krwiopijców:** Skoro już o tym mowa, ogłaszam tu i teraz: kto spróbuje się podczepić pod nasze biuro, żeby skubnąć nagrodę za obławę, ten trafia na listę zwierzyny.
+**Romero:** Ach. Tak dla jasności: on naprawdę, jak coś powie, to zrobi. Ja go nie powstrzymam, co?
+**Sinclair:** Ale groźnie…
+**Han-ul:** …Choć w zleceniu chodzi o pieniądze, naszym ostatecznym celem jest to, by nie było więcej zaginionych ani ofiar. Pamiętajcie więc, że to operacja, w której wszyscy muszą połączyć siły i nie oszczędzać się.
+**Łowca Krwiopijców:** Jeśli się da, będziemy współpracować.
+**Han-ul:** …
+Fikserka ze Stowarzyszenia Hana nie zaprzeczyła tym słowom.
+Ktoś, kto bez wahania ogłasza zakazy, mógł postawić sprawę twardo, a skoro tego nie zrobiła, to widać nie zamierza celowo nikomu przeszkadzać.
+…Jedyną osobą, która gorliwie pokiwała głową na jej słowa, była Don Quixote.
+**Jia Xichun** (*???*): Jak zamierzacie podzielić drużyny do poszczególnych stref?
+Po raz pierwszy podniosła rękę i zadała pytanie siostra Hong Lu, Xichun, która dotąd tylko w milczeniu słuchała.
+**Han-ul:** Rozdzielimy was odpowiednio, na podstawie naszej własnej oceny waszych umiejętności i potencjału oraz liczebności poszczególnych grup.
+**Jia Xichun:** W takim razie trzeba będzie unikać wysyłania zbyt wielu ludzi do jednej strefy.
+**Jia Xichun:** Na przykład mieszania moich ludzi z jakąś ponaddziesięcioosobową zgrają…
+**Han-ul:** …Postaramy się w miarę możliwości uniknąć skupiania zbyt wielu ludzi w jednej strefie.
+**Rodion:** Ona to robi aż za otwarcie…
+**Sinclair:** W-wcale… wcale nie chcieliśmy chodzić razem z nimi, ale…
+**Hong Lu:** …
+**Alessio:** Jeśli nie ma więcej pytań, na koniec… przekażemy państwu skład drużyn przydzielonych do poszczególnych stref…
+**Don Quixote:** Chwileczkęęęę!
+Może z powodu donośnego głosu Don Quixote, a może dlatego, że uznali, iż psuje dobiegającą końca odprawę, wszyscy obecni Fikserzy jak jeden mąż spojrzeli w naszą stronę.
+**Ishmael:** Czy to… nie są moje urojenia, tylko naprawdę głos Don Quixote…?
+**Heathcliff:** O żesz, teraz to się na serio obudziłem.
+**Gregor:** Nie… może właśnie teraz jest dobry moment, żeby udawać, że się śpi.
+**Outis:** Dawniej skończyłoby się to egzekucją na miejscu…
+**Alessio:** O co… chodzi?
+**Don Quixote:** Brak tu chyba najważniejszej informacji.
+**Alessio:** Czyż… tak? Chwileczkę…
+Zaskoczony Alessio zaczął przewijać slajdy odprawy od samego początku.
+**Don Quixote:** Kiedy zajmiemy się ratowaniem gości?
+**Don Quixote:** Mówię o tym, gdyż obawiam się, że samym członkom Stowarzyszenia Zwei i Stowarzyszenia Cinq trudno będzie ocalić gości.
+**Paula:** …
+**Histeryzujący Fikser:** Eee…
+**Camille:** Słuchaj no… to jakaś twoja nowa konwencja czy co?
+**Camille:** Świeże, przyznaję. Jasne, są i tacy, którym takie rzeczy się podobają. Choć to już trochę wyszło z mody. W każdym razie moi widzowie raczej by tego nie kupili.
+**Paula:** Chyba zaszło pewne nieporozumienie. Naszym celem nie jest ratowanie wszystkich gości. Ze względów bezpieczeństwa nie mogę wejść w szczegóły, ale nasz klient zażądał potwierdzenia, że pewien konkretny gość żyje, i zabezpieczenia jego osoby.
+**Don Quixote:** W takim razie…
+**Don Quixote:** …kto podejmie się ratowania pozostałych?
+**Camille:** Ha, ona tak na serio?
+**Mamroczący Fikser:** Skąd oni się wzięli?
+**Zachwycony Fikser:** Co jest, dajcie i mnie popatrzeć.
+**Ishmael:** …
+**Paula:** Jeśli nie przyszliście, jak my, z osobną umową, to wysokość nagród za odnalezienie zaginionych najlepiej sprawdzić na ulotkach.
+**Don Quixote:** Ja… nie mówię o nagrodach.
+**Don Quixote:** Jest was tu tak wielu, czemuż więc nikt nie podejmuje się ratunku? Stowarzyszenie Zwei, wszak wasze hasło brzmi ‘Twoja tarcza’…
+**Camille:** Tarcza, owszem. Żelazna tarcza, którą stawia się tylko przed tym, kto oficjalnie złożył zlecenie.
+**Don Quixote:** Wszak Fikser nie powinien ważyć ludzkiego życia na szali pieniędzy! Odkąd to Fikserzy ze Stowarzyszeń tak nisko upadli?!
+**Camille:** …Słuchać się tego nie da. Wiesz w ogóle, z kim rozmawiasz…
+**Don Quixote:** Wiem, mości Camille’u. Sekcja 3 Stowarzyszenia Cinq. Regularnie goszczący na łamach miesięcznika o Fikserach. Obecnie 7. miejsce w rankingu Fikserów, z którymi chciałoby się zjeść kolację.
+**Camille:** N-no, dobrze wiesz… Chwila, tylko siódme?
+**Camille:** Mniejsza o to… Dobrze, w takim razie to też pewnie wiesz.
+**Camille:** My, ze Stowarzyszenia Cinq, kiedy mamy coś do powiedzenia, nie mielimy tylko jęzorem. Wyzywamy na oficjalny pojedynek. Na śmierć i życie.
+**Don Quixote:** W takim razie…
+**Don Quixote:** Jeśli wygram pojedynek, czy prawdziwie wysłuchasz mych słów?
+**Camille:** Co?
+**Don Quixote:** Jeśli zwyciężę…
+**Don Quixote:** …czy możesz przysiąc, że pomożesz mi ratować zaginionych… o to pytam.
+**Camille:** Czyli ty… mnie…
+**Dante:** Nie…
+**Don Quixote:** Ja, Don Quixote, wierna memu credo, wyzywam cię na pojedynek!
+W mgnieniu oka sytuacja przybrała nieoczekiwany obrót.
+Uznałem, że to katastrofa, i spojrzałem na Vergiliusa, ale…
+**Vergilius:** …
+…Vergilius tylko spokojnie się w nas wpatrywał, bez żadnego wyrazu twarzy.
+Łagodnie…
+Co dziwne, wydawało mi się to straszniejsze, niż gdyby się złościł.
+**Alessio:** …Na razie zakończmy na tym odprawę.
+**Meursault:** Z dotychczasowego doświadczenia wynika, że powstrzymanie jej będzie niemożliwe.
+**Meursault:** Źrenice ma bardziej rozszerzone niż zwykle i mocno zmarszczone brwi, więc najprawdopodobniej nic, co powiemy, nie odniesie skutku.
+**Dante:** Czyli po prostu ma szał w oczach…
+**Faust:** Dante. Przy walce na placu nic nie mówiłam, bo patrzyło niewiele osób.
+**Faust:** Ale teraz, gdy skupiają się na nas spojrzenia Fikserów, publiczne cofanie zegara dla walki, z której nic nie wyniknie… nie jest tym, co bym panu doradziła.
+**Faust:** To samo dotyczy przywoływania Tożsamości z innych światów i używania E.G.O.
+**Dante:** N-no niby tak, ale skoro i tak wszystko wyjdzie na jaw, kiedy wejdziemy, to może choć odrobinę…
+W chwili, gdy próbowałem przekonać Faust, Don Quixote spojrzała na mnie i stanowczo pokręciła głową.
+**Don Quixote:** Nie. Nie trzeba, nie martw się.
+**Dante:** N-naprawdę?!
+**Don Quixote:** Pojedynek Stowarzyszenia Cinq musi być uczciwy! Od samego początku nie zamierzałam w świętym pojedynku korzystać z twej mocy, Mości Kierowniku!
+**Dante:** …
+**Camille:** …Dobra.
+**Camille:** Trochę szkoda, że nie ma tu moich fanów… ale ktoś z zebranych na pewno to rozniesie.
+**Camille:** Z czystej łaskawości nie rzucę ci rękawicy. Do broni, nowicjuszu!
 
 *— Po walce —*
 
-#### Backstreets of P Corp., Outside the Tent
+#### Zaułki P Corp., przed namiotem
 
-**Don Quixote:** ... 'Tis but a light wound... Thou art sorely mistaken... if thou truly believest that such meager wound could...
-**Dante:** …….
-That was definitely more than just a 'light wound'. It was outright crippling, if not fatal.
-Camille wasn't all talk, after all. He moved at an impressive speed and precision, living up to his boasts.
-I couldn't bear to look at Don Quixote squirm in pain, but... turning the clock here would leave an even greater wound in her heart.
-**Don Quixote:** 'Tis... not the end...
-**Camille:** Tsk, what a waste of my blade. I'd rather not have others hear of this duel; they'll think I'm bullying some poor amateur.
-**Paula:** That's enough, Camille. It's no crime to wish for the safety of all victims.
-**Camille:** Yeah, but her attitude needs correction. Spouting nonsense like that, not knowing who she's talking to...
-**Camille:** Fixer this, honor that, justice and... Doesn't she know that's all just... Ha!
-**Han-ul:** That's enough shenanigans. Let's not all waste our strengths before even stepping foot into La Manchaland.
-**Han-ul:** Cause further trouble, and I will put a stop to it myself.
-**Alessio:** ... La Manchaland ETA in approximately one hour. After an hour from now, the phenomenon may appear at any moment; please remain in close proximity to your teams in case of an emergency.
-The momentary kerfuffle came to a close thanks to the Hana Association's intervention...
-**Don Quixote:** Hngh...
-... and only silence and occasional groans of pain from Don Quixote filled the empty lot.
-**Dante:** ... Let's get back inside. I can't turn my clock in front of so many people.
+**Don Quixote:** Taka rana… nie zmusi mnie do kapitulacji…
+**Dante:** …
+Jak na ‘taką ranę’, obrażenia Don Quixote były dość głębokie.
+Ten cały Camille nie tylko gładko mówił, ale też naprawdę świetnie walczył.
+Przykro było patrzeć, jak sromotnie przegrała… ale miałem wrażenie, że gdybym teraz cofnął zegar, zostawiłbym w sercu Don Quixote ranę, której nic by nie zatarło.
+**Don Quixote:** To jeszcze… nie koniec…
+**Camille:** Tsk, szkoda czasu na dalszą walkę z kimś takim. Jak rozniesie się wieść o takiej bójce, zepsuje mi tylko wizerunek.
+**Paula:** Wystarczy, Camille. Pragnienie bezpieczeństwa dla wszystkich chyba nie jest niczym złym.
+**Camille:** Kto plecie bzdury, nie patrząc, do kogo mówi, ten musi się oduczyć.
+**Camille:** Paplać coś o Fikserach… Odkąd to Fikser… Ha.
+**Han-ul:** Na tym zakończmy to zamieszanie. Wolałabym nie tracić niepotrzebnie sił przed wejściem do La Manchalandu.
+**Han-ul:** Jeśli będziecie dalej mierzyć się siłami, osobiście wymierzę sankcje.
+**Alessio:** …Została mniej więcej godzina. Po upływie godziny nie wiadomo, kiedy pojawi się La Manchaland, więc najbezpieczniej będzie, jeśli każda drużyna będzie trzymać się razem.
+Krótkie zamieszanie zakończyło się dzięki mediacji Stowarzyszenia Hana…
+**Don Quixote:** Kh…
+…a na placu szybko zapanowała cisza; zostali tylko cierpiąca Don Quixote i członkowie załogi autobusu.
+**Dante:** …Na razie wróćmy do namiotu. Zegar trzeba cofnąć tam, gdzie nikt nie zobaczy.
 
-### Etap 7-7 · O DRUGIEJ ROZMOWIE Z NASZYM ZNAKOMITYM INFORMATOREM Z DZIAŁU LCD
-
-*— Przed walką —*
-
-#### Makeshift Command Tent
-
-**Rodion:** W-well, does anybody wanna take a quick stroll around the empty lot while we wait...?
-After nervously looking around the room, Rodya tried to leave the tent. But Vergilius stopped her.
-**Vergilius:** No, stay. I have something to share.
-**Heathcliff:** Oh, come on. Can't you give her a moment, at least until the mission's over with? I know the lass really botched it this time, but nothing came of it in the end, did it?
-**Vergilius:** ... The company has some exclusive information they'd like to share with you. That is the only reason I asked you to stay.
-**Don Quixote:** Ah... ahem... Sir... Lord... R-Red Gaze... E-earlier, what I had done...
-**Vergilius:** ... I won't hold it against you. So be quiet and pay attention.
-**Don Quixote:** Sob... O Red Gaze the illustrious... I swear to pledge mine undying loyalty to thee...
-Vergilius produced a small tablet and began loading something up on its screen.
-**Vergilius:** The one who will now brief us on this exclusive intelligence cannot be with us in person, due to... personal reasons.
-**Vergilius:** She wanted me to tell you that she regrets having to deliver the information remotely via this device.
-**???:** Hello. One, two, testing. Am I coming through?
-**Ishmael:** Huh? Didn't the Hana Fixer ban any unauthorized recordings or video feeds earlier?
-**Vergilius:** Of course, but we've received prior authorization. Besides, P Corp. is already recording the conversations of every participant in this mission.
-**Gregor:** That just sounds like a roundabout way of saying they've got us all bugged.
-**Vergilius:** Of course, the authorization was not free. We had to convince them that the information would be pertinent to capturing the entity at the origin of La Manchaland.
-**Moses:** LCD On-site Investigative Reasoning Team Leader, Moses here. I've been studying and investigating the Distortion phenomenon for a long time. And—
-That reminds me. We did have a quick call with someone from the LCD back when. She had a pretty bubbly personality, I think, and her name was...
-**Ezra:** Hey, hey! It's me again, Ezra! Been a while!
-**Ezra:** Hunting Bloodfiends this time, huh? Don't tell me you were about to jump headfirst into that business without even asking the detec—I mean, our Team Leader! I'm tellin' ya now, she used to bust plenty of Bloodfiend heads back in the day.
-**Ezra:** You tell 'em how you used to whoop 'em, boss. You'd go sshhhhhh on that smoking pipe, and went whirr! Whirr! And—
-**Moses:** Well, yes. I do have some experience with investigating and battling Bloodfiends. I've even met one of the Bloodfiend Elders... also known as the First Kindreds.
-**Sinclair:** Wait, one of the First Kindreds?
-**Sinclair:** Uhh, let's see. The one we fought last time was a Sixth Kindred, and a Seventh Kindred...
-**Moses:** Well, I don't want to waste your time by talking your ears off about what happened that day, so I'll get straight to the point.
-**Don Quixote:** …….
-**Don Quixote:** ... Didst thou... slay the First Kindred?
-**Moses:** Of course not.
-**Ezra:** Yeah, 'cuz she went easy on 'em, I tell ya.
-**Moses:** No, the Bloodfiend took mercy on me. Our meeting wasn't as bloody as the scene you might be imagining at the moment.
-**Moses:** In fact, she was generous enough to give me a place to sit. And we even had a moment to converse.
-**Heathcliff:** What? The Bloodfiend gave you a seat?! You expect me to believe that shite?
-**Ezra:** Hey! Rude! You do *not* talk to the detec— I mean, our Team Leader like that, capiche?!
-**Moses:** Hm, I do understand that the public's perception of Bloodfiends is... far from amicable. But I do know that at least some of them, including the Elder I met, wish for a peaceful coexistence with humans.
-**Moses:** Back then, I used to be able to state with absolute certainty that the Bloodfiends weren't special, that they were no different from the Distortions I'd faced in the past. Those wells of blood, splashing inside their pupils were my evidence. But when I shared this thought with the Elder, she did not confirm nor deny my assertions.
-**Moses:** But now, I would like to make a correction to my prior theory. Bloodfiends cannot be explained only through the simple lens of viewing them as Distortions.
-**Moses:** Their essence is similar to that of Distortions, yes. However, we eventually drew the conclusion that the Bloodfiends cannot be filed under that category. Our attempt to 'resolve' a Bloodfiend as one does a Distortion failed.
-**Moses:** Studies into their true origin are currently underway.
-**Outis:** If your team is looking into the Bloodfiends, I suppose you have some publicly unavailable information to share with the rest of us?
-**Moses:** ... Yes, I suppose we do.
-I noticed on the video feed that Moses intently, yet briefly, stared at Outis before continuing with her briefing. Maybe they knew each other from somewhere.
-**Moses:** Which brings us to... this. The following is what we learned about Kindreds of true Bloodfiends, those in the same vein as the one you've already encountered. I'm not talking about the ones that manifested as Distortions after the White Nights and Dark Days incident, mind.
-**Moses:** It is said that the primogenitor, the very first Bloodfiend, wielded unimaginable power and could embrace countless humans and turn them into their Kindreds. However, starting from the Kindreds of the first generation after the primogenitor, which are referred to as the First Kindreds, they were restricted to creating only two Kindreds of a lower generation in their long existences.
-**Ezra:** Something about how they can't just create 'families' willy-nilly, or something like that~ I drew this chart, by the way! Not half bad, huh?
-**Gregor:** Huh, yeah. I think that Cassette guy was pretty disappointed about choosing Sha-sha as his Kindred.
-**Faust:** ... Faust finds the inaccuracies in your statement difficult to correct due to their egregious nature.
-**Moses:** When a Bloodfiend of a higher generation creates a lower-generation Kindred, the one that embraced them is called a 'higher Kindred', while the one that's been embraced is called a 'lower Kindred'. It is often the case that Kindreds higher up the bloodstream wield a much greater power than the ones beneath them.
-**Meursault:** You started your sentence with the conditional 'it is often the case'. Therefore, it can be interpreted as a statement that there are cases in which such is not the case.
-**Ezra:** You're right on the money! Just like how each Distortion is different, Bloodfiends are also different in ways—
-**Dante:** …….
-**Ezra:** —that our Team Leader will explain!
-**Moses:** Haah... Yes. Each Bloodfiend's powers and idiosyncrasies often vary depending on the higher Bloodfiend's abilities. However, it is usually impossible for lower Bloodfiends to revolt against someone higher up the bloodstream. While there is no physical barrier stopping them, there is an intense psychological barrier preventing them from doing so.
-**Gregor:** ... Like a parent and their child, huh.
-**Moses:** Yes, like parents and their children. Considering that they even call one another with familial terms such as 'Father', 'Mother', and 'Child'... it is no mere metaphor. That is why they call such acts of revolt, going against the bloodstream... 'filial impiety'.
-**Moses:** Just as how 'blood' becomes their axis of value judgment, so does this idea of the inviolable relationship between family members get imprinted into the core of their very being. Upon being turned, Bloodfiends experience that extreme level of twist in their moral judgment.
-**Sinclair:** And that's why the Bloodbags, who are at the bottom rung of the family tree...
-**Moses:** Bloodbags are... a different story. Bloodfiends and Bloodbags are the furthest two groups of beings could be from family.
-**Moses:** Dregs that failed to become Kindreds. To Bloodfiends, they are... quite literally, portable bags of blood to replenish themselves at times of need.
-**Ezra:** Detective, I mean... Team Leader, you should mention this too. You know, when I snapped their necks and smashed them right into water—
-**Moses:** Yes. Bloodfiends have an irrationally extreme fear of water. Water doesn't physically harm them, but every Bloodfiend I have seen thus far has been afraid of it.
-**Rodion:** Huh? Sounds like an easy solution, then. Can't we just spray them with water to keep 'em off our backs?
-**Moses:** Since you're about to visit their den that's crawling with Bloodfiends... good luck finding even a drop of water in there.
-**Moses:** Oh, and I was informed that one of you can 'sense' a Distortion. I learned this through unofficial channels, but I still wished to share.
-**Dante:** Uh...
-**Moses:** Glad to know there's someone else out there who understands this particular sensation.
-**Moses:** I'd very much like to meet you in person one day.
-**Ezra:** Real shame we can't be there to see it for ourselves. Are there any famous Fixers there? I heard earlier that stupid Camille kid'll be there too... Kick his ass for me, won't ya? I tried to pull a prank on him, but the bastard banned me from the chat!
-**Rodion:** Well, he already kicked one of our asses...
-**Ezra:** Oh, Vespa! Come on! I told you to hold the line!
-**Yi Sang:** It appears that they are partaking in... quite the activity themselves.
-**Vergilius:** I think we can end the call here, Moses.
-**Moses:** Very well.
-**Rodion:** Got any last words of advice?
-**Moses:** Any last words...? Hm.
-**Moses:** I once heard that some Kindreds higher up the bloodstream have overcome their fear of water. Blood eventually does get thicker than water, after all. Now, let's see if there's anything I left out...
-**Moses:** Ah, I must advise you against underestimating their bloodlust. Because no matter how hungry for blood you think they are…
-**Moses:** They will be worse.
-**Rodion:** What's that supposed to mean...?
-With her last words, which left us wondering what they were supposed to mean, the call dropped.
-
-### Etap 7-8 · O WESOŁEJ OBIETNICY MIĘDZY KIEROWCĄ AUTOBUSU A KIEROWNIKIEM W SPRAWIE WESOŁEGO MIASTECZKA
+### Etap 7-7 · O drugiej wieści od naszego wybornego informatora, działu LCD
 
 *— Przed walką —*
 
-#### Backstreets of P Corp., Outside the Tent
+#### Prowizoryczny namiot dowodzenia
 
-We have about thirty minutes until La Manchaland manifests...
-We each decided to use this opportunity to gather ourselves.
-Meanwhile, I...
-... had something I wanted to ask Vergilius before we left.
-But for that, I need...
-**Dante:** Anybody seen Faust around?
-**Hong Lu:** Not in a while. What is it, Dante? I'm sure I can help.
-**Dante:** Hm...
-I wanted to ask Faust to relay my words to Vergilius, but I wasn't sure where she was…
-Fortunately, Hong Lu was still here with me and noticed me looking around. I decided to ask for his help.
-**Vergilius:** Thirty minutes, Dante.
-... I always have so many questions floating around in my head, but whenever I stand in front of this man, my brain seems to decide to forget them all.
-**Dante:** …….
-**Dante:** Why didn't you stop her earlier, Vergilius? Earlier, when Don Quixote challenged Camille to a duel...
-**Vergilius:** …….
-**Dante:** …….
-**Hong Lu:** Aha, you needed a translator.
-**Hong Lu:** Dante asks why you didn't stop the fight earlier.
-**Vergilius:** Ah, so that's your look of reproach. ... I see.
-**Vergilius:** As you must be well aware by now, the Cinq Association often chooses duels as a means of resolving conflicts.
-**Vergilius:** But they are also well-known for letting bygones be bygones once that conflict in question has been resolved through a duel. Perhaps a lasting memory of some ancient chivalric virtues has been pounded into their bones.
-**Vergilius:** Stopping Don Quixote from challenging that Fixer to a duel would have only exacerbated the situation. Besides...
-Vergilius gave a long pause.
-**Vergilius:** ... It is about time our third Sinner woke up.
-**Hong Lu:** Weird...
-**Hong Lu:** Isn't Don Quixote the most lucid one out of all of us?
-Hong Lu's interjection was so sudden and random, that I wondered for a moment if he thought we were talking about someone else...
-**Dante:** What do you mean...?
-... but Hong Lu did not correct himself. He pointed to his eye and continued.
-**Hong Lu:** Her eyes, Dante. Always twinkling like two bright stars. They're so fascinating.
-**Dante:** Eyes, huh...
-I noticed that the light in Hong Lu's left eye was growing dimmer, like light fading away as it sinks into the depths of the dark waters...
-**Vergilius:** …….
-**Dante:** W-wait, I have something else I wanted to ask you about...
-What I really wanted to ask Vergilius about was what happened on that train...
-... but I wasn't sure if I could bring that subject up in front of Hong Lu, especially when Faust wasn't here.
-**Hong Lu:** What's wrong, Dante? You look flustered for some reason.
-**Dante:** Uh...
-**Vergilius:** No need to shiver your clock hands so nervously, Dante.
-**Vergilius:** You don't actually believe I wasn't let in on what happened aboard that train, do you?
-... Sounds like Faust kept him updated.
-**Dante:** Well, then tell me. What was going on with Don Quixote back there?
-**Dante:** No, I mean... what is she?
-**Hong Lu:** Uhh... they're asking what... Don Quixote is?
-**Vergilius:** Dante, it is not a wise use of your time to ask a question to which you can find your own answers.
-**Vergilius:** Besides, there are more pressing questions you should be asking.
-**Vergilius:** What shall happen with our third Sinner? ... For example.
-**Dante:** …….
-**Dante:** But you're not going to answer that question, either. Because I'll get to the answer anyway, as long as I keep riding the flow to wherever it takes me.
-**Vergilius:** ... Your hands have stopped trembling. I'll take that as a sign that we have an understanding.
-**Vergilius:** Should you ever find yourself growing anxious in La Manchaland, when things start to go awry...
-**Vergilius:** Remember these words.
-**Vergilius:** Henceforth, whatever happens...
-**Vergilius:** ... Don Quixote will remember the promise, Dante.
-The promise.
-I have no idea how that word is supposed to assuage any of my fears.
-Vergilius isn't the type to waffle on meaninglessly, so...
-... I suppose there isn't anything else I can gather from him at the moment.
-Some time later, back among the Sinners at the empty lot.
+**Rodion:** T-to może pójdziemy się trochę rozejrzeć…
+Rodion, zerkając niepewnie na resztę, chciała chyłkiem wymknąć się z namiotu, ale Vergilius ją zatrzymał.
+**Vergilius:** Zostań. Mam jeszcze ostatni komunikat.
+**Heathcliff:** No weź, te pogadanki nie mogą poczekać, aż skończymy? Mała nawaliła, fakt, ale nic się przecież nie stało, nie?
+**Vergilius:** Kazałem wam zostać tylko dlatego, że firma ma dla nas informacje na wyłączność.
+**Don Quixote:** Ehm… m-m-mości… Szkarłatne Spojrzenie. W-wcześniej…
+**Vergilius:** Nie zamierzam robić z tego problemu, więc po prostu słuchaj w milczeniu.
+**Don Quixote:** Chlip… O, przesławne Szkarłatne Spojrzenie… Przysięgam, że po wsze czasy tobie jednemu oddam swą wierność…
+Vergilius wyjął mały tablet i zaczął coś na nim ustawiać.
+**Vergilius:** Osoba, która przekaże nam informacje, z przyczyn osobistych nie może być tu obecna.
+**Vergilius:** Prosiła o wyrozumiałość, że z konieczności zrobi to przez urządzenie.
+**???:** Halo, halo, słychać mnie?
+**Ishmael:** Hę? Przecież wcześniej mówiono, że wszelkie nagrania bez oficjalnej zgody…
+**Vergilius:** Oczywiście mamy zgodę. Co więcej, P Corp. nagrywa wszystkie rozmowy uczestników, jakie da się tu usłyszeć.
+**Gregor:** To już nie nagrywanie, tylko podsłuch…
+**Vergilius:** Rzecz jasna, nie zrobili nam tej uprzejmości za darmo. Musieliśmy ich przekonać, że te informacje pomogą schwytać winowajcę, który stworzył La Manchaland.
+**Moses:** Moses, szefowa Zespołu Dedukcji Terenowej z działu LCD Limbus Company. Od dawna śledzę zjawisko Zniekształceń i zbieram o nim informacje. A ponadto…
+Przypomniało mi się, że już kiedyś przywitaliśmy się z kimś z LCD. Hałaśliwy głos… a imię… jak to było…
+**Ezra:** Ja też tu jestem, ja też! Kopę lat! Tu Ezra!
+**Ezra:** Podobno idziecie łapać Krwiopijców? I co, chcieliście tak po prostu iść bez porady pani detektyw… to znaczy pani szefowej? Nasza szefowa w swoich najlepszych latach rozprawiła się z niejednym Krwiopijcą, żebyście wiedzieli.
+**Ezra:** Niech pani im opowie~ Szefowo, jak pani wtedy tak: ffff… haa. A potem fiu-fiu, ciach-ciach…!
+**Moses:** Tak, dawniej zdarzało mi się badać Krwiopijców i z nimi walczyć. Spotkałam wtedy nawet jednego ze Starszych… to znaczy Pierwszego krewniaka.
+**Sinclair:** Eee, chwileczkę… Pierwszy krewniak to…
+**Sinclair:** Ostatnio był Szósty krewniak… i Siódma krewniaczka, czyli…
+**Moses:** Cóż, szczegółowa opowieść o tamtym dniu zajęłaby za dużo czasu, więc ją pominę.
+**Don Quixote:** …
+**Don Quixote:** Czyżeś… ubiła Pierwszego krewniaka?
+**Moses:** Skądże.
+**Ezra:** Szefowa dała fory, ot co!
+**Moses:** Ściślej byłoby powiedzieć, że to ja dostałam fory. Nie wydarzyło się nic tak krwawego, jak sobie wyobrażacie.
+**Moses:** Wręcz przeciwnie: Krwiopijca podsunął mi krzesło i przez krótką chwilę mogłam z nim porozmawiać.
+**Heathcliff:** Że co? Krwiopijca podsunął ci krzesło? I ja mam w to uwierzyć?!
+**Ezra:** Ej ty! Co to za maniery wobec pani detek… znaczy pani szefowej?!
+**Moses:** Cóż, wiem, że Krwiopijcy nie kojarzą się wam zbyt przyjemnie. Ale przynajmniej niektórzy z nich, w tym tamten, pragnęli spokojnych dni bez konfliktów z ludźmi.
+**Moses:** Do tamtej pory twierdziłam stanowczo, że Krwiopijcy to to samo, co Zniekształcenia, które widywałam wcześniej. Oczy, w których falowała i chlupotała krew, wydawały mi się podobne do Zniekształceń. Mój rozmówca ani nie zaprzeczył, ani nie przytaknął.
+**Moses:** Chcę to jednak sprostować. Krwiopijców nie da się wyjaśnić wyłącznie jako zjawiska Zniekształcenia.
+**Moses:** Ich natura przypomina Zniekształcenie, ale ostatecznie nim nie jest. Próbowaliśmy rozwiązać Krwiopijcę tak, jak rozwiązuje się Zniekształcenia, i ponieśliśmy porażkę.
+**Moses:** Nad ich źródłem prowadzimy osobne badania.
+**Outis:** Skoro prowadzicie badania, zapewne możecie nam przekazać informacje, których ogół nie zna.
+**Moses:** …Można tak powiedzieć.
+Moses przez chwilę wpatrywała się w Outis, jakby się znały, po czym podjęła wątek.
+**Moses:** Skoro już o tym mowa… Nie chodzi mi o Krwiopijców, którzy po Białych Nocach i Ciemnych Dniach powstają ze Zniekształceń, ale o prawdziwych, takich, jakich spotkaliście. Według ich zasad objaśnię wam, czym są krewniacy.
+**Moses:** Podobno pierwotny Krwiopijca miał ogromną moc i uczynił swoimi krewniakami mnóstwo ludzi… Ale już zrodzeni z niego Pierwsi krewniacy przez całe swoje długie życie mogą stworzyć zaledwie dwóch krewniaków.
+**Ezra:** Podobno dlatego, że rodziny nie wolno robić tak na łapu-capu~ To ja narysowałam, ładne, nie?
+**Gregor:** Ach, no tak, ten cały Kaseta. Chyba mocno żałował, że zrobił sobie krewniaczkę z Szaszy.
+**Faust:** …Faust nie bardzo wie nawet, od czego zacząć poprawianie tej wypowiedzi.
+**Moses:** Krwiopijcę stworzonego w ten sposób nazywamy niższym krewniakiem, a tego, który go stworzył, wyższym krewniakiem. Każdy kolejny numer przed słowem “krewniak” często oznacza wyraźną różnicę w sile i zdolnościach.
+**Meursault:** “Często” sugeruje, że bywa też inaczej.
+**Ezra:** Dobrze słyszysz! Tak jak każde Zniekształcenie jest inne, tak i Krwiopijcy…
+**Dante:** …
+**Ezra:** Resztę wyjaśni szefowa!
+**Moses:** Haa… Bo zdolności Krwiopijców różnią się w zależności od wyższego krewniaka. Bunt jest jednak zazwyczaj niemożliwy. Fizycznie dałoby się, ale opór psychiczny jest większy, niż można sobie wyobrazić.
+**Gregor:** …Jak między rodzicem a dzieckiem?
+**Moses:** Tak. Skoro w górę i w dół zwracają się do siebie per “Ojcze” i “Dziecko”… to nie metafora: wyższy i niższy krewniak są ze sobą jak rodzic i posłuszne mu dziecko. Dlatego taki bunt uważają za wyrodność.
+**Moses:** Tak jak krew staje się dla nich najwyższą wartością, tak samo nakłada się na nich pojęcie rodziny, której nie wolno się sprzeciwić. W ich głowach miara dobra i zła zostaje ustalona zupełnie od nowa.
+**Sinclair:** Czyli te Bukłaki Krwi na samym dole też dlatego…
+**Moses:** One… to co innego. Między Bukłakiem Krwi a Krwiopijcą nie ma więzi, którą dałoby się nazwać tak ciepłym słowem jak rodzina.
+**Moses:** Odpadki, z których nie wyszli krewniacy. Przenośny prowiant do uzupełniania krwi. Tyle są warte.
+**Ezra:** Pani detektyw, znaczy szefowo. Niech pani opowie i o tym. No wie pani, jak ja im skręciłam karki i chlup do wody…
+**Moses:** Tak, Krwiopijcy panicznie boją się wody. Woda nie robi im żadnej fizycznej krzywdy, a jednak każdy Krwiopijca, jakiego widziałam, się jej bał.
+**Rodion:** Hę? To wystarczy wziąć ze sobą dużo wody i po kłopocie, nie?
+**Moses:** Tyle że tam, dokąd się zaraz wybieracie, w miejscu należącym wyłącznie do Krwiopijców, wody pewnie nie będzie wcale.
+**Moses:** Ach, przekazano mi, że jest wśród was ktoś, kto potrafi wyczuwać Zniekształcenia. Nieoficjalnie, co prawda.
+**Dante:** Eee…
+**Moses:** Miło to słyszeć. Dobrze mieć kogoś, kto może to zrozumieć.
+**Moses:** Mam nadzieję, że kiedyś spotkamy się osobiście.
+**Ezra:** Szkoda, że nas tam nie ma, byłoby super. A jacy Fikserzy przyszli? Słyszałam, że ma być ten wredny Camille. Jak go spotkacie, dajcie mu ode mnie w łeb! Chciałam mu dowalić na streamie, a ten gnojek mnie zablokował!!
+**Rodion:** To raczej on już nam dowalił…
+**Ezra:** Ach, Vespa! Mówiłam, żeby trzymać to porządnie!
+**Yi Sang:** Zda się, że i tam dzieje się coś… niecodziennego.
+**Vergilius:** Moses. Na tym zakończmy połączenie.
+**Moses:** Dobrze.
+**Rodion:** Nic więcej nam nie powiesz?
+**Moses:** Więcej… Hm.
+**Moses:** Słyszałam, że niektórzy wyżsi krewniacy przezwyciężyli strach przed wodą. Krew prędzej czy później okazuje się gęstsza od wody. Poza tym nie mam już nic do…
+**Moses:** Ach, to akurat warto wam powiedzieć. Oni pragną krwi bardziej, niż myślicie…
+**Moses:** Rozpaczliwie.
+**Rodion:** Co to niby ma znaczyć…
+I na tych niezbyt zrozumiałych słowach połączenie się zakończyło.
 
-#### Backstreets of P Corp., an Empty Lot
-
-**Dante:** Don Quixote, about what happened earlier...
-**Don Quixote:** Verily, 'tis a marvelous day! Wouldst thou not agree, Manager Esquire?
-**Dante:** It... is...?
-**Don Quixote:** Tis, 'tis! Today alone I had the joy of espying a Hana Association Fixer with mine own eyes, the honor of clashing my steel against Sir Camille of Cinq, and... Ah, indeed. Sir Camille was a Fixer most righteous and becoming in his livestreams. I have not even an ounce of doubt in my mind that the kerfuffle was naught but an issue of miscommunication!
-**Dante:** How did you even access his streams on the bus...?
-**Don Quixote:** Manager Esquire! Forsooth, I am finally beginning to feel as though we are tackling contracts worthy of true Fixers.
-**Don Quixote:** To slay the wicked and liberate the innocent from suffering! 'Twas mine dream of a lifetime, indeed!
-**Don Quixote:** Sir Vergilius will once again insist that our primary quest is to lay our claim upon the Golden Bough. Yet...
-**Don Quixote:** ... I shall eradicate La Manchaland, even if it costs us our quest!
-**Don Quixote:** And mark mine words, for I shall rescue its victims as well. Every last one of them.
-**Dante:** …….
-I stare in silence as Don Quixote boasts.
-... I think I saw stars twinkling in her eyes, like Hong Lu said.
-**Charon:** Ooh. Tick-tock.
-**Faust:** ... Dante.
-**Dante:** I've been looking for you, Faust.
-**Faust:** Because you had business to discuss with Vergilius, it seems.
-**Dante:** Uh...
-I felt like she was accusing me that there wasn't any other reason I'd be looking for her, so I couldn't help but stammer.
-... Now that I think about it, I don't see her alone with Charon very often.
-**Dante:** What were you two doing here?
-**Faust:** Performing certain routine procedures with Charon.
-**Faust:** There is a certain examination procedure we must perform at an interval.
-**Dante:** What examination procedure?
-**Faust:** ... It mainly consists of gray matter bio-fusion normalcy trend test and gray matter response activity level test to electrical stimuli. It also includes several other tests, including external brain pressure variance test, the bloodstream distribution test to verify that the numbers are within the expected range, and—
-**Dante:** Uhh...
-**Faust:** ... I will stop here.
-I'm certainly not one to talk, but I'm once again reminded that Faust isn't very good at talking to people either.
-**Charon:** Heard passengers are going to an amusement park.
-**Charon:** Amusement park. More fun than the bus?
-**Dante:** I've never been to one myself, but probably?
-**Faust:** It is said that individuals partaking in activities within amusement parks have, on average, an increased heart rate of 1.5 times their typical range.
-**Charon:** Why?
-**Faust:** Because they board vehicles that are meant to raise their heart rate, and, in turn, their level of excitement.
-**Faust:** It is known that one of the rides most emblematic of the amusement park experience consists of the following procedure: binding the passenger to the chair and dropping the vehicle, which often takes the form of a train, from a one-hundred meter height to ground level within three seconds.
-**Charon:** Sounds like reckless driving.
-**Charon:** Must be a terrible driver. Worse than Charon.
-**Faust:** Perhaps.
-She's one to talk... Especially when it comes to reckless driving...
-**Dante:** I'm sure there are other more... fun rides, right? Probably?
-**Faust:** ... Perhaps.
-**Dante:** We should go there someday. A real amusement park...
-**Dante:** Make a list of stuff you want to do when you get there.
-**Faust:** Charon, Dante wants to know what you want to do.
-**Charon:** When, where?
-**Faust:** They are asking you, should a day come in which you are allowed to travel with us to locations other than the bus itself, what you would like to do at an amusement park.
-There was a long pause. Charon's eyes glimmered momentarily as they began to wander elsewhere.
-**Charon:** Charon... wants...
-**Charon:** ... wants to eat a candy there.
-Looks like today's one of those days when everyone gets a twinkle in their eyes.
-
-### Etap 7-9 · W KTÓRYM ROZSTRZYGA SIĘ SPOSÓB PRZEPROWADZENIA WYPRAWY DZIELNYCH FIKSERÓW
+### Etap 7-8 · O parku rozrywki pani kierowcy i wesołym przyrzeczeniu Kierownika
 
 *— Przed walką —*
 
-Fixers began gathering one by one at the site...
+#### Zaułki P Corp., przed namiotem
 
-#### La Manchaland Front Gates
+Do pojawienia się La Manchalandu zostało mniej więcej trzydzieści minut.
+Postanowiliśmy, że do tego czasu każdy zajmie się sobą.
+A ja tymczasem…
+…chciałem przed wyruszeniem o coś zapytać Vergiliusa.
+Ale do tego najpierw…
+**Dante:** Widział ktoś Faust?
+**Hong Lu:** Od dłuższej chwili jej nie widać. Ja panu pomogę. O co chodzi?
+**Dante:** Hm…
+Szukałem Faust, żeby przekazała moje słowa, ale nigdzie jej nie było…
+…a że Hong Lu, który akurat nigdzie się nie oddalił, życzliwie mnie zagadnął, postanowiłem poprosić o pomoc jego.
+**Vergilius:** Zostało około trzydziestu minut, Dante.
+…Pytań zawsze mam mnóstwo, ale kiedy staję przed tym człowiekiem, mam w głowie pustkę i sam już nie wiem, o co właściwie pytać.
+**Dante:** …
+**Dante:** Vergilius, czemu jej wcześniej nie powstrzymałeś? Kiedy Don Quixote wyzwała tego Camille’a na pojedynek…
+**Vergilius:** …
+**Dante:** …
+**Hong Lu:** Ach, miałem tłumaczyć.
+**Hong Lu:** Pan Dante pyta, czemu pan jej wcześniej nie powstrzymał.
+**Vergilius:** Aha. Czyli to była mina pełna wyrzutu. …Rozumiem.
+**Vergilius:** Stowarzyszenie Cinq słynie z tego, że spory rozstrzyga właśnie tak jak przed chwilą: pojedynkiem.
+**Vergilius:** Najwyraźniej wbili sobie do głowy coś w rodzaju rycerskiego ducha, bo przynajmniej w pojedynkach słyną z tego, że walczą uczciwie i nie chowają urazy.
+**Dante:** Czyli z kimś z innej organizacji mogłyby być kłopoty, ale że to Cinq, tylko się przyglądałeś…
+**Vergilius:** W tej sytuacji powstrzymywanie Don Quixote przed wyzwaniem tylko by ją bardziej rozjuszyło. Poza tym…
+Wydało mi się, że Vergilius milczał wyjątkowo długo.
+**Vergilius:** …Grzesznica numer 3 też powinna już wreszcie oprzytomnieć.
+**Hong Lu:** Ojej…
+**Hong Lu:** Czy Don Quixote nie jest z nas wszystkich najprzytomniejsza?
+Ta niespodziewana uwaga Hong Lu sprawiła, że przez moment pomyślałem, że pomylił osoby…
+**Dante:** Czemu…?
+…ale Hong Lu, jakby był pewien swego, wskazał palcem własne oko.
+**Hong Lu:** Oczy, panie Dante. Zawsze błyszczą jak gwiazdy. Dlatego to takie ciekawe.
+**Dante:** Oczy…
+Kiedy to mówił, blask w jego lewym oku przygasał, jakby tonął w głębinie.
+**Vergilius:** …
+**Dante:** Ach, czekaj, czekaj… Nie o to chciałem zapytać…
+Tak naprawdę najbardziej chciałem zapytać Vergiliusa o to, co się wydarzyło w pociągu…
+…ale czy to rozsądne, żeby poruszać ten temat przy Hong Lu, a nie przy Faust?
+**Hong Lu:** Co się stało, panie Dante? Jest pan jakiś niespokojny.
+**Dante:** Hm…
+**Vergilius:** Nie musi pan tak nerwowo drżeć wskazówkami, Dante.
+**Vergilius:** Czy pan myśli, że nie wiem, co się wydarzyło w pociągu?
+…Czyli już rozmawiał z Faust.
+**Dante:** To powiedz mi, co się wtedy działo z Don Quixote?
+**Dante:** Nie… kim ona naprawdę jest?
+**Hong Lu:** Eee… Pan Dante pyta… kim naprawdę jest Don Quixote.
+**Vergilius:** Dopytywanie o odpowiedź, którą można znaleźć samemu, nie jest zbyt praktycznym wyborem.
+**Vergilius:** Zwłaszcza że są pytania ważniejsze.
+**Vergilius:** Na przykład… co dalej stanie się z Grzesznicą numer 3.
+**Dante:** …
+**Dante:** No tak, tym razem kolej na Don Quixote.
+**Dante:** W takim razie na to pytanie też nie odpowiesz… bo i tak poznam odpowiedź, jeśli dam się nieść biegowi wydarzeń.
+**Vergilius:** …Skoro przestał pan drżeć, uznam, że zrozumiał pan, o co mi chodzi.
+**Vergilius:** Jeżeli w La Manchalandzie coś nie pójdzie po pana myśli i ogarnie pana niepokój…
+**Vergilius:** …proszę przypomnieć sobie te słowa.
+**Vergilius:** Odtąd, cokolwiek się wydarzy…
+**Vergilius:** …Don Quixote będzie pamiętać o obietnicy, Dante.
+Obietnica.
+Nie mam pojęcia, jak to słowo miałoby rozwiać moje obawy.
+Ale Vergilius raczej nie rzuca słów na wiatr.
+Tylko tyle… mogłem na razie z tego wyczytać.
+Chwilę później, na placu, gdzie zebrali się Grzesznicy.
 
-**Alessio:** La Manchaland is beginning to manifest.
-**Alessio:** From the moment the music began to play, which measures at 1612 hours today, La Manchaland will be open until 2212 hours.
-Even when you feel like giving up on yourself...
-I promise.
-Is that it?
-Well, how will you... live on?
-Thank you... for everything.
-Don't forget those Fixer magazines.
-Please, please! I don't want an adventure, stop! Please!
-I have conceived an idea most ingenious.
-**Dante:** …….
-It's... the same phenomenon I experienced back at the Great Lake.
-But these memories are... much more fragmented. Opaque.
-The glimpses of Don Quixote I saw... were nothing like the person I know. But...
-... should I follow this journey to its conclusion...
+#### Zaułki P Corp., pewien pusty plac
 
-#### Backstreets of P Corp., an Empty Lot
+**Dante:** Don Quixote, wcześniej…
+**Don Quixote:** Czyż nie był to dzień zaiste wspaniały, Mości Kierowniku?
+**Dante:** Eee… był?
+**Don Quixote:** Ujrzałam na własne oczy Stowarzyszenie Hana, skrzyżowałam oręż z mości Camille’em z Cinq… Ach, na streamach mości Camille jest Fikserem, który ponad wszystkich pała rycerskim duchem i męstwem. Bez wątpienia zaszło między nami nieporozumienie.
+**Dante:** Jak ty w ogóle oglądałaś streamy w autobusie…
+**Don Quixote:** Mości Kierowniku, wiedz, że ja! Dopiero teraz czuję, że idziemy wykonać zlecenie godne prawdziwych Fikserów.
+**Don Quixote:** Karać złoczyńców i ratować cierpiących - oto marzenie całego mego życia!
+**Don Quixote:** Mości Vergilius z pewnością rzeknie, że najważniejszym celem jest zdobycie Złotej Gałęzi, jednakowoż…
+**Don Quixote:** Choćbym miała to odłożyć na bok, rozprawię się z La Manchalandem!
+**Don Quixote:** I uratuję wszystkich gości, co są w nim uwięzieni.
+**Dante:** …
+Patrzę w milczeniu na Don Quixote, gdy to mówi.
+…Tak jak mówił Hong Lu, zdawało mi się, że widzę w jej oczach błyszczące gwiazdy.
+**Charon:** O. Tik-tak, tik-tak.
+**Faust:** …Dante.
+**Dante:** Faust, szukałem cię.
+**Faust:** Zapewne musiał pan porozmawiać z panem Vergiliusem, jak widzę.
+**Dante:** Hm…
+Brzmiało to tak, jakby nie mogło być innego powodu, żeby jej szukać, więc nie potrafiłem od razu przytaknąć.
+…Swoją drogą, rzadko widuję ją sam na sam z Charon.
+**Dante:** Co robiłyście?
+**Faust:** Wykonywałyśmy z Charon rutynową procedurę.
+**Faust:** Jest pewne badanie, które należy przeprowadzać regularnie.
+**Dante:** Jakie badanie?
+**Faust:** …Obejmujące przede wszystkim sprawdzenie normatywnej skali wiązań organicznych istoty szarej oraz jej aktywności w reakcji na stymulację elektryczną. Ponadto wahania ciśnienia śródczaszkowego pod wpływem bodźców zewnętrznych, utrzymanie prawidłowego rozkładu przepływu krwi…
+**Dante:** Ach…
+**Faust:** …Na tym poprzestanę.
+…Ja sam nie jestem w tym mistrzem, ale znów sobie uświadamiam, że i Faust nie należy do osób, którym rozmowa przychodzi z łatwością.
+**Charon:** Moi pasażerowie mówili, że idą do parku rozrywki.
+**Charon:** Park rozrywki. Fajniejszy niż autobus?
+**Dante:** Nigdy w żadnym nie byłem, ale chyba tak.
+**Faust:** Przyjmuje się, że u osób przebywających w parku rozrywki tętno wzrasta średnio około półtora raza.
+**Charon:** Czemu?
+**Faust:** Ponieważ jeżdżą one urządzeniami zaprojektowanymi celowo, by wzbudzać podekscytowanie.
+**Faust:** Do najbardziej typowych należą podobno urządzenie, które unieruchamia pasażerom ręce i opuszcza ich o sto metrów w trzy sekundy, oraz urządzenie naśladujące pociąg, który gwałtownie zjeżdża po stromych spadkach.
+**Charon:** To. Brawurowa jazda.
+**Charon:** Kierowca jeździ gorzej niż Charon. Na pewno.
+**Faust:** Możliwe.
+Czy akurat Charon może komuś wytykać brawurową jazdę…
+**Dante:** Pewnie mają też dużo innych fajnych atrakcji…? Chyba.
+**Faust:** …Możliwe.
+**Dante:** Chodźmy kiedyś razem… do prawdziwego parku rozrywki…
+**Dante:** Jak jest coś, na co masz ochotę, to pomyśl o tym zawczasu.
+**Faust:** Charon, Dante chciałby wiedzieć, na co masz ochotę.
+**Charon:** Kiedy, gdzie?
+**Faust:** Kiedy już będziesz mogła chodzić z nami gdzieś poza autobusem… Pyta, co chciałabyś robić w parku rozrywki.
+Cisza trwała dość długo. Spojrzenie Charon na chwilę zamigotało, jakby uciekło gdzieś daleko.
+**Charon:** Tam… Charon…
+**Charon:** …chce zjeść cukierka.
+…Myślę sobie, że może dziś był taki dzień, kiedy oczy każdego z nas odrobinę błyszczały.
 
-**Vergilius:** What shall happen with our third Sinner? ... For example.
+### Etap 7-9 · Gdzie zapada rozstrzygnięcie w sprawie obławy nieustraszonych Fikserów
 
-#### La Manchaland Front Gates
+*— Przed walką —*
 
-... I'll understand what all these glimpses of memories mean, like I always have.
-And we made our way toward La Manchaland.
-**Sinclair:** La Manchaland... this place is... pretty spooky, huh.
-**Ryōshū:** I smell blood.
-**Paula:** We are contending with a phenomenon that has devoured dozens of Fixers. Do not let your guards down.
-**Łowca Krwiopijców:** Here they come, those Bloodfiend beasts...
-**Muttering Fixer** (*???*): W-woah. Look, survivors!
-**Camille:** Darn... I really could've broken my viewer count record with a dramatic shot like this.
-**Paula:** ... Weapons in their hands. They're not civilians.
-**Outis:** Executive Manager. Isn't there something off about some of their outfits? Those anachronistically antique costumes are... quite the novelty these days.
-**Meursault:** I have identified several individuals dressed in clothes that are difficult to be worn without assistance.
-**Ishmael:** Meaning that maybe someone in there forced a wardrobe change on them.
-As murmur among the Fixers begin to grow, slowly increasing in intensity, Alessio shouts from behind the line for us to stop.
-**Alessio:** Hold! Don't approach La Manchaland yet. We must allow it the first ten minutes post-manifestation to expel its wastes. Stand behind the line for safety.
-**Amazed Fixer** (*???*): Who... who are they? What Office are they from?
-**Murmuring Fixer** (*???*): Are they Association Fixers?
-Excitement is in the air as the Fixers attempt to guess who they are.
-**Delighted Fixer** (*Biuro Ognista Pięść*): ... They're all...
-**Delighted Fixer:** ... They're all from the Firefist Office! I recognize their outfits, they're from our Office!
-**Delighted Fixer:** Haha! I told y'all, boys! I told y'all! I told y'all that the boss ladies are going to make it!
-**Delighted Fixer:** Even if we were to fail the eradication contract, if they can make a fifteen-minute testimony and share what intel they found... we'll nab the contribution reward...
-**Alessio:** Like I said, please hold for at least ten minutes until they finish expelling—
-A Fixer ignores Alessio's warning and rushes out to greet the survivor and helps her to her feet.
-**Wzruszony Fikser:** Big sis, big sis...!
-**Survivor?** (*Biuro Ognista Pięść*): La.... la...
-**Alessio:** …….
-**Delighted Fixer:** We made it, boss! We made it... we can finally move out of that moldy semi-basement office and find a place with some sunlight.
-**Delighted Fixer:** Remember how they all scoffed at us? C'mon, let's go. Let's do some interviews, get paid, make a name for ourselves...
-**Łowca Krwiopijców:** Hah. Survivors, my ass.
-**Romero:** …….
-**Delighted Fixer:** So just hold on a little longer, okay?
-**Survivor?:** Laaaahhh...
-**Survivor?:** La... La... Manchaland... bloom your smiles... of joy... La Manchaland, let's all... dream free here... We hope your stay...
-**Survivor?:** ... away from here...!
-**Delighted Fixer:** Guh— Hurk—
-**Romero:** ... Bloodbags at the gate. They were likely turned moments before they escaped.
-**Łowca Krwiopijców:** Bitten by a small fry, going by the speed she turned. The higher up the bloodstream you go, the faster the transformation occurs. Some powerful Bloodfiends can make it happen at will or set it to occur at a time of their choosing.
-**Rodion:** Hey... you guys seem like the experts here. Got any pro tips for newbies like us?
-**Romero:** Hm, pro tips? ... Ah, I've got one.
-**Romero:** Humbly accept your death if you don't have what it takes.
-**Romero:** Getting turned into a Bloodfiend's Bloodbag is no different from death, you know.
-**Sinclair:** Um...
-**Hong Lu:** That's easy. I'm always ready to accept that anyway.
-**Bloodbag** (*La Manchaland*): Keeagggh!
+Widocznie nadeszła pora, bo Fikserzy zaczęli się schodzić jeden po drugim…
+
+#### Brama główna La Manchalandu
+
+**Alessio:** La Manchaland się pojawił.
+**Alessio:** Licząc od chwili, gdy dało się słyszeć muzykę, czyli od 16:12, La Manchaland będzie otwarty do około 22:12.
+Nawet jeśli przyjdzie chwila, gdy zechcesz z siebie zrezygnować.
+Obiecuję.
+To wszystko?
+I jak teraz… zamierzasz żyć?
+Dzięki… za wszystko.
+Nie zapomnij o magazynach o Fikserach.
+Nie chcę żadnej przygody, proszę, stój!
+Wpadłem na przedni pomysł.
+**Dante:** …
+To samo zjawisko, którego doświadczyłem na Wielkim Jeziorze.
+Ale te wspomnienia są o wiele bardziej poszarpane i strasznie… mgliste.
+Don Quixote z tych przelotnych wspomnień jest tak inna, że trudno uwierzyć, że to ta sama osoba…
+…ale jeśli dotrwam do końca tej podróży…
+
+#### Zaułki P Corp., pewien pusty plac
+
+**Vergilius:** Na przykład… co dalej stanie się z Grzesznicą numer 3.
+
+#### Brama główna La Manchalandu
+
+…zrozumiem, co te wspomnienia znaczą, tak jak dotąd.
+I tak ruszyliśmy w stronę La Manchalandu.
+**Sinclair:** To jest La Manchaland… Jakoś tu… upiornie.
+**Ryōshū:** I czuć krew.
+**Paula:** To miejsce pochłonęło dziesiątki zaginionych. Niech nikt nie traci czujności.
+**Łowca Krwiopijców:** Wreszcie się pokazują, gnoje Krwiopijcy…
+**Mamroczący Fikser** (*???*): Ej, patrzcie. Ktoś wychodzi, ocaleni!
+**Camille:** Ech… Przy takim ujęciu mógłbym pobić rekord widzów na żywo.
+**Paula:** …Są uzbrojeni. To nie cywile.
+**Outis:** Kierowniku. Czy ich stroje… nie wydają się panu dziwne? Mało kto nosi dziś tak staroświeckie ubrania.
+**Meursault:** Widać też stroje, których nie da się łatwo włożyć samemu.
+**Ishmael:** Czyli ktoś mógł ich siłą przebrać.
+Gdy Fikserzy zaczęli powoli wysuwać się do przodu i robić coraz większy harmider, Alessio, jakby chciał ich powstrzymać, krzyknął głośno z tyłu, żeby czekać.
+**Alessio:** Jeszcze proszę się nie zbliżać. Przez mniej więcej dziesięć minut od pojawienia się La Manchalandu spada z niego ładunek, więc dla bezpieczeństwa należy czekać z tyłu.
+**Zachwycony Fikser** (*???*): Kto to… z jakiego biura?
+**Szemrzący Fikser** (*???*): Ze Stowarzyszenia?
+Słychać pytania pełne podniecenia: wszyscy próbują zgadnąć, skąd są ocaleni.
+**Uradowany Fikser** (*Biuro Ognista Pięść*): …To…
+**Uradowany Fikser:** To Biuro Ognista Pięść! To stroje naszego Biura Ognista Pięść!
+**Uradowany Fikser:** Ha, ha! A nie mówiłem? Mówiłem, że szefowe na pewno wrócą!
+**Uradowany Fikser:** Nawet jak nie dały rady z obławą, to za przeżycie i ponad piętnaście minut zeznań należy się premia…
+**Alessio:** Przez dziesięć minut, do końca spadania ładunku, nie zaleca się zbli…
+Ale jakiś Fikser, nie zważając na słowa Alessia, podbiega do chwiejnie idącej ocalałej i ją podtrzymuje.
+**Wzruszony Fikser:** Szefowo… szefowo…!
+**Ocalała Fikserka?** (*Biuro Ognista Pięść*): T… tu…
+**Alessio:** …
+**Uradowany Fikser:** Udało się, teraz i nasze biuro wyrwie się z suteryny i zobaczy słońce.
+**Uradowany Fikser:** Wie pani, jak inni nas lekceważyli? A teraz wywiady, premia… zostało tylko wyrobić sobie imię…
+**Łowca Krwiopijców:** Ha, ocaleni, akurat…
+**Romero:** …
+**Uradowany Fikser:** Więc niech pani jeszcze trochę wytrzyma, szefowo…
+**Ocalała Fikserka?:** Tu…
+**Ocalała Fikserka?:** …gdzie rozkwitają uśmiechy szczęścia… do La Manchalandu, gdzie wszyscy swobodnie marzą…
+**Ocalała Fikserka?:** …nie… podchodź…
+**Uradowany Fikser:** Khh… khhh…
+**Romero:** …Bukłaki Krwi aż przy samym wejściu. Pewnie przemieniła się tuż przed ucieczką.
+**Łowca Krwiopijców:** Sądząc po tempie przemiany, ugryzł ją jakiś podrzędny Krwiopijca. Im wyższy krewniak, tym szybciej zachodzi przemiana, a do tego potrafi sterować jej momentem.
+**Rodion:** Słuchaj… widzę, że na Krwiopijcach znasz się jak mało kto. Masz jakąś radę dla takich żółtodziobów jak my?
+**Romero:** Radę… Ach, jest jedna.
+**Romero:** Z pokorą przyjąć do wiadomości, że kto jest za słaby, ten zginie.
+**Romero:** Bo jak Krwiopijca zrobi z kogoś Bukłak Krwi, to tak, jakby ten ktoś umarł.
+**Sinclair:** Yyy…
+**Hong Lu:** Och, to akurat przyjmuję do wiadomości zawsze.
+**Bukłak Krwi** (*La Manchaland*): Kiaaa!!!
 
 *— Po walce —*
 
-**Narrator** (*La Manchaland*): La Manchaland, bloom your smiles of joy~ La Manchaland, a place of freedom to dream side-by-side with Bloodfiends. We wish you a wonderful stay here~
-**Narrator:** Admissions end in five minutes! Please form a line and enter in an orderly fashion. Remember: enter through the back left, and exit through the back left~
-**Narrator:** Entry may be difficult once the admissions are over, so please wait by the gate with your blood packs!
-**Han-ul:** Well, then. I hope I'll be seeing some of you again in a few hours.
-The Fixer's cold voice contrasted with the cheerful voice echoing from the announcement.
-**Gregor:** She really likes making things ominous, doesn't she...
-Vergilius only gave us a light nod.
-Strangely enough, his aloof attitude was what gave me... peace of mind.
-And the last thing I saw before the gate shut behind us was...
-...the awed look on the eyes of every P Corp. employee. All intensely fixed on the closing gate of La Manchaland...
-... as if they didn't even want to miss a little glimpse of it.
+**Narrator** (*La Manchaland*): Tu, gdzie rozkwitają uśmiechy szczęścia~ gdzie można swobodnie marzyć razem z Krwiopijcami. Witamy w La Manchalandzie~
+**Narrator:** Za pięć minut wejście zostanie zamknięte, więc prosimy drogich gości o zachowanie porządku i wchodzenie po kolei. Wejście jest z tyłu po lewej. Wyjście też z tyłu po lewej~
+**Narrator:** Po zamknięciu wejście może być utrudnione, więc pamiętajcie, proszę, o workach z krwią i czekajcie przy wejściu na czas~
+**Han-ul:** Oby niektórych z was dało się jeszcze zobaczyć za kilka godzin.
+Wbrew spokojnemu komunikatowi głos Fikserki był przeraźliwie zimny.
+**Gregor:** Nie skąpi złowróżbnych słów, co…
+Vergilius tylko kiwnął głową na pożegnanie.
+Dziwnym trafem właśnie ta obojętność chyba… dodawała mi otuchy.
+A tuż przed zamknięciem bramy ostatnie, co dostrzegłem, to…
+…niespuszczające ani na chwilę wzroku z zamykającego się La Manchalandu, jakby nie chciały przegapić najmniejszego szczegółu…
+…pełne zachwytu spojrzenia wszystkich pracowników P Corp.
 
-### Etap 7-10 · O NIEBEZPIECZEŃSTWACH W LA MANCHALANDZIE I SPOTKANIU Z KRWIOŻERCAMI
-
-*— Przed walką —*
-
-#### La Manchaland Front Gates
-
-Earlier, they assigned the gathered Fixers with Areas.
-**Romero:** Ah, looks like we'll be going our separate ways here. Different Area.
-**Romero:** Here's hoping we'll both be alive the next time we meet~
-
-#### La Manchaland, Area 1
-
-It seemed that the Bloodfiend Hunters were assigned to Area 3, Jia Xichun to Area 2, and us to... Area 1.
-**Hugo:** Heh, pleased to be working with you guys. Name's Hugo.
-The Fixer from earlier, whose name was Hugo, appeared visibly relieved that he was assigned the same Area as us.
-**Hugo:** Hey, look what I found. A map of La Manchaland. That's how ya know I'm the ace of the team!
-**Ishmael:** The ace? You just picked up one of the dozens of papers strewn about the entrance.
-**Ishmael:** Hm, this is an amusement park brochure with a map on it...
-**Hugo:** Ugh, I don't even want to imagine what those brutish Office guys would've done to me if I got lumped in with them. Who knows, they might've killed me as soon as the gate closed. Or worse, they might've left my name out of the eradication fee recipients. Just awful.
-**Hugo:** So, uh. Who did you guys say you were? Limbus Company... Office? Right?
-It seemed that he was under the impression that we were one of the numerous no-name Fixer Offices, but I didn't really feel the need to correct him.
-**Hugo:** Haah, man. Sucks being a small-timer, huh? We always get left out of the good stuff.
-**Hugo:** Not like those Cinq or Zwei Association Offices who always get the top billing.
-**Don Quixote:** Nay, 'tis untrue. Every Fixer, honored be their great valor and righteousness, deserveth respect.
-**Don Quixote:** Long have I dreamt a dream of becoming a Fixer myself.
-**Don Quixote:** A Fixer fixes things; thus, a Fixer is a fixer of injustices, a fixer of the downtrodden fortunes, a fixer of all that is unjust!
-**Don Quixote:** Thus, once we survive this encounter with this wicked place hand-in-hand, all shalt re-think their impressions of us Fixers!
-**Rodion:** …….
-**Don Quixote:** ... Wh... wherefore art thou giving me such a terrifying look?
-**Rodion:** Kiddo, what you just said was... You don't just say stuff like "once we survive this"... that's... nevermind...
-**Sinclair:** The survivors are...
-**Dante:** Okay. Let's go find the... 'device' in Area 1, then.
-**Yi Sang:** A glance at the brochure reveals many a kind of 'rides' here. And we are at 'the... pret...ty... and wonder...ful place'. Installed here are rides and attractions called 'Fixer for a Day', 'Fashionista Show'...
-**Gregor:** All that stuff just sounds like your typical amusement park stuff. It's even got themes.
-**Yi Sang:** What... rests at the incipience of this place, I must wonder?
-**Heathcliff:** I dunno. But it ain't our business to know, innit?
-**Yi Sang:** I ask nonetheless, for I must wonder that, shrouded beneath the scars of time...
-**Yi Sang:** ... lies the place of joy it once claimed to be.
-**Yi Sang:** Laughter, from the heart and unforced...
-**???** (*Bloodfiends?*): HA... HA... HA...!
-**???:** It begins! It begins again! The eradication party-party!
-**Scissors-holding Bloodfiend** (*La Manchaland*): More humans, more excitement! More exciting-excited humans!
-**Scissors-holding Bloodfiend:** Oh, if only they held this party more often, three times a day! So I'll send one of you back out there with two days to live.
-**Scissors-holding Bloodfiend:** Go tell the boss who sent you here, that we look forward to their visit later!
-**Outis:** How about this? Tell us where the device is, and I'll kill you painlessly.
-**Scissors-holding Bloodfiend:** Ohoho... I like it! I love it! Splendid! Words so nasty, yet blood so tasty!
-**Scissors-holding Bloodfiend:** Don't be so hasty, though. We've got plenty of events to cover. Fashion shows, popularity contests, oh! How oh-so-exciting! Right?
-**Don Quixote:** So this... is thou hast made mockery of thy guests and Fixers.
-**Scissors-holding Bloodfiend:** Oh, almost forgot the most important thing.
-**Scissors-holding Bloodfiend:** Can't have you skittering around here looking so unfashionable. You know that, right? Can't have our guests wearing rags that look like they've been stitched together from rat hides. I'll get in trouble!
-**Rodion:** What, all of us...? Hey! Look closer. At least I don't look half bad, right?
-**Scissors-holding Bloodfiend:** We'll dress you all in pretty, pretty dresses and suits...
-**Scissors-holding Bloodfiend:** ... put you up for display in the powder room, and nibble you slowly for a week.
-**Scissors-holding Bloodfiend:** Mmmmm~ where should I taste first? I'm so excited!
-**Dante:** Uh, there are a lot of Bloodfiends here. Can you guys handle them?
-**Yi Sang:** Worry not, for naught has put a moratorium on their deaths here.
-**Outis:** They appear to be much inferior to the one we engaged aboard the train. I believe they are, at best, as strong as that prosthetic Fixer. Most likely weaker.
-**Heathcliff:** Jolly good and all that. Let's go smash 'em, then!
-With Heathcliff's charge as our signal, the Sinners advanced, leaping into the horde of Bloodfiends.
-
-### Etap 7-12 · O OPOWIEŚCI, KTÓREJ POLEGLI KRWIOŻERCY MIMO STARAŃ DOKOŃCZYĆ NIE ZDOŁALI
+### Etap 7-10 · O sprawie La Manchalandu i niebezpieczeństwach, jakie zrodziło spotkanie z Krwiopijcami
 
 *— Przed walką —*
 
-#### La Manchaland, Area 1
+#### Brama główna La Manchalandu
 
-**Scissors-holding Bloodfiend** (*La Manchaland*): P-please... Don't kill me.
-**Scissors-holding Bloodfiend:** I... it's been two hundred years since I was this full... Can you imagine... what it feels like to have the ravenousness eat you alive for two whole centuries...?
-**Scissors-holding Bloodfiend:** Please, please? I... I got too excited. I'll live like I did before, in the shadows. Like I don't even exist. Please...
-**Outis:** Tell us where the device is, and I'll think about it.
-**Scissors-holding Bloodfiend:** H-head over to that attraction over there. I'll let you in on a shortcut that'll lead you straight to the button. Just follow me.
-**Scissors-holding Bloodfiend:** Enter, and immediately turn right...
-**Hugo:** Ooh. Nice, nice... Immediately turn right, and...
-**Outis:** ...!
-**Don Quixote:** We shall not bargain with villains.
-**Don Quixote:** Canst thou not see the corpses the villain hath left in her wake? Her innocent victims? Lo, some of them appear to be fresh bodies.
-The closer we got to the attraction, the more the roads became riddled with mangled corpses.
-Don Quixote was right. Some of them did look pretty new... some of them, only hours since their death, at most.
-... Of course, Outis did not appear even remotely receptive to her reasoning.
-**Outis:** ... We could've saved much time with that shortcut. There are times when we must compromise with our foes to give us an advantage in the grand scheme of—
-**Don Quixote:** Alas! Yet, what meaning shall that 'shortcut' signify, if thy path is one guided by the hand of the wicked?
-**Outis:** How are you still on about that nonsense, you little—
-**Heathcliff:** Oi, let the lass be. It ain't the first time, innit? Look alive. We've got more of 'em incoming.
-**Hugo:** Holy crap... there's more of them!
-**Bukłak Krwi:** Keeagh!
+My i pozostali Fikserzy dostaliśmy przydziały do poszczególnych stref.
+**Romero:** Mamy różne strefy.
+**Romero:** Obyśmy się jeszcze spotkali żywi~
+
+#### La Manchaland, Strefa 1
+
+Łowców Krwiopijców przydzielono najwyraźniej do Strefy 3, Jia Xichun i jej ludzi do Strefy 2. A nas… do Strefy 1.
+**Hugo:** Hehe… Liczę na was. A, jestem Hugo.
+Fikser imieniem Hugo wyglądał na wyraźnie uspokojonego, że trafił do tej samej strefy co my.
+**Hugo:** A przed chwilą znalazłem na ziemi coś takiego. Mapa La Manchalandu. Ja to będę przydatny kolega, co?
+**Ishmael:** Przydatny? Po prostu podniósł pan jedną z wielu, które walają się tu wszędzie.
+**Ishmael:** Hm, to broszura parku rozrywki z mapą…
+**Hugo:** Gdybym trafił do jednej grupy z tamtymi z biura… brr, pewnie bym zginął, zanim w ogóle weszlibyśmy do strefy. I to nie od Krwiopijców, tylko od nich… Nie załapałbym się nawet na podział nagrody. Najgorzej, nie?
+**Hugo:** Jak to było, Biuro Limbus Company, tak?
+Najwyraźniej wziął nas za jakieś nieznane biuro Fikserów, ale chyba nie było potrzeby wyprowadzać go z błędu.
+**Hugo:** Ech… Takie bezimienne biura jak nasze zawsze są piątym kołem u wozu.
+**Hugo:** Nie to co biura podległe wprost Stowarzyszeniom, jak Cinq czy Zwei, które biją się o miejsca w rankingach popularności.
+**Don Quixote:** Ależ bynajmniej. Wszyscy Fikserzy są prawi i godni szacunku.
+**Don Quixote:** Ja zaś od dawien dawna marzyłam, by zostać Fikserką.
+**Don Quixote:** Fikser to wszak ten, kto rozwiązuje problemy, kto w zastępstwie innych rozprawia się ze wszystkim, co za problem uchodzi, czyż nie?!
+**Don Quixote:** Przeto jeśli ty i my wspólnie rozprawimy się z tym miejscem i wrócimy w glorii, wszyscy na nowo docenią fach Fiksera!
+**Rodion:** …
+**Don Quixote:** Czemuż… czemuż wszyscy macie takie miny?
+**Rodion:** Mała… ty właśnie wykrakałaś coś strasznego… zresztą nieważne…
+**Sinclair:** Tamci ocaleni…
+**Dante:** Na początek musimy znaleźć to kluczowe urządzenie w Strefie 1.
+**Yi Sang:** Z broszury wynika, iż urządzeń jest tu wiele rozmaitych. Ta zaś strefa zwie się Pre… tty and Won… derful. Jest urządzenie “To ja jestem Fikserem”, jest i “Pokaz mody dla elegantów”…
+**Gregor:** Z samych nazw to brzmi jak całkiem porządny park rozrywki. Nawet tematyczny.
+**Yi Sang:** Cóż za przyczyna… powołała to miejsce do istnienia?
+**Heathcliff:** A bo ja wiem. Musimy to wiedzieć?
+**Yi Sang:** Ząb czasu zda się wiele tu odmienił…
+**Yi Sang:** …lecz przychodzi mi na myśl, że dawniej mogło to być miejsce radosne.
+**Yi Sang:** Pełne szczerego śmiechu…
+**???** (*Krwiopijcy?*): Ha… ha… ha…!
+**???:** Zaczęło się! Znowu impreza obławowa, co nie?
+**Krwiopijca z nożycami** (*La Manchaland*): Znowu przylazła cała kupa rozbrykanych ludzi.
+**Krwiopijca z nożycami:** Szkoda, że nie częściej, najlepiej trzy razy dziennie! Dlatego jednego z was odeślę w takim stanie, żeby pożył jeszcze najwyżej dwa dni.
+**Krwiopijca z nożycami:** Przekaż szefowi, który was tu przysłał, żeby przychodzili częściej.
+**Outis:** A może tak? Powiesz nam, gdzie jest urządzenie, a załatwię cię bezboleśnie.
+**Krwiopijca z nożycami:** Ach… cudnie, cudnie! Im paskudniej gada, tym smaczniej się go zjada!
+**Krwiopijca z nożycami:** Nie poganiaj, atrakcji zostało jeszcze mnóstwo. Będzie pokaz mody, będzie plebiscyt popularności. Już się nie możecie doczekać, co? Prawda?
+**Don Quixote:** Więc w taki sposób… igraliście sobie z gośćmi i z tymi, co przybyli na obławę.
+**Krwiopijca z nożycami:** Ach, najważniejsze wyleciało mi z głowy.
+**Krwiopijca z nożycami:** Nie wolno się tu włóczyć w takich łachmanach. Wiecie o tym, prawda? Jak ktoś zobaczy, że pozwalam wam łazić tu jak szczurom, to i mnie się oberwie.
+**Rodion:** N… nas? Ej. Przyjrzyj się dobrze, ja chyba aż tak marnie nie wyglądam!
+**Krwiopijca z nożycami:** Ubierzemy was w śliczne, wystrzałowe stroje…
+**Krwiopijca z nożycami:** …wystawimy w pracowni krawieckiej i przez tydzień będziemy sobie wybierać, kogo podjeść.
+**Krwiopijca z nożycami:** Mmmm~ Już się nie mogę doczekać, od czego zacznę!
+**Dante:** Krwiopijców jest tu cała masa, na pewno dacie radę?
+**Yi Sang:** Bez obaw. Tutaj nikt ich śmierci nie odroczy.
+**Outis:** Wydają się słabsi od tamtego w pociągu. W najlepszym razie dorównują tamtej Fikserce z protezami, a raczej są od niej słabsi.
+**Heathcliff:** Tak mówisz? To nie ma się czym martwić!
+Za Heathcliffem, który z pałką wyskoczył naprzód, Grzesznicy starli się z hordą Krwiopijców.
+
+### Etap 7-12 · O opowieści, którą powaleni Krwiopijcy chcieli snuć, lecz nie zdołali
+
+*— Przed walką —*
+
+#### La Manchaland, Strefa 1
+
+**Krwiopijca z nożycami** (*La Manchaland*): Pro… proszę, nie zabijajcie mnie.
+**Krwiopijca z nożycami:** Ja… pierwszy raz od dwustu lat mam krwi pod dostatkiem i nie muszę głodować…
+**Krwiopijca z nożycami:** Hę? To z tej radości tak mnie poniosło. B-będę żyć jak dawniej, po cichu, jakby mnie nie było. Błagam…
+**Outis:** Powiedz, gdzie jest urządzenie, to się zastanowię.
+**Krwiopijca z nożycami:** Tam, trzeba iść do tej atrakcji. Pokażę wam nawet skrót, którym dojdziecie prosto do przycisku. Wystarczy iść za mną.
+**Krwiopijca z nożycami:** Zaraz po wejściu skręcacie w prawo, a potem…
+**Hugo:** O, dobrze, dobrze… w prawo, a potem…
+**Outis:** …!
+**Don Quixote:** Wszak nie godzi się paktować ze złoczyńcą.
+**Don Quixote:** Czyż nie widzicie… ciał tych gości? Z pewnością padli ofiarą tego złoczyńcy ledwie przed chwilą.
+Im bliżej atrakcji, tym częściej widać było na ulicach porozrzucane ludzkie ciała.
+Tak jak mówiła Don Quixote, niektórzy zginęli najwyraźniej zaledwie kilka godzin temu.
+…Rzecz jasna, Outis nie wyglądała na przekonaną, że to usprawiedliwia jej postępek.
+**Outis:** …To była informacja, która mogła nam oszczędzić czasu. Czasem trzeba umieć negocjować z wrogiem, żeby osiągnąć wynik korzystny dla nas…
+**Don Quixote:** Ależ! Choćbyśmy, idąc ręka w rękę ze złoczyńcą, zyskali na czasie, cóż po sprawiedliwości tak wymierzonej?!
+**Outis:** Ta znowu z tymi bzdurami…
+**Heathcliff:** Ej, odpuść. Pierwszy raz ją tak bierze? Zamiast gadać, rozwalmy tych, co nadciągają.
+**Hugo:** Matko… znowu idą!
+**Bukłak Krwi:** Kieeek!
 
 *— Po walce —*
 
-**Dante:** Huh...
-Unlike the Bloodbags back on the train, these ones can't come back from death.
-They were all once Fixers seeking riches. Civilians turned guests, drawn to this place by its music. Each dreaming a dream of their own.
-**Sinclair:** ... Yeah.
-Sinclair replied, thrusting his weapon into the skull of a dying Bloodbag.
-**Gregor:** Hey, the weapons they're wielding... don't they kinda remind you of the weapon that Casse—
-**Ishmael:** …….
-**Gregor:** —tti was using?
-**Ryōshū:** Decorated with blood.
-**Meursault:** Coagulated blood. Identical to his weapon in essence.
-**Sinclair:** Is this how all Bloodfiends... fight?
-**Ishmael:** If we're using Moses' family analogy, maybe they're something like his close relatives.
-**Outis:** This must be the attraction that the Bloodfiend from earlier was talking about.
-**Ishmael:** Looks like this one's the main attraction of this Area.
-**Yi Sang:** Bereft of choices, we are thus compelled to enter...
+**Dante:** Swoją drogą…
+Bukłaki Krwi stąd, w przeciwieństwie do tych z pociągu, nie mogą wrócić do życia.
+Fikserzy, którzy przyszli tu po nagrodę za obławę. Goście, którzy weszli, słysząc muzykę z parku rozrywki. Ludzie, którzy przyszli tu, każdy z własnym marzeniem.
+**Dante:** Od jakiegoś czasu zabijanie takich… przestało mnie w ogóle ruszać…
+**Sinclair:** …No właśnie.
+Sinclair powiedział to, wbijając broń w głowę konającego Bukłaka Krwi.
+**Gregor:** Broń tych Bukłaków… przypomina tę z pociągu, tego Casse…
+**Ishmael:** …
+**Gregor:** …ttiego, Krwiopijcy. Podobna, nie?
+**Ryōshū:** Wystrojona w krew.
+**Meursault:** Zakrzepła krew. Można uznać, że ma tę samą naturę.
+**Sinclair:** Czy Krwiopijcy wszyscy… walczą w ten sposób?
+**Ishmael:** Jeśli przypomnieć sobie słowa pani Moses, to może być coś jak bliski krewny.
+**Outis:** Więc to tę atrakcję wskazywali tamci Krwiopijcy.
+**Ishmael:** To urządzenie… chyba najsłynniejsze w tej strefie.
+**Yi Sang:** Nie pozostaje nic innego, jak wejść do środka…
 
-### Etap 7-13 · W KTÓRYM TRWAJĄ DALEJ NARRACJA ATRAKCJI ORAZ ZAGADKI
+### Etap 7-13 · Gdzie lektor atrakcji dalej snuje opowieść i zadaje zagadki
 
 *— Przed walką —*
 
 #### Fantasy Blood-shooting
 
-**Narrator** (*La Manchaland*): Welcome, one and all, to the main attraction of Area 1, 'Fantasy Blood-shooting Range'!
-**Narrator:** Things might get a little too spooky for little ones, so hold on tight to your mommy and daddy's hands!
-**Narrator:** Oh, and don't forget about 'Fashionista Show' attraction! We worked really hard on it. Please pay a visit to pick up a free souvenir gift.
-**Narrator:** Gah... Sancho! Sheesh, you spooked me with your staring again, your grace. Well, I'm thinking of giving out a few souvenirs here. Lady Dulcinea just won't stop teasing me about how my attraction doesn't get a lot of visitors—
-**Gregor:** Wh... what the heck?
-**Rodion:** Is this place run by a buncha amateurs or something...?
-**Narrator:** Wanna know something?
-**Yi Sang:** Mm, the quality of audio has found significant improvement in this recording.
-**Narrator:** Long, long ago... a forever ago, really... Bloodfiends and humans weren't as friendly as we are today. How sad and tragic is that?
-**Dante:** ... "Today"?
-**Narrator:** Hating each other like cats and dogs, their every meeting resulting in big brawls. Bloodfiends hunted every human they saw... while humans returned Bloodfiends' appetite for human blood with hatred for their kind.
-**Narrator:** Oh? Oh no! Bad, bad Bloodfiends are trying to eat those humans! Whatever shall we do?
-**Sinners** (*LCB*): …….
-**Narrator:** ... What-ever-shall-we-do?
-**Sinclair:** ... Uh... t-talk them out of it?
-**Narrator:** BZZZT! Wrong answer! Think again! Who's next?
-**Don Quixote:** HAAAAARK!!!
-**Don Quixote:** They must be punished with impunity so they may never again hurt the humans!
-**Narrator:** Correct!
-**Bukłak Krwi:** Kehh... Keeeh.... Ksssh...
-**Narrator:** Very well, then! Here's a chance for you to defeat those bad, bad Bloodfiends! How splendidly exciting is this?! HAHAHA! HEHEHAHAHA!
-In that land...
-There won't be any wearisome battles to fight. No constant fear of getting devoured...
-There shall be only laughter.
+**Narrator** (*La Manchaland*): Witamy wszystkich w głównej atrakcji Strefy 1: Fantasy Blood-shooting!
+**Narrator:** W tej atrakcji mogą się pojawić nieco straszne sceny, więc dzieci niech mocno trzymają mamę i tatę za ręce!
+**Narrator:** A obok tej atrakcji jest jeszcze “Pokaz mody dla elegantów”, nad którym naprawdę bardzo się napracowaliśmy, wiecie? W ramach niespodzianki każdy, kto go odwiedzi, dostaje pamiątkę.
+**Narrator:** Ach… jaśnie panienko Sancho! Ileż razy prosić, żeby tak nie patrzeć, aż serce staje~ No bo… pani Dulcynea ciągle docina, że nikt tu nie przychodzi, to chociaż pamiątki porozdaję…
+**Gregor:** Co… co jest?
+**Rodion:** Co to za fuszerka…?
+**Narrator:** Wiecie co?
+**Yi Sang:** Hm. Tym razem dźwięk jest wielce czysty.
+**Narrator:** Dawno, dawno temu… choć to bardzo smutne i przykre, Krwiopijcy i ludzie nie żyli ze sobą tak dobrze jak dziś.
+**Dante:** …Jak dziś?
+**Narrator:** Kiedy się spotykali, tylko się obgadywali i kłócili. Krwiopijcy chcieli polować na ludzi… a ludzie zaczęli Krwiopijców nienawidzić.
+**Narrator:** Ojej? A co to? To niedobrzy Krwiopijcy, którzy chcą zjeść ludzi! Co robić?
+**Grzesznicy** (*LCB*): …
+**Narrator:** …Co robić?
+**Sinclair:** …Eee… P-powstrzymać ich?
+**Narrator:** Bzzt! Pomyślimy jeszcze troszkę? Kto następny?
+**Don Quixote:** Ja wieeeem!!!
+**Don Quixote:** Trzeba ich ukarać, by już nigdy nie skrzywdzili ludzi!
+**Narrator:** Dobra odpowiedź!
+**Bukłak Krwi:** Kh… khh… kiik…
+**Narrator:** A teraz świetna okazja, by przegonić niedobrych Krwiopijców! Czy to nie suuuper zabawa? Ha, ha, ha! Ha, ha, ha, ha!
+Tam, widzisz…
+nie będzie ani męczących walk, ani strachu, że w każdej chwili ktoś cię pożre…
+Będzie tylko śmiech.
 
 *— Po walce —*
 
-**Narrator** (*La Manchaland*): Now! I'm sure kiddos are most excited for this part of the attraction!
-**Narrator:** Welcome to the 'Today, I'm This Area's Fixer' attraction!
-**Narrator:** When the bad Bloodfiends appear, use those toy clubs we handed out earlier by the entrance to knock 'em all down!
-**Narrator:** Adults can play, too! Now beat that stress outta your syste—
-**Narrator:** NO! We don't need Bloodfiends pretending like those fake, toy clubs hurt. Not anymore.
-**Narrator:** Only... only the real Bloodfiends remain here, now.
+**Narrator** (*La Manchaland*): A teraz czas, który nasi mali przyjaciele lubią najbardziej!
+**Narrator:** Czyli: “To ja jestem Fikserem tej strefy”!
+**Narrator:** Kiedy pojawią się Krwiopijcy, trzeba ich dzielnie przegonić zabawkowymi pałkami, które rozdawaliśmy przy wejściu!
+**Narrator:** Dorośli też mogą się bawić! Ognisty sposób, żeby jednym ciosem pozbyć się stresu…
+**Narrator:** Nie! Nie potrzeba już Krwiopijców, którzy udają, że boli ich cios jakąś tam zabawkową pałką.
+**Narrator:** Bo zostali tu już tylko… prawdziwi.
 
-### Etap 7-14 · W KTÓRYM MOWA O NIESPODZIEWANYCH FAKTACH DOTYCZĄCYCH KRWIOŻERCÓW
+### Etap 7-14 · Gdzie się opowiada o niespodziewanych prawdach o Krwiopijcach
 
 *— Przed walką —*
 
 #### Fantasy Blood-shooting
 
-**Narrator** (*La Manchaland*): Now, the bad Bloodfiends who want to hurt humans have all been driven underground.
-**Narrator:** Only the kindhearted, righteous Bloodfiends remain on the surface.
-**Narrator:** They made a pinkie-promise with humans that they won't covet the human blood anymore! That they'd live peacefully, happily ever after together! Because what's better than peace, right?
-**Narrator:** Oh...? But look! Oh, look!
-**Narrator:** The bad, no-good Bloodfiends are crawling back up to the surface again!
-**Narrator:** Sneaking, slithering up to drink human blood!
+**Narrator** (*La Manchaland*): I tak wszyscy niedobrzy Krwiopijcy, którzy krzywdzili ludzi, zostali przegnani pod ziemię.
+**Narrator:** Na powierzchni zostali tylko dobrzy i prawi Krwiopijcy.
+**Narrator:** Obiecali ludziom na mały paluszek, że nie będą się łakomić na ludzką krew i że będą żyć w zgodzie! Bo nie ma nic lepszego niż pokój!
+**Narrator:** Ojej…? Ale popatrzcie tylko!
+**Narrator:** Krwiopijcy przegnani pod ziemię chyłkiem próbują wrócić na powierzchnię.
+**Narrator:** Żeby po kryjomu pić ludzką krew!
 
-### Etap 7-15 · W KTÓRYM GRZESZNICY DZIELĄ SIĘ WRAŻENIAMI Z LA MANCHALANDU
-
-*— Przed walką —*
-
-#### Fantasy Blood-shooting
-
-**Narrator** (*La Manchaland*): Our human friends grew scared that the big, bad, scary Bloodfiends might come back to hurt them again.
-**Narrator:** Spending every hour of the night trembling in fear of no-good Bloodfiends... not getting even a wink of rest.
-**Narrator:** And you know how important sleep is to skin maintenance. A bad sleep cycle is a leading cause of hair loss and various nasty skin conditions!
-**Rodion:** Hey, she's got a point...
-**Narrator:** That's when a Fixer, righteous and just, comes up with an idea most ingenious.
-**Narrator:** What if...
-**Narrator:** And I mean really, what if...
-**Narrator:** ... We could create a place in which humans and Bloodfiends may coexist in happy harmony?
-**Narrator:** There, the kindly Bloodfiends will protect humans from evil Bloodfiends... while humans will voluntarily share their blood with the kindly Bloodfiends.
-**Narrator:** How's that? Now isn't that really an idea most ingenious?
-**Don Quixote:** …….
-**Don Quixote:** Yet... 'tis an impossible task. How can humans coexist with Bloodfiends, those villains who have naught but the base craving for human blood in their craven hearts...?
-**Narrator:** Well, it's only natural that such grand, impressive ideals would be met with some resistance.
-**Narrator:** But a great leader is often flanked by capable vassals who help them realize their ambitions... And soon...
-**Narrator:** La Manchaland was born! La Manchaland, where your smiles of joy bloom. La Manchaland, where everyone can dream free!
-**Narrator:** Look around, all! Look at all the smiling Bloodfiends, giving you a toothy grin!
-
-*— Po walce —*
-
-**Narrator** (*La Manchaland*): But ooh, oh my! Do you see that one thing that's missing from the perfect La Manchaland?
-**Dante:** …….
-**Heathcliff:** Blimey, how long is she going to yammer on for?
-**Outis:** How unpleasant. It's like she's underestimating us... Talking our ears off with some nonsense drivel before sending in her minions.
-**Heathcliff:** Oi! You're listenin', ain't ya? Don't think I forgot you replyin' to us earlier!
-**Narrator:** Oh really? Do you really not see what's missing?
-**Narrator:** Once you're in La Manchaland, shouldn't one rightly... wear something that befits the occasion?
-**Narrator:** And ah, how could I forget those elegant yet tastefully flamboyant masks?!
-**Narrator:** Just like this! This feels much more like a festival now, doesn't it?
-**Hong Lu:** Now we know who really did those pretty makeovers for our Bloodbag friends who escaped La Manchaland~
-**Yi Sang:** Quite the luridly repugnant habit she has.
-**Ryōshū:** Hackneyed and boring sense of beauty. Hardly worth my time.
-**Narrator:** And thanks to all of you, La Manchaland found perfection.
-**Narrator:** With this quarrel quelled, Bloodfiends and humans can now live together in harmony, living in everlasting festivities.
-**Narrator:** The final tally of the bad, evil Bloodfiends our kindly adventurer has slain is...
-**Narrator:** Eh, forgot the count somewhere in the middle. Anyways, you sure killed a *lot* of those big, bad Bloodfiends.
-
-### Etap 7-16 · O CZYNACH TEJ, KTÓRĄ FIKSERKA DON QUIXOTE ZA TOWARZYSZKĘ UWAŻAŁA
+### Etap 7-15 · Gdzie Grzesznicy dzielą się wrażeniami z La Manchalandu
 
 *— Przed walką —*
 
 #### Fantasy Blood-shooting
 
-**Narrator** (*La Manchaland*): Tell us your name, O brave adventurer.
-That is the condition of your adventure.
-If you are willing to accept these terms, then speak your name to me.
-**Don Quixote:** …….
-**Don Quixote:** Thou shalt know that my name... is Don Quixote.
-**Narrator:** Ahh...
-**Narrator:** To use that name... You've gone just as insane as the rest of us...
-The voice from the announcement system briefly fell hesitant, and an extended silence followed.
-**Narrator:** ... Brave Don Quixote, the adventurer, and her friends placed first in the Fantasy Blood-shooting Range competition! Salutations and Congratulations!
-**Narrator:** What shall be your reward?! Drum roll please, everyone~
-**Narrator:** Ta-da! Here's a button that opens the path to the finest attraction of all time in La Manchaland~!
-**Narrator:** 'The Haunted: Bloody Mary', the highlight of La Manchaland, the frightening challenge that only the bravest of adventurers dare face!
-**Dante:** So this is the 'device' that leads us to our next destination, huh...
-**Heathcliff:** This seems a tad too easy, don't it? Just like that? And they even bring the button to you?
-**Hugo:** According to the info I bought, though...
-**Hugo:** There's only twenty-five percent chance of surviving through the first Area. The odds aren't great, but they're not terrible either.
-**Hugo:** What really matters though, is that we made it through! The button's right here!
-**Ishmael:** You... bought the info? What's that supposed to mean?
-**Ishmael:** Are you saying that there were more testimonies from survivors than what we heard earlier at the briefing?
-**Hugo:** Ha ha... wow. You guys really are new to this business, huh?
-**Hugo:** Do you really think that the Fixers who managed to survive La Manchaland would just... fork over their precious intel to the Hana Association?
-**Hugo:** No, of course not. They sell important intel like that to just a few people who's got the cash and the interest.
-**Hugo:** They also told me that, to activate the device in Area 1, we have to kill all the Bloodfiends in that attraction and place first in the leaderboard.
-**Outis:** ... And you neglected to tell us this why?
-**Hugo:** W-well, I just thought we needed some time to build the trust between us before I started sharing things.
-**Rodion:** Eh, I get it. I bet that intel wasn't cheap to come by~
-**Hugo:** Y-yeah, totally... whew.
-**Gregor:** ... Has our mission ever gone this smoothly before?
-**Dante:** So... we press this button, and our job's done here?
-It's definitely suspicious how easy this was, but... what can we do? Not press it?
-**Sinclair:** If we're being optimistic... at least we should be able to get out of Area 1 now and join the others.
-**Meursault:** Consider that information regarding Bloodfiends and Bloodbags is rare to come by for the public.
-**Meursault:** Had someone unfamiliar with the particulars of battling Bloodbags participated in this competition, it may have been difficult to place first in the leaderboard.
-**Gregor:** Hm... that's also true, I suppose.
-**Outis:** Hey, what other information are you withholding from us? Spit it out. What more 'trust' do you need?
-Outis shoved Hugo, practically threatening him with her odd emphasis on the word 'trust'.
-**Hugo:** That's, uh. Um...
-**Hugo:** They say that there are three Bloodfiends here that we gotta avoid at all costs.
-**Hugo:** Fixers call them the overseer Bloodfiends. If you want a better chance of survival, avoid them. Or so they say.
-**Hugo:** There's one in each Area, but hey. At least it didn't say anywhere in the terms and conditions of the contract that we had to kill them, too. They don't have anything to do with eradicating La Manchaland, after all. ... Probably...
-**Hugo:** The point is, we should try to steer clear of those monsters. Let's just hit that button and book it—
-**Don Quixote:** I cannot well bring myself to do such a thing, O Fixer.
-**Hugo:** Uh... you can't...?
-**Don Quixote:** The innocent visitors to this terrible place suffer still, do they not?
-**Don Quixote:** Thus, the only path of righteousness that remain before us is to defeat all three Bloodfiends, those beasts who watch over this slaughterhouse, and have them pay for their crimes!
-**Hugo:** ... Holy smokes, aren't you guys going to try to talk her out of this insanity? She's your friend, isn't she...?
-**Gregor:** Bud, we already would've tried if we thought there was a snowball's chance in hell of convincing her.
-**Don Quixote:** Hark! Show thyself, thou wicked Bloodfiend! I, Don Quixote, shall vanquish thee!
-**Rodion:** Um~ So is there anything you can tell us about what these three Bloodfiends look like?
-**Hugo:** Nngh... That intel cost me two mil...
-**Ryōshū:** …….
-**Hugo:** ... They wear the gaudiest masks...
-**???:** Pffffhahahahahahha!!
-**???:** How fun, how fun! This is the most fun I've had all week!
-**Hugo:** Apparently their masks stand out for being extremely gaudy...
-**Ryōshū:** They must have a pretty 'gaudy' smell of blood, as well.
-**???:** Which one of you's Don Quixote, friends? My eyesight ain't like it used to be!
-**Hong Lu:** And there she is.
-**Hugo:** ... Uh.
-**???:** I asked which one of you is this 'Don Quixote' who came first place in this attraction of mine? Hello?
-**Hugo:** H-her... her mask...
-**???:** Just answer my question, and I'll let the rest of you press the button and head on over to the next Area.
-**???:** As long as you tell me which one of you is... Don Quixote!
-**Don Quixote:** 'Tis—
-**Hugo:** S-she's right here!
-Hugo shouted from the top of his lungs just as Don Quixote began to speak.
-The speed with which he called out her name was in striking contrast with his previous slow, reluctant attitude.
-**Hugo:** W-well? Can I press the button now?
-**Hugo:** Ha... ha ha...! Fixers who activate a device gets 1.5 times the rate when calculating the eradication reward!
-**Ryōshū:** ... Hah.
-**Ryōshū:** Try pressing the button now.
-Ryōshū swung her absurdly sharp scabbard, chopping off his wrists with blinding speed.
-**Hugo:** Hnngh... Agh...
-**Don Quixote:** Y-young Ryōshū! Whatever hast thou done?! To put thy steel against the flesh of a compatriot...!
-**Ryōshū:** Never accepted that idiot as my compatriot.
-**Dante:** Don Quixote, he was trying to sell you out.
-**Don Quixote:** V-verily, yet...
-**Ryōshū:** I smelled treachery the moment I saw him. ... I waited, curious if he would demonstrate even an ounce of creativity when pulling off that act.
-**Ryōshū:** ... But this is tired, meek, and clichéd. Can't stand the lack of originality.
-**Dante:** ... So you would've just let him do his thing if it was... interesting?
-**???:** Pfft... Hehehahahaha!
-**???:** Oh, how did you know? I was going to kill him myself! I mean, how could I let someone so scruffy and slovenly press the button in our Area, of all places?!
-**Don Quixote:** …….
-**???:** So. You're that Don Quixote? The Don Quixote who won my game?
-**Don Quixote:** Indeed, 'tis I.
-**???:** ... Well, then...
-**???:** ... How did you win?
-**Don Quixote:** I have rescued numerous innocents and hewn my path through scores of villains to vanquish a cur such as thee!
-**???:** Ha... ha ha... ha...
-**Don Quixote:** Wh... wherefore art thou so giddy?
-**???:** Oh, it's... I'm just so happy, you know?
-**???:** So, how did you like the game? Mine's your favorite, isn't it? I was going to add a few more decorations here and there, maybe some frilly lace... but I ran out of time.
-**???:** You see, since Bloodbags can't change themselves, I have to dress each and every one of them myself. Anything too complicated just isn't sturdy enough to stay on.
-**Don Quixote:** What horrible crime thou confessest... I am not here to play thy games.
-**Don Quixote:** I have arrived here to eradicate this terrible place that taketh people, La Manchaland! To slay its villains slithering within!
-**???:** Okay! But why aren't you wearing the outfit I made for you?
-**???:** How discourteous of you! If you wanted to hang out in my Area, you should've made yourself a little more presentable than... this.
-**Gregor:** What the... Is it just me, or does it sound like their conversation isn't connecting at all with each other's?
-**Ishmael:** Yeah, she's nuts. Let's put her out of her misery...
-**???:** Hahaha! I just know that you'll look great in a can-can dress and boots with ribbons! Oh, I'll make you look so pretty!
+**Narrator** (*La Manchaland*): Ludzcy przyjaciele znów zaczęli się martwić, że Krwiopijcy wrócą.
+**Narrator:** Każdej nocy drżeli ze strachu, czy nie przyjdą niedobrzy Krwiopijcy… i ze zmartwienia nie mogli zasnąć.
+**Narrator:** A dobry sen jest ważny. Wypadające włosy i szorstka cera to przecież poważna sprawa.
+**Rodion:** No, w sumie racja…
+**Narrator:** I wtedy pewien sprawiedliwy Fikser wpada na naprawdę wspaniały, przedni pomysł.
+**Narrator:** A gdyby tak…
+**Narrator:** Tak naprawdę, gdyby tak…
+**Narrator:** …stworzyć miejsce, w którym ludzie i Krwiopijcy mogliby razem żyć szczęśliwie?
+**Narrator:** Dobrzy Krwiopijcy karaliby tam niedobrych w zastępstwie ludzi, a ludzie dzieliliby się swoją krwią z dobrymi Krwiopijcami.
+**Narrator:** I jak? Przedni pomysł, prawda?
+**Don Quixote:** …
+**Don Quixote:** Jakże… można żyć w zgodzie z Krwiopijcami, którzy jeno łakną ludzkiej krwi…
+**Narrator:** Rzecz jasna, każdy wielki i wspaniały plan napotyka sprzeciw.
+**Narrator:** Ale u boku wielkiego przywódcy zawsze stoją wspaniali podwładni, więc wkrótce…
+**Narrator:** …narodził się La Manchaland: miejsce, gdzie rozkwitają uśmiechy szczęścia i gdzie wszyscy razem mogą swobodnie marzyć!
+**Narrator:** Rozejrzyjcie się, jak Krwiopijcy się do was uśmiechają!
 
 *— Po walce —*
 
-**???:** Oh, hey... that reminds me.
-**???:** How rude of me to... not say hello to our visitors... Right...?
-**Sinclair:** Ugh...!
-**Dante:** The mask...
+**Narrator** (*La Manchaland*): Ojej, ale czy nie widzicie, że w doskonałym La Manchalandzie brakuje jeszcze jednej jedynej rzeczy?
+**Dante:** …
+**Heathcliff:** Kiedy to się wreszcie skończy…
+**Outis:** Najpierw jakieś dziwaczne bajeczki, potem wpuszczanie wrogów… Mam wrażenie, że ktoś nas bezgranicznie lekceważy. Niemiło.
+**Heathcliff:** Ej! Słuchasz, nie? Wcześniej było słychać, jak odpowiadasz!
+**Narrator:** Serio? Naprawdę nie widzicie?
+**Narrator:** W La Manchalandzie trzeba przecież… mieć na sobie odpowiedni strój, nieprawdaż?
+**Narrator:** A najlepiej jeszcze piękną, strojną maskę!
+**Narrator:** O tak! Od razu bardziej jak na festynie, prawda?
+**Hong Lu:** Chyba już wiem, kto tak ślicznie wystroił te Bukłaki Krwi, które wybiegły z La Manchalandu~
+**Yi Sang:** Paskudny gust.
+**Ryōshū:** Pogoń za oczywistym pięknem. Nie ma na co patrzeć.
+**Narrator:** Dzięki wam La Manchaland stał się wreszcie doskonały, że lepiej być nie może.
+**Narrator:** I tak Krwiopijcy i ludzie będą mogli żyć ze sobą w zgodzie i co dzień urządzać festyn.
+**Narrator:** Tym razem nasz poszukiwacz przygód pokonał okrutnych, niedobrych Krwiopijców w liczbie…
+**Narrator:** …gdzieś w połowie liczenia wypadło z głowy, ile, w każdym razie strasznie, strasznie dużo!
+
+### Etap 7-16 · O uczynkach człowieka, którego Fikserka Don Quixote miała za towarzysza
+
+*— Przed walką —*
+
+#### Fantasy Blood-shooting
+
+**Narrator** (*La Manchaland*): Dzielny poszukiwaczu przygód, zdradź nam, proszę, swoje imię.
+Taki jest warunek przygody, w którą wyruszysz.
+Jeśli zgadzasz się go przyjąć, powiedz mi, jak się nazywasz.
+**Don Quixote:** …
+**Don Quixote:** Zwę się… Don Quixote.
+**Narrator:** Ach…
+**Narrator:** Skoro posługujesz się tym imieniem, to postradałaś zmysły jak my wszyscy…
+W tej chwili głos z głośników zmętniał i na moment zapadła cisza.
+**Narrator:** …Poszukiwaczka przygód Don Quixote i jej przyjaciele zajęli pierwsze miejsce w Fantasy Blood-shooting! Gratulujemy.
+**Narrator:** A nagroda?! Werble, werble…
+**Narrator:** Przycisk, który otwiera drogę do najwspanialszej atrakcji w całym La Manchalandzie~!
+**Narrator:** Główna atrakcja La Manchalandu, na którą mogą wejść tylko dzielni poszukiwacze przygód! Haunted: Bloody Mary!
+**Dante:** To pewnie urządzenie, które otwiera przejście do następnej strefy…
+**Heathcliff:** Ale że tak… tak łatwo dają to wcisnąć? Jeszcze podstawiają przycisk pod nos?
+**Hugo:** Ale według informacji, które kupiłem…
+**Hugo:** …szansa, że ktoś wejdzie do Strefy 1 i wyjdzie z niej żywy, wynosi jakieś 25%. Niewysoka… ale też nie taka znowu niska.
+**Hugo:** A my przebiliśmy się mimo tych szans i możemy wcisnąć przycisk!
+**Ishmael:** Kupił pan informacje…? Co to znaczy?
+**Ishmael:** Że oprócz tego, co usłyszeliśmy na odprawie, były jeszcze inne zeznania ocalałych?
+**Hugo:** Ha, ha… Ale z was nowicjusze, o niczym nie macie pojęcia…
+**Hugo:** Czemu Fikserzy, którzy przeżyli La Manchaland, mieliby grzecznie oddawać cenne informacje Stowarzyszeniu Hana?
+**Hugo:** Wiadomo, że przydatne i wartościowe informacje sprzedaje się po cichu nielicznym.
+**Hugo:** Powiedzieli mi, że żeby uruchomić urządzenie w Strefie 1, trzeba wybić wszystkie Bukłaki Krwi w tej atrakcji i zająć pierwsze miejsce.
+**Outis:** …Czemu nie powiedziałeś tego wcześniej?
+**Hugo:** P… po prostu potrzebowaliśmy czasu, żeby nabrać do siebie zaufania…
+**Rodion:** No, ja to rozumiem. Pewnie słono za nie zapłaciłeś~
+**Hugo:** N-no właśnie… Uff.
+**Gregor:** Tylko że… czy kiedykolwiek zadanie poszło nam tak gładko?
+**Dante:** Czyli jak wciśniemy przycisk, to w tej strefie mamy już wszystko z głowy?
+To z pewnością podejrzane, ale… co innego możemy zrobić, jeśli nie go wcisnąć?
+**Sinclair:** Patrząc na to z dobrej strony… dzięki temu szybko wyjdziemy ze Strefy 1 i dołączymy do pozostałych.
+**Meursault:** Informacje o Krwiopijcach i Bukłakach Krwi nie są powszechne.
+**Meursault:** Ktoś nieobeznany, biorąc tu udział w zawodach w eliminowaniu jak największej liczby Bukłaków w wyznaczonym czasie, mógłby mieć trudność z zajęciem pierwszego miejsca.
+**Gregor:** Hmm… To też ma sens.
+**Outis:** Słuchaj, wyśpiewaj grzecznie resztę informacji. Zaufania chyba już nabraliśmy dość.
+Outis przycisnęła Huga groźbą, którą nazwała zaufaniem.
+**Hugo:** Eee… no… hmm…
+**Hugo:** Gdzieś tu są trzy sztuki Krwiopijców, na które za nic nie wolno się natknąć.
+**Hugo:** Mówią na nich Krwiopijcy-zarządcy. Jak się chce zwiększyć szanse na przeżycie, to tych trzech koniecznie trzeba unikać… tak mówili.
+**Hugo:** Podobno w każdej strefie jest po jednym. Ale w warunkach nigdzie nie było, że ich też trzeba zabić, bo z obławą na La Manchaland nie mają nic wspólnego… chyba…
+**Hugo:** Więc najlepiej się na nich nie natknąć, wystarczy szybko wcisnąć przycisk i…
+**Don Quixote:** Nie mogę na to przystać, o Fikserze.
+**Hugo:** Y-yyy…?
+**Don Quixote:** Czyż niewinni goście nie cierpią tu i teraz?
+**Don Quixote:** Słuszną powinnością jest pokonać wszystkich trzech Krwiopijców, co tym miejscem zarządzają, i kazać im zapłacić za zbrodnie!
+**Hugo:** …Matko, powstrzymajcie ją jakoś! To przecież wasza przyjaciółka…
+**Gregor:** Gdyby dało się ją powstrzymać, toby było pięknie.
+**Don Quixote:** Wyjdź, nikczemny Krwiopijco! Ja, Don Quixote, własnoręcznie z tobą skończę!
+**Rodion:** Hmm~ A może ci trzej Krwiopijcy mają jakieś znaki szczególne?
+**Hugo:** Ugh… za tę informację dałem aż dwa miliony ahn…
+**Ryōshū:** …
+**Hugo:** Najbardziej strojne maski…
+**???:** Pfu, ha, ha, ha, ha!!
+**???:** Ależ zabawa, najlepsza w całym tygodniu.
+**Hugo:** Krwiopijcy-zarządcy noszą najbardziej strojne maski w swojej strefie…
+**Ryōshū:** Zapach krwi tej gnidy też musi być strojny.
+**???:** Kto z was to Don Quixote? Bo wiecie, od dłuższego czasu coś mi wzrok szwankuje!
+**Hong Lu:** W samą porę się pani pojawiła.
+**Hugo:** …Eee.
+**???:** Nie słyszycie? Pytam, kim jest “Don Quixote”, zwycięzca mojej atrakcji?
+**Hugo:** Ma… ma… maska…
+**???:** Jak mi powiecie, resztę puszczę. Wciśniecie przycisk i pójdziecie do następnej strefy.
+**???:** Wystarczy, że powiecie, kto z was to Don Quixote… no!
+**Don Quixote:** Ja…
+**Hugo:** T… to ona!
+Zanim Don Quixote zdążyła odpowiedzieć, Hugo szybko krzyknął.
+Zupełnie inaczej niż przedtem, gdy mówił powoli i się ociągał.
+**Hugo:** T… to wystarczy, tak? Mogę wcisnąć przycisk, tak?
+**Hugo:** Ha… ha, ha… Fikser, który uruchomi urządzenie w strefie, dostaje przy rozliczeniu nagrody półtora raza więcej!
+**Ryōshū:** …Ha.
+**Ryōshū:** No to wciśnij. Przycisk.
+Zanim ktokolwiek zdążył ją powstrzymać, Ryōshū machnęła ostrą pochwą i odcięła mu dłonie.
+**Hugo:** Ugh… aaagh…
+**Don Quixote:** Wa-waćpanno Ryōshū! Cóż ty czynisz?! Podnosić miecz na towarzysza!
+**Ryōshū:** Nigdy nie uważałam tego matoła za towarzysza.
+**Dante:** Don Quixote, on chciał cię sprzedać.
+**Don Quixote:** T-to prawda, jednakowoż…
+**Ryōshū:** Od początku śmierdział zdrajcą… Liczyłam, że chociaż metodą wykaże się oryginalnością.
+**Ryōshū:** Taki tani banał… nie do zniesienia.
+**Dante:** …Czyli gdyby było ciekawie, pozwoliłabyś mu?
+**???:** Pff… Ha, ha, ha, ha, ha, ha!
+**???:** Skąd wiedziałaś? Ja sama chciałam go zabić! Jak mogłabym pozwolić, żeby ktoś, kto przyszedł w tak nieeleganckim stroju, ot tak wcisnął przycisk w naszej strefie!
+**Don Quixote:** …
+**???:** Więc… to ty jesteś Don Quixote? Ta Don Quixote, która wygrała moją zabawę?
+**Don Quixote:** Owszem.
+**???:** …Jak…
+**???:** Jak zdobyłaś pierwsze miejsce?
+**Don Quixote:** By ocalić tłumy ludzi uwięzionych tu w niedoli i rozprawić się ze złoczyńcą takim jak ty, wybiłam ich do nogi!
+**???:** Ha… ha, ha… ha…
+**Don Quixote:** Czemuż… czemuż wciąż tak się śmiejesz?
+**???:** Ach… bo tak się cieszę.
+**???:** I jak było? Moja atrakcja jest najfajniejsza, prawda? Właściwie chciałam dodać tam więcej ozdób, a do strojów doszyć więcej koronek, ale zabrakło czasu.
+**???:** Nasze Bukłaki Krwi muszę przebierać sama, jednego po drugim, a skomplikowane stroje wszystkie się drą, wyobrażasz sobie?
+**Don Quixote:** Gładko ci idzie plecenie okropieństw… Nie przybyłam tu dla zabawy.
+**Don Quixote:** Przybyłam, by rozprawić się z La Manchalandem, co porywa ludzi! I wymierzyć karę wszystkim tym okrutnym łotrom!
+**???:** Ale! Czemu nie przyszłaś w stroju, który ci uszyłam?
+**???:** To strasznie nieuprzejme! Skoro miałaś przyjść się bawić do mojej strefy, trzeba się było porządniej ubrać.
+**Gregor:** Co jest, od początku mam wrażenie, że ta rozmowa zupełnie się nie klei…?
+**Ishmael:** Ona chyba ma nie po kolei w głowie, szybko ją załatwmy…
+**???:** Ha, ha, ha! Tobie pasowałaby sukienka do kankana i buciki z kokardkami! Ja naprawdę umiem cię tak wystroić, że będzie ci pasować!
+
+*— Po walce —*
+
+**???:** Swoją drogą…
+**???:** Przyszli goście… a ja się porządnie nie przywitałam… prawda…?
+**Sinclair:** Ugh…
+**Dante:** Maska…
 **Don Quixote:** …!
-**???:** I have to be courteous... It's impolite to wear a mask in front of our guests...
-**Ryōshū:** …….
+**???:** Trzeba być uprzejmym… a przy gościach uprzejmie jest zdjąć maskę…
+**Ryōshū:** …
 **Dante:** …!
-The face hidden behind the mask... was bloody and mangled. To the point where it felt wrong to look at her in that state.
-**???:** Wh... no, don't look! Don't look at me like that!
-**???:** If you're going to kill me, at least kill me with my mask on, please? I know you will. I know you will! What's a little favor between you and me?
-The Bloodfiend's unmasked eyes glowered intensely at Don Quixote as she pleaded.
-As Don Quixote stood there, stunned by the sheer intensity of the screeching Bloodfiend, a slow voice began to echo from the void.
-**???:** The Barber used to enjoy wearing cuter, prettier masks. Something with more charm, more elaborate design.
-**???:** She thought these terrifying, rough masks only served to scare people.
-**???:** Perhaps she believed that it was only fair that she wore a prettier mask, now that her face was shrouded.
+Twarz, którą zasłaniała maska… była tak rozszarpana, że samo patrzenie budziło żałość.
+**???:** A… nie, nie patrz! Mówię, nie patrz tak na mnie!
+**???:** Jak już masz mnie zabić, to włóż mi maskę i dopiero wtedy zabij! Chyba tyle możesz dla mnie zrobić, w końcu coś nas łączy!
+Krwiopijca bez maski wbijał w Don Quixote złowrogi wzrok.
+Gdy Don Quixote zawahała się, słysząc ten rozpaczliwy wrzask, z pustej przestrzeni dobiegł powolny głos.
+**???:** Dawniej Balwierz lubiła ładniejsze, bardziej strojne maski.
+**???:** Mawiała, że takie toporne, straszne maski tylko płoszą innych.
+**???:** Może sądziła, że skoro zasłania twarz, to dla równowagi powinna wyglądać tym piękniej?
 **Dante:** …!
-**Outis:** ... That individual is wearing a mask as well, Executive Manager. We must stay alert.
-**Sinclair:** But... isn't there just one overseer Bloodfiend for every Area...?
-**Sinclair:** Maybe he's from a different Area? But why would he...
-**Outis:** Tsk, we should've gotten more intel out of the traitor before he betrayed us...
-**Heathcliff:** Shite... a little much, innit? Two bigwig Bloodfiends right by the entrance, seriously?
-**???:** Mhm, certainly. It appears to me that you are all rather spent from the struggle against the Barber here.
-**???:** Then allow me to make a proposition.
-**???:** You have gone there and back again on all kinds of adventures, yet I am but a mere guide and a greeter here at La Manchaland, a place of blossoming smiles and dreams.
-**???:** So I will gladly open the path for you...
-**???:** ... should you promise to tell me all about your wonderful adventures. So that you may find the prize you seek.
-**???:** So that you may not lose your way this time.
-**Dante:** What...?
-**???:** However, if that is not what you seek, well... why else would you be slaughtering scores of Bloodfiends here now?
-The masked Bloodfiend in blue, who suddenly appeared here...
-**Don Quixote:** …….
-... was clearly speaking to Don Quixote, and only Don Quixote.
-**Don Quixote:** Forsooth, many a great adventure have I undertaken—so many that to recount them all would parch my throat before the tale's end.
-**Don Quixote:** ... Yet thy trickery shan't fool me! While the treasure is of great worth, my true purpose here is to vanquish wicked Bloodfiends such as thee!
-**Don Quixote:** I, Don Quixote! Shan't compromise with villains!
-**???:** Ha ha... I had a feeling you would say that. But that won't do.
-**???:** You have to share it with everyone, the most wondrous adventures of yours.
-**Don Quixote:** Wha—
-The masked Bloodfiend raises his staff, and Don Quixote's mouth shuts. As though a supernatural power was forcing its will on her movements.
-In that bizarre silence, her eyes shimmer quietly.
+**Outis:** …Tamten też nosi maskę, Kierowniku. Trzeba zachować ostrożność.
+**Sinclair:** Przecież miał być jeden Krwiopijca-zarządca na strefę…?
+**Sinclair:** Może to Krwiopijca z innej strefy? Ale czemu akurat teraz…
+**Outis:** Tsk, trzeba było wycisnąć z tego zdrajcy wszystkie przydatne informacje, zanim nas zdradził…
+**Heathcliff:** Cholera… Dwóch Krwiopijców-szefów już w pierwszej strefie, to chyba lekka przesada, nie?
+**???:** Hm, w rzeczy samej. Do tego państwo są już osłabieni walką z naszą Balwierz.
+**???:** To może zrobimy tak?
+**???:** Pani powróciła z niezliczonych przygód, ja zaś, jak pani widzi, jestem jedynie przewodnikiem, który wita gości tutaj, w La Manchalandzie, świecie pełnym uśmiechów szczęścia i marzeń.
+**???:** Gdy opowie mi pani o swoich wspaniałych przygodach…
+**???:** …bez oporu otworzę państwu drogę. Tam, gdzie jest skarb, którego państwo szukają.
+**???:** Żeby tym razem pani nie zabłądziła.
+**Dante:** Co…
+**???:** Bo inaczej nie zabijałaby tu pani dziesiątek Krwiopijców. Czyż nie?
+Słowa zamaskowanego, błękitnego Krwiopijcy, który nagle się pojawił…
+**Don Quixote:** …
+…aż nazbyt wyraźnie skierowane były tylko do Don Quixote.
+**Don Quixote:** Zaiste, odbyłam przygody tak wielkie, że język by mi skołowaciał, nim bym wszystkie opowiedziała. Lecz…
+**Don Quixote:** Nie próbuj tych sztuczek! Odnalezienie skarbu rzecz ważna, lecz przybyłam tu, by pokonać tak niegodziwych Krwiopijców jak ty!
+**Don Quixote:** Ja, Don Quixote! Nie pójdę na układy ze złoczyńcą!
+**???:** Ha, ha… Tak myślałem. Ale tak nie można.
+**???:** Musi pani bowiem opowiedzieć wszystkim o swoich przygodach, wspanialszych niż czyjekolwiek.
+**Don Quixote:** Cóż to ma…
+Gdy zamaskowany Krwiopijca unosi laskę, Don Quixote, jakby coś ją opętało, zamyka usta.
+W tej osobliwej atmosferze oczy Don Quixote cicho migoczą.
 
-### Etap 7-17 · W KTÓRYM CIĄGNĄ SIĘ LICZNE DAWNE PRZYGODY DON QUIXOTE
+### Etap 7-17 · Gdzie ciągnie się dalej opowieść o licznych dawnych przygodach Don Quixote
 
 *— Przed walką —*
 
@@ -1468,7 +1473,7 @@ In that bizarre silence, her eyes shimmer quietly.
 With a quick flick of his staff, the magician rapidly shifts and warps everything around us.
 [EP 1] - 'IN WHICH ARE RECOUNTED THE MOST WONDROUS ADVENTURES OF DON QUIXOTE'
 
-#### Where None Shall Tread
+#### Tam, gdzie nikt nie stąpa
 
 **Gregor:** Whuh?! W-what the hell?!
 **Dante:** G-Golden Bough resonance...?!
@@ -1480,7 +1485,7 @@ With a quick flick of his staff, the magician rapidly shifts and warps everythin
 **???:** Let's call it...
 **???:** ... The Hallowed Adventures of Don Quixote...
 **???:** ... and the Knight of the White Moon.
-**The Knight of the White Moon** (*???*): Ta-da.
+**Rycerz Białego Księżyca** (*???*): Ta-da.
 **Outis:** The Knight of the White Moon? Is that who you really are?
 **???:** Ha ha, of course not. I must apologize for my delayed introduction.
 **Sansón:** My name is Sansón, and I will be your guide on your visit here at La Manchaland. 'The Knight of the White Moon' is nothing more than a role I play.
@@ -1493,7 +1498,7 @@ With a quick flick of his staff, the magician rapidly shifts and warps everythin
 **Sinclair:** M-me?
 Sinclair held his forehead for a moment, then looked at his changed appearance in confusion.
 But that did not last.
-**Sinclair:** …….
+**Sinclair:** …
 **Dante:** Even Sinclair's gotten... quiet. Like something's controlling his mind.
 **Faust:** It appears that they have become like 'actors' on a stage. As long as that individual is talking, they cannot break character.
 **Rodion:** W-woah, is this safe?!
@@ -1530,14 +1535,14 @@ Thinking back, we've never actually given much attention to Don Quixote's storie
 **Sansón:** In this tale, we look at but one of many, many adventures of Don Quixote.
 **Sansón:** Through the journey, the great adventurer Don Quixote visited many villages.
 
-#### Shepherds' Village
+#### Wioska Owczych Pastwisk
 
 **Sansón:** And, eventually, the adventurer arrived at a village of shepherds.
 **Don Quixote:** A village of shepherds, indeed...
 **Don Quixote:** Upon my arrival I could see plainly that the village was routinely terrorized by a band of highwaymen and raiders. Verily, I could see the palpable fear worn on the faces of the villagers. Thus, I inquired one of them to learn of what plagued them so.
 **Rodion:** "Oh, my...! You must be the brave and famous adventurer Don Quixote! Please, deliver us from pain, milord."
 **Don Quixote:** "Alack for woe! The wicked caitiffs—the bandits—fell upon thy village!"
-**Don Quixote:** …….
+**Don Quixote:** …
 **Don Quixote:** "I, Don Quixote, shan't let pass this plain villainy and bullying unanswered!"
 **Don Quixote:** "Worry thee not, for I promise thee on all that is I, that I shall rout the no-good bandits from thy village!"
 **Rodion:** "But... there's too many for you to defeat all on your own, dear adventurer!"
@@ -1585,13 +1590,13 @@ Still, if thou truly wishest to help, then...
 **Dante:** This memory... Was that... Don Quixote...?
 **Sansón:** Ah, can't have dead silence on the stage. Let's keep things moving and head on to the next tale, shall we?
 
-### Etap 7-18 · O WYPRAWIE PO HEŁM MAMBRINA ORAZ ROZDANYCH ROLACH
+### Etap 7-18 · O przygodzie zdobycia hełmu Mambryna i o rozdanych rolach
 
 *— Przed walką —*
 
 [EP 3] - 'IN WHICH IS RECOUNTED THE MATTER OF DON QUIXOTE AND THE HELMET'
 
-#### Shepherds' Village
+#### Wioska Owczych Pastwisk
 
 **Sansón:** Thus continues the adventures of Don Quixote.
 **Gregor:** "That 'Relic' or whatever it is... is it even real? What if those bastards were lying to us?"
@@ -1601,11 +1606,11 @@ Still, if thou truly wishest to help, then...
 **Outis:** “…….”
 **Outis:** "If yer' lookin' for that... absol.. incan... whatever helmet, ye might wanna go up that little hill over yonder, walk along the trail all the way into the cave, and keep goin' deeper 'till ye find the helm. At least that's what folks say out 'ere, milord."
 
-#### Before the Cave
+#### Przed jaskinią
 
 **Don Quixote:** "Very well! Then I shall march to that cave posthaste!"
 
-#### Cave's Deepest Fathoms
+#### Najgłębsze trzewia jaskini
 
 **Don Quixote:** Thus, Rocinante and I journeyed to that cave in search of that legendary helm. 'Twasn't easy, forsooth. One of trials that which dared to stand in our path was a big, scary bear...
 **Heathcliff:** "G-grrr..."
@@ -1630,7 +1635,7 @@ Oh, please. Where is the fun in that? We shall battle this fell beast like... ..
 **Ishmael:** Or she would persistently nag us about our own adventures.
 **Dante:** ... I'm not sure. Let's keep listening.
 
-### Etap 7-19 · O ROZWAŻNEJ ROZMOWIE KIEROWNIKA Z ILUZJONISTĄ
+### Etap 7-19 · O roztropnej rozmowie z Kierownikiem i o sztukmistrzu
 
 *— Przed walką —*
 
@@ -1641,7 +1646,7 @@ Oh, please. Where is the fun in that? We shall battle this fell beast like... ..
 **Gregor:** I know this sounds absurd, but I clearly remember transforming into a horse. Then, a pair of running shoes, somehow. But I was still myself up here. Strange...
 **Sansón:** Ah, how wonderful was that story, hm? I like this one much more than the juvenile, naive story of peace and happiness between humans and Bloodfiends that this place has to tell.
 **Sansón:** So, where did you place that precious helm? If I had such a priceless artifact myself, I would be wearing it on my head every single day.
-**Don Quixote:** …….
+**Don Quixote:** …
 **Don Quixote:** ... Tragically, the helm ill fit my head. I had no choice but to leave it in mine warehouse.
 **Don Quixote:** Most likely...
 **Sansón:** Shame, shame. Why did you not keep a close eye on something so important, something you had to go through so much to claim?
@@ -1659,7 +1664,7 @@ Don Quixote's rage resumed just as the story ended, but she was still stuck in p
 **Gregor:** Maybe it has something to do with that Bloodfiend's... special ability?
 **Faust:** It may be that he took advantage of La Manchaland's Golden Bough resonating with a certain Sinner among us... and inserted his own power there to cause this phenomenon.
 **Dante:** We should... probably steer clear of that Bloodfiend...
-**Faust:** …….
+**Faust:** …
 **Dante:** Faust...
 We can't continue this story. We shouldn't.
 I didn't have the courage to tell them what I've been thinking this whole time.
@@ -1677,7 +1682,7 @@ Once the button was pressed, a low rumble emanated from around us...
 And a large passageway slowly emerged before us, like gargantuan parts of a great machine ponderously clicking into place.
 **Don Quixote:** Ho! Let us hasten to the subsequent canto of this epic!
 
-### Etap 7-20 · W KTÓRYM GRZESZNICY DZIELĄ SIĘ WRAŻENIAMI Z NAWIEDZONEGO DOMU
+### Etap 7-20 · Gdzie Grzesznicy dalej dzielą się wrażeniami z nawiedzonego domu
 
 *— Przed walką —*
 
@@ -1691,7 +1696,7 @@ Thus, silence your prattling and resume the preparations; let us leave posthaste
 …….
 Since when was Rocinante given the gift of speech?
 
-#### La Manchaland, Area 2
+#### La Manchaland, Strefa 2
 
 While we had our reservations, we took the path Sansón opened for us and made it to the next Area.
 **Sinclair:** I'm worried about Xichun and the other Fixers. They were assigned Area 2, right? I hope they're alright...
@@ -1721,12 +1726,12 @@ Unlike Area 1, which was extremely gaudy and overtly decorated...
 **Rodion:** Well... he was a pretty weird Bloodfiend.
 **Sinclair:** R-right? And... I couldn't quite tell what it was, but there was something familiar about him...
 **Rodion:** Something familiar? Hm, I guess he did seem kinda similar to Ryōshū, in that artsy-fartsy way.
-**Ryōshū:** …….
+**Ryōshū:** …
 Ryōshū quietly let out a cloud of smoke. It briefly lingered midair before turning into a bizarre shape.
 **Sinclair:** T-that's cute... is that a cat-shaped plume?
 **Ryōshū:** Hoo... It's you. Weeping and sniveling.
 **Ryōshū:** An expression of the consequences, should you mistranslate me in the future.
-**Dante:** …….
+**Dante:** …
 **Gregor:** Ooh...? Huh, this place is pretty neat.
 **Dante:** Ooh, what is it?
 **Gregor:** Look here, on the map. They have an infirmary.
@@ -1765,7 +1770,7 @@ Then let me…
 ... grant you the will to live.
 The family I shall grant you will forever be by your side. Come with me.
 
-### Etap 7-21 · O PRZYGODZIE GRZESZNIKÓW W PRZYBYTKU „NAWIEDZONA KRWAWA MARY”, CO DO KTÓREGO NIE WIADOMO, CZY JEST DOMEM DUCHÓW, CZY SIEDLISKIEM KRWIOŻERCÓW
+### Etap 7-21 · O przygodzie Grzeszników, którzy natknęli się na ‘Haunted: Bloody Mary’, nie wiedząc, czy to nawiedzony dom, czy siedziba Krwiopijców
 
 *— Przed walką —*
 
@@ -1774,7 +1779,7 @@ The family I shall grant you will forever be by your side. Come with me.
 **Sinclair:** It's been so long since I visited one of these haunted mansions... The last time I was at a place like this, I thought when the next time came I'd be here with my family again. Not... all on my own like this...
 **Rodion:** All on your own? C'mon, kiddo... You're here with your coworkers~
 **Heathcliff:** Ahm. Coworkers who are... kinda like family, innit?
-**Ryōshū:** …….
+**Ryōshū:** …
 **Outis:** Enough chit-chat. Everyone, direct your attention to the floor. There's something there.
 **Outis:** ... Yes, there are numerous signs of battle. Just as I expected.
 **Yi Sang:** A stench, this miasma of rot fills my lungs... it has been some time since the battle took place.
@@ -1797,15 +1802,15 @@ From what we could deduce from the remaining part of the portrait, it was likely
 **Narrator:** I missed a line, you say? What... ah, I see.
 **Narrator:** Ahm, ahm. Let the fire of courage light your way in this adventure of cold, bone-chilling fear.
 **Ishmael:** The tour must start somewhere around here... Hm. That mirror's gotta be where the Bloodfiends used to hide to shock their guests. And look, that ceiling panel's slightly ajar. That's probably where—
-**Angry Bloodfiend** (*La Manchaland*): Keeeeeh! I hate smartasses who can't keep their mouths shut! Stop explaining things!
+**Rozgniewany Krwiopijca** (*La Manchaland*): Keeeeeh! I hate smartasses who can't keep their mouths shut! Stop explaining things!
 **Sinclair:** HEEAAAAGH!!!!!
 **Heathcliff:** Bloody hell!
 **Dante:** Huh, she was right...
-**Angry Bloodfiend:** Don't you understand that the real fun of Haunted: Bloody Mary is walking into a scare knowing that it's going to happen?! Why can't you just be a good guest?!
+**Rozgniewany Krwiopijca:** Don't you understand that the real fun of Haunted: Bloody Mary is walking into a scare knowing that it's going to happen?! Why can't you just be a good guest?!
 **Ishmael:** Sorry, I'm just not that nice.
-**Angry Bloodfiend:** We were just going to let you through, but... she's really getting on my nerves!
+**Rozgniewany Krwiopijca:** We were just going to let you through, but... she's really getting on my nerves!
 
-### Etap 7-22 · O UKRYTYCH KRWIOŻERCACH ORAZ FIKSERACH, KTÓRZY PRZESZLI TĘDY PIERWSI
+### Etap 7-22 · O ukrytych Krwiopijcach i Fikserach, którzy przeszli tędy przed nami
 
 *— Przed walką —*
 
@@ -1816,32 +1821,32 @@ From what we could deduce from the remaining part of the portrait, it was likely
 **Ryōshū:** No. There's more.
 **Ryōshū:** Trembling rats inside that coffin. They lack even a morsel of shame.
 We opened the coffin Ryōshū singled out...
-**Surprised Bloodfiend** (*La Manchaland*): Gah! Holy shit!
+**Zaskoczony Krwiopijca** (*La Manchaland*): Gah! Holy shit!
 ... and several Bloodfiends came tumbling out.
 **Gregor:** L-look who's talking...
 **Dante:** ... Ryōshū, can you see through walls, by any chance?
 **Ryōshū:** I only smelled their dirty cowardice.
-**Surprised Bloodfiend:** ... Did... did they leave?
+**Zaskoczony Krwiopijca:** ... Did... did they leave?
 **Hong Lu:** Who do you mean by 'they'?
-**Surprised Bloodfiend:** The monsters who came to hunt us... those... bastards going around smashing our rides and attractions...
+**Zaskoczony Krwiopijca:** The monsters who came to hunt us... those... bastards going around smashing our rides and attractions...
 **Hong Lu:** Ohh~ I think I know who you're talking about. Did they make it safely past this attraction?
-**Surprised Bloodfiend:** Probably...?
+**Zaskoczony Krwiopijca:** Probably...?
 **Outis:** You didn't get a good look at them?
-**Surprised Bloodfiend:** We had no choice. Our roles were to jump out and scare people during the 'The Banquet with Bloodfiends' scene, but... we stayed put in here because they were even scarier...
-**Surprised Bloodfiend:** Th-the visitors used to scream and run when we'd jump out of these coffins... They really, really loved it... We even took pictures with them once they were done with the attraction...
-**Surprised Bloodfiend:** Hey, guys... wanna know something cool? We're running an event where we'll take a free commemorative picture with you for only 400ml of blood. How's that, how's that? Don't ya wanna leave a picture of this spoooooky experience?
-**Surprised Bloodfiend:** 400ml is nothing, right? It's just a little trickle of blood with no danger to your health. I even heard that you humans have to draw blood once in a while anyway to renew your blood supply and keep things fresh and healthy. You all wanna live long, healthy lives, don't you? I betcha do!
+**Zaskoczony Krwiopijca:** We had no choice. Our roles were to jump out and scare people during the 'The Banquet with Bloodfiends' scene, but... we stayed put in here because they were even scarier...
+**Zaskoczony Krwiopijca:** Th-the visitors used to scream and run when we'd jump out of these coffins... They really, really loved it... We even took pictures with them once they were done with the attraction...
+**Zaskoczony Krwiopijca:** Hey, guys... wanna know something cool? We're running an event where we'll take a free commemorative picture with you for only 400ml of blood. How's that, how's that? Don't ya wanna leave a picture of this spoooooky experience?
+**Zaskoczony Krwiopijca:** 400ml is nothing, right? It's just a little trickle of blood with no danger to your health. I even heard that you humans have to draw blood once in a while anyway to renew your blood supply and keep things fresh and healthy. You all wanna live long, healthy lives, don't you? I betcha do!
 **Heathcliff:** Mate, you serious...?
-**Surprised Bloodfiend:** Heeugh! No, no. I'm sorry. I won't drink your blood. Not even a drop. I... I didn't want to be a part of that plan anyway... I just wanted to get out of here.
-**Surprised Bloodfiend:** ... That reminds me. I wonder what happened to the one who managed to escape? I should've run away too, when I had the chance...
-**Dante:** …….
+**Zaskoczony Krwiopijca:** Heeugh! No, no. I'm sorry. I won't drink your blood. Not even a drop. I... I didn't want to be a part of that plan anyway... I just wanted to get out of here.
+**Zaskoczony Krwiopijca:** ... That reminds me. I wonder what happened to the one who managed to escape? I should've run away too, when I had the chance...
+**Dante:** …
 **Faust:** It is likely that he is referring to Cassetti.
-**Surprised Bloodfiend:** But... would outside be any better? How will I live on? Hiding in sewers like rats... hiding from humans...?
-**Surprised Bloodfiend:** I don't want that life... no, but this place is also just... so... ahh...
-**Surprised Bloodfiend:** We're cornered... there's nothing we can do! We have no options left! It's either die or live a life worse than dying...!
-**Surprised Bloodfiend:** This accursed La Manchaland!
+**Zaskoczony Krwiopijca:** But... would outside be any better? How will I live on? Hiding in sewers like rats... hiding from humans...?
+**Zaskoczony Krwiopijca:** I don't want that life... no, but this place is also just... so... ahh...
+**Zaskoczony Krwiopijca:** We're cornered... there's nothing we can do! We have no options left! It's either die or live a life worse than dying...!
+**Zaskoczony Krwiopijca:** This accursed La Manchaland!
 
-### Etap 7-23 · W KTÓRYM OPOWIEDZIANA ZOSTAJE HISTORIA „SAMOTNY KRÓL I NIEGDYŚ SZCZĘŚLIWA RODZINA”
+### Etap 7-23 · Gdzie się opowiada \<O królu, co był samotny, i rodzinie, co była szczęśliwa>
 
 *— Przed walką —*
 
@@ -1895,7 +1900,7 @@ The voice beyond the speaker began with a hint of excitement, as though he'd bee
 **Narrator:** So I ask: why must we repent for our happiness?
 **Sinclair:** There were so many mentions of 'family'... What do you suppose he's trying to say?
 **Ryōshū:** A load of shit, that's what.
-**Heathcliff:** …….
+**Heathcliff:** …
 **Hong Lu:** How interesting. I wonder if that family ever had real happiness to begin with?
 While everyone else found themselves rendered speechless by this gloomy tale, Hong Lu did not hesitate to share his thoughts as though it was just another lighthearted tale.
 **Hong Lu:** Ah, look; I see the exit sign over there. Looks like this is where the attraction ends?
@@ -1911,44 +1916,44 @@ There was a sign on the wall with instructions written in bolded letters.
 **Don Quixote:** ... Nay.
 **Don Quixote:** Nothing but wicked trickery, all.
 
-### Etap 7-24 · O KAJĄCYCH SIĘ KRWIOŻERCACH I OSOBLIWEJ ANKIECIE
+### Etap 7-24 · O skruszonych Krwiopijcach i dziwacznej ankiecie
 
 *— Przed walką —*
 
-#### Confessional
+#### Konfesjonał
 
 After a short journey, we came upon a quiet and solemn-looking room.
 And in front of it stood...
-**Praying Bloodfiend** (*La Manchaland*): …….
+**Modlący się Krwiopijca** (*La Manchaland*): …
 ... a group of Bloodfiends, looking at us in anticipation.
 But they all appeared to have gone through their share of battles. Many of them appeared injured and out of breath, clearly exhausted.
-**Praying Bloodfiend:** Are you here for the consul... excuse me. For the confession?
+**Modlący się Krwiopijca:** Are you here for the consul... excuse me. For the confession?
 **Outis:** Confession? What are you talking about?
-**Praying Bloodfiend:** Within this room is the one who forgives our sins.
-**Praying Bloodfiend:** But before you enter... take a deep breath. And please, give an honest answer to my questions.
-**Praying Bloodfiend:** First. How intense is your desire for blood today?
-**Praying Bloodfiend:** One for "a lot". Two for "mildly". Three for "somewhat". Four for "Intensely, unbearably". Five for "It is driving me insane". Six for "It's killing me".
+**Modlący się Krwiopijca:** Within this room is the one who forgives our sins.
+**Modlący się Krwiopijca:** But before you enter... take a deep breath. And please, give an honest answer to my questions.
+**Modlący się Krwiopijca:** First. How intense is your desire for blood today?
+**Modlący się Krwiopijca:** One for "a lot". Two for "mildly". Three for "somewhat". Four for "Intensely, unbearably". Five for "It is driving me insane". Six for "It's killing me".
 **Rodion:** ... This one kinda seems out of it, too.
 **Don Quixote:** Whatever nonsense art thou speaking of? 'Tis none, of course!
-**Praying Bloodfiend:** Then here's my second question. Did you consume your hemobar today? One for "yes", and two for "no".
+**Modlący się Krwiopijca:** Then here's my second question. Did you consume your hemobar today? One for "yes", and two for "no".
 **Sinclair:** Wai—
-**Praying Bloodfiend:** DON'T! Don't Cut me off! You must answer all of these questions to be granted audience with the Priest.
-**Praying Bloodfiend:** If you have not consumed a hemobar today, then please explain your reasoning.
-**Praying Bloodfiend:** ... Dammit, isn't it obvious?! It tastes like shit! Even sucking blood from an insect would taste better than that! You'd agree, wouldn't you? Huh?!
+**Modlący się Krwiopijca:** DON'T! Don't Cut me off! You must answer all of these questions to be granted audience with the Priest.
+**Modlący się Krwiopijca:** If you have not consumed a hemobar today, then please explain your reasoning.
+**Modlący się Krwiopijca:** ... Dammit, isn't it obvious?! It tastes like shit! Even sucking blood from an insect would taste better than that! You'd agree, wouldn't you? Huh?!
 **Rodion:** Oh, boy...
 **Dante:** Guys... get ready.
-**Praying Bloodfiend:** Last question: did you feel the parchedness in your throat when you looked at a human today? Say yes, no, yes, no, YES, NO. YES, NO. YES YES YES YESYESYESYESSSSS!!!
-**Praying Bloodfiend:** YES! ALWAYS! LIKE I'M ABOUT TO GO INSANE! No, actually, not really. Not even for a moment.
+**Modlący się Krwiopijca:** Last question: did you feel the parchedness in your throat when you looked at a human today? Say yes, no, yes, no, YES, NO. YES, NO. YES YES YES YESYESYESYESSSSS!!!
+**Modlący się Krwiopijca:** YES! ALWAYS! LIKE I'M ABOUT TO GO INSANE! No, actually, not really. Not even for a moment.
 
 *— Po walce —*
 
-**Praying Bloodfiend** (*La Manchaland*): Ahh...
-**Praying Bloodfiend:** I have sinned. I have sinned once again today, I confess...
-**Praying Bloodfiend:** Take... take me to the Priest... They said it's all going to be okay if I visit the Priest when I feel the thirst... They said...
+**Modlący się Krwiopijca** (*La Manchaland*): Ach…
+**Modlący się Krwiopijca:** I have sinned. I have sinned once again today, I confess...
+**Modlący się Krwiopijca:** Take... take me to the Priest... They said it's all going to be okay if I visit the Priest when I feel the thirst... They said...
 **Ishmael:** So that Priest is... in there, right?
-**Praying Bloodfiend:** You're going to have to wait your turn... the other... ones sought the Priest too... Must've been sinners as well...
-**Praying Bloodfiend:** So... there might be a... queue...
-**Praying Bloodfiend:** Oh, the Priest... gladly... ...ing the sins in our stead...
+**Modlący się Krwiopijca:** You're going to have to wait your turn... the other... ones sought the Priest too... Must've been sinners as well...
+**Modlący się Krwiopijca:** So... there might be a... queue...
+**Modlący się Krwiopijca:** Oh, the Priest... gladly... ...ing the sins in our stead...
 **Dante:** We should probably... check what's behind this door, right?
 **Don Quixote:** I shall take the vanguard, Manager Esquire!
 **Dante:** Woah...
@@ -1966,11 +1971,11 @@ It no longer served as a mask to hide his face.
 **Ryōshū:** This one... He's only a smoldering stub.
 **Ryōshū:** I could snuff out his embers with a gentle stomp.
 
-### Etap 7-25 · O TYM, JAK SANSÓN ZDRADZA Z GÓRY FAKT DOSTRZEGALNY DLA UWAŻNEGO OKA
+### Etap 7-25 · O tym, jak Sansón zdradza z góry prawdę, którą uważny widz i tak by dostrzegł
 
 *— Przed walką —*
 
-#### Confessional
+#### Konfesjonał
 
 **Jia Xichun** (*???*): Don't touch it. That thing is mine.
 Xichun and her men approached us, appearing to be in pristine condition compared to the Priest.
@@ -2068,7 +2073,7 @@ Sansón must be working his trickery again...
 **Sansón:** ... The Knight was the first one ever to match your strength. Correct?
 **Don Quixote:** Verily. The Knight was...
 
-#### A Certain Castle
+#### Pewien zamek
 
 **Don Quixote:** ... one of truly impressive might.
 **Heathcliff:** Shite, not again...
@@ -2095,11 +2100,11 @@ Sansón must be working his trickery again...
 **Sansón:** Hold on. Weren't you holding a lance, not a bladed sword?
 **Don Quixote:** ... 'Twas but a figure of speech!
 
-### Etap 7-26 · O ZAŻARTYM BOJU MIĘDZY RYCERZEM BIAŁEGO KSIĘŻYCA A DZIELNĄ DON QUIXOTE
+### Etap 7-26 · O zaciętym boju Rycerza Białego Księżyca z dzielną Don Quixote
 
 *— Przed walką —*
 
-#### A Certain Castle
+#### Pewien zamek
 
 **Don Quixote:** The duel, from its first clash to the last, was evenly matched, with no clear winner pulling ahead...
 **Don Quixote:** ... and every spectator's hands began to grow slick with anxious sweat.
@@ -2151,11 +2156,11 @@ Sansón must be working his trickery again...
 **Sansón:** Then did your wish come true, just as the Knight had so boldly proclaimed?
 **Don Quixote:** P... perchance...?
 
-### Etap 7-27 · O PRZEWIDYWALNYM ZAKOŃCZENIU SZTUKI SANSONA
+### Etap 7-27 · O przewidywalnym końcu przedstawienia Sansóna
 
 *— Przed walką —*
 
-#### Confessional
+#### Konfesjonał
 
 **Jia Xichun** (*???*): ... Do any of you know what technique he's using?
 **Jia Xichun:** I can't... move. Not even an inch.
@@ -2189,11 +2194,11 @@ With that, Sansón lightly flicked his staff against Jia Xichun's posse.
 And as the Sinners stood there in shock, he disappeared from our sight.
 Bloodbags and Bloodfiends begin to fill the void Sansón left behind...
 
-### Etap 7-28 · O PYTANIU JIA XICHUN ORAZ LETNICH ODPOWIEDZIACH GRZESZNIKÓW
+### Etap 7-28 · O wątpliwościach Jia Xichun i byle jakich odpowiedziach Grzeszników
 
 *— Przed walką —*
 
-#### Confessional
+#### Konfesjonał
 
 **Jia Xichun** (*???*): ... Who is he? He almost took out my entire faction with a single flick. We... we didn't even stand a chance.
 **Heathcliff:** That's what I'd like to know, lass.
@@ -2231,11 +2236,11 @@ He was protecting his men, yes, but... his primary concern seemed to be with the
 **Hong Lu:** Is that a compliment? Ha ha.
 **Jia Xichun:** It's an insult.
 
-### Etap 7-29 · O OBAWACH EMILA SINCLAIRA I ZŁUDZENIACH DON QUIXOTE
+### Etap 7-29 · O troskach Emila Sinclaira i złudzeniach Don Quixote
 
 *— Przed walką —*
 
-#### Confessional
+#### Konfesjonał
 
 **Heathcliff:** So... that bizarre Bloodfiend nabbed the Priest as well, eh?
 **Sinclair:** Considering that he's also the one who took the Barber from Area 1...
@@ -2298,11 +2303,11 @@ I'm sure everyone, including myself, remembered what happened after Guido's deat
 Don Quixote's tale of adventure continued through our entire journey to Area 3.
 ... Some Sinners and I did pay some attention to it, but we didn't find much of her story to be of any use.
 
-### Etap 7-30 · W KTÓRYM MOWA O TAŃCZĄCYCH KRWIOŻERCACH I WYSTAWNEJ PARADZIE
+### Etap 7-30 · Gdzie się opowiada o tańczących Krwiopijcach i wystawnej paradzie
 
 *— Przed walką —*
 
-#### Carnival Parade
+#### Karnawałowa parada
 
 The long parade, the end of which lay beyond my sight...
 ...may have appeared like a real festival, full of joy and celebration from a distance.
@@ -2314,23 +2319,23 @@ If the parade in question wasn't full of shambling Bloodbags and the terrified s
 **???:** ♬To the beat of upbeat drums♬
 **???:** ♬Without worries or concerns♬
 **???:** ♬Here at the grand Carnival of La Mancha (La Mancha!)♬
-**Captive Victim** (*La Manchaland*): H-help me, please...
+**Uwięziony człowiek** (*La Manchaland*): H-help me, please...
 **Outis:** ... What lies ahead?
-**Bloodfiend with a Parasol:** Aha! We've a new guest! Yes, we've been getting so, so many guests today~
-**Bloodfiend with a Parasol:** What lies ahead, you ask? Well, it's Dulcinea the beautiful, the Lady of the Parade!
+**Krwiopijca z parasolką:** Aha! We've a new guest! Yes, we've been getting so, so many guests today~
+**Krwiopijca z parasolką:** What lies ahead, you ask? Well, it's Dulcinea the beautiful, the Lady of the Parade!
 **Hong Lu:** Oh, have you met any other Fixers around?
 **Jia Xichun** (*???*): ... Brother, you still haven't learned to read the room? After all this time?
-**Bloodfiend with a Parasol** (*La Manchaland*): Only two possibilities here. They are either Bloodbagged and dancing with us here~
-**Bloodfiend with a Parasol:** ~ or killed the Bloodbags and made it to the front!
+**Krwiopijca z parasolką** (*La Manchaland*): Only two possibilities here. They are either Bloodbagged and dancing with us here~
+**Krwiopijca z parasolką:** ~ or killed the Bloodbags and made it to the front!
 **Ishmael:** Hm. Sounds like we should keep moving to the front, then.
-**Bloodfiend with a Parasol:** No, stay with us.
-**Bloodfiend with a Parasol:** Come on, stay with us and dance!
+**Krwiopijca z parasolką:** No, stay with us.
+**Krwiopijca z parasolką:** Come on, stay with us and dance!
 
-### Etap 7-32 · W KTÓRYM OPOWIEDZIANO O NIEWDZIĘCZNOŚCI CASSETTIEGO I ŻAŁOSNYCH SŁOWACH PIEŚNI
+### Etap 7-32 · Gdzie się opowiada o wyrodności Cassettiego i żałosnych słowach piosenki
 
 *— Przed walką —*
 
-#### Carnival Parade
+#### Karnawałowa parada
 
 We finally found a moment of respite from Bloodfiends...
 I looked toward Don Quixote for a moment before turning to Faust.
@@ -2354,27 +2359,27 @@ I had to know the answer to this question before moving forward.
 Of course, I had a whole mountain of questions to ask her.
 But the answers to those questions did not lie with Faust.
 **Dante:** Because what matters now is that we keep forging onward.
-**Bloodfiend holding a Parasol:** ♬I'm going insane♬ ♬From this burning thirst♬
-**Bloodfiend holding a Parasol:** ♬In the streets♬
-**Bloodfiend holding a Parasol:** Saunter SO MANY TASTY MORSELS FOR US!!
-**Bloodfiend holding a Parasol:** ♬As it tears♬ (My nails are falling off…!)
-**Bloodfiend holding a Parasol:** ♬As it cracks♬ (My hands... my face...!!!)
-**Bloodfiend with a Parasol:** ♬Keep smilin'♬ ♬With those lips♬
-**Bloodfiend with a Parasol:** I can't... I can't move my lips anymore... Stuck in a smile...
+**Krwiopijca trzymający parasolkę:** ♬I'm going insane♬ ♬From this burning thirst♬
+**Krwiopijca trzymający parasolkę:** ♬In the streets♬
+**Krwiopijca trzymający parasolkę:** Saunter SO MANY TASTY MORSELS FOR US!!
+**Krwiopijca trzymający parasolkę:** ♬As it tears♬ (My nails are falling off…!)
+**Krwiopijca trzymający parasolkę:** ♬As it cracks♬ (My hands... my face...!!!)
+**Krwiopijca z parasolką:** ♬Keep smilin'♬ ♬With those lips♬
+**Krwiopijca z parasolką:** I can't... I can't move my lips anymore... Stuck in a smile...
 **Ishmael:** The lyrics are...
 **Outis:** ... Yes. Getting increasingly depressing.
 
-### Etap 7-34 · O TYM, CO PRZYTRAFIŁO SIĘ PIĘKNEJ DULCYNEI I DON QUIXOTE
+### Etap 7-34 · O tym, co przytrafiło się pięknej Dulcynei i Don Quixote
 
 *— Przed walką —*
 
-#### Carnival Parade
+#### Karnawałowa parada
 
 ... The highlight of the Parade must be near. The song changes once again.
-**Bloodfiend holding a Parasol:** ♬And we built it♬ ♬Our very own♬ (Happy kingdom!)
-**Bloodfiend holding a Parasol:** ♬Say goodbye♬ ♬to pain♬(Rest well, O Father!)
-**Bloodfiend holding a Parasol:** ♬All be jolly now♬ ♬At this kingdom of joy♬
-**Bloodfiend holding a Parasol:** ♬At La Manchaland♬ (Come one, come all!)
+**Krwiopijca trzymający parasolkę:** ♬And we built it♬ ♬Our very own♬ (Happy kingdom!)
+**Krwiopijca trzymający parasolkę:** ♬Say goodbye♬ ♬to pain♬(Rest well, O Father!)
+**Krwiopijca trzymający parasolkę:** ♬All be jolly now♬ ♬At this kingdom of joy♬
+**Krwiopijca trzymający parasolkę:** ♬At La Manchaland♬ (Come one, come all!)
 **Dante:** Is she... Dulcinea...?
 Underneath the garish, violet parasol she stood.
 And under her feet squirmed someone, slowly dying, ensnared in this bizarre spectacle.
@@ -2440,11 +2445,11 @@ She looks away into the distance, staring into the times of the far past, then c
 **Dulcynea:** Those twinkling, innocent eyes.
 **Dulcynea:** I hate them still.
 
-### Etap 7-35 · CIĄG DALSZY, W KTÓRYM MOWA O WSPOMNIENIACH NIEZBĘDNYCH DO WYJAŚNIENIA TEJ OPOWIEŚCI PRZYGODOWEJ
+### Etap 7-35 · Ciąg dalszy, czyli o wspomnieniu niezbędnym, by ta opowieść o przygodach stała się jasna
 
 *— Przed walką —*
 
-#### Carnival Parade
+#### Karnawałowa parada
 
 **Don Quixote:** Answer me now! What is it that thou claimest that I have?
 **Don Quixote:** What weight did my name carry?! Speak!!
@@ -2479,7 +2484,7 @@ She looks away into the distance, staring into the times of the far past, then c
 **Sansón:** You will share your tale.
 **Sansón:** For that is your role in this play.
 
-#### Where None Shall Tread
+#### Tam, gdzie nikt nie stąpa
 
 **Sansón:** Thus you, Rocinante, and the Knight of the White Moon embark on your final adventure. Or, perhaps, it would be more accurate to say that... you fled.
 **Sinclair:** We saw so many rivers on our way here, didn't we?
@@ -2509,7 +2514,7 @@ She looks away into the distance, staring into the times of the far past, then c
 **Don Quixote:** This is...?
 **Sansón:** The River of Oblivion.
 
-#### Lethe, the River of Oblivion
+#### Lete, rzeka zapomnienia
 
 **Outis:** Lethe...
 **Jia Xichun** (*???*): …!
@@ -2570,7 +2575,7 @@ He's trying to draw out her memories from the River of Oblivion...
 **Jia Xichun:** ... if this terrible prediction turns out to be correct, then you'll find out even if you don't want to.
 **Jia Xichun:** ... I'll compliment your nerves, at least.
 
-#### Carnival Parade
+#### Karnawałowa parada
 
 Don Quixote's spine slowly bends forward.
 This cannot be stopped. She does not try to stop it, either. Don Quixote moves as though she was destined to, as though this was all but her part in the play.
@@ -2606,7 +2611,7 @@ All of a sudden, visions of Don Quixote's past begins flooding into me, raw and 
 **???:** It's enough to make everyone dance, sing, and laugh.
 **???:** No wars. No strife of any kind...
 
-#### Carnival Parade
+#### Karnawałowa parada
 
 Red fluid wells in Don Quixote's eyes like it did back on the train. The very same sanguine color I feared so much, the eyes I never wished to see again.
 **Don Quixote?:** …….
@@ -2649,7 +2654,7 @@ Reflected in her eyes are things infinitely beneath her.
 **Sancho:** ... Ah.
 **???:** Case in point.
 
-#### Carnival Parade
+#### Karnawałowa parada
 
 **Dante:** Don Quixote!
 The name that feels so alien now. The ticking sounds of my clock. Neither stops Don Quixote.
@@ -2678,13 +2683,13 @@ The speaker, his body one with the pillar from which the scent emanated...
 **???:** Now, tell me all about it.
 **???:** That dream of mine... you have dreamed in my stead...
 
-### Etap 7-36 · Opowieść o Wielkim Fikserze, Który Sięgnął po Marzenie
+### Etap 7-36 · Opowieść o wielkim Fikserze, który chciał sięgnąć marzenia
 
 *— Przed walką —*
 
 **Sancho:** Yet Aegis, Fixer of the Zwei Association, refuseth to let this destroy his spirits and sails once again to the great sea in a mere raft!
 
-#### Inside the Abandoned Lighthouse
+#### Wnętrze opuszczonej latarni morskiej
 
 **Sancho:** "My dearest compatriots! This trial is but a stepping stone that will bring us to greater heights! One day, we shall proudly engrave today's suffering upon our shields to remember it in better days!"
 **Sancho:** "Thus, this battle is far from over! Find thy courage! Charge!"
@@ -2705,21 +2710,21 @@ The speaker, his body one with the pillar from which the scent emanated...
 **Sancho:** Prithee, excuse my persistence. 'Tis merely that my passion cannot be well doused.
 **Sancho:** I am soon to be a Fixer myself.
 **Sancho:** And with thy teachings, I shall become a... Fixer most just and persistent who doth not know surrender.
-**Fixer in the Poster** (*Zwei Association*): Forget not, O Don Quixote! Fixer of the future.
-**Fixer in the Poster:** Forsooth, the foremost virtue of a Fixer must be, and always be the righteous justice. Thou mustn't turn away from the needy, and thou must always put thy entire being into helping them.
+**Fikser z plakatu** (*Stowarzyszenie Zwei*): Forget not, O Don Quixote! Fixer of the future.
+**Fikser z plakatu:** Forsooth, the foremost virtue of a Fixer must be, and always be the righteous justice. Thou mustn't turn away from the needy, and thou must always put thy entire being into helping them.
 **Sancho** (*???*): I am well aware of that myself!
 **Sancho:** Ah, mine adventure on the morrow shall be alongside the Tres Association.
-**Fixer in the Poster:** The Tres Association? Very well! A relatively fledgling, yet quite prolific, Association indeed. It is said that they specialize in tools and arms for the City-dwellers and its Fixers, as well as the Workshops that fabricate and maintain them.
-**Fixer in the Poster:** Hm... indeed, the Associations are established in the order of need for the City.
-**Fixer in the Poster:** Then I must bid thee farewell, until next time. Our next adventure shall be...
+**Fikser z plakatu:** The Tres Association? Very well! A relatively fledgling, yet quite prolific, Association indeed. It is said that they specialize in tools and arms for the City-dwellers and its Fixers, as well as the Workshops that fabricate and maintain them.
+**Fikser z plakatu:** Hm... indeed, the Associations are established in the order of need for the City.
+**Fikser z plakatu:** Then I must bid thee farewell, until next time. Our next adventure shall be...
 **Sancho:** ... The adventure at the Levinwastes of the Ruins, in which the heart of a beastly bird was pierced.
-**Fixer in the Poster:** I look forward to hearing thine exploits.
+**Fikser z plakatu:** I look forward to hearing thine exploits.
 **Sancho:** Forsooth. This adventure shall be, as all hath been thus far, a glowing victory!
 **Sancho:** …….
-**Fixer in the Poster** (*Hana Association*): I recommend you stay put inside.
-**Fixer in the Poster:** There is no way to tell what awaits you past that door.
-**Fixer in the Poster:** I am in agreement.
-**Fixer in the Poster:** Recall the tale of the Red Hood, who met an end most unfortunate from the simple folly of welcoming in a stranger.
+**Fikser z plakatu** (*Stowarzyszenie Hana*): I recommend you stay put inside.
+**Fikser z plakatu:** There is no way to tell what awaits you past that door.
+**Fikser z plakatu:** I am in agreement.
+**Fikser z plakatu:** Recall the tale of the Red Hood, who met an end most unfortunate from the simple folly of welcoming in a stranger.
 **Sancho:** …….
 **Sancho:** Yet... this knocking upon my gates...
 **Sancho:** ... must mean that a soul seeketh mine assistance, wouldst thou not agree?
@@ -2766,9 +2771,9 @@ The speaker, his body one with the pillar from which the scent emanated...
 **Sansón:** There was but a singular path in your adventure.
 **Sansón:** The path laid by his teachings.
 
-#### A Certain Castle, Past
+#### Pewien zamek: przeszłość
 
-**Don Quixote** (*Father*): Sancho. I have conceived an idea most ingenious.
+**Don Quixote** (*Ojciec*): Sancho. I have conceived an idea most ingenious.
 **Sancho** (*Rodzina*): Please don't.
 **Don Quixote:** I intend to take part in the Bloodfiend War.
 **Sancho:** You don't mean...
@@ -2816,18 +2821,18 @@ The speaker, his body one with the pillar from which the scent emanated...
 **Sansón:** Yet...
 **Sansón:** That was no laughter I saw there. They were wailing, wailing so intensely that it had long turned into something that only resembled laughter.
 **Sancho:** …….
-**Starved Bloodfiend** (*La Manchaland*): Let us...
-**Starved Bloodfiend:** Let us out of here... Or crush our heads...
+**Wygłodzony Krwiopijca** (*La Manchaland*): Let us...
+**Wygłodzony Krwiopijca:** Let us out of here... Or crush our heads...
 **Sansón:** No. You won't be leaving this place. You won't find death, either.
 **Sansón:** Many, many guests will be lining up to pay a visit to La Manchaland soon.
 **Sansón:** You recall your missions, yes? Though it has been two hundred years, I don't suppose you had a moment go by without remembering them.
-**Craving Bloodfiend** (*La Manchaland*): Humans... humans...? Here, again?
-**Craving Bloodfiend:** It's a festival! The festival's not over!
+**Krwiopijca łaknący krwi** (*La Manchaland*): Humans... humans...? Here, again?
+**Krwiopijca łaknący krwi:** It's a festival! The festival's not over!
 **Sansón:** …….
 **Sansón:** Can people change?
 **Sancho:** I had once thought they could.
 
-#### An Ancient Battlefield
+#### Pradawne pole bitwy
 
 **Don Quixote:** A long, painful battle lies ahead of us.
 **Don Quixote:** The Bloodfiends that will hate and despise us will be countless. Their hatred will be inconceivable.
@@ -2879,7 +2884,7 @@ We woke up from our dumbfounded silence at the sudden turn of events and hurried
 
 *— Po walce —*
 
-#### Fathoms of Ego
+#### Głębia Jaźni
 
 **Jia Xichun:** Is... is that really the same girl who embarrassed herself in a duel against the Cinq Fixer? How is she killing so many Bloodfiends with such little effort...?
 Every time a Bloodbag or a Bloodfiend approached anywhere near her, Don Quixote struck them down with a blinding blitz.
@@ -2930,7 +2935,7 @@ Don Quixote's red eyes shimmer threateningly at Sinclair.
 **Don Quixote:** But this poor soul I see before me...
 **Don Quixote:** Is no different from me... nor my Family...
 
-#### Fathoms of Ego - Maze
+#### Głębia Jaźni - Labirynt
 
 **Don Quixote:** ... Just a blood-starved, red-eyed victim of this sickness...
 **Dante:** The space we're in... it's changing...
@@ -2989,21 +2994,21 @@ The entire time they bickered, I wracked my brain trying to come up with somethi
 **Don Quixote:** ... We have been through so much together, have we not? Sancho.
 **Don Quixote:** Let us show them what we have lived through... to these ignorant outsiders...
 
-#### An Ancient Battlefield
+#### Pradawne pole bitwy
 
 **Sancho:** You were... foolhardy.
 **Don Quixote:** Our foes were... Bloodfiends who had grown to the size of giants. Those who had drunk so much human blood that it was boiling, overflowing out of their bodies.
 **Don Quixote:** They were formidable foes. Our battles were... challenging.
 **Sancho:** Even there, you dreamed.
 **Don Quixote:** A hollow dream... nothing more.
-**Don Quixote** (*Father*): Hark, my dearest compatriots! Art thou ready for this battle?! We shall soon strike the battlefield with our full might; speak, if aught ails thee!
+**Don Quixote** (*Ojciec*): Hark, my dearest compatriots! Art thou ready for this battle?! We shall soon strike the battlefield with our full might; speak, if aught ails thee!
 **Sancho** (*Rodzina*): …….
 **Sancho:** "Aught" ails me.
 **Don Quixote:** Ahem! O Sancho, thou art recognized! Speak thy mind!
 **Sancho:** Why are you talking like that?
 **Don Quixote:** 'Tis only right that a Fixer-to-be must speak in a manner befitting of his stature.
 **Don Quixote:** Ah, and mine heart beats with such volition whenever I speak in such a manner. O Sancho, prithee, why dost thou not speak as I—
-**Defiant Bloodfiend** (*Relative*): KEEAAAGGHHH!
+**Krnąbrny Krwiopijca** (*Kuzyn*): KEEAAAGGHHH!
 **Sancho:** Because it's ridiculously juvenile.
 **Don Quixote:** Yet, I cannot help but cherish that day when we ran across the green fields together, tasting the freedom...
 **Sancho:** You were ambushed by Bloodfiends who broke your lance.
@@ -3022,7 +3027,7 @@ The entire time they bickered, I wracked my brain trying to come up with somethi
 **Don Quixote:** ... I thought perhaps we were all changing, little by little.
 **Sancho:** …….
 
-#### Fathoms of Ego - Maze
+#### Głębia Jaźni - Labirynt
 
 **Don Quixote:** Yet I... we... failed, Sancho.
 **Don Quixote:** And everything around us... is a record, a testament to our failures.
@@ -3114,7 +3119,7 @@ Jia Xichun stops herself midway through her sentence.
 **Sancho:** I'll admit. We were all smiling and laughing when we began laying the foundations of La Manchaland.
 **Sancho:** Because we truly believed in the delusion that we could subsist on smidgeons of blood and some 'hemobars'.
 
-#### A Certain Castle, Past
+#### Pewien zamek: przeszłość
 
 **Don Quixote:** Gather around, all. We finally have a prototype of that 'thing' me and the Barber have been working on for years.
 **Sancho** (*La Manchaland*): What is this, a brick?
@@ -3142,7 +3147,7 @@ Jia Xichun stops herself midway through her sentence.
 **Don Quixote:** Of course not, Dulcinea. None shall claim greater beauty before you, who are as incandescent as gold. Even still—
 **Sancho:** If this meeting is about to devolve into frivolity again, I will now take my leave.
 
-#### Fathoms of Ego - Maze
+#### Głębia Jaźni - Labirynt
 
 **Sancho:** Yes. Just as he had expected...
 **Sancho:** ... La Manchaland began teeming with human guests.
@@ -3163,7 +3168,7 @@ Abnormality or not, we still have a job to do.
 
 *— Po walce —*
 
-#### La Manchaland, Past
+#### La Manchaland: przeszłość
 
 **Sancho** (*La Manchaland*): …….
 **Sancho:** More and more Bloodfiends are starting to suffer.
@@ -3184,7 +3189,7 @@ Abnormality or not, we still have a job to do.
 **Dulcynea:** Please, consider our suggestion regarding that Relic.
 **Don Quixote:** Yes, I will.
 
-#### A Certain Castle, Past
+#### Pewien zamek: przeszłość
 
 **Don Quixote:** You come at the most appropriate hour, Sancho. Behold, for I have found us a Relic yesterday.
 **Sancho:** You're still searching for them...?
@@ -3213,7 +3218,7 @@ Abnormality or not, we still have a job to do.
 **Sancho:** Yep...
 **Don Quixote:** Won't you set off on an adventure by my side?
 
-#### Confessional, Past
+#### Konfesjonał: przeszłość
 
 **Sancho:** How did the consultations go?
 **Proboszcz:** …….
@@ -3228,7 +3233,7 @@ Abnormality or not, we still have a job to do.
 **Sancho:** I wasn't so close to him that I could simply call over to him and ask him what he really meant by that pause.
 **Sancho:** So I let him go.
 
-#### Fathoms of Ego - Maze
+#### Głębia Jaźni - Labirynt
 
 **Sancho:** We could never get used to it.
 **Sancho:** The lack of blood... It's incomparable to having one's favorite food taken away from them.
@@ -3240,23 +3245,23 @@ Abnormality or not, we still have a job to do.
 
 *— Po walce —*
 
-**Corroded Bloodfiend** (*La Manchaland*): I didn't... I had no idea something could taste so delicious...!
-**Corroded Bloodfiend:** How did we even survive for so long without tasting something this delectable? How could we ever forget this sensation?
+**Skorodowany Krwiopijca** (*La Manchaland*): I didn't... I had no idea something could taste so delicious...!
+**Skorodowany Krwiopijca:** How did we even survive for so long without tasting something this delectable? How could we ever forget this sensation?
 **Heathcliff:** Dammit, the Bloodfiends found us.
 **Meursault:** They are corroded by an Abnormality.
-**Corroded Bloodfiend:** Y-you... the blood you've spilled thus far... We followed your trail of blood...
-**Corroded Bloodfiend:** Oh... I miss it so much...
-**Corroded Bloodfiend:** The day when we had our first accident at La Manchaland...
-**Corroded Bloodfiend:** The blood dripping from one of our guests...
-**Corroded Bloodfiend:** We crawled on all fours on the floor just to have a taste of it...
-**Corroded Bloodfiend:** Oh, the elation I felt then...
+**Skorodowany Krwiopijca:** Y-you... the blood you've spilled thus far... We followed your trail of blood...
+**Skorodowany Krwiopijca:** Oh... I miss it so much...
+**Skorodowany Krwiopijca:** The day when we had our first accident at La Manchaland...
+**Skorodowany Krwiopijca:** The blood dripping from one of our guests...
+**Skorodowany Krwiopijca:** We crawled on all fours on the floor just to have a taste of it...
+**Skorodowany Krwiopijca:** Oh, the elation I felt then...
 **Sancho:** Yes. That's where it all began to fall apart.
 
 *— Po walce —*
 
 **Outis:** Which Area are you supposed to be a part of?
-**Corroded Bloodfiend:** We... are Bloodfiends who did not laugh... So we are not a part of any Area... We're... exiles!
-**Corroded Bloodfiend:** To this prison... an internment for those who could not abandon their desires...
+**Skorodowany Krwiopijca:** We... are Bloodfiends who did not laugh... So we are not a part of any Area... We're... exiles!
+**Skorodowany Krwiopijca:** To this prison... an internment for those who could not abandon their desires...
 Prison...? No, this feels... familiar, somehow...
 **Dante:** ... Huh. Doesn't this 'prison'... remind you of the containment units of Lobotomy Corp.?
 **Sinclair:** Really? Then...
@@ -3269,24 +3274,24 @@ Prison...? No, this feels... familiar, somehow...
 **Faust:** …….
 Faust nodded affirmatively to Yi Sang's suggestion.
 ... Then...
-**Corroded Bloodfiend:** Ah... Lady Sancho... you have returned to our side... to deliver us...
+**Skorodowany Krwiopijca:** Ah... Lady Sancho... you have returned to our side... to deliver us...
 **Sancho:** …….
-**Corroded Bloodfiend:** Do you not... recognize me?
-**Corroded Bloodfiend:** We... fought together in the Bloodfiend War... Together... we massacred multiple Families of Bloodfiends...
+**Skorodowany Krwiopijca:** Do you not... recognize me?
+**Skorodowany Krwiopijca:** We... fought together in the Bloodfiend War... Together... we massacred multiple Families of Bloodfiends...
 **Sancho:** Yes, I recognize you.
-**Corroded Bloodfiend:** When you disappeared from this place with Father...
-**Corroded Bloodfiend:** And like always, we started a Parade... like always...
-**Corroded Bloodfiend:** A parade full of... many happy, happy humans...
+**Skorodowany Krwiopijca:** When you disappeared from this place with Father...
+**Skorodowany Krwiopijca:** And like always, we started a Parade... like always...
+**Skorodowany Krwiopijca:** A parade full of... many happy, happy humans...
 **Sancho:** …….
-**Corroded Bloodfiend:** Father wished to find the perpetrator, but... how could he...
-**Corroded Bloodfiend:** ... when we were all in on it?
-**Corroded Bloodfiend:** Once we smelled blood... we were blinded to all other things...
-**Corroded Bloodfiend:** ... and the Parade continued and continued and continued... and La Manchaland never closed...
-**Corroded Bloodfiend:** That's when I finally realized something, Lady Sancho.
-**Corroded Bloodfiend:** Even if we were to be punished for a long, long time... for what we have done...
-**Corroded Bloodfiend:** ... we were happy at that moment, so much so... that even eons of incarceration couldn't deter us...
-**Corroded Bloodfiend:** The second the blood touched our lips, we felt... life.
-**Corroded Bloodfiend:** Why... why have you forsaken us...?
+**Skorodowany Krwiopijca:** Father wished to find the perpetrator, but... how could he...
+**Skorodowany Krwiopijca:** ... when we were all in on it?
+**Skorodowany Krwiopijca:** Once we smelled blood... we were blinded to all other things...
+**Skorodowany Krwiopijca:** ... and the Parade continued and continued and continued... and La Manchaland never closed...
+**Skorodowany Krwiopijca:** That's when I finally realized something, Lady Sancho.
+**Skorodowany Krwiopijca:** Even if we were to be punished for a long, long time... for what we have done...
+**Skorodowany Krwiopijca:** ... we were happy at that moment, so much so... that even eons of incarceration couldn't deter us...
+**Skorodowany Krwiopijca:** The second the blood touched our lips, we felt... life.
+**Skorodowany Krwiopijca:** Why... why have you forsaken us...?
 **Sancho:** …….
 
 *— Po walce —*
@@ -3328,11 +3333,11 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** So stay strong through this period of hardship.
 **Sancho:** We shan't give up. We cannot give up.
 
-#### Shepherds' Village, Past
+#### Wioska Owczych Pastwisk: przeszłość
 
 **Don Quixote:** No Syndicate shall ever dare invade thy village again after my demonstration of might. Haven't I declared it upon mine arrival that no task is beyond us?
-**Townsfolk** (*Shepherds' Ranch*): And you weren't kidding! Thank you so much, Don Quixote and Sancho.
-**Townsfolk:** But, um... how could we repay you...? We don't have much money...
+**Mieszkaniec wioski** (*Owcze Pastwiska*): And you weren't kidding! Thank you so much, Don Quixote and Sancho.
+**Mieszkaniec wioski:** But, um... how could we repay you...? We don't have much money...
 **Sancho** (*La Manchaland*): Your running shoes look like they could fetch a nice price...
 **Don Quixote:** Fie on thee! A Fixer doth not dole out justice based on promise of capital.
 **Don Quixote:** Still, if thou truly wishest to help, then... wouldst thou behold this flyer? Prithee, spread the word, invite thy fellows and families to this place.
@@ -3357,7 +3362,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** Through to t-the L-la... La Manchaland of... uh, dr-dreams... and... hopes...
 **Balwierz:** However... O venerated ancestor, the First Kindred, our Father Don Quixote...
 
-#### Fathoms of Ego - Maze
+#### Głębia Jaźni - Labirynt
 
 **Balwierz:** I'm sorry. We couldn't possibly live up to those knights in your tales... haha... ha... ha...!
 **Sancho:** Nicolina, the Barber...
@@ -3372,7 +3377,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Balwierz:** Haha... haha...! But it was so much fun. That sense of satisfaction, that fullness...
 **Balwierz:** Father did not find it within himself to forgive us. But we were prepared for that! That was exactly why we told him of the Relic's whereabouts after all.
 
-#### The Cave, Past
+#### Wnętrze jaskini: przeszłość
 
 **Don Quixote:** Behold, Sancho.
 **Don Quixote:** The legendary Relic, Helmet of Mambrino we had so fervently sought is before us. We have the Barber, the Priest, and Dulcinea to thank for telling us of its whereabouts.
@@ -3384,7 +3389,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Don Quixote:** They must be faring quite well. They are kinder, gentler souls than most.
 **Don Quixote:** Let us hurry back. Bari must be waiting for our arrival. She has always been a step ahead of us.
 
-#### Fathoms of Ego - Maze
+#### Głębia Jaźni - Labirynt
 
 **Balwierz:** Ah, Sancho... you would have understood had you been here with us.
 **Balwierz:** The blissful, nearly ecstatic taste of human blood after such a long drought. Its flavor was madness.
@@ -3395,7 +3400,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** I did not flee.
 **Sancho:** He forced Rocinante on my feet, and...
 
-#### La Manchaland, Past
+#### La Manchaland: przeszłość
 
 **Don Quixote:** ... Do you understand? You must continue the adventure in my stead.
 **Sancho:** N-no...
@@ -3407,7 +3412,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** Please, Rocinante...
 **Sancho:** Don't take me away from here...
 
-#### Fathoms of Ego - Maze
+#### Głębia Jaźni - Labirynt
 
 **Balwierz:** Ha ha... so *that's* what happened! That is why our Father was so weakened, why we could not see even a trace of you anywhere within La Manchaland when the dust settled.
 **Balwierz:** Always stuck to him like glue, glaring at us with that haughty, condescending look whenever we approached...
@@ -3473,7 +3478,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 
 *— Po walce —*
 
-#### Outskirts, Past
+#### Gdzieś na Peryferiach: przeszłość
 
 **Bari:** Quiet, huh?
 **Bari:** But it's not such a peaceful place. Even now, they are observing us.
@@ -3501,7 +3506,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** Thank you, Bari. For everything.
 **Sancho:** But the river merely made me forget my instincts as a Bloodfiend. It did not free me from them forevermore.
 
-#### Fathoms of Ego - Maze
+#### Głębia Jaźni - Labirynt
 
 **Sancho:** Because we... are forever bound to our base natures.
 **Sancho:** Through my Father's Rocinante, I could hide every aspect of Bloodfiendhood from the rest of the world...
@@ -3509,7 +3514,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** Now I am awake. Bare of feet.
 **Don Quixote:** Yes. Thus... it reopens...
 
-#### Fathoms of Ego - La Mancha Eye
+#### Głębia Jaźni - Oko La Manchy
 
 **Don Quixote:** This ... La Manchaland.
 **Sancho:** What happened here?
@@ -3527,11 +3532,11 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Proboszcz:** And please... please...
 **Balwierz:** Do it now... *STAB HIM!!!!*
 **Dulcynea:** …….
-**Horrified Bloodfiend** (*La Manchaland*): Ah... ahhh...
-**Horrified Bloodfiend:** For... forgive us...
-**Horrified Bloodfiend:** No, please save us...
-**Horrified Bloodfiend:** If you won't...
-**Horrified Bloodfiend:** We'll make you suffer... with the rest of us...!
+**Krwiopijca drżący ze strachu** (*La Manchaland*): Ah... ahhh...
+**Krwiopijca drżący ze strachu:** For... forgive us...
+**Krwiopijca drżący ze strachu:** No, please save us...
+**Krwiopijca drżący ze strachu:** If you won't...
+**Krwiopijca drżący ze strachu:** We'll make you suffer... with the rest of us...!
 
 *— Po walce —*
 
@@ -3555,7 +3560,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Balwierz:** What I do know, is that he saved us from this torturous hell.
 **Balwierz:** That's... when La Manchaland opened once again!
 
-#### La Manchaland, Past
+#### La Manchaland: przeszłość
 
 **Sansón:** It pains me terribly to see you in such dire states, my Relatives.
 **Sansón:** You all look... absolutely terrible.
@@ -3578,7 +3583,7 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Don Quixote:** I... hunger...
 **Sansón:** The bough which your last Child will one day come to claim from you.
 
-#### Fathoms of Ego - La Mancha Eye
+#### Głębia Jaźni - Oko La Manchy
 
 **Don Quixote:** I... am now bound forever to this place, Sancho.
 **Don Quixote:** For that is best for La Manchaland, best for my Family. My responsibility as their Father…
@@ -3624,11 +3629,11 @@ But she nonchalantly dusted off her clothes and walked away in complete disinter
 **Sancho:** So that I may never forget what I am again.
 **Sancho:** So that I may pronounce the dream ended.
 
-### Etap 7-9 · W KTÓRYM ROZSTRZYGA SIĘ SPOSÓB PRZEPROWADZENIA WYPRAWY DZIELNYCH FIKSERÓW
+### Etap 7-9 · Gdzie zapada rozstrzygnięcie w sprawie obławy nieustraszonych Fikserów
 
 *— W trakcie walki —*
 
-#### Fathoms of Ego - La Mancha Eye
+#### Głębia Jaźni - Oko La Manchy
 
 **Sansón:** …….
 **Sansón:** So what happened to them, you ask?
@@ -3697,11 +3702,11 @@ A familiar red sign, though incomplete, briefly flickered from his forehead...
 **Don Quixote:** Ba...ri...
 **Don Quixote:** I haven't... uttered that name... in such a long time.
 
-#### A Certain Castle, Past
+#### Pewien zamek: przeszłość
 
 **Don Quixote:** …….
-**Don Quixote** (*Father*): A human. At my mansion.
-**Genuflecting Bloodfiend** (*Rodzina*): A-apologies, your worship. We should never have let her through, but she... she wields all kinds of fantastical weapons. She demanded to be granted audience with you, Father.
+**Don Quixote** (*Ojciec*): A human. At my mansion.
+**Krwiopijca bijący pokłony** (*Rodzina*): A-apologies, your worship. We should never have let her through, but she... she wields all kinds of fantastical weapons. She demanded to be granted audience with you, Father.
 **Don Quixote:** A Bloodfiend Hunter, are you? And you've managed to break through my Children's vigilance?
 **Don Quixote:** ... I commend your skill, human. It cannot have been easy.
 **Don Quixote:** So, what is it that you seek from this audience?
@@ -3766,7 +3771,7 @@ A familiar red sign, though incomplete, briefly flickered from his forehead...
 **Don Quixote:** …….
 **Don Quixote:** It is their 'law' she says.
 
-#### A few days later...
+#### Kilka dni później
 
 **Don Quixote:** Here she is again, Sancho. Go tell her that your Father is indisposed today and has no time to spare for a duel.
 **Sancho:** Go tell her yourself.
@@ -3795,7 +3800,7 @@ A familiar red sign, though incomplete, briefly flickered from his forehead...
 **Sancho:** That absurd duel continued with no end in sight.
 **Sancho:** And I found myself measuring the time, like some... referee.
 
-#### Several days later...
+#### Parę dni później
 
 **Sancho:** It is time.
 **Bari:** Phew~ That was close. I thought we'd finally have a victor in this duel.
@@ -3807,7 +3812,7 @@ A familiar red sign, though incomplete, briefly flickered from his forehead...
 **Bari:** ... I can tell you if you want.
 **Sancho:** And they both simultaneously lowered their weapons.
 
-#### Another few days later...
+#### Znów kilka dni później
 
 **Sancho:** You're looking forward to her arrival now, aren't you? You are *waiting* for her.
 **Don Quixote:** The fault lies with the human. How dare she cut off her story short right at the climax?
@@ -3820,7 +3825,7 @@ A familiar red sign, though incomplete, briefly flickered from his forehead...
 **Don Quixote:** ... Sancho.
 **Don Quixote:** When did you sidle up so close to our conversation?
 
-#### Several days later, again...
+#### I znów kilka dni później
 
 **Don Quixote:** Bari, do you recall the place you told me of upon our last meeting?
 **Don Quixote:** This 'amusement park'.
@@ -3858,7 +3863,7 @@ A familiar red sign, though incomplete, briefly flickered from his forehead...
 **Sancho:** Three. I found myself slowly becoming engrossed in her tales.
 **Sancho:** That is how his dream... became mine...
 
-#### Fathoms of Ego - La Mancha Eye
+#### Głębia Jaźni - Oko La Manchy
 
 **Sancho:** But it wasn't long...
 **Sancho:** ... before it was broken and cast aside.
@@ -3896,31 +3901,31 @@ Even though they had already seen her true nature.
 **Sinclair:** Come on, tell us more. So many of them got cut short during the bus ride, remember?
 They continue the tale without hesitation, not a trace of fear in their voices.
 
-#### Aboard Mephistopheles's Deck, Past
+#### Pokład Mephistophelesa: przeszłość
 
 **Don Quixote:** Khaaaa! Quite the thrill this is!!! Now this! Is true adventure!!!
 
-#### Gregor's Fathoms, Past
+#### Wyobrażenie Gregora: przeszłość
 
 **Don Quixote:** There is no cause for hesitation! A true hero succumbs to no hardships!
 
-#### K Corp. Laboratory, Past
+#### Laboratorium gdzieś w K Corp.: przeszłość
 
 **Don Quixote:** Stop them this instant...! It appalls me greatly to think that one must suffer everlasting sights of despair in captivity for the many...
 
-#### Pawnshop, Past
+#### Lombard: przeszłość
 
 **Don Quixote:** The forces of evil must be uprooted with haste in order to raise the banner of justice high!
 
-#### Lobotomy Corp. Drilling Ship Entrance, Past
+#### Wejście na statek wiertniczy Lobotomy Corp.: przeszłość
 
 **Don Quixote:** Negotiate with a villain such as he...? How...
 
-#### Backstreets of District 10, Past
+#### Zaułki Dystryktu 10: przeszłość
 
 **Don Quixote:** Hence, onward we travail!
 
-#### Fathoms of Ego - La Mancha Eye
+#### Głębia Jaźni - Oko La Manchy
 
 **Hong Lu:** Listening to your powerful cries, Don Quixote... they really made me feel like we had the wind at our backs.
 **Heathcliff:** Well, it usually took the wind right outta me, but... oi, I enjoyed a good few of 'em.
@@ -3947,11 +3952,11 @@ She wasn't just talking about Don Quixote. She was—
 **Outis:** …….
 **Outis:** I will remember what you have said here today.
 
-### Etap 7-36 · Opowieść o Wielkim Fikserze, Który Sięgnął po Marzenie
+### Etap 7-36 · Opowieść o wielkim Fikserze, który chciał sięgnąć marzenia
 
 *— Po walce —*
 
-#### Fathoms of Ego - La Mancha Eye
+#### Głębia Jaźni - Oko La Manchy
 
 **Sancho:** The adventure... has ended.
 **Sancho:** And thus, so did my dream.
@@ -3997,7 +4002,7 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 **Faust:** And perhaps... she had more than the twelve companions...
 **Faust:** ... who cheered her on.
 
-#### Inside the Abandoned Lighthouse
+#### Wnętrze opuszczonej latarni morskiej
 
 **Sancho:** To... the most magnificent Fixer... of the Cinq...
 **Sancho:** Thine account was a tale... most moving, a tale that could move mountains...
@@ -4018,19 +4023,19 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 **Don Quixote:** Manager Esquire!
 **Don Quixote:** Dost thou carry a dream, Manager Esquire? Verily... I do!!!!!
 
-#### Inside the Abandoned Lighthouse
+#### Wnętrze opuszczonej latarni morskiej
 
 **Sancho:** It was you, Bari. All those Fixers who wrote me all those replies... it was you.
 **Sancho:** It was you who delivered all those books to my room.
 **Bari:** Remember? We promised to meet again once each of our adventures are complete...
 **Sancho:** ... and tell one another all about our adventures.
 
-#### A Certain Castle, Past
+#### Pewien zamek: przeszłość
 
 **Bari:** Answer my duel...
 **Bari:** ... and I promise you upon my honor as a Fixer. That I will grant you what you truly seek.
 **Bari:** I can... give you a 'tomorrow'.
-**Don Quixote** (*Father*): You speak in riddles, human.
+**Don Quixote** (*Ojciec*): You speak in riddles, human.
 **Bari:** Should I consider that a 'yes'?
 **Don Quixote:** Of course not.
 **Don Quixote:** Tomorrow is a promise that does not hinge on your blessing.
@@ -4049,7 +4054,7 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 **Don Quixote:** My name... is Don Quixote.
 **Bari:** My name is Bari!
 
-#### Inside the Abandoned Lighthouse
+#### Wnętrze opuszczonej latarni morskiej
 
 **Vergilius:** You must come with me, for this journey demands your company. In return...
 **Vergilius:** ... when the time is right, the promised timepiece you once heard shall come to be by your side.
@@ -4075,7 +4080,7 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 **Dante:** It goes on.
 **Dante:** Even now, at this very moment.
 
-#### Fathoms of Ego - La Mancha Eye
+#### Głębia Jaźni - Oko La Manchy
 
 **Don Quixote:** Sancho... why do you return without slaying them...?
 **Sancho:** …….
@@ -4101,7 +4106,7 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 **Don Quixote:** And I am... too hurt... too broken... to dream again...
 **Don Quixote:** Thus... my dream... has met its end...
 
-### Etap 7-10 · O NIEBEZPIECZEŃSTWACH W LA MANCHALANDZIE I SPOTKANIU Z KRWIOŻERCAMI
+### Etap 7-10 · O sprawie La Manchalandu i niebezpieczeństwach, jakie zrodziło spotkanie z Krwiopijcami
 
 *— W trakcie walki —*
 
@@ -4116,16 +4121,16 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 
 *— W trakcie walki —*
 
-#### Fathoms of Ego - La Mancha Eye
+#### Głębia Jaźni - Oko La Manchy
 
 **Sancho:** You've never run from things. You've only had momentary lapses.
 **Sancho:** You, whose very fate is cursed with this sickness...
 **Sancho:** ... were capable of love. Even as your mind ailed from this suffocating, parching thirst...
 **Sancho:** That is why you saved my life from the periphery of death... tried to share your love...
 
-#### Buried in Ashes, Somewhere, Past
+#### Gdzieś pod zgliszczami: przeszłość
 
-**Don Quixote** (*Bloodfiend*): Tell me. Why did you seek death?
+**Don Quixote** (*Krwiopijca*): Tell me. Why did you seek death?
 **Sancho** (*???*): Because I wanted to get away from the pain.
 **Don Quixote:** How odd. Don't most humans inflict suffering unto others to be freed from their own?
 **Sancho:** How could hurting others help... when my pain comes from this... endless cold?
@@ -4140,7 +4145,7 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 **Sancho:** ... and...
 **Sancho:** ... made my heart beat once again...
 
-#### Shepherds' Village, Past
+#### Wioska Owczych Pastwisk: przeszłość
 
 **Don Quixote:** Sancho. Thus commences our adventure.
 **Don Quixote:** We shall receive no assistance, Bloodfiend or not! This shall be us two against the world.
@@ -4150,7 +4155,7 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 **Don Quixote:** In other words, we must appear and behave as humans do.
 **Sancho:** ... I know that as well. That is why you have transformed your Rocinante into the shape of a horse, as awkward as it may appear.
 **Don Quixote:** It used to have such a beautiful, flowing mane of blood...
-**Rocinante:** *Whinny*...
+**Rosynant:** *Whinny*...
 **Don Quixote:** Alas. Even Rocinante finds this appearance unpleasant. Sighing and exhaling, so unlike itself...
 **Sancho:** Do you even know where this elusive 'tavern' is supposed to be?
 **Don Quixote:** Is that not your responsibility to learn of?
@@ -4167,7 +4172,7 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 **Sancho:** A look of disgust would be more accurate.
 **Sancho:** Those were the days when my heart beat more vibrantly than ever before.
 
-#### A Certain Castle, Past
+#### Pewien zamek: przeszłość
 
 **Don Quixote:** The night approacheth with great haste;
 **Don Quixote:** Yet thou shalt hew open a path, cleaving the shadows in twain.
@@ -4185,7 +4190,7 @@ I know what to do. The flow I must find, the flow I must hitch myself to.
 **Bari:** And we'll return here and talk all about it, no matter how many moons it takes.
 **Bari:** About all the wonderful adventures we've undertaken.
 
-#### Fathoms of Ego - La Mancha Eye
+#### Głębia Jaźni - Oko La Manchy
 
 **Sancho:** Even if I were to lose my mind...
 **Sancho:** Even if all this is just a fake steed running in circles on a carousel… I don’t want to stop...
@@ -4266,7 +4271,7 @@ Let that star...
 **Dante:** …!
 **Dante:** D-dodge! O-or raise your guards!
 
-### Etap 7-36 · Opowieść o Wielkim Fikserze, Który Sięgnął po Marzenie
+### Etap 7-36 · Opowieść o wielkim Fikserze, który chciał sięgnąć marzenia
 
 *— Po walce —*
 
@@ -4309,7 +4314,7 @@ She carefully slips her feet into Rocinante.
 **Don Quixote:** I am a Fixer who shall sprint for the dream side by side with thee.
 After some time passed…
 
-#### Disintegrating Ruins of La Manchaland
+#### Rozpływający się La Manchaland
 
 **Cesara:** Good work, everyone. You certainly did not disappoint.
 **Cesara:** Not only did you successfully destroy La Manchaland...
@@ -4362,7 +4367,7 @@ So...
 ... I guess I'll smile, like Don Quixote asked me to.
 Smile with anticipation for what tomorrow holds.
 
-#### Near the Empty Lot under La Manchaland
+#### W pobliżu placu po La Manchalandzie
 
 **Sansón** (*???*): Thus ends the tale in which they laid claim to another Golden Bough.
 **Demian** (*???*): Mm, it was an interesting tale.

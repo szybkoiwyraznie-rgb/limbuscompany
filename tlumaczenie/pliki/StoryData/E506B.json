@@ -1,0 +1,74 @@
+{
+  "entries": {
+    "dataList[id=10].content": {
+      "pl": "Istnieje też możliwość, że któreś ze Skrzydeł w Mieście zleciło produkcję podwykonawcy z Peryferii.",
+      "kr_sha256": "00e383b6d275ddd7f88ba5569044c3038ec8b74ccf458149c2c241123d5933a7",
+      "en_sha256": "bd620bc077580a9a1ded441cb32a7c72aa6807158f8f77f9f18faa1c4e48697c"
+    },
+    "dataList[id=11].content": {
+      "pl": "<…>",
+      "kr_sha256": "4259dcf0771baa1d2c535638170ab522bac0f0be503ad4259f3f0d20651a38ea",
+      "en_sha256": "56d6f745e008c0e3b5a72e6a9fca9cbc4a7fecc66c1677a2eb2f902e7d38604f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Chciałem powiedzieć, że to absurd, ale kiedy pomyślałem, jakie było Miasto, przez które przejechaliśmy, i jakie były Skrzydła…",
+      "kr_sha256": "66ab49f9869da0c79882004a38a62d3f4e69fe6f4562e74df7ab666a119fb5d3",
+      "en_sha256": "c2af9806f526ba2f2e729c0e868001952dcc205767aa5a3886d54e13f6b56518"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Kto wie, może i tak.>",
+      "kr_sha256": "445718c64054765b2dd376c61e9afb10d7169b9c334932427b6dcb5369eeefc5",
+      "en_sha256": "79922f3dac7b3c22e96f69de46cfb56624196809b186aa9cfc103ceb1de8cdf0"
+    },
+    "dataList[id=14].content": {
+      "pl": "Naszła mnie myśl, że to wcale niewykluczone.",
+      "kr_sha256": "5c998f8bb07c3343221d3c4c8237e09f537bd811c17dbe42cdcf4c059c3e03f7",
+      "en_sha256": "96d052d343a2de5b8b7e0e398bcc6457a2d7b05fe592b609162e74bfeaf34d1c"
+    },
+    "dataList[id=1].content": {
+      "pl": "Jak się tak rozejrzeć… to coś mi tu…",
+      "kr_sha256": "20880905b024d995f6da930e75b71ef75a80171babd1f37f9396e7c62fea41b7",
+      "en_sha256": "0559e7e949a0d1815f30897b2f1af32eb689022a4735307da66871194ce1e558"
+    },
+    "dataList[id=2].content": {
+      "pl": "Fabryka… zda się. Czyżby wyrabiano tu prezenty?",
+      "kr_sha256": "8f3d7141316e17343b0488175c7484ee33f7ae21c79666667f3b86404998443a",
+      "en_sha256": "539134af2e940fca12ecc9734e2263ed429def1668924c7d3314e5ec3452342e"
+    },
+    "dataList[id=3].content": {
+      "pl": "No proszę, czyli są też fabryki, które robią prezenty od podstaw.",
+      "kr_sha256": "521978578fe92ed23ad8b35775da563e13b07fdac5b272a0e5eadd487118a8de",
+      "en_sha256": "d4b00520b8ed24804f8a05d0943e14cd0baa209809bc3af94f4cd4e2c523e821"
+    },
+    "dataList[id=4].content": {
+      "pl": "…I wszędzie pełno świątecznych ozdób.",
+      "kr_sha256": "83f0699ba740d24810797ecb6182e3635597dbd39862d693239f9b090e8f6091",
+      "en_sha256": "c312b6f65c7dc307a0a341604d36b080aa5673df03b0a16df4544e2f8a293a20"
+    },
+    "dataList[id=5].content": {
+      "pl": "A przecież do Świąt zostało jeszcze… trochę czasu.",
+      "kr_sha256": "a2c61b9d9ec44cd28eabd0847784ececf7a1f6c0e2f58cfd091832a5c9cafbbc",
+      "en_sha256": "9a1b414df4ccf4f5d3a37ac676f8469a986353bb5e4e1560bede4cf20f7f071f"
+    },
+    "dataList[id=6].content": {
+      "pl": "Sinclair wpatrywał się w podłogę z bardzo posępną miną.",
+      "kr_sha256": "dc4032625118a87ecda266c6bcb5b27fd16940f4542676b73525ce8db74b8d6f",
+      "en_sha256": "9df894ddc2da4b83ea446732cc615fdbca91de156ff4edb37c6f87e66afe0293"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Nie musiałem pytać, by się domyślić, o czym myśli.",
+      "kr_sha256": "1af12953564ee943edfa4926aa0b3a04f39273809bdec7ee96168bb759e6cb00",
+      "en_sha256": "13f99813e009f6680f3a3c1411ab54a75cf7f676ab4797e0605610d47696a13d"
+    },
+    "dataList[id=8].content": {
+      "pl": "Może potwory też dają sobie nawzajem prezenty na Święta?",
+      "kr_sha256": "9ed539ae8077cbbfbbba0d76d96e64cc66af3ac7d7588a8027df19c6b43b798c",
+      "en_sha256": "e3a4570d4c0163f923acc74078009c130a0be01cbc9efea8b1594a0878bba4d5"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jakoś nie wyglądały mi na takie miłe.",
+      "kr_sha256": "da7267f7c646811db4470cb5e0bf1c6c5b7648ff52c715453088f0c574fb3f8f",
+      "en_sha256": "aff33a499ccdec730543f669431bdda80e84dc2d379c8ecb53296884f64045d4"
+    }
+  }
+}

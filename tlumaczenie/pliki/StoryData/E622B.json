@@ -1,0 +1,324 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Zaraz, Krwiopijca…?>",
+      "kr_sha256": "3212a7a9dba692c5b71b038a8f41b6321ca5ed9301fe78f006ace00be09218c7",
+      "en_sha256": "71cd6ddf5a3ab023087fbaa2f73c9760208a43c808e688bc3542be2d864166fd"
+    },
+    "dataList[id=10].content": {
+      "pl": "Widziałam też… odpady, którymi się posługują.",
+      "kr_sha256": "e5ef54324a312d464ad75848445741de20cc4b2878e456aee9cfad6af43277c5",
+      "en_sha256": "3cd51e282e6af0dc6104ada57e8547d0c8869f85c8f614ec6b2e154f24e1be85"
+    },
+    "dataList[id=11].content": {
+      "pl": "…Pamięć mam mglistą… ale na pewno nie wyglądały tak.",
+      "kr_sha256": "94f5eb008cf4e898c8a728fe53b248a14e4c4118690e79294a9b9773dc8ad656",
+      "en_sha256": "11f6d712af407295db9c3e2940efd710c469b641dea5e9454ae848bab7adbe4f"
+    },
+    "dataList[id=12].content": {
+      "pl": "W Palcach też był taki jeden Krwiopijca. Tylko że nie trzymał przy sobie takich gumowych rękawic.",
+      "kr_sha256": "088a88de8716242a1d66fda90037f2c9bad78928793de435fd1e80d17142ccbc",
+      "en_sha256": "e56bd1a9883901a23548968471f75ea9de152a11e9fd85f7f8a2d5647e14d19b"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ale coś mi tu nie pasuje. Tamten nie mnożył odpadów tak na oślep.",
+      "kr_sha256": "fcb9d1d4f37b6d89195a07b8e2617e50405832ec626be50e04203db2620353bd",
+      "en_sha256": "18946e333b211bc715e500790b2abbe905696e9ee62d72ecdb30f9588ab73546"
+    },
+    "dataList[id=14].content": {
+      "pl": "Ty też to wiesz, prawda?",
+      "kr_sha256": "b466d323ab7612111682bef96194db8751fbd21d03f59e5ab13de8f2c7b4c8d4",
+      "en_sha256": "1fb886574487acd7155162321bd98943313282af575d2e21b8c67e40a03d8119"
+    },
+    "dataList[id=15].content": {
+      "pl": "…Tak. Jak widzę, niektórzy z Grzeszników już się z nimi zetknęli. Nie będę musiała długo wyjaśniać.",
+      "kr_sha256": "fc79e3dbb1c050a80ddaf04a34fa7ef5cbf35a650cf20a2e8773f7a21d9fd0fa",
+      "en_sha256": "992aaa4653be0a898223eb53625e93e1723d477aea295a5d15174e986deda4bf"
+    },
+    "dataList[id=16].content": {
+      "pl": "Tak jak państwo mówią, przeciwnicy, z którymi walczyliśmy, nie wydają się Krwiopijcami we własnej osobie.",
+      "kr_sha256": "85ea31a4ef4bb3c073ce15d319963680769fc3888d277231870ff821a8ffd461",
+      "en_sha256": "e7c41c2610b8f26029b3351164e495fa1306795ef63ad8b25dc1cec3919dade1"
+    },
+    "dataList[id=17].content": {
+      "pl": "To odpady, istoty, którym nie udało się zostać krewniakami Krwiopijcy… Według moich informacji wtajemniczeni nazywają je Bukłakami Krwi.",
+      "kr_sha256": "8a7f38beb9575cb279c6e4fea2cb5517e2e0e413bb15a2f10d1f9b39597654c4",
+      "en_sha256": "bbdf0fbaf3b51f1ba66f891f0b71a7d89082e2bee2a55821f4454036d24f56f0"
+    },
+    "dataList[id=18].content": {
+      "pl": "Hmf. Trafna nazwa.",
+      "kr_sha256": "2c8ec90f858d3563113cc85d8e34dab6a214cf8071ce7d597da11c79187ef68a",
+      "en_sha256": "8f7590d080733ec508e2dcbc889d0f11251065cf247a793fcede6848fe0670c4"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Czemu akurat taka nazwa…>",
+      "kr_sha256": "339abd030d3acfd335e952027fb8adce5a8afaabce882c4f072f5bfa2abbf29a",
+      "en_sha256": "492748a81474e8e6fef490af7752a67e316d3374d8bf0be4be6381c0e4d8e0e3"
+    },
+    "dataList[id=1].content": {
+      "pl": "Co to… takiego?",
+      "kr_sha256": "39b0abef7d992de7f144bf797e37f4c294a91ad38e6da16aedbc0d0837be8dcd",
+      "en_sha256": "97b36fcdcedc92cc9fd60969a281f0f230b77935de649044770dd09741f8e4b9"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jak mówiłam na początku, w zwykłych warunkach pasażer nie może zniknąć z pociągu Warp.",
+      "kr_sha256": "6d47ca27cfb6daca15a6dc08769e588face71c5bd40d81f3926ec76ff6b561ea",
+      "en_sha256": "0cbbee2152b3224a764d7df1bbe6f6bbc5dedc47c007c34b362d876aab4253ea"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nie wiemy wszystkiego o pociągach Warp ani o W Corp.… ale choć mamy całkiem sporo informacji, nie potrafiliśmy znaleźć żadnego wyjątku.",
+      "kr_sha256": "be49231c83969e7124fb702eb64cb736b01a43d4fb640d38f4ae851b90241161",
+      "en_sha256": "8dd77a7ffc49230591d0cebac4477e13fabd555f3d33d2c68f4d3771d679962f"
+    },
+    "dataList[id=22].content": {
+      "pl": "I wtedy zrozumiałam, że jeśli wstawić do rozumowania istotę, z którą jeszcze nigdy się nie zetknęliśmy, pewne przypuszczenie zaczyna się trzymać kupy.",
+      "kr_sha256": "c073d7da76f6407af2a5cac863a7ec3a10157196f272040de23b3df23b345f79",
+      "en_sha256": "395a04aeaee198e27f93266f3ffe7c649ba463d3fa62623b65270eb93beb5ea5"
+    },
+    "dataList[id=23].content": {
+      "pl": "Czyli ten cały Krwiopijca potrafi sprawić, że pasażerów jakby nigdy nie było?",
+      "kr_sha256": "7b53715c00766a9a2b51ddb7682f768b478e52c58207a2ff8a6da3c90cc1a079",
+      "en_sha256": "547cbb492d73a00bf5045098f691fd3f1f00a11ba81cfdd06751ed8f6b4f81b9"
+    },
+    "dataList[id=24].content": {
+      "pl": "Bliżej prawdy byłoby powiedzieć, że się ulatniają.",
+      "kr_sha256": "a704c42dee19c0ac9e14f72f11efab2c6a5264a8bb39f4578951d334e2e57531",
+      "en_sha256": "a3e2fe34a5be8ce923f557ce97fac6b805efbaf6793b4ecb6c0e9e336edc6bf8"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ulatniają…",
+      "kr_sha256": "60fd400c08681c2d60a777757f43c7c040f14aa2cb195320cf043ab3f93b9905",
+      "en_sha256": "cf9d05815303b26fcf22f41811b0d4d646fe7698bd51040de13f82f5e2d09522"
+    },
+    "dataList[id=26].content": {
+      "pl": "Pociąg Warp potrafi przywrócić pasażerów do pierwotnego stanu, choćby dopuszczali się wobec siebie najróżniejszej przemocy.",
+      "kr_sha256": "d806984f29c2cbea784356c213ac2bf223c8c2c5a59a204840f96f0e34a83ba5",
+      "en_sha256": "bfd9d59edca607045b6023c39c909c2bdf0e91e9fe1ba518a871e053a2b8430b"
+    },
+    "dataList[id=27].content": {
+      "pl": "Przemoc ma wiele postaci… a jedną z nich jest zapewne kanibalizm.",
+      "kr_sha256": "5967b613a62328ca7c0dece52773622aeb6f650dffe0319ea2eb6fb4c9c2bb67",
+      "en_sha256": "4c5e786e71378b0ead14bc0a660baed74cdd87f93216931b88d36925377190af"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ugh…",
+      "kr_sha256": "dc3eb6a000b381c6d2804d01bb47d1ac435846917fdee8f132f3867c73498942",
+      "en_sha256": "6fb0d9d340563371f5d17c4f9b0c9b58564f954a872c174b444bafe8c1c1d134"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ale skoro czas pasażerów jest w trakcie jazdy zawieszony, to i trawienie, można przyjąć, nie zachodzi, więc w ostatecznym rozrachunku dawało się ich odtworzyć.",
+      "kr_sha256": "0d015ffdb39fefe2dec408833b7028c8cc34dd60effe4843fa3afecf8401163d",
+      "en_sha256": "f0977dd8c8b33cf0d2f2053ac615b99de6444729f339cd3e2985bfc80e1f8f7d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Krwiopijca…? Cóż to, u licha, jest?",
+      "kr_sha256": "69e11499a2afe723c4ae66521066c1663066042c1eccb06e7fa938608be54aac",
+      "en_sha256": "fea71b0c25f508c04772b8f5bb3e08fd7d628c021046374cc6eb8f3a22e31efa"
+    },
+    "dataList[id=30].content": {
+      "pl": "Hm. Jeśli tylko wepchnięto ich komuś do gęby, to można rozpruć brzuch i poskładać kawałki połączone tymi nitkami, co przypominają żyły.",
+      "kr_sha256": "8a491c068d56e2278d8cd05cc4da083a1f492d432a04e7a66500552ea3923074",
+      "en_sha256": "19a4047458cc40e4617838cbafb663b168f48240e0eb8925f3bce11e526dd995"
+    },
+    "dataList[id=31].content": {
+      "pl": "Ale z Bukłakami Krwi jest inaczej. Ślepo szukają krwi i podtrzymują swoje istnienie, wchłaniając krew ofiar…",
+      "kr_sha256": "59a8dafdc44b1372ad76246cac4feda15b44909537c575804a7d489992bf0a0b",
+      "en_sha256": "307582b19dd65dd53ac4ce090a545917a794a68558128d6bbd6381f888a51fb7"
+    },
+    "dataList[id=32].content": {
+      "pl": "Podobno też zużywają po trochu krew na własne utrzymanie.",
+      "kr_sha256": "5fbe1c59ff4a8df2fb3725251f7627dc23843e38b79850d5cd00b1df391595b4",
+      "en_sha256": "ab12ad1df06abaac0c57577e8dda03f6a34fe3bf6c35a34d68c256e7b94a8ac3"
+    },
+    "dataList[id=33].content": {
+      "pl": "Co? Przecież dopiero co mówiłaś, że tu nic się nie trawi?",
+      "kr_sha256": "8ca8ee867fb8899d9b6ef7cdc94d835ad9eb6ab1888b42bca65ac8489579ecdd",
+      "en_sha256": "73c94b9a0fe5c76936d760d5e518d07aef57299909c131b400fd06ce72aaa1ba"
+    },
+    "dataList[id=34].content": {
+      "pl": "Wnioskując dalej… dla Krwiopijców i Bukłaków Krwi krew to chyba coś innego niż posiłek, z którego czerpie się energię.",
+      "kr_sha256": "62d20b9cb500f21d6fc57d000aaa8d04f1ed82eb65a570f6d6038b2c1a2e7bd1",
+      "en_sha256": "2812d918d14908d1bddcf144048feacd4ddeefb507179ad7dd99efa7b5b31e89"
+    },
+    "dataList[id=35].content": {
+      "pl": "Krew jest dla nich czymś, co zawiera wiele rzeczy, które ich podtrzymują: uczucia, osiągnięcia, pieniądze, sens istnienia… Dlatego mogą zużywać krew, kiedy zechcą, a dzieje się to niezależnie od czegoś takiego jak trawienie.",
+      "kr_sha256": "d03e398115e3d37fef73ae411a68e4465c660a448b0b61fbf2cf8bffec76770e",
+      "en_sha256": "32953651a8767153e86e9a7c311081eb167a744959454c56f1e30447f9029546"
+    },
+    "dataList[id=36].content": {
+      "pl": "Yyy, jak by to… Nie załapałem nawet połowy z tego gadania, wiesz?",
+      "kr_sha256": "00d5710539e3462ab95c3b27a17f6e3a7a562a3011bad91e53b42beffa01791a",
+      "en_sha256": "1d052ee27f58b4643edef1bd7298dc9fff3ff14607e23544bd9ce58499308ab8"
+    },
+    "dataList[id=37].content": {
+      "pl": "…Choć czas jest teraz zawieszony, pan, panie Heathcliffie, wszak wciąż może się złościć, smucić czy cieszyć.",
+      "kr_sha256": "80f6df039b395205d1dbc559b4fca56d0b5a51f2c58f295b6daee73e9101a5dd",
+      "en_sha256": "f1c944762be2a67384ef00f88e516636e2b9e3948f1c71bb14306714e3f9e205"
+    },
+    "dataList[id=38].content": {
+      "pl": "Hę? No… niby tak.",
+      "kr_sha256": "66ada326967ab816ad3000dedc802c6665ad2f1364e4fe7c17976d2c12b14a2f",
+      "en_sha256": "c74fe99e2a401616dd14a72963edfb05afba9832082bb7df86a4a8eadefdae76"
+    },
+    "dataList[id=39].content": {
+      "pl": "Czy uczucie się zmieniło, czy zgasło, by narodzić się na nowo, tego nie wiadomo; można jednak rzec, że uczucie, które minęło, przestało istnieć.",
+      "kr_sha256": "d125ece59150280daaa6b906d28b445b2de408f2b7d70d2162c80e0adce134b9",
+      "en_sha256": "ce251c7b97c35e04792c906b2c4a42f144aaef8a4ae7e57c5d362e851458cd59"
+    },
+    "dataList[id=3].content": {
+      "pl": "Hę… Nie myślałem, że akurat ty nie będziesz wiedzieć. Zdawało mi się, że o takich dziwach wiesz wszystko.",
+      "kr_sha256": "546f315368fc9e5ffb155e4af9642afb5c9fa30347b33858fa01752ff5ee9ea0",
+      "en_sha256": "45ca784495bc993bb27a4b8975e0b4fc13dd11c93e559b447b71a1e77e7e7663"
+    },
+    "dataList[id=40].content": {
+      "pl": "Czyż wola życia pasażerów i wartość ich istnienia nie zanikają z wolna nawet w zatrzymanym czasie? Panna Faust tłumaczy, że krew jest dla Krwiopijcy… właśnie czymś takim.",
+      "kr_sha256": "2d11ca5ba37d7cc9a8914d0b6866a6136e617808211fae00964485e11daba9c0",
+      "en_sha256": "7c502887a8def6d80c8ecf7629c7d7bf142ce0ce6afdeef2ecf5f43e61c12fb3"
+    },
+    "dataList[id=41].content": {
+      "pl": "Aha… I dlatego się to ‘ulatnia’, tak?",
+      "kr_sha256": "af97aaed70479eddf9e551e527be805dd9dd7234ac07f32d28307bf7c3557435",
+      "en_sha256": "4934c1c05f3f226b30106b4508b826f701ad870ad7743ba7ccd946f7d94998d4"
+    },
+    "dataList[id=42].content": {
+      "pl": "Składnik pasażerów… czyli krew łącząca kawałki ciała też znika, więc tych kawałków nie da się już pozbierać.",
+      "kr_sha256": "cfa537d9b9aadb5eb595726c7a4ffd66d326ea4f4a3ef6e1445c19986b954ad5",
+      "en_sha256": "58d0086b63df7d3ff49553faa1e4008d7110e89744ae26bfdb2e0fd357d0617e"
+    },
+    "dataList[id=43].content": {
+      "pl": "W rozumowaniu nie ma sprzeczności.",
+      "kr_sha256": "bf33735fae2169451b208c183c5a0b75ff12bbca6ef2c0a2a3c2db58aff2fce5",
+      "en_sha256": "9dcec48cd75440943d0d77666e7f7c0764cdd4eda156c113ae262b4a7cfce9c8"
+    },
+    "dataList[id=44].content": {
+      "pl": "…Zapadła chwila ciszy.",
+      "kr_sha256": "75f43b266081188af92f9cc7b190a37831670c794b4513cfe06f608d4c3b55c7",
+      "en_sha256": "8c0c9667fe8a564b89d7b575447a261191e18f19bf38a015bef5de105d7b9bc6"
+    },
+    "dataList[id=45].content": {
+      "pl": "Fala informacji, która nagle na nas spadła, była zbyt wysoka. Nie wiedzieliśmy nawet, jak je połączyć, żeby dojść do jakiegoś wniosku.",
+      "kr_sha256": "328dbac6a2262a5631776bd5c838e1d2370d7babd621ecc7d47ee782dc4eade0",
+      "en_sha256": "7a4e646ed35ce177d4e0f32dfb68e4e7157011444dc343be6b163e667b4a6785"
+    },
+    "dataList[id=46].content": {
+      "pl": "Chciałbym zadać kilka pytań.",
+      "kr_sha256": "5845fed39676a75160ce4493add48100ffc1c920d95b9ddb116ab731f8eeeacb",
+      "en_sha256": "1ac4622cd3529f04f0451e305ea934dfee112110a20b87827850c943cf77bc76"
+    },
+    "dataList[id=47].content": {
+      "pl": "Pierwszy przerwał ciszę Yi Sang.",
+      "kr_sha256": "fc50f518a298d7b1dfcb8b698751e1ae56ea255af15f811718b05914cfd84a7e",
+      "en_sha256": "6090b4f05be86e4fdfa8eeed953208afabb47a6a381d6c1eab6aea9824519543"
+    },
+    "dataList[id=48].content": {
+      "pl": "Czy istoty zwane Bukłakami Krwi tworzy sam Krwiopijca? A jeśli tak, to w jaki sposób…",
+      "kr_sha256": "df96645573d85869f6c06cd9d3b3a0196cec7238fcece28b21d4b0c65c8b16bf",
+      "en_sha256": "0df474608694594621446c792e74b5ffacbd0ec61f5b7ea3eac7d2a03a6b7115"
+    },
+    "dataList[id=49].content": {
+      "pl": "…Do tego mam ograniczony dostęp.",
+      "kr_sha256": "1f8e3ab2af83fa7bab04db959ab3b33c86d9941358f02618c7853c8982731913",
+      "en_sha256": "c103a747520fb79294f672bb76d9b25c279fb73c151f373c8d644ca599eca5c3"
+    },
+    "dataList[id=4].content": {
+      "pl": "Jam o czymś takim ni nie czytała, ni nie słyszała?! Azaliż jakiś artykuł umknął mej pamięci?!",
+      "kr_sha256": "d960da4e5a5102305b434ba4898c68a7fb233d48f14b7a6a38dec3e8f7c14ca7",
+      "en_sha256": "d5dcc68c925b7bd097c4faab1bb921bbe26f558e511991b9578028ca7374030a"
+    },
+    "dataList[id=50].content": {
+      "pl": "Faust odpowiada, ukradkiem unikając wzroku Yi Sanga.",
+      "kr_sha256": "3c896dc15b9d1ed407934d1d1e6497bc4b8181e4ae2991bc55cd599ecbd392f6",
+      "en_sha256": "15341724e9f54fc57e5ad3fae64ee90d2b1edd4601c9375b711ec3f8854892eb"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Nic nie poradzę. Ani ja, ani Faust nie chcemy jeszcze bardziej niepokoić Grzeszników, mówiąc im, w jakim jest położeniu.",
+      "kr_sha256": "d3409ece6beec600b8e48b25dd6ca3de22d78cd40192ce2b7bccf6f49bc7d4c9",
+      "en_sha256": "7086a1899357b5ada95c5db460ca19991dc5fe2f032016ad77e6f2a31a6c6d48"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ograniczony… Ach, w rzeczy samej. Mówiła pani kiedyś…",
+      "kr_sha256": "adedad731fdae8082ff025f093112e86ec6ba3be1ff3352572c40677d872bfff",
+      "en_sha256": "e398aac1e6a464bf44d8c9afef0f97b132ee7ab6f9feb756974c64bbdd861993"
+    },
+    "dataList[id=53].content": {
+      "pl": "To tylko przypuszczenie… ale żeby zrobić z kogoś Bukłak Krwi, zapewne potrzebny jest jakiś kontakt. Inaczej nie miałoby sensu, że my, najbardziej uciążliwi, wciąż jesteśmy cali.",
+      "kr_sha256": "cfdbc53908f4c4719fef623c5be8263ed93e2a20cf5798b41dde05346df708a6",
+      "en_sha256": "4c28631bbf96930cf3490177d7aa957738e1a968d92fc2d3559eb1fd56108958"
+    },
+    "dataList[id=54].content": {
+      "pl": "Hm, to ma sens.",
+      "kr_sha256": "bd3304eb23d5d32fee6ed4bb72dd640eb329ccc1a2908879464aca632a44b6cf",
+      "en_sha256": "4eeb1f4d7e6f97ebd5190fbc422ae9ce2dec3b4a15943e01947efffa0bf69b84"
+    },
+    "dataList[id=55].content": {
+      "pl": "A zatem! Ten okrutny Krwiopijca kryje się gdzieś w tym pociągu!",
+      "kr_sha256": "483cc0df0714c1370a741e25732a192154e9f6c26943dd09f7fd71c8230a4628",
+      "en_sha256": "062bbbd906a08048ae606691f4a6fa6eab37b94d743da6b9c547e16f0f353c4d"
+    },
+    "dataList[id=56].content": {
+      "pl": "Tak należy przypuszczać. Jeśli wierzyć słowom Fiksera, którego przed chwilą widzieliśmy, Bukłaki Krwi napływają od tylnych wagonów…",
+      "kr_sha256": "13cdebf69e479d513570882694c47806a98a12c3d8a3dfb54d0b5dceb2cd44ef",
+      "en_sha256": "920c754cb9ebde50b8c0c8848bb074e7740bac97f8afa6cb0135fbc2a2c1c17a"
+    },
+    "dataList[id=57].content": {
+      "pl": "Innymi słowy, idąc naprzód, z całą pewnością natkniemy się na tego Krwiopijcę.",
+      "kr_sha256": "700f63e67141462b380c47ccee0713e4fb711dc2133448fac1d253455356b7e9",
+      "en_sha256": "72459495a4edbd38b356cbc3c26b412decddf37b8acedd53cffc7c738543b73f"
+    },
+    "dataList[id=58].content": {
+      "pl": "Wybornie! Okazji, by pomścić krzywdę niewinnych pasażerów, za nic nie przepuszczę!",
+      "kr_sha256": "2fa321d9ac56cb7964dc2afbd706f7c44f536df22084a3a9870a91db01c28d41",
+      "en_sha256": "609065be7866abb2464008f63ab30a098a541b23bda9d38d0d0163cb212e0de8"
+    },
+    "dataList[id=59].content": {
+      "pl": "…Dante.",
+      "kr_sha256": "a5ca3fe321f84e11bad6af1cead13e2a3adfe06cdb5c446a80ff43174fb0154b",
+      "en_sha256": "8628cbc54bc0115a5dc650c4c565b95e769b3bb97ba9711a4d9f10f384858f74"
+    },
+    "dataList[id=5].content": {
+      "pl": "Don Quixote naprawdę nie miała pojęcia, o czym mowa; zmarszczyła mocno brwi, jakby próbowała cokolwiek sobie przypomnieć.",
+      "kr_sha256": "2063f3cb44c277acefd8e1950afc68b03fe2e6cbfa3e0f4bf8a3b33f30ea47bf",
+      "en_sha256": "22089d75ef43ee19a2738602d41e4dd7858b7cabefbdf59b6098a0bc49eca893"
+    },
+    "dataList[id=60].content": {
+      "pl": "Pośród rozpromienionej Don Quixote i Grzeszników, którzy mruczeli, że przynajmniej cel stał się jasny, Faust ukradkiem skinęła mi głową.",
+      "kr_sha256": "a3e48425942c2ef9561a8d0487a8c226b96b2aa9e7c8d59fedd4bfaf3d693e4e",
+      "en_sha256": "28263b15a6b3cdc052f9f0ad9ef69126877d03522a72805b457dab741246d195"
+    },
+    "dataList[id=61].content": {
+      "pl": "<…No to ruszamy.>",
+      "kr_sha256": "5ec259e46690e44a15d2a3dd59219d005b7772290a682573a5e295477a31ad2a",
+      "en_sha256": "2785745351e4c378bdb016f250e1cb0e76df2831ecd523e07c83bfdf25db5aa7"
+    },
+    "dataList[id=62].content": {
+      "pl": "Przy tym, co w tej chwili wiemy, nic lepszego nie wymyślimy.",
+      "kr_sha256": "e328f470664cc1d43cb25603dcaddb7cbcda33e24db76c217e91390211f096a2",
+      "en_sha256": "f3c4e4943a011f356a1e389d15b434abe9415a71c711f035839801d05ba8001d"
+    },
+    "dataList[id=63].content": {
+      "pl": "Na razie… idziemy naprzód.",
+      "kr_sha256": "0770693b810cac739dec9692db94a518e439d9093d2ff721abe65005745f8bea",
+      "en_sha256": "064ab74e6464ae997999a0c8267111c41af811dcfd892c1f04a5588a3b29b7fa"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ja też nie wiedziałem, że istnieją naprawdę… Myślałem, że to tylko straszne bajki… Podobno boją się czosnku i słońca…?",
+      "kr_sha256": "66c9096c1c951b6d06bdaac975a9b4e9a204beafb29049fd145d00e683e6c6a8",
+      "en_sha256": "0c137952f51fa943cf31b392dddd1df924d89dc7d6ebea33c9e2f981903c0543"
+    },
+    "dataList[id=7].content": {
+      "pl": "Och~ Ja słyszałem coś trochę innego. Podobno z tym słońcem i czosnkiem to plotki, a tak naprawdę boją się wody.",
+      "kr_sha256": "a6c9964dca7cb135bffb48becd904b232c0943125d1b05180abe4254f941b142",
+      "en_sha256": "5fe9f21a92c6370cd5894eb23d2398d2de6987421eb69014ad0bf5ed0b5f97dc"
+    },
+    "dataList[id=8].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=9].content": {
+      "pl": "…I do mnie docierały raporty o Krwiopijcach. W czasach, gdy byłam dowódcą.",
+      "kr_sha256": "e5c5c096c7d2abec242a2c917629202a0d8a9ec3552533d373e311fa986c61d6",
+      "en_sha256": "cf16b9062ad3de9f294383a1cf6aa653c798a506c5f7790d36a08298b3e72884"
+    }
+  }
+}

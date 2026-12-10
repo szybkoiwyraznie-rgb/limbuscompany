@@ -1,0 +1,289 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Zgodnie z planem rozdzieliliśmy się na chwilę z Indygowym Starcem i każdy płynął do ustalonego miejsca.",
+      "kr_sha256": "6e5153b25c4a2f01caf94528386e6f655d96a0ac71277e51f43743ed4341ed0f",
+      "en_sha256": "d4a07a21f31552fc91ade306e43f047394cc27de4352403e99833ff8d2a57cb2"
+    },
+    "dataList[id=10].content": {
+      "pl": "Mamy też informacje od Indygowego Starca, więc oceniam, że przewidywania będą dość dokładne.",
+      "kr_sha256": "38eb2e8bd44aa32e53788101dadc2b90009ed8c676b6b7778f54ae2f2e1751bb",
+      "en_sha256": "72a1d4059e0e277e2fe6c8b7f833892618233a6d021d0644244e4d0582013447"
+    },
+    "dataList[id=11].content": {
+      "pl": "Co? To Zegarowy Łeb robi za kompas? Trzeba było tak od razu…",
+      "kr_sha256": "1d4481658c86e611fe70f249c70384223005f06beaa066c5659c3f6729a468ec",
+      "en_sha256": "b5a7216f0e039263088e95a9ced5f82a0ff86fb96e02d100a535d9de2ff16cab"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ten sposób w ogóle wchodzi w grę tylko dlatego, że Jezioro to szczególna, rozległa i otwarta przestrzeń.",
+      "kr_sha256": "5269864e232948c7543c3215a5e0d8f1b6a91495dd61142a19b1718654fe2e59",
+      "en_sha256": "1360a287cd87fab40288edfd0314f90f696e0c399808caa38605006427037cd7"
+    },
+    "dataList[id=13].content": {
+      "pl": "Lądowe Miasto jest szczelnie wypełnione budowlami nad ziemią i pod nią, a w nich mnóstwem ludzi, więc Złotą Gałąź trudno wyczuć inaczej niż z bliska, a nawet idąc we wskazanym kierunku, nic się nie zyska, jeśli drogę zagrodzi wielki mur.",
+      "kr_sha256": "b2c2dd91a354baf164521639a5292d3349e0f07e13a7ceafae25679508431bbc",
+      "en_sha256": "cea1c941a2a01da930b1531b6aa084e5a4f2a6a0d8a8742684d2af17c0a86e8d"
+    },
+    "dataList[id=14].content": {
+      "pl": "Tsk, czyli wszędzie indziej to znowu zwykły Zegarowy Łeb.",
+      "kr_sha256": "f93013a17e3e0d05013ebd761445a6a45b834f0a1fc694d7afbca7b425b05e26",
+      "en_sha256": "9b9457e78b69240eb052c74aea61f8e6c156020cff7c654f6c28c2d08930132e"
+    },
+    "dataList[id=15].content": {
+      "pl": "<Więc o to chodzi. Dlatego mimo odległości coraz wyraźniej czuję, gdzie jest Złota Gałąź…>",
+      "kr_sha256": "9eb58083ed4418eea893a643d2ab9600c177df7b2da9e1a1a31456d9c107fbfa",
+      "en_sha256": "e0dfe3b4e7e20f886e81fa7d2525fec1b19e4ce02b0b0efd0b3361afb98892ba"
+    },
+    "dataList[id=16].content": {
+      "pl": "Wskazałem palcem kierunek, z którego dochodziło to mgliste wrażenie w mojej głowie.",
+      "kr_sha256": "6be8ccecef93ad9a6e5014c6465b0496471346041cc8d1b3d53495489b746681",
+      "en_sha256": "8615a828a85d3b63d9e15453759dea01f8a2ccba9dad8f4c3d850c5782713bdf"
+    },
+    "dataList[id=17].content": {
+      "pl": "Przyjęłam. Zmieniamy kurs w tę stronę.",
+      "kr_sha256": "dbe5a3f43ef13ee640d8ff5c61c37b33e86c64b1c3b4cf2491dfdf7ba185bb54",
+      "en_sha256": "13dc428c895e1146d43d41d7324b3bff61f077c3598a81d897ee723e262fd0a0"
+    },
+    "dataList[id=18].content": {
+      "pl": "Na słowo Faust Ishmael bez słowa przełożyła ster.",
+      "kr_sha256": "3d1e1c462fc79f52feec9aa29fd7784bf014dfe4a573311c416723cc9d01f900",
+      "en_sha256": "08ce82d6281e2ddbd0465e7dc6b9db0d2e895322f95ab5277ca4ecc2dd3d8b71"
+    },
+    "dataList[id=19].content": {
+      "pl": "I tak coś, co mogło być wyspą albo rafą, było coraz bliżej, a ciasną łódź spowiła ciężka cisza.",
+      "kr_sha256": "b8ce01fc8814aa92c4870f11253162027ff091c3e7cd2b84bd15ef92b44f60eb",
+      "en_sha256": "05a9f35d032bdf14d1443c5be398202a0fd7847b2ed728c65ac2db9a9b066bc8"
+    },
+    "dataList[id=1].content": {
+      "pl": "<…Coś tam chyba pływa.>",
+      "kr_sha256": "105073d8e5433bb3a247931093296aa88a619760242f267421486e4e5eeaca30",
+      "en_sha256": "3c97c2a33653b1d219d46ec477644c8becb4ee6dc981f3db2a6df65a3d2da12c"
+    },
+    "dataList[id=20].content": {
+      "pl": "…Ach.",
+      "kr_sha256": "69a52d6452685e9d4a2590df9b0cd4f074465a5a8e6e347d0b4bc10652bfd80a",
+      "en_sha256": "cef3928f35425675a780289885db86bb0d44bb09eed95edff272fcd6f1c28bc3"
+    },
+    "dataList[id=21].content": {
+      "pl": "Aż do chwili, gdy z ust Ishmael wyrwało się ciche westchnienie, jakby coś zrozumiała.",
+      "kr_sha256": "97af47f60cc76a11b97e459d3eda767ac553d3e846743d8e47b4c6fc86eacfb9",
+      "en_sha256": "d91b51cba9e61b2f7ef6b83bc43abff49e838d5d2a92b76133a2fb2ec0d4f0be"
+    },
+    "dataList[id=22].content": {
+      "pl": "Więc to to jezioro.",
+      "kr_sha256": "cc1efb230e022b8e993214732752fb91b8b2c5464c5871ec3e36814e99a46f5a",
+      "en_sha256": "d8de7f1281f197dcbc635d881bd06e165d5b43c25e9466d7cb993f4edcf16efe"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wyraz twarzy Ishmael był… czymś, czego nie dało się nazwać jednym spojrzeniem.",
+      "kr_sha256": "49383167f20e99eaa323e4112bd032ef11e99737d57ca3661dabc392691dc3a5",
+      "en_sha256": "a1959d4cf9bf5613f66999bc1bda195d22a0f86f317c1809eab9336bc81f92f0"
+    },
+    "dataList[id=24].content": {
+      "pl": "Mógł wyglądać jak uśmiech, nad którym nie panowała, bo nie umiała opanować radości, że znalazła to, czego tak długo szukała.",
+      "kr_sha256": "d92fe1596f34e3ca7a1fb060c6195aa15dc7991af4dcacbbe8ab01e23167cce1",
+      "en_sha256": "a16d0ff53b8bbca4eb0153c8acb76bfa972027a3974c51332c81dd67c65b60ad"
+    },
+    "dataList[id=25].content": {
+      "pl": "A zarazem lekko drżące policzki i brwi, i spływający po nich pot czy może bryzgi jeziora, zdradzały skrajne napięcie przed grozą, której zaraz miała stawić czoła.",
+      "kr_sha256": "f9f7a42b023b72f14cb72c2a7b6dd707aeb0ae6363563e3207ccdd276351db56",
+      "en_sha256": "0bbb4f342245aeb04b23ec86c7e138da6a5c2f8615d7ad79f9b0fb36e535f375"
+    },
+    "dataList[id=26].content": {
+      "pl": "Ishmael, czy coś pani zrozumiała?",
+      "kr_sha256": "81795042c3204850938ae3992a2ae561afca28714a21f3c37f752755e4e8c73a",
+      "en_sha256": "eea92494c845ade3ab9dfaba86b7eab444893c5bb7014ed7dda77298163bbcd2"
+    },
+    "dataList[id=27].content": {
+      "pl": "…Tak. Doskonale wiem, co tu trzeba zrobić.",
+      "kr_sha256": "48ddbbd1995dc8a64b21a57bb9091d340cff357cbb72c4e686e8b63fd9f3ce1f",
+      "en_sha256": "adb92628c38d035201c63d3858f7b2840e0ef7dfe37cced29ebe54840fdccfb1"
+    },
+    "dataList[id=28].content": {
+      "pl": "Outis. Siedzę na rufie i nie widzę dokładnie. Więc proszę mi powiedzieć wszystko, co jest przed naszą łodzią: co, ile tego i jak duże.",
+      "kr_sha256": "caaffdd87599d9303a254d610300a2c1e29d0b904ab3334f96d5680d7ced70af",
+      "en_sha256": "d244af03d852f1e87c65b6a338b614fa9a45337d4fed16afdc618882c8acf938"
+    },
+    "dataList[id=29].content": {
+      "pl": "…Wokół raf płyną silne prądy, więc trzeba szybko ustalić, jak je ominąć, tak? Przyjęłam.",
+      "kr_sha256": "bac14ed574f2f913a60ff042282c7492122a4516d6849dad0d5c0d82e29c0dc0",
+      "en_sha256": "cfdc9225013542045590681dd9a206e779769eee728b47eea2e2bf14ec445d1e"
+    },
+    "dataList[id=2].content": {
+      "pl": "Niedługo po tym, jak minęliśmy granicę, za którą jezioro przybierało czarnoszarą barwę, na wodzie zamajaczyło coś białawego.",
+      "kr_sha256": "512e2d20fc49ab19e78605e083aa199fdbfbae6fd57754117f72fe4d65ea1aa0",
+      "en_sha256": "42706f59dced5a2b8cccae78d1453677d7d709bd6f3a870f490573436a8db0f3"
+    },
+    "dataList[id=30].content": {
+      "pl": "Outis mocno kiwnęła głową, powoli wstała z miejsca i, łapiąc równowagę w kołyszącej się łodzi, spojrzała przed siebie.",
+      "kr_sha256": "116f5b101c979f67090a8fa69fe84437fdb0e1f5713453632fff217d7d1679b8",
+      "en_sha256": "2610cac61f5e95821c864825a87598af45f6851318d9f1947404b694c76203ed"
+    },
+    "dataList[id=31].content": {
+      "pl": "Na mniej więcej trzystu pięćdziesięciu metrach jedna maleńka rafa, gładka i lśniąca. Jakieś pięćset metrów dalej średniej wielkości rafa z charakterystycznym garbem.",
+      "kr_sha256": "bf09f0980ba77ef6bbfc8338ba9792551a783b4f07be9ec94b0f463f2b393bea",
+      "en_sha256": "665267203fc4770573c3081389a18be84c50c44faf733551144d145979ab542f"
+    },
+    "dataList[id=32].content": {
+      "pl": "Dalej.",
+      "kr_sha256": "bc90be9e7dfdc94ebbcd3ee4bd66c8d7f67c840d92e92bbaac07c85a1e16dd0b",
+      "en_sha256": "f3daf2941865055833e9db4c9bab5d1280281952bb1699514a28ee4c67256573"
+    },
+    "dataList[id=33].content": {
+      "pl": "Hm. A niedaleko od niej duża wyspa o chropowatej powierzchni, cała w dziurach… Ach, przy bliższym przyjrzeniu się to trzy, cztery takie zbite razem.",
+      "kr_sha256": "b1c16f30c9e2100194d44fe8156b08a81a7bd5ba67d89d8f8e3e059a62c54681",
+      "en_sha256": "18724ed30ffaf0471fed012295ce296f2c82ec18260b32f44bd8c2ba02d79b46"
+    },
+    "dataList[id=34].content": {
+      "pl": "…Dobrze.",
+      "kr_sha256": "1cc80c48876a0c43c3454302cd42a47f090b4bba46e233073d8f32332faa67ce",
+      "en_sha256": "2c33dcef91e066247cc05cc403f99dcf572e5bb8f45656fec462270e689916b6"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ishmael zaczęła regulować ster i moc silnika, jakby coś sobie poukładała w głowie.",
+      "kr_sha256": "b4452bfc785b7f1d035691f16a2c5812f8db75449cf0822cd01435fbf643ba79",
+      "en_sha256": "6d941baa5564c523184e41cf3ad334d6e396ab458e4b373248c5f9369538c5ca"
+    },
+    "dataList[id=36].content": {
+      "pl": "…Dobrze. Pierwszą rafę minęliśmy bez szwanku.",
+      "kr_sha256": "c392b1926b4c749bbb9712cfba46d404b7383ca50e13014513eb09843c244e0a",
+      "en_sha256": "58d924130ccf1ad92a1ab3de0f0f5f189f5d7479c08236d8e4d56cac20c3d825"
+    },
+    "dataList[id=37].content": {
+      "pl": "Jakoś… jak na rafę ma inną fakturę, niż się spodziewałem, prawda?",
+      "kr_sha256": "479e0d17601e0ae9457e72e0b32fdafb8893f95b84792844b8bf2f360ab78d43",
+      "en_sha256": "c03e3f7410c99ab32a891a3e785816d2f286748ddce85313fe92c12fbbde71f2"
+    },
+    "dataList[id=38].content": {
+      "pl": "D. W. To nie jest zrobione z twardej skały ani z ziemi.",
+      "kr_sha256": "2f236ec46ddb8ba86b4ea8643bb84775ccb58ca06ae48f2c45fdf6d7da3a4ccf",
+      "en_sha256": "34bf1e6e74d8d998e3ff24a54ef801a9dad97223006e581ad02d65e1f99588d3"
+    },
+    "dataList[id=39].content": {
+      "pl": "Druga też za nami.",
+      "kr_sha256": "4247188da4b2b8c9cbc7880e84f5cfc5f4ebe89e4dce540351e41303fe418008",
+      "en_sha256": "e8dc5fec416eac65f9f26b74e5046cd05dc4e7cbfa361426b7e01e0fda6edf0d"
+    },
+    "dataList[id=3].content": {
+      "pl": "To… wyspy? Coś ich dużo…",
+      "kr_sha256": "d9882f403be9345b886b10ed35c0cb9ee4cbadfa76852d68efe9da4a8474fc11",
+      "en_sha256": "148debe5dbebe9c8b50034bc51255b8a1297ded3d0defb5ea76a6bf5a43e04ed"
+    },
+    "dataList[id=40].content": {
+      "pl": "Ej, zasłaniają mi ten wielki i ten tyczkowaty z przodu, więc nie widzę. Co jest nie tak z tą fakturą?",
+      "kr_sha256": "fa9cf45e72ba1c332f1b79fa0a3da76dbe9fc7572816a679950725baf014e681",
+      "en_sha256": "69359e5500379bda1f20f712f20017c327213684f4c4f479c6124925f51a5735"
+    },
+    "dataList[id=41].content": {
+      "pl": "Hmf. To coś żyje i oddycha.",
+      "kr_sha256": "e9737c2d2e82295489dda0e0bcc243380a6529967f04120c0e9adfa56824e8bf",
+      "en_sha256": "8df62d12242878299ebd6b230b8e2e951625fcd9ed089f57cff0cc7428eb9e45"
+    },
+    "dataList[id=42].content": {
+      "pl": "Co?",
+      "kr_sha256": "ad515411f8355b6183c96154ec9514f8daa2a114beedbd128930008eb202d731",
+      "en_sha256": "a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d"
+    },
+    "dataList[id=43].content": {
+      "pl": "…Chwila. Foko! Gdzie ty sterujesz?! Jak tak dalej pójdzie, wpadniemy na trzecią rafę!",
+      "kr_sha256": "4688ac14e620f764fba6c4c8bf5ba2931ee630a22ff114b24e6326049de2f7f4",
+      "en_sha256": "8e63aaba93bb8485150d96a195a662ea09a21b5f3623b3b7b8d9623e90fbb7d5"
+    },
+    "dataList[id=44].content": {
+      "pl": "Dobrze płyniemy, Outis. Tam właśnie wysiadamy.",
+      "kr_sha256": "161aa45f9e98fb802ea0d8923e3818bf334718919f9e109db989d509035f56a1",
+      "en_sha256": "4cab57cb37f5c732203ea89a16b63bbde6806b937166ea07c9fe90069c1c6407"
+    },
+    "dataList[id=45].content": {
+      "pl": "Czekaj, o tamtą chodzi? Tę obrzydliwą wyspę, całą w dziurach?",
+      "kr_sha256": "16c14dd3eb6251c055068728816f226b84c43f535aa76484f48edb5ee9879113",
+      "en_sha256": "29a0568e0e2251ea7c02a0135bbc5b0df27c0adde510258d6c7bc09f187ca126"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ej! Jak ci odbiło, to świruj sobie sama! Tam nie ma nawet drzewa, o ludziach nie mówiąc, to po co tam wysiadać?",
+      "kr_sha256": "476ca89f936a973a3cbe5bd5571c5d715cca31ff2aca93f0f30f2459ac37b622",
+      "en_sha256": "467ec35e326b18b1962579e088c6a17d6fbd9f9a73b7379990fe8f705014b27a"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Już samo myślenie masz złe. Od początku.",
+      "kr_sha256": "fc83468a48a880fd15acb4170c3def8a18bb15fe52368b54d10b24549a0b0b05",
+      "en_sha256": "71b8e0ec6fbef9de5955180c3efeab77b88cbeb894246c756867a35f1dc65088"
+    },
+    "dataList[id=48].content": {
+      "pl": "Co niby złe…",
+      "kr_sha256": "99139d5ec21ec33f76d0fa05fe06dfae7f2ced3b2ca42d99b449d8a8859ef3fb",
+      "en_sha256": "350126b5d337c1925a638eb2506564dfdd312c84a56c86427bf7d18b3beaa654"
+    },
+    "dataList[id=49].content": {
+      "pl": "Zanim Heathcliff zdążył skończyć, łodzią wstrząsnął głośny łoskot, a burta z hałaśliwym zgrzytem prześlizgnęła się po czymś.",
+      "kr_sha256": "a7b014091fe8a7d582e23e9bd120bff5f9f1f165bfd82cf2d95506d6e8bfe071",
+      "en_sha256": "d493801ff42fae87a25dfacbde7c82f5bcafc816a7bba4770ca6e0d17feaf176"
+    },
+    "dataList[id=4].content": {
+      "pl": "Mogą to być rafy. Kto wie, może na tym jeziorze chodzi właśnie o to, żeby żeglować, omijając takie przeszkody.",
+      "kr_sha256": "e7b35d2ea2bd94806754504b84dd64cb06e1c66487b6ab020cd5938e01733031",
+      "en_sha256": "5bd9980921265c867a2f93401eedb00d5004e85188cd656a09867c4d9d2a7d51"
+    },
+    "dataList[id=50].content": {
+      "pl": "Kurde! Nie umiesz prosto sterować?!",
+      "kr_sha256": "803e13a19003d229f887f5cd1f97b380adea5f90d8d92929af31e54846ccfd77",
+      "en_sha256": "0d548bafa16561c9acca4cb8639f5ec5dc83aed49d79cf79a9fb3ae4945d53e6"
+    },
+    "dataList[id=51].content": {
+      "pl": "…Wręcz przeciwnie. Zrobiła to dobrze. Hu, hu.",
+      "kr_sha256": "786e45e4c1fb62a0fffef1a00df42d727fd04d1a0008d6c40c0f626445120d88",
+      "en_sha256": "a9d0437843d1803a9d3353c5265339f37d3fddefcdfc7fea4f56ac9cf8afffbf"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ta… biel. Czyżby, Ishmael?",
+      "kr_sha256": "9364506435aa6a6bfb9f3cb667616aa5f2f126bfc68cde848971db40e9dffc45",
+      "en_sha256": "9cff03d9fb772936f996ec4f285542e1b511e2d51033e414acf129ba75a2cc52"
+    },
+    "dataList[id=53].content": {
+      "pl": "Tak. To od początku nie są żadne wyspy.",
+      "kr_sha256": "845e1d833210aa1d0983737aee81a89a1c226c8cb0859069d5b25d62fafe783d",
+      "en_sha256": "512034953ee95ad6677e12a0ad23926db9ac2c0f5d108aaa005739dea7f43e9d"
+    },
+    "dataList[id=54].content": {
+      "pl": "Wtem to, co uważaliśmy za wyspę przy burcie, zaczęło dygotać z chrzęstem, jakby nadeszło trzęsienie ziemi.",
+      "kr_sha256": "c0d573d9d5899732c3f515b07c1b19569f380f12afaf115029ccd9979284ff71",
+      "en_sha256": "ff85bac77619300462f669754ad40d35db07043744eaf1a3464a95f57dd65631"
+    },
+    "dataList[id=55].content": {
+      "pl": "To wszystko… części jakiegoś wieloryba.",
+      "kr_sha256": "3652b751b2f9526fc697619b242ae98dac8af91be312adae3c94619634b3e3c7",
+      "en_sha256": "4658522d099efa36f1bc2b812fe6d08d238e88d85ece5c2a2ca686b0ef9c85c9"
+    },
+    "dataList[id=56].content": {
+      "pl": "Jakby przebudził się z długiego snu.",
+      "kr_sha256": "784fb6d6f1b92da7e3a55bc2398895c3f6f0c2f6261732f2b44903f9cae733e5",
+      "en_sha256": "7c5e6e1c7be718de654617056ac1ee2731b6c870e452e39669b5de68104df492"
+    },
+    "dataList[id=5].content": {
+      "pl": "Są bardzo różnej wielkości… Ale tamta jest o wiele za duża jak na rafę.",
+      "kr_sha256": "d23c81fba1ac2dcea639b02bb9fbff62b11a2f2fba113428f9f035bcd04ce190",
+      "en_sha256": "97bb6ecf8a964ff2344b6181f83f7e27473d0c3f95e9cdb2da7b3e4f9c9138bd"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czy coś pan wyczuwa, Dante?",
+      "kr_sha256": "ee4a18566e367ecc7cf18fac3abd617f9afb6d8073d0dd24f8447a5f553e6dcf",
+      "en_sha256": "eb50109d5a1172179fa0acf5ed63c400e07907c2761a233820bf94ab034efa73"
+    },
+    "dataList[id=7].content": {
+      "pl": "Moglibyśmy szukać przejścia tam, gdzie nie ma ich skupisk, lecz jeśli to zły kierunek, plan pójdzie na marne.",
+      "kr_sha256": "4d35daee23ddb432a26519b7067c74a7265ee6916399ac6315d3d84d66dfa447",
+      "en_sha256": "709f6a4987ecf60f2712baf51038fa050e477de43ede3c6ee23b364813c97e53"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Hm…>",
+      "kr_sha256": "58b3ca248899e553c67871b9d15fa9925f3cc663ebd3a3f67f3b318ce5fffa92",
+      "en_sha256": "b477ef3ef15bb12edc1dfdb4ed4eb115b57307fb0e4b7cd1d413f882c6a67aa5"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jeśli wskaże mi pan choćby przybliżony kierunek, na tej podstawie obliczę przewidywane położenie.",
+      "kr_sha256": "0ad4465247f12c1763649dda28123a61aec30a568a5f2d8796de7de9f6f86a19",
+      "en_sha256": "70a187ea87ae19b1ac89ec3c55e866ed52b201f673743359210e10632767af63"
+    }
+  }
+}

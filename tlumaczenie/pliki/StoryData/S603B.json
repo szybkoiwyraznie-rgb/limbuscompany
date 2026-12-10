@@ -1,0 +1,89 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ej, ty.",
+      "kr_sha256": "98df0253015976d12a143e32fd30b5250e0fe892079620f9822a9e1cfbae8528",
+      "en_sha256": "c03b78147660dc800ae9f0c3dec364a3f2c2d1fda515050ba2fb63a316bf4a16"
+    },
+    "dataList[id=10].content": {
+      "pl": "Co to za hałasy… O?",
+      "kr_sha256": "080956b9b0170e551904ef3373fc764b6e88f56f752f89130737af9f49d9f506",
+      "en_sha256": "c44a840487a54c4719e8bb4e9dd84017faf9c73cb4dbcf61e3cf09c2f427c988"
+    },
+    "dataList[id=11].content": {
+      "pl": "A to co za jedni? Czas sam nam się pcha w ręce?",
+      "kr_sha256": "986ad6593a8b124c63b8efb2d9deafd9f6b3ae0ec4d2f470069113aa08a6898b",
+      "en_sha256": "548b9f99104f31cdaa5ef207fb55db945a5a6fd057249e192f331d1b9c9441ce"
+    },
+    "dataList[id=12].content": {
+      "pl": "Dziesięć minut, a choćby i pięć, dawać, szybko!!",
+      "kr_sha256": "67387b29ba1eb0de0e3c6cb1f3958642ea14325296d125435770a6a2d5ae7833",
+      "en_sha256": "e8e6bec81b587f2bcd802b0eb2e04f3fbaf782c2ab4b60fa85b3e6cc22205f4d"
+    },
+    "dataList[id=13].content": {
+      "pl": "Co jest z wami… Ten i tamten, każdy tylko czas i czas!",
+      "kr_sha256": "4a9264a26cb5e46908acc53af5f3275329168ab76ac4bb49def1269cdbae7215",
+      "en_sha256": "66689e11f74584e6c61b829af974560be0e3fa90a47c77c65813247ad8de9cdb"
+    },
+    "dataList[id=14].content": {
+      "pl": "A jak nie… to zostaje tylko was wszystkich wykończyć i zabrać ten zegar!",
+      "kr_sha256": "e204faa5f906e23f82a0a79f14d9566aff36ac2caff033df55944396049f136c",
+      "en_sha256": "9996aa8b6646d31476d05873207be6665b47c1e491593726257ae0d018571549"
+    },
+    "dataList[id=15].content": {
+      "pl": "<Zegar?>",
+      "kr_sha256": "4400ef8ea00f76485046729171eb8c4749b70f9603872fcb14650ed5893418ac",
+      "en_sha256": "1e82f1c68e3148f5d33625db7476c112e8bf057cefb6c8478486c45945cb5e2c"
+    },
+    "dataList[id=16].content": {
+      "pl": "<…Mnie?>",
+      "kr_sha256": "167faba1098d7cb2275d3f7597f18010b31f6b898fbb84f645f0ff6783c908af",
+      "en_sha256": "a9ec46dcf443de034862370905cd4501bb51a1276a5e17a720a54ead332dd7d3"
+    },
+    "dataList[id=1].content": {
+      "pl": "…Fajny kapelusz. Gdzie kupiłeś?",
+      "kr_sha256": "2ab88a37e56d6c70a04423afbb249bc9bcfc3d774241f8e7604651c9d33306d9",
+      "en_sha256": "725139fb818d6c4f26ad004da7a37ad853b99eb322c9e33d1b466a54e024af81"
+    },
+    "dataList[id=2].content": {
+      "pl": "Iiiiii!! Przepraszam! Proszę brać wszystko! Może pan wziąć z mojego zegarka tyle czasu, ile pan chce!",
+      "kr_sha256": "3e1de3623de446cb88adc849776dff863f55b3954469de01ce245db605eed0b8",
+      "en_sha256": "0d57520c2ee7f029e78aeaa002b862b3b424fa0099ce7b0d058f94418403e6ca"
+    },
+    "dataList[id=3].content": {
+      "pl": "Mości Heathcliffieee…!!!!",
+      "kr_sha256": "4c39daa98c913ba3bfd052cd378f515e76cdda9ace3a7e677b0c2b439b5118ad",
+      "en_sha256": "8e5068ba411570ac906e3181b1ae38de0e16f3b56656a86fb8397f4f76f70d9d"
+    },
+    "dataList[id=4].content": {
+      "pl": "Heathcliff, który pochylał się nad leżącym i mówił do niego niskim głosem, wyglądał, trzeba przyznać, jak rasowy złoczyńca…",
+      "kr_sha256": "0900f141260a7e87a3c9cad5baee7e0d087c13f112380a12ad0045b871d5d520",
+      "en_sha256": "cc9ac4469e382923abd714241e07081a0e14a7ab7906fa89ca1b4fcb25ae3e89"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ej, przecież ja go tylko pochwaliłem! To on tak przesadza!",
+      "kr_sha256": "c6348d068a758aecb9a48218d07755dfb68897a3e554e4d882508f04118fd600",
+      "en_sha256": "9099a5167b84ab88a858e109035fe20bd3ab697077c9d8f4438cb7b475aa5b42"
+    },
+    "dataList[id=6].content": {
+      "pl": "J-ja poza tym nie mam kompletnie nic… Nawet gdyby mnie państwo porwali, nic się z tego nie wyciśnie…!",
+      "kr_sha256": "f4fed96d87baf1de4105dca8c8d664f78c03fbc5d84f72b026e0a4f7836201d8",
+      "en_sha256": "da72590ee7982570b5847022eaf95da58d2cdc98a085c3e57df3229bd7729686"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tylko nie porwanie… W domu czeka na mnie rodzina…!!!",
+      "kr_sha256": "67a7fbb2bb7893a900466943555e7b45f5b9d04567ecb352f590ceaf049e1aa0",
+      "en_sha256": "e9d2aaa5ffc4e37bcb289059f3646ad5cdaa26ba101301b8f1b0c5439443c9bf"
+    },
+    "dataList[id=8].content": {
+      "pl": "Człowiek, któremu mimochodem pomogliśmy, trząsł się i wrzeszczał w jakiś zupełnie przesadny sposób.",
+      "kr_sha256": "5ddc19608d90116d3378e31fc9c56bece9ab3b362ccd22d0ed613da7c74bfb86",
+      "en_sha256": "7b46a0490b37389d8329eaccbd5f416300c099dbb9bf0fa882f6641acf2e359a"
+    },
+    "dataList[id=9].content": {
+      "pl": "…I to w ciemnym, ustronnym miejscu, gdzie lada chwila mogli wyskoczyć następni.",
+      "kr_sha256": "5ed9556349b88b97e671c1e42780a8e8b0a7392a08d0135e48347f3671245ed3",
+      "en_sha256": "76660c6e5860e0b8a333dc687312ebd0c4b86916105d8ac12d2cd9a1c9294c63"
+    }
+  }
+}

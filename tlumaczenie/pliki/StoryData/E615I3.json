@@ -1,0 +1,34 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ha! Nie mogę na to patrzeć. Ej!",
+      "kr_sha256": "2a1ed645900e488646bae09b886a1af94f726b5b61cab1b8f32060ffd8528882",
+      "en_sha256": "800f22435790a8ede34105f2a15f99ed45240eb1333960841cfd88f08def278d"
+    },
+    "dataList[id=1].content": {
+      "pl": "Daj nam też porządnie widzieć, żebyśmy mogli walczyć!",
+      "kr_sha256": "6cd3248ff6d4cd63b61ccecc5a5813b526f8f684a5ad3acb69da4b7721fdf9de",
+      "en_sha256": "91bd76aa4ff7ae4ef36f19f942b15f1de657ee0fa2efaa0894aaa41d75332845"
+    },
+    "dataList[id=2].content": {
+      "pl": "Cholera… Nie sądziłem, że przyjdzie mi pokazać prawdziwą postać…",
+      "kr_sha256": "c864dda27fbaf4c29f7fae540d67818e8676cc126494bb7b543d77f6208549a9",
+      "en_sha256": "7ba92eb4a21d4d48a2c59c76c7511931a9fbac199377d34f217d1f0627e62393"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nie wiem, czy to przemawiały kolejne osobowości w jego głowie, czy naprawdę ‘wielu’, ale zewsząd niosły się głosy, wysokie i niskie.",
+      "kr_sha256": "7266989d1918b17b99ca19aa115eaba1fd166063c5b695f4106297f04d8601ef",
+      "en_sha256": "1f2ee15d6d6d094c3a03a3e9bcb870eae531c784c1ecf61019564c64732e7b97"
+    },
+    "dataList[id=4].content": {
+      "pl": "Osaczony Rozpruwacz Czasu chwycił skraj swojego długiego płaszcza i…",
+      "kr_sha256": "c70ff6613561b1540f1a53b28a0592d87823ce3dd6a7cffdb05b25735ba173b1",
+      "en_sha256": "ccd7217f6a97559849b5f1f12234013a4ebae8c837523e04bd4ffd65c2836021"
+    },
+    "dataList[id=5].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    }
+  }
+}

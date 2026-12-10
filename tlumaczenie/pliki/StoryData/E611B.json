@@ -1,0 +1,264 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "No dobra, tamci zarzekają się na wszystkie świętości, że to nie oni, a Rozpruwacz Czasu dalej grasuje. Jaki macie plan, wielcy detektywi?",
+      "kr_sha256": "f0172807aa9c407b5e93e02c38debfa498b400f7f0b158ea3483c944556522eb",
+      "en_sha256": "bd3e3625685f793db0cb8383ee0131d6e5e5f9622473d208e3b07719948fcfe6"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak uważasz i dlatego ich nie aresztujesz?",
+      "kr_sha256": "69148e380da0f71d0f9ac39d2e943822ee2867d6f70ad7508b105382370770f7",
+      "en_sha256": "5b7ce61f14f2cee08f050263840c025738ba28df892ee4cc805a5de01af19fb2"
+    },
+    "dataList[id=11].content": {
+      "pl": "Hę? Nie, wręcz przeciwnie.",
+      "kr_sha256": "194f7933cae7d73112f2073e24f28ba3715f62f5ab7cd7d1244c5501cb5744a7",
+      "en_sha256": "d5f3859d13c4cb6276d59c0ad17c42ff26a280a38fc4282f94faab3dfa8ce186"
+    },
+    "dataList[id=12].content": {
+      "pl": "Ja chcę zobaczyć, jak coś się zmienia.",
+      "kr_sha256": "2de346b9be42c04953494b80d9ae5f5fb8dd2c1dea59b297332598804dc74a54",
+      "en_sha256": "21e04cbc93221ccf8687aad2ef5adc15e471320dc2a62dc231961a5a36f19105"
+    },
+    "dataList[id=13].content": {
+      "pl": "Jak coś się zmienia…?",
+      "kr_sha256": "18f40877cb6599e6222f0fd89f85e344460a497cea3efa50c1f3ebf9b0fb02b5",
+      "en_sha256": "656b0d5e9871ee5b16f808c08b828964d97067b5aab7dc64f565ce9d6c571b87"
+    },
+    "dataList[id=14].content": {
+      "pl": "Przecież mówili, że Jurodiwi zaczynali jako mała, nic nieznacząca grupka, na którą nikt nawet nie spojrzał.",
+      "kr_sha256": "68e48df87d67020201b6407f7a5630d2778071b3606d4c361ec21671e32063fc",
+      "en_sha256": "81ae2df19d708e78e571c9af5641f98556d9dc68edb728e835a5554834aea937"
+    },
+    "dataList[id=15].content": {
+      "pl": "A potem ciągle poszerzali wpływy, aż w końcu w niektórych Gniazdach uchodzą za utrapienie, którego nie da się pozbyć.",
+      "kr_sha256": "00d5393c8d9c335e87465d93d1aeae3c4f0853863254abea545e39a0a65613d1",
+      "en_sha256": "2602879301562d1d10b093d47df979072e42cb10a1e5bd52cf3fdd631b853fb3"
+    },
+    "dataList[id=16].content": {
+      "pl": "W T Corp. ostatnio powstało nawet takie powiedzonko: ‘Czasu brak, a żalów w bród? Dołącz do Jurodiwych.’",
+      "kr_sha256": "a8a5b10952f037b22bc6e35c7b5c29e96ebc5d1e66f4613fe5ae5da4172bf87e",
+      "en_sha256": "1bb34c4c2e0a1cca05c06423b6646b183e5e5198ab02c055c44dfdf56955fe50"
+    },
+    "dataList[id=17].content": {
+      "pl": "W przeciwieństwie do większości ludzi, którzy godzą się z niesprawiedliwością i żyją dalej, oni nie umieli przejść obok obojętnie i postanowili to zmienić.",
+      "kr_sha256": "5657ea6d3288b2097572de751fd22ffc85bc024aaee5394d4e79cf6e501d1d19",
+      "en_sha256": "23d50f271251b94b9fd0bca7e1dc8e565f105ceb15f5ef60fdee2f583f232174"
+    },
+    "dataList[id=18].content": {
+      "pl": "No to chyba ciekawe, nie? Czego w końcu dokonają, skoro tak rozpaczliwie, tak uparcie tego pragną.",
+      "kr_sha256": "14187f6f311d0c48a686a8621c1e2a2b32a4e7998ecf32f09fcd32d25fd4a526",
+      "en_sha256": "9993b8c54abb14bdaf70351fe7f96496ca07cc5e3358a16faca8924d4ab8978f"
+    },
+    "dataList[id=19].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=1].content": {
+      "pl": "Ale… na razie podejrzani są tylko oni. Tamten typ przed chwilą wyszedł z kryjówki, to może pójdziemy za nim?",
+      "kr_sha256": "6342ad31fba26083dc0ab229c015893cb2caee4827bd89fe8db00b986b33221e",
+      "en_sha256": "7e77997c423fa42d0b1aea885b0f4a59b5d98f7f080d0996ebcb3884732ef046"
+    },
+    "dataList[id=20].content": {
+      "pl": "I tak to tylko bezsilne miotanie się.",
+      "kr_sha256": "26e27d52f584e6ecdfd075e1ea6758405f268c658269a803a4e78966d19fffd3",
+      "en_sha256": "20886d24dc58af260a715fdb4ae1918763170bba1c30bc0cd35c65ed2b22cc2e"
+    },
+    "dataList[id=21].content": {
+      "pl": "Ech…",
+      "kr_sha256": "857c694ed026b201906f4fb2d4688566f720d7d3834e1d02d00e3bcabc68d8e1",
+      "en_sha256": "cbfccd52d8c040fd2d38ed55a6c0db7723fe60368c70e55c5dbf6ede13774808"
+    },
+    "dataList[id=22].content": {
+      "pl": "Słuchajcie, czy ktoś tu w ogóle na serio chce rozwiązać tę sprawę?",
+      "kr_sha256": "0e1fcdb2c67bc0e3eece4b9228f634aeb12348bdc79b2ca6bc124e085150e01e",
+      "en_sha256": "da9e50031c147dca820df05259d8b1da52d8503e7186b8f90443a8956f2ef406"
+    },
+    "dataList[id=23].content": {
+      "pl": "Ta sprawa…",
+      "kr_sha256": "b56ca108e878aa8005663abf02a68e3d5a99f041f5912b7651266f20e14030bf",
+      "en_sha256": "13f6b79cd46ab798ddf5799d349c9e2f29579b9281762745c1fa38cc98a67773"
+    },
+    "dataList[id=24].content": {
+      "pl": "…ma w sobie destrukcyjną estetykę. Nie jest banalna. Podoba mi się.",
+      "kr_sha256": "eed40aa60a95181cadf563507200994199fc89d53f4793965004b5bbf812d6db",
+      "en_sha256": "1088486b42933294e62c5affced1cdb8006165b8042f6ec40db7f60794661990"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ja słucham starszyzny rodu, która prosiła, żebym zobaczył i poznał jak najwięcej. A ich rad lepiej słuchać, i to uważnie.",
+      "kr_sha256": "9ab19b5a6e2a738e8058bba7ce29730e82eb3dceef70f318ab43e72b602c06fd",
+      "en_sha256": "589ad6e99a3ab0ec1013504dadc2e38027a76c043b03a3224aa894afcc9edf88"
+    },
+    "dataList[id=26].content": {
+      "pl": "…Pewnie masz ich serdecznie dość.",
+      "kr_sha256": "47cbcde9c4961438c9974b72b1a2a4463874f2ff888d730b23341fa3b0874575",
+      "en_sha256": "f57bc1bfa91ec61ed109f0081b70e3bc4f0bc95ee3c1569238b5b15b014afe5c"
+    },
+    "dataList[id=27].content": {
+      "pl": "Na świecie pełno takich, co samowolnie nazywają się rodziną.",
+      "kr_sha256": "a704307f4e34ea7ca586bce23b9ac06c15ef7d08a7740b41157ea57cefea297b",
+      "en_sha256": "ec9508839ec8a10188076b26ca1bb42f52f729dc831ea47a6ad0eeaf5685f8b0"
+    },
+    "dataList[id=28].content": {
+      "pl": "Hi, hi, pierwszy raz słyszę, żebyś mówiła coś takiego, Ryōshū.",
+      "kr_sha256": "0f3bc855df5c376317ebeef618fffb4501495efbdf99661e23eaec73a3998dd9",
+      "en_sha256": "f1b98643898d61887a3765ddd175aa156e0c96c93875bd8d284a4c64115b395e"
+    },
+    "dataList[id=29].content": {
+      "pl": "Tak bez przekonania…",
+      "kr_sha256": "1a8ce9d6b4aa7e05001fbf823a13c305f3670448c1088ced12bee2cd33933307",
+      "en_sha256": "7b703e5694daa61f02c6cdcfe165d3e5a871e72e02b4b712b34708798fb523d1"
+    },
+    "dataList[id=2].content": {
+      "pl": "<…Chcesz śledzić tego Jurodiwego?>",
+      "kr_sha256": "5dca64cdead98e2085fe633a3341de57645f3b4a99fead4235b0fa6e12babbcf",
+      "en_sha256": "35cf3c5c2a952874b1a9664edc7d716263dd0c50d4a91b713e305cde05271f3d"
+    },
+    "dataList[id=30].content": {
+      "pl": "…co wy w ogóle chcecie rozwiązać?",
+      "kr_sha256": "2bbb0313d2227f4fdff00f84bf398a6ebb9d2bd20f98bb0dba2d17d010c7b29f",
+      "en_sha256": "a420c7990827ffc36384684036031714a151558672d5e49cda2b7d842e93683e"
+    },
+    "dataList[id=31].content": {
+      "pl": "Nie szkodzi.",
+      "kr_sha256": "67a46c284f127912b990ff9abe7d7eb59273cfd87c730e3f56ba5a374739d640",
+      "en_sha256": "5304cd5c7f36004e095385277c6b262183a33a7a99a5c971c37300e06a67a2b6"
+    },
+    "dataList[id=32].content": {
+      "pl": "Większość ludzi tak właśnie żyje, bez przekonania. Ja sam ostatni raz czegoś gorąco pragnąłem całe wieki temu.",
+      "kr_sha256": "22b379d34bed14d5a607e46607443553fe2a2e120d72bac866eeaec1eb50f7f3",
+      "en_sha256": "020d7181be02ff37feca67d6f8280e4c79dcb0293c41014984b076bd869edb5e"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nie, ja…",
+      "kr_sha256": "58044c735e7da90904e9a01a776188d17b0a1e0ac8183717373a03c2a85c27cc",
+      "en_sha256": "ef7c0ac56117dec12c841d488019a508000c2174d52d73e63284cd2a8fde3580"
+    },
+    "dataList[id=34].content": {
+      "pl": "…nie należę do ‘większości’.",
+      "kr_sha256": "e03dbb10a826635e1a02a609a8d8acb1f3bfa79bbcdba1539e32aebbe5df9cb6",
+      "en_sha256": "66feacb5e623561adae48ff05158c3c6ee13fe78c1212d4c155b6c7fb6668aa1"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ja…",
+      "kr_sha256": "9a12b830c2e7b71fae9e96f902689bd6a3c133128e36f8b9c867f88a50a2a7cd",
+      "en_sha256": "e659a655ab999d50128922ddcf9a15ea696e982fbe1256288503642172f0aca2"
+    },
+    "dataList[id=36].content": {
+      "pl": "Gdy Rodion mamrotała coś cicho pod nosem, z oddali dobiegł odgłos czegoś, co oddalało się szybkim krokiem.",
+      "kr_sha256": "45d416da4b003169304024425257b980331140065251d3547af779ade935c125",
+      "en_sha256": "f394a7c15b2c0fb7c6b5f31c9a59d4e1a46c0cad9d9d0244a3d4ab7f4c4c6d52"
+    },
+    "dataList[id=37].content": {
+      "pl": "<Czyli jednak sprawca jest wśród Jurodiwych…?>",
+      "kr_sha256": "e39e3107d0c8ccaa98243e1912333d0f66fb8284d9fd2d51e9f7a159979732bc",
+      "en_sha256": "a27b02b9655eae76ef19a8c1257a2656b7f19463a894faea21fff85104819dd7"
+    },
+    "dataList[id=38].content": {
+      "pl": "Aaa!!",
+      "kr_sha256": "cb2a1235da99ac0f116a5db23b4a66851933bcbecf4e38fe6a1a96cca0e5edb2",
+      "en_sha256": "ff10633a366d6db180752aec4ed52d7678948be4ddc5404a3745ae8c4634bb8b"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Chyba się zjawił. Podejrzany. Tym razem nie ucieknie.",
+      "kr_sha256": "e2eced153a53d7464680be6912beb3ae1be4f83805103b77c00e60b707690bf8",
+      "en_sha256": "2fc6c4d78e053a2710b62d732900e9fa3d19207b1e7dfd436665b0c013c380e7"
+    },
+    "dataList[id=3].content": {
+      "pl": "Skoro już ich nie aresztowaliśmy, to śledzenie brzmi całkiem rozsądnie, nie?",
+      "kr_sha256": "e984eb1acb5d580f87046796aaeb31bf50abf53f208a7e642137cd91e60d731f",
+      "en_sha256": "d76b6cf2e28099c129566185ee88dbb86bb3b05a4ae509c3d39d0e7a8592b477"
+    },
+    "dataList[id=40].content": {
+      "pl": "No to co, ruszamy w pościg? Jeśli będziesz biec, pilnując oddechu jak Meursault, tym razem na pewno go złapiesz, Ryōshū~",
+      "kr_sha256": "e30d5bccb861d6b4a4c8fe21b703dcc33e0aaa8e046572c14188a6cf544e6b7d",
+      "en_sha256": "973ed855ca797d894b4b2051ff324cc0bac55ae47eca11fd7838441a1f4869c7"
+    },
+    "dataList[id=41].content": {
+      "pl": "<Rodia, my też…>",
+      "kr_sha256": "7dd62ba25d55cb82eafaf7a19514394a0a05ec6b435c07939b2f5b0d4df0e078",
+      "en_sha256": "5ae268eaecb05064782367725aeb4e745d251dadd1aaa2e145b591b94e3c5913"
+    },
+    "dataList[id=42].content": {
+      "pl": "Rodion nagle stanęła jak wryta i spojrzała na mnie.",
+      "kr_sha256": "51b6df89ec9dd02d5bf3ad129ada4842111e3f8ddb3a26978aa7271a4f915795",
+      "en_sha256": "b17257c08ccc7771b3a2d407d3160ffc22400a5b5d7998e76bb6562ec898f0b6"
+    },
+    "dataList[id=43].content": {
+      "pl": "Jej wzrok był dość… posępny.",
+      "kr_sha256": "a2fdf056ce0d185a4cb12774a5813228fd9d8d88698e72a9cae29ee12f7f18c0",
+      "en_sha256": "60aa17182561ed1f93d738c499cc86d153d7872b3c903721d0f6b7dd06803f9a"
+    },
+    "dataList[id=44].content": {
+      "pl": "Dante, słuchaj. Gdybym tak… wtedy w kasynie poszła za Sonyą…",
+      "kr_sha256": "d205c3ab770952115313812715ab95dc732f37d8e7798fd1ad9fe0b8b2aa8f3d",
+      "en_sha256": "c4ef8d018f895a1f68300550e784bb1a334b7efafadfef5fb47ed5922e5425a4"
+    },
+    "dataList[id=45].content": {
+      "pl": "…to czy coś by się zmieniło?",
+      "kr_sha256": "355c97f7a787c7ca21cbfb387847b1716cc3614d36b553cbcd7c17c3f8787da9",
+      "en_sha256": "57b361907fe9123249bbccb6f91b6d766727f830cd388e318f7960210622201a"
+    },
+    "dataList[id=46].content": {
+      "pl": "<…Czemu o to pytasz?>",
+      "kr_sha256": "4d79b7afd5fab49a102ed0aadb8e163192c3dd9f58ba97f47e1694a86af07eba",
+      "en_sha256": "5c8b508d502d28fff464effff96ccec105993e9156fb3a6a6e7c11f5338f5a2f"
+    },
+    "dataList[id=47].content": {
+      "pl": "Nie, tak tylko…",
+      "kr_sha256": "dff17bbf07ce00a8bdc86bb35c4825be8c21fe544b1443b92d4b4f7c2e1d3a78",
+      "en_sha256": "9e6c2e0af40d5181ee1e84615c81a489476548e5be14c7497ac802a4a41a0ec8"
+    },
+    "dataList[id=48].content": {
+      "pl": "Widzę, co Sonya próbuje osiągnąć, kiedy ja stoję w miejscu, i jakoś mi tak…",
+      "kr_sha256": "1cc4aa5b1b338240f30676819e3257f749c54e87c3f16c6ac2530cdfa0e27b87",
+      "en_sha256": "8a42039c8f50ff9aa8d81286e98b71bd9ee82739a475ad98420b072f0bf9cd4d"
+    },
+    "dataList[id=49].content": {
+      "pl": "Rodion wahała się, jak to ująć, i w końcu wykrztusiła tylko…",
+      "kr_sha256": "bf2a6c02e63c40a9545f821b25b38ef6cb3628085f54e5b1505564dc6d6e9010",
+      "en_sha256": "3967b1cccdffcc26684c13d2f85960fd1b8185fc29554ed65e38cfd459477372"
+    },
+    "dataList[id=4].content": {
+      "pl": "Strata czasu. Szybciej przycisnąć ich po kolei.",
+      "kr_sha256": "b4a90d6383e1e2df555256fe612a1aa5f8b9cb6ee880e4f718ee6946a19aa1d9",
+      "en_sha256": "1414f83cafa86848d02d4c939d043b19bef5b7e0fac771649192142024f76c3d"
+    },
+    "dataList[id=50].content": {
+      "pl": "…dziwnie.",
+      "kr_sha256": "f474d2932903dadb48782834ac9f26b89b791209dbce213e47c8b06b93a25f0a",
+      "en_sha256": "8326132842beeaa6007bea9bc5a23ccc09b3d22088dab00d6fb06ff897aeeafd"
+    },
+    "dataList[id=51].content": {
+      "pl": "Dziwne wrażenie.",
+      "kr_sha256": "932ea674ada6d0bf800e0ebfb19e8c8ff616ddd632e208bdad9600581ebf62cc",
+      "en_sha256": "948c6dae27e563be2cd82941e613ccfc29479b10d26c3c58f1aed473c8c55235"
+    },
+    "dataList[id=5].content": {
+      "pl": "Na stronie 155 książki pani Agathy jest napisane, że wielki detektyw nie może zaniedbywać obserwacji z ukrycia.",
+      "kr_sha256": "fff4b3e2a1680e2f62d7184cd87b2bcfe31195a369e49cfde77eaf195fe4082c",
+      "en_sha256": "7e0aa3f2e70aa28beaaef715daed323b43b0606c9fbd6964451af7226bdfab7a"
+    },
+    "dataList[id=6].content": {
+      "pl": "<Już jesteś na stronie 155?>",
+      "kr_sha256": "ba9090e658d14d4f146377af25256b310aeb6f6f7390b70e6f6e470e802ae6b5",
+      "en_sha256": "319e66aaf7b157f4b8e468a3db8e64f5e6e5507dae7449221ab1ae587b9783e4"
+    },
+    "dataList[id=7].content": {
+      "pl": "Hi, hi, przecież to książka, którą Don Quixote dała nam, żebyśmy zostali wielkimi detektywami. Czytam ją w każdej wolnej chwili.",
+      "kr_sha256": "4f674dca07ffdbe0510a478bcae5402deba81c3eb6eda01f66bc6eb4e8ac69aa",
+      "en_sha256": "c789a1b0ff358a0a76c9fb76d0d0ca6abf80a88584c279663268eb7cdd23ab6c"
+    },
+    "dataList[id=8].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=9].content": {
+      "pl": "Jurodiwi kradną jakiś tam czas… ale świata to nie zmieni.",
+      "kr_sha256": "b6fd77f1f8901613316545fb777712828890d0442ff6dd99a502f2a127a1aa1f",
+      "en_sha256": "339bfc7cbfa8b341c571a10c6207d9403acdcb88a7da92d85680c3839a0dd562"
+    }
+  }
+}

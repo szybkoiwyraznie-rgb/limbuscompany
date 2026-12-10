@@ -1,0 +1,174 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Czarna trawa… Ha… ha, ha…",
+      "kr_sha256": "bb341f72ac2211b1d02ee669475b8a568f0b742dc3e8eb2b4a66d23f94015ed1",
+      "en_sha256": "8559e598a2da4a28398b8732c9d8f27f9dc4923fdd92ccd62ff7f20e5dab569d"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak, masz rację… Ja tylko…",
+      "kr_sha256": "89bc9870fcd4a3b725b35f78522008ac8da6280b25ab06ae84913bbd0b0fc6a7",
+      "en_sha256": "89a05fdc4cd1bac68306ade5ff1c0d825aa90dc44ae4d4b0a84145b28ae74c9e"
+    },
+    "dataList[id=11].content": {
+      "pl": "…chciałem dostać małe… piękne skrzypce… a mnie wyrzucono w deszcz, w błoto, jak parszywego psa…",
+      "kr_sha256": "895ff4af1c8136a7de61e59cdeb863509adb0c677a07d09ea99339ac01416a4c",
+      "en_sha256": "2ceeda58834a68ba970fe022e8d8251726eb51381e9c5a7ad1838f67eb78465f"
+    },
+    "dataList[id=12].content": {
+      "pl": "Tak, dobrze pamiętam, co powiedział ojciec! A jakże! Mam wykrzyczeć?",
+      "kr_sha256": "967e1ccf48ef7968327224ee55ab970599b4164e24583dc445a0fc55734cd7ed",
+      "en_sha256": "d6492b554b61105c8cfb0936570c53cbc41ee974c9d8f55aa5680161b5f81589"
+    },
+    "dataList[id=13].content": {
+      "pl": "<Zniekształcenie…>",
+      "kr_sha256": "60c156637ebba1be854dc6ffc07dcf6863705acffe80e5eec6ea0ade69da59c2",
+      "en_sha256": "dd040826f9c1e94a10dd1f70d355c14ed7290e290c9a10f8dd72feb0ff69b5ad"
+    },
+    "dataList[id=14].content": {
+      "pl": "Hindley!!! Przykro mi, ale nie potrafię uważać cię za syna. Ten Heathcliff jest mi bardziej synem niż ty! Ha, ha, ha!!!",
+      "kr_sha256": "d97e45d83c92f058e46a680aa7a39a145aca167a3ad43c9c13b4c4782bcf0609",
+      "en_sha256": "90d23d38d56910db1c9a99584a15f50f969a19618663db6629ae240278ef614e"
+    },
+    "dataList[id=15].content": {
+      "pl": "Jak mój dawny przyjaciel, Dongrang… każdy, kto docierał do kresu swej męki…",
+      "kr_sha256": "3f34bca7d5f0d5f6725907296a39d1e95ed9ba3f818be662878ff4e5355e969b",
+      "en_sha256": "8d6517761348d65a5f73f1d80d38db1e6426d17c00b3679b042eb5b1da0d6ee4"
+    },
+    "dataList[id=16].content": {
+      "pl": "…mamrotał, jakby rozmawiał z kimś niewidzialnym.",
+      "kr_sha256": "10ef1f7b4f428c1bba55073328c634640db54628c3b1a828d28a84a580f94468",
+      "en_sha256": "64d88c6dc6cec0ea9264c5d1c2cc0dfdb10d2594421dc30408fb5f605234540d"
+    },
+    "dataList[id=17].content": {
+      "pl": "A potem…",
+      "kr_sha256": "ccd230d57fbb3100cdcb3b64f6b8ce19a931cf600ee3c30fc0fe56ee74afe682",
+      "en_sha256": "9d84a66e1123d940f5a84bde97023f97fde726efb97433d77333ab3c8b66561b"
+    },
+    "dataList[id=18].content": {
+      "pl": "<Meursault, dasz radę to powstrzymać, jak ostatnio?>",
+      "kr_sha256": "eb61cc2bf0cf834714afd48ba357f3dbd73d7702b0b2fac7f5e28d4d9b20f56f",
+      "en_sha256": "73565dbfd5614863d01068192098c92e8a0a80ae2f9faaf089d6bc4c60d8fbbd"
+    },
+    "dataList[id=19].content": {
+      "pl": "Niemożliwe. Gdy próbuję się do niego zbliżyć, coś odpycha mnie o tyle samo.",
+      "kr_sha256": "bda97edbdea8b6b5fdf7914d7a19ca8d5e62399f838101b7b993add66d35fd0d",
+      "en_sha256": "c645f43f13843798d9d4904be0253dc9f9c27276255f7d1f5f56fda523e6dba6"
+    },
+    "dataList[id=1].content": {
+      "pl": "Cholera, no tak, to ty. To też byłeś ty!",
+      "kr_sha256": "4d470a054fdbf8329e76d6f3e618ee64c3f118a3d2e92fd10198b828b5cc51a8",
+      "en_sha256": "644cb07ec9d97b59c75333de9a38773c1689185ee26bd5c74d88e757419bab98"
+    },
+    "dataList[id=20].content": {
+      "pl": "…W odróżnieniu od przypadku Monolithu, to klasyczne Zniekształcenie. Według Faust Zniekształcenie, gdy się zacznie, postępuje nieuchronnie. Bez silnej woli osoby, która mu ulega, samą fizyczną interwencją nie da się go zawczasu powstrzymać.",
+      "kr_sha256": "94f977d78e1d00f5d04afe8c9476784912d5483c8e21e7690d890255475aad8e",
+      "en_sha256": "b14de65619ec6d811e85704b14ca4902cb0c2ad06bc00d9bf5c1d6d3e008d069"
+    },
+    "dataList[id=21].content": {
+      "pl": "<Czyli…>",
+      "kr_sha256": "e29ee17300e3e84ab0c958e21b0048322a2d55e5ad8cfd2f8f61d1845f3a8078",
+      "en_sha256": "b54dca727b755a13f33f0e77cbceb8dc67297bb5b8322bdd11a89446908bac88"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Dojdzie do Zniekształcenia.",
+      "kr_sha256": "bf15d9dbd692ed9979d11f7fb902bc3212d92fbc3518a6f0f88cac97317cd2e6",
+      "en_sha256": "3e9c5d0115723a6a77ae54de02d4d5861aa7b6e234f8b8f949a4dbf8987f4628"
+    },
+    "dataList[id=23].content": {
+      "pl": "Tak, tak… tak właśnie trzeba.",
+      "kr_sha256": "e80d4b6a6cab929c9a4038d229f2242b27870018a1a383affa9cd6847981f7c5",
+      "en_sha256": "c38f4a70a669a09a82a8ee6413100d4bc4d7006c544b216d120a7627d24788df"
+    },
+    "dataList[id=24].content": {
+      "pl": "Nie mam żadnego powodu, żeby bronić Wuthering Heights. Ani jednego!",
+      "kr_sha256": "65eabb5107c403de18edce0e693bae95f2b2b58e8cad1353a4cde57babe171ea",
+      "en_sha256": "a4719ad1ffd2ad6a5e8035f1bc3b2e04cc675928f01c24013324a526cba441ce"
+    },
+    "dataList[id=25].content": {
+      "pl": "Tego domu… który nigdy mnie nie przyjął z otwartymi ramionami…",
+      "kr_sha256": "80a067eb9d7c5030871035bc5d1dd4171e9f4cf964e09e60b7155e577aec6495",
+      "en_sha256": "f6cba721f5ba79e594d56e262bfe4eb10c4efd4df717166e8fb8b6593b38a53e"
+    },
+    "dataList[id=26].content": {
+      "pl": "Nie widzisz? Wuthering Heights gnije.",
+      "kr_sha256": "8be174cfcb48d19333bf1c86f325c6c7b7aa1d90f0cb10b1f9c831c798d89051",
+      "en_sha256": "ff6b8de76f9618a03cf0d26f2d5e4016a0322b80cd67c1d08f3dab6e5c273288"
+    },
+    "dataList[id=27].content": {
+      "pl": "Ten okropny smród, aż nos odpada! Khh… Nie czujesz? Tego!",
+      "kr_sha256": "2a4ce36d56aa9b086d0d46d8253967bd9b3acecead14e3697330846cca07f75d",
+      "en_sha256": "d1f1394315776744720baafc0665188e8e76d2ea22a24301f0b8d829fc235967"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ty…",
+      "kr_sha256": "21de7a50ff3ecdc378bf92b1205747e0cdea35ff7a64139bc3010ad9bde35e13",
+      "en_sha256": "14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ha, ha… Wsiąkła w nie nienawiść wszystkich, nic dziwnego. No tak.",
+      "kr_sha256": "fba2e4eb93dd77671a6197ab56c73e044b12c9c7aac3d56310011f45bf3e3fdb",
+      "en_sha256": "fb46a42b6e74eb1bcd26af28075200bb1fc34dac6f2c8bd73d40e73b93b8ab9d"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nie, zawsze tak było.",
+      "kr_sha256": "6efc2e1e288f4bc2531e6341888a6cd9b25ce35bff5b5c7e9aa276ceed49c3ab",
+      "en_sha256": "17ecb395c6b323e18a297681c8577c07380f6293da6c6b3675ed2a227e9a0a5a"
+    },
+    "dataList[id=30].content": {
+      "pl": "Catherine pewnie nawet umierając, mnie nienawidziła.",
+      "kr_sha256": "3458592484629b4b6fc65cf8fee928a113f2bfe75690e07c6fb72486189cf763",
+      "en_sha256": "ee4e9f88c23cebf081d8bd34fc47317519237925e1385d9225d1d1c6f990757c"
+    },
+    "dataList[id=31].content": {
+      "pl": "No to…",
+      "kr_sha256": "c43574937edd41d1c22ca6db5d6447e2a29e3e0aa60b840a52cd0d20c4577a11",
+      "en_sha256": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe"
+    },
+    "dataList[id=32].content": {
+      "pl": "Od teraz Wuthering Heights zgnije i się rozsypie.",
+      "kr_sha256": "bba63e546e92392f69f5d80be7cfab0764fa0b56ea6acf9617dca2fc68803aca",
+      "en_sha256": "66b0df9c348c082ca7e1f6d77a412ab9226fb5f72ef8710c224d66313b5c3039"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nic dziwnego… Ha, ha!",
+      "kr_sha256": "3a9fd9c38f5652d02ee63baa847d757e2e0dfa0d7fb4448708d5cd7650b58b40",
+      "en_sha256": "650b4541e0c925a698f4dec02ea50407f425bb248a3a947071c13ade0a721b3d"
+    },
+    "dataList[id=3].content": {
+      "pl": "Wokół mnie zawsze tylko gnoje, co chcieli mnie oskubać i tylko czyhali, żeby wbić mi nóż w plecy…",
+      "kr_sha256": "a8fd2ef7a056aa90d9451c30d6bbc75df2e8c8b6b900764c5ed5caf23941f5ea",
+      "en_sha256": "193ba89246e64a35143c940a1f493691a94580f16ae5af676ef752631090fcdb"
+    },
+    "dataList[id=4].content": {
+      "pl": "Nie było dla mnie miejsca.",
+      "kr_sha256": "a2746194ef798029c22112cb0861f4c4d77c844a619308ee612585b16453433b",
+      "en_sha256": "9b4a86694f985e14e431cfd2594028b862d7a0069b609d782587ebf557d52222"
+    },
+    "dataList[id=5].content": {
+      "pl": "Nawet w Wuthering Heights… w tym ogromnym domu.",
+      "kr_sha256": "3b38a90e38a64337c31178989de1e1de838b2edd4faaa49b5e51a1eab48612ff",
+      "en_sha256": "e9b43d86de845b5aeed6c96fea4bff00832f8911dada9a8f8f5ee49c880abf10"
+    },
+    "dataList[id=6].content": {
+      "pl": "Dlaczego? Przecież intruzem jest ten przeklęty przybłęda! Kh… Czemu to mnie tak traktowano…",
+      "kr_sha256": "b1d1eb47949d0be007d3f4ed6e155bed563652db8d73197e1bb258c4ebe2a4f2",
+      "en_sha256": "ecbeb332e33c3cec1381e2bd627d916ac8788bed73a3986bcba26748c0e497cb"
+    },
+    "dataList[id=7].content": {
+      "pl": "…Co? Kto tam…?",
+      "kr_sha256": "0ed8d0318a6a7cd09d39778ad5af696e7b41c8fa7980c4784a669f724a85097d",
+      "en_sha256": "d5cac668bb1953fce8d3e405510678994ef2b072e572bb0755db2083b10a68ec"
+    },
+    "dataList[id=8].content": {
+      "pl": "<…?>",
+      "kr_sha256": "86d0264b54e7504b9e9824df099f99c732336870ea4e3b04497d0c88cc9c608c",
+      "en_sha256": "86d0264b54e7504b9e9824df099f99c732336870ea4e3b04497d0c88cc9c608c"
+    },
+    "dataList[id=9].content": {
+      "pl": "Hindley zaczyna nagle wymachiwać rękami w powietrzu i mówi do pustego miejsca.",
+      "kr_sha256": "f3b33c69988acd09dfdb49c91f56b096cb5a7f3f46a3df5a8610215d4a670ab4",
+      "en_sha256": "037f941484c5c385c6c232833b9e02f736d1f01fba25909e62e3d95d45d6056d"
+    }
+  }
+}

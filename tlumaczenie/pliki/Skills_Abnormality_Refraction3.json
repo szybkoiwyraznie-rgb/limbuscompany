@@ -404,7 +404,7 @@
       "origin": "ai"
     },
     "dataList[id=858201].levelList[level=1].desc": {
-      "pl": "[StartBattle] zyskuje Tarczę równą 10% Maks. HP. za każde Ego Queequega zyskuje dodatkową Tarczę równą 0.3% Maks. HP.\n przy trafieniu, gdy jednostka ma Tarczę, atakujący traci 5 Poczytalności\nprzy trafieniu, używa tej Umiejętności raz za każde 10 Ego Queequega",
+      "pl": "[StartBattle] zyskuje Tarczę równą 10% Maks. HP. za każde Ego Queequeg zyskuje dodatkową Tarczę równą 0.3% Maks. HP.\n przy trafieniu, gdy jednostka ma Tarczę, atakujący traci 5 Poczytalności\nprzy trafieniu, używa tej Umiejętności raz za każde 10 Ego Queequeg",
       "kr_sha256": "5e7d904b4636543f46681af984702ab6f0e48d37f2131c736cd1fcd59099e2d3",
       "en_sha256": "e099da11541f8c27b33e8a4034310582fb6e9e16d8c46462779f33c15ed21a54",
       "origin": "ai"

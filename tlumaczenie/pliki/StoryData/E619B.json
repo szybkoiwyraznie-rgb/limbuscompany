@@ -1,0 +1,319 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "<Nie masz… dostępu?>",
+      "kr_sha256": "006f65f2f6b42d9c9d69803a85b9e73c01449ac057a3d746d5d40f44261093af",
+      "en_sha256": "06c5591cf2dff8ade02596b9dc6423c321afaaae38f86afe73966db79566c19e"
+    },
+    "dataList[id=10].content": {
+      "pl": "A jeśli nie to… Nie, nic.",
+      "kr_sha256": "1ec581e8a0987d1f3dc9d881b35bb657c40e6812f1222491d44231e47470995f",
+      "en_sha256": "5c0eff1298cbc99eb1e67d22ae7586d6219a3e50d26d1a559eeae88acd3d2d86"
+    },
+    "dataList[id=11].content": {
+      "pl": "Jeszcze tuż przed wejściem do pociągu nic nie wskazywało, że połączenie z “Faust” zostanie zerwane. Szczerze mówiąc…",
+      "kr_sha256": "4c7636feeab409b99ec9a3b0732c728f5a2f986a71ff2474331338a0a32364a1",
+      "en_sha256": "e78e56ddc366659db246b301411bfac7128d7decca3d4148f725f26e3de74fb8"
+    },
+    "dataList[id=12].content": {
+      "pl": "…znajduję się w stanie częściowego zakłopotania.",
+      "kr_sha256": "7757db8f953982b2556f89aa0bc53f3dcfc0cfbd04d9633c14b691647c8f89f6",
+      "en_sha256": "f769a639073ab5487edc886bb8de50553d160a166e101cdfcde2dca6c9d1e74e"
+    },
+    "dataList[id=13].content": {
+      "pl": "<…Na razie rozumiem.>",
+      "kr_sha256": "89a852a3e6b08f6a1dca769e1b97bf30fe6b54a224e03803df0cdcdc52fbdf1c",
+      "en_sha256": "eab89a49443e1082ed562041fb66b6a60f9e0ef49867db41c536370721e65684"
+    },
+    "dataList[id=14].content": {
+      "pl": "To zmienia wszystko.",
+      "kr_sha256": "41254fc465d907fe533cab2adb91f9b70c7a0de5228a75b266edb5940c6596cc",
+      "en_sha256": "906649982afc50cce23fd5dbd905a18ac366248e27fbba00d24f14cfac2602f2"
+    },
+    "dataList[id=15].content": {
+      "pl": "Przypomniało mi się, jak przed zamknięciem kapsuły Faust mówiła, żebym się za bardzo nie martwił.",
+      "kr_sha256": "0d8911f0812fffa8a4477fdae8a76e4c983d04db450b88f1427f7fdbb6d6e7b3",
+      "en_sha256": "1c2b1373a2c591eb3fbd28adbafd779401d495e342c09898adc9356d19e354b7"
+    },
+    "dataList[id=16].content": {
+      "pl": "<Po prostu sytuacja trochę się pogorszyła. Damy radę…>",
+      "kr_sha256": "11992f0ca6c19eea735db2995883222e74e31de73fdd5830fe4692d511793971",
+      "en_sha256": "6a9395c1f33e821813fd48264ffdb451defc4e456603b83249b8b4993439a9c0"
+    },
+    "dataList[id=17].content": {
+      "pl": "Zacząłem mamrotać, jakbym powtarzał to samemu sobie.",
+      "kr_sha256": "44610f563a28c3797c90cd26ed14e767ef881af66c68acf04f6492bcf67b1378",
+      "en_sha256": "9140c881890f03d48ed0e3f1c7e48561deca7df64f2313a6f55ab2f8c5434dc9"
+    },
+    "dataList[id=18].content": {
+      "pl": "Jako Kierownik mogę teraz dać im poczucie bezpieczeństwa i myśleć o tym, co dalej. Tak jak Faust zrobiła to dla mnie przed chwilą.",
+      "kr_sha256": "36710198fc3dde582b4a0a48a2dfb33d4daa34dc4f5f18c6f2fe1bd75c8bd36e",
+      "en_sha256": "6e221fbfff07ba1ee3a73b642ca0d63d87070b9a250f2898fbe1b642e28c6c44"
+    },
+    "dataList[id=19].content": {
+      "pl": "<Jeśli masz rację, to połączenie samo wróci, kiedy wysiądziemy z tego pociągu…>",
+      "kr_sha256": "4f9e35fea7940ebf138152c20d6e9e549297689488596ecf982677e4fbb4716b",
+      "en_sha256": "c94c426ec8be6630536c634d42cf781f8d3d20b454c30153ed0aa7f0a1114590"
+    },
+    "dataList[id=1].content": {
+      "pl": "Dokładnie tak. Nie mogę uzyskać żadnych opinii ani informacji “Faust”, które zwykle mam na wyciągnięcie ręki… to właśnie znaczy.",
+      "kr_sha256": "57db8cb61705645c6a98639b169e664a5c6e1ec11f794e672cf462c4aa60ca29",
+      "en_sha256": "82fa67dbc27fa086c8791be46ac388af700590cd0eb130b319b13d3afc2ce1d3"
+    },
+    "dataList[id=20].content": {
+      "pl": "<A jak nie będzie wyjścia, zawsze mogę nakręcić zegar.>",
+      "kr_sha256": "c084c53aa651377c71fdb719001fbb48e785babaffa830e16cfc1b338e4873e3",
+      "en_sha256": "46637096875a73c5a11ed9f967c8c303c2e9abadd4c642bb03e6a491041f2218"
+    },
+    "dataList[id=21].content": {
+      "pl": "<Nie martw się za bardzo. Mamy twoją wiedzę, mój zegar… i… Grzeszników…>",
+      "kr_sha256": "aab7e3dac9a67c7a31cd20981c27a0cf22e70c3f43bd9cffd21ad89dc2c77687",
+      "en_sha256": "638e09935cfd980dce5192c1149003d94bdb086b4f70851b285f23fff07a904e"
+    },
+    "dataList[id=22].content": {
+      "pl": "Jakoś im dłużej mówiłem, tym mniej byłem pewny siebie, ale Faust najwyraźniej to wystarczyło, bo skinęła głową.",
+      "kr_sha256": "dff578212194dea611a3feb5f0f7025867ce3c3b6905d9b500909931963739c0",
+      "en_sha256": "934d05e623e345e0861c00596291cd8df8957927143236d362a23b9b0bbf86d9"
+    },
+    "dataList[id=23].content": {
+      "pl": "…Tak, rozumiem.",
+      "kr_sha256": "be7cedc47e48348d122e9f196c55956041525969e9250d1b27e36e20f6ccdb93",
+      "en_sha256": "ae89820d60a361e930c2ca7416bcbab5cb9dc2ec4d0c35ef5f65b5777d5e56e0"
+    },
+    "dataList[id=24].content": {
+      "pl": "I jeszcze… co do Grzeszników…",
+      "kr_sha256": "7b58ec98a09501b677426e3b89000c543c57da780952f6e09e814f51614303e9",
+      "en_sha256": "334eb3a0341fe28ff3030513a58aea53d1a7fbc76cc503d0d3230d24b5e39a36"
+    },
+    "dataList[id=25].content": {
+      "pl": "Wygląda na to, że już sama obecność w jadącym pociągu Warp wprawia ich w zamęt… Chyba lepiej nie mówić im o obecnym stanie “Faust”.",
+      "kr_sha256": "fdc7de9509e4606bc802ea968669a7e0ba31eb4e7ce655e8c78342493a4cea53",
+      "en_sha256": "545fd566ac91d1cce59a30b1c3e134bdec321dec8efb19185614743ac3efb633"
+    },
+    "dataList[id=26].content": {
+      "pl": "<Hm…>",
+      "kr_sha256": "58b3ca248899e553c67871b9d15fa9925f3cc663ebd3a3f67f3b318ce5fffa92",
+      "en_sha256": "b477ef3ef15bb12edc1dfdb4ed4eb115b57307fb0e4b7cd1d413f882c6a67aa5"
+    },
+    "dataList[id=27].content": {
+      "pl": "Co jest, czyli jak rozwalimy drzwi tego pociągu, to wszyscy zdechniemy?",
+      "kr_sha256": "2366a0f94bc6586a8a60b7f930b1975d3b0b6b9174175e352c506d810093b421",
+      "en_sha256": "05d54bcec310c1d2caefd0144809f101f4707daa47679c7c4622d02a7cdcca05"
+    },
+    "dataList[id=28].content": {
+      "pl": "Ech, przecież mówię, że z twoją siłą nawet ich nie rozwalisz!",
+      "kr_sha256": "68c9fbffa5e90e684bd6994e6bc6e68d5b7f55bce1a9545c574b8f6e4184cc36",
+      "en_sha256": "6aa43ffe770c181274de43d92e8f852a85a75ddaf5c71a7f3e0088a86988a403"
+    },
+    "dataList[id=29].content": {
+      "pl": "Mi… miliard lat tutaj… ha, ha, ha…",
+      "kr_sha256": "60c3dc2dd2ae45c9fcff269ff327f30f43d71b27f602267490ab0b40511b7dcc",
+      "en_sha256": "2a35adff7dcb7def7ce6b9f2f401771433d58da9ab90a4a0c6086da34b6a762e"
+    },
+    "dataList[id=2].content": {
+      "pl": "<…Ach! A może to tak, jak mówiłaś ostatnio, informacje, do których jeszcze nie masz dostępu…>",
+      "kr_sha256": "d967498c651c3db61e73f4d70f7835d1644b9719c694952bd27f553f0ba5a5fd",
+      "en_sha256": "d2f15b24895060c99e51ed2597e3d3794eb6e5644fcd579983a70df8924ac72a"
+    },
+    "dataList[id=30].content": {
+      "pl": "<No… chyba tak będzie lepiej.>",
+      "kr_sha256": "2c5cfbf17c5dbd9d8f41aa4654b73b465f349ba93ff1be60389b8f0180eeb724",
+      "en_sha256": "32c3d9e99eded0040ee817d9e8c80bb5cf5cebcc9f9564c880effdc972ac357d"
+    },
+    "dataList[id=31].content": {
+      "pl": "No to? Co teraz robimy? Przeszukujemy wagony… czy coś w tym stylu?",
+      "kr_sha256": "c04035b0b0a607fdfd89349869cced12f66bd3faa699056feac0de483db83859",
+      "en_sha256": "208b504eb78244f54174e0ddf204eed0af3d33e6e54eb7db2d95d0f021e4f60a"
+    },
+    "dataList[id=32].content": {
+      "pl": "W ogólnym zarysie tak.",
+      "kr_sha256": "e3b4e71acda34bd57541f7053e8152367b8026b9b6d3aa3a243e0ef5367878a9",
+      "en_sha256": "b889f303796da2ebd07d2646d9f24ad2d3940b5aa0d1677ad457643831393201"
+    },
+    "dataList[id=33].content": {
+      "pl": "Faust chrząknęła cicho, by zwrócić na siebie uwagę, i powoli zaczęła wyjaśniać.",
+      "kr_sha256": "f3f939db61de598ecd1d9ed630f1fda9f6e4c80e38efb07238cd5778e29b7732",
+      "en_sha256": "57604c9bd592f0a824903d4a86a6d7a31e031334a5a0121a63729a1fe9d14e5c"
+    },
+    "dataList[id=34].content": {
+      "pl": "Po pierwsze… od chwili, gdy pociąg ruszył, minęły mniej więcej 3 dni według czasu wzorcowego A Corp.",
+      "kr_sha256": "7e2cbe6bd941443c0d7852e64b45eb517f0da39a9ac832aac75a56470bbd5a99",
+      "en_sha256": "c418d1f67f578461af7743ff24394597448422941b649c74d9992dd83537249f"
+    },
+    "dataList[id=35].content": {
+      "pl": "…Zgodnie z umową między Limbus Company a W Corp. wzięłam uniwersalną kartę-klucz, która czekała w mojej kapsule, i ustawiłam kapsułę tak, by otworzyła się automatycznie po 3 dniach.",
+      "kr_sha256": "806ade2999c178c0e2585b71f504a7219fb2a32e98d5777e7137dff4bcaa3852",
+      "en_sha256": "e8febb51b976d1ee425aef8c7f0f387c2332ff15853942a179500683a1f5116b"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ha… 3 dni.",
+      "kr_sha256": "eee7f02beadfd6c02be51afdc57faa14de2987777f3a6430939ca8a245b35430",
+      "en_sha256": "6e2a25a1bca5475d1ed9167048f15527029d95c5605647741bdaee19bed8f347"
+    },
+    "dataList[id=37].content": {
+      "pl": "Miałem wrażenie, że tylko zamknąłem i otworzyłem oczy… Widać tak to jest z hibernacją…",
+      "kr_sha256": "f3e1a8e8f7984a5184b427ace6d450cec930fb03d97243825b7baee4bf149471",
+      "en_sha256": "ddfbae9dda9ccab51f9f35ee862af88182a707904165c9760030cd2bc4c5c75a"
+    },
+    "dataList[id=38].content": {
+      "pl": "Jak państwo wiedzą, z wagonów drugiej klasy nie da się przejść do wagonu pierwszej klasy, więc tutaj nic się nie zmieniło.",
+      "kr_sha256": "12291dd586142c33e30aa19f89a1671aa7aa768a41db88c826ef12f04bdb7414",
+      "en_sha256": "06b67423e3be3de02db4c0b94a324f97d8fdb47616dcaa72bf61396d508e351f"
+    },
+    "dataList[id=39].content": {
+      "pl": "Ale gdy zestawię własne przypuszczenia z mizernymi wyjaśnieniami W Corp.… sądzę, że w drugiej klasie ‘problematyczna sytuacja’ już trwa.",
+      "kr_sha256": "3c6d6ea6e2b801ae85dcd81168977f24f7805057c40dc41e2e0cf87063bf3d04",
+      "en_sha256": "b38199a78ae6cfb8a8713f4bc0c7515b46a6e5cc064b2d12b9dd2f7e63c6a47f"
+    },
+    "dataList[id=3].content": {
+      "pl": "Nie można wykluczyć takiej możliwości, ale i tego nie jestem pewna…",
+      "kr_sha256": "93db661968bb1b44303c10705d09d4b7c36bede4806cab806d478ceda7728ae0",
+      "en_sha256": "f1b77d650d0452a856def9c4088c50256b03e6065877dabd4c8171326a690470"
+    },
+    "dataList[id=40].content": {
+      "pl": "To znaczy co… że się tam leją między sobą i wyrywają sobie ręce i nogi?",
+      "kr_sha256": "718d075b6133ecc3a0ef3c9f833bc09da1d969e7af471d71a71c2c106cffc752",
+      "en_sha256": "52020fa7f9936a6c3017428a9655b71d27f4ad8d4d3286140bf1e8624efe3bf9"
+    },
+    "dataList[id=41].content": {
+      "pl": "Nie, raczej nie… Niełatwo dojść do tego w trzy dni, a poza tym… w taką sytuację by nas nie wysyłali.",
+      "kr_sha256": "82133e39f897c3eee663c72bccc3265fd609c03110ac385a8559d1a10889070a",
+      "en_sha256": "25d42c9855e8a5cf9a8cc13889841b68c9e1fddfeb7d27aeb4f232343b2e2042"
+    },
+    "dataList[id=42].content": {
+      "pl": "Dokładnie. Moim zdaniem to zapewne…",
+      "kr_sha256": "7ada07d122594d9a52a4f9928e483813c808822c4c7524ffa858b5fa680ea5c5",
+      "en_sha256": "e4a1ebd4c9f0456fae3319b782b1fa80c6f795e2f6078312e6097979053ac5af"
+    },
+    "dataList[id=43].content": {
+      "pl": "O, oho. Chwileczkę!",
+      "kr_sha256": "124bd1d3f5fb024f497f6622fbc5eb3d3d17c83ecd73d834ebfdaac91704048f",
+      "en_sha256": "efe3a731c30babd0343fff4347a0603eaee6673952368a31d2c66fe6beee7de0"
+    },
+    "dataList[id=44].content": {
+      "pl": "Kiedy Faust miała coś dodać, Don Quixote przyłożyła palec wskazujący do ust na znak, żebyśmy umilkli.",
+      "kr_sha256": "74a023671f97720f6683d0f91acf3f155139001f1880981711fb4b60e5a8c15c",
+      "en_sha256": "3e5dde1f38f30b34ed502ac3e411ff3a367eab3a15a5d41caf5886a5c04241d6"
+    },
+    "dataList[id=45].content": {
+      "pl": "Czy… czy nie słyszycie czegoś?!",
+      "kr_sha256": "287b91370ab423bb820a0ed80ad89205e1cacb510f46496221145b9f9c6b59c3",
+      "en_sha256": "3dc0b218c92c65e4a7756e9b7920c63d2381a146d4ee4d6bb4a34db72a70b515"
+    },
+    "dataList[id=46].content": {
+      "pl": "Drapanie… nie, czyżby stukanie? Zaiste, za tymi drzwiami…",
+      "kr_sha256": "b0b15b36465440c40e36f9b944a34b4d5c36d92a4f31bd26c3ba646e064a0c92",
+      "en_sha256": "0b5327e2b07e845479a5441dc02bddbe027aa78634de1f4d701656d0ebb1cf14"
+    },
+    "dataList[id=47].content": {
+      "pl": "Don Quixote, z uchem przy drzwiach prowadzących do drugiej klasy, patrzy na nas z miną na wpół zaciekawioną, na wpół przerażoną.",
+      "kr_sha256": "ccfd71ab18d4a5b53691074a142b8d41bb45905dbc6b7bcdba7f9e6f753237bd",
+      "en_sha256": "38ee1c07fbfb4916f84ab18e74e3f35b7c13e9383033b26df07f57a8477eaf6d"
+    },
+    "dataList[id=48].content": {
+      "pl": "Coś tam chyba… Hm? Waćpanno Faust?",
+      "kr_sha256": "7f9baf1a2b66c81edfbcd960085089f0e0837f689f7546f34a116e6d339ffb32",
+      "en_sha256": "d5fe0d351c85fc6492154d75df1cd3502874f624defcef4390ad586943baba49"
+    },
+    "dataList[id=49].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=4].content": {
+      "pl": "Faust zawsze odpowiadała pewnie i rzeczowo.",
+      "kr_sha256": "5fc6fd6c2b829ebd9e99b34c241f95a0fd2742f14d2602b22b01abe70cf21263",
+      "en_sha256": "235f46a68477d27b36216fad8a2c97594a07a9db8a19f92fe0f377d34519c3bf"
+    },
+    "dataList[id=50].content": {
+      "pl": "Na ten dźwięk, który nie wróżył nic dobrego, Grzesznicy jak jeden mąż spojrzeli z niepokojem na Faust…",
+      "kr_sha256": "6b7c6063a27c67255e48a3098a1f3dc12d338ef51a82a970a85f5c6d8aea1e49",
+      "en_sha256": "4e0dc11d25e5c3dc0ec9f924674651e58a3e05e87894cd5153e8e1c9f5d56565"
+    },
+    "dataList[id=51].content": {
+      "pl": "A Faust na chwilę zamknęła oczy, jakby się zamyśliła.",
+      "kr_sha256": "7282a2d0ddeeaf08f6bed6a9c1de0005cbfd46b2a337f5466f4f780be0a96a3c",
+      "en_sha256": "be05d1af5ce1aa2e23418b4713bbb60a7581b31df3a1ecf59be96b62f3a5c6e1"
+    },
+    "dataList[id=52].content": {
+      "pl": "Proszę się na moment odsunąć, Don Quixote. Chyba lepiej zobaczyć to na własne oczy i działać.",
+      "kr_sha256": "cfcda42fd889573ee98c8c18517003886eb44de2bfb86a0f9e8de512cbd15669",
+      "en_sha256": "3bf6c78cb054c5065083ed672a10216b7ccb9a88c9a21f6716efc97d688d7cfd"
+    },
+    "dataList[id=53].content": {
+      "pl": "Z tymi słowami Faust wyjęła zza pazuchy uniwersalną kartę-klucz i podeszła do panelu przy drzwiach.",
+      "kr_sha256": "c3a2f86b7c0875745906286a53dc3fdacd2d5d72151b7e073df48637f91f9d7b",
+      "en_sha256": "429f30a5c483fbff788e2d3ce715dd8b77eac22b2b27d502592004d1301a8ea9"
+    },
+    "dataList[id=54].content": {
+      "pl": "Co jest, czekaj. Chcesz otworzyć te drzwi?",
+      "kr_sha256": "db3ece19a39724d12730fcd246fc1332cea0466f260f571f1ce178d969fa8dfc",
+      "en_sha256": "a7f31149bdc99a6efcff17697f33afea16f3fa43d9c1f2d6560ec492eb2c3319"
+    },
+    "dataList[id=55].content": {
+      "pl": "Zamierzam choć raz pójść za zwykłą radą pana Heathcliffa.",
+      "kr_sha256": "c7c79d26e5ee007b5b2737fd44e55ee32b959c1083983ce2522471ab1c1a48d1",
+      "en_sha256": "c9126b73f64e1be6708c38f221f7eaeba69f18fa66f1e99733974f65f7fd8f01"
+    },
+    "dataList[id=56].content": {
+      "pl": "Że czasem lepiej rzucić się na coś samemu, niż się zastanawiać.",
+      "kr_sha256": "7d156b6e3c7e3795ad225c4ca2a2cc738aad04bd2c625dc76c13dc67be0f07c7",
+      "en_sha256": "5aefb7fd6d084206a0d6c20a67fbd002f8674bb209394db4ba48df67ca7732df"
+    },
+    "dataList[id=57].content": {
+      "pl": "C-co? Rada… No, niby… racja… ale… co ci nagle odbiło?",
+      "kr_sha256": "71d6b1552ddfa8e57c15edc53b886f9e5dfc35ff9e3c7234f8ca67156e44c27b",
+      "en_sha256": "4a5201e2f2d76af7d77fda01da0240a517d03e6b36d113564cc8ca5e05118470"
+    },
+    "dataList[id=58].content": {
+      "pl": "Tak czy inaczej… dopóki sama tego nie zobaczę, niczego nie zdołam wywnioskować.",
+      "kr_sha256": "2a67d829f95bdfd09a1dfafdec6ed87cfe3d391f0aeb874d7db19caf9fdde839",
+      "en_sha256": "450c99a45b7a269fa9db24f5bb457c4a43a9b38f20dcd64789ce2e1af4377649"
+    },
+    "dataList[id=59].content": {
+      "pl": "Piip-",
+      "kr_sha256": "abc4dd19a7c9c8f0069f94e3a352352c5588d2b9167154228ed361f84a579385",
+      "en_sha256": "633295c244382e2182e918ea25fd627d5fff353f6b274664da48869a5fac06f2"
+    },
+    "dataList[id=5].content": {
+      "pl": "Chyba nigdy dotąd nie mówiła samymi domysłami… i to tak niepewnym tonem.",
+      "kr_sha256": "4378107aa30e7b6bdc9a7d9c02dc965432980f5b61303d0256e4dfa559ddd73e",
+      "en_sha256": "64699e58d1d1cc609a75d032d216e6c280f429d0fc6b6c35596c4ab3c8903de1"
+    },
+    "dataList[id=60].content": {
+      "pl": "Rozległ się krótki, suchy sygnał.",
+      "kr_sha256": "2306744c9c06b33f34717815e1950a53bd9b6fde6d5318983db4985ab657515c",
+      "en_sha256": "28e7f073657c5107e79ba16e8a4b3cbdc4900b2e4d9af8e165f7b7cc6af49c75"
+    },
+    "dataList[id=61].content": {
+      "pl": "Kaaach!!!",
+      "kr_sha256": "0b9de5db0ca361c7a85c01e8326787a1aab5cefefe3b264e78a1a7ffc1593b20",
+      "en_sha256": "1eeb052e3bf080a1128db305d4eca54c8b53028bd41d86b775e60c9493e80e58"
+    },
+    "dataList[id=62].content": {
+      "pl": "I rzuciły się na nas jakieś szkaradne istoty.",
+      "kr_sha256": "46d46d5d8c7e285764b2f5ef0e172c8f647688d974c27a1999fcb0d5a5e10955",
+      "en_sha256": "f18ac3e606097f98de3fd9dbb9e8a44728f97930c22262d83dd66e56660cb5f2"
+    },
+    "dataList[id=6].content": {
+      "pl": "<W takim razie… “Faust” teraz…>",
+      "kr_sha256": "216196d5f36485a0064fc357c8f36b3f9ce5c469e325a0901d71035f65be4cb0",
+      "en_sha256": "d12d8f1f391ea3a92ef4371d58c3514e4a54337a6ffa6e65ed7eda8480742ec5"
+    },
+    "dataList[id=7].content": {
+      "pl": "Tak. W tej chwili… korzystam wyłącznie z wiedzy, którą sama posiadam.",
+      "kr_sha256": "be14b8d8abb7d75808724c74714ef70c6292bd93c9f32e91a1bad8e3caa64ecd",
+      "en_sha256": "d84cb596a2e8614f1fcd787a2a3ca3b73865e8b19f72e671369260c92372b84b"
+    },
+    "dataList[id=8].content": {
+      "pl": "<…!>",
+      "kr_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80",
+      "en_sha256": "b9a5e10ec3ff072925c14922f5fc24be21c269fa58419b44c66491cd6acbbf80"
+    },
+    "dataList[id=9].content": {
+      "pl": "Przyczyny nie znam… Na wypadek problemów z podróżą między wymiarami środki ostrożności były zapewne wystarczające, ale “Faust” najwyraźniej nie przewidziała połączenia z wymiarem tak nieprzewidywalnym jak ten. A może przewidziała, tylko nie zdążyła jeszcze przeprowadzić obserwacji krzyżowej.",
+      "kr_sha256": "541e4aab1e3d4e7f56fb5ed95e47ba10cbcf822ab403dc0fcaa0010ca4170fcb",
+      "en_sha256": "8d064bcc69fefec0596f4142f0c2deada19875c28674b8166bccc3e61403f55f"
+    }
+  }
+}

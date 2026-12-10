@@ -1,0 +1,304 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Autobus powoli wyjeżdżał z Zaułków i wtaczał się w cichą z pozoru okolicę.",
+      "kr_sha256": "524d9a38da7cf913882879aadb7debbafd55ce2275f56124501026fb8428aab6",
+      "en_sha256": "4d7f464378ab5d9d461ef3126a04b21414f006793961e67b7bc0a59affc32824"
+    },
+    "dataList[id=10].content": {
+      "pl": "A ja… miałem tych, na których mogłem się choć przez chwilę oprzeć. To niemało pomaga oswoić się z obcym miejscem.",
+      "kr_sha256": "95b0ed2b0d677e3218ed99334cdaca44b2e68168aa299cf0ea85ae985b366ef6",
+      "en_sha256": "f55b29659618bca7c2a7fec60da7ecc2ea20658789fcd00d9fbc3425a80e36dd"
+    },
+    "dataList[id=11].content": {
+      "pl": "Czuję, jak wzrok Yi Sanga odpływa gdzieś daleko. Pewnie wspomina przeszłość.",
+      "kr_sha256": "430c51e311bb1ff5b6a7148534b7a8343476f0432f999630bb151cc7af4aca7f",
+      "en_sha256": "08b10a11e77a000fd8f13d8b5c75a73d327a54a8b6bb3b20836276b1fed2995d"
+    },
+    "dataList[id=12].content": {
+      "pl": "…A wiesz coś o tym, jaka jest Osobliwość T Corp.?",
+      "kr_sha256": "b385e84ae51694b47cb773fc94d84401bf581713234af79bd411c3c3a0b36af0",
+      "en_sha256": "9e094426f758a1d832c41f27c9a2d701ffeb3548c6d1449b2f3c41e3a65b7bc1"
+    },
+    "dataList[id=13].content": {
+      "pl": "Co do tego… jak to z Osobliwościami bywa, zasady jej działania nie umiem ściśle wywieść. Wszelako…",
+      "kr_sha256": "978db77a55f2bb3418b6fc46441e15d4a6441b8b4946ce5890e816b19a38fdf8",
+      "en_sha256": "7ca102bb703d48771e86fe5e760a9394f569f606df0ac041b2a2fafd352745c0"
+    },
+    "dataList[id=14].content": {
+      "pl": "Yi Sang ostrożnie zaczął mówić.",
+      "kr_sha256": "8a75b7a03683564f659f9f822aee5d8e7c9ffa16006e0576904bc9c26175c5d2",
+      "en_sha256": "70cf9d08e1f15ba96cbd2b4808d2dae9736b0aa3b071d8d0d5eb4fe70da52f44"
+    },
+    "dataList[id=15].content": {
+      "pl": "Wiedziałem jedynie, że wiąże się z czasem. Jakim czasem i w jaki sposób nim władają, nie wiem…",
+      "kr_sha256": "e88e834bebb072aa38500eeebdfa9304e150b64d192f78ad9ee2d5e829c2a84c",
+      "en_sha256": "37879019ca71498ef882a6aab92ae79c53f2ed3ee3b3e326c1a4aef460e31a24"
+    },
+    "dataList[id=16].content": {
+      "pl": "Ot, czcze to domysły, a odpowiedź zna zapewne tylko panna Faust.",
+      "kr_sha256": "46fedfd59f794bb3e4252c5a2312379cb0f2092dc7336257b890662c6e91df31",
+      "en_sha256": "ab04886f28e5f83fc3fe2d97012c0c12cbec723ea0d9a01e9db3e81ef2aa4b53"
+    },
+    "dataList[id=17].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=18].content": {
+      "pl": "To jeden z powodów, dla których T Corp. nieustannie odbiera mieszkańcom kolory.",
+      "kr_sha256": "a824af3932dbd1a341bac6a78e7f2b494d3caa9952cdb5eb1346f3a6d3d45a27",
+      "en_sha256": "ad655bc0becdb3ad4bf3406f0a9f24e3179cf3311c8e9e2512592d313943ed77"
+    },
+    "dataList[id=19].content": {
+      "pl": "A co to ma wspólnego… z kolorami?",
+      "kr_sha256": "69bf0c18b905801e487a415d57b333d48e880af03d30080e8c81df0dda299e33",
+      "en_sha256": "01c495e8d1dadee95ef5ea278f31a45705ef61ce5b52b43bc53d4fdd92e84c66"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wciąż w gęstej mgle i wyblakłych barwach…",
+      "kr_sha256": "d36597b1e34f4ddc46aafe7c2d176c4b3cdcc6b79408c98e6a1af87a1fcef127",
+      "en_sha256": "d041289610c377dd905f64949d316c60210153156e06eb92cb1e0b3e33e2b921"
+    },
+    "dataList[id=20].content": {
+      "pl": "Jeśli gdzieś z konieczności trzeba panować nad czasem… to wkracza się w dziedzinę światła.",
+      "kr_sha256": "85140c3a2e0aee8893d24c8e782cafa532b93668119cf65393f9333ec65f40b5",
+      "en_sha256": "71a8deb54224f6c8723c3fed322d3bd564765bc50031a18e95f1ce9501b914c8"
+    },
+    "dataList[id=21].content": {
+      "pl": "A światło jest ściśle związane z barwą, ergo w ostatecznym rozrachunku wszystko splata się z kolorami.",
+      "kr_sha256": "db34b62cbcbeaa8eb31e756c79334a4a47d21f8cb01c3b4f7aa4907249449ea5",
+      "en_sha256": "f9968c918ddb33f14976d256d212f3afff8998ad469e3e94823096ebe9b4121c"
+    },
+    "dataList[id=22].content": {
+      "pl": "…Tyle zdołałam wywnioskować na podstawie tego, co sama wiem o czasie. Muszę jednak dodać, że dotarcie do wiedzy, jaką Faust ma o Osobliwości T Corp., zajmie mi jeszcze trochę czasu.",
+      "kr_sha256": "a168d309944e792ed59e64e6c3f05e36fe63179eb44e85fcb849cd86d2edeaef",
+      "en_sha256": "fcba44d49f331e17e60014143cb881cc07ea7d28e5f520c4abcc08e084b65d8c"
+    },
+    "dataList[id=23].content": {
+      "pl": "Faust, która zwykle zbywała nas odpowiedziami w rodzaju “Hm”, “Kto wie” czy “Można i tak na to spojrzeć”, rzadko mówiła tak szczegółowo.",
+      "kr_sha256": "a7301d782739113690b549bb31567f496e549a1cdce2b3700142213fca8ea875",
+      "en_sha256": "3069f2818be64435ec4ea209d2eb1760ce6a5b2bd27c853ea09eb64211e2bd91"
+    },
+    "dataList[id=24].content": {
+      "pl": "Skoro tak, to korzystając z okazji…",
+      "kr_sha256": "a0e2a993772cdb47b35da770871e8ab976d00939c957a2ed5ea52455800c37c3",
+      "en_sha256": "0f24740470d6185ea103b1bc5c41c572593ce8ec6add7919045b0c5f09bcf7e7"
+    },
+    "dataList[id=25].content": {
+      "pl": "Panno Faust, skoro mowa o czasie…",
+      "kr_sha256": "302c888f1e6133e607ea8b1521494e6275d7b614a9efa9c1f943173900587f40",
+      "en_sha256": "8a1b9544cfb3118f51c68b81e5ab0a748962245f02f7c6c6210f7876fe354c25"
+    },
+    "dataList[id=26].content": {
+      "pl": "Tak, bezpieczniej będzie na tym zakończyć rozmowę o T Corp.",
+      "kr_sha256": "d91b81565853c8c31fdecfed0c8f2f978f985c04097089b90f001237b6d9fb29",
+      "en_sha256": "548561c6c16cbff23a684c49d8f948650f5fb5cf696ce2dafa61c5d5d863231c"
+    },
+    "dataList[id=27].content": {
+      "pl": "<Ech…>",
+      "kr_sha256": "4ca396cbb7c43df3ee8a754101fe981afbbef925971c52f5bb59c17d018a0bfd",
+      "en_sha256": "a0dced18aa95d206aedd28d094683487a10863845a095bc47d84bcaf41a6d95d"
+    },
+    "dataList[id=28].content": {
+      "pl": "Znowu zrobiła minę, jakby miała coś powiedzieć, i zamknęła buzię…",
+      "kr_sha256": "e106341bb7284c486fb87f86badc0df569f73057f91f6195815fcfd20c95e9f4",
+      "en_sha256": "a7cb12fdf152415b08648b7965ef720586ac6e01cedd2c3d34d2c91be5e64147"
+    },
+    "dataList[id=29].content": {
+      "pl": "Cóż, choćbym się uczepił, i tak by nic nie powiedziała… Trzeba się cieszyć, że usłyszeliśmy chociaż tyle.",
+      "kr_sha256": "85564e279e55aea451ffa6988076047410cdc63882ced86d84a426f8269a4c6c",
+      "en_sha256": "ba9edc4df73f85abe98d79dc2230d9867b8dd66b5120a55d8902e6127b99e941"
+    },
+    "dataList[id=2].content": {
+      "pl": "Nieliczni przechodnie, których dotąd jeszcze widywaliśmy, zniknęli zupełnie i teraz trudno było dostrzec cokolwiek, co zasługiwałoby na miano koloru.",
+      "kr_sha256": "721857cb7662034c085338bfea936069655ac531d493fea55654c2de0e5ca3e2",
+      "en_sha256": "8e44350c594d5057007845cb990b138c39348949ca246f57fd4854e1b3b04795"
+    },
+    "dataList[id=30].content": {
+      "pl": "Ale… to trochę smutne.",
+      "kr_sha256": "b97ee3bfa79c12774a1f0f32dfdeb77156c55c3ca355d01d61e3d8610d6a49d8",
+      "en_sha256": "a2c30bf8636ae384b39cfeb511a7502368fc38e8d2b30f11f265adc697308068"
+    },
+    "dataList[id=31].content": {
+      "pl": "Czyli są ludzie, którzy przez Osobliwość przeżywają całe życie, nie znając kolorów…",
+      "kr_sha256": "75203550fdcfa3860aa40367144a53d8447662192f87da7f02c4c2830a894d5f",
+      "en_sha256": "70217b3bedac4f2f987d11084cacff95f1c3a0dfaf5056b6ec48c67c27a29116"
+    },
+    "dataList[id=32].content": {
+      "pl": "No~ tak to już jest. Może i my w czyichś oczach jesteśmy biedakami, którzy żyją i o niczym nie mają pojęcia.",
+      "kr_sha256": "0e0665461023483ffc032281b95c214e66a2dd71887088641b150eac4477869d",
+      "en_sha256": "c98a1275cab951d4c8d9ba068383775140f4ce2a49a23f5c0f8c270dfe45344a"
+    },
+    "dataList[id=33].content": {
+      "pl": "Tak czy siak, najgorsze jest to, że raz się posmakowało mięsa. Lepiej by było nigdy go nie znać… Ale jak już raz spróbujesz, nie da się wrócić do tego, co było przedtem.",
+      "kr_sha256": "ebafa8e1861fe9902f6964f069428bd306de16c4df26fad717dd6e4dcb9704e9",
+      "en_sha256": "42a47a3e5a8558a51fe4544dfb7a93fbc29e23869477389ae6909fccca68b0e3"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hm… Szkoda, że nie widać nawet koloru słońca.",
+      "kr_sha256": "23950ab616bcfa80e4721e36b494479711270e8a78c00ab100951f9f9ad4ee34",
+      "en_sha256": "ddec2dae4e91061088602f9f0e26be8cc0150dbd2fb550d8795eb584640306d6"
+    },
+    "dataList[id=35].content": {
+      "pl": "Często tęskniłem za barwą nieba. Zwłaszcza gdy siąpił deszcz.",
+      "kr_sha256": "4e20a388b80a3a5f70d1c95adaa5684300c4733908746f4e4b1239a86f74675d",
+      "en_sha256": "5b7fb9f39a250baeac8002b35604539bfe781bf6518b802d32ba4086b2310166"
+    },
+    "dataList[id=36].content": {
+      "pl": "No właśnie, takie rzeczy też… Tęskni się, bo każdy znał jakiś kolor nieba. Ale jak ktoś od urodzenia do śmierci widzi tylko tutejsze niebo, to dla niego żadne nieszczęście.",
+      "kr_sha256": "60450463b4f29aca5b584d122dab8e5c039852e860d3e1bad933841430ac3790",
+      "en_sha256": "759cdf0263b7080a37e12f49e6ddc9e77d134d3b77ef73013b94ebda6e636c56"
+    },
+    "dataList[id=37].content": {
+      "pl": "Nazywać nieszczęściem nawet to… to już raczej pycha.",
+      "kr_sha256": "35ee4ed213a986dc1d60f327b912a71450873bda1d3aeacf31937a62fb6c29b6",
+      "en_sha256": "1f6c9f9f88d736fcbff61eb782c04797c4b62f2e1bb3d71f6eb057717f47095a"
+    },
+    "dataList[id=38].content": {
+      "pl": "Można i tak na to spojrzeć…",
+      "kr_sha256": "8282ca6df708bb5fc5009cf3dc17cc417b3eab562914a9aa4f335199179e4035",
+      "en_sha256": "8a3ed0cde44e5eaa210451004a05042072c14f91bf23fe8d62855b244f128d48"
+    },
+    "dataList[id=39].content": {
+      "pl": "Na moment atmosfera w autobusie zamarzła.",
+      "kr_sha256": "e23541ca95a8d77471630ec3616cca32dc603f81ef036f9a50ab414d38a53ff5",
+      "en_sha256": "0d041e99407c28c42b9fed822e5eab12796aaf0340edb033d65c24cc3fe2ec6c"
+    },
+    "dataList[id=3].content": {
+      "pl": "Mijamy tylko pomarańczowe światła w oknach szarych, zamglonych budynków. Jakby każdy po cichu, niczym martwy, przeczekiwał czas we własnym domu.",
+      "kr_sha256": "d168cc891446183ad5c187a5ee5fb232ea759d1d277af8d10e6a3e676bd9145f",
+      "en_sha256": "ebfe5e8e1c2583ed9baf74c1d0a70a60561adab3946edcb972e5317602bad427"
+    },
+    "dataList[id=40].content": {
+      "pl": "O! Zagrajmy w coś. Podobno po ulubionym kolorze można poznać, jaki kto ma charakter.",
+      "kr_sha256": "a739397ddb6eb7508b3313852685a273283c9c7ecb5ff08f6faa2bfcd332da06",
+      "en_sha256": "4f9d3d997ca2f502ab4314495397599c6aa5effb87fc893a17b81d7511f3ac8e"
+    },
+    "dataList[id=41].content": {
+      "pl": "I ta sama Rodion, która zamroziła atmosferę, od razu przełamała lody.",
+      "kr_sha256": "1c8cbbdf428f27165e891fd2518a8e31cffe4297fc749149211da7dc091e33f3",
+      "en_sha256": "f4691dfde1a05c4a8a7c202ab12ab31886861d453526d36fa386f697a1629ee6"
+    },
+    "dataList[id=42].content": {
+      "pl": "Jeśli Yi Sang lubi błękit nieba… zobaczmy… Jesteś osobą cichą i spokojną… Lubisz zatapiać się w rozmyślaniach.",
+      "kr_sha256": "7978c0de27f8367dd61efd0c20cb5465a59382b6f8ee643e4a1622e67cb9b082",
+      "en_sha256": "d013c5deaaab6eacc34448b304b0ac66805f949bde8e3fefd9ceab1d7689a041"
+    },
+    "dataList[id=43].content": {
+      "pl": "Och… Skąd pani to wie? Zaiste osobliwy talent.",
+      "kr_sha256": "7016fac97e873dfdd3818ab56134191d287aac896da07c66bd0539610b1635de",
+      "en_sha256": "50fc9247d169ca36ebf9c578b9b9d51992ac4cb835986af54a8f476551a0615a"
+    },
+    "dataList[id=44].content": {
+      "pl": "Mnie też! Mnie też zrób! Ja, wiesz, lubię czerwień! Nie, nie, żółć! Nie, czerwień! Nie, nie…",
+      "kr_sha256": "7d9e30894d434186c2fd7cc5252d2906009b0fa4b0e1788855d51a50e146f105",
+      "en_sha256": "4a65b3d11298f737ac17c625a7a0460c19cd09008c8c72193a8d968c823f1e53"
+    },
+    "dataList[id=45].content": {
+      "pl": "No, poczekaj na swoją kolej. Następna jest Faust…",
+      "kr_sha256": "5f7a6c78cc55f0be427e2a4756d1c01b4e936c33a5f58bf7c2f39f8fced40346",
+      "en_sha256": "d0b44242f38e11b4049f6825aefdb9a530746cc6b891d2bf65c4d3c003d129cf"
+    },
+    "dataList[id=46].content": {
+      "pl": "Ja…",
+      "kr_sha256": "e903ae69a48afe4e9938bc81c56a0222a0c6ca272bee7a391a0dd93f743f3ca7",
+      "en_sha256": "2865fd22fbd968cb98d753ca9173658b3b9078c11d3df5ddbc31ed8a2457977c"
+    },
+    "dataList[id=47].content": {
+      "pl": "Czekaj, czekaj. Wiem, co powiesz. “Faust na ogół w takie rzeczy nie wierzy~”, tak?",
+      "kr_sha256": "7ebd788683f70957e85cd79588bad46da8fd8eb47dc28a05fc9e1c4db74f15d2",
+      "en_sha256": "47fb78ef1715a212e1b1ba6e14f8afdca868656b8543488e0fad648a4eafda44"
+    },
+    "dataList[id=48].content": {
+      "pl": "Tacy ludzie zwykle lubią biel. Prawda? Tak jak kolor twoich włosów.",
+      "kr_sha256": "b1c9cef49ea41eb0509d119b55c9702821eb8e86a1834dd9926e577b582e4f5e",
+      "en_sha256": "d9576b34d348ada6e9a0777e5cfed8f9054009f4bbe1bad4b54e1771400a6b3d"
+    },
+    "dataList[id=49].content": {
+      "pl": "Wstrzymam się od komentarza.",
+      "kr_sha256": "e6a1c6b43c6632f5dc1aff822b0d2bdffbb2fe0c1059fc1aa35f01479317f75e",
+      "en_sha256": "8d7a78e9cac59fad01704452b6ecb30cc601ea56ecea76aa85c38a8b1263c3aa"
+    },
+    "dataList[id=4].content": {
+      "pl": "W takich warunkach trudno nawet stwierdzić, gdzie jesteśmy i jak daleko zajechaliśmy.",
+      "kr_sha256": "e20892ebdfb86158cbdd0e620bd132dfacb7fd3baf0d895b5d9257555e25e804",
+      "en_sha256": "8ef6ea63ca880825393a3a57de950d0c25ae0d0e90ff70c07654e7f48ea4c297"
+    },
+    "dataList[id=50].content": {
+      "pl": "…Ja? Ulubiony… kolor?",
+      "kr_sha256": "ced7319e28438ccf73304021937aa023fbd74ac4c17fe7e9cdb01444f01cdb54",
+      "en_sha256": "ed299bef93eb310ac43533f22817449f782088c71fd5671d75efd7d63fb314b7"
+    },
+    "dataList[id=51].content": {
+      "pl": "Też coś, o co ty pytasz. Obciach.",
+      "kr_sha256": "b1684d2988150503fd7c625504ee33d07a0bdb0ba10d1352d55faabc522fc7a4",
+      "en_sha256": "3bd4e21dbe27b691a419971a0bc9851f0e8de18d699bb7ae3fa1a0bc9fcf7a2b"
+    },
+    "dataList[id=52].content": {
+      "pl": "Ja…",
+      "kr_sha256": "9a12b830c2e7b71fae9e96f902689bd6a3c133128e36f8b9c867f88a50a2a7cd",
+      "en_sha256": "134132bed4c2106fea21389acba8ace5d5693d2e2db4092893d8d346394334d8"
+    },
+    "dataList[id=53].content": {
+      "pl": "Heathcliff na chwilę zamiera.",
+      "kr_sha256": "f0ba506db1ee4ec7b66d89fe2fed7b1f27c7ad3889fccd17b2151b949d4f8787",
+      "en_sha256": "07d71d761d3a245ee52c8e956538ee6a83383580b426589681d24fcc1899c091"
+    },
+    "dataList[id=54].content": {
+      "pl": "W oddali zaczyna majaczyć ogromna rezydencja. Od razu widać, że to ta, którą Heathcliff nazywał “Wuthering Heights”.",
+      "kr_sha256": "da72830b6a60bcbc48b0d0645c589cd6b4b3e0798db9b521205422a4922252b0",
+      "en_sha256": "fa9a432d2f7fa66e06e02506fbd99da750a5030590978d1222697f1723b2bf9c"
+    },
+    "dataList[id=55].content": {
+      "pl": "Czarny.",
+      "kr_sha256": "a649b17858b4aac629380211db00b753ef986ab88337e25fef07a2970ff7f098",
+      "en_sha256": "f00eb8ed07a8c61f644ed53298568c520f67c6d9b42145d7d13701fcf0d5e935"
+    },
+    "dataList[id=56].content": {
+      "pl": "To chyba ten kolor, który wychodzi, jak się zmiesza wszystkie farby, nie?",
+      "kr_sha256": "447c901af3fe945330e287ecb2d3b74ccebf007d8aa8f4bab8a7d49ecba05c75",
+      "en_sha256": "1110be1872a462f0b7fa133673a56f379a0d222f7f6b5cc570d8fbcbacc01c07"
+    },
+    "dataList[id=57].content": {
+      "pl": "Dlatego najlepiej się na niego patrzy. Wystarczy w kółko zamalowywać jedno drugim.",
+      "kr_sha256": "ae4a5512fc0fa82e71a8a9ea50150da79edb1e841c4702c20dfe3b0ac26e20ca",
+      "en_sha256": "30c3232e25f051a23f6b1af604b2cce26f9b2c32f0ffef572ceed70dc0c3db9e"
+    },
+    "dataList[id=58].content": {
+      "pl": "Słyszę, jak Heathcliff zgrzyta zębami.",
+      "kr_sha256": "72f74cabd595d06edd2587a65b2273ecb1c398442597b1942d4ca81d2c783f67",
+      "en_sha256": "0d54379d65550cf857521dc06378f65f6eeebc0c6bd8a076e3a88cea6076d028"
+    },
+    "dataList[id=59].content": {
+      "pl": "…Myślę sobie, że Heathcliff nie od zawsze lubił czerń.",
+      "kr_sha256": "d8d87ee2b714525046d25abe0c470e469e90e8caf6b821b862f85e0797a09ebd",
+      "en_sha256": "1e9a49643ee21f2c597ebe655c02fa582ff2ca8a624cadc789badfed7978670d"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Znasz może to miejsce, Yi Sang?>",
+      "kr_sha256": "d8378350c6a2ff94c36274096cb5efab256efcff5e6ac9196b786c53fdc13614",
+      "en_sha256": "c30d5ca0272acaaf1196c4f17a48eaa6c60548db6c66b9a5129e567be99ce997"
+    },
+    "dataList[id=6].content": {
+      "pl": "Zapytałem mimochodem, bo Yi Sang jako jedyny z Grzeszników mieszkał kiedyś w T Corp., ale on tylko wodził obcym spojrzeniem po ponurym krajobrazie.",
+      "kr_sha256": "1e779e9fe595d6a8fdf6815b3cef9d8cf30227d710ef6a382e2bd95eb3fc6e00",
+      "en_sha256": "4725e697490e295c2fa7eab1a1263fdd82369c1e44d21b058a98533cc20ee5af"
+    },
+    "dataList[id=7].content": {
+      "pl": "Starałem się możliwie nie zwracać na siebie uwagi i oddawać się badaniom oraz pracy zarobkowej. Toteż nie bywałem swobodnie w różnych zakątkach T Corp.",
+      "kr_sha256": "13b94f5319ba4998c3618ea8a31891c03c02932bb3ddf1eb105c4e2df26fffe4",
+      "en_sha256": "1863e92f0f29b07891c828dd9afdd4d608759a3dc4da91f507c9d5f146697357"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Musiało być ciężko prowadzić badania w takim miejscu.>",
+      "kr_sha256": "474caa3a84bf7576060481daf08963d76ed28176b585bac1523ee69bdc74b646",
+      "en_sha256": "7c59404c3ea646e1b16056cf7de9e81207d2e1e271e06a1552fb71a988bd6b33"
+    },
+    "dataList[id=9].content": {
+      "pl": "Można przywyknąć. Dla tych, którzy się tu urodzili i wychowali, to raczej barwy są czymś osobliwym.",
+      "kr_sha256": "4fa9916f3083f9a47619d7eb1072b747efed88e2ab15313e988b051e3c596d06",
+      "en_sha256": "8a83f0bf36c668007416b7145452ebffdc345fd18950a72ba859345717937f5a"
+    }
+  }
+}

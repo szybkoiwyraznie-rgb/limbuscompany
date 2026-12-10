@@ -93,6 +93,15 @@
    "opis": "Zwrotka Tłumacza 8 (E-116; LC_PL8.zip z Dysku, MD5 fe903c39…ebf5; te same 88 plików co LC_PL7/7.1): w repozytorium tylko 16 zmienionych plików — historie i karty (a) 8 Tożsamości: Pierwszy oficer Pequoda Yi Sang (P10107), Młodsza Siostra Środkowego Palca Don Quixote (P10306), Zastępca kierownika LCCB Ryōshū (P10406), Młodszy Brat Środkowego Palca Meursault (P10507), Harpunnik Pequoda Heathcliff (P10707), Dyrektor Sekcji 4 Stowarzyszenia Cinq Sinclair (P11008), Sekcja 4 Stowarzyszenia Cinq Outis (P11106), Zastępca kapitana Piratów Dwóch Haków Gregor (P11207). 587 nowych przekładów (386 linii historii, 201 w kartach: opis, kwestie Tożsamości) i 2 zmiany: umiejętności Ryōshū z Sekcji 6 Seven 슬래시 Cięcie → Slash, 스워시 Zamaszyste cięcie → Swash (zgodnie z Upper Slash)."
   },
   {
+   "id": "LC_PL9",
+   "pochodzenie": "tlumacz",
+   "sciezki": [
+    "zwrotki/tlumacz/LC_PL9"
+   ],
+   "starszy_pakiet": true,
+   "opis": "Zwrotka Tłumacza 9 (E-118; LC_PL9.zip z Dysku, MD5 0aec80f8…05b8; 107 plików = 88 z LC_PL8 + 19 nowych scen fabuły): w repozytorium tylko 52 zmienione lub nowe pliki — sceny fabuły od Intervallo II „S.E.A.” do Canto VII „The Dream-Ending” a (19 nowych plików, w tym opowiadania Walpurgisnacht 2–4, Canto V a–c, Canto VI a–b, Intervallo III–IV; Canto VII a częściowo), historie wszystkich 12 Grzeszników (identity-01…12) i ich karty (a), mówcy i miejsca, Notatki Dantego i teatr, rozdziały i etapy (a, b); 7 poprawek dotychczasowego przekładu (m.in. Ahab, Queequeg i Chief Butler nieodmienne, La Manchaland r. męski, „dziennik obserwacji Anomalii”, „Fantasy Blood-shooting”)."
+  },
+  {
    "id": "R01",
    "pochodzenie": "ai",
    "sciezki": [
@@ -306,6 +315,14 @@
     "zwrotki/ai/K21_tagi_tozsamosci"
    ],
    "opis": "Korekta (E-117): tagi Tożsamości (UnitKeyword) i odwołania do nich w tekstach AI w formach Tłumacza — 혈귀 Krwiopijca (zamiast Krwiożerca), 권속 krewniak (zamiast Pokrewny), Środkowy/Serdeczny Palec, Biuro Hak, Gwiazda Mądrości Ziemi, Pełnomocnik wyroczni, Dawne G Corp., Pequod, Sprzęt E.G.O (72 wpisy; tabela `paczki_ai/K21_tagi_tozsamosci.tsv`, `tools/korekta_ai.py podmiany`)."
+  },
+  {
+   "id": "K22",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K22_nieodmienne_z_LC_PL9"
+   ],
+   "opis": "Korekta (E-118): Ahab i Queequeg nieodmienne w tekstach AI, jak u Tłumacza (LC_PL9 poprawił „Ahabem” → „Ahab”, „Queequega” → „Queequeg”; u Tłumacza zawsze nieodmienne) — 5 wpisów (tabela `paczki_ai/K22_nieodmienne_z_LC_PL9.tsv`, `tools/korekta_ai.py podmiany`)."
   }
  ]
 }

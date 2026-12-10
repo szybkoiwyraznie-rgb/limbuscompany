@@ -1,0 +1,239 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Cz-czekaj! Mości Kierowniku! Spójrz no na tego człeka! Ktoś tu jeszcze żyje!",
+      "kr_sha256": "cd8820fe8ddfcb53e3eae1535ffc5540e1f78158e5562ea84332937ae99607db",
+      "en_sha256": "ff45b56ff735ce0cfac762ddf2a69dcb6d81010e8154713a32019c05bdd181f5"
+    },
+    "dataList[id=10].content": {
+      "pl": "Ach… proteza…",
+      "kr_sha256": "9102b8747cd4780da828adcc8b1c76ac7aa508cfa6935221e7c4bc099546bafb",
+      "en_sha256": "3f236d0907aa5e66aebf7d5bbbea3d98c70a3591af7ae08b6c2a8640fce0f302"
+    },
+    "dataList[id=11].content": {
+      "pl": "Całe szczęście. Już myślałem, że te świry znowu się tu wdzierają… Jak państwo widzą… z nogą też kiepsko… więc nie miałem wyjścia, musiałem się tu schować…",
+      "kr_sha256": "a6e3072b5bf2b9fd91419fa6358a48d901e4ba474c64f9f4ead184aebe1f387f",
+      "en_sha256": "e556c8317b79d0bde9116c4a3b5fad8f0b4777f0c38def30a3d1ca05a936a8fc"
+    },
+    "dataList[id=12].content": {
+      "pl": "A właściwie po co pracownicy W Corp. jadą tym pociągiem?",
+      "kr_sha256": "44d2f22b14d60b6c4e3d0986ad0155fee2468b19d55f03feff2ced6cfdd7bd76",
+      "en_sha256": "ad0b54669713fb44919f057b0bff68d9c3f8836fcd56362a9185b5b3f1f27a51"
+    },
+    "dataList[id=13].content": {
+      "pl": "<No właśnie… Z tego, co mówiły Tożsamości, kto raz zrozumie, jak działa pociąg Warp, nie chce nawet na niego patrzeć…>",
+      "kr_sha256": "4c879e8d631897bb93276a995d4f07085ceebdb4d2ec8684154451b1b5aa2100",
+      "en_sha256": "60268e5c8774475f47801af27f7dee4a57bfd73988cc9c5880bb3ab0a047493c"
+    },
+    "dataList[id=14].content": {
+      "pl": "Państwo są Fikserami od zlecenia z zewnątrz, tak…? Dostaliśmy rozkaz, żeby pomóc państwu rozwiązać sprawę.",
+      "kr_sha256": "611cc43987bb9319893bcc753818eaba6af053a1606c056989674b530b782cc8",
+      "en_sha256": "f80c713f56242b1ed56284dd1afb2ddeaa3739fb624f6ea1711ea3c994f33f02"
+    },
+    "dataList[id=15].content": {
+      "pl": "Choć mówić “my”… to przesada, zostałem tylko ja… Koledzy jeden po drugim tracili rozum tam, w przednim wagonie… aż w końcu…",
+      "kr_sha256": "e6503bd0347054dcf91577530dd8a89d12bba13054822531a8f558d6a1b465ec",
+      "en_sha256": "3d038cf4eaa310aa0c65714c2ab0d2ae66db873db585e053f50b7b4baa3459bc"
+    },
+    "dataList[id=16].content": {
+      "pl": "Nie może być… Waćpanno Faust! Azaliż nie ma sposobu, by Bukłaki Krwi przywrócić do dawnej postaci?",
+      "kr_sha256": "8df741299525f7010f7571cead1a6cec7b73fd9543872d410d964df7ecb81557",
+      "en_sha256": "bdb594d30a7865418c4b08bba6e2a171e54cf56361fa42fdf034b8a95be2d0f1"
+    },
+    "dataList[id=17].content": {
+      "pl": "Przykro mi. Do tej informacji również nie mam jeszcze dostępu.",
+      "kr_sha256": "9801f8fe41f217e8fb63bacee91a6081477da6ba340efd97784126f5a7953620",
+      "en_sha256": "821ae714b38b8cd8a3df4e2ad6673ba35dbc944e7d988f1ffa1470e3d26cb68a"
+    },
+    "dataList[id=18].content": {
+      "pl": "Mówiła spokojnie i z kamienną twarzą, ale nie dało się pozbyć wrażenia, że coś ją przygnębia.",
+      "kr_sha256": "ce65eecad1e61bbec5555f93993089e6710a809c024d0bd820092b7899739045",
+      "en_sha256": "181fddb9c16b519869175fe125f9acaf05bfbc7993fc31563e48312f9a5ed6b9"
+    },
+    "dataList[id=19].content": {
+      "pl": "…Chyba za bardzo polegałam na “Faust”.",
+      "kr_sha256": "6e9c1ee27b642ff45e290ba7dcacf85b4ab9be818d75385fdbdbaf79fb7cd07a",
+      "en_sha256": "e4b7b02eab7bbb37776187e2737a0480cd793ff8dd259b4a57ae1ba2895eec43"
+    },
+    "dataList[id=1].content": {
+      "pl": "Don Quixote, z oczami okrągłymi ze zdumienia, rzuca się pędem w jakiś kąt.",
+      "kr_sha256": "fdc1f522594d8fdf4ddc0db1160bcfce41224ef4d8b777f6c976c499dcd8293c",
+      "en_sha256": "e6a4c144f1fafbf8e168114a24b8d8637c505d38cb0962b2112f55d41c8e3010"
+    },
+    "dataList[id=20].content": {
+      "pl": "Faust wymamrotała to cicho, ledwie dosłyszalnie.",
+      "kr_sha256": "fe22c2c7739864c69351ad42c3757f73d74e342a8d879029d01035961e4c0fe8",
+      "en_sha256": "99eb561cfa93c5a92d99009542900c70ab28906165f81dcbf71f63e3d6915fe8"
+    },
+    "dataList[id=21].content": {
+      "pl": "…Ja też nie mam pojęcia, jak w takiej chwili pomóc Grzesznikom.",
+      "kr_sha256": "0b70a29d9aa4c379244261dc95eaee697b333f0cdc5de46ef02079b8361a66ce",
+      "en_sha256": "d38f280d1f45f6f1471005eaf629fcbd7866da6a6d39eb4c27296940590ab9f2"
+    },
+    "dataList[id=22].content": {
+      "pl": "Przywykłem do tego tak, że nawet tego nie zauważałem, ale w wielu sprawach polegałem na informacjach Faust. Nie mam własnych sposobów, żeby samemu wymyślić wyjście z takiej sytuacji…",
+      "kr_sha256": "93780541d3fc5498ec7ce3e3d0c101cbc5fd19282e316103530ae2738eb15ca8",
+      "en_sha256": "b9b31622ed62b4a22ca7715807bfc10d7216028d016e2e6dea9d92140b115acb"
+    },
+    "dataList[id=23].content": {
+      "pl": "Nie, może polegałem na wszystkich Grzesznikach.",
+      "kr_sha256": "7f0c831d172e688503321ef7ddc592c69c80e8d6c3bfb7dfd25f482970fe8cc4",
+      "en_sha256": "c29f6173cc754f32513ec53bb6f2dad0344e8468bac1f924797d99486bcc34fc"
+    },
+    "dataList[id=24].content": {
+      "pl": "Czy gdyby Grzesznicy stracili każde swoje umiejętności, potrafiłbym nimi dobrze pokierować? Czy umiałbym poprowadzić ich ku słusznym wyborom?",
+      "kr_sha256": "ba564de41f301da967d12f23f6be1e4f773e61fb7d1e515003bddee216291eca",
+      "en_sha256": "610752b4567604d2f43c293d2f0d6ed05bbb99bfb154fbca4333de479e163f58"
+    },
+    "dataList[id=25].content": {
+      "pl": "W jednej chwili ta wątpliwość wezbrała we mnie, zmieszana ze strachem.",
+      "kr_sha256": "637d283b3e8cb26f72744c3ed9fc3e593cc9128ce8648791ffea38b55a9292f4",
+      "en_sha256": "a695efc091a2bb1db4e4884748fe0114b5da21056225aadcdc16efed43c6182b"
+    },
+    "dataList[id=26].content": {
+      "pl": "No… nic mi nie będzie. Ugh.",
+      "kr_sha256": "1260bb0a22e064e386cc0948e2887c13e9cfa76610c0592516f3a8237ff353e4",
+      "en_sha256": "8b359177be144e31e30963e07de2913f09e18ed7ab3a26da7d604f71eec6d282"
+    },
+    "dataList[id=27].content": {
+      "pl": "Pracownik z trudem powlókł się gdzieś, ciągnąc ranną nogę, i pociągnął za niewielką dźwignię…",
+      "kr_sha256": "5e78ee06bfe4b2dded938a2a8fbf5af2c362fdb0bc6af6348c2871eb30dfbca4",
+      "en_sha256": "c4e5cc98fa43bbc140bc9c52e6947f186823103107eb0994fa7a941ea8c46f1d"
+    },
+    "dataList[id=28].content": {
+      "pl": "Sprytnie to schowali w takim miejscu.",
+      "kr_sha256": "c426c15de93330b85b16f6974a0afb63168ff4264baaf2228067f01943eca94f",
+      "en_sha256": "3a2f88f22544a679e646831f7b9ac8a608ed77e65d93fe9abf204cb10989e486"
+    },
+    "dataList[id=29].content": {
+      "pl": "Ściana przy czymś, co wyglądało jak zwykłe składane siedzisko dla obsługi, rozsunęła się.",
+      "kr_sha256": "2f152689b1cbea39e9a45ab85b3f7a1a979a96c4531e3b660d2361c1e62c56da",
+      "en_sha256": "64b3804c23b42b17fa795ff13ec3076177dddd6e28826ea8de6ff37bed4b6759"
+    },
+    "dataList[id=2].content": {
+      "pl": "C-co… Nie podchodźcie! Te bydlaki…!",
+      "kr_sha256": "8a4028bff6028b49031894d7ef894309d796dbb803d098375633970e2ceeb547",
+      "en_sha256": "61e2c4c54866199618f8f6e0b9af13000c651b5d89bf02ad8a26b8ef2def2f62"
+    },
+    "dataList[id=30].content": {
+      "pl": "Cóż to takiego?! Czyżby skrywano tu tajną broń, co pokona Krwiopijcę z przodu pociągu…!",
+      "kr_sha256": "91eee96a098083b6251bdbec9c9d1a689316e62a158bdf21d124ac406db3019f",
+      "en_sha256": "98fae0d5547b9de4f465fa767a97bf27ab690dc3eb9434f807f14570c9ab19cc"
+    },
+    "dataList[id=31].content": {
+      "pl": "Wygląda podobnie do kapsuł, które widzieliśmy w pierwszej klasie, ale czemu tutaj…?",
+      "kr_sha256": "a449f43467514ef2021ef80445f8ed6ac7270800f902250a06af04e04278db7d",
+      "en_sha256": "f9837b137e44c91b6aafb9dce26153134327dc485ce6db66b3e59df884cb9661"
+    },
+    "dataList[id=32].content": {
+      "pl": "Agent porządkowy klapnął ciężko w czymś w rodzaju kapsuły, ukrytej w otwartej ścianie.",
+      "kr_sha256": "ea7ed4ad1bf76e9cfb204349a59172232dd9f5aec017b81b40cf91bceb136b40",
+      "en_sha256": "2ba298e97e0667b08131f9f899855dbb9049ac40bb89656bb6d5e64a372ede59"
+    },
+    "dataList[id=33].content": {
+      "pl": "Uff… Wreszcie można odetchnąć.",
+      "kr_sha256": "6850f074947e6d662e9ef850c4d8236b1ba17c15958c03c2dba04574de795256",
+      "en_sha256": "525d9bd3e844bc9195873939dc1b84fafaf05228ca06034d0545d1205a8ae10c"
+    },
+    "dataList[id=34].content": {
+      "pl": "Hm? Cóż zamierzasz uczynić?",
+      "kr_sha256": "64ee8921bc58ba80d0e26e2ebce20a522c2a145fedec3c74dfd42c70ba38ad10",
+      "en_sha256": "41e083ca7ecfd7bb39b67f0620d46b76d53b9c43774972acdab30512df908d89"
+    },
+    "dataList[id=35].content": {
+      "pl": "Na takie sytuacje W Corp. przygotowała dla pracowników małe kapsuły hibernacyjne.",
+      "kr_sha256": "c9cfa69d2bbfe76aa8eaec5fc54eae3653518dac819bf2db6a5784a8dc4045bf",
+      "en_sha256": "4cbe473e6a88fd51e7dab0f91f87ec0f1a44cf7274074fc1a3f27e2837337065"
+    },
+    "dataList[id=36].content": {
+      "pl": "Ach tak! Wobec tego… hę?",
+      "kr_sha256": "3c87ee75bea1a24b9a664aeec198972f6849e47bfcf77f197d0475f29d739052",
+      "en_sha256": "dddcbe3342bc8368fd2d65385e7edf37037cf21a312b4346161371949a914a49"
+    },
+    "dataList[id=37].content": {
+      "pl": "To… resztę zostawiam państwu…",
+      "kr_sha256": "b9490bb7ccc0ce40fd553be54feea581ae59157bdef0642c545f22446874bf81",
+      "en_sha256": "6ba720b5cd0b9726b169b7c4be1f884da148e42d601ae812cf175b4f98a0276e"
+    },
+    "dataList[id=38].content": {
+      "pl": "Z tymi słowami wszedł do kapsuły i zamknął właz.",
+      "kr_sha256": "fd74ea80f9e01c6f6b25b26e48ca8f79466d691b68a42a2a6e287e2fb87b5b1b",
+      "en_sha256": "5f876bbd8946bc08673939410f459408694f807e7436d0db63f597c80ad11f59"
+    },
+    "dataList[id=39].content": {
+      "pl": "W końcu zamknęły się nawet drzwi, za którymi stała kapsuła… i w tym miejscu znów było tylko składane siedzisko i ściana zbryzgana krwią, jakby nigdy nic tam nie było.",
+      "kr_sha256": "3972e6da02d8fc7b859cab1bb24d9c53e0d3ded405ad111e5a9560755f77bb45",
+      "en_sha256": "4b8baea74f212ad03b968f0b5c749a2dd77eda73695dbbc5d00f470802372c83"
+    },
+    "dataList[id=3].content": {
+      "pl": "Hej, s-spokojnie, my nie jesteśmy… tymi potworami. Nic ci nie jest?",
+      "kr_sha256": "af832157c34a3cbbb1fa00c86ae6bd72a8821debe8b1f1066e5d4c2412589143",
+      "en_sha256": "e3466d0ce4c29351781f5af7945528cc1677102eb985a3596f5fc9ebf9c68f38"
+    },
+    "dataList[id=40].content": {
+      "pl": "<Poszedł…>",
+      "kr_sha256": "7b7a9862294829865eb32df898d22777b5e9de7fc76409356b5d43fb6a443884",
+      "en_sha256": "83c2f99f2df1fe1af70757e33ae6a246bb5803b628c83cb928fd383dece31f93"
+    },
+    "dataList[id=41].content": {
+      "pl": "Poszedł…",
+      "kr_sha256": "3cd02cda4e47ba07aca113b23875319b684fb1ef64bd0f59300f8c0892c5c2fc",
+      "en_sha256": "a2c4352652ce990a906623155f7f1478b243ca0cc8b52fcbe0db2ff07392e20e"
+    },
+    "dataList[id=42].content": {
+      "pl": "Odszedł.",
+      "kr_sha256": "948331b02cfeb35d08e0304d6a33a2a8cee63cca906f9074938536fe1dc1d4db",
+      "en_sha256": "75a20c12408bc629e0a66ad2ec75b1d3c79b5036d74a9489df620fee588e6216"
+    },
+    "dataList[id=43].content": {
+      "pl": "Patrzyliśmy bezradnie na miejsce, w którym zniknął pracownik W Corp.",
+      "kr_sha256": "37baafa184385fc47e3cb57c0f5e2c4f3554070324dce340ea761486b692facd",
+      "en_sha256": "4edf274b509f0d89aa463e04bd8a13fa95cb4811899c4306799e7aba5ce202e4"
+    },
+    "dataList[id=44].content": {
+      "pl": "W takiej chwili, jak to zwykle…",
+      "kr_sha256": "25a075a4b88aee1f531faf0a2c2f76398dc17cc8fe2c92471bf5625b035b2b2a",
+      "en_sha256": "334116ca5426f89a63a63f0967c32cdf1de106f4e424ead505fa29a9dc7dbe2d"
+    },
+    "dataList[id=45].content": {
+      "pl": "<…Idziemy do następnego wagonu.>",
+      "kr_sha256": "bf7c3e7c0b8d96d498c1ee6041f2fb6854562b983446bca8c521dbd25ae479f3",
+      "en_sha256": "452f3f21827f994bf83ec3e0a3ce42c7dd2fa536e7cc94e59cac170a719aadea"
+    },
+    "dataList[id=46].content": {
+      "pl": "Trzeba po prostu iść naprzód.",
+      "kr_sha256": "f2de2fce599823564502d5353e1a23fbfd112240afdc8f4f6054e99d600099d0",
+      "en_sha256": "b4116cac000cb3e7a63eb41deb9cadcc5078300b8c6954766cf9118e97676c37"
+    },
+    "dataList[id=4].content": {
+      "pl": "…Hę?!",
+      "kr_sha256": "b97de831ba644617e2f391d12c8ff80e69fc34b2ef618d05ddc1efd5f907cdef",
+      "en_sha256": "1a326cc843662fd4ea72890945c75701b665d7f39e3167d4db83d4ca23494b36"
+    },
+    "dataList[id=5].content": {
+      "pl": "Pan też zaczyna się zmieniać…? Z taką robaczą ręką… Ugh.",
+      "kr_sha256": "5ddfca8860b0dde9f8c5fc10bd26ec2e709c093877cf95d4ace7529d2b7f2a2c",
+      "en_sha256": "5426b84f1f09fe8d85a44345b9eb54fbe13f31039f3e27fd9585a74cf6cef153"
+    },
+    "dataList[id=6].content": {
+      "pl": "Co? Nie, to jest…",
+      "kr_sha256": "44b312c81c7a41b851b5173a59444bf20d4235d539f551318add9f43311216a4",
+      "en_sha256": "a5c68af7854e65e528625430e2f0792597f8c2302f51cc4f24a36c86fc74127e"
+    },
+    "dataList[id=7].content": {
+      "pl": "Gregor chciał coś odpowiedzieć, ale tylko parsknął z niedowierzaniem i zwiesił głowę.",
+      "kr_sha256": "91fd8419627c7278aeae7fdc844fcf53f079f37be32bc0e5e7f4eabacda9f855",
+      "en_sha256": "6ac8b73b90dfbeb239c5762ba5dfc1edc60a81a701c06fb6b1d50e2df5c20b40"
+    },
+    "dataList[id=8].content": {
+      "pl": "No tak… można się pomylić. Kto by na pierwszy rzut oka poznał, czy to proteza, czy potwór.",
+      "kr_sha256": "7138fc4530c7efc9737fde0929b9bfedfff1566395ac2078dcd6f1dbd9bf17d4",
+      "en_sha256": "a77bdfcfbf30510d7860a20d8e37272c2a17b2031407dc788b1c26a301806fec"
+    },
+    "dataList[id=9].content": {
+      "pl": "Nawet wśród bioprotez rąk tak toporny, przestarzały model rzadko się ostatnio w Mieście spotyka, więc pomyłka jest możliwa.",
+      "kr_sha256": "5d703c95b317ac2d058b5ff36a3d0f6d417314a20f7941724d2be1e7aaace1fb",
+      "en_sha256": "45afeb5b82cb478237af935f27a7977d3509652b8d28ae31d2d0d7aada528360"
+    }
+  }
+}

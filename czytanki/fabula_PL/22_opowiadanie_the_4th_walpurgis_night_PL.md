@@ -1,174 +1,174 @@
 # Limbus Company — Opowiadanie: 4. Noc Walpurgii
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 2 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
 ### Etap 1 · Fioletowa Próba
 
-#### L Corp. Headquarters?
+#### Centrala L Corp.?
 
-**Dante:** Alright... I did as you asked, Faust.
-I looked up toward Faust, away from the PDA in my hands, as it rattled and fixed the Identity Cards into each slot.
-... Today's the Fourth Walpurgis Night.
-The location... it's that same Lobotomy Corp. Headquarters of the past we visited—its point in time and the branch of possibility uncertain.
-**Faust:** Thank you. Please proceed with the slotted Identities to suppress the imminent Ordeal.
-**Dante:** Phew...
-I've slotted in the Lobotomy Corp. Identities I pulled up during the previous Walpurgis Nights.
-... Faust probably wants to study the correlation between Walpurgis Night itself and the Identities that can be pulled up only during each Walpurgis Night.
-**Heathcliff:** Well, it ain't much of my business what Identity we're 'sposed to wear, but...
-**Heathcliff:** ... can't you at least bother tellin' us where we are? I swear, it's always you two who—
-**Sinclair:** Yeah, I agree. We won't know what to do if you keep the important stuff just between the two of you, right...?
-**Heathcliff:** Uh... yeah, what he said. I was trying to find a way to avoid sounding irritated.
-**Heathcliff:** You've a way of mincin' words, don't you? Thanks, lad.
-**Sinclair:** Huh? Uh... I guess, ha ha.
-**Ryōshū:** F.U.
-**Sinclair:** Functionality Upgrade...? Come on, don't talk about me like I'm a machine or something...
-**Faust:** Ahm.
-Faust cleared her throat in an attempt to clear the air and stem the conversation from going on a tangent.
+**Dante:** Dobra… zrobiłem, jak mówiłaś, Faust.
+Słuchając, jak PDA w moich dłoniach grzechocze, osadzając karty Tożsamości na miejscach, podniosłem wzrok na stojącą przede mną Faust.
+Dziś… nadeszła czwarta Noc Walpurgii.
+Miejsce to najpewniej… siedziba główna Lobotomy Corporation, którą już kiedyś odwiedziliśmy, w jakimś punkcie przeszłości i w jakiejś z możliwości.
+**Faust:** Tak. Dziękuję. Gdy za chwilę nadejdzie Próba, proszę poprowadzić walkę tymi Tożsamościami.
+**Dante:** Uff…
+W gniazdach kart tkwią Tożsamości z Lobotomy, które wyłowiłem podczas poprzednich Nocy Walpurgii.
+…Najwyraźniej Faust chce zbadać związek między Nocą Walpurgii a Tożsamościami, które dało się wyłowić tylko w jej trakcie.
+**Heathcliff:** No… mnie tam wszystko jedno, w jakiej Tożsamości będę się bił.
+**Heathcliff:** Ale moglibyście chociaż powiedzieć, gdzie jesteśmy… I w ogóle, wy dwoje…
+**Sinclair:** No właśnie, jak państwo ciągle szepczą między sobą o rzeczach, o których wiedzą tylko państwo, to my nie wiemy, co mamy robić…
+**Heathcliff:** Eee… no. Właśnie to chciałem powiedzieć. Tylko się zaciąłem, bo bałem się, że wyjdzie, jakbym się wściekał…
+**Heathcliff:** Ładnie to ubrałeś w słowa… Hej, dzięki, co?
+**Sinclair:** Słucham? Eee… tak, ha, ha.
+**Ryōshū:** U.W.
+**Sinclair:** Ulepszona wersja…? Proszę nie mówić o człowieku jak o maszynie…
+**Faust:** Khm.
+Może przeczuwając, że rozmowa zaraz popłynie w inną stronę, Faust odchrząknęła i wystąpiła naprzód.
 
-#### L Corp. HQ Information Team Hallway
+#### Centrala L Corp. - korytarz Zespołu Informacji
 
-**Faust:** We are... at the "Information Team" department of the former L Corp. Headquarters.
-**Yi Sang:** "Information Team"...? Hm, well do I recall that the place we had visited was called the "Control Team" department.
-**Ishmael:** Maybe they add a new department with every Walpurgis Night?
-**Faust:** The Training Team and the Safety Team, both adjacent to this department, are currently accessible. Therefore, your assessment is untrue.
-**Faust:** However... it is possible that there is a reason the first place the door connected to was this location. Perhaps further analyses may yield more concrete information.
-... She's trying to take a more active role in learning things for herself. It seems that the events at the WARP Train rattled her more than I'd thought.
-She's probably concerned that similar loss of connection to that repository of Fausts' knowledge may occur again.
-**Hong Lu:** Hmm... this place is pretty barren, huh? The more I look around, the more I see just... purple.
-**Gregor:** Huh... you got that right. Can't chalk that up to just being a corporate office, if you ask me. Doesn't seem like a great workplace environment at all.
-**Outis:** A good commander decorates their subordinates' living spaces with their morale in mind, even if it means going against their own tastes. Whoever heads this department must be somewhat quite unfit to lead.
-**Ishmael:** I bet they're not the only one who's unfit to lead~
-Ishmael, who was rummaging through a pile of miscellaneous items, muttered from a distance as Outis mused at the ceiling.
-**Ishmael:** I found some employee doodles and scribbles back here.
-**Ishmael:** Oh, I suppose the department leads were called 'Sephirah'. They're saying something about how their Sephirah is... whew, now that's some spicy profanity.
-**Meursault:** I will read them.
-**Dante:** M-Meursault, you don't have to read the insults and profanities!
-**Meursault:** ... Understood. In that case, I will instead peruse the document first and produce a comprehensive summary.
-Some time later...
-**Meursault:** That is all.
-**Gregor:** Okay. So... first of all, thanks for skipping past all the profanities. But...
-**Rodion:** Wow... that made me feel bad. And I've got nothing to do with this place.
-**Outis:** It is not uncommon to see department leads shouting and butting heads, but...
-**Outis:** ... perhaps a physical altercation would have been preferable to letting such bitter animosity fester like this.
-... It was clear to us that the Sephirot did not share a very healthy work relationship with one another.
-Not to mention that not many employees really put their faith in their Sephirot.
-**Rodion:** Hey, this Sephirah they call 'Malkuth'... she must've been the Sephirah of the Control Team department where we fought the Ordeal last time...
-**Rodion:** I can tell from the way she talks that she treats her employees like parts of a machine. Driving them to their deaths, replacing them when they inevitably crumble... I guess a Wing is a Wing, after all.
-**Sinclair:** Yeah... Look, here's a conversation log with 'Hod', the Sephirah of the Training Team. Looks like she started off pretty rough, but managed to avoid making things hostile in the office...
-**Rodion:** Mhm, from the sounds of it, she really cares for her employees... Oh, well~ That's a whole another type of annoying though, y'know?
-**Yi Sang:** Then... her heart would never have rested easy as long as she was here; the grievances of the employees would have reached her ears nonetheless.
-**Yi Sang:** She may have given herself doses of painkillers she hid under the label of altruism, that she truly cared for them despite it all.
-**Outis:** And this 'Yesod' must have been... I see, the Sephirah of the Information Team department here. Clearly, a stickler for the rules.
-**Don Quixote:** "Viper" he was called. Perchance he had an unsavory habit of sinking his teeth into his employees?
-**Outis:** It's only a figure of speech. Hm... he does seem like the irritating type, but he would have served as a decent strategist.
-**Outis:** Ah, this appears to be a meticulous record of the work schedules. According to that digital calendar, the upcoming schedule is...
-**Faust:** ... fast approaching. There is no time to share the details regarding the Ordeal.
-**Outis:** I suppose we should've checked the documents first.
-A heavy thump of the lights follows Outis' deep sigh. The lobby lights suddenly changed, and the floor began to tremble.
-**Dante:** Well... can't say I'm surprised. We knew that an Ordeal was coming, after all.
-**Ishmael:** Still, I wished we'd have some prior knowledge of our enemies this time...
-**Don Quixote:** Gyaaaah...! What in the name of Wings is that creature?! Vermin, is it...? 'Tis so far, yet appeareth so grand in size...!
-Naturally, we whipped around to look at Don Quixote, who then directed our attention toward something writhing in the distance...
-... a thing of bizarre shape, crawling and squirming.
-**Faust:** If they have appeared in the Safety Team's corridors as well, then...
-**Rodion:** There's more— there's more...!
-**Dante:** Faust...! Anything you can tell us about them before they start rushing us?!
-I shouted, watching with horror as the curiously violet grub-like creature slowly spawned into the hallway from thin air.
-Even though she probably didn't have much to tell me about them anyway.
-**Faust:** They will not... rush us. There were reports that these entities are rather slow.
-**Faust:** In fact, they're... an Ordeal of Violet. Time: Dawn...
-**Faust:** If they are indeed Violet, then it is unlikely that we will have much time to discuss this further.
-**Faust:** We must immediately engage them, starting from the Safety Team hallway. A similar situation is very likely imminent in the Information Team and the Training Team hallways.
-**Heathcliff:** Huh... huh? So what, we've got to crush 'em like there's a timer or something?
-**Faust:** That would be an apt attitude, yes; the entities will soon be manifesting in every department. If we fail to quickly clear this zone and seek and destroy them in other departments...
-**Heathcliff:** ... If we don't...?
-**Faust:** ... then we may come face-to-face with the kind of pandemonium we would rather not have the displeasure of experiencing.
-**Faust:** Every Qliphoth Counter in each department will immediately drop to zero...
-**Yi Sang:** ... and thus the Abnormalities contained within shall be released.
-**Heathcliff:** Oh bollocks, come on! We JUST got off that bloody WARP train! I'd think we've had enough of the Wing shenanigans to deal with by now?!
-**Ishmael:** Yeah, yeah. Zip it and grab your weapon. I'm going in!
+**Faust:** Jesteśmy… w dziale dawnego L Corp. zwanym Zespołem Informacji.
+**Yi Sang:** Zespół Informacji… Zda się, że poprzednio mówiono o Zespole Kontroli.
+**Ishmael:** Może z każdą Nocą Walpurgii przybywa po jednym?
+**Faust:** To nie tak. Już teraz da się wejść choćby do połączonego z tym działem Zespołu Szkoleniowego czy Zespołu Bezpieczeństwa.
+**Faust:** Tyle że… to, że przejście połączyło nas najpierw właśnie z tym miejscem, może mieć znaczenie. Analiza być może coś nam powie.
+…Wygląda na to, że wydarzenia w pociągu Warp wstrząsnęły Faust bardziej, niż dawała po sobie poznać: od tamtej pory sama, z własnej inicjatywy, próbuje zdobywać informacje.
+Chyba sądzi, że połączenie z miejscem, w którym gromadzi się wiedza Faust, znów może w każdej chwili zostać zerwane.
+**Hong Lu:** Hmm… Swoją drogą, jakie to ponure miejsce. Wszędzie tylko fiolet…
+**Gregor:** No… prawda. I nie chodzi tylko o to, że to firma. Odnoszę wrażenie, że to od początku nie było miejsce, w którym da się normalnie pracować i żyć.
+**Outis:** Dowódca, nawet wbrew własnemu gustowi, dba o to, by kwatery podwładnych były urządzone przyjaźnie, i wspiera to, bo od tego zależy morale… Skoro tu jest tak, to szef tego działu nie był porządnym człowiekiem.
+**Ishmael:** Chyba nie tylko on jeden~
+Jakby wchodząc w słowo Outis, która mruczała coś, wpatrzona w sufit, odezwała się Ishmael, grzebiąca w czymś daleko z tyłu.
+**Ishmael:** Są tu jakieś bazgroły pracowników.
+**Ishmael:** Sephirah… tak to się nazywało. “Nasza Sephirah to taka…” Ugh, dość ostre wyzwiska.
+**Meursault:** Sam przeczytam.
+**Dante:** M-Meursault. Nie musisz odczytywać po kolei wszystkich tych wyzwisk!
+**Meursault:** …Zrozumiałem. W takim razie przeczytam dokumenty i streszczę ich treść.
+Po chwili…
+**Meursault:** To wszystko.
+**Gregor:** Wyzwisk nie czytał, wyzwisk nie było, a jednak…
+**Rodion:** Aż słuchaczowi robi się markotnie od takich poważnych historii…
+**Outis:** Wprawdzie awantury szefów działów, z podniesionym głosem, to nic rzadkiego…
+**Outis:** …ale z tej treści wynika, że już lepiej by było, gdyby się pobili, a potem pogodzili.
+…Jak mówili Grzesznicy, Sephirot najwyraźniej z zasady nie żyły ze sobą zbyt dobrze.
+Albo pracownicy zupełnie nie ufali swoim Sephirot.
+**Rodion:** Ta Sephirah, Malkuth… to chyba Sephirah Zespołu Kontroli, czyli działu, w którym ostatnio walczyliśmy z Próbą…
+**Rodion:** Pisze tak, jakby to było oczywiste, że pracowników pędzi się na śmierć i zużywa jak części. Skrzydło to Skrzydło.
+**Sinclair:** Tak… Tu jest też zapis rozmowy z Sephirah Zespołu Szkoleniowego, niejaką Hod. Na początku chyba sporo się spierano, ale potem Hod najwyraźniej zaczęła unikać sytuacji, w których mogłoby dojść do kłótni…
+**Rodion:** Mhm, wygląda na to, że chuchała na swoich pracowników jak na skarb… Ach~ no, to też na swój sposób męczące.
+**Yi Sang:** Skoro tak… i ona musiała mieć ciężko na sercu. Nie mogło przecież być tak, by skargi pracowników w ogóle do niej nie docierały.
+**Yi Sang:** Mimo to ‘ja dbam o ich dobro’… Kto wie, czy nie podawała sama sobie bez przerwy środka znieczulającego o takiej nazwie.
+**Outis:** A ten Yesod… to Sephirah tutejszego Zespołu Informacji. Musiał być dość drobiazgowy.
+**Don Quixote:** Zwali go podobno… “Żmiją”. Azaliż kąsał pracowników?
+**Outis:** To przenośnia, trzeba to rozumieć… Hm, męczący typ, ale jako strateg zapewne sprawdziłby się nieźle.
+**Outis:** Proszę, jest tu skrupulatny zapis harmonogramu. W porównaniu z tamtym elektronicznym kalendarzem obecny plan wygląda…
+**Faust:** …Czas nadszedł, zanim zdążyłam objaśnić Próbę.
+**Outis:** Trzeba było przeczytać dokumenty wcześniej.
+Wraz z westchnieniem Outis światła w holu zmieniły się z głuchym łupnięciem, a podłoga zaczęła drżeć.
+**Dante:** No… nie jestem zaskoczony. Mówiłaś przecież, że nadejdzie Próba…
+**Ishmael:** Choć walka bez żadnych informacji to trochę kłopot…
+**Don Quixote:** Uaaa… Cóż to takiego?! Robactwo…? Tak daleko, a zda się takie ogromne…
+Za okrzykiem Don Quixote, bliskim krzyku przerażenia, i za jej palcem…
+…gdzieś w oddali wiło się coś o kształcie trudnym do opisania.
+**Faust:** Pojawiły się także w korytarzu Zespołu Bezpieczeństwa… W takim razie…
+**Rodion:** Znowu, znowu…!
+**Dante:** Faust…! Możesz nam coś powiedzieć, zanim te rzeczy się na nas rzucą?
+Krzyknąłem, patrząc na kolejne fioletowe, niepojęte coś na kształt pędraków, które znów zaczęły spadać z powietrza.
+Choć przeczuwałem, że… wiele mi to nie da.
+**Faust:** Nie rzucą się. Według raportów to powolne obiekty.
+**Faust:** Co więcej… barwa: fiolet. Pora: świt…
+**Faust:** …Jeśli to fiolet, obawiam się, że na szczegóły nie będzie czasu.
+**Faust:** Musimy natychmiast zacząć tłumienie, poczynając od strony Zespołu Bezpieczeństwa. Zespół Informacji i Zespół Szkoleniowy zapewne wkrótce znajdą się w tej samej sytuacji.
+**Heathcliff:** Eee… co? Że niby trzeba to szybko załatwić?
+**Faust:** Tak. Nie tylko tutaj. Pojawią się we wszystkich działach. Jeśli nie uporamy się z tym miejscem i nie ruszymy szybko do pozostałych działów…
+**Heathcliff:** …To co?
+**Faust:** Możemy przeżyć chaos, o którym wolelibyśmy nie wiedzieć.
+**Faust:** Liczniki Qliphoth we wszystkich działach spadną do zera…
+**Yi Sang:** …czyli wydostaną się wszystkie Anomalie, rozumiem.
+**Heathcliff:** A to znowu co za brednie?! Kh… Ledwo co wysiedliśmy z tego pociągu Warp!
+**Ishmael:** No to bez gadania i do broni! Dobra, idę pierwsza!
 
-### Etap 2 · Obdarz Nas Miłością
+### Etap 2 · Obdarz nas miłością
 
-Some time later...
+Po chwili…
 
-#### L Corp. HQ Training Team Lobby
+#### Centrala L Corp. - hol Zespołu Szkoleniowego
 
-**Ishmael:** Phew, that's a relief... At least it wasn't indestructible.
-A rubble of broken stones lay about the exhausted Sinners' feet.
-But that didn't last long.
-**Yi Sang:** I see... It fades away to naught.
-**Faust:** Yes. While the entity took the form of a stone stele, an object commonly composed of inorganic matter, it is likely that its existence itself is perceived as a religious artifact in certain indeterminate locales.
-**Hong Lu:** Mm~ True. That giant object did suddenly appear out of thin air before dropping right in front of us.
-The stele, which had once threatened the Sinners with its tentacles, soon disappeared from our sight like it never existed.
-If Faust hadn't pushed me into the hallway just in time, I'd have been...
+**Ishmael:** Całe szczęście… przynajmniej rozpada się, jak się w to uderzy.
+U stóp dyszących ciężko Grzeszników piętrzyło się rumowisko kamiennych odłamków.
+Ale i to nie trwało długo…
+**Yi Sang:** A więc… znika.
+**Faust:** Tak. Choć postacią przypomina stelę, przedmiot z materii nieożywionej, gdzieś najwyraźniej uchodzi za byt religijny.
+**Hong Lu:** Mhm~ W sumie taka wielka rzecz pojawiła się nagle pod sufitem, choć nie było tam żadnej dziury, i spadła.
+Stela, która groziła Grzesznikom nawet wysuwanymi mackami, wkrótce zniknęła bez śladu, nie zostawiając ani okruszka.
+Pewnie… gdyby Faust nie odepchnęła mnie wtedy w stronę korytarza…
 **Faust:** Dante!
-WHAM!
-**Dante:** We would've all died forever if that thing had crushed me, too...
-**Faust:** We were not crushed by the stele, to be exact. The real issue was the shockwave that came after the crash.
-**Heathcliff:** I thought I slipped away in time, but... I had no idea the shockwave would be so deadly.
-**Dante:** We're going to have to find a way to deal with that shockwave somehow, or it'll be too risky to continue with our Walpurgis Night expedition.
-I'm not saying that I'm scared of the pain I have to go through when reviving the Sinners. Which really, really hurts, of course, especially when it's twelvefold, but...
-... I'm not sure if I want to ask them to repeatedly run a mission that's guaranteed to kill them in the end.
-Moreover, we don't even know if whatever we'll find here will be worth all the trouble.
-**Faust:** According to the information given, it is said that Ordeals cannot occur in immediate succession...
-**Heathcliff:** ... They can't occur right after one another...? What, did the giant piece of rock have nothin' to do with an Ordeal, then?
-**Faust:** Yes, it was indeed an Ordeal of Violet. However, this was... the Noon of Violet.
-**Faust:** Ordeals of the Noon are a degree higher than Ordeals of the Dawn, which we already have experience with.
-Faust's brows were frowning at a nigh-imperceptible angle; she was sighing even as she relayed that information to us, clearly perturbed by something.
-... I suddenly recalled what Faust speculated back at the WARP train: that the Gesellschaft may have made a purposeful omission.
-**Dante:** You think this is the Gesellschaft withholding information from you again?
-**Faust:** There is no evidence to say for certain. They did not withhold the information regarding the Ordeal of Noon; thus, a more likely explanation is that this was merely a manifestation of a rare possibility.
-**Faust:** ... Yet your suggestion does concern me.
-**Dante:** …….
-**Faust:** If it was indeed a manifestation of a rare possibility, then we must seek for clues in this Walpurgis Night that may point us to an explanation.
-**Dante:** So... should we explore further?
-But—
-**???:** Hello, everyone! Can you hear me...?
-A loud buzz, crackle, and an unfamiliar voice broke through the awkward silence we were meandering in.
-**Heathcliff:** Blimey! Who said that?!
-**Don Quixote:** Ooh! I hearken unto thee!!!
-**???:** Oh... I guess I can't hear your answers anyway.
-**Hod** (*Training Team Sephirah*): Ahem, ahem. Ignore what I just said. Hello, this is Hod from the Training Team speaking!
-**Meursault:** Mm. It appears that the Sephirah 'Hod', whose name we first learned of in the earlier document, is the one speaking to us.
-**Ishmael:** Aha... so this is her voice, huh?
-**Rodion:** Gotta say, this is kinda what we all expected her to sound, right?
-**Hod:** We are all investigating how and why an Ordeal of Noon occurred immediately after the Dawn.
-**Hod:** I understand that an unfamiliar situation like this may cause a sense of alarm and anxiety. But there's nothing to worry about as long as you remember the instructions under the Exception #40-AA Measure, which I made sure to mention in every training session!
-**Gregor:** Exception #40-AA...? Just how many exceptions did she come up with...?
-**Outis:** She must be a leader with a very hands-on approach to team management. Commanders who are overprotective of their personnel often make such mistakes.
-**Sinclair:** G-guys, I don't think it's time to share our first impressions...! We don't know what measure she's talking about! At this rate, we'll get—
-**Sinclair:** Oh.
-There was a dull 'thwick' just as Sinclair began to air his concerns.
-**Sinclair:** Uh, d-d-did-did I just get... shot...?!
-**Hod:** You there, at the lobby... You've been dozing off during our drills, haven't you?
-**Hod:** I'm pretty sure I explained that in outlier cases like these, we'll be firing Physical Intervention Shield bullets we share with the middle layer...
-**Hod:** So why are you acting all surprised like you've never been shot before...? Haah...
-**Sinclair:** Shield... bullets...?
-**Dante:** Huh, that 'bullet' does look kinda familiar, actually...
-We carefully approached Sinclair to take a closer look at where the projectile hit him.
-**Ishmael:** Oh hey, I recognize this. This looks just like the decay ampule...
-**Ishmael:** ... that almost melted me into a puddle back at K Corp. Eugh, I'm getting unpleasant goosebumps just from thinking about it.
-**Rodion:** You were totally badass though, Ishy~ Jumping right in front of Dante, taking the bullets for them and everything!
-**Heathcliff:** Hah, then she went ahead and hurled a bloody harpoon into Clockhead's shoulder herself only a few months later.
-**Ryōshū:** Heh. Like a good circular narrative structure.
-**Ishmael:** Okay, you smartasses...
-**Faust:** It is not a K Corp. ampule. While it is true that K Corp.'s technology was used to regenerate its employees, a barrier field like this fundamentally differs from the type of technology used by K Corp.
-**Faust:** ... It is said that Lobotomy Corporation maintained collaborative relationships with other Wings, including K Corp. Through the said collaborations, they obtained bullets and ampules of diverse functionalities useful for the workings of this company.
-**Faust:** It appears that this Shield bullet is a result of one such partnership.
-**Sinclair:** Wait, then this bullet will...
-**Faust:** It is said that this bullet can partially negate physical damage... which is also known as 'RED damage' in Lobotomy Corporation terminology.
-**Faust:** It will likely shield us from the shockwave created by the stele as well.
-**Hod:** We'll have a counseling session later about your lack of focus during training... For now, please try to suppress this Ordeal of Noon as soon as possible.
-**Hod:** I'll give everyone a Physical Intervention Shield, so let's try to take care of this Ordeal with as few casualties as possible!
-**Faust:** Dante, let us...
-**Dante:** ... Oh, right. Let's get a move on and deal with the other steles as well.
-**Faust:** Indeed. It would be preferable if we returned after confirming the destruction of steles in other areas as well.
-**Faust:** We will have to visit Lobotomy Corporation Headquarters of different possibilities as well; we will make use of the Sephirah and the Shield as soon as we are able then.
-**Dante:** Mm... good idea.
-Thanks to the unexpected support from a Sephirah, we were able to explore further through the Walpurgis Night.
-**Hod:** ... All those trainings were for their own good. Is that so hard to understand...?
-It was just that... I couldn't help but think back to Hod's last few utterances that managed to slip through the static.
-It made me wonder what really went down here, at the Headquarters of Lobotomy Corporation.
+ŁUUUP!
+**Dante:** Gdyby zmiażdżyło też mnie, wszystko by się tu skończyło na dobre…
+**Faust:** Ściśle biorąc, nie zabiła nas sama stela. Większym problemem była fala uderzeniowa, która przyszła po niej.
+**Heathcliff:** Głaz to ja jeszcze zręcznie ominąłem… ale nie sądziłem, że od tego wszyscy zdechniemy…
+**Dante:** …Jeśli nie znajdziemy sposobu na tę falę uderzeniową, ciężko będzie dalej badać tę Noc Walpurgii, nie?
+Nie chodzi o to, że boję się przywracać Grzeszników. Oczywiście ból za dwunastu to spore cierpienie, ale…
+Nie mogę jednak namawiać ich, by szli dalej, skoro wiem, że przy każdej wizycie za Tylnymi Drzwiami będzie się powtarzać sytuacja, w której Grzesznicy na pewno zginą.
+Nie mam nawet pewności, czy jest tu coś, co jest tego warte.
+**Faust:** Według otrzymanych informacji Próby chyba nie mogły pojawiać się dwa razy z rzędu…
+**Heathcliff:** Z rzędu…? To ten wielki głaz nie miał nic wspólnego z tą całą Próbą Świtu?
+**Faust:** To ta sama Fioletowa Próba. Ale… ta Próba to bez wątpienia Południe.
+**Faust:** Próba o stopień wyższa niż Świt, z którym mieliśmy dotąd do czynienia.
+Mówiąc to, Faust jakby coś jej nie pasowało: lekko zmarszczyła brwi i cicho westchnęła.
+…Przemknęły mi przez głowę słowa, które usłyszałem mimochodem w pociągu Warp: ‘celowe pominięcie’.
+**Dante:** Chyba nie… znowu to sprawka tego Gesellschaft?
+**Faust:** Nie ma potwierdzenia. Informacji o Próbie Południa nie zablokowano, więc bardziej prawdopodobne, że to po prostu przejaw rzadkiej możliwości.
+**Faust:** …Ale przyznaję, że nie daje mi to spokoju.
+**Dante:** …
+**Faust:** Lecz jeśli to rzadka możliwość, to choćby właśnie dlatego musimy w tej Nocy Walpurgii znaleźć trop prowadzący do przyczyny.
+**Dante:** Czyli chcesz badać dalej?
+Tylko że…
+**???:** Halo, halo, pracownicy, słyszycie mnie…?
+Gdy tak tkwiliśmy, nie mogąc się zdecydować ani na jedno, ani na drugie, skądś, wśród trzasków, dobiegł głos, którego nigdy wcześniej nie słyszeliśmy.
+**Heathcliff:** Co jest? Kto to gada?
+**Don Quixote:** Ooo! Tutaj! Słyszę cię!!
+**???:** Ach… i tak nikt mi pewnie nie odpowie, co?
+**Hod** (*Sephirah Zespołu Szkoleniowego*): Khm, khm, nieważne, co mówiłam. Tu Hod z Zespołu Szkoleniowego!
+**Meursault:** Hm. To chyba Sephirah o imieniu Hod, o której czytaliśmy przed chwilą w dokumentach.
+**Ishmael:** Aha… czyli tak brzmi jej głos?
+**Rodion:** Pasuje jak ulał do tego, jak ją sobie wyobrażałam… nie?
+**Hod:** Sephirot badają właśnie sytuację, w której Próba Świtu i Próba Południa wystąpiły jedna po drugiej.
+**Hod:** Rozumiem, że taka nietypowa sytuacja może was zaniepokoić. Ale jeśli wszyscy pamiętacie procedurę wyjątku nr 40-AA, o której zawsze mówię na szkoleniach, nie ma się czym martwić!
+**Gregor:** 40…? AA? Ileż tych wyjątków w ogóle jest…?
+**Outis:** Typ, który trzyma podwładnych krótko. Częsty błąd dowódców, którzy przesadnie chronią swoich ludzi.
+**Sinclair:** T-to chyba nie czas na wrażenia…? My przecież nie znamy takiej procedury! W ten sposób…
+**Sinclair:** Ach.
+Akurat gdy Sinclair na dobre rozwodził się nad swoimi obawami, skądś nagle rozległo się głuche “pac!”.
+**Sinclair:** Czy ja… zo… zo… zostałem postrzelony?!
+**Hod:** Ty tam, w holu… znowu przysypiałeś na szkoleniu, co?
+**Hod:** Mówiłam przecież, że przy takiej procedurze wyjątku wystrzelimy w was Osłonę przed Ingerencją Fizyczną, którą dzielimy ze Środkową Warstwą…
+**Hod:** Czemu się tak dziwisz, jakbyś pierwszy raz w życiu oberwał…? Haa…
+**Sinclair:** Osłonę… przed czym?
+**Dante:** Wiesz, chyba już gdzieś widziałem coś takiego…
+Razem z Grzesznikami ostrożnie podszedłem do Sinclaira, by obejrzeć miejsce, w które coś go trafiło.
+**Ishmael:** Ach, to przecież to samo. W K Corp…
+**Ishmael:** Wygląda zupełnie jak ten pocisk z ampułką, od którego cała się roztopiłam… Brr, aż mnie ciarki przechodzą, jak sobie to znowu wyobrażę.
+**Rodion:** Ale wtedy byłaś super, Isia~ Hyc przed Dantego i bach, na siebie!
+**Heathcliff:** Phi. A parę miesięcy później sama wbiła harpun Zegarowemu Łbu.
+**Ryōshū:** Hm. Klamra kompozycyjna.
+**Ishmael:** Wy jedni…
+**Faust:** To nie jest ampułka K Corp. To prawda, że Lobotomy Corporation używała technologii K Corp. do regeneracji pracowników. Lecz sama koncepcja takiej osłony nie wywodzi się z technologii stosowanej przez K Corp.
+**Faust:** …Wiadomo, że tutejsza Lobotomy Corporation od dawna prowadziła działalność, współpracując z wieloma Skrzydłami, w tym z K Corp., i korzystając z rozmaitych pocisków i ampułek.
+**Faust:** Ten pocisk osłonowy również wygląda na owoc takiej współpracy.
+**Sinclair:** To znaczy, że jak się tym dostanie…
+**Faust:** Wiadomo, że częściowo osłabia obrażenia fizyczne… w terminologii Lobotomy Corporation zwane obrażeniami RED.
+**Faust:** Zdaje się, że pozwoli też wytrzymać falę uderzeniową wywołaną przez stelę.
+**Hod:** O tym, że nie słuchałeś na szkoleniu, porozmawiamy później na indywidualnej rozmowie… Na razie chcę, żebyście szybko uporali się z Próbą Południa.
+**Hod:** Osłonę dostaną wszyscy, więc uważajcie na siebie i załatwmy tę Próbę razem!
+**Faust:** Dante, zatem…
+**Dante:** …Ach, tak. Zajmijmy się resztą stel.
+**Faust:** Tak. Najlepiej upewnić się, że stele w pozostałych strefach zostały zniszczone, i dopiero wtedy się wycofać.
+**Faust:** Musimy jeszcze odwiedzić siedziby główne Lobotomy Corporation z innych możliwości, więc wtedy od samego początku spróbujemy wykorzystać Sephirot i osłonę.
+**Dante:** Mhm… dobra.
+Dzięki niespodziewanemu wsparciu Sephirah mogliśmy, zgodnie z pierwotnym celem, dalej badać Noc Walpurgii.
+**Hod:** …Przecież to wszystko było szkolenie w dobrej wierze, czemu nikt tego nie docenia…
+Tylko że… odrobinę nie dawało mi spokoju zaszumione mamrotanie Hod, które usłyszałem, biegnąc w stronę innego działu.
+Co właściwie działo się w tej firmie… w siedzibie głównej Lobotomy Corporation?

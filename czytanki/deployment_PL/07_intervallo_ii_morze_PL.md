@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Część `91-4`
 
-### Etap 2 · Złomowisko na Mieliznach
+### Etap 2 · Łacha złomu
 
 - **Fala 1:** Ostry śmieciokrab ×1 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35); Twardy śmieciokrab ×1 (poz. 35); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie)
 
@@ -164,13 +164,13 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-### Etap 3 · Złomokraby?
+### Etap 3 · Śmieciokraby?
 
 - **Fala 1:** Ostry śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×1 (poz. 35); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Ostry śmieciokrab, Twardy śmieciokrab.*
 
-### Etap 5 · Czas Zbierać Złom!
+### Etap 5 · Pora zbierać złom!
 
 - **Fala 1:** Ostry śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×1 (poz. 35); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Śmieciokrab-kanonier ×1 (poz. 35) (wsparcie)
 
@@ -228,19 +228,19 @@ zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-### Etap 7 · Siatkówka… Plażowa?
+### Etap 7 · Siatkówka… plażowa?
 
 - **Fala 1:** Ostry śmieciokrab ×2 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Ostry śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Ostry śmieciokrab, Kolczasty śmieciokrab.*
 
-### Etap 8 · Rozłam
+### Etap 8 · Rozpad
 
 - **Fala 1:** Kolczasty śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×2 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Twardy śmieciokrab ×1 (poz. 35) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Kolczasty śmieciokrab, Twardy śmieciokrab.*
 
-### Etap 9 · Czas Zbierać Złom…
+### Etap 9 · Pora zbierać złom…
 
 - **Fala 1:** Kolczasty śmieciokrab ×2 (poz. 35); Twardy śmieciokrab ×2 (poz. 35); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Kolczasty śmieciokrab ×1 (poz. 35) (wsparcie); Śmieciokrab z działobagnetem ×1 (poz. 35) (wsparcie)
 
@@ -305,7 +305,7 @@ atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 - **Pocisk ze starej skorupy** — na początku walki: zyskuje 1 Pocisk ze starej skorupy
 
-### Etap 11 · Ostatnia Część
+### Etap 11 · Ostatni kawałek
 
 - **Fala 1:** Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
 - **Fala 2:** Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
@@ -722,7 +722,7 @@ na koniec tury, jeżeli przywróciła 15% Maks. HP dzięki powyższemu efektowi,
 atakując sojusznika, przywraca HP równe zadanym obrażeniom.
 zabijając sojusznika, przywraca HP równe podwojonym zadanym obrażeniom.
 
-### Etap 12 · Polowanie na Króla Złomokrabów
+### Etap 12 · Polowanie na króla śmieciokrabów
 
 - **Fala 1:** Śmieciokrab-kanonier (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Twardy śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)
 - **Fala 2:** Śmieciokrab z działobagnetem (wariant 2) ×1 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35); Kolczasty śmieciokrab (wariant 2) ×2 (poz. 35); Ostry śmieciokrab (wariant 2) ×1 (poz. 35)

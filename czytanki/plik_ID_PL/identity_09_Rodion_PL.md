@@ -983,30 +983,30 @@ Na początku walki, jeżeli wszyscy wrogowie mają 6+ Mocy [Oparzenie], nakłada
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Shopping is totally the greatest pastime in the world~ Okay! What do you wanna eat next?
-- **Poranne powitanie:** Always leave early on your day off! If you're going to sleep the same hours anyway, might as well make the best of the daylight, hmm?
-- **Popołudniowe powitanie:** What should I get for lunch? Dried tofu stir-fry? Mapo tofu? Let's get something hot and spicy!
-- **Wieczorne powitanie:** Phew... what a busy day. My feet are on fire from walking around all day. Haah... if only we had the next two days off too...
-- **Rozmowa 1:** The position of a director ain't nothing special! We're all like a big, happy family here at Liu. A nice hearty meal together helps not only with morale but also efficiency! Two birds with one stone, huh?
-- **Rozmowa 2:** Hey! What do you mean I'm 'overspending'? People with dough's gotta spend 'em for the good of everyone else, right? Oh, you meant that I'm... overeating...? W-well, you gotta eat when you gotta eat, right...?
-- **Rozmowa 3:** This is for *everyone* in the Association, 'kay? It's not like I can eat all of this on my own~ Right, Ishmael?  ... Choose your next words carefully, Ishy~ Who knows? A 'yes' from you could mean more food for you~
-- **Rozmowa po synchronizacji 1:** All right! Leave the big cheese to me. Everyone else, just do your usual thing and keep the lackeys off my back, 'kay?!
-- **Rozmowa po synchronizacji 2:** A power to suppress multiple waves of enemies at once... it all comes from 'firepower'. Doesn't matter how many enemies throw themselves at us if we throw them all into a pit of fire. No chance they're crawling outta that one~ Unless they're also from Liu, that is. Heh.
-- **Bezczynność:** Strawberries... green grapes... tangerines... Which fruit should I eat next~
-- **Synchronizacja:** Focus on a singular point. A single, determined strike against a sole point could hurt just as much as a spear or a sword. Even if you stab 'em bare-handed.
-- **Wybór do składu:** Uhh, wait up! I'm still eating!
-- **Wejście na etap:** Phewie, heating up already?
-- **Wybór w walce:** Whew, watch out for the heat! I can hear ya just as well from a distance, y'know~
-- **Rozpoczęcie ataku:** With a single strike!
-- **Przełamanie wroga:** Stop fighting and just accept it. It'll hurt less that way.
-- **Przełamanie:** Agh...
-- **Pokonanie wroga:** Relax. You won't be hurting anymore.
-- **Własna śmierć:** Cough... Didn't think... I'd be buried in ash myself...
-- **Udana próba:** This kinda thing~ is all about focus!
-- **Nieudana próba:** Oh... I guess brute force wasn't the right way to go?
-- **Zwycięstwo:** Nice, we wrapped that up nicely. I'm hankerin' for some grub... we should grab something on our way back!
-- **Zwycięstwo EX CLEAR:** Beat 'em up and penetrate 'em! Now that's the Section 4 I know and love. Phew, it's so hot... we should go get something cold to cool us down. Bingsu, anyone?!
-- **Porażka:** Welp, ya win some, ya lose some. Let's fill up with some food, train hard, and try again! I'm sure we'll get 'em next time.
+- **Pozyskanie Tożsamości:** No mówię, najprzyjemniej na świecie jest na zakupach~ Dobra! Co idziemy zjeść tym razem?
+- **Poranne powitanie:** Jak się idzie na miasto, to trzeba wyjść z samego rana, no nie? Śpi się codziennie tyle samo, a jak wyjdziesz choć trochę później, to czujesz się stratna!
+- **Popołudniowe powitanie:** Co by tu zjeść na obiad? Smażone tofu suszone? Mapo tofu? Byle było ostre i ogniste~
+- **Wieczorne powitanie:** Uff~ Dzisiaj też urwanie głowy. Tyle się nachodziłam, że mało mi stopy nie zapłonęły. Haa~ Fajnie by było jutro i pojutrze też gdzieś wyskoczyć…
+- **Rozmowa 1:** Co z tego, że dyrektorka? W Liu wszyscy jesteśmy ciepłą rodziną. Zjemy razem coś pysznego, to i morale rośnie, i wydajność! Super, nie?
+- **Rozmowa 2:** Ej, jakie tam przepuszczanie kasy! Kto zarabia, ten musi wydawać, żeby wszystkim dobrze się żyło, no nie? Przejadanie się? T-to… trzeba jeść, póki jest okazja…
+- **Rozmowa 3:** No mówię, że to dla ludzi ze Stowarzyszenia! Jak niby miałabym to wszystko zjeść sama~ Prawda, Ishmael? …Zastanów się, co powiesz~ Wtedy twoja porcja urośnie~
+- **Rozmowa po synchronizacji 1:** Dobra, tego, co wygląda na szefa, biorę na siebie i z nim kończę. A wy jak zawsze~ zajmijcie się tymi, co się plączą obok!
+- **Rozmowa po synchronizacji 2:** Siła, żeby pokonać wielu wrogów naraz, bierze się oczywiście z “siły ognia”. Nieważne, ilu się zwali, do ognistego dołu nie tak łatwo wejść~ ani z niego wyjść. Nie licząc ludzi z Liu, he.
+- **Bezczynność:** Truskawki, zielone winogrona, mandarynki… Na co by tu się skusić~
+- **Synchronizacja:** Skupienie w jednym punkcie. Nawet gołą ręką bez broni… jak dźgniesz z całą determinacją w jeden punkt, to jest prawie… jak miecz albo włócznia.
+- **Wybór do składu:** Ej, chwilka~ Tylko dojem!
+- **Wejście na etap:** Uff~ Już się robi gorąco.
+- **Wybór w walce:** Ojej, nie parzy? Z daleka też słyszę!
+- **Rozpoczęcie ataku:** Kończę jednym ciosem!
+- **Przełamanie wroga:** Nie stawiaj się na darmo, tylko się poddaj. Mniej zaboli.
+- **Przełamanie:** Ajć…
+- **Pokonanie wroga:** Spokojnie. Już nie będzie bolało.
+- **Własna śmierć:** Khe… Że to ja… skończę pod popiołem…
+- **Udana próba:** Takie rzeczy~ zależą od tego, jak się skupisz!
+- **Nieudana próba:** Och… Za bardzo na siłę?
+- **Zwycięstwo:** Dobra, robotę skończyliśmy całkiem nieźle. Głodna jestem, zjedzmy coś po drodze!
+- **Zwycięstwo EX CLEAR:** Spuścić łomot i przebić na wylot! Taka jest nasza Sekcja 4. Uff, gorąco. Może skoczymy na coś zimnego? Na przykład lody kruszone!
+- **Porażka:** No… nie da się wygrywać za każdym razem. Najemy się porządnie, poćwiczymy ostro i spróbujemy jeszcze raz!
 
 ### 00 Poborca 2. klasy T Corp. — Rodion
 
@@ -1126,30 +1126,30 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Haah... I can't believe I'm wasting my time on this gross-colored meat. Makes me wish I'd never seen color growing up.
-- **Poranne powitanie:** Just another day, huh. ... Still, good morning. Here's hoping today'll bring something new.
-- **Popołudniowe powitanie:** Is it still noon? Whew, what a slow day. Y'know, I thought I'd be living in a bit more special time by now. But... given this boring, tedious life, I guess I've still got a ways to go.
-- **Wieczorne powitanie:** The longer I stay in T Corp., the more I enjoy the night. Wanna know why? When the light of day fades... heh, this world of deep sepia becomes slightly more tolerable.
-- **Rozmowa 1:** Mind calling me over in places with color, Dante? I can't get a clear view of your world through this opaque window, but... it makes me feel better.
-- **Rozmowa 2:** This place is more hierarchical than it looks. The cocky higher-ups just can't take good-faith criticism, know what I mean? What a bunch of crybabies. Well, my current partner and boss is a bit more flexible, though. Hope I get assigned to people like her more often.
-- **Rozmowa 3:** I'm a Time Collector, but... if someone owes a lot of Time Tax, or if they're some big shot, they usually send the higher-ranking Staff after them. And if they broke a Taboo... well, they send the Taboo Hunters after them. So I guess all I do are some stop-and-searches, patrols for unregistered inventions, and... yeah, I guess I'm saddled with all the busywork.
-- **Rozmowa po synchronizacji 1:** T Corp. gives an additional monthly time allowance to T Corp. Collector standard-issue timepieces. This is supposed to give us some extra time to use when taking down tax evaders. Hm? Oh, it's nowhere near enough, of course. I heard that higher Class staff are given a lot more time, but... oh well. I guess it'll have to come out of my own pocket watch for now.
-- **Rozmowa po synchronizacji 2:** Hey, don't give me that look. It's simple: I'm just collecting three extra tax hours from them so I can skim a little off the top. Like, that's pocket change. I work hard, so I think I'm pretty justified in taking a little time for myself. C'mon, we're always running out of time too, y'know.
-- **Bezczynność:** Don't make me wait. My time and your time... aren't worth the same.
-- **Synchronizacja:** It's pointless to resist. I'll always be one step ahead of you because I'm pulling time from the future.
-- **Wybór do składu:** How much time will I be robbing from them today, I wonder.
-- **Wejście na etap:** Clocking in.
-- **Wybór w walce:** Can ya speak a bit faster? You're literally wasting my time.
-- **Rozpoczęcie ataku:** This won't take long.
-- **Przełamanie wroga:** If you lack both the capability and the will to make your payments...
+- **Pozyskanie Tożsamości:** Haa… Że też tracę czas na mięso w takim paskudnym kolorze… Wolałabym już dorastać, w ogóle nie znając kolorów.
+- **Poranne powitanie:** Kolejny taki sam dzień… Ale i tak dzień dobry. Oby był choć trochę inny niż wczoraj.
+- **Popołudniowe powitanie:** Dopiero przerwa obiadowa? Ech, ależ ten czas się wlecze. Myślałam, że kiedyś będę żyć w trochę bardziej wyjątkowym czasie… Skoro wciąż jest nudno, to chyba jeszcze trochę na to poczekam.
+- **Wieczorne powitanie:** W T Corp. polubiłam noc. Wiesz czemu? Hm, kiedy znika światło… ten ciemnobrązowy świat robi się nawet znośny.
+- **Rozmowa 1:** Wołaj mnie najlepiej tam, gdzie są kolory, Dante. Przez szybę za mgliście, żeby dobrze widzieć… ale i tak trochę mi lepiej.
+- **Rozmowa 2:** Tutaj w T Corp. też strasznie pilnują, kto wyżej, a kto niżej. Człowiek słówko powie i już, małostkowi… Ale szefowa, z którą ostatnio chodzę, jest elastyczna, więc da się wytrzymać. Obym zawsze trafiała na takich szefów.
+- **Rozmowa 3:** Ja też ściągam czas, ale jeśli ktoś jest dłużnikiem z dużą zaległością, co mocno łamał przepisy, albo grubą rybą, zajmują się nim pracownicy wyższych klas, a jak złamie Tabu, to łowcy Tabu. Więc na co dzień robię kontrole osobiste… czasem jeszcze łapię niezarejestrowane wynalazki… czyli w sumie jestem od czarnej roboty.
+- **Rozmowa po synchronizacji 1:** Co miesiąc T Corp. ładuje czas do służbowych zegarków poborców. Można z niego korzystać, kiedy trzeba obezwładnić dłużnika i tak dalej. Hm? No pewnie, że za mało~ Podobno wyższe klasy dostają sporo… a ja na razie muszę pracować także na własnym czasie.
+- **Rozmowa po synchronizacji 2:** No, nie patrz tak na mnie. Doliczyłam ledwie jakieś trzy godzinki do podatku od czasu. Harowałam… to chyba mogę odłożyć dla siebie swoją działkę czasu? Gdybyśmy tak nie robili, nam też brakowałoby czasu.
+- **Bezczynność:** Nie każ mi za długo czekać. Twój czas i mój czas mają inną wartość…
+- **Synchronizacja:** Teraz opór na nic. Pożyczyłam sobie czas, więc będę szybsza od was.
+- **Wybór do składu:** Ciekawe, ile czasu dziś z nich zedrę.
+- **Wejście na etap:** Z tą chwilą rozpoczynam służbę.
+- **Wybór w walce:** Możesz mówić szybciej? Dosłownie szkoda mi czasu.
+- **Rozpoczęcie ataku:** To nie potrwa długo.
+- **Przełamanie wroga:** Skoro nie masz ani środków, ani chęci, żeby zapłacić…
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** ... then I have no choice but to completely drain your time.
-- **Własna śmierć:** Ha... ha... so this is how... how it ends...?
-- **Udana próba:** Haah... As long as I've got time, this is a piece of cake.
-- **Nieudana próba:** ... Hey, I didn't have enough time for that.
-- **Zwycięstwo:** Well, that took more time than I expected. But someone had to do it.
-- **Zwycięstwo EX CLEAR:** Woah... I think that was a pretty good performance, all things considered. I wonder if I'll finally get some recognition.
-- **Porażka:** We failed this mission, but don't be too hard on yourself. We'll... take our time and try it again. From the start.
+- **Pokonanie wroga:** …nie zostaje nic innego, jak wytrzepać z ciebie resztę czasu.
+- **Własna śmierć:** Ha, ha… Że to się tak skończy…
+- **Udana próba:** Uff, jak tylko starczy czasu, to pestka.
+- **Nieudana próba:** …Zabrakło czasu, nie dało się nic zrobić.
+- **Zwycięstwo:** Dobra. Zeszło więcej czasu, niż myślałam, ale ktoś to musiał zrobić.
+- **Zwycięstwo EX CLEAR:** Och… Nawet nie pamiętam, kiedy ostatnio miałam takie wyniki. Może teraz wreszcie ktoś mnie zauważy.
+- **Porażka:** Tym razem się nie udało, ale nie przejmuj się za bardzo. Wystarczy… poświęcić czas i zacząć od nowa.
 
 ### 000 Północna Sekcja 3 Stowarzyszenia Devyat' — Rodion
 
@@ -1311,32 +1311,32 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Phew... Now that's enough rest. Let's keep on keeping on, everyone. And stay toasty~
-- **Poranne powitanie:** Nngh... It's so cold here, even during midday. I'm worried about freezing to death every time I try to sleep on the road. Well, if it does get cold enough to kill me, I guess the trunk will automatically activate its thermal protection function...
-- **Popołudniowe powitanie:** Right, let's see... we're at checkpoint 17. Nngh~ Let's lunch here, how 'bout that? Aren'tcha tired of munching on energy bars for three meals straight? Open up, Polu!
-- **Wieczorne powitanie:** Better get ready to sleep ASAP when the sun goes down. Remember to flatten the terrain you're about to lie down on, too... Wanna know what happened when we tried to move through the night because we were running low on time? I almost fell into a crevasse and died.
-- **Rozmowa 1:** Well, I don't do delivery work for fun. I guess there was some sense of purpose at first, but... Oh! Yeah, I still love seeing all the sights as I move across the City, though.
-- **Rozmowa 2:** You can fit pretty much anything into these trunks~ If they fit the maximum capacity, of course... Still, it's a pretty big plus that the weight doesn't change no matter what you stuff into 'em! *[WARNING. Unauthorized storage of non-designated delivery items is—]* Ehehe, shush, Polu!
-- **Rozmowa 3:** Ah... what, this trunk? Nah, we don't get personalized trunks. Hmm~ how many people's hands used this trunk, I wonder... Oh, yeah. When someone gets killed in a delivery, we send people to pick it up and it becomes theirs. And when they die, someone else goes out to pick it up, and... ya get the gist, right? Ha ha.
-- **Rozmowa po synchronizacji 1:** Niiice~ This looks like a piece of cake. Quit dragging your feet, let's get a move on, people! And don'tcha dare complain to me later about getting paid a reduced delivery fee~
-- **Rozmowa po synchronizacji 2:** Nngh, so heavy... I heard the guys down south carry around a slimmer suitcase, so what's up with us in the north getting saddled with something so bulky? I feel like I'm going to dislocate my shoulder swingin' this thing around.
-- **Bezczynność:** Hmm... I think I hid a pack of beef jerky somewhere in there... *[Unauthorized lock release outside of delivery coordinates detected]* Crap, how do I wipe that data?! *[Unauthorized behavior detected]*
-- **Synchronizacja:** Courier Trunk activation level 1... Alright, let's take care of this before it gets to 3!
-- **Wybór do składu 1:** Looks like a job... Let's go, Polu. *[Activating]*
-- **Wybór do składu 2:** Welp, this Poludnitsa is kinda boring, but at least she's competent~
-- **Wejście na etap:** Guys, we're gonna be late! Run!
-- **Wybór w walce:** Talk later, hmm? Can't be late for delivery.
-- **Rozpoczęcie ataku:** Get outta my way, c'mon!
-- **Przełamanie wroga:** Stop wasting my time...
+- **Pozyskanie Tożsamości:** Uff… Odpoczęliśmy, ile trzeba, to co, ruszamy? Wszyscy, opatulcie się porządnie~
+- **Poranne powitanie:** Brr, w tych stronach jest za zimno, nawet jak słońce wzejdzie… Czasem myślę, czy nie umrę na biwaku. No, jakby temperatura spadła tak, że naprawdę miałabym umrzeć, torba sama włączy grzanie, ale…
+- **Popołudniowe powitanie:** No, doszliśmy do punktu kontrolnego 17… Uch~ Dzisiaj obiad jemy tutaj. Nie macie dość opychania się batonami w marszu? Polu, otwieraj torbę.
+- **Wieczorne powitanie:** Jak słońce zajdzie, trzeba szybko szykować się do spania. I trochę ubić grunt… Ostatnio też czasu na dostawę było tyle co nic, więc szliśmy do nocy i o mało nie zginęłam, jak wpadłam w szczelinę lodowcową, serio!
+- **Rozmowa 1:** Nie robię tego, bo dostarczanie przesyłek mnie bawi. No, na początku było w tym trochę romantyki i w ogóle… Ach, ale oglądanie zmieniających się po drodze krajobrazów dalej mnie cieszy.
+- **Rozmowa 2:** Do tej torby wszystko się zmieści~ No, jest jakiś limit, ale… i tak super, że torba nie zmienia wagi, choćby się nie wiem jak ciężkie rzeczy włożyło! *[Uwaga. Przechowywanie przedmiotów innych niż dopuszczone przesyłki-]* Ej ej~ Polu, ciii?
+- **Rozmowa 3:** Ach… ta torba? Nikt nie dostaje nowej do użytku osobistego. Hmm~ Ciekawe, którą z kolei osobę ma za sobą… Odzyskuje się torbę po kimś, kto zginął w trasie, i używa się jej, i znowu… tak to działa. Ha, ha.
+- **Rozmowa po synchronizacji 1:** Dobra~ Przy takim tempie szybko się z tym uporamy i ruszymy dalej. Wy też się nie guzdrajcie! I żeby mi potem nikt nie marudził, że obcięli stawkę za dostawę~
+- **Rozmowa po synchronizacji 2:** Ała, ciężkie… Podobno ci z południa noszą coś w rodzaju walizek, a my czemu taszczymy takie ciężary, to nie wiem… Przy każdym zamachu mam wrażenie, że wyskoczy mi bark.
+- **Bezczynność:** Uff… Chyba schowałam gdzieś tu suszone mięso… *[Wykryto odblokowanie poza współrzędnymi dostawy]* Ojej, gdzie był przycisk kasowania zapisu?! *[Brak uprawnień]*
+- **Synchronizacja:** Delivery Carrier, aktywacja na poziomie 1… Dobra, kończymy, zanim dojdzie do 3!
+- **Wybór do składu 1:** Jest robota… Polu, idziemy? *[Dźwięk uruchamiania]*
+- **Wybór do składu 2:** Ta Południca jest wprawdzie nudna, ale chyba sumienna~
+- **Wejście na etap:** Spóźnimy się, biegiem!
+- **Wybór w walce:** Pogadamy później. Jak się przeciąga dostawę, robi się niebezpiecznie.
+- **Rozpoczęcie ataku:** Nie zastawiaj drogi!
+- **Przełamanie wroga:** Nie przeciągaj…
 - **Przełamanie:** Ugh…
-- **Pokonanie wroga:** ... and get outta my way!
-- **Własna śmierć 1:** Ah... I'll be... just another trunk recovery mission, huh...
-- **Własna śmierć 2:** N-no, stop! I'll get moving right now, oka— *[Trunk Activated]*
-- **Udana próba:** Done. Happy now? Jeez, it's not like I'm rolling in time...
-- **Nieudana próba:** Ah... I'm not so good at these. Ugh, what a waste of my time...
-- **Zwycięstwo:** That took way longer than I expected, but... eh, better than getting devoured by the delivery box. Alrighty, let's get back on the road!
-- **Zwycięstwo EX CLEAR:** Mm~ we've got plenty of time to spare. I think we can rest up here for a meal? Guys, time to chow down!
-- **Porażka:** ... W-we gotta try this fight again now. C'mon, let's go at 'em right now. I might be late for delivery, for real... T-then...
+- **Pokonanie wroga:** Zejdź mi z drogi!
+- **Własna śmierć 1:** Ach… czyli i po mnie… zostanie tylko torba…
+- **Własna śmierć 2:** N-nie! Zaraz się stąd ruszę, więc *[Aktywacja torby]*
+- **Udana próba:** No, już? Nie ma czasu, a ty mi każesz robić takie rzeczy…
+- **Nieudana próba:** Ach… nie jestem w tym dobra, a tylko czas się marnuje…
+- **Zwycięstwo:** Zeszło więcej czasu, niż myślałam… No, lepsze to niż dać się zjeść torbie kurierskiej. Dobra, od razu biegniemy!
+- **Zwycięstwo EX CLEAR:** Mmm~ Luzik. Może nawet zjemy tu coś przed wyjściem? Wszyscy, wyciągać prowiant!
+- **Porażka:** …Szybko, trzeba szybko walczyć jeszcze raz. Bo tak naprawdę… możemy… nie zdążyć z dostawą… A wtedy…
 
 ### 000 Księżniczka La Manchalandu — Rodion
 

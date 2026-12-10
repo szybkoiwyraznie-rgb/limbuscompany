@@ -2,9 +2,9 @@
 
 *rok 984-05 · K Corp. · Dystrykt 11*
 
-> Po raz pierwszy otrzymaliśmy prawdziwe zlecenie.
-> Radosny nastrój prysł w mgnieniu oka, gdy w samym sercu Gniazda K Corp. rozpętało się piekło.
-> Czas jak zwykle zostaje cofnięty, a mój wzrok przykuwają czyjeś spuszczone oczy.
+> Po raz pierwszy dostaliśmy zlecenie.
+> Wesoła atmosfera trwała tylko chwilę: w samym sercu Gniazda K Corp. rozpętało się piekło.
+> Czas jak zwykle został cofnięty, a mój wzrok przykuły czyjeś spuszczone oczy.
 
 > **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 

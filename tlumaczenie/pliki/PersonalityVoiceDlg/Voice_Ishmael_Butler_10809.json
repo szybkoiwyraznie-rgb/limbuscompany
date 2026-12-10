@@ -5,120 +5,240 @@
       "kr_sha256": "57c03eb3b22827fc94b4ea151406cf6f2d4105dd24a17c92899c99c274d79691",
       "en_sha256": "3977fa4ab074cf36ca477e718c90cbfcbde617fef0aaad0f90fbfde4ec136ae6"
     },
+    "dataList[id=battle_break_10809_1].dlg": {
+      "pl": "Hah…",
+      "kr_sha256": "88d443692d22e23697be6009c163fd8c016e15eda8b433b77094a2c28f8cba4d",
+      "en_sha256": "e29489d6c524924329cb47d9afcf3232046979064325fa1a960f45d49684bf0b"
+    },
     "dataList[id=battle_clear_10809_1].desc": {
       "pl": "Zwycięstwo",
       "kr_sha256": "20c307a80057a5550d4707dd81fc5d3468fd507534ae688f005a956eb34a933e",
       "en_sha256": "0c2da8a1e7ba0be26f0cf72e7344ed93faadc6f099de861d2dacc8ac4a99f895"
+    },
+    "dataList[id=battle_clear_10809_1].dlg": {
+      "pl": "Trochę hałasu było, ale efekt sprzątania niezły. Choć nie wiem, czy pani Ryōshū będzie zadowolona.",
+      "kr_sha256": "e04dfbad17ef8a808e6e1c6353d62c77c9dda01996ac1dd1de6c1ab618867994",
+      "en_sha256": "b384f15bf031037abfcde9222e459b0a6c63de9c6998a1229d5b95853601882e"
     },
     "dataList[id=battle_clear_ex_10809_1].desc": {
       "pl": "Zwycięstwo EX CLEAR",
       "kr_sha256": "1f31fef088d17c1a0f051c393c8d3c1e429c5c79f155b50a782d7b52e94b8e75",
       "en_sha256": "46094ed5e125249a8d026c696fa1e0d735319ee95cbb3eda51267a150b12986a"
     },
+    "dataList[id=battle_clear_ex_10809_1].dlg": {
+      "pl": "Idealne sprzątanie, ani pyłku. Pan nawet się nie dowie, co tu w nocy było.",
+      "kr_sha256": "7abfdba128a6df9cd09708dcb265498e9ffa8a53f9fae22b16a32d399b97dc70",
+      "en_sha256": "ecd70c8690197adb4090fbfa96d1e070a6526f5332bb7b7a0d773fef9c4d55e5"
+    },
     "dataList[id=battle_dead_10809_1].desc": {
       "pl": "Własna śmierć",
       "kr_sha256": "c4b7f5fc57477123230170a9edf8d874547315d114e53166753366ecdbcc963a",
       "en_sha256": "fcd6fea72de7e6c09ca2567674befdef61c04e783bd2e0f092aeb99c57e587e3"
+    },
+    "dataList[id=battle_dead_10809_1].dlg": {
+      "pl": "Prze… praszam. Panie… nie zdołałam… wypełnić…",
+      "kr_sha256": "a3c8a678e5af843e928a176912d3667b3b4a9a1d3664b184b94d1a83a9622a45",
+      "en_sha256": "56bc95d7f28bf2ccf6f8de337545deafae246a6ebe17e441fbd594c6fcaec3e8"
     },
     "dataList[id=battle_defeat_10809_1].desc": {
       "pl": "Porażka",
       "kr_sha256": "448c75d266c787bab94bce60c9c5028fc5b71b8d644e8dc4dcc89ee47bc1713c",
       "en_sha256": "c042d1d12f19d17b9cd47e4060e47cecce7eae63306e79578ba5013276f5e528"
     },
+    "dataList[id=battle_defeat_10809_1].dlg": {
+      "pl": "Znów usłyszę parę słów od pani Ryōshū. Trudno.",
+      "kr_sha256": "67df3d68ddde48638545b148a7ae2377cf41ca4531711111c13b057b2fef8f08",
+      "en_sha256": "241148ced8fed662256924f10c9231721cea9770a1faccbc677fdf3bc9cdb922"
+    },
     "dataList[id=battle_endcommand_10809_1].desc": {
       "pl": "Rozpoczęcie ataku",
       "kr_sha256": "eb0ffe059790105b7a001a82e5606a91e94fbff97cb64c8b0ca6493fa8428abc",
       "en_sha256": "5481ba54ef98f17aeda583cc39dc047f91902daf9dff753833e8f8300af205ce"
+    },
+    "dataList[id=battle_endcommand_10809_1].dlg": {
+      "pl": "Strzepnijmy kurz.",
+      "kr_sha256": "1ec0373432f33d7a2818e59e5273c459df322272aef6bb7c37c557020d119883",
+      "en_sha256": "d234751df02f148699b4670c2a3fd961f5c443a15dde2830a3c657e12ed40fc6"
     },
     "dataList[id=battle_enemy_break_10809_1].desc": {
       "pl": "Przełamanie wroga",
       "kr_sha256": "4781a6f9e1398e1d25ece64efa5171bef0e889a049249ea6a12df6a69afb2bc6",
       "en_sha256": "80f3f9bd68dd7d29df54e6c67a899d236b7fbd56205b2432412dcc30b9c39ef0"
     },
+    "dataList[id=battle_enemy_break_10809_1].dlg": {
+      "pl": "Nawet stary kurz…",
+      "kr_sha256": "95a7185d4056cc6701664a3e5c30ac5f912783c19f51063badddbb1bed44964a",
+      "en_sha256": "43fb027376f38ea78acdf32fbeea5ed267981f00b9bf2c2028eba2fc3564e12a"
+    },
     "dataList[id=battle_kill_10809_1].desc": {
       "pl": "Pokonanie wroga",
       "kr_sha256": "7b00596d99f85d1ce99e6a57bfef700b3ac1a3ade7f65c244aef8129af118d0d",
       "en_sha256": "8fdeb3f2d4210fc6ea523382eac310dcdd0bc5919ec870e775b15f8a3e6f35f2"
+    },
+    "dataList[id=battle_kill_10809_1].dlg": {
+      "pl": "W końcu i tak wszystko opada.",
+      "kr_sha256": "00a11c236e3b45cb6d097bf91197dc026f76b94a7e148dac2b00e102da32e559",
+      "en_sha256": "f8591b3e6ce271672e866b3f643704f5c66c990fed06ed64b48cf2378efe8888"
     },
     "dataList[id=battle_select_10809_1].desc": {
       "pl": "Wybór w walce",
       "kr_sha256": "818ffb6b332d483706365009db95e8ee8b377d74ba8bfcec69b36dfaddea0cd0",
       "en_sha256": "99fe376fc62ef9591e5d66aafd3af6bdd944f0bce2c2a6fdda499e5c08bbad9b"
     },
+    "dataList[id=battle_select_10809_1].dlg": {
+      "pl": "Tak, w czym mogę pomóc?",
+      "kr_sha256": "01681a18bd63e3c492515c53d2a44b5d42d7f8c2e69c8a185d7eb0908acf930a",
+      "en_sha256": "365bb1aa214eaba0283c0a4f8113f80b86fc75a00a66273c1e6731dc61acf637"
+    },
     "dataList[id=battleentry_10809_1].desc": {
       "pl": "Wejście na etap",
       "kr_sha256": "313416dc1509fceb95fd454e99c5c056b66e5a5902991d20776d35dd44e700b6",
       "en_sha256": "0090ef65d9c8f1042edb61bac1b5d9d3e2528fad35bcdd7636892ed199585206"
+    },
+    "dataList[id=battleentry_10809_1].dlg": {
+      "pl": "Teczka wymiarowa Butlera gotowa.",
+      "kr_sha256": "962b3a36099d3010886cc9baf57e502b5bab0172d392c11f86fe7c533d5e1e39",
+      "en_sha256": "ee495f2660095b57b9788f93e5a25440bf953baec4d45336a1e2363b192f72a2"
     },
     "dataList[id=choice_fail_n_10809_1].desc": {
       "pl": "Nieudana próba",
       "kr_sha256": "f62b2c06efd76fc326a8f9c186a6c15ed390ffa7fc362aa69e14aff192b78726",
       "en_sha256": "62da74d0e1ac5a1550076fd911271aa22d1a8b1b6c310209ff7cbe68dc132443"
     },
+    "dataList[id=choice_fail_n_10809_1].dlg": {
+      "pl": "T-to… Przepraszam.",
+      "kr_sha256": "7443a199a59babc8c9426c631ad8b236a6ea1d0694588e377a7011bd4cec3e65",
+      "en_sha256": "72207966ec941a432001a8341376b72f853bb074680c38e61db0b9c935c7e3ce"
+    },
     "dataList[id=choice_success_p_10809_2].desc": {
       "pl": "Udana próba",
       "kr_sha256": "0ade29d5b5c40ee1c13221fe8bbec6295a3e8025739b53515f6c1268acb5fb6c",
       "en_sha256": "8e3ea1f5a902feb0b10cb16e9f30b8676f68bff7ecf2dd3d103f416ba7506302"
+    },
+    "dataList[id=choice_success_p_10809_2].dlg": {
+      "pl": "Jestem przecież zdolnym Butlerem.",
+      "kr_sha256": "9d089ffd0f1bb50961e3cdd273e57ff48a7749379da2c9ed606105e33bf54d95",
+      "en_sha256": "3fefbccdec0660bd2c5da28e35814d263545be464cbd37d9791e805f2f2c3ed8"
     },
     "dataList[id=formation_10809_1].desc": {
       "pl": "Wybór do składu",
       "kr_sha256": "5a395c8fe5a087078de6dc0d515363f6894fac8808305c43e1845dd9f0d0a5d4",
       "en_sha256": "870a8ffd98f4f2bd5041ee4cebde82de4bdeb253fac88c5469a2f15f15614186"
     },
+    "dataList[id=formation_10809_1].dlg": {
+      "pl": "Pora sprzątania.",
+      "kr_sha256": "ca1a69e7ba5eb91bb87d2febbf71921af6630a569846f1819930df4d19350e43",
+      "en_sha256": "3aa883d1f901ea7f8c10cca04d11e483551b82798c80216c9314c569244a412a"
+    },
     "dataList[id=gacksung_10809_1].desc": {
       "pl": "Synchronizacja",
       "kr_sha256": "3f2f3c5aa1f4ddc364e3a26066717df29775612ebcdb3974c40d03d0d16e5359",
       "en_sha256": "9341ec2398fd2d9b7f73bd11722ac15c4bf18328298088e9a37c33bd697eae34"
+    },
+    "dataList[id=gacksung_10809_1].dlg": {
+      "pl": "Butler zatrudniony w domu pana nie może być nieudolny.\nTych, którzy chcą wykorzystać pana słabość dla nieuczciwych korzyści, sama sprzątnę.",
+      "kr_sha256": "da7c38b7c70e78316cbf7d2164ad90bf6ed7c7d585bee401ae57b9d1ca77ceb6",
+      "en_sha256": "851eebbc5ba463f5a16b81230be51f88eaf93232e9617bffc9b71922727dbae5"
     },
     "dataList[id=get_10809_1].desc": {
       "pl": "Pozyskanie Tożsamości",
       "kr_sha256": "a664801656f02f3046a898b93d1fa5f25b2a564d3d9dcb540a0364ce700e12f8",
       "en_sha256": "692d08fcab20546e6f9d71b69fd70b72c39cff5cdac63cf9d830e8599a92505b"
     },
+    "dataList[id=get_10809_1].dlg": {
+      "pl": "Tu jeszcze został kurz. Pan ma słabe oskrzela, więc trzeba dokładniej… Dobra, sama to zrobię.",
+      "kr_sha256": "fae8ad11c7780858233fb52e01856bbb463d7353e4f98b6e04b28dcc4ba8bcbf",
+      "en_sha256": "c86169ff4bc32a15e3cc3d25356a1290c774e15d16cce717f0c9038e7921e6ff"
+    },
     "dataList[id=lobby_morning_10809_1].desc": {
       "pl": "Poranne powitanie",
       "kr_sha256": "e1c8e90e229e8808de60f2fbac62ba68ef8eea8faf94d1bd81ab29444a922f00",
       "en_sha256": "e12824b5399ce682d507a2c8335e53acf8be4c36687fe8d58165fcdcfb67b6b4"
+    },
+    "dataList[id=lobby_morning_10809_1].dlg": {
+      "pl": "Dzień dobry, panie. Czy noc minęła spokojnie? Po śniadaniu ma pan zaplanowane obowiązki. Proszę porządnie zjeść, żeby się pan w ciągu dnia nie przemęczył.",
+      "kr_sha256": "da013d211b6b23a8c55d503be43b4b07da41c87e898459b7d5daf90ddcc3facf",
+      "en_sha256": "63313a648700cd22b9619a98a5981424a65bf18de01fcdfd1fa47f821e77d8b3"
     },
     "dataList[id=lobby_night_10809_1].desc": {
       "pl": "Wieczorne powitanie",
       "kr_sha256": "549f8a0d2fc9a16309b030899a2c8624dea9c87cf93b22d65741f52ee762a4ed",
       "en_sha256": "af11e0a68ae3807a09d7b738c1a3b3e4ed9cd548c8122ad549af3d26e06ac982"
     },
+    "dataList[id=lobby_night_10809_1].dlg": {
+      "pl": "Dziś mam nocną wartę. Jeśli pojawi się problem, załatwię go szybko i po cichu. Żeby pan zawsze mógł spać spokojnie.",
+      "kr_sha256": "030bc058e79ee57db4ce1f4529a063077651827acbf8ceb7c4cc1b210fdad8ab",
+      "en_sha256": "a0de567955e4b1ae43284f4fdad2370e92e1aa4835c005c35184d643e1f17f9b"
+    },
     "dataList[id=lobby_noon_10809_1].desc": {
       "pl": "Popołudniowe powitanie",
       "kr_sha256": "056f9cbb94b07e7823915898df5aedcb1cba6277bd13ee52c6664b16b03d885c",
       "en_sha256": "9c20a2e8184aa0a58a6f96af579442d26f87f7255fabc1e062c99732d027802d"
+    },
+    "dataList[id=lobby_noon_10809_1].dlg": {
+      "pl": "Zgodnie z poleceniem posprzątałam przede wszystkim przy głównej bramie, z myślą o gościu, który przyjdzie na lunch.\n …Ach, ta czerwona plama na ziemi to ślad po nieproszonym gościu, którego w nocy trzeba było… Zaraz to uprzątnę.",
+      "kr_sha256": "d8a4a1ab373dec8a04aaa7ce5ff46064d9579e0cd5c360a8b0462cfabce95569",
+      "en_sha256": "ff41e2ab33dfa858d10cff99de3c1cec6f139ebb16d56b67e75c8711b1234cc9"
     },
     "dataList[id=neglect_10809_1].desc": {
       "pl": "Bezczynność",
       "kr_sha256": "13fdf5681a9bcb1d50a66cf1114f60887b1fa41f77dfde584ffb4551a5169f26",
       "en_sha256": "ab0171ca0494d441cb6fe96e2efbe1c2a129f1d87cd6c17f03613cfd111149dd"
     },
+    "dataList[id=neglect_10809_1].dlg": {
+      "pl": "…Panie? Jeśli będzie pan tam stał, trudno mi będzie posprzątać. Proszę na chwilę tutaj…",
+      "kr_sha256": "69736f56c1e84a027a82fc5cb46e80c78dca5569394618f98468335ead62c944",
+      "en_sha256": "a4798739fce20f6ab2f51bde41ac443aabad64b33e265385cbf69813ae36cd26"
+    },
     "dataList[id=smalltalk_10809_1].desc": {
       "pl": "Rozmowa 1",
       "kr_sha256": "43da8f2faf5af065a534f87945d13e2671f10c1f1b86cbf5539f9d5668181a0f",
       "en_sha256": "d8327e49baa7a80f1b8defc3401ed37a42b9d7b85b6c0f3e613314864c7823c1"
+    },
+    "dataList[id=smalltalk_10809_1].dlg": {
+      "pl": "Może lepiej byłoby ograniczyć alkohol? Gdyby pani Ryōshū się dowiedziała, skonfiskowałaby cały zapas trunków w rezydencji.\n…Jeśli nie może pan zasnąć, szepnę słówko kuchni, żeby przygotowała coś ciepłego na przekąskę.",
+      "kr_sha256": "412ed9cb2958c97dad31f420282d167c50df3df77b5a610acb6a6cca615acc9d",
+      "en_sha256": "048b2e2e2f6708775a8346b5c83eda1e5b554229787bff44024213e1265ddd67"
     },
     "dataList[id=smalltalk_10809_2].desc": {
       "pl": "Rozmowa 2",
       "kr_sha256": "ae22d4fc09a33be838e1721a7aa26d5dbd2dd2aab86575413ab771d478069747",
       "en_sha256": "5667ed9b7c638fc696d15f04daa524129cb2c0d508d0ad864d0321c196679e8d"
     },
+    "dataList[id=smalltalk_10809_2].dlg": {
+      "pl": "Może to przez to, że dzień polowania tuż-tuż, ale pani Ryōshū zrobiła się dużo bardziej cięta niż zwykle. Noże i widelce polerowałam już tyle razy, że widzę w nich własną twarz.",
+      "kr_sha256": "64c91aa811975e7cf4df51b180745e1b1c14252d2e28a783712c570ff257353e",
+      "en_sha256": "f798351b900983fd3a163039ec5ec7ec5524ce57284b220192f7d73d37342dd1"
+    },
     "dataList[id=smalltalk_10809_3].desc": {
       "pl": "Rozmowa 3",
       "kr_sha256": "65e016ef58165be68acb39554fb899828842c8c1029509638e067da9d0efde1f",
       "en_sha256": "aacd498edfed5f3978d9299ac7428f48d6348071bc1c00bf0dade7576403c647"
+    },
+    "dataList[id=smalltalk_10809_3].dlg": {
+      "pl": "Nawet jeśli będzie trochę chłodno, lepiej uchylić okno, kiedy wiatr jest łagodny. Bez regularnego wietrzenia pana zdrowie się nie poprawi…\nJeśli to nie kłopot, czy mógłby pan na chwilę przejść do salonu? Przywrócę tu warunki sprzed ochłodzenia.",
+      "kr_sha256": "a05ad6d7b4fb67dfef51836e6494d2dcaae259b58ae3ad4acca493f22b2b1052",
+      "en_sha256": "3981f75c12193c9019f13039d8c58872d5673794d3a6209a077251fc4277bc57"
     },
     "dataList[id=smalltalk_10809_4].desc": {
       "pl": "Rozmowa po synchronizacji 1",
       "kr_sha256": "e5d82a8beeb0245da4845fe51a4668374a236c0f0c6717796be8507a51eef742",
       "en_sha256": "9025c513445fdc92e21675fa2270acaf1579626457e3ee8fd320430b9a2c7252"
     },
+    "dataList[id=smalltalk_10809_4].dlg": {
+      "pl": "Nie dam im nawet mrugnąć. Nieproszonych gości na ziemi pana pokroję na kawałki jak stek do jedzenia.",
+      "kr_sha256": "2cd5d15f513c5be04214697ea7a1ac23241f846726d5d83cd72750cc52fd1641",
+      "en_sha256": "69d9be6d1f332d93b1605e4466400f477aa9e5b405e0dffdaafb914bd8cf3053"
+    },
     "dataList[id=smalltalk_10809_5].desc": {
       "pl": "Rozmowa po synchronizacji 2",
       "kr_sha256": "84c0b9a53a4fdb0a084aed3120e5e16671c4081479d7377a7cec25cab42eade5",
       "en_sha256": "07acdb67bce97a9af6a88dbe6db0fc03f455593a1d4831b027c98b6d56e4bec6"
+    },
+    "dataList[id=smalltalk_10809_5].dlg": {
+      "pl": "Zbieramy się na polowanie… Tak, ja też na pewno wezmę udział. Dla ochrony pana i powodzenia polowania…\nna tym wzgórzu smaganym burzą zrobię wszystko, co w mojej mocy.",
+      "kr_sha256": "03583f11cc05ba3ce01fa3da5dc3e9f171e3eb3a26c30a083647c304665e1a46",
+      "en_sha256": "8ddd6d78b73950aacdc1193e0e6c249c5168ce9fedcb728e9c268fa09e75b2a1"
     }
   }
 }

@@ -20,17 +20,17 @@ I Meursault odszedł.
 
 ## Agent porządkowy 2. poziomu W Corp.: historia Meursaulta
 
-**Poirytowany członek zespołu** (*W Corp.*): Popatrz na niego. Zawsze bez słowa robi swoje. Gdyby tak choć w połowie…
+**Poirytowany kolega z zespołu** (*W Corp.*): Popatrz na niego. Zawsze bez słowa robi swoje. Gdyby tak choć w połowie…
 Bierz z niego przykład - pewnie tak chciał dokończyć kolega z zespołu, ale zacisnął usta.
 I zaczyna mówić o czymś innym.
-**Poirytowany członek zespołu:** Nie, jednak nie bierz z niego przykładu. Szczerze mówiąc, z nim też nie jest przyjemnie.
+**Poirytowany kolega z zespołu:** Nie, jednak nie bierz z niego przykładu. Szczerze mówiąc, z nim też nie jest przyjemnie.
 Mniejsza z tym.
 Ten, o którym mowa, w milczeniu robi swoje.
 Wysoki Meursault o chłodnym spojrzeniu nie miał niczego w uszach, a jednak był tak obojętny, jakby nikt o nim nie mówił.
-**Poirytowany członek zespołu:** …Ej, jak mówią o tobie, to chociaż się odezwij.
+**Poirytowany kolega z zespołu:** …Ej, jak mówią o tobie, to chociaż się odezwij.
 Marudzącego kolegę najwyraźniej porządnie to zirytowało. Dopiero wtedy wyrośnięty Meursault spojrzał na niego i otworzył usta.
 **Meursault** (*Agent porządkowy W Corp.*): Nie odniosłem wrażenia, by ktoś domagał się ode mnie odpowiedzi.
-**Poirytowany członek zespołu:** No ale trzeba mieć jakieś wyczucie… Jakby cię obgadywali, też byś tak siedział?
+**Poirytowany kolega z zespołu:** No ale trzeba mieć jakieś wyczucie… Jakby cię obgadywali, też byś tak siedział?
 **Meursault:** Dopóki nikt nie robi mi krzywdy.
 Powiedziawszy to, Meursault w milczeniu wrócił do pracy.
 Marudzący kolega wciąż wbijał w niego lodowate spojrzenie…
@@ -40,17 +40,17 @@ Marudzący kolega wciąż wbijał w niego lodowate spojrzenie…
 
 Meursaulta otaczało wielu ludzi w grubych, ciężkich zbrojach.
 Każdy trzymał w jednej ręce gruby gwóźdź, a w drugiej młot tak ogromny, że aż człowiek się zastanawiał, czy da się go utrzymać jedną dłonią.
-**Wierny Inkwizytor** (*Średni Młot N Corp.*): O Wielki Młocie.
+**Pobożny inkwizytor** (*Średni Młot N Corp.*): O Wielki Młocie.
 Jeden z nich wystąpił naprzód i zwrócił się do Meursaulta.
-**Wierny Inkwizytor:** W tym rejonie nie widać już cienia herezji.
+**Pobożny inkwizytor:** W tym rejonie nie widać już cienia herezji.
 **Meursault** (*Wielki Młot N Corp.*): …
 Meursault, którego nazwano Wielkim Młotem, cicho wypuścił powietrze. W tym oddechu było jakieś drżenie.
 **Meursault:** Wolno wam już wracać.
 Jego głos zawsze brzmi nisko i wyniośle.
 A gdy odbił się od maski, którą zawsze nosił na twarzy, rozbrzmiewał jeszcze bardziej świątobliwie.
-**Wierny Inkwizytor:** A Wielki Młot…
+**Pobożny inkwizytor:** A Wielki Młot…
 **Meursault:** Ja mam obowiązek sprawdzić wszystko do końca. Tak rozkazała Dzierżąca.
-**Wierny Inkwizytor:** Jeśli tak życzy sobie Dzierżąca.
+**Pobożny inkwizytor:** Jeśli tak życzy sobie Dzierżąca.
 Brzęk, brzęk.
 Pozostali odeszli i na korytarzu, który zmienił się w grządkę trupów, został tylko Meursault.
 **Meursault:** Uff…
@@ -72,9 +72,9 @@ I mamrocząc tak, odszedł gdzieś przed siebie.
 
 ## Fikser Warsztatu Różany Klucz: historia Meursaulta
 
-**Rozgniewany pracownik** (*Warsztat Różany Klucz*): …Ej! Ta sprawa wciąż nieskończona?!
+**Rozzłoszczony pracownik** (*Warsztat Różany Klucz*): …Ej! Ta sprawa wciąż nieskończona?!
 **Meursault** (*Warsztat Różany Klucz*): W toku. Zakończenie planowane za około 3 godziny.
-**Pasożytujący pracownik** (*Warsztat Różany Klucz*): Słuchaj… Zrobisz dla mnie jeszcze jedną rzecz? Ha, ha, postawię ci coś do picia.
+**Naciągający pracownik** (*Warsztat Różany Klucz*): Słuchaj… Zrobisz dla mnie jeszcze jedną rzecz? Ha, ha, postawię ci coś do picia.
 **Meursault:** Proszę położyć na trzecim od prawej stosie dokumentów.
 W tym biurze Fikserów zawsze jest chyba gwarno.
 A już szczególnie przy biurku Meursaulta.
@@ -88,11 +88,11 @@ Meursault z pewnością załatwia procedury potrzebne do sprzedaży sprzętu, kt
 Stowarzyszenie Tres… zwane też Stowarzyszeniem Warsztatów, ocenia działanie wszystkich wyrobów warsztatowych w Mieście.
 No, maszynek sklejanych w domu do szuflady nie sprawdzają… ale żeby coś sprzedawać, trzeba przejść ocenę i rejestrację.
 Bo nieautoryzowany obrót… to Tabu.
-**Natarczywy pracownik** (*Warsztat Różany Klucz*): O… Skończyłeś rozmawiać? I jak, wszystko idzie dobrze?
+**Wiecznie proszący pracownik** (*Warsztat Różany Klucz*): O… Skończyłeś rozmawiać? I jak, wszystko idzie dobrze?
 **Meursault:** Tak. To prosty sprzęt, więc według nich przechodzi właśnie procedurę rejestracji.
-**Natarczywy pracownik:** No właśnie! Znowu się spisałeś~!
+**Wiecznie proszący pracownik:** No właśnie! Znowu się spisałeś~!
 **Meursault:** Do dodatkowego zatwierdzenia trzeba jeszcze wypełnić pisemnie dokumenty. Z wierzchu drugiego stosu…
-**Natarczywy pracownik:** A ha ha… Przecież już ustaliliśmy, że takie rzeczy też możesz załatwiać według własnego uznania, no nie?
+**Wiecznie proszący pracownik:** A ha ha… Przecież już ustaliliśmy, że takie rzeczy też możesz załatwiać według własnego uznania, no nie?
 **Meursault:** …Rozumiem.
 Meursault nigdy nie odmawiał, gdy ktoś o coś prosił.
 Ściślej mówiąc, nie miał powodu odmawiać.
@@ -188,7 +188,7 @@ Potem złapał mężczyznę za włosy i zaczął go gdzieś wlec po podłodze.
 Znaczyło to, że Meursault wykonał kolejne zlecenie.
 **Przyjazny Młodszy Brat** (*Środkowy Palec*): Ej, Meursault, znowu kogoś sprzątnąłeś?
 **Meursault:** Tak.
-**Śliski Młodszy Brat** (*Środkowy Palec*): No proszę, ten gość miał skończyć tylko z urwaną ręką, a ty skąd znowu wytrzasnąłeś te dodatkowe paragrafy?
+**Cwany Młodszy Brat** (*Środkowy Palec*): No proszę, ten gość miał skończyć tylko z urwaną ręką, a ty skąd znowu wytrzasnąłeś te dodatkowe paragrafy?
 **Meursault:** Jedynie obserwowałem.
 **Przyjazny Młodszy Brat:** No i znowu ta skromność! Starszy Brat będzie zachwycony, nie?
 **Meursault:** Jeśli tak się stanie, będzie mi bardzo miło.
@@ -199,211 +199,211 @@ Pasował czy nie, po prostu wykonywał zadania tak, jak zapisano je w księdze.
 
 ## Przywódca Rodu Ostrza: historia Meursaulta
 
-**Meursault** (*???*): I have made my move.
-**???:** ... Oh, so you have.
-An old man garbed in a glistening white dopo robe sat opposite the child, who wore a hat woven from horsehair and bamboo.
-The furnace was dark and unlit; the room was freezing. The two sat without even lighting a candle, the moonlight their only source of illumination.
-Yet the moon was fully waxed and bright...
-... bright enough to cast its cold light upon the black and white stones on the board.
-The Left State Councilor and his bodyguard were having a silent discussion via the game of baduk.
-**Lewy Radca Stanu** (*S Corp.*): Apologies, young man. I was absorbed in thought.
-**Meursault** (*Ochroniarz*): It is quite all right. We have not set a time limit for this game.
-**Lewy Radca Stanu:** Ha ha ha.
-The old man gently chuckled.
-He sat there for a moment, toying with the black stones in the bowl.
-**Meursault:** Mind me not, Left State Councilor. I am but a student in this match. It would be unbecoming of me to bid you hurry.
-**Lewy Radca Stanu:** Yet you are quite impatient now, no?
-Clack.
-The sound of smooth pebbles grinding against each other ceased.
-**Lewy Radca Stanu:** Has it been seven winters already?
+**Meursault** (*???*): Postawiłem.
+**???:** …Och. Rzeczywiście.
+Naprzeciw Meursaulta w kapeluszu z końskiego włosia siedział starzec w białej, lśniącej szacie.
+W izbie było zimno, bo nie napalono w palenisku, nie zapalono też kaganka; jedynie rozsunięto papierowe drzwi.
+Ale światło pełnego księżyca, który wzeszedł wysoko, było tak jasne, że aż kłuło w oczy…
+że wyraźnie widać było miejsca obu mężczyzn i planszę, na której leżały białe i czarne kamienie.
+Lewy Kanclerz i jego przyboczny prowadzili nad ciężką partią go cichą, poufną rozmowę.
+**Lewy Kanclerz** (*S Corp.*): Wybacz. Zamyśliłem się.
+**Meursault** (*Ochroniarz*): Nic nie szkodzi. W tej partii nie liczymy czasu.
+**Lewy Kanclerz:** Ha, ha, ha.
+Starzec uśmiechnął się dobrotliwie.
+Potem długo, bez słowa, przesypywał w palcach czarne kamienie w miseczce.
+**Meursault:** Proszę się nie przejmować. Jako uczeń nie zamierzam ponaglać.
+**Lewy Kanclerz:** A jednak wyraźnie się niecierpliwisz, nieprawdaż?
+Stuk.
+W końcu grzechot kamieni ucichł.
+**Lewy Kanclerz:** To już ponad siedem lat, czy tak?
 **Meursault:** Tak.
-**Meursault:** I have been your protector for seven years and four months, Left State Councilor. Time passes fast.
-**Lewy Radca Stanu:** Mmh.
-**Lewy Radca Stanu:** May I ask for your opinion? I am certain that your perspective may vary from mine; I was raised in affluence, yet you have clawed your way up from the bottom.
-The child began fiddling with the stones again, briefly absorbed in thought. Then he answers with a gentle voice.
-**Meursault:** The path you walk is a dark and arduous one.
-**Meursault:** But I believe that you walk that path with unyielding tenacity for the good of this Nest and its feathers.
-The old man knitted his brows. Perhaps the child's answer wasn't what he was looking for.
-**Lewy Radca Stanu:** You have not once shared your opinion with me, ever since you became my protector.
-**Lewy Radca Stanu:** I suppose that is why I am content with you by my side.
-**Meursault:** I apologize. My response must not have been to your satisfaction.
-**Lewy Radca Stanu:** Ha ha, there is no need for apologies.
-**Lewy Radca Stanu:** ... You had the potential to become a Un'geom (Cloudblade) had you served the Right State Councilor instead.
-**Lewy Radca Stanu:** Is that not the title all those who walk the path of the blade in S Corp. seek? To be recognized as one of the very best in the Nest.
-**Lewy Radca Stanu:** Not even you would jest that you have never sought one such privilege.
-**Meursault:** I am your blade to wield, Left State Councilor. You were the one who chose me.
-The child responds immediately and indifferently.
-**Meursault:** A blade follows the hand that wields it. And you are that hand, Left State Councilor.
-**Lewy Radca Stanu:** Hah. This is not a move one makes without nary a thought, young man.
-**Meursault:** I saw no reason for hesitation.
-**Lewy Radca Stanu:** ......
-The old man—the Left State Councilor—smiled, but there was a tinge of woe in his eyes.
-**Lewy Radca Stanu:** ... If that is your answer, then... I have something to ask of you. Though I hardly deserve to.
-**Meursault:** I will do as you command.
-**Lewy Radca Stanu:** Next week... I plan to present this appeal. May I ask you to protect me until then?
-**Meursault:** I fail to see your purpose in asking me to do the duties that I am already intent on performing.
-**Meursault:** ... Ah, do you seek to dismiss me after this?
-**Lewy Radca Stanu:** Ha ha ha! I see that your talent in jests have grown since we first met.
-**Lewy Radca Stanu:** ... Written in this appeal are the hideous conspiracies, heinous deeds, and studies that have been conducted in secret.
-**Lewy Radca Stanu:** Should the contents of my appeal be made public... it will shake S Corp. to its roots.
-**Meursault:** ......
-**Lewy Radca Stanu:** That is the strength this appeal carries. And such revelatory strength begets those that seek to destroy it. Assassins.
-**Lewy Radca Stanu:** ... Be my blade so that I may see this path to its end. That is my request.
-**Meursault:** It shall be done.
-The child replied without a moment of hesitation. He had no reason to.
-Because he never questioned the fact that it was his purpose to protect the Left State Councilor.
-... And that is why the child could not even imagine that he would ever fail.
-The old man perished, despite the child's vow.
-The child's skills with the blade were unparalleled; yet there was only so much that a single person could manage. The powers that be of S Corp. held resources and ploys that no single human could possibly withstand.
-No one in S Corp. quite knew who murdered the old man, or how he was murdered. He was killed in a manner that could never be traced.
-But the child knew.
-It was the old man's political enemy... the Right State Councilor's doing.
-It is before sunbreak; not a soul stirs awake in this hour.
-There was another old man, sleeping—yet soon awakened by a noise from outside his window.
-**Prawy Radca Stanu** (*S Corp.*): What... I-is there anyone out there?
-The old man peeked open the sliding paper door to his room...
-**Prawy Radca Stanu:** Huh...?!
-And came face-to-face with the child.
-**Meursault:** It was you.
-**Prawy Radca Stanu:** H-how are you still alive? How did you even get in he—
-The child was surrounded by corpses of decapitated men.
-He glared at the Right State Councilor with a look of a fiend; there was naught but the silence of dead men who were once his bodyguards.
-**Prawy Radca Stanu:** I-if you cut me down, it shall not end with your neck! Your entire family, your entire bloodline shall be purged!
-**Prawy Radca Stanu:** The Royal Court will send the Ch'unokkun against you!! Y-you must know how terribly tenacious they are; they will not let the borders of a Nest stop them!
-S Corp., a Wing that places heavy emphasis on tradition and hierarchies, oft sends the Ch'unokkun after contractors who have fled or violated a Taboo.
-Within S Corp., the Fixers might as well be called Ch'unokkun.
-And the Ch'unokkun sent by the Royal Court are known to be like the Taboo Hunters of other Wings; they are deadlier and more tenacious than any pursuers.
-**Meursault:** I will not cut you down. Your death will change nothing.
-The child's voice is terrifyingly cold and collected.
-**Meursault:** Let this be a warning still.
-**Meursault:** A warning that, if I ever find anyone who is capable of tearing these putrid roots from the ground... I will return.
-**Meursault:** A warning that I can easily separate your pathetic head from your body as a blade cuts through weed.
-**Prawy Radca Stanu:** What—?!
-With that, the child disappeared into the early morning wind.
-**Prawy Radca Stanu:** Men!!! Find the best Ch'unokkun in the Nest, now! Arrest anyone who ever had ties to that man!
-**Prawy Radca Stanu:** I want them hung before me!!!
-The child left the Right State Councilor's echoing bellows behind and resolutely made his way to the borders of S Corp.
-His persecuted fellows who were barely maintaining their status as feathers at S Corp.
-Those who wielded their blades under the banner of the Blade Lineage. He would one day return to this place with them by his side.
+**Meursault:** Siedem lat i cztery miesiące, odkąd jestem przybocznym Waszej Ekscelencji.
+**Lewy Kanclerz:** Hmm.
+**Lewy Kanclerz:** Jak to wygląda z bliska, po tym, co widziałeś? Ty wspiąłeś się z samego dna, więc musiałeś dostrzec rzeczy, których ja, wychuchany od dziecka, nie widzę.
+Meursault przez chwilę stukał kamieniami, zamyślony, po czym odpowiedział łagodnie.
+**Meursault:** Droga, którą Wasza Ekscelencja chce pójść, jest mroczna i trudna.
+**Meursault:** Uważam jednak, że Wasza Ekscelencja podejmuje niezachwiane decyzje dla dobra tego Gniazda i jego Piór.
+Brwi starca opadły powoli. Może odpowiedź go nie zadowoliła.
+**Lewy Kanclerz:** Dawniej czy dziś, nigdy do końca nie mówisz, co myślisz.
+**Lewy Kanclerz:** Choć pewnie właśnie dlatego mogłem cię trzymać u swego boku.
+**Meursault:** Przepraszam. Odpowiedź była niewystarczająca.
+**Lewy Kanclerz:** Ha, ha, dajże spokój. Za co tu przepraszać.
+**Lewy Kanclerz:** …Gdybyś zamiast mnie wybrał Prawego Kanclerza, miałbyś talent, by sięgnąć po godność Obłocznego Miecza.
+**Lewy Kanclerz:** Czyż nie o tym marzy każdy, kto w S Corp. obrał drogę walki? O tytule Pierwszego Miecza Ojczyzny?
+**Lewy Kanclerz:** Chyba nie zażartujesz, że nigdy ci się to nie marzyło.
+**Meursault:** To Wasza Ekscelencja przyjął mnie jako swój miecz.
+Meursault odpowiedział spokojnie, bez chwili namysłu.
+**Meursault:** A zatem i o losie przyjętego miecza decyduje wyłącznie wola Waszej Ekscelencji.
+**Lewy Kanclerz:** Ha, ty człowieku. Jak można zrobić taki ruch i ani razu się nie zastanowić?
+**Meursault:** Nie widziałem sensu w namyśle.
+**Lewy Kanclerz:** …
+Starzec, Lewy Kanclerz, uniósł z zadowoleniem kąciki ust, ale w jego oczach pozostało coś smutnego.
+**Lewy Kanclerz:** Skoro tak mówisz, wstyd nie wstyd, poproszę cię o coś.
+**Meursault:** Proszę rozkazywać.
+**Lewy Kanclerz:** W przyszłym tygodniu zamierzam złożyć ten memoriał. Do tego czasu… chroń mnie.
+**Meursault:** Nie rozumiem, czemu Wasza Ekscelencja prosi o rzecz oczywistą.
+**Meursault:** …Ach. Czyżby Wasza Ekscelencja zamierzał mnie po tym odprawić.
+**Lewy Kanclerz:** Ależ ci się żarty wyostrzyły! Ha, ha!
+**Lewy Kanclerz:** …Opisałem tu plugawe sekrety i zbrodnie, które się tutaj dzieją, a także badania.
+**Lewy Kanclerz:** Jeśli to trafi tam, gdzie trzeba, może odmienić całe S Corp.
+**Meursault:** …
+**Lewy Kanclerz:** Pismo o takiej mocy z pewnością sprawi, że więcej niż zwykle ludzi będzie czyhać na moje życie.
+**Lewy Kanclerz:** …Bądź do końca mieczem na drodze, którą chcę przejść. O to cię proszę.
+**Meursault:** Wedle rozkazu.
+Meursault odpowiedział starcowi natychmiast. Nie było się nad czym zastanawiać.
+Chronić Lewego Kanclerza było dla niego czymś równie oczywistym jak oddychanie.
+…Nawet sobie nie wyobrażał, że coś mogłoby pójść nie tak.
+Wbrew jego przysiędze starzec w końcu stracił życie.
+Meursault był mistrzem, którego nikt nie mógłby zastąpić, ale sam jeden nie zdołał odeprzeć intryg i podstępów wszystkich możnych S Corp.
+Kto i w jaki sposób zabił starca… tego ludzie z S Corp. nie wiedzieli.
+Ale Meursault wiedział.
+Wiedział, że to sprawka Prawego Kanclerza, politycznego wroga starca.
+Świtało, wszyscy jeszcze spali.
+Obcy szmer obudził innego starca.
+**Prawy Kanclerz** (*S Corp.*): Co… Jest tam kto?!
+Starzec uchylił papierowe drzwi, zza których dobiegł dźwięk…
+**Prawy Kanclerz:** Co…?!
+I spojrzał Meursaultowi prosto w oczy.
+**Meursault:** A więc jednak pan.
+**Prawy Kanclerz:** J-jakim cudem ty żyjesz?! Jak się tu dostałeś…
+Wokół Meursaulta leżeli już tylko ludzie bez głów.
+Był tam jedynie on, wpatrzony w Prawego Kanclerza upiornym wzrokiem, jak opętany, i to, co zostało z przybocznych Prawego Kanclerza, pocięte na kawałki.
+**Prawy Kanclerz:** J-jeśli mnie tu zetniesz, wytępią nie tylko ciebie, ale cały twój ród!
+**Prawy Kanclerz:** Dwór naśle na ciebie łowców zbiegów!! Ty wiesz najlepiej, że ł-łowcy zbiegów to zawzięte bestie, które ścigają aż za granice S Corp.!
+W S Corp., gdzie tradycja i hierarchia są surowe, za zbiegłymi najemnikami i łamiącymi Tabu wysyła się łowców zbiegów.
+Można wręcz powiedzieć, że w S Corp. Fikserów nazywa się łowcami zbiegów.
+A Meursault dobrze wiedział, że łowcy zbiegów z dworu nie różnią się od łowców Tabu z innych Skrzydeł: są bardziej zabójczy i nieustępliwi niż ktokolwiek.
+**Meursault:** Nie zetnę. To niczego nie zmieni.
+Meursault chowa miecz do pochwy i mówi zimnym, przyciszonym głosem.
+**Meursault:** To jednak ostrzeżenie.
+**Meursault:** Ostrzeżenie, że jeśli tylko spotkam kogoś, kto wyrwie te zgniłe korzenie, wrócę w każdej chwili.
+**Meursault:** Ostrzeżenie, że pańską głowę zetnę bez trudu.
+**Prawy Kanclerz:** Co takiego…!
+Na tym skończył i rozpłynął się gdzieś w porannym powietrzu.
+**Prawy Kanclerz:** Straże!!! Natychmiast wynająć najsławniejszych łowców zbiegów i pochwytać wszystkich, którzy mają z nim cokolwiek wspólnego!
+**Prawy Kanclerz:** Macie ich złapać i powiesić tu, przed moimi oczami!!!
+Zostawiwszy za sobą ten grzmiący wrzask, Meursault szedł dalej, ku granicom S Corp.
+Zabrał ze sobą druhów, gnębionych w S Corp., którzy ledwie utrzymali swoje urzędy.
+I tych, którzy w S Corp. władali mieczem jako Ród Ostrza. Wyczekując dnia, w którym kiedyś wróci tu razem z nimi.
 
 ## Szef Dead Rabbits: historia Meursaulta
 
-Starting the journal entry for today.
-It continues to rain in this alleyway. The rainfall has been continuing for precisely 135 hours.
-- The rain did intermittently subside a few times during that period, but taking into account the humidity levels and the particulars of the nephological conditions, it can be said that heavy rainfall has been continuing for the entire 135-hour period.
-I have recommended that the family spend as much time indoors as possible, as heavy rainfall limits the kind of activities that may be conducted outdoors. But...
-... some of them are starting to become restless with cabin fever. The time to collect protection fees is also long past; we were compelled to act.
-The job itself went rather smoothly. Though I must leave it in writing this unideal fact that raindrops soaked our coats, which weighed us down.
-Nothing was out of the ordinary. We successfully collected our protection fees and received sustenance from certain establishments in return for giving them a discount on the said fee.
-Some fled from us in fear, and some fearless gangsters dared to start a fight with us. We thrashed them all the same.
-It is a beneficial thing that we are consistently getting those that seek to challenge us, to test their sturdiness against our bats.
-We can fill our time reserves with theirs, and grow our renown among the gangs of District 20 so that we may rise to the top of the pyramid.
-It happened once we returned to our base after one such productive day.
-Of course, I had an inkling that something like this was going to happen.
-I felt that odd, puzzling gaze on me as I went about my day. It was not so different from that curious gaze of a distant stray cat.
-Not a murderous gaze, but it was certainly... aggressive. 'Puzzling' may be the only word that can describe it.
-That gaze followed us all the way to the base.
-With our base discovered, I wondered for a moment if I should reveal our Syndicate to this interloper before disposing of him. But my worries were soon resolved.
-He appeared before us, stumbling like a wet hound.
-... And asked to be accepted as a part of our Syndicate.
-I could tell that he was not a spy of a different gang or some foolish swindler who had more bravado than sense.
-I saw... a pair of ceaselessly wandering eyes, dripping with venom and desperation.
-He must be someone with a history; though thoroughly dirtied, the clothes on his back were made from obviously expensive fabric.
-So... I decided to test him.
-I had to know the extent of his mettle. I have no need for someone who is all bark and no bite, after all. He must be able to decapitate a person if there was a need to do so instead of getting weak in the knees.
-So I lied to him that he first had to pass a test to join us. No such foolish ritual existed for the Dead Rabbits, of course.
-Luckily, we had a longstanding rivalry with a certain other gang. It wouldn't be so unexpected if one of us killed one of their lowest-ranking members. I ordered our new recruit-hopeful to kill one of them.
-... I was surprised by two things.
-First was his complete lack of hesitation as he turned around to leave our base.
-Second was that, when he returned shortly after with blood all over his face and fists, he brought back the corpse stuffed into a sack.
-A promise is a promise, after all. He now rests at a corner of our base, easing his weary body.
-I thought I had spent quite the significant time as a boss of this gang, but this kind of surprise does not come often.
-Perhaps this won't last. Perhaps I have accepted not a hound, but a wolf into our fold...
-Tonight, I sleep expecting great things from this 'Heathcliff'.
+Sporządzam dzisiejszy wpis do dziennika.
+W tym zaułku wciąż pada. Ściśle biorąc, deszcz nie ustaje od 135 godzin.
+- W międzyczasie krople faktycznie kilkakrotnie rzedły, jednak z uwagi na wilgotność i stan zachmurzenia odnotowuję, że opady trwały nieprzerwanie.
+Ponieważ deszcz ogranicza rodzinie działania na zewnątrz, zaleciłem, by w miarę możliwości spędzać czas w kryjówce. Jednak…
+Okres ten się przedłużył, części ludzi zaczęło nosić ze zniecierpliwienia, a termin zbierania haraczu już minął. Dziś należało działać.
+Sama robota przebiegła sprawnie. Odnotowuję jednak, że krople przemoczyły płaszcze, które i tak są ciężkie, przez co stały się jeszcze cięższe. Stan nieidealny.
+Haracz zebrano jak zwykle; jak zwykle w zamian za obniżkę haraczu otrzymaliśmy też jedzenie dla rodziny.
+Ludzi, którzy uciekali przed nami ze strachu, oraz inne gangi, którym nosiło się, bo nie miały z kim zadrzeć, stłukliśmy na kwaśne jabłko.
+To, że wciąż znajdują się chętni, by nas sprawdzić, przynosi wymierne korzyści.
+Akurat brakowało nam czasu, a ich czas można odebrać. Można też na nich budować renomę, która z czasem uczyni z nas głośny gang Dystryktu 20.
+Zdarzenie miało miejsce po powrocie z tego, co można nazwać dniówką.
+Rzecz jasna, przeczuwałem, że coś takiego zdarzy się już na zewnątrz.
+Czułem bowiem niejednoznaczne spojrzenie, jakby z oddali obserwował mnie bezpański kot.
+Bez żądzy mordu, ale z wrogością… Doprawdy osobliwe spojrzenie.
+Towarzyszyło nam aż do kryjówki.
+Skoro położenie kryjówki zostało ujawnione, przez chwilę rozważałem ustalenie jego tożsamości i likwidację. Szybko okazało się to zbędne.
+Ów osobnik wytoczył się bowiem przed nas chwiejnie, jak przemoczony pies.
+Poprosił… żebyśmy przyjęli go do organizacji.
+Dało się stwierdzić, że nie jest szpiegiem innego gangu ani oszustem, który chce nas naciągnąć.
+Jego zrozpaczone oczy, pełne jadu… po prostu miotały się bez opamiętania, nie znajdując miejsca, w którym mogłyby się zatrzymać.
+Był brudny i zaniedbany… lecz materiał ubrania wyglądał na kosztowny, co świadczyło, że kryje się za nim jakaś historia.
+Postanowiłem więc… go sprawdzić.
+Chciałem poznać jego odwagę. Ktoś, kto pięknie gada, a kiedy trzeba poderżnąć gardło, trzęsie się na nogach, nie ma żadnej wartości.
+Oznajmiłem, że to egzamin wstępny. Nic takiego w Dead Rabbits oczywiście nie istnieje.
+Na szczęście od dawna mieliśmy wrogów, z którymi jesteśmy na tyle skłóceni, że trup czy dwa po obu stronach to dla wszystkich rzecz naturalna. Nietrudno było zlecić egzamin: przynieść poderżnięte gardło któregoś z ich szeregowych płotek, kręcących się po okolicy.
+…Zaskoczyły mnie dwie rzeczy.
+Pierwsza: bez cienia wahania odwrócił się i wyszedł z kryjówki.
+Druga: niedługo potem wrócił z twarzą i pięściami zmasakrowanymi na krwawą miazgę… wlokąc za sobą worek, a w nim zwłoki, które już nie oddychały.
+Umowa to umowa. Obecnie śpi w najdalszym kącie kryjówki, ułożywszy znużone ciało.
+Jako szef tego gangu przeżyłem już swoje, a mimo to stwierdzam, że od dawna nic mnie tak nie zaskoczyło.
+Ile czasu potrwa to zaskoczenie, czy nie przyjąłem pod swój dach zamiast psa wilka…
+Tej nocy z zainteresowaniem oczekuję, co od jutra pokaże ten cały Heathcliff.
 
 ## P10510 — Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci
 
-**Meursault** (*Dyrektor Sekcji 4 Stowarzyszenia Dieci*): ... That is a rather straightforward question.
-**Meursault:** Unlike 'information', the accumulation of 'knowledge' involves two extra steps: perception and understanding. One must apply various perspectives to what information was gained, make it their own, and only then does it become knowledge.
-Sounds of rustling papers fill the library.
-The child does not look away from the pages of his book as he responds to the notepad-scribbling interviewer.
-**Prowadzący wywiad** (*???*): So just looking at or listening to something once isn't enough... Hm! That's not exactly straightforward, but I think I get what you mean!
-**Prowadzący wywiad:** And the purpose of the late-night study sessions is... to gain a deeper understanding of... um. So, they're in order to gain more knowledge?
-The interviewer took detailed notes of every word coming out of the child's mouth. She didn't forget to constantly ask him questions like a good student, either.
-The interviewer grew increasingly excited with every detailed answer the child gave.
-She was finally getting some real answers from her interview subject for once, so she intended to get the most out of this interview as she could. Especially as her other subjects weren't as... receptive to her questions.
-She might even be crying tears of joy inside.
-**Meursault:** Hm. That is certainly one of many perspectives from which to view our practice. It is most likely not incorrect, if incomplete.
-**Prowadzący wywiad:** Incomplete? Do you mean that there are other reasons—
-**Meursault:** These late-night study sessions double as catch-up sessions. They are the best time to replenish knowledge lost during a contract.
-**Meursault:** New knowledge can be gained in the process of relearning what was lost; that is the core of the Dieci Association's late-night study sessions.
-**Prowadzący wywiad:** Right, I get it now. While solidifying what you've studied before is important, you shouldn't neglect to learn completely new things either. That's some wisdom right there.
-**Prowadzący wywiad:** So... how's that going?
-The sound of a rustling bag of chips echoed from somewhere in the room.
-There was an infinitesimal twitch by his brows. The interviewer couldn't help but cover her mouth to hide her laughter.
-The child narrows his eyes, scanning the room for the culprit who dared to make that noise... before letting out the smallest groan of frustration.
-**Meursault:** We are making... the intended progress, despite certain shortcomings.
-**Prowadzący wywiad:** Ha ha, I know this can't possibly be easy.
-The interviewer lightly chuckles to herself after scribbling the following observation in the notepad: "Pretty unfriendly, but also less of a hardass than expected."
-**Prowadzący wywiad:** Next question. So another popular image of the Dieci Association is that it is an Association that specializes in contracts involving Relics and Ruins. Do you have any personal opinions regarding those contracts?
-**Meursault:** I merely carry out the will of those who have taken me under their wings.
-**Meursault:** If you would like to hear my reply still... Mm, I should be able to formulate a sufficient reply based on available information.
-**Meursault:** Each Relic has its idiosyncrasies in usage and mechanisms; naturally, using them requires deep study and analysis. That is the process during which we gain an abundance of first-rate knowledge, and...
-**Meursault:** ... even have first-hand experience of the unique atmosphere of the Ruins. I judge them to be one of the foremost sites of education.
-**Prowadzący wywiad:** Ruins as sites of education, huh... Well, that's certainly a unique but impressive perspective.
-Though the interviewer's notes said "I have no idea what he's talking about, but that sounds pretty impressive", she flashed a big, knowing smile back at the child.
-**Prowadzący wywiad:** All right, then. Last question, and I'll get out of your hair. Do you have any long-term goals as a Fixer, Director? Maybe there's some coveted knowledge that you're seeking...?
-**Meursault:** My goal is to be granted audience with the Saint.
-**Prowadzący wywiad:** The Saint...? How are they like?
-**Meursault:** In each cardinal branch of the Dieci Association is a Saint. They are wise people, all individuals of unfathomably grand repositories of knowledge.
-**Prowadzący wywiad:** Ooh... I see, so you have people you look up to! If you're making such a big deal out of gaining even an audience with them, I guess they're really busy?
-**Meursault:** Mm. It would be accurate to state that I, at this moment, cannot meet them.
-**Prowadzący wywiad:** So there's some kind of a... condition you have to fulfill?
-**Meursault:** I must continue to persevere in my studies and grow my repository of knowledge.
-**Prowadzący wywiad:** Ha ha, then I guess it's only a matter of time before you gain an audience with them.
-**Prowadzący wywiad:** Well, looks like that's everything. We can—
-A loud alarm blared through the halls of the library just as the interviewer was putting her notebook back into her pocket.
-A librarian ran toward the child and whispered something in his ear. He nodded calmly in response.
-The child's relative composure heavily contrasted with the interviewer's panic.
-**Meursault:** It appears that someone has broken into this establishment in search of our Holy Relic.
-**Prowadzący wywiad:** Holy... Relic?
-High-ranking Fixers might have heard about Dieci Association's Holy Relics, but...
-... the Interviewer's knowledge extended only as far as the rumors did. She cocked her head to the side, not sure what he was talking about.
-The interviewer sat in silence, anticipatingly looking at the child for an answer. But he showed no signs of reciprocating her expectations.
-**Prowadzący wywiad:** Who could it be...? To raid an Association is...
-**Meursault:** Another new Syndicate covets our Holy Relic. I assume this invasion is their doing.
-**Meursault:** They wear red masks emblematic of their organization; it should not be very difficult to identify them.
-The child rose from his seat and wrapped his stoles over his fist.
-The interviewer's wandering eyes soon turned into a look of concern for the child.
-If they're bold enough to break into an Association office... then it's likely that they're no mere Backstreets ruffians.
-**Prowadzący wywiad:** P-please be careful.
-**Meursault:** There is no need to worry. I have been rather studious as of late.
-The Syndicate henchman looks around nervously with a key in his hand.
-**Zbir** (*???*): Damn it, I thought this was supposed to be one of the Holy Relics... but this ain't even a Relic!
-Well, of course. Because the true Holy Relics of the Dieci Association are held by its Saints, and only its Saints.
-The keys and stoles that the other librarians use... are just downgraded versions of the true Holy Relics.
-**Meursault:** You mistook the Holy Relic's blessing for the Relic itself, allowing misinformation to guide your path.
-**Zbir:** Well, in for an Ahn, in for a... Screw it, I'll use this to...!
-The henchman rushes forward, the key in his hand, but the child doesn't even blink an eye.
-The brilliant light of knowledge, so diligently studied, focuses on the child's fist...
-And the building soon echoes with the heavy noise of crumbling floor.
-Once things have calmed down somewhat...
-The interviewer carefully exited the room, only to be greeted by a surprising sight.
-**Prowadzący wywiad:** …
-Before her were numerous Syndicate members splayed out across the demolished floor, and the completely unharmed child stood tall amidst them. The interviewer whips out her notepad and begins furiously scribbling down the scene before her.
-The child she interviewed earlier, the one with a particularly large appetite, told her that the Dieci Association was more than just an educational facility. But...
-... hearing it and seeing it in person are two different things.
-The invading Syndicate members were learning this the hard way as well.
-While the interviewer assumed that the syndicate members would have an ace up their sleeves, considering they're bold enough to attack an Association office...
-... there was something that the Syndicate members missed.
-It was that the Dieci Association was not an Association of frail scholars...
-**Meursault:** I have beaten wisdom into this foe, for it has chosen to face me.
-... but a powerful fist honed by endless erudition and experience.
+**Meursault** (*Dyrektor Sekcji 4 Stowarzyszenia Dieci*): …To niezbyt trudne pytanie.
+**Meursault:** W odróżnieniu od informacji wiedza wymaga procesu poznania i zrozumienia. Informacja staje się wiedzą dopiero wtedy, gdy przetrawi się ją samemu i przemyśli z wielu własnych punktów widzenia.
+Czytelnia, w której słychać tylko szelest przewracanych kartek.
+Nie odrywając wzroku od książki, ściszonym głosem odpowiada na kolejne pytania osoby z notesem.
+**Dziennikarka** (*???*): Samo patrzenie czy słuchanie nie wystarczy… Hm! Trudne, ale chyba trochę rozumiem!
+**Dziennikarka:** To w takim razie celem nocnego samokształcenia jest… więcej rozumieć… yyy, to znaczy gromadzić więcej wiedzy?
+Dziennikarka skrupulatnie notowała jego słowa, a przy tym zadawała pytania jak żądna wiedzy uczennica.
+Na każde pytanie dostawała odpowiedź szczegółowszą, niż się spodziewała, więc najwyraźniej wpadła w zapał.
+Bo kiedy przeprowadzała wywiady z innymi, rzadko trafiały się równie treściwe odpowiedzi…
+Może nawet w duchu ocierała łzy wzruszenia.
+**Meursault:** Istnieje i taki punkt widzenia. Zapewne nie jest błędny. Po prostu są jeszcze inne powody.
+**Dziennikarka:** Inne powody, czyli…
+**Meursault:** Nocne samokształcenie służy zarazem nauce wyrównawczej. To czas, by po wykonaniu zlecenia uzupełnić wiedzę, która się ulotniła.
+**Meursault:** Powtarzać ulotnioną wiedzę, a przy okazji zdobywać nową. Tym jest nocne samokształcenie w Stowarzyszeniu Dieci.
+**Dziennikarka:** Powtórki są ważne, ale nie wolno też zaniedbywać zdobywania nowej wiedzy… Mądre słowa.
+**Dziennikarka:** A czy to się sprawdza w praktyce?
+W tej samej chwili nieopodal rozległ się szelest torebki z przekąskami.
+Jego brwi drgnęły ledwie dostrzegalnie, a dziennikarka zasłoniła usta, z trudem tłumiąc śmiech.
+Przeczesał wzrokiem salę, jakby szukał winowajcy, po czym z cichym westchnieniem odpowiedział dziennikarce.
+**Meursault:** …Nie bez braków, lecz zamierzone rezultaty są osiągane.
+**Dziennikarka:** Ha, ha, ciężką ma pan pracę~
+Rozbawiona całą sytuacją, dziennikarka zapisała w notesie: ‘Sztywny, ale mniej surowy, niż myślałam.’ I cicho parsknęła śmiechem.
+**Dziennikarka:** Następne pytanie… W Mieście Stowarzyszenie Dieci kojarzy się raczej z ekspertami od zleceń związanych z Reliktami i Ruinami. Czy ma pan osobiste zdanie o takich zleceniach?
+**Meursault:** Wykonuję zlecenia, bo życzy sobie tego Stowarzyszenie Dieci, które mnie przygarnęło.
+**Meursault:** Jeśli mimo to pyta się o zdanie… Hm. Mogę udzielić odpowiedzi opartej na informacjach.
+**Meursault:** Relikty działają w nietypowy sposób i na nietypowych zasadach, więc nieodłącznie wymagają analizy i badań. W tym procesie można zdobyć wiedzę wysokiej jakości…
+**Meursault:** A zarazem doświadczyć na własnej skórze rzadkich warunków panujących w Ruinach. Uważam je za jedno z najlepszych miejsc nauki.
+**Dziennikarka:** Ruiny miejscem nauki… Oryginalne spojrzenie, ale robi wrażenie!
+W notesie zapisywała akurat zdanie: ‘Nie bardzo rozumiem, ale brzmi mądrze i fajnie’, a mimo to zrobiła rozpromienioną minę, jakby wszystko zrozumiała.
+**Dziennikarka:** To na koniec… Czy jako Fikser ma pan jakiś cel długoterminowy, panie dyrektorze? Na przykład chce pan zdobyć jakąś szczególną wiedzę…
+**Meursault:** Moim celem jest stanąć przed obliczem Świętego.
+**Dziennikarka:** Świętego… A kto to taki?
+**Meursault:** Zachód, wschód, północ, południe. Stowarzyszenie Dieci ma w każdym regionie jednego Świętego. To mędrcy, którzy posiedli ogrom wiedzy.
+**Dziennikarka:** Ooo… Idol, do którego się wzdycha! Świetny materiał~ Skoro celem jest samo spotkanie, to Święci muszą być bardzo zajęci?
+**Meursault:** Hm. Słuszniej będzie powiedzieć, że w obecnym stanie nie mogę się z nimi spotkać.
+**Dziennikarka:** Trzeba spełnić jakieś warunki…?
+**Meursault:** Trzeba bez wytchnienia oddawać się nauce… i gromadzić więcej wiedzy.
+**Dziennikarka:** Ha, ha, jeśli o to chodzi, to pan dyrektor chyba lada chwila spotka się ze Świętymi.
+**Dziennikarka:** To na tym zakończymy wywiad…
+Kiedy dziennikarka chowała notes za pazuchę, nagle rozległ się głośny alarm.
+Wysłuchał bibliotekarki, która do niego przybiegła, i spokojnie pokiwał głową.
+W przeciwieństwie do przestraszonej dziennikarki spokojnie przedstawił sytuację.
+**Meursault:** Wygląda na to, że ktoś się włamał w poszukiwaniu relikwii.
+**Dziennikarka:** Relikwii…?
+Fikserzy wysokiego stopnia mogą coś wiedzieć o relikwiach Stowarzyszenia Dieci, ale…
+dziennikarka słyszała o nich tylko z plotek, więc ma pytającą minę.
+Widząc, że nie zamierza jej odpowiedzieć, zadała inne pytanie.
+**Dziennikarka:** Kto mógł się włamać…? Napaść na Stowarzyszenie…
+**Meursault:** Ostatnio przybyła jeszcze jedna organizacja, która ostrzy sobie zęby na relikwię. Zapewne to oni.
+**Meursault:** Wszyscy noszą charakterystyczne czerwone maski, więc na szczęście nietrudno będzie ich wypatrzyć.
+Wstał z miejsca i owinął pięść stułą.
+Dziennikarka, która w osłupieniu się temu przyglądała, patrzy na niego z niepokojem.
+Skoro ktoś poważył się na relikt Stowarzyszenia, to pewnie nie zwykłe zbiry z Zaułków.
+**Dziennikarka:** P-proszę uważać.
+**Meursault:** Nie ma powodu do obaw. Nie brakowało mi pilności w nauce.
+Tymczasem zbir, który włamał się do Stowarzyszenia, przestępuje nerwowo z nogi na nogę z kluczem, który skądś ukradł.
+**Zbir** (*???*): Cholera, mówili, że to relikwia… a to nawet nie relikt!
+Nic dziwnego, bo prawdziwe relikwie mają tylko Święci Stowarzyszenia Dieci.
+Stuły i klucze, które trzymają pozostali bibliotekarze… to jedynie ich pośledniejsze odpowiedniki.
+**Meursault:** Pomyliłeś błogosławieństwo relikwii z samą relikwią. Zawierzyłeś błędnym informacjom.
+**Zbir:** Skoro tak wyszło… to choćby i tym…
+Zbir rzuca się na niego z kluczem, ale on nawet nie mrugnie.
+Mozolnie zdobyta wiedza rozbłysła jasnym światłem i otuliła mu pięść…
+a zaraz potem rozległ się złowrogi trzask zapadającej się posadzki.
+Gdy było już po wszystkim…
+Dziennikarka, która wyszła dopiero na koniec, zrobiła wielkie oczy, pełne zdumienia.
+**Dziennikarka:** …
+Powalone zbiry, popękana posadzka i on bez jednego zadrapania. Pióro dziennikarki śmiga po kartce.
+Wcześniej co prawda słyszała od tej, która tak lubi jeść, że Stowarzyszenie Dieci to nie tylko miejsce, gdzie gromadzi się wiedzę…
+Ale słyszeć a zobaczyć na własne oczy to najwyraźniej co innego.
+I to samo… dotyczyło zbirów, którzy napadli na Stowarzyszenie.
+Dziennikarka myślała, że skoro polują na relikt Stowarzyszenia, muszą mieć coś w zanadrzu, ale…
+Zbiry po prostu nie wiedziały,
+że Stowarzyszenie Dieci i on to nie mole książkowe, które tylko gromadzą wiedzę…
+**Meursault:** Skoro stanąłeś naprzeciw mnie, raz jeszcze wbiłem ci tą pięścią wiedzę do głowy.
+…lecz silna pięść, wykuta w nieustannych poszukiwaniach i doświadczeniu.
 
 ## P10511 — Zachodnia Sekcja 3 Stowarzyszenia Cinq
 
 **Meursault** (*Zachodnia Sekcja 3 Stowarzyszenia Cinq*): A detailed answer to that question can be found on page thirty-five of Cinq Association's official promotion booklet.
-**Prowadzący wywiad** (*???*): Uh huh... okay...
+**Dziennikarka** (*???*): Uh huh... okay...
 **Meursault:** While I can verbally relay that information to you, consider that you are making use of your own precious time to conduct this interview; it is recommended that you ask questions that cannot be answered by external means.
 Why won't you just give me a straight answer so I can move on to the next question?
 So thought the interviewer as she bit her tongue to hold back that very question. She smiled awkwardly, tightly gripping onto her poor microphone.
@@ -411,21 +411,21 @@ Any local—anyone who has even a passing interest in the Cinq, actually—would
 ... But nothing could prepare her for just how intense he was.
 'I wish he was just playing things up for the show... But that's confidence in his eyes. He totally believes in everything he's saying.'
 As she scribbled in her notepad, the interviewer began to wrack her brain for what questions she could use to redirect this into a normal interview.
-**Prowadzący wywiad:** Hm hm. Then let's move onto the next question.
-**Prowadzący wywiad:** I've heard that you often broadcast or livestream yourself during work, Meursault...
+**Dziennikarka:** Hm hm. Then let's move onto the next question.
+**Dziennikarka:** I've heard that you often broadcast or livestream yourself during work, Meursault...
 **Meursault:** That is a true statement, yes.
-**Prowadzący wywiad:** Right. And I've watched a few edits of your streams before.
+**Dziennikarka:** Right. And I've watched a few edits of your streams before.
 **Meursault:** Ah, it would be preferable to rewatch the recording of my broadcasts instead of the 'edits'. I have watched several stream compilations of my broadcasts and determined that the various visual effects and exaggerated edits make it difficult to observe the form and the movement, both of which are of paramount importance—
-**Prowadzący wywiad:** Ahaha! I see, I see!
+**Dziennikarka:** Ahaha! I see, I see!
 ... This interviewer was infamous in the north for annoying her interviewees. In other, slightly more crass words, she was a chatterbox.
 She knew her own reputation, and was willing to run with it if it meant that she could get an even better interview out of her subjects, but...
 'This guy's way worse than I am..."
 The conflicted writing in her notepad was starting to slant from the sheer pressure.
-**Prowadzący wywiad:** Hm, hm. Anyways, I wanted to ask what got you into the world of livestreaming.
+**Dziennikarka:** Hm, hm. Anyways, I wanted to ask what got you into the world of livestreaming.
 **Meursault:** Mm. That is a question that has been answered numerous times during my broadc—
-**Prowadzący wywiad:** Yes, however!
+**Dziennikarka:** Yes, however!
 **Meursault:** …
-**Prowadzący wywiad:** ... This particular recording is for viewers who are not necessarily familiar with the Cinq or you, Meursault. Ha ha.
+**Dziennikarka:** ... This particular recording is for viewers who are not necessarily familiar with the Cinq or you, Meursault. Ha ha.
 **Meursault:** ... I see, I did not think of that. My apologies.
 The child bowed politely, then began.
 **Meursault:** It began with the need for anonymous critiques of my form.
@@ -435,12 +435,12 @@ The interviewer had a good idea why, but she did not show it. Instead, she grinn
 **Meursault:** ... Mm. This is quite the timely opportunity.
 The child stopped and looked to the side.
 **Pretendent do pojedynku** (*???*): Cinq Association West Section 3, Meursault. Didn't expect to see you this far up north.
-**Prowadzący wywiad:** U-um, excuse me. What's going on?
+**Dziennikarka:** U-um, excuse me. What's going on?
 **Meursault:** Mm. I mentioned in passing in one of my broadcasts that I am going on an expedition in the northern regions. Thereafter, I received several, simultaneous challenges to a duel.
 **Meursault:** I made an appointment with all of them, scheduled to occur at the same time, for the sake of efficiency. However, it seems that I have underestimated the duration of this interview.
-**Prowadzący wywiad:** ... Same here. Didn't think it'd go on for this long.
+**Dziennikarka:** ... Same here. Didn't think it'd go on for this long.
 **Meursault:** It may be wise to stop the recording for a moment. If you would like to analyze my form, then I refer you to my currently live broadcast.
-**Prowadzący wywiad:** Oh...
+**Dziennikarka:** Oh...
 **Meursault:** The following scene may be too violent for a majority of your viewers, as you have stated earlier.
 With that, the child unsheathed his sword and raised it vertically in front of his eyes.
 **Meursault:** I believe that the Öufi Association has already notarized this activity.
@@ -452,7 +452,7 @@ The five challengers, who had been holding their swords just a moment ago, found
 Then blood, bright-red, suddenly spurted from various parts of their bodies.
 The first challenger, the wrist. The second, the thigh. The third, the torso.
 He had struck each of them in their vitals... or, to be more precise, at spots that were approximately a centimeter away from being fatal.
-**Prowadzący wywiad:** I knew that the western Cinq specialized in focused attacks against their opponents' weaknesses, but this is something else...
+**Dziennikarka:** I knew that the western Cinq specialized in focused attacks against their opponents' weaknesses, but this is something else...
 **Meursault:** It may be difficult for first-time viewers to follow my movement. Viewers who would prefer to review the video may re-watch this stream at a slower speed—
 The child muttered on as he wiped the blood off his sword, but the interviewer was barely listening.
 Or, perhaps, she realized that there was no need for her to listen anymore.
@@ -807,7 +807,7 @@ If only the instruction manual specified that such a moment of passion could be 
 | 10506 | Zespół Nosorożców 4. Stada R Corp.: historia Meursaulta | PL |
 | 10507 | Młodszy Brat Środkowego Palca: historia Meursaulta | PL |
 | 10508 | Przywódca Rodu Ostrza: historia Meursaulta | PL |
-| 10509 | Szef Dead Rabbits: historia Meursaulta | EN (fallback) |
+| 10509 | Szef Dead Rabbits: historia Meursaulta | PL |
 | 10510 | P10510 | PL |
 | 10511 | P10511 | PL |
 | 10512 | P10512 | PL |

@@ -2,13 +2,13 @@
 
 *rok 984-12 · P Corp. · Dystrykt 16*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 2 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim).
 
 ## Sceny fabularne
 
 ### Etap 1 · Kościół Trybów
 
-#### Dante's Room
+#### Pokój Dantego
 
 **Faust:** This seems like a good place to end it, Dante.
 **Dante:** Mm... alright.
@@ -116,7 +116,7 @@ That's when I realized that the Sinners were all equipped with something resembl
 **Dante:** Great. Then...
 Let's do this.
 
-### Etap 2 · Scenariusz Nocy
+### Etap 2 · Scenariusz nocy
 
 #### The Church of Gears Meeting House
 
@@ -147,7 +147,7 @@ Outis aggressively strides toward the shadowy intruder. The details were fuzzy a
 The intruder begins to raise his scythe, his voice untainted by even a tinge of battle anxiety...
 **Outis:** ... Hm?!
 
-#### Bus’s Backdoor
+#### Tylne drzwi autobusu
 
 ... And we found ourselves back at the corridors.
 **Faust:** ... It seems that this is where this 'scenario' ends.

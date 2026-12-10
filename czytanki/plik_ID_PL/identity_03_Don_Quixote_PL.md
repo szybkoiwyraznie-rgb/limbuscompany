@@ -866,30 +866,30 @@ Odzyskuje 6 HP za każde trafienie wroga, który w fazie rozkazów namierzył t�
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Have thee ever beheld a Lantern so grossly incandescent? Remain at my side, and darkness shall never consume us!
-- **Poranne powitanie:** Today is another day! Thus I shall toil to gather more energy. Dost thou not find thyself growing delighted at the notion of numerous happenings in this hallway today?
-- **Popołudniowe powitanie:** 'Tis time for a midday meal. I am far from famished... alas, these little teeth fellows are chattering expectantly. Heh heh.
-- **Wieczorne powitanie:** Verily, is this not the time for the Lantern to shine?
-- **Rozmowa 1:** Come hither and behold, Manager Esquire! Is it not so fascinating to see such a beaut of a flower in the middle of a hallway? Lo! If I poke it so, it fidgets and twitches...
-- **Rozmowa 2:** FIE!!! Didst thou not hear the siren indicating that an Abnormality is on the loose? Make haste, make haste! Make way! 'Tis my chance to shine!
-- **Rozmowa 3:** Quite warm it is, this furry garb! Ah, take care not to pet it too much. It may nibble thy finger off. Or fingers...!
-- **Rozmowa po synchronizacji 1:** Lady Outis (It's Captain Outis!) has, ahem, shared aught with me... That I may be quite adept at playing the role of a 'bait'! Quickly hide behind me at the first sign of danger, thou must!
-- **Rozmowa po synchronizacji 2:** Behold this Lantern for a while. Dost thou not feel the warm heart and good fortune rumbling within thyself? Even at a place such as this where good fortune seems so ill-available...
-- **Bezczynność:** To where hast thou gone, Manager Esquire?! Thou mustn't let the Lantern ambush and nibble thee!
-- **Synchronizacja:** I cannot contain my joy Manager Esquire!!! Prithee, bring forth more villains for me to thrash!
-- **Wybór do składu:** I! Can be quite the excellent bait, if I do say so myself!
-- **Wejście na etap:** Ah, my time to flash has come once again!
-- **Wybór w walce:** Is there aught else to suppress?!
-- **Rozpoczęcie ataku:** I shall chew thee to shreds!
-- **Przełamanie wroga:** Just thee wait! Thou shall be devoured whole posthaste!
-- **Przełamanie:** ... 'Twas but a moment of hesitation.
-- **Pokonanie wroga:** Om nom.
-- **Własna śmierć:** So I have always... shone so brightly...
-- **Udana próba:** Ah... to follow the Lantern is to walk the path of answers!
-- **Nieudana próba:** The answer... yet remains out of sight.
-- **Zwycięstwo:** Have I not flashed so radiantly today?!
-- **Zwycięstwo EX CLEAR:** Thus I have gobbled them up without a trace! I hope Miss Hod finds it within herself to compliment mine achievements!
-- **Porażka:** Fie, I was the one to be gobbled up by these very fangs...
+- **Pozyskanie Tożsamości:** Widziałżeś kiedy latarnię, co tak jasno lśni? Przy mym boku ciemność sama będzie przed nami uciekać!
+- **Poranne powitanie:** I dziś zbiorę energię! Czyż nie ciekawi cię, co lada chwila wydarzy się na tym cichym jeszcze korytarzu?
+- **Popołudniowe powitanie:** Pora obiadowa. Jam nie nazbyt głodna, ale… te małe ząbki wciąż się tu wiercą, hi, hi.
+- **Wieczorne powitanie:** Czyż nie teraz właśnie najpiękniej świeci latarnia?
+- **Rozmowa 1:** Mości Kierowniku, spójrz jeno! Czyż to nie dziw, że pośrodku korytarza kwitnie tak śliczny kwiat? Gdy go dotknąć, rusza się… drga…
+- **Rozmowa 2:** Teraz!!! Czyż nie słyszałeś alarmu o ucieczce Anomalii? Prędko, prędko, z drogi, teraz moja kolej!
+- **Rozmowa 3:** To futerko wielce grzeje. Ach, lecz zbyt długo go nie głaszcz, bo możesz stracić palec czy dwa, przeto lepiej uważaj…!
+- **Rozmowa po synchronizacji 1:** Mościa pani Outis (mów: pani szefowo!) ekhm, rzekła mi, że mam wielki talent do roli przynęty! Przeto gdy grozi niebezpieczeństwo, chowaj się za mną.
+- **Rozmowa po synchronizacji 2:** Gdy tak patrzeć na tę latarnię, czyż nie robi się ciepło na sercu i czyż nie zda się, że spotka nas samo dobro? Choć powiadają, że to nie miejsce, gdzie spotyka się samo dobro…
+- **Bezczynność:** Mości Kierowniku, gdzieś się podział? A jak latarnia pierwsza cię znajdzie w kryjówce i ugryzie?!
+- **Synchronizacja:** Nie mogę opanować uniesienia, Mości Kierowniku!!! Nie masz dziś więcej złoczyńców, których ta rycerka mogłaby poskromić?
+- **Wybór do składu:** Ja! Będę przednią przynętą!
+- **Wejście na etap:** Czas zabłysnąć!
+- **Wybór w walce:** Jest jeszcze coś do poskromienia?
+- **Rozpoczęcie ataku:** Schrupię cię na drobno!
+- **Przełamanie wroga:** Zaraz zostaniesz połknięty, czekaj jeno!
+- **Przełamanie:** To jeno chwila wahania.
+- **Pokonanie wroga:** Chrup, chrup.
+- **Własna śmierć:** Czy ja… zawsze świeciłam…
+- **Udana próba:** Wszak gdy iść za latarnią, ukaże się odpowiedź!
+- **Nieudana próba:** Odpowiedzi… nie ujrzałam.
+- **Zwycięstwo:** Czyż i dziś nie zabłysłam wspaniale?
+- **Zwycięstwo EX CLEAR:** Wszak połknęłam ich czysto! Oby pani Hod mnie pochwaliła!!!
+- **Porażka:** Snadź to ja… miałam zostać schrupana przez te zęby.
 
 ### 00 Zabójca Rodu Ostrza — Don Quixote
 
@@ -1002,30 +1002,30 @@ Sojusznik z najmniejszym [Oddech] zyskuje o 1 więcej Mocy [Oddech], gdy sam zys
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** The way of... Wine? Drinking etiquette? Forsooth, I am quite unacquainted with that subject. Kaugh, 't-tis quite bitter!
-- **Poranne powitanie:** Good morrow to thee! Though the weather may be quite dreary, hm~ This crisp smell of daybreak is quite pleasant, is it not? 'Tis the perfect time for a reconnaissance, indeed!
-- **Popołudniowe powitanie:** Ah, oft do I forgo a midday meal in favor of honing my skills with a blade. Forget that, for I must now narrate the events of my reconnaissance!
-- **Wieczorne powitanie:** Mm... I have heard tale of a culture that oft sups alongside an alcoholic beverage, indeed. Yet it ill-fits my temperament... I merely wish to gorge myself on slabs of meaty yukjeon(meat fritter)!
-- **Rozmowa 1:** I wish only to twirl and let my blade sing with abandon! Seldom did I expect me to be forced to learn 'the way of wine'...  ... P-prithee, do not let Lady Outis hear of my complaints!
-- **Rozmowa 2:** Sip from a bottle, sip from a cup... what difference does it make? It ends up in my gullet all the same. I am befuddled at why any would focus on a subject so irrelevant from the blade. Fie, I care not for such trifles. Thou must hear of the mischief the Kurokumo Clan is up to.
-- **Rozmowa 3:** Tis my belief that to cut something along the arc of my blade is much more satisfying than indulging in a succulent meal! The sensation of that slight resistance as the blade cuts through the mass... 'tis quite exhilarating, wouldst thou not agree?
-- **Rozmowa po synchronizacji 1:** I sensed that we may find ourselves a few unwelcome guests! I deduced it from the untimely stirring, indeed. 'Tis only right that no traveler graces the roads at this time. So I have righted all the wrongs.
-- **Rozmowa po synchronizacji 2:** To slice through the air as I train myself in the way of blades, and to hew the deserving ones as I walk the path... there is very little difference. If I were to make a distinction... mm, I must say, the only difference is the weight in my hands.
-- **Bezczynność:** 'Tis a moonlight most fair... Hath the battle left nicks in my blade...? Whew, not even a speck of dust remains on its edge.
-- **Synchronizacja:** Ah, 'twas naught but the noise outside. Wouldst thou mind if I should go on a little stroll to investigate?
-- **Wybór do składu:** Hm? Ah, give me but a moment—I must first swallow this...
-- **Wejście na etap:** I shall scurry there posthaste!
-- **Wybór w walce:** I am quite busy at the moment!
-- **Rozpoczęcie ataku:** How thrilling!
-- **Przełamanie wroga:** Hm? Aha, I must not have struck true...
-- **Przełamanie:** Uagh!
-- **Pokonanie wroga:** Ah, truly! 'Twas a flesh-splitting sensation!
-- **Własna śmierć:** Aah, haah... Forsooth, well did I expect to be... hewn... myself.
-- **Udana próba:** Heigh-ho! I have done it~!
-- **Nieudana próba:** Uh-ahm~ I-I suppose I have made a mistake...
-- **Zwycięstwo:** 'Twas naught but a quick jaunt indeed. Now I return with a lighter heart to... where Lady Outis awaits. Drat...
-- **Zwycięstwo EX CLEAR:** I have swung my blade with abandon! Ah, how refreshing, how exhilarating! Now, I may have enough patience to sit through such interminable lectures!
-- **Porażka:** A flaw in my techniques... I must have grown complacent. I shall persevere...
+- **Pozyskanie Tożsamości:** Sztuka picia… powiadasz? Jam się na tym nie zna. Khe, czemuż to takie gorzkie?!
+- **Poranne powitanie:** Dzień dobry! Choć wokół nieco ponuro, hmm~ czyż ta rześka woń nie jest przednia? I na zwiad wczesny ranek najsposobniejszy!
+- **Popołudniowe powitanie:** Za dnia długo szlifuję szermierkę, przeto zwykle nie jadam posiłku. Ale ważniejsze, co się zdarzyło na zwiadzie…
+- **Wieczorne powitanie:** Hm… Podobno nocą jada się przy trunku, lecz mnie to chyba nie w smak… Ja bym jeno najadła się do syta mięsnych placuszków!
+- **Rozmowa 1:** Ja bym chciała jeno machać mieczem do woli! Kto by pomyślał, że przyjdzie mi tu się uczyć, jak pić trunki… T-tylko niechaj to nie dojdzie do uszu mościej pani Outis!
+- **Rozmowa 2:** Z butelki czy z czarki, wychodzi na jedno, nieprawdaż? Czemuż tak się przywiązywać do czegoś innego niż miecz. Czy nie lepiej posłuchać, co knują te typy z Klanu Kurokumo?
+- **Rozmowa 3:** Wedle mnie ciąć coś po torze miecza to rzecz o wiele przyjemniejsza niż wyborny posiłek! Czyż opór, który czuć w dłoni, nie przyprawia o dreszcz?
+- **Rozmowa po synchronizacji 1:** Nie pora na przechodniów, a tu jakiś rwetes… I cóż? Nieproszeni goście! O tej porze nikt chodzić nie powinien, przeto zrobiłam, jak należy.
+- **Rozmowa po synchronizacji 2:** Ciąć powietrze, szlifując szermierkę, i ciąć to, co trzeba, przemierzając gościniec, niewiele się różni. Najwyżej… hm, ciężarem, który czuć w dłoni.
+- **Bezczynność:** Piękny księżyc… Czy miecz nie ucierpiał… Uff, ani pyłku.
+- **Synchronizacja:** Ach, na zewnątrz jakiś rwetes. Czy mogę na chwilę się przejść i rozejrzeć?
+- **Wybór do składu:** Hm? Chwileczkę, jeno to przełknę…
+- **Wejście na etap:** Już biegnę!
+- **Wybór w walce:** Jam nieco zajęta!
+- **Rozpoczęcie ataku:** Będzie uciecha!
+- **Przełamanie wroga:** Hm? Aha, cięcie poszło ukosem…
+- **Przełamanie:** Uaa!
+- **Pokonanie wroga:** Hm, czuć było, jak pewnie się rozpłatało!
+- **Własna śmierć:** Ach, ha… Tak, wiedziałam… że kiedyś… i mnie tak zetną.
+- **Udana próba:** Patrzaj! Udało mi się~
+- **Nieudana próba:** Y-yhm~ Czyżby nie tak to się robiło…
+- **Zwycięstwo:** Jakbym wyszła na krótką przechadzkę. Teraz wracam… a tam mościa pani Outis. Ojej~
+- **Zwycięstwo EX CLEAR:** Namachałam się mieczem do syta! Z tak rześkim i lekkim sercem nawet te nudne gadki wysłucham z uśmiechem!
+- **Porażka:** Widać szermierka ma skazę… Musiałam się bardzo rozleniwić. Będę ćwiczyć pilniej…
 
 ### 000 Poborca 3. klasy T Corp. — Don Quixote
 
@@ -1143,30 +1143,30 @@ Gdy 1 Sojusznik z najniższą Szybkością otrzymuje obrażenia od wrogów z [Dr
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Ahem~ Pray, pardon mine intrusion! I am a T Corp. Class 3 Employee of the Time Collections Agency! Thou must already be aware of our reason for visit, indeed?
-- **Poranne powitanie:** Good morrow. Ah, mayhap 'tis already time to prepare for a luncheon for thee? It grieveth me to see a slow, unhurried breakfast denied... I understand thy pain.
-- **Popołudniowe powitanie:** The best of the already wonderful list of employee benefits here at T Corp is, verily, the TT4 Protocol-activated sleeping pod! Heh heh... The device permits me to enjoy a lengthy six-hour slumber over lunch, though only thirty minutes may have passed in the T Corp. Daily Standard Time!
-- **Wieczorne powitanie:** Ah, thus approacheth the night. 'Tis quite mesmerizing, is it not? To watch as the beige sun creeps ever-closer to the horizon ere we depart from work... Though I admit 'tis a shame that, once we clock out of work, the beauty soon gives way to utter darkness.
-- **Rozmowa 1:** There are many who fail to pay their dues in Time Tax, not to mention those who are caught 'finding' time in unauthorized manners. Forsooth, we Collectors make sure to retrieve every debt that we are owed, with interest, so there is naught for thee to worry!
-- **Rozmowa 2:** T Corp. Employment also ensures that thou shalt be bestowed with this watch-and-identification! Pay heed to this little clockwork knob! Once I rotate this... I shall be bestowed with extra time to complete my missions!
-- **Rozmowa 3:** To be allowed residence within a Nest, as a feather of a Wing no less, is quite the glory! I cannot rightly ask for any other work as honorable as assisting a Wing to ensure the just flow of time in the City!
-- **Rozmowa po synchronizacji 1:** The nature of 'time' is like a body of viscous fluid, indeed. 'Twas my impression upon collecting time; it very much resembled a stream or fluid as I drew it!
-- **Rozmowa po synchronizacji 2:** Ah, thou wouldst like to know more of the clockwork machines I wear? 'Tis mine armor, an 'exoskeleton' for field missions. The safety of a collector must be guaranteed for a successful retrieval of time, no?
-- **Bezczynność:** Ah~ worry not thyself to keep me entertained! 'Tis only a brief moment for an employee of my Class. Go do whatever business it is that thou must see to, mind me not!
-- **Synchronizacja:** Commencing Time Collections. Watch thy distance, lest thine own time be siphoned.
-- **Wybór do składu:** A time defaulter, is it?! Get thine watches and collection pickaxes!
-- **Wejście na etap:** Commencing Collections, now.
-- **Wybór w walce:** No need to be hasty in thy speech! For I have all the ti— for I have a moderate sum of time in the world.
-- **Rozpoczęcie ataku:** It shall be done!
-- **Przełamanie wroga:** There is aught else to collect from thee! Breathe not thy final breath!
-- **Przełamanie:** Agh...!
-- **Pokonanie wroga:** Fie... target deceased. Collection status: inaccessible.
-- **Własna śmierć:** There is yet much time that must be collected...
-- **Udana próba:** Another quest, handily completed!
-- **Nieudana próba:** Aah... 'twas not the wisest use of my time...
-- **Zwycięstwo:** Mm, 'twas naught exceptional. Now that the necessary time has been collected, let us return.
-- **Zwycięstwo EX CLEAR:** Fie, I have collected more time than we were owed... Hm, yet... now that the defaulter has unfortunately perished, perchance it would be most just to return all of their remaining time to the T Corp. Time Vault, indeed!
-- **Porażka:** My time collections rate is beneath the baseline...? Ah, thus I am become failure, a fool who knows not how to make the best of her time...
+- **Pozyskanie Tożsamości:** Ekhm~ Wybacz najście. Jam jest pracownica 3. klasy T Corp., odpowiedzialna za pobór czasu. Wiesz zapewne, po com przyszła?
+- **Poranne powitanie:** Dzień dobry. Ach, u ciebie to już może pora obiadowa. Smutna to rzecz, nie móc nacieszyć się niespiesznym porankiem… Rozumiem cię.
+- **Popołudniowe powitanie:** Najwspanialszy ze wszystkich świadczeń T Corp.! Oto kapsuła sypialna z Protokołem TT4 na czas przerwy obiadowej! He, he… Choć według standardowej doby T Corp. mija ledwie trzydzieści minut, pozwala wyspać się spokojnie przez sześć godzin.
+- **Wieczorne powitanie:** Hm… Zbliża się noc. Czyż nie ma uroku w tym, by przed fajrantem patrzeć na tak leniwy, burawy zachód słońca? Szkoda jeno, że po wyjściu z pracy w okamgnieniu robi się czarno…
+- **Rozmowa 1:** Dłużników zalegających z podatkiem od czasu jest zaskakująco wielu. Przypadki, gdy ktoś zdobywa czas w niedozwolony sposób i zostaje przyłapany, są wręcz na porządku dziennym. Rzecz jasna, gdy zajmą się tym poborcy tacy jak my, wszystko wraca z odsetkami, przeto nie ma się czym martwić!
+- **Rozmowa 2:** Ten zegarek dostaje się przy wstąpieniu do T Corp.! Może służyć także za dowód tożsamości. Lecz najważniejsze! Gdy nakręcić tę maleńką sprężynkę z tyłu…! Otrzymuje się czas służbowy!
+- **Rozmowa 3:** Żyć w Gnieździe, i to jako pracownica Skrzydła, to zaszczyt i szczęście! Pomagać, by czas w Mieście płynął właściwym nurtem… czyż może być większa satysfakcja dla pióra Skrzydła?!
+- **Rozmowa po synchronizacji 1:** Czas jest niczym gęsta ciecz. Czuję to zwłaszcza, gdy przy poborze widzę, jak cały się wsysa.
+- **Rozmowa po synchronizacji 2:** Ach… pytasz o te zębate mechanizmy? To egzoszkielet, który wdziewam do pracy w terenie. Aby skutecznie odzyskać czas, trzeba wszak zapewnić bezpieczeństwo poborcy, nieprawdaż?
+- **Bezczynność:** Ach~ Nie zważaj na mnie! Choćbyś mnie zostawił samą, dla pracownicy mojej rangi to jeno krótka chwila. Zajmij się swoimi sprawami!
+- **Synchronizacja:** Przystępuję do poboru czasu. Zachowaj odstęp, by i twój czas nie został przypadkiem wessany.
+- **Wybór do składu:** Dłużnik czasowy! Zegarki w dłoń, kilofy poborcze w dłoń!
+- **Wejście na etap:** Przystępuję do poboru.
+- **Wybór w walce:** Mów powoli! Czasu mam w bród… no, może nie w bród, ale trochę mam.
+- **Rozpoczęcie ataku:** Spróbuję!
+- **Przełamanie wroga:** Zostało jeszcze do ściągnięcia, przeto nie waż się umierać!
+- **Przełamanie:** Ugh…
+- **Pokonanie wroga:** Ojej… Zgon dłużnika. Pobór niemożliwy.
+- **Własna śmierć:** A tyle czasu zostało jeszcze do odzyskania…
+- **Udana próba:** I to zadanie wykonałam z zapasem czasu!
+- **Nieudana próba:** Uuu, źle spożytkowałam czas…
+- **Zwycięstwo:** Ot, zwyczajna procedura poboru! Czas odzyskany co do sekundy, możemy wracać.
+- **Zwycięstwo EX CLEAR:** Ojej, ściągnęłam więcej czasu, niż należało… Hm, lecz skoro dłużnik dokonał żywota, słuszną rzeczą zda się przekazać pozostały czas do skarbca czasu T Corp.!
+- **Porażka:** Wskaźnik odzysku czasu poniżej normy… Źle spożytkowałam czas i oto zawiodłam…
 
 ### 000 Zarządca La Manchalandu — Don Quixote
 

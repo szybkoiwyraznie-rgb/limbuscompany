@@ -11,22 +11,22 @@ Wersja językowa: pl. Kolejność: `indeks_fabuly.json`.
 |   5 | Intervallo I: Hell’s Chicken                        |    11 |     655 | [05_intervallo_i_hells_chicken_PL.md](05_intervallo_i_hells_chicken_PL.md)                             |
 |   6 | Opowiadanie: Notatki Dantego                        |     3 |     234 | [06_opowiadanie_dantes_notes_PL.md](06_opowiadanie_dantes_notes_PL.md)                                 |
 |   7 | Canto IV: Niezmienny                                |    57 |    2599 | [07_canto_iv_the_unchanging_PL.md](07_canto_iv_the_unchanging_PL.md)                                   |
-|   8 | Intervallo II: M.O.R.Z.E.                           |    10 |     729 | [08_intervallo_ii_s_e_a_PL.md](08_intervallo_ii_s_e_a_PL.md)                                           |
-|   9 | Opowiadanie: O Pokojach za Tylnymi Drzwiami         |     2 |     205 | [09_opowiadanie_rooms_past_the_backdoor_PL.md](09_opowiadanie_rooms_past_the_backdoor_PL.md)           |
-|  10 | Canto V: Uznana za zło                              |    70 |    3746 | [10_canto_v_the_evil_defining_PL.md](10_canto_v_the_evil_defining_PL.md)                               |
-|  11 | Opowiadanie: Znacząca Zmiana                        |     1 |      79 | [11_opowiadanie_a_notable_change_PL.md](11_opowiadanie_a_notable_change_PL.md)                         |
-|  12 | Intervallo III: Cud w Dystrykcie 20                 |    13 |     846 | [12_intervallo_iii_miracle_in_district_20_PL.md](12_intervallo_iii_miracle_in_district_20_PL.md)       |
+|   8 | Intervallo II: M.O.R.Z.E.                           |    10 |     733 | [08_intervallo_ii_s_e_a_PL.md](08_intervallo_ii_s_e_a_PL.md)                                           |
+|   9 | Opowiadanie: O pokojach za Tylnymi Drzwiami         |     2 |     210 | [09_opowiadanie_rooms_past_the_backdoor_PL.md](09_opowiadanie_rooms_past_the_backdoor_PL.md)           |
+|  10 | Canto V: Uznana za zło                              |    70 |    3757 | [10_canto_v_the_evil_defining_PL.md](10_canto_v_the_evil_defining_PL.md)                               |
+|  11 | Opowiadanie: Znacząca zmiana                        |     1 |      80 | [11_opowiadanie_a_notable_change_PL.md](11_opowiadanie_a_notable_change_PL.md)                         |
+|  12 | Intervallo III: Cud w Dystrykcie 20                 |    13 |     849 | [12_intervallo_iii_miracle_in_district_20_PL.md](12_intervallo_iii_miracle_in_district_20_PL.md)       |
 |  13 | Opowiadanie: 2. Noc Walpurgii                       |     2 |     130 | [13_opowiadanie_the_2nd_walpurgis_night_PL.md](13_opowiadanie_the_2nd_walpurgis_night_PL.md)           |
-|  14 | Opowiadanie: Z powrotem do autobusu.                |     1 |      95 | [14_opowiadanie_back_to_the_bus_PL.md](14_opowiadanie_back_to_the_bus_PL.md)                           |
-|  15 | Intervallo III: Poświęcić ciało, by zmiażdżyć kości |    15 |     845 | [15_intervallo_iii_yield_my_flesh_to_claim_t_PL.md](15_intervallo_iii_yield_my_flesh_to_claim_t_PL.md) |
-|  16 | Opowiadanie: Poziomy Ryzyka i Numery Seryjne        |     1 |     162 | [16_opowiadanie_risk_levels_classifications_PL.md](16_opowiadanie_risk_levels_classifications_PL.md)   |
-|  17 | Canto VI: Rozdarty                                  |    64 |    3244 | [17_canto_vi_the_heartbreaking_PL.md](17_canto_vi_the_heartbreaking_PL.md)                             |
+|  14 | Opowiadanie: Znowu do autobusu.                     |     1 |      97 | [14_opowiadanie_back_to_the_bus_PL.md](14_opowiadanie_back_to_the_bus_PL.md)                           |
+|  15 | Intervallo III: Poświęcić ciało, by zmiażdżyć kości |    15 |     848 | [15_intervallo_iii_yield_my_flesh_to_claim_t_PL.md](15_intervallo_iii_yield_my_flesh_to_claim_t_PL.md) |
+|  16 | Opowiadanie: Klasy zagrożenia i numery seryjne      |     1 |     162 | [16_opowiadanie_risk_levels_classifications_PL.md](16_opowiadanie_risk_levels_classifications_PL.md)   |
+|  17 | Canto VI: Rozdarty                                  |    64 |    3254 | [17_canto_vi_the_heartbreaking_PL.md](17_canto_vi_the_heartbreaking_PL.md)                             |
 |  18 | Opowiadanie: 3. Noc Walpurgii                       |     2 |     103 | [18_opowiadanie_the_3rd_walpurgis_night_PL.md](18_opowiadanie_the_3rd_walpurgis_night_PL.md)           |
-|  19 | Intervallo IV: Czas zabijania czasu                 |    19 |    1307 | [19_intervallo_iv_timekilling_time_PL.md](19_intervallo_iv_timekilling_time_PL.md)                     |
-|  20 | Opowiadanie: Znajomy Alarm                          |     1 |     163 | [20_opowiadanie_a_familiar_siren_PL.md](20_opowiadanie_a_familiar_siren_PL.md)                         |
-|  21 | Intervallo IV: Morderstwo w Warp Expressie          |    15 |    1291 | [21_intervallo_iv_murder_on_the_warp_express_PL.md](21_intervallo_iv_murder_on_the_warp_express_PL.md) |
+|  19 | Intervallo IV: Czas zabijania czasu                 |    19 |    1315 | [19_intervallo_iv_timekilling_time_PL.md](19_intervallo_iv_timekilling_time_PL.md)                     |
+|  20 | Opowiadanie: Znajomy alarm                          |     1 |     163 | [20_opowiadanie_a_familiar_siren_PL.md](20_opowiadanie_a_familiar_siren_PL.md)                         |
+|  21 | Intervallo IV: Morderstwo w Warp Expressie          |    15 |    1294 | [21_intervallo_iv_murder_on_the_warp_express_PL.md](21_intervallo_iv_murder_on_the_warp_express_PL.md) |
 |  22 | Opowiadanie: 4. Noc Walpurgii                       |     2 |     155 | [22_opowiadanie_the_4th_walpurgis_night_PL.md](22_opowiadanie_the_4th_walpurgis_night_PL.md)           |
-|  23 | Canto VII: Przebudzona                              |    66 |    3799 | [23_canto_vii_the_dream_ending_PL.md](23_canto_vii_the_dream_ending_PL.md)                             |
+|  23 | Canto VII: Przebudzona                              |    66 |    3804 | [23_canto_vii_the_dream_ending_PL.md](23_canto_vii_the_dream_ending_PL.md)                             |
 |  24 | Opowiadanie: Piąta Noc Walpurgii                    |     2 |     160 | [24_opowiadanie_the_5th_walpurgis_night_PL.md](24_opowiadanie_the_5th_walpurgis_night_PL.md)           |
 |  25 | Intervallo V: Okresowe badania LCB                  |    23 |    1333 | [25_intervallo_v_lcb_regular_check_up_PL.md](25_intervallo_v_lcb_regular_check_up_PL.md)               |
 |  26 | Intervallo V: Nocne zamiatanie                      |    19 |    1393 | [26_intervallo_v_nocturnal_sweeping_PL.md](26_intervallo_v_nocturnal_sweeping_PL.md)                   |

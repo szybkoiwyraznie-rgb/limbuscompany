@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Zostali ci już tylko marni marynarze, co?",
+      "kr_sha256": "dc4f216cbb05f723e635e628125327bdaf6e0b9df22c2d463360815653d01108",
+      "en_sha256": "7f20b416e333ab73331f2878435502862bd93c563b4ff9d26dfad317e96f785a"
+    },
+    "dataList[id=10].content": {
+      "pl": "Jak trafi porządnie, nie zostanie nawet kość do pozbierania. To wojownik. Hu, hu…",
+      "kr_sha256": "6dfc5fcf0618cb1f9dd0796882e79d52b8f6a6eab1724f940ea534db5544b48f",
+      "en_sha256": "9b67b602fe88d91e2dd696272552c9af5f5e5cdca7003501f48278554361b1cc"
+    },
+    "dataList[id=11].content": {
+      "pl": "Ej! Nie chichocz, jak gadasz takie rzeczy! Ciarki mnie przechodzą…",
+      "kr_sha256": "636230962a5a7f7fa42eb698b872240693c6e6afd61c6701bf1cb161fc5f2de1",
+      "en_sha256": "207f462f1629bbdaf9f1224f8ceb328cbc2ea9c477c9296d85bc514ae138d58c"
+    },
+    "dataList[id=1].content": {
+      "pl": "…!",
+      "kr_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd",
+      "en_sha256": "6e5a9ede8578cae74b171558ddf42fe374d14f82c058c8db044178247836c2dd"
+    },
+    "dataList[id=2].content": {
+      "pl": "Ishmael błyskawicznie uskoczyła w bok i w miejscu, gdzie stała, wbił się harpun.",
+      "kr_sha256": "4ae14d95083269609591ca4eb267af261a7b8bd58eb712f938b007b844278388",
+      "en_sha256": "716bffe44d76ef0d3e49f3bebb1e3bf9318d3e827827d66b2f8f0df9fe035ae1"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kto znowu…",
+      "kr_sha256": "b285dce13eb67f98919516093f8d0598067771970432e7ae86b99acc52d8ff1b",
+      "en_sha256": "363ebe3c12a798fe36b651b0fa6d22259a974366961fe495ab23034147724860"
+    },
+    "dataList[id=4].content": {
+      "pl": "Marynarze z mojego statku są wierni jak nikt.",
+      "kr_sha256": "2566840749cc9e14bb5642790d9db9672e3afad8ac0d824bb72bd6bc16727441",
+      "en_sha256": "5c89e330b1c039da7606659508477dd55a30a4043dd31f18bd4cafc04079b7a6"
+    },
+    "dataList[id=5].content": {
+      "pl": "A ten tutaj to najlepszy harpunnik na świecie.",
+      "kr_sha256": "8dc7dfc207e3117a70aed7043f4d7b520dac40689431aee85c8d451d320d1fa0",
+      "en_sha256": "797a3386d13b74f2dbeeab8cbc5751a49fb173ecc550dcd4a936c8041605bd9d"
+    },
+    "dataList[id=6].content": {
+      "pl": "Czyż więc atak na mnie, tu, na moim terenie, nie jest zwykłym samobójstwem?",
+      "kr_sha256": "7e99b2a311e38ac10919253268da59112dddb36a773aa4fda0e31adc0291bb5b",
+      "en_sha256": "b6440ff376b8f09f64c4537a97f66a8656c12b72af0779670f7f91f999a49c9b"
+    },
+    "dataList[id=7].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=8].content": {
+      "pl": "Do walki wtargnął marynarz w dziwacznej masce.",
+      "kr_sha256": "1cfb62c8a2b457ed0b3944761ae928e6670a3941dbd533ac38803bd7f2707e29",
+      "en_sha256": "c38f1a078a42e9a270b26be799f5a142e631e5417744a43994914b87798acc9f"
+    },
+    "dataList[id=9].content": {
+      "pl": "Cholera… Patrzcie, jaki wielki harpun.",
+      "kr_sha256": "0e6956fceff7d294c799e3997b5d95e89060d0ae7cc05c3351eab4c7ed8b518a",
+      "en_sha256": "9dd7197bb22d7dfaa50d5c1d289d0156e70fef8c47091e00e8fc14fcb6c5f957"
+    }
+  }
+}

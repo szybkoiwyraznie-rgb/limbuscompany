@@ -4,7 +4,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 ## Część: Część `91-9`
 
-### Etap 2 · Urzędnik Zarządu Czasu
+### Etap 2 · Pracownik Biura Zarządzania Czasem
 
 - **Fala 1:** Poborca 2. klasy T Corp. ×2 (poz. 40); Poborca 3. klasy T Corp. - Likwidacja ×3 (poz. 40)
 
@@ -104,7 +104,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Pożyczony czas** — na początku walki: zyskuje +4 Licznika [Pożyczony czas T Corp.]
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 6 · Liga Białych Szalików
+### Etap 6 · Liga białych szalików
 
 - **Fala 1:** Gwałtowny jurodiwy ×4 (poz. 41); Bystry jurodiwy ×1 (poz. 41)
 
@@ -204,19 +204,19 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 
-### Etap 7 · Cofający się Zegar
+### Etap 7 · Cofający zegar
 
 - **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 42); Bystry jurodiwy ×2 (poz. 42)
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-### Etap 8 · Urwany Trop
+### Etap 8 · Zaginiony trop
 
 - **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 42); Bystry jurodiwy ×2 (poz. 42); Gwałtowny jurodiwy ×1 (poz. 42) (wsparcie); Bystry jurodiwy ×1 (poz. 42) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 42) (wsparcie); Bystry jurodiwy ×1 (poz. 42) (wsparcie); Bystry jurodiwy ×1 (poz. 42) (wsparcie)
 
 *Opis przy wcześniejszym spotkaniu: Gwałtowny jurodiwy, Bystry jurodiwy.*
 
-### Etap 9 · Umierający Detektyw
+### Etap 9 · Umierający detektyw
 
 - **Fala 1:** Gwałtowny jurodiwy ×3 (poz. 43); Bystry jurodiwy ×2 (poz. 43); Gwałtowny jurodiwy ×1 (poz. 43) (wsparcie); Bystry jurodiwy ×1 (poz. 43) (wsparcie); Gwałtowny jurodiwy ×1 (poz. 43) (wsparcie); Bystry jurodiwy ×1 (poz. 43) (wsparcie); Bystry jurodiwy ×1 (poz. 43) (wsparcie)
 
@@ -705,13 +705,13 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 - **Dla wspólnoty czasu** — na początku tury wszystkie Części zyskują 5 [Ochrona].
 - **Najpierw jego czas!** — przy 60% HP lub mniej, [Wspólny Wydatek Czasu] zamienia się w [Konflikt Wewnętrzny].
 
-### Etap 14 · Wieża Zegarowa Strachu
+### Etap 14 · Wieża zegarowa strachu
 
 - **Fala 1:** Rozpruwacz Czasu ×1 (poz. 45)
 
 *Opis przy wcześniejszym spotkaniu: Rozpruwacz Czasu.*
 
-### Etap 15 · Ostatnia Sprawa
+### Etap 15 · Ostatnia sprawa
 
 **Rozdz. 6.5 — Loch Czasu zabijania czasu — walki i wydarzenia**
 

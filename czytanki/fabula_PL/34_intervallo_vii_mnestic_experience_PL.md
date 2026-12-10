@@ -2,7 +2,7 @@
 
 *rok 985-03 · N Corp. · Dystrykt 14*
 
-> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 18 scen(y) w tej Czytance to jeszcze wersja angielska.
+> **Uwaga dla czytelnika:** tekst w wersji polskiej; kolejność scen według Teatru Opowieści i tabel etapów gry (`wiedza/indeks_fabuly.json`). Sceny bez przekładu pozostają w oryginale (angielskim). 13 scen(y) w tej Czytance to jeszcze wersja angielska.
 
 ## Sceny fabularne
 
@@ -14,7 +14,7 @@
 **Faust:** ... te.
 No, Heathcliff's been in the vanguard for too long. I should pull him back and let him—
 
-#### Dante's Room
+#### Pokój Dantego
 
 **Faust:** Dante.
 **Dante:** ... Huh? Oh, sorry. Did you say something?
@@ -1407,7 +1407,7 @@ With a sigh, Kim shook his head and joined us, dragging his feet all the while.
 
 *"If that's how everyone's been living, then my life... my photographs too..."*
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Dante:** So this is S corp., too... right?
 **Yi Sang:** It is... reminiscent of my homeland, but the sights are much too hideous compared to what rests in my memories.
@@ -1451,7 +1451,7 @@ There was a figure standing tall next to the building, staring defiantly up towa
 **Im Gyeong-eop:** .......
 **Kim w Bambusowym Kapeluszu:** Why, am I "out of line," as they say?
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Ishmael:** ... You two *are* friends, right?
 **Kim w Bambusowym Kapeluszu:** This was our first meeting. So no, not at that precise moment.
@@ -1483,7 +1483,7 @@ There was a figure standing tall next to the building, staring defiantly up towa
 **Im Gyeong-eop:** I've been watching you from a distance for a while now, and...
 **Kim w Bambusowym Kapeluszu:** Really? Stalking someone's not very principled of you.
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Heathcliff:** ... You sure she didn't give you a good wallop after that?
 **Kim w Bambusowym Kapeluszu:** No. Truly a mystery, isn't it?
@@ -1540,7 +1540,7 @@ There was a figure standing tall next to the building, staring defiantly up towa
 **Im Gyeong-eop:** Return to this choga when you're human again. I'll buy you a drink as thanks.
 **Kim w Bambusowym Kapeluszu:** ... Hah!
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Kim w Bambusowym Kapeluszu:** She's a funny one, hmm?
 **Aeng-du:** Mentor, then this "fellow" you had often mentioned fondly was—
@@ -1701,7 +1701,7 @@ The vile wretch leaned down next to my ear, and whispered:
 **Im Gyeong-eop:** But I'm just hoping that the currents of the river will someday bring you back to S Corp., that's all.
 **Kim w Bambusowym Kapeluszu:** .......
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Kim w Bambusowym Kapeluszu:** ... Though I had left the rigged game, my records afterward weren't stellar. The laying of the stones on my board was always full of holes and mistakes.
 **Kim w Bambusowym Kapeluszu:** I joined the Blade Lineage, became their Mentor, dragged them into the Library... until eventually, I cut down those who had placed their faith in me. Self-defeating move after self-defeating move.
@@ -1765,7 +1765,7 @@ Like the projections of Kim's darkening fathoms...
 
 *— W trakcie walki —*
 
-#### Mirror Dungeon of the Fathoms
+#### Loch Lustra wyobrażeń
 
 **Kim w Bambusowym Kapeluszu:** She's not as powerful as I recall—yet weighed down by the Brand, I am not so far ahead or behind.
 **Ishmael:** I don't know... I think you're doing pretty well.

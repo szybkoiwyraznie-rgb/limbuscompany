@@ -1,0 +1,424 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ej, twoja opaska…!",
+      "kr_sha256": "5b28e95dbf1f0b2ff7f388eb10f23bfb520b9715458e3c5c9ac7c2693389d163",
+      "en_sha256": "decdc1ad854abacf4d5e848a81a7ad2e3c2b5a24469a1b547a2c0e1ea1fe0a57"
+    },
+    "dataList[id=10].content": {
+      "pl": "Tak, to nie takie trudne, jak się wydaje.",
+      "kr_sha256": "6dac56502cebfc43ace4d378d10eabbe593c6efa2c62c1810e4400fb48b69f54",
+      "en_sha256": "66315f6122930d5f97cfcbbd32d62501eb366025c8202c41764d3217229924ec"
+    },
+    "dataList[id=11].content": {
+      "pl": "Na haku kołysało się truchło wieloryba, które okropnie cuchnęło.",
+      "kr_sha256": "ca0f9dc15a884d9951a6c99eefbc7ee108f87dbc78e2123fcee078801eb56efe",
+      "en_sha256": "f9ef3e2c1d30b638ba905f7f29e04d10352f219bb17a0b6687c4d881b2ec9ea1"
+    },
+    "dataList[id=12].content": {
+      "pl": "Im ktoś drobniejszy i zwinniejszy, tym łatwiej mu idzie.",
+      "kr_sha256": "f2c01eff8f138f79febd3cf759a2a8ffce71ce11c4edff00a77b8d6820288a4e",
+      "en_sha256": "ac1be3fbae353d16d18333d7b581e7e9b39b311741d7917572ad6c04c95e7844"
+    },
+    "dataList[id=13].content": {
+      "pl": "Ja nie jestem aż taka drobna…",
+      "kr_sha256": "f1cf3c1e86349cda6949942d14abb5cb900df6536fe9ee1dc27191d04c528d2b",
+      "en_sha256": "56660e61fcd789956e51f903b58bf3d798c8546fb6d2a26ceb090753ddb21ba4"
+    },
+    "dataList[id=14].content": {
+      "pl": "Takie roboty zawsze odwalają nowicjusze! Mniej gadania, więcej roboty, właź!",
+      "kr_sha256": "fc6ca92228b7341c41d37b6df08aa48fd8cdc05d6e71c4b53346939c7f34a7f1",
+      "en_sha256": "db7cf35804b61b011b3d510a8ce313ff9ddf07c35ae271e7091659150a4bc0bd"
+    },
+    "dataList[id=15].content": {
+      "pl": "Złowienie wieloryba wcale nie kończyło pracy.",
+      "kr_sha256": "411350a68d26aec67f73f4944613ecea778ac87014a475f90f5afbca0b976090",
+      "en_sha256": "e64a69bffb6308522d1f405aaa958e7fb73e11f3bdbda606a26882582e5f9859"
+    },
+    "dataList[id=16].content": {
+      "pl": "Do zadań wielorybnika należało też wybieranie i przenoszenie ogromnych ilości tranu z jego wnętrza.",
+      "kr_sha256": "f0f9d391dd5b91af1a4df87f595863a40000008ab5d41671aa696019fb0c571a",
+      "en_sha256": "d041715ad5cd900730250a453493415b5ed5fb063c7c7866fb28fb159419be1b"
+    },
+    "dataList[id=17].content": {
+      "pl": "Ale… skąd mam wiedzieć, co tam w środku jest…?",
+      "kr_sha256": "ad5d80a07c354ab5eac45ae2721dcf4223d4c596acd880c8a4de72ab838d39ea",
+      "en_sha256": "e1ff1826eb4271829b1838efea4afe93282291f6a43e160991486244c68934f7"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ech, ciężko z tobą. Tran, a co ma być! Dzięki niemu mamy ciepło i pełne brzuchy!",
+      "kr_sha256": "0f7f617c0ce946527062ae9f58e7abd55013a3f484ec9ce1fc530279a251014d",
+      "en_sha256": "b480082cf049f004e584c0cb3ab8ae033aaa798a761b5cfbf71ee58e3fcf38e7"
+    },
+    "dataList[id=19].content": {
+      "pl": "Marynarz imieniem Stubb był drugim oficerem i niemal zawsze chodził rozdrażniony.",
+      "kr_sha256": "b91925610c16cc6085d962b675a6ec7dca4ddf169db56b9c8d8ffcfedf78e62b",
+      "en_sha256": "7b29b2b1091cfdbf1572eb903ebb83442beaa5803d31ce4eea37aacbd26876f2"
+    },
+    "dataList[id=1].content": {
+      "pl": "Cała uwalana krwią. Jak z jakiegoś horroru…",
+      "kr_sha256": "2c327e5baf79051612b30a0992074a9d4bc43038a7cb178266e312be9230fc0f",
+      "en_sha256": "0d17b5b7beceea13f0bb2256f98bbd22cff46d2948f87f8db6a7b4aa3a840342"
+    },
+    "dataList[id=20].content": {
+      "pl": "Ja…",
+      "kr_sha256": "ed60b07ffbe32911f2b60b971b6908f7ae9601a94f0cf95d4133ae241a403840",
+      "en_sha256": "fc7ed7b68999fdae4a99b38a1554db08f6835cb60bb3ce062649fd33935219dd"
+    },
+    "dataList[id=21].content": {
+      "pl": "Nie wejdę tam, w tę bezdenną otchłań, mając tylko linkę, którą przetnie jedno muśnięcie ostrza…",
+      "kr_sha256": "5c94580cdedb886e2b3405329158a09fe0eb105a63a8de9e4533a467c2c2d1b5",
+      "en_sha256": "e6bb2e596fe57cb6ccaa1908672be29e581eef6ccde95e352e189aa9d875cb83"
+    },
+    "dataList[id=22].content": {
+      "pl": "Te słowa miałam już na końcu języka, gdy…",
+      "kr_sha256": "42153c4da9dabf41c5feca4b9738a40acbb03674782c1a6e28b1a9822b3f4657",
+      "en_sha256": "76dc2a633a1d1fac65872aa28e70390f8732d891019363b4dcc8fbc2664e54f7"
+    },
+    "dataList[id=23].content": {
+      "pl": "…",
+      "kr_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521",
+      "en_sha256": "7e428bfac963e979a36c34565ac48fb5ecee5c830adfb7369fe7ce653be4c521"
+    },
+    "dataList[id=24].content": {
+      "pl": "Co ty… robisz?",
+      "kr_sha256": "5be748a5d3101fcf2eca5c320c5bba2d604f7dffc9c7da328b34680dfed3bfd4",
+      "en_sha256": "eccf8f150520093884960e0dd6e7d51d3f25569b691400f37ec73f02dc69b9bf"
+    },
+    "dataList[id=25].content": {
+      "pl": "Przywiąż. Twoją linę. Do mojego pasa.",
+      "kr_sha256": "17994946175b50138e877c4e22f0ec75f205974b8838335f3ecc2758062b549d",
+      "en_sha256": "d24207a112d1a8d71d85884c76c578491573aa541aebb2b676fc7de114c02ef5"
+    },
+    "dataList[id=26].content": {
+      "pl": "Cz… czemu?",
+      "kr_sha256": "4efc0866977ad1eea87ec053375f756450727ed029794e71d0a36414dd9f73c9",
+      "en_sha256": "d280a1522f705e5cca482df7795bafd644faa04cbe51db610f3a12b1bd433915"
+    },
+    "dataList[id=27].content": {
+      "pl": "Jak tak przywiążesz. Jak spadniesz. Ja też spadnę.",
+      "kr_sha256": "07c2ea4abaa521992eb7a3373ebee4577d7765d2dc53bc73ed429890aca591b6",
+      "en_sha256": "f9f23b37fd8c015b33c9dc27d050bae2e1f8e75e3527be358305f14c97efb100"
+    },
+    "dataList[id=28].content": {
+      "pl": "Jedno ciało. Żebyśmy były.",
+      "kr_sha256": "fb12a3a0f89d91cbf08c7c533535680f153a9c820850fc80561316a8b6c9e497",
+      "en_sha256": "93b62d928cf8afcc91e257fae9b20def89be1f40fbf6f9b3238c70c34688574c"
+    },
+    "dataList[id=29].content": {
+      "pl": "Te niezdarne zdania, w których tyle brakowało, dziwnie mnie uspokoiły.",
+      "kr_sha256": "cff67ac647a58f4c8db52ea2303295a32a65941c2341d30735694acfa800583d",
+      "en_sha256": "3c3ca11584fac3092db6839285a51eba6440ea88f90883e8e7f935e2d326968a"
+    },
+    "dataList[id=2].content": {
+      "pl": "Spłuczę wodą i od razu zejdzie.",
+      "kr_sha256": "9b5164d30449d4bea37d05bbe5ceb20109d4fc5b42a22acbca0dc2a869a3f0c3",
+      "en_sha256": "997e378f85ff8e5da9a3c4cb510c8bfac1482beb34efc2d1d17145ec8b218158"
+    },
+    "dataList[id=30].content": {
+      "pl": "Jedno ciało, czyli…",
+      "kr_sha256": "84a75e7555f79e53b3e7ec7ad3cb0cf72a9204562cc4e1eac6f993850c35fe59",
+      "en_sha256": "f0357a7e5698ef01e48aa52cafbaea836d47592160533f1f64532e95488e5765"
+    },
+    "dataList[id=31].content": {
+      "pl": "…że jest ktoś, kto mnie złapie, gdy spadnę, a zarazem,",
+      "kr_sha256": "7af49e7f00e405624595a67b1fc84f54941d126c5f399973a85d5502ccf7600d",
+      "en_sha256": "09954635c361f6f4ae429f249624d32c0d11b42ddbe6c4bbe915c69e61ffa4a9"
+    },
+    "dataList[id=32].content": {
+      "pl": "ktoś, kto będzie patrzył, jak spadam.",
+      "kr_sha256": "d1614eb20655d1911afa65ea239e48f457a0e010d34cf263089ab79e6dd57cb0",
+      "en_sha256": "189fdf90b8aa51209b4227c173262b961863a12964f54a18239ad26879e90bd5"
+    },
+    "dataList[id=33].content": {
+      "pl": "I tak jeden koniec liny był przywiązany do pasa Queequeg, a drugi do mnie.",
+      "kr_sha256": "413be81d53ceecbe1c4d182c8deb2bc7885bdeb09929670e5f509ed86dd449f5",
+      "en_sha256": "52dc450e28aa075d58623f949742e6a2135cdc58178c1f4b1f0e1e3eb41a4241"
+    },
+    "dataList[id=34].content": {
+      "pl": "Co… co…?",
+      "kr_sha256": "6ba7326b733dff6c17ece595765f615591e5434399990ece5604e7645eb4840c",
+      "en_sha256": "8b9ba18d19d38350bd9318a74d352ebd356949f06812342bc07dcd30a985ef05"
+    },
+    "dataList[id=35].content": {
+      "pl": "Ledwo to pomyślałam, a tu taki numer, aż trudno uwierzyć.",
+      "kr_sha256": "f6ce319da4a2f6bc915f7597068e4892f79b81f04a114253633581986fdd24f3",
+      "en_sha256": "58a054a787a5e4e73b81fb00fa01f7153829a60bc1a7820dcfabf760f6a594f9"
+    },
+    "dataList[id=36].content": {
+      "pl": "Lina była za krótka i jak na złość pękła…",
+      "kr_sha256": "e864b6a9081ca313babbf4ab867faa7d2533ac512ce30f30de35771b1f799c07",
+      "en_sha256": "d146f95b6145bff8195acf1ba4bea883b8002f1b7c78777650873861574e9750"
+    },
+    "dataList[id=37].content": {
+      "pl": "…a ja runęłam w trzewia tej jamy pełnej tranu.",
+      "kr_sha256": "c70e35a7a5de55c2f232587712b1da21617c1a32519286fdf8372e8a33ecb495",
+      "en_sha256": "7bca438c014a42cb2e730e32999ab187a8e1a234d95114f8c8d9710fd7bd59ef"
+    },
+    "dataList[id=38].content": {
+      "pl": "Khe… khaa…",
+      "kr_sha256": "f139944f56aaf6822a9771b35beb44b731080025819787d45bda5cf7356cc070",
+      "en_sha256": "6941a334aab4891bf74e965445694417f772506c433f05fb9b9197ed9c13369f"
+    },
+    "dataList[id=39].content": {
+      "pl": "Trudniejsza do zniesienia niż wszelkie wnętrzności, organy, tran i resztki była ciemność, w której nie widziałam nic.",
+      "kr_sha256": "f8312358dc8499700a0389de9426cb6e0da472397db8b203ebfd85bb93a22f5b",
+      "en_sha256": "bd2b02394a010190fe3b3ea2eb0d3b1b58966f8c6db8a22d4a535a1951060283"
+    },
+    "dataList[id=3].content": {
+      "pl": "Twoja opaska. Znajoma.",
+      "kr_sha256": "57ee577996748c3a10a3d2f10f04ef9cecc8edcbf445ed3842806ce5c8eb359f",
+      "en_sha256": "55bab788f4ec55e73fd6f37f4bb19e4f08f5073b07d9087527e713c631b5dfee"
+    },
+    "dataList[id=40].content": {
+      "pl": "Mmf, mmf!",
+      "kr_sha256": "59879ffd9ae99304855db61a44ea00f96d3c58dd4ca21c592314a07d071eeafc",
+      "en_sha256": "7228b2bf9c999c11aa75e3f5094d2879690fa4af50628fcb695ef96bc96ee199"
+    },
+    "dataList[id=41].content": {
+      "pl": "Wielorybi tran drga, dudni i wydaje dźwięki.",
+      "kr_sha256": "507e0846ba2014fce8e559101e1d09b033f6cc7ac03e6aa25d64b08aad207f2d",
+      "en_sha256": "c56279c79ddbca5b85e1e99d497ee0dba6588d350032d96f243bd022d7dd40ab"
+    },
+    "dataList[id=42].content": {
+      "pl": "Mówi się, że drgający tran próbuje ze wszystkim złączyć się w jedno.",
+      "kr_sha256": "531eb904036c917845ad93a5e158784bf44b0eb2f43de69aad0f36b80ed36085",
+      "en_sha256": "0c412e8e719e2a258774633fd0c31e277a27bb687aac8e42d193aac3ac7d2b5e"
+    },
+    "dataList[id=43].content": {
+      "pl": "Niektórzy mówią o tym niezrozumiałym miejskim żargonem: wiązanie ultradrgań, częstotliwość, kamertony rezonansowe, które się z tego robi, ich fale i paliwo…",
+      "kr_sha256": "1fe766e396479558b6d1b31062b1d871aab7429df7847d79145858cacc66a7d0",
+      "en_sha256": "65ccc588bfa8cbba19c8e7273490109d657a0762efe9062f0dd878908498daf4"
+    },
+    "dataList[id=44].content": {
+      "pl": "Koniec końców tran, który wypełnia wieloryba, przywłaszcza sobie wszystko i wszystko oblepia.",
+      "kr_sha256": "761c328015704664b54f3748a99a9b1c963b88d10080208af50b2c7ebc5d96dd",
+      "en_sha256": "d022860c0e687fb5632042e6135d37ad9d0999fb37d76dfd834a4f105d0b1e41"
+    },
+    "dataList[id=45].content": {
+      "pl": "Kogo oblepi tran żywego wieloryba, ten staje się syreną tego wieloryba.",
+      "kr_sha256": "e465d7b12dd64a6e93b27d54551598caa7eef5ae044993987dfbaba636017473",
+      "en_sha256": "e75c73974326fc976014ea0c97b7ad355d7dfc450b6b0f9ea349230b6bb50286"
+    },
+    "dataList[id=46].content": {
+      "pl": "A kto wpadnie w tran martwego wieloryba, większego od niego, ten podobno blaknie, powoli się rozpuszcza i rozpływa.",
+      "kr_sha256": "a59d00e8c2becb11b3fe032c1dc3b1298160310e00a0883df0cd02c4da3c2641",
+      "en_sha256": "c1d3cf65b7c8c42fe02386f3518c93d0cafef303d31b67f44106da1e4fd74f57"
+    },
+    "dataList[id=47].content": {
+      "pl": "…Ha, ha… haa…",
+      "kr_sha256": "835cd0e42aa587599e885deee35daec61c277cf6444abf1a4d7dee7adae5e0fe",
+      "en_sha256": "2df24ea69c05d65cf7176b8838d623ea15d33709947b22df85330c56001a4b3d"
+    },
+    "dataList[id=48].content": {
+      "pl": "Wtedy…",
+      "kr_sha256": "84059d0b511c2779ae3bf4708e728bd8a51ba1c47b894decaa7898262223eba5",
+      "en_sha256": "391a2d8ca9e9b0f8f6c6c083de5a3b57ef8c3656d687209edd38793b076da2d8"
+    },
+    "dataList[id=49].content": {
+      "pl": "…zrozumiałam, jaka jestem mała, krucha i nic nieznacząca.",
+      "kr_sha256": "01a9f7ebe81cbb5fdcf3d29bb123a733f39e133ca2d922c2b98d18122641b4e3",
+      "en_sha256": "875a05afff90931187c1f475e413473f053eefe01eaf0fe552b40b8a0dd17a3c"
+    },
+    "dataList[id=4].content": {
+      "pl": "Znajomy węzeł. Węzeł Rozpaczy.",
+      "kr_sha256": "7109cd007b5c52326719040a6b9f9316f8931070e959b2b25601bb9e56e37a47",
+      "en_sha256": "2c966b00997bdcd37ff6be40c938a140e8b3141126eab0ef086cd0f2cfacb993"
+    },
+    "dataList[id=50].content": {
+      "pl": "Może wieloryby po prostu były samotne.",
+      "kr_sha256": "4e57208744ffabcce39d942f04ee1183d5ee77f62b328e59224bded00a2040a4",
+      "en_sha256": "98e4b882f873e86c1921108000dfa659ba03850fc9c348ee777f0b47d52ee52a"
+    },
+    "dataList[id=51].content": {
+      "pl": "I dlatego noszą w sobie tran, który zmienia wszystko w coś takiego jak one.",
+      "kr_sha256": "8de07102ba8aa067a1acda5778da4bca8a4523480b1327b6ff494e48a5693e91",
+      "en_sha256": "7fd904055d1d4f128990275a2ba8c27ed0348d46221bbe68ec7f70a7181de94a"
+    },
+    "dataList[id=52].content": {
+      "pl": "Może ludzie też…",
+      "kr_sha256": "8e0404c30a4068d5d5cc2fe317800e3a9bd27c9367b0f2e1e1604938ee05616e",
+      "en_sha256": "fc70f3537e18042f52ad9b3ff6ee92b69ac162837602be64b551c2f20ba3151b"
+    },
+    "dataList[id=53].content": {
+      "pl": "…z samotności próbują jakoś pomalować i wypełnić sobą coś, kogoś…",
+      "kr_sha256": "df7b2d0a1bbf5504ee32df606fe83e392ba0e0ccc4c7fb7478187070c177f4f8",
+      "en_sha256": "89371b13904dc3dc6d274658767e4e905404f69b2728b928a4e1c0fecdbb5afe"
+    },
+    "dataList[id=54].content": {
+      "pl": "A ja nawet nie wiem, czym jestem wypełniona. Jak miałabym kogokolwiek sobą malować i wypełniać…",
+      "kr_sha256": "7a77ec22efedcb78575e45d254afc505d72a3a73f3368406f38d8549744f15e0",
+      "en_sha256": "92426c6b4f4ae75d26fd8fb47177fd2788af0711cc213cd6404d0d12dad4e2c2"
+    },
+    "dataList[id=55].content": {
+      "pl": "Chyba jestem jeszcze bardziej wyblakła niż wieloryb.",
+      "kr_sha256": "cbd1b8141338be3f1fb2ef315ca945aa5adc54b4362340029fecce9b59baf12b",
+      "en_sha256": "1f4886daf2ae41554c1b7c329b89a7c003fca09de5755158b5866b4fd315cfb7"
+    },
+    "dataList[id=56].content": {
+      "pl": "Ja, która weszłam na pokład tylko dlatego, że chciałam żyć inaczej niż inni, bo znudziło mi się byle jakie życie…",
+      "kr_sha256": "a099008c68b5f8809c5c006dd9cc86265863b816bc6d770c39e7a5ef1ea00c75",
+      "en_sha256": "ac923a9e48610cb2cb646c5db638ce446d9acdc4a91f8e8de01280e8328b14c7"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ja.",
+      "kr_sha256": "24a6bac1e38dc379721eb98bbec6559751d4a3ce518bbabc5a0a072bb343f38d",
+      "en_sha256": "fc7ed7b68999fdae4a99b38a1554db08f6835cb60bb3ce062649fd33935219dd"
+    },
+    "dataList[id=58].content": {
+      "pl": "Czego ja właściwie chcę?",
+      "kr_sha256": "db547950340854c1a1e6804dfc3dbb291fdb2711b4acb3fc5ba6d1c668429c3a",
+      "en_sha256": "2264f25fa7f9ba6ca9c3be789eaa159c3943b19401df3f379ad12c2d45ea57f4"
+    },
+    "dataList[id=59].content": {
+      "pl": "W ciemności, w której wszystko blaknie…",
+      "kr_sha256": "9592093ff64c28d60459c896c6b0bca636eec7d2d54280dad075e4e5325f91e2",
+      "en_sha256": "a9b82a3a309da7b220ab71c4b2d1c433c7d4ac0e50102a5579d456572f9b7b83"
+    },
+    "dataList[id=5].content": {
+      "pl": "Queequeg, ja… przeżyłam, trzymając się liny przywiązanej do twojej trumny.",
+      "kr_sha256": "cfbc3e98a1e12287bf1415e201e2b80533b7a677322515d562338860db2965a8",
+      "en_sha256": "8f67501ba5b5e537aa8d4c904ff71076dc8f2e02ca5d9f17b096ace60837647a"
+    },
+    "dataList[id=60].content": {
+      "pl": "Wtedy zobaczyłam światło.",
+      "kr_sha256": "f459a558a5205147dcaf008b4380c0e2bae85c45b17c90f41c988f6c8ae8ccf5",
+      "en_sha256": "5cc7dbcfa852514b82cb374d80d37d9b2478c3f7abcba9f30109debec4275211"
+    },
+    "dataList[id=61].content": {
+      "pl": "W szczelinie, przez którą się sączyło, zobaczyłam linę, jakby spuszczoną z nieba.",
+      "kr_sha256": "d4f857df14b7f5c0d1c8d8d33476748af78af6f3e3de0018e84804191e53ed84",
+      "en_sha256": "f5a982185da8095a1ff6a182142d1d0aaa2d7a65b6e3049874f67e9c7a5f2a1d"
+    },
+    "dataList[id=62].content": {
+      "pl": "Chociaż tej liny. Chociaż tej liny przed oczami chciałam się chwycić własnymi rękami i przeżyć.",
+      "kr_sha256": "43edb982bbaab6e6c4fccfd4e749a264eaa6f9d033d4075f49549e0eb3fe92c7",
+      "en_sha256": "6d87482a930f0a0693d9387315c2041f4c10036c4997645cc667ae7a15741adc"
+    },
+    "dataList[id=63].content": {
+      "pl": "Bo była wyraźna. Tuż przede mną.",
+      "kr_sha256": "f8fed3af40cf3bb76e312ac24cb1b80e22addb38d6cdbb558b5e1c03ea60e8e5",
+      "en_sha256": "a6e3220930e47b4e21de87d1d393972c84844c04c71f2b28087ec8b43b8035e3"
+    },
+    "dataList[id=64].content": {
+      "pl": "Ishmael.",
+      "kr_sha256": "f1ea5a55fd57c457218b35cdd9092a77569dd028cc2ef52b0a367069d388c49f",
+      "en_sha256": "86328c23f0d5a8d10b9ccb74b2a75119d48ce56d58fb8fef66a39d1e6b941b13"
+    },
+    "dataList[id=65].content": {
+      "pl": "Lina, trzymaj mocno!",
+      "kr_sha256": "d00674edce4e205081b492cfbb62ca814aedfc40d068f2d49a3cb883c9949895",
+      "en_sha256": "5b62c53eb15906565cf297b0cf80a046e455cbf3afa6c8a072d5dcad03c9d1d5"
+    },
+    "dataList[id=66].content": {
+      "pl": "Ach…",
+      "kr_sha256": "a146d5d856831953da0688760cfdfe5c57d9d1deda605e8b5a7f2b81ef5aaf81",
+      "en_sha256": "085283be600618d2027f86568948c0664f7063b79f1d7cffbcaedfdedca6a9b5"
+    },
+    "dataList[id=67].content": {
+      "pl": "Uff… Gdybyś tak zginęła, cała w tranie… to byłaby śmierć, po której nie zostałby nawet ślad.",
+      "kr_sha256": "459c86395e3c124d52205a28fd41cc5ed64c2d7b4b4f0b3542bfcce9472d3756",
+      "en_sha256": "d340d6c2efcbffd4f4430ede1de994ee4386c9570ba97a7087a09291896ab7e8"
+    },
+    "dataList[id=68].content": {
+      "pl": "Jedna z najbardziej bezsensownych śmierci w Mieście…",
+      "kr_sha256": "aaffbce60d297fb97d6ffe16bc29ec1abb7d5e975a04f0aaad46b4e8bfb7bff7",
+      "en_sha256": "e3815f737c5b219476d63c7ceb852e62d03c89cf13c1b35af703f7c31258e0a6"
+    },
+    "dataList[id=69].content": {
+      "pl": "Może tamtego dnia narodziłam się na nowo.",
+      "kr_sha256": "9e118ae84deef0539b838463a1a19ab91f9312a3a0fcbdfaca9949cbe7504b2f",
+      "en_sha256": "302252cb0fbe6135341c20abec3dc262bbd23be248e72a88158699fec517c3d5"
+    },
+    "dataList[id=6].content": {
+      "pl": "Tej liny, której może ty mogłaś się chwycić… uczepiłam się jej z całych sił…",
+      "kr_sha256": "c77c12d0adf747378b6539c74fd96156a8dcfa0e32a7301758b992f63d4a22b9",
+      "en_sha256": "caae35d42aaaaf48ad15af3d4b5047c17a4e0b8950b6f13b06fe52d42cf6f92a"
+    },
+    "dataList[id=70].content": {
+      "pl": "Tak, lina, której się wtedy chwyciłam… nigdy nie może pęknąć.",
+      "kr_sha256": "ff04c6ac876df80398d67c5e28a6f71cb02f74874a0da3bf8cca308edd5d0c0e",
+      "en_sha256": "ed0ed5e3e06f6e128d7e77d2b71c4d9043f3e1c11a85746a96c42a462463bf9d"
+    },
+    "dataList[id=71].content": {
+      "pl": "Lina. Pękła.",
+      "kr_sha256": "e0c170f191d05236cbb0739df910074d8734f1ee4676856ad4734ac6952ffe64",
+      "en_sha256": "3ca3b5b26d29ccddc85961dce9797e1880ba41d4abec9f2f9af61a487a3b19df"
+    },
+    "dataList[id=72].content": {
+      "pl": "Nie, można ją… znowu połączyć. Znowu spleść. Jeśli tylko dotrzemy do serca…",
+      "kr_sha256": "be6b34022286867a1f0588bd93e2e13acd5cf2e0e2f06dd1bb49276927106351",
+      "en_sha256": "0f346d0859fc0cfb596ed2aee5cda337115fd1ee8eee697356f1253c2b4099ea"
+    },
+    "dataList[id=73].content": {
+      "pl": "…odzyskasz wolność.",
+      "kr_sha256": "5a39e7bd772352988f3f9e3f2bd4a7feb2bf89be9eeed03c706e3646994c34ba",
+      "en_sha256": "17decca2489b175badad22165722c33fb9767c8a521b268708aa182233ed51a0"
+    },
+    "dataList[id=74].content": {
+      "pl": "Jak nas tu uwięziło.",
+      "kr_sha256": "a89db6255e25e3cd301f2ab41d9888a432a759060dda1696ba48167a7ffc8026",
+      "en_sha256": "0b197339ff96620698867b440d22a9061bdc1b60120dc25d39dc7fe208d19807"
+    },
+    "dataList[id=75].content": {
+      "pl": "Jedną myśl. Trzeba było mieć. Żeby nie zostać syreną.",
+      "kr_sha256": "8080a663a1a7624bee94697c4778b940b37bbbc2d785bfe6f81400bf867dc8a0",
+      "en_sha256": "499c294c82340a789c0b039875403e932195c2d69fd1e132a81a672b71abe89f"
+    },
+    "dataList[id=76].content": {
+      "pl": "Jak wątpisz. Jak się wahasz. Ciało bieleje.",
+      "kr_sha256": "15274a3311750b3d2c984c8a2b2bc5a38599033780959bf9d862e0a8bf5019f1",
+      "en_sha256": "799efac507b7602bcf1503036e94fe9b3540f607bdd046c03689f4c59114dcc6"
+    },
+    "dataList[id=77].content": {
+      "pl": "Wiesz? Tran.",
+      "kr_sha256": "d4e0e47bc00f3246ebf5e29afc9aa00de848909c38cfb856f331e5fa57bedf72",
+      "en_sha256": "8f24d87257c5fe666f4ca4e57cb88031652f0099ee2262150721bea9e246fadd"
+    },
+    "dataList[id=78].content": {
+      "pl": "Żeby znów cię spotkać i ruszyć na nową przygodę, trzeba stąd wyjść. Trzeba zabić to coś.",
+      "kr_sha256": "dd501fef0f985ae99dff1eea3999bff03a681dd321d2a180e67c2837d28540d8",
+      "en_sha256": "74c2c40c68ba6ba671919783a6035e4d03b4a57bad3fde71b996ca95cc6acb25"
+    },
+    "dataList[id=79].content": {
+      "pl": "A żeby to zrobić. Trzeba przeciąć. Linę.",
+      "kr_sha256": "1f4dbf76753b95d48d469194c2670fda030e434db1340ca9ca54b4510d0c6f08",
+      "en_sha256": "b7216f0e50dcf849a6e888837b215dc8566dc3be81ffff304bc73ad91360f7ae"
+    },
+    "dataList[id=7].content": {
+      "pl": "Ta lina…",
+      "kr_sha256": "10fe3e6585374f72e985b099cbd324a9dbd9a646d4d0ca9930237af3b0cf92df",
+      "en_sha256": "2999e10e92c6a31c48ebbdc4ca90aa8c68aea276cb98fb472681a449747c84ec"
+    },
+    "dataList[id=80].content": {
+      "pl": "Żeby nie zostać syreną, myślałam tylko to jedno. W kółko. I w pewnej chwili…",
+      "kr_sha256": "387bf919f10f4a6f65ad7f72d58debf2981051d95104e23179fc42ca965ad218",
+      "en_sha256": "3aaba3e2cdee4a75b756651bf01e5cbabee308e72cad6c4e5e7ac827ec2bd398"
+    },
+    "dataList[id=81].content": {
+      "pl": "Pogrzebałam. Ciebie.",
+      "kr_sha256": "d24c277c1f7e30b8a976c2b79cf67e56e65430ef6f9139db16c6628259bea16a",
+      "en_sha256": "a5221ddcca1beee188ccf5e7b8dc8e5f0067db947a422bf02f565596bc4f1ca5"
+    },
+    "dataList[id=82].content": {
+      "pl": "Serce tego czegoś. Żeby zabić… moje serce…",
+      "kr_sha256": "3d1dead66d72a26d77c6b7d0e59de3aff4ef9ea0530adb25ca49ce2112b15471",
+      "en_sha256": "8294651fe1559c2bb6ce9c215199b620002a778691304c917b6b5ed5afde3a00"
+    },
+    "dataList[id=83].content": {
+      "pl": "Uśpiłam swoje serce.",
+      "kr_sha256": "e4aa736e6645e50f53eefef20b400d7f3e1b14aceee129d2fe16fd9a98a2fc19",
+      "en_sha256": "e533d9a302c05cbcd926da783683881098d7399d66294ba8c6b16d30e862b3d8"
+    },
+    "dataList[id=8].content": {
+      "pl": "Była też. Dla ciebie.",
+      "kr_sha256": "71794391830c68c4a518a67d27430fdff30c82eb22984ff9f0a05c02447019cd",
+      "en_sha256": "0b50c836d4a3b61b8e7a51d1b59689b78e9c12cd5b9063d055c2c41188303acc"
+    },
+    "dataList[id=9].content": {
+      "pl": "Mam wejść do środka… i wynosić stamtąd tran?",
+      "kr_sha256": "e09a16301393a2e8593c20a1d17317fa4292bad383e2131eea2b133c76d0ee17",
+      "en_sha256": "04d74f945f2209663fb41dfd98fff5a96dc05717d317603dd840d922c89ffc5b"
+    }
+  }
+}

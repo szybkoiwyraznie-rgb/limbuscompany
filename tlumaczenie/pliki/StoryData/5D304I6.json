@@ -1,0 +1,44 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Ishmael z twarzą okrytą głębokim cieniem powoli podeszła do Ahab.",
+      "kr_sha256": "921c18c024cf6ea0d6c10073e3f430d397d556fa43b54a6840d50100153fbf87",
+      "en_sha256": "9774f3eb9f1fcb714ec70993e15b718311d4b3870cfe1f6bde88bbcc32772301"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wybiłaś w końcu nawet moich ostatnich marynarzy. Co do jednego?",
+      "kr_sha256": "2c7cf2cde4757fbedf57cd6492ea65f5c2773a7dd98ab5a66175b172ad92ddfa",
+      "en_sha256": "4a629e02501c785281d1018f54a64d711ce4637e469bb2a8bd5a9b9f6a0e30a7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Tak. Zostałaś tylko ty.",
+      "kr_sha256": "1e11bf965dbaa23e9b9110ed2b3673de4455449bb1a4329c168fc5f976e5c0f0",
+      "en_sha256": "c3b97b559ec9640e0bee24a22e453ec7695a0585157dcce9584357f4e0094cb4"
+    },
+    "dataList[id=3].content": {
+      "pl": "Ha…",
+      "kr_sha256": "857c694ed026b201906f4fb2d4688566f720d7d3834e1d02d00e3bcabc68d8e1",
+      "en_sha256": "65bd3533781b0d8fd6f06ae78e8685605bd0aabd5b679172bef1eb206edc4adf"
+    },
+    "dataList[id=4].content": {
+      "pl": "Ha! Ha! Ha, ha, ha, ha, ha!!!!",
+      "kr_sha256": "d51ca9275be648f8f2bcf75722e1dd820bdbb200ac532d7512d3663e0b7a39b6",
+      "en_sha256": "517d9012104a2b61461da8edf77c181326ae71b746c477af359b9d0d9b0dcf62"
+    },
+    "dataList[id=5].content": {
+      "pl": "Tak! Teraz jesteś taka jak ja. Ishmael.",
+      "kr_sha256": "f0242db788daabcde798c1b57805dfdbe6ec7118287bd00ab838322625842146",
+      "en_sha256": "19eb6436f7ccc5494f9f2485a5517ea3d5d099df60d66278375f9181d666dcad"
+    },
+    "dataList[id=6].content": {
+      "pl": "Obie uważamy, że wolno nawet zabijać, byle tylko pochwycić to, co czeka na końcu!",
+      "kr_sha256": "9fccb221b7e25d46f50b8220083ae1d798010fa466bf7fed8d3909feb730cc1e",
+      "en_sha256": "3f58567fa3fa0a8627f7f00c7cf00605d37b4e5fe1f1847281913f9e9f755cc7"
+    },
+    "dataList[id=7].content": {
+      "pl": "Że kiedy tylko to zabijemy, nie będziemy już niczego pragnąć!",
+      "kr_sha256": "0d91d06255446c3d1d4586f6ec9a4f34344de3764d669ec73bba50c041e7b112",
+      "en_sha256": "9ecf31c361272f131e9c542bafcd984c0bb96effc18b264a714a99c61861d3f1"
+    }
+  }
+}

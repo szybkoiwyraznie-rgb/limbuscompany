@@ -951,30 +951,30 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Przełamuje albo pokonuje cel na 
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Oho~ So that's how it's written~
-- **Poranne powitanie:** Ah, welcome! I'm so glad I ran into you. I just have to tell you about what I learned from the morning seminar today~
-- **Popołudniowe powitanie:** Have you had your lunch yet? I read a cooking book today and learned a new recipe~ Would you like to try some of my cooking? My treat!
-- **Wieczorne powitanie:** I know that many of us like to study late into the night, but I prefer to take it slow~ After a nice, long rest, I can absorb the knowledge like a sponge. It's important to pace yourself when studying!
-- **Rozmowa 1:** I'm sure you would like to know more about this 'key'. Hmm~ How do I put this? It's a medium...? A vessel for knowledge...? Kinda hard to explain to someone who hasn't used it before.
-- **Rozmowa 2:** Looking at things through this key reveals things that are normally unseen. ... Ah! My bad, I should've been clearer~ It doesn't reveal anything for people that aren't part of 'the Keys'~
-- **Rozmowa 3:** Ah~ I did hear that the Fists have their own share of concerns. Well, I suppose it can't be easy trying to do the Association business without the tool for unlocking the truth~
-- **Rozmowa po synchronizacji 1:** Oh, did I catch you off guard? My key can grow and shrink... just like this! The more knowledge you stuff into it... the stronger it gets.
-- **Rozmowa po synchronizacji 2:** Yes. Wouldn't you say that using a weapon would be a more... enlightened way of engaging in combat? Weapons must have more varied applications than just throwing your fists around, right?
-- **Bezczynność:** Hmm, which book should I read next...?
-- **Synchronizacja:** Good thinking. Let my key be the guide to your enlightenment.
-- **Wybór do składu:** Looking for a key?
-- **Wejście na etap:** To unveil the truth.
-- **Wybór w walce:** Yep~ I'm listening!
-- **Rozpoczęcie ataku:** To bring the umbra of ignorance to light.
-- **Przełamanie wroga:** The sealed intellect...
-- **Przełamanie:** Ouch...
-- **Pokonanie wroga:** ... Shall be unveiled unto the light.
-- **Własna śmierć:** Um... I guess knowledge about food recipes... weren't too useful...
-- **Udana próba:** I'm familiar with this subject!
-- **Nieudana próba:** I've got... no idea what this is~
-- **Zwycięstwo:** Now~ I'd say that's a task well taken care of! Uh... were you expecting something more?
-- **Zwycięstwo EX CLEAR:** Phew~ hah! It's all smoothly cleaned-up! Ah... I think my brain's been smoothly cleaned-up too... Well, no worries! I can always learn them again!
-- **Porażka:** Mm... Maybe I should've cast a wider net when collecting my knowledge... I probably shouldn't get too immersed in a single subject.
+- **Pozyskanie Tożsamości:** Hmm~ To się zapisuje w ten sposób, no proszę~
+- **Poranne powitanie:** Ach, już pan jest? W samą porę! Niech pan posłucha, czego się dowiedziałem na porannym seminarium~
+- **Popołudniowe powitanie:** Jadł pan już obiad? W książce, którą dziś otworzyłem, był przepis, którego jeszcze nie próbowałem~ Ugotuję, to może pan skosztuje?
+- **Wieczorne powitanie:** Wielu uczy się także nocą, ale mnie lepiej wchodzi do głowy, kiedy sobie spokojnie odpocznę~ Przy nauce najważniejsze jest rozłożenie sił!
+- **Rozmowa 1:** Pewnie ciekawi pana ten klucz. Hm~ jak by to wyjaśnić? Pośrednik, który otwiera wiedzę…? Naczynie na siłę…? Trudno to opisać, dopóki samemu się go nie użyje.
+- **Rozmowa 2:** Kiedy patrzy się przez klucz, widać to, czego zwykle nie widać. …Ach! Przepraszam~ Ktoś spoza frakcji Klucza i tak nic przez niego nie zobaczy~
+- **Rozmowa 3:** Ach~ Słyszałem, że ci z frakcji Walki też mają swoje utrapienia. Wykonywać zadania Stowarzyszenia bez narzędzia, które otwiera prawdę~ cóż, pewnie łatwo nie jest.
+- **Rozmowa po synchronizacji 1:** Ojej, przestraszył się pan? Ten klucz potrafi tak rosnąć i maleć. Im więcej wiedzy w nim zgromadzę~ tym jest silniejszy.
+- **Rozmowa po synchronizacji 2:** No właśnie. Czy używanie broni to nie jest jednak trochę inteligentniejszy sposób? I zastosowań ma chyba… więcej niż pięść, prawda?
+- **Bezczynność:** Następna książka do przeczytania to…
+- **Synchronizacja:** Mądra decyzja. Jeśli jest coś do zrozumienia, ten klucz pana poprowadzi.
+- **Wybór do składu:** Potrzebuje pan klucza?
+- **Wejście na etap:** By otworzyć prawdę.
+- **Wybór w walce:** Tak~ słucham!
+- **Rozpoczęcie ataku:** Rozewrę ciemną niewiedzę.
+- **Przełamanie wroga:** Szczelnie zamknięty umysł…
+- **Przełamanie:** Ojej…
+- **Pokonanie wroga:** rozewrę na oścież, ku światłu.
+- **Własna śmierć:** Hm… wiedza o gotowaniu… chyba na wiele się… nie zdała.
+- **Udana próba:** Tego akurat się uczyłem!
+- **Nieudana próba:** Tego to… nie wiem~
+- **Zwycięstwo:** No~ chyba ładnie załatwione? Eee… co jeszcze miałem zrobić…?
+- **Zwycięstwo EX CLEAR:** Hmm~ ha! Wszystko czyściutko uprzątnięte! Ach… chyba w głowie też zrobiło się aż za czysto… Cóż, nauczę się jeszcze raz!
+- **Porażka:** Może trzeba się było uczyć wszystkiego po trochu… Chyba nie powinienem tak bardzo zatapiać się w jednym temacie.
 
 ### 000 Jurodiwy z Dystryktu 20 — Hong Lu
 
@@ -1085,30 +1085,30 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Drżenia] efektami
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** So this is the murder scene? Hmm... What an amateurish finish... They must've been really pressed for time.
-- **Poranne powitanie:** Good morning~ The air's a bit smoggy today, isn't it? I guess that's just how it is around here.
-- **Popołudniowe powitanie:** This is the hour when the sun is its warmest. Though the world is like one big machine bolted together by screws of inequality, at least the sunlight feels pretty fair, hmm?
-- **Wieczorne powitanie:** ... Oh! It's you! Don't hide your face at night, okay~? I almost mistook you for someone who deserves... redistribution. Ha ha.
-- **Rozmowa 1:** The Yurodiviye's spread so far and wide now. Mm~ at this point, we pretty much have to resort to recognizing each other by this scarf around our necks!
-- **Rozmowa 2:** Hm... there's nothing too complicated about our organization. The City is chock-full of people unhappy about the way things are, about the way the Wings are. We're just a collective of the same-minded, unhappy people with a bit more... initiative.
-- **Rozmowa 3:** This monocle was invented by one of our comrades who used to be employed at a Workshop. Look. When I rotate the dial here... I can get a better look at things that pique my curiosity!
-- **Rozmowa po synchronizacji 1:** All right... let's connect the threads of evidence together. This area is clearly marked by a sharp object. Look at the angle of the blood splatters. And now, the dried mud here. Let's see how they appear through my monocle... ... Ah, this is exact spot where the victim drew his final breath.
-- **Rozmowa po synchronizacji 2:** We can't involve the Nests or the Wings in this case. Whatever a Yurodivy does... stays in the Yurodiviye. Disagreements are inevitable, you know? Things like this are bound to happen once in a while~
-- **Bezczynność:** Mm~ Hm~ Ah, my lollipop's gone.
-- **Synchronizacja:** Okay, let's think. How would I do this, if I was the killer? I just have to slowly think it through, and... ... Hehe, I suppose I'll find the truth sooner or later, hm?
-- **Wybór do składu:** Hmm, shall we get a move on?
-- **Wejście na etap:** Into the case.
-- **Wybór w walce:** Is there anything you'd like to know about the case?
-- **Rozpoczęcie ataku:** We'll bring them down with our own hands!
-- **Przełamanie wroga:** Don't fight the great cause~
-- **Przełamanie:** Ngh… Oh dear.
-- **Pokonanie wroga:** And make this easy for all of us, okay?
-- **Własna śmierć:** Ah... so this... is how I'm silenced...
-- **Udana próba:** The answer always reveals itself past this lens~
-- **Nieudana próba:** Whoops... I guess this wasn't it?
-- **Zwycięstwo:** Ah, that was very satisfying. Mm~ You know, this mess we left behind actually looks pretty bad. It might even lead to someone testifying against us. Shall I clean it up?
-- **Zwycięstwo EX CLEAR:** We sure showed them what happens to those who resist the great cause! Hm... what should we target next?
-- **Porażka:** Well... It's okay. The Yurodiviye is no stranger to failures. But we're nothing if not persistent. We'll keep trying, trying, and trying again for the great triumph!
+- **Pozyskanie Tożsamości:** To tu doszło do morderstwa? Hm~ Zostawić po sobie taką amatorszczyznę… Musiał się strasznie spieszyć, prawda?
+- **Poranne powitanie:** Dzień dobry~ Powietrze na zewnątrz aż gryzie, prawda? W tej okolicy tak już chyba jest.
+- **Popołudniowe powitanie:** To pora, kiedy słońce grzeje najcieplej. Świat jest skręcony śrubami nierówności, ale przynajmniej słońce świeci dla wszystkich po równo, nie uważa pan?
+- **Wieczorne powitanie:** …Ach! To pan? Nocą trzeba chodzić tak, żeby było widać twarz~ Jeszcze by mi się pomyliło i wziąłbym pana za kogoś do redystrybucji. Ha, ha.
+- **Rozmowa 1:** Jurodiwi rozeszli się już tak szeroko… Hm~ Gdyby nie ten szalik na szyi, chyba trudno byłoby się nawzajem rozpoznać.
+- **Rozmowa 2:** Hm… Nie trzeba nas traktować jak czegoś skomplikowanego. Ludzi niezadowolonych z Gniazd i Skrzydeł jest w Mieście pełno, a spośród nich~ ci odrobinę bardziej skorzy do działania po prostu trafiają do Jurodiwych.
+- **Rozmowa 3:** Ten monokl wymyślił jeden z naszych, który dawniej pracował w Warsztacie. Wystarczy przekręcić dźwigienkę… i można dokładniej przyjrzeć się temu, co ciekawi!
+- **Rozmowa po synchronizacji 1:** No to… zrekonstruujmy przebieg zdarzeń. Ślady ostrza w tej okolicy i kąt plam krwi. A jeśli zaschnięte błoto obejrzeć przez monokl~ To tutaj musiało się urwać czyjeś życie.
+- **Rozmowa po synchronizacji 2:** Przy wyjaśnianiu takich spraw trzeba koniecznie nie dopuścić do wtrącania się Gniazd i Skrzydeł. Sprawy Jurodiwych zostają wśród Jurodiwych. My też czasem się nie zgadzamy~ więc takie sprawy zdarzają się dość często~
+- **Bezczynność:** Mm~ Hm~ Ach, lizak się cały rozpuścił…
+- **Synchronizacja:** No to… uznajmy, że to ja jestem sprawcą… i powoli wyobraźmy sobie, co się tu wydarzyło… Hi, hi, w końcu dojdziemy do prawdy, prawda?
+- **Wybór do składu:** Hmm, idziemy?
+- **Wejście na etap:** W sam środek sprawy.
+- **Wybór w walce:** Coś pana zaciekawiło w tej sprawie?
+- **Rozpoczęcie ataku:** Obalmy ich własnoręcznie!
+- **Przełamanie wroga:** Nie stawaj na drodze wielkiej sprawie~
+- **Przełamanie:** Ugh… ojej.
+- **Pokonanie wroga:** Odejdź spokojnie, dobrze?
+- **Własna śmierć:** Ach… więc w końcu… i ja tak umilknę…
+- **Udana próba:** Przez tę soczewkę zawsze widać właściwą odpowiedź~
+- **Nieudana próba:** Ojojoj… To nie to?
+- **Zwycięstwo:** Satysfakcjonująca robota. Hm~ To tutaj… jeśli tak zostawimy, potem ktoś złoży niekorzystne dla nas zeznania. Posprzątamy?
+- **Zwycięstwo EX CLEAR:** Ci, którzy sprzeciwiają się wielkiej sprawie, zostali skutecznie poskromieni! Hm… to może wyznaczymy następny cel.
+- **Porażka:** No cóż… Nic się nie stało. Jurodiwi lepiej znają porażki niż zwycięstwa. Za to, by odnieść wielkie zwycięstwo, próbujemy uparcie, raz za razem!
 
 ### 00 Fikser Biura Łowców Kłów — Hong Lu
 

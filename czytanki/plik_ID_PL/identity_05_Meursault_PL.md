@@ -1092,30 +1092,30 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** We are not placing our stone here, then? Mm, then the tides drive us to resign.
-- **Poranne powitanie:** A morning must start early. There is much to process and much to do.
-- **Popołudniowe powitanie:** Would you join me for a round of baduk if there is a vacancy in your schedule? I require some time to systemize my thoughts. I must contemplate where I may find our new home.
-- **Wieczorne powitanie:** Always remain watchful under a bright moonlight. One must keep their wounds and scars out of sight.
-- **Rozmowa 1:** Do not hesitate when wielding a blade, for hesitation is a sign of an underdeveloped familiarity with the blade. Train yourself to reach greater heights.
-- **Rozmowa 2:** One can learn the opponent's strategies by playing a game of baduk with them. The further the game progresses, the more moves the opponent makes, the easier it becomes to read them.
-- **Rozmowa 3:** I expect that turmoil shall visit us soon. I have been tasked with the role of a protector, so I shall do my duty to the bitter end.  ...Yet I foresee that my fellows, the one I must protect, and I may lose my place at S Corp.
-- **Rozmowa po synchronizacji 1:** When someone had once told me that I would live the life of a vagrant, I had scoffed at the notion. ... I suppose I shall truly live a life of a wanderer, now.
-- **Rozmowa po synchronizacji 2:** Tear the flesh and hew the bones. In other words, one must maintain utmost focus until the blade cleaves clean through the bones. I will demonstrate, and you will learn.
-- **Bezczynność:** ... Mm. I will start the countdown.
-- **Synchronizacja:** No matter how many assassins they send, they are nothing before me but the placement of a single stone in a game of baduk. My play has yet to flourish... will you respond nevertheless?
-- **Wybór do składu:** I place my stone at a flower point.
-- **Wejście na etap:** My play.
-- **Wybór w walce:** I will not accept any unsolicited advice.
-- **Rozpoczęcie ataku:** If you will cut... then wager your life on it.
-- **Przełamanie wroga:** Yield the flesh.
-- **Przełamanie:** A defeat of my own making...
-- **Pokonanie wroga:** To claim the bones.
-- **Własna śmierć:** Ah... how will I stand tall before my... fellows...?
-- **Udana próba:** A wise move.
-- **Nieudana próba:** A witless move.
-- **Zwycięstwo:** The endgame of this match was close yet conclusive. We may now freely seek the path to our survival.
-- **Zwycięstwo EX CLEAR:** My stratagem worked, and the tide of this battle was in our favor. Let this tide continue until we find us a new home.
-- **Porażka:** I must have made a losing move. Thus I yield my flesh to another scar.
+- **Pozyskanie Tożsamości:** Nie stawia pan kamienia. Hm. W tym położeniu pozostaje nam tylko poddać partię.
+- **Poranne powitanie:** Ranek należy zaczynać wcześnie. Jest wiele do przemyślenia i wiele do zrobienia.
+- **Popołudniowe powitanie:** Jeśli grafik jest wolny, może partia? Potrzebuję chwili, by uporządkować myśli. Trzeba się zastanowić, gdzie się osiedlimy.
+- **Wieczorne powitanie:** Przy silnym świetle księżyca należy uważać. Nie należy pokazywać ran, które nosi się na ciele.
+- **Rozmowa 1:** Władając mieczem, nie wolno się wahać. Wahanie oznacza… że miecza używało się za mało. Należy przyłożyć się do ćwiczeń.
+- **Rozmowa 2:** Go to gra odpowiednia, by zbadać, jak walczyć z przeciwnikiem, który siedzi naprzeciw. Wraz z kolejnymi ruchami samo odczytuje się, co przeciwnik myśli.
+- **Rozmowa 3:** Wkrótce chyba wybuchnie wielki zamęt. Powierzono mi ochronę, więc będę bronić do końca… Ale być może stracimy miejsce w S Corp. Ten, kogo mam chronić, ja i druhowie.
+- **Rozmowa po synchronizacji 1:** Gdy ktoś mi kiedyś powiedział, że będę żyć jak tułacz, prychnąłem… A teraz naprawdę czeka mnie życie wędrowca.
+- **Rozmowa po synchronizacji 2:** Rozciąć ciało, przeciąć kość. To znaczy, że przy każdym cięciu trzeba się skupić tak, by przeciąć aż do kości. Proszę patrzeć i zapamiętać ciałem.
+- **Bezczynność:** …Hm. Zaczynam odliczanie.
+- **Synchronizacja:** Ilu by nie przysłali zabójców, dla mnie to tylko jeden ruch na planszy. Mój ruch jeszcze się nie skończył… Odpowie pan?
+- **Wybór do składu:** Stawiam na punkt gwiazdy.
+- **Wejście na etap:** Ruch.
+- **Wybór w walce:** Podpowiedzi są zakazane.
+- **Rozpoczęcie ataku:** Jeśli ciąć, to stawiając życie na szali.
+- **Przełamanie wroga:** Rozciąć ciało,
+- **Przełamanie:** Sam się… osaczyłem.
+- **Pokonanie wroga:** zmiażdżyć kości.
+- **Własna śmierć:** Ach… Nie będę mógł… spojrzeć druhom w oczy.
+- **Udana próba:** Znakomity ruch.
+- **Nieudana próba:** Fatalny ruch.
+- **Zwycięstwo:** Zaciekle, ale dobra końcówka. Teraz możemy szukać drogi do przetrwania.
+- **Zwycięstwo EX CLEAR:** Ruch rozstrzygający zadziałał. Przewaga była całkowicie po naszej stronie. Oby nie stracić tego impetu, dopóki nie znajdziemy miejsca, by osiąść.
+- **Porażka:** Był przegrywający ruch. I tak na ciele przybywa mi kolejna blizna po ostrzu.
 
 ### 00 Szef Dead Rabbits — Meursault
 
@@ -1222,30 +1222,30 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozerwanie], nakła
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** ... I was not expecting any guests on such a drizzling day.  What are you, a hound drenched in alcohol?
-- **Poranne powitanie:** The sun has risen. Work your respective streets. Manage what needs managing, take what's there to take.
-- **Popołudniowe powitanie:** For lunch... yes. We will head to the pub that owes us protection fee. It will be for the benefit of us all if we give them a discount on the protection fee equal to the amount of food we consume there.
-- **Wieczorne powitanie:** Streets during the night are ripe for conflict. Prepare for battle; we will clear the streets of those who leech on our territory.
-- **Rozmowa 1:** Word on the street is that... us Dead Rabbits are 'kind' for a gang. I fail to understand this perspective. They say that not many gangs actually protect those they extort protection money from. Odd. I merely see this as a wise business decision to protect our future assets without unnecessary bloodshed.
-- **Rozmowa 2:** A new recruit joined our ranks. He did not smell like the gutters, so I do not understand what someone who hasn't spent much time in the streets is doing out here. But his eyes... I saw venom in his eyes. I intend to let him stay with us as long as he is useful.
-- **Rozmowa 3:** It is an old tradition of the Dead Rabbits to throw our scarves before a fight. This scarf, tied like a rabbit's ears, symbolizes our zeal as we hop our way into battle.
-- **Rozmowa po synchronizacji 1:** A lot of... time has passed. A conflict with a different gang will be a benefit to our organization. It is more efficient to take the time of those who have been extorting times of others for a long while than it is to collect protection fees.
-- **Rozmowa po synchronizacji 2:** Heathcliff... was it? Not bad. I did notice that he may be overcompensating for something, however. It was as though he wanted to prove that his existence was worth it. ... I suppose I will be seeing him for longer than I expected.
-- **Bezczynność:** Always take things slow. Time... can always be made again.
-- **Synchronizacja:** We will soon have to make time. Quite opportune that there are other gangs roaming our streets. I see this as a perfect opportunity to make some extra time.
-- **Wybór do składu:** Time to make some... time.
-- **Wejście na etap:** It's the Dead Rabbits' time.
-- **Wybór w walce:** I do not have much time at this moment.
-- **Rozpoczęcie ataku:** I will thrash them.
-- **Przełamanie wroga:** Are you hallucinating rabbits? You must be concussed.
-- **Przełamanie:** Hm...
-- **Pokonanie wroga:** I will take what surplus time you have.
-- **Własna śmierć:** I knew... that this day would come... I will take it slow... to my last breath...
-- **Udana próba:** It was but a matter of time.
-- **Nieudana próba:** I will take responsibility for this.
-- **Zwycięstwo:** Though we haven't bought much time from this conflict, we have successfully absorbed their forces into our fold. Our sphere of influence grows.
-- **Zwycięstwo EX CLEAR:** Hm... well fought. I quite like our new recruit as well. I suppose we can start accepting more applicants that come our way.
-- **Porażka:** Sometimes we end up losing time. ... This is fine. As long as there is some time remaining in our watch... we will be all right.
+- **Pozyskanie Tożsamości:** Mży bez przerwy… Nie spodziewałem się, że w taki dzień ktoś przyjdzie. Pies przesiąknięty wódką?
+- **Poranne powitanie:** Słońce wzeszło. Dziś również każdy wychodzi na przydzieloną ulicę. Pilnujemy, czego trzeba pilnować, zabieramy, co trzeba zabrać.
+- **Popołudniowe powitanie:** Obiad… Tak. Pójdziemy do pubu, od którego mieliśmy dziś zebrać haracz. Jeśli zaproponujemy obniżenie haraczu o kwotę równą rachunkowi, obie strony na tym skorzystają.
+- **Wieczorne powitanie:** Nocne ulice to dogodne środowisko do konfliktów. Przygotować się do walki. Zajmiemy się tymi, którzy podgryzają nasz teren.
+- **Rozmowa 1:** Krąży plotka… że jak na gang w okolicy, my, Dead Rabbits, jesteśmy uprzejmi. Nie rozumiem tego. Podobno rzadko który gang, zebrawszy haracz, faktycznie zapewnia ochronę. A to oczywiste działanie, jeśli chce się bez strat generować większe przyszłe dochody.
+- **Rozmowa 2:** Niedawno przyplątał się ktoś, kto chce należeć do rodziny. Nie cuchnie rynsztokiem, więc pochodzi raczej z miejsc dalekich od gangów. …Ale oczy ma przesiąknięte jadem. Wypróbuję go. Jeśli okaże się przydatny, zatrzymam.
+- **Rozmowa 3:** Rzucanie szalika przed walką to odwieczna tradycja Dead Rabbits. Ten szalik, zawiązany w kształt króliczych uszu, oznacza skok na wroga.
+- **Rozmowa po synchronizacji 1:** Upłynęło… sporo czasu. W takiej sytuacji zatarg z innym gangiem można uznać za korzyść. Zamiast czasu od płacących haracz, efektywniej jest przejąć za jednym razem czas innego gangu, który sam zagrabił go mnóstwo.
+- **Rozmowa po synchronizacji 2:** Heathcliff… tak się nazywał? Walczy przyzwoicie. Jeśli mam wskazać spostrzeżenie: szaleje ponad potrzebę, jakby musiał dowieść, że jest coś wart. …Zdaje się, że będziemy się widywać dłużej, niż sądziłem.
+- **Bezczynność:** Nie spieszyć się. Czas… w końcu kiedyś się zarobi.
+- **Synchronizacja:** Wkrótce trzeba będzie uzupełnić czas. Widać też gangi, które nie znają swojego miejsca i kręcą się po zaułkach. Pora zarobić czas.
+- **Wybór do składu:** Czas zarobić trochę czasu.
+- **Wejście na etap:** Czas Dead Rabbits.
+- **Wybór w walce:** W tej chwili nie mam wiele czasu.
+- **Rozpoczęcie ataku:** Stłuczemy ich.
+- **Przełamanie wroga:** Wstrząs mózgu. Zobaczysz króliczki.
+- **Przełamanie:** Hm…
+- **Pokonanie wroga:** Zbędny czas zabieram.
+- **Własna śmierć:** Wiedziałem… że i taki dzień nadejdzie… Do końca… bez pośpiechu…
+- **Udana próba:** To była kwestia czasu.
+- **Nieudana próba:** Biorę na siebie odpowiedzialność.
+- **Zwycięstwo:** Zarobiliśmy mniej czasu, niż zakładałem, ale korzyścią jest wchłonięcie ich sił w tej wojnie. Nasze wpływy wzrosną.
+- **Zwycięstwo EX CLEAR:** Hm… Dobra walka. Nowy też mi się podoba. Odtąd będziemy chętniej przyjmować tych, którzy się do nas przyplączą.
+- **Porażka:** Nie można tylko zarabiać czasu. Czasem się go traci. …W porządku. Byle nie stracić całego czasu z zegarka.
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci — Meursault
 
@@ -1356,30 +1356,30 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 
 #### Kwestie
 
-- **Pozyskanie Tożsamości:** Mm, good. No one is absent from tonight's late-night studies session. Remember not only to refill what you have burned but also to add new knowledge into your repositories.
-- **Poranne powitanie:** It is morning. Do not linger in bed; open your eyes, move your body, and stir awake. Once you are awake in both body and mind, go outside and take in the light. It is best that you begin your studies after the aforementioned routine.
-- **Popołudniowe powitanie:** Already lunchtime, is it? Remember: overfeeding oneself is likely to invite sleep at too early an hour. A certain level of hunger enhances focus. Keep that in mind if you have any endeavors scheduled later today.
-- **Wieczorne powitanie:** The children must sleep soon. It is recommended that we maintain a degree of silence, for 'sleep' is an important part of the educational regimen in which the brain processes and reviews the knowledge that was gathered during the waking hours.
-- **Rozmowa 1:** Hold your gaze closer. We are not like the Keys; we are those who claim our knowledge through contact with our fists.
-- **Rozmowa 2:** Dieci Association's Knowledge Exams are additional, constant motivators separate from the exams conducted by the Hana Association. Grow your knowledge. Use exams to motivate and push yourselves further. Only then shall you one day be permitted an audience with the Saints.
-- **Rozmowa 3:** Records say that the Holy Relic, which we must protect with our lives, was discovered in the abyssal depths of the Ruins. It is likely that the Holy Relics in the North, the East, or our headquarters in the West are also from the Ruins.
-- **Rozmowa po synchronizacji 1:** I see. You are inquiring me about the phenomenon through which the burning of knowledge directly translates to powerful physical force. Mm, I am well-aware that I am unaware of its exact mechanisms. Perhaps my past self held knowledge that may be an answer to your query, but I am also unaware of the veracity of that statement.
-- **Rozmowa po synchronizacji 2:** To gather knowledge is equivalent to scrounging nutrients for survival. Do not idle before erudition, for to scrounge is the nature and the rule of the adopted. I have told as such to the children who have refused to study.
-- **Bezczynność:** Have you forgotten why you have come here? Then learn it again.
-- **Synchronizacja:** Thus from this brilliant fabric radiates the weight of layers upon layers of knowledge; now, my fists wreathed in its full weight, shall smite you down.
-- **Wybór do składu:** Let my fist be the conduit through which I attain knowledge.
-- **Wejście na etap:** I merely do as the doctrine of the Dieci dictates.
-- **Wybór w walce:** Questions must wait until this task is completed.
-- **Rozpoczęcie ataku:** Let this become knowledge as well.
-- **Przełamanie wroga:** To know is not eternal.
+- **Pozyskanie Tożsamości:** Hm, na dzisiejszym nocnym samokształceniu nikogo nie brakuje. Uzupełnianie ulotnionej wiedzy jest dobre, ale nie zapominajcie też o zdobywaniu nowej.
+- **Poranne powitanie:** Ranek. Nie ociągać się. Po przebudzeniu lekko rozruszać ciało. Gdy umysł i ciało całkiem się obudzą, należy wyjść na zewnątrz, zażyć światła, a potem przystąpić do zgłębiania wiedzy.
+- **Popołudniowe powitanie:** Już pora obiadowa. Zbyt obfity posiłek o tej porze zwykle sprowadza senność. Pewne uczucie głodu poprawia koncentrację. Jeśli ma się dalsze plany, warto o tym pamiętać.
+- **Wieczorne powitanie:** Wkrótce pora snu dla przygarniętych dzieci. Sen to ważna czynność edukacyjna, podczas której powtarza się to, co widziało się na jawie, dlatego zaleca się zachować ciszę, by nie przeszkadzać.
+- **Rozmowa 1:** Przybliżcie wzrok. W odróżnieniu od frakcji Klucza my zdobywamy wiedzę, macając ją pięścią.
+- **Rozmowa 2:** Oprócz egzaminów na Fiksera Stowarzyszenia Hana osobne egzaminy z wiedzy w Stowarzyszeniu Dieci działają jako trwała motywacja. Kto gromadzi wiedzę przez egzaminy, ten pewnego dnia stanie przed obliczem Świętego.
+- **Rozmowa 3:** Według zapisów relikwię, której Południowe Stowarzyszenie Dieci musi strzec za cenę życia, odkryto w bardzo głębokich Ruinach. Zapewne podobnie jest z relikwiami strzeżonymi na północy, na wschodzie i w centrali na zachodzie.
+- **Rozmowa po synchronizacji 1:** Pytanie dotyczy zjawiska, w którym ulotniona wiedza przemienia się w potężną siłę fizyczną… Hm. Wiem, że obecnie nic o tym nie wiem. Być może dawny ja wiedział. Ale i to jest jedynie niejasne.
+- **Rozmowa po synchronizacji 2:** Gromadzenie wiedzy to jak gromadzenie pożywienia potrzebnego do życia. Taka jest natura i prawo przygarniętych, dlatego nie wolno zaniedbywać zdobywania nowej wiedzy. Tak mówiłem dzieciom, które nie chciały się uczyć.
+- **Bezczynność:** Zapomniało się, po co się tu przyszło? Jeśli tak, trzeba to zgłębić na nowo.
+- **Synchronizacja:** Ta lśniąca tkanina owinięta wokół pięści wyzwoli ciężar warstwa po warstwie gromadzonej wiedzy i cię zmiażdży.
+- **Wybór do składu:** Chwila, by zgłębiać, dotykając pięścią.
+- **Wejście na etap:** Działam jedynie zgodnie z doktryną Dieci.
+- **Wybór w walce:** Pytania przyjmę osobno, po wszystkim.
+- **Rozpoczęcie ataku:** Niech i to stanie się wiedzą.
+- **Przełamanie wroga:** Wiedza nie jest wieczna.
 - **Przełamanie:** Hm…
-- **Pokonanie wroga:** ... Thus, turn not from ignorance.
-- **Własna śmierć:** The moment of inevitability claims me... as well...
-- **Udana próba:** This was a correct choice. However, this has no bearing on the accuracy of my subsequent choices.
-- **Nieudana próba:** Perhaps the knowledge was already lost. This outcome was inevitable.
-- **Zwycięstwo:** I must review what knowledge I have lost in this battle. Celebration can wait.
-- **Zwycięstwo EX CLEAR:** I merely review all that I have learned and forgotten from this battle. Once ready, I will continue to complete the Dieci Association's tasks.
-- **Porażka:** We will gain new knowledge as a consequence of this defeat. Hone it to forge our next victory.
+- **Pokonanie wroga:** …Nie uciekaj przed niewiedzą.
+- **Własna śmierć:** Najbardziej oczywista chwila… nadeszła i dla mnie…
+- **Udana próba:** Tym razem wybór był słuszny. Nie wiadomo jednak, czy następny też będzie.
+- **Nieudana próba:** Może była to wiedza już zapomniana. Pomyłka to naturalny skutek.
+- **Zwycięstwo:** Najpierw trzeba ustalić, jaką wiedzę utraciłem. Radość ze zwycięstwa może poczekać.
+- **Zwycięstwo EX CLEAR:** Przejrzę, co zapomniałem, a czego się nauczyłem w walce, i znów nagromadzę wiedzę, by wykonywać zadania Dieci. Nic więcej.
+- **Porażka:** Porażka, lecz i z niej można zdobyć wiedzę. Pozostaje tylko zwyciężyć w oparciu o nią.
 
 ### 000 Zachodnia Sekcja 3 Stowarzyszenia Cinq — Meursault
 

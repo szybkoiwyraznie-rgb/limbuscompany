@@ -1,0 +1,369 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Wiecie, gorzała, ona robi z człowieka całkiem szczerego gościa.",
+      "kr_sha256": "647ac58675eb3862ec78ad3301417254065ec8ab46830bbb4c68ac61ec7eec7e",
+      "en_sha256": "d51d6b18ffc654e6a5e7aeaf0a676fa01f8c8fa9b99eb0feca86b942b060f87f"
+    },
+    "dataList[id=10].content": {
+      "pl": "Zwłaszcza żółtodzioby, które nigdy nie widziały mnie trzeźwego.",
+      "kr_sha256": "972b9c453752bee498ac891c09950b27b4457b90bba35406888e2029fbf66169",
+      "en_sha256": "8d86581b22c177aaff00f31a7095ac3a8f4855b60c5518abebd33378f803deed"
+    },
+    "dataList[id=11].content": {
+      "pl": "I wtedy wystarczy jedno, dwa szczere słowa i już czujesz, co to za typ.",
+      "kr_sha256": "2b4a2eefa70bad987390695f52d044315e1d1db2bc8b80c2ae1b5fb3845567a0",
+      "en_sha256": "bdd707434aefe9f71f300ec1e6218e8ab51c5e5f8d6d879825b7b33d94b8e7a8"
+    },
+    "dataList[id=12].content": {
+      "pl": "No i co, przydatna rzecz ta gorzała, nie?",
+      "kr_sha256": "dd91a01bf16656e794ae8f4bb0c44ee56c1240e2a6b245471b15e3a3d09eca6e",
+      "en_sha256": "bb80d505b50fe2dc6e2a7be87cc93329d0bbf775cc543a86e578de6fe83fb67f"
+    },
+    "dataList[id=13].content": {
+      "pl": "No… to szybciutko dolej mi~",
+      "kr_sha256": "7573ae1bd072cac86084a750ef727ff211235c4274cb8cba48b0ff5dc6ff40d3",
+      "en_sha256": "875f663d5ed218e365858ac0afaa14d6a41ea08a1812757f2586b0232fa8b50d"
+    },
+    "dataList[id=14].content": {
+      "pl": "Znowu to samo… Szefie, jak już pan musi takie rzeczy mówić, to wtedy, kiedy dzieciaków nie ma.",
+      "kr_sha256": "4877fee1682cc64ff66bc017232be19812abe8fcdf9bd93126fbaa6374747338",
+      "en_sha256": "c8507bd860b9cf0bfc3029e7a7bc871962fc2eaba869b920fe53fa4f10646e57"
+    },
+    "dataList[id=15].content": {
+      "pl": "Hę? Ee… Tak?",
+      "kr_sha256": "a22c28ecaa63940dfd40463cc0f73790c5bea7b373aa037e9f5e6c148ca20d13",
+      "en_sha256": "56437142c2938817643a9e300ec3a3eb0cb15e9b6d0d8fc38fd1f4ec0738c926"
+    },
+    "dataList[id=16].content": {
+      "pl": "Gregor od pół godziny leżał policzkiem na stole i bełkotał, obracając językiem, który dawno mu się poplątał.",
+      "kr_sha256": "a88f7b3db241e8129194e5e7b35b21288b500733b2c5eae2e3bc97f9d7cb793b",
+      "en_sha256": "417d734ed4682a2c453130096acfd28d25b087e4a72268c25e3123e45a62d111"
+    },
+    "dataList[id=17].content": {
+      "pl": "Czy zdawał sobie z tego sprawę, czy nie… powtarzał tylko w kółko to samo temu, kto siedział obok.",
+      "kr_sha256": "3a20c844cc0d48e1872e17145320e48fcb4033c758e8aae714551e50fd4b54cc",
+      "en_sha256": "54c6092287b7cb47ad65f11bc3b9ff23c61e6078969a93b6833f9a80def07f67"
+    },
+    "dataList[id=18].content": {
+      "pl": "Ej, dzieciaki.",
+      "kr_sha256": "4f0f26bd33a1cffb3bf62192827ae9649434d57f04cda76c7c88c6cdd4e50252",
+      "en_sha256": "63c93a3759cddc5f82645b65d31bc5eeb2c37c680f79e174f9d6aec271909219"
+    },
+    "dataList[id=19].content": {
+      "pl": "Tak jest!!",
+      "kr_sha256": "926083e3f8dd7be3c24b759c95028f2d44efeb1edc6173137edd7c50d7782077",
+      "en_sha256": "b704cd7deb16ae5fa29a3a8b6c847977dfeb903d4ea80b4b49bcfa9fedaf10b7"
+    },
+    "dataList[id=1].content": {
+      "pl": "Wątroba siada, człowiek się myli… No, gadają, że ma mnóstwo paskudnych skutków ubocznych, ale nie znaczy to, że nie ma z niej żadnego pożytku.",
+      "kr_sha256": "05cf380b8d103c753bb118b7cc1db0053d18482ba84d1dc1389c7dea95acb83c",
+      "en_sha256": "cdb6d43efacbd363429e3f76eaf1f5e60648c450f26b64c551377adfcddd8a55"
+    },
+    "dataList[id=20].content": {
+      "pl": "Nie myślcie sobie, że szef jest pijusem tylko dlatego, że tak tu teraz leży, jasne? Hę?",
+      "kr_sha256": "da99770fa98b907ec62d4a38204838bcdb33be672c43a931725bf5cef29eec7e",
+      "en_sha256": "1eb5f38139a9628609ec52308e8792065cab01d20c7c958cef5eae02397bed74"
+    },
+    "dataList[id=21].content": {
+      "pl": "Tak jest! Oczywiście!",
+      "kr_sha256": "f697f3d01932a45119ade1bc53daba3deee30babd58d018da97b3461e75682c7",
+      "en_sha256": "8f7569b0b5647d6d31837b43e341cf6019dc1c511e873ac0be0815aae2d8aba0"
+    },
+    "dataList[id=22].content": {
+      "pl": "Ojej, przestań, bo się zawstydzę~ Lej no szybciej, mówię…",
+      "kr_sha256": "9458a5bd97d46f8dddc075ff04636294a8949baab3ccd983dc03c12b37514f93",
+      "en_sha256": "b380ee11c962bb6469b7496d48ad5f062e6c1a79a68ad0a1ec95bfb806e261c7"
+    },
+    "dataList[id=23].content": {
+      "pl": "Podwładny, który próbował zaprowadzić powagę, zwiesił głowę i westchnął przeciągle na te błazeństwa.",
+      "kr_sha256": "330376ed4da7ad1831f974121c2ecda7f000bfb192daee96f5a3971683647eac",
+      "en_sha256": "49826ddde33e66131a6f12e0894c524641490efb44c38647fcb6004df4e49009"
+    },
+    "dataList[id=24].content": {
+      "pl": "Chciałby, żeby Gregor choć trochę się uszanował, ale też wiedział, że od kogoś, kto co dzień urządza popijawy, nie ma co wymagać za wiele.",
+      "kr_sha256": "315fb89e7ef47d640ab85926ed3ae806ee4116757b1a3bc032f27fc4d39a4714",
+      "en_sha256": "8edc59fef742a19d39e7734617cd0c05840f0e08f409159a73b61ffbd9ddf064"
+    },
+    "dataList[id=25].content": {
+      "pl": "No, nie żeby się o niego martwił.",
+      "kr_sha256": "950080ac240cc6c46d941056c13a02b6fcd3e65c40f793bd6456b9f121c0fae5",
+      "en_sha256": "35386b9b53725447dabb11c0e63f3961dae722220ac6385321da9d44c04f665d"
+    },
+    "dataList[id=26].content": {
+      "pl": "Kiedy trzeba, to robi, co trzeba. Nie ma lepszych słów, żeby go opisać.",
+      "kr_sha256": "013ca7874dae6f18d3882cbcb3156c74028689b1959aec87ea19b6ab232aedf1",
+      "en_sha256": "97b53db80fb31497a01a8e940d9bc20cc8f00289b25c75d0335c220b8acdfc41"
+    },
+    "dataList[id=27].content": {
+      "pl": "Człowiek, który wie, gdzie kończy się robota, a zaczyna prywata. To też dobrze do niego pasuje.",
+      "kr_sha256": "9843c00b8f78cde6584661078ad0a3c70c9f0e40b1205514a5b4704354ebbf1f",
+      "en_sha256": "b2de1df5e2a9f2020b9694307754eb14d94b7ec21eb0689031639e553af5e88f"
+    },
+    "dataList[id=28].content": {
+      "pl": "Podwładny, który długo trwał u jego boku, dobrze to wiedział.",
+      "kr_sha256": "718ee2bfd4f7572b5a038063e4999bd36de76cc99879719b765629af352c4943",
+      "en_sha256": "eaaf8edc72c406d3a2409b7e7a861f25cf1e4f72ff3c10d943fe70d90b6cccc2"
+    },
+    "dataList[id=29].content": {
+      "pl": "Wiedział, że ten, kto minutę temu chwiał się pijany, ledwie usłyszy, że jest robota, jednym okrzykiem zrzuca z siebie cały rausz. Ma w sobie siłę jak jakiś potwór.",
+      "kr_sha256": "2ddffd19b922b8528650d112ccec47f960cfd084919655283b37533e0ac88fb9",
+      "en_sha256": "6eee9dea59dc8bd6dee9478118f7d5b8626c058e74f3d54e2fc7029a7666ef37"
+    },
+    "dataList[id=2].content": {
+      "pl": "Jak się żyje w Syndykacie… a ściślej, jak się nie zdycha i trochę dłużej wytrzyma…",
+      "kr_sha256": "aad131b68f860bdfc98fd9f7350c8ce251131bcd1c54e5793582812add362e30",
+      "en_sha256": "91b923df0b0a8ccf4e1f39da025671238f50f05feae1215c5a4e345de286bfac"
+    },
+    "dataList[id=30].content": {
+      "pl": "No. To jak tam, gotowi, żeby przetrzepać te przybłędy?",
+      "kr_sha256": "f147673c6456d26d7320ee52b603266580ae0a1626f7e139d04302fc0a1c0976",
+      "en_sha256": "6512c9887cec78cadb7a7a11e1ac608e4c92ee58703f343a1f8624a040dc99ba"
+    },
+    "dataList[id=31].content": {
+      "pl": "Tak jest! Na dzień, który pan wyznaczył, wszyscy ostrzą miecze.",
+      "kr_sha256": "8b44846e6d559e5305a4d94051e2afd3706c120599ca93b650086a8ddc9288cf",
+      "en_sha256": "4567e353effca74ca7e8d0bd2bf9adb85674d10f217c27a38858dba8a06aa623"
+    },
+    "dataList[id=32].content": {
+      "pl": "Te gnoje z Rodu Ostrza grzebią po całym naszym terenie… Dowódca i pan wicedowódca muszą się porządnie martwić.",
+      "kr_sha256": "4ce3e2f526353297f448b7fe3ce716bcfdd38437760d3004f8a570f9bdaaf4cd",
+      "en_sha256": "eef578dd9ea384f9d04c31051eda6f5351a6751b01306838f2c9b3ccd8ce214e"
+    },
+    "dataList[id=33].content": {
+      "pl": "No, dowódca pewnie tak… Hik.",
+      "kr_sha256": "a82ebc47f188daa7add4d0ad0c7bed9bb5af891c8a8633be3bdfc96afc62d51f",
+      "en_sha256": "2c2289e21626e333bf6fbaaa00c9297c2e683b4936da229f003419b2cd9192ef"
+    },
+    "dataList[id=34].content": {
+      "pl": "Ja tam chcę się tylko z nimi zmierzyć na miecze.",
+      "kr_sha256": "5e678b5e40b8881e163ef89c774c6cea7a358a7ba414d70dec988475b8f1524f",
+      "en_sha256": "0ec81fe923973092312992c1bd2eb2532c646ae024bde1bc831973104c6cb147"
+    },
+    "dataList[id=35].content": {
+      "pl": "Gregor wychylił czarkę jednym haustem, odetchnął z zadowoleniem i mówił dalej.",
+      "kr_sha256": "c5dbdb86017e8af9646e431fdf8cb37d6b965d5cb380eb198edf5575a9c35c69",
+      "en_sha256": "7a063083077e215755a4fb58fa6ccaf2a7fb324a51d4eda75add3ffc1561e72d"
+    },
+    "dataList[id=36].content": {
+      "pl": "Wśród tych, co machają mieczami w Zaułkach, mało jest takich, co naprawdę kochają miecz… Nie?",
+      "kr_sha256": "37a9a7027125105a4052bfeda1a84053816e7f9e1d5a89aa8017d1c71b319ac0",
+      "en_sha256": "efcd94819d6b817212b950b191cc98bb6fcb4f50129a16029c954e91ea345501"
+    },
+    "dataList[id=37].content": {
+      "pl": "Ty też, co? Złapałeś za miecz tylko po to, żeby w Syndykacie zarobić trochę kasy i się popuszyć.",
+      "kr_sha256": "356eb63479a6459de8955789835c0a3b89335ba13c2e21cd9f051941fbef6db8",
+      "en_sha256": "679d70afe01695fb67146fbc1c9b580318ca5950706825aaab758e0b921c2628"
+    },
+    "dataList[id=38].content": {
+      "pl": "Och… N-nie, skądże.",
+      "kr_sha256": "6e6e44aead2e771ebc9475512c7d81dcb2a6462a5c423ae0189625e5ffdcccf4",
+      "en_sha256": "0d1e371af98ab9cadfafa9b466e04fd096f58d91f1c84c63382d788a9b3f1351"
+    },
+    "dataList[id=39].content": {
+      "pl": "Skądże, akurat. …Ech~ W Kurokumo nie ma nikogo, kto by chciał iść prawdziwą drogą miecza.",
+      "kr_sha256": "977bd8af497fad3ed2f507fce5b8fed0f5ef1f4df11f8da371a774518ad4f2af",
+      "en_sha256": "8e0e35e10f5bee5046223aa48d8bb7c90c153b92c4d3cdea98d9c40e01f42dbb"
+    },
+    "dataList[id=3].content": {
+      "pl": "to pod człowiekiem pojawiają się jeden po drugim podwładni.",
+      "kr_sha256": "0ed8a164fad357a55d23c31d39f8f4241a4f601637653a0718b12f319000205b",
+      "en_sha256": "df2d6e6129c2e04a3ebdbc77e7073b1cb2f87e8834808e8598179385e4ecf70c"
+    },
+    "dataList[id=40].content": {
+      "pl": "Podobno kiedyś, no wiesz, w Klanie Kurokumo też wymyślano i szlifowano różne style szermierki… A teraz co~",
+      "kr_sha256": "2ced2654a323e6d55b090c0bef45a631abc156a16e0708525b6fd386d694f65b",
+      "en_sha256": "78fed16d39f25790d81d2ef164529af5a5e0c2811c47bd39d1bcb865a53daab9"
+    },
+    "dataList[id=41].content": {
+      "pl": "Mówiąc to, nerwowo drapał się po głowie, wyraźnie poirytowany.",
+      "kr_sha256": "e0bcdbce331094c10827dc390d6beff320df97c99f58f3c2ecdb472e89a3a5fe",
+      "en_sha256": "5468ed2b6e16a591aff0f4f12bf8f36e8d4ce32f929ced504f371d30ba56b20c"
+    },
+    "dataList[id=42].content": {
+      "pl": "Może to przez to, że weszliśmy pod Kciuk… Wszyscy, co choć trochę umieli machać mieczem, pozakładali własne szkoły i poszli gdzie indziej. Nie?",
+      "kr_sha256": "2d71c80c271612f0f4fbdad21de1a95d36bf91f62533602b11317ff0543c8677",
+      "en_sha256": "567f6ae6c1bd9d5ec478dc84241b8a5d10326cc79e4e33b0d31fffbe605f31c4"
+    },
+    "dataList[id=43].content": {
+      "pl": "Szefie! Nie wolno tak źle mówić o Kciuku. Jak ktoś usłyszy…",
+      "kr_sha256": "cac1edd2a17d7228181b9bd9dea45d80ccc4287af201e734c0c9f42d3ca7dddf",
+      "en_sha256": "5010d5904b87a8f15651ecb8db9985140b253b7be2072bb1a8b1b3cb82f3a582"
+    },
+    "dataList[id=44].content": {
+      "pl": "Aaa~ wiem, wiem. Właśnie dlatego Kurokumo jest teraz w takim stanie.",
+      "kr_sha256": "77018efdf4baed64d485a322d38fcda23cbd7f35bda4ac3ef18214a370f42314",
+      "en_sha256": "35332ba774af7ff7a93d998daed31466b2950ab23d22515b12dcc2f5c836c56f"
+    },
+    "dataList[id=45].content": {
+      "pl": "Bijemy się na rozkaz o grosze. Za późno tu przyszedłem.",
+      "kr_sha256": "6df81776e9d97cd35a6ceae292fcaf008f4625b29032c1de05a6da1f2579bb1c",
+      "en_sha256": "6da21f78752b427f3dd63d641038ead5b2e68d4ce1d59f0717b7a9295c4c797a"
+    },
+    "dataList[id=46].content": {
+      "pl": "Klan Kurokumo to przecież nie szkoła szermierki. Od tego są inne organizacje albo biura Fikserów…",
+      "kr_sha256": "dcde2c9b94242f4c6831cb9007ce5af915ec2dd56bc866b2c50609d0530815a4",
+      "en_sha256": "0575bbf1798bd578bd751ffc2b404ac50cbeb984fb910d6d6307536c833c2ad5"
+    },
+    "dataList[id=47].content": {
+      "pl": "No właśnie! Tyle lat się tu tłukłem! Mam teraz tam się wczołgiwać od nowa?",
+      "kr_sha256": "ecae03c652412fe1680ad83ada3a9cf9e5b2b28b1455757ae4ce08219f6a6482",
+      "en_sha256": "00056d82e21b773baaa8aca9790c6ed89faac212d03f05537628573a064f5caa"
+    },
+    "dataList[id=48].content": {
+      "pl": "Hik! Ale! Ci, z którymi zaraz skrzyżujemy miecze, będą inni!",
+      "kr_sha256": "aad3a94b02d8a68ccb388888a2e1ad7ab9b6281a33abbfa5cdff62cfeaae1415",
+      "en_sha256": "4f5f004d501245217e6a2183c642ba73961e16aea6feca16ee0a957322bcfc7a"
+    },
+    "dataList[id=49].content": {
+      "pl": "Dlatego gorzała tak dobrze smakuje. He, he.",
+      "kr_sha256": "5afad927d118cd55eda571abcc4c7a3b6c127eac3f14a62b731bb7d8adb39c22",
+      "en_sha256": "56a568c42e2829798645d23ae0016d4698cdff7731f75b822db512be78e20056"
+    },
+    "dataList[id=4].content": {
+      "pl": "Póki jest ich niewielu, popracujesz z nimi, pogadasz parę razy i już wiesz, co za jeden…",
+      "kr_sha256": "435a6acf35317dc78be06aa74e89e86d402794eb15a2a4d0501cdd61ea0b3bd3",
+      "en_sha256": "940bfa461aa6be258d4bdc90aa4e41224e01ec640136f61ebe364cb6a4432c43"
+    },
+    "dataList[id=50].content": {
+      "pl": "Mówił szczerze.",
+      "kr_sha256": "053857a5a982581e82bf0912100a5145c1681cedd2b8c1c3e0703199d31c105b",
+      "en_sha256": "449ec25507aa734de421afe3b5a69c73fcd82bd79c461d9ce426cdbdb1231385"
+    },
+    "dataList[id=51].content": {
+      "pl": "Gregor zawsze kochał władać mieczem i to go przywiodło aż do tego Syndykatu, ale…",
+      "kr_sha256": "2aae2b1b05f1f0c804899843702ba811cf5856ed66ca0ab83b971d067a1612b5",
+      "en_sha256": "f19769c15b52cf7ae0b0145618bcc09a6bc8ffacc30da2fbac6be5e255b59e10"
+    },
+    "dataList[id=52].content": {
+      "pl": "trudno mu było znaleźć ludzi, którzy tak jak on traktowaliby miecz na serio.",
+      "kr_sha256": "82691bf79949ce7e25c6032fe5cb8e7e758fcc999288df1df8b161aa2790a763",
+      "en_sha256": "deeb114687b067b3ed5a5aa91581e2fbceeece7a66fe0eb9b5ed293ce83cdbed"
+    },
+    "dataList[id=53].content": {
+      "pl": "Za to jego pozycja szybko rosła, aż dochrapał się stanowiska wicedowódcy, a w nadchodzącej wojnie o wpływy ludzie z Syndykatu mieli w nim największe oparcie.",
+      "kr_sha256": "9ecb8fdc8f47fac5e2629056e630900e1e85a717329403668dcbc048de26e964",
+      "en_sha256": "01db2af4c93957362892cbaac22164203d574b9c0129252aeb29d994fd3a42dc"
+    },
+    "dataList[id=54].content": {
+      "pl": "Dzięki temu otoczyło go tylu podwładnych, którzy go szanowali.",
+      "kr_sha256": "cae2499d62a71060a0ad7868082502bf838998c5b5757b7165bfcfb19fbe1a6e",
+      "en_sha256": "162e4050ffa2c3221f4661566758a9e86be47a7687b7767f50ca94f2c15ee500"
+    },
+    "dataList[id=55].content": {
+      "pl": "Trzeba więc i dziś pilnie mu służyć i choć po trochu odbudowywać roztopiony autorytet tego wspaniałego szefa.",
+      "kr_sha256": "7fc8acb1b12225330d3d47dc82528946ff17e5042c9c1226144b098340ab6186",
+      "en_sha256": "0f031965d81ba98ac66efda04b2ab8f8ef88ea37635a1347d0d409de35d0f13d"
+    },
+    "dataList[id=56].content": {
+      "pl": "Tak myślał podwładny i parsknął cichym śmiechem.",
+      "kr_sha256": "6ef13a4786a5c310b5f705eb7abc1677ae63ed3d73c5db6d9fc4df007f35a8ec",
+      "en_sha256": "44bc357da0fc9157a151d25ca74a8d95239b1bbc4cd80914249f7fcf8dfdabcd"
+    },
+    "dataList[id=57].content": {
+      "pl": "Ej! Gorzała!",
+      "kr_sha256": "819e58718affcde7c03fdf75f48eea7c0a6f90a209d7a2bde2863cb532e0abab",
+      "en_sha256": "75d393410d250ecb6c90d4eab583dcc2edd87bce2abe4a1911054b8d6d03035b"
+    },
+    "dataList[id=58].content": {
+      "pl": "…Tak jest.",
+      "kr_sha256": "98f699f264da1f701d52792826c0a951c7d19d7b8164d46f3b78312150289b81",
+      "en_sha256": "6ec5b24227890cbade056a678add2765f8d7fbd762123865b27d13a34179307d"
+    },
+    "dataList[id=59].content": {
+      "pl": "No i, rzecz jasna, dolewać mu do czarki też trzeba.",
+      "kr_sha256": "02581fcc8ed629f8db616895e3bf6a64fa0ecaeca5cad7c01201cb628bb086f7",
+      "en_sha256": "bb5c36a736519b606c4023ee560155fa59bb495a31cc89a82db96da6faf9f81a"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ale jak się namnoży tylu, że na dziesięciu palcach nie zliczysz, to już człowiek nie ogarnia.",
+      "kr_sha256": "713a1c17ca3cea3bbe8984fb563d0732ae9b9eb81cee6e119f725f28e613f559",
+      "en_sha256": "3b646eafeba2d006a383ad474388ab16de3186028d3f9ead0aa6a19f16338257"
+    },
+    "dataList[id=60].content": {
+      "pl": "…I nastał dzień wojny o wpływy.",
+      "kr_sha256": "b2f05fcb49a278e4e4e323f855ae39b8024b0de3604ddceeecbe04e2386b659f",
+      "en_sha256": "51a5833ce0f0eebd474149aa50d79ed3f648b9c43e0ae8ea81e44e3d8dce1aaa"
+    },
+    "dataList[id=61].content": {
+      "pl": "Klan Kurokumo i Ród Ostrza stanęli naprzeciw siebie w napięciu.",
+      "kr_sha256": "981ff844db4032fdfc1f9fd115a41674af0a934f738a88a95071a0e2cedb6e02",
+      "en_sha256": "f7e6f550ad3c7db95ee8dc8f24b9ed29ed66c1731d9016ba175103ce650d56a4"
+    },
+    "dataList[id=62].content": {
+      "pl": "W pewnym zaułku, gdzie zaraz miały bryzgać krew i strzępy ciał.",
+      "kr_sha256": "bba94cd419bf091272b9c3a54b59d7ac98c00e242d42141bb18b75c3975c713e",
+      "en_sha256": "9a780dbd597efd6768eb3e41c0b9757aaee0b3f6ee56cf1189ffb6827bd6d390"
+    },
+    "dataList[id=63].content": {
+      "pl": "Ej. Uważajcie na tego w słomianym kapeluszu.",
+      "kr_sha256": "9b415c581873bce514e29fc5b7222b6659cbb688edc64bdc636d94f5056fbac1",
+      "en_sha256": "f80e473e403d3106281a90c8de8f658bbcccd79d717545f8dc772b04b27eb472"
+    },
+    "dataList[id=64].content": {
+      "pl": "Głosem tak władczym, że trudno było uwierzyć, iż jeszcze wczoraj chwiał się pijany, Gregor wskazuje kogoś po przeciwnej stronie.",
+      "kr_sha256": "2462b78c84e52b7131714fc83e33589dd3ec001dd0d3351bb2ca084dfccde43b",
+      "en_sha256": "b37f86745fe74c7ff5dd103fd0d3400b021af745889f453055c8c6745fd7f1a1"
+    },
+    "dataList[id=65].content": {
+      "pl": "Hm? Ach, ten w dziwnym kapeluszu?",
+      "kr_sha256": "5b074c4e20c9621e8a9c25548dba10ad126afe64d45c85937e61f9cd3fd6b251",
+      "en_sha256": "bcaeed0417f0627bb567eff744f1ed34330fa5afda91da04e4105fc36d918a29"
+    },
+    "dataList[id=66].content": {
+      "pl": "Ho. Miecz zaprawiony krwią i oczy upiora ostrza.",
+      "kr_sha256": "35e451be499d3ef1be02a924c989f125bea913df9d09eac3e4337929437a6b3e",
+      "en_sha256": "d2b9185cd06057a16cc4a1e42ef7439f30c33d39b76a86c07c076b2ff2b6fbcb"
+    },
+    "dataList[id=67].content": {
+      "pl": "Na słowa wicedowódcy pozostali podwładni też zaczynają jeden po drugim szemrać.",
+      "kr_sha256": "3a6955f54dc92b74539c8b0fdb45c50c90f0b7725f81353e02b0abf300e0e55a",
+      "en_sha256": "d9b83f26dccf6a80baeaace69caf8b01009dbf2a78a3d25be60fd27d80842a17"
+    },
+    "dataList[id=68].content": {
+      "pl": "Ale dla Gregora tym lepiej. Skoro ostrzegł swoich ludzi…",
+      "kr_sha256": "b847058be5af2f8a4889ab015d25aed33d63a223d7383727bbcf83b9d160cda5",
+      "en_sha256": "71c36790d27c1177046ed133cf5bdf77b3c64bab1150b9496d8e7ed8bb46c6aa"
+    },
+    "dataList[id=69].content": {
+      "pl": "to sam zmierzy się z tym groźnie wyglądającym typem.",
+      "kr_sha256": "ae7a80d07eda5c0d966aa77b5933002a15a66a1ef941482d054a0f7f99f2043d",
+      "en_sha256": "969ef149ccdb224227faaedf43f20e529e0d6780a871e247291ad0d15c67841d"
+    },
+    "dataList[id=6].content": {
+      "pl": "A przecież to ludzie, którymi masz się posługiwać jak własnymi rękami i nogami, więc jak weźmiesz jakiegoś z nierówno pod sufitem, to możesz wszystko zawalić. Nie da się tego olać… Głowa pęka.",
+      "kr_sha256": "bd669de852b790cca33aef9bf6c4496198c9093a9a8a842469d410ae362c9ac2",
+      "en_sha256": "3a353720e13bdf7e5df88ab71e043125898cee014cf8bf8ad37a0c213a6a7797"
+    },
+    "dataList[id=70].content": {
+      "pl": "E tam, upiór ostrza czy nie upiór! Potniemy ich jak chmurki na niebie!",
+      "kr_sha256": "efc86d9daa90a50b3df67b7f406d8dfc7719da55931218c4d6ead845a545b9f5",
+      "en_sha256": "852e20d128414ca99cbeeff4cc9593dfc9fcacb99ac5f9ef5694d055971d3b59"
+    },
+    "dataList[id=71].content": {
+      "pl": "Gregor ryknął na całe gardło i dobył miecza…",
+      "kr_sha256": "8de3e9be9525f4eb6da19a80c167fa463b26778a56e87da9055625c231e7b62a",
+      "en_sha256": "dd452e9edb3f926530fca1eee0132b0eb9ac45244ea68fb6af01444e33d8891a"
+    },
+    "dataList[id=72].content": {
+      "pl": "I tak zaczęła się wojna o wpływy.",
+      "kr_sha256": "de7d92bad9ec9a2bd3470f00db2408b5191cfd00d0d970d22490b0a83ed34a59",
+      "en_sha256": "e69340d81a7c3db2a33729a646d97652933da45483138af0433acf8900d11210"
+    },
+    "dataList[id=7].content": {
+      "pl": "I wtedy! Nie ma nic bardziej przydatnego niż gorzała, ot co.",
+      "kr_sha256": "416a37f09513986357fb391436093a7b815584cc350ffe7731133fb9edb5ce29",
+      "en_sha256": "c8b64a90c06af37278450d2603c14c9ea4305c3d9e2b6926259431ebb1eda864"
+    },
+    "dataList[id=8].content": {
+      "pl": "A jak jeszcze sam zacznę się zachowywać, jakbym się porządnie wymoczył w beczce z gorzałą…",
+      "kr_sha256": "adcf8c380f927d276ce936031c5b21eca6ac7188ab823ba01ce4b6c77a1d95ac",
+      "en_sha256": "258170bb4bbee0e0b237f831a1cb3aa9cd51129c4ada78dfcf8deee08e4e02c5"
+    },
+    "dataList[id=9].content": {
+      "pl": "to sobie pomyślą, że ich szef to nic wielkiego, rozumiecie?",
+      "kr_sha256": "0fea92ca1cc270801503ee5af7666e1dcea44806cfaddf8d3fb53e5b419c225f",
+      "en_sha256": "bad383ebe489222563b209d1781364ff3558b1a4816a0244488c88bbcf70ccc8"
+    }
+  }
+}

@@ -149,8 +149,7 @@
     "dataList[id=10108].desc": {
       "pl": "Ósma Tożsamość Yi Sanga",
       "kr_sha256": "516252ccccdc9f00b43f9f8f0ace738377ebfdad5b4dd7665b469ea2cbc43b1d",
-      "en_sha256": "a30d904ca7bd31521d3b94dca1dfde256a1976caf788143ab3e96f7a065a4d44",
-      "origin": "ai"
+      "en_sha256": "a30d904ca7bd31521d3b94dca1dfde256a1976caf788143ab3e96f7a065a4d44"
     },
     "dataList[id=10108].name": {
       "pl": "Yi Sang",
@@ -170,8 +169,7 @@
     "dataList[id=10109].desc": {
       "pl": "Dziewiąta Tożsamość Yi Sanga",
       "kr_sha256": "6ef8833646ec6bbcd1cad5fee421e3aa413cea6eb769c9f7cccceba6b47c0ef4",
-      "en_sha256": "22c0ad8dd788137712d4638509f6915a516921443307264da384b8f53f2a6474",
-      "origin": "ai"
+      "en_sha256": "22c0ad8dd788137712d4638509f6915a516921443307264da384b8f53f2a6474"
     },
     "dataList[id=10109].name": {
       "pl": "Yi Sang",
@@ -191,8 +189,7 @@
     "dataList[id=10110].desc": {
       "pl": "Dziesiąta Tożsamość Yi Sanga",
       "kr_sha256": "f3134e8491515e4ab2fec310315679cfa3fe719db609c850099260ef67dee95e",
-      "en_sha256": "1a80298728aefb74c2e53720427b769e7dc67444e23b40f3f60a4403e29487cc",
-      "origin": "ai"
+      "en_sha256": "1a80298728aefb74c2e53720427b769e7dc67444e23b40f3f60a4403e29487cc"
     },
     "dataList[id=10110].name": {
       "pl": "Yi Sang",
@@ -509,8 +506,7 @@
     "dataList[id=10208].desc": {
       "pl": "Ósma Tożsamość Faust",
       "kr_sha256": "9d4f24649d71897f309c0c57b8f0074eb452548f0fc075e3f6bfc3d39947c26b",
-      "en_sha256": "8081e4899c4b400007a76f8a71a511cd421b4ee9c1fc170d4ec62b2ed8825a63",
-      "origin": "ai"
+      "en_sha256": "8081e4899c4b400007a76f8a71a511cd421b4ee9c1fc170d4ec62b2ed8825a63"
     },
     "dataList[id=10208].name": {
       "pl": "Faust",
@@ -530,8 +526,7 @@
     "dataList[id=10209].desc": {
       "pl": "Dziewiąta Tożsamość Faust",
       "kr_sha256": "13232df0fecfb6ccc24e823073ca679622116654192c14feff0c3095b2756bce",
-      "en_sha256": "297e2946284bd6ac732de402aa6d5713f32395e88d1ccb4ba0bdb62bacfaec74",
-      "origin": "ai"
+      "en_sha256": "297e2946284bd6ac732de402aa6d5713f32395e88d1ccb4ba0bdb62bacfaec74"
     },
     "dataList[id=10209].name": {
       "pl": "Faust",
@@ -551,8 +546,7 @@
     "dataList[id=10210].desc": {
       "pl": "Dziesiąta Tożsamość Faust",
       "kr_sha256": "5037df0e3b58dff80dc695e4a24c864c948d8d2d9e1777f468bc122d31bc0e09",
-      "en_sha256": "9db046ec72e7cc067e4b24e653a8b65464ad441147a19174c5bcd45379f55620",
-      "origin": "ai"
+      "en_sha256": "9db046ec72e7cc067e4b24e653a8b65464ad441147a19174c5bcd45379f55620"
     },
     "dataList[id=10210].name": {
       "pl": "Faust",
@@ -823,8 +817,7 @@
     "dataList[id=10307].desc": {
       "pl": "Siódma Tożsamość Don Quixote",
       "kr_sha256": "317f84474b554cceb46335a0e4b969182dbf9ef4be050c6d6efed8bb70739fd9",
-      "en_sha256": "3b956c46cb05f844188795660680a15b313e46093b51c14539317566deabac15",
-      "origin": "ai"
+      "en_sha256": "3b956c46cb05f844188795660680a15b313e46093b51c14539317566deabac15"
     },
     "dataList[id=10307].name": {
       "pl": "Don Quixote",
@@ -844,8 +837,7 @@
     "dataList[id=10308].desc": {
       "pl": "Ósma Tożsamość Don Quixote",
       "kr_sha256": "65d11d0899dea423e8d4b3be1bf2bc154a84c31d1552b25e5c24c2faee511d1d",
-      "en_sha256": "a713503a1b08e82ee40644b11ee188ed936e24c12343432ced5ef74dcd6667f1",
-      "origin": "ai"
+      "en_sha256": "a713503a1b08e82ee40644b11ee188ed936e24c12343432ced5ef74dcd6667f1"
     },
     "dataList[id=10308].name": {
       "pl": "Don Quixote",
@@ -865,8 +857,7 @@
     "dataList[id=10309].desc": {
       "pl": "Dziewiąta Tożsamość Don Quixote",
       "kr_sha256": "e6420043fe8607d9e959019fd11ec38ee75bc5d76cd9e7224966391cd87b4a61",
-      "en_sha256": "39261778c2ba3911ee692ad3f66cf03352204e974823f11e1444d8249bc45f7b",
-      "origin": "ai"
+      "en_sha256": "39261778c2ba3911ee692ad3f66cf03352204e974823f11e1444d8249bc45f7b"
     },
     "dataList[id=10309].name": {
       "pl": "Don Quixote",
@@ -1158,8 +1149,7 @@
     "dataList[id=10407].desc": {
       "pl": "Siódma Tożsamość Ryōshū",
       "kr_sha256": "6f5b7f0565a37e627190f76d3080a99f0e55db1099e2fd8b36b5909b7d8f745d",
-      "en_sha256": "67dff982fe891f51b00574198a96dc2601453c768578ddf4e0ba478ffd56c445",
-      "origin": "ai"
+      "en_sha256": "67dff982fe891f51b00574198a96dc2601453c768578ddf4e0ba478ffd56c445"
     },
     "dataList[id=10407].name": {
       "pl": "Ryōshū",
@@ -1179,8 +1169,7 @@
     "dataList[id=10408].desc": {
       "pl": "Ósma Tożsamość Ryōshū",
       "kr_sha256": "fdb40b815193f633adf504d82d24897d7915ae0db16e8e2bcb86523981f12cac",
-      "en_sha256": "ea7c2bbf9d39a964f9ad8479e38660973e3f9072a13f9b8d191c5a24334928fd",
-      "origin": "ai"
+      "en_sha256": "ea7c2bbf9d39a964f9ad8479e38660973e3f9072a13f9b8d191c5a24334928fd"
     },
     "dataList[id=10408].name": {
       "pl": "Ryōshū",
@@ -1200,8 +1189,7 @@
     "dataList[id=10409].desc": {
       "pl": "Dziewiąta Tożsamość Ryōshū",
       "kr_sha256": "5ef5184e45fada874c40567844c5adc000cf7c3f9e3d24dc4cf3eaa9f339678e",
-      "en_sha256": "629806446393c395bc7b55e706a6f1b435eae4e43c2685581ba21234bec4af1c",
-      "origin": "ai"
+      "en_sha256": "629806446393c395bc7b55e706a6f1b435eae4e43c2685581ba21234bec4af1c"
     },
     "dataList[id=10409].name": {
       "pl": "Ryōshū",
@@ -1221,8 +1209,7 @@
     "dataList[id=10410].desc": {
       "pl": "Dziesiąta Tożsamość Ryōshū",
       "kr_sha256": "bf803d14b3c8238801c8a5bcc0ebb0ddd21b735937efc7d9fdcb4f73584fd86b",
-      "en_sha256": "b1b0294e2f76b3071d5abe95c41bb4b46f2f6903994c5b231302e65905d840d8",
-      "origin": "ai"
+      "en_sha256": "b1b0294e2f76b3071d5abe95c41bb4b46f2f6903994c5b231302e65905d840d8"
     },
     "dataList[id=10410].name": {
       "pl": "Ryōshū",
@@ -1514,8 +1501,7 @@
     "dataList[id=10508].desc": {
       "pl": "Ósma Tożsamość Meursaulta",
       "kr_sha256": "7e11a80de8acbd3b64fa83a64e4b18dd86f36130806f4cfcd25ce7dd6d4feaaa",
-      "en_sha256": "a69afb1ae7f066eafa4c712d89a622d80e1938e8f1f0e6dee7a0e9702c671439",
-      "origin": "ai"
+      "en_sha256": "a69afb1ae7f066eafa4c712d89a622d80e1938e8f1f0e6dee7a0e9702c671439"
     },
     "dataList[id=10508].name": {
       "pl": "Meursault",
@@ -1535,8 +1521,7 @@
     "dataList[id=10509].desc": {
       "pl": "Dziewiąta Tożsamość Meursaulta",
       "kr_sha256": "1e57b3fe93b28042d334e62ebdb450dfc3eb69372f6b400932cc2df83f3dca1b",
-      "en_sha256": "7966e02a705f0c5ccef633127a1fa570d6b0d905b4c75c0f210ee533448e11b5",
-      "origin": "ai"
+      "en_sha256": "7966e02a705f0c5ccef633127a1fa570d6b0d905b4c75c0f210ee533448e11b5"
     },
     "dataList[id=10509].name": {
       "pl": "Meursault",
@@ -1556,8 +1541,7 @@
     "dataList[id=10510].desc": {
       "pl": "Dziesiąta Tożsamość Meursaulta",
       "kr_sha256": "94df125a6a04944065d25a1d93624d2fc38ea81f3b50680f869dc3767ae55d3d",
-      "en_sha256": "e809117bd1b4ada8a24f9ee6752648b560726c430220fe6ed4af8b72ddb56297",
-      "origin": "ai"
+      "en_sha256": "e809117bd1b4ada8a24f9ee6752648b560726c430220fe6ed4af8b72ddb56297"
     },
     "dataList[id=10510].name": {
       "pl": "Meursault",
@@ -1829,8 +1813,7 @@
     "dataList[id=10608].desc": {
       "pl": "Ósma Tożsamość Hong Lu",
       "kr_sha256": "4261e4a1008f8dd87d9064fb2be2bed9b0585c4b3ee7eff3e6b3322ba1150cfb",
-      "en_sha256": "f777830fa7b7360aa6ab81135b45632d6a6d7a6eb519563f6d6637d8356606df",
-      "origin": "ai"
+      "en_sha256": "f777830fa7b7360aa6ab81135b45632d6a6d7a6eb519563f6d6637d8356606df"
     },
     "dataList[id=10608].name": {
       "pl": "Hong Lu",
@@ -1850,8 +1833,7 @@
     "dataList[id=10609].desc": {
       "pl": "Dziewiąta Tożsamość Hong Lu",
       "kr_sha256": "ef25cb779c3bcc3b767ab980b5cc7cd2c4ae700046031f4ba37cab44f061fcea",
-      "en_sha256": "37083524f0a76ed50f68cf6ea07b41ec7b795ebc9bcacf5b89efc70cb2c64fc7",
-      "origin": "ai"
+      "en_sha256": "37083524f0a76ed50f68cf6ea07b41ec7b795ebc9bcacf5b89efc70cb2c64fc7"
     },
     "dataList[id=10609].name": {
       "pl": "Hong Lu",
@@ -2185,8 +2167,7 @@
     "dataList[id=10708].desc": {
       "pl": "Ósma Tożsamość Heathcliffa",
       "kr_sha256": "07194566af39f1387b577a91fa7304a97efababc5c48bb78a66c7da33db21fb8",
-      "en_sha256": "d980b554828fa3e71bbdd5980d2bcba6b73917702e6cba0bd0dee822875719bf",
-      "origin": "ai"
+      "en_sha256": "d980b554828fa3e71bbdd5980d2bcba6b73917702e6cba0bd0dee822875719bf"
     },
     "dataList[id=10708].name": {
       "pl": "Heathcliff",
@@ -2206,8 +2187,7 @@
     "dataList[id=10709].desc": {
       "pl": "Dziewiąta Tożsamość Heathcliffa",
       "kr_sha256": "831b878587bc9d750504b4c9bb4a94299ea00c52dacb9f8a2035e733560fd033",
-      "en_sha256": "114880e65dc7154f704969026986558d0125b1d6ad4f3b71669ec2b28a0f984b",
-      "origin": "ai"
+      "en_sha256": "114880e65dc7154f704969026986558d0125b1d6ad4f3b71669ec2b28a0f984b"
     },
     "dataList[id=10709].name": {
       "pl": "Heathcliff",
@@ -2227,8 +2207,7 @@
     "dataList[id=10710].desc": {
       "pl": "Dziesiąta Tożsamość Heathcliffa",
       "kr_sha256": "1f3eeea196e709a75f055e168c1fe73dc188cfb553e198fbadcd053d7271f155",
-      "en_sha256": "b12101df69913089bb12f0b04aa72f2d217fd8e7f46afe292da0786ea67ae657",
-      "origin": "ai"
+      "en_sha256": "b12101df69913089bb12f0b04aa72f2d217fd8e7f46afe292da0786ea67ae657"
     },
     "dataList[id=10710].name": {
       "pl": "Heathcliff",
@@ -2542,8 +2521,7 @@
     "dataList[id=10808].desc": {
       "pl": "Ósma Tożsamość Ishmael",
       "kr_sha256": "70b99366f1815a3ce2785a4467848180cf347aa197ac67e0d165a3b70fbb39ab",
-      "en_sha256": "5c9f3d6f9e4a1e25383ef78d5d2537b10559af63f84258ad5b1c04f0d8b47602",
-      "origin": "ai"
+      "en_sha256": "5c9f3d6f9e4a1e25383ef78d5d2537b10559af63f84258ad5b1c04f0d8b47602"
     },
     "dataList[id=10808].name": {
       "pl": "Ishmael",
@@ -2563,8 +2541,7 @@
     "dataList[id=10809].desc": {
       "pl": "Dziewiąta Tożsamość Ishmael",
       "kr_sha256": "b63a7f8210bfc0eff228e3b62d562a28e162f0c278130c82f31aa360ee7e5e6d",
-      "en_sha256": "410fb6ffa77b00ccec63ffa499e1e91161fac14c2deacbc745127a9471acd46a",
-      "origin": "ai"
+      "en_sha256": "410fb6ffa77b00ccec63ffa499e1e91161fac14c2deacbc745127a9471acd46a"
     },
     "dataList[id=10809].name": {
       "pl": "Ishmael",
@@ -2584,8 +2561,7 @@
     "dataList[id=10810].desc": {
       "pl": "Dziesiąta Tożsamość Ishmael",
       "kr_sha256": "ff2011302e92ca1c42747f0ea3e7396cbfc056422f42515d12b20cb5eb9e11f8",
-      "en_sha256": "2ac66a6ffc059900ffcd860a344d7b149b53265b247cf5f4e855e8f3f95f8c21",
-      "origin": "ai"
+      "en_sha256": "2ac66a6ffc059900ffcd860a344d7b149b53265b247cf5f4e855e8f3f95f8c21"
     },
     "dataList[id=10810].name": {
       "pl": "Ishmael",
@@ -2878,8 +2854,7 @@
     "dataList[id=10908].desc": {
       "pl": "Ósma Tożsamość Rodion",
       "kr_sha256": "61b3986ceccde0d861c75b1bf47aa7d237260490c0615c7298b58220d7a44549",
-      "en_sha256": "3f9c559ba82201180cdfa8014be2972aa6f69a76357d4fb93f519e0c3e88972d",
-      "origin": "ai"
+      "en_sha256": "3f9c559ba82201180cdfa8014be2972aa6f69a76357d4fb93f519e0c3e88972d"
     },
     "dataList[id=10908].name": {
       "pl": "Rodion",
@@ -2899,8 +2874,7 @@
     "dataList[id=10909].desc": {
       "pl": "Dziewiąta Tożsamość Rodion",
       "kr_sha256": "dfe9a56b3aba10f2181947048e0313c8f2f52923880f6b1be5bf2809ba94b3de",
-      "en_sha256": "a9e86011aca311ff7754cf4750ad06809b809b54a08250367ea4cb6f83b39aea",
-      "origin": "ai"
+      "en_sha256": "a9e86011aca311ff7754cf4750ad06809b809b54a08250367ea4cb6f83b39aea"
     },
     "dataList[id=10909].name": {
       "pl": "Rodion",
@@ -2920,8 +2894,7 @@
     "dataList[id=10910].desc": {
       "pl": "Dziesiąta Tożsamość Rodion",
       "kr_sha256": "b5b3f53998d6fd7505322e844c2124aa53beddf78cda7bf6cf863888c1313ced",
-      "en_sha256": "d7201081e5424f11bdf5b0c4b465e10a8f4aee0fe6380348ef0953c529ed8f32",
-      "origin": "ai"
+      "en_sha256": "d7201081e5424f11bdf5b0c4b465e10a8f4aee0fe6380348ef0953c529ed8f32"
     },
     "dataList[id=10910].name": {
       "pl": "Rodion",
@@ -3255,8 +3228,7 @@
     "dataList[id=11009].desc": {
       "pl": "Dziewiąta Tożsamość Sinclaira",
       "kr_sha256": "85582871037584628867edd370dbe0dd896927c747d1b69dfefc293e39a336f4",
-      "en_sha256": "81b99e7359ba6ed107b27b4fd57b338e65a94c79dc2ab547395453ad06f40c8b",
-      "origin": "ai"
+      "en_sha256": "81b99e7359ba6ed107b27b4fd57b338e65a94c79dc2ab547395453ad06f40c8b"
     },
     "dataList[id=11009].name": {
       "pl": "Sinclair",
@@ -3569,8 +3541,7 @@
     "dataList[id=11107].desc": {
       "pl": "Siódma Tożsamość Outis",
       "kr_sha256": "c168e71ace7f2511f7b069b918f5d9f9ec4330b114ee9f5d8c3e90f13986187a",
-      "en_sha256": "f865a2e72ed572a5e6d454878481e683ef79379b24d715ccb394da5d1c9eee83",
-      "origin": "ai"
+      "en_sha256": "f865a2e72ed572a5e6d454878481e683ef79379b24d715ccb394da5d1c9eee83"
     },
     "dataList[id=11107].name": {
       "pl": "Outis",
@@ -3590,8 +3561,7 @@
     "dataList[id=11108].desc": {
       "pl": "Ósma Tożsamość Outis",
       "kr_sha256": "08fa3d99b14f5bfc5c513e3a5f7d88e332e0605341b29988ae66100a2d2e33f0",
-      "en_sha256": "38cc1a28cff009edfa0a354faebdc96ff61c708d2b70f7b334adc9d4aa9d3239",
-      "origin": "ai"
+      "en_sha256": "38cc1a28cff009edfa0a354faebdc96ff61c708d2b70f7b334adc9d4aa9d3239"
     },
     "dataList[id=11108].name": {
       "pl": "Outis",
@@ -3611,8 +3581,7 @@
     "dataList[id=11109].desc": {
       "pl": "Dziewiąta Tożsamość Outis",
       "kr_sha256": "d66c457b7c251926953f0a04780969b63dae098749ab7bd3ca4ac06e4fd0cc61",
-      "en_sha256": "1c0f8fcbb23a7a1b39496db4351a5b97a33eda50b1bbe1209b266355926c444f",
-      "origin": "ai"
+      "en_sha256": "1c0f8fcbb23a7a1b39496db4351a5b97a33eda50b1bbe1209b266355926c444f"
     },
     "dataList[id=11109].name": {
       "pl": "Outis",
@@ -3632,8 +3601,7 @@
     "dataList[id=11110].desc": {
       "pl": "Dziesiąta Tożsamość Outis",
       "kr_sha256": "e6efe1f9bc8edf68826816276d94f950adc3a5ac49ae5fab88044a816cd5d185",
-      "en_sha256": "a343577463423545bbb817d3404c3b22a575faf60ec4b6b1ca93e789c7c15af0",
-      "origin": "ai"
+      "en_sha256": "a343577463423545bbb817d3404c3b22a575faf60ec4b6b1ca93e789c7c15af0"
     },
     "dataList[id=11110].name": {
       "pl": "Outis",
@@ -3925,8 +3893,7 @@
     "dataList[id=11208].desc": {
       "pl": "Ósma Tożsamość Gregora",
       "kr_sha256": "58b3d99902be72c6babdac75600bf92f83469f38add0086c3c6745269a8a4ff0",
-      "en_sha256": "5c32468a86869d8f8692b8a63bd0125ef350cf2c92f97a364e42fe52b31ac2d1",
-      "origin": "ai"
+      "en_sha256": "5c32468a86869d8f8692b8a63bd0125ef350cf2c92f97a364e42fe52b31ac2d1"
     },
     "dataList[id=11208].name": {
       "pl": "Gregor",
@@ -3946,8 +3913,7 @@
     "dataList[id=11209].desc": {
       "pl": "Dziewiąta Tożsamość Gregora",
       "kr_sha256": "9a0d09a31930ff3b99f7ee1cfa0d0d402430ba6906ecec20764a78a6be6e8051",
-      "en_sha256": "63d686e5f6ba46780fa520601c6bf4bbb4aa0bf786a76a06d81635fb5cbf391b",
-      "origin": "ai"
+      "en_sha256": "63d686e5f6ba46780fa520601c6bf4bbb4aa0bf786a76a06d81635fb5cbf391b"
     },
     "dataList[id=11209].name": {
       "pl": "Gregor",

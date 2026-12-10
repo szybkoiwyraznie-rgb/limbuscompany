@@ -1,0 +1,54 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "T-to niemożliwe! Ten atak nie mógł nie zadziałać. Na pewno stosują jakąś sztuczkę!",
+      "kr_sha256": "ca73f421ac614eeff4a6086347bd820943fa0568fef83749e9f361dbef4b7008",
+      "en_sha256": "25f43d41f466e91120895b084476432b0056d88746b8f05b61085e647b2bc676"
+    },
+    "dataList[id=1].content": {
+      "pl": "Chwila, przed chwilą wziąłeś ode mnie pięć godzin. To czemu znowu bierzesz ode mnie trzy? Od tamtego wziąłeś tylko dwie!",
+      "kr_sha256": "4b10fdcf7421e20595e7d01ed4de2a88bf510458704c162509c24afdfca1d997",
+      "en_sha256": "e2e84bda0e15ba50e5ea16a9fa2c0929cff7387a516ad3276c9e63e68b9d8608"
+    },
+    "dataList[id=2].content": {
+      "pl": "Oddam, jak tylko się z nimi rozprawimy. Na razie skupmy się na walce.",
+      "kr_sha256": "2d257257f013edd23f4a01355725ca6e62a7992f9b21cfed99ab571236b2e6e3",
+      "en_sha256": "66bf43bc8b9d4e5d3bf03190964d764b87b3843ee8a052017c89a89a746a32cb"
+    },
+    "dataList[id=3].content": {
+      "pl": "A kiedy to będzie? Za trzy godziny? Cztery? Walka ciągnie się dłużej, niż myśleliśmy!",
+      "kr_sha256": "b4ee93ff8c50849e3d038edf55c50e08dd1c0dc56db48440c1e4bad250b4665d",
+      "en_sha256": "ec6e2dec4c44371e17f1103fcfcaff282c2eba6c4182a224ffe60f01817ed026"
+    },
+    "dataList[id=4].content": {
+      "pl": "Wiem. Dlatego nie żałujmy i użyjmy więcej naszego czasu…",
+      "kr_sha256": "d5ff8beee6d62f1c00a4598d43f377851a631534c184dcc9002a3b23a4dd7bf6",
+      "en_sha256": "23115219bc3dec798f8f0cbe4cb051a125ee132a8c7be33c3de4dfbadd3ccf7c"
+    },
+    "dataList[id=5].content": {
+      "pl": "Ja dam najwyżej godzinę. Resztę weź od innych. Ostatnio też podzieliłeś przez dwanaście, a resztę…",
+      "kr_sha256": "f0b2f42775ffa7f772c31b20aae19c5a6f78c3c9bbe53cad8057e566341a00cb",
+      "en_sha256": "9dd57aeeb77815b1127efe591208669166968bffca312f219581ced6db13d906"
+    },
+    "dataList[id=6].content": {
+      "pl": "Znowu ta twoja reszta z dzielenia! Dodać i odjąć porządnie nie umiesz, a się wymądrzasz…",
+      "kr_sha256": "a99baec074a89698d8d7813b7b3c765648be2cc46718f6b3c83669ca1ca22afc",
+      "en_sha256": "a4b092298d958080de511efe804a263431519ad14f75b50709fb739f859953ab"
+    },
+    "dataList[id=7].content": {
+      "pl": "Coś ty powiedział? Kto to był? Ten nowy, co ostatnio doszedł, nie?",
+      "kr_sha256": "520708d5b650479aa551ca4c88b6cc72d4ba4d5182648e2a424dceead0dd12a3",
+      "en_sha256": "3233bbe4ae004cd36538a6719af6c968b9856140eda9752488be1ddd3bac0cf4"
+    },
+    "dataList[id=8].content": {
+      "pl": "<Kłócą się między sobą.>",
+      "kr_sha256": "d8472ea057fb2aae3231bcbc3084dcd2a22e1be147d82e9a8585f8e44a5f2fbe",
+      "en_sha256": "5098c1c5c169d12c5a910907d0f6db3c3ff08d335eaabd7905fc14df14ce428a"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ach, chyba rozumiem. Chodzi o to, że to nasza jedyna okazja, tak?",
+      "kr_sha256": "ab06ce2d2e64a3f5916c400642d507fda29bf3819c36dfa3dd3e1d0726e40680",
+      "en_sha256": "f8ef19ce9016d534950e11a8cf73734bb39536373bed6368ce04d1b74fdfe71e"
+    }
+  }
+}

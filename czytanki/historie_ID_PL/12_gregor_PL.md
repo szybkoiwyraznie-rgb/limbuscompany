@@ -6,23 +6,23 @@
 
 **Gregor** (*Sekcja 6 Stowarzyszenia Liu*): Niesprawiedliwe? A co niby jest takie niesprawiedliwe, kolego? Aż mnie zaciekawiło.
 Gregor lekko odrzucił na bok tego, którym dotąd potrząsał za kołnierz, kucnął przed tym, który to powiedział, i spojrzał mu w oczy.
-**Cierpiący łobuz** (*???*): Ugh… Przede wszystkim to dziwne, że z pięści leci ci ogień, nie?
+**Obolały łobuz** (*???*): Ugh… Przede wszystkim to dziwne, że z pięści leci ci ogień, nie?
 **Gregor:** W Mieście byle Fikser, na jakiego się nadepnie, nosi broń zamówioną w Warsztacie, a ciebie dziwi coś takiego?
 **Gregor:** Poza tym, jak was tłukłem, to żadnej magii ognia nie używałem. To o co chodzi?
-**Cierpiący łobuz:** Jaka tam magia…
+**Obolały łobuz:** Jaka tam magia…
 **Gregor:** Kolego… po prostu jesteś słaby i tyle. To po co zaczepiasz faceta, który sobie spokojnie przechodzi? Hę?
-**Cierpiący łobuz:** No właśnie! O to chodzi!
+**Obolały łobuz:** No właśnie! O to chodzi!
 Gregor, który właśnie poprawiał okulary, zrobił minę w rodzaju “hę?”.
-**Cierpiący łobuz:** Bo jak to możliwe, żeby taki stary dziad! Rozłożył na łopatki ośmiu młodziaków?!
+**Obolały łobuz:** Bo jak to możliwe, żeby taki stary dziad! Rozłożył na łopatki ośmiu młodziaków?!
 **Gregor:** Stary…
 Na czole Gregora pojawiła się cienka zmarszczka, ale zaraz się wygładziła.
 No cóż, przez te wszystkie lata Gregor słyszał takie rzeczy nie raz i nie dwa.
 **Gregor:** Doświadczony… Jest takie ładne słowo: doświadczony, młodzieńcze. Co?
-**Cierpiący łobuz:** I-i do tego taki kurdupel!
+**Obolały łobuz:** I-i do tego taki kurdupel!
 **Gregor:** Kurdupel…
-**Cierpiący łobuz:** I w ogóle o siebie nie dba!
+**Obolały łobuz:** I w ogóle o siebie nie dba!
 **Gregor:** Nie… No bez przesady…
-**Cierpiący łobuz:** Jaka tam przesada?! Nieogolony, włosy związane byle jak! Ty-
+**Obolały łobuz:** Jaka tam przesada?! Nieogolony, włosy związane byle jak! Ty-
 Łup.
 Pięść, którą Gregor wymierzył w leżącego, buchnęła płomieniem, a włosy zaczęły trzeszczeć w ogniu.
 Gregor wyjął z kieszeni nieco pogniecionego papierosa, wsunął go do ust i przytknął końcówkę do pięści.
@@ -48,32 +48,32 @@ to i to jest na swój sposób słuszne.
 
 ## Pomoc kuchenna R.P.M.: historia Gregora
 
-**Tępy zbir** (*???*): Haa, ha… Mam cię! Ty gnoju! Dawaj wszystko, co masz!
+**Ciamajdowaty zbir** (*???*): Haa, ha… Mam cię! Ty gnoju! Dawaj wszystko, co masz!
 Gregor został zapędzony w ślepy zaułek. Naprzeciw stał ktoś, kto go ścigał.
 Poprawił chwyt na długim mieczu, trzymanym oburącz, i powoli wyrównywał oddech. Wyglądał, jakby lada chwila miał rozpłatać Gregora na dwoje.
-**Tępy zbir:** Nie… nie masz już dokąd uciec. Ha, nie męcz mnie na darmo, tylko…
+**Ciamajdowaty zbir:** Nie… nie masz już dokąd uciec. Ha, nie męcz mnie na darmo, tylko…
 …mówił coś tam ścigający, kiedy…
-**Tępy zbir:** Ej! Gdzie…
+**Ciamajdowaty zbir:** Ej! Gdzie…
 …Gregor z łoskotem zniknął gdzieś na prawo.
 Ktoś, kto wyglądał na członka jakiegoś Syndykatu z Zaułków, rzuca przekleństwa i powoli rusza w głąb uliczki, tam, gdzie przed chwilą był Gregor.
 Żelazne drzwi oblepione czerwoną rdzą. Gregor na pewno się tu schował.
-**Tępy zbir:** Cholera… Myślałeś, że w ciasnym pomieszczeniu długi miecz na nic się nie zda?
+**Ciamajdowaty zbir:** Cholera… Myślałeś, że w ciasnym pomieszczeniu długi miecz na nic się nie zda?
 Zachichotał, wsunął miecz za pas i wyjął drugi, krótszy.
-**Tępy zbir:** Głupek. Noszę dwa miecze nie bez powodu… Khe, khe.
+**Ciamajdowaty zbir:** Głupek. Noszę dwa miecze nie bez powodu… Khe, khe.
 Z paskudnym śmieszkiem członek Syndykatu wchodzi za drzwi.
 Nie wiedział jednak, że to właśnie jest pułapka.
 **Gregor** (*Zaułki Dystryktu 23*): Mam… cię.
-**Tępy zbir:** Ach?!
+**Ciamajdowaty zbir:** Ach?!
 Przecież przed chwilą, kiedy się rozglądał, Gregora nie było, a tu nagle wyrasta mu za plecami.
 Nie mógł w to uwierzyć.
-**Tępy zbir:** J-jak…
+**Ciamajdowaty zbir:** J-jak…
 **Gregor:** Długi miecz czy krótki, nic mnie to nie obchodzi… Jeszcze żaden materiał, który sam wlazł do mojej ‘pracowni’, nie wyrwał mi się z rąk.
-**Tępy zbir:** M-materiał…?
+**Ciamajdowaty zbir:** M-materiał…?
 **Gregor:** No, ty… dałeś się złapać na haczyk. Świeżynka prosto od producenta.
 Dopiero wtedy ponury prześladowca zrozumiał.
 Że miejsce, do którego wpadł w pościgu… to magazyn lokalu w Zaułkach Smaku.
 **Gregor:** No i po co zaczepiasz kogoś, kto sobie spokojnie idzie… Człowiek o niczym nie myśli, a i tak zaczyna sprawdzać, czy świeży z ciebie towar.
-**Tępy zbir:** T-to tutaj… to ten… Ryōshū i jej pasz…
+**Ciamajdowaty zbir:** T-to tutaj… to ten… Ryōshū i jej pasz…
 **Gregor:** Uff… Tak. R.P.M. Choć nazwa lokalu mi się nie podoba.
 Prześladowca… albo rabuś. Tak czy inaczej, zdegradowany już do roli żałosnej ofiary, wymamrotał to drżącym ze strachu głosem.
 Nawet on, świeżo upieczony członek Syndykatu, który jeszcze słabo znał okolicę, słyszał co nieco o lokalach rozsianych po zaułkach Dystryktu 23, w których robi się paszteciki z ludzkiego mięsa.
@@ -83,13 +83,13 @@ Nawet on, świeżo upieczony członek Syndykatu, który jeszcze słabo znał oko
 **Gregor:** Ej, ty też tak uważasz, nie? Od zbioru materiału przez krojenie po obróbkę wszystko robię ja, to chyba mogłaby chociaż poprawić nazwę lokalu?
 Stuk, stuk tępą stroną starego chińskiego tasaka.
 Postukując nim w ramię spiętej ofiary, Gregor wylewa swoje żale.
-**Tępy zbir:** O-oczywiście! Pana zdanie powinno się liczyć!
+**Ciamajdowaty zbir:** O-oczywiście! Pana zdanie powinno się liczyć!
 **Gregor:** Oj, przestań. Przed chwilą było “ty gnoju” i tak dalej… a tu nagle “pan”, aż mnie ciarki przechodzą.
-**Tępy zbir:** P-przepraszam!
+**Ciamajdowaty zbir:** P-przepraszam!
 **Gregor:** …Nie przepraszaj. I tak cię nie wypuszczę.
-**Tępy zbir:** P-proszę pana! Skoro jest pan taki świetny, to powinien pan sprzątnąć tę, co tam na górze firmuje wszystko swoim imieniem, i zająć jej miejsce! J-ja pomogę…
+**Ciamajdowaty zbir:** P-proszę pana! Skoro jest pan taki świetny, to powinien pan sprzątnąć tę, co tam na górze firmuje wszystko swoim imieniem, i zająć jej miejsce! J-ja pomogę…
 **Gregor:** Ho, ho… To niezły pomysł, co?
-**Tępy zbir:** Naprawdę? To jeśli tylko mnie pan… spokojnie wypuści…!
+**Ciamajdowaty zbir:** Naprawdę? To jeśli tylko mnie pan… spokojnie wypuści…!
 **Gregor:** Ech, ale hałasujesz.
 Na tym rozmowa się skończyła, a w pomieszczeniu słychać było już tylko krojenie i siekanie.
 **Gregor:** No… dzięki, że tak dobrze o mnie myślisz, kolego. Ale i tak nie umiem jeszcze robić pasztecików, że palce lizać, jak szefowa kuchni Ryōshū.
@@ -192,19 +192,19 @@ I mówi tak:
 Kanapa zapadła się głęboko, a obcasy grubych skórzanych butów stuknęły o blat stołu.
 Zaraz potem wokół zaczęło się gorączkowe szeleszczenie i przetrząsanie kieszeni…
 **Gregor:** Hm? O, niech będzie. Dziś zapalę tego.
-**Zdenerwowany pirat** (*Piraci Dwóch Haków*): Tak jest!
+**Spięty pirat** (*Piraci Dwóch Haków*): Tak jest!
 **Gregor:** A ogień~?
 **Bystry pirat** (*Piraci Dwóch Haków*): Proszę bardzo!
 Jeden z marynarzy stojących obok w pośpiechu pstryknął zapalniczką i podsunął mu ją.
 Gregor, jakby był do tego aż nazbyt przyzwyczajony, kiwnął brodą, przytknął papierosa do płomienia i z lubością się zaciągnął.
 **Gregor:** Puuh… Niezły, co? Z jakiego portu?
-**Zdenerwowany pirat:** Miał go przy sobie ten, którego niedawno przywieźliśmy jako ‘gościa’. Jeśli pan sobie życzy, to od niego…
+**Spięty pirat:** Miał go przy sobie ten, którego niedawno przywieźliśmy jako ‘gościa’. Jeśli pan sobie życzy, to od niego…
 **Gregor:** E, daj spokój, daj spokój. Jeszcze się chłop wystraszy i wyzionie ducha. I tak mi się zaraz znudzi~
-**Zdenerwowany pirat:** Tak jest…
+**Spięty pirat:** Tak jest…
 **Gregor:** Ale, ale…
 Strzepnął dwa razy popiół na dłoń marynarza, który nadstawiał ją jako popielniczkę, znów wziął papierosa w usta i powiódł wzrokiem po marynarzach ustawionych przed nim w szeregu.
 **Gregor:** No, czas na poranną odprawę. Zaczynamy od tych po lewej. Melduj, jak tam nasze boczne interesy.
-**Zdenerwowany pirat:** A, tak jest! My od perfum z syren złapaliśmy ostatnio nową syrenę i…
+**Spięty pirat:** A, tak jest! My od perfum z syren złapaliśmy ostatnio nową syrenę i…
 Na jego polecenie marynarze po kolei recytują, co słychać w ich działkach.
 Utarg z perfum z syren, lodów i różnych innych drobiazgów chaotycznie wpadał mu jednym uchem i wypadał drugim.
 **Gregor:** … Hm, no. Niech będzie.
@@ -213,14 +213,14 @@ Utarg z perfum z syren, lodów i różnych innych drobiazgów chaotycznie wpada�
 **Gregor:** Co, języki połknęliście? Czemu nikt nic nie mówi? Ja nikogo nie obwiniam~
 **Gregor:** I tak myślałem, że na żadnym z nich się nie zarobi… Nasz główny interes to przecież co innego, nie?
 **Gregor:** … Co z naszymi ‘gośćmi’?
-**Przydatny pirat** (*Piraci Dwóch Haków*): Licząc z tym nowo przyjętym, siedzi u nas w sumie sześciu.
+**Obrotny pirat** (*Piraci Dwóch Haków*): Licząc z tym nowo przyjętym, siedzi u nas w sumie sześciu.
 **Gregor:** A klienci, którzy się o nich dopytują?
-**Przydatny pirat:** Podobno dwóch prowadzi rozmowy. Jeden z nich jest z Gniazda i podobno ma gruby portfel…
+**Obrotny pirat:** Podobno dwóch prowadzi rozmowy. Jeden z nich jest z Gniazda i podobno ma gruby portfel…
 **Gregor:** Fiuu, nieźle~
-**Przydatny pirat:** A, i jeszcze jedna rzecz godna uwagi…
-**Przydatny pirat:** Przywieźliśmy kierownika zespołu, chyba wysłanego przez jakąś… firmę. Pewnie zaraz ktoś przyjdzie z gigantycznym okupem, nie?
+**Obrotny pirat:** A, i jeszcze jedna rzecz godna uwagi…
+**Obrotny pirat:** Przywieźliśmy kierownika zespołu, chyba wysłanego przez jakąś… firmę. Pewnie zaraz ktoś przyjdzie z gigantycznym okupem, nie?
 **Gregor:** Oho… Kierownik zespołu. Słono będzie kosztował.
-**Przydatny pirat:** Jak na kierownika zespołu wyglądał trochę na rozkojarzonego… Ale to nie sprawa, którą musiałby się pan przejmować, panie zastępco kapitana.
+**Obrotny pirat:** Jak na kierownika zespołu wyglądał trochę na rozkojarzonego… Ale to nie sprawa, którą musiałby się pan przejmować, panie zastępco kapitana.
 **Gregor:** Ech, dobra~ Dobra robota~
 **Gregor:** Wy też się nieźle namęczycie~ Kapitan się obija, więc rządzi wami jakiś zastępca niskiej rangi. Co nie?
 **Zbiry:** Skądże!
@@ -242,126 +242,126 @@ I to był też… powód, dla którego zastępcą kapitana był ktoś tak cwanie
 **Gregor:** Grzeczny. Właśnie tak, mrugnij. Dopóki twoi kumple nie przyjdą z okupem, pomieszkasz sobie z nami. To wtedy nie umrzesz. Fajnie, nie?
 **Gregor:** Oho, oczy ci wyschły? Czemu nie mrugasz? Jeszcze ci się chce stawiać?
 **???:** N-nie! Nie…
-**Zdenerwowany pirat:** … Glup.
+**Spięty pirat:** … Glup.
 … Marynarze za każdym razem patrzyli, jak tak traktuje każdego przywiezionego gościa, więc nie mogli się go nie bać.
 Może kapitan, którego zwą Hookiem, wiedział o tym i dlatego zostawił wszystko na jego głowie.
 A czy Gregora to męczy, czy nie, kapitana pewnie niespecjalnie obchodziło.
 
 ## Wicedowódca Klanu Kurokumo: historia Gregora
 
-**Gregor** (*Wicedowódca Klanu Kurokumo*): Y'know what's cool about alcohol? It makes people honest.
-**Gregor:** It kills your liver, makes you sloppy... lotsa downsides, sure. But I gotta say, it's got its uses.
-**Gregor:** If you're a part of a Syndicate... I mean, if you survive long enough in a Syndicate, that is...
-**Gregor:** ... you'll be getting some underlings.
-**Gregor:** Three, four underlings? Easily manageable. I can figure them out after chatting and working with 'em a few times.
-**Gregor:** But once you start getting 10 or more underlings, it gets a bit... hard to manage.
-**Gregor:** They're supposed to be my eyes and ears, hands and feet, right? I don't want any bad apples in any of that. One bad apple could mess everything up. Which means that I still gotta remain hands-on... which is annoying as hell.
-**Gregor:** And that! My friends, is when alcohol comes in useful. Mmhmm.
-**Gregor:** And if I act like I just downed a whole-ass barrel...
-**Gregor:** ... they'll start to think 'oh man, I got assigned to some brainless drunk as my Captain'.
-**Gregor:** Especially our new recruits, who's never seen me sober.
-**Gregor:** That's when they start to let some things slip. Things that let me know who they really are.
-**Gregor:** Pretty useful, huh? This alcohol...
-**Gregor:** Now... c'mon. Pour me some liquor already~
-**Wierny podwładny** (*Klan Kurokumo*): Seriously, Captain...? You should've saved that speech for when the recruits ain't around. They're all here, y'know?
-**Gregor:** Unnnh? Uh... They are?
-It's been about 30 minutes since the child started this slurring rant. His face was flat against the table the entire time, of course.
-It was unclear whether that fact registered or not as he continued to mumble at the poor subordinate who had the misfortune of sitting next to him.
-**Wierny podwładny:** Listen up, boys and girls.
-**Zbiry** (*Klan Kurokumo*): Yessir!!
-**Wierny podwładny:** Just 'cuz our Captain is a bit sloshed don't mean that he's just some common drunkard, ya got that? Answers!
-**Zbiry:** Yessir! Of course not!
-**Gregor:** Aw, c'mon, man. You're makin' me blush. Just shaddap and pour, 'kay?
-The subordinate's effort to bring back a semblance of dignity to this gathering was immediately dashed by the child's casual demeanor.
-He wished that the child would act with some gravitas for once, but... that was probably a tall order for someone who holds these drinking parties pretty much every day.
-Well, he wasn't exactly worried for the child, though.
-He knew that the Captain was the man who gets the job done, regardless of his usual demeanor.
-The man who knew when to get serious.
-The subordinate knew that very, very well. He'd been at the child's side for a long enough time to know.
-He knew that the child had a bizarre power to get over any hangover or drunkenness with a single roar. Every time he was assigned a job, he'd stumble up, roar, and he'd be sober. No hangover or anything.
-**Gregor:** Alrighty, boys! Are we ready to teach those hobos that dared to encroach on our territory a lesson?
-**Wierny podwładny:** Yessir! Everyone's been whetting their blades in preparation for that very day, sir!
-**Wierny podwładny:** Those Blade Lineage bastards have been a thorn in our side. Not just to the Patriarch, but to you as well.
-**Gregor:** Well, the Patriach... well, that's none of my business. But... hic.
-**Gregor:** All I wanna do is test their mettle. See what they're made of.
-The child downed the liquor with a single gulp, then let out a satisfied sigh.
-**Gregor:** The Backstreets swordsmen rarely ever really swing their swords for the love of it... Eh?
-**Gregor:** I bet you're the same, you... You learned how to swing that thing around just so you can strut about, puffed chest and all, eh? Scare some people, make some cash...
-**Wierny podwładny:** T-that's not it.
-**Gregor:** "T-that's not it." C'mon. Sigh... Kurokumo Clan's got a severe lack of boys and girls who are serious about the way of the blade.
-**Gregor:** Didya know that our predecessors in the Kurokumo Clan used to train in a real martial arts style? Many of them, in fact? Just look at us now...
-The child scratched his hair, obviously annoyed.
-**Gregor:** Who knows, maybe everyone who was serious about the blade just got tired of working for the Thumb. Maybe that's why they all left the Clan to make their own dojos and stuff. Am I wrong?
-**Wierny podwładny:** Captain! You can't talk about the Thumb like that! What if...
-**Gregor:** I-I know, I know. And that's exactly why the Kurokumo Clan's in the shitter right now.
-**Gregor:** Makin' pocket money here and there, doin' whatever they tell us to do, fighting whoever they tell us to fight... I joined up with the gang way too late for all the fun.
-**Wierny podwładny:** But Kurokumo Clan ain't a dojo. They've got Syndicates and Fixer Offices for that kinda—
-**Gregor:** Oh, are ya tellin' me that I should just leave everything I've built up in the Clan just to be a rookie again at some other place? Man, seriously?
-**Gregor:** Hic! BUT! Oh, I have such high expectations for the upcoming battle. They're special, I just know it.
-**Gregor:** That's exactly why I'm in a good mood. Heh.
-The child was speaking from his heart.
-He's always loved to wield his blade, and that's what led him to joining this Syndicate.
-... But he was disappointed to learn that not many members of the Kurokumo Clan shared his passion.
-Still, his passion for the blade was what brought him to a relatively high position of the Captain within the Clan; he soon became one of Kurokumo Clan's best men for the upcoming strife.
-And that's why so many of his men showed him proper respect.
-The subordinate laughed a little to himself.
-Tonight, he'll try to restore the Captain's drained dignity among his men back to full. The Captain didn't deserve such derision; he really was an impressive swordsman.
-**Gregor:** Hey! Where's my drink?
-**Wierny podwładny:** ... Yessir, coming right up.
-Along with restoring his liquor cup to full.
-... Thus came the day of the strife.
-The Kurokumo Clan, the Blade Lineage... It was a face-off. The tension between the two Syndicates was palpable.
-That alleyway will soon be littered with blood and flesh of many men.
-**Gregor:** Watch out for that one in the bamboo hat, boys and girls.
-It was as though the child had transformed from a common drunk to a Captain overnight; with a commanding voice, he points at a man on the other side of this standoff.
-**Rodion** (*Wakashu Klanu Kurokumo*): Huh? Oh, that weird-hatted guy?
-**Ryōshū** (*Wakashu Klanu Kurokumo*): Oho. His sword has seen much blood. And his eyes... eyes of a blade fiend.
-The henchmen begin murmuring fearfully at the Captain's warning.
-But that's exactly what the child wanted. Now that his men will try to steer clear of that one...
-... he'll get the hat man all to himself.
-**Gregor:** Blade fiend or blunder fiend, I don't care! Let's split the clouds!
-The child shouted from the top of his lungs and unsheathed his blade.
-And that's how the strife began.
+**Gregor** (*Wicedowódca Klanu Kurokumo*): Wiecie, gorzała, ona robi z człowieka całkiem szczerego gościa.
+**Gregor:** Wątroba siada, człowiek się myli… No, gadają, że ma mnóstwo paskudnych skutków ubocznych, ale nie znaczy to, że nie ma z niej żadnego pożytku.
+**Gregor:** Jak się żyje w Syndykacie… a ściślej, jak się nie zdycha i trochę dłużej wytrzyma…
+**Gregor:** to pod człowiekiem pojawiają się jeden po drugim podwładni.
+**Gregor:** Póki jest ich niewielu, popracujesz z nimi, pogadasz parę razy i już wiesz, co za jeden…
+**Gregor:** Ale jak się namnoży tylu, że na dziesięciu palcach nie zliczysz, to już człowiek nie ogarnia.
+**Gregor:** A przecież to ludzie, którymi masz się posługiwać jak własnymi rękami i nogami, więc jak weźmiesz jakiegoś z nierówno pod sufitem, to możesz wszystko zawalić. Nie da się tego olać… Głowa pęka.
+**Gregor:** I wtedy! Nie ma nic bardziej przydatnego niż gorzała, ot co.
+**Gregor:** A jak jeszcze sam zacznę się zachowywać, jakbym się porządnie wymoczył w beczce z gorzałą…
+**Gregor:** to sobie pomyślą, że ich szef to nic wielkiego, rozumiecie?
+**Gregor:** Zwłaszcza żółtodzioby, które nigdy nie widziały mnie trzeźwego.
+**Gregor:** I wtedy wystarczy jedno, dwa szczere słowa i już czujesz, co to za typ.
+**Gregor:** No i co, przydatna rzecz ta gorzała, nie?
+**Gregor:** No… to szybciutko dolej mi~
+**Wierny podwładny** (*Klan Kurokumo*): Znowu to samo… Szefie, jak już pan musi takie rzeczy mówić, to wtedy, kiedy dzieciaków nie ma.
+**Gregor:** Hę? Ee… Tak?
+Gregor od pół godziny leżał policzkiem na stole i bełkotał, obracając językiem, który dawno mu się poplątał.
+Czy zdawał sobie z tego sprawę, czy nie… powtarzał tylko w kółko to samo temu, kto siedział obok.
+**Wierny podwładny:** Ej, dzieciaki.
+**Zbiry** (*Klan Kurokumo*): Tak jest!!
+**Wierny podwładny:** Nie myślcie sobie, że szef jest pijusem tylko dlatego, że tak tu teraz leży, jasne? Hę?
+**Zbiry:** Tak jest! Oczywiście!
+**Gregor:** Ojej, przestań, bo się zawstydzę~ Lej no szybciej, mówię…
+Podwładny, który próbował zaprowadzić powagę, zwiesił głowę i westchnął przeciągle na te błazeństwa.
+Chciałby, żeby Gregor choć trochę się uszanował, ale też wiedział, że od kogoś, kto co dzień urządza popijawy, nie ma co wymagać za wiele.
+No, nie żeby się o niego martwił.
+Kiedy trzeba, to robi, co trzeba. Nie ma lepszych słów, żeby go opisać.
+Człowiek, który wie, gdzie kończy się robota, a zaczyna prywata. To też dobrze do niego pasuje.
+Podwładny, który długo trwał u jego boku, dobrze to wiedział.
+Wiedział, że ten, kto minutę temu chwiał się pijany, ledwie usłyszy, że jest robota, jednym okrzykiem zrzuca z siebie cały rausz. Ma w sobie siłę jak jakiś potwór.
+**Gregor:** No. To jak tam, gotowi, żeby przetrzepać te przybłędy?
+**Wierny podwładny:** Tak jest! Na dzień, który pan wyznaczył, wszyscy ostrzą miecze.
+**Wierny podwładny:** Te gnoje z Rodu Ostrza grzebią po całym naszym terenie… Dowódca i pan wicedowódca muszą się porządnie martwić.
+**Gregor:** No, dowódca pewnie tak… Hik.
+**Gregor:** Ja tam chcę się tylko z nimi zmierzyć na miecze.
+Gregor wychylił czarkę jednym haustem, odetchnął z zadowoleniem i mówił dalej.
+**Gregor:** Wśród tych, co machają mieczami w Zaułkach, mało jest takich, co naprawdę kochają miecz… Nie?
+**Gregor:** Ty też, co? Złapałeś za miecz tylko po to, żeby w Syndykacie zarobić trochę kasy i się popuszyć.
+**Wierny podwładny:** Och… N-nie, skądże.
+**Gregor:** Skądże, akurat. …Ech~ W Kurokumo nie ma nikogo, kto by chciał iść prawdziwą drogą miecza.
+**Gregor:** Podobno kiedyś, no wiesz, w Klanie Kurokumo też wymyślano i szlifowano różne style szermierki… A teraz co~
+Mówiąc to, nerwowo drapał się po głowie, wyraźnie poirytowany.
+**Gregor:** Może to przez to, że weszliśmy pod Kciuk… Wszyscy, co choć trochę umieli machać mieczem, pozakładali własne szkoły i poszli gdzie indziej. Nie?
+**Wierny podwładny:** Szefie! Nie wolno tak źle mówić o Kciuku. Jak ktoś usłyszy…
+**Gregor:** Aaa~ wiem, wiem. Właśnie dlatego Kurokumo jest teraz w takim stanie.
+**Gregor:** Bijemy się na rozkaz o grosze. Za późno tu przyszedłem.
+**Wierny podwładny:** Klan Kurokumo to przecież nie szkoła szermierki. Od tego są inne organizacje albo biura Fikserów…
+**Gregor:** No właśnie! Tyle lat się tu tłukłem! Mam teraz tam się wczołgiwać od nowa?
+**Gregor:** Hik! Ale! Ci, z którymi zaraz skrzyżujemy miecze, będą inni!
+**Gregor:** Dlatego gorzała tak dobrze smakuje. He, he.
+Mówił szczerze.
+Gregor zawsze kochał władać mieczem i to go przywiodło aż do tego Syndykatu, ale…
+trudno mu było znaleźć ludzi, którzy tak jak on traktowaliby miecz na serio.
+Za to jego pozycja szybko rosła, aż dochrapał się stanowiska wicedowódcy, a w nadchodzącej wojnie o wpływy ludzie z Syndykatu mieli w nim największe oparcie.
+Dzięki temu otoczyło go tylu podwładnych, którzy go szanowali.
+Trzeba więc i dziś pilnie mu służyć i choć po trochu odbudowywać roztopiony autorytet tego wspaniałego szefa.
+Tak myślał podwładny i parsknął cichym śmiechem.
+**Gregor:** Ej! Gorzała!
+**Wierny podwładny:** …Tak jest.
+No i, rzecz jasna, dolewać mu do czarki też trzeba.
+…I nastał dzień wojny o wpływy.
+Klan Kurokumo i Ród Ostrza stanęli naprzeciw siebie w napięciu.
+W pewnym zaułku, gdzie zaraz miały bryzgać krew i strzępy ciał.
+**Gregor:** Ej. Uważajcie na tego w słomianym kapeluszu.
+Głosem tak władczym, że trudno było uwierzyć, iż jeszcze wczoraj chwiał się pijany, Gregor wskazuje kogoś po przeciwnej stronie.
+**Rodia** (*Wakashu Klanu Kurokumo*): Hm? Ach, ten w dziwnym kapeluszu?
+**Ryōshū** (*Wakashu Klanu Kurokumo*): Ho. Miecz zaprawiony krwią i oczy upiora ostrza.
+Na słowa wicedowódcy pozostali podwładni też zaczynają jeden po drugim szemrać.
+Ale dla Gregora tym lepiej. Skoro ostrzegł swoich ludzi…
+to sam zmierzy się z tym groźnie wyglądającym typem.
+**Gregor:** E tam, upiór ostrza czy nie upiór! Potniemy ich jak chmurki na niebie!
+Gregor ryknął na całe gardło i dobył miecza…
+I tak zaczęła się wojna o wpływy.
 
 ## Dziedzic Rodu Edgarów: historia Gregora
 
-There are things in this world one could never grow accustomed to.
-The bizarre tang of the dregs, a broken piece of tea leaves from the last fill of the teacup from the pot.
-The disappointing flavor of lukewarm Scotch whiskey, diluted from melted ice.
-... And the taste of nightmares that continue to haunt me, despite my hatred of them.
-In that awful dream, I am visited by the one I abhor the most.
-The beast that took my little sister and destroyed my family...
-The cunning, cruel wolf... who took so much from me that I can't even recall all that he's deprived me of...
-The one who took my arm and left me to wear this shameful, hateful arm... the wretch that took my arm but not my life, leaving me to live out this abominable life.
-He never arrives alone. In this nightmare, I am beset by foes on all sides with no escape in sight.
-Is this the true magnitude of my fear?
-A body born weak and ailing, a body that forces me to struggle tooth and nail just to survive those that seek to harm me... cannot conquer the fear from the source?
-I aim with the sharpened tip of my saber and stab them all with gloom-tempered swordplay I have trained my entire life in.
-But that nightmare always ends with my flailing defeat, its conclusion distant and unreachable.
-As the dream draws to a close, I come to a certain understanding.
-... That once again, I am the robbed one, the one deprived of even a chance to struggle.
-Then I awaken from the nightmare.
-... I struggled desperately to escape the yoke of my weak constitution.
-I couldn't simply continue to live in my parents' glory. There were far too many vultures circling me for a chance to take my place, my wealth.
-I could not appear weak before them.
-I learned how to wield a blade. Trained my body.
-I grew far too familiar with the pain that ravaged my lungs. Yet my damnably weak body cared not for my determination; it pressed upon me with such cruelty.
-But that is how I have protected what is mine. What I could get my hands on.
-A good home. Quality clothes. Delectable food. My inheritance.
-Once, I even found myself absorbed in that presumptuous belief that I may have overcome the curse I was born with.
-But there was something that had completely slipped my mind.
-The vagabond I saw at that tempestuous manor...
-The resentful eyes of that ill-tempered vagrant, burning with hatred behind his wet, ragged hair.
-He appeared before me, as I was still drunk on delusion.
-Just like then... I could see my fear reflected in his eyes. My fear that he is here to take everything I have.
-He cut off my arm in the blink of an eye.
-... I don't even want to think back to this memory.
-Merely recalling that memory makes my stump ache. I feel the bitter taste of stomach acid rising up my throat.
-But I won't be defeated like this.
-He wants to play hide-and-seek, does he? Very well. He shall have it.
-To sever this nightmare from me... this intangible terror...
-The wolven hunt must begin.
-... Because slaying the source of horror with my own hands is the only way to free myself from it.
+Są na świecie rzeczy, do których nie sposób przywyknąć.
+Dziwaczny smak okruchu herbacianego liścia, który wypłynął z ostatnią filiżanką z dzbanka i przypadkiem trafił pod zęby.
+Smak szkockiej whisky, której nie wypiło się w porę, aż wielka kostka lodu stopniała i rozwodniła ją w mętną ciecz.
+…I smak koszmarów, które powracają, choćbym nie wiem jak tego nie chciał.
+W tym śnie nawiedza mnie ten, którego nigdy więcej nie chcę spotkać.
+To coś, co odebrało mi siostrę i zmiotło mój dom…
+Ten przebiegły, okrutny wilk, który odebrał mi tyle drogich rzeczy, że nie potrafię ich nawet spamiętać…
+Ten, przez którego mam tę rękę… tę rękę, która przynosi mi wstyd tak wielki, że aż jej nienawidzę. Ten, który zabrał mi rękę, ale zostawił życie, żebym ciągnął dalej ten piekielny żywot.
+On nigdy nie przychodzi sam. Napiera na mnie mnóstwo ich, tylu, że otaczają mnie ze wszystkich stron.
+Czy to miara mojego strachu?
+Czy to znaczy, że to ciało, od urodzenia słabowite, które bez zaciekłego wysiłku nie zdoła oprzeć się żadnej sile z zewnątrz, nie potrafi przezwyciężyć strachu płynącego z samego jego rdzenia?
+Mierzę w nich wyostrzoną szablą i wbijam w nich szermierkę, której poświęciłem całe życie i którą wykułem w przygnębieniu.
+Ale ten sen zawsze kończy się moją porażką: zostaje mi tylko szamotanina i nieosiągalny cel.
+W końcu zdaję sobie sprawę.
+Że i tym razem nie zdołam stawić oporu, będę tylko tym, któremu się odbiera.
+I budzę się z koszmaru.
+…Rozpaczliwie walczyłem, by przezwyciężyć wrodzoną słabość.
+Bo zbyt wiele było szakali, które czyhały na moją pozycję i pieniądze, bym mógł żyć beztrosko, licząc tylko na plecy rodziców.
+Musiałem jak najmniej okazywać przed nimi słabość.
+Nauczyłem się władać szablą, wyrobiłem kondycję.
+Ból, od którego pękały płuca, stał mi się niemal bliski. Przeklęte ciało, bez względu na to, co czułem, łamało się raz za razem i przygniatało mnie, jakby modliło się, bym się roztrzaskał.
+Tak, krok po kroku, broniłem tego, co zdołałem zdobyć.
+Dobrego domu i ubrań… jedzenia, a nawet spadku.
+Był czas, gdy w swojej zarozumiałości myślałem nawet, że może udało mi się przezwyciężyć klątwę ciążącą na moim ciele.
+Ale zupełnie zapomniałem.
+O tym, którego zobaczyłem w rezydencji smaganej burzą…
+o tym żebraku z włosami jak szmaciany worek, o pełnym żalu spojrzeniu kogoś, kto wybuchał gniewem przy najlżejszym dotknięciu.
+Zjawił się przede mną wtedy, gdy najbardziej upajałem się zarozumiałością.
+Tak jak wtedy… w jego oczach odbijał się mój lęk, że odbierze mi wszystko.
+Ręka odleciała w okamgnieniu.
+…Nie chcę nawet o tym myśleć.
+Już samo wspomnienie sprawia, że odcięte miejsce zaczyna mrowić, a z pustego żołądka podchodzą mdłości.
+Ale tak się nie złamię.
+Chce się bawić w berka? Proszę bardzo, właśnie na to czekałem.
+Jeśli mam odciąć ten koszmar… ostatni skrawek tego nieuchwytnego strachu,
+nie pozostaje nic innego, jak rozpocząć polowanie na wilka.
+…Bo w końcu skuteczne będzie tylko jedno: zabić jego źródło własnymi rękami.
 
 ## P11210 — Proboszcz La Manchalandu
 
@@ -1214,7 +1214,7 @@ I hadn't told him the first thing about the thread I wanted. Still, when he head
 | 11206 | Południowa Sekcja 4 Stowarzyszenia Zwei: historia Gregora | PL |
 | 11207 | Zastępca kapitana Piratów Dwóch Haków: historia Gregora | PL |
 | 11208 | Wicedowódca Klanu Kurokumo: historia Gregora | PL |
-| 11209 | Dziedzic Rodu Edgarów: historia Gregora | EN (fallback) |
+| 11209 | Dziedzic Rodu Edgarów: historia Gregora | PL |
 | 11210 | P11210 | PL |
 | 11211 | P11211 | PL |
 | 11212 | P11212 | PL |

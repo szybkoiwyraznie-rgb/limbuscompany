@@ -1,0 +1,219 @@
+{
+  "entries": {
+    "dataList[id=0].content": {
+      "pl": "Haa… To co to w ogóle za robalo-kraby?!",
+      "kr_sha256": "d1b630ad24bf4b28ebd4c80a2c871e3f73a36f73b92a5223cc3c9ebecc948f2b",
+      "en_sha256": "6cda846f4857f4a9a7f5e15f5dbb426c9af739a3286dec416b4da0d0041458f6"
+    },
+    "dataList[id=10].content": {
+      "pl": "<I-Ishmael?>",
+      "kr_sha256": "59cc92bdd7aa14a67cc13b4a8dc2308d5b26b2cafcf550d81f3a41bcbc99ee65",
+      "en_sha256": "1bb0676d9f03f951d9298bb15afeb0b88534ddc46e77c448afe12a2c353a8f97"
+    },
+    "dataList[id=11].content": {
+      "pl": "Nie mogłem już dłużej się temu przyglądać i właśnie chciałem zapytać Ishmael, co się z nią dzieje, kiedy…",
+      "kr_sha256": "ddf9c19badcf5c6a48b908ad970e8f220e868c27c62981f5d817cba67d31a698",
+      "en_sha256": "39d7d63e8032addab5cf771c615dbfca25d8de8e8c9ab7115cd5adcb03582daa"
+    },
+    "dataList[id=12].content": {
+      "pl": "Hej~ Już się za nie zabraliście?",
+      "kr_sha256": "4d31e3fa41437c387c0e7bdbf6d3498d2165564971fd255c76cf0e010a09fd7f",
+      "en_sha256": "56e04135e606307fc41f6486446667bf90f04e0422ffd48750b38a9aa35d9276"
+    },
+    "dataList[id=13].content": {
+      "pl": "Z daleka zbliżało się do nas kilka osób w czymś, co wyglądało na kombinezony robocze.",
+      "kr_sha256": "6a80944c66cb11fd4354ee3dbc81766441cf9e5d478554deb2613936431e27df",
+      "en_sha256": "6c0787eead3e95e69dd852239ef2fd8243ac1caaa15f1e37bba6b0089c771c4a"
+    },
+    "dataList[id=14].content": {
+      "pl": "Mika, Mika! To przecież nasi drodzy klienci, trochę więcej grzeczności…",
+      "kr_sha256": "846a23fddd638cab9fbd3704d6ee17818993a9881fa62486e92d5fea50311301",
+      "en_sha256": "9441e35e85712fd54bd4dfda130584990207491c71d06aa9b5a8648911a986b3"
+    },
+    "dataList[id=15].content": {
+      "pl": "Ach… no tak.",
+      "kr_sha256": "8bbc05e40019b21ca551bd3c9536c33ece8873274ac76634b7d722c1e27325f5",
+      "en_sha256": "cc6fc6bb141dfacb2fe6dd703e949ebcb4ac2966b956cf1e97d847af40323552"
+    },
+    "dataList[id=16].content": {
+      "pl": "C.T.",
+      "kr_sha256": "fff9e249deb58f7992db0f39942c2a9ea393624bb8d9c3efd8402cf9ae900d46",
+      "en_sha256": "92d84aa4dfc4b7b180c92d2e8f6e60f14198d13983c37d64bb35bea821498fb8"
+    },
+    "dataList[id=17].content": {
+      "pl": "Pani Ryōshū chyba pyta, co to takiego…",
+      "kr_sha256": "5d7a91c31086d77f0767a63d8af2f3605bb85cf5b2d24ba077b8fd74c466a373",
+      "en_sha256": "3072c9fc465e7cbb0f9ed0f5ca207b3cad7fa9e5ace2f073c03358b12a6ed08e"
+    },
+    "dataList[id=18].content": {
+      "pl": "Rain, oni mówią o nas “co to takiego”… Naprawdę mam być grzeczna?",
+      "kr_sha256": "aa3c6bcf05f25accd8f5cb065d1f3cc73da934f2f520826ee9cd7331cb60d7bb",
+      "en_sha256": "f6316daf98a9c66d5fb9ede5abf37d6d8e458ee6f9d379eee04687d1aeb645cb"
+    },
+    "dataList[id=19].content": {
+      "pl": "Ćśś, ćśś…",
+      "kr_sha256": "7e6312a1999e1c45b786a5862e7a7bd75ed9ed274107e3542303ff64e9ea2bf7",
+      "en_sha256": "14cbe4b9420d20ef4c80a188d4402f94844bdce0e9bfc507813ae0fce44d8a73"
+    },
+    "dataList[id=1].content": {
+      "pl": "Słuchaj… nie patrz na mnie, jak o to pytasz. Skąd niby mam wiedzieć?",
+      "kr_sha256": "647a9d5c0276f587cdd8d58390774b43ddd8b5c738395fbd77b32e5a7b9eb87c",
+      "en_sha256": "016126672e2582aa1a65e1833963a968fb41118c6b6aaa39b0b296f4db3844e4"
+    },
+    "dataList[id=20].content": {
+      "pl": "To mogą być wrogowie. Hej! Przedstawić się!",
+      "kr_sha256": "0d6ff8eebfccac490512e71474c537dbbc31867e6ecf0d65a3b47928c3e25446",
+      "en_sha256": "1dbc8431a81788f72a1c38e6d6ffe3a94256cd7f5774e388642055a9cce75911"
+    },
+    "dataList[id=21].content": {
+      "pl": "Czy nie przekazano państwu informacji o nas…?",
+      "kr_sha256": "2b28472ac4e2c1a7c0502fed4f9c96ae700b7236131346f929377c5aaea43c7a",
+      "en_sha256": "21570602d864363bc271747e38b5ffa3f4e70b84265c8e433e36a0201e7ce566"
+    },
+    "dataList[id=22].content": {
+      "pl": "Owszem, żadnych. Zupełnie jak szpiedzy, którzy wkręcają się pod wiarygodnie brzmiącą przykrywką.",
+      "kr_sha256": "a1fa3ee3e12054956a51a1c1aa6b9e98ee005a28464e2db1b0c9dea8f40e0a1f",
+      "en_sha256": "aa403e326ce592e791ee194dffe75a7de054f1e19f3d501794e8fe6caa576cdc"
+    },
+    "dataList[id=23].content": {
+      "pl": "Wie pani co, szpiedzy chyba mieliby trochę lepiej przemyślaną metodę…?",
+      "kr_sha256": "12f5eb96b40b1915faeaa44b6306805617b9bf9dd6fdc9a4882ba44d53cdc227",
+      "en_sha256": "eb1ae5a32f1067efb18fe1dbd3487bffd888c2f6ff3f410059d84c1c5c97266b"
+    },
+    "dataList[id=24].content": {
+      "pl": "Zapewne. Pani Outis, to osoby, z którymi tym razem współpracujemy.",
+      "kr_sha256": "4c2788c795c8b05524a04e22cab217cb301184ebd31b70e4484e732e472d0562",
+      "en_sha256": "e198ed8d68e344affe815823b462789a21bd11f31aaa5b7e6131a3bf74b5a9c7"
+    },
+    "dataList[id=25].content": {
+      "pl": "Ekhm… Następnym razem mów od razu.",
+      "kr_sha256": "16bf320e5bd711f9eaa6d900e24beab2be427a7eba6eb2aba29c99e41ed33be0",
+      "en_sha256": "dc9d0698e09512f1391300ba48e17dc9df23eda840f9f3a20d63ae925f0dd967"
+    },
+    "dataList[id=26].content": {
+      "pl": "Miło nam, pani Miko, panie Rain. Jesteśmy LCB, Dział Autobusowy Limbus Company.",
+      "kr_sha256": "a9d314ea092013c1cc15b3b803ffc3b670b64320261b3d207be7f71bfcf85ede",
+      "en_sha256": "2794f36a4397c6f2ad576c274a5182682ed1a4f44310695778e296c60d884d4d"
+    },
+    "dataList[id=27].content": {
+      "pl": "Autobus… Zgadza się. Tamten pan też mówił o was “ci z autobusu”.",
+      "kr_sha256": "1444d78fd9006b0596ede0504b355589fcbfaa663ff0ee6bc3329073a307864e",
+      "en_sha256": "e3b44fef2e7aa2cd321ab255d2340abe773ec57a5ee00656338719952a8b3923"
+    },
+    "dataList[id=28].content": {
+      "pl": "Słyszałam, że zespół Before z LCC już tu był. Ten pan to zapewne…",
+      "kr_sha256": "a5b71d281a8a20a9826c65c3bcd65eb30bf8b9242baab94a281e7a13c5974639",
+      "en_sha256": "c31b16c7515d2967952ac2107fda1d3b4cbf06678b8bc8484c08a929efeabbb3"
+    },
+    "dataList[id=29].content": {
+      "pl": "Eee, chwileczkę, jeszcze raz zerknę na wizytówkę… LCC… B. Tak, zgadza się.",
+      "kr_sha256": "646c10f878c792f3df950e8acc1fc85f30e9ddd887ae5995c700c973b4f2713a",
+      "en_sha256": "1c7882f0e5143be8c82ef66727b9052129c503114271de24b654b27a160764d7"
+    },
+    "dataList[id=2].content": {
+      "pl": "Wcale na ciebie nie patrzyłem! Ty to masz manię prześladowczą, wiesz? Wystarczy, że ktoś wspomni o robalach, a ty od razu…",
+      "kr_sha256": "c3274dc76db2cef10d62b8777c9b111c4add3677d06966b24d951350b9f40748",
+      "en_sha256": "ed5db5a22f1439dcc88cb86374e72fc21ba68641b831caef8f0aedb87d1b5639"
+    },
+    "dataList[id=30].content": {
+      "pl": "Skoro wszystko się zgadza, wracajmy do warsztatu i tam pogadamy. Przy okazji obejrzę ten autobus.",
+      "kr_sha256": "db411dbeb3feea83aa75cf45f8fd4762648c9f761e64272017b1ff0eb05bd5ed",
+      "en_sha256": "dfdcc095281c6e979d94bb17510afc5b5ea0b781ae59e02f54ae91e6af93f082"
+    },
+    "dataList[id=31].content": {
+      "pl": "Głupio tak stać tutaj i rozmawiać, nie?",
+      "kr_sha256": "78f616740a53bd6883b38f8f191de9ae8ff5653635d0c64126ecaa1c710efe60",
+      "en_sha256": "12f7379faf856d9f670444cc9d9885b808804ff3f54ce0113101742a96aa2ad3"
+    },
+    "dataList[id=32].content": {
+      "pl": "<Czemu oni… mówią o nas “klienci”?>",
+      "kr_sha256": "73b772984ee412fd91b10c07c0c3d357fcbc90073a3324e89add6b64f9a950b1",
+      "en_sha256": "5d2a76621a48193ac05cd519e617a2d34cba4710ae38554cfd0665f331e24ba6"
+    },
+    "dataList[id=33].content": {
+      "pl": "Nie… Właściwie po co myśmy tu w ogóle przyjechali?",
+      "kr_sha256": "b7358ff5d67058d2b9f21c0db804fa92e89c25a6fe1efe27d7b54958d4ff7df7",
+      "en_sha256": "43adc0c82be7566136f44da557ee326d5e0df44d76e3a29571068f1ed3bc9f0a"
+    },
+    "dataList[id=34].content": {
+      "pl": "W skrócie: nasz cel, U Corp., to Gniazdo złożone ze statków na Wielkim Jeziorze. Dlatego w obecnej postaci Mephistopheles nie zdoła się tam przeprawić.",
+      "kr_sha256": "e9e980eccb00ce605540d04543b0930c26bbb54d3474ebd9b7ef80bf8bed01dc",
+      "en_sha256": "d7f0f571fe7d3c64cb348706e1a0ca44aca4cf1b8f0e4dd963f125ffe69054d2"
+    },
+    "dataList[id=35].content": {
+      "pl": "A poza tym… warunki na Wielkim Jeziorze zmieniają się z minuty na minutę.",
+      "kr_sha256": "823ae22cd70e1dc53398f455c68e9e1fa38b3c729a2acb6b8f02d9cc2c0ea69d",
+      "en_sha256": "f418050813775da32fa04da8711bd227aadec65c970e71921c8f997d4ee47729"
+    },
+    "dataList[id=36].content": {
+      "pl": "Potrzebny będzie statek… który na tym jeziorze wytrzyma.",
+      "kr_sha256": "1ae17c27421006edf21d64e1221f7856e5990879613a7ecf54678102ec29c6d2",
+      "en_sha256": "c3fae75aaea48447523002e53f5d7e316bab0739782d999f8d408987f4393372"
+    },
+    "dataList[id=37].content": {
+      "pl": "Właśnie. Dlatego zawczasu znaleźliśmy odpowiedni warsztat i zawarliśmy umowę na przeróbkę autobusu.",
+      "kr_sha256": "a4bc875ae58f9811f25a2de11054a30364d3b834ed5b91e5c3a299b9c74aa805",
+      "en_sha256": "4944832f31dceb3613a10c07a30d3c627880c5d82c09df3ca41f4a5b4885b42b"
+    },
+    "dataList[id=38].content": {
+      "pl": "Hmm… To… ma być odpowiedni?",
+      "kr_sha256": "0cd419030fe8e63aecb69466b122cb0a493c4bfeb5a3b35f5a9ac791fc3aeb9e",
+      "en_sha256": "e2d54e4444f8a36875e76d74de89ff0a3712555c5e513b2040bd41b74cf62053"
+    },
+    "dataList[id=39].content": {
+      "pl": "…Ha. Wchodzimy.",
+      "kr_sha256": "b190bdccbf3c8752828be09d4b14ee5aa7f997731d3e0fce24a3d9bf2da93361",
+      "en_sha256": "58df3e12966457698577c9e0933ec8236977ba160342c980e7b8566a69d6adcc"
+    },
+    "dataList[id=3].content": {
+      "pl": "Kh…",
+      "kr_sha256": "fa6dfbfab24b1bf2fb0a3df82374200d805cb40a442c44b743019cf46fcb139d",
+      "en_sha256": "90cff8da2d996e0f91b2ca97b5f03faf95f8870bf7ca18f0691b989b083704a1"
+    },
+    "dataList[id=40].content": {
+      "pl": "Hmm… Czyżby ostatnia firmowa kolacja aż tak nadwyrężyła budżet? Przecież kazali zamawiać, ile kto zje, to zamawiałam…",
+      "kr_sha256": "c1ee7b2a5c615f57faf1d7cd27c9a4ddc1fbf1af53726e43be13811ea4eb58c5",
+      "en_sha256": "109e2c5c4490710b20d318788c73c78a062c98d62c4a64bdface403e047dea2a"
+    },
+    "dataList[id=41].content": {
+      "pl": "Tak jak mówiła Rodion, na widok tego obskurnego warsztatu sam zacząłem się zastanawiać nad finansami firmy, ale…",
+      "kr_sha256": "f0901072f918a78a263656f532f12af2f9f12320b3e8737d75b7343dc32adcce",
+      "en_sha256": "9393447ce2be9165f092e79b40aa25ef5facb82ed7b0f58d416a8f40e73245f9"
+    },
+    "dataList[id=42].content": {
+      "pl": "…uznałem, że dalsza rozmowa na ten temat nic dobrego nie przyniesie, i dałem sobie spokój.",
+      "kr_sha256": "5bfdf216e8660d482dfd08b9bde87db4146d57961f994169bdaae75504d5046c",
+      "en_sha256": "d5eefedb81f7f38ecc8588d2b0850ca76cd7fbeba2e0d3f84612237b51f4de9e"
+    },
+    "dataList[id=4].content": {
+      "pl": "…To <size=110%>śmiecio</size>kraby.",
+      "kr_sha256": "da96adbc0cb68f24c1b9ef1f1b073f3f7069daf07d2ef128490557589fb18f0d",
+      "en_sha256": "79e1bb108db96b9dd52c6007e1a02bc3d0719af22fd2a00b85decd74336f6300"
+    },
+    "dataList[id=5].content": {
+      "pl": "<Co?>",
+      "kr_sha256": "15bff0b3b530a5a33c90e6e9e16f71922068ffd1cb03278de69cd170f3b427b1",
+      "en_sha256": "e2b0bf4b20b53012240a05b070e615b7eeef44dd04497f902f2828406feabd6c"
+    },
+    "dataList[id=6].content": {
+      "pl": "Ishmael nagle wtrąciła się do rozmowy.",
+      "kr_sha256": "29b5c876925e7fd545a7b81288283ec12b94a5b2d6aaf96112088d794dcc814a",
+      "en_sha256": "24929403cfaa70e184cb77e8b8b6e2244323735b20d7be92addd6da2e26ab361"
+    },
+    "dataList[id=7].content": {
+      "pl": "<size=110%>Śmiecio</size>kraby. Przyczepiają sobie do pancerzy śmieci i złom i robią z nich jednocześnie dom i broń.",
+      "kr_sha256": "8b70051fb213e4b3df45d665c8e565ce02f9af6b948374d208653a6c95f0440d",
+      "en_sha256": "829200a61194bee01527933fbb260985d8769678f94e4a188b15217fa883b356"
+    },
+    "dataList[id=8].content": {
+      "pl": "Uciążliwe bestie… Wyskakują znienacka na ludzi pracujących nad wodą, często rzucają się na każdego, kto się tu kręci, a z dnia na dzień jest ich coraz więcej…",
+      "kr_sha256": "7887035c218635dba644a41cc352587d651a5ab625f556bedcd677cdd220c7cb",
+      "en_sha256": "eaeb9db0e8695db9e5cc364cd43e9a96471810b65a628616f4f2e69b32b714f1"
+    },
+    "dataList[id=9].content": {
+      "pl": "Ale takich płotek na Wielkim Jeziorze jest od groma… Ważniejsze i groźniejsze jest…",
+      "kr_sha256": "14a4b16e627d7399f242d52289bc531e14acca7a85ae2f7670e27851311ecea5",
+      "en_sha256": "0d3acc17496bcdad36843d6ea0f2444fe127ea3c0acade1fc805ea336ff060eb"
+    }
+  }
+}
