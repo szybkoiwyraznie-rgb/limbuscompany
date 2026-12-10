@@ -1,0 +1,34 @@
+# K23 — Bloodfiend / Kindred / Bloodbag w tekstach AI w formach Tłumacza (E-119, decyzja Właściciela: „tak, jeśli Tłumacz to tak przetłumaczył”).
+# Formy Tłumacza: 혈귀 = Krwiopijca (179×), 권속 = krewniak / krewniaczka (47×), 피주머니 = Bukłak Krwi (100×). Odmiana ręczna, wpis po wpisie.
+# 피바구니 (EN Bloodbaskets, żart z pomyłki w nazwie 피주머니) — Tłumacz nie ma formy; „Koszyki Krwi”, by zachować grę słów z „Bukłaki Krwi”.
+# Kolumny: zakres / wzorzec regex / zamiana / uwaga. Tylko origin: ai.
+^AbnormalityGuides-a1c7p3.json :: dataList[id=8375].storyList[level=1].story	do\ głodnych\ Bloodfiendów	do głodnych Krwiopijców	
+^AbnormalityGuides-a1c7p3.json :: dataList[id=8375].storyList[level=1].story	ze\ skorodowanymi\ Bloodfiendami	ze skorodowanymi Krwiopijcami	
+^AbnormalityGuides-a1c7p3.json :: dataList[id=8375].storyList[level=1].story	W\ przypadku\ Bloodfiendów\ nieskorodowane	W przypadku Krwiopijców nieskorodowane	
+^AbnormalityGuides-a1c7p3.json :: dataList[id=8375].storyList[level=1].story	głodnych\ Bloodfiendów\ i\ Bloodfiendów\ skorodowanych	głodnych Krwiopijców i Krwiopijców skorodowanych	
+^AbnormalityGuides-a1c7p3.json :: dataList[id=8375].storyList[level=3].story	podobne\ do\ Bloodbagów	podobne do Bukłaków Krwi	
+^AbnormalityGuides-a1c7p3.json :: dataList[id=8375].storyList[level=3].story	skorodowany\ Bloodfiend\ próbuje\ stworzyć\ Kindreda\ lub\ Bloodbaga	skorodowany Krwiopijca próbuje stworzyć krewniaka lub Bukłak Krwi	
+^AbnormalityGuides-a1c7p3.json :: dataList[id=8375].storyList[level=3].story	skorodowane\ Bloodfiendy\ nie\ podejmowały	skorodowani Krwiopijcy nie podejmowali	
+^AbnormalityGuides-mowe.json :: dataList[id=8346].storyList[level=1].story	te\ Bloodbagi\ od\ cywili	te Bukłaki Krwi od cywili	
+^AbnormalityGuides-mowe.json :: dataList[id=8347].storyList[level=1].story	że\ jest\ Bloodfiendem	że jest Krwiopijcą	
+^AbnormalityGuides-mowe.json :: dataList[id=8347].storyList[level=1].story	od\ tych\ Bloodbaskets	od tych Koszyków Krwi	
+^AbnormalityGuides-mowe.json :: dataList[id=8347].storyList[level=1].story	dlatego,\ że\ jest\ noworodkiem\ Kindred\.	dlatego, że dopiero niedawno została krewniaczką.	
+^AbnormalityGuides-mowe.json :: dataList[id=8347].storyList[level=1].story	„Bloodbags”,\ nie\ „Bloodbaskets”	„Bukłaki Krwi”, nie „Koszyki Krwi”	
+^AbnormalityGuides-mowe.json :: dataList[id=8350].storyList[level=1].story	Bloodfiend,\ który\ przedstawił\ się\ jako\ „Szósty\ Kindred”\ lub\ „Kindred\ Szóstej\ Generacji”	Krwiopijca, który przedstawił się jako „Szósty krewniak” lub „krewniak Szóstej Generacji”	
+^AbnormalityGuides-mowe.json :: dataList[id=8350].storyList[level=1].story	cechy\ dziecięcych\ Kindredów	cechy dziecięcych krewniaków	
+^AbnormalityGuides-mowe.json :: dataList[id=8350].storyList[level=1].story	w\ jego\ Bloodbagach	w jego Bukłakach Krwi	
+^AbnormalityGuides-mowe.json :: dataList[id=8350].storyList[level=1].story	innych\ Bloodfiendów	innych Krwiopijców	
+^AbnormalityGuides-mowe.json :: dataList[id=8350].storyList[level=1].story	regeneracji\ Bloodfiendów	regeneracji Krwiopijców	
+^Passives.json :: dataList[id=1121101].desc	<Wornikiem\ Krwi>	<Bukłakiem Krwi>	
+^Passives_Abnormality-a1c7p2.json :: dataList[id=838106].desc	przywołuje\ 2\ Kindred\ Bloodfiends	przywołuje 2 Krwiopijców krewniaków	
+^Passives_Abnormality-a1c7p3.json :: dataList[id=837801].desc	sojuszniczego\ Bloodfienda	sojuszniczego Krwiopijcy	
+^Passives_Abnormality-a1c7p3.json :: dataList[id=837802].desc	sojuszniczemu\ Bloodfiendowi	sojuszniczemu Krwiopijcy	
+^Passives_Abnormality-a1c7p3.json :: dataList[id=839002].desc	wypełnione\ Bloodfiendami\ i\ Bloodbagami	wypełnione Krwiopijcami i Bukłakami Krwi	
+^Passives_Abnormality-a1c7p3.json :: dataList[id=839002].desc	liczba\ Bloodfiendów\ i\ Bloodbagów	liczba Krwiopijców i Bukłaków Krwi	
+^Passives_Abnormality-mowe-re.json :: dataList[id=123806].desc	obejmują\ Bloodfiends\ z	obejmują Krwiopijców z	
+^Passives_Abnormality-mowe-re.json :: dataList[id=123806].desc	Starcia\ z\ Bloodfiends\ z	Starcia z Krwiopijcami z	
+^Passives_Abnormality-mowe-re.json :: dataList[id=123806].desc	atakując\ Bloodfiends\ z	atakując Krwiopijców z	
+^Passives_Abnormality-mowe-re.json :: dataList[id=123806].desc	Umiejętnościami\ Bloodfiends\ z	Umiejętnościami Krwiopijców z	
+^Passives_Enemy-a1c7p1.json :: dataList[id=9015207].desc	znajduje\ się\ Bloodfiend\ —	znajduje się Krwiopijca —	
+^Passives_Enemy-a1c7p2.json :: dataList[id=9017305].desc	znajduje\ się\ Bloodfiend\ —	znajduje się Krwiopijca —	
+^Passives_Enemy-a1c7p1.json :: dataList[id=9015601].desc	<Bloodfiend>\ lub\ <Bloodbag>	<Krwiopijca> lub <Bukłak Krwi>	

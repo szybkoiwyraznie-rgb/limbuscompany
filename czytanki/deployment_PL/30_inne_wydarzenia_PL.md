@@ -7215,7 +7215,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 - **Krwawe ostrza nożyc** — przy 1+ [Krwawe ostrza nożyc], ostrza nożyc są wzmocnione.
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 #### Przyozdobiony Bukłak Krwi
 
@@ -7270,7 +7270,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 - **Krwawe ostrza nożyc** — przy 1+ [Krwawe ostrza nożyc], ostrza nożyc są wzmocnione.
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 ### Etap 60008
 
@@ -7328,7 +7328,7 @@ Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej U
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 #### Bukłak Krwi z Ogona Pochodu
 
@@ -7382,7 +7382,7 @@ Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej U
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 ### Etap 60009
 
@@ -7434,7 +7434,7 @@ jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy 
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 ### Etap 60010
 

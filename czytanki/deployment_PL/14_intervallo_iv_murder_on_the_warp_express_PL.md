@@ -2282,10 +2282,10 @@ Na początku tury: przy 10+ Licznikach [Ładunek], zyskuje 1 [Wzmocnienie Monet 
 Na początku tury: przy 15+ Licznikach [Ładunek], Podstawowe Umiejętności ataku zadają dodatkowo +([Ładunek] jednostki x 2)% obrażeń
 - **Młody krewniak** — otrzymuje o 30% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
 przy trafieniu, jeżeli cel ma [Krwawienie], przywraca HP równe 25% zadanych obrażeń
-- **Koszmar La Manchalandu** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandu, zyskuje następujące efekty:
-- podczas Starcia z Bloodfiends z La Manchalandu, traci 4 Moc Starcia
-- atakując Bloodfiends z La Manchalandu, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
-- zadaje o 20% mniej obrażeń Umiejętnościami Bloodfiends z La Manchalandu
+- **Koszmar La Manchalandu** — jeżeli wrogowie obejmują Krwiopijców z La Manchalandu, zyskuje następujące efekty:
+- podczas Starcia z Krwiopijcami z La Manchalandu, traci 4 Moc Starcia
+- atakując Krwiopijców z La Manchalandu, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
+- zadaje o 20% mniej obrażeń Umiejętnościami Krwiopijców z La Manchalandu
 
 #### Cassetti (wariant 2)
 
@@ -2382,9 +2382,9 @@ Na początku tury: jeżeli jednostka ma [Krwawienie]:
 - zyskuje 1 [Wzrost Poziomu Ataku] i 1 [Wzrost Poziomu Obrony] za każde 5 [Krwawienie] (maks. 5)
 - zyskuje 1 [Wzrost Mocy Starcia] za każde 10 [Krwawienie] (maks. 2)
 otrzymuje o 50% mniej obrażeń od [Krwawienie] (zaokrąglone w dół)
-- **Koszmar La Manchalandu** — jeżeli wrogowie obejmują Bloodfiends z La Manchalandu, zyskuje następujące efekty:
-- podczas Starcia z Bloodfiends z La Manchalandu, traci 4 Moc Starcia
-- atakując Bloodfiends z La Manchalandu, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
-- zadaje o 20% mniej obrażeń Umiejętnościami Bloodfiends z La Manchalandu
+- **Koszmar La Manchalandu** — jeżeli wrogowie obejmują Krwiopijców z La Manchalandu, zyskuje następujące efekty:
+- podczas Starcia z Krwiopijcami z La Manchalandu, traci 4 Moc Starcia
+- atakując Krwiopijców z La Manchalandu, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)
+- zadaje o 20% mniej obrażeń Umiejętnościami Krwiopijców z La Manchalandu
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.

@@ -23,7 +23,7 @@
       "en_sha256": "4d3697b6026afabe384d5d888c637170aafea2a3c76911e6098cd863f1cb20fd"
     },
     "dataList[id=123806].desc": {
-      "pl": "jeżeli wrogowie obejmują Bloodfiends z La Manchalandu, zyskuje następujące efekty:\n- podczas Starcia z Bloodfiends z La Manchalandu, traci 4 Moc Starcia\n- atakując Bloodfiends z La Manchalandu, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)\n- zadaje o 20% mniej obrażeń Umiejętnościami Bloodfiends z La Manchalandu",
+      "pl": "jeżeli wrogowie obejmują Krwiopijców z La Manchalandu, zyskuje następujące efekty:\n- podczas Starcia z Krwiopijcami z La Manchalandu, traci 4 Moc Starcia\n- atakując Krwiopijców z La Manchalandu, traci 5 SP (1 raz na Umiejętność; maks. 2 razy na turę)\n- zadaje o 20% mniej obrażeń Umiejętnościami Krwiopijców z La Manchalandu",
       "kr_sha256": "1267f6df221546199b44c50f300d70d502fbe3ce740278def3bf7a885092fb16",
       "en_sha256": "cad3b569e2888ef2a02210c7a0c71f57791da8f34837b3b1d33258719823e52f",
       "origin": "ai"

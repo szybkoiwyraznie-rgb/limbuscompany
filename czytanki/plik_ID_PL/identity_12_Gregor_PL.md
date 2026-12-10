@@ -1479,7 +1479,7 @@ Rozpoczyna spotkania ze 100 [Paliwo Dystryktu 12]
 *od ulepszenia 2; rezonans 3× Gniew*
 
 Zadaje +0.2% obrażeń za każde [Paliwo Dystryktu 12] i [Przegrzane Paliwo] zużyte w tym spotkaniu (maks. 40%)  
-- Jeżeli główny cel jest \<Krwiopijcą>, \<Wornikiem Krwi> albo ma 30+ (suma [Oparzenie] i Licznika [Oparzenie]), zadaje zamiast tego +0.3% obrażeń (maks. 60%)  
+- Jeżeli główny cel jest \<Krwiopijcą>, \<Bukłakiem Krwi> albo ma 30+ (suma [Oparzenie] i Licznika [Oparzenie]), zadaje zamiast tego +0.3% obrażeń (maks. 60%)  
   
 Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo pokonuje wrogów posiadających [Oparzenie], zwiększa Licznik [Oparzenie] o 2 u 2 losowych wrogów bez [Oparzenie] albo z najniższym Licznikiem [Oparzenie] (1 raz na turę)  
 - W walkach skupionych Party nakłada na Party

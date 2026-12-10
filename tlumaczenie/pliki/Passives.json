@@ -8057,7 +8057,7 @@
       "en_sha256": "e2a5668c71a3b6672d1764084ba2f44470c59231e876e30da9a0ac97eee576dc"
     },
     "dataList[id=1121101].desc": {
-      "pl": "Zadaje +0.2% obrażeń za każde [FirePunchFuel] i [FirePunchFuelOverheated] zużyte w tym spotkaniu (maks. 40%)\n- Jeżeli główny cel jest <Krwiopijcą>, <Wornikiem Krwi> albo ma 30+ (suma [Combustion] i Licznika [Combustion]), zadaje zamiast tego +0.3% obrażeń (maks. 60%)\n\nPrzy 1+ [FirePunchFuel] lub [FirePunchFuelOverheated], gdy Przełamuje albo pokonuje wrogów posiadających [Combustion], zwiększa Licznik [Combustion] o 2 u 2 losowych wrogów bez [Combustion] albo z najniższym Licznikiem [Combustion] (1 raz na turę)\n- W walkach skupionych Party nakłada na Party",
+      "pl": "Zadaje +0.2% obrażeń za każde [FirePunchFuel] i [FirePunchFuelOverheated] zużyte w tym spotkaniu (maks. 40%)\n- Jeżeli główny cel jest <Krwiopijcą>, <Bukłakiem Krwi> albo ma 30+ (suma [Combustion] i Licznika [Combustion]), zadaje zamiast tego +0.3% obrażeń (maks. 60%)\n\nPrzy 1+ [FirePunchFuel] lub [FirePunchFuelOverheated], gdy Przełamuje albo pokonuje wrogów posiadających [Combustion], zwiększa Licznik [Combustion] o 2 u 2 losowych wrogów bez [Combustion] albo z najniższym Licznikiem [Combustion] (1 raz na turę)\n- W walkach skupionych Party nakłada na Party",
       "kr_sha256": "16a8968634c038995fb78b36c844b9fd8b57e6e76b92302485eddb5044f4be6e",
       "en_sha256": "3666e8b5eacb7e5956808b6d698046a1dbbcd5545dd597b80903819907864526",
       "origin": "ai"

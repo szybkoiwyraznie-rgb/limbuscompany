@@ -2923,3 +2923,29 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   historie Tożsamości 13, deploymenty 8, pliki ID 12, Notatki Dantego). v49 i
   v43 do kosza.
 
+## E-119 · 2026-12-10 · K23: Bloodfiend / Kindred / Bloodbag w formach Tłumacza — patch v51, Czytanki v45
+
+- **Decyzja Właściciela** (pytanie z raportu E-118 o angielskie resztki w
+  tekstach AI): „tak, jeśli Tłumacz to tak przetłumaczył”.
+- **Formy Tłumacza (zliczone po KR w magazynie):** 혈귀 = Krwiopijca (ok. 180×,
+  wielką literą, odmiana), 권속 = krewniak / krewniaczka (ok. 45×; „wyższego
+  krewniaka”, „Siódmy krewniak”, „krewniakami Krwiopijcy”), 피주머니 = Bukłak
+  (Krwi) (ok. 100×; „Bukłak Krwi” w AbEvents_mowe-re). 피바구니 („Bloodbaskets”,
+  żart z pomyłki w nazwie) — brak formy Tłumacza; przyjęto „Koszyki Krwi”, by
+  zachować grę słów („Bukłaki Krwi”, nie „Koszyki Krwi”).
+- **K23** (`paczki_ai/K23_krwiopijcy_z_LC_PL9.tsv`, 30 reguł z zakresem
+  `^plik :: adres`, odmiana ręczna; `tools/korekta_ai.py podmiany`): 14 wpisów
+  AI — AbnormalityGuides-mowe 8346/8347/8350, AbnormalityGuides-a1c7p3 8375
+  (L1, L3), Passives 1121101 („<Wornikiem Krwi>” → „<Bukłakiem Krwi>”),
+  Passives_Abnormality a1c7p2 838106 („2 Kindred Bloodfiends” → „2 Krwiopijców
+  krewniaków”), a1c7p3 837801/837802/839002, mowe-re 123806, Passives_Enemy
+  a1c7p1 9015207/9015601, a1c7p2 9017305. Wpisy Tłumacza nietknięte.
+- **Wynik:** 0 wpisów magazynu z Bloodfiend/Kindred/Bloodbag/Wornik Krwi
+  (pozostałe wystąpienia w Czytankach to fallback EN scen jeszcze bez
+  przekładu). `rebuild_store.py --check` zgodny, testy i `check_repository.py` OK.
+- **Wydania:** patch v51 `LCB_PL_Polski_27030324_v51.zip` (`7 610 855` B, MD5
+  `90827c0f…3a`, SHA-256 `8b4d003e…f5bf`; `151 832 / 193 512` = `78,46%`, bez
+  zmian liczby), Czytanki v45 `LCB_Czytanki_PL_2026-12-10_v45.zip` (112 MD,
+  `3 087 375` B, MD5 `9aec4028…2c461c`, SHA-256 `b4efd278…ef0ee7`; zmienione:
+  deploymenty Warp Express, Canto VII, inne wydarzenia, plik ID Gregora). v50 i
+  v44 do kosza.

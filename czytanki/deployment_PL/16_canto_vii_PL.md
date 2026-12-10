@@ -54,7 +54,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Łowca Krwiopijców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
+- **Łowca Krwiopijców** — jeżeli cel to \<Krwiopijca> lub \<Bukłak Krwi>, zadaje +10% obrażeń
 - **Agresywne techniki łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozerwanie]
 - **Młot na Krwiopijców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozerwanie], zamiast nakładać [Rozerwanie] zadaje +30% obrażeń
 - **Środki hemostatyczne** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
@@ -106,7 +106,7 @@ Chronologicznie: każde spotkanie (etap, walka lochu, walka po wydarzeniu) — f
 
 **Pasywki:**
 
-- **Łowca Krwiopijców** — jeżeli cel to \<Bloodfiend> lub \<Bloodbag>, zadaje +10% obrażeń
+- **Łowca Krwiopijców** — jeżeli cel to \<Krwiopijca> lub \<Bukłak Krwi>, zadaje +10% obrażeń
 - **Agresywne techniki łowieckie** — przy trafieniu wroga Umiejętnością ataku 10% szans na nałożenie 2 Licznika [Rozerwanie]
 - **Młot na Krwiopijców** — przy użyciu Umiejętności, jeżeli cel ma 10+ [Rozerwanie], zamiast nakładać [Rozerwanie] zadaje +30% obrażeń
 - **Środki hemostatyczne** — Koniec tury: jeżeli ta jednostka ma [Krwawienie], traci 1 Licznika [Krwawienie]
@@ -247,7 +247,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 - **Krwawe ostrza nożyc** — przy 1+ [Krwawe ostrza nożyc], ostrza nożyc są wzmocnione.
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 #### Przyozdobiony Bukłak Krwi
 
@@ -302,7 +302,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 - **Krwawe ostrza nożyc** — przy 1+ [Krwawe ostrza nożyc], ostrza nożyc są wzmocnione.
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 ### Etap 7-10 · O sprawie La Manchalandu i niebezpieczeństwach, jakie zrodziło spotkanie z Krwiopijcami
 
@@ -710,7 +710,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 #### Krwiopijca “Duch” Bez Skruchy
 
@@ -931,7 +931,7 @@ Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej U
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 #### Bukłak Krwi z Ogona Pochodu
 
@@ -985,7 +985,7 @@ Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej U
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 #### Krwiopijca ze Szczęśliwego Pochodu
 
@@ -1230,7 +1230,7 @@ po zmianie wzorca:
 Koniec tury: jeżeli ta jednostka nie otrzymała obrażeń HP w tej turze, zyskuje 2 [Pośpiech] w następnej turze
 - **Tak to się nie może skończyć** — Koniec tury: jeżeli nie ma żyjących sojuszników ani sojuszników rezerwowych, w następnej turze zużywa całe [Gorączka Święta] i [Niedoskonała Parada] i przechodzi w Przełamanie (uruchamia się natychmiast, jeżeli na Początku tury nie ma żyjących sojuszników)
 
-w turze po Przełamaniu przywołuje 2 Kindred Bloodfiends
+w turze po Przełamaniu przywołuje 2 Krwiopijców krewniaków
 - **Krwawa uczta** — jeżeli ta jednostka jest na polu bitwy lub znajduje się na liście wrogów mogących się pojawić w tej walce, od 1. tury [Krwawa uczta] rośnie o łączną wartość obrażeń [Krwawienie] otrzymanych przez wszystkie jednostki. gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole bitwy wypełnia powierzchnię.
 - **Głód i zgrzybiałość** — Początek walki: zyskuje [Zgrzybiałość]
 
@@ -1426,7 +1426,7 @@ Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej U
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 #### Zrozpaczony Bukłak Krwi
 
@@ -1549,7 +1549,7 @@ Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej U
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 #### Krwiopijca ze Szczęśliwego Pochodu (wariant 2)
 
@@ -3845,7 +3845,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 - **Krwawe ostrza nożyc** — przy 1+ [Krwawe ostrza nożyc], ostrza nożyc są wzmocnione.
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 
 #### Rozkwitający Krwiopijca
 
@@ -4623,7 +4623,7 @@ Początek walki: uśpiona krew przesiąkająca pole bitwy wynurza się, zwiększ
 - **Głód i zgrzybiałość** — Początek walki: zyskuje [Głód i zgrzybiałość]
 - **Wymuszony arbitraż Złotej Gałęzi** — Początek walki: zyskuje [Wymuszony arbitraż Złotej Gałęzi].
 - **HP rdzenia nie spada poniżej 1** — HP Korpusu nie spada poniżej 1.
-- **Porzucony, gnijący La Manchaland** — generuje Gondole wypełnione Bloodfiendami i Bloodbagami w stałych odstępach. gdy Gondola się generuje, określona liczba Bloodfiendów i Bloodbagów może pojawić się na polu bitwy.
+- **Porzucony, gnijący La Manchaland** — generuje Gondole wypełnione Krwiopijcami i Bukłakami Krwi w stałych odstępach. gdy Gondola się generuje, określona liczba Krwiopijców i Bukłaków Krwi może pojawić się na polu bitwy.
 - **Znów… znów się kręcimy.** — jeżeli [Wieczny Diabelski Młyn] wynosi 0 i nie ma wrogów do pojawienia się w następnej turze — na koniec tury lub podczas fazy walki — przechodzi do następnej Fazy.
 
 #### Gondola
@@ -4732,7 +4732,7 @@ Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zy
 - **Krwawe ostrza nożyc** — przy 1+ [Krwawe ostrza nożyc], ostrza nożyc są wzmocnione.
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 - **Chcę oszaleć i wybuchnąć!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### Oszalały Krwiopijca Elegant (wariant 2)
@@ -4871,7 +4871,7 @@ gdy ta jednostka pojawia się na polu bitwy, uśpiona krew przesiąkająca pole 
 Na koniec tury: jeżeli jednostka nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 - **Chcę oszaleć i wybuchnąć!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### Krwiopijca “Duch” Modlitwy
@@ -5014,7 +5014,7 @@ Koniec tury: przy 8+ [Gorączka Święta] używa w następnej turze potężnej U
 Koniec tury: jeżeli nie zadała żadnych obrażeń w tej turze, zyskuje 2 [Wrażliwość] i 2 [Wzrost Poziomu Ataku] w następnej turze
 - **Bukłak Krwi** — przy otrzymaniu trafienia zyskuje 1 Licznika [Krwawienie].
 zyskuje 1 [Skrzepnięta Krew] i 2 [Kwitnące Ciernie] za każdym razem, gdy traci 20% HP.
-jeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
+jeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [Krwawa uczta] o 30
 - **Chcę oszaleć i wybuchnąć!** — jeżeli na koniec tury jeszcze żyje, w następnej turze używa samodetonującej Umiejętności. jeżeli na koniec tury, w której użyła samodetonującej Umiejętności, nadal żyje — ginie.
 
 #### Krwiopijca ze Szczęśliwego Pochodu (wariant 3)

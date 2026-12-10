@@ -106,7 +106,7 @@
       "en_sha256": "be69d87c99173470b5c3b44ba7c257a5070c366f6e32cb5520c20dee10030d1e"
     },
     "dataList[id=837801].desc": {
-      "pl": "Koniec tury: uruchamia własne [Laceration] (do 50; zużywa 1 Licznika [Laceration]). przywraca 50 HP Korpusowi i Części sojuszniczego Bloodfienda z najniższym HP (nie uruchamia się, jeżeli żaden sojusznik nie otrzymał obrażeń)",
+      "pl": "Koniec tury: uruchamia własne [Laceration] (do 50; zużywa 1 Licznika [Laceration]). przywraca 50 HP Korpusowi i Części sojuszniczego Krwiopijcy z najniższym HP (nie uruchamia się, jeżeli żaden sojusznik nie otrzymał obrażeń)",
       "kr_sha256": "1382b60d3bf1c5d8a50e675e5cc37061368f10ddeb7c2c45d65baf62d3ce802e",
       "en_sha256": "a108124dbcc8c1ae354838f52bf6c2eb48abc328ee0c8036938f75671da4011a",
       "origin": "ai"
@@ -117,7 +117,7 @@
       "en_sha256": "7e5dfa18f47baeacbbe45c2f9fb72dea79046d5ff71439035a0e79950c421c84"
     },
     "dataList[id=837802].desc": {
-      "pl": "Koniec tury: traci 5 SP i przywraca 10 SP sojuszniczemu Bloodfiendowi z najniższym SP (nie uruchamia się, jeżeli nie ma sojuszników z SP)",
+      "pl": "Koniec tury: traci 5 SP i przywraca 10 SP sojuszniczemu Krwiopijcy z najniższym SP (nie uruchamia się, jeżeli nie ma sojuszników z SP)",
       "kr_sha256": "029160830f721c4d3f6ae2f0a3ecb9fbc2a8b76a00934d4b40e89e2d4e105afc",
       "en_sha256": "4c5da2f98bf2e2d866a8138647c9bbbb0e053f40666da20eec269054fa80a819",
       "origin": "ai"
@@ -310,7 +310,7 @@
       "en_sha256": "802e1803bc63ac1b4521889a5bbca2a0eceb2617116a81ad358055b4b615615f"
     },
     "dataList[id=839002].desc": {
-      "pl": "generuje Gondole wypełnione Bloodfiendami i Bloodbagami w stałych odstępach. gdy Gondola się generuje, określona liczba Bloodfiendów i Bloodbagów może pojawić się na polu bitwy.",
+      "pl": "generuje Gondole wypełnione Krwiopijcami i Bukłakami Krwi w stałych odstępach. gdy Gondola się generuje, określona liczba Krwiopijców i Bukłaków Krwi może pojawić się na polu bitwy.",
       "kr_sha256": "25a7dea2bcd36f16e5e7f53727e0d44a695d610ba5731886adb6c554c8e59967",
       "en_sha256": "4734c7023de70dfd1b959210d12d8efe64fefb614c86c1a2fa5133ec51915f8d",
       "origin": "ai"

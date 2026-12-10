@@ -67,7 +67,7 @@
       "en_sha256": "4559c8efe9157961877671bfb202a844aa6b98f0508b5e40d1628bdcba234abd"
     },
     "dataList[id=9017305].desc": {
-      "pl": "przy otrzymaniu trafienia zyskuje 1 Licznika [Laceration].\nzyskuje 1 [HardenedBlood] i 2 [BloomingThorns] za każdym razem, gdy traci 20% HP.\njeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [BloodDinner] o 30",
+      "pl": "przy otrzymaniu trafienia zyskuje 1 Licznika [Laceration].\nzyskuje 1 [HardenedBlood] i 2 [BloomingThorns] za każdym razem, gdy traci 20% HP.\njeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [BloodDinner] o 30",
       "kr_sha256": "b80a5cf909828366ac0f030367be5a6d978a22320c1a0890152c19352dab9709",
       "en_sha256": "17396a558d9007ebca9c9b1fc75d6232b1814de2526a80d0e00b5d51afd6dc46",
       "origin": "ai"

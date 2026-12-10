@@ -323,6 +323,14 @@
     "zwrotki/ai/K22_nieodmienne_z_LC_PL9"
    ],
    "opis": "Korekta (E-118): Ahab i Queequeg nieodmienne w tekstach AI, jak u Tłumacza (LC_PL9 poprawił „Ahabem” → „Ahab”, „Queequega” → „Queequeg”; u Tłumacza zawsze nieodmienne) — 5 wpisów (tabela `paczki_ai/K22_nieodmienne_z_LC_PL9.tsv`, `tools/korekta_ai.py podmiany`)."
+  },
+  {
+   "id": "K23",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K23_krwiopijcy"
+   ],
+   "opis": "Korekta (E-119, decyzja Właściciela): angielskie Bloodfiend / Kindred / Bloodbag w tekstach AI w formach Tłumacza — Krwiopijca (혈귀), krewniak / krewniaczka (권속), Bukłak Krwi (피주머니; także „Wornik Krwi”), z ręczną odmianą; 피바구니 „Bloodbaskets” → „Koszyki Krwi” (gra słów) — 14 wpisów: przewodnik Anomalii (Canto VII, Warp Express), pasywki wrogów (tabela `paczki_ai/K23_krwiopijcy_z_LC_PL9.tsv`, `tools/korekta_ai.py podmiany`)."
   }
  ]
 }

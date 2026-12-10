@@ -56,7 +56,7 @@
       "en_sha256": "91687e22a7038a50ebd385a1daf025ad392cef886f4e3ee687c507de2c996fbc"
     },
     "dataList[id=9015207].desc": {
-      "pl": "przy otrzymaniu trafienia zyskuje 1 Licznika [Laceration].\nzyskuje 1 [HardenedBlood] za każdym razem, gdy traci 20% HP.\njeżeli na polu bitwy znajduje się Bloodfiend — sojusznik lub wróg — przy śmierci zwiększa [BloodDinner] o 30",
+      "pl": "przy otrzymaniu trafienia zyskuje 1 Licznika [Laceration].\nzyskuje 1 [HardenedBlood] za każdym razem, gdy traci 20% HP.\njeżeli na polu bitwy znajduje się Krwiopijca — sojusznik lub wróg — przy śmierci zwiększa [BloodDinner] o 30",
       "kr_sha256": "eb7671ded3077291f15acc8402b4059db6a2b36e01bc124cade206f2d334967f",
       "en_sha256": "2cf0569eee17345182b60079389df3883cb834400e30710739590c262ae9304b",
       "origin": "ai"
@@ -122,7 +122,7 @@
       "en_sha256": "109e89441c0584316118c7f401a93696e2e9b7b4b73f143620cf62b344c56dc1"
     },
     "dataList[id=9015601].desc": {
-      "pl": "jeżeli cel to <Bloodfiend> lub <Bloodbag>, zadaje +10% obrażeń",
+      "pl": "jeżeli cel to <Krwiopijca> lub <Bukłak Krwi>, zadaje +10% obrażeń",
       "kr_sha256": "f386404b56913e5374e18c84009613defd46467c4ca06570cd31e48a6c7863d9",
       "en_sha256": "9347799b5a4dbff59f8dc8239894c47779e45ca28e8f17a84271b2ed152751ca",
       "origin": "ai"

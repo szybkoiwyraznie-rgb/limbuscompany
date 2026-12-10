@@ -845,6 +845,19 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 - **Wyjątki celowe:** NOTHING TO SEE HERE / LOOK AWAY! = dev-placeholder (KR '나오면 안되는 텍스트' = „tekst, który nie powinien się pojawić") — zostaje EN; Generator (발전기) = PL identyczne — zostaje stub (bez origin-ai); 'Refracted Distorted Hohenheim' — 왜곡/Distorted kanon EN-literal; 'Refracted Clover' — 클로버 fonetyka → Latin; 'Refracted Hongyu, the Crimson Jade [紅玉]' — 홍옥 fonetyka chiń. 紅玉 → „Załamany Hongyu, Szkarłatny Jadeit [紅玉]"; Dulcinea → Dulcynea wg krmap (⚠ base 'Dulcinea' w Enemies-a1c7p2/3 nadal EN — ujednolicić przy redo tamtych partii); Peccatulum = marka łac. + gatunek PL (Załamane Peccatulum Zazdrości/Gniewu/Posępności/Lenistwa; z '?'/'??' zachowane).
 - **Do ujednolicenia w przyszłych przebiegach:** 'Marząca'→'Śniąca Elektryczna Owca'; 'Biuro Fanghunt'→'Biuro Łowców Kłów'; 'Sakiewka Krwi' (krmap exact) vs 'Worek Krwi' (desc) — przyjęto Worek Krwi; base 'Dulcinea', 'Peccatulum Invidiae' (Enemies-a1c971) i inne base-1:1 poza kategoriami P84 — kolejne redo wg zasady.
 
+### K21–K23 (2026-12-10) — formy Tłumacza z LC_PL7–LC_PL9 (obowiązują w tekstach AI, z odmianą)
+
+| KR | EN | PL (Tłumacz) | Uwagi |
+|---|---|---|---|
+| 혈귀 | Bloodfiend | Krwiopijca (Krwiopijcy, Krwiopijców) | wielką literą; nie „Krwiożerca” (K21, K23) |
+| 권속 | Kindred | krewniak / krewniaczka | „wyższy krewniak”, „Siódmy krewniak”, 제N권속 = „N-ty krewniak” (K21, K23) |
+| 피주머니 | Bloodbag | Bukłak Krwi / Bukłak | nie „Bloodbag”, nie „Wornik Krwi” (K23) |
+| 피바구니 | Bloodbaskets | Koszyki Krwi | brak formy Tłumacza — gra słów z „Bukłaki Krwi” (K23) |
+| 혈족 | — | Ród Krwi | „Opiekunka Rodu Krwi” |
+| 중지 / 약지 | Middle / Ring | Środkowy / Serdeczny Palec | tagi Tożsamości (K21) |
+| 에이해브 / 퀴케그 | Ahab / Queequeg | Ahab / Queequeg | nieodmienne (K22) |
+| 라만차랜드 | La Manchaland | La Manchaland | rodzaj męski, odmiana („La Manchalandu”) |
+
 ## 4. Twarde reguły techniczne walidatora (`tools/import_zwrotki.py --ai`)
 
 1. **Nigdy nie tłumacz identyfikatorów w nawiasach kwadratowych `[…]` należących do silnika gry** (np. `[OnSucceedAttack]`, `[Combustion]`, `[Laceration]`, `[Vibration]`, `[Burst]`, `[Sinking]`, `[Breath]`, `[Charge]`, `[Protection]`) — gra sama podmienia je na przetłumaczone nazwy z `SkillTag.json` i `BattleKeywords.json`! (Wyjątkiem są dosłowne napisy w samym `SkillTag.json`, gdzie cały tekst źródłowy to np. `[On Hit]` i nie ma on linii `tokeny: zachowaj dokładnie: [...]`).
