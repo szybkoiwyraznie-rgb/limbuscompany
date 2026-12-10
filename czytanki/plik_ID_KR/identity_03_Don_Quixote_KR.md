@@ -2027,7 +2027,7 @@ Moneta 1: [파괴 불가 코인]
 | Słowa kluczowe            | 파열, 침잠                                       |
 | Data aktualizacji         | 20251120                                         |
 
-#### Umiejętność 1 (×3): 돌파
+#### Umiejętność 1 (×3): 돌파[突破]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2052,7 +2052,7 @@ Moneta 1: [적중시] [침잠] 횟수 1 증가
 Moneta 2: [적중시] [파열] 1 부여  
 Moneta 2: [적중시] [침잠] 1 부여
 
-#### Umiejętność 2 (×2): 파죽지세
+#### Umiejętność 2 (×2): 파죽지세[破竹之勢]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2147,7 +2147,7 @@ Moneta 2: [적중시] [침잠] 1 부여
   
 대기 해제 또는 복귀로 등장한 턴에 [발각[發角]] 3 얻음
 
-#### Pasywka bojowa: 발파각쇄
+#### Pasywka bojowa: 발파각쇄[發破角碎]
 
 *od ulepszenia 2; posiadane 3× 탐식, posiadane 3× 우울*
 
@@ -2167,7 +2167,7 @@ Moneta 2: [적중시] [침잠] 1 부여
   
 대기 해제 또는 복귀로 등장한 턴에 [발각[發角]] 3 얻음
 
-#### Pasywka bojowa: 발파각쇄
+#### Pasywka bojowa: 발파각쇄[發破角碎]
 
 *od ulepszenia 4; posiadane 3× 탐식, posiadane 3× 우울*
 

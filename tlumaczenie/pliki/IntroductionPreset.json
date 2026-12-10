@@ -1170,6 +1170,24 @@
       "en_sha256": "2957d15864529d54253a0ddf88ab19cd325b20293eb79bdf00af1533aa1fef5d",
       "origin": "ai"
     },
+    "dataList[id=introduce_sentence_277].content": {
+      "pl": "Mój pan zechciał usłyszeć: {0}.",
+      "kr_sha256": "3af7fc60c809833660aeb73683bb9b82f97b9865a491a94b7fb43c4cba85bf05",
+      "en_sha256": "8319686b318639d1297defc108e4ba3a435aab0840f306e1c41b6c0c68076347",
+      "origin": "ai"
+    },
+    "dataList[id=introduce_sentence_278].content": {
+      "pl": "{0} — pierwszy raz widzisz?",
+      "kr_sha256": "41ad42b174d74260185eb56e86dcaf31eb2f3583326a05ad6991dd9364987a63",
+      "en_sha256": "7a7b696a895cf405ff2b2d73b0950adaa08695efd40e747ff2a31a83cae77216",
+      "origin": "ai"
+    },
+    "dataList[id=introduce_sentence_279].content": {
+      "pl": "{0} — ani jeden nie przyjmie tej skażonej krwi…",
+      "kr_sha256": "d366d62ebc4298f345eda48f2306faaff449591838bfdd16fe382475c9cc8af9",
+      "en_sha256": "5f72d59bb7ccc342551cdda908e111e48e4783313dc43c1ef450f212d3898074",
+      "origin": "ai"
+    },
     "dataList[id=introduce_sentence_27].content": {
       "pl": "Moim marzeniem jest stać się takim wspaniałym {0} jak Wy!",
       "kr_sha256": "b8ff039586bc237b2da8e820d6bcd7540994ed2d9dec0c282d31e6db625e5c09",
@@ -2818,6 +2836,24 @@
       "pl": "Nić",
       "kr_sha256": "2b47482006985567a625f7884b2ab9ba177f5efdadd99cf233c6052593d1f170",
       "en_sha256": "5373c7f8a5a69019e959540ef127be3302afdd5e2313244e6d08cbd5e975d06d",
+      "origin": "ai"
+    },
+    "dataList[id=introduce_word_277].content": {
+      "pl": "Wiersz pożegnalny",
+      "kr_sha256": "8990e2b92410166f390d5ea619d8109c0a2649ec3172bb829576e9918083655c",
+      "en_sha256": "d26256929289759bfc612612fbbeea16f6dd558b4249e911f722f94bc78bab37",
+      "origin": "ai"
+    },
+    "dataList[id=introduce_word_278].content": {
+      "pl": "Pijaczyna",
+      "kr_sha256": "cf18541dd44d5f89da1befe48692d4e10faec2c5591eca603cf25856616091ac",
+      "en_sha256": "011ade3de542880baba0edf1e38f1911608038bdefa9b4abfe5b7d9099827d40",
+      "origin": "ai"
+    },
+    "dataList[id=introduce_word_279].content": {
+      "pl": "Obłok",
+      "kr_sha256": "f6b5fe269180f148aa136e89e3beb7ff1312398bb58c91c614231882e0c70a44",
+      "en_sha256": "b977b950c1ae31e5aeb9ef778cc20a66fc034eb81e738e0206104b677962c465",
       "origin": "ai"
     },
     "dataList[id=introduce_word_27].content": {

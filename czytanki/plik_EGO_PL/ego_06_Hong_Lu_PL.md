@@ -382,7 +382,7 @@ Moneta 3: [Przy Trafieniu] zadaje +1% obrażeń za każde [Rozerwanie] celu (mak
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
-#### Przebudzenie: Łzy Skażonej Krwi - Początek
+#### Przebudzenie: Łzy Skażonej Krwi - Początek [汚血泣淚 - 始]
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -409,7 +409,7 @@ ta Umiejętność nie trafia wrogów
 Moneta 1: ta jednostka otrzymuje obrażenia stałe równe Mocy Końcowej tej Umiejętności  
 - te obrażenia nie Przełamują i nie obniżają HP tej jednostki poniżej 1
 
-#### Wariant: Łzy Skażonej Krwi - Koniec
+#### Wariant: Łzy Skażonej Krwi - Koniec [汚血泣淚 - 終]
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -455,7 +455,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]
 Moneta 3: [Przy Trafieniu] Nakłada 2 [Rozerwanie]  
 Moneta 4: [Przy Trafieniu] Nakłada 2 [Rozerwanie]
 
-#### Erozja: Łzy Skażonej Krwi - Początek
+#### Erozja: Łzy Skażonej Krwi - Początek [汚血泣淚 - 始]
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |

@@ -293,6 +293,168 @@
       "kr_sha256": "a4795ca5f0f2d1d740c9ffd20b2a2984e714edac9518761940e1ae665fbbe073",
       "en_sha256": "afca726cbb3358053393472a895b6369c777ccf2c8b4120aee1b06fade05cb1f",
       "origin": "ai"
+    },
+    "dataList[id=9303].desc": {
+      "pl": "[Efekt tylko dla Tożsamości nr 1 w kolejności rozstawienia]\nNa początku etapu zyskuje 1 [YesDragonGift]\n\nTa Tożsamość zyskuje <noparse>Wzrost Obrażeń</noparse> równy odsetkowi utraconego HP\n(1% obrażeń za każdy 1% utraconego HP)\n\nGdy ta Tożsamość otrzyma w tej turze obrażenia, które zredukowałyby HP do 0, do końca tej tury HP nie spada poniżej 1, wychodzi z Przełamania spowodowanego obrażeniami i zyskuje Tarczę równą 50% Maks. HP (raz na walkę; nie dotyczy wymuszonego Przełamania)\n- Tarcza zyskana dzięki temu efektowi nie znika na koniec tury\n- Po aktywacji tego efektu [YesDragonGift] znika\n\nJeżeli celem jest Władca Hongyuan Hong Lu, na początku tury nakłada na niego 1 [YesDragonHostility] (raz na turę)\n\nGdy Tożsamość z [YesDragonHostility] zostanie trafiona przez wroga, [YesDragonHostility] znika, a do końca tury wszystkie Umiejętności sojuszników zyskują Moc Końcową +2 i zadają +20% obrażeń",
+      "kr_sha256": "5ff7fa86b4d6ca1619e47a1b20b51c5e3e757b40109b9b0cefc520db76506b00",
+      "en_sha256": "bb62cc79e44413098365fba59a22d17fef877f269ceba5bda5fff89c75f7ab8e",
+      "origin": "ai"
+    },
+    "dataList[id=9303].name": {
+      "pl": "Odwrócona Łuska: Klin Grzebiący Kwiaty",
+      "kr_sha256": "143480a67940bfe0eb125c1fd304a0779fc9b61bac4a705ee3b6ca90eee52cb2",
+      "en_sha256": "22a3b942aa2d2897da1274d86a3484432ec9191ba98da6400bbaeffa480095bb",
+      "origin": "ai"
+    },
+    "dataList[id=9303].simpleDesc[abilityID=93031].simpleDesc": {
+      "pl": "<noparse>Wzrost Obrażeń</noparse> zależny od utraconego HP",
+      "kr_sha256": "9b0c131a1def4ed6a8dd35e0d2c2b91b88bfc5e1054a6ac952baf405c780191c",
+      "en_sha256": "63c59384b3a6acc70a4cd0a54d2bdad60b716d1b78c1cd01e4e090a517a340a7",
+      "origin": "ai"
+    },
+    "dataList[id=9303].simpleDesc[abilityID=93032].simpleDesc": {
+      "pl": "HP nie spada poniżej 1; zyskuje Tarczę",
+      "kr_sha256": "f7be6b45330779e052d3a4859fb5a21160940f070de89d09262ae5fb7e041cd5",
+      "en_sha256": "380fe4ee80cf9a123a1bcb53099e0bc6e469712aadb4bc9a77501dfefcffe70a",
+      "origin": "ai"
+    },
+    "dataList[id=9303].simpleDesc[abilityID=93033].simpleDesc": {
+      "pl": "Władca Hongyuan Hong Lu zyskuje [YesDragonHostility]",
+      "kr_sha256": "11418ead91b0887ed601cfb6bb6e3d483ca2efbce982c6fa8a2dbf70d57c078f",
+      "en_sha256": "af9826597dd816797448a6263a67575072b2e73ca7a0d53fe875c51373aefcee",
+      "origin": "ai"
+    },
+    "dataList[id=9303].simpleDesc[abilityID=93034].simpleDesc": {
+      "pl": "Wszystkie Umiejętności sojuszników zyskują Moc Końcową i <noparse>Wzrost Obrażeń</noparse>",
+      "kr_sha256": "bb86a2255023ee3eaf4e95f05d6a6b8e673f59d567ef5268591d545140451925",
+      "en_sha256": "4f9aeb8c72160fbf9ab7f82cc41723076a999f9072c2e947ca78634b892b2c34",
+      "origin": "ai"
+    },
+    "dataList[id=9303].simpleDesc[abilityID=9303].simpleDesc": {
+      "pl": "Zyskuje [YesDragonGift]",
+      "kr_sha256": "21ff7ee7f54d2e8860130ed196c904d69e88812ea0c97983ea0f92460115e8b3",
+      "en_sha256": "f444e9c2ae8ca1f690e2327efd19b6b246619a8f2c03cde8d756e293fdf2574e",
+      "origin": "ai"
+    },
+    "dataList[id=9304].desc": {
+      "pl": "Gdy sojusznik rozstawiony najwcześniej na początku tury straci Monetę w Starciu, ta Umiejętność zyskuje Moc Starcia +2 za każdą zniszczoną Monetę (maks. 10)\n\nSojusznik rozstawiony najwcześniej na początku tury: na początku ataku zniszczoną Niezniszczalną Monetą Moc Końcowa +2 i zadaje +50% obrażeń",
+      "kr_sha256": "3c40865a22dcfa4ffba8554cecd90c85624853b3a8be2cae2d44da29a8621f16",
+      "en_sha256": "0de80857f8c371a5c4652aa39b9d6f9b70b894256b6b9d5f8e018091ac754973",
+      "origin": "ai"
+    },
+    "dataList[id=9304].name": {
+      "pl": "Nożyczki dla Dzieci",
+      "kr_sha256": "bc8b489f3b9a451f98fdb4c0265450547f6543d8025e82eb31b17c040c7940da",
+      "en_sha256": "c91e29dc2ca1a0d568f2090584f838e289ca3311376fc079ad5cec0bca439a2f",
+      "origin": "ai"
+    },
+    "dataList[id=9304].simpleDesc[abilityID=93041].simpleDesc": {
+      "pl": "Zniszczone Niezniszczalne Monety zyskują Moc Końcową i <noparse>Wzrost Obrażeń</noparse>",
+      "kr_sha256": "b1ee890d34d14a64dad6718db45689c8be4d89f03e55a1a0f9887f7f61515fdd",
+      "en_sha256": "51f64a7c6cde56bc13d4e3bc2e1380f29db08585a647a6d9d915ad4553b292eb",
+      "origin": "ai"
+    },
+    "dataList[id=9304].simpleDesc[abilityID=9304].simpleDesc": {
+      "pl": "<noparse>Wzrost Mocy Starcia</noparse> zależny od liczby zniszczonych Monet",
+      "kr_sha256": "8ec7e338b919c82c43fd04b3dcffdbe4bc960c93d9b5795f264a888384df748b",
+      "en_sha256": "afab27d76f349a300d975f829de32a789b2b4488226df17595bff5b6d9e834d1",
+      "origin": "ai"
+    },
+    "dataList[id=9305].desc": {
+      "pl": "Na początku tury: aktywuje się, gdy w składzie jest co najmniej 5 Tożsamości z Domu Pająków (liczy się cały skład).\n\nSojusznicy zadają +20% obrażeń Cięcia\n\nJednostki z Domu Pająków:\n- Moc Starcia Umiejętności 1 +1\n- Moc Bazowa Umiejętności 2 +1\n- Moc Monet Umiejętności 3 +(3/liczba Monet) (min. 1, zaokrąglone w dół)\n\n[Efekt tylko dla Ucznia Domu Pająków]\nJeżeli w składzie jest Ojciec tego samego Palca: Umiejętność 3 zyskuje Moc Końcową +2 i zadaje +20% obrażeń (liczą się też polegli; nie dotyczy Umiejętności E.G.O)\n\n[Efekt tylko dla Ojca Domu Pająków]\nJeżeli w składzie jest Uczeń tego samego Palca: Umiejętność 3 zadaje +40% obrażeń (liczą się też polegli; nie dotyczy Umiejętności E.G.O)\n\n[Efekt tylko dla Ostrza Domu Pająków Ryōshū]\nJeżeli nie ma żywych sojuszników, Umiejętności zadają +40% obrażeń\nPrzy trafieniu ostatnią Monetą „Cięcia przestrzeni - Echo [空間斬 - 殘]” zadaje obrażenia Cięcia równe 40% obrażeń końcowych",
+      "kr_sha256": "0eb97d2980abc10395d7db3214c7a4d89e51ba54092fb3e32e22d9fde33ff5b4",
+      "en_sha256": "afcf07bb1dbfbd7b3e01ab1b29c395f53bbfa32f7b390c8d917715714af4a635",
+      "origin": "ai"
+    },
+    "dataList[id=9305].name": {
+      "pl": "Pusty Stojak na Miecz",
+      "kr_sha256": "74c6a93197305b56a479edd086eb98b22482a629c15e416572ca03fb409e8073",
+      "en_sha256": "90b5b640f34673aea85211315985009fd75d821260cf2c984bc0d788f93cda7e",
+      "origin": "ai"
+    },
+    "dataList[id=9305].simpleDesc[abilityID=93051].simpleDesc": {
+      "pl": "<noparse>Wzrost Mocy</noparse> Umiejętności 1, 2 i 3",
+      "kr_sha256": "3b73625ff40c1d2f40c9b21ccbc91240bec26024b1d02f1bf582c317544b59bd",
+      "en_sha256": "29880eac33ff071fd5e44b493dc18f6d3bbc0f0471f5941f0ad766820106e719",
+      "origin": "ai"
+    },
+    "dataList[id=9305].simpleDesc[abilityID=93052].simpleDesc": {
+      "pl": "Umiejętność 3: <noparse>Wzrost Obrażeń</noparse>",
+      "kr_sha256": "d0ce474daefa45da0c7c7f31de483ae1687396fe01d526aa4c435922326b3d77",
+      "en_sha256": "ce615ddfe5e151a97f55fae5ed8e5b2ee6fabeb9352d9918b3af035c03324411",
+      "origin": "ai"
+    },
+    "dataList[id=9305].simpleDesc[abilityID=93053].simpleDesc": {
+      "pl": "Umiejętności: <noparse>Wzrost Obrażeń</noparse>",
+      "kr_sha256": "18900e4fa36dd7e65911224a4c431ee9a1e23d99e425f25194aa41b2037f616a",
+      "en_sha256": "4e01b9285adaadca61085c1d6262f32cba19a56fd45aebae29747d28eb9f3366",
+      "origin": "ai"
+    },
+    "dataList[id=9305].simpleDesc[abilityID=93054].simpleDesc": {
+      "pl": "Obrażenia Cięcia proporcjonalne do obrażeń końcowych",
+      "kr_sha256": "74e9a47705f0fdbd677b03ea7c0eee47a350ff67daca506c49ce03fcc170b05b",
+      "en_sha256": "5af1fe3e0dd328bee79c203a7fdfabfa5e63741d009899d359fe8a4eca598a34",
+      "origin": "ai"
+    },
+    "dataList[id=9305].simpleDesc[abilityID=93055].simpleDesc": {
+      "pl": "Umiejętność 3 zyskuje Moc Końcową i <noparse>Wzrost Obrażeń</noparse>",
+      "kr_sha256": "08d4c591977b2b80e2625186597d54ccdbde5aef048337c15486e1b51d39fa06",
+      "en_sha256": "cd3321b96ce3ed05d0dac127163919d46a148932d8593b0be5bce6bee14af542",
+      "origin": "ai"
+    },
+    "dataList[id=9305].simpleDesc[abilityID=9305].simpleDesc": {
+      "pl": "Sojusznicy: <noparse>Wzrost Obrażeń od Cięcia</noparse>",
+      "kr_sha256": "b1d8cedbf8fa506cf12eb71911c39e61c1de92795302c5a2e6105ae53137f46b",
+      "en_sha256": "87f6bcc0374fbee4808ad4ea4825dc50ad5f51b43eda10db6f1f730269b709bc",
+      "origin": "ai"
+    },
+    "dataList[id=9306].desc": {
+      "pl": "Na początku tury zyskuje [RailWayTwoGift] w liczbie (obecna tura + obecne piętro), a efekt [RailWayTwoGift] stosuje losowo jeden z poniższych (maks. 15 razy)\n- Zadawane obrażenia Gniewu +10%\n- Zadawane obrażenia Żądzy +10%\n- Zadawane obrażenia Lenistwa +10%\n- Zadawane obrażenia Obżarstwa +10%\n- Zadawane obrażenia Przygnębienia +10%\n- Zadawane obrażenia Pychy +10%\n- Zadawane obrażenia Zazdrości +10%",
+      "kr_sha256": "f6f058998bbbcc40fc31e0d8269cd8220590b25e21703f8760ee06840febd696",
+      "en_sha256": "7b22a7dfa560cf7bbdac51fbcb77a83271186a4dbf707a5a5672e06191c9607f",
+      "origin": "ai"
+    },
+    "dataList[id=9306].name": {
+      "pl": "CyklicznyLosowyAutomatNagród",
+      "kr_sha256": "5a8643c25c5fdda449ed160f9b0b4ea542e150f66a98bf3619d8ec0c83dd7d29",
+      "en_sha256": "9648af388d7d48572b24ed454029a7b8f72b0abe452960504f8e406fc8f72583",
+      "origin": "ai"
+    },
+    "dataList[id=9306].simpleDesc[abilityID=9306].simpleDesc": {
+      "pl": "Zyskuje [RailWayTwoGift]",
+      "kr_sha256": "781d678e285affbc7b11e7801bab4a3eeaf699c2f3a17280c591fa22011aed7a",
+      "en_sha256": "da652377420a7245e8d41a5c08fcfba51da702ae9cb36d9ed35c642b10dd748b",
+      "origin": "ai"
+    },
+    "dataList[id=9307].desc": {
+      "pl": "Gdy sojusznik rozstawiony najwcześniej trafi wroga, a żaden cel nie ma [AlriuneGift], nakłada na ten cel [AlriuneGift] (raz na turę; w walce skupionej: część)\n- Podstawowe Umiejętności ataku tego sojusznika użyte na cel z [AlriuneGift] zyskują Moc Końcową +1 i zadają +10% obrażeń\n- Gdy cel z [AlriuneGift] zginie, [AlriuneGift] zostaje usunięty, a 1 losowy wróg otrzymuje 3 razy 1–500 obrażeń Obżarstwa (raz na turę; w walce skupionej aktywuje się też przy zniszczeniu lub odcięciu części)",
+      "kr_sha256": "c93f9e5b63a98dc3cf20f9f4b220792bf64ce9c6550f0a5c87464c331605fdb7",
+      "en_sha256": "4e02e22ed4caf8baeb54ec36cf027833433d82a50a39d7606d1a59105af68e45",
+      "origin": "ai"
+    },
+    "dataList[id=9307].name": {
+      "pl": "Jajo Anomalii Rozsiejącej Różowe Płatki",
+      "kr_sha256": "4de0646cabdf78eb613ef47ee73b00a488498cc28b9862c827a9836099b47f82",
+      "en_sha256": "1a88654e6ee6cca661d94ca32996546892f1bbdaca6dbd428b8db95c5d567719",
+      "origin": "ai"
+    },
+    "dataList[id=9307].simpleDesc[abilityID=93071].simpleDesc": {
+      "pl": "Moc Końcowa i <noparse>Wzrost Obrażeń</noparse>",
+      "kr_sha256": "e2a3eafab4c324f1efbbe71cb98badb1ee874709ca5fee94f6f5c36989ccd738",
+      "en_sha256": "e518025db72ede3b3435b6cb67cc7dac08d2cbc92db4865aaf07cdd03cf8978f",
+      "origin": "ai"
+    },
+    "dataList[id=9307].simpleDesc[abilityID=93072].simpleDesc": {
+      "pl": "Obrażenia Obżarstwa losowemu wrogowi",
+      "kr_sha256": "ee82d583894441ae15814d87265bc6964139a925f7bc584e2642ae1fc781d1fe",
+      "en_sha256": "1b871ca5d72f39eb732ab2d245f6402724e757f5d95fa09b67f468e28aeb58d6",
+      "origin": "ai"
+    },
+    "dataList[id=9307].simpleDesc[abilityID=9307].simpleDesc": {
+      "pl": "Nakłada [AlriuneGift]",
+      "kr_sha256": "a2916314957f5074ec58429515f13da3ab8f1cb4d32f312661970c0e29efe725",
+      "en_sha256": "416ab45fd6609fdb1c78b49532d768af77c9247ca3b7abfa40bf4e0a5ade126f",
+      "origin": "ai"
     }
   }
 }

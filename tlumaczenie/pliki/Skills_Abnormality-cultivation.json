@@ -434,9 +434,9 @@
       "origin": "ai"
     },
     "dataList[id=124707].levelList[level=1].desc": {
-      "pl": "priorytet: cel z najniższą Siłą [Vibration]\n[WhenUse] jeżeli cel nie ma [Vibration], Moc Bazowa -5\n[BeforeAttack] jeżeli cel nie ma [Vibration], zadaje o 90% mniej obrażeń\n[DefeatDuel] Moc Bazowa -4\n[DefeatDuel] obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
-      "kr_sha256": "d4592edad5a93fdd844a4b955463448568620036c9482c10fd81e936153694dc",
-      "en_sha256": "8ffe01cb49fde3b081e10313dbc5e9f295ec321aee2da427c110af7e75221ef1",
+      "pl": "Celuje we wroga z najmniejszą Siłą [Vibration]\n[WhenUse] jeżeli cel nie ma [Vibration], Moc Bazowa -5\n[WhenUse] Moc Bazowa +1 za każde 2 [Vibration] celu (maks. 5)\n[BeforeAttack] jeżeli cel nie ma [Vibration], zadaje o 90% mniej obrażeń\n[DefeatDuel] Moc Bazowa -4\n[DefeatDuel] obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu",
+      "kr_sha256": "fcc5ef0545bc11b3a8d89ff3fbe0c47205e6f3c07b420420f1bcee040dbe9e44",
+      "en_sha256": "4a509b9be9f75142557186ecca30667534f354bbe803a0ab129dfd7442171865",
       "origin": "ai"
     },
     "dataList[id=124707].levelList[level=1].name": {
@@ -897,8 +897,8 @@
       "origin": "ai"
     },
     "dataList[id=9102605].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +2 Licznika [Burst]",
-      "kr_sha256": "76e4686a5902aaf9fe67e664d5ff2cd6aaa92d93820d12ef2728179b73162805",
+      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "kr_sha256": "a6aa48011aafe9528c88336417385ea70ef97886e4989e618170b919e3d16037",
       "en_sha256": "229da32166d63d0f4c2755f678dba1f61542c8ff23a9d4789c931b25d452780d",
       "origin": "ai"
     },
@@ -921,8 +921,8 @@
       "origin": "ai"
     },
     "dataList[id=9102605].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
-      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada +3 Licznika [Burst]",
-      "kr_sha256": "b3f4cf4adb157c40eea1c3cd98374c801038217c836a1d99b86adee3b8f28e27",
+      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 3 Licznika [Burst]",
+      "kr_sha256": "d00dcf27b9eda9f6f40c580454591c8d2f2606199ce144e68dd224fb476dea6e",
       "en_sha256": "2d053b76d23e3cf2c212a5a4f19fe4cdee79af3bb454175e6f4added17d7d523",
       "origin": "ai"
     },

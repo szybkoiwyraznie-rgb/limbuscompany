@@ -858,6 +858,28 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 | 에이해브 / 퀴케그 | Ahab / Queequeg | Ahab / Queequeg | nieodmienne (K22) |
 | 라만차랜드 | La Manchaland | La Manchaland | rodzaj męski, odmiana („La Manchalandu”) |
 
+### B05 / K24 (2026-12-10) — aktualizacja 27283367: formy Tłumacza i nowe wybory AI
+
+Formy Tłumacza (sprawdzone po KR w magazynie, obowiązują z odmianą): 사화정 Shi Huazhen, 사사정 Shi Sijing, 왕청산 Wang Qingshan, 설반 Xue Pan, 자공 Zigong, 웨이 씨 pan Wei, 취수야객 Nocny Wędrowiec Pijanej Dłoni, 홍원 군주 Władca Hongyuan, 흑수군주 Władca Heishou, 가씨 가문 Ród Jia, 가주 후보 Kandydat na głowę rodu, 질투 죄종 Peccatulum Invidiae, 세븐 협회 Stowarzyszenie Seven, 흑수 - 오 필두 Wataha Heishou - Przodownik Gałęzi Wu (w tytułach Tożsamości z `\n` po „-”), 취기 Upojenie, 무음/무형/무념 Bez dźwięku / bez formy / bez myśli, 적춘 Szkarłatna wiosna, 절차탁춘 Wiosenne szlify, 역린 Odwrócona Łuska, 매화첨 Klin Grzebiący Kwiaty (nie „Klin Pogrzebania Kwiatów”), 진노 Grzmiący gniew, 신체관극 Teatr Ciał, 신구인회 Nowe Koło Dziewięciu, 시지프 백화점 Dom Towarowy Sisyphe, 경험 통조림 konserwy z doświadczeniem, 뒤틀림 Zniekształcenie, 미아 보호실 Punkt Zagubionych Dzieci, 동부십검 Dziesięć Ostrzy Wschodu, 큰 형님 Wielki brat, 집사 kamerdyner.
+
+| KR | EN | PL (AI, B05/K24) | Uwagi |
+|---|---|---|---|
+| 흑수 - 사 필두 | Heishou Pack - Si Branch Adept | Wataha Heishou - Przodownik Gałęzi Si | wzorem tytułów Tłumacza |
+| 사모[巳募] | — | Wężowy Zaciąg [巳募] | umiejętność Meursaulta |
+| 절사교살 / 패사절명사난 | Garroting Serpentcoil / Headserpent's Mortal Flurry | Duszący splot węża / Śmiertelna nawała Głowy Węży | |
+| 패사암야 | — | Głowa Węży w Mroku Nocy | |
+| 취영보 / 진 - 진진종참 | Drunken Shadowwalking / Ultimate True Decapitation Deathblow | Pijany Krok Cienia / Prawdziwe - Ostateczne ścięcie | 진진종참 = „Ostateczne ścięcie” (Tłumacz) |
+| 취수낭랑 | Plastered Sleep, Unrestrained Ripples | Pijacki sen, rozkołysane fale | forma Tłumacza |
+| 오혈루 | Tarnished Bloodtears | Skażone Krwawe Łzy | status; E.G.O 오혈읍루 = „Łzy Skażonej Krwi” (Tłumacz) |
+| 주살 / 파주 / 용취 | — | Obrzęd Śmierci / Zgubny Toast / Smocze Zawłaszczenie | |
+| <동부> / <보필하는 자> / <통치하는 자> | East / Those Who Attend / Those Who Govern | Wschód / Ci, Którzy Służą / Ci, Którzy Władają | tagi Tożsamości |
+| 놀이패 | tile | żeton | |
+| 경멸하고, 경외하라 | — | Gardź i czcij | skórka; [외형 투영] = [Fasadowe] |
+| 자살 자판기 / 시지프형 | Suicide Vending Machine / Sisyphe Penalty | Samobójczy Automat / Kara Sisyphe | jak we wcześniejszych tekstach AI |
+| 지·용·인 기초 입문서 | Intro to Zhi, Yong, Ren | Wstęp do Zhi, Yong, Ren | nazwa przedmiotu z magazynu (nie „Wprowadzenie…”) |
+| 늙은 집사 / 사대정 / 가람대 (대원) | Old Steward / Shi Dazhen / Jialan Guard(s) | Stary kamerdyner / Shi Dazhen / Straż Jialan (Strażnik Jialan) | mówcy K24 |
+| 쓰안커 / 후 / 펑 | — | Si An Ke / Hu / Peng | ProjectGSSpeech |
+
 ## 4. Twarde reguły techniczne walidatora (`tools/import_zwrotki.py --ai`)
 
 1. **Nigdy nie tłumacz identyfikatorów w nawiasach kwadratowych `[…]` należących do silnika gry** (np. `[OnSucceedAttack]`, `[Combustion]`, `[Laceration]`, `[Vibration]`, `[Burst]`, `[Sinking]`, `[Breath]`, `[Charge]`, `[Protection]`) — gra sama podmienia je na przetłumaczone nazwy z `SkillTag.json` i `BattleKeywords.json`! (Wyjątkiem są dosłowne napisy w samym `SkillTag.json`, gdzie cały tekst źródłowy to np. `[On Hit]` i nie ma on linii `tokeny: zachowaj dokładnie: [...]`).

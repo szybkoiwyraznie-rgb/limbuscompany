@@ -111,9 +111,9 @@
       "en_sha256": "9079f6756b3199096edc120b7f37f9918bf7780b5f5699327ce885d9aae159c5"
     },
     "dataList[id=940000511].desc": {
-      "pl": "Początek tury: jeżeli Grzesznik Sinclair uczestniczy w walce, ta jednostka i Sinclair zyskują po 2 [AttackUp] i 2 [DefenseUp] (nie licząc Rezerwy)",
-      "kr_sha256": "7463da5c3ba7a258320a42c7a441ed5c98dd9e3cf59828cc7329cc159c606ba6",
-      "en_sha256": "06251b5d974ea004b9b2db176b56a9b71e827ad15beb801bfb5149473888a75e",
+      "pl": "Początek tury: jeżeli Grzesznik Sinclair uczestniczy w walce, ta jednostka i Sinclair zyskują po 3 [AttackUp] i 3 [DefenseUp] (nie licząc rezerwy)",
+      "kr_sha256": "4315b124c83bdb0cbde4dcf43ed6add1e6d51f65cb0144165f8d82ab6c077d88",
+      "en_sha256": "0114774e69b6f0ee4c6bdf84a56ad0b94e5efc62796fd986650b71ee6f7c936b",
       "origin": "ai"
     },
     "dataList[id=940000511].name": {

@@ -2907,6 +2907,684 @@
       "pl": "Przygotowania do barwienia",
       "kr_sha256": "fbf1a4a7c0202d2d9f7619d37da99c80402e6deb8b0a14ab7bcb86a85ebdcc91",
       "en_sha256": "6857f1f135b5f383d4d54a47c409998b657e625568df79f71589bfc060a94012"
+    },
+    "dataList[id=1051601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1",
+      "kr_sha256": "12d0692e56c204bf7d3ffb1e8d94fface6b362538f2aee68138f672a8b1d15f7",
+      "en_sha256": "84d18b787c7598720e945c530b366e9529766c5bbc9670e066d5397ed4cb06fc",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=1].desc": {
+      "pl": "[WhenUse] Licznik [Breath] tej jednostki rośnie o 2\n[WhenUse] Licznik [Breath] 2 innych sojuszniczych Tożsamości z <Wataha Heishou - Gałąź Si> przydzielonych najwcześniej rośnie o 2 (2 razy na turę)\n[WinDuel] Licznik [Burst] rośnie o 1",
+      "kr_sha256": "ec2aa0e51e4b58aa7c6144b30ebaa135446ac0346e00baca6ac0663e757f7809",
+      "en_sha256": "64ff2003ff0aba2fb6780743430ce2b87622de82fd992fc4596e4527ca967da1",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=1].name": {
+      "pl": "Wężowy Zaciąg [巳募]",
+      "kr_sha256": "14e1afcd6298023428bcb4d53d61c40a9e0120bb7956fb5d08f7e5e7e63e03d6",
+      "en_sha256": "cf318b722a83775b4821b3a30bb5f5e794494f8557cd0714920f5bdb99368b4f",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=2].coinlist[#1].coindescs[#1].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] nakłada 1 [SnakePoison]</style>",
+      "kr_sha256": "f440a7bdca3a82ddd6666bbb8f84e88402b138a8c29ce83d0290fe9d737fb7d7",
+      "en_sha256": "9c7d0766eff51b7a82430947ad986508053b1d500b434eec2a72a44925123b6f",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=2].coinlist[#1].coindescs[#2].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "26e4f34b3003f2eb0ef6090fc573439714afc2602f4222188619163f4343a602",
+      "en_sha256": "8b10ca27b43cf3b4102fec8f0d0630745c2dd7308838d3aea1f6592edc1432e4",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=2].desc": {
+      "pl": "<style=\"highlight\">[WhenUse] jeżeli suma Siły [Breath] tej jednostki i Siły [Burst] celu wynosi 6 lub więcej, Moc Monet +1</style>\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 2\n[WhenUse] Licznik [Breath] 2 innych sojuszniczych Tożsamości z <Wataha Heishou - Gałąź Si> przydzielonych najwcześniej rośnie o 2 (2 razy na turę)\n[WinDuel] Licznik [Burst] rośnie o 1",
+      "kr_sha256": "6c39b8dd3589d24873a60f443010ff4103be08c3d44718a4944c1ab6f31bd3c1",
+      "en_sha256": "b55becfaebb49f8295443377bfef63039621f8a5580d74c3bf5d8b86b4496c13",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=2].name": {
+      "pl": "Wężowy Zaciąg [巳募]",
+      "kr_sha256": "14e1afcd6298023428bcb4d53d61c40a9e0120bb7956fb5d08f7e5e7e63e03d6",
+      "en_sha256": "cf318b722a83775b4821b3a30bb5f5e794494f8557cd0714920f5bdb99368b4f",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [SnakePoison]<style=\"highlight\"></style>",
+      "kr_sha256": "d2ca5d665b38bff738bbfdcefcb7a695d49c80918432d24592c8a5260f3b14b7",
+      "en_sha256": "8809bb2393a524610105ce2c6ad4e746196d0ba6726f91c95d89ea3c450bb41d",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] w następnej turze nakłada 1 [ParryingResultDown]</style>",
+      "kr_sha256": "d8eccad63206f68a1c2df357c87fde5391cb3c3ee5b77978c3d38ec7b78f7a11",
+      "en_sha256": "3202df69459fdc8f6d99e6507bfce81facb75340af7386a1ec5c2d2277feef44",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=4].coinlist[#1].coindescs[#3].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "26e4f34b3003f2eb0ef6090fc573439714afc2602f4222188619163f4343a602",
+      "en_sha256": "8b10ca27b43cf3b4102fec8f0d0630745c2dd7308838d3aea1f6592edc1432e4",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=4].desc": {
+      "pl": "<style=\"highlight\">[WhenUse] jeżeli ta jednostka ma [SnakeStance], Moc Końcowa +1\n[WhenUse] Moc Monet +1 za każde 6 (suma Siły [Breath] tej jednostki i Siły [Burst] celu) (maks. 2)</style>\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 2\n[WhenUse] Licznik [Breath] 2 innych sojuszniczych Tożsamości z <Wataha Heishou - Gałąź Si> przydzielonych najwcześniej rośnie o 2 (2 razy na turę)\n[WinDuel] Licznik [Burst] rośnie o 1",
+      "kr_sha256": "2dc56021468d5046eb43f1d84a3231ad416b46a28769772d5436737981942134",
+      "en_sha256": "f8224d2c121e0d076d0e3317e33b749443d36d405df26c81914b435f13eaba8d",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].levelList[level=4].name": {
+      "pl": "Wężowy Zaciąg [巳募]",
+      "kr_sha256": "14e1afcd6298023428bcb4d53d61c40a9e0120bb7956fb5d08f7e5e7e63e03d6",
+      "en_sha256": "cf318b722a83775b4821b3a30bb5f5e794494f8557cd0714920f5bdb99368b4f",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Burst]",
+      "kr_sha256": "979818325d61da69db39fbd68d49ce14bf4fb4f6519d24a93a7c584e9c061781",
+      "en_sha256": "6a691c8c776c7a2cbec13e2bf5e7db9a0cad8e5a9cd92680f33fd55fc157eb35",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]",
+      "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 1 [SnakeStance]",
+      "kr_sha256": "74e809a72179332908fdf45f9c866d8bf2a5a6aec6f5db1df3ef4c90f50c5367",
+      "en_sha256": "54dd77edc51484ba210299a7fa0f49c050edbf267024a6dc6abf48a3083fb2c1",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1",
+      "kr_sha256": "12d0692e56c204bf7d3ffb1e8d94fface6b362538f2aee68138f672a8b1d15f7",
+      "en_sha256": "84d18b787c7598720e945c530b366e9529766c5bbc9670e066d5397ed4cb06fc",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=1].desc": {
+      "pl": "[WhenUse] Licznik [Breath] tej jednostki rośnie o 2\n[WinDuel] Licznik [Burst] rośnie o 1",
+      "kr_sha256": "4944b40dca1802514b9e8a4667400177bb45ca99a7cb923c9b6ed7681f9b8256",
+      "en_sha256": "92306de2ab1634c212fefe99382a98191136558771205e3e4fa5cfa0779cc366",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=1].name": {
+      "pl": "Wężowy kieł",
+      "kr_sha256": "6f54fb07ec026efe351e05f6b820d6c0614e23b548f783cb493668ca9965d4f4",
+      "en_sha256": "3a01fabad573aec91cfbd27874b4f42997833884adcbaefb0b19e0752b4def4e",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 2 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "d7db984f546c64e7bc3807b27a4a807f08cabc2c633a4af9587098ebc038fb5e",
+      "en_sha256": "485bb76dbadc1d14f6ab39c17e4f19439645bcc391d8a175fab259501c9a193b",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=2].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=2].coinlist[#2].coindescs[#1].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] jeżeli Siła [Breath] tej jednostki wynosi 30 lub więcej, zużywa 10 Siły [Breath], by ponownie użyć tej Monety 1 raz (raz na Umiejętność)</style>",
+      "kr_sha256": "704dfbe7967a313240ae2dc0a4720b3b055a68aba3caa8a64cd42621735d60bd",
+      "en_sha256": "075b055ac880b8491185d9eca6cf5be77f088409601af727c3236e77e097b051",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=2].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]<style=\"highlight\"></style>",
+      "kr_sha256": "8099abf3d798fc21ef38952a5074b2c46160e200f85336a16b8504ad323df28e",
+      "en_sha256": "45a07e534f337a14177c9cecb77b443e0b8571e4badc207b8ddacb14ea95f29b",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=2].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 1 [SnakeStance]<style=\"highlight\"></style>",
+      "kr_sha256": "d0b93a11c729c148eedb94d48a8cc0138af0ca7d31e9566b7c33abe01dfb4ae2",
+      "en_sha256": "e8a2812658868c602f3324c1e4c01452d0c76dc245841e6049aa49e417d29bbb",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=2].coinlist[#2].coindescs[#4].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "26e4f34b3003f2eb0ef6090fc573439714afc2602f4222188619163f4343a602",
+      "en_sha256": "8b10ca27b43cf3b4102fec8f0d0630745c2dd7308838d3aea1f6592edc1432e4",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=2].desc": {
+      "pl": "<style=\"highlight\">[WhenUse] jeżeli suma Siły [Breath] tej jednostki i Siły [Burst] celu wynosi 6 lub więcej, Moc Monet +1</style>\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 2\n[WinDuel] Licznik [Burst] rośnie o 1",
+      "kr_sha256": "c4653ca5988ce7febd07df6b87329fee5c71a8acf0e6b31585492abf43f9bf01",
+      "en_sha256": "cb7bbdab2f3d5e0d0182ee33c88388e8d255766c8aac7582a75564c91b294d4d",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=2].name": {
+      "pl": "Wężowy kieł",
+      "kr_sha256": "6f54fb07ec026efe351e05f6b820d6c0614e23b548f783cb493668ca9965d4f4",
+      "en_sha256": "3a01fabad573aec91cfbd27874b4f42997833884adcbaefb0b19e0752b4def4e",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 2 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "d7db984f546c64e7bc3807b27a4a807f08cabc2c633a4af9587098ebc038fb5e",
+      "en_sha256": "485bb76dbadc1d14f6ab39c17e4f19439645bcc391d8a175fab259501c9a193b",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
+      "pl": "<style=\"highlight\">[CriticalOnSucceedAttack] w następnej turze nakłada 1 [DefenseDown]</style>",
+      "kr_sha256": "1e910e2297f0730934abfb5aa8e815ce237ba01fa369e1d9ebd515f41dc491e9",
+      "en_sha256": "27de3e3de3a473276be649ef08157f0e199e21f31ef6036d75ec0a15575deb75",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] jeżeli Siła [Breath] tej jednostki wynosi 30 lub więcej, zużywa 10 Siły [Breath], by ponownie użyć tej Monety 1 raz (raz na Umiejętność)<style=\"highlight\"></style>",
+      "kr_sha256": "352614a0e7c90edbd87eecf1107b9d999cfb6239f09fae1c4a55cfdd6d2024d1",
+      "en_sha256": "4d89ca9b6f89431a89448e6459384426d20855392499f71e353d6dbcb20d6a5b",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]<style=\"highlight\"></style>",
+      "kr_sha256": "8099abf3d798fc21ef38952a5074b2c46160e200f85336a16b8504ad323df28e",
+      "en_sha256": "45a07e534f337a14177c9cecb77b443e0b8571e4badc207b8ddacb14ea95f29b",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 1 [SnakeStance]<style=\"highlight\"></style>",
+      "kr_sha256": "d0b93a11c729c148eedb94d48a8cc0138af0ca7d31e9566b7c33abe01dfb4ae2",
+      "en_sha256": "e8a2812658868c602f3324c1e4c01452d0c76dc245841e6049aa49e417d29bbb",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].coinlist[#2].coindescs[#4].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "26e4f34b3003f2eb0ef6090fc573439714afc2602f4222188619163f4343a602",
+      "en_sha256": "8b10ca27b43cf3b4102fec8f0d0630745c2dd7308838d3aea1f6592edc1432e4",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].coinlist[#2].coindescs[#5].desc": {
+      "pl": "<style=\"highlight\">[CriticalOnSucceedAttack] zadaje obrażenia Przebicia równe 10% końcowych obrażeń tej Monety</style>",
+      "kr_sha256": "7f9014398b4231468e047c52831cb3e4d757f2b9037f4f8f32dca0d23e761ec4",
+      "en_sha256": "ac76fb02a2c1364f00f6d08b8316090d748ace4eb133c32236d745d26a445d5c",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].desc": {
+      "pl": "<style=\"highlight\">[WhenUse] jeżeli ta jednostka ma [SnakeStance], Moc Końcowa +1\n[WhenUse] Moc Monet +1 za każde 6 (suma Siły [Breath] tej jednostki i Siły [Burst] celu) (maks. 2)</style>\n[WhenUse] Licznik [Breath] tej jednostki rośnie o <style=\"highlight\">3</style>\n[WinDuel] Licznik [Burst] rośnie o 1",
+      "kr_sha256": "300b9ddfc144a593074399ca68b73d942b4b03134ba49e3e80be61fbee2c6be4",
+      "en_sha256": "ef07b7f1151d168ba13636aba29de675e2854b4fcd4894ab7185011021197c48",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].levelList[level=4].name": {
+      "pl": "Wężowy kieł",
+      "kr_sha256": "6f54fb07ec026efe351e05f6b820d6c0614e23b548f783cb493668ca9965d4f4",
+      "en_sha256": "3a01fabad573aec91cfbd27874b4f42997833884adcbaefb0b19e0752b4def4e",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
+      "kr_sha256": "1447ed77c72b240c3558d6be8dd733582a83c95b128491e7a06217f1f99df544",
+      "en_sha256": "685b857fae91862f4d505874cdbec9007bff88a52075538f93b33db2f4f73852",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
+      "kr_sha256": "1447ed77c72b240c3558d6be8dd733582a83c95b128491e7a06217f1f99df544",
+      "en_sha256": "685b857fae91862f4d505874cdbec9007bff88a52075538f93b33db2f4f73852",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [SnakePoison]",
+      "kr_sha256": "32a1f0dd1c16cc4fcef54dea5474b68b09557c1f4577baa4010390c09045497e",
+      "en_sha256": "c13058f0112e5a92fee2c19f5904e13fe5bf391c5af22c468f5a9c210e0cfe95",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1",
+      "kr_sha256": "12d0692e56c204bf7d3ffb1e8d94fface6b362538f2aee68138f672a8b1d15f7",
+      "en_sha256": "84d18b787c7598720e945c530b366e9529766c5bbc9670e066d5397ed4cb06fc",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].coinlist[#3].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].coinlist[#3].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] zmniejsza [BurstPoison] celu o 1",
+      "kr_sha256": "3ef42c18919b4cbdcaf4a15e111118c4d08a2b80d39d93e2dc0a27c7e948561c",
+      "en_sha256": "2cd612b2c0eeec7956099f37099664ec8eed5a955b149f32963f1ef5b62e89eb",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].coinlist[#3].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]",
+      "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].coinlist[#3].coindescs[#3].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1",
+      "kr_sha256": "12d0692e56c204bf7d3ffb1e8d94fface6b362538f2aee68138f672a8b1d15f7",
+      "en_sha256": "84d18b787c7598720e945c530b366e9529766c5bbc9670e066d5397ed4cb06fc",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].desc": {
+      "pl": "[BeforeUse] przy co najmniej 15 [SnakeHeatMeursault] aktywuje się jako „Śmiertelna nawała Głowy Węży”\n[WhenUse] jeżeli ta jednostka ma [SnakeStance], Moc Końcowa +1\n[WhenUse] jeżeli suma Siły [Breath] tej jednostki i Siły [Burst] celu wynosi 6 lub więcej, Moc Monet +1\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 3\n[WhenUse] zyskuje 3 [SnakeStance]\n[WhenUse] jeżeli cel ma [BurstPoison], Moc Końcowa +1\n[WinDuel] Licznik [Burst] rośnie o 1",
+      "kr_sha256": "a2fd33de79a05f615aabe30170c4488695e0db72aaf6056926c58222120639b6",
+      "en_sha256": "8157bfec45122a5b5696a5dbb9339f82550c3bff0f73aaf1c660b696310d7f2c",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=3].name": {
+      "pl": "Duszący splot węża [絶巳絞殺]",
+      "kr_sha256": "fdfc7286c92d93218937635399b7feaad311113b290f4169669ad0b53d03be94",
+      "en_sha256": "278d914852e9913e0b9fc57e04899596423aa082224c525dacefc9a72bc5381e",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
+      "kr_sha256": "72ca3d3ca49abaf4774d10809bd46faf64545fe7aa5c6cd0c88ce7710b8fb62b",
+      "en_sha256": "115bda225bddbd7781c4b25c90996c87c6c123c44c4d3835dbb2d87d4caa8f5a",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada +1 Licznika [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "d61943245006ca447631a1ca6ca1918af01b2cfd9c454c49a01cc40ac31e7572",
+      "en_sha256": "112ac83a90c9e66ed505a766eebdb137239d6d6f9e77ffcca3020c6e1494a565",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
+      "kr_sha256": "72ca3d3ca49abaf4774d10809bd46faf64545fe7aa5c6cd0c88ce7710b8fb62b",
+      "en_sha256": "115bda225bddbd7781c4b25c90996c87c6c123c44c4d3835dbb2d87d4caa8f5a",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [SnakePoison]<style=\"highlight\"></style>",
+      "kr_sha256": "96677584218874f96adae75c4e0eb735d04e9510daaec0a53efd43da99916bf8",
+      "en_sha256": "7b90011c8a3d921da571e91f7e7e7244ea5fbd29c9ef6d6c63bc1a6245e517e8",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "26e4f34b3003f2eb0ef6090fc573439714afc2602f4222188619163f4343a602",
+      "en_sha256": "8b10ca27b43cf3b4102fec8f0d0630745c2dd7308838d3aea1f6592edc1432e4",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
+      "pl": "<style=\"highlight\">[CriticalOnSucceedAttack] zadaje obrażenia Przebicia równe 10% końcowych obrażeń tej Monety</style>",
+      "kr_sha256": "7f9014398b4231468e047c52831cb3e4d757f2b9037f4f8f32dca0d23e761ec4",
+      "en_sha256": "ac76fb02a2c1364f00f6d08b8316090d748ace4eb133c32236d745d26a445d5c",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "4c0ebfa357c38f0290ecee367e3b5641dade33ff7b786b3d1cefb1d2057393dc",
+      "en_sha256": "662420afae3e872674fb89babd2517ddfb7665512e6309ef6e8f2a38d67466e3",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#3].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]<style=\"highlight\"></style>",
+      "kr_sha256": "8099abf3d798fc21ef38952a5074b2c46160e200f85336a16b8504ad323df28e",
+      "en_sha256": "45a07e534f337a14177c9cecb77b443e0b8571e4badc207b8ddacb14ea95f29b",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#3].coindescs[#3].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "26e4f34b3003f2eb0ef6090fc573439714afc2602f4222188619163f4343a602",
+      "en_sha256": "8b10ca27b43cf3b4102fec8f0d0630745c2dd7308838d3aea1f6592edc1432e4",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].coinlist[#3].coindescs[#4].desc": {
+      "pl": "<style=\"highlight\">[CriticalOnSucceedAttack] zadaje obrażenia Przebicia równe 20% końcowych obrażeń tej Monety</style>",
+      "kr_sha256": "26aa92ba60b49b3d44125e102785663e096ebc3515e5dea7a4629fdcd874bea6",
+      "en_sha256": "171bac61c0dd296a7ab15ac14b9a2184563474495ba5e5d966abbf731426c024",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].desc": {
+      "pl": "[BeforeUse] przy co najmniej 15 [SnakeHeatMeursault] aktywuje się jako „Śmiertelna nawała Głowy Węży”\n[WhenUse] jeżeli ta jednostka ma [SnakeStance], Moc Końcowa +<style=\"highlight\">2</style>\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma Siły [Breath] tej jednostki i Siły [Burst] celu) (maks. 2)</style>\n<style=\"highlight\">[WhenUse] zadawane obrażenia +(Siła [Breath] tej jednostki)% (maks. 30%)</style>\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 3\n[WhenUse] zyskuje 3 [SnakeStance]\n[WhenUse] jeżeli cel ma [BurstPoison], Moc Końcowa +1\n[WinDuel] Licznik [Burst] rośnie o 1",
+      "kr_sha256": "1c826bd6a1d89e495d9722ba3aa17f1900467c984a33963689f1e9a368c77e2b",
+      "en_sha256": "f4690789ff6c3bcc0bdae0f2280ef98f81d01a2ae54d976d27d9128b6aa87c89",
+      "origin": "ai"
+    },
+    "dataList[id=1051603].levelList[level=4].name": {
+      "pl": "Duszący splot węża [絶巳絞殺]",
+      "kr_sha256": "fdfc7286c92d93218937635399b7feaad311113b290f4169669ad0b53d03be94",
+      "en_sha256": "278d914852e9913e0b9fc57e04899596423aa082224c525dacefc9a72bc5381e",
+      "origin": "ai"
+    },
+    "dataList[id=1051604].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1051604].levelList[level=1].desc": {
+      "pl": "[CanDuelGuard]\n[StartBattle] zyskuje 3 [SnakeStance] w następnej turze\n[StartBattle] Licznik [Breath] tej jednostki rośnie o 2 (2 razy na turę)",
+      "kr_sha256": "383b12e438426e7f5cd605708ad256203b225b80283882fde4f2df4b1c66ef99",
+      "en_sha256": "5f9e624c5a745bccf6e53aaae95053476c70a6c7aad9db6a88d3033584612f75",
+      "origin": "ai"
+    },
+    "dataList[id=1051604].levelList[level=1].name": {
+      "pl": "Kopnięcie z obrotu [反蹴]",
+      "kr_sha256": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
+      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b",
+      "origin": "ai"
+    },
+    "dataList[id=1051604].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=1051604].levelList[level=4].desc": {
+      "pl": "[CanDuelGuard]\n[StartBattle] zyskuje 3 [SnakeStance] w następnej turze\n[StartBattle] Licznik [Breath] tej jednostki rośnie o 2 (2 razy na turę)\n<style=\"highlight\">[StartBattle] zyskuje 4 [Breath] (2 razy na turę)\n[WhenUse] jeżeli Siła [Breath] tej jednostki wynosi 10 lub więcej, Moc Monet +1</style>",
+      "kr_sha256": "fdbbd7690af180ca6d947bbaf5f568baaeaed7f3dedc84c6fd717887d975562d",
+      "en_sha256": "da97e347dd518da289ee93e9d49052c9c90c32efdd58ec06f722469e7dfa9227",
+      "origin": "ai"
+    },
+    "dataList[id=1051604].levelList[level=4].name": {
+      "pl": "Kopnięcie z obrotu [反蹴]",
+      "kr_sha256": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
+      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
+      "kr_sha256": "1447ed77c72b240c3558d6be8dd733582a83c95b128491e7a06217f1f99df544",
+      "en_sha256": "685b857fae91862f4d505874cdbec9007bff88a52075538f93b33db2f4f73852",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 4 [Burst]",
+      "kr_sha256": "5aa7402f26c3d0ee14a6ed8f34541115abcff47bb62e1b8368aeb3b99f18f7ee",
+      "en_sha256": "8b1367ff62f67bd7be5e8cd4f61c8bc80eb6eaa0f84657c2a3285e3d246b0041",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] zmniejsza [BurstPoison] celu o 1",
+      "kr_sha256": "3ef42c18919b4cbdcaf4a15e111118c4d08a2b80d39d93e2dc0a27c7e948561c",
+      "en_sha256": "2cd612b2c0eeec7956099f37099664ec8eed5a955b149f32963f1ef5b62e89eb",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]",
+      "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1",
+      "kr_sha256": "12d0692e56c204bf7d3ffb1e8d94fface6b362538f2aee68138f672a8b1d15f7",
+      "en_sha256": "84d18b787c7598720e945c530b366e9529766c5bbc9670e066d5397ed4cb06fc",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#3].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#3].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#3].coindescs[#2].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1",
+      "kr_sha256": "12d0692e56c204bf7d3ffb1e8d94fface6b362538f2aee68138f672a8b1d15f7",
+      "en_sha256": "84d18b787c7598720e945c530b366e9529766c5bbc9670e066d5397ed4cb06fc",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#4].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#4].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].coinlist[#4].coindescs[#2].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1",
+      "kr_sha256": "12d0692e56c204bf7d3ffb1e8d94fface6b362538f2aee68138f672a8b1d15f7",
+      "en_sha256": "84d18b787c7598720e945c530b366e9529766c5bbc9670e066d5397ed4cb06fc",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].desc": {
+      "pl": "[WideAreaRampage]\n[WhenUse] jeżeli ta jednostka ma [SnakeStance], zadaje +15% obrażeń\n[WhenUse] jeżeli suma Siły [Breath] tej jednostki i Siły [Burst] celu wynosi 6 lub więcej, Moc Monet +1\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 3\n[WhenUse] zyskuje 3 [SnakeStance]\n[WinDuel] Licznik [Burst] wszystkich celów rośnie o 1\n[EndSkill] zużywa 15 [SnakeHeatMeursault]\n[EndSkill] nakłada 2 [SnakePoison] na wszystkie trafione cele",
+      "kr_sha256": "8ddea661391a9cd8acd96ecac314c014c66054f7ed848cb299882673095fdbe0",
+      "en_sha256": "7733b35d7ecac88f44b629828bc2d47a74343153541d0df942a8838abfae4d02",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=3].name": {
+      "pl": "Śmiertelna nawała Głowy Węży [伯巳絶命巳亂]",
+      "kr_sha256": "beb7851bee9a757ef0da261a4aaecdd926d592603ed560d819cefbfc56dd855e",
+      "en_sha256": "733f4428f3af555eddd32d3a7e22006186a524b7eb65e6388bcb11aa88b2821e",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
+      "kr_sha256": "72ca3d3ca49abaf4774d10809bd46faf64545fe7aa5c6cd0c88ce7710b8fb62b",
+      "en_sha256": "115bda225bddbd7781c4b25c90996c87c6c123c44c4d3835dbb2d87d4caa8f5a",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Zwiększa Licznik [Burst] celu o 2<style=\"highlight\"></style>",
+      "kr_sha256": "1fddb2fafd66db2a6217a459d960dda453113a1729eaea39d0cf3d77dbfc34d3",
+      "en_sha256": "925c18f7f11d7304ca38bed056c59817b648c9192e2e08a2c74956cc4e472a4f",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 4 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "39ab15aa5eaba2af5f4ecaacaa065bc62a14cc1b2886fb26c64a65a919207fe8",
+      "en_sha256": "b1494cd42fb55b056c8afc341620b0bca7d88314931a89ce7cdaf892a8e4ea16",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "4c0ebfa357c38f0290ecee367e3b5641dade33ff7b786b3d1cefb1d2057393dc",
+      "en_sha256": "662420afae3e872674fb89babd2517ddfb7665512e6309ef6e8f2a38d67466e3",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]<style=\"highlight\"></style>",
+      "kr_sha256": "8099abf3d798fc21ef38952a5074b2c46160e200f85336a16b8504ad323df28e",
+      "en_sha256": "45a07e534f337a14177c9cecb77b443e0b8571e4badc207b8ddacb14ea95f29b",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "26e4f34b3003f2eb0ef6090fc573439714afc2602f4222188619163f4343a602",
+      "en_sha256": "8b10ca27b43cf3b4102fec8f0d0630745c2dd7308838d3aea1f6592edc1432e4",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#2].coindescs[#4].desc": {
+      "pl": "<style=\"highlight\">[CriticalOnSucceedAttack] zadaje obrażenia Przebicia równe 10% końcowych obrażeń tej Monety</style>",
+      "kr_sha256": "7f9014398b4231468e047c52831cb3e4d757f2b9037f4f8f32dca0d23e761ec4",
+      "en_sha256": "ac76fb02a2c1364f00f6d08b8316090d748ace4eb133c32236d745d26a445d5c",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#3].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#3].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada +1 Licznika [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "d61943245006ca447631a1ca6ca1918af01b2cfd9c454c49a01cc40ac31e7572",
+      "en_sha256": "112ac83a90c9e66ed505a766eebdb137239d6d6f9e77ffcca3020c6e1494a565",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#3].coindescs[#2].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "26e4f34b3003f2eb0ef6090fc573439714afc2602f4222188619163f4343a602",
+      "en_sha256": "8b10ca27b43cf3b4102fec8f0d0630745c2dd7308838d3aea1f6592edc1432e4",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#3].coindescs[#3].desc": {
+      "pl": "<style=\"highlight\">[CriticalOnSucceedAttack] zadaje obrażenia Przebicia równe 20% końcowych obrażeń tej Monety</style>",
+      "kr_sha256": "26aa92ba60b49b3d44125e102785663e096ebc3515e5dea7a4629fdcd874bea6",
+      "en_sha256": "171bac61c0dd296a7ab15ac14b9a2184563474495ba5e5d966abbf731426c024",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#4].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#4].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada +1 Licznika [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "d61943245006ca447631a1ca6ca1918af01b2cfd9c454c49a01cc40ac31e7572",
+      "en_sha256": "112ac83a90c9e66ed505a766eebdb137239d6d6f9e77ffcca3020c6e1494a565",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#4].coindescs[#2].desc": {
+      "pl": "[CriticalOnSucceedAttack] Zmniejsza [BurstPoison] celu o 1<style=\"highlight\"></style>",
+      "kr_sha256": "26e4f34b3003f2eb0ef6090fc573439714afc2602f4222188619163f4343a602",
+      "en_sha256": "8b10ca27b43cf3b4102fec8f0d0630745c2dd7308838d3aea1f6592edc1432e4",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].coinlist[#4].coindescs[#3].desc": {
+      "pl": "<style=\"highlight\">[CriticalOnSucceedAttack] zadaje obrażenia Przebicia równe 30% końcowych obrażeń tej Monety</style>",
+      "kr_sha256": "8a83d439789b80f668acbbfc8f98f4a836c456a85c22e102b1c6b8ee488706e3",
+      "en_sha256": "bc405a773a526d7a9aa6c97ed3309339a5e59f9c83188cf200a343f68ef2916c",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].desc": {
+      "pl": "[WideAreaRampage]\n[WhenUse] jeżeli ta jednostka ma [SnakeStance], zadaje +<style=\"highlight\">30%</style> obrażeń\n<style=\"highlight\">[WhenUse] Moc Monet +1 za każde 6 (suma Siły [Breath] tej jednostki i Siły [Burst] celu) (maks. 2)</style>\n<style=\"highlight\">[WhenUse] zadawane obrażenia +(Siła [Breath] tej jednostki)% (maks. 30%)</style>\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 3\n[WhenUse] zyskuje 3 [SnakeStance]\n[WinDuel] Licznik [Burst] wszystkich celów rośnie o 1\n[EndSkill] zużywa 15 [SnakeHeatMeursault]\n[EndSkill] nakłada 2 [SnakePoison] na wszystkie trafione cele",
+      "kr_sha256": "58111666f212e6de7ee6ba8feab1881fb19ed6fcb0b12072bceb3f1bb6f528b2",
+      "en_sha256": "3003ca36fe23ec92a943ec81f5918417682d3d5a4d0a482acff4a1a956cf6eb5",
+      "origin": "ai"
+    },
+    "dataList[id=1051605].levelList[level=4].name": {
+      "pl": "Śmiertelna nawała Głowy Węży [伯巳絶命巳亂]",
+      "kr_sha256": "beb7851bee9a757ef0da261a4aaecdd926d592603ed560d819cefbfc56dd855e",
+      "en_sha256": "733f4428f3af555eddd32d3a7e22006186a524b7eb65e6388bcb11aa88b2821e",
+      "origin": "ai"
     }
   }
 }

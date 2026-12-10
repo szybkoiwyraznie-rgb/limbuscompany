@@ -148,9 +148,9 @@
       "origin": "ai"
     },
     "dataList[id=500601].desc": {
-      "pl": "przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] akumuluje się do maks. 30, a Licznik do maks. 10",
-      "kr_sha256": "9717894c840769cfb5fc0784e5b596ab7bad47e3abfdef4bf415aa29bf764988",
-      "en_sha256": "a5ecce8a6193664a85249e0e9aaa0691ad4481520a11356eea4c9ba720a6b73e",
+      "pl": "Po ponad 10 Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] kumuluje się do maks. 30, a Licznik do maks. 10",
+      "kr_sha256": "3e2ab70547a065bb410b6aefcd26e2c9df8ff11de7a5d6e2993e0a831d41b8a9",
+      "en_sha256": "2907d6ed4c602d1e81f49231502cef1bed7573c7dffa3b985256408c9a7117ed",
       "origin": "ai"
     },
     "dataList[id=500601].name": {
@@ -221,9 +221,9 @@
       "en_sha256": "695fb52b6633edd902837331351c282d0e4685a99eca7e403d4ff214ccf81633"
     },
     "dataList[id=500701].desc": {
-      "pl": "przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] akumuluje się do maks. 30, a Licznik do maks. 10",
-      "kr_sha256": "9717894c840769cfb5fc0784e5b596ab7bad47e3abfdef4bf415aa29bf764988",
-      "en_sha256": "a5ecce8a6193664a85249e0e9aaa0691ad4481520a11356eea4c9ba720a6b73e",
+      "pl": "Po ponad 10 Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] kumuluje się do maks. 30, a Licznik do maks. 10",
+      "kr_sha256": "3e2ab70547a065bb410b6aefcd26e2c9df8ff11de7a5d6e2993e0a831d41b8a9",
+      "en_sha256": "2907d6ed4c602d1e81f49231502cef1bed7573c7dffa3b985256408c9a7117ed",
       "origin": "ai"
     },
     "dataList[id=500701].name": {

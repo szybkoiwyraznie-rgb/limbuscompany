@@ -145,6 +145,12 @@ Hasła odsyłaczowe encyklopedii Dantego (`StoryTheaterDanteNote*`) oraz pełne 
 - **Rozkwitłe E.G.O**
 - **Konserwy z doświadczeniem**
 
+### Hasła — zestaw 14
+
+- **Nowe Koło Dziewięciu**
+- **Dom Towarowy Sisyphe**
+- **Samobójczy Automat**
+
 ## Cechy regionów
 
 ### Zapiski #1 - 984.12.11

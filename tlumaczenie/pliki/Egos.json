@@ -869,6 +869,18 @@
       "kr_sha256": "54af5807136ef11da71afca34193e0f2b94c513352ad93d9daa8823a7892e495",
       "en_sha256": "67df5ee2a39d9d0107d506fe43dd8b6c284372a742e543eb6f95a1f33f55363a"
     },
+    "dataList[id=20811].desc": {
+      "pl": "Wyłączny Sprzęt E.G.O Ishmael",
+      "kr_sha256": "63ca8eb9f234b7bbc5e83611bcfde1a0eec189039082ef4de9c60e3d7107fd0a",
+      "en_sha256": "e6587e119ca51525e6b4835ec3ae8eba696813bd2dd1d087a68471bac761cb9d",
+      "origin": "ai"
+    },
+    "dataList[id=20811].name": {
+      "pl": "Łzy Skażonej Krwi",
+      "kr_sha256": "3a4fe1937b4134e8612f8312c966eadef0da4346b05129578345c81a0e81a7fd",
+      "en_sha256": "13da2e92227def2f007f39b0ab4996365c1b666615e8a997fc59a02e0fc06062",
+      "origin": "ai"
+    },
     "dataList[id=20901].desc": {
       "pl": "Podstawowe E.G.O Rodion",
       "kr_sha256": "7146dfeded4fa100463d7110ff757d5660dd3e370ab10de0fee5fa7fedaaade9",

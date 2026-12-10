@@ -976,9 +976,9 @@ Nie trzeba chyba mówić, że potężny cios dosięga Grzesznika.
 - ukryta wewnątrz „Dimensional Rift” nie może przejść w Przełamanie.
 - **Ucieczka z wymiaru, który uwięził** — gdy wszystkie Wymiary zostaną zniszczone, ta jednostka dobrowolnie wydostaje się z „Dimensional Rift” w następnej turze i się ujawnia
 następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 obrażeń Próg Przełamania
-- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — gdy HP Korpusu spadnie do 60% lub mniej, tur się kończy, a jednostka przybiera nowy wzorzec
-- wyłącza Pasyw „Ucieczka w wymiar”
-- wyłącza Pasyw „Ucieczka z wymiaru, który uwięził”
+- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia wzorzec
+- wyłącza pasywkę „Ucieczka w wymiar”
+- wyłącza pasywkę „Ucieczka z wymiaru, który uwięził”
 - jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności
 
 #### Krwawiący Wymiar
@@ -2954,9 +2954,9 @@ wszystkie Buffy i Debuffy wygasają, gdy Korpus ponownie się ukryje
 - ukryta wewnątrz „Dimensional Rift” nie może przejść w Przełamanie.
 - **Ucieczka z wymiaru, który uwięził** — gdy wszystkie Wymiary zostaną zniszczone, ta jednostka dobrowolnie wydostaje się z „Dimensional Rift” w następnej turze i się ujawnia
 następnie traci 5 Licznika [Ładunek], a wszystkie jej Części otrzymują 30 obrażeń Próg Przełamania
-- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — gdy HP Korpusu spadnie do 60% lub mniej, tur się kończy, a jednostka przybiera nowy wzorzec
-- wyłącza Pasyw „Ucieczka w wymiar”
-- wyłącza Pasyw „Ucieczka z wymiaru, który uwięził”
+- **Próba wymuszonego otwarcia wymiaru - Częściowe zdjęcie blokady** — Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia wzorzec
+- wyłącza pasywkę „Ucieczka w wymiar”
+- wyłącza pasywkę „Ucieczka z wymiaru, który uwięził”
 - jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności
 
 #### Krwawiący Wymiar
@@ -3689,11 +3689,10 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 **Pasywki:**
 
 - **Zbiór materiału** — jeżeli Teatr Ciał zostanie zniszczony przez Ojca Serdecznego Palca, powiązana jednostka staje się niedostępna w tej walce
-- **Ocalenie przed sztuką** — jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż Ojciec Serdecznego Palca, uruchamiają się następujące efekty:
-- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10
-- Ojciec Serdecznego Palca i Uczennica Serdecznego Palca tracą 10 SP
-- zyskuje po 2 zasobów E.G.O każdej Afinności
-- **Materiał łatwopalny** — otrzymuje 2x obrażeń od [Oparzenie]
+- **Ocalenie przed sztuką** — Jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż Ojciec Serdecznego Palca, uruchamiają się następujące efekty:
+- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, jej SP wynosi 10
+- zyskuje po 2 zasoby E.G.O każdej Afinności
+- **Materiał łatwopalny** — Otrzymuje 3x obrażeń od [Oparzenie]
 - **Więzy** — nakłada następujące efekty na jednostkę powiązaną z Teatrem Ciał:
 - przechodzi w stan „unieruchomienia”
 - bonusy, HP i SP tej jednostki nie mogą się zmieniać
@@ -3778,7 +3777,7 @@ na Początku tury, jeżeli ta jednostka ma [Dzieło: Fascia], używa w tej turze
 
 **przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [Osłabienie Monet Plus] i 1 [Spadek Mocy]** (1 raz na Umiejętność; maks. 3 razy na turę)
 - **Galeria ma własne zasady zwiedzania** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
-- **Korporyzm** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, przywraca 4 SP
+- **Korporyzm** — Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP
 - jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
 - **Puls ciała, które stało się materiałem** — otrzymuje o 30% mniej obrażeń HP i SP od [Oparzenie], [Rozerwanie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Drżenie]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
@@ -3876,12 +3875,13 @@ na Początku tury, jeżeli ta jednostka ma [Dzieło: Tibia], używa w tej turze 
 
 **przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [Osłabienie Monet Plus] i 1 [Spadek Mocy]** (1 raz na Umiejętność; maks. 3 razy na turę)
 - **Pozwolę sobie obejrzeć wystawę ucznia** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
-- **Estetyka pozyskiwania i obróbki materiału na miejscu** — po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)] za każdego trafionego celu
+- **Estetyka pozyskiwania i obróbki materiału na miejscu** — Po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)] za każdy trafiony cel
+- Jeżeli atakowany cel zginie, zyskuje tylko 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)], niezależnie od liczby celów
 - **Biegających widzów prosimy o zajęcie miejsc** — na koniec tury nakłada [Rana Tracąca Materiał] w następnej turze Grzesznikowi i jednostce wsparcia z najwyższą Szybkością
-- **Sztuka skupiona na ciele** — przy pojawieniu się przywraca 30 SP
+- **Sztuka skupiona na ciele** — Przy pojawieniu się przywraca 30 SP
 
-przy trafieniu Umiejętnością ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Ataku przywraca 4 SP
-- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Wzrost Mocy] w następnej turze (1 raz na turę)
+Przy trafieniu Umiejętnością ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP
+- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Wzrost Mocy] w następnej turze (2 razy na turę)
 - **Całe moje ciało należy już do Tibii** — otrzymuje o 30% mniej obrażeń HP i SP od [Oparzenie], [Rozerwanie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Drżenie]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
@@ -4451,7 +4451,7 @@ na Początku tury, jeżeli ta jednostka ma [Dzieło: Fascia], używa w tej turze
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
 
 na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 [Oparzenie] jednostki (maks. 15)
-- **Korporyzm** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, przywraca 4 SP
+- **Korporyzm** — Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP
 - jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Pośpiech] w następnej turze (2 razy na turę)
 - **Dobór materiału** — ta jednostka priorytet: atakowanie Grzesznika i jednostki wsparcia o najniższym poziomie
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
@@ -4533,7 +4533,8 @@ na Początku tury, jeżeli ta jednostka ma [Dzieło: Tibia], używa w tej turze 
 
 **przy otrzymaniu trafienia od Umiejętności ataku przed użyciem potężnego ataku, zyskuje 1 [Osłabienie Monet Plus] i 1 [Spadek Mocy]** (1 raz na Umiejętność; maks. 3 razy na turę)
 - **Pozwolę sobie obejrzeć wystawę ucznia** — jeżeli ta jednostka ma [Obrona Wsparcia], **na początku Starcia traci 1 [Obrona Wsparcia]** (1 raz na Umiejętność)
-- **Estetyka pozyskiwania i obróbki materiału na miejscu** — po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)] za każdego trafionego celu
+- **Estetyka pozyskiwania i obróbki materiału na miejscu** — Po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)] za każdy trafiony cel
+- Jeżeli atakowany cel zginie, zyskuje tylko 30 [Materiał Biologiczny (Kość)] i 1 [Materiał Biologiczny (Krew)], niezależnie od liczby celów
 - **Biegających widzów prosimy o zajęcie miejsc** — na koniec tury nakłada [Rana Tracąca Materiał] w następnej turze Grzesznikowi i jednostce wsparcia z najwyższą Szybkością
 - **Całe moje ciało należy już do Tibii** — otrzymuje o 30% mniej obrażeń HP i SP od [Oparzenie], [Rozerwanie] i [Zatonięcie]; otrzymuje o 30% mniej wzrostu Próg Przełamania od [Drżenie]
 otrzymuje o 50% mniej obrażeń od [Krwawienie]
@@ -4541,8 +4542,8 @@ otrzymuje o 50% mniej obrażeń od [Krwawienie]
 na Początku tury, jeżeli jest w Przełamaniu, dochodzi do siebie z Przełamania. następnie zyskuje 2 [Wrażliwość na Gniew] (1 raz na walkę)
 
 na koniec tury zyskuje 1 [Spadek Poziomu Obrony] w następnej turze za każde 4 [Oparzenie] jednostki (maks. 15)
-- **Korporyzm** — przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Ataku przywraca 4 SP
-- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Wzrost Mocy] w następnej turze (1 raz na turę)
+- **Korporyzm** — Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP
+- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Wzrost Mocy] w następnej turze (2 razy na turę)
 - **Sztuka, która cieszy zmysły** — gdy [Dzieło: Tibia] wygasają, wymienione niżej jednostki przywracają 30 SP i zyskują 2 [Wzrost Poziomu Ataku] i 2 [Wzrost Poziomu Obrony] w następnej turze:
 - Ojciec Serdecznego Palca - Callisto
 - Uczennica Serdecznego Palca - Albina

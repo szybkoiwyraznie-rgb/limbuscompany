@@ -1518,7 +1518,7 @@ Moneta 3: [적중시] 자신의 잃은 체력 20% 당, 피해량 +10% (최대 30
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20250522                                         |
 
-#### Umiejętność 1 (×3): 순보
+#### Umiejętność 1 (×3): 순보[瞬步]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1604,7 +1604,7 @@ Moneta 3: [적중시] [파열] 3 부여
 Moneta 3: [적중시] 자신의 속도가 10 이상이면, 코인 1회 재사용 (스킬 당 1회)  
 Moneta 3: [재사용 적중시] [주살【신속】] 부여
 
-#### Umiejętność 4 (×0): 흑수 묘 오의 - 운해현현
+#### Umiejętność 4 (×0): 흑수 묘 오의 - 운해현현[雲解顯現]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1665,7 +1665,7 @@ Moneta 2: [적중시] [파열] 1 부여
 Moneta 1: [적중시] [파열] 1 부여  
 Moneta 2: [적중시] [파열] 1 부여
 
-#### Obrona: 초속호위
+#### Obrona: 초속호위[超速護衛]
 
 | Ulepszenie | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1695,7 +1695,7 @@ Moneta 1: [파괴 불가 코인]
 |          3 | 탐식   | obrona: kontra |          5 |         +3 |      3 |           +4 |    1 |
 |          4 | 탐식   | obrona: kontra |          5 |         +4 |      3 |           +4 |    1 |
 
-#### Pasywka bojowa: 천구성
+#### Pasywka bojowa: 천구성[天究星]
 
 *od ulepszenia 1*
 
@@ -1707,7 +1707,7 @@ Moneta 1: [파괴 불가 코인]
 
 
 
-#### Pasywka bojowa: 천구성
+#### Pasywka bojowa: 천구성[天究星]
 
 *od ulepszenia 2*
 
@@ -1729,7 +1729,7 @@ Moneta 1: [파괴 불가 코인]
 
 
 
-#### Pasywka wsparcia: 쾌도
+#### Pasywka wsparcia: 쾌도[快刀]
 
 *od ulepszenia 3; rezonans 4× 탐식*
 

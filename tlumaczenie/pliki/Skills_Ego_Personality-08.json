@@ -1529,6 +1529,438 @@
       "pl": "Elegia Fal",
       "kr_sha256": "54af5807136ef11da71afca34193e0f2b94c513352ad93d9daa8823a7892e495",
       "en_sha256": "67df5ee2a39d9d0107d506fe43dd8b6c284372a742e543eb6f95a1f33f55363a"
+    },
+    "dataList[id=2081111].levelList[level=1].abName": {
+      "pl": "Yinglong",
+      "kr_sha256": "7b73d83fd936379747ed1d440ba2a8b2a10e1dc2726029d9392fa47e9f38b6a3",
+      "en_sha256": "69896453661f0245d44e4c4fa6164cf94fea987a687f773ad49146ca3e9bba09",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Burst]",
+      "kr_sha256": "b5a7880a26d2a849c0af4d42f2f3bed99f365ba68bee852e0933bbd3b775faee",
+      "en_sha256": "def411e0029fc653c2c0d9ee156167cea89249559701b38167a7e48c350cfb28",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnStartCoin] jeżeli ta jednostka ma [YesdragonHarpoon], ta Moneta zyskuje Moc Końcową +3",
+      "kr_sha256": "11c9d099dbe85f2055f054614d85565b33c09bcf7f96b78187138316ef783625",
+      "en_sha256": "6ba02dadee3c5ae3d3a11e0115d7eca0a2923c9d35201ab0653b903a2f729032",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=1].coinlist[#1].coindescs[#2].desc": {
+      "pl": "[OnStartCoin] zużywa 10% Maks. HP tej jednostki, by zadawać +30% obrażeń (wliczając obrażenia Tarczy; ten efekt nie może Przełamać ani zabić)",
+      "kr_sha256": "613297e31b08cb092eb69cbbd0385474e0c354cb5bd47a7342a221d8c44ba3f8",
+      "en_sha256": "7a147885c96540501d14b12e3bc2c96ca554dc4c82246784eec7fd249a419faf",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=1].coinlist[#1].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Burst]",
+      "kr_sha256": "979818325d61da69db39fbd68d49ce14bf4fb4f6519d24a93a7c584e9c061781",
+      "en_sha256": "6a691c8c776c7a2cbec13e2bf5e7db9a0cad8e5a9cd92680f33fd55fc157eb35",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=1].desc": {
+      "pl": "Przy pierwszym użyciu w walce koszt Poczytalności maleje o 10, a wymagane zasoby E.G.O maleją o 2 Obżarstwa, 2 Przygnębienia i 2 Zazdrości\n[BeforeAttack] zyskuje 5 [Breath]\n[BeforeAttack] Licznik [Breath] rośnie o 3\n[BeforeAttack] jeżeli ta jednostka ma [YesdragonHarpoon], Moc Końcowa +2\n[EndSkill] zyskuje 1 [YesdragonHarpoon]\n[EndSkill] przez 3 tury na koniec tury traci 10 Poczytalności",
+      "kr_sha256": "3c232d4234aa402479fee9d631446030c9be5a89b6b3c8be516915a7cf4d5f4e",
+      "en_sha256": "862241f29d9b0ebf91312ac57fd7422c21fdc8150630af093d30631c81397901",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=1].name": {
+      "pl": "Łzy Skażonej Krwi [汚血泣淚]",
+      "kr_sha256": "3be5dcd52183bb499ec5e6e6bb994776c3d6b18141d4654785c77aa0c67ebe3b",
+      "en_sha256": "13da2e92227def2f007f39b0ab4996365c1b666615e8a997fc59a02e0fc06062",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].abName": {
+      "pl": "Yinglong",
+      "kr_sha256": "7b73d83fd936379747ed1d440ba2a8b2a10e1dc2726029d9392fa47e9f38b6a3",
+      "en_sha256": "69896453661f0245d44e4c4fa6164cf94fea987a687f773ad49146ca3e9bba09",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada +3 Licznika [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "21390019ca767124f51900e924801da2a8d86d87400035cd1e7cea42acec11c3",
+      "en_sha256": "0dcea6a7889a46af68430eb468fb5cfba4a64317ae0c409d72f57bbdc34b143e",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] w następnej turze nakłada 1 [ShamrockTakeDamageUp] i 1 [AttackDmgDown]</style>",
+      "kr_sha256": "799323383b2c9b5fd1fd6384152068d8f7fc898329b8e8fce0c147bebac43ccf",
+      "en_sha256": "5c5b40d3b33188d6656f7ea81e7395c3c10ba1db6d5a76f63873b7e1436daa79",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnStartCoin] jeżeli ta jednostka ma [YesdragonHarpoon], ta Moneta zyskuje Moc Końcową +3<style=\"highlight\"></style>",
+      "kr_sha256": "af2810fe7e230fb4bba9cc1f4d1db42172c7c351c8fb3e272a77014c68ab5398",
+      "en_sha256": "ea8584d8d914bfa8c5d728080661d54ee522b9af89f2b74616bc4be31c2a18fd",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].coinlist[#1].coindescs[#2].desc": {
+      "pl": "[OnStartCoin] zużywa 10% Maks. HP tej jednostki, by zadawać +30% obrażeń (wliczając obrażenia Tarczy; ten efekt nie może Przełamać ani zabić)<style=\"highlight\"></style>",
+      "kr_sha256": "4d6e5a74d28236b617c4084a19c6d8a1cbc141d7eb0d01723a9c004d6ac54132",
+      "en_sha256": "5dcde435181819c5951e6c92769a2c9e8a133793a502edcbda8180f84987df32",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].coinlist[#1].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 2 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "d7db984f546c64e7bc3807b27a4a807f08cabc2c633a4af9587098ebc038fb5e",
+      "en_sha256": "485bb76dbadc1d14f6ab39c17e4f19439645bcc391d8a175fab259501c9a193b",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].coinlist[#1].coindescs[#4].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] nakłada 5 [YesdragonBlood]</style>",
+      "kr_sha256": "9566bac1827a442a82c5e215c0e4468a76712db1d6228b32711d4f5e21a1764b",
+      "en_sha256": "a825fa70b29e3ce912e09ad6eb37ec8ad5329b4cd03dadd6e90575d25ea7c562",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].desc": {
+      "pl": "Przy pierwszym użyciu w walce koszt Poczytalności maleje o 10, a wymagane zasoby E.G.O maleją o 2 Obżarstwa, 2 Przygnębienia i 2 Zazdrości\n[BeforeAttack] zyskuje 5 [Breath]\n[BeforeAttack] Licznik [Breath] rośnie o 3\n[BeforeAttack] jeżeli ta jednostka ma [YesdragonHarpoon], Moc Końcowa +2\n<style=\"highlight\">[BeforeAttack] zadawane obrażenia +10% za każdy cel ataku mniej niż Waga Ataku tej Umiejętności (w walce skupionej: części)</style>\n[EndSkill] zyskuje 1 [YesdragonHarpoon]\n[EndSkill] przez 3 tury na koniec tury traci 10 Poczytalności",
+      "kr_sha256": "c67df429d4d00adf37d6e024390a513f32592920b3d45d9bd4e9c46ac0ab5523",
+      "en_sha256": "3b2758259428b246f30f7043080c7d954661fe43411fd60f050f04f2fa4ee670",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=3].name": {
+      "pl": "Łzy Skażonej Krwi [汚血泣淚]",
+      "kr_sha256": "3be5dcd52183bb499ec5e6e6bb994776c3d6b18141d4654785c77aa0c67ebe3b",
+      "en_sha256": "13da2e92227def2f007f39b0ab4996365c1b666615e8a997fc59a02e0fc06062",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].abName": {
+      "pl": "Yinglong",
+      "kr_sha256": "7b73d83fd936379747ed1d440ba2a8b2a10e1dc2726029d9392fa47e9f38b6a3",
+      "en_sha256": "69896453661f0245d44e4c4fa6164cf94fea987a687f773ad49146ca3e9bba09",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada +3 Licznika [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "21390019ca767124f51900e924801da2a8d86d87400035cd1e7cea42acec11c3",
+      "en_sha256": "0dcea6a7889a46af68430eb468fb5cfba4a64317ae0c409d72f57bbdc34b143e",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] w następnej turze nakłada 1 [ShamrockTakeDamageUp] i 1 [AttackDmgDown]<style=\"highlight\"></style>",
+      "kr_sha256": "db8a5a8ce59aa9b5e6c996546e9f0516da990ab5fe24f8a0b12b80fddc6457b3",
+      "en_sha256": "5d01b42cd99683b0d7247337e1648b5d2dce371e7c9036386960c716a441c132",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
+      "pl": "<style=\"highlight\">Zadaje +50% obrażeń przy trafieniu krytycznym</style>",
+      "kr_sha256": "c4ece6988c402183b401551671e4fff74f531f38b2df0e455ae0e203463a7ca8",
+      "en_sha256": "90275f2daa1e08723693a8a4f8b8fb6f9acf376a0e0589e75243481ab7896fce",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].coinlist[#1].coindescs[#2].desc": {
+      "pl": "[OnStartCoin] jeżeli ta jednostka ma [YesdragonHarpoon], ta Moneta zyskuje Moc Końcową +3<style=\"highlight\"></style>",
+      "kr_sha256": "af2810fe7e230fb4bba9cc1f4d1db42172c7c351c8fb3e272a77014c68ab5398",
+      "en_sha256": "ea8584d8d914bfa8c5d728080661d54ee522b9af89f2b74616bc4be31c2a18fd",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].coinlist[#1].coindescs[#3].desc": {
+      "pl": "[OnStartCoin] zużywa 10% Maks. HP tej jednostki, by zadawać +<style=\"highlight\">50</style>% obrażeń (wliczając obrażenia Tarczy; ten efekt nie może Przełamać ani zabić)",
+      "kr_sha256": "f0d740602e87d3cd02e77c111790e37ee3c04fa96a5ba7a119560e6bd330010c",
+      "en_sha256": "d347af1c3c2072b6f1a12fe11cc2fe8a42756cac5f405f8b6697b94b9592153c",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].coinlist[#1].coindescs[#4].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 2 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "d7db984f546c64e7bc3807b27a4a807f08cabc2c633a4af9587098ebc038fb5e",
+      "en_sha256": "485bb76dbadc1d14f6ab39c17e4f19439645bcc391d8a175fab259501c9a193b",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].coinlist[#1].coindescs[#5].desc": {
+      "pl": "[OnSucceedAttack] nakłada 5 [YesdragonBlood]<style=\"highlight\"></style>",
+      "kr_sha256": "7dddb573e025e918a2923d07723b968b36bd2885cafdfb3da31c6db4dfef0d3f",
+      "en_sha256": "131adad5aadf0ada9f289857bc826ef88808f7c0757f60180f72cb22e5537100",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].desc": {
+      "pl": "Przy pierwszym użyciu w walce koszt Poczytalności maleje o 10, a wymagane zasoby E.G.O maleją o 2 Obżarstwa, 2 Przygnębienia i 2 Zazdrości\n[BeforeAttack] zyskuje 5 [Breath]\n[BeforeAttack] Licznik [Breath] rośnie o 3\n[BeforeAttack] jeżeli ta jednostka ma [YesdragonHarpoon], Moc Końcowa +2\n[BeforeAttack] zadawane obrażenia +<style=\"highlight\">15</style>% za każdy cel ataku mniej niż Waga Ataku tej Umiejętności (w walce skupionej: części)\n[EndSkill] zyskuje 1 [YesdragonHarpoon]\n[EndSkill] przez 3 tury na koniec tury traci 10 Poczytalności",
+      "kr_sha256": "fb412f3bf29c07640b328e894acfd3d00cc69feab2f633c0b1bffd02611698ab",
+      "en_sha256": "567c883ac8f5192b1ba2021659d6bd7172c9538a6aba9035f698fda363de8c91",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].levelList[level=4].name": {
+      "pl": "Łzy Skażonej Krwi [汚血泣淚]",
+      "kr_sha256": "3be5dcd52183bb499ec5e6e6bb994776c3d6b18141d4654785c77aa0c67ebe3b",
+      "en_sha256": "13da2e92227def2f007f39b0ab4996365c1b666615e8a997fc59a02e0fc06062",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].abName": {
+      "pl": "Yinglong",
+      "kr_sha256": "7b73d83fd936379747ed1d440ba2a8b2a10e1dc2726029d9392fa47e9f38b6a3",
+      "en_sha256": "69896453661f0245d44e4c4fa6164cf94fea987a687f773ad49146ca3e9bba09",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Ta Moneta zyskuje Moc Końcową +5",
+      "kr_sha256": "8f72aa1ea07bd96916e1b57967788ecb7e4e9437cef07702b99ba3f99f3cf198",
+      "en_sha256": "2be178192b617c689ae2470bf84b8cf7648608e17b3c77673734a4a89ed2cd85",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnStartCoin] zużywa 51% obecnego HP tej jednostki (wliczając obrażenia Tarczy; ten efekt nie może Przełamać ani zabić)\n- [OnSucceedAttack] zadaje obrażenia Obżarstwa równe (zużyte HP/10)% końcowych obrażeń tej Monety (maks. 20%)",
+      "kr_sha256": "be99b0b27d865988846e2110360aeb0b6c9c00904b2a92a63c582de7ec94af54",
+      "en_sha256": "b3dd2ba57bd8cb32f2e908a1378b511e15cb37aebdf4f29c21febc745e05da40",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Burst]",
+      "kr_sha256": "b5a7880a26d2a849c0af4d42f2f3bed99f365ba68bee852e0933bbd3b775faee",
+      "en_sha256": "def411e0029fc653c2c0d9ee156167cea89249559701b38167a7e48c350cfb28",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].desc": {
+      "pl": "[CantIdentify]\nAtakuje losowe cele\n[WinDuel] Licznik [Burst] wszystkich celów rośnie o 1\n[BeforeAttack] zyskuje 5 [Breath]\n[BeforeAttack] Licznik [Breath] rośnie o 3\n[BeforeAttack] jeżeli ta jednostka ma [YesdragonHarpoon], Waga Ataku tej Umiejętności +3, Moc Końcowa +2\n[BeforeAttack] Moc Bazowa -3 za każdą zniszczoną Monetę (maks. -9)\n[EndSkill] zyskuje 1 [YesdragonHarpoon]",
+      "kr_sha256": "323b69c0349f57c1be1e3a44999a107d9df66b73624744b89438527c5ada8169",
+      "en_sha256": "e3a95fbc97760079ae889dacb59978b833b1775dc5b4e507ddc67a38b5e2883a",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=1].name": {
+      "pl": "Łzy Skażonej Krwi [汚血泣淚]",
+      "kr_sha256": "3be5dcd52183bb499ec5e6e6bb994776c3d6b18141d4654785c77aa0c67ebe3b",
+      "en_sha256": "13da2e92227def2f007f39b0ab4996365c1b666615e8a997fc59a02e0fc06062",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].abName": {
+      "pl": "Yinglong",
+      "kr_sha256": "7b73d83fd936379747ed1d440ba2a8b2a10e1dc2726029d9392fa47e9f38b6a3",
+      "en_sha256": "69896453661f0245d44e4c4fa6164cf94fea987a687f773ad49146ca3e9bba09",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] w następnej turze nakłada 1 [ShamrockTakeDamageUp] i 1 [AttackDmgDown]</style>",
+      "kr_sha256": "799323383b2c9b5fd1fd6384152068d8f7fc898329b8e8fce0c147bebac43ccf",
+      "en_sha256": "5c5b40d3b33188d6656f7ea81e7395c3c10ba1db6d5a76f63873b7e1436daa79",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Ta Moneta zyskuje Moc Końcową +5<style=\"highlight\"></style>",
+      "kr_sha256": "e9d4435f4933a73f75c98e3150803a34aa453d2322a09aab5fa27dad0339e7c3",
+      "en_sha256": "0d27e200d4a531dbd0a1105f073eabd28022612228196223725ae0758b12301a",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnStartCoin] zużywa 51% obecnego HP tej jednostki (wliczając obrażenia Tarczy; ten efekt nie może Przełamać ani zabić)\n- [OnSucceedAttack] zadaje obrażenia Obżarstwa równe (zużyte HP/10)% końcowych obrażeń tej Monety (maks. 20%)<style=\"highlight\"></style>",
+      "kr_sha256": "0d77bca74e478e7dd976d90d17a9416166329eba67746c477769957c7639dac7",
+      "en_sha256": "6f45f02aa1175f55a47a20ed05996923e876e3c00997f272c945225fe6217411",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] nakłada +3 Licznika [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "21390019ca767124f51900e924801da2a8d86d87400035cd1e7cea42acec11c3",
+      "en_sha256": "0dcea6a7889a46af68430eb468fb5cfba4a64317ae0c409d72f57bbdc34b143e",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#2].coindescs[#4].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] zyskuje 1 [AttackUp] w następnej turze (raz na turę)</style>",
+      "kr_sha256": "b8d91ded89e7761b52e2cc4d93e339e4db28330d2c50779b226f46b6e5971918",
+      "en_sha256": "b7fea07739cb9f86f2b444eb253a8fdc6f6b6641781ab3aab47bf1495cb52721",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].coinlist[#2].coindescs[#5].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] nakłada 5 [YesdragonBlood]</style>",
+      "kr_sha256": "9566bac1827a442a82c5e215c0e4468a76712db1d6228b32711d4f5e21a1764b",
+      "en_sha256": "a825fa70b29e3ce912e09ad6eb37ec8ad5329b4cd03dadd6e90575d25ea7c562",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].desc": {
+      "pl": "[CantIdentify]\nAtakuje losowe cele\n[WinDuel] Licznik [Burst] wszystkich celów rośnie o 1\n[BeforeAttack] zyskuje 5 [Breath]\n[BeforeAttack] Licznik [Breath] rośnie o 3\n[BeforeAttack] jeżeli ta jednostka ma [YesdragonHarpoon], Waga Ataku tej Umiejętności +3, Moc Końcowa +2\n[BeforeAttack] Moc Bazowa -3 za każdą zniszczoną Monetę (maks. -9)\n<style=\"highlight\">[BeforeAttack] zadawane obrażenia +10% za każdy cel ataku mniej niż Waga Ataku tej Umiejętności (w walce skupionej: części)</style>\n[EndSkill] zyskuje 1 [YesdragonHarpoon]",
+      "kr_sha256": "4301c539d677efb8f92efc8dca9b692c15b75b29eb9a17d65e0137a76f198f09",
+      "en_sha256": "ab7ce9a69492375e0b7149cf3efdaae804d6ee61dffcab50749bfb2526f231c7",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=3].name": {
+      "pl": "Łzy Skażonej Krwi [汚血泣淚]",
+      "kr_sha256": "3be5dcd52183bb499ec5e6e6bb994776c3d6b18141d4654785c77aa0c67ebe3b",
+      "en_sha256": "13da2e92227def2f007f39b0ab4996365c1b666615e8a997fc59a02e0fc06062",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].abName": {
+      "pl": "Yinglong",
+      "kr_sha256": "7b73d83fd936379747ed1d440ba2a8b2a10e1dc2726029d9392fa47e9f38b6a3",
+      "en_sha256": "69896453661f0245d44e4c4fa6164cf94fea987a687f773ad49146ca3e9bba09",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] w następnej turze nakłada 1 [ShamrockTakeDamageUp] i 1 [AttackDmgDown]<style=\"highlight\"></style>",
+      "kr_sha256": "db8a5a8ce59aa9b5e6c996546e9f0516da990ab5fe24f8a0b12b80fddc6457b3",
+      "en_sha256": "5d01b42cd99683b0d7247337e1648b5d2dce371e7c9036386960c716a441c132",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "a0c90d11741aac81d2b0b5e7c48f0faff8486b7bb0c64f3d3ee4759671473570",
+      "en_sha256": "a495a2d1a3fef5bcca011b1d01229015a291b609bc95ea2701bbacefddc40098",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]<style=\"highlight\"></style>",
+      "kr_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "en_sha256": "d781ccf0f1f5539db4f8a9e98966a92216df6a8e2fee9269bafd90cb889ced78",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "Ta Moneta zyskuje Moc Końcową +5<style=\"highlight\"></style>",
+      "kr_sha256": "e9d4435f4933a73f75c98e3150803a34aa453d2322a09aab5fa27dad0339e7c3",
+      "en_sha256": "0d27e200d4a531dbd0a1105f073eabd28022612228196223725ae0758b12301a",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
+      "pl": "<style=\"highlight\">Zadaje +50% obrażeń przy trafieniu krytycznym</style>",
+      "kr_sha256": "c4ece6988c402183b401551671e4fff74f531f38b2df0e455ae0e203463a7ca8",
+      "en_sha256": "90275f2daa1e08723693a8a4f8b8fb6f9acf376a0e0589e75243481ab7896fce",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnStartCoin] zużywa 51% obecnego HP tej jednostki (wliczając obrażenia Tarczy; ten efekt nie może Przełamać ani zabić)\n- [OnSucceedAttack] zadaje obrażenia Obżarstwa równe (zużyte HP/10)% końcowych obrażeń tej Monety (maks. 20%)<style=\"highlight\"></style>",
+      "kr_sha256": "0d77bca74e478e7dd976d90d17a9416166329eba67746c477769957c7639dac7",
+      "en_sha256": "6f45f02aa1175f55a47a20ed05996923e876e3c00997f272c945225fe6217411",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#2].coindescs[#4].desc": {
+      "pl": "[OnSucceedAttack] nakłada +3 Licznika [Burst]<style=\"highlight\"></style>",
+      "kr_sha256": "21390019ca767124f51900e924801da2a8d86d87400035cd1e7cea42acec11c3",
+      "en_sha256": "0dcea6a7889a46af68430eb468fb5cfba4a64317ae0c409d72f57bbdc34b143e",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#2].coindescs[#5].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 1 [AttackUp] w następnej turze (raz na turę)<style=\"highlight\"></style>",
+      "kr_sha256": "31a9be1f6390c421b4636ffb69e0d818a8cba219cc0f4721f6497dd9e1827a49",
+      "en_sha256": "4e18b63289fed4bc22d2878b10df238af4fcdff8b3852496f35571713a275b61",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].coinlist[#2].coindescs[#6].desc": {
+      "pl": "[OnSucceedAttack] nakłada 5 [YesdragonBlood]<style=\"highlight\"></style>",
+      "kr_sha256": "7dddb573e025e918a2923d07723b968b36bd2885cafdfb3da31c6db4dfef0d3f",
+      "en_sha256": "131adad5aadf0ada9f289857bc826ef88808f7c0757f60180f72cb22e5537100",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].desc": {
+      "pl": "[CantIdentify]\nAtakuje losowe cele\n[WinDuel] Licznik [Burst] wszystkich celów rośnie o 1\n[BeforeAttack] zyskuje 5 [Breath]\n[BeforeAttack] Licznik [Breath] rośnie o 3\n[BeforeAttack] jeżeli ta jednostka ma [YesdragonHarpoon], Waga Ataku tej Umiejętności +3, Moc Końcowa +2\n[BeforeAttack] Moc Bazowa -3 za każdą zniszczoną Monetę (maks. -9)\n[BeforeAttack] zadawane obrażenia +<style=\"highlight\">15</style>% za każdy cel ataku mniej niż Waga Ataku tej Umiejętności (w walce skupionej: części)\n[EndSkill] zyskuje 1 [YesdragonHarpoon]",
+      "kr_sha256": "f35e067e76de5289169bb017ce6a3a9f78d7eeaf98c26d34366ae8ca08b49d00",
+      "en_sha256": "0fc831831108929deda25f4ee7ef6449a263846607eb1ec87c78799f2de1585b",
+      "origin": "ai"
+    },
+    "dataList[id=2081121].levelList[level=4].name": {
+      "pl": "Łzy Skażonej Krwi [汚血泣淚]",
+      "kr_sha256": "3be5dcd52183bb499ec5e6e6bb994776c3d6b18141d4654785c77aa0c67ebe3b",
+      "en_sha256": "13da2e92227def2f007f39b0ab4996365c1b666615e8a997fc59a02e0fc06062",
+      "origin": "ai"
     }
   }
 }

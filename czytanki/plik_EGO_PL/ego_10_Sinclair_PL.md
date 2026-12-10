@@ -401,7 +401,7 @@ Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spadek Poziomu Obrony
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
-#### Przebudzenie: Łzy Skażonej Krwi
+#### Przebudzenie: Łzy Skażonej Krwi [汚血泣淚]
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -440,7 +440,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
 Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% Maks. HP albo [Igła Pogrzebania Kwiatów [埋花針]] wynosi 20, ponownie używa tej Monety (1 raz na Umiejętność)  
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
-#### Erozja: Łzy Skażonej Krwi
+#### Erozja: Łzy Skażonej Krwi [汚血泣淚]
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |

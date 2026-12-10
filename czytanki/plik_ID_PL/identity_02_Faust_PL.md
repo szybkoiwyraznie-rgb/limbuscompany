@@ -1519,7 +1519,7 @@ Gdy 1 Sojusznik z najniższą Poczytalnością nakłada [Oparzenie] efektem traf
 | Słowa kluczowe            | Rozerwanie                                                                     |
 | Data aktualizacji         | 20250522                                                                       |
 
-#### Umiejętność 1 (×3): Błyskawiczny krok
+#### Umiejętność 1 (×3): Błyskawiczny krok [瞬步]
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1605,7 +1605,7 @@ Moneta 3: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
 Moneta 3: [Przy Trafieniu] Przy 10+ Szybkości używa tej monety ponownie (1 raz na Umiejętność)  
 Moneta 3: [Ponowne Użycie - Przy Trafieniu] Nakłada [Obrzęd Śmierci 【Haste】]
 
-#### Umiejętność 4 (×0): Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur
+#### Umiejętność 4 (×0): Sekretna technika Gałęzi Mao Heishou: Objawienie Morza Chmur [雲解顯現]
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1666,7 +1666,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 
-#### Obrona: Błyskawiczna osłona
+#### Obrona: Błyskawiczna osłona [超速護衛]
 
 | Ulepszenie | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1696,7 +1696,7 @@ Moneta 1: [Moneta Niezniszczalna]
 |          3 | Obżar. | obrona: kontra |          5 |         +3 |      3 |           +4 |    1 |
 |          4 | Obżar. | obrona: kontra |          5 |         +4 |      3 |           +4 |    1 |
 
-#### Pasywka bojowa: Gwiazda Dociekań Niebios
+#### Pasywka bojowa: Gwiazda Dociekań Niebios [天究星]
 
 *od ulepszenia 1*
 
@@ -1708,7 +1708,7 @@ Gdy Licznik [Obrzęd Śmierci 【Szczelina】] spadnie do 0 i efekt wygaśnie, z
 
 
 
-#### Pasywka bojowa: Gwiazda Dociekań Niebios
+#### Pasywka bojowa: Gwiazda Dociekań Niebios [天究星]
 
 *od ulepszenia 2*
 
@@ -1730,7 +1730,7 @@ Przy uruchomieniu efektu [Obrona Wsparcia] zyskuje 5 [Ostrze Gwiazdy Dociekań N
 
 
 
-#### Pasywka wsparcia: Błyskawiczne ostrze
+#### Pasywka wsparcia: Błyskawiczne ostrze [快刀]
 
 *od ulepszenia 3; rezonans 4× Obżar.*
 

@@ -2749,9 +2749,10 @@
       "origin": "ai"
     },
     "dataList[id=1011403].levelList[level=3].name": {
-      "pl": "Szarża awangardy",
-      "kr_sha256": "b0c2d2b0dcb11d4b0c142e344df49ec1fca5556460a704b4a269e180eecd38ab",
-      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f"
+      "pl": "Szarża awangardy [先鋒走破]",
+      "kr_sha256": "44e5ebef88cb8d32c0d3e285015fb564a944001a0c39d69e51fae0c721d8c02e",
+      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f",
+      "origin": "ai"
     },
     "dataList[id=1011403].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 2 [Burst]",
@@ -2802,9 +2803,10 @@
       "origin": "ai"
     },
     "dataList[id=1011403].levelList[level=4].name": {
-      "pl": "Szarża awangardy",
-      "kr_sha256": "b0c2d2b0dcb11d4b0c142e344df49ec1fca5556460a704b4a269e180eecd38ab",
-      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f"
+      "pl": "Szarża awangardy [先鋒走破]",
+      "kr_sha256": "44e5ebef88cb8d32c0d3e285015fb564a944001a0c39d69e51fae0c721d8c02e",
+      "en_sha256": "532d4018a36beb7ed971b8f40fd0388ac34941b682f75bc0fd866095a393467f",
+      "origin": "ai"
     },
     "dataList[id=1011404].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",

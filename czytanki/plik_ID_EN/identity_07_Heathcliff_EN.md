@@ -2257,7 +2257,7 @@ Moneta 2: [On Hit] Inflict 1 [Burn]
 Moneta 1: [On Hit] Inflict +1 [Rupture] Count  
 Moneta 2: [On Hit] Inflict 1 [Burn]
 
-#### Pasywka bojowa: Gamefowl
+#### Pasywka bojowa: Gamefowl [鬪鷄]
 
 *od ulepszenia 1*
 
@@ -2275,7 +2275,7 @@ Gain 3 [Bloodflame [血炎]] and +3 [Burn] Count in the same turn it Substitutes
 In this Encounter, when this unit takes damage that brings their HP down to 0, nullify that damage; then, this unit's HP cannot drop below 1 for the turn.  
 Then, at the next Turn Start, heal (20 + [Burn] on self)% HP, and remove all [Burn] on self (max 49%; once per Encounter)
 
-#### Pasywka bojowa: Gamefowl
+#### Pasywka bojowa: Gamefowl [鬪鷄]
 
 *od ulepszenia 2*
 

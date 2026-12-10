@@ -1577,9 +1577,10 @@
       "origin": "ai"
     },
     "dataList[id=1041101].levelList[level=1].name": {
-      "pl": "Błyskawiczny krok",
-      "kr_sha256": "3c9e77589863636100e124ed4ef13a4e1bdd043f397179e4cd5ec367bb1a641e",
-      "en_sha256": "76dd12343216812527e0c9bd6a12a87aff7a9508098ad631d23cc6d5f41b31ef"
+      "pl": "Błyskawiczny krok [瞬步]",
+      "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
+      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589",
+      "origin": "ai"
     },
     "dataList[id=1041101].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
@@ -1606,9 +1607,10 @@
       "origin": "ai"
     },
     "dataList[id=1041101].levelList[level=2].name": {
-      "pl": "Błyskawiczny krok",
-      "kr_sha256": "3c9e77589863636100e124ed4ef13a4e1bdd043f397179e4cd5ec367bb1a641e",
-      "en_sha256": "76dd12343216812527e0c9bd6a12a87aff7a9508098ad631d23cc6d5f41b31ef"
+      "pl": "Błyskawiczny krok [瞬步]",
+      "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
+      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589",
+      "origin": "ai"
     },
     "dataList[id=1041101].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
@@ -1635,9 +1637,10 @@
       "origin": "ai"
     },
     "dataList[id=1041101].levelList[level=4].name": {
-      "pl": "Błyskawiczny krok",
-      "kr_sha256": "3c9e77589863636100e124ed4ef13a4e1bdd043f397179e4cd5ec367bb1a641e",
-      "en_sha256": "76dd12343216812527e0c9bd6a12a87aff7a9508098ad631d23cc6d5f41b31ef"
+      "pl": "Błyskawiczny krok [瞬步]",
+      "kr_sha256": "6525fe398a74a8397811badef908d95b54957aa7d305655e1522d5d3bf070217",
+      "en_sha256": "8800b4542856d1e86690e81000e3ad9402659584e8df1157e35859ef86e57589",
+      "origin": "ai"
     },
     "dataList[id=1041102].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Burst]",

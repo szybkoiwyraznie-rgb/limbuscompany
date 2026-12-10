@@ -282,6 +282,12 @@
       "en_sha256": "182e9b83711b67bf6a93deaa9889adf37dc0c0fa1ea27842d8b9c8fff17316f8",
       "origin": "ai"
     },
+    "dataList[id=schemacraft_choice_5_option_c].content": {
+      "pl": "Jak dobrze poszukać, może znajdzie się ubranie w sam raz dla kogoś. Przekopujemy górę ubrań, wybierając coś.",
+      "kr_sha256": "eb70b45fca83deb38670ce9c873d04cef0fe79c6ac925793f49e7e3c064dea9a",
+      "en_sha256": "e7449e3713f1cfa7ab97184f4c581c0b8394a4e9738b81add2d5c9a0ccbed3f6",
+      "origin": "ai"
+    },
     "dataList[id=schemacraft_choice_5_skip].content": {
       "pl": "Nie zabieram nic. To, co noszę, wystarczy.",
       "kr_sha256": "8ef61ab360b66e6c601a59f6d6966d368ada3984b5df0863d2f359863e1854c6",
@@ -340,6 +346,12 @@
       "pl": "Patrzę w dół, na światło rozsypujące się po nierównym bruku.",
       "kr_sha256": "0101587f83ec72750bae381df1c62897e8e0df2f58c52642bfdc1ee29e29e531",
       "en_sha256": "a57c6fb2fd416400577bcf74606615e8271f96dca201015b634d993afb362969",
+      "origin": "ai"
+    },
+    "dataList[id=schemacraft_choice_7_option_c].content": {
+      "pl": "Patrzymy na czyjś cień widoczny za światłem.",
+      "kr_sha256": "02318d8020d99837b1b8a77430b903bcc3f5db2460e64fa5d1961cd454323380",
+      "en_sha256": "ff0f059fd5b0401fbc4d680dfb9640272d888d7dee0be2aa5051ed0b16a8c0ae",
       "origin": "ai"
     },
     "dataList[id=schemacraft_choice_7_skip].content": {

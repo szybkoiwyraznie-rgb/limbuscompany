@@ -24,6 +24,7 @@
 | Świąteczny Koszmar         | Wyłączny Sprzęt E.G.O Ishmael |
 | Śmiertelna Stonoga         | Wyłączny Sprzęt E.G.O Ishmael |
 | Elegia Fal                 | Wyłączny Sprzęt E.G.O Ishmael |
+| Łzy Skażonej Krwi          | Wyłączny Sprzęt E.G.O Ishmael |
 
 ## Karty
 
@@ -613,6 +614,10 @@ Moneta 4: [Przy Trafieniu] Nakłada 2 [Drżenie]
 Moneta 4: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełamane, ze Zniszczoną Częścią lub pokonane, następnej tury nakłada 1 [Wrażliwość na Przygnębienie] na 1 losowego wroga, który nie jest celem ataku (1 raz na turę; w walkach skupionych każda Część liczy się jako 1 cel)  
 Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
+### Łzy Skażonej Krwi
+
+*Wyłączny Sprzęt E.G.O Ishmael*
+
 ## Kwestie E.G.O
 
 - **Aktywacja E.G.O:** Ten drań… na pewno wciąż żyje.
@@ -626,6 +631,9 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 - **Aktywacja E.G.O:** Potwór? Co pan… chyba się panu przywidziało. Haa. …Nikt nie widział, prawda?
 - **Aktywacja E.G.O:** Niezmierzone, bezkresne. Jeśli. Utwierdziłeś. Wiarę. Nie trzeba było żywić głupich wątpliwości!
 - **Aktywacja E.G.O:** Proszę nie odwracać wzroku. Fala na pewno… dosięgnie pana, wyschniętego na wiór!
+- **Aktywacja E.G.O:** Skoro nie ma ani jednej chmury, która przyjęłaby tę skażoną krew… Grzechy, które przenikają do szpiku, czule zbiorę tymi dłońmi i wyleję tam, dokąd powinny trafić.
+- **Aktywacja E.G.O:** Skoro nie ma ani jednej chmury, która przyjęłaby tę skażoną krew…
+- **Aktywacja E.G.O:** Grzechy, które przenikają do szpiku, czule zbiorę tymi dłońmi i wyleję tam, dokąd powinny trafić.
 - **Korozja E.G.O:** Hyhy! Owinąć to… i posiąść.
 - **Korozja E.G.O:** Widzi pan? Jak się szamotałam, chcąc spłonąć razem ze światem…
 - **Korozja E.G.O:** To tędy… a, może tam?
@@ -636,5 +644,8 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 - **Korozja E.G.O:** Ciekawość to zło… Jak jest jej za dużo, pożera cię ciemność!
 - **Korozja E.G.O:** Odciąć wątpliwości. Wyryć wiarę. Po prostu ślepo… módl się.
 - **Korozja E.G.O:** Wynurz się z długiej, długiej ciemności i ze splątanym koszmarem - do swego morza!
+- **Korozja E.G.O:** Choć chętnie splamiłam to ciało,
+- **Korozja E.G.O:** tak bezkresne niebo nie daje mi choćby miejsca, by spocząć.
+- **Korozja E.G.O:** Nie pozostaje mi nic innego, jak zgarnąć wszystkie grzechy, które nie zdołają się wznieść, i spaść razem z nimi…
 - **Aktywacja E.G.O:** Mój statek trochę pobuja, więc trzymajcie się mocno!
 - **Aktywacja E.G.O:** Pragnę płynąć tam, dokąd sama chcę.

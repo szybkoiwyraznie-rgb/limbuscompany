@@ -1813,8 +1813,8 @@ nowo przywołane Stare Parasole mają o 30% więcej HP. co turę używa 'Płacz,
 
 **Pasywki:**
 
-- **Porzucony stary parasol** — gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
-wszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
+- **Porzucony stary parasol** — Gdy ta jednostka zostanie pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.
+W następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.
 
 #### Wróżkowy Dżentelmen
 

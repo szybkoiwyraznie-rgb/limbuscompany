@@ -963,6 +963,68 @@ And to the children who will soon find themselves characters in a tale, I would 
 Ah yes, of course. *That* child would say...
 "May you find your book in this place."
 
+## P11018 — Nocny Wędrowiec Pijanej Dłoni
+
+**Sinclair** (*Nocny Wędrowiec Pijanej Dłoni*): First the Xue comes calling, and now the Shi.
+**Sinclair:** Phoo-ie. You fellows really do have your hands full, running all over just to put one fledgling Hierarch in the ground.
+Used to be you couldn't walk two steps without hearing all those big names, sure to be the next Hierarch. And where are all those fine candidates now? Nowhere. Some green young thing who'd all but fallen into the seat has the title now.
+I can see why that stuck in the throats of the four great houses of Hongyuan. Well, they had it coming, I say.
+They'd put together the whole Hierarch contest business themselves. If some whippersnapper could slip through the numerous holes in their own game, who's to blame?
+**Sinclair:** You've troubled yourself for nothing. This old fart doesn't take jobs on Restructuring Days.
+**???** (*Ród Shi*): Am I to understand you're refusing our offer?
+**Sinclair:** Rain gets into these old bones. Makes it awfully hard to feel like doing anything, eh?
+**???:** ... The rain let up quite a while ago.
+**Sinclair:** Funny. I'd swear I could still hear the drops falling. Down comes one, down comes another. Each drop with a heavy thud!
+**???:** .......
+**Sinclair:** I don't believe today's your day, friend. Come and try me again tomorrow.
+**???:** I'll leave what I've brought here. We'll be sending Heishous instead should you refuse it.
+**Sinclair:** Hah! Suit yourself.
+Hongyuan then, Hongyuan now. Much the same place.
+Oh, I've seen things happen. The downfall of an entire house, lowly nobodies catching hold of the right robetails and rising higher than anyone would've expected...
+All of it is but inconsequential spectacle at the grand feast of Hongyuan, the four great houses its only revelers. The rest are mere jesters, there to entertain the true masters of the land.
+And when all was said and done, Hongyuan was just as it had been.
+**Sinclair:** Hm. They mean to make a teacher of me, and this is my tome? What's a master to do for the student with this measly scrap of paper?
+A tidy sum of silver in a pouch, and beside it, a sheet of paper neatly folded into a sachet.
+On the face of it, the job was to take the Hierarch on as a pupil. Again, only on the face of it.
+But I know the good folk of Daguanyuan better than that. They'd never have dragged themselves out to this miserable, lowly place for so small a favor.
+**Sinclair:** Nothing on the nose at all... Ah. That would be the wolfsbane.
+**Sinclair:** Play at teaching her for a while, and poison her sometime along the way. That about the size of it? Phoo-ie...
+**Sinclair:** A false sky, yes. Still, I've spent many a pleasant cup in its company.
+**Sinclair:** Only, when it rains people like this, I find I'd rather look anywhere but up.
+I've drunk my heart empty of everything it held. Yet every Restructuring Day, regret and remorse find their way back in and fill it to the brim.
+Eyes down or eyes up, I could never get the sight of her out of them. My daughter, my little girl... falling.
+It's a vision of hell burned into my eyes, a nightmarish hallucination I can't even look away from. I'd drink my way out of it if I could, but the wine catches in my throat and won't go down.
+And when the drink wears off, back comes the parched memory of those days, dry and bitter as the taste of a hangover in the mouth.
+A sword ought to be cutting something. That's what I thought, once upon a time.
+To spare a life or end it... I thought it all came down to cutting. That was, to me, the very foundation of the way of the blade. And so, whatever came before my eyes, I cut down.
+Keep at a blade fiend's life long enough, and you make a name for yourself. Somewhere along the way, mine made one of the ten fools of the East who supposedly knew their way around a sword better than others.
+My sword was the work of one of the finest artisans ever to hang a Workshop sign. I came into a great deal of money and a good stretch of rooms besides, all courtesy of the Syndicate I worked for.
+And...
+**Sinclair:** ... much good all that fame did me against a Wing, eh?
+The four great houses were falling over each other to expand their holdings. And with their less-than-straight dealings, some of my rooms—the ones the Syndicate had awarded me—were sold into their hands.
+Not a word of notice, not a whisper... Then came the Restructuring Day. Off those rooms sped toward Daguanyuan, so very high above us...
+... and my little girl, who must've had no idea what was happening to her, fell to her death on the ground below.
+**Sinclair:** ... Not much for company here.
+**Sinclair:** I wonder if a man with a pupil to teach could find the wine going down a little less bitter.
+**???** (*Głowa rodu Hongyuan*): You... Why would you...
+**Sinclair:** Heh heh. Here's a thing I never thought I'd see at my age. A fine day like this calls for an old man to be well and truly plastered, and yet...
+**Sinclair:** ... here I am, stone sober and watching this pupil of mine crying.
+Must have been some good wine. I'd emptied gourd after gourd of it, yet the edge of things haven't blurred in the slightest. My vision remains crisp and clear.
+There she stands before me, that brat of a Hierarch, eyes full of angry tears, knowing she has lost yet another sparring session. And right then, I see the filthy snakes gathering in the shadows. They seem to have taken stock of things—that now was the moment to wrap up their mission.
+I'd wished for a little company, some liveliness. But who'd have thought I could be so boisterous in my carousing?
+**???:** I-I'm not crying! This is just...
+**Sinclair:** And here I was thinking it was still winter.
+**Sinclair:** All these snakes stirring, though... Well, spring must have found us after all.
+**???:** ... Are these Heishous all here to kill me?
+**Sinclair:** Here they find a plucky little Hierarch without her attendant or her Heishous at her side. Can't see the snakes wanting to let a chance like that slip by.
+**???:** Khh...!
+But since I've sobered up, might as well swing what I've got in my hand for the sake of spring's arrival.
+And so I shove the bumbling whippersnapper away, far enough to send her a good way off.
+**Sinclair:** Pupil of mine.
+**Sinclair:** Have you put what I have taught you in mind?
+**Sinclair:** Go. Make your escape, and leave neither sound nor form for beasts to follow.
+**Sinclair:** As for these snakes... This old man will see to them.
+
 
 ---
 
@@ -986,3 +1048,4 @@ Ah yes, of course. *That* child would say...
 | 11015 | P11015 | EN (fallback) |
 | 11016 | P11016 | PL |
 | 11017 | P11017 | PL |
+| 11018 | P11018 | PL |

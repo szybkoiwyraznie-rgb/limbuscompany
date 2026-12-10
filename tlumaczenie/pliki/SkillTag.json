@@ -36,6 +36,12 @@
       "en_sha256": "90523b1b4afa0e9cfe808ae07ce137b8633027029da71eba2b9bc7bf01926d1c",
       "origin": "ai"
     },
+    "dataList[id=AlwaysUseEGOPassive2081131].name": {
+      "pl": "[Stały efekt tylko dla Kandydata na głowę rodu Ishmael]",
+      "kr_sha256": "bd4c586a5febe209f86592451833d8905bd1da31506852961fe01e79ee1399b8",
+      "en_sha256": "fd94dde5531ae4a9022392edd6b69b48c13b4a1b625ffb77cc8df3e5ffa06fb8",
+      "origin": "ai"
+    },
     "dataList[id=AlwaysUseEGOPassive].name": {
       "pl": "[Efekt Stały]",
       "kr_sha256": "c454cb48201e8effe83f0e62380304d07660d5c6cbc33a87ed8b0ddeaa4ae9a6",

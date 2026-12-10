@@ -2024,7 +2024,7 @@ If, among allies that gain [Charge] Count using their Base Attack Skills, 1 ally
 | Słowa kluczowe            | Rupture, Sinking                                          |
 | Data aktualizacji         | 20251120                                                  |
 
-#### Umiejętność 1 (×3): Breakthrough
+#### Umiejętność 1 (×3): Breakthrough [突破]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2049,7 +2049,7 @@ Moneta 1: [On Hit] Inflict +1 [Sinking] Count
 Moneta 2: [On Hit] Inflict 1 [Rupture]  
 Moneta 2: [On Hit] Inflict 1 [Sinking]
 
-#### Umiejętność 2 (×2): Seize the Momentum, Shatter the Wall
+#### Umiejętność 2 (×2): Seize the Momentum, Shatter the Wall [破竹之勢]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2144,7 +2144,7 @@ When activating [Exalted Command], The Lord of Hongyuan Hong Lu gains the follow
   
 On the turn this unit Substituted or Returned to the field, gain 3 [Burgeoning of Horns [發角]]
 
-#### Pasywka bojowa: Explosive Battering Ram
+#### Pasywka bojowa: Explosive Battering Ram [發破角碎]
 
 *od ulepszenia 2; posiadane 3× Glut., posiadane 3× Gloom*
 
@@ -2164,7 +2164,7 @@ When activating [Exalted Command], The Lord of Hongyuan Hong Lu gains the follow
   
 On the turn this unit Substituted or Returned to the field, gain 3 [Burgeoning of Horns [發角]]
 
-#### Pasywka bojowa: Explosive Battering Ram
+#### Pasywka bojowa: Explosive Battering Ram [發破角碎]
 
 *od ulepszenia 4; posiadane 3× Glut., posiadane 3× Gloom*
 

@@ -1589,7 +1589,7 @@ Moneta 3: [On Hit] At 30+ [Poise], consume 10 [Poise] on self to Reuse Coin once
 Moneta 3: [On Hit] Inflict [Deathrite【Venom】]  
 Moneta 3: [On Crit] Gain 1 [Serpent Arm]
 
-#### Umiejętność 3 (×1): Serpentshear Puncturing Arm
+#### Umiejętność 3 (×1): Serpentshear Puncturing Arm [絶巳捥徹]
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1617,7 +1617,7 @@ Moneta 1: [On Crit] Reduce [Deathrite【Venom】] on target by 3
 Moneta 1: [On Crit] Inflict +2 [Rupture] Count  
 Moneta 1: [On Hit] Inflict [Deathrite【Venom】]
 
-#### Obrona: Reversal Kick
+#### Obrona: Reversal Kick [反蹴]
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2976,7 +2976,7 @@ Moneta 1: [Unbreakable Coin]
 [Duality]  
 If this Skill targeted an ally, this Skill becomes [Unclashable]  
   
-[Combat Start] Gain 2 [Stitched] (once per turn)   
+[Combat Start] Gain 2 [Stitched] (once per turn)  
 [Combat Start] Apply +2 [Charge] Count on all allied Identities that have equipped Lust Skills (including this unit; once per turn)  
 [Combat Start] Gain +4 [Pulsation] Count (2 times per turn)  
 [Combat Start] If this Skill targeted an ally, use the "Tying Up Loose Ends" Skill on the targeted ally (once per turn)  

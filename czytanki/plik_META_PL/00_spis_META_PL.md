@@ -7,7 +7,7 @@ Poza zakresem serii (osobne grupy albo teksty interfejsu bez treści fabularnej)
 | Plik                          | Zawartość                             | Wpisów |
 | ----------------------------- | ------------------------------------- | -----: |
 | `01_teksty_z_misji_PL.md`     | Teksty z misji (tutorial bojowy)      |    322 |
-| `02_notatki_dantego_PL.md`    | Notatki Dantego (encyklopedia świata) |    276 |
+| `02_notatki_dantego_PL.md`    | Notatki Dantego (encyklopedia świata) |    279 |
 | `03_splashe_pobierania_PL.md` | Splashe pobierania patcha             |      9 |
 | `04_akta_grzesznikow_PL.md`   | Akta Grzeszników (introdukcje)        |     12 |
 | `05_piosenki_PL.md`           | Piosenki (BgmLyrics)                  |    662 |

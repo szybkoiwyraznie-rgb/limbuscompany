@@ -376,6 +376,12 @@
       "kr_sha256": "708cd9a7e76c3e1352399eb6cfbdeffc43d03d17a891fab5e94cba9246932c98",
       "en_sha256": "0bff5435554d43d28dd11b351abc0f2a7b6d06a9f61a9d2549571f68fc8db85f"
     },
+    "dataList[id=MirrorWorld_Story_Title_P10516].content": {
+      "pl": "Wataha Heishou - Przodownik Gałęzi Si: historia Meursaulta",
+      "kr_sha256": "87f20f729c5bb4a5bd016f408c43557b6742ed46d586f242b6b15ab71c77f38f",
+      "en_sha256": "372f2c03f83135292af3f1e04a5439813a799f2383ca284c5fefe873da4877a8",
+      "origin": "ai"
+    },
     "dataList[id=MirrorWorld_Story_Title_P10602].content": {
       "pl": "Wakashu Klanu Kurokumo: historia Hong Lu",
       "kr_sha256": "3155cf9c93b8ba1de5a51f4dc1804f711563f3b34fbbffd8a5e6809328f5f9cd",
@@ -770,6 +776,12 @@
       "pl": "Fikser Biura Klin: historia Sinclaira",
       "kr_sha256": "c4ff105b0fe100b3b6a79ede9732f378c89afec771bb3f41eb7684c4774826c9",
       "en_sha256": "f9139a8f359a760c41771632a7a210981271d66be3bab07fc3a3613df3ff8a86"
+    },
+    "dataList[id=MirrorWorld_Story_Title_P11018].content": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni: historia Sinclaira",
+      "kr_sha256": "7a16a2e2b46b8ffc4f5bd0cd5db85284e3bd3dc714e08191d8e64ef16c00c81b",
+      "en_sha256": "ef4cf74d56fa8f1b7ef3c2f98f22d9ce56595d346f490422fb41dc04a9f5de4a",
+      "origin": "ai"
     },
     "dataList[id=MirrorWorld_Story_Title_P11102].content": {
       "pl": "Zabójca Rodu Ostrza: historia Outis",

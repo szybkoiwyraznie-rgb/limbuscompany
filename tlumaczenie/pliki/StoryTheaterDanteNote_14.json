@@ -1,0 +1,22 @@
+{
+  "entries": {
+    "dataList[id=NewNine].content": {
+      "pl": "Nowe Koło Dziewięciu",
+      "kr_sha256": "d73247c78dc463ade116180bcf6a3a639690b2f75d0e735aa5a9c07e07463559",
+      "en_sha256": "e2ee0bc7bae876bc68036b3369d259aaec0d54c520f0c67066f70300ae6a689d",
+      "origin": "ai"
+    },
+    "dataList[id=SisypheEmpo].content": {
+      "pl": "Dom Towarowy Sisyphe",
+      "kr_sha256": "ece981d4b3d91d81efb97b76b6727d3d3c2ceae1a0ff9517006de80c20a8c217",
+      "en_sha256": "b48e3eeb97b86b5e651c56157dcb5372350ea30642def253868a0227d5412b45",
+      "origin": "ai"
+    },
+    "dataList[id=SuicMach].content": {
+      "pl": "Samobójczy Automat",
+      "kr_sha256": "5755c985ae2f16ea334036baf7854c3f2398041eb901469b626904883416c9aa",
+      "en_sha256": "23435ab0d62b09dfdd3acb6ac4b7d8a51f2b2ecd0ae67c39a771f68d0147e88b",
+      "origin": "ai"
+    }
+  }
+}

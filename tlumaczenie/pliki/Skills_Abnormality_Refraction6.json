@@ -1815,8 +1815,8 @@
     },
     "dataList[id=956909].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
       "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 2 [CondensedBloodRefraction]",
-      "kr_sha256": "d2ef3f3f61659a57fb23941038f68c476b9d3452bfd0e67a50bfb20c20ae95b8",
-      "en_sha256": "867586341c322db80202bf5f15f56995dbcd54d147e0324b7a80e33a156786ec",
+      "kr_sha256": "56d4bebd46886f3151b554d232af05727067b0840fc5d8fcb745eb300236b148",
+      "en_sha256": "ebc24281b44ad81a9d5c1047818dac6e8bdea6a654175290bbbb36262f4ae285",
       "origin": "ai"
     },
     "dataList[id=956909].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
@@ -1855,27 +1855,27 @@
       "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
-      "pl": "[OnSucceedAttack] zwiększa Licznik [Burst] o 5",
-      "kr_sha256": "4a74cc5c9ad37975b3169bdaf26d91d5edad4827d3d37fdc518a7f53d2ef9278",
-      "en_sha256": "cbd9d5be93e9185386e12c8ba0e94004cbf365201c75777080d31a877952702a",
+      "pl": "[OnSucceedAttack] nakłada 2 Licznika [Burst]",
+      "kr_sha256": "536f01ba3daa85701f93372ada3ed5934b4323fd4ec39b5fead5b3328a2b8711",
+      "en_sha256": "dd02ed0880b421f4b3a6e944d87d36072d86e4b13a4a04dd5a698d874e7b61dc",
       "origin": "ai"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
-      "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
       "origin": "ai"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
-      "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
       "origin": "ai"
     },
     "dataList[id=957001].levelList[level=1].coinlist[#3].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 3 [Burst]",
-      "kr_sha256": "f76977c4b42ab78dcf1e7b2f9540d4576261128514727edf3552b60dc4bcfddd",
-      "en_sha256": "da587981f0ca2a8daae97080635c6a404594603b800202e1785ff7f212f997cb",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
       "origin": "ai"
     },
     "dataList[id=957001].levelList[level=1].desc": {

@@ -210,9 +210,9 @@
       "en_sha256": "11c86b14fec53c1a92d625f8496d8e24310696782be3d8c435c27b9fdb0cb22e"
     },
     "dataList[id=130904].desc": {
-      "pl": "gdy HP Korpusu spadnie do 60% lub mniej, tur się kończy, a jednostka przybiera nowy wzorzec\n- wyłącza Pasyw „Ucieczka w wymiar”\n- wyłącza Pasyw „Ucieczka z wymiaru, który uwięził”\n- jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności",
-      "kr_sha256": "49a064b30771b84acefbca1417b6436a694e3d70bff6156a374d07fe24bde23b",
-      "en_sha256": "9354a6feb5e99cf8270cfccda3970c67d00fcfdbc1653e16490bfb43a10477a8",
+      "pl": "Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia wzorzec\n- wyłącza pasywkę „Ucieczka w wymiar”\n- wyłącza pasywkę „Ucieczka z wymiaru, który uwięził”\n- jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności",
+      "kr_sha256": "d403dd995ece59710423ff51b607a3e234a95a9489db9e2e5b17447137471fca",
+      "en_sha256": "1f14e408dad53efec386180e1d95da97200b036540af89a224784e7654889366",
       "origin": "ai"
     },
     "dataList[id=130904].name": {

@@ -1284,6 +1284,24 @@
       "en_sha256": "168569f8db3e2085120dd848f4b9baeaadaebd776530e16e7aab485b8e3589c5",
       "origin": "ai"
     },
+    "dataList[id=311].content": {
+      "pl": "Ekstrakcja Celowana: Faust",
+      "kr_sha256": "2aa061759963bf5e8734f75522a289d825d13847503cbbc8eaa5163cd463f928",
+      "en_sha256": "e0084112da48fc856e0ca10f7da592248e2aa8b4cfe194ae94363c519fcd3c5e",
+      "origin": "ai"
+    },
+    "dataList[id=312].content": {
+      "pl": "Ekstrakcja Celowana: Hongyuan",
+      "kr_sha256": "2afa8c732cf779e00bb2c4b4e9a5ab436364366acaae742a96718719a2ccab27",
+      "en_sha256": "3ea0ac578255b0a88d4550e01433848b847032e7d2b6d086a557f20df449e4d6",
+      "origin": "ai"
+    },
+    "dataList[id=313].content": {
+      "pl": "Nowa Ekstrakcja Celowana: Tożsamość i E.G.O — Wiosenne szlify BokGak",
+      "kr_sha256": "cf6e4d47526c32a874d848fe104ae4d0913dd2e0f296e8e0e6441bd9e92246f6",
+      "en_sha256": "113f60548c30922fc9cf30529400e118c1044eaf42104b8e4f481e1a4aaa7065",
+      "origin": "ai"
+    },
     "dataList[id=3].content": {
       "pl": "Ekstrakcja Powitalna Nowego Kierownika",
       "kr_sha256": "aa2f06f83b8ee67f1cc6d113d0198ac0e144aff8c591dc22bc7b9c394a8656b0",

@@ -2254,7 +2254,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]
 
-#### Pasywka bojowa: Kogut bojowy
+#### Pasywka bojowa: Kogut bojowy [鬪鷄]
 
 *od ulepszenia 1*
 
@@ -2272,7 +2272,7 @@ W turze Wejścia z rezerwy albo Powrotu zyskuje 3 [Krwawy Płomień [血炎]] i 
 W tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; jej HP nie spada poniżej 1 w tej turze  
 Później, na początku następnej tury odzyskuje HP równe (20 + własne [Oparzenie])% Maks. HP, po czym jej [Oparzenie] wygasa (maks. 49%; 1 raz na spotkanie)
 
-#### Pasywka bojowa: Kogut bojowy
+#### Pasywka bojowa: Kogut bojowy [鬪鷄]
 
 *od ulepszenia 2*
 

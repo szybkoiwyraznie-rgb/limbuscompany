@@ -110,6 +110,42 @@
       "kr_sha256": "ec0f9598785c4888976eabc00672538c13bfd2d9e3cb3dd159fe6ab3df417d20",
       "en_sha256": "5985337fa53fd9aa60096420359eb341588d67169efb97a7aa28aba700e975c1"
     },
+    "dataList[id=battle_awaken_20811_1].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20811_1].dlg": {
+      "pl": "Skoro nie ma ani jednej chmury, która przyjęłaby tę skażoną krew… Grzechy, które przenikają do szpiku, czule zbiorę tymi dłońmi i wyleję tam, dokąd powinny trafić.",
+      "kr_sha256": "8eb4c64cc0968fbbe584a92007f5acfa7a83adccada1b859b45f2e1004526546",
+      "en_sha256": "7ccc732b96a3e2aaebdcf28111d3cdd7faf06c03ad493189fdc31769670134ca",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20811_2].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20811_2].dlg": {
+      "pl": "Skoro nie ma ani jednej chmury, która przyjęłaby tę skażoną krew…",
+      "kr_sha256": "6f2894123e005a4c7a7a17bb73b4d9d83d4bccf42536d0585a46d3b7722f3199",
+      "en_sha256": "6fcddd0f639ae9c85028129a4ec6f8df7d8df5cdf6059a2637e3dabce4c04ef7",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20811_3].desc": {
+      "pl": "Aktywacja E.G.O",
+      "kr_sha256": "fafc32bc38e9a188fa9ecbca74c1b76a240bcb51f317ccc636cdaaca7aa08a04",
+      "en_sha256": "b5bb819a97fa5a1149c86a8b1d6d6dfe25a6bd0e05482317f214bd046c31b015",
+      "origin": "ai"
+    },
+    "dataList[id=battle_awaken_20811_3].dlg": {
+      "pl": "Grzechy, które przenikają do szpiku, czule zbiorę tymi dłońmi i wyleję tam, dokąd powinny trafić.",
+      "kr_sha256": "efc3593b71ceca5a75390abc372fdc7af222c2bbf6887f090bad536821f5c797",
+      "en_sha256": "4f5cabfdacb2cd7a9dbc1f46c6e85521325ca2fc02b7ba06e9ff75c614846104",
+      "origin": "ai"
+    },
     "dataList[id=battle_erosion_20802_1].desc": {
       "pl": "Korozja E.G.O",
       "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
@@ -209,6 +245,42 @@
       "pl": "Wynurz się z długiej, długiej ciemności i ze splątanym koszmarem - do swego morza!",
       "kr_sha256": "fd86de678737a04b39adeb9c07de7169e82e6a6680d1d41cea9049637f21c03a",
       "en_sha256": "d5f2decafd23d10b21e7fed314cfcd9f55a09d937618bfdf9e40dcbfabc36ac9"
+    },
+    "dataList[id=battle_erosion_20811_1].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20811_1].dlg": {
+      "pl": "Choć chętnie splamiłam to ciało,",
+      "kr_sha256": "a63389673f9210ffd25cb2e01a91fe454f6967fb9eeb170ab1279e7d0f701647",
+      "en_sha256": "afea2144938a814ad7183c7658140d632bf8a65dee4f0774d51fb1b0c709f391",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20811_2].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20811_2].dlg": {
+      "pl": "tak bezkresne niebo nie daje mi choćby miejsca, by spocząć.",
+      "kr_sha256": "598daf3be2b21af78bf3a7a0136b7107fd8b1f6d7526fa083eae11cad88a9c71",
+      "en_sha256": "1c86d64665b5e5ab12c38f8d6cdfece17f0ffde7a01b13996330f9d41c3ad70f",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20811_3].desc": {
+      "pl": "Korozja E.G.O",
+      "kr_sha256": "ea157f4771bd0669c96f4434dc261133e335abe24384a16f0967e978b3defa0e",
+      "en_sha256": "6d0a4600ddb5bb6b5d068194dd9f8cb92a193a04579491a240605857f9b6fc8b",
+      "origin": "ai"
+    },
+    "dataList[id=battle_erosion_20811_3].dlg": {
+      "pl": "Nie pozostaje mi nic innego, jak zgarnąć wszystkie grzechy, które nie zdołają się wznieść, i spaść razem z nimi…",
+      "kr_sha256": "e658dde05b52d3d101b7e6408b56e24e9018bb25e01bbfd88ab25327cc9a4a9c",
+      "en_sha256": "2b27bd8b32527ed26c9aad75f3a4dbe222d1d3a7925fa599998fb3a8a35ac09e",
+      "origin": "ai"
     },
     "dataList[id=battle_special_1].desc": {
       "pl": "Aktywacja E.G.O",

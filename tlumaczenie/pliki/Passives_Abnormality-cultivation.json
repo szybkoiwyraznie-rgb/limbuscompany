@@ -23,9 +23,9 @@
       "en_sha256": "5e2582794f799cf983820bf6210bb9c32bc08368539be3128d7214218d00f279"
     },
     "dataList[id=124703].desc": {
-      "pl": "jeżeli jednostka ma [LegStrengthHorse], zyskuje 1 [ReboundWei] przy trafieniu Umiejętnością uruchamiającą [VibrationExplosion] na celach bez [Vibration] (nie zyskuje [ReboundWei], jeżeli Licznik osiągnął maksimum)\n\nna koniec tury, jeżeli Licznik [ReboundWei] jednostki osiągnął maksimum, zużywa go cały, a następnie traci 1 [LegStrengthHorse] w następnej turze",
-      "kr_sha256": "0c0304c8db267cc324c08bb0d6af5b60eda284cf544be5c25a1b211af40c3dbf",
-      "en_sha256": "5268c11c49662594b28ec1e3dea02c7ac2bb83f550ab27e1655fae7ae3023b21",
+      "pl": "Jeżeli jednostka ma [LegStrengthHorse], zyskuje 1 [ReboundWei] przy trafieniu Monetą z efektem [VibrationExplosion] celu bez [Vibration] (nie zyskuje [ReboundWei], jeżeli osiągnął maksimum)\n\nNa koniec tury, jeżeli [ReboundWei] jednostki osiągnął maksimum, zużywa go cały i traci 1 [LegStrengthHorse]",
+      "kr_sha256": "f0588a8d8fdf61a41a39f6af54c99334fe5f16c4878de99b2ea7c43afa89ee3a",
+      "en_sha256": "0283fbcc304a66ea9e75a8b0310cf50c7305ecd4fd488adfa5d3f67b3a569ba6",
       "origin": "ai"
     },
     "dataList[id=124703].name": {

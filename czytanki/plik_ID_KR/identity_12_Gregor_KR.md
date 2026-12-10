@@ -1590,7 +1590,7 @@ Moneta 3: [적중시] [호흡]이 30 이상이면, [호흡] 10 소모하여 코�
 Moneta 3: [적중시] [주살【독】] 부여  
 Moneta 3: [크리티컬 적중 시] [사완] 1 얻음
 
-#### Umiejętność 3 (×1): 절사완철
+#### Umiejętność 3 (×1): 절사완철[絶巳捥徹]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1618,7 +1618,7 @@ Moneta 1: [크리티컬 적중 시] [주살【독】] 3 소모
 Moneta 1: [크리티컬 적중 시] [파열] 횟수 2 증가  
 Moneta 1: [적중시] [주살【독】] 부여
 
-#### Obrona: 반축
+#### Obrona: 반축[反蹴]
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

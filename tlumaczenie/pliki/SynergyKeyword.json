@@ -11,6 +11,12 @@
       "kr_sha256": "7ae0464e45f26ddc85a5954cec581bcfca46bc7ce4babc30734fbbe342e56ede",
       "en_sha256": "7a637b1aff315a0c274f1b7e7efd27455285b7083eb134acf7195d1aac8a77a6",
       "origin": "ai"
+    },
+    "dataList[id=TEARS_OF_THE_TARNISHED_BLOOD].name": {
+      "pl": "Łzy Skażonej Krwi",
+      "kr_sha256": "2f5c800396e17c6626d584658ed857fea9886c027a5998ee49f113c2cd57e2ae",
+      "en_sha256": "6f46339009fcd4c6f20c7dd551d01dc0ea2fddaa6a9f3c4a15ddb4cc7ab3143e",
+      "origin": "ai"
     }
   }
 }

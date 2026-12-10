@@ -2059,7 +2059,7 @@ Moneta 2: [적중시] [화상] 1 부여
 Moneta 1: [적중시] [파열] 횟수 1 증가  
 Moneta 2: [적중시] [화상] 1 부여
 
-#### Pasywka bojowa: 투계
+#### Pasywka bojowa: 투계[鬪鷄]
 
 *od ulepszenia 1*
 
@@ -2070,7 +2070,7 @@ Moneta 2: [적중시] [화상] 1 부여
   
 대기 해제 또는 복귀로 등장한 턴에 [혈염 [血炎]] 3 얻음
 
-#### Pasywka bojowa: 투계
+#### Pasywka bojowa: 투계[鬪鷄]
 
 *od ulepszenia 2*
 

@@ -66,9 +66,9 @@
       "origin": "ai"
     },
     "dataList[id=40000502].levelList[level=1].desc": {
-      "pl": "Może przyciągnąć dowolny atak na siebie niezależnie od Szybkości\n[WhenUse] za każde 3 [Breath] Moc Bazowa +1 (maks. 3)\n[WhenUse] za każdy rodzaj negatywnego efektu celu Moc Bazowa +3 (maks. 9)\n[WhenUse] zyskuje 5 [Agility] w następnej turze (1 raz na turę)\n[WhenUse] zyskuje 10 [Breath] i zwiększa Licznik [Breath] o 2",
-      "kr_sha256": "05f99cc603f9482ec6a173c7d175219629576ae4090c26dfb953b2a523e7746a",
-      "en_sha256": "468acd09863ebeaf4358ab5cd0df177ffcd6d191e8d7b3e8b4279a090a31b799",
+      "pl": "Może przekierować atak na siebie niezależnie od Szybkości\n[WhenUse] Moc Monet +1 za każde 3 [Breath] (maks. 3)\n[WhenUse] Moc Bazowa +3 za każdy negatywny efekt celu (maks. 9)\n[WhenUse] zyskuje 5 [Agility] w następnej turze (raz na turę)\n[WhenUse] zyskuje 10 [Breath], a Licznik [Breath] rośnie o 2",
+      "kr_sha256": "0f0b859c36da7975cc3907f9e72da64be8f7191157764a3e44577177f9de773c",
+      "en_sha256": "0815235339cb57b8c5db71ab586bebce8303b2e1b8dd4b2b654780614d851226",
       "origin": "ai"
     },
     "dataList[id=40000502].levelList[level=1].name": {

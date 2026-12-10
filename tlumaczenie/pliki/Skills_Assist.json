@@ -177,9 +177,9 @@
       "origin": "ai"
     },
     "dataList[id=40000101].levelList[level=5].coinlist[#1].coindescs[#2].desc": {
-      "pl": "[OnSucceedAttack] nakłada 3 [Binding]",
-      "kr_sha256": "0f4e7788fbb2dc04a6e0e905e5ee4875d0b83471a47fe76071ec1d5681a07ff7",
-      "en_sha256": "60986901c77b4f823bc1bb558f647dcf0113714d2d0019f1c23e52a57156c27b",
+      "pl": "[OnSucceedAttack] nakłada 3 [Binding] w następnej turze",
+      "kr_sha256": "c3921d543b05347df8976bb130a4f834f8f63aceb86f6508cdf03806dca571c1",
+      "en_sha256": "2cabb642d4d4ae34b6479ffe41f3b42eeac2c20de28780c8b73ebe60a48ba6bb",
       "origin": "ai"
     },
     "dataList[id=40000101].levelList[level=5].coinlist[#1].coindescs[#3].desc": {

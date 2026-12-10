@@ -900,6 +900,18 @@
       "en_sha256": "32ecb470d0ffa494f8ccfbccbd89f73d6730c2d3d73cbe51461c2e811615c435",
       "origin": "ai"
     },
+    "dataList[id=10516_getCondition_gacksung].content": {
+      "pl": "Doprowadź Tożsamość Wataha Heishou - Przodownik Gałęzi Si Meursault do 3. stopnia Synchronizacji",
+      "kr_sha256": "229de8032660e84ce7216f1bc4e28f1d5fcbf4c2daf727b5b12cb2f3f26d093f",
+      "en_sha256": "ccf9bcb8366e729c7165236dd00f0a1b1d03861eef36b6cd1ad58969b2900437",
+      "origin": "ai"
+    },
+    "dataList[id=10516_getCondition_normal].content": {
+      "pl": "Zdobądź Tożsamość Wataha Heishou - Przodownik Gałęzi Si Meursault",
+      "kr_sha256": "8ac5ce6b1031b8d5821b68edcdd289d2efb7d6583c56abfa0ac370441f099d39",
+      "en_sha256": "befe9577b7fe3dae6a638bc7fd9406302a595cd0c84bbe2ce8cec797be4c516d",
+      "origin": "ai"
+    },
     "dataList[id=10602_getCondition_gacksung].content": {
       "pl": "Doprowadź Tożsamość Wakashu Klanu Kurokumo Hong Lu do 3. stopnia Synchronizacji",
       "kr_sha256": "0d948f85dc7d219e700d01f283e7c569832fb3eecd3b95b6d0f3fa9431fe0e9e",
@@ -1846,6 +1858,18 @@
       "pl": "Zdobądź Tożsamość Fikser Biura Klin Sinclair",
       "kr_sha256": "f1fd1cfd5b53f00b58e7e02291efcb3779dd5d17fe0fecac8e061ca1a9556ae1",
       "en_sha256": "976b22111c0f511740076a610bfb655bba9c759426374d16e24767b1251f684f",
+      "origin": "ai"
+    },
+    "dataList[id=11018_getCondition_gacksung].content": {
+      "pl": "Doprowadź Tożsamość Nocny Wędrowiec Pijanej Dłoni Sinclair do 3. stopnia Synchronizacji",
+      "kr_sha256": "980460d73431d1d1855c40c5eb11e62342bd63552ab0e1916467be8cf551bbb3",
+      "en_sha256": "80c60fcb9e1984d11ef7b51dca668c3bae31470ead62cf6f420b75c856c7bea7",
+      "origin": "ai"
+    },
+    "dataList[id=11018_getCondition_normal].content": {
+      "pl": "Zdobądź Tożsamość Nocny Wędrowiec Pijanej Dłoni Sinclair",
+      "kr_sha256": "d871e1d05d17ceea57c90db9f970e0ed7c69c2a8595574309db31a82df4216cb",
+      "en_sha256": "20bbe2299c67098db55eb80376b942a73e011d2db1dac17d2b58c09de1c78562",
       "origin": "ai"
     },
     "dataList[id=11102_getCondition_gacksung].content": {

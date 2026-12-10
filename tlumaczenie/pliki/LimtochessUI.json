@@ -25,9 +25,9 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_battle_dealmeter_title].content": {
-      "pl": "Pokaż pasek zadanych obrażeń",
-      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "en_sha256": "7f939c65a3678113c65d6f14c81dea8b84810a7abef553722d89ad196f36f132",
+      "pl": "Zadane obrażenia",
+      "kr_sha256": "e327e26892511f494451ec3c2985019698e64779d5aa4f59d390b67557fec580",
+      "en_sha256": "c4f67827a07b94a47bcdf79eedc26f7033b5dae4bac602d2d913c02da2d50ff5",
       "origin": "ai"
     },
     "dataList[id=limtochess_battle_distortion_row].content": {
@@ -176,7 +176,7 @@
     },
     "dataList[id=limtochess_battleprep_exit].content": {
       "pl": "Wyjdź",
-      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kr_sha256": "22bfa6072aee5d1ee030ad3fc8df0389725a657c94c339bcad830380920860ec",
       "en_sha256": "d17d84a604994b722db37b35860b1ac7e8d9e43e725d0eb50702a9f7228a2999",
       "origin": "ai"
     },
@@ -636,6 +636,12 @@
       "en_sha256": "b6e81bd42f4e022e8f02566d4b60b922a8aa69a034e9c8b4cc436a9717b5d947",
       "origin": "ai"
     },
+    "dataList[id=limtochess_card_season].content": {
+      "pl": "SEZON {0}",
+      "kr_sha256": "90c7b602e11d0521afc05d97d2a87e27625958b0a0a5223c2fa003fde1243118",
+      "en_sha256": "90c7b602e11d0521afc05d97d2a87e27625958b0a0a5223c2fa003fde1243118",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_completion_record].content": {
       "pl": "Osiągnięto zapis — {1} Tożsamości {0} na Synchronizacji 4",
       "kr_sha256": "3380085fda3c793b3ddacbf07ddd72a309c8f2f3dcb90fc4b669b214702de5c8",
@@ -660,6 +666,18 @@
       "en_sha256": "08ae0d81772041eab3632d774ab2953edcc934385caf6e24c262dc19915f1236",
       "origin": "ai"
     },
+    "dataList[id=limtochess_confirm_ego_kept_equip].content": {
+      "pl": "Wyposaż",
+      "kr_sha256": "50ea98ec5352d25bfba8f2bc5cd4848250448ffc39daa203e0a09b0a6f76b80f",
+      "en_sha256": "885fd3041d12884b56119a71af7e84e4ad73261a7232419852d00c134dd10c05",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_confirm_ego_kept_store].content": {
+      "pl": "Schowaj",
+      "kr_sha256": "2e4099bad3f859dc9dd6e690e2f8c379f5b1bb35bdfb91b962adc52ee8886233",
+      "en_sha256": "ee7da936b5cb293e9ae2fa0982bc5fcd4bdb11f4e7233bfdd81c1446010b4478",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_confirm_ego_replace_desc].content": {
       "pl": "W gnieździe {1} jednostki {0} jest już „{2}” ({3}).\nZastąpić „{4}” ({5})?\nAnulowanie wyrzuca nowe E.G.O.",
       "kr_sha256": "c3cd5b8622a5deedcc732797ebc1f0d1a27e1071f828b547292f145278d3dde8",
@@ -672,10 +690,46 @@
       "en_sha256": "4067381d0a228ffb2e44921bb9718bbfd3f762fc1f6b57d394d057a119ee6ea4",
       "origin": "ai"
     },
+    "dataList[id=limtochess_confirm_ego_swap_choice_desc].content": {
+      "pl": "Wymienić E.G.O Grzesznika {0}?\n· Wymień: {1} „{2}” · „{3}” → Okruchy Uniw. E.G.O: {4}\n· Weź Okruchy: {1} „{3}” · „{2}” → Okruchy Uniw. E.G.O: {4}",
+      "kr_sha256": "526c132837b9698050c41a7af5a3615e3f9da9e4b0b5c44eac00faad5e8c6cd1",
+      "en_sha256": "4107e33669ed647ac3870689b12e46a7ff478c85c9a52e53762ed7e773d776fd",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_confirm_ego_swap_desc].content": {
       "pl": "Wymienić E.G.O jednostki {0}?",
       "kr_sha256": "8cb200674f4370f708d9daece01c3df24ea30c2028840a25dc955d8c74f31d97",
       "en_sha256": "9513ccc4cf5334b29597256d31c73d60cc40ed9bb02341dec7b4a1f9b58187ac",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_confirm_ego_swap_fragment].content": {
+      "pl": "Weź Okruchy",
+      "kr_sha256": "df881a1be33b97c17794c572fba544885e44ac433b4e8d6c4ee84762d0efbdbb",
+      "en_sha256": "19f6a47543bc172eb4967e9b969d2ee3279b233ae921992554abb690574cff90",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_confirm_ego_swap_fragment_desc].content": {
+      "pl": "Wymienić E.G.O Grzesznika {0}?\nNiezależnie od wyboru otrzymasz {1} Okruchów Uniwersalnych E.G.O.",
+      "kr_sha256": "a162c9c6d49e8127c8650dd0cb717ea127da10352a3fd6f7af7109089a118bb1",
+      "en_sha256": "cdab8e84ea2b765e942d098a2167d85a726d69bd3c9931b4510b0994206a304b",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_confirm_ego_swap_keep].content": {
+      "pl": "Anuluj",
+      "kr_sha256": "be876433993ab7ba221512b5703b32060626f390aa50d7ed464a847a34539a6c",
+      "en_sha256": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_confirm_ego_swap_pack_desc].content": {
+      "pl": "Wymienić E.G.O Grzesznika {0}?\n· Wymień: {1} „{2}” · „{3}” → Okruchy Uniwersalne E.G.O: {4}",
+      "kr_sha256": "a3c7a1384f7aaf098369074f72bc67b5cb18206cc2c6f996209420dbae7f6c7d",
+      "en_sha256": "051639ed5b7d4e16a0a7c918b54eb4eef21c619a53f4c349b5c23297a99f790c",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_confirm_ego_swap_replace].content": {
+      "pl": "Wymień",
+      "kr_sha256": "53f48b89a74856c26fa6d156366c1a283e92269d3443ff5fab6b61d6506a75c6",
+      "en_sha256": "95e154398a4bc0091aa4d6b607472ac5a89e41fbc84a3a49f823314d6de9eebc",
       "origin": "ai"
     },
     "dataList[id=limtochess_confirm_leave_desc].content": {
@@ -745,21 +799,21 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_confirm_replace_accept].content": {
-      "pl": "Wymień",
-      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pl": "Wymiana",
+      "kr_sha256": "084c5a6dd787cccb0b8efa61d49e143d12fa0452b0b243833bfdbc0d664682a6",
       "en_sha256": "95e154398a4bc0091aa4d6b607472ac5a89e41fbc84a3a49f823314d6de9eebc",
       "origin": "ai"
     },
     "dataList[id=limtochess_confirm_replace_decline].content": {
-      "pl": "Nie wymieniaj",
-      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "en_sha256": "e661a052c3297c4ae50d088b1574f1bdb2abe295f8d14e9e19ac59fec5990829",
+      "pl": "Anuluj",
+      "kr_sha256": "be876433993ab7ba221512b5703b32060626f390aa50d7ed464a847a34539a6c",
+      "en_sha256": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
       "origin": "ai"
     },
     "dataList[id=limtochess_confirm_reward_rest_generic].content": {
-      "pl": "W tym Wytchnieniu możesz jeszcze wydać {0} Okruchów Uniwersalnych (maks. {1} razy).\nOdebranie nagrody Wytchnienia kończy je — wtedy już nie wydasz.",
-      "kr_sha256": "ea29c1e84dcd7483e52186ec98634293e762e1c55af16ab145140d47d5f22b09",
-      "en_sha256": "672f6372f8e143414216da43a1704e84dca7952f87c5898e6b9391f2d91511dc",
+      "pl": "Masz jeszcze Okruchy Uniwersalne do wydania.\nOdebranie nagrody Wytchnienia kończy je — potem już ich tu nie wydasz.",
+      "kr_sha256": "04d11e7109a99ad45e241a904307edd939cd886bdfa9785601c4510264f1ae5a",
+      "en_sha256": "387ba6d278f45d4c4e90486185c14fa832c0f288a3891dfd56c4939e603f3c5f",
       "origin": "ai"
     },
     "dataList[id=limtochess_confirm_reward_skip].content": {
@@ -1048,6 +1102,12 @@
       "pl": "Użyj Umiejętności obrony, gdy suma Pocisków Zarodnikowych [Podstawowy] i [Śrut] wynosi 25% maksimum lub mniej, a Poczytalność po przeładowaniu jest powyżej -40",
       "kr_sha256": "08c37904712f20617cc5886e9e1ef62d1cf0a2a0fea17a59f01029d0c24124f4",
       "en_sha256": "b00aad7237d27bb68fbfee0277d296d24c1f15564ae489a0450e4d3bd4b7ce09",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_defense_identity_condition_10516].content": {
+      "pl": "Użyj Umiejętności obrony zamiast Umiejętności 1, gdy nie masz Wężowego Ramienia i nie zdobędziesz go w następnej turze",
+      "kr_sha256": "81a5e520dd3b4bcea4b9b4d404a0a52434639ced8a1bf8362c3241e8d2648501",
+      "en_sha256": "9b34084c4a34d3f9348dab6dea2e7496f2f935155af4e107cff0beb9bfd575b0",
       "origin": "ai"
     },
     "dataList[id=limtochess_defense_identity_condition_10605].content": {
@@ -1596,6 +1656,12 @@
       "en_sha256": "4d935779ed8c098de981a1f23e0b65081f74cf9cd1ff1c26b5807b5c96588dfc",
       "origin": "ai"
     },
+    "dataList[id=limtochess_ego_choice_warning_fragment].content": {
+      "pl": "Niewybrane E.G.O otrzymasz jako Okruchy Uniwersalne E.G.O.",
+      "kr_sha256": "dc01e5e5c24a798ab5fcc7b09c262d79f5c36990ddd7d2c6535baa60732a1b7d",
+      "en_sha256": "922fa5176fa662cd712d6030b2dc4f240997f89db418b5e836aa3d9d01cfed3e",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_ego_guide_aim_cancel].content": {
       "pl": "(PPM = anuluj)",
       "kr_sha256": "48995b1e2ca604d6b19eeefda7a04c9fdd7e8bd74a477b48d09680a9cb062ce3",
@@ -1794,6 +1860,114 @@
       "en_sha256": "68706879873c17f59c60172346cd38ef8308871e1110ece3048d4df023ebed6a",
       "origin": "ai"
     },
+    "dataList[id=limtochess_egogrowth_back].content": {
+      "pl": "Do wyboru Grzesznika",
+      "kr_sha256": "9ccdadfb7cf541aa90bf612346971ad6a4f347b205714325e5874aea450841cb",
+      "en_sha256": "0cea33d950cdc826d228c07313c4d27240283d3ec55a03d2865a0cb11a9c4494",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_cancel].content": {
+      "pl": "Anuluj",
+      "kr_sha256": "be876433993ab7ba221512b5703b32060626f390aa50d7ed464a847a34539a6c",
+      "en_sha256": "19766ed6ccb2f4a32778eed80d1928d2c87a18d7c275ccb163ec6709d3eb2e27",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_close].content": {
+      "pl": "Zamknij",
+      "kr_sha256": "1e8c10206f5b35bd96122e14038b5afd38e326a758874332b3931d6db9b25259",
+      "en_sha256": "7d9eb7acb13e24625c404401d8e88b2350e32162455885f18276cf802f7701ed",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_confirm].content": {
+      "pl": "Interpretacja Anomalii",
+      "kr_sha256": "92c48bfa94cdf90c990c236c2c639ea41b2489a704a8ce9a00f55787edc271dc",
+      "en_sha256": "892753b1175aec6d7dee187b40ba2a2808719ba4f071e2a0f53f4da482d37899",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_current_deck].content": {
+      "pl": "Sprawdź obecny skład",
+      "kr_sha256": "72d637f1eaf8a55edd3cd937679db995f2073146b2de2d7d66caa77e715bf34b",
+      "en_sha256": "3b9a2b9c0cdb57afd2f69c0e8215bdf7ba071874286c4fb2a266e5c20d951d35",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_desc].content": {
+      "pl": "Wybierz wyposażone E.G.O i podnieś jego Stopień Interpretacji Anomalii za Okruchy Uniwersalne E.G.O. Podniesiony stopień obowiązuje tylko w tej Konstrukcji.",
+      "kr_sha256": "91794f2b4a08d24e09888e56b368521db34382aacd04d90221621b9019e67394",
+      "en_sha256": "b3493ecdbdde0552197fca56e50d428b137741e27ad20835289a25ebb10ce394",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_desc_sinner].content": {
+      "pl": "Wybierz Grzesznika do Interpretacji Anomalii E.G.O.",
+      "kr_sha256": "4218212a05e1c7683580abcde9e64367d8fbe6e3074d9c0c10e379c679e18b20",
+      "en_sha256": "cc806b63390d57c20fb4da70886ce7f55a2969cccb3c144bc3f41e53effd4284",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_desc_stored].content": {
+      "pl": "Wybierz wyposażone lub schowane E.G.O i podnieś jego Stopień Interpretacji Anomalii za Okruchy Uniwersalne E.G.O. Schowane E.G.O zostanie wyposażone na podniesionym stopniu po werbunku tego Grzesznika. Podniesiony stopień obowiązuje tylko w tej Konstrukcji.",
+      "kr_sha256": "79886f50d08588efe782c45df74b425cc05b0cf458f45eff5769e284018600d8",
+      "en_sha256": "16a55b53d6b5a5543fbfba91e2d0cfbcf18144128ab7050033e73dda6e786206",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_notice_max].content": {
+      "pl": "To już najwyższy stopień.",
+      "kr_sha256": "c0d1a07dad704ef7b0e778bc1607921f6039d8a760929d8f0aeb5e6d319e9864",
+      "en_sha256": "5ccd0d5d11a8214b56af313a8da2737d457aa8b4c42cd1713dec64c48aae2c24",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_notice_short].content": {
+      "pl": "Za mało Okruchów Uniwersalnych E.G.O.",
+      "kr_sha256": "689ca3a271cbd0b314744e239a84cf709ad0041a20221c741e609a5ef83d8950",
+      "en_sha256": "bbcedfffc42060460eec4a4582e0d82268d1069f31f0daf780789b5b11af4f8f",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_ok].content": {
+      "pl": "Potwierdź",
+      "kr_sha256": "1aacb54c499242964cc07e606bd5b1d628a56b6dd22267ae14202fbd35884fc4",
+      "en_sha256": "eebdd24a77d9ad32222660c07777163bf5f6732df2b172351f3f8d5783e4f529",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_sinner_head].content": {
+      "pl": "Interpretacja Anomalii E.G.O: {0}.",
+      "kr_sha256": "507ac61161cffe29a58c5be7f61978ed3fd1125224a7233ad184877662d317f4",
+      "en_sha256": "5a34a01b88ef905eb328ad96d48c568d52a00692599591023ec0a8a8159dcbd7",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_slot_change].content": {
+      "pl": "Interpretacja Anomalii {0} ▶ {1}",
+      "kr_sha256": "0726183597192569611a9c954fa4bbfa67d3eab3c4ac15e9fedd8aea1eea3809",
+      "en_sha256": "e5789501234dc314c54559943ad525e2a4d6ef986d095d9517e214a381482813",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_slot_cost].content": {
+      "pl": "Potrzeba Okruchów Uniwersalnych E.G.O: {0}",
+      "kr_sha256": "c8b4c032943feef88665b0dd70d0b3f01e855bd9516ba1971945743d79c76900",
+      "en_sha256": "d75b28e8b4503a7239c819355b731023fe20638ca281eae4c4cad683f5c75546",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_slot_cost_short].content": {
+      "pl": "Potrzeba Okruchów Uniwersalnych E.G.O: {0} (za mało)",
+      "kr_sha256": "bcd7bc9c920381cd22e404ae67e3ab4234611368074dd361202b2d2bfdf0cb5c",
+      "en_sha256": "e3a37794b06f646b57cb3f2328f12c76e4eebba58a4bfb61c010587ce0575463",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_slot_max].content": {
+      "pl": "Interpretacja Anomalii {0} (maks.)",
+      "kr_sha256": "5a76b2d4fbaa258d55fcb849ffa4dfb6f0dead2a88d5dad08678a0372ebbeed7",
+      "en_sha256": "464116832943e52c19f3f149aaec2c04f1074ffd32e9f19b32d48134225022ff",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_slot_stored].content": {
+      "pl": "{0} · w schowku",
+      "kr_sha256": "bd5255a395e18ce2141c92815acc2ae963d00bd8dec4b5008979604011376834",
+      "en_sha256": "99bf1da7b83acdc05a6e5c59a4b2c7b28e12a12115c1f5f7cbdfa13c1558194d",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_egogrowth_title].content": {
+      "pl": "Interpretacja Anomalii E.G.O",
+      "kr_sha256": "32389050fc51035ea86cede36f4d549f5fe96bf0b565e0646999672da7f93e61",
+      "en_sha256": "03da1c9904feed4ac9605ea0753d56b2e13aba4a5cb8f96927b90e7c698a82b9",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_egoreplace_sync_label].content": {
       "pl": "Interpretacja Anomalii",
       "kr_sha256": "92c48bfa94cdf90c990c236c2c639ea41b2489a704a8ce9a00f55787edc271dc",
@@ -1846,6 +2020,12 @@
       "pl": "Posiadane Skrawki: {0}",
       "kr_sha256": "92d560923c66d43728d8637e873805a446457bd9c40351de464a10e0a8b93fea",
       "en_sha256": "d057cb42d553a30da57b76d26b8a55b10cd5e9dc4bf44e6abb37b552c49063bc",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_elite_fragments_label_generic].content": {
+      "pl": "Posiadane Okruchy Uniwersalne",
+      "kr_sha256": "9a7743519e800eaeb53ecdd1492fd3c312c9c6e1dd3799b3398a781e3810bc6e",
+      "en_sha256": "e6c5bdc0634fba7348bdbcc9145df545f88b17eafa701e7a839124747a10b10e",
       "origin": "ai"
     },
     "dataList[id=limtochess_elite_fx_backer].content": {
@@ -2388,6 +2568,12 @@
       "en_sha256": "ee63f38f6cfaf2645298e1cb6265333cbe9cbc833c985067ed9d727cc1db32b1",
       "origin": "ai"
     },
+    "dataList[id=limtochess_event_effect_ego_any_sinner_pick].content": {
+      "pl": "Wybierz 1 Grzesznika i wyposaż go w 1 z maks. {0} jego losowych E.G.O",
+      "kr_sha256": "1a0fba4799a70b6ac987f738360bdcf0aebaaeacc67751d0dd08cd96cfdd64d4",
+      "en_sha256": "2ee9b224e5460310126e4d665e80992ad35a90595861ac368735b893fd3f3475",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_event_effect_ego_keyword].content": {
       "pl": "Wyposaż 1 E.G.O wybranego Słowa Kluczowego",
       "kr_sha256": "07ca66781e0deca0eb68fd3bdf834110da3de9a84722820b14136b89a11e80e3",
@@ -2398,6 +2584,12 @@
       "pl": "Wyposaż 1 E.G.O dla Grzesznika w składzie",
       "kr_sha256": "36a6e7203369b748b26e75acdacbd0b66cf8af2c74d69ee67e2a640a3ec5b103",
       "en_sha256": "dfd9e6da9ca4e42b504b6442559b4fdcff0530faac6a962dc2bf4b6f274502ca",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_effect_ego_sinner_pick].content": {
+      "pl": "Wybierz 1 Tożsamość ze składu i wyposaż ją w 1 z maks. {0} pasujących do niej E.G.O",
+      "kr_sha256": "7b72e23bda055bbdc2befee7e93c2bc6014e3c6c3803b66d2d3039fa44dbd9ed",
+      "en_sha256": "8ec93adf383e6a96dcd4624204bc6d0be38a8f61a0f5892bb10196dd0b30a14c",
       "origin": "ai"
     },
     "dataList[id=limtochess_event_effect_final_boss].content": {
@@ -2568,6 +2760,60 @@
       "en_sha256": "91081c35a1b6c49e5f8f9c3faacff19931e2b608156e1552e7a8f0beb834d5ef",
       "origin": "ai"
     },
+    "dataList[id=limtochess_event_ego_equip_now_desc].content": {
+      "pl": "Wybrane E.G.O zostanie od razu wyposażone.",
+      "kr_sha256": "09228f3ec0a72a21f1717fc426134bb7c929158fa8af8d3aaa3fa4bedd36ddbb",
+      "en_sha256": "1fef5fc5f1bf60703b8a636180f60656cb9eb0a348d6563b87c0d27f7fcab5e9",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_ego_full_slot_desc].content": {
+      "pl": "Gniazdo {0} jest zajęte.\nOtrzymasz {1} Okruchów Uniwersalnych E.G.O.",
+      "kr_sha256": "7962b4fdcaf25449be44d456c4f0a92edca2ef3661b456c2c116bdd2588e16e6",
+      "en_sha256": "097cfe59f40d41e079df33778c727008053a47abff72b4e716bd644ad0874ce3",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_ego_full_store_desc].content": {
+      "pl": "Schowek {0} jest zajęty.\nOtrzymasz {1} Okruchów Uniwersalnych E.G.O.",
+      "kr_sha256": "28ae0eb2ccb3da80e3a016aa8bcecffdfaa41e58b6e1b339aeb0f6d4fdaa7519",
+      "en_sha256": "ffd5da59273f7073f721e7289dd0f89f76c5485967a697848b9933d40c215021",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_ego_held_max_desc].content": {
+      "pl": "To E.G.O już posiadasz i ma najwyższy stopień.\nOtrzymasz {0} Okruchów Uniwersalnych E.G.O.",
+      "kr_sha256": "0b18c93837484fbeccad182b2fd5ff273f59aaab8811241842931cef2845cc28",
+      "en_sha256": "328ac281c53b919a1b7aa344c5f3ed8d7ff9ab3fa80c5b2531c8242a786cebb2",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_ego_held_max_none_desc].content": {
+      "pl": "To E.G.O już posiadasz i ma najwyższy stopień.\nNic nie otrzymasz.",
+      "kr_sha256": "968c0752f479d5633810222393c5cad65bae3577e830e4f62ef493d3af5abab2",
+      "en_sha256": "3750f263cdaba87c0c1fed2eca568de307c8a08597bbc0831dbf8cb1714ca2bc",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_ego_held_tier_up_desc].content": {
+      "pl": "To E.G.O już posiadasz.\nStopień Interpretacji Anomalii rośnie o 1.",
+      "kr_sha256": "a197f7ad46d261a24b501678994ce37dc76457c645bdc06b136fb5453e346fd9",
+      "en_sha256": "b5f671ed97fde0f23c390957a69acee6550450d6b786cf2af395490157539008",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_ego_sinner_desc].content": {
+      "pl": "Najpierw proponuje E.G.O pasujące do Słów Kluczowych tej Tożsamości.",
+      "kr_sha256": "578b3c95d0d2427bd56b2c73418414a78c1f83d1119185533c537f4571ad033a",
+      "en_sha256": "90f1f3730a8a3c50cb7222cde68d5b297274b2f27d450c26008bb2038f521a9c",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_ego_store_desc].content": {
+      "pl": "{0} · niezwerbowany\nZostanie wyposażone przy werbunku.",
+      "kr_sha256": "9f53bd7fc7a85ba698f41076adf29859f41ca6e18b5898efb487d4b576e0efe3",
+      "en_sha256": "30fbe4eba954e5b883277cb4015af2a7dcf8f34b51e6a49d0a1172aff30b4382",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_ego_store_equip_desc].content": {
+      "pl": "Po wybraniu trafi do schowka, a po werbunku tego Grzesznika zostanie wyposażone w gniazdo {0}.",
+      "kr_sha256": "7cc1c93613104a3edea2630d57f37f99923d311eacb1625743e69c4ef016a4bb",
+      "en_sha256": "4712ade9228eece944b3f65b8b035711a0b3657cae389089ee648d51a6051489",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_event_empty_slot].content": {
       "pl": "Puste miejsce w składzie",
       "kr_sha256": "4b992991f599c5a7d5c8245254012f6c963a15b123d45046d059272bee6e3b4a",
@@ -2706,6 +2952,24 @@
       "en_sha256": "fc67378cbddb479af65f6369ee2be69aa19c2b853431179f62bbc5e769ab22b6",
       "origin": "ai"
     },
+    "dataList[id=limtochess_event_pick_ego_any_sinner].content": {
+      "pl": "Wybierz Grzesznika, który otrzyma E.G.O. E.G.O niezwerbowanych Grzeszników trafi do schowka i zostanie wyposażone przy werbunku.",
+      "kr_sha256": "9636bb288d9588190c012704ffa056685a54a1d20f743f228240de243be16537",
+      "en_sha256": "d06c0ffb5c792dd7b9ee8a122a4ec73a2010eda0f099448ca2fafd2c94509149",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_pick_ego_sinner].content": {
+      "pl": "Wybierz Tożsamość, którą wyposażysz w E.G.O.",
+      "kr_sha256": "8c89da7e8029cb27abb24985feca8f42b66762b15635ca81a47b08484cd70317",
+      "en_sha256": "fd2f7b8a3e7e2afed1518cf4360ce089c2653b188e4732244366dc471a8e9818",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_pick_ego_store].content": {
+      "pl": "Wybierz E.G.O do schowka. Zostanie wyposażone po werbunku tego Grzesznika.",
+      "kr_sha256": "1ab69c8904f87c215733802a7aebf8e994892c30de5d3a6447dab6c33f485df9",
+      "en_sha256": "cea5d6b9342f9ba22f69f265d490a324a617abc392ba0dd549fe31345f06a4a7",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_event_pick_guide].content": {
       "pl": "Dodane Próby akumulują się na wrogach we wszystkich kolejnych walkach.",
       "kr_sha256": "7574e54992eb8483837c8c6e37a4fb7cb6e02dba12b84ee7c8b08df1f796b9d5",
@@ -2794,6 +3058,18 @@
       "pl": "Nieznana Tożsamość",
       "kr_sha256": "1ac6a5549a3916c1d36dbed2e15d3ec61198bcbdc9a6f4d68ad409cc7e3424c4",
       "en_sha256": "9f8582a1db2699bf09c3a48f871c99218622d4a70ec1745cc906aeca788ded23",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_unrecruited].content": {
+      "pl": "Niezwerbowany",
+      "kr_sha256": "281fc09688c7e9399730f06a5893ab0333eedcb0aede097518f75d91ae403a50",
+      "en_sha256": "f33c177a061b7e7a2d6827ae39073956b6220bf4afd931e23545feda3803cf80",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_event_unrecruited_sinner].content": {
+      "pl": "{0} · niezwerbowany",
+      "kr_sha256": "a25702ed0eb3ab595f205e765b95094c76ecfca97a02d7b3787f827c185e9b2b",
+      "en_sha256": "d2b6968fa27b1ba4b6ceb016a624cf2db046877aa8c0e303adef6c34a727970f",
       "origin": "ai"
     },
     "dataList[id=limtochess_final_acquired_ego].content": {
@@ -3246,6 +3522,12 @@
       "en_sha256": "6ace4465f96dff9b17431839a05bf3e1167b44b872796acf8169bab23447db2b",
       "origin": "ai"
     },
+    "dataList[id=limtochess_ink_pass_claim_all].content": {
+      "pl": "Odbierz wszystko",
+      "kr_sha256": "563ef185d689f88a650923a428fd68623025290f0fe5b6594c627e4c31f2e839",
+      "en_sha256": "d3cf1e35b559d29acfdb95816f900fed1962ab0ae8bb4c761d4087e0dcb89db5",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_ink_pass_coming].content": {
       "pl": "Wkrótce",
       "kr_sha256": "0fc20f412d6f3cca7b62261233d700d5804187620267391e3918abf19388dbfa",
@@ -3360,6 +3642,12 @@
       "en_sha256": "c51afb549df5cddd0a3aafeb131f6b52a05472ea8e143cc2d18a2cfdc6ca7dc3",
       "origin": "ai"
     },
+    "dataList[id=limtochess_ink_start_cost_bonus_info].content": {
+      "pl": "· Bonus Schematu {0}: następne odświeżenie Składu Losowego wybierze Tożsamości w limicie {1} Kosztu.",
+      "kr_sha256": "b2e7979ff72173ebe744270fc558a81a19a7736684d9842fe67cf57d0ef8f41c",
+      "en_sha256": "57aab14053077029462cf35dd044c20b89d78dd532882222d9d3236f75df57d5",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_ink_start_deck_empty].content": {
       "pl": "· Składy wylosowane odświeżeniem zapisują się na dole ekranu — wybierz ten, z którym chcesz wejść.",
       "kr_sha256": "ad370c9bcdd9e528be68dc3cd2c2a3c20471940cabac70c7dc44abbc30d5c021",
@@ -3372,16 +3660,70 @@
       "en_sha256": "447434cd9ba49465a989ac461fcbb4535fb969a9bc87265e83a55a527340ed29",
       "origin": "ai"
     },
+    "dataList[id=limtochess_ink_start_ego_cost].content": {
+      "pl": "Koszt {0}/{1}",
+      "kr_sha256": "31fe7225049af115dd10d00c60b0876b715dac80573237592c1b10330a3cd25b",
+      "en_sha256": "02a372999ffb4640ae1fa518667e8376f260609344d7e09b7b59fb0d901af8b0",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_ink_start_ego_cost_label].content": {
+      "pl": "Koszt",
+      "kr_sha256": "e5df62817e945c95ba0af2ad92ef888688d420bb620edb7732caeee19ea9152e",
+      "en_sha256": "204a5eb2cd28bcfdf3be9f8c765948e9e831609e3c57048cdbd6b8a94cf49126",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_ink_start_ego_cost_value].content": {
+      "pl": "{0}/{1}",
+      "kr_sha256": "cca770ce6397400c6aafac0afd746ccc490210390d1c998a48d4d1148978eb6d",
+      "en_sha256": "cca770ce6397400c6aafac0afd746ccc490210390d1c998a48d4d1148978eb6d",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_ink_start_ego_info].content": {
+      "pl": "· Losowe E.G.O wybiera E.G.O losowo w limicie {0} Kosztu.\n· E.G.O można odświeżyć do {1} razy, licząc pierwsze losowanie.\n· E.G.O Grzeszników spoza składu zostanie wyposażone po ich werbunku.",
+      "kr_sha256": "25b2692456b0289e4f4f42cbcc0d9ca871369a01d25e931940aea52fd68b3ca6",
+      "en_sha256": "e41fadedc81b2a418c54125bf8c28d0150e2a61c01aad15447d9f0686c2ab6be",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_ink_start_ego_kept].content": {
+      "pl": "Wyposaż przy werbunku",
+      "kr_sha256": "123a1d93c620ef2757e300e530095855ba7de87f8b2d1f56b65505a80eedd929",
+      "en_sha256": "35a0f24d877fd56cad6a9631afab9e8371b68c8eda54295397827f98a0db745e",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_ink_start_ego_reroll].content": {
+      "pl": "Odśwież E.G.O",
+      "kr_sha256": "75961c32e8cf0342d3c95bfd40af7ef91092b9c71a52b9d35039ad279b3ac0d5",
+      "en_sha256": "90dc9d3c1634e265fd3cb1103fb6329cc01dc1dd59cfd92270f7f0cd68c65e0b",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_ink_start_ego_resource].content": {
       "pl": "Początkowe zasoby E.G.O",
       "kr_sha256": "ce833c9294cefd1b5602e5e80f2ed85c9a6c1f2cb66e72b0f48470e9dd2ac79b",
       "en_sha256": "b7ca649317578aa9c9af31f54c359dc700a8205bd781ccaa7299b719dae52f3c",
       "origin": "ai"
     },
+    "dataList[id=limtochess_ink_start_ego_resource_demand].content": {
+      "pl": "Generowanie/wymóg zasobów",
+      "kr_sha256": "51a7153382b1155425358f1d42a493413ee4b207d8608309da9dd8c3a8c11513",
+      "en_sha256": "87431b58d54123efee4e5a2375eff8c870ecc1ae6fa830019e40e2cf217219e3",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_ink_start_ego_resource_help].content": {
       "pl": "Zasoby E.G.O nie przechodzą na następną walkę — przed każdą walką zyskujesz zasoby E.G.O stosownie do obecnego składu.\n\nZyskujesz połowę łącznej liczby Umiejętności danego Grzechu wszystkich Tożsamości w składzie, włącznie z Rezerwą (w dół).\n· Umiejętności 1, 2 i 3 liczą się odpowiednio jako 3, 2 i 1.\n· Umiejętności obrony się nie liczą.",
       "kr_sha256": "80b3aa6c9246b1b0fd8ef6d548c42ace4c66234450ccfb65600484f4dc7f4f55",
       "en_sha256": "92334681bec492830c8766104cb4c3ca7841d382460c795b95017c579a4614ec",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_ink_start_ego_sub].content": {
+      "pl": "{0} · {1}",
+      "kr_sha256": "cd55a9d95751fb9bb9e4a0988dd7ae3b08c7b49d0a28ba51cd94d9bafe6a27d0",
+      "en_sha256": "cd55a9d95751fb9bb9e4a0988dd7ae3b08c7b49d0a28ba51cd94d9bafe6a27d0",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_ink_start_ego_title].content": {
+      "pl": "Losowe E.G.O",
+      "kr_sha256": "76bd9a019b1244ba3a524e2a450558c0ce9e00420ce7bb53ff4e6709d3cb190b",
+      "en_sha256": "f0181462a46214758b94fc3b7a83fe33b6bd08fb69bc9c475f25be484b262fa6",
       "origin": "ai"
     },
     "dataList[id=limtochess_ink_start_exp_up].content": {
@@ -3400,6 +3742,12 @@
       "pl": "Pozostałe użycia",
       "kr_sha256": "f4065173fb1bda10fb99bb7cf4c468b8636abba4bc54240b64805a6f10381432",
       "en_sha256": "a04d596cbac7ca8bc8ae72f91c653475139417a7a67b48cfbccac8631b5b91aa",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_ink_start_reroll_cost].content": {
+      "pl": "Bonus KOSZTU +{0}",
+      "kr_sha256": "6dbcc5c504396ac2e8d861de87bb9a70d812ac77ba178b1fda00c53a72607a38",
+      "en_sha256": "7d2221f5223427c4ca50bb3c0e1ecfa4b6be052ad93fd48a47f968b4eedeb31b",
       "origin": "ai"
     },
     "dataList[id=limtochess_ink_start_reroll_info].content": {
@@ -3423,7 +3771,7 @@
     "dataList[id=limtochess_lobby_run_level].content": {
       "pl": "Poziom Tożsamości {0}",
       "kr_sha256": "f55935f22e9ae8a707cea72a2c5a68e59b64b30f2c119a79df3c66fd10998aba",
-      "en_sha256": "788bb1d3edaeb17d3838806ef6a6c959e33fbbe7b681e986b90f6591a5b2594f",
+      "en_sha256": "718f4a075502c235a2dd004e85703031de7d3af29a2a3c8d8af11653cdfe2844",
       "origin": "ai"
     },
     "dataList[id=limtochess_map_extra_move_steps].content": {
@@ -3540,6 +3888,12 @@
       "en_sha256": "7bd67f0514c734ac19872bfcb43540a4b8966ef0ba0b466cd58ddda0a5b87a96",
       "origin": "ai"
     },
+    "dataList[id=limtochess_mission_category_title_SCHEMA_CRAFT_BATTLE].content": {
+      "pl": "Walka",
+      "kr_sha256": "62d08c54f0033da2bf9ef04bf651d69c4f6b75e11296520002ef28afb5b956d3",
+      "en_sha256": "49fcf2c78b506b3e32115f752124e4ee1b998f4f578cc2d35425e6ee3eb203a6",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_mission_category_title_SCHEMA_CRAFT_BOSS].content": {
       "pl": "Bossowie",
       "kr_sha256": "031bf95933a4931cb8a6db4a98487adab6a7a88508872a3bd5f061b972ea0876",
@@ -3622,6 +3976,24 @@
       "pl": "Ten skład jest obecnie niedostępny.",
       "kr_sha256": "99e57c66736a14baf025bd8ca19cc652946406b293ebf0972f668d2edc42782f",
       "en_sha256": "964722103aac7b0e59fb936f8e204304fa96c1348581691f21434254c57d6438",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_notice_ego_fragment_gain].content": {
+      "pl": "Zdobyto {0} Okruchów Uniwersalnych E.G.O. (posiadane: {1})",
+      "kr_sha256": "625784b444a6eeaeb52ba05d401c2b7f0086543cfeb3ecae4892f08e88c29302",
+      "en_sha256": "f9ae267be4ace54b1747afac311649368775a052bfa13e29b249fc37680ffc5b",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_notice_ego_rolls_used_up].content": {
+      "pl": "Wykorzystano wszystkie odświeżenia E.G.O.",
+      "kr_sha256": "7d901ad292ab1eec567129dc425b43bc97e773568f8bc8e40de7f4d183f7fa0e",
+      "en_sha256": "bacfdb3ac305736e8070063ea6d1cf02e62cd4c646b1846d80a9da3af94d9c43",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_notice_generic_fragment_gain].content": {
+      "pl": "Zdobyto {0} Okruchów Uniwersalnych. (posiadane: {1})",
+      "kr_sha256": "3bfab6866ac5576d250f1bc462e3899128e4ecbf939e36b7077d72f59329a7f4",
+      "en_sha256": "c63c4f4713796b1ce8b009561287004646f36c89aaa927f1f13c02c04d47cf89",
       "origin": "ai"
     },
     "dataList[id=limtochess_notice_identity_joined].content": {
@@ -3718,6 +4090,12 @@
       "pl": "Pozostałe ponowienia: {0}",
       "kr_sha256": "0eb90561b15dd3ddb052accd1ab970253657a6df7db7a7a46448bdeb177b2d5a",
       "en_sha256": "002b228fd994353c9f208845c29b995621276d9643b8c917548b78b9748d8bd4",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_option_retry_left_label].content": {
+      "pl": "Pozostałe użycia",
+      "kr_sha256": "f4065173fb1bda10fb99bb7cf4c468b8636abba4bc54240b64805a6f10381432",
+      "en_sha256": "e2b2f1251144de16a5ff70e3f1f7961ea3da16a189a323642548ea3fa01fcb50",
       "origin": "ai"
     },
     "dataList[id=limtochess_pack_cost].content": {
@@ -3888,6 +4266,18 @@
       "en_sha256": "b30fa4f98d76376c8bdf4f3fa30c046f9cd31de2dd9e8d66e0016f088110bd0f",
       "origin": "ai"
     },
+    "dataList[id=limtochess_packselect_ego_fragments_gain].content": {
+      "pl": "+{0}",
+      "kr_sha256": "e6f36eec2093006bbf6bbc44f8ec977484c54a5de9d810ebd450fb4a63646468",
+      "en_sha256": "e6f36eec2093006bbf6bbc44f8ec977484c54a5de9d810ebd450fb4a63646468",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_ego_fragments_label].content": {
+      "pl": "Posiadane Okruchy Uniwersalne E.G.O",
+      "kr_sha256": "ea33675dc4e7df5fa6fb712e378281cca3f782d5672003c67bf1ce3ec9bd0576",
+      "en_sha256": "3753c3f7838773e41c181330fcde450db9e104853870ab9460939edcefaf95bb",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_packselect_ego_same_grade].content": {
       "pl": "Wybrano {2} E.G.O ({1}) dla {0}. Po potwierdzeniu wyposażysz tylko 1.",
       "kr_sha256": "dd256efc09b07b2d410fcc8abf6c5de6e238446bdf6f079df674459dcca2539f",
@@ -4021,8 +4411,8 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_rest_desc].content": {
-      "pl": "Po wymianie pakiet zamieni się na jeden z poniższych",
-      "kr_sha256": "046d1d8da85a14c79ca9db77d2e579e4e4feaac23d48a76838f975bad1b1c575",
+      "pl": "Odświeżenie zamieni pakiet na jeden z poniższych",
+      "kr_sha256": "51fe9de7d5a9ca30bc1b748861be258d8990b232578246301f7d280ac5cd1ac8",
       "en_sha256": "86ae954b91eac8588ffedded964a71357464deeb40b53e4ec1b12aa3e1113146",
       "origin": "ai"
     },
@@ -4068,6 +4458,18 @@
       "en_sha256": "62ec4ffb409b87e13c9dbd7c25c6b5aff2e83e1dd84678d453d87fc3772a8ed8",
       "origin": "ai"
     },
+    "dataList[id=limtochess_packselect_summary_ego_extra_fragment].content": {
+      "pl": "{0} — weź Okruchy E.G.O · Okruchy Uniwersalne E.G.O +{1}",
+      "kr_sha256": "6364527881e0d47ef4e8341b13320003d081b809bf9386d21e8f40b0d1a053f2",
+      "en_sha256": "298d1efc26d7b27e7d4d7cf7726a0b127819b3b8660e217bf172dc752466417f",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_summary_ego_fragment].content": {
+      "pl": "{0} — zachowaj E.G.O · Okruchy Uniwersalne E.G.O +{1}",
+      "kr_sha256": "bb49e974a5ab85cbab8e89f4e39b23b3949d092406669b691e19d866186a72b2",
+      "en_sha256": "7b50692284964fb7518c5eceb29cc67771479023dc6a69338a3748d312d40396",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_packselect_summary_ego_keep].content": {
       "pl": "Schowaj {0} E.G.O",
       "kr_sha256": "0fd8ae9a9b8aa65cf020883249f4b9d843faca3420fbcea1b7d8f779615381f3",
@@ -4078,6 +4480,12 @@
       "pl": "Wymiana {0} E.G.O",
       "kr_sha256": "2a88515a75ae469f97964b01765da42ea2a1d265415fa022c76ce5b4ed0bb3ad",
       "en_sha256": "bf268ef8cab706626960635fb7ab3514eddc91d9ac259925403881d85f383214",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_summary_ego_replace_gain].content": {
+      "pl": "{0} — wymień E.G.O · Okruchy Uniwersalne E.G.O +{1}",
+      "kr_sha256": "100d921f7a4d4555a1af36f886f3950a5e1c5b086be72a0a2800474227eb6303",
+      "en_sha256": "5d92380359ce7560f7a01d219bf6632368248dcb8b4042e608b8281ffa49497f",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_summary_fragment].content": {
@@ -4198,6 +4606,18 @@
       "pl": "Nagroda za ukończenie Zwykłego Starcia",
       "kr_sha256": "478466d55742c02528cee296fc265de1153d6e80b93ff1e4b69003a9ed6bab9f",
       "en_sha256": "a6a699ebf74487147fd468a8974397bd69df55002999e24bf57b14eb6f526a42",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_toggle_ego_fragment].content": {
+      "pl": "Weź Okruchy",
+      "kr_sha256": "df881a1be33b97c17794c572fba544885e44ac433b4e8d6c4ee84762d0efbdbb",
+      "en_sha256": "19f6a47543bc172eb4967e9b969d2ee3279b233ae921992554abb690574cff90",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_packselect_toggle_ego_fragment_count].content": {
+      "pl": "Okruchy E.G.O +{0}",
+      "kr_sha256": "e192a9d5cbe756206b7df1ffe47f351df0bfa0ebda8acdc9fd269680820cc7a2",
+      "en_sha256": "d9309ba77f46380a377dd3f792b538aa5a6ae601232d6fd6e8b2362a78760a52",
       "origin": "ai"
     },
     "dataList[id=limtochess_packselect_toggle_fragment].content": {
@@ -4530,6 +4950,18 @@
       "en_sha256": "cc1db3ab2b42f514e5d8e5e2fe527ec844be92f043b403eb2a769edc6860a1e5",
       "origin": "ai"
     },
+    "dataList[id=limtochess_report_retry_button_count].content": {
+      "pl": "(pozostało: <color=#6F87FF>{0}</color>)",
+      "kr_sha256": "d9c2e8816adf75ecf5699b6e1f748d269454876a7a2b9dc1d39e643714a97cc1",
+      "en_sha256": "5df5460f30b0a54acd326c4508c08010865d284c9262ebc57c0deeeaa6ba532c",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_report_retry_button_label].content": {
+      "pl": "Ponów próbę",
+      "kr_sha256": "a04d1b511a2ed020936cab39a4396f5ba0832aa0b8cf6837af16809fad7dea1c",
+      "en_sha256": "942087cc2d41e01304b7195558d093d10c72af8e838c7556d6a02d471ee71852",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_report_retry_button_unlimited].content": {
       "pl": "Ponów <color=#6F87FF>{0}</color>",
       "kr_sha256": "c40afc068c22e8e74cb453636118833d30cc55f578bb93b9a37e77f8c9380088",
@@ -4672,6 +5104,90 @@
       "pl": "Szanse odświeżenia",
       "kr_sha256": "35a3cc549e9a8ebc474f191f96de1046ebf2381766aaf2db4716b6bcf9d1f067",
       "en_sha256": "2762486d40eefcdc1442e89a9afa3e534d3c82382a72f80afa81b2de93a51fa0",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_confirm].content": {
+      "pl": "Zamienia {0} Okruchów Uniwersalnych E.G.O na {1} Okruchów Uniwersalnych Tożsamości.\nOkruchy Uniwersalne E.G.O {2} → {3}\nOkruchy Uniwersalne Tożsamości {4} → {5}\nZamiany nie można cofnąć.",
+      "kr_sha256": "487a9c8449431f5f4a5dc818c697de58338c966b1d7ad4ec329f735ed3615764",
+      "en_sha256": "2285086b3ed5c17d4e0beb1cd4e01cba28ab1efaed875d2f746b28f0994da5cc",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_count].content": {
+      "pl": "{0} / {1}",
+      "kr_sha256": "eb91f332fc67a35f84b8c870dd3c4961801dc506d0af24433934a6c434a8751c",
+      "en_sha256": "eb91f332fc67a35f84b8c870dd3c4961801dc506d0af24433934a6c434a8751c",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_generic_label].content": {
+      "pl": "Okruch Uniwersalny Tożsamości",
+      "kr_sha256": "c23565cefe5f01d48c086239aca996d5910d2e42ea1f24d89c8eabbe842f5fd9",
+      "en_sha256": "217c7d4a64217095d344069413badfa504653871d4b41eec752568e3fb22ca88",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_minus].content": {
+      "pl": "−",
+      "kr_sha256": "afba2418d6aec23dc4b24c079b26350d3715faa050fa131943ad0b6962f4255a",
+      "en_sha256": "afba2418d6aec23dc4b24c079b26350d3715faa050fa131943ad0b6962f4255a",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_notice].content": {
+      "pl": "※ Zamiany Okruchów nie można cofnąć.",
+      "kr_sha256": "b733277880ceeefe8976dc40f69d1e63d3f40f0157ba25794a1d68f2f3951869",
+      "en_sha256": "f78a5a562908f84aa42c535a00fa6642dcea12837980b848f843fd47b857a09f",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_plus].content": {
+      "pl": "+",
+      "kr_sha256": "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+      "en_sha256": "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_rate].content": {
+      "pl": "Okruchy E.G.O: {0} → 1 Tożsamości",
+      "kr_sha256": "9c924b36f76cdcc66c7a75b88ee22fb97d7ddb753d7fcfe2c574ff97c20a5f25",
+      "en_sha256": "eb1a3b40a008a3be732d66b8184c59b7a097939a4bff5f077c70cb3ed13d4f46",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_short].content": {
+      "pl": "Do wymiany potrzeba co najmniej {0} Okruchów Uniwersalnych E.G.O.",
+      "kr_sha256": "c0272d5b3ad9d1b59ddd6a5597c367553999f0f4afce03521e02e0152fe05a95",
+      "en_sha256": "a9cc34c637d762119105d60422c85c7cbc259441f89a9720aeaa252fdbc6a1ae",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_title].content": {
+      "pl": "Wymiana na Okruchy Uniwersalne Tożsamości",
+      "kr_sha256": "09ed8033062bb77e07de5a2fababe645da22c3d2fb5c4d7dded86148ffbc6862",
+      "en_sha256": "90257ad8de4a05269109790a8af85d71aa48eb4f72dcc8fb546d75fed438d671",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_unavailable].content": {
+      "pl": "W tej chwili nie można wymienić.",
+      "kr_sha256": "e0c655cc19fc172465096d9d6b12a35ef5cb714d18aca25f767eb797772de502",
+      "en_sha256": "9d226ee86bcf152626f3eda4cb57896765c5cab9493d7b4cd329c189e24880d6",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egoexchange_use].content": {
+      "pl": "Wymiana na Okruchy Uniwersalne Tożsamości",
+      "kr_sha256": "09ed8033062bb77e07de5a2fababe645da22c3d2fb5c4d7dded86148ffbc6862",
+      "en_sha256": "cf9ae8f8bdda8aab8e498df134dd275d76895193f8c467e724b95701d6bb86dd",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egofragment_count].content": {
+      "pl": "Okruchy Uniwersalne E.G.O: {0}",
+      "kr_sha256": "4a232d3b134d9d6a9c976899869a8c09c929f156c0e3accb5cb5087f00155551",
+      "en_sha256": "4a3146fc2b8c7a2947ff7b0df5314d4384f08e0a1323720ad880c0d2bba54cf1",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egofragment_label].content": {
+      "pl": "Okruch Uniwersalny E.G.O",
+      "kr_sha256": "e2320be360531fc535a78c81d4fee131d67ad2ad6ec5a5cb60451a911efa480f",
+      "en_sha256": "c8b3303e1bb2ad6cf34b0e179229edaff47bbd3f54a4b0961609c6b683703b53",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_rest_egofragment_use].content": {
+      "pl": "Interpretacja Anomalii E.G.O",
+      "kr_sha256": "32389050fc51035ea86cede36f4d549f5fe96bf0b565e0646999672da7f93e61",
+      "en_sha256": "03da1c9904feed4ac9605ea0753d56b2e13aba4a5cb8f96927b90e7c698a82b9",
       "origin": "ai"
     },
     "dataList[id=limtochess_rest_empty].content": {
@@ -4834,6 +5350,12 @@
       "pl": "Synchronizacja +{0}",
       "kr_sha256": "1313bebf2fcd6d128b435444a0870f8751563c72cd2c787fea47de7104b4ed5d",
       "en_sha256": "8f718e5fbb6316220b776fb4665b620b2937d52fa4cfb79c4e77419c8c5a9276",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_reward_fragment_syncup].content": {
+      "pl": "Można synchronizować",
+      "kr_sha256": "2ffaaa10d3c322db8cc52f28ee3a0ac7e0bc346c8a7790642826e260a87a256c",
+      "en_sha256": "8a20e2ec244918f9388aed56ff91e357c9fb87fea92b70f6623cb4f5aa0f5cd8",
       "origin": "ai"
     },
     "dataList[id=limtochess_reward_label_sync_up_small].content": {
@@ -5136,6 +5658,12 @@
       "en_sha256": "fbdd2eeb56a52a798e7b89e7f96d88ac824fe2fdf219e9b87d5f0876f27d46cb",
       "origin": "ai"
     },
+    "dataList[id=limtochess_roominfo_effect_name_ego_any_sinner_pick].content": {
+      "pl": "E.G.O dla wybranego Grzesznika",
+      "kr_sha256": "2fd79e72103c9559ee94bf91df5d47e8c4676ffa5b2634a4ede8bdb068fb08d6",
+      "en_sha256": "5df8935b921d40a1bbafe3187ff409b5ef3644abc74cc3f1a1fa80f7c292621e",
+      "origin": "ai"
+    },
     "dataList[id=limtochess_roominfo_effect_name_ego_keyword].content": {
       "pl": "Wyposaż E.G.O Słowa Kluczowego",
       "kr_sha256": "6034bd775a9eef091dc8299d76adb631ffe43bfbb54743ae71ee8dd9bb511c79",
@@ -5146,6 +5674,12 @@
       "pl": "Wyposaż E.G.O",
       "kr_sha256": "7a766844e8ea5b2c70709ce5b8c1a460fed901865b7ef49042b3afca27cfba67",
       "en_sha256": "db618fd69bcd4402bbbcf7cbf737d300a5082f30ea737774c2a669eca3f95003",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_roominfo_effect_name_ego_sinner_pick].content": {
+      "pl": "E.G.O dopasowane do Tożsamości",
+      "kr_sha256": "3e921001089f148ef76409c42c92a4fe6fecc47a21ebd83b2bda2be5b777ed3e",
+      "en_sha256": "0932a83a57e898a618fd51d39304804fd5ef5483216c903150efe5d9ac1ba006",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_effect_name_final_boss].content": {
@@ -5431,9 +5965,9 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_section_packs].content": {
-      "pl": "Dostępne Pakiety",
-      "kr_sha256": "fad7d46ca06f4f8b58386cc8e80004349b4befc08cbe5c7bcff35405cced0802",
-      "en_sha256": "31b88179f1573333e7725840539e0d939595221ad297abe61790351b5c044834",
+      "pl": "Nagrody za zwycięstwo: dostępne Pakiety",
+      "kr_sha256": "48b2fa9558a3ce9c114266486d3b62421780c328c4ab40d9ab8e00152599874d",
+      "en_sha256": "6ef6169b99459940a9f5740ffce1a8fa98bb704de6362e2812c85f1cc7a0f880",
       "origin": "ai"
     },
     "dataList[id=limtochess_roominfo_title_room].content": {
@@ -5485,9 +6019,9 @@
       "origin": "ai"
     },
     "dataList[id=limtochess_roster_replace_desc].content": {
-      "pl": "Limit tego Schematu to {0} Tożsamości; werbunek da {1} Tożsamości w składzie.\nUsunięte Tożsamości tracą wyposażone E.G.O, a część ich Skrawków — zależnie od Stopnia Synchronizacji — zostaje zapisana. Przy ponownym werbunku zapisane Skrawki wracają.",
-      "kr_sha256": "e2082492be94c36709d051c00802593a95ff7e9be70c0980dfef01e422372ab6",
-      "en_sha256": "582236bfa83cdaf73c340ad98fee273317ec87f289b156c6dfb692c0a28f6cea",
+      "pl": "Limit tego Schematu to {0} Tożsamości; werbunek da {1} Tożsamości w składzie.\nCzęść Skrawków usuniętych Tożsamości — zależnie od Stopnia Synchronizacji — zostaje zapisana. Przy ponownym werbunku zapisane Skrawki wracają.",
+      "kr_sha256": "7a656d6f469a11b7fb560a4ea3eed251268a326398cdeed1e0beca150e35dbd5",
+      "en_sha256": "4cc22a68737ae8a00e60e19fd36a2f81b269e73254ee772675d014d58e2674d4",
       "origin": "ai"
     },
     "dataList[id=limtochess_roster_replace_exclude].content": {
@@ -5511,7 +6045,7 @@
     "dataList[id=limtochess_roster_replace_note].content": {
       "pl": "Osiągnięto maksymalny rozmiar składu tego Schematu ({0}). Usuń {1} członka(-ów).",
       "kr_sha256": "70a11789f203329c063e5f993bbddb411982b69d65511b708ca66e6311fd973e",
-      "en_sha256": "0666832256a4674ad44bb4b485e8dce30e9cca8baae2c44746c90ed920e7b80b",
+      "en_sha256": "407e98513ef52cc8301794b61c982e24c9aa3d37b3771066b98e0065869ef793",
       "origin": "ai"
     },
     "dataList[id=limtochess_roster_replace_power_now].content": {
@@ -5530,6 +6064,12 @@
       "pl": "Limit składu przekroczony — wybierz {0} Tożsamości do usunięcia",
       "kr_sha256": "d29c9e24c2464ef4d39f46219af0721557ed2445aa892259d22bd862ee4cfa72",
       "en_sha256": "9c89e97cdbcb2228bb0e2b0fe81e28bbf4440e1c4113562d9a6583e69a255fb2",
+      "origin": "ai"
+    },
+    "dataList[id=limtochess_sideview_focus_badge].content": {
+      "pl": "Fokus: {0}",
+      "kr_sha256": "3f2cfd5d7d4d81649ad4184636e8e5963f2f54e0cd8f70ef684ce3302196f90d",
+      "en_sha256": "22e24f835375803de457e303e08c1126826776e6de3f9183b2c1632cb0619854",
       "origin": "ai"
     },
     "dataList[id=limtochess_skillart_awaken].content": {
@@ -6138,22 +6678,10 @@
       "en_sha256": "8564eb0fea52be5da279998460270361393e8a9ca80d7849e005e76c933cdb05",
       "origin": "ai"
     },
-    "dataList[id=limtochess_tempt_roll_cost].content": {
-      "pl": "Utrata {1} rzutów kością",
-      "kr_sha256": "d6108287f68f163481f0f5c5bdc6ef26e7f8c51d97c001ca505ec1b0dcec18e2",
-      "en_sha256": "537a39ff578f2ddaf620237483a6e7c25f2c8f0ee29a0cde9b37541e0510f862",
-      "origin": "ai"
-    },
     "dataList[id=limtochess_tempt_roll_count].content": {
-      "pl": "Rzuty kością",
-      "kr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "pl": "Liczba rzutów kością",
+      "kr_sha256": "10e5bb26c9aa92817b360a61d04191a949318fdc9e27faf626fc002361bc3cbe",
       "en_sha256": "483329514aa9394e42120a3df540047aeed1bb45899d2c1795d8ce0a7259b2a9",
-      "origin": "ai"
-    },
-    "dataList[id=limtochess_tempt_roll_free].content": {
-      "pl": "Bez utraty rzutów kością",
-      "kr_sha256": "168953b51ab955c4e9490309311b207560fad6aa7ab49ff7465a9d658cf3f884",
-      "en_sha256": "b0dfba8c924d514b5a2dd9f2f45fe3a344420ea71c9b36408ac037d409c0e0fd",
       "origin": "ai"
     },
     "dataList[id=limtochess_tempt_roll_penalty].content": {
@@ -6552,6 +7080,60 @@
       "en_sha256": "2b6683ff879dd5119ceab6d3acc7807635d7923849ed39eb22200552b59359d4",
       "origin": "ai"
     },
+    "dataList[id=mission_ui_condition_tags_401005013].content": {
+      "pl": "W jednym podejściu do Konstrukcji Schematów odśwież Pakiety 5+ razy i ukończ walkę z bossem Schematu 5",
+      "kr_sha256": "db09983cd5514ce310055bef5ccdc91d9801148471f9d885e0bdf0f699b1c85f",
+      "en_sha256": "02be2c0ac0e0dbfcd0766bb04a2c345a0cd54e5afc6db6b770444b364a8b721a",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005014].content": {
+      "pl": "W jednym podejściu do Konstrukcji Schematów odśwież Pakiety 10+ razy i ukończ walkę z bossem Schematu 5",
+      "kr_sha256": "7bfd273cee6b1d0c06da333949c61ca70c22e7dd36cb94bde8ace57c31d7290c",
+      "en_sha256": "b3c8c53222d547a9d86b03bbeb20c7b5417c696e6e35b53ddc0c3cb5b6ea1e1f",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005015].content": {
+      "pl": "W jednym podejściu do Konstrukcji Schematów odśwież Pakiety 15+ razy i ukończ walkę z bossem Schematu 5",
+      "kr_sha256": "6a6b24828127792f01c8c50375a4f7e05ee2ad922c6a65b6c168678cf721b5de",
+      "en_sha256": "166d0e5bf4041f428d8eb868a3d6795675150ed9443cae225eba7e35b23438ad",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005017].content": {
+      "pl": "W jednym podejściu do Konstrukcji Schematów odśwież Tożsamości 5+ razy i ukończ walkę z bossem Schematu 5",
+      "kr_sha256": "4561f508cd82a71406f486554b88e469c0948d22059e78ee32d24c18a682b970",
+      "en_sha256": "6c97d21b07df65b26b8bf5283313e1f106e4093907575654649a3609d8aa829d",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005018].content": {
+      "pl": "W jednym podejściu do Konstrukcji Schematów odśwież Tożsamości 10+ razy i ukończ walkę z bossem Schematu 5",
+      "kr_sha256": "83fc1b78f4bf50d8ccfaab21f52e8014c5de298cad143b0820461cc9dfcbdf0f",
+      "en_sha256": "bb2ba96e218ca31afb987ad3d11c325efed21302862631c10023d4070bae42cf",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005019].content": {
+      "pl": "W jednym podejściu do Konstrukcji Schematów odśwież Tożsamości 15+ razy i ukończ walkę z bossem Schematu 5",
+      "kr_sha256": "1cb51298e9b0b3ca4f2867330fd72ff6e8c2dc85d04cbaa9741b9853cc49ebe0",
+      "en_sha256": "bb3b3331581cd7747e059e8ca03b58fcd00cea78e398e64307d75ebb0be61984",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005020].content": {
+      "pl": "W jednym podejściu do Konstrukcji Schematów ukończ walkę z bossem Schematu 5, ani razu nie odświeżając Tożsamości",
+      "kr_sha256": "078bacb0a56a21973049ca010976d2b28e0e49c10fd14758d008176cd9979df6",
+      "en_sha256": "cba70f9d879f733ca7afc1ab847fe00ce323c34cba9178c60152818e2c005de7",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005025].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5, wystawiając do walki wszystkie Tożsamości ze startowego Składu losowego bez wymiany",
+      "kr_sha256": "c3fd83ea556c6a3d30f57b6e24d62b7156a9f98da546f5cab8a4fa2241cfac87",
+      "en_sha256": "715af8384bde6b1500707a384a9e9f9b2ba439e22d428e39c8977b8740ead274",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401005026].content": {
+      "pl": "Wybierz w wydarzeniu [Pusty Przystanek] opcję [Wsiadam do autobusu.] i ukończ walkę z bossem Schematu 5",
+      "kr_sha256": "ad48fdc8bf22233b8661c68947b1ab80fc549418e3a32912f88690be1edf1379",
+      "en_sha256": "a4027d29758aadbfd7b4d0c0a4138adcdea2b7641e0ba929099d2cd49338425f",
+      "origin": "ai"
+    },
     "dataList[id=mission_ui_condition_tags_401006001].content": {
       "pl": "Ukończ walkę z bossem Schematu 5, mając Próby",
       "kr_sha256": "f4e7f3ca0d975981df14f7046d9d4b2fc64a922f5201a6fd98c1f0099fc2c5b7",
@@ -6574,6 +7156,30 @@
       "pl": "Ukończ wszystko aż do walki z bossem Schematu 5 bez ponowień",
       "kr_sha256": "78da53f223788e0cf384e821925a9d82f34e078aa36848ea5f14f70e28d21968",
       "en_sha256": "f06116f968d76e83836999c8cf0558d5611628a1ae11687804b0a932d936122b",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401007002].content": {
+      "pl": "W jednym podejściu do Konstrukcji Schematów pokonaj jedną Tożsamością 30+ wrogów",
+      "kr_sha256": "ea743ea1ce721b5a3ddf720f8cc0209291c543ba1ca93c4d8604a07420f9df99",
+      "en_sha256": "40f82c9f269938fbc54936d363c56dd7a05bf9ca2bd603efe279eab486e52f20",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401007003].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5, gdy jedna Tożsamość zadała 50%+ wszystkich obrażeń sojuszników",
+      "kr_sha256": "3af2c9df10accfee29857e05d0a8eedcd2c8500f0998f918d6deb3820b550552",
+      "en_sha256": "b632018067aa9da266eb32e0f9c36851d59a4f2e3b52cf2fab77a8d6e216b5da",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401007004].content": {
+      "pl": "Pokonaj 3+ wrogów jednym użyciem E.G.O",
+      "kr_sha256": "5191a565ba7fee00e79f4ad8f5ab964022bdf19436eefc8325dc3c5347924e0e",
+      "en_sha256": "3eccf3c7bc71ff1741b5491fa4866c37a1bea948421606456ab01066b83bb0f4",
+      "origin": "ai"
+    },
+    "dataList[id=mission_ui_condition_tags_401007005].content": {
+      "pl": "Ukończ walkę z bossem Schematu 5, używając E.G.O 5+ razy",
+      "kr_sha256": "4b97b5156abc9f73e4bf99c2ba6f8068d6f30ed11fce861a6d319710c135e5cc",
+      "en_sha256": "2c24367dbe4654fe0b826880ae39297c44952f530614296c35ab48b9fb0e1582",
       "origin": "ai"
     }
   }

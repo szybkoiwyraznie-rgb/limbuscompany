@@ -1541,7 +1541,7 @@ Przy trafieniu zadaje +0.5% obrażeń za każde 1 [Krwawienie] celu (maks. 10%)
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20250320                                                              |
 
-#### Umiejętność 1 (×3): Błyskawiczny krok
+#### Umiejętność 1 (×3): Błyskawiczny krok [瞬步]
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1563,7 +1563,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] Przy Szybkości 10 lub wyższej ponownie używa monetę 1 raz (1 raz na Umiejętność)
 
-#### Umiejętność 2 (×2): Zabójcze pchnięcie
+#### Umiejętność 2 (×2): Zabójcze pchnięcie [刺殺]
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1588,7 +1588,7 @@ Moneta 1: [Przy Trafieniu] Zyskuje 1 [Pośpiech] w następnej turze (2 razy na t
 Moneta 2: Przy 10+ Szybkości zadaje +30% obrażeń  
 Moneta 2: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]
 
-#### Umiejętność 3 (×1): Rzeźnicze ostrze z wyrytą klątwą
+#### Umiejętność 3 (×1): Rzeźnicze ostrze z wyrytą klątwą [刻呪殺劍]
 
 | Ulepszenie | Grzech        | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |

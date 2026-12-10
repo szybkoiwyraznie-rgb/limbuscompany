@@ -1022,9 +1022,9 @@
       "en_sha256": "2418f2da85d9ba48df1ab2e3c68712a56d508c893ec046aede01280e69604aff"
     },
     "dataList[id=805201].desc": {
-      "pl": "gdy ta jednostka zostaje pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.\nwszystkie Części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.",
-      "kr_sha256": "a992f54c130ee5e3e33a4c4db31c3c83843c511e4504deba8fa58769ac3e628d",
-      "en_sha256": "1cd078fb3ff576a9a3d0eb39aac2e8cee960aa9049871ba7e55b2a8d41fa2358",
+      "pl": "Gdy ta jednostka zostanie pokonana, pokonujący ją Grzesznik zyskuje 2 Pośpiechu w następnej turze.\nW następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.",
+      "kr_sha256": "0121f45fa96e9e574c8ee0570ab61c19e269eb95a7871e2763f99c5d22a4742e",
+      "en_sha256": "ea8b90b98743e46fb4b1b2ee50ecd7341992437e9a5604c8bdaf29366c55c0c4",
       "origin": "ai"
     },
     "dataList[id=805201].name": {

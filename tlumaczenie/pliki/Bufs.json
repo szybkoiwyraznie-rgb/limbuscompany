@@ -1669,9 +1669,9 @@
       "origin": "ai"
     },
     "dataList[id=BurstPoison].desc": {
-      "pl": "- Wartość bazowa: 5\n- Gdy Rozerwanie zostanie wywołane przez trafienie krytyczne celu, maleje o 1\n- Tracąc stosy z tego efektu zyskuje 1 Spadek Poziomu Ataku lub 1 Spadek Poziomu Obrony (3 razy na turę)\n- Tracąc stosy z tego efektu, przy wartości 0 otrzymuje obrażenia Obżarstwa równe Mocy Rozerwania\n※ Ten efekt nie odświeża się.",
-      "kr_sha256": "f81951eb3d75d12aea6327a45cb96621109ba0b7be6415a4d694ea68886f5a7d",
-      "en_sha256": "4c238fb0945a7a6d48567a75072303c10fa75394ca22bb20754736212d731702",
+      "pl": "- Wartość bazowa: 5\n- Obrzęd Śmierci\n- Gdy Rozerwanie zostanie wywołane przez trafienie krytyczne celu, maleje o 1\n- Tracąc stosy z tego efektu, zyskuje 1 Spadek Poziomu Ataku lub 1 Spadek Poziomu Obrony (maks. 3 razy na turę)\n- Tracąc stosy z tego efektu, przy wartości 0 otrzymuje obrażenia Obżarstwa równe Mocy Rozerwania\n※ Ten efekt nie odświeża się.",
+      "kr_sha256": "4a7be19ef2a5db798768f86213eb152307167c6bc5ffd74a10afa2a55480588b",
+      "en_sha256": "ad3b14c7f8c604bb67f6d9fb9535069cf3e33fd311497af8f982696834fd37fe",
       "origin": "ai"
     },
     "dataList[id=BurstPoison].name": {
@@ -3666,6 +3666,24 @@
       "en_sha256": "fab7fac02ae2fbb833ee3c03e4930152a520d9755e26b540b8f594d77daabee5",
       "origin": "ai"
     },
+    "dataList[id=DrunkAwakeningAlly].desc": {
+      "pl": "- Podstawowe Umiejętności ataku zadają głównemu celowi +20% obrażeń Krytycznych",
+      "kr_sha256": "0c2784fdb08187e9f08153b2d142dd39f3e39f803835d575267911a587785b00",
+      "en_sha256": "43c3c5d8deaa9c4faf24eb85572c1c03187ec62c1ec792dd4b9490e4e2c6b47b",
+      "origin": "ai"
+    },
+    "dataList[id=DrunkAwakeningAlly].flavor": {
+      "pl": "Choć w upojeniu wszystko się chwieje, spadająca córka zawsze jest wyraźna.",
+      "kr_sha256": "0be57c47265f5842cefa051e454f5d9d3b7557e136e462c6eae25cc88fa91794",
+      "en_sha256": "4d2e1a17c76b06967438b3953369bbb62e2733707ee889d61bab9acd8c907b2c",
+      "origin": "ai"
+    },
+    "dataList[id=DrunkAwakeningAlly].name": {
+      "pl": "Przebudzenie Umysłu [Upojenie]",
+      "kr_sha256": "68d6278a3151cc885f5c922df6390a87cf4a224a918b216b8652aaf2bc02a370",
+      "en_sha256": "da01e64976558d2b34a22fb60c91afff0119dc1519f9d62c5fd1146028a7d2bc",
+      "origin": "ai"
+    },
     "dataList[id=DuelDeclaration].desc": {
       "pl": "Gdy wystawca Wyzwania na Pojedynek stoczy Starcie z celem, ma +1 Mocy Starcia; przy trafieniu atakiem zyskuje 1 Pośpiechu w następnej turze (do 4 razy na turę). Efekt znika, gdy wystawca wystawi Wyzwanie innemu celowi. Zostaje zastąpione, gdy inna postać wystawi Wyzwanie temu samemu celowi.",
       "kr_sha256": "a3a119f3689ebefd96b34f56f8f8167a99033cccd1421f88f36439b91ea46327",
@@ -4897,9 +4915,9 @@
       "origin": "ai"
     },
     "dataList[id=HeishouComboCountHonglu].desc": {
-      "pl": "- Maks.: 11\n- Władca Hongyuan Hong Lu zyskuje wzmocnienia zależnie od Heishou, z którym wykonał połączenie\n- Efekty się kumulują\n\n· Wataha Heishou - Przodownik Gałęzi Mao Faust: otrzymywane obrażenia od Umiejętności -5%\n· Wataha Heishou - Gałąź Mao Ryōshū: jeśli Szybkość przewyższa cel, zadawane obrażenia +5%\n· Wataha Heishou - Gałąź Mao Outis: trafienie atakiem niekwestionowanym zwiększa Licznik Rozerwania o 1 (raz na turę)\n· Wataha Heishou - Gałąź Si Rodion: trafienie krytyczne nadaje 1 Rozerwania (do 3 razy na turę)\n· Wataha Heishou - Gałąź Si Gregor: zadanie obrażeń Rozerwaniem zyskuje 1 Licznik Oddechu (raz na turę)",
-      "kr_sha256": "e2e8b23ffb07d3341341e8626aa84339925ad2231a550667ae61540b2a128abc",
-      "en_sha256": "f2f0c07d32db6f0dbbb3b0861f8735580b5d3fc142b7721b0a7e534d51c1c497",
+      "pl": "- Maks.: 11\n- Władca Hongyuan Hong Lu zyskuje wzmocnienia zależnie od Heishou, z którym wykonał połączenie; efekty się kumulują",
+      "kr_sha256": "a0c2128806ca910aea7f0b6de270a6c9d953ccc9b0f443e76c27abdee7f3a310",
+      "en_sha256": "86e4616f188bfa7f49aecb2ff16fd52b977718270b1fe9901821605a4f8d3c1c",
       "origin": "ai"
     },
     "dataList[id=HeishouComboCountHonglu].name": {
@@ -5110,6 +5128,18 @@
       "pl": "Obrażenia od Umiejętności Uderzenia +{0}0%",
       "kr_sha256": "e354e6c28c34a41050ca18f8057dc192f86344cdf06285a63d4ffb461e8a622e",
       "en_sha256": "e2d737fa080171d6d094d7c31dd3bc47b4583661ed497be133e51a63abde2674",
+      "origin": "ai"
+    },
+    "dataList[id=Hoegwangbanjo].desc": {
+      "pl": "- Przy użyciu „Pijacki sen, rozkołysane fale” HP tej jednostki nie spada poniżej 10 aż do końca ataku tej Umiejętności",
+      "kr_sha256": "f49ecabbe2049626e47baaa077aa7036b75a9345b4d88d92464fbca07db001ed",
+      "en_sha256": "e96bc2d82be333ffc393057d70ad00d52431b4271b17ef38f1a10844196bdc43",
+      "origin": "ai"
+    },
+    "dataList[id=Hoegwangbanjo].name": {
+      "pl": "Rozkołysane fale [浪浪]",
+      "kr_sha256": "3d61d11a53dd9261cafd6ff5f42ffb681e08a7a02977ddbc57405eb732586e93",
+      "en_sha256": "ed834517cb253375f1f3edad35ed0c555d688d5d5f40ff5c7aaade82524f258c",
       "origin": "ai"
     },
     "dataList[id=Hohenheim_LowMorale].desc": {
@@ -6600,6 +6630,18 @@
       "en_sha256": "ac7c949f1211b7814bdd28a698e6c04e05e1a83f9f86e7ad43d2086d00e98afd",
       "origin": "ai"
     },
+    "dataList[id=Paju].desc": {
+      "pl": "- Otrzymuje +10% obrażeń od Rozerwania\n- Otrzymuje +10% obrażeń od Tożsamości Rozerwania lub Tożsamości Oddechu\n- Znika na koniec tury",
+      "kr_sha256": "1ba13f9585bdb3db8a6f38d570352d629312892c2d5608c95bef8f60dfa75cf1",
+      "en_sha256": "c511fba81ccd5df0bfdba5f218ad2c6d165d522bcf1629c8104d6e41af1cd96c",
+      "origin": "ai"
+    },
+    "dataList[id=Paju].name": {
+      "pl": "Zgubny Toast",
+      "kr_sha256": "8c5fb12f9a7df092d3e395a6174c46157e0d64b10a40f90b0c5a2903e116775b",
+      "en_sha256": "0c21376eba2eba22b9e1ed16b293ca10a46bf76e343118ad66accdc89ca3d7d3",
+      "origin": "ai"
+    },
     "dataList[id=ParadeConcentration].desc": {
       "pl": "- Maks.: 4\n- Otrzymuje +10% obrażeń od Umiejętności Żądzy\n• Jeśli atakującym jest Tożsamość <La Manchaland>, otrzymuje +20% obrażeń niezależnie od atrybutu Umiejętności\n• Przy maksymalnej wartości zadaje -20% obrażeń Tożsamościom <La Manchaland>\n- Maleje o 1 po trafieniu i zakończeniu własnej Umiejętności lub Umiejętności, która zaatakowała jednostkę",
       "kr_sha256": "b5f2e61f40a2d4fbb56337fd657f825bf27c5e329a0267ab9d8c7592387e7b00",
@@ -8022,6 +8064,18 @@
       "en_sha256": "c91217be093ab3d9bc1ce3917ed89c8c74d60bada735eea6ca2fa9fb9c3931a3",
       "origin": "ai"
     },
+    "dataList[id=SamjaeGeombeop].desc": {
+      "pl": "- Poziom Ataku +2\n- Podstawowe Umiejętności zadają +(60/liczba Monet)% obrażeń (zaokrąglone w dół)\n- Znika na koniec tury",
+      "kr_sha256": "c7ab930f3b90e1cd68bb9055dc8bf66d3df2c626c89cb8dddf71663f57405e62",
+      "en_sha256": "cb24177dddc809e2deb64f5bf0977218b4d2109e256b429ae8282c1c1d2feb30",
+      "origin": "ai"
+    },
+    "dataList[id=SamjaeGeombeop].name": {
+      "pl": "Sztuka Miecza Rozkołysanych Fal",
+      "kr_sha256": "a7f102adf782e62799bf33543826365623d896f7bff97d6ed28707f71c310650",
+      "en_sha256": "f03b87288908af4583e17ea5e7ab961348f4b0355aed2de15732551e9a7476b2",
+      "origin": "ai"
+    },
     "dataList[id=SatisfyingEsteemNeeds].desc": {
       "pl": "- Umiejętności oznaczone Znakiem Nakazu zadają +7,5% obrażeń\n- Zadaje +7,5% obrażeń celom Nakazu",
       "kr_sha256": "1d5bfba4a77e9b6cb25286d5843fc166c63dddf52f49367fd6fdd6ed5b0f1acc",
@@ -8550,6 +8604,18 @@
       "en_sha256": "4701d81191df7e92fe37eff06211ca156a4de2a2ab264a4d00efaa054da6ad6a",
       "origin": "ai"
     },
+    "dataList[id=SipOfAlcoholAlly].desc": {
+      "pl": "- Maks.: 12\n- Gdy wartość tego efektu rośnie, jej Licznik Oddechu rośnie o 1\n- Na koniec walki jej Licznik Oddechu rośnie o (wartość/2) (maks. 4, zaokr. w dół)\n- Na koniec tury zyskuje (wartość/2) Pośpiechu w następnej turze (maks. 3, zaokr. w dół)\n- Na koniec tury za każdy punkt wartości odzyskuje 1% Maks. HP (maks. 8%)",
+      "kr_sha256": "0342582ce30e561318bfed4a4840fafa4f4f607b3bac8bfd4a02737e4f158527",
+      "en_sha256": "7e34d94d4ab0559ffa0f879addac353d3e8856664ed5204205e128336cdce853",
+      "origin": "ai"
+    },
+    "dataList[id=SipOfAlcoholAlly].name": {
+      "pl": "Łyczek (眞)",
+      "kr_sha256": "d59d33636c8ba54f0dd38d58301d3a206e595164de97d126dfc8235ad8e3eeaa",
+      "en_sha256": "ae9703e55b3b8824612f3d7258b1bc9e0439b483c371e3603335992ad2ef2c28",
+      "origin": "ai"
+    },
     "dataList[id=SkillPowerUp].desc": {
       "pl": "Moc Bazowa Umiejętności rośnie o {0}",
       "kr_sha256": "936ec6e1434e4c22f62f4bbaf1357227d32dc49ec116ee0cf7736f7fb4b28502",
@@ -8698,6 +8764,30 @@
       "pl": "Obrażenia od Umiejętności Cięcia +{0}0%",
       "kr_sha256": "063828c94701fe84e0aaaeb43b6e8e50576dfe98f9db598e30293527863563ce",
       "en_sha256": "97bd2ba7724de4be225bc930c959771f38bdd38145bdfe8e07f0b62cd5bc13e8",
+      "origin": "ai"
+    },
+    "dataList[id=SnakeHeatMeursault].desc": {
+      "pl": "- Maks.: 20\n- Poziom Ataku +1 za każde 10 stosów\n- Można zyskać do 10 stosów na turę",
+      "kr_sha256": "7f11e490206e195cb903312f15cf46e7532429d755a6fbffde46446ce131db1a",
+      "en_sha256": "4b0cdcfed06ffd06f0774472c008224b31fe2df7d3df345b9ca5e1d21edc488a",
+      "origin": "ai"
+    },
+    "dataList[id=SnakeHeatMeursault].name": {
+      "pl": "Głowa Węży w Mroku Nocy [伯巳暗夜]",
+      "kr_sha256": "111fdaa93b8f20cb9ed344ebcf26aa1f760b99ee85294f31996a31d10e64e625",
+      "en_sha256": "cedd201721f3913159a9ec2e75bef2741c30e78392024e3e4783c2f8f6a3ed97",
+      "origin": "ai"
+    },
+    "dataList[id=SnakePoison].desc": {
+      "pl": "- Maks.: 2\n- Moc Starcia -1\n- Poziom Ataku -1\n- Poziom Obrony -1\n- Na koniec tury maleje o 1",
+      "kr_sha256": "5d2b8b60004e9de44257b2edd355fdfcc6e3ad2e3d94080493d8cea8df406248",
+      "en_sha256": "c2b7a776a9d6aaae216ca0cf849e8817f814071305e6292e9d6789e94b55f661",
+      "origin": "ai"
+    },
+    "dataList[id=SnakePoison].name": {
+      "pl": "Jad Węża",
+      "kr_sha256": "03d29478c793e1f74475ac8f3440493f13e805a2501b0d2a4c27c2b3925ce0cd",
+      "en_sha256": "421e2b2a6797ace883f8a722b6d5ca40015002f6b1120f7aa2510878bdc48bc3",
       "origin": "ai"
     },
     "dataList[id=SnakeStance].desc": {
@@ -10224,10 +10314,70 @@
       "en_sha256": "fecb629420f272c39d9031bf1801778d441e550bdb323b768c6abb087730fea7",
       "origin": "ai"
     },
+    "dataList[id=YesdragonBloodAlly].desc": {
+      "pl": "- Maks.: 1\n- Przy trafieniu Podstawową Umiejętnością ataku nakłada 1 Skażonych Krwawych Łez (10 razy na turę)",
+      "kr_sha256": "f06008af57d0348f9d3e4520c1acdad2a14b252f1a2637c6fe8c0713d00968ad",
+      "en_sha256": "e88e7f0d33346363e556f90fba80d73b82338cd8f3261f6d87f072fbba1341a1",
+      "origin": "ai"
+    },
+    "dataList[id=YesdragonBloodAlly].name": {
+      "pl": "Zbierający się deszcz",
+      "kr_sha256": "2731cf6759bf00736d3de2d52e97ab64f833b5eabcfcad8db53830cf6c761317",
+      "en_sha256": "7a049099f2e781d647fe644e335ad9b6ac0a3b7e72ee06c3ccda8595853f39ab",
+      "origin": "ai"
+    },
+    "dataList[id=YesdragonBlood].desc": {
+      "pl": "- Maks.: 10\n- Otrzymuje +(wartość)% obrażeń od Podstawowych Umiejętności nakładających Siłę lub Licznik Rozerwania\n- Na koniec tury maleje o 1",
+      "kr_sha256": "2885e429e19a84f3a8513ae692b100256f6149d9402d7960df38d712734cf39a",
+      "en_sha256": "584e9abdba4d2a73f9d2143760219093584f41cdd6804e88dc169c8bddf01235",
+      "origin": "ai"
+    },
+    "dataList[id=YesdragonBlood].name": {
+      "pl": "Skażone Krwawe Łzy",
+      "kr_sha256": "0cb3025c39c8a3956a23b98c88ae16bd1ea00413f594c929ddb2c184eee52fd0",
+      "en_sha256": "06bb558e270b79f6dbbd40a13ea1622dba3248e5950a7560976dbdb41bb20e16",
+      "origin": "ai"
+    },
     "dataList[id=YesdragonBurst].name": {
       "pl": "Ostre Ciernie",
       "kr_sha256": "ade54301be5f05a91f0dccf4c5260330f2313ab985bf484187a3ed568f079845",
       "en_sha256": "61d5e1042e7a7ebb2681f4c5b57f5650782a5f771c1c02f7bacdde7800085aea",
+      "origin": "ai"
+    },
+    "dataList[id=YesdragonEnhanceHead].desc": {
+      "pl": "- Maks.: 1\n- Gdy otrzyma obrażenia, które zredukowałyby HP poniżej 1, do końca tej tury HP nie spada poniżej 1, a jednostka wychodzi z Przełamania spowodowanego obrażeniami (raz na walkę)\n· Następnie do końca tej tury nie ulega Przełamaniu ani nie ginie od obrażeń, a na samym końcu tej tury używa Umiejętności Przebudzenia E.G.O „Łzy Skażonej Krwi”\n· Po zakończeniu tej Umiejętności odzyskuje 60% Maks. HP, po czym zyskuje Zbierający się deszcz [積雨]\n· Dla Hong Lu aktywuje się jako „Łzy Skażonej Krwi - Koniec”, a po zakończeniu tej Umiejętności usuwa Klin Grzebiący Kwiaty\n· Dla Sinclaira po zakończeniu tej Umiejętności usuwa Zakaz\n· Dla Ishmael po zakończeniu tej Umiejętności usuwa Klin Grzebiący Kwiaty - Wiosna\n· Jeżeli jednostka ma Klin Grzebiący Kwiaty lub Klin Grzebiący Kwiaty - Wiosna, ten efekt aktywuje się pierwszy.\n· E.G.O aktywowane tym efektem nie zużywa zasobów E.G.O.\n\n- Do E.G.O „Łzy Skażonej Krwi” stosuje się poniższe efekty\n· Zadawane obrażenia +30%\n· Przed rozpoczęciem ataku: zadawane obrażenia +10% za każdy cel ataku mniej niż Waga Ataku tej Umiejętności",
+      "kr_sha256": "2d0416dba7fb167279bc6655e5789c6fd9dd0f033beb0e8662a5cde714a8c15c",
+      "en_sha256": "96e57bb3db75eaa41812dc567ab7962fe882457ea3aa86e1665603b74de4225d",
+      "origin": "ai"
+    },
+    "dataList[id=YesdragonEnhanceHead].name": {
+      "pl": "Samotny bój - Władca [孑孑單身-君]",
+      "kr_sha256": "e09e55b74cbd2f643c4cb2411cda6b3c1c0dd267f9f4aa241f00ef03f62fead9",
+      "en_sha256": "d39bf0efca56301615cb6e538136444e05dff13eed8da046f579ddc4bda916ae",
+      "origin": "ai"
+    },
+    "dataList[id=YesdragonEnhance].desc": {
+      "pl": "- Maks.: 2\n- Otrzymywane obrażenia -5% za każdy punkt wartości\n\n- Jeżeli ta Tożsamość ma cechy <Wschód> i <Ci, Którzy Służą>:\n· Moc Końcowa Podstawowych Umiejętności ataku +1\n· Przy wartości 2 Podstawowe Umiejętności ataku zadają +20% obrażeń\n\n- Jeżeli ta Tożsamość ma cechy <Wschód> i <Ci, Którzy Władają>:\n· Przy użyciu Podstawowej Umiejętności ataku Licznik Oddechu tej jednostki rośnie o 1\n· Moc Końcowa Podstawowych Umiejętności ataku +(wartość)\n· Przy użyciu Umiejętności 3: Moc Końcowa +(wartość) za każde 2 negatywne efekty na głównym celu (maks. 4)",
+      "kr_sha256": "12d7e087be5a2d61730a067ceb868b21cc1c21e72f2e70b07f550c15f1205ad3",
+      "en_sha256": "441586295d8ecc2b4b612c51937a4e62c2c896d9b3b14f7cad25c72e18d81942",
+      "origin": "ai"
+    },
+    "dataList[id=YesdragonEnhance].name": {
+      "pl": "Smocze Zawłaszczenie [龍取]",
+      "kr_sha256": "5e218c414761918847093ce07c42291e46ae291049ffb59cde7a1d624d80a9dd",
+      "en_sha256": "e9b3ab6462d9e9fe81a6cc5e5fa18752b796357b4068b657dc16605036525986",
+      "origin": "ai"
+    },
+    "dataList[id=YesdragonHarpoon].desc": {
+      "pl": "- Maks.: 1\n- Monety skrajnie lewej Podstawowej Umiejętności ataku na panelu tej jednostki stają się Monetami Niezniszczalnymi\n- Na początku tury zyskuje 3 Wzrosty Poziomu Ataku i 3 Spadki Poziomu Obrony\n- Znika po śmierci lub Odwrocie\n\n- Gdy w tej turze otrzyma obrażenia, które zredukowałyby HP poniżej 1, do końca tej tury HP nie spada poniżej 1, a jednostka wychodzi z Przełamania spowodowanego obrażeniami\nNastępnie do końca tej tury nie ulega Przełamaniu ani nie ginie od obrażeń, a na samym końcu tej tury używa Umiejętności Przebudzenia E.G.O „Łzy Skażonej Krwi”. Po zakończeniu tej Umiejętności usuwa Klin Grzebiący Kwiaty - Wiosna\n\n- Jeżeli na koniec tury otrzymała obrażenia, które zredukowałyby HP poniżej 1, w następnej turze używa Umiejętności Przebudzenia E.G.O „Łzy Skażonej Krwi” zgodnie z Szybkością",
+      "kr_sha256": "1df7f350fb280644df0e006be4d7ac83ebc97d4b4b8b2728de640adc6adf3758",
+      "en_sha256": "fe60ae7931d1f0232f09a9f688c6dc1bf2005e1c84b0f9909e8ef545ba624a03",
+      "origin": "ai"
+    },
+    "dataList[id=YesdragonHarpoon].name": {
+      "pl": "Klin Grzebiący Kwiaty - Wiosna [埋花櫼-春]",
+      "kr_sha256": "c9d88df5c2e5c87c4c1296785bf274332231760b658aac3c08367dbde7615b5d",
+      "en_sha256": "dc8c3e7523adfeeb93b9eecf6560ebe45a52c504bf361b6730e484494568e664",
       "origin": "ai"
     },
     "dataList[id=YesdragonNodie].desc": {

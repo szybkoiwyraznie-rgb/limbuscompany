@@ -1585,7 +1585,7 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 | Słowa kluczowe            | Rozerwanie, Oddech                                                    |
 | Data aktualizacji         | 20250515                                                              |
 
-#### Umiejętność 1 (×3): Wężowy błysk
+#### Umiejętność 1 (×3): Wężowy błysk [巳閃]
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1636,7 +1636,7 @@ Moneta 3: [Przy Trafieniu] Przy 30+ [Oddech] zużywa 10 [Oddech], aby ponownie u
 Moneta 3: [Przy Trafieniu] Nakłada [Obrzęd Śmierci【Jad】]  
 Moneta 3: [Trafienie Krytyczne] Zyskuje 1 [Wężowe Ramię]
 
-#### Umiejętność 3 (×1): Śmiertelna nawała węża
+#### Umiejętność 3 (×1): Śmiertelna nawała węża [絶命巳亂]
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1665,7 +1665,7 @@ Moneta 3: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]
 Moneta 3: [Trafienie Krytyczne] Zmniejsza [Obrzęd Śmierci【Jad】] celu o 1  
 Moneta 3: [Trafienie Krytyczne] Ponownie używa tę monetę 1 raz (2 razy na Umiejętność)
 
-#### Obrona: Kopnięcie z obrotu
+#### Obrona: Kopnięcie z obrotu [反蹴]
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

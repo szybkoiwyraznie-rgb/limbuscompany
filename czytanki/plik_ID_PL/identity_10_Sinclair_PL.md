@@ -2059,7 +2059,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]
 Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Oparzenie]
 
-#### Pasywka bojowa: Kogut bojowy
+#### Pasywka bojowa: Kogut bojowy [鬪鷄]
 
 *od ulepszenia 1*
 
@@ -2070,7 +2070,7 @@ Nie może zostać Przełamana ani spaść poniżej 1 HP z powodu obrażeń [Opar
   
 Zyskuje 3 [Krwawy Płomień [血炎]] w turze, w której Weszła z rezerwy albo Powróciła
 
-#### Pasywka bojowa: Kogut bojowy
+#### Pasywka bojowa: Kogut bojowy [鬪鷄]
 
 *od ulepszenia 2*
 

@@ -1,0 +1,160 @@
+{
+  "entries": {
+    "dataList[id=97112601].behaveDesc": {
+      "pl": "Kto pomoże dziecku?",
+      "kr_sha256": "f6184d9acec811aff7de8d23eb90473284ff0e44ccd97e5bdf34122f6d779934",
+      "en_sha256": "cd23f3709d33fc749ecc6d5aa3811939b669ad94a9f9517aa04f1a071f1f1cb4",
+      "origin": "ai"
+    },
+    "dataList[id=97112601].failureDesc[#0]": {
+      "pl": "Grzesznik {0} próbował namówić dziecko, żeby dołączyło do zabawy, ale chyba wciąż jest zbyt nieśmiałe.\n\nDziecko pomiętosiło w palcach swój żeton do gry…\n\n…i zawstydzone szybko uciekło w boczną uliczkę.",
+      "kr_sha256": "49fd92f688a7888a840751604521db8e37005d8d7c2d1560054a465d18292d86",
+      "en_sha256": "e3ba09b8d8ce41c6d97f29ab6ca9ef19f7d1bb75d77fdfd695f1effae0280caa",
+      "origin": "ai"
+    },
+    "dataList[id=97112601].successDesc[#0]": {
+      "pl": "Grzesznik {0} zaprowadził dziecko bliżej planszy.\n\nDzieci, które bawiły się już wcześniej, wyglądały na nieco spięte, gdy pojawił się obcy dorosły z nieznanym dzieciakiem,\n\nale wkrótce bawiły się razem — i z nowym dzieckiem, i z Grzesznikiem {0}.\n\n“Jutro też przyjdziesz, nie? Widzimy się tu po obiedzie!”\n\n“Pa!”\n\nDługo potem, gdy zabawa się skończyła, dzieci rozeszły się do domów.\n\nGdy z poczuciem dobrze spełnionego obowiązku i my mieliśmy już wracać, dziecko, któremu pomogliśmy, cicho złapało Grzesznika {0} za rękaw.\n\n“…Dzięki. To mój najcenniejszy… Weź go.”",
+      "kr_sha256": "bcfa4ae6092574a0eef7880651934949be922a446a0ef60ea1cf65482f577345",
+      "en_sha256": "2ffab59d2f9c711522a873932858344d1b55f48467a9dcde08a0c4c8e7ffb571",
+      "origin": "ai"
+    },
+    "dataList[id=97112601].title": {
+      "pl": "H Corp.",
+      "kr_sha256": "1958679657aecbb94b8fa51786c01741bff2628a92181664deb3c68665de63a1",
+      "en_sha256": "bd76a3abbcb85aef4c47b885f3556d273fbb830b1cf59fe956fdce38765b713d",
+      "origin": "ai"
+    },
+    "dataList[id=97112701].behaveDesc": {
+      "pl": "Kto zaniesie wachlarz Xichun?",
+      "kr_sha256": "4feddf62d8697dc62d0b5e238280ec93574521895a9451d5c69cd7e0896d9635",
+      "en_sha256": "dfafa1934c299e3852451a28c20c7562936d8011a574d1770d48d1c34f5e71b0",
+      "origin": "ai"
+    },
+    "dataList[id=97112701].failureDesc[#0]": {
+      "pl": "Poszliśmy oddać wachlarz, ale nie zastaliśmy Xichun.\n\nSkoro dopiero co została głową rodu, pewnie nie ma czasu nawet odetchnąć.\n\nOstatecznie, nie spotkawszy jej, zostawiliśmy wachlarz na stole w ogrodzie Nuanxiangwu i odeszliśmy.",
+      "kr_sha256": "1797499f5a9684ca690f1c73683af0c798fa8dff5722d1531b093f6b6c0a1b87",
+      "en_sha256": "70c4720594771f6068b1237091a76ba9f7474eb936cf50a3a29bdac677c7a304",
+      "origin": "ai"
+    },
+    "dataList[id=97112701].successDesc[#0]": {
+      "pl": "“Przecież mój jest tutaj.”\n\nNo tak… Przedstawicielka Skrzydła raczej nie gubi broni na ulicy.\n\n“Wygląda dokładnie tak samo. Pewnie to jakaś podróbka.”\n\n“No proszę, jak ktoś jest przedstawicielem Skrzydła, to od razu wyznacza modę~”\n\n“Podobno odkąd panienka została głową rodu, na targu zabrakło czerwonego materiału.”\n\n“Ekhm… Co za bzdury.”\n\nGdy rozłożyliśmy go obok wachlarza Xichun, w szczegółach — wyważeniu czy zawieszce — widać było wyraźne różnice.\n\n“Hm… Ale to nie jest tandeta, która tylko udaje z wierzchu. Żeberka są z całkiem mocnego materiału, a jedwab też niezłej jakości.”\n\n“Weź go. To całkiem dobry wachlarz.”",
+      "kr_sha256": "5fcc041c1660a3899bf0ad0ace41419deacc8bd0803ad96cc3d70a353c1acbf0",
+      "en_sha256": "a62a718fbdb95ba5afd75285444505f4bf45619bc62725b13d32d3247f99036f",
+      "origin": "ai"
+    },
+    "dataList[id=97112701].title": {
+      "pl": "Jia Xichun",
+      "kr_sha256": "63aa4b10918084a2b8d516e742d6722fa47f4ac98e67a1eb10dd73a061de9995",
+      "en_sha256": "6383cb51f0bb0b5faa0a0db4df1e7015ebecce11ed6cc9471c61111a8108b140",
+      "origin": "ai"
+    },
+    "dataList[id=97112801].behaveDesc": {
+      "pl": "Kto pójdzie na czele?",
+      "kr_sha256": "773a0a0ee6505914cc569176d86a855d9beca06c0f3fd23cf781c35aad638277",
+      "en_sha256": "0e64dcc0f5f04d38012a6fbafc71e446a1c25216fcc4dd99b98a0b5f67a9e7a2",
+      "origin": "ai"
+    },
+    "dataList[id=97112801].failureDesc[#0]": {
+      "pl": "Z Grzesznikiem {0} na czele rzuciliśmy się do walki, żeby pomóc stadu Heishou z Gałęzi Wu.\n\nAle w oczach koni to właśnie my wyglądaliśmy na drogę ucieczki — nagle zawróciły i ruszyły na nas.\n\n“Chwila! My jesteśmy…!”\n\nPróbowaliśmy w pośpiechu uskoczyć, ale kopyta stratowały wszystkich Grzeszników, a gdy oprzytomniałem, Grzesznik {0}, który szedł na czele, był już zmiażdżony — nie zdążył nawet uskoczyć.",
+      "kr_sha256": "7903a19ad3a64fe0b1dcbde336cc15391d5e4999190ac161f7594014842ef534",
+      "en_sha256": "392deaa8f4a9fdf09ca11d92e610885ab01e02afe2fbc3ea54365f28f942e657",
+      "origin": "ai"
+    },
+    "dataList[id=97112801].successDesc[#0]": {
+      "pl": "Z Grzesznikiem {0} na czele rzuciliśmy się do walki, żeby pomóc stadu Heishou z Gałęzi Wu.\n\nGdy przegoniliśmy węże i wróciliśmy, koń, który prosił nas o pomoc, już nie żył — trucizna rozeszła się zbyt głęboko.\n\n“…Dziękuję za pomoc. Gdyby nie wy, wszyscy podzielilibyśmy jego los.”\n\nTen, który wyglądał na przodownika, zdjął z martwego konia maskę i podał ją nam.\n\n“Weźcie ją. On też by tego chciał.”",
+      "kr_sha256": "afcab300770f26002d5cafcb9ebf431ffb52e6055a61729f95b6314f1902c8cb",
+      "en_sha256": "8ac9a7d462c87e2d46cb1da2c0a54ddba1f9d9f45d0ee250b669b246a9fc0069",
+      "origin": "ai"
+    },
+    "dataList[id=97112801].title": {
+      "pl": "Wataha Heishou - Gałąź Wu",
+      "kr_sha256": "a65af0fbf09d9bad2570922b86926ba91ec2c88b418833bfbfb37f7701dcc9f9",
+      "en_sha256": "af144fe6841184b3d96604f01429973f3872f8199726736495348733fea7720a",
+      "origin": "ai"
+    },
+    "dataList[id=97112901].behaveDesc": {
+      "pl": "Kto odmówi?",
+      "kr_sha256": "b5e3cb9b4cb8d69a37b350822f68f6ff80c3fa3d387d4fd9b8a63094f0d5c214",
+      "en_sha256": "30ed8a3f0ec572a4a3db6f6c8ac3737b3c06bd4e686e5081b5a58b324fe5bfd1",
+      "origin": "ai"
+    },
+    "dataList[id=97112901].failureDesc[#0]": {
+      "pl": "Grzesznik {0} odmówił, mówiąc, że nie przełknie tej pigułki.\n\n“Nie… przełkniesz, tak?”\n\nHeishou spojrzał na nas i uniósł shemao…\n\n…po czym wyrzucił Wężowe Ramię pod kątem, którego nikt się nie spodziewał.\n\n“Szczury nam się zakradły.”",
+      "kr_sha256": "661cc4fd7cee1fc23fedb99b7512039f795d9a6a0f5394639d1ad7d8538d1094",
+      "en_sha256": "6ad5e9fa34c49044bad236fb4ed0d76f5539205b0cc6ca1274679fffedf0d15a",
+      "origin": "ai"
+    },
+    "dataList[id=97112901].successDesc[#0]": {
+      "pl": "Grzesznik {0} stanowczo odmówił — tej pigułki nie wolno połykać.\n\n“Nie wolno, tak?”\n\nHeishou spojrzał na nas i uniósł shemao…\n\n…po czym schował je za plecy.\n\n“No cóż, widać porządnie was wyszkolili, zanim was tu przysłali.”\n\n“Do zobaczenia w terenie.”\n\nZ chłodnym uśmieszkiem podał nam szal i odszedł.",
+      "kr_sha256": "b803243a1ce6269485249b895eea6885ffa8cd17359400ae22db112daf6a724c",
+      "en_sha256": "fddb351079cffbd8a228ed2cf285a92e25c143f56b32343698a61de091ee59e0",
+      "origin": "ai"
+    },
+    "dataList[id=97112901].title": {
+      "pl": "Wataha Heishou - Gałąź Si",
+      "kr_sha256": "474ea3fa2bdbd6dab14c5be4b1c36b138c168af2eaef19624c53cbbf6a9679be",
+      "en_sha256": "b254fd115fbfd14892aa1165f82308ab6296ee38e1f8e5a9ec35e06b0c97e947",
+      "origin": "ai"
+    },
+    "dataList[id=97113001].behaveDesc": {
+      "pl": "Kto spróbuje zastosować nauki?",
+      "kr_sha256": "5e58ac0a7aa81cbd08907867e1bb9902807b9d493f24589332af939a67fa9091",
+      "en_sha256": "1c87b3c8004135827679947b3f7fdc05af4796352340e96349eb18c3257ad92f",
+      "origin": "ai"
+    },
+    "dataList[id=97113001].failureDesc[#0]": {
+      "pl": "Wygląda na to, że wciąż za mało ćwiczyliśmy, by wiernie podążać za naukami.\n\nTrzeba się bardziej przyłożyć.",
+      "kr_sha256": "51445acd3e7c52626c3ec00b3c51e3dd75f72d9a1c2389b0f195727aa692b7e4",
+      "en_sha256": "b305a6ed24d2e4f9ee75255a60838141dc2c379424a05271ae925b4e601ba844",
+      "origin": "ai"
+    },
+    "dataList[id=97113001].title": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni - Początek",
+      "kr_sha256": "a82818fd93a996fff18257ddb0296d72938f09d69bf1391a5e33abfd1cc3b0ca",
+      "en_sha256": "c3b1042fa65e8b36245ab244d670b21d43583089222a8c28bba062452da7f6d6",
+      "origin": "ai"
+    },
+    "dataList[id=97113003].behaveDesc": {
+      "pl": "Kto spróbuje zastosować nauki?",
+      "kr_sha256": "5e58ac0a7aa81cbd08907867e1bb9902807b9d493f24589332af939a67fa9091",
+      "en_sha256": "1c87b3c8004135827679947b3f7fdc05af4796352340e96349eb18c3257ad92f",
+      "origin": "ai"
+    },
+    "dataList[id=97113003].failureDesc[#0]": {
+      "pl": "Dźwięk udało się wymazać, ale by zapomnieć o formie, wciąż trzeba więcej ćwiczyć.\n\nTrzeba się bardziej przyłożyć.",
+      "kr_sha256": "d59a4769499a8788c8d6c0acb622521ed694e6fc941ee0e7d969c12764bf7008",
+      "en_sha256": "e5b9163c1fd01bafab8dac4a7cd332d4f10ee94fa4cb51e5120162b0f0df5854",
+      "origin": "ai"
+    },
+    "dataList[id=97113003].title": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni - Bez formy",
+      "kr_sha256": "ea0be80c5a890676eb9fe760668827c3e354a53c6cfb7a088f476b04f713d804",
+      "en_sha256": "655df6c908aa2836b3efa7e6a38f8d6f82d2a0fb69dbde038f250d2b9484a3f0",
+      "origin": "ai"
+    },
+    "dataList[id=97113005].behaveDesc": {
+      "pl": "Kto spróbuje zastosować nauki?",
+      "kr_sha256": "5e58ac0a7aa81cbd08907867e1bb9902807b9d493f24589332af939a67fa9091",
+      "en_sha256": "1c87b3c8004135827679947b3f7fdc05af4796352340e96349eb18c3257ad92f",
+      "origin": "ai"
+    },
+    "dataList[id=97113005].failureDesc[#0]": {
+      "pl": "Dźwięk wymazany, forma zapomniana, ale myśli w sercu wciąż się nie uciszyły.\n\nTrzeba się bardziej przyłożyć.",
+      "kr_sha256": "925d240f11d4afa04f4f71e2c05144f9901a83e08f7cebb41333b86ca0028f70",
+      "en_sha256": "53f8caba027ee8148027f3a9b3185376c396066d74bb19f71e4408bca64206a6",
+      "origin": "ai"
+    },
+    "dataList[id=97113005].successDesc[#0]": {
+      "pl": "Wszystko spływa z mętnym nurtem, który kłębi się w sercu.\n\nMyśli wirują, potem cichną, powoli opadają na dno i znikają.\n\nZ opróżnionego serca czerpiemy brak myśli i nalewamy go do bukłaka.\n\nPrzypomina nam się on — ten, który w towarzystwie wina czekał na świt.",
+      "kr_sha256": "de3ecd76e757d2d1326f0eb3edad848e5f6c0d3c3602961e9b9bf0d9c7224812",
+      "en_sha256": "80fbc957d2507e7328c4eb14cb287e66b4bd39dae33b998db73f94df5acaa4d5",
+      "origin": "ai"
+    },
+    "dataList[id=97113005].title": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni - Bez myśli",
+      "kr_sha256": "878ff0352328c859e59714eacccbd26a30d79bea36315a5b60e0909105bca512",
+      "en_sha256": "00010984441bb2e870d3a49a0472d0b0e0fedf1ff9fc87de7c865d2079ea853d",
+      "origin": "ai"
+    }
+  }
+}

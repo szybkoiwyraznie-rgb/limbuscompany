@@ -1590,7 +1590,7 @@ Moneta 3: [Przy Trafieniu] Przy 30+ [Oddech] zużywa 10 [Oddech], aby ponownie u
 Moneta 3: [Przy Trafieniu] Nakłada [Obrzęd Śmierci【Jad】]  
 Moneta 3: [Trafienie Krytyczne] Zyskuje 1 [Wężowe Ramię]
 
-#### Umiejętność 3 (×1): Przebijające ramię wężowych nożyc
+#### Umiejętność 3 (×1): Przebijające ramię wężowych nożyc [絶巳捥徹]
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1618,7 +1618,7 @@ Moneta 1: [Trafienie Krytyczne] Zużywa 3 [Obrzęd Śmierci【Jad】] celu
 Moneta 1: [Trafienie Krytyczne] Zwiększa Licznik [Rozerwanie] o 2  
 Moneta 1: [Przy Trafieniu] Nakłada [Obrzęd Śmierci【Jad】]
 
-#### Obrona: Kopnięcie z obrotu
+#### Obrona: Kopnięcie z obrotu [反蹴]
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

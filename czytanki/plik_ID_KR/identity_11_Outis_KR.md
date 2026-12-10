@@ -1541,7 +1541,7 @@ Moneta 1: [적중시] [출혈] 횟수 1 부여
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20250320                                         |
 
-#### Umiejętność 1 (×3): 순보
+#### Umiejętność 1 (×3): 순보[瞬步]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1563,7 +1563,7 @@ Moneta 1: [적중시] [파열] 1 부여
 Moneta 2: [적중시] [파열] 1 부여  
 Moneta 2: [적중시] 자신의 속도가 10 이상이면, 코인 1회 재사용 (스킬당 1회)
 
-#### Umiejętność 2 (×2): 척살
+#### Umiejętność 2 (×2): 척살[刺殺]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1588,7 +1588,7 @@ Moneta 1: [적중시] 다음 턴에 [신속] 1 얻음 (턴 당 2회)
 Moneta 2: 자신의 속도가 10 이상이면, 피해량 +30%  
 Moneta 2: [적중시] [파열] 횟수 1 증가
 
-#### Umiejętność 3 (×1): 각주살검
+#### Umiejętność 3 (×1): 각주살검[刻呪殺劍]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |

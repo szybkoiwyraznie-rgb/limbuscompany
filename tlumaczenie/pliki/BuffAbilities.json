@@ -228,6 +228,12 @@
       "en_sha256": "3c00c3befe86bf16c9e13f3854c621dc3dc19cdeb089ef5b060f7c24cf29c9a6",
       "origin": "ai"
     },
+    "dataList[id=Heishou10516].desc": {
+      "pl": "Wataha Heishou - Przodownik Gałęzi Si Meursault: Moc Końcowa Podstawowych Umiejętności +2; po wydaniu Czcigodnego Rozkazu sojuszniczej Tożsamości z <H Corp.> nakłada 2 Wzrostu Obrażeń; gdy sojusznicza Tożsamość z <H Corp.> wejdzie przez Wejście Rezerwy lub Powrót, nakłada 2 Wzrostu Obrażeń",
+      "kr_sha256": "8ee3ce0f81d5b828cce3b009434d56a3238ed708b47109df11a4ebcf6553f44c",
+      "en_sha256": "72d0181e24ff302e9f48993cf0e69e9121e862bdbcfff86308b997d174cb3740",
+      "origin": "ai"
+    },
     "dataList[id=Heishou10714].desc": {
       "pl": "Wataha Heishou - Przodownik Gałęzi You Heathcliff: zadaje obrażenia Gniewu równe 5% obrażeń Obżarstwa zadanych Umiejętnościami bazowymi",
       "kr_sha256": "7e0ba27b809abefe4ef21fb8ae95701a0c566a48c37a0f8f7e13591208c8560c",

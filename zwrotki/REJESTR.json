@@ -132,7 +132,8 @@
    "sciezki": [
     "zwrotki/ai/K03_nomenklatura_tlumacza"
    ],
-   "opis": "Korekta (E-090): nomenklatura Tłumacza ze stanu pracy (stan_pracy.zip, seria R1 z 30.11: nazwy Tożsamości i E.G.O, umiejętności, pasywek; 882 adresy AI) — teksty Tłumacza przepisane dosłownie przez tools/zwrotka_ze_stanu_pracy.py. Pochodzenie AI do czasu oficjalnej dostawy LC_PL*."
+   "opis": "Korekta (E-090): nomenklatura Tłumacza ze stanu pracy (stan_pracy.zip, seria R1 z 30.11: nazwy Tożsamości i E.G.O, umiejętności, pasywek; 882 adresy AI) — teksty Tłumacza przepisane dosłownie przez tools/zwrotka_ze_stanu_pracy.py. Pochodzenie AI do czasu oficjalnej dostawy LC_PL*.",
+   "starszy_pakiet": true
   },
   {
    "id": "K04",
@@ -140,7 +141,8 @@
    "sciezki": [
     "zwrotki/ai/K04_artefakty_etykiet"
    ],
-   "opis": "Korekta (E-090): 1587 adresów AI z przeciekiem etykiet elementów pakietu na początku tekstu („— nazwa] ”, „— opis] ”, „(ulepszenie N) — moneta N, efekt N — opis] ”), widocznym w grze od rekonstrukcji R01 — usunięte przez tools/korekta_ai.py artefakty."
+   "opis": "Korekta (E-090): 1587 adresów AI z przeciekiem etykiet elementów pakietu na początku tekstu („— nazwa] ”, „— opis] ”, „(ulepszenie N) — moneta N, efekt N — opis] ”), widocznym w grze od rekonstrukcji R01 — usunięte przez tools/korekta_ai.py artefakty.",
+   "starszy_pakiet": true
   },
   {
    "id": "K05",
@@ -248,7 +250,8 @@
    "sciezki": [
     "zwrotki/ai/K14_nazwy_jednostek"
    ],
-   "opis": "Korekta (E-104): angielskie nazwy jednostek, części, Anomalii i Umiejętności w tekstach AI (pasywki, umiejętności, przewodniki, wydarzenia, dymki walki) zastąpione polskimi formami z nazw jednostek/Umiejętności, odmienionymi w kontekście (np. Candle of Retribution → Świeca Kary, Tanned Prisoner → Wygarbowany Więzień, The Warden → Strażnik, Wedge Office → Biuro Klina, Pink Shoes → Różowe Buciki). Zasada Właściciela: KR fonetyczny zapis angielskiego → zostaje EN (Lobotomy E.G.O, Sous Chef, Punishing Burnishing Finishing, Single Kick, Violet~ Breaking Slam! — trzy ostatnie przywrócone z polskich form AI); KR znaczeniowy → polski (także nazwy łacińskie/włoskie/hiszpańskie z KR znaczeniowym). Tytuły utworów LobbyBGM bez zmian. 462 adresy. Tabela paczki_ai/K14_nazwy_jednostek.tsv, tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
+   "opis": "Korekta (E-104): angielskie nazwy jednostek, części, Anomalii i Umiejętności w tekstach AI (pasywki, umiejętności, przewodniki, wydarzenia, dymki walki) zastąpione polskimi formami z nazw jednostek/Umiejętności, odmienionymi w kontekście (np. Candle of Retribution → Świeca Kary, Tanned Prisoner → Wygarbowany Więzień, The Warden → Strażnik, Wedge Office → Biuro Klina, Pink Shoes → Różowe Buciki). Zasada Właściciela: KR fonetyczny zapis angielskiego → zostaje EN (Lobotomy E.G.O, Sous Chef, Punishing Burnishing Finishing, Single Kick, Violet~ Breaking Slam! — trzy ostatnie przywrócone z polskich form AI); KR znaczeniowy → polski (także nazwy łacińskie/włoskie/hiszpańskie z KR znaczeniowym). Tytuły utworów LobbyBGM bez zmian. 462 adresy. Tabela paczki_ai/K14_nazwy_jednostek.tsv, tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai.",
+   "starszy_pakiet": true
   },
   {
    "id": "K15",
@@ -282,7 +285,8 @@
    "sciezki": [
     "zwrotki/ai/B04_aktualizacja_27030324"
    ],
-   "opis": "Aktualizacja gry do buildu Steam 27030324 (E-111): przekład AI (z KR, wg kanonu Tłumacza i SŁOWNIKA) nowych i zmienionych tekstów bez wpisu w magazynie — Konstrukcja Schematów (LimtochessUI, SchemaCraftChoice: zakończenie z Le Rouge), boss Dyrektorka Marki Le Rouge (Enemies/Passives/Skills/Bufs/BattleKeywords -schema), MainUIText, SelectDUI, UiSkin, MirrorDungeonRentalName, Passives_Abnormality_Refraction6 955301, Passives 600201/600508 (nowy próg Poczytalności -15). BattleSpeechBubbleDlg battle_s3_10910_1_1-02 (nowy identyfikator zamiast -01) z brzmieniem Tłumacza. Eksport tools/export_zwrotka_ai.py --tryb puste zawężony do adresów zmienionych w 27030324. Wpisy origin: ai; Tłumacz dostaje te same pozycje w pakiecie przyrostowym."
+   "opis": "Aktualizacja gry do buildu Steam 27030324 (E-111): przekład AI (z KR, wg kanonu Tłumacza i SŁOWNIKA) nowych i zmienionych tekstów bez wpisu w magazynie — Konstrukcja Schematów (LimtochessUI, SchemaCraftChoice: zakończenie z Le Rouge), boss Dyrektorka Marki Le Rouge (Enemies/Passives/Skills/Bufs/BattleKeywords -schema), MainUIText, SelectDUI, UiSkin, MirrorDungeonRentalName, Passives_Abnormality_Refraction6 955301, Passives 600201/600508 (nowy próg Poczytalności -15). BattleSpeechBubbleDlg battle_s3_10910_1_1-02 (nowy identyfikator zamiast -01) z brzmieniem Tłumacza. Eksport tools/export_zwrotka_ai.py --tryb puste zawężony do adresów zmienionych w 27030324. Wpisy origin: ai; Tłumacz dostaje te same pozycje w pakiecie przyrostowym.",
+   "starszy_pakiet": true
   },
   {
    "id": "K18",
@@ -290,7 +294,8 @@
    "sciezki": [
     "zwrotki/ai/K18_zgodnosc_z_LC_PL7"
    ],
-   "opis": "Korekta (E-113): teksty AI ujednolicone z formami Tłumacza po LC_PL7 (polecenie Właściciela 5.12.2026: „tak, ujednolić co trzeba z wersją tłumacza”) — tytuły Tożsamości z Personalities (Tłumacz) i nazwy w tekstach AI: szyk „Południowa/Wschodnia/Zachodnia/Północna Sekcja N Stowarzyszenia X”, Kamerdyner(ka)/Główny kamerdyner → Butler/Chief Butler, Wichrowe Wzgórza → Wuthering Heights, Martwe Króliki → Dead Rabbits, Piraci Podwójnego Haka → Piraci Dwóch Haków, Pierwszy oficer → Zastępca kapitana, Salsu → Zabójca Rodu Ostrza, Rep → Szef/Szefowa, Kapitan → Wicedowódca Klanu Kurokumo, Adept → Przodownik Gałęzi (Wataha Heishou), Biura Kropki/Trzonowca/Ognistej Pięści, Warsztatu Różanego Klucza → nazwy nieodmienne jak u Tłumacza, Diewiat' → Devyat', La Manchalandy → La Manchalandu, Cyruliczka/Kapelan → Balwierz/Proboszcz, „… Serdecznego/Środkowego” → „… Palca”, angielskie resztki Domu Pająków (The Ring Nursefather, Apprentice, Ringu, Fauvist Student of the Ring) → Ojciec / Uczeń / Student … Serdecznego Palca; terminy: 지휘팀 팀장 Kapitan Zespołu Dowodzenia → Szef Zespołu Kontroli, Singularność → Osobliwość, pociąg WARP → Warp, 인격 osobowość → Tożsamość, Ryośu → Ryōshū, Próba Bursztynowego Świtu (여명), Zielony Świt. Interpunkcja i styl bez zmian; formy „Ojciec X” / „Uczeń X” i żeńskie formy tego samego słowa zostają, przy kobiecie forma żeńska słowa Tłumacza (Agentka porządkowa, Szefowa porządkowych, Poborczyni siłowa). 361 adresów w 65 plikach. Tabela paczki_ai/K18_spojnosc_reczne.tsv (ręczna, 113 reguł), tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai."
+   "opis": "Korekta (E-113): teksty AI ujednolicone z formami Tłumacza po LC_PL7 (polecenie Właściciela 5.12.2026: „tak, ujednolić co trzeba z wersją tłumacza”) — tytuły Tożsamości z Personalities (Tłumacz) i nazwy w tekstach AI: szyk „Południowa/Wschodnia/Zachodnia/Północna Sekcja N Stowarzyszenia X”, Kamerdyner(ka)/Główny kamerdyner → Butler/Chief Butler, Wichrowe Wzgórza → Wuthering Heights, Martwe Króliki → Dead Rabbits, Piraci Podwójnego Haka → Piraci Dwóch Haków, Pierwszy oficer → Zastępca kapitana, Salsu → Zabójca Rodu Ostrza, Rep → Szef/Szefowa, Kapitan → Wicedowódca Klanu Kurokumo, Adept → Przodownik Gałęzi (Wataha Heishou), Biura Kropki/Trzonowca/Ognistej Pięści, Warsztatu Różanego Klucza → nazwy nieodmienne jak u Tłumacza, Diewiat' → Devyat', La Manchalandy → La Manchalandu, Cyruliczka/Kapelan → Balwierz/Proboszcz, „… Serdecznego/Środkowego” → „… Palca”, angielskie resztki Domu Pająków (The Ring Nursefather, Apprentice, Ringu, Fauvist Student of the Ring) → Ojciec / Uczeń / Student … Serdecznego Palca; terminy: 지휘팀 팀장 Kapitan Zespołu Dowodzenia → Szef Zespołu Kontroli, Singularność → Osobliwość, pociąg WARP → Warp, 인격 osobowość → Tożsamość, Ryośu → Ryōshū, Próba Bursztynowego Świtu (여명), Zielony Świt. Interpunkcja i styl bez zmian; formy „Ojciec X” / „Uczeń X” i żeńskie formy tego samego słowa zostają, przy kobiecie forma żeńska słowa Tłumacza (Agentka porządkowa, Szefowa porządkowych, Poborczyni siłowa). 361 adresów w 65 plikach. Tabela paczki_ai/K18_spojnosc_reczne.tsv (ręczna, 113 reguł), tools/korekta_ai.py podmiany (tylko origin: ai). Wpisy zostają origin: ai.",
+   "starszy_pakiet": true
   },
   {
    "id": "K19",
@@ -314,7 +319,8 @@
    "sciezki": [
     "zwrotki/ai/K21_tagi_tozsamosci"
    ],
-   "opis": "Korekta (E-117): tagi Tożsamości (UnitKeyword) i odwołania do nich w tekstach AI w formach Tłumacza — 혈귀 Krwiopijca (zamiast Krwiożerca), 권속 krewniak (zamiast Pokrewny), Środkowy/Serdeczny Palec, Biuro Hak, Gwiazda Mądrości Ziemi, Pełnomocnik wyroczni, Dawne G Corp., Pequod, Sprzęt E.G.O (72 wpisy; tabela `paczki_ai/K21_tagi_tozsamosci.tsv`, `tools/korekta_ai.py podmiany`)."
+   "opis": "Korekta (E-117): tagi Tożsamości (UnitKeyword) i odwołania do nich w tekstach AI w formach Tłumacza — 혈귀 Krwiopijca (zamiast Krwiożerca), 권속 krewniak (zamiast Pokrewny), Środkowy/Serdeczny Palec, Biuro Hak, Gwiazda Mądrości Ziemi, Pełnomocnik wyroczni, Dawne G Corp., Pequod, Sprzęt E.G.O (72 wpisy; tabela `paczki_ai/K21_tagi_tozsamosci.tsv`, `tools/korekta_ai.py podmiany`).",
+   "starszy_pakiet": true
   },
   {
    "id": "K22",
@@ -331,6 +337,22 @@
     "zwrotki/ai/K23_krwiopijcy"
    ],
    "opis": "Korekta (E-119, decyzja Właściciela): angielskie Bloodfiend / Kindred / Bloodbag w tekstach AI w formach Tłumacza — Krwiopijca (혈귀), krewniak / krewniaczka (권속), Bukłak Krwi (피주머니; także „Wornik Krwi”), z ręczną odmianą; 피바구니 „Bloodbaskets” → „Koszyki Krwi” (gra słów) — 14 wpisów: przewodnik Anomalii (Canto VII, Warp Express), pasywki wrogów (tabela `paczki_ai/K23_krwiopijcy_z_LC_PL9.tsv`, `tools/korekta_ai.py podmiany`)."
+  },
+  {
+   "id": "B05",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/B05_aktualizacja_27283367"
+   ],
+   "opis": "Aktualizacja gry do buildu Steam 27283367 (E-120): przekład AI (z KR, wg kanonu Tłumacza i SŁOWNIKA) nowych i zmienionych tekstów spoza StoryData — powtórka wydarzenia Wiosenne szlify (*-cultivation-re, EGOgift_cultivation-BokGak, samouczki), ProjectGSSpeech (Xichun i Sinclair), Lustro 8 (Skills_Abnormality_Mirror8*), Tożsamości Meursault „Wataha Heishou - Przodownik Gałęzi Si” (10516) i Sinclair „Nocny Wędrowiec Pijanej Dłoni” (11018) z umiejętnościami, pasywkami, E.G.O i słowami kluczowymi, LimtochessUI, StoryTheaterDanteNote(Detail)_14, Announcer_Nightdrift_61, przekreślone cechy UnitKeyword. 61 wpisów Tłumacza, którym gra dopisała tylko hanja, dostaje jego brzmienie + [漢字]; pozycje z identycznym KR — brzmienie z magazynu (Tłumacz przed AI). Eksport tools/export_zwrotka_ai.py --tryb puste zawężony do adresów zmienionych w 27283367 (bez StoryData i PersonalityVoiceDlg — O-08). Robocze przekłady: paczki_ai/B05_robocze/. Wpisy origin: ai; Tłumacz dostaje te same pozycje w pakiecie przyrostowym."
+  },
+  {
+   "id": "K24",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K24_mowcy_ID_27283367"
+   ],
+   "opis": "Słownik mówców i tytułów dla nowych historii Tożsamości z buildu 27283367 (E-120; wyjątek od D-13 z E-114): 3 imiona mówców (늙은 집사 Stary kamerdyner — 집사 jak u Tłumacza „kamerdyner”, 사대정 Shi Dazhen — wzorem Shi Huazhen / Shi Sijing, 가람대 대원 Strażnik Jialan) i 3 tytuły (취수야객 Nocny Wędrowiec Pijanej Dłoni — forma Tłumacza, 흑수 - 사 필두 Wataha Heishou - Przodownik Gałęzi Si — wzorem tytułów Tłumacza, 가람대 Straż Jialan). Pochodzenie ai — każdy wpis Tłumacza ma pierwszeństwo."
   }
  ]
 }

@@ -366,6 +366,12 @@
       "en_sha256": "005ceaec6754c77c13bac49cd3c5576eebf24618d798d955aa823336f42d280f",
       "origin": "ai"
     },
+    "dataList[id=1130].name": {
+      "pl": "Wiosenne szlify BokGak",
+      "kr_sha256": "96d9c36bdd009de0045f152473ce8691d59d5da8eab1429a02f036aacfbf23e7",
+      "en_sha256": "7bff68bf9203affbeb9b51da800b71e9d08bf002625ab49944ff5e286655efc8",
+      "origin": "ai"
+    },
     "dataList[id=1201].name": {
       "pl": "Tnący i Siekący",
       "kr_sha256": "b80d877ca4738ddd6e65f8d5f115d10b840ec34d5e5df9d00d6579fea5cdca86",
@@ -730,6 +736,36 @@
       "pl": "Sen Nocy Wiosennej 2",
       "kr_sha256": "e5e500ac054f2286512fe176b23c09e179895a12348e5b1ce5f590c5f0099707",
       "en_sha256": "736d41ab30981e4f970cdca4e96063007fbec5fccb26f886a68690290eeb1c2c",
+      "origin": "ai"
+    },
+    "dataList[id=1525].name": {
+      "pl": "Linia 6 — Skażenie",
+      "kr_sha256": "8783cb2ae65a2f0d963cb74de2ad9b202d66af955cf8bdac8261f13c3333fd02",
+      "en_sha256": "f31e332d483d96ea4e4c6a65b169a155ddb210baf48afd477e8bd4eff8635595",
+      "origin": "ai"
+    },
+    "dataList[id=1526].name": {
+      "pl": "Linia 6 — Wspomnienie",
+      "kr_sha256": "8efa325f90d1eea5673006acd88c149a244bb11b80b9c6b9ffce3803365c0e7a",
+      "en_sha256": "57aeda76586c2c175a5cb42b6237a1faa1b7e557b3fa6e86a8785b6beca12ffd",
+      "origin": "ai"
+    },
+    "dataList[id=1527].name": {
+      "pl": "Linia 6 — Miłość i nienawiść",
+      "kr_sha256": "43f25760c1c8d90fec0ff58fc4684df117069cbf0a8fcc9c4aeb1d0e8615a513",
+      "en_sha256": "cb6250944ad9da176828e0c2131f761b83897f72cd5e3949d14997b20a538ca1",
+      "origin": "ai"
+    },
+    "dataList[id=1528].name": {
+      "pl": "Linia 2 — Stacja Końcowa",
+      "kr_sha256": "8e55bdbd2b1a552b44fabc482c2b127bd57ecb97803cc3aa48a2d82b76492ef5",
+      "en_sha256": "5cdb67fe7a0926097d656983bc0bbbcfaa951d72114338e7e5295c9f6a70c896",
+      "origin": "ai"
+    },
+    "dataList[id=1529].name": {
+      "pl": "Difficult Customers",
+      "kr_sha256": "6810d6c6fac5df7ce3b4164237577064ba646103bd1a511479313734973cd3dd",
+      "en_sha256": "073d78a365724cbae0f15cc8b73d8b847c180c28cd2b2f1437ddbd3114265c83",
       "origin": "ai"
     },
     "dataList[id=3001].name": {

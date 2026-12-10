@@ -67,9 +67,9 @@
       "en_sha256": "90750fb8cf15e330cd17981a072538dc2e5c2d9022eef42c7a2d082329652225"
     },
     "dataList[id=854001].desc": {
-      "pl": "gdy ta jednostka zostaje pokonana, pokonująca ją jednostka zyskuje 2 Pośpiechu w następnej turze.\nwszystkie Części Błędnego Lisa otrzymują 2 Spętania.\nnakłada 1 Odłamki Parasola na Błędnego Lisa.",
-      "kr_sha256": "70391ebd9889ed384d40173be7c1bf99c4d9ee38ce984cf30d87df7dbc852f2a",
-      "en_sha256": "ae4a9f5066bfd273e629f4589fb3adc909d4f815337bf05b03df1ef48a7755b4",
+      "pl": "Gdy ta jednostka zostanie pokonana przez Tożsamość, pokonująca ją postać zyskuje 2 Pośpiechu w następnej turze.\nW następnej turze wszystkie części Błędnego Lisa otrzymują 2 Spętania i 1 Odłamki Parasola.",
+      "kr_sha256": "11346646a17e2789eb26a8a323f24a76d7d2790dedd82ac305ca241ae1f1b0da",
+      "en_sha256": "83bf8df678570a26bcf62563b9bb7e1d7fb61eed0be926a7ea0eb15a996e9857",
       "origin": "ai"
     },
     "dataList[id=854001].name": {

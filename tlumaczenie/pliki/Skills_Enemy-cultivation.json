@@ -71,9 +71,9 @@
       "origin": "ai"
     },
     "dataList[id=9021503].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] nakłada [BurstPoison] w następnej turze",
-      "kr_sha256": "a47b8481312ca07172662cd417caf8efad651e15bf2b3880a8f2b838abf73772",
-      "en_sha256": "17fe300ada2276046c95ba3bf3de3c4430daad248e804161d9f876b956b2a2ff",
+      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]",
+      "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c",
       "origin": "ai"
     },
     "dataList[id=9021503].levelList[level=1].desc": {
@@ -163,9 +163,9 @@
       "origin": "ai"
     },
     "dataList[id=9021603].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] nakłada [BurstPoison] w następnej turze (1 raz na Umiejętność)",
-      "kr_sha256": "dd21700d6c013948b1ff455f42bddf65343681bfaef0821d4047f395e16bc27a",
-      "en_sha256": "c9ae4a8c111dc54683643f77b925ebab777030e6e98f05957169ea12306d95f9",
+      "pl": "[OnSucceedAttack] nakłada [BurstPoison] (raz na Umiejętność)",
+      "kr_sha256": "91719c9ec61ee00db04c8183dbfb5a1914cbafc34c009d6f91cbfef14680b5a0",
+      "en_sha256": "951aa733b53ca45232b97f45052080e0f8bad1d797a0d249ca85459bed92c126",
       "origin": "ai"
     },
     "dataList[id=9021603].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
@@ -286,8 +286,8 @@
       "origin": "ai"
     },
     "dataList[id=9102302].levelList[level=1].desc": {
-      "pl": "[WhenUse] Moc Monety +1 za każde 8 (suma [Breath] jednostki i [Burst] celu) (maks. 3)\n[BeforeAttack] jeżeli jednostka ma [SnakeStance], Waga Ataku +2\n- staje się Umiejętnością [WideAreaRampage].\n- przy atakowaniu tego samego celu, jeżeli cel ma 2 lub mniej Liczników [Burst], nakłada +1 Licznika [Burst] i zużywa 1 [BurstPoison]\n[WinDuel] nakłada +1 Licznika [Burst] wszystkim celom",
-      "kr_sha256": "0309ba5f56e0e73aad730425f26e35794292feed684ca4a4079c5a093f079152",
+      "pl": "[WhenUse] Moc Monet +1 za każde 8 (suma [Breath] jednostki i [Burst] celu) (maks. 3)\n[BeforeAttack] jeżeli jednostka ma [SnakeStance], Waga Ataku +2\n- staje się Umiejętnością [WideAreaRampage].\n- przy atakowaniu tego samego celu, jeżeli cel ma 1 lub mniej Licznika [Burst], Licznik [Burst] rośnie o 1 i zużywa 1 [BurstPoison]\n[WinDuel] Licznik [Burst] wszystkich celów rośnie o 1",
+      "kr_sha256": "c55f52f0355b36bb535a78e9ea6e5fd5656ec32700d6c18662cffd80ad40e90e",
       "en_sha256": "8e216e8f8ff09292bd9a113dbe1a84405b3048af2209e46964d1af82a03bbc74",
       "origin": "ai"
     },
@@ -303,8 +303,8 @@
       "origin": "ai"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
-      "pl": "[OnSucceedAttack] zużywa 5 [BurstPoison] za każde [SnakeStance] jednostki (1 raz na turę)",
-      "kr_sha256": "cbcd0200437b8a02ff485e0292f78457f67f6ed511c23a74409a6415f8978003",
+      "pl": "[OnSucceedAttack] jeżeli jednostka ma [SnakeStance], zużywa 5 [BurstPoison]",
+      "kr_sha256": "b4fd1b001be24eb7e2b22f5fc32b8e33b7982edabe289ce6ea3cea3a9a87e967",
       "en_sha256": "d39b9d5f497bf123116e01f6086a59dee131a70e9849cf7da6c3b9af53d85a6a",
       "origin": "ai"
     },
@@ -315,9 +315,9 @@
       "origin": "ai"
     },
     "dataList[id=9102303].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
-      "pl": "[OnSucceedAttack] nakłada [BurstPoison] w następnej turze",
-      "kr_sha256": "a47b8481312ca07172662cd417caf8efad651e15bf2b3880a8f2b838abf73772",
-      "en_sha256": "17fe300ada2276046c95ba3bf3de3c4430daad248e804161d9f876b956b2a2ff",
+      "pl": "[OnSucceedAttack] Nakłada [BurstPoison]",
+      "kr_sha256": "81570a429a9f0a5b932cd6a94cb705523ce3c4f6f7853b2ed48b1fd8e5b8b4de",
+      "en_sha256": "2a1998631cc8c2ba757ab0cca94ab61e853b005973b5eec7cd6ba4029cc4ba5c",
       "origin": "ai"
     },
     "dataList[id=9102303].levelList[level=1].desc": {

@@ -1586,7 +1586,7 @@ To 1 ally that has the highest [Bleed] Potency at Turn End: Reduce the ally's [B
 | Słowa kluczowe            | Rupture, Poise                                            |
 | Data aktualizacji         | 20250515                                                  |
 
-#### Umiejętność 1 (×3): Serpent Glint
+#### Umiejętność 1 (×3): Serpent Glint [巳閃]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1637,7 +1637,7 @@ Moneta 3: [On Hit] At 30+ [Poise], consume 10 [Poise] on self to Reuse Coin once
 Moneta 3: [On Hit] Inflict [Deathrite【Venom】]  
 Moneta 3: [On Crit] Gain 1 [Serpent Arm]
 
-#### Umiejętność 3 (×1): Serpent's Mortal Flurry
+#### Umiejętność 3 (×1): Serpent's Mortal Flurry [絶命巳亂]
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1666,7 +1666,7 @@ Moneta 3: [On Hit] Inflict +1 [Rupture] Count
 Moneta 3: [On Crit] Reduce [Deathrite【Venom】] on target by 1  
 Moneta 3: [On Crit] Reuse this Coin once (2 times per Skill)
 
-#### Obrona: Reversal Kick
+#### Obrona: Reversal Kick [反蹴]
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

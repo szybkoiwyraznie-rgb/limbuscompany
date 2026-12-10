@@ -7,9 +7,9 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_BIG_BROTHER_PAST].content": {
-      "pl": "<color=#d40000><s>Wielki Brat</s></color>",
-      "kr_sha256": "b271365dc70d447fb3f7cf0c31e11354f18bee2d4ed4f78c4c81a2a485bd3228",
-      "en_sha256": "aa1323918dca9909d60d3700753197c68852b9abecce69d70f35796cf111d65a",
+      "pl": "<color=#7d7d7d><s>Wielki brat</s></color>",
+      "kr_sha256": "0c8600381081cd0aa5b015beeac3f20a9e2cc47a2340512da5ed7375706d7289",
+      "en_sha256": "31934a5a6934183a194af897fdc67e12aa29d39018598ab8cfab5e01cf945164",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_EMPEROR_OF_PESTS].content": {
@@ -49,9 +49,9 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_MAESTRO_FORMER].content": {
-      "pl": "<color=#d40000><s>Maestro<s></color>",
-      "kr_sha256": "54d9b154ef8260bb768a944c958890e46f49d9b9c0c0a3bceebeddfafdf7b77a",
-      "en_sha256": "c3c6271c03632e51d0968101940f53f6109bcd51d05dd4186928a95bfd824516",
+      "pl": "<color=#7d7d7d><s>Maestro</s></color>",
+      "kr_sha256": "1cbe9234928adca6ada8b32ee6cadba8986d4aac01d63ef4a25c895712b963e3",
+      "en_sha256": "83e840f9874a576f0a4c737fad3ae33f26432e0e59d5a6e74f571d28bc0bbdad",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_ROYAL].content": {
@@ -61,9 +61,9 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_SEVENFAMILIES_CANCELED].content": {
-      "pl": "<color=#d40000><s>Siedem Rodzin<s></color>",
-      "kr_sha256": "71749de4c088afa22b62242fcee6376ebbce7babf6877260efe955d5a3d5aa1e",
-      "en_sha256": "ce84cf78462691e1f782738c3bc2c8c4dc2a7808e41798cdf79e31e5768965d2",
+      "pl": "<color=#7d7d7d><s>Siedem Rodzin</s></color>",
+      "kr_sha256": "dcb8a574c0c601dc423509b678eabb1b91d1551d779ffd1533825fe9b8ff06c7",
+      "en_sha256": "238f8d74d0fd09253c5b8808cd4cc8a588bc78f18d4e4fadeb5457d5c71f3f0a",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_SIGN_FUTURE].content": {
@@ -85,9 +85,9 @@
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_UNDERBOSS_FIRED].content": {
-      "pl": "<color=#d40000><s>Sottocapo</s></color>",
-      "kr_sha256": "fed296a83ba6c772984f72903ba51410488dcac338a4cc6acfff2d598fc1b389",
-      "en_sha256": "3e369ec9885d7c405b11032d2f3b8bddc8f19bab698dcac8adc95c7be0d35f83",
+      "pl": "<color=#7d7d7d><s>Sottocapo</s></color>",
+      "kr_sha256": "1bed77bcfbb5489c3b49e6381764260d31d698c86db44f6741a152db15ef50c2",
+      "en_sha256": "07ec544b9c1ecf331f611c568e45acb8597f0a6452e79f2d213b83adaf60e7e6",
       "origin": "ai"
     },
     "dataList[id=UnitKeyword_WAR_HERO].content": {

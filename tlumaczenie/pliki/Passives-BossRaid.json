@@ -184,9 +184,9 @@
       "en_sha256": "1565fb2a3e70ebf752e8ce1fd806b89b0c330fe82c541f29dba84192fb274594"
     },
     "dataList[id=501206].desc": {
-      "pl": "Po 10+ starciach z tym samym przeciwnikiem Moc Starcia losowo rośnie lub maleje o (Liczba Starć/10) w starciu (zaokrąglone w dół)\n\nMoc [Laceration], [Burst] i [Sinking] kumuluje się do maks. 30, a ich Licznik do maks. 10\n\nMoc [Combustion] i [Vibration] kumuluje się do <color=#ff6000><mark color=#ff000040><b><u>maks. 50, a ich Licznik do maks. 30</u></b></mark></color>",
-      "kr_sha256": "9eda72e051b5e939770e46f95680099139f0716b8ef546ef64333b931cc59488",
-      "en_sha256": "0fa4f03eeafe92a27f731efc67c3674bfdcc5728dae41cefffbcdb925f110904",
+      "pl": "Po ponad 10 starciach z tym samym przeciwnikiem Moc Starcia losowo rośnie lub maleje o (Liczba Starć/10) w starciu (zaokrąglone w dół)\n\nMoc [Laceration], [Burst] i [Sinking] kumuluje się do maks. 30, a ich Licznik do maks. 10\n\nMoc [Combustion] i [Vibration] kumuluje się do <color=#ff6000><mark color=#ff000040><b><u>maks. 50, a ich Licznik do maks. 30</color></mark></b></u>",
+      "kr_sha256": "9443c64f5fce6e5b884bf526f04ac2afb1d48cbe2454ac3e5c5617258e263a05",
+      "en_sha256": "b927f3c7a15839bfdee6fe8a787429f3a7287957b1965505608a3c4530a8a639",
       "origin": "ai"
     },
     "dataList[id=501206].name": {
@@ -378,9 +378,9 @@
       "en_sha256": "1e4eb7f246c9a0b9eeb242d2ba47d93a4acd7c56954c3a00d238f004968a621b"
     },
     "dataList[id=501911].desc": {
-      "pl": "Po 10+ starciach z tym samym przeciwnikiem Moc Starcia losowo rośnie lub maleje o (Liczba Starć/10) w starciu (maks. 10)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] kumuluje się do maks. 30, a Licznik powyższych efektów do maks. 10\n\nPrzy wejściu w 1. Przydziale na początku sceny\n- Zmienia Poczytalność siebie i wszystkich Grzeszników na polu bitwy na 30 (dla Tożsamości z monetami minus, na -30)\n- Zyskuje +3 zasobów E.G.O dla wszystkich Afinności\n\nPo uruchomieniu efektów pasywki „Gwiazda Tiantui”\ntura się kończy, a w następnej turze wchodzi w Fazę 2\n- Wejście w nową fazę nie resetuje efektów tej jednostki\n\nPrzy wejściu w 2. i 3. Przydziale na początku sceny, według obecnego procentu HP poniższe pasywki traktowane są jako już uruchomione, w podanej kolejności\n- Ponad 85%: <noparse>Nabój Tygrysiego Znaku</noparse> Przeładowanie\n- 85% lub mniej: <noparse>Nabój Tygrysiego Znaku</noparse> Przeładowanie, Lei Heng\n- 66% lub mniej: <noparse>Nabój Tygrysiego Znaku</noparse> Przeładowanie, Lei Heng, Gwiazda Tiantui\n- 50% lub mniej: <noparse>Nabój Tygrysiego Znaku</noparse> Przeładowanie, Lei Heng, Gwiazda Tiantui, Lei Heng, Gwiazda Odwrotu Niebios Małego Palca",
-      "kr_sha256": "cd469826b785fcd0116fe56182a3fa35570a9f784e0d17c5cd96c0ebd864ee92",
-      "en_sha256": "e2b895c092f61b40defd554e7a6d946a1d5f9548eb3d41a4e3fa318c5595e03b",
+      "pl": "Po ponad 10 starciach z tym samym przeciwnikiem\nMoc Starcia losowo rośnie lub maleje o (Liczba Starć/10) w starciu (maks. 10)\n\nMoc [Combustion], [Laceration], [Vibration], [Burst] i [Sinking] kumuluje się do maks. 30,\na Licznik do maks. 10\n\nPrzy wejściu w 1. Przydziale na początku sceny:\n- Zmienia Poczytalność siebie i wszystkich Grzeszników na polu bitwy na 30\n(dla Tożsamości z monetami minus na -30)\n- Zasoby E.G.O wszystkich Afinności +3\n\nPo uruchomieniu efektów pasywki „Gwiazda Tiantui”\ntura się kończy, a w następnej turze wchodzi w Fazę 2\n- Wejście w nową fazę nie resetuje efektów tej jednostki\n\nPrzy wejściu w 2. i 3. Przydziale na początku sceny,\nwedług obecnego procentu HP poniższe pasywki traktowane są jako już uruchomione, w podanej kolejności\n- Ponad 85%: Przeładowanie <noparse>Naboju Tygrysiego Znaku</noparse>\n- 85% lub mniej: Przeładowanie <noparse>Naboju Tygrysiego Znaku</noparse>, Lei Heng\n- 66% lub mniej: Przeładowanie <noparse>Naboju Tygrysiego Znaku</noparse>, Lei Heng, Gwiazda Tiantui\n- 50% lub mniej: Przeładowanie <noparse>Naboju Tygrysiego Znaku</noparse>, Lei Heng, Gwiazda Tiantui, Lei Heng, Gwiazda Odwrotu Niebios Małego Palca",
+      "kr_sha256": "545a8ad96f7b1a60d239589486b31138fb39ccfc287db3b96b4a7461abc1fc1b",
+      "en_sha256": "524369828b9b6e23f4cbf124c8f7260ebe7434d89cdf41254fb7e4ce6661c11f",
       "origin": "ai"
     },
     "dataList[id=501911].name": {

@@ -85,9 +85,9 @@
       "origin": "ai"
     },
     "dataList[id=9821].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\n\nGdy inni sojusznicy trafią wroga Atakiem Jednostronnym, następna tura zyskuje 1 [AttackUp] (każda Tożsamość wywołuje to 1 raz na turę; efekt działa maks. 6 razy na turę)\n\nGdy inni sojusznicy wykonają [RetreatForCommon], następna tura zyskuje 1 [SlashResultUp] i 1 [SlashDamageUp] (maks. 1 raz na turę)\n\nJeżeli wszystkie powyższe warunki są spełnione, następna tura zyskuje 1 [ResultEnhancement] (maks. 1 raz na turę)",
-      "kr_sha256": "95bdc036b02908aa6c7530d29afe6713a56a4ba6fff97b0112852351ab323697",
-      "en_sha256": "132bbc19c5edd175fa705aa606e64f7ff6f429e64ab0473dc25562c89849b448",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #1]\n\nGdy inni sojusznicy trafią wroga Atakiem Jednostronnym, następna tura zyskuje 1 [AttackUp] (każda Tożsamość wywołuje to 1 raz na turę; efekt działa maks. 6 razy na turę)\n\nGdy inni sojusznicy wykonają [RetreatForCommon], następna tura zyskuje 1 [SlashResultUp] i 1 [SlashDamageUp] (maks. 1 raz na turę)\n\nJeżeli wszystkie powyższe warunki są spełnione, następna tura zyskuje 1 [ResultEnhancement] (maks. 1 raz na turę)\n\n[Efekt tylko dla Władcy Hongyuan Hong Lu]\nPodstawowe Umiejętności zyskują Moc Monet +1 i Moc Bazową +2\n\nPodstawowe Umiejętności zyskują Moc Końcową +1 za każde 3 [HeishouSynergy] (maks. 3)\n\nNa początku następnej tury zyskuje <noparse>Wzrost Poziomu Ataku</noparse> równy liczbie Umiejętności użytych w tej turze przez Tożsamości z Watahy Heishou (maks. 7)",
+      "kr_sha256": "bf2ec8c3aec2a981917b9d47a9a648f1a77b4b4e36596f68ac7426c8feadc881",
+      "en_sha256": "3d2b94a097082ee5b9ba42fedbd3c64f85e418dc021125c54cc6ae431955a0dd",
       "origin": "ai"
     },
     "dataList[id=9821].name": {
@@ -169,15 +169,27 @@
       "origin": "ai"
     },
     "dataList[id=9825].desc": {
-      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #6]\n\nGdy wygra Starcie Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) nakładającą Siłę lub Licznik [Burst], leczy 20 HP, a następna tura zyskuje 3 [AttackUp] i 3 [DefenseUp] (maks. 1 raz na turę)\n- Frakcja Kandydata na Głowę Rodu dodatkowo nakłada na wszystkich sojuszników, łącznie z tą jednostką, 1 [Agility], 1 [Protection] i 3 [AttackUp] następnej tury",
-      "kr_sha256": "a9ead7f945fa417a6a68dde9f088a9d8cc1b5368f0b68c6078a01cfc0d03363c",
-      "en_sha256": "256b721fe10f27d4b32cf5543bae26d7c1e4b4bd529a3f595a30ce46adeb2854",
+      "pl": "[Efekt wyłącznie dla Tożsamości na Przydziale #6]\n\nGdy wygra Starcie Umiejętnością ataku (łącznie z Umiejętnościami E.G.O) nakładającą Siłę lub Licznik [Burst], leczy 20 HP, a następna tura zyskuje 3 [AttackUp] i 3 [DefenseUp] (maks. 1 raz na turę)\n- Frakcja Kandydata na głowę rodu dodatkowo nakłada na wszystkich sojuszników, łącznie z tą jednostką, 1 [Agility], 1 [Protection] i 3 [AttackUp] następnej tury\n\n[Efekt tylko dla Tożsamości Kandydat na głowę rodu Ishmael]\nPrzy trafieniu Monetą Podstawowej Umiejętności zwiększa o 2 Licznik losowego statusu spośród [Combustion], [Laceration], [Vibration] i [Sinking] (2 razy na Umiejętność na turę)\n\nPrzy użyciu „Szkarłatny cios - Inicjacja” na wroga nakłada 1 [HitResistDown] i 2 [SlashResistDown]",
+      "kr_sha256": "a02a8e070571ae1a3a530a01a3e0cf5f23af6fda594f350e6b43fcfc58699343",
+      "en_sha256": "d6bcfb1c71d434e666f604691f13d54a5c49f2f62f674fc17a810b62cb979d97",
       "origin": "ai"
     },
     "dataList[id=9825].name": {
       "pl": "Szlifowanie: Tnij, Piłuj, Rzeźb, Poleruj (切磋琢磨)",
       "kr_sha256": "96710a0151a898fe0313e015847e1f22635f8bd201033695a82155a3d3f87914",
       "en_sha256": "21510506f4f8bd56cbd0b1211f543aad935f2a5fa1943416f6befe4e36d5ada5",
+      "origin": "ai"
+    },
+    "dataList[id=9825].simpleDesc[abilityID=98251].simpleDesc": {
+      "pl": "Zwiększa Licznik losowego statusu spośród [Combustion], [Laceration], [Vibration] i [Sinking]",
+      "kr_sha256": "65b74c73d644ea5f2c071fb8a6d39f23db972f02eef9325c98d60731d8380b4d",
+      "en_sha256": "2e97e4fff490cd0c06da60a9bd1015578cf78be662c7e22580fb5eb66fc4d821",
+      "origin": "ai"
+    },
+    "dataList[id=9825].simpleDesc[abilityID=98252].simpleDesc": {
+      "pl": "Nakłada [HitResistDown] i [SlashResistDown]",
+      "kr_sha256": "5ecc35e0b2f60ee086dcf17aeaff8524b1d18ec3c665d21847be8fd2a1edef16",
+      "en_sha256": "ca6893798fd9a7cc8f861ca09a152eea8174a30b511ef08cf97df0b4071336f3",
       "origin": "ai"
     },
     "dataList[id=9825].simpleDesc[abilityID=9825].simpleDesc": {

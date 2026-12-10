@@ -1412,7 +1412,7 @@ Combat Start:
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20250320                                                  |
 
-#### Umiejętność 1 (×3): Blinkstep
+#### Umiejętność 1 (×3): Blinkstep [瞬步]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |

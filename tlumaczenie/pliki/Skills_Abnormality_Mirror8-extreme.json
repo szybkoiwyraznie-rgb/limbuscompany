@@ -1,0 +1,334 @@
+{
+  "entries": {
+    "dataList[id=163501].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=163501].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Sinking]",
+      "kr_sha256": "b8749445b33a0a9c5d17c87a15e0636ee3347b757b495991a64129db4e0a416e",
+      "en_sha256": "a568365989517493ef9d5b3c630871eb37354d055f327a7d69f3111c62a73fd1",
+      "origin": "ai"
+    },
+    "dataList[id=163501].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=163501].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada +3 Licznika [Vibration]",
+      "kr_sha256": "f75b0372b2e6bc7d1a86d8955c4b59655ea22d1c005628d2f27db58d3a5f1381",
+      "en_sha256": "0d0a8b310ae73d7837df8e76ee61e270e33df641c1b545167c371fa5d39e68f2",
+      "origin": "ai"
+    },
+    "dataList[id=163501].levelList[level=1].desc": {
+      "pl": "[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>cel traci 5 SP</color></mark></b></u>\n- z wyjątkiem celów mających [FlowerLaurelWreathMirror]",
+      "kr_sha256": "48b3000ad15b407b43548440bdb97e6c2675d103ce9c35d0f7f7f542954e7c99",
+      "en_sha256": "5e7619acced94919c16bf095fabd8bb99514fc4a1871205ae6c18b45749e2214",
+      "origin": "ai"
+    },
+    "dataList[id=163501].levelList[level=1].name": {
+      "pl": "Narodziny wiosny",
+      "kr_sha256": "e31db2813c0f1817f56ff47c6851b03993c59553303db760d8f06f1b9a638d4a",
+      "en_sha256": "2654a2b7a218f86c7b8de7289b7cbd74f3d2d7970bbda49c49fdc6d7ea83b2e1",
+      "origin": "ai"
+    },
+    "dataList[id=163502].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Sinking]",
+      "kr_sha256": "04c06db311ef6c4ba54548e95f1b4060c038b8f56b53ae61e4b3c24f90292684",
+      "en_sha256": "0c2bb3834680c86c334a37c52447b0ec1901ea1ec0d69aab722e36a47d4b891f",
+      "origin": "ai"
+    },
+    "dataList[id=163502].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 2 [Vibration]",
+      "kr_sha256": "c0d4f0654a5107aa346ad28a55692807594f74c82e0fc6fdbf7fa849da601830",
+      "en_sha256": "d97029833e2a2e72547adc11c35b159a540844df903b692cf090f9d83320df60",
+      "origin": "ai"
+    },
+    "dataList[id=163502].levelList[level=1].desc": {
+      "pl": "[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>cel traci 5 SP</color></mark></b></u>\n- z wyjątkiem celów mających [FlowerLaurelWreathMirror]",
+      "kr_sha256": "48b3000ad15b407b43548440bdb97e6c2675d103ce9c35d0f7f7f542954e7c99",
+      "en_sha256": "5e7619acced94919c16bf095fabd8bb99514fc4a1871205ae6c18b45749e2214",
+      "origin": "ai"
+    },
+    "dataList[id=163502].levelList[level=1].name": {
+      "pl": "Zmierzch jesieni",
+      "kr_sha256": "a6b29e70edf1c0e9199a72034907bbb0253acf70c77397c92a055fdcb46fab0f",
+      "en_sha256": "6385ec3af048e327f4ef5b20ecefa3c1515989b2df1d8c5d50b4e02b8df0ee23",
+      "origin": "ai"
+    },
+    "dataList[id=163503].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion], po czym zmniejsza Licznik [Vibration] celu o 1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723",
+      "origin": "ai"
+    },
+    "dataList[id=163503].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] zadaje obrażenia SP równe Siły [Sinking] celu",
+      "kr_sha256": "0eb93ed70f2dfc99118ed32ccd3fdd42e1d2e6307274504bc3b1964aabb23cd7",
+      "en_sha256": "95ce3804c3a28605cef20c58aa5f38219bfc2cb06b507960726fd893243a4aec",
+      "origin": "ai"
+    },
+    "dataList[id=163503].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 3 (Siła [Vibration] + Siła [Sinking]) celu (maks. 2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>cel traci 10 SP</color></mark></b></u>\n- z wyjątkiem celów mających [FlowerLaurelWreathMirror]",
+      "kr_sha256": "147a9805fc2945bb1c839d8e7d5f993b81d7ae92958d3e9f9b94ceb5c3d7456e",
+      "en_sha256": "3375f296a05d88b19a9af09c01d938cc9413630dbf864ce7271e002e22dc50a7",
+      "origin": "ai"
+    },
+    "dataList[id=163503].levelList[level=1].name": {
+      "pl": "Lalka, która chciała być człowiekiem",
+      "kr_sha256": "eed81efb7ab3255932169393e36300061818e44356b5817cf5a5a9b718318efe",
+      "en_sha256": "88b10ae370ae0cf5f190f975775d85a23f4c6fbcd74a10587a2f53e68418c4af",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 5 [AlriuneSillageMirror]",
+      "kr_sha256": "b7644c953cd047eadbe032f3e9ba5defce9c877854da522b2e0439870561a93d",
+      "en_sha256": "d325415237696cffdeccc5c8424d4eaab7fffd3486504fdeb8a68ea0196d65cb",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 5 [AlriuneSillageMirror]",
+      "kr_sha256": "b7644c953cd047eadbe032f3e9ba5defce9c877854da522b2e0439870561a93d",
+      "en_sha256": "d325415237696cffdeccc5c8424d4eaab7fffd3486504fdeb8a68ea0196d65cb",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "ta Moneta trafia wszystkie cele ataku",
+      "kr_sha256": "efbf5e1f2aaf196179ee48000bf484277422ab57099442b33a12026fa570e39c",
+      "en_sha256": "96bcb27dee093bf48a0fef68dcee42bb38542fee0cd7c3d15a6b90b7df4bcffc",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Vibration]",
+      "kr_sha256": "db4c17ca433d4914ff21b0b602a19dbed9bcf1903e96de2f4501943c4d5796e7",
+      "en_sha256": "d796d2692d92c21a2286cd9ab316923482e77c8259482c3fe4ba3f5efef455e8",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] uruchamia [VibrationExplosion], po czym zmniejsza Licznik [Vibration] celu o 1",
+      "kr_sha256": "4aa7c26260348688b5ea4b2c70aff01bb0a9372963d583ed5b2f33b3481207fb",
+      "en_sha256": "0f6c4444442f17558a3920b304834e7f80ca5a07c04f0ef8740e6602dcb86723",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].desc": {
+      "pl": "[WideAreaRampage]\n[WhenUse] Moc Końcowa +1 za każde 3 (Siła [Vibration] + Siła [Sinking]) głównego celu (maks. 2)\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>wszystkie cele tracą 10 SP</color></mark></b></u>\n- z wyjątkiem celów mających [FlowerLaurelWreathMirror]",
+      "kr_sha256": "ec573d856aaafc26379fc7d4b0336075c7a2f6423e45a8fcf01f1a7cc8d2ba3f",
+      "en_sha256": "5bec32b4c62f0bdc9aafc0c3942ce9f4efcd9a6ed471de323ab81d87941e1ae0",
+      "origin": "ai"
+    },
+    "dataList[id=163504].levelList[level=1].name": {
+      "pl": "Człowiek, który chciał być lalką",
+      "kr_sha256": "42d113358fef7a3d2227566d487fa0ff5a5417346f58e0cff0595b3db6589f11",
+      "en_sha256": "0630bd8f8080540646f90a53453e08d711d6150ea6cce57fa7b174e27b0c418a",
+      "origin": "ai"
+    },
+    "dataList[id=163505].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=163505].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] cel przywraca 20 SP",
+      "kr_sha256": "2a1c8ef054d6336bf42108fe232fc73fd111b2834b262c0cde0a71055f29974e",
+      "en_sha256": "d0e44eb38da9d321b3ec5a525e2b77183a02632913652b2ac3d8b272821b6a74",
+      "origin": "ai"
+    },
+    "dataList[id=163505].levelList[level=1].desc": {
+      "pl": "<color=#ff6000><mark color=#ff000040><b><u>Z tą Umiejętnością można stoczyć Starcie niezależnie od Szybkości</color></mark></b></u>\nTa Umiejętność nie zadaje obrażeń i nie uruchamia [Sinking] celu\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>nakłada [FlowerLaurelWreathMirror] na cel (raz na turę)</color></mark></b></u>",
+      "kr_sha256": "1a211aad2ab55b27d7471a7f2fa723a7d3f0c23182b5cf6ded94fd77841f1cc4",
+      "en_sha256": "225320c08e6c1f02fd5b994a8225d5b97582f99fd9bceb9946bd1ab2ed2d3a77",
+      "origin": "ai"
+    },
+    "dataList[id=163505].levelList[level=1].name": {
+      "pl": "Wonny wieniec laurowy",
+      "kr_sha256": "13c00afc1912adaed7fc82c0b4685ee84bd6f2ec56b1b2baebbd49768ac6e881",
+      "en_sha256": "694dc2d2656a52b7f5bb944d5274815a08e93d880f8e6ffed30e66d61b2800fa",
+      "origin": "ai"
+    },
+    "dataList[id=163506].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=163506].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada Siłę [Vibration] równą wartości [AlriuneSillageMirror] celu (osobno dla każdego celu)",
+      "kr_sha256": "2efd97406de4403e43fe8f0744206958595e20a16b7ab87a0589ca905238c1ea",
+      "en_sha256": "2381d332468d9442b345c141d7977cd84ca4114b593bbed2606945f51a5dc6fc",
+      "origin": "ai"
+    },
+    "dataList[id=163506].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada Siłę [Sinking] równą wartości [AlriuneSillageMirror] celu (osobno dla każdego celu)",
+      "kr_sha256": "806e0a8997ff89b0400ea388a1362e9751810852b2b4ff9ab472873fb7e0f6cb",
+      "en_sha256": "d55992c9fd7b08592dad2455bd0264d2a337f7cfe05e10a074a0e1b3d5c82e20",
+      "origin": "ai"
+    },
+    "dataList[id=163506].levelList[level=1].coinlist[#0].coindescs[#3].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] wywołuje [VibrationExplosion], po czym zmniejsza Licznik [Vibration] celu o 1",
+      "kr_sha256": "e3e257b076d994a3ed2bf70c6913c0b172d89e089f8dfb6373bccbb336ca3fd6",
+      "en_sha256": "e73bad513a787e46ce2ba9fc5ebf3c7bd3b68a93f9aac360a8aa5c371475f25f",
+      "origin": "ai"
+    },
+    "dataList[id=163506].levelList[level=1].desc": {
+      "pl": "[WhenUse] Moc Końcowa +1 za każde 3 (Siła [Vibration] + Siła [Sinking]) głównego celu (maks. 8)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>jeżeli główny cel nie ma [FlowerLaurelWreathMirror], Moc Końcowa +5</color></mark></b></u>\n[DefeatDuel]\n- zadaje o 80% mniej obrażeń\n- obrażenia zadawane tą Umiejętnością nie mogą Przełamać celu\n- nie uruchamia [Sinking] celu\n\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>wszystkie cele tracą 10 SP</color></mark></b></u>\n- z wyjątkiem celów mających [FlowerLaurelWreathMirror]\n[EndSkillAll] zeruje [AlriunePetal] tej jednostki",
+      "kr_sha256": "84f24b3727f13d0418e99c7bcf2acf5c2feb893f6f31f1e48a0c9016cb1dd759",
+      "en_sha256": "288b2b7334c18525d9792a3e83327883e1744a473d9de2e9f21413ca478b75bb",
+      "origin": "ai"
+    },
+    "dataList[id=163506].levelList[level=1].name": {
+      "pl": "W nadziei powrotu do prochu…",
+      "kr_sha256": "68ce2c179812c966c320e70b3b2aded469b52190d03ac0663a794df8fb0b7b19",
+      "en_sha256": "cab68567b092de65fdb78a1da0098eda91be6cc5d0cd2c9a8f4af5ece3460b6b",
+      "origin": "ai"
+    },
+    "dataList[id=163507].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] zadaje obrażenia stałe równe 120% Maks. HP celu",
+      "kr_sha256": "6be9bce0e80983cca8033fcd1fb1a2996f919b4a0653caf5a4538427a87e4891",
+      "en_sha256": "427124e304e316a7b0dba4156c4ce5ce64d6259375d446f1568b525e5cdf934a",
+      "origin": "ai"
+    },
+    "dataList[id=163507].levelList[level=1].desc": {
+      "pl": "[CantDuel] [CantChangeTarget]\nta Umiejętność nie uruchamia Umiejętności obrony celu\njeżeli cel nie jest w Panice ani w Korozji, atak zostaje anulowany",
+      "kr_sha256": "6b2cfc98222f487d06b56d424d8b1e4486eb7d790feded271bffe03489167ab5",
+      "en_sha256": "61a7663d8e9e7129908aa9fdcfa0a2e21f1bea9acaf9255c9c42c9e389deb66b",
+      "origin": "ai"
+    },
+    "dataList[id=163507].levelList[level=1].name": {
+      "pl": "…wróci do grobu ze wszystkim, co pragnie żyć",
+      "kr_sha256": "26cfe85d798f26eef2a0720c392012952906a15c8dbc190360d0da11830ea328",
+      "en_sha256": "f1853921575b3dc28fbaa65b72651108e6f7fc5cc310838ac679734b0087566a",
+      "origin": "ai"
+    },
+    "dataList[id=163508].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=163508].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] nakłada 10 [Sinking]",
+      "kr_sha256": "af1b6dcadb9fa4df002536d477154bb2d5556fd5a39df246ce36694f3d4e9244",
+      "en_sha256": "e76b4bad6caf090838cf72443018f33f2bc5ea9c82eb4c3b7534f0293c02d448",
+      "origin": "ai"
+    },
+    "dataList[id=163508].levelList[level=1].desc": {
+      "pl": "Z tą Umiejętnością można stoczyć Starcie niezależnie od Szybkości\nTa Umiejętność nie zadaje obrażeń\n[EndSkill] <color=#ff6000><mark color=#ff000040><b><u>cel traci 25 SP</color></mark></b></u>\n- z wyjątkiem celów mających [FlowerLaurelWreathMirror]",
+      "kr_sha256": "fcb2c133a3f646d55d89971755eb63aa1590bfdf69d2dfc9c68b3b65d5212ef9",
+      "en_sha256": "751f58d127c4f49febcd485d36aa67f6e3c6e524125b972bc67b760695b35138",
+      "origin": "ai"
+    },
+    "dataList[id=163508].levelList[level=1].name": {
+      "pl": "Gdy kwiaty zastąpią żądze we wszystkich sercach…",
+      "kr_sha256": "aa25a1182b80fa9ce5d7f49e689792400e075b97b08e4a527a64f28a885a96ab",
+      "en_sha256": "bc004884613e7dba2c6eea26e0e073589dd09437a8873564a02c53954d946d2a",
+      "origin": "ai"
+    },
+    "dataList[id=163601].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [AlriuneSillageMirror]",
+      "kr_sha256": "a062e9d0132d532dab16b2db0ac595151247caee6101cbb705e42a6010ca7090",
+      "en_sha256": "05765bd89ba8317a7d7075a24eb4fb45fffb2e0523f26fedc58e69dc3c774e43",
+      "origin": "ai"
+    },
+    "dataList[id=163601].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [AlriuneSillageMirror]",
+      "kr_sha256": "a062e9d0132d532dab16b2db0ac595151247caee6101cbb705e42a6010ca7090",
+      "en_sha256": "05765bd89ba8317a7d7075a24eb4fb45fffb2e0523f26fedc58e69dc3c774e43",
+      "origin": "ai"
+    },
+    "dataList[id=163601].levelList[level=1].desc": {
+      "pl": "obrażenia tej Umiejętności są ustalone na 0",
+      "kr_sha256": "7c4a09bb495644f1adfdbec60dc6d825e2fc1e86460c866cf91d288d45095dbc",
+      "en_sha256": "4b1db8ad91254ef4608657638660956c3a8b455331975d97b355e83e5627054e",
+      "origin": "ai"
+    },
+    "dataList[id=163601].levelList[level=1].name": {
+      "pl": "Kopiec kwiatów",
+      "kr_sha256": "75a7d81007766b7baff862d2bacde33c21a14158fed846781e9cf4ca696bb78c",
+      "en_sha256": "dcc460b15fd48fd485364fd2c9f72282a817664039a994498f14ef680f695a5f",
+      "origin": "ai"
+    },
+    "dataList[id=163602].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 4 [Sinking]",
+      "kr_sha256": "b262675f94936684085f780d3f83b4e3d1199f0f404fb290e8b5c1d777cd2236",
+      "en_sha256": "f5095780d80269c47e7d902b7457b63ee6962b90c6a38c0f0a89e5408f394f86",
+      "origin": "ai"
+    },
+    "dataList[id=163602].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 4 [Vibration]",
+      "kr_sha256": "e42e931435a69345c7c1820f52481110aa9906c73c466135ab34c61b829d0c14",
+      "en_sha256": "a94f42b5896e04117813907308dfef524e933ff403e0f52c4e65f837a63f377f",
+      "origin": "ai"
+    },
+    "dataList[id=163602].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable] w następnej turze",
+      "kr_sha256": "1258a58dc8c295e7fc06534a58c882d686cf8889bc4872a72c52f6f7cf25606f",
+      "en_sha256": "a7925365b7512805fa8f5367ff2da98654de3fee4d351e68974976d3ab47b21c",
+      "origin": "ai"
+    },
+    "dataList[id=163602].levelList[level=1].desc": {
+      "pl": "obrażenia tej Umiejętności są ustalone na 0\n[WhenUse] Moc Końcowa +1 za każde 3 (suma Siły negatywnych efektów celu) (maks. 2)",
+      "kr_sha256": "1ef8bf3171dd98e9769ab7e45c5384d9909c997a4e15096ece1db11c31f09536",
+      "en_sha256": "a152beb4b71e148993a5017d737e37d981ec05c27177503b2a24a92f973876c0",
+      "origin": "ai"
+    },
+    "dataList[id=163602].levelList[level=1].name": {
+      "pl": "Pęknięcie w sercu",
+      "kr_sha256": "3930e823f6d78e936102cdede964143236048e2bbebda520e6a8bd708ff99532",
+      "en_sha256": "86d4f5275c6614d31ae592e5ae9d1b3a9277e178a3c0d82bdd408e50034c9a1f",
+      "origin": "ai"
+    },
+    "dataList[id=163603].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=163603].levelList[level=1].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] wywołuje [VibrationExplosion], po czym zmniejsza Licznik [Vibration] celu o 1",
+      "kr_sha256": "e3e257b076d994a3ed2bf70c6913c0b172d89e089f8dfb6373bccbb336ca3fd6",
+      "en_sha256": "e73bad513a787e46ce2ba9fc5ebf3c7bd3b68a93f9aac360a8aa5c371475f25f",
+      "origin": "ai"
+    },
+    "dataList[id=163603].levelList[level=1].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>zadaje obrażenia SP równe Siły [Sinking] celu</u></b></mark></color>",
+      "kr_sha256": "6574685a2ebb671be8b84829ae6c9cfd27686ba641d8851b51a4d3c1e3aa42e4",
+      "en_sha256": "fdc58b54f9fa6d605effe733e2578d4359c61039f2da39b7118c967ffb337936",
+      "origin": "ai"
+    },
+    "dataList[id=163603].levelList[level=1].desc": {
+      "pl": "obrażenia tej Umiejętności są ustalone na 0\n[WhenUse] Moc Końcowa +1 za każde 3 rodzaje negatywnych efektów celu (maks. 3)\n[DefeatDuel]\n- nie uruchamia [Sinking] celu",
+      "kr_sha256": "63e4c372114940128b4aa25650ac2123b4a3acb5cbbcc8bbd1d2a50b69816ac1",
+      "en_sha256": "5d96c7e55bd05bbe6ca4035d446f78edc7fbf5e4340fe90ee2ba43e395fb4dbc",
+      "origin": "ai"
+    },
+    "dataList[id=163603].levelList[level=1].name": {
+      "pl": "Oplatająca rozpacz",
+      "kr_sha256": "87d4bf88e9a291af19fb0d779da7720f4102082a9e253242051fb072b106d9af",
+      "en_sha256": "97caf1ab1b6a8e9d5b41355e1e4279dcbde97565832401144ce15b02edb0acf2",
+      "origin": "ai"
+    }
+  }
+}

@@ -24,6 +24,36 @@
       "en_sha256": "db659e2b407c4f5c0ecf17eb17214b22d4d5dfd6a78b49e6f228e3106fc5e478",
       "origin": "ai"
     },
+    "dataList[id=cultivation_class_hard_open_hint].content": {
+      "pl": "Po ukończeniu Pieśni IX możesz brać udział w zajęciach na poziomie trudnym.",
+      "kr_sha256": "bd832dbe3be1ff4cfb5dadb47d1c49b5c1252ed8c0798df757c54b90cb2e8725",
+      "en_sha256": "7c86cf2144392991cdc18c0bf0a548477b997fa01d6a146c4bb073e113d68dee",
+      "origin": "ai"
+    },
+    "dataList[id=cultivation_class_lock_hard].content": {
+      "pl": "Zajęcia jeszcze się nie zaczęły.\nUkończ etap 8.5-3 na poziomie trudnym, aby kontynuować.",
+      "kr_sha256": "4d44bd82f6a3f940a7c98d1d3a878dd25c5782c1ddd46b214b25f76c7bb6cb97",
+      "en_sha256": "0910f53484edc4a19bb4a0eb0c1561522f6236ea83a05ff9a42af1c79788659c",
+      "origin": "ai"
+    },
+    "dataList[id=cultivation_class_lock_normal].content": {
+      "pl": "Zajęcia jeszcze się nie zaczęły.\nUkończ etap 8.5-3, aby kontynuować.",
+      "kr_sha256": "274cefcb1a1c22029dfcfffb598d16357c0f5584744bd4f75ee365d15164cbf1",
+      "en_sha256": "aa6247440e292d1eaccc3015c74a139997580dd9dc30f5c4b6ce360d70cfc5e1",
+      "origin": "ai"
+    },
+    "dataList[id=cultivation_class_no_lesson_hard].content": {
+      "pl": "Brak trwających zajęć.\nRozpocznij zajęcia w etapie 8.5-4 na poziomie trudnym.",
+      "kr_sha256": "5733882b0516be7db04c4332976577829a1aea07196a429e81af8bcf83c00c89",
+      "en_sha256": "aef2dd4f380dc42fade87c4951c1eb1d1e94eb4b1e9c4ac584b4e60b9fb6f2b6",
+      "origin": "ai"
+    },
+    "dataList[id=cultivation_class_no_lesson_normal].content": {
+      "pl": "Brak trwających zajęć.\nRozpocznij zajęcia w etapie 8.5-4.",
+      "kr_sha256": "3b9db2124e70946a73895a4046104a50dfa6e4063e0482ef9cbee9234dfa9685",
+      "en_sha256": "e333f6814f35b7193d5fffafb38da72070e95e04be0d7fbc30a4f4f524b997d7",
+      "origin": "ai"
+    },
     "dataList[id=cultivation_classbutton_normal].content": {
       "pl": "Uprawiaj",
       "kr_sha256": "0bef0f21640042b67a9a4d873bcb04bbdb42249e17ad5178f71d22341a1927b8",
@@ -118,6 +148,12 @@
       "pl": "Zajęcia dobiegły końca.\nAby powtórzyć zajęcia, wejdź do etapu 8.5-4.",
       "kr_sha256": "006446dc8369cb307a9189dc506817aa4b59d24c213a8233f8715ddfef5ccb40",
       "en_sha256": "ae65581c1a4a63fd5a10008fdd789cc8c3284cb3a1ac51d1981885b885550115",
+      "origin": "ai"
+    },
+    "dataList[id=not_playing_xichun_class_node_retry_hard].content": {
+      "pl": "Zajęcia dobiegły końca.\nAby powtórzyć zajęcia, wejdź do etapu 8.5-4 na poziomie trudnym.",
+      "kr_sha256": "028ea48a125ec727c7d8c531266b582255c7089baf927ddc62de1dfaa3db9382",
+      "en_sha256": "04f9d4195d64c3c2eb52ba238b601564268307b99975d5aba11c18ee34af8425",
       "origin": "ai"
     }
   }

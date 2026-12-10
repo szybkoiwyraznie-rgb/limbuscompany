@@ -2063,7 +2063,7 @@ Moneta 2: [On Hit] Inflict 1 [Burn]
 Moneta 1: [On Hit] Inflict +1 [Rupture] Count  
 Moneta 2: [On Hit] Inflict 1 [Burn]
 
-#### Pasywka bojowa: Gamefowl
+#### Pasywka bojowa: Gamefowl [鬪鷄]
 
 *od ulepszenia 1*
 
@@ -2074,7 +2074,7 @@ Cannot be Staggered or fall below 1 HP due to [Burn] damage.
   
 Gain 3 [Bloodflame [血炎]] in the same turn it Substitutes or Returns in.
 
-#### Pasywka bojowa: Gamefowl
+#### Pasywka bojowa: Gamefowl [鬪鷄]
 
 *od ulepszenia 2*
 

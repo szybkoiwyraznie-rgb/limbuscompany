@@ -546,6 +546,18 @@
       "en_sha256": "fc481357b93edf0c0126c3aa392381d852afafbfd59d72b32b54635cc14ef0fc",
       "origin": "ai"
     },
+    "dataList[id=600501].levelList[level=1].desc": {
+      "pl": "[StartBattle] w następnej turze przywołuje 2 sojuszników (raz na turę)",
+      "kr_sha256": "26dcb7b8231522b3f596231cea9162090f1dfb4f335ca08eb140056ebb810675",
+      "en_sha256": "e82332d9dd1a9f0e9803293d42c695cc26a654216c101b22a42eb02f74f98f5b",
+      "origin": "ai"
+    },
+    "dataList[id=600501].levelList[level=1].name": {
+      "pl": "Wszyscy na zbiórkę",
+      "kr_sha256": "7bcf832aeaf41d3cc77a404f686983b0165f72eeb18034865ad2a5c0c5fae740",
+      "en_sha256": "cfc3f8e950bb812b948d85c1d4e52c27c29f6b8faa0b7215577b675f4225aba4",
+      "origin": "ai"
+    },
     "dataList[id=600703].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] nakłada 4 [Laceration]",
       "kr_sha256": "0bf7fcbc2913720f81b82882269a0da85e68afc432d0dd7b253b621295d32ef0",

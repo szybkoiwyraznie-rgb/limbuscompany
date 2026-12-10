@@ -1543,7 +1543,7 @@ On Hit, deal +0.5% damage for every [Bleed] on the target (max 10%)
 | Słowa kluczowe            | Rupture                                                   |
 | Data aktualizacji         | 20250320                                                  |
 
-#### Umiejętność 1 (×3): Blinkstep
+#### Umiejętność 1 (×3): Blinkstep [瞬步]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1565,7 +1565,7 @@ Moneta 1: [On Hit] Inflict 1 [Rupture]
 Moneta 2: [On Hit] Inflict 1 [Rupture]  
 Moneta 2: [On Hit] At 10+ Speed, Reuse Coin once (once per Skill)
 
-#### Umiejętność 2 (×2): Perforating Kill
+#### Umiejętność 2 (×2): Perforating Kill [刺殺]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1590,7 +1590,7 @@ Moneta 1: [On Hit] Gain 1 [Haste] next turn (2 times per turn)
 Moneta 2: At 10+ Speed, deal +30% damage  
 Moneta 2: [On Hit] Inflict +1 [Rupture] Count
 
-#### Umiejętność 3 (×1): Cursewrit Butcherblade
+#### Umiejętność 3 (×1): Cursewrit Butcherblade [刻呪殺劍]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |

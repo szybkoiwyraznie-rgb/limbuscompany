@@ -1698,9 +1698,10 @@
       "origin": "ai"
     },
     "dataList[id=1121203].levelList[level=3].name": {
-      "pl": "Przebijające ramię wężowych nożyc",
-      "kr_sha256": "6df66d9c655718575f06b4db1d02d39db665c77c8091f2a724640046a12dc21d",
-      "en_sha256": "131e2862e286e9b257fb57e331577d674e64dd16e38b86f6885e235624877041"
+      "pl": "Przebijające ramię wężowych nożyc [絶巳捥徹]",
+      "kr_sha256": "d9582c4f17b7191fc4b30f154dca6fc85653659268f99f41a1017af9588243c7",
+      "en_sha256": "5a90fa4fceaf1faa4791ee189ba20c59a64f6901d5f61e0f49a6623440a96f0c",
+      "origin": "ai"
     },
     "dataList[id=1121203].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "Zadaje <style=\"highlight\">+10%</style> obrażeń za każde 1 (Moc [Burst] celu + własna Moc [Breath]) <style=\"highlight\">(maks. 200%)</style>",
@@ -1745,9 +1746,10 @@
       "origin": "ai"
     },
     "dataList[id=1121203].levelList[level=4].name": {
-      "pl": "Przebijające ramię wężowych nożyc",
-      "kr_sha256": "6df66d9c655718575f06b4db1d02d39db665c77c8091f2a724640046a12dc21d",
-      "en_sha256": "131e2862e286e9b257fb57e331577d674e64dd16e38b86f6885e235624877041"
+      "pl": "Przebijające ramię wężowych nożyc [絶巳捥徹]",
+      "kr_sha256": "d9582c4f17b7191fc4b30f154dca6fc85653659268f99f41a1017af9588243c7",
+      "en_sha256": "5a90fa4fceaf1faa4791ee189ba20c59a64f6901d5f61e0f49a6623440a96f0c",
+      "origin": "ai"
     },
     "dataList[id=1121204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1762,9 +1764,10 @@
       "origin": "ai"
     },
     "dataList[id=1121204].levelList[level=1].name": {
-      "pl": "Kopnięcie z obrotu",
-      "kr_sha256": "b1db6b07485f73d7c8482e3889a25662b9e2afcfd214103da0df41f044699298",
-      "en_sha256": "a708ad9f9e8636bcdab10b56f0d18344623017833101290d6bef1a3b0cfaf2f7"
+      "pl": "Kopnięcie z obrotu [反蹴]",
+      "kr_sha256": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
+      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b",
+      "origin": "ai"
     },
     "dataList[id=1121204].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]<style=\"highlight\"></style>",
@@ -1779,9 +1782,10 @@
       "origin": "ai"
     },
     "dataList[id=1121204].levelList[level=4].name": {
-      "pl": "Kopnięcie z obrotu",
-      "kr_sha256": "b1db6b07485f73d7c8482e3889a25662b9e2afcfd214103da0df41f044699298",
-      "en_sha256": "a708ad9f9e8636bcdab10b56f0d18344623017833101290d6bef1a3b0cfaf2f7"
+      "pl": "Kopnięcie z obrotu [反蹴]",
+      "kr_sha256": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
+      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b",
+      "origin": "ai"
     },
     "dataList[id=1121301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Vibration]",
@@ -3961,7 +3965,7 @@
     "dataList[id=1121704].levelList[level=4].desc": {
       "pl": "[CanDuelGuard]\n[SupportAlly]\nJeżeli celuje w sojusznika, ta Umiejętność staje się [CantDuel]\n\n[StartBattle] Zyskuje 2 [RougeGregAutoHeal] (1 raz na turę)\n<style=\"highlight\">[StartBattle] Nakłada +2 Licznika [Charge] na wszystkich sojuszników wyposażonych w Umiejętności Żądzy (włącznie z tą jednostką; 1 raz na turę)</style>\n[StartBattle] Zyskuje +4 Licznika [ChargeRougeAlly] (2 razy na turę)\n[StartBattle] Jeżeli celuje w sojusznika, stosuje Umiejętność „Wiązanie Luźnych Końców” na wskazanym sojuszniku (1 raz na turę)",
       "kr_sha256": "1f5b97db98cd9fa8a8ac5fc70c6fe49b4a05423e7396c97560c58a2f25d133dd",
-      "en_sha256": "96e5af033a910328f5ee5d6bd6d08fee990ba3940a10426c7a30062b3a2a6c96",
+      "en_sha256": "ab38c14b663fc096e17676cdd6d8fd66ea482941e2ee2f71fb8e3f48bf3c9c7a",
       "origin": "ai"
     },
     "dataList[id=1121704].levelList[level=4].name": {

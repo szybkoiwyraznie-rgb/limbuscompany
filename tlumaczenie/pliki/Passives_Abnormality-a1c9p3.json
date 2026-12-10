@@ -396,9 +396,9 @@
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
     "dataList[id=133102].desc": {
-      "pl": "przy pojawieniu się przywraca 30 SP\n\nprzy trafieniu Umiejętnością ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Ataku przywraca 4 SP\n- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [ResultEnhancement] w następnej turze (1 raz na turę)",
-      "kr_sha256": "f8121f87c6a60d7e2f58a58366d8e37a130871962384e225adc00bf800d15ae0",
-      "en_sha256": "ec6bb345db6b99a7a42f4d2dc62e6dc4482ecc6d2f3a74fd3ed419239680cb8f",
+      "pl": "Przy pojawieniu się przywraca 30 SP\n\nPrzy trafieniu Umiejętnością ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP\n- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [ResultEnhancement] w następnej turze (2 razy na turę)",
+      "kr_sha256": "583f3df4f1b0437d06e659ab76febcceaa45f325f33d0e04b799001e9805eed6",
+      "en_sha256": "4ab5d70817d874bdf3f171e5ec2cf00e57c89cc97629c8f1b986045624246386",
       "origin": "ai"
     },
     "dataList[id=133102].flavor": {
@@ -413,9 +413,9 @@
       "en_sha256": "43867108a0d03c7095d27107915645ea3c6dbd3145c253eb69ff7b1fa82737f9"
     },
     "dataList[id=133103].desc": {
-      "pl": "po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [HumanBoneTheRings] i 1 [HumanBloodTheRings] za każdego trafionego celu",
-      "kr_sha256": "a4ac88ff6c5d1a02b01ca59a1a1176189e4e8f94eeb1be4d9cb780765ea92d11",
-      "en_sha256": "e051a19c1ad1e1d847856b6caee8f02b826580fa215e2645e9c597c6c7c6192b",
+      "pl": "Po zakończeniu Umiejętności, jeżeli jednostka zadała obrażenia Umiejętnością, zyskuje 30 [HumanBoneTheRings] i 1 [HumanBloodTheRings] za każdy trafiony cel\n- Jeżeli atakowany cel zginie, zyskuje tylko 30 [HumanBoneTheRings] i 1 [HumanBloodTheRings], niezależnie od liczby celów",
+      "kr_sha256": "6bbee78bfdfa52e871eeda49d937e97b4f997384fb56138c9c8fb7f76ea52d03",
+      "en_sha256": "fdb27dfe355035e80ab62fd8a8eb588b25adfaff9888d9544e8eb9edc76e6dfb",
       "origin": "ai"
     },
     "dataList[id=133103].name": {
@@ -507,9 +507,9 @@
       "en_sha256": "ed0b1687fbb937531e3bfffdc76bd27c4658fc55115a6715909207a285f3a559"
     },
     "dataList[id=133203].desc": {
-      "pl": "jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż Ojciec Serdecznego Palca, uruchamiają się następujące efekty:\n- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, przywraca SP do 10\n- Ojciec Serdecznego Palca i Uczennica Serdecznego Palca tracą 10 SP\n- zyskuje po 2 zasobów E.G.O każdej Afinności",
-      "kr_sha256": "3b4d7f2677fb05b92bccda1f2dabdf8a36b94fcccabc27dc1615c8f68005cc47",
-      "en_sha256": "08e5a21768d5194795438efbe890e25d0c7a984ed8c6ba85d29d438528b9b28b",
+      "pl": "Jeżeli Teatr Ciał zostanie zniszczony przez jednostkę inną niż Ojciec Serdecznego Palca, uruchamiają się następujące efekty:\n- powiązana jednostka wraca do walki w następnej turze; jeżeli ma mniej niż 10 SP, jej SP wynosi 10\n- zyskuje po 2 zasoby E.G.O każdej Afinności",
+      "kr_sha256": "91345ff9aa69dbcdffa9245b2ed3ff4ee3697baa43db9c4a4d16b6ac647ab29b",
+      "en_sha256": "a4d61c46505f10878b7fc4ca67531f3eb25ded0324aed045a4b41c8f2d207a8b",
       "origin": "ai"
     },
     "dataList[id=133203].name": {
@@ -518,9 +518,9 @@
       "en_sha256": "8a2ba296b273b8dd3f64f63e0a9f6f9f285ef33ae0f07d410775187707b72615"
     },
     "dataList[id=133204].desc": {
-      "pl": "otrzymuje 2x obrażeń od [Combustion]",
-      "kr_sha256": "9864050953ec3c8666a1f69d649bc023b69656152fa02bf5bbb167b675d04880",
-      "en_sha256": "bbdba062a52cc9ca18be814593f1cb8711749e845d04bf638245e7d31727d024",
+      "pl": "Otrzymuje 3x obrażeń od [Combustion]",
+      "kr_sha256": "da1742447a1ac5481384d09185a765c014c8e3fb340fed39bdb51a8090ba81a8",
+      "en_sha256": "de8b056c8398ae14a051d0d5e81f04d4b5c00baecf2c021104c89f4ce3b33f8d",
       "origin": "ai"
     },
     "dataList[id=133204].name": {
@@ -557,9 +557,9 @@
       "en_sha256": "cacc2ccf4acc30c8ca78902e8d62d450514a7172f1fb13f168b37cece16beb85"
     },
     "dataList[id=133602].desc": {
-      "pl": "przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, przywraca 4 SP\n- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Agility] w następnej turze (2 razy na turę)",
-      "kr_sha256": "fd664bf7c1740b5fbdc8b1d43b76fad277563da4ef6cfeeac39fa2600a338012",
-      "en_sha256": "f6d7c959c17fda8e040bb54cf465e702ba8038cb5705fab782685b77e276cc17",
+      "pl": "Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP\n- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [Agility] w następnej turze (2 razy na turę)",
+      "kr_sha256": "180c3ffbd1eb2ca98f24f2cb47251204cf763cbf052ce54d12a16b1c5b31504e",
+      "en_sha256": "87eb8b157554c8accd2ec1d1deb8fac26501aad417e1fc17b8f4ead4f1f41884",
       "origin": "ai"
     },
     "dataList[id=133602].name": {
@@ -863,9 +863,9 @@
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
     "dataList[id=134502].desc": {
-      "pl": "przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Ataku przywraca 4 SP\n- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [ResultEnhancement] w następnej turze (1 raz na turę)",
-      "kr_sha256": "6ecbd5984655b148743f3443a968aa045d53457a06afbcab5cff63ba42edcd86",
-      "en_sha256": "0792b30b608c839fa8c4b088a8fd4e14ce4db7b96636ae02034445f74aa4de57",
+      "pl": "Przy trafieniu Umiejętnościami ataku, jeżeli jednostka nakłada negatywny efekt i jednocześnie zyskuje pozytywny efekt, na koniec Monety przywraca 4 SP\n- jeżeli przy przywracaniu SP tym efektem jednostka ma Maks. SP, zyskuje 1 [ResultEnhancement] w następnej turze (2 razy na turę)",
+      "kr_sha256": "b91787400afd453b4a4c7e14f811a1ea1d3be781e9d07aed5a38d9bd89ebe2f2",
+      "en_sha256": "2aa4e77b493cc2a17535e6bf5c44cc746f5b78467a90bae55941f9ee4dd2d43a",
       "origin": "ai"
     },
     "dataList[id=134502].name": {

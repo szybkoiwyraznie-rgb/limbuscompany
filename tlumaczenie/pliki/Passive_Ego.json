@@ -744,9 +744,10 @@
       "origin": "ai"
     },
     "dataList[id=2060811].name": {
-      "pl": "Płacz łzami",
-      "kr_sha256": "0f905257acb6c98294ca83fc2522c83f650e5612a5890eb4441fe7546759881d",
-      "en_sha256": "80f8c50d879a998ee221649a6e82f5a7aa549be434975e8b835511111969a1a4"
+      "pl": "Płacz łzami [泣淚]",
+      "kr_sha256": "5b3679937cacc8215b5f5d00b2ccff9267d9a4e5661650c6181374993c150773",
+      "en_sha256": "d84193e1b738690dc4183d07ba966279ca820d1424a1b6d6932652f3b267b94c",
+      "origin": "ai"
     },
     "dataList[id=2060911].desc": {
       "pl": "Koniec tury: spośród zasobów E.G.O zużywanych przy użyciu To Remain Oneself Hong Lu (Nieczułość, Przygnębienie, Pycha) zyskuje 1 zasób E.G.O najmniej posiadanego Grzechu.\n\nzadaje +1% obrażeń za każde 1 skumulowane zużycie lub utratę [Cianjing] lub [SeniorCianjing] w tej walce (maks. 15%)",
@@ -1014,6 +1015,24 @@
       "kr_sha256": "44b13deab4ef743deff9f06b843698dabe77e46d71ca260a6d4e57c5acd69450",
       "en_sha256": "8fdf095d71122c7f2c647a90cdf00c1553494f1894b19ca4563e582c5120166e"
     },
+    "dataList[id=2081111].desc": {
+      "pl": "[AlwaysUseEGOPassive2081131]\nPrzy użyciu Podstawowej Umiejętności zyskuje 2 Siły [Breath], a Licznik [Breath] rośnie o 2\nGdy ta jednostka wejdzie przez Wejście Rezerwy lub Powrót, odzyskuje 15 Poczytalności, zyskuje 4 Siły [Breath], a Licznik [Breath] rośnie o 2\nGdy ta jednostka po raz pierwszy pojawi się w walce, 3 sojusznicze Tożsamości z <H Corp.> o najniższej Poczytalności odzyskują 15 Poczytalności\n\n[WhenUseEGOPassive]\nJeżeli ta jednostka jest [PersonalityBreath], na początku tury Licznik [Breath] rośnie o 1\nGdy inny sojusznik wejdzie przez Wejście Rezerwy lub Powrót, nakłada na niego 4 Siły [Breath] i zwiększa jego Licznik [Breath] o 2\n- Jeżeli cel należy do <H Corp.>, nakłada 2 [ParryingResultUp]\n\nPrzy trafieniu Podstawową Umiejętnością celu z [Burst] Licznik [Breath] rośnie o 1 (raz na Umiejętność)",
+      "kr_sha256": "f5214c0540e1252f5ed96c92702ad85d413c63abf83ab0c680590898f4b43078",
+      "en_sha256": "ae2d0eea67cceba87c9fb2177ce12488561cbaea3ba0827006811ff1fc272884",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].name": {
+      "pl": "Płacz łzami [泣淚]",
+      "kr_sha256": "5b3679937cacc8215b5f5d00b2ccff9267d9a4e5661650c6181374993c150773",
+      "en_sha256": "d84193e1b738690dc4183d07ba966279ca820d1424a1b6d6932652f3b267b94c",
+      "origin": "ai"
+    },
+    "dataList[id=2081111].summary": {
+      "pl": "Zyskuje [Breath]",
+      "kr_sha256": "5a39e2bb447ba2701207f6703599fba43d6f8f571d57b01019abb3144d10869e",
+      "en_sha256": "b389190f196255d0058668073dd92686a96ed5b2c5ffcfa5fe5da726b431e7f2",
+      "origin": "ai"
+    },
     "dataList[id=2090111].desc": {
       "pl": "+1 [MentalSystemResultIncrease_Typo], -1 [MentalSystemResultDecrease_Typo]",
       "kr_sha256": "ad2f6bf0a1faeae605916fbc189a6fd580d5700b71aeea354b762b432bc0bb01",
@@ -1254,9 +1273,10 @@
       "origin": "ai"
     },
     "dataList[id=2100811].name": {
-      "pl": "Płacz łzami",
-      "kr_sha256": "0f905257acb6c98294ca83fc2522c83f650e5612a5890eb4441fe7546759881d",
-      "en_sha256": "80f8c50d879a998ee221649a6e82f5a7aa549be434975e8b835511111969a1a4"
+      "pl": "Płacz łzami [泣淚]",
+      "kr_sha256": "5b3679937cacc8215b5f5d00b2ccff9267d9a4e5661650c6181374993c150773",
+      "en_sha256": "d84193e1b738690dc4183d07ba966279ca820d1424a1b6d6932652f3b267b94c",
+      "origin": "ai"
     },
     "dataList[id=2100911].desc": {
       "pl": "na początku tury zyskuje 2 [ThatIsRhythm]\n\npo pokonaniu celu ta jednostka odzyskuje 5% HP i 5 SP (1 raz na turę)\n- jeżeli cel został pokonany Umiejętnością E.G.O „Harmony”, ten efekt leczy podwójną ilość\n\nna koniec tury, jeżeli ta jednostka straciła SP w tej turze, odzyskuje (4 + suma Siły [Combustion] i [Laceration] wszystkich wrogów / 10) SP (maks. 10, zaokrąglone w dół)",
@@ -1558,6 +1578,30 @@
       "pl": "(3) na koniec ataku Umiejętności E.G.O „Płomień Czwartej Zapałki\", nakłada [BurningMatch] na trafione cele",
       "kr_sha256": "14d54e2e89cedc5a8aab012cde3bc278bbf31408a346eb52c0984d9360b131aa",
       "en_sha256": "790501c85bd3951110dbbf526a3fa76c2d9563f163b075106b6dc8edad17c72d",
+      "origin": "ai"
+    },
+    "dataList[id=50009].desc": {
+      "pl": "Gdy E.G.O „Łzy Skażonej Krwi” ma wyposażone określona liczba jednostek, aktywują się poniższe efekty (liczą się też Tożsamości spoza pola walki)\n\n(2) Tożsamości <Ci, Którzy Władają> i <Ci, Którzy Służą>: Moc Starcia Podstawowych Umiejętności +1\nGdy HP Tożsamości <Ci, Którzy Władają> lub <Ci, Którzy Służą> spadnie w walce do Progu Przełamania lub niżej, nie ulega Przełamaniu, zyskuje 1 [YesdragonEnhance] i usuwa Próg Przełamania wyższy niż obecne HP (raz na walkę; nie dotyczy wymuszonego Przełamania)",
+      "kr_sha256": "86c2b5dc756d8e2913dbd041cae658968e8d261ba0865e92559019fc7bfbdf88",
+      "en_sha256": "a111c20650698e7b5c23d055b71a8af93444b48ed5662f83b8bc3ac6e84ab802",
+      "origin": "ai"
+    },
+    "dataList[id=50009].name": {
+      "pl": "Fale zrodzone ze smoczych łez",
+      "kr_sha256": "a72a60edf56e885508576b8d1fe75fa2153838f31cad765d7ab567e6b980901f",
+      "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c",
+      "origin": "ai"
+    },
+    "dataList[id=50010].desc": {
+      "pl": "(3) Tożsamości <Ci, Którzy Władają> i <Ci, Którzy Służą>: Moc Końcowa Podstawowych Umiejętności +1\n\nLimit wyjść z Przełamania na walkę z efektu Synergii (2) +1\n\nZa każde łącznie 3 (Przełamania zapobieżone efektem Synergii (2) + Przełamania w walce) wszystkich Tożsamości <Ci, Którzy Władają> lub <Ci, Którzy Służą> wszystkie Tożsamości <Ci, Którzy Władają> i <Ci, Którzy Służą> zyskują 1 [YesdragonEnhance] (nie dotyczy wymuszonego Przełamania; liczy się też rezerwa)\n\nJeżeli ta Tożsamość ma cechę <Wschód>, przed rozpoczęciem ataku własną Umiejętnością E.G.O „Łzy Skażonej Krwi” zyskuje 1 [YesdragonEnhanceHead]",
+      "kr_sha256": "3a8edf45b84e064acff3404e3517474711866d5a78c3dc8053bbe54db37822da",
+      "en_sha256": "ba7fce4330ba3b0cfa1d5429c65e1b09d626ff51abc5745e9e2233a4a23748a5",
+      "origin": "ai"
+    },
+    "dataList[id=50010].name": {
+      "pl": "Fale zrodzone ze smoczych łez",
+      "kr_sha256": "a72a60edf56e885508576b8d1fe75fa2153838f31cad765d7ab567e6b980901f",
+      "en_sha256": "ed2328b4dd4b8cdede027afc53e7dedf98f4bc32604e913571349634f10f9e9c",
       "origin": "ai"
     }
   }

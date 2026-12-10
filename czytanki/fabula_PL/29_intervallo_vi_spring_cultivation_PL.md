@@ -1706,7 +1706,7 @@ There was something clownish about his unpredictable movements, but they were al
 Both Jia Xichun and Sinclair's necks were marked by small imprints of the twig that pressed their skin...
 and Zilu, who had been standing next to me all along, had leaped a small distance away, seemingly deep in thought.
 And my neck hurts, too... Guess I wasn't spared from the lesson. I wonder if this fits that saying Yi Sang utters from time to time—"to lose one's nose with eyes open."
-**Nocny Wędrowiec Pijanej Dłoni:** Immerse yourselves; make sure your descent is slow and gradual. We've been focusing entirely on the self with your swings thus far, so you should find it quite easy to reach the state of emptiness of mind—
+**Nocny Wędrowiec Pijanej Dłoni:** Immerse yourselves; make sure your descent is slow and gradual. We've been focusing entirely on the self with your swings thus far, so you should find it quite easy to reach the state of emptiness of form—
 **Sinclair:** …….
 **Nocny Wędrowiec Pijanej Dłoni:** Tsk tsk, didn't I just say that one must take it slowly and gradually? To empty your mind already... Ah, I'd have taught you my everything had you entered under my tutelage long ago.
 **Jia Xichun:** A-am I doing this right...? No, wait. I need to relax more...

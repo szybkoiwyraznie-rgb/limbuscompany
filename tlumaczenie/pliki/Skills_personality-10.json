@@ -3879,6 +3879,528 @@
       "pl": "Przebiję cię szybko i pewnie",
       "kr_sha256": "7cb8d96e59cc1d7f86b813e26dd7022dbf9a41246d02a4c4bc29f08ffe9620fa",
       "en_sha256": "fb346f106df28e480fd12d9a4d646ed8c26dcf81357aa08be9954eb3f96391f9"
+    },
+    "dataList[id=1101801].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
+      "kr_sha256": "1447ed77c72b240c3558d6be8dd733582a83c95b128491e7a06217f1f99df544",
+      "en_sha256": "685b857fae91862f4d505874cdbec9007bff88a52075538f93b33db2f4f73852",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=1].desc": {
+      "pl": "Gdy ta Umiejętność zostanie odrzucona ze skrajnie lewego slotu, zyskuje 2 [Breath] i 3 [SipOfAlcoholAlly] (raz na turę)\n\n[WhenUse] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 1",
+      "kr_sha256": "b4d47c5644bc20bc9e3ebe21091ebdede842fa5713ac67bbd4923384738e0bdb",
+      "en_sha256": "6c71b643f5c3c3be96316a4513d02c77b8177e368c8bad5ddd6f97b381f0e1d0",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=1].name": {
+      "pl": "Wirujące cięcie z frontu [前旋斬]",
+      "kr_sha256": "eb2156aebd4ea63c3d0c6870097e6b019b9883fed6cfe0a41c929a06ad9a1511",
+      "en_sha256": "b7115589f6b4a964f84751283f662bcf70ba50b81e8ea50f4ff7e6d0ccf1e5fa",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
+      "pl": "<style=\"highlight\">[OnSucceedAttack] Nakłada +1 Licznika [Burst]</style>",
+      "kr_sha256": "abae10d1a7f334fe4b39a0525091cfc14af22dbf6ea2a3c965c6fa19017dacb4",
+      "en_sha256": "68c51b31115f339f88a61e9f7c115ba35ff2c6bce8be4d8587267030464d5ed5",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
+      "pl": "<style=\"highlight\">[OnStartCoin] zadawane obrażenia +(Siła [Breath] tej jednostki x Licznik [Breath] tej jednostki)% (maks. 10%)</style>",
+      "kr_sha256": "e4ec14695425767b9031f61b5183ac4c37bdb0e5e76d3ff947cbddcaf16da145",
+      "en_sha256": "0ae760812e2c3c7469b193e005be72e983849e1684922066f24dbe8acb5469e9",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=2].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
+      "kr_sha256": "72ca3d3ca49abaf4774d10809bd46faf64545fe7aa5c6cd0c88ce7710b8fb62b",
+      "en_sha256": "115bda225bddbd7781c4b25c90996c87c6c123c44c4d3835dbb2d87d4caa8f5a",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=2].desc": {
+      "pl": "Gdy ta Umiejętność zostanie odrzucona ze skrajnie lewego slotu, zyskuje 2 [Breath] i 3 [SipOfAlcoholAlly] (raz na turę)\n<style=\"highlight\">Jeżeli Szybkość tej jednostki jest wyższa od celu o 2 lub więcej, Moc Monet +1</style>\n\n[WhenUse] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 1",
+      "kr_sha256": "1c5ccc0eb65601b6e86710387de7e814537a92ac71838fbf7d2192aa4970114d",
+      "en_sha256": "6b86d806cdeceb5fe486da069ac53417a5da9be193702ad8f21d43cbc98d8726",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=2].name": {
+      "pl": "Wirujące cięcie z frontu [前旋斬]",
+      "kr_sha256": "eb2156aebd4ea63c3d0c6870097e6b019b9883fed6cfe0a41c929a06ad9a1511",
+      "en_sha256": "b7115589f6b4a964f84751283f662bcf70ba50b81e8ea50f4ff7e6d0ccf1e5fa",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zwiększa Licznik [Burst] celu o <style=\"highlight\">2</style>",
+      "kr_sha256": "52a5f4e5ace5a1e78fcefba1c3e6e3bbc3c227fce7895561386c9c93f75f1781",
+      "en_sha256": "99ae334db787eb49bff3f99dcfbdc9ce38ecc1f4e731e40c2d334300b5fbe99f",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnStartCoin] zadawane obrażenia +(Siła [Breath] tej jednostki x Licznik [Breath] tej jednostki)% (maks. <style=\"highlight\">20%</style>)",
+      "kr_sha256": "1b0e1305d7ba8d6fc42d07b83413f16c682ec05c5d1908f67e6253cfc16aa481",
+      "en_sha256": "03f64e1ccf2cd79ce1b5c0d46ebe1baaed363ccb63f418cb58c20ea12c2e27fe",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
+      "kr_sha256": "72ca3d3ca49abaf4774d10809bd46faf64545fe7aa5c6cd0c88ce7710b8fb62b",
+      "en_sha256": "115bda225bddbd7781c4b25c90996c87c6c123c44c4d3835dbb2d87d4caa8f5a",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=4].desc": {
+      "pl": "Gdy ta Umiejętność zostanie odrzucona ze skrajnie lewego slotu, zyskuje 2 [Breath] i 3 [SipOfAlcoholAlly] (raz na turę)\nJeżeli Szybkość tej jednostki jest wyższa od celu o 2 lub więcej, Moc Monet +1\n\n[WhenUse] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n<style=\"highlight\">[WhenUse] Moc Końcowa +1 za każde 4 (suma Siły [Breath] tej jednostki i Siły [Burst] celu) (maks. 3)</style>\n[WhenUse] Licznik [Breath] tej jednostki rośnie o 1",
+      "kr_sha256": "7d1fd83e67f485001561673e04462a29abca8d1d469bd9fccdfd76c7d184eb05",
+      "en_sha256": "88057210bd003d517635e18fa6a1b09bf136bcbf5035a7846f0f29861bff1303",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].levelList[level=4].name": {
+      "pl": "Wirujące cięcie z frontu [前旋斬]",
+      "kr_sha256": "eb2156aebd4ea63c3d0c6870097e6b019b9883fed6cfe0a41c929a06ad9a1511",
+      "en_sha256": "b7115589f6b4a964f84751283f662bcf70ba50b81e8ea50f4ff7e6d0ccf1e5fa",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 1 [Breath]",
+      "kr_sha256": "acfb8dd15313067fd0b05967135042218250723a800063bd8d3a6aaa7c937a4b",
+      "en_sha256": "a11f06fc6be6b181f8fafa2f3700c41b0917b8bf33bc159b5386d2b0ba24918e",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=1].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=1].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] przy co najmniej 4 [SipOfAlcoholAlly] używa tej Monety ponownie (raz na Umiejętność)",
+      "kr_sha256": "a90c9e211ab57dfbeab0d9156b867c605391239811a081a8c6f27eb9111b90a7",
+      "en_sha256": "4ea8247ad1ea9aaecf98d77a91f1b3ded5aabbef59a5e48b4319b9d1a7bfaf8f",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=1].desc": {
+      "pl": "Gdy ta Umiejętność zostanie odrzucona ze skrajnie lewego slotu, zyskuje 4 [SipOfAlcoholAlly] i 1 [Agility] w następnej turze (raz na turę)\n\n[WhenUse] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n[WhenUse] zyskuje 2 [Breath]",
+      "kr_sha256": "20241a3f953cdbc34b6f1b1838c5af91eb5d92b169994454a714675f4d2fde33",
+      "en_sha256": "2a22835967f1152f4add60fbaccb8c4700489064167dd9c090d815343ce6615e",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=1].name": {
+      "pl": "Upojenie [取]",
+      "kr_sha256": "b57303d825fce8f13ef0ac513f215bb3ea3d112bb68443d900f4d3bddfe5a567",
+      "en_sha256": "4d3a0bca4bd1eb99976afdf9d156b49cd1515a1b2cdf748547491ff236cd151d",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=2].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje <style=\"highlight\">2</style> [Breath]",
+      "kr_sha256": "fba7006fc691db5e4ce993576702c8071dedae8dd8ee3389de8f46908974c452",
+      "en_sha256": "be5ffb135d861a42b6e000dbd210e012beffbac50022b2255365764b3ac46346",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=2].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=2].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] przy co najmniej 4 [SipOfAlcoholAlly] używa tej Monety ponownie (raz na Umiejętność)",
+      "kr_sha256": "a90c9e211ab57dfbeab0d9156b867c605391239811a081a8c6f27eb9111b90a7",
+      "en_sha256": "4ea8247ad1ea9aaecf98d77a91f1b3ded5aabbef59a5e48b4319b9d1a7bfaf8f",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=2].desc": {
+      "pl": "Gdy ta Umiejętność zostanie odrzucona ze skrajnie lewego slotu, zyskuje 4 [SipOfAlcoholAlly] i 1 [Agility] w następnej turze (raz na turę)\n<style=\"highlight\">Jeżeli Szybkość tej jednostki przewyższa cel, Moc Starcia +(różnica Szybkości) (maks. 4)</style>\n\n[WhenUse] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n[WhenUse] zyskuje 2 [Breath]",
+      "kr_sha256": "8d1891d131c347ee1f5b73194fcecd1a0aa551d862abe910e0e80e78477fc522",
+      "en_sha256": "9119a47ce118147d6c7ef12081e215aba1a454e006a70c1838e6a78cfe191667",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=2].name": {
+      "pl": "Upojenie [取]",
+      "kr_sha256": "b57303d825fce8f13ef0ac513f215bb3ea3d112bb68443d900f4d3bddfe5a567",
+      "en_sha256": "4d3a0bca4bd1eb99976afdf9d156b49cd1515a1b2cdf748547491ff236cd151d",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zwiększa Licznik [Burst] celu o <style=\"highlight\">2</style>",
+      "kr_sha256": "52a5f4e5ace5a1e78fcefba1c3e6e3bbc3c227fce7895561386c9c93f75f1781",
+      "en_sha256": "99ae334db787eb49bff3f99dcfbdc9ce38ecc1f4e731e40c2d334300b5fbe99f",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zyskuje 2 [Breath]<style=\"highlight\"></style>",
+      "kr_sha256": "72ca3d3ca49abaf4774d10809bd46faf64545fe7aa5c6cd0c88ce7710b8fb62b",
+      "en_sha256": "115bda225bddbd7781c4b25c90996c87c6c123c44c4d3835dbb2d87d4caa8f5a",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Burst]",
+      "kr_sha256": "a28e9afe08f88e1ecd2913ef80802532ad580f4604ebfe629824ff8b1f970e9e",
+      "en_sha256": "e056a9fb376fbe315789f524ba2987464255c0690d67dbecb50f5057b06440de",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] przy co najmniej 4 [SipOfAlcoholAlly] używa tej Monety ponownie (raz na Umiejętność)",
+      "kr_sha256": "a90c9e211ab57dfbeab0d9156b867c605391239811a081a8c6f27eb9111b90a7",
+      "en_sha256": "4ea8247ad1ea9aaecf98d77a91f1b3ded5aabbef59a5e48b4319b9d1a7bfaf8f",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=4].desc": {
+      "pl": "Gdy ta Umiejętność zostanie odrzucona ze skrajnie lewego slotu, zyskuje 4 [SipOfAlcoholAlly] i 1 [Agility] w następnej turze (raz na turę)\nJeżeli Szybkość tej jednostki przewyższa cel, Moc Starcia +(różnica Szybkości) (maks. 4)\n\n[WhenUse] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n<style=\"highlight\">[WhenUse] jeżeli suma Siły [Breath] tej jednostki i Siły [Burst] celu wynosi 6 lub więcej, Moc Monet +1</style>\n[WhenUse] zyskuje 2 [Breath]",
+      "kr_sha256": "752f7584bfa009d0a736e09e6377c779675c226cc894310787e6ad5840345f48",
+      "en_sha256": "8d31001f1ad7d343baaf59428e3cef42f4c32bb2fc8e16e524c517d0c97282aa",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].levelList[level=4].name": {
+      "pl": "Upojenie [取]",
+      "kr_sha256": "b57303d825fce8f13ef0ac513f215bb3ea3d112bb68443d900f4d3bddfe5a567",
+      "en_sha256": "4d3a0bca4bd1eb99976afdf9d156b49cd1515a1b2cdf748547491ff236cd151d",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
+      "pl": "zadaje +30% obrażeń",
+      "kr_sha256": "26041d1d3dc7e48429ea4038d4da5ff96f613907ce8703cead60fe9a84b39b23",
+      "en_sha256": "4737823052851ef58fc156c320f8f7678ab5310d1334b9d991e1d2df80bd017b",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnStartCoin] zadawane obrażenia +(Siła [Breath] tej jednostki x Licznik [Breath] tej jednostki)% (maks. 60%)",
+      "kr_sha256": "91c2999da1f5021fe21c38526550101c2eaa83bf347f1b1f90beee3eee6e8106",
+      "en_sha256": "7aa4ad7d51e3c3b2c5ee1397923307e2ee923d7f3bcaa403a82c549ce60b33c6",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
+      "kr_sha256": "1447ed77c72b240c3558d6be8dd733582a83c95b128491e7a06217f1f99df544",
+      "en_sha256": "685b857fae91862f4d505874cdbec9007bff88a52075538f93b33db2f4f73852",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=3].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] zadaje obrażenia Pychy równe 10% końcowych obrażeń tej Monety",
+      "kr_sha256": "2e265c17963f982f4fc9e9c031445cff272dc58f55f14e2ca0b278ea2414cde0",
+      "en_sha256": "4f45f6966ff4213a657aeb3845121741105a8234e4440c2b966021231f22ca64",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=3].desc": {
+      "pl": "Gdy ta Umiejętność zostanie odrzucona ze skrajnie lewego slotu, zyskuje 2 [ResultEnhancement] i 6 [SipOfAlcoholAlly] (raz na turę)\nJeżeli Szybkość tej jednostki jest wyższa od celu o 2 lub więcej, Moc Monet +1\n\n[TurnStartBattle] jeżeli w żadnym slocie nie ma „Pijacki sen, rozkołysane fale”, a ta jednostka ma [Hoegwangbanjo] i [DrunkAwakeningAlly], zmienia się w „Pijacki sen, rozkołysane fale” (raz na turę; najpierw zmienia dolną Umiejętność skrajnie lewego slotu)\n[BeforeUse] jeżeli ta jednostka ma [DrunkAwakeningAlly], aktywuje się jako „Prawdziwe - Ostateczne ścięcie” (raz na turę)\n\n[WhenUse] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n[WhenUse] jeżeli suma Siły [Breath] tej jednostki i Siły [Burst] celu wynosi 6 lub więcej, Moc Monet +1\n[WhenUse] jeżeli ta jednostka ma [SamjaeGeombeop], Moc Końcowa +1, a wszystkie Monety stają się [SuperCoin]\n[WhenUse] zyskuje 3 [Breath]",
+      "kr_sha256": "680cd6c933ea5be6a62b38297ab93d662bf43b3ea8aa73a7ff695cf27f0ebdca",
+      "en_sha256": "9b758b65c62677ce4e054cad4e1a3bc9708eb838ba1b751d03ae2b0ce8440ca6",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=3].name": {
+      "pl": "Ostateczne ścięcie [眞鎭終斬]",
+      "kr_sha256": "452c0502359825efee068abe19d7fa230dea7163c9690b8d1c2969715362a833",
+      "en_sha256": "2e275ff4ea12b61be298b0837efb5b021ed1223a151d7ca01c6ca0d345ec3f9f",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] Zwiększa Licznik [Burst] celu o <style=\"highlight\">2</style>",
+      "kr_sha256": "52a5f4e5ace5a1e78fcefba1c3e6e3bbc3c227fce7895561386c9c93f75f1781",
+      "en_sha256": "99ae334db787eb49bff3f99dcfbdc9ce38ecc1f4e731e40c2d334300b5fbe99f",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 Licznika [Burst]",
+      "kr_sha256": "39f67fc5f5d4342fb415340cdd4626ad1246f162511f9b3821ecd1f36ed6c6f0",
+      "en_sha256": "a1048fb0647c457d1476c47812ae2b1cb464222aafe13c46abd9636c3be02d7a",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "Zadawane obrażenia +<style=\"highlight\">40%</style>",
+      "kr_sha256": "f1413def62d14ea862df99020175ab87aac7c942fe13fc771de0b06ef0e2c676",
+      "en_sha256": "687db6fa7e2fc880120400e8ae991a37aa65e48d24e4b5b6c70d0797f080da41",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnStartCoin] zadawane obrażenia +(Siła [Breath] tej jednostki x Licznik [Breath] tej jednostki)% (maks. <style=\"highlight\">100%</style>)",
+      "kr_sha256": "cf90dcc208532f99fbd53a18e6429abf30e7972f96e66538cfcacb3a9576b7fb",
+      "en_sha256": "59a98c90d020499f099e75791184dbdbb56bf359fed70676737f58aa74e24194",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] zyskuje 2 [Breath]",
+      "kr_sha256": "1447ed77c72b240c3558d6be8dd733582a83c95b128491e7a06217f1f99df544",
+      "en_sha256": "685b857fae91862f4d505874cdbec9007bff88a52075538f93b33db2f4f73852",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] zadaje obrażenia Pychy równe <style=\"highlight\">20%</style> końcowych obrażeń tej Monety",
+      "kr_sha256": "74f9666d6dbd723dd10b89ab12f57b857d3287387eef32978a4ce99c7df30a23",
+      "en_sha256": "36fed2a636b7efe860a0a3b926d1946a2c0915b898ca54d5d7d9703941777240",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=4].desc": {
+      "pl": "Gdy ta Umiejętność zostanie odrzucona ze skrajnie lewego slotu, zyskuje 2 [ResultEnhancement] i 6 [SipOfAlcoholAlly] (raz na turę)\nJeżeli Szybkość tej jednostki jest wyższa od celu o 2 lub więcej, Moc Monet +1\n\n[TurnStartBattle] jeżeli w żadnym slocie nie ma „Pijacki sen, rozkołysane fale”, a ta jednostka ma [Hoegwangbanjo] i [DrunkAwakeningAlly], zmienia się w „Pijacki sen, rozkołysane fale” (raz na turę; najpierw zmienia dolną Umiejętność skrajnie lewego slotu)\n[BeforeUse] jeżeli ta jednostka ma [DrunkAwakeningAlly], aktywuje się jako „Prawdziwe - Ostateczne ścięcie” (raz na turę)\n\n[WhenUse] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n[WhenUse] Moc Monet +1 <style=\"highlight\">za każde 6</style> (suma Siły [Breath] tej jednostki i Siły [Burst] celu) <style=\"highlight\">(maks. 2)</style>\n[WhenUse] jeżeli ta jednostka ma [SamjaeGeombeop], Moc Końcowa +1, a wszystkie Monety stają się [SuperCoin]\n[WhenUse] zyskuje 3 [Breath]",
+      "kr_sha256": "134e70d6195173a4f976a967dc8932e3ad4b1f8158d64b3ef545477df25a0dbb",
+      "en_sha256": "04c8ac49f62ceecd13e109287e3810cdbe7554e6986e1586307bb1c7d564ee3d",
+      "origin": "ai"
+    },
+    "dataList[id=1101803].levelList[level=4].name": {
+      "pl": "Ostateczne ścięcie [眞鎭終斬]",
+      "kr_sha256": "452c0502359825efee068abe19d7fa230dea7163c9690b8d1c2969715362a833",
+      "en_sha256": "2e275ff4ea12b61be298b0837efb5b021ed1223a151d7ca01c6ca0d345ec3f9f",
+      "origin": "ai"
+    },
+    "dataList[id=1101804].levelList[level=1].desc": {
+      "pl": "[StartBattle] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n\n[OnSucceedEvade] zyskuje 1 [Agility] w następnej turze (raz na turę)\n\n[OnBattleEnd] zużywa [SamjaeGeombeop], by odzyskać 8 Poczytalności (raz na turę)\n- jeżeli przy odzyskiwaniu Poczytalności tym efektem ma Maks. Poczytalność, zyskuje 1 [SlashResultUp] w następnej turze",
+      "kr_sha256": "a683308156d7fadb6caaff9ccdcf994e19bd8f2eda9e09cd2c167bb4aa8cc933",
+      "en_sha256": "4f4006e0ade8b4bb2169fcf64510e9d841d6ab7b55ea1c8a264d37e8fec048dd",
+      "origin": "ai"
+    },
+    "dataList[id=1101804].levelList[level=1].name": {
+      "pl": "Pijany Krok Cienia [醉影步]",
+      "kr_sha256": "768a0b41d517e112a3d1590b009c8bc4c2f381691aba864a3f6cf440b9b5ed75",
+      "en_sha256": "b69a43552978406d11f6734b2991040133cccf696e646bb306e1801b08aa3373",
+      "origin": "ai"
+    },
+    "dataList[id=1101804].levelList[level=4].desc": {
+      "pl": "<style=\"highlight\">Jeżeli Szybkość tej jednostki jest wyższa od atakującego o 2 lub więcej, Moc Monet +1</style>\n[StartBattle] [Discard] drugą, niewyposażoną Umiejętność z tego slotu\n\n[OnSucceedEvade] zyskuje 1 [Agility] w następnej turze (raz na turę)\n\n[OnBattleEnd] zużywa [SamjaeGeombeop], by odzyskać 8 Poczytalności (raz na turę)\n- jeżeli przy odzyskiwaniu Poczytalności tym efektem ma Maks. Poczytalność, zyskuje 1 [SlashResultUp] w następnej turze",
+      "kr_sha256": "e31f20032b99409d891678922b6d6e5d6cfe242625795162f6f012654cf52c93",
+      "en_sha256": "4001125b3e6bd858a1bbc661fbb8aea5aeca3164cb062a846d6cf86dd54335f7",
+      "origin": "ai"
+    },
+    "dataList[id=1101804].levelList[level=4].name": {
+      "pl": "Pijany Krok Cienia [醉影步]",
+      "kr_sha256": "768a0b41d517e112a3d1590b009c8bc4c2f381691aba864a3f6cf440b9b5ed75",
+      "en_sha256": "b69a43552978406d11f6734b2991040133cccf696e646bb306e1801b08aa3373",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnStartCoin] Jeżeli ta jednostka ma:\n- [Agility]: zadaje głównemu celowi +([Agility] tej jednostki x 20)% obrażeń (maks. 60%)\n- [SamjaeGeombeop]: ta Moneta zyskuje Moc Końcową +3\n- [DrunkAwakeningAlly]: do końca ataku odporność głównego celu na Cięcie +0,3",
+      "kr_sha256": "b59a665755b8afaace949ae25b737c23ccf2b07ec3eabb5446fd3c60ba2a047f",
+      "en_sha256": "c55f8db3e8c1ef1dd9224076a61df9e5adddc3a3818630af0aa22410dec91cc9",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=3].coinlist[#0].coindescs[#1].summary": {
+      "pl": "[OnStartCoin] zależnie od posiadanych [Agility], [SamjaeGeombeop] i [DrunkAwakeningAlly]: więcej obrażeń, Moc Końcowa, wyższa odporność głównego celu na Cięcie",
+      "kr_sha256": "af74466f0cb74adcd3f4b98d4c7bfd1518d0dde93178669f80d83dfb1d3f1d3d",
+      "en_sha256": "09da644786337c8078c6ef49330cd016515dbd27001785f124018bb3575a39a2",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=3].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] nakłada 5 [Burst] i zwiększa Licznik [Burst] o 3",
+      "kr_sha256": "71c996707d1790d6ed7bfd4f7a38a1aca1ccef22ed8e60a3c04f18e50f06d7f0",
+      "en_sha256": "be7166b2333a6dc85e06633ea649cad094075b18d93d69eec1e7b91d28208dc2",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=3].coinlist[#0].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] zadaje obrażenia Pychy równe 10% końcowych obrażeń tej Monety",
+      "kr_sha256": "2e265c17963f982f4fc9e9c031445cff272dc58f55f14e2ca0b278ea2414cde0",
+      "en_sha256": "4f45f6966ff4213a657aeb3845121741105a8234e4440c2b966021231f22ca64",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=3].desc": {
+      "pl": "Tej Umiejętności nie można ponownie użyć dzięki efektom zewnętrznym\n\n[WhenUse] Moc Końcowa +1 za każde 6 (suma Siły [Breath] tej jednostki i Siły [Burst] wszystkich atakowanych celów) (maks. 2)\n[WhenUse] zadaje głównemu celowi +50% obrażeń za każdy cel ataku mniej niż Waga Ataku tej Umiejętności (w walce skupionej: części)\n[WhenUse] zyskuje 4 [Breath]\n\n[EndSkill] zużywa całe [Agility], [SamjaeGeombeop] i [DrunkAwakeningAlly]\n[EndSkill] zyskuje [Hoegwangbanjo] (raz na walkę)",
+      "kr_sha256": "c55b74f56107f95c8bac509ea8579aac3be6ca2c370e808826cac443f11b177f",
+      "en_sha256": "877cc0db724dbfc38d55ce8aae398475a4b5aaa3b35e711f86a2631e24b880b1",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=3].name": {
+      "pl": "Prawdziwe - Ostateczne ścięcie [眞-眞鎭終斬]",
+      "kr_sha256": "ba6d95058eb80217045cc28e3867c4df91edc5592a3bfa187e6d4b27929e3da8",
+      "en_sha256": "2842a6916ce073c07689cd80bdf7a96841f331b6383e3fa412037090b074f950",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnStartCoin] Jeżeli ta jednostka ma:\n- [Agility]: zadaje głównemu celowi +([Agility] tej jednostki x <style=\"highlight\">30</style>)% obrażeń (maks. 60%)\n- [SamjaeGeombeop]: ta Moneta zyskuje Moc Końcową +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]: do końca ataku odporność głównego celu na Cięcie +<style=\"highlight\">0,5</style>",
+      "kr_sha256": "a78350e2ae6ece2e339502b4982ea01730c29cf423a32fe46c3d1f435d7da869",
+      "en_sha256": "640eb5a1ccf7f65d37af49dc149ca0e492f434fa01ea9a84a48a71bec5b5a799",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=4].coinlist[#0].coindescs[#1].summary": {
+      "pl": "[OnStartCoin] zależnie od posiadanych [Agility], [SamjaeGeombeop] i [DrunkAwakeningAlly]: więcej obrażeń, Moc Końcowa, wyższa odporność głównego celu na Cięcie",
+      "kr_sha256": "af74466f0cb74adcd3f4b98d4c7bfd1518d0dde93178669f80d83dfb1d3f1d3d",
+      "en_sha256": "09da644786337c8078c6ef49330cd016515dbd27001785f124018bb3575a39a2",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=4].coinlist[#0].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] nakłada 5 [Burst] i zwiększa Licznik [Burst] o 3",
+      "kr_sha256": "71c996707d1790d6ed7bfd4f7a38a1aca1ccef22ed8e60a3c04f18e50f06d7f0",
+      "en_sha256": "be7166b2333a6dc85e06633ea649cad094075b18d93d69eec1e7b91d28208dc2",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=4].coinlist[#0].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] zadaje obrażenia Pychy równe <style=\"highlight\">20%</style> końcowych obrażeń tej Monety",
+      "kr_sha256": "74f9666d6dbd723dd10b89ab12f57b857d3287387eef32978a4ce99c7df30a23",
+      "en_sha256": "36fed2a636b7efe860a0a3b926d1946a2c0915b898ca54d5d7d9703941777240",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=4].desc": {
+      "pl": "Tej Umiejętności nie można ponownie użyć dzięki efektom zewnętrznym\n\n[WhenUse] Moc Końcowa +1 za każde 6 (suma Siły [Breath] tej jednostki i Siły [Burst] wszystkich atakowanych celów) (maks. <style=\"highlight\">4</style>)\n[WhenUse] zadaje głównemu celowi +50% obrażeń za każdy cel ataku mniej niż Waga Ataku tej Umiejętności (w walce skupionej: części)\n[WhenUse] zyskuje 4 [Breath]\n\n[EndSkill] zużywa całe [Agility], [SamjaeGeombeop] i [DrunkAwakeningAlly]\n[EndSkill] zyskuje [Hoegwangbanjo] (raz na walkę)",
+      "kr_sha256": "cae5ec8ee78b994c675418a403514e6b9315103a918dbf00a52953a040839cdd",
+      "en_sha256": "7ebff392f0cab539cfc24631fd60aac6fc0de2ccb0074d93573817f7ba5a5818",
+      "origin": "ai"
+    },
+    "dataList[id=1101805].levelList[level=4].name": {
+      "pl": "Prawdziwe - Ostateczne ścięcie [眞-眞鎭終斬]",
+      "kr_sha256": "ba6d95058eb80217045cc28e3867c4df91edc5592a3bfa187e6d4b27929e3da8",
+      "en_sha256": "2842a6916ce073c07689cd80bdf7a96841f331b6383e3fa412037090b074f950",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 3 Licznika [Burst]",
+      "kr_sha256": "b5a7880a26d2a849c0af4d42f2f3bed99f365ba68bee852e0933bbd3b775faee",
+      "en_sha256": "def411e0029fc653c2c0d9ee156167cea89249559701b38167a7e48c350cfb28",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 5 [Burst]",
+      "kr_sha256": "39bc5edc0c7be8ab1fda36627469f20278c1011026bdc29d91e9394400d1e602",
+      "en_sha256": "6138e2c49abb5422fbcedd4ce0acfcc501f2642092114cb31eac4c3bf40fad82",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnStartCoin]\n- zadaje głównemu celowi +40% obrażeń\n- ta Moneta zyskuje Moc Końcową +3\n- do końca ataku odporność głównego celu na Cięcie +0,3",
+      "kr_sha256": "296cc2a3dbf4db5a1e300196f5b98fefbb814a85791f0ffb0dd63178f2b00411",
+      "en_sha256": "7cdbf852d4700fe18282e57663e868dacc9e9c6b08ac7494f676076bd5cee21d",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] zadaje obrażenia Pychy równe 10% końcowych obrażeń tej Monety",
+      "kr_sha256": "2e265c17963f982f4fc9e9c031445cff272dc58f55f14e2ca0b278ea2414cde0",
+      "en_sha256": "4f45f6966ff4213a657aeb3845121741105a8234e4440c2b966021231f22ca64",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable] w następnej turze",
+      "kr_sha256": "1258a58dc8c295e7fc06534a58c882d686cf8889bc4872a72c52f6f7cf25606f",
+      "en_sha256": "a7925365b7512805fa8f5367ff2da98654de3fee4d351e68974976d3ab47b21c",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].desc": {
+      "pl": "Ta Umiejętność nie podlega efektowi [Discard]\n\n[BeforeUse] jeżeli ta jednostka nie ma [DrunkAwakeningAlly], zmienia się w „Ostateczne ścięcie”\n\n[WhenUse] Moc Starcia +(liczba negatywnych efektów głównego celu/2) (maks. 2)\n[WhenUse] Moc Monet +1 za każde 6 (suma Siły [Breath] tej jednostki i Siły [Burst] wszystkich atakowanych celów) (maks. 3)\n[WhenUse] zadaje głównemu celowi +20% obrażeń za każdy cel ataku mniej niż Waga Ataku tej Umiejętności (w walce skupionej: części)\n[WhenUse] zyskuje 6 [Breath]\n[WhenUse] zyskuje 1 [Agility] w następnej turze\n\n[EndSkill] zużywa całe [Hoegwangbanjo] i [DrunkAwakeningAlly]",
+      "kr_sha256": "ee42b9d5d4f42ca39147d32bfaee175e1c2b00492ff4b134c6b60cd4a90068ce",
+      "en_sha256": "0c5adc60420f8ada49988ac78c651910cd1c1e29630a9512e1af6865a00c8e6c",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].flavor": {
+      "pl": "Tajna i mistrzowska technika Pijanej Dłoni. Mówi się, że w Mieście odziedziczyły ją tylko 2 osoby.",
+      "kr_sha256": "5bba6c93dfbd19b1cea881ba4fe87410b6d2ad1b846fc6605af4f24c1cfab526",
+      "en_sha256": "fbc1e70bf993695808134299d6ca8c9f6209a7988a56288c57bf76d42f978550",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=3].name": {
+      "pl": "Pijacki sen, rozkołysane fale [醉睡浪浪]",
+      "kr_sha256": "717cfa061993cbdfb00eb91796582d1a0c6f48169290d6692eaa528ddef6ae9b",
+      "en_sha256": "5e64a75eec1a7b220891009f74c412b2ea8917bec05b831e73da4da79e6e1b34",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].coinlist[#0].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] Licznik [Burst] rośnie o <style=\"highlight\">4</style>",
+      "kr_sha256": "2d8c2f771101b60ca4a0f6859a99ef581932c119e39d6c4d8f274c8cd346f9b6",
+      "en_sha256": "428148c2badf6ff59d1edb3e012de38b8a00f174ace5f5887a25de9cba2aab6b",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].coinlist[#1].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].coinlist[#1].coindescs[#1].desc": {
+      "pl": "[OnSucceedAttack] nakłada 5 [Burst]",
+      "kr_sha256": "39bc5edc0c7be8ab1fda36627469f20278c1011026bdc29d91e9394400d1e602",
+      "en_sha256": "6138e2c49abb5422fbcedd4ce0acfcc501f2642092114cb31eac4c3bf40fad82",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].coinlist[#2].coindescs[#0].desc": {
+      "pl": "[SuperCoin]",
+      "kr_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "en_sha256": "be272c4a73a2034128f0e4e50da1c7788fbf3c4b2794a10c384e607904c735d5",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].coinlist[#2].coindescs[#1].desc": {
+      "pl": "[OnStartCoin]\n- zadaje głównemu celowi +<style=\"highlight\">60%</style> obrażeń\n- ta Moneta zyskuje Moc Końcową +<style=\"highlight\">4</style>\n- do końca ataku odporność głównego celu na Cięcie +<style=\"highlight\">0,5</style>",
+      "kr_sha256": "62cbc12fa6b280ea25ab3fabc314e589b86eb951491e7c69775c572332e845a9",
+      "en_sha256": "3f784f1ea2902ed6dd2bbe6e9b1564183878d9b20d01ab6743253e2e74188e4a",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].coinlist[#2].coindescs[#2].desc": {
+      "pl": "[OnSucceedAttack] zadaje obrażenia Pychy równe <style=\"highlight\">20%</style> końcowych obrażeń tej Monety",
+      "kr_sha256": "74f9666d6dbd723dd10b89ab12f57b857d3287387eef32978a4ce99c7df30a23",
+      "en_sha256": "36fed2a636b7efe860a0a3b926d1946a2c0915b898ca54d5d7d9703941777240",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].coinlist[#2].coindescs[#3].desc": {
+      "pl": "[OnSucceedAttack] nakłada 1 [Vulnerable] w następnej turze",
+      "kr_sha256": "1258a58dc8c295e7fc06534a58c882d686cf8889bc4872a72c52f6f7cf25606f",
+      "en_sha256": "a7925365b7512805fa8f5367ff2da98654de3fee4d351e68974976d3ab47b21c",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].desc": {
+      "pl": "Ta Umiejętność nie podlega efektowi [Discard]\n\n[BeforeUse] jeżeli ta jednostka nie ma [DrunkAwakeningAlly], zmienia się w „Ostateczne ścięcie”\n\n[WhenUse] Moc Starcia +(<style=\"highlight\">liczba negatywnych efektów głównego celu</style>) (maks. 2)\n[WhenUse] Moc Monet +1 za każde 6 (suma Siły [Breath] tej jednostki i Siły [Burst] wszystkich atakowanych celów) (maks. <style=\"highlight\">4</style>)\n[WhenUse] zadaje głównemu celowi +<style=\"highlight\">40%</style> obrażeń za każdy cel ataku mniej niż Waga Ataku tej Umiejętności (w walce skupionej: części)\n[WhenUse] zyskuje 6 [Breath]\n[WhenUse] zyskuje <style=\"highlight\">2</style> [Agility] w następnej turze\n\n[EndSkill] zużywa całe [Hoegwangbanjo] i [DrunkAwakeningAlly]",
+      "kr_sha256": "da017f92441bc8e490a25f06a795738804708c0dac8101ceab246a1b32f66ddc",
+      "en_sha256": "7770ec8e5a0d6022c1e1905c5b664482558b11cbcf448c8f2dd8b76ecccac34b",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].flavor": {
+      "pl": "Tajna i mistrzowska technika Pijanej Dłoni. Mówi się, że w Mieście odziedziczyły ją tylko 2 osoby.",
+      "kr_sha256": "5bba6c93dfbd19b1cea881ba4fe87410b6d2ad1b846fc6605af4f24c1cfab526",
+      "en_sha256": "fbc1e70bf993695808134299d6ca8c9f6209a7988a56288c57bf76d42f978550",
+      "origin": "ai"
+    },
+    "dataList[id=1101806].levelList[level=4].name": {
+      "pl": "Pijacki sen, rozkołysane fale [醉睡浪浪]",
+      "kr_sha256": "717cfa061993cbdfb00eb91796582d1a0c6f48169290d6692eaa528ddef6ae9b",
+      "en_sha256": "5e64a75eec1a7b220891009f74c412b2ea8917bec05b831e73da4da79e6e1b34",
+      "origin": "ai"
     }
   }
 }

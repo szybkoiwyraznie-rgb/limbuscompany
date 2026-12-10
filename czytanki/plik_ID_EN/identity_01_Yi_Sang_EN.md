@@ -2158,7 +2158,7 @@ If Family Hierarch Candidate Ishmael is on the field, activate the following:
 - Turn Start: Apply 1 [Attack Power Up] on Family Hierarch Candidate Ishmael. If Ishmael has 10+ [Poise] Potency, apply 1 more [Attack Power Up]  
 - After this unit uses the Skill "Obsidian Stormrider's Crescent Decapitator", Family Hierarch Candidate Ishmael uses "Crimson Spring" as Assist Attack (once per turn)
 
-#### Pasywka bojowa: Adept Vanguard
+#### Pasywka bojowa: Adept Vanguard [筆頭先鋒]
 
 *od ulepszenia 1*
 
@@ -2177,7 +2177,7 @@ If Family Hierarch Candidate Ishmael is on the field, activate the following:
 - Turn Start: Apply 1 [Attack Power Up] on Family Hierarch Candidate Ishmael. If Ishmael has 10+ [Poise] Potency, apply 1 more [Attack Power Up]  
 - After this unit uses the Skill "Obsidian Stormrider's Crescent Decapitator", Family Hierarch Candidate Ishmael uses "Crimson Spring" as Assist Attack (once per turn)
 
-#### Pasywka bojowa: Adept Vanguard
+#### Pasywka bojowa: Adept Vanguard [筆頭先鋒]
 
 *od ulepszenia 2*
 
@@ -2206,7 +2206,7 @@ If Family Hierarch Candidate Ishmael is on the field, activate the following:
 - Turn Start: Apply 1 [Attack Power Up] on Family Hierarch Candidate Ishmael. If Ishmael has 10+ [Poise] Potency, apply 1 more [Attack Power Up]  
 - After this unit uses the Skill "Obsidian Stormrider's Crescent Decapitator", Family Hierarch Candidate Ishmael uses "Crimson Spring" as Assist Attack (once per turn)
 
-#### Pasywka bojowa: Adept Vanguard
+#### Pasywka bojowa: Adept Vanguard [筆頭先鋒]
 
 *od ulepszenia 4*
 

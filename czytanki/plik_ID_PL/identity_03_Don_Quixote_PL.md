@@ -2026,7 +2026,7 @@ Gdy 1 Sojusznik z najmniejszym Licznikiem [Ładunek] wśród zyskujących Liczni
 | Słowa kluczowe            | Rozerwanie, Zatonięcie                                                |
 | Data aktualizacji         | 20251120                                                              |
 
-#### Umiejętność 1 (×3): Przełamanie
+#### Umiejętność 1 (×3): Przełamanie [突破]
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2051,7 +2051,7 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 1
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Rozerwanie]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Zatonięcie]
 
-#### Umiejętność 2 (×2): Niepowstrzymany impet
+#### Umiejętność 2 (×2): Niepowstrzymany impet [破竹之勢]
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2146,7 +2146,7 @@ Gdy Władca Hongyuan Hong Lu uruchomi [Czcigodny Rozkaz], zyskuje poniższy efek
   
 W turze, w której ta jednostka weszła na pole przez Wejście z rezerwy lub Powrót, zyskuje 3 [Wyrastanie Rogów [發角]]
 
-#### Pasywka bojowa: Wybuchowy taran
+#### Pasywka bojowa: Wybuchowy taran [發破角碎]
 
 *od ulepszenia 2; posiadane 3× Obżar., posiadane 3× Przygnębienie*
 
@@ -2166,7 +2166,7 @@ Gdy Władca Hongyuan Hong Lu uruchomi [Czcigodny Rozkaz], zyskuje poniższy efek
   
 W turze, w której ta jednostka weszła na pole przez Wejście z rezerwy lub Powrót, zyskuje 3 [Wyrastanie Rogów [發角]]
 
-#### Pasywka bojowa: Wybuchowy taran
+#### Pasywka bojowa: Wybuchowy taran [發破角碎]
 
 *od ulepszenia 4; posiadane 3× Obżar., posiadane 3× Przygnębienie*
 

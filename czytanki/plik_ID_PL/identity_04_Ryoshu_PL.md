@@ -1412,7 +1412,7 @@ Na początku walki:
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20250320                                                              |
 
-#### Umiejętność 1 (×3): Błyskawiczny krok
+#### Umiejętność 1 (×3): Błyskawiczny krok [瞬步]
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |

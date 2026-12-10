@@ -649,9 +649,10 @@
       "origin": "ai"
     },
     "dataList[id=1011403].name": {
-      "pl": "Przodownik w awangardzie",
-      "kr_sha256": "cad777cb94eda83efc8ae732e861b2503de10f51e271eb2e688c173c2c4fb71e",
-      "en_sha256": "b673db2fe8400c1aa6a93323ca49fe7839c739b9ff65d0897a45b78a245c2ebd"
+      "pl": "Przodownik w awangardzie [筆頭先鋒]",
+      "kr_sha256": "b6143a0f3e6252fe7cad840b04c56eea62d574935171a87926b1000648c144dd",
+      "en_sha256": "941f38c10673592b767b5dadd8dd58d9751f2549d73b0be0cf9d7d2bb715bbf2",
+      "origin": "ai"
     },
     "dataList[id=1011411].desc": {
       "pl": "Zyskuje 1 [BreakthroughHorse] przy spełnieniu jednego z warunków:\n- Na początku ataku, gdy Szybkość tej jednostki jest większa od celu o 2 lub więcej\n- Gdy ta jednostka wywoła [VibrationExplosion] dwukrotnie swoimi Umiejętnościami (w tym Umiejętnościami E.G.O)\n- Gdy ta jednostka wygra Starcie posiadając [LegStrengthHorseYisang]\n※ Maks. 3 [BreakthroughHorse] na turę; nie można zdobyć ich Umiejętnością „Sierpowe Ścięcie Obsydianowego Jeźdźca Burzy”\n\n<style=\"highlight\">Podczas posiadania Tarczy Poziom Obrony tej jednostki rośnie o (wartość Tarczy / 10) (maks. 5; zaokrąglone w dół)</style>",
@@ -1311,9 +1312,10 @@
       "origin": "ai"
     },
     "dataList[id=1021203].name": {
-      "pl": "Gwiazda Dociekań Niebios",
-      "kr_sha256": "0cfe0120fb18d19db8c7eadbccb353312ae6ae1ecc24e9e4fd6f996532eff737",
-      "en_sha256": "1a4d5a8a463c1b732fed7bc1402e84ac2a678544b6e2f0ca7a91c3e0aef0e55a"
+      "pl": "Gwiazda Dociekań Niebios [天究星]",
+      "kr_sha256": "daae749b90c12e31b8621c4b6eda5b27a63beae4a4427f1654f2ba52fd8acc70",
+      "en_sha256": "5bd71a14154709aa3ef3350b795fd548bb42303d264c8619fafaa1c9c9cc96ed",
+      "origin": "ai"
     },
     "dataList[id=1021221].desc": {
       "pl": "Gdy sojusznik z najwyższą Szybkością zadaje obrażenia [Burst], zyskuje w następnej turze 1 [AttackUp] (maks. 3 razy na turę)",
@@ -1322,9 +1324,10 @@
       "origin": "ai"
     },
     "dataList[id=1021221].name": {
-      "pl": "Błyskawiczne ostrze",
-      "kr_sha256": "ccb0e13618f13076cc8af8b03203b0b4f6bbbabcb9aa7fc180b90f8bac406f88",
-      "en_sha256": "1572ce55a1f5b6a3f4d67bad6e8a7e93464c3d7ed54d3831a00323f6c2732734"
+      "pl": "Błyskawiczne ostrze [快刀]",
+      "kr_sha256": "012a902128f65ede41e8e5f1cdd4b56904f2cfbcd7582233c85b4a51a261411d",
+      "en_sha256": "e5785403989f3ff97b1edc0ad3c29918118beb6c1cc3dec32d0e480f9fad8293",
+      "origin": "ai"
     },
     "dataList[id=1021301].desc": {
       "pl": "Przy 4 [ArrowShiFau]: gdy ta jednostka zyskuje Moc [Breath] efektem podstawowej Umiejętności ataku, zwiększa Licznik [Breath] o 1 (2 razy na spotkanie; licznik limitu resetuje się, gdy [ArrowShiFau] spadnie do 3)\nJeżeli ta jednostka użyła Umiejętności „Błysk Łuku” przy 2+ [AimForTheGoal], zyskuje w następnej turze 1 [SlashDamageUp]",
@@ -2029,9 +2032,10 @@
       "origin": "ai"
     },
     "dataList[id=1031301].name": {
-      "pl": "Wybuchowy taran",
-      "kr_sha256": "f579f01449fe3e4aec4fad0aeeaba6daf7068f46a757c8460985e8194d1f67b1",
-      "en_sha256": "2fdd707dbcc010cfdb9361d09ad906fb0e19b1219f59acc84388e6a0f57ee6c5"
+      "pl": "Wybuchowy taran [發破角碎]",
+      "kr_sha256": "6c4fcbfd31c00acedb4238d6c08212763725bba0d282792e4501e2196aa9301f",
+      "en_sha256": "629f873a4efc0b87ef277fcab17564eab78f1bc0befbdfe5d2a01e468e30bda2",
+      "origin": "ai"
     },
     "dataList[id=1031301].summary": {
       "pl": "Zadaje więcej obrażeń zależnie od [Burst] i [Sinking] celu\nJeżeli ma [GrownHorns], ostatnia moneta podstawowych Umiejętności zadaje więcej obrażeń",
@@ -2063,9 +2067,10 @@
       "origin": "ai"
     },
     "dataList[id=1031311].name": {
-      "pl": "Wybuchowy taran",
-      "kr_sha256": "f579f01449fe3e4aec4fad0aeeaba6daf7068f46a757c8460985e8194d1f67b1",
-      "en_sha256": "2fdd707dbcc010cfdb9361d09ad906fb0e19b1219f59acc84388e6a0f57ee6c5"
+      "pl": "Wybuchowy taran [發破角碎]",
+      "kr_sha256": "6c4fcbfd31c00acedb4238d6c08212763725bba0d282792e4501e2196aa9301f",
+      "en_sha256": "629f873a4efc0b87ef277fcab17564eab78f1bc0befbdfe5d2a01e468e30bda2",
+      "origin": "ai"
     },
     "dataList[id=1031311].summary": {
       "pl": "Zadaje więcej obrażeń zależnie od [Burst] i [Sinking] celu\nJeżeli ma [GrownHorns], ostatnia moneta podstawowych Umiejętności zadaje więcej obrażeń",
@@ -3708,6 +3713,42 @@
       "kr_sha256": "8186f113a5fe5b75c61f27f5d27a39e8e86b4e5e14dbc162be7de745296f05e4",
       "en_sha256": "a3f852d7b0feaf5f209789fe752a36c0cf06bdd568c7bad433d76c68f09bd95d"
     },
+    "dataList[id=1051601].desc": {
+      "pl": "Zyskuje [SnakeHeatMeursault] równy wartości [BurstPoison] celu zmniejszonej przez sojuszników, łącznie z tą jednostką\nNa koniec walki zyskuje [SnakeHeatMeursault] równy własnemu Licznikowi [Breath] (maks. 3)\n\nZadawane obrażenia +5% za każdy [SnakeStance] na tej jednostce (maks. 15%)\nJeżeli cel ma [BurstPoison], zadawane obrażenia +5%",
+      "kr_sha256": "253e98e4c6d0e38a3d9630f9674dd2437c45f3a8bf2633625903be5bd79f78c4",
+      "en_sha256": "125931488ed6b362d42d2dcbd62f3fc171e3be8a8f3cb83be227aa795f969c2c",
+      "origin": "ai"
+    },
+    "dataList[id=1051601].name": {
+      "pl": "Mutacja Heishou [Si] / Przodownik Gałęzi Si",
+      "kr_sha256": "ffb2a32772fb1a6f4cd9a61fc7313aa019cec75fdf17dcf79b87c9dad18c6884",
+      "en_sha256": "d9f47b08084185e137b7a5182e1b1c39be62a455a7252b0512a75bfb8d5c72b6",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].desc": {
+      "pl": "Gdy Władca Hongyuan Hong Lu uruchomi [HeishouCombo], zyskuje poniższe efekty jako [HeishouComboCountHonglu]:\n- Moc Końcowa Podstawowych Umiejętności +2\n- Jeżeli rozkazał [HeishouCombo] sojuszniczej Tożsamości z <H Corp.>, nakłada na nią 2 [AttackDmgUp]\n- Jeżeli sojusznicza Tożsamość z <H Corp.> weszła przez Wejście Rezerwy lub Powrót, nakłada na nią 2 [AttackDmgUp]\n\nW turze, w której ta jednostka weszła na pole przez Wejście Rezerwy lub Powrót, zyskuje 3 [SnakeStance], a Licznik [Breath] rośnie o 3",
+      "kr_sha256": "5ab1c530e9c5c26f91cbb199c6a4ca035f29abbe2eebf79beddde1bbac6a525c",
+      "en_sha256": "9ee3943d774790ebf59ee5dd1b2fd2a03b7f5adb03fccc17b49d2e614abffd4a",
+      "origin": "ai"
+    },
+    "dataList[id=1051602].name": {
+      "pl": "Z mrocznego lasu wychyla się kieł [暗林出牙]",
+      "kr_sha256": "47a5878083df8e1dac34d7ed3d07ac7bf6dadae124a3fe22cd70cbe7f15f8996",
+      "en_sha256": "2f42ce5a04f7d8c88ac19c1fec8d6ee3580a4fa6e1c3652c730cdcd340d12cbd",
+      "origin": "ai"
+    },
+    "dataList[id=1051621].desc": {
+      "pl": "Na początku walki Licznik [Breath] 1 sojuszniczej Tożsamości przydzielonej najwcześniej rośnie o 2",
+      "kr_sha256": "d69a875332d93524f7d8da02612ced276958f2d612741ad4a7d7681cf42654a8",
+      "en_sha256": "577db3acd88a2d7cc1dce527241d36f4141cd23fac5ebe1ed3cc487fba3ed2f3",
+      "origin": "ai"
+    },
+    "dataList[id=1051621].name": {
+      "pl": "By pojmać zbójców, pojmij ich króla [擒賊擒王]",
+      "kr_sha256": "88db0231b35b42593c2c22dd58642bc5523a9c942b1ec831beec53f7b1968711",
+      "en_sha256": "e837c5900ab9c2c747c522fc485272911a64739a83c79b47c24c3a09f3e67213",
+      "origin": "ai"
+    },
     "dataList[id=1060101].desc": {
       "pl": "Odzyskuje w następnej turze 6 Poczytalności.",
       "kr_sha256": "086eee7b32ce22fec0c2b7f3597d7596dcb8a260c034f89d392a5b5294bdef84",
@@ -4854,9 +4895,10 @@
       "origin": "ai"
     },
     "dataList[id=1071402].name": {
-      "pl": "Kogut bojowy",
-      "kr_sha256": "bc2adcc3c7e96815b7d5e07f3dd1fbb5dd52e5b1cd4826c4f0948e770df54801",
-      "en_sha256": "7ef269dea8e13fd5a53698e0f28e2ea0f1993e06533afa0d50cd2a19ec55e436"
+      "pl": "Kogut bojowy [鬪鷄]",
+      "kr_sha256": "5634c0e562fecb24938336cf6b077788d05f801f17fbac10207e369f345798cb",
+      "en_sha256": "68c4543f002a28265a8dc7de41a285d97969447455bd8b7c079d5801cb9d29e4",
+      "origin": "ai"
     },
     "dataList[id=1071403].desc": {
       "pl": "W tym spotkaniu, gdy ta jednostka otrzymuje obrażenia redukujące HP do 0, unieważnia te obrażenia; jej HP nie spada poniżej 1 w tej turze\nPóźniej, na początku następnej tury odzyskuje HP równe (20 + własne [Combustion])% Maks. HP, po czym jej [Combustion] wygasa (maks. 49%; 1 raz na spotkanie)",
@@ -6753,9 +6795,10 @@
       "origin": "ai"
     },
     "dataList[id=1101402].name": {
-      "pl": "Kogut bojowy",
-      "kr_sha256": "bc2adcc3c7e96815b7d5e07f3dd1fbb5dd52e5b1cd4826c4f0948e770df54801",
-      "en_sha256": "7ef269dea8e13fd5a53698e0f28e2ea0f1993e06533afa0d50cd2a19ec55e436"
+      "pl": "Kogut bojowy [鬪鷄]",
+      "kr_sha256": "5634c0e562fecb24938336cf6b077788d05f801f17fbac10207e369f345798cb",
+      "en_sha256": "68c4543f002a28265a8dc7de41a285d97969447455bd8b7c079d5801cb9d29e4",
+      "origin": "ai"
     },
     "dataList[id=1101421].desc": {
       "pl": "Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Combustion] albo [Burst] swoimi Umiejętnościami, nakłada 1 Mocy [Combustion] i [Burst] (1 raz na turę)",
@@ -7009,6 +7052,54 @@
       "pl": "Nakłada [Agility] w nast. turze na sojusznika z najniższą Szybkością\nJeżeli ten sojusznik to Fikser, zamiast tego nakłada [Agility] i [AttackUp] w nast. turze",
       "kr_sha256": "e1936b7141c5039e0895064462ff98ed2f20456f6862ca98f4b13c9f8e182ce2",
       "en_sha256": "b65094dd44c6116f4374e24358e170ab16da0ff682aee0ec504240d3c8fc7d16",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].desc": {
+      "pl": "Na początku walki nakłada [SamjaeGeombeop] na tę jednostkę i na (najwyższy Rezonans) innych sojuszniczych Tożsamości z <H Corp.> przydzielonych najwcześniej (maks. 8)\n\nNa początku walki nakłada [Paju] na wszystkich wrogów (w walce skupionej: części)",
+      "kr_sha256": "7e5e93df01d6917ccb4a66319fb32a6296f3b880c7e6a5e310dfa1bc4f8ef517",
+      "en_sha256": "64dd2b129c2383edf4a6958aa62e5acc60000330032f4708d90adba27307b1f6",
+      "origin": "ai"
+    },
+    "dataList[id=1101801].name": {
+      "pl": "Nauki Pijanej Dłoni",
+      "kr_sha256": "99eae8fa4a7346acd28bd2c086c33c2436d5be3cff950516d8992d1de8ac88b5",
+      "en_sha256": "c6b7e40c89b19df77c6a7f9e89adf56d5db7ed0d0bb35768d5d1f3e8f9c95e48",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].desc": {
+      "pl": "Na początku tury, jeżeli ta jednostka nie ma [DrunkAwakeningAlly], a ma co najmniej 8 [SipOfAlcoholAlly], zużywa 8 [SipOfAlcoholAlly] i zyskuje [DrunkAwakeningAlly]\n\nW turze, w której ta jednostka weszła na pole przez Wejście Rezerwy lub Powrót, zyskuje 4 [SipOfAlcoholAlly]\n\nGdy otrzymuje rozkaz ataku nieopartego od pasywki „Władca Heishou” Władcy Hongyuan Hong Lu, liczy się jako frakcja <Wataha Heishou> lub <Ród Jia>",
+      "kr_sha256": "4e2fa0827b9dc73cbc04904ff90fe0bba9e46c004d8fbf8ee7f065ff0a45c778",
+      "en_sha256": "f78f75802ce157ade2b67ed661c042d3c2d603fb5fdd8ed47ad7c86317694b8d",
+      "origin": "ai"
+    },
+    "dataList[id=1101802].name": {
+      "pl": "Ze starego, mocnego, mętnego wina… wypłynie czysta esencja.",
+      "kr_sha256": "d98125ff6af197038ad51024ab66aa75b9bd5504d240ed0cf1d83cc42c6970a8",
+      "en_sha256": "855f53456342e39a2888146483a7c5cbf1462679c06a80b98c3ca2cae6f05c89",
+      "origin": "ai"
+    },
+    "dataList[id=1101811].desc": {
+      "pl": "Na początku walki nakłada [SamjaeGeombeop] na tę jednostkę i na (1 + najwyższy Rezonans) innych sojuszniczych Tożsamości z <H Corp.> przydzielonych najwcześniej (maks. 8)\n\nNa początku walki nakłada [Paju] na wszystkich wrogów (w walce skupionej: części)",
+      "kr_sha256": "843d30988fdb12a708b289c1ff41cf54394bc4563c32c79221712f01da2c597c",
+      "en_sha256": "b8611dbf66c04b8e8d5e4502e0427fef86fe5d85a5322853e860579ba2805b5d",
+      "origin": "ai"
+    },
+    "dataList[id=1101811].name": {
+      "pl": "Nauki Pijanej Dłoni",
+      "kr_sha256": "99eae8fa4a7346acd28bd2c086c33c2436d5be3cff950516d8992d1de8ac88b5",
+      "en_sha256": "c6b7e40c89b19df77c6a7f9e89adf56d5db7ed0d0bb35768d5d1f3e8f9c95e48",
+      "origin": "ai"
+    },
+    "dataList[id=1101821].desc": {
+      "pl": "1 sojusznicza Tożsamość przydzielona najwcześniej zadaje +(odsetek utraconego HP tego sojusznika/2)% obrażeń Podstawowymi Umiejętnościami ataku nakładającymi Siłę lub Licznik [Burst] (maks. 20%, zaokrąglone w dół)",
+      "kr_sha256": "23fb6b67184ff52b12bc59ef58c568dae605d4620bf22e92f02e71bf45eaee41",
+      "en_sha256": "736809b0dea2e4b4c650873e517215a536bf86a9e0624d1148208d3ccd468f8f",
+      "origin": "ai"
+    },
+    "dataList[id=1101821].name": {
+      "pl": "Pijacki trening",
+      "kr_sha256": "1c93b8808d50e4c50770df89e45941b31c021f9e38e8d4511b2a56b4edbb6aa2",
+      "en_sha256": "c64ae213773be627cb56febc3301677327527628822fdd4409c3bb77f0a451a2",
       "origin": "ai"
     },
     "dataList[id=1110101].desc": {

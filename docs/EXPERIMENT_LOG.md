@@ -2949,3 +2949,72 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `3 087 375` B, MD5 `9aec4028…2c461c`, SHA-256 `b4efd278…ef0ee7`; zmienione:
   deploymenty Warp Express, Canto VII, inne wydarzenia, plik ID Gregora). v50 i
   v44 do kosza.
+
+## E-120 · 2026-12-10 · Aktualizacja gry `27283367`: import, zwrotki AI `B05` i `K24`, pakiet przyrostowy — patch v52, Czytanki v46
+
+- **Wejście:** pełna paczka zbieracza `LCB_DANE_20261210_112353_a5f8c2.zip`
+  (`19 434 950` B, SHA-256 `4e48c0e1…7dc28c`), zebrana po najnowszym patchu;
+  `validate_collector_return.py`: 0 problemów, build Steam **`27283367`**,
+  `Localize` `2 482` `kr` / `2 439` `en`.
+- **Audyt (`audit_update.py --old-rev HEAD`):** `kr` +17 plików / 64
+  zmienione, liście +1 687 / 148 zmienionych / 2 usunięte; `en` +17 / 64,
+  liście +1 677 / 156 / 2. Treść: powtórka wydarzenia Wiosenne szlify
+  (`*-cultivation-re`, `EGOgift_cultivation-BokGak`, samouczki BokGak), Lustro 8
+  (`Skills_Abnormality_Mirror8*`), `Announcer_Nightdrift_61`, `ProjectGSSpeech`
+  (314 kwestii Xichun i Sinclaira), dwie nowe Tożsamości — Meursault „Wataha
+  Heishou - Przodownik Gałęzi Si” (10516) i Sinclair „Nocny Wędrowiec Pijanej
+  Dłoni” (11018) — z historiami, umiejętnościami, pasywkami i E.G.O,
+  `StoryTheaterDanteNote(Detail)_14` (Notatki Dantego z Canto IX),
+  `LimtochessUI` (220), przekreślone cechy `UnitKeyword` (`*_CANCELED`).
+  Fabuła: 362 linie KR w `StoryData` (Intervallo VI, Warp Express, 2 historie
+  Tożsamości) — wyłącznie dla Tłumacza (D-13); 144 nowe kwestie Tożsamości
+  (`PersonalityVoiceDlg`) poza zakresem (O-08).
+- **Ustalenie (hanja):** gra dopisała znaki chińskie (`[漢字]`) do 61 nazw
+  przetłumaczonych przez Tłumacza (np. 오혈읍루 → 오혈읍루 [汚血泣淚]); zmiana
+  KR unieważnia wpis po skrócie. Wpisy wypadły z magazynu i wróciły w `B05`
+  jako „brzmienie Tłumacza + [漢字]” (`origin: ai`, do potwierdzenia przez
+  Tłumacza w pakiecie przyrostowym).
+- **Import:** `import_data.py --localize <zip>` → `index/` (`MANIFEST.json`
+  build `27283367`); StaticData bez zmian (OpenLethe `281f0bf9` nadal
+  najnowszy — nowe Tożsamości nie mają jeszcze profili w plikach ID);
+  `story_index.py`: 36 rozdziałów / 807 scen / 188 historii Tożsamości.
+- **Odtworzenie magazynu:** 6 pozycji rejestru (`K03`, `K04`, `K14`, `B04`,
+  `K18`, `K21`) dostało `"starszy_pakiet": true`. Skutek: wpisy Tłumacza
+  `56 814` → `56 753` (61 nazw z dopisanym hanja), AI `72 854` → `72 765`
+  (teksty ze zmienionym KR), 2 osierocone adresy `LimtochessUI` usunięte.
+- **Zwrotka AI `B05`** (`zwrotki/ai/B05_aktualizacja_27283367/`, 33 pliki,
+  1 150 pozycji / 1 415 adresów): `export_zwrotka_ai.py --tryb puste --id B05`
+  zawężony do adresów zmienionych w `27283367` (bez `StoryData` i
+  `PersonalityVoiceDlg`). 760 unikalnych tekstów KR: 334 pozycje z identycznym
+  KR w magazynie (109 Tłumacza, 225 AI — Tłumacz ma pierwszeństwo), 25 nazw
+  „Tłumacz + [漢字]”, 735 przełożonych ręcznie z KR (robocze
+  `paczki_ai/B05_robocze/tr_01…tr_15.json`, klucz = numer pozycji listy).
+  Formy Tłumacza sprawdzane po KR przed każdym nowym terminem (Shi Huazhen,
+  Władca Heishou, Ród Jia, Kandydat na głowę rodu, Upojenie, Bez dźwięku / bez
+  formy / bez myśli, Szkarłatna wiosna, Klin Grzebiący Kwiaty, Ostateczne
+  ścięcie, Pijacki sen, rozkołysane fale, Nowe Koło Dziewięciu, Dom Towarowy
+  Sisyphe, konserwy z doświadczeniem, Punkt Zagubionych Dzieci…); nowe wybory
+  AI dopisane do `paczki_ai/SLOWNIK_TERMINOW.md` (sekcja B05 / K24). Tytuł
+  10516 z `\n` jak tytuły Heishou Tłumacza. Limity pól dotrzymane (6 pozycji
+  skróconych); 0 ostrzeżeń importera.
+- **Zwrotka AI `K24`** (`zwrotki/ai/K24_mowcy_ID_27283367/`, wyjątek od D-13
+  z E-114): 6 nowych pozycji słownika mówców z historii P10516 / P11018 —
+  Stary kamerdyner, Shi Dazhen, Strażnik Jialan, Nocny Wędrowiec Pijanej Dłoni,
+  Wataha Heishou - Przodownik Gałęzi Si, Straż Jialan.
+- **Kontrola:** `rebuild_store.py --write` i `--check` (bajt w bajt), testy
+  117/117, `check_repository.py` OK. Magazyn: `1 975` plików, Tłumacz
+  `56 753`, AI `74 180`; słownik fabuły Tłumacz 808 / AI 232.
+- **Pakiet przyrostowy dla Tłumacza:**
+  `pakiet_przyrostowy_27030324_do_27283367.zip` (`205 079` B, SHA-256
+  `c0c40669…df8b`; `--delta-scope items`): 5 scen (4 pliki `.md`: Intervallo
+  IV, Intervallo VI, historie Tożsamości Meursaulta i Sinclaira), 6 pozycji
+  słownika mówców, 24 pliki widoków, 1 547 pustych pozycji PL, 89 wypełnionych
+  kontekstowo.
+- **Wydanie:** patch v52 `LCB_PL_Polski_27283367.zip` (na Dysku
+  `…_v52.zip`; `7 675 477` B, MD5 `b479f2a5…5a1f`, SHA-256 `0597f7f7…b096`):
+  `2 440` plików JSON, `153 234 / 195 187` = `78,51%` (Tłumacz `74 160` =
+  `37,99%`); Czytanki v46 `LCB_Czytanki_PL_2026-12-10_v46.zip` (112 MD,
+  `3 095 118` B, MD5 `040f19eb…4853`, SHA-256 `359d2cf3…ea7`;
+  zmienione 45 plików: historie Tożsamości Meursaulta i Sinclaira, Notatki
+  Dantego, deploymenty Canto IV/V/VII/IX, Wiosenne szlify, E.G.O Hong Lu /
+  Ishmael / Sinclaira, pliki ID). v51 i v45 do kosza.

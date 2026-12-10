@@ -258,9 +258,9 @@ przy trafieniu rozbitym [Moneta Niezniszczalna]em nie uruchamia efektu [Rozerwan
 
 zadaje +50% obrażeń Przełamanym wrogom
 - **Stratuję… i zmiażdżę na miazgę** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Drżenia]
-- **Dusza ulatuje w biały dzień** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Drżenia] na celach bez [Drżenie] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
+- **Dusza ulatuje w biały dzień** — Jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Monetą z efektem [Wybuch Drżenia] celu bez [Drżenie] (nie zyskuje [Odrzut], jeżeli osiągnął maksimum)
 
-na koniec tury, jeżeli Licznik [Odrzut] jednostki osiągnął maksimum, zużywa go cały, a następnie traci 1 [Kroczący【Wu】] w następnej turze
+Na koniec tury, jeżeli [Odrzut] jednostki osiągnął maksimum, zużywa go cały i traci 1 [Kroczący【Wu】]
 - **Nie zostawię ani jednej plugawej łuski…** — na Początku tury zyskuje 1 [Wzrost Poziomu Ataku] za każde 2 Szybkości tej jednostki (maks. 2)
 przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Obrażeń Uderzenia]
 - **Jak śmiesz tu wkraczać…!** — po przegranej w Starciu: jeżeli Moneta celu była Monetą Plus, cel przywraca 5 SP; jeżeli była Monetą Minus, cel traci 5 SP (nie uruchamia się, jeżeli SP celu wynosi -40 lub mniej), a następnie daje 2 zasoby E.G.O Afinności Umiejętności użytej przez cel (3 razy na turę)

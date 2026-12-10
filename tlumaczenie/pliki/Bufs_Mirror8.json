@@ -1,8 +1,92 @@
 {
   "entries": {
+    "dataList[id=AlriuneGift].desc": {
+      "pl": "- Maks.: 1\n- Otrzymuje +10% obrażeń HP od Zatonięcia oraz +10% obrażeń Przełamania od Wybuchu Drżenia",
+      "kr_sha256": "28ba07169187b9d44ba534b2fb10d98fde1b2a28eadd68aa4d3c2aca59a6daa4",
+      "en_sha256": "a1ef365a86f599a30faa1a16a2897bc904169d08f1b5f387544bbe508d6d4d50",
+      "origin": "ai"
+    },
+    "dataList[id=AlriuneGift].name": {
+      "pl": "Woń Różowego Kwiatu",
+      "kr_sha256": "e779621edc145b8e780ff8ba64402af47845577fb053c3a9e1f760998f0c1281",
+      "en_sha256": "dd1cc51aa482bb47b6b73cc97a73ef535eeef84f85f98a002b09101555c89b81",
+      "origin": "ai"
+    },
+    "dataList[id=AlriuneSillageMirror].desc": {
+      "pl": "- Maks. ładunków: 30\n- Na koniec tury otrzymuje obrażenia Poczytalności równe liczbie ładunków\n- Przy otrzymaniu obrażeń od Zatonięcia zyskuje 1 ładunek\n- Przy Wybuchu Drżenia nakłada 1–2 „Subtelnego Aromatu” na 3 innych losowych sojuszników\n- Przy Maks. ładunków zyskuje 2 Drżenia i wywołuje Wybuch Drżenia, otrzymuje obrażenia Przygnębienia równe własnemu Zatonięciu, a Subtelny Aromat znika; do końca tury nie można go zyskać\n- Przy śmierci rozdziela losowo między sojuszników połowę własnych ładunków „Subtelnego Aromatu” (zaokrąglone w dół)\n- Znika przy zmianie fali",
+      "kr_sha256": "18c53cf1aa0361ad61704ce83a5cd35cd0fb57066f89c7b728bb3f8a5ee0240c",
+      "en_sha256": "6491158ba2c93426e4e466413e6d3438eb30230ebbb5d5a23cf94b65154ed102",
+      "origin": "ai"
+    },
+    "dataList[id=AlriuneSillageMirror].flavor": {
+      "pl": "Zapach rodzi tęsknotę. A tęsknota — serdeczny ból.",
+      "kr_sha256": "96fb92d033927aa5feab9476ce6ef729e25031f3fa44f04c2d9f9aecf162ab4f",
+      "en_sha256": "150964ee2bc3122bd6deb8e2d0e0d53093e4a76bf95c3dd35472d3f7cb023732",
+      "origin": "ai"
+    },
+    "dataList[id=AlriuneSillageMirror].name": {
+      "pl": "Subtelny Aromat",
+      "kr_sha256": "6ce792a5f988f1d8ee7c1570a3f7436f8c7c1524fa3778150349de10c69936bf",
+      "en_sha256": "6c902bd8c379992589c2ea65d631f0acb5f7c4fba79a84ad387d4d3f11f796d3",
+      "origin": "ai"
+    },
+    "dataList[id=BlackYarnEX_LowMorale].desc": {
+      "pl": "- Niskie Morale\n- Przy trafieniu nakłada na atakującego 1 Splątania (3 razy na Umiejętność)\n- Przy użyciu Umiejętności, jeżeli głównym celem jest jednostka przydzielona najwcześniej, Moc Starcia +1",
+      "kr_sha256": "d9e469f420dfbea45e4b01833e7ac7eb0c1812ebddc339bbc604448df13d731b",
+      "en_sha256": "1562b99409b6dc1e29d9574c35e20af2799b632fe0e8a627d66627ff15748eee",
+      "origin": "ai"
+    },
+    "dataList[id=BlackYarnEX_LowMorale].name": {
+      "pl": "Pogrążone w Żałobie po Dziecku",
+      "kr_sha256": "5672d688023ccf2ab90cec249748d959082c1285763fab960155beada1b213c7",
+      "en_sha256": "94d5c6ff576310bf4521502a375effdf65ec66054090c3a2ddbf0605665cc81d",
+      "origin": "ai"
+    },
+    "dataList[id=BlackYarnEX_Panic].desc": {
+      "pl": "- Panika\n- Wszystkie Ataki celują w Tożsamość przydzieloną najwcześniej\n- Przy użyciu Umiejętności, jeżeli głównym celem jest Tożsamość przydzielona najwcześniej, Moc Starcia +3\n- Na początku walki wszystkie Monety Umiejętności stają się [Niezniszczalnymi Monetami]\n- Przy trafieniu nakłada na atakującego 1 Splątania (6 razy na Umiejętność)",
+      "kr_sha256": "040a523c44ae1fd2b024dc5d357135f75d3d1cd6188ae0cb5eb268097f3b3b69",
+      "en_sha256": "5c44f725a26a82f52702bc8cd7d67824cec6575c4fb6afd5b1fca6d020d538ac",
+      "origin": "ai"
+    },
+    "dataList[id=BlackYarnEX_Panic].name": {
+      "pl": "Pogrążone w Żałobie po Dziecku",
+      "kr_sha256": "5672d688023ccf2ab90cec249748d959082c1285763fab960155beada1b213c7",
+      "en_sha256": "94d5c6ff576310bf4521502a375effdf65ec66054090c3a2ddbf0605665cc81d",
+      "origin": "ai"
+    },
+    "dataList[id=FlowerLaurelWreathMirror].desc": {
+      "pl": "- Usuwa wszystkie Progi Przełamania\n- Moc Starcia +2\n- Obrażenia Poczytalności od Zatonięcia -50% (zaokr. w dół)\n- Na koniec tury odzyskuje 10 Poczytalności i zyskuje 5 Pośpiechu w następnej turze\n- <color=#ff6000><mark color=#ff000040><b><u>Po wygranym Starciu wszyscy sojusznicy (wraz z nią i Wsparciem) odzyskują 5 Poczytalności</color></mark></b></u>\n- Znika przy zmianie fali",
+      "kr_sha256": "f0bb8043327ca133671f4adb3e1b286237c3449cb91c19256734a10a96fad5e8",
+      "en_sha256": "43d52bc1eb9b3c577ab09a5a57df848bdce03b0edb1e4a4f97cecdd1bff785e9",
+      "origin": "ai"
+    },
+    "dataList[id=FlowerLaurelWreathMirror].flavor": {
+      "pl": "Niech wyznanie grzechów rozkwita pod kwiatową wonią.",
+      "kr_sha256": "1b88eda01062f437811701bde8cf5d63d1728486e26402d76a78ccc6f52255e4",
+      "en_sha256": "5a36d33558f8764b06ab16d5760601866a84dc87bc3de947d9da6b3ed08c01a2",
+      "origin": "ai"
+    },
+    "dataList[id=FlowerLaurelWreathMirror].name": {
+      "pl": "Wieniec Laurowy Zadośćuczynienia",
+      "kr_sha256": "7d6c1a454890f573bb1174248538aa537422d9dd314835d61d7e98972fcf681b",
+      "en_sha256": "6a74e47c735b0a93b0dd7d07588128446897795a0e715475b2b787a943302f75",
+      "origin": "ai"
+    },
+    "dataList[id=RailWayTwoGift].desc": {
+      "pl": "Maks.: 15\nAktywne efekty\n{0}",
+      "kr_sha256": "1d6ae7d6fd659daebd099547dc7a3f13c24f72de047dd848897598153a61d509",
+      "en_sha256": "16ad1198b7c76c207878bf7f22f75e7ae665dec972c7d995617754a24d4508ec",
+      "origin": "ai"
+    },
+    "dataList[id=RailWayTwoGift].name": {
+      "pl": "Cykl",
+      "kr_sha256": "f16e733fcdca8685bc98265e29c79191e9f336ec1b9391d271541d6769d9dd0d",
+      "en_sha256": "518653530449cca8e2fb27b7d3c3d3c10394feac2cfa74769e6c125206477d81",
+      "origin": "ai"
+    },
     "dataList[id=SoundOfStorm].desc": {
-      "pl": "Maks.: 3\n- Za każdą wartość Moc Monet +1, Umiejętności podstawowe zadają wrogom +15% obrażeń\n- Znika, gdy Heathcliff Wild Hunt wycofa się lub zginie",
-      "kr_sha256": "b2210b51f0e0b5bdb115005e53ba21c793971f5f0e186aa7c5c36080ae5caf2e",
+      "pl": "- Maks.: 3\n- Za każdy punkt wartości Moc Monet +1, a Podstawowe Umiejętności zadają wrogom +15% obrażeń\n- Znika, gdy Heathcliff Wild Hunt wycofa się lub zginie",
+      "kr_sha256": "961b21da875b6466acd8c37c40307107fb04d4e2fa00514b4e316378c03dc51e",
       "en_sha256": "4f022e02478ec9e2009398b3a76611f0f55ea48417623b62dc59d87a30b8a23b",
       "origin": "ai"
     },
@@ -10,6 +94,30 @@
       "pl": "Grzmot",
       "kr_sha256": "b556aac493e21658cc5f43f98a0093fad78c6e8888e9101d8faca3c4247164a0",
       "en_sha256": "ada8fdda594e59a9b83252dc66306b5c337334df8d4b37eedc20538e38aba9af",
+      "origin": "ai"
+    },
+    "dataList[id=YesDragonGift].desc": {
+      "pl": "- Maks.: 1\n- Monety skrajnie lewej Podstawowej Umiejętności ataku na panelu tej jednostki stają się Monetami Niezniszczalnymi\n- Na początku tury zyskuje 6 Wzrostów Poziomu Ataku i 6 Spadków Poziomu Obrony\n- Znika po śmierci lub Odwrocie",
+      "kr_sha256": "1e0db2bc05bacf64c5659decea45788594c07064c875cf5d67640a7e6d611986",
+      "en_sha256": "9426421dca8d855d9de3814427842536549bc6c1d61dd5626360e315dce3c841",
+      "origin": "ai"
+    },
+    "dataList[id=YesDragonGift].name": {
+      "pl": "Klin Grzebiący Kwiaty",
+      "kr_sha256": "b6fd4c34d0bb67882689845d323da85b595b6717802286cb188ebd7b911b45ee",
+      "en_sha256": "e0ee53e8c8ed972218457df99e538b54c9d196f7eb0e1d6fac793a7e82cd49cc",
+      "origin": "ai"
+    },
+    "dataList[id=YesDragonHostility].desc": {
+      "pl": "- Maks.: 1\n- Moc Końcowa +1\n- Dopóki posiada ten efekt, zyskuje 1 Ochrony",
+      "kr_sha256": "182983e5aae156e1679607f3731471e851409cf3a96899316920cef268ab38ac",
+      "en_sha256": "60d913105845720dc34bd9353df2b52a6b8262ab6514e969c9a026a2d9abf29e",
+      "origin": "ai"
+    },
+    "dataList[id=YesDragonHostility].name": {
+      "pl": "Odwrócona Łuska",
+      "kr_sha256": "99aa6f6f9be0f401ef4cc213f1bf7418fdffca3399d656c9e043b05ac4f8b27c",
+      "en_sha256": "36ec327b26b587db481584b0e370e6870708aca592a703561c06a8c8b8842e32",
       "origin": "ai"
     }
   }

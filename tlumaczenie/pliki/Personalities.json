@@ -1663,6 +1663,30 @@
       "kr_sha256": "d2d77d878f9ef2780e387244ad9ed7a2dffa4775e6199cddb5f76e3e08fc63f6",
       "en_sha256": "1cf6b3189ecb073c5ba2b79931a093039ff3e470d84828cd8891e97bde3bc7a5"
     },
+    "dataList[id=10516].desc": {
+      "pl": "Szesnasta Tożsamość Meursaulta",
+      "kr_sha256": "72b0825f47f698a33049c38afe1f033233972959bf7fab54b4aa32badf8cb2ed",
+      "en_sha256": "1113cf7552de50ad989f0df3e1a34889b345f862159dce986a6ba726acbfc7a8",
+      "origin": "ai"
+    },
+    "dataList[id=10516].name": {
+      "pl": "Meursault",
+      "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[id=10516].nameWithTitle": {
+      "pl": "Meursault",
+      "kr_sha256": "a6bffbdb7e99e74cfd7e82872fd54706ab334e7b8e8075569d430d77f8a73eff",
+      "en_sha256": "93b316a9967aac5b60bb6754e7b97f3d6200de7f161a04fb9e3d7e5eb53534fe",
+      "origin": "ai"
+    },
+    "dataList[id=10516].title": {
+      "pl": "Wataha Heishou -\nPrzodownik Gałęzi Si",
+      "kr_sha256": "6163382d99df468a892d26a06e4f9e6e417659bd354872c038e1f9be6c27c23c",
+      "en_sha256": "8e4c680dbfece9e5197b580c321fed838c2ceec03fb521c5da9b9972467018a7",
+      "origin": "ai"
+    },
     "dataList[id=10601].desc": {
       "pl": "Pierwsza Tożsamość Hong Lu",
       "kr_sha256": "c4c95302ddab07bc2010ef84b2922f6c50e3c94e4be853a332c32ece0ad5f85d",
@@ -3413,6 +3437,30 @@
       "kr_sha256": "b5c5b60602f7b48cb949665fb713887302850a54f9b869cce087eeb861b1ee55",
       "en_sha256": "8f379211924faa03a8dfd73ba076641f802f1c0d14575bb584d9c847828804e1"
     },
+    "dataList[id=11018].desc": {
+      "pl": "Osiemnasta Tożsamość Sinclaira",
+      "kr_sha256": "024fa1d346d7694645ed0f085a624fb06d4a806cf48020f14ef9abf59b82b4a5",
+      "en_sha256": "dfdf479815af740f0ec025f40adaa218a7ee6f79721578bac13e9ea71109f011",
+      "origin": "ai"
+    },
+    "dataList[id=11018].name": {
+      "pl": "Sinclair",
+      "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[id=11018].nameWithTitle": {
+      "pl": "Sinclair",
+      "kr_sha256": "938bebd5a73c5f421d45abc111557826fcb011f6aa67416c4b1cc9ac689311a4",
+      "en_sha256": "91249fea1f9a592b2a3f9d3effee7ed11e2155bf4fd6957d621d4b9827fad871",
+      "origin": "ai"
+    },
+    "dataList[id=11018].title": {
+      "pl": "Nocny Wędrowiec Pijanej Dłoni",
+      "kr_sha256": "ef428ef75f50ab3be22b192fb09a47e1a471a26d7dcfd3937341bc5e86108893",
+      "en_sha256": "998e074d175047c129e8d50ede7e6f7a3e6fbafb48e418a1cd1d2df963b27247",
+      "origin": "ai"
+    },
     "dataList[id=11101].desc": {
       "pl": "Pierwsza Tożsamość Outis",
       "kr_sha256": "04ddf166e878dd02b9a4fcb556d815a0682a32a7adc669263b3071efbb32649e",
@@ -4099,6 +4147,36 @@
       "pl": "Haute Couture::\nLe Rouge B2F Kłębowisko Kłębek",
       "kr_sha256": "bcab51160bd80d19ba65958532371bd8b2174de80cb050456e7f8ca32436e11e",
       "en_sha256": "30b6e39c858794d4b784d9a83c49809792c9dcfdd4bdaa22dbe36c2079fa25f6",
+      "origin": "ai"
+    },
+    "dataList[id=40401].desc": {
+      "pl": "Nagroda za 80. poziom Przepustki Konstrukcji Schematów Beta",
+      "kr_sha256": "572ef3896adc4b3f698a3a0eb7da8585dd9088811b0ffad9a481648daa8370c8",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "ai"
+    },
+    "dataList[id=40401].name": {
+      "pl": "Ryōshū",
+      "kr_sha256": "ed92a97535b3299fe97b2c1723df9b0e9c98e104dd56179b5a84eb1663e1d39a",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "ai"
+    },
+    "dataList[id=40401].skinItemDesc": {
+      "pl": "Nagroda za 80. poziom Przepustki Konstrukcji Schematów Beta",
+      "kr_sha256": "572ef3896adc4b3f698a3a0eb7da8585dd9088811b0ffad9a481648daa8370c8",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "ai"
+    },
+    "dataList[id=40401].skinItemTitle": {
+      "pl": "[Fasadowe] Gardź i czcij",
+      "kr_sha256": "bfe90cbbd44f4094433266253da44fd3bb41988a4f09eb3cffdf249e7615d692",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "ai"
+    },
+    "dataList[id=40401].title": {
+      "pl": "Gardź i czcij",
+      "kr_sha256": "fc47f1a17804bf88d3ac4cb601a250bd56d9297622fe2902699e9ac7353c3f18",
+      "en_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "origin": "ai"
     },
     "dataList[id=40501].desc": {

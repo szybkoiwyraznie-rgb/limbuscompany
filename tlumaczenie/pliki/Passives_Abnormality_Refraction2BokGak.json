@@ -100,9 +100,9 @@
       "en_sha256": "11c86b14fec53c1a92d625f8496d8e24310696782be3d8c435c27b9fdb0cb22e"
     },
     "dataList[id=960504].desc": {
-      "pl": "przy 60% lub mniej HP Core, tura się kończy i wzorzec się zmienia\n- dezaktywuje pasywkę „Ucieczka w wymiar”\n- dezaktywuje pasywkę „Ucieczka z wymiaru, który uwięził”\n- jeżeli żadne ramię nie jest zniszczone, co kilka tur używa potężnej Umiejętności",
-      "kr_sha256": "f2e00b49d325eceac6b8b32e510d823d59a27c082f3bc6d1bc5077e7f8a2c3bc",
-      "en_sha256": "828a79578fc4d7c610e74a601efbfc2c01800bddeb7aa0916f34d708ea51636f",
+      "pl": "Gdy HP Korpusu spadnie do 60% lub mniej, w następnej turze zmienia wzorzec\n- wyłącza pasywkę Ucieczka w wymiar[TabExplain]\n- wyłącza pasywkę „Ucieczka z wymiaru, który uwięził”\n- jeżeli żadna z Rąk nie została zniszczona, co kilka tur używa potężnej Umiejętności",
+      "kr_sha256": "5ac744d596c0e46ccedb1e7b7f10609c7c5d7fbee55a274fe8648a353dce3ff1",
+      "en_sha256": "997a8580b699914f1b33a3a3bf45327dd2f91f661436c35fc71835aaa0183175",
       "origin": "ai"
     },
     "dataList[id=960504].name": {
@@ -738,9 +738,9 @@
       "en_sha256": "90750fb8cf15e330cd17981a072538dc2e5c2d9022eef42c7a2d082329652225"
     },
     "dataList[id=962501].desc": {
-      "pl": "gdy ta jednostka ginie na koniec Umiejętności Tożsamości, ta Tożsamość przywraca 10 Poczytalności i zyskuje 2 [Agility] w następnej turze\n\ngdy ta jednostka ginie, nakłada 1 [ShardOfUmbrella] i 2 [Binding] na wszystkie Części Błędnego Lisa",
-      "kr_sha256": "574b3265642fe4254c98223ed10567419d56d2699090668f50682a3fd05124aa",
-      "en_sha256": "fe44e5bcb9b0125d6f28ee18e1fe6af8e067371374e49a9db28e1151d0aefe71",
+      "pl": "Gdy ta jednostka zginie na koniec Umiejętności Tożsamości, ta Tożsamość odzyskuje 10 Poczytalności i zyskuje 2 [Agility] w następnej turze\n\nGdy ta jednostka zginie, w następnej turze nakłada 1 [ShardOfUmbrella] i 2 [Binding] na wszystkie części Błędnego Lisa",
+      "kr_sha256": "c0d647362e62f875da1f57ddf0e321a329001b6477be6c005b7592e2fcc68b18",
+      "en_sha256": "fc456b28998806aef2141e81bc332a13d3874e932096d48a8eee90596d059282",
       "origin": "ai"
     },
     "dataList[id=962501].name": {

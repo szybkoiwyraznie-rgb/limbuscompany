@@ -330,9 +330,9 @@
       "en_sha256": "07e0b3e276e8fdcf298520d20d98f9371597be78d5caac5711a70aa6e871d54f"
     },
     "dataList[id=955601].desc": {
-      "pl": "na początku tury, jeżeli nie ma żadnego [TagGameBuff], 1/2/3 sojuszników tej jednostki (poza nią samą) o najniższym poziomie staje się [TagGameBuff] na 3 tury (liczba objętych jednostek rośnie z każdą aktywacją tego efektu)\n\njeżeli <color=#ff9000><mark=#ff000040><b><u>efekt [TagGameBuff] wygaśnie, a jednostka z tym efektem żyje</u></b></mark></color>, aktywują się następujące efekty:\n- wszyscy Grzesznicy otrzymują stałe obrażenia równe 40% własnego HP\n- Poczytalność losowego Grzesznika zdolnego do Erozji E.G.O[TabExplain] lub Paniki zostaje wymuszona na -45\n\njeżeli Grzesznik zabije [TagGameBuff], ten Grzesznik zyskuje 1 [ResultEnhancement] na resztę tej walki (efekt kumuluje się)",
-      "kr_sha256": "1aa2cd67f7eac3466ed310ffde9d70812a9558f44ea78385379ef7afdfdd49c1",
-      "en_sha256": "6b3fe965161d8af952b20cde07c836b9b549a096dd4fd17e6a69e24c3af2040a",
+      "pl": "Na początku tury, jeżeli nie ma żadnego [TagGameBuff], 1/2/3 sojuszników tej jednostki (poza nią samą) o najniższym poziomie staje się [TagGameBuff] na 3 tury (liczba objętych jednostek rośnie z każdą aktywacją tego efektu)\n\n<color=#ff9000><mark=#ff000040><b><u>Jeżeli efekt [TagGameBuff] wygaśnie, a jednostka z tym efektem żyje</u></b></mark></color>, aktywują się następujące efekty:\n- wszyscy Grzesznicy otrzymują stałe obrażenia HP równe 40% własnego Maks. HP\n- Poczytalność losowego Grzesznika zdolnego do Erozji lub Paniki zostaje wymuszona na -45\n\nJeżeli [TagGameBuff] zginie z ręki Grzesznika, zabójca zyskuje 1 [ResultEnhancement] na czas tej walki (raz na Umiejętność; efekt się kumuluje)",
+      "kr_sha256": "4d38831a80a50affe2470b43f6d9faec0b1d4f0d23dd3fa2ef4265b02f5d990c",
+      "en_sha256": "d3dc3874b8761083ed0d10d06068f8b612dbb35f7874e4c07a350e7128c0b2e4",
       "origin": "ai"
     },
     "dataList[id=955601].name": {
@@ -682,9 +682,9 @@
       "en_sha256": "9bc3bb066a179e45e458c7086b8d3620ff9ad6b37b0a342f579baed67760a847"
     },
     "dataList[id=956903].desc": {
-      "pl": "gdy część „Odwrócona Łuska” zostanie zniszczona, pasywka „Thundering Wrath\" nie aktywuje się\ndopóki część „Odwrócona Łuska” jest zniszczona, wszystkie Części zyskują 3 [AttackUp] i 6 [DefenseDown]",
-      "kr_sha256": "5285a0ea922e92992ebd3fafd974ae0b35127304d547e10e51159c1b89de6658",
-      "en_sha256": "f267decd5bfe39d24e836b99373087286e368a4aa86dabe679944c80a1e8a7ec",
+      "pl": "Gdy część „Odwrócona Łuska” zostanie zniszczona, pasywka „Grzmiący gniew” nie aktywuje się, a wszystkie części zyskują 6 [DefenseDown]\nDopóki część „Odwrócona Łuska” jest zniszczona, na początku tury wszystkie części zyskują 3 [AttackUp] i 6 [DefenseDown]",
+      "kr_sha256": "f4d33e32fa311fafe6ad5de71b545d4e880f16a0584d5f01ecc03a3c59e27b3b",
+      "en_sha256": "a8c10df6605b2a80c64b5a9bc0793ac4bf072cec054468082203a6b545bb813a",
       "origin": "ai"
     },
     "dataList[id=956903].name": {
@@ -704,9 +704,9 @@
       "en_sha256": "41f0ff775425386a6e4f5950432c32d559dd021c94a050e78a44ef0959aa79dd"
     },
     "dataList[id=956907].desc": {
-      "pl": "na początku walki zyskuje 3 [YesdragonSelfRefraction]\nna koniec tury zyskuje 1 [YesdragonSelfRefraction] w następnej turze\nza każdym razem gdy pasywka „Thundering Wrath\" się aktywuje, z tego efektu zyskuje o 1 [YesdragonSelfRefraction] więcej\n- gdy część „Odwrócona Łuska” zostanie zniszczona, przyrost wartości zostaje zresetowany",
-      "kr_sha256": "22711ceda34dcccac5f536f82bca6dc0bbbcb3f30f3ac894d75a105009519d68",
-      "en_sha256": "b96ca7a9ee3c6efee404726d79833410737eaab508b4909a321c17870ce8a5b6",
+      "pl": "Na początku walki zyskuje 3 [YesdragonSelfRefraction]\nNa koniec tury zyskuje 1 [YesdragonSelfRefraction] w następnej turze\nZa każdym razem, gdy aktywuje się pasywka „Grzmiący gniew”, z tego efektu zyskuje o 1 [YesdragonSelfRefraction] więcej\n- gdy część „Odwrócona Łuska” się zregeneruje, dodatkowa wartość zostaje zresetowana",
+      "kr_sha256": "09e35fcc06644a841ba41e2668703073bf4b2684434a87cc1edf83629d26a651",
+      "en_sha256": "943bf8db0248429d03e9410252b65bd8997fb596f9a9f6d66d8c05e0b08c35a1",
       "origin": "ai"
     },
     "dataList[id=956907].name": {

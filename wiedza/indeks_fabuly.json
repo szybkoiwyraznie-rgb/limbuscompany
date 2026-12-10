@@ -2,17 +2,17 @@
  "format": "lcb-indeks-fabuly-v1",
  "zrodla": {
   "static_data": "lustro LEAGUE-OF-NINE/OpenLethe, commit 281f0bf93e35b6f5f164d39081d21b97928c262a (2026-11-27, „update resources”; Localize/en tego commitu = build Steam 26917622 bajt w bajt); repozytorium bez pliku licencji",
-  "localize": "zbieracz LCB_DANE_20261126_094359_ef145d.zip (build Steam 26917622, SHA-256 28f53cdbd6bd8b144ff48a5dd84ecd76bbcea5e90bdbf44db24069f005badfa8)"
+  "localize": "zbieracz LCB_DANE_20261210_112353_a5f8c2.zip (build Steam 27283367, SHA-256 4e48c0e1885aab6ee2bf0d6076a7bf9ff9a8c61397b55969164770b93e7dc28c)"
  },
  "liczby": {
-  "pliki_storydata": 1003,
+  "pliki_storydata": 1005,
   "sceny_w_indeksie": 807,
   "z_teatru": 667,
   "z_etapow": 5,
   "z_walk": 82,
   "z_reguly_nazw": 53,
   "sceny_bez_pliku": 1,
-  "historie_identity": 186,
+  "historie_identity": 188,
   "nieprzypisane": 11
  },
  "rozdzialy": [
@@ -1267,6 +1267,7 @@
   {"postac": 5, "identity": 10513, "pliki": [ "P10513" ]},
   {"postac": 5, "identity": 10514, "pliki": [ "P10514" ]},
   {"postac": 5, "identity": 10515, "pliki": [ "P10515" ]},
+  {"postac": 5, "identity": 10516, "pliki": [ "P10516" ], "zrodlo": "regula_nazw"},
   {"postac": 6, "identity": 10601},
   {"postac": 6, "identity": 10602, "pliki": [ "P10602" ], "profil": "kurokumo_honglu_profile", "analiza": "kurokumo_honglu_analysis"},
   {"postac": 6, "identity": 10603, "pliki": [ "P10603" ], "profil": "cong_honglu_profile", "analiza": "cong_honglu_analysis"},
@@ -1351,6 +1352,7 @@
   {"postac": 10, "identity": 11015, "pliki": [ "P11015" ]},
   {"postac": 10, "identity": 11016, "pliki": [ "P11016" ]},
   {"postac": 10, "identity": 11017, "pliki": [ "P11017" ]},
+  {"postac": 10, "identity": 11018, "pliki": [ "P11018" ], "zrodlo": "regula_nazw"},
   {"postac": 11, "identity": 11101},
   {"postac": 11, "identity": 11102, "pliki": [ "P11102" ], "profil": "blade_outis_profile", "analiza": "blade_outis_analysis"},
   {"postac": 11, "identity": 11103, "pliki": [ "P11103" ], "profil": "gcorp_outis_profile", "analiza": "gcorp_outis_analysis"},

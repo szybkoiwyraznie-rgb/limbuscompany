@@ -793,6 +793,127 @@ What a shame.
 If only the instruction manual specified that such a moment of passion could be redirected toward my work...
 ... it would have enabled the composition of... better art.
 
+## P10516 — Wataha Heishou - Przodownik Gałęzi Si
+
+Woke near cockcrow to find that the venom from my serpent arm has seeped through and soaked the bedding.
+I considered whether I had been made to carry out a mission overnight.
+No, I hadn't.
+There was numerous evidence refuting that supposition: the shoes pointed toward the door, the edge of the shemao toward the ceiling, and there is no dampness in the ear canal.
+**Meursault** (*Wataha Heishou - Przodownik Gałęzi Si*): .......
+**Gregor** (*Wataha Heishou - Gałąź Si*): Here you go, Adept bud. A white-furred hare came by and told me to hand this over to you.
+The snake passed me a jar a little over a handspan in size. He had taken delivery of it from the Adept of Mao.
+**Meursault:** ... A command from our lord.
+It was protected by an expunging talisman, an apparatus that would destroy its content were it to be forced open. One could reasonably assume that the said content is an Anamnaworm.
+When my lord has clandestine orders for me, they come by way of an Anamnaworm,
+for he is aware that my memories are not as easily tarnished as those of other Heishous.
+It is a reasonable use of the tool, for the initial purpose for the development of Anamnaworms was to delete memories, not to engrave them.
+I wrapped a fresh bandage over my hand, peeled off the talisman, then removed the Anamnaworm from the jar.
+**Meursault:** .......
+The memories within this Anamnaworm must have been drained from the old steward of the Shi family, who has—had—served them for many years.
+The steward, too, had a rather prominent wart on the left corner of his mouth.
+**Meursault:** ...!
+I insert the Anamnaworm into my ear canal. The information contained within the worm flows into me.
+**Stary kamerdyner** (*Ród Shi*): ... It's gotten quite chilly outside, Young Master. You needn't see me off; else you'll catch cold.
+**???** (*Ród Shi*): Still... I don't mind. I would much prefer to catch cold than fail to watch my dear old friend depart our home one last time.
+**Stary kamerdyner:** Hmmh...
+**Stary kamerdyner:** I suppose today will be the last day I'll ever get to walk this garden.
+**???:** Oh, don't say such things.
+**???:** Please, do visit me from time to time. Just give us the word, and we'll set a veritable feast to welcome you as our guest. And bring your missus, too.
+**Stary kamerdyner:** ... Thank you. ... Ah, the aroma of peony has already taken on a nostalgic tinge to me.
+**???:** …….
+**Stary kamerdyner:** I remember the night when I first crossed the threshold of the Shi family manor. There was the same chill in the air, and the beam of the full moon illuminated the gardens just as it does tonight.
+Full moon.
+Then the deed must be done tonight.
+I glanced at the full moon gleaming through the bars on my window.
+I took a piece of cloth to wipe off the snake venom that had seeped from my arm, and wrapped a layer of fresh bandages over it.
+**Meursault:** .......
+I test the swing of my Serpent Arm.
+It bends and slithers as smoothly as ever, as though I weren't due for a Bolus bath. I feel no hindrance.
+**???:** Why is it that the Shi family has no private army like the Jialan Guards?
+**Stary kamerdyner:** Young Master, you have a young and robust band of mercenaries, all quite adept with using the charge axe.
+**???:** Hah. Set them beside the Jialan Guards and what do they amount to?
+**Stary kamerdyner:** *cough* The... Shi family too, had a private army once. But we are still reeling from the aftershock of the incident, and have been unable to maintain a force of such size.
+**???:** ... I curse my luck, then. Had I been born a Jia, not a Shi, I would have had a real shot at becoming the Family Hierarch!
+**Stary kamerdyner:** Young Master...! Jest or not, please be aware of the gravity of your words!
+The Jialan Guards?
+It seems some of its remnants are yet to be hunted down.
+A shemao is leaning on the wall adjacent to the bed; I had left it there last night.
+I sharpened it before going to sleep. It will slice without catching.
+There is something else inside the jar. A glyph talisman.
+I enfold the shemao with the talisman, and the inscribed Deathrite responds with a purple glow.
+**Stary kamerdyner:** Oh, Young Master! Young Master! You mustn't wander in there alone!
+**???:** Eh? Why not?
+**Stary kamerdyner:** These woods are where the clouds have sunk to the earth, Young Master. You'll lose your way in the thick fog that persists under daylight and moonlight alike.
+**Stary kamerdyner:** Even grown-ups oft get turned around unless they know their way. And off you went without a word...!
+**Stary kamerdyner:** Mistress would be furious should she learn of this!
+**???:** Sorry... But my string snapped, and the kite flew that-a way.
+**Stary kamerdyner:** Oh dear... Very well, Young Master. Then how would you like to go searching for the kite, right up to that tree there with this old servant of yours? But no farther—if the search yields nothing, then we'll return.
+**Stary kamerdyner:** I will gladly buy you a new kite should it come to that.
+**???:** Whoa, really...? OK!
+**Stary kamerdyner:** *chuckle* Then let us begin our search. Don't let go of my hand, now...
+The woods where the clouds have sunk to the earth... The Shenxiayun forest.
+It lies to the southeast of the Daguanyuan Assembly Hall.
+Shenxiayun's dense foliage and stubborn curtain of fog, which refuses to lift even in daylight, made it infamous even among the vast woods of Daguanyuan for how unnavigable it was.
+**Gregor:** Hm... So? Should I gather the other snakes for a mission?
+**Meursault:** …….
+**Meursault:** There is no need. Not yet.
+Hearing snakes slithering through bush and thicket will only put the target on guard.
+**???:** None other than the venerable Jia Mu herself has bestowed this child with a name.
+**???:** Now, open it.
+**Stary kamerdyner:** The venerable Jia Mu herself?
+**Stary kamerdyner:** ... "Dazhen"—that is a good name.
+**???:** As expected of her wisdom. I must say, I'm already impressed by this child's intuition! He remained silent and stoic throughout the entire naming ceremony without making even a peep.
+**Stary kamerdyner:** What a bright Young Master he is. This old servant of yours is humbled to have been given a task of such importance—I will do all that is within my power and see that he grows up properly.
+**???:** And I am ever grateful for your service. Now...
+**???:** ... about the guest hailing from Q Corp.
+**Stary kamerdyner:** Mistress received the guest about a teatime ago upon his arrival. Let us return inside—we have prepared a meal so that you may discuss business over it.
+Shi Dazhen, and... Q Corp.
+"Under the full moon's light, at the Shenxiayun forest, protected by the Jialan Guards, is Shi Dazhen. Should Q Corp. be mentioned, kill Dazhen."
+The Anamnaworm falls still. I take a moment to contemplate upon my lord's command.
+My lord issued no command to slay the Jialan Guards. I infer they are to live so word of the deed may reach every corner of Hongyuan.
+**Meursault:** ... This should be within the competence of a single snake.
+**Gregor:** .......
+**Gregor:** I'm still of the opinion that, unless you were explicitly ordered to do this alone, you should first visit the... uh, the Xianren first.
+**Gregor:** You, uh... You're not looking so good, chief. Can't say I'm all that eager to become the next Adept yet.
+... He must have noticed that my bed was drenched in snake venom.
+Is this concern? Unlikely.
+The Bolus has been administered to this snake six times. It may reproduce the outward signs of concern from practice, without any genuine emotion those signs would suggest.
+**Gregor:** Just asking, you know, things've been pretty slow lately. I'd like to get some real exercise. Could be a nice opportunity for that snake from the other day to get some field training.
+**Meursault:** I will do this alone. Our lord has not commanded us to move as a pack.
+**Meursault:** At the first light of dawn, take the new snakelets and visit the revered Xianren for their Boluses.
+**Gregor:** Alright... Whatever you say, Adept.
+The snake saunters out of my room, disappointed by my reply.
+I leave my chamber, a bamboo hat on my head and a scarf around my neck. My destination is the Shenxiayun forest.
+**Shi Dazhen** (*Ród Shi*): In Hongyuan, one must do as its tradition dictates.
+**Shi Dazhen:** And tradition dictates that, should a youth still wet behind his ears ascend to the seat of the Hierarch, it falls to the seniors to rise to the occasion.
+**Strażnik Jialan** (*Straż Jialan*): I see no fault in that, in principle. We must, however, bide our time until the forces other than the Jialan Guards are prepared, and that takes time.
+The target is speaking to someone who appears to be the head of the Jialan Guards.
+Already the target lies within reach of the snake. Though I would normally have swung the shemao by now, I remain in hiding, the snake coiled to strike.
+I still await the moment my lord has commanded.
+**Shi Dazhen:** The Jialan Guards can hold their ground against the Heishou Packs, can't they?
+**Shi Dazhen:** Though there are likely to be some losses.
+**Strażnik Jialan:** .......
+**Shi Dazhen:** We have already reached out to both Q Corp. and X Corp. for their hands in this task—we need only take the first action, and that should be sufficient signal for them to breach the walls of Hongyuan, pressuring the new Hierarch inside out.
+I hear the word my lord has indicated,
+and the coiled snake arm springs forth, following my gaze.
+We are but ten steps apart. With the reach of shemao—a polearm by its own right—it shouldn't be too difficult to cut off his head.
+I snap my left shoulder a half-finger joint angle to the right. The musculature surrounding the brachial nerve ripples—
+—and all of the force in the burst of that straight trajectory whips around and draws a swift, wide arc, cutting through the bushes.
+In a flash, the blade of the shemao slices through Shi Dazhen and the surrounding greenery like a snake snatching its prey. The decapitated head tumbles through the air for a moment, then falls to the ground.
+Black rot rapidly devours his head from the cross-section of his neck, the Deathrite venom necrotizing all that it touches.
+**Strażnik Jialan:** A Heishou beast...! Alert the men! Snakes have infiltrated the forest!
+The Jialan Guard's cry echoes helplessly between the branches and leaves.
+And helpless is all that it can be.
+The Jialan Guards had already contended frequently enough with the Heishou to know that they are at a disadvantageous position, and I had no intention of trading deaths with them.
+I slink away through the escape route I had eyed earlier.
+**Meursault:** .......
+Woke near cockcrow to find that the venom from my serpent arm has seeped through and soaked the bedding.
+I considered whether I had been made to carry out a mission overnight.
+There was numerous evidence to consider: the shoes pointed toward the bed, the edge of the shemao toward the floor, and there is the dampness of liquefied Anamnaworm in my ear canal.
+Yes, I had.
+Though I have no memory of carrying out a mission, it does not matter.
+Because I have carried out the task as my lord has commanded.
+
 
 ---
 
@@ -814,3 +935,4 @@ If only the instruction manual specified that such a moment of passion could be 
 | 10513 | P10513 | PL |
 | 10514 | P10514 | PL |
 | 10515 | P10515 | PL |
+| 10516 | P10516 | PL |

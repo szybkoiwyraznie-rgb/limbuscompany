@@ -1963,9 +1963,16 @@ na Początku tury przy SP równym 20 lub więcej zyskuje 1 [Wzrost Mocy Ataku]
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Determinacja** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
-- **Owoce nauki** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
-- **Gdy wsłucham się w siebie…** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
-- każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety
+- **Owoce nauki** — Przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
+
+Obrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)
+- **Gdy wsłucham się w siebie…** — Po Przełamaniu aktywuje następujące efekty:
+- w tej turze nie otrzymuje obrażeń HP
+- usuwa wszystkie własne usuwalne negatywne efekty
+- kończy turę
+
+Na początku tury, jeżeli jednostka jest Przełamana, wychodzi z Przełamania i zyskuje [Pewien Znak] (raz na walkę)
+- każda później użyta Umiejętność ma Niezniszczalne Monety
 - **Koniec sparingu** — kończy walkę, gdy HP tej jednostki spadnie poniżej 20%
 
 ## Pula Część `cultivation` — jednostki bez przypisanego etapu
@@ -2059,9 +2066,9 @@ przy trafieniu rozbitym [Moneta Niezniszczalna]em nie uruchamia efektu [Rozerwan
 
 zadaje +50% obrażeń Przełamanym wrogom
 - **Stratuję… i zmiażdżę na miazgę** — jeżeli jednostka ma [Kroczący【Wu】], nakłada 1 [Wstrząs Mózgu] na główny cel za każdym razem, gdy uruchamia na nim [Wybuch Drżenia]
-- **Dusza ulatuje w biały dzień** — jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Umiejętnością uruchamiającą [Wybuch Drżenia] na celach bez [Drżenie] (nie zyskuje [Odrzut], jeżeli Licznik osiągnął maksimum)
+- **Dusza ulatuje w biały dzień** — Jeżeli jednostka ma [Kroczący【Wu】], zyskuje 1 [Odrzut] przy trafieniu Monetą z efektem [Wybuch Drżenia] celu bez [Drżenie] (nie zyskuje [Odrzut], jeżeli osiągnął maksimum)
 
-na koniec tury, jeżeli Licznik [Odrzut] jednostki osiągnął maksimum, zużywa go cały, a następnie traci 1 [Kroczący【Wu】] w następnej turze
+Na koniec tury, jeżeli [Odrzut] jednostki osiągnął maksimum, zużywa go cały i traci 1 [Kroczący【Wu】]
 - **Nie zostawię ani jednej plugawej łuski…** — na Początku tury zyskuje 1 [Wzrost Poziomu Ataku] za każde 2 Szybkości tej jednostki (maks. 2)
 przy Szybkości 5+ dodatkowo zyskuje 1 [Wzrost Obrażeń Cięcia] i 1 [Wzrost Obrażeń Uderzenia]
 - **Jak śmiesz tu wkraczać…!** — po przegranej w Starciu: jeżeli Moneta celu była Monetą Plus, cel przywraca 5 SP; jeżeli była Monetą Minus, cel traci 5 SP (nie uruchamia się, jeżeli SP celu wynosi -40 lub mniej), a następnie daje 2 zasoby E.G.O Afinności Umiejętności użytej przez cel (3 razy na turę)
@@ -2192,9 +2199,16 @@ Szybkość w następnej turze jest ustalona na 10
 - **Wyjście z paniki** — Koniec tury: jeżeli jest w Panice, SP wraca do 0.
 - **Stała panika** — gdy ta jednostka zyskuje Efekt zmieniający typ Paniki, typ Paniki się nie zmienia. Zamiast tego nakładany jest efekt nakładany na jednostki bez SP.
 - **Determinacja** — gdy dochodzi do siebie z Przełamania, zyskuje 1 [Wzrost Mocy Ataku]
-- **Owoce nauki** — przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
-- **Gdy wsłucham się w siebie…** — na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [Pewien Znak] (1 raz na walkę)
-- każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety
+- **Owoce nauki** — Przy wejściu na etap zyskuje [Tęsknota za Wykluciem] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach
+
+Obrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)
+- **Gdy wsłucham się w siebie…** — Po Przełamaniu aktywuje następujące efekty:
+- w tej turze nie otrzymuje obrażeń HP
+- usuwa wszystkie własne usuwalne negatywne efekty
+- kończy turę
+
+Na początku tury, jeżeli jednostka jest Przełamana, wychodzi z Przełamania i zyskuje [Pewien Znak] (raz na walkę)
+- każda później użyta Umiejętność ma Niezniszczalne Monety
 
 ## Część: Część `event1`
 
@@ -5590,9 +5604,9 @@ Jeśli nie nałożono żadnego z nich: zyskaj 3 [Spadek Poziomu Obrony]
 
 **Pasywki:**
 
-- **Bój odbić** — przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
+- **Bój odbić** — Po ponad 10 Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
 
-Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] akumuluje się do maks. 30, a Licznik do maks. 10
+Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje się do maks. 30, a Licznik do maks. 10
 
 #### Ricardo
 
@@ -5701,9 +5715,9 @@ Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] akumuluj
 
 **Pasywki:**
 
-- **Bój odbić** — przy 10+ Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
+- **Bój odbić** — Po ponad 10 Starciach z tym samym wrogiem Moc Starcia w Starciach losowo rośnie lub maleje o (Liczba Starć/10) (zaokrąglone w dół)
 
-Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] akumuluje się do maks. 30, a Licznik do maks. 10
+Moc [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] i [Zatonięcie] kumuluje się do maks. 30, a Licznik do maks. 10
 - **Łańcuch lojalności** — gdy ginie sojusznik Środkowego, zyskuje 1 Wzmocnienia Monet Plus w następnej turze. (maks. 2)
 
 #### Młodszy Brat Werner

@@ -1584,7 +1584,7 @@ Moneta 2: [적중시] [출혈] 횟수 1 증가
 | Słowa kluczowe            | 파열, 호흡                                       |
 | Data aktualizacji         | 20250515                                         |
 
-#### Umiejętność 1 (×3): 사섬
+#### Umiejętność 1 (×3): 사섬[巳閃]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1635,7 +1635,7 @@ Moneta 3: [적중시] [호흡]이 30 이상이면, [호흡] 10 소모하여 코�
 Moneta 3: [적중시] [주살【독】] 부여  
 Moneta 3: [크리티컬 적중 시] [사완] 1 얻음
 
-#### Umiejętność 3 (×1): 절명사난
+#### Umiejętność 3 (×1): 절명사난[絶命巳亂]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1664,7 +1664,7 @@ Moneta 3: [적중시] [파열] 횟수 1 증가
 Moneta 3: [크리티컬 적중 시] 대상의 [주살【독】] 1 감소  
 Moneta 3: [크리티컬 적중 시] 이 코인 1회 재사용 (스킬당 2회)
 
-#### Obrona: 반축
+#### Obrona: 반축[反蹴]
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |

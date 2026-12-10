@@ -1,9 +1,9 @@
 {
   "entries": {
     "dataList[id=40000101].desc": {
-      "pl": "Zabijając wroga Umiejętnością ataku, zyskuje tyle [Breath], ile [Burst] miał cel (maks. 5)",
-      "kr_sha256": "39ffbac140bee4ab864c1d9b899accd4ab821666f3a19ecc8420433f9661962e",
-      "en_sha256": "e18d91f247620674e57055a91e09b0a768d21b14960f8892ebaaa2ded30daa60",
+      "pl": "Zabijając cel własną Umiejętnością ataku, zyskuje tyle [Breath], ile [Burst] miał cel (maks. 5) (2 razy na turę)",
+      "kr_sha256": "c25a2358eb44f195adea7ba4c553a74a24fcb7f134de0d95bb46b787c3bf442f",
+      "en_sha256": "f5685a13aa551dcfdcfe3e14dd9902d84c9010880890491eb54386a517aac4ab",
       "origin": "ai"
     },
     "dataList[id=40000101].name": {
@@ -12,9 +12,9 @@
       "en_sha256": "fbc269c4326954aba4a2726adf74a65ff96b88c4efa6b4a6b9e425d5c84f7fd7"
     },
     "dataList[id=40000102].desc": {
-      "pl": "Nakłada o 1 więcej Siły lub Licznika [Burst] (2 razy na turę)\nJeżeli Poziom Ataku tej jednostki jest wyższy niż Poziom Ataku celu, Moc Starcia +1",
-      "kr_sha256": "8de4111b173f3eeec67ff8a7c6eef8aef430ea86a9d2e5234fbe2d6c4be5525a",
-      "en_sha256": "2d24ea9d73ebc4d676ff473435709e26a760f9bd06ff7c18d2e30d9c9ad8771b",
+      "pl": "Nakłada o 1 więcej Siły i Licznika [Burst] (2 razy na turę)\nJeżeli Poziom Ataku tej jednostki jest wyższy niż Poziom Ataku celu, Moc Starcia +1",
+      "kr_sha256": "a4341348b4b685eda52b54f53e3692c93601e8492f5670a25f186cbc25e2fdc3",
+      "en_sha256": "6ce4058eff0c87f7656caa33db962806b303e30ade9b33844c078799e70d99b4",
       "origin": "ai"
     },
     "dataList[id=40000102].name": {

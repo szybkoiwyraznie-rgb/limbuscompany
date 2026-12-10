@@ -67,9 +67,9 @@
       "en_sha256": "c07513328104b15e2b3be00a018a690231b1fdf8fa441b5103182b3d8199aa55"
     },
     "dataList[id=9102602].desc": {
-      "pl": "przy wejściu na etap zyskuje [StudyStatSinclair] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach",
-      "kr_sha256": "07c358c8c8bf5a569ec81a984c4c613dd10a8f9df81ba2161b08245c5c9e37f6",
-      "en_sha256": "6ed17f20185deb490cddb99d89fc5978c558ee98119600dd2e0d07180ab62585",
+      "pl": "Przy wejściu na etap zyskuje [StudyStatSinclair] zależnie od sumy Zhi, Yong i Ren zdobytych na zajęciach\n\nObrażenia otrzymywane od Jia Xichun -(odsetek utraconego HP tej jednostki)% (min. -80%)",
+      "kr_sha256": "e3456dc723a537c6db0429535e62c99a75d091aeb78a613ff24dc79e5a1a3412",
+      "en_sha256": "462b213d3870280672857524252fb3f857cb29ae1d49ed3c69e811aa33e9d79c",
       "origin": "ai"
     },
     "dataList[id=9102602].name": {
@@ -78,9 +78,9 @@
       "en_sha256": "ffa3b916e6d1fd85441cdbda1a669bab483ea164f6d37ae968bf89c30cf740c8"
     },
     "dataList[id=9102603].desc": {
-      "pl": "na Początku tury, jeżeli jednostka jest w Przełamaniu, dochodzi do siebie z Przełamania, a następnie zyskuje [StudySignSinclair] (1 raz na walkę)\n- każda Umiejętność użyta po uruchomieniu tego efektu ma Niezniszczalne Monety",
-      "kr_sha256": "04ad2f1bcf4341d0e09f39834bf6b68a974553506ef8b9b6b6393b02d118d9b2",
-      "en_sha256": "3ce7e4a8e88d936040a3c3e2ffa3f57b6882c34c1d4f8b34cca211d9ed2cae1c",
+      "pl": "Po Przełamaniu aktywuje następujące efekty:\n- w tej turze nie otrzymuje obrażeń HP\n- usuwa wszystkie własne usuwalne negatywne efekty\n- kończy turę\n\nNa początku tury, jeżeli jednostka jest Przełamana, wychodzi z Przełamania i zyskuje [StudySignSinclair] (raz na walkę)\n- każda później użyta Umiejętność ma Niezniszczalne Monety",
+      "kr_sha256": "36b754468601a2bbec3e092efc664a1d445d7f8e03a6d58892f74f92999f16b0",
+      "en_sha256": "d03dda0802a4a89ece9da72da7f1d08bd0b54abf3964bf5a8e68c0877521bc13",
       "origin": "ai"
     },
     "dataList[id=9102603].name": {

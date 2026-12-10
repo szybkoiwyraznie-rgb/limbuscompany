@@ -1412,7 +1412,7 @@ Moneta 2: [적중시] [참회] 2 얻음 (턴 당 1회)
 | Słowa kluczowe            | 파열                                             |
 | Data aktualizacji         | 20250320                                         |
 
-#### Umiejętność 1 (×3): 순보
+#### Umiejętność 1 (×3): 순보[瞬步]
 
 | Ulepszenie | Grzech | Typ  | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ---- | ---------: | ---------: | -----: | -----------: | ---: |

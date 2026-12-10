@@ -1381,9 +1381,10 @@
       "origin": "ai"
     },
     "dataList[id=1091201].levelList[level=1].name": {
-      "pl": "Wężowy błysk",
-      "kr_sha256": "72d5bce230c9281f53ae3c0ffabbc83bae163771dd90f262f559b779c0be0eed",
-      "en_sha256": "c012496aa6f17187c25736a39bacadcb7df522071e57b84269f6f572c4ed9bc8"
+      "pl": "Wężowy błysk [巳閃]",
+      "kr_sha256": "24b74f676b7f9bc8bb08c95ebac17c6263332f4b74683d86739fd24fb2874280",
+      "en_sha256": "0f4f3ea6ac30252484968c2114c53521bd652fe4ab26637100932e0bc93c076b",
+      "origin": "ai"
     },
     "dataList[id=1091201].levelList[level=2].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
@@ -1410,9 +1411,10 @@
       "origin": "ai"
     },
     "dataList[id=1091201].levelList[level=2].name": {
-      "pl": "Wężowy błysk",
-      "kr_sha256": "72d5bce230c9281f53ae3c0ffabbc83bae163771dd90f262f559b779c0be0eed",
-      "en_sha256": "c012496aa6f17187c25736a39bacadcb7df522071e57b84269f6f572c4ed9bc8"
+      "pl": "Wężowy błysk [巳閃]",
+      "kr_sha256": "24b74f676b7f9bc8bb08c95ebac17c6263332f4b74683d86739fd24fb2874280",
+      "en_sha256": "0f4f3ea6ac30252484968c2114c53521bd652fe4ab26637100932e0bc93c076b",
+      "origin": "ai"
     },
     "dataList[id=1091201].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Burst]<style=\"highlight\"></style>",
@@ -1439,9 +1441,10 @@
       "origin": "ai"
     },
     "dataList[id=1091201].levelList[level=4].name": {
-      "pl": "Wężowy błysk",
-      "kr_sha256": "72d5bce230c9281f53ae3c0ffabbc83bae163771dd90f262f559b779c0be0eed",
-      "en_sha256": "c012496aa6f17187c25736a39bacadcb7df522071e57b84269f6f572c4ed9bc8"
+      "pl": "Wężowy błysk [巳閃]",
+      "kr_sha256": "24b74f676b7f9bc8bb08c95ebac17c6263332f4b74683d86739fd24fb2874280",
+      "en_sha256": "0f4f3ea6ac30252484968c2114c53521bd652fe4ab26637100932e0bc93c076b",
+      "origin": "ai"
     },
     "dataList[id=1091202].levelList[level=1].coinlist[#1].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada +1 Licznika [Burst]",
@@ -1573,9 +1576,10 @@
       "origin": "ai"
     },
     "dataList[id=1091203].levelList[level=3].name": {
-      "pl": "Śmiertelna nawała węża",
-      "kr_sha256": "fc9e35d4a267b53e28e29bef80996ab3095339e7026de15dc56c4d415ccd34dc",
-      "en_sha256": "7c12a7d09e15a25745fe7860227c2d9c51c49276e23ca6a420a8a83059b36c4e"
+      "pl": "Śmiertelna nawała węża [絶命巳亂]",
+      "kr_sha256": "6dfddbe91391b7b08413bd62e71c69701f580693c212278e5dd5e58ce9560d1c",
+      "en_sha256": "2fc7d8d49797bcd1bcfa26db21902d4b8dd87c7ee6304f7a61d75a8e722c28f8",
+      "origin": "ai"
     },
     "dataList[id=1091203].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Zwiększa własny Licznik [Breath] o 2<style=\"highlight\"></style>",
@@ -1614,9 +1618,10 @@
       "origin": "ai"
     },
     "dataList[id=1091203].levelList[level=4].name": {
-      "pl": "Śmiertelna nawała węża",
-      "kr_sha256": "fc9e35d4a267b53e28e29bef80996ab3095339e7026de15dc56c4d415ccd34dc",
-      "en_sha256": "7c12a7d09e15a25745fe7860227c2d9c51c49276e23ca6a420a8a83059b36c4e"
+      "pl": "Śmiertelna nawała węża [絶命巳亂]",
+      "kr_sha256": "6dfddbe91391b7b08413bd62e71c69701f580693c212278e5dd5e58ce9560d1c",
+      "en_sha256": "2fc7d8d49797bcd1bcfa26db21902d4b8dd87c7ee6304f7a61d75a8e722c28f8",
+      "origin": "ai"
     },
     "dataList[id=1091204].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]",
@@ -1631,9 +1636,10 @@
       "origin": "ai"
     },
     "dataList[id=1091204].levelList[level=1].name": {
-      "pl": "Kopnięcie z obrotu",
-      "kr_sha256": "b1db6b07485f73d7c8482e3889a25662b9e2afcfd214103da0df41f044699298",
-      "en_sha256": "a708ad9f9e8636bcdab10b56f0d18344623017833101290d6bef1a3b0cfaf2f7"
+      "pl": "Kopnięcie z obrotu [反蹴]",
+      "kr_sha256": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
+      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b",
+      "origin": "ai"
     },
     "dataList[id=1091204].levelList[level=4].coinlist[#0].coindescs[#0].desc": {
       "pl": "[SuperCoin]<style=\"highlight\"></style>",
@@ -1648,9 +1654,10 @@
       "origin": "ai"
     },
     "dataList[id=1091204].levelList[level=4].name": {
-      "pl": "Kopnięcie z obrotu",
-      "kr_sha256": "b1db6b07485f73d7c8482e3889a25662b9e2afcfd214103da0df41f044699298",
-      "en_sha256": "a708ad9f9e8636bcdab10b56f0d18344623017833101290d6bef1a3b0cfaf2f7"
+      "pl": "Kopnięcie z obrotu [反蹴]",
+      "kr_sha256": "2cb4274ccf9d1121ac86f7775f3557b3e2bbb89078a7a38d6f9ebcd5e43fa944",
+      "en_sha256": "754c4dd37b3906fe5d6148684e62762800e6b74e2c1372954698734c4b353d9b",
+      "origin": "ai"
     },
     "dataList[id=1091301].levelList[level=1].coinlist[#0].coindescs[#0].desc": {
       "pl": "[OnSucceedAttack] Nakłada 1 [Sinking]",

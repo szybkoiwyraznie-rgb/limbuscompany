@@ -1519,7 +1519,7 @@ When 1 ally that has the lowest SP inflicts [Burn] with a Base Skill's On Hit ef
 | Słowa kluczowe            | Rupture                                                              |
 | Data aktualizacji         | 20250522                                                             |
 
-#### Umiejętność 1 (×3): Blinkstep
+#### Umiejętność 1 (×3): Blinkstep [瞬步]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1605,7 +1605,7 @@ Moneta 3: [On Hit] Inflict 3 [Rupture]
 Moneta 3: [On Hit] At 10+ Speed, Reuse Coin once (once per Skill)  
 Moneta 3: [Reuse - On Hit] Inflict [Deathrite【Haste】]
 
-#### Umiejętność 4 (×0): Ascendant Heishou - Mao Technique: Cloudsplitting Manifestation
+#### Umiejętność 4 (×0): Ascendant Heishou - Mao Technique: Cloudsplitting Manifestation [雲解顯現]
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1666,7 +1666,7 @@ Moneta 2: [On Hit] Inflict 1 [Rupture]
 Moneta 1: [On Hit] Inflict 1 [Rupture]  
 Moneta 2: [On Hit] Inflict 1 [Rupture]
 
-#### Obrona: Swiftfeet Protection
+#### Obrona: Swiftfeet Protection [超速護衛]
 
 | Ulepszenie | Grzech | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -1696,7 +1696,7 @@ Moneta 1: [Unbreakable Coin]
 |          3 | Glut.  | obrona: kontra |          5 |         +3 |      3 |           +4 |    1 |
 |          4 | Glut.  | obrona: kontra |          5 |         +4 |      3 |           +4 |    1 |
 
-#### Pasywka bojowa: Tianjiu Star
+#### Pasywka bojowa: Tianjiu Star [天究星]
 
 *od ulepszenia 1*
 
@@ -1708,7 +1708,7 @@ When [Deathrite 【Fissure】] Stack drops to 0 and expires, gain [Mark of Decay
 
 
 
-#### Pasywka bojowa: Tianjiu Star
+#### Pasywka bojowa: Tianjiu Star [天究星]
 
 *od ulepszenia 2*
 
@@ -1730,7 +1730,7 @@ When activating the [Assist Defense] effect, gain 5 [Tianjiu Star's Blade]
 
 
 
-#### Pasywka wsparcia: Blinkblade
+#### Pasywka wsparcia: Blinkblade [快刀]
 
 *od ulepszenia 3; rezonans 4× Glut.*
 

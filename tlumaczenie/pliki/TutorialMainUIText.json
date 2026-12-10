@@ -1189,8 +1189,8 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P10_D1].content": {
-      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Zdecydowanie Nie Tajnego Zwoju].\nZdobyty [Zdecydowanie Nie Tajny Zwój] zamienia się automatycznie na 20 szt. [Wprowadzenia do Zhi, Yong i Ren].",
-      "kr_sha256": "418a7a522f2fde60e43b334b00f22321881679847d35b3b8b3552cc4b1dc66ef",
+      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Zdecydowanie Nie Tajnego Zwoju]. Zdobyty [Zdecydowanie Nie Tajny Zwój] zamienia się automatycznie na 20 szt. [Wstępu do Zhi, Yong, Ren].",
+      "kr_sha256": "4b1a95e8debf3399f0a4d2ae157d8a3e84aa4146a974ed36c799c854a1a72e80",
       "en_sha256": "d55d736a9cae102df554931c18f5cd770a15f3fc3952c4e75768029cfc1ef0d2",
       "origin": "ai"
     },
@@ -1219,8 +1219,8 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P2_D1].content": {
-      "pl": "Tutaj widnieje czas trwania wydarzenia Wiosenne szlify. W trakcie wydarzenia ukończenie etapów wydarzenia, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Wprowadzenie do Zhi, Yong i Ren].\n※ [Wprowadzenia do Zhi, Yong i Ren] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
-      "kr_sha256": "e4b27538eb616ded684dc8ebe40944f928eba59ac269200f4b97b05ed23de11c",
+      "pl": "Tutaj widnieje czas trwania wydarzenia Wiosenne szlify. W trakcie wydarzenia ukończenie etapów Wiosennych szlifów, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Wstęp do Zhi, Yong, Ren].\n※ [Wstępu do Zhi, Yong, Ren] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
+      "kr_sha256": "3d56004e244d19f7ad268fa7217b7274511eb482e951bfed3d0d5b0d064a6345",
       "en_sha256": "fb08a92dae5bb5326e253f5ac33b6a8056b951a01729c07fd9fedb63f14ffbf5",
       "origin": "ai"
     },
@@ -1231,8 +1231,8 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P3_D1].content": {
-      "pl": "Wydarzenie Wiosenne szlify obejmuje łącznie 12 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają dodatkowo [Wprowadzenie do Zhi, Yong i Ren] za pierwsze ukończenie każdego etapu (1 raz na walkę).",
-      "kr_sha256": "1ce1ddc71c33ae672b53e3e6a7baa1ea297239d83fc52741b2a3a7e796425d8d",
+      "pl": "Wydarzenie Wiosenne szlify obejmuje łącznie 12 etapów wraz z fabularnymi. Walki wydarzenia zapewniają, niezależnie od nagród za ukończenie, [Wstęp do Zhi, Yong, Ren] jako nagrodę za pierwsze ukończenie (tylko 1 raz na walkę).",
+      "kr_sha256": "c2e9b4c282dafd9f105ffdcee9f5fe8b9123fe5ea52ebd9509e808d4e9b4d5f8",
       "en_sha256": "c4a98505111e7e87e6d769d8e67e25412b34aa2d7b11de6344210420119b57d6",
       "origin": "ai"
     },
@@ -1243,8 +1243,8 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P4_D1].content": {
-      "pl": "Wystawienie premiowanych Tożsamości w drużynie zwiększa liczbę [Wprowadzenia do Zhi, Yong i Ren] zdobywanego na etapach i w Lochach Lustra.",
-      "kr_sha256": "6487182895a86c65d20dfd1727a9390630b405e925f1150545cb48c08f441119",
+      "pl": "Wystawienie premiowanych Tożsamości w drużynie w trakcie wydarzenia zwiększa liczbę [Wstępów do Zhi, Yong, Ren] zdobywanych na etapach i w Lochach Lustra.",
+      "kr_sha256": "4929946b9e7a8033e56b2f3bee76bcf8a8f4c3346eb91f4fb9247086887c0c04",
       "en_sha256": "2d44f401cb426765f746f29f43de4ab52b2ba5ee017f105e06bf331a14c52fe1",
       "origin": "ai"
     },
@@ -1273,14 +1273,14 @@
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P6_D2].content": {
-      "pl": "Wykonuj misje, aby odbierać [Wprowadzenie do Zhi, Yong i Ren] w zakładce [Osiągnięcia].",
-      "kr_sha256": "d357fb721b217e8c65f1048c3da62f2953faee28b038152b707e7cc678030228",
+      "pl": "Wykonuj misje, aby odbierać [Wstęp do Zhi, Yong, Ren] w zakładce [Osiągnięcia].",
+      "kr_sha256": "1d736ed7a782ec52c14d2d7c4882a2ef4271ca5554748ad6b2852dda725529f7",
       "en_sha256": "1f5fa1d5edd2dd19a19fb17c114b3611a82229b9d1c832366127994c3d1b7981",
       "origin": "ai"
     },
     "dataList[id=TutoEvent8501_P7_D1].content": {
-      "pl": "Wydawaj zdobyte [Wprowadzenie do Zhi, Yong i Ren] w [Wymianie nagród], aby odbierać rozmaite nagrody.",
-      "kr_sha256": "8bbc866282ab182f9cf421e8cfbac35cd9b771e3af67fb1aac80d1f04bc86d6c",
+      "pl": "Wydawaj zdobyte [Wstępy do Zhi, Yong, Ren] w [Wymianie nagród], aby odbierać rozmaite nagrody.",
+      "kr_sha256": "b7caaa83664fc6665b52cc0fb063ff811429f39d7d2e657d638f41325bad1e0d",
       "en_sha256": "956b45953708f604089d715c7a8d64d26aeea047035231d8e0539e5d0d77669c",
       "origin": "ai"
     },
@@ -1708,6 +1708,144 @@
       "pl": "Pamięć doświadczeń",
       "kr_sha256": "f9eb86699cc3a3ef89e3845d4f72b1be96dcd5b68ad7cad3f55e08ab7a938439",
       "en_sha256": "9c7cf3d4194cada8e7293e15fea03daca222d9e843c9e158aaf19e1e0dd44db4",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P10_D1].content": {
+      "pl": "Po zwycięstwie w walce masz niewielką szansę na zdobycie [Zdecydowanie Nie Tajnego Zwoju]. Zdobyty [Zdecydowanie Nie Tajny Zwój] zamienia się automatycznie na 20 szt. [Wstępu do Zhi, Yong, Ren].",
+      "kr_sha256": "4b1a95e8debf3399f0a4d2ae157d8a3e84aa4146a974ed36c799c854a1a72e80",
+      "en_sha256": "d55d736a9cae102df554931c18f5cd770a15f3fc3952c4e75768029cfc1ef0d2",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P10_T1].content": {
+      "pl": "Zdecydowanie Nie Tajny Zwój",
+      "kr_sha256": "aa573953e6af8197eaf45574a4867a7474ffe13ae6582c67e0e71c6e66acd03b",
+      "en_sha256": "59c2e438a7174e3c15f0d0fde6b2b9ef698cd731807d30c3773addab9120900f",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P11_D1].content": {
+      "pl": "W trakcie wydarzenia dostępny jest poziom trudności Hard Wiosennych szlifów. Odblokowuje się on po ukończeniu etapu 9-51 Głównej Opowieści.\n\nNa poziomie Hard można zdobyć więcej waluty wydarzenia niż na poziomie Normal.\n\nZa ukończenie etapów Hard również otrzymasz nagrody za pierwsze ukończenie, nagrody za ukończenie EX i nagrody za postęp w rozdziale.",
+      "kr_sha256": "ebeaedece811590b5989ecfd49d84e5897b750eeb042d8aaad155a59caf716d7",
+      "en_sha256": "ac071a158b44427e17d31a9d397da338f89b665e0f4e2d866ef9874bdd1ade70",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P11_T1].content": {
+      "pl": "Poziom Hard",
+      "kr_sha256": "a57325d565f0c7b0b9eaa7b46f7762167ecbe8a35b9511484b51a97aedcfd26e",
+      "en_sha256": "ad78c067a4b5a5bc85fbed0e34b1452c68632955691057128edae5db2f09de38",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P12_D1].content": {
+      "pl": "Nawet po zakończeniu wydarzenia walki oraz fabułę Wiosennych szlifów możesz w każdej chwili odtworzyć w menu Jazda — [Deviazione] oraz Teatr — [Opowieści Poboczne].",
+      "kr_sha256": "976493fb03c1b1c4ecc37453a2073533504a58c5a236bdfade5381ea302433b4",
+      "en_sha256": "bf3fc370ceeaaa9cced5fc1921d4301d9990cd220afe1fdf4c70112a71b39ace",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P1_D1].content": {
+      "pl": "Wybierz baner wydarzenia w Oknie lub Jeździe, aby przejść do [okna wydarzenia Wiosenne szlify BokGak].",
+      "kr_sha256": "6f5cad159d3af5d7b57abead5935e180fb7516186f7bb70bca2374594c628879",
+      "en_sha256": "8ecd363d3a167e04a72f2d66f7cf86f2685813c07b3b88be7d5d4f9d43daa7ba",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P1_T1].content": {
+      "pl": "Wiosenne szlify BokGak",
+      "kr_sha256": "96d9c36bdd009de0045f152473ce8691d59d5da8eab1429a02f036aacfbf23e7",
+      "en_sha256": "7bff68bf9203affbeb9b51da800b71e9d08bf002625ab49944ff5e286655efc8",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P2_D1].content": {
+      "pl": "Tutaj widnieje czas trwania wydarzenia Wiosenne szlify BokGak.\nW trakcie wydarzenia ukończenie etapów Wiosennych szlifów, Lochów Lustra lub pierwsze od startu wydarzenia ukończenie etapów Głównej Opowieści zapewnia [Wstęp do Zhi, Yong, Ren].\n※ [Wstępu do Zhi, Yong, Ren] nie można zdobyć w Lochach Wydobywczych ani w Lustrzanej Kolei Refrakcyjnej.",
+      "kr_sha256": "5adc3dbd939ae7b749570918754c354ff07cf4f5517e89b5b9d0a76282942670",
+      "en_sha256": "ab91042fb7dfc6c1a9f3584e24e9397e84ec3fd91cd78029074a7235492a5e28",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P2_T1].content": {
+      "pl": "Czas trwania wydarzenia",
+      "kr_sha256": "c424962ba662b6582e16e44beac4ef2fbc436f43b899a47a44782057f1650c2c",
+      "en_sha256": "4d1b7031e7061c35e8a3aa217c5c8d36bd6bf103e3f5dcdf506069221b3b7f44",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P3_D1].content": {
+      "pl": "Wydarzenie Wiosenne szlify BokGak obejmuje łącznie 12 etapów wraz z fabularnymi.\nWalki wydarzenia zapewniają, niezależnie od nagród za ukończenie, [Wstęp do Zhi, Yong, Ren] jako nagrodę za pierwsze ukończenie (tylko 1 raz na walkę).",
+      "kr_sha256": "71d96cdb30a1c1ed95aab2f078b795be456f66853d8e7ef67b36fa0309b3c0bb",
+      "en_sha256": "b433a8bc11054eb99348e8474e7cb77311b528d3cfa3cfff920eb0d68b2a9b51",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P3_T1].content": {
+      "pl": "Walki wydarzenia",
+      "kr_sha256": "4c1b21d3cb7b6a1d54add817172f9528dc9ebaf41e0be294d02301b6cbdf23df",
+      "en_sha256": "45660f491732668e8345c125aa5b17383da8c224d5a13676d57ebf34320d33d6",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P4_D1].content": {
+      "pl": "Wystawienie premiowanych Tożsamości i E.G.O w drużynie w trakcie wydarzenia zwiększa liczbę [Wstępów do Zhi, Yong, Ren] zdobywanych na etapach i w Lochach Lustra.",
+      "kr_sha256": "e132cadc45265c339db23368b2aaaec5c9199e845c2873c4579de4e3da851365",
+      "en_sha256": "e7d7ef41a7d458245eba26871bc33b925a81d25e268fd84b480ed16e139483e3",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P4_T1].content": {
+      "pl": "Jednostki premiowane w wydarzeniu",
+      "kr_sha256": "6f68d9ea6a1c0543eeca34bb262256f168b5924335fa224cb4373977694cd314",
+      "en_sha256": "db659e2b407c4f5c0ecf17eb17214b22d4d5dfd6a78b49e6f228e3106fc5e478",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P5_D1].content": {
+      "pl": "Przejdź na stronę [Osiągnięć], aby sprawdzić osiągnięcia możliwe do zdobycia podczas szkolenia oraz przypisane do nich nagrody.",
+      "kr_sha256": "d733bd610d391d744819221280472b25b425c686301853b3242da241bcc3d49e",
+      "en_sha256": "fdd9f381ac06c105f45796b3037aa46d0ee8dc9346b3413c3156098ce8af594e",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P5_T1].content": {
+      "pl": "Osiągnięcia",
+      "kr_sha256": "59f92b9d7532912616e176d24f79da08354806f0795d0ea17e49078364244a7c",
+      "en_sha256": "74cf2bc63fe122206c82cecc1b3f31a100d5d4aaca6e12682590271276fb4691",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P6_D1].content": {
+      "pl": "Na stronie [Osiągnięć] widnieje okres odbioru nagród.",
+      "kr_sha256": "b3cdd7ca59e1801e35675fd67ef2e5c8b2e9e2b39979679bbc9f586c3184b85a",
+      "en_sha256": "2446ef485a790a76f6679886be12f2cb2878202ae86aa033847e43f52929c7ed",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P6_D2].content": {
+      "pl": "Zdobywaj osiągnięcia, aby odbierać [Wstęp do Zhi, Yong, Ren] w zakładce [Osiągnięcia].",
+      "kr_sha256": "0097678e2b63dd2b69493ab44de138c5ed69042184e3f58f97487aa8d268ea95",
+      "en_sha256": "7d57f9cc5ecd4f45e584973f7dd3a7241afbafd4c95bd87dd0cef77570c7ac54",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P7_D1].content": {
+      "pl": "Wydawaj zdobyte [Wstępy do Zhi, Yong, Ren] w [Wymianie nagród], aby odbierać rozmaite nagrody.",
+      "kr_sha256": "b7caaa83664fc6665b52cc0fb063ff811429f39d7d2e657d638f41325bad1e0d",
+      "en_sha256": "956b45953708f604089d715c7a8d64d26aeea047035231d8e0539e5d0d77669c",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P7_T1].content": {
+      "pl": "Wymiana nagród",
+      "kr_sha256": "182dc7773aa6e4c587f090107dbec660979372a1f492a0baee6dc66a94ee8483",
+      "en_sha256": "e709e65620a8a0399cab2d7278bd62e39c210f0d161debf27057c97f32596a7f",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P8_D1].content": {
+      "pl": "W oknie [Wymiany nagród] widnieje okres odbioru nagród.",
+      "kr_sha256": "9f96a254692eb1c25bd0b0e9112a0c997dedd33dab10dea3e61cac5298a2f643",
+      "en_sha256": "a7ed47b5d2f1cbc7ec7b785d630e390a5d0614bd7d270045246e5e95ca7e225e",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P8_D2].content": {
+      "pl": "W oknie [Wymiany nagród] zdobędziesz darmową Tożsamość wydarzenia, ozdoby biletu, banery oraz rozmaite waluty.",
+      "kr_sha256": "acb159bdd9392b40a86443a86a835cb415627cbcbb39f5e512a81805572f1b9b",
+      "en_sha256": "d89b213dbb51a9c17f125addfb4c8ee1aa5b7d2241cb760bdea5d3fb3ef5c69e",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P9_D1].content": {
+      "pl": "Ostatnia walka Wiosennych szlifów to Walka Seryjna; wejście do niej zużywa Moduły Enkefaliny.",
+      "kr_sha256": "febbee653833b355dcea16cecb6e8877b8f3c18c90d723887a32f36ab43e81cb",
+      "en_sha256": "552b850114dae99a61648d36640b8fdc6ae092d348a9f201e6f3db9f36f24f1e",
+      "origin": "ai"
+    },
+    "dataList[id=TutoEvent9130_P9_T1].content": {
+      "pl": "Etapy Walki Seryjnej",
+      "kr_sha256": "d5580e9988f77e9387723f13960564c6febd72113014871af5f5d5df05efabbe",
+      "en_sha256": "396681c748c7932f699569b3eda8e60a68920829213e1b5c85a3f1eaeddd7773",
       "origin": "ai"
     },
     "dataList[id=TutoFormation_P1_D1].content": {

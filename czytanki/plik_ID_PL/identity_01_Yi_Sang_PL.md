@@ -2048,7 +2048,7 @@ Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 Moneta 2: [Przy Trafieniu] Jeżeli cel nie ma Obrzędu Śmierci, nakłada 1 [Wstrząs Mózgu]  
 Moneta 2: [Przy Trafieniu] Jeżeli cel ma Obrzęd Śmierci, nakłada 3 [Rozerwanie]
 
-#### Umiejętność 3 (×1): Szarża awangardy
+#### Umiejętność 3 (×1): Szarża awangardy [先鋒走破]
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -2158,7 +2158,7 @@ Jeżeli Kandydatka na Głowę Rodu Ishmael jest na polu walki, aktywują się na
 - Na początku tury nakłada 1 [Wzrost Mocy Ataku] na Kandydatkę na Głowę Rodu Ishmael. Jeżeli Ishmael ma 10+ Mocy [Oddech], nakłada dodatkowe 1 [Wzrost Mocy Ataku]  
 - Po użyciu Umiejętności „Sierpowe Ścięcie Obsydianowego Jeźdźca Burzy” Kandydatka na Głowę Rodu Ishmael atakuje „Szkarłatną wiosną” jako Atak Wsparcia (raz na turę)
 
-#### Pasywka bojowa: Przodownik w awangardzie
+#### Pasywka bojowa: Przodownik w awangardzie [筆頭先鋒]
 
 *od ulepszenia 1*
 
@@ -2178,7 +2178,7 @@ Jeżeli Kandydatka na Głowę Rodu Ishmael jest na polu walki, aktywują się na
 - Na początku tury nakłada 1 [Wzrost Mocy Ataku] na Kandydatkę na Głowę Rodu Ishmael. Jeżeli Ishmael ma 10+ Mocy [Oddech], nakłada dodatkowe 1 [Wzrost Mocy Ataku]  
 - Po użyciu Umiejętności „Sierpowe Ścięcie Obsydianowego Jeźdźca Burzy” Kandydatka na Głowę Rodu Ishmael atakuje „Szkarłatną wiosną” jako Atak Wsparcia (raz na turę)
 
-#### Pasywka bojowa: Przodownik w awangardzie
+#### Pasywka bojowa: Przodownik w awangardzie [筆頭先鋒]
 
 *od ulepszenia 2*
 
@@ -2208,7 +2208,7 @@ Jeżeli Kandydatka na Głowę Rodu Ishmael jest na polu walki, aktywują się na
 - Na początku tury nakłada 1 [Wzrost Mocy Ataku] na Kandydatkę na Głowę Rodu Ishmael. Jeżeli Ishmael ma 10+ Mocy [Oddech], nakłada dodatkowe 1 [Wzrost Mocy Ataku]  
 - Po użyciu Umiejętności „Sierpowe Ścięcie Obsydianowego Jeźdźca Burzy” Kandydatka na Głowę Rodu Ishmael atakuje „Szkarłatną wiosną” jako Atak Wsparcia (raz na turę)
 
-#### Pasywka bojowa: Przodownik w awangardzie
+#### Pasywka bojowa: Przodownik w awangardzie [筆頭先鋒]
 
 *od ulepszenia 4*
 
