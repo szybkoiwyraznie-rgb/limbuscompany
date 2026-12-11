@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -22,35 +23,37 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                      |           Sezon | Grzech wyróżniony | Tagi                                                                   | Słowa kluczowe         |
-| -------: | --------------------------------------------- | --------------: | ----------------- | ---------------------------------------------------------------------- | ---------------------- |
-|        0 | Grzesznik LCB                                 |               0 | Pycha             | Limbus Company, LCB                                                    | Zatonięcie, Rozerwanie |
-|       00 | Wakashu Klanu Kurokumo                        |               0 | Żądza             | Syndykat, Klan Kurokumo                                                | Krwawienie             |
-|      000 | Szef gangu Tingtang                           |               1 | Zazdrość          | Syndykat, Zaułki, Gang Tingtang                                        | Krwawienie             |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Liu        |               0 | Przygnębienie     | Fikserzy, Stowarzyszenie Liu                                           | Oparzenie              |
-|      000 | Pracownik ekscyzji 3. klasy K Corp.           |               2 | Obżar.            | K Corp.                                                                | Rozerwanie             |
-|       00 | Agent porządkowy 2. poziomu W Corp.           |               0 | Pycha             | W Corp.                                                                | Rozerwanie, Ładunek    |
-|       00 | Fikser Biura Hak                              | wydarzenie 9101 | Żądza             | Fikserzy, Zaułki, Biuro Hak                                            | Krwawienie             |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      |               0 | Lenistwo          | Fikserzy, Stowarzyszenie Dieci                                         | Zatonięcie             |
-|      000 | Jurodiwy z Dystryktu 20                       |               4 | Przygnębienie     | Syndykat, Jurodiwi                                                     | Drżenie                |
-|       00 | Fikser Biura Łowców Kłów                      |               5 | Obżar.            | Fikserzy, Biuro Łowców Kłów                                            | Rozerwanie             |
-|      000 | Szef Biura Kropka                             | wydarzenie 9105 | Lenistwo          | Fikserzy, Biuro Kropka                                                 | Oddech                 |
-|      000 | Zespół Reniferów 4. Stada R Corp.             |               0 | Obżar.            | R Corp.                                                                | Ładunek, Zatonięcie    |
-|      000 | Władca Hongyuan                               |               6 | Przygnębienie     | H Corp., Ród Jia                                                       | Rozerwanie, Oddech     |
-|      000 | Dom Pająków: Piastun z Serdecznego Palca      |               7 | Pycha             | Mechaniczny Amalgamat, Palce, Maestro, Korporyzm, Serdeczny Palec, Dom | Krwawienie, Ładunek    |
-|          |                                               |                 |                   |   Pająków                                                              |                        |
-|      000 | Łowca zbiegów S Corp.                         |               7 | Obżar.            | Fikserzy, S Corp.                                                      | Krwawienie, Oddech     |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        |               0 | Przygnębienie     | Fikserzy, Stowarzyszenie Cinq                                          | Oddech, Oparzenie      |
-|      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro |               8 | Przygnębienie     | Le Noir, Sisyphe                                                       | Ładunek, Drżenie       |
+| Rzadkość | Identity                                      | Sezon                                      | Grzech wyróżniony | Tagi                                   | Słowa kluczowe         |
+| -------: | --------------------------------------------- | ------------------------------------------ | ----------------- | -------------------------------------- | ---------------------- |
+|        0 | Grzesznik LCB                                 | Standard                                   | Pycha             | Limbus Company, LCB                    | Zatonięcie, Rozerwanie |
+|       00 | Wakashu Klanu Kurokumo                        | Standard                                   | Żądza             | Syndykat, Klan Kurokumo                | Krwawienie             |
+|      000 | Szef gangu Tingtang                           | Season 1: Orientation                      | Zazdrość          | Syndykat, Zaułki, Gang Tingtang        | Krwawienie             |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Liu        | Standard                                   | Przygnębienie     | Fikserzy, Stowarzyszenie Liu           | Oparzenie              |
+|      000 | Pracownik ekscyzji 3. klasy K Corp.           | Season 2: Reminiscence                     | Obżar.            | K Corp.                                | Rozerwanie             |
+|       00 | Agent porządkowy 2. poziomu W Corp.           | Standard                                   | Pycha             | W Corp.                                | Rozerwanie, Ładunek    |
+|       00 | Fikser Biura Hak                              | Walpurgisnacht - I                         | Żądza             | Fikserzy, Zaułki, Biuro Hak            | Krwawienie             |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci      | Standard                                   | Lenistwo          | Fikserzy, Stowarzyszenie Dieci         | Zatonięcie             |
+|      000 | Jurodiwy z Dystryktu 20                       | Season 4: Clear All Cathy [Event]          | Przygnębienie     | Syndykat, Jurodiwi                     | Drżenie                |
+|       00 | Fikser Biura Łowców Kłów                      | Season 5: Oblivion                         | Obżar.            | Fikserzy, Biuro Łowców Kłów            | Rozerwanie             |
+|      000 | Szef Biura Kropka                             | Walpurgisnacht - V                         | Lenistwo          | Fikserzy, Biuro Kropka                 | Oddech                 |
+|      000 | Zespół Reniferów 4. Stada R Corp.             | Standard                                   | Obżar.            | R Corp.                                | Ładunek, Zatonięcie    |
+|      000 | Władca Hongyuan                               | Season 6: Zàng Huā Yín                     | Przygnębienie     | H Corp., Ród Jia                       | Rozerwanie, Oddech     |
+|      000 | Dom Pająków: Piastun z Serdecznego Palca      | Season 7: Kumo no ito · oti on akA         | Pycha             | Mechaniczny Amalgamat, Palce, Maestro, | Krwawienie, Ładunek    |
+|          |                                               |                                            |                   |   Korporyzm, Serdeczny Palec, Dom      |                        |
+|          |                                               |                                            |                   |   Pająków                              |                        |
+|      000 | Łowca zbiegów S Corp.                         | Season 7: Kumo no ito · oti on akA [Event] | Obżar.            | Fikserzy, S Corp.                      | Krwawienie, Oddech     |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Cinq        | Standard                                   | Przygnębienie     | Fikserzy, Stowarzyszenie Cinq          | Oddech, Oparzenie      |
+|      000 | Haute Couture:: Radiowęzeł Le Noir, 3. piętro | Season 8: Punctum                          | Przygnębienie     | Le Noir, Sisyphe                       | Ładunek, Drżenie       |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -150,11 +153,12 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością odzyskuje 6 Poczyt
 - **Porażka:** Tak bywa, prawda? Głowa do góry~
 
 ### 00 Wakashu Klanu Kurokumo — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 76 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -256,11 +260,12 @@ Ostatnia moneta ostatniej Umiejętności w łańcuchu łączonej Winy nakłada 3
 - **Porażka:** Ostrze chyba trochę się stępiło~
 
 ### 000 Szef gangu Tingtang — Hong Lu
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 76 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -371,11 +376,12 @@ Odzyskuje na początku następnej tury Poczytalność równą (Rezonans Obżarst
 - **Porażka:** To… niemożliwe~?
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Liu — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 76 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -477,11 +483,12 @@ Przy 30+ Poczytalności podstawowe Umiejętności ataku nakładają o 1 więcej 
 - **Porażka:** No, chodźmy na herbatę. Czasem tak bywa, prawda?
 
 ### 000 Pracownik ekscyzji 3. klasy K Corp. — Hong Lu
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence                                                |
 | HP                        | 99 (+3,41 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–5 / 2–5 / 2–6 / 2–6                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -597,11 +604,12 @@ Na początku walki daje 2 Ampułki K Corp. 1 Sojusznikowi z najniższym procente
 - **Porażka:** Ojej… Chyba jednak trzeba było wezwać posiłki.
 
 ### 00 Agent porządkowy 2. poziomu W Corp. — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -725,11 +733,12 @@ Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, je
 - **Porażka:** Tym razem pasażerowie trochę za bardzo szaleli…
 
 ### 00 Fikser Biura Hak — Hong Lu
+Walpurgisnacht - I
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | wydarzenie 9101                                                       |
+| Sezon                     | Walpurgisnacht - I                                                    |
 | HP                        | 69 (+2,36 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -850,11 +859,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością pokonuje wroga z Krwawieniem, zyskuje
 - **Porażka:** Co…? Fikserowi wręcz trudniej zabijać ludzi…? Oszukali mnie…
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 79 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -977,11 +987,12 @@ Gdy 1 Sojusznik z najniższą Poczytalnością Przełamuje albo pokonuje cel na 
 - **Porażka:** Może trzeba się było uczyć wszystkiego po trochu… Chyba nie powinienem tak bardzo zatapiać się w jednym temacie.
 
 ### 000 Jurodiwy z Dystryktu 20 — Hong Lu
+Season 4: Clear All Cathy [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 4                                                                     |
+| Sezon                     | Season 4: Clear All Cathy [Event]                                     |
 | HP                        | 70 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1111,11 +1122,12 @@ Gdy Tożsamość przydzielona na 1. pozycji wywołuje [Wybuch Drżenia] efektami
 - **Porażka:** No cóż… Nic się nie stało. Jurodiwi lepiej znają porażki niż zwycięstwa. Za to, by odnieść wielkie zwycięstwo, próbujemy uparcie, raz za razem!
 
 ### 00 Fikser Biura Łowców Kłów — Hong Lu
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion                                                    |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1247,11 +1259,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafia wroga z [Rozerwanie], nakłada
 - **Porażka:** Ha ha... we lost, huh? For all that big talk I did... it's a bit embarrassing. But next time, I'll...
 
 ### 000 Szef Biura Kropka — Hong Lu
+Walpurgisnacht - V
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9105                                                       |
+| Sezon                     | Walpurgisnacht - V                                                    |
 | HP                        | 70 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1543,11 +1556,12 @@ Tożsamość sojusznika z największą liczbą [Amunicja] zadaje +10% obrażeń 
 - **Porażka:** Abort contract. Everyone, fall back! What's that in your hand? Oh. Like I said, we can always buy new guns. Just discard it, it'll only slow you down.
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 65 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1723,11 +1737,12 @@ Gdy 1 Sojusznik z najwyższym [Ładunek] użyje podstawowej Umiejętności ataku
 - **Porażka:** Huh? No headache...? And... am I back at the Hatchery...? Looks like 'I' failed the mission, huh?
 
 ### 000 Władca Hongyuan — Hong Lu
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín                                                |
 | HP                        | 60 (+2,2 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1997,11 +2012,12 @@ Tożsamość z najniższym procentem obecnego HP zadaje +(rodzaje Obrzędów Śm
 - **Porażka:** When has the first attempt ever perfected anything? Never, not once since I departed Daguanyuan. I need only bleed and struggle until it is over. ... I have more than enough venom to see it through, after all.
 
 ### 000 Dom Pająków: Piastun z Serdecznego Palca — Hong Lu
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                                 |
 | ------------------------- | ------------------------------------------------------------------------------ |
 | Rzadkość                  | 000                                                                            |
-| Sezon                     | 7                                                                              |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                             |
 | HP                        | 66 (+3,03 za poziom)                                                           |
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                          |
 | Poziom obrony             | poziom +2                                                                      |
@@ -2422,11 +2438,12 @@ Na koniec tury nakłada w następnej turze 2 [Spadek Poziomu Ataku] i zwiększa 
 - **Porażka:** ... I have but one final request. How did my gallery appear... reflected in your eyes? Do you know... what was wanting...? Why could I not recreate... the magnum opus from so long ago...?
 
 ### 000 Łowca zbiegów S Corp. — Hong Lu
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                            |
 | HP                        | 84 (+2,9 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -2619,11 +2636,12 @@ Gdy 1 Sojusznik przydzielony najwcześniej na pozycji atakuje wroga z [Spętanie
 - **Porażka:** Oh, my... There they go, scattering like beans again. Hmm... We can't afford to waste too much time in a District controlled by another Wing. Shall we withdraw before the venture turns sour? As for the Nobis who have escaped here... Well, other Ch'unokkuns should come hunting for them if they're slaves worth their rope.
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Cinq — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -2836,11 +2854,12 @@ Gdy Sojusznik z najwyższą Szybkością wygrywa starcie z wrogiem mającym [Opa
 - **Porażka:** I'm sorry. I hadn't imagined the request could fail... Yes, of course. I'll cover the failure compensation in full. It's just that... I simply can't understand what a person of such skill is doing in a place like this... Oh, I... never mind what I said!
 
 ### 000 Haute Couture:: Radiowęzeł Le Noir, 3. piętro — Hong Lu
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 8                                                                     |
+| Sezon                     | Season 8: Punctum                                                     |
 | HP                        | 95 (+3,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +4                                                             |

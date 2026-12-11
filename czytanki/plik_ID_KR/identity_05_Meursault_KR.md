@@ -7,6 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -17,32 +18,33 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                      |           Sezon | Grzech wyróżniony | Tagi                               | Słowa kluczowe |
-| -------: | ----------------------------- | --------------: | ----------------- | ---------------------------------- | -------------- |
-|        0 | LCB 수감자                    |               0 | 나태              | 림버스 컴퍼니, LCB                 | 진동           |
-|       00 | 남부 리우 협회 6과            |               0 | 색욕              | 해결사, 리우 협회                  | 화상           |
-|      000 | W사 2등급 정리 요원           |               0 | 질투              | W사                                | 충전, 파열     |
-|      000 | N사 큰 망치                   |               1 | 분노              | N사, N사 광신도                    | 출혈           |
-|       00 | 장미스패너 공방 해결사        |               2 | 우울              | 해결사, 장미스패너 공방            | 진동, 충전     |
-|      000 | R사 제 4무리 코뿔소팀         |               0 | 질투              | R사                                | 충전, 출혈     |
-|       00 | 중지 작은 아우                |               3 | 질투              | 손가락, 중지                       | 출혈           |
-|      000 | 검계 우두머리                 |               3 | 오만              | 조직, 검계                         | 호흡           |
-|       00 | 데드레빗츠 보스               |               4 | 탐식              | 조직, 데드레빗츠                   | 파열           |
-|      000 | 남부 디에치 협회 4과 부장     |               0 | 탐식              | 해결사, 디에치 협회                | 침잠           |
-|      000 | 서부 섕크 협회 3과            |               5 | 오만              | 해결사, 섕크 협회                  | 파열, 호흡     |
-|      000 | 동부 엄지 카포IIII            |               6 | 나태              | 손가락, 카포 IIII, 엄지            | 화상, 진동     |
-|      000 | 라만차랜드 왕자               |               6 | 분노              | 혈귀, 제3권속, 라만차랜드          | 출혈, 파열     |
-|      000 | 로보토미 E.G.O:: 호넷【변조】 | wydarzenie 9108 | 색욕              | 로보토미 본사, E.G.O 장비, L Corp. | 화상, 출혈     |
-|      000 | 약지 야수파 스튜던트          |               7 | 우울              | 손가락, 스튜던트, 약지, 야수파     | 출혈, 침잠     |
+| Rzadkość | Identity                      | Sezon                                      | Grzech wyróżniony | Tagi                               | Słowa kluczowe |
+| -------: | ----------------------------- | ------------------------------------------ | ----------------- | ---------------------------------- | -------------- |
+|        0 | LCB 수감자                    | Standard                                   | 나태              | 림버스 컴퍼니, LCB                 | 진동           |
+|       00 | 남부 리우 협회 6과            | Standard                                   | 색욕              | 해결사, 리우 협회                  | 화상           |
+|      000 | W사 2등급 정리 요원           | Standard                                   | 질투              | W사                                | 충전, 파열     |
+|      000 | N사 큰 망치                   | Season 1: Orientation                      | 분노              | N사, N사 광신도                    | 출혈           |
+|       00 | 장미스패너 공방 해결사        | Season 2: Reminiscence                     | 우울              | 해결사, 장미스패너 공방            | 진동, 충전     |
+|      000 | R사 제 4무리 코뿔소팀         | Standard                                   | 질투              | R사                                | 충전, 출혈     |
+|       00 | 중지 작은 아우                | Season 3: Bon Voyage                       | 질투              | 손가락, 중지                       | 출혈           |
+|      000 | 검계 우두머리                 | Season 3: Bon Voyage [Event]               | 오만              | 조직, 검계                         | 호흡           |
+|       00 | 데드레빗츠 보스               | Season 4: Clear All Cathy                  | 탐식              | 조직, 데드레빗츠                   | 파열           |
+|      000 | 남부 디에치 협회 4과 부장     | Standard                                   | 탐식              | 해결사, 디에치 협회                | 침잠           |
+|      000 | 서부 섕크 협회 3과            | Season 5: Oblivion                         | 오만              | 해결사, 섕크 협회                  | 파열, 호흡     |
+|      000 | 동부 엄지 카포IIII            | Season 6: Zàng Huā Yín                     | 나태              | 손가락, 카포 IIII, 엄지            | 화상, 진동     |
+|      000 | 라만차랜드 왕자               | Season 6: Zàng Huā Yín [Event]             | 분노              | 혈귀, 제3권속, 라만차랜드          | 출혈, 파열     |
+|      000 | 로보토미 E.G.O:: 호넷【변조】 | Walpurgisnacht - VIII                      | 색욕              | 로보토미 본사, E.G.O 장비, L Corp. | 화상, 출혈     |
+|      000 | 약지 야수파 스튜던트          | Season 7: Kumo no ito · oti on akA [Event] | 우울              | 손가락, 스튜던트, 약지, 야수파     | 출혈, 침잠     |
 
 ## Profile
 
 ### 0 LCB 수감자 — 뫼르소
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 90 (+3,1 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                            |
 | Poziom obrony             | poziom +3                                        |
@@ -140,11 +142,12 @@ Moneta 4: [적중시] 진동 횟수 2 증가
 - **전투 패배:** 전략을 다시 재고해보시길.
 
 ### 00 남부 리우 협회 6과 — 뫼르소
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +1                                        |
@@ -252,11 +255,12 @@ Moneta 3: [적중시] 대상의 [화상]이 6 이상이면, 무작위 적 2명�
 - **전투 패배:** 괜찮습니다. 문제점을 파악했습니다.
 
 ### 000 W사 2등급 정리 요원 — 뫼르소
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 79 (+2,73 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom +4                                        |
@@ -379,11 +383,12 @@ Moneta 4: [적중시] 충전 횟수 2를 소모하여 방어 레벨 감소 2 부
 - **전투 패배:** 익숙해지는 과정일 뿐입니다.
 
 ### 000 N사 큰 망치 — 뫼르소
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 1                                                |
+| Sezon                     | Season 1: Orientation                            |
 | HP                        | 99 (+3,41 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                            |
 | Poziom obrony             | poziom +5                                        |
@@ -494,11 +499,12 @@ Moneta 2: [적중시] 피해량의 50%만큼 체력 회복
 - **전투 패배:** 모든 것은… 미력한 본인의 죄…
 
 ### 00 장미스패너 공방 해결사 — 뫼르소
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 2                                                |
+| Sezon                     | Season 2: Reminiscence                           |
 | HP                        | 76 (+2,7 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom +0                                        |
@@ -617,11 +623,12 @@ Moneta 4: [적중시] [진동 폭발]
 - **전투 패배:** 일이… 꼬였군요.
 
 ### 000 R사 제 4무리 코뿔소팀 — 뫼르소
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 95 (+3 za poziom)                                |
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                            |
 | Poziom obrony             | poziom +5                                        |
@@ -754,11 +761,12 @@ Moneta 2: [적중시] 충전 횟수 3 소모. 출혈 횟수 1 증가
 - **전투 패배:** 전투 경험이… 부족했군요… 다시 부화장으로 보내질테죠…
 
 ### 00 중지 작은 아우 — 뫼르소
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 3                                                |
+| Sezon                     | Season 3: Bon Voyage                             |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +3                                        |
@@ -885,11 +893,12 @@ Moneta 2: [적중시] 출혈 1 부여
 - **전투 패배:** 괜찮습니다. 저들의 만행은 장부에 적혔습니다… 중지는 기억합니다. 그러니 기필코 식구들이 나설겁니다.
 
 ### 000 검계 우두머리 — 뫼르소
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 3                                                |
+| Sezon                     | Season 3: Bon Voyage [Event]                     |
 | HP                        | 82 (+2,73 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +3                                        |
@@ -1118,11 +1127,12 @@ Moneta 4: [적중시] 다음 턴에 마비 5 부여
 - **전투 패배:** 패착이 있었나. 이렇게 몸에 칼자국이 하나 더 새겨지는군.
 
 ### 00 데드레빗츠 보스 — 뫼르소
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 4                                                |
+| Sezon                     | Season 4: Clear All Cathy                        |
 | HP                        | 76 (+2,6 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
@@ -1248,11 +1258,12 @@ Moneta 4: [적중시] 대상의 [파열]이 6 이상이면, 다음 턴에 [공�
 - **전투 패배:** 시간을 벌기만 할 수는 없지. 종종 뺏기기도 하는 법이다. …괜찮다. 시계의 모든 시간만 뺏기지 않으면 된다.
 
 ### 000 남부 디에치 협회 4과 부장 — 뫼르소
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +2                                        |
@@ -1382,11 +1393,12 @@ Moneta 3: [적중시] [침잠] 위력과 [침잠] 횟수를 합하여 [탐구한
 - **전투 패배:** 패배했으나, 여기서도 지식을 얻을 수 있을 것이다. 그러니 남은 것은 그 앎을 바탕으로 승리하는 것 뿐이군.
 
 ### 000 서부 섕크 협회 3과 — 뫼르소
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 5                                                |
+| Sezon                     | Season 5: Oblivion                               |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
@@ -1552,11 +1564,12 @@ Moneta 3: [공격 종료시] 이 코인으로 대상을 처치하거나 부위�
 - **전투 패배:** 이런 패배는 상정한 적 없습니다. 하지만, 패배의 이유를 저장된 영상을 관찰하며 복기할 수 있으니 나쁜 수확은 아닐 것입니다.
 
 ### 000 동부 엄지 카포IIII — 뫼르소
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín                           |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +2                                        |
@@ -1829,11 +1842,12 @@ Moneta 2: [적중시] [진동] 횟수 1 증가 (턴당 2회)
 - **전투 패배:** 단도직입적으로 묻겠다… 내 목숨을 살릴 만한 방도는 없나. 혹은, 그에 상응하는 금액을 말해라. …없다면, 하. 목을 내놓아야겠군.
 
 ### 000 라만차랜드 왕자 — 뫼르소
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                   |
 | HP                        | 88 (+3,05 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
@@ -2116,11 +2130,12 @@ Moneta 2: [적중시] [출혈] 1 부여
 - **전투 패배:** …피가 부족했나…! 크윽… 몸을 숨겨라… 다시, 처음부터 다시 시작하면 된다. 어차피… 다 똑같으니까.
 
 ### 000 로보토미 E.G.O:: 호넷【변조】 — 뫼르소
+Walpurgisnacht - VIII
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9108                                  |
+| Sezon                     | Walpurgisnacht - VIII                            |
 | HP                        | 72 (+2,52 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom +0                                        |
@@ -2372,11 +2387,12 @@ Moneta 4: [적중시] [화상] 횟수 1 증가, [출혈] 횟수 2 증가
 - **전투 패배:** 포자 제어에 실패했습니다… 관리자님. 일벌이 십 칠… 현재 이십 한 마리까지 관측됩니다. 남은 인원으로 T-04-50-2의 제압 확률은 0.3%… 함께해서 영광이었습니다, 관리자님.
 
 ### 000 약지 야수파 스튜던트 — 뫼르소
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]       |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −1                                        |

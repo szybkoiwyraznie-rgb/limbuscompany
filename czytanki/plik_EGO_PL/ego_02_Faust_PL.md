@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -29,6 +30,7 @@
 ## Karty
 
 ### Emiter Wyobrażeń
+Standard
 
 *Podstawowe E.G.O Faust*
 
@@ -46,6 +48,7 @@
 *Od ulepszenia 4:* Moneta 1: [Koniec Ataku] odzyskuje 12 SP dla 4 sojuszników z najniższym SP
 
 ### Wodny Pęcherz
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -90,6 +93,7 @@ Moneta 1: [Trafienie Rewersem] zadaje 10 obrażeń SP
 Moneta 1: [Przy Trafieniu] nakłada 2 [Spadek Mocy Ataku] następnej tury
 
 ### Gwóźdź Klątwy
+Standard
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -140,6 +144,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 Gwoździ
 Moneta 1: [Przy Trafieniu] jeżeli cel ma [Klątwa], zadaje +50% obrażeń
 
 ### Słup Telegraficzny
+Standard
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -188,6 +193,7 @@ Moneta 1: [Koniec Ataku] zyskuje +10 Licznika [Ładunek]
 Moneta 1: [Koniec Ataku Rewersem] nakłada 2 [Paraliż] i 2 [Spętanie] na 2 losowe jednostki następnej tury, zyskuje +3 Licznika [Ładunek]
 
 ### 9:2
+Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -260,6 +266,7 @@ Moneta 1: [Przy Trafieniu] zamienia 2 [Oparzenie] celu na 1 [Spadek Poziomu Obro
 - jeżeli cel ma mniej niż 10 Siły [Oparzenie], ta jednostka może użyć nadmiaru własnej Siły [Oparzenie] ponad 30 do powyższego efektu
 
 ### Wieczność
+Season 4: Clear All Cathy [Event]
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -342,6 +349,7 @@ Moneta 1: [Przy Trafieniu] [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu 
 Moneta 1: [Przy Trafieniu] następnej tury zmniejsza o połowę Maksymalną Prędkość celu
 
 ### Pętla
+Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -410,6 +418,7 @@ Moneta 3: [Przy Trafieniu] nakłada 2 [Pętla]
 Moneta 3: [Przy Trafieniu] zadaje +2% obrażeń za każdy 1 [Rozerwanie] celu (maks. 60%)
 
 ### Ból w Piersi
+Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -466,6 +475,7 @@ Moneta 1: [Przy Trafieniu] Zyskuje +1 Licznika [Oddech]
 Moneta 2: +(Siła [Oddech] + Licznik [Oddech])% obrażeń krytycznych (maks. 40%)
 
 ### Rozkaz: Stopienie
+Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -552,6 +562,7 @@ Moneta 4: [Początek Monety] jeżeli obrażenia tej Umiejętności nie Przełama
 Moneta 4: [Przy Trafieniu] Nakłada 3 [Oparzenie]
 
 ### Gwiazda Płomiennego Kwiatu
+Season 7: Kumo no ito · oti on akA [Event]
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -626,6 +637,7 @@ Moneta 2: [Przy Trafieniu] nakłada [Oparzenie] równe (Rezonans Gniewu / 2) (ma
 Moneta 3: [Koniec Ataku Tej Monety] losowo nakłada 6 [Żar] między cele ataku (1 raz na turę, z wyłączeniem celów z maksymalną Siłą [Żar]. W walkach skupionych liczone per Część)
 
 ### Dziura
+Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Faust*
 

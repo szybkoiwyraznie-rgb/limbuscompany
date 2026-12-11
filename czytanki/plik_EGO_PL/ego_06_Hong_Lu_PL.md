@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -29,6 +30,7 @@
 ## Karty
 
 ### Kraina Złudzeń
+Standard
 
 *Podstawowe E.G.O Hong Lu*
 
@@ -60,6 +62,7 @@ Moneta 1: [Koniec Ataku] następnej tury skuteczność utraty SP wszystkich soju
 Moneta 1: [Przy Trafieniu] nakłada 5 [Zatonięcie]
 
 ### Różowe Pożądanie
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -107,6 +110,7 @@ Moneta 1: [Przy Trafieniu] nakłada 5 zmniejszenia Poziomu Obrony
 Moneta 1: [Przy Trafieniu] nakłada 4 [Spętanie] następnej tury
 
 ### Rozdzieracz Wymiarów
+Standard
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -151,6 +155,7 @@ zużywa 10 Licznika [Ładunek], nakładając +2 więcej [Wrażliwość] i Szczel
 Moneta 1: [Przy Trafieniu] nakłada 1 [Wrażliwość] i 4 Szczelin Wymiarowych
 
 ### Soda
+Season 2: Reminiscence [Event]
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -197,6 +202,7 @@ Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 Spętania
 Moneta 1: [Przy Trafieniu] Nakłada 5 Drżenia
 
 ### Wrząca Korozja
+Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -248,6 +254,7 @@ Moneta 1: [Przy Trafieniu] leczy HP równe 50% zadanych obrażeń
 Moneta 1: [Przy Trafieniu] nakłada 2 Więzy następnej tury
 
 ### Głuche Zawodzenie
+Standard
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -305,6 +312,7 @@ Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 ### Pętla
+Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -379,6 +387,7 @@ Moneta 3: [Przy Trafieniu] zadaje +1% obrażeń za każde [Krwawienie] celu (mak
 Moneta 3: [Przy Trafieniu] zadaje +1% obrażeń za każde [Rozerwanie] celu (maks. 30%)
 
 ### Łzy Skażonej Krwi
+Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -503,6 +512,7 @@ Moneta 4: [Moneta Niezniszczalna]
 Moneta 4: [Przy Trafieniu] Nakłada 1 [Rozerwanie]
 
 ### Wolę Być Sobą
+Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -600,6 +610,7 @@ Moneta 3: [Przy Trafieniu] nakłada 2 [Zatonięcie], +2 Licznika [Zatonięcie]
 Moneta 3: [Przy Trafieniu] zadaje obrażenia Pychy równe 25% zadanych obrażeń (maks. 25)
 
 ### Odrzucenie
+Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
@@ -669,6 +680,7 @@ Moneta 2: [Początek Monety] zużywa do 10 Licznika [Ładunek], po czym ta Monet
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Fotopobudzenie]
 
 ### Miecz Hartowany Łzami
+Walpurgisnacht - X
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 

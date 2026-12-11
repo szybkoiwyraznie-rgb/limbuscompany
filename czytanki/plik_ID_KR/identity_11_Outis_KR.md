@@ -7,6 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,33 +24,34 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                  |           Sezon | Grzech wyróżniony | Tagi                               | Słowa kluczowe |
-| -------: | ------------------------- | --------------: | ----------------- | ---------------------------------- | -------------- |
-|        0 | LCB 수감자                |               0 | 나태              | 림버스 컴퍼니, LCB                 | 파열           |
-|       00 | 검계 살수                 |               0 | 분노              | 조직, 검계                         | 호흡           |
-|       00 | G사 부장                  |               1 | 나태              | G사                                | 침잠           |
-|      000 | 남부 세븐 협회 6과 부장   |               0 | 탐식              | 해결사, 세븐 협회                  | 파열           |
-|      000 | 어금니 사무소 해결사      |               2 | 나태              | 해결사, 어금니 사무소              | 진동           |
-|       00 | 남부 섕크 협회 4과        |               0 | 오만              | 해결사, 섕크 협회                  | 호흡           |
-|      000 | 로보토미 E.G.O:: 마탄     | wydarzenie 9102 | 오만              | 로보토미 본사, E.G.O 장비, L Corp. | 화상           |
-|      000 | 워더링하이츠 치프 버틀러  |               4 | 오만              | 해결사, 워더링하이츠               | 침잠           |
-|       00 | 약지 점묘파 스튜던트      |               0 | 색욕              | 손가락, 스튜던트, 점묘파, 약지     | 출혈           |
-|      000 | W사 3등급 정리 요원 팀장  |               0 | 오만              | W사                                | 충전, 파열     |
-|      000 | 라만차랜드 이발사         |               5 | 탐식              | 혈귀, 제3권속, 라만차랜드          | 출혈           |
-|      000 | 흑수 - 묘                 |               5 | 나태              | 흑수, 흑수 - 묘, H사               | 파열           |
-|      000 | T사 3등급 강력징수직 직원 |               6 | 오만              | T사                                | 진동           |
-|      000 | LCA 우제트 선봉 3팀 팀장  |               7 | 오만              | 림버스 컴퍼니, LCA                 | 진동, 침잠     |
-|      000 | 거미집 중지 아비          |               7 | 색욕              | 손가락, 큰 누님, 거미집, 중지      | 화상, 출혈     |
-|      000 | 쐐기 사무소 대표          | wydarzenie 9110 | 색욕              | 해결사, 쐐기 사무소                | 진동, 호흡     |
+| Rzadkość | Identity                  | Sezon                              | Grzech wyróżniony | Tagi                               | Słowa kluczowe |
+| -------: | ------------------------- | ---------------------------------- | ----------------- | ---------------------------------- | -------------- |
+|        0 | LCB 수감자                | Standard                           | 나태              | 림버스 컴퍼니, LCB                 | 파열           |
+|       00 | 검계 살수                 | Standard                           | 분노              | 조직, 검계                         | 호흡           |
+|       00 | G사 부장                  | Season 1: Orientation              | 나태              | G사                                | 침잠           |
+|      000 | 남부 세븐 협회 6과 부장   | Standard                           | 탐식              | 해결사, 세븐 협회                  | 파열           |
+|      000 | 어금니 사무소 해결사      | Season 2: Reminiscence [Event]     | 나태              | 해결사, 어금니 사무소              | 진동           |
+|       00 | 남부 섕크 협회 4과        | Standard                           | 오만              | 해결사, 섕크 협회                  | 호흡           |
+|      000 | 로보토미 E.G.O:: 마탄     | Walpurgisnacht - II                | 오만              | 로보토미 본사, E.G.O 장비, L Corp. | 화상           |
+|      000 | 워더링하이츠 치프 버틀러  | Season 4: Clear All Cathy          | 오만              | 해결사, 워더링하이츠               | 침잠           |
+|       00 | 약지 점묘파 스튜던트      | Standard                           | 색욕              | 손가락, 스튜던트, 점묘파, 약지     | 출혈           |
+|      000 | W사 3등급 정리 요원 팀장  | Standard                           | 오만              | W사                                | 충전, 파열     |
+|      000 | 라만차랜드 이발사         | Season 5: Oblivion                 | 탐식              | 혈귀, 제3권속, 라만차랜드          | 출혈           |
+|      000 | 흑수 - 묘                 | Season 5: Oblivion [Event]         | 나태              | 흑수, 흑수 - 묘, H사               | 파열           |
+|      000 | T사 3등급 강력징수직 직원 | Season 6: Zàng Huā Yín [Event]     | 오만              | T사                                | 진동           |
+|      000 | LCA 우제트 선봉 3팀 팀장  | Season 7: Kumo no ito · oti on akA | 오만              | 림버스 컴퍼니, LCA                 | 진동, 침잠     |
+|      000 | 거미집 중지 아비          | Season 7: Kumo no ito · oti on akA | 색욕              | 손가락, 큰 누님, 거미집, 중지      | 화상, 출혈     |
+|      000 | 쐐기 사무소 대표          | Walpurgisnacht - X                 | 색욕              | 해결사, 쐐기 사무소                | 진동, 호흡     |
 
 ## Profile
 
 ### 0 LCB 수감자 — 오티스
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 60 (+2,07 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −4                                        |
@@ -144,11 +146,12 @@ Moneta 1: [적중시] 파열 횟수 1 증가
 - **전투 패배:** 뭐가 됐던 관리자님이나 제 책임은 아닙니다.
 
 ### 00 검계 살수 — 오티스
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +0                                        |
@@ -249,11 +252,12 @@ Moneta 2: [크리티컬 적중 시] 피해량의 20%만큼 첫번째 흐트러�
 - **전투 패배:** 후회는 없습니다.
 
 ### 00 G사 부장 — 오티스
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 1                                                |
+| Sezon                     | Season 1: Orientation                            |
 | HP                        | 76 (+2,6 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom +2                                        |
@@ -354,11 +358,12 @@ Moneta 1: [앞면 적중시] 침잠 4 부여
 - **전투 패배:** 내가 총지휘권만 가졌더라도…
 
 ### 000 남부 세븐 협회 6과 부장 — 오티스
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 86 (+2,96 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                            |
 | Poziom obrony             | poziom +3                                        |
@@ -477,11 +482,12 @@ Moneta 3: [적중시] 다음 턴에 약점 분석 부여
 - **전투 패배:** 쯧… 벌써… 이렇게 녹슬다니.
 
 ### 000 어금니 사무소 해결사 — 오티스
+Season 2: Reminiscence [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 2                                                |
+| Sezon                     | Season 2: Reminiscence [Event]                   |
 | HP                        | 68 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −3                                        |
@@ -609,11 +615,12 @@ Moneta 4: [적중시] 진동 폭발. 대상의 진동 횟수 1 감소
 - **전투 패배:** 이럴 리가… 없는데? 하, 나 때문인가…
 
 ### 00 남부 섕크 협회 4과 — 오티스
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +3                                        |
@@ -752,11 +759,12 @@ Moneta 1: [크리티컬 적중 시] 크리티컬 피해량 +70%
 - **전투 패배:** 결과에 승복하는 것도 결투자의 예법… 이겠죠.
 
 ### 000 로보토미 E.G.O:: 마탄 — 오티스
+Walpurgisnacht - II
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9102                                  |
+| Sezon                     | Walpurgisnacht - II                              |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −3                                        |
@@ -897,11 +905,12 @@ E.G.O 자원을 7개 이상 소모하는 E.G.O 스킬이면, 추가로 피해량
 - **전투 패배:** 아직까지도 저의 총구엔 까닭 모를 망설임이 남아있었나 봅니다.
 
 ### 000 워더링하이츠 치프 버틀러 — 오티스
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 4                                                |
+| Sezon                     | Season 4: Clear All Cathy                        |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −3                                        |
@@ -1023,11 +1032,12 @@ Moneta 4: [적중시] 대상에게 [저택의 메아리]가 있으면, 대상의
 - **전투 패배:** 교육과 준비가… 부족했습니다. 죄송합니다, 마님.
 
 ### 00 약지 점묘파 스튜던트 — 오티스
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 69 (+2,26 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −2                                        |
@@ -1181,11 +1191,12 @@ Moneta 2: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 - **전투 패배:** …이번 지휘를 작품이라 생각하면, 낙제점이다.
 
 ### 000 W사 3등급 정리 요원 팀장 — 오티스
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 70 (+2,32 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
@@ -1326,11 +1337,12 @@ Moneta 4: [적중시] (5 - [충전])만큼 자신의 [충전] 횟수 증가 (최
 - **전투 패배:** …정리는 실패했고, 장비의 충전량은 바닥. 돌아갈 방법이… 없군…
 
 ### 000 라만차랜드 이발사 — 오티스
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 5                                                |
+| Sezon                     | Season 5: Oblivion                               |
 | HP                        | 73 (+2,23 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
@@ -1526,11 +1538,12 @@ Moneta 1: [적중시] [출혈] 횟수 1 부여
 - **전투 패배:** 모든 게! 전부! 엉망이지 않나! 집에 돌아가기 부끄럽군… 아… 내가 돌아갈 집이 남아는 있던가?
 
 ### 000 흑수 - 묘 — 오티스
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 5                                                |
+| Sezon                     | Season 5: Oblivion [Event]                       |
 | HP                        | 69 (+2,34 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −3                                        |
@@ -1673,11 +1686,12 @@ Moneta 1: [적중시] [파열] 횟수 1 증가
 - **전투 패배:** 제 실패가 흑수의 실패는 아닙니다. 저 역시 수많은 짐승 중 하나인, 아무것도 아닌 자일 뿐. 곧 실패를 덮기 위한 다른 짐승 떼가 나타날 것입니다.
 
 ### 000 T사 3등급 강력징수직 직원 — 오티스
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                   |
 | HP                        | 73 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
@@ -1840,11 +1854,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 너희에게… 내일은 찾아오지 않을 거다… 4등급 미래절단직들이 오면… 그 내일은 반드시 찢겨나갈 테니까…!
 
 ### 000 LCA 우제트 선봉 3팀 팀장 — 오티스
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA               |
 | HP                        | 73 (+2,85 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +3                                        |
@@ -2044,11 +2059,12 @@ Moneta 3: [적중시] 정신력이 있는 대상이면, [진동 폭발]. [진동
 - **전투 패배:** 분명 다 점검했을 텐데, 이건… 큭! 기능이 고장난 무기로 상대할 수 없는 놈들이다! 전 우제트에게 알린다, 목표 극복 실패! 전원 퇴출!
 
 ### 000 거미집 중지 아비 — 오티스
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA               |
 | HP                        | 91 (+3,24 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +5                                        |
@@ -2600,11 +2616,12 @@ Moneta 2: [적중시] 흐트러짐 회복 10
 - **전투 패배:** 이런 기믹은 좀 치사하지 않나? 쯧. 지금은 바쁘니 장부에만 적어두지. 네놈… 이걸로 너무 나대진 말도록.
 
 ### 000 쐐기 사무소 대표 — 오티스
+Walpurgisnacht - X
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9110                                  |
+| Sezon                     | Walpurgisnacht - X                               |
 | HP                        | 85 (+3,1 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom +3                                        |

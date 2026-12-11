@@ -7,6 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,33 +24,34 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity               |           Sezon | Grzech wyróżniony | Tagi                                           | Słowa kluczowe |
-| -------: | ---------------------- | --------------: | ----------------- | ---------------------------------------------- | -------------- |
-|        0 | LCB 수감자             |               0 | 오만              | 림버스 컴퍼니, LCB                             | —              |
-|       00 | W사 2등급 정리 요원    |               0 | 질투              | W사                                            | 충전           |
-|       00 | 살아남은 로보토미 직원 |               1 | 색욕              | 해결사, 로보토미 지부, L Corp.                 | 파열, 호흡     |
-|      000 | 쥐는 자                |               1 | 색욕              | N사, N사 광신도                                | 출혈           |
-|       00 | 남부 츠바이 협회 4과   |               0 | 질투              | 해결사, 츠바이 협회                            | —              |
-|      000 | 남부 세븐 협회 4과     |               0 | 탐식              | 해결사, 세븐 협회                              | 파열           |
-|      000 | 로보토미 E.G.O:: 후회  | wydarzenie 9101 | 분노              | 로보토미 본사, E.G.O 장비, L Corp.             | 진동           |
-|      000 | 검계 살수              |               3 | 오만              | 조직, 검계                                     | 호흡, 출혈     |
-|       00 | 워더링하이츠 버틀러    |               4 | 오만              | 해결사, 워더링하이츠                           | 침잠           |
-|      000 | 멀티크랙 사무소 대표   |               4 | 우울              | 해결사, 기계 융화 생명체, 멀티크랙 사무소      | 충전           |
-|      000 | LCE E.G.O:: 홍염살     |               5 | 분노              | E.G.O 장비, 림버스 컴퍼니, LCE                 | 화상           |
-|      000 | 흑수 - 묘 필두         |               6 | 탐식              | 흑수, 흑수 필두, 흑수 - 묘, H사                | 파열           |
-|      000 | 동부 시 협회 3과       |               0 | 분노              | 해결사, 시 협회                                | 출혈, 호흡     |
-|      000 | 검지 수행자: 【쪽지】  |               7 | 나태              | 손가락, 검지                                   | 호흡, 침잠     |
-|      000 | 거미집 약지 제자       |               7 | 탐식              | 기계 융화 생명체, 손가락, 신체파, 약지, 거미집 | 출혈, 충전     |
-|      000 | 새벽 사무소 해결사     | wydarzenie 9109 | 오만              | 해결사, 새벽 사무소                            | 화상, 진동     |
+| Rzadkość | Identity               | Sezon                              | Grzech wyróżniony | Tagi                                           | Słowa kluczowe |
+| -------: | ---------------------- | ---------------------------------- | ----------------- | ---------------------------------------------- | -------------- |
+|        0 | LCB 수감자             | Standard                           | 오만              | 림버스 컴퍼니, LCB                             | —              |
+|       00 | W사 2등급 정리 요원    | Standard                           | 질투              | W사                                            | 충전           |
+|       00 | 살아남은 로보토미 직원 | Season 1: Orientation              | 색욕              | 해결사, 로보토미 지부, L Corp.                 | 파열, 호흡     |
+|      000 | 쥐는 자                | Season 1: Orientation              | 색욕              | N사, N사 광신도                                | 출혈           |
+|       00 | 남부 츠바이 협회 4과   | Standard                           | 질투              | 해결사, 츠바이 협회                            | —              |
+|      000 | 남부 세븐 협회 4과     | Standard                           | 탐식              | 해결사, 세븐 협회                              | 파열           |
+|      000 | 로보토미 E.G.O:: 후회  | Walpurgisnacht - I                 | 분노              | 로보토미 본사, E.G.O 장비, L Corp.             | 진동           |
+|      000 | 검계 살수              | Season 3: Bon Voyage [Event]       | 오만              | 조직, 검계                                     | 호흡, 출혈     |
+|       00 | 워더링하이츠 버틀러    | Season 4: Clear All Cathy          | 오만              | 해결사, 워더링하이츠                           | 침잠           |
+|      000 | 멀티크랙 사무소 대표   | Season 4: Clear All Cathy [Event]  | 우울              | 해결사, 기계 융화 생명체, 멀티크랙 사무소      | 충전           |
+|      000 | LCE E.G.O:: 홍염살     | Season 5: Oblivion [Event]         | 분노              | E.G.O 장비, 림버스 컴퍼니, LCE                 | 화상           |
+|      000 | 흑수 - 묘 필두         | Season 6: Zàng Huā Yín             | 탐식              | 흑수, 흑수 필두, 흑수 - 묘, H사                | 파열           |
+|      000 | 동부 시 협회 3과       | Standard                           | 분노              | 해결사, 시 협회                                | 출혈, 호흡     |
+|      000 | 검지 수행자: 【쪽지】  | Season 7: Kumo no ito · oti on akA | 나태              | 손가락, 검지                                   | 호흡, 침잠     |
+|      000 | 거미집 약지 제자       | Season 7: Kumo no ito · oti on akA | 탐식              | 기계 융화 생명체, 손가락, 신체파, 약지, 거미집 | 출혈, 충전     |
+|      000 | 새벽 사무소 해결사     | Walpurgisnacht - IX                | 오만              | 해결사, 새벽 사무소                            | 화상, 진동     |
 
 ## Profile
 
 ### 0 LCB 수감자 — 파우스트
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 84 (+2,9 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                            |
 | Poziom obrony             | poziom +1                                        |
@@ -138,11 +140,12 @@ Moneta 2: [적중시] 다음 턴에 공격 위력 감소 1 부여
 - **전투 패배:** 많은 기대는 걸지 않았어요.
 
 ### 00 W사 2등급 정리 요원 — 파우스트
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 88 (+3,05 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                            |
 | Poziom obrony             | poziom +3                                        |
@@ -250,11 +253,12 @@ Moneta 3: [적중시] 충전 횟수를 5 소모하여 다음 턴에 공격 위�
 - **전투 패배:** 몇몇 분들의 불필요한 움직임이 있었어요.
 
 ### 00 살아남은 로보토미 직원 — 파우스트
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 1                                                |
+| Sezon                     | Season 1: Orientation                            |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −4                                        |
@@ -357,11 +361,12 @@ Moneta 2: [앞면 적중시] 파열 5 부여
 - **전투 패배:** 다음 기회라는 것이 있다는게 행운이군요.
 
 ### 000 쥐는 자 — 파우스트
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 1                                                |
+| Sezon                     | Season 1: Orientation                            |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −1                                        |
@@ -487,11 +492,12 @@ Moneta 3: 대상에게 못이 5 이상 있으면, 피해량 +70%
 - **전투 패배:** 패배…? 믿을 수가 없네. 망치들은 어디갔지?
 
 ### 00 남부 츠바이 협회 4과 — 파우스트
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +2                                        |
@@ -617,11 +623,12 @@ Moneta 2: 대상이 츠바이 협회 해결사면, 신속 1, 방어 레벨 증�
 - **전투 패배:** 괜… 찮습니다. 츠바이의 방패는 저만이 아니니까요. 계약 종료에 대한 고려는 좀 더 심사숙고를….
 
 ### 000 남부 세븐 협회 4과 — 파우스트
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 76 (+2,4 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −2                                        |
@@ -743,11 +750,12 @@ Moneta 3: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 - **전투 패배:** 의도한 대로 되지 않았군요… 차가 부족했기 때문이겠죠. 티타임을 가지고 다시 시도해보죠.
 
 ### 000 로보토미 E.G.O:: 후회 — 파우스트
+Walpurgisnacht - I
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9101                                  |
+| Sezon                     | Walpurgisnacht - I                               |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom +1                                        |
@@ -893,11 +901,12 @@ Moneta 3: [적중시] 진동 폭발
 - **전투 패배:** 지휘팀 제압 실패. 다음 부서에게 지원을 요청합니다…
 
 ### 000 검계 살수 — 파우스트
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 3                                                |
+| Sezon                     | Season 3: Bon Voyage [Event]                     |
 | HP                        | 76 (+2,5 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom −2                                        |
@@ -1028,11 +1037,12 @@ Moneta 2: [크리티컬 적중 시] 대상의 [홍매화]가 10이면, 참격 �
 - **전투 패배:** 우리는… 정처 없이 떠도는 떠돌이, 흙에 내려 앉지 못한 씨앗… 언제쯤 정착할 수 있을지.
 
 ### 00 워더링하이츠 버틀러 — 파우스트
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 4                                                |
+| Sezon                     | Season 4: Clear All Cathy                        |
 | HP                        | 76 (+2,7 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −1                                        |
@@ -1152,11 +1162,12 @@ Moneta 4: [적중시] 대상에게 [저택의 메아리]가 있으면, [침잠] 
 - **전투 패배:** 죄송합니다. 응대에 문제가 생긴 것 같습니다. …다음 번엔 심려를 끼치지 않을 수 있도록 최선을 다하겠습니다.
 
 ### 000 멀티크랙 사무소 대표 — 파우스트
+Season 4: Clear All Cathy [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 4                                                |
+| Sezon                     | Season 4: Clear All Cathy [Event]                |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −1                                        |
@@ -1290,11 +1301,12 @@ Moneta 4: [적중시] 다음 턴에 질투 취약 1 부여
 - **전투 패배:** 원정은 실패했습니다. 퇴각 후 파손된 의체를 교체하고, 다시 준비해야겠군요.
 
 ### 000 LCE E.G.O:: 홍염살 — 파우스트
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 5                                                |
+| Sezon                     | Season 5: Oblivion [Event]                       |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −1                                        |
@@ -1503,11 +1515,12 @@ Moneta 3: [적중시] 자신의 잃은 체력 20% 당, 피해량 +10% (최대 30
 - **전투 패배:** …E.G.O::홍염살의 파손률 70%. 더 이상의 실험 속행은 불가능합니다. 이 실험은… 조금 더 많은 준비가 필요하겠네요.
 
 ### 000 흑수 - 묘 필두 — 파우스트
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín                           |
 | HP                        | 76 (+3,19 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +3                                        |
@@ -1763,11 +1776,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** …이래서는, 범인이었던 지난날과 다를 바가 무엇인지. …떠오르는 해가 부끄럽군요.
 
 ### 000 동부 시 협회 3과 — 파우스트
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 60 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −1                                        |
@@ -2007,11 +2021,12 @@ Moneta 1: [크리티컬 적 처치 시] 자신의 [호흡] 횟수 4 증가
 - **전투 패배:** 제 핏물을 활줄에 먹여가며 싸워냈지만… 기회도, 운도 따라주지 않았습니다. 의뢰의 실패는 곧 죽음이니… 사(死)의 경계에서 미끄러진 저는, 여기서 명을 달리하겠군요…
 
 ### 000 검지 수행자: 【쪽지】 — 파우스트
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA               |
 | HP                        | 57 (+2,69 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +1                                        |
@@ -2226,11 +2241,12 @@ Moneta 3: [적중시] [침잠] 1 부여
 - **전투 패배:** …저는 이것이 지령의 실패라고 생각하지 않습니다. 실패한 것은 저 자신일 뿐. 저의 실패 또한 지령이 계획한 것일 겁니다. 곧 저를 대체할 수행자나 대행자가 도착할 것이고, 실패한 저는 도시에서 사라질 뿐입니다. 이 모든 결과 또한 지령이 가리키는 방향이었겠죠.
 
 ### 000 거미집 약지 제자 — 파우스트
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA               |
 | HP                        | 92 (+3,19 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom +2                                        |
@@ -2616,11 +2632,12 @@ Moneta 2: [적중시] [출혈] 2 부여
 - **전투 패배:** 파우스트는 그저 당신과 친해지고 싶었을 뿐이었는데… 이렇게 파우스트의 예술이 끝나버리는 건가요? 아… 미안해요, 파시아… 완성시켜주지 못해서…
 
 ### 000 새벽 사무소 해결사 — 파우스트
+Walpurgisnacht - IX
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9109                                  |
+| Sezon                     | Walpurgisnacht - IX                              |
 | HP                        | 66 (+2,88 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +0                                        |

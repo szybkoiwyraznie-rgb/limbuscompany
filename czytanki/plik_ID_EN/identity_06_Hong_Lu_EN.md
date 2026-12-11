@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,35 +24,38 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                       |           Sezon | Grzech wyróżniony | Tagi                                                               | Słowa kluczowe   |
-| -------: | ---------------------------------------------- | --------------: | ----------------- | ------------------------------------------------------------------ | ---------------- |
-|        0 | LCB Sinner                                     |               0 | Pride             | Limbus Company, LCB                                                | Sinking, Rupture |
-|       00 | Kurokumo Clan Wakashu                          |               0 | Lust              | Syndicate, Kurokumo Clan                                           | Bleed            |
-|      000 | Tingtang Gang Gangleader                       |               1 | Envy              | Syndicate, The Backstreets, Tingtang Gang                          | Bleed            |
-|       00 | Liu Assoc. South Section 5                     |               0 | Gloom             | Fixer, Liu Association                                             | Burn             |
-|      000 | K Corp. Class 3 Excision Staff                 |               2 | Glut.             | K Corp.                                                            | Rupture          |
-|       00 | W Corp. L2 Cleanup Agent                       |               0 | Pride             | W Corp.                                                            | Rupture, Charge  |
-|       00 | Hook Office Fixer                              | wydarzenie 9101 | Lust              | Fixer, The Backstreets, Hook Office                                | Bleed            |
-|      000 | Dieci Assoc. South Section 4                   |               0 | Sloth             | Fixer, Dieci Association                                           | Sinking          |
-|      000 | District 20 Yurodivy                           |               4 | Gloom             | Syndicate, Yurodiviye                                              | Tremor           |
-|       00 | Fanghunt Office Fixer                          |               5 | Glut.             | Fixer, Fanghunt Office                                             | Rupture          |
-|      000 | Full-Stop Office Rep                           | wydarzenie 9105 | Sloth             | Fixer, Full-Stop Office                                            | Poise            |
-|      000 | R Corp. 4th Pack Reindeer                      |               0 | Glut.             | R Corp.                                                            | Charge, Sinking  |
-|      000 | The Lord of Hongyuan                           |               6 | Gloom             | H Corp., Jia Family                                                | Rupture, Poise   |
-|      000 | The House of Spiders: The Ring Nursefather     |               7 | Pride             | Mechanical Amalgam, The Fingers, Maestro, School of Corporism, The | Bleed, Charge    |
-|          |                                                |                 |                   |   Ring, The House of Spiders                                       |                  |
-|      000 | S Corp. Ch'unokkun                             |               7 | Glut.             | Fixer, S Corp.                                                     | Bleed, Poise     |
-|      000 | Cinq Assoc. East Section 3                     |               0 | Gloom             | Fixer, Cinq Association                                            | Poise, Burn      |
-|      000 | Haute Couture:: Le Noir 3F Public Address Room |               8 | Gloom             | Le Noir, Sisyphe                                                   | Charge, Tremor   |
+| Rzadkość | Identity                                       | Sezon                                      | Grzech wyróżniony | Tagi                                 | Słowa kluczowe   |
+| -------: | ---------------------------------------------- | ------------------------------------------ | ----------------- | ------------------------------------ | ---------------- |
+|        0 | LCB Sinner                                     | Standard                                   | Pride             | Limbus Company, LCB                  | Sinking, Rupture |
+|       00 | Kurokumo Clan Wakashu                          | Standard                                   | Lust              | Syndicate, Kurokumo Clan             | Bleed            |
+|      000 | Tingtang Gang Gangleader                       | Season 1: Orientation                      | Envy              | Syndicate, The Backstreets, Tingtang | Bleed            |
+|          |                                                |                                            |                   |   Gang                               |                  |
+|       00 | Liu Assoc. South Section 5                     | Standard                                   | Gloom             | Fixer, Liu Association               | Burn             |
+|      000 | K Corp. Class 3 Excision Staff                 | Season 2: Reminiscence                     | Glut.             | K Corp.                              | Rupture          |
+|       00 | W Corp. L2 Cleanup Agent                       | Standard                                   | Pride             | W Corp.                              | Rupture, Charge  |
+|       00 | Hook Office Fixer                              | Walpurgisnacht - I                         | Lust              | Fixer, The Backstreets, Hook Office  | Bleed            |
+|      000 | Dieci Assoc. South Section 4                   | Standard                                   | Sloth             | Fixer, Dieci Association             | Sinking          |
+|      000 | District 20 Yurodivy                           | Season 4: Clear All Cathy [Event]          | Gloom             | Syndicate, Yurodiviye                | Tremor           |
+|       00 | Fanghunt Office Fixer                          | Season 5: Oblivion                         | Glut.             | Fixer, Fanghunt Office               | Rupture          |
+|      000 | Full-Stop Office Rep                           | Walpurgisnacht - V                         | Sloth             | Fixer, Full-Stop Office              | Poise            |
+|      000 | R Corp. 4th Pack Reindeer                      | Standard                                   | Glut.             | R Corp.                              | Charge, Sinking  |
+|      000 | The Lord of Hongyuan                           | Season 6: Zàng Huā Yín                     | Gloom             | H Corp., Jia Family                  | Rupture, Poise   |
+|      000 | The House of Spiders: The Ring Nursefather     | Season 7: Kumo no ito · oti on akA         | Pride             | Mechanical Amalgam, The Fingers,     | Bleed, Charge    |
+|          |                                                |                                            |                   |   Maestro, School of Corporism, The  |                  |
+|          |                                                |                                            |                   |   Ring, The House of Spiders         |                  |
+|      000 | S Corp. Ch'unokkun                             | Season 7: Kumo no ito · oti on akA [Event] | Glut.             | Fixer, S Corp.                       | Bleed, Poise     |
+|      000 | Cinq Assoc. East Section 3                     | Standard                                   | Gloom             | Fixer, Cinq Association              | Poise, Burn      |
+|      000 | Haute Couture:: Le Noir 3F Public Address Room | Season 8: Punctum                          | Gloom             | Le Noir, Sisyphe                     | Charge, Tremor   |
 
 ## Profile
 
 ### 0 LCB Sinner — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -151,11 +155,12 @@ At the start of the combat phase, the ally with the least SP heals 6 SP.
 - **Defeat Wail:** It is what it is, wouldn’t you agree? Don’t be so dour~
 
 ### 00 Kurokumo Clan Wakashu — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 76 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -257,11 +262,12 @@ The last Coin on the last skill in the chain inflicts 3 Bleed.
 - **Defeat Wail:** The blade must’ve gotten a bit dull~
 
 ### 000 Tingtang Gang Gangleader — Hong Lu
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation                                     |
 | HP                        | 76 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -372,11 +378,12 @@ Heal (2x Gluttony Reson.) SP next turn.
 - **Defeat Wail:** This… can’t be~?
 
 ### 00 Liu Assoc. South Section 5 — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 76 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -478,11 +485,12 @@ At 30+ SP, inflict +1 Burn Count with the effects of attack skills/coins.
 - **Defeat Wail:** Come now, let’s move somewhere else for tea. These things just happen sometimes, no?
 
 ### 000 K Corp. Class 3 Excision Staff — Hong Lu
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 2                                                         |
+| Sezon                     | Season 2: Reminiscence                                    |
 | HP                        | 99 (+3,41 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–5 / 2–5 / 2–6 / 2–6                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -598,11 +606,12 @@ At the start of the combat phase, give 2 K Corp Ampule to 1 ally with the lowest
 - **Defeat Wail:** Oh dear... I suppose we should've called reinforcements.
 
 ### 00 W Corp. L2 Cleanup Agent — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -726,11 +735,12 @@ An ally with the slowest Speed gains 2 [Haste] next turn if at 5+ Charge Count a
 - **Defeat Wail:** The passengers were a little too rowdy this time...
 
 ### 00 Hook Office Fixer — Hong Lu
+Walpurgisnacht - I
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | wydarzenie 9101                                           |
+| Sezon                     | Walpurgisnacht - I                                        |
 | HP                        | 69 (+2,36 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
@@ -851,11 +861,12 @@ When 1 ally with the fastest Speed defeats an enemy that has Bleed, gain 1 Attac
 - **Defeat Wail:** What...? Fixers aren't allowed to just kill people...? So they lied to me...
 
 ### 000 Dieci Assoc. South Section 4 — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 79 (+2,51 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -978,11 +989,12 @@ Attack End: If the target is in a staggered or defeated state by an attack from 
 - **Defeat Wail:** Mm... Maybe I should've cast a wider net when collecting my knowledge... I probably shouldn't get too immersed in a single subject.
 
 ### 000 District 20 Yurodivy — Hong Lu
+Season 4: Clear All Cathy [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy [Event]                         |
 | HP                        | 70 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1112,11 +1124,12 @@ When #1 Deployed Identity triggers Tremor Burst with Skill or Coin effects, 25% 
 - **Defeat Wail:** Well... It's okay. The Yurodiviye is no stranger to failures. But we're nothing if not persistent. We'll keep trying, trying, and trying again for the great triumph!
 
 ### 00 Fanghunt Office Fixer — Hong Lu
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion                                        |
 | HP                        | 73 (+2,51 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1248,11 +1261,12 @@ When 1 ally with the fastest Speed hits an enemy that has [Rupture], inflict 1 [
 - **Defeat Wail:** Ha ha... we lost, huh? For all that big talk I did... it's a bit embarrassing. But next time, I'll...
 
 ### 000 Full-Stop Office Rep — Hong Lu
+Walpurgisnacht - V
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9105                                           |
+| Sezon                     | Walpurgisnacht - V                                        |
 | HP                        | 70 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1544,11 +1558,12 @@ Ally Identity that has the most [Ammo] deals +10% damage using Skills that spend
 - **Defeat Wail:** Abort contract. Everyone, fall back! What's that in your hand? Oh. Like I said, we can always buy new guns. Just discard it, it'll only slow you down.
 
 ### 000 R Corp. 4th Pack Reindeer — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 65 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -1724,11 +1739,12 @@ At 2+ [Charge]:
 - **Defeat Wail:** Huh? No headache...? And... am I back at the Hatchery...? Looks like 'I' failed the mission, huh?
 
 ### 000 The Lord of Hongyuan — Hong Lu
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
 | HP                        | 60 (+2,2 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1998,11 +2014,12 @@ Identity that has the least current HP percentage: Deal +(types of Deathrites on
 - **Defeat Wail:** When has the first attempt ever perfected anything? Never, not once since I departed Daguanyuan. I need only bleed and struggle until it is over. ... I have more than enough venom to see it through, after all.
 
 ### 000 The House of Spiders: The Ring Nursefather — Hong Lu
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                                                |
 | ------------------------- | --------------------------------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                                           |
-| Sezon                     | 7                                                                                             |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                                            |
 | HP                        | 66 (+3,03 za poziom)                                                                          |
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                                         |
 | Poziom obrony             | poziom +2                                                                                     |
@@ -2423,11 +2440,12 @@ Turn End: Inflict 2 [Offense Level Down] and +1 [Bleed] Count next turn on 1 ene
 - **Defeat Wail:** ... I have but one final request. How did my gallery appear... reflected in your eyes? Do you know... what was wanting...? Why could I not recreate... the magnum opus from so long ago...?
 
 ### 000 S Corp. Ch'unokkun — Hong Lu
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
 | HP                        | 84 (+2,9 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -2620,11 +2638,12 @@ When 1 ally with the earliest Deployment order attacks an enemy that has [Bind],
 - **Defeat Wail:** Oh, my... There they go, scattering like beans again. Hmm... We can't afford to waste too much time in a District controlled by another Wing. Shall we withdraw before the venture turns sour? As for the Nobis who have escaped here... Well, other Ch'unokkuns should come hunting for them if they're slaves worth their rope.
 
 ### 000 Cinq Assoc. East Section 3 — Hong Lu
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -2837,11 +2856,12 @@ Deal +([Burn] Potency on target)% damage on Critical Hit (max 15%)
 - **Defeat Wail:** I'm sorry. I hadn't imagined the request could fail... Yes, of course. I'll cover the failure compensation in full. It's just that... I simply can't understand what a person of such skill is doing in a place like this... Oh, I... never mind what I said!
 
 ### 000 Haute Couture:: Le Noir 3F Public Address Room — Hong Lu
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 8                                                         |
+| Sezon                     | Season 8: Punctum                                         |
 | HP                        | 95 (+3,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +4                                                 |

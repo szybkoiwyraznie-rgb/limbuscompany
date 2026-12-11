@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -25,33 +26,36 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                     |           Sezon | Grzech wyróżniony | Tagi                                                        | Słowa kluczowe  |
-| -------: | -------------------------------------------- | --------------: | ----------------- | ----------------------------------------------------------- | --------------- |
-|        0 | LCB Sinner                                   |               0 | Sloth             | Limbus Company, LCB                                         | Rupture         |
-|       00 | Blade Lineage Salsu                          |               0 | Wrath             | Syndicate, Blade Lineage                                    | Poise           |
-|       00 | G Corp. Head Manager                         |               1 | Sloth             | G Corp.                                                     | Sinking         |
-|      000 | Seven Assoc. South Section 6 Director        |               0 | Glut.             | Fixer, Seven Association                                    | Rupture         |
-|      000 | Molar Office Fixer                           |               2 | Sloth             | Fixer, Molar Office                                         | Tremor          |
-|       00 | Cinq Assoc. South Section 4                  |               0 | Pride             | Fixer, Cinq Association                                     | Poise           |
-|      000 | Lobotomy E.G.O::Magic Bullet                 | wydarzenie 9102 | Pride             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.            | Burn            |
-|      000 | Wuthering Heights Chief Butler               |               4 | Pride             | Fixer, Wuthering Heights                                    | Sinking         |
-|       00 | The Ring Pointillist Student                 |               0 | Lust              | The Fingers, Student, School of Pointillism, The Ring       | Bleed           |
-|      000 | W Corp. L3 Cleanup Captain                   |               0 | Pride             | W Corp.                                                     | Charge, Rupture |
-|      000 | The Barber of La Manchaland                  |               5 | Glut.             | Bloodfiend, Third Kindred, La Manchaland                    | Bleed           |
-|      000 | Heishou Pack - Mao Branch                    |               5 | Sloth             | Heishou Pack, Heishou Pack - Mao Branch, H Corp.            | Rupture         |
-|      000 | T Corp. Class 3 VDCU Staff                   |               6 | Pride             | T Corp.                                                     | Tremor          |
-|      000 | LCA Udjat Vanguard Team 3 Leader             |               7 | Pride             | Limbus Company, LCA                                         | Tremor, Sinking |
-|      000 | The House of Spiders: The Middle Nursefather |               7 | Lust              | The Fingers, Great Sister, The House of Spiders, The Middle | Burn, Bleed     |
-|      000 | Wedge Office Rep                             | wydarzenie 9110 | Lust              | Fixer, Wedge Office                                         | Tremor, Poise   |
+| Rzadkość | Identity                                     | Sezon                              | Grzech wyróżniony | Tagi                                             | Słowa kluczowe  |
+| -------: | -------------------------------------------- | ---------------------------------- | ----------------- | ------------------------------------------------ | --------------- |
+|        0 | LCB Sinner                                   | Standard                           | Sloth             | Limbus Company, LCB                              | Rupture         |
+|       00 | Blade Lineage Salsu                          | Standard                           | Wrath             | Syndicate, Blade Lineage                         | Poise           |
+|       00 | G Corp. Head Manager                         | Season 1: Orientation              | Sloth             | G Corp.                                          | Sinking         |
+|      000 | Seven Assoc. South Section 6 Director        | Standard                           | Glut.             | Fixer, Seven Association                         | Rupture         |
+|      000 | Molar Office Fixer                           | Season 2: Reminiscence [Event]     | Sloth             | Fixer, Molar Office                              | Tremor          |
+|       00 | Cinq Assoc. South Section 4                  | Standard                           | Pride             | Fixer, Cinq Association                          | Poise           |
+|      000 | Lobotomy E.G.O::Magic Bullet                 | Walpurgisnacht - II                | Pride             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp. | Burn            |
+|      000 | Wuthering Heights Chief Butler               | Season 4: Clear All Cathy          | Pride             | Fixer, Wuthering Heights                         | Sinking         |
+|       00 | The Ring Pointillist Student                 | Standard                           | Lust              | The Fingers, Student, School of Pointillism, The | Bleed           |
+|          |                                              |                                    |                   |   Ring                                           |                 |
+|      000 | W Corp. L3 Cleanup Captain                   | Standard                           | Pride             | W Corp.                                          | Charge, Rupture |
+|      000 | The Barber of La Manchaland                  | Season 5: Oblivion                 | Glut.             | Bloodfiend, Third Kindred, La Manchaland         | Bleed           |
+|      000 | Heishou Pack - Mao Branch                    | Season 5: Oblivion [Event]         | Sloth             | Heishou Pack, Heishou Pack - Mao Branch, H Corp. | Rupture         |
+|      000 | T Corp. Class 3 VDCU Staff                   | Season 6: Zàng Huā Yín [Event]     | Pride             | T Corp.                                          | Tremor          |
+|      000 | LCA Udjat Vanguard Team 3 Leader             | Season 7: Kumo no ito · oti on akA | Pride             | Limbus Company, LCA                              | Tremor, Sinking |
+|      000 | The House of Spiders: The Middle Nursefather | Season 7: Kumo no ito · oti on akA | Lust              | The Fingers, Great Sister, The House of Spiders, | Burn, Bleed     |
+|          |                                              |                                    |                   |   The Middle                                     |                 |
+|      000 | Wedge Office Rep                             | Walpurgisnacht - X                 | Lust              | Fixer, Wedge Office                              | Tremor, Poise   |
 
 ## Profile
 
 ### 0 LCB Sinner — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 60 (+2,07 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
@@ -146,11 +150,12 @@ If target’s SP is below 0, deal +10% damage.
 - **Defeat Wail:** In any case, it’s neither of our faults, Executive Manager.
 
 ### 00 Blade Lineage Salsu — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -251,11 +256,12 @@ Deal +20% damage to targets below 25% HP.
 - **Defeat Wail:** I hold no regrets.
 
 ### 00 G Corp. Head Manager — Outis
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation                                     |
 | HP                        | 76 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -356,11 +362,12 @@ Next turn, apply 2 [Haste] to self and allies who are adjacent to this unit on t
 - **Defeat Wail:** If only I had assumed total command…
 
 ### 000 Seven Assoc. South Section 6 Director — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 86 (+2,96 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -479,11 +486,12 @@ When attacking a target with a damage type the target is “Weak” or “Fatal�
 - **Defeat Wail:** Tch… I’ve rusted all too soon, haven’t I?
 
 ### 000 Molar Office Fixer — Outis
+Season 2: Reminiscence [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 2                                                         |
+| Sezon                     | Season 2: Reminiscence [Event]                            |
 | HP                        | 68 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
@@ -611,11 +619,12 @@ Upon triggering Tremor Burst on an enemy, inflict 30% of Raised Stagger Threshol
 - **Defeat Wail:** No... way...! Haah, was it my fault...?
 
 ### 00 Cinq Assoc. South Section 4 — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -754,11 +763,12 @@ If the said ally is a Cinq Association Fixer, the fastest ally deals +10% Pierce
 - **Defeat Wail:** I suppose a proper duelist must accept when she is... beaten.
 
 ### 000 Lobotomy E.G.O::Magic Bullet — Outis
+Walpurgisnacht - II
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9102                                           |
+| Sezon                     | Walpurgisnacht - II                                       |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
@@ -899,11 +909,12 @@ If the E.G.O Skill consumes 7+ E.G.O resources, deal additional +5% damage
 - **Defeat Wail:** Perhaps a certain hesitation remained still in my sights.
 
 ### 000 Wuthering Heights Chief Butler — Outis
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy                                 |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
@@ -1025,11 +1036,12 @@ Clash Power +1 to 1 ally that has the most SP when Clashing against targets that
 - **Defeat Wail:** My deepest apologies, Mistress. We were... underprepared.
 
 ### 00 The Ring Pointillist Student — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 69 (+2,26 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1183,11 +1195,12 @@ Heal 1 additional SP for every type of negative effect on the target. (max 4. 3 
 - **Defeat Wail:** If you consider this mess you call 'command' an art... then I have to flunk you.
 
 ### 000 W Corp. L3 Cleanup Captain — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 70 (+2,32 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1328,11 +1341,12 @@ Turn End: Apply 1 [Clash Power Up] next turn to ([Charge]) W Corp. employees, in
 - **Defeat Wail:** ... Cleanup failed. Gear charge at... zero. I can't... go back...
 
 ### 000 The Barber of La Manchaland — Outis
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion                                        |
 | HP                        | 73 (+2,23 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1528,11 +1542,12 @@ On Hit, deal +0.5% damage for every [Bleed] on the target (max 10%)
 - **Defeat Wail:** Are! You! Seeing! This! Mess! I'm almost ashamed to return home in this state... Oh... But... to what home will I return? Is it even there, still?
 
 ### 000 Heishou Pack - Mao Branch — Outis
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion [Event]                                |
 | HP                        | 69 (+2,34 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −3                                                 |
@@ -1675,11 +1690,12 @@ Gain 1 [Haste] next turn (once per turn)
 - **Defeat Wail:** My failure is not the failure of our Heishou Pack. I am but one of many beasts... for I am nobody, nothing at all. More will arrive in droves to erase this failure.
 
 ### 000 T Corp. Class 3 VDCU Staff — Outis
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                            |
 | HP                        | 73 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -1842,11 +1858,12 @@ If this unit has [Borrowed Time], its Skills gain Final Power +1
 - **Defeat Wail:** You... don't have a tomorrow... When the Class 4 Future Severance Unit arrives... they'll rip your tomorrows away...!
 
 ### 000 LCA Udjat Vanguard Team 3 Leader — Outis
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
 | HP                        | 73 (+2,85 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -2046,11 +2063,12 @@ Combat Start: apply 1 [Protection] next turn to 1 ally with the lowest HP percen
 - **Defeat Wail:** But I checked every piece of equipment for failure... How did these—dammit! We can't handle these targets with faulty equipment! Alerting all Udjat stations! Obstacle insurmountable! Extract, extract now!
 
 ### 000 The House of Spiders: The Middle Nursefather — Outis
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                              |
 | ------------------------- | ----------------------------------------------------------- |
 | Rzadkość                  | 000                                                         |
-| Sezon                     | 7                                                           |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                          |
 | HP                        | 91 (+3,24 za poziom)                                        |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                       |
 | Poziom obrony             | poziom +5                                                   |
@@ -2602,11 +2620,12 @@ Combat Start: Apply 1 [Damage Up] and 1 [Protection] on allies that equipped Cou
 - **Defeat Wail:** That's one cheap shot of a gimmick! Tsk. Got my hands full right now, so I'll make a note in the Book and come back to it. Don't think you've gotten away with this.
 
 ### 000 Wedge Office Rep — Outis
+Walpurgisnacht - X
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9110                                           |
+| Sezon                     | Walpurgisnacht - X                                        |
 | HP                        | 85 (+3,1 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +3                                                 |

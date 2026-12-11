@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,33 +24,38 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                           |           Sezon | Grzech wyróżniony | Tagi                                                | Słowa kluczowe        |
-| -------: | -------------------------------------------------- | --------------: | ----------------- | --------------------------------------------------- | --------------------- |
-|        0 | Grzesznik LCB                                      |               0 | Lenistwo          | Limbus Company, LCB                                 | Rozerwanie            |
-|       00 | Zabójca Rodu Ostrza                                |               0 | Gniew             | Syndykat, Ród Ostrza                                | Oddech                |
-|       00 | Dyrektor G Corp.                                   |               1 | Lenistwo          | G Corp.                                             | Zatonięcie            |
-|      000 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven |               0 | Obżar.            | Fikserzy, Stowarzyszenie Seven                      | Rozerwanie            |
-|      000 | Fikser Biura Trzonowiec                            |               2 | Lenistwo          | Fikserzy, Biuro Trzonowiec                          | Drżenie               |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Cinq            |               0 | Pycha             | Fikserzy, Stowarzyszenie Cinq                       | Oddech                |
-|      000 | Lobotomy E.G.O:: Zaczarowana Kula                  | wydarzenie 9102 | Pycha             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.      | Oparzenie             |
-|      000 | Chief Butler Wuthering Heights                     |               4 | Pycha             | Fikserzy, Wuthering Heights                         | Zatonięcie            |
-|       00 | Student pointylizmu Serdecznego Palca              |               0 | Żądza             | Palce, Student, Szkoła Pointylizmu, Serdeczny Palec | Krwawienie            |
-|      000 | Szef porządkowych 3. poziomu W Corp.               |               0 | Pycha             | W Corp.                                             | Ładunek, Rozerwanie   |
-|      000 | Balwierz La Manchalandu                            |               5 | Obżar.            | Krwiopijca, Trzeci krewniak, La Manchaland          | Krwawienie            |
-|      000 | Wataha Heishou - Gałąź Mao                         |               5 | Lenistwo          | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp. | Rozerwanie            |
-|      000 | Poborca siłowy 3. klasy T Corp.                    |               6 | Pycha             | T Corp.                                             | Drżenie               |
-|      000 | Dowódca Zespołu 3 Awangardy Udjat LCA              |               7 | Pycha             | Limbus Company, LCA                                 | Drżenie, Zatonięcie   |
-|      000 | Dom Pająków: Piastun ze Środkowego Palca           |               7 | Żądza             | Palce, Wielka Siostra, Dom Pająków, Środkowy Palec  | Oparzenie, Krwawienie |
-|      000 | Szef Biura Klin                                    | wydarzenie 9110 | Żądza             | Fikserzy, Biuro Klin                                | Drżenie, Oddech       |
+| Rzadkość | Identity                                           | Sezon                              | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
+| -------: | -------------------------------------------------- | ---------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
+|        0 | Grzesznik LCB                                      | Standard                           | Lenistwo          | Limbus Company, LCB                         | Rozerwanie            |
+|       00 | Zabójca Rodu Ostrza                                | Standard                           | Gniew             | Syndykat, Ród Ostrza                        | Oddech                |
+|       00 | Dyrektor G Corp.                                   | Season 1: Orientation              | Lenistwo          | G Corp.                                     | Zatonięcie            |
+|      000 | Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Seven              | Rozerwanie            |
+|      000 | Fikser Biura Trzonowiec                            | Season 2: Reminiscence [Event]     | Lenistwo          | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Cinq            | Standard                           | Pycha             | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
+|      000 | Lobotomy E.G.O:: Zaczarowana Kula                  | Walpurgisnacht - II                | Pycha             | Centrala Lobotomy Corp., Sprzęt E.G.O, L    | Oparzenie             |
+|          |                                                    |                                    |                   |   Corp.                                     |                       |
+|      000 | Chief Butler Wuthering Heights                     | Season 4: Clear All Cathy          | Pycha             | Fikserzy, Wuthering Heights                 | Zatonięcie            |
+|       00 | Student pointylizmu Serdecznego Palca              | Standard                           | Żądza             | Palce, Student, Szkoła Pointylizmu,         | Krwawienie            |
+|          |                                                    |                                    |                   |   Serdeczny Palec                           |                       |
+|      000 | Szef porządkowych 3. poziomu W Corp.               | Standard                           | Pycha             | W Corp.                                     | Ładunek, Rozerwanie   |
+|      000 | Balwierz La Manchalandu                            | Season 5: Oblivion                 | Obżar.            | Krwiopijca, Trzeci krewniak, La Manchaland  | Krwawienie            |
+|      000 | Wataha Heishou - Gałąź Mao                         | Season 5: Oblivion [Event]         | Lenistwo          | Wataha Heishou, Wataha Heishou - Gałąź Mao, | Rozerwanie            |
+|          |                                                    |                                    |                   |   H Corp.                                   |                       |
+|      000 | Poborca siłowy 3. klasy T Corp.                    | Season 6: Zàng Huā Yín [Event]     | Pycha             | T Corp.                                     | Drżenie               |
+|      000 | Dowódca Zespołu 3 Awangardy Udjat LCA              | Season 7: Kumo no ito · oti on akA | Pycha             | Limbus Company, LCA                         | Drżenie, Zatonięcie   |
+|      000 | Dom Pająków: Piastun ze Środkowego Palca           | Season 7: Kumo no ito · oti on akA | Żądza             | Palce, Wielka Siostra, Dom Pająków,         | Oparzenie, Krwawienie |
+|          |                                                    |                                    |                   |   Środkowy Palec                            |                       |
+|      000 | Szef Biura Klin                                    | Walpurgisnacht - X                 | Żądza             | Fikserzy, Biuro Klin                        | Drżenie, Oddech       |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 60 (+2,07 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -144,11 +150,12 @@ Gdy Poczytalność celu jest poniżej 0, zadaje +10% obrażeń
 - **Porażka:** Jakkolwiek było, to nie jest wina ani pana, ani moja.
 
 ### 00 Zabójca Rodu Ostrza — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -249,11 +256,12 @@ Zadaje +20% obrażeń celom z HP poniżej 25%
 - **Porażka:** Niczego nie żałuję.
 
 ### 00 Dyrektor G Corp. — Outis
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 76 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -354,11 +362,12 @@ W następnej turze nakłada 2 [Pośpiech] na siebie i Sojuszników przylegający
 - **Porażka:** Gdybym tylko miała naczelne dowództwo…
 
 ### 000 Dyrektor Południowej Sekcji 6 Stowarzyszenia Seven — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 86 (+2,96 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -477,11 +486,12 @@ Przy ataku słabą lub śmiertelną dla celu stroną zadaje +10% obrażeń
 - **Porażka:** Tsk… Już… tak zardzewiałam.
 
 ### 000 Fikser Biura Trzonowiec — Outis
+Season 2: Reminiscence [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence [Event]                                        |
 | HP                        | 68 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -609,11 +619,12 @@ Przy wywołaniu Wybuchu Drżenia u wroga zadaje obrażenia Lenistwa równe 30% P
 - **Porażka:** To niemożliwe… Ha, przeze mnie?
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Cinq — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -752,11 +763,12 @@ Jeżeli ten sojusznik jest Fikserem Stowarzyszenia Cinq, zadaje +10% obrażeń P
 - **Porażka:** Przyjęcie wyniku z godnością to także etykieta pojedynkującego się… prawda?
 
 ### 000 Lobotomy E.G.O:: Zaczarowana Kula — Outis
+Walpurgisnacht - II
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9102                                                       |
+| Sezon                     | Walpurgisnacht - II                                                   |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -897,11 +909,12 @@ Jeżeli Umiejętność E.G.O zużywa 7+ zasobów E.G.O, zadaje dodatkowo +5% obr
 - **Porażka:** Widać w mojej lufie wciąż zostało jakieś niewytłumaczalne wahanie.
 
 ### 000 Chief Butler Wuthering Heights — Outis
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 4                                                                     |
+| Sezon                     | Season 4: Clear All Cathy                                             |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -1023,11 +1036,12 @@ Moneta 4: [Przy Trafieniu] Jeżeli cel ma [Echa Rezydencji], zadaje obrażenia P
 - **Porażka:** Zabrakło… szkolenia i przygotowania. Przepraszam, jaśnie pani.
 
 ### 00 Student pointylizmu Serdecznego Palca — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 69 (+2,26 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1181,11 +1195,12 @@ Odzyskuje dodatkowo 1 za każdy rodzaj negatywnego efektu posiadanego przez cel.
 - **Porażka:** …Jeśli to dowodzenie uznać za dzieło, to jest oblane.
 
 ### 000 Szef porządkowych 3. poziomu W Corp. — Outis
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 70 (+2,32 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1326,11 +1341,12 @@ Na koniec tury nakłada 1 [Wzrost Mocy Starcia] w następnej turze na ([Ładunek
 - **Porażka:** …Sprzątanie nieudane, ładunek sprzętu na zerze. Nie ma… jak wrócić…
 
 ### 000 Balwierz La Manchalandu — Outis
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion                                                    |
 | HP                        | 73 (+2,23 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1526,11 +1542,12 @@ Przy trafieniu zadaje +0.5% obrażeń za każde 1 [Krwawienie] celu (maks. 10%)
 - **Porażka:** Are! You! Seeing! This! Mess! I'm almost ashamed to return home in this state... Oh... But... to what home will I return? Is it even there, still?
 
 ### 000 Wataha Heishou - Gałąź Mao — Outis
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion [Event]                                            |
 | HP                        | 69 (+2,34 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -1673,11 +1690,12 @@ Zyskuje 1 [Pośpiech] w następnej turze (maks. 1 raz na turę)
 - **Porażka:** My failure is not the failure of our Heishou Pack. I am but one of many beasts... for I am nobody, nothing at all. More will arrive in droves to erase this failure.
 
 ### 000 Poborca siłowy 3. klasy T Corp. — Outis
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                                        |
 | HP                        | 73 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -1840,11 +1858,12 @@ Jeżeli ma [Pożyczony czas], jej Umiejętności zyskują Moc Końcowa +1
 - **Porażka:** You... don't have a tomorrow... When the Class 4 Future Severance Unit arrives... they'll rip your tomorrows away...!
 
 ### 000 Dowódca Zespołu 3 Awangardy Udjat LCA — Outis
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 73 (+2,85 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -2044,11 +2063,12 @@ Na początku walki nakłada 1 [Ochrona] w następnej turze na 1 Sojusznika z naj
 - **Porażka:** But I checked every piece of equipment for failure... How did these—dammit! We can't handle these targets with faulty equipment! Alerting all Udjat stations! Obstacle insurmountable! Extract, extract now!
 
 ### 000 Dom Pająków: Piastun ze Środkowego Palca — Outis
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 91 (+3,24 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -2600,11 +2620,12 @@ Na początku walki nakłada 1 [Wzrost Obrażeń] i 1 [Ochrona] na sojuszników w
 - **Porażka:** That's one cheap shot of a gimmick! Tsk. Got my hands full right now, so I'll make a note in the Book and come back to it. Don't think you've gotten away with this.
 
 ### 000 Szef Biura Klin — Outis
+Walpurgisnacht - X
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9110                                                       |
+| Sezon                     | Walpurgisnacht - X                                                    |
 | HP                        | 85 (+3,1 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–7 / 3–8 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom +3                                                             |

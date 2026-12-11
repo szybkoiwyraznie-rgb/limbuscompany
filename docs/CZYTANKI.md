@@ -62,6 +62,7 @@ The chatter was what finally got me to open my eyes.      ← narracja: zwykły 
 ## Katalog Identity               ← tabela: rzadkość, Identity, sezon, grzech, tagi, słowa kluczowe
 ## Profile
 ### 00 Molar Office Fixer — Yi Sang
+Season 2: Reminiscence [Event]     ← przydział w grze (E-121): Standard / Season N: nazwa [Event] / Walpurgisnacht - N
 | Parametr | Wartość bazowa |     ← rzadkość, sezon, HP (+za poziom), szybkość per ulepszenie,
                                     poziom obrony, odporności (×0,5 Endured…), progi Stagger,
                                     grzech wyróżniony, tagi, słowa kluczowe
@@ -84,6 +85,16 @@ zmienia.
 przynależność bez wpisu `X_CORP` → „X Corp.” (E-101, E-117). Tagi są też
 kolumną „Katalogu Identity”.
 
+**Przydział w grze (E-121, D-16)** — wiersz bezpośrednio pod tytułem każdego
+profilu Identity i karty E.G.O, po angielsku jak w grze: pole `season` z
+`StaticData` (`personality`, `ego`) i `additionalAttachment`. `0` (także brak
+pola — klient czyta je jako 0) → `Standard`; `1`–`8` → `Season N: <nazwa>` z
+`SeasonTitle` (nazwy pisane wersalikami w zapisie tytułowym, jak na banerach
+Limbus Pass: `Season 4: Clear All Cathy`), z `[Event]` przy `EVENT`;
+`9101`–`9110` → `Walpurgisnacht - I`…`X`; `8000` → `Collaboration - Limited`.
+Karta bez wiersza w tabeli `ego` (nowsza niż lustro StaticData) → „—”. Ta sama
+etykieta jest w wierszu „Sezon” i w kolumnie „Sezon” katalogu.
+
 ## Układ pliku E.G.O
 
 ```text
@@ -92,6 +103,7 @@ kolumną „Katalogu Identity”.
 ## Katalog E.G.O                  ← tabela: karta, podtytuł („Podstawowe/Wyłączny…”)
 ## Karty
 ### 4. Płomyk Zapałki
+Season 1: Orientation                                     ← przydział w grze (E-121), tabela StaticData `ego`
 *Wyłączny Sprzęt E.G.O Yi Sanga*                          ← podtytuł z tabeli `Egos`
 #### Przebudzenie: 4. Płomyk Zapałki                      ← `skillType` = EGO_AWAKEN
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | … |  ← Uptie 1/3/4, zmienne wiersze

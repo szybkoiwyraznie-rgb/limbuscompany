@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -22,35 +23,36 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Tagi                                                                 | Słowa kluczowe      |
-| -------: | ---------------------------------------- | --------------: | ----------------- | -------------------------------------------------------------------- | ------------------- |
-|        0 | Grzesznik LCB                            |               0 | Przygnębienie     | Limbus Company, LCB                                                  | Zatonięcie          |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Seven |               0 | Przygnębienie     | Fikserzy, Stowarzyszenie Seven                                       | Rozerwanie          |
-|      000 | Zabójca Rodu Ostrza                      |               0 | Pycha             | Syndykat, Ród Ostrza                                                 | Oddech              |
-|      000 | Rozkwitłe E.G.O:: Kamelia                |               2 | Lenistwo          | Sojusz Wyzwolenia Techniki                                           | Drżenie, Zatonięcie |
-|       00 | Fikser Biura Trzonowiec                  |               2 | Lenistwo          | Fikserzy, Biuro Trzonowiec                                           | Drżenie             |
-|      000 | Agent porządkowy 3. poziomu W Corp.      |               0 | Zazdrość          | W Corp.                                                              | Ładunek, Rozerwanie |
-|       00 | Pierwszy oficer Pequoda                  |               3 | Pycha             | Pequod                                                               | Krwawienie, Oddech  |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Dieci |               0 | Obżar.            | Fikserzy, Stowarzyszenie Dieci                                       | Zatonięcie          |
-|      000 | Student pointylizmu Serdecznego Palca    |               0 | Żądza             | Palce, Student, Szkoła Pointylizmu, Serdeczny Palec                  | Krwawienie          |
-|      000 | Lobotomy E.G.O:: Uroczysta Żałoba        | wydarzenie 9104 | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                       | Zatonięcie          |
-|       00 | LCE E.G.O:: Latarnia                     |               5 | Obżar.            | Sprzęt E.G.O, Limbus Company, LCE                                    | Rozerwanie          |
-|      000 | Południowa Sekcja 3 Stowarzyszenia Liu   |               0 | Lenistwo          | Fikserzy, Stowarzyszenie Liu                                         | Oparzenie           |
-|      000 | N Corp. E.G.O:: Złowieszcza Kula         |               6 | Gniew             | Sprzęt E.G.O, N Corp.                                                | Krwawienie, Oddech  |
-|      000 | Wataha Heishou - Przodownik Gałęzi Wu    |               6 | Lenistwo          | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia, Wataha Heishou - | Rozerwanie, Drżenie |
-|          |                                          |                 |                   |   Gałąź Wu, H Corp.                                                  |                     |
-|      000 | Dom Pająków: Piastun ze Wskaziciela      |               7 | Obżar.            | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków                 | Zatonięcie, Oddech  |
-|      000 | LCE E.G.O:: Rozdzieracz Wymiarów         |               7 | Pycha             | Sprzęt E.G.O, Limbus Company, LCE                                    | Ładunek, Rozerwanie |
-|      000 | Haute Couture:: Le Noir B3F Suszarnia    |               8 | Obżar.            | Le Noir, Sisyphe                                                     | Ładunek, Drżenie    |
+| Rzadkość | Identity                                 | Sezon                              | Grzech wyróżniony | Tagi                                                 | Słowa kluczowe      |
+| -------: | ---------------------------------------- | ---------------------------------- | ----------------- | ---------------------------------------------------- | ------------------- |
+|        0 | Grzesznik LCB                            | Standard                           | Przygnębienie     | Limbus Company, LCB                                  | Zatonięcie          |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                           | Przygnębienie     | Fikserzy, Stowarzyszenie Seven                       | Rozerwanie          |
+|      000 | Zabójca Rodu Ostrza                      | Standard                           | Pycha             | Syndykat, Ród Ostrza                                 | Oddech              |
+|      000 | Rozkwitłe E.G.O:: Kamelia                | Season 2: Reminiscence             | Lenistwo          | Sojusz Wyzwolenia Techniki                           | Drżenie, Zatonięcie |
+|       00 | Fikser Biura Trzonowiec                  | Season 2: Reminiscence [Event]     | Lenistwo          | Fikserzy, Biuro Trzonowiec                           | Drżenie             |
+|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                           | Zazdrość          | W Corp.                                              | Ładunek, Rozerwanie |
+|       00 | Pierwszy oficer Pequoda                  | Season 3: Bon Voyage               | Pycha             | Pequod                                               | Krwawienie, Oddech  |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Dieci | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Dieci                       | Zatonięcie          |
+|      000 | Student pointylizmu Serdecznego Palca    | Standard                           | Żądza             | Palce, Student, Szkoła Pointylizmu, Serdeczny Palec  | Krwawienie          |
+|      000 | Lobotomy E.G.O:: Uroczysta Żałoba        | Walpurgisnacht - IV                | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.       | Zatonięcie          |
+|       00 | LCE E.G.O:: Latarnia                     | Season 5: Oblivion [Event]         | Obżar.            | Sprzęt E.G.O, Limbus Company, LCE                    | Rozerwanie          |
+|      000 | Południowa Sekcja 3 Stowarzyszenia Liu   | Standard                           | Lenistwo          | Fikserzy, Stowarzyszenie Liu                         | Oparzenie           |
+|      000 | N Corp. E.G.O:: Złowieszcza Kula         | Season 6: Zàng Huā Yín             | Gniew             | Sprzęt E.G.O, N Corp.                                | Krwawienie, Oddech  |
+|      000 | Wataha Heishou - Przodownik Gałęzi Wu    | Season 6: Zàng Huā Yín [Event]     | Lenistwo          | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia,  | Rozerwanie, Drżenie |
+|          |                                          |                                    |                   |   Wataha Heishou - Gałąź Wu, H Corp.                 |                     |
+|      000 | Dom Pająków: Piastun ze Wskaziciela      | Season 7: Kumo no ito · oti on akA | Obżar.            | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków | Zatonięcie, Oddech  |
+|      000 | LCE E.G.O:: Rozdzieracz Wymiarów         | Season 7: Kumo no ito · oti on akA | Pycha             | Sprzęt E.G.O, Limbus Company, LCE                    | Ładunek, Rozerwanie |
+|      000 | Haute Couture:: Le Noir B3F Suszarnia    | Season 8: Punctum                  | Obżar.            | Le Noir, Sisyphe                                     | Ładunek, Drżenie    |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Yi Sang
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 72 (+2,48 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -145,11 +147,12 @@ Sojusznik z najniższą Poczytalnością: jeżeli w tej turze stracił Poczytaln
 - **Porażka:** Mgliście… blednie…
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Seven — Yi Sang
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -252,11 +255,12 @@ Podczas Starcia Moc Starcia celu -2
 - **Porażka:** Trzeba będzie poszukać innej metody…
 
 ### 000 Zabójca Rodu Ostrza — Yi Sang
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -366,11 +370,12 @@ Moc Monet +1 za każde 5 Liczników [Oddech] (maks. 3)
 - **Porażka:** Mój miecz naciął się do syta. Niczego więc nie żałuję.
 
 ### 000 Rozkwitłe E.G.O:: Kamelia — Yi Sang
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence                                                |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -492,11 +497,12 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 - **Porażka:** Dotąd mieliśmy po prostu szczęście… Ot, ziemia, którą uprawialiśmy, była żyzna…
 
 ### 00 Fikser Biura Trzonowiec — Yi Sang
+Season 2: Reminiscence [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence [Event]                                        |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -618,11 +624,12 @@ Przy wywołaniu Wybuchu Drżenia na wrogu nakłada 1 [Spadek Poziomu Obrony] za 
 - **Porażka:** Za dużo błędów… Nie byłem pomocny. Przepraszam.
 
 ### 000 Agent porządkowy 3. poziomu W Corp. — Yi Sang
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 79 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -758,11 +765,12 @@ Moneta 3: [Przy Zabiciu] Zyskuje 5 Bariery Ładunku
 - **Porażka:** …Proszę posłuchać. Ta praca chyba mi nie odpowiada. Czy ocena mojej osoby nie była błędna? Proszę ją rozważyć ponow…
 
 ### 00 Pierwszy oficer Pequoda — Yi Sang
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 3                                                                     |
+| Sezon                     | Season 3: Bon Voyage                                                  |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -879,11 +887,12 @@ Przy trafieniu krytycznym 1 sojusznik z najwyższym [Oddech] nadaje o 2 więcej 
 - **Porażka:** … Kadłub ma zbyt wiele uszkodzeń… Rzućmy kotwicę i naprawmy go. … A potem znów wypłyniemy na jezioro.
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Dieci — Yi Sang
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -1022,11 +1031,12 @@ Gdy 1 sojusznik z najwyższą Szybkością odrzuca Umiejętność, zyskuje Tarcz
 - **Porażka:** Zawiodłem pana, zda się. Widać moja nauka nie wystarczyła. Muszę przyłożyć się do studiów jeszcze bardziej…
 
 ### 000 Student pointylizmu Serdecznego Palca — Yi Sang
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 70 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1189,11 +1199,12 @@ Jeżeli cel ma [Krwawienie], odzyskuje dodatkowe 3 Poczytalności.
 - **Porażka:** Fatalnie… Tworzywo zniszczone, natchnienie dawno uleciało. Od dawna nie czułem się tak upokorzony…
 
 ### 000 Lobotomy E.G.O:: Uroczysta Żałoba — Yi Sang
+Walpurgisnacht - IV
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9104                                                       |
+| Sezon                     | Walpurgisnacht - IV                                                   |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -1430,11 +1441,12 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 - **Porażka:** Widzę konającego motyla pośród rozbitego lustra. Powinność żałoby spoczywa na mnie, a nie umiem sprawić, by błądzący motyl rozkwitł. Doprawdy żal.
 
 ### 00 LCE E.G.O:: Latarnia — Yi Sang
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion [Event]                                            |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1596,11 +1608,12 @@ Po śmierci 1 sojusznika z najniższym obecnym HP zyskuje po 2 zasobów E.G.O dl
 - **Porażka:** Worry not. To researchers, failure is like a shadow—one may not exist without it. Thus, all manner of failures are acceptable as long as they are used as building blocks to forge a path to a singular success.
 
 ### 000 Południowa Sekcja 3 Stowarzyszenia Liu — Yi Sang
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 66 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -1760,11 +1773,12 @@ Na koniec tury 1 sojusznik z najniższą Poczytalnością (poza tą jednostką o
 - **Porażka:** Ah... an overreliance on text over practice, is it? I must expand my trainings. Should such failures continue, I shan't be selected for dispatches to different regions, let alone claim promotion to Section 2...
 
 ### 000 N Corp. E.G.O:: Złowieszcza Kula — Yi Sang
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín                                                |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -1976,11 +1990,12 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 - **Porażka:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Wu — Yi Sang
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                                                         |
 | ------------------------- | -------------------------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                                    |
-| Sezon                     | 6                                                                                      |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                                                         |
 | HP                        | 66 (+3,41 za poziom)                                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                                  |
 | Poziom obrony             | poziom +5                                                                              |
@@ -2263,11 +2278,12 @@ Nakłada następujący efekt na 1 sojusznika z najwyższym Maks. HP
 - **Porażka:** ... The efforts have failed to bear fruit. It will take far too many years to reach the young Miss's ideal. I shall hold until His Majesty makes the next move. There lies too much fear in my heart to gallop on alone.
 
 ### 000 Dom Pająków: Piastun ze Wskaziciela — Yi Sang
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 66 (+3,03 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -2677,11 +2693,12 @@ Umiejętności bazowe Cięcia, Przebicia i Uderzenia użyte po raz pierwszy w te
 - **Porażka:** There come moments wherein I find myself longing to be tagged unfrozen; alas, my darling daughter appears to have mislaid the memory to do so. **beep** Hah... how draining this is. Yet I persist, for the device is yet to quiet, and respite from the engenderment of this spiraling motion is a luxury well without my reach.
 
 ### 000 LCE E.G.O:: Rozdzieracz Wymiarów — Yi Sang
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 60 (+3,03 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -2890,11 +2907,12 @@ Gdy 1 sojusznik z najwyższą Szybkością użyje Umiejętności zyskującej lub
 - **Porażka:** As a matter of fact, the alley is a dead end.
 
 ### 000 Haute Couture:: Le Noir B3F Suszarnia — Yi Sang
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 8                                                                     |
+| Sezon                     | Season 8: Punctum                                                     |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +2                                                             |

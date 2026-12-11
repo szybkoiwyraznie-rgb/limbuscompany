@@ -29,7 +29,7 @@ import unicodedata
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from tools.build_profiles import coin_text, merged_levels, number, season, signed
+from tools.build_profiles import coin_text, merged_levels, number, season_label, season_titles, signed
 from tools.lcb_text import Texts, one_line, to_markdown
 from tools.md_table_align import align_markdown_tables
 from tools.localize import Snapshot
@@ -59,6 +59,9 @@ class Library:
         self.passive_texts = texts.by_id("Passive_Ego")
         ego_ids = {str(k) for k in self.skill_texts}
         self.skills = {row["id"]: row for row in static.rows("skill") if str(row.get("id")) in ego_ids}
+        # przydział sezonowy karty (E-121): tabela StaticData ``ego`` (pola season, additionalAttachment)
+        self.ego_rows = {row["id"]: row for row in static.rows("ego") if "id" in row}
+        self.season_titles = season_titles(texts)
         self.characters = texts.by_id("Characters")
         self.sins = {k: one_line(to_markdown(v.get("name"))) for k, v in texts.by_id("AttributeText").items()}
         self.ui = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("BattleUIText").items()}
@@ -128,7 +131,7 @@ class Library:
         card = self.cards[card_id]
         name = one_line(to_markdown(card.get("name"))) or str(card_id)
         subtitle = one_line(to_markdown(card.get("desc")))
-        out += [f"### {name}", ""]
+        out += [f"### {name}", (season_label(self.ego_rows[card_id], self.season_titles) if card_id in self.ego_rows else "—"), ""]
         if subtitle:
             out += [f"*{subtitle}*", ""]
         skill_ids = sorted(sid for sid in self.skills if str(sid).startswith(str(card_id)))
@@ -166,6 +169,8 @@ class Library:
                "- **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP "
                "(jeżeli karta ją ma).",
                "- **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.",
+               "- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, "
+               "`Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.",
                "- **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.",
                "- Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.", ""]
         if ids:

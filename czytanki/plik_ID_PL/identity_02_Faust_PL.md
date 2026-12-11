@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,34 +24,36 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 |           Sezon | Grzech wyróżniony | Tagi                                                                   | Słowa kluczowe      |
-| -------: | ---------------------------------------- | --------------: | ----------------- | ---------------------------------------------------------------------- | ------------------- |
-|        0 | Grzesznik LCB                            |               0 | Pycha             | Limbus Company, LCB                                                    | —                   |
-|       00 | Agent porządkowy 2. poziomu W Corp.      |               0 | Zazdrość          | W Corp.                                                                | Ładunek             |
-|       00 | Ocalała pracownica Lobotomy Corporation  |               1 | Żądza             | Fikserzy, Oddział Lobotomy Corp., L Corp.                              | Rozerwanie, Oddech  |
-|      000 | Dzierżąca                                |               1 | Żądza             | N Corp., Fanatyk N Corp.                                               | Krwawienie          |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Zwei  |               0 | Zazdrość          | Fikserzy, Stowarzyszenie Zwei                                          | —                   |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Seven |               0 | Obżar.            | Fikserzy, Stowarzyszenie Seven                                         | Rozerwanie          |
-|      000 | Lobotomy E.G.O:: Żal                     | wydarzenie 9101 | Gniew             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.                         | Drżenie             |
-|      000 | Zabójca Rodu Ostrza                      |               3 | Pycha             | Syndykat, Ród Ostrza                                                   | Oddech, Krwawienie  |
-|       00 | Butler Wuthering Heights                 |               4 | Pycha             | Fikserzy, Wuthering Heights                                            | Zatonięcie          |
-|      000 | Szef Biura MultiCrack                    |               4 | Przygnębienie     | Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack                      | Ładunek             |
-|      000 | LCE E.G.O:: Gwiazda Płomiennego Kwiatu   |               5 | Gniew             | Sprzęt E.G.O, Limbus Company, LCE                                      | Oparzenie           |
-|      000 | Wataha Heishou - Przodownik Gałęzi Mao   |               6 | Obżar.            | Wataha Heishou, Przodownik Watahy Heishou, Wataha Heishou - Gałąź Mao, | Rozerwanie          |
-|          |                                          |                 |                   |   H Corp.                                                              |                     |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Shi    |               0 | Gniew             | Fikserzy, Stowarzyszenie Shi                                           | Krwawienie, Oddech  |
-|      000 | Prozelita Wskaziciela: [Karteczka]       |               7 | Lenistwo          | Palce, Wskaziciel                                                      | Oddech, Zatonięcie  |
-|      000 | Dom Pająków: Uczeń z Serdecznego Palca   |               7 | Obżar.            | Mechaniczny Amalgamat, Palce, Korporyzm, Serdeczny Palec, Dom Pająków  | Krwawienie, Ładunek |
-|      000 | Fikser Biura Jutrzenka                   | wydarzenie 9109 | Pycha             | Fikserzy, Biuro Jutrzenka                                              | Oparzenie, Drżenie  |
+| Rzadkość | Identity                                 | Sezon                              | Grzech wyróżniony | Tagi                                               | Słowa kluczowe      |
+| -------: | ---------------------------------------- | ---------------------------------- | ----------------- | -------------------------------------------------- | ------------------- |
+|        0 | Grzesznik LCB                            | Standard                           | Pycha             | Limbus Company, LCB                                | —                   |
+|       00 | Agent porządkowy 2. poziomu W Corp.      | Standard                           | Zazdrość          | W Corp.                                            | Ładunek             |
+|       00 | Ocalała pracownica Lobotomy Corporation  | Season 1: Orientation              | Żądza             | Fikserzy, Oddział Lobotomy Corp., L Corp.          | Rozerwanie, Oddech  |
+|      000 | Dzierżąca                                | Season 1: Orientation              | Żądza             | N Corp., Fanatyk N Corp.                           | Krwawienie          |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Zwei  | Standard                           | Zazdrość          | Fikserzy, Stowarzyszenie Zwei                      | —                   |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Seven | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Seven                     | Rozerwanie          |
+|      000 | Lobotomy E.G.O:: Żal                     | Walpurgisnacht - I                 | Gniew             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.     | Drżenie             |
+|      000 | Zabójca Rodu Ostrza                      | Season 3: Bon Voyage [Event]       | Pycha             | Syndykat, Ród Ostrza                               | Oddech, Krwawienie  |
+|       00 | Butler Wuthering Heights                 | Season 4: Clear All Cathy          | Pycha             | Fikserzy, Wuthering Heights                        | Zatonięcie          |
+|      000 | Szef Biura MultiCrack                    | Season 4: Clear All Cathy [Event]  | Przygnębienie     | Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack  | Ładunek             |
+|      000 | LCE E.G.O:: Gwiazda Płomiennego Kwiatu   | Season 5: Oblivion [Event]         | Gniew             | Sprzęt E.G.O, Limbus Company, LCE                  | Oparzenie           |
+|      000 | Wataha Heishou - Przodownik Gałęzi Mao   | Season 6: Zàng Huā Yín             | Obżar.            | Wataha Heishou, Przodownik Watahy Heishou, Wataha  | Rozerwanie          |
+|          |                                          |                                    |                   |   Heishou - Gałąź Mao, H Corp.                     |                     |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Shi    | Standard                           | Gniew             | Fikserzy, Stowarzyszenie Shi                       | Krwawienie, Oddech  |
+|      000 | Prozelita Wskaziciela: [Karteczka]       | Season 7: Kumo no ito · oti on akA | Lenistwo          | Palce, Wskaziciel                                  | Oddech, Zatonięcie  |
+|      000 | Dom Pająków: Uczeń z Serdecznego Palca   | Season 7: Kumo no ito · oti on akA | Obżar.            | Mechaniczny Amalgamat, Palce, Korporyzm, Serdeczny | Krwawienie, Ładunek |
+|          |                                          |                                    |                   |   Palec, Dom Pająków                               |                     |
+|      000 | Fikser Biura Jutrzenka                   | Walpurgisnacht - IX                | Pycha             | Fikserzy, Biuro Jutrzenka                          | Oparzenie, Drżenie  |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 84 (+2,9 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -139,11 +142,12 @@ Zadaje +10% obrażeń celom z negatywnymi efektami
 - **Porażka:** Nie wiązałam z tym wielkich nadziei.
 
 ### 00 Agent porządkowy 2. poziomu W Corp. — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 88 (+3,05 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -251,11 +255,12 @@ po zakończeniu ataku, losowy sojusznik zyskuje +1 Licznik [Ładunek]
 - **Porażka:** Niektórzy wykonali zbędne ruchy.
 
 ### 00 Ocalała pracownica Lobotomy Corporation — Faust
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -358,11 +363,12 @@ Na początku następnej tury przy 4+ Liczniku Oddechu zyskuje 2 Pośpiechu
 - **Porażka:** Szczęście, że istnieje coś takiego jak następna szansa.
 
 ### 000 Dzierżąca — Faust
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -488,11 +494,12 @@ jeżeli sojusznik jest Fanatykiem N Corp., nakłada 2 [Fanatyzm]
 - **Porażka:** Porażka…? Nie do wiary. Gdzie są moje młoty?
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Zwei — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -618,11 +625,12 @@ Jeżeli jego HP jest poniżej 50%, nakłada dodatkowo 2 Wzrosty Poziomu Obrony
 - **Porażka:** Nic… mi nie jest. Nie jestem jedyną tarczą Zwei. Co do rozwiązania umowy, proszę to jeszcze dobrze przemyśleć…
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Seven — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 76 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -744,11 +752,12 @@ Jeżeli sojusznik, który otrzymał ten efekt, jest Fikserem Stowarzyszenia Seve
 - **Porażka:** Nie poszło zgodnie z zamierzeniem… Pewnie przez niedobór herbaty. Zróbmy przerwę na herbatę i spróbujmy ponownie.
 
 ### 000 Lobotomy E.G.O:: Żal — Faust
+Walpurgisnacht - I
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9101                                                       |
+| Sezon                     | Walpurgisnacht - I                                                    |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -894,11 +903,12 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 - **Porażka:** Zespół Kontroli nie zdołał stłumić. Prośba o wsparcie do kolejnego działu…
 
 ### 000 Zabójca Rodu Ostrza — Faust
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 3                                                                     |
+| Sezon                     | Season 3: Bon Voyage [Event]                                          |
 | HP                        | 76 (+2,5 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1029,11 +1039,12 @@ Gdy sojusznik z pierwszą kolejnością przydziału trafi krytycznie Umiejętno�
 - **Porażka:** Jesteśmy… tułaczami bez celu, nasionami, które nie spadły na ziemię… Kiedy wreszcie zapuścimy korzenie?
 
 ### 00 Butler Wuthering Heights — Faust
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 4                                                                     |
+| Sezon                     | Season 4: Clear All Cathy                                             |
 | HP                        | 76 (+2,7 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1153,11 +1164,12 @@ Gdy 1 Sojusznik z najniższą Poczytalnością trafi wroga z 5+ [Zatonięcie], o
 - **Porażka:** Przepraszam. Wygląda na to, że w obsłudze wystąpił problem. …Następnym razem dołożę wszelkich starań, by nie przysparzać panu zmartwień.
 
 ### 000 Szef Biura MultiCrack — Faust
+Season 4: Clear All Cathy [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 4                                                                     |
+| Sezon                     | Season 4: Clear All Cathy [Event]                                     |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1291,11 +1303,12 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładunek] zabije wroga, zyskuje 3 Licz
 - **Porażka:** Wyprawa zakończyła się porażką. Po odwrocie trzeba wymienić uszkodzone protezy i przygotować się od nowa.
 
 ### 000 LCE E.G.O:: Gwiazda Płomiennego Kwiatu — Faust
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion [Event]                                            |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1504,11 +1517,12 @@ Gdy 1 Sojusznik z najniższą Poczytalnością nakłada [Oparzenie] efektem traf
 - **Porażka:** ... E.G.O:Ardor Blossom Star damage level at 70%. Experiment continuation is infeasible. ... Further preparation seems necessary before the continuation of this experiment.
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Mao — Faust
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                                 |
 | ------------------------- | ------------------------------------------------------------------------------ |
 | Rzadkość                  | 000                                                                            |
-| Sezon                     | 6                                                                              |
+| Sezon                     | Season 6: Zàng Huā Yín                                                         |
 | HP                        | 76 (+3,19 za poziom)                                                           |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                                          |
 | Poziom obrony             | poziom +3                                                                      |
@@ -1764,11 +1778,12 @@ Gdy sojusznik z najwyższą Szybkością zadaje obrażenia [Rozerwanie], zyskuje
 - **Porażka:** ... The rising sun brings me shame. ... My display of incompetence today was no different from my years as an ordinary human.
 
 ### 000 Wschodnia Sekcja 3 Stowarzyszenia Shi — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 60 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -2008,11 +2023,12 @@ Na koniec tury nakłada w następnej turze 1 [Wzrost Obrażeń Przebicia] na soj
 - **Porażka:** Though I infused this bow with my very own blood... neither opportunity nor luck were on my side. As a failure to complete a contract results in death... this shall be my end, for I have slipped to the wrong side of the boundary of death.
 
 ### 000 Prozelita Wskaziciela: [Karteczka] — Faust
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 57 (+2,69 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -2220,11 +2236,12 @@ Na początku walki, jeżeli inni sojusznicy namierzyli ten sam slot wroga, co sk
 - **Porażka:** ... I do not deem this a failure of the Prescript—it is I who have failed, and that, too, is part of the Prescript's design. I am but a speck that will fade from the City, and soon, another Proselyte or Proxy will arrive to take my place. Such must be the direction to which the Prescript points.
 
 ### 000 Dom Pająków: Uczeń z Serdecznego Palca — Faust
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 92 (+3,19 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -2610,11 +2627,12 @@ Gdy w tej turze sojusznik z wyposażoną Umiejętnością obrony zostanie trafio
 - **Porażka:** Faust only wished to be friends with you... Is this where the curtains are drawn upon Faust's art? Ah... Sorry, Fascia... Faust was in too much of a hurry...
 
 ### 000 Fikser Biura Jutrzenka — Faust
+Walpurgisnacht - IX
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9109                                                       |
+| Sezon                     | Walpurgisnacht - IX                                                   |
 | HP                        | 66 (+2,88 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +0                                                             |

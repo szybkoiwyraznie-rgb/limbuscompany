@@ -7,6 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,34 +24,35 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                         |           Sezon | Grzech wyróżniony | Tagi                           | Słowa kluczowe   |
-| -------: | -------------------------------- | --------------: | ----------------- | ------------------------------ | ---------------- |
-|        0 | LCB 수감자                       |               0 | 우울              | 림버스 컴퍼니, LCB             | 파열             |
-|       00 | 남부 리우 협회 6과               |               0 | 분노              | 해결사, 리우 협회              | 화상             |
-|      000 | G사 일등대리                     |               1 | 탐식              | G사                            | 파열             |
-|       00 | 료. 고. 파. 조수                 |               1 | 색욕              | 조직, 뒷골목, 료.고.파         | 출혈             |
-|       00 | 장미스패너 공방 해결사           |               2 | 탐식              | 해결사, 장미스패너 공방        | 충전, 진동, 파열 |
-|      000 | 남부 츠바이 협회 4과             |               0 | 나태              | 해결사, 츠바이 협회            | —                |
-|      000 | 쌍갈고리 해적단 부선장           |               3 | 색욕              | 조직, 쌍갈고리 해적단          | 호흡, 출혈       |
-|       00 | 흑운회 부조장                    |               3 | 색욕              | 조직, 흑운회                   | 출혈             |
-|      000 | 에드가 가문 승계자               |               4 | 우울              | 에드가 가문                    | 침잠             |
-|      000 | 라만차랜드 신부                  |               5 | 우울              | 혈귀, 제3권속, 라만차랜드      | 출혈, 파열       |
-|      000 | 불주먹 사무소 생존자             |               5 | 색욕              | 해결사, 불주먹 사무소          | 화상             |
-|      000 | 흑수 - 사                        |               6 | 오만              | 흑수, 흑수 - 사, H사           | 파열, 호흡       |
-|      000 | 밤의 송곳 카피타노               | wydarzenie 9107 | 나태              | 조직, 밤의 송곳                | 진동, 출혈       |
-|      000 | 로보토미 E.G.O:: 램프            |               7 | 우울              | E.G.O 장비, 림버스 컴퍼니, LCE | 침잠, 화상       |
-|      000 | LCE E.G.O:: AEDD                 |               7 | 질투              | E.G.O 장비, 림버스 컴퍼니, LCE | 충전, 파열       |
-|      000 | 새벽 사무소 대표                 | wydarzenie 9109 | 분노              | 해결사, 새벽 사무소            | 화상, 진동       |
-|      000 | 오트쿠튀르:: 르루주 B2F 타래둥지 |               8 | 탐식              | 르루주, 시지프                 | 출혈, 충전       |
+| Rzadkość | Identity                         | Sezon                                      | Grzech wyróżniony | Tagi                           | Słowa kluczowe   |
+| -------: | -------------------------------- | ------------------------------------------ | ----------------- | ------------------------------ | ---------------- |
+|        0 | LCB 수감자                       | Standard                                   | 우울              | 림버스 컴퍼니, LCB             | 파열             |
+|       00 | 남부 리우 협회 6과               | Standard                                   | 분노              | 해결사, 리우 협회              | 화상             |
+|      000 | G사 일등대리                     | Season 1: Orientation                      | 탐식              | G사                            | 파열             |
+|       00 | 료. 고. 파. 조수                 | Season 1: Orientation [Event]              | 색욕              | 조직, 뒷골목, 료.고.파         | 출혈             |
+|       00 | 장미스패너 공방 해결사           | Season 2: Reminiscence                     | 탐식              | 해결사, 장미스패너 공방        | 충전, 진동, 파열 |
+|      000 | 남부 츠바이 협회 4과             | Standard                                   | 나태              | 해결사, 츠바이 협회            | —                |
+|      000 | 쌍갈고리 해적단 부선장           | Season 3: Bon Voyage                       | 색욕              | 조직, 쌍갈고리 해적단          | 호흡, 출혈       |
+|       00 | 흑운회 부조장                    | Season 3: Bon Voyage [Event]               | 색욕              | 조직, 흑운회                   | 출혈             |
+|      000 | 에드가 가문 승계자               | Season 4: Clear All Cathy                  | 우울              | 에드가 가문                    | 침잠             |
+|      000 | 라만차랜드 신부                  | Season 5: Oblivion                         | 우울              | 혈귀, 제3권속, 라만차랜드      | 출혈, 파열       |
+|      000 | 불주먹 사무소 생존자             | Season 5: Oblivion                         | 색욕              | 해결사, 불주먹 사무소          | 화상             |
+|      000 | 흑수 - 사                        | Season 6: Zàng Huā Yín                     | 오만              | 흑수, 흑수 - 사, H사           | 파열, 호흡       |
+|      000 | 밤의 송곳 카피타노               | Walpurgisnacht - VII                       | 나태              | 조직, 밤의 송곳                | 진동, 출혈       |
+|      000 | 로보토미 E.G.O:: 램프            | Season 7: Kumo no ito · oti on akA         | 우울              | E.G.O 장비, 림버스 컴퍼니, LCE | 침잠, 화상       |
+|      000 | LCE E.G.O:: AEDD                 | Season 7: Kumo no ito · oti on akA [Event] | 질투              | E.G.O 장비, 림버스 컴퍼니, LCE | 충전, 파열       |
+|      000 | 새벽 사무소 대표                 | Walpurgisnacht - IX                        | 분노              | 해결사, 새벽 사무소            | 화상, 진동       |
+|      000 | 오트쿠튀르:: 르루주 B2F 타래둥지 | Season 8: Punctum                          | 탐식              | 르루주, 시지프                 | 출혈, 충전       |
 
 ## Profile
 
 ### 0 LCB 수감자 — 그레고르
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 72 (+2,48 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
@@ -147,11 +149,12 @@ Moneta 2: [앞면 적중시] 피해량의 30%만큼 체력 회복
 - **전투 패배:** 미안하군. 오늘따라 집중이 잘 안되었던 것 같아. 그런 날도 있는 거 아니겠어?
 
 ### 00 남부 리우 협회 6과 — 그레고르
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 63 (+2,17 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −4                                        |
@@ -266,11 +269,12 @@ Moneta 4: [적중시] 화상 3 부여
 - **전투 패배:** 오늘따라 불이 안 붙네…
 
 ### 000 G사 일등대리 — 그레고르
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 1                                                |
+| Sezon                     | Season 1: Orientation                            |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −2                                        |
@@ -378,11 +382,12 @@ Moneta 4: [적중시] 피해량의 100%만큼 체력 회복
 - **전투 패배 대사:** 전쟁이란… 이런 것이군요. 전 자격 미달이었습니다.
 
 ### 00 료. 고. 파. 조수 — 그레고르
+Season 1: Orientation [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 1                                                |
+| Sezon                     | Season 1: Orientation [Event]                    |
 | HP                        | 76 (+2,7 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
@@ -489,11 +494,12 @@ Moneta 4: [적중시] 대상의 [출혈]에 비례하여 체력 회복 (최대 2
 - **전투 패배 대사:** 으… 저건 맛 없는 고기 였을 거야.
 
 ### 00 장미스패너 공방 해결사 — 그레고르
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 2                                                |
+| Sezon                     | Season 2: Reminiscence                           |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom −2                                        |
@@ -608,11 +614,12 @@ Moneta 3: [적중시] 대상의 진동 횟수가 5 이상이면, 파열 3 부여
 - **전투 패배:** 아잇 참… 팔에 윤활제가 제대로 안 먹여서… 좀 삐그덕거렸어.
 
 ### 000 남부 츠바이 협회 4과 — 그레고르
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 90 (+3 za poziom)                                |
 | Szybkość (ulepszenia 1–4) | 3–7 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom +5                                        |
@@ -735,11 +742,12 @@ Moneta 3: [적중시] 다음 턴에 모든 아군에게 방어 레벨 증가 3 �
 - **전투 패배:** 쓰읍… 임무 실패라… 쯧. 보수도 못 받고… 이참에 강제로 금연하게 생겼구만.
 
 ### 000 쌍갈고리 해적단 부선장 — 그레고르
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 3                                                |
+| Sezon                     | Season 3: Bon Voyage                             |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −3                                        |
@@ -878,11 +886,12 @@ Moneta 2: [적 처치 시] 다음 턴에 더하기 코인 강화 1을 얻음
 - **전투 패배:** 하… 전부 기억했어. 얼굴, 이름… 작은 누님이 나서면, 너희는 끝장이야.
 
 ### 00 흑운회 부조장 — 그레고르
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 3                                                |
+| Sezon                     | Season 3: Bon Voyage [Event]                     |
 | HP                        | 76 (+2,6 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +1                                        |
@@ -1011,11 +1020,12 @@ Moneta 3: [적중시] 대상의 [출혈]이 7 이상이면, 다음 턴에 더하
 - **전투 패배:** …우리 조. 오늘 아무도 밥 못 먹는다. 죄다 사무실 들어가서 대기해. 오늘은 니놈들 피를 갈아 마실테니까…!
 
 ### 000 에드가 가문 승계자 — 그레고르
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 4                                                |
+| Sezon                     | Season 4: Clear All Cathy                        |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom −4                                        |
@@ -1151,11 +1161,12 @@ Moneta 4: [적중시] 대상의 [침잠]을 10 흡수하여 다음 턴에 [더�
 - **전투 패배:** 아직은 때가 아니었던 거지.
 
 ### 000 라만차랜드 신부 — 그레고르
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 5                                                |
+| Sezon                     | Season 5: Oblivion                               |
 | HP                        | 108 (+3,41 za poziom)                            |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
@@ -1353,11 +1364,12 @@ Moneta 3: [적중시] [파열] 2 부여
 - **전투 패배:** 어버이의 뜻을 거스르는 것도 모자라, 피를 탐하려했으니… 볼품없는 실패는 마땅한 결과 아니겠어.
 
 ### 000 불주먹 사무소 생존자 — 그레고르
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 5                                                |
+| Sezon                     | Season 5: Oblivion                               |
 | HP                        | 82 (+2,95 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +3                                        |
@@ -1518,11 +1530,12 @@ Moneta 1: [적중시] [화상] 1 부여
 - **전투 패배:** …다음에는 더 많이 불태울 거다. 너희가 마실 피 한 방울조차 남기지 않고, 모조리.
 
 ### 000 흑수 - 사 — 그레고르
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín                           |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
@@ -1675,11 +1688,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 당분간은 고개 숙이고 기어야겠군. 무리한 임무도 아닌 데 실패했으니, 이번 주군은 오래 보겠어?
 
 ### 000 밤의 송곳 카피타노 — 그레고르
+Walpurgisnacht - VII
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9107                                  |
+| Sezon                     | Walpurgisnacht - VII                             |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 1–4 / 2–5 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −2                                        |
@@ -1913,11 +1927,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 도서관으로 갈지, 뒷골목을 통해 빠져나갈지… 괜한 고민이었군… 후우… 엄지의 숙청을 피해 도망친다 한들… 정해진 죽음에게서 벗어날 수는… 없었나.
 
 ### 000 로보토미 E.G.O:: 램프 — 그레고르
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA               |
 | HP                        | 86 (+3,14 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 1–6 / 1–5 / 1–4 / 1–4                            |
 | Poziom obrony             | poziom +5                                        |
@@ -2163,11 +2178,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 하… 그런가. 이 숲에 괴수 같은 건… 없었던 거군…
 
 ### 000 LCE E.G.O:: AEDD — 그레고르
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]       |
 | HP                        | 86 (+3,14 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                            |
 | Poziom obrony             | poziom +3                                        |
@@ -2460,11 +2476,12 @@ Moneta 3: [적중시] 자신의 [충전]만큼 다음 턴에 [전하침] 부여 
 - **전투 패배:** 화는 추한 감정일 뿐이지만… 이렇게 과거를 반복하는건 감정의 요동을 유발하는군… 후우…
 
 ### 000 새벽 사무소 대표 — 그레고르
+Walpurgisnacht - IX
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9109                                  |
+| Sezon                     | Walpurgisnacht - IX                              |
 | HP                        | 85 (+3,1 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +4                                        |
@@ -2805,11 +2822,12 @@ Moneta 2: [적중시] [진동] 1 부여
 - **전투 패배:** 언젠가… 끝에 가서 닿을 거라곤 생각했어. 여생에 미련은 없지. 걱정되는 건… 단지 저 젊은 것의 미래일 뿐…
 
 ### 000 오트쿠튀르:: 르루주 B2F 타래둥지 — 그레고르
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 8                                                |
+| Sezon                     | Season 8: Punctum                                |
 | HP                        | 80 (+3,2 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +3                                        |

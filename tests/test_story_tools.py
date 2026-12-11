@@ -164,6 +164,21 @@ class StoryToolsTests(unittest.TestCase):
         self.assertIn("*— W trakcie walki —*", text)
         self.assertEqual(stats["sceny"], 5)
 
+    def test_season_label(self) -> None:
+        titles = {"season_title_1": "ORIENTATION", "season_title_7": "Kumo no ito · oti on akA",
+                  "season_8000_collaboration": "COLLABORATION - LIMITED"}
+        label = build_profiles.season_label
+        self.assertEqual(label({"season": 0}, titles), "Standard")
+        self.assertEqual(label({}, titles), "Standard")  # brak pola = 0 w kliencie gry
+        self.assertEqual(label({"season": 1}, titles), "Season 1: Orientation")
+        self.assertEqual(label({"season": 1, "additionalAttachment": "EVENT"}, titles), "Season 1: Orientation [Event]")
+        self.assertEqual(label({"season": 7}, titles), "Season 7: Kumo no ito · oti on akA")
+        self.assertEqual(label({"season": 9}, titles), "Season 9")
+        self.assertEqual(label({"season": 9101}, titles), "Walpurgisnacht - I")
+        self.assertEqual(label({"season": 9109, "walpurgisType": "LOR"}, titles), "Walpurgisnacht - IX")
+        self.assertEqual(label({"season": 9110}, titles), "Walpurgisnacht - X")
+        self.assertEqual(label({"season": 8000, "additionalAttachment": "LIMITED"}, titles), "Collaboration - Limited")
+
     def test_profile(self) -> None:
         with Snapshot.open(self.snap) as snapshot:
             library = build_profiles.Library(self.static, Texts(snapshot, "en"))
@@ -172,7 +187,9 @@ class StoryToolsTests(unittest.TestCase):
         self.assertIn("### 00 Synthetic Office en — Hero en", text)
         self.assertIn("| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 |", text)
         self.assertIn("Slash ×0,5 (Endured)", text)
-        self.assertIn("| Sezon | wydarzenie 9104 |", text)
+        # przydział w grze bezpośrednio pod tytułem profilu (E-121)
+        self.assertIn("### 00 Synthetic Office en — Hero en\nWalpurgisnacht - IV\n", text)
+        self.assertIn("| Sezon | Walpurgisnacht - IV |", text)
         # tagi jak w grze: unitKeywordList + associationList; SMALL (bez nazwy) pomijany (E-117)
         self.assertIn("| Tagi | The Fingers, Synth Office, Q Corp. |", text)
         self.assertNotIn("Small", text)

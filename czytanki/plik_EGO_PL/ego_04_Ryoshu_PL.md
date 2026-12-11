@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -27,6 +28,7 @@
 ## Karty
 
 ### Wszechświat w Płomieniach
+Standard
 
 *Podstawowe E.G.O Ryōshū*
 
@@ -48,6 +50,7 @@ Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 Wrażliwości
 Moneta 1: [Trafienie Awersem] nakłada 1 [Wrażliwość] następnej tury
 
 ### Płomień Czwartej Zapałki
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -121,6 +124,7 @@ Moneta 1: [Przy Trafieniu] zadaje ((Siła [Oparzenie] celu x 3)% końcowych obra
 Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]
 
 ### Czerwone Oczy
+Standard
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -163,6 +167,7 @@ Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], nakłada 2 Osłabienia
 Moneta 1: [Przy Trafieniu] jeżeli Prędkość celu jest niższa niż użytkownika, nakłada 1-3 Kruchości Cięcia następnej tury
 
 ### Czerwone Oczy (Otwarte)
+Standard
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -209,6 +214,7 @@ Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +50% obrażeń
 Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
 
 ### Soda
+Season 2: Reminiscence [Event]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -273,6 +279,7 @@ Moneta 1: [Koniec Ataku] wszyscy sojusznicy zyskują 1 [Zysk Zasobów E.G.O +] i
 Moneta 1: [Koniec Ataku Rewersem] wszyscy sojusznicy zyskują 1 [Zysk Zasobów E.G.O +] następnej tury (1 raz na turę)
 
 ### Ślepa Obsesja
+Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -326,6 +333,7 @@ Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Oddech] o 1
 Moneta 1: [Trafienie Krytyczne] przy 10+ [Oddech] zyskuje +30% obrażeń krytycznych
 
 ### Pogarda, Bojaźń
+Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -382,6 +390,7 @@ Moneta 1: [Przy Trafieniu] nakłada (10 + (najwyższy Rezonans x 2,5)) [Krwawien
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Krwawienie]
 
 ### Ból w Piersi
+Season 5: Oblivion [Event]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -462,6 +471,7 @@ Moneta 2: +(Siła [Oddech] + Licznik)% obrażeń krytycznych (maks. 40%)
 Moneta 2: [Przy Trafieniu] zyskuje 7 [Głęboki wdech] (1 raz na turę)
 
 ### Wielki Trzytysięczny Świat
+Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 

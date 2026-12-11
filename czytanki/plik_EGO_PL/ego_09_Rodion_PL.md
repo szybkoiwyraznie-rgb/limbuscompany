@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -28,6 +29,7 @@
 ## Karty
 
 ### To, co Rzucone
+Standard
 
 *Podstawowe E.G.O Rodion*
 
@@ -50,6 +52,7 @@ Moneta 1: [Przy Trafieniu] następnej tury zyskuje +2 wydajności odzysku SP
 Moneta 1: [Przy Trafieniu] następnej tury zyskuje -2 wydajności utraty SP
 
 ### Płomień Czwartej Zapałki
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -101,6 +104,7 @@ Moneta 1: [Przy Trafieniu] [Oparzenie] 10 Oparzenia
 Moneta 1: [Przy Trafieniu] następnej tury nakłada 3 [Wrażliwość na Gniew]
 
 ### Lodowa Goleń
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -152,6 +156,7 @@ Moneta 1: [Przy Trafieniu] nakłada 10 [Zatonięcie]
 [Przy Trafieniu] nakłada +8 Licznika [Zatonięcie]
 
 ### Wrząca Korozja
+Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -202,6 +207,7 @@ Moneta 1: [Przy Trafieniu] nakłada 5 zmniejszenia Poziomu Obrony
 Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 
 ### Egzekucja
+Standard
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -250,6 +256,7 @@ Moneta 1: [Przy Trafieniu] zadaje celowi 20 obrażeń SP
 Moneta 1: [Przy Trafieniu] jeżeli cel jest Przełamany lub pokonany, odzyskuje 7 SP
 
 ### Krwawe Pożądanie
+Walpurgisnacht - III
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -315,6 +322,7 @@ Moneta 1: [Przy Trafieniu] nakłada (4 + Rezonans Żądzy) [Krwawienie]
 Moneta 1: [Przy Trafieniu] nakłada +3 Licznika [Krwawienie]
 
 ### Gwóźdź Klątwy
+Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -378,6 +386,7 @@ Moneta 2: [Przy Trafieniu] nakłada 3 [Klątwa]
 Moneta 2: [Trafienie Rewersem] nakłada 3 [Gwóźdź]
 
 ### Wyznaczony Sąd
+Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -442,6 +451,7 @@ Moneta 2: zadaje +2% obrażeń głównemu celowi za każde 1 Siły [Oparzenie] g
 Moneta 2: [Przy Zabiciu] nakłada 1 [Wzrost Mocy Gniewu] i 1 [Wzrost Obrażeń Gniewu] na (1 + najwyższy Rezonans) sojuszników z najniższym aktualnym procentem HP (maks. 6 sojuszników, 1 raz na Umiejętność)
 
 ### W Łunę Zachodu
+Season 7: Kumo no ito · oti on akA [Event]
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
@@ -526,6 +536,7 @@ Moneta 2: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 Moneta 2: [Koniec Ataku Tej Monety] następnej tury nakłada 1 [Wrażliwość na Żądzę] trafionemu celowi (1 raz na turę)
 
 ### Lustrzany Dotyk
+Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Rodion*
 

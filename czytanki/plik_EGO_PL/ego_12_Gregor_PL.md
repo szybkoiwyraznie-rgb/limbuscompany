@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -28,6 +29,7 @@
 ## Karty
 
 ### Pewnego dnia, nagle
+Standard
 
 *Podstawowy Sprzęt E.G.O Gregor*
 
@@ -45,6 +47,7 @@
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 10 wartości 1 losowego z efektów: [Oparzenie], [Krwawienie], [Drżenie], [Rozerwanie] lub [Zatonięcie]
 
 ### Mydlenie Oczu
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -91,6 +94,7 @@ Moneta 1: [Przy Trafieniu] nakłada 4 [Paraliż]
 Moneta 1: [Przy Trafieniu] nakłada 6 [Czerwie]
 
 ### Latarnia
+Standard
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -125,6 +129,7 @@ Moneta 1: [Przy Trafieniu] leczy własne HP o 30% zadanych obrażeń
 Moneta 1: [Trafienie Awersem] Nakłada 5 Rozerwania
 
 ### AEDD
+Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -168,6 +173,7 @@ priorytetowo atakuje jednostki posiadające [Ładunek]
 Moneta 1: [Przy Trafieniu] nakłada 15 [Wyładowanie Prądu] i +7 Licznika [Ładunek] celu
 
 ### Ogród Cierni
+Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -229,6 +235,7 @@ Moneta 1: [Przy Trafieniu] nakłada 1 Kruchości i 1 Redukcji Mocy odpowiadając
 - przy odpowiednim Rezonansie Absolutnym 6+ nakłada te same efekty następnej tury
 
 ### Minione Dni
+Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -276,6 +283,7 @@ Moneta 1: [Przy Trafieniu] Nakłada +3 Licznika [Zatonięcie]
 Moneta 1: [Przy Trafieniu] nakłada 3 [Klątwa]
 
 ### Uroczysta Żałoba
+Walpurgisnacht - IV
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -352,6 +360,7 @@ Moneta 1: [Przy Trafieniu] jeżeli HP celu wynosi 50% lub mniej, zadaje obrażen
 - obliczane jako suma Żywych i Odeszłych
 
 ### Świąteczny Koszmar
+Season 5: Oblivion [Event]
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -421,6 +430,7 @@ Moneta 2: [Przy Trafieniu] nakłada 4 [Zatonięcie]
 Moneta 2: [Przy Trafieniu] jeżeli cel jest Przełamany, w Niskim Moralu lub w Panice, następnej tury nakłada 1 [Spadek Mocy Ataku] i 2 Kruchości odpowiadającej Atrybutowi z najwyższym Rezonansem
 
 ### Nieolśniewająca Chwała
+Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
@@ -597,6 +607,7 @@ Moneta 4: [Przy Trafieniu] nakłada 5 [Drżenie]
 Moneta 4: [Trafienie bez Pęknięcia] jeżeli Siła [Drżenie] celu wynosi 15+, wywołuje [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] celu o 1
 
 ### Zameldowanie
+Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Gregor*
 

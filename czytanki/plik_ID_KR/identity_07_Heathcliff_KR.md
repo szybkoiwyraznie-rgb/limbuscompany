@@ -7,6 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,34 +24,35 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                        |           Sezon | Grzech wyróżniony | Tagi                                      | Słowa kluczowe   |
-| -------: | ------------------------------- | --------------: | ----------------- | ----------------------------------------- | ---------------- |
-|        0 | LCB 수감자                      |               0 | 질투              | 림버스 컴퍼니, LCB                        | 진동             |
-|       00 | 남부 시 협회 5과                |               0 | 색욕              | 해결사, 시 협회                           | 호흡             |
-|      000 | R사 제 4무리 토끼팀             |               0 | 분노              | R사                                       | 충전, 출혈, 파열 |
-|       00 | N사 작은 망치                   |               1 | 분노              | N사, N사 광신도                           | 출혈             |
-|      000 | 로보토미 E.G.O:: 여우비         |               2 | 질투              | E.G.O 장비, 기술해방연합                  | 침잠, 파열       |
-|       00 | 남부 세븐 협회 4과              |               0 | 탐식              | 해결사, 세븐 협회                         | 파열             |
-|      000 | 피쿼드호 작살잡이               |               3 | 질투              | 피쿼드호                                  | 호흡, 출혈       |
-|      000 | 남부 외우피 협회 3과            |               — | 질투              | 해결사, 외우피 협회                       | 진동             |
-|       00 | 멀티크랙 사무소 해결사          |               4 | 질투              | 해결사, 기계 융화 생명체, 멀티크랙 사무소 | 충전             |
-|      000 | 와일드헌트                      |               4 | 질투              | 와일드헌트, 워더링하이츠                  | 침잠             |
-|      000 | 마침표 사무소 해결사            | wydarzenie 9105 | 우울              | 해결사, 마침표 사무소                     | 호흡             |
-|      000 | 흑운회 와카슈                   |               5 | 분노              | 조직, 흑운회                              | 출혈             |
-|      000 | W사 4등급 정리 요원 - CCA       |               6 | 탐식              | W사                                       | 충전, 파열       |
-|      000 | 흑수 - 유 필두                  |               6 | 분노              | 흑수, 흑수 필두, H사, 흑수 - 유           | 파열, 화상       |
-|      000 | 중지 작은 형님                  |               7 | 질투              | 손가락, 중지                              | 출혈, 화상       |
-|      000 | 거미집 엄지 제자                |               7 | 분노              | 손가락, 엄지, 거미집                      | 진동, 화상       |
-|      000 | 오트쿠튀르:: 르루주 바느질의 왕 |               8 | 색욕              | 르루주, 시지프                            | 출혈, 충전       |
+| Rzadkość | Identity                        | Sezon                                      | Grzech wyróżniony | Tagi                                      | Słowa kluczowe   |
+| -------: | ------------------------------- | ------------------------------------------ | ----------------- | ----------------------------------------- | ---------------- |
+|        0 | LCB 수감자                      | Standard                                   | 질투              | 림버스 컴퍼니, LCB                        | 진동             |
+|       00 | 남부 시 협회 5과                | Standard                                   | 색욕              | 해결사, 시 협회                           | 호흡             |
+|      000 | R사 제 4무리 토끼팀             | Standard                                   | 분노              | R사                                       | 충전, 출혈, 파열 |
+|       00 | N사 작은 망치                   | Season 1: Orientation                      | 분노              | N사, N사 광신도                           | 출혈             |
+|      000 | 로보토미 E.G.O:: 여우비         | Season 2: Reminiscence                     | 질투              | E.G.O 장비, 기술해방연합                  | 침잠, 파열       |
+|       00 | 남부 세븐 협회 4과              | Standard                                   | 탐식              | 해결사, 세븐 협회                         | 파열             |
+|      000 | 피쿼드호 작살잡이               | Season 3: Bon Voyage                       | 질투              | 피쿼드호                                  | 호흡, 출혈       |
+|      000 | 남부 외우피 협회 3과            | Standard                                   | 질투              | 해결사, 외우피 협회                       | 진동             |
+|       00 | 멀티크랙 사무소 해결사          | Season 4: Clear All Cathy [Event]          | 질투              | 해결사, 기계 융화 생명체, 멀티크랙 사무소 | 충전             |
+|      000 | 와일드헌트                      | Season 4: Clear All Cathy                  | 질투              | 와일드헌트, 워더링하이츠                  | 침잠             |
+|      000 | 마침표 사무소 해결사            | Walpurgisnacht - V                         | 우울              | 해결사, 마침표 사무소                     | 호흡             |
+|      000 | 흑운회 와카슈                   | Season 5: Oblivion [Event]                 | 분노              | 조직, 흑운회                              | 출혈             |
+|      000 | W사 4등급 정리 요원 - CCA       | Season 6: Zàng Huā Yín [Event]             | 탐식              | W사                                       | 충전, 파열       |
+|      000 | 흑수 - 유 필두                  | Season 6: Zàng Huā Yín                     | 분노              | 흑수, 흑수 필두, H사, 흑수 - 유           | 파열, 화상       |
+|      000 | 중지 작은 형님                  | Season 7: Kumo no ito · oti on akA [Event] | 질투              | 손가락, 중지                              | 출혈, 화상       |
+|      000 | 거미집 엄지 제자                | Season 7: Kumo no ito · oti on akA         | 분노              | 손가락, 엄지, 거미집                      | 진동, 화상       |
+|      000 | 오트쿠튀르:: 르루주 바느질의 왕 | Season 8: Punctum                          | 색욕              | 르루주, 시지프                            | 출혈, 충전       |
 
 ## Profile
 
 ### 0 LCB 수감자 — 히스클리프
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 78 (+2,69 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +0                                        |
@@ -140,11 +142,12 @@ Moneta 2: [적중시] 진동 폭발
 - **전투 패배:** 젠장, 이거 진짜 열받네! 형씨, 여기서 안 끝낼 거지?
 
 ### 00 남부 시 협회 5과 — 히스클리프
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +1                                        |
@@ -247,11 +250,12 @@ Moneta 2: [공격 시작 전] 자신의 체력 5 감소, 이 코인의 스킬 �
 - **전투 패배:** 아직 내 칼은 안 끝났어! 형씨, 한 번 더 가자고!
 
 ### 000 R사 제 4무리 토끼팀 — 히스클리프
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −4                                        |
@@ -364,11 +368,12 @@ Moneta 5: [적중시] 파열 3 부여
 - **전투 패배:** 쉴 시간 따위 없어. 바로 다시 간다!
 
 ### 00 N사 작은 망치 — 히스클리프
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 1                                                |
+| Sezon                     | Season 1: Orientation                            |
 | HP                        | 76 (+2,6 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +1                                        |
@@ -475,11 +480,12 @@ Moneta 3: [앞면 적중시] 피해량 10% 만큼 추가 피해
 - **전투 패배:** 아, 안돼! 이, 이대로 돌아가면… 으윽!
 
 ### 000 로보토미 E.G.O:: 여우비 — 히스클리프
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 2                                                |
+| Sezon                     | Season 2: Reminiscence                           |
 | HP                        | 86 (+2,96 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–5 / 3–5 / 3–5                            |
 | Poziom obrony             | poziom +2                                        |
@@ -604,11 +610,12 @@ Moneta 2: [적중시] 파열 5 부여
 - **전투 패배:** 쯧… 또 실패했어. 버릴 거냐?
 
 ### 00 남부 세븐 협회 4과 — 히스클리프
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 76 (+2,7 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −1                                        |
@@ -736,11 +743,12 @@ Moneta 4: [적 처치 시] 현재 파열 횟수가 가장 낮은 적 1명의 파
 - **전투 패배:** 사후 처리를 하는 과정에서 망할 줄은 몰랐는데… 이런 결론을 떠올린 게 아니었다고.
 
 ### 000 피쿼드호 작살잡이 — 히스클리프
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 3                                                |
+| Sezon                     | Season 3: Bon Voyage                             |
 | HP                        | 99 (+3,41 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
@@ -884,11 +892,12 @@ Moneta 4: [크리티컬 적중 시] 크리티컬 피해량 +50%
 - **전투 패배:** 관, 짜야해. …보내줘. 관에 넣어. 내 몸만은. 캐시에게. 언젠가…
 
 ### 000 남부 외우피 협회 3과 — 히스클리프
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | —                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 79 (+2,73 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom −2                                        |
@@ -1006,11 +1015,12 @@ Moneta 3: [적중시] 대상의 [진동] 위력과 횟수의 합이 20 이상이
 - **전투 패배:** 또 계약 하나가 파기됐네. 하… 이런건 실적으로 칠 수도 없다고. 쯧, 다음 건으로 넘어가야지.
 
 ### 00 멀티크랙 사무소 해결사 — 히스클리프
+Season 4: Clear All Cathy [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 4                                                |
+| Sezon                     | Season 4: Clear All Cathy [Event]                |
 | HP                        | 71 (+2,55 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −1                                        |
@@ -1143,11 +1153,12 @@ Moneta 4: [적중시] 자신의 [충전] 2당 [타격 취약] 1 부여 (최대 2
 - **전투 패배:** 괜히 안 해도 될 말 덧붙여서 신경 쓰이게 하지 마라. 안 그래도 이번 의뢰 망쳐서 굉장히 거슬리니까…
 
 ### 000 와일드헌트 — 히스클리프
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 4                                                |
+| Sezon                     | Season 4: Clear All Cathy                        |
 | HP                        | 73 (+2,51 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom −2                                        |
@@ -1441,11 +1452,12 @@ Moneta 2: [적 처치 시] 정신력 15 회복
 - **전투 패배:** 우스운 꼬락서니군… 상관 없다. 나는 다시 돌아온다. 워더링하이츠를 통째로 씹어먹을 그 순간까지.
 
 ### 000 마침표 사무소 해결사 — 히스클리프
+Walpurgisnacht - V
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9105                                  |
+| Sezon                     | Walpurgisnacht - V                               |
 | HP                        | 70 (+2,3 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom −1                                        |
@@ -1698,11 +1710,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 거기서 좀 더 신중히 쏴야 했나…? 아니, 탄을 잘못 골랐나… 하, 뭐든 어때… 내가 좀 부족했던 건 사실이니까.
 
 ### 000 흑운회 와카슈 — 히스클리프
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 5                                                |
+| Sezon                     | Season 5: Oblivion [Event]                       |
 | HP                        | 70 (+3,19 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +3                                        |
@@ -1912,11 +1925,12 @@ Moneta 1: [적중시] 자신에게 [임전]이 있으면 코인 1회 재사용 (
 - **전투 패배:** 아이씨… 쪽팔리게… 야, 난 이거 수습할 때까진 죽어도 안 돌아갈 거다. 부조장한테는… 다음 조직 회의 전까지는 돌아갈 거라고 전해.
 
 ### 000 W사 4등급 정리 요원 - CCA — 히스클리프
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                   |
 | HP                        | 99 (+3,41 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +3                                        |
@@ -2075,11 +2089,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 젠장, 이건 정리 요원들로 해결될 일이 아니잖아… 큭, R사든 협회든 당장 연락하라 그래! 이러다간 여기 있는 사람 전부…
 
 ### 000 흑수 - 유 필두 — 히스클리프
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín                           |
 | HP                        | 92 (+2,51 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −1                                        |
@@ -2327,11 +2342,12 @@ Moneta 2: [적중시] [화상] 1 부여
 - **전투 패배:** 주군!!! 여기서 쳐튀라는게 말이 맞습니까?! 이제, 이제 저 한심한 닭대가리들 모가지가 다 떨어져서 내가 좀 재미보려고 하는데, 어?! 아오오오, 씨. 이걸 안 들을 수도 없고…
 
 ### 000 중지 작은 형님 — 히스클리프
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]       |
 | HP                        | 90 (+3,2 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
@@ -2597,11 +2613,12 @@ Moneta 2: [적중시] [출혈] 2 부여
 - **전투 패배:** …노래 꺼라. 후… 하. 그래. 털 건 털고. 원한은 한참 남아있으니까. 잘 됐지. 이 참에 저 놈들을 두 번이고 세 번이고 잡아 족칠 수 있으니까. 다음에 한 번 더 해보자고. 엉?
 
 ### 000 거미집 엄지 제자 — 히스클리프
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA               |
 | HP                        | 83 (+2,95 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
@@ -2884,11 +2901,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 이딴 식으로 뒈지기 전에 시도라도 해봤어야…
 
 ### 000 오트쿠튀르:: 르루주 바느질의 왕 — 히스클리프
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 8                                                |
+| Sezon                     | Season 8: Punctum                                |
 | HP                        | 72 (+3,2 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |

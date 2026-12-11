@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -22,35 +23,41 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                         |           Sezon | Grzech wyróżniony | Tagi                                                       | Słowa kluczowe         |
-| -------: | ------------------------------------------------ | --------------: | ----------------- | ---------------------------------------------------------- | ---------------------- |
-|        0 | Grzesznik LCB                                    |               0 | Obżar.            | Limbus Company, LCB                                        | Krwawienie             |
-|      000 | Wakashu Klanu Kurokumo                           |               0 | Przygnębienie     | Syndykat, Klan Kurokumo                                    | Krwawienie, Oddech     |
-|       00 | Zastępca kierownika LCCB                         |               1 | Pycha             | Limbus Company, LCC                                        | —                      |
-|       00 | Średni Młot N Corp.                              |               1 | Pycha             | N Corp., Fanatyk N Corp.                                   | Krwawienie             |
-|      000 | Szef Warsztatu Różany Klucz                      |               2 | Pycha             | Fikserzy, Warsztat Różany Klucz                            | Drżenie, Ładunek       |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Zwei          |               0 | Gniew             | Fikserzy, Stowarzyszenie Zwei                              | Oddech                 |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci         |               0 | Gniew             | Fikserzy, Stowarzyszenie Dieci                             | Zatonięcie             |
-|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu |               0 | Lenistwo          | Fikserzy, Stowarzyszenie Liu                               | Oparzenie              |
-|       00 | Poborca 2. klasy T Corp.                         |               0 | Zazdrość          | T Corp.                                                    | Drżenie                |
-|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'         |               0 | Żądza             | Fikserzy, Stowarzyszenie Devyat'                           | Rozerwanie             |
-|      000 | Księżniczka La Manchalandu                       |               5 | Pycha             | Krwiopijca, Drugi krewniak, La Manchaland                  | Krwawienie, Rozerwanie |
-|      000 | Wataha Heishou - Gałąź Si                        |               6 | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp.         | Rozerwanie, Oddech     |
-|      000 | Lobotomy E.G.O:: Miecz Hartowany Łzami           | wydarzenie 9106 | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.             | Ładunek, Zatonięcie    |
-|      000 | Zespół Reniferów 4. Stada R Corp.                |               0 | Przygnębienie     | R Corp.                                                    | Ładunek, Zatonięcie    |
-|      000 | Docent fowizmu Serdecznego Palca                 |               7 | Obżar.            | Palce, Docent, Serdeczny Palec, Szkoła Fowizmu             | Krwawienie, Zatonięcie |
-|      000 | Dom Pająków: Piastun z Kciuka                    |               7 | Lenistwo          | Sottocapo, Palce, Wojna Dymna, Bohater Wojenny, Kciuk, Dom | Oparzenie, Drżenie     |
-|          |                                                  |                 |                   |   Pająków, Siedem Rodzin                                   |                        |
-|      000 | Haute Couture:: Pracownia przeróbek              |               8 | Pycha             | Sisyphe                                                    | Ładunek, Drżenie       |
+| Rzadkość | Identity                                 | Sezon                                      | Grzech wyróżniony | Tagi                                      | Słowa kluczowe         |
+| -------: | ---------------------------------------- | ------------------------------------------ | ----------------- | ----------------------------------------- | ---------------------- |
+|        0 | Grzesznik LCB                            | Standard                                   | Obżar.            | Limbus Company, LCB                       | Krwawienie             |
+|      000 | Wakashu Klanu Kurokumo                   | Standard                                   | Przygnębienie     | Syndykat, Klan Kurokumo                   | Krwawienie, Oddech     |
+|       00 | Zastępca kierownika LCCB                 | Season 1: Orientation                      | Pycha             | Limbus Company, LCC                       | —                      |
+|       00 | Średni Młot N Corp.                      | Season 1: Orientation                      | Pycha             | N Corp., Fanatyk N Corp.                  | Krwawienie             |
+|      000 | Szef Warsztatu Różany Klucz              | Season 2: Reminiscence                     | Pycha             | Fikserzy, Warsztat Różany Klucz           | Drżenie, Ładunek       |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Zwei  | Standard                                   | Gniew             | Fikserzy, Stowarzyszenie Zwei             | Oddech                 |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Dieci | Standard                                   | Gniew             | Fikserzy, Stowarzyszenie Dieci            | Zatonięcie             |
+|      000 | Dyrektor Południowej Sekcji 4            | Standard                                   | Lenistwo          | Fikserzy, Stowarzyszenie Liu              | Oparzenie              |
+|          |   Stowarzyszenia Liu                     |                                            |                   |                                           |                        |
+|       00 | Poborca 2. klasy T Corp.                 | Standard                                   | Zazdrość          | T Corp.                                   | Drżenie                |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat' | Standard                                   | Żądza             | Fikserzy, Stowarzyszenie Devyat'          | Rozerwanie             |
+|      000 | Księżniczka La Manchalandu               | Season 5: Oblivion                         | Pycha             | Krwiopijca, Drugi krewniak, La Manchaland | Krwawienie, Rozerwanie |
+|      000 | Wataha Heishou - Gałąź Si                | Season 6: Zàng Huā Yín                     | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź    | Rozerwanie, Oddech     |
+|          |                                          |                                            |                   |   Si, H Corp.                             |                        |
+|      000 | Lobotomy E.G.O:: Miecz Hartowany Łzami   | Walpurgisnacht - VI                        | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L  | Ładunek, Zatonięcie    |
+|          |                                          |                                            |                   |   Corp.                                   |                        |
+|      000 | Zespół Reniferów 4. Stada R Corp.        | Standard                                   | Przygnębienie     | R Corp.                                   | Ładunek, Zatonięcie    |
+|      000 | Docent fowizmu Serdecznego Palca         | Season 7: Kumo no ito · oti on akA [Event] | Obżar.            | Palce, Docent, Serdeczny Palec, Szkoła    | Krwawienie, Zatonięcie |
+|          |                                          |                                            |                   |   Fowizmu                                 |                        |
+|      000 | Dom Pająków: Piastun z Kciuka            | Season 7: Kumo no ito · oti on akA         | Lenistwo          | Sottocapo, Palce, Wojna Dymna, Bohater    | Oparzenie, Drżenie     |
+|          |                                          |                                            |                   |   Wojenny, Kciuk, Dom Pająków, Siedem     |                        |
+|          |                                          |                                            |                   |   Rodzin                                  |                        |
+|      000 | Haute Couture:: Pracownia przeróbek      | Season 8: Punctum                          | Pycha             | Sisyphe                                   | Ładunek, Drżenie       |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Rodion
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 78 (+2,69 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -151,11 +158,12 @@ Przy trafieniu 50% szansy na nałożenie 1 Krwawienia.
 - **Porażka:** Trzeba było się bardziej postarać~ To nie moja wina, jakby co.
 
 ### 000 Wakashu Klanu Kurokumo — Rodion
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 86 (+2,96 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -284,11 +292,12 @@ Przy 5+ [Oddech] Kontra używa Umiejętności 3
 - **Porażka:** Czasem się przegrywa~ To nie wina mojego miecza.
 
 ### 00 Zastępca kierownika LCCB — Rodion
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 63 (+2,17 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -391,11 +400,12 @@ Zadaje +10% obrażeń wrogom, którzy w tej turze użyli Umiejętności obrony.
 - **Porażka:** Ech… Misja nieudana. Tsk, humor mi siadł.
 
 ### 00 Średni Młot N Corp. — Rodion
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -501,11 +511,12 @@ Gdy wróg ginie, Sojusznik z najwyższą Poczytalnością zyskuje w następnej t
 - **Porażka:** Tej… hańby… nigdy nie zapomnę…
 
 ### 000 Szef Warsztatu Różany Klucz — Rodion
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence                                                |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -629,11 +640,12 @@ Gdy 1 Sojusznik z najniższą Szybkością wywołuje [Wybuch Drżenia], zwiększ
 - **Porażka:** Ha… To oznacza zerwanie umowy…
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Zwei — Rodion
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 88 (+3,05 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -741,11 +753,12 @@ Na początku walki Sojusznik z najniższym procentem HP zyskuje 1 Tarczy za każ
 - **Porażka:** Ach… teraz trzeba będzie pisać wyjaśnienia… Chlip, chlip.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Dieci — Rodion
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 88 (+3,1 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -872,11 +885,12 @@ Na koniec tury przy 3 [Zgłębiona Wiedza] usuwa 1 negatywny efekt nałożony na
 - **Porażka:** Za dużo tylko jadłam… I coś jestem ociężała… Chyba jednak muszę się trochę więcej pouczyć…
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Liu — Rodion
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 79 (+2,74 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–7 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1009,11 +1023,12 @@ Na początku walki, jeżeli wszyscy wrogowie mają 6+ Mocy [Oparzenie], nakłada
 - **Porażka:** No… nie da się wygrywać za każdym razem. Najemy się porządnie, poćwiczymy ostro i spróbujemy jeszcze raz!
 
 ### 00 Poborca 2. klasy T Corp. — Rodion
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 86 (+2,96 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1152,11 +1167,12 @@ Przy otrzymaniu obrażeń od wrogów posiadających [Zawieszenie Czasu] otrzymuj
 - **Porażka:** Tym razem się nie udało, ale nie przejmuj się za bardzo. Wystarczy… poświęcić czas i zacząć od nowa.
 
 ### 000 Północna Sekcja 3 Stowarzyszenia Devyat' — Rodion
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 81 (+2,88 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -1339,11 +1355,12 @@ Przy Odwrócie nakłada 1 [Wzrost Mocy Starcia] w następnej turze na 2 sojuszni
 - **Porażka:** …Szybko, trzeba szybko walczyć jeszcze raz. Bo tak naprawdę… możemy… nie zdążyć z dostawą… A wtedy…
 
 ### 000 Księżniczka La Manchalandu — Rodion
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion                                                    |
 | HP                        | 79 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -1570,11 +1587,12 @@ Na koniec tury zmniejsza Moc [Krwawienie] do 6 u 1 Sojusznika z najwyższą Moc�
 - **Porażka:** ... Maybe this is a blessing in disguise. I often wondered if anyone would come along to put an end to the Parade. I suppose... I'll rest a little.
 
 ### 000 Wataha Heishou - Gałąź Si — Rodion
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín                                                |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1722,11 +1740,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością zada wrogowi obrażenia [Rozerwanie],
 - **Porażka:** ... Looks like this lord's don't got much time left, either. Well, I never expected much from him anyway. I just have to butter up our next lord. And... and one day, I'll...
 
 ### 000 Lobotomy E.G.O:: Miecz Hartowany Łzami — Rodion
+Walpurgisnacht - VI
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9106                                                       |
+| Sezon                     | Walpurgisnacht - VI                                                   |
 | HP                        | 90 (+3,14 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -2113,11 +2132,12 @@ Przy Poczytalności -30 lub niższej zamiast tego Monet Minus zyskują Moc Końc
 - **Porażka:** I always screw everything up... and in the end, I'll fail to protect anything. Just... just end me, please... So I can't hold a blade ever again.
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Rodion
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 86 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -2283,11 +2303,12 @@ Przy HP poniżej 35% podstawowe Umiejętności ataku zyskują Moc Końcowa +1
 - **Porażka:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
 
 ### 000 Docent fowizmu Serdecznego Palca — Rodion
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                            |
 | HP                        | 71 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -2573,11 +2594,12 @@ Nakłada poniższe efekty na Tożsamość przydzieloną najwcześniej na pozycji
 - **Porażka:** Merde! This doesn't make any sense! I know Corporism's washed-up, but how could a Maestro's gallery be filled with mass-produced trash...? Going back empty-handed's kinda lame, though... Ah! I should probably pick up some usable tools at least. Mediocre ones too, if we can attach some kinda story to tug at the heartstrings.
 
 ### 000 Dom Pająków: Piastun z Kciuka — Rodion
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                                    |
 | ------------------------- | --------------------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                               |
-| Sezon                     | 7                                                                                 |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                                |
 | HP                        | 66 (+3,03 za poziom)                                                              |
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                             |
 | Poziom obrony             | poziom +0                                                                         |
@@ -3030,11 +3052,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Drżenia] na wrogu,
 - **Porażka:** You... you little...! Heathcliff... You... You dare betray me, after everything...? Gah...
 
 ### 000 Haute Couture:: Pracownia przeróbek — Rodion
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 8                                                                     |
+| Sezon                     | Season 8: Punctum                                                     |
 | HP                        | 72 (+3,03 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +3                                                             |

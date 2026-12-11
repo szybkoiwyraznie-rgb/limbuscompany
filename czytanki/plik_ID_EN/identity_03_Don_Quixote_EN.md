@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,33 +24,39 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                          |           Sezon | Grzech wyróżniony | Tagi                                             | Słowa kluczowe           |
-| -------: | ------------------------------------------------- | --------------: | ----------------- | ------------------------------------------------ | ------------------------ |
-|        0 | LCB Sinner                                        |               0 | Lust              | Limbus Company, LCB                              | Bleed                    |
-|      000 | W Corp. L3 Cleanup Agent                          |               0 | Sloth             | W Corp.                                          | Charge, Rupture          |
-|       00 | Shi Assoc. South Section 5 Director               |               0 | Wrath             | Fixer, Shi Association                           | Poise                    |
-|       00 | N Corp. Mittelhammer                              |               1 | Wrath             | N Corp., N Corp. Fanatic                         | Tremor, Bleed            |
-|      000 | Cinq Assoc. South Section 5 Director              |               0 | Pride             | Fixer, Cinq Association                          | —                        |
-|      000 | The Middle Little Sister                          |               3 | Envy              | The Fingers, The Middle                          | Bleed                    |
-|       00 | Lobotomy E.G.O::Lantern                           | wydarzenie 9102 | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp. | Rupture                  |
-|       00 | Blade Lineage Salsu                               |               3 | Sloth             | Syndicate, Blade Lineage                         | Poise                    |
-|      000 | T Corp. Class 3 Collection Staff                  |               0 | Glut.             | T Corp.                                          | Tremor                   |
-|      000 | The Manager of La Manchaland                      |               5 | Wrath             | Bloodfiend, Second Kindred, La Manchaland        | Bleed                    |
-|      000 | Cinq Assoc. East Section 3                        |               — | Glut.             | Fixer, Cinq Association                          | Poise, Burn              |
-|      000 | Lobotomy E.G.O:: In the Name of Love and Hate     | wydarzenie 9106 | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp. | Charge, Rupture, Sinking |
-|      000 | Heishou Pack - Wei Branch                         |               6 | Lust              | Heishou Pack, Heishou Pack - Wei Branch, H Corp. | Rupture, Sinking         |
-|      000 | The Index Proxy - Effloresced E.G.O:: Procuration |               7 | Lust              | The Fingers, The Index, The House of Spiders     | Poise, Sinking           |
-|      000 | Haute Couture:: Le Noir Brand Manager             |               8 | Pride             | Le Noir, Sisyphe                                 | Charge, Tremor           |
-|      000 | Wedge Office Fixer                                | wydarzenie 9110 | Sloth             | Fixer, Wedge Office                              | Poise, Tremor            |
+| Rzadkość | Identity                                          | Sezon                              | Grzech wyróżniony | Tagi                                     | Słowa kluczowe           |
+| -------: | ------------------------------------------------- | ---------------------------------- | ----------------- | ---------------------------------------- | ------------------------ |
+|        0 | LCB Sinner                                        | Standard                           | Lust              | Limbus Company, LCB                      | Bleed                    |
+|      000 | W Corp. L3 Cleanup Agent                          | Standard                           | Sloth             | W Corp.                                  | Charge, Rupture          |
+|       00 | Shi Assoc. South Section 5 Director               | Standard                           | Wrath             | Fixer, Shi Association                   | Poise                    |
+|       00 | N Corp. Mittelhammer                              | Season 1: Orientation              | Wrath             | N Corp., N Corp. Fanatic                 | Tremor, Bleed            |
+|      000 | Cinq Assoc. South Section 5 Director              | Standard                           | Pride             | Fixer, Cinq Association                  | —                        |
+|      000 | The Middle Little Sister                          | Season 3: Bon Voyage               | Envy              | The Fingers, The Middle                  | Bleed                    |
+|       00 | Lobotomy E.G.O::Lantern                           | Walpurgisnacht - II                | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, | Rupture                  |
+|          |                                                   |                                    |                   |   L Corp.                                |                          |
+|       00 | Blade Lineage Salsu                               | Season 3: Bon Voyage [Event]       | Sloth             | Syndicate, Blade Lineage                 | Poise                    |
+|      000 | T Corp. Class 3 Collection Staff                  | Standard                           | Glut.             | T Corp.                                  | Tremor                   |
+|      000 | The Manager of La Manchaland                      | Season 5: Oblivion                 | Wrath             | Bloodfiend, Second Kindred, La           | Bleed                    |
+|          |                                                   |                                    |                   |   Manchaland                             |                          |
+|      000 | Cinq Assoc. East Section 3                        | Standard                           | Glut.             | Fixer, Cinq Association                  | Poise, Burn              |
+|      000 | Lobotomy E.G.O:: In the Name of Love and Hate     | Walpurgisnacht - VI                | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, | Charge, Rupture, Sinking |
+|          |                                                   |                                    |                   |   L Corp.                                |                          |
+|      000 | Heishou Pack - Wei Branch                         | Season 6: Zàng Huā Yín             | Lust              | Heishou Pack, Heishou Pack - Wei Branch, | Rupture, Sinking         |
+|          |                                                   |                                    |                   |   H Corp.                                |                          |
+|      000 | The Index Proxy - Effloresced E.G.O:: Procuration | Season 7: Kumo no ito · oti on akA | Lust              | The Fingers, The Index, The House of     | Poise, Sinking           |
+|          |                                                   |                                    |                   |   Spiders                                |                          |
+|      000 | Haute Couture:: Le Noir Brand Manager             | Season 8: Punctum                  | Pride             | Le Noir, Sisyphe                         | Charge, Tremor           |
+|      000 | Wedge Office Fixer                                | Walpurgisnacht - X                 | Sloth             | Fixer, Wedge Office                      | Poise, Tremor            |
 
 ## Profile
 
 ### 0 LCB Sinner — Don Quixote
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -144,11 +151,12 @@ Skills deal +10% damage in a won clash.
 - **Defeat Wail:** Keugh… They shall… pay… for this…
 
 ### 000 W Corp. L3 Cleanup Agent — Don Quixote
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 73 (+2,51 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -250,11 +258,12 @@ At the start of the combat phase, gain Charge Count by (Gloom Reson. / 3).
 - **Defeat Wail:** I… shan’t ever give up…
 
 ### 00 Shi Assoc. South Section 5 Director — Don Quixote
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −4                                                 |
@@ -355,11 +364,12 @@ Gain [Haste] by (Wrath Reson. / 3) next turn.
 - **Defeat Wail:** I am certain no longer. The moon wanes. Is there hope of justice’s fulfillment?
 
 ### 00 N Corp. Mittelhammer — Don Quixote
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation                                     |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -473,11 +483,12 @@ If this unit is Fanatic, inflict +1 Nails.
 - **Defeat Wail:** Eheeheehee… Perchance… I was powerless… to purge evil.
 
 ### 000 Cinq Assoc. South Section 5 Director — Don Quixote
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 72 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -589,11 +600,12 @@ If the Speed of all allies is faster than the Speed of all enemies, the fastest 
 - **Defeat Wail:** Ugh... How disgraceful...!
 
 ### 000 The Middle Little Sister — Don Quixote
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage                                      |
 | HP                        | 86 (+2,96 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -752,11 +764,12 @@ Moneta 4: [Attack End] If target is defeated, 1 ally with the least SP heals 6 S
 - **Defeat Wail:** Lest you forget... The Middle remembers... The Middle records... And Vengeance shall rain down upon thee tenfold.
 
 ### 00 Lobotomy E.G.O::Lantern — Don Quixote
+Walpurgisnacht - II
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | wydarzenie 9102                                           |
+| Sezon                     | Walpurgisnacht - II                                       |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +4                                                 |
@@ -892,11 +905,12 @@ The ally with the highest [Aggro] Skill Slot heals 4 HP every time they hit an e
 - **Defeat Wail:** Fie, I was the one to be gobbled up by these very fangs...
 
 ### 00 Blade Lineage Salsu — Don Quixote
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage [Event]                              |
 | HP                        | 73 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1028,11 +1042,12 @@ When this unit gains [Poise] Potency using its own Skill or Coin effects: Give 1
 - **Defeat Wail:** A flaw in my techniques... I must have grown complacent. I shall persevere...
 
 ### 000 T Corp. Class 3 Collection Staff — Don Quixote
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 95 (+3,26 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +4                                                 |
@@ -1167,11 +1182,12 @@ When 1 ally with the slowest Speed takes damage from enemies that have [Tremor],
 - **Defeat Wail:** My time collections rate is beneath the baseline...? Ah, thus I am become failure, a fool who knows not how to make the best of her time...
 
 ### 000 The Manager of La Manchaland — Don Quixote
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion                                        |
 | HP                        | 63 (+2,17 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1516,11 +1532,12 @@ Combat Start: 1 ally with the least HP gains 1 [Damage Up] for every 20% missing
 - **Defeat Wail:** This was to be expected, for we do not possess the strength that our Father wields. Thus we retreat for now, but should more blood spill...
 
 ### 000 Cinq Assoc. East Section 3 — Don Quixote
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | —                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -1693,11 +1710,12 @@ Deal +([Burn] Potency on the target)% damage on Critical Hit (max 15%)
 - **Defeat Wail:** Ne'er did I once imagine that I would be defeated, despite the complicatedness of this contract... F-fie... they are to discover that I have absconded from training in favor of roaming the streets...! Agh, what must I do...?!
 
 ### 000 Lobotomy E.G.O:: In the Name of Love and Hate — Don Quixote
+Walpurgisnacht - VI
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9106                                           |
+| Sezon                     | Walpurgisnacht - VI                                       |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -2009,11 +2027,12 @@ If, among allies that gain [Charge] Count using their Base Attack Skills, 1 ally
 - **Defeat Wail:** So... this is what it hath all come to. I'm just like them. I failed the suppression, I'm a useless— Nngh, get out of my head... The voices, make it stop...!
 
 ### 000 Heishou Pack - Wei Branch — Don Quixote
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -2211,11 +2230,12 @@ Ally with the fastest Speed: On Hit using a Base Attack Skill against enemies th
 - **Defeat Wail:** Say... My sight is yet to return. Are those bodies piled yonder the dead of our foes, or...? Ah, I see. 'Tis... a grievous and terrible thing, forsooth...
 
 ### 000 The Index Proxy - Effloresced E.G.O:: Procuration — Don Quixote
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
 | HP                        | 76 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -2579,11 +2599,12 @@ Combat Start: Heal 15 SP for the ally that has the lowest SP
 - **Defeat Wail:** ... I did desire... to hear more of my master's words... and the Prescript of the Great Beeper...
 
 ### 000 Haute Couture:: Le Noir Brand Manager — Don Quixote
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 8                                                         |
+| Sezon                     | Season 8: Punctum                                         |
 | HP                        | 88 (+3,05 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +4                                                 |
@@ -2957,11 +2978,12 @@ All allied [Charge ID]s take -2% damage this turn for every allied [Charge ID] o
 - **Defeat Wail:** I... have followed the path of unerring order... and never veered off course... Even when... the price of that devotion... was to be my life...
 
 ### 000 Wedge Office Fixer — Don Quixote
+Walpurgisnacht - X
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9110                                           |
+| Sezon                     | Walpurgisnacht - X                                        |
 | HP                        | 72 (+2,52 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +0                                                 |

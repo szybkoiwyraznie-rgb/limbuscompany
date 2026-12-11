@@ -7,6 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,33 +24,34 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                |           Sezon | Grzech wyróżniony | Tagi                               | Słowa kluczowe   |
-| -------: | --------------------------------------- | --------------: | ----------------- | ---------------------------------- | ---------------- |
-|        0 | LCB 수감자                              |               0 | 색욕              | 림버스 컴퍼니, LCB                 | 출혈             |
-|      000 | W사 3등급 정리 요원                     |               0 | 나태              | W사                                | 충전, 파열       |
-|       00 | 남부 시 협회 5과 부장                   |               0 | 분노              | 해결사, 시 협회                    | 호흡             |
-|       00 | N사 중간 망치                           |               1 | 분노              | N사, N사 광신도                    | 진동, 출혈       |
-|      000 | 남부 섕크 협회 5과 부장                 |               0 | 오만              | 해결사, 섕크 협회                  | —                |
-|      000 | 중지 작은 아우                          |               3 | 질투              | 손가락, 중지                       | 출혈             |
-|       00 | 로보토미 E.G.O:: 초롱                   | wydarzenie 9102 | 질투              | 로보토미 본사, E.G.O 장비, L Corp. | 파열             |
-|       00 | 검계 살수                               |               3 | 나태              | 조직, 검계                         | 호흡             |
-|      000 | T사 3등급 징수직 직원                   |               0 | 탐식              | T사                                | 진동             |
-|      000 | 라만차랜드 실장                         |               5 | 분노              | 혈귀, 제2권속, 라만차랜드          | 출혈             |
-|      000 | 동부 섕크 협회 3과                      |               — | 탐식              | 해결사, 섕크 협회                  | 호흡, 화상       |
-|      000 | 로보토미 E.G.O:: 사랑과 증오의 이름으로 | wydarzenie 9106 | 질투              | 로보토미 본사, E.G.O 장비, L Corp. | 충전, 파열, 침잠 |
-|      000 | 흑수 - 미                               |               6 | 색욕              | 흑수, 흑수 - 미, H사               | 파열, 침잠       |
-|      000 | 검지 대행자 - 개화 E.G.O:: 대행         |               7 | 색욕              | 손가락, 검지, 거미집               | 호흡, 침잠       |
-|      000 | 오트쿠튀르:: 르누아르 브랜드 매니저     |               8 | 오만              | 르누아르, 시지프                   | 충전, 진동       |
-|      000 | 쐐기 사무소 해결사                      | wydarzenie 9110 | 나태              | 해결사, 쐐기 사무소                | 호흡, 진동       |
+| Rzadkość | Identity                                | Sezon                              | Grzech wyróżniony | Tagi                               | Słowa kluczowe   |
+| -------: | --------------------------------------- | ---------------------------------- | ----------------- | ---------------------------------- | ---------------- |
+|        0 | LCB 수감자                              | Standard                           | 색욕              | 림버스 컴퍼니, LCB                 | 출혈             |
+|      000 | W사 3등급 정리 요원                     | Standard                           | 나태              | W사                                | 충전, 파열       |
+|       00 | 남부 시 협회 5과 부장                   | Standard                           | 분노              | 해결사, 시 협회                    | 호흡             |
+|       00 | N사 중간 망치                           | Season 1: Orientation              | 분노              | N사, N사 광신도                    | 진동, 출혈       |
+|      000 | 남부 섕크 협회 5과 부장                 | Standard                           | 오만              | 해결사, 섕크 협회                  | —                |
+|      000 | 중지 작은 아우                          | Season 3: Bon Voyage               | 질투              | 손가락, 중지                       | 출혈             |
+|       00 | 로보토미 E.G.O:: 초롱                   | Walpurgisnacht - II                | 질투              | 로보토미 본사, E.G.O 장비, L Corp. | 파열             |
+|       00 | 검계 살수                               | Season 3: Bon Voyage [Event]       | 나태              | 조직, 검계                         | 호흡             |
+|      000 | T사 3등급 징수직 직원                   | Standard                           | 탐식              | T사                                | 진동             |
+|      000 | 라만차랜드 실장                         | Season 5: Oblivion                 | 분노              | 혈귀, 제2권속, 라만차랜드          | 출혈             |
+|      000 | 동부 섕크 협회 3과                      | Standard                           | 탐식              | 해결사, 섕크 협회                  | 호흡, 화상       |
+|      000 | 로보토미 E.G.O:: 사랑과 증오의 이름으로 | Walpurgisnacht - VI                | 질투              | 로보토미 본사, E.G.O 장비, L Corp. | 충전, 파열, 침잠 |
+|      000 | 흑수 - 미                               | Season 6: Zàng Huā Yín             | 색욕              | 흑수, 흑수 - 미, H사               | 파열, 침잠       |
+|      000 | 검지 대행자 - 개화 E.G.O:: 대행         | Season 7: Kumo no ito · oti on akA | 색욕              | 손가락, 검지, 거미집               | 호흡, 침잠       |
+|      000 | 오트쿠튀르:: 르누아르 브랜드 매니저     | Season 8: Punctum                  | 오만              | 르누아르, 시지프                   | 충전, 진동       |
+|      000 | 쐐기 사무소 해결사                      | Walpurgisnacht - X                 | 나태              | 해결사, 쐐기 사무소                | 호흡, 진동       |
 
 ## Profile
 
 ### 0 LCB 수감자 — 돈키호테
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −2                                        |
@@ -144,11 +146,12 @@ Moneta 3: [적중시] 출혈 횟수 2 부여
 - **전투 패배:** 크윽… 대가를… 치루게… 될 것이오…
 
 ### 000 W사 3등급 정리 요원 — 돈키호테
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 73 (+2,51 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −1                                        |
@@ -250,11 +253,12 @@ Moneta 5: [앞면 적중시] 파열 5 부여
 - **전투 패배:** 난… 포기하지 않을 것이오…
 
 ### 00 남부 시 협회 5과 부장 — 돈키호테
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −4                                        |
@@ -355,11 +359,12 @@ Moneta 2: [적중시] 다음 턴에 신속 3 얻음
 - **전투 패배:** 이제 모르겠소. 달이 저무는데, 정의는 정말 실현되긴 하는 거요?
 
 ### 00 N사 중간 망치 — 돈키호테
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 1                                                |
+| Sezon                     | Season 1: Orientation                            |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                            |
 | Poziom obrony             | poziom +1                                        |
@@ -473,11 +478,12 @@ Moneta 3: [적중시] 진동 횟수 1 증가
 - **전투 패배:** 이히히힛… 악을… 정화하기에는… 무력했나.
 
 ### 000 남부 섕크 협회 5과 부장 — 돈키호테
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 72 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −2                                        |
@@ -589,11 +595,12 @@ Moneta 2: [적 처치 시] 자신의 정신력 15 회복
 - **전투 패배:** 큭… 심히 치욕스럽군…
 
 ### 000 중지 작은 아우 — 돈키호테
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 3                                                |
+| Sezon                     | Season 3: Bon Voyage                             |
 | HP                        | 86 (+2,96 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +5                                        |
@@ -752,11 +759,12 @@ Moneta 4: [공격 종료시] 대상이 사망하면 정신력이 가장 낮은 �
 - **전투 패배:** 중지는 기억하고.. 기록해서… 되갚는다는 것을 잊지 말게나.
 
 ### 00 로보토미 E.G.O:: 초롱 — 돈키호테
+Walpurgisnacht - II
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | wydarzenie 9102                                  |
+| Sezon                     | Walpurgisnacht - II                              |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +4                                        |
@@ -892,11 +900,12 @@ Moneta 3: 자신의 체력이 최대 체력의 50% 미만이면 코인 1회 재�
 - **전투 패배:** 이 이빨들에게 씹히는 건… 어째, 본인이었나 보오.
 
 ### 00 검계 살수 — 돈키호테
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 3                                                |
+| Sezon                     | Season 3: Bon Voyage [Event]                     |
 | HP                        | 73 (+2,4 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom −2                                        |
@@ -1028,11 +1037,12 @@ Moneta 3: [공격 종료시] 대상이 사망했으면, 자신과 무작위 아�
 - **전투 패배:** 검술에 흠이 있었나보네… 본인이 많이 물러졌나보군. 더 정진하겠네…
 
 ### 000 T사 3등급 징수직 직원 — 돈키호테
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 95 (+3,26 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +4                                        |
@@ -1170,11 +1180,12 @@ Moneta 4: [적중시] 대상의 속도가 자신보다 낮다면, [진동 - 사�
 - **전투 패배:** 시간 회수율이 기준치 이하라니… 나는 시간을 잘못 썼고, 실패한 몸이 되었군…
 
 ### 000 라만차랜드 실장 — 돈키호테
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 5                                                |
+| Sezon                     | Season 5: Oblivion                               |
 | HP                        | 63 (+2,17 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +0                                        |
@@ -1519,11 +1530,12 @@ Moneta 2: [적중시] [출혈] 횟수 3 증가
 - **전투 패배:** …예상한 일이야. 어버이와 달리 우리는 약하니까. 비록 지금은 이렇게 되돌아가지만, 더 많은 피가 흐른 뒤에는…
 
 ### 000 동부 섕크 협회 3과 — 돈키호테
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | —                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
@@ -1696,11 +1708,12 @@ Moneta 4: [적중시] 대상에게 [점혈 - 돈키호테]가 있으면 [방어 
 - **전투 패배:** 결투의 내용이 난해하긴 했어도… 지는 것을 상상한 적은 없네만… 이, 이러면 중간중간 훈련을 내빼고 거리를 돌아다닌 책임을 추궁당할 터…! 으윽, 어찌해야…?!
 
 ### 000 로보토미 E.G.O:: 사랑과 증오의 이름으로 — 돈키호테
+Walpurgisnacht - VI
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9106                                  |
+| Sezon                     | Walpurgisnacht - VI                              |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
@@ -2012,11 +2025,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 결국… 이렇게 되는 것인가. 나도 똑같아. 제압을 성공하지 못한 나는 쓸모 없는… 으으, 내 머릿 속에서 나가… 이 목소리 좀 멈춰줘…!
 
 ### 000 흑수 - 미 — 돈키호테
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín                           |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +3                                        |
@@ -2214,11 +2228,12 @@ Moneta 2: [적중시] [침잠] 1 부여
 - **전투 패배:** 저기… 아직 본인의 시력이 돌아오지 않아서 그러는데, 저기 저어쪽에 쌓여있는 시체들은 적들인가, 아니면… 아… 그런가. 그건… 슬프고 무서운 일이군, 그래…
 
 ### 000 검지 대행자 - 개화 E.G.O:: 대행 — 돈키호테
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA               |
 | HP                        | 76 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom +2                                        |
@@ -2595,11 +2610,12 @@ Moneta 3: [적중시] [침잠] 1 부여
 - **전투 패배:** …나리의 말도, 삐삐님의 지령도… 더, 많이 듣고 싶었는데…
 
 ### 000 오트쿠튀르:: 르누아르 브랜드 매니저 — 돈키호테
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 8                                                |
+| Sezon                     | Season 8: Punctum                                |
 | HP                        | 88 (+3,05 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +4                                        |
@@ -2973,11 +2989,12 @@ Moneta 2: [적중시] 자신의 [보존] 횟수 4 증가
 - **전투 패배:** 본인은… 어긋남 없는 질서를 따르고, 규율을 어기지 않았다… 설령 이를 지키는 것에… 목숨이… 들더라도…
 
 ### 000 쐐기 사무소 해결사 — 돈키호테
+Walpurgisnacht - X
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9110                                  |
+| Sezon                     | Walpurgisnacht - X                               |
 | HP                        | 72 (+2,52 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +0                                        |

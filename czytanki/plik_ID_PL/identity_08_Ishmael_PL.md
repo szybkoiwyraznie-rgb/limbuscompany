@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,33 +24,35 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               |           Sezon | Grzech wyróżniony | Tagi                                                | Słowa kluczowe                |
-| -------: | -------------------------------------- | --------------: | ----------------- | --------------------------------------------------- | ----------------------------- |
-|        0 | Grzesznik LCB                          |               0 | Gniew             | Limbus Company, LCB                                 | Drżenie                       |
-|      000 | Zespół Reniferów 4. Stada R Corp.      |               0 | Przygnębienie     | R Corp.                                             | Ładunek, Zatonięcie           |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Shi |               0 | Zazdrość          | Fikserzy, Stowarzyszenie Shi                        | Oddech                        |
-|       00 | Zastępca kierownika LCCB               |               1 | Obżar.            | Limbus Company, LCC                                 | Drżenie, Rozerwanie           |
-|       00 | Lobotomy E.G.O:: Chlupot               |               2 | Obżar.            | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki            | Drżenie, Rozerwanie           |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Liu |               0 | Żądza             | Fikserzy, Stowarzyszenie Liu                        | Oparzenie                     |
-|      000 | Fikser Stoczni Trzonowiec              |               2 | Lenistwo          | Fikserzy, Biuro Trzonowiec                          | Zatonięcie, Drżenie           |
-|      000 | Kapitan Pequoda                        |               3 | Pycha             | Pequod                                              | Krwawienie, Oparzenie, Oddech |
-|       00 | Butler Rodu Edgarów                    |               4 | Pycha             | Fikserzy, Ród Edgarów                               | Oddech, Zatonięcie            |
-|      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei |               0 | Pycha             | Fikserzy, Stowarzyszenie Zwei                       | Drżenie                       |
-|      000 | Wicedowódca Klanu Kurokumo             |               5 | Zazdrość          | Syndykat, Klan Kurokumo                             | Krwawienie                    |
-|      000 | Kandydat na głowę rodu                 |               6 | Przygnębienie     | Kandydat na głowę rodu, Ród Jia, H Corp.            | Rozerwanie, Oddech            |
-|      000 | Szef Biura Jeonga                      | wydarzenie 9107 | Gniew             | Fikserzy, Biuro Jeonga, Biuro Współpracujące - Öufi | Drżenie, Zatonięcie           |
-|      000 | Dom Pająków: Uczeń ze Środkowego Palca |               7 | Żądza             | Palce, Środkowy Palec, Dom Pająków                  | Krwawienie, Oparzenie         |
-|      000 | Zespół Dedukcji Terenowej LCD          |               7 | Gniew             | Syndykat, Limbus Company, LCD, Ród Ostrza           | Krwawienie, Oddech            |
-|      000 | Haute Couture:: Boutique du Rouge      |               8 | Gniew             | Le Rouge, Sisyphe                                   | Krwawienie, Ładunek           |
+| Rzadkość | Identity                               | Sezon                                      | Grzech wyróżniony | Tagi                                      | Słowa kluczowe                |
+| -------: | -------------------------------------- | ------------------------------------------ | ----------------- | ----------------------------------------- | ----------------------------- |
+|        0 | Grzesznik LCB                          | Standard                                   | Gniew             | Limbus Company, LCB                       | Drżenie                       |
+|      000 | Zespół Reniferów 4. Stada R Corp.      | Standard                                   | Przygnębienie     | R Corp.                                   | Ładunek, Zatonięcie           |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Shi | Standard                                   | Zazdrość          | Fikserzy, Stowarzyszenie Shi              | Oddech                        |
+|       00 | Zastępca kierownika LCCB               | Season 1: Orientation                      | Obżar.            | Limbus Company, LCC                       | Drżenie, Rozerwanie           |
+|       00 | Lobotomy E.G.O:: Chlupot               | Season 2: Reminiscence                     | Obżar.            | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki  | Drżenie, Rozerwanie           |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Liu | Standard                                   | Żądza             | Fikserzy, Stowarzyszenie Liu              | Oparzenie                     |
+|      000 | Fikser Stoczni Trzonowiec              | Season 2: Reminiscence [Event]             | Lenistwo          | Fikserzy, Biuro Trzonowiec                | Zatonięcie, Drżenie           |
+|      000 | Kapitan Pequoda                        | Season 3: Bon Voyage                       | Pycha             | Pequod                                    | Krwawienie, Oparzenie, Oddech |
+|       00 | Butler Rodu Edgarów                    | Season 4: Clear All Cathy                  | Pycha             | Fikserzy, Ród Edgarów                     | Oddech, Zatonięcie            |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Zwei | Standard                                   | Pycha             | Fikserzy, Stowarzyszenie Zwei             | Drżenie                       |
+|      000 | Wicedowódca Klanu Kurokumo             | Season 5: Oblivion [Event]                 | Zazdrość          | Syndykat, Klan Kurokumo                   | Krwawienie                    |
+|      000 | Kandydat na głowę rodu                 | Season 6: Zàng Huā Yín                     | Przygnębienie     | Kandydat na głowę rodu, Ród Jia, H Corp.  | Rozerwanie, Oddech            |
+|      000 | Szef Biura Jeonga                      | Walpurgisnacht - VII                       | Gniew             | Fikserzy, Biuro Jeonga, Biuro             | Drżenie, Zatonięcie           |
+|          |                                        |                                            |                   |   Współpracujące - Öufi                   |                               |
+|      000 | Dom Pająków: Uczeń ze Środkowego Palca | Season 7: Kumo no ito · oti on akA         | Żądza             | Palce, Środkowy Palec, Dom Pająków        | Krwawienie, Oparzenie         |
+|      000 | Zespół Dedukcji Terenowej LCD          | Season 7: Kumo no ito · oti on akA [Event] | Gniew             | Syndykat, Limbus Company, LCD, Ród Ostrza | Krwawienie, Oddech            |
+|      000 | Haute Couture:: Boutique du Rouge      | Season 8: Punctum                          | Gniew             | Le Rouge, Sisyphe                         | Krwawienie, Ładunek           |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 78 (+2,69 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -142,11 +145,12 @@ Sojusznik z najniższym HP poniżej 50% Maks. HP zyskuje Moc Starcia +1 w starci
 - **Porażka:** …Kto zignorował, co mówiłam, i rzucił się prosto przed siebie?
 
 ### 000 Zespół Reniferów 4. Stada R Corp. — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 79 (+2,69 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -281,11 +285,12 @@ jeżeli jednostka nie zada obrażeń w tej turze, traci 15 Poczytalności na kon
 - **Porażka:** Kh… Moja głowa… Czy wszyscy inni są przy zdrowych zmysłach?
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Shi — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -393,11 +398,12 @@ Przy HP poniżej 50% zyskuje o 1 więcej Oddechu z efektów Umiejętności
 - **Porażka:** Czyżbym była za szybka?
 
 ### 00 Zastępca kierownika LCCB — Ishmael
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -515,11 +521,12 @@ Po wygranej w starciu każde trafienie nakłada 1 Drżenia
 - **Porażka:** Moja metoda była perfekcyjna. Przyczyny proszę szukać gdzie indziej.
 
 ### 00 Lobotomy E.G.O:: Chlupot — Ishmael
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence                                                |
 | HP                        | 90 (+3,1 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -634,11 +641,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością wywołuje [Wybuch Drżenia], nakłada
 - **Porażka:** Cholera… Nie udało nam się niczego wyzwolić. Nic nie wychodzi.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Liu — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 79 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -754,11 +762,12 @@ Zadaje +10% obrażeń Uderzenia za każde 3 Licznika Oparzenia celu (maks. 30%)
 - **Porażka:** Chyba potrzeba mi… więcej ćwiczeń i doświadczenia…
 
 ### 000 Fikser Stoczni Trzonowiec — Ishmael
+Season 2: Reminiscence [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence [Event]                                        |
 | HP                        | 70 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -881,11 +890,12 @@ Gdy Sojusznik z najniższym Maks. HP trafi awersem i efektem monety nakłada Lic
 - **Porażka:** Ech… Czy teraz nie będziemy musieli zapłacić kary umownej?
 
 ### 000 Kapitan Pequoda — Ishmael
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 3                                                                     |
+| Sezon                     | Season 3: Bon Voyage                                                  |
 | HP                        | 68 (+2,3 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -1045,11 +1055,12 @@ Gdy 1 Sojusznik z najwyższą Poczytalnością zabił cel swoim atakiem, zyskuje
 - **Porażka:** Wy niedołęgi! Paść w takim miejscu! Czy ja wam rozkazałam przegrać?!
 
 ### 00 Butler Rodu Edgarów — Ishmael
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 4                                                                     |
+| Sezon                     | Season 4: Clear All Cathy                                             |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1182,11 +1193,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością atakuje cel z [Zatonięcie], zadaje +
 - **Porażka:** Znów usłyszę parę słów od pani Ryōshū. Trudno.
 
 ### 000 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 93 (+3,21 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -1357,11 +1369,12 @@ Na początku walki nakłada 2 [Wzrost Poziomu Obrony] na Tożsamość, której H
 - **Porażka:** Ochrona terenu nieudana… Haa… Przez mój błąd honor Zwei legnie w gruzach…
 
 ### 000 Wicedowódca Klanu Kurokumo — Ishmael
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion [Event]                                            |
 | HP                        | 93 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -1530,11 +1543,12 @@ Na początku walki nakłada 1 [Czarna Chmura] na Tożsamości Klanu Kurokumo prz
 - **Porażka:** ... Be honest. Which one of you idiots started this ridiculous fight? I *clearly* remember asking all of you not to get into any trouble...
 
 ### 000 Kandydat na głowę rodu — Ishmael
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín                                                |
 | HP                        | 70 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1749,11 +1763,12 @@ Na początku walki Tożsamość z HP równym 50% Maks. HP lub niższym, która u
 - **Porażka:** ... My clan... destroyed...? They didn't... even stand a chance... Haah, it's... ngh, it's nothing. This is all my fault. I... should've been better prepared.
 
 ### 000 Szef Biura Jeonga — Ishmael
+Walpurgisnacht - VII
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9107                                                       |
+| Sezon                     | Walpurgisnacht - VII                                                  |
 | HP                        | 88 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1982,11 +1997,12 @@ Na początku walki, gdy 1 Sojusznik z najniższą Poczytalnością trafi awersem
 - **Porażka:** I think I'll... fold this round. Can't finish the contract if I'm too dead to carry it out, right? Hah, I've got to get reinforcements from the office.
 
 ### 000 Dom Pająków: Uczeń ze Środkowego Palca — Ishmael
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 92 (+3,05 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +4                                                             |
@@ -2177,11 +2193,12 @@ Przy Pełnym Rezonansie Zazdrości, podstawowe Umiejętności Tożsamości przyd
 - **Porażka:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
 
 ### 000 Zespół Dedukcji Terenowej LCD — Ishmael
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                            |
 | HP                        | 85 (+2,96 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -2513,11 +2530,12 @@ Na koniec Umiejętności zyskuje 1 [Warsztat Mook - Ye [銳] II Dobycie Ostrza] 
 - **Porażka:** Our stones on the board are driven to fatal positions, cornered on every side. We ought to devise a proper strategem to counter this... Oh. A Letter of Explanation and Apology? Oh, no, I'll write it, but it's just that... I... I've never had to write one before... Um, all right. I'll submit it at once if you give me the format.
 
 ### 000 Haute Couture:: Boutique du Rouge — Ishmael
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 8                                                                     |
+| Sezon                     | Season 8: Punctum                                                     |
 | HP                        | 85 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +0                                                             |

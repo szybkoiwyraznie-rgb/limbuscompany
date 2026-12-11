@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,33 +24,34 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                |           Sezon | Grzech wyróżniony | Tagi                                                     | Słowa kluczowe         |
-| -------: | --------------------------------------- | --------------: | ----------------- | -------------------------------------------------------- | ---------------------- |
-|        0 | LCB Sinner                              |               0 | Glut.             | Limbus Company, LCB                                      | Poise                  |
-|       00 | Seven Assoc. South Section 6            |               0 | Sloth             | Fixer, Seven Association                                 | Rupture                |
-|      000 | Kurokumo Clan Wakashu                   |               0 | Glut.             | Syndicate, Kurokumo Clan                                 | Bleed                  |
-|      000 | R.B. Chef de Cuisine                    |               1 | Lust              | Syndicate, The Backstreets, R.B.                         | Bleed                  |
-|      000 | W Corp. L3 Cleanup Agent                |               0 | Pride             | W Corp.                                                  | Charge                 |
-|       00 | LCCB Assistant Manager                  |               3 | Lust              | Limbus Company, LCC                                      | Poise, Tremor, Rupture |
-|       00 | Liu Assoc. South Section 4              |               0 | Glut.             | Fixer, Liu Association                                   | Burn                   |
-|      000 | Edgar Family Chief Butler               |               4 | Pride             | Fixer, Edgar Family                                      | Poise                  |
-|       00 | District 20 Yurodivy                    |               4 | Lust              | Syndicate, Yurodiviye                                    | Tremor                 |
-|      000 | Lobotomy E.G.O:: Red Eyes & Penitence   | wydarzenie 9104 | Gloom             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.         | Charge, Bleed          |
-|      000 | Heishou Pack - Mao Branch               |               5 | Lust              | Heishou Pack, Heishou Pack - Mao Branch, H Corp.         | Rupture                |
-|      000 | N Corp. E.G.O:: Contempt, Awe           |               6 | Envy              | E.G.O Gear, N Corp.                                      | Bleed, Tremor          |
-|      000 | Drifting Blade of Hongyuan              |               6 | Gloom             | H Corp.                                                  | Poise, Rupture         |
-|      000 | Lobotomy E.G.O:: Faint Aroma & Solitude | wydarzenie 9108 | Sloth             | E.G.O Gear, Lobotomy Corp. Headquarters, L Corp.         | Sinking, Tremor        |
-|      000 | Blade of the House of Spiders           |               7 | Glut.             | The Fingers, Dihui Star, The Pinky, The House of Spiders | Burn, Bleed, Poise     |
-|      000 | Haute Couture:: Le Noir Footwear Hall   |               8 | Sloth             | Le Noir, Sisyphe                                         | Charge, Tremor         |
+| Rzadkość | Identity                                | Sezon                              | Grzech wyróżniony | Tagi                                                     | Słowa kluczowe         |
+| -------: | --------------------------------------- | ---------------------------------- | ----------------- | -------------------------------------------------------- | ---------------------- |
+|        0 | LCB Sinner                              | Standard                           | Glut.             | Limbus Company, LCB                                      | Poise                  |
+|       00 | Seven Assoc. South Section 6            | Standard                           | Sloth             | Fixer, Seven Association                                 | Rupture                |
+|      000 | Kurokumo Clan Wakashu                   | Standard                           | Glut.             | Syndicate, Kurokumo Clan                                 | Bleed                  |
+|      000 | R.B. Chef de Cuisine                    | Season 1: Orientation [Event]      | Lust              | Syndicate, The Backstreets, R.B.                         | Bleed                  |
+|      000 | W Corp. L3 Cleanup Agent                | Standard                           | Pride             | W Corp.                                                  | Charge                 |
+|       00 | LCCB Assistant Manager                  | Season 3: Bon Voyage               | Lust              | Limbus Company, LCC                                      | Poise, Tremor, Rupture |
+|       00 | Liu Assoc. South Section 4              | Standard                           | Glut.             | Fixer, Liu Association                                   | Burn                   |
+|      000 | Edgar Family Chief Butler               | Season 4: Clear All Cathy          | Pride             | Fixer, Edgar Family                                      | Poise                  |
+|       00 | District 20 Yurodivy                    | Season 4: Clear All Cathy [Event]  | Lust              | Syndicate, Yurodiviye                                    | Tremor                 |
+|      000 | Lobotomy E.G.O:: Red Eyes & Penitence   | Walpurgisnacht - IV                | Gloom             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.         | Charge, Bleed          |
+|      000 | Heishou Pack - Mao Branch               | Season 5: Oblivion [Event]         | Lust              | Heishou Pack, Heishou Pack - Mao Branch, H Corp.         | Rupture                |
+|      000 | N Corp. E.G.O:: Contempt, Awe           | Season 6: Zàng Huā Yín             | Envy              | E.G.O Gear, N Corp.                                      | Bleed, Tremor          |
+|      000 | Drifting Blade of Hongyuan              | Season 6: Zàng Huā Yín             | Gloom             | H Corp.                                                  | Poise, Rupture         |
+|      000 | Lobotomy E.G.O:: Faint Aroma & Solitude | Walpurgisnacht - VIII              | Sloth             | E.G.O Gear, Lobotomy Corp. Headquarters, L Corp.         | Sinking, Tremor        |
+|      000 | Blade of the House of Spiders           | Season 7: Kumo no ito · oti on akA | Glut.             | The Fingers, Dihui Star, The Pinky, The House of Spiders | Burn, Bleed, Poise     |
+|      000 | Haute Couture:: Le Noir Footwear Hall   | Season 8: Punctum                  | Sloth             | Le Noir, Sisyphe                                         | Charge, Tremor         |
 
 ## Profile
 
 ### 0 LCB Sinner — Ryōshū
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −4                                                 |
@@ -142,11 +144,12 @@ Deal and take +25% damage.
 - **Defeat Wail:** AFTERWARD. Artistic failure trounces excitement resoundingly, while all roads drag on.
 
 ### 00 Seven Assoc. South Section 6 — Ryōshū
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 63 (+2,17 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
@@ -241,11 +244,12 @@ Deal +10% Slash damage this turn.
 - **Defeat Wail:** It seems this work… was a failure.
 
 ### 000 Kurokumo Clan Wakashu — Ryōshū
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 73 (+2,51 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -351,11 +355,12 @@ Deal +10% damage to targets that have [Bleed]
 - **Defeat Wail:** I’d have dealt with this in seconds if I did it myself.
 
 ### 000 R.B. Chef de Cuisine — Ryōshū
+Season 1: Orientation [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation [Event]                             |
 | HP                        | 70 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -463,11 +468,12 @@ When an enemy is defeated, the ally with the least HP heals 15 HP. (Once per tur
 - **Defeat Wail:** Tch… It’s fine. Can always find ingredients elsewhere.
 
 ### 000 W Corp. L3 Cleanup Agent — Ryōshū
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −4                                                 |
@@ -608,11 +614,12 @@ When an ally with the lowest Max HP defeats an enemy, they gain +3 Charge Count 
 - **Defeat Wail:** Dreadful. ...No. I suppose a demotion to L2 would net me more fieldwork.
 
 ### 00 LCCB Assistant Manager — Ryōshū
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage                                      |
 | HP                        | 76 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -756,11 +763,12 @@ If 1 ally with the least Ammo uses up their last Ammo with a Coin, deal 50% of t
 - **Defeat Wail:** Mission Failed. Total annihilation, and for what? Nothing. Tsk, I'm sure the high-and-mighty LCCA will take care of the rest.
 
 ### 00 Liu Assoc. South Section 4 — Ryōshū
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 76 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -892,11 +900,12 @@ When 1 ally with the slowest Speed defeats an enemy that has [Burn], inflict 3 [
 - **Defeat Wail:** We... lost...? N.W. No way we lost to these fleshy dummies. My training routine cannot possibly be wrong...!
 
 ### 000 Edgar Family Chief Butler — Ryōshū
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy                                 |
 | HP                        | 70 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1041,11 +1050,12 @@ When the ally that was deployed last wins a Clash, gain +1 [Poise] Count (3 time
 - **Defeat Wail:** This hunt was a failure... There is so much that must be addressed. Not only the Butlers, but also... that fool of a Master. They'll need some re-education.
 
 ### 00 District 20 Yurodivy — Ryōshū
+Season 4: Clear All Cathy [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy [Event]                         |
 | HP                        | 71 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1171,11 +1181,12 @@ Moneta 3: [On Hit] Trigger [Tremor Burst]; then, reduce target's [Tremor] Count 
 - **Defeat Wail:** So this D.O.N.T.E. didn't go as planned, did it? No deconstruction of normalcy, no one's terrified... Well, no matter. I can always make more time as long as I'm breathing.
 
 ### 000 Lobotomy E.G.O:: Red Eyes & Penitence — Ryōshū
+Walpurgisnacht - IV
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9104                                           |
+| Sezon                     | Walpurgisnacht - IV                                       |
 | HP                        | 69 (+2,34 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1397,11 +1408,12 @@ Combat Start:
 - **Defeat Wail:** We'll soon hear the sweet melodies of the trumpets followed by a harmony of screams. The dear manager'll have a hell of a time cleaning this mess up. I'm looking forward to enjoying it... heh.
 
 ### 000 Heishou Pack - Mao Branch — Ryōshū
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion [Event]                                |
 | HP                        | 69 (+2,34 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1559,11 +1571,12 @@ Turn End: 1 ally with the fastest Speed gains 2 [Haste] next turn
 - **Defeat Wail:** The hunter becomes the hunted... I don't hate a good paradox, but it is... unpleasant.
 
 ### 000 N Corp. E.G.O:: Contempt, Awe — Ryōshū
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1880,11 +1893,12 @@ If the ally with the earliest Deployment order is hit by an enemy, inflict 1 [Tr
 - **Defeat Wail:** Pathetic... Didn't think I'd ever turn tail like a disgusting coward. I can... almost feel the irritating gaze coming from behind me. Tsk, dammit...
 
 ### 000 Drifting Blade of Hongyuan — Ryōshū
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -2061,11 +2075,12 @@ Combat Start: The ally with the earliest Deployment order gains 1 Shield for eve
 - **Defeat Wail:** Looks like... my spear's lost its bite. Makes sense I failed him that day too... Hah. Be seeing you soon, my foolish lord.
 
 ### 000 Lobotomy E.G.O:: Faint Aroma & Solitude — Ryōshū
+Walpurgisnacht - VIII
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9108                                           |
+| Sezon                     | Walpurgisnacht - VIII                                     |
 | HP                        | 75 (+2,17 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -2281,11 +2296,12 @@ When the ally with the fastest Speed hits an enemy using a Skill that inflicts [
 - **Defeat Wail:** Heh. So this is the day I finally get to see that Dusk Ordeal... with my own eyes. ... This unpleasant feeling... It's starting again. Time is being rewound once more...
 
 ### 000 Blade of the House of Spiders — Ryōshū
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
 | HP                        | 66 (+3,03 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -2684,11 +2700,12 @@ When the ally with the earliest Deployment order uses a Base Skill, the said all
 - **Defeat Wail:** It's... not... over yet. Soon... soon, I'll become the bottomless well *just* like you wished in your deepest desires—the abyss where everything and anything can be ground beyond the veil of oblivion. And when I do, you'll be the first in line to be cast into me, all of you in the House of Spiders... Yes, you, the rejects of your own homes... Your own families want nothing more than to forget about you... Haha... Hahaha...
 
 ### 000 Haute Couture:: Le Noir Footwear Hall — Ryōshū
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 8                                                         |
+| Sezon                     | Season 8: Punctum                                         |
 | HP                        | 73 (+3,21 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +2                                                 |

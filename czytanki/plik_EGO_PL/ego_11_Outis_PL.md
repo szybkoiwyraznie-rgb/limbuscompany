@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -27,6 +28,7 @@
 ## Karty
 
 ### To Páthos Máthos
+Standard
 
 *Podstawowy Sprzęt E.G.O Outis*
 
@@ -59,6 +61,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 [Rozerwanie]
 Moneta 1: [Przy Zabiciu] nakłada 1 [Wzrost Obrażeń] na losowego sojusznika
 
 ### Czarna Łodyga
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Outis*
 
@@ -97,6 +100,7 @@ Moneta 1: [Przy Trafieniu] nakłada 5 [Krwawienie]
 Moneta 1: [Przy Trafieniu] nakłada 3 Kruchości Obżarstwa
 
 ### Pustka jest formą
+Standard
 
 *Wyłączny Sprzęt E.G.O Outis*
 
@@ -137,6 +141,7 @@ Moneta 1: [Przy Trafieniu] nakłada 2 [Wrażliwość]
 Moneta 1: [Trafienie Rewersem] zyskuje 2 [Wrażliwość]
 
 ### Ślepy Deszcz
+Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Outis*
 
@@ -193,6 +198,7 @@ Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 3 Spętania
 Moneta 1: [Trafienie Krytyczne] wywołuje [Wybuch Drżenia]; nakłada +3 Licznika [Zatonięcie] i Licznika [Rozerwanie]
 
 ### Holiday
+Season 3: Bon Voyage [Event]
 
 *Wyłączny Sprzęt E.G.O Outis*
 
@@ -246,6 +252,7 @@ Moneta 1: [Przy Trafieniu] nakłada 2 Kruchości odpowiadającej Atrybutowi z na
 Moneta 1: [Koniec Ataku Rewersem] zyskuje 1 zwiększenia zadawanych obrażeń odpowiadającego Atrybucie z najwyższym Rezonansem
 
 ### Więzy
+Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Outis*
 
@@ -311,6 +318,7 @@ Moneta 1: [Trafienie Rewersem] wywołuje [Wybuch Drżenia]
 Moneta 1: [Przy Trafieniu] wywołuje [Wybuch Drżenia]
 
 ### Rozdzieracz Wymiarów
+Season 4: Clear All Cathy [Event]
 
 *Wyłączny Sprzęt E.G.O Outis*
 
@@ -377,6 +385,7 @@ Moneta 1: [Przy Trafieniu] za każdy [Ładunek] następnej tury zyskuje 1 [Pośp
 Moneta 1: [Przy Zabiciu] zyskuje +2 Licznika [Ładunek]
 
 ### Zaczarowana Kula
+Walpurgisnacht - V
 
 *Wyłączny Sprzęt E.G.O Outis*
 
@@ -491,6 +500,7 @@ Moneta 1: [Przy Trafieniu] nakłada +([Zaczarowana Kula] / 2) Licznika [Oparzeni
 Moneta 1: [Przy Trafieniu] nakłada tyle [Czarny Płomień], ile wynosi [Zaczarowana Kula] (maks. 1 raz na turę na każdy cel)
 
 ### Ja pokażę nożyce, a ty?
+Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Outis*
 

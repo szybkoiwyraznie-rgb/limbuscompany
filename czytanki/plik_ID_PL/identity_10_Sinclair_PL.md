@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,34 +24,36 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                          |           Sezon | Grzech wyróżniony | Tagi                                                | Słowa kluczowe        |
-| -------: | ------------------------------------------------- | --------------: | ----------------- | --------------------------------------------------- | --------------------- |
-|        0 | Grzesznik LCB                                     |               0 | Pycha             | Limbus Company, LCB                                 | Rozerwanie            |
-|      000 | Zabójca Rodu Ostrza                               |               0 | Obżar.            | Syndykat, Ród Ostrza                                | Oddech, Krwawienie    |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei           |               0 | Przygnębienie     | Fikserzy, Stowarzyszenie Zwei                       | Drżenie               |
-|       00 | Szef Los Mariachis                                |               1 | Lenistwo          | Syndykat, Zaułki, Los Mariachis                     | Oddech, Zatonięcie    |
-|      000 | Ten, który będzie dzierżył                        |               1 | Gniew             | N Corp., Fanatyk N Corp.                            | Krwawienie, Oparzenie |
-|       00 | Lobotomy E.G.O:: Czerwony Arkusz                  |               2 | Żądza             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki            | Rozerwanie            |
-|       00 | Fikser Stoczni Trzonowiec                         |               2 | Przygnębienie     | Fikserzy, Biuro Trzonowiec                          | Drżenie               |
-|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq |               0 | Obżar.            | Fikserzy, Stowarzyszenie Cinq                       | Oddech                |
-|      000 | Fikser Biura Jutrzenka                            | wydarzenie 9103 | Przygnębienie     | Fikserzy, Biuro Jutrzenka                           | Oparzenie             |
-|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei            |               5 | Żądza             | Fikserzy, Stowarzyszenie Zwei                       | Drżenie               |
-|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'          |               0 | Obżar.            | Fikserzy, Stowarzyszenie Devyat'                    | Rozerwanie            |
-|      000 | Młodszy Brat Środkowego Palca                     |               0 | Obżar.            | Palce, Środkowy Palec                               | Krwawienie            |
-|      000 | Soldato II Wschodniego Kciuka                     |               6 | Gniew             | Palce, Soldato II, Kciuk                            | Oparzenie, Drżenie    |
-|      000 | Wataha Heishou - Gałąź You                        |               6 | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, H Corp. | Rozerwanie, Oparzenie |
-|      000 | Dom Pająków: Uczeń z Małego Palca                 |               7 | Przygnębienie     | Dom Pająków                                         | Oddech, Krwawienie    |
-|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge           |               8 | Obżar.            | Le Rouge, Sisyphe                                   | Ładunek, Krwawienie   |
-|      000 | Fikser Biura Klin                                 | wydarzenie 9110 | Obżar.            | Fikserzy, Biuro Klin                                | Oddech, Drżenie       |
+| Rzadkość | Identity                                          | Sezon                              | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
+| -------: | ------------------------------------------------- | ---------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
+|        0 | Grzesznik LCB                                     | Standard                           | Pycha             | Limbus Company, LCB                         | Rozerwanie            |
+|      000 | Zabójca Rodu Ostrza                               | Standard                           | Obżar.            | Syndykat, Ród Ostrza                        | Oddech, Krwawienie    |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei           | Standard                           | Przygnębienie     | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
+|       00 | Szef Los Mariachis                                | Season 1: Orientation              | Lenistwo          | Syndykat, Zaułki, Los Mariachis             | Oddech, Zatonięcie    |
+|      000 | Ten, który będzie dzierżył                        | Season 1: Orientation              | Gniew             | N Corp., Fanatyk N Corp.                    | Krwawienie, Oparzenie |
+|       00 | Lobotomy E.G.O:: Czerwony Arkusz                  | Season 2: Reminiscence             | Żądza             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki    | Rozerwanie            |
+|       00 | Fikser Stoczni Trzonowiec                         | Season 2: Reminiscence [Event]     | Przygnębienie     | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
+|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
+|      000 | Fikser Biura Jutrzenka                            | Walpurgisnacht - III               | Przygnębienie     | Fikserzy, Biuro Jutrzenka                   | Oparzenie             |
+|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei            | Season 5: Oblivion                 | Żądza             | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'          | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Devyat'            | Rozerwanie            |
+|      000 | Młodszy Brat Środkowego Palca                     | Standard                           | Obżar.            | Palce, Środkowy Palec                       | Krwawienie            |
+|      000 | Soldato II Wschodniego Kciuka                     | Season 6: Zàng Huā Yín             | Gniew             | Palce, Soldato II, Kciuk                    | Oparzenie, Drżenie    |
+|      000 | Wataha Heishou - Gałąź You                        | Season 6: Zàng Huā Yín [Event]     | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, | Rozerwanie, Oparzenie |
+|          |                                                   |                                    |                   |   H Corp.                                   |                       |
+|      000 | Dom Pająków: Uczeń z Małego Palca                 | Season 7: Kumo no ito · oti on akA | Przygnębienie     | Dom Pająków                                 | Oddech, Krwawienie    |
+|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge           | Season 8: Punctum                  | Obżar.            | Le Rouge, Sisyphe                           | Ładunek, Krwawienie   |
+|      000 | Fikser Biura Klin                                 | Walpurgisnacht - X                 | Obżar.            | Fikserzy, Biuro Klin                        | Oddech, Drżenie       |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Sinclair
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 60 (+2,07 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -143,11 +146,12 @@ Jeżeli w tej turze ginie sojusznik, zyskuje 1 Wzrost Mocy Ataku w następnej tu
 - **Porażka:** Przepraszam. Powinienem był się bardziej postarać… Chyba wciąż jeszcze dużo mi brakuje.
 
 ### 000 Zabójca Rodu Ostrza — Sinclair
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 86 (+2,96 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -268,11 +272,12 @@ za każdym razem, gdy sojusznik inny niż ta jednostka zyskuje Licznik Poise, ta
 - **Porażka:** W decydującej chwili się zawahałem. To moja wina…
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Zwei — Sinclair
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 88 (+3,05 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -381,11 +386,12 @@ Na początku walki nakłada 2 Wzrost Mocy Obrony i 1 Ochrony na postacie przyleg
 - **Porażka:** Nie udało mi się was ochronić. Myślałem, że tym razem będzie inaczej…
 
 ### 00 Szef Los Mariachis — Sinclair
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 95 (+3,26 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -496,11 +502,12 @@ Po skutecznym uniku, z szansą (Rezonans Przygnębienia x 5)%, Obniża Próg Prz
 - **Porażka:** Będzie jeszcze okazja. Wystarczy znów potrząsnąć.
 
 ### 000 Ten, który będzie dzierżył — Sinclair
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 79 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -627,11 +634,12 @@ Jeżeli Poczytalność tego sojusznika jest poniżej 0, im niższa Poczytalnoś�
 - **Porażka:** Cholera, dlaczego? Grrr…
 
 ### 00 Lobotomy E.G.O:: Czerwony Arkusz — Sinclair
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence                                                |
 | HP                        | 76 (+2,7 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -741,11 +749,12 @@ Przy trafieniu, jeżeli cel ma [Rozerwanie], zyskuje 1 Talizmanu
 - **Porażka:** Czyżby… przeklęty nie nadawał się nawet do tego, by przeklinać innych…
 
 ### 00 Fikser Stoczni Trzonowiec — Sinclair
+Season 2: Reminiscence [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence [Event]                                        |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -857,11 +866,12 @@ Przy trafieniu awersem przy 10+ Licznika Drżenia, efekty monet nakładają o 1 
 - **Porażka:** Nie… nie myślałem, że tak będzie… Czegoś zabrakło?
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq — Sinclair
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 79 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -985,11 +995,12 @@ Na początku walki, jeżeli Szybkość wszystkich sojuszników jest wyższa niż
 - **Porażka:** To nie może się tak skończyć. Mogę jeszcze, jeszcze lepiej!
 
 ### 000 Fikser Biura Jutrzenka — Sinclair
+Walpurgisnacht - III
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9103                                                       |
+| Sezon                     | Walpurgisnacht - III                                                  |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1212,11 +1223,12 @@ Gdy Sojusznik przydzielony na 1. pozycji trafi awersem, nakłada 1 Licznika [Opa
 - **Porażka:** To jeszcze nie czas… Muszę wezwać pomoc…
 
 ### 00 Zachodnia Sekcja 3 Stowarzyszenia Zwei — Sinclair
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion                                                    |
 | HP                        | 86 (+2,96 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +4                                                             |
@@ -1356,11 +1368,12 @@ Na koniec tury nakłada 1 [Pośpiech] i 3 [Wzrost Poziomu Obrony] w następnej t
 - **Porażka:** We... failed the contract. I couldn't protect anyone... They're... all dead...
 
 ### 000 Północna Sekcja 3 Stowarzyszenia Devyat' — Sinclair
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 73 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1545,11 +1558,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z [Rozerwanie], nakłada 
 - **Porażka:** Pant... pant... I-I'm almost there, Poludnitsa! I just need five more minutes, please...!
 
 ### 000 Młodszy Brat Środkowego Palca — Sinclair
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 92 (+3,05 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -1728,11 +1742,12 @@ Na początku walki 1 Sojusznik z najniższym procentem obecnego HP zyskuje 2 [Wz
 - **Porażka:** ... I don't care that we failed. It's my failure, not the Middle's. And the Middle always pays its debts.
 
 ### 000 Soldato II Wschodniego Kciuka — Sinclair
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín                                                |
 | HP                        | 79 (+2,96 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1941,11 +1956,12 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 - **Porażka:** I won't blame anyone else or make excuses. ... I must pay for my inadequacies.
 
 ### 000 Wataha Heishou - Gałąź You — Sinclair
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                                        |
 | HP                        | 75 (+2,5 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -2125,11 +2141,12 @@ Gdy Sojusznik z najwyższą Szybkością nakłada Moc [Oparzenie] albo [Rozerwan
 - **Porażka:** My talons may break... my wings may burn... and my flesh may tear, but... I need to fight... more...! More...! Nngh...
 
 ### 000 Dom Pająków: Uczeń z Małego Palca — Sinclair
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -2322,11 +2339,12 @@ Na koniec walki, przy Mocy [Oddech] 20+, zwiększa własny Licznik [Oddech] o 1
 - **Porażka:** It seems my lowly self's usefulness... has run its course here. This sword of mine is still soft and dull—unable to safeguard the fragile, delicate master I serve, nor attain the uttermost height of the Way of the Blade. In the end, I have achieved nothing of worth...
 
 ### 000 Haute Couture:: Szkarłatny Bóg Le Rouge — Sinclair
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 8                                                                     |
+| Sezon                     | Season 8: Punctum                                                     |
 | HP                        | 77 (+2,9 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -2910,11 +2928,12 @@ Na koniec ataku Umiejętnością ataku ten sojusznik odzyskuje 5% Maks. HP (min.
 - **Porażka:** ... I am once again reduced to an experience. I am still nothing more than an experience that ravenously devours...
 
 ### 000 Fikser Biura Klin — Sinclair
+Walpurgisnacht - X
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9110                                                       |
+| Sezon                     | Walpurgisnacht - X                                                    |
 | HP                        | 72 (+2,52 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +0                                                             |

@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,33 +24,39 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                    |           Sezon | Grzech wyróżniony | Tagi                                           | Słowa kluczowe     |
-| -------: | ------------------------------------------- | --------------: | ----------------- | ---------------------------------------------- | ------------------ |
-|        0 | LCB Sinner                                  |               0 | Wrath             | Limbus Company, LCB                            | Tremor             |
-|      000 | R Corp. 4th Pack Reindeer                   |               0 | Gloom             | R Corp.                                        | Charge, Sinking    |
-|       00 | Shi Assoc. South Section 5                  |               0 | Envy              | Fixer, Shi Association                         | Poise              |
-|       00 | LCCB Assistant Manager                      |               1 | Glut.             | Limbus Company, LCC                            | Tremor, Rupture    |
-|       00 | Lobotomy E.G.O::Sloshing                    |               2 | Glut.             | E.G.O Gear, Technology Liberation Alliance     | Tremor, Rupture    |
-|      000 | Liu Assoc. South Section 4                  |               0 | Lust              | Fixer, Liu Association                         | Burn               |
-|      000 | Molar Boatworks Fixer                       |               2 | Sloth             | Fixer, Molar Office                            | Sinking, Tremor    |
-|      000 | The Pequod Captain                          |               3 | Pride             | The Pequod                                     | Bleed, Burn, Poise |
-|       00 | Edgar Family Butler                         |               4 | Pride             | Fixer, Edgar Family                            | Poise, Sinking     |
-|      000 | Zwei Assoc. West Section 3                  |               0 | Pride             | Fixer, Zwei Association                        | Tremor             |
-|      000 | Kurokumo Clan Captain                       |               5 | Envy              | Syndicate, Kurokumo Clan                       | Bleed              |
-|      000 | Family Hierarch Candidate                   |               6 | Gloom             | Family Hierarch Candidate, Jia Family, H Corp. | Rupture, Poise     |
-|      000 | Jeong's Office Rep                          | wydarzenie 9107 | Wrath             | Fixer, Jeong's Office, Associate Office - Öufi | Tremor, Sinking    |
-|      000 | The House of Spiders: The Middle Apprentice |               7 | Lust              | The Fingers, The Middle, The House of Spiders  | Bleed, Burn        |
-|      000 | LCD OSIR Team                               |               7 | Wrath             | Syndicate, Limbus Company, LCD, Blade Lineage  | Bleed, Poise       |
-|      000 | Haute Couture:: Boutique du Rouge           |               8 | Wrath             | Le Rouge, Sisyphe                              | Bleed, Charge      |
+| Rzadkość | Identity                                    | Sezon                                      | Grzech wyróżniony | Tagi                                   | Słowa kluczowe     |
+| -------: | ------------------------------------------- | ------------------------------------------ | ----------------- | -------------------------------------- | ------------------ |
+|        0 | LCB Sinner                                  | Standard                                   | Wrath             | Limbus Company, LCB                    | Tremor             |
+|      000 | R Corp. 4th Pack Reindeer                   | Standard                                   | Gloom             | R Corp.                                | Charge, Sinking    |
+|       00 | Shi Assoc. South Section 5                  | Standard                                   | Envy              | Fixer, Shi Association                 | Poise              |
+|       00 | LCCB Assistant Manager                      | Season 1: Orientation                      | Glut.             | Limbus Company, LCC                    | Tremor, Rupture    |
+|       00 | Lobotomy E.G.O::Sloshing                    | Season 2: Reminiscence                     | Glut.             | E.G.O Gear, Technology Liberation      | Tremor, Rupture    |
+|          |                                             |                                            |                   |   Alliance                             |                    |
+|      000 | Liu Assoc. South Section 4                  | Standard                                   | Lust              | Fixer, Liu Association                 | Burn               |
+|      000 | Molar Boatworks Fixer                       | Season 2: Reminiscence [Event]             | Sloth             | Fixer, Molar Office                    | Sinking, Tremor    |
+|      000 | The Pequod Captain                          | Season 3: Bon Voyage                       | Pride             | The Pequod                             | Bleed, Burn, Poise |
+|       00 | Edgar Family Butler                         | Season 4: Clear All Cathy                  | Pride             | Fixer, Edgar Family                    | Poise, Sinking     |
+|      000 | Zwei Assoc. West Section 3                  | Standard                                   | Pride             | Fixer, Zwei Association                | Tremor             |
+|      000 | Kurokumo Clan Captain                       | Season 5: Oblivion [Event]                 | Envy              | Syndicate, Kurokumo Clan               | Bleed              |
+|      000 | Family Hierarch Candidate                   | Season 6: Zàng Huā Yín                     | Gloom             | Family Hierarch Candidate, Jia Family, | Rupture, Poise     |
+|          |                                             |                                            |                   |   H Corp.                              |                    |
+|      000 | Jeong's Office Rep                          | Walpurgisnacht - VII                       | Wrath             | Fixer, Jeong's Office, Associate       | Tremor, Sinking    |
+|          |                                             |                                            |                   |   Office - Öufi                        |                    |
+|      000 | The House of Spiders: The Middle Apprentice | Season 7: Kumo no ito · oti on akA         | Lust              | The Fingers, The Middle, The House of  | Bleed, Burn        |
+|          |                                             |                                            |                   |   Spiders                              |                    |
+|      000 | LCD OSIR Team                               | Season 7: Kumo no ito · oti on akA [Event] | Wrath             | Syndicate, Limbus Company, LCD, Blade  | Bleed, Poise       |
+|          |                                             |                                            |                   |   Lineage                              |                    |
+|      000 | Haute Couture:: Boutique du Rouge           | Season 8: Punctum                          | Wrath             | Le Rouge, Sisyphe                      | Bleed, Charge      |
 
 ## Profile
 
 ### 0 LCB Sinner — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 78 (+2,69 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -142,11 +149,12 @@ At less than 25% HP, gain +1 clash Power in a clash.
 - **Defeat Wail:** …Who’s the one that ignored my words and bolted headfirst into the fray?
 
 ### 000 R Corp. 4th Pack Reindeer — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 79 (+2,69 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -281,11 +289,12 @@ If this unit fails to deal damage this turn, lose 15 SP at the end of the turn.
 - **Defeat Wail:** Gah… My head… Are everyone else’s psyches alright?
 
 ### 00 Shi Assoc. South Section 5 — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -393,11 +402,12 @@ At less than 50% HP, gain 1 additional Poise from skills.
 - **Defeat Wail:** Was I too fast for everyone else to follow?
 
 ### 00 LCCB Assistant Manager — Ishmael
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation                                     |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–5 / 1–5 / 2–6 / 2–6                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -515,11 +525,12 @@ Attacks inflict 1 Tremor in a won clash.
 - **Defeat Wail:** My methodology was flawless. If you’re looking for a reason we failed, kindly search elsewhere.
 
 ### 00 Lobotomy E.G.O::Sloshing — Ishmael
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 2                                                         |
+| Sezon                     | Season 2: Reminiscence                                    |
 | HP                        | 90 (+3,1 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 1–6 / 2–6 / 2–7 / 2–7                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -634,11 +645,12 @@ When 1 ally with the fastest Speed triggers Tremor Burst, they inflict 2 Rupture
 - **Defeat Wail:** Damn it... We've failed to liberate. Nothing is working out.
 
 ### 000 Liu Assoc. South Section 4 — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 79 (+2,73 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -754,11 +766,12 @@ Deal +10% Blunt damage for every 3 Burn Count on target. (Max 30%)
 - **Defeat Wail:** I'll need... more experience and training, it seems...
 
 ### 000 Molar Boatworks Fixer — Ishmael
+Season 2: Reminiscence [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 2                                                         |
+| Sezon                     | Season 2: Reminiscence [Event]                            |
 | HP                        | 70 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -881,11 +894,12 @@ When an ally that has the lowest Max HP hits with Heads Coins, they inflict +1 S
 - **Defeat Wail:** Sigh... Now I gotta pay the penalty fees, don't I?
 
 ### 000 The Pequod Captain — Ishmael
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage                                      |
 | HP                        | 68 (+2,3 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −3                                                 |
@@ -1045,11 +1059,12 @@ Attack End: 1 ally with the highest SP gains 2 Poise and +2 Poise Count when the
 - **Defeat Wail:** You useless wretches! You dare fall to your knees here? I do not recall ordering any of you to be defeated!
 
 ### 00 Edgar Family Butler — Ishmael
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy                                 |
 | HP                        | 73 (+2,51 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -1182,11 +1197,12 @@ When 1 ally with the fastest Speed attacks a target that has [Sinking], deal +1%
 - **Defeat Wail:** Guess I'm due for another scolding from Lady Ryōshū. Well, what can I do?
 
 ### 000 Zwei Assoc. West Section 3 — Ishmael
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 93 (+3,21 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -1357,11 +1373,12 @@ At Combat Start, compare each Identity's current HP to their HP at the start of 
 - **Defeat Wail:** Territory protection failed... Haah... looks like I'll be leaving a mark on the honor of the Zwei.
 
 ### 000 Kurokumo Clan Captain — Ishmael
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion [Event]                                |
 | HP                        | 93 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -1530,11 +1547,12 @@ Combat Start: apply 1 [Dark Cloud] to Kurokumo Clan Identities adjacent to this 
 - **Defeat Wail:** ... Be honest. Which one of you idiots started this ridiculous fight? I *clearly* remember asking all of you not to get into any trouble...
 
 ### 000 Family Hierarch Candidate — Ishmael
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
 | HP                        | 70 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1749,11 +1767,12 @@ In Chain Battles, if this unit is a Backup unit or has Retreated, activate the f
 - **Defeat Wail:** ... My clan... destroyed...? They didn't... even stand a chance... Haah, it's... ngh, it's nothing. This is all my fault. I... should've been better prepared.
 
 ### 000 Jeong's Office Rep — Ishmael
+Walpurgisnacht - VII
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9107                                           |
+| Sezon                     | Walpurgisnacht - VII                                      |
 | HP                        | 88 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–6 / 2–6 / 3–7 / 3–8                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1982,11 +2001,12 @@ Combat Start: when 1 ally that has the least SP uses a Base Attack Skill to Head
 - **Defeat Wail:** I think I'll... fold this round. Can't finish the contract if I'm too dead to carry it out, right? Hah, I've got to get reinforcements from the office.
 
 ### 000 The House of Spiders: The Middle Apprentice — Ishmael
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
 | HP                        | 92 (+3,05 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +4                                                 |
@@ -2177,11 +2197,12 @@ If the Dashboard has Envy A-Reson., #1 Deployed Identity deals +10% damage with 
 - **Defeat Wail:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
 
 ### 000 LCD OSIR Team — Ishmael
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
 | HP                        | 85 (+2,96 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -2513,11 +2534,12 @@ Skill End: Gain 1 [Mook Workshop - Ye [銳] Type II Bladedraw / Thrust Force: Do
 - **Defeat Wail:** Our stones on the board are driven to fatal positions, cornered on every side. We ought to devise a proper strategem to counter this... Oh. A Letter of Explanation and Apology? Oh, no, I'll write it, but it's just that... I... I've never had to write one before... Um, all right. I'll submit it at once if you give me the format.
 
 ### 000 Haute Couture:: Boutique du Rouge — Ishmael
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 8                                                         |
+| Sezon                     | Season 8: Punctum                                         |
 | HP                        | 85 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +0                                                 |

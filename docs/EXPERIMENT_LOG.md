@@ -3018,3 +3018,38 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   zmienione 45 plików: historie Tożsamości Meursaulta i Sinclaira, Notatki
   Dantego, deploymenty Canto IV/V/VII/IX, Wiosenne szlify, E.G.O Hong Lu /
   Ishmael / Sinclaira, pliki ID). v51 i v45 do kosza.
+
+## E-121 · 2026-12-11 · Przydział w grze pod tytułem Identity i E.G.O — Czytanki v47
+
+- **Polecenie właściciela:** w plikach `identity*` i `ego*` bezpośrednio pod
+  tytułem (np. `### 000 Południowa Sekcja 4 Stowarzyszenia Seven — Faust`)
+  przydział ID/EGO w grze: `Standard`, `Season 1: Orientation`, `Season 1:
+  Orientation [Event]`, `Walpurgisnacht - I`… (D-16). Równocześnie zamknięte
+  bez zmian wszystkie pytania z poprzednich raportów (D-15).
+- **Dane:** Identity — `personality.season` (+ `additionalAttachment: EVENT`);
+  E.G.O — nowa tabela StaticData `ego` (18 plików, `175 721` B) z tego samego
+  commitu OpenLethe `281f0bf9` co reszta `index/static-data`
+  (`import_data.STATIC_TABLES` + `MANIFEST.json`). Nazwy sezonów z
+  `SeasonTitle` (EN): wersaliki w zapisie tytułowym jak na banerach Limbus
+  Pass (`ORIENTATION` → `Orientation`, `CLEAR ALL CATHY` → `Clear All
+  Cathy`, `PUNCTUM` → `Punctum`), pozostałe dosłownie (`Zàng Huā Yín`, `Kumo
+  no ito · oti on akA`); `9101`–`9110` → `Walpurgisnacht - I`…`X` (numer z id,
+  zgodnie z kolejnością wydarzeń); `8000` → `Collaboration - Limited` (4 E.G.O
+  kolaboracji).
+- **Ustalenia:** 2 Tożsamości nie mają pola `season` w żadnym zrzucie danych
+  (10311 Cinq Don Quixote, 10708 Öufi Heathcliff; sprawdzone także w
+  niezależnych lustrach StaticData) — klient gry czyta brak jako 0, więc
+  `Standard`. Karta 20811 (Ishmael, nowa w `27283367`) nie ma jeszcze wiersza w
+  lustrze `ego` → „—” zamiast zgadywania. Przydział E.G.O: 33 `Standard`, 84
+  sezonowych/wydarzeń/Walpurgisnacht/kolaboracji, 1 „—”; Identity: 68
+  `Standard`, 129 pozostałych.
+- **Kod:** `build_profiles.season_label()` / `season_titles()`; wiersz pod
+  `###` w profilu Identity i karcie E.G.O, ta sama etykieta w wierszu „Sezon” i
+  kolumnie „Sezon” katalogu (zamiast `0` / `wydarzenie 9101`); objaśnienie w
+  „Zakres i zasady odczytu”. Test `test_season_label` + asercja wiersza pod
+  tytułem w `test_profile`.
+- **Kontrola:** testy 118/118, `check_repository.py` OK.
+- **Wydanie:** Czytanki v47 `LCB_Czytanki_PL_2026-12-11_v47.zip` (112 MD,
+  `3 102 300` B, MD5 `98dc456c…1eb3c4`, SHA-256 `dd0f288f…391687`; zmienione
+  24 pliki PL — `plik_ID_PL`, `plik_EGO_PL` — oraz w Gicie `plik_ID_EN/KR`).
+  Patch v52 bez zmian. v46 do kosza.

@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -29,6 +30,7 @@
 ## Karty
 
 ### Wbity Harpun
+Standard
 
 *Podstawowe E.G.O Ishmael*
 
@@ -53,6 +55,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Drżenie]
 Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 
 ### Różowe Pożądanie
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -102,6 +105,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 5 Paraliżu
 Moneta 1: [Przy Trafieniu] nakłada 5 [Spętanie] następnej tury
 
 ### Gwiazda Płomiennego Kwiatu
+Standard
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -153,6 +157,7 @@ Moneta 1: [Koniec Ataku] nakłada Oparzenie równe (Rezonansu Gniewu x 2) na wsz
 Moneta 1: [Przy Trafieniu] podnosi Próg Przełamania o wartość 60% zadanych obrażeń
 
 ### Capote
+Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -195,6 +200,7 @@ Moneta 1: [Przy Trafieniu] zadaje celowi 15 obrażeń SP
 Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 2; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +2 Licznika [Oparzenie] na 3 losowych jednostek
 
 ### Ślepa Obsesja
+Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -246,6 +252,7 @@ Moneta 1: [Przy Trafieniu] nakłada 3 Kruchości Pychy w tej i następnej turze
 Moneta 1: [Koniec Ataku] nakłada 2 zwiększenia zadawanych obrażeń w tej i następnej turze na 4 sojuszników z najniższym SP
 
 ### Trzepot Skrzydeł
+Walpurgisnacht - III
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -317,6 +324,7 @@ Moneta 1: [Trafienie Rewersem] nakłada 3~6 [Krwawienie]
 Moneta 1: [Przy Zabiciu] następnej tury zyskuje 1 [Wzrost Mocy Ataku] (maks. 3)
 
 ### Minione Dni
+Standard
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -389,6 +397,7 @@ Moneta 1: [Przy Trafieniu] nakłada 2 [Nieproszony Gość]
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 2 [Echa Rezydencji]
 
 ### Świąteczny Koszmar
+Season 5: Oblivion [Event]
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -459,6 +468,7 @@ Moneta 3: [Przy Trafieniu] jeżeli cel nie jest Przełamany, z Niskim Moral ani 
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 ### Śmiertelna Stonoga
+Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -511,6 +521,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Rozerwanie]
 Moneta 2: [Przy Trafieniu] przy Rezonansie Obżarstwa lub Przygnębienia 4+ nakłada [Trucizna Skolopendry] równe wartości tego Rezonansu (maks. 5)
 
 ### Elegia Fal
+Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
@@ -615,6 +626,7 @@ Moneta 4: [Przy Trafieniu] jeżeli wśród celów ataku są jednostki Przełaman
 Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1
 
 ### Łzy Skażonej Krwi
+—
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 

@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,34 +24,36 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                     |           Sezon | Grzech wyróżniony | Tagi                                                                 | Słowa kluczowe         |
-| -------: | -------------------------------------------- | --------------: | ----------------- | -------------------------------------------------------------------- | ---------------------- |
-|        0 | LCB Sinner                                   |               0 | Envy              | Limbus Company, LCB                                                  | Tremor                 |
-|       00 | Shi Assoc. South Section 5                   |               0 | Lust              | Fixer, Shi Association                                               | Poise                  |
-|      000 | R Corp. 4th Pack Rabbit                      |               0 | Wrath             | R Corp.                                                              | Charge, Bleed, Rupture |
-|       00 | N Corp. Kleinhammer                          |               1 | Wrath             | N Corp., N Corp. Fanatic                                             | Bleed                  |
-|      000 | Lobotomy E.G.O:: Sunshower                   |               2 | Envy              | E.G.O Gear, Technology Liberation Alliance                           | Sinking, Rupture       |
-|       00 | Seven Assoc. South Section 4                 |               0 | Glut.             | Fixer, Seven Association                                             | Rupture                |
-|      000 | The Pequod Harpooneer                        |               3 | Envy              | The Pequod                                                           | Poise, Bleed           |
-|      000 | Öufi Assoc. South Section 3                  |               — | Envy              | Fixer, Öufi Association                                              | Tremor                 |
-|       00 | MultiCrack Office Fixer                      |               4 | Envy              | Fixer, Mechanical Amalgam, MultiCrack Office                         | Charge                 |
-|      000 | Wild Hunt                                    |               4 | Envy              | The Wild Hunt, Wuthering Heights                                     | Sinking                |
-|      000 | Full-Stop Office Fixer                       | wydarzenie 9105 | Gloom             | Fixer, Full-Stop Office                                              | Poise                  |
-|      000 | Kurokumo Clan Wakashu                        |               5 | Wrath             | Syndicate, Kurokumo Clan                                             | Bleed                  |
-|      000 | W Corp. L4 Cleanup Agent - CCA               |               6 | Glut.             | W Corp.                                                              | Charge, Rupture        |
-|      000 | Heishou Pack - You Branch Adept              |               6 | Wrath             | Heishou Pack, Heishou Pack Adept, H Corp., Heishou Pack - You Branch | Rupture, Burn          |
-|      000 | The Middle Big Brother                       |               7 | Envy              | The Fingers, The Middle                                              | Bleed, Burn            |
-|      000 | The House of Spiders: The Thumb Apprentice   |               7 | Wrath             | The Fingers, The Thumb, The House of Spiders                         | Tremor, Burn           |
-|      000 | Haute Couture:: Le Rouge King of Needleworks |               8 | Lust              | Le Rouge, Sisyphe                                                    | Bleed, Charge          |
+| Rzadkość | Identity                                     | Sezon                                      | Grzech wyróżniony | Tagi                                         | Słowa kluczowe         |
+| -------: | -------------------------------------------- | ------------------------------------------ | ----------------- | -------------------------------------------- | ---------------------- |
+|        0 | LCB Sinner                                   | Standard                                   | Envy              | Limbus Company, LCB                          | Tremor                 |
+|       00 | Shi Assoc. South Section 5                   | Standard                                   | Lust              | Fixer, Shi Association                       | Poise                  |
+|      000 | R Corp. 4th Pack Rabbit                      | Standard                                   | Wrath             | R Corp.                                      | Charge, Bleed, Rupture |
+|       00 | N Corp. Kleinhammer                          | Season 1: Orientation                      | Wrath             | N Corp., N Corp. Fanatic                     | Bleed                  |
+|      000 | Lobotomy E.G.O:: Sunshower                   | Season 2: Reminiscence                     | Envy              | E.G.O Gear, Technology Liberation Alliance   | Sinking, Rupture       |
+|       00 | Seven Assoc. South Section 4                 | Standard                                   | Glut.             | Fixer, Seven Association                     | Rupture                |
+|      000 | The Pequod Harpooneer                        | Season 3: Bon Voyage                       | Envy              | The Pequod                                   | Poise, Bleed           |
+|      000 | Öufi Assoc. South Section 3                  | Standard                                   | Envy              | Fixer, Öufi Association                      | Tremor                 |
+|       00 | MultiCrack Office Fixer                      | Season 4: Clear All Cathy [Event]          | Envy              | Fixer, Mechanical Amalgam, MultiCrack Office | Charge                 |
+|      000 | Wild Hunt                                    | Season 4: Clear All Cathy                  | Envy              | The Wild Hunt, Wuthering Heights             | Sinking                |
+|      000 | Full-Stop Office Fixer                       | Walpurgisnacht - V                         | Gloom             | Fixer, Full-Stop Office                      | Poise                  |
+|      000 | Kurokumo Clan Wakashu                        | Season 5: Oblivion [Event]                 | Wrath             | Syndicate, Kurokumo Clan                     | Bleed                  |
+|      000 | W Corp. L4 Cleanup Agent - CCA               | Season 6: Zàng Huā Yín [Event]             | Glut.             | W Corp.                                      | Charge, Rupture        |
+|      000 | Heishou Pack - You Branch Adept              | Season 6: Zàng Huā Yín                     | Wrath             | Heishou Pack, Heishou Pack Adept, H Corp.,   | Rupture, Burn          |
+|          |                                              |                                            |                   |   Heishou Pack - You Branch                  |                        |
+|      000 | The Middle Big Brother                       | Season 7: Kumo no ito · oti on akA [Event] | Envy              | The Fingers, The Middle                      | Bleed, Burn            |
+|      000 | The House of Spiders: The Thumb Apprentice   | Season 7: Kumo no ito · oti on akA         | Wrath             | The Fingers, The Thumb, The House of Spiders | Tremor, Burn           |
+|      000 | Haute Couture:: Le Rouge King of Needleworks | Season 8: Punctum                          | Lust              | Le Rouge, Sisyphe                            | Bleed, Charge          |
 
 ## Profile
 
 ### 0 LCB Sinner — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 78 (+2,69 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -140,11 +143,12 @@ Deal +10% damage to targets that have higher Max HP.
 - **Defeat Wail:** Bugger all, this’s got me pure raging! You ain’t gonna let this go, right, mate?
 
 ### 00 Shi Assoc. South Section 5 — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -247,11 +251,12 @@ After taking damage from attacks this turn, deal +10% damage.
 - **Defeat Wail:** My sword says it ain’t done yet! Mate, we’re going back in!
 
 ### 000 R Corp. 4th Pack Rabbit — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
@@ -372,11 +377,12 @@ Always Activate: At the start of the stage, gain +3 Ammo.
 - **Defeat Wail:** No time for rest. We’re going right back in!
 
 ### 00 N Corp. Kleinhammer — Heathcliff
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation                                     |
 | HP                        | 76 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -483,11 +489,12 @@ If 4 or more surviving units in the team, including this unit, are 'N Corp. Fana
 - **Defeat Wail:** No, it can’t! I—If I head back like this… Nrgh!
 
 ### 000 Lobotomy E.G.O:: Sunshower — Heathcliff
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 2                                                         |
+| Sezon                     | Season 2: Reminiscence                                    |
 | HP                        | 86 (+2,96 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–5 / 3–5 / 3–5                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -612,11 +619,12 @@ When hit, gain 1 Blunt DMG Up next turn. (3 per turn)
 - **Defeat Wail:** Tch... Failed again. You gonna throw me away?
 
 ### 00 Seven Assoc. South Section 4 — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 76 (+2,7 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -744,11 +752,12 @@ If the ally is a Seven Association Fixer, additional +1 more Rupture
 - **Defeat Wail:** Bloody hell, I didn't expect things to go cock-up in the post—contract management... This isn't at all how I thought it'd go.
 
 ### 000 The Pequod Harpooneer — Heathcliff
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage                                      |
 | HP                        | 99 (+3,41 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -892,11 +901,12 @@ Deal more damage the less HP this unit has.
 - **Defeat Wail:** Must build coffin. Send me away. Put me in the coffin. So at least my body... finds way back to Cathy. One day...
 
 ### 000 Öufi Assoc. South Section 3 — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | —                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 79 (+2,73 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1014,11 +1024,12 @@ To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply [Tremor] P
 - **Defeat Wail:** Another contract fell through. Haah... this doesn't even get reflected in the performance reviews. Tsk, I suppose I should move on to the next case soon.
 
 ### 00 MultiCrack Office Fixer — Heathcliff
+Season 4: Clear All Cathy [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy [Event]                         |
 | HP                        | 71 (+2,55 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -1151,11 +1162,12 @@ Turn End: At 3+ [Charge], gain 1 additional [Haste] and 1 [Clash Power Up] next 
 - **Defeat Wail:** If you ain't sure if it's okay to say something, then say nothing. I'm already irritated as it is from this botched contract...
 
 ### 000 Wild Hunt — Heathcliff
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy                                 |
 | HP                        | 73 (+2,51 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1453,11 +1465,12 @@ For targets that are Non-SP Units, the said ally inflicts +1 more [Sinking] Pote
 - **Defeat Wail:** What a sorry mess this is... no matter. I will return. I will return again and again until the day I crush Wuthering Heights between my teeth.
 
 ### 000 Full-Stop Office Fixer — Heathcliff
+Walpurgisnacht - V
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9105                                           |
+| Sezon                     | Walpurgisnacht - V                                        |
 | HP                        | 70 (+2,3 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -1710,11 +1723,12 @@ Turn End: If this unit did not use any Attack Skills (including E.G.O Skills, ex
 - **Defeat Wail:** I should've taken a more careful shot... Or maybe I picked the wrong ammunition...? Hah, whatever... What matters is that I wasn't good enough.
 
 ### 000 Kurokumo Clan Wakashu — Heathcliff
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion [Event]                                |
 | HP                        | 70 (+3,19 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -1924,11 +1938,12 @@ If the enemy killed another ally, or if the said ally's HP is at less than 25% a
 - **Defeat Wail:** Blimey, this is some embarrassin' shite... Oi, I ain't going back until we deal with this mess. Tell the Captain... that I'll be back before our next meeting.
 
 ### 000 W Corp. L4 Cleanup Agent - CCA — Heathcliff
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                            |
 | HP                        | 99 (+3,41 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -2087,11 +2102,12 @@ Moneta 1: [Unbreakable Coin]
 - **Defeat Wail:** Darn it, this isn't the sort of issue that Cleanup Agents can deal with... Ngh! R Corp. or Fixer Association—just reach out to whoever you can! At this rate, everyone here's goin' to be...
 
 ### 000 Heishou Pack - You Branch Adept — Heathcliff
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                       |
 | ------------------------- | -------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                  |
-| Sezon                     | 6                                                                    |
+| Sezon                     | Season 6: Zàng Huā Yín                                               |
 | HP                        | 92 (+2,51 za poziom)                                                 |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                |
 | Poziom obrony             | poziom −1                                                            |
@@ -2339,11 +2355,12 @@ Turn End: if an ally with the lowest current HP percentage has less than 50% HP,
 - **Defeat Wail:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
 
 ### 000 The Middle Big Brother — Heathcliff
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
 | HP                        | 90 (+3,2 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -2609,11 +2626,12 @@ If any of The Middle-faction allies are killed during combat this turn, all The 
 - **Defeat Wail:** ... Cut the music. *fume* Hah... Breathe, me... Fine, they got us this time. But this ain't the end of it—still got pages full o' Vengeances to settle with that lot. 'Least we'll get to go after those tossers again and again 'till we're satisfied. Let's make it a proper game next time, yeah?
 
 ### 000 The House of Spiders: The Thumb Apprentice — Heathcliff
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
 | HP                        | 83 (+2,95 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -2889,11 +2907,12 @@ Take -3% damage for every ([Maturing Textbook] on self + [The Duel Escalates] on
 - **Defeat Wail:** Should've at least taken a stab at it 'fore I bit the dust like this...
 
 ### 000 Haute Couture:: Le Rouge King of Needleworks — Heathcliff
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 8                                                         |
+| Sezon                     | Season 8: Punctum                                         |
 | HP                        | 72 (+3,2 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |

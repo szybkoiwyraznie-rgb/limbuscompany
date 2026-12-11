@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,34 +25,35 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                |           Sezon | Grzech wyróżniony | Tagi                                            | Słowa kluczowe          |
-| -------: | --------------------------------------- | --------------: | ----------------- | ----------------------------------------------- | ----------------------- |
-|        0 | LCB Sinner                              |               0 | Gloom             | Limbus Company, LCB                             | Rupture                 |
-|       00 | Liu Assoc. South Section 6              |               0 | Wrath             | Fixer, Liu Association                          | Burn                    |
-|      000 | G Corp. Manager Corporal                |               1 | Glut.             | G Corp.                                         | Rupture                 |
-|       00 | R.B. Sous-chef                          |               1 | Lust              | Syndicate, The Backstreets, R.B.                | Bleed                   |
-|       00 | Rosespanner Workshop Fixer              |               2 | Glut.             | Fixer, Rosespanner Workshop                     | Charge, Tremor, Rupture |
-|      000 | Zwei Assoc. South Section 4             |               0 | Sloth             | Fixer, Zwei Association                         | —                       |
-|      000 | Twinhook Pirates First Mate             |               3 | Lust              | Syndicate, Twinhook Pirates                     | Poise, Bleed            |
-|       00 | Kurokumo Clan Captain                   |               3 | Lust              | Syndicate, Kurokumo Clan                        | Bleed                   |
-|      000 | Edgar Family Heir                       |               4 | Gloom             | Edgar Family                                    | Sinking                 |
-|      000 | The Priest of La Manchaland             |               5 | Gloom             | Bloodfiend, Third Kindred, La Manchaland        | Bleed, Rupture          |
-|      000 | Firefist Office Survivor                |               5 | Lust              | Fixer, Firefist Office                          | Burn                    |
-|      000 | Heishou Pack - Si Branch                |               6 | Pride             | Heishou Pack, Heishou Pack - Si Branch, H Corp. | Rupture, Poise          |
-|      000 | Night Awls Capitano                     | wydarzenie 9107 | Sloth             | Syndicate, Night Awls                           | Tremor, Bleed           |
-|      000 | Lobotomy E.G.O::Lamp                    |               7 | Gloom             | E.G.O Gear, Limbus Company, LCE                 | Sinking, Burn           |
-|      000 | LCE E.G.O:: AEDD                        |               7 | Envy              | E.G.O Gear, Limbus Company, LCE                 | Charge, Rupture         |
-|      000 | Dawn Office Rep                         | wydarzenie 9109 | Wrath             | Fixer, Dawn Office                              | Burn, Tremor            |
-|      000 | Haute Couture:: Le Rouge B2F Skein Nest |               8 | Glut.             | Le Rouge, Sisyphe                               | Bleed, Charge           |
+| Rzadkość | Identity                                | Sezon                                      | Grzech wyróżniony | Tagi                                            | Słowa kluczowe          |
+| -------: | --------------------------------------- | ------------------------------------------ | ----------------- | ----------------------------------------------- | ----------------------- |
+|        0 | LCB Sinner                              | Standard                                   | Gloom             | Limbus Company, LCB                             | Rupture                 |
+|       00 | Liu Assoc. South Section 6              | Standard                                   | Wrath             | Fixer, Liu Association                          | Burn                    |
+|      000 | G Corp. Manager Corporal                | Season 1: Orientation                      | Glut.             | G Corp.                                         | Rupture                 |
+|       00 | R.B. Sous-chef                          | Season 1: Orientation [Event]              | Lust              | Syndicate, The Backstreets, R.B.                | Bleed                   |
+|       00 | Rosespanner Workshop Fixer              | Season 2: Reminiscence                     | Glut.             | Fixer, Rosespanner Workshop                     | Charge, Tremor, Rupture |
+|      000 | Zwei Assoc. South Section 4             | Standard                                   | Sloth             | Fixer, Zwei Association                         | —                       |
+|      000 | Twinhook Pirates First Mate             | Season 3: Bon Voyage                       | Lust              | Syndicate, Twinhook Pirates                     | Poise, Bleed            |
+|       00 | Kurokumo Clan Captain                   | Season 3: Bon Voyage [Event]               | Lust              | Syndicate, Kurokumo Clan                        | Bleed                   |
+|      000 | Edgar Family Heir                       | Season 4: Clear All Cathy                  | Gloom             | Edgar Family                                    | Sinking                 |
+|      000 | The Priest of La Manchaland             | Season 5: Oblivion                         | Gloom             | Bloodfiend, Third Kindred, La Manchaland        | Bleed, Rupture          |
+|      000 | Firefist Office Survivor                | Season 5: Oblivion                         | Lust              | Fixer, Firefist Office                          | Burn                    |
+|      000 | Heishou Pack - Si Branch                | Season 6: Zàng Huā Yín                     | Pride             | Heishou Pack, Heishou Pack - Si Branch, H Corp. | Rupture, Poise          |
+|      000 | Night Awls Capitano                     | Walpurgisnacht - VII                       | Sloth             | Syndicate, Night Awls                           | Tremor, Bleed           |
+|      000 | Lobotomy E.G.O::Lamp                    | Season 7: Kumo no ito · oti on akA         | Gloom             | E.G.O Gear, Limbus Company, LCE                 | Sinking, Burn           |
+|      000 | LCE E.G.O:: AEDD                        | Season 7: Kumo no ito · oti on akA [Event] | Envy              | E.G.O Gear, Limbus Company, LCE                 | Charge, Rupture         |
+|      000 | Dawn Office Rep                         | Walpurgisnacht - IX                        | Wrath             | Fixer, Dawn Office                              | Burn, Tremor            |
+|      000 | Haute Couture:: Le Rouge B2F Skein Nest | Season 8: Punctum                          | Glut.             | Le Rouge, Sisyphe                               | Bleed, Charge           |
 
 ## Profile
 
 ### 0 LCB Sinner — Gregor
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 72 (+2,48 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -148,11 +150,12 @@ At the start of the combat phase, the ally with the least HP heals 5 HP.
 - **Defeat Wail:** Sorry ‘bout that. Couldn’t really keep my head in the game. Just one of those days, I guess.
 
 ### 00 Liu Assoc. South Section 6 — Gregor
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 63 (+2,17 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −4                                                 |
@@ -267,11 +270,12 @@ The 3rd and subsequent Coins of a skill inflict 1 Burn on hit.
 - **Defeat Wail:** Ignition’s not working well today…
 
 ### 000 G Corp. Manager Corporal — Gregor
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation                                     |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -379,11 +383,12 @@ The ally with the least HP heals 5 HP after winning a clash.
 - **Defeat Wail:** This… is what a war is. I was wholly unqualified.
 
 ### 00 R.B. Sous-chef — Gregor
+Season 1: Orientation [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation [Event]                             |
 | HP                        | 76 (+2,7 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -490,11 +495,12 @@ Boost the healing of R.B. Chef de Cuisine Ryōshū’s Passive ‘Rustle Up’ b
 - **Defeat Wail:** Ugh… Bet it was bad meat anyway.
 
 ### 00 Rosespanner Workshop Fixer — Gregor
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 2                                                         |
+| Sezon                     | Season 2: Reminiscence                                    |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -607,11 +613,12 @@ Inflict +1 Rupture to targets that have [Tremor]
 - **Defeat Wail:** Ah, shoot... My arm keeps refusing to work with the grease... It was a little squeaky.
 
 ### 000 Zwei Assoc. South Section 4 — Gregor
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 90 (+3 za poziom)                                         |
 | Szybkość (ulepszenia 1–4) | 3–7 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -734,11 +741,12 @@ If 1 ally with the highest Max HP is targeted by 2 or more attacks, gain 3 Defen
 - **Defeat Wail:** Tsk... Mission failed, damn... Looks like I'll be forced to quit smoking for a while.
 
 ### 000 Twinhook Pirates First Mate — Gregor
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage                                      |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
@@ -877,11 +885,12 @@ If 1 ally that has the most Poise defeats an enemy, gain 1 Pierce DMG Up next tu
 - **Defeat Wail:** Haah... I got your faces and names... Once the Big Sister gets here, you're finished. All of you.
 
 ### 00 Kurokumo Clan Captain — Gregor
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage [Event]                              |
 | HP                        | 76 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -1010,11 +1019,12 @@ When 1 ally with the slowest Speed hits an enemy that has 7+ [Bleed], inflict 1 
 - **Defeat Wail:** ... No dinner for anyone tonight. Go back to the office and remain on standby because I'm going to teach you all a lesson. Prepare to see some shit, you useless bastards...!
 
 ### 000 Edgar Family Heir — Gregor
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy                                 |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −4                                                 |
@@ -1150,11 +1160,12 @@ Combat Start: 1 ally with the least SP loses 5 SP, then gains 1 [Gloom DMG Up]
 - **Defeat Wail:** It was simply not the time.
 
 ### 000 The Priest of La Manchaland — Gregor
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion                                        |
 | HP                        | 108 (+3,41 za poziom)                                     |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -1352,11 +1363,12 @@ In this Encounter, when this unit takes damage that brings their HP down to 0, n
 - **Defeat Wail:** Not only did I defy my Father... I sought blood... This failure is the humiliation I deserve.
 
 ### 000 Firefist Office Survivor — Gregor
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion                                        |
 | HP                        | 82 (+2,95 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -1517,11 +1529,12 @@ At 1+ [District 12 Fuel] or [Overheated Fuel], if this unit Staggers or defeats 
 - **Defeat Wail:** ... I'll leave nothing but ashes next time. I won't leave even a drop of blood for you to lap on.
 
 ### 000 Heishou Pack - Si Branch — Gregor
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1674,11 +1687,12 @@ If this unit is killed in this Encounter: every turn, at Combat Start, apply 2 [
 - **Defeat Wail:** Gonna have to keep things low-key for a while. Failing such an easy mission... guess I'll be sticking with this lord for a bit, huh?
 
 ### 000 Night Awls Capitano — Gregor
+Walpurgisnacht - VII
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9107                                           |
+| Sezon                     | Walpurgisnacht - VII                                      |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–4 / 2–5 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1912,11 +1926,12 @@ After ally Attack using Base Attack Skills, if the enemy(Core) has 20%- HP, use 
 - **Defeat Wail:** The Library, the Backstreets... It was pointless to think about escape routes. *shaky breath* Trying to outrun the Purge... couldn't cheat death... in the end.
 
 ### 000 Lobotomy E.G.O::Lamp — Gregor
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
 | HP                        | 86 (+3,14 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–6 / 1–5 / 1–4 / 1–4                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -2162,11 +2177,12 @@ Turn End: Apply the following to the ally with the earliest Deployment order amo
 - **Defeat Wail:** Hah... I see. There never was any beast... in this forest...
 
 ### 000 LCE E.G.O:: AEDD — Gregor
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
 | HP                        | 86 (+3,14 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -2452,11 +2468,12 @@ Turn End: 3 allies with the earliest Deployment order each heal HP equal to (the
 - **Defeat Wail:** Wrath is but a hideous emotion, nothing more. Still... emotional fluctuations may inevitably occur in such recreations of the past. *puff*
 
 ### 000 Dawn Office Rep — Gregor
+Walpurgisnacht - IX
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9109                                           |
+| Sezon                     | Walpurgisnacht - IX                                       |
 | HP                        | 85 (+3,1 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +4                                                 |
@@ -2801,11 +2818,12 @@ The ally who has the highest current HP inflicts 2 [Tremor] On Hit against enemi
 - **Defeat Wail:** I always knew... it would end this way. I've no attachment to life, but... I'm simply worried about the kid's future...
 
 ### 000 Haute Couture:: Le Rouge B2F Skein Nest — Gregor
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 8                                                         |
+| Sezon                     | Season 8: Punctum                                         |
 | HP                        | 80 (+3,2 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +3                                                 |

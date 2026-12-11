@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -28,6 +29,7 @@
 ## Karty
 
 ### Cudze Łańcuchy
+Standard
 
 *Podstawowe E.G.O Meursaulta*
 
@@ -69,6 +71,7 @@ Moneta 1: [Przy Trafieniu] nakłada 3 [Spadek Mocy Ataku] następnej tury
 Moneta 1: [Przy Trafieniu] zyskuje 2 [Ochrona] następnej tury
 
 ### Cios bez Piątej Klepki
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -103,6 +106,7 @@ Moneta 1: [Trafienie Awersem] Nakłada 3 Paraliżu
 Moneta 1: podnosi Próg Przełamania o wartość 30% zadanych obrażeń
 
 ### Egzekucja
+Standard
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -138,6 +142,7 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] Wybuch Drżenia
 
 ### Capote
+Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -198,6 +203,7 @@ Moneta 1: [Przy Trafieniu] nakłada 3 Oparzenia na 5 losowych jednostek
 Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia], po czym zmniejsza Licznik [Drżenie] o 2; jeżeli [Wybuch Drżenia] Przełamał cel, nakłada +4 Licznika [Oparzenie] na 5 losowych jednostek
 
 ### Żal
+Walpurgisnacht - I
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -258,6 +264,7 @@ zmniejsza Licznik [Drżenie] o 1
 Moneta 1: [Koniec Ataku] zyskuje 3 [Spętanie] i 1 zwiększenia Mocy Uderzenia następnej tury.
 
 ### Elektryczny Wrzask
+Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -314,6 +321,7 @@ Moneta 1: [Przy Trafieniu] nakłada 1 [Paraliż]
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Rozerwanie]
 
 ### Pragnienie-Mircalla
+Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -410,6 +418,7 @@ Moneta 4: [Trafienie po Wygranym Starciu] uruchamia [Krwawienie] celu 1 + (Absol
 Moneta 4: [Przy Zabiciu] jeżeli zadane obrażenia przekroczyły pozostałe HP wroga, zadaje nadwyżkę jako obrażenia stałe, rozdzielane między wszystkich wrogów. (min. 1)
 
 ### Przeszłość na Przemiał
+Season 6: Zàng Huā Yín [Event]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -508,6 +517,7 @@ Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza
 Moneta 1: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2
 
 ### Ostrze Spowite Cieniem
+Season 7: Kumo no ito · oti on akA [Event]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -623,6 +633,7 @@ Moneta 4: [Moneta Niezniszczalna]
 Moneta 4: [Przy Trafieniu] Zwiększa Licznik [Krwawienie] celu o 2
 
 ### Dziura
+Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 

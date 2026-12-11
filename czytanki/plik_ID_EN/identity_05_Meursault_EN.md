@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -17,32 +18,33 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                               |           Sezon | Grzech wyróżniony | Tagi                                              | Słowa kluczowe  |
-| -------: | -------------------------------------- | --------------: | ----------------- | ------------------------------------------------- | --------------- |
-|        0 | LCB Sinner                             |               0 | Sloth             | Limbus Company, LCB                               | Tremor          |
-|       00 | Liu Assoc. South Section 6             |               0 | Lust              | Fixer, Liu Association                            | Burn            |
-|      000 | W Corp. L2 Cleanup Agent               |               0 | Envy              | W Corp.                                           | Charge, Rupture |
-|      000 | N Corp. Großhammer                     |               1 | Wrath             | N Corp., N Corp. Fanatic                          | Bleed           |
-|       00 | Rosespanner Workshop Fixer             |               2 | Gloom             | Fixer, Rosespanner Workshop                       | Tremor, Charge  |
-|      000 | R Corp. 4th Pack Rhino                 |               0 | Envy              | R Corp.                                           | Charge, Bleed   |
-|       00 | The Middle Little Brother              |               3 | Envy              | The Fingers, The Middle                           | Bleed           |
-|      000 | Blade Lineage Mentor                   |               3 | Pride             | Syndicate, Blade Lineage                          | Poise           |
-|       00 | Dead Rabbits Boss                      |               4 | Glut.             | Syndicate, The Dead Rabbits                       | Rupture         |
-|      000 | Dieci Assoc. South Section 4 Director  |               0 | Glut.             | Fixer, Dieci Association                          | Sinking         |
-|      000 | Cinq Assoc. West Section 3             |               5 | Pride             | Fixer, Cinq Association                           | Rupture, Poise  |
-|      000 | The Thumb East Capo IIII               |               6 | Sloth             | The Fingers, Capo IIII, The Thumb                 | Burn, Tremor    |
-|      000 | The Prince of La Manchaland            |               6 | Wrath             | Bloodfiend, Third Kindred, La Manchaland          | Bleed, Rupture  |
-|      000 | Lobotomy E.G.O:: Hornet 【Alteration】 | wydarzenie 9108 | Lust              | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.  | Burn, Bleed     |
-|      000 | The Ring Fauvist Student               |               7 | Gloom             | The Fingers, Student, The Ring, School of Fauvism | Bleed, Sinking  |
+| Rzadkość | Identity                               | Sezon                                      | Grzech wyróżniony | Tagi                                              | Słowa kluczowe  |
+| -------: | -------------------------------------- | ------------------------------------------ | ----------------- | ------------------------------------------------- | --------------- |
+|        0 | LCB Sinner                             | Standard                                   | Sloth             | Limbus Company, LCB                               | Tremor          |
+|       00 | Liu Assoc. South Section 6             | Standard                                   | Lust              | Fixer, Liu Association                            | Burn            |
+|      000 | W Corp. L2 Cleanup Agent               | Standard                                   | Envy              | W Corp.                                           | Charge, Rupture |
+|      000 | N Corp. Großhammer                     | Season 1: Orientation                      | Wrath             | N Corp., N Corp. Fanatic                          | Bleed           |
+|       00 | Rosespanner Workshop Fixer             | Season 2: Reminiscence                     | Gloom             | Fixer, Rosespanner Workshop                       | Tremor, Charge  |
+|      000 | R Corp. 4th Pack Rhino                 | Standard                                   | Envy              | R Corp.                                           | Charge, Bleed   |
+|       00 | The Middle Little Brother              | Season 3: Bon Voyage                       | Envy              | The Fingers, The Middle                           | Bleed           |
+|      000 | Blade Lineage Mentor                   | Season 3: Bon Voyage [Event]               | Pride             | Syndicate, Blade Lineage                          | Poise           |
+|       00 | Dead Rabbits Boss                      | Season 4: Clear All Cathy                  | Glut.             | Syndicate, The Dead Rabbits                       | Rupture         |
+|      000 | Dieci Assoc. South Section 4 Director  | Standard                                   | Glut.             | Fixer, Dieci Association                          | Sinking         |
+|      000 | Cinq Assoc. West Section 3             | Season 5: Oblivion                         | Pride             | Fixer, Cinq Association                           | Rupture, Poise  |
+|      000 | The Thumb East Capo IIII               | Season 6: Zàng Huā Yín                     | Sloth             | The Fingers, Capo IIII, The Thumb                 | Burn, Tremor    |
+|      000 | The Prince of La Manchaland            | Season 6: Zàng Huā Yín [Event]             | Wrath             | Bloodfiend, Third Kindred, La Manchaland          | Bleed, Rupture  |
+|      000 | Lobotomy E.G.O:: Hornet 【Alteration】 | Walpurgisnacht - VIII                      | Lust              | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.  | Burn, Bleed     |
+|      000 | The Ring Fauvist Student               | Season 7: Kumo no ito · oti on akA [Event] | Gloom             | The Fingers, Student, The Ring, School of Fauvism | Bleed, Sinking  |
 
 ## Profile
 
 ### 0 LCB Sinner — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 90 (+3,1 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -140,11 +142,12 @@ At less than 50% HP, gain 1 Protection at the start of the combat phase.
 - **Defeat Wail:** I implore you to revise the strategy.
 
 ### 00 Liu Assoc. South Section 6 — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -253,11 +256,12 @@ When attacked, inflict 1 Burn on a random enemy.
 - **Defeat Wail:** It’s alright. I’ve grasped the problem.
 
 ### 000 W Corp. L2 Cleanup Agent — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 79 (+2,73 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +4                                                 |
@@ -381,11 +385,12 @@ After losing a clash, gain +1 Charge Count. (Up 6 times, counted independently o
 - **Defeat Wail:** It’s a necessary step for familiarization.
 
 ### 000 N Corp. Großhammer — Meursault
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation                                     |
 | HP                        | 99 (+3,41 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -497,11 +502,12 @@ If the ally is an 'N Corp. Fanatic', also apply 1 Fanatic.
 - **Defeat Wail:** It is all… the fault of my weakness…
 
 ### 00 Rosespanner Workshop Fixer — Meursault
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 2                                                         |
+| Sezon                     | Season 2: Reminiscence                                    |
 | HP                        | 76 (+2,7 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -620,11 +626,12 @@ When recovering from Stagger, heal 5% of Max HP.
 - **Defeat Wail:** Things… have gotten complicated.
 
 ### 000 R Corp. 4th Pack Rhino — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 95 (+3 za poziom)                                         |
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                     |
 | Poziom obrony             | poziom +5                                                 |
@@ -757,11 +764,12 @@ At the end of the turn, 1 ally that has the highest Charge Count gains Max Speed
 - **Defeat Wail:** I lacked... combat experience... I will be sent back to the Hatchery, then...
 
 ### 00 The Middle Little Brother — Meursault
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage                                      |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -888,11 +896,12 @@ The 1 ally with the least SP heals 10 SP at Turn End if there is another ally fr
 - **Defeat Wail:** It is all right. Their crimes are now written in the Book of Vengeance... The Middle remembers. The family will now come to claim their vengeance.
 
 ### 000 Blade Lineage Mentor — Meursault
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage [Event]                              |
 | HP                        | 82 (+2,73 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -1121,11 +1130,12 @@ Combat Start: 1 ally that has the most [Poise] deals +15% damage on Critical Hit
 - **Defeat Wail:** I must have made a losing move. Thus I yield my flesh to another scar.
 
 ### 00 Dead Rabbits Boss — Meursault
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy                                 |
 | HP                        | 76 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -1251,11 +1261,12 @@ When 1 ally with the fastest Speed hits an enemy that has 3+ [Rupture], inflict 
 - **Defeat Wail:** Sometimes we end up losing time. ... This is fine. As long as there is some time remaining in our watch... we will be all right.
 
 ### 000 Dieci Assoc. South Section 4 Director — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -1385,11 +1396,12 @@ If the unit has [Insight], multiply the above Shield value by 1.5
 - **Defeat Wail:** We will gain new knowledge as a consequence of this defeat. Hone it to forge our next victory.
 
 ### 000 Cinq Assoc. West Section 3 — Meursault
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion                                        |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -1555,11 +1567,12 @@ The fastest ally, on Clash Win, gains 1 [Haste] next turn (2 times per turn)
 - **Defeat Wail:** Such defeat was not an expected outcome. However, as the reason for this defeat may be reviewed and analyzed, it can be said that this skirmish has yielded a net positive result.
 
 ### 000 The Thumb East Capo IIII — Meursault
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín                                    |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -1832,11 +1845,12 @@ When 1 ally with the fastest Speed uses a Skill that spends [Ammo], if their Spe
 - **Defeat Wail:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
 
 ### 000 The Prince of La Manchaland — Meursault
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 6                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                            |
 | HP                        | 88 (+3,05 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -2119,11 +2133,12 @@ For the turn, multiply the amount of [Bloodfeast] generated by 1.5 (2 times per 
 - **Defeat Wail:** ... Was that not enough blood...?! Nngh... Return to the shadows... we need only begin anew. It's... all the same, anyway.
 
 ### 000 Lobotomy E.G.O:: Hornet 【Alteration】 — Meursault
+Walpurgisnacht - VIII
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9108                                           |
+| Sezon                     | Walpurgisnacht - VIII                                     |
 | HP                        | 72 (+2,52 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -2372,11 +2387,12 @@ Apply the following effects for this turn (2 times per Encounter)
 - **Defeat Wail:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 The Ring Fauvist Student — Meursault
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |

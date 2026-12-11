@@ -7,6 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -22,34 +23,35 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                         |           Sezon | Grzech wyróżniony | Tagi                                       | Słowa kluczowe |
-| -------: | -------------------------------- | --------------: | ----------------- | ------------------------------------------ | -------------- |
-|        0 | LCB 수감자                       |               0 | 우울              | 림버스 컴퍼니, LCB                         | 침잠           |
-|       00 | 남부 세븐 협회 6과               |               0 | 우울              | 해결사, 세븐 협회                          | 파열           |
-|      000 | 검계 살수                        |               0 | 오만              | 조직, 검계                                 | 호흡           |
-|      000 | 개화 E.G.O:: 동백                |               2 | 나태              | 기술해방연합                               | 진동, 침잠     |
-|       00 | 어금니 사무소 해결사             |               2 | 나태              | 해결사, 어금니 사무소                      | 진동           |
-|      000 | W사 3등급 정리 요원              |               0 | 질투              | W사                                        | 충전, 파열     |
-|       00 | 피쿼드호 일등 항해사             |               3 | 오만              | 피쿼드호                                   | 출혈, 호흡     |
-|       00 | 남부 디에치 협회 4과             |               0 | 탐식              | 해결사, 디에치 협회                        | 침잠           |
-|      000 | 약지 점묘파 스튜던트             |               0 | 색욕              | 손가락, 스튜던트, 점묘파, 약지             | 출혈           |
-|      000 | 로보토미 E.G.O:: 엄숙한 애도     | wydarzenie 9104 | 우울              | 로보토미 본사, E.G.O 장비, L Corp.         | 침잠           |
-|       00 | LCE E.G.O:: 초롱                 |               5 | 탐식              | E.G.O 장비, 림버스 컴퍼니, LCE             | 파열           |
-|      000 | 남부 리우 협회 3과               |               0 | 나태              | 해결사, 리우 협회                          | 화상           |
-|      000 | N사 E.G.O:: 흉탄                 |               6 | 분노              | E.G.O 장비, N사                            | 출혈, 호흡     |
-|      000 | 흑수 - 오 필두                   |               6 | 나태              | 흑수, 흑수 필두, 가씨 가문, 흑수 - 오, H사 | 파열, 진동     |
-|      000 | 거미집 검지 아비                 |               7 | 탐식              | 손가락, 신탁 대행자, 검지, 거미집          | 침잠, 호흡     |
-|      000 | LCE E.G.O:: 차원찢개             |               7 | 오만              | E.G.O 장비, 림버스 컴퍼니, LCE             | 충전, 파열     |
-|      000 | 오트쿠튀르:: 르누아르 B3F 건조장 |               8 | 탐식              | 르누아르, 시지프                           | 충전, 진동     |
+| Rzadkość | Identity                         | Sezon                              | Grzech wyróżniony | Tagi                                       | Słowa kluczowe |
+| -------: | -------------------------------- | ---------------------------------- | ----------------- | ------------------------------------------ | -------------- |
+|        0 | LCB 수감자                       | Standard                           | 우울              | 림버스 컴퍼니, LCB                         | 침잠           |
+|       00 | 남부 세븐 협회 6과               | Standard                           | 우울              | 해결사, 세븐 협회                          | 파열           |
+|      000 | 검계 살수                        | Standard                           | 오만              | 조직, 검계                                 | 호흡           |
+|      000 | 개화 E.G.O:: 동백                | Season 2: Reminiscence             | 나태              | 기술해방연합                               | 진동, 침잠     |
+|       00 | 어금니 사무소 해결사             | Season 2: Reminiscence [Event]     | 나태              | 해결사, 어금니 사무소                      | 진동           |
+|      000 | W사 3등급 정리 요원              | Standard                           | 질투              | W사                                        | 충전, 파열     |
+|       00 | 피쿼드호 일등 항해사             | Season 3: Bon Voyage               | 오만              | 피쿼드호                                   | 출혈, 호흡     |
+|       00 | 남부 디에치 협회 4과             | Standard                           | 탐식              | 해결사, 디에치 협회                        | 침잠           |
+|      000 | 약지 점묘파 스튜던트             | Standard                           | 색욕              | 손가락, 스튜던트, 점묘파, 약지             | 출혈           |
+|      000 | 로보토미 E.G.O:: 엄숙한 애도     | Walpurgisnacht - IV                | 우울              | 로보토미 본사, E.G.O 장비, L Corp.         | 침잠           |
+|       00 | LCE E.G.O:: 초롱                 | Season 5: Oblivion [Event]         | 탐식              | E.G.O 장비, 림버스 컴퍼니, LCE             | 파열           |
+|      000 | 남부 리우 협회 3과               | Standard                           | 나태              | 해결사, 리우 협회                          | 화상           |
+|      000 | N사 E.G.O:: 흉탄                 | Season 6: Zàng Huā Yín             | 분노              | E.G.O 장비, N사                            | 출혈, 호흡     |
+|      000 | 흑수 - 오 필두                   | Season 6: Zàng Huā Yín [Event]     | 나태              | 흑수, 흑수 필두, 가씨 가문, 흑수 - 오, H사 | 파열, 진동     |
+|      000 | 거미집 검지 아비                 | Season 7: Kumo no ito · oti on akA | 탐식              | 손가락, 신탁 대행자, 검지, 거미집          | 침잠, 호흡     |
+|      000 | LCE E.G.O:: 차원찢개             | Season 7: Kumo no ito · oti on akA | 오만              | E.G.O 장비, 림버스 컴퍼니, LCE             | 충전, 파열     |
+|      000 | 오트쿠튀르:: 르누아르 B3F 건조장 | Season 8: Punctum                  | 탐식              | 르누아르, 시지프                           | 충전, 진동     |
 
 ## Profile
 
 ### 0 LCB 수감자 — 이상
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 0                                                |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 72 (+2,48 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
 | Poziom obrony             | poziom −2                                        |
@@ -144,11 +146,12 @@ Moneta 3: [적중시] 대상의 정신력이 0미만이면 다음 턴에 취약 
 - **전투 패배:** 아스라히, 바래지는구료…
 
 ### 00 남부 세븐 협회 6과 — 이상
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 5–6 / 5–7 / 5–8 / 5–8                            |
 | Poziom obrony             | poziom +2                                        |
@@ -251,11 +254,12 @@ Moneta 3: [적중시] 파열 1 부여
 - **전투 패배:** 다른 방법을 탐색해봐야겠소…
 
 ### 000 검계 살수 — 이상
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −4                                        |
@@ -365,11 +369,12 @@ Moneta 3: 크리티컬 피해량 +70%
 - **전투 패배:** 내 검은 만족할 만큼 베어냈소. 그러니 미련은 없지.
 
 ### 000 개화 E.G.O:: 동백 — 이상
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 2                                                |
+| Sezon                     | Season 2: Reminiscence                           |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −4                                        |
@@ -491,11 +496,12 @@ Moneta 3: [적중시] 자신의 진동 횟수가 10 이상이면, 피해량의 4
 - **전투 패배:** 여직 운이 좋았던 것 뿐이지… 그저, 지금껏 우리가 판 땅이 비옥했던 것 뿐…
 
 ### 00 어금니 사무소 해결사 — 이상
+Season 2: Reminiscence [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 2                                                |
+| Sezon                     | Season 2: Reminiscence [Event]                   |
 | HP                        | 73 (+2,51 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −2                                        |
@@ -617,11 +623,12 @@ Moneta 3: [적중시] 스킬 사용 시 진동 횟수를 소모했으면, 진동
 - **전투 패배:** 실수가 너무 많았나… 도움이 되지 못했군. 미안하오.
 
 ### 000 W사 3등급 정리 요원 — 이상
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 79 (+2,73 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −2                                        |
@@ -757,11 +764,12 @@ Moneta 3: [적 처치 시] 충전 역장 5 얻음
 - **전투 패배:** …이 보시오. 나는 이 일이 맞지 않는 것 같소. 나에 대한 평가가 잘못되지는 않았는지, 재고를…
 
 ### 00 피쿼드호 일등 항해사 — 이상
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 3                                                |
+| Sezon                     | Season 3: Bon Voyage                             |
 | HP                        | 69 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −3                                        |
@@ -878,11 +886,12 @@ Moneta 2: [크리티컬 적중 시] 출혈 횟수 6 증가
 - **전투 패배:** …선체에 파손된 부위가 너무 많소… 정박하고, 수리하세. …그리고 다시 호수로 떠나면 될 것이오.
 
 ### 00 남부 디에치 협회 4과 — 이상
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +3                                        |
@@ -1021,11 +1030,12 @@ Moneta 4: [적중시] [침잠] 횟수 3 증가
 - **전투 패배:** 실망을 했겠소. 아무래도 나의 공부가 부족한 것만 같소. 더욱 면학에 힘을 써야만…
 
 ### 000 약지 점묘파 스튜던트 — 이상
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 70 (+2,4 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −2                                        |
@@ -1188,11 +1198,12 @@ Moneta 4: [공격 종료시] 대상이 흐트러졌거나 사망했으면, 부�
 - **전투 패배:** 최악이오… 소재는 망가졌고, 영감은 이미 떠난지 오래지. 이리도 굴욕적인 기분은 참으로 오랜만이군…
 
 ### 000 로보토미 E.G.O:: 엄숙한 애도 — 이상
+Walpurgisnacht - IV
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | wydarzenie 9104                                  |
+| Sezon                     | Walpurgisnacht - IV                              |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom +2                                        |
@@ -1429,11 +1440,12 @@ Moneta 4: [적중시] 대상의 모든 [나비]만큼 우울 피해
 - **전투 패배:** 깨어진 거울 가운데에 죽어가는 나비를 보고 있소. 애도의 임무가 내게 있으나 정작 떠도는 나비를 피워내지 못하니, 애석할 따름이오.
 
 ### 00 LCE E.G.O:: 초롱 — 이상
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | 5                                                |
+| Sezon                     | Season 5: Oblivion [Event]                       |
 | HP                        | 73 (+2,51 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +0                                        |
@@ -1595,11 +1607,12 @@ Moneta 1: [적중시] [파열] 횟수 2 증가
 - **전투 패배:** 괜찮소. 실패라는 건 연구원에겐 그림자와 같이 따라붙는 것. 단 한 번의 성공을 할 수만 있다면 실패는 얼마든지 받아들일 수 있소.
 
 ### 000 남부 리우 협회 3과 — 이상
+Standard
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 0                                                |
+| Sezon                     | Standard                                         |
 | HP                        | 66 (+2,73 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                            |
 | Poziom obrony             | poziom +2                                        |
@@ -1759,11 +1772,12 @@ Moneta 2: [앞면 적중시] [화상] 1 부여
 - **전투 패배:** 아… 최근엔 너무 활자에만 기대었던가. 훈련의 양을 늘리는 것이 좋겠소. 이러다간 2과는 커녕, 다른 지역에 파견도 꿈꾸기 어려울테니…
 
 ### 000 N사 E.G.O:: 흉탄 — 이상
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín                           |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |
@@ -1975,11 +1989,12 @@ Moneta 1: [적중시] 자신의 [호흡] 횟수 2 증가
 - **전투 패배:** 쳇… 빨리 도망쳐야겠구료. 음, 마침 퇴각을 도울 자들이 도착했나. 자, 따라오게!
 
 ### 000 흑수 - 오 필두 — 이상
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 6                                                |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                   |
 | HP                        | 66 (+3,41 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +5                                        |
@@ -2259,11 +2274,12 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** …성과를 내지 못했는가. 이래서야 아씨의 이상에 다다르기 위해 몇 해가 필요할지 가늠이 서질 않는군.   군주의 수를 기다려야겠소. 당장은 이 앞을 달릴 엄두가 나지 않는구료.
 
 ### 000 거미집 검지 아비 — 이상
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA               |
 | HP                        | 66 (+3,03 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
 | Poziom obrony             | poziom +2                                        |
@@ -2696,11 +2712,12 @@ Moneta 9: [파괴되지 않고 적중시] 침잠 횟수 3 증가
 - **전투 패배:** 가끔… 이만, 땡을 쳐줬으면 하는데. 아무래도 딸아이는 그걸 잊은 것만도 같소. *(비프음)* 하. 퍽 고되지만… 아직 단말기의 울림은 멈추지 않았으니 나선을 만듦에 있어, 멈춤은 없는 것이겠지.
 
 ### 000 LCE E.G.O:: 차원찢개 — 이상
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 7                                                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA               |
 | HP                        | 60 (+3,03 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −2                                        |
@@ -2909,11 +2926,12 @@ Moneta 4: [적중시] 자신의 [충전] 위력이 5 이상이면, 이 코인 �
 - **전투 패배:** 기실… 막다른 골목이오.
 
 ### 000 오트쿠튀르:: 르누아르 B3F 건조장 — 이상
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | 8                                                |
+| Sezon                     | Season 8: Punctum                                |
 | HP                        | 82 (+2,82 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +2                                        |

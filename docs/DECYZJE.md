@@ -283,6 +283,27 @@ Polecenie właściciela po E-097 („Proste i jednoznaczne”):
   przeciwnym razie polska forma z nazwy jednostki, odmieniona. Wykonanie:
   zwrotka `K14`.
 
+### D-15 · 2026-12-11 · Pytania po E-117…E-120 zamknięte bez zmian
+
+Właściciel: „nic nie zmieniamy”. Zostaje stan obecny:
+
+- „Środkowy Palec” / „Środkowy” — obie formy, jak u Tłumacza (tag i nazwa
+  frakcji); bez ujednolicania;
+- pozostałe pozycje słownika bez formy Tłumacza (`847`) — bez nowej zwrotki;
+- RPG `D41410` — bez zmian;
+- tryb zbieracza „tylko zmiany” — nie powstaje; zbieracz zbiera całość;
+- 피바구니 → „Koszyki Krwi” (K23) zostaje;
+- wybory AI z `B05` / `K24` (sekcja „B05 / K24” słownika agentów) zostają.
+
+### D-16 · 2026-12-11 · Przydział w grze pod tytułem Identity i E.G.O w Czytankach
+
+Właściciel: pod tytułem każdego profilu w plikach `identity_*` i `ego_*` —
+przydział ID/EGO w grze, po angielsku: `Standard` (bez sezonu i wydarzenia),
+`Season 1: Orientation`, `Season 1: Orientation [Event]`, `Season 2:
+Reminiscence`…, `Walpurgisnacht - I`… Źródło: pole `season` i
+`additionalAttachment` w `StaticData` (`personality`, nowa tabela `ego`),
+nazwy sezonów z `SeasonTitle`; reguły w [CZYTANKI.md](CZYTANKI.md) (E-121).
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

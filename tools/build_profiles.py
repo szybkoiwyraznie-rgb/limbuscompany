@@ -63,6 +63,48 @@ def season(value: object) -> str:
     return "—" if value is None else str(value)
 
 
+ROMAN = ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I"))
+
+
+def roman(value: int) -> str:
+    out = ""
+    for amount, digits in ROMAN:
+        while value >= amount:
+            out, value = out + digits, value - amount
+    return out
+
+
+def season_titles(texts: Texts) -> dict[str, str]:
+    """``SeasonTitle`` ids → names, always from the English table (the game shows them in English)."""
+    source = Texts(texts.snapshot, "en") if "en" in texts.snapshot.files else texts
+    return {k: one_line(to_markdown(v.get("content"))) for k, v in source.by_id("SeasonTitle", exact=False).items()}
+
+
+def season_label(row: dict, titles: dict[str, str]) -> str:
+    """In-game assignment of an Identity/E.G.O (E-121), e.g. ``Season 2: Reminiscence [Event]``.
+
+    ``season`` 0 = Standard (also when the field is missing: the client reads it as 0),
+    1–899 = Season N (``additionalAttachment: EVENT`` → ``[Event]``), 8000 = collaboration,
+    9101–9199 = Walpurgisnacht N (Roman numeral). Names come from ``SeasonTitle``; titles written
+    in capitals are shown in title case, as on the game's Limbus Pass banners.
+    """
+    value = row.get("season") or 0
+    if not isinstance(value, int):
+        return str(value)
+    if value == 0:
+        return "Standard"
+    if 9100 < value < 9200:
+        return f"Walpurgisnacht - {roman(value - 9100)}"
+    if value == 8000:
+        name = titles.get("season_8000_collaboration", "Collaboration - Limited")
+        return name.title() if name.isupper() else name
+    name = titles.get(f"season_title_{value}", "")
+    if name.isupper():
+        name = name.title()
+    label = f"Season {value}: {name}" if name else f"Season {value}"
+    return label + (" [Event]" if row.get("additionalAttachment") == "EVENT" else "")
+
+
 def resist_name(value: float, names: dict[str, str] | None = None) -> str:
     return next(((names or {}).get(key) or name for threshold, key, name in RESIST if value >= threshold), "?")
 
@@ -109,6 +151,7 @@ class Library:
         self.sins = {k: one_line(to_markdown(v.get("name"))) for k, v in texts.by_id("AttributeText").items()}
         self.ui = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("BattleUIText").items()}
         self.resists = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("ResistText").items()}
+        self.season_titles = season_titles(texts)
         # przynależność: kod ``associationList`` → nazwa z ``UnitKeyword_<KOD>`` (E-101)
         self.associations = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("UnitKeyword").items()}
         self.voices: dict[int, list[dict]] = {}
@@ -121,6 +164,9 @@ class Library:
 
     def kw(self, text: object) -> str:
         return to_markdown(text, self.texts.keywords)
+
+    def season(self, row: dict) -> str:
+        return season_label(row, self.season_titles)
 
     def sin(self, key: object) -> str:
         return self.sins.get(str(key), str(key).title() if key else "—")
@@ -206,7 +252,7 @@ class Library:
     def profile(self, pid: int, out: list[str]) -> None:
         row = self.personalities[pid]
         title, name = self.identity_name(pid)
-        out += [f"### {RANK.get(row.get('rank'), '?')} {title} — {name}", ""]
+        out += [f"### {RANK.get(row.get('rank'), '?')} {title} — {name}", self.season(row), ""]
         # Pole `desc` w Personalities to tylko licznik („Druga Tożsamość Ryōshū”);
         # pomijane na prośbę Właściciela (E-115).
         hp = row.get("hp", {}) or {}
@@ -216,7 +262,7 @@ class Library:
         stagger = " / ".join(f"{v}%" for v in (row.get("breakSection", {}) or {}).get("sectionList", []))
         params = [
             ("Rzadkość", RANK.get(row.get("rank"), str(row.get("rank")))),
-            ("Sezon", season(row.get("season"))),
+            ("Sezon", self.season(row)),
             ("HP", f"{number(hp.get('defaultStat', '—'))} (+{number(hp.get('incrementByLevel', '—'))} za poziom)"),
             ("Szybkość (ulepszenia 1–4)", speeds or "—"),
             ("Poziom obrony", f"poziom {signed(row.get('defCorrection'))}"),
@@ -263,6 +309,8 @@ class Library:
                "- **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których "
                "coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.",
                "- **Poziom ataku/obrony** to korekta względem poziomu postaci.",
+               "- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, "
+               "`Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.",
                "- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); "
                "warunki niektórych umiejętności i pasywek odwołują się do nich.",
                f"- **Odporności**: mnożnik obrażeń danego typu (×2 = {resist_name(2.0, self.resists)}, "
@@ -273,11 +321,11 @@ class Library:
             out += ["## Akta więźnia", "", "\n".join("> " + l if l.strip() else ">"
                                                      for l in to_markdown(intro["description"]).splitlines()), ""]
         out += ["## Katalog Identity", "", "| Rzadkość | Identity | Sezon | Grzech wyróżniony | Tagi | Słowa kluczowe |",
-                "|---:|---|---:|---|---|---|"]
+                "|---:|---|---|---|---|---|"]
         for pid in ids:
             row = self.personalities[pid]
             title, _ = self.identity_name(pid)
-            out.append(f"| {RANK.get(row.get('rank'), '?')} | {title} | {season(row.get('season'))} | "
+            out.append(f"| {RANK.get(row.get('rank'), '?')} | {title} | {self.season(row)} | "
                        f"{self.sin(row.get('uniqueAttribute'))} | {self.tags(row)} | "
                        f"{', '.join(self.texts.keywords.get(k, k) for k in row.get('skillKeywordList', [])) or '—'} |")
         out += ["", "## Profile", ""]

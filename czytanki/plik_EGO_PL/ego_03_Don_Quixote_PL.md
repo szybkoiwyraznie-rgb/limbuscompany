@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -28,6 +29,7 @@
 ## Karty
 
 ### La Sangre de Sancho
+Standard
 
 *Podstawowe E.G.O Don Quixote*
 
@@ -57,6 +59,7 @@ Moneta 1: [Przy Trafieniu] nakłada 8 [Krwawienie]
 Moneta 1: [Przy Trafieniu] Odzyskuje HP równe 50% zadanych obrażeń
 
 ### Wodny Pęcherz
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -106,6 +109,7 @@ Moneta 1: [Przy Trafieniu] nakłada 10 [Zatonięcie]
 Moneta 1: jeżeli cel NIE jest Przełamany, w Niskim Moralu ani w Panice, zadaje dodatkowe obrażenia równe 50% zadanych obrażeń
 
 ### Słup Telegraficzny
+Standard
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -142,6 +146,7 @@ Moneta 1: [Trafienie Awersem] daje wszystkim sojusznikom +10 Licznika [Ładunek]
 Moneta 1: [Koniec Ataku] daje wszystkim sojusznikom 5 [Wrażliwość], 10 [Rozerwanie] i +12 Licznika [Ładunek]
 
 ### Dożywotni Gulasz
+Season 1: Orientation [Event]
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -211,6 +216,7 @@ Moneta 1: [Przy Trafieniu] nakłada +4 Licznika [Oparzenie]
 Moneta 1: [Przy Trafieniu] nakłada +4 Licznika [Krwawienie]
 
 ### Kamień Życzeń
+Standard
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -260,6 +266,7 @@ Moneta 1: [Trafienie Rewersem] wyzwala [Wybuch Drżenia]
 Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]; następnie zmniejsza Licznik [Drżenie] celu o 2
 
 ### Elektryczny Wrzask
+Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -318,6 +325,7 @@ Atakuje losowy cel
 Moneta 1: [Przy Zabiciu] zyskuje +3 Licznika [Ładunek]
 
 ### Pragnienie-Mircalla
+Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -418,6 +426,7 @@ Moneta 2: [Trafienie po Wygranym Starciu] nakłada [Spragniona Róża] proporcjo
 Moneta 2: [Trafienie po Wygranym Starciu] leczy 50% zadanych obrażeń HP (maks. 10)
 
 ### Czerwony Arkusz
+Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -469,6 +478,7 @@ Moneta 2: [Przy Trafieniu] nakłada ([Spleciony Talizman Klątwy] celu / 2) [Roz
 Moneta 2: [Przy Trafieniu] nakłada +([Spleciony Talizman Klątwy] celu / 3) Licznika [Rozerwanie] (maks. 2, zaokrąglone w dół)
 
 ### W Imię Miłości i Nienawiści
+Walpurgisnacht - VI
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 
@@ -590,6 +600,7 @@ Moneta 2: [Przy Trafieniu] nakłada ([Ładunek] - 1) [Zatonięcie] (maks. 4)
 Moneta 2: - jeżeli ta jednostka ma [Transformacja Wsteczna - Odwrócona], nakłada +1 Licznika [Zatonięcie]
 
 ### Ja pokażę nożyce, a ty?
+Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Don Quixote*
 

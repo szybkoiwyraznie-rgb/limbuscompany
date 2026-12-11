@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,34 +24,36 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                       |           Sezon | Grzech wyróżniony | Tagi                                               | Słowa kluczowe               |
-| -------: | ---------------------------------------------- | --------------: | ----------------- | -------------------------------------------------- | ---------------------------- |
-|        0 | Grzesznik LCB                                  |               0 | Przygnębienie     | Limbus Company, LCB                                | Rozerwanie                   |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu         |               0 | Gniew             | Fikserzy, Stowarzyszenie Liu                       | Oparzenie                    |
-|      000 | Zastępca kierownika pierwszej klasy G Corp.    |               1 | Obżar.            | G Corp.                                            | Rozerwanie                   |
-|       00 | Pomoc kuchenna R.P.M.                          |               1 | Żądza             | Syndykat, Zaułki, R.P.M.                           | Krwawienie                   |
-|       00 | Fikser Warsztatu Różany Klucz                  |               2 | Obżar.            | Fikserzy, Warsztat Różany Klucz                    | Ładunek, Drżenie, Rozerwanie |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        |               0 | Lenistwo          | Fikserzy, Stowarzyszenie Zwei                      | —                            |
-|      000 | Zastępca kapitana Piratów Dwóch Haków          |               3 | Żądza             | Syndykat, Piraci Dwóch Haków                       | Oddech, Krwawienie           |
-|       00 | Wicedowódca Klanu Kurokumo                     |               3 | Żądza             | Syndykat, Klan Kurokumo                            | Krwawienie                   |
-|      000 | Dziedzic Rodu Edgarów                          |               4 | Przygnębienie     | Ród Edgarów                                        | Zatonięcie                   |
-|      000 | Proboszcz La Manchalandu                       |               5 | Przygnębienie     | Krwiopijca, Trzeci krewniak, La Manchaland         | Krwawienie, Rozerwanie       |
-|      000 | Ocalały z Biura Ognista Pięść                  |               5 | Żądza             | Fikserzy, Biuro Ognista Pięść                      | Oparzenie                    |
-|      000 | Wataha Heishou - Gałąź Si                      |               6 | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź Si, H Corp. | Rozerwanie, Oddech           |
-|      000 | Capitano Nocnych Szydeł                        | wydarzenie 9107 | Lenistwo          | Syndykat, Nocne szydło                             | Drżenie, Krwawienie          |
-|      000 | Lobotomy E.G.O:: Lamp                          |               7 | Przygnębienie     | Sprzęt E.G.O, Limbus Company, LCE                  | Zatonięcie, Oparzenie        |
-|      000 | LCE E.G.O:: AEDD                               |               7 | Zazdrość          | Sprzęt E.G.O, Limbus Company, LCE                  | Ładunek, Rozerwanie          |
-|      000 | Szef Biura Jutrzenka                           | wydarzenie 9109 | Gniew             | Fikserzy, Biuro Jutrzenka                          | Oparzenie, Drżenie           |
-|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek |               8 | Obżar.            | Le Rouge, Sisyphe                                  | Krwawienie, Ładunek          |
+| Rzadkość | Identity                                       | Sezon                                      | Grzech wyróżniony | Tagi                                       | Słowa kluczowe               |
+| -------: | ---------------------------------------------- | ------------------------------------------ | ----------------- | ------------------------------------------ | ---------------------------- |
+|        0 | Grzesznik LCB                                  | Standard                                   | Przygnębienie     | Limbus Company, LCB                        | Rozerwanie                   |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu         | Standard                                   | Gniew             | Fikserzy, Stowarzyszenie Liu               | Oparzenie                    |
+|      000 | Zastępca kierownika pierwszej klasy G Corp.    | Season 1: Orientation                      | Obżar.            | G Corp.                                    | Rozerwanie                   |
+|       00 | Pomoc kuchenna R.P.M.                          | Season 1: Orientation [Event]              | Żądza             | Syndykat, Zaułki, R.P.M.                   | Krwawienie                   |
+|       00 | Fikser Warsztatu Różany Klucz                  | Season 2: Reminiscence                     | Obżar.            | Fikserzy, Warsztat Różany Klucz            | Ładunek, Drżenie, Rozerwanie |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        | Standard                                   | Lenistwo          | Fikserzy, Stowarzyszenie Zwei              | —                            |
+|      000 | Zastępca kapitana Piratów Dwóch Haków          | Season 3: Bon Voyage                       | Żądza             | Syndykat, Piraci Dwóch Haków               | Oddech, Krwawienie           |
+|       00 | Wicedowódca Klanu Kurokumo                     | Season 3: Bon Voyage [Event]               | Żądza             | Syndykat, Klan Kurokumo                    | Krwawienie                   |
+|      000 | Dziedzic Rodu Edgarów                          | Season 4: Clear All Cathy                  | Przygnębienie     | Ród Edgarów                                | Zatonięcie                   |
+|      000 | Proboszcz La Manchalandu                       | Season 5: Oblivion                         | Przygnębienie     | Krwiopijca, Trzeci krewniak, La Manchaland | Krwawienie, Rozerwanie       |
+|      000 | Ocalały z Biura Ognista Pięść                  | Season 5: Oblivion                         | Żądza             | Fikserzy, Biuro Ognista Pięść              | Oparzenie                    |
+|      000 | Wataha Heishou - Gałąź Si                      | Season 6: Zàng Huā Yín                     | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź Si, | Rozerwanie, Oddech           |
+|          |                                                |                                            |                   |   H Corp.                                  |                              |
+|      000 | Capitano Nocnych Szydeł                        | Walpurgisnacht - VII                       | Lenistwo          | Syndykat, Nocne szydło                     | Drżenie, Krwawienie          |
+|      000 | Lobotomy E.G.O:: Lamp                          | Season 7: Kumo no ito · oti on akA         | Przygnębienie     | Sprzęt E.G.O, Limbus Company, LCE          | Zatonięcie, Oparzenie        |
+|      000 | LCE E.G.O:: AEDD                               | Season 7: Kumo no ito · oti on akA [Event] | Zazdrość          | Sprzęt E.G.O, Limbus Company, LCE          | Ładunek, Rozerwanie          |
+|      000 | Szef Biura Jutrzenka                           | Walpurgisnacht - IX                        | Gniew             | Fikserzy, Biuro Jutrzenka                  | Oparzenie, Drżenie           |
+|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek | Season 8: Punctum                          | Obżar.            | Le Rouge, Sisyphe                          | Krwawienie, Ładunek          |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Gregor
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 72 (+2,48 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -147,11 +150,12 @@ Na początku fazy walki 1 Sojusznik z najniższym HP odzyskuje 5 HP
 - **Porażka:** Przepraszam. Dziś jakoś nie mogłem się skupić. Bywają takie dni, nie?
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Liu — Gregor
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 63 (+2,17 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -266,11 +270,12 @@ Monety od 3. włącznie nakładają 1 Oparzenia przy trafieniu
 - **Porażka:** Coś dziś nie chce zapłonąć…
 
 ### 000 Zastępca kierownika pierwszej klasy G Corp. — Gregor
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -378,11 +383,12 @@ Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
 - **Porażka:** Więc… tak wygląda wojna. Nie nadawałem się.
 
 ### 00 Pomoc kuchenna R.P.M. — Gregor
+Season 1: Orientation [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation [Event]                                         |
 | HP                        | 76 (+2,7 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -489,11 +495,12 @@ Zwiększa leczenie pasywki „Improwizacja w kuchni” Szef Kuchni Ryōshū R.B.
 - **Porażka:** Ugh… To pewnie było niesmaczne mięso.
 
 ### 00 Fikser Warsztatu Różany Klucz — Gregor
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence                                                |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -608,11 +615,12 @@ Nakłada +1 Rozerwania na cele posiadające [Drżenie]
 - **Porażka:** Ech, psiakość… Smar w ręce nie chciał chwycić… Trochę skrzypiała.
 
 ### 000 Południowa Sekcja 4 Stowarzyszenia Zwei — Gregor
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 90 (+3 za poziom)                                                     |
 | Szybkość (ulepszenia 1–4) | 3–7 / 4–7 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -735,11 +743,12 @@ Jeżeli 1 Sojusznik z najwyższym Maks. HP jest celem 2 lub więcej ataków, zys
 - **Porażka:** Sss… Misja nieudana… Tsk. Zapłaty nie będzie… Przyjdzie mi przy okazji rzucić palenie na siłę.
 
 ### 000 Zastępca kapitana Piratów Dwóch Haków — Gregor
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 3                                                                     |
+| Sezon                     | Season 3: Bon Voyage                                                  |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −3                                                             |
@@ -878,11 +887,12 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 - **Porażka:** Ha… Wszystko zapamiętałem. Twarze, imiona… Jak wkroczy Starsza Siostra, będzie po was.
 
 ### 00 Wicedowódca Klanu Kurokumo — Gregor
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 3                                                                     |
+| Sezon                     | Season 3: Bon Voyage [Event]                                          |
 | HP                        | 76 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -1011,11 +1021,12 @@ Gdy 1 Sojusznik z najniższą Szybkością trafi wroga z 7+ [Krwawienie], nakła
 - **Porażka:** …Nasz oddział. Dziś nikt nie je. Wszyscy do biura i czekać. Dziś wyduszę z was krew do ostatniej kropli…!
 
 ### 000 Dziedzic Rodu Edgarów — Gregor
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 4                                                                     |
+| Sezon                     | Season 4: Clear All Cathy                                             |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -1151,11 +1162,12 @@ Na początku walki 1 Sojusznik z najniższą Poczytalnością traci 5 Poczytalno
 - **Porażka:** Widać to jeszcze nie był ten czas.
 
 ### 000 Proboszcz La Manchalandu — Gregor
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion                                                    |
 | HP                        | 108 (+3,41 za poziom)                                                 |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -1353,11 +1365,12 @@ W tym spotkaniu, gdy otrzymuje obrażenia sprowadzające HP do 0, nie otrzymuje 
 - **Porażka:** Not only did I defy my Father... I sought blood... This failure is the humiliation I deserve.
 
 ### 000 Ocalały z Biura Ognista Pięść — Gregor
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion                                                    |
 | HP                        | 82 (+2,95 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -1518,11 +1531,12 @@ Przy 1+ [Paliwo Dystryktu 12] lub [Przegrzane Paliwo], gdy Przełamuje albo poko
 - **Porażka:** ... I'll leave nothing but ashes next time. I won't leave even a drop of blood for you to lap on.
 
 ### 000 Wataha Heishou - Gałąź Si — Gregor
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín                                                |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1675,11 +1689,12 @@ Jeżeli ginie w tym spotkaniu: każdej tury na początku walki nakłada 2 [Oddec
 - **Porażka:** Gonna have to keep things low-key for a while. Failing such an easy mission... guess I'll be sticking with this lord for a bit, huh?
 
 ### 000 Capitano Nocnych Szydeł — Gregor
+Walpurgisnacht - VII
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9107                                                       |
+| Sezon                     | Walpurgisnacht - VII                                                  |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–4 / 2–5 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1913,11 +1928,12 @@ Na koniec ataku podstawową Umiejętnością sojusznika, jeżeli wróg (Rdzeń) 
 - **Porażka:** The Library, the Backstreets... It was pointless to think about escape routes. *shaky breath* Trying to outrun the Purge... couldn't cheat death... in the end.
 
 ### 000 Lobotomy E.G.O:: Lamp — Gregor
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 86 (+3,14 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–6 / 1–5 / 1–4 / 1–4                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -2163,11 +2179,12 @@ Na koniec tury stosuje poniższe efekty na sojusznika z najwcześniejszą kolejn
 - **Porażka:** Hah... I see. There never was any beast... in this forest...
 
 ### 000 LCE E.G.O:: AEDD — Gregor
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                            |
 | HP                        | 86 (+3,14 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -2450,11 +2467,12 @@ Na koniec tury 3 sojuszników z najwcześniejszą kolejnością Przydziału każ
 - **Porażka:** Wrath is but a hideous emotion, nothing more. Still... emotional fluctuations may inevitably occur in such recreations of the past. *puff*
 
 ### 000 Szef Biura Jutrzenka — Gregor
+Walpurgisnacht - IX
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9109                                                       |
+| Sezon                     | Walpurgisnacht - IX                                                   |
 | HP                        | 85 (+3,1 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +4                                                             |
@@ -2795,11 +2813,12 @@ Jeżeli Biuro Jutrzenka Fikser Sinclair jest na polu bitwy, przy trafieniu dodat
 - **Porażka:** I always knew... it would end this way. I've no attachment to life, but... I'm simply worried about the kid's future...
 
 ### 000 Haute Couture:: Le Rouge B2F Kłębowisko Kłębek — Gregor
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 8                                                                     |
+| Sezon                     | Season 8: Punctum                                                     |
 | HP                        | 80 (+3,2 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +3                                                             |

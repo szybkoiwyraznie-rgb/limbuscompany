@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -27,6 +28,7 @@
 ## Karty
 
 ### Gałąź Drzewa Poznania
+Standard
 
 *Podstawowy Sprzęt E.G.O Sinclair*
 
@@ -49,6 +51,7 @@ Moneta 1: [Trafienie Awersem] traci 10 SP. następnej tury zyskuje 1 [Wzrost Moc
 Moneta 1: [Trafienie Rewersem] zyskuje 10 SP. następnej tury zyskuje 1 [Ochrona]
 
 ### Nadchodzący Dzień
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -95,6 +98,7 @@ Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 10 [Krwawienie]
 Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 3 [Wzrost Mocy Ataku]
 
 ### Dożywotni Gulasz
+Season 1: Orientation [Event]
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -177,6 +181,7 @@ Moneta 1: [Przy Trafieniu] nakłada +2 Licznika [Oparzenie]
 Moneta 1: [Trafienie bez Pęknięcia] jeżeli zużyto zasób E.G.O przez efekt tej Umiejętności, zadaje obrażenia Żądzy równe 50% końcowych obrażeń tej Monety
 
 ### Latarnia
+Standard
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -223,6 +228,7 @@ Moneta 1: [Przy Trafieniu] nakłada 5 [Spadek Poziomu Obrony]
 Moneta 1: [Przy Trafieniu] leczy własne HP o 50% zadanych obrażeń
 
 ### 9:2
+Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -272,6 +278,7 @@ Moneta 1: [Przy Trafieniu] nakłada 4 Oparzenia
 Moneta 1: [Trafienie Rewersem] jeżeli cel ma 10+ [Oparzenie], następnej tury nakłada 2 Kruchości Żądzy
 
 ### Głuche Zawodzenie
+Standard
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -332,6 +339,7 @@ Moneta 1: - przy 4+ (najwyższym Rezonansie Absolutnym Przygnębienia) powyższe
 Moneta 1: - przy Rezonansie Przygnębienia 4+ dodatkowo nakłada na siebie Tarczę równą 10% Maks. HP tej jednostki
 
 ### Gwóźdź Klątwy
+Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -398,6 +406,7 @@ Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spętanie] (1 raz na 
 Moneta 2: [Trafienie Rewersem] następnej tury nakłada 2 [Spadek Poziomu Obrony] (1 raz na turę)
 
 ### Łzy Skażonej Krwi
+Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
@@ -483,6 +492,7 @@ Moneta 2: [Przy Trafieniu] jeżeli aktualne HP tej jednostki jest poniżej 30% M
 Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawać +20% obrażeń tą Monetą (1 raz na turę)
 
 ### Harmony
+Walpurgisnacht - VIII
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 

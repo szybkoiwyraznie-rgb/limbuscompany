@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,35 +24,37 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                  |           Sezon | Grzech wyróżniony | Tagi                                                                 | Słowa kluczowe                  |
-| -------: | ----------------------------------------- | --------------: | ----------------- | -------------------------------------------------------------------- | ------------------------------- |
-|        0 | Grzesznik LCB                             |               0 | Zazdrość          | Limbus Company, LCB                                                  | Drżenie                         |
-|       00 | Południowa Sekcja 5 Stowarzyszenia Shi    |               0 | Żądza             | Fikserzy, Stowarzyszenie Shi                                         | Oddech                          |
-|      000 | Zespół Królików 4. Stada R Corp.          |               0 | Gniew             | R Corp.                                                              | Ładunek, Krwawienie, Rozerwanie |
-|       00 | Mały Młot N Corp.                         |               1 | Gniew             | N Corp., Fanatyk N Corp.                                             | Krwawienie                      |
-|      000 | Lobotomy E.G.O:: Ślepy Deszcz             |               2 | Zazdrość          | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki                             | Zatonięcie, Rozerwanie          |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Seven  |               0 | Obżar.            | Fikserzy, Stowarzyszenie Seven                                       | Rozerwanie                      |
-|      000 | Harpunnik Pequoda                         |               3 | Zazdrość          | Pequod                                                               | Oddech, Krwawienie              |
-|      000 | Południowa Sekcja 3 Stowarzyszenia Öufi   |               — | Zazdrość          | Fikserzy, Stowarzyszenie Öufi                                        | Drżenie                         |
-|       00 | Fikser Biura MultiCrack                   |               4 | Zazdrość          | Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack                    | Ładunek                         |
-|      000 | Wild Hunt                                 |               4 | Zazdrość          | Wild Hunt, Wuthering Heights                                         | Zatonięcie                      |
-|      000 | Fikser Biura Kropka                       | wydarzenie 9105 | Przygnębienie     | Fikserzy, Biuro Kropka                                               | Oddech                          |
-|      000 | Wakashu Klanu Kurokumo                    |               5 | Gniew             | Syndykat, Klan Kurokumo                                              | Krwawienie                      |
-|      000 | Agent porządkowy 4. poziomu W Corp. - CCA |               6 | Obżar.            | W Corp.                                                              | Ładunek, Rozerwanie             |
-|      000 | Wataha Heishou - Przodownik Gałęzi You    |               6 | Gniew             | Wataha Heishou, Przodownik Watahy Heishou, H Corp., Wataha Heishou - | Rozerwanie, Oparzenie           |
-|          |                                           |                 |                   |   Gałąź You                                                          |                                 |
-|      000 | Starszy Brat Środkowego Palca             |               7 | Zazdrość          | Palce, Środkowy Palec                                                | Krwawienie, Oparzenie           |
-|      000 | Dom Pająków: Uczeń z Kciuka               |               7 | Gniew             | Palce, Kciuk, Dom Pająków                                            | Drżenie, Oparzenie              |
-|      000 | Haute Couture:: Król Szycia Le Rouge      |               8 | Żądza             | Le Rouge, Sisyphe                                                    | Krwawienie, Ładunek             |
+| Rzadkość | Identity                                  | Sezon                                      | Grzech wyróżniony | Tagi                                         | Słowa kluczowe                  |
+| -------: | ----------------------------------------- | ------------------------------------------ | ----------------- | -------------------------------------------- | ------------------------------- |
+|        0 | Grzesznik LCB                             | Standard                                   | Zazdrość          | Limbus Company, LCB                          | Drżenie                         |
+|       00 | Południowa Sekcja 5 Stowarzyszenia Shi    | Standard                                   | Żądza             | Fikserzy, Stowarzyszenie Shi                 | Oddech                          |
+|      000 | Zespół Królików 4. Stada R Corp.          | Standard                                   | Gniew             | R Corp.                                      | Ładunek, Krwawienie, Rozerwanie |
+|       00 | Mały Młot N Corp.                         | Season 1: Orientation                      | Gniew             | N Corp., Fanatyk N Corp.                     | Krwawienie                      |
+|      000 | Lobotomy E.G.O:: Ślepy Deszcz             | Season 2: Reminiscence                     | Zazdrość          | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki     | Zatonięcie, Rozerwanie          |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Seven  | Standard                                   | Obżar.            | Fikserzy, Stowarzyszenie Seven               | Rozerwanie                      |
+|      000 | Harpunnik Pequoda                         | Season 3: Bon Voyage                       | Zazdrość          | Pequod                                       | Oddech, Krwawienie              |
+|      000 | Południowa Sekcja 3 Stowarzyszenia Öufi   | Standard                                   | Zazdrość          | Fikserzy, Stowarzyszenie Öufi                | Drżenie                         |
+|       00 | Fikser Biura MultiCrack                   | Season 4: Clear All Cathy [Event]          | Zazdrość          | Fikserzy, Mechaniczny Amalgamat, Biuro       | Ładunek                         |
+|          |                                           |                                            |                   |   MultiCrack                                 |                                 |
+|      000 | Wild Hunt                                 | Season 4: Clear All Cathy                  | Zazdrość          | Wild Hunt, Wuthering Heights                 | Zatonięcie                      |
+|      000 | Fikser Biura Kropka                       | Walpurgisnacht - V                         | Przygnębienie     | Fikserzy, Biuro Kropka                       | Oddech                          |
+|      000 | Wakashu Klanu Kurokumo                    | Season 5: Oblivion [Event]                 | Gniew             | Syndykat, Klan Kurokumo                      | Krwawienie                      |
+|      000 | Agent porządkowy 4. poziomu W Corp. - CCA | Season 6: Zàng Huā Yín [Event]             | Obżar.            | W Corp.                                      | Ładunek, Rozerwanie             |
+|      000 | Wataha Heishou - Przodownik Gałęzi You    | Season 6: Zàng Huā Yín                     | Gniew             | Wataha Heishou, Przodownik Watahy Heishou, H | Rozerwanie, Oparzenie           |
+|          |                                           |                                            |                   |   Corp., Wataha Heishou - Gałąź You          |                                 |
+|      000 | Starszy Brat Środkowego Palca             | Season 7: Kumo no ito · oti on akA [Event] | Zazdrość          | Palce, Środkowy Palec                        | Krwawienie, Oparzenie           |
+|      000 | Dom Pająków: Uczeń z Kciuka               | Season 7: Kumo no ito · oti on akA         | Gniew             | Palce, Kciuk, Dom Pająków                    | Drżenie, Oparzenie              |
+|      000 | Haute Couture:: Król Szycia Le Rouge      | Season 8: Punctum                          | Żądza             | Le Rouge, Sisyphe                            | Krwawienie, Ładunek             |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 78 (+2,69 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -141,11 +144,12 @@ Jeżeli cel ma wyższe Maks. HP niż ta jednostka, zadaje +10% obrażeń
 - **Porażka:** Cholera, ale mnie to wkurza! Kolego, chyba na tym nie skończymy, co?
 
 ### 00 Południowa Sekcja 5 Stowarzyszenia Shi — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -248,11 +252,12 @@ Gdy w tej turze otrzyma obrażenia od ataku, zadaje +10% obrażeń.
 - **Porażka:** Moje ostrze jeszcze nie skończyło! Kolego, idziemy jeszcze raz!
 
 ### 000 Zespół Królików 4. Stada R Corp. — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −4                                                             |
@@ -373,11 +378,12 @@ Zawsze aktywne: na początku etapu, zyskuje +3 Amunicji.
 - **Porażka:** Nie ma czasu na odpoczynek. Wracamy od razu!
 
 ### 00 Mały Młot N Corp. — Heathcliff
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 76 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -484,11 +490,12 @@ jeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyk
 - **Porażka:** Nie, nie! J-jak tak wrócę… Ugh!
 
 ### 000 Lobotomy E.G.O:: Ślepy Deszcz — Heathcliff
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence                                                |
 | HP                        | 86 (+2,96 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–5 / 3–5 / 3–5                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -613,11 +620,12 @@ Przy trafieniu zyskuje 1 Wzrostu Obrażeń Uderzenia w następnej turze (maks. 3
 - **Porażka:** Tsk… Znowu nie wyszło. Wyrzucisz mnie?
 
 ### 00 Południowa Sekcja 4 Stowarzyszenia Seven — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 76 (+2,7 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -745,11 +753,12 @@ Jeżeli takim sojusznikiem jest Fikser Stowarzyszenia Seven, powyższy efekt nak
 - **Porażka:** Nie myślałem, że polegniemy przy rozliczeniu… Nie taki wniosek miałem w głowie.
 
 ### 000 Harpunnik Pequoda — Heathcliff
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 3                                                                     |
+| Sezon                     | Season 3: Bon Voyage                                                  |
 | HP                        | 99 (+3,41 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -893,11 +902,12 @@ Zadaje więcej obrażeń w zależności od brakującego HP.
 - **Porażka:** Trumnę, trzeba zbić. … Odeślij mnie. Włóż do trumny. Choć ciało. Do Cathy. Kiedyś…
 
 ### 000 Południowa Sekcja 3 Stowarzyszenia Öufi — Heathcliff
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | —                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 79 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1015,11 +1025,12 @@ Gdy przekształca [Drżenie] w [Drżenie - Rozpad] efektami własnych Umiejętno
 - **Porażka:** Znowu jedna umowa zerwana. Ha… Tego nawet nie wpiszą do wyników. Tsk, trzeba lecieć do następnej sprawy.
 
 ### 00 Fikser Biura MultiCrack — Heathcliff
+Season 4: Clear All Cathy [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 4                                                                     |
+| Sezon                     | Season 4: Clear All Cathy [Event]                                     |
 | HP                        | 71 (+2,55 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1152,11 +1163,12 @@ Licznik [Ładunek] Sojusznika przydzielonego na 1. pozycji +5
 - **Porażka:** Nie dorzucaj gadania, bez którego można się obejść, bo mnie tylko wkurzasz. I bez tego wkurza mnie, że zawaliliśmy zlecenie…
 
 ### 000 Wild Hunt — Heathcliff
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 4                                                                     |
+| Sezon                     | Season 4: Clear All Cathy                                             |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1450,11 +1462,12 @@ Dla celów bez Poczytalności ten sojusznik nakłada o 1 więcej Mocy i Licznika
 - **Porażka:** Żałosny widok… Nieważne. Wrócę. Aż nadejdzie chwila, w której przeżuję całe Wuthering Heights.
 
 ### 000 Fikser Biura Kropka — Heathcliff
+Walpurgisnacht - V
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9105                                                       |
+| Sezon                     | Walpurgisnacht - V                                                    |
 | HP                        | 70 (+2,3 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1707,11 +1720,12 @@ Gdy 1 Sojusznik z najmniejszą liczbą [Amunicja] używa Umiejętności zużywaj
 - **Porażka:** I should've taken a more careful shot... Or maybe I picked the wrong ammunition...? Hah, whatever... What matters is that I wasn't good enough.
 
 ### 000 Wakashu Klanu Kurokumo — Heathcliff
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion [Event]                                            |
 | HP                        | 70 (+3,19 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -1921,11 +1935,12 @@ Jeżeli wróg zabił innego sojusznika albo HP zaatakowanego sojusznika jest pon
 - **Porażka:** Blimey, this is some embarrassin' shite... Oi, I ain't going back until we deal with this mess. Tell the Captain... that I'll be back before our next meeting.
 
 ### 000 Agent porządkowy 4. poziomu W Corp. - CCA — Heathcliff
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                                        |
 | HP                        | 99 (+3,41 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -2084,11 +2099,12 @@ Moneta 1: [Moneta Niezniszczalna]
 - **Porażka:** Darn it, this isn't the sort of issue that Cleanup Agents can deal with... Ngh! R Corp. or Fixer Association—just reach out to whoever you can! At this rate, everyone here's goin' to be...
 
 ### 000 Wataha Heishou - Przodownik Gałęzi You — Heathcliff
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                                 |
 | ------------------------- | ------------------------------------------------------------------------------ |
 | Rzadkość                  | 000                                                                            |
-| Sezon                     | 6                                                                              |
+| Sezon                     | Season 6: Zàng Huā Yín                                                         |
 | HP                        | 92 (+2,51 za poziom)                                                           |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                          |
 | Poziom obrony             | poziom −1                                                                      |
@@ -2336,11 +2352,12 @@ Na koniec tury, jeżeli Sojusznik z najniższym procentem obecnego HP ma mniej n
 - **Porażka:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
 
 ### 000 Starszy Brat Środkowego Palca — Heathcliff
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                            |
 | HP                        | 90 (+3,2 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -2606,11 +2623,12 @@ Gdy Tożsamość sojusznika frakcji Środkowego ginie podczas walki, wszystkie T
 - **Porażka:** ... Cut the music. *fume* Hah... Breathe, me... Fine, they got us this time. But this ain't the end of it—still got pages full o' Vengeances to settle with that lot. 'Least we'll get to go after those tossers again and again 'till we're satisfied. Let's make it a proper game next time, yeah?
 
 ### 000 Dom Pająków: Uczeń z Kciuka — Heathcliff
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                    |
 | HP                        | 83 (+2,95 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -2884,11 +2902,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością wygrywa starcie podstawową Umiejętn
 - **Porażka:** Should've at least taken a stab at it 'fore I bit the dust like this...
 
 ### 000 Haute Couture:: Król Szycia Le Rouge — Heathcliff
+Season 8: Punctum
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 8                                                                     |
+| Sezon                     | Season 8: Punctum                                                     |
 | HP                        | 72 (+3,2 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |

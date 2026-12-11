@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -27,6 +28,7 @@
 ## Karty
 
 ### Z Lotu Wrony
+Standard
 
 *Podstawowe E.G.O Yi Sanga*
 
@@ -59,6 +61,7 @@ Moneta 1: [Przy Trafieniu] nakłada na wszystkich sojuszników 3 [Pośpiech] nas
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 2 [Spętanie]
 
 ### Płomień Czwartej Zapałki
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -116,6 +119,7 @@ Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]
 Moneta 1: [Trafienie bez Pęknięcia] nakłada 6 [Oparzenie]
 
 ### Kamień Życzeń
+Standard
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -155,6 +159,7 @@ Moneta 1: [Przy Trafieniu] nakłada 2 Paraliżu
 Moneta 1: [Trafienie Awersem] nakłada 3 Spętania następnej tury
 
 ### Rozdzieracz Wymiarów
+Standard
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -213,6 +218,7 @@ Moneta 1: [Przy Trafieniu] nakłada 6 Rozerwania
 Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
 
 ### Ślepy Deszcz
+Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -248,6 +254,7 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 2 Wrażliwości na Lenistwo i 2 Wrażliwości na Przebicie
 
 ### Minione Dni
+Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -291,6 +298,7 @@ Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie]. Nakłada 2 [Spętanie] nast
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 6+ [Zatonięcie], nakłada 2 [Spętanie] następnej tury
 
 ### Złowieszcza Kula
+Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -405,6 +413,7 @@ Moneta 2: +4% obrażeń krytycznych za każdy [Naderwane Wspomnienie] (maks. 28%
 Moneta 2: [Trafienie Krytyczne] nakłada 5 [Krwawienie]
 
 ### Wielki Trzytysięczny Świat
+Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
@@ -516,6 +525,7 @@ Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Oparzenie] + [
 Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
 
 ### Uroczysta Żałoba
+Walpurgisnacht - IX
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 

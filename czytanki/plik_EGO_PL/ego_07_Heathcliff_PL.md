@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -27,6 +28,7 @@
 ## Karty
 
 ### Worek na Zwłoki
+Standard
 
 *Podstawowe E.G.O Heathcliffa*
 
@@ -48,6 +50,7 @@ Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 3 Pośpiechu
 Moneta 1: [Przy Zabiciu] następnej tury zyskuje 2 [Wzrost Mocy Ataku]
 
 ### Słup Telegraficzny
+Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -94,6 +97,7 @@ zużywa wszystkie Liczniki [Ładunek], by zyskać +15 Mocy Umiejętności
 Moneta 1: [Trafienie Awersem] następnej tury zyskuje 3 [Wrażliwość]
 
 ### AEDD
+Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -143,6 +147,7 @@ Moneta 1: [Koniec Ataku] zużywa wszystkie Liczniki [Ładunek]
 Moneta 1: [Koniec Ataku Rewersem] zużywa 10% Maks. HP, zyskując +10 Licznika [Ładunek]
 
 ### Pustka jest formą
+Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -195,6 +200,7 @@ Moneta 1: [Trafienie Rewersem] odzyskuje 4 SP
 Moneta 1: [Trafienie Rewersem] nakłada 1 [Wrażliwość]
 
 ### Holiday
+Season 3: Bon Voyage [Event]
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -237,6 +243,7 @@ jeżeli SP głównego celu ataku wynosi 15+, Waga Ataku +1
 Moneta 1: [Przy Trafieniu] następnej tury nakłada po 1 Siły losowo wybranego z efektów: Oparzenie, Krwawienie, Drżenie, Rozerwanie lub Zatonięcie (2 + (Absolutnego Rezonansu Obżarstwa)) razy. (maks. 7 razy)
 
 ### Więzy
+Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -305,6 +312,7 @@ Moneta 1: [Przy Trafieniu] Nakłada 4 [Drżenie]
 Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
 
 ### Złowieszcza Kula
+Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -385,6 +393,7 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada 3 [Krwawienie] i 3 [Zatonięcie]
 
 ### Przechylona Bezwładność
+Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
@@ -464,6 +473,7 @@ Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżeni
 - jeżeli najwyższy Rezonans był Rezonansem Nieczułości 3+, nakłada 2 [Wrażliwość na Lenistwo] także następnej tury
 
 ### Zameldowanie
+Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 

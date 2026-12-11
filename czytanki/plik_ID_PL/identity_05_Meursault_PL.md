@@ -7,6 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -17,32 +18,37 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                           |           Sezon | Grzech wyróżniony | Tagi                                            | Słowa kluczowe         |
-| -------: | -------------------------------------------------- | --------------: | ----------------- | ----------------------------------------------- | ---------------------- |
-|        0 | Grzesznik LCB                                      |               0 | Lenistwo          | Limbus Company, LCB                             | Drżenie                |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu             |               0 | Żądza             | Fikserzy, Stowarzyszenie Liu                    | Oparzenie              |
-|      000 | Agent porządkowy 2. poziomu W Corp.                |               0 | Zazdrość          | W Corp.                                         | Ładunek, Rozerwanie    |
-|      000 | Wielki Młot N Corp.                                |               1 | Gniew             | N Corp., Fanatyk N Corp.                        | Krwawienie             |
-|       00 | Fikser Warsztatu Różany Klucz                      |               2 | Przygnębienie     | Fikserzy, Warsztat Różany Klucz                 | Drżenie, Ładunek       |
-|      000 | Zespół Nosorożców 4. Stada R Corp.                 |               0 | Zazdrość          | R Corp.                                         | Ładunek, Krwawienie    |
-|       00 | Młodszy Brat Środkowego Palca                      |               3 | Zazdrość          | Palce, Środkowy Palec                           | Krwawienie             |
-|      000 | Przywódca Rodu Ostrza                              |               3 | Pycha             | Syndykat, Ród Ostrza                            | Oddech                 |
-|       00 | Szef Dead Rabbits                                  |               4 | Obżar.            | Syndykat, Dead Rabbits                          | Rozerwanie             |
-|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci |               0 | Obżar.            | Fikserzy, Stowarzyszenie Dieci                  | Zatonięcie             |
-|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq             |               5 | Pycha             | Fikserzy, Stowarzyszenie Cinq                   | Rozerwanie, Oddech     |
-|      000 | Capo IIII Wschodniego Kciuka                       |               6 | Lenistwo          | Palce, Capo IIII, Kciuk                         | Oparzenie, Drżenie     |
-|      000 | Książę La Manchalandu                              |               6 | Gniew             | Krwiopijca, Trzeci krewniak, La Manchaland      | Krwawienie, Rozerwanie |
-|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]              | wydarzenie 9108 | Żądza             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.  | Oparzenie, Krwawienie  |
-|      000 | Student fowizmu Serdecznego Palca                  |               7 | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła Fowizmu | Krwawienie, Zatonięcie |
+| Rzadkość | Identity                               | Sezon                                      | Grzech wyróżniony | Tagi                                    | Słowa kluczowe         |
+| -------: | -------------------------------------- | ------------------------------------------ | ----------------- | --------------------------------------- | ---------------------- |
+|        0 | Grzesznik LCB                          | Standard                                   | Lenistwo          | Limbus Company, LCB                     | Drżenie                |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu | Standard                                   | Żądza             | Fikserzy, Stowarzyszenie Liu            | Oparzenie              |
+|      000 | Agent porządkowy 2. poziomu W Corp.    | Standard                                   | Zazdrość          | W Corp.                                 | Ładunek, Rozerwanie    |
+|      000 | Wielki Młot N Corp.                    | Season 1: Orientation                      | Gniew             | N Corp., Fanatyk N Corp.                | Krwawienie             |
+|       00 | Fikser Warsztatu Różany Klucz          | Season 2: Reminiscence                     | Przygnębienie     | Fikserzy, Warsztat Różany Klucz         | Drżenie, Ładunek       |
+|      000 | Zespół Nosorożców 4. Stada R Corp.     | Standard                                   | Zazdrość          | R Corp.                                 | Ładunek, Krwawienie    |
+|       00 | Młodszy Brat Środkowego Palca          | Season 3: Bon Voyage                       | Zazdrość          | Palce, Środkowy Palec                   | Krwawienie             |
+|      000 | Przywódca Rodu Ostrza                  | Season 3: Bon Voyage [Event]               | Pycha             | Syndykat, Ród Ostrza                    | Oddech                 |
+|       00 | Szef Dead Rabbits                      | Season 4: Clear All Cathy                  | Obżar.            | Syndykat, Dead Rabbits                  | Rozerwanie             |
+|      000 | Dyrektor Południowej Sekcji 4          | Standard                                   | Obżar.            | Fikserzy, Stowarzyszenie Dieci          | Zatonięcie             |
+|          |   Stowarzyszenia Dieci                 |                                            |                   |                                         |                        |
+|      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq | Season 5: Oblivion                         | Pycha             | Fikserzy, Stowarzyszenie Cinq           | Rozerwanie, Oddech     |
+|      000 | Capo IIII Wschodniego Kciuka           | Season 6: Zàng Huā Yín                     | Lenistwo          | Palce, Capo IIII, Kciuk                 | Oparzenie, Drżenie     |
+|      000 | Książę La Manchalandu                  | Season 6: Zàng Huā Yín [Event]             | Gniew             | Krwiopijca, Trzeci krewniak, La         | Krwawienie, Rozerwanie |
+|          |                                        |                                            |                   |   Manchaland                            |                        |
+|      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]  | Walpurgisnacht - VIII                      | Żądza             | Centrala Lobotomy Corp., Sprzęt E.G.O,  | Oparzenie, Krwawienie  |
+|          |                                        |                                            |                   |   L Corp.                               |                        |
+|      000 | Student fowizmu Serdecznego Palca      | Season 7: Kumo no ito · oti on akA [Event] | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła | Krwawienie, Zatonięcie |
+|          |                                        |                                            |                   |   Fowizmu                               |                        |
 
 ## Profile
 
 ### 0 Grzesznik LCB — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 90 (+3,1 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 1–2 / 1–2 / 2–3 / 2–3                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -140,11 +146,12 @@ Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 - **Porażka:** Proszę ponownie przemyśleć strategię.
 
 ### 00 Południowa Sekcja 6 Stowarzyszenia Liu — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 1–4 / 1–5 / 2–5 / 2–5                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -252,11 +259,12 @@ Przy trafieniu nakłada 1 Oparzenia na losowego wroga. (maks. 4 razy)
 - **Porażka:** Nic się nie stało. Problem został zidentyfikowany.
 
 ### 000 Agent porządkowy 2. poziomu W Corp. — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 79 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom +4                                                             |
@@ -379,11 +387,12 @@ po przegranej w Starciu, zyskuje +1 Licznik Ładunku. (do 6 razy, liczone niezal
 - **Porażka:** To jedynie etap przyzwyczajania się.
 
 ### 000 Wielki Młot N Corp. — Meursault
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 1                                                                     |
+| Sezon                     | Season 1: Orientation                                                 |
 | HP                        | 99 (+3,41 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -494,11 +503,12 @@ Na początku walki przy HP poniżej 50% usuwa 1 negatywny efekt i zyskuje 1 Fana
 - **Porażka:** Wszystko… to wina mojej słabości…
 
 ### 00 Fikser Warsztatu Różany Klucz — Meursault
+Season 2: Reminiscence
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 2                                                                     |
+| Sezon                     | Season 2: Reminiscence                                                |
 | HP                        | 76 (+2,7 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -617,11 +627,12 @@ Gdy wydobywa się z Przełamania, odzyskuje 5% Maks. HP.
 - **Porażka:** Sprawy… się skomplikowały.
 
 ### 000 Zespół Nosorożców 4. Stada R Corp. — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 95 (+3 za poziom)                                                     |
 | Szybkość (ulepszenia 1–4) | 2–4 / 2–4 / 3–5 / 3–5                                                 |
 | Poziom obrony             | poziom +5                                                             |
@@ -754,11 +765,12 @@ Na koniec tury 1 Sojusznik z najwyższym Licznikiem Ładunku zyskuje Maks. Szybk
 - **Porażka:** Za mało… doświadczenia bojowego… Odeślą mnie z powrotem do Wylęgarni…
 
 ### 00 Młodszy Brat Środkowego Palca — Meursault
+Season 3: Bon Voyage
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 3                                                                     |
+| Sezon                     | Season 3: Bon Voyage                                                  |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -885,11 +897,12 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 - **Porażka:** Nic się nie stało. Ich zbrodnie zapisano w księdze… Środkowy Palec pamięta. Rodzina z pewnością wkroczy.
 
 ### 000 Przywódca Rodu Ostrza — Meursault
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 3                                                                     |
+| Sezon                     | Season 3: Bon Voyage [Event]                                          |
 | HP                        | 82 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -1118,11 +1131,12 @@ Na początku walki 1 Sojusznik z największą liczbą [Oddech] zadaje +15% obra�
 - **Porażka:** Był przegrywający ruch. I tak na ciele przybywa mi kolejna blizna po ostrzu.
 
 ### 00 Szef Dead Rabbits — Meursault
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | 4                                                                     |
+| Sezon                     | Season 4: Clear All Cathy                                             |
 | HP                        | 76 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -1248,11 +1262,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością trafi wroga z 3+ [Rozerwanie], nakła
 - **Porażka:** Nie można tylko zarabiać czasu. Czasem się go traci. …W porządku. Byle nie stracić całego czasu z zegarka.
 
 ### 000 Dyrektor Południowej Sekcji 4 Stowarzyszenia Dieci — Meursault
+Standard
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 0                                                                     |
+| Sezon                     | Standard                                                              |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -1382,11 +1397,12 @@ Jeżeli ma [Zgłębiona Wiedza], wartość Tarczy mnoży się x 1.5
 - **Porażka:** Porażka, lecz i z niej można zdobyć wiedzę. Pozostaje tylko zwyciężyć w oparciu o nią.
 
 ### 000 Zachodnia Sekcja 3 Stowarzyszenia Cinq — Meursault
+Season 5: Oblivion
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 5                                                                     |
+| Sezon                     | Season 5: Oblivion                                                    |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -1552,11 +1568,12 @@ Najszybszy sojusznik przy wygranej Starciu zyskuje w następnej turze 1 [Pośpie
 - **Porażka:** Such defeat was not an expected outcome. However, as the reason for this defeat may be reviewed and analyzed, it can be said that this skirmish has yielded a net positive result.
 
 ### 000 Capo IIII Wschodniego Kciuka — Meursault
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín                                                |
 | HP                        | 82 (+2,82 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -1829,11 +1846,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 - **Porażka:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
 
 ### 000 Książę La Manchalandu — Meursault
+Season 6: Zàng Huā Yín [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 6                                                                     |
+| Sezon                     | Season 6: Zàng Huā Yín [Event]                                        |
 | HP                        | 88 (+3,05 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -2116,11 +2134,12 @@ W tej turze [Krwawa uczta] tworzy się x 1.5 (2 razy na spotkanie; zaokrąglone 
 - **Porażka:** ... Was that not enough blood...?! Nngh... Return to the shadows... we need only begin anew. It's... all the same, anyway.
 
 ### 000 Lobotomy E.G.O:: Hornet [Modyfikacja] — Meursault
+Walpurgisnacht - VIII
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | wydarzenie 9108                                                       |
+| Sezon                     | Walpurgisnacht - VIII                                                 |
 | HP                        | 72 (+2,52 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–8 / 4–8                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -2369,11 +2388,12 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 - **Porażka:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 Student fowizmu Serdecznego Palca — Meursault
+Season 7: Kumo no ito · oti on akA [Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | 7                                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                            |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −1                                                             |

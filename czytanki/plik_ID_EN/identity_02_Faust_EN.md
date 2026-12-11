@@ -7,6 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,34 +25,36 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                  |           Sezon | Grzech wyróżniony | Tagi                                                                 | Słowa kluczowe |
-| -------: | ----------------------------------------- | --------------: | ----------------- | -------------------------------------------------------------------- | -------------- |
-|        0 | LCB Sinner                                |               0 | Pride             | Limbus Company, LCB                                                  | —              |
-|       00 | W Corp. L2 Cleanup Agent                  |               0 | Envy              | W Corp.                                                              | Charge         |
-|       00 | Lobotomy Corp. Remnant                    |               1 | Lust              | Fixer, Lobotomy Corp. Branch, L Corp.                                | Rupture, Poise |
-|      000 | The One Who Grips                         |               1 | Lust              | N Corp., N Corp. Fanatic                                             | Bleed          |
-|       00 | Zwei Assoc. South Section 4               |               0 | Envy              | Fixer, Zwei Association                                              | —              |
-|      000 | Seven Assoc. South Section 4              |               0 | Glut.             | Fixer, Seven Association                                             | Rupture        |
-|      000 | Lobotomy E.G.O::Regret                    | wydarzenie 9101 | Wrath             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.                     | Tremor         |
-|      000 | Blade Lineage Salsu                       |               3 | Pride             | Syndicate, Blade Lineage                                             | Poise, Bleed   |
-|       00 | Wuthering Heights Butler                  |               4 | Pride             | Fixer, Wuthering Heights                                             | Sinking        |
-|      000 | MultiCrack Office Rep                     |               4 | Gloom             | Fixer, Mechanical Amalgam, MultiCrack Office                         | Charge         |
-|      000 | LCE E.G.O:: Ardor Blossom Star            |               5 | Wrath             | E.G.O Gear, Limbus Company, LCE                                      | Burn           |
-|      000 | Heishou Pack - Mao Branch Adept           |               6 | Glut.             | Heishou Pack, Heishou Pack Adept, Heishou Pack - Mao Branch, H Corp. | Rupture        |
-|      000 | Shi Assoc. East Section 3                 |               0 | Wrath             | Fixer, Shi Association                                               | Bleed, Poise   |
-|      000 | The Index Proselyte: 【Paper Slip】       |               7 | Sloth             | The Fingers, The Index                                               | Poise, Sinking |
-|      000 | The House of Spiders: The Ring Apprentice |               7 | Glut.             | Mechanical Amalgam, The Fingers, School of Corporism, The Ring, The  | Bleed, Charge  |
-|          |                                           |                 |                   |   House of Spiders                                                   |                |
-|      000 | Dawn Office Fixer                         | wydarzenie 9109 | Pride             | Fixer, Dawn Office                                                   | Burn, Tremor   |
+| Rzadkość | Identity                                  | Sezon                              | Grzech wyróżniony | Tagi                                                 | Słowa kluczowe |
+| -------: | ----------------------------------------- | ---------------------------------- | ----------------- | ---------------------------------------------------- | -------------- |
+|        0 | LCB Sinner                                | Standard                           | Pride             | Limbus Company, LCB                                  | —              |
+|       00 | W Corp. L2 Cleanup Agent                  | Standard                           | Envy              | W Corp.                                              | Charge         |
+|       00 | Lobotomy Corp. Remnant                    | Season 1: Orientation              | Lust              | Fixer, Lobotomy Corp. Branch, L Corp.                | Rupture, Poise |
+|      000 | The One Who Grips                         | Season 1: Orientation              | Lust              | N Corp., N Corp. Fanatic                             | Bleed          |
+|       00 | Zwei Assoc. South Section 4               | Standard                           | Envy              | Fixer, Zwei Association                              | —              |
+|      000 | Seven Assoc. South Section 4              | Standard                           | Glut.             | Fixer, Seven Association                             | Rupture        |
+|      000 | Lobotomy E.G.O::Regret                    | Walpurgisnacht - I                 | Wrath             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.     | Tremor         |
+|      000 | Blade Lineage Salsu                       | Season 3: Bon Voyage [Event]       | Pride             | Syndicate, Blade Lineage                             | Poise, Bleed   |
+|       00 | Wuthering Heights Butler                  | Season 4: Clear All Cathy          | Pride             | Fixer, Wuthering Heights                             | Sinking        |
+|      000 | MultiCrack Office Rep                     | Season 4: Clear All Cathy [Event]  | Gloom             | Fixer, Mechanical Amalgam, MultiCrack Office         | Charge         |
+|      000 | LCE E.G.O:: Ardor Blossom Star            | Season 5: Oblivion [Event]         | Wrath             | E.G.O Gear, Limbus Company, LCE                      | Burn           |
+|      000 | Heishou Pack - Mao Branch Adept           | Season 6: Zàng Huā Yín             | Glut.             | Heishou Pack, Heishou Pack Adept, Heishou Pack - Mao | Rupture        |
+|          |                                           |                                    |                   |   Branch, H Corp.                                    |                |
+|      000 | Shi Assoc. East Section 3                 | Standard                           | Wrath             | Fixer, Shi Association                               | Bleed, Poise   |
+|      000 | The Index Proselyte: 【Paper Slip】       | Season 7: Kumo no ito · oti on akA | Sloth             | The Fingers, The Index                               | Poise, Sinking |
+|      000 | The House of Spiders: The Ring Apprentice | Season 7: Kumo no ito · oti on akA | Glut.             | Mechanical Amalgam, The Fingers, School of           | Bleed, Charge  |
+|          |                                           |                                    |                   |   Corporism, The Ring, The House of Spiders          |                |
+|      000 | Dawn Office Fixer                         | Walpurgisnacht - IX                | Pride             | Fixer, Dawn Office                                   | Burn, Tremor   |
 
 ## Profile
 
 ### 0 LCB Sinner — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 0                                                         |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 84 (+2,9 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -140,11 +143,12 @@ Deal +10% damage to targets that have negative status effects
 - **Defeat Wail:** Much wasn’t expected out of you.
 
 ### 00 W Corp. L2 Cleanup Agent — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 88 (+3,05 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 1–3 / 2–3 / 2–4 / 2–4                                     |
 | Poziom obrony             | poziom +3                                                 |
@@ -252,11 +256,12 @@ A random ally gains +1 [Charge] Count at Attack End
 - **Defeat Wail:** Some personnel made rather unnecessary movements.
 
 ### 00 Lobotomy Corp. Remnant — Faust
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation                                     |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −4                                                 |
@@ -359,11 +364,12 @@ At the next Turn Start, at 4+ [Poise] Count, gain 2 [Haste]
 - **Defeat Wail:** It’s fortunate that we have another chance.
 
 ### 000 The One Who Grips — Faust
+Season 1: Orientation
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 1                                                         |
+| Sezon                     | Season 1: Orientation                                     |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 4–5 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -489,11 +495,12 @@ If the ally is an "N Corp. Fanatic", also apply 2 [Fanatic]
 - **Defeat Wail:** Defeat…? This is unbelievable. Where are my hammers?
 
 ### 00 Zwei Assoc. South Section 4 — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |
@@ -619,11 +626,12 @@ If the ally has less than 50% HP, apply an additional 2 [Defense Level Up]
 - **Defeat Wail:** It's... okay. There are other shields at Zwei. Please reconsider your decision to terminate our contract...
 
 ### 000 Seven Assoc. South Section 4 — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 76 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -743,11 +751,12 @@ If the ally is a Seven Association Fixer, deal additional damage (+0.5% for ever
 - **Defeat Wail:** That was... unexpected. We must not have ingested enough tea. Let us take some time off for tea before our next attempt.
 
 ### 000 Lobotomy E.G.O::Regret — Faust
+Walpurgisnacht - I
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9101                                           |
+| Sezon                     | Walpurgisnacht - I                                        |
 | HP                        | 82 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–5 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -893,11 +902,12 @@ In a Clash, if the target of the ally with the slowest Speed has 3+ types of neg
 - **Defeat Wail:** Control Team's Suppression Work failed. Requesting assistance from the other departments...
 
 ### 000 Blade Lineage Salsu — Faust
+Season 3: Bon Voyage [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 3                                                         |
+| Sezon                     | Season 3: Bon Voyage [Event]                              |
 | HP                        | 76 (+2,5 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1029,11 +1039,12 @@ When the ally with the earliest Deployment order hits Critically using a Slash S
 - **Defeat Wail:** We are... wanderers without destinations. Seeds without soil to take root in... When will our home be found?
 
 ### 00 Wuthering Heights Butler — Faust
+Season 4: Clear All Cathy
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy                                 |
 | HP                        | 76 (+2,7 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -1153,11 +1164,12 @@ When 1 ally that has the lowest SP hits an enemy that has 5+ [Sinking], the ally
 - **Defeat Wail:** My most sincere apologies; our response was far from acceptable. ... I shall try my utmost to not disappoint you.
 
 ### 000 MultiCrack Office Rep — Faust
+Season 4: Clear All Cathy [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 4                                                         |
+| Sezon                     | Season 4: Clear All Cathy [Event]                         |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -1291,11 +1303,12 @@ When 1 ally that has the lowest [Charge] Count kills an enemy, the ally gains +3
 - **Defeat Wail:** This expedition was a failure. Expeditious retreat and prosthetic replacement are necessary before we prepare for the expedition once again.
 
 ### 000 LCE E.G.O:: Ardor Blossom Star — Faust
+Season 5: Oblivion [Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 5                                                         |
+| Sezon                     | Season 5: Oblivion [Event]                                |
 | HP                        | 66 (+2,28 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -1504,11 +1517,12 @@ When 1 ally that has the lowest SP inflicts [Burn] with a Base Skill's On Hit ef
 - **Defeat Wail:** ... E.G.O:Ardor Blossom Star damage level at 70%. Experiment continuation is infeasible. ... Further preparation seems necessary before the continuation of this experiment.
 
 ### 000 Heishou Pack - Mao Branch Adept — Faust
+Season 6: Zàng Huā Yín
 
 | Parametr                  | Wartość bazowa                                                       |
 | ------------------------- | -------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                  |
-| Sezon                     | 6                                                                    |
+| Sezon                     | Season 6: Zàng Huā Yín                                               |
 | HP                        | 76 (+3,19 za poziom)                                                 |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 4–7 / 4–7                                                |
 | Poziom obrony             | poziom +3                                                            |
@@ -1764,11 +1778,12 @@ When 1 ally with the fastest Speed inflicts [Rupture] damage, gain 1 [Offense Le
 - **Defeat Wail:** ... The rising sun brings me shame. ... My display of incompetence today was no different from my years as an ordinary human.
 
 ### 000 Shi Assoc. East Section 3 — Faust
+Standard
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 0                                                         |
+| Sezon                     | Standard                                                  |
 | HP                        | 60 (+2,82 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -2006,11 +2021,12 @@ Turn End: Apply 1 [Pierce DMG Up] next turn to the ally who inflicted the most [
 - **Defeat Wail:** Though I infused this bow with my very own blood... neither opportunity nor luck were on my side. As a failure to complete a contract results in death... this shall be my end, for I have slipped to the wrong side of the boundary of death.
 
 ### 000 The Index Proselyte: 【Paper Slip】 — Faust
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | 7                                                         |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                        |
 | HP                        | 57 (+2,69 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +1                                                 |
@@ -2217,11 +2233,12 @@ Combat Start: If this unit's leftmost Skill on the Dashboard and other allies ta
 - **Defeat Wail:** ... I do not deem this a failure of the Prescript—it is I who have failed, and that, too, is part of the Prescript's design. I am but a speck that will fade from the City, and soon, another Proselyte or Proxy will arrive to take my place. Such must be the direction to which the Prescript points.
 
 ### 000 The House of Spiders: The Ring Apprentice — Faust
+Season 7: Kumo no ito · oti on akA
 
 | Parametr                  | Wartość bazowa                                                                       |
 | ------------------------- | ------------------------------------------------------------------------------------ |
 | Rzadkość                  | 000                                                                                  |
-| Sezon                     | 7                                                                                    |
+| Sezon                     | Season 7: Kumo no ito · oti on akA                                                   |
 | HP                        | 92 (+3,19 za poziom)                                                                 |
 | Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 3–6 / 3–6                                                                |
 | Poziom obrony             | poziom +2                                                                            |
@@ -2607,11 +2624,12 @@ When hit, allies that equipped Defense Skill on their Slots this turn inflict 4 
 - **Defeat Wail:** Faust only wished to be friends with you... Is this where the curtains are drawn upon Faust's art? Ah... Sorry, Fascia... Faust was in too much of a hurry...
 
 ### 000 Dawn Office Fixer — Faust
+Walpurgisnacht - IX
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | wydarzenie 9109                                           |
+| Sezon                     | Walpurgisnacht - IX                                       |
 | HP                        | 66 (+2,88 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
