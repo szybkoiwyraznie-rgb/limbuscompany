@@ -720,12 +720,17 @@ def _narration(text: str) -> str:
     return "\n\n".join("  \n".join(ln.rstrip() for ln in p.split("\n")) for p in paragraphs if p.strip())
 
 
-UNUSED_NOTE = re.compile(r"^\s*(unused text|nieużywany tekst)\s*$", re.IGNORECASE)
+UNUSED_NOTE = re.compile(r"^\s*(unused text|nieużywany tekst|tekst nieużywany|nieużywany wybór)\s*$", re.IGNORECASE)
+
+
+# zaślepka deweloperska „subDesc가 뭘까?” — także w przekładzie („Czym jest subDesc?”, E-123)
+PLACEHOLDER_NOTE = re.compile(r"\bsubDesc\b")
 
 
 def _clean(text: str) -> str:
-    """Tekst narracji bez roboczych notatek (KR „subDesc가 뭘까?”, „UNUSED TEXT”)."""
-    return "" if not text or HANGUL.search(text) or UNUSED_NOTE.match(text) else text
+    """Tekst narracji bez roboczych notatek (KR „subDesc가 뭘까?” i jej przekład, „UNUSED TEXT”)."""
+    return ("" if not text or HANGUL.search(text) or UNUSED_NOTE.match(text) or PLACEHOLDER_NOTE.search(text)
+            else text)
 
 
 def _meaningful_title(title: str, unit_name: str = "") -> str:

@@ -1094,8 +1094,6 @@ gdy zostaje pokonana, sojusznicy tracą 45 Poczytalności.
 
 **Wydarzenie · Nędzna izba z mechanizmem zegarowym** (piętro 1, sektor 2; ścieżka 1 z 3) — *Maszynownia*
 
-*Zapowiedź:* Czym jest subDesc?
-
 W nędznej izbie stało urządzenie.  
 Pośrodku maszynerii, obwieszonej sprężynami dużymi i małymi, sterczała wielka, długa dźwignia.  
 Strasznie, mam, ochotę, ją, pociągnąć.
@@ -1169,8 +1167,6 @@ Wybiegliśmy w pośpiechu razem z Grzesznikami, ale obrażeń nie udało się un
 *Opis przy wcześniejszym spotkaniu: Peccatulum Luxuriae, Peccatulum Superbiae.*
 
 **Wydarzenie · Brama 1** (piętro 1, sektor 3) — *Brama 1*
-
-*Zapowiedź:* Czym jest subDesc?
 
 W oddali widać ogromną bramę.  
 Ostre kraty i mur z kamienia tworzą osobliwą atmosferę.
@@ -1295,8 +1291,6 @@ Trudno. Trzeba się przebić siłą.
 *Opis przy wcześniejszym spotkaniu: Usłużny Inkwizytor N Corp., Posłuszny Inkwizytor N Corp., Oddany Inkwizytor N Corp., Inkwizytor N Corp. biegły w przesłuchaniach, Inkwizytor-oprawca N Corp., Nieustraszony Inkwizytor N Corp., Inkwizytor-sadysta N Corp..*
 
 **Wydarzenie · Przed szczelnie zamkniętymi drzwiami** (piętro 1, sektor 3) — *Zamknięte drzwi*
-
-*Zapowiedź:* Czym jest subDesc?
 
 W pokoju były stalowe drzwi.  
 Już na pierwszy rzut oka widać, że stal jest tak gruba, że trudno ją rozbić czy przebić.
@@ -1583,8 +1577,6 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Wydarzenie · Pokój pełen skrzyń** (piętro 1, sektor 5) — *Stary magazyn*
 
-*Zapowiedź:* Czym jest subDesc?
-
 W pokoju poniewierały się dziesiątki starych, połamanych skrzyń.
 
 “Fuj, pajęczyny…”
@@ -1659,8 +1651,6 @@ W skrzyni nic nie było. Tylko kilka pyłków, uradowanych spotkaniem ze śwież
 Udając, że nie słyszę narzekań Grzeszników, wyszedłem z pokoju.
 
 **Wydarzenie · Ten, kto sądzi sędziów** (piętro 1, sektor 6) — *Sala tortur*
-
-*Zapowiedź:* Czym jest subDesc?
 
 Inkwizytorzy N Corp. byli w samym środku tortur.
 
@@ -1835,8 +1825,6 @@ jeżeli na koniec tury ma 4+ Instynktów, wchodzi w stan Szału.
 
 **Wydarzenie · Co zostawił gnijący trup** (piętro 2, sektor 1) — *Zamknięta modlitewnia*
 
-*Zapowiedź:* Czym jest subDesc?
-
 “Kh, co tak cuchnie…”
 
 Grzesznicy zatykali nosy i krzywili się.  
@@ -1908,8 +1896,6 @@ Tylko straciliśmy, nic nie zyskując.
 
 **Wydarzenie · [Ra. Tun. Ku. Ra. Tun.]** (piętro 2, sektor 2) — *Komnata krzyków*
 
-*Zapowiedź:* Czym jest subDesc?
-
 Z zamkniętego pokoju dobiega urywany, mechaniczny dźwięk.
 
 “Chyba wołają o pomoc…”
@@ -1972,8 +1958,6 @@ Ale jasne jest, że jeśli stracimy Grzeszników, ratując tamtych, w kolejnych 
 Zostawiając za sobą mechaniczne krzyki, odeszliśmy w pośpiechu.
 
 **Wydarzenie · Obrzęd ropienia** (piętro 2, sektor 3) — *Brama 2*
-
-*Zapowiedź:* Czym jest subDesc?
 
 Droga była rozżarzona do czerwoności.
 
@@ -2132,8 +2116,6 @@ Trzeba ruszyć inną, choć tam czekają Inkwizytorzy.
 
 **Wydarzenie · Naczynie fanatycznej wiary** (piętro 2, sektor 5) — *Most kontemplacji*
 
-*Zapowiedź:* Czym jest subDesc?
-
 Widać podest ozdobiony gwoździem i młotem.
 
 “Ma to pewnie związek z N Corp.”
@@ -2157,8 +2139,6 @@ Wiemy już dość.
 Lepiej nie zaglądać bez potrzeby w podejrzane miejsca.
 
 **Wydarzenie · Obrzęd konfrontacji** (piętro 2, sektor 6) — *Ołtarz łez*
-
-*Zapowiedź:* Czym jest subDesc?
 
 Nad szczelnie zamkniętymi drzwiami widnieje napis:
 
@@ -2229,8 +2209,6 @@ Zabieramy pogrążonego w rozpaczy Grzesznika i opuszczamy komnatę.
 
 **Wydarzenie · Obrzęd skruchy** (piętro 2, sektor 6) — *Ołtarz pokuty*
 
-*Zapowiedź:* Czym jest subDesc?
-
 Nad ogromnymi drzwiami widniał napis:
 
 “Przebij ciało kolcami i bólem odpokutuj swe winy.”
@@ -2274,8 +2252,6 @@ Może męka trwała za krótko?
 Każemy Grzesznikowi kilka razy powtórzyć obrzęd, ale drzwi się nie otwierają.
 
 **Wydarzenie · Gablota z ludzkimi szczątkami** (piętro 2, sektor 7) — *Miejsce oczyszczenia*
-
-*Zapowiedź:* Czym jest subDesc?
 
 W rogu strefy centralnej znalazłem szklane gabloty.  
 W środku unosiły się części jakichś stworzeń, z pewnością zasuszone, a jednak wciąż żywo się poruszające.
@@ -2324,8 +2300,6 @@ Odeszliśmy od gablot.
 *Opis przy wcześniejszym spotkaniu: Inkwizytor-sadysta N Corp..*
 
 **Wydarzenie · Obrzęd ostateczny** (piętro 2, sektor 8) — *Brama 3*
-
-*Zapowiedź:* Czym jest subDesc?
 
 Drzwi strzegli Inkwizytorzy N Corp. o osobliwym wyglądzie.  
 Chcieliśmy zaatakować, ale nie przejawiali najmniejszej woli walki.

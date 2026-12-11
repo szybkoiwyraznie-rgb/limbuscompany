@@ -3081,3 +3081,23 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `3 103 862` B, MD5 `af8a9223…6be020`, SHA-256 `a5851f52…aff1e`). v47 do
   kosza.
 
+## E-123 · 2026-12-11 · Deploymenty bez zaślepek deweloperskich w „Zapowiedzi” — Czytanki v49
+
+- **Polecenie właściciela:** usunąć z deploymentów wstawki „*Zapowiedź:* Czym
+  jest subDesc?” przy wydarzeniach.
+- **Przyczyna:** pole `subDesc` w `ActionEvents*` ma w danych gry zaślepkę KR
+  „subDesc가 뭘까?” (18 adresów) i „사용 안하는 텍스트” (14). Filtr narracji
+  (`_clean`) odrzucał tylko KR (Hangul) i „Unused text / Nieużywany tekst”, a
+  przekład Tłumacza („Czym jest subDesc?”, „Tekst nieużywany”, „Nieużywany
+  wybór”) przechodził jako zapowiedź. Wpisów Tłumacza nie zmieniano (patch bez
+  zmian) — to wyłącznie warstwa Czytanek.
+- **Zmiana:** `build_deployments._clean` odrzuca też tekst z `subDesc` i
+  przełożone formy „Tekst nieużywany” / „Nieużywany wybór”. Test
+  `test_placeholder_notes_hidden`.
+- **Wynik:** z deploymentów zniknęło 15 „Czym jest subDesc?” (Canto II, III) i
+  6 „Tekst nieużywany” (Canto II, Pilgrimage of Compassion); prawdziwych
+  zapowiedzi zostało 24. Testy 120/120, `check_repository.py` OK.
+- **Wydanie:** Czytanki v49 `LCB_Czytanki_PL_2026-12-11_v49.zip` (112 MD,
+  `3 103 757` B, MD5 `5c065d23…a5a1fb`, SHA-256 `53a1d108…193cdf`). v48 do
+  kosza.
+

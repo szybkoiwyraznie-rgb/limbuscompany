@@ -150,6 +150,14 @@ class DeploymentEventTests(unittest.TestCase):
         self.assertIn("**Punkt wyboru 2**\n", text)
         self.assertNotIn("합성", text)
 
+    def test_placeholder_notes_hidden(self) -> None:
+        """E-123: zaślepka „subDesc가 뭘까?” znika także po przekładzie („Czym jest subDesc?”)."""
+        from tools.build_deployments import _clean
+        for note in ("subDesc가 뭘까?", "Czym jest subDesc?", "What is subDesc?", "UNUSED TEXT", "사용 안하는 텍스트",
+                     "Tekst nieużywany", "Nieużywany tekst", "Nieużywany wybór"):
+            self.assertEqual(_clean(note), "", note)
+        self.assertEqual(_clean("W dali dostrzegasz gliniane laleczki."), "W dali dostrzegasz gliniane laleczki.")
+
     def test_title_shown_when_meaningful(self) -> None:
         events, logs = _ab_event_maps(self.texts)
         out: list[str] = []

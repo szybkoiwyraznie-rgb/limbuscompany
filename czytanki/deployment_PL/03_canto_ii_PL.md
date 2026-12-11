@@ -1077,8 +1077,6 @@ przy 20+ Poczytalności, zyskuje 1 Wzrost Mocy Ataku i 1 Wzrost Mocy Obrony na p
 
 **Wydarzenie · Podejrzanie błyszczący automat** (piętro 2, sektor 2; ścieżka 2 z 2) — *Sala pstrokatych automatów*
 
-*Zapowiedź:* Czym jest subDesc?
-
 Pośrodku fabryki stoi automat z wielkimi przyciskami.
 
 Kolorowe, uroczo wyglądające przyciski…  
@@ -1250,8 +1248,6 @@ Wyjdziemy z powrotem z fabryki?
 
 **Punkt wyboru 3** — Wzmocniony człowiek: wybór 2 (tak)
 
-*Zapowiedź:* Tekst nieużywany
-
 Kontynuuję wzmocnienie.
 
 Musisz  
@@ -1304,8 +1300,6 @@ Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.
 Wyjdziemy z powrotem z fabryki?
 
 **Punkt wyboru 4** — Wzmocniony człowiek: wybór 2 (nie)
-
-*Zapowiedź:* Tekst nieużywany
 
 Błędne dane wejściowe.
 
@@ -1414,8 +1408,6 @@ Wyjdziemy z powrotem z fabryki?
 - **Musisz stać się silny** — na początku tury zyskuje 2 Ochrony.
 
 **Wydarzenie · Wesoła gierka, w której uczysz się przez bęcki!** (piętro 2, sektor 5) — *Sala wesołej ruletki*
-
-*Zapowiedź:* Czym jest subDesc?
 
 Gdy wyszliśmy z korytarza, przed nami stała ogromna ruletka i gromada wzmocnionych ludzi.
 

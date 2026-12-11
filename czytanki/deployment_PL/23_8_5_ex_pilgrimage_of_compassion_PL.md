@@ -1393,8 +1393,6 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 **Punkt wyboru 1** — Mayors, Tęskniący Rozbitek: pierwszy wybór
 
-*Zapowiedź:* Tekst nieużywany
-
 Rozpacz, której doznała Mayors.
 
 Odraza do ludzkiej złej woli.
@@ -1426,8 +1424,6 @@ Przed oczami zamiast światła zalega mały mrok.
 Tajemnicza moc przechodzi przeze mnie jak przez przystanek i rozchodzi się ku Grzesznikom.
 
 **Punkt wyboru 2** — Mayors, Tęskniący Rozbitek: drugi wybór
-
-*Zapowiedź:* Tekst nieużywany
 
 Wewnątrz lochu wyobrażeń fale porywają i zmywają kilka widoków, które wyglądały na przeszłość Mayors.
 
@@ -2638,8 +2634,6 @@ Odpoczęliśmy, ile trzeba, i ruszyliśmy dalej, za załamane światło.
 
 **Punkt wyboru 1** — Mayors, Tęskniący Rozbitek: pierwszy wybór
 
-*Zapowiedź:* Tekst nieużywany
-
 Rozpacz, której doznała Mayors.
 
 Odraza do ludzkiej złej woli.
@@ -2671,8 +2665,6 @@ Przed oczami zamiast światła zalega mały mrok.
 Tajemnicza moc przechodzi przeze mnie jak przez przystanek i rozchodzi się ku Grzesznikom.
 
 **Punkt wyboru 2** — Mayors, Tęskniący Rozbitek: drugi wybór
-
-*Zapowiedź:* Tekst nieużywany
 
 Wewnątrz lochu wyobrażeń fale porywają i zmywają kilka widoków, które wyglądały na przeszłość Mayors.
 
