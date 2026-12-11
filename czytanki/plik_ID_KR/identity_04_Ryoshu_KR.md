@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,24 +24,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                      | Sezon                              | Grzech wyróżniony | Tagi                               | Słowa kluczowe   |
-| -------: | ----------------------------- | ---------------------------------- | ----------------- | ---------------------------------- | ---------------- |
-|        0 | LCB 수감자                    | Standard                           | 탐식              | 림버스 컴퍼니, LCB                 | 호흡             |
-|       00 | 남부 세븐 협회 6과            | Standard                           | 나태              | 해결사, 세븐 협회                  | 파열             |
-|      000 | 흑운회 와카슈                 | Standard                           | 탐식              | 조직, 흑운회                       | 출혈             |
-|      000 | 료. 고. 파. 주방장            | Season 1: Orientation [Event]      | 색욕              | 조직, 뒷골목, 료.고.파             | 출혈             |
-|      000 | W사 3등급 정리 요원           | Standard                           | 오만              | W사                                | 충전             |
-|       00 | LCCB 대리                     | Season 3: Bon Voyage               | 색욕              | 림버스 컴퍼니, LCC                 | 호흡, 진동, 파열 |
-|       00 | 남부 리우 협회 4과            | Standard                           | 탐식              | 해결사, 리우 협회                  | 화상             |
-|      000 | 에드가 가문 치프 버틀러       | Season 4: Clear All Cathy          | 오만              | 해결사, 에드가 가문                | 호흡             |
-|       00 | 20구 유로지비                 | Season 4: Clear All Cathy [Event]  | 색욕              | 조직, 유로지비                     | 진동             |
-|      000 | 로보토미 E.G.O:: 적안・참회   | Walpurgisnacht - IV                | 우울              | 로보토미 본사, E.G.O 장비, L Corp. | 충전, 출혈       |
-|      000 | 흑수 - 묘                     | Season 5: Oblivion [Event]         | 색욕              | 흑수, 흑수 - 묘, H사               | 파열             |
-|      000 | N사 E.G.O:: 경멸, 경외        | Season 6: Zàng Huā Yín             | 질투              | E.G.O 장비, N사                    | 출혈, 진동       |
-|      000 | 홍원 방랑무사                 | Season 6: Zàng Huā Yín             | 우울              | H사                                | 호흡, 파열       |
-|      000 | 로보토미 E.G.O:: 잔향・외로움 | Walpurgisnacht - VIII              | 나태              | E.G.O 장비, 로보토미 본사, L Corp. | 침잠, 진동       |
-|      000 | 거미집의 검                   | Season 7: Kumo no ito · oti on akA | 탐식              | 손가락, 지혜성, 소지, 거미집       | 화상, 출혈, 호흡 |
-|      000 | 오트쿠튀르:: 르누아르 신발관  | Season 8: Punctum                  | 나태              | 르누아르, 시지프                   | 충전, 진동       |
+| Rzadkość | Identity                      | Sezon                                        | Grzech wyróżniony | Tagi                               | Słowa kluczowe   |
+| -------: | ----------------------------- | -------------------------------------------- | ----------------- | ---------------------------------- | ---------------- |
+|        0 | LCB 수감자                    | Standard                                     | 탐식              | 림버스 컴퍼니, LCB                 | 호흡             |
+|       00 | 남부 세븐 협회 6과            | Standard                                     | 나태              | 해결사, 세븐 협회                  | 파열             |
+|      000 | 흑운회 와카슈                 | Standard                                     | 탐식              | 조직, 흑운회                       | 출혈             |
+|      000 | 료. 고. 파. 주방장            | Season 1: Orientation [Hell's Chicken]       | 색욕              | 조직, 뒷골목, 료.고.파             | 출혈             |
+|      000 | W사 3등급 정리 요원           | Standard                                     | 오만              | W사                                | 충전             |
+|       00 | LCCB 대리                     | Season 3: Bon Voyage                         | 색욕              | 림버스 컴퍼니, LCC                 | 호흡, 진동, 파열 |
+|       00 | 남부 리우 협회 4과            | Standard                                     | 탐식              | 해결사, 리우 협회                  | 화상             |
+|      000 | 에드가 가문 치프 버틀러       | Season 4: Clear All Cathy                    | 오만              | 해결사, 에드가 가문                | 호흡             |
+|       00 | 20구 유로지비                 | Season 4: Clear All Cathy [Timekilling Time] | 색욕              | 조직, 유로지비                     | 진동             |
+|      000 | 로보토미 E.G.O:: 적안・참회   | Walpurgisnacht - IV                          | 우울              | 로보토미 본사, E.G.O 장비, L Corp. | 충전, 출혈       |
+|      000 | 흑수 - 묘                     | Season 5: Oblivion [Nocturnal Sweeping]      | 색욕              | 흑수, 흑수 - 묘, H사               | 파열             |
+|      000 | N사 E.G.O:: 경멸, 경외        | Season 6: Zàng Huā Yín                       | 질투              | E.G.O 장비, N사                    | 출혈, 진동       |
+|      000 | 홍원 방랑무사                 | Season 6: Zàng Huā Yín                       | 우울              | H사                                | 호흡, 파열       |
+|      000 | 로보토미 E.G.O:: 잔향・외로움 | Walpurgisnacht - VIII                        | 나태              | E.G.O 장비, 로보토미 본사, L Corp. | 침잠, 진동       |
+|      000 | 거미집의 검                   | Season 7: Kumo no ito · oti on akA           | 탐식              | 손가락, 지혜성, 소지, 거미집       | 화상, 출혈, 호흡 |
+|      000 | 오트쿠튀르:: 르누아르 신발관  | Season 8: Punctum                            | 나태              | 르누아르, 시지프                   | 충전, 진동       |
 
 ## Profile
 
@@ -355,12 +355,12 @@ Moneta 2: [적중시] 공격 레벨 감소 5 부여
 - **전투 패배:** 혼자 했으면 진작에 다 끝냈을 거야.
 
 ### 000 료. 고. 파. 주방장 — 료슈
-Season 1: Orientation [Event]
+Season 1: Orientation [Hell's Chicken]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | Season 1: Orientation [Event]                    |
+| Sezon                     | Season 1: Orientation [Hell's Chicken]           |
 | HP                        | 70 (+2,4 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                            |
 | Poziom obrony             | poziom −2                                        |
@@ -1050,12 +1050,12 @@ Moneta 2: [적 처치 시] [버.표]가 있는 무작위 대상에게 스킬 1�
 - **전투 패배:** 사냥 실패다… 보완할 점이 많이 보이는군. 후, 버틀러들도 문제지만… 주인놈, 확실한 재교육이 필요하겠어.
 
 ### 00 20구 유로지비 — 료슈
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Timekilling Time]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 00                                               |
-| Sezon                     | Season 4: Clear All Cathy [Event]                |
+| Sezon                     | Season 4: Clear All Cathy [Timekilling Time]     |
 | HP                        | 71 (+2,4 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +0                                        |
@@ -1408,12 +1408,12 @@ Moneta 2: [적중시] [참회] 2 얻음 (턴 당 1회)
 - **전투 패배:** 곧 감미로운 트럼펫 경보와 비명 소리가 들릴 거다. 잘나신 관리자 놈이 수습하겠다고 또 난리를 피울 테지. 꽤 재밌는 관람이 되겠군… 훗.
 
 ### 000 흑수 - 묘 — 료슈
-Season 5: Oblivion [Event]
+Season 5: Oblivion [Nocturnal Sweeping]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | Season 5: Oblivion [Event]                       |
+| Sezon                     | Season 5: Oblivion [Nocturnal Sweeping]          |
 | HP                        | 69 (+2,34 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −2                                        |

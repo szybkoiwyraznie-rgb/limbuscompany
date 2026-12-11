@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,25 +24,28 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                        | Sezon                                      | Grzech wyróżniony | Tagi                                      | Słowa kluczowe   |
-| -------: | ------------------------------- | ------------------------------------------ | ----------------- | ----------------------------------------- | ---------------- |
-|        0 | LCB 수감자                      | Standard                                   | 질투              | 림버스 컴퍼니, LCB                        | 진동             |
-|       00 | 남부 시 협회 5과                | Standard                                   | 색욕              | 해결사, 시 협회                           | 호흡             |
-|      000 | R사 제 4무리 토끼팀             | Standard                                   | 분노              | R사                                       | 충전, 출혈, 파열 |
-|       00 | N사 작은 망치                   | Season 1: Orientation                      | 분노              | N사, N사 광신도                           | 출혈             |
-|      000 | 로보토미 E.G.O:: 여우비         | Season 2: Reminiscence                     | 질투              | E.G.O 장비, 기술해방연합                  | 침잠, 파열       |
-|       00 | 남부 세븐 협회 4과              | Standard                                   | 탐식              | 해결사, 세븐 협회                         | 파열             |
-|      000 | 피쿼드호 작살잡이               | Season 3: Bon Voyage                       | 질투              | 피쿼드호                                  | 호흡, 출혈       |
-|      000 | 남부 외우피 협회 3과            | Standard                                   | 질투              | 해결사, 외우피 협회                       | 진동             |
-|       00 | 멀티크랙 사무소 해결사          | Season 4: Clear All Cathy [Event]          | 질투              | 해결사, 기계 융화 생명체, 멀티크랙 사무소 | 충전             |
-|      000 | 와일드헌트                      | Season 4: Clear All Cathy                  | 질투              | 와일드헌트, 워더링하이츠                  | 침잠             |
-|      000 | 마침표 사무소 해결사            | Walpurgisnacht - V                         | 우울              | 해결사, 마침표 사무소                     | 호흡             |
-|      000 | 흑운회 와카슈                   | Season 5: Oblivion [Event]                 | 분노              | 조직, 흑운회                              | 출혈             |
-|      000 | W사 4등급 정리 요원 - CCA       | Season 6: Zàng Huā Yín [Event]             | 탐식              | W사                                       | 충전, 파열       |
-|      000 | 흑수 - 유 필두                  | Season 6: Zàng Huā Yín                     | 분노              | 흑수, 흑수 필두, H사, 흑수 - 유           | 파열, 화상       |
-|      000 | 중지 작은 형님                  | Season 7: Kumo no ito · oti on akA [Event] | 질투              | 손가락, 중지                              | 출혈, 화상       |
-|      000 | 거미집 엄지 제자                | Season 7: Kumo no ito · oti on akA         | 분노              | 손가락, 엄지, 거미집                      | 진동, 화상       |
-|      000 | 오트쿠튀르:: 르루주 바느질의 왕 | Season 8: Punctum                          | 색욕              | 르루주, 시지프                            | 출혈, 충전       |
+| Rzadkość | Identity                        | Sezon                                                   | Grzech wyróżniony | Tagi                                      | Słowa kluczowe   |
+| -------: | ------------------------------- | ------------------------------------------------------- | ----------------- | ----------------------------------------- | ---------------- |
+|        0 | LCB 수감자                      | Standard                                                | 질투              | 림버스 컴퍼니, LCB                        | 진동             |
+|       00 | 남부 시 협회 5과                | Standard                                                | 색욕              | 해결사, 시 협회                           | 호흡             |
+|      000 | R사 제 4무리 토끼팀             | Standard                                                | 분노              | R사                                       | 충전, 출혈, 파열 |
+|       00 | N사 작은 망치                   | Season 1: Orientation                                   | 분노              | N사, N사 광신도                           | 출혈             |
+|      000 | 로보토미 E.G.O:: 여우비         | Season 2: Reminiscence                                  | 질투              | E.G.O 장비, 기술해방연합                  | 침잠, 파열       |
+|       00 | 남부 세븐 협회 4과              | Standard                                                | 탐식              | 해결사, 세븐 협회                         | 파열             |
+|      000 | 피쿼드호 작살잡이               | Season 3: Bon Voyage                                    | 질투              | 피쿼드호                                  | 호흡, 출혈       |
+|      000 | 남부 외우피 협회 3과            | Standard                                                | 질투              | 해결사, 외우피 협회                       | 진동             |
+|       00 | 멀티크랙 사무소 해결사          | Season 4: Clear All Cathy [Murder on the WARP Express]  | 질투              | 해결사, 기계 융화 생명체, 멀티크랙 사무소 | 충전             |
+|      000 | 와일드헌트                      | Season 4: Clear All Cathy                               | 질투              | 와일드헌트, 워더링하이츠                  | 침잠             |
+|      000 | 마침표 사무소 해결사            | Walpurgisnacht - V                                      | 우울              | 해결사, 마침표 사무소                     | 호흡             |
+|      000 | 흑운회 와카슈                   | Season 5: Oblivion [Yield My Flesh to Claim Their Bones | 분노              | 조직, 흑운회                              | 출혈             |
+|          |                                 |   BokGak]                                               |                   |                                           |                  |
+|      000 | W사 4등급 정리 요원 - CCA       | Season 6: Zàng Huā Yín [Murder on the WARP Express      | 탐식              | W사                                       | 충전, 파열       |
+|          |                                 |   BokGak]                                               |                   |                                           |                  |
+|      000 | 흑수 - 유 필두                  | Season 6: Zàng Huā Yín                                  | 분노              | 흑수, 흑수 필두, H사, 흑수 - 유           | 파열, 화상       |
+|      000 | 중지 작은 형님                  | Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping  | 질투              | 손가락, 중지                              | 출혈, 화상       |
+|          |                                 |   BokGak]                                               |                   |                                           |                  |
+|      000 | 거미집 엄지 제자                | Season 7: Kumo no ito · oti on akA                      | 분노              | 손가락, 엄지, 거미집                      | 진동, 화상       |
+|      000 | 오트쿠튀르:: 르루주 바느질의 왕 | Season 8: Punctum                                       | 색욕              | 르루주, 시지프                            | 출혈, 충전       |
 
 ## Profile
 
@@ -1015,21 +1018,21 @@ Moneta 3: [적중시] 대상의 [진동] 위력과 횟수의 합이 20 이상이
 - **전투 패배:** 또 계약 하나가 파기됐네. 하… 이런건 실적으로 칠 수도 없다고. 쯧, 다음 건으로 넘어가야지.
 
 ### 00 멀티크랙 사무소 해결사 — 히스클리프
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Murder on the WARP Express]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 00                                               |
-| Sezon                     | Season 4: Clear All Cathy [Event]                |
-| HP                        | 71 (+2,55 za poziom)                             |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
-| Poziom obrony             | poziom −1                                        |
-| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
-| Grzech wyróżniony         | 질투                                             |
-| Tagi                      | 해결사, 기계 융화 생명체, 멀티크랙 사무소        |
-| Słowa kluczowe            | 충전                                             |
-| Data aktualizacji         | 20240808                                         |
+| Parametr                  | Wartość bazowa                                         |
+| ------------------------- | ------------------------------------------------------ |
+| Rzadkość                  | 00                                                     |
+| Sezon                     | Season 4: Clear All Cathy [Murder on the WARP Express] |
+| HP                        | 71 (+2,55 za poziom)                                   |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                  |
+| Poziom obrony             | poziom −1                                              |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤)       |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                        |
+| Grzech wyróżniony         | 질투                                                   |
+| Tagi                      | 해결사, 기계 융화 생명체, 멀티크랙 사무소              |
+| Słowa kluczowe            | 충전                                                   |
+| Data aktualizacji         | 20240808                                               |
 
 #### Umiejętność 1 (×3): 40S-2 가동
 
@@ -1710,21 +1713,21 @@ Moneta 1: [파괴 불가 코인]
 - **전투 패배:** 거기서 좀 더 신중히 쏴야 했나…? 아니, 탄을 잘못 골랐나… 하, 뭐든 어때… 내가 좀 부족했던 건 사실이니까.
 
 ### 000 흑운회 와카슈 — 히스클리프
-Season 5: Oblivion [Event]
+Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 000                                              |
-| Sezon                     | Season 5: Oblivion [Event]                       |
-| HP                        | 70 (+3,19 za poziom)                             |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                            |
-| Poziom obrony             | poziom +3                                        |
-| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Przełamania (HP)    | 60% / 30%                                        |
-| Grzech wyróżniony         | 분노                                             |
-| Tagi                      | 조직, 흑운회                                     |
-| Słowa kluczowe            | 출혈                                             |
-| Data aktualizacji         | 20250206                                         |
+| Parametr                  | Wartość bazowa                                                  |
+| ------------------------- | --------------------------------------------------------------- |
+| Rzadkość                  | 000                                                             |
+| Sezon                     | Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak] |
+| HP                        | 70 (+3,19 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                           |
+| Poziom obrony             | poziom +3                                                       |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약)                |
+| Progi Przełamania (HP)    | 60% / 30%                                                       |
+| Grzech wyróżniony         | 분노                                                            |
+| Tagi                      | 조직, 흑운회                                                    |
+| Słowa kluczowe            | 출혈                                                            |
+| Data aktualizacji         | 20250206                                                        |
 
 #### Umiejętność 1 (×3): 구름베기
 
@@ -1925,21 +1928,21 @@ Moneta 1: [적중시] 자신에게 [임전]이 있으면 코인 1회 재사용 (
 - **전투 패배:** 아이씨… 쪽팔리게… 야, 난 이거 수습할 때까진 죽어도 안 돌아갈 거다. 부조장한테는… 다음 조직 회의 전까지는 돌아갈 거라고 전해.
 
 ### 000 W사 4등급 정리 요원 - CCA — 히스클리프
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 000                                              |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                   |
-| HP                        | 99 (+3,41 za poziom)                             |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
-| Poziom obrony             | poziom +3                                        |
-| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Przełamania (HP)    | 50%                                              |
-| Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | W사                                              |
-| Słowa kluczowe            | 충전, 파열                                       |
-| Data aktualizacji         | 20251023                                         |
+| Parametr                  | Wartość bazowa                                             |
+| ------------------------- | ---------------------------------------------------------- |
+| Rzadkość                  | 000                                                        |
+| Sezon                     | Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak] |
+| HP                        | 99 (+3,41 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                      |
+| Poziom obrony             | poziom +3                                                  |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤)           |
+| Progi Przełamania (HP)    | 50%                                                        |
+| Grzech wyróżniony         | 탐식                                                       |
+| Tagi                      | W사                                                        |
+| Słowa kluczowe            | 충전, 파열                                                 |
+| Data aktualizacji         | 20251023                                                   |
 
 #### Umiejętność 1 (×3): 혼잡승객 정리
 
@@ -2342,21 +2345,21 @@ Moneta 2: [적중시] [화상] 1 부여
 - **전투 패배:** 주군!!! 여기서 쳐튀라는게 말이 맞습니까?! 이제, 이제 저 한심한 닭대가리들 모가지가 다 떨어져서 내가 좀 재미보려고 하는데, 어?! 아오오오, 씨. 이걸 안 들을 수도 없고…
 
 ### 000 중지 작은 형님 — 히스클리프
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 000                                              |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]       |
-| HP                        | 90 (+3,2 za poziom)                              |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                            |
-| Poziom obrony             | poziom +5                                        |
-| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤) |
-| Progi Przełamania (HP)    | 50%                                              |
-| Grzech wyróżniony         | 질투                                             |
-| Tagi                      | 손가락, 중지                                     |
-| Słowa kluczowe            | 출혈, 화상                                       |
-| Data aktualizacji         | 20260430                                         |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak] |
+| HP                        | 90 (+3,2 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | 참격 ×2 (취약), 관통 ×1 (보통), 타격 ×0,5 (견딤)               |
+| Progi Przełamania (HP)    | 50%                                                            |
+| Grzech wyróżniony         | 질투                                                           |
+| Tagi                      | 손가락, 중지                                                   |
+| Słowa kluczowe            | 출혈, 화상                                                     |
+| Data aktualizacji         | 20260430                                                       |
 
 #### Umiejętność 1 (×3): 발길질
 

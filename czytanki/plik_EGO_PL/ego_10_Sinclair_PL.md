@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -98,7 +98,7 @@ Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 10 [Krwawienie]
 Moneta 1: [Nieudane Zabicie] następnej tury zyskuje 3 [Wzrost Mocy Ataku]
 
 ### Dożywotni Gulasz
-Season 1: Orientation [Event]
+Season 1: Orientation [Hell's Chicken]
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 

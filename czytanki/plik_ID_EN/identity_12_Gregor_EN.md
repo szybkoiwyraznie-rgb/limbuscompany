@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -25,25 +25,27 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                | Sezon                                      | Grzech wyróżniony | Tagi                                            | Słowa kluczowe          |
-| -------: | --------------------------------------- | ------------------------------------------ | ----------------- | ----------------------------------------------- | ----------------------- |
-|        0 | LCB Sinner                              | Standard                                   | Gloom             | Limbus Company, LCB                             | Rupture                 |
-|       00 | Liu Assoc. South Section 6              | Standard                                   | Wrath             | Fixer, Liu Association                          | Burn                    |
-|      000 | G Corp. Manager Corporal                | Season 1: Orientation                      | Glut.             | G Corp.                                         | Rupture                 |
-|       00 | R.B. Sous-chef                          | Season 1: Orientation [Event]              | Lust              | Syndicate, The Backstreets, R.B.                | Bleed                   |
-|       00 | Rosespanner Workshop Fixer              | Season 2: Reminiscence                     | Glut.             | Fixer, Rosespanner Workshop                     | Charge, Tremor, Rupture |
-|      000 | Zwei Assoc. South Section 4             | Standard                                   | Sloth             | Fixer, Zwei Association                         | —                       |
-|      000 | Twinhook Pirates First Mate             | Season 3: Bon Voyage                       | Lust              | Syndicate, Twinhook Pirates                     | Poise, Bleed            |
-|       00 | Kurokumo Clan Captain                   | Season 3: Bon Voyage [Event]               | Lust              | Syndicate, Kurokumo Clan                        | Bleed                   |
-|      000 | Edgar Family Heir                       | Season 4: Clear All Cathy                  | Gloom             | Edgar Family                                    | Sinking                 |
-|      000 | The Priest of La Manchaland             | Season 5: Oblivion                         | Gloom             | Bloodfiend, Third Kindred, La Manchaland        | Bleed, Rupture          |
-|      000 | Firefist Office Survivor                | Season 5: Oblivion                         | Lust              | Fixer, Firefist Office                          | Burn                    |
-|      000 | Heishou Pack - Si Branch                | Season 6: Zàng Huā Yín                     | Pride             | Heishou Pack, Heishou Pack - Si Branch, H Corp. | Rupture, Poise          |
-|      000 | Night Awls Capitano                     | Walpurgisnacht - VII                       | Sloth             | Syndicate, Night Awls                           | Tremor, Bleed           |
-|      000 | Lobotomy E.G.O::Lamp                    | Season 7: Kumo no ito · oti on akA         | Gloom             | E.G.O Gear, Limbus Company, LCE                 | Sinking, Burn           |
-|      000 | LCE E.G.O:: AEDD                        | Season 7: Kumo no ito · oti on akA [Event] | Envy              | E.G.O Gear, Limbus Company, LCE                 | Charge, Rupture         |
-|      000 | Dawn Office Rep                         | Walpurgisnacht - IX                        | Wrath             | Fixer, Dawn Office                              | Burn, Tremor            |
-|      000 | Haute Couture:: Le Rouge B2F Skein Nest | Season 8: Punctum                          | Glut.             | Le Rouge, Sisyphe                               | Bleed, Charge           |
+| Rzadkość | Identity                                | Sezon                                   | Grzech wyróżniony | Tagi                                            | Słowa kluczowe          |
+| -------: | --------------------------------------- | --------------------------------------- | ----------------- | ----------------------------------------------- | ----------------------- |
+|        0 | LCB Sinner                              | Standard                                | Gloom             | Limbus Company, LCB                             | Rupture                 |
+|       00 | Liu Assoc. South Section 6              | Standard                                | Wrath             | Fixer, Liu Association                          | Burn                    |
+|      000 | G Corp. Manager Corporal                | Season 1: Orientation                   | Glut.             | G Corp.                                         | Rupture                 |
+|       00 | R.B. Sous-chef                          | Season 1: Orientation [Hell's Chicken]  | Lust              | Syndicate, The Backstreets, R.B.                | Bleed                   |
+|       00 | Rosespanner Workshop Fixer              | Season 2: Reminiscence                  | Glut.             | Fixer, Rosespanner Workshop                     | Charge, Tremor, Rupture |
+|      000 | Zwei Assoc. South Section 4             | Standard                                | Sloth             | Fixer, Zwei Association                         | —                       |
+|      000 | Twinhook Pirates First Mate             | Season 3: Bon Voyage                    | Lust              | Syndicate, Twinhook Pirates                     | Poise, Bleed            |
+|       00 | Kurokumo Clan Captain                   | Season 3: Bon Voyage [Yield My Flesh to | Lust              | Syndicate, Kurokumo Clan                        | Bleed                   |
+|          |                                         |   Claim Their Bones]                    |                   |                                                 |                         |
+|      000 | Edgar Family Heir                       | Season 4: Clear All Cathy               | Gloom             | Edgar Family                                    | Sinking                 |
+|      000 | The Priest of La Manchaland             | Season 5: Oblivion                      | Gloom             | Bloodfiend, Third Kindred, La Manchaland        | Bleed, Rupture          |
+|      000 | Firefist Office Survivor                | Season 5: Oblivion                      | Lust              | Fixer, Firefist Office                          | Burn                    |
+|      000 | Heishou Pack - Si Branch                | Season 6: Zàng Huā Yín                  | Pride             | Heishou Pack, Heishou Pack - Si Branch, H Corp. | Rupture, Poise          |
+|      000 | Night Awls Capitano                     | Walpurgisnacht - VII                    | Sloth             | Syndicate, Night Awls                           | Tremor, Bleed           |
+|      000 | Lobotomy E.G.O::Lamp                    | Season 7: Kumo no ito · oti on akA      | Gloom             | E.G.O Gear, Limbus Company, LCE                 | Sinking, Burn           |
+|      000 | LCE E.G.O:: AEDD                        | Season 7: Kumo no ito · oti on akA [LCB | Envy              | E.G.O Gear, Limbus Company, LCE                 | Charge, Rupture         |
+|          |                                         |   Regular Check-Up BokGak]              |                   |                                                 |                         |
+|      000 | Dawn Office Rep                         | Walpurgisnacht - IX                     | Wrath             | Fixer, Dawn Office                              | Burn, Tremor            |
+|      000 | Haute Couture:: Le Rouge B2F Skein Nest | Season 8: Punctum                       | Glut.             | Le Rouge, Sisyphe                               | Bleed, Charge           |
 
 ## Profile
 
@@ -383,12 +385,12 @@ The ally with the least HP heals 5 HP after winning a clash.
 - **Defeat Wail:** This… is what a war is. I was wholly unqualified.
 
 ### 00 R.B. Sous-chef — Gregor
-Season 1: Orientation [Event]
+Season 1: Orientation [Hell's Chicken]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | Season 1: Orientation [Event]                             |
+| Sezon                     | Season 1: Orientation [Hell's Chicken]                    |
 | HP                        | 76 (+2,7 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -885,21 +887,21 @@ If 1 ally that has the most Poise defeats an enemy, gain 1 Pierce DMG Up next tu
 - **Defeat Wail:** Haah... I got your faces and names... Once the Big Sister gets here, you're finished. All of you.
 
 ### 00 Kurokumo Clan Captain — Gregor
-Season 3: Bon Voyage [Event]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 00                                                        |
-| Sezon                     | Season 3: Bon Voyage [Event]                              |
-| HP                        | 76 (+2,6 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
-| Poziom obrony             | poziom +1                                                 |
-| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 65% / 35% / 15%                                           |
-| Grzech wyróżniony         | Lust                                                      |
-| Tagi                      | Syndicate, Kurokumo Clan                                  |
-| Słowa kluczowe            | Bleed                                                     |
-| Data aktualizacji         | 20240222                                                  |
+| Parametr                  | Wartość bazowa                                             |
+| ------------------------- | ---------------------------------------------------------- |
+| Rzadkość                  | 00                                                         |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] |
+| HP                        | 76 (+2,6 za poziom)                                        |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
+| Poziom obrony             | poziom +1                                                  |
+| Odporności                | Slash ×1 (Normal), Pierce ×0,5 (Endure), Blunt ×2 (Fatal)  |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                            |
+| Grzech wyróżniony         | Lust                                                       |
+| Tagi                      | Syndicate, Kurokumo Clan                                   |
+| Słowa kluczowe            | Bleed                                                      |
+| Data aktualizacji         | 20240222                                                   |
 
 #### Umiejętność 1 (×3): Lenticular Rend
 
@@ -2177,21 +2179,21 @@ Turn End: Apply the following to the ally with the earliest Deployment order amo
 - **Defeat Wail:** Hah... I see. There never was any beast... in this forest...
 
 ### 000 LCE E.G.O:: AEDD — Gregor
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up BokGak]
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
-| HP                        | 86 (+3,14 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                     |
-| Poziom obrony             | poziom +3                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 60% / 30%                                                 |
-| Grzech wyróżniony         | Envy                                                      |
-| Tagi                      | E.G.O Gear, Limbus Company, LCE                           |
-| Słowa kluczowe            | Charge, Rupture                                           |
-| Data aktualizacji         | 20260319                                                  |
+| Parametr                  | Wartość bazowa                                                   |
+| ------------------------- | ---------------------------------------------------------------- |
+| Rzadkość                  | 000                                                              |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up BokGak] |
+| HP                        | 86 (+3,14 za poziom)                                             |
+| Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                            |
+| Poziom obrony             | poziom +3                                                        |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)        |
+| Progi Przełamania (HP)    | 60% / 30%                                                        |
+| Grzech wyróżniony         | Envy                                                             |
+| Tagi                      | E.G.O Gear, Limbus Company, LCE                                  |
+| Słowa kluczowe            | Charge, Rupture                                                  |
+| Data aktualizacji         | 20260319                                                         |
 
 #### Umiejętność 1 (×3): Electric Release
 

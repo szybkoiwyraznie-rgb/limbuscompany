@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,28 +24,29 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                       | Sezon                                      | Grzech wyróżniony | Tagi                                 | Słowa kluczowe   |
-| -------: | ---------------------------------------------- | ------------------------------------------ | ----------------- | ------------------------------------ | ---------------- |
-|        0 | LCB Sinner                                     | Standard                                   | Pride             | Limbus Company, LCB                  | Sinking, Rupture |
-|       00 | Kurokumo Clan Wakashu                          | Standard                                   | Lust              | Syndicate, Kurokumo Clan             | Bleed            |
-|      000 | Tingtang Gang Gangleader                       | Season 1: Orientation                      | Envy              | Syndicate, The Backstreets, Tingtang | Bleed            |
-|          |                                                |                                            |                   |   Gang                               |                  |
-|       00 | Liu Assoc. South Section 5                     | Standard                                   | Gloom             | Fixer, Liu Association               | Burn             |
-|      000 | K Corp. Class 3 Excision Staff                 | Season 2: Reminiscence                     | Glut.             | K Corp.                              | Rupture          |
-|       00 | W Corp. L2 Cleanup Agent                       | Standard                                   | Pride             | W Corp.                              | Rupture, Charge  |
-|       00 | Hook Office Fixer                              | Walpurgisnacht - I                         | Lust              | Fixer, The Backstreets, Hook Office  | Bleed            |
-|      000 | Dieci Assoc. South Section 4                   | Standard                                   | Sloth             | Fixer, Dieci Association             | Sinking          |
-|      000 | District 20 Yurodivy                           | Season 4: Clear All Cathy [Event]          | Gloom             | Syndicate, Yurodiviye                | Tremor           |
-|       00 | Fanghunt Office Fixer                          | Season 5: Oblivion                         | Glut.             | Fixer, Fanghunt Office               | Rupture          |
-|      000 | Full-Stop Office Rep                           | Walpurgisnacht - V                         | Sloth             | Fixer, Full-Stop Office              | Poise            |
-|      000 | R Corp. 4th Pack Reindeer                      | Standard                                   | Glut.             | R Corp.                              | Charge, Sinking  |
-|      000 | The Lord of Hongyuan                           | Season 6: Zàng Huā Yín                     | Gloom             | H Corp., Jia Family                  | Rupture, Poise   |
-|      000 | The House of Spiders: The Ring Nursefather     | Season 7: Kumo no ito · oti on akA         | Pride             | Mechanical Amalgam, The Fingers,     | Bleed, Charge    |
-|          |                                                |                                            |                   |   Maestro, School of Corporism, The  |                  |
-|          |                                                |                                            |                   |   Ring, The House of Spiders         |                  |
-|      000 | S Corp. Ch'unokkun                             | Season 7: Kumo no ito · oti on akA [Event] | Glut.             | Fixer, S Corp.                       | Bleed, Poise     |
-|      000 | Cinq Assoc. East Section 3                     | Standard                                   | Gloom             | Fixer, Cinq Association              | Poise, Burn      |
-|      000 | Haute Couture:: Le Noir 3F Public Address Room | Season 8: Punctum                          | Gloom             | Le Noir, Sisyphe                     | Charge, Tremor   |
+| Rzadkość | Identity                                       | Sezon                                  | Grzech wyróżniony | Tagi                                          | Słowa kluczowe   |
+| -------: | ---------------------------------------------- | -------------------------------------- | ----------------- | --------------------------------------------- | ---------------- |
+|        0 | LCB Sinner                                     | Standard                               | Pride             | Limbus Company, LCB                           | Sinking, Rupture |
+|       00 | Kurokumo Clan Wakashu                          | Standard                               | Lust              | Syndicate, Kurokumo Clan                      | Bleed            |
+|      000 | Tingtang Gang Gangleader                       | Season 1: Orientation                  | Envy              | Syndicate, The Backstreets, Tingtang Gang     | Bleed            |
+|       00 | Liu Assoc. South Section 5                     | Standard                               | Gloom             | Fixer, Liu Association                        | Burn             |
+|      000 | K Corp. Class 3 Excision Staff                 | Season 2: Reminiscence                 | Glut.             | K Corp.                                       | Rupture          |
+|       00 | W Corp. L2 Cleanup Agent                       | Standard                               | Pride             | W Corp.                                       | Rupture, Charge  |
+|       00 | Hook Office Fixer                              | Walpurgisnacht - I                     | Lust              | Fixer, The Backstreets, Hook Office           | Bleed            |
+|      000 | Dieci Assoc. South Section 4                   | Standard                               | Sloth             | Fixer, Dieci Association                      | Sinking          |
+|      000 | District 20 Yurodivy                           | Season 4: Clear All Cathy [Timekilling | Gloom             | Syndicate, Yurodiviye                         | Tremor           |
+|          |                                                |   Time]                                |                   |                                               |                  |
+|       00 | Fanghunt Office Fixer                          | Season 5: Oblivion                     | Glut.             | Fixer, Fanghunt Office                        | Rupture          |
+|      000 | Full-Stop Office Rep                           | Walpurgisnacht - V                     | Sloth             | Fixer, Full-Stop Office                       | Poise            |
+|      000 | R Corp. 4th Pack Reindeer                      | Standard                               | Glut.             | R Corp.                                       | Charge, Sinking  |
+|      000 | The Lord of Hongyuan                           | Season 6: Zàng Huā Yín                 | Gloom             | H Corp., Jia Family                           | Rupture, Poise   |
+|      000 | The House of Spiders: The Ring Nursefather     | Season 7: Kumo no ito · oti on akA     | Pride             | Mechanical Amalgam, The Fingers, Maestro,     | Bleed, Charge    |
+|          |                                                |                                        |                   |   School of Corporism, The Ring, The House of |                  |
+|          |                                                |                                        |                   |   Spiders                                     |                  |
+|      000 | S Corp. Ch'unokkun                             | Season 7: Kumo no ito · oti on akA     | Glut.             | Fixer, S Corp.                                | Bleed, Poise     |
+|          |                                                |   [Mnestic Experience]                 |                   |                                               |                  |
+|      000 | Cinq Assoc. East Section 3                     | Standard                               | Gloom             | Fixer, Cinq Association                       | Poise, Burn      |
+|      000 | Haute Couture:: Le Noir 3F Public Address Room | Season 8: Punctum                      | Gloom             | Le Noir, Sisyphe                              | Charge, Tremor   |
 
 ## Profile
 
@@ -989,12 +990,12 @@ Attack End: If the target is in a staggered or defeated state by an attack from 
 - **Defeat Wail:** Mm... Maybe I should've cast a wider net when collecting my knowledge... I probably shouldn't get too immersed in a single subject.
 
 ### 000 District 20 Yurodivy — Hong Lu
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Timekilling Time]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 4: Clear All Cathy [Event]                         |
+| Sezon                     | Season 4: Clear All Cathy [Timekilling Time]              |
 | HP                        | 70 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -2440,12 +2441,12 @@ Turn End: Inflict 2 [Offense Level Down] and +1 [Bleed] Count next turn on 1 ene
 - **Defeat Wail:** ... I have but one final request. How did my gallery appear... reflected in your eyes? Do you know... what was wanting...? Why could I not recreate... the magnum opus from so long ago...?
 
 ### 000 S Corp. Ch'unokkun — Hong Lu
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Mnestic Experience]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Mnestic Experience]   |
 | HP                        | 84 (+2,9 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +2                                                 |

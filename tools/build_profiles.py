@@ -19,6 +19,7 @@ source texts in ``index/``).
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path, PurePosixPath
 import re
 import sys
@@ -80,11 +81,27 @@ def season_titles(texts: Texts) -> dict[str, str]:
     return {k: one_line(to_markdown(v.get("content"))) for k, v in source.by_id("SeasonTitle", exact=False).items()}
 
 
-def season_label(row: dict, titles: dict[str, str]) -> str:
-    """In-game assignment of an Identity/E.G.O (E-121), e.g. ``Season 2: Reminiscence [Event]``.
+EVENTS_FILE = ROOT / "wiedza" / "wydarzenia_event.json"
+
+
+def event_names(kind: str, path: Path = EVENTS_FILE) -> dict[int, str]:
+    """Event of each ``[Event]`` Identity (``kind="identity"``) or E.G.O (``"ego"``), E-122.
+
+    The game data only flag such units (``additionalAttachment: EVENT``); the event itself comes
+    from the official notices, recorded in ``wiedza/wydarzenia_event.json``.
+    """
+    if not path.is_file():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return {int(k): v for k, v in (data.get(kind) or {}).items()}
+
+
+def season_label(row: dict, titles: dict[str, str], events: dict[int, str] | None = None) -> str:
+    """In-game assignment of an Identity/E.G.O (E-121), e.g. ``Season 3: Bon Voyage [Event]``.
 
     ``season`` 0 = Standard (also when the field is missing: the client reads it as 0),
-    1–899 = Season N (``additionalAttachment: EVENT`` → ``[Event]``), 8000 = collaboration,
+    1–899 = Season N (``additionalAttachment: EVENT`` → ``[<event name>]`` from ``events``,
+    ``[Event]`` when the event is not known — E-122), 8000 = collaboration,
     9101–9199 = Walpurgisnacht N (Roman numeral). Names come from ``SeasonTitle``; titles written
     in capitals are shown in title case, as on the game's Limbus Pass banners.
     """
@@ -102,7 +119,9 @@ def season_label(row: dict, titles: dict[str, str]) -> str:
     if name.isupper():
         name = name.title()
     label = f"Season {value}: {name}" if name else f"Season {value}"
-    return label + (" [Event]" if row.get("additionalAttachment") == "EVENT" else "")
+    if row.get("additionalAttachment") != "EVENT":
+        return label
+    return f"{label} [{(events or {}).get(row.get('id'), 'Event')}]"
 
 
 def resist_name(value: float, names: dict[str, str] | None = None) -> str:
@@ -152,6 +171,7 @@ class Library:
         self.ui = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("BattleUIText").items()}
         self.resists = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("ResistText").items()}
         self.season_titles = season_titles(texts)
+        self.events = event_names("identity")
         # przynależność: kod ``associationList`` → nazwa z ``UnitKeyword_<KOD>`` (E-101)
         self.associations = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("UnitKeyword").items()}
         self.voices: dict[int, list[dict]] = {}
@@ -166,7 +186,7 @@ class Library:
         return to_markdown(text, self.texts.keywords)
 
     def season(self, row: dict) -> str:
-        return season_label(row, self.season_titles)
+        return season_label(row, self.season_titles, self.events)
 
     def sin(self, key: object) -> str:
         return self.sins.get(str(key), str(key).title() if key else "—")
@@ -310,7 +330,7 @@ class Library:
                "coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.",
                "- **Poziom ataku/obrony** to korekta względem poziomu postaci.",
                "- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, "
-               "`Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.",
+               "`Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.",
                "- **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); "
                "warunki niektórych umiejętności i pasywek odwołują się do nich.",
                f"- **Odporności**: mnożnik obrażeń danego typu (×2 = {resist_name(2.0, self.resists)}, "

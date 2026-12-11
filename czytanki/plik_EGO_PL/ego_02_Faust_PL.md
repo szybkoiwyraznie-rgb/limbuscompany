@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -266,7 +266,7 @@ Moneta 1: [Przy Trafieniu] zamienia 2 [Oparzenie] celu na 1 [Spadek Poziomu Obro
 - jeżeli cel ma mniej niż 10 Siły [Oparzenie], ta jednostka może użyć nadmiaru własnej Siły [Oparzenie] ponad 30 do powyższego efektu
 
 ### Wieczność
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Timekilling Time]
 
 *Wyłączny Sprzęt E.G.O Faust*
 
@@ -562,7 +562,7 @@ Moneta 4: [Początek Monety] jeżeli obrażenia tej Umiejętności nie Przełama
 Moneta 4: [Przy Trafieniu] Nakłada 3 [Oparzenie]
 
 ### Gwiazda Płomiennego Kwiatu
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up BokGak]
 
 *Wyłączny Sprzęt E.G.O Faust*
 

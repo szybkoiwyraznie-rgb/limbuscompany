@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -214,7 +214,7 @@ Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +50% obrażeń
 Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
 
 ### Soda
-Season 2: Reminiscence [Event]
+Season 2: Reminiscence [S.E.A]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
@@ -390,7 +390,7 @@ Moneta 1: [Przy Trafieniu] nakłada (10 + (najwyższy Rezonans x 2,5)) [Krwawien
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Krwawienie]
 
 ### Ból w Piersi
-Season 5: Oblivion [Event]
+Season 5: Oblivion [LCB Regular Check-Up]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 

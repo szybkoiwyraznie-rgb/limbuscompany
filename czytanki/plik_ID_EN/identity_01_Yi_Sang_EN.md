@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,29 +24,31 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                    | Sezon                              | Grzech wyróżniony | Tagi                                            | Słowa kluczowe  |
-| -------: | ------------------------------------------- | ---------------------------------- | ----------------- | ----------------------------------------------- | --------------- |
-|        0 | LCB Sinner                                  | Standard                           | Gloom             | Limbus Company, LCB                             | Sinking         |
-|       00 | Seven Assoc. South Section 6                | Standard                           | Gloom             | Fixer, Seven Association                        | Rupture         |
-|      000 | Blade Lineage Salsu                         | Standard                           | Pride             | Syndicate, Blade Lineage                        | Poise           |
-|      000 | Effloresced E.G.O::Spicebush                | Season 2: Reminiscence             | Sloth             | Technology Liberation Alliance                  | Tremor, Sinking |
-|       00 | Molar Office Fixer                          | Season 2: Reminiscence [Event]     | Sloth             | Fixer, Molar Office                             | Tremor          |
-|      000 | W Corp. L3 Cleanup Agent                    | Standard                           | Envy              | W Corp.                                         | Charge, Rupture |
-|       00 | The Pequod First Mate                       | Season 3: Bon Voyage               | Pride             | The Pequod                                      | Bleed, Poise    |
-|       00 | Dieci Assoc. South Section 4                | Standard                           | Glut.             | Fixer, Dieci Association                        | Sinking         |
-|      000 | The Ring Pointillist Student                | Standard                           | Lust              | The Fingers, Student, School of Pointillism,    | Bleed           |
-|          |                                             |                                    |                   |   The Ring                                      |                 |
-|      000 | Lobotomy E.G.O:: Solemn Lament              | Walpurgisnacht - IV                | Gloom             | Lobotomy Corp. Headquarters, E.G.O Gear, L      | Sinking         |
-|          |                                             |                                    |                   |   Corp.                                         |                 |
-|       00 | LCE E.G.O:: Lantern                         | Season 5: Oblivion [Event]         | Glut.             | E.G.O Gear, Limbus Company, LCE                 | Rupture         |
-|      000 | Liu Assoc. South Section 3                  | Standard                           | Sloth             | Fixer, Liu Association                          | Burn            |
-|      000 | N Corp. E.G.O:: Fell Bullet                 | Season 6: Zàng Huā Yín             | Wrath             | E.G.O Gear, N Corp.                             | Bleed, Poise    |
-|      000 | Heishou Pack - Wu Branch Adept              | Season 6: Zàng Huā Yín [Event]     | Sloth             | Heishou Pack, Heishou Pack Adept, Jia Family,   | Rupture, Tremor |
-|          |                                             |                                    |                   |   Heishou Pack - Wu Branch, H Corp.             |                 |
-|      000 | The House of Spiders: The Index Nursefather | Season 7: Kumo no ito · oti on akA | Glut.             | The Fingers, The Oracle's Proxy, The Index, The | Sinking, Poise  |
-|          |                                             |                                    |                   |   House of Spiders                              |                 |
-|      000 | LCE E.G.O:: Dimension Shredder              | Season 7: Kumo no ito · oti on akA | Pride             | E.G.O Gear, Limbus Company, LCE                 | Charge, Rupture |
-|      000 | Haute Couture:: Le Noir B3F Drying Room     | Season 8: Punctum                  | Glut.             | Le Noir, Sisyphe                                | Charge, Tremor  |
+| Rzadkość | Identity                                    | Sezon                                       | Grzech wyróżniony | Tagi                                  | Słowa kluczowe  |
+| -------: | ------------------------------------------- | ------------------------------------------- | ----------------- | ------------------------------------- | --------------- |
+|        0 | LCB Sinner                                  | Standard                                    | Gloom             | Limbus Company, LCB                   | Sinking         |
+|       00 | Seven Assoc. South Section 6                | Standard                                    | Gloom             | Fixer, Seven Association              | Rupture         |
+|      000 | Blade Lineage Salsu                         | Standard                                    | Pride             | Syndicate, Blade Lineage              | Poise           |
+|      000 | Effloresced E.G.O::Spicebush                | Season 2: Reminiscence                      | Sloth             | Technology Liberation Alliance        | Tremor, Sinking |
+|       00 | Molar Office Fixer                          | Season 2: Reminiscence [Special Attendance  | Sloth             | Fixer, Molar Office                   | Tremor          |
+|          |                                             |   Check Event]                              |                   |                                       |                 |
+|      000 | W Corp. L3 Cleanup Agent                    | Standard                                    | Envy              | W Corp.                               | Charge, Rupture |
+|       00 | The Pequod First Mate                       | Season 3: Bon Voyage                        | Pride             | The Pequod                            | Bleed, Poise    |
+|       00 | Dieci Assoc. South Section 4                | Standard                                    | Glut.             | Fixer, Dieci Association              | Sinking         |
+|      000 | The Ring Pointillist Student                | Standard                                    | Lust              | The Fingers, Student, School of       | Bleed           |
+|          |                                             |                                             |                   |   Pointillism, The Ring               |                 |
+|      000 | Lobotomy E.G.O:: Solemn Lament              | Walpurgisnacht - IV                         | Gloom             | Lobotomy Corp. Headquarters, E.G.O    | Sinking         |
+|          |                                             |                                             |                   |   Gear, L Corp.                       |                 |
+|       00 | LCE E.G.O:: Lantern                         | Season 5: Oblivion [LCB Regular Check-Up]   | Glut.             | E.G.O Gear, Limbus Company, LCE       | Rupture         |
+|      000 | Liu Assoc. South Section 3                  | Standard                                    | Sloth             | Fixer, Liu Association                | Burn            |
+|      000 | N Corp. E.G.O:: Fell Bullet                 | Season 6: Zàng Huā Yín                      | Wrath             | E.G.O Gear, N Corp.                   | Bleed, Poise    |
+|      000 | Heishou Pack - Wu Branch Adept              | Season 6: Zàng Huā Yín [Spring Cultivation] | Sloth             | Heishou Pack, Heishou Pack Adept, Jia | Rupture, Tremor |
+|          |                                             |                                             |                   |   Family, Heishou Pack - Wu Branch, H |                 |
+|          |                                             |                                             |                   |   Corp.                               |                 |
+|      000 | The House of Spiders: The Index Nursefather | Season 7: Kumo no ito · oti on akA          | Glut.             | The Fingers, The Oracle's Proxy, The  | Sinking, Poise  |
+|          |                                             |                                             |                   |   Index, The House of Spiders         |                 |
+|      000 | LCE E.G.O:: Dimension Shredder              | Season 7: Kumo no ito · oti on akA          | Pride             | E.G.O Gear, Limbus Company, LCE       | Charge, Rupture |
+|      000 | Haute Couture:: Le Noir B3F Drying Room     | Season 8: Punctum                           | Glut.             | Le Noir, Sisyphe                      | Charge, Tremor  |
 
 ## Profile
 
@@ -501,12 +503,12 @@ When attacking 2 or more targets at once, deal +30% damage
 - **Defeat Wail:** We were simply in fortune's favor until now... It was only the land we tilled that was fertile...
 
 ### 00 Molar Office Fixer — Yi Sang
-Season 2: Reminiscence [Event]
+Season 2: Reminiscence [Special Attendance Check Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | Season 2: Reminiscence [Event]                            |
+| Sezon                     | Season 2: Reminiscence [Special Attendance Check Event]   |
 | HP                        | 73 (+2,51 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1445,12 +1447,12 @@ When an ally hits with a Skill, consume 2 [Sinking] on the target to inflict the
 - **Defeat Wail:** At the heart of a broken mirror, I see the fading butterfly. A wandering butterfly I cannot bloom, yet the duty of lamentation is mine; thus, it is also mine, this melancholy.
 
 ### 00 LCE E.G.O:: Lantern — Yi Sang
-Season 5: Oblivion [Event]
+Season 5: Oblivion [LCB Regular Check-Up]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | Season 5: Oblivion [Event]                                |
+| Sezon                     | Season 5: Oblivion [LCB Regular Check-Up]                 |
 | HP                        | 73 (+2,51 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1994,12 +1996,12 @@ When the ally with the slowest Speed attacked an ally, Attack End: Gain 1 [Damag
 - **Defeat Wail:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
 
 ### 000 Heishou Pack - Wu Branch Adept — Yi Sang
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Spring Cultivation]
 
 | Parametr                  | Wartość bazowa                                                                  |
 | ------------------------- | ------------------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                             |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                                                  |
+| Sezon                     | Season 6: Zàng Huā Yín [Spring Cultivation]                                     |
 | HP                        | 66 (+3,41 za poziom)                                                            |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                           |
 | Poziom obrony             | poziom +5                                                                       |

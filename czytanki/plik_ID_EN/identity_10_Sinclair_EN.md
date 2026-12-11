@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -25,25 +25,28 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                    | Sezon                              | Grzech wyróżniony | Tagi                                             | Słowa kluczowe |
-| -------: | ------------------------------------------- | ---------------------------------- | ----------------- | ------------------------------------------------ | -------------- |
-|        0 | LCB Sinner                                  | Standard                           | Pride             | Limbus Company, LCB                              | Rupture        |
-|      000 | Blade Lineage Salsu                         | Standard                           | Glut.             | Syndicate, Blade Lineage                         | Poise, Bleed   |
-|       00 | Zwei Assoc. South Section 6                 | Standard                           | Gloom             | Fixer, Zwei Association                          | Tremor         |
-|       00 | Los Mariachis Jefe                          | Season 1: Orientation              | Sloth             | Syndicate, The Backstreets, Los Mariachis        | Poise, Sinking |
-|      000 | The One Who Shall Grip                      | Season 1: Orientation              | Wrath             | N Corp., N Corp. Fanatic                         | Bleed, Burn    |
-|       00 | Lobotomy E.G.O::Red Sheet                   | Season 2: Reminiscence             | Lust              | E.G.O Gear, Technology Liberation Alliance       | Rupture        |
-|       00 | Molar Boatworks Fixer                       | Season 2: Reminiscence [Event]     | Gloom             | Fixer, Molar Office                              | Tremor         |
-|      000 | Cinq Assoc. South Section 4 Director        | Standard                           | Glut.             | Fixer, Cinq Association                          | Poise          |
-|      000 | Dawn Office Fixer                           | Walpurgisnacht - III               | Gloom             | Fixer, Dawn Office                               | Burn           |
-|       00 | Zwei Assoc. West Section 3                  | Season 5: Oblivion                 | Lust              | Fixer, Zwei Association                          | Tremor         |
-|      000 | Devyat' Assoc. North Section 3              | Standard                           | Glut.             | Fixer, Devyat' Association                       | Rupture        |
-|      000 | The Middle Little Brother                   | Standard                           | Glut.             | The Fingers, The Middle                          | Bleed          |
-|      000 | The Thumb East Soldato II                   | Season 6: Zàng Huā Yín             | Wrath             | The Fingers, Soldato II, The Thumb               | Burn, Tremor   |
-|      000 | Heishou Pack - You Branch                   | Season 6: Zàng Huā Yín [Event]     | Lust              | Heishou Pack, Heishou Pack - You Branch, H Corp. | Rupture, Burn  |
-|      000 | The House of Spiders: The Pinky Apprentice  | Season 7: Kumo no ito · oti on akA | Gloom             | The House of Spiders                             | Poise, Bleed   |
-|      000 | Haute Couture:: The Crimson God of Le Rouge | Season 8: Punctum                  | Glut.             | Le Rouge, Sisyphe                                | Charge, Bleed  |
-|      000 | Wedge Office Fixer                          | Walpurgisnacht - X                 | Glut.             | Fixer, Wedge Office                              | Poise, Tremor  |
+| Rzadkość | Identity                                    | Sezon                                       | Grzech wyróżniony | Tagi                                     | Słowa kluczowe |
+| -------: | ------------------------------------------- | ------------------------------------------- | ----------------- | ---------------------------------------- | -------------- |
+|        0 | LCB Sinner                                  | Standard                                    | Pride             | Limbus Company, LCB                      | Rupture        |
+|      000 | Blade Lineage Salsu                         | Standard                                    | Glut.             | Syndicate, Blade Lineage                 | Poise, Bleed   |
+|       00 | Zwei Assoc. South Section 6                 | Standard                                    | Gloom             | Fixer, Zwei Association                  | Tremor         |
+|       00 | Los Mariachis Jefe                          | Season 1: Orientation                       | Sloth             | Syndicate, The Backstreets, Los          | Poise, Sinking |
+|          |                                             |                                             |                   |   Mariachis                              |                |
+|      000 | The One Who Shall Grip                      | Season 1: Orientation                       | Wrath             | N Corp., N Corp. Fanatic                 | Bleed, Burn    |
+|       00 | Lobotomy E.G.O::Red Sheet                   | Season 2: Reminiscence                      | Lust              | E.G.O Gear, Technology Liberation        | Rupture        |
+|          |                                             |                                             |                   |   Alliance                               |                |
+|       00 | Molar Boatworks Fixer                       | Season 2: Reminiscence [S.E.A]              | Gloom             | Fixer, Molar Office                      | Tremor         |
+|      000 | Cinq Assoc. South Section 4 Director        | Standard                                    | Glut.             | Fixer, Cinq Association                  | Poise          |
+|      000 | Dawn Office Fixer                           | Walpurgisnacht - III                        | Gloom             | Fixer, Dawn Office                       | Burn           |
+|       00 | Zwei Assoc. West Section 3                  | Season 5: Oblivion                          | Lust              | Fixer, Zwei Association                  | Tremor         |
+|      000 | Devyat' Assoc. North Section 3              | Standard                                    | Glut.             | Fixer, Devyat' Association               | Rupture        |
+|      000 | The Middle Little Brother                   | Standard                                    | Glut.             | The Fingers, The Middle                  | Bleed          |
+|      000 | The Thumb East Soldato II                   | Season 6: Zàng Huā Yín                      | Wrath             | The Fingers, Soldato II, The Thumb       | Burn, Tremor   |
+|      000 | Heishou Pack - You Branch                   | Season 6: Zàng Huā Yín [Spring Cultivation] | Lust              | Heishou Pack, Heishou Pack - You Branch, | Rupture, Burn  |
+|          |                                             |                                             |                   |   H Corp.                                |                |
+|      000 | The House of Spiders: The Pinky Apprentice  | Season 7: Kumo no ito · oti on akA          | Gloom             | The House of Spiders                     | Poise, Bleed   |
+|      000 | Haute Couture:: The Crimson God of Le Rouge | Season 8: Punctum                           | Glut.             | Le Rouge, Sisyphe                        | Charge, Bleed  |
+|      000 | Wedge Office Fixer                          | Walpurgisnacht - X                          | Glut.             | Fixer, Wedge Office                      | Poise, Tremor  |
 
 ## Profile
 
@@ -749,12 +752,12 @@ On hit, if the target had [Rupture], gain 1 Talisman.
 - **Defeat Wail:** It must be... that the cursed can't so much as curse others...
 
 ### 00 Molar Boatworks Fixer — Sinclair
-Season 2: Reminiscence [Event]
+Season 2: Reminiscence [S.E.A]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | Season 2: Reminiscence [Event]                            |
+| Sezon                     | Season 2: Reminiscence [S.E.A]                            |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1959,12 +1962,12 @@ When the 1 ally Identity with the earliest Deployment order among those using [A
 - **Defeat Wail:** I won't blame anyone else or make excuses. ... I must pay for my inadequacies.
 
 ### 000 Heishou Pack - You Branch — Sinclair
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Spring Cultivation]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                            |
+| Sezon                     | Season 6: Zàng Huā Yín [Spring Cultivation]               |
 | HP                        | 75 (+2,5 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom −4                                                 |

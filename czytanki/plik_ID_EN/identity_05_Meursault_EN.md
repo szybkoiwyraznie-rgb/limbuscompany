@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -27,14 +27,17 @@
 |       00 | Rosespanner Workshop Fixer             | Season 2: Reminiscence                     | Gloom             | Fixer, Rosespanner Workshop                       | Tremor, Charge  |
 |      000 | R Corp. 4th Pack Rhino                 | Standard                                   | Envy              | R Corp.                                           | Charge, Bleed   |
 |       00 | The Middle Little Brother              | Season 3: Bon Voyage                       | Envy              | The Fingers, The Middle                           | Bleed           |
-|      000 | Blade Lineage Mentor                   | Season 3: Bon Voyage [Event]               | Pride             | Syndicate, Blade Lineage                          | Poise           |
+|      000 | Blade Lineage Mentor                   | Season 3: Bon Voyage [Yield My Flesh to    | Pride             | Syndicate, Blade Lineage                          | Poise           |
+|          |                                        |   Claim Their Bones]                       |                   |                                                   |                 |
 |       00 | Dead Rabbits Boss                      | Season 4: Clear All Cathy                  | Glut.             | Syndicate, The Dead Rabbits                       | Rupture         |
 |      000 | Dieci Assoc. South Section 4 Director  | Standard                                   | Glut.             | Fixer, Dieci Association                          | Sinking         |
 |      000 | Cinq Assoc. West Section 3             | Season 5: Oblivion                         | Pride             | Fixer, Cinq Association                           | Rupture, Poise  |
 |      000 | The Thumb East Capo IIII               | Season 6: Zàng Huā Yín                     | Sloth             | The Fingers, Capo IIII, The Thumb                 | Burn, Tremor    |
-|      000 | The Prince of La Manchaland            | Season 6: Zàng Huā Yín [Event]             | Wrath             | Bloodfiend, Third Kindred, La Manchaland          | Bleed, Rupture  |
+|      000 | The Prince of La Manchaland            | Season 6: Zàng Huā Yín [Murder on the WARP | Wrath             | Bloodfiend, Third Kindred, La Manchaland          | Bleed, Rupture  |
+|          |                                        |   Express BokGak]                          |                   |                                                   |                 |
 |      000 | Lobotomy E.G.O:: Hornet 【Alteration】 | Walpurgisnacht - VIII                      | Lust              | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.  | Burn, Bleed     |
-|      000 | The Ring Fauvist Student               | Season 7: Kumo no ito · oti on akA [Event] | Gloom             | The Fingers, Student, The Ring, School of Fauvism | Bleed, Sinking  |
+|      000 | The Ring Fauvist Student               | Season 7: Kumo no ito · oti on akA         | Gloom             | The Fingers, Student, The Ring, School of Fauvism | Bleed, Sinking  |
+|          |                                        |   [Twining Threads]                        |                   |                                                   |                 |
 
 ## Profile
 
@@ -896,21 +899,21 @@ The 1 ally with the least SP heals 10 SP at Turn End if there is another ally fr
 - **Defeat Wail:** It is all right. Their crimes are now written in the Book of Vengeance... The Middle remembers. The family will now come to claim their vengeance.
 
 ### 000 Blade Lineage Mentor — Meursault
-Season 3: Bon Voyage [Event]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | Season 3: Bon Voyage [Event]                              |
-| HP                        | 82 (+2,73 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
-| Poziom obrony             | poziom +3                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 80% / 20%                                                 |
-| Grzech wyróżniony         | Pride                                                     |
-| Tagi                      | Syndicate, Blade Lineage                                  |
-| Słowa kluczowe            | Poise                                                     |
-| Data aktualizacji         | 20240222                                                  |
+| Parametr                  | Wartość bazowa                                             |
+| ------------------------- | ---------------------------------------------------------- |
+| Rzadkość                  | 000                                                        |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] |
+| HP                        | 82 (+2,73 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                      |
+| Poziom obrony             | poziom +3                                                  |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)  |
+| Progi Przełamania (HP)    | 80% / 20%                                                  |
+| Grzech wyróżniony         | Pride                                                      |
+| Tagi                      | Syndicate, Blade Lineage                                   |
+| Słowa kluczowe            | Poise                                                      |
+| Data aktualizacji         | 20240222                                                   |
 
 #### Umiejętność 1 (×3): Draw of the Sword
 
@@ -1845,21 +1848,21 @@ When 1 ally with the fastest Speed uses a Skill that spends [Ammo], if their Spe
 - **Defeat Wail:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
 
 ### 000 The Prince of La Manchaland — Meursault
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                            |
-| HP                        | 88 (+3,05 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
-| Poziom obrony             | poziom +2                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 65%                                                       |
-| Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | Bloodfiend, Third Kindred, La Manchaland                  |
-| Słowa kluczowe            | Bleed, Rupture                                            |
-| Data aktualizacji         | 20251030                                                  |
+| Parametr                  | Wartość bazowa                                             |
+| ------------------------- | ---------------------------------------------------------- |
+| Rzadkość                  | 000                                                        |
+| Sezon                     | Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak] |
+| HP                        | 88 (+3,05 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                      |
+| Poziom obrony             | poziom +2                                                  |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)  |
+| Progi Przełamania (HP)    | 65%                                                        |
+| Grzech wyróżniony         | Wrath                                                      |
+| Tagi                      | Bloodfiend, Third Kindred, La Manchaland                   |
+| Słowa kluczowe            | Bleed, Rupture                                             |
+| Data aktualizacji         | 20251030                                                   |
 
 #### Umiejętność 1 (×3): March Conductor
 
@@ -2387,12 +2390,12 @@ Apply the following effects for this turn (2 times per Encounter)
 - **Defeat Wail:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 The Ring Fauvist Student — Meursault
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Twining Threads]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Twining Threads]      |
 | HP                        | 69 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |

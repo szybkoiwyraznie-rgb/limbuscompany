@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -418,7 +418,7 @@ Moneta 4: [Trafienie po Wygranym Starciu] uruchamia [Krwawienie] celu 1 + (Absol
 Moneta 4: [Przy Zabiciu] jeżeli zadane obrażenia przekroczyły pozostałe HP wroga, zadaje nadwyżkę jako obrażenia stałe, rozdzielane między wszystkich wrogów. (min. 1)
 
 ### Przeszłość na Przemiał
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Timekilling Time BokGak]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
@@ -517,7 +517,7 @@ Moneta 1: [Przy Trafieniu] uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza
 Moneta 1: [Przy Trafieniu] jeżeli efekty tej Monety zwiększyły zadawane obrażenia o 100%+, uruchamia [Wybuch Drżenia] 2 razy, po czym zmniejsza Licznik [Drżenie] celu o 2
 
 ### Ostrze Spowite Cieniem
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Mnestic Experience]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 

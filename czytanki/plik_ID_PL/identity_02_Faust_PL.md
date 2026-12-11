@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,26 +24,28 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                              | Grzech wyróżniony | Tagi                                               | Słowa kluczowe      |
-| -------: | ---------------------------------------- | ---------------------------------- | ----------------- | -------------------------------------------------- | ------------------- |
-|        0 | Grzesznik LCB                            | Standard                           | Pycha             | Limbus Company, LCB                                | —                   |
-|       00 | Agent porządkowy 2. poziomu W Corp.      | Standard                           | Zazdrość          | W Corp.                                            | Ładunek             |
-|       00 | Ocalała pracownica Lobotomy Corporation  | Season 1: Orientation              | Żądza             | Fikserzy, Oddział Lobotomy Corp., L Corp.          | Rozerwanie, Oddech  |
-|      000 | Dzierżąca                                | Season 1: Orientation              | Żądza             | N Corp., Fanatyk N Corp.                           | Krwawienie          |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Zwei  | Standard                           | Zazdrość          | Fikserzy, Stowarzyszenie Zwei                      | —                   |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Seven | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Seven                     | Rozerwanie          |
-|      000 | Lobotomy E.G.O:: Żal                     | Walpurgisnacht - I                 | Gniew             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.     | Drżenie             |
-|      000 | Zabójca Rodu Ostrza                      | Season 3: Bon Voyage [Event]       | Pycha             | Syndykat, Ród Ostrza                               | Oddech, Krwawienie  |
-|       00 | Butler Wuthering Heights                 | Season 4: Clear All Cathy          | Pycha             | Fikserzy, Wuthering Heights                        | Zatonięcie          |
-|      000 | Szef Biura MultiCrack                    | Season 4: Clear All Cathy [Event]  | Przygnębienie     | Fikserzy, Mechaniczny Amalgamat, Biuro MultiCrack  | Ładunek             |
-|      000 | LCE E.G.O:: Gwiazda Płomiennego Kwiatu   | Season 5: Oblivion [Event]         | Gniew             | Sprzęt E.G.O, Limbus Company, LCE                  | Oparzenie           |
-|      000 | Wataha Heishou - Przodownik Gałęzi Mao   | Season 6: Zàng Huā Yín             | Obżar.            | Wataha Heishou, Przodownik Watahy Heishou, Wataha  | Rozerwanie          |
-|          |                                          |                                    |                   |   Heishou - Gałąź Mao, H Corp.                     |                     |
-|      000 | Wschodnia Sekcja 3 Stowarzyszenia Shi    | Standard                           | Gniew             | Fikserzy, Stowarzyszenie Shi                       | Krwawienie, Oddech  |
-|      000 | Prozelita Wskaziciela: [Karteczka]       | Season 7: Kumo no ito · oti on akA | Lenistwo          | Palce, Wskaziciel                                  | Oddech, Zatonięcie  |
-|      000 | Dom Pająków: Uczeń z Serdecznego Palca   | Season 7: Kumo no ito · oti on akA | Obżar.            | Mechaniczny Amalgamat, Palce, Korporyzm, Serdeczny | Krwawienie, Ładunek |
-|          |                                          |                                    |                   |   Palec, Dom Pająków                               |                     |
-|      000 | Fikser Biura Jutrzenka                   | Walpurgisnacht - IX                | Pycha             | Fikserzy, Biuro Jutrzenka                          | Oparzenie, Drżenie  |
+| Rzadkość | Identity                                 | Sezon                                     | Grzech wyróżniony | Tagi                                           | Słowa kluczowe      |
+| -------: | ---------------------------------------- | ----------------------------------------- | ----------------- | ---------------------------------------------- | ------------------- |
+|        0 | Grzesznik LCB                            | Standard                                  | Pycha             | Limbus Company, LCB                            | —                   |
+|       00 | Agent porządkowy 2. poziomu W Corp.      | Standard                                  | Zazdrość          | W Corp.                                        | Ładunek             |
+|       00 | Ocalała pracownica Lobotomy Corporation  | Season 1: Orientation                     | Żądza             | Fikserzy, Oddział Lobotomy Corp., L Corp.      | Rozerwanie, Oddech  |
+|      000 | Dzierżąca                                | Season 1: Orientation                     | Żądza             | N Corp., Fanatyk N Corp.                       | Krwawienie          |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Zwei  | Standard                                  | Zazdrość          | Fikserzy, Stowarzyszenie Zwei                  | —                   |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Seven | Standard                                  | Obżar.            | Fikserzy, Stowarzyszenie Seven                 | Rozerwanie          |
+|      000 | Lobotomy E.G.O:: Żal                     | Walpurgisnacht - I                        | Gniew             | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp. | Drżenie             |
+|      000 | Zabójca Rodu Ostrza                      | Season 3: Bon Voyage [Yield My Flesh to   | Pycha             | Syndykat, Ród Ostrza                           | Oddech, Krwawienie  |
+|          |                                          |   Claim Their Bones]                      |                   |                                                |                     |
+|       00 | Butler Wuthering Heights                 | Season 4: Clear All Cathy                 | Pycha             | Fikserzy, Wuthering Heights                    | Zatonięcie          |
+|      000 | Szef Biura MultiCrack                    | Season 4: Clear All Cathy [Murder on the  | Przygnębienie     | Fikserzy, Mechaniczny Amalgamat, Biuro         | Ładunek             |
+|          |                                          |   WARP Express]                           |                   |   MultiCrack                                   |                     |
+|      000 | LCE E.G.O:: Gwiazda Płomiennego Kwiatu   | Season 5: Oblivion [LCB Regular Check-Up] | Gniew             | Sprzęt E.G.O, Limbus Company, LCE              | Oparzenie           |
+|      000 | Wataha Heishou - Przodownik Gałęzi Mao   | Season 6: Zàng Huā Yín                    | Obżar.            | Wataha Heishou, Przodownik Watahy Heishou,     | Rozerwanie          |
+|          |                                          |                                           |                   |   Wataha Heishou - Gałąź Mao, H Corp.          |                     |
+|      000 | Wschodnia Sekcja 3 Stowarzyszenia Shi    | Standard                                  | Gniew             | Fikserzy, Stowarzyszenie Shi                   | Krwawienie, Oddech  |
+|      000 | Prozelita Wskaziciela: [Karteczka]       | Season 7: Kumo no ito · oti on akA        | Lenistwo          | Palce, Wskaziciel                              | Oddech, Zatonięcie  |
+|      000 | Dom Pająków: Uczeń z Serdecznego Palca   | Season 7: Kumo no ito · oti on akA        | Obżar.            | Mechaniczny Amalgamat, Palce, Korporyzm,       | Krwawienie, Ładunek |
+|          |                                          |                                           |                   |   Serdeczny Palec, Dom Pająków                 |                     |
+|      000 | Fikser Biura Jutrzenka                   | Walpurgisnacht - IX                       | Pycha             | Fikserzy, Biuro Jutrzenka                      | Oparzenie, Drżenie  |
 
 ## Profile
 
@@ -903,12 +905,12 @@ Gdy 1 Sojusznik z najniższą Szybkością prowadzi Starcie, jeżeli jego cel ma
 - **Porażka:** Zespół Kontroli nie zdołał stłumić. Prośba o wsparcie do kolejnego działu…
 
 ### 000 Zabójca Rodu Ostrza — Faust
-Season 3: Bon Voyage [Event]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 3: Bon Voyage [Event]                                          |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]            |
 | HP                        | 76 (+2,5 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1164,12 +1166,12 @@ Gdy 1 Sojusznik z najniższą Poczytalnością trafi wroga z 5+ [Zatonięcie], o
 - **Porażka:** Przepraszam. Wygląda na to, że w obsłudze wystąpił problem. …Następnym razem dołożę wszelkich starań, by nie przysparzać panu zmartwień.
 
 ### 000 Szef Biura MultiCrack — Faust
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Murder on the WARP Express]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 4: Clear All Cathy [Event]                                     |
+| Sezon                     | Season 4: Clear All Cathy [Murder on the WARP Express]                |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |
@@ -1303,12 +1305,12 @@ Gdy 1 Sojusznik z najniższym Licznikiem [Ładunek] zabije wroga, zyskuje 3 Licz
 - **Porażka:** Wyprawa zakończyła się porażką. Po odwrocie trzeba wymienić uszkodzone protezy i przygotować się od nowa.
 
 ### 000 LCE E.G.O:: Gwiazda Płomiennego Kwiatu — Faust
-Season 5: Oblivion [Event]
+Season 5: Oblivion [LCB Regular Check-Up]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion [Event]                                            |
+| Sezon                     | Season 5: Oblivion [LCB Regular Check-Up]                             |
 | HP                        | 66 (+2,28 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom −1                                                             |

@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,24 +24,28 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                | Sezon                              | Grzech wyróżniony | Tagi                                                     | Słowa kluczowe         |
-| -------: | --------------------------------------- | ---------------------------------- | ----------------- | -------------------------------------------------------- | ---------------------- |
-|        0 | LCB Sinner                              | Standard                           | Glut.             | Limbus Company, LCB                                      | Poise                  |
-|       00 | Seven Assoc. South Section 6            | Standard                           | Sloth             | Fixer, Seven Association                                 | Rupture                |
-|      000 | Kurokumo Clan Wakashu                   | Standard                           | Glut.             | Syndicate, Kurokumo Clan                                 | Bleed                  |
-|      000 | R.B. Chef de Cuisine                    | Season 1: Orientation [Event]      | Lust              | Syndicate, The Backstreets, R.B.                         | Bleed                  |
-|      000 | W Corp. L3 Cleanup Agent                | Standard                           | Pride             | W Corp.                                                  | Charge                 |
-|       00 | LCCB Assistant Manager                  | Season 3: Bon Voyage               | Lust              | Limbus Company, LCC                                      | Poise, Tremor, Rupture |
-|       00 | Liu Assoc. South Section 4              | Standard                           | Glut.             | Fixer, Liu Association                                   | Burn                   |
-|      000 | Edgar Family Chief Butler               | Season 4: Clear All Cathy          | Pride             | Fixer, Edgar Family                                      | Poise                  |
-|       00 | District 20 Yurodivy                    | Season 4: Clear All Cathy [Event]  | Lust              | Syndicate, Yurodiviye                                    | Tremor                 |
-|      000 | Lobotomy E.G.O:: Red Eyes & Penitence   | Walpurgisnacht - IV                | Gloom             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp.         | Charge, Bleed          |
-|      000 | Heishou Pack - Mao Branch               | Season 5: Oblivion [Event]         | Lust              | Heishou Pack, Heishou Pack - Mao Branch, H Corp.         | Rupture                |
-|      000 | N Corp. E.G.O:: Contempt, Awe           | Season 6: Zàng Huā Yín             | Envy              | E.G.O Gear, N Corp.                                      | Bleed, Tremor          |
-|      000 | Drifting Blade of Hongyuan              | Season 6: Zàng Huā Yín             | Gloom             | H Corp.                                                  | Poise, Rupture         |
-|      000 | Lobotomy E.G.O:: Faint Aroma & Solitude | Walpurgisnacht - VIII              | Sloth             | E.G.O Gear, Lobotomy Corp. Headquarters, L Corp.         | Sinking, Tremor        |
-|      000 | Blade of the House of Spiders           | Season 7: Kumo no ito · oti on akA | Glut.             | The Fingers, Dihui Star, The Pinky, The House of Spiders | Burn, Bleed, Poise     |
-|      000 | Haute Couture:: Le Noir Footwear Hall   | Season 8: Punctum                  | Sloth             | Le Noir, Sisyphe                                         | Charge, Tremor         |
+| Rzadkość | Identity                                | Sezon                                        | Grzech wyróżniony | Tagi                                     | Słowa kluczowe         |
+| -------: | --------------------------------------- | -------------------------------------------- | ----------------- | ---------------------------------------- | ---------------------- |
+|        0 | LCB Sinner                              | Standard                                     | Glut.             | Limbus Company, LCB                      | Poise                  |
+|       00 | Seven Assoc. South Section 6            | Standard                                     | Sloth             | Fixer, Seven Association                 | Rupture                |
+|      000 | Kurokumo Clan Wakashu                   | Standard                                     | Glut.             | Syndicate, Kurokumo Clan                 | Bleed                  |
+|      000 | R.B. Chef de Cuisine                    | Season 1: Orientation [Hell's Chicken]       | Lust              | Syndicate, The Backstreets, R.B.         | Bleed                  |
+|      000 | W Corp. L3 Cleanup Agent                | Standard                                     | Pride             | W Corp.                                  | Charge                 |
+|       00 | LCCB Assistant Manager                  | Season 3: Bon Voyage                         | Lust              | Limbus Company, LCC                      | Poise, Tremor, Rupture |
+|       00 | Liu Assoc. South Section 4              | Standard                                     | Glut.             | Fixer, Liu Association                   | Burn                   |
+|      000 | Edgar Family Chief Butler               | Season 4: Clear All Cathy                    | Pride             | Fixer, Edgar Family                      | Poise                  |
+|       00 | District 20 Yurodivy                    | Season 4: Clear All Cathy [Timekilling Time] | Lust              | Syndicate, Yurodiviye                    | Tremor                 |
+|      000 | Lobotomy E.G.O:: Red Eyes & Penitence   | Walpurgisnacht - IV                          | Gloom             | Lobotomy Corp. Headquarters, E.G.O Gear, | Charge, Bleed          |
+|          |                                         |                                              |                   |   L Corp.                                |                        |
+|      000 | Heishou Pack - Mao Branch               | Season 5: Oblivion [Nocturnal Sweeping]      | Lust              | Heishou Pack, Heishou Pack - Mao Branch, | Rupture                |
+|          |                                         |                                              |                   |   H Corp.                                |                        |
+|      000 | N Corp. E.G.O:: Contempt, Awe           | Season 6: Zàng Huā Yín                       | Envy              | E.G.O Gear, N Corp.                      | Bleed, Tremor          |
+|      000 | Drifting Blade of Hongyuan              | Season 6: Zàng Huā Yín                       | Gloom             | H Corp.                                  | Poise, Rupture         |
+|      000 | Lobotomy E.G.O:: Faint Aroma & Solitude | Walpurgisnacht - VIII                        | Sloth             | E.G.O Gear, Lobotomy Corp. Headquarters, | Sinking, Tremor        |
+|          |                                         |                                              |                   |   L Corp.                                |                        |
+|      000 | Blade of the House of Spiders           | Season 7: Kumo no ito · oti on akA           | Glut.             | The Fingers, Dihui Star, The Pinky, The  | Burn, Bleed, Poise     |
+|          |                                         |                                              |                   |   House of Spiders                       |                        |
+|      000 | Haute Couture:: Le Noir Footwear Hall   | Season 8: Punctum                            | Sloth             | Le Noir, Sisyphe                         | Charge, Tremor         |
 
 ## Profile
 
@@ -355,12 +359,12 @@ Deal +10% damage to targets that have [Bleed]
 - **Defeat Wail:** I’d have dealt with this in seconds if I did it myself.
 
 ### 000 R.B. Chef de Cuisine — Ryōshū
-Season 1: Orientation [Event]
+Season 1: Orientation [Hell's Chicken]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 1: Orientation [Event]                             |
+| Sezon                     | Season 1: Orientation [Hell's Chicken]                    |
 | HP                        | 70 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1050,12 +1054,12 @@ When the ally that was deployed last wins a Clash, gain +1 [Poise] Count (3 time
 - **Defeat Wail:** This hunt was a failure... There is so much that must be addressed. Not only the Butlers, but also... that fool of a Master. They'll need some re-education.
 
 ### 00 District 20 Yurodivy — Ryōshū
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Timekilling Time]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | Season 4: Clear All Cathy [Event]                         |
+| Sezon                     | Season 4: Clear All Cathy [Timekilling Time]              |
 | HP                        | 71 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |
@@ -1408,12 +1412,12 @@ Combat Start:
 - **Defeat Wail:** We'll soon hear the sweet melodies of the trumpets followed by a harmony of screams. The dear manager'll have a hell of a time cleaning this mess up. I'm looking forward to enjoying it... heh.
 
 ### 000 Heishou Pack - Mao Branch — Ryōshū
-Season 5: Oblivion [Event]
+Season 5: Oblivion [Nocturnal Sweeping]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 5: Oblivion [Event]                                |
+| Sezon                     | Season 5: Oblivion [Nocturnal Sweeping]                   |
 | HP                        | 69 (+2,34 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −2                                                 |

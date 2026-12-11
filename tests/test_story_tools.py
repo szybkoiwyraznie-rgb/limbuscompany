@@ -178,6 +178,25 @@ class StoryToolsTests(unittest.TestCase):
         self.assertEqual(label({"season": 9109, "walpurgisType": "LOR"}, titles), "Walpurgisnacht - IX")
         self.assertEqual(label({"season": 9110}, titles), "Walpurgisnacht - X")
         self.assertEqual(label({"season": 8000, "additionalAttachment": "LIMITED"}, titles), "Collaboration - Limited")
+        # nazwa wydarzenia zamiast [Event] (E-122); nieznane wydarzenie → [Event]
+        events = {10404: "Hell's Chicken"}
+        self.assertEqual(label({"id": 10404, "season": 1, "additionalAttachment": "EVENT"}, titles, events),
+                         "Season 1: Orientation [Hell's Chicken]")
+        self.assertEqual(label({"id": 10405, "season": 1, "additionalAttachment": "EVENT"}, titles, events),
+                         "Season 1: Orientation [Event]")
+        self.assertEqual(label({"id": 10404, "season": 1}, titles, events), "Season 1: Orientation")
+
+    def test_event_names_cover_repository_data(self) -> None:
+        """wiedza/wydarzenia_event.json ↔ StaticData: każda jednostka [Event] (poza Walpurgisnacht) ma wydarzenie."""
+        index = build_profiles.ROOT / "index" / "static-data"
+        static = StaticData(index)
+        known = json.loads(build_profiles.EVENTS_FILE.read_text(encoding="utf-8"))["wydarzenia"]
+        for kind, table in (("identity", "personality"), ("ego", "ego")):
+            events = build_profiles.event_names(kind)
+            flagged = {row["id"] for row in static.rows(table)
+                       if row.get("additionalAttachment") == "EVENT" and 0 < (row.get("season") or 0) < 1000}
+            self.assertEqual(set(events), flagged, kind)
+            self.assertTrue(set(events.values()) <= set(known), kind)
 
     def test_profile(self) -> None:
         with Snapshot.open(self.snap) as snapshot:

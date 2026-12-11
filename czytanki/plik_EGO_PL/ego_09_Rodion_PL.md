@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -451,7 +451,7 @@ Moneta 2: zadaje +2% obrażeń głównemu celowi za każde 1 Siły [Oparzenie] g
 Moneta 2: [Przy Zabiciu] nakłada 1 [Wzrost Mocy Gniewu] i 1 [Wzrost Obrażeń Gniewu] na (1 + najwyższy Rezonans) sojuszników z najniższym aktualnym procentem HP (maks. 6 sojuszników, 1 raz na Umiejętność)
 
 ### W Łunę Zachodu
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak]
 
 *Wyłączny Sprzęt E.G.O Rodion*
 

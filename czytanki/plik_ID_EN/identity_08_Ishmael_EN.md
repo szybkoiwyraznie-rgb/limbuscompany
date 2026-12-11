@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,29 +24,26 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                    | Sezon                                      | Grzech wyróżniony | Tagi                                   | Słowa kluczowe     |
-| -------: | ------------------------------------------- | ------------------------------------------ | ----------------- | -------------------------------------- | ------------------ |
-|        0 | LCB Sinner                                  | Standard                                   | Wrath             | Limbus Company, LCB                    | Tremor             |
-|      000 | R Corp. 4th Pack Reindeer                   | Standard                                   | Gloom             | R Corp.                                | Charge, Sinking    |
-|       00 | Shi Assoc. South Section 5                  | Standard                                   | Envy              | Fixer, Shi Association                 | Poise              |
-|       00 | LCCB Assistant Manager                      | Season 1: Orientation                      | Glut.             | Limbus Company, LCC                    | Tremor, Rupture    |
-|       00 | Lobotomy E.G.O::Sloshing                    | Season 2: Reminiscence                     | Glut.             | E.G.O Gear, Technology Liberation      | Tremor, Rupture    |
-|          |                                             |                                            |                   |   Alliance                             |                    |
-|      000 | Liu Assoc. South Section 4                  | Standard                                   | Lust              | Fixer, Liu Association                 | Burn               |
-|      000 | Molar Boatworks Fixer                       | Season 2: Reminiscence [Event]             | Sloth             | Fixer, Molar Office                    | Sinking, Tremor    |
-|      000 | The Pequod Captain                          | Season 3: Bon Voyage                       | Pride             | The Pequod                             | Bleed, Burn, Poise |
-|       00 | Edgar Family Butler                         | Season 4: Clear All Cathy                  | Pride             | Fixer, Edgar Family                    | Poise, Sinking     |
-|      000 | Zwei Assoc. West Section 3                  | Standard                                   | Pride             | Fixer, Zwei Association                | Tremor             |
-|      000 | Kurokumo Clan Captain                       | Season 5: Oblivion [Event]                 | Envy              | Syndicate, Kurokumo Clan               | Bleed              |
-|      000 | Family Hierarch Candidate                   | Season 6: Zàng Huā Yín                     | Gloom             | Family Hierarch Candidate, Jia Family, | Rupture, Poise     |
-|          |                                             |                                            |                   |   H Corp.                              |                    |
-|      000 | Jeong's Office Rep                          | Walpurgisnacht - VII                       | Wrath             | Fixer, Jeong's Office, Associate       | Tremor, Sinking    |
-|          |                                             |                                            |                   |   Office - Öufi                        |                    |
-|      000 | The House of Spiders: The Middle Apprentice | Season 7: Kumo no ito · oti on akA         | Lust              | The Fingers, The Middle, The House of  | Bleed, Burn        |
-|          |                                             |                                            |                   |   Spiders                              |                    |
-|      000 | LCD OSIR Team                               | Season 7: Kumo no ito · oti on akA [Event] | Wrath             | Syndicate, Limbus Company, LCD, Blade  | Bleed, Poise       |
-|          |                                             |                                            |                   |   Lineage                              |                    |
-|      000 | Haute Couture:: Boutique du Rouge           | Season 8: Punctum                          | Wrath             | Le Rouge, Sisyphe                      | Bleed, Charge      |
+| Rzadkość | Identity                                    | Sezon                                 | Grzech wyróżniony | Tagi                                           | Słowa kluczowe     |
+| -------: | ------------------------------------------- | ------------------------------------- | ----------------- | ---------------------------------------------- | ------------------ |
+|        0 | LCB Sinner                                  | Standard                              | Wrath             | Limbus Company, LCB                            | Tremor             |
+|      000 | R Corp. 4th Pack Reindeer                   | Standard                              | Gloom             | R Corp.                                        | Charge, Sinking    |
+|       00 | Shi Assoc. South Section 5                  | Standard                              | Envy              | Fixer, Shi Association                         | Poise              |
+|       00 | LCCB Assistant Manager                      | Season 1: Orientation                 | Glut.             | Limbus Company, LCC                            | Tremor, Rupture    |
+|       00 | Lobotomy E.G.O::Sloshing                    | Season 2: Reminiscence                | Glut.             | E.G.O Gear, Technology Liberation Alliance     | Tremor, Rupture    |
+|      000 | Liu Assoc. South Section 4                  | Standard                              | Lust              | Fixer, Liu Association                         | Burn               |
+|      000 | Molar Boatworks Fixer                       | Season 2: Reminiscence [S.E.A]        | Sloth             | Fixer, Molar Office                            | Sinking, Tremor    |
+|      000 | The Pequod Captain                          | Season 3: Bon Voyage                  | Pride             | The Pequod                                     | Bleed, Burn, Poise |
+|       00 | Edgar Family Butler                         | Season 4: Clear All Cathy             | Pride             | Fixer, Edgar Family                            | Poise, Sinking     |
+|      000 | Zwei Assoc. West Section 3                  | Standard                              | Pride             | Fixer, Zwei Association                        | Tremor             |
+|      000 | Kurokumo Clan Captain                       | Season 5: Oblivion [Yield My Flesh to | Envy              | Syndicate, Kurokumo Clan                       | Bleed              |
+|          |                                             |   Claim Their Bones BokGak]           |                   |                                                |                    |
+|      000 | Family Hierarch Candidate                   | Season 6: Zàng Huā Yín                | Gloom             | Family Hierarch Candidate, Jia Family, H Corp. | Rupture, Poise     |
+|      000 | Jeong's Office Rep                          | Walpurgisnacht - VII                  | Wrath             | Fixer, Jeong's Office, Associate Office - Öufi | Tremor, Sinking    |
+|      000 | The House of Spiders: The Middle Apprentice | Season 7: Kumo no ito · oti on akA    | Lust              | The Fingers, The Middle, The House of Spiders  | Bleed, Burn        |
+|      000 | LCD OSIR Team                               | Season 7: Kumo no ito · oti on akA    | Wrath             | Syndicate, Limbus Company, LCD, Blade Lineage  | Bleed, Poise       |
+|          |                                             |   [Mnestic Experience]                |                   |                                                |                    |
+|      000 | Haute Couture:: Boutique du Rouge           | Season 8: Punctum                     | Wrath             | Le Rouge, Sisyphe                              | Bleed, Charge      |
 
 ## Profile
 
@@ -766,12 +763,12 @@ Deal +10% Blunt damage for every 3 Burn Count on target. (Max 30%)
 - **Defeat Wail:** I'll need... more experience and training, it seems...
 
 ### 000 Molar Boatworks Fixer — Ishmael
-Season 2: Reminiscence [Event]
+Season 2: Reminiscence [S.E.A]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 2: Reminiscence [Event]                            |
+| Sezon                     | Season 2: Reminiscence [S.E.A]                            |
 | HP                        | 70 (+2,4 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                     |
 | Poziom obrony             | poziom −2                                                 |
@@ -1373,21 +1370,21 @@ At Combat Start, compare each Identity's current HP to their HP at the start of 
 - **Defeat Wail:** Territory protection failed... Haah... looks like I'll be leaving a mark on the honor of the Zwei.
 
 ### 000 Kurokumo Clan Captain — Ishmael
-Season 5: Oblivion [Event]
+Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak]
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | Season 5: Oblivion [Event]                                |
-| HP                        | 93 (+2,28 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                     |
-| Poziom obrony             | poziom +3                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
-| Grzech wyróżniony         | Envy                                                      |
-| Tagi                      | Syndicate, Kurokumo Clan                                  |
-| Słowa kluczowe            | Bleed                                                     |
-| Data aktualizacji         | 20250206                                                  |
+| Parametr                  | Wartość bazowa                                                  |
+| ------------------------- | --------------------------------------------------------------- |
+| Rzadkość                  | 000                                                             |
+| Sezon                     | Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak] |
+| HP                        | 93 (+2,28 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–4 / 3–5 / 4–6 / 4–6                                           |
+| Poziom obrony             | poziom +3                                                       |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)       |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                                 |
+| Grzech wyróżniony         | Envy                                                            |
+| Tagi                      | Syndicate, Kurokumo Clan                                        |
+| Słowa kluczowe            | Bleed                                                           |
+| Data aktualizacji         | 20250206                                                        |
 
 #### Umiejętność 1 (×3): Clean Up
 
@@ -2197,12 +2194,12 @@ If the Dashboard has Envy A-Reson., #1 Deployed Identity deals +10% damage with 
 - **Defeat Wail:** Huh...? Huhhh...!? But mama said... this strat should work for all enemy types... Why...?
 
 ### 000 LCD OSIR Team — Ishmael
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Mnestic Experience]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Mnestic Experience]   |
 | HP                        | 85 (+2,96 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                     |
 | Poziom obrony             | poziom +3                                                 |

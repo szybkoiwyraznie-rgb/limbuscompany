@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,26 +24,27 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                          | Sezon                              | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
-| -------: | ------------------------------------------------- | ---------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
-|        0 | Grzesznik LCB                                     | Standard                           | Pycha             | Limbus Company, LCB                         | Rozerwanie            |
-|      000 | Zabójca Rodu Ostrza                               | Standard                           | Obżar.            | Syndykat, Ród Ostrza                        | Oddech, Krwawienie    |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei           | Standard                           | Przygnębienie     | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
-|       00 | Szef Los Mariachis                                | Season 1: Orientation              | Lenistwo          | Syndykat, Zaułki, Los Mariachis             | Oddech, Zatonięcie    |
-|      000 | Ten, który będzie dzierżył                        | Season 1: Orientation              | Gniew             | N Corp., Fanatyk N Corp.                    | Krwawienie, Oparzenie |
-|       00 | Lobotomy E.G.O:: Czerwony Arkusz                  | Season 2: Reminiscence             | Żądza             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki    | Rozerwanie            |
-|       00 | Fikser Stoczni Trzonowiec                         | Season 2: Reminiscence [Event]     | Przygnębienie     | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
-|      000 | Dyrektor Południowej Sekcji 4 Stowarzyszenia Cinq | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
-|      000 | Fikser Biura Jutrzenka                            | Walpurgisnacht - III               | Przygnębienie     | Fikserzy, Biuro Jutrzenka                   | Oparzenie             |
-|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei            | Season 5: Oblivion                 | Żądza             | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
-|      000 | Północna Sekcja 3 Stowarzyszenia Devyat'          | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Devyat'            | Rozerwanie            |
-|      000 | Młodszy Brat Środkowego Palca                     | Standard                           | Obżar.            | Palce, Środkowy Palec                       | Krwawienie            |
-|      000 | Soldato II Wschodniego Kciuka                     | Season 6: Zàng Huā Yín             | Gniew             | Palce, Soldato II, Kciuk                    | Oparzenie, Drżenie    |
-|      000 | Wataha Heishou - Gałąź You                        | Season 6: Zàng Huā Yín [Event]     | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, | Rozerwanie, Oparzenie |
-|          |                                                   |                                    |                   |   H Corp.                                   |                       |
-|      000 | Dom Pająków: Uczeń z Małego Palca                 | Season 7: Kumo no ito · oti on akA | Przygnębienie     | Dom Pająków                                 | Oddech, Krwawienie    |
-|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge           | Season 8: Punctum                  | Obżar.            | Le Rouge, Sisyphe                           | Ładunek, Krwawienie   |
-|      000 | Fikser Biura Klin                                 | Walpurgisnacht - X                 | Obżar.            | Fikserzy, Biuro Klin                        | Oddech, Drżenie       |
+| Rzadkość | Identity                                 | Sezon                                       | Grzech wyróżniony | Tagi                                        | Słowa kluczowe        |
+| -------: | ---------------------------------------- | ------------------------------------------- | ----------------- | ------------------------------------------- | --------------------- |
+|        0 | Grzesznik LCB                            | Standard                                    | Pycha             | Limbus Company, LCB                         | Rozerwanie            |
+|      000 | Zabójca Rodu Ostrza                      | Standard                                    | Obżar.            | Syndykat, Ród Ostrza                        | Oddech, Krwawienie    |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Zwei  | Standard                                    | Przygnębienie     | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
+|       00 | Szef Los Mariachis                       | Season 1: Orientation                       | Lenistwo          | Syndykat, Zaułki, Los Mariachis             | Oddech, Zatonięcie    |
+|      000 | Ten, który będzie dzierżył               | Season 1: Orientation                       | Gniew             | N Corp., Fanatyk N Corp.                    | Krwawienie, Oparzenie |
+|       00 | Lobotomy E.G.O:: Czerwony Arkusz         | Season 2: Reminiscence                      | Żądza             | Sprzęt E.G.O, Sojusz Wyzwolenia Techniki    | Rozerwanie            |
+|       00 | Fikser Stoczni Trzonowiec                | Season 2: Reminiscence [S.E.A]              | Przygnębienie     | Fikserzy, Biuro Trzonowiec                  | Drżenie               |
+|      000 | Dyrektor Południowej Sekcji 4            | Standard                                    | Obżar.            | Fikserzy, Stowarzyszenie Cinq               | Oddech                |
+|          |   Stowarzyszenia Cinq                    |                                             |                   |                                             |                       |
+|      000 | Fikser Biura Jutrzenka                   | Walpurgisnacht - III                        | Przygnębienie     | Fikserzy, Biuro Jutrzenka                   | Oparzenie             |
+|       00 | Zachodnia Sekcja 3 Stowarzyszenia Zwei   | Season 5: Oblivion                          | Żądza             | Fikserzy, Stowarzyszenie Zwei               | Drżenie               |
+|      000 | Północna Sekcja 3 Stowarzyszenia Devyat' | Standard                                    | Obżar.            | Fikserzy, Stowarzyszenie Devyat'            | Rozerwanie            |
+|      000 | Młodszy Brat Środkowego Palca            | Standard                                    | Obżar.            | Palce, Środkowy Palec                       | Krwawienie            |
+|      000 | Soldato II Wschodniego Kciuka            | Season 6: Zàng Huā Yín                      | Gniew             | Palce, Soldato II, Kciuk                    | Oparzenie, Drżenie    |
+|      000 | Wataha Heishou - Gałąź You               | Season 6: Zàng Huā Yín [Spring Cultivation] | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź You, | Rozerwanie, Oparzenie |
+|          |                                          |                                             |                   |   H Corp.                                   |                       |
+|      000 | Dom Pająków: Uczeń z Małego Palca        | Season 7: Kumo no ito · oti on akA          | Przygnębienie     | Dom Pająków                                 | Oddech, Krwawienie    |
+|      000 | Haute Couture:: Szkarłatny Bóg Le Rouge  | Season 8: Punctum                           | Obżar.            | Le Rouge, Sisyphe                           | Ładunek, Krwawienie   |
+|      000 | Fikser Biura Klin                        | Walpurgisnacht - X                          | Obżar.            | Fikserzy, Biuro Klin                        | Oddech, Drżenie       |
 
 ## Profile
 
@@ -749,12 +750,12 @@ Przy trafieniu, jeżeli cel ma [Rozerwanie], zyskuje 1 Talizmanu
 - **Porażka:** Czyżby… przeklęty nie nadawał się nawet do tego, by przeklinać innych…
 
 ### 00 Fikser Stoczni Trzonowiec — Sinclair
-Season 2: Reminiscence [Event]
+Season 2: Reminiscence [S.E.A]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 2: Reminiscence [Event]                                        |
+| Sezon                     | Season 2: Reminiscence [S.E.A]                                        |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1956,12 +1957,12 @@ Gdy zakończy atak 1 Sojusznik przydzielony najwcześniej na pozycji wśród To�
 - **Porażka:** I won't blame anyone else or make excuses. ... I must pay for my inadequacies.
 
 ### 000 Wataha Heishou - Gałąź You — Sinclair
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Spring Cultivation]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                                        |
+| Sezon                     | Season 6: Zàng Huā Yín [Spring Cultivation]                           |
 | HP                        | 75 (+2,5 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom −4                                                             |

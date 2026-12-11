@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -27,18 +27,19 @@
 |       00 | Fikser Warsztatu Różany Klucz          | Season 2: Reminiscence                     | Przygnębienie     | Fikserzy, Warsztat Różany Klucz         | Drżenie, Ładunek       |
 |      000 | Zespół Nosorożców 4. Stada R Corp.     | Standard                                   | Zazdrość          | R Corp.                                 | Ładunek, Krwawienie    |
 |       00 | Młodszy Brat Środkowego Palca          | Season 3: Bon Voyage                       | Zazdrość          | Palce, Środkowy Palec                   | Krwawienie             |
-|      000 | Przywódca Rodu Ostrza                  | Season 3: Bon Voyage [Event]               | Pycha             | Syndykat, Ród Ostrza                    | Oddech                 |
+|      000 | Przywódca Rodu Ostrza                  | Season 3: Bon Voyage [Yield My Flesh to    | Pycha             | Syndykat, Ród Ostrza                    | Oddech                 |
+|          |                                        |   Claim Their Bones]                       |                   |                                         |                        |
 |       00 | Szef Dead Rabbits                      | Season 4: Clear All Cathy                  | Obżar.            | Syndykat, Dead Rabbits                  | Rozerwanie             |
 |      000 | Dyrektor Południowej Sekcji 4          | Standard                                   | Obżar.            | Fikserzy, Stowarzyszenie Dieci          | Zatonięcie             |
 |          |   Stowarzyszenia Dieci                 |                                            |                   |                                         |                        |
 |      000 | Zachodnia Sekcja 3 Stowarzyszenia Cinq | Season 5: Oblivion                         | Pycha             | Fikserzy, Stowarzyszenie Cinq           | Rozerwanie, Oddech     |
 |      000 | Capo IIII Wschodniego Kciuka           | Season 6: Zàng Huā Yín                     | Lenistwo          | Palce, Capo IIII, Kciuk                 | Oparzenie, Drżenie     |
-|      000 | Książę La Manchalandu                  | Season 6: Zàng Huā Yín [Event]             | Gniew             | Krwiopijca, Trzeci krewniak, La         | Krwawienie, Rozerwanie |
-|          |                                        |                                            |                   |   Manchaland                            |                        |
+|      000 | Książę La Manchalandu                  | Season 6: Zàng Huā Yín [Murder on the WARP | Gniew             | Krwiopijca, Trzeci krewniak, La         | Krwawienie, Rozerwanie |
+|          |                                        |   Express BokGak]                          |                   |   Manchaland                            |                        |
 |      000 | Lobotomy E.G.O:: Hornet [Modyfikacja]  | Walpurgisnacht - VIII                      | Żądza             | Centrala Lobotomy Corp., Sprzęt E.G.O,  | Oparzenie, Krwawienie  |
 |          |                                        |                                            |                   |   L Corp.                               |                        |
-|      000 | Student fowizmu Serdecznego Palca      | Season 7: Kumo no ito · oti on akA [Event] | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła | Krwawienie, Zatonięcie |
-|          |                                        |                                            |                   |   Fowizmu                               |                        |
+|      000 | Student fowizmu Serdecznego Palca      | Season 7: Kumo no ito · oti on akA         | Przygnębienie     | Palce, Student, Serdeczny Palec, Szkoła | Krwawienie, Zatonięcie |
+|          |                                        |   [Twining Threads]                        |                   |   Fowizmu                               |                        |
 
 ## Profile
 
@@ -897,12 +898,12 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 Krwawienia
 - **Porażka:** Nic się nie stało. Ich zbrodnie zapisano w księdze… Środkowy Palec pamięta. Rodzina z pewnością wkroczy.
 
 ### 000 Przywódca Rodu Ostrza — Meursault
-Season 3: Bon Voyage [Event]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 3: Bon Voyage [Event]                                          |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]            |
 | HP                        | 82 (+2,73 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +3                                                             |
@@ -1846,12 +1847,12 @@ Gdy 1 Sojusznik z najwyższą Szybkością użyje Umiejętności zużywającej [
 - **Porażka:** Let me be straightforward. Is there any means by which I may survive this encounter? Or, if a monetary compensation would suffice, then provide a number. ... If not, then... hah. It seems that I must lose my head.
 
 ### 000 Książę La Manchalandu — Meursault
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                                        |
+| Sezon                     | Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]            |
 | HP                        | 88 (+3,05 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +2                                                             |
@@ -2388,12 +2389,12 @@ Stosuje poniższe efekty w tej turze (maks. 2 razy na spotkanie)
 - **Porażka:** Our attempt to control the subject's spore propagation has failed, Manager. 17... No, 21 Worker Bee entities have been identified at the present. Subject T-04-50-2 suppression feasibility at 0.3% with the remaining personnel. It has been an honor to be in your service, Manager.
 
 ### 000 Student fowizmu Serdecznego Palca — Meursault
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Twining Threads]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                            |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Twining Threads]                  |
 | HP                        | 69 (+2,39 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −1                                                             |

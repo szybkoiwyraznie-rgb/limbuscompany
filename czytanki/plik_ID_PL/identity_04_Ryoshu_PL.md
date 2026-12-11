@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,24 +24,26 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                              | Grzech wyróżniony | Tagi                                                   | Słowa kluczowe                |
-| -------: | ---------------------------------------- | ---------------------------------- | ----------------- | ------------------------------------------------------ | ----------------------------- |
-|        0 | Grzesznik LCB                            | Standard                           | Obżar.            | Limbus Company, LCB                                    | Oddech                        |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                           | Lenistwo          | Fikserzy, Stowarzyszenie Seven                         | Rozerwanie                    |
-|      000 | Wakashu Klanu Kurokumo                   | Standard                           | Obżar.            | Syndykat, Klan Kurokumo                                | Krwawienie                    |
-|      000 | Szef kuchni R.P.M.                       | Season 1: Orientation [Event]      | Żądza             | Syndykat, Zaułki, R.P.M.                               | Krwawienie                    |
-|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                           | Pycha             | W Corp.                                                | Ładunek                       |
-|       00 | Zastępca kierownika LCCB                 | Season 3: Bon Voyage               | Żądza             | Limbus Company, LCC                                    | Oddech, Drżenie, Rozerwanie   |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Liu   | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Liu                           | Oparzenie                     |
-|      000 | Chief Butler Rodu Edgarów                | Season 4: Clear All Cathy          | Pycha             | Fikserzy, Ród Edgarów                                  | Oddech                        |
-|       00 | Jurodiwy z Dystryktu 20                  | Season 4: Clear All Cathy [Event]  | Żądza             | Syndykat, Jurodiwi                                     | Drżenie                       |
-|      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | Walpurgisnacht - IV                | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.         | Ładunek, Krwawienie           |
-|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Event]         | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H Corp.    | Rozerwanie                    |
-|      000 | N Corp. E.G.O:: Pogarda, Bojaźń          | Season 6: Zàng Huā Yín             | Zazdrość          | Sprzęt E.G.O, N Corp.                                  | Krwawienie, Drżenie           |
-|      000 | Wędrowny szermierz z Hongyuan            | Season 6: Zàng Huā Yín             | Przygnębienie     | H Corp.                                                | Oddech, Rozerwanie            |
-|      000 | Lobotomy E.G.O:: Ulotna Woń i Samotność  | Walpurgisnacht - VIII              | Lenistwo          | Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp.         | Zatonięcie, Drżenie           |
-|      000 | Ostrze Domu Pająków                      | Season 7: Kumo no ito · oti on akA | Obżar.            | Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom Pająków | Oparzenie, Krwawienie, Oddech |
-|      000 | Haute Couture:: Dział obuwia Le Noir     | Season 8: Punctum                  | Lenistwo          | Le Noir, Sisyphe                                       | Ładunek, Drżenie              |
+| Rzadkość | Identity                                 | Sezon                                        | Grzech wyróżniony | Tagi                                           | Słowa kluczowe                |
+| -------: | ---------------------------------------- | -------------------------------------------- | ----------------- | ---------------------------------------------- | ----------------------------- |
+|        0 | Grzesznik LCB                            | Standard                                     | Obżar.            | Limbus Company, LCB                            | Oddech                        |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                                     | Lenistwo          | Fikserzy, Stowarzyszenie Seven                 | Rozerwanie                    |
+|      000 | Wakashu Klanu Kurokumo                   | Standard                                     | Obżar.            | Syndykat, Klan Kurokumo                        | Krwawienie                    |
+|      000 | Szef kuchni R.P.M.                       | Season 1: Orientation [Hell's Chicken]       | Żądza             | Syndykat, Zaułki, R.P.M.                       | Krwawienie                    |
+|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                                     | Pycha             | W Corp.                                        | Ładunek                       |
+|       00 | Zastępca kierownika LCCB                 | Season 3: Bon Voyage                         | Żądza             | Limbus Company, LCC                            | Oddech, Drżenie, Rozerwanie   |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Liu   | Standard                                     | Obżar.            | Fikserzy, Stowarzyszenie Liu                   | Oparzenie                     |
+|      000 | Chief Butler Rodu Edgarów                | Season 4: Clear All Cathy                    | Pycha             | Fikserzy, Ród Edgarów                          | Oddech                        |
+|       00 | Jurodiwy z Dystryktu 20                  | Season 4: Clear All Cathy [Timekilling Time] | Żądza             | Syndykat, Jurodiwi                             | Drżenie                       |
+|      000 | Lobotomy E.G.O:: Czerwone Oczy i Skrucha | Walpurgisnacht - IV                          | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp. | Ładunek, Krwawienie           |
+|      000 | Wataha Heishou - Gałąź Mao               | Season 5: Oblivion [Nocturnal Sweeping]      | Żądza             | Wataha Heishou, Wataha Heishou - Gałąź Mao, H  | Rozerwanie                    |
+|          |                                          |                                              |                   |   Corp.                                        |                               |
+|      000 | N Corp. E.G.O:: Pogarda, Bojaźń          | Season 6: Zàng Huā Yín                       | Zazdrość          | Sprzęt E.G.O, N Corp.                          | Krwawienie, Drżenie           |
+|      000 | Wędrowny szermierz z Hongyuan            | Season 6: Zàng Huā Yín                       | Przygnębienie     | H Corp.                                        | Oddech, Rozerwanie            |
+|      000 | Lobotomy E.G.O:: Ulotna Woń i Samotność  | Walpurgisnacht - VIII                        | Lenistwo          | Sprzęt E.G.O, Centrala Lobotomy Corp., L Corp. | Zatonięcie, Drżenie           |
+|      000 | Ostrze Domu Pająków                      | Season 7: Kumo no ito · oti on akA           | Obżar.            | Palce, Gwiazda Mądrości Ziemi, Mały Palec, Dom | Oparzenie, Krwawienie, Oddech |
+|          |                                          |                                              |                   |   Pająków                                      |                               |
+|      000 | Haute Couture:: Dział obuwia Le Noir     | Season 8: Punctum                            | Lenistwo          | Le Noir, Sisyphe                               | Ładunek, Drżenie              |
 
 ## Profile
 
@@ -355,12 +357,12 @@ Zadaje +10% obrażeń celom z [Krwawienie]
 - **Porażka:** Sama skończyłabym to już dawno.
 
 ### 000 Szef kuchni R.P.M. — Ryōshū
-Season 1: Orientation [Event]
+Season 1: Orientation [Hell's Chicken]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 1: Orientation [Event]                                         |
+| Sezon                     | Season 1: Orientation [Hell's Chicken]                                |
 | HP                        | 70 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–5 / 2–6 / 3–6 / 3–6                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1050,12 +1052,12 @@ Gdy 1 Sojusznik przydzielony najpóźniej wygrywa Starcie, zwiększa Licznik [Od
 - **Porażka:** Polowanie się nie udało… Wiele trzeba poprawić. Haa, Butlerzy to jedno, ale… ten nasz jaśniepanek wymaga gruntownego przeszkolenia.
 
 ### 00 Jurodiwy z Dystryktu 20 — Ryōshū
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Timekilling Time]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 4: Clear All Cathy [Event]                                     |
+| Sezon                     | Season 4: Clear All Cathy [Timekilling Time]                          |
 | HP                        | 71 (+2,4 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 4–6 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1408,12 +1410,12 @@ Na początku walki:
 - **Porażka:** Zaraz będzie słychać słodki alarm trąbek i wrzaski. Ten wielce szanowny gnojek Kierownik znów będzie się miotał, żeby to ogarnąć. Niezłe będzie przedstawienie… hm.
 
 ### 000 Wataha Heishou - Gałąź Mao — Ryōshū
-Season 5: Oblivion [Event]
+Season 5: Oblivion [Nocturnal Sweeping]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 5: Oblivion [Event]                                            |
+| Sezon                     | Season 5: Oblivion [Nocturnal Sweeping]                               |
 | HP                        | 69 (+2,34 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −2                                                             |

@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,24 +24,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity               | Sezon                              | Grzech wyróżniony | Tagi                                           | Słowa kluczowe |
-| -------: | ---------------------- | ---------------------------------- | ----------------- | ---------------------------------------------- | -------------- |
-|        0 | LCB 수감자             | Standard                           | 오만              | 림버스 컴퍼니, LCB                             | —              |
-|       00 | W사 2등급 정리 요원    | Standard                           | 질투              | W사                                            | 충전           |
-|       00 | 살아남은 로보토미 직원 | Season 1: Orientation              | 색욕              | 해결사, 로보토미 지부, L Corp.                 | 파열, 호흡     |
-|      000 | 쥐는 자                | Season 1: Orientation              | 색욕              | N사, N사 광신도                                | 출혈           |
-|       00 | 남부 츠바이 협회 4과   | Standard                           | 질투              | 해결사, 츠바이 협회                            | —              |
-|      000 | 남부 세븐 협회 4과     | Standard                           | 탐식              | 해결사, 세븐 협회                              | 파열           |
-|      000 | 로보토미 E.G.O:: 후회  | Walpurgisnacht - I                 | 분노              | 로보토미 본사, E.G.O 장비, L Corp.             | 진동           |
-|      000 | 검계 살수              | Season 3: Bon Voyage [Event]       | 오만              | 조직, 검계                                     | 호흡, 출혈     |
-|       00 | 워더링하이츠 버틀러    | Season 4: Clear All Cathy          | 오만              | 해결사, 워더링하이츠                           | 침잠           |
-|      000 | 멀티크랙 사무소 대표   | Season 4: Clear All Cathy [Event]  | 우울              | 해결사, 기계 융화 생명체, 멀티크랙 사무소      | 충전           |
-|      000 | LCE E.G.O:: 홍염살     | Season 5: Oblivion [Event]         | 분노              | E.G.O 장비, 림버스 컴퍼니, LCE                 | 화상           |
-|      000 | 흑수 - 묘 필두         | Season 6: Zàng Huā Yín             | 탐식              | 흑수, 흑수 필두, 흑수 - 묘, H사                | 파열           |
-|      000 | 동부 시 협회 3과       | Standard                           | 분노              | 해결사, 시 협회                                | 출혈, 호흡     |
-|      000 | 검지 수행자: 【쪽지】  | Season 7: Kumo no ito · oti on akA | 나태              | 손가락, 검지                                   | 호흡, 침잠     |
-|      000 | 거미집 약지 제자       | Season 7: Kumo no ito · oti on akA | 탐식              | 기계 융화 생명체, 손가락, 신체파, 약지, 거미집 | 출혈, 충전     |
-|      000 | 새벽 사무소 해결사     | Walpurgisnacht - IX                | 오만              | 해결사, 새벽 사무소                            | 화상, 진동     |
+| Rzadkość | Identity               | Sezon                                                      | Grzech wyróżniony | Tagi                                           | Słowa kluczowe |
+| -------: | ---------------------- | ---------------------------------------------------------- | ----------------- | ---------------------------------------------- | -------------- |
+|        0 | LCB 수감자             | Standard                                                   | 오만              | 림버스 컴퍼니, LCB                             | —              |
+|       00 | W사 2등급 정리 요원    | Standard                                                   | 질투              | W사                                            | 충전           |
+|       00 | 살아남은 로보토미 직원 | Season 1: Orientation                                      | 색욕              | 해결사, 로보토미 지부, L Corp.                 | 파열, 호흡     |
+|      000 | 쥐는 자                | Season 1: Orientation                                      | 색욕              | N사, N사 광신도                                | 출혈           |
+|       00 | 남부 츠바이 협회 4과   | Standard                                                   | 질투              | 해결사, 츠바이 협회                            | —              |
+|      000 | 남부 세븐 협회 4과     | Standard                                                   | 탐식              | 해결사, 세븐 협회                              | 파열           |
+|      000 | 로보토미 E.G.O:: 후회  | Walpurgisnacht - I                                         | 분노              | 로보토미 본사, E.G.O 장비, L Corp.             | 진동           |
+|      000 | 검계 살수              | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] | 오만              | 조직, 검계                                     | 호흡, 출혈     |
+|       00 | 워더링하이츠 버틀러    | Season 4: Clear All Cathy                                  | 오만              | 해결사, 워더링하이츠                           | 침잠           |
+|      000 | 멀티크랙 사무소 대표   | Season 4: Clear All Cathy [Murder on the WARP Express]     | 우울              | 해결사, 기계 융화 생명체, 멀티크랙 사무소      | 충전           |
+|      000 | LCE E.G.O:: 홍염살     | Season 5: Oblivion [LCB Regular Check-Up]                  | 분노              | E.G.O 장비, 림버스 컴퍼니, LCE                 | 화상           |
+|      000 | 흑수 - 묘 필두         | Season 6: Zàng Huā Yín                                     | 탐식              | 흑수, 흑수 필두, 흑수 - 묘, H사                | 파열           |
+|      000 | 동부 시 협회 3과       | Standard                                                   | 분노              | 해결사, 시 협회                                | 출혈, 호흡     |
+|      000 | 검지 수행자: 【쪽지】  | Season 7: Kumo no ito · oti on akA                         | 나태              | 손가락, 검지                                   | 호흡, 침잠     |
+|      000 | 거미집 약지 제자       | Season 7: Kumo no ito · oti on akA                         | 탐식              | 기계 융화 생명체, 손가락, 신체파, 약지, 거미집 | 출혈, 충전     |
+|      000 | 새벽 사무소 해결사     | Walpurgisnacht - IX                                        | 오만              | 해결사, 새벽 사무소                            | 화상, 진동     |
 
 ## Profile
 
@@ -901,21 +901,21 @@ Moneta 3: [적중시] 진동 폭발
 - **전투 패배:** 지휘팀 제압 실패. 다음 부서에게 지원을 요청합니다…
 
 ### 000 검계 살수 — 파우스트
-Season 3: Bon Voyage [Event]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 000                                              |
-| Sezon                     | Season 3: Bon Voyage [Event]                     |
-| HP                        | 76 (+2,5 za poziom)                              |
-| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                            |
-| Poziom obrony             | poziom −2                                        |
-| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
-| Grzech wyróżniony         | 오만                                             |
-| Tagi                      | 조직, 검계                                       |
-| Słowa kluczowe            | 호흡, 출혈                                       |
-| Data aktualizacji         | 20240222                                         |
+| Parametr                  | Wartość bazowa                                             |
+| ------------------------- | ---------------------------------------------------------- |
+| Rzadkość                  | 000                                                        |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] |
+| HP                        | 76 (+2,5 za poziom)                                        |
+| Szybkość (ulepszenia 1–4) | 3–6 / 3–7 / 3–8 / 3–8                                      |
+| Poziom obrony             | poziom −2                                                  |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약)           |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                            |
+| Grzech wyróżniony         | 오만                                                       |
+| Tagi                      | 조직, 검계                                                 |
+| Słowa kluczowe            | 호흡, 출혈                                                 |
+| Data aktualizacji         | 20240222                                                   |
 
 #### Umiejętność 1 (×3): 월하검무
 
@@ -1162,21 +1162,21 @@ Moneta 4: [적중시] 대상에게 [저택의 메아리]가 있으면, [침잠] 
 - **전투 패배:** 죄송합니다. 응대에 문제가 생긴 것 같습니다. …다음 번엔 심려를 끼치지 않을 수 있도록 최선을 다하겠습니다.
 
 ### 000 멀티크랙 사무소 대표 — 파우스트
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Murder on the WARP Express]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 000                                              |
-| Sezon                     | Season 4: Clear All Cathy [Event]                |
-| HP                        | 66 (+2,28 za poziom)                             |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
-| Poziom obrony             | poziom −1                                        |
-| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
-| Grzech wyróżniony         | 우울                                             |
-| Tagi                      | 해결사, 기계 융화 생명체, 멀티크랙 사무소        |
-| Słowa kluczowe            | 충전                                             |
-| Data aktualizacji         | 20240808                                         |
+| Parametr                  | Wartość bazowa                                         |
+| ------------------------- | ------------------------------------------------------ |
+| Rzadkość                  | 000                                                    |
+| Sezon                     | Season 4: Clear All Cathy [Murder on the WARP Express] |
+| HP                        | 66 (+2,28 za poziom)                                   |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                  |
+| Poziom obrony             | poziom −1                                              |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤)       |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                        |
+| Grzech wyróżniony         | 우울                                                   |
+| Tagi                      | 해결사, 기계 융화 생명체, 멀티크랙 사무소              |
+| Słowa kluczowe            | 충전                                                   |
+| Data aktualizacji         | 20240808                                               |
 
 #### Umiejętność 1 (×3): 40Y-3 가동
 
@@ -1301,12 +1301,12 @@ Moneta 4: [적중시] 다음 턴에 질투 취약 1 부여
 - **전투 패배:** 원정은 실패했습니다. 퇴각 후 파손된 의체를 교체하고, 다시 준비해야겠군요.
 
 ### 000 LCE E.G.O:: 홍염살 — 파우스트
-Season 5: Oblivion [Event]
+Season 5: Oblivion [LCB Regular Check-Up]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | Season 5: Oblivion [Event]                       |
+| Sezon                     | Season 5: Oblivion [LCB Regular Check-Up]        |
 | HP                        | 66 (+2,28 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom −1                                        |

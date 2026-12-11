@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -26,26 +26,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                     | Sezon                              | Grzech wyróżniony | Tagi                                             | Słowa kluczowe  |
-| -------: | -------------------------------------------- | ---------------------------------- | ----------------- | ------------------------------------------------ | --------------- |
-|        0 | LCB Sinner                                   | Standard                           | Sloth             | Limbus Company, LCB                              | Rupture         |
-|       00 | Blade Lineage Salsu                          | Standard                           | Wrath             | Syndicate, Blade Lineage                         | Poise           |
-|       00 | G Corp. Head Manager                         | Season 1: Orientation              | Sloth             | G Corp.                                          | Sinking         |
-|      000 | Seven Assoc. South Section 6 Director        | Standard                           | Glut.             | Fixer, Seven Association                         | Rupture         |
-|      000 | Molar Office Fixer                           | Season 2: Reminiscence [Event]     | Sloth             | Fixer, Molar Office                              | Tremor          |
-|       00 | Cinq Assoc. South Section 4                  | Standard                           | Pride             | Fixer, Cinq Association                          | Poise           |
-|      000 | Lobotomy E.G.O::Magic Bullet                 | Walpurgisnacht - II                | Pride             | Lobotomy Corp. Headquarters, E.G.O Gear, L Corp. | Burn            |
-|      000 | Wuthering Heights Chief Butler               | Season 4: Clear All Cathy          | Pride             | Fixer, Wuthering Heights                         | Sinking         |
-|       00 | The Ring Pointillist Student                 | Standard                           | Lust              | The Fingers, Student, School of Pointillism, The | Bleed           |
-|          |                                              |                                    |                   |   Ring                                           |                 |
-|      000 | W Corp. L3 Cleanup Captain                   | Standard                           | Pride             | W Corp.                                          | Charge, Rupture |
-|      000 | The Barber of La Manchaland                  | Season 5: Oblivion                 | Glut.             | Bloodfiend, Third Kindred, La Manchaland         | Bleed           |
-|      000 | Heishou Pack - Mao Branch                    | Season 5: Oblivion [Event]         | Sloth             | Heishou Pack, Heishou Pack - Mao Branch, H Corp. | Rupture         |
-|      000 | T Corp. Class 3 VDCU Staff                   | Season 6: Zàng Huā Yín [Event]     | Pride             | T Corp.                                          | Tremor          |
-|      000 | LCA Udjat Vanguard Team 3 Leader             | Season 7: Kumo no ito · oti on akA | Pride             | Limbus Company, LCA                              | Tremor, Sinking |
-|      000 | The House of Spiders: The Middle Nursefather | Season 7: Kumo no ito · oti on akA | Lust              | The Fingers, Great Sister, The House of Spiders, | Burn, Bleed     |
-|          |                                              |                                    |                   |   The Middle                                     |                 |
-|      000 | Wedge Office Rep                             | Walpurgisnacht - X                 | Lust              | Fixer, Wedge Office                              | Tremor, Poise   |
+| Rzadkość | Identity                                     | Sezon                                   | Grzech wyróżniony | Tagi                                       | Słowa kluczowe  |
+| -------: | -------------------------------------------- | --------------------------------------- | ----------------- | ------------------------------------------ | --------------- |
+|        0 | LCB Sinner                                   | Standard                                | Sloth             | Limbus Company, LCB                        | Rupture         |
+|       00 | Blade Lineage Salsu                          | Standard                                | Wrath             | Syndicate, Blade Lineage                   | Poise           |
+|       00 | G Corp. Head Manager                         | Season 1: Orientation                   | Sloth             | G Corp.                                    | Sinking         |
+|      000 | Seven Assoc. South Section 6 Director        | Standard                                | Glut.             | Fixer, Seven Association                   | Rupture         |
+|      000 | Molar Office Fixer                           | Season 2: Reminiscence [Special         | Sloth             | Fixer, Molar Office                        | Tremor          |
+|          |                                              |   Attendance Check Event]               |                   |                                            |                 |
+|       00 | Cinq Assoc. South Section 4                  | Standard                                | Pride             | Fixer, Cinq Association                    | Poise           |
+|      000 | Lobotomy E.G.O::Magic Bullet                 | Walpurgisnacht - II                     | Pride             | Lobotomy Corp. Headquarters, E.G.O Gear, L | Burn            |
+|          |                                              |                                         |                   |   Corp.                                    |                 |
+|      000 | Wuthering Heights Chief Butler               | Season 4: Clear All Cathy               | Pride             | Fixer, Wuthering Heights                   | Sinking         |
+|       00 | The Ring Pointillist Student                 | Standard                                | Lust              | The Fingers, Student, School of            | Bleed           |
+|          |                                              |                                         |                   |   Pointillism, The Ring                    |                 |
+|      000 | W Corp. L3 Cleanup Captain                   | Standard                                | Pride             | W Corp.                                    | Charge, Rupture |
+|      000 | The Barber of La Manchaland                  | Season 5: Oblivion                      | Glut.             | Bloodfiend, Third Kindred, La Manchaland   | Bleed           |
+|      000 | Heishou Pack - Mao Branch                    | Season 5: Oblivion [Nocturnal Sweeping] | Sloth             | Heishou Pack, Heishou Pack - Mao Branch, H | Rupture         |
+|          |                                              |                                         |                   |   Corp.                                    |                 |
+|      000 | T Corp. Class 3 VDCU Staff                   | Season 6: Zàng Huā Yín [Timekilling     | Pride             | T Corp.                                    | Tremor          |
+|          |                                              |   Time BokGak]                          |                   |                                            |                 |
+|      000 | LCA Udjat Vanguard Team 3 Leader             | Season 7: Kumo no ito · oti on akA      | Pride             | Limbus Company, LCA                        | Tremor, Sinking |
+|      000 | The House of Spiders: The Middle Nursefather | Season 7: Kumo no ito · oti on akA      | Lust              | The Fingers, Great Sister, The House of    | Burn, Bleed     |
+|          |                                              |                                         |                   |   Spiders, The Middle                      |                 |
+|      000 | Wedge Office Rep                             | Walpurgisnacht - X                      | Lust              | Fixer, Wedge Office                        | Tremor, Poise   |
 
 ## Profile
 
@@ -486,12 +490,12 @@ When attacking a target with a damage type the target is “Weak” or “Fatal�
 - **Defeat Wail:** Tch… I’ve rusted all too soon, haven’t I?
 
 ### 000 Molar Office Fixer — Outis
-Season 2: Reminiscence [Event]
+Season 2: Reminiscence [Special Attendance Check Event]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 2: Reminiscence [Event]                            |
+| Sezon                     | Season 2: Reminiscence [Special Attendance Check Event]   |
 | HP                        | 68 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                     |
 | Poziom obrony             | poziom −3                                                 |
@@ -1542,12 +1546,12 @@ On Hit, deal +0.5% damage for every [Bleed] on the target (max 10%)
 - **Defeat Wail:** Are! You! Seeing! This! Mess! I'm almost ashamed to return home in this state... Oh... But... to what home will I return? Is it even there, still?
 
 ### 000 Heishou Pack - Mao Branch — Outis
-Season 5: Oblivion [Event]
+Season 5: Oblivion [Nocturnal Sweeping]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 5: Oblivion [Event]                                |
+| Sezon                     | Season 5: Oblivion [Nocturnal Sweeping]                   |
 | HP                        | 69 (+2,34 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −3                                                 |
@@ -1690,12 +1694,12 @@ Gain 1 [Haste] next turn (once per turn)
 - **Defeat Wail:** My failure is not the failure of our Heishou Pack. I am but one of many beasts... for I am nobody, nothing at all. More will arrive in droves to erase this failure.
 
 ### 000 T Corp. Class 3 VDCU Staff — Outis
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Timekilling Time BokGak]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                            |
+| Sezon                     | Season 6: Zàng Huā Yín [Timekilling Time BokGak]          |
 | HP                        | 73 (+2,39 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +2                                                 |

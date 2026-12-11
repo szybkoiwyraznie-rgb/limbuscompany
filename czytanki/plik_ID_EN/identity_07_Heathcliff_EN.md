@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,26 +24,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                     | Sezon                                      | Grzech wyróżniony | Tagi                                         | Słowa kluczowe         |
-| -------: | -------------------------------------------- | ------------------------------------------ | ----------------- | -------------------------------------------- | ---------------------- |
-|        0 | LCB Sinner                                   | Standard                                   | Envy              | Limbus Company, LCB                          | Tremor                 |
-|       00 | Shi Assoc. South Section 5                   | Standard                                   | Lust              | Fixer, Shi Association                       | Poise                  |
-|      000 | R Corp. 4th Pack Rabbit                      | Standard                                   | Wrath             | R Corp.                                      | Charge, Bleed, Rupture |
-|       00 | N Corp. Kleinhammer                          | Season 1: Orientation                      | Wrath             | N Corp., N Corp. Fanatic                     | Bleed                  |
-|      000 | Lobotomy E.G.O:: Sunshower                   | Season 2: Reminiscence                     | Envy              | E.G.O Gear, Technology Liberation Alliance   | Sinking, Rupture       |
-|       00 | Seven Assoc. South Section 4                 | Standard                                   | Glut.             | Fixer, Seven Association                     | Rupture                |
-|      000 | The Pequod Harpooneer                        | Season 3: Bon Voyage                       | Envy              | The Pequod                                   | Poise, Bleed           |
-|      000 | Öufi Assoc. South Section 3                  | Standard                                   | Envy              | Fixer, Öufi Association                      | Tremor                 |
-|       00 | MultiCrack Office Fixer                      | Season 4: Clear All Cathy [Event]          | Envy              | Fixer, Mechanical Amalgam, MultiCrack Office | Charge                 |
-|      000 | Wild Hunt                                    | Season 4: Clear All Cathy                  | Envy              | The Wild Hunt, Wuthering Heights             | Sinking                |
-|      000 | Full-Stop Office Fixer                       | Walpurgisnacht - V                         | Gloom             | Fixer, Full-Stop Office                      | Poise                  |
-|      000 | Kurokumo Clan Wakashu                        | Season 5: Oblivion [Event]                 | Wrath             | Syndicate, Kurokumo Clan                     | Bleed                  |
-|      000 | W Corp. L4 Cleanup Agent - CCA               | Season 6: Zàng Huā Yín [Event]             | Glut.             | W Corp.                                      | Charge, Rupture        |
-|      000 | Heishou Pack - You Branch Adept              | Season 6: Zàng Huā Yín                     | Wrath             | Heishou Pack, Heishou Pack Adept, H Corp.,   | Rupture, Burn          |
-|          |                                              |                                            |                   |   Heishou Pack - You Branch                  |                        |
-|      000 | The Middle Big Brother                       | Season 7: Kumo no ito · oti on akA [Event] | Envy              | The Fingers, The Middle                      | Bleed, Burn            |
-|      000 | The House of Spiders: The Thumb Apprentice   | Season 7: Kumo no ito · oti on akA         | Wrath             | The Fingers, The Thumb, The House of Spiders | Tremor, Burn           |
-|      000 | Haute Couture:: Le Rouge King of Needleworks | Season 8: Punctum                          | Lust              | Le Rouge, Sisyphe                            | Bleed, Charge          |
+| Rzadkość | Identity                                     | Sezon                                 | Grzech wyróżniony | Tagi                                         | Słowa kluczowe         |
+| -------: | -------------------------------------------- | ------------------------------------- | ----------------- | -------------------------------------------- | ---------------------- |
+|        0 | LCB Sinner                                   | Standard                              | Envy              | Limbus Company, LCB                          | Tremor                 |
+|       00 | Shi Assoc. South Section 5                   | Standard                              | Lust              | Fixer, Shi Association                       | Poise                  |
+|      000 | R Corp. 4th Pack Rabbit                      | Standard                              | Wrath             | R Corp.                                      | Charge, Bleed, Rupture |
+|       00 | N Corp. Kleinhammer                          | Season 1: Orientation                 | Wrath             | N Corp., N Corp. Fanatic                     | Bleed                  |
+|      000 | Lobotomy E.G.O:: Sunshower                   | Season 2: Reminiscence                | Envy              | E.G.O Gear, Technology Liberation Alliance   | Sinking, Rupture       |
+|       00 | Seven Assoc. South Section 4                 | Standard                              | Glut.             | Fixer, Seven Association                     | Rupture                |
+|      000 | The Pequod Harpooneer                        | Season 3: Bon Voyage                  | Envy              | The Pequod                                   | Poise, Bleed           |
+|      000 | Öufi Assoc. South Section 3                  | Standard                              | Envy              | Fixer, Öufi Association                      | Tremor                 |
+|       00 | MultiCrack Office Fixer                      | Season 4: Clear All Cathy [Murder on  | Envy              | Fixer, Mechanical Amalgam, MultiCrack Office | Charge                 |
+|          |                                              |   the WARP Express]                   |                   |                                              |                        |
+|      000 | Wild Hunt                                    | Season 4: Clear All Cathy             | Envy              | The Wild Hunt, Wuthering Heights             | Sinking                |
+|      000 | Full-Stop Office Fixer                       | Walpurgisnacht - V                    | Gloom             | Fixer, Full-Stop Office                      | Poise                  |
+|      000 | Kurokumo Clan Wakashu                        | Season 5: Oblivion [Yield My Flesh to | Wrath             | Syndicate, Kurokumo Clan                     | Bleed                  |
+|          |                                              |   Claim Their Bones BokGak]           |                   |                                              |                        |
+|      000 | W Corp. L4 Cleanup Agent - CCA               | Season 6: Zàng Huā Yín [Murder on the | Glut.             | W Corp.                                      | Charge, Rupture        |
+|          |                                              |   WARP Express BokGak]                |                   |                                              |                        |
+|      000 | Heishou Pack - You Branch Adept              | Season 6: Zàng Huā Yín                | Wrath             | Heishou Pack, Heishou Pack Adept, H Corp.,   | Rupture, Burn          |
+|          |                                              |                                       |                   |   Heishou Pack - You Branch                  |                        |
+|      000 | The Middle Big Brother                       | Season 7: Kumo no ito · oti on akA    | Envy              | The Fingers, The Middle                      | Bleed, Burn            |
+|          |                                              |   [Nocturnal Sweeping BokGak]         |                   |                                              |                        |
+|      000 | The House of Spiders: The Thumb Apprentice   | Season 7: Kumo no ito · oti on akA    | Wrath             | The Fingers, The Thumb, The House of Spiders | Tremor, Burn           |
+|      000 | Haute Couture:: Le Rouge King of Needleworks | Season 8: Punctum                     | Lust              | Le Rouge, Sisyphe                            | Bleed, Charge          |
 
 ## Profile
 
@@ -1024,12 +1028,12 @@ To 1 ally with the fastest Speed: Clash Power +1 to Skills that apply [Tremor] P
 - **Defeat Wail:** Another contract fell through. Haah... this doesn't even get reflected in the performance reviews. Tsk, I suppose I should move on to the next case soon.
 
 ### 00 MultiCrack Office Fixer — Heathcliff
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Murder on the WARP Express]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 00                                                        |
-| Sezon                     | Season 4: Clear All Cathy [Event]                         |
+| Sezon                     | Season 4: Clear All Cathy [Murder on the WARP Express]    |
 | HP                        | 71 (+2,55 za poziom)                                      |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom −1                                                 |
@@ -1723,21 +1727,21 @@ Turn End: If this unit did not use any Attack Skills (including E.G.O Skills, ex
 - **Defeat Wail:** I should've taken a more careful shot... Or maybe I picked the wrong ammunition...? Hah, whatever... What matters is that I wasn't good enough.
 
 ### 000 Kurokumo Clan Wakashu — Heathcliff
-Season 5: Oblivion [Event]
+Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak]
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | Season 5: Oblivion [Event]                                |
-| HP                        | 70 (+3,19 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                     |
-| Poziom obrony             | poziom +3                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 60% / 30%                                                 |
-| Grzech wyróżniony         | Wrath                                                     |
-| Tagi                      | Syndicate, Kurokumo Clan                                  |
-| Słowa kluczowe            | Bleed                                                     |
-| Data aktualizacji         | 20250206                                                  |
+| Parametr                  | Wartość bazowa                                                  |
+| ------------------------- | --------------------------------------------------------------- |
+| Rzadkość                  | 000                                                             |
+| Sezon                     | Season 5: Oblivion [Yield My Flesh to Claim Their Bones BokGak] |
+| HP                        | 70 (+3,19 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                           |
+| Poziom obrony             | poziom +3                                                       |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)       |
+| Progi Przełamania (HP)    | 60% / 30%                                                       |
+| Grzech wyróżniony         | Wrath                                                           |
+| Tagi                      | Syndicate, Kurokumo Clan                                        |
+| Słowa kluczowe            | Bleed                                                           |
+| Data aktualizacji         | 20250206                                                        |
 
 #### Umiejętność 1 (×3): Lenticular Rend
 
@@ -1938,21 +1942,21 @@ If the enemy killed another ally, or if the said ally's HP is at less than 25% a
 - **Defeat Wail:** Blimey, this is some embarrassin' shite... Oi, I ain't going back until we deal with this mess. Tell the Captain... that I'll be back before our next meeting.
 
 ### 000 W Corp. L4 Cleanup Agent - CCA — Heathcliff
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak]
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                            |
-| HP                        | 99 (+3,41 za poziom)                                      |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
-| Poziom obrony             | poziom +3                                                 |
-| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure) |
-| Progi Przełamania (HP)    | 50%                                                       |
-| Grzech wyróżniony         | Glut.                                                     |
-| Tagi                      | W Corp.                                                   |
-| Słowa kluczowe            | Charge, Rupture                                           |
-| Data aktualizacji         | 20251023                                                  |
+| Parametr                  | Wartość bazowa                                             |
+| ------------------------- | ---------------------------------------------------------- |
+| Rzadkość                  | 000                                                        |
+| Sezon                     | Season 6: Zàng Huā Yín [Murder on the WARP Express BokGak] |
+| HP                        | 99 (+3,41 za poziom)                                       |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                      |
+| Poziom obrony             | poziom +3                                                  |
+| Odporności                | Slash ×1 (Normal), Pierce ×2 (Fatal), Blunt ×0,5 (Endure)  |
+| Progi Przełamania (HP)    | 50%                                                        |
+| Grzech wyróżniony         | Glut.                                                      |
+| Tagi                      | W Corp.                                                    |
+| Słowa kluczowe            | Charge, Rupture                                            |
+| Data aktualizacji         | 20251023                                                   |
 
 #### Umiejętność 1 (×3): Congestion Cleanup
 
@@ -2355,21 +2359,21 @@ Turn End: if an ally with the lowest current HP percentage has less than 50% HP,
 - **Defeat Wail:** My lord! A retreat order, now? I-I was just about to jump into the fray now that the rest of those useless chicks were dead! Are you bloody serious?! Ugh... fuck this. It ain't like I can disobey an order...
 
 ### 000 The Middle Big Brother — Heathcliff
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak]
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 000                                                       |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
-| HP                        | 90 (+3,2 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                     |
-| Poziom obrony             | poziom +5                                                 |
-| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure) |
-| Progi Przełamania (HP)    | 50%                                                       |
-| Grzech wyróżniony         | Envy                                                      |
-| Tagi                      | The Fingers, The Middle                                   |
-| Słowa kluczowe            | Bleed, Burn                                               |
-| Data aktualizacji         | 20260430                                                  |
+| Parametr                  | Wartość bazowa                                                 |
+| ------------------------- | -------------------------------------------------------------- |
+| Rzadkość                  | 000                                                            |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak] |
+| HP                        | 90 (+3,2 za poziom)                                            |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–5 / 4–6 / 4–6                                          |
+| Poziom obrony             | poziom +5                                                      |
+| Odporności                | Slash ×2 (Fatal), Pierce ×1 (Normal), Blunt ×0,5 (Endure)      |
+| Progi Przełamania (HP)    | 50%                                                            |
+| Grzech wyróżniony         | Envy                                                           |
+| Tagi                      | The Fingers, The Middle                                        |
+| Słowa kluczowe            | Bleed, Burn                                                    |
+| Data aktualizacji         | 20260430                                                       |
 
 #### Umiejętność 1 (×3): Kicking
 

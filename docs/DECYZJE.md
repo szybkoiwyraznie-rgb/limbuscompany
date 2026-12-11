@@ -303,6 +303,9 @@ przydział ID/EGO w grze, po angielsku: `Standard` (bez sezonu i wydarzenia),
 Reminiscence`…, `Walpurgisnacht - I`… Źródło: pole `season` i
 `additionalAttachment` w `StaticData` (`personality`, nowa tabela `ego`),
 nazwy sezonów z `SeasonTitle`; reguły w [CZYTANKI.md](CZYTANKI.md) (E-121).
+- **Uzupełnienie (właściciel, 2026-12-11, E-122):** „[Event]” zastąpione nazwą
+  wydarzenia bez numeru rozdziału, np. `Season 1: Orientation [Hell's Chicken]`;
+  powiązanie z oficjalnych ogłoszeń w `wiedza/wydarzenia_event.json`.
 
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 

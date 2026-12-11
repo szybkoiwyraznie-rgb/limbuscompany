@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,24 +24,24 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                  | Sezon                              | Grzech wyróżniony | Tagi                               | Słowa kluczowe |
-| -------: | ------------------------- | ---------------------------------- | ----------------- | ---------------------------------- | -------------- |
-|        0 | LCB 수감자                | Standard                           | 나태              | 림버스 컴퍼니, LCB                 | 파열           |
-|       00 | 검계 살수                 | Standard                           | 분노              | 조직, 검계                         | 호흡           |
-|       00 | G사 부장                  | Season 1: Orientation              | 나태              | G사                                | 침잠           |
-|      000 | 남부 세븐 협회 6과 부장   | Standard                           | 탐식              | 해결사, 세븐 협회                  | 파열           |
-|      000 | 어금니 사무소 해결사      | Season 2: Reminiscence [Event]     | 나태              | 해결사, 어금니 사무소              | 진동           |
-|       00 | 남부 섕크 협회 4과        | Standard                           | 오만              | 해결사, 섕크 협회                  | 호흡           |
-|      000 | 로보토미 E.G.O:: 마탄     | Walpurgisnacht - II                | 오만              | 로보토미 본사, E.G.O 장비, L Corp. | 화상           |
-|      000 | 워더링하이츠 치프 버틀러  | Season 4: Clear All Cathy          | 오만              | 해결사, 워더링하이츠               | 침잠           |
-|       00 | 약지 점묘파 스튜던트      | Standard                           | 색욕              | 손가락, 스튜던트, 점묘파, 약지     | 출혈           |
-|      000 | W사 3등급 정리 요원 팀장  | Standard                           | 오만              | W사                                | 충전, 파열     |
-|      000 | 라만차랜드 이발사         | Season 5: Oblivion                 | 탐식              | 혈귀, 제3권속, 라만차랜드          | 출혈           |
-|      000 | 흑수 - 묘                 | Season 5: Oblivion [Event]         | 나태              | 흑수, 흑수 - 묘, H사               | 파열           |
-|      000 | T사 3등급 강력징수직 직원 | Season 6: Zàng Huā Yín [Event]     | 오만              | T사                                | 진동           |
-|      000 | LCA 우제트 선봉 3팀 팀장  | Season 7: Kumo no ito · oti on akA | 오만              | 림버스 컴퍼니, LCA                 | 진동, 침잠     |
-|      000 | 거미집 중지 아비          | Season 7: Kumo no ito · oti on akA | 색욕              | 손가락, 큰 누님, 거미집, 중지      | 화상, 출혈     |
-|      000 | 쐐기 사무소 대표          | Walpurgisnacht - X                 | 색욕              | 해결사, 쐐기 사무소                | 진동, 호흡     |
+| Rzadkość | Identity                  | Sezon                                                   | Grzech wyróżniony | Tagi                               | Słowa kluczowe |
+| -------: | ------------------------- | ------------------------------------------------------- | ----------------- | ---------------------------------- | -------------- |
+|        0 | LCB 수감자                | Standard                                                | 나태              | 림버스 컴퍼니, LCB                 | 파열           |
+|       00 | 검계 살수                 | Standard                                                | 분노              | 조직, 검계                         | 호흡           |
+|       00 | G사 부장                  | Season 1: Orientation                                   | 나태              | G사                                | 침잠           |
+|      000 | 남부 세븐 협회 6과 부장   | Standard                                                | 탐식              | 해결사, 세븐 협회                  | 파열           |
+|      000 | 어금니 사무소 해결사      | Season 2: Reminiscence [Special Attendance Check Event] | 나태              | 해결사, 어금니 사무소              | 진동           |
+|       00 | 남부 섕크 협회 4과        | Standard                                                | 오만              | 해결사, 섕크 협회                  | 호흡           |
+|      000 | 로보토미 E.G.O:: 마탄     | Walpurgisnacht - II                                     | 오만              | 로보토미 본사, E.G.O 장비, L Corp. | 화상           |
+|      000 | 워더링하이츠 치프 버틀러  | Season 4: Clear All Cathy                               | 오만              | 해결사, 워더링하이츠               | 침잠           |
+|       00 | 약지 점묘파 스튜던트      | Standard                                                | 색욕              | 손가락, 스튜던트, 점묘파, 약지     | 출혈           |
+|      000 | W사 3등급 정리 요원 팀장  | Standard                                                | 오만              | W사                                | 충전, 파열     |
+|      000 | 라만차랜드 이발사         | Season 5: Oblivion                                      | 탐식              | 혈귀, 제3권속, 라만차랜드          | 출혈           |
+|      000 | 흑수 - 묘                 | Season 5: Oblivion [Nocturnal Sweeping]                 | 나태              | 흑수, 흑수 - 묘, H사               | 파열           |
+|      000 | T사 3등급 강력징수직 직원 | Season 6: Zàng Huā Yín [Timekilling Time BokGak]        | 오만              | T사                                | 진동           |
+|      000 | LCA 우제트 선봉 3팀 팀장  | Season 7: Kumo no ito · oti on akA                      | 오만              | 림버스 컴퍼니, LCA                 | 진동, 침잠     |
+|      000 | 거미집 중지 아비          | Season 7: Kumo no ito · oti on akA                      | 색욕              | 손가락, 큰 누님, 거미집, 중지      | 화상, 출혈     |
+|      000 | 쐐기 사무소 대표          | Walpurgisnacht - X                                      | 색욕              | 해결사, 쐐기 사무소                | 진동, 호흡     |
 
 ## Profile
 
@@ -482,21 +482,21 @@ Moneta 3: [적중시] 다음 턴에 약점 분석 부여
 - **전투 패배:** 쯧… 벌써… 이렇게 녹슬다니.
 
 ### 000 어금니 사무소 해결사 — 오티스
-Season 2: Reminiscence [Event]
+Season 2: Reminiscence [Special Attendance Check Event]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 000                                              |
-| Sezon                     | Season 2: Reminiscence [Event]                   |
-| HP                        | 68 (+2,39 za poziom)                             |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                            |
-| Poziom obrony             | poziom −3                                        |
-| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Przełamania (HP)    | 65% / 35% / 15%                                  |
-| Grzech wyróżniony         | 나태                                             |
-| Tagi                      | 해결사, 어금니 사무소                            |
-| Słowa kluczowe            | 진동                                             |
-| Data aktualizacji         | 20231004                                         |
+| Parametr                  | Wartość bazowa                                          |
+| ------------------------- | ------------------------------------------------------- |
+| Rzadkość                  | 000                                                     |
+| Sezon                     | Season 2: Reminiscence [Special Attendance Check Event] |
+| HP                        | 68 (+2,39 za poziom)                                    |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 3–7 / 3–7                                   |
+| Poziom obrony             | poziom −3                                               |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통)        |
+| Progi Przełamania (HP)    | 65% / 35% / 15%                                         |
+| Grzech wyróżniony         | 나태                                                    |
+| Tagi                      | 해결사, 어금니 사무소                                   |
+| Słowa kluczowe            | 진동                                                    |
+| Data aktualizacji         | 20231004                                                |
 
 #### Umiejętność 1 (×3): 잠깐!
 
@@ -1538,12 +1538,12 @@ Moneta 1: [적중시] [출혈] 횟수 1 부여
 - **전투 패배:** 모든 게! 전부! 엉망이지 않나! 집에 돌아가기 부끄럽군… 아… 내가 돌아갈 집이 남아는 있던가?
 
 ### 000 흑수 - 묘 — 오티스
-Season 5: Oblivion [Event]
+Season 5: Oblivion [Nocturnal Sweeping]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | Season 5: Oblivion [Event]                       |
+| Sezon                     | Season 5: Oblivion [Nocturnal Sweeping]          |
 | HP                        | 69 (+2,34 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom −3                                        |
@@ -1686,12 +1686,12 @@ Moneta 1: [적중시] [파열] 횟수 1 증가
 - **전투 패배:** 제 실패가 흑수의 실패는 아닙니다. 저 역시 수많은 짐승 중 하나인, 아무것도 아닌 자일 뿐. 곧 실패를 덮기 위한 다른 짐승 떼가 나타날 것입니다.
 
 ### 000 T사 3등급 강력징수직 직원 — 오티스
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Timekilling Time BokGak]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                   |
+| Sezon                     | Season 6: Zàng Huā Yín [Timekilling Time BokGak] |
 | HP                        | 73 (+2,39 za poziom)                             |
 | Szybkość (ulepszenia 1–4) | 2–5 / 3–6 / 4–7 / 4–7                            |
 | Poziom obrony             | poziom +2                                        |

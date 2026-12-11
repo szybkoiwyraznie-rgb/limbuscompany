@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,26 +24,28 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                       | Sezon                                      | Grzech wyróżniony | Tagi                                       | Słowa kluczowe               |
-| -------: | ---------------------------------------------- | ------------------------------------------ | ----------------- | ------------------------------------------ | ---------------------------- |
-|        0 | Grzesznik LCB                                  | Standard                                   | Przygnębienie     | Limbus Company, LCB                        | Rozerwanie                   |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Liu         | Standard                                   | Gniew             | Fikserzy, Stowarzyszenie Liu               | Oparzenie                    |
-|      000 | Zastępca kierownika pierwszej klasy G Corp.    | Season 1: Orientation                      | Obżar.            | G Corp.                                    | Rozerwanie                   |
-|       00 | Pomoc kuchenna R.P.M.                          | Season 1: Orientation [Event]              | Żądza             | Syndykat, Zaułki, R.P.M.                   | Krwawienie                   |
-|       00 | Fikser Warsztatu Różany Klucz                  | Season 2: Reminiscence                     | Obżar.            | Fikserzy, Warsztat Różany Klucz            | Ładunek, Drżenie, Rozerwanie |
-|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        | Standard                                   | Lenistwo          | Fikserzy, Stowarzyszenie Zwei              | —                            |
-|      000 | Zastępca kapitana Piratów Dwóch Haków          | Season 3: Bon Voyage                       | Żądza             | Syndykat, Piraci Dwóch Haków               | Oddech, Krwawienie           |
-|       00 | Wicedowódca Klanu Kurokumo                     | Season 3: Bon Voyage [Event]               | Żądza             | Syndykat, Klan Kurokumo                    | Krwawienie                   |
-|      000 | Dziedzic Rodu Edgarów                          | Season 4: Clear All Cathy                  | Przygnębienie     | Ród Edgarów                                | Zatonięcie                   |
-|      000 | Proboszcz La Manchalandu                       | Season 5: Oblivion                         | Przygnębienie     | Krwiopijca, Trzeci krewniak, La Manchaland | Krwawienie, Rozerwanie       |
-|      000 | Ocalały z Biura Ognista Pięść                  | Season 5: Oblivion                         | Żądza             | Fikserzy, Biuro Ognista Pięść              | Oparzenie                    |
-|      000 | Wataha Heishou - Gałąź Si                      | Season 6: Zàng Huā Yín                     | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź Si, | Rozerwanie, Oddech           |
-|          |                                                |                                            |                   |   H Corp.                                  |                              |
-|      000 | Capitano Nocnych Szydeł                        | Walpurgisnacht - VII                       | Lenistwo          | Syndykat, Nocne szydło                     | Drżenie, Krwawienie          |
-|      000 | Lobotomy E.G.O:: Lamp                          | Season 7: Kumo no ito · oti on akA         | Przygnębienie     | Sprzęt E.G.O, Limbus Company, LCE          | Zatonięcie, Oparzenie        |
-|      000 | LCE E.G.O:: AEDD                               | Season 7: Kumo no ito · oti on akA [Event] | Zazdrość          | Sprzęt E.G.O, Limbus Company, LCE          | Ładunek, Rozerwanie          |
-|      000 | Szef Biura Jutrzenka                           | Walpurgisnacht - IX                        | Gniew             | Fikserzy, Biuro Jutrzenka                  | Oparzenie, Drżenie           |
-|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek | Season 8: Punctum                          | Obżar.            | Le Rouge, Sisyphe                          | Krwawienie, Ładunek          |
+| Rzadkość | Identity                                       | Sezon                                   | Grzech wyróżniony | Tagi                                       | Słowa kluczowe               |
+| -------: | ---------------------------------------------- | --------------------------------------- | ----------------- | ------------------------------------------ | ---------------------------- |
+|        0 | Grzesznik LCB                                  | Standard                                | Przygnębienie     | Limbus Company, LCB                        | Rozerwanie                   |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Liu         | Standard                                | Gniew             | Fikserzy, Stowarzyszenie Liu               | Oparzenie                    |
+|      000 | Zastępca kierownika pierwszej klasy G Corp.    | Season 1: Orientation                   | Obżar.            | G Corp.                                    | Rozerwanie                   |
+|       00 | Pomoc kuchenna R.P.M.                          | Season 1: Orientation [Hell's Chicken]  | Żądza             | Syndykat, Zaułki, R.P.M.                   | Krwawienie                   |
+|       00 | Fikser Warsztatu Różany Klucz                  | Season 2: Reminiscence                  | Obżar.            | Fikserzy, Warsztat Różany Klucz            | Ładunek, Drżenie, Rozerwanie |
+|      000 | Południowa Sekcja 4 Stowarzyszenia Zwei        | Standard                                | Lenistwo          | Fikserzy, Stowarzyszenie Zwei              | —                            |
+|      000 | Zastępca kapitana Piratów Dwóch Haków          | Season 3: Bon Voyage                    | Żądza             | Syndykat, Piraci Dwóch Haków               | Oddech, Krwawienie           |
+|       00 | Wicedowódca Klanu Kurokumo                     | Season 3: Bon Voyage [Yield My Flesh to | Żądza             | Syndykat, Klan Kurokumo                    | Krwawienie                   |
+|          |                                                |   Claim Their Bones]                    |                   |                                            |                              |
+|      000 | Dziedzic Rodu Edgarów                          | Season 4: Clear All Cathy               | Przygnębienie     | Ród Edgarów                                | Zatonięcie                   |
+|      000 | Proboszcz La Manchalandu                       | Season 5: Oblivion                      | Przygnębienie     | Krwiopijca, Trzeci krewniak, La Manchaland | Krwawienie, Rozerwanie       |
+|      000 | Ocalały z Biura Ognista Pięść                  | Season 5: Oblivion                      | Żądza             | Fikserzy, Biuro Ognista Pięść              | Oparzenie                    |
+|      000 | Wataha Heishou - Gałąź Si                      | Season 6: Zàng Huā Yín                  | Pycha             | Wataha Heishou, Wataha Heishou - Gałąź Si, | Rozerwanie, Oddech           |
+|          |                                                |                                         |                   |   H Corp.                                  |                              |
+|      000 | Capitano Nocnych Szydeł                        | Walpurgisnacht - VII                    | Lenistwo          | Syndykat, Nocne szydło                     | Drżenie, Krwawienie          |
+|      000 | Lobotomy E.G.O:: Lamp                          | Season 7: Kumo no ito · oti on akA      | Przygnębienie     | Sprzęt E.G.O, Limbus Company, LCE          | Zatonięcie, Oparzenie        |
+|      000 | LCE E.G.O:: AEDD                               | Season 7: Kumo no ito · oti on akA [LCB | Zazdrość          | Sprzęt E.G.O, Limbus Company, LCE          | Ładunek, Rozerwanie          |
+|          |                                                |   Regular Check-Up BokGak]              |                   |                                            |                              |
+|      000 | Szef Biura Jutrzenka                           | Walpurgisnacht - IX                     | Gniew             | Fikserzy, Biuro Jutrzenka                  | Oparzenie, Drżenie           |
+|      000 | Haute Couture:: Le Rouge B2F Kłębowisko Kłębek | Season 8: Punctum                       | Obżar.            | Le Rouge, Sisyphe                          | Krwawienie, Ładunek          |
 
 ## Profile
 
@@ -383,12 +385,12 @@ Przy HP poniżej 25% odzyskuje 5% Maks. HP przy wygranej w starciu
 - **Porażka:** Więc… tak wygląda wojna. Nie nadawałem się.
 
 ### 00 Pomoc kuchenna R.P.M. — Gregor
-Season 1: Orientation [Event]
+Season 1: Orientation [Hell's Chicken]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 1: Orientation [Event]                                         |
+| Sezon                     | Season 1: Orientation [Hell's Chicken]                                |
 | HP                        | 76 (+2,7 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 2–6 / 3–6 / 3–7 / 3–7                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -887,12 +889,12 @@ Gdy 1 Sojusznik z największą liczbą Oddechu pokona wroga, zyskuje 1 Wzrostu O
 - **Porażka:** Ha… Wszystko zapamiętałem. Twarze, imiona… Jak wkroczy Starsza Siostra, będzie po was.
 
 ### 00 Wicedowódca Klanu Kurokumo — Gregor
-Season 3: Bon Voyage [Event]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 3: Bon Voyage [Event]                                          |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]            |
 | HP                        | 76 (+2,6 za poziom)                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +1                                                             |
@@ -2179,12 +2181,12 @@ Na koniec tury stosuje poniższe efekty na sojusznika z najwcześniejszą kolejn
 - **Porażka:** Hah... I see. There never was any beast... in this forest...
 
 ### 000 LCE E.G.O:: AEDD — Gregor
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up BokGak]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                   |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                            |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up BokGak]      |
 | HP                        | 86 (+3,14 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 4–6 / 5–6 / 5–7 / 5–7                                                 |
 | Poziom obrony             | poziom +3                                                             |

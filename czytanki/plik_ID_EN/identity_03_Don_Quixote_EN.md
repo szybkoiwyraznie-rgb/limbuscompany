@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,29 +24,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                          | Sezon                              | Grzech wyróżniony | Tagi                                     | Słowa kluczowe           |
-| -------: | ------------------------------------------------- | ---------------------------------- | ----------------- | ---------------------------------------- | ------------------------ |
-|        0 | LCB Sinner                                        | Standard                           | Lust              | Limbus Company, LCB                      | Bleed                    |
-|      000 | W Corp. L3 Cleanup Agent                          | Standard                           | Sloth             | W Corp.                                  | Charge, Rupture          |
-|       00 | Shi Assoc. South Section 5 Director               | Standard                           | Wrath             | Fixer, Shi Association                   | Poise                    |
-|       00 | N Corp. Mittelhammer                              | Season 1: Orientation              | Wrath             | N Corp., N Corp. Fanatic                 | Tremor, Bleed            |
-|      000 | Cinq Assoc. South Section 5 Director              | Standard                           | Pride             | Fixer, Cinq Association                  | —                        |
-|      000 | The Middle Little Sister                          | Season 3: Bon Voyage               | Envy              | The Fingers, The Middle                  | Bleed                    |
-|       00 | Lobotomy E.G.O::Lantern                           | Walpurgisnacht - II                | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, | Rupture                  |
-|          |                                                   |                                    |                   |   L Corp.                                |                          |
-|       00 | Blade Lineage Salsu                               | Season 3: Bon Voyage [Event]       | Sloth             | Syndicate, Blade Lineage                 | Poise                    |
-|      000 | T Corp. Class 3 Collection Staff                  | Standard                           | Glut.             | T Corp.                                  | Tremor                   |
-|      000 | The Manager of La Manchaland                      | Season 5: Oblivion                 | Wrath             | Bloodfiend, Second Kindred, La           | Bleed                    |
-|          |                                                   |                                    |                   |   Manchaland                             |                          |
-|      000 | Cinq Assoc. East Section 3                        | Standard                           | Glut.             | Fixer, Cinq Association                  | Poise, Burn              |
-|      000 | Lobotomy E.G.O:: In the Name of Love and Hate     | Walpurgisnacht - VI                | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, | Charge, Rupture, Sinking |
-|          |                                                   |                                    |                   |   L Corp.                                |                          |
-|      000 | Heishou Pack - Wei Branch                         | Season 6: Zàng Huā Yín             | Lust              | Heishou Pack, Heishou Pack - Wei Branch, | Rupture, Sinking         |
-|          |                                                   |                                    |                   |   H Corp.                                |                          |
-|      000 | The Index Proxy - Effloresced E.G.O:: Procuration | Season 7: Kumo no ito · oti on akA | Lust              | The Fingers, The Index, The House of     | Poise, Sinking           |
-|          |                                                   |                                    |                   |   Spiders                                |                          |
-|      000 | Haute Couture:: Le Noir Brand Manager             | Season 8: Punctum                  | Pride             | Le Noir, Sisyphe                         | Charge, Tremor           |
-|      000 | Wedge Office Fixer                                | Walpurgisnacht - X                 | Sloth             | Fixer, Wedge Office                      | Poise, Tremor            |
+| Rzadkość | Identity                                 | Sezon                                   | Grzech wyróżniony | Tagi                                     | Słowa kluczowe           |
+| -------: | ---------------------------------------- | --------------------------------------- | ----------------- | ---------------------------------------- | ------------------------ |
+|        0 | LCB Sinner                               | Standard                                | Lust              | Limbus Company, LCB                      | Bleed                    |
+|      000 | W Corp. L3 Cleanup Agent                 | Standard                                | Sloth             | W Corp.                                  | Charge, Rupture          |
+|       00 | Shi Assoc. South Section 5 Director      | Standard                                | Wrath             | Fixer, Shi Association                   | Poise                    |
+|       00 | N Corp. Mittelhammer                     | Season 1: Orientation                   | Wrath             | N Corp., N Corp. Fanatic                 | Tremor, Bleed            |
+|      000 | Cinq Assoc. South Section 5 Director     | Standard                                | Pride             | Fixer, Cinq Association                  | —                        |
+|      000 | The Middle Little Sister                 | Season 3: Bon Voyage                    | Envy              | The Fingers, The Middle                  | Bleed                    |
+|       00 | Lobotomy E.G.O::Lantern                  | Walpurgisnacht - II                     | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, | Rupture                  |
+|          |                                          |                                         |                   |   L Corp.                                |                          |
+|       00 | Blade Lineage Salsu                      | Season 3: Bon Voyage [Yield My Flesh to | Sloth             | Syndicate, Blade Lineage                 | Poise                    |
+|          |                                          |   Claim Their Bones]                    |                   |                                          |                          |
+|      000 | T Corp. Class 3 Collection Staff         | Standard                                | Glut.             | T Corp.                                  | Tremor                   |
+|      000 | The Manager of La Manchaland             | Season 5: Oblivion                      | Wrath             | Bloodfiend, Second Kindred, La           | Bleed                    |
+|          |                                          |                                         |                   |   Manchaland                             |                          |
+|      000 | Cinq Assoc. East Section 3               | Standard                                | Glut.             | Fixer, Cinq Association                  | Poise, Burn              |
+|      000 | Lobotomy E.G.O:: In the Name of Love and | Walpurgisnacht - VI                     | Envy              | Lobotomy Corp. Headquarters, E.G.O Gear, | Charge, Rupture, Sinking |
+|          |   Hate                                   |                                         |                   |   L Corp.                                |                          |
+|      000 | Heishou Pack - Wei Branch                | Season 6: Zàng Huā Yín                  | Lust              | Heishou Pack, Heishou Pack - Wei Branch, | Rupture, Sinking         |
+|          |                                          |                                         |                   |   H Corp.                                |                          |
+|      000 | The Index Proxy - Effloresced E.G.O::    | Season 7: Kumo no ito · oti on akA      | Lust              | The Fingers, The Index, The House of     | Poise, Sinking           |
+|          |   Procuration                            |                                         |                   |   Spiders                                |                          |
+|      000 | Haute Couture:: Le Noir Brand Manager    | Season 8: Punctum                       | Pride             | Le Noir, Sisyphe                         | Charge, Tremor           |
+|      000 | Wedge Office Fixer                       | Walpurgisnacht - X                      | Sloth             | Fixer, Wedge Office                      | Poise, Tremor            |
 
 ## Profile
 
@@ -905,21 +906,21 @@ The ally with the highest [Aggro] Skill Slot heals 4 HP every time they hit an e
 - **Defeat Wail:** Fie, I was the one to be gobbled up by these very fangs...
 
 ### 00 Blade Lineage Salsu — Don Quixote
-Season 3: Bon Voyage [Event]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
-| Parametr                  | Wartość bazowa                                            |
-| ------------------------- | --------------------------------------------------------- |
-| Rzadkość                  | 00                                                        |
-| Sezon                     | Season 3: Bon Voyage [Event]                              |
-| HP                        | 73 (+2,4 za poziom)                                       |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                     |
-| Poziom obrony             | poziom −2                                                 |
-| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                           |
-| Grzech wyróżniony         | Sloth                                                     |
-| Tagi                      | Syndicate, Blade Lineage                                  |
-| Słowa kluczowe            | Poise                                                     |
-| Data aktualizacji         | 20240222                                                  |
+| Parametr                  | Wartość bazowa                                             |
+| ------------------------- | ---------------------------------------------------------- |
+| Rzadkość                  | 00                                                         |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] |
+| HP                        | 73 (+2,4 za poziom)                                        |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                      |
+| Poziom obrony             | poziom −2                                                  |
+| Odporności                | Slash ×0,5 (Endure), Pierce ×1 (Normal), Blunt ×2 (Fatal)  |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                            |
+| Grzech wyróżniony         | Sloth                                                      |
+| Tagi                      | Syndicate, Blade Lineage                                   |
+| Słowa kluczowe            | Poise                                                      |
+| Data aktualizacji         | 20240222                                                   |
 
 #### Umiejętność 1 (×3): Draw of the Sword
 

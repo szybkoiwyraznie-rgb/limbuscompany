@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -24,24 +24,25 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                | Sezon                              | Grzech wyróżniony | Tagi                               | Słowa kluczowe   |
-| -------: | --------------------------------------- | ---------------------------------- | ----------------- | ---------------------------------- | ---------------- |
-|        0 | LCB 수감자                              | Standard                           | 색욕              | 림버스 컴퍼니, LCB                 | 출혈             |
-|      000 | W사 3등급 정리 요원                     | Standard                           | 나태              | W사                                | 충전, 파열       |
-|       00 | 남부 시 협회 5과 부장                   | Standard                           | 분노              | 해결사, 시 협회                    | 호흡             |
-|       00 | N사 중간 망치                           | Season 1: Orientation              | 분노              | N사, N사 광신도                    | 진동, 출혈       |
-|      000 | 남부 섕크 협회 5과 부장                 | Standard                           | 오만              | 해결사, 섕크 협회                  | —                |
-|      000 | 중지 작은 아우                          | Season 3: Bon Voyage               | 질투              | 손가락, 중지                       | 출혈             |
-|       00 | 로보토미 E.G.O:: 초롱                   | Walpurgisnacht - II                | 질투              | 로보토미 본사, E.G.O 장비, L Corp. | 파열             |
-|       00 | 검계 살수                               | Season 3: Bon Voyage [Event]       | 나태              | 조직, 검계                         | 호흡             |
-|      000 | T사 3등급 징수직 직원                   | Standard                           | 탐식              | T사                                | 진동             |
-|      000 | 라만차랜드 실장                         | Season 5: Oblivion                 | 분노              | 혈귀, 제2권속, 라만차랜드          | 출혈             |
-|      000 | 동부 섕크 협회 3과                      | Standard                           | 탐식              | 해결사, 섕크 협회                  | 호흡, 화상       |
-|      000 | 로보토미 E.G.O:: 사랑과 증오의 이름으로 | Walpurgisnacht - VI                | 질투              | 로보토미 본사, E.G.O 장비, L Corp. | 충전, 파열, 침잠 |
-|      000 | 흑수 - 미                               | Season 6: Zàng Huā Yín             | 색욕              | 흑수, 흑수 - 미, H사               | 파열, 침잠       |
-|      000 | 검지 대행자 - 개화 E.G.O:: 대행         | Season 7: Kumo no ito · oti on akA | 색욕              | 손가락, 검지, 거미집               | 호흡, 침잠       |
-|      000 | 오트쿠튀르:: 르누아르 브랜드 매니저     | Season 8: Punctum                  | 오만              | 르누아르, 시지프                   | 충전, 진동       |
-|      000 | 쐐기 사무소 해결사                      | Walpurgisnacht - X                 | 나태              | 해결사, 쐐기 사무소                | 호흡, 진동       |
+| Rzadkość | Identity                                | Sezon                                         | Grzech wyróżniony | Tagi                               | Słowa kluczowe   |
+| -------: | --------------------------------------- | --------------------------------------------- | ----------------- | ---------------------------------- | ---------------- |
+|        0 | LCB 수감자                              | Standard                                      | 색욕              | 림버스 컴퍼니, LCB                 | 출혈             |
+|      000 | W사 3등급 정리 요원                     | Standard                                      | 나태              | W사                                | 충전, 파열       |
+|       00 | 남부 시 협회 5과 부장                   | Standard                                      | 분노              | 해결사, 시 협회                    | 호흡             |
+|       00 | N사 중간 망치                           | Season 1: Orientation                         | 분노              | N사, N사 광신도                    | 진동, 출혈       |
+|      000 | 남부 섕크 협회 5과 부장                 | Standard                                      | 오만              | 해결사, 섕크 협회                  | —                |
+|      000 | 중지 작은 아우                          | Season 3: Bon Voyage                          | 질투              | 손가락, 중지                       | 출혈             |
+|       00 | 로보토미 E.G.O:: 초롱                   | Walpurgisnacht - II                           | 질투              | 로보토미 본사, E.G.O 장비, L Corp. | 파열             |
+|       00 | 검계 살수                               | Season 3: Bon Voyage [Yield My Flesh to Claim | 나태              | 조직, 검계                         | 호흡             |
+|          |                                         |   Their Bones]                                |                   |                                    |                  |
+|      000 | T사 3등급 징수직 직원                   | Standard                                      | 탐식              | T사                                | 진동             |
+|      000 | 라만차랜드 실장                         | Season 5: Oblivion                            | 분노              | 혈귀, 제2권속, 라만차랜드          | 출혈             |
+|      000 | 동부 섕크 협회 3과                      | Standard                                      | 탐식              | 해결사, 섕크 협회                  | 호흡, 화상       |
+|      000 | 로보토미 E.G.O:: 사랑과 증오의 이름으로 | Walpurgisnacht - VI                           | 질투              | 로보토미 본사, E.G.O 장비, L Corp. | 충전, 파열, 침잠 |
+|      000 | 흑수 - 미                               | Season 6: Zàng Huā Yín                        | 색욕              | 흑수, 흑수 - 미, H사               | 파열, 침잠       |
+|      000 | 검지 대행자 - 개화 E.G.O:: 대행         | Season 7: Kumo no ito · oti on akA            | 색욕              | 손가락, 검지, 거미집               | 호흡, 침잠       |
+|      000 | 오트쿠튀르:: 르누아르 브랜드 매니저     | Season 8: Punctum                             | 오만              | 르누아르, 시지프                   | 충전, 진동       |
+|      000 | 쐐기 사무소 해결사                      | Walpurgisnacht - X                            | 나태              | 해결사, 쐐기 사무소                | 호흡, 진동       |
 
 ## Profile
 
@@ -900,21 +901,21 @@ Moneta 3: 자신의 체력이 최대 체력의 50% 미만이면 코인 1회 재�
 - **전투 패배:** 이 이빨들에게 씹히는 건… 어째, 본인이었나 보오.
 
 ### 00 검계 살수 — 돈키호테
-Season 3: Bon Voyage [Event]
+Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 00                                               |
-| Sezon                     | Season 3: Bon Voyage [Event]                     |
-| HP                        | 73 (+2,4 za poziom)                              |
-| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                            |
-| Poziom obrony             | poziom −2                                        |
-| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약) |
-| Progi Przełamania (HP)    | 70% / 40% / 20%                                  |
-| Grzech wyróżniony         | 나태                                             |
-| Tagi                      | 조직, 검계                                       |
-| Słowa kluczowe            | 호흡                                             |
-| Data aktualizacji         | 20240222                                         |
+| Parametr                  | Wartość bazowa                                             |
+| ------------------------- | ---------------------------------------------------------- |
+| Rzadkość                  | 00                                                         |
+| Sezon                     | Season 3: Bon Voyage [Yield My Flesh to Claim Their Bones] |
+| HP                        | 73 (+2,4 za poziom)                                        |
+| Szybkość (ulepszenia 1–4) | 4–6 / 4–7 / 4–8 / 4–8                                      |
+| Poziom obrony             | poziom −2                                                  |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×1 (보통), 타격 ×2 (취약)           |
+| Progi Przełamania (HP)    | 70% / 40% / 20%                                            |
+| Grzech wyróżniony         | 나태                                                       |
+| Tagi                      | 조직, 검계                                                 |
+| Słowa kluczowe            | 호흡                                                       |
+| Data aktualizacji         | 20240222                                                   |
 
 #### Umiejętność 1 (×3): 발검
 

@@ -3053,3 +3053,31 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `3 102 300` B, MD5 `98dc456c…1eb3c4`, SHA-256 `dd0f288f…391687`; zmienione
   24 pliki PL — `plik_ID_PL`, `plik_EGO_PL` — oraz w Gicie `plik_ID_EN/KR`).
   Patch v52 bez zmian. v46 do kosza.
+
+## E-122 · 2026-12-11 · Nazwy wydarzeń zamiast „[Event]” w przydziale — Czytanki v48
+
+- **Polecenie właściciela:** w Czytankach zamienić „[Event]” na nazwę
+  wydarzenia (bez numeru rozdziału).
+- **Źródło:** dane gry oznaczają jednostki tylko flagą `additionalAttachment:
+  EVENT` (31 Tożsamości, 15 E.G.O poza Walpurgisnacht), bez identyfikatora
+  wydarzenia. Powiązanie z oficjalnych ogłoszeń Project Moon (archiwum
+  `ItsMalikx/limbus-news-archive`): dla każdej jednostki ogłoszenie, w którym
+  wychodzi jako jednostka wydarzenia / nagroda / Target Extraction wydarzenia.
+  18 wydarzeń: Hell's Chicken, S.E.A, Special Attendance Check Event, Miracle
+  in District 20 (+ BokGak), Yield My Flesh to Claim Their Bones (+ BokGak),
+  Timekilling Time (+ BokGak), Murder on the WARP Express (+ BokGak), LCB
+  Regular Check-Up (+ BokGak), Nocturnal Sweeping (+ BokGak), Spring
+  Cultivation, Twining Threads, Mnestic Experience. Każde wydarzenie mieści się
+  w okresie sezonu z `season-info` (kontrola krzyżowa).
+- **Dane i kod:** `wiedza/wydarzenia_event.json` (wydarzenie → rozdział,
+  miesiąc, ogłoszenie; `identity`/`ego` → wydarzenie);
+  `build_profiles.event_names()`, `season_label(..., events)` → `Season 3: Bon
+  Voyage [Yield My Flesh to Claim Their Bones]`; jednostka `EVENT` spoza tabeli
+  → `[Event]`. Test `test_event_names_cover_repository_data` (tabela = dokładnie
+  jednostki `EVENT` w `index/static-data`), rozszerzony `test_season_label`.
+- **Kontrola:** testy 119/119, `check_repository.py` OK; w plikach ID/E.G.O PL
+  46 wierszy z nazwą wydarzenia, 0 „[Event]”.
+- **Wydanie:** Czytanki v48 `LCB_Czytanki_PL_2026-12-11_v48.zip` (112 MD,
+  `3 103 862` B, MD5 `af8a9223…6be020`, SHA-256 `a5851f52…aff1e`). v47 do
+  kosza.
+

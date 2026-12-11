@@ -62,7 +62,7 @@ The chatter was what finally got me to open my eyes.      ← narracja: zwykły 
 ## Katalog Identity               ← tabela: rzadkość, Identity, sezon, grzech, tagi, słowa kluczowe
 ## Profile
 ### 00 Molar Office Fixer — Yi Sang
-Season 2: Reminiscence [Event]     ← przydział w grze (E-121): Standard / Season N: nazwa [Event] / Walpurgisnacht - N
+Season 2: Reminiscence [Special Attendance Check Event]  ← przydział w grze (E-121, E-122): Standard / Season N: nazwa [wydarzenie] / Walpurgisnacht - N
 | Parametr | Wartość bazowa |     ← rzadkość, sezon, HP (+za poziom), szybkość per ulepszenie,
                                     poziom obrony, odporności (×0,5 Endured…), progi Stagger,
                                     grzech wyróżniony, tagi, słowa kluczowe
@@ -90,7 +90,12 @@ profilu Identity i karty E.G.O, po angielsku jak w grze: pole `season` z
 `StaticData` (`personality`, `ego`) i `additionalAttachment`. `0` (także brak
 pola — klient czyta je jako 0) → `Standard`; `1`–`8` → `Season N: <nazwa>` z
 `SeasonTitle` (nazwy pisane wersalikami w zapisie tytułowym, jak na banerach
-Limbus Pass: `Season 4: Clear All Cathy`), z `[Event]` przy `EVENT`;
+Limbus Pass: `Season 4: Clear All Cathy`), przy `EVENT` z nazwą wydarzenia w
+nawiasie, bez numeru rozdziału (`Season 3: Bon Voyage [Yield My Flesh to Claim
+Their Bones]`; E-122) — dane gry tego powiązania nie zawierają, tabela
+`wiedza/wydarzenia_event.json` pochodzi z oficjalnych ogłoszeń (każda pozycja z
+odnośnikiem do ogłoszenia; „BokGak” = powtórka wydarzenia); jednostka `EVENT`
+spoza tabeli → `[Event]`, test pilnuje kompletności;
 `9101`–`9110` → `Walpurgisnacht - I`…`X`; `8000` → `Collaboration - Limited`.
 Karta bez wiersza w tabeli `ego` (nowsza niż lustro StaticData) → „—”. Ta sama
 etykieta jest w wierszu „Sezon” i w kolumnie „Sezon” katalogu.

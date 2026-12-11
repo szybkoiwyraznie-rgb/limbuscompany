@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,26 +23,27 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                        | Sezon                                      | Grzech wyróżniony | Tagi                                          | Słowa kluczowe |
-| -------: | ------------------------------- | ------------------------------------------ | ----------------- | --------------------------------------------- | -------------- |
-|        0 | LCB 수감자                      | Standard                                   | 오만              | 림버스 컴퍼니, LCB                            | 침잠, 파열     |
-|       00 | 흑운회 와카슈                   | Standard                                   | 색욕              | 조직, 흑운회                                  | 출혈           |
-|      000 | 콩콩이파 두목                   | Season 1: Orientation                      | 질투              | 조직, 뒷골목, 콩콩이파                        | 출혈           |
-|       00 | 남부 리우 협회 5과              | Standard                                   | 우울              | 해결사, 리우 협회                             | 화상           |
-|      000 | K사 3등급 적출직 직원           | Season 2: Reminiscence                     | 탐식              | K사                                           | 파열           |
-|       00 | W사 2등급 정리 요원             | Standard                                   | 오만              | W사                                           | 파열, 충전     |
-|       00 | 갈고리 사무소 해결사            | Walpurgisnacht - I                         | 색욕              | 해결사, 뒷골목, 갈고리 사무소                 | 출혈           |
-|      000 | 남부 디에치 협회 4과            | Standard                                   | 나태              | 해결사, 디에치 협회                           | 침잠           |
-|      000 | 20구 유로지비                   | Season 4: Clear All Cathy [Event]          | 우울              | 조직, 유로지비                                | 진동           |
-|       00 | 송곳니 사냥 사무소 해결사       | Season 5: Oblivion                         | 탐식              | 해결사, 송곳니 사냥 사무소                    | 파열           |
-|      000 | 마침표 사무소 대표              | Walpurgisnacht - V                         | 나태              | 해결사, 마침표 사무소                         | 호흡           |
-|      000 | R사 제 4무리 순록팀             | Standard                                   | 탐식              | R사                                           | 충전, 침잠     |
-|      000 | 홍원 군주                       | Season 6: Zàng Huā Yín                     | 우울              | H사, 가씨 가문                                | 파열, 호흡     |
-|      000 | 거미집 약지 아비                | Season 7: Kumo no ito · oti on akA         | 오만              | 기계 융화 생명체, 손가락, 마에스트로, 신체파, | 출혈, 충전     |
-|          |                                 |                                            |                   |   약지, 거미집                                |                |
-|      000 | S사 추노꾼                      | Season 7: Kumo no ito · oti on akA [Event] | 탐식              | 해결사, S사                                   | 출혈, 호흡     |
-|      000 | 동부 섕크 협회 3과              | Standard                                   | 우울              | 해결사, 섕크 협회                             | 호흡, 화상     |
-|      000 | 오트쿠튀르:: 르누아르 3F 방송실 | Season 8: Punctum                          | 우울              | 르누아르, 시지프                              | 충전, 진동     |
+| Rzadkość | Identity                        | Sezon                                        | Grzech wyróżniony | Tagi                                          | Słowa kluczowe |
+| -------: | ------------------------------- | -------------------------------------------- | ----------------- | --------------------------------------------- | -------------- |
+|        0 | LCB 수감자                      | Standard                                     | 오만              | 림버스 컴퍼니, LCB                            | 침잠, 파열     |
+|       00 | 흑운회 와카슈                   | Standard                                     | 색욕              | 조직, 흑운회                                  | 출혈           |
+|      000 | 콩콩이파 두목                   | Season 1: Orientation                        | 질투              | 조직, 뒷골목, 콩콩이파                        | 출혈           |
+|       00 | 남부 리우 협회 5과              | Standard                                     | 우울              | 해결사, 리우 협회                             | 화상           |
+|      000 | K사 3등급 적출직 직원           | Season 2: Reminiscence                       | 탐식              | K사                                           | 파열           |
+|       00 | W사 2등급 정리 요원             | Standard                                     | 오만              | W사                                           | 파열, 충전     |
+|       00 | 갈고리 사무소 해결사            | Walpurgisnacht - I                           | 색욕              | 해결사, 뒷골목, 갈고리 사무소                 | 출혈           |
+|      000 | 남부 디에치 협회 4과            | Standard                                     | 나태              | 해결사, 디에치 협회                           | 침잠           |
+|      000 | 20구 유로지비                   | Season 4: Clear All Cathy [Timekilling Time] | 우울              | 조직, 유로지비                                | 진동           |
+|       00 | 송곳니 사냥 사무소 해결사       | Season 5: Oblivion                           | 탐식              | 해결사, 송곳니 사냥 사무소                    | 파열           |
+|      000 | 마침표 사무소 대표              | Walpurgisnacht - V                           | 나태              | 해결사, 마침표 사무소                         | 호흡           |
+|      000 | R사 제 4무리 순록팀             | Standard                                     | 탐식              | R사                                           | 충전, 침잠     |
+|      000 | 홍원 군주                       | Season 6: Zàng Huā Yín                       | 우울              | H사, 가씨 가문                                | 파열, 호흡     |
+|      000 | 거미집 약지 아비                | Season 7: Kumo no ito · oti on akA           | 오만              | 기계 융화 생명체, 손가락, 마에스트로, 신체파, | 출혈, 충전     |
+|          |                                 |                                              |                   |   약지, 거미집                                |                |
+|      000 | S사 추노꾼                      | Season 7: Kumo no ito · oti on akA [Mnestic  | 탐식              | 해결사, S사                                   | 출혈, 호흡     |
+|          |                                 |   Experience]                                |                   |                                               |                |
+|      000 | 동부 섕크 협회 3과              | Standard                                     | 우울              | 해결사, 섕크 협회                             | 호흡, 화상     |
+|      000 | 오트쿠튀르:: 르누아르 3F 방송실 | Season 8: Punctum                            | 우울              | 르누아르, 시지프                              | 충전, 진동     |
 
 ## Profile
 
@@ -986,12 +987,12 @@ Moneta 3: [공격 종료시] 대상이 흐트러짐 상태가 되거나 사망�
 - **전투 패배:** 조금 두루두루 공부를 해야 했던 걸까요… 하나에 너무 몰입하는 건 지양해야 할지도 모르겠어요.
 
 ### 000 20구 유로지비 — 홍루
-Season 4: Clear All Cathy [Event]
+Season 4: Clear All Cathy [Timekilling Time]
 
 | Parametr                  | Wartość bazowa                                   |
 | ------------------------- | ------------------------------------------------ |
 | Rzadkość                  | 000                                              |
-| Sezon                     | Season 4: Clear All Cathy [Event]                |
+| Sezon                     | Season 4: Clear All Cathy [Timekilling Time]     |
 | HP                        | 70 (+2,4 za poziom)                              |
 | Szybkość (ulepszenia 1–4) | 3–6 / 3–6 / 3–7 / 3–7                            |
 | Poziom obrony             | poziom +0                                        |
@@ -2438,21 +2439,21 @@ Moneta 2: [적중시] [출혈] 2 부여
 - **전투 패배:** …숨이 멎기 전에 하나만 말해주세요. 당신의 눈에는 저의 갤러리가 어떻게 보이셨죠? 무엇이 부족했던 건지. 왜 그때의 걸작을… 저는 다시 만들 수 없는 건지… 당신은… 알 것 같나요?
 
 ### 000 S사 추노꾼 — 홍루
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Mnestic Experience]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 000                                              |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]       |
-| HP                        | 84 (+2,9 za poziom)                              |
-| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                            |
-| Poziom obrony             | poziom +2                                        |
-| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통) |
-| Progi Przełamania (HP)    | 55% / 20%                                        |
-| Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | 해결사, S사                                      |
-| Słowa kluczowe            | 출혈, 호흡                                       |
-| Data aktualizacji         | 20260611                                         |
+| Parametr                  | Wartość bazowa                                          |
+| ------------------------- | ------------------------------------------------------- |
+| Rzadkość                  | 000                                                     |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Mnestic Experience] |
+| HP                        | 84 (+2,9 za poziom)                                     |
+| Szybkość (ulepszenia 1–4) | 3–5 / 4–5 / 4–6 / 4–6                                   |
+| Poziom obrony             | poziom +2                                               |
+| Odporności                | 참격 ×0,5 (견딤), 관통 ×2 (취약), 타격 ×1 (보통)        |
+| Progi Przełamania (HP)    | 55% / 20%                                               |
+| Grzech wyróżniony         | 탐식                                                    |
+| Tagi                      | 해결사, S사                                             |
+| Słowa kluczowe            | 출혈, 호흡                                              |
+| Data aktualizacji         | 20260611                                                |
 
 #### Umiejętność 1 (×3): 오랏줄 죄기
 

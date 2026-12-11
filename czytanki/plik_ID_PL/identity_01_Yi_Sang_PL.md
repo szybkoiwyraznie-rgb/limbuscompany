@@ -7,7 +7,7 @@
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Zabójcza, ×0,5 = Odporna).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,26 +23,30 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                 | Sezon                              | Grzech wyróżniony | Tagi                                                 | Słowa kluczowe      |
-| -------: | ---------------------------------------- | ---------------------------------- | ----------------- | ---------------------------------------------------- | ------------------- |
-|        0 | Grzesznik LCB                            | Standard                           | Przygnębienie     | Limbus Company, LCB                                  | Zatonięcie          |
-|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                           | Przygnębienie     | Fikserzy, Stowarzyszenie Seven                       | Rozerwanie          |
-|      000 | Zabójca Rodu Ostrza                      | Standard                           | Pycha             | Syndykat, Ród Ostrza                                 | Oddech              |
-|      000 | Rozkwitłe E.G.O:: Kamelia                | Season 2: Reminiscence             | Lenistwo          | Sojusz Wyzwolenia Techniki                           | Drżenie, Zatonięcie |
-|       00 | Fikser Biura Trzonowiec                  | Season 2: Reminiscence [Event]     | Lenistwo          | Fikserzy, Biuro Trzonowiec                           | Drżenie             |
-|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                           | Zazdrość          | W Corp.                                              | Ładunek, Rozerwanie |
-|       00 | Pierwszy oficer Pequoda                  | Season 3: Bon Voyage               | Pycha             | Pequod                                               | Krwawienie, Oddech  |
-|       00 | Południowa Sekcja 4 Stowarzyszenia Dieci | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Dieci                       | Zatonięcie          |
-|      000 | Student pointylizmu Serdecznego Palca    | Standard                           | Żądza             | Palce, Student, Szkoła Pointylizmu, Serdeczny Palec  | Krwawienie          |
-|      000 | Lobotomy E.G.O:: Uroczysta Żałoba        | Walpurgisnacht - IV                | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp.       | Zatonięcie          |
-|       00 | LCE E.G.O:: Latarnia                     | Season 5: Oblivion [Event]         | Obżar.            | Sprzęt E.G.O, Limbus Company, LCE                    | Rozerwanie          |
-|      000 | Południowa Sekcja 3 Stowarzyszenia Liu   | Standard                           | Lenistwo          | Fikserzy, Stowarzyszenie Liu                         | Oparzenie           |
-|      000 | N Corp. E.G.O:: Złowieszcza Kula         | Season 6: Zàng Huā Yín             | Gniew             | Sprzęt E.G.O, N Corp.                                | Krwawienie, Oddech  |
-|      000 | Wataha Heishou - Przodownik Gałęzi Wu    | Season 6: Zàng Huā Yín [Event]     | Lenistwo          | Wataha Heishou, Przodownik Watahy Heishou, Ród Jia,  | Rozerwanie, Drżenie |
-|          |                                          |                                    |                   |   Wataha Heishou - Gałąź Wu, H Corp.                 |                     |
-|      000 | Dom Pająków: Piastun ze Wskaziciela      | Season 7: Kumo no ito · oti on akA | Obżar.            | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom Pająków | Zatonięcie, Oddech  |
-|      000 | LCE E.G.O:: Rozdzieracz Wymiarów         | Season 7: Kumo no ito · oti on akA | Pycha             | Sprzęt E.G.O, Limbus Company, LCE                    | Ładunek, Rozerwanie |
-|      000 | Haute Couture:: Le Noir B3F Suszarnia    | Season 8: Punctum                  | Obżar.            | Le Noir, Sisyphe                                     | Ładunek, Drżenie    |
+| Rzadkość | Identity                                 | Sezon                              | Grzech wyróżniony | Tagi                                           | Słowa kluczowe      |
+| -------: | ---------------------------------------- | ---------------------------------- | ----------------- | ---------------------------------------------- | ------------------- |
+|        0 | Grzesznik LCB                            | Standard                           | Przygnębienie     | Limbus Company, LCB                            | Zatonięcie          |
+|       00 | Południowa Sekcja 6 Stowarzyszenia Seven | Standard                           | Przygnębienie     | Fikserzy, Stowarzyszenie Seven                 | Rozerwanie          |
+|      000 | Zabójca Rodu Ostrza                      | Standard                           | Pycha             | Syndykat, Ród Ostrza                           | Oddech              |
+|      000 | Rozkwitłe E.G.O:: Kamelia                | Season 2: Reminiscence             | Lenistwo          | Sojusz Wyzwolenia Techniki                     | Drżenie, Zatonięcie |
+|       00 | Fikser Biura Trzonowiec                  | Season 2: Reminiscence [Special    | Lenistwo          | Fikserzy, Biuro Trzonowiec                     | Drżenie             |
+|          |                                          |   Attendance Check Event]          |                   |                                                |                     |
+|      000 | Agent porządkowy 3. poziomu W Corp.      | Standard                           | Zazdrość          | W Corp.                                        | Ładunek, Rozerwanie |
+|       00 | Pierwszy oficer Pequoda                  | Season 3: Bon Voyage               | Pycha             | Pequod                                         | Krwawienie, Oddech  |
+|       00 | Południowa Sekcja 4 Stowarzyszenia Dieci | Standard                           | Obżar.            | Fikserzy, Stowarzyszenie Dieci                 | Zatonięcie          |
+|      000 | Student pointylizmu Serdecznego Palca    | Standard                           | Żądza             | Palce, Student, Szkoła Pointylizmu, Serdeczny  | Krwawienie          |
+|          |                                          |                                    |                   |   Palec                                        |                     |
+|      000 | Lobotomy E.G.O:: Uroczysta Żałoba        | Walpurgisnacht - IV                | Przygnębienie     | Centrala Lobotomy Corp., Sprzęt E.G.O, L Corp. | Zatonięcie          |
+|       00 | LCE E.G.O:: Latarnia                     | Season 5: Oblivion [LCB Regular    | Obżar.            | Sprzęt E.G.O, Limbus Company, LCE              | Rozerwanie          |
+|          |                                          |   Check-Up]                        |                   |                                                |                     |
+|      000 | Południowa Sekcja 3 Stowarzyszenia Liu   | Standard                           | Lenistwo          | Fikserzy, Stowarzyszenie Liu                   | Oparzenie           |
+|      000 | N Corp. E.G.O:: Złowieszcza Kula         | Season 6: Zàng Huā Yín             | Gniew             | Sprzęt E.G.O, N Corp.                          | Krwawienie, Oddech  |
+|      000 | Wataha Heishou - Przodownik Gałęzi Wu    | Season 6: Zàng Huā Yín [Spring     | Lenistwo          | Wataha Heishou, Przodownik Watahy Heishou, Ród | Rozerwanie, Drżenie |
+|          |                                          |   Cultivation]                     |                   |   Jia, Wataha Heishou - Gałąź Wu, H Corp.      |                     |
+|      000 | Dom Pająków: Piastun ze Wskaziciela      | Season 7: Kumo no ito · oti on akA | Obżar.            | Palce, Pełnomocnik wyroczni, Wskaziciel, Dom   | Zatonięcie, Oddech  |
+|          |                                          |                                    |                   |   Pająków                                      |                     |
+|      000 | LCE E.G.O:: Rozdzieracz Wymiarów         | Season 7: Kumo no ito · oti on akA | Pycha             | Sprzęt E.G.O, Limbus Company, LCE              | Ładunek, Rozerwanie |
+|      000 | Haute Couture:: Le Noir B3F Suszarnia    | Season 8: Punctum                  | Obżar.            | Le Noir, Sisyphe                               | Ładunek, Drżenie    |
 
 ## Profile
 
@@ -497,12 +501,12 @@ Przy atakowaniu 2 lub więcej celów naraz zadaje +30% obrażeń
 - **Porażka:** Dotąd mieliśmy po prostu szczęście… Ot, ziemia, którą uprawialiśmy, była żyzna…
 
 ### 00 Fikser Biura Trzonowiec — Yi Sang
-Season 2: Reminiscence [Event]
+Season 2: Reminiscence [Special Attendance Check Event]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 2: Reminiscence [Event]                                        |
+| Sezon                     | Season 2: Reminiscence [Special Attendance Check Event]               |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–6 / 4–6 / 4–7 / 4–7                                                 |
 | Poziom obrony             | poziom −2                                                             |
@@ -1441,12 +1445,12 @@ Gdy sojusznik trafi Umiejętnością, zużywa 2 [Zatonięcie] celu, by nałoży�
 - **Porażka:** Widzę konającego motyla pośród rozbitego lustra. Powinność żałoby spoczywa na mnie, a nie umiem sprawić, by błądzący motyl rozkwitł. Doprawdy żal.
 
 ### 00 LCE E.G.O:: Latarnia — Yi Sang
-Season 5: Oblivion [Event]
+Season 5: Oblivion [LCB Regular Check-Up]
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 00                                                                    |
-| Sezon                     | Season 5: Oblivion [Event]                                            |
+| Sezon                     | Season 5: Oblivion [LCB Regular Check-Up]                             |
 | HP                        | 73 (+2,51 za poziom)                                                  |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–6 / 4–6                                                 |
 | Poziom obrony             | poziom +0                                                             |
@@ -1990,12 +1994,12 @@ Gdy sojusznik z najniższą Szybkością zaatakował sojusznika, na koniec ataku
 - **Porażka:** Tsk... we must make ourselves scarce with haste. Those who would assist in our extraction have arrived; now, with me!
 
 ### 000 Wataha Heishou - Przodownik Gałęzi Wu — Yi Sang
-Season 6: Zàng Huā Yín [Event]
+Season 6: Zàng Huā Yín [Spring Cultivation]
 
 | Parametr                  | Wartość bazowa                                                                         |
 | ------------------------- | -------------------------------------------------------------------------------------- |
 | Rzadkość                  | 000                                                                                    |
-| Sezon                     | Season 6: Zàng Huā Yín [Event]                                                         |
+| Sezon                     | Season 6: Zàng Huā Yín [Spring Cultivation]                                            |
 | HP                        | 66 (+3,41 za poziom)                                                                   |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                                                  |
 | Poziom obrony             | poziom +5                                                                              |

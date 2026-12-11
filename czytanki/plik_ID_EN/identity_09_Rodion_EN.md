@@ -7,7 +7,7 @@
 - Teksty w wersji `en`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = Fatal, ×0,5 = Endure).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,31 +23,31 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                                        | Sezon                                      | Grzech wyróżniony | Tagi                                    | Słowa kluczowe  |
-| -------: | ----------------------------------------------- | ------------------------------------------ | ----------------- | --------------------------------------- | --------------- |
-|        0 | LCB Sinner                                      | Standard                                   | Glut.             | Limbus Company, LCB                     | Bleed           |
-|      000 | Kurokumo Clan Wakashu                           | Standard                                   | Gloom             | Syndicate, Kurokumo Clan                | Bleed, Poise    |
-|       00 | LCCB Assistant Manager                          | Season 1: Orientation                      | Pride             | Limbus Company, LCC                     | —               |
-|       00 | N Corp. Mittelhammer                            | Season 1: Orientation                      | Pride             | N Corp., N Corp. Fanatic                | Bleed           |
-|      000 | Rosespanner Workshop Rep                        | Season 2: Reminiscence                     | Pride             | Fixer, Rosespanner Workshop             | Tremor, Charge  |
-|       00 | Zwei Assoc. South Section 5                     | Standard                                   | Wrath             | Fixer, Zwei Association                 | Poise           |
-|      000 | Dieci Assoc. South Section 4                    | Standard                                   | Wrath             | Fixer, Dieci Association                | Sinking         |
-|      000 | Liu Assoc. South Section 4 Director             | Standard                                   | Sloth             | Fixer, Liu Association                  | Burn            |
-|       00 | T Corp. Class 2 Collection Staff                | Standard                                   | Envy              | T Corp.                                 | Tremor          |
-|      000 | Devyat' Assoc. North Section 3                  | Standard                                   | Lust              | Fixer, Devyat' Association              | Rupture         |
-|      000 | The Princess of La Manchaland                   | Season 5: Oblivion                         | Pride             | Bloodfiend, Second Kindred, La          | Bleed, Rupture  |
-|          |                                                 |                                            |                   |   Manchaland                            |                 |
-|      000 | Heishou Pack - Si Branch                        | Season 6: Zàng Huā Yín                     | Pride             | Heishou Pack, Heishou Pack - Si Branch, | Rupture, Poise  |
-|          |                                                 |                                            |                   |   H Corp.                               |                 |
-|      000 | Lobotomy E.G.O:: The Sword Sharpened with Tears | Walpurgisnacht - VI                        | Gloom             | Lobotomy Corp. Headquarters, E.G.O      | Charge, Sinking |
-|          |                                                 |                                            |                   |   Gear, L Corp.                         |                 |
-|      000 | R Corp. 4th Pack Reindeer                       | Standard                                   | Gloom             | R Corp.                                 | Charge, Sinking |
-|      000 | The Ring Fauvist Docent                         | Season 7: Kumo no ito · oti on akA [Event] | Glut.             | The Fingers, Docent, The Ring, School   | Bleed, Sinking  |
-|          |                                                 |                                            |                   |   of Fauvism                            |                 |
-|      000 | The House of Spiders: The Thumb Nursefather     | Season 7: Kumo no ito · oti on akA         | Sloth             | Sottocapo, The Fingers, Smoke War, War  | Burn, Tremor    |
-|          |                                                 |                                            |                   |   Hero, The Thumb, The House of         |                 |
-|          |                                                 |                                            |                   |   Spiders, Le Sette Famiglie            |                 |
-|      000 | Haute Couture:: Alteration Shop                 | Season 8: Punctum                          | Pride             | Sisyphe                                 | Charge, Tremor  |
+| Rzadkość | Identity                                        | Sezon                                       | Grzech wyróżniony | Tagi                                    | Słowa kluczowe  |
+| -------: | ----------------------------------------------- | ------------------------------------------- | ----------------- | --------------------------------------- | --------------- |
+|        0 | LCB Sinner                                      | Standard                                    | Glut.             | Limbus Company, LCB                     | Bleed           |
+|      000 | Kurokumo Clan Wakashu                           | Standard                                    | Gloom             | Syndicate, Kurokumo Clan                | Bleed, Poise    |
+|       00 | LCCB Assistant Manager                          | Season 1: Orientation                       | Pride             | Limbus Company, LCC                     | —               |
+|       00 | N Corp. Mittelhammer                            | Season 1: Orientation                       | Pride             | N Corp., N Corp. Fanatic                | Bleed           |
+|      000 | Rosespanner Workshop Rep                        | Season 2: Reminiscence                      | Pride             | Fixer, Rosespanner Workshop             | Tremor, Charge  |
+|       00 | Zwei Assoc. South Section 5                     | Standard                                    | Wrath             | Fixer, Zwei Association                 | Poise           |
+|      000 | Dieci Assoc. South Section 4                    | Standard                                    | Wrath             | Fixer, Dieci Association                | Sinking         |
+|      000 | Liu Assoc. South Section 4 Director             | Standard                                    | Sloth             | Fixer, Liu Association                  | Burn            |
+|       00 | T Corp. Class 2 Collection Staff                | Standard                                    | Envy              | T Corp.                                 | Tremor          |
+|      000 | Devyat' Assoc. North Section 3                  | Standard                                    | Lust              | Fixer, Devyat' Association              | Rupture         |
+|      000 | The Princess of La Manchaland                   | Season 5: Oblivion                          | Pride             | Bloodfiend, Second Kindred, La          | Bleed, Rupture  |
+|          |                                                 |                                             |                   |   Manchaland                            |                 |
+|      000 | Heishou Pack - Si Branch                        | Season 6: Zàng Huā Yín                      | Pride             | Heishou Pack, Heishou Pack - Si Branch, | Rupture, Poise  |
+|          |                                                 |                                             |                   |   H Corp.                               |                 |
+|      000 | Lobotomy E.G.O:: The Sword Sharpened with Tears | Walpurgisnacht - VI                         | Gloom             | Lobotomy Corp. Headquarters, E.G.O      | Charge, Sinking |
+|          |                                                 |                                             |                   |   Gear, L Corp.                         |                 |
+|      000 | R Corp. 4th Pack Reindeer                       | Standard                                    | Gloom             | R Corp.                                 | Charge, Sinking |
+|      000 | The Ring Fauvist Docent                         | Season 7: Kumo no ito · oti on akA [Twining | Glut.             | The Fingers, Docent, The Ring, School   | Bleed, Sinking  |
+|          |                                                 |   Threads]                                  |                   |   of Fauvism                            |                 |
+|      000 | The House of Spiders: The Thumb Nursefather     | Season 7: Kumo no ito · oti on akA          | Sloth             | Sottocapo, The Fingers, Smoke War, War  | Burn, Tremor    |
+|          |                                                 |                                             |                   |   Hero, The Thumb, The House of         |                 |
+|          |                                                 |                                             |                   |   Spiders, Le Sette Famiglie            |                 |
+|      000 | Haute Couture:: Alteration Shop                 | Season 8: Punctum                           | Pride             | Sisyphe                                 | Charge, Tremor  |
 
 ## Profile
 
@@ -2304,12 +2304,12 @@ At less than 35% HP, Base Attack Skills gain Final Power +1
 - **Defeat Wail:** Agh... nngh... my antlers... my head... they hurt so much... They're all gone... it's so... silent... Everyone's dead... even the guys... on my team... Was I the one who...? Ah... ahh...! Arrrgggh!!!
 
 ### 000 The Ring Fauvist Docent — Rodion
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Twining Threads]
 
 | Parametr                  | Wartość bazowa                                            |
 | ------------------------- | --------------------------------------------------------- |
 | Rzadkość                  | 000                                                       |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]                |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Twining Threads]      |
 | HP                        | 71 (+2,6 za poziom)                                       |
 | Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                     |
 | Poziom obrony             | poziom +0                                                 |

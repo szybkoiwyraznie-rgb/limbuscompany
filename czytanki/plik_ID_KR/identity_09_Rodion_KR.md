@@ -7,7 +7,7 @@
 - Teksty w wersji `kr`; liczby z `StaticData` (wartości bazowe, bez E.G.O i bonusów).
 - **Ulepszenie** = Uptie (gaksung) 1–4; tabela umiejętności pokazuje tylko wiersze, w których coś się zmienia. Moc ataku = moc bazowa + moc monety za każdą wyrzuconą reszkę/orła wg reguł gry.
 - **Poziom ataku/obrony** to korekta względem poziomu postaci.
-- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z `[Event]` dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Tagi** — cechy Tożsamości pokazywane w grze (przynależność, grupa, np. Palce, Środkowy); warunki niektórych umiejętności i pasywek odwołują się do nich.
 - **Odporności**: mnożnik obrażeń danego typu (×2 = 취약, ×0,5 = 견딤).
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
@@ -23,26 +23,27 @@
 
 ## Katalog Identity
 
-| Rzadkość | Identity                          | Sezon                                      | Grzech wyróżniony | Tagi                                                | Słowa kluczowe |
-| -------: | --------------------------------- | ------------------------------------------ | ----------------- | --------------------------------------------------- | -------------- |
-|        0 | LCB 수감자                        | Standard                                   | 탐식              | 림버스 컴퍼니, LCB                                  | 출혈           |
-|      000 | 흑운회 와카슈                     | Standard                                   | 우울              | 조직, 흑운회                                        | 출혈, 호흡     |
-|       00 | LCCB 대리                         | Season 1: Orientation                      | 오만              | 림버스 컴퍼니, LCC                                  | —              |
-|       00 | N사 중간 망치                     | Season 1: Orientation                      | 오만              | N사, N사 광신도                                     | 출혈           |
-|      000 | 장미스패너 공방 대표              | Season 2: Reminiscence                     | 오만              | 해결사, 장미스패너 공방                             | 진동, 충전     |
-|       00 | 남부 츠바이 협회 5과              | Standard                                   | 분노              | 해결사, 츠바이 협회                                 | 호흡           |
-|      000 | 남부 디에치 협회 4과              | Standard                                   | 분노              | 해결사, 디에치 협회                                 | 침잠           |
-|      000 | 남부 리우 협회 4과 부장           | Standard                                   | 나태              | 해결사, 리우 협회                                   | 화상           |
-|       00 | T사 2등급 징수직 직원             | Standard                                   | 질투              | T사                                                 | 진동           |
-|      000 | 북부 제뱌찌 협회 3과              | Standard                                   | 색욕              | 해결사, 제뱌찌 협회                                 | 파열           |
-|      000 | 라만차랜드 공주                   | Season 5: Oblivion                         | 오만              | 혈귀, 제2권속, 라만차랜드                           | 출혈, 파열     |
-|      000 | 흑수 - 사                         | Season 6: Zàng Huā Yín                     | 오만              | 흑수, 흑수 - 사, H사                                | 파열, 호흡     |
-|      000 | 로보토미 E.G.O:: 눈물로 벼려낸 검 | Walpurgisnacht - VI                        | 우울              | 로보토미 본사, E.G.O 장비, L Corp.                  | 충전, 침잠     |
-|      000 | R사 제 4무리 순록팀               | Standard                                   | 우울              | R사                                                 | 충전, 침잠     |
-|      000 | 약지 야수파 도슨트                | Season 7: Kumo no ito · oti on akA [Event] | 탐식              | 손가락, 도슨트, 약지, 야수파                        | 출혈, 침잠     |
-|      000 | 거미집 엄지 아비                  | Season 7: Kumo no ito · oti on akA         | 나태              | 언더보스, 손가락, 연기전쟁, 전쟁영웅, 엄지, 거미집, | 화상, 진동     |
-|          |                                   |                                            |                   |   7대 패밀리                                        |                |
-|      000 | 오트쿠튀르:: 수선실               | Season 8: Punctum                          | 오만              | 시지프                                              | 충전, 진동     |
+| Rzadkość | Identity                          | Sezon                                       | Grzech wyróżniony | Tagi                                        | Słowa kluczowe |
+| -------: | --------------------------------- | ------------------------------------------- | ----------------- | ------------------------------------------- | -------------- |
+|        0 | LCB 수감자                        | Standard                                    | 탐식              | 림버스 컴퍼니, LCB                          | 출혈           |
+|      000 | 흑운회 와카슈                     | Standard                                    | 우울              | 조직, 흑운회                                | 출혈, 호흡     |
+|       00 | LCCB 대리                         | Season 1: Orientation                       | 오만              | 림버스 컴퍼니, LCC                          | —              |
+|       00 | N사 중간 망치                     | Season 1: Orientation                       | 오만              | N사, N사 광신도                             | 출혈           |
+|      000 | 장미스패너 공방 대표              | Season 2: Reminiscence                      | 오만              | 해결사, 장미스패너 공방                     | 진동, 충전     |
+|       00 | 남부 츠바이 협회 5과              | Standard                                    | 분노              | 해결사, 츠바이 협회                         | 호흡           |
+|      000 | 남부 디에치 협회 4과              | Standard                                    | 분노              | 해결사, 디에치 협회                         | 침잠           |
+|      000 | 남부 리우 협회 4과 부장           | Standard                                    | 나태              | 해결사, 리우 협회                           | 화상           |
+|       00 | T사 2등급 징수직 직원             | Standard                                    | 질투              | T사                                         | 진동           |
+|      000 | 북부 제뱌찌 협회 3과              | Standard                                    | 색욕              | 해결사, 제뱌찌 협회                         | 파열           |
+|      000 | 라만차랜드 공주                   | Season 5: Oblivion                          | 오만              | 혈귀, 제2권속, 라만차랜드                   | 출혈, 파열     |
+|      000 | 흑수 - 사                         | Season 6: Zàng Huā Yín                      | 오만              | 흑수, 흑수 - 사, H사                        | 파열, 호흡     |
+|      000 | 로보토미 E.G.O:: 눈물로 벼려낸 검 | Walpurgisnacht - VI                         | 우울              | 로보토미 본사, E.G.O 장비, L Corp.          | 충전, 침잠     |
+|      000 | R사 제 4무리 순록팀               | Standard                                    | 우울              | R사                                         | 충전, 침잠     |
+|      000 | 약지 야수파 도슨트                | Season 7: Kumo no ito · oti on akA [Twining | 탐식              | 손가락, 도슨트, 약지, 야수파                | 출혈, 침잠     |
+|          |                                   |   Threads]                                  |                   |                                             |                |
+|      000 | 거미집 엄지 아비                  | Season 7: Kumo no ito · oti on akA          | 나태              | 언더보스, 손가락, 연기전쟁, 전쟁영웅, 엄지, | 화상, 진동     |
+|          |                                   |                                             |                   |   거미집, 7대 패밀리                        |                |
+|      000 | 오트쿠튀르:: 수선실               | Season 8: Punctum                           | 오만              | 시지프                                      | 충전, 진동     |
 
 ## Profile
 
@@ -2298,21 +2299,21 @@ Moneta 4: [적중시] 피해량의 5%만큼 흐트러짐 손상을 입힘
 - **전투 패배:** 크…윽… 뿔이… 머리가 너무 아파… 아무도 안 남았어… 고요해… 다 죽었어… 설마… 우리팀 애들까지… 내가… 한 거야…? 으, 으으…! 으아아아악!!!
 
 ### 000 약지 야수파 도슨트 — 로쟈
-Season 7: Kumo no ito · oti on akA [Event]
+Season 7: Kumo no ito · oti on akA [Twining Threads]
 
-| Parametr                  | Wartość bazowa                                   |
-| ------------------------- | ------------------------------------------------ |
-| Rzadkość                  | 000                                              |
-| Sezon                     | Season 7: Kumo no ito · oti on akA [Event]       |
-| HP                        | 71 (+2,6 za poziom)                              |
-| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                            |
-| Poziom obrony             | poziom +0                                        |
-| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤) |
-| Progi Przełamania (HP)    | 60% / 30%                                        |
-| Grzech wyróżniony         | 탐식                                             |
-| Tagi                      | 손가락, 도슨트, 약지, 야수파                     |
-| Słowa kluczowe            | 출혈, 침잠                                       |
-| Data aktualizacji         | 20260416                                         |
+| Parametr                  | Wartość bazowa                                       |
+| ------------------------- | ---------------------------------------------------- |
+| Rzadkość                  | 000                                                  |
+| Sezon                     | Season 7: Kumo no ito · oti on akA [Twining Threads] |
+| HP                        | 71 (+2,6 za poziom)                                  |
+| Szybkość (ulepszenia 1–4) | 3–5 / 3–6 / 4–7 / 4–7                                |
+| Poziom obrony             | poziom +0                                            |
+| Odporności                | 참격 ×1 (보통), 관통 ×2 (취약), 타격 ×0,5 (견딤)     |
+| Progi Przełamania (HP)    | 60% / 30%                                            |
+| Grzech wyróżniony         | 탐식                                                 |
+| Tagi                      | 손가락, 도슨트, 약지, 야수파                         |
+| Słowa kluczowe            | 출혈, 침잠                                           |
+| Data aktualizacji         | 20260416                                             |
 
 #### Umiejętność 1 (×3): 강렬한 덧칠
 
