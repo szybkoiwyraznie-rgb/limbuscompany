@@ -143,8 +143,9 @@ Niestabilne) nie ma własnych statystyk — gra uruchamia wtedy umiejętność E
 
 **Pasywki** (`awakeningPassiveList`): `Passive_Ego` kluczuje je **7-cyfrowym id
 pasywki** (`2010111`), nie id karty (`20101`) — dlatego karta musi wskazać je
-swoją listą; 122 z 123 kart mają po jednej, 7 ma dwie (podstawowa + rozszerzona
-z polem `summary`). Karta `201011` (Yi Sang, sceniczna) dzieli pasywkę z kartą bazową.
+swoją listą. Pasywkę ma 122 z 123 kart (129 sekcji): 115 kart po jednej, 7 po dwie
+(podstawowa + rozszerzona z polem `summary`, tytuł z dopiskiem „(wersja
+rozszerzona)”). Karta `201011` (Yi Sang, sceniczna) dzieli pasywkę z kartą bazową.
 
 ## Wersja PL (fallback EN)
 
