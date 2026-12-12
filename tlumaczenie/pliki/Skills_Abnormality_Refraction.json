@@ -556,7 +556,7 @@
       "en_sha256": "b130fb52019d1867db167ab210830a41325d112129e1a6ba2e009cd53d4fdeb9"
     },
     "dataList[id=852711].levelList[level=1].desc": {
-      "pl": "[WhenUse] zyskuje 10 Wzrost Obrażeń\npriorytet: oszołomieni wrogowie",
+      "pl": "[WhenUse] zyskuje 10 Wzrost Obrażeń\npriorytet: przełamani wrogowie",
       "kr_sha256": "96c4899ed1e3828042299e025cd7af635dfec0e6568dfd73e88f88141f297514",
       "en_sha256": "3a462ec201f43bfbc7052147d4530f641da1cdfc7817c2d58ed2315c9771d28a",
       "origin": "ai"

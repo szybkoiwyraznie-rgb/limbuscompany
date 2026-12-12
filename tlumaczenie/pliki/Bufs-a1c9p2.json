@@ -259,7 +259,7 @@
       "origin": "ai"
     },
     "dataList[id=IndexPrescriptStudent_2].desc": {
-      "pl": "Oszłamia lub zabija losowy cel.\n\n- Na początku tury zdobywany przy Odblokowaniu - II\n- Maksymalna Łaska Nakazu osiągalna tym Nakazem: 9",
+      "pl": "Przełamuje lub zabija losowy cel.\n\n- Na początku tury zdobywany przy Odblokowaniu - II\n- Maksymalna Łaska Nakazu osiągalna tym Nakazem: 9",
       "kr_sha256": "002057a15e361781e8ef160d1ee7073068dbe9f9817ffdc875e3c4e5178df542",
       "en_sha256": "de730460171ca97313fd48f4745fce746d00972248d6254b3de512d93897a365",
       "origin": "ai"

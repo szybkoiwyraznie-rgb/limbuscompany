@@ -1123,7 +1123,7 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 - **Rywal do schedy rodu** — zadaje +10% obrażeń Hong Lu
 - **Aktywacja obwodów ładujących** — zadaje +5% obrażeń za każde 6 [Rozerwanie] celu (maks. 10%)
 
-**Spotkanie 4 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
+**Spotkanie 4 · Walka** (piętro 1, sektor 0) — *Komnata Potępionych*
 
 - **Fala 1:** Przebity Nieudany Twór ×3 (poz. 48)
 
@@ -1177,7 +1177,7 @@ Wygląda na to, że dalej nie przejdziemy, więc postanowiliśmy zawrócić.
 
 po pierwszym przejściu w Przełamanie efekt ten znika, a na Początku tury od następnej tury zyskuje 10 [Spadek Poziomu Obrony]
 
-**Spotkanie 5 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
+**Spotkanie 5 · Walka** (piętro 1, sektor 0) — *Komnata Potępionych*
 
 - **Fala 1:** Przebity Nieudany Twór ×1 (poz. 48); Przebity Nieudany Twór ×1 (poz. 48); Splątany Nieudany Twór ×1 (poz. 48); Splątany Nieudany Twór ×1 (poz. 48)
 
@@ -2079,7 +2079,7 @@ Z każdą chwilą jego kwiat nabiera życia.
 Hazard jest niebezpieczny.  
 Zostawiliśmy więźnia i kandydata i wyszliśmy z pomieszczenia.
 
-**Spotkanie 8 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
+**Spotkanie 8 · Walka** (piętro 1, sektor 0) — *Komnata Potępionych*
 
 - **Fala 1:** Przebity Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50)
 
@@ -2137,7 +2137,7 @@ Zostawiliśmy więźnia i kandydata i wyszliśmy z pomieszczenia.
 
 po pierwszym przejściu w Przełamanie albo po spadnięciu efektu przywracania do minimum zyskuje 3 [Wrażliwość] na każdym Początku tury
 
-**Spotkanie 9 · Walka** (piętro 1, sektor 0) — *Komnata Skazańca*
+**Spotkanie 9 · Walka** (piętro 1, sektor 0) — *Komnata Potępionych*
 
 - **Fala 1:** Przebity Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Rozkwitły Nieudany Twór ×1 (poz. 50); Splątany Nieudany Twór ×1 (poz. 50); Przebity Nieudany Twór ×1 (poz. 50) (wsparcie); Rozkwitły Nieudany Twór ×1 (poz. 50) (wsparcie); Rozkwitły Nieudany Twór ×1 (poz. 50) (wsparcie); Splątany Nieudany Twór ×1 (poz. 50) (wsparcie); Splątany Nieudany Twór ×1 (poz. 50) (wsparcie)
 

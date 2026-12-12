@@ -11,6 +11,8 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 
 > **Aktualizacja 5.12.2026 (E-113, po zwrotce Tłumacza `LC_PL7`):** polecenie Właściciela „tak, ujednolić co trzeba z wersją tłumacza”. Zwrotka `K18` (`paczki_ai/K18_spojnosc_reczne.tsv`) dostosowała teksty AI do tytułów Tożsamości Tłumacza (`Personalities *.title`) i terminów z `LC_PL7` — tabela niżej (wiersze „K18”). Bez zmian: interpunkcja i styl, formy „Ojciec X” / „Uczeń X”, żeńskie formy tego samego słowa (Fikserka, Szefowa, Dowódczyni, Docentka, Zarządczyni), wielkość liter tam, gdzie była jedyną różnicą. „Kompendium Anomalii” (환상체 도감, UI) zostaje — Tłumacz użył „katalog Anomalii” tylko raz w opowiadaniu i „dziennik obserwacji” w notatkach Dantego.
 
+> **Aktualizacja 12.12.2026 (E-125, po audycie wydania):** zwrotka `K25` (`paczki_ai/K25_reszty_po_regulach.tsv`) domyka resztę, której nie objęły reguły `K05`/`K06`/`K16`–`K18`: 흐트러짐 Stagger bez końcówki fleksyjnej (nagłówki stanu, mianownik l. mn., 2./3. os.) → **Przełamanie**, 우울 → **Przygnębienie** („obrażenia Przygnębienia”), 인격 → **Tożsamość** („Tożsamości <La Manchaland>”), 수감자 → **Grzesznik** („bazowi Grzesznicy”), 브랜드 매니저 → **Menedżer marki** (forma Tłumacza), 죄인의 방 → **Komnata Potępionych**. Reguły `STAGGER` w `tools/korekta_ai.py` uzupełnione, żeby nowe teksty nie powtarzały błędu.
+
 ### Formy wycofane → forma Tłumacza
 
 | Dawna forma AI | Forma Tłumacza (`LC_PL5`, E-107) | Źródło |
@@ -38,6 +40,9 @@ Ten plik obowiązuje wszystkie agenty Arena wykonujące tymczasowy przekład int
 | Sekcja N Południowego / Wschodniego / Zachodniego / Północnego Stowarzyszenia X (협회 N과) | **Południowa / Wschodnia / Zachodnia / Północna Sekcja N Stowarzyszenia X**; dyrektor: **Dyrektor(ka) Południowej Sekcji N Stowarzyszenia X** (skróty „Stow.”, „Zach.” zostają tam, gdzie były) | tytuły Tożsamości Tłumacza (K18) |
 | Kamerdyner(ka), Główny kamerdyner / Główna Kamerdynerka (버틀러, 치프 버틀러) | **Butler**, **Chief Butler** (także dla kobiet: „Butler Wuthering Heights Faust”; Butlera, Butlerzy) | tytuły Tożsamości, LC_PL7 (K18) |
 | Wichrowe Wzgórza (워더링하이츠); Martwe Króliki (데드레빗츠) | **Wuthering Heights**; **Dead Rabbits** (nieodmienne) | Tłumacz (K18) |
+| Menedżerka Marki (브랜드 매니저, tytuł Tożsamości 10315) | **Menedżer marki** — jak tytuł Tłumacza (`Personalities` 10315: „Haute Couture::\nLe Noir\nMenedżer marki”; „historia Don Quixote”) | Tłumacz, `Personalities`/`StoryTheaterMirrorWorldStoryTitle`; E-125 (`K25`) |
+| Komnata Skazańca (죄인의 방, tytuł etapu Canto VIII) | **Komnata Potępionych** — 죄인 „potępiony” (EN Chamber of the Condemned), nie 수감자 | KR/EN `DungeonNode1-8` 10812/10813/10820/10821; E-125 (`K25`) |
+| OSZOŁOMIENIE / Oszołomienie / oszołomieni (흐트러짐) | **PRZEŁAMANIE / Przełamanie / przełamani** — także bez końcówki fleksyjnej; `Oszołomienie` zostaje tylko dla 기절 Stun (`BattleKeywords.Stun`) | E-125 (`K25`, reguły `STAGGER` uzupełnione) |
 | Piraci Podwójnego Haka; Pierwszy oficer (쌍갈고리 해적단 부선장) | **Piraci Dwóch Haków**; **Zastępca kapitana** (także Smee) | Tłumacz (K18) |
 | Salsu Rodu Ostrza (검계 살수); Mentor Rodu Ostrza (검계 우두머리) | **Zabójca Rodu Ostrza** (살수 = zabójca); **Przywódca Rodu Ostrza** | tytuły Tożsamości (K18) |
 | Rep X (대표) | **Szef / Szefowa X** („Szef Biura Kropka Hong Lu”, „Szefowa Outis”) | Tłumacz (K18) |

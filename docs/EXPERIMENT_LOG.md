@@ -3129,3 +3129,69 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   przekładzie Tłumacza. Testy 130/130.
 - **Ograniczenie:** publikacja działa dopiero na `main` — pierwsze wydanie
   powstanie po scaleniu PR #4; na PR przebieg tylko buduje i zapisuje artefakt.
+
+## E-125 · 2026-12-12 · Audyt po pierwszym wydaniu: zwrotka `K25`
+
+- **Polecenie właściciela:** na początku sesji przeczytać dokumentację i
+  zrobić audyt poprzedniego PR — bez plików z Dysku, bez nieproszonych zmian.
+- **Sprawdzone bez zmian w repo:** wydanie `pl-build-2-c364e53f` (przebieg
+  *Wydanie* `48960635807`, *Kontrole* `48960635826` — zielone); przebudowa
+  lokalna `build_release.py --version 0-audyt` odtworzyła **oba ZIP-y bajt w
+  bajt** (SHA-256 `0597f7f7…b096` i `53a1d108…193cdf`), a
+  `rebuild_store.py --write` odtworzył `tlumaczenie/` bez różnic. Plik z Dysku
+  `LC_3_22f.md` to wydruk obecnych Czytanek (Canto III + Notatki Dantego +
+  plik ID Heathcliffa) — bez zmian; ZIP Czytanek v49 = `czytanki/` w Gicie.
+- **Audyt magazynu** (`tlumaczenie/`, 1 975 plików, 130 840 adresów):
+  0 adresów spoza `index/`, 0 pustych `PL:`, 0 znaków hangul w PL, 0
+  nieaktualnych `kr_sha256`, 0 rozjazdów znaczników warunków między KR i PL
+  (poza jednym nieszkodliwym `EndSkill` w `Skills_Ego_Personality-12`
+  2121011), 20 826 wpisów Tłumacza i 74 089 AI w plikach magazynu.
+  Wpisy AI równe EN (835) i Tłumacza równe EN (1 409) to nazwy własne i
+  tabele techniczne — nie defekty.
+- **Defekty potwierdzone wobec KR/EN** (hejlistyka wskazała 141 „zgubionych”
+  tagów `[Burst]` i 58 form „Załamanie…” — po sprawdzeniu KR okazało się, że
+  tagi są zgodne z KR, a „Załamany/-a” to forma Tłumacza dla 굴절된, więc
+  **nie ruszane**): 26 adresów AI ze starą formą terminu, którego reguły
+  `K05`/`K06`/`K16`–`K18` nie objęły:
+  1. 흐트러짐 Stagger → Przełamanie — `OSZOŁOMIENIE` w `BattleUIText.break`,
+     `LimtochessUI`, `EGOgift_MirrorDungeon_7` 9231; „oszołomieni sojusznicy”
+     (EGOgift 9077); „Oszłamia”/„oszołomiasz” (Nakaz Index, `Bufs`/`BattleKeywords`
+     `IndexPrescriptStudent_2`/`IndexPrescriptEnemy_2`); „priorytet: oszołomieni
+     wrogowie” 852711. Przyczyna: wzorce `STAGGER` wymagały końcówki fleksyjnej
+     (rzeczownik i mianownik l. mn. bez końcówki nie łapały się), a `Oszłamia`
+     wchodziło tylko przez regułę EN.
+  2. 우울 Gloom → Przygnębienie — „obrażenia Posępności” w
+     `Passives_Enemy-schema` 600104/600201 (reguła `gloom` nie miała formy po
+     „obrażenia”).
+  3. 인격 Identity → Tożsamość — „Osobowości <La Manchaland>” w
+     `Bufs`/`BattleKeywords` `ParadeConcentration` (reguła `tozsamosc` nie miała
+     formy po „<…> 소속”).
+  4. 수감자 Sinner → Grzesznik — „bazowymi Skazańcami” w
+     `UI_Mission_NewReturnUserEvent` 103005002 (기본 인격 = bazowe Tożsamości).
+  5. 브랜드 매니저 Brand Manager → **Menedżer marki** — forma Tłumacza z
+     `Personalities` 10315 („Haute Couture::\nLe Noir\nMenedżer marki”, 4×),
+     a AI miało „Menedżerka Marki” (6×) i „Menedżer marki” (2×). Ujednolicone
+     do formy Tłumacza (`GachaTitle` 299, `IAPProduct-a1c10` 508/509,
+     `BattleResultHint-a1c10p2`, `NoirNailDonQuixote`, `Personality_Get_Condition`
+     10315 obie, `UI_Mission_MirrorDungeon8Event` 201003043,
+     `Skills_Abnormality-a1c10p1` 148303 `flavor`).
+  6. 죄인의 방 Chamber of the Condemned → **Komnata Potępionych** (4 adresy
+     `DungeonNode1-8` 10812/10813/10820/10821): AI miało „Komnata Skazańca”,
+     ale 죄인 w tytule etapu to „potępiony” (EN Condemned), nie 수감자
+     (Grzesznik); „Skazaniec” jest formą wycofaną (SŁOWNIK §1).
+- **Zmiana:** tabela `paczki_ai/K25_reszty_po_regulach.tsv` (reguły z zakresem
+  KR), zwrotka `zwrotki/ai/K25_reszty_po_regulach/` (12 plików, 23 elementy,
+  26 adresów) → `tools/import_zwrotki.py --ai` → `rebuild_store.py --check`
+  zgodny bajt w bajt. Reguły `STAGGER` w `tools/korekta_ai.py` uzupełnione
+  o rzeczownik (także wersaliki), mianownik l. mn. i 2./3. os. czasownika;
+  testy `tests/test_korekta_ai.py` +3 (formy rzeczownikowe, `기절`/흐트러진
+  마음 nietknięte, tabela `K25`).
+- **Wynik:** 0 wpisów AI z „OSZOŁOMIENIE/Oszołomienie/oszołomieni/Oszłamia/
+  oszołomiasz” poza świadomym `BattleKeywords.Stun` (KR 기절 = Ogłuszenie),
+  0 „obrażenia Posępności”, 0 „Osobowości” w znaczeniu Identity, 0 „Skazańc”
+  w tekstach AI, 0 „Menedżerka Marki”; Czytanki przebudowane (2 pliki: Canto
+  VIII — „Komnata Potępionych”, wydarzenia — „obrażenia Przygnębienia”).
+  Testy 133/133, `check_repository.py` OK, `rebuild_store.py --check` OK.
+- **Ograniczenie:** wpisy pozostają `origin: ai` — każdy zastąpi zwrotka
+  Tłumacza; wersji gry i pakietu nie zmieniono (wersja pozostaje
+  `27283367`), więc patch v52 dalej pasuje do builda.

@@ -1,6 +1,6 @@
 # Status
 
-Stan na **2026-12-12** (E-124).
+Stan na **2026-12-12** (E-125).
 
 ## Gdzie jesteśmy
 
@@ -31,7 +31,17 @@ Stan na **2026-12-12** (E-124).
   komentatorzy bitwy, dymki wrogów) i **`74 180` wpisów AI**
   (`"origin": "ai"`), `808` mówców/tytułów/miejsc Tłumacza (+ `232` AI).
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`7`, `LC_PL7.1`, `LC_PL8`, `LC_PL9`,
-  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`, `K25`) — CI sprawdza zgodność bajt w bajt (D-13).
+- **Audyt po pierwszym wydaniu (E-125):** wydanie `pl-build-2-c364e53f`
+  odtworzone lokalnie bajt w bajt (oba ZIP-y), `rebuild_store.py --write`
+  bez różnic, 0 adresów spoza `index/`, 0 pustych `PL:`, 0 hangul, 0
+  nieaktualnych `kr_sha256`. Poprawiona reszta terminów, której nie objęły
+  reguły `K05`/`K06`/`K16`–`K18` — zwrotka **`K25`** (26 adresów AI:
+  흐트러짐 → Przełamanie w nagłówkach i formach czasownikowych, 우울 →
+  Przygnębienie, 인격 → Tożsamość, 수감자 → Grzesznik, 브랜드 매니저 →
+  **Menedżer marki** jak u Tłumacza, 죄인의 방 → **Komnata Potępionych**);
+  reguły `STAGGER` w `tools/korekta_ai.py` uzupełnione, tabela
+  `paczki_ai/K25_reszty_po_regulach.tsv`.
 - **Nomenklatura Tłumacza (E-090):** wpisy AI ujednolicone z jego archiwum
   roboczym `stan_pracy.zip` — `K03` nazwy R1 (882 adresy), `K04` przecieki
   etykiet (1 587), `K05` terminy (3 549: Przełamanie, Przygnębienie,
