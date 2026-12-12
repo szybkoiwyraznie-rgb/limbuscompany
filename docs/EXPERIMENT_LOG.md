@@ -3101,3 +3101,31 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   `3 103 757` B, MD5 `5c065d23…a5a1fb`, SHA-256 `53a1d108…193cdf`). v48 do
   kosza.
 
+## E-124 · 2026-12-12 · Oficjalne wydania w GitHub Releases (D-17)
+
+- **Polecenie właściciela:** na wzór `szybkoiwyraznie-rgb/mtgcrawler` — każde
+  scalenie PR do `main` albo ręczne uruchomienie w Actions tworzy nowe
+  wydanie tłumaczenia i Czytanek; opis ma podkreślać, że tłumaczenie trwa,
+  że robi je wyspecjalizowany Tłumacz wspierany tłumaczeniem AI i że
+  tłumaczymy z koreańskiego, nie z angielskiego.
+- **Wzór:** `mtgcrawler/.github/workflows/release.yml` (build → artefakt →
+  publish: checkout przed download-artifact, `sha256sum --check`, szkic,
+  upload `--clobber`, `--latest` tylko gdy `main` = `GITHUB_SHA`).
+- **Zmiana:** `tools/build_release.py` (paczka `build_lang_pack`, Czytanki PL
+  `build_czytanki.py --zip`, `PL_COVERAGE.json`, `RELEASE_NOTES.md` z szablonu
+  `docs/release/NOTATKI_WYDANIA.md`, `SHA256SUMS.txt`; `--sprawdz-czytanki`,
+  `--poprzedni` = lista commitów od poprzedniego wydania);
+  `.github/workflows/release.yml` (push/PR do `main`, `workflow_dispatch`; PR
+  tylko buduje); `BuildSummary` liczy też liście fabuły (`StoryData/`) i
+  przekład Tłumacza w fabule. Testy `tests/test_build_release.py` (10:
+  szablon, wymagania właściciela w notatkach, liczby, kolejność checkout →
+  artefakt, warunek publikacji, „Latest”).
+- **Próba lokalna** (`6d582ed`, `--version 0-test`): 22 s; paczka `7 675 477`
+  B, SHA-256 `0597f7f7…b096` (identyczna z v52 — budowa deterministyczna),
+  Czytanki 112 MD, `3 103 757` B, SHA-256 `53a1d108…193cdf` (identyczne z
+  v49), `czytanki/` bez różnic wobec Gita. Pokrycie: `153 234 / 195 187` =
+  `78,51%` po polsku (liście z przekładem Tłumacza `73 985` = `37,90%`, AI
+  `79 249` = `40,60%`, EN `41 953`); fabuła `44 143 / 87 976` = `50,18%` w
+  przekładzie Tłumacza. Testy 130/130.
+- **Ograniczenie:** publikacja działa dopiero na `main` — pierwsze wydanie
+  powstanie po scaleniu PR #4; na PR przebieg tylko buduje i zapisuje artefakt.

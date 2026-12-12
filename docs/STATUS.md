@@ -1,8 +1,14 @@
 # Status
 
-Stan na **2026-12-11** (E-121).
+Stan na **2026-12-12** (E-124).
 
 ## Gdzie jesteśmy
+
+- **Wydania w GitHub Releases (D-17, E-124):** `.github/workflows/release.yml`
+  publikuje paczkę, Czytanki PL, `PL_COVERAGE.json` i `SHA256SUMS.txt` po
+  każdym scaleniu do `main` i na żądanie (Actions → *Wydanie* → *Run
+  workflow*); PR do `main` tylko buduje. Pierwsze wydanie powstanie po
+  scaleniu PR #4.
 
 - **Paczka do gry — patch v52:** `LCB_PL_Polski_27283367.zip` (na Dysku
   `…_v52.zip`; `7 675 477` B, SHA-256 `0597f7f7…b096`, build Steam
@@ -223,9 +229,9 @@ Stan na **2026-12-11** (E-121).
   `pakiet_przyrostowy_26652290_do_26917622.zip` (E-013) i
   `pakiet_przyrostowy_26917622_do_27030324.zip` (E-111) i
   `pakiet_przyrostowy_27030324_do_27283367.zip` (E-120).
-- **Repozytorium:** decyzje `D-01`…`D-16` (otwarta `O-08`), 120/120 testów,
+- **Repozytorium:** decyzje `D-01`…`D-17` (otwarta `O-08`), 130/130 testów,
   CI Ubuntu + Windows × Python 3.11/3.12 (kontrola indeksu, testy, zgodność
-  magazynu z rejestrem). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
+  magazynu z rejestrem), wydania `release.yml` (D-17). Jedyna lista narzędzi: [WORKFLOW.md](WORKFLOW.md).
 
 ## Następny krok
 

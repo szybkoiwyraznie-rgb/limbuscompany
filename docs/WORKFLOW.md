@@ -78,6 +78,7 @@ tabeli.
 | Paczka `Lang/` | `tools/build_lang.py` → `dist/LCB_PL_*.zip` | gotowe, **potwierdzone w grze (`v.1.119.1`, E-012)**; domyślnie Tłumacz + AI, opcjonalnie `--no-ai` ([LANG_FORMAT.md](LANG_FORMAT.md)) |
 | Kolejność fabuły (heurystyka storylogs, kontrola indeksu) | `tools/story_order.py` → `wiedza/kolejnosc_fabuly.json` | gotowe, testy syntetyczne |
 | **Wszystkie Czytanki jednym poleceniem** | `tools/build_czytanki.py` (`--jezyki en kr pl`, `--zip`) | gotowe (E-088): PL z paczki zbudowanej z repozytorium, snapshot w ignorowanym `build/` |
+| **Wydanie w GitHub Releases** (paczka + Czytanki + pokrycie + notatki) | `tools/build_release.py` (`--version <nr>-<sha8> --out release [--poprzedni <rev>] [--sprawdz-czytanki]`) + `.github/workflows/release.yml` | gotowe (E-124, D-17): każde scalenie do `main` i ręczne uruchomienie w Actions publikuje wydanie `pl-build-<nr>-<sha8>`; PR do `main` tylko buduje; notatki z [release/NOTATKI_WYDANIA.md](release/NOTATKI_WYDANIA.md) |
 | Czytanki fabularne | `tools/build_reading.py` (+ `tools/lcb_text.py`) → `czytanki/fabula_*` | gotowe, układ zaakceptowany i zamrożony (O-04, [CZYTANKI.md](CZYTANKI.md)) |
 | Plik ID (profile Identity) | `tools/build_profiles.py` → `czytanki/plik_ID_*` | gotowe, układ zamrożony |
 | Plik E.G.O | `tools/build_ego.py` → `czytanki/plik_EGO_PL` | gotowe, układ zamrożony |
@@ -109,8 +110,11 @@ zabronione, a `rebuild_store.py --check` w CI wykrywa każdy taki zapis.
 5. **Rejestr:** dopisz pozycję do `zwrotki/REJESTR.json` (`"pochodzenie": "ai"`).
 6. **Magazyn:** `python tools/rebuild_store.py --write` (wszystkie bramki
    importera; błąd = nic nie zapisano), potem `--check`.
-7. **Wydanie:** `build_lang.py`, `build_czytanki.py`, wpis w
-   [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md), [STATUS.md](STATUS.md).
+7. **Wydanie:** `build_lang.py`, `build_czytanki.py` (zatwierdź przebudowane
+   `czytanki/`), wpis w [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md),
+   [STATUS.md](STATUS.md). Publiczne wydanie w GitHub Releases powstaje samo
+   po scaleniu do `main` (`release.yml`, D-17); przebieg przerywa się, gdy
+   zatwierdzone `czytanki/` nie odpowiadają danym.
 
 Zwrotki Tłumacza przechodzą tę samą drogę (`zwrotki/tlumacz/LC_PLn/`,
 `"pochodzenie": "tlumacz"`, `"starszy_pakiet": true` po aktualizacji gry).
@@ -145,3 +149,14 @@ Tłumacza przed starszą zwrotką Tłumacza (`keep_fresher_existing`).
 rejestrem zwrotek (`rebuild_store.py --check`), Ubuntu i Windows ×
 Python 3.11/3.12, dla PR do `main`, push na `main`/`arena/**` i ręcznie.
 Uprawnienia tylko `contents: read`; CI **nie publikuje** wydań.
+
+`.github/workflows/release.yml` (D-17, E-124): zadanie `build` (Ubuntu,
+Python 3.12, `contents: read`) powtarza kontrole, uruchamia
+`build_release.py --sprawdz-czytanki` (przerywa, gdy zatwierdzone `czytanki/`
+różnią się od przebudowanych), sprawdza `SHA256SUMS.txt` i zapisuje artefakt
+`limbus-pl-<wersja>` (30 dni). Zadanie `publish` — tylko `main` po push lub
+ręcznym uruchomieniu, `contents: write` — najpierw `checkout`, potem pobranie
+artefaktu (odwrotna kolejność kasuje pobrane pliki, lekcja mtgcrawler),
+ponowna kontrola sum, szkic `pl-build-<wersja>`, upload plików, publikacja;
+„Latest” tylko, gdy `main` nadal wskazuje budowany commit. Wersja =
+`<numer przebiegu>-<pierwsze 8 znaków SHA>`.

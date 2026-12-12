@@ -116,5 +116,8 @@ własnych tłumaczeń** ([FEASIBILITY.md](docs/FEASIBILITY.md)).
 - Nie przesyłaj tekstów gry do zewnętrznych usług poza uzgodnionym kanałem
   (Dysk właściciela). Nie publikuj prywatnych identyfikatorów plików Dysku ani
   ścieżek z nazwą użytkownika w publicznych logach i PR.
-- Nie uruchamiaj automatycznych wydań, dopóki nie powstanie i nie zostanie
-  sprawdzony bezpieczny proces wydawania.
+- **Wydania publiczne** tworzy wyłącznie `.github/workflows/release.yml`
+  (D-17): po każdym scaleniu do `main` albo ręcznie w Actions. Nie twórz
+  wydań ani tagów ręcznie. Przed scaleniem zatwierdź przebudowane `czytanki/`
+  (`tools/build_czytanki.py`) — inaczej przebieg wydania się przerwie. Treść
+  opisu wydania zmieniaj w `docs/release/NOTATKI_WYDANIA.md`.

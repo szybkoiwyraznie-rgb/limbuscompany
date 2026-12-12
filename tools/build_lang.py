@@ -153,6 +153,9 @@ class BuildSummary:
     probe_leaves_applied: int
     stale_source_warnings: list[str] = field(default_factory=list)
     build_warnings: list[str] = field(default_factory=list)
+    # fabuła (``StoryData/``): liście do przekładu i przełożone przez Tłumacza — do opisu wydań
+    story_translatable: int = 0
+    story_human_leaves: int = 0
 
 
 FONT_EXTENSIONS = {".ttf", ".otf"}
@@ -386,6 +389,8 @@ def build_lang_pack(
     ai_leaves = 0
     fallback_leaves = 0
     probe_leaves_applied = 0
+    story_translatable = 0
+    story_human_leaves = 0
 
     def _allowed(entry: dict | None) -> bool:
         return bool(entry) and (include_ai or not is_ai_entry(entry))
@@ -537,12 +542,15 @@ def build_lang_pack(
                 if not base_val.strip() and not kr_val.strip():
                     continue
                 total_translatable += 1
+                is_story = logical_file.startswith("StoryData/")
+                story_translatable += is_story
                 if addr in translated_addrs_in_file:
                     translated_leaves += 1
                     if addr in ai_addrs_in_file:
                         ai_leaves += 1
                     else:
                         human_leaves += 1
+                        story_human_leaves += is_story
                 else:
                     fallback_leaves += 1
 
@@ -652,6 +660,8 @@ def build_lang_pack(
         probe_leaves_applied=probe_leaves_applied,
         stale_source_warnings=stale_warnings,
         build_warnings=build_warnings,
+        story_translatable=story_translatable,
+        story_human_leaves=story_human_leaves,
     )
 
 

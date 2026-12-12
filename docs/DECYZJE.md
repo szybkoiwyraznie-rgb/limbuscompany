@@ -307,6 +307,26 @@ nazwy sezonów z `SeasonTitle`; reguły w [CZYTANKI.md](CZYTANKI.md) (E-121).
   wydarzenia bez numeru rozdziału, np. `Season 1: Orientation [Hell's Chicken]`;
   powiązanie z oficjalnych ogłoszeń w `wiedza/wydarzenia_event.json`.
 
+### D-17 · 2026-12-12 · Oficjalne wydania w GitHub Releases
+
+Właściciel: każde scalenie PR do `main` oraz ręczne uruchomienie w Actions
+tworzy nowe wydanie w GitHub Releases — paczka językowa i Czytanki PL — na
+wzór `szybkoiwyraznie-rgb/mtgcrawler`. Opis wydania podkreśla, że
+tłumaczenie trwa, że tworzy je wyspecjalizowany Tłumacz wspierany
+tłumaczeniem AI i że tłumaczymy z koreańskiego, nie z angielskiego (pełna
+immersja i duch oryginału).
+- **Mechanizm (E-124):** `.github/workflows/release.yml` → `tools/build_release.py`
+  (wyłącznie dane z repozytorium, deterministyczne ZIP-y) → szkic wydania
+  `pl-build-<numer przebiegu>-<sha8>` z plikami `LCB_PL_Polski_<build>_<wersja>.zip`,
+  `LCB_Czytanki_PL_<wersja>.zip`, `PL_COVERAGE.json`, `SHA256SUMS.txt` →
+  publikacja; „Latest” tylko, gdy `main` nadal wskazuje budowany commit. PR do
+  `main` tylko buduje (artefakt na 30 dni).
+- **Notatki:** szablon [release/NOTATKI_WYDANIA.md](release/NOTATKI_WYDANIA.md)
+  (po polsku, liczby pokrycia wstawiane z budowy, lista commitów od
+  poprzedniego wydania).
+- Dysk Google pozostaje kanałem roboczym właściciela; wydania nie zawierają
+  identyfikatorów Dysku.
+
 ## Otwarte (decyduje właściciel; agent przygotowuje opcje)
 
 Wszystkie `O-01` … `O-07` rozstrzygnięte. Otwarta jest jedna sprawa

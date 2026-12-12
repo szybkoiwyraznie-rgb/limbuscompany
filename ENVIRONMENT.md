@@ -31,7 +31,8 @@ definiowane **tylko w Windows** i uruchamiają prawdziwy `powershell.exe` 5.1
 na sztucznej instalacji gry. Lokalnie w Linuksie działają testy buildera,
 bajtów skryptów, walidatora i inspekcji. Pełną macierz (Ubuntu i Windows ×
 Python 3.11/3.12) wykonuje GitHub Actions (`.github/workflows/ci.yml`);
-wynik każdego commita sprawdzaj osobno.
+wynik każdego commita sprawdzaj osobno. Wydania w GitHub Releases publikuje
+`.github/workflows/release.yml` (D-17).
 
 ## Narzędzia
 

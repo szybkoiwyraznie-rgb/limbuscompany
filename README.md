@@ -12,6 +12,17 @@ Tłumacza ze zwrotek `LC_PL1`–`LC_PL9` + tymczasowy przekład AI, fallback EN 
 reszty) i Czytanki PL v49 (6 serii) są zbudowane z repozytorium; tłumaczenie
 kolejnych części trwa — [docs/STATUS.md](docs/STATUS.md).
 
+## Pobierz tłumaczenie
+
+Najnowsza wersja jest w **[GitHub Releases](https://github.com/szybkoiwyraznie-rgb/limbuscompany/releases/latest)**:
+paczka do gry `LCB_PL_Polski_*.zip` i Czytanki `LCB_Czytanki_PL_*.zip`. Nowe
+wydanie powstaje automatycznie po każdym scaleniu zmian do `main` (D-17).
+Tłumaczenie trwa: tworzy je wyspecjalizowany Tłumacz z oryginału koreańskiego
+(nie z angielskiego), a tam, gdzie jego przekładu jeszcze nie ma, pomaga
+tymczasowe tłumaczenie AI. Instalacja: rozpakuj paczkę do folderu gry, potem
+na ekranie tytułowym **Select Custom Language** → **Polski** i restart gry
+([opis wydania](docs/release/NOTATKI_WYDANIA.md)).
+
 ## Dla właściciela — co zrobić teraz
 
 1. Z Dysku Google (folder „Limbus Company”) pobierz `LCB_ZBIERZ_DANE.zip` i
@@ -75,6 +86,7 @@ Python 3.11+, tylko biblioteka standardowa:
 python tools/check_repository.py
 python tools/run_tests.py
 python tools/rebuild_store.py --check
+python tools/build_release.py --version lokalna --out dist/wydanie   # to, co publikuje release.yml
 ```
 
 Testy używają wyłącznie danych wymyślonych; testy zbieracza z prawdziwym
