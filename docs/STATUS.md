@@ -32,9 +32,9 @@ Stan na **2026-12-12** (E-125, E-126).
   sekcji „Kwestie E.G.O bez przypisania do karty”. Testy `tests/test_build_ego.py`
   (+1); Czytanki przebudowane i wydane jako **v51** (ZIP na Dysku).
 - **Czytanki PL v51:** `LCB_Czytanki_PL_2026-12-12_v51.zip` (na Dysku w
-  folderze kanału, obok v50) — 112 plików MD w 6 seriach; wobec v50: kwestie
-  bojowe pod kartami E.G.O z etykietami sytuacji (E-127), pozostałe serie bez
-  zmian.
+  folderze kanału, obok v50; `3 120 793` B, SHA-256 `f94c8cb9…f2ab`) — 112
+  plików MD w 6 seriach; wobec v50: kwestie bojowe pod kartami E.G.O
+  z etykietami sytuacji (E-127), pozostałe serie bez zmian.
 - **Czytanki PL v50:** `LCB_Czytanki_PL_2026-12-12_v50.zip` (Dysk, `3 118 476`
   B) — 112 plików MD w 6 seriach; wobec v49: plik E.G.O z pasywkami kart
   i rozdzielonymi wariantami (E-126), pozostałe serie bez zmian.
