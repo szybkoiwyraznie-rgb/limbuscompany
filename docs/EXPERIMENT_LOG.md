@@ -3256,6 +3256,9 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
   umiejętności` 3, katalog 118 kart (5 kart scenicznych zostaje przy kartach
   bazowych jako adnotacja, nie jako osobne wpisy). Testy 137/137,
   `check_repository.py` OK.
+- **Wydanie:** Czytanki PL **v50** — `dist/LCB_Czytanki_PL_2026-12-12_v50.zip`,
+  `3 118 476` B, SHA-256 `94d5d86e…26ca`, 112 plików MD w 6 seriach (wobec v49
+  zmienia się tylko seria `plik_EGO_PL`); ZIP na Dysku w folderze kanału jako
+  `LCB_Czytanki_PL_2026-12-12_v50.zip` (`1PHhoXowF1VZIIuAnnPu8EENdNB7IP86c`).
 - **Ograniczenie:** wersji gry (`27283367`) i patcha (v52) nie zmieniono —
-  zmiana dotyczy wyłącznie Czytanek; numer wersji Czytanek do decyzji
-  właściciela (ostatnia wydana: v49).
+  zmiana dotyczy wyłącznie Czytanek.
