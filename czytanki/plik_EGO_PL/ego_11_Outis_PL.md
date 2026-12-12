@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -33,6 +34,11 @@
 Standard
 
 *Podstawowy Sprzęt E.G.O Outis*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Tym to zakończę, Kierowniku. Strzał z przyłożenia!
+- **Aktywacja E.G.O:** Podróż miała swój cel…
 
 #### Przebudzenie: To Páthos Máthos
 
@@ -72,6 +78,11 @@ jeżeli ta jednostka nie zostanie trafiona w trakcie tury, następnej tury zysku
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Outis*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Jeśli to dla zwycięstwa…
+- **Erozja E.G.O:** Jeszcze trochę…
 
 #### Przebudzenie: Czarna Łodyga
 
@@ -117,6 +128,11 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Outis*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Cała karma powróci i spadnie ci na głowę.
+- **Erozja E.G.O:** Ucichnij… jakby od początku nie było żadnej udręki…
+
 #### Przebudzenie: Pustka jest formą
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -161,6 +177,11 @@ co turę zyskuje 1 [Wzrost Obrażeń Żądzy]. jeżeli SP tej jednostki jest ni�
 Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Outis*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Obejdzie się… bez zbędnej troski!
+- **Erozja E.G.O:** Tym razem… nie odchodź…
 
 #### Przebudzenie: Ślepy Deszcz
 
@@ -224,6 +245,11 @@ Season 3: Bon Voyage [Miracle in District 20]
 
 *Wyłączny Sprzęt E.G.O Outis*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zapakuję twój marny gniew… i obrzucę cię tym prezentem.
+- **Erozja E.G.O:** Nawet płaczące dzieci… dostały prezenty…!
+
 #### Przebudzenie: Holiday
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -281,6 +307,11 @@ gdy nakłada pozytywne efekty na innych sojuszników efektami Umiejętności lub
 Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Outis*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nużące… Czyżbym musiała zająć się tym osobiście?
+- **Erozja E.G.O:** Śmiesz… podważać moją władzę?!
 
 #### Przebudzenie: Więzy
 
@@ -351,6 +382,11 @@ na koniec ataku tej jednostki, jeżeli cel stał się Przełamany lub został po
 Season 4: Clear All Cathy [Murder on the WARP Express]
 
 *Wyłączny Sprzęt E.G.O Outis*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nie odrywaj wzroku. Jeśli przegapisz choć chwilę, będziesz błądzić wiecznie.
+- **Erozja E.G.O:** Którekolwiek drzwi otworzę… nie widać… drogi… mojej drogi…!
 
 #### Przebudzenie: Rozdzieracz Wymiarów
 
@@ -423,6 +459,23 @@ Umiejętności zużywające Licznik [Ładunek] zadają +2% obrażeń za każde (
 Walpurgisnacht - V
 
 *Wyłączny Sprzęt E.G.O Outis*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Rzeczywiście, jak mówiłeś. Zaczarowana kula, która trafi każdego.
+- **Aktywacja E.G.O:** Moja kula zawsze leci w to samo miejsce. Nieuchronnie. Bez krzty przypadku.
+- **Aktywacja E.G.O:** Skoro strzeliłam aż tutaj, nie ma odwrotu. Nawet jeśli po pociągnięciu spustu dotrę tylko do piekła.
+- **Aktywacja E.G.O:** Nie proś mnie o litość. Przede mną nie zostanie nic.
+- **Aktywacja E.G.O:** Bez wahania. Ucisz wszystko, co staje na drodze, i ruszaj wzdłuż lądowego horyzontu.
+- **Aktywacja E.G.O:** Zrozpaczone serce płonie na czarno, a jednak nie znika. Tylko wzbiera przenikliwym chłodem.
+- **Aktywacja E.G.O:** Choćbym pragnęła rozpaczy, cel kuli… jest przesądzony!
+- **Erozja E.G.O:** Wystrzelono zaczarowaną kulę, która trafi każdego.
+- **Erozja E.G.O:** Przyjmij swój los. Ta kula nie chybi.
+- **Erozja E.G.O:** Mając tę kulę, czułam, że mogę wszystko.
+- **Erozja E.G.O:** Bez sprawiedliwości i bez złej woli. Po prostu strzelać, jak popadnie.
+- **Erozja E.G.O:** Bez żadnej zmiany. Wzdłuż morskiego horyzontu przeszyć wszystkich.
+- **Erozja E.G.O:** W końcu zostanę w tym piekle sama.
+- **Erozja E.G.O:** Choćbym nie miała woli, by iść naprzód, kula… leci naprzód. Na zawsze.
 
 #### Przebudzenie: Zaczarowana Kula
 
@@ -545,6 +598,11 @@ Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Outis*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** …Nie uwierzyłeś. Przecież wyraźnie mówiłam, że pokażę nożyce!
+- **Erozja E.G.O:** Nożyce biją kamień. Hi, hi. Więc ty. Przegrałeś!
+
 #### Przebudzenie: Ja pokażę nożyce, a ty?
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -629,35 +687,3 @@ Moneta 3: [Przy Trafieniu] nakłada 1 [Gwóźdź]
 przy wygranej starciu zadaje celowi 4 obrażeń Zazdrości  
 - jeżeli HP celu jest niższe niż 33% albo własne HP jest niższe niż 33%, następnej tury nakłada 1 [Spadek Mocy] (1 raz na turę)  
 - w turze, w której uruchomił się Prezent E.G.O „Laleczka Voodoo", ten efekt pasywny nie nakłada [Spadek Mocy]
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** Podróż miała swój cel…
-- **Aktywacja E.G.O:** Jeśli to dla zwycięstwa…
-- **Aktywacja E.G.O:** Cała karma powróci i spadnie ci na głowę.
-- **Aktywacja E.G.O:** Obejdzie się… bez zbędnej troski!
-- **Aktywacja E.G.O:** Zapakuję twój marny gniew… i obrzucę cię tym prezentem.
-- **Aktywacja E.G.O:** Nużące… Czyżbym musiała zająć się tym osobiście?
-- **Aktywacja E.G.O:** Nie odrywaj wzroku. Jeśli przegapisz choć chwilę, będziesz błądzić wiecznie.
-- **Aktywacja E.G.O:** Rzeczywiście, jak mówiłeś. Zaczarowana kula, która trafi każdego.
-- **Aktywacja E.G.O:** Moja kula zawsze leci w to samo miejsce. Nieuchronnie. Bez krzty przypadku.
-- **Aktywacja E.G.O:** Skoro strzeliłam aż tutaj, nie ma odwrotu. Nawet jeśli po pociągnięciu spustu dotrę tylko do piekła.
-- **Aktywacja E.G.O:** Nie proś mnie o litość. Przede mną nie zostanie nic.
-- **Aktywacja E.G.O:** Bez wahania. Ucisz wszystko, co staje na drodze, i ruszaj wzdłuż lądowego horyzontu.
-- **Aktywacja E.G.O:** Zrozpaczone serce płonie na czarno, a jednak nie znika. Tylko wzbiera przenikliwym chłodem.
-- **Aktywacja E.G.O:** Choćbym pragnęła rozpaczy, cel kuli… jest przesądzony!
-- **Aktywacja E.G.O:** …Nie uwierzyłeś. Przecież wyraźnie mówiłam, że pokażę nożyce!
-- **Korozja E.G.O:** Jeszcze trochę…
-- **Korozja E.G.O:** Ucichnij… jakby od początku nie było żadnej udręki…
-- **Korozja E.G.O:** Tym razem… nie odchodź…
-- **Korozja E.G.O:** Nawet płaczące dzieci… dostały prezenty…!
-- **Korozja E.G.O:** Śmiesz… podważać moją władzę?!
-- **Korozja E.G.O:** Którekolwiek drzwi otworzę… nie widać… drogi… mojej drogi…!
-- **Korozja E.G.O:** Wystrzelono zaczarowaną kulę, która trafi każdego.
-- **Korozja E.G.O:** Przyjmij swój los. Ta kula nie chybi.
-- **Korozja E.G.O:** Mając tę kulę, czułam, że mogę wszystko.
-- **Korozja E.G.O:** Bez sprawiedliwości i bez złej woli. Po prostu strzelać, jak popadnie.
-- **Korozja E.G.O:** Bez żadnej zmiany. Wzdłuż morskiego horyzontu przeszyć wszystkich.
-- **Korozja E.G.O:** W końcu zostanę w tym piekle sama.
-- **Korozja E.G.O:** Choćbym nie miała woli, by iść naprzód, kula… leci naprzód. Na zawsze.
-- **Korozja E.G.O:** Nożyce biją kamień. Hi, hi. Więc ty. Przegrałeś!

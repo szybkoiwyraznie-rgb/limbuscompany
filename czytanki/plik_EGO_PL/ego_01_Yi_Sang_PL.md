@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -33,6 +34,13 @@
 Standard
 
 *Podstawowe E.G.O Yi Sanga*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Chwilę sposobności… odroczę…!
+- **Aktywacja E.G.O:** Czymże według ciebie jest ideał?
+- **Wyzwolenie E.G.O:** Rozbić klatkę,
+- **Wyzwolenie E.G.O:** i być wolnym.
 
 #### Przebudzenie: Z Lotu Wrony
 
@@ -73,6 +81,11 @@ Po otrzymaniu obrażeń następna tura zyskuje 3 Spętania; zadaje +20% obraże�
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Palę tylko to, co pragnę spalić.
+- **Erozja E.G.O:** Wszystko… obróci się w popiół.
 
 #### Przebudzenie: Płomień Czwartej Zapałki
 
@@ -144,6 +157,11 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Jeśli szukasz pomyślności, proś o nią żarliwie.
+- **Erozja E.G.O:** Wypowiedz życzenie… z całego serca…
+
 #### Przebudzenie: Kamień Życzeń
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -187,6 +205,11 @@ Co turę zyskuje 3 Ochrony przed Uderzeniem i Ochrony przed Lenistwem
 Standard
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Barwy olśniewają… a droga zda się czynić wszystko, by nikt jej nie zapamiętał.
+- **Erozja E.G.O:** W istocie zaułek jest przelotowy.
 
 #### Przebudzenie: Rozdzieracz Wymiarów
 
@@ -252,6 +275,11 @@ Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** W ten przenikliwy deszcz… oby tylko parasol nie przeciekał.
+- **Erozja E.G.O:** Tak zimno… a krople z wolna coraz grubsze.
+
 #### Przebudzenie: Ślepy Deszcz
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -291,6 +319,11 @@ Na początku tury wszyscy sojusznicy odzyskują 3 SP
 Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Oto portret owej osoby. Czy zechcesz… przyjrzeć się z bliska?
+- **Erozja E.G.O:** Nieproszony gość ma natychmiast wyjść, nieproszony…!
 
 #### Przebudzenie: Minione Dni
 
@@ -340,6 +373,11 @@ Jeżeli cel ma 4+ Licznika [Zatonięcie], +1 do Mocy Starcia
 Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Poczuję, jak ciężka lufa spoczywa mi na trzewiach. Niech złowieszcza kula przeszyje ich na wylot…!
+- **Erozja E.G.O:** Ani strzępów pamięci, ani potrzeby, by im się przyglądać… Strzelaj, strzelaj bez końca!
 
 #### Przebudzenie: Złowieszcza Kula
 
@@ -460,6 +498,17 @@ Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Rozszczepić teraźniejszość: tysiąc. Rozszczepić przyszłość odbitą w okruchach: dwa tysiące. Zrujnowana przeszłość wreszcie pęknie. I w jednym nieuchronnym mgnieniu, zgarnąwszy wszystko… Wielki Trzytysięczny Świat!
+- **Aktywacja E.G.O:** Rozszczepić teraźniejszość: tysiąc.
+- **Aktywacja E.G.O:** Rozszczepić przyszłość odbitą w okruchach: dwa tysiące.
+- **Aktywacja E.G.O:** Zrujnowana przeszłość wreszcie pęknie.
+- **Aktywacja E.G.O:** I w jednym nieuchronnym mgnieniu, zgarnąwszy wszystko… Wielki Trzytysięczny Świat!
+- **Erozja E.G.O:** Światy liczne jak pięćset tysięcy miriad nayut asamkhyeya znów nabiorą barw.
+- **Erozja E.G.O:** W nich nawiedzę samego siebie, w proch startego wraz z eonami przyszłości.
+- **Erozja E.G.O:** Moje dzieje, w pył starte, wreszcie! rozwieją się i… przepadną.
+
 #### Przebudzenie: Wielki Trzytysięczny Świat
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -576,6 +625,18 @@ Za każdego wroga zmarłego od obrażeń [Oparzenie] następnej tury zyskuje 1 W
 Walpurgisnacht - IX
 
 *Wyłączny Sprzęt E.G.O Yi Sanga*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Pierwszy dzwon. Ogłaszam nekrolog. W tej straszliwej kanonadzie motyle cię spopielą! …A potem nie zostanie nic.
+- **Aktywacja E.G.O:** Pierwszy dzwon.
+- **Aktywacja E.G.O:** Ogłaszam nekrolog.
+- **Aktywacja E.G.O:** W tej straszliwej kanonadzie motyle cię spopielą!
+- **Aktywacja E.G.O:** …A potem nie zostanie nic.
+- **Erozja E.G.O:** Pierwszy dzwon.
+- **Erozja E.G.O:** Punkt wewnątrz koła i punkt poza nim stykają się z łukiem,
+- **Erozja E.G.O:** Wreszcie!
+- **Erozja E.G.O:** Prosta da okręgowi spoczynek.
 
 #### Przebudzenie: Uroczysta Żałoba
 
@@ -729,39 +790,3 @@ Maksymalny limit sumy Siły i Licznika własnych [Żywe i Martwe Motyle] +10
 Po [Przeładowanie] odzyskuje 10 SP i odrzuca przez [Odrzut] 1 Umiejętność Podstawowego Ataku najniższej rangi ze wszystkich Slotów Umiejętności tej jednostki (z wyjątkiem „Goodbye Now, a Sorrow in You”) (2 razy na turę)  
 Na koniec tury: jeżeli jednostka miała w tej turze wyposażoną Umiejętność Obrony, odzyskuje 10 SP  
 Na koniec tury: jeżeli jednostka jest Przełamana, usuwa Przełamanie, po czym wykonuje [Przeładowanie] (1 raz na walkę; nie licząc wymuszonych Przełamań)
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** Czymże według ciebie jest ideał?
-- **Aktywacja E.G.O:** Palę tylko to, co pragnę spalić.
-- **Aktywacja E.G.O:** Jeśli szukasz pomyślności, proś o nią żarliwie.
-- **Aktywacja E.G.O:** Barwy olśniewają… a droga zda się czynić wszystko, by nikt jej nie zapamiętał.
-- **Aktywacja E.G.O:** W ten przenikliwy deszcz… oby tylko parasol nie przeciekał.
-- **Aktywacja E.G.O:** Oto portret owej osoby. Czy zechcesz… przyjrzeć się z bliska?
-- **Aktywacja E.G.O:** Poczuję, jak ciężka lufa spoczywa mi na trzewiach. Niech złowieszcza kula przeszyje ich na wylot…!
-- **Aktywacja E.G.O:** Rozszczepić teraźniejszość: tysiąc. Rozszczepić przyszłość odbitą w okruchach: dwa tysiące. Zrujnowana przeszłość wreszcie pęknie. I w jednym nieuchronnym mgnieniu, zgarnąwszy wszystko… Wielki Trzytysięczny Świat!
-- **Aktywacja E.G.O:** Rozszczepić teraźniejszość: tysiąc.
-- **Aktywacja E.G.O:** Rozszczepić przyszłość odbitą w okruchach: dwa tysiące.
-- **Aktywacja E.G.O:** Zrujnowana przeszłość wreszcie pęknie.
-- **Aktywacja E.G.O:** I w jednym nieuchronnym mgnieniu, zgarnąwszy wszystko… Wielki Trzytysięczny Świat!
-- **Aktywacja E.G.O:** Pierwszy dzwon. Ogłaszam nekrolog. W tej straszliwej kanonadzie motyle cię spopielą! …A potem nie zostanie nic.
-- **Aktywacja E.G.O:** Pierwszy dzwon.
-- **Aktywacja E.G.O:** Ogłaszam nekrolog.
-- **Aktywacja E.G.O:** W tej straszliwej kanonadzie motyle cię spopielą!
-- **Aktywacja E.G.O:** …A potem nie zostanie nic.
-- **Korozja E.G.O:** Wszystko… obróci się w popiół.
-- **Korozja E.G.O:** Wypowiedz życzenie… z całego serca…
-- **Korozja E.G.O:** W istocie zaułek jest przelotowy.
-- **Korozja E.G.O:** Tak zimno… a krople z wolna coraz grubsze.
-- **Korozja E.G.O:** Nieproszony gość ma natychmiast wyjść, nieproszony…!
-- **Korozja E.G.O:** Ani strzępów pamięci, ani potrzeby, by im się przyglądać… Strzelaj, strzelaj bez końca!
-- **Korozja E.G.O:** Ani strzępów pamięci, ani potrzeby, by im się przyglądać… Strzelaj, strzelaj bez końca!
-- **Korozja E.G.O:** Światy liczne jak pięćset tysięcy miriad nayut asamkhyeya znów nabiorą barw.
-- **Korozja E.G.O:** W nich nawiedzę samego siebie, w proch startego wraz z eonami przyszłości.
-- **Korozja E.G.O:** Moje dzieje, w pył starte, wreszcie! rozwieją się i… przepadną.
-- **Korozja E.G.O:** Pierwszy dzwon.
-- **Korozja E.G.O:** Punkt wewnątrz koła i punkt poza nim stykają się z łukiem,
-- **Korozja E.G.O:** Wreszcie!
-- **Korozja E.G.O:** Prosta da okręgowi spoczynek.
-- **Wyzwolenie E.G.O:** Rozbić klatkę,
-- **Wyzwolenie E.G.O:** i być wolnym.

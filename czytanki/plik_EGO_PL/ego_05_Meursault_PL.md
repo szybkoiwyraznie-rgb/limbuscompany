@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -34,6 +35,12 @@
 Standard
 
 *Podstawowe E.G.O Meursaulta*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Związałem przeciwnika. Na krótko obniży to jego skuteczność bojową, Kierowniku.
+- **Aktywacja E.G.O:** Tak wiele rzeczy zaciska się wokół mnie…
+- **Aktywacja E.G.O:** Choćby niezliczone spojrzenia bez końca mnie osaczały… ja chętnie…!
 
 #### Przebudzenie: Cudze Łańcuchy
 
@@ -83,6 +90,11 @@ Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Eliminuję cel zgodnie z procedurą.
+- **Erozja E.G.O:** Przeszkodę zmiażdżyć.
+
 #### Przebudzenie: Cios bez Piątej Klepki
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -121,6 +133,11 @@ przy HP niższym niż 25% użycie Umiejętności E.G.O \<Cios bez Piątej Klepki
 Standard
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Będę się za ciebie modlił, a ty z pewnością pękniesz.
+- **Erozja E.G.O:** Chociaż ty… mi nie przebaczaj.
 
 #### Przebudzenie: Egzekucja
 
@@ -161,6 +178,11 @@ po wygranej Walce lewym Umiejętnością Panelu Sterowania nakłada 1 [Wzrost Mo
 Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** …Stój. Nie uciekniesz.
+- **Erozja E.G.O:** Sam wezmę cię na rogi.
 
 #### Przebudzenie: Capote
 
@@ -226,6 +248,11 @@ Początek walki: przy 2+ Umiejętnościach skierowanych na tę jednostkę Moc Ba
 Walpurgisnacht - I
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ten kaftan jest stanowczo za słaby, by powstrzymać moją przemoc.
+- **Erozja E.G.O:** Głowa… w metal… mózg… wygładza się… Koniec, początek. Koniec, początek!
 
 #### Przebudzenie: Żal
 
@@ -293,6 +320,10 @@ Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Została mi już tylko ta elektryczność… Kh, nawet ona…!
+
 #### Przebudzenie: Elektryczny Wrzask
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -354,6 +385,11 @@ jeżeli ten Rezonans był Rezonansem Zazdrości, nakłada powyższe efekty takż
 Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Wykwitnij z krwi, piękny kwiecie. Chętnie cię posiądę!
+- **Erozja E.G.O:** Za mało! To nie ugasi palącego pragnienia… Tamy… przerwać! Wbić korzenie!!!
 
 #### Przebudzenie: Pragnienie - Mircalla
 
@@ -456,6 +492,11 @@ przy zadawaniu lub otrzymywaniu obrażeń [Krwawienie] leczy HP równe obrażeni
 Season 6: Zàng Huā Yín [Timekilling Time BokGak]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zniesiono limit ciśnienia tłoka sprężania pary, obliczanie zaobserwowanego wektora czasu zakończone… Przekształcenie zgromadzonej przeszłości, wartość momentu utrzymana… Strzał.
+- **Erozja E.G.O:** Sprężanie, sprężanie. Zignorować wsteczny przepływ pary… niemożliwe. Korozja przeszłości, korozja pamięci. Wsteczny przepływ czasu u użytkownika, kgh… Zrozumienie… niemożliwe…
 
 #### Przebudzenie: Przeszłość na Przemiał
 
@@ -564,6 +605,13 @@ przy użyciu Umiejętności E.G.O zyskuje 1 [Zakumulowana Przeszłość] następ
 Season 7: Kumo no ito · oti on akA [Mnestic Experience]
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Pod tęsknym księżycem, cięcie w kark! Odbiorę ci ostatni dech!
+- **Aktywacja E.G.O:** Pod tęsknym księżycem, cięcie w kark!
+- **Aktywacja E.G.O:** Odbiorę ci ostatni dech!
+- **Erozja E.G.O:** Ścięcie!
 
 #### Przebudzenie: Ostrze Spowite Cieniem
 
@@ -702,6 +750,15 @@ jeżeli ta jednostka ma [Trunek Pamięci] i otrzymuje obrażenia sprowadzające 
 Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Meursaulta*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Jeden wystrzał. Ku ciemnej nocy w migoczącym polu widzenia… kula napotka spojrzenie Innego.
+- **Aktywacja E.G.O:** Jeden wystrzał. Ku ciemnej nocy w migoczącym polu widzenia… kula,
+- **Aktywacja E.G.O:** napotka spojrzenie Innego.
+- **Erozja E.G.O:** En joue, lufa w stronę ludzkiej głowy.
+- **Erozja E.G.O:** Kulę wymierzyć w plamę na słońcu,
+- **Erozja E.G.O:** przeszyć w oślepiającym blasku.
 
 #### Przebudzenie: Dziura
 
@@ -893,31 +950,3 @@ Początek tury: zyskuje 1 [Czarne Skrzydła]
 za każde skumulowane zużycie lub utratę 3 [Amunicja] odzyskuje 5 SP i zyskuje 1 [Wzrost Mocy] następnej tury (w tym unikalne [Amunicja]; rozpatrywane do maks. 9 [Amunicja] na turę)
 
 *Spojrzenie innego wbija się we mnie, wydrążając otwór, z którego wysypuje się mnóstwo. To wyładowanie zostaje obite w pocisk, który znów wierci w tobie otwór.*
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** Tak wiele rzeczy zaciska się wokół mnie…
-- **Aktywacja E.G.O:** Choćby niezliczone spojrzenia bez końca mnie osaczały… ja chętnie…!
-- **Aktywacja E.G.O:** Eliminuję cel zgodnie z procedurą.
-- **Aktywacja E.G.O:** Będę się za ciebie modlił, a ty z pewnością pękniesz.
-- **Aktywacja E.G.O:** …Stój. Nie uciekniesz.
-- **Aktywacja E.G.O:** Ten kaftan jest stanowczo za słaby, by powstrzymać moją przemoc.
-- **Aktywacja E.G.O:** Została mi już tylko ta elektryczność… Kh, nawet ona…!
-- **Aktywacja E.G.O:** Wykwitnij z krwi, piękny kwiecie. Chętnie cię posiądę!
-- **Aktywacja E.G.O:** Zniesiono limit ciśnienia tłoka sprężania pary, obliczanie zaobserwowanego wektora czasu zakończone… Przekształcenie zgromadzonej przeszłości, wartość momentu utrzymana… Strzał.
-- **Aktywacja E.G.O:** Pod tęsknym księżycem, cięcie w kark! Odbiorę ci ostatni dech!
-- **Aktywacja E.G.O:** Pod tęsknym księżycem, cięcie w kark!
-- **Aktywacja E.G.O:** Odbiorę ci ostatni dech!
-- **Aktywacja E.G.O:** Jeden wystrzał. Ku ciemnej nocy w migoczącym polu widzenia… kula napotka spojrzenie Innego.
-- **Aktywacja E.G.O:** Jeden wystrzał. Ku ciemnej nocy w migoczącym polu widzenia… kula,
-- **Aktywacja E.G.O:** napotka spojrzenie Innego.
-- **Korozja E.G.O:** Przeszkodę zmiażdżyć.
-- **Korozja E.G.O:** Chociaż ty… mi nie przebaczaj.
-- **Korozja E.G.O:** Sam wezmę cię na rogi.
-- **Korozja E.G.O:** Głowa… w metal… mózg… wygładza się… Koniec, początek. Koniec, początek!
-- **Korozja E.G.O:** Za mało! To nie ugasi palącego pragnienia… Tamy… przerwać! Wbić korzenie!!!
-- **Korozja E.G.O:** Sprężanie, sprężanie. Zignorować wsteczny przepływ pary… niemożliwe. Korozja przeszłości, korozja pamięci. Wsteczny przepływ czasu u użytkownika, kgh… Zrozumienie… niemożliwe…
-- **Korozja E.G.O:** Ścięcie!
-- **Korozja E.G.O:** En joue, lufa w stronę ludzkiej głowy.
-- **Korozja E.G.O:** Kulę wymierzyć w plamę na słońcu,
-- **Korozja E.G.O:** przeszyć w oślepiającym blasku.

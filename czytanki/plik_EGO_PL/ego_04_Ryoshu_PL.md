@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -33,6 +34,11 @@
 Standard
 
 *Podstawowe E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla artyzmu.)
+- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla Arai.)
 
 #### Przebudzenie: Wszechświat w Płomieniach
 
@@ -59,6 +65,11 @@ zadaje i otrzymuje +5% obrażeń za każdego wroga pokonanego przez tę jednostk
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** I ten ogień to artystyczna ekstaza.
+- **Erozja E.G.O:** Tym, co spala wszystko, jest…
 
 #### Przebudzenie: Płomień Czwartej Zapałki
 
@@ -148,6 +159,11 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No. Czas skosztować.
+- **Erozja E.G.O:** Czas zostać pożywką… Hm.
+
 #### Przebudzenie: Czerwone Oczy
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -194,6 +210,11 @@ Po wygranym Starciu nakłada 1 [Spętanie] następnej tury (maks. 3 razy na tur�
 Standard
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zawsze… cię obserwowałam.
+- **Erozja E.G.O:** Jakoś nikt nie kwapi się, żeby cię ratować… Chi, chi, chi.
 
 #### Przebudzenie: Czerwone Oczy (Otwarte)
 
@@ -245,6 +266,12 @@ Jeżeli ta jednostka odzyskała w tej turze więcej niż 10% Maks. HP, następne
 Season 2: Reminiscence [S.E.A]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby. Chlejcie śmiało, bez obaw. Hm, hm.
+- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby.
+- **Erozja E.G.O:** Robi ci się coraz bardziej sennie… co?
 
 #### Przebudzenie: Soda
 
@@ -321,6 +348,11 @@ Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** W tych falach poruszać się mogę tylko ja. …Pęknij.
+- **Erozja E.G.O:** Nie ruszaj się… nadzieję cię na tę migoczącą lampę!
+
 #### Przebudzenie: Ślepa Obsesja
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -378,6 +410,11 @@ Przy trafieniu krytycznym Umiejętnością Grzechu Pychy zyskuje 1 Licznika [Odd
 Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Rozprysnąć się. Niechaj ohyda przyciągnie każde spojrzenie.
+- **Erozja E.G.O:** Gardźcie…! Wylejcie gorącą odrazę, co przeszywa na wylot!
 
 #### Przebudzenie: Pogarda, Bojaźń
 
@@ -439,6 +476,11 @@ Za każdym razem gdy ta jednostka używa Umiejętności Podstawowego Ataku na wr
 Season 5: Oblivion [LCB Regular Check-Up]
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Na nic żal i skrucha. Chciałam tylko czegoś się uchwycić.
+- **Erozja E.G.O:** Wdech… wydech… a ten ból nie mija…
 
 #### Przebudzenie: Ból w Piersi
 
@@ -527,6 +569,18 @@ Początek tury następnej po użyciu tej Umiejętności E.G.O: zyskuje 1 [Nebuli
 Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Ryōshū*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Trzy cięcia. Przekuć przeszłość tysiąc razy i ją przeciąć, tysiąc razy rozedrzeć przyszłość pod prąd, w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
+- **Aktywacja E.G.O:** Trzy cięcia.
+- **Aktywacja E.G.O:** Przekuć przeszłość tysiąc razy i ją przeciąć,
+- **Aktywacja E.G.O:** tysiąc razy rozedrzeć przyszłość pod prąd,
+- **Aktywacja E.G.O:** w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
+- **Erozja E.G.O:** Zniszczyć przyszłą Kalpę Gwiazd,
+- **Erozja E.G.O:** trwać w przeszłej Kalpie Chwały.
+- **Erozja E.G.O:** Jednym błyskiem Szczęsnej Kalpy rozbić w drobny mak.
+- **Erozja E.G.O:** Wielki Trzytysięczny Świat.
 
 #### Przebudzenie: Wielki Trzytysięczny Świat
 
@@ -653,32 +707,3 @@ Moneta 3: [Początek Monety] zużywa wszystkie [Splecione Życie [羅生]] i zad
 #### Pasywka: Trzy Ścieżki
 
 [Przy Trafieniu] jeżeli cel wpada w Przełamanie lub ginie, następnej tury zyskuje 1 [Wzrost Obrażeń Krytycznych] (3 razy na turę)
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla artyzmu.)
-- **Aktywacja E.G.O:** S.W.D.A. (Spalić wszystko - dla Arai.)
-- **Aktywacja E.G.O:** I ten ogień to artystyczna ekstaza.
-- **Aktywacja E.G.O:** No. Czas skosztować.
-- **Aktywacja E.G.O:** Zawsze… cię obserwowałam.
-- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby. Chlejcie śmiało, bez obaw. Hm, hm.
-- **Aktywacja E.G.O:** No, wszyscy rozdziawić gęby.
-- **Aktywacja E.G.O:** W tych falach poruszać się mogę tylko ja. …Pęknij.
-- **Aktywacja E.G.O:** Rozprysnąć się. Niechaj ohyda przyciągnie każde spojrzenie.
-- **Aktywacja E.G.O:** Na nic żal i skrucha. Chciałam tylko czegoś się uchwycić.
-- **Aktywacja E.G.O:** Trzy cięcia. Przekuć przeszłość tysiąc razy i ją przeciąć, tysiąc razy rozedrzeć przyszłość pod prąd, w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
-- **Aktywacja E.G.O:** Trzy cięcia.
-- **Aktywacja E.G.O:** Przekuć przeszłość tysiąc razy i ją przeciąć,
-- **Aktywacja E.G.O:** tysiąc razy rozedrzeć przyszłość pod prąd,
-- **Aktywacja E.G.O:** w ułamku mgnienia. Znów tysiąc razy rozciąć. Wielki Trzytysięczny Świat.
-- **Korozja E.G.O:** Tym, co spala wszystko, jest…
-- **Korozja E.G.O:** Czas zostać pożywką… Hm.
-- **Korozja E.G.O:** Jakoś nikt nie kwapi się, żeby cię ratować… Chi, chi, chi.
-- **Korozja E.G.O:** Robi ci się coraz bardziej sennie… co?
-- **Korozja E.G.O:** Nie ruszaj się… nadzieję cię na tę migoczącą lampę!
-- **Korozja E.G.O:** Gardźcie…! Wylejcie gorącą odrazę, co przeszywa na wylot!
-- **Korozja E.G.O:** Wdech… wydech… a ten ból nie mija…
-- **Korozja E.G.O:** Zniszczyć przyszłą Kalpę Gwiazd,
-- **Korozja E.G.O:** trwać w przeszłej Kalpie Chwały.
-- **Korozja E.G.O:** Jednym błyskiem Szczęsnej Kalpy rozbić w drobny mak.
-- **Korozja E.G.O:** Wielki Trzytysięczny Świat.

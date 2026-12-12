@@ -110,6 +110,9 @@ etykieta jest w wierszu „Sezon” i w kolumnie „Sezon” katalogu.
 ### 4. Płomyk Zapałki
 Season 1: Orientation                                     ← przydział w grze (E-121), tabela StaticData `ego`
 *Wyłączny Sprzęt E.G.O Yi Sanga*                          ← podtytuł z tabeli `Egos`
+*Kwestie bojowe tej karty:*                               ← EGOVoiceDig: linie TEJ karty (E-127)
+- **Aktywacja E.G.O:** …                                   ← `battle_awaken_<karta>_<n>`
+- **Erozja E.G.O:** …                                      ← `battle_erosion_<karta>_<n>`
 #### Przebudzenie: 4. Płomyk Zapałki                      ← `skillType` = EGO_AWAKEN
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | … |  ← Uptie 1/3/4, zmienne wiersze
 *Od ulepszenia N:* opis + opisy monet
@@ -121,7 +124,7 @@ Season 1: Orientation                                     ← przydział w grze 
 opis pasywki
 *<flavor>*                                               ← pole `flavor` (są 2 w całej grze)
 #### Pasywka: <nazwa> (wersja rozszerzona)                ← druga pasywka karty; `summary` jako *Skrót:*
-## Kwestie E.G.O                  ← EGOVoiceDig: sytuacja + kwestia (per Grzesznik)
+## Kwestie E.G.O bez przypisania do karty   ← tylko wiersze 999 (wrogowie) bez id karty
 ```
 
 Wiersz „Zakres i zasady odczytu” mówi też, że **Przeciążenie E.G.O** (Stabilne /
@@ -140,6 +143,29 @@ Niestabilne) nie ma własnych statystyk — gra uruchamia wtedy umiejętność E
   `awakeningSkillId` wskazuje na `…12` karty bazowej, więc skill jest **wersją
   inscenizacyjną** i stoi pod kartą bazową z adnotacją; taka karta nie jest
   drugą pozycją katalogu (ta sama nazwa i ta sama pasywka).
+
+**Kwestie bojowe (E-127).** Każda karta E.G.O ma w grze własne linie wypowiadane
+w walce; leżą w tabelach `EGOVoiceDig/Voice_EGO_<Grzesznik>_<1..12>.json`, w wierszach
+o id `battle_<sytuacja>_<karta>_<n>`. Blok `*Kwestie bojowe tej karty:*` stoi **pod
+nazwą i podtytułem karty**, przed sekcjami Przebudzenia/Erozji, żeby było widać, które
+kwestie padają przy użyciu właśnie tej karty:
+
+| sytuacja w id | etykieta PL | `desc` w grze |
+|---|---|---|
+| `awaken` | Aktywacja E.G.O | E.G.O 발동 / E.G.O Activation |
+| `erosion` | Erozja E.G.O | E.G.O 침식 / E.G.O Corrosion |
+| `upgrade` | Wyzwolenie E.G.O | E.G.O 해방 / E.G.O Liberation |
+| `overdrive` | E.G.O w szale | E.G.O 폭주 발동 / Frenzied E.G.O Activation |
+
+Liczba po karcie (`_1`, `_2`, `_1-1`) to **wariant kwestii**, nie id karty — id karty
+ma zawsze 5–6 cyfr (`20101`, `201011`). Wiersze powtarzające ten sam tekst pod dwoma
+wariantami są scalane. Karty spoza gry (sceniczne, `Egos-a1c9p3`) dziedziczą id karty
+bazowej, więc ich kwestia stoi pod kartą bazową i liczy się raz. Tabela
+`Voice_EGO_Common_998` to linie wspólne z przerywnikami — należą do Grzesznika
+z id karty (`203011` → Don Quixote), więc trafiają pod jego kartę, a nie do osobnej
+sekcji. Wiersze `Voice_EGO_Enemy_999` bez id karty (wrogowie, anomalie) lądują
+w sekcji „Kwestie E.G.O bez przypisania do karty”. Razem: 118 kart z kwestiami,
+321 linii w 12 plikach PL/EN (6 wierszy źródła ma puste `dlg`).
 
 **Pasywki** (`awakeningPassiveList`): `Passive_Ego` kluczuje je **7-cyfrowym id
 pasywki** (`2010111`), nie id karty (`20101`) — dlatego karta musi wskazać je

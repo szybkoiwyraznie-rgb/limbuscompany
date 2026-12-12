@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -35,6 +36,10 @@ Standard
 
 *Podstawowy Sprzęt E.G.O Gregor*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Moja ręka… zmieniła się.
+
 #### Przebudzenie: Pewnego dnia, nagle
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -57,6 +62,11 @@ gdy ten efekt się uruchomi, nakłada +2 [Wydajność Spadku Poczytalności] na 
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ej. Pewny jesteś, że wytrzymasz?
+- **Erozja E.G.O:** Razem… będziemy gnić.
 
 #### Przebudzenie: Mydlenie Oczu
 
@@ -109,6 +119,11 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Przeczytać ci bajkę?
+- **Erozja E.G.O:** Już wszyscy… dali się omamić.
+
 #### Przebudzenie: Latarnia
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -147,6 +162,11 @@ po pokonaniu wroga posiadającego [Rozerwanie], odzyskuje HP równe (Rezonans Ab
 Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No, spróbuj wytrzymać… Usmaży cię akurat na śmierć.
+- **Erozja E.G.O:** Uhuhuhu… Ty jesteś nowym obiektem doświadczalnym?
 
 #### Przebudzenie: AEDD
 
@@ -195,6 +215,11 @@ przy trafieniu Orłem zużywa 2 Licznika [Ładunek], by nakładać +1 Licznika [
 Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Prezentu nie przyniosłem… Masz! Niech będzie to!
+- **Erozja E.G.O:** Nie dotykaj! …Nie próbuj rozplątywać tych pnączy. Tak… to jest pomoc.
 
 #### Przebudzenie: Ogród Cierni
 
@@ -263,6 +288,11 @@ Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Oprowadzę cię… po rezydencji…
+- **Erozja E.G.O:** Lokaje… gdzie są kamerdynerzy? Ty przecież wiesz… prowadź natychmiast!
+
 #### Przebudzenie: Minione Dni
 
 | Ulepszenie | Grzech        | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -316,6 +346,11 @@ dodatkowo zyskuje 1 zasobu za każde 5 (Siła [Zatonięcie] celu + Licznik) (mak
 Walpurgisnacht - IV
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Biedne, smutne dzieci… mogę tylko złożyć wyrazy żalu.
+- **Erozja E.G.O:** Ta wiara to tylko próżne pragnienie, prawda…? Odpuść i po prostu zaśnijmy spokojnie.
 
 #### Przebudzenie: Uroczysta Żałoba
 
@@ -399,6 +434,11 @@ Season 5: Oblivion [Miracle in District 20 BokGak]
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Mówisz, że widziałeś potwora…? Czy przypadkiem nie wyglądał tak?!
+- **Erozja E.G.O:** Strach, groza, niepokój. Pod ciemnym łóżkiem… mieszka potwór!!
+
 #### Przebudzenie: Świąteczny Koszmar
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -473,6 +513,18 @@ na początku walki nakłada na wszystkich wrogów po 1 [Spadek Poziomu Ataku] lu
 Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Gregor*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nie bój się tego, że nie olśniewa.
+- **Aktywacja E.G.O:** Ten miecz!
+- **Aktywacja E.G.O:** Ten honor!
+- **Aktywacja E.G.O:** Ta chwała!
+- **Aktywacja E.G.O:** …nie wyblakną.
+- **Erozja E.G.O:** W tej epoce niewartej tęsknoty,
+- **Erozja E.G.O:** w śnie,
+- **Erozja E.G.O:** w pustej sławie.
+- **Erozja E.G.O:** choćby zabłysło światło, nikogo nie oślepi…
 
 #### Przebudzenie: Nieolśniewająca Chwała - Nurt
 
@@ -661,6 +713,11 @@ Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Gregor*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** …Ha! Dobra, porządnie wyciągnięty! Zwiedzający, który nie współpracuje…! Egzekwuję przepis A62GBFE1!
+- **Erozja E.G.O:** Wezwanie administratora… nieudane, nieudane. Restart… odmowa, odmowa! Kontynuować procedurę schwytania, kontynuować! Kontynuować!!!
+
 #### Przebudzenie: Zameldowanie
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -764,32 +821,3 @@ przy najwyższym Rezonansie 3+: przy trafieniu Umiejętnością, następnej tury
 przy 3+ Siły [Ładunek] następujące Podstawowe Umiejętności zadają +10% obrażeń:  
 - Podstawowe Umiejętności zyskujące lub zużywające Licznik [Ładunek]  
 - Podstawowe Umiejętności nakładające Siłę lub Licznik [Oparzenie] na wrogów
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** Moja ręka… zmieniła się.
-- **Aktywacja E.G.O:** Ej. Pewny jesteś, że wytrzymasz?
-- **Aktywacja E.G.O:** Przeczytać ci bajkę?
-- **Aktywacja E.G.O:** No, spróbuj wytrzymać… Usmaży cię akurat na śmierć.
-- **Aktywacja E.G.O:** Prezentu nie przyniosłem… Masz! Niech będzie to!
-- **Aktywacja E.G.O:** Oprowadzę cię… po rezydencji…
-- **Aktywacja E.G.O:** Biedne, smutne dzieci… mogę tylko złożyć wyrazy żalu.
-- **Aktywacja E.G.O:** Mówisz, że widziałeś potwora…? Czy przypadkiem nie wyglądał tak?!
-- **Aktywacja E.G.O:** Nie bój się tego, że nie olśniewa.
-- **Aktywacja E.G.O:** Ten miecz!
-- **Aktywacja E.G.O:** Ten honor!
-- **Aktywacja E.G.O:** Ta chwała!
-- **Aktywacja E.G.O:** …nie wyblakną.
-- **Aktywacja E.G.O:** …Ha! Dobra, porządnie wyciągnięty! Zwiedzający, który nie współpracuje…! Egzekwuję przepis A62GBFE1!
-- **Korozja E.G.O:** Razem… będziemy gnić.
-- **Korozja E.G.O:** Już wszyscy… dali się omamić.
-- **Korozja E.G.O:** Uhuhuhu… Ty jesteś nowym obiektem doświadczalnym?
-- **Korozja E.G.O:** Nie dotykaj! …Nie próbuj rozplątywać tych pnączy. Tak… to jest pomoc.
-- **Korozja E.G.O:** Lokaje… gdzie są kamerdynerzy? Ty przecież wiesz… prowadź natychmiast!
-- **Korozja E.G.O:** Ta wiara to tylko próżne pragnienie, prawda…? Odpuść i po prostu zaśnijmy spokojnie.
-- **Korozja E.G.O:** Strach, groza, niepokój. Pod ciemnym łóżkiem… mieszka potwór!!
-- **Korozja E.G.O:** W tej epoce niewartej tęsknoty,
-- **Korozja E.G.O:** w śnie,
-- **Korozja E.G.O:** w pustej sławie.
-- **Korozja E.G.O:** choćby zabłysło światło, nikogo nie oślepi…
-- **Korozja E.G.O:** Wezwanie administratora… nieudane, nieudane. Restart… odmowa, odmowa! Kontynuować procedurę schwytania, kontynuować! Kontynuować!!!

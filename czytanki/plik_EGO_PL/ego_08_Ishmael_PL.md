@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -35,6 +36,11 @@
 Standard
 
 *Podstawowe E.G.O Ishmael*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ten drań… na pewno wciąż żyje.
+- **Aktywacja E.G.O:** Mój własny sposób na żeglugę…
 
 #### Przebudzenie: Wbity Harpun
 
@@ -64,6 +70,11 @@ jeżeli szansa wygranej Walki jest korzystna lub lepsza, Moc Walce +2. jeżeli s
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Ishmael*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zanim pochłonie mnie rozkosz…
+- **Erozja E.G.O:** Hyhy! Owinąć to… i posiąść.
 
 #### Przebudzenie: Różowe Pożądanie
 
@@ -118,6 +129,11 @@ przy wygranej Walce nakłada 1 [Różowe wstążki]
 Standard
 
 *Wyłączny Sprzęt E.G.O Ishmael*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nie poprowadzę pana… ale mogę ciepło pana objąć.
+- **Erozja E.G.O:** Widzi pan? Jak się szamotałam, chcąc spłonąć razem ze światem…
 
 #### Przebudzenie: Gwiazda Płomiennego Kwiatu
 
@@ -175,6 +191,11 @@ Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Proszę bardzo… tędy!
+- **Erozja E.G.O:** To tędy… a, może tam?
+
 #### Przebudzenie: Capote
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -221,6 +242,11 @@ przy atakowaniu celu z HP niższym niż 30% Umiejętności Grzechu Gniewu zadaj�
 Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Ishmael*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Cała załoga, kurs na migoczące światła. Fale… roztrzaskają wszystko.
+- **Erozja E.G.O:** Do morza, do morza. Porzucić statek, wszyscy w dół. Tam, w tę lśniącą głębię!
 
 #### Przebudzenie: Ślepa Obsesja
 
@@ -277,6 +303,11 @@ na koniec tury nakłada 5 Zatonięcia na 1 innego sojusznika z najniższym HP, a
 Walpurgisnacht - III
 
 *Wyłączny Sprzęt E.G.O Ishmael*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No właśnie. Proszę siedzieć spokojnie. Pokaleczone mięso… jest niesmaczne.
+- **Erozja E.G.O:** Podejrzewałeś mnie, tak…? Kto chowa w sercu takie podłe myśli…!
 
 #### Przebudzenie: Trzepot Skrzydeł
 
@@ -358,6 +389,11 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Gospodarz wydał polecenie. Mam pana… uprzątnąć.
+- **Erozja E.G.O:** Sprzątaniu nie ma końca… Ty! Ciągle brudzisz w rezydencji!
+
 #### Przebudzenie: Minione Dni
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -436,6 +472,11 @@ Season 5: Oblivion [Miracle in District 20 BokGak]
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Potwór? Co pan… chyba się panu przywidziało. Haa. …Nikt nie widział, prawda?
+- **Erozja E.G.O:** Ciekawość to zło… Jak jest jej za dużo, pożera cię ciemność!
+
 #### Przebudzenie: Świąteczny Koszmar
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -513,6 +554,11 @@ Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Niezmierzone, bezkresne. Jeśli. Utwierdziłeś. Wiarę. Nie trzeba było żywić głupich wątpliwości!
+- **Erozja E.G.O:** Odciąć wątpliwości. Wyryć wiarę. Po prostu ślepo… módl się.
+
 #### Przebudzenie: Śmiertelna Stonoga
 
 | Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -570,6 +616,11 @@ za każdym razem, gdy ta jednostka nakłada Siłę [Zatonięcie], Licznik [Zaton
 Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Ishmael*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Proszę nie odwracać wzroku. Fala na pewno… dosięgnie pana, wyschniętego na wiór!
+- **Erozja E.G.O:** Wynurz się z długiej, długiej ciemności i ze splątanym koszmarem - do swego morza!
 
 #### Przebudzenie: Elegia Fal
 
@@ -681,34 +732,11 @@ Moneta 4: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 
 *Wyłączny Sprzęt E.G.O Ishmael*
 
-## Kwestie E.G.O
+*Kwestie bojowe tej karty:*
 
-- **Aktywacja E.G.O:** Ten drań… na pewno wciąż żyje.
-- **Aktywacja E.G.O:** Mój własny sposób na żeglugę…
-- **Aktywacja E.G.O:** Zanim pochłonie mnie rozkosz…
-- **Aktywacja E.G.O:** Nie poprowadzę pana… ale mogę ciepło pana objąć.
-- **Aktywacja E.G.O:** Proszę bardzo… tędy!
-- **Aktywacja E.G.O:** Cała załoga, kurs na migoczące światła. Fale… roztrzaskają wszystko.
-- **Aktywacja E.G.O:** No właśnie. Proszę siedzieć spokojnie. Pokaleczone mięso… jest niesmaczne.
-- **Aktywacja E.G.O:** Gospodarz wydał polecenie. Mam pana… uprzątnąć.
-- **Aktywacja E.G.O:** Potwór? Co pan… chyba się panu przywidziało. Haa. …Nikt nie widział, prawda?
-- **Aktywacja E.G.O:** Niezmierzone, bezkresne. Jeśli. Utwierdziłeś. Wiarę. Nie trzeba było żywić głupich wątpliwości!
-- **Aktywacja E.G.O:** Proszę nie odwracać wzroku. Fala na pewno… dosięgnie pana, wyschniętego na wiór!
 - **Aktywacja E.G.O:** Skoro nie ma ani jednej chmury, która przyjęłaby tę skażoną krew… Grzechy, które przenikają do szpiku, czule zbiorę tymi dłońmi i wyleję tam, dokąd powinny trafić.
 - **Aktywacja E.G.O:** Skoro nie ma ani jednej chmury, która przyjęłaby tę skażoną krew…
 - **Aktywacja E.G.O:** Grzechy, które przenikają do szpiku, czule zbiorę tymi dłońmi i wyleję tam, dokąd powinny trafić.
-- **Korozja E.G.O:** Hyhy! Owinąć to… i posiąść.
-- **Korozja E.G.O:** Widzi pan? Jak się szamotałam, chcąc spłonąć razem ze światem…
-- **Korozja E.G.O:** To tędy… a, może tam?
-- **Korozja E.G.O:** Do morza, do morza. Porzucić statek, wszyscy w dół. Tam, w tę lśniącą głębię!
-- **Korozja E.G.O:** Do morza, do morza. Porzucić statek, wszyscy w dół. Tam, w tę lśniącą głębię!
-- **Korozja E.G.O:** Podejrzewałeś mnie, tak…? Kto chowa w sercu takie podłe myśli…!
-- **Korozja E.G.O:** Sprzątaniu nie ma końca… Ty! Ciągle brudzisz w rezydencji!
-- **Korozja E.G.O:** Ciekawość to zło… Jak jest jej za dużo, pożera cię ciemność!
-- **Korozja E.G.O:** Odciąć wątpliwości. Wyryć wiarę. Po prostu ślepo… módl się.
-- **Korozja E.G.O:** Wynurz się z długiej, długiej ciemności i ze splątanym koszmarem - do swego morza!
-- **Korozja E.G.O:** Choć chętnie splamiłam to ciało,
-- **Korozja E.G.O:** tak bezkresne niebo nie daje mi choćby miejsca, by spocząć.
-- **Korozja E.G.O:** Nie pozostaje mi nic innego, jak zgarnąć wszystkie grzechy, które nie zdołają się wznieść, i spaść razem z nimi…
-- **Aktywacja E.G.O:** Mój statek trochę pobuja, więc trzymajcie się mocno!
-- **Aktywacja E.G.O:** Pragnę płynąć tam, dokąd sama chcę.
+- **Erozja E.G.O:** Choć chętnie splamiłam to ciało,
+- **Erozja E.G.O:** tak bezkresne niebo nie daje mi choćby miejsca, by spocząć.
+- **Erozja E.G.O:** Nie pozostaje mi nic innego, jak zgarnąć wszystkie grzechy, które nie zdołają się wznieść, i spaść razem z nimi…

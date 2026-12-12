@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -35,6 +36,12 @@
 Standard
 
 *Podstawowe E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nawet piekielne ognie gasną w końcu, gdy je zmyć.
+- **Aktywacja E.G.O:** Zajrzyjmy do świata złudzeń.
+- **Aktywacja E.G.O:** Choćby i daremne było zmywać wszelką nietrwałość i obojętność… chętnie rzucę się w ten burzliwy świat.
 
 #### Przebudzenie: Kraina Złudzeń
 
@@ -74,6 +81,11 @@ Początek walki: sojusznik z najniższym SP odzyskuje SP równe najwyższemu Abs
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ścisnę cię tylko tyle, ile trzeba.
+- **Erozja E.G.O:** Razem, stuk… stuk…
 
 #### Przebudzenie: Różowe Pożądanie
 
@@ -128,6 +140,11 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Żeby przejść do następnego świata… hop! O, tutaj!
+- **Erozja E.G.O:** Przecież wcale… nie muszę tam być… Hi, hi.
+
 #### Przebudzenie: Rozdzieracz Wymiarów
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -177,6 +194,11 @@ przy spadku HP do 0 zużywa wszystkie Liczniki [Ładunek], lecąc HP proporcjona
 Season 2: Reminiscence [S.E.A]
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No i proszę~ Przemiana zakończona! Hm, pełna ładownia!
+- **Erozja E.G.O:** Mewy… ciągle słyszę krzyk mew…!
 
 #### Przebudzenie: Soda
 
@@ -230,6 +252,11 @@ rosnąca wartość resetuje się na początku fali
 Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Będzie mocno szczypać~ Jak raz zatnie, to z rany już nie zejdzie.
+- **Erozja E.G.O:** Wchłonąć brud… i zrobić z niego użytek.
 
 #### Przebudzenie: Wrząca Korozja
 
@@ -286,6 +313,11 @@ przy trafieniu tej jednostki jeżeli HP niższe niż 50% Maks. HP nakłada 1 [Ro
 Standard
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Serce wstrząśnięte smutkiem pęka… o, tak.
+- **Erozja E.G.O:** Płaczmy razem… aż ciała nam pękną.
 
 #### Przebudzenie: Głuche Zawodzenie
 
@@ -348,6 +380,11 @@ przy wywołaniu [Wybuch Drżenia] na wrogu Umiejętnością tej jednostki nakła
 Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Wystarczy pobiec z prądem~ No proszę, tu się schowałeś?
+- **Erozja E.G.O:** Ha, ha! Mam cię~! Tak to się kończy, gdy ktoś nie zna swojego miejsca i ucieka.
 
 #### Przebudzenie: Pętla
 
@@ -427,6 +464,12 @@ jeżeli [Rozerwanie] lub [Krwawienie] pokonuje wroga lub sojusznika, nakłada 2 
 Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Z pokorą przyjmuję winę i karę, jaką słusznie wymierzasz memu ciału.
+- **Aktywacja E.G.O:** Zadumą przesłonię czyste niebo; ofiarując to jedno ciało, wyleję na ziemię całą krew.
+- **Erozja E.G.O:** Skoro splugawione ciało nie ma nawet nieba, do którego mogłoby wstąpić… Wszystko, co zwą złem! Pozostańmy razem na wieki!
 
 #### Przebudzenie: Łzy Skażonej Krwi - Początek [汚血泣淚 - 始]
 
@@ -564,6 +607,12 @@ Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Mdłe światło lampy rozlało się po starannie złożonym papierze; jedna kreska wiersza została smokiem na pustym kamieniu do tuszu.
+- **Erozja E.G.O:** Jeden oddech burzy błękitny nieboskłon.
+- **Erozja E.G.O:** Zlany w jedno pogłos niech uderzy w wieczorny dzwon!
+
 #### Przebudzenie: Wolę Być Sobą
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -668,6 +717,14 @@ Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem. Aaa… Aaach…!
+- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem.
+- **Aktywacja E.G.O:** Aaa…
+- **Aktywacja E.G.O:** Aaach…!
+- **Erozja E.G.O:** Nie! Nie! Nie! Nie zbliżaj się, nie wyciągaj do mnie ręki!!
+
 #### Przebudzenie: Odrzucenie
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -746,6 +803,17 @@ Koniec tury: jeżeli ta jednostka nie była trafiona w tej turze, odzyskuje 4 SP
 Walpurgisnacht - X
 
 *Wyłączny Sprzęt E.G.O Hong Lu*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami… zna chyba żal głębszy niż wszystko inne… bo nie został nikt, z kim dzieliłby smutek…
+- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami…
+- **Aktywacja E.G.O:** zna chyba żal głębszy niż wszystko inne…
+- **Aktywacja E.G.O:** bo nie został nikt, z kim dzieliłby smutek…
+- **Aktywacja E.G.O:** Wezmę na siebie część twojego smutku…
+- **Aktywacja E.G.O:** zwiążę go wytartymi przysięgami…
+- **Aktywacja E.G.O:** niech zatonie w najgłębszym zakątku serca…
+- **Erozja E.G.O:** Niedotrzymane przysięgi… i wytarta duma… niech zakrzepną i znikną.
 
 #### Przebudzenie: Miecz Hartowany Łzami
 
@@ -899,41 +967,3 @@ przy śmierci sojusznika zyskuje 1 [Miecz Hartowany Łzami] (1 raz na turę)
 przy pokonaniu sojusznika posiadającego [Ochrona Rycerza] zyskuje 1 [Miecz Hartowany Łzami] (1 raz na turę)  
   
 Poziom Ataku +1 i Poziom Obrony -1 za każdych 2 pokonanych sojuszników (maks. 5)
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** Zajrzyjmy do świata złudzeń.
-- **Aktywacja E.G.O:** Choćby i daremne było zmywać wszelką nietrwałość i obojętność… chętnie rzucę się w ten burzliwy świat.
-- **Aktywacja E.G.O:** Ścisnę cię tylko tyle, ile trzeba.
-- **Aktywacja E.G.O:** Żeby przejść do następnego świata… hop! O, tutaj!
-- **Aktywacja E.G.O:** No i proszę~ Przemiana zakończona! Hm, pełna ładownia!
-- **Aktywacja E.G.O:** Będzie mocno szczypać~ Jak raz zatnie, to z rany już nie zejdzie.
-- **Aktywacja E.G.O:** Serce wstrząśnięte smutkiem pęka… o, tak.
-- **Aktywacja E.G.O:** Wystarczy pobiec z prądem~ No proszę, tu się schowałeś?
-- **Aktywacja E.G.O:** Z pokorą przyjmuję winę i karę, jaką słusznie wymierzasz memu ciału.
-- **Aktywacja E.G.O:** Zadumą przesłonię czyste niebo; ofiarując to jedno ciało, wyleję na ziemię całą krew.
-- **Aktywacja E.G.O:** Mdłe światło lampy rozlało się po starannie złożonym papierze; jedna kreska wiersza została smokiem na pustym kamieniu do tuszu.
-- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem. Aaa… Aaach…!
-- **Aktywacja E.G.O:** I ty kiedyś zatęsknisz. Za naszym światem.
-- **Aktywacja E.G.O:** Aaa…
-- **Aktywacja E.G.O:** Aaa…
-- **Aktywacja E.G.O:** Aaach…!
-- **Aktywacja E.G.O:** Aaach…!
-- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami… zna chyba żal głębszy niż wszystko inne… bo nie został nikt, z kim dzieliłby smutek…
-- **Aktywacja E.G.O:** Ten miecz, hartowany niedotrzymanymi przysięgami…
-- **Aktywacja E.G.O:** zna chyba żal głębszy niż wszystko inne…
-- **Aktywacja E.G.O:** bo nie został nikt, z kim dzieliłby smutek…
-- **Aktywacja E.G.O:** Wezmę na siebie część twojego smutku…
-- **Aktywacja E.G.O:** zwiążę go wytartymi przysięgami…
-- **Aktywacja E.G.O:** niech zatonie w najgłębszym zakątku serca…
-- **Korozja E.G.O:** Razem, stuk… stuk…
-- **Korozja E.G.O:** Przecież wcale… nie muszę tam być… Hi, hi.
-- **Korozja E.G.O:** Mewy… ciągle słyszę krzyk mew…!
-- **Korozja E.G.O:** Wchłonąć brud… i zrobić z niego użytek.
-- **Korozja E.G.O:** Płaczmy razem… aż ciała nam pękną.
-- **Korozja E.G.O:** Ha, ha! Mam cię~! Tak to się kończy, gdy ktoś nie zna swojego miejsca i ucieka.
-- **Korozja E.G.O:** Skoro splugawione ciało nie ma nawet nieba, do którego mogłoby wstąpić… Wszystko, co zwą złem! Pozostańmy razem na wieki!
-- **Korozja E.G.O:** Jeden oddech burzy błękitny nieboskłon.
-- **Korozja E.G.O:** Zlany w jedno pogłos niech uderzy w wieczorny dzwon!
-- **Korozja E.G.O:** Nie! Nie! Nie! Nie zbliżaj się, nie wyciągaj do mnie ręki!!
-- **Korozja E.G.O:** Niedotrzymane przysięgi… i wytarta duma… niech zakrzepną i znikną.

@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -36,6 +37,10 @@ Standard
 
 *Podstawowe E.G.O Faust*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Faust zna wszystkie wyniki.
+
 #### Przebudzenie: Emiter Wyobrażeń
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -57,6 +62,11 @@ Jeżeli wróg zostaje Przełamany podczas ataku tej jednostki, nakłada +2 [Wyda
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Faust*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ta bitwa zakończy się zwycięstwem.
+- **Erozja E.G.O:** Choćbym miała zwrócić wszystko…
 
 #### Przebudzenie: Wodny Pęcherz
 
@@ -106,6 +116,11 @@ Na początku tury nakłada 2 [Ochrona] na sojusznika z najniższym HP (wliczają
 Standard
 
 *Wyłączny Sprzęt E.G.O Faust*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Aż do najgłębszego… zakątka serca… niech się wbije…
+- **Erozja E.G.O:** Chodź tu… przytulę cię mocno…
 
 #### Przebudzenie: Gwóźdź Klątwy
 
@@ -162,6 +177,10 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Faust*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ładunek piorunowy: maksimum.
+
 #### Przebudzenie: Słup Telegraficzny
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -215,6 +234,11 @@ Umiejętności zużywają -2 Licznika [Ładunek].
 Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Faust*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zapis dobiegł końca. Pozostaje jedynie… cię wyzwolić.
+- **Erozja E.G.O:** Prawda, prawda jest tuż przede mną… Hihi, hihihi, hihi!!!
 
 #### Przebudzenie: 9:2
 
@@ -299,6 +323,11 @@ Przy użyciu Umiejętności Podstawowej Obżarstwa zyskuje 1 zasób E.G.O Obżar
 Season 4: Clear All Cathy [Timekilling Time]
 
 *Wyłączny Sprzęt E.G.O Faust*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Jak też pan mnie widzi? Czy odpowiedź kryje się w sprężynie czasu?
+- **Erozja E.G.O:** Właśnie tak. Bezruch. W zatrzymanym czasie. Na wieki.
 
 #### Przebudzenie: Wieczność
 
@@ -387,6 +416,11 @@ Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Faust*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zgodnie z opowieścią, która została już spisana. Proszę dać się pochwycić, jak nakazuje logika.
+- **Erozja E.G.O:** Precz ode mnie…! Jabłko… gdzie schowałeś jabłko?
+
 #### Przebudzenie: Pętla
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -460,6 +494,11 @@ Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Faust*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Pamięta pan chwilę, gdy po raz pierwszy mógł pan swobodnie odetchnąć? Dla mnie… to właśnie teraz.
+- **Erozja E.G.O:** Proszę wziąć głęboki wdech… Bo będzie to ostatni oddech.
+
 #### Przebudzenie: Ból w Piersi
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -526,6 +565,11 @@ Koniec tury: leczy (najwyższy Rezonans) sojuszników o ([Nebulizer α] Stos)% H
 Collaboration - Limited
 
 *Wyłączny Sprzęt E.G.O Faust*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Daleka podróż. W epoce, która się nie zatrzymuje, szukajcie nadziei i przyszłości. Odpowiedź znajdźcie sami.
+- **Erozja E.G.O:** Wykonać rozkaz Meltdown. Idźcie po prochu, ściskając samotność, ku dalekiej, ledwie widocznej przyszłości.
 
 #### Przebudzenie: Rozkaz: Stopienie
 
@@ -623,6 +667,16 @@ Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up BokGak]
 
 *Wyłączny Sprzęt E.G.O Faust*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nie mogę zabrać pana w tę gromadę gwiazd haftowaną płomieniem… ale mogę pana objąć i uczynić gwiezdnym światłem.
+- **Aktywacja E.G.O:** Nie mogę zabrać pana w tę gromadę gwiazd haftowaną płomieniem…
+- **Aktywacja E.G.O:** ale mogę pana objąć i uczynić gwiezdnym światłem.
+- **Erozja E.G.O:** Aż dosięgniemy migotania, raz za razem…! Razem zapłoniemy.
+- **Erozja E.G.O:** Aż dosięgniemy migotania,
+- **Erozja E.G.O:** raz za razem…!
+- **Erozja E.G.O:** Razem zapłoniemy.
+
 #### Przebudzenie: Gwiazda Płomiennego Kwiatu
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -705,6 +759,15 @@ Po użyciu Umiejętności „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Zd
 Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Faust*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Albowiem wycelowane nieszczęście zawsze w końcu dogoni. Człowiek przepadnie, pozostanie tylko szarość popiołu.
+- **Aktywacja E.G.O:** Albowiem wycelowane nieszczęście zawsze w końcu dogoni. Człowiek przepadnie,
+- **Aktywacja E.G.O:** pozostanie tylko szarość popiołu.
+- **Erozja E.G.O:** Niezliczone spojrzenia i niezliczone kule. Kurek sam porusza się dwadzieścia cztery razy…
+- **Erozja E.G.O:** Bez wytchnienia, w cieniu,
+- **Erozja E.G.O:** niech lunie jak deszcz.
 
 #### Przebudzenie: Dziura (le trou)
 
@@ -868,35 +931,3 @@ Maksymalny limit Liczników [Ładunek] +5
 Jeżeli ta jednostka zyskuje Liczniki [Ładunek] ponad swój maksymalny limit, losowo zyskuje Siłę lub Licznik [Oddech] równy nadwyżce Liczników [Ładunek] (maks. 6 Liczników [Ładunek] na turę)
 
 *Dziury nie powstaje przebicie; powstaje ona z braku. Dziura pragnie być wypełniona, lecz z jej wnętrza jedynie się wylewa.*
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** Faust zna wszystkie wyniki.
-- **Aktywacja E.G.O:** Ta bitwa zakończy się zwycięstwem.
-- **Aktywacja E.G.O:** Aż do najgłębszego… zakątka serca… niech się wbije…
-- **Aktywacja E.G.O:** Ładunek piorunowy: maksimum.
-- **Aktywacja E.G.O:** Zapis dobiegł końca. Pozostaje jedynie… cię wyzwolić.
-- **Aktywacja E.G.O:** Jak też pan mnie widzi? Czy odpowiedź kryje się w sprężynie czasu?
-- **Aktywacja E.G.O:** Zgodnie z opowieścią, która została już spisana. Proszę dać się pochwycić, jak nakazuje logika.
-- **Aktywacja E.G.O:** Pamięta pan chwilę, gdy po raz pierwszy mógł pan swobodnie odetchnąć? Dla mnie… to właśnie teraz.
-- **Aktywacja E.G.O:** Daleka podróż. W epoce, która się nie zatrzymuje, szukajcie nadziei i przyszłości. Odpowiedź znajdźcie sami.
-- **Aktywacja E.G.O:** Nie mogę zabrać pana w tę gromadę gwiazd haftowaną płomieniem… ale mogę pana objąć i uczynić gwiezdnym światłem.
-- **Aktywacja E.G.O:** Nie mogę zabrać pana w tę gromadę gwiazd haftowaną płomieniem…
-- **Aktywacja E.G.O:** ale mogę pana objąć i uczynić gwiezdnym światłem.
-- **Aktywacja E.G.O:** Albowiem wycelowane nieszczęście zawsze w końcu dogoni. Człowiek przepadnie, pozostanie tylko szarość popiołu.
-- **Aktywacja E.G.O:** Albowiem wycelowane nieszczęście zawsze w końcu dogoni. Człowiek przepadnie,
-- **Aktywacja E.G.O:** pozostanie tylko szarość popiołu.
-- **Korozja E.G.O:** Choćbym miała zwrócić wszystko…
-- **Korozja E.G.O:** Chodź tu… przytulę cię mocno…
-- **Korozja E.G.O:** Prawda, prawda jest tuż przede mną… Hihi, hihihi, hihi!!!
-- **Korozja E.G.O:** Właśnie tak. Bezruch. W zatrzymanym czasie. Na wieki.
-- **Korozja E.G.O:** Precz ode mnie…! Jabłko… gdzie schowałeś jabłko?
-- **Korozja E.G.O:** Proszę wziąć głęboki wdech… Bo będzie to ostatni oddech.
-- **Korozja E.G.O:** Wykonać rozkaz Meltdown. Idźcie po prochu, ściskając samotność, ku dalekiej, ledwie widocznej przyszłości.
-- **Korozja E.G.O:** Aż dosięgniemy migotania, raz za razem…! Razem zapłoniemy.
-- **Korozja E.G.O:** Aż dosięgniemy migotania,
-- **Korozja E.G.O:** raz za razem…!
-- **Korozja E.G.O:** Razem zapłoniemy.
-- **Korozja E.G.O:** Niezliczone spojrzenia i niezliczone kule. Kurek sam porusza się dwadzieścia cztery razy…
-- **Korozja E.G.O:** Bez wytchnienia, w cieniu,
-- **Korozja E.G.O:** niech lunie jak deszcz.

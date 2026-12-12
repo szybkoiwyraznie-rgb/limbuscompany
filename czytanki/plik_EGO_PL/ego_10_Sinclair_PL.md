@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -33,6 +34,10 @@
 Standard
 
 *Podstawowy Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Gdybym mógł odciąć to własnymi rękami…
 
 #### Przebudzenie: Gałąź Drzewa Poznania
 
@@ -60,6 +65,11 @@ przy trafieniu Monetą inną stroną niż poprzednia Moneta tej samej Umiejętno
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zmiażdżę cię…
+- **Erozja E.G.O:** I ty stań się żywą ofiarą.
 
 #### Przebudzenie: Nadchodzący Dzień
 
@@ -111,6 +121,11 @@ po pokonaniu wroga Umiejętnością Ataku lub Kontry, zyskuje 5 zasobów E.G.O o
 Season 1: Orientation [Hell's Chicken]
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Oto o-ostateczny…! Uch, uaaa…
+- **Erozja E.G.O:** Uff… trawienie… zakończone…
 
 #### Przebudzenie: Dożywotni Gulasz
 
@@ -215,6 +230,11 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Sinclair*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zetnę pana… razem z drzewami.
+- **Erozja E.G.O:** Wchodząc do lasu… trzeba było uważać!
+
 #### Przebudzenie: Latarnia
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -265,6 +285,11 @@ po pokonaniu wroga atakującego tę jednostkę jako cel główny, na początku w
 Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Tu jest też zapisana twoja słabość… O, tutaj!
+- **Erozja E.G.O:** Zguba, zagłada, zguba…! @#()*!%&#@&(!*)
 
 #### Przebudzenie: 9:2
 
@@ -321,6 +346,10 @@ po pokonaniu wroga Umiejętnością Żądzy, zyskuje 5 zasobów E.G.O Żądzy
 Standard
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Gdybym mógł zebrać cały smutek i wszystkie łzy, i wypłakać je za nich…
 
 #### Przebudzenie: Głuche Zawodzenie
 
@@ -387,6 +416,11 @@ gdy na tej jednostce działa [Pękająca Bańka], dodatkowo zyskuje 1 [Ochrona]
 Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Niech pan też da się przebić. I poczuje, jak to jest, gdy ktoś rzuca na pana klątwę…
+- **Erozja E.G.O:** Rozdarłem! To teraz trzeba zszyć! Hi, hi… Chodź tu!
 
 #### Przebudzenie: Gwóźdź Klątwy
 
@@ -459,6 +493,11 @@ Początek walki: jeżeli ta jednostka ma nałożony negatywny efekt, zyskuje 1 [
 Season 6: Zàng Huā Yín
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Choć do nieba już nie wstąpię… żeby pana objąć - w dół, bez końca.
+- **Erozja E.G.O:** Za pańskie grzechy… ta ziemia nie wymierzy kary. Proszę zamknąć oczy i przyjąć karę, jaką nakazało niebo.
 
 #### Przebudzenie: Łzy Skażonej Krwi [汚血泣淚]
 
@@ -550,6 +589,16 @@ Moneta 2: [Ponowne Użycie - Przy Trafieniu] zużywa całe własne HP, by zadawa
 Walpurgisnacht - VIII
 
 *Wyłączny Sprzęt E.G.O Sinclair*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Proszę chwilę wytrzymać, choć boli…! Zapewniam, nic nie tworzy tak wspaniałej muzyki jak człowiek… nic!
+- **Aktywacja E.G.O:** Proszę chwilę wytrzymać, choć boli…!
+- **Aktywacja E.G.O:** Zapewniam, nic nie tworzy tak wspaniałej muzyki jak człowiek… nic!
+- **Erozja E.G.O:** Bliżej, jeszcze trochę… Ha, ha, tak! Akord nonowy z tego krzyku! Najwspanialsza… harmonia.
+- **Erozja E.G.O:** Bliżej, jeszcze trochę…
+- **Erozja E.G.O:** Ha, ha, tak! Akord nonowy z tego krzyku!
+- **Erozja E.G.O:** Najwspanialsza… harmonia.
 
 #### Przebudzenie: Harmony
 
@@ -682,27 +731,3 @@ po pokonaniu celu ta jednostka odzyskuje 5% HP i 5 SP (1 raz na turę)
 - jeżeli cel został pokonany Umiejętnością E.G.O „Harmony”, ten efekt leczy podwójną ilość  
   
 na koniec tury, jeżeli ta jednostka straciła SP w tej turze, odzyskuje (4 + suma Siły [Oparzenie] i [Krwawienie] wszystkich wrogów / 10) SP (maks. 10, zaokrąglone w dół)
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** Gdybym mógł odciąć to własnymi rękami…
-- **Aktywacja E.G.O:** Zmiażdżę cię…
-- **Aktywacja E.G.O:** Oto o-ostateczny…! Uch, uaaa…
-- **Aktywacja E.G.O:** Zetnę pana… razem z drzewami.
-- **Aktywacja E.G.O:** Tu jest też zapisana twoja słabość… O, tutaj!
-- **Aktywacja E.G.O:** Gdybym mógł zebrać cały smutek i wszystkie łzy, i wypłakać je za nich…
-- **Aktywacja E.G.O:** Niech pan też da się przebić. I poczuje, jak to jest, gdy ktoś rzuca na pana klątwę…
-- **Aktywacja E.G.O:** Choć do nieba już nie wstąpię… żeby pana objąć - w dół, bez końca.
-- **Aktywacja E.G.O:** Proszę chwilę wytrzymać, choć boli…! Zapewniam, nic nie tworzy tak wspaniałej muzyki jak człowiek… nic!
-- **Aktywacja E.G.O:** Proszę chwilę wytrzymać, choć boli…!
-- **Aktywacja E.G.O:** Zapewniam, nic nie tworzy tak wspaniałej muzyki jak człowiek… nic!
-- **Korozja E.G.O:** I ty stań się żywą ofiarą.
-- **Korozja E.G.O:** Uff… trawienie… zakończone…
-- **Korozja E.G.O:** Wchodząc do lasu… trzeba było uważać!
-- **Korozja E.G.O:** Zguba, zagłada, zguba…! @#()*!%&#@&(!*)
-- **Korozja E.G.O:** Rozdarłem! To teraz trzeba zszyć! Hi, hi… Chodź tu!
-- **Korozja E.G.O:** Za pańskie grzechy… ta ziemia nie wymierzy kary. Proszę zamknąć oczy i przyjąć karę, jaką nakazało niebo.
-- **Korozja E.G.O:** Bliżej, jeszcze trochę… Ha, ha, tak! Akord nonowy z tego krzyku! Najwspanialsza… harmonia.
-- **Korozja E.G.O:** Bliżej, jeszcze trochę…
-- **Korozja E.G.O:** Ha, ha, tak! Akord nonowy z tego krzyku!
-- **Korozja E.G.O:** Najwspanialsza… harmonia.

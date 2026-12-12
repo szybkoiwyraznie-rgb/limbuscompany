@@ -44,6 +44,17 @@ from tools.static_data import StaticData
 
 ROOT = Path(__file__).resolve().parent.parent
 GAME = "Limbus Company"
+# battle_<kind>_<card>_<n>: the card is always the first 5–6 digits, the tail is the
+# variant of the line (``battle_awaken_20101_1``, ``battle_overdrive_20701_1-1``).
+VOICE_ID = re.compile(r"^battle_([a-z]+?)_(\d{5,6})(?:[-_].*)?$")
+VOICE_ORDER = {"awaken": 0, "upgrade": 1, "overdrive": 2, "erosion": 3, "special": 4}
+VOICE_LABELS = {
+    "awaken": "Aktywacja E.G.O",
+    "erosion": "Erozja E.G.O",
+    "upgrade": "Wyzwolenie E.G.O",
+    "overdrive": "E.G.O w szale",
+    "special": "Aktywacja E.G.O",
+}
 REQUIRE_LABELS = {
     "CheckAwakenLevel2": "przebudzenie E.G.O na poziomie 2",
     "CheckAwakenLevel3": "przebudzenie E.G.O na poziomie 3",
@@ -74,15 +85,35 @@ class Library:
         self.characters = texts.by_id("Characters")
         self.sins = {k: one_line(to_markdown(v.get("name"))) for k, v in texts.by_id("AttributeText").items()}
         self.ui = {k: one_line(to_markdown(v.get("content"))) for k, v in texts.by_id("BattleUIText").items()}
-        # E.G.O voice lines: EGOVoiceDig/Voice_EGO_<Name>_<char>.json, ids like
-        # battle_awaken_<card>_1 / battle_erosion_<card>_1.
-        self.voices: dict[int, list[dict]] = {}
+        # E.G.O voice lines: EGOVoiceDig/Voice_EGO_<Name>_<char>.json, one row per card
+        # and situation, keyed by ``battle_<kind>_<card>_<n>`` (E-127). The number after
+        # the card is the variant of the line, not the card (an earlier parse took it for
+        # the card id and lost every line but the „…_1” ones).
+        self.voices: dict[int, list[tuple[int, str, dict]]] = {}
+        self.voice_extra: dict[int, list[dict]] = {}
         for logical in texts.names():
-            match = re.match(r"EGOVoiceDig/Voice_EGO_\w+_(\d+)\.json$", logical)
-            if match:
-                self.voices.setdefault(int(match[1]), []).extend(texts.table(logical))
+            match = re.match(r"(?:[A-Z]{2}_)?EGOVoiceDig/Voice_EGO_(\w+)_(\d+)\.json$", logical)
+            if not match:
+                continue
+            character = int(match[2])
+            for row in texts.table(logical):
+                parsed = VOICE_ID.match(str(row.get("id", "")))
+                if not parsed:
+                    if character > 12:  # 999: enemy/anomaly lines without a card id
+                        self.voice_extra.setdefault(character, []).append(row)
+                    continue
+                kind, card = parsed[1], int(parsed[2])
+                if character > 12:
+                    # 998 = table shared with cutscenes: the lines of the story-only cards
+                    # live there, and the owning Sinner is the one encoded in the card id.
+                    owner = int(str(card)[1:3]) if len(str(card)) in (5, 6) else 0
+                    if not 1 <= owner <= 12:
+                        continue
+                else:
+                    owner = character
+                self.voices.setdefault(owner, []).append((self.display_card(card), kind, row))
         for group in self.voices.values():
-            group.sort(key=lambda row: str(row.get("id", "")))
+            group.sort(key=lambda item: (item[0], VOICE_ORDER.get(item[1], 9), str(item[2].get("id", ""))))
 
     def kw(self, text: object) -> str:
         return to_markdown(text, self.texts.keywords)
@@ -225,6 +256,7 @@ class Library:
         out += [f"### {name}", (season_label(self.ego_rows[card_id], self.season_titles, self.events) if card_id in self.ego_rows else "—"), ""]
         if subtitle:
             out += [f"*{subtitle}*", ""]
+        self.voice_block(card_id, out)
         # A skill belongs to a card when its id is the card id times 100 plus a suffix
         # (``20101`` → ``2010111``); prefix matching would also pull the skills of the
         # story-only card ``201011`` into the playable ``20101``.
@@ -256,18 +288,49 @@ class Library:
             if flavor:
                 out += [f"*{flavor.replace(chr(10), ' ')}*", ""]
 
-    def voice_section(self, character: int, out: list[str]) -> None:
-        lines = self.voices.get(character, [])
+    def display_card(self, card_id: int) -> int:
+        """Card a voice line shows under: a story-only card (``201011``) belongs to its base card."""
+        if len(str(card_id)) == 6:
+            base = card_id // 10
+            if len(str(base)) == 5:
+                return base
+        return card_id
+
+    def voice_block(self, card_id: int, out: list[str]) -> None:
+        """Battle lines of the card, right under its name (E-127).
+
+        The game ships a line per card *and* situation (``battle_awaken_<card>_1``,
+        ``battle_erosion_<card>_1``, older cards also ``battle_upgrade_``/``overdrive_``),
+        so the lines belong to the card and not to the end of the file.
+        """
+        lines = [(kind, row) for card, kind, row in self.voices.get(self.character, []) if card == card_id]
         if not lines:
             return
-        out += ["## Kwestie E.G.O", ""]
-        for line in lines:
+        seen: set[tuple[str, str]] = set()
+        out += ["*Kwestie bojowe tej karty:*", ""]
+        for kind, row in lines:
+            dlg = to_markdown(row.get("dlg")).replace("\n", " ")
+            if not dlg or (kind, dlg) in seen:
+                continue  # the game repeats one line under two ids („…_1”, „…_1-1”)
+            seen.add((kind, dlg))
+            label = VOICE_LABELS.get(kind) or one_line(to_markdown(row.get("desc"))) or "E.G.O"
+            out.append(f"- **{label}:** {dlg}")
+        out.append("")
+
+    def extra_voice_section(self, character: int, out: list[str]) -> None:
+        """Lines of the enemy/anomaly table (999) that carry no card id — kept, not dropped."""
+        lines = self.voice_extra.get(character, [])
+        if not lines:
+            return
+        out += ["## Kwestie E.G.O bez przypisania do karty", ""]
+        for line in sorted(lines, key=lambda row: str(row.get("id", ""))):
             dlg = to_markdown(line.get("dlg")).replace("\n", " ")
             if dlg:
                 out.append(f"- **{one_line(to_markdown(line.get('desc'))) or '—'}:** {dlg}")
         out.append("")
 
     def sinner_file(self, character: int, lang: str) -> tuple[str, str]:
+        self.character = character
         name = one_line(to_markdown(self.characters.get(str(character), {}).get("name"))) or f"Grzesznik {character}"
         ids = self.card_ids(character)
         out = [f"# {GAME} — {name}: E.G.O", "",
@@ -286,6 +349,10 @@ class Library:
                "- **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.",
                "- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, "
                "`Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.",
+               "- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel "
+               "`EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym "
+               "użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, "
+               "**E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.",
                "- **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.",
                "- Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.", ""]
         if ids:
@@ -299,7 +366,7 @@ class Library:
             out += ["", "## Karty", ""]
             for card_id in ids:
                 self.card(card_id, out)
-        self.voice_section(character, out)
+        self.extra_voice_section(character, out)
         text = "\n".join(out).rstrip() + "\n"
         # Gra dopisuje adnotacje po tokenach („[Motyl](Żyjącego)”); łamiemy
         # sąsiedztwo „](”, by markdown nie czytał tego jako linku.
@@ -321,7 +388,9 @@ def main(argv: list[str] | None = None) -> int:
     args.out.mkdir(parents=True, exist_ok=True)
     with Snapshot.open(args.snapshot) as snapshot:
         library = Library(static, Texts(snapshot, args.lang))
-        characters = sorted({int(str(card_id)[1:3]) for card_id in library.cards})
+        # Every Sinner gets a file, also one whose E.G.O table carries no voice lines.
+        characters = sorted({int(str(card_id)[1:3]) for card_id in library.cards}
+                            | {character for character in library.voices if 1 <= character <= 12})
         written = 0
         for character in characters:
             if args.only and character not in args.only:

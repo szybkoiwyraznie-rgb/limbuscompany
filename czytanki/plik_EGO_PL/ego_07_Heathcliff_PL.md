@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -33,6 +34,15 @@
 Standard
 
 *Podstawowe E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ty też… wylądujesz w tym worku!
+- **Aktywacja E.G.O:** Muszę… spotkać Catherine. A wszystko, co mi stanie na drodze…
+- **Aktywacja E.G.O:** Choćby wszyscy o tobie zapomnieli… odzyskam cię.
+- **E.G.O w szale:** Ciebie… i wszystko, co mnie deptało i w końcu oderwało mnie od Cathy…
+- **E.G.O w szale:** wpakuję do tego worka… i będę wlókł wszędzie, aż na koniec piekła…
+- **E.G.O w szale:** i będę walił z całej siły.
 
 #### Przebudzenie: Worek na Zwłoki
 
@@ -59,6 +69,10 @@ jeżeli inny sojusznik pokonuje wroga, na początku następnej tury zyskuje 1 [W
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Dobra, usmażę cię aż do bebechów!
 
 #### Przebudzenie: Słup Telegraficzny
 
@@ -110,6 +124,11 @@ przy pokonaniu wroga zyskuje (Absolutnego Rezonansu Zazdrości w tej turze / 2) 
 Season 2: Reminiscence
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Kha, ha, ha! Usmażę cię… razem z sercem!
+- **Erozja E.G.O:** Teraz ja cię pomęczę… Komu tu trzeba prądu, co?!
 
 #### Przebudzenie: AEDD
 
@@ -165,6 +184,11 @@ przy trafieniu przy HP niższym niż 40% najpierw zyskuje +1 Licznika [Ładunek]
 Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Raz, dwa. Z każdym drżeniem ziemi wspominaj swoją karmę.
+- **Erozja E.G.O:** Koło przemian obraca się raz. Przepadniesz w mgnieniu oka. Taki jest świat. A świat… to właśnie ja.
 
 #### Przebudzenie: Pustka jest formą
 
@@ -225,6 +249,11 @@ Season 3: Bon Voyage [Miracle in District 20]
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Ha, będzie z ciebie niezły prezent!
+- **Erozja E.G.O:** Szczęśliwe! Dzieci! Zasługują! Na prezenty!
+
 #### Przebudzenie: Holiday
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -273,6 +302,11 @@ gdy ta jednostka ma stan lub negatywny efekt, a główny cel ataku lub atakując
 Season 4: Clear All Cathy
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Oto ja, przykuty do tego tronu, by władać w samotności…
+- **Erozja E.G.O:** Te więzy to bandaże i kajdany… Kiedy ty mnie wreszcie puścisz?!!
 
 #### Przebudzenie: Więzy
 
@@ -347,6 +381,11 @@ Moneta 1: [Przy Trafieniu] wyzwala [Wybuch Drżenia]
 Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Uciekaj, ile chcesz, na nic to. Rozproszone kule i tak efektownie rozwalą ci łeb, gdziekolwiek będziesz.
+- **Erozja E.G.O:** Jedna kula to za mało… Aż huk wystrzałów i dym pogrzebią wszystkie wspomnienia…!
 
 #### Przebudzenie: Złowieszcza Kula
 
@@ -433,6 +472,11 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Wcale nie straciłem równowagi. Przechyliłem się, żeby mocniej przywalić!
+- **Erozja E.G.O:** Mogłeś mi pomóc… zanim się tak rozsypałem…!
+
 #### Przebudzenie: Przechylona Bezwładność
 
 | Ulepszenie | Grzech   | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -518,6 +562,11 @@ Moneta 2: [Przy Trafieniu] wyzwala [Wybuch Drżenia]. zmniejsza Licznik [Drżeni
 Season 7: Kumo no ito · oti on akA
 
 *Wyłączny Sprzęt E.G.O Heathcliffa*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Chwila, stój. Ty… zostawiłeś pamiątkę, nie? Nie ruszaj się… zaraz ci wsadzę pamiątkę z wycieczki!!!
+- **Erozja E.G.O:** Czy wycieczka po miasteczku przypadła panu… ci do gustu?! Do widzenia, żegnaj. Żegnaj. Żegnaj żegnaj żegnaj żegnaj… Spadaj!!!
 
 #### Przebudzenie: Zameldowanie
 
@@ -611,27 +660,3 @@ Moneta 3: [Przy Zabiciu] zyskuje +2 Licznika [Ładunek]
 
 przy trafieniu wroga Umiejętnością nakładającą Siłę [Oparzenie] lub Szczególne Oparzenie albo Umiejętnością Grzechu Zazdrości, nakłada dodatkowo Siłę [Oparzenie] równą połowie liczby Monet tej Umiejętności na cel  
 (zaokrąglone w górę, 3 razy na turę)
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** Ty też… wylądujesz w tym worku!
-- **Aktywacja E.G.O:** Muszę… spotkać Catherine. A wszystko, co mi stanie na drodze…
-- **Aktywacja E.G.O:** Choćby wszyscy o tobie zapomnieli… odzyskam cię.
-- **Aktywacja E.G.O:** Dobra, usmażę cię aż do bebechów!
-- **Aktywacja E.G.O:** Kha, ha, ha! Usmażę cię… razem z sercem!
-- **Aktywacja E.G.O:** Raz, dwa. Z każdym drżeniem ziemi wspominaj swoją karmę.
-- **Aktywacja E.G.O:** Ha, będzie z ciebie niezły prezent!
-- **Aktywacja E.G.O:** Oto ja, przykuty do tego tronu, by władać w samotności…
-- **Aktywacja E.G.O:** Uciekaj, ile chcesz, na nic to. Rozproszone kule i tak efektownie rozwalą ci łeb, gdziekolwiek będziesz.
-- **Aktywacja E.G.O:** Wcale nie straciłem równowagi. Przechyliłem się, żeby mocniej przywalić!
-- **Aktywacja E.G.O:** Chwila, stój. Ty… zostawiłeś pamiątkę, nie? Nie ruszaj się… zaraz ci wsadzę pamiątkę z wycieczki!!!
-- **Korozja E.G.O:** Teraz ja cię pomęczę… Komu tu trzeba prądu, co?!
-- **Korozja E.G.O:** Koło przemian obraca się raz. Przepadniesz w mgnieniu oka. Taki jest świat. A świat… to właśnie ja.
-- **Korozja E.G.O:** Szczęśliwe! Dzieci! Zasługują! Na prezenty!
-- **Korozja E.G.O:** Te więzy to bandaże i kajdany… Kiedy ty mnie wreszcie puścisz?!!
-- **Korozja E.G.O:** Jedna kula to za mało… Aż huk wystrzałów i dym pogrzebią wszystkie wspomnienia…!
-- **Korozja E.G.O:** Mogłeś mi pomóc… zanim się tak rozsypałem…!
-- **Korozja E.G.O:** Czy wycieczka po miasteczku przypadła panu… ci do gustu?! Do widzenia, żegnaj. Żegnaj. Żegnaj żegnaj żegnaj żegnaj… Spadaj!!!
-- **Aktywacja E.G.O w szale:** Ciebie… i wszystko, co mnie deptało i w końcu oderwało mnie od Cathy…
-- **Aktywacja E.G.O w szale:** wpakuję do tego worka… i będę wlókł wszędzie, aż na koniec piekła…
-- **Aktywacja E.G.O w szale:** i będę walił z całej siły.

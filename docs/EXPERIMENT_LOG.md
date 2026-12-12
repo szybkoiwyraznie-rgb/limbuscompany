@@ -3259,6 +3259,41 @@ ignorowanym `google_drive/stan_pracy/` (D-12), nie w Gicie.
 - **Wydanie:** Czytanki PL **v50** — `dist/LCB_Czytanki_PL_2026-12-12_v50.zip`,
   `3 118 476` B, SHA-256 `94d5d86e…26ca`, 112 plików MD w 6 seriach (wobec v49
   zmienia się tylko seria `plik_EGO_PL`); ZIP na Dysku w folderze kanału jako
-  `LCB_Czytanki_PL_2026-12-12_v50.zip` (`1PHhoXowF1VZIIuAnnPu8EENdNB7IP86c`).
+  `LCB_Czytanki_PL_2026-12-12_v50.zip`.
 - **Ograniczenie:** wersji gry (`27283367`) i patcha (v52) nie zmieniono —
   zmiana dotyczy wyłącznie Czytanek.
+
+## E-127 · 2026-12-12 · Plik E.G.O: kwestie bojowe pod kartą, z przypisaniem do Grzesznika (korekta właściciela po E-126)
+
+- **Pytanie właściciela:** kwestie E.G.O mają stać **przy karcie** („że dany
+  Grzesznik mówi to i to”), a nie w jednym bloku na końcu pliku — poprzednia
+  wersja (zbiorcza sekcja `## Kwestie E.G.O`) została odrzucona.
+- **Dane:** `EGOVoiceDig/Voice_EGO_<Grzesznik>_<1..12>.json` + `Common_998.json`
+  + `Enemy_999.json`; 14 plików, 389 wierszy KR / 388 EN. Id wiersza to
+  `battle_<sytuacja>_<karta>_<wariant>` (sytuacje: `awaken` 184, `erosion` 144,
+  `upgrade` 2, `overdrive` 3, rzadkie `entry`/`sacrifice`/`order`/`ak`/`selection`).
+- **Przyczyna błędu pierwszej wersji:** parser brał liczbę **po** id karty za id
+  karty (`battle_awaken_20101_1` → 201011), więc prawie każda linia trafiała
+  poza katalog kart i spadała do sekcji zbiorczej. Id karty to stała szerokość
+  **5–6 cyfr**, a wszystko po niej (`_1`, `_1-1`, `_3-01`) to wariant kwestii —
+  jedno wyrażenie `^battle_([a-z]+?)_(\d{5,6})(?:[-_].*)?$`.
+- **Zmiana:** `tools/build_ego.py` — `self.voices[grzesznik] = [(karta, sytuacja,
+  wiersz)]`; blok `*Kwestie bojowe tej karty:*` z etykietami **Aktywacja E.G.O** /
+  **Erozja E.G.O** / **Wyzwolenie E.G.O** / **E.G.O w szale**, wstawiany pod
+  nazwą i podtytułem karty (przed Przebudzeniem); scalanie identycznego tekstu
+  pod dwoma wariantami („…_1” i „…_1-1”); karty 6-cyfrowe (`Egos-a1c9p3`)
+  dziedziczą kartę bazową, więc ich kwestia liczy się raz; wiersze
+  `Voice_EGO_Common_998` przypisane po id karty do Grzesznika-właściciela
+  (`203011` → Don Quixote) zamiast do osobnika 998; wiersze 999 bez id karty
+  (wrogowie/anomalie) w sekcji „Kwestie E.G.O bez przypisania do karty” —
+  nic nie jest gubione. Poprawka parsowania nazw tabel (`EN_EGOVoiceDig/…`) —
+  bez niej blok nie powstawał w testach. Testy `tests/test_build_ego.py` **+1**
+  (blok pod właściwą kartą, wariant nie mylony z kartą, linia karty scenicznej
+  dokładnie raz, brak sekcji zbiorczej).
+- **Wynik:** 12 plików PL — **118 bloków / 321 linii** (aktywacja 180, Erozja
+  136, szał 3, wyzwolenie 2), 0 kart bez bloku, 0 tekstów z etykietą zapasową;
+  EN buduje się identycznie. Kwestie PL pochodzą z przekładu Tłumacza
+  (`dataList[id=battle_…].dlg`); wpisów Tłumacza nie ruszano.
+- **Wydanie:** Czytanki PL **v51** (przebudowana seria `plik_EGO_PL`).
+- **Ograniczenie:** wersji gry ani patcha nie zmieniono — zmiana dotyczy
+  wyłącznie Czytanek.

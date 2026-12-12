@@ -22,12 +22,22 @@ Stan na **2026-12-12** (E-125, E-126).
   `build_ego.py` szukał pasywki pod id karty zamiast pod id pasywki), z
   wymaganiami, `flavor` (2 w danych) i `summary` jako *Skrót*. Karty „연출 전용”
   nie są osobnymi wpisami katalogu: ich skill `…12` stoi pod kartą bazową jako
-  wersja inscenizacyjna. Testy `tests/test_build_ego.py` (+4); Czytanki
-  przebudowane i wydane jako **v50** (ZIP na Dysku).
-- **Czytanki PL v50:** `LCB_Czytanki_PL_2026-12-12_v50.zip` (Dysk:
-  `1PHhoXowF1VZIIuAnnPu8EENdNB7IP86c`, `3 118 476` B) — 112 plików MD w
-  6 seriach; wobec v49: plik E.G.O z pasywkami kart i rozdzielonymi wariantami
-  (E-126), pozostałe serie bez zmian.
+  wersja inscenizacyjna. Testy `tests/test_build_ego.py` (+4).
+- **Kwestie bojowe kart E.G.O (E-127):** pod nazwą i podtytułem każdej karty
+  stoi blok `*Kwestie bojowe tej karty:*` z liniami z `EGOVoiceDig`
+  (**Aktywacja E.G.O** / **Erozja E.G.O** / **Wyzwolenie E.G.O** / **E.G.O
+  w szale**), a nie zbiorcza sekcja na końcu pliku. 118 kart z kwestiami,
+  321 linii w 12 plikach; wiersze `Voice_EGO_Common_998` przypisane po id
+  karty do Grzesznika-właściciela, wiersze wrogów bez id karty w osobnej
+  sekcji „Kwestie E.G.O bez przypisania do karty”. Testy `tests/test_build_ego.py`
+  (+1); Czytanki przebudowane i wydane jako **v51** (ZIP na Dysku).
+- **Czytanki PL v51:** `LCB_Czytanki_PL_2026-12-12_v51.zip` (na Dysku w
+  folderze kanału, obok v50) — 112 plików MD w 6 seriach; wobec v50: kwestie
+  bojowe pod kartami E.G.O z etykietami sytuacji (E-127), pozostałe serie bez
+  zmian.
+- **Czytanki PL v50:** `LCB_Czytanki_PL_2026-12-12_v50.zip` (Dysk, `3 118 476`
+  B) — 112 plików MD w 6 seriach; wobec v49: plik E.G.O z pasywkami kart
+  i rozdzielonymi wariantami (E-126), pozostałe serie bez zmian.
 - **Czytanki PL v49:** `LCB_Czytanki_PL_2026-12-11_v49.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.

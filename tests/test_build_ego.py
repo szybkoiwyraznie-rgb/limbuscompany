@@ -68,6 +68,12 @@ def _localize() -> dict[str, bytes]:
         "BattleUIText.json": _doc([{"id": "SLASH", "content": "Synthetic attack type"}]),
         "EGOVoiceDig/Voice_EGO_Synthetic_1.json": _doc([
             {"id": "battle_awaken_20101_1", "desc": "Synthetic activation", "dlg": "Synthetic line"},
+            {"id": "battle_erosion_20102_1", "desc": "Synthetic corrosion", "dlg": "Synthetic erosion line"},
+            {"id": "battle_awaken_20102_2", "desc": "Synthetic activation", "dlg": "Synthetic second line"},
+            {"id": "battle_overdrive_20102_1-1", "desc": "Synthetic frenzy", "dlg": "Synthetic frenzy line"},
+        ]),
+        "EGOVoiceDig/Voice_EGO_Common_998.json": _doc([
+            {"id": "battle_awaken_201011_1", "desc": "", "dlg": "Synthetic staged line"},
         ]),
     }
     return {f"Localize/en/EN_{name}": data for name, data in files.items()}
@@ -149,6 +155,20 @@ class BuildEgoTests(unittest.TestCase):
         # the story-only card is not a second catalogue entry (same name, same passives)
         self.assertEqual(text.count("### Synthetic staged card"), 0)
         self.assertEqual(text.count("### Synthetic base card"), 1)
+
+    def test_voice_lines_sit_under_their_card(self) -> None:
+        text = self._file()
+        # the card of the line, not the variant number („…_2” used to be read as card 2)
+        base = text[:text.index("### Synthetic swapped card")]
+        self.assertIn("*Kwestie bojowe tej karty:*", base)
+        self.assertIn("- **Aktywacja E.G.O:** Synthetic line", base)
+        self.assertIn("Synthetic staged line", base)
+        swapped = text[text.index("### Synthetic swapped card"):]
+        self.assertIn("- **Erozja E.G.O:** Synthetic erosion line", swapped)
+        self.assertIn("- **E.G.O w szale:** Synthetic frenzy line", swapped)
+        # the story-only card's line is shown once, under the base card, not twice
+        self.assertEqual(text.count("Synthetic staged line"), 1)
+        self.assertNotIn("## Kwestie E.G.O", text)
 
     def test_staged_skill_is_not_attached_to_the_base_card(self) -> None:
         # The staged skill 2010112 exists only under the story-only card 201011: a prefix

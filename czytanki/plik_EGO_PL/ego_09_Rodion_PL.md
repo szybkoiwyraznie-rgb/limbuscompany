@@ -10,6 +10,7 @@
 - **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
+- **Kwestie bojowe** pod nazwą karty = linie E.G.O tej karty z tabel `EGOVoiceDig`, wypowiadane przez Grzesznika w walce: **Aktywacja** przy zwykłym użyciu, **Erozja** po przekroczeniu progu SP, **Wyzwolenie** na wyższych Uptie, **E.G.O w szale** przy Przeciążeniu Niestabilnym. Karta bez linii nie ma tego bloku.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
 - Elementy bez opisu w danych są oznaczone „—”, nie zgadywane.
 
@@ -34,6 +35,10 @@
 Standard
 
 *Podstawowe E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Nie mogłam wszystkiego cofnąć…
 
 #### Przebudzenie: To, co Rzucone
 
@@ -61,6 +66,11 @@ Moneta 1: [Przy Trafieniu] następnej tury zyskuje -2 wydajności utraty SP
 Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Gdyby gorący płomień mógł roztopić serce…
+- **Erozja E.G.O:** Na węgiel… na węgiel…
 
 #### Przebudzenie: Płomień Czwartej Zapałki
 
@@ -126,6 +136,11 @@ Season 1: Orientation
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** W końcu nie można ciągle marznąć.
+- **Erozja E.G.O:** Jak zamarzniesz… to już nic nie boli.
+
 #### Przebudzenie: Lodowa Goleń
 
 | Ulepszenie | Grzech        | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -183,6 +198,11 @@ Season 3: Bon Voyage
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Mocno się klei… nie ma szans, żebyś uniknął!
+- **Erozja E.G.O:** Hmm… Fe, niedobre. Szkoda nawet robić z tego perłę!
+
 #### Przebudzenie: Wrząca Korozja
 
 | Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -238,6 +258,11 @@ Standard
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zgodnie z zapisem… egzekucja zostanie wykonana.
+- **Erozja E.G.O:** Tak, jak On zapisał, wszystko zostanie wykonane.
+
 #### Przebudzenie: Egzekucja
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -290,6 +315,11 @@ za każdym Przełamaniem wroga sojusznik z najniższym aktualnym procentem HP od
 Walpurgisnacht - III
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Tylko ja mogę tańczyć ten piękny taniec… więc gdy utnę ci kostki…!
+- **Erozja E.G.O:** Ahaha! Naostrzyć to… dla jeszcze bardziej upojnej czerwieni krwi…!
 
 #### Przebudzenie: Krwawe Pożądanie
 
@@ -360,6 +390,11 @@ skrajna lewa Umiejętność tej jednostki na Pulpicie nakłada 2 razy większą 
 Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** No, Teddy~ Powtarzaj za mną! Ta-dam!
+- **Erozja E.G.O:** No, Rodia. Teraz sama zadasz ból. Hu, hu, ta-dam!
 
 #### Przebudzenie: Gwóźdź Klątwy
 
@@ -432,6 +467,11 @@ Season 5: Oblivion
 
 *Wyłączny Sprzęt E.G.O Rodion*
 
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Powiesić ich i spalić. Aż nie zostanie choćby okruch kości.
+- **Erozja E.G.O:** Ty? A może… ty? Ciekawe, kto spłonie z większą klasą?
+
 #### Przebudzenie: Wyznaczony Sąd
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
@@ -501,6 +541,11 @@ po pokonaniu celu posiadającego 10+ Licznika [Oparzenie] rozdziela Licznik [Opa
 Season 7: Kumo no ito · oti on akA [Nocturnal Sweeping BokGak]
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Wiem, ciężko było tu dotrzeć, co? Odpocznij chwilkę. Sam widok cię rozgrzeje.
+- **Erozja E.G.O:** Wyglądasz na zabieganego… Mówię, odpocznij chwilę, no? Patrz, te maluchy tak się rwą, żeby iść z tobą, że aż nie mogą usiedzieć.
 
 #### Przebudzenie: W Łunę Zachodu
 
@@ -592,6 +637,11 @@ jeżeli tym efektem zadała maksymalne możliwe obrażenia, następnej tury zysk
 Season 8: Punctum
 
 *Wyłączny Sprzęt E.G.O Rodion*
+
+*Kwestie bojowe tej karty:*
+
+- **Aktywacja E.G.O:** Zbiorę wszystkie serca, które od ciebie odeszły i zabłądziły, przytulę je… i zabiorę w moją pustą ułudę.
+- **Erozja E.G.O:** Muszę złapać… chwycić w dłonie… cokolwiek, zanim zupełnie opustoszeję!
 
 #### Przebudzenie: Lustrzany Dotyk
 
@@ -699,25 +749,3 @@ jeżeli ta jednostka jest [Tożsamość Oddechu] lub [Tożsamość Drżenia], Po
   
 na koniec ataku jeżeli cel jest Przełamany lub pokonany, następnej tury rozdziela 1/3 Siły [Drżenie] celu między innych losowych wrogów (zaokrąglone w górę; w walkach skupionych per Część)  
 - nie kumuluje się z efektami Prezentu E.G.O „Lustrzana Dotykowa Synestezja”
-
-## Kwestie E.G.O
-
-- **Aktywacja E.G.O:** Nie mogłam wszystkiego cofnąć…
-- **Aktywacja E.G.O:** Gdyby gorący płomień mógł roztopić serce…
-- **Aktywacja E.G.O:** W końcu nie można ciągle marznąć.
-- **Aktywacja E.G.O:** Mocno się klei… nie ma szans, żebyś uniknął!
-- **Aktywacja E.G.O:** Zgodnie z zapisem… egzekucja zostanie wykonana.
-- **Aktywacja E.G.O:** Tylko ja mogę tańczyć ten piękny taniec… więc gdy utnę ci kostki…!
-- **Aktywacja E.G.O:** No, Teddy~ Powtarzaj za mną! Ta-dam!
-- **Aktywacja E.G.O:** Powiesić ich i spalić. Aż nie zostanie choćby okruch kości.
-- **Aktywacja E.G.O:** Wiem, ciężko było tu dotrzeć, co? Odpocznij chwilkę. Sam widok cię rozgrzeje.
-- **Aktywacja E.G.O:** Zbiorę wszystkie serca, które od ciebie odeszły i zabłądziły, przytulę je… i zabiorę w moją pustą ułudę.
-- **Korozja E.G.O:** Na węgiel… na węgiel…
-- **Korozja E.G.O:** Jak zamarzniesz… to już nic nie boli.
-- **Korozja E.G.O:** Hmm… Fe, niedobre. Szkoda nawet robić z tego perłę!
-- **Korozja E.G.O:** Tak, jak On zapisał, wszystko zostanie wykonane.
-- **Korozja E.G.O:** Ahaha! Naostrzyć to… dla jeszcze bardziej upojnej czerwieni krwi…!
-- **Korozja E.G.O:** No, Rodia. Teraz sama zadasz ból. Hu, hu, ta-dam!
-- **Korozja E.G.O:** Ty? A może… ty? Ciekawe, kto spłonie z większą klasą?
-- **Korozja E.G.O:** Wyglądasz na zabieganego… Mówię, odpocznij chwilę, no? Patrz, te maluchy tak się rwą, żeby iść z tobą, że aż nie mogą usiedzieć.
-- **Korozja E.G.O:** Muszę złapać… chwycić w dłonie… cokolwiek, zanim zupełnie opustoszeję!
