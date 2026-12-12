@@ -6,6 +6,8 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
@@ -49,7 +51,9 @@ Moneta 1: [Przy Trafieniu] nakłada na wszystkich sojuszników 3 Pośpiechu nast
 Moneta 1: [Przy Trafieniu] nakłada na wszystkich sojuszników 3 Pośpiechu następnej tury  
 Moneta 1: [Przy Trafieniu] nakłada 2 Spętania następnej tury
 
-#### Wariant: Z Lotu Wrony
+#### Wariant inscenizacyjny: Z Lotu Wrony
+
+*Wersja inscenizacyjna z karty „Z Lotu Wrony” — sprzęt wyłącznie do scen, ta sama Pasywka.*
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -59,6 +63,11 @@ Moneta 1: [Przy Trafieniu] nakłada 2 Spętania następnej tury
 Moneta 1: [Przy Trafieniu] nakłada 2 [Spadek Mocy Ataku] w tej i następnej turze  
 Moneta 1: [Przy Trafieniu] nakłada na wszystkich sojuszników 3 [Pośpiech] następnej tury  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 2 [Spętanie]
+
+#### Pasywka: Milczenie
+
+Po otrzymaniu obrażeń następna tura zyskuje 3 Spętania; zadaje +20% obrażeń, atakując Typem ataku lub Grzechem, na który odporność celu to Zabójcza lub Słaba  
+(wywołuje 1 raz na turę)
 
 ### Płomień Czwartej Zapałki
 Season 1: Orientation
@@ -118,6 +127,18 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]  
 Moneta 1: [Trafienie bez Pęknięcia] nakłada 6 [Oparzenie]
 
+#### Pasywka: Iskra
+
+Po wygranym Starciu nakłada na cel (Rezonans Absolutny Gniewu/2) Oparzenia (1 raz na Umiejętność)
+
+#### Pasywka: Iskra (wersja rozszerzona)
+
+*Skrót: Zyskuje Moc Starcia Nakłada [Oparzenie] przy spełnionych warunkach*
+
+Przy użyciu Umiejętności Gniewu lub nakładającej Siłę, Licznik [Oparzenie]: przy sumie [Oparzenie] wszystkich celów ataku 6+ +1 do Mocy Starcia  
+  
+Po wygranym Starciu nakłada na cel główny (Rezonans Gniewu x 2) [Oparzenie] (na Umiejętność maks. 8)
+
 ### Kamień Życzeń
 Standard
 
@@ -157,6 +178,10 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] nakłada 1 Wrażliwości na Lenistwo  
 Moneta 1: [Przy Trafieniu] nakłada 2 Paraliżu  
 Moneta 1: [Trafienie Awersem] nakłada 3 Spętania następnej tury
+
+#### Pasywka: Dol hareubang
+
+Co turę zyskuje 3 Ochrony przed Uderzeniem i Ochrony przed Lenistwem
 
 ### Rozdzieracz Wymiarów
 Standard
@@ -217,6 +242,11 @@ Moneta 1: [Przy Trafieniu] jeżeli zużyto Liczniki [Ładunek], nakłada 5 Szcze
 Moneta 1: [Przy Trafieniu] nakłada 6 Rozerwania  
 Moneta 1: [Przy Trafieniu] zadaje dodatkowe obrażenia Pychy równe (Rozerwanie celu x 10)% zadanych obrażeń i zużywa 5 Licznika Rozerwania (maks. 100%)
 
+#### Pasywka: Błądzący
+
+Na początku tury: jeżeli w poprzedniej turze nie otrzymano obrażeń, +4 do własnych Liczników Ładunku.  
+Przy trafieniu atakiem we wroga o wolniejszej Prędkości +1 do Licznika Rozerwania celu (maks. 3 razy na turę).
+
 ### Ślepy Deszcz
 Season 2: Reminiscence
 
@@ -252,6 +282,10 @@ Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 1 Wrażliwości na 
 Atakuje losowy cel  
 [Przed Atakiem] w tej i przez następne 2 tury zyskuje 2 Wzrosty Mocy Lenistwa i 2 Wzrosty Obrażeń Lenistwa  
 Moneta 1: [Przy Trafieniu] nakłada w tej i następnej turze 2 Wrażliwości na Lenistwo i 2 Wrażliwości na Przebicie
+
+#### Pasywka: Słońce po deszczu
+
+Na początku tury wszyscy sojusznicy odzyskują 3 SP
 
 ### Minione Dni
 Season 4: Clear All Cathy
@@ -296,6 +330,11 @@ Atakuje losowy cel
 [Przed Atakiem] przy Rezonansie Przygnębienia 5+ dodatkowo Waga Ataku +1  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Zatonięcie]. Nakłada 2 [Spętanie] następnej tury  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 6+ [Zatonięcie], nakłada 2 [Spętanie] następnej tury
+
+#### Pasywka: Rozbite wczoraj
+
+Jeżeli cel ma 6+ Siły [Zatonięcie], +1 do Mocy Starcia  
+Jeżeli cel ma 4+ Licznika [Zatonięcie], +1 do Mocy Starcia
 
 ### Złowieszcza Kula
 Season 5: Oblivion
@@ -412,6 +451,10 @@ Moneta 2: Ta Moneta zadaje obrażenia tylko celom pobocznym
 Moneta 2: +4% obrażeń krytycznych za każdy [Naderwane Wspomnienie] (maks. 28%)  
 Moneta 2: [Trafienie Krytyczne] nakłada 5 [Krwawienie]
 
+#### Pasywka: Dalej
+
+Koniec Ataku: jeżeli cel zginął, zyskuje +2 Licznika [Oddech] (maks. 2 razy na turę)
+
 ### Wielki Trzytysięczny Świat
 Season 7: Kumo no ito · oti on akA
 
@@ -523,6 +566,11 @@ Moneta 3: [Trafienie Krytyczne] Zwiększa Licznik [Oparzenie] celu o 1
 Moneta 4: [Moneta Niezniszczalna]  
 Moneta 4: [Początek Monety] zadaje +10% obrażeń za każde 10 ([Oparzenie] + [Zatonięcie]) na wszystkich celach (maks. 60%)  
 Moneta 4: [Trafienie bez Pęknięcia] aktykuje [Oparzenie] na celu 1 raz; następnie zmniejsza Licznik [Oparzenie] celu o 1
+
+#### Pasywka: Tkanie nieba
+
+Jeżeli cel posiada [Rozbity Świat], Umiejętności Podstawowego Ataku tej jednostki nakładają +1 więcej Siły [Oparzenie] i Siły [Zatonięcie] (do maks. 8 dodatkowej Siły na turę)  
+Za każdego wroga zmarłego od obrażeń [Oparzenie] następnej tury zyskuje 1 Wzrost Obrażeń losowego Typu ataku (maks. 3 na turę; za każdym razem losowo)
 
 ### Uroczysta Żałoba
 Walpurgisnacht - IX
@@ -661,6 +709,26 @@ Moneta 3: [Przy Trafieniu] nakłada 5 [Drżenie]
 Moneta 3: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] o 1  
 Moneta 3: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe sumie wszystkich [Motyl] celu  
 Moneta 3: [Przy Trafieniu] zadaje obrażenia Przygnębienia równe Siły [Zatonięcie] celu
+
+#### Pasywka: MotylOZwiędłychSkrzydłachPije UbogąRosęZamglonegoOddechu
+
+Jeżeli cel posiada [Motyl], +1 do Mocy Starcia  
+  
+Przy trafieniu atakiem celu, którego suma [Zatonięcie] i wszystkich [Motyl] wynosi 15+, nakłada 1 [Motyl] (Żyjącego) i 1 [Motyl] (Zmarłego) (1 raz na turę; w walkach skupionych liczone per Część)  
+  
+[Efekt Stały - Wyłącznie dla Lobotomy E.G.O::Uroczysta Żałoba Yi Sanga]  
+  
+Przy trafieniu Umiejętności Podstawowe nakładają na cel 2 [Drżenie] (1 raz na Umiejętność)  
+  
+Ta Tożsamość liczy się jako „Tożsamość nakładająca [Drżenie] i [Zatonięcie]”  
+- przez ten efekt Umiejętności Podstawowe tej Tożsamości liczą się jako „Umiejętności nakładające [Drżenie] i [Zatonięcie]”  
+  
+[Efekt Użycia - Wyłącznie dla Lobotomy E.G.O::Uroczysta Żałoba Yi Sanga]  
+  
+Maksymalny limit sumy Siły i Licznika własnych [Żywe i Martwe Motyle] +10  
+Po [Przeładowanie] odzyskuje 10 SP i odrzuca przez [Odrzut] 1 Umiejętność Podstawowego Ataku najniższej rangi ze wszystkich Slotów Umiejętności tej jednostki (z wyjątkiem „Goodbye Now, a Sorrow in You”) (2 razy na turę)  
+Na koniec tury: jeżeli jednostka miała w tej turze wyposażoną Umiejętność Obrony, odzyskuje 10 SP  
+Na koniec tury: jeżeli jednostka jest Przełamana, usuwa Przełamanie, po czym wykonuje [Przeładowanie] (1 raz na walkę; nie licząc wymuszonych Przełamań)
 
 ## Kwestie E.G.O
 

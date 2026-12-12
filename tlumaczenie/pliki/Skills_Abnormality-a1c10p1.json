@@ -1294,7 +1294,7 @@
       "origin": "ai"
     },
     "dataList[id=148303].levelList[level=1].flavor": {
-      "pl": "Czy nie ciekawi cię, jak ta istota zareaguje, gdy pozna Menedżera Marki Le Noir?",
+      "pl": "Czy nie ciekawi cię, jak ta istota zareaguje, gdy pozna Menedżera marki Le Noir?",
       "kr_sha256": "b5ca0cf256319e15546d71df085770f3c6bf05938993a45e9ca8e31d4463864b",
       "en_sha256": "07b638e891f6eb1ed8b770c43e2b4c99db6f679340d3449f354435cb6a24db32",
       "origin": "ai"

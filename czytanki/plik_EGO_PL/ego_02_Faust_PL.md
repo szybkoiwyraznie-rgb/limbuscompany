@@ -6,6 +6,8 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
@@ -46,6 +48,10 @@ Standard
 *Od ulepszenia 3:* Moneta 1: [Koniec Ataku] odzyskuje 10 SP dla 4 sojuszników z najniższym SP
 
 *Od ulepszenia 4:* Moneta 1: [Koniec Ataku] odzyskuje 12 SP dla 4 sojuszników z najniższym SP
+
+#### Pasywka: Znużenie
+
+Jeżeli wróg zostaje Przełamany podczas ataku tej jednostki, nakłada +2 [Wydajność Leczenia Poczytalności] następnej tury na sojusznika z najniższym SP (maks. 3 razy na turę)
 
 ### Wodny Pęcherz
 Season 1: Orientation
@@ -91,6 +97,10 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] zadaje 20 obrażeń SP  
 Moneta 1: [Trafienie Rewersem] zadaje 10 obrażeń SP  
 Moneta 1: [Przy Trafieniu] nakłada 2 [Spadek Mocy Ataku] następnej tury
+
+#### Pasywka: Otulający płyn
+
+Na początku tury nakłada 2 [Ochrona] na sojusznika z najniższym HP (wliczając tę jednostkę)
 
 ### Gwóźdź Klątwy
 Standard
@@ -143,6 +153,10 @@ Moneta 1: [Przy Trafieniu] nakłada 3 [Klątwa]
 Moneta 1: [Przy Trafieniu] Nakłada 3 Gwoździ  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma [Klątwa], zadaje +50% obrażeń
 
+#### Pasywka: Boli!
+
+zadaje +10% obrażeń za każdy rodzaj negatywnego efektu na tej jednostce (maks. 50%)
+
 ### Słup Telegraficzny
 Standard
 
@@ -191,6 +205,11 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] Nakłada 5 Paraliżu  
 Moneta 1: [Koniec Ataku] zyskuje +10 Licznika [Ładunek]  
 Moneta 1: [Koniec Ataku Rewersem] nakłada 2 [Paraliż] i 2 [Spętanie] na 2 losowe jednostki następnej tury, zyskuje +3 Licznika [Ładunek]
+
+#### Pasywka: Adaptacyjne wyładowanie
+
+Jeżeli ta jednostka posiada [Ładunek], zadaje +2% obrażeń za każdy Licznika [Ładunek].  
+Umiejętności zużywają -2 Licznika [Ładunek].
 
 ### 9:2
 Season 3: Bon Voyage
@@ -264,6 +283,17 @@ Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]
 Moneta 1: [Przy Trafieniu] nakłada 5 [Spadek Poziomu Obrony]  
 Moneta 1: [Przy Trafieniu] zamienia 2 [Oparzenie] celu na 1 [Spadek Poziomu Obrony] (maks. 5; ten efekt nie obniża Siły [Oparzenie] celu poniżej 1)  
 - jeżeli cel ma mniej niż 10 Siły [Oparzenie], ta jednostka może użyć nadmiaru własnej Siły [Oparzenie] ponad 30 do powyższego efektu
+
+#### Pasywka: Płomienny miecz
+
+Przy trafieniu awersem Umiejętności Grzechu Żądzy nakłada 1 [Oparzenie] na cel (maks. 6 razy na turę)
+
+#### Pasywka: Płomienny miecz
+
+Przy trafieniu awersem Umiejętności Gniewu lub Żądzy nakłada 1 [Oparzenie] (maks. 6 razy na turę)  
+- jeżeli Siła [Oparzenie] celu jest na maksimum, zamiast tego nakłada 1 [Spadek Poziomu Obrony]  
+  
+Przy użyciu Umiejętności Podstawowej Obżarstwa zyskuje 1 zasób E.G.O Obżarstwa (1 raz na turę)
 
 ### Wieczność
 Season 4: Clear All Cathy [Timekilling Time]
@@ -348,6 +378,10 @@ Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Drżenia]. Zmniejsza Licznik [Drże
 Moneta 1: [Przy Trafieniu] [Wybuch Drżenia]. Zmniejsza Licznik [Drżenie] celu o 1  
 Moneta 1: [Przy Trafieniu] następnej tury zmniejsza o połowę Maksymalną Prędkość celu
 
+#### Pasywka: Upływający czas
+
+Gdy ta jednostka wywołuje [Wybuch Drżenia] na wrogu Umiejętnością, następnej tury zyskuje 1 [Pośpiech]. (maks. 4 razy na turę, licząc Umiejętności E.G.O)
+
 ### Pętla
 Season 5: Oblivion
 
@@ -417,6 +451,10 @@ Moneta 2: [Przy Trafieniu] Nakłada 4 [Rozerwanie]
 Moneta 3: [Przy Trafieniu] nakłada 2 [Pętla]  
 Moneta 3: [Przy Trafieniu] zadaje +2% obrażeń za każdy 1 [Rozerwanie] celu (maks. 60%)
 
+#### Pasywka: Rozrastająca się pętla
+
+Koniec Ataku: jeżeli cel zostaje Przełamany lub pokonany, nakłada +1 Licznika [Rozerwanie] na 2 losowych wrogów (1 raz na turę; nie kumuluje się; w walkach skupionych na 2 losowe Części)
+
 ### Ból w Piersi
 Season 5: Oblivion
 
@@ -473,6 +511,16 @@ Atakuje losowy cel
 - przy Rezonansie Pychy 3+ zwiększa o 1 Licznika [Oddech] jednostkom objętym i nakłada na nie 1 [Przyspieszony Wydech] oraz 1 [Wzrost Obrażeń Pychy] następnej tury  
 Moneta 1: [Przy Trafieniu] Zyskuje +1 Licznika [Oddech]  
 Moneta 2: +(Siła [Oddech] + Licznik [Oddech])% obrażeń krytycznych (maks. 40%)
+
+#### Pasywka: Oddech
+
+Początek tury następnej po użyciu tej Umiejętności E.G.O: zyskuje 1 [Nebulizer α] (1 raz na turę)  
+- ta wartość kumuluje się przez całą walkę  
+  
+Początek walki: zyskuje 1 [Nebulizer α] za każde nałożenie 10 Liczników [Oddech] na sojuszników objętych efektami [Nebulizer α]  
+  
+Koniec tury: leczy (najwyższy Rezonans) sojuszników o ([Nebulizer α] Stos)% HP, zaczynając od sojuszników z najniższym procentem HP (maks. 6)  
+- jeżeli leczona jednostka ma 20+ Siły [Oddech], wywołuje leczenie 1 dodatkowy raz
 
 ### Rozkaz: Stopienie
 Collaboration - Limited
@@ -561,6 +609,15 @@ Moneta 4: [Moneta Niezniszczalna]
 Moneta 4: [Początek Monety] jeżeli obrażenia tej Umiejętności nie Przełamały ani nie zabiły żadnego celu, zadaje +30% obrażeń  
 Moneta 4: [Przy Trafieniu] Nakłada 3 [Oparzenie]
 
+#### Pasywka: Lekarz
+
+Na początku tury leczy siebie i 1 sojusznika z najniższym procentem HP o ([Utwardzona Błona] Stos)% Maks. HP tej jednostki  
+- jeżeli HP tej jednostki jest pełne, zamiast tego leczy 2 innych sojuszników z najniższym procentem HP  
+- jeżeli HP leczonych jednostek wynosi 25% lub mniej albo są Przełamane, mnoży leczenie tego efektu x 1,5  
+  
+Na koniec tury jeżeli ostatnią Umiejętnością E.G.O użytą przez Faust w tej walce było Rozkaz: Stopienie, na koniec tury [Utwardzona Błona] traci zamiast tego tylko 1 Stos  
+- ten efekt działa już w turze użycia Umiejętności E.G.O
+
 ### Gwiazda Płomiennego Kwiatu
 Season 7: Kumo no ito · oti on akA [LCB Regular Check-Up BokGak]
 
@@ -636,6 +693,14 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 [Oparzenie]
 Moneta 2: [Przy Trafieniu] nakłada [Oparzenie] równe (Rezonans Gniewu / 2) (maks. 3, zaokrąglone w dół)  
 Moneta 3: [Koniec Ataku Tej Monety] losowo nakłada 6 [Żar] między cele ataku (1 raz na turę, z wyłączeniem celów z maksymalną Siłą [Żar]. W walkach skupionych liczone per Część)
 
+#### Pasywka: Nieugaszone iskry
+
+Ten efekt uruchamia się natychmiast po użyciu Umiejętności E.G.O  
+  
+za każde 10 własnego [Oparzenie] Siła [Oparzenie] nakładana wrogom efektami Umiejętności Podstawowego Ataku i efektami Monet tej jednostki +1 (maks. 2, z wyłączeniem Szczególnego Oparzenia)  
+  
+Po użyciu Umiejętności „Maks. Dostrojenie Gwiazdy Płomiennego Kwiatu 【Zdegradowana Korozja】” ta jednostka nie umiera na koniec ataku tej Umiejętności; zamiast tego odzyskuje 40% całkowitego HP, a następnej tury zyskuje 2 [Wzrost Obrażeń Uderzenia] i 1 [Wzrost Obrażeń Gniewu] (wywołuje 1 raz na walkę)
+
 ### Dziura
 Season 8: Punctum
 
@@ -678,7 +743,7 @@ Ta Umiejętność nie trafia wroga, nie wyzwala Umiejętności Obrony, a efekty 
 [Koniec Ataku] zyskuje +5 Licznika [Ładunek]  
 [Koniec Ataku] zyskuje 4 [Czarne Skrzydła]
 
-#### Wariant: Załatać (boucher un trou)
+#### Wymiana umiejętności: Załatać (boucher un trou)
 
 | Ulepszenie | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -789,6 +854,20 @@ Moneta 1: [Przy Trafieniu] Zwiększa Licznik [Zatonięcie] celu o 2
 Moneta 2: [Moneta Niezniszczalna]  
 Moneta 2: [Przy Trafieniu] Nakłada 2 [Zatonięcie]  
 Moneta 3: [Moneta Niezniszczalna]
+
+#### Pasywka: Le Trou de Vidange
+
+Jeżeli ta jednostka ma 5 [Popielaty Pocisk], Umiejętności E.G.O „Dziura” (zarówno Przebudzenie, jak i Korozja) nie zużywają zasobów E.G.O  
+  
+Na początku tury zyskuje 1 [Popielaty Pocisk] i 1 [Czarne Skrzydła]  
+  
+Gdy sojusznik pokonuje wroga, ten sojusznik odzyskuje 5 SP, a następnej tury zyskuje 1 [Wzrost Mocy Ataku] (1 raz na turę)  
+  
+Maksymalny limit Liczników [Ładunek] +5  
+  
+Jeżeli ta jednostka zyskuje Liczniki [Ładunek] ponad swój maksymalny limit, losowo zyskuje Siłę lub Licznik [Oddech] równy nadwyżce Liczników [Ładunek] (maks. 6 Liczników [Ładunek] na turę)
+
+*Dziury nie powstaje przebicie; powstaje ona z braku. Dziura pragnie być wypełniona, lecz z jej wnętrza jedynie się wylewa.*
 
 ## Kwestie E.G.O
 

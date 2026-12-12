@@ -1,6 +1,6 @@
 # Status
 
-Stan na **2026-12-12** (E-124).
+Stan na **2026-12-12** (E-125, E-126).
 
 ## Gdzie jesteśmy
 
@@ -16,6 +16,18 @@ Stan na **2026-12-12** (E-124).
   liści po polsku (z tego przekład Tłumacza `74 160` = `37,99%`), fallback EN
   dla reszty,
   0 znaczników diagnostycznych. Zbudowana z repozytorium (`build_lang.py`).
+- **Plik E.G.O (E-126):** 12 plików `czytanki/plik_EGO_PL` — karty z sekcjami
+  `Przebudzenie` / `Erozja` / `Wariant inscenizacyjny` / `Wymiana umiejętności`
+  i **pasywkami** z `awakeningPassiveList` (129 sekcji; wcześniej brak —
+  `build_ego.py` szukał pasywki pod id karty zamiast pod id pasywki), z
+  wymaganiami, `flavor` (2 w danych) i `summary` jako *Skrót*. Karty „연출 전용”
+  nie są osobnymi wpisami katalogu: ich skill `…12` stoi pod kartą bazową jako
+  wersja inscenizacyjna. Testy `tests/test_build_ego.py` (+4); Czytanki
+  przebudowane i wydane jako **v50** (ZIP na Dysku).
+- **Czytanki PL v50:** `LCB_Czytanki_PL_2026-12-12_v50.zip` (Dysk:
+  `1PHhoXowF1VZIIuAnnPu8EENdNB7IP86c`, `3 118 476` B) — 112 plików MD w
+  6 seriach; wobec v49: plik E.G.O z pasywkami kart i rozdzielonymi wariantami
+  (E-126), pozostałe serie bez zmian.
 - **Czytanki PL v49:** `LCB_Czytanki_PL_2026-12-11_v49.zip` — 112 plików MD w
   6 seriach (fabuła, plik ID, E.G.O, META, Historie Grzeszników, deploymenty),
   jedno polecenie `build_czytanki.py`. W Gicie także fabuła i plik ID EN/KR.
@@ -31,7 +43,17 @@ Stan na **2026-12-12** (E-124).
   komentatorzy bitwy, dymki wrogów) i **`74 180` wpisów AI**
   (`"origin": "ai"`), `808` mówców/tytułów/miejsc Tłumacza (+ `232` AI).
   Magazyn jest **pochodną `zwrotki/REJESTR.json`** (`P01-P50`, `LC_PL1`–`7`, `LC_PL7.1`, `LC_PL8`, `LC_PL9`,
-  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`) — CI sprawdza zgodność bajt w bajt (D-13).
+  `R01`, `K01`–`K05`, `B01`, `B02`, `K06`–`K11`, `B03`, `K12`–`K17`, `B04`, `K18`–`K23`, `B05`, `K24`, `K25`) — CI sprawdza zgodność bajt w bajt (D-13).
+- **Audyt po pierwszym wydaniu (E-125):** wydanie `pl-build-2-c364e53f`
+  odtworzone lokalnie bajt w bajt (oba ZIP-y), `rebuild_store.py --write`
+  bez różnic, 0 adresów spoza `index/`, 0 pustych `PL:`, 0 hangul, 0
+  nieaktualnych `kr_sha256`. Poprawiona reszta terminów, której nie objęły
+  reguły `K05`/`K06`/`K16`–`K18` — zwrotka **`K25`** (26 adresów AI:
+  흐트러짐 → Przełamanie w nagłówkach i formach czasownikowych, 우울 →
+  Przygnębienie, 인격 → Tożsamość, 수감자 → Grzesznik, 브랜드 매니저 →
+  **Menedżer marki** jak u Tłumacza, 죄인의 방 → **Komnata Potępionych**);
+  reguły `STAGGER` w `tools/korekta_ai.py` uzupełnione, tabela
+  `paczki_ai/K25_reszty_po_regulach.tsv`.
 - **Nomenklatura Tłumacza (E-090):** wpisy AI ujednolicone z jego archiwum
   roboczym `stan_pracy.zip` — `K03` nazwy R1 (882 adresy), `K04` przecieki
   etykiet (1 587), `K05` terminy (3 549: Przełamanie, Przygnębienie,

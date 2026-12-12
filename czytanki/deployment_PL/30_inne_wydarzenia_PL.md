@@ -7992,7 +7992,7 @@ jeżeli jednostka zabije się sama, nakłada 2 [Rozerwanie] i 1 Licznika [Rozerw
 
 - **Konstrukcja Schematów** — stosuje efekt [Stała panika]
 Poczytalność nie spada poniżej -15
-przy -15 Poczytalności zamiast tracić Poczytalność od [Zatonięcie] otrzymuje obrażenia Posępności
+przy -15 Poczytalności zamiast tracić Poczytalność od [Zatonięcie] otrzymuje obrażenia Przygnębienia
 
 w tej walce stosuje następujące efekty na Mine, Patriarchę Trzeciej Rodziny Klanu Kurokumo:
 - **w Starciu przeciwko Umiejętnościom E.G.O atrybutu Cięcia, Moc Starcia -5**

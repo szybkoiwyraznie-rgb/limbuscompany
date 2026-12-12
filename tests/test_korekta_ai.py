@@ -40,6 +40,18 @@ class TermTests(unittest.TestCase):
         self.assertEqual(fix("Podnosi Próg Oszołomienia o 10%", "흐트러짐 단계"), "Podnosi Próg Przełamania o 10%")
         self.assertEqual(fix("Cel jest Oszołomiony", "흐트러진 상태"), "Cel jest Przełamany")
 
+    def test_stagger_noun_and_plural_forms(self) -> None:
+        # E-125: rzeczownik 흐트러짐 (nagłówek stanu) i mianownik l. mn. bez końcówki
+        self.assertEqual(fix("OSZOŁOMIENIE", "흐트러짐"), "PRZEŁAMANIE")
+        self.assertEqual(fix("Oszołomienie", "흐트러짐"), "Przełamanie")
+        self.assertEqual(fix("oszołomieni sojusznicy", "흐트러짐 상태인 아군"), "przełamani sojusznicy")
+        self.assertEqual(fix("Oszłamia lub zabija losowy cel.", "무작위 상대를 흐트러뜨리거나 처치한다"), "Przełamuje lub zabija losowy cel.")
+
+    def test_stun_and_heart_untouched(self) -> None:
+        # 기절 Stun to inny termin; 흐트러진 마음 to nazwa własna
+        self.assertEqual(fix("Ogłuszenie", "기절"), "Ogłuszenie")
+        self.assertEqual(fix("Rozchwiane serce", "흐트러진 마음"), "Rozchwiane serce")
+
     def test_gloom_and_envy(self) -> None:
         self.assertEqual(fix("Rezonans Posępności", "우울 공명"), "Rezonans Przygnębienia")
         self.assertEqual(fix("Rezonans Zawiści", "질투 공명"), "Rezonans Zazdrości")
@@ -114,6 +126,24 @@ class SubstitutionTests(unittest.TestCase):
         counts: collections.Counter = collections.Counter()
         self.assertEqual(apply_substitutions("Dom Pajęczyn: Ojciec Zastępczy Kciuka", "거미집 엄지 아비", rules, counts),
                          "Dom Pająków: Piastun z Kciuka")
+
+    def test_k25_table_loads(self) -> None:
+        table = Path(__file__).resolve().parent.parent / "paczki_ai" / "K25_reszty_po_regulach.tsv"
+        rules = load_substitutions(table)
+        self.assertGreaterEqual(len(rules), 15)
+        counts: collections.Counter = collections.Counter()
+        entry = ("Bufs.json", "dataList[id=ParadeConcentration].summary")
+        self.assertEqual(
+            apply_substitutions("Osobowości <La Manchaland> otrzymują mniej obrażeń", "라만차랜드 소속이면, 피해량 감소",
+                                rules, counts, *entry),
+            "Tożsamości <La Manchaland> otrzymują mniej obrażeń")
+        self.assertEqual(
+            apply_substitutions("Komnata Skazańca", "죄인의 방", rules, counts, "DungeonNode1-8.json", "x.title"),
+            "Komnata Potępionych")
+        # zakres KR: poza 우울 / 인격 / 브랜드 매니저 reguła nie działa
+        self.assertEqual(
+            apply_substitutions("Komnata Skazańca", "다른 방", rules, counts, "DungeonNode1-8.json", "x.title"),
+            "Komnata Skazańca")
 
     def test_file_prefix_scope(self) -> None:
         rules = self.rules("@BattleAnnouncerDlg/\t(?m)^„\t\n")

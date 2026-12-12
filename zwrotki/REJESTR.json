@@ -353,6 +353,14 @@
     "zwrotki/ai/K24_mowcy_ID_27283367"
    ],
    "opis": "Słownik mówców i tytułów dla nowych historii Tożsamości z buildu 27283367 (E-120; wyjątek od D-13 z E-114): 3 imiona mówców (늙은 집사 Stary kamerdyner — 집사 jak u Tłumacza „kamerdyner”, 사대정 Shi Dazhen — wzorem Shi Huazhen / Shi Sijing, 가람대 대원 Strażnik Jialan) i 3 tytuły (취수야객 Nocny Wędrowiec Pijanej Dłoni — forma Tłumacza, 흑수 - 사 필두 Wataha Heishou - Przodownik Gałęzi Si — wzorem tytułów Tłumacza, 가람대 Straż Jialan). Pochodzenie ai — każdy wpis Tłumacza ma pierwszeństwo."
+  },
+  {
+   "id": "K25",
+   "pochodzenie": "ai",
+   "sciezki": [
+    "zwrotki/ai/K25_reszty_po_regulach"
+   ],
+   "opis": "Korekta (E-125, audyt po wydaniu): 26 adresów AI, w których wcześniejsze reguły terminów zostawiły starą formę — 흐트러짐 Stagger (OSZOŁOMIENIE/Przełamanie, oszołomieni, Oszłamia, oszołomiasz), 우울 Gloom („obrażenia Posępności”), 인격 Identity („Osobowości <La Manchaland>”, „bazowymi Skazańcami”), 브랜드 매니저 Brand Manager („Menedżerka Marki” → forma Tłumacza „Menedżer marki”), oraz tytuł etapu 죄인의 방 („Komnata Skazańca” → „Komnata Potępionych”, KR 죄인 = potępiony, EN Condemned). Wygenerowano `tools/korekta_ai.py podmiany` z `paczki_ai/K25_reszty_po_regulach.tsv`; import wyłącznie przez `tools/import_zwrotki.py --ai`."
   }
  ]
 }

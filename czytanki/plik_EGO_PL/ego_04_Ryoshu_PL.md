@@ -6,6 +6,8 @@
 
 - Teksty w wersji `pl`; wpisy bez przekładu pozostają w oryginale (angielskim); liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).
 - **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP (jeżeli karta ją ma).
+- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.
+- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen („… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).
 - **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.
 - **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, `Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.
 - **Odporności/progi** karty nie są tu pokazywane — karta E.G.O dzieli statystyki z Identity.
@@ -48,6 +50,10 @@ Moneta 1: [Trafienie Awersem] nakłada 1 [Wrażliwość] następnej tury
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] nakłada 6 Oparzenia  
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 1 Wrażliwości  
 Moneta 1: [Trafienie Awersem] nakłada 1 [Wrażliwość] następnej tury
+
+#### Pasywka: Sztuka
+
+zadaje i otrzymuje +5% obrażeń za każdego wroga pokonanego przez tę jednostkę w poprzedniej turze
 
 ### Płomień Czwartej Zapałki
 Season 1: Orientation
@@ -123,6 +129,20 @@ Moneta 1: [Moneta Niezniszczalna]
 Moneta 1: [Przy Trafieniu] zadaje ((Siła [Oparzenie] celu x 3)% końcowych obrażeń tej Monety) obrażeń Gniewu (maks. 30%)  
 Moneta 1: [Przy Trafieniu] nakłada 4 [Oparzenie]
 
+#### Pasywka: Płomień Czwartej Zapałki
+
+Każda 4. użyta Umiejętność tej jednostki zyskuje +4 do Mocy Końcowej i nakłada 4 [Oparzenie] przy trafieniu
+
+#### Pasywka: Płomień Czwartej Zapałki (wersja rozszerzona)
+
+*Skrót: Każda 4. użyta Umiejętność jest wzmocniona*
+
+Każda 4. użyta Umiejętność tej jednostki zyskuje +4 do Mocy Końcowej i nakłada 4 [Oparzenie] przy trafieniu  
+- jeżeli to Umiejętność Gniewu, dodatkowo zadaje +(Siła [Oparzenie] wszystkich celów ataku / 2)% obrażeń (maks. 20%)  
+- jeżeli to Umiejętność E.G.O, na początku pierwszej Monety stosuje poniższe efekty:  
+· jeżeli to Moneta Plus, odzyskuje 10 SP  
+· jeżeli to Moneta Minus, traci 15 SP (ten efekt nie obniża SP tej jednostki poniżej -40)
+
 ### Czerwone Oczy
 Standard
 
@@ -165,6 +185,10 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] Nakłada w następnej turze 3 Spętania  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], nakłada 2 Osłabienia Monety Plus następnej tury  
 Moneta 1: [Przy Trafieniu] jeżeli Prędkość celu jest niższa niż użytkownika, nakłada 1-3 Kruchości Cięcia następnej tury
+
+#### Pasywka: Pajęczyny
+
+Po wygranym Starciu nakłada 1 [Spętanie] następnej tury (maks. 3 razy na turę)
 
 ### Czerwone Oczy (Otwarte)
 Standard
@@ -212,6 +236,10 @@ Atakuje losowy cel
 jeżeli Prędkość głównego celu ataku jest niższa niż użytkownika o 3 lub więcej, +10 do Mocy Końcowej  
 Moneta 1: [Przy Trafieniu] jeżeli cel ma 3+ [Spętanie], zadaje +50% obrażeń  
 Moneta 1: [Przy Trafieniu] jeżeli ta Umiejętność Przełamie lub pokona cel, użytkownik i 1 sojusznik z najniższym HP odzyskują 10% Maks. HP
+
+#### Pasywka: Pożeranie
+
+Jeżeli ta jednostka odzyskała w tej turze więcej niż 10% Maks. HP, następnej tury zyskuje 1 [Wzrost Mocy Ataku].
 
 ### Soda
 Season 2: Reminiscence [S.E.A]
@@ -278,6 +306,16 @@ Moneta 1: [Przy Trafieniu] nakłada 6 [Zatonięcie]
 Moneta 1: [Koniec Ataku] wszyscy sojusznicy zyskują 1 [Zysk Zasobów E.G.O +] i 1 [Pośpiech] następnej tury  
 Moneta 1: [Koniec Ataku Rewersem] wszyscy sojusznicy zyskują 1 [Zysk Zasobów E.G.O +] następnej tury (1 raz na turę)
 
+#### Pasywka: Otwarta puszka
+
+Przy trafieniu jeżeli cel ma 5+ [Zatonięcie], nakłada 1 [Spadek Mocy Obrony] (maks. 5 razy na turę)
+
+#### Pasywka: Otwarta puszka
+
+Przy trafieniu jeżeli cel ma 5+ [Zatonięcie], nakłada 1 [Spadek Mocy Obrony] (maks. 5 razy na turę)  
+  
+Przy trafieniu wroga w stanie Przełamania lub Paniki następnej tury zyskuje 1 [Wzrost Poziomu Ataku] (3 razy na turę; w walkach skupionych liczone per Rdzeń)
+
 ### Ślepa Obsesja
 Season 3: Bon Voyage
 
@@ -331,6 +369,10 @@ Atakuje losowy cel
 [Koniec Ataku] zyskuje +4 Licznika Ładunku za każdą jednostkę pokonaną przez tę Umiejętność  
 Moneta 1: [Przy Trafieniu] Zwiększa własny Licznik [Oddech] o 1  
 Moneta 1: [Trafienie Krytyczne] przy 10+ [Oddech] zyskuje +30% obrażeń krytycznych
+
+#### Pasywka: Pożeranie snów
+
+Przy trafieniu krytycznym Umiejętnością Grzechu Pychy zyskuje 1 Licznika [Oddech] (maks. 3 razy na turę)
 
 ### Pogarda, Bojaźń
 Season 4: Clear All Cathy
@@ -388,6 +430,10 @@ Atakuje losowy cel
 Moneta 1: [Przy Trafieniu] jeżeli cel ma [Krwawienie], zadaje +(Siła [Krwawienie] celu + Licznik [Krwawienie] celu)% obrażeń (maks. 60%)  
 Moneta 1: [Przy Trafieniu] nakłada (10 + (najwyższy Rezonans x 2,5)) [Krwawienie] (maks. 25, zaokrąglone w dół)  
 Moneta 1: [Przy Trafieniu] nakłada +5 Licznika [Krwawienie]
+
+#### Pasywka: Ślad spojrzenia
+
+Za każdym razem gdy ta jednostka używa Umiejętności Podstawowego Ataku na wrogu, dodatkowo zyskuje 1 zasób E.G.O losowego, najmniej posiadanego Grzechu nieodpowiadającego Grzechowi użytej Umiejętności Ataku (2 razy na turę)
 
 ### Ból w Piersi
 Season 5: Oblivion [LCB Regular Check-Up]
@@ -469,6 +515,13 @@ jeżeli w celach tej Umiejętności jest sojusznik, zadaje +30% obrażeń
 - odzyskuje SP zużyte przez tę Umiejętność i odzyskuje po 1 każdym zużytym zasobie E.G.O  
 Moneta 2: +(Siła [Oddech] + Licznik)% obrażeń krytycznych (maks. 40%)  
 Moneta 2: [Przy Trafieniu] zyskuje 7 [Głęboki wdech] (1 raz na turę)
+
+#### Pasywka: Oddech
+
+Początek tury następnej po użyciu tej Umiejętności E.G.O: zyskuje 1 [Nebulizer β] (1 raz na turę)  
+- jeżeli ta Umiejętność pokonała wrogów, dodatkowo tyle [Nebulizer β], ile celów pokonano  
+- jeżeli ta Umiejętność pokonała sojuszników, dodatkowo (pokonane cele x 2) [Nebulizer β]  
+- ta wartość kumuluje się przez czas trwania tej walki
 
 ### Wielki Trzytysięczny Świat
 Season 7: Kumo no ito · oti on akA
@@ -596,6 +649,10 @@ Moneta 3: [Początek Monety] zadaje +1% obrażeń za każde 10 (Siła [Oparzenie
 Moneta 3: [Początek Monety] +1 do Mocy Końcowej za każde 10 (Licznik [Oparzenie] + Licznik [Krwawienie]) na wszystkich celach (maks. 5)  
 Moneta 3: [Początek Monety] zużywa wszystkie [Splecione Życie [羅生]] i zadaje +1,25% (maks. 248%) obrażeń za każde 5 zużytych [Splecione Życie [羅生]]  
 - przy ataku na tylko 1 cel powyższy modyfikator obrażeń działa z wartością x 2 (w walkach skupionych rozpatrywane na podstawie Rdzenia)
+
+#### Pasywka: Trzy Ścieżki
+
+[Przy Trafieniu] jeżeli cel wpada w Przełamanie lub ginie, następnej tury zyskuje 1 [Wzrost Obrażeń Krytycznych] (3 razy na turę)
 
 ## Kwestie E.G.O
 

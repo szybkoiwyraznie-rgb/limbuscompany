@@ -9,10 +9,16 @@ Joins the game's numeric tables (``StaticData``: ``skill/ego-skill-*`` with
 Identity profile files (``tools/build_profiles.py``):
 
 * ``Zakres i zasady odczytu`` (what the numbers mean, what is not shown);
-* a catalog table of the Sinner's E.G.O cards;
+* a catalog table of the Sinner's E.G.O cards, tagged with the kind of card
+  (``Podstawowe`` / ``Wyłączny`` / ``Inscenizacyjne`` — the last one is the
+  story-only gear ``Egos-a1c9p3`` that ``build_ego`` used to fold into the
+  base card as a bare „Wariant”);
 * per card: the subtitle, the Awakening skill with power per Uptie and its
-  coin texts, the Erosion skill when the card has one, the passive with its
-  awakening requirement, and the card's voice lines.
+  coin texts, the Erosion skill when the card has one, the swapped skill of a
+  card that trades its Awakening for another one (``additionalList``), the
+  passives bound to the card (``awakeningPassiveList``, with their awakening
+  requirement and the ``flavor`` line when the game ships one), and the card's
+  voice lines.
 
 Output: ``czytanki/plik_EGO_<LANG>/`` (Markdown, versioned in Git like the
 source texts in ``index/``).
@@ -61,6 +67,8 @@ class Library:
         self.skills = {row["id"]: row for row in static.rows("skill") if str(row.get("id")) in ego_ids}
         # przydział sezonowy karty (E-121): tabela StaticData ``ego`` (pola season, additionalAttachment)
         self.ego_rows = {row["id"]: row for row in static.rows("ego") if "id" in row}
+        # story-only twins (Egos-a1c9p3) of the Awakening skills, see staged_skills()
+        self.staged: dict[int, int] = self.staged_skills()
         self.season_titles = season_titles(texts)
         self.events = event_names("ego")
         self.characters = texts.by_id("Characters")
@@ -86,7 +94,12 @@ class Library:
         return self.ui.get(str(key), "") or str(key).title()
 
     def card_ids(self, character: int) -> list[int]:
-        """E.G.O card ids of one Sinner; ``20101`` → digits ``20|01|01`` → Sinner 1, ``21201`` → Sinner 12."""
+        """E.G.O card ids of one Sinner; ``20101`` → digits ``20|01|01`` → Sinner 1, ``21201`` → Sinner 12.
+
+        Only the 5-digit cards of ``Egos`` (the gear a player owns) are catalogued; the
+        6-digit story-only cards of ``Egos-a1c9p3`` („이상 연출 전용 EGO 장비”) are not a
+        second card of the Sinner — their staged skill is shown under the base card (E-126).
+        """
         ids = []
         for card_id in self.cards:
             digits = str(card_id)
@@ -94,12 +107,67 @@ class Library:
                 ids.append(card_id)
         return sorted(ids)
 
+    def staged_skills(self) -> dict[int, int]:
+        """``{skill id: story-only card id}`` — the staged version of an Awakening skill.
+
+        The five story-only cards of ``Egos-a1c9p3`` (``201011``…) point their
+        ``awakeningSkillId`` at the ``…12`` skill of the base card (``201011`` → ``2010112``);
+        the skill exists in battle data, but the game only plays it in cutscenes.
+        """
+        out: dict[int, int] = {}
+        for card_id in self.cards:
+            if len(str(card_id)) != 6:
+                continue
+            skill_id = (self.ego_rows.get(card_id, {}) or {}).get("awakeningSkillId")
+            if skill_id:
+                out[int(skill_id)] = card_id
+        return out
+
+    def swapped_skills(self, card_id: int) -> dict[int, str]:
+        """``{skill id: reason}`` of a skill the card swaps in for another one.
+
+        ``additionalList`` is how the game stores the alternative Awakening skill of
+        cards 21209/20211/20608 (e.g. Faust: „구멍” → „부셰”), so a ``…12`` skill listed
+        there is a second *combat* skill, not a data variant. ``customEgoSkillExchanger``
+        exists on a few more cards without an ``additionalList`` and adds nothing.
+        """
+        out: dict[int, str] = {}
+        for level in (self.ego_rows.get(card_id, {}) or {}).get("additionalList") or []:
+            for entry in level.get("additionalList") or []:
+                skill_id = entry.get("awakeningSkillId")
+                if skill_id:
+                    out[int(skill_id)] = "wymiana"
+                other = entry.get("corrosionSkillId")
+                if other and int(other) != (self.ego_rows[card_id] or {}).get("corrosionSkillId"):
+                    out[int(other)] = "wymiana"
+        return out
+
+    def section_label(self, card_id: int, skill_id: int, swapped: dict[int, str] | None = None) -> str:
+        """Heading of one skill section; suffixes are ``11`` Awakening, ``21`` Erosion, ``12`` another Awakening.
+
+        The ``…12`` skill is read together with the card, not the suffix alone: a card that
+        swaps its Awakening through ``additionalList`` gains a second combat skill
+        („Wymiana umiejętności”), while the remaining ``…12`` skills belong to the story-only
+        cards of ``Egos-a1c9p3`` and are a staged version („Wariant inscenizacyjny”).
+        """
+        suffix = str(skill_id)[-2:]
+        if suffix == "21":
+            return "Erozja"
+        if suffix == "12":
+            return "Wymiana umiejętności" if (swapped or {}).get(skill_id) else "Wariant inscenizacyjny"
+        return "Przebudzenie"
+
     def ego_section(self, skill_id: int, label: str, out: list[str]) -> None:
         data = self.skills.get(skill_id, {})
         texts = self.skill_texts.get(str(skill_id), {})
         levels = texts.get("levelList", []) or []
         name = one_line(to_markdown(levels[0].get("name"))) if levels else str(skill_id)
         out += [f"#### {label}: {name}", ""]
+        staged = self.staged.get(skill_id)
+        if staged:
+            staged_name = one_line(to_markdown(self.cards[staged].get("name")))
+            out += [f"*Wersja inscenizacyjna z karty „{staged_name}” — sprzęt wyłącznie do scen, "
+                    f"ta sama Pasywka.*", ""]
         rows = merged_levels(data.get("skillData", []) or [])
         if rows:
             out += ["| Ulepszenie | Grzech | Typ | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |",
@@ -128,6 +196,28 @@ class Library:
                 prefix = f"*Od ulepszenia {level.get('level')}:* " if len(levels) > 1 else ""
                 out += [prefix + "  \n".join(lines), ""]
 
+    def passive_list(self, card_id: int) -> list[dict]:
+        """Passive rows of a card, in the order of ``awakeningPassiveList``.
+
+        ``Passive_Ego`` keys passives by their 7-digit id (``2010111``), never by the
+        5-digit card id — the card links to them through ``awakeningPassiveList`` (E-126).
+        """
+        row = self.ego_rows.get(card_id, {}) or {}
+        out: list[dict] = []
+        for passive_id in row.get("awakeningPassiveList") or []:
+            passive = self.passive_texts.get(str(passive_id))
+            if passive and (passive.get("desc") or "").strip():
+                out.append(passive)
+        if out:
+            return out
+        # Story-only cards carry the id of their skill in awakeningPassiveList as well,
+        # so the fallback keeps the passive of the story skill visible.
+        for passive_id in (row.get("awakeningPassiveList") or []):
+            passive = self.passive_texts.get(str(passive_id))
+            if passive:
+                return [passive]
+        return []
+
     def card(self, card_id: int, out: list[str]) -> None:
         card = self.cards[card_id]
         name = one_line(to_markdown(card.get("name"))) or str(card_id)
@@ -135,17 +225,36 @@ class Library:
         out += [f"### {name}", (season_label(self.ego_rows[card_id], self.season_titles, self.events) if card_id in self.ego_rows else "—"), ""]
         if subtitle:
             out += [f"*{subtitle}*", ""]
-        skill_ids = sorted(sid for sid in self.skills if str(sid).startswith(str(card_id)))
+        # A skill belongs to a card when its id is the card id times 100 plus a suffix
+        # (``20101`` → ``2010111``); prefix matching would also pull the skills of the
+        # story-only card ``201011`` into the playable ``20101``.
+        skill_ids = sorted(sid for sid in self.skills if sid // 100 == card_id)
+        swapped = self.swapped_skills(card_id)
         for sid in skill_ids:
-            label = {"11": "Przebudzenie", "21": "Erozja"}.get(str(sid)[-2:], "Wariant")
-            self.ego_section(sid, label, out)
-        passive = self.passive_texts.get(str(card_id), {})
-        if passive.get("desc"):
-            requires = [require_text(code) for code in self.skills.get(skill_ids[0], {}).get("requireIDList", []) or []]
-            out += [f"#### Pasywka: {one_line(to_markdown(passive.get('name'))) or card_id}", ""]
+            self.ego_section(sid, self.section_label(card_id, sid, swapped), out)
+            if sid in swapped:
+                requires = [require_text(code) for code in self.skills.get(sid, {}).get("requireIDList", []) or []]
+                if requires:
+                    out += [f"*Wymagania: {'; '.join(requires)}*", ""]
+        first = skill_ids[0] if skill_ids else None
+        requires = [require_text(code) for code in self.skills.get(first, {}).get("requireIDList", []) or []] if first else []
+        passives = self.passive_list(card_id)
+        for index, passive in enumerate(passives):
+            title = one_line(to_markdown(passive.get("name"))) or str(passive.get("id"))
+            # Some cards bind two rows with the same name: the base passive and its extended
+            # (Uptie/level) version — the second one carries the ``summary`` line.
+            if len(passives) > 1 and (passive.get("summary") or "").strip():
+                title += " (wersja rozszerzona)"
+            out += [f"#### Pasywka: {title}", ""]
             if requires:
                 out += [f"*Wymagania: {'; '.join(requires)}*", ""]
+            summary = one_line(self.kw(passive.get("summary") or ""))
+            if summary and len(passives) > 1:
+                out += [f"*Skrót: {summary}*", ""]
             out += [self.kw(passive.get("desc")).replace("\n", "  \n"), ""]
+            flavor = self.kw(passive.get("flavor") or "")
+            if flavor:
+                out += [f"*{flavor.replace(chr(10), ' ')}*", ""]
 
     def voice_section(self, character: int, out: list[str]) -> None:
         lines = self.voices.get(character, [])
@@ -169,6 +278,11 @@ class Library:
                + "; liczby z `StaticData` (wartości bazowe, bez bonusów Klas Mirroringu).",
                "- **Przebudzenie** = zwykłe użycie karty E.G.O, **Erozja** = forma po przekroczeniu progu SP "
                "(jeżeli karta ją ma).",
+               "- **Przeciążenie E.G.O** (Przeciążenie Stabilne/Niestabilne) nie ma własnych statystyk: "
+               "gra uruchamia wtedy umiejętność Erozji za 1,5× zasobów — liczby bierz z sekcji **Erozja**.",
+               "- **Wariant inscenizacyjny** = wersja umiejętności z kart wyłącznie do scen "
+               "(„… 연출 전용 EGO 장비”, tabela `Egos-a1c9p3`), **Wymiana umiejętności** = druga umiejętność "
+               "bojowa karty, którą gra podmienia za Przebudzenie (pole `additionalList` w danych).",
                "- **Ulepszenie** = Uptie E.G.O (1/3/4); tabela pokazuje tylko wiersze, w których coś się zmienia.",
                "- **Wiersz pod tytułem** = przydział w grze, po angielsku jak w grze: `Standard`, "
                "`Season N: nazwa` (z nazwą wydarzenia w nawiasie dla wydarzeń sezonu), `Walpurgisnacht - N`.",
